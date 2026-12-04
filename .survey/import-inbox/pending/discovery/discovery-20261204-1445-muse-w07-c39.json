@@ -1,0 +1,474 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261204-w07-c39",
+ "reference_main_sha": "ebaba7d4d67a81631e8a45368ce9d04d495d3753",
+ "record_count": 29,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2502.11312",
+   "identity_tokens": [
+    "arXiv:2502.11312",
+    "https://arxiv.org/abs/2502.11312"
+   ],
+   "title": "AI generations: from AI 1.0 to AI 4.0",
+   "reason": "AI 1.0からAI 4.0までの世代区分を提案し、アルゴリズム・計算資源・データの優先度の変遷としてAIの歴史と将来像を論じる展望論文である。LLM推論の高速化やサービング、メモリ管理といった推論システムへの技術的貢献はabstractに示されておらず、対象外である。",
+   "source_url": "https://arxiv.org/abs/2502.11312",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 141
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2505.20941",
+   "identity_tokens": [
+    "arXiv:2505.20941",
+    "https://arxiv.org/abs/2505.20941"
+   ],
+   "title": "PMA: Towards Parameter-Efficient Point Cloud Understanding via Point Mamba Adapter",
+   "reason": "事前学習モデルの全層特徴をMambaアダプタで融合し、3次元点群理解の精度を高めるパラメータ効率的適応手法であり、主目的は3D知覚タスクの性能向上である。LLM推論システムの効率化を目的とした手法ではなく、対象外である。",
+   "source_url": "https://arxiv.org/abs/2505.20941",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 142
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2509.23050",
+   "identity_tokens": [
+    "arXiv:2509.23050",
+    "https://arxiv.org/abs/2509.23050"
+   ],
+   "title": "Understanding Language Prior of LVLMs by Contrasting Chain-of-Embedding",
+   "reason": "LVLMが視覚証拠より言語事前知識に依存する現象を、層ごとの埋め込み変化（Visual Integration PointやTVI推定量）で分析するモデル挙動の解釈研究である。推論の高速化やリソース削減の手法は提案されておらず、能力・内部機構の分析のみのため対象外である。",
+   "source_url": "https://arxiv.org/abs/2509.23050",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 143
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.10666",
+   "identity_tokens": [
+    "arXiv:2510.10666",
+    "https://arxiv.org/abs/2510.10666"
+   ],
+   "title": "BrowserAgent: Building Web Agents with Human-Inspired Web Browsing Actions",
+   "reason": "Playwright経由のブラウザ操作を学習させるWebエージェントをSFTと棄却微調整で構築し、Open-QAタスクの性能を競う研究である。エージェントの能力向上が目的であり、LLM推論・サービングの効率化への貢献はないため対象外である。",
+   "source_url": "https://arxiv.org/abs/2510.10666",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 144
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ICDE65448.2025.00160",
+   "identity_tokens": [
+    "DOI:10.1109/ICDE65448.2025.00160",
+    "https://doi.org/10.1109/ICDE65448.2025.00160"
+   ],
+   "title": "DIFFODE: Neural ODE with Differentiable Hidden State for Irregular Time Series Analysis",
+   "reason": "不規則サンプリング時系列のために、注意機構で微分可能な隠れ状態を持つNeural ODEを提案する時系列モデリング手法である。データ管理分野の時系列解析モデルであり、LLM推論システムとは無関係のため対象外である。",
+   "source_url": "https://doi.org/10.1109/ICDE65448.2025.00160",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 145
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/TNSRE.2024.3481886",
+   "identity_tokens": [
+    "DOI:10.1109/TNSRE.2024.3481886",
+    "https://doi.org/10.1109/TNSRE.2024.3481886"
+   ],
+   "title": "MASER: Enhancing EEG Spatial Resolution With State Space Modeling",
+   "reason": "状態空間モデルに基づくeMambaブロックで低電極数EEG信号の空間解像度を高める超解像手法であり、生体信号処理の応用研究である。SSMをEEG再構成に使う応用であり、LLM推論の効率化手法ではないため対象外である。",
+   "source_url": "https://doi.org/10.1109/TNSRE.2024.3481886",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 146
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.18653/v1/2026.findings-acl.1258",
+   "identity_tokens": [
+    "DOI:10.18653/v1/2026.findings-acl.1258",
+    "https://doi.org/10.18653/v1/2026.findings-acl.1258"
+   ],
+   "title": "EvoHyper: Evolving Hypergraph Topologies for Unified Collaboration in Multi-Agent Communication",
+   "reason": "LLMマルチエージェント協調において、エージェントと共有メモリを単一ハイパーグラフで表し、協調単位を動的に生成・統合することで通信コストや文脈の重複コピーを抑える枠組みである。推論時の文脈・メモリ管理に触れる点は関連するが、主眼は協調トポロジとタスク性能であり、推論システム自体への直接の効率化貢献は限定的なためborderlineとする。",
+   "source_url": "https://doi.org/10.18653/v1/2026.findings-acl.1258",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 147
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:8835d7e27472e6041b640c869ce6b94021f8c851",
+   "identity_tokens": [
+    "SemanticScholar:8835d7e27472e6041b640c869ce6b94021f8c851",
+    "https://www.semanticscholar.org/paper/8835d7e27472e6041b640c869ce6b94021f8c851"
+   ],
+   "title": "Do Large Scale Molecular Language Representations Capture Important Structural Information?",
+   "reason": "SMILES列で事前学習したTransformer型分子言語モデルMoLFormerの表現が分子物性予測に有効かを検証する化学分野の研究である（同一タイトルのarXiv:2106.09553でabstractを確認）。線形注意は分子表現学習のための要素であり、LLM推論システムへの貢献ではないため対象外である。",
+   "source_url": "https://www.semanticscholar.org/paper/8835d7e27472e6041b640c869ce6b94021f8c851",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 148
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2211.02824",
+   "identity_tokens": [
+    "arXiv:2211.02824",
+    "https://arxiv.org/abs/2211.02824"
+   ],
+   "title": "One Person, One Model—Learning Compound Router for Sequential Recommendation",
+   "reason": "ユーザごとに軽量なサブモデルへ入力をルーティングして逐次推薦の計算を削減するCANetの提案であり、推薦システムのモデル設計が主題である。適応的ルーティングによる計算削減は推薦モデルの配備向け工夫にとどまり、LLM推論・サービング基盤への貢献ではないため対象外である。",
+   "source_url": "https://arxiv.org/abs/2211.02824",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 149
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2405.19823",
+   "identity_tokens": [
+    "arXiv:2405.19823",
+    "https://arxiv.org/abs/2405.19823"
+   ],
+   "title": "Joint Selective State Space Model and Detrending for Robust Time Series Anomaly Detection",
+   "reason": "選択的状態空間モデルと多段デトレンドを組み合わせて時系列異常検知の長距離依存と非定常性に対処する応用手法である。異常検知タスクの精度向上が目的であり、LLM推論システムの効率化とは無関係のため対象外である。",
+   "source_url": "https://arxiv.org/abs/2405.19823",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 150
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2410.10859",
+   "identity_tokens": [
+    "arXiv:2410.10859",
+    "https://arxiv.org/abs/2410.10859"
+   ],
+   "title": "FAME: Towards Factual Multi-Task Model Editing",
+   "reason": "LLMの事実知識を再学習なしに修正するモデル編集について、実践的なマルチタスクデータセットFAMEとキャッシュ機構を持つ編集手法SKEMEを提案する研究である。知識編集の評価と手法が主題であり、推論の高速化やサービング効率化を扱うものではないため対象外である。",
+   "source_url": "https://arxiv.org/abs/2410.10859",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 151
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2501.14980",
+   "identity_tokens": [
+    "arXiv:2501.14980",
+    "https://arxiv.org/abs/2501.14980"
+   ],
+   "title": "A Deep State Space Model for Rainfall‐Runoff Simulations",
+   "reason": "降雨流出シミュレーションに周波数調整型の状態空間モデルS4D-FTを適用し、米国531流域でLSTM等と比較する水文学応用研究である。SSMの応用先が水文モデリングであり、LLM推論システムへの技術的貢献はないため対象外である。",
+   "source_url": "https://arxiv.org/abs/2501.14980",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 152
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2506.11442",
+   "identity_tokens": [
+    "arXiv:2506.11442",
+    "https://arxiv.org/abs/2506.11442"
+   ],
+   "title": "ReVeal: Self-Evolving Code Agents via Reliable Self-Verification",
+   "reason": "検証可能な報酬による強化学習でコード生成エージェントの自己検証能力を高め、テスト時スケーリングを改善する学習フレームワークである。推論時に自己検証を繰り返す構造はあるものの、主目的は学習による能力向上であり、推論システムの効率化手法ではないため対象外である。",
+   "source_url": "https://arxiv.org/abs/2506.11442",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 153
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2508.19922",
+   "identity_tokens": [
+    "arXiv:2508.19922",
+    "https://arxiv.org/abs/2508.19922"
+   ],
+   "title": "HEAL: A Hypothesis-Based Preference-Aware Analysis Framework",
+   "reason": "DPO等の選好最適化手法を仮説空間内の再ランキングとして評価する分析フレームワークHEALとベンチマークUniHypoBenchの提案である。選好学習の評価方法論が主題であり、LLM推論の実行効率に関する貢献はないため対象外である。",
+   "source_url": "https://arxiv.org/abs/2508.19922",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 154
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.26167",
+   "identity_tokens": [
+    "arXiv:2510.26167",
+    "https://arxiv.org/abs/2510.26167"
+   ],
+   "title": "ToolRM: Towards Agentic Tool-Use Reward Modeling",
+   "reason": "ツール使用場面向けの軽量な報酬モデルToolRMと選好データ構築パイプライン、評価ベンチマークを提案する研究である。報酬モデリングによるエージェント能力向上が目的であり、Best-of-N等への言及はあるものの推論システムの効率化手法ではないため対象外である。",
+   "source_url": "https://arxiv.org/abs/2510.26167",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 155
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/MICRO61859.2024.00090",
+   "identity_tokens": [
+    "DOI:10.1109/MICRO61859.2024.00090",
+    "https://doi.org/10.1109/MICRO61859.2024.00090"
+   ],
+   "title": "Sparsepipe: Sparse Inter-operator Dataflow Architecture with Cross-Iteration Reuse",
+   "reason": "疎テンソル代数アプリケーション向けに、演算子間再利用と反復間再利用を捉えるOEIデータフローと専用アーキテクチャSparsepipeを提案し、データ移動削減で大幅な高速化を示すハードウェア研究である。推論カーネルやアクセラレータ設計と関連はあるが、対象は汎用の疎テンソル計算でありLLM推論に特化した貢献ではないためborderlineとする。",
+   "source_url": "https://doi.org/10.1109/MICRO61859.2024.00090",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 157
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1155/2023/5510329",
+   "identity_tokens": [
+    "DOI:10.1155/2023/5510329",
+    "https://doi.org/10.1155/2023/5510329"
+   ],
+   "title": "Fast and Accurate Deep Leakage from Gradients Based on Wasserstein Distance",
+   "reason": "分散学習で共有される勾配から訓練データを復元するDeep Leakage攻撃をWasserstein距離で高速・高精度化するプライバシー攻撃の研究である。学習データ漏洩の攻撃手法が主題であり、推論システムの効率化とは無関係のため対象外である。",
+   "source_url": "https://doi.org/10.1155/2023/5510329",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 158
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.18653/v1/2025.naacl-long.201",
+   "identity_tokens": [
+    "DOI:10.18653/v1/2025.naacl-long.201",
+    "https://doi.org/10.18653/v1/2025.naacl-long.201"
+   ],
+   "title": "Sparser Mixture-of-Adapters with Cross-Layer Generalization",
+   "reason": "LLMの微調整において全層で共有するアダプタプールと疎なルーティングを導入し、活性化するアダプタを85%以上削減しつつ精度を上げるMixture-of-Adapters枠組みである。疎な専門家選択というMoE的機構は推論効率と関連するが、主眼はパラメータ効率的微調整の冗長性削減と汎化であり、推論・サービングへの直接の貢献は薄いためborderlineとする。",
+   "source_url": "https://doi.org/10.18653/v1/2025.naacl-long.201",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 159
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.21437/interspeech.2025-1703",
+   "identity_tokens": [
+    "DOI:10.21437/interspeech.2025-1703",
+    "https://doi.org/10.21437/interspeech.2025-1703"
+   ],
+   "title": "Leveraging SSL Speech Features and Mamba for Enhanced DeepFake Detection",
+   "reason": "自己教師あり音声特徴とMambaを用いて音声ディープフェイク検出の汎化性能を高める手法であり、音声偽造検出という応用タスクが主題である。Mambaは判別特徴の抽出に使われているだけで、LLM推論システムへの貢献はないため対象外である。",
+   "source_url": "https://doi.org/10.21437/interspeech.2025-1703",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 160
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.52202/075280-1007",
+   "identity_tokens": [
+    "DOI:10.52202/075280-1007",
+    "https://doi.org/10.52202/075280-1007"
+   ],
+   "title": "Data-Informed Geometric Space Selection",
+   "reason": "双曲・球面などの幾何表現学習において、疎なゲーティングで入力ごとに適切な幾何空間を選択する手法を提案する表現学習の研究である。ゲーティング機構は幾何の整合を自動化するためのもので、LLM推論の効率化を目的としたものではないため対象外である。",
+   "source_url": "https://doi.org/10.52202/075280-1007",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 161
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:e41f9d672ddd894f7ab531f1f6703ce7dd53de5a",
+   "identity_tokens": [
+    "SemanticScholar:e41f9d672ddd894f7ab531f1f6703ce7dd53de5a",
+    "https://www.semanticscholar.org/paper/e41f9d672ddd894f7ab531f1f6703ce7dd53de5a"
+   ],
+   "title": "Recursive Disentanglement Network",
+   "reason": "β-VAE系の分離表現学習を合成的な特徴空間全体へ再帰的に正則化するRecurDを提案する表現学習研究である（OpenReviewのICLR 2022版でabstractを確認）。データ効率的な表現学習が主題であり、推論システムの高速化やリソース管理とは無関係のため対象外である。",
+   "source_url": "https://www.semanticscholar.org/paper/e41f9d672ddd894f7ab531f1f6703ce7dd53de5a",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 162
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2310.15386",
+   "identity_tokens": [
+    "arXiv:2310.15386",
+    "https://arxiv.org/abs/2310.15386"
+   ],
+   "title": "Course Correcting Koopman Representations",
+   "reason": "非線形力学系のKoopman表現学習において、潜在空間での長期予測の限界を補う推論時機構Periodic Reencodingを提案する力学系モデリングの研究である。ここでの推論時は力学系の将来状態予測を指し、LLM推論システムの効率化とは無関係のため対象外である。",
+   "source_url": "https://arxiv.org/abs/2310.15386",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 163
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2402.12590",
+   "identity_tokens": [
+    "arXiv:2402.12590",
+    "https://arxiv.org/abs/2402.12590"
+   ],
+   "title": "Evolving AI Collectives to Enhance Human Diversity and Enable Self-Regulation",
+   "reason": "相互作用するLLM集団が創発的に多様性を広げ有害行動を抑える可能性を論じる、AI社会・集団挙動に関する論考である。推論システムの技術的効率化を扱うものではなく、社会的含意の議論が中心のため対象外である。",
+   "source_url": "https://arxiv.org/abs/2402.12590",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 164
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2405.16581",
+   "identity_tokens": [
+    "arXiv:2405.16581",
+    "https://arxiv.org/abs/2405.16581"
+   ],
+   "title": "On Bits and Bandits: Quantifying the Regret-Information Trade-off",
+   "reason": "逐次意思決定における後悔と獲得情報量のトレードオフを情報理論的に上下界で定量化するバンディット理論の研究であり、LLMの質問応答は応用例の一つにすぎない。推論システムの効率化手法は提案されておらず対象外である。",
+   "source_url": "https://arxiv.org/abs/2405.16581",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 165
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2406.04532",
+   "identity_tokens": [
+    "arXiv:2406.04532",
+    "https://arxiv.org/abs/2406.04532"
+   ],
+   "title": "MambaDepth: Enhancing Long-range Dependency for Self-Supervised Fine-Structured Monocular Depth Estimation",
+   "reason": "Mambaベースのエンコーダ・デコーダで自己教師あり単眼深度推定の長距離依存と細部表現を高めるコンピュータビジョン手法である。深度推定タスクの精度向上が目的であり、LLM推論システムへの貢献はないため対象外である。",
+   "source_url": "https://arxiv.org/abs/2406.04532",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 166
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2408.04919",
+   "identity_tokens": [
+    "arXiv:2408.04919",
+    "https://arxiv.org/abs/2408.04919"
+   ],
+   "title": "SEA-SQL: semantic-enhanced text-to-SQL with adaptive refinement",
+   "reason": "意味拡張スキーマと適応的なバイアス除去・実行調整によりText-to-SQLの生成精度とコスト効率を両立させる手法である。SQL生成タスクの性能向上が主題であり、推論基盤そのものの効率化手法ではないため対象外である。",
+   "source_url": "https://arxiv.org/abs/2408.04919",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 167
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2503.06413",
+   "identity_tokens": [
+    "arXiv:2503.06413",
+    "https://arxiv.org/abs/2503.06413"
+   ],
+   "title": "Swift Hydra: Self-Reinforcing Generative Framework for Anomaly Detection with Multiple Mamba Models",
+   "reason": "生成モデルと強化学習で合成異常を生成して検出器を自己強化し、MambaのMoE構成で適応する異常検知フレームワークである。推論時間を増やさない旨の言及はあるが主目的は異常検知の汎化性能であり、LLM推論システムの研究ではないため対象外である。",
+   "source_url": "https://arxiv.org/abs/2503.06413",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 168
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2506.01037",
+   "identity_tokens": [
+    "arXiv:2506.01037",
+    "https://arxiv.org/abs/2506.01037"
+   ],
+   "title": "Self-supervised ControlNet with Spatio-Temporal Mamba for Real-world Video Super-resolution",
+   "reason": "潜在拡散モデルに時空間Mambaと自己教師ありControlNetを組み合わせ、実世界の動画超解像の品質と一貫性を高める手法である。動画生成・復元の応用研究であり、LLM推論システムの効率化とは無関係のため対象外である。",
+   "source_url": "https://arxiv.org/abs/2506.01037",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 169
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2509.00649",
+   "identity_tokens": [
+    "arXiv:2509.00649",
+    "https://arxiv.org/abs/2509.00649"
+   ],
+   "title": "MV-SSM: Multi-View State Space Modeling for 3D Human Pose Estimation",
+   "reason": "多視点3次元人体姿勢推定に状態空間モデリングと双方向スキャンを導入し、新しいカメラ配置への汎化を高めるビジョン手法である。姿勢推定タスクの精度・汎化が目的であり、LLM推論システムへの貢献はないため対象外である。",
+   "source_url": "https://arxiv.org/abs/2509.00649",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 170
+  }
+ ]
+}

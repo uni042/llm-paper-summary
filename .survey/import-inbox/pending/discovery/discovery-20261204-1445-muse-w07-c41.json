@@ -1,0 +1,362 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261204-w07-c41",
+ "reference_main_sha": "ebaba7d4d67a81631e8a45368ce9d04d495d3753",
+ "record_count": 22,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2404.13884",
+   "identity_tokens": [
+    "arXiv:2404.13884",
+    "https://arxiv.org/abs/2404.13884"
+   ],
+   "title": "MambaUIE&SR: Unraveling the Ocean's Secrets with Only 2.8 FLOPs",
+   "reason": "水中画像強調（UIE）専用のMamba系モデルであり、VSSブロックやDynamic Interaction Blockで水中の光吸収・散乱による画質劣化の復元精度とFLOPs削減を狙う画像処理応用である。効率化の対象は画像強調ネットワーク自体で、LLM推論・サービング・デコードへの技術的貢献はabstractに確認できない。",
+   "source_url": "https://arxiv.org/abs/2404.13884",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 201
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2407.19248",
+   "identity_tokens": [
+    "arXiv:2407.19248",
+    "https://arxiv.org/abs/2407.19248"
+   ],
+   "title": "Mamba-UIE: Enhancing Underwater Images with Physical Model Constraint",
+   "reason": "水中画像形成モデルに基づく物理モデル制約とMamba in Convolutionブロックで水中画像強調のPSNR/SSIMを改善する研究であり、目的は画像復元の品質である。線形複雑度のSSMを使うものの、LLM推論システムやサービング効率への貢献ではなく、異分野の画像応用にあたる。",
+   "source_url": "https://arxiv.org/abs/2407.19248",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 202
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2412.14087",
+   "identity_tokens": [
+    "arXiv:2412.14087",
+    "https://arxiv.org/abs/2412.14087"
+   ],
+   "title": "SEKE: Specialised Experts for Keyword Extraction",
+   "reason": "DeBERTaとBiLSTMにMixture-of-Expertsを組み合わせて文書キーワード抽出の精度と専門家の解釈性を高める教師あり抽出手法である。MoEはタスク精度のためのモデル構造として使われており、MoE推論のルーティング効率・サービング・メモリ削減といった推論システムへの貢献はabstractに示されていない。",
+   "source_url": "https://arxiv.org/abs/2412.14087",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 203
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2502.04499",
+   "identity_tokens": [
+    "arXiv:2502.04499",
+    "https://arxiv.org/abs/2502.04499"
+   ],
+   "title": "Revisiting Intermediate-Layer Matching in Knowledge Distillation: Layer-Selection Strategy Doesn't Matter (Much)",
+   "reason": "知識蒸留の中間層マッチングにおける層選択戦略（逆順マッチングでも性能が大きく落ちない等）を再検証した分析研究である。蒸留は小型モデルへの圧縮経路として推論と関連するが、本論文自体は学習側の設計指針の検証であり、推論時の速度・メモリ・サービングへの直接の技術的貢献はabstractからは確認できない。",
+   "source_url": "https://arxiv.org/abs/2502.04499",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 204
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2503.18422",
+   "identity_tokens": [
+    "arXiv:2503.18422",
+    "https://arxiv.org/abs/2503.18422"
+   ],
+   "title": "Breaking the Encoder Barrier for Seamless Video-Language Understanding",
+   "reason": "エンコーダフリーのVideo-LLMであるELVAを提案し、トークンマージングによる階層表現と高低解像度のハイブリッド入力で、エンコーダ型Video-LLMと同等の性能を保ちながらFLOPsを最大95%、推論レイテンシを92%削減するとabstractで具体的に述べている。マルチモーダルLLMの推論効率化への直接の貢献が確認できる。",
+   "source_url": "https://arxiv.org/abs/2503.18422",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 205
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2505.18357",
+   "identity_tokens": [
+    "arXiv:2505.18357",
+    "https://arxiv.org/abs/2505.18357"
+   ],
+   "title": "Flex: Grid-Responsive Provisioning and Scheduling for Elastic Cloud Clusters",
+   "reason": "電力グリッドの炭素強度や価格信号に応答して、弾性的なバッチジョブ向けクラウドクラスタの容量プロビジョニングとスケジューリングを協調させる資源管理システムである。対象は汎用バッチ計算のエネルギー・コスト最適化であり、LLM推論サービングや分散推論のスケジューリングではない。",
+   "source_url": "https://arxiv.org/abs/2505.18357",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 206
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2508.07342",
+   "identity_tokens": [
+    "arXiv:2508.07342",
+    "https://arxiv.org/abs/2508.07342"
+   ],
+   "title": "PrLM: Learning Explicit Reasoning for Personalized RAG via Contrastive Reward Optimization",
+   "reason": "検索したユーザープロファイルに対して明示的に推論するようLLMを対照報酬で強化学習する、パーソナライズドRAGの生成品質向上手法である。RAGを扱うものの目的は個人化された応答の整合性であり、検索・生成の推論効率やサービング機構への貢献はabstractにない。",
+   "source_url": "https://arxiv.org/abs/2508.07342",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 207
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2509.01684",
+   "identity_tokens": [
+    "arXiv:2509.01684",
+    "https://arxiv.org/abs/2509.01684"
+   ],
+   "title": "Reinforcement Learning for Machine Learning Engineering Agents",
+   "reason": "MLエンジニアリングエージェントを強化学習で改善する研究で、可変時間アクションへのduration-aware勾配更新や環境計装による部分クレジットを提案しMLEBenchで評価している。エージェントの学習手法が主題であり、LLM推論システムの効率化とは無関係である。",
+   "source_url": "https://arxiv.org/abs/2509.01684",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 208
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2509.21113",
+   "identity_tokens": [
+    "arXiv:2509.21113",
+    "https://arxiv.org/abs/2509.21113"
+   ],
+   "title": "MOSS-ChatV: Reinforcement Learning with Process Reasoning Reward for Video Temporal Reasoning",
+   "reason": "DTWベースのプロセス報酬による強化学習でマルチモーダルLLMの動画時間推論の一貫性を高め、新規ベンチマークMOSS-Videoで評価する研究である。動画理解モデルの能力・推論過程の質が主題で、推論コストやサービング効率への貢献はabstractに示されていない。",
+   "source_url": "https://arxiv.org/abs/2509.21113",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 209
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2510.20356",
+   "identity_tokens": [
+    "arXiv:2510.20356",
+    "https://arxiv.org/abs/2510.20356"
+   ],
+   "title": "FreeChunker: A Cross-Granularity Chunking Framework",
+   "reason": "文を原子単位として任意の文の組み合わせを柔軟に検索できるRAG向けチャンキング枠組みで、意味境界検出の計算オーバーヘッド回避と検索性能・時間効率の改善をLongBench V2で示している。RAGの前処理効率には関わるが、LLMのデコード・KVキャッシュ・サービングといった推論システム中核への貢献は限定的である。",
+   "source_url": "https://arxiv.org/abs/2510.20356",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 210
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.27462",
+   "identity_tokens": [
+    "arXiv:2510.27462",
+    "https://arxiv.org/abs/2510.27462"
+   ],
+   "title": "VCORE: Variance-Controlled Optimization-based Reweighting for Chain-of-Thought Supervision",
+   "reason": "長文CoT軌跡への教師あり微調整でトークンごとの寄与の不均一性を扱うため、分散制御付きの最適化ベース重み付けで教師信号を再配分する学習手法である。数学・コーディングベンチマークでの汎化改善が目的であり、推論時の計算効率化ではなく学習単独の改善にあたる。",
+   "source_url": "https://arxiv.org/abs/2510.27462",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 211
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2512.02240",
+   "identity_tokens": [
+    "arXiv:2512.02240",
+    "https://arxiv.org/abs/2512.02240"
+   ],
+   "title": "Lightweight Latent Reasoning for Narrative Tasks",
+   "reason": "軽量なReasoning Projectorが連続潜在トークンを生成して推論ステップをスキップできるようにし、標準のトークンサンプリングと交互に使える潜在推論手法LiteReasonを提案している。最終的な推論長を77〜92%削減し性能計算トレードオフを改善するとabstractで具体的に述べており、生成時のデコード量削減という推論効率化への直接の貢献が確認できる。",
+   "source_url": "https://arxiv.org/abs/2512.02240",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 212
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1002/aesr.202500355",
+   "identity_tokens": [
+    "DOI:10.1002/aesr.202500355",
+    "https://doi.org/10.1002/aesr.202500355"
+   ],
+   "title": "From Empirical Analysis to Mixture‐of‐Experts Modeling: Zero‐Shot Cross‐Frequency Forecasting in Real‐Time Photovoltaic Management",
+   "reason": "太陽光発電のリアルタイム管理に向けたゼロショット跨周波数予測の研究で、時間解像度ごとに得意な予測モデルをMixture-of-Experts枠組みで動的に組み合わせる。MoEは予測モデルのアンサンブル選択に使われているだけで、対象は再生可能エネルギーの時系列予測という異分野応用であり、LLMのMoE推論とは無関係である。",
+   "source_url": "https://doi.org/10.1002/aesr.202500355",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 213
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1007/978-3-031-72114-4_39",
+   "identity_tokens": [
+    "DOI:10.1007/978-3-031-72114-4_39",
+    "https://doi.org/10.1007/978-3-031-72114-4_39"
+   ],
+   "title": "LM-UNet: Whole-Body PET-CT Lesion Segmentation with Dual-Modality-Based Annotations Driven by Latent Mamba U-Net",
+   "reason": "全身PET-CTの病変セグメンテーションのために二重モダリティアノテーションとLatent Mamba U-Net、解剖学的強調モジュールを提案する医用画像研究である。Mambaは長距離依存のモデル化に使われるが目的は臨床診断支援の分割精度であり、LLM推論システムへの貢献はない。",
+   "source_url": "https://doi.org/10.1007/978-3-031-72114-4_39",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 215
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1007/s00530-026-02225-w",
+   "identity_tokens": [
+    "DOI:10.1007/s00530-026-02225-w",
+    "https://doi.org/10.1007/s00530-026-02225-w"
+   ],
+   "title": "HMCFNet: hierarchical Mamba-CNN fusion network for multi-label chest X-ray classification",
+   "reason": "出版社ページの説明で、胸部X線画像への複数病理ラベルの割り当てという多ラベル医用画像分類のために階層的Mamba-CNN融合ネットワークを提案する研究と確認した。疾患分類の精度が目的の医用画像応用であり、Mambaの利用も当該タスクの特徴抽出に限られ、LLM推論への貢献はない。",
+   "source_url": "https://doi.org/10.1007/s00530-026-02225-w",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 216
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1007/s10515-026-00643-8",
+   "identity_tokens": [
+    "DOI:10.1007/s10515-026-00643-8",
+    "https://doi.org/10.1007/s10515-026-00643-8"
+   ],
+   "title": "VulMamba: multi-dimensional state space modeling for software vulnerability detection via self-supervised contrastive learning",
+   "reason": "出版社ページの説明で、コードのテキスト意味と構造的依存を捉える多次元状態空間モデリングと自己教師あり対照学習によりソフトウェア脆弱性検出を行う研究と確認した。Transformerの二次複雑度への言及はあるが目的は脆弱性検出精度であり、LLM推論システムの効率化ではない。",
+   "source_url": "https://doi.org/10.1007/s10515-026-00643-8",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 218
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1007/s11760-026-05311-8",
+   "identity_tokens": [
+    "DOI:10.1007/s11760-026-05311-8",
+    "https://doi.org/10.1007/s11760-026-05311-8"
+   ],
+   "title": "MambaDS U-Net: A multi-scale mamba and dynamic upsampling enhanced U-Net for glomeruli segmentation",
+   "reason": "出版社ページの説明で、腎病理の顕微鏡画像における糸球体構造の精密なセグメンテーションのためにマルチスケールMambaと動的アップサンプリングを組み込んだU-Netを提案する研究と確認した。医用画像分割の精度向上が目的であり、LLM推論・サービングへの技術的貢献はない。",
+   "source_url": "https://doi.org/10.1007/s11760-026-05311-8",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 220
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1007/s44443-026-00791-7",
+   "identity_tokens": [
+    "DOI:10.1007/s44443-026-00791-7",
+    "https://doi.org/10.1007/s44443-026-00791-7"
+   ],
+   "title": "Direction adaptive visual state-space encoding with connectivity aware dense mask refinement for high-resolution surface-water segmentation",
+   "reason": "高解像度リモートセンシング画像の地表水セグメンテーションのために、方向適応型の視覚状態空間エンコーディングと接続性考慮のマスク精緻化を行うGC-MambaWaterを提案し、GFLOPs削減も報告している。しかし対象は衛星画像の水域抽出という応用タスクであり、LLM推論システムへの貢献ではない。",
+   "source_url": "https://doi.org/10.1007/s44443-026-00791-7",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 221
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1016/j.engappai.2025.113539",
+   "identity_tokens": [
+    "DOI:10.1016/j.engappai.2025.113539",
+    "https://doi.org/10.1016/j.engappai.2025.113539"
+   ],
+   "title": "Bayesian policy distillation: Towards lightweight and fast neural policy networks",
+   "reason": "ベイズ的方策蒸留により強化学習のポリシーネットワークを約98%圧縮し、組み込み環境で推論を高速化する手法で、著者らの公開実装ページでも圧縮率と推論時間短縮の主要結果が示されている。モデル圧縮と推論高速化の技術要素は推論向け圧縮と関連するが、対象はLLMではなく制御用ポリシーネットワークであり、LLM推論への直接の貢献は薄い。",
+   "source_url": "https://doi.org/10.1016/j.engappai.2025.113539",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 223
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1016/j.neunet.2026.108824",
+   "identity_tokens": [
+    "DOI:10.1016/j.neunet.2026.108824",
+    "https://doi.org/10.1016/j.neunet.2026.108824"
+   ],
+   "title": "LoongTrack: Exploring long-sequence modeling for visual tracking",
+   "reason": "Transformerの二次複雑度を避ける線形複雑度の基盤トラッカーで長系列モデリング（長時間系列・大解像度）を探る視覚物体追跡の研究である。効率化の文脈は動画追跡パイプライン内のもので、LLM推論・デコード・サービングへの貢献ではなく、視覚タスク応用にあたる。",
+   "source_url": "https://doi.org/10.1016/j.neunet.2026.108824",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 227
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1038/s41598-024-72066-y",
+   "identity_tokens": [
+    "DOI:10.1038/s41598-024-72066-y",
+    "https://doi.org/10.1038/s41598-024-72066-y"
+   ],
+   "title": "Toward identity preserving in face sketch-photo synthesis using a hybrid CNN-Mamba framework",
+   "reason": "顔スケッチから写真を合成するタスクのためにCNNとSSMを組み合わせたFaceMambaを提案し、同一性保持と画質のバランスを評価する画像生成研究である。犯罪捜査等の応用を想定したスケッチ・写真変換が目的であり、LLM推論システムとは無関係である。",
+   "source_url": "https://doi.org/10.1038/s41598-024-72066-y",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 229
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1049/cvi2.70072",
+   "identity_tokens": [
+    "DOI:10.1049/cvi2.70072",
+    "https://doi.org/10.1049/cvi2.70072"
+   ],
+   "title": "ST‐LoRA: SVD‐Guided Sparse Low‐Rank Adaptation With Trainable Masks for Large Language and Vision Models",
+   "reason": "SVD初期化・層別動的ランク割り当て・学習可能なスパースマスクでLoRAを改良し、LLaMA-2 7B等でパラメータ数と学習時間を大幅に削減するPEFT手法である。パラメータ効率化という点で大規模モデルの運用と関連はあるが、abstractで示される効果は微調整コストの削減が中心で、推論時のスループットやメモリへの直接の貢献は確認できない。",
+   "source_url": "https://doi.org/10.1049/cvi2.70072",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 230
+  }
+ ]
+}

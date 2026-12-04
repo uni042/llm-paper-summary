@@ -1,0 +1,394 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261204-w07-c38",
+ "reference_main_sha": "ebaba7d4d67a81631e8a45368ce9d04d495d3753",
+ "record_count": 24,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2512.21625",
+   "identity_tokens": [
+    "arXiv:2512.21625",
+    "https://arxiv.org/abs/2512.21625"
+   ],
+   "title": "Rethinking Sample Polarity in Reinforcement Learning with Verifiable Rewards",
+   "reason": "検証可能報酬による強化学習（RLVR）において正負サンプルの極性が学習ダイナミクスに与える影響を分析し、トークン単位のアドバンテージ整形A3POを提案する学習手法の論文である。対象は推論モデルの訓練改善であり、推論時のレイテンシ・スループット・メモリといったサービング効率への貢献はabstractに示されていないため対象外とした。",
+   "source_url": "https://arxiv.org/abs/2512.21625",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 111
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1145/3664647.3680949",
+   "identity_tokens": [
+    "DOI:10.1145/3664647.3680949",
+    "https://doi.org/10.1145/3664647.3680949"
+   ],
+   "title": "Enhanced Experts with Uncertainty-Aware Routing for Multimodal Sentiment Analysis",
+   "reason": "マルチモーダル感情分析にMixture of Expertsを初めて導入し、不確実性を定量化するU-lossに基づくルーティングでノイズの少ない専門家へサンプルを振り分けるEUARを提案している。MoEの条件付き計算とルーティング自体は推論範囲の技術要素だが、目的は感情分析の精度とノイズ耐性であり、推論コスト削減の評価はabstractにないため、関連はあるが貢献が応用寄りのborderlineとした。",
+   "source_url": "https://doi.org/10.1145/3664647.3680949",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 112
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2206.03726",
+   "identity_tokens": [
+    "arXiv:2206.03726",
+    "https://arxiv.org/abs/2206.03726"
+   ],
+   "title": "Hub-Pathway: Transfer Learning from A Hub of Pre-trained Models",
+   "reason": "多数の事前学習モデルからなるモデルハブからの転移学習を扱い、入力ごとに経路重みを生成して活性化するモデルと集約方法を決めるHub-Pathwayを提案する論文である。計算コストへの言及は単一モデル転移の無駄への問題意識に留まり、最終目的は転移先タスクの性能向上であって、LLM推論システムの効率化ではないため対象外とした。",
+   "source_url": "https://arxiv.org/abs/2206.03726",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 115
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2404.06969",
+   "identity_tokens": [
+    "arXiv:2404.06969",
+    "https://arxiv.org/abs/2404.06969"
+   ],
+   "title": "FiP: a Fixed-Point Approach for Causal Generative Modeling",
+   "reason": "構造的因果モデルを固定点問題として定式化し、位相順序のゼロショット推論とトランスフォーマ型の因果生成モデル学習を組み合わせるFiPの論文である。新しい注意機構は因果構造のモデリングのためのもので、デコードやサービングの高速化を目的としたものではなく、因果生成モデリング自体が主題のため対象外とした。",
+   "source_url": "https://arxiv.org/abs/2404.06969",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 116
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2409.02636",
+   "identity_tokens": [
+    "arXiv:2409.02636",
+    "https://arxiv.org/abs/2409.02636"
+   ],
+   "title": "Mamba as a Motion Encoder for Robotic Imitation Learning",
+   "reason": "状態空間モデルMambaをロボット模倣学習の動作エンコーダとして用い、状態空間の次元削減により逐次情報を圧縮しつつ時間ダイナミクスを保持し、限られた学習データでのリアルタイム動作生成も検討している。Mambaの効率的な系列処理という関連はあるが、主目的はロボットの模倣学習の成功率でありLLM推論ではないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2409.02636",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 117
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2410.23882",
+   "identity_tokens": [
+    "arXiv:2410.23882",
+    "https://arxiv.org/abs/2410.23882"
+   ],
+   "title": "In-Context Learned Equalization in Cell-Free Massive MIMO via State-Space Models",
+   "reason": "セルフリー大規模MIMOの等化に状態空間モデル（SSM）のインコンテキスト学習を適用し、トランスフォーマの二次計算量に対し線形の推論複雑度で約8分の1のパラメータと約5分の1のFLOPsで同等性能を示している。推論複雑度の削減という技術的関連は具体的だが、対象は無線通信の等化でありLLMサービングではないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2410.23882",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 118
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2505.17928",
+   "identity_tokens": [
+    "arXiv:2505.17928",
+    "https://arxiv.org/abs/2505.17928"
+   ],
+   "title": "Towards Practical Defect-Focused Automated Code Review",
+   "reason": "大規模オンラインサービスのC++コードベースを対象に、コードスライシングによる文脈抽出や複数役割のLLMフレームワークで欠陥重視の自動コードレビューを実用化する論文である。LLMの利用はレビューコメント生成という応用が主目的で、推論レイテンシやコストの最適化はabstractの中心的な貢献に含まれないため対象外とした。",
+   "source_url": "https://arxiv.org/abs/2505.17928",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 120
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2506.07528",
+   "identity_tokens": [
+    "arXiv:2506.07528",
+    "https://arxiv.org/abs/2506.07528"
+   ],
+   "title": "Coordinating Search-Informed Reasoning and Reasoning-Guided Search in Claim Verification",
+   "reason": "マルチホップな主張検証において、高レベルの推論エージェントと低レベルの検索エージェントを協調させるHARISを強化学習で訓練する論文である。検索と推論の連携は検証精度と解釈可能性の向上が目的であり、LLM推論システムとしての処理効率・スループット改善の機構は示されていないため対象外とした。",
+   "source_url": "https://arxiv.org/abs/2506.07528",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 121
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2507.05714",
+   "identity_tokens": [
+    "arXiv:2507.05714",
+    "https://arxiv.org/abs/2507.05714"
+   ],
+   "title": "HIRAG: Hierarchical-Thought Instruction-Tuning Retrieval-Augmented Generation",
+   "reason": "RAGの生成モデルにフィルタリング・結合・RAG固有推論という階層的能力を階層思考のインストラクションチューニングで獲得させるHIRAGの論文である。対象はRAG回答品質を上げるための学習方法であり、検索や生成の推論コスト、KVキャッシュ等のサービング機構への貢献はabstractにないため対象外とした。",
+   "source_url": "https://arxiv.org/abs/2507.05714",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 122
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.21086",
+   "identity_tokens": [
+    "arXiv:2510.21086",
+    "https://arxiv.org/abs/2510.21086"
+   ],
+   "title": "DictPFL: Efficient and Private Federated Learning on Encrypted Gradients",
+   "reason": "同型暗号で全勾配を保護しながら、辞書とルックアップテーブルへの分解と暗号化配慮型プルーニングで通信量を数百分の一に削減する連合学習DictPFLの論文である。効率化の対象は連合学習の訓練通信と訓練時間であり、定義上学習単独の高速化に当たるため、推論効率化を目的とする本サーベイでは対象外とした。",
+   "source_url": "https://arxiv.org/abs/2510.21086",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 123
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/MCE.2024.3518761",
+   "identity_tokens": [
+    "DOI:10.1109/MCE.2024.3518761",
+    "https://doi.org/10.1109/MCE.2024.3518761"
+   ],
+   "title": "On-Device Generative AI: The Need, Architectures, and Challenges",
+   "reason": "生成AIモデルの計算負荷と低レイテンシ要求を背景に、モデルを小型化してエッジデバイスで動かすオンデバイス生成AIの必要性・アーキテクチャ・課題を、フラッグシップスマートフォンへの拡散モデル実装例などを分析して論じる概説論文である。オンデバイス推論は範囲内だが、abstractからは新規の推論機構というより成功事例と戦略の分析が中心で技術的貢献の具体性が薄いためborderlineとした。",
+   "source_url": "https://doi.org/10.1109/MCE.2024.3518761",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 124
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2104.08523",
+   "identity_tokens": [
+    "arXiv:2104.08523",
+    "https://arxiv.org/abs/2104.08523"
+   ],
+   "title": "Co-BERT: A Context-Aware BERT Retrieval Model Incorporating Local and Query-specific Context",
+   "reason": "BERTベースのテキスト再ランキングにおいて、疑似適合性フィードバックでクエリ・文書表現を較正し文書群を共同でモデル化するCo-BERTの論文である。検索ランキングの精度向上が目的であり、推論処理の高速化やメモリ削減を扱うものではないため対象外とした。",
+   "source_url": "https://arxiv.org/abs/2104.08523",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 125
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2302.10503",
+   "identity_tokens": [
+    "arXiv:2302.10503",
+    "https://arxiv.org/abs/2302.10503"
+   ],
+   "title": "Reusable Slotwise Mechanisms",
+   "reason": "オブジェクトスロット間の通信と再利用可能な機構の動的選択により物体ダイナミクスをモデル化するRSMの論文で、将来状態予測やVQA、行動計画での汎化を評価している。世界モデルの表現学習が主題であり、LLM等の推論実行効率への貢献はabstractに示されていないため対象外とした。",
+   "source_url": "https://arxiv.org/abs/2302.10503",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 126
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2401.16209",
+   "identity_tokens": [
+    "arXiv:2401.16209",
+    "https://arxiv.org/abs/2401.16209"
+   ],
+   "title": "MultiMUC: Multilingual Template Filling on MUC-4",
+   "reason": "古典的なMUC-4テンプレート充填ベンチマークを5言語へ翻訳し注釈を投影した多言語並列コーパスMultiMUCとベースラインを提供するデータセット論文である。情報抽出タスクの評価資源の構築が目的で、推論システムの技術的貢献は含まれないため対象外とした。",
+   "source_url": "https://arxiv.org/abs/2401.16209",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 127
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2407.06841",
+   "identity_tokens": [
+    "arXiv:2407.06841",
+    "https://arxiv.org/abs/2407.06841"
+   ],
+   "title": "HTD-Mamba: Efficient Hyperspectral Target Detection With Pyramid State Space Model",
+   "reason": "ハイパースペクトル目標検出にピラミッド型状態空間モデルを導入し、Mambaでスペクトル系列の長距離依存を線形複雑度でモデル化するHTD-Mambaを提案している。SSMの効率的な系列処理という関連要素はあるが、主目的は地球観測における画素単位の目標検出精度であり、LLM推論への直接貢献ではないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2407.06841",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 128
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2410.08481",
+   "identity_tokens": [
+    "arXiv:2410.08481",
+    "https://arxiv.org/abs/2410.08481"
+   ],
+   "title": "Generation with Dynamic Vocabulary",
+   "reason": "言語モデルの生成において任意のテキストスパンを基本単位として原子的に複数トークンを生成できる動的語彙を導入し、標準的な言語モデルと比べてMAUVEで25%向上しレイテンシを20%削減したとabstractで具体的に示している。プラグアンドプレイに導入できる生成・デコード効率化の直接の技術的貢献が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2410.08481",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 129
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2503.15573",
+   "identity_tokens": [
+    "arXiv:2503.15573",
+    "https://arxiv.org/abs/2503.15573"
+   ],
+   "title": "Task-Specific Data Selection for Instruction Tuning via Monosemantic Neuronal Activations",
+   "reason": "スパースオートエンコーダで単意味的な神経活性化表現を作り、タスク固有のインストラクションチューニング用データ選択を行う論文である。対象は学習データの選定による下流タスク性能の向上であり、推論時の計算やメモリの効率化を扱うものではないため対象外とした。",
+   "source_url": "https://arxiv.org/abs/2503.15573",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 130
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2505.00793",
+   "identity_tokens": [
+    "arXiv:2505.00793",
+    "https://arxiv.org/abs/2505.00793"
+   ],
+   "title": "Scalable Meta-Learning via Mixed-Mode Differentiation",
+   "reason": "勾配ベースのメタ学習における二階微分の計算グラフを混合モード微分で効率化し、メモリを10倍以上、実行時間を最大25%改善するMixFlow-MGの論文である。効率化の対象はメタ学習・ハイパーパラメータ最適化という学習過程そのものであり、学習単独の高速化に当たるため対象外とした。",
+   "source_url": "https://arxiv.org/abs/2505.00793",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 131
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2509.24008",
+   "identity_tokens": [
+    "arXiv:2509.24008",
+    "https://arxiv.org/abs/2509.24008"
+   ],
+   "title": "FrameMind: Frame-Interleaved Video Reasoning via Reinforcement Learning",
+   "reason": "ビデオ理解において固定フレームサンプリングを改め、推論中に必要なフレームやクリップをツールで動的に要求するFrame-Interleaved Chain-of-Thoughtと、その学習のための動的解像度サンプリングを提案している。推論時の視覚情報取得を適応化する点は推論処理と関連するが、主眼はビデオ推論の精度であり計算量削減の具体的評価がabstractで明確でないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2509.24008",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 133
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2007.05572",
+   "identity_tokens": [
+    "arXiv:2007.05572",
+    "https://arxiv.org/abs/2007.05572"
+   ],
+   "title": "Variable Skipping for Autoregressive Range Density Estimation",
+   "reason": "深層自己回帰モデルの範囲密度推定において、クエリの疎構造を利用して不要な変数のサンプリングを省略するvariable skippingにより近似推論を10〜100倍効率化する手法の論文である。自己回帰モデルの推論高速化という技術自体は範囲と関連するが、適用先はデータベースのカーディナリティ推定等でありLLM生成・サービングへの直接貢献ではないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2007.05572",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 136
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2405.14338",
+   "identity_tokens": [
+    "arXiv:2405.14338",
+    "https://arxiv.org/abs/2405.14338"
+   ],
+   "title": "MAMBA4D: Efficient Long-Sequence Point Cloud Video Understanding with Disentangled Spatial-Temporal State Space Models",
+   "reason": "点群ビデオ理解向けに空間と時間を分離した状態空間モデルのバックボーンMAMBA4Dを提案し、長系列ではGPUメモリ87.5%削減と5.36倍の高速化を示している。線形複雑度のSSMによる効率化という関連は具体的だが、対象は点群ビデオの行動認識・セグメンテーションという視覚応用でありLLM推論ではないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2405.14338",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 137
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2405.20649",
+   "identity_tokens": [
+    "arXiv:2405.20649",
+    "https://arxiv.org/abs/2405.20649"
+   ],
+   "title": "Reward-based Input Construction for Cross-document Relation Extraction",
+   "reason": "文書をまたぐ関係抽出において、関係の証拠となる文を強化学習で選択するREICを提案する論文である。長文書からの入力文選択は関係抽出の精度向上が目的であり、事前学習モデルの長さ制約への対処もタスク処理の一環であって、推論システムの効率化機構ではないため対象外とした。",
+   "source_url": "https://arxiv.org/abs/2405.20649",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 138
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2408.02306",
+   "identity_tokens": [
+    "arXiv:2408.02306",
+    "https://arxiv.org/abs/2408.02306"
+   ],
+   "title": "Mixture-of-Noises Enhanced Forgery-Aware Predictor for Multi-Face Manipulation Detection and Localization",
+   "reason": "複数顔の改ざん検出・局在化において、専門家の混合の発想に基づく複数のノイズ抽出器でRGB特徴を強化するMixture-of-Noisesモジュールを提案している。Mixture-of-Expertsに由来する構成要素は使われているが、目的は偽造検出の精度であり条件付き計算による推論効率化の貢献はabstractに示されていないため、関連が薄いborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2408.02306",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 139
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2501.07260",
+   "identity_tokens": [
+    "arXiv:2501.07260",
+    "https://arxiv.org/abs/2501.07260"
+   ],
+   "title": "Skip Mamba Diffusion for Monocular 3D Semantic Scene Completion",
+   "reason": "単眼画像からの3D意味的シーン補完において、潜在空間での拡散生成に長系列を効率的に処理するSkip Mambaデノイザを組み込んだモデルを提案している。Mambaによる効率的な系列処理という要素はあるが、主目的は自動運転向けシーン補完の精度であり、LLM推論システムへの貢献ではないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2501.07260",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T14:45:00+09:00",
+   "last_checked_at": "2026-12-04T14:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 140
+  }
+ ]
+}
