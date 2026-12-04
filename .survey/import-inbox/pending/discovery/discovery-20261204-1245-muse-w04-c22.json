@@ -1,0 +1,426 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261204-w04-c22",
+ "reference_main_sha": "26c8cf6d346ffa8d6f4bebb58c76b629d73c7a94",
+ "record_count": 26,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2504.20630",
+   "identity_tokens": [
+    "arXiv:2504.20630",
+    "https://arxiv.org/abs/2504.20630"
+   ],
+   "title": "ISDrama: Immersive Spatial Drama Generation through Multimodal Prompting",
+   "reason": "没入型空間ドラマの音声生成とデータセット構築が主目的で、Drama-MoEは表現制御用でありLLM推論システムへの技術的貢献は確認できない。",
+   "source_url": "https://arxiv.org/abs/2504.20630",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 131
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2505.19572",
+   "identity_tokens": [
+    "arXiv:2505.19572",
+    "https://arxiv.org/abs/2505.19572"
+   ],
+   "title": "DocMEdit: Towards Document-Level Model Editing",
+   "reason": "文書レベルモデル編集のデータセットと評価指標の提案であり、推論高速化やサービング機構ではなく能力評価に留まる。",
+   "source_url": "https://arxiv.org/abs/2505.19572",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 132
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2507.20454",
+   "identity_tokens": [
+    "arXiv:2507.20454",
+    "https://arxiv.org/abs/2507.20454"
+   ],
+   "title": "Frequency-Aware Autoregressive Modeling for Efficient High-Resolution Image Synthesis",
+   "reason": "SparseVARがnext-scale予測の推論時に低周波トークンを動的に除外し追加学習なしで高解像度段階の計算量を削減する、推論時加速フレームワークである。",
+   "source_url": "https://arxiv.org/abs/2507.20454",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 133
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1088/2632-2153/ad1436",
+   "identity_tokens": [
+    "DOI:10.1088/2632-2153/ad1436",
+    "https://doi.org/10.1088/2632-2153/ad1436"
+   ],
+   "title": "MLGN: multi-scale local-global feature learning network for long-term series forecasting",
+   "reason": "長期時系列予測向けの局所・大域特徴学習ネットワークで、線形複雑度は予測モデルの設計上の性質でありLLM推論基盤とは無関係である。",
+   "source_url": "https://doi.org/10.1088/2632-2153/ad1436",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 134
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ICCV48922.2021.01035",
+   "identity_tokens": [
+    "DOI:10.1109/ICCV48922.2021.01035",
+    "https://doi.org/10.1109/ICCV48922.2021.01035"
+   ],
+   "title": "Poly-NL: Linear Complexity Non-local Layers With 3rd Order Polynomials",
+   "reason": "非局所層の二次複雑度を3次多項式化で線形へ下げる注意機構の効率化だが、対象はCNNの画像特徴層でLLM推論への適用や実測は示されていない。",
+   "source_url": "https://doi.org/10.1109/ICCV48922.2021.01035",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 135
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1145/3627703.3650063",
+   "identity_tokens": [
+    "DOI:10.1145/3627703.3650063",
+    "https://doi.org/10.1145/3627703.3650063"
+   ],
+   "title": "WiseGraph: Optimizing GNN with Joint Workload Partition of Graph and Operations",
+   "reason": "GNNのグラフ分割と演算分割を統合最適化する学習フレームワークであり、推論ではなく学習単独の高速化である。",
+   "source_url": "https://doi.org/10.1145/3627703.3650063",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 136
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2401.01943",
+   "identity_tokens": [
+    "arXiv:2401.01943",
+    "https://arxiv.org/abs/2401.01943"
+   ],
+   "title": "Generalist embedding models are better at short-context clinical semantic search than specialized embedding models",
+   "reason": "ICD-10-CM記述を用いた臨床意味検索で汎用と特化埋め込みモデルを比較した評価研究で、推論システムの提案はない。",
+   "source_url": "https://arxiv.org/abs/2401.01943",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 137
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2407.17792",
+   "identity_tokens": [
+    "arXiv:2407.17792",
+    "https://arxiv.org/abs/2407.17792"
+   ],
+   "title": "Harnessing Temporal Causality for Advanced Temporal Action Detection",
+   "reason": "因果注意と因果Mambaで動画の時間的行動検出精度を上げる応用研究で、検出タスク自体が目的であり推論効率化ではない。",
+   "source_url": "https://arxiv.org/abs/2407.17792",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 139
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2410.02081",
+   "identity_tokens": [
+    "arXiv:2410.02081",
+    "https://arxiv.org/abs/2410.02081"
+   ],
+   "title": "MixLinear: Extreme Low Resource Multivariate Time Series Forecasting with 0.1K Parameters",
+   "reason": "0.1Kパラメータの超軽量モデルは多変量時系列予測専用であり、資源制約下でも予測応用が主目的で汎用推論機構ではない。",
+   "source_url": "https://arxiv.org/abs/2410.02081",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 140
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2502.01719",
+   "identity_tokens": [
+    "arXiv:2502.01719",
+    "https://arxiv.org/abs/2502.01719"
+   ],
+   "title": "MJ-VIDEO: Fine-Grained Benchmarking and Rewarding Video Preferences in Video Generation",
+   "reason": "動画生成の選好ベンチマークとMoE報酬モデルの構築であり、MoEは報酬判定用で推論サービングの専門家並列等の貢献ではない。",
+   "source_url": "https://arxiv.org/abs/2502.01719",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 141
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2504.05810",
+   "identity_tokens": [
+    "arXiv:2504.05810",
+    "https://arxiv.org/abs/2504.05810"
+   ],
+   "title": "PaMi-VDPO: Mitigating Video Hallucinations by Prompt-Aware Multi-Instance Video Preference Learning",
+   "reason": "動画MLLMの幻覚をオンライン選好学習で抑える学習手法であり、推論時の計算削減やデコード機構は扱っていない。",
+   "source_url": "https://arxiv.org/abs/2504.05810",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 142
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2507.09924",
+   "identity_tokens": [
+    "arXiv:2507.09924",
+    "https://arxiv.org/abs/2507.09924"
+   ],
+   "title": "MixLoRA-DSI: Dynamically Expandable Mixture-of-LoRA Experts for Rehearsal-Free Generative Retrieval over Dynamic Corpora",
+   "reason": "LoRA専門家の動的拡張で生成検索索引の更新コストとパラメータ増加を抑えるが、主目的は検索コーパス更新であり推論サービングへの貢献は間接的である。",
+   "source_url": "https://arxiv.org/abs/2507.09924",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 143
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2510.08163",
+   "identity_tokens": [
+    "arXiv:2510.08163",
+    "https://arxiv.org/abs/2510.08163"
+   ],
+   "title": "ARM2: Adaptive Reasoning Model with Vision Understanding and Executable Code",
+   "reason": "長さ配慮の強化学習で推論トークンを70%以上削減する適応推論だが、サービングやデコード機構ではなくモデル学習による出力短縮でありシステム貢献は薄い。",
+   "source_url": "https://arxiv.org/abs/2510.08163",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 144
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2511.17097",
+   "identity_tokens": [
+    "arXiv:2511.17097",
+    "https://arxiv.org/abs/2511.17097"
+   ],
+   "title": "Progress-Think: Semantic Progress Reasoning for Vision-Language Navigation",
+   "reason": "視覚言語ナビゲーションで指示進捗を推論して行動精度を上げる応用研究で、推論効率化を目的としていない。",
+   "source_url": "https://arxiv.org/abs/2511.17097",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 145
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.18653/v1/2024.emnlp-industry.116",
+   "identity_tokens": [
+    "DOI:10.18653/v1/2024.emnlp-industry.116",
+    "https://doi.org/10.18653/v1/2024.emnlp-industry.116"
+   ],
+   "title": "Efficient Answer Retrieval System (EARS): Combining Local DB Search and Web Search for Generative QA",
+   "reason": "ローカルDBとWeb検索を組み合わせた生成QAの実運用検索システムで、ランク付けによる検索有効性向上が中心でありLLM推論自体の高速化機構は示されていない。",
+   "source_url": "https://doi.org/10.18653/v1/2024.emnlp-industry.116",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 147
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:00b39319f2dab85e7e338201a675f8c6dca2dfe8",
+   "identity_tokens": [
+    "SemanticScholar:00b39319f2dab85e7e338201a675f8c6dca2dfe8",
+    "https://www.semanticscholar.org/paper/00b39319f2dab85e7e338201a675f8c6dca2dfe8"
+   ],
+   "title": "Writing-Zero: Bridge the Gap Between Non-verifiable Problems and Verifiable Rewards",
+   "reason": "arXiv版で確認すると創作文章など非検証課題へRLVRを拡張する学習手法であり、推論効率化ではなく文章能力の訓練が目的である。",
+   "source_url": "https://www.semanticscholar.org/paper/00b39319f2dab85e7e338201a675f8c6dca2dfe8",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 148
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2210.00848",
+   "identity_tokens": [
+    "arXiv:2210.00848",
+    "https://arxiv.org/abs/2210.00848"
+   ],
+   "title": "Toward Trustworthy Neural Program Synthesis",
+   "reason": "LLMがサンプルしたプログラムの正しさ確率を推定する手法であり、プログラム合成の信頼性評価であって推論システムではない。",
+   "source_url": "https://arxiv.org/abs/2210.00848",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 149
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2311.08273",
+   "identity_tokens": [
+    "arXiv:2311.08273",
+    "https://arxiv.org/abs/2311.08273"
+   ],
+   "title": "Examining Modularity in Multilingual LMs via Language-Specialized Subnetworks",
+   "reason": "多言語LM内に言語特化サブネットワークが自然に生じるかを訓練データ帰属で分析した研究で、推論機構の提案はない。",
+   "source_url": "https://arxiv.org/abs/2311.08273",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 150
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2408.17394",
+   "identity_tokens": [
+    "arXiv:2408.17394",
+    "https://arxiv.org/abs/2408.17394"
+   ],
+   "title": "Continual learning with the neural tangent ensemble",
+   "reason": "ニューラル接線アンサンブルとして継続学習と破滅的忘却を理論的に解釈する学習理論研究で、推論高速化とは無関係である。",
+   "source_url": "https://arxiv.org/abs/2408.17394",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 151
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2411.19301",
+   "identity_tokens": [
+    "arXiv:2411.19301",
+    "https://arxiv.org/abs/2411.19301"
+   ],
+   "title": "Structured Object Language Modeling (SO-LM): Native Structured Objects Generation Conforming to Complex Schemas with Self-Supervised Denoising",
+   "reason": "複雑なスキーマに適合する構造化オブジェクト生成を自己教師あり学習で訓練する研究で、生成能力が目的であり推論効率化ではない。",
+   "source_url": "https://arxiv.org/abs/2411.19301",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 152
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2503.19851",
+   "identity_tokens": [
+    "arXiv:2503.19851",
+    "https://arxiv.org/abs/2503.19851"
+   ],
+   "title": "Towards Online Multi-Modal Social Interaction Understanding",
+   "reason": "録画動画と多者対話から話者の指示対象をオンラインで同定する社会的相互作用理解の応用研究で、推論基盤の貢献はない。",
+   "source_url": "https://arxiv.org/abs/2503.19851",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 153
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2508.17850",
+   "identity_tokens": [
+    "arXiv:2508.17850",
+    "https://arxiv.org/abs/2508.17850"
+   ],
+   "title": "GEPO: Group Expectation Policy Optimization for Stable Heterogeneous Reinforcement Learning",
+   "reason": "地理的に分散したノードでの強化学習訓練を遅延下で安定化するHeteroRL/GEPOであり、対象は分散学習であって推論ではない。",
+   "source_url": "https://arxiv.org/abs/2508.17850",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 154
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.10052",
+   "identity_tokens": [
+    "arXiv:2510.10052",
+    "https://arxiv.org/abs/2510.10052"
+   ],
+   "title": "Think Twice to See More: Iterative Visual Reasoning in Medical VLMs",
+   "reason": "医療VLMが診断領域を反復的に注目する視覚推論枠組みであり、医療診断応用が主目的で推論システムの効率化ではない。",
+   "source_url": "https://arxiv.org/abs/2510.10052",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 155
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2512.15302",
+   "identity_tokens": [
+    "arXiv:2512.15302",
+    "https://arxiv.org/abs/2512.15302"
+   ],
+   "title": "Towards Proactive Personalization through Profile Customization for Individual Users in Dialogues",
+   "reason": "対話から利用者プロファイルを継続的に推定・更新する個人化エージェントの研究で、推論コストやサービングには触れていない。",
+   "source_url": "https://arxiv.org/abs/2512.15302",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 156
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.18653/v1/2025.acl-long.1080",
+   "identity_tokens": [
+    "DOI:10.18653/v1/2025.acl-long.1080",
+    "https://doi.org/10.18653/v1/2025.acl-long.1080"
+   ],
+   "title": "ProMALex: Progressive Modular Adapters for Multi-Jurisdictional Legal Language Modeling",
+   "reason": "管轄類似度に応じてアダプタを段階的に挿入するパラメータ効率的枠組みだが、主目的は法域別法律言語モデリングへの適応であり推論効率の実測はない。",
+   "source_url": "https://doi.org/10.18653/v1/2025.acl-long.1080",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 159
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.18653/v1/2026.findings-acl.1441",
+   "identity_tokens": [
+    "DOI:10.18653/v1/2026.findings-acl.1441",
+    "https://doi.org/10.18653/v1/2026.findings-acl.1441"
+   ],
+   "title": "Learning Optimal Message Representations for Agentic Communication",
+   "reason": "エージェント間通信の冗長な自然言語に代わるメッセージ表現を学習し効率を維持しつつ性能を上げるが、通信量や推論コストの削減量はabstractで具体化されていない。",
+   "source_url": "https://doi.org/10.18653/v1/2026.findings-acl.1441",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 160
+  }
+ ]
+}

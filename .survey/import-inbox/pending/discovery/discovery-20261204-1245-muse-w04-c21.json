@@ -1,0 +1,394 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261204-w04-c21",
+ "reference_main_sha": "26c8cf6d346ffa8d6f4bebb58c76b629d73c7a94",
+ "record_count": 24,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.18653/v1/2025.naacl-long.8",
+   "identity_tokens": [
+    "DOI:10.18653/v1/2025.naacl-long.8",
+    "https://doi.org/10.18653/v1/2025.naacl-long.8"
+   ],
+   "title": "Instantly Learning Preference Alignment via In-context DPO",
+   "reason": "ICDPOはファインチューニングなしでLLMのデコード過程にinstant scorerを組み込み応答を生成・選択する推論時手法だが、目的は選好整合であり推論効率への貢献は示されていない",
+   "source_url": "https://doi.org/10.18653/v1/2025.naacl-long.8",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 101
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2008.11922",
+   "identity_tokens": [
+    "arXiv:2008.11922",
+    "https://arxiv.org/abs/2008.11922"
+   ],
+   "title": "Time-based Sequence Model for Personalization and Recommendation Systems",
+   "reason": "時間情報を取り込んだTSL attention風の推薦モデルであり、対象はレコメンデーション精度で推論システムへの貢献はない",
+   "source_url": "https://arxiv.org/abs/2008.11922",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 102
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2402.02332",
+   "identity_tokens": [
+    "arXiv:2402.02332",
+    "https://arxiv.org/abs/2402.02332"
+   ],
+   "title": "Minusformer: Improving Time Series Forecasting by Progressively Learning Residuals",
+   "reason": "時系列予測モデルの過学習を残差の段階的学習で抑えるMinusformerの提案であり、予測精度が目的で推論効率化ではない",
+   "source_url": "https://arxiv.org/abs/2402.02332",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 104
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2405.17103",
+   "identity_tokens": [
+    "arXiv:2405.17103",
+    "https://arxiv.org/abs/2405.17103"
+   ],
+   "title": "Empowering Character-level Text Infilling by Eliminating Sub-Tokens",
+   "reason": "FIM-SEは推論時にsub-token予測を避ける行単位フォーマットで文字レベル補完を改善する生成形式の工夫だが、狙いは補完精度であり速度やメモリの効率化ではない",
+   "source_url": "https://arxiv.org/abs/2405.17103",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 105
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2407.11069",
+   "identity_tokens": [
+    "arXiv:2407.11069",
+    "https://arxiv.org/abs/2407.11069"
+   ],
+   "title": "Combining Federated Learning and Control: A Survey",
+   "reason": "連合学習と制御の融合に関するサーベイであり、対象は制御応用の適応性・プライバシーでLLM推論基盤とは無関係である",
+   "source_url": "https://arxiv.org/abs/2407.11069",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 106
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2411.01101",
+   "identity_tokens": [
+    "arXiv:2411.01101",
+    "https://arxiv.org/abs/2411.01101"
+   ],
+   "title": "Self-Consistency Falls Short! The Adverse Effects of Positional Bias on Long-Context Problems",
+   "reason": "長文脈課題でself-consistencyが位置バイアスにより性能を悪化させることを示した分析・評価研究であり、推論システムへの技術的貢献はない",
+   "source_url": "https://arxiv.org/abs/2411.01101",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 107
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2509.01321",
+   "identity_tokens": [
+    "arXiv:2509.01321",
+    "https://arxiv.org/abs/2509.01321"
+   ],
+   "title": "Towards High Data Efficiency in Reinforcement Learning with Verifiable Reward",
+   "reason": "DEPOはRLVR学習のオフライン・オンラインのデータ選択で学習データ効率と学習高速化を狙うもので、推論ではなく学習側の最適化である",
+   "source_url": "https://arxiv.org/abs/2509.01321",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 109
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.06672",
+   "identity_tokens": [
+    "arXiv:2510.06672",
+    "https://arxiv.org/abs/2510.06672"
+   ],
+   "title": "XRPO: Pushing the limits of GRPO with Targeted Exploration and Exploitation",
+   "reason": "XRPOはGRPOの探索・活用を改善する強化学習アルゴリズムであり、LLM推論時の効率ではなく学習アルゴリズムの改良である",
+   "source_url": "https://arxiv.org/abs/2510.06672",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 110
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2511.06593",
+   "identity_tokens": [
+    "arXiv:2511.06593",
+    "https://arxiv.org/abs/2511.06593"
+   ],
+   "title": "Spatial-Frequency Enhanced Mamba for Multi-Modal Image Fusion",
+   "reason": "空間・周波数強調Mambaによるマルチモーダル画像融合の提案であり、画像処理応用が主目的で推論システムの主題ではない",
+   "source_url": "https://arxiv.org/abs/2511.06593",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 111
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1145/3664647.3680648",
+   "identity_tokens": [
+    "DOI:10.1145/3664647.3680648",
+    "https://doi.org/10.1145/3664647.3680648"
+   ],
+   "title": "VmambaSCI: Dynamic Deep Unfolding Network with Mamba for Compressive Spectral Imaging",
+   "reason": "VmambaSCIは圧縮スペクトルイメージングの再構成にMambaを組み込んだ深層展開ネットワークであり、撮像再構成応用で推論効率化ではない",
+   "source_url": "https://doi.org/10.1145/3664647.3680648",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 112
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.48550/arXiv.2212.10561",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2212.10561",
+    "https://doi.org/10.48550/arXiv.2212.10561"
+   ],
+   "title": "Parsel: A Unified Natural Language Framework for Algorithmic Reasoning",
+   "reason": "ParselはLLMの階層的多段推論を自然言語フレームワークで構成しプログラム生成能力を高める手法であり、能力向上が目的で推論システムではない",
+   "source_url": "https://doi.org/10.48550/arXiv.2212.10561",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 113
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2112.04041",
+   "identity_tokens": [
+    "arXiv:2112.04041",
+    "https://arxiv.org/abs/2112.04041"
+   ],
+   "title": "A Transferable Approach for Partitioning Machine Learning Models on Multi-Chip-Modules",
+   "reason": "マルチチップモジュール向けMLコンパイラの分割問題を深層強化学習と制約ソルバで解き、実機BERTでスループットを約6%改善し探索時間も3時間から9分へ短縮しており、モデル分割配置による推論実行性能への直接の貢献が確認できる",
+   "source_url": "https://arxiv.org/abs/2112.04041",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 115
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2306.00088",
+   "identity_tokens": [
+    "arXiv:2306.00088",
+    "https://arxiv.org/abs/2306.00088"
+   ],
+   "title": "Auto-Differentiation of Relational Computations for Very Large Scale Machine Learning",
+   "reason": "関係計算の自動微分を大規模ML向けに relational engine 上で実行する研究であり、対象は学習・解析計算の微分であり推論サービングではない",
+   "source_url": "https://arxiv.org/abs/2306.00088",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 116
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2405.16470",
+   "identity_tokens": [
+    "arXiv:2405.16470",
+    "https://arxiv.org/abs/2405.16470"
+   ],
+   "title": "Image Deraining with Frequency-Enhanced State Space Model",
+   "reason": "周波数強調状態空間モデルによる画像の雨除去（deraining）であり、画像復元応用が主目的で推論システムの主題ではない",
+   "source_url": "https://arxiv.org/abs/2405.16470",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 117
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2501.13567",
+   "identity_tokens": [
+    "arXiv:2501.13567",
+    "https://arxiv.org/abs/2501.13567"
+   ],
+   "title": "K-COMP: Retrieval-Augmented Medical Domain Question Answering With Knowledge-Injected Compressor",
+   "reason": "K-COMPは医療QA向けに検索文書へ知識を注入しながら自己回帰的に圧縮し読解モデルの入力トークンを減らす文脈圧縮だが、主目的は回答精度と幻覚抑制であり推論コスト削減の検証は中心ではない",
+   "source_url": "https://arxiv.org/abs/2501.13567",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 119
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2503.14281",
+   "identity_tokens": [
+    "arXiv:2503.14281",
+    "https://arxiv.org/abs/2503.14281"
+   ],
+   "title": "XOXO: Stealthy Cross-Origin Context Poisoning Attacks against AI Coding Assistants",
+   "reason": "AIコーディング支援へのクロスオリジン文脈汚染攻撃XOXOの提示であり、セキュリティ攻撃の研究で推論効率化とは無関係である",
+   "source_url": "https://arxiv.org/abs/2503.14281",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 120
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2506.06482",
+   "identity_tokens": [
+    "arXiv:2506.06482",
+    "https://arxiv.org/abs/2506.06482"
+   ],
+   "title": "TimeRecipe: A Time-Series Forecasting Recipe via Benchmarking Module Level Effectiveness",
+   "reason": "時系列予測のモジュール単位の有効性をベンチマークするTimeRecipeであり、予測アーキテクチャの比較評価で推論システムではない",
+   "source_url": "https://arxiv.org/abs/2506.06482",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 121
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2507.04736",
+   "identity_tokens": [
+    "arXiv:2507.04736",
+    "https://arxiv.org/abs/2507.04736"
+   ],
+   "title": "ChipSeek: Optimizing Verilog Generation via EDA-Integrated Reinforcement Learning",
+   "reason": "ChipSeekはEDA連携強化学習でVerilog生成の正しさとPPAを最適化する研究であり、対象はRTL生成でLLM推論基盤ではない",
+   "source_url": "https://arxiv.org/abs/2507.04736",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 122
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.18204",
+   "identity_tokens": [
+    "arXiv:2510.18204",
+    "https://arxiv.org/abs/2510.18204"
+   ],
+   "title": "RESCUE: Retrieval Augmented Secure Code Generation",
+   "reason": "RESCUEはセキュリティ知識のRAGで安全なコード生成を行う手法であり、生成コードの脆弱性低減が目的で推論システムへの貢献はない",
+   "source_url": "https://arxiv.org/abs/2510.18204",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 123
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1016/j.inffus.2025.103613",
+   "identity_tokens": [
+    "DOI:10.1016/j.inffus.2025.103613",
+    "https://doi.org/10.1016/j.inffus.2025.103613"
+   ],
+   "title": "CoCoGesture: Towards coherent co-speech 3D gesture generation in the wild",
+   "reason": "CoCoGestureは音声から協調的な3Dジェスチャを生成する拡散モデルと大規模ジェスチャデータセットの研究であり、MoGEもジェスチャ専門家融合で推論効率化とは無関係である",
+   "source_url": "https://doi.org/10.1016/j.inffus.2025.103613",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 124
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.52202/085713-4854",
+   "identity_tokens": [
+    "DOI:10.52202/085713-4854",
+    "https://doi.org/10.52202/085713-4854"
+   ],
+   "title": "SONAR: Long-Range Graph Propagation Through Information Waves",
+   "reason": "SONARは波動方程式に着想を得たGNNアーキテクチャでグラフ上の長距離情報伝播を扱う表現学習研究であり、LLM推論システムの主題ではない",
+   "source_url": "https://doi.org/10.52202/085713-4854",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 125
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2211.11740",
+   "identity_tokens": [
+    "arXiv:2211.11740",
+    "https://arxiv.org/abs/2211.11740"
+   ],
+   "title": "SpeechNet: Weakly Supervised, End-to-End Speech Recognition at Industrial Scale",
+   "reason": "SpeechNetは本番ASRで入力長分布に合わせたCUDAグラフのプールへ番組時クエリをルーティングして推論を高速化し、600%の高速化と1日1,200万クエリの実運用を示しており、サービング実行方式への直接の貢献が確認できる",
+   "source_url": "https://arxiv.org/abs/2211.11740",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 126
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2402.14073",
+   "identity_tokens": [
+    "arXiv:2402.14073",
+    "https://arxiv.org/abs/2402.14073"
+   ],
+   "title": "Improving Language Understanding from Screenshots",
+   "reason": "スクリーンショットを直接処理する言語モデルの画面理解能力を高める研究であり、能力評価・学習が中心で推論システムではない",
+   "source_url": "https://arxiv.org/abs/2402.14073",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 128
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2412.12147",
+   "identity_tokens": [
+    "arXiv:2412.12147",
+    "https://arxiv.org/abs/2412.12147"
+   ],
+   "title": "Meta-Controller: Few-Shot Imitation of Unseen Embodiments and Tasks in Continuous Control",
+   "reason": "Meta-Controllerは未見のロボット形態・タスクへの少数ショット模倣を扱う連続制御の研究であり、推論システムとは無関係である",
+   "source_url": "https://arxiv.org/abs/2412.12147",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T12:45:00+09:00",
+   "last_checked_at": "2026-12-04T12:45:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 130
+  }
+ ]
+}
