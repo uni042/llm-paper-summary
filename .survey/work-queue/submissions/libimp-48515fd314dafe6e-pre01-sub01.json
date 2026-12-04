@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Sawtooth Wavefront Reordering: Enhanced CuTile FlashAttention on NVIDIA GB10",
+      "source_url": "https://arxiv.org/abs/2601.16032",
+      "year": 2026,
+      "published": "2026-01-22",
+      "venue": "GPGPU@ASPLOS",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "High-performance attention kernels are essential for Large Language Models. This paper presents analysis of CuTile-based Flash Attention memory behavior and a technique to improve its cache performance. In particular, our analysis on the NVIDIA GB10 (Grace Blackwell) identifies the main cause of L2 cache miss. Leveraging this insight, we introduce a new programming technique called Sawtooth Wavefront Reordering that reduces L2 misses. We validate it in both CUDA and CuTile, observing 50% or greater reduction in L2 misses and up to 60% increase in throughput on GB10.",
+      "identifiers": [
+        "SemanticScholar:ce6699f744e3d03eb7d7f169aae99389bcb1c5c5"
+      ],
+      "semantic_scholar_id": "ce6699f744e3d03eb7d7f169aae99389bcb1c5c5",
+      "canonical_id": "arXiv:2601.16032",
+      "arxiv_id": "2601.16032",
+      "doi": "10.1145/3818671.3818672",
+      "authors": [
+        "Yifan Zhu",
+        "Yekai Pan",
+        "Chen Ding"
+      ],
+      "priority": 112,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 10,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 112,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 316,
+        "matched_prestigious_venue": "ASPLOS"
+      },
+      "reason": "NVIDIA GB10上でCuTile版FlashAttentionのL2キャッシュミスの主因を特定し、波面リオーダリングによりミスを50%以上削減しスループットを最大60%向上させた注意カーネル最適化である",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "PctoDL: Adaptive GPU Throughput Optimization for Deep Learning Inference with Power Constraints",
+      "source_url": "https://doi.org/10.1145/3805802",
+      "year": 2026,
+      "published": "2026-04-13",
+      "venue": "ACM Transactions on Architecture and Code Optimization (TACO)",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The proliferation of deep learning inference services in power-constrained environments necessitates GPU management strategies that maximize throughput within strict power envelopes. Existing approaches often treat frequency scaling and resource partitioning as orthogonal problems or rely on static hardware assumptions, leading to suboptimal energy efficiency. This article presents PctoDL, a power-aware scheduling system that maximizes aggregate inference throughput by jointly optimizing spatial resource partitioning, batch size, and SM/memory frequency settings. To address the throughput–power tradeoff in power-constrained multi-tenant inference, PctoDL couples resource partitioning with coordinated frequency control under a fixed power cap. It combines a physics-informed iterative greedy partitioning algorithm, a thermodynamic model-predictive controller for runtime frequency regulation, and an online joint optimization mechanism for adaptive refinement. On the NVIDIA RTX 3080 Ti platform, PctoDL improves average throughput over BatchDVFS by 108.41%, with a peak gain of 262.74%. On the NVIDIA A100 platform, it delivers an average gain of 19.74% and a maximum gain of 57.03%. Compared with Morak’s coarse-grained partitioning approach, PctoDL achieves average/peak gains of 79.05%/137.93% on the RTX 3080 Ti and 26.33%/70.21% on the A100.",
+      "identifiers": [
+        "SemanticScholar:4b1ca0560b182546ff7d0b45c120119fd06cc0f3"
+      ],
+      "semantic_scholar_id": "4b1ca0560b182546ff7d0b45c120119fd06cc0f3",
+      "doi": "10.1145/3805802",
+      "canonical_id": "DOI:10.1145/3805802",
+      "authors": [
+        "Meng Hao",
+        "Zikun Wu",
+        "Xue-Yang Tian",
+        "Siyu Yang",
+        "Guotong Guo",
+        "Hong-Wei Yang",
+        "Hui He",
+        "Yi-Ming Wang",
+        "Farui Wang",
+        "De-Sheng Wang",
+        "Wei-Zhe Zhang"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 235,
+        "matched_prestigious_venue": null
+      },
+      "reason": "電力上限の下でGPUの空間分割・バッチサイズ・SM/メモリ周波数を統合最適化し、マルチテナント深層学習推論サービスの総スループットを最大化するスケジューリングシステムPctoDLを提案し、A100等で実測評価している",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "FlowFlash: An Efficient Dataflow Strategy for FlashAttention Execution on Systolic Arrays",
+      "source_url": "https://doi.org/10.1109/LCA.2026.3678312",
+      "year": 2026,
+      "published": "2026-01-01",
+      "venue": "IEEE computer architecture letters",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "To tackle the severe underutilization of systolic arrays in FlashAttention, we propose FlowFlash, a dataflow strategy employing Inter-Block Overlap and Unroll techniques. By fusing three consecutive blocks into a single hardware loop to eliminate pipeline stalls, FlowFlash achieves 85.8% FLOPs/s utilization. This represents a 2.10x–10.14x improvement over state-of-the-art systolic array-based accelerators, while maintaining high area and power efficiency.",
+      "identifiers": [
+        "SemanticScholar:54936697e3fa0d39169e9f79923cd72d5b5c60e5"
+      ],
+      "semantic_scholar_id": "54936697e3fa0d39169e9f79923cd72d5b5c60e5",
+      "doi": "10.1109/LCA.2026.3678312",
+      "canonical_id": "DOI:10.1109/LCA.2026.3678312",
+      "authors": [
+        "Bao-Sen Wang",
+        "Jun-Jie Wang",
+        "Siyu Xiao",
+        "Yang Liu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 337,
+        "matched_prestigious_venue": null
+      },
+      "reason": "シストリックアレイ上でのFlashAttention実行の低利用率に対し、ブロック間オーバーラップとアンロールを組み合わせたデータフローFlowFlashを提案し、85.8%のFLOPs利用率を報告している",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "EchoKV: Self-Corrective KV Cache Eviction via Iterative Query Feedback",
+      "source_url": "https://arxiv.org/abs/2611.05903",
+      "year": 2026,
+      "published": "2026-11-04",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "KV cache eviction is not merely a token-ranking problem: the workspace retained for generating eviction queries also determines the quality of those queries. Consequently, an early workspace error can distort later query observations and reinforce an incorrect final eviction decision, particularly when evidence is dispersed across a long context. We present EchoKV, which discovers and addresses this failure mode with iterative correction. It initializes a feedback-compatible bootstrap workspace using proposals at future decode positions, then uses early decode-generated queries to recover the workspace before the remaining lookahead steps. It uses the same number of workspace forward passes as LAQ while adding a tensor re-scoring operation for workspace repair. On LongBench (16 tasks, Mistral-7B-Instruct-v0.2 and Qwen2.5-7B-Instruct), EchoKV shows notable improvements over LAQ on several tasks requiring dispersed evidence, including multi-hop cross-document QA and long single-document comprehension. Across budgets and backbones, EchoKV selectively improves evidence-intensive tasks while maintaining comparable performance on the remaining LongBench subsets. These results identify query--workspace coupling as a practical failure mode of query-driven KV eviction.",
+      "identifiers": [
+        "SemanticScholar:ea9a0bc6ecf5ad2ce8fd20d3960ca02a3c9b6b3e"
+      ],
+      "semantic_scholar_id": "ea9a0bc6ecf5ad2ce8fd20d3960ca02a3c9b6b3e",
+      "canonical_id": "arXiv:2611.05903",
+      "arxiv_id": "2611.05903",
+      "authors": [
+        "Jian-Kun Zou",
+        "Tong-Tong Yuan"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 30,
+        "matched_prestigious_venue": null
+      },
+      "reason": "デコード中に生成されるクエリのフィードバックでKVキャッシュ退避用ワークスペースを反復修正するEchoKVを提案し、LongBenchの証拠分散型タスクで既存手法LAQを改善している",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "OverlapAdvisor: Modeling and Adapting Computation-Communication Overlap for Distributed MoE Serving",
+      "source_url": "https://arxiv.org/abs/2611.11857",
+      "year": 2026,
+      "published": "2026-11-09",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Mixture-of-Experts (MoE) inference with expert parallelism (EP) relies on All-to-All communication, making computation-communication overlap strategies critical for achieving high performance. However, no strategy is universally optimal. Across 103 production configurations, varying input lengths, and four hardware platforms, we observe that the fastest strategy shifts based on model shape, EP degree, input length, and hardware. Since no strategy dominates more than 80.6% of configurations, configuration-aware selection is necessary. In this work, we propose OverlapAdvisor, which models overlap stages using two granularities to capture computation-communication dependencies. OverlapAdvisor builds a unified performance model, accounting for deviations from peak compute, memory, and communication performance across workloads and hardware. This model enables launch-time, configuration-aware strategy selection within two serving engines. We conduct experiments on four MoE models (30B-235B) against three baselines, utilizing SGLang and vLLM. At the kernel level, OverlapAdvisor achieves 1.16x average and 1.59x maximum speedups, with a prediction MAPE of 3.3%-15.9%. In SGLang and vLLM, it improves end-to-end throughput up to 31.7%. Its granularity-guided optimizations further achieve median speedups of 1.10x for DeepEP-v1 and 1.22x for FlashMoE.",
+      "identifiers": [
+        "SemanticScholar:dc56f7f52552d75fd79d771aefc4fccb6061c93d"
+      ],
+      "semantic_scholar_id": "dc56f7f52552d75fd79d771aefc4fccb6061c93d",
+      "canonical_id": "arXiv:2611.11857",
+      "arxiv_id": "2611.11857",
+      "authors": [
+        "Chu-Tong Ding",
+        "Kai-Xuan Zhang",
+        "Lu-Ping Wang",
+        "Shi-You Qian",
+        "Jian Cao",
+        "Cheng-Huan Huang",
+        "Guo-Dong Yang",
+        "Li-Ping Zhang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 25,
+        "matched_prestigious_venue": null
+      },
+      "reason": "専門家並列MoEサービングにおける計算・通信オーバーラップ戦略を性能モデルで起動時に選択するOverlapAdvisorをSGLangとvLLMに実装し、カーネル単位とエンドツーエンド双方でスループット改善を実測している",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-48515fd314da",
+    "round": "libimp-48515fd314dafe6e-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 8,
+    "round_submission_count": 2,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-48515fd314dafe6e-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-48515fd314dafe6e-pre01.json",
+    "receipt": "sha256:4952c731dcc8fdc099cfecb6698234f18d03e8ef14472b0c8efb9c70f783e543"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-48515fd314da",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

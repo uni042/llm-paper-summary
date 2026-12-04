@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Entropy-Guided Loop: Achieving Reasoning through Uncertainty-Aware Generation",
+      "source_url": "https://arxiv.org/abs/2509.00079",
+      "year": 2025,
+      "published": "2025-08-26",
+      "venue": "arXiv.org",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Reasoning models often outperform smaller models but at 3--5$\\times$ higher cost and added latency. We present entropy-guided refinement: a lightweight, test-time loop that uses token-level uncertainty to trigger a single, targeted refinement pass. We extract logprobs, compute Shannon entropy on top-$k$ alternatives, and apply a simple OR-logic trigger over perplexity, maximum token entropy, and low-confidence-token count. Unlike approaches that use entropy only for measurement or decoding, we pass a compact uncertainty report (tokens, confidences, alternatives, context) back to the model to guide corrective edits. On representative technical queries across reasoning, mathematics, and code generation tasks, a small model with our loop approaches 95\\% of a reference reasoning model's quality at approximately one-third of the cost. The method achieves selective refinement on ~31\\% of responses while improving accuracy by 16 percentage points over single-pass inference. We demonstrate that this uncertainty-aware loop provides an effective middle ground between single-pass inference and expensive reasoning chains, making it practical for production deployments where both quality and cost matter.",
+      "identifiers": [
+        "SemanticScholar:3312ba9f6f08341a6dd4fab564db92cd587ad58f"
+      ],
+      "semantic_scholar_id": "3312ba9f6f08341a6dd4fab564db92cd587ad58f",
+      "canonical_id": "arXiv:2509.00079",
+      "arxiv_id": "2509.00079",
+      "doi": "10.5281/zenodo.16955206",
+      "authors": [
+        "Andrew Correa",
+        "Ana C. H. de Matos"
+      ],
+      "priority": 2,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 2,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 465,
+        "matched_prestigious_venue": null
+      },
+      "reason": "トークンレベルのエントロピー等の不確実性指標で再生成をトリガーするテスト時推論ループを提案し、小規模モデルで推論モデルの品質の約95%を約3分の1のコストで達成するなど、生成時のコストと品質を制御する推論手法として具体的な貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-ea755e0ae3e9",
+    "round": "libimp-ea755e0ae3e917ec-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-ea755e0ae3e917ec-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-ea755e0ae3e917ec-pre01.json",
+    "receipt": "sha256:41ee8b43161e68b6679d035b0d762200f0b1e1a95c7ccc3c7cf8e11190cd7432"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-ea755e0ae3e9",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

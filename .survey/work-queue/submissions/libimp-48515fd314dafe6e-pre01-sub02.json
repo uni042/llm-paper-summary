@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Fewer Expert Transfers Without Changing Routing: Expert Eviction for MoE Offloading",
+      "source_url": "https://arxiv.org/abs/2611.15842",
+      "year": 2026,
+      "published": "2026-11-11",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "A mixture-of-experts (MoE) language model uses only a few experts per token, so a server can keep most expert weights in CPU memory and copy an expert to the GPU when the router requests it. Recent methods train the router to keep the same experts for several tokens, and treat fewer routing switches as a proxy for fewer copies. We measure the trade-off directly, in a harness that performs and times real CPU-to-GPU copies for OLMoE-1B-7B. On an L40S GPU, every tested policy that holds an expert set fixed and decodes faster than the least-recently-used (LRU) cache increases next-token loss by at least 0.067 nats. A change that leaves every routing decision intact does better: when the cache must evict an expert, evict the one whose next use lies farthest in the future. This rule copies 2.1x fewer experts than LRU at no loss in quality and is within 3.5% of the fewest copies possible. It needs future requests; the next sixteen tokens of demand recover 96% of its reduction, whereas a rule based on counts of past requests recovers 27%.",
+      "identifiers": [
+        "SemanticScholar:a3928717815c9644dcebdd4ca52586334b254855"
+      ],
+      "semantic_scholar_id": "a3928717815c9644dcebdd4ca52586334b254855",
+      "canonical_id": "arXiv:2611.15842",
+      "arxiv_id": "2611.15842",
+      "authors": [
+        "Pierre-Luc Bacon",
+        "Diego Calanzone",
+        "Jean-Maxime Larouche"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 23,
+        "matched_prestigious_venue": null
+      },
+      "reason": "MoEオフロード時のエキスパート転送について、ルーティングを変えず次回使用時刻に基づく退避規則でLRU比2.1倍の転送削減を、実コピーを計測するハーネスで品質劣化なく示した研究である",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Enabling Distributed Cooperative Full-Size LLM Inference With Tensor Parallelism Across Heterogeneous Edge Devices",
+      "source_url": "https://doi.org/10.1109/TC.2026.3733643",
+      "year": 2026,
+      "published": "2026-12-01",
+      "venue": "IEEE transactions on computers",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language models (LLMs) are increasingly penetrating various fields, enhancing a wide range of tasks and services. Enabling edge devices for LLM inference can benefit real-time applications for end users. However, resource limitations and heterogeneity over edge devices hinder the deployment of the full-size LLM. In this paper, we propose a novel LLM inference system in edge environments, facilitating cooperative inference across low-profile edge devices. The system incorporates tensor parallelism technologies across heterogeneous devices, addressing challenges related to limited resources and asynchronous operations in such scenarios. We formulate the problem as a convex integer optimization problem to determine optimal partition strategies. We propose solutions with theoretical bounds on the optimal value. We conduct extensive experiments with real edge devices and large-scale numerical simulations to assess the performance of the proposed solutions. Results from experiments and simulations demonstrate that our approach achieves efficient model partitioning and up to 0.65 seconds per token for full-size model inference performance in edge environments.",
+      "identifiers": [
+        "SemanticScholar:45793a25922ee51dfaa37e87e95ae5a7eb64bf75"
+      ],
+      "semantic_scholar_id": "45793a25922ee51dfaa37e87e95ae5a7eb64bf75",
+      "doi": "10.1109/TC.2026.3733643",
+      "canonical_id": "DOI:10.1109/TC.2026.3733643",
+      "authors": [
+        "Yao-Dong Huang",
+        "Wei-Xuan Peng",
+        "Yi Guo",
+        "Lin Zhu",
+        "Lai-Zhong Cui"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      },
+      "reason": "異種エッジデバイス群にテンソル並列を適用しフルサイズLLMの協調推論を実現するシステムで、分割戦略を凸整数最適化として定式化し理論的上限と実機評価（0.65秒/token）を示しており、分散LLM推論への直接貢献が確認できる",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Latency-Aware LLM Deployment over Edge Networks",
+      "source_url": "https://doi.org/10.1109/GLOBECOM59602.2025.11432267",
+      "year": 2025,
+      "published": "2025-12-08",
+      "venue": "Global Communications Conference",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The growing size and complexity of Large Language Models (LLMs) pose major challenges for deployment in edge environments with limited computational and communication resources. To address this, we propose a novel distributed framework for allocating LLM layers across heterogeneous edge nodes. By modeling the problem as a two-sided matching game, where layers and nodes rank each other based on processing delay and inter-node transmission latency, our approach achieves stable and low-latency allocations without centralized coordination. In particular, we first design a lightweight matching algorithm that accounts for pipeline dependencies and mitigates idle periods during sequential inference. We then extend the proposed framework to support multi-tenant scenarios, where multiple LLMs compete for shared edge resources. Extensive simulations show that our approach achieves up to a 10% reduction in inference latency compared to the Kolkata Game baseline. We also validate the proposed framework with a real-world testbed based on LLaMA-7B under realistic conditions.",
+      "identifiers": [
+        "SemanticScholar:9978c81977ec7a21654ad0b25746df4b765751d9"
+      ],
+      "semantic_scholar_id": "9978c81977ec7a21654ad0b25746df4b765751d9",
+      "doi": "10.1109/GLOBECOM59602.2025.11432267",
+      "canonical_id": "DOI:10.1109/GLOBECOM59602.2025.11432267",
+      "authors": [
+        "Benedetta Picano",
+        "D. Hoang",
+        "Diep N. Nguyen"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 361,
+        "matched_prestigious_venue": null
+      },
+      "reason": "LLMの層を異種エッジノードへ二側マッチングゲームで割り当て逐次推論の遊休期間を抑える分散配置フレームワークを提案し、LLaMA-7Bの実機テストベッドで検証している",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-48515fd314da",
+    "round": "libimp-48515fd314dafe6e-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 8,
+    "round_submission_count": 2,
+    "round_submission_index": 2,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-48515fd314dafe6e-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-48515fd314dafe6e-pre01.json",
+    "receipt": "sha256:4952c731dcc8fdc099cfecb6698234f18d03e8ef14472b0c8efb9c70f783e543"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-48515fd314da",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

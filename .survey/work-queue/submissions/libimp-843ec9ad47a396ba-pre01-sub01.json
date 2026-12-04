@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "The RoyalFlush System for the WMT 2022 Efficiency Task",
+      "source_url": "https://arxiv.org/abs/2212.01543",
+      "year": 2022,
+      "published": "2022-12-03",
+      "venue": "Conference on Machine Translation",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "This paper describes the submission of the RoyalFlush neural machine translation system for the WMT 2022 translation efficiency task. Unlike the commonly used autoregressive translation system, we adopted a two-stage translation paradigm called Hybrid Regression Translation (HRT) to combine the advantages of autoregressive and non-autoregressive translation. Specifically, HRT first autoregressively generates a discontinuous sequence (e.g., make a prediction every k tokens, k1) and then fills in all previously skipped tokens at once in a non-autoregressive manner. Thus, we can easily trade off the translation quality and speed by adjusting k. In addition, by integrating other modeling techniques (e.g., sequence-level knowledge distillation and deep-encoder-shallow-decoder layer allocation strategy) and a mass of engineering efforts, HRT improves 80% inference speed and achieves equivalent translation performance with the same-capacity AT counterpart. Our fastest system reaches 6k+ words/second on the GPU latency setting, estimated to be about 3.1x faster than the last year’s winner.",
+      "identifiers": [
+        "SemanticScholar:ea19c251ac419ba2c0215da1b83f8dcca1724b57"
+      ],
+      "semantic_scholar_id": "ea19c251ac419ba2c0215da1b83f8dcca1724b57",
+      "canonical_id": "arXiv:2212.01543",
+      "arxiv_id": "2212.01543",
+      "doi": "10.48550/arXiv.2212.01543",
+      "authors": [
+        "Bo Qin",
+        "Aixin Jia",
+        "Qiang Wang",
+        "Jian Lu",
+        "Shu-Qin Pan",
+        "Haibo Wang",
+        "Ming Chen"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 1462,
+        "matched_prestigious_venue": null
+      },
+      "reason": "WMT 2022効率タスク向けに、自己回帰生成と非自己回帰生成を組み合わせたHybrid Regression Translationで翻訳推論速度を80%改善し、深いエンコーダ・浅いデコーダ配分等の工夫と併せて速度と品質のトレードオフを調整可能にした、デコード方式そのものへの直接貢献である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Efficient Title Reranker for Fast and Improved Knowledge-Intense NLP",
+      "source_url": "https://arxiv.org/abs/2312.12430",
+      "year": 2023,
+      "published": "2023-12-19",
+      "venue": "arXiv.org",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "In recent RAG approaches, rerankers play a pivotal role in refining retrieval accuracy with the ability of revealing logical relations for each pair of query and text. However, existing rerankers are required to repeatedly encode the query and a large number of long retrieved text. This results in high computational costs and limits the number of retrieved text, hindering accuracy. As a remedy of the problem, we introduce the Efficient Title Reranker via Broadcasting Query Encoder, a novel technique for title reranking that achieves a 20x-40x speedup over the vanilla passage reranker. Furthermore, we introduce Sigmoid Trick, a novel loss function customized for title reranking. Combining both techniques, we empirically validated their effectiveness, achieving state-of-the-art results on all four datasets we experimented with from the KILT knowledge benchmark.",
+      "identifiers": [
+        "SemanticScholar:e749ed82c7afcd71fae25ec5b2850ccf43ccf8f4"
+      ],
+      "semantic_scholar_id": "e749ed82c7afcd71fae25ec5b2850ccf43ccf8f4",
+      "canonical_id": "arXiv:2312.12430",
+      "arxiv_id": "2312.12430",
+      "doi": "10.48550/arXiv.2312.12430",
+      "authors": [
+        "Zi-Yi Chen",
+        "Heyi Tao",
+        "Daqian Zuo",
+        "Ji-Ze Jiang",
+        "Jun Yang",
+        "Yu-Xiang Wei"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 1081,
+        "matched_prestigious_venue": null
+      },
+      "reason": "RAG向けタイトル再ランキングで、クエリ符号化をブロードキャストする方式により通常のパッセージ再ランカー比20〜40倍の高速化を達成した、検索パイプラインの推論コスト削減への直接の技術的貢献である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Control-R: Towards controllable test-time scaling",
+      "source_url": "https://arxiv.org/abs/2506.00189",
+      "year": 2025,
+      "published": "2025-05-30",
+      "venue": "arXiv.org",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "This paper target in addressing the challenges of underthinking and overthinking in long chain-of-thought (CoT) reasoning for Large Reasoning Models (LRMs) by introducing Reasoning Control Fields (RCF)--a novel test-time approach that injects structured control signals to guide reasoning from a tree search perspective. RCF enables models to adjust reasoning effort according to given control conditions when solving complex tasks. Additionally, we present the Control-R-4K dataset, which consists of challenging problems annotated with detailed reasoning processes and corresponding control fields. To further enhance reasoning control, we propose a Conditional Distillation Finetuning (CDF) method, which trains model--particularly Control-R-32B--to effectively adjust reasoning effort during test time. Experimental results on benchmarks such as AIME2024 and MATH500 demonstrate that our approach achieves state-of-the-art performance at the 32B scale while enabling a controllable Long CoT reasoning process (L-CoT). Overall, this work introduces an effective paradigm for controllable test-time scaling reasoning.",
+      "identifiers": [
+        "SemanticScholar:de56d79df8e328643853d5ed11c6dc368d85f4a1"
+      ],
+      "semantic_scholar_id": "de56d79df8e328643853d5ed11c6dc368d85f4a1",
+      "canonical_id": "arXiv:2506.00189",
+      "arxiv_id": "2506.00189",
+      "doi": "10.48550/arXiv.2506.00189",
+      "authors": [
+        "Di Zhang",
+        "Weida Wang",
+        "Junxian Li",
+        "Xun-Zhi Wang",
+        "Jia-Tong Li",
+        "Jianbo Wu",
+        "Jing-Di Lei",
+        "Hao-Nan He",
+        "Peng Ye",
+        "Shu-Fei Zhang",
+        "Wan-Li Ouyang",
+        "Yu-Qiang Li",
+        "Dong-Zhan Zhou"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 553,
+        "matched_prestigious_venue": null
+      },
+      "reason": "大規模推論モデルのテスト時スケーリングにおける過少・過剰思考を抑えるため、推論制御フィールド（RCF）を注入してテスト時に推論量を条件に応じて調整する手法と条件付き蒸留ファインチューニングを提案しており、推論時計算の制御への直接貢献である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-843ec9ad47a3",
+    "round": "libimp-843ec9ad47a396ba-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 3,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-843ec9ad47a396ba-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-843ec9ad47a396ba-pre01.json",
+    "receipt": "sha256:8f08a25d8682d47e27c6089305d34c241400db75c5cf6d386e9829b2b5da84d3"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-843ec9ad47a3",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
