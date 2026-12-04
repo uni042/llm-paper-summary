@@ -1,0 +1,771 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-764916cab1baea6a-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-764916cab1ba",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1109/iccwamtip72078.2026.11769217",
+    "DOI:10.1145/3770743.3803947",
+    "DOI:10.1145/3799682.3841041",
+    "DOI:10.1145/3843179.3858056",
+    "DOI:10.18653/2026.findings-emnlp.1793",
+    "arXiv:2611.05894",
+    "arXiv:2611.06138",
+    "arXiv:2611.13188"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 8,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "2f1aaf00fb43a4cf4c141db650b4151c911a6990",
+  "raw_search_result_count": 8,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 8,
+  "provider_progress": {
+    "requested_count": 8,
+    "status_counts": {
+      "allowed": 8,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-04T12:36:45.540107+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1109/iccwamtip72078.2026.11769217",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1145/3770743.3803947",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1145/3799682.3841041",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1145/3843179.3858056",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.18653/2026.findings-emnlp.1793",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.05894",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.06138",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.13188",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "RECAP: Context-Aware Prediction Recycling with Request-Local and Persistent Memories for Multimodal Speculative Decoding",
+      "source_url": "https://arxiv.org/abs/2611.05894",
+      "year": 2026,
+      "published": "2026-11-04",
+      "venue": null,
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Recycling a target model's own predictions offers a training-free source of proposals for speculative decoding. In vision-language models, however, existing recycling indexes predictions by the last token alone, conflating predictions computed under different images and prefixes; we find that such reuse fails most often at image-sensitive decoding states. Longer keys reduce this aliasing but match fewer states. We introduce \\method, which stores target predictions under one-, two-, and three-token keys: contextual memories live only for the current request and are thus implicitly conditioned on its image, while token-level memory persists across requests to retain coverage. At each lookup, entropy-confidence weighting fuses the retrieved predictions according to their key specificity and concentration. Best-first search composes the fused transitions into a candidate tree, supplemented by suffix-matched continuations, and one target pass verifies the tree under greedy decoding. Without training or an auxiliary draft model, \\method\\ achieves mean speedups over autoregressive decoding of $1.66\\speed$ and $1.56\\speed$ across seven single-turn benchmarks on Qwen2.5-VL-7B and LLaVA-1.6-7B, exceeding the strongest training-free baseline, Token Recycling ($1.51\\speed$ and $1.37\\speed$). Our implementation is available in https://github.com/Senmo996/RECAP-official-code.",
+      "identifiers": [
+        "SemanticScholar:1c12b516b3a9df017e977ac517e1cbcbea5a242d"
+      ],
+      "semantic_scholar_id": "1c12b516b3a9df017e977ac517e1cbcbea5a242d",
+      "canonical_id": "arXiv:2611.05894",
+      "arxiv_id": "2611.05894",
+      "authors": [
+        "He Zhu",
+        "Da-Yan Wu",
+        "Xin-Ze Liu",
+        "Peng Fu",
+        "Zheng Lin",
+        "Wei-Ping Wang"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 30,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "ConsistKV: Layer Adaptive KV Cache Compression via Cross Layer Consensus",
+      "source_url": "https://doi.org/10.18653/2026.findings-emnlp.1793",
+      "year": 2026,
+      "published": null,
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": ". Abstract As LLMs process increasingly long contexts, the KV cache has become a major source of memory and bandwidth overhead during inference. Existing methods compress the KV cache by preserving attention sinks, recent to-kens, or layer-local important tokens, but they rarely exploit how token importance is shared and specialized across layers. In this paper, we introduce ConsistKV, an adaptive KV cache compression method that exploits consensus in token importance across layers. For each layer, ConsistKV aggregates importance scores from neighboring layers to identify shared contextual anchors, while using residual local importance to preserve tokens that are salient to the current layer. It further estimates the cache demand of each layer from disagreement between layers and importance dispersion, enabling adaptive budget allocation under a fixed global cache budget. Experiments on LongBench show that ConsistKV achieves the highest average performance among evaluated KV cache compression baselines under the same cache budget.",
+      "identifiers": [
+        "SemanticScholar:909cda3b5483946c10ea30083e9fde547444221b"
+      ],
+      "semantic_scholar_id": "909cda3b5483946c10ea30083e9fde547444221b",
+      "doi": "10.18653/2026.findings-emnlp.1793",
+      "canonical_id": "DOI:10.18653/2026.findings-emnlp.1793",
+      "authors": [
+        "Dong Xu",
+        "Kai-Qi Qian",
+        "Wei-Jie Shi",
+        "Feng-Lei Jin",
+        "Jia-Jie Xu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 10,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 156,
+        "matched_prestigious_venue": "Empirical Methods in Natural Language Processing"
+      }
+    },
+    {
+      "title": "Throughput-Oriented Speculative Decoding via Intra-Device Parallelism",
+      "source_url": "https://doi.org/10.1145/3770743.3803947",
+      "year": 2026,
+      "published": "2026-07-26",
+      "venue": "Design Automation Conference",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large Language Model (LLM) serving is crucial for applications like chatbots and code assistants, yet its implementation remains bottlenecked by low hardware utilization. Speculative decoding improves effective throughput, but still suffers from suboptimal resource partitioning. We introduce SmoothSpec, a speculative decoding system designed to maximize serving throughput by fully leveraging intra-device parallelism. SmoothSpec deploys draft and target models with the same parallelism configurations but allocates asymmetric compute resources at runtime. We design a novel scheduling strategy that dynamically adjusts both the draft parameters for the next step and the resource allocation ratio between the two models, based on the generation quality of draft tokens. We implement SmoothSpec on a single-node LLM serving system and demonstrate its effectiveness across diverse workloads.",
+      "identifiers": [
+        "SemanticScholar:e0dfe061def2c89390ce0b6dac4cc95b9465c88f"
+      ],
+      "semantic_scholar_id": "e0dfe061def2c89390ce0b6dac4cc95b9465c88f",
+      "doi": "10.1145/3770743.3803947",
+      "canonical_id": "DOI:10.1145/3770743.3803947",
+      "authors": [
+        "Ze-Hua Li",
+        "Zi-Jian Zhu",
+        "Zhan-Hong Tan",
+        "Fei Ren",
+        "Kai-Sheng Ma"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 131,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "A Survey of KV Cache Quantization for Efficient Long-Context Large Language Model Inference",
+      "source_url": "https://doi.org/10.1109/ICCWAMTIP72078.2026.11769217",
+      "year": 2026,
+      "published": "2026-09-01",
+      "venue": "2026 23rd International Computer Conference on Wavelet Active Media Technology and Information Processing (ICCWAMTIP)",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "As large language model context windows grow from 4K to 128K tokens and beyond, the key-value (KV) cache can become a major memory bottleneck in long-context inference and may consume hundreds of gigabytes during autoregressive decoding [1–3]. Unlike static model weights, KV states are input-dependent activations with distinct properties: keys and values exhibit different sensitivity to quantization error, rotary position embedding (RoPE) alters channel statistics, outliers are common, and errors may accumulate over long generation traces [2–4]. This survey organizes the rapidly growing KV cache quantization literature along seven non-mutually-exclusive design dimensions: scalar formats and bit-widths, K/V granularity and asymmetry, RoPE-aware transformations, error compensation and critical-state preservation, adaptive mixed precision, vector quantization, and fused serving-system co-design [5–8]. We review over twenty representative methods and compare their design choices, accuracy-memory trade-offs, and deployment implications. Finally, we identify open challenges and outline practical paths toward reliable ultra-low-bit long-context inference.",
+      "identifiers": [
+        "SemanticScholar:940a29605f8ac82aa4532246bae97045f57c4e57"
+      ],
+      "semantic_scholar_id": "940a29605f8ac82aa4532246bae97045f57c4e57",
+      "doi": "10.1109/ICCWAMTIP72078.2026.11769217",
+      "canonical_id": "DOI:10.1109/ICCWAMTIP72078.2026.11769217",
+      "authors": [
+        "Zhi-Yi Liu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 94,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "KVGuard: A KV Cache Safety Checker for LLM Serving Systems",
+      "source_url": "https://arxiv.org/abs/2611.06138",
+      "year": 2026,
+      "published": "2026-11-04",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Modern LLM serving systems manage the KV cache through PagedAttention, a custom GPU allocator that partitions a single CUDA-allocated region into fixed-size physical blocks and maps each request to those blocks through a CPU-built block table. This block-based design exposes a previously unstudied class of memory safety bugs in the KV cache, including double-free, use-after-free, out-of-bounds access, uninitialized read, and permission violation, which silently corrupt outputs or break request isolation without ever crashing the system. Existing memory sanitizers cannot detect them, because they reason about CUDA-level addresses rather than KV cache blocks, requests, and block tables, and their redzone- and quarantine-based designs do not fit the scarce GPU memory budget of LLM serving. This paper presents KVGuard, the first systematic memory-safety abstraction for KV cache management in LLM serving systems. KVGuard maintains a compact shadow block for each physical KV block, recording per-request permission and per-entry initialization, and uses this metadata to perform five safety checks across the PagedAttention workflow, spanning CPU allocation, block table construction and translation, and GPU-side block table lookup and KV entry access. Each check fires at the boundary that introduced the violation, enabling early detection during development rather than reporting downstream output corruption many requests later. A prototype of KVGuard on vLLM and SGLang covers all 29 historical real-world KV cache safety bugs collected from the two systems'patch histories. KVGuard further found 8 previously unknown safety violations while reporting no false positives. It adds 3.0% and 7.4% geomean TPOT overhead on Qwen 2.5 14B on vLLM and SGLang and at most 0.11% of the KV cache in memory overhead, two orders of magnitude below NVIDIA Compute Sanitizer on the same workloads.",
+      "identifiers": [
+        "SemanticScholar:00e0d4b60bb2fcc90861bd77b27e47963e010604"
+      ],
+      "semantic_scholar_id": "00e0d4b60bb2fcc90861bd77b27e47963e010604",
+      "canonical_id": "arXiv:2611.06138",
+      "arxiv_id": "2611.06138",
+      "authors": [
+        "Jonguk Cheong",
+        "Myungbin Hwang",
+        "Eulgyu Kim",
+        "Byoungyoung Lee"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 30,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "LSH-KV: Efficient KV Cache Retrieval for Long-Context LLM Inference via Locality-Sensitive Hashing",
+      "source_url": "https://doi.org/10.1145/3799682.3841041",
+      "year": 2026,
+      "published": "2026-11-06",
+      "venue": "Proceedings of the 35th ACM International Conference on Information and Knowledge Management",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "As large language models increasingly support long-context inference, the computation and memory access overhead of attention and KV caches have become critical bottlenecks for inference latency and system scalability. Existing approaches mitigate these costs through KV cache dropping, approximate attention, or system-level optimizations, but often incur non-trivial trade-offs between efficiency, accuracy, and implementation complexity. In this work, we propose LSH-KV, a coarse-to-fine KV retrieval framework for efficient long-context LLM inference. LSH-KV uses locality-sensitive hashing (LSH) as a lightweight, training-free coarse partitioning layer for similarity-preserving organization of global KV entries. Within each hash bucket, LSH-KV further uses product quantization with offline-precomputed codebooks for efficient approximate similarity estimation, followed by exact re-ranking to preserve attention accuracy. To further improve system efficiency, LSH-KV introduces a score-aware block-level cache management strategy that aligns KV movement between CPU and GPU with retrieval relevance. Experimental results on long-context benchmarks demonstrate that LSH-KV significantly reduces end-to-end inference latency while preserving generation quality, even when selective attention is performed using only a fraction of the input tokens. These results show that LSH-KV enables scalable, robust, and accurate inference under long-context settings. The code is available at https://github.com/HarryFunn/lsh-kv.",
+      "identifiers": [
+        "SemanticScholar:862e0f80a319cbf8319e2f0a24ed53e69305f7a5"
+      ],
+      "semantic_scholar_id": "862e0f80a319cbf8319e2f0a24ed53e69305f7a5",
+      "doi": "10.1145/3799682.3841041",
+      "canonical_id": "DOI:10.1145/3799682.3841041",
+      "authors": [
+        "Hao-Huan Feng",
+        "Shi-Yu Yang",
+        "Yuxuan Lu",
+        "Guo-Jie Ma",
+        "Dian Ouyang",
+        "Ya-Ping Liu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 28,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "One-Sided Expert-Parallel All-to-All for Mixture-of-Experts Inference over NVLink",
+      "source_url": "https://arxiv.org/abs/2611.13188",
+      "year": 2026,
+      "published": "2026-11-09",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Expert parallelism (EP) shards the experts of a Mixture-of-Experts (MoE) layer across GPUs, so every MoE layer requires two all-to-all communications, namely dispatch and combine. Compared with training, inference processes relatively few tokens per GPU at a time, and at small batch sizes fixed costs that do not grow with the number of tokens, rather than data movement, dominate the latency. We present NVLinkOneSided, a one-sided EP all-to-all for GPUs within a single NVLink domain. Each source rank pushes its tokens, without first exchanging metadata, into rank-major buffers on the target GPUs, and the grouped GEMMs read them in place instead of from a per-expert copy. We provide two protocols for the synchronization that the communication requires, namely Fence and Sentinel, for high-throughput and low-latency scenarios respectively. On Blackwell GPUs, NVLinkOneSided completes dispatch and combine 1.2-3.0$\\times$ faster than DeepEP, with the largest speedups at small batch sizes. The resulting MoE layer is up to 2.4$\\times$ faster than DeepEP with DeepGEMM. It even outperforms the fused DeepGEMM MegaMoE at up to 128 tokens per GPU, making it still competitive for decoding. We expose NVLinkOneSided through a modular interface, so that it is agnostic to the activation quantization format, decoupled from the MoE compute backend and easy to integrate into inference frameworks.",
+      "identifiers": [
+        "SemanticScholar:77915b86d095d084e706a35c65f32f8e257e67ce"
+      ],
+      "semantic_scholar_id": "77915b86d095d084e706a35c65f32f8e257e67ce",
+      "canonical_id": "arXiv:2611.13188",
+      "arxiv_id": "2611.13188",
+      "authors": [
+        "Bo-Qiang Li",
+        "Chuan Zhang",
+        "Or Biri",
+        "Anthony Chang",
+        "A. Korzh",
+        "Noam Duvdevani",
+        "Xing-Fei Xi",
+        "D. Stokes",
+        "Zheng Chen",
+        "Ludwig Schneider",
+        "Artem Polyakov",
+        "Julien Demouth",
+        "Chandler Zhou"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 25,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "PRISM: Predictive KV Cache Discovery for Agentic LLM Serving at Internet Scale",
+      "source_url": "https://doi.org/10.1145/3843179.3858056",
+      "year": 2026,
+      "published": "2026-12-06",
+      "venue": "Proceedings of the ACM CoNEXT 2026 Student Workshop",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Agentic large language model (LLM) workflows share prompt pre-fixes, enabling key-value (KV) cache reuse to avoid repeated prefill. Eviction or execution away from existing state can limit reuse. PRISM combines distributed cache discovery, workflow prediction, and cost-aware preparation and forwarding to prepare prefixes before demand. Compared with the strongest evaluated baseline, PRISM reduces P99 time to first token by 43.8% on a three-region GPU testbed and 79.9% in a 16-region simulation.",
+      "identifiers": [
+        "SemanticScholar:04a4ea8b5f93c78a9abd6d7ce6fffa8fbf60df5c"
+      ],
+      "semantic_scholar_id": "04a4ea8b5f93c78a9abd6d7ce6fffa8fbf60df5c",
+      "doi": "10.1145/3843179.3858056",
+      "canonical_id": "DOI:10.1145/3843179.3858056",
+      "authors": [
+        "Adhvay Iyer",
+        "Naman Khurana",
+        "Claire Shao",
+        "Kathan Thai",
+        "Aarush Rachakonda",
+        "Shi-Yi Ling",
+        "Chen Qian"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": -2,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2611.05894",
+      "identity_tokens": [
+        "id:SemanticScholar:1c12b516b3a9df017e977ac517e1cbcbea5a242d",
+        "id:arXiv:2611.05894",
+        "title:recap contextaware prediction recycling with requestlocal and persistent memories for multimodal speculative decoding",
+        "url:https://arxiv.org/abs/2611.05894"
+      ],
+      "record": {
+        "title": "RECAP: Context-Aware Prediction Recycling with Request-Local and Persistent Memories for Multimodal Speculative Decoding",
+        "source_url": "https://arxiv.org/abs/2611.05894",
+        "year": 2026,
+        "published": "2026-11-04",
+        "venue": null,
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Recycling a target model's own predictions offers a training-free source of proposals for speculative decoding. In vision-language models, however, existing recycling indexes predictions by the last token alone, conflating predictions computed under different images and prefixes; we find that such reuse fails most often at image-sensitive decoding states. Longer keys reduce this aliasing but match fewer states. We introduce \\method, which stores target predictions under one-, two-, and three-token keys: contextual memories live only for the current request and are thus implicitly conditioned on its image, while token-level memory persists across requests to retain coverage. At each lookup, entropy-confidence weighting fuses the retrieved predictions according to their key specificity and concentration. Best-first search composes the fused transitions into a candidate tree, supplemented by suffix-matched continuations, and one target pass verifies the tree under greedy decoding. Without training or an auxiliary draft model, \\method\\ achieves mean speedups over autoregressive decoding of $1.66\\speed$ and $1.56\\speed$ across seven single-turn benchmarks on Qwen2.5-VL-7B and LLaVA-1.6-7B, exceeding the strongest training-free baseline, Token Recycling ($1.51\\speed$ and $1.37\\speed$). Our implementation is available in https://github.com/Senmo996/RECAP-official-code.",
+        "identifiers": [
+          "SemanticScholar:1c12b516b3a9df017e977ac517e1cbcbea5a242d"
+        ],
+        "semantic_scholar_id": "1c12b516b3a9df017e977ac517e1cbcbea5a242d",
+        "canonical_id": "arXiv:2611.05894",
+        "arxiv_id": "2611.05894",
+        "authors": [
+          "He Zhu",
+          "Da-Yan Wu",
+          "Xin-Ze Liu",
+          "Peng Fu",
+          "Zheng Lin",
+          "Wei-Ping Wang"
+        ],
+        "priority": 101,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 101,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 30,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.18653/2026.findings-emnlp.1793",
+      "identity_tokens": [
+        "id:DOI:10.18653/2026.findings-emnlp.1793",
+        "id:SemanticScholar:909cda3b5483946c10ea30083e9fde547444221b",
+        "title:consistkv layer adaptive kv cache compression via cross layer consensus",
+        "url:https://doi.org/10.18653/2026.findings-emnlp.1793"
+      ],
+      "record": {
+        "title": "ConsistKV: Layer Adaptive KV Cache Compression via Cross Layer Consensus",
+        "source_url": "https://doi.org/10.18653/2026.findings-emnlp.1793",
+        "year": 2026,
+        "published": null,
+        "venue": "Conference on Empirical Methods in Natural Language Processing",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": ". Abstract As LLMs process increasingly long contexts, the KV cache has become a major source of memory and bandwidth overhead during inference. Existing methods compress the KV cache by preserving attention sinks, recent to-kens, or layer-local important tokens, but they rarely exploit how token importance is shared and specialized across layers. In this paper, we introduce ConsistKV, an adaptive KV cache compression method that exploits consensus in token importance across layers. For each layer, ConsistKV aggregates importance scores from neighboring layers to identify shared contextual anchors, while using residual local importance to preserve tokens that are salient to the current layer. It further estimates the cache demand of each layer from disagreement between layers and importance dispersion, enabling adaptive budget allocation under a fixed global cache budget. Experiments on LongBench show that ConsistKV achieves the highest average performance among evaluated KV cache compression baselines under the same cache budget.",
+        "identifiers": [
+          "SemanticScholar:909cda3b5483946c10ea30083e9fde547444221b"
+        ],
+        "semantic_scholar_id": "909cda3b5483946c10ea30083e9fde547444221b",
+        "doi": "10.18653/2026.findings-emnlp.1793",
+        "canonical_id": "DOI:10.18653/2026.findings-emnlp.1793",
+        "authors": [
+          "Dong Xu",
+          "Kai-Qi Qian",
+          "Wei-Jie Shi",
+          "Feng-Lei Jin",
+          "Jia-Jie Xu"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 10,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 156,
+          "matched_prestigious_venue": "Empirical Methods in Natural Language Processing"
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1145/3770743.3803947",
+      "identity_tokens": [
+        "id:DOI:10.1145/3770743.3803947",
+        "id:SemanticScholar:e0dfe061def2c89390ce0b6dac4cc95b9465c88f",
+        "title:throughputoriented speculative decoding via intradevice parallelism",
+        "url:https://doi.org/10.1145/3770743.3803947"
+      ],
+      "record": {
+        "title": "Throughput-Oriented Speculative Decoding via Intra-Device Parallelism",
+        "source_url": "https://doi.org/10.1145/3770743.3803947",
+        "year": 2026,
+        "published": "2026-07-26",
+        "venue": "Design Automation Conference",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Large Language Model (LLM) serving is crucial for applications like chatbots and code assistants, yet its implementation remains bottlenecked by low hardware utilization. Speculative decoding improves effective throughput, but still suffers from suboptimal resource partitioning. We introduce SmoothSpec, a speculative decoding system designed to maximize serving throughput by fully leveraging intra-device parallelism. SmoothSpec deploys draft and target models with the same parallelism configurations but allocates asymmetric compute resources at runtime. We design a novel scheduling strategy that dynamically adjusts both the draft parameters for the next step and the resource allocation ratio between the two models, based on the generation quality of draft tokens. We implement SmoothSpec on a single-node LLM serving system and demonstrate its effectiveness across diverse workloads.",
+        "identifiers": [
+          "SemanticScholar:e0dfe061def2c89390ce0b6dac4cc95b9465c88f"
+        ],
+        "semantic_scholar_id": "e0dfe061def2c89390ce0b6dac4cc95b9465c88f",
+        "doi": "10.1145/3770743.3803947",
+        "canonical_id": "DOI:10.1145/3770743.3803947",
+        "authors": [
+          "Ze-Hua Li",
+          "Zi-Jian Zhu",
+          "Zhan-Hong Tan",
+          "Fei Ren",
+          "Kai-Sheng Ma"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 131,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/iccwamtip72078.2026.11769217",
+      "identity_tokens": [
+        "id:DOI:10.1109/iccwamtip72078.2026.11769217",
+        "id:SemanticScholar:940a29605f8ac82aa4532246bae97045f57c4e57",
+        "title:a survey of kv cache quantization for efficient longcontext large language model inference",
+        "url:https://doi.org/10.1109/ICCWAMTIP72078.2026.11769217"
+      ],
+      "record": {
+        "title": "A Survey of KV Cache Quantization for Efficient Long-Context Large Language Model Inference",
+        "source_url": "https://doi.org/10.1109/ICCWAMTIP72078.2026.11769217",
+        "year": 2026,
+        "published": "2026-09-01",
+        "venue": "2026 23rd International Computer Conference on Wavelet Active Media Technology and Information Processing (ICCWAMTIP)",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "As large language model context windows grow from 4K to 128K tokens and beyond, the key-value (KV) cache can become a major memory bottleneck in long-context inference and may consume hundreds of gigabytes during autoregressive decoding [1–3]. Unlike static model weights, KV states are input-dependent activations with distinct properties: keys and values exhibit different sensitivity to quantization error, rotary position embedding (RoPE) alters channel statistics, outliers are common, and errors may accumulate over long generation traces [2–4]. This survey organizes the rapidly growing KV cache quantization literature along seven non-mutually-exclusive design dimensions: scalar formats and bit-widths, K/V granularity and asymmetry, RoPE-aware transformations, error compensation and critical-state preservation, adaptive mixed precision, vector quantization, and fused serving-system co-design [5–8]. We review over twenty representative methods and compare their design choices, accuracy-memory trade-offs, and deployment implications. Finally, we identify open challenges and outline practical paths toward reliable ultra-low-bit long-context inference.",
+        "identifiers": [
+          "SemanticScholar:940a29605f8ac82aa4532246bae97045f57c4e57"
+        ],
+        "semantic_scholar_id": "940a29605f8ac82aa4532246bae97045f57c4e57",
+        "doi": "10.1109/ICCWAMTIP72078.2026.11769217",
+        "canonical_id": "DOI:10.1109/ICCWAMTIP72078.2026.11769217",
+        "authors": [
+          "Zhi-Yi Liu"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 94,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.06138",
+      "identity_tokens": [
+        "id:SemanticScholar:00e0d4b60bb2fcc90861bd77b27e47963e010604",
+        "id:arXiv:2611.06138",
+        "title:kvguard a kv cache safety checker for llm serving systems",
+        "url:https://arxiv.org/abs/2611.06138"
+      ],
+      "record": {
+        "title": "KVGuard: A KV Cache Safety Checker for LLM Serving Systems",
+        "source_url": "https://arxiv.org/abs/2611.06138",
+        "year": 2026,
+        "published": "2026-11-04",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Modern LLM serving systems manage the KV cache through PagedAttention, a custom GPU allocator that partitions a single CUDA-allocated region into fixed-size physical blocks and maps each request to those blocks through a CPU-built block table. This block-based design exposes a previously unstudied class of memory safety bugs in the KV cache, including double-free, use-after-free, out-of-bounds access, uninitialized read, and permission violation, which silently corrupt outputs or break request isolation without ever crashing the system. Existing memory sanitizers cannot detect them, because they reason about CUDA-level addresses rather than KV cache blocks, requests, and block tables, and their redzone- and quarantine-based designs do not fit the scarce GPU memory budget of LLM serving. This paper presents KVGuard, the first systematic memory-safety abstraction for KV cache management in LLM serving systems. KVGuard maintains a compact shadow block for each physical KV block, recording per-request permission and per-entry initialization, and uses this metadata to perform five safety checks across the PagedAttention workflow, spanning CPU allocation, block table construction and translation, and GPU-side block table lookup and KV entry access. Each check fires at the boundary that introduced the violation, enabling early detection during development rather than reporting downstream output corruption many requests later. A prototype of KVGuard on vLLM and SGLang covers all 29 historical real-world KV cache safety bugs collected from the two systems'patch histories. KVGuard further found 8 previously unknown safety violations while reporting no false positives. It adds 3.0% and 7.4% geomean TPOT overhead on Qwen 2.5 14B on vLLM and SGLang and at most 0.11% of the KV cache in memory overhead, two orders of magnitude below NVIDIA Compute Sanitizer on the same workloads.",
+        "identifiers": [
+          "SemanticScholar:00e0d4b60bb2fcc90861bd77b27e47963e010604"
+        ],
+        "semantic_scholar_id": "00e0d4b60bb2fcc90861bd77b27e47963e010604",
+        "canonical_id": "arXiv:2611.06138",
+        "arxiv_id": "2611.06138",
+        "authors": [
+          "Jonguk Cheong",
+          "Myungbin Hwang",
+          "Eulgyu Kim",
+          "Byoungyoung Lee"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 30,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1145/3799682.3841041",
+      "identity_tokens": [
+        "id:DOI:10.1145/3799682.3841041",
+        "id:SemanticScholar:862e0f80a319cbf8319e2f0a24ed53e69305f7a5",
+        "title:lshkv efficient kv cache retrieval for longcontext llm inference via localitysensitive hashing",
+        "url:https://doi.org/10.1145/3799682.3841041"
+      ],
+      "record": {
+        "title": "LSH-KV: Efficient KV Cache Retrieval for Long-Context LLM Inference via Locality-Sensitive Hashing",
+        "source_url": "https://doi.org/10.1145/3799682.3841041",
+        "year": 2026,
+        "published": "2026-11-06",
+        "venue": "Proceedings of the 35th ACM International Conference on Information and Knowledge Management",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "As large language models increasingly support long-context inference, the computation and memory access overhead of attention and KV caches have become critical bottlenecks for inference latency and system scalability. Existing approaches mitigate these costs through KV cache dropping, approximate attention, or system-level optimizations, but often incur non-trivial trade-offs between efficiency, accuracy, and implementation complexity. In this work, we propose LSH-KV, a coarse-to-fine KV retrieval framework for efficient long-context LLM inference. LSH-KV uses locality-sensitive hashing (LSH) as a lightweight, training-free coarse partitioning layer for similarity-preserving organization of global KV entries. Within each hash bucket, LSH-KV further uses product quantization with offline-precomputed codebooks for efficient approximate similarity estimation, followed by exact re-ranking to preserve attention accuracy. To further improve system efficiency, LSH-KV introduces a score-aware block-level cache management strategy that aligns KV movement between CPU and GPU with retrieval relevance. Experimental results on long-context benchmarks demonstrate that LSH-KV significantly reduces end-to-end inference latency while preserving generation quality, even when selective attention is performed using only a fraction of the input tokens. These results show that LSH-KV enables scalable, robust, and accurate inference under long-context settings. The code is available at https://github.com/HarryFunn/lsh-kv.",
+        "identifiers": [
+          "SemanticScholar:862e0f80a319cbf8319e2f0a24ed53e69305f7a5"
+        ],
+        "semantic_scholar_id": "862e0f80a319cbf8319e2f0a24ed53e69305f7a5",
+        "doi": "10.1145/3799682.3841041",
+        "canonical_id": "DOI:10.1145/3799682.3841041",
+        "authors": [
+          "Hao-Huan Feng",
+          "Shi-Yu Yang",
+          "Yuxuan Lu",
+          "Guo-Jie Ma",
+          "Dian Ouyang",
+          "Ya-Ping Liu"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 28,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.13188",
+      "identity_tokens": [
+        "id:SemanticScholar:77915b86d095d084e706a35c65f32f8e257e67ce",
+        "id:arXiv:2611.13188",
+        "title:onesided expertparallel alltoall for mixtureofexperts inference over nvlink",
+        "url:https://arxiv.org/abs/2611.13188"
+      ],
+      "record": {
+        "title": "One-Sided Expert-Parallel All-to-All for Mixture-of-Experts Inference over NVLink",
+        "source_url": "https://arxiv.org/abs/2611.13188",
+        "year": 2026,
+        "published": "2026-11-09",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Expert parallelism (EP) shards the experts of a Mixture-of-Experts (MoE) layer across GPUs, so every MoE layer requires two all-to-all communications, namely dispatch and combine. Compared with training, inference processes relatively few tokens per GPU at a time, and at small batch sizes fixed costs that do not grow with the number of tokens, rather than data movement, dominate the latency. We present NVLinkOneSided, a one-sided EP all-to-all for GPUs within a single NVLink domain. Each source rank pushes its tokens, without first exchanging metadata, into rank-major buffers on the target GPUs, and the grouped GEMMs read them in place instead of from a per-expert copy. We provide two protocols for the synchronization that the communication requires, namely Fence and Sentinel, for high-throughput and low-latency scenarios respectively. On Blackwell GPUs, NVLinkOneSided completes dispatch and combine 1.2-3.0$\\times$ faster than DeepEP, with the largest speedups at small batch sizes. The resulting MoE layer is up to 2.4$\\times$ faster than DeepEP with DeepGEMM. It even outperforms the fused DeepGEMM MegaMoE at up to 128 tokens per GPU, making it still competitive for decoding. We expose NVLinkOneSided through a modular interface, so that it is agnostic to the activation quantization format, decoupled from the MoE compute backend and easy to integrate into inference frameworks.",
+        "identifiers": [
+          "SemanticScholar:77915b86d095d084e706a35c65f32f8e257e67ce"
+        ],
+        "semantic_scholar_id": "77915b86d095d084e706a35c65f32f8e257e67ce",
+        "canonical_id": "arXiv:2611.13188",
+        "arxiv_id": "2611.13188",
+        "authors": [
+          "Bo-Qiang Li",
+          "Chuan Zhang",
+          "Or Biri",
+          "Anthony Chang",
+          "A. Korzh",
+          "Noam Duvdevani",
+          "Xing-Fei Xi",
+          "D. Stokes",
+          "Zheng Chen",
+          "Ludwig Schneider",
+          "Artem Polyakov",
+          "Julien Demouth",
+          "Chandler Zhou"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 25,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1145/3843179.3858056",
+      "identity_tokens": [
+        "id:DOI:10.1145/3843179.3858056",
+        "id:SemanticScholar:04a4ea8b5f93c78a9abd6d7ce6fffa8fbf60df5c",
+        "title:prism predictive kv cache discovery for agentic llm serving at internet scale",
+        "url:https://doi.org/10.1145/3843179.3858056"
+      ],
+      "record": {
+        "title": "PRISM: Predictive KV Cache Discovery for Agentic LLM Serving at Internet Scale",
+        "source_url": "https://doi.org/10.1145/3843179.3858056",
+        "year": 2026,
+        "published": "2026-12-06",
+        "venue": "Proceedings of the ACM CoNEXT 2026 Student Workshop",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Agentic large language model (LLM) workflows share prompt pre-fixes, enabling key-value (KV) cache reuse to avoid repeated prefill. Eviction or execution away from existing state can limit reuse. PRISM combines distributed cache discovery, workflow prediction, and cost-aware preparation and forwarding to prepare prefixes before demand. Compared with the strongest evaluated baseline, PRISM reduces P99 time to first token by 43.8% on a three-region GPU testbed and 79.9% in a 16-region simulation.",
+        "identifiers": [
+          "SemanticScholar:04a4ea8b5f93c78a9abd6d7ce6fffa8fbf60df5c"
+        ],
+        "semantic_scholar_id": "04a4ea8b5f93c78a9abd6d7ce6fffa8fbf60df5c",
+        "doi": "10.1145/3843179.3858056",
+        "canonical_id": "DOI:10.1145/3843179.3858056",
+        "authors": [
+          "Adhvay Iyer",
+          "Naman Khurana",
+          "Claire Shao",
+          "Kathan Thai",
+          "Aarush Rachakonda",
+          "Shi-Yi Ling",
+          "Chen Qian"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": -2,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:689697efdda740b994f3a00e536ac640e0eb4a7215e50208167aadc7708532d9",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

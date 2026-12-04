@@ -1,0 +1,490 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-b173d1b8a1173487-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-b173d1b8a117",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1016/j.neucom.2026.135315",
+    "DOI:10.1109/imcom69009.2026.11360798",
+    "DOI:10.1145/3731599.3767403",
+    "DOI:10.1145/3828523.3857064",
+    "arXiv:2611.05991"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 5,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "2f1aaf00fb43a4cf4c141db650b4151c911a6990",
+  "raw_search_result_count": 5,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 5,
+  "provider_progress": {
+    "requested_count": 5,
+    "status_counts": {
+      "allowed": 5,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-04T12:36:51.838877+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1016/j.neucom.2026.135315",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1109/imcom69009.2026.11360798",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1145/3731599.3767403",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1145/3828523.3857064",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.05991",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Video Language Model Inference Offloading in Cloud-Edge Collaboration: A Decoupled Approach",
+      "source_url": "https://doi.org/10.1109/IMCOM69009.2026.11360798",
+      "year": 2026,
+      "published": "2026-01-04",
+      "venue": "International Conference on Ubiquitous Information Management and Communication",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Recent advances in large language models (LLMs) have extended their capabilities to the visual domain, enabling the understanding of images, videos, and cross-modal content. Unlike traditional LLMs, video language models (VLMs) require not only textual prompts but also the transmission of large-scale video data for inference. Due to their intensive computational and storage demands, these models are typically deployed on cloud servers. However, uploading raw video streams to the cloud incurs substantial transmission latency, which severely limits their applicability in real-time scenarios. To address this challenge, we propose a decoupled parallelism approach for cloud-edge collaborative inference of VLMs. Specifically, we decouple the VLM into a multimodal encoder and a large language model. The video encoder is deployed on edge devices located close to users, while only compact semantic tensors are transmitted to the cloud for subsequent LLM inference. To further optimize communication efficiency, we introduce a redundancy reduction algorithm that eliminates semantically similar frames, substantially shrinking the tensor size while preserving essential spatiotemporal information. We evaluate our framework on the widely used Ultra Video Group (UAG) video dataset, which provides high-quality video sequences suitable for benchmarking real-time video processing systems. Experimental results on benchmark video-language tasks show that our method reduces transmission volume by up to 75 % and achieves nearly a twofold reduction in end-to-end latency compared to cloudonly processing. Importantly, the semantic fidelity of generated responses remains consistently above 90 %, confirming that the proposed framework effectively balances efficiency and accuracy for real-time VLM applications.",
+      "identifiers": [
+        "SemanticScholar:c6deb2b5afdff470afc20c33a1577fb81f0b0469"
+      ],
+      "semantic_scholar_id": "c6deb2b5afdff470afc20c33a1577fb81f0b0469",
+      "doi": "10.1109/IMCOM69009.2026.11360798",
+      "canonical_id": "DOI:10.1109/IMCOM69009.2026.11360798",
+      "authors": [
+        "Xingyu Yuan",
+        "He Li"
+      ],
+      "priority": 102,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 102,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 334,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "A Controlled Experimental Evaluation of Configuration and Cache Architecture in LLM Serving Engines",
+      "source_url": "https://arxiv.org/abs/2611.05991",
+      "year": 2026,
+      "published": "2026-11-04",
+      "venue": null,
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Multi-agent LLM applications repeat most of their prompt tokens across requests, and serving engines reuse the cached state of shared prefixes. vLLM and SGLang reuse it at different granularities, and benchmarks of their default deployments report large performance gaps, usually credited to the cache. Such comparisons rarely control for other configuration differences. One of them, whether a long prompt is prefilled in chunks, is set by each engine's defaults from the hardware and the release, and it confounds the comparison. We built a reproducible testbed on Kubernetes and a seeded multi-agent workload generator, and compared the two engines under vendor defaults and with chunked prefill matched. SGLang's configuration is the same in both arms, which makes it an internal control across independently provisioned deployments. Under defaults, vLLM's median time to first token is up to 64x SGLang's. Matching one setting removes 78% of the capacity gap where that gap is largest and 30 to 67% of the latency gap. Near saturation the remaining latency gap reflects queue growth. A fluid queue model driven only by a 4.4% throughput shortfall reproduces it, and shows that such a gap scales with the length of the benchmark run. What survives matching is a tail-latency advantage of 2.4 to 6.4x at equal throughput, consistent with cache-aware ordering of waiting requests. We derive six recommendations for comparing serving engines.",
+      "identifiers": [
+        "SemanticScholar:763ead9d8446a74e4151ec0037122ee49ba4fb70"
+      ],
+      "semantic_scholar_id": "763ead9d8446a74e4151ec0037122ee49ba4fb70",
+      "canonical_id": "arXiv:2611.05991",
+      "arxiv_id": "2611.05991",
+      "authors": [
+        "Muhammad Faizan Anwar",
+        "Sina Keshvadi"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 30,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "BVSR: BitVector-sum representation for distribution-aware LLM weight quantization",
+      "source_url": "https://doi.org/10.1016/j.neucom.2026.135315",
+      "year": 2026,
+      "published": "2026-10-01",
+      "venue": "Neurocomputing",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": null,
+      "identifiers": [
+        "SemanticScholar:d6f754971195dd3e974abba7b6d1e1e9a10e99f8"
+      ],
+      "semantic_scholar_id": "d6f754971195dd3e974abba7b6d1e1e9a10e99f8",
+      "doi": "10.1016/j.neucom.2026.135315",
+      "canonical_id": "DOI:10.1016/j.neucom.2026.135315",
+      "authors": [
+        "Wonjun Bang",
+        "Jongseok Park",
+        "Hong Yu",
+        "Sanghyun Han",
+        "Kyungmin Bin",
+        "Kyunghan Lee"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 64,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "MoE-Lego: A Plane-Grained System for Dynamic-Precision MoE Offloading",
+      "source_url": "https://doi.org/10.1145/3828523.3857064",
+      "year": 2026,
+      "published": "2026-11-14",
+      "venue": "Proceedings of the 2026 ACM SIGOPS Annual Technical Conference",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Multi-precision inference balances serving efficiency and model quality for large MoE LLMs under limited memory. However, changing expert precision at runtime exposes a fundamental tradeoff in existing systems: they either waste GPU memory by storing multiple precision replicas, or incur high I/O overhead by reloading whole expert tensors. Thus, achieving both dynamic precision and efficient execution remains an open challenge. We present MoE-Lego, an end-to-end MoE inference system that uses bitplane representation as the substrate for dynamic multi-precision execution. MoE-Lego first constructs a single nested bitplane artifact with routing-aligned calibration, so all supported precisions share the same base planes. Its runtime scheduler changes precision by moving, retaining, and demoting only the required bitplanes, making the I/O cost approximately proportional to the bit-width delta instead of the full expert size. Its GPU executor treats target precision as an execution dimension: it builds precision buckets for routed FFN work and computes each bucket with grouped bitplane kernels, avoiding fragmented per-expert computation. Across Qwen1.5-MoE, Qwen3-MoE, and Phi-3.5-MoE on A100 and RTX 4090, MoE-Lego achieves geometric-mean speedups of 3.72 × for prefill and 2.83 × for decode over the baselines, while preserving near-16-bit model quality. An additional evaluation on Jetson Orin demonstrates its applicability to SSD-backed expert offloading.",
+      "identifiers": [
+        "SemanticScholar:a33c695e612c9e26da2c1e1e9d1522b159b1b8b3"
+      ],
+      "semantic_scholar_id": "a33c695e612c9e26da2c1e1e9d1522b159b1b8b3",
+      "doi": "10.1145/3828523.3857064",
+      "canonical_id": "DOI:10.1145/3828523.3857064",
+      "authors": [
+        "Hao Wei",
+        "Xiao-Feng Hou",
+        "Wen-Feng Wang",
+        "Cheng Xu",
+        "Jia-Cheng Liu",
+        "Chao Li",
+        "Min-Yi Guo"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 20,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Frameworks for Large Language Model Serving in HPC Environments",
+      "source_url": "https://doi.org/10.1145/3731599.3767403",
+      "year": 2025,
+      "published": "2025-11-15",
+      "venue": "SC25-W: Workshops of the International Conference for High Performance Computing, Networking, Storage and Analysis",
+      "citation_count": 3,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "We introduce open-source frameworks for deploying and running large language models (LLMs) within high-performance computing (HPC) environments. One such framework, AI-Flux, targets high-throughput batch inference, enabling users to submit LLM requests in an OpenAI-compatible format as traditional HPC jobs. Another framework is based on Ray Serve and it provides dynamic, on-demand allocation of HPC resources for interactive LLM serving via APIs, supporting applications such as chatbots and AI agents. The third framework, Illinois Chat, is a production-grade, always-on platform for real-time interaction, that relies on a dedicated GPU server for model inference. These frameworks are designed to abstract away underlying computer system complexities, allowing researchers to request and utilize GPU resources for model inference without manual environment setup. We describe these systems and report LLM-specific performance metrics. Results demonstrate that the proposed frameworks enable scalable and resource-efficient LLM serving across both batch and interactive workloads in support of a diverse user needs.CCS Concepts• Computing methodologies → Knowledge representation and reasoning; • Information system → Specialized information retrieval; • Computer systems organization → Neural networks.",
+      "identifiers": [
+        "SemanticScholar:8f1d796342f09b32e4b3b2b1fea3661c70ade611"
+      ],
+      "semantic_scholar_id": "8f1d796342f09b32e4b3b2b1fea3661c70ade611",
+      "doi": "10.1145/3731599.3767403",
+      "canonical_id": "DOI:10.1145/3731599.3767403",
+      "authors": [
+        "Rohan Marwaha",
+        "Qinren Zhou",
+        "Kastan Day",
+        "Asmita Dabholkar",
+        "Volodymyr V. Kindratenko"
+      ],
+      "priority": 3,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 3,
+        "citation_count": 3,
+        "total": 3,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 384,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:DOI:10.1109/imcom69009.2026.11360798",
+      "identity_tokens": [
+        "id:DOI:10.1109/imcom69009.2026.11360798",
+        "id:SemanticScholar:c6deb2b5afdff470afc20c33a1577fb81f0b0469",
+        "title:video language model inference offloading in cloudedge collaboration a decoupled approach",
+        "url:https://doi.org/10.1109/IMCOM69009.2026.11360798"
+      ],
+      "record": {
+        "title": "Video Language Model Inference Offloading in Cloud-Edge Collaboration: A Decoupled Approach",
+        "source_url": "https://doi.org/10.1109/IMCOM69009.2026.11360798",
+        "year": 2026,
+        "published": "2026-01-04",
+        "venue": "International Conference on Ubiquitous Information Management and Communication",
+        "citation_count": 2,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Recent advances in large language models (LLMs) have extended their capabilities to the visual domain, enabling the understanding of images, videos, and cross-modal content. Unlike traditional LLMs, video language models (VLMs) require not only textual prompts but also the transmission of large-scale video data for inference. Due to their intensive computational and storage demands, these models are typically deployed on cloud servers. However, uploading raw video streams to the cloud incurs substantial transmission latency, which severely limits their applicability in real-time scenarios. To address this challenge, we propose a decoupled parallelism approach for cloud-edge collaborative inference of VLMs. Specifically, we decouple the VLM into a multimodal encoder and a large language model. The video encoder is deployed on edge devices located close to users, while only compact semantic tensors are transmitted to the cloud for subsequent LLM inference. To further optimize communication efficiency, we introduce a redundancy reduction algorithm that eliminates semantically similar frames, substantially shrinking the tensor size while preserving essential spatiotemporal information. We evaluate our framework on the widely used Ultra Video Group (UAG) video dataset, which provides high-quality video sequences suitable for benchmarking real-time video processing systems. Experimental results on benchmark video-language tasks show that our method reduces transmission volume by up to 75 % and achieves nearly a twofold reduction in end-to-end latency compared to cloudonly processing. Importantly, the semantic fidelity of generated responses remains consistently above 90 %, confirming that the proposed framework effectively balances efficiency and accuracy for real-time VLM applications.",
+        "identifiers": [
+          "SemanticScholar:c6deb2b5afdff470afc20c33a1577fb81f0b0469"
+        ],
+        "semantic_scholar_id": "c6deb2b5afdff470afc20c33a1577fb81f0b0469",
+        "doi": "10.1109/IMCOM69009.2026.11360798",
+        "canonical_id": "DOI:10.1109/IMCOM69009.2026.11360798",
+        "authors": [
+          "Xingyu Yuan",
+          "He Li"
+        ],
+        "priority": 102,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 2,
+          "citation_count": 2,
+          "total": 102,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 334,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.05991",
+      "identity_tokens": [
+        "id:SemanticScholar:763ead9d8446a74e4151ec0037122ee49ba4fb70",
+        "id:arXiv:2611.05991",
+        "title:a controlled experimental evaluation of configuration and cache architecture in llm serving engines",
+        "url:https://arxiv.org/abs/2611.05991"
+      ],
+      "record": {
+        "title": "A Controlled Experimental Evaluation of Configuration and Cache Architecture in LLM Serving Engines",
+        "source_url": "https://arxiv.org/abs/2611.05991",
+        "year": 2026,
+        "published": "2026-11-04",
+        "venue": null,
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Multi-agent LLM applications repeat most of their prompt tokens across requests, and serving engines reuse the cached state of shared prefixes. vLLM and SGLang reuse it at different granularities, and benchmarks of their default deployments report large performance gaps, usually credited to the cache. Such comparisons rarely control for other configuration differences. One of them, whether a long prompt is prefilled in chunks, is set by each engine's defaults from the hardware and the release, and it confounds the comparison. We built a reproducible testbed on Kubernetes and a seeded multi-agent workload generator, and compared the two engines under vendor defaults and with chunked prefill matched. SGLang's configuration is the same in both arms, which makes it an internal control across independently provisioned deployments. Under defaults, vLLM's median time to first token is up to 64x SGLang's. Matching one setting removes 78% of the capacity gap where that gap is largest and 30 to 67% of the latency gap. Near saturation the remaining latency gap reflects queue growth. A fluid queue model driven only by a 4.4% throughput shortfall reproduces it, and shows that such a gap scales with the length of the benchmark run. What survives matching is a tail-latency advantage of 2.4 to 6.4x at equal throughput, consistent with cache-aware ordering of waiting requests. We derive six recommendations for comparing serving engines.",
+        "identifiers": [
+          "SemanticScholar:763ead9d8446a74e4151ec0037122ee49ba4fb70"
+        ],
+        "semantic_scholar_id": "763ead9d8446a74e4151ec0037122ee49ba4fb70",
+        "canonical_id": "arXiv:2611.05991",
+        "arxiv_id": "2611.05991",
+        "authors": [
+          "Muhammad Faizan Anwar",
+          "Sina Keshvadi"
+        ],
+        "priority": 101,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 101,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 30,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1016/j.neucom.2026.135315",
+      "identity_tokens": [
+        "id:DOI:10.1016/j.neucom.2026.135315",
+        "id:SemanticScholar:d6f754971195dd3e974abba7b6d1e1e9a10e99f8",
+        "title:bvsr bitvectorsum representation for distributionaware llm weight quantization",
+        "url:https://doi.org/10.1016/j.neucom.2026.135315"
+      ],
+      "record": {
+        "title": "BVSR: BitVector-sum representation for distribution-aware LLM weight quantization",
+        "source_url": "https://doi.org/10.1016/j.neucom.2026.135315",
+        "year": 2026,
+        "published": "2026-10-01",
+        "venue": "Neurocomputing",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": null,
+        "identifiers": [
+          "SemanticScholar:d6f754971195dd3e974abba7b6d1e1e9a10e99f8"
+        ],
+        "semantic_scholar_id": "d6f754971195dd3e974abba7b6d1e1e9a10e99f8",
+        "doi": "10.1016/j.neucom.2026.135315",
+        "canonical_id": "DOI:10.1016/j.neucom.2026.135315",
+        "authors": [
+          "Wonjun Bang",
+          "Jongseok Park",
+          "Hong Yu",
+          "Sanghyun Han",
+          "Kyungmin Bin",
+          "Kyunghan Lee"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 64,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1145/3828523.3857064",
+      "identity_tokens": [
+        "id:DOI:10.1145/3828523.3857064",
+        "id:SemanticScholar:a33c695e612c9e26da2c1e1e9d1522b159b1b8b3",
+        "title:moelego a planegrained system for dynamicprecision moe offloading",
+        "url:https://doi.org/10.1145/3828523.3857064"
+      ],
+      "record": {
+        "title": "MoE-Lego: A Plane-Grained System for Dynamic-Precision MoE Offloading",
+        "source_url": "https://doi.org/10.1145/3828523.3857064",
+        "year": 2026,
+        "published": "2026-11-14",
+        "venue": "Proceedings of the 2026 ACM SIGOPS Annual Technical Conference",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Multi-precision inference balances serving efficiency and model quality for large MoE LLMs under limited memory. However, changing expert precision at runtime exposes a fundamental tradeoff in existing systems: they either waste GPU memory by storing multiple precision replicas, or incur high I/O overhead by reloading whole expert tensors. Thus, achieving both dynamic precision and efficient execution remains an open challenge. We present MoE-Lego, an end-to-end MoE inference system that uses bitplane representation as the substrate for dynamic multi-precision execution. MoE-Lego first constructs a single nested bitplane artifact with routing-aligned calibration, so all supported precisions share the same base planes. Its runtime scheduler changes precision by moving, retaining, and demoting only the required bitplanes, making the I/O cost approximately proportional to the bit-width delta instead of the full expert size. Its GPU executor treats target precision as an execution dimension: it builds precision buckets for routed FFN work and computes each bucket with grouped bitplane kernels, avoiding fragmented per-expert computation. Across Qwen1.5-MoE, Qwen3-MoE, and Phi-3.5-MoE on A100 and RTX 4090, MoE-Lego achieves geometric-mean speedups of 3.72 × for prefill and 2.83 × for decode over the baselines, while preserving near-16-bit model quality. An additional evaluation on Jetson Orin demonstrates its applicability to SSD-backed expert offloading.",
+        "identifiers": [
+          "SemanticScholar:a33c695e612c9e26da2c1e1e9d1522b159b1b8b3"
+        ],
+        "semantic_scholar_id": "a33c695e612c9e26da2c1e1e9d1522b159b1b8b3",
+        "doi": "10.1145/3828523.3857064",
+        "canonical_id": "DOI:10.1145/3828523.3857064",
+        "authors": [
+          "Hao Wei",
+          "Xiao-Feng Hou",
+          "Wen-Feng Wang",
+          "Cheng Xu",
+          "Jia-Cheng Liu",
+          "Chao Li",
+          "Min-Yi Guo"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 20,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1145/3731599.3767403",
+      "identity_tokens": [
+        "id:DOI:10.1145/3731599.3767403",
+        "id:SemanticScholar:8f1d796342f09b32e4b3b2b1fea3661c70ade611",
+        "title:frameworks for large language model serving in hpc environments",
+        "url:https://doi.org/10.1145/3731599.3767403"
+      ],
+      "record": {
+        "title": "Frameworks for Large Language Model Serving in HPC Environments",
+        "source_url": "https://doi.org/10.1145/3731599.3767403",
+        "year": 2025,
+        "published": "2025-11-15",
+        "venue": "SC25-W: Workshops of the International Conference for High Performance Computing, Networking, Storage and Analysis",
+        "citation_count": 3,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "We introduce open-source frameworks for deploying and running large language models (LLMs) within high-performance computing (HPC) environments. One such framework, AI-Flux, targets high-throughput batch inference, enabling users to submit LLM requests in an OpenAI-compatible format as traditional HPC jobs. Another framework is based on Ray Serve and it provides dynamic, on-demand allocation of HPC resources for interactive LLM serving via APIs, supporting applications such as chatbots and AI agents. The third framework, Illinois Chat, is a production-grade, always-on platform for real-time interaction, that relies on a dedicated GPU server for model inference. These frameworks are designed to abstract away underlying computer system complexities, allowing researchers to request and utilize GPU resources for model inference without manual environment setup. We describe these systems and report LLM-specific performance metrics. Results demonstrate that the proposed frameworks enable scalable and resource-efficient LLM serving across both batch and interactive workloads in support of a diverse user needs.CCS Concepts• Computing methodologies → Knowledge representation and reasoning; • Information system → Specialized information retrieval; • Computer systems organization → Neural networks.",
+        "identifiers": [
+          "SemanticScholar:8f1d796342f09b32e4b3b2b1fea3661c70ade611"
+        ],
+        "semantic_scholar_id": "8f1d796342f09b32e4b3b2b1fea3661c70ade611",
+        "doi": "10.1145/3731599.3767403",
+        "canonical_id": "DOI:10.1145/3731599.3767403",
+        "authors": [
+          "Rohan Marwaha",
+          "Qinren Zhou",
+          "Kastan Day",
+          "Asmita Dabholkar",
+          "Volodymyr V. Kindratenko"
+        ],
+        "priority": 3,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 3,
+          "citation_count": 3,
+          "total": 3,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 384,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:5d414975165efdf4a3fcb75c577c92a45c22f2bfecdf7fbc361a0c83fba22666",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

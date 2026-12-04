@@ -1,0 +1,215 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-4d379d66a9251282-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-4d379d66a925",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "SemanticScholar:70be9f69f89f461f69c22ddfd2dba6b5fe05239d",
+    "SemanticScholar:999d47de9cf872b65420dddd0f2cebc85433e5ed"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 2,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "2f1aaf00fb43a4cf4c141db650b4151c911a6990",
+  "raw_search_result_count": 2,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 2,
+  "provider_progress": {
+    "requested_count": 2,
+    "status_counts": {
+      "allowed": 2,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-04T12:36:45.531751+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "SemanticScholar:70be9f69f89f461f69c22ddfd2dba6b5fe05239d",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "SemanticScholar:999d47de9cf872b65420dddd0f2cebc85433e5ed",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "G ENE P RUNE : A UTOMATED P RUNING OF L ARGE L AN - GUAGE M ODELS FOR C ODE USING G ENETIC A LGO - RITHM",
+      "source_url": "https://www.semanticscholar.org/paper/70be9f69f89f461f69c22ddfd2dba6b5fe05239d",
+      "year": null,
+      "published": null,
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": null,
+      "identifiers": [
+        "SemanticScholar:70be9f69f89f461f69c22ddfd2dba6b5fe05239d"
+      ],
+      "semantic_scholar_id": "70be9f69f89f461f69c22ddfd2dba6b5fe05239d",
+      "canonical_id": "SemanticScholar:70be9f69f89f461f69c22ddfd2dba6b5fe05239d",
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": null,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "L ARGE L ANGUAGE M ODEL C ASCADES WITH M IX - TURE OF T HOUGHT R EPRESENTATIONS FOR C OST - E FFICIENT R EASONING",
+      "source_url": "https://www.semanticscholar.org/paper/999d47de9cf872b65420dddd0f2cebc85433e5ed",
+      "year": 2023,
+      "published": null,
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": null,
+      "identifiers": [
+        "SemanticScholar:999d47de9cf872b65420dddd0f2cebc85433e5ed"
+      ],
+      "semantic_scholar_id": "999d47de9cf872b65420dddd0f2cebc85433e5ed",
+      "canonical_id": "SemanticScholar:999d47de9cf872b65420dddd0f2cebc85433e5ed",
+      "authors": [
+        "Murong Yue",
+        "Jie Zhao",
+        "Min Zhang",
+        "Du Liang",
+        "Ziyu Yao"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 1252,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:SemanticScholar:70be9f69f89f461f69c22ddfd2dba6b5fe05239d",
+      "identity_tokens": [
+        "id:SemanticScholar:70be9f69f89f461f69c22ddfd2dba6b5fe05239d",
+        "title:g ene p rune a utomated p runing of l arge l an guage m odels for c ode using g enetic a lgo rithm",
+        "url:https://www.semanticscholar.org/paper/70be9f69f89f461f69c22ddfd2dba6b5fe05239d"
+      ],
+      "record": {
+        "title": "G ENE P RUNE : A UTOMATED P RUNING OF L ARGE L AN - GUAGE M ODELS FOR C ODE USING G ENETIC A LGO - RITHM",
+        "source_url": "https://www.semanticscholar.org/paper/70be9f69f89f461f69c22ddfd2dba6b5fe05239d",
+        "year": null,
+        "published": null,
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": null,
+        "identifiers": [
+          "SemanticScholar:70be9f69f89f461f69c22ddfd2dba6b5fe05239d"
+        ],
+        "semantic_scholar_id": "70be9f69f89f461f69c22ddfd2dba6b5fe05239d",
+        "canonical_id": "SemanticScholar:70be9f69f89f461f69c22ddfd2dba6b5fe05239d",
+        "priority": 0,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 0,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": null,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:SemanticScholar:999d47de9cf872b65420dddd0f2cebc85433e5ed",
+      "identity_tokens": [
+        "id:SemanticScholar:999d47de9cf872b65420dddd0f2cebc85433e5ed",
+        "title:l arge l anguage m odel c ascades with m ix ture of t hought r epresentations for c ost e fficient r easoning",
+        "url:https://www.semanticscholar.org/paper/999d47de9cf872b65420dddd0f2cebc85433e5ed"
+      ],
+      "record": {
+        "title": "L ARGE L ANGUAGE M ODEL C ASCADES WITH M IX - TURE OF T HOUGHT R EPRESENTATIONS FOR C OST - E FFICIENT R EASONING",
+        "source_url": "https://www.semanticscholar.org/paper/999d47de9cf872b65420dddd0f2cebc85433e5ed",
+        "year": 2023,
+        "published": null,
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": null,
+        "identifiers": [
+          "SemanticScholar:999d47de9cf872b65420dddd0f2cebc85433e5ed"
+        ],
+        "semantic_scholar_id": "999d47de9cf872b65420dddd0f2cebc85433e5ed",
+        "canonical_id": "SemanticScholar:999d47de9cf872b65420dddd0f2cebc85433e5ed",
+        "authors": [
+          "Murong Yue",
+          "Jie Zhao",
+          "Min Zhang",
+          "Du Liang",
+          "Ziyu Yao"
+        ],
+        "priority": 0,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 0,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 1252,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:37080ae46322c376571d67521d7865625bc002bad57e5fa6f35964dbe6ebf17b",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
