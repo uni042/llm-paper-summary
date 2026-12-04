@@ -1,0 +1,334 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261204-w12-r20::chunk-0001-of-0002",
+  "reference_main_sha": "05699c06ac044b18df95184d638b53fa70d64c96",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2511.17044",
+      "identity_tokens": [
+        "arXiv:2511.17044",
+        "https://arxiv.org/abs/2511.17044"
+      ],
+      "title": "Parametric Retrieval-Augmented Generation using Latent Routing of LoRA Adapters",
+      "reason": "文書ごとにLoRAアダプタを作る従来のパラメトリックRAGに対し、少数の共有アダプタを潜在ルーティングで組み合わせて文書知識を符号化し、アダプタの学習・保存コストとRAGの推論コストを具体的に削減しており、LLM推論時のアダプタ管理への直接の技術的貢献が確認できる。",
+      "source_url": "https://arxiv.org/abs/2511.17044",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T19:35:00+09:00",
+      "last_checked_at": "2026-12-04T19:35:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 260
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.21338",
+      "identity_tokens": [
+        "arXiv:2512.21338",
+        "https://arxiv.org/abs/2512.21338"
+      ],
+      "title": "HiStream: Efficient High-Resolution Video Generation via Redundancy-Eliminated Streaming",
+      "reason": "拡散モデルによる高解像度動画生成について、低解像度でのノイズ除去と特徴キャッシュ、固定サイズのアンカーキャッシュによるチャンク単位ストリーミング、タイムステップ圧縮で最大107.5倍の高速化を示すが、対象はLLMではなく動画拡散モデルの推論であり、本サーベイの中心対象からは外れる。",
+      "source_url": "https://arxiv.org/abs/2512.21338",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T19:35:00+09:00",
+      "last_checked_at": "2026-12-04T19:35:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 261
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/TCCN.2025.3643988",
+      "identity_tokens": [
+        "DOI:10.1109/TCCN.2025.3643988",
+        "https://doi.org/10.1109/TCCN.2025.3643988"
+      ],
+      "title": "Networked Edge Resource Orchestration for Mobile AI-Generated Content Services",
+      "reason": "モバイルAIGCサービス向けにエッジサーバの多次元リソース配分と生成AIモデルの配置・再利用（recency-aware model reuse）を統合最適化する基盤であり、サービング基盤には関連するが、貢献の中心は公平性を伴う資源配分の一般的手法で、LLM推論機構そのものへの寄与は間接的である。",
+      "source_url": "https://doi.org/10.1109/TCCN.2025.3643988",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T19:35:00+09:00",
+      "last_checked_at": "2026-12-04T19:35:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 264
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icde53745.2022.00303",
+      "identity_tokens": [
+        "DOI:10.1109/icde53745.2022.00303",
+        "https://doi.org/10.1109/icde53745.2022.00303"
+      ],
+      "title": "How Much Storage Do We Need for High Performance Server",
+      "reason": "高性能サーバのストレージ容量設計モデル（SSCR）を提案し、巨大AIモデルの学習・推論におけるモデルや中間変数のストレージへのオフロード需要にも触れているが、貢献は容量見積もりの定式化にとどまり、推論システムの機構としての新規性は薄い。",
+      "source_url": "https://doi.org/10.1109/icde53745.2022.00303",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T19:35:00+09:00",
+      "last_checked_at": "2026-12-04T19:35:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 265
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3746027.3754817",
+      "identity_tokens": [
+        "DOI:10.1145/3746027.3754817",
+        "https://doi.org/10.1145/3746027.3754817"
+      ],
+      "title": "DDSE: A Decoupled Dual-Stream Enhanced Framework for Multimodal Sentiment Analysis with Text-Centric SSM",
+      "reason": "テキスト中心のSSM（TC-Mamba）でマルチモーダル感情分析の融合を改善する応用研究であり、LLM推論・サービングの機構への直接の技術的貢献は確認できない。",
+      "source_url": "https://doi.org/10.1145/3746027.3754817",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T19:35:00+09:00",
+      "last_checked_at": "2026-12-04T19:35:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 266
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.14778/3476249.3476284",
+      "identity_tokens": [
+        "DOI:10.14778/3476249.3476284",
+        "https://doi.org/10.14778/3476249.3476284"
+      ],
+      "title": "Towards an Optimized GROUP BY Abstraction for Large-Scale Machine Learning",
+      "reason": "グループ別に多数のモデルを学習する「GROUP BY的」MLワークロードを、通信とI/Oの冗長性を避けるGrouped LearningとシステムKingpinで高速化する研究だが、対象は学習・モデル選択のスループットであり、LLM推論システムではない。",
+      "source_url": "https://doi.org/10.14778/3476249.3476284",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T19:35:00+09:00",
+      "last_checked_at": "2026-12-04T19:35:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 267
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2506.13793",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2506.13793",
+        "https://doi.org/10.48550/arXiv.2506.13793"
+      ],
+      "title": "Med-REFL: Medical Reasoning Enhancement via Self-Corrected Fine-grained Reflection",
+      "reason": "医療推論において木探索で生成した選好データを用いDPOで自己修正・内省を学習させる手法であり、LLMの学習・推論能力の応用研究であって、推論システムの機構への貢献はない。",
+      "source_url": "https://doi.org/10.48550/arXiv.2506.13793",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T19:35:00+09:00",
+      "last_checked_at": "2026-12-04T19:35:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 268
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2112.09631",
+      "identity_tokens": [
+        "arXiv:2112.09631",
+        "https://arxiv.org/abs/2112.09631"
+      ],
+      "title": "Sublinear Time Approximation of Text Similarity Matrices",
+      "reason": "NLPのテキスト類似度行列を、PSDでない行列にも一般化したNyström法で準線形時間に近似するアルゴリズム研究であり、LLM推論システムへの直接の貢献は確認できない。",
+      "source_url": "https://arxiv.org/abs/2112.09631",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T19:35:00+09:00",
+      "last_checked_at": "2026-12-04T19:35:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 270
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2210.04303",
+      "identity_tokens": [
+        "arXiv:2210.04303",
+        "https://arxiv.org/abs/2210.04303"
+      ],
+      "title": "Are All Vision Models Created Equal? A Study of the Open-Loop to Closed-Loop Causality Gap",
+      "reason": "視覚モデル群について、オフライン学習とオンライン閉ループ配備の間の因果性ギャップを自律運転等のロボティクス文脈で検証した研究であり、LLM推論とは無関係である。",
+      "source_url": "https://arxiv.org/abs/2210.04303",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T19:35:00+09:00",
+      "last_checked_at": "2026-12-04T19:35:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 271
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2405.16874",
+      "identity_tokens": [
+        "arXiv:2405.16874",
+        "https://arxiv.org/abs/2405.16874"
+      ],
+      "title": "CoCoGesture: Toward Coherent Co-speech 3D Gesture Generation in the Wild",
+      "reason": "音声に同期した3Dジェスチャ生成の大規模データセットGES-Xと拡散モデルによる生成フレームワークの研究であり、LLM推論システムへの貢献はない。",
+      "source_url": "https://arxiv.org/abs/2405.16874",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T19:35:00+09:00",
+      "last_checked_at": "2026-12-04T19:35:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 272
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2407.19402",
+      "identity_tokens": [
+        "arXiv:2407.19402",
+        "https://arxiv.org/abs/2407.19402"
+      ],
+      "title": "NVC-1B: A Large Neural Video Coding Model",
+      "reason": "10億パラメータ超のニューラルビデオ符号化モデルNVC-1Bのスケーリングとアーキテクチャ分析であり、対象は動画圧縮であってLLM推論ではない。",
+      "source_url": "https://arxiv.org/abs/2407.19402",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T19:35:00+09:00",
+      "last_checked_at": "2026-12-04T19:35:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 273
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2409.19532",
+      "identity_tokens": [
+        "arXiv:2409.19532",
+        "https://arxiv.org/abs/2409.19532"
+      ],
+      "title": "Video DataFlywheel: Resolving the Impossible Data Trinity in Video-Language Understanding",
+      "reason": "動画言語理解の事前学習データについて、量・多様性・品質のトレードオフを反復的なアノテーション精製で改善するデータ基盤の研究であり、推論システムへの貢献は確認できない。",
+      "source_url": "https://arxiv.org/abs/2409.19532",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T19:35:00+09:00",
+      "last_checked_at": "2026-12-04T19:35:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 274
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2501.10542",
+      "identity_tokens": [
+        "arXiv:2501.10542",
+        "https://arxiv.org/abs/2501.10542"
+      ],
+      "title": "Improved IR-Based Bug Localization with Intelligent Relevance Feedback",
+      "reason": "LLMの関連性フィードバックでクエリを再構成し情報検索ベースのバグ局所化を改善するソフトウェア工学の応用研究であり、LLM推論機構への貢献はない。",
+      "source_url": "https://arxiv.org/abs/2501.10542",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T19:35:00+09:00",
+      "last_checked_at": "2026-12-04T19:35:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 275
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.03238",
+      "identity_tokens": [
+        "arXiv:2503.03238",
+        "https://arxiv.org/abs/2503.03238"
+      ],
+      "title": "FANS - Formal Answer Selection for Natural Language Math Reasoning Using Lean4",
+      "reason": "LLMが生成した数学の解答候補をLean4で形式化・検証して回答選択に使う枠組みであり、推論能力の応用であって推論システムの技術ではない。",
+      "source_url": "https://arxiv.org/abs/2503.03238",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T19:35:00+09:00",
+      "last_checked_at": "2026-12-04T19:35:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 276
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2504.04707",
+      "identity_tokens": [
+        "arXiv:2504.04707",
+        "https://arxiv.org/abs/2504.04707"
+      ],
+      "title": "TC-MGC: Text-conditioned multi-grained contrastive learning for text-video retrieval",
+      "reason": "テキスト条件付きの多粒度対照学習によるテキスト・動画検索モデルの精度改善であり、LLM推論システムへの直接の貢献は確認できない。",
+      "source_url": "https://arxiv.org/abs/2504.04707",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T19:35:00+09:00",
+      "last_checked_at": "2026-12-04T19:35:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 277
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2504.17828",
+      "identity_tokens": [
+        "arXiv:2504.17828",
+        "https://arxiv.org/abs/2504.17828"
+      ],
+      "title": "VEU-Bench: Towards Comprehensive Understanding of Video Editing",
+      "reason": "動画編集理解を測るベンチマークVEU-Benchと、その学習で微調整した専門家モデルの評価研究であり、推論システムの機構に関する提案はない。",
+      "source_url": "https://arxiv.org/abs/2504.17828",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T19:35:00+09:00",
+      "last_checked_at": "2026-12-04T19:35:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 278
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2506.08672",
+      "identity_tokens": [
+        "arXiv:2506.08672",
+        "https://arxiv.org/abs/2506.08672"
+      ],
+      "title": "RuleReasoner: Reinforced Rule-based Reasoning via Domain-aware Dynamic Sampling",
+      "reason": "ルールベース推論タスクの強化学習において、ドメインごとの過去報酬でサンプリング重みを動的に調整する学習手法であり、LLMの学習手法であって推論システムではない。",
+      "source_url": "https://arxiv.org/abs/2506.08672",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T19:35:00+09:00",
+      "last_checked_at": "2026-12-04T19:35:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 279
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2507.23575",
+      "identity_tokens": [
+        "arXiv:2507.23575",
+        "https://arxiv.org/abs/2507.23575"
+      ],
+      "title": "Beyond Gloss: A Hand-Centric Framework for Gloss-Free Sign Language Translation",
+      "reason": "手の動きの細粒度なテキスト記述と対照アライメントにより、グロスなし手話翻訳をVideoLLMで行う応用研究であり、LLM推論機構への貢献は確認できない。",
+      "source_url": "https://arxiv.org/abs/2507.23575",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T19:35:00+09:00",
+      "last_checked_at": "2026-12-04T19:35:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 280
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.26506",
+      "identity_tokens": [
+        "arXiv:2509.26506",
+        "https://arxiv.org/abs/2509.26506"
+      ],
+      "title": "SCUBA: Salesforce Computer Use Benchmark",
+      "reason": "Salesforce上のCRMワークフローでコンピュータ利用エージェントを評価するベンチマークSCUBAの提案であり、LLM推論システムの技術ではない。",
+      "source_url": "https://arxiv.org/abs/2509.26506",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T19:35:00+09:00",
+      "last_checked_at": "2026-12-04T19:35:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 281
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.13278",
+      "identity_tokens": [
+        "arXiv:2512.13278",
+        "https://arxiv.org/abs/2512.13278"
+      ],
+      "title": "AutoTool: Dynamic Tool Selection and Integration for Agentic Reasoning",
+      "reason": "LLMエージェントが推論軌跡の中で動的にツールを選択できるよう、SFT/RLとPlackett-Luceランキングで学習させる枠組みであり、対象はエージェントの学習であって推論サービングの機構ではない。",
+      "source_url": "https://arxiv.org/abs/2512.13278",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T19:35:00+09:00",
+      "last_checked_at": "2026-12-04T19:35:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 282
+    }
+  ],
+  "parent_run_key": "muse-20261204-w12-r20",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 25
+}

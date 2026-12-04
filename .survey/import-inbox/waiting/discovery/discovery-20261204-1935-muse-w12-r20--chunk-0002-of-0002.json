@@ -1,0 +1,94 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261204-w12-r20::chunk-0002-of-0002",
+  "reference_main_sha": "05699c06ac044b18df95184d638b53fa70d64c96",
+  "record_count": 5,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICME59968.2025.11209217",
+      "identity_tokens": [
+        "DOI:10.1109/ICME59968.2025.11209217",
+        "https://doi.org/10.1109/ICME59968.2025.11209217"
+      ],
+      "title": "SPMamba: Leveraging Long-Sequence Modeling with State Space Models for Speech Separation",
+      "reason": "TF-GridNetのBLSTMを双方向Mambaに置換して長系列の音声分離を線形計算量で行う音響信号処理の応用研究であり、LLM推論システムへの貢献は確認できない。",
+      "source_url": "https://doi.org/10.1109/ICME59968.2025.11209217",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T19:35:00+09:00",
+      "last_checked_at": "2026-12-04T19:35:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 284
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/TCSVT.2025.3527812",
+      "identity_tokens": [
+        "DOI:10.1109/TCSVT.2025.3527812",
+        "https://doi.org/10.1109/TCSVT.2025.3527812"
+      ],
+      "title": "High Dynamic Range Imaging for Dynamic Scenes Based on Multi-Level Spike Camera",
+      "reason": "多レベルスパイクカメラの新しい撮像モデルと、Mambaを用いた時空間選択スキャンによるHDR画像再構成の研究であり、対象はニューロモルフィック撮像であってLLM推論ではない。",
+      "source_url": "https://doi.org/10.1109/TCSVT.2025.3527812",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T19:35:00+09:00",
+      "last_checked_at": "2026-12-04T19:35:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 285
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.26615/978-954-452-072-4_068",
+      "identity_tokens": [
+        "DOI:10.26615/978-954-452-072-4_068",
+        "https://doi.org/10.26615/978-954-452-072-4_068"
+      ],
+      "title": "Multiple Teacher Distillation for Robust and Greener Models",
+      "reason": "複数の教師モデルを用いる知識蒸留手続きで、TinyBERTやDistilBERTの最悪ケース精度と乱数シード依存性を改善し計算時間の制約も保つとするが、対象は小型BERT系モデルの学習手順であり、現代のLLM推論における圧縮機構としての寄与は限定的である。",
+      "source_url": "https://doi.org/10.26615/978-954-452-072-4_068",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T19:35:00+09:00",
+      "last_checked_at": "2026-12-04T19:35:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 286
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2201.00558",
+      "identity_tokens": [
+        "arXiv:2201.00558",
+        "https://arxiv.org/abs/2201.00558"
+      ],
+      "title": "Which Student is Best? A Comprehensive Knowledge Distillation Exam for Task-Specific BERT Models",
+      "reason": "タスク特化BERT教師から各種生徒モデルへの知識蒸留を12データセットで包括的に比較した実証研究で、小型NLPモデルの効率的な蒸留の指針は示すものの、新しい圧縮・推論機構の提案ではなく実証的知見にとどまる。",
+      "source_url": "https://arxiv.org/abs/2201.00558",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T19:35:00+09:00",
+      "last_checked_at": "2026-12-04T19:35:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 288
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2404.03482",
+      "identity_tokens": [
+        "arXiv:2404.03482",
+        "https://arxiv.org/abs/2404.03482"
+      ],
+      "title": "AdaGlimpse: Active Visual Exploration with Arbitrary Glimpse Position and Scale",
+      "reason": "強化学習（Soft Actor-Critic）で任意の位置・スケールのグリンプスを選択する能動的視覚探索AdaGlimpseの研究であり、視覚探索タスクの手法であってLLM推論とは無関係である。",
+      "source_url": "https://arxiv.org/abs/2404.03482",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T19:35:00+09:00",
+      "last_checked_at": "2026-12-04T19:35:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 289
+    }
+  ],
+  "parent_run_key": "muse-20261204-w12-r20",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 25
+}
