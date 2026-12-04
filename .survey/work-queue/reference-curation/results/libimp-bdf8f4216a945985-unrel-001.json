@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bdf8f4216a945985-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2608.15002",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2608.15002",
+    "identity_tokens": [
+      "arXiv:2608.15002"
+    ],
+    "reason": "ロボット方策の学習時に凍結した視覚エンコーダの順伝播をNPUへオフロードして学習エネルギー削減を狙う研究であり、オフロード対象は学習パイプラインの前処理計算で推論サービングではないためunrelated。",
+    "first_checked_at": "2026-12-04T13:20:45+00:00",
+    "last_checked_at": "2026-12-04T13:20:45+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "NPU Offloading of a Frozen Visual Encoder for Robot Policy Training"
+  },
+  "processed_at": "2026-12-04T13:20:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bdf8f4216a94",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

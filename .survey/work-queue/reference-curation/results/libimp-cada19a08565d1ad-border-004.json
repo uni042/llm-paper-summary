@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cada19a08565d1ad-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/lca.2026.3680453",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/lca.2026.3680453",
+    "identity_tokens": [
+      "DOI:10.1109/lca.2026.3680453"
+    ],
+    "reason": "Intel DSAによるユーザ空間IPCのデータ移動オフロードを体系的に特性評価しコピーエンジン利用のトレードオフを示す計測研究で、データ移動は推論基盤にも関わるが、対象は汎用IPCでありLLM推論ワークロードでの検証や推論機構への直接貢献は確認できないためborderline。",
+    "first_checked_at": "2026-12-04T13:20:45+00:00",
+    "last_checked_at": "2026-12-04T13:20:45+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Characterizing System-Level Trade-Offs of Intel DSA for User-Space IPC Offloading"
+  },
+  "processed_at": "2026-12-04T13:20:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cada19a08565",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

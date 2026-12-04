@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ef92c3f821461028-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2107.00961",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2107.00961",
+    "identity_tokens": [
+      "arXiv:2107.00961"
+    ],
+    "reason": "ResISTはResNetを浅いサブネットへランダム分解して分散学習し通信・メモリ量を減らす学習プロトコルで、画像分類モデルの学習効率化が目的であり推論ではないため対象外。",
+    "first_checked_at": "2026-12-04T13:20:46+00:00",
+    "last_checked_at": "2026-12-04T13:20:46+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "ResIST: Layer-Wise Decomposition of ResNets for Distributed Training"
+  },
+  "processed_at": "2026-12-04T13:20:46+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ef92c3f82146",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

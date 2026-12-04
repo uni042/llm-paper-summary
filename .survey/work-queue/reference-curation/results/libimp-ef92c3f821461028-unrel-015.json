@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ef92c3f821461028-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:1904.01831",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:1904.01831",
+    "identity_tokens": [
+      "arXiv:1904.01831"
+    ],
+    "reason": "Model Slicingは各層のニューロン群を動的に切り替えて計算予算内で予測する弾力的推論の学習方式だが、LLMではなく一般DL分析モデルの推論コスト調整であり、サービング機構への貢献も限定的なため対象外。",
+    "first_checked_at": "2026-12-04T13:20:46+00:00",
+    "last_checked_at": "2026-12-04T13:20:46+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Model Slicing for Supporting Complex Analytics with Elastic Inference Cost and Resource Constraints"
+  },
+  "processed_at": "2026-12-04T13:20:46+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ef92c3f82146",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

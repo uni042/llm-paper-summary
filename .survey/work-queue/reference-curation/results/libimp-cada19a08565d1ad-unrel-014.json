@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cada19a08565d1ad-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2604.16145",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2604.16145",
+    "identity_tokens": [
+      "arXiv:2604.16145"
+    ],
+    "reason": "混合精度設定による学習時間変動を捉えた分散深層学習の学習時間予測手法であり、資源配分やジョブスケジューリングの対象が学習ジョブであって推論リクエストではないためunrelated。",
+    "first_checked_at": "2026-12-04T13:20:45+00:00",
+    "last_checked_at": "2026-12-04T13:20:45+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Training Time Prediction for Mixed Precision-based Distributed Training"
+  },
+  "processed_at": "2026-12-04T13:20:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cada19a08565",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

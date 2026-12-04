@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cada19a08565d1ad-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/vlsid68508.2026.00074",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/vlsid68508.2026.00074",
+    "identity_tokens": [
+      "DOI:10.1109/vlsid68508.2026.00074"
+    ],
+    "reason": "ニアメモリコンピューティング向けに予備試行なしの推定ベース動的オフロードEP-Offでエネルギーと性能を両立させる手法だが、対象は汎用のデータ集約型アプリケーションであり、LLM推論のオフロード機構として具体化されていないためborderline。",
+    "first_checked_at": "2026-12-04T13:20:45+00:00",
+    "last_checked_at": "2026-12-04T13:20:45+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Energy and Performance Optimized Computation Offloading for Near-Memory Computing"
+  },
+  "processed_at": "2026-12-04T13:20:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cada19a08565",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

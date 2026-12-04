@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5d8950a5e7a120e6-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2507.07114",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2507.07114",
+    "identity_tokens": [
+      "arXiv:2507.07114"
+    ],
+    "reason": "パケットロス下で不偏な勾配集約と有界なパラメータドリフトによりLlama2-7Bの分散学習を信頼性の低い接続で成立させる枠組みであり、学習通信の研究で推論ではないためunrelated。",
+    "first_checked_at": "2026-12-04T13:20:43+00:00",
+    "last_checked_at": "2026-12-04T13:20:43+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Distributed Training under Packet Loss"
+  },
+  "processed_at": "2026-12-04T13:20:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5d8950a5e7a1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bdf8f4216a945985-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2609.04217",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2609.04217",
+    "identity_tokens": [
+      "arXiv:2609.04217"
+    ],
+    "reason": "総言語モデル呼び出し回数を揃えた同等推論コスト条件で、マルチエージェント構造が単一凍結エージェントを上回らないことをMA-Evolveで比較した評価研究であり、推論システムの機構提案ではなくエージェント構成の評価のみのためunrelated。",
+    "first_checked_at": "2026-12-04T13:20:45+00:00",
+    "last_checked_at": "2026-12-04T13:20:45+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "At Equal Inference Cost, Multi-Agent Structure Does Not Beat a Single Frozen Agent"
+  },
+  "processed_at": "2026-12-04T13:20:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bdf8f4216a94",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

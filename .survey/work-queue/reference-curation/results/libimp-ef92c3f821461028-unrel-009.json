@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ef92c3f821461028-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2104.08542",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2104.08542",
+    "identity_tokens": [
+      "arXiv:2104.08542"
+    ],
+    "reason": "ScaleFreeCTRは巨大埋め込みテーブルを持つCTRモデルの学習をMixCacheで分散化する学習システムで、推薦モデルの学習スループット改善が目的であり推論ではないため対象外。",
+    "first_checked_at": "2026-12-04T13:20:46+00:00",
+    "last_checked_at": "2026-12-04T13:20:46+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "ScaleFreeCTR: MixCache-based Distributed Training System for CTR Models with Huge Embedding Table"
+  },
+  "processed_at": "2026-12-04T13:20:46+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ef92c3f82146",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

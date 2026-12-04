@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bdf8f4216a945985-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2609.34657",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2609.34657",
+    "identity_tokens": [
+      "arXiv:2609.34657"
+    ],
+    "reason": "PyTorchのループネストをプロファイル誘導でホストとPIMのどちらへ配置するか決めるTorch-PIMコンパイラはデータ移動削減という推論にも関わる課題を扱うが、対象は汎用深層学習ワークロードで推論特化の配置機構は確認できないためborderline。",
+    "first_checked_at": "2026-12-04T13:20:45+00:00",
+    "last_checked_at": "2026-12-04T13:20:45+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Torch-PIM: Automated Profile-Guided PIM Offloading for PyTorch"
+  },
+  "processed_at": "2026-12-04T13:20:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bdf8f4216a94",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

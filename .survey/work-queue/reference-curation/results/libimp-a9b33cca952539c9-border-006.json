@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a9b33cca952539c9-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2604.12110",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2604.12110",
+    "identity_tokens": [
+      "arXiv:2604.12110"
+    ],
+    "reason": "推薦基盤モデルの表現を投機的デコーディング着想で将来リクエストのユーザ‐アイテム対を予測して事前計算し、レイテンシ criticalなサービング経路から基盤モデル推論を分離するSOLARISをMeta広告で実運用した研究であり、投機的オフロードのサービング機構は関連するが対象はLLMではなく推薦モデルである。",
+    "first_checked_at": "2026-12-04T13:20:44+00:00",
+    "last_checked_at": "2026-12-04T13:20:44+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "SOLARIS:Speculative Offloading of Latent-bAsed Representation for Inference Scaling"
+  },
+  "processed_at": "2026-12-04T13:20:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a9b33cca9525",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

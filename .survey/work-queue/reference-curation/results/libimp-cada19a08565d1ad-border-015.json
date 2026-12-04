@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cada19a08565d1ad-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2606.25432",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2606.25432",
+    "identity_tokens": [
+      "arXiv:2606.25432"
+    ],
+    "reason": "VLMの出力トークン数に着目し、簡潔で正しい事前学習データのキュレーションでCost-of-Passを下げる推論効率の主張だが、手段は学習データ整備であり推論時のサービング・デコード機構を提案するものではないためborderline。",
+    "first_checked_at": "2026-12-04T13:20:45+00:00",
+    "last_checked_at": "2026-12-04T13:20:45+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Brevity is the Soul of Inference Efficiency: Inducing Concision in VLMs via Data Curation"
+  },
+  "processed_at": "2026-12-04T13:20:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cada19a08565",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

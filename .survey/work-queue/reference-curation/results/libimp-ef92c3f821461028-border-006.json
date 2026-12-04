@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ef92c3f821461028-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2408.02549",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2408.02549",
+    "identity_tokens": [
+      "arXiv:2408.02549"
+    ],
+    "reason": "6Gエッジ-クラウドに基盤モデルを配置し、LLM推論遅延モデルに基づき生成タスクのオフロード先と無線資源をin-context学習で決める提案だが、主貢献は通信資源割当とオフロード決定でありLLMサービング機構そのものではないため保留。",
+    "first_checked_at": "2026-12-04T13:20:46+00:00",
+    "last_checked_at": "2026-12-04T13:20:46+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Generative AI as a Service in 6G Edge-Cloud: Generation Task Offloading by In-Context Learning"
+  },
+  "processed_at": "2026-12-04T13:20:46+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ef92c3f82146",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-feed4f5dcd1bbc48-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:1905.06236",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:1905.06236",
+    "identity_tokens": [
+      "arXiv:1905.06236"
+    ],
+    "reason": "脳マッピング用flood-filling networkの学習をHorovodで2048ノードまで分散スケールさせたHPC応用で、電子顕微鏡画像の細胞再構成という異分野の学習高速化であり推論ではないため対象外。",
+    "first_checked_at": "2026-12-04T13:20:46+00:00",
+    "last_checked_at": "2026-12-04T13:20:46+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Scaling Distributed Training of Flood-Filling Networks on HPC Infrastructure for Brain Mapping"
+  },
+  "processed_at": "2026-12-04T13:20:47+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-feed4f5dcd1b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

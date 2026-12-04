@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cada19a08565d1ad-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2503.21206",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2503.21206",
+    "identity_tokens": [
+      "arXiv:2503.21206"
+    ],
+    "reason": "グラフ型近似最近傍探索をCPU RAMとGPUを併用するPilotANNでメモリ制約下で高速化するベクトル検索システムであり、生成モデル応用にも言及するが、対象は検索基盤そのものでLLM推論サービングの機構ではないためborderline。",
+    "first_checked_at": "2026-12-04T13:20:45+00:00",
+    "last_checked_at": "2026-12-04T13:20:45+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "PilotANN: Memory-Bounded GPU Acceleration for Vector Search"
+  },
+  "processed_at": "2026-12-04T13:20:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cada19a08565",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5d8950a5e7a120e6-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2503.16815",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2503.16815",
+    "identity_tokens": [
+      "arXiv:2503.16815"
+    ],
+    "reason": "DeFTは遅延更新でハードなデータ依存を解消しナップサック問題化して分散データ並列学習の通信スケジューリングを柔軟化する手法であり、学習高速化単独のためunrelated。",
+    "first_checked_at": "2026-12-04T13:20:43+00:00",
+    "last_checked_at": "2026-12-04T13:20:43+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "DeFT: Mitigating Data Dependencies for Flexible Communication Scheduling in Distributed Training"
+  },
+  "processed_at": "2026-12-04T13:20:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5d8950a5e7a1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

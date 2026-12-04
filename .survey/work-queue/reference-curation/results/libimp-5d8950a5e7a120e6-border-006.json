@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5d8950a5e7a120e6-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2011.05383",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2011.05383",
+    "identity_tokens": [
+      "arXiv:2011.05383"
+    ],
+    "reason": "PACSETはメモリ外の木アンサンブルについて相関ノードのインターリーブ配置でI/Oあたり有用データを増やし分類遅延を下げるが、対象はLLMではなく木モデルのシリアライズであり関連が薄いためborderline。",
+    "first_checked_at": "2026-12-04T13:20:43+00:00",
+    "last_checked_at": "2026-12-04T13:20:43+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "PACSET (Packed Serialized Trees): Reducing Inference Latency for Tree Ensemble Deployment"
+  },
+  "processed_at": "2026-12-04T13:20:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5d8950a5e7a1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

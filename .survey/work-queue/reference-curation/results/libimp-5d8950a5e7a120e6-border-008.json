@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5d8950a5e7a120e6-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/cloud-summit61220.2024.00009",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/cloud-summit61220.2024.00009",
+    "identity_tokens": [
+      "DOI:10.1109/cloud-summit61220.2024.00009"
+    ],
+    "reason": "Stable Diffusion as a Service向けにCLIPスコアと遅延のSLOから推論ステップ数を予測し最短ジョブ優先で回すサービング枠組みだが、対象は拡散モデル画像生成でありLLM推論への直接適用は示されないためborderline。",
+    "first_checked_at": "2026-12-04T13:20:43+00:00",
+    "last_checked_at": "2026-12-04T13:20:43+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Inference Serving System for Stable Diffusion as a Service"
+  },
+  "processed_at": "2026-12-04T13:20:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5d8950a5e7a1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-04T12:57:12+00:00",
-  "record_count": 12961,
+  "updated_at": "2026-12-04T13:20:47+00:00",
+  "record_count": 13009,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -210068,6 +210068,1062 @@
       ],
       "borderline_recheck_count": 0,
       "title": "DRMOE: Towards Better Mixture of Experts via Dual Routing Strategy"
+    },
+    "arXiv:2604.18302": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.18302",
+      "identity_tokens": [
+        "arXiv:2604.18302"
+      ],
+      "reason": "精神医療の意思決定支援向けにGemma、Phi-3.5-mini、Qwen2等の量子化済み軽量LLMをモバイルアプリ上で完全ローカル実行し外部送信ゼロを実現するプラットフォームであり、オンデバイス推論の再設計を含むが主目的は精神医療応用で汎用推論機構の新規性は限定的である。",
+      "first_checked_at": "2026-12-04T13:20:40+00:00",
+      "last_checked_at": "2026-12-04T13:20:40+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Toward Zero-Egress Psychiatric AI: On-Device LLM Deployment for Privacy-Preserving Mental Health Decision Support"
+    },
+    "DOI:10.1145/3779212.3790202": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3779212.3790202",
+      "identity_tokens": [
+        "DOI:10.1145/3779212.3790202"
+      ],
+      "reason": "ロード命令周辺のアセンブリ文脈を微調整LLMに解析させハードウェアプリフェッチのヒントをオフライン生成し軽量ハードウェアプリフェッチャが消費するPF-LLMであり、改善対象はCPUのデータプリフェッチであってLLM自体の推論・サービングではない。",
+      "first_checked_at": "2026-12-04T13:20:41+00:00",
+      "last_checked_at": "2026-12-04T13:20:41+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "PF-LLM: Large Language Model Hinted Hardware Prefetching"
+    },
+    "DOI:10.1109/lcomm.2026.3651860": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/lcomm.2026.3651860",
+      "identity_tokens": [
+        "DOI:10.1109/lcomm.2026.3651860"
+      ],
+      "reason": "基盤モデル搭載エージェントの推論オフロードを扱うが、内容はレイリーフェージング下での停止確率の閉形式解析とシミュレーションにとどまり、推論システム機構の提案がないため",
+      "first_checked_at": "2026-12-04T13:20:42+00:00",
+      "last_checked_at": "2026-12-04T13:20:42+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Edge-Intelligence With Inference-Aware Offloading for Latency-Sensitive Agents in IoT Networks"
+    },
+    "DOI:10.1109/sips55645.2022.9919203": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/sips55645.2022.9919203",
+      "identity_tokens": [
+        "DOI:10.1109/sips55645.2022.9919203"
+      ],
+      "reason": "ARM big.LITTLE上でのBERT推論レイテンシを層単位パターンで予測する計測支援手法であり、対象がBERTで生成系LLMサービング機構への直接貢献は限定的なため",
+      "first_checked_at": "2026-12-04T13:20:42+00:00",
+      "last_checked_at": "2026-12-04T13:20:42+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "BERTPerf: Inference Latency Predictor for BERT on ARM big.LITTLE Multi-Core Processors"
+    },
+    "DOI:10.1145/3661825": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3661825",
+      "identity_tokens": [
+        "DOI:10.1145/3661825"
+      ],
+      "reason": "電力キャップ下でモデルサイズを調整し推論レイテンシとサーバ電力を同時制御する枠組みだが、対象は画像認識等の汎用ML推論でLLMサービングではないため",
+      "first_checked_at": "2026-12-04T13:20:42+00:00",
+      "last_checked_at": "2026-12-04T13:20:42+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "OptimML: Joint Control of Inference Latency and Server Power Consumption for ML Performance Optimization"
+    },
+    "arXiv:2504.15162": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2504.15162",
+      "identity_tokens": [
+        "arXiv:2504.15162"
+      ],
+      "reason": "アクセラレータ時代のオンデバイス処理とエッジオフロードを解析モデルと実験で比較する研究で、ML推論を含むが新規の推論機構ではなく比較評価が中心のため",
+      "first_checked_at": "2026-12-04T13:20:42+00:00",
+      "last_checked_at": "2026-12-04T13:20:42+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "To Offload or Not To Offload: Model-driven Comparison of Edge-native and On-device Processing In the Era of Accelerators"
+    },
+    "DOI:10.1109/wcnc65185.2026.11555358": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/wcnc65185.2026.11555358",
+      "identity_tokens": [
+        "DOI:10.1109/wcnc65185.2026.11555358"
+      ],
+      "reason": "モバイルエッジでDNNモデル適応と無線資源割当を連動させ推論レイテンシSLOを保証するが、対象は映像解析等の汎用DL推論でLLMではないため",
+      "first_checked_at": "2026-12-04T13:20:42+00:00",
+      "last_checked_at": "2026-12-04T13:20:42+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Towards Latency SLO Guaranteed Inference Serving in Dynamic Mobile Edge Computing Networks"
+    },
+    "arXiv:2512.02646": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.02646",
+      "identity_tokens": [
+        "arXiv:2512.02646"
+      ],
+      "reason": "active storageに計算を埋め込みcomputing continuumへAIワークロードを分散するアーキテクチャだが、評価軸は学習時間・メモリ効率が中心でLLM推論サービングへの直接機構は示されず関連が薄いためborderline。",
+      "first_checked_at": "2026-12-04T13:20:43+00:00",
+      "last_checked_at": "2026-12-04T13:20:43+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Offloading artificial intelligence workloads across the computing continuum by means of active storage systems"
+    },
+    "arXiv:2011.05383": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2011.05383",
+      "identity_tokens": [
+        "arXiv:2011.05383"
+      ],
+      "reason": "PACSETはメモリ外の木アンサンブルについて相関ノードのインターリーブ配置でI/Oあたり有用データを増やし分類遅延を下げるが、対象はLLMではなく木モデルのシリアライズであり関連が薄いためborderline。",
+      "first_checked_at": "2026-12-04T13:20:43+00:00",
+      "last_checked_at": "2026-12-04T13:20:43+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "PACSET (Packed Serialized Trees): Reducing Inference Latency for Tree Ensemble Deployment"
+    },
+    "DOI:10.1109/cloud-summit61220.2024.00009": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/cloud-summit61220.2024.00009",
+      "identity_tokens": [
+        "DOI:10.1109/cloud-summit61220.2024.00009"
+      ],
+      "reason": "Stable Diffusion as a Service向けにCLIPスコアと遅延のSLOから推論ステップ数を予測し最短ジョブ優先で回すサービング枠組みだが、対象は拡散モデル画像生成でありLLM推論への直接適用は示されないためborderline。",
+      "first_checked_at": "2026-12-04T13:20:43+00:00",
+      "last_checked_at": "2026-12-04T13:20:43+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Inference Serving System for Stable Diffusion as a Service"
+    },
+    "DOI:10.1145/3447548.3467368": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3447548.3467368",
+      "identity_tokens": [
+        "DOI:10.1145/3447548.3467368"
+      ],
+      "reason": "BLOCKSETは勾配ブースティング木とランダムフォレストで推論に必要な部分だけをブロック整列シリアライズから選択的に読み込むことで遅延を下げるが、LLMではなく木アンサンブル専用で関連が薄いためborderline。",
+      "first_checked_at": "2026-12-04T13:20:43+00:00",
+      "last_checked_at": "2026-12-04T13:20:43+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "BLOCKSET (Block-Aligned Serialized Trees): Reducing Inference Latency for Tree ensemble Deployment"
+    },
+    "arXiv:2509.12207": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.12207",
+      "identity_tokens": [
+        "arXiv:2509.12207"
+      ],
+      "reason": "UrgenGoはストリーム束縛とカーネル起動遅延・一括同期で自動運転タスクのGPU締切ミスを減らす緊急度対応スケジューラだが、主目的は自動運転のリアルタイム性でありLLM推論への機構は示されないためborderline。",
+      "first_checked_at": "2026-12-04T13:20:43+00:00",
+      "last_checked_at": "2026-12-04T13:20:43+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "UrgenGo: Urgency-Aware Transparent GPU Kernel Launching for Autonomous Driving"
+    },
+    "arXiv:2610.22377": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.22377",
+      "identity_tokens": [
+        "arXiv:2610.22377"
+      ],
+      "reason": "エッジGPU上のセグメンテーションデコーダがメモリ帯域律速であることをプロファイリングし空間プーリングで高速化するが、対象は画像セグメンテーション応用でLLM推論ではないため",
+      "first_checked_at": "2026-12-04T13:20:43+00:00",
+      "last_checked_at": "2026-12-04T13:20:43+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Memory Bandwidth, Not FLOPs: Profiling and Accelerating Query-Based Segmentation Decoders on Edge GPUs"
+    },
+    "DOI:10.1109/ccgrid57682.2023.00027": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ccgrid57682.2023.00027",
+      "identity_tokens": [
+        "DOI:10.1109/ccgrid57682.2023.00027"
+      ],
+      "reason": "モデルと実行場所（クラウド／モバイル）を動的に選ぶDL推論フレームワークだが、対象は汎用モバイルDLアプリでLLMサービング機構ではないため",
+      "first_checked_at": "2026-12-04T13:20:43+00:00",
+      "last_checked_at": "2026-12-04T13:20:43+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Layercake: Efficient Inference Serving with Cloud and Mobile Resources"
+    },
+    "DOI:10.1109/tc.2024.3517745": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tc.2024.3517745",
+      "identity_tokens": [
+        "DOI:10.1109/tc.2024.3517745"
+      ],
+      "reason": "2:4構造化スパース行列積カーネルでCNN推論を高速化するが、対象はCNNでありLLMの注意・GEMV等の推論機構ではないため",
+      "first_checked_at": "2026-12-04T13:20:43+00:00",
+      "last_checked_at": "2026-12-04T13:20:43+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Context-Awareness and Hardware-Friendly Sparse Matrix Multiplication Kernel for CNN Inference Acceleration"
+    },
+    "DOI:10.1016/j.neucom.2024.128628": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1016/j.neucom.2024.128628",
+      "identity_tokens": [
+        "DOI:10.1016/j.neucom.2024.128628"
+      ],
+      "reason": "OpenGLテクスチャ入出力でモバイルGPU向け汎用DNN推論エンジンを提供するが、対象はグラフィクス連携等の汎用DNNでLLM推論ではないため",
+      "first_checked_at": "2026-12-04T13:20:43+00:00",
+      "last_checked_at": "2026-12-04T13:20:43+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "ShaderNN: A Lightweight and Efficient Inference Engine for Real-time Applications on Mobile GPUs"
+    },
+    "DOI:10.1109/tvt.2025.3579490": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tvt.2025.3579490",
+      "identity_tokens": [
+        "DOI:10.1109/tvt.2025.3579490"
+      ],
+      "reason": "車載IoV向けタスクオフロードで、Transformer大規模モデルは深層強化学習の行動生成器として使われるに過ぎず、LLM推論の実行・配信機構への貢献ではない",
+      "first_checked_at": "2026-12-04T13:20:44+00:00",
+      "last_checked_at": "2026-12-04T13:20:44+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Large Model Empowered Task Offloading for Multi- Access Edge Computing in the Internet of Vehicles"
+    },
+    "DOI:10.1109/wacv51458.2022.00369": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/wacv51458.2022.00369",
+      "identity_tokens": [
+        "DOI:10.1109/wacv51458.2022.00369"
+      ],
+      "reason": "特徴マップスパース性を分解畳み込みで計算するCNN推論高速化であり、機構は推論計算だがCNN専用でLLM推論への直接適用ではない",
+      "first_checked_at": "2026-12-04T13:20:44+00:00",
+      "last_checked_at": "2026-12-04T13:20:44+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "FalCon: Fine-grained Feature Map Sparsity Computing with Decomposed Convolutions for Inference Optimization"
+    },
+    "arXiv:2404.02868": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2404.02868",
+      "identity_tokens": [
+        "arXiv:2404.02868"
+      ],
+      "reason": "CXLメモリ上の汎用コアへML推論とベクトルDBをオフロードするモデル分割の検討で、オフロード機構は関連するが対象は汎用ML推論でLLM特化ではない",
+      "first_checked_at": "2026-12-04T13:20:44+00:00",
+      "last_checked_at": "2026-12-04T13:20:44+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "UDON: A case for offloading to general purpose compute on CXL memory"
+    },
+    "arXiv:2507.21739": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2507.21739",
+      "identity_tokens": [
+        "arXiv:2507.21739"
+      ],
+      "reason": "モバイルエッジでMLモデル推論を透過的にオフロードしrecord/replayでRPCを削減する仕組みだが、対象は汎用MLアプリでLLM推論ではない",
+      "first_checked_at": "2026-12-04T13:20:44+00:00",
+      "last_checked_at": "2026-12-04T13:20:44+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "RRTO: A High-Performance Transparent Offloading System for Model Inference in Mobile Edge Computing"
+    },
+    "DOI:10.3390/drones9070500": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.3390/drones9070500",
+      "identity_tokens": [
+        "DOI:10.3390/drones9070500"
+      ],
+      "reason": "UAV支援衛星エッジでのMLLMタスクオフロードと資源配分の最適化だが、主眼はネットワーク資源配分と軌道制御で推論実行機構ではない",
+      "first_checked_at": "2026-12-04T13:20:44+00:00",
+      "last_checked_at": "2026-12-04T13:20:44+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Accuracy-Aware MLLM Task Offloading and Resource Allocation in UAV-Assisted Satellite Edge Computing"
+    },
+    "arXiv:2502.01277": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2502.01277",
+      "identity_tokens": [
+        "arXiv:2502.01277"
+      ],
+      "reason": "エッジ映像解析DNNパイプライン向けに適応バッチングとGPU共置スケジューリングを行う推論サービングだが、対象は映像解析でLLMサービングではない",
+      "first_checked_at": "2026-12-04T13:20:44+00:00",
+      "last_checked_at": "2026-12-04T13:20:44+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "OctopInf: Workload-Aware Inference Serving for Edge Video Analytics"
+    },
+    "DOI:10.1109/wccct60665.2024.10541524": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/wccct60665.2024.10541524",
+      "identity_tokens": [
+        "DOI:10.1109/wccct60665.2024.10541524"
+      ],
+      "reason": "異種エッジデバイスへCNNを層内・層間分割しパイプライン並列で推論を高速化するが、対象はCNNエッジ推論でLLMではない",
+      "first_checked_at": "2026-12-04T13:20:44+00:00",
+      "last_checked_at": "2026-12-04T13:20:44+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SDPMP: Inference Acceleration of CNN Models in Heterogeneous Edge Environment"
+    },
+    "DOI:10.1109/ccgrid59990.2024.00053": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ccgrid59990.2024.00053",
+      "identity_tokens": [
+        "DOI:10.1109/ccgrid59990.2024.00053"
+      ],
+      "reason": "マルチモーダルデータで高負荷な深層学習推論を補完・代替してエッジ推論負荷を下げるが、対象はセンサストリーム解析でLLM推論ではない",
+      "first_checked_at": "2026-12-04T13:20:44+00:00",
+      "last_checked_at": "2026-12-04T13:20:44+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Leveraging Multi-Modal Data for Efficient Edge Inference Serving"
+    },
+    "arXiv:2404.09245": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2404.09245",
+      "identity_tokens": [
+        "arXiv:2404.09245"
+      ],
+      "reason": "ViTのトークン剪定を使い注目パッチのみをオフロードするエッジ支援映像解析の推論高速化で、機構はあるが映像ViT専用でLLM推論ではない",
+      "first_checked_at": "2026-12-04T13:20:44+00:00",
+      "last_checked_at": "2026-12-04T13:20:44+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Patch-of-Interest ViT Inference Acceleration System for Edge-Assisted Video Analytics"
+    },
+    "DOI:10.1109/globecom59602.2025.11431921": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/globecom59602.2025.11431921",
+      "identity_tokens": [
+        "DOI:10.1109/globecom59602.2025.11431921"
+      ],
+      "reason": "医療患者支援向けにエッジ配置とプライベートブロックチェーンを組み合わせた医療LLMデプロイ基盤を提案し応答性で実現可能性を示した研究であり、LLM配置に関わるが主目的は医療IoTのセキュリティ・スケーラビリティで推論機構の具体性は薄い。",
+      "first_checked_at": "2026-12-04T13:20:44+00:00",
+      "last_checked_at": "2026-12-04T13:20:44+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Edge and Private Blockchain-based Medical LLM Deployment Platform for Scalable and Secure Patient Support Systems"
+    },
+    "DOI:10.1109/tmc.2025.3620438": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tmc.2025.3620438",
+      "identity_tokens": [
+        "DOI:10.1109/tmc.2025.3620438"
+      ],
+      "reason": "資源制約デバイスとエッジサーバ間で推論モデルを分割する際、デバイス移動・ネットワーク変動に応じて分割とオフロードをオークション型アルゴリズムで動的決定するMobiSplitであり、推論分割・オフロードの機構は関連するが対象はLLMではなく汎用エッジインテリジェンスである。",
+      "first_checked_at": "2026-12-04T13:20:44+00:00",
+      "last_checked_at": "2026-12-04T13:20:44+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MobiSplit: Mobility-Aware Inference Partitioning and Offloading for Efficient Edge Intelligence"
+    },
+    "arXiv:2608.23831": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.23831",
+      "identity_tokens": [
+        "arXiv:2608.23831"
+      ],
+      "reason": "VLA等の汎用ロボット方策の推論遅延がマルコフ性を壊す問題に対し、確定済み行動と推論途中観測による状態拡張で非同期RLを可能にするARLIであり、推論遅延への対処を含むが主貢献はロボット方策のRL微調整枠組みである。",
+      "first_checked_at": "2026-12-04T13:20:44+00:00",
+      "last_checked_at": "2026-12-04T13:20:44+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Learning to Act While Waiting: RL Finetuning of Generalist Robot Policies Under Inference Latency"
+    },
+    "arXiv:2604.12110": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.12110",
+      "identity_tokens": [
+        "arXiv:2604.12110"
+      ],
+      "reason": "推薦基盤モデルの表現を投機的デコーディング着想で将来リクエストのユーザ‐アイテム対を予測して事前計算し、レイテンシ criticalなサービング経路から基盤モデル推論を分離するSOLARISをMeta広告で実運用した研究であり、投機的オフロードのサービング機構は関連するが対象はLLMではなく推薦モデルである。",
+      "first_checked_at": "2026-12-04T13:20:44+00:00",
+      "last_checked_at": "2026-12-04T13:20:44+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SOLARIS:Speculative Offloading of Latent-bAsed Representation for Inference Scaling"
+    },
+    "DOI:10.1109/iccea65460.2025.11102353": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iccea65460.2025.11102353",
+      "identity_tokens": [
+        "DOI:10.1109/iccea65460.2025.11102353"
+      ],
+      "reason": "EV充電ステーションの高並行車両検出向けにGPUメモリプーリングと貪欲配分で動的スケジューリングする手法だが、応用場面固有の配分でありLLM推論への一般機構は不明瞭なためborderline。",
+      "first_checked_at": "2026-12-04T13:20:45+00:00",
+      "last_checked_at": "2026-12-04T13:20:45+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Efficient GPU Memory Resource Scheduling Algorithm for Vehicle Detection Tasks in High Concurrent Scenarios"
+    },
+    "arXiv:2609.34657": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.34657",
+      "identity_tokens": [
+        "arXiv:2609.34657"
+      ],
+      "reason": "PyTorchのループネストをプロファイル誘導でホストとPIMのどちらへ配置するか決めるTorch-PIMコンパイラはデータ移動削減という推論にも関わる課題を扱うが、対象は汎用深層学習ワークロードで推論特化の配置機構は確認できないためborderline。",
+      "first_checked_at": "2026-12-04T13:20:45+00:00",
+      "last_checked_at": "2026-12-04T13:20:45+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Torch-PIM: Automated Profile-Guided PIM Offloading for PyTorch"
+    },
+    "arXiv:2611.01390": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.01390",
+      "identity_tokens": [
+        "arXiv:2611.01390"
+      ],
+      "reason": "凍結した視覚言語行動（VLA）モデルのアクションチャンク実行を、参照経路の時間再パラメータ化により学習なしで高速化する実行層PTSだが、主目的はロボット制御の実行時間短縮という応用であり、LLM推論システムの機構とは対象が異なるためborderline。",
+      "first_checked_at": "2026-12-04T13:20:45+00:00",
+      "last_checked_at": "2026-12-04T13:20:45+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Same Path, Less Time: Training-Free Fast Execution of Vision-Language-Action Models under Inference Latency"
+    },
+    "DOI:10.1109/jiot.2026.3725405": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/jiot.2026.3725405",
+      "identity_tokens": [
+        "DOI:10.1109/jiot.2026.3725405"
+      ],
+      "reason": "Internet of AgentsにおけるエージェントAIタスクの二層オフロードをStackelbergゲームと拡散モデルベースオークションで配分する枠組みで、推論集約タスクの遅延・メモリ占有にも触れるが、主眼はエージェント間の資源配分・経済機構であり推論システム自体の機構が不明瞭なためborderline。",
+      "first_checked_at": "2026-12-04T13:20:45+00:00",
+      "last_checked_at": "2026-12-04T13:20:45+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Hybrid Stackelberg Game and Diffusion-Based Auction for Two-Tier Agentic AI Task Offloading in Internet of Agents"
+    },
+    "DOI:10.1109/lca.2026.3680453": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/lca.2026.3680453",
+      "identity_tokens": [
+        "DOI:10.1109/lca.2026.3680453"
+      ],
+      "reason": "Intel DSAによるユーザ空間IPCのデータ移動オフロードを体系的に特性評価しコピーエンジン利用のトレードオフを示す計測研究で、データ移動は推論基盤にも関わるが、対象は汎用IPCでありLLM推論ワークロードでの検証や推論機構への直接貢献は確認できないためborderline。",
+      "first_checked_at": "2026-12-04T13:20:45+00:00",
+      "last_checked_at": "2026-12-04T13:20:45+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Characterizing System-Level Trade-Offs of Intel DSA for User-Space IPC Offloading"
+    },
+    "DOI:10.1109/lca.2026.3696219": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/lca.2026.3696219",
+      "identity_tokens": [
+        "DOI:10.1109/lca.2026.3696219"
+      ],
+      "reason": "インパッケージ光接続でGPUとメモリを分離するウェーハスケールGPUメモリプールを解析モデルHBM-poolで評価するハードウェア構想であり、メモリ容量・帯域はLLM推論の制約要因だが、対象は汎用AI向けメモリ基盤の解析的検討にとどまり推論システム機構は示されないためborderline。",
+      "first_checked_at": "2026-12-04T13:20:45+00:00",
+      "last_checked_at": "2026-12-04T13:20:45+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Wafer-Scale GPU Memory Pool With In-Package Optics for Enhanced Capacity and Bandwidth"
+    },
+    "DOI:10.1109/tcad.2025.3610065": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tcad.2025.3610065",
+      "identity_tokens": [
+        "DOI:10.1109/tcad.2025.3610065"
+      ],
+      "reason": "GPUのL1データキャッシュから追い出されたラインの再利用性に着目した高優先度ビクティムキャッシュHIVE+によるGPUメモリアクセス高速化であり、推論実行のメモリ階層にも関わり得るが、対象は汎用GPUアーキテクチャで推論特化の機構ではないためborderline。",
+      "first_checked_at": "2026-12-04T13:20:45+00:00",
+      "last_checked_at": "2026-12-04T13:20:45+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "HIVE+: An Enhanced High-Priority Victim Cache to Accelerate GPU Memory Accesses"
+    },
+    "DOI:10.1109/vlsid68508.2026.00074": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/vlsid68508.2026.00074",
+      "identity_tokens": [
+        "DOI:10.1109/vlsid68508.2026.00074"
+      ],
+      "reason": "ニアメモリコンピューティング向けに予備試行なしの推定ベース動的オフロードEP-Offでエネルギーと性能を両立させる手法だが、対象は汎用のデータ集約型アプリケーションであり、LLM推論のオフロード機構として具体化されていないためborderline。",
+      "first_checked_at": "2026-12-04T13:20:45+00:00",
+      "last_checked_at": "2026-12-04T13:20:45+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Energy and Performance Optimized Computation Offloading for Near-Memory Computing"
+    },
+    "arXiv:2503.21206": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2503.21206",
+      "identity_tokens": [
+        "arXiv:2503.21206"
+      ],
+      "reason": "グラフ型近似最近傍探索をCPU RAMとGPUを併用するPilotANNでメモリ制約下で高速化するベクトル検索システムであり、生成モデル応用にも言及するが、対象は検索基盤そのものでLLM推論サービングの機構ではないためborderline。",
+      "first_checked_at": "2026-12-04T13:20:45+00:00",
+      "last_checked_at": "2026-12-04T13:20:45+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "PilotANN: Memory-Bounded GPU Acceleration for Vector Search"
+    },
+    "arXiv:2602.21760": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.21760",
+      "identity_tokens": [
+        "arXiv:2602.21760"
+      ],
+      "reason": "条件付き拡散モデルの生成推論を、条件ベースのデータ分割と適応的パイプライン切替を組み合わせたハイブリッド並列で低遅延化する分散推論研究だが、対象は拡散モデルでありLLM推論システムへの直接貢献とは言い切れないためborderline。",
+      "first_checked_at": "2026-12-04T13:20:45+00:00",
+      "last_checked_at": "2026-12-04T13:20:45+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Accelerating Diffusion via Hybrid Data-Pipeline Parallelism Based on Conditional Guidance Scheduling"
+    },
+    "arXiv:2606.25432": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.25432",
+      "identity_tokens": [
+        "arXiv:2606.25432"
+      ],
+      "reason": "VLMの出力トークン数に着目し、簡潔で正しい事前学習データのキュレーションでCost-of-Passを下げる推論効率の主張だが、手段は学習データ整備であり推論時のサービング・デコード機構を提案するものではないためborderline。",
+      "first_checked_at": "2026-12-04T13:20:45+00:00",
+      "last_checked_at": "2026-12-04T13:20:45+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Brevity is the Soul of Inference Efficiency: Inducing Concision in VLMs via Data Curation"
+    },
+    "DOI:10.1145/3801093": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3801093",
+      "identity_tokens": [
+        "DOI:10.1145/3801093"
+      ],
+      "reason": "IceEdgeはCPU-GPUエッジサーバ向けML推論サービング基盤で、コンテナ分離と期限・熱配慮スケジューラによりフレーム落ちと温度上昇を抑えるが、対象はスマートシティ等の一般MLワークロードでLLM推論への直接貢献は確認できないため保留。",
+      "first_checked_at": "2026-12-04T13:20:46+00:00",
+      "last_checked_at": "2026-12-04T13:20:46+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "IceEdge: Thermal-Aware Machine Learning Inference Serving for Emerging Edge Applications"
+    },
+    "arXiv:2610.18139": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.18139",
+      "identity_tokens": [
+        "arXiv:2610.18139"
+      ],
+      "reason": "GPTQ/LDLQ系の因果誤差フィードバック係数を設計変数とするモデル量子化の理論解析で、Jacobian配慮の設計や言語モデル実験はあるものの、トレース最適性が有限レベル量子化の性能改善に直結しないことが示され、推論向け量子化としての実効が不明瞭なため保留。",
+      "first_checked_at": "2026-12-04T13:20:46+00:00",
+      "last_checked_at": "2026-12-04T13:20:46+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Revisiting Error Feedback for Model Quantization"
+    },
+    "arXiv:2408.02549": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2408.02549",
+      "identity_tokens": [
+        "arXiv:2408.02549"
+      ],
+      "reason": "6Gエッジ-クラウドに基盤モデルを配置し、LLM推論遅延モデルに基づき生成タスクのオフロード先と無線資源をin-context学習で決める提案だが、主貢献は通信資源割当とオフロード決定でありLLMサービング機構そのものではないため保留。",
+      "first_checked_at": "2026-12-04T13:20:46+00:00",
+      "last_checked_at": "2026-12-04T13:20:46+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Generative AI as a Service in 6G Edge-Cloud: Generation Task Offloading by In-Context Learning"
+    },
+    "arXiv:2311.16136": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2311.16136",
+      "identity_tokens": [
+        "arXiv:2311.16136"
+      ],
+      "reason": "ERASERはMLaaSにおける機械アンラーニングを推論サービングと協調させ、学習データ削除時の推論サービス陳腐化と情報露出を防ぐ枠組みだが、主目的は忘却権対応とプライバシーであり推論性能への貢献ではないため保留。",
+      "first_checked_at": "2026-12-04T13:20:46+00:00",
+      "last_checked_at": "2026-12-04T13:20:46+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "ERASER: Machine Unlearning in MLaaS via an Inference Serving-Aware Approach"
+    },
+    "DOI:10.1145/3582016.3582044": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3582016.3582044",
+      "identity_tokens": [
+        "DOI:10.1145/3582016.3582044"
+      ],
+      "reason": "DrGPUMはGPUアプリケーションのメモリ非効率をオブジェクト単位で特定するプロファイラで、ピークメモリ削減の指針を与えるが、対象は汎用GPUアプリでLLM推論に特化した機構ではないため保留。",
+      "first_checked_at": "2026-12-04T13:20:46+00:00",
+      "last_checked_at": "2026-12-04T13:20:46+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "DrGPUM: Guiding Memory Optimization for GPU-Accelerated Applications"
+    },
+    "arXiv:2404.00704": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2404.00704",
+      "identity_tokens": [
+        "arXiv:2404.00704"
+      ],
+      "reason": "Spongeは動的SLOを持つ深層学習推論サービングで、in-place垂直スケーリング・動的バッチング・リクエスト並べ替えにより資源効率を上げるが、対象はモバイル/IoT向け一般DL推論でLLMサービングへの直接適用は示されていないため保留。",
+      "first_checked_at": "2026-12-04T13:20:46+00:00",
+      "last_checked_at": "2026-12-04T13:20:46+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Sponge: Inference Serving with Dynamic SLOs Using In-Place Vertical Scaling"
+    },
+    "DOI:10.1007/s10791-026-10515-0": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1007/s10791-026-10515-0",
+      "identity_tokens": [
+        "DOI:10.1007/s10791-026-10515-0"
+      ],
+      "reason": "自己最適化AIデータシステムの系統的レビューで、学習型クエリ最適化・エッジ-クラウドオフロード・MLOps・RAGを横断するが、LLM推論システムへの直接の機構提案ではなく関連が薄いため保留。",
+      "first_checked_at": "2026-12-04T13:20:46+00:00",
+      "last_checked_at": "2026-12-04T13:20:46+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Self–Optimizing AI data systems: a systematic literature review of CQLE-Aware query optimization, Edge–cloud offloading, Cloud/HPC orchestration, Data–Centric MLOps, and RAG"
+    },
+    "DOI:10.1109/icc59461.2026.11587540": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icc59461.2026.11587540",
+      "identity_tokens": [
+        "DOI:10.1109/icc59461.2026.11587540"
+      ],
+      "reason": "具身エージェント向けにエッジキャッシュとクラウドRAGを組み合わせた基盤モデル推論オフロードCAIOを提案するが、主内容は屋内IoT無線環境におけるoutage確率の閉形式解析であり推論システム機構の評価ではないため保留。",
+      "first_checked_at": "2026-12-04T13:20:46+00:00",
+      "last_checked_at": "2026-12-04T13:20:46+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Cache-Driven Inference Offloading for Embodied Agents in Edge-Enabled IoT Networks"
     }
   }
 }

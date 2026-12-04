@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bdf8f4216a945985-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2609.23278",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2609.23278",
+    "identity_tokens": [
+      "arXiv:2609.23278"
+    ],
+    "reason": "ネットワーク競合を動的にモデル化したGPUクラスタシミュレータMoSimで分散学習ジョブの完了時間を再現する研究であり、シミュレーション対象が学習ジョブのスケジューリングであって推論ワークロードではないためunrelated。",
+    "first_checked_at": "2026-12-04T13:20:45+00:00",
+    "last_checked_at": "2026-12-04T13:20:45+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Accurate Simulation of Distributed Training Jobs with Network Contention Modeling"
+  },
+  "processed_at": "2026-12-04T13:20:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bdf8f4216a94",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

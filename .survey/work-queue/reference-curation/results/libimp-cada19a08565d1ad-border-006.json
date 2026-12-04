@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cada19a08565d1ad-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/tcad.2025.3610065",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/tcad.2025.3610065",
+    "identity_tokens": [
+      "DOI:10.1109/tcad.2025.3610065"
+    ],
+    "reason": "GPUのL1データキャッシュから追い出されたラインの再利用性に着目した高優先度ビクティムキャッシュHIVE+によるGPUメモリアクセス高速化であり、推論実行のメモリ階層にも関わり得るが、対象は汎用GPUアーキテクチャで推論特化の機構ではないためborderline。",
+    "first_checked_at": "2026-12-04T13:20:45+00:00",
+    "last_checked_at": "2026-12-04T13:20:45+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "HIVE+: An Enhanced High-Priority Victim Cache to Accelerate GPU Memory Accesses"
+  },
+  "processed_at": "2026-12-04T13:20:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cada19a08565",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
