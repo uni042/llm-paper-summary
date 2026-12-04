@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Generation with Dynamic Vocabulary",
+      "source_url": "https://arxiv.org/abs/2410.08481",
+      "year": 2024,
+      "published": "2024-10-11",
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "citation_count": 8,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "We introduce a new dynamic vocabulary for language models. It can involve arbitrary text spans during generation. These text spans act as basic generation bricks, akin to tokens in the traditional static vocabularies. We show that, the ability to generate multi-tokens atomically improve both generation quality and efficiency (compared to the standard language model, the MAUVE metric is increased by 25%, the latency is decreased by 20 %). The dynamic vocabulary can be deployed in a plug-and-play way, thus is attractive for various downstream applications. For example, we demonstrate that dynamic vocabulary can be applied to different domains in a training-free manner. It also helps to generate reliable citations in question answering tasks (substantially enhancing citation results without compromising answer accuracy).",
+      "identifiers": [
+        "SemanticScholar:aa00170f631ad7e732875d3ff13d2c2dda0419e5"
+      ],
+      "semantic_scholar_id": "aa00170f631ad7e732875d3ff13d2c2dda0419e5",
+      "canonical_id": "arXiv:2410.08481",
+      "arxiv_id": "2410.08481",
+      "doi": "10.48550/arXiv.2410.08481",
+      "authors": [
+        "Yanting Liu",
+        "Tao Ji",
+        "Chang-Zhi Sun",
+        "Yuan-Bin Wu",
+        "Xiao-Ling Wang"
+      ],
+      "priority": 18,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 10,
+        "citations": 8,
+        "citation_count": 8,
+        "total": 18,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 784,
+        "matched_prestigious_venue": "Empirical Methods in Natural Language Processing"
+      },
+      "reason": "言語モデルの生成において任意のテキストスパンを基本単位として原子的に複数トークンを生成できる動的語彙を導入し、標準的な言語モデルと比べてMAUVEで25%向上しレイテンシを20%削減したとabstractで具体的に示している。プラグアンドプレイに導入できる生成・デコード効率化の直接の技術的貢献が確認できるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-d8819305bd1c",
+    "round": "libimp-d8819305bd1c6faf-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-d8819305bd1c6faf-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-d8819305bd1c6faf-pre01.json",
+    "receipt": "sha256:3b13ffa2ad9984ed091d95693377c6c30e4604d2a2e73a0eff3133560d60485d"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-d8819305bd1c",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
