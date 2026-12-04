@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d8819305bd1c6faf-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2407.06841",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2407.06841",
+    "identity_tokens": [
+      "arXiv:2407.06841"
+    ],
+    "reason": "ハイパースペクトル目標検出にピラミッド型状態空間モデルを導入し、Mambaでスペクトル系列の長距離依存を線形複雑度でモデル化するHTD-Mambaを提案している。SSMの効率的な系列処理という関連要素はあるが、主目的は地球観測における画素単位の目標検出精度であり、LLM推論への直接貢献ではないためborderlineとした。",
+    "first_checked_at": "2026-12-04T04:36:15+00:00",
+    "last_checked_at": "2026-12-04T04:36:15+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "HTD-Mamba: Efficient Hyperspectral Target Detection With Pyramid State Space Model"
+  },
+  "processed_at": "2026-12-04T04:36:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d8819305bd1c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

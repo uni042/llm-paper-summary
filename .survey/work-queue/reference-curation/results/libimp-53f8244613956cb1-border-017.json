@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-53f8244613956cb1-border-017",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.16268",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.16268",
+    "identity_tokens": [
+      "arXiv:2610.16268"
+    ],
+    "reason": "テスト時学習（TTT）層が入力系列処理中に高速重みメモリを更新する際の予測由来更新の構造と役割を解析し、訓練済みチェックポイントへの介入でパープレキシティへの影響を測る研究であり、推論時に状態を更新する系列モデル機構とは関連する。ただし提示されるのは既存実装の理論的・実証的解析であり、推論効率を改善する新たな機構や高速化の実証はabstractにないためborderlineとした。",
+    "first_checked_at": "2026-12-04T04:36:13+00:00",
+    "last_checked_at": "2026-12-04T04:36:13+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Error Correction in Trained TTT Layers"
+  },
+  "processed_at": "2026-12-04T04:36:13+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-53f824461395",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

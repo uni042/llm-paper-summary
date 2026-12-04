@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-44f7e25ece5e1514-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:b39a012435f28e06d4832f56dd2dc11b33b14360",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:b39a012435f28e06d4832f56dd2dc11b33b14360",
+    "identity_tokens": [
+      "SemanticScholar:b39a012435f28e06d4832f56dd2dc11b33b14360",
+      "https://www.semanticscholar.org/paper/b39a012435f28e06d4832f56dd2dc11b33b14360"
+    ],
+    "reason": "MoE-Retrieverはマルチモーダル学習でモダリティが欠けた場合に、モーダル内・モーダル間の文脈を持つサンプル群からSparse MoEのルータで埋め込み候補を選択して欠損を補う枠組みであり、医療等の下流タスクの精度回復が目的で、MoEは検索機構の設計比喩として使われているにすぎず推論システムへの貢献はないためunrelated。",
+    "first_checked_at": "2026-12-04T04:36:12+00:00",
+    "last_checked_at": "2026-12-04T04:36:12+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Generate, Then Retrieve: Addressing Missing Modalities in Multimodal Learning via Generative AI and MoE"
+  },
+  "processed_at": "2026-12-04T04:36:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-44f7e25ece5e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

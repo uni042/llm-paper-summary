@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-53f8244613956cb1-border-018",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.17365",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.17365",
+    "identity_tokens": [
+      "arXiv:2610.17365"
+    ],
+    "reason": "複数クライアントと対話するLLMエージェントで共有された推論状態を通じて目標が漏れる現象を、KVキャッシュ内の目標表現を線形プローブで同定し該当ヘッドのキャッシュを除去する介入で検証しており、KVキャッシュの状態分離という推論運用上の論点に直接触れている。ただし目的は効率化ではなく意思決定の安全性と表現解析であり、スループットやメモリ削減の手法ではないためborderlineとした。",
+    "first_checked_at": "2026-12-04T04:36:13+00:00",
+    "last_checked_at": "2026-12-04T04:36:13+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "When Goals Leak Across Relationships: How Cached Goal Representations Shape Cross-Client Decisions"
+  },
+  "processed_at": "2026-12-04T04:36:13+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-53f824461395",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

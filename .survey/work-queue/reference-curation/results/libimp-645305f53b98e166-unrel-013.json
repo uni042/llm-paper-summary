@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-645305f53b98e166-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2607.23665",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2607.23665",
+    "identity_tokens": [
+      "arXiv:2607.23665"
+    ],
+    "reason": "動的言語のソースコード実行時効率を、Mixture-of-Prompts構造でLLMに多段最適化させるOptimoの提案であり、最適化対象はユーザープログラムのランタイムであって、LLM自身の推論・サービング・デコードの効率化機構はabstractに示されていないため対象外とする。",
+    "first_checked_at": "2026-12-04T04:36:13+00:00",
+    "last_checked_at": "2026-12-04T04:36:13+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Multi-level Code Optimization via Mixture of Prompts"
+  },
+  "processed_at": "2026-12-04T04:36:13+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-645305f53b98",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

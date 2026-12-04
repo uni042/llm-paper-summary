@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1ec8ef8fe6a52381-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.24315",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.24315",
+    "identity_tokens": [
+      "arXiv:2610.24315"
+    ],
+    "reason": "確率回路（PC）に潜在状態を持たせた場合の利用状況を相互情報量で分析し、Hidden Chow-Liu Treeの学習過程で潜在状態への依存が上限よりはるかに低く留まることを示す研究である。対象は生成モデルの表現力と学習ダイナミクスの解析であり、LLM推論・サービングの高速化やメモリ削減への技術的貢献はabstractに確認できないため対象外と判定した。",
+    "first_checked_at": "2026-12-04T04:36:12+00:00",
+    "last_checked_at": "2026-12-04T04:36:12+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Latent State Utilization in Probabilistic Circuits"
+  },
+  "processed_at": "2026-12-04T04:36:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1ec8ef8fe6a5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

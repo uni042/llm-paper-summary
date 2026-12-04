@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-fb3b5b8c9df7c4ce-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1609/aaai.v40i29.39595",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1609/aaai.v40i29.39595",
+    "identity_tokens": [
+      "DOI:10.1609/aaai.v40i29.39595"
+    ],
+    "reason": "QuoTAは長動画理解LVLMにおいて、クエリとの関連度に基づきフレーム単位の重要度を評価し、デコーダ層に入る前に視覚トークンを割り当てる学習不要のモジュールである。ただし同一の視覚トークン予算内での精度改善が成果であり、トークン削減による推論計算量の削減そのものは示されていない。",
+    "first_checked_at": "2026-12-04T04:36:16+00:00",
+    "last_checked_at": "2026-12-04T04:36:16+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "QuoTA: Query-oriented Token Assignment via CoT Query Decouple for Long Video Comprehension"
+  },
+  "processed_at": "2026-12-04T04:36:16+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-fb3b5b8c9df7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7ff9b4f028d210db-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.22174",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.22174",
+    "identity_tokens": [
+      "arXiv:2610.22174"
+    ],
+    "reason": "複数セッションにまたがる軌跡を扱うマルチセッションエージェント強化学習Mosaicの提案であり、セッション単位の貢献を分ける階層的最適化による学習手法が主題である。文脈圧縮やサブエージェント分岐という推論時技法との不整合を動機にはするが、提案自体は学習アルゴリズムであり推論システムの効率化ではないため対象外とした。",
+    "first_checked_at": "2026-12-04T04:36:14+00:00",
+    "last_checked_at": "2026-12-04T04:36:14+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Mosaic: Multi-Session Agentic Reinforcement Learning"
+  },
+  "processed_at": "2026-12-04T04:36:14+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7ff9b4f028d2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

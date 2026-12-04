@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-fa03e443053aacc0-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2609.04698",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2609.04698",
+    "identity_tokens": [
+      "arXiv:2609.04698"
+    ],
+    "reason": "Vision Transformerの推論で処理すべき画像トークンを強化学習で選択する適応的計算LookThereを提案し、入力の0.2%までの極端なスパース性でも精度を維持して計算量を削減する。推論高速化の機構自体は示されているが、対象は画像分類・セグメンテーション等の視覚タスクであり、LLM推論・サービングへの直接の適用や貢献はabstractからは薄いためborderlineとする。",
+    "first_checked_at": "2026-12-04T04:36:15+00:00",
+    "last_checked_at": "2026-12-04T04:36:15+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "LookThere! Sparse Vision by Reinforced Selection"
+  },
+  "processed_at": "2026-12-04T04:36:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-fa03e443053a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

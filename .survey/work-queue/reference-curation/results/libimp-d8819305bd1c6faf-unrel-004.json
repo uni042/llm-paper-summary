@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d8819305bd1c6faf-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2404.06969",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2404.06969",
+    "identity_tokens": [
+      "arXiv:2404.06969"
+    ],
+    "reason": "構造的因果モデルを固定点問題として定式化し、位相順序のゼロショット推論とトランスフォーマ型の因果生成モデル学習を組み合わせるFiPの論文である。新しい注意機構は因果構造のモデリングのためのもので、デコードやサービングの高速化を目的としたものではなく、因果生成モデリング自体が主題のため対象外とした。",
+    "first_checked_at": "2026-12-04T04:36:15+00:00",
+    "last_checked_at": "2026-12-04T04:36:15+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "FiP: a Fixed-Point Approach for Causal Generative Modeling"
+  },
+  "processed_at": "2026-12-04T04:36:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d8819305bd1c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

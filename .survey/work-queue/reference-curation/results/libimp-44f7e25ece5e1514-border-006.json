@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-44f7e25ece5e1514-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:02cc6581a40b2fe4d6a9a7bccbef6461732bf5ca",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:02cc6581a40b2fe4d6a9a7bccbef6461732bf5ca",
+    "identity_tokens": [
+      "SemanticScholar:02cc6581a40b2fe4d6a9a7bccbef6461732bf5ca",
+      "https://www.semanticscholar.org/paper/02cc6581a40b2fe4d6a9a7bccbef6461732bf5ca"
+    ],
+    "reason": "SALTy-RNはARM NeonからRISC-V VectorへのSIMDカーネル移植をLLM支援で行い、コンパイラフィードバックによる修復とSMTベースの意味等価性検証を経てXNNPackマイクロカーネル32件のRVV版を生成する枠組みであり、カーネル移植・検証という推論ライブラリ基盤に接する内容ではあるが、主眼はLLMによるコード翻訳の正しさ検証であってLLM推論システム自体の高速化ではないためborderline。",
+    "first_checked_at": "2026-12-04T04:36:12+00:00",
+    "last_checked_at": "2026-12-04T04:36:12+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Semantically Aligned LLM-driven code Translation for RVV and Neon"
+  },
+  "processed_at": "2026-12-04T04:36:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-44f7e25ece5e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e5ddc90275aa5a9d-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2505.07235",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2505.07235",
+    "identity_tokens": [
+      "arXiv:2505.07235"
+    ],
+    "reason": "神経心理音響符号化のため、知覚的重要度に応じて周波数帯域へビットレートを配分する多帯域スペクトル残差ベクトル量子化を備えるMUFFINの論文である。ここでの量子化・圧縮は音声符号化専用のもので、LLM推論向けの重み・KVキャッシュ圧縮とは異なる対象外の応用である。",
+    "first_checked_at": "2026-12-04T04:36:15+00:00",
+    "last_checked_at": "2026-12-04T04:36:15+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Multi-band Frequency Reconstruction for Neural Psychoacoustic Coding"
+  },
+  "processed_at": "2026-12-04T04:36:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e5ddc90275aa",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

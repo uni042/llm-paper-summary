@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-042b0a29000677ae-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/isca66397.2026.00151",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/isca66397.2026.00151",
+    "identity_tokens": [
+      "DOI:10.1109/isca66397.2026.00151"
+    ],
+    "reason": "Harmoniaは疎行列乗算アクセラレータ向けに、オフラインのタイル戦略導出と実行時のデータフロー切替を組み合わせた階層スケジューリングで性能1.75倍・エネルギー効率2.47倍を示す。疎テンソル演算は推論でも使われるが、本研究は汎用疎アクセラレータが対象で、LLM推論ワークロードへの適用や評価はabstractに示されていない。",
+    "first_checked_at": "2026-12-04T04:36:11+00:00",
+    "last_checked_at": "2026-12-04T04:36:11+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Harmonia: A Unified Hierarchical Scheduling Framework for Sparse Matrix Multiplication"
+  },
+  "processed_at": "2026-12-04T04:36:11+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-042b0a290006",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

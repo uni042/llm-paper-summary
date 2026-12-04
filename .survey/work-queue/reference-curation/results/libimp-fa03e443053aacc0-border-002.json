@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-fa03e443053aacc0-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2608.21407",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2608.21407",
+    "identity_tokens": [
+      "arXiv:2608.21407"
+    ],
+    "reason": "SmolVLAのアクションエキスパート内の因果的自己注意をMambaの選択的状態空間モデルへ置換し、実行ホライズンを伸ばした際の成功率維持と計算量のトレードオフ改善を示している。推論時の計算効率に触れてはいるが、対象はロボット制御ポリシーのモデルアーキテクチャ置換であり、LLM推論・サービング機構への直接の貢献は薄いためborderlineとする。",
+    "first_checked_at": "2026-12-04T04:36:15+00:00",
+    "last_checked_at": "2026-12-04T04:36:15+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Mamba-based Selective State Space Modeling Improves the Accuracy-Complexity Tradeoff of SmolVLA Vision-Language-Action Experts"
+  },
+  "processed_at": "2026-12-04T04:36:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-fa03e443053a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

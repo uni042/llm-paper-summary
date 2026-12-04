@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d8819305bd1c6faf-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2206.03726",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2206.03726",
+    "identity_tokens": [
+      "arXiv:2206.03726"
+    ],
+    "reason": "多数の事前学習モデルからなるモデルハブからの転移学習を扱い、入力ごとに経路重みを生成して活性化するモデルと集約方法を決めるHub-Pathwayを提案する論文である。計算コストへの言及は単一モデル転移の無駄への問題意識に留まり、最終目的は転移先タスクの性能向上であって、LLM推論システムの効率化ではないため対象外とした。",
+    "first_checked_at": "2026-12-04T04:36:15+00:00",
+    "last_checked_at": "2026-12-04T04:36:15+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Hub-Pathway: Transfer Learning from A Hub of Pre-trained Models"
+  },
+  "processed_at": "2026-12-04T04:36:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d8819305bd1c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

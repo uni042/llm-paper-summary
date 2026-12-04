@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-60da1433f93ef78b-unrel-019",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.21437/interspeech.2025-1703",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.21437/interspeech.2025-1703",
+    "identity_tokens": [
+      "DOI:10.21437/interspeech.2025-1703"
+    ],
+    "reason": "自己教師あり音声特徴とMambaを用いて音声ディープフェイク検出の汎化性能を高める手法であり、音声偽造検出という応用タスクが主題である。Mambaは判別特徴の抽出に使われているだけで、LLM推論システムへの貢献はないため対象外である。",
+    "first_checked_at": "2026-12-04T04:36:13+00:00",
+    "last_checked_at": "2026-12-04T04:36:13+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Leveraging SSL Speech Features and Mamba for Enhanced DeepFake Detection"
+  },
+  "processed_at": "2026-12-04T04:36:13+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-60da1433f93e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

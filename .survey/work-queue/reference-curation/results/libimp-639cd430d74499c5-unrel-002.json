@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-639cd430d74499c5-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.01934",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.01934",
+    "identity_tokens": [
+      "arXiv:2610.01934"
+    ],
+    "reason": "クエリ条件付きハイパーネットワークでLoRA重み更新の分布を予測し、テスト時に重みをサンプルして複数の適応モデルを得る分布型ハイパーネットワークの提案である。テスト時スケーリングの一形態ではあるが、貢献は適応手法そのものにあり、推論サービングやメモリ・計算機構への技術的貢献はabstractに示されていない。",
+    "first_checked_at": "2026-12-04T04:36:13+00:00",
+    "last_checked_at": "2026-12-04T04:36:13+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Learning to Predict Distributions over Weight Updates for Test-Time Adaptation"
+  },
+  "processed_at": "2026-12-04T04:36:13+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-639cd430d744",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

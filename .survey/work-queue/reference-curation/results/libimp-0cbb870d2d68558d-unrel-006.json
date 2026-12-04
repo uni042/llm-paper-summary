@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0cbb870d2d68558d-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2608.13006",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2608.13006",
+    "identity_tokens": [
+      "arXiv:2608.13006"
+    ],
+    "reason": "マルチホップ質問のグラフ検索で、取得済み証拠から残存クエリを生成して検索要求を改訂するEviReformによりRecall@5等を改善する検索手法の論文であり、対象はRAGの検索精度であって、LLM推論の実行・メモリ・スケジューリングへの技術的貢献はabstractに示されていない。",
+    "first_checked_at": "2026-12-04T04:36:11+00:00",
+    "last_checked_at": "2026-12-04T04:36:11+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "EviReform: Evidence-Guided Query Reformulation for Multi-Hop Graph Retrieval"
+  },
+  "processed_at": "2026-12-04T04:36:11+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0cbb870d2d68",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-82201a700400611f-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2609.22878",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2609.22878",
+    "identity_tokens": [
+      "arXiv:2609.22878"
+    ],
+    "reason": "タイトル自体が命令セットアーキテクチャ横断の計算推論ベンチマークであることを明示しており、対象はモデルの能力評価である。評価専用ベンチマークは推論システムへの技術的貢献を含まないためタイトル段階で対象外とする。",
+    "first_checked_at": "2026-12-04T04:36:14+00:00",
+    "last_checked_at": "2026-12-04T04:36:14+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "ISA-Bench: A Benchmark for Computational Reasoning Across Instruction Set Architectures"
+  },
+  "processed_at": "2026-12-04T04:36:14+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-82201a700400",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-82201a700400611f-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2609.36775",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2609.36775",
+    "identity_tokens": [
+      "arXiv:2609.36775"
+    ],
+    "reason": "タイトル自体が感情推論の頑健化を目的とする主観的方策最適化であることを明示しており、対象は感情理解という応用能力の学習である。LLM推論システムへのつながりはタイトル上示されていないためタイトル段階で対象外とする。",
+    "first_checked_at": "2026-12-04T04:36:14+00:00",
+    "last_checked_at": "2026-12-04T04:36:14+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "DSPO: Diversity-aware Subjective Policy Optimization for Robust Emotional Reasoning"
+  },
+  "processed_at": "2026-12-04T04:36:14+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-82201a700400",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

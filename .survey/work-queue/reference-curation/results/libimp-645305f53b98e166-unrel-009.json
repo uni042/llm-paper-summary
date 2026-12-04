@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-645305f53b98e166-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2607.19088",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2607.19088",
+    "identity_tokens": [
+      "arXiv:2607.19088"
+    ],
+    "reason": "教師の根拠文を段階別QAレコードへ変換して中間監督を与える学習時フレームワークDAISの提案で、GDPRやMedQA等での最終回答精度の向上が目的であり、評価時は元の入力のみを使う学習手法に留まるため、推論システムへの直接の技術的貢献はない。",
+    "first_checked_at": "2026-12-04T04:36:13+00:00",
+    "last_checked_at": "2026-12-04T04:36:13+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "DAIS: Dependency-Aware Intermediate QA Supervision for Complex Reasoning"
+  },
+  "processed_at": "2026-12-04T04:36:13+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-645305f53b98",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

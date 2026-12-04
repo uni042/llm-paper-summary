@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e5ddc90275aa5a9d-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2604.17325",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2604.17325",
+    "identity_tokens": [
+      "arXiv:2604.17325"
+    ],
+    "reason": "RAGで検索文書を質問志向の文体へ書き換えるQREAMを提案し、軽量な学生モデルQREAM-FTへ蒸留してLLMが検索証拠を利用しやすくする点はLLM利用時の文脈処理に関連する。しかし成果は事実性・証拠利用の改善が中心で、推論コストやサービング機構への直接の貢献はabstractからは薄いためborderlineとする。",
+    "first_checked_at": "2026-12-04T04:36:15+00:00",
+    "last_checked_at": "2026-12-04T04:36:15+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Align Documents to Questions: Question-Oriented Document Rewriting for Retrieval-Augmented Generation"
+  },
+  "processed_at": "2026-12-04T04:36:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e5ddc90275aa",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

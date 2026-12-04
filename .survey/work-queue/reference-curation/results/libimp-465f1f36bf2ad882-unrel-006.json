@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-465f1f36bf2ad882-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2408.10575",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2408.10575",
+    "identity_tokens": [
+      "arXiv:2408.10575"
+    ],
+    "reason": "テキスト・動画検索のため、特徴ピラミッドによる多スケール表現を線形計算量のMambaで学習するMUSEの論文である。効率的な学習器と称するが対象はクロスモーダル検索モデルの精度であり、LLMの推論・サービング機構ではない。",
+    "first_checked_at": "2026-12-04T04:36:12+00:00",
+    "last_checked_at": "2026-12-04T04:36:12+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "MUSE: Mamba is Efficient Multi-scale Learner for Text-video Retrieval"
+  },
+  "processed_at": "2026-12-04T04:36:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-465f1f36bf2a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

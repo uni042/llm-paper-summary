@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-60da1433f93ef78b-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2509.23050",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2509.23050",
+    "identity_tokens": [
+      "arXiv:2509.23050"
+    ],
+    "reason": "LVLMが視覚証拠より言語事前知識に依存する現象を、層ごとの埋め込み変化（Visual Integration PointやTVI推定量）で分析するモデル挙動の解釈研究である。推論の高速化やリソース削減の手法は提案されておらず、能力・内部機構の分析のみのため対象外である。",
+    "first_checked_at": "2026-12-04T04:36:13+00:00",
+    "last_checked_at": "2026-12-04T04:36:13+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Understanding Language Prior of LVLMs by Contrasting Chain-of-Embedding"
+  },
+  "processed_at": "2026-12-04T04:36:13+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-60da1433f93e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

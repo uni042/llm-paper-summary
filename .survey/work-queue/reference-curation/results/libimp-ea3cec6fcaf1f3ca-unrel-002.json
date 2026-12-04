@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ea3cec6fcaf1f3ca-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2607.27122",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2607.27122",
+    "identity_tokens": [
+      "arXiv:2607.27122"
+    ],
+    "reason": "消化管（GI）内視鏡画像に対するVQAという医療画像診断応用をタイトル自体が明示しており、小型VLMの学習レシピはその臨床タスクのためのものであって、LLM推論システムへの技術的貢献はタイトル上示されていないため、タイトル段階で対象外とする。",
+    "first_checked_at": "2026-12-04T04:36:15+00:00",
+    "last_checked_at": "2026-12-04T04:36:15+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Towards Grounded GI Endoscopy VQA via Multi-Task Learning on Small VLMs"
+  },
+  "processed_at": "2026-12-04T04:36:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ea3cec6fcaf1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

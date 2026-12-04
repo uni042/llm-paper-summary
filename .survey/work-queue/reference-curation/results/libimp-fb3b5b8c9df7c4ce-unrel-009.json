@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-fb3b5b8c9df7c4ce-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:8e6752adbbefdd38d3600a97d83880a02edcb0b3",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:8e6752adbbefdd38d3600a97d83880a02edcb0b3",
+    "identity_tokens": [
+      "SemanticScholar:8e6752adbbefdd38d3600a97d83880a02edcb0b3",
+      "https://www.semanticscholar.org/paper/8e6752adbbefdd38d3600a97d83880a02edcb0b3"
+    ],
+    "reason": "DatadogのSRE調査エージェント向けにオープンウェイトモデルを強化学習で事後学習したScout 1.0の技術報告であり、実インシデント由来の学習環境とAlertEvalでの評価が中心である。推論コストの低さは小規模な特化モデル採用の結果として述べられるに留まり、推論システムへの技術的貢献はない。",
+    "first_checked_at": "2026-12-04T04:36:16+00:00",
+    "last_checked_at": "2026-12-04T04:36:16+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Scout 1.0: Post-Training a Model for SRE Investigations"
+  },
+  "processed_at": "2026-12-04T04:36:16+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-fb3b5b8c9df7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

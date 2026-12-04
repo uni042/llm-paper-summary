@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d8819305bd1c6faf-border-019",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2007.05572",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2007.05572",
+    "identity_tokens": [
+      "arXiv:2007.05572"
+    ],
+    "reason": "深層自己回帰モデルの範囲密度推定において、クエリの疎構造を利用して不要な変数のサンプリングを省略するvariable skippingにより近似推論を10〜100倍効率化する手法の論文である。自己回帰モデルの推論高速化という技術自体は範囲と関連するが、適用先はデータベースのカーディナリティ推定等でありLLM生成・サービングへの直接貢献ではないためborderlineとした。",
+    "first_checked_at": "2026-12-04T04:36:15+00:00",
+    "last_checked_at": "2026-12-04T04:36:15+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Variable Skipping for Autoregressive Range Density Estimation"
+  },
+  "processed_at": "2026-12-04T04:36:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d8819305bd1c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2bfcc874dd8ec24d-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2501.07260",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2501.07260",
+    "identity_tokens": [
+      "arXiv:2501.07260"
+    ],
+    "reason": "単眼画像からの3D意味的シーン補完において、潜在空間での拡散生成に長系列を効率的に処理するSkip Mambaデノイザを組み込んだモデルを提案している。Mambaによる効率的な系列処理という要素はあるが、主目的は自動運転向けシーン補完の精度であり、LLM推論システムへの貢献ではないためborderlineとした。",
+    "first_checked_at": "2026-12-04T04:36:12+00:00",
+    "last_checked_at": "2026-12-04T04:36:12+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Skip Mamba Diffusion for Monocular 3D Semantic Scene Completion"
+  },
+  "processed_at": "2026-12-04T04:36:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2bfcc874dd8e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

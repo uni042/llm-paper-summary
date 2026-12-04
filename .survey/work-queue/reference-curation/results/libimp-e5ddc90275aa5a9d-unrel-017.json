@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e5ddc90275aa5a9d-unrel-017",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.22543",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.22543",
+    "identity_tokens": [
+      "arXiv:2510.22543"
+    ],
+    "reason": "検証可能報酬による強化学習で、正答だが推論過程に欠陥のあるrolloutが誤って強化される問題を分析し、欠陥を意識した方策最適化FAPOを提案する論文である。タイトルにEfficientとあるが効率化の対象は学習過程における推論能力の獲得であり、推論システムの高速化ではない。",
+    "first_checked_at": "2026-12-04T04:36:15+00:00",
+    "last_checked_at": "2026-12-04T04:36:15+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "FAPO: Flawed-Aware Policy Optimization for Efficient and Reliable Reasoning"
+  },
+  "processed_at": "2026-12-04T04:36:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e5ddc90275aa",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

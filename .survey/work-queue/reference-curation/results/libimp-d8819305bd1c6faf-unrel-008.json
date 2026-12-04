@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d8819305bd1c6faf-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2506.07528",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2506.07528",
+    "identity_tokens": [
+      "arXiv:2506.07528"
+    ],
+    "reason": "マルチホップな主張検証において、高レベルの推論エージェントと低レベルの検索エージェントを協調させるHARISを強化学習で訓練する論文である。検索と推論の連携は検証精度と解釈可能性の向上が目的であり、LLM推論システムとしての処理効率・スループット改善の機構は示されていないため対象外とした。",
+    "first_checked_at": "2026-12-04T04:36:15+00:00",
+    "last_checked_at": "2026-12-04T04:36:15+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Coordinating Search-Informed Reasoning and Reasoning-Guided Search in Claim Verification"
+  },
+  "processed_at": "2026-12-04T04:36:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d8819305bd1c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

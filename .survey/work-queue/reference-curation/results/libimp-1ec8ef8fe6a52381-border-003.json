@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1ec8ef8fe6a52381-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.25880",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.25880",
+    "identity_tokens": [
+      "arXiv:2610.25880"
+    ],
+    "reason": "単一モデルが教師と生徒を兼ねる自己蒸留において、ロールアウト生成と学習更新を分離して学習スループットを約2倍に高めるAsyncOPSDを提案する。生成を非同期化するシステム的工夫は推論基盤と接点があるものの、最終目的は蒸留学習の高速化であり推論時効率化そのものではないため、学習単独高速化に近いborderlineと判定した。",
+    "first_checked_at": "2026-12-04T04:36:12+00:00",
+    "last_checked_at": "2026-12-04T04:36:12+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Asynchronous On-Policy Self-Distillation"
+  },
+  "processed_at": "2026-12-04T04:36:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1ec8ef8fe6a5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

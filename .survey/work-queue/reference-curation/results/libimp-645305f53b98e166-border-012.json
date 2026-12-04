@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-645305f53b98e166-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2607.22226",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2607.22226",
+    "identity_tokens": [
+      "arXiv:2607.22226"
+    ],
+    "reason": "屋外Vision-Language Navigationをクラウドなしの完全オンボードで動かすEdge-BehAVの論文で、エッジ配置可能な小型言語モデル17種とオンラインAPIの精度・レイテンシを3種の計算プラットフォームで比較し、最良SLMが約9倍高速だったと報告する点はオンデバイス推論と関連する。ただし主目的はナビゲーション指示分解と目標位置特定の精度であり、推論システム自体の新機構ではないためborderlineとする。",
+    "first_checked_at": "2026-12-04T04:36:13+00:00",
+    "last_checked_at": "2026-12-04T04:36:13+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Offline Vision-Language Navigation with Geometric Goal Localization for Outdoor Environments"
+  },
+  "processed_at": "2026-12-04T04:36:13+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-645305f53b98",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

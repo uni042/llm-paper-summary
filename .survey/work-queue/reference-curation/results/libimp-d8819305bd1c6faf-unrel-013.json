@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d8819305bd1c6faf-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2302.10503",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2302.10503",
+    "identity_tokens": [
+      "arXiv:2302.10503"
+    ],
+    "reason": "オブジェクトスロット間の通信と再利用可能な機構の動的選択により物体ダイナミクスをモデル化するRSMの論文で、将来状態予測やVQA、行動計画での汎化を評価している。世界モデルの表現学習が主題であり、LLM等の推論実行効率への貢献はabstractに示されていないため対象外とした。",
+    "first_checked_at": "2026-12-04T04:36:15+00:00",
+    "last_checked_at": "2026-12-04T04:36:15+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Reusable Slotwise Mechanisms"
+  },
+  "processed_at": "2026-12-04T04:36:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d8819305bd1c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

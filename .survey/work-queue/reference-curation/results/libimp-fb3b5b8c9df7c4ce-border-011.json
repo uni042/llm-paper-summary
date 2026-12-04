@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-fb3b5b8c9df7c4ce-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:e9901cd7af1ef42e37774263487154caec09749c",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:e9901cd7af1ef42e37774263487154caec09749c",
+    "identity_tokens": [
+      "SemanticScholar:e9901cd7af1ef42e37774263487154caec09749c",
+      "https://www.semanticscholar.org/paper/e9901cd7af1ef42e37774263487154caec09749c"
+    ],
+    "reason": "RecStreamは推薦モデルのオンラインサービングにおいて、モデル特性と同時実行数に応じてCUDAストリーム構成をGNNで最適化し、推論レイテンシを最大74%削減するシステムである。サービング最適化そのものだが、対象はLLMではなく推薦モデルであり、本サーベイの中心であるLLM推論への直接適用は示されていない。",
+    "first_checked_at": "2026-12-04T04:36:16+00:00",
+    "last_checked_at": "2026-12-04T04:36:16+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "RecStream: Graph-aware Stream Management for Concurrent Recommendation Model Online Serving"
+  },
+  "processed_at": "2026-12-04T04:36:16+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-fb3b5b8c9df7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

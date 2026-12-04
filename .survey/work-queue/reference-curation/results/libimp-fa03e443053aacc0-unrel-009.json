@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-fa03e443053aacc0-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2609.08472",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2609.08472",
+    "identity_tokens": [
+      "arXiv:2609.08472"
+    ],
+    "reason": "状態を持つエージェントの権限十分な観測と永続的効果を形式化し、ランタイムアダプタとトランザクション的公開・回復を行うWTB基盤を提案する研究で、主眼はエージェントの権限意味論と効果の受理制御にある。エージェント実行基盤ではあるが、LLM推論の効率化やサービング機構への技術的貢献はabstractに示されていない。",
+    "first_checked_at": "2026-12-04T04:36:15+00:00",
+    "last_checked_at": "2026-12-04T04:36:15+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "From Evidence to Effect: Authority Semantics and Runtime Infrastructure for Stateful Agents"
+  },
+  "processed_at": "2026-12-04T04:36:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-fa03e443053a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

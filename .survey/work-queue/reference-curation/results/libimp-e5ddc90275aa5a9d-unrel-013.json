@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e5ddc90275aa5a9d-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2412.06182",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2412.06182",
+    "identity_tokens": [
+      "arXiv:2412.06182"
+    ],
+    "reason": "長い動画をクリップから全体へ段階的に解釈し、冗長性を視覚・テキスト両面で削減して詳細なテキスト表現を生成するFine-Detailed Video Story generationの論文である。長動画理解という映像応用が主題で、LLMの推論実行機構とは関係しない。",
+    "first_checked_at": "2026-12-04T04:36:15+00:00",
+    "last_checked_at": "2026-12-04T04:36:15+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Toward Long Video Understanding via Fine-Detailed Video Story Generation"
+  },
+  "processed_at": "2026-12-04T04:36:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e5ddc90275aa",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

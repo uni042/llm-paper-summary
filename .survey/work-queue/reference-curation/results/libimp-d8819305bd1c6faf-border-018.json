@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d8819305bd1c6faf-border-018",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2509.24008",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2509.24008",
+    "identity_tokens": [
+      "arXiv:2509.24008"
+    ],
+    "reason": "ビデオ理解において固定フレームサンプリングを改め、推論中に必要なフレームやクリップをツールで動的に要求するFrame-Interleaved Chain-of-Thoughtと、その学習のための動的解像度サンプリングを提案している。推論時の視覚情報取得を適応化する点は推論処理と関連するが、主眼はビデオ推論の精度であり計算量削減の具体的評価がabstractで明確でないためborderlineとした。",
+    "first_checked_at": "2026-12-04T04:36:15+00:00",
+    "last_checked_at": "2026-12-04T04:36:15+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "FrameMind: Frame-Interleaved Video Reasoning via Reinforcement Learning"
+  },
+  "processed_at": "2026-12-04T04:36:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d8819305bd1c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

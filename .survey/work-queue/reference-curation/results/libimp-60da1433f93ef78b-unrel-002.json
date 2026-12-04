@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-60da1433f93ef78b-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2505.20941",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2505.20941",
+    "identity_tokens": [
+      "arXiv:2505.20941"
+    ],
+    "reason": "事前学習モデルの全層特徴をMambaアダプタで融合し、3次元点群理解の精度を高めるパラメータ効率的適応手法であり、主目的は3D知覚タスクの性能向上である。LLM推論システムの効率化を目的とした手法ではなく、対象外である。",
+    "first_checked_at": "2026-12-04T04:36:13+00:00",
+    "last_checked_at": "2026-12-04T04:36:13+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "PMA: Towards Parameter-Efficient Point Cloud Understanding via Point Mamba Adapter"
+  },
+  "processed_at": "2026-12-04T04:36:13+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-60da1433f93e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

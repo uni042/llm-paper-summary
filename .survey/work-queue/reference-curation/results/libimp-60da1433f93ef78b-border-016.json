@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-60da1433f93ef78b-border-016",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/micro61859.2024.00090",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/micro61859.2024.00090",
+    "identity_tokens": [
+      "DOI:10.1109/micro61859.2024.00090"
+    ],
+    "reason": "疎テンソル代数アプリケーション向けに、演算子間再利用と反復間再利用を捉えるOEIデータフローと専用アーキテクチャSparsepipeを提案し、データ移動削減で大幅な高速化を示すハードウェア研究である。推論カーネルやアクセラレータ設計と関連はあるが、対象は汎用の疎テンソル計算でありLLM推論に特化した貢献ではないためborderlineとする。",
+    "first_checked_at": "2026-12-04T04:36:13+00:00",
+    "last_checked_at": "2026-12-04T04:36:13+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Sparsepipe: Sparse Inter-operator Dataflow Architecture with Cross-Iteration Reuse"
+  },
+  "processed_at": "2026-12-04T04:36:13+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-60da1433f93e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

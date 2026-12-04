@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e5ddc90275aa5a9d-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2607.29287",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2607.29287",
+    "identity_tokens": [
+      "arXiv:2607.29287"
+    ],
+    "reason": "多ドメイン機械翻訳で難易度に応じて直感的推論と熟慮的推論を使い分けるTranslation with Thoughtを、教師あり学習と強化学習で訓練する論文である。推論量の調整は翻訳品質と推論の経済性を狙う応用内の工夫であり、翻訳という応用自体が主目的で推論システムへの汎用貢献は確認できない。",
+    "first_checked_at": "2026-12-04T04:36:15+00:00",
+    "last_checked_at": "2026-12-04T04:36:15+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Translation with Thought: Difficulty-Adaptive Reasoning via Reinforcement Learning for Multi-Domain Machine Translation"
+  },
+  "processed_at": "2026-12-04T04:36:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e5ddc90275aa",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

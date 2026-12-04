@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-60da1433f93ef78b-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2211.02824",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2211.02824",
+    "identity_tokens": [
+      "arXiv:2211.02824"
+    ],
+    "reason": "ユーザごとに軽量なサブモデルへ入力をルーティングして逐次推薦の計算を削減するCANetの提案であり、推薦システムのモデル設計が主題である。適応的ルーティングによる計算削減は推薦モデルの配備向け工夫にとどまり、LLM推論・サービング基盤への貢献ではないため対象外である。",
+    "first_checked_at": "2026-12-04T04:36:13+00:00",
+    "last_checked_at": "2026-12-04T04:36:13+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "One Person, One Model—Learning Compound Router for Sequential Recommendation"
+  },
+  "processed_at": "2026-12-04T04:36:13+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-60da1433f93e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

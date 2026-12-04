@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-fb3b5b8c9df7c4ce-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:6910570b97c7393ca222650c01062138d89e187e",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:6910570b97c7393ca222650c01062138d89e187e",
+    "identity_tokens": [
+      "SemanticScholar:6910570b97c7393ca222650c01062138d89e187e",
+      "https://www.semanticscholar.org/paper/6910570b97c7393ca222650c01062138d89e187e"
+    ],
+    "reason": "Threshold Relative Attention（TRA）という新しい注意機構を提案し、flip-flop言語モデリングで自己注意の汎化失敗の原因を分析している。注意機構そのものの提案ではあるが、目的は汎化性能の解明であり、推論効率・計算量・メモリに関する評価や貢献はabstractに含まれない。",
+    "first_checked_at": "2026-12-04T04:36:16+00:00",
+    "last_checked_at": "2026-12-04T04:36:16+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Understanding Attention Glitches with Threshold Relative Attention"
+  },
+  "processed_at": "2026-12-04T04:36:16+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-fb3b5b8c9df7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-645305f53b98e166-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2607.11433",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2607.11433",
+    "identity_tokens": [
+      "arXiv:2607.11433"
+    ],
+    "reason": "オムニモーダルエージェントの計画において、増大する対話履歴を証拠台帳（evidence ledger）へ置換してプランナーのコンテキストをコンパクトに保ち、質問あたりコストをGemini-3.1-Proの約43%に抑えたとabstractが述べる点は推論時のコンテキスト管理・コスト削減と関連する。ただし主貢献はエージェント計画の精度向上であり、サービングやデコード機構そのものへの貢献ではないためborderlineとする。",
+    "first_checked_at": "2026-12-04T04:36:13+00:00",
+    "last_checked_at": "2026-12-04T04:36:13+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Omni-Decision: Evidence-Ledger Planning for Omni-Modal Agents"
+  },
+  "processed_at": "2026-12-04T04:36:13+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-645305f53b98",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c744a8a8c20f9a6e-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2012.06701",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2012.06701",
+    "identity_tokens": [
+      "arXiv:2012.06701"
+    ],
+    "reason": "量子制御という異分野主題がタイトル自体に明示されており、LLM推論・サービングの論点はタイトルに現れていないためタイトル走査で対象外とした。",
+    "first_checked_at": "2026-12-04T04:36:14+00:00",
+    "last_checked_at": "2026-12-04T04:36:14+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Noise-Robust End-to-End Quantum Control using Deep Autoregressive Policy Networks"
+  },
+  "processed_at": "2026-12-04T04:36:14+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c744a8a8c20f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

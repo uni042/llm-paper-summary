@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e5ddc90275aa5a9d-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2508.07616",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2508.07616",
+    "identity_tokens": [
+      "arXiv:2508.07616"
+    ],
+    "reason": "教師モデルの誘導を学生モデルのrolloutへ混ぜるGRPOベースの対話的学習ThinkTuningで、自己反省的な思考行動を訓練により獲得させる論文である。テスト時スケーリングを背景としつつも提案は学習手法であり、推論時の計算制御や高速化の技術ではない。",
+    "first_checked_at": "2026-12-04T04:36:15+00:00",
+    "last_checked_at": "2026-12-04T04:36:15+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "ThinkTuning: Instilling Cognitive Reflections without Distillation"
+  },
+  "processed_at": "2026-12-04T04:36:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e5ddc90275aa",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

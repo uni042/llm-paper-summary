@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-82201a700400611f-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2608.26111",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2608.26111",
+    "identity_tokens": [
+      "arXiv:2608.26111"
+    ],
+    "reason": "タイトル自体がバッテリーの予後・健全性管理への大規模モデル適用のレビューであることを明示しており、対象は電池の劣化予測・保守という異分野応用である。LLM推論システムへのつながりはタイトル上示されていないためタイトル段階で対象外とする。",
+    "first_checked_at": "2026-12-04T04:36:14+00:00",
+    "last_checked_at": "2026-12-04T04:36:14+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Large models for battery prognostics and health management: A review and future roadmap"
+  },
+  "processed_at": "2026-12-04T04:36:14+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-82201a700400",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-fb3b5b8c9df7c4ce-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:6028f9fc843f642053a215c837085df32bb1fb61",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:6028f9fc843f642053a215c837085df32bb1fb61",
+    "identity_tokens": [
+      "SemanticScholar:6028f9fc843f642053a215c837085df32bb1fb61",
+      "https://www.semanticscholar.org/paper/6028f9fc843f642053a215c837085df32bb1fb61"
+    ],
+    "reason": "PRISMは5Gネットワークの大量ログに対するRAG型Q&Aで、テンプレート化と相関ベースの剪定によりLLM推論前のトークン数を最大85%圧縮し生成レイテンシを3倍以上削減する。推論前コンテキスト削減という具体的技術を含むが、5Gログ解析という特定応用のパイプラインが主目的である。",
+    "first_checked_at": "2026-12-04T04:36:16+00:00",
+    "last_checked_at": "2026-12-04T04:36:16+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Log Pruning for Eﬀicient Q&A in 5G Networks"
+  },
+  "processed_at": "2026-12-04T04:36:16+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-fb3b5b8c9df7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

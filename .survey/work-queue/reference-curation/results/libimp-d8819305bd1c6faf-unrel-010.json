@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d8819305bd1c6faf-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.21086",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.21086",
+    "identity_tokens": [
+      "arXiv:2510.21086"
+    ],
+    "reason": "同型暗号で全勾配を保護しながら、辞書とルックアップテーブルへの分解と暗号化配慮型プルーニングで通信量を数百分の一に削減する連合学習DictPFLの論文である。効率化の対象は連合学習の訓練通信と訓練時間であり、定義上学習単独の高速化に当たるため、推論効率化を目的とする本サーベイでは対象外とした。",
+    "first_checked_at": "2026-12-04T04:36:15+00:00",
+    "last_checked_at": "2026-12-04T04:36:15+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "DictPFL: Efficient and Private Federated Learning on Encrypted Gradients"
+  },
+  "processed_at": "2026-12-04T04:36:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d8819305bd1c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

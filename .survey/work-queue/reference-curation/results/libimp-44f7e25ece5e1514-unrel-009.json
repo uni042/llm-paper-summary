@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-44f7e25ece5e1514-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:c5be4d4baa797c3db049a064ab7f4d51b92d9230",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:c5be4d4baa797c3db049a064ab7f4d51b92d9230",
+    "identity_tokens": [
+      "SemanticScholar:c5be4d4baa797c3db049a064ab7f4d51b92d9230",
+      "https://www.semanticscholar.org/paper/c5be4d4baa797c3db049a064ab7f4d51b92d9230"
+    ],
+    "reason": "本論文はLLMがユーザの希望と異なる言語で応答してしまうlanguage confusionに対し、in-context learningやSFTの文脈消費・データ収集コストを避けるため、言語感受性のある推論時介入で混乱を検出・評価する手法を提案するが、目的は出力言語の正しさという生成品質の改善であり、推論の速度・メモリ・スループットへの貢献はabstractに示されていないためunrelated。",
+    "first_checked_at": "2026-12-04T04:36:12+00:00",
+    "last_checked_at": "2026-12-04T04:36:12+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Mitigating Language Confusion through Inference-time Intervention"
+  },
+  "processed_at": "2026-12-04T04:36:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-44f7e25ece5e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

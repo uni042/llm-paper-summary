@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-fb3b5b8c9df7c4ce-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1007/s00371-025-03823-x",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1007/s00371-025-03823-x",
+    "identity_tokens": [
+      "DOI:10.1007/s00371-025-03823-x"
+    ],
+    "reason": "脳MRIにおける海馬と扁桃体の同時セグメンテーションを目的としたMEHA-Netの提案であり、Mambaと階層的注意は医用画像解析の精度向上のために用いられている。LLM推論やサービングの効率化とは無関係な医用画像応用である。",
+    "first_checked_at": "2026-12-04T04:36:16+00:00",
+    "last_checked_at": "2026-12-04T04:36:16+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Mamba-enhanced hierarchical attention network for precise visualization of hippocampus and amygdala"
+  },
+  "processed_at": "2026-12-04T04:36:16+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-fb3b5b8c9df7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

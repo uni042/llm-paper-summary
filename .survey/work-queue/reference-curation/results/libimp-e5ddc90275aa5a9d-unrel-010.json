@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e5ddc90275aa5a9d-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:8d077cab83e13f37ef15bdb76e8a4c68ea469f62",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:8d077cab83e13f37ef15bdb76e8a4c68ea469f62",
+    "identity_tokens": [
+      "SemanticScholar:8d077cab83e13f37ef15bdb76e8a4c68ea469f62",
+      "https://www.semanticscholar.org/paper/8d077cab83e13f37ef15bdb76e8a4c68ea469f62"
+    ],
+    "reason": "固有表現認識と関係抽出のため、スパン同士の相互関係を符号器内でマーカーを詰め込むPacked Levitated Markersで表現するPL-Markerの論文である。ACE04／ACE05での抽出精度と従来法比の速度向上が述べられるが、対象は事前学習符号器による情報抽出タスクであり、LLM推論・サービングの仕組みではない。",
+    "first_checked_at": "2026-12-04T04:36:15+00:00",
+    "last_checked_at": "2026-12-04T04:36:15+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Pack Together: Entity and Relation Extraction with Levitated Marker"
+  },
+  "processed_at": "2026-12-04T04:36:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e5ddc90275aa",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

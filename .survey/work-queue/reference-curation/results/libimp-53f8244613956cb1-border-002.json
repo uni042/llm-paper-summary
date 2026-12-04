@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-53f8244613956cb1-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.04801",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.04801",
+    "identity_tokens": [
+      "arXiv:2610.04801"
+    ],
+    "reason": "AI推論インフラの状態・観測・意思決定を物理・計算・ネットワーク・サービング過程にわたって記述するAIDという枠組みを提案し、キャッシュ表現やワークロード履歴の検証プロトコルにも触れており推論基盤の計測・モデリングとは関連する。ただし提示されるのは理論的な定式化と解析結果が中心で、具体的なサービング手法や効率改善の実証はabstractでは確認できないため、貢献が間接的としてborderlineとした。",
+    "first_checked_at": "2026-12-04T04:36:12+00:00",
+    "last_checked_at": "2026-12-04T04:36:12+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "AID: A Framework for AI Infrastructure Dynamics"
+  },
+  "processed_at": "2026-12-04T04:36:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-53f824461395",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
