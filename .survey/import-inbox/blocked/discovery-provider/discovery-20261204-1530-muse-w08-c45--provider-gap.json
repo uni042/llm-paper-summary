@@ -1,0 +1,31 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261204-w08-c45::provider-gap",
+  "reference_main_sha": "27aefabea29631fd95f96b4396e708b8010a3ddb",
+  "record_count": 1,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2603.06601",
+      "identity_tokens": [
+        "arXiv:2603.06601",
+        "https://arxiv.org/abs/2603.06601"
+      ],
+      "title": "Switchable Activation Networks",
+      "reason": "各ニューラルユニットへ入力依存の決定的二値ゲートを備えるSWAN（Switchable Activation Networks）を提案し、ユニットの活性・非活性を学習させることで計算を適応的に配分し、動的推論の効率化と、展開用のコンパクトな密モデルへの変換の両方を単一の枠組みで実現しており、プルーニングや低ランク分解のような静的圧縮とは異なる推論時計算削減への直接の技術的貢献がabstractで具体的に確認できる。",
+      "source_url": "https://arxiv.org/abs/2603.06601",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T15:30:00+09:00",
+      "last_checked_at": "2026-12-04T15:30:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 338
+    }
+  ],
+  "parent_run_key": "muse-20261204-w08-c45",
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261204-1530-muse-w08-c45.json",
+  "provider_gap_ids": [
+    "arXiv:2603.06601"
+  ]
+}
