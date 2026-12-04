@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2946d84d5399759d-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1145/3788550.3794866",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1145/3788550.3794866",
+    "identity_tokens": [
+      "DOI:10.1145/3788550.3794866"
+    ],
+    "reason": "自己適応システム向け指示コントローラ合成の探索方策を、複数ポリシーを組み合わせるMoE強化学習で頑健化する研究であり、LLM推論システムへの貢献は要旨にないためunrelated。",
+    "first_checked_at": "2026-12-04T12:57:09+00:00",
+    "last_checked_at": "2026-12-04T12:57:09+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Robust Exploration in Directed Controller Synthesis via Mixture-of-Experts Reinforcement Learning"
+  },
+  "processed_at": "2026-12-04T12:57:09+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2946d84d5399",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

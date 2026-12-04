@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-18f5059e0e08b035-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1016/j.neucom.2025.131887",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1016/j.neucom.2025.131887",
+    "identity_tokens": [
+      "DOI:10.1016/j.neucom.2025.131887"
+    ],
+    "reason": "画像テキスト検索でSigLIP等の専門家とcosine類似度Top-kルーティング、困難サンプル重視の対照学習を組み合わせるDA-MoEのクロスモーダル意味整列であり、LLM推論基盤ではない。",
+    "first_checked_at": "2026-12-04T12:57:09+00:00",
+    "last_checked_at": "2026-12-04T12:57:09+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Discrepancy-aware contrastive learning with mixture of experts for cross-modal image-text semantic alignment"
+  },
+  "processed_at": "2026-12-04T12:57:09+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-18f5059e0e08",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

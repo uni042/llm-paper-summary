@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-470acab074962f7c-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2411.10669",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2411.10669",
+    "identity_tokens": [
+      "arXiv:2411.10669"
+    ],
+    "reason": "MLLMのマルチタスク競合を解くため各専門家をLoRA構造にしたAwaker2.5-VLは学習・推論の高速化を謳うが、主目的はマルチモーダルモデルの能力獲得であり、推論システムとしての機構の具体性が要旨では薄いためborderline。",
+    "first_checked_at": "2026-12-04T12:57:09+00:00",
+    "last_checked_at": "2026-12-04T12:57:09+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Awaker2.5-VL: Stably Scaling MLLMs with Parameter-Efficient Mixture of Experts"
+  },
+  "processed_at": "2026-12-04T12:57:09+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-470acab07496",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

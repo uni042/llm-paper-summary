@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9fc2dfc442528b44-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2607.04360",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2607.04360",
+    "identity_tokens": [
+      "arXiv:2607.04360"
+    ],
+    "reason": "条件付き生成モデルの候補生成器をサンプルベースMMDとsoftmaxゲートによるMoEMAでモデル平均する統計理論であり、対象は生成モデルの加重統合の最適性でLLM推論基盤ではない。",
+    "first_checked_at": "2026-12-04T12:57:10+00:00",
+    "last_checked_at": "2026-12-04T12:57:10+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Optimal Mixture-of-Experts Model Averaging for Conditional Generative Models"
+  },
+  "processed_at": "2026-12-04T12:57:10+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9fc2dfc44252",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

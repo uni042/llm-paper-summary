@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-05fcd6b291df436c-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/access.2023.3253128",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/access.2023.3253128",
+    "identity_tokens": [
+      "DOI:10.1109/access.2023.3253128"
+    ],
+    "reason": "文中の対象語のフレーム同定というフレーム意味解析タスクへ、品詞依存情報とPropBank役割をMoEで統合する分類モデルのため、LLM推論システムではない。",
+    "first_checked_at": "2026-12-04T12:57:08+00:00",
+    "last_checked_at": "2026-12-04T12:57:08+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Multiple POS Dependency-Aware Mixture of Experts for Frame Identification"
+  },
+  "processed_at": "2026-12-04T12:57:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-05fcd6b291df",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

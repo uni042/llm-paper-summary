@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-470acab074962f7c-border-020",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2509.20577",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2509.20577",
+    "identity_tokens": [
+      "arXiv:2509.20577"
+    ],
+    "reason": "入力の複雑さに応じて深さ特化専門家を動的に組み立てるDS-MoEは推論時の計算配分を狙うが、要旨は概念的枠組みの提示が中心で、サービングやカーネル等の具体的推論機構が確認できないためborderline。",
+    "first_checked_at": "2026-12-04T12:57:09+00:00",
+    "last_checked_at": "2026-12-04T12:57:09+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Dynamic Reasoning Chains Through Depth-Specialized Mixture-of-Experts in Transformer Architectures"
+  },
+  "processed_at": "2026-12-04T12:57:09+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-470acab07496",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

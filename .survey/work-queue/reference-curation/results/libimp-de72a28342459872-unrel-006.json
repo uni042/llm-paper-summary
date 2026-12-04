@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-de72a28342459872-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2603.25046",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2603.25046",
+    "identity_tokens": [
+      "arXiv:2603.25046"
+    ],
+    "reason": "MP-MoEはベトナムの河川流域における降水予測のため、Matrix Profileに基づく構造認識損失で専門家の選択を導く気象予測モデルであり、LLM推論システムとは無関係なためunrelatedとする。",
+    "first_checked_at": "2026-12-04T12:57:11+00:00",
+    "last_checked_at": "2026-12-04T12:57:11+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "MP-MoE: Matrix Profile-Guided Mixture of Experts for Precipitation Forecasting"
+  },
+  "processed_at": "2026-12-04T12:57:11+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-de72a2834245",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

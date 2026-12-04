@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-898c089f8e367507-unrel-020",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.54097/fp1ba208",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.54097/fp1ba208",
+    "identity_tokens": [
+      "DOI:10.54097/fp1ba208"
+    ],
+    "reason": "PoseMoE Formerは単眼3D人体姿勢推定において動作カテゴリごとの姿勢特徴差をMoEで捉えるリハビリ機器向け姿勢推定モデルであり、LLM推論とは無関係なためunrelatedとする。",
+    "first_checked_at": "2026-12-04T12:57:10+00:00",
+    "last_checked_at": "2026-12-04T12:57:10+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Research on a Transformer Algorithm with Mixture-of-Experts for 3D Human Pose Estimation"
+  },
+  "processed_at": "2026-12-04T12:57:10+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-898c089f8e36",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

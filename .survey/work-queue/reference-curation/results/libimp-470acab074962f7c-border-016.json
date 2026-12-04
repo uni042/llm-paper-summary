@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-470acab074962f7c-border-016",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2503.23007",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2503.23007",
+    "identity_tokens": [
+      "arXiv:2503.23007"
+    ],
+    "reason": "疎MoEの表現崩壊を確率的学習で抑えるS2MoEは推論コスト28%削減を報告するが、主眼はルータの学習安定化という学習側の課題であり、推論システムへの直接貢献は限定的なためborderline。",
+    "first_checked_at": "2026-12-04T12:57:09+00:00",
+    "last_checked_at": "2026-12-04T12:57:09+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "S2MoE: Robust Sparse Mixture of Experts via Stochastic Learning"
+  },
+  "processed_at": "2026-12-04T12:57:09+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-470acab07496",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
