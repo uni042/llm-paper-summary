@@ -1,0 +1,314 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261204-w18-d30",
+ "reference_main_sha": "d6aae76f84d1432e7cd4be68a4f7e1d0fcd6325a",
+ "record_count": 19,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:ef0b717336ab5815cd65fcc683ebeec654e321d2",
+   "identity_tokens": [
+    "SemanticScholar:ef0b717336ab5815cd65fcc683ebeec654e321d2",
+    "https://www.semanticscholar.org/paper/ef0b717336ab5815cd65fcc683ebeec654e321d2"
+   ],
+   "title": "Douyin Multimodal Embedding Model Technical Report",
+   "reason": "Douyin向けマルチモーダル埋め込みモデルDMEの技術報告で、対照事前学習と潜在推論・再構成による埋め込みの意味十分性を学習するモデル訓練が主内容であり、十億規模索引への効率はbi-encoderとしての性質に留まり、LLM推論サービング機構への直接貢献は要旨にないため対象外。",
+   "source_url": "https://www.semanticscholar.org/paper/ef0b717336ab5815cd65fcc683ebeec654e321d2",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:00:00+09:00",
+   "last_checked_at": "2026-12-04T22:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 365
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:f3794c9ea4e5c3f2d7bd465088f5cab6c09c1bca",
+   "identity_tokens": [
+    "SemanticScholar:f3794c9ea4e5c3f2d7bd465088f5cab6c09c1bca",
+    "https://www.semanticscholar.org/paper/f3794c9ea4e5c3f2d7bd465088f5cab6c09c1bca"
+   ],
+   "title": "S TRUCTURE -A WARE P ARAMETER -E FFICIENT M ACHINE U NLEARNING ON T RANSFORMER M ODELS",
+   "reason": "Transformerのヘッドとフィルタに学習可能なマスクを当てて影響の大きいパラメータだけを更新する機械アンラーニング手法SPE-Unlearnの提案で、忘却権対応のための訓練側処理であり、推論実行の高速化やサービング機構ではないため対象外。",
+   "source_url": "https://www.semanticscholar.org/paper/f3794c9ea4e5c3f2d7bd465088f5cab6c09c1bca",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:00:00+09:00",
+   "last_checked_at": "2026-12-04T22:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 366
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2312.03734",
+   "identity_tokens": [
+    "arXiv:2312.03734",
+    "https://arxiv.org/abs/2312.03734"
+   ],
+   "title": "Conditional Prompt Tuning for Multimodal Fusion",
+   "reason": "一方のモダリティ表現を条件として凍結した他方エンコーダへプロンプトを与える条件付きプロンプトチューニングとMoPEによるマルチモーダル融合の学習手法で、訓練可能パラメータ0.7%という学習効率の話であり、LLM推論システムへの貢献はないため対象外。",
+   "source_url": "https://arxiv.org/abs/2312.03734",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:00:00+09:00",
+   "last_checked_at": "2026-12-04T22:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 370
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2406.15377",
+   "identity_tokens": [
+    "arXiv:2406.15377",
+    "https://arxiv.org/abs/2406.15377"
+   ],
+   "title": "Model Callers for Transforming Predictive and Generative AI Applications",
+   "reason": "モデル呼び出しを仲介するソフトウェア抽象『model caller』を既存のモデルサービング枠組みの先に置く提案で、予測レイテンシ低減や監視を謳うが、要旨ではレイテンシを下げる具体機構が示されずPythonライブラリ試作の域に留まるため、推論基盤との関連は薄くborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2406.15377",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:00:00+09:00",
+   "last_checked_at": "2026-12-04T22:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 371
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2408.10517",
+   "identity_tokens": [
+    "arXiv:2408.10517",
+    "https://arxiv.org/abs/2408.10517"
+   ],
+   "title": "Decision MetaMamba: Enhancing Selective SSM in Offline RL with Heterogeneous Sequence Mixing",
+   "reason": "オフライン強化学習向けにMambaのトークンミキサを密な系列ミキサへ置換したDecision MetaMambaの提案で、RLタスクの性能とパラメータ効率を競う応用研究であり、LLM推論の実行機構とは無関係なため対象外。",
+   "source_url": "https://arxiv.org/abs/2408.10517",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:00:00+09:00",
+   "last_checked_at": "2026-12-04T22:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 373
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2411.10764",
+   "identity_tokens": [
+    "arXiv:2411.10764",
+    "https://arxiv.org/abs/2411.10764"
+   ],
+   "title": "ML2Tuner: Efficient Code Tuning via Multi-Level Machine Learning Models",
+   "reason": "深層学習アクセラレータ向け自動チューニングで、無効な構成を妥当性予測モデルで除きコンパイル過程の隠れ特徴で性能予測するML2Tunerの提案だが、対象はVTA/TVM系のコンパイル探索でありLLM推論カーネルの実行時最適化への直接貢献は要旨で確認できないためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2411.10764",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:00:00+09:00",
+   "last_checked_at": "2026-12-04T22:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 375
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2412.04778",
+   "identity_tokens": [
+    "arXiv:2412.04778",
+    "https://arxiv.org/abs/2412.04778"
+   ],
+   "title": "IterL2Norm: Fast Iterative L2-Normalization",
+   "reason": "Transformer型LLMがメモリ律速である前提で、レイヤ正規化をM×M演算エンジンと同一チップ上で行う反復L2正規化IterL2NormをCMOSマクロとして実装し、ホスト‐アクセラレータ間のデータ移動削減と5反復以内の収束を示しており、LLM推論向け演算カーネル／ハードウェアへの直接貢献が確認できるためacceptとする。",
+   "source_url": "https://arxiv.org/abs/2412.04778",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:00:00+09:00",
+   "last_checked_at": "2026-12-04T22:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 376
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2501.16322",
+   "identity_tokens": [
+    "arXiv:2501.16322",
+    "https://arxiv.org/abs/2501.16322"
+   ],
+   "title": "Implicit Bias in Matrix Factorization and its Explicit Realization in a New Architecture",
+   "reason": "勾配降下による行列分解の暗黙バイアスを、ノルム球制約と対角因子を持つ新しい分解モデルUDVで理論的・実験的に示す研究で、低ランク表現の学習理論が主内容であり、推論システムの機構ではないため対象外。",
+   "source_url": "https://arxiv.org/abs/2501.16322",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:00:00+09:00",
+   "last_checked_at": "2026-12-04T22:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 377
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2503.00714",
+   "identity_tokens": [
+    "arXiv:2503.00714",
+    "https://arxiv.org/abs/2503.00714"
+   ],
+   "title": "Speculative Ad-hoc Querying",
+   "reason": "主LLMが推論している間に小型補助LLMがデータベースを投機的に準備するWonderシステムで、クエリ形状予測による事前コンパイルやキャッシュ温めでSQL実行時間を最大31.8%削減するが、投機対象はDB側の作業でありLLMの投機的デコードやサービング自体への貢献ではないためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2503.00714",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:00:00+09:00",
+   "last_checked_at": "2026-12-04T22:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 378
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2503.13004",
+   "identity_tokens": [
+    "arXiv:2503.13004",
+    "https://arxiv.org/abs/2503.13004"
+   ],
+   "title": "TFDM: Time-Variant Frequency-Based Point Cloud Diffusion with Mamba",
+   "reason": "3D点群生成の拡散モデルに潜在Mambaブロックと時間変化する周波数エンコーダを組み込んだTFDMの提案で、ShapeNetでの生成品質と生成時の計算量削減を扱う画像・3D生成応用であり、LLM推論システムとは無関係なため対象外。",
+   "source_url": "https://arxiv.org/abs/2503.13004",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:00:00+09:00",
+   "last_checked_at": "2026-12-04T22:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 379
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2504.12323",
+   "identity_tokens": [
+    "arXiv:2504.12323",
+    "https://arxiv.org/abs/2504.12323"
+   ],
+   "title": "The Other Side of the Coin: Exploring Fairness in Retrieval-Augmented Generation",
+   "reason": "RAG導入がLLMの公平性へ与える影響をモデル規模・検索器・検索源を変えて実験分析し、FairFTとFairFilterで公平性改善を図る研究で、公平性の評価と緩和が主目的であり推論効率やサービング機構への貢献はないため対象外。",
+   "source_url": "https://arxiv.org/abs/2504.12323",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:00:00+09:00",
+   "last_checked_at": "2026-12-04T22:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 380
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2506.12474",
+   "identity_tokens": [
+    "arXiv:2506.12474",
+    "https://arxiv.org/abs/2506.12474"
+   ],
+   "title": "Generalizable Trajectory Prediction via Inverse Reinforcement Learning with Mamba-Graph Architecture",
+   "reason": "逆強化学習で推論した多様な報酬関数とMambaブロック＋グラフ注意による交通エージェントの軌跡予測手法で、都市交差点・ラウンドアバウトでの運転行動モデリング応用であり、LLM推論とは無関係なため対象外。",
+   "source_url": "https://arxiv.org/abs/2506.12474",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:00:00+09:00",
+   "last_checked_at": "2026-12-04T22:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 383
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2506.20699",
+   "identity_tokens": [
+    "arXiv:2506.20699",
+    "https://arxiv.org/abs/2506.20699"
+   ],
+   "title": "Structural Decoupling: A Scaffold-Flow Theory of Generalization and Alignment",
+   "reason": "文脈の発見・維持を担う構造的学習理論StrLTと幅（width）の概念、足場と流れを分離するstructural decoupling原理を提示する一般化・整合性の理論論文で、推論システムの具体機構を扱わないため対象外。",
+   "source_url": "https://arxiv.org/abs/2506.20699",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:00:00+09:00",
+   "last_checked_at": "2026-12-04T22:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 384
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2507.01213",
+   "identity_tokens": [
+    "arXiv:2507.01213",
+    "https://arxiv.org/abs/2507.01213"
+   ],
+   "title": "AF-MAT: Aspect-aware Flip-and-Fuse xLSTM for Aspect-based Sentiment Analysis",
+   "reason": "アスペクトベース感情分析向けにアスペクトゲート付きmLSTMとFlipMix融合を備えたxLSTMモデルAF-MATの提案で、製品レビュー等の意見抽出タスクの精度を競うNLP応用であり、LLM推論の実行機構ではないため対象外。",
+   "source_url": "https://arxiv.org/abs/2507.01213",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:00:00+09:00",
+   "last_checked_at": "2026-12-04T22:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 385
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2508.13599",
+   "identity_tokens": [
+    "arXiv:2508.13599",
+    "https://arxiv.org/abs/2508.13599"
+   ],
+   "title": "Towards Efficient Vision State Space Models via Token Merging",
+   "reason": "視覚向け状態空間モデルのトークン削減手法MaMeで、状態遷移パラメータΔを重要度指標としてトークンを統合し分類・動画・音声で効率と精度の両立を図るが、対象は視覚SSMでありLLM推論への直接適用や検証は要旨にないためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2508.13599",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:00:00+09:00",
+   "last_checked_at": "2026-12-04T22:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 390
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2508.20867",
+   "identity_tokens": [
+    "arXiv:2508.20867",
+    "https://arxiv.org/abs/2508.20867"
+   ],
+   "title": "MSRS: Evaluating Multi-Source Retrieval-Augmented Generation",
+   "reason": "複数情報源から検索して長文を合成するRAGを評価するベンチマークMSRS-Story／MSRS-Meetと評価枠組みの構築が主内容で、評価のみの研究であり推論システムへの機構的貢献はないため対象外。",
+   "source_url": "https://arxiv.org/abs/2508.20867",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:00:00+09:00",
+   "last_checked_at": "2026-12-04T22:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 391
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2509.03426",
+   "identity_tokens": [
+    "arXiv:2509.03426",
+    "https://arxiv.org/abs/2509.03426"
+   ],
+   "title": "Time-Scaling State-Space Models for Dense Video Captioning",
+   "reason": "密な動画キャプション生成向けに転移状態を持つ状態空間モデルでSSMを時間方向へ拡張し、オンライン生成と7分の1のFLOPsを示すが、対象は動画理解タスクのモデル改良でありLLM推論サービングの機構ではないため対象外。",
+   "source_url": "https://arxiv.org/abs/2509.03426",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:00:00+09:00",
+   "last_checked_at": "2026-12-04T22:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 392
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2509.14622",
+   "identity_tokens": [
+    "arXiv:2509.14622",
+    "https://arxiv.org/abs/2509.14622"
+   ],
+   "title": "Adversarial Distilled Retrieval-Augmented Guarding Model for Online Malicious Intent Detection",
+   "reason": "オンライン悪意意図検出のための敵対的蒸留RAGガードモデルADRAGで、149Mの小型生徒モデルが300QPSで最大5.6倍低レイテンシと謳うが、主目的は安全性検出という応用タスクであり、汎用のLLM推論機構への貢献は限定的なためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2509.14622",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:00:00+09:00",
+   "last_checked_at": "2026-12-04T22:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 393
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2509.22951",
+   "identity_tokens": [
+    "arXiv:2509.22951",
+    "https://arxiv.org/abs/2509.22951"
+   ],
+   "title": "Tiny-QMoE",
+   "reason": "大規模MoEの量子化圧縮QMoEを、H100級サーバではなく統一メモリ4〜8GBのiPhone等のモバイル環境へ適用する構想を論じるTiny-QMoEだが、要旨は先行研究の紹介と制約の列挙が中心で、自身の圧縮機構や評価結果が具体的に示されないためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2509.22951",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:00:00+09:00",
+   "last_checked_at": "2026-12-04T22:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 394
+  }
+ ]
+}

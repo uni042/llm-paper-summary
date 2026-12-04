@@ -1,0 +1,138 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261204-w18-d28",
+ "reference_main_sha": "d6aae76f84d1432e7cd4be68a4f7e1d0fcd6325a",
+ "record_count": 8,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1145/3722212.3724493",
+   "identity_tokens": [
+    "DOI:10.1145/3722212.3724493",
+    "https://doi.org/10.1145/3722212.3724493"
+   ],
+   "title": "First Workshop on Novel Optimizations for Visionary AI Systems (NOVAS)",
+   "reason": "AIとデータ管理の交点を扱うNOVASワークショップの紹介で、大規模コンテキスト推論のスケーラビリティや資源制約といった課題には触れるが、具体的なサービング機構の提案ではなくワークショップ概要にとどまる",
+   "source_url": "https://doi.org/10.1145/3722212.3724493",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:00:00+09:00",
+   "last_checked_at": "2026-12-04T22:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 316
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.18653/v1/2024.findings-naacl.21",
+   "identity_tokens": [
+    "DOI:10.18653/v1/2024.findings-naacl.21",
+    "https://doi.org/10.18653/v1/2024.findings-naacl.21"
+   ],
+   "title": "Examining Modularity in Multilingual LMs via Language-Specialized Subnetworks",
+   "reason": "多言語LM（XLM-R）内で言語特化サブネットワークのモジュール性が自然に生じるかを訓練データ帰属で分析した研究で、スパースなモジュール構造はMoE等と関連するが推論高速化やサービングへの機構的貢献は要旨にない",
+   "source_url": "https://doi.org/10.18653/v1/2024.findings-naacl.21",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:00:00+09:00",
+   "last_checked_at": "2026-12-04T22:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 319
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.32604/cmc.2026.083113",
+   "identity_tokens": [
+    "DOI:10.32604/cmc.2026.083113",
+    "https://doi.org/10.32604/cmc.2026.083113"
+   ],
+   "title": "Closed-Loop Edge Intelligence: A Self-Adaptive Multimodal Authentication Framework for Conversational Systems",
+   "reason": "顔・音声のマルチモーダル生体認証を対話システムのセキュリティ境界とするCloud-Fog-Edge型Closed-Loop Edge Intelligence枠組みで、エッジ配置は含むが主目的はコンプライアンス環境での認証でありLLM推論基盤への貢献は薄い",
+   "source_url": "https://doi.org/10.32604/cmc.2026.083113",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:00:00+09:00",
+   "last_checked_at": "2026-12-04T22:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 322
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.48550/arXiv.2311.09058",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2311.09058",
+    "https://doi.org/10.48550/arXiv.2311.09058"
+   ],
+   "title": "New Horizons in Parameter Regularization: A Constraint Approach",
+   "reason": "weight decayの代替としてパラメータ行列の統計量に上限を課す制約付きパラメータ正則化CPRを提案する学習最適化の研究で、評価も画像・言語モデリングの学習であり推論システムではない",
+   "source_url": "https://doi.org/10.48550/arXiv.2311.09058",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:00:00+09:00",
+   "last_checked_at": "2026-12-04T22:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 327
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.48550/arXiv.2605.06582",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2605.06582",
+    "https://doi.org/10.48550/arXiv.2605.06582"
+   ],
+   "title": "PairAlign: A Framework for Sequence Tokenization via Self-Alignment with Applications to Audio Tokenization",
+   "reason": "2つの内容保存ビューから正準トークン列を自己整合で学習する自己回帰型音声トークン化フレームワークPairAlignで、対象は音声トークナイザの学習でありLLM推論サービングやデコード機構ではない",
+   "source_url": "https://doi.org/10.48550/arXiv.2605.06582",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:00:00+09:00",
+   "last_checked_at": "2026-12-04T22:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 329
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.7488/ERA/533",
+   "identity_tokens": [
+    "DOI:10.7488/ERA/533",
+    "https://doi.org/10.7488/ERA/533"
+   ],
+   "title": "Approximating neural machine translation for efficiency",
+   "reason": "ニューラル機械翻訳を近似する博士論文で、勾配圧縮は並列学習の通信削減、パラメータ圧縮はメモリ削減を狙うが、主題はNMTの近似学習とクライアント配布でありLLM推論システムへの直接貢献は要旨では限定的である",
+   "source_url": "https://doi.org/10.7488/ERA/533",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:00:00+09:00",
+   "last_checked_at": "2026-12-04T22:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 332
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:063952eb45898bf6effdb0030f1f307d64fc8190",
+   "identity_tokens": [
+    "SemanticScholar:063952eb45898bf6effdb0030f1f307d64fc8190",
+    "https://www.semanticscholar.org/paper/063952eb45898bf6effdb0030f1f307d64fc8190"
+   ],
+   "title": "REDTABS: A Collection of Report Document Datasets for Long Text and Multi-Table Summarization",
+   "reason": "企業の年次報告書を対象とする長文・複数表要約データセット集合REDTABSとSegment-Alignment型要約手法SATTを提示する文書要約の研究で、データセットと応用手法が中心でありLLM推論システムではない",
+   "source_url": "https://www.semanticscholar.org/paper/063952eb45898bf6effdb0030f1f307d64fc8190",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:00:00+09:00",
+   "last_checked_at": "2026-12-04T22:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 333
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "SemanticScholar:0c897ad56f2fa5a88ea8bdf52e6d37826874c33f",
+   "identity_tokens": [
+    "SemanticScholar:0c897ad56f2fa5a88ea8bdf52e6d37826874c33f",
+    "https://www.semanticscholar.org/paper/0c897ad56f2fa5a88ea8bdf52e6d37826874c33f"
+   ],
+   "title": "M O E: L EVERAGING U NSAFE D ATA TO T RAIN",
+   "reason": "有害コーパスで学習したLoRA専門家にunsafe知識を隔離し、推論時に軽量ゲーティングで動的に編成して安全で有益な応答を生成するSafeMoEアラインメント枠組みで、MoEルーティングは使うが目的は安全性でありサービング効率への貢献ではない",
+   "source_url": "https://www.semanticscholar.org/paper/0c897ad56f2fa5a88ea8bdf52e6d37826874c33f",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T22:00:00+09:00",
+   "last_checked_at": "2026-12-04T22:00:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 334
+  }
+ ]
+}
