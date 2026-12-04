@@ -1,0 +1,234 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261204-w16-d15",
+ "reference_main_sha": "83a276fd9b13f48ff1eea9152111c3a8293af6a1",
+ "record_count": 14,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2509.07309",
+   "identity_tokens": [
+    "arXiv:2509.07309",
+    "https://arxiv.org/abs/2509.07309"
+   ],
+   "title": "PIE: Performance Interval Estimation for Free-Form Generation Tasks",
+   "reason": "自由形式生成タスクの評価指標スコアとその不確実性区間を回帰モデルで予測するPIEの提案であり、対象は生成品質の評価・信頼度推定そのもので、LLM推論の実行効率やサービング機構への貢献は要旨に確認できない。",
+   "source_url": "https://arxiv.org/abs/2509.07309",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:30:00+09:00",
+   "last_checked_at": "2026-12-04T21:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 252
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2509.18093",
+   "identity_tokens": [
+    "arXiv:2509.18093",
+    "https://arxiv.org/abs/2509.18093"
+   ],
+   "title": "SEQR: Secure and Efficient QR-based LoRA Routing",
+   "reason": "多数のLoRAアダプタから入力に合うものを推論時に選ぶ無教師LoRAルーティングSEQRを、活性化ノルム最大化の定式化と効率・保証付きの探索アルゴリズムで実現しており、マルチアダプタLLMサービングのルーティング機構への直接の貢献が確認できる。",
+   "source_url": "https://arxiv.org/abs/2509.18093",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:30:00+09:00",
+   "last_checked_at": "2026-12-04T21:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 253
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.06973",
+   "identity_tokens": [
+    "arXiv:2510.06973",
+    "https://arxiv.org/abs/2510.06973"
+   ],
+   "title": "Addressing the ID-Matching Challenge in Long Video Captioning",
+   "reason": "長編動画キャプションで同一人物をフレーム間で対応付けるID-MatchingをLVLMの事前知識で改善するRICEとそのベンチマークの提案であり、対象は動画キャプションの能力向上で、推論システムへの技術的貢献はない。",
+   "source_url": "https://arxiv.org/abs/2510.06973",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:30:00+09:00",
+   "last_checked_at": "2026-12-04T21:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 255
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2510.09770",
+   "identity_tokens": [
+    "arXiv:2510.09770",
+    "https://arxiv.org/abs/2510.09770"
+   ],
+   "title": "GOLD PANNING: Strategic Context Shuffling for Needle-in-Haystack Reasoning",
+   "reason": "長文コンテキストのneedle-in-haystack推論で文書順序を推論時に能動的に並べ替えるGOLD PANNINGは推論時コンテキスト操作の枠組みだが、狙いは位置バイアス緩和による正答率向上であり、計算量やサービング効率への貢献は示されていないため関連は薄い。",
+   "source_url": "https://arxiv.org/abs/2510.09770",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:30:00+09:00",
+   "last_checked_at": "2026-12-04T21:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 256
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2511.01104",
+   "identity_tokens": [
+    "arXiv:2511.01104",
+    "https://arxiv.org/abs/2511.01104"
+   ],
+   "title": "HarnessLLM: Automatic Testing Harness Generation via Reinforcement Learning",
+   "reason": "LLMにテストハーネスコードを書かせるためSFTとRLVRで学習するHarnessLLMであり、対象は自動テスト生成という応用タスクとその学習パイプラインで、推論時の検証利用も補助的であり推論システムへの直接貢献はない。",
+   "source_url": "https://arxiv.org/abs/2511.01104",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:30:00+09:00",
+   "last_checked_at": "2026-12-04T21:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 258
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2511.16233",
+   "identity_tokens": [
+    "arXiv:2511.16233",
+    "https://arxiv.org/abs/2511.16233"
+   ],
+   "title": "FT-NCFM: An Influence-Aware Data Distillation Framework for Efficient VLA Models",
+   "reason": "VLAモデルの学習データを因果帰属で選別し生成的に蒸留するFT-NCFMで、効果は学習時間と学習データ量の削減にあり、対象は学習側のデータ効率化であってVLA推論の実行機構ではない。",
+   "source_url": "https://arxiv.org/abs/2511.16233",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:30:00+09:00",
+   "last_checked_at": "2026-12-04T21:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 259
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2512.00466",
+   "identity_tokens": [
+    "arXiv:2512.00466",
+    "https://arxiv.org/abs/2512.00466"
+   ],
+   "title": "SCALE: Selective Resource Allocation for Overcoming Performance Bottlenecks in Mathematical Test-time Scaling",
+   "reason": "数学推論のテスト時計算をサブ問題の難易度に応じて選択的に配分するSCALEは、推論時の計算資源配分を一様配分から難易度適応へ変え、精度向上と同時に計算コスト33〜53%削減を実測しており、推論時資源スケジューリングへの直接の貢献が確認できる。",
+   "source_url": "https://arxiv.org/abs/2512.00466",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:30:00+09:00",
+   "last_checked_at": "2026-12-04T21:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 260
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2512.14465",
+   "identity_tokens": [
+    "arXiv:2512.14465",
+    "https://arxiv.org/abs/2512.14465"
+   ],
+   "title": "Context-Picker: Dynamic context selection using multi-stage reinforcement learning",
+   "reason": "長文QAで必要十分な証拠部分集合を選ぶContext-Pickerはコンテキスト量を絞る機構を持つが、強化学習ポリシーの目的は検索証拠の精度とQA正答率であり、推論コストやスループットへの効果は要旨で定量化されていないため貢献は薄い。",
+   "source_url": "https://arxiv.org/abs/2512.14465",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:30:00+09:00",
+   "last_checked_at": "2026-12-04T21:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 261
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1002/cpe.70463",
+   "identity_tokens": [
+    "DOI:10.1002/cpe.70463",
+    "https://doi.org/10.1002/cpe.70463"
+   ],
+   "title": "Attribute Grouping‐Based Outlier Detection Using Dynamic Dimensional Embedding Representations",
+   "reason": "カテゴリカルデータの高次元外れ値検出を属性グルーピングと動的次元埋め込みで改善する手法であり、対象は表データの異常検知そのもので、LLM推論との接点は埋め込み表現という語彙のみで技術的貢献はない。",
+   "source_url": "https://doi.org/10.1002/cpe.70463",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:30:00+09:00",
+   "last_checked_at": "2026-12-04T21:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 263
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ACCESS.2026.3665806",
+   "identity_tokens": [
+    "DOI:10.1109/ACCESS.2026.3665806",
+    "https://doi.org/10.1109/ACCESS.2026.3665806"
+   ],
+   "title": "DSVA: An Iterative Refinement Multi-Agent Framework for NL-to-MTL Translation",
+   "reason": "自然言語要求をMetric Temporal Logicへ翻訳する複数LLMエージェントの反復洗練枠組みDSVAであり、対象はサイバーフィジカルシステムの仕様形式化という応用で、推論・サービング機構への貢献は要旨に確認できない。",
+   "source_url": "https://doi.org/10.1109/ACCESS.2026.3665806",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:30:00+09:00",
+   "last_checked_at": "2026-12-04T21:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 270
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ACCESS.2026.3720265",
+   "identity_tokens": [
+    "DOI:10.1109/ACCESS.2026.3720265",
+    "https://doi.org/10.1109/ACCESS.2026.3720265"
+   ],
+   "title": "Query-Driven Evidence Retrieval for Efficient 3-D Question Answering",
+   "reason": "3D質問応答で密な映像や点群をそのままVideo LLMへ入れず、クエリ関連の視覚証拠だけを構築して渡すOpti3Dは入力削減による計算オーバーヘッド低減を掲げるが、主目的は3D QAの精度と幻覚抑制であり、推論効率の定量評価が要旨の中心ではないため関連は薄い。",
+   "source_url": "https://doi.org/10.1109/ACCESS.2026.3720265",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:30:00+09:00",
+   "last_checked_at": "2026-12-04T21:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 272
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ACCESS.2026.3748784",
+   "identity_tokens": [
+    "DOI:10.1109/ACCESS.2026.3748784",
+    "https://doi.org/10.1109/ACCESS.2026.3748784"
+   ],
+   "title": "Knowledge Distillation and Agent-Orchestrated Deployment of Vision-Language-Action Models for Robotics",
+   "reason": "VLAモデルを知識蒸留で小型化しエージェント編成でロボットへ配備する枠組みはエッジ配備とモデル圧縮を含むが、対象はロボット操作ポリシーの実機展開であり、LLM推論システムとしての機構や計測は要旨に具体化されていないため貢献は薄い。",
+   "source_url": "https://doi.org/10.1109/ACCESS.2026.3748784",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:30:00+09:00",
+   "last_checked_at": "2026-12-04T21:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 273
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/APSIPAASC58517.2023.10317372",
+   "identity_tokens": [
+    "DOI:10.1109/APSIPAASC58517.2023.10317372",
+    "https://doi.org/10.1109/APSIPAASC58517.2023.10317372"
+   ],
+   "title": "Learning to Enhance the Position Embedding and Coherence",
+   "reason": "Transformerの相対位置埋め込みの計算負荷増を、位置コヒーレンスを保つ関係認識型位置埋め込みで抑える提案は注意機構周辺の計算量に関わるが、評価は機械翻訳の精度と汎化が中心で、LLM推論時の実行効率への適用や計測は示されていないため貢献は薄い。",
+   "source_url": "https://doi.org/10.1109/APSIPAASC58517.2023.10317372",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:30:00+09:00",
+   "last_checked_at": "2026-12-04T21:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 275
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/CogMI67134.2025.00016",
+   "identity_tokens": [
+    "DOI:10.1109/CogMI67134.2025.00016",
+    "https://doi.org/10.1109/CogMI67134.2025.00016"
+   ],
+   "title": "Online Decision Mamba",
+   "reason": "オフライン学習済みポリシーをオンライン微調整するDecision Transformerの注意をMambaへ置換したOnline Decision Mambaであり、対象は強化学習の逐次意思決定モデリングで、LLM推論の実行・サービングとは無関係である。",
+   "source_url": "https://doi.org/10.1109/CogMI67134.2025.00016",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:30:00+09:00",
+   "last_checked_at": "2026-12-04T21:30:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 281
+  }
+ ]
+}
