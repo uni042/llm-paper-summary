@@ -1,0 +1,490 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261204-w20-e01",
+ "reference_main_sha": "bd80dd711204876d2bfb6508a2b4c83c36bc27a6",
+ "record_count": 30,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ACDSA65407.2025.11166255",
+   "identity_tokens": [
+    "DOI:10.1109/ACDSA65407.2025.11166255",
+    "https://doi.org/10.1109/ACDSA65407.2025.11166255"
+   ],
+   "title": "Combining Mixture of Experts with Transformer for EEG-based Motor Imagery Classification",
+   "reason": "EEG運動イメージ分類のための畳み込みTransformerにMoEを組み込むCTMNetの提案で、対象はBCIデコーディング精度であり、LLM推論システムへの貢献は要旨にないためunrelated。",
+   "source_url": "https://doi.org/10.1109/ACDSA65407.2025.11166255",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 128
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/BigDIA60676.2023.10429752",
+   "identity_tokens": [
+    "DOI:10.1109/BigDIA60676.2023.10429752",
+    "https://doi.org/10.1109/BigDIA60676.2023.10429752"
+   ],
+   "title": "Multi-Task Model Fusion with Mixture of Experts Structure",
+   "reason": "各タスクモデルを専門家として凍結しゲーティング学習で融合するマルチタスクモデル融合をCIFAR-10で検証する内容で、LLM推論ではなくモデル構築・学習手法のためunrelated。",
+   "source_url": "https://doi.org/10.1109/BigDIA60676.2023.10429752",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 128
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/CISAT62382.2024.10695437",
+   "identity_tokens": [
+    "DOI:10.1109/CISAT62382.2024.10695437",
+    "https://doi.org/10.1109/CISAT62382.2024.10695437"
+   ],
+   "title": "An acoustic model using mixture of experts for environmental sound classification",
+   "reason": "環境音分類向けに注意機構付きハイブリッド専門家モデルSEMoEをUrbanSound8Kで評価する音響応用であり、LLM推論システムとは無関係なためunrelated。",
+   "source_url": "https://doi.org/10.1109/CISAT62382.2024.10695437",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 129
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.23919/eusipco55093.2022.9909884",
+   "identity_tokens": [
+    "DOI:10.23919/eusipco55093.2022.9909884",
+    "https://doi.org/10.23919/eusipco55093.2022.9909884"
+   ],
+   "title": "Towards interpreting deep learning models for industry 4.0 with gated mixture of experts",
+   "reason": "Industry 4.0の残存耐用年数予測モデルをゲート付きMoEへ変換して解釈可能性を示す研究で、対象は産業データの予知保全でありLLM推論ではないためunrelated。",
+   "source_url": "https://doi.org/10.23919/eusipco55093.2022.9909884",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 129
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.3389/fninf.2025.1679196",
+   "identity_tokens": [
+    "DOI:10.3389/fninf.2025.1679196",
+    "https://doi.org/10.3389/fninf.2025.1679196"
+   ],
+   "title": "Cross-modal privacy-preserving synthesis and mixture-of-experts ensemble for robust ASD prediction",
+   "reason": "自閉スペクトラム症予測のために差分プライバシー付きでマルチモーダル合成データを生成し専門家アンサンブルで診断する臨床応用であり、LLM推論システムへの貢献はないためunrelated。",
+   "source_url": "https://doi.org/10.3389/fninf.2025.1679196",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 129
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.3390/math12193031",
+   "identity_tokens": [
+    "DOI:10.3390/math12193031",
+    "https://doi.org/10.3390/math12193031"
+   ],
+   "title": "TabMoE: A General Framework for Diverse Table-Based Reasoning with Mixture-of-Experts",
+   "reason": "表形式データの論理推論タスクごとに専門家を割り当てるTabMoEの提案で、対象はテーブル理解のモデル能力であり、LLMのサービングや推論機構ではないためunrelated。",
+   "source_url": "https://doi.org/10.3390/math12193031",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 130
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ICBDSE65491.2025.11220024",
+   "identity_tokens": [
+    "DOI:10.1109/ICBDSE65491.2025.11220024",
+    "https://doi.org/10.1109/ICBDSE65491.2025.11220024"
+   ],
+   "title": "Joint Estimation of SOC and SOE in Lithium-Ion Batteries Using TimesNet with Mixture of Experts",
+   "reason": "リチウムイオン電池のSOC/SOE同時推定にTimesNetとMoEを組み合わせる電池状態推定の応用であり、LLM推論とは無関係なためunrelated。",
+   "source_url": "https://doi.org/10.1109/ICBDSE65491.2025.11220024",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 130
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ICIEV.2018.8641027",
+   "identity_tokens": [
+    "DOI:10.1109/ICIEV.2018.8641027",
+    "https://doi.org/10.1109/ICIEV.2018.8641027"
+   ],
+   "title": "Deep Neural Networks with Mixture of Experts Layers for Complex Event Recognition from Images",
+   "reason": "静止画像からの複合イベント認識にMoE層を持つ深層ネットワークを適用する画像認識の研究であり、LLM推論システムへの貢献は要旨にないためunrelated。",
+   "source_url": "https://doi.org/10.1109/ICIEV.2018.8641027",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 130
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/IJCNN64981.2025.11228277",
+   "identity_tokens": [
+    "DOI:10.1109/IJCNN64981.2025.11228277",
+    "https://doi.org/10.1109/IJCNN64981.2025.11228277"
+   ],
+   "title": "TIMM: A Type-Induced Missing-aware Mixture-of-Experts Model for Imputing Missing Modalities",
+   "reason": "欠損モダリティ補完のためにタイプ誘導型MoEで観測特徴をルーティングするTIMMの提案で、対象はマルチモーダル入力補完でありLLM推論ではないためunrelated。",
+   "source_url": "https://doi.org/10.1109/IJCNN64981.2025.11228277",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 131
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/SMC54092.2024.11169731",
+   "identity_tokens": [
+    "DOI:10.1109/SMC54092.2024.11169731",
+    "https://doi.org/10.1109/SMC54092.2024.11169731"
+   ],
+   "title": "Mixture of Experts-Based Fusion of Aligned Structure and Context for Programming Knowledge Tracing",
+   "reason": "プログラミング知識追跡においてコードの構造と文脈の2視点をMoEで融合する教育データ応用であり、LLM推論システムとは無関係なためunrelated。",
+   "source_url": "https://doi.org/10.1109/SMC54092.2024.11169731",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 131
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1145/3746252.3761273",
+   "identity_tokens": [
+    "DOI:10.1145/3746252.3761273",
+    "https://doi.org/10.1145/3746252.3761273"
+   ],
+   "title": "Bidirectional Temporal-Aware Modeling with Multi-Scale Mixture-of-Experts for Multivariate Time Series Forecasting",
+   "reason": "多変量時系列予測向けに双方向時間注意とマルチスケールMoEを組み合わせるBIM3の提案で、対象は予測精度でありLLM推論ではないためunrelated。",
+   "source_url": "https://doi.org/10.1145/3746252.3761273",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 131
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.3390/electronics14244884",
+   "identity_tokens": [
+    "DOI:10.3390/electronics14244884",
+    "https://doi.org/10.3390/electronics14244884"
+   ],
+   "title": "MoE-World: A Mixture-of-Experts Architecture for Multi-Task World Models",
+   "reason": "モデルベース強化学習のワールドモデルにおける多タスクのシーソー現象をMoE層で緩和するMoE-Worldの研究であり、LLM推論システムへの貢献はないためunrelated。",
+   "source_url": "https://doi.org/10.3390/electronics14244884",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 132
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.3390/sym17101600",
+   "identity_tokens": [
+    "DOI:10.3390/sym17101600",
+    "https://doi.org/10.3390/sym17101600"
+   ],
+   "title": "A Multi-Task Fusion Model Combining Mixture-of-Experts and Mamba for Facial Beauty Prediction",
+   "reason": "顔の美しさ予測のマルチタスク学習にMambaとMoE動的ルーティングを組み合わせるMoMambaの応用研究であり、LLM推論とは無関係なためunrelated。",
+   "source_url": "https://doi.org/10.3390/sym17101600",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 132
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2411.10669",
+   "identity_tokens": [
+    "arXiv:2411.10669",
+    "https://arxiv.org/abs/2411.10669"
+   ],
+   "title": "Awaker2.5-VL: Stably Scaling MLLMs with Parameter-Efficient Mixture of Experts",
+   "reason": "MLLMのマルチタスク競合を解くため各専門家をLoRA構造にしたAwaker2.5-VLは学習・推論の高速化を謳うが、主目的はマルチモーダルモデルの能力獲得であり、推論システムとしての機構の具体性が要旨では薄いためborderline。",
+   "source_url": "https://arxiv.org/abs/2411.10669",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 132
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2503.12592",
+   "identity_tokens": [
+    "arXiv:2503.12592",
+    "https://arxiv.org/abs/2503.12592"
+   ],
+   "title": "MoECollab: Democratizing LLM Development Through Collaborative Mixture of Experts",
+   "reason": "単一モデルを専門家モジュールへ分解し多様な貢献者が協調開発できるMoECollabはLLMのMoE分割とゲーティングを扱うが、主目的は分散型のモデル開発体制でありサービング等の推論基盤ではないためborderline。",
+   "source_url": "https://arxiv.org/abs/2503.12592",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 133
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2503.23007",
+   "identity_tokens": [
+    "arXiv:2503.23007",
+    "https://arxiv.org/abs/2503.23007"
+   ],
+   "title": "S2MoE: Robust Sparse Mixture of Experts via Stochastic Learning",
+   "reason": "疎MoEの表現崩壊を確率的学習で抑えるS2MoEは推論コスト28%削減を報告するが、主眼はルータの学習安定化という学習側の課題であり、推論システムへの直接貢献は限定的なためborderline。",
+   "source_url": "https://arxiv.org/abs/2503.23007",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 133
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2505.01811",
+   "identity_tokens": [
+    "arXiv:2505.01811",
+    "https://arxiv.org/abs/2505.01811"
+   ],
+   "title": "BadPatches: Routing-Aware Backdoor Attacks on Vision Mixture-of-Experts",
+   "reason": "視覚MoEのパッチ処理を突くルーティング認識型バックドア攻撃BadPatchesはMoE推論時のルーティング挙動を扱うものの、対象は視覚モデルのセキュリティ攻撃でありLLM推論システムの改善ではないためborderline。",
+   "source_url": "https://arxiv.org/abs/2505.01811",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 133
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2507.13107",
+   "identity_tokens": [
+    "arXiv:2507.13107",
+    "https://arxiv.org/abs/2507.13107"
+   ],
+   "title": "R^2MoE: Redundancy-Removal Mixture of Experts for Lifelong Concept Learning",
+   "reason": "生成モデルの生涯視覚概念学習における壊滅的忘却とパラメータ膨張に冗長性除去MoEで対処するR2MoEの研究で、対象は継続学習でありLLM推論ではないためunrelated。",
+   "source_url": "https://arxiv.org/abs/2507.13107",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 134
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2508.07738",
+   "identity_tokens": [
+    "arXiv:2508.07738",
+    "https://arxiv.org/abs/2508.07738"
+   ],
+   "title": "Separation and Collaboration: Two-Level Routing Grouped Mixture-of-Experts for Multi-Domain Continual Learning",
+   "reason": "多ドメイン継続学習でCLIPを専門家グループ単位に拡張する2レベルルーティングTRGEの提案であり、対象は壊滅的忘却の緩和という学習課題のためunrelated。",
+   "source_url": "https://arxiv.org/abs/2508.07738",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 134
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2509.20577",
+   "identity_tokens": [
+    "arXiv:2509.20577",
+    "https://arxiv.org/abs/2509.20577"
+   ],
+   "title": "Dynamic Reasoning Chains Through Depth-Specialized Mixture-of-Experts in Transformer Architectures",
+   "reason": "入力の複雑さに応じて深さ特化専門家を動的に組み立てるDS-MoEは推論時の計算配分を狙うが、要旨は概念的枠組みの提示が中心で、サービングやカーネル等の具体的推論機構が確認できないためborderline。",
+   "source_url": "https://arxiv.org/abs/2509.20577",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 134
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.21867",
+   "identity_tokens": [
+    "arXiv:2510.21867",
+    "https://arxiv.org/abs/2510.21867"
+   ],
+   "title": "Addressing Corner Cases in Autonomous Driving: A World Model-based Approach with Mixture of Experts and LLMs",
+   "reason": "自動運転のコーナーケースにおける運動予測にワールドモデル・MoE・LLMを組み合わせるWM-MoEの応用研究であり、LLM推論システム自体への貢献はないためunrelated。",
+   "source_url": "https://arxiv.org/abs/2510.21867",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 135
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2511.12361",
+   "identity_tokens": [
+    "arXiv:2511.12361",
+    "https://arxiv.org/abs/2511.12361"
+   ],
+   "title": "SAC-MoE: Reinforcement Learning with Mixture-of-Experts for Control of Hybrid Dynamical Systems with Uncertainty",
+   "reason": "ハイブリッド力学系の制御にSoft Actor-CriticのアクターをMoE化するSAC-MoEの強化学習研究で、対象はロボット等の制御でありLLM推論とは無関係なためunrelated。",
+   "source_url": "https://arxiv.org/abs/2511.12361",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 135
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2512.07135",
+   "identity_tokens": [
+    "arXiv:2512.07135",
+    "https://arxiv.org/abs/2512.07135"
+   ],
+   "title": "TrajMoE: Scene-Adaptive Trajectory Planning with Mixture of Experts and Reinforcement Learning",
+   "reason": "自動運転の軌跡計画でシナリオ適応的にMoEで軌跡事前分布を切り替え強化学習でスコアリングを調整するTrajMoEの応用であり、LLM推論システムへの貢献はないためunrelated。",
+   "source_url": "https://arxiv.org/abs/2512.07135",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 135
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1101/2025.05.25.656018",
+   "identity_tokens": [
+    "DOI:10.1101/2025.05.25.656018",
+    "https://doi.org/10.1101/2025.05.25.656018"
+   ],
+   "title": "Mobius: Mixture-Of-Experts Transformer Model in Epigenetics of ME/CFS and Long COVID",
+   "reason": "血中DNAメチル化特徴からME/CFSとLong COVIDを判別するMoE TransformerモデルMobiusの後成遺伝学応用であり、LLM推論とは無関係なためunrelated。",
+   "source_url": "https://doi.org/10.1101/2025.05.25.656018",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 136
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/APPEEC66370.2025.11382130",
+   "identity_tokens": [
+    "DOI:10.1109/APPEEC66370.2025.11382130",
+    "https://doi.org/10.1109/APPEEC66370.2025.11382130"
+   ],
+   "title": "Context-Aware Short-Term Solar PV Power Forecasting using Seasonal Mixture of Experts",
+   "reason": "太陽光発電の短期出力予測に季節特化LSTM専門家と文脈対応ゲーティングを用いる予測応用であり、LLM推論システムへの貢献はないためunrelated。",
+   "source_url": "https://doi.org/10.1109/APPEEC66370.2025.11382130",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 136
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/CEI66465.2025.11398616",
+   "identity_tokens": [
+    "DOI:10.1109/CEI66465.2025.11398616",
+    "https://doi.org/10.1109/CEI66465.2025.11398616"
+   ],
+   "title": "Soft-Masked Mixture of Experts for Point-Cloud Denoising",
+   "reason": "点群ノイズ除去の残差ヘッドにソフトマスクと2専門家MoE融合を組み込むプラグインの研究で、対象は3D点群処理でありLLM推論ではないためunrelated。",
+   "source_url": "https://doi.org/10.1109/CEI66465.2025.11398616",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 136
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ICDM65498.2025.00019",
+   "identity_tokens": [
+    "DOI:10.1109/ICDM65498.2025.00019",
+    "https://doi.org/10.1109/ICDM65498.2025.00019"
+   ],
+   "title": "DynaCLIP: A Novel Framework for Video-Text Retrieval Via Dynamic Curriculum Learning and Adaptive Prompt Mixture-of-Experts",
+   "reason": "動画テキスト検索向けに動的カリキュラム学習と適応プロンプトMoEを組み合わせるDynaCLIPの提案で、対象は検索精度とプロンプト学習でありLLM推論基盤ではないためunrelated。",
+   "source_url": "https://doi.org/10.1109/ICDM65498.2025.00019",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 137
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ICME59968.2025.11210183",
+   "identity_tokens": [
+    "DOI:10.1109/ICME59968.2025.11210183",
+    "https://doi.org/10.1109/ICME59968.2025.11210183"
+   ],
+   "title": "DRMOE: Towards Better Mixture of Experts via Dual Routing Strategy",
+   "reason": "LLMのパラメータ効率ファインチューニングにおけるマルチタスク学習で専門家割当を二重ルーティングで改善するDRMOEはMoEルーティング自体を扱うが、主目的は微調整の性能向上であり推論時の機構ではないためborderline。",
+   "source_url": "https://doi.org/10.1109/ICME59968.2025.11210183",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 137
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1109/ICPADS67057.2025.11322876",
+   "identity_tokens": [
+    "DOI:10.1109/ICPADS67057.2025.11322876",
+    "https://doi.org/10.1109/ICPADS67057.2025.11322876"
+   ],
+   "title": "An Efficient Online AlltoAll Scheduling Framework for Mixture-of-Experts",
+   "reason": "オンラインMoE推論のAlltoAll通信で生じるインキャストに対し、専門家負荷予測・最大マッチング・輻輳対応再スケジューリングを組み合わせたスケジューラでAlltoAll完了時間を最大15.6%削減し尾部遅延を抑える、分散MoE推論への直接のシステム貢献が要旨で確認できるためaccept。",
+   "source_url": "https://doi.org/10.1109/ICPADS67057.2025.11322876",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 137
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/JBHI.2025.3607904",
+   "identity_tokens": [
+    "DOI:10.1109/JBHI.2025.3607904",
+    "https://doi.org/10.1109/JBHI.2025.3607904"
+   ],
+   "title": "Enhancing Protein Structure Learning Using a Size-Guided Conditional Mixture-of-Experts",
+   "reason": "タンパク質構造学習でサイズ誘導型条件付きMoEによりサイズ偏りを抑える物性予測の研究であり、LLM推論システムとは無関係なためunrelated。",
+   "source_url": "https://doi.org/10.1109/JBHI.2025.3607904",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 138
+  }
+ ]
+}

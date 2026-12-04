@@ -1,0 +1,426 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261204-w20-e02",
+ "reference_main_sha": "bd80dd711204876d2bfb6508a2b4c83c36bc27a6",
+ "record_count": 26,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/TCCN.2026.3726556",
+   "identity_tokens": [
+    "DOI:10.1109/TCCN.2026.3726556",
+    "https://doi.org/10.1109/TCCN.2026.3726556"
+   ],
+   "title": "LLMMR: A Large Language Model-Guided Mixture-of-Experts Framework for Intent-Aware Routing in LEO Satellite Networks",
+   "reason": "LEO衛星ネットワークの意図認識ルーティングにLLM誘導MoEを用いる通信応用で、衛星網の動的トポロジへの適応とサービス別性能保証が目的であり、LLM推論サービング機構への貢献はないため対象外。",
+   "source_url": "https://doi.org/10.1109/TCCN.2026.3726556",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 138
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1145/3691357",
+   "identity_tokens": [
+    "DOI:10.1145/3691357",
+    "https://doi.org/10.1145/3691357"
+   ],
+   "title": "Determinantal Point Processes Guided Crowd-wise Mixture-of-Experts for Recommendation in Alipay",
+   "reason": "Alipayのミニアプリ推薦における疎性・ロングテール対策として、行列式点過程で群衆を分け群衆別MoEで推薦する産業応用であり、LLM推論システムとは無関係なため対象外。",
+   "source_url": "https://doi.org/10.1145/3691357",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 138
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1145/3712464.3712511",
+   "identity_tokens": [
+    "DOI:10.1145/3712464.3712511",
+    "https://doi.org/10.1145/3712464.3712511"
+   ],
+   "title": "Fully Optical Integrated Mixture-of-Experts System",
+   "reason": "MoEモデルの通信ボトルネックに対しオンチップ光集積による全光MoEシステムを提案するハードウェア研究で、MoE実行基盤には関連するが、LLM推論への適用形態やサービング性能の具体像が要旨では不明瞭なため保留寄りに分類。",
+   "source_url": "https://doi.org/10.1145/3712464.3712511",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 139
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1145/3746027.3762092",
+   "identity_tokens": [
+    "DOI:10.1145/3746027.3762092",
+    "https://doi.org/10.1145/3746027.3762092"
+   ],
+   "title": "HyMoENet: Mixture-of-Experts Enhanced CNN-Transformer Hybrid Framework for Classifying Anatomical Sites in Endoscopic ENT Images",
+   "reason": "内視鏡ENT画像の解剖部位分類向けにCNNとVision Transformerを組み合わせMoEで強化する医用画像分類応用であり、LLM推論機構への貢献はないため対象外。",
+   "source_url": "https://doi.org/10.1145/3746027.3762092",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 139
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.21437/ssw.2019-47",
+   "identity_tokens": [
+    "DOI:10.21437/ssw.2019-47",
+    "https://doi.org/10.21437/ssw.2019-47"
+   ],
+   "title": "Deep Mixture-of-Experts Models for Synthetic Prosodic-Contour Generation",
+   "reason": "音声合成の韻律輪郭生成に深層MoEモデルを適用する研究で、合成音声の韻律モデリングが主目的であり、LLM推論システムとは無関係なため対象外。",
+   "source_url": "https://doi.org/10.21437/ssw.2019-47",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 140
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2508.10009",
+   "identity_tokens": [
+    "arXiv:2508.10009",
+    "https://arxiv.org/abs/2508.10009"
+   ],
+   "title": "Beyond Hard Sharing: Efficient Multi-Task Speech-to-Text Modeling with Supervised Mixture of Experts",
+   "reason": "多タスク音声認識・音声テキスト変換におけるタスク干渉対策として、ゲーティング学習を不要にする教師ありMoEを提案する音声モデル学習研究であり、LLM推論サービングへの貢献はないため対象外。",
+   "source_url": "https://arxiv.org/abs/2508.10009",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 140
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2511.11232",
+   "identity_tokens": [
+    "arXiv:2511.11232",
+    "https://arxiv.org/abs/2511.11232"
+   ],
+   "title": "DoReMi: Bridging 3D Domains via Topology-Aware Domain-Representation Mixture of Experts",
+   "reason": "3Dシーン理解でセンサモダリティ間の位相差異を bridged するため、位相認識ドメイン表現MoEと空間誘導ルーティングを提案する3Dビジョン研究であり、LLM推論とは無関係なため対象外。",
+   "source_url": "https://arxiv.org/abs/2511.11232",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 140
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2512.09797",
+   "identity_tokens": [
+    "arXiv:2512.09797",
+    "https://arxiv.org/abs/2512.09797"
+   ],
+   "title": "M3Net: A Multi-Metric Mixture of Experts Network Digital Twin with Graph Neural Networks",
+   "reason": "5G/6Gネットワークデジタルツイン向けにグラフNNと多指標MoEで遅延・ジッタ・パケット損失を予測するネットワーク性能モデリング研究であり、LLM推論システムへの貢献はないため対象外。",
+   "source_url": "https://arxiv.org/abs/2512.09797",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 141
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2512.22296",
+   "identity_tokens": [
+    "arXiv:2512.22296",
+    "https://arxiv.org/abs/2512.22296"
+   ],
+   "title": "Hybrid Quantum-Classical Mixture of Experts: Unlocking Topological Advantage via Interference-Based Routing",
+   "reason": "量子ゲーティングネットワークと古典エキスパートを組み合わせた量子古典ハイブリッドMoEをTwo Moons等の非線形分離データで検証する量子機械学習研究であり、LLM推論実行機構の研究ではないため対象外。",
+   "source_url": "https://arxiv.org/abs/2512.22296",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 141
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2304.12410",
+   "identity_tokens": [
+    "arXiv:2304.12410",
+    "https://arxiv.org/abs/2304.12410"
+   ],
+   "title": "PEFT-Ref: A Modular Reference Architecture and Typology for Parameter-Efficient Finetuning Techniques",
+   "reason": "パラメータ効率的ファインチューニング手法群を比較可能にする参照アーキテクチャと類型論の提案で、対象は学習時の微調整手法の整理であり、推論サービングやデコード機構への貢献はないため対象外。",
+   "source_url": "https://arxiv.org/abs/2304.12410",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 141
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2609.04793",
+   "identity_tokens": [
+    "arXiv:2609.04793",
+    "https://arxiv.org/abs/2609.04793"
+   ],
+   "title": "ProtLingo: Efficient Protein Language Modeling via Conditional Memory and Expert Routing",
+   "reason": "タンパク質言語モデルの変異効果予測向けに条件付き局所メモリと疎なエキスパートルーティングを導入するProtLingoの研究で、生体配列モデリング応用でありLLM推論システムとは無関係なため対象外。",
+   "source_url": "https://arxiv.org/abs/2609.04793",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 142
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2609.05420",
+   "identity_tokens": [
+    "arXiv:2609.05420",
+    "https://arxiv.org/abs/2609.05420"
+   ],
+   "title": "Sustained 70B-Class AWQ Inference on a Single NVIDIA L20: Throughput, Stability, Energy, and Quality Characterization",
+   "reason": "単一NVIDIA L20 48GB上でQwen2.5-72B-Instruct-AWQをvLLMとAWQ Marlinで24時間連続サービングし、スループット・TTFT・電力・品質を実測した量子化推論の基盤計測であり、LLM推論サービングへの直接貢献が要旨で具体的に確認できる。",
+   "source_url": "https://arxiv.org/abs/2609.05420",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 142
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2610.09307",
+   "identity_tokens": [
+    "arXiv:2610.09307",
+    "https://arxiv.org/abs/2610.09307"
+   ],
+   "title": "vLLM-Omni Technical Report: A Unified Serving Runtime for Omni-Modality Generation",
+   "reason": "テキスト・音声・画像・動画・行動を出すオムニモダリティ生成向けに、多段パイプライン統括・段階別KV経路・レプリカプールを備えた統合サービングランタイムvLLM-Omniの技術報告であり、推論サービングへの直接貢献が具体的に確認できる。",
+   "source_url": "https://arxiv.org/abs/2610.09307",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 142
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:6428fa299a76ccce775b17ea6f3401ef0cfccf04",
+   "identity_tokens": [
+    "SemanticScholar:6428fa299a76ccce775b17ea6f3401ef0cfccf04",
+    "https://www.semanticscholar.org/paper/6428fa299a76ccce775b17ea6f3401ef0cfccf04"
+   ],
+   "title": "Deep Mixture of Experts via Shallow Embedding",
+   "reason": "CNNのチャネル特徴を浅い埋め込みと多頭疎ゲーティングで動的に選択・再較正するDeepMoEアーキテクチャを画像分類・セグメンテーションで評価するビジョンモデル研究であり、LLM推論システムの研究ではないため対象外。",
+   "source_url": "https://www.semanticscholar.org/paper/6428fa299a76ccce775b17ea6f3401ef0cfccf04",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 143
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1016/j.patcog.2026.113050",
+   "identity_tokens": [
+    "DOI:10.1016/j.patcog.2026.113050",
+    "https://doi.org/10.1016/j.patcog.2026.113050"
+   ],
+   "title": "FG-MoE: Heterogeneous mixture of experts model for fine-grained visual classification",
+   "reason": "きめ細かい視覚分類向けに多スケールピラミッドと空間認識ゲーティングで5種の視覚エキスパートを融合するFG-MoEの画像分類研究であり、LLM推論機構への貢献はないため対象外。",
+   "source_url": "https://doi.org/10.1016/j.patcog.2026.113050",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 143
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1016/j.aei.2025.104122",
+   "identity_tokens": [
+    "DOI:10.1016/j.aei.2025.104122",
+    "https://doi.org/10.1016/j.aei.2025.104122"
+   ],
+   "title": "MoE-D2AN: a mixture-of-experts surrogate and dual-branch data assimilation network for spatiotemporal dam deformation modeling",
+   "reason": "ダムデジタルツイン向けに物理シミュレーションをMoEサロゲートで代替し二分岐データ同化で監視データを補正する時空間変形モデリング研究であり、LLM推論とは無関係なため対象外。",
+   "source_url": "https://doi.org/10.1016/j.aei.2025.104122",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 143
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2601.08881",
+   "identity_tokens": [
+    "arXiv:2601.08881",
+    "https://arxiv.org/abs/2601.08881"
+   ],
+   "title": "TAG-MoE: Task-Aware Gating for Unified Generative Mixture-of-Experts",
+   "reason": "統合画像生成・編集におけるタスク干渉対策としてタスク認識ゲーティングを持つ生成MoEを提案する拡散Transformerのモデル学習研究であり、LLM推論サービングへの貢献はないため対象外。",
+   "source_url": "https://arxiv.org/abs/2601.08881",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 144
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/icassp55912.2026.11462662",
+   "identity_tokens": [
+    "DOI:10.1109/icassp55912.2026.11462662",
+    "https://doi.org/10.1109/icassp55912.2026.11462662"
+   ],
+   "title": "TacExpert: A Pseudo-Temporal Mixture-of-Experts Framework for Open-Set Tactile Object Recognition",
+   "reason": "ロボット知覚のオープンセット触覚物体認識向けに擬似時間MoE枠組みTacExpertを提案する触覚画像認識研究であり、LLM推論システムとは無関係なため対象外。",
+   "source_url": "https://doi.org/10.1109/icassp55912.2026.11462662",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 145
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1145/3774904.3793030",
+   "identity_tokens": [
+    "DOI:10.1145/3774904.3793030",
+    "https://doi.org/10.1145/3774904.3793030"
+   ],
+   "title": "Modeling Multimodal Information Cascade on Social Media with Interpretable Mixture of Experts",
+   "reason": "ソーシャルメディア上の情報カスケード人気予測向けに、拡散動態・ユーザープロファイル・テキスト・画像を解釈可能なMoE相互作用機構で融合するMMCasの研究であり、LLM推論への貢献はないため対象外。",
+   "source_url": "https://doi.org/10.1145/3774904.3793030",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 145
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2601.08631",
+   "identity_tokens": [
+    "arXiv:2601.08631",
+    "https://arxiv.org/abs/2601.08631"
+   ],
+   "title": "M2FMoE: Multi-Resolution Multi-View Frequency Mixture-of-Experts for Extreme-Adaptive Time Series Forecasting",
+   "reason": "極端事象を伴う時系列予測向けに多解像度・多視点の周波数MoEを用いる予測モデル研究であり、対象は時系列予測精度の改善でLLM推論機構とは無関係なため対象外。",
+   "source_url": "https://arxiv.org/abs/2601.08631",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 146
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2602.15091",
+   "identity_tokens": [
+    "arXiv:2602.15091",
+    "https://arxiv.org/abs/2602.15091"
+   ],
+   "title": "Mixture-of-Experts Under Finite-Rate Gating: Communication–Generalization Trade-Offs",
+   "reason": "MoEゲーティングを有限情報レートの確率チャネルとみなし通信量と汎化のトレードオフを相互情報量の汎化バウンドで理論解析する研究で、MoE機構そのものには関連するが推論時の通信・実行への具体的なシステム貢献は要旨で確認できないため保留寄りに分類。",
+   "source_url": "https://arxiv.org/abs/2602.15091",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 146
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2604.24775",
+   "identity_tokens": [
+    "arXiv:2604.24775",
+    "https://arxiv.org/abs/2604.24775"
+   ],
+   "title": "Application of a Mixture of Experts-based Foundation Model to the GlueX DIRC Detector",
+   "reason": "ジェファーソン研究所GlueXのDIRC検出器向けに共有Transformer基盤のMoE基盤モデルを高速シミュレーション・粒子同定・ノイズ除去へ適用する素粒子実験応用であり、LLM推論とは無関係なため対象外。",
+   "source_url": "https://arxiv.org/abs/2604.24775",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 146
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.10439",
+   "identity_tokens": [
+    "arXiv:2606.10439",
+    "https://arxiv.org/abs/2606.10439"
+   ],
+   "title": "Enhancing Multilingual LLM-based ASR with Mixture of Experts and Dynamic Downsampling",
+   "reason": "多言語LLMベースASR向けにMoEアーキテクチャとCIFによる動的ダウンサンプリングでモダリティ整合を図る音声認識モデル研究であり、LLM推論サービング機構への貢献はないため対象外。",
+   "source_url": "https://arxiv.org/abs/2606.10439",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 147
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.10454",
+   "identity_tokens": [
+    "arXiv:2606.10454",
+    "https://arxiv.org/abs/2606.10454"
+   ],
+   "title": "Entropy-Aware Domain-Routed Mixture-of-Experts Speech-LLM Framework: A Case Study of Multi-Domain Child-Adult ASR",
+   "reason": "子どもと成人の混在音声ASR向けにエントロピー認識ドメインルーティングMoEを持つSpeech-LLM枠組みを提案する音声認識応用であり、LLM推論システムへの貢献はないため対象外。",
+   "source_url": "https://arxiv.org/abs/2606.10454",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 147
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1016/j.aei.2025.104267",
+   "identity_tokens": [
+    "DOI:10.1016/j.aei.2025.104267",
+    "https://doi.org/10.1016/j.aei.2025.104267"
+   ],
+   "title": "A novel robust mixture-of-experts model with causal priors for interpretable water quality diagnosis",
+   "reason": "水質診断向けにデータ駆動因果グラフをMoEへ埋め込み因果事前知識でエキスパートルーティングを導く解釈可能な環境診断モデル研究であり、LLM推論とは無関係なため対象外。",
+   "source_url": "https://doi.org/10.1016/j.aei.2025.104267",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 147
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1016/j.aei.2026.104439",
+   "identity_tokens": [
+    "DOI:10.1016/j.aei.2026.104439",
+    "https://doi.org/10.1016/j.aei.2026.104439"
+   ],
+   "title": "ExpertPlanner: A mixture-of-experts transformer language model for decomposing construction look-ahead plan tasks from long-term master schedules",
+   "reason": "建設プロジェクトの長期マスタースケジュールから先行計画タスクへ分解するドメイン特化MoE言語モデルExpertPlannerの応用研究であり、LLM推論サービングへの貢献はないため対象外。",
+   "source_url": "https://doi.org/10.1016/j.aei.2026.104439",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T21:55:00+09:00",
+   "last_checked_at": "2026-12-04T21:55:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 148
+  }
+ ]
+}
