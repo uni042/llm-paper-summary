@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-04T10:32:23+00:00",
-  "record_count": 12828,
+  "updated_at": "2026-12-04T10:37:20+00:00",
+  "record_count": 12838,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -207126,6 +207126,226 @@
       ],
       "borderline_recheck_count": 0,
       "title": "ContextualGPT: Lightweight GPT-2 with Dynamic Routing Architecture for Multi-Turn Dialogue Contextual Optimization"
+    },
+    "DOI:10.54097/yd6k8n48": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.54097/yd6k8n48",
+      "identity_tokens": [
+        "DOI:10.54097/yd6k8n48"
+      ],
+      "reason": "CPUキャッシュ置換・プリフェッチ・階層分割をAI手法で扱う総説でメモリ階層管理としては関連するが、対象は汎用CPUキャッシュでありLLMのKVキャッシュや推論サービングへの直接貢献は示されていない。",
+      "first_checked_at": "2026-12-04T10:37:17+00:00",
+      "last_checked_at": "2026-12-04T10:37:17+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "When AI Meets Cache: Intelligent Memory Hierarchy Management in Modern CPUs"
+    },
+    "arXiv:2305.06324": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2305.06324",
+      "identity_tokens": [
+        "arXiv:2305.06324"
+      ],
+      "reason": "単一TransformerへのMoEスパース化でマルチモーダル学習の効率的スケーリングを図るモデル設計であり推論システムに近い要素はあるが、主眼は学習とモデル性能でサービングや推論実行機構の貢献はabstractでは薄い。",
+      "first_checked_at": "2026-12-04T10:37:18+00:00",
+      "last_checked_at": "2026-12-04T10:37:18+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Alternating Gradient Descent and Mixture-of-Experts for Integrated Multimodal Perception"
+    },
+    "DOI:10.1145/3832783.3837433": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3832783.3837433",
+      "identity_tokens": [
+        "DOI:10.1145/3832783.3837433"
+      ],
+      "reason": "LLMを用いてGPUカーネルを生成する変換駆動型合成フレームワークであり、生成対象は汎用演算子カーネルで、LLM推論そのものの高速化機構ではないため推論システムへの関連は間接的",
+      "first_checked_at": "2026-12-04T10:37:18+00:00",
+      "last_checked_at": "2026-12-04T10:37:18+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "AlphaCu: A Transformation-Driven Synthesis Framework for LLM-Based GPU Kernel Generation"
+    },
+    "arXiv:2608.26651": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.26651",
+      "identity_tokens": [
+        "arXiv:2608.26651"
+      ],
+      "reason": "TEEへオフロードするオンデバイスLLM推論の重み難読化に対する攻撃（SpectralLeak/LatticeLeak）と防御の研究で、主題は推論分割のセキュリティであり推論性能やサービング機構への貢献は限定的",
+      "first_checked_at": "2026-12-04T10:37:18+00:00",
+      "last_checked_at": "2026-12-04T10:37:18+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Beyond Vector Hiding: Breaking and Mitigating Shared-Direction Weight Obfuscation in TEE-Offloaded Large Language Models"
+    },
+    "arXiv:2510.25166": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.25166",
+      "identity_tokens": [
+        "arXiv:2510.25166"
+      ],
+      "reason": "モバイル端末上のVision Transformer推論レイテンシを実測し予測用データセットを構築した研究で、対象は画像モデルでありLLM推論への直接貢献はないが、オンデバイスTransformer推論の特性知見として関連する",
+      "first_checked_at": "2026-12-04T10:37:18+00:00",
+      "last_checked_at": "2026-12-04T10:37:18+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Study on Inference Latency for Vision Transformers on Mobile Devices"
+    },
+    "arXiv:2407.19547": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2407.19547",
+      "identity_tokens": [
+        "arXiv:2407.19547"
+      ],
+      "reason": "拡散モデル向けの学習後量子化フレームワークで、時間ステップ特徴の保持に特化した再構成とキャリブレーションを提案する。量子化技術としては関連するが対象は画像生成モデルでありLLM推論ではない",
+      "first_checked_at": "2026-12-04T10:37:18+00:00",
+      "last_checked_at": "2026-12-04T10:37:18+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Temporal Feature Matters: A Framework for Diffusion Model Quantization"
+    },
+    "arXiv:2505.14427": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.14427",
+      "identity_tokens": [
+        "arXiv:2505.14427"
+      ],
+      "reason": "LEO衛星コンステレーションへKVキャッシュを分散配置するプロトコルSkyMemoryの提案で、LLM推論のキャッシュ機構に直接関係はするが、証拠はシミュレーションと小規模PoC中心で衛星環境という特殊設定に依存する",
+      "first_checked_at": "2026-12-04T10:37:18+00:00",
+      "last_checked_at": "2026-12-04T10:37:18+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SkyMemory: A LEO Edge Cache for Transformer Inference Optimization and Scale Out"
+    },
+    "DOI:10.1109/sci68648.2025.11333851": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/sci68648.2025.11333851",
+      "identity_tokens": [
+        "DOI:10.1109/sci68648.2025.11333851"
+      ],
+      "reason": "クラウドアクセラレータ上のLLM推論レイテンシを回帰モデルで予測する枠組みの比較研究であり、サービング機構自体の改善ではなくレイテンシ計測・予測に留まる",
+      "first_checked_at": "2026-12-04T10:37:18+00:00",
+      "last_checked_at": "2026-12-04T10:37:18+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Comparative Study of ML Models for Predicting LLM Inference Latency on Cloud Accelerators"
+    },
+    "DOI:10.1109/bip68491.2025.11489132": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/bip68491.2025.11489132",
+      "identity_tokens": [
+        "DOI:10.1109/bip68491.2025.11489132"
+      ],
+      "reason": "Gemma-7BやLlama-3.1-8B等のLLMについてPyTorchとONNX形式の推論性能をNsight Computeで実測比較した研究であり、新しい推論機構の提案ではなく実行形式選択の実証に留まる",
+      "first_checked_at": "2026-12-04T10:37:19+00:00",
+      "last_checked_at": "2026-12-04T10:37:19+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Performance Evaluation of Deep Learning Formats: A Comparative Study of ONNX and Pytorch for Inference Efficiency and Portability"
+    },
+    "arXiv:2608.29790": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.29790",
+      "identity_tokens": [
+        "arXiv:2608.29790"
+      ],
+      "reason": "LLMのプロンプトチューニングで階層プロンプトを推論時に垂直MoEで入力依存に合成する枠組みでありLLM利用に直接関わるが、貢献はパラメータ効率的適応であり推論サービングや実行高速化の機構はabstractでは薄い。",
+      "first_checked_at": "2026-12-04T10:37:20+00:00",
+      "last_checked_at": "2026-12-04T10:37:20+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "HiVe: Beyond Static Prompts for Multitask Learning via Hierarchy-based Vertical Mixture-of-Experts"
     }
   }
 }

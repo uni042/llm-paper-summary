@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e8e0b8a1a83cbd03-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.18653/v1/2026.acl-long.973",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.18653/v1/2026.acl-long.973",
+    "identity_tokens": [
+      "DOI:10.18653/v1/2026.acl-long.973"
+    ],
+    "reason": "手話翻訳のテスト時適応に話者配慮型MoEを挿入する手法であり、翻訳モデルのドメイン適応が主眼でLLMサービングや推論実行の貢献は確認できない。",
+    "first_checked_at": "2026-12-04T10:37:20+00:00",
+    "last_checked_at": "2026-12-04T10:37:20+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "SAME: Signer-Aware Mixture-of-Experts for Test-Time Adaptation in Sign Language Translation"
+  },
+  "processed_at": "2026-12-04T10:37:20+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e8e0b8a1a83c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

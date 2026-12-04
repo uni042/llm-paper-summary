@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-48515fd314dafe6e-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2012.09272",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2012.09272",
+    "identity_tokens": [
+      "arXiv:2012.09272"
+    ],
+    "reason": "大バッチ分散学習向けに学習データを選別して損失地形を平滑化する手法であり、学習側の最適化であってLLM推論への貢献はない",
+    "first_checked_at": "2026-12-04T10:37:18+00:00",
+    "last_checked_at": "2026-12-04T10:37:18+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Data optimization for large batch distributed training of deep neural networks"
+  },
+  "processed_at": "2026-12-04T10:37:18+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-48515fd314da",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

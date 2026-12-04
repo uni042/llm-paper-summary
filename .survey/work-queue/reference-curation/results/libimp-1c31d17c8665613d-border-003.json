@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1c31d17c8665613d-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.54097/yd6k8n48",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.54097/yd6k8n48",
+    "identity_tokens": [
+      "DOI:10.54097/yd6k8n48"
+    ],
+    "reason": "CPUキャッシュ置換・プリフェッチ・階層分割をAI手法で扱う総説でメモリ階層管理としては関連するが、対象は汎用CPUキャッシュでありLLMのKVキャッシュや推論サービングへの直接貢献は示されていない。",
+    "first_checked_at": "2026-12-04T10:37:17+00:00",
+    "last_checked_at": "2026-12-04T10:37:17+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "When AI Meets Cache: Intelligent Memory Hierarchy Management in Modern CPUs"
+  },
+  "processed_at": "2026-12-04T10:37:18+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1c31d17c8665",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
