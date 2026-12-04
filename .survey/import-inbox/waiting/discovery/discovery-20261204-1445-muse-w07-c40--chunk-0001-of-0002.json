@@ -1,0 +1,334 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261204-w07-c40::chunk-0001-of-0002",
+  "reference_main_sha": "ebaba7d4d67a81631e8a45368ce9d04d495d3753",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.17305",
+      "identity_tokens": [
+        "arXiv:2510.17305",
+        "https://arxiv.org/abs/2510.17305"
+      ],
+      "title": "LongInsightBench: A Comprehensive Benchmark for Evaluating Omni-Modal Models on Human-Centric Long-Video Understanding",
+      "reason": "長尺の人間中心動画理解について視覚・音声・テキストを統合した約1000本規模のベンチマークを構築しオムニモーダルモデルの能力を評価する研究であり、推論の高速化やメモリ削減といったシステム技術の提案はabstractに確認できないため対象外である。",
+      "source_url": "https://arxiv.org/abs/2510.17305",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:45:00+09:00",
+      "last_checked_at": "2026-12-04T14:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 171
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1038/s41467-026-74466-2",
+      "identity_tokens": [
+        "DOI:10.1038/s41467-026-74466-2",
+        "https://doi.org/10.1038/s41467-026-74466-2"
+      ],
+      "title": "Neuromorphic hierarchical modular reservoirs",
+      "reason": "階層的モジュール構造を持つリカレントリザバーをニューロモルフィックな観点で生成し記憶容量やマルチタスク性能を調べる研究であり、LLM推論・サービングの効率化ではなく神経回路モデルの計算特性の分析が主目的であるため対象外である。",
+      "source_url": "https://doi.org/10.1038/s41467-026-74466-2",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:45:00+09:00",
+      "last_checked_at": "2026-12-04T14:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 173
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3715326",
+      "identity_tokens": [
+        "DOI:10.1145/3715326",
+        "https://doi.org/10.1145/3715326"
+      ],
+      "title": "EDA-Copilot: A RAG-Powered Intelligent Assistant for EDA Tools",
+      "reason": "EDA向けに分類と検索強化でLLMの知識獲得を高めるRAGフレームワークを助手として組み込みRTL生成を事例に示す応用研究であり、推論処理そのもののスループットやコストを下げるシステム技術はabstractに示されていないため対象外である。",
+      "source_url": "https://doi.org/10.1145/3715326",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:45:00+09:00",
+      "last_checked_at": "2026-12-04T14:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 175
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2026.acl-long.1969",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2026.acl-long.1969",
+        "https://doi.org/10.18653/v1/2026.acl-long.1969"
+      ],
+      "title": "GraphSynth: Resolving the Diversity-Reliability Trade-off with Probabilistic Factor Graphs",
+      "reason": "確率的因子グラフで合成データ生成の多様性と信頼性の両立を狙い、デコード段階のハードマスクとスパン同期検証器で構造的整合性を保つ枠組みだが、主目的は合成データの品質であり推論効率化への寄与はデコード時制約の副次的なものにとどまるため保留寄りである。",
+      "source_url": "https://doi.org/10.18653/v1/2026.acl-long.1969",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:45:00+09:00",
+      "last_checked_at": "2026-12-04T14:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 176
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2505.22888",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2505.22888",
+        "https://doi.org/10.48550/arXiv.2505.22888"
+      ],
+      "title": "When Models Reason in Your Language: Controlling Thinking Trace Language Comes at the Cost of Accuracy",
+      "reason": "大規模推論モデルが利用者の言語で思考トレースを出す能力をXReasoningで評価し、言語を強制すると精度が下がるトレードオフと少量の事後学習による緩和を示す研究であり、推論システムの効率化技術ではなく能力評価と制御の分析であるため対象外である。",
+      "source_url": "https://doi.org/10.48550/arXiv.2505.22888",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:45:00+09:00",
+      "last_checked_at": "2026-12-04T14:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 177
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:50c30f6bc96a1649fff17ea5f9a2efa000273fb8",
+      "identity_tokens": [
+        "SemanticScholar:50c30f6bc96a1649fff17ea5f9a2efa000273fb8",
+        "https://www.semanticscholar.org/paper/50c30f6bc96a1649fff17ea5f9a2efa000273fb8"
+      ],
+      "title": "ComLoRA: A Competitive Learning Approach for Enhancing LoRA",
+      "reason": "複数の低ランクLoRA成分を訓練時に競わせ最良成分を選ぶことで大ランクLoRA並みの性能を推論時の追加計算なしに得る適応手法だが、本質はファインチューニングの学習効率と性能改善であり、推論サービングへの直接のシステム貢献は薄いため保留寄りである。",
+      "source_url": "https://www.semanticscholar.org/paper/50c30f6bc96a1649fff17ea5f9a2efa000273fb8",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:45:00+09:00",
+      "last_checked_at": "2026-12-04T14:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 178
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2209.13139",
+      "identity_tokens": [
+        "arXiv:2209.13139",
+        "https://arxiv.org/abs/2209.13139"
+      ],
+      "title": "Searching a High Performance Feature Extractor for Text Recognition Network",
+      "reason": "文字認識ネットワーク向けに空間モデルと系列モデルの探索空間を設計し二段階のニューラルアーキテクチャ探索で特徴抽出器を探す研究であり、遅延制約は探索の副条件に過ぎずLLM推論システムの効率化を扱っていないため対象外である。",
+      "source_url": "https://arxiv.org/abs/2209.13139",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:45:00+09:00",
+      "last_checked_at": "2026-12-04T14:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 179
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2402.13088",
+      "identity_tokens": [
+        "arXiv:2402.13088",
+        "https://arxiv.org/abs/2402.13088"
+      ],
+      "title": "Slot-VLM: SlowFast Slots for Video-Language Modeling",
+      "reason": "CLIPの密な動画トークンをSlowFast型スロットへ適応的に集約し物体中心と事象中心の代表トークンとしてLLMへ渡すことで動画質問応答を行う枠組みであり、トークン削減によるLLM入力の軽量化は推論効率と関連するが主眼は理解精度の向上にあるため保留寄りである。",
+      "source_url": "https://arxiv.org/abs/2402.13088",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:45:00+09:00",
+      "last_checked_at": "2026-12-04T14:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 180
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2407.13887",
+      "identity_tokens": [
+        "arXiv:2407.13887",
+        "https://arxiv.org/abs/2407.13887"
+      ],
+      "title": "Learning Goal-Conditioned Representations for Language Reward Models",
+      "reason": "言語報酬モデルについて選好軌跡に沿った将来状態の表現類似度を高める目標条件付き対照学習で報酬モデルの精度を上げる研究であり、RLHFの学習手法であって推論時の計算効率化やサービング技術ではないため対象外である。",
+      "source_url": "https://arxiv.org/abs/2407.13887",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:45:00+09:00",
+      "last_checked_at": "2026-12-04T14:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 181
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2410.12289",
+      "identity_tokens": [
+        "arXiv:2410.12289",
+        "https://arxiv.org/abs/2410.12289"
+      ],
+      "title": "AI-Aided Kalman Filters",
+      "reason": "部分的にしか知られていない動力学での状態推定を対象に、深層ネットワークとカルマンフィルタ型手法を融合する設計手法を概説する信号処理分野のチュートリアルであり、LLM推論システムとは無関係であるため対象外である。",
+      "source_url": "https://arxiv.org/abs/2410.12289",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:45:00+09:00",
+      "last_checked_at": "2026-12-04T14:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 182
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2502.11137",
+      "identity_tokens": [
+        "arXiv:2502.11137",
+        "https://arxiv.org/abs/2502.11137"
+      ],
+      "title": "Safety Evaluation of DeepSeek Models in Chinese Contexts",
+      "reason": "中国語文脈におけるDeepSeekモデルの有害プロンプトへの攻撃成功率など安全性の欠陥を評価する研究であり、能力・安全性評価のみで推論の高速化や資源削減といったシステム技術の提案はabstractにないため対象外である。",
+      "source_url": "https://arxiv.org/abs/2502.11137",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:45:00+09:00",
+      "last_checked_at": "2026-12-04T14:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 183
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2503.14226",
+      "identity_tokens": [
+        "arXiv:2503.14226",
+        "https://arxiv.org/abs/2503.14226"
+      ],
+      "title": "The Hidden Bloat in Machine Learning Systems",
+      "reason": "MLフレームワークの共有ライブラリを解析して未使用のデバイスコードとホストコードを除去するNegativa-MLを提案し、ファイルサイズ削減に加えてピークメモリと実行時間を最大で大幅に削減したことを複数フレームワークとワークロードで示しており、MLシステム実行基盤の効率化への直接の技術的貢献が具体的に確認できる。",
+      "source_url": "https://arxiv.org/abs/2503.14226",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:45:00+09:00",
+      "last_checked_at": "2026-12-04T14:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 184
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.15259",
+      "identity_tokens": [
+        "arXiv:2505.15259",
+        "https://arxiv.org/abs/2505.15259"
+      ],
+      "title": "ReGUIDE: Data Efficient GUI Grounding via Spatial Reasoning and Search",
+      "reason": "マルチモーダルLLMのGUIグラウンディングを自己生成推論と空間的批判によるオンライン強化学習でデータ効率よく学習させる研究であり、対象はエージェントの画面要素位置特定の精度向上であって推論システムの効率化ではないため対象外である。",
+      "source_url": "https://arxiv.org/abs/2505.15259",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:45:00+09:00",
+      "last_checked_at": "2026-12-04T14:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 185
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2507.05362",
+      "identity_tokens": [
+        "arXiv:2507.05362",
+        "https://arxiv.org/abs/2507.05362"
+      ],
+      "title": "On the Bias of Next-Token Predictors Toward Systematically Inefficient Reasoning: A Shortest-Path Case Study",
+      "reason": "層状グラフの最短路課題を制御設定として、非効率な跡を含む訓練データで学習した次トークン予測器の方が汎化するという推論の偏りを分析する研究であり、推論計算量を削減する手法の提案ではなく学習データと推論様式の分析であるため対象外である。",
+      "source_url": "https://arxiv.org/abs/2507.05362",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:45:00+09:00",
+      "last_checked_at": "2026-12-04T14:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 186
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.24771",
+      "identity_tokens": [
+        "arXiv:2509.24771",
+        "https://arxiv.org/abs/2509.24771"
+      ],
+      "title": "LatentEvolve: Self-Evolving Test-Time Scaling in Latent Space",
+      "reason": "推論段階のテスト時スケーリングを潜在空間で行い、過去の潜在表現の高速想起と夜間の統合を交互に行ってスケーリングの仕方自体を自己進化させる枠組みであり、推論時計算の使い方には関わるが目的は推論能力の向上で計算コスト削減の具体策は示されていないため保留寄りである。",
+      "source_url": "https://arxiv.org/abs/2509.24771",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:45:00+09:00",
+      "last_checked_at": "2026-12-04T14:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 187
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.14943",
+      "identity_tokens": [
+        "arXiv:2510.14943",
+        "https://arxiv.org/abs/2510.14943"
+      ],
+      "title": "LaSeR: Reinforcement Learning with Last-Token Self-Rewarding",
+      "reason": "検証可能報酬による強化学習に自己検証を統合する際の二重生成による非効率を、最終トークンの自己報酬スコアで真の報酬を表せるという理論結果で置き換える手法であり、生成回数の削減にはつながり得るが主目的は推論モデルの学習でありサービング効率化ではないため保留寄りである。",
+      "source_url": "https://arxiv.org/abs/2510.14943",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:45:00+09:00",
+      "last_checked_at": "2026-12-04T14:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 188
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.18906",
+      "identity_tokens": [
+        "arXiv:2512.18906",
+        "https://arxiv.org/abs/2512.18906"
+      ],
+      "title": "Remedy-R: Generative Reasoning for Machine Translation Evaluation without Error Annotations",
+      "reason": "誤り注釈なしで機械翻訳の評価を行うために選好データから強化学習で段階的分析とスコアを生成する評価指標を学習させる研究であり、翻訳評価という応用タスクが主目的で推論システムの効率化には寄与しないため対象外である。",
+      "source_url": "https://arxiv.org/abs/2512.18906",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:45:00+09:00",
+      "last_checked_at": "2026-12-04T14:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 189
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/CVPR52734.2025.02572",
+      "identity_tokens": [
+        "DOI:10.1109/CVPR52734.2025.02572",
+        "https://doi.org/10.1109/CVPR52734.2025.02572"
+      ],
+      "title": "Reasoning Mamba: Hypergraph-Guided Region Relation Calculating for Weakly Supervised Affordance Grounding",
+      "reason": "人間物体相互作用画像からアフォーダンス領域を弱教師ありで特定する課題に対しハイパーグラフで領域関係を捉えるMamba枠組みを提案する視覚研究であり、Mambaは画像理解モデルの構成要素であって推論基盤の効率化技術ではないため対象外である。",
+      "source_url": "https://doi.org/10.1109/CVPR52734.2025.02572",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:45:00+09:00",
+      "last_checked_at": "2026-12-04T14:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 191
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.18653/v1/2025.acl-long.1059",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2025.acl-long.1059",
+        "https://doi.org/10.18653/v1/2025.acl-long.1059"
+      ],
+      "title": "Typology-Guided Adaptation in Multilingual Models",
+      "reason": "形態論指標に基づくMixture of Expertsで入力をルーティングしバントゥー諸語の名詞クラス認識など多言語適応の精度を上げる研究であり、MoEは言語類型への適応のために使われており推論コストやスループットの改善を目的としていないため対象外である。",
+      "source_url": "https://doi.org/10.18653/v1/2025.acl-long.1059",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:45:00+09:00",
+      "last_checked_at": "2026-12-04T14:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 194
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2026.findings-acl.420",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2026.findings-acl.420",
+        "https://doi.org/10.18653/v1/2026.findings-acl.420"
+      ],
+      "title": "MDocRAG-RL: Empowering Multi-Modal Document RAG via Complex Visual Reasoning with Reinforcement Learning",
+      "reason": "マルチモーダル文書RAGで視覚文書表現の圧縮やテキストと視覚の埋め込み整列により検索効率を高め、粗から細への視覚知覚行動で複雑な視覚推論を行う枠組みだが、強化学習によるRAGの精度向上が主目的であり推論システムとしての効率化の具体性は限られるため保留寄りである。",
+      "source_url": "https://doi.org/10.18653/v1/2026.findings-acl.420",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:45:00+09:00",
+      "last_checked_at": "2026-12-04T14:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 195
+    }
+  ],
+  "parent_run_key": "muse-20261204-w07-c40",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 24
+}

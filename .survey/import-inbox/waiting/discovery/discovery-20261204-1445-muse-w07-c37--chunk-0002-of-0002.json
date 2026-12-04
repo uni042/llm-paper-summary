@@ -1,0 +1,174 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261204-w07-c37::chunk-0002-of-0002",
+  "reference_main_sha": "ebaba7d4d67a81631e8a45368ce9d04d495d3753",
+  "record_count": 10,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.52202/085713-2993",
+      "identity_tokens": [
+        "DOI:10.52202/085713-2993",
+        "https://doi.org/10.52202/085713-2993"
+      ],
+      "title": "BeyondMix: Leveraging Structural Priors and Long-Range Dependencies for Domain-Invariant LiDAR Segmentation",
+      "reason": "LiDAR意味セグメンテーションのドメイン適応のため、置換不変性・局所一貫性・幾何一貫性という点群の構造的事前知識をMambaで活用するBeyondMixの論文である。3次元点群理解という自動運転系の映像・センサ応用であり、LLM推論システムの対象外である。",
+      "source_url": "https://doi.org/10.52202/085713-2993",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:45:00+09:00",
+      "last_checked_at": "2026-12-04T14:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 101
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2112.12482",
+      "identity_tokens": [
+        "arXiv:2112.12482",
+        "https://arxiv.org/abs/2112.12482"
+      ],
+      "title": "Self-Supervised Graph Representation Learning for Neuronal Morphologies",
+      "reason": "脳の神経細胞形態を空間埋め込みグラフとして自己教師あり学習で表現するGraphDINOの研究であり、トランスフォーマ型の表現学習を神経科学データへ適用している。注意機構の工夫も形態分類のためのもので、LLM推論の高速化とは関係しない異分野応用である。",
+      "source_url": "https://arxiv.org/abs/2112.12482",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:45:00+09:00",
+      "last_checked_at": "2026-12-04T14:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 102
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2305.14904",
+      "identity_tokens": [
+        "arXiv:2305.14904",
+        "https://arxiv.org/abs/2305.14904"
+      ],
+      "title": "Identifying Informational Sources in News Articles",
+      "reason": "ニュース記事中でジャーナリストが使う情報源を大規模に注釈したデータセットを構築し、情報検出・出典帰属・情報源予測のモデルを学習する研究である。メディア分析向けの自然言語処理タスクであり、推論システムへの貢献はない。",
+      "source_url": "https://arxiv.org/abs/2305.14904",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:45:00+09:00",
+      "last_checked_at": "2026-12-04T14:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 103
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2404.12349",
+      "identity_tokens": [
+        "arXiv:2404.12349",
+        "https://arxiv.org/abs/2404.12349"
+      ],
+      "title": "Evaluating AI for Law: Bridging the Gap with Open-Source Solutions",
+      "reason": "法律分野の質問応答におけるChatGPT等の汎用AIの性能とリスクを評価し、ドメイン知識で強化したオープンソースな法律AIの必要性を論じる研究である。能力評価と提言が中心で、推論効率化の技術提案は含まれていない。",
+      "source_url": "https://arxiv.org/abs/2404.12349",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:45:00+09:00",
+      "last_checked_at": "2026-12-04T14:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 104
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2405.18674",
+      "identity_tokens": [
+        "arXiv:2405.18674",
+        "https://arxiv.org/abs/2405.18674"
+      ],
+      "title": "Deep Bayesian Filter for Bayes-faithful Data Assimilation",
+      "reason": "非線形状態空間モデルのデータ同化のため、潜在空間で遷移を線形に保ち解析的な再帰計算を可能にするDeep Bayesian Filterの論文である。物理系の状態推定手法であり、LLM推論とは無関係の数理・統計手法である。",
+      "source_url": "https://arxiv.org/abs/2405.18674",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:45:00+09:00",
+      "last_checked_at": "2026-12-04T14:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 105
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2408.10575",
+      "identity_tokens": [
+        "arXiv:2408.10575",
+        "https://arxiv.org/abs/2408.10575"
+      ],
+      "title": "MUSE: Mamba is Efficient Multi-scale Learner for Text-video Retrieval",
+      "reason": "テキスト・動画検索のため、特徴ピラミッドによる多スケール表現を線形計算量のMambaで学習するMUSEの論文である。効率的な学習器と称するが対象はクロスモーダル検索モデルの精度であり、LLMの推論・サービング機構ではない。",
+      "source_url": "https://arxiv.org/abs/2408.10575",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:45:00+09:00",
+      "last_checked_at": "2026-12-04T14:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 106
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2502.16427",
+      "identity_tokens": [
+        "arXiv:2502.16427",
+        "https://arxiv.org/abs/2502.16427"
+      ],
+      "title": "Fine-Grained Captioning of Long Videos through Scene Graph Consolidation",
+      "reason": "長い動画のキャプション生成のため、区間ごとのキャプションをシーングラフへ変換して統合し一貫した説明を作る枠組みの論文である。長動画の映像言語応用が主題で、推論時の文脈管理や計算効率を扱うものではない。",
+      "source_url": "https://arxiv.org/abs/2502.16427",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:45:00+09:00",
+      "last_checked_at": "2026-12-04T14:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 107
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.19213",
+      "identity_tokens": [
+        "arXiv:2505.19213",
+        "https://arxiv.org/abs/2505.19213"
+      ],
+      "title": "Improving Medical Reasoning with Curriculum-Aware Reinforcement Learning",
+      "reason": "医療画像VQA向けに、近接・遠隔の両形式データをカリキュラム型の強化学習微調整で扱うMedCCOを提案し、医療推論能力を高める論文である。医療応用における能力向上のための学習が目的であり、推論システムの効率化ではない。",
+      "source_url": "https://arxiv.org/abs/2505.19213",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:45:00+09:00",
+      "last_checked_at": "2026-12-04T14:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 108
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.17141",
+      "identity_tokens": [
+        "arXiv:2509.17141",
+        "https://arxiv.org/abs/2509.17141"
+      ],
+      "title": "History-Aware Visuomotor Policy Learning via Point Tracking",
+      "reason": "ロボット操作タスク向けに、点追跡で過去観測を物体中心の履歴表現へ圧縮し視覚運動方策へ組み込む手法の論文である。計算効率への言及はあるが対象はマニピュレーション方策学習であり、LLM推論・サービングとは無関係である。",
+      "source_url": "https://arxiv.org/abs/2509.17141",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:45:00+09:00",
+      "last_checked_at": "2026-12-04T14:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 109
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.15339",
+      "identity_tokens": [
+        "arXiv:2510.15339",
+        "https://arxiv.org/abs/2510.15339"
+      ],
+      "title": "AutoGraph-R1: End-to-End Reinforcement Learning for Knowledge Graph Construction",
+      "reason": "RAG向け知識グラフ構築を下流QAでの有用性を報酬とする強化学習で最適化するAutoGraph-R1は、検索拡張生成の構成要素を改善する点でLLM利用に関連する。しかし提案の中心はグラフ構築モデルの学習であり、推論時の検索・生成コストやサービング機構への直接の技術的貢献はabstractからは限定的なためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2510.15339",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T14:45:00+09:00",
+      "last_checked_at": "2026-12-04T14:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 110
+    }
+  ],
+  "parent_run_key": "muse-20261204-w07-c37",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 30
+}
