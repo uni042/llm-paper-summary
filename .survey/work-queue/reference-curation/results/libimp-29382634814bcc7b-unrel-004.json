@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-29382634814bcc7b-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.3390/eng7100563",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.3390/eng7100563",
+    "identity_tokens": [
+      "DOI:10.3390/eng7100563"
+    ],
+    "reason": "3D NAND SSDの読み出しリトライにおいて最適読み出し電圧の履歴を再利用し不要な反復を省くストレージ信頼性技術である。対象はフラッシュデバイスの読み出し性能であり、LLM推論のオフロードや階層メモリへの適用はabstractに示されていない。",
+    "first_checked_at": "2026-12-04T04:42:17+00:00",
+    "last_checked_at": "2026-12-04T04:42:17+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "PAHT: Process-Aware History Tracking for Fast Read Retry in High-Capacity 3D NAND SSDs"
+  },
+  "processed_at": "2026-12-04T04:42:17+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-29382634814b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

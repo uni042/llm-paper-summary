@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-29382634814bcc7b-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.48550/arxiv.2507.02652",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.48550/arxiv.2507.02652",
+    "identity_tokens": [
+      "DOI:10.48550/arxiv.2507.02652",
+      "arXiv:2507.02652"
+    ],
+    "reason": "深層検索向けに計画と実行を分離し専門エージェントへサブタスクを割り当てる階層推論フレームワークHiRAであり、単一モデル処理の非効率を動機に掲げる。ただし主たる成果は検索ベンチマークでの回答品質であり、推論コスト・レイテンシ削減の定量的な仕組みはabstractでは具体化されていない。",
+    "first_checked_at": "2026-12-04T04:42:17+00:00",
+    "last_checked_at": "2026-12-04T04:42:17+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Decoupled Planning and Execution: A Hierarchical Reasoning Framework for Deep Search"
+  },
+  "processed_at": "2026-12-04T04:42:17+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-29382634814b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

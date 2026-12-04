@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d6c263164cdd2b22-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2507.03922",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2507.03922",
+    "identity_tokens": [
+      "arXiv:2507.03922"
+    ],
+    "reason": "密検索器に文脈-エンティティ注意層と動的更新可能なエンティティ埋め込みを加え、再学習なしに外部知識を取り込むKnowledgeable Passage Retrieverの提案である。検索精度改善が主目的だが、再学習なし更新という推論時運用上の性質は検索推論コンポーネントと関連するため、貢献は限定的ながらborderlineとする。",
+    "first_checked_at": "2026-12-04T04:42:19+00:00",
+    "last_checked_at": "2026-12-04T04:42:19+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Dynamic Injection of Entity Knowledge into Dense Retrievers"
+  },
+  "processed_at": "2026-12-04T04:42:19+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d6c263164cdd",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
