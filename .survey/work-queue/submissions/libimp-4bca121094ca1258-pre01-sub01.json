@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "PI-SAFE: Practical Privacy-Preserving LLM Inference With Adversarial Fine-Tuning for Optimized Utility",
+      "source_url": "https://doi.org/10.1109/TIFS.2026.3729524",
+      "year": 2026,
+      "published": null,
+      "venue": "IEEE Transactions on Information Forensics and Security",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Cloud-based Large Language Model (LLM) inference services typically require users to submit plain-text inputs, thereby posing severe privacy risks. Existing privacy-preserving paradigms are mostly task-specific and often necessitate pervasive modifications to the entire server-side model. This reliance introduces substantial computational overhead, elevated deployment costs, and an inevitable privacy-utility trade-off. In this paper, we propose <monospace>PI-SAFE</monospace>, a novel framework enabling privacy-preserving LLM inference for both text generation and classification tasks, notably without requiring any alterations to the server-side model. By partitioning a pre-trained LLM between the client and the server, <monospace>PI-SAFE</monospace> facilitates collaborative inference via the transmission of obfuscated intermediate representations rather than raw text. To defend against reconstruction attacks, we introduce a Dual-constraint Adversarial Fine-Tuning (AdvFT) mechanism, which empowers the client to reshape the output feature distribution by covertly inserting adapter modules. To further counter powerful adversaries equipped with massive prior data who employ Deep Neural Networks (DNNs) for inverse fitting, we propose an enhanced framework, <monospace>PI-SAFE</monospace><inline-formula> <tex-math notation=\"LaTeX\">${}^{\\boldsymbol {+}}$ </tex-math></inline-formula>. This framework introduces a random prefix-based feature obfuscation mechanism. By employing a locally generated, fixed secret token sequence for feature fusion, <monospace>PI-SAFE</monospace><inline-formula> <tex-math notation=\"LaTeX\">${}^{\\boldsymbol {+}}$ </tex-math></inline-formula> fundamentally disrupts the topological isomorphism of the feature mapping space. Extensive experiments demonstrate that, under equivalent privacy guarantees, <monospace>PI-SAFE</monospace><inline-formula> <tex-math notation=\"LaTeX\">${}^{\\boldsymbol {+}}$ </tex-math></inline-formula> significantly outperforms existing baselines in inference utility. Crucially, it reduces the success rate of optimization-based reconstruction attacks to near zero and degrades attribute inference to random-guessing levels, exhibiting exceptional empirical defense and computational efficiency.",
+      "identifiers": [
+        "SemanticScholar:8c623e2f41998842b36aceebcbdab586cbfbd58c"
+      ],
+      "semantic_scholar_id": "8c623e2f41998842b36aceebcbdab586cbfbd58c",
+      "doi": "10.1109/TIFS.2026.3729524",
+      "canonical_id": "DOI:10.1109/TIFS.2026.3729524",
+      "authors": [
+        "Wentao Zhong",
+        "Yu-Ting Li",
+        "Di-Cong Yu",
+        "Wen-Hua Wang",
+        "Qin Liu",
+        "L. Xue",
+        "Zhi-Yong Yu",
+        "Jun Zhang",
+        "Wei-Jia Jia",
+        "Tian Wang"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 156,
+        "matched_prestigious_venue": null
+      },
+      "reason": "クラウドLLM推論の平文送信リスクに対し、サーバ側モデル無改変でクライアント・サーバ分割と難読化中間表現によるプライバシー保護協調推論を提案する直接的な推論フレームワークである。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-4bca121094ca",
+    "round": "libimp-4bca121094ca1258-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-4bca121094ca1258-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-4bca121094ca1258-pre01.json",
+    "receipt": "sha256:34e205d03d654a5a4cea7ea872cced6ac959c9e7e7116907f18f5949c5efd541"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-4bca121094ca",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

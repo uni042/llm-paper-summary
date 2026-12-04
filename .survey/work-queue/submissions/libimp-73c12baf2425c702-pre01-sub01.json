@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "GOLDYLOC: Global Optimizations & Lightweight Dynamic Logic for Concurrency",
+      "source_url": "https://doi.org/10.1145/3730584",
+      "year": 2025,
+      "published": "2025-05-08",
+      "venue": "ACM Transactions on Architecture and Code Optimization (TACO)",
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Modern accelerators like GPUs increasingly execute independent operations concurrently to improve the device’s compute utilization. However, effectively harnessing it on GPUs for important primitives such as general matrix multiplications (GEMMs) remains challenging. Although modern GPUs have significant hardware and software GEMM support, their kernel implementations and optimizations typically assume each kernel executes in isolation and can utilize all GPU resources. This approach is highly efficient when kernels execute in isolation, but causes significant resource contention and slowdowns when kernels execute concurrently. Moreover, current approaches often only statically expose and control parallelism within an application, without considering runtime information such as varying input size and concurrent applications—often exacerbating contention. These issues limit performance benefits from concurrently executing independent operations. Accordingly, we propose GOLDYLOC , which considers the global resources across all concurrent operations to identify performant GEMM kernels, which we call globally optimized (GO)-Kernels. GOLDYLOC also introduces a lightweight dynamic logic which considers the dynamic execution environment for available parallelism and input sizes to execute performant combinations of concurrent GEMMs on the GPU. Overall, GOLDYLOC improves the performance of concurrent GEMMs on a real GPU by up to 2× (18% geomean per workload) versus the default concurrency approach and provides up to 2.5× (43% geomean per workload) speedup over sequential execution.",
+      "identifiers": [
+        "SemanticScholar:6a09f467022db0be0778d7ea876047c428035cf6"
+      ],
+      "semantic_scholar_id": "6a09f467022db0be0778d7ea876047c428035cf6",
+      "doi": "10.1145/3730584",
+      "canonical_id": "DOI:10.1145/3730584",
+      "authors": [
+        "Suchita Pati",
+        "Shaizeen Aga",
+        "Nuwan Jayasena",
+        "Matthew D. Sinclair"
+      ],
+      "priority": 4,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 4,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 575,
+        "matched_prestigious_venue": null
+      },
+      "reason": "GPU上でGEMMカーネルが同時実行される際の資源競合と静的並列制御の限界に対し、実行時情報を用いる動的並行制御GOLDYLOCを提案しており、カーネル実行とスケジューリングへの直接の技術的貢献が確認できるため。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-73c12baf2425",
+    "round": "libimp-73c12baf2425c702-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-73c12baf2425c702-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-73c12baf2425c702-pre01.json",
+    "receipt": "sha256:1b96da6629da37bfc65aaab2fa864f79d18a3acde054fcb1ae9ca2a76fafb04d"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-73c12baf2425",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

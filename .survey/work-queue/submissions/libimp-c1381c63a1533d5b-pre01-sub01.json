@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Learning a Continue-Thinking Token for Enhanced Test-Time Scaling",
+      "source_url": "https://arxiv.org/abs/2506.11274",
+      "year": 2025,
+      "published": "2025-06-12",
+      "venue": "IJCNLP-AACL",
+      "citation_count": 5,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Test-time scaling has emerged as an effective approach for improving language model performance by utilizing additional compute at inference time. Recent studies have shown that overriding end-of-thinking tokens (e.g., replacing\"\"with\"Wait\") can extend reasoning steps and improve accuracy. In this work, we explore whether a dedicated continue-thinking token can be learned to trigger extended reasoning. We augment a distilled version of DeepSeek-R1 with a single learned\"<|continue-thinking|>\"token, training only its embedding via reinforcement learning while keeping the model weights frozen. Our experiments show that this learned token achieves improved accuracy on standard math benchmarks compared to both the baseline model and a test-time scaling approach that uses a fixed token (e.g.,\"Wait\") for budget forcing. In particular, we observe that in cases where the fixed-token approach enhances the base model's accuracy, our method achieves a markedly greater improvement. For example, on the GSM8K benchmark, the fixed-token approach yields a 1.3% absolute improvement in accuracy, whereas our learned-token method achieves a 4.2% improvement over the base model that does not use budget forcing.",
+      "identifiers": [
+        "SemanticScholar:b829dfb1f623484f38ae7df37608ff110f9ffd4c"
+      ],
+      "semantic_scholar_id": "b829dfb1f623484f38ae7df37608ff110f9ffd4c",
+      "canonical_id": "arXiv:2506.11274",
+      "arxiv_id": "2506.11274",
+      "doi": "10.48550/arXiv.2506.11274",
+      "authors": [
+        "Liran Ringel",
+        "Elad Tolochinsky",
+        "Y. Romano"
+      ],
+      "priority": 5,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 5,
+        "citation_count": 5,
+        "total": 5,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 540,
+        "matched_prestigious_venue": null
+      },
+      "reason": "推論時に学習済みの継続思考トークンで推論ステップの延長を誘発し、モデル本体を凍結したままテスト時スケーリングの精度を固定トークンのbudget forcingより改善しており、テスト時計算量の制御という推論技術への直接の貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-c1381c63a153",
+    "round": "libimp-c1381c63a1533d5b-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-c1381c63a1533d5b-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-c1381c63a1533d5b-pre01.json",
+    "receipt": "sha256:6c5a1aaa9e580af618bc60672bfcfbfe36c21a976114f5db8e61612b96728775"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-c1381c63a153",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

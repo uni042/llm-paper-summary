@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "FedLoRASwitch: Efficient Federated Learning via LoRA Expert Hotswapping and Routing",
+      "source_url": "https://doi.org/10.1109/FLTA67013.2025.11336447",
+      "year": 2025,
+      "published": "2025-10-14",
+      "venue": "2025 3rd International Conference on Federated Learning Technologies and Applications (FLTA)",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Adapting large language models (LLMs) to diverse tasks in federated settings is hindered by communication over-head, privacy constraints, and client heterogeneity. We introduce FedLoRASwitch, a framework that trains multiple specialised Low-Rank Adaptation (LoRA) experts on distributed clients without sharing raw data. A lightweight Transformer router selects the single most relevant expert from five categories (including a general category and a web-search augmented category) based on the highest confidence score per query, with a routing step latency of approximately 35 ms on a single A5000 GPU. The selected expert's LoRA weights (quantized to 4-bit, payload approx. 25 MB) are then loaded on-the-fly into a frozen 0.5 B -parameter base model. A retrieval-augmented web search capability is included, ensuring access to newly published knowledge. Experiments on CodeAlpaca (code generation), GSM8K (mathematics), IndianHistory, and MuskumPillerum (general Q&A) show that four exemplar experts boost performance from 1.97 % to 16.22 % exact-match on GSM8K, while reducing communicated bytes per client per round by approximately $40 \\times$ compared with sending full 16-bit model parameters. Beyond accuracy, FedLoRASwitch enables cost-effective personalisation: institutions can host private, domain-specific LoRAs instead of repeatedly training full models. Previous work has validated federated learning, LoRA, and Mixture-of-Experts principles individually; FedLoRASwitch is, to our knowledge, the first system that combines these concepts to train multiple distinct LoRA experts in a federated manner and dynamically select one for inference. The framework offers a pragmatic path to high-performance, privacy-preserving, and resource-efficient multi-expert LLM adaptation.",
+      "identifiers": [
+        "SemanticScholar:4e7b58ba727e624d1ab7e509b8b4c65ff3428f2f"
+      ],
+      "semantic_scholar_id": "4e7b58ba727e624d1ab7e509b8b4c65ff3428f2f",
+      "doi": "10.1109/FLTA67013.2025.11336447",
+      "canonical_id": "DOI:10.1109/FLTA67013.2025.11336447",
+      "authors": [
+        "Joakim Flink",
+        "Bostan Khan",
+        "M. Daneshtalab"
+      ],
+      "priority": 2,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 2,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 416,
+        "matched_prestigious_venue": null
+      },
+      "reason": "連合学習下でTransformerルータがLoRA専門家を選択し、4ビット量子化した約25MBのLoRA重みを0.5Bベースモデルへ推論時にオンデマンドで差し替えるFedLoRASwitchを提案し、ルーティング遅延約35msと通信量約40分の1を実測しており、LLM推論時の専門家切替機構への直接の貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-4cba17c1bad3",
+    "round": "libimp-4cba17c1bad3b35d-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-4cba17c1bad3b35d-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-4cba17c1bad3b35d-pre01.json",
+    "receipt": "sha256:33cb38ff257890f5673d91c4e66cbdca43fda97b31e1dc0c1365a8d3f744586d"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-4cba17c1bad3",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "WiLLM: an Open Framework for LLM Services over Wireless Systems",
+      "source_url": "https://arxiv.org/abs/2506.19030",
+      "year": 2025,
+      "published": "2025-06-23",
+      "venue": null,
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large Language Model (LLM) services fundamentally differ from traditional Deep Neural Network (DNN) applications in wireless networks. We identify three critical distinctions: (1) unlike traditional DNNs with unidirectional data flows, LLM's multimodal interactions create bidirectional heavy loads with contrasting bottlenecks, requiring direction-aware resource scheduling; (2) while traditional DNNs exhibit fixed computational patterns, LLM's highly variable inference times interact complexly with network slicing, causing dynamic bottleneck migration; and (3) in contrast to predictable DNN traffic, LLM's token streams demonstrate unprecedented burstiness and state dependencies. These insights motivate WiLLM, the first open-source framework, implemented as a wireless platform, for LLM service research. Built on OpenAirInterface, WiLLM introduces several technical innovations: dynamic slice compatibility, universal UE compatibility through application-layer tunneling, multi-UE multi-slice scheduling, dual-mode resource allocation, and cross-layer APIs. In addition, WiLLM eliminates the need for specialized wireless expertise, enabling researchers and developers to experiment with LLM services over realistic cellular networks. We demonstrate the platform's capabilities through a smart glasses case study and provide a comprehensive dataset of \\~1.6 million synchronized measurements. The complete system, dataset, and appendix are available at https://openwillm.github.io.",
+      "identifiers": [
+        "SemanticScholar:54ec65fb44d739fe2291dc3bc7c90bb3b08302a0"
+      ],
+      "semantic_scholar_id": "54ec65fb44d739fe2291dc3bc7c90bb3b08302a0",
+      "canonical_id": "arXiv:2506.19030",
+      "arxiv_id": "2506.19030",
+      "authors": [
+        "Bo-Yi Liu",
+        "Yong-Guang Lu",
+        "Jianguo Zhao",
+        "Qiang Yang",
+        "Wen Wu",
+        "Lin Chen",
+        "Jagmohan Chauhan",
+        "Jun Zhang"
+      ],
+      "priority": 4,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 4,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 529,
+        "matched_prestigious_venue": null
+      },
+      "reason": "無線システム上でのLLMサービス提供を対象に、双方向負荷や可変推論時間を踏まえたスライススケジューリングや資源割当を行うフレームワークWiLLMを提案しており、LLMサービングへの直接貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-194f60253ba9",
+    "round": "libimp-194f60253ba9fa27-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-194f60253ba9fa27-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-194f60253ba9fa27-pre01.json",
+    "receipt": "sha256:949dfcd97612892d77796d7a5fbe826cf4029b54951002f1be21769ab99efdf2"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-194f60253ba9",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "A Power-Efficient Hardware Implementation of L-Mul",
+      "source_url": "https://arxiv.org/abs/2412.18948",
+      "year": 2024,
+      "published": "2024-12-25",
+      "venue": "arXiv.org",
+      "citation_count": 5,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Multiplication is a core operation in modern neural network (NN) computations, contributing significantly to energy consumption. The linear-complexity multiplication (L-Mul) algorithm is specifically proposed as an approximate multiplication method for emerging NN models, such as large language model (LLM), to reduce the energy consumption and computational complexity of multiplications. However, hardware implementation designs for L-Mul have not yet been reported. Additionally, 8-bit floating-point (FP8), as an emerging data format, offers a better dynamic range compared to traditional 8-bit integer (INT8), making it increasingly popular and widely adopted in NN computations. This paper thus presents a power-efficient FPGAbased hardware implementation (approximate FP8 multiplier) for L-Mul. The core computation is implemented using the dynamic reconfigurable lookup tables and carry chains primitives available in AMD Xilinx UltraScale/UltraScale+ technology. The accuracy and resource utilization of the approximate multiplier are evaluated and analyzed. Furthermore, the FP8 approximate multiplier is deployed in the inference phase of representative NN models to validate its effectiveness.",
+      "identifiers": [
+        "SemanticScholar:d2330ed864f7ed8a38cc58d55580e8a7914bd366"
+      ],
+      "semantic_scholar_id": "d2330ed864f7ed8a38cc58d55580e8a7914bd366",
+      "canonical_id": "arXiv:2412.18948",
+      "arxiv_id": "2412.18948",
+      "doi": "10.48550/arXiv.2412.18948",
+      "authors": [
+        "Ruiqi Chen",
+        "Yangxintong Lyu",
+        "Han Bao",
+        "Bruno L. S. da Silva"
+      ],
+      "priority": 5,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 5,
+        "citation_count": 5,
+        "total": 5,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 709,
+        "matched_prestigious_venue": null
+      },
+      "reason": "LLM向け近似乗算L-Mulを低消費電力ハードウェアとして実装し、ニューラル計算のエネルギーと計算コスト削減を具体的に示す、推論ハードウェアへの直接貢献である",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-5ca4ebaac49f",
+    "round": "libimp-5ca4ebaac49f33a0-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-5ca4ebaac49f33a0-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-5ca4ebaac49f33a0-pre01.json",
+    "receipt": "sha256:aa0c15775abc2a79c888074122c4a2613df4b2001296c98cd90a04722cddf624"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-5ca4ebaac49f",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "GazeVLM: Gaze-Guided Foveated Inference for Efficient Vision-Language Models",
+      "source_url": "https://arxiv.org/abs/2509.16476",
+      "year": 2025,
+      "published": "2025-09-20",
+      "venue": null,
+      "citation_count": 6,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Vision-language models (VLMs) achieve remarkable multimodal performance but introduce substantial computational cost due to the large number of visual tokens. Existing approaches typically rely on token pruning, sparse attention, or additional control modules, often introducing accuracy-efficiency trade-offs. This paper presents GazeVLM, a training-free framework that leverages human gaze as a natural guidance signal for efficient inference. GazeVLM allocates computation to gaze-relevant regions through a gaze-guided region-of-interest (ROI) representation and an optional two-scale design that preserves global context. We also construct GazeVLM-VQA, to the best of our knowledge, the first real-world wearable-gaze visual question answering (VQA) dataset specifically constructed for VLM inference, containing reference images, human gaze traces, and gaze-aligned question-answer pairs. Experiments on the GazeVLM-VQA benchmark demonstrate that GazeVLM improves both answer quality and efficiency across Qwen2.5-VL-3B/7B and Qwen3-VL-8B models. It reduces visual tokens by up to 84.2%, prefill FLOPs by up to 92.8%, and achieves up to 11.6 times prefill speedup, while improving answer-match accuracy by up to 8.6 percentage points (pp). These results show that aligning VLM computation with human visual attention provides a promising path toward efficient VLM inference. We publicly release the GazeVLM-VQA dataset (https://drive.google.com/drive/folders/1mdi-GezeIkmege3segUQCnvnK6P-skaw?usp=sharing).",
+      "identifiers": [
+        "SemanticScholar:9f69806cecb596627e9e494bedd8d8793a993e16"
+      ],
+      "semantic_scholar_id": "9f69806cecb596627e9e494bedd8d8793a993e16",
+      "canonical_id": "arXiv:2509.16476",
+      "arxiv_id": "2509.16476",
+      "authors": [
+        "Lei Wang",
+        "Jia-Wen Qi",
+        "Qin-Yu Chen"
+      ],
+      "priority": 6,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 6,
+        "citation_count": 6,
+        "total": 6,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 440,
+        "matched_prestigious_venue": null
+      },
+      "reason": "視線誘導の関心領域表現で視覚トークンを最大84.2%削減しプリフィルFLOPsを最大92.8%減らして最大11.6倍のプリフィル高速化を示す、VLMの効率的推論への直接の貢献である",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-c8787343e069",
+    "round": "libimp-c8787343e069606d-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-c8787343e069606d-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-c8787343e069606d-pre01.json",
+    "receipt": "sha256:e8d5f971fa2b38774a3d48bc68885a24b026a9d989f706bf8bb1f2363217ca7e"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-c8787343e069",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
