@@ -1,0 +1,339 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-1a18a88a6d762e68-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-1a18a88a6d76",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2609.30904",
+    "arXiv:2609.31588",
+    "arXiv:2609.33412"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 3,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "007c89448cc65bd58cefadefed6bbdf28a2e3967",
+  "raw_search_result_count": 3,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 3,
+  "provider_progress": {
+    "requested_count": 3,
+    "status_counts": {
+      "allowed": 3,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-04T05:13:41.591819+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2609.30904",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2609.31588",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2609.33412",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "QReason: Query-Focused Decoupled Chain-of-Thought for Efficient Passage Reranking",
+      "source_url": "https://arxiv.org/abs/2609.30904",
+      "year": 2026,
+      "published": "2026-09-25",
+      "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Passage reranking plays a crucial role in information retrieval by refining the ordering of candidate passages to better reflect relevance. Existing listwise LLM rerankers with Chain-of-Thought (CoT) reasoning can handle complex queries effectively, but they suffer from substantial redundancy and high latency due to sliding-window strategies, which repeatedly generate highly similar CoTs. To address this, we propose QReason, a decoupled framework that separates query-focused reasoning from window-specific passage relevance assessment. Specifically, QReason introduces a dedicated rewriter that generates a ranking-oriented reasoning query once, capturing the query's core intent while avoiding redundant reasoning, and then reuses it across all windows with a non-reasoning reranker. The rewriter is trained via a two-stage process that first uses supervised fine-tuning with relevant-passage guidance through semantic evidence to produce deeply grounded, query-focused CoTs. It then applies reinforcement learning to align CoT generation with both the inference-time setting and the reranking objective, optimizing listwise metrics and passage-level discrimination to produce reusable reasoning chains for reranking. Experiments on the BRIGHT benchmark demonstrate that QReason significantly reduces redundant reasoning, achieves ranking performance comparable to or better than strong reasoning-based rerankers, and outperforms existing query rewriting models.",
+      "identifiers": [
+        "SemanticScholar:6b8a5852dbb9b055b0629d355aa84a1ae21d3625"
+      ],
+      "semantic_scholar_id": "6b8a5852dbb9b055b0629d355aa84a1ae21d3625",
+      "canonical_id": "arXiv:2609.30904",
+      "arxiv_id": "2609.30904",
+      "doi": "10.18653/2026.emnlp-main.1356",
+      "authors": [
+        "Yang Zhang",
+        "Wen-Han Liu",
+        "Qian-Nan Zhu",
+        "Ming-Ming Li",
+        "Yuan Huang"
+      ],
+      "priority": 20,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 10,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 20,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 70,
+        "matched_prestigious_venue": "Empirical Methods in Natural Language Processing"
+      }
+    },
+    {
+      "title": "RePlay: Retrieval-Based Voice Playback for Multi-Turn spoken dialogue",
+      "source_url": "https://arxiv.org/abs/2609.31588",
+      "year": 2026,
+      "published": "2026-09-25",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Many voice interaction applications require exact control over both the content and delivery of responses, typically using pre-recorded lines. Recent full-duplex models respond with low latency but cannot guarantee exact content or reproduce a specific recorded performance, while cascaded systems can be constrained to predefined responses at the cost of additional latency. We propose RePlay, a spoken dialogue system adapted from PersonaPlex that handles multi-turn conversations by retrieving and playing pre-recorded lines. Using probing, we identify the layer and frame at which the upcoming response becomes recoverable, and use this hidden state as the retrieval query. RePlay retains only the layers up to that point and replaces text and speech generation with lightweight turn-taking and retrieval heads. In simulated multi-turn interviews, RePlay reaches a median latency of 383 ms, 3 to 7 times lower than ASR-LLM cascades of comparable dialogue quality, at the cost of lower exact-line accuracy. In a user study, participants preferred RePlay in 63% of ratings versus 12% for a fast cascade with a small LLM (p = 0.008), and showed a non-significant preference (46% vs. 21%) over a slower cascade with a stronger LLM.",
+      "identifiers": [
+        "SemanticScholar:5d96607b65dcf2f5744bf7747a13fffa9b58e23f"
+      ],
+      "semantic_scholar_id": "5d96607b65dcf2f5744bf7747a13fffa9b58e23f",
+      "canonical_id": "arXiv:2609.31588",
+      "arxiv_id": "2609.31588",
+      "doi": "10.48550/arXiv.2609.31588",
+      "authors": [
+        "Sathvik Udupa",
+        "Naveen Kumar",
+        "Ryan Folmsbee"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 70,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Resolving State-Representation Mismatch: State-Space Visual Reasoning for Open-Loop VLA Planning",
+      "source_url": "https://arxiv.org/abs/2609.33412",
+      "year": 2026,
+      "published": "2026-09-27",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Despite rapid progress in vision-language-action (VLA) models, existing reasoning paradigms still face a fundamental \\emph{state-representation mismatch} in open-loop planning. Given only an initial observation, models must internally simulate action-conditioned state transitions, whereas text-, pixel-, and latent-space reasoning can suffer from lossy spatial compression, error-accumulating visual generation, and bypass of intermediate latent tokens, respectively, undermining reliable long-horizon planning. We propose \\textbf{State-Space Visual Reasoning} (SSVR), which decouples static visual context, language constraints, and a recurrent latent state. SSVR encodes the initial image and instruction once, then conditions each action prediction on the latent state and updates it with an action-conditioned GRU. Using Qwen2.5-VL as the backbone, SSVR achieves 99.5/99.6, 96.3/98.0, and 83.9/90.6 EM/PR on FrozenLake, Maze, and MiniBehavior, substantially outperforming prior methods. Extensive experiments support the effectiveness of recurrent state modeling for VLA open-loop planning across input transformations and transfer settings. By reusing static visual-textual context and updating a compact recurrent state, SSVR supports efficient multi-step inference, achieving up to $98.58\\times$ faster Maze decoding rollouts than the evaluated baselines with the prefix cache prebuilt.",
+      "identifiers": [
+        "SemanticScholar:8a72e0aa3fea80d2c08a05a333abe3f80d416f82"
+      ],
+      "semantic_scholar_id": "8a72e0aa3fea80d2c08a05a333abe3f80d416f82",
+      "canonical_id": "arXiv:2609.33412",
+      "arxiv_id": "2609.33412",
+      "doi": "10.48550/arXiv.2609.33412",
+      "authors": [
+        "Jun-Hao Xiao",
+        "Hao-Xiang Zhao",
+        "Meng-Hao Fang",
+        "Jin-Kui Zhang",
+        "Jing-Han Yu",
+        "Xin-Yu Huang",
+        "Zhi-Yu Wu",
+        "Kai-Ming Xu",
+        "Yi Chen",
+        "You-Jun Bao",
+        "Zhi-Yuan Ma"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 68,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2609.30904",
+      "identity_tokens": [
+        "id:DOI:10.18653/2026.emnlp-main.1356",
+        "id:SemanticScholar:6b8a5852dbb9b055b0629d355aa84a1ae21d3625",
+        "id:arXiv:2609.30904",
+        "title:qreason queryfocused decoupled chainofthought for efficient passage reranking",
+        "url:https://arxiv.org/abs/2609.30904"
+      ],
+      "record": {
+        "title": "QReason: Query-Focused Decoupled Chain-of-Thought for Efficient Passage Reranking",
+        "source_url": "https://arxiv.org/abs/2609.30904",
+        "year": 2026,
+        "published": "2026-09-25",
+        "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Passage reranking plays a crucial role in information retrieval by refining the ordering of candidate passages to better reflect relevance. Existing listwise LLM rerankers with Chain-of-Thought (CoT) reasoning can handle complex queries effectively, but they suffer from substantial redundancy and high latency due to sliding-window strategies, which repeatedly generate highly similar CoTs. To address this, we propose QReason, a decoupled framework that separates query-focused reasoning from window-specific passage relevance assessment. Specifically, QReason introduces a dedicated rewriter that generates a ranking-oriented reasoning query once, capturing the query's core intent while avoiding redundant reasoning, and then reuses it across all windows with a non-reasoning reranker. The rewriter is trained via a two-stage process that first uses supervised fine-tuning with relevant-passage guidance through semantic evidence to produce deeply grounded, query-focused CoTs. It then applies reinforcement learning to align CoT generation with both the inference-time setting and the reranking objective, optimizing listwise metrics and passage-level discrimination to produce reusable reasoning chains for reranking. Experiments on the BRIGHT benchmark demonstrate that QReason significantly reduces redundant reasoning, achieves ranking performance comparable to or better than strong reasoning-based rerankers, and outperforms existing query rewriting models.",
+        "identifiers": [
+          "SemanticScholar:6b8a5852dbb9b055b0629d355aa84a1ae21d3625"
+        ],
+        "semantic_scholar_id": "6b8a5852dbb9b055b0629d355aa84a1ae21d3625",
+        "canonical_id": "arXiv:2609.30904",
+        "arxiv_id": "2609.30904",
+        "doi": "10.18653/2026.emnlp-main.1356",
+        "authors": [
+          "Yang Zhang",
+          "Wen-Han Liu",
+          "Qian-Nan Zhu",
+          "Ming-Ming Li",
+          "Yuan Huang"
+        ],
+        "priority": 20,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 10,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 20,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 70,
+          "matched_prestigious_venue": "Empirical Methods in Natural Language Processing"
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2609.31588",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2609.31588",
+        "id:SemanticScholar:5d96607b65dcf2f5744bf7747a13fffa9b58e23f",
+        "id:arXiv:2609.31588",
+        "title:replay retrievalbased voice playback for multiturn spoken dialogue",
+        "url:https://arxiv.org/abs/2609.31588"
+      ],
+      "record": {
+        "title": "RePlay: Retrieval-Based Voice Playback for Multi-Turn spoken dialogue",
+        "source_url": "https://arxiv.org/abs/2609.31588",
+        "year": 2026,
+        "published": "2026-09-25",
+        "venue": "arXiv.org",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Many voice interaction applications require exact control over both the content and delivery of responses, typically using pre-recorded lines. Recent full-duplex models respond with low latency but cannot guarantee exact content or reproduce a specific recorded performance, while cascaded systems can be constrained to predefined responses at the cost of additional latency. We propose RePlay, a spoken dialogue system adapted from PersonaPlex that handles multi-turn conversations by retrieving and playing pre-recorded lines. Using probing, we identify the layer and frame at which the upcoming response becomes recoverable, and use this hidden state as the retrieval query. RePlay retains only the layers up to that point and replaces text and speech generation with lightweight turn-taking and retrieval heads. In simulated multi-turn interviews, RePlay reaches a median latency of 383 ms, 3 to 7 times lower than ASR-LLM cascades of comparable dialogue quality, at the cost of lower exact-line accuracy. In a user study, participants preferred RePlay in 63% of ratings versus 12% for a fast cascade with a small LLM (p = 0.008), and showed a non-significant preference (46% vs. 21%) over a slower cascade with a stronger LLM.",
+        "identifiers": [
+          "SemanticScholar:5d96607b65dcf2f5744bf7747a13fffa9b58e23f"
+        ],
+        "semantic_scholar_id": "5d96607b65dcf2f5744bf7747a13fffa9b58e23f",
+        "canonical_id": "arXiv:2609.31588",
+        "arxiv_id": "2609.31588",
+        "doi": "10.48550/arXiv.2609.31588",
+        "authors": [
+          "Sathvik Udupa",
+          "Naveen Kumar",
+          "Ryan Folmsbee"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 70,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2609.33412",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2609.33412",
+        "id:SemanticScholar:8a72e0aa3fea80d2c08a05a333abe3f80d416f82",
+        "id:arXiv:2609.33412",
+        "title:resolving staterepresentation mismatch statespace visual reasoning for openloop vla planning",
+        "url:https://arxiv.org/abs/2609.33412"
+      ],
+      "record": {
+        "title": "Resolving State-Representation Mismatch: State-Space Visual Reasoning for Open-Loop VLA Planning",
+        "source_url": "https://arxiv.org/abs/2609.33412",
+        "year": 2026,
+        "published": "2026-09-27",
+        "venue": "arXiv.org",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Despite rapid progress in vision-language-action (VLA) models, existing reasoning paradigms still face a fundamental \\emph{state-representation mismatch} in open-loop planning. Given only an initial observation, models must internally simulate action-conditioned state transitions, whereas text-, pixel-, and latent-space reasoning can suffer from lossy spatial compression, error-accumulating visual generation, and bypass of intermediate latent tokens, respectively, undermining reliable long-horizon planning. We propose \\textbf{State-Space Visual Reasoning} (SSVR), which decouples static visual context, language constraints, and a recurrent latent state. SSVR encodes the initial image and instruction once, then conditions each action prediction on the latent state and updates it with an action-conditioned GRU. Using Qwen2.5-VL as the backbone, SSVR achieves 99.5/99.6, 96.3/98.0, and 83.9/90.6 EM/PR on FrozenLake, Maze, and MiniBehavior, substantially outperforming prior methods. Extensive experiments support the effectiveness of recurrent state modeling for VLA open-loop planning across input transformations and transfer settings. By reusing static visual-textual context and updating a compact recurrent state, SSVR supports efficient multi-step inference, achieving up to $98.58\\times$ faster Maze decoding rollouts than the evaluated baselines with the prefix cache prebuilt.",
+        "identifiers": [
+          "SemanticScholar:8a72e0aa3fea80d2c08a05a333abe3f80d416f82"
+        ],
+        "semantic_scholar_id": "8a72e0aa3fea80d2c08a05a333abe3f80d416f82",
+        "canonical_id": "arXiv:2609.33412",
+        "arxiv_id": "2609.33412",
+        "doi": "10.48550/arXiv.2609.33412",
+        "authors": [
+          "Jun-Hao Xiao",
+          "Hao-Xiang Zhao",
+          "Meng-Hao Fang",
+          "Jin-Kui Zhang",
+          "Jing-Han Yu",
+          "Xin-Yu Huang",
+          "Zhi-Yu Wu",
+          "Kai-Ming Xu",
+          "Yi Chen",
+          "You-Jun Bao",
+          "Zhi-Yuan Ma"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 68,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:8254b785d54a535bb679492977fd81ef1d5516893568868a8190e94dd1f6cc38",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

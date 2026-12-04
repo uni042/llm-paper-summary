@@ -1,0 +1,242 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-354e160309ad5ea4-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-354e160309ad",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2606.09905",
+    "arXiv:2606.12563"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 2,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "007c89448cc65bd58cefadefed6bbdf28a2e3967",
+  "raw_search_result_count": 2,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 2,
+  "provider_progress": {
+    "requested_count": 2,
+    "status_counts": {
+      "allowed": 2,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-04T05:13:47.829088+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2606.09905",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2606.12563",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Toward a Small ML Runtime Stack for Raspberry Pi 5 QPUs",
+      "source_url": "https://arxiv.org/abs/2606.09905",
+      "year": 2026,
+      "published": "2026-06-06",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "We present a QPU-first ML runtime stack for Raspberry Pi 5's VideoCore VII QPU, built on top of the py-videocore7 assembly library. The system comprises reusable tiled matrix-multiplication substrate, GEMM-backed convolution, a single-head attention-style core, persistent executors, and integer execution based on smul24 instructions. For dense integer kernels, packed INT16-input with INT32 accumulation achieves nearly two orders of magnitude higher throughput over NumPy. Across operations (min/max, pooling, convolution, attention), we report improved performance over both PyTorch and NumPy. Our preliminary results indicate that Raspberry QPUs can serve as a practical execution substrate towards accelerating AI model execution at the edge.",
+      "identifiers": [
+        "SemanticScholar:3d3c0769ad3da35c893ccdfba28250db5a18ccb7"
+      ],
+      "semantic_scholar_id": "3d3c0769ad3da35c893ccdfba28250db5a18ccb7",
+      "canonical_id": "arXiv:2606.09905",
+      "arxiv_id": "2606.09905",
+      "doi": "10.48550/arXiv.2606.09905",
+      "authors": [
+        "Yiannis Hadjiyianni",
+        "Panagiotis Michelakis",
+        "Dimitrios Stamoulis"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 181,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Arbor: How Search Policy Shapes Agent Behavior in System Optimization",
+      "source_url": "https://arxiv.org/abs/2606.12563",
+      "year": 2026,
+      "published": "2026-06-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Achieving peak performance on modern accelerators requires coordinated optimization across kernels, operator fusion, KV-cache management, quantization, scheduling, and communication overlap, a process that demands weeks of expert effort per model and hardware platform. We present Arbor, a system that gives autonomous agents an explicit optimization tree to reason over, backtrack through, and deepen with experience, with pluggable search policies, scored bandit traversal, parallel agent swarms, and depth-first sweep, sharing a common harness of containerized isolation, automatic rollback, and end-to-end validation. Arbor generalizes across domains: +40% to +193% on six production inference models across two GPU generations, +42.8% on LLM training, and +41% on recommendation training, where agents autonomously wrote kernel-level and framework-level optimizations spanning thousands of lines of code. In controlled ablations where every search policy receives the same agent, tree, and tools, we find that search structure shapes both the magnitude and the nature of the optimizations. The bandit achieves +30.1% through targeted framework fixes, the sweep +26.4% through deep kernel rewrites, and the swarm +33.4% by compounding independent changes. An agent-driven loop that receives the same harness, tools, and information, but selects its own targets reaches +14%, writing 4x more code per percentage point of improvement than Arbor's structured search policies. We additionally introduce an evaluation framework for autonomous loop-based agents spanning efficiency, grounding, robustness, and depth, designed to characterize agent search behavior across long-running optimization campaigns.",
+      "identifiers": [
+        "SemanticScholar:151115eb912c8294baaa194832bd452e9ebea12f"
+      ],
+      "semantic_scholar_id": "151115eb912c8294baaa194832bd452e9ebea12f",
+      "canonical_id": "arXiv:2606.12563",
+      "arxiv_id": "2606.12563",
+      "authors": [
+        "Neha Prakriya",
+        "Chao-Jun Hou",
+        "Zheng Gong",
+        "Hua-Sha Zhao",
+        "Yan-Yuan Qin",
+        "Chris Cai",
+        "Xi Zhao",
+        "Zhen-Yu Gu",
+        "Emad Barsoum"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 177,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2606.09905",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2606.09905",
+        "id:SemanticScholar:3d3c0769ad3da35c893ccdfba28250db5a18ccb7",
+        "id:arXiv:2606.09905",
+        "title:toward a small ml runtime stack for raspberry pi 5 qpus",
+        "url:https://arxiv.org/abs/2606.09905"
+      ],
+      "record": {
+        "title": "Toward a Small ML Runtime Stack for Raspberry Pi 5 QPUs",
+        "source_url": "https://arxiv.org/abs/2606.09905",
+        "year": 2026,
+        "published": "2026-06-06",
+        "venue": "arXiv.org",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "We present a QPU-first ML runtime stack for Raspberry Pi 5's VideoCore VII QPU, built on top of the py-videocore7 assembly library. The system comprises reusable tiled matrix-multiplication substrate, GEMM-backed convolution, a single-head attention-style core, persistent executors, and integer execution based on smul24 instructions. For dense integer kernels, packed INT16-input with INT32 accumulation achieves nearly two orders of magnitude higher throughput over NumPy. Across operations (min/max, pooling, convolution, attention), we report improved performance over both PyTorch and NumPy. Our preliminary results indicate that Raspberry QPUs can serve as a practical execution substrate towards accelerating AI model execution at the edge.",
+        "identifiers": [
+          "SemanticScholar:3d3c0769ad3da35c893ccdfba28250db5a18ccb7"
+        ],
+        "semantic_scholar_id": "3d3c0769ad3da35c893ccdfba28250db5a18ccb7",
+        "canonical_id": "arXiv:2606.09905",
+        "arxiv_id": "2606.09905",
+        "doi": "10.48550/arXiv.2606.09905",
+        "authors": [
+          "Yiannis Hadjiyianni",
+          "Panagiotis Michelakis",
+          "Dimitrios Stamoulis"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 181,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2606.12563",
+      "identity_tokens": [
+        "id:SemanticScholar:151115eb912c8294baaa194832bd452e9ebea12f",
+        "id:arXiv:2606.12563",
+        "title:arbor how search policy shapes agent behavior in system optimization",
+        "url:https://arxiv.org/abs/2606.12563"
+      ],
+      "record": {
+        "title": "Arbor: How Search Policy Shapes Agent Behavior in System Optimization",
+        "source_url": "https://arxiv.org/abs/2606.12563",
+        "year": 2026,
+        "published": "2026-06-10",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Achieving peak performance on modern accelerators requires coordinated optimization across kernels, operator fusion, KV-cache management, quantization, scheduling, and communication overlap, a process that demands weeks of expert effort per model and hardware platform. We present Arbor, a system that gives autonomous agents an explicit optimization tree to reason over, backtrack through, and deepen with experience, with pluggable search policies, scored bandit traversal, parallel agent swarms, and depth-first sweep, sharing a common harness of containerized isolation, automatic rollback, and end-to-end validation. Arbor generalizes across domains: +40% to +193% on six production inference models across two GPU generations, +42.8% on LLM training, and +41% on recommendation training, where agents autonomously wrote kernel-level and framework-level optimizations spanning thousands of lines of code. In controlled ablations where every search policy receives the same agent, tree, and tools, we find that search structure shapes both the magnitude and the nature of the optimizations. The bandit achieves +30.1% through targeted framework fixes, the sweep +26.4% through deep kernel rewrites, and the swarm +33.4% by compounding independent changes. An agent-driven loop that receives the same harness, tools, and information, but selects its own targets reaches +14%, writing 4x more code per percentage point of improvement than Arbor's structured search policies. We additionally introduce an evaluation framework for autonomous loop-based agents spanning efficiency, grounding, robustness, and depth, designed to characterize agent search behavior across long-running optimization campaigns.",
+        "identifiers": [
+          "SemanticScholar:151115eb912c8294baaa194832bd452e9ebea12f"
+        ],
+        "semantic_scholar_id": "151115eb912c8294baaa194832bd452e9ebea12f",
+        "canonical_id": "arXiv:2606.12563",
+        "arxiv_id": "2606.12563",
+        "authors": [
+          "Neha Prakriya",
+          "Chao-Jun Hou",
+          "Zheng Gong",
+          "Hua-Sha Zhao",
+          "Yan-Yuan Qin",
+          "Chris Cai",
+          "Xi Zhao",
+          "Zhen-Yu Gu",
+          "Emad Barsoum"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 177,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:d95659a50c47dc08cbe2fe6dbd18fb20bee1aa269e15b333ad0fb62c793c63b9",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
