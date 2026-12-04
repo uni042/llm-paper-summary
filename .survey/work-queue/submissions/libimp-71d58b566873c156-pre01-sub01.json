@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Breaking the Pre-Sampling Barrier: Activation-Informed Difficulty-Aware Self-Consistency",
+      "source_url": "https://arxiv.org/abs/2602.09438",
+      "year": 2026,
+      "published": "2026-02-10",
+      "venue": "arXiv.org",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Self-Consistency (SC) is an effective decoding strategy that improves the reasoning performance of Large Language Models (LLMs) by generating multiple chain-of-thought reasoning paths and selecting the final answer via majority voting. However, it suffers from substantial inference costs because it requires a large number of samples. To mitigate this issue, Difficulty-Adaptive Self-Consistency (DSC) was proposed to reduce unnecessary token usage for easy problems by adjusting the number of samples according to problem difficulty. However, DSC requires additional model calls and pre-sampling to estimate difficulty, and this process is repeated when applying to each dataset, leading to significant computational overhead. In this work, we propose Activation-Informed Difficulty-Aware Self-Consistency (ACTSC) to address these limitations. ACTSC leverages internal difficulty signals reflected in the feed-forward network neuron activations to construct a lightweight difficulty estimation probe, without any additional token generation or model calls. The probe dynamically adjusts the number of samples for SC and can be applied to new datasets without requiring pre-sampling for difficulty estimation. To validate its effectiveness, we conduct experiments on five benchmarks. Experimental results show that ACTSC effectively reduces inference costs while maintaining accuracy relative to existing methods.",
+      "identifiers": [
+        "SemanticScholar:90b5f671b9d0608a4c712aa09f25dfe50f8d5f67"
+      ],
+      "semantic_scholar_id": "90b5f671b9d0608a4c712aa09f25dfe50f8d5f67",
+      "canonical_id": "arXiv:2602.09438",
+      "arxiv_id": "2602.09438",
+      "doi": "10.48550/arXiv.2602.09438",
+      "authors": [
+        "Taewoong Yoon",
+        "Geunyeong Jeong",
+        "Geon Park",
+        "Sihyeong Yeom",
+        "Harksoo Kim"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 297,
+        "matched_prestigious_venue": null
+      },
+      "reason": "自己整合性のサンプル数をFFN活性化から推定する軽量プローブで適応させるACTSCにより、追加のモデル呼び出しや事前サンプリングなしに自己整合性デコードの推論コストを削減できると示されている。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Artic: AI-oriented Real-time Communication for MLLM Video Assistant",
+      "source_url": "https://arxiv.org/abs/2602.12641",
+      "year": 2026,
+      "published": "2026-02-13",
+      "venue": "Conference on Applications, Technologies, Architectures, and Protocols for Computer Communication",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "AI Video Assistants are emerging as a new paradigm for Real-time Communication (RTC), where one peer is a Multimodal Large Language Model (MLLM) deployed in the cloud. This makes interaction between humans and AI more intuitive, akin to chatting with a real person. However, a fundamental mismatch exists between current RTC frameworks and AI Video Assistants, stemming from the drastic shift in Quality of Experience (QoE) and more challenging networks. Measurements on our production prototype also confirm that current RTC fails, causing latency spikes and accuracy drops. To address these challenges, we propose Artic, an AI-oriented RTC framework for MLLM Video Assistants, exploring the shift from \"humans watching video\" to \"AI understanding video.\" Specifically, Artic proposes: (1) Response Capability-aware Adaptive Bitrate, which utilizes MLLM accuracy saturation to proactively cap bitrate, reserving bandwidth headroom to absorb future fluctuations for latency reduction; (2) Zero-overhead Context-aware Streaming, which allocates limited bitrate to regions most important for the response, maintaining accuracy even under ultra-low bitrates; and (3) Degraded Video Understanding Benchmark, the first benchmark evaluating how RTC-induced video degradation affects MLLM accuracy. Prototype experiments using real-world uplink traces show that compared with existing methods, Artic significantly improves accuracy by 15.12% and reduces latency by 135.31 ms.",
+      "identifiers": [
+        "SemanticScholar:16faf9130321627fa71f18ada07a573c22c5be6f"
+      ],
+      "semantic_scholar_id": "16faf9130321627fa71f18ada07a573c22c5be6f",
+      "canonical_id": "arXiv:2602.12641",
+      "arxiv_id": "2602.12641",
+      "doi": "10.1145/3789240.3829189",
+      "authors": [
+        "Jiang-Kai Wu",
+        "Zhi-Yuan Ren",
+        "Junquan Zhong",
+        "Li-Ming Liu",
+        "Xing-Gong Zhang"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 294,
+        "matched_prestigious_venue": null
+      },
+      "reason": "クラウドMLLM動画アシスタント向けRTCとして応答能力に応じた適応ビットレートと文脈認識ストリーミングを提案し、実トレースで精度15.12%向上と遅延135.31ms削減を示す推論配信システムである。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "TSLM: Tree-Structured Language Modeling for Divergent Thinking",
+      "source_url": "https://arxiv.org/abs/2601.22688",
+      "year": 2026,
+      "published": "2026-01-30",
+      "venue": "International Conference on Learning Representations",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Language models generate reasoning sequentially, preventing them from decoupling irrelevant exploration paths during search. We introduce Tree-Structured Language Modeling (TSLM), which uses special tokens to encode branching structure, enabling models to generate and selectively expand multiple search paths within a single generation process. By training on complete search trees including both successful and failed attempts, TSLM learns to internalize systematic exploration without redundant recomputation of shared prefixes. TSLM achieves robust performance and superior inference efficiency by avoiding the multiple independent forward passes required by external search methods. These results suggest a new paradigm of inference-time scaling for robust reasoning, demonstrating that supervised learning on complete tree-structured traces provides an efficient alternative for developing systematic exploration capabilities in language models.",
+      "identifiers": [
+        "SemanticScholar:7532ee8a21e2207e681e91edb8f418ca88686ece"
+      ],
+      "semantic_scholar_id": "7532ee8a21e2207e681e91edb8f418ca88686ece",
+      "canonical_id": "arXiv:2601.22688",
+      "arxiv_id": "2601.22688",
+      "doi": "10.48550/arXiv.2601.22688",
+      "authors": [
+        "Doyoung Kim",
+        "Jae Doo",
+        "Minjoon Seo"
+      ],
+      "priority": 20,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 10,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 20,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 308,
+        "matched_prestigious_venue": "International Conference on Learning Representations"
+      },
+      "reason": "分岐構造を特殊トークンで符号化し単一生成過程で複数探索パスを展開するTSLMにより、外部探索の複数フォワードパスと共有プレフィックスの冗長再計算を避け推論効率が向上するとabstractで具体的に示されている。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-71d58b566873",
+    "round": "libimp-71d58b566873c156-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 3,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-71d58b566873c156-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-71d58b566873c156-pre01.json",
+    "receipt": "sha256:4cfc72a6e23e312488f5b519680f13b973988f6a2a66655625528def909ebce3"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-71d58b566873",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
