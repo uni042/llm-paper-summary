@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-04T10:05:21+00:00",
-  "record_count": 12753,
+  "updated_at": "2026-12-04T10:07:30+00:00",
+  "record_count": 12760,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -205470,6 +205470,161 @@
       ],
       "borderline_recheck_count": 0,
       "title": "How Much Storage Do We Need for High Performance Server"
+    },
+    "arXiv:2510.01152": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.01152",
+      "identity_tokens": [
+        "arXiv:2510.01152"
+      ],
+      "reason": "LLMが知識境界外の質問で検索ツールの利用を棄却の代理指標とする強化学習フレームワークであり、LLMの振る舞い調整が主眼で推論効率やサービング機構への直接貢献は確認できない。",
+      "first_checked_at": "2026-12-04T10:07:29+00:00",
+      "last_checked_at": "2026-12-04T10:07:29+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MASH: Modeling Abstention via Selective Help-Seeking"
+    },
+    "arXiv:2511.00505": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.00505",
+      "identity_tokens": [
+        "arXiv:2511.00505"
+      ],
+      "reason": "RAGコーパス内の冗長知識をMastery-Scoreで剪定しクエリルータ等で検索負荷と性能劣化を抑える提案だが、対象はRAGコーパス管理でありLLM推論・サービング機構そのものへの貢献は間接的である。",
+      "first_checked_at": "2026-12-04T10:07:29+00:00",
+      "last_checked_at": "2026-12-04T10:07:29+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Zero-RAG: towards retrieval-augmented generation with zero redundant knowledge"
+    },
+    "DOI:10.1109/cain66642.2025.00015": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/cain66642.2025.00015",
+      "identity_tokens": [
+        "DOI:10.1109/cain66642.2025.00015"
+      ],
+      "reason": "RAGパイプラインの弱点を露わにする評価シナリオ生成手法であり、LLM応用の評価支援に留まり推論システムへの技術的貢献は薄い。",
+      "first_checked_at": "2026-12-04T10:07:29+00:00",
+      "last_checked_at": "2026-12-04T10:07:29+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "RAGProbe: Breaking RAG Pipelines with Evaluation Scenarios"
+    },
+    "DOI:10.1109/meco66322.2025.11049257": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/meco66322.2025.11049257",
+      "identity_tokens": [
+        "DOI:10.1109/meco66322.2025.11049257"
+      ],
+      "reason": "DeepSeek-Coder-V2-Lite-BaseをLoRA/QLoRAとRAGでファインチューニングしC#コードスメル検出に応用する研究で、LLM利用の応用が主目的であり推論システムへの貢献は確認できない。",
+      "first_checked_at": "2026-12-04T10:07:29+00:00",
+      "last_checked_at": "2026-12-04T10:07:29+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Tuning DeepSeek-Coder-V2-Lite-Base for C# Code Smell Detection: Advancing Towards Task Versatility in Software Maintenance"
+    },
+    "DOI:10.48550/arxiv.2406.12429": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.48550/arxiv.2406.12429",
+      "identity_tokens": [
+        "DOI:10.48550/arxiv.2406.12429",
+        "arXiv:2406.12429"
+      ],
+      "reason": "同種ツール間で性能とコストを予測してクエリを割り当てるルーティングをRAG場面で検証する研究だが、LLMサービングのスケジューリング機構への直接貢献は限定的である。",
+      "first_checked_at": "2026-12-04T10:07:29+00:00",
+      "last_checked_at": "2026-12-04T10:07:29+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Adaptive Selection for Homogeneous Tools: An Instantiation in the RAG Scenario"
+    },
+    "arXiv:2202.12831": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2202.12831",
+      "identity_tokens": [
+        "arXiv:2202.12831"
+      ],
+      "reason": "DeepSpeed最適化ライブラリをCNNやViTの分類タスクでベンチマーク評価した報告であり、推論基盤に近い対象だが新規の推論技術の提案ではなく評価に留まる。",
+      "first_checked_at": "2026-12-04T10:07:29+00:00",
+      "last_checked_at": "2026-12-04T10:07:29+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Benchmark Assessment for DeepSpeed Optimization Library"
+    },
+    "arXiv:2409.02227": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2409.02227",
+      "identity_tokens": [
+        "arXiv:2409.02227"
+      ],
+      "reason": "GPU上で並行実行されるGEMMカーネルの資源競合を全体的最適化と動的ロジックで緩和する提案であり、カーネル実行の最適化だがLLM推論に特化した機構ではなく汎用GPU計算が対象である。",
+      "first_checked_at": "2026-12-04T10:07:29+00:00",
+      "last_checked_at": "2026-12-04T10:07:29+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Global Optimizations & Lightweight Dynamic Logic for Concurrency"
     }
   }
 }

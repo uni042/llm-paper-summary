@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-648c15dcbb0f2896-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/cain66642.2025.00015",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/cain66642.2025.00015",
+    "identity_tokens": [
+      "DOI:10.1109/cain66642.2025.00015"
+    ],
+    "reason": "RAGパイプラインの弱点を露わにする評価シナリオ生成手法であり、LLM応用の評価支援に留まり推論システムへの技術的貢献は薄い。",
+    "first_checked_at": "2026-12-04T10:07:29+00:00",
+    "last_checked_at": "2026-12-04T10:07:29+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "RAGProbe: Breaking RAG Pipelines with Evaluation Scenarios"
+  },
+  "processed_at": "2026-12-04T10:07:29+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-648c15dcbb0f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

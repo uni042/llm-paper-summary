@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-648c15dcbb0f2896-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2510.01152",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2510.01152",
+    "identity_tokens": [
+      "arXiv:2510.01152"
+    ],
+    "reason": "LLMが知識境界外の質問で検索ツールの利用を棄却の代理指標とする強化学習フレームワークであり、LLMの振る舞い調整が主眼で推論効率やサービング機構への直接貢献は確認できない。",
+    "first_checked_at": "2026-12-04T10:07:29+00:00",
+    "last_checked_at": "2026-12-04T10:07:29+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "MASH: Modeling Abstention via Selective Help-Seeking"
+  },
+  "processed_at": "2026-12-04T10:07:29+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-648c15dcbb0f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
