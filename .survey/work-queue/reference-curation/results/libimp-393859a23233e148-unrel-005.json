@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-393859a23233e148-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2607.19181",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2607.19181",
+    "identity_tokens": [
+      "arXiv:2607.19181"
+    ],
+    "reason": "スイス法令の機械翻訳において、構造化推論を前置する手法や微調整・強化学習で強化した小型モデルを大規模推論モデルと比較する研究で、対象は法律翻訳という応用の品質。推論の効率やサービング機構を改善するものではないため unrelated とした。",
+    "first_checked_at": "2026-12-04T05:08:02+00:00",
+    "last_checked_at": "2026-12-04T05:08:02+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Reasoning Before Translation: Enhancing Legal Machine Translation with Structured Reasoning"
+  },
+  "processed_at": "2026-12-04T05:08:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-393859a23233",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

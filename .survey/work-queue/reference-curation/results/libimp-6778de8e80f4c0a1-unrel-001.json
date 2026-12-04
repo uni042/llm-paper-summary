@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6778de8e80f4c0a1-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2607.23667",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2607.23667",
+    "identity_tokens": [
+      "arXiv:2607.23667"
+    ],
+    "reason": "タイトル自体が時間変動境界条件下的の流れ（flow）サロゲートモデルの成否比較という流体・偏微分方程式系の代理モデリング研究であることを明示しており、LLM推論・サービング等の対象主題はタイトルに一切現れないため、タイトル走査で対象外と判定した。",
+    "first_checked_at": "2026-12-04T05:08:03+00:00",
+    "last_checked_at": "2026-12-04T05:08:03+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "No Free Lunch in Flow Surrogates under Time-Varying Boundary Conditions: A Two-Regime Study"
+  },
+  "processed_at": "2026-12-04T05:08:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6778de8e80f4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

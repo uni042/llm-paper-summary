@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0baf22ae2dbb7b30-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2604.19761",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2604.19761",
+    "identity_tokens": [
+      "arXiv:2604.19761"
+    ],
+    "reason": "計算グラフ自体をLLM駆動変異で開-endedに進化させる汎用機械学習パラダイムの提案で、評価も構造変化検出コンペの予測精度であり、推論レイテンシ・スループット・メモリ等の推論システム効率への言及や実測がabstractにない。",
+    "first_checked_at": "2026-12-04T05:08:02+00:00",
+    "last_checked_at": "2026-12-04T05:08:02+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "EvoForest: A Novel Machine-Learning Paradigm via Open-Ended Evolution of Computational Graphs"
+  },
+  "processed_at": "2026-12-04T05:08:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0baf22ae2dbb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

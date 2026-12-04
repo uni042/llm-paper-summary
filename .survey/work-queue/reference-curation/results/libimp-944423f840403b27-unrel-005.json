@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-944423f840403b27-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2605.01542",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2605.01542",
+    "identity_tokens": [
+      "arXiv:2605.01542"
+    ],
+    "reason": "タイトル自体が空間・時間認識を備えたメッシュベース物理シミュレーションを主題として明示しており、科学計算シミュレーションの応用であってLLM推論基盤の計測・シミュレーションではない。",
+    "first_checked_at": "2026-12-04T05:08:03+00:00",
+    "last_checked_at": "2026-12-04T05:08:03+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Mesh Based Simulations with Spatial and Temporal awareness"
+  },
+  "processed_at": "2026-12-04T05:08:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-944423f84040",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

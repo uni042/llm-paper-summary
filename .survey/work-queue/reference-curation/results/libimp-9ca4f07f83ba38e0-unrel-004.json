@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9ca4f07f83ba38e0-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.07874",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.07874",
+    "identity_tokens": [
+      "arXiv:2610.07874"
+    ],
+    "reason": "オンポリシー蒸留に低性能な負の方策のロールアウトを加えて負の信号を与えるNP-OPDの提案であり、後訓練の蒸留性能改善が目的である。学習時のロールアウト生成の工夫であって、推論時の効率化を目的とするものではないため対象外である。",
+    "first_checked_at": "2026-12-04T05:08:03+00:00",
+    "last_checked_at": "2026-12-04T05:08:03+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "On-Policy Distillation with Negative-Policy Rollouts"
+  },
+  "processed_at": "2026-12-04T05:08:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9ca4f07f83ba",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

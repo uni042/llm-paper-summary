@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9ca4f07f83ba38e0-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.04889",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.04889",
+    "identity_tokens": [
+      "arXiv:2610.04889"
+    ],
+    "reason": "長期エージェントの回顧的探索の配分を、完了軌跡から学習した探索価値方策で決め自己進化させるForkPilotは、トークン使用量を最大59.2%削減する。トークン削減効果は大きいが、対象はエージェントの探索判断方策であり、LLM推論処理そのものの機構改良ではないため境界とする。",
+    "first_checked_at": "2026-12-04T05:08:03+00:00",
+    "last_checked_at": "2026-12-04T05:08:03+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "ForkPilot: Self-Evolving Policy for Retrospective Search in Long-Horizon Agents"
+  },
+  "processed_at": "2026-12-04T05:08:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9ca4f07f83ba",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

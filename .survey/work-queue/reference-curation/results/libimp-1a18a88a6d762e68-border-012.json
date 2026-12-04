@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1a18a88a6d762e68-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2609.34151",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2609.34151",
+    "identity_tokens": [
+      "arXiv:2609.34151"
+    ],
+    "reason": "蓄積したツール出力経験から各ツールの寄与を尤度変化で測り、タスク別ツール空間を持続・償却的に更新するLOTSによりツール文脈を大幅に削減する研究である。文脈削減は推論コストに関わるが、主体はエージェントのツール選択の自己進化であり、推論機構への直接貢献は間接的なため境界とする。",
+    "first_checked_at": "2026-12-04T05:08:02+00:00",
+    "last_checked_at": "2026-12-04T05:08:02+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Self-Evolving Agents via Likelihood-Guided Tool-Space Optimization"
+  },
+  "processed_at": "2026-12-04T05:08:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1a18a88a6d76",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

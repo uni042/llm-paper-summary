@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-354e160309ad5ea4-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2606.08346",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2606.08346",
+    "identity_tokens": [
+      "arXiv:2606.08346"
+    ],
+    "reason": "木構造ロールアウトの情報量をスコア化し、失敗木へ批評を graft してRLVRの学習信号を回復する CATPO は、学習時の無駄な計算を減らす狙いはあるものの、最終目的は推論能力の学習改善であり、推論・サービング効率への直接貢献ではないため unrelated とした。",
+    "first_checked_at": "2026-12-04T05:08:02+00:00",
+    "last_checked_at": "2026-12-04T05:08:02+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "CATPO: Critique-Augmented Tree Policy Optimization"
+  },
+  "processed_at": "2026-12-04T05:08:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-354e160309ad",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

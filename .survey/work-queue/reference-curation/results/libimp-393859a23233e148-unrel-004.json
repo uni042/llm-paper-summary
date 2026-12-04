@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-393859a23233e148-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2607.16882",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2607.16882",
+    "identity_tokens": [
+      "arXiv:2607.16882"
+    ],
+    "reason": "多変量時系列予測のために、双方向畳み込みとMambaによる大域専門家と局所ウィンドウTransformerによる局所専門家を多スケールで融合する HyBDM の研究で、対象は予測精度という異分野応用。専門家の使い分けも予測モデリングのためのもので、推論システムへの貢献ではないため unrelated とした。",
+    "first_checked_at": "2026-12-04T05:08:02+00:00",
+    "last_checked_at": "2026-12-04T05:08:02+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "HyBDM: Multi-Scale Hybrid Experts for Time Series Forecasting with Bidirectional Dependency Modeling"
+  },
+  "processed_at": "2026-12-04T05:08:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-393859a23233",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

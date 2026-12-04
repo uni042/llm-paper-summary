@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-be453bffea1f34f7-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2607.22683",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2607.22683",
+    "identity_tokens": [
+      "arXiv:2607.22683"
+    ],
+    "reason": "Impromptはプロンプトプログラミングのための言語フレームワークであり、プロンプトプログラムと実行詳細の分離、コンパイラの形式定義、型検査と制約付きデコードの対応付けを論じる言語設計の研究である。推論のスループット、レイテンシ、KVキャッシュ等の効率化機構は abstract で具体化されていない。",
+    "first_checked_at": "2026-12-04T05:08:04+00:00",
+    "last_checked_at": "2026-12-04T05:08:04+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Imprompt: A Language Framework for Prompt Programming"
+  },
+  "processed_at": "2026-12-04T05:08:04+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-be453bffea1f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

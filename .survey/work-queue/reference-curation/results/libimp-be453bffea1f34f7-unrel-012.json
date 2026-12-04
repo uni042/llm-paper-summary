@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-be453bffea1f34f7-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2608.05771",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2608.05771",
+    "identity_tokens": [
+      "arXiv:2608.05771"
+    ],
+    "reason": "HyTBEは未見ドメインへの汎化を妨げる target-background relation shift に対して双曲空間上のターゲット―背景エキスパートモデルを提案する赤外小目標検出の研究である。タイトルの Expert は検出モデル内の表現であり、MoE推論や推論効率化の機構ではない。",
+    "first_checked_at": "2026-12-04T05:08:04+00:00",
+    "last_checked_at": "2026-12-04T05:08:04+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "HyTBE: Hyperbolic Target-Background Expert Model for Cross-Domain Infrared Small Target Detection"
+  },
+  "processed_at": "2026-12-04T05:08:04+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-be453bffea1f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

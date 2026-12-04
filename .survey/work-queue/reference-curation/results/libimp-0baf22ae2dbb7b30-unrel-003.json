@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0baf22ae2dbb7b30-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2604.27644",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2604.27644",
+    "identity_tokens": [
+      "arXiv:2604.27644"
+    ],
+    "reason": "検証可能な問題を自ら生成して解く自己対戦カリキュラムで形式検証（Dafny2Verus等）のpass@1を上げる学習手法であり、貢献は学習時の自己改善と推論時のテストタイム学習の枠組みであって、推論システムの効率化機構ではない。",
+    "first_checked_at": "2026-12-04T05:08:02+00:00",
+    "last_checked_at": "2026-12-04T05:08:02+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "ANCORA: Learning to Question via Manifold-Anchored Self-Play for Verifiable Reasoning"
+  },
+  "processed_at": "2026-12-04T05:08:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0baf22ae2dbb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

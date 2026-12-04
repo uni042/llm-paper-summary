@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1a18a88a6d762e68-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2609.30123",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2609.30123",
+    "identity_tokens": [
+      "arXiv:2609.30123"
+    ],
+    "reason": "エージェントスキルを拡張有限状態機械へコンパイルして知識と制御フローを分離し、実行トークンを38.4〜88.9%削減したと報告するHEXISの提案である。トークン削減は推論コストに直結するが、貢献の主体はスキル実行の制御構造化であり、LLM推論機構そのものの改良ではないため境界とする。",
+    "first_checked_at": "2026-12-04T05:08:02+00:00",
+    "last_checked_at": "2026-12-04T05:08:02+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "HEXIS: Compiling Agent Skills into Extended Finite State Machines"
+  },
+  "processed_at": "2026-12-04T05:08:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1a18a88a6d76",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

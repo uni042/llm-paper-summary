@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1a18a88a6d762e68-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2609.08832",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2609.08832",
+    "identity_tokens": [
+      "arXiv:2609.08832"
+    ],
+    "reason": "同一タスクの繰り返し実行で生じる一貫性ギャップを、軌跡中の不安定なステップを診断してガイドライン化しエピソード記憶として将来の実行へ注入することで縮めるエージェント枠組みである。推論時の文脈注入による信頼性改善ではあるが、推論効率やサービング機構への直接貢献は薄く、エージェントの自己改善が主目的のため境界とする。",
+    "first_checked_at": "2026-12-04T05:08:02+00:00",
+    "last_checked_at": "2026-12-04T05:08:02+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Closing the Consistency Gap: Self-Evolving Agents That Learn to Stay on Course"
+  },
+  "processed_at": "2026-12-04T05:08:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1a18a88a6d76",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

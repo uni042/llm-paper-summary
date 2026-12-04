@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-354e160309ad5ea4-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2606.21295",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2606.21295",
+    "identity_tokens": [
+      "arXiv:2606.21295"
+    ],
+    "reason": "層単位ではなくニューロン単位の力学と明示的なニューロングラフで系列をモデル化する Topological Neural Dynamics の提案で、評価は Pong の行動クローニングという事例研究にとどまる。新しいモデル族の表現力の話であり、推論効率化の機構や実測は abstract にないため unrelated とした。",
+    "first_checked_at": "2026-12-04T05:08:02+00:00",
+    "last_checked_at": "2026-12-04T05:08:02+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Topological Neural Dynamics: A Neuron-wise Framework for Sequence Modeling"
+  },
+  "processed_at": "2026-12-04T05:08:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-354e160309ad",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

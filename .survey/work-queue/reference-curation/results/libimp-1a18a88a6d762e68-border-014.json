@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1a18a88a6d762e68-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2609.38802",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2609.38802",
+    "identity_tokens": [
+      "arXiv:2609.38802"
+    ],
+    "reason": "制御不能な繰り返しが残差ストリームの浅い層から生じる様子をトークン単位比較で特定し、該当層の座標を選択的に抑制してループ率を平均57%下げるTRCの提案である。生成過程への推論時介入ではあるが、主目的は繰り返しの分析と資源消費攻撃の緩和であり、推論システムの効率機構としての貢献は限定的なため境界とする。",
+    "first_checked_at": "2026-12-04T05:08:02+00:00",
+    "last_checked_at": "2026-12-04T05:08:02+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Uncovering Uncontrolled Repetition through Residual Stream Dynamics"
+  },
+  "processed_at": "2026-12-04T05:08:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1a18a88a6d76",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

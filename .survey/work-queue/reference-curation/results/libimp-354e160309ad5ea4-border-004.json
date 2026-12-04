@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-354e160309ad5ea4-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2606.05859",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2606.05859",
+    "identity_tokens": [
+      "arXiv:2606.05859"
+    ],
+    "reason": "離散トークン生成と連続潜在推論をトークン単位で切り替える action router を強化学習で学習する TARPO の提案で、潜在推論の使い方自体は推論時の計算形態に関わる。一方 abstract の評価軸は推論効率ではなく推論能力ベンチマークの成績で、貢献の中心はRL学習手法にあるため borderline とした。",
+    "first_checked_at": "2026-12-04T05:08:02+00:00",
+    "last_checked_at": "2026-12-04T05:08:02+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "TARPO: Token-Wise Latent-Explicit Reasoning via Action-Routing Policy Optimization"
+  },
+  "processed_at": "2026-12-04T05:08:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-354e160309ad",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

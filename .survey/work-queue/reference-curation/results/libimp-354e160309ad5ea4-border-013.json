@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-354e160309ad5ea4-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2606.30145",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2606.30145",
+    "identity_tokens": [
+      "arXiv:2606.30145"
+    ],
+    "reason": "音声・顔動作・Gaussian Splatting 描画を共有ストリーミングタイムライン上で同時生成し、発話に先行して顔動作を準備する全二重会話アバター FacePlex は、リアルタイム生成システムとしての側面を持つ。一方 abstract の中心は先行調音や非言語反応といった生成品質であり、推論スループットや遅延の機構的改善は具体化されていないため borderline とした。",
+    "first_checked_at": "2026-12-04T05:08:02+00:00",
+    "last_checked_at": "2026-12-04T05:08:02+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "FacePlex: Toward Natural Full-Duplex Conversational Avatars"
+  },
+  "processed_at": "2026-12-04T05:08:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-354e160309ad",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

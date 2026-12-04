@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-be453bffea1f34f7-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2607.21793",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2607.21793",
+    "identity_tokens": [
+      "arXiv:2607.21793"
+    ],
+    "reason": "QLPOはGRPOのリサンプリング変種として、正解率を保ちながら短い正解応答を優先し応答長を30〜70%削減することで推論レイテンシとデプロイコストの低減を狙う点で推論効率と関連する。ただし提案の実体は強化学習の学習分布の再形成であり、デコードやサービング機構そのものへの直接の技術的貢献ではないため borderline とした。",
+    "first_checked_at": "2026-12-04T05:08:04+00:00",
+    "last_checked_at": "2026-12-04T05:08:04+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "QLPO: Quadrant-weighted Sampling for Length-aware Policy Optimization"
+  },
+  "processed_at": "2026-12-04T05:08:04+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-be453bffea1f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

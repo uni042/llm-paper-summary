@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1a18a88a6d762e68-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2609.34718",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2609.34718",
+    "identity_tokens": [
+      "arXiv:2609.34718"
+    ],
+    "reason": "オープンエンド強化学習で応答長が伸びる問題に対し、品質で優位の方向を決め長さは大きさだけを調整するQGLASで約30%の長さ圧縮と品質維持を両立させた研究である。生成トークン削減という推論効率の側面はあるが、手段は学習時のアドバンテージ整形であり推論時機構ではないため境界とする。",
+    "first_checked_at": "2026-12-04T05:08:02+00:00",
+    "last_checked_at": "2026-12-04T05:08:02+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Quality Determines Direction, Length Shapes Magnitude: Length Control for Open-Ended Reinforcement Learning"
+  },
+  "processed_at": "2026-12-04T05:08:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1a18a88a6d76",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

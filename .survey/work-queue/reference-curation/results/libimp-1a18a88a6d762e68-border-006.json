@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1a18a88a6d762e68-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2609.20846",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2609.20846",
+    "identity_tokens": [
+      "arXiv:2609.20846"
+    ],
+    "reason": "回答不能な課題で推論モデルが長いCoTを浪費する問題に対し、効率的な推論を報酬するGRPOでファインチューニングし、回答回避性能とCoT短縮（平均44%）を得た研究である。推論コスト削減の効果はあるものの手段は学習時の報酬設計であり、推論機構そのものの改良ではないため境界とする。",
+    "first_checked_at": "2026-12-04T05:08:02+00:00",
+    "last_checked_at": "2026-12-04T05:08:02+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Rewarding Efficient Reasoning Improves Abstention on Underspecified Tasks in Reasoning Models"
+  },
+  "processed_at": "2026-12-04T05:08:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1a18a88a6d76",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

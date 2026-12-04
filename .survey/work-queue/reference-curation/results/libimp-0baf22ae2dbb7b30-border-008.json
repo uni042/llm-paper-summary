@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0baf22ae2dbb7b30-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.11852",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.11852",
+    "identity_tokens": [
+      "arXiv:2605.11852"
+    ],
+    "reason": "データセンタ間集合通信が宛先DC内トラフィックと衝突する際の輻輳崩壊を、スイッチ分離バッファへ落としたパケットを退避させるSpillwayで回避しイテレーション時間を最大14%削減するが、abstractの対象は数万GPU規模のLLM学習であり、分散推論の集合通信への実測や適用検証は示されていないため推論への貢献は間接的である。",
+    "first_checked_at": "2026-12-04T05:08:02+00:00",
+    "last_checked_at": "2026-12-04T05:08:02+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Avoiding Cross-Datacenter Collective Congestion via Disaggregated Buffering"
+  },
+  "processed_at": "2026-12-04T05:08:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0baf22ae2dbb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

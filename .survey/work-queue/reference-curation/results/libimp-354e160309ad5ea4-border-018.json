@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-354e160309ad5ea4-border-018",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2607.11308",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2607.11308",
+    "identity_tokens": [
+      "arXiv:2607.11308"
+    ],
+    "reason": "Androidアプリのデータフロー解析をバッチ実行する際、完了した解析履歴を再利用可能な知識として後続エージェントへ注入し、共有コード片の再解析コストとAPI予算を削減する FlowArk の提案で、エージェント推論の重複計算削減という点では推論コストに直結する。ただし対象は特定の解析ワークロード向け知識再利用であり、汎用サービング機構ではないため borderline とした。",
+    "first_checked_at": "2026-12-04T05:08:02+00:00",
+    "last_checked_at": "2026-12-04T05:08:02+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "FlowArk: Boosting Agentic Data-flow Analysis for Android Apps via Context-Aware Knowledge Reuse"
+  },
+  "processed_at": "2026-12-04T05:08:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-354e160309ad",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

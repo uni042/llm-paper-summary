@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-be453bffea1f34f7-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2608.08256",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2608.08256",
+    "identity_tokens": [
+      "arXiv:2608.08256"
+    ],
+    "reason": "AraSSMはアラビア語のマスク言語モデリング向けに双方向 Mamba エンコーダを事前学習し、感情分類や固有表現認識等の Arabic NLU ベンチマークで評価した言語モデル構築の研究である。注意の二次計算量への言及は動機付けに留まり、LLM推論システムの機構としての貢献ではない。",
+    "first_checked_at": "2026-12-04T05:08:04+00:00",
+    "last_checked_at": "2026-12-04T05:08:04+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "AraSSM: A bidirectional state-space encoder for Arabic masked language modeling"
+  },
+  "processed_at": "2026-12-04T05:08:04+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-be453bffea1f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

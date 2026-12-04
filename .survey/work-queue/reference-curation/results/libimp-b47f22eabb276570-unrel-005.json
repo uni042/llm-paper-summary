@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b47f22eabb276570-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2609.03756",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2609.03756",
+    "identity_tokens": [
+      "arXiv:2609.03756"
+    ],
+    "reason": "ENEASはテキストプロンプト可能なインスタンス追跡と意味的発見を統一し、基盤セグメンテーションモデルの時間的幻覚や断片化を意味検証層で抑える視覚セグメンテーション手法である。対象は映像セグメンテーションタスクであり、LLM推論システムへの貢献ではない。",
+    "first_checked_at": "2026-12-04T05:08:03+00:00",
+    "last_checked_at": "2026-12-04T05:08:03+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "ENEAS: Embedding-guided Neural Ensemble for Adaptive Segmentation"
+  },
+  "processed_at": "2026-12-04T05:08:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b47f22eabb27",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

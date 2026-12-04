@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-354e160309ad5ea4-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2606.04019",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2606.04019",
+    "identity_tokens": [
+      "arXiv:2606.04019"
+    ],
+    "reason": "圧縮した SensorLLM バックボーンで静的活動の判別が落ちる問題に対し、重力方向の統計量を使う階層ルーティングヘッドを軽量に追加する提案で、小型モデルでの推論という点では関連する。ただし主目的はウェアラブル人間活動認識の精度回復という応用であり、推論システム一般への貢献は薄いため borderline とした。",
+    "first_checked_at": "2026-12-04T05:08:02+00:00",
+    "last_checked_at": "2026-12-04T05:08:02+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Gravity-Aware Hierarchical Routing for Lightweight SensorLLM on Human Activity Recognition"
+  },
+  "processed_at": "2026-12-04T05:08:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-354e160309ad",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

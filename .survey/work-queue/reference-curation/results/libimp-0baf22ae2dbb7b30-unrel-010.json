@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0baf22ae2dbb7b30-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2605.15311",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2605.15311",
+    "identity_tokens": [
+      "arXiv:2605.15311"
+    ],
+    "reason": "時変ダイナミクスを持つ系列向けに基底関数の辞書で時間変化する状態空間モデルを提案する汎用系列モデリングの研究で、評価は合成データと音声ノイズ除去であり、計算複雑度が同等という言及はあるもののLLM推論の効率化を目的とした機構ではない。",
+    "first_checked_at": "2026-12-04T05:08:02+00:00",
+    "last_checked_at": "2026-12-04T05:08:02+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Time-Varying Deep State Space Models for Sequences with Switching Dynamics"
+  },
+  "processed_at": "2026-12-04T05:08:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0baf22ae2dbb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

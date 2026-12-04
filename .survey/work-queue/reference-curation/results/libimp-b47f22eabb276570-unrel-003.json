@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b47f22eabb276570-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2608.28630",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2608.28630",
+    "identity_tokens": [
+      "arXiv:2608.28630"
+    ],
+    "reason": "半二重対話モデルに先行的な発話ターン制御を与える軽量コントローラ LPS-TC と大規模データセット WildTurn を提案する全二重音声対話のフレームワークである。リアルタイム性はターンのタイミング制御に関するもので、LLM推論・サービングの効率化機構ではない。",
+    "first_checked_at": "2026-12-04T05:08:03+00:00",
+    "last_checked_at": "2026-12-04T05:08:03+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Enabling Proactive Spoken Turns via a Generalized Style-Aware Full-Duplex Framework"
+  },
+  "processed_at": "2026-12-04T05:08:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b47f22eabb27",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

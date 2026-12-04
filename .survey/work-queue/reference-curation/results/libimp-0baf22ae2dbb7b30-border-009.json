@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0baf22ae2dbb7b30-border-009",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.14036",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.14036",
+    "identity_tokens": [
+      "arXiv:2605.14036"
+    ],
+    "reason": "データをUnary Relational Integracodeへ再符号化してから学習させることでLLMの原理的推論を計算可能なコストで実現すると主張するが、abstractはRobust Logicによる学習可能性の理論的裏付けが中心で、推論レイテンシやスループット等の推論効率の実測も、サービング機構の具体像も示されておらず、推論効率化への貢献は不明瞭である。",
+    "first_checked_at": "2026-12-04T05:08:02+00:00",
+    "last_checked_at": "2026-12-04T05:08:02+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Enhanced and Efficient Reasoning in Large Learning Models"
+  },
+  "processed_at": "2026-12-04T05:08:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0baf22ae2dbb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

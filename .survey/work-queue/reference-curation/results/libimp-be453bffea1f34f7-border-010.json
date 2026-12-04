@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-be453bffea1f34f7-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2608.01473",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2608.01473",
+    "identity_tokens": [
+      "arXiv:2608.01473"
+    ],
+    "reason": "Spatially Addressable Slot Tokensは視覚入力を Slot Attention 由来のコンパクトなスロットトークンへ圧縮し、視覚入力コストの低減と生成回答からの領域参照を両立させる点で、MLLMの視覚トークン圧縮として推論効率と関連する。ただし主目的はロボット手術シーン理解と grounding であり、推論スループットやレイテンシの改善が abstract で具体的に示されるわけではないため borderline とした。なお arXiv 改訂版では表題が変更されているが同一論文と同定した。",
+    "first_checked_at": "2026-12-04T05:08:04+00:00",
+    "last_checked_at": "2026-12-04T05:08:04+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Slot2Text: Object-Centric Visual Tokenization for Efficient and Spatially Traceable Surgical MLLMs"
+  },
+  "processed_at": "2026-12-04T05:08:04+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-be453bffea1f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

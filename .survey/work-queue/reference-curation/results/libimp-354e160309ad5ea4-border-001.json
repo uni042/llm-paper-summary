@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-354e160309ad5ea4-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2606.00822",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2606.00822",
+    "identity_tokens": [
+      "arXiv:2606.00822"
+    ],
+    "reason": "スキル文書全体をプロンプトに入れる代わりに、型付き意味ノードからクエリに必要な部分だけを選んでプロンプトトークンを47%削減する intra-skill retrieval の提案で、推論時のトークン消費削減には直結する。しかし貢献の中心は文脈選択の十分性という検索品質であり、サービング機構やデコード高速化ではないため borderline とした。",
+    "first_checked_at": "2026-12-04T05:08:02+00:00",
+    "last_checked_at": "2026-12-04T05:08:02+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "SkillPager: Query-Adaptive Intra-Skill Navigation via Semantic Node Retrieval"
+  },
+  "processed_at": "2026-12-04T05:08:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-354e160309ad",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

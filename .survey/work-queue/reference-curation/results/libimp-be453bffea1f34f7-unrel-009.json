@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-be453bffea1f34f7-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2607.29124",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2607.29124",
+    "identity_tokens": [
+      "arXiv:2607.29124"
+    ],
+    "reason": "SciFigPlag-Benchは科学論文図の盗用検出を、再利用内容と変換様式の分類体系に基づき評価するマルチモーダルベンチマークである。評価データセットの構築が主成果であり、LLM推論の効率・実行基盤への貢献はない。",
+    "first_checked_at": "2026-12-04T05:08:04+00:00",
+    "last_checked_at": "2026-12-04T05:08:04+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "SciFigPlag-Bench: A Benchmark for Provenance-Aware Scientific Figure Plagiarism Detection"
+  },
+  "processed_at": "2026-12-04T05:08:04+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-be453bffea1f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-393859a23233e148-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2607.16133",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2607.16133",
+    "identity_tokens": [
+      "arXiv:2607.16133"
+    ],
+    "reason": "単一エージェントが全推論トレースを共有文脈に蓄積するのに対し、マルチエージェントは有界リレーで文脈を圧縮するという情報ボトルネックの観点から、文脈削減の効率と情報損失のトレードオフを定式化し実験で検証する研究で、文脈長と推論コストの関係には関連する。ただしシステム実装ではなく理論的分析と能力比較が中心であるため borderline とした。",
+    "first_checked_at": "2026-12-04T05:08:02+00:00",
+    "last_checked_at": "2026-12-04T05:08:02+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "When Do Multi-Agent Systems Help? An Information Bottleneck Perspective"
+  },
+  "processed_at": "2026-12-04T05:08:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-393859a23233",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
