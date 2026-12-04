@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "A Per-Step Load-Balancing Engine for Expert-Parallel MoE Serving",
+      "source_url": "https://arxiv.org/abs/2611.11402",
+      "year": 2026,
+      "published": "2026-11-08",
+      "venue": null,
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "In expert-parallel Mixture-of-Experts serving, a layer finishes only when the most loaded GPU of its group does. Token routing shifts at every decode step and concentrates on a few experts, so most of the group's reserved GPU time waits on stragglers. Recovering that time means re-deciding, at every layer of every decode step, how each replicated expert's tokens divide between its copies. The exact linear-program solvers that make this decision optimally take longer than many of the layers they serve, and their working set outgrows GPU shared memory at deployment scale. We introduce Relief, a bidirectional pairwise relaxation that makes the linear program unnecessary, coming within a fraction of a point of the per-step optimum in a few passes of integer halving over the token counts. We build and measure three deployments, CUDA kernels on the serving GPU, the same verified engine on an FPGA over PCIe, and a fixed-function block beside the accelerator. On decode routing from three open MoE families, Relief holds the balance near the per-step optimum at every group size and layer time measured. Scored as effective utilization relative to that optimum, the kernel alone matches or exceeds every deployable scheme at every group size, from the hundred-microsecond layer on. The on-die engine widens that lead at every point, recovering up to 37.3 percentage points over the deployed static placement, while adding 0.02% of a current accelerator's transistors.",
+      "identifiers": [
+        "SemanticScholar:67f2fa454a3349427945faa1c0f34dca623bcb50"
+      ],
+      "semantic_scholar_id": "67f2fa454a3349427945faa1c0f34dca623bcb50",
+      "canonical_id": "arXiv:2611.11402",
+      "arxiv_id": "2611.11402",
+      "authors": [
+        "Jing-Yuan Li",
+        "Mao-Lin Wang",
+        "Hayden Kwok-Hay So"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 26,
+        "matched_prestigious_venue": null
+      },
+      "reason": "エキスパート並列MoEサービング向けに、デコードの各ステップで複製エキスパート間のトークン配分を双方向緩和で再決定する負荷分散エンジンReliefをCUDAカーネルやFPGA等で実装し、ストラグラー待ちを削減する。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-67478ac062ea",
+    "round": "libimp-67478ac062eafc13-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-67478ac062eafc13-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-67478ac062eafc13-pre01.json",
+    "receipt": "sha256:3140af68277c626835c2ca685d5974311ae38b10e9dd0843b15f1159c558f6e7"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-67478ac062ea",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

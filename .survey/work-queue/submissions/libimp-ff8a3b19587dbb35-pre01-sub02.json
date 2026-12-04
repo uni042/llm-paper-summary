@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Making Preemption Productive in Long-Output LLM Serving",
+      "source_url": "https://arxiv.org/abs/2611.20106",
+      "year": 2026,
+      "published": "2026-11-15",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Reasoning LLMs generate long outputs whose key--value (KV) caches occupy GPU memory for minutes. When memory fills, the server preempts requests, and a preempted request can repeatedly lose and recover its state while producing little new output. We call this behavior KV thrashing. In certain cases, existing systems leave more than a fifth of requests stalled for over a minute. Because preemption cannot be avoided without delaying admission, we ask how to make it productive. We present Stint, a serving system that preserves a preempted request's work, bounds how long it waits, and gives it fresh output after it returns. Stint stores fixed-length KV snapshots in a contiguity-first CPU pool with an exact-extent allocator, and moves them with fused K/V gather/scatter kernels and double buffering. Age-based readmission brings stalled requests back, and protection gives them a turn of fresh decoding before another preemption. Remaining-length estimates from decoding hidden states guide victim selection. On olympiad-math replays with Qwen3-32B on H200 GPUs, no request pauses for more than 50 seconds under Stint and p99 time per output token falls by 50.7\\% relative to recomputation in the same engine. The replay as a whole finishes 10.7\\% sooner (12.0\\% higher throughput), because the requests that baselines starve no longer finish last.",
+      "identifiers": [
+        "SemanticScholar:121839d39c89cf6d864b9140b990f73c604d55ee"
+      ],
+      "semantic_scholar_id": "121839d39c89cf6d864b9140b990f73c604d55ee",
+      "canonical_id": "arXiv:2611.20106",
+      "arxiv_id": "2611.20106",
+      "authors": [
+        "Zi-Ji Shi",
+        "Xin-Yi Wan",
+        "Chao-Yi Ruan",
+        "Guang-Xing Huang",
+        "Min Lin",
+        "Jia-Lin Li"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 19,
+        "matched_prestigious_venue": null
+      },
+      "reason": "長出力LLMサービングのプリエンプションを対象に、固定長KVスナップショットをCPUプールへ退避し融合カーネルで移送するStintにより、KVスラッシングを抑え再開後のデコードを保証するサービング機構を提案する。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "A 16×16 High-Utilization Systolic Array Hardware Accelerator for Long-Sequence Flash-Attention Computation in Transformer",
+      "source_url": "https://doi.org/10.1109/ASICON66040.2025.11326298",
+      "year": 2025,
+      "published": "2025-10-21",
+      "venue": "International Conference on ASIC",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "This paper presents a Flash-Attention accelerator design methodology based on a 16×16 high-utilization systolic array architecture for long-sequence Transformer applications. By reformulating the Flash-Attention algorithm into a blocked matrix computation pattern combined with an improved softmax architecture and on-chip memory optimization strategy, an accelerator system operating at 200MHz is implemented on a Xilinx Virtex-7 XC7VX690T-2FFG1761C FPGA platform. Experimental results demonstrate that the accelerator achieves an average speedup of 4.6× compared to conventional CPU implementations while maintaining a mean squared error (MSE) of 10-7 order magnitude and structural similarity (SSIM) above 0.98. Furthermore, we present: (1)a dynamic weight reloading mechanism for small systolic arrays, improving processing elements utilization to 79.01% in typical NLP application scenarios; (2)a hybrid-precision quantization-based matrix computation optimization scheme preserving model accuracy under 8/16-bit integer quantization. This research provides an effective hardware solution for lightweight Transformer deployment at the edge computing domain.",
+      "identifiers": [
+        "SemanticScholar:fbea2ab2f6dd8d437e2a3129e827012336e375ee"
+      ],
+      "semantic_scholar_id": "fbea2ab2f6dd8d437e2a3129e827012336e375ee",
+      "doi": "10.1109/ASICON66040.2025.11326298",
+      "canonical_id": "DOI:10.1109/ASICON66040.2025.11326298",
+      "authors": [
+        "Z. Li",
+        "Li-Ji Wu",
+        "Yi Yang",
+        "Tianling Ren",
+        "Le Wu",
+        "Xiang-Min Zhang"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 409,
+        "matched_prestigious_venue": null
+      },
+      "reason": "長系列Transformer向けFlash-Attention計算を16×16シストリックアレイで実行するFPGAアクセラレータを設計し、量子化併用とオンチップメモリ最適化で注意カーネル自体を高速化するハードウェア貢献がある。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-ff8a3b19587d",
+    "round": "libimp-ff8a3b19587dbb35-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 7,
+    "round_submission_count": 2,
+    "round_submission_index": 2,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-ff8a3b19587dbb35-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-ff8a3b19587dbb35-pre01.json",
+    "receipt": "sha256:d995a331f749f9ec2a59e18fc312315cb99d5e399a73c73c0f5d01eb0b5763e5"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-ff8a3b19587d",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

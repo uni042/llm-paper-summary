@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "FlowCache: Workflow-Aware Intermediate-State Reuse for Multi-Tool LLM Serving",
+      "source_url": "https://doi.org/10.1109/CCSB71176.2026.11716474",
+      "year": 2026,
+      "published": "2026-08-01",
+      "venue": "2026 6th International Conference on Computer Science and Blockchain (CCSB)",
+      "citation_count": 10,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Modern AI backend services have evolved from single-turn prompt completion into complex workflows that interleave retrieval, task planning, external tool invocation, and multi-step generation. Existing caching mechanisms—KV-cache reuse, RAG document caching, and model cold-start reduction—optimise individual pipeline components but leave substantial cross-step redundancy unexploited. We present FlowCache, a lightweight middleware that lifts caching to the workflow level by maintaining three semantic cache stores: a Plan Cache for reusable task-decomposition trees, a Tool Summary Cache for structured external-tool results, and a Prefix-KV Bundle Cache that packs system prompt, task template, and validated plan prefix into a single reusable KV state. A lightweight workflow signature matcher identifies reuse candidates, and a three-criterion correctness guard rejects stale or constraint-violating entries before serving. FlowCache is implemented as a transparent, OpenAI-compatible middleware layer on top of vLLM. Experiments on three backend-oriented workloads show that FlowCache reduces P50 end-to-end latency by up to 50% over the no-cache baseline and by up to 38% over a prefix-cache-only baseline, and reduces external tool calls per request by 38%, with end-task quality within 0.8 percentage points of the no-cache baseline and an observed stale reuse rate below 2% under our evaluation protocol.",
+      "identifiers": [
+        "SemanticScholar:d4a1a4d1d3c974ff2dfa86a0a934c34ea083005b"
+      ],
+      "semantic_scholar_id": "d4a1a4d1d3c974ff2dfa86a0a934c34ea083005b",
+      "doi": "10.1109/CCSB71176.2026.11716474",
+      "canonical_id": "DOI:10.1109/CCSB71176.2026.11716474",
+      "authors": [
+        "Feng Wang",
+        "Mu-Zi Li",
+        "Feng-Jiao Sheng",
+        "Kang Yang"
+      ],
+      "priority": 110,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 10,
+        "citation_count": 10,
+        "total": 110,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 125,
+        "matched_prestigious_venue": null
+      },
+      "reason": "FlowCacheは複数ツールを使うLLMサービング向けに、計画・ツール結果・Prefix-KVを束ねたワークフロー単位の中間状態再利用をvLLM上のミドルウェアとして実装し、端末間遅延とツール呼び出しを削減する。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Pegasus: Personalized and Communication-Efficient Mixture-of-Experts System for Distributed Edge LLM Inference",
+      "source_url": "https://doi.org/10.1145/3770743.3804242",
+      "year": 2026,
+      "published": "2026-07-26",
+      "venue": "Design Automation Conference",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large Language Models (LLMs) are increasingly pushed to the edge to reduce latency, yet limited memory and compute make full-model deployment infeasible. Mixture-of-Experts (MoE) offers a lightweight alternative, but edge nodes can host only a few experts, creating persistent mismatches between dynamic query semantics and locally available expert models under resource constraints. We present Pegasus, a collaborative MoE inference system for multi-edge deployments that leverages the spatiotemporal correlations inherent in distributed query semantics. Pegasus integrates three innovations: (i) a similarity-based expert deployment mechanism using an efficient heuristic metric to assess the semantic relevance between queries and experts across nodes and over time; (ii) a personalized gating design that selectively fine-tunes a subset of gating parameters on each node to balance expert accuracy and communication latency; (iii) an intra-node online scheduling algorithm with adaptive batching for efficient memory utilization. Extensive performance evaluations corroborate that Pegasus achieves 11.8× lower inference latency than state-of-the-art distributed MoE frameworks, demonstrating high-throughput and communication-efficient edge LLM inference.",
+      "identifiers": [
+        "SemanticScholar:70a2fc9bfa1ecc5cbbe46da613f5747441803bd5"
+      ],
+      "semantic_scholar_id": "70a2fc9bfa1ecc5cbbe46da613f5747441803bd5",
+      "doi": "10.1145/3770743.3804242",
+      "canonical_id": "DOI:10.1145/3770743.3804242",
+      "authors": [
+        "Zhi-Xuan Liao",
+        "Kongyange Zhao",
+        "Tao Ouyang",
+        "Lie-Kang Zeng",
+        "Si-Qi Luo",
+        "Xu Chen"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 131,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Pegasusは分散エッジLLM推論向けMoEシステムで、意味類似度に基づくエキスパート配置、ノード別ゲーティング、適応バッチングによるスケジューリングで推論遅延を下げる直接的なサービング貢献がある。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "AegisKV: Runtime Headroom Control for Online LLM Serving via Adaptive Attention Offloading",
+      "source_url": "https://doi.org/10.1145/3799682.3841146",
+      "year": 2026,
+      "published": "2026-11-06",
+      "venue": "Proceedings of the 35th ACM International Conference on Information and Knowledge Management",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "This paper presents AegisKV, a runtime-adaptive attention offloading system for heterogeneous GPU environments. AegisKV dynamically offloads decode attention and KV cache at the request level based on runtime KV pressure and auxiliary GPU capability. AegisKV treats attention offloading not simply as KV-capacity expansion, but as a runtime KV headroom control mechanism for continuous batching in online LLM serving. To realize this design, AegisKV integrates (i) a pressure-aware request offloading scheduler, (ii) heterogeneous KV-cache management across serving and auxiliary GPUs, and (iii) a cross-device execution pipeline that overlaps KV transfer and decode execution. By selectively offloading only necessary requests, AegisKV mitigates preemption and recomputation while avoiding unnecessary auxiliary-path overhead. We implement AegisKV on top of vLLM and evaluate it using realistic online serving workloads on heterogeneous GPU configurations. On Llama-2-13B, AegisKV achieves up to 1.23× lower normalized token latency than baseline vLLM and 1.80× lower than static full offloading. Furthermore, on Qwen2.5-72B with MPS-based optimization, AegisKV achieves 15.07× lower TTFT and delays the onset of latency saturation by up to 1.43×.",
+      "identifiers": [
+        "SemanticScholar:b5d0518b4dcb025a190501026441b185cd3f7b35"
+      ],
+      "semantic_scholar_id": "b5d0518b4dcb025a190501026441b185cd3f7b35",
+      "doi": "10.1145/3799682.3841146",
+      "canonical_id": "DOI:10.1145/3799682.3841146",
+      "authors": [
+        "Kihyun Kim",
+        "Seonguk Jang",
+        "Min-Oh Heo",
+        "Jinwoo Kim",
+        "James J. Kim",
+        "Youngjae Kim"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 28,
+        "matched_prestigious_venue": null
+      },
+      "reason": "AegisKVはオンラインLLMサービング向けに、実行時のKV圧力に応じてデコード注意とKVキャッシュを補助GPUへ選択的にオフロードし、異種GPU間のKV管理と転送・実行の重ね合わせでヘッドルームを制御する。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Intent-Aware Caching for Efficient LLM Serving",
+      "source_url": "https://arxiv.org/abs/2611.09715",
+      "year": 2026,
+      "published": "2026-11-06",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Modern LLM serving systems use prefix caching to accelerate multi-turn conversational workloads. They cache the key-value states of previous conversation prefixes and reuse them when subsequent requests share the same prefix, to avoid redundant prefill computation and reduce serving latency. However, achieving a high cache hit rate remains challenging because cache reuse depends on whether a conversation continues and how soon the next turn arrives. Our analysis of real workloads shows that user intent is a useful signal for this behavior, as different intents exhibit different continuation probabilities and inter-turn delays. Based on this key insight, we propose Intent-Aware Caching (IAC), an online eviction policy that classifies requests by intent, learns lightweight reuse statistics from recent serving logs and leverages these statistics to guide an oracle-inspired eviction strategy. Extensive evaluation on real workloads (WildChat and ShareChat) shows that IAC reaches a 34.6% cache hit rate. This substantially outperforms both the previous learning-based approach (18.8%) and traditional methods such as least recently used (LRU, 12.2%), while reducing average serving latency by up to 46.1%.",
+      "identifiers": [
+        "SemanticScholar:2fd6bfcecf349354cfb2d6ed9700c10f5b917f90"
+      ],
+      "semantic_scholar_id": "2fd6bfcecf349354cfb2d6ed9700c10f5b917f90",
+      "canonical_id": "arXiv:2611.09715",
+      "arxiv_id": "2611.09715",
+      "authors": [
+        "Kazi Hasan Ibn Arif",
+        "JinYi Yoon",
+        "Dimitrios S. Nikolopoulos",
+        "H. Vandierendonck",
+        "Deepu John",
+        "Bo Ji"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 28,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Intent-Aware Cachingは複数ターンのLLMサービング向けに、利用意図ごとの継続確率と再開間隔から再利用統計を学び、プレフィックスKVキャッシュの追い出し方針を制御してヒット率と遅延を改善する。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "IgniteServe: Accelerating LLM Serving Engine Cold Starts via Fine-Grained Parallelization",
+      "source_url": "https://doi.org/10.1145/3828523.3857102",
+      "year": 2026,
+      "published": "2026-11-14",
+      "venue": "Proceedings of the 2026 ACM SIGOPS Annual Technical Conference",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Elasticity is central to the economics of Model-as-a-Service (MaaS) platforms, where LLMs are exposed as managed APIs and backend serving capacity must track rapidly changing demand. In this setting, cold start determines how quickly newly allocated GPU resources can be converted into useful inference capacity. Modern LLM serving engines complicate this path by embedding steady-state optimizations such as compilation and CUDA graph capture into startup. Although these optimizations improve warm-engine efficiency, they introduce expensive, state-dependent tasks that are still commonly organized into a fixed serial pipeline. As a result, the primary bottleneck in engine cold start is shifting from model loading to an orchestration problem over heterogeneous optimization state on the scale-out critical path. In this paper, we present IgniteServe, a system that accelerates cold starts in LLM serving engines through fine-grained parallelization. IgniteServe is built on the insight that much of the startup serialization reflects implementation order rather than true dependency. It models initialization as a state-aware execution graph and breaks coarse startup barriers into schedulable units across and within stages. This enables loosely coupled initialization tasks to overlap, compilation to be parallelized and reused at subgraph granularity, and CUDA graphs to be materialized according to runtime utility without disabling optimized inference. Comprehensive evaluations with real-world LLM workloads show that IgniteServe improves cold-start responsiveness while preserving steady-state efficiency. It reduces startup latency over vLLM by 69.3% and 56% on average across fully cold and cache-resident states, and outperforms state-of-the-art static optimization approaches, ServerlessLLM by 65.4% and 46% and Medusa by 61% and 40.1%, respectively. IgniteServe further reduces cold-start TTFT by 69% while maintaining post-startup TTFT and TPOT comparable to optimized vLLM.",
+      "identifiers": [
+        "SemanticScholar:72d3bf04a37bb0a584a2722b06445beb515db5bb"
+      ],
+      "semantic_scholar_id": "72d3bf04a37bb0a584a2722b06445beb515db5bb",
+      "doi": "10.1145/3828523.3857102",
+      "canonical_id": "DOI:10.1145/3828523.3857102",
+      "authors": [
+        "Wen-Biao Cao",
+        "Hang Huang",
+        "Jia Rao",
+        "Zhuo Huang",
+        "Song Wu",
+        "Hai Jin"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 20,
+        "matched_prestigious_venue": null
+      },
+      "reason": "IgniteServeはLLMサービングエンジンのコールドスタートを対象に、コンパイルやCUDAグラフ捕捉を含む初期化を状態認識型の実行グラフとして細粒度に並列化し、vLLMの起動遅延を削減する。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-ff8a3b19587d",
+    "round": "libimp-ff8a3b19587dbb35-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 7,
+    "round_submission_count": 2,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-ff8a3b19587dbb35-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-ff8a3b19587dbb35-pre01.json",
+    "receipt": "sha256:d995a331f749f9ec2a59e18fc312315cb99d5e399a73c73c0f5d01eb0b5763e5"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-ff8a3b19587d",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
