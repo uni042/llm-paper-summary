@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cf641b919b174280-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2405.20620",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2405.20620",
+    "identity_tokens": [
+      "arXiv:2405.20620"
+    ],
+    "reason": "機械学習における『忘却』の利点と応用を神経科学の知見から整理したサーベイであり、学習・プライバシ等の話題が中心で、LLM推論・サービングの効率化技術を扱うものではない。",
+    "first_checked_at": "2026-12-04T04:58:04+00:00",
+    "last_checked_at": "2026-12-04T04:58:04+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "\"Forgetting\" in Machine Learning and Beyond: A Survey"
+  },
+  "processed_at": "2026-12-04T04:58:04+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cf641b919b17",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

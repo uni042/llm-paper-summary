@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cf641b919b174280-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2507.18515",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2507.18515",
+    "identity_tokens": [
+      "arXiv:2507.18515"
+    ],
+    "reason": "WeChatの大規模プロプライエタリコードベースでコード補完向けRAG（識別子ベース／類似度ベース、BM25と意味検索の併用）を実証評価した産業応用研究であり、LLM利用パイプラインの知見はあるものの、新しい推論機構や効率化技術の提案ではなく評価・経験報告が中心のためborderlineとした。",
+    "first_checked_at": "2026-12-04T04:58:04+00:00",
+    "last_checked_at": "2026-12-04T04:58:04+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "A Deep Dive into Retrieval-Augmented Generation for Code Completion: Experience on WeChat"
+  },
+  "processed_at": "2026-12-04T04:58:04+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cf641b919b17",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

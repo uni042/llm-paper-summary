@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cf641b919b174280-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2512.23457",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2512.23457",
+    "identity_tokens": [
+      "arXiv:2512.23457"
+    ],
+    "reason": "失敗した応答を成功例として再生するHindsight Instruction Replayによる指示追従RLのサンプル効率改善であり、学習（強化学習による整列）の効率化が目的で、推論時の処理効率化を扱っていない。",
+    "first_checked_at": "2026-12-04T04:58:04+00:00",
+    "last_checked_at": "2026-12-04T04:58:04+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Replay Failures as Successes: Sample-Efficient Reinforcement Learning for Instruction Following"
+  },
+  "processed_at": "2026-12-04T04:58:04+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cf641b919b17",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

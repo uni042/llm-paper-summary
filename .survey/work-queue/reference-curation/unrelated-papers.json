@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-12-04T04:52:48+00:00",
-  "record_count": 25428,
+  "updated_at": "2026-12-04T04:58:05+00:00",
+  "record_count": 25451,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -385272,6 +385272,492 @@
         "w"
       ],
       "title": "ConceptPsy:A Benchmark Suite with Conceptual Comprehensiveness in Psychology"
+    },
+    "arXiv:2411.14100": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2411.14100",
+      "identity_tokens": [
+        "arXiv:2411.14100"
+      ],
+      "reason": "音声用語検出（STD）向けに、双方向Mambaエンコーダで発話を話者不変の離散意味トークンへ符号化しテキスト検索で高速照合する手法であり、貢献は音声タスク専用モデルの精度と検索効率にある。LLM推論・サービングの仕組みへの技術的貢献はabstractに示されていない。",
+      "first_checked_at": "2026-12-04T04:58:04+00:00",
+      "last_checked_at": "2026-12-04T04:58:04+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "BEST-STD: Bidirectional Mamba-Enhanced Speech Tokenization for Spoken Term Detection"
+    },
+    "arXiv:2503.20018": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.20018",
+      "identity_tokens": [
+        "arXiv:2503.20018"
+      ],
+      "reason": "継続学習における可塑性喪失を経験再生とTransformerによる処理で解消するという学習過程そのものに関する仮説と検証であり、推論時の計算・メモリ効率やサービング機構とは無関係である。",
+      "first_checked_at": "2026-12-04T04:58:04+00:00",
+      "last_checked_at": "2026-12-04T04:58:04+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Experience Replay Addresses Loss of Plasticity in Continual Learning"
+    },
+    "arXiv:2508.09848": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2508.09848",
+      "identity_tokens": [
+        "arXiv:2508.09848"
+      ],
+      "reason": "長文コンテキストの全体理解と推論を測るベンチマークPRELUDEの提案と、既存LLM・RAG・DeepResearchサービスの能力評価が内容であり、推論システムへの技術的貢献はない能力評価のみの論文である。",
+      "first_checked_at": "2026-12-04T04:58:04+00:00",
+      "last_checked_at": "2026-12-04T04:58:04+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "PRELUDE: A Benchmark Designed to Require Global Comprehension and Reasoning over Long Contexts"
+    },
+    "arXiv:2510.04033": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.04033",
+      "identity_tokens": [
+        "arXiv:2510.04033"
+      ],
+      "reason": "医療AIの利用イベントを記録するログプロトコルMedLogをICU悪化予測等の医療現場へ適用する提案であり、対象は医療AIの運用監査・モニタリングという異分野応用で、LLM推論基盤の効率化技術ではない。",
+      "first_checked_at": "2026-12-04T04:58:04+00:00",
+      "last_checked_at": "2026-12-04T04:58:04+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "A global log for medical AI"
+    },
+    "arXiv:2512.23457": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.23457",
+      "identity_tokens": [
+        "arXiv:2512.23457"
+      ],
+      "reason": "失敗した応答を成功例として再生するHindsight Instruction Replayによる指示追従RLのサンプル効率改善であり、学習（強化学習による整列）の効率化が目的で、推論時の処理効率化を扱っていない。",
+      "first_checked_at": "2026-12-04T04:58:04+00:00",
+      "last_checked_at": "2026-12-04T04:58:04+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Replay Failures as Successes: Sample-Efficient Reinforcement Learning for Instruction Following"
+    },
+    "DOI:10.1016/j.neucom.2024.129246": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1016/j.neucom.2024.129246",
+      "identity_tokens": [
+        "DOI:10.1016/j.neucom.2024.129246"
+      ],
+      "reason": "未編集動画の時間的行動局在化に対し、線形計算量のState-Sensitive Mambaで自己注意を置換し重心系列強調で境界精度を上げる動画理解モデルであり、対象タスクは映像解析であってLLM推論システムではない。",
+      "first_checked_at": "2026-12-04T04:58:04+00:00",
+      "last_checked_at": "2026-12-04T04:58:04+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Temporal action localization with State-Sensitive Mamba and centroid sequences enhancement"
+    },
+    "DOI:10.1145/3447548.3467118": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3447548.3467118",
+      "identity_tokens": [
+        "DOI:10.1145/3447548.3467118"
+      ],
+      "reason": "生物医学ドメインの概念表現学習を知識ベース誘導の継続学習で効率化する研究で、扱うのは埋め込みモデルの学習効率と生物医学テキストマイニングというドメイン応用であり、推論システムの対象外である。",
+      "first_checked_at": "2026-12-04T04:58:04+00:00",
+      "last_checked_at": "2026-12-04T04:58:04+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Knowledge-Guided Efficient Representation Learning for Biomedical Domain"
+    },
+    "DOI:10.1177/20552076241289007": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1177/20552076241289007",
+      "identity_tokens": [
+        "DOI:10.1177/20552076241289007"
+      ],
+      "reason": "MambaとU-Netを組み合わせた舌画像セグメンテーションモデルTUMambaの提案であり、医療画像分割という異分野応用が目的で、推論効率化の機構に関する貢献はabstractにない。",
+      "first_checked_at": "2026-12-04T04:58:04+00:00",
+      "last_checked_at": "2026-12-04T04:58:04+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "TUMamba: A novel tongue segment methods based on Mamba and U-Net"
+    },
+    "DOI:10.48550/arxiv.2212.00192": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arxiv.2212.00192",
+      "identity_tokens": [
+        "DOI:10.48550/arxiv.2212.00192",
+        "arXiv:2212.00192"
+      ],
+      "reason": "データ拡張プロンプトを用いる少数ショット連合NLP学習AUG-FedPromptの提案であり、分散した端末でのファインチューニング（学習）の実用化が主題で、推論サービングの効率化ではない。システムコストへの言及も学習時のものである。",
+      "first_checked_at": "2026-12-04T04:58:04+00:00",
+      "last_checked_at": "2026-12-04T04:58:04+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "AUG-FedPrompt: Practical Few-shot Federated NLP with Data-augmented Prompts"
+    },
+    "DOI:10.48550/arxiv.2410.09006": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arxiv.2410.09006",
+      "identity_tokens": [
+        "DOI:10.48550/arxiv.2410.09006",
+        "arXiv:2410.09006"
+      ],
+      "reason": "モバイルUIを操作するAIエージェントの行動が及ぼす影響の分類体系と、LLMによる影響理解能力の評価が内容であり、エージェントの安全性評価であって推論システム技術ではない。",
+      "first_checked_at": "2026-12-04T04:58:04+00:00",
+      "last_checked_at": "2026-12-04T04:58:04+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "From Interaction to Impact: Towards Safer AI Agents Through Understanding and Evaluating UI Operation Impacts"
+    },
+    "arXiv:2405.20620": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2405.20620",
+      "identity_tokens": [
+        "arXiv:2405.20620"
+      ],
+      "reason": "機械学習における『忘却』の利点と応用を神経科学の知見から整理したサーベイであり、学習・プライバシ等の話題が中心で、LLM推論・サービングの効率化技術を扱うものではない。",
+      "first_checked_at": "2026-12-04T04:58:04+00:00",
+      "last_checked_at": "2026-12-04T04:58:04+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "\"Forgetting\" in Machine Learning and Beyond: A Survey"
+    },
+    "arXiv:2408.16568": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2408.16568",
+      "identity_tokens": [
+        "arXiv:2408.16568"
+      ],
+      "reason": "xLSTMでマスクしたスペクトログラムから自己教師あり音声表現を学習するAxLSTMの提案であり、音響表現学習モデルの精度とパラメータ効率が主題で、LLM推論システムとは無関係である。",
+      "first_checked_at": "2026-12-04T04:58:04+00:00",
+      "last_checked_at": "2026-12-04T04:58:04+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "AxLSTMs: learning self-supervised audio representations with xLSTMs"
+    },
+    "arXiv:2501.06138": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2501.06138",
+      "identity_tokens": [
+        "arXiv:2501.06138"
+      ],
+      "reason": "長い未編集動画の時間的行動検出向けに拡張SSMを持つMulti-Scale Temporal Mambaを提案する動画理解モデルであり、17Mパラメータという軽量さもタスクモデルとしてのもので、LLM推論システムへの貢献はない。",
+      "first_checked_at": "2026-12-04T04:58:04+00:00",
+      "last_checked_at": "2026-12-04T04:58:04+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "MS-Temba: Multi-Scale Temporal Mamba for Understanding Long Untrimmed Videos"
+    },
+    "arXiv:2505.04488": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.04488",
+      "identity_tokens": [
+        "arXiv:2505.04488"
+      ],
+      "reason": "視覚障害者支援を想定したリアルタイムVideoLLMのベンチマーク評価と、リスク認識データセットでのファインチューニングによる改善が内容であり、応用先の能力評価が中心で推論機構の技術的貢献はない。",
+      "first_checked_at": "2026-12-04T04:58:04+00:00",
+      "last_checked_at": "2026-12-04T04:58:04+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "\"I Can See Forever!\": Evaluating Real-time VideoLLMs for Assisting Individuals with Visual Impairments"
+    },
+    "DOI:10.1109/lgrs.2025.3554296": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/lgrs.2025.3554296",
+      "identity_tokens": [
+        "DOI:10.1109/lgrs.2025.3554296"
+      ],
+      "reason": "タイトル自体が台湾海峡の海面水温予測という地球科学の予測応用を明示しており、LLM推論システムの対象主題ではないためタイトルスクリーニングで除外した。",
+      "first_checked_at": "2026-12-04T04:58:04+00:00",
+      "last_checked_at": "2026-12-04T04:58:04+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "SVRNN: A Spatiotemporal Prediction Model for Sea Surface Temperature Prediction in the Taiwan Strait"
+    },
+    "SemanticScholar:76677be2ef40ab21bd982e5b41fe9fbbab034128": {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:76677be2ef40ab21bd982e5b41fe9fbbab034128",
+      "identity_tokens": [
+        "SemanticScholar:76677be2ef40ab21bd982e5b41fe9fbbab034128",
+        "https://www.semanticscholar.org/paper/76677be2ef40ab21bd982e5b41fe9fbbab034128"
+      ],
+      "reason": "タイトル自体がHL-3トカマクの磁気制御という核融合プラズマ制御への強化学習応用を明示しており、LLM推論システムの対象主題ではないためタイトルスクリーニングで除外した。",
+      "first_checked_at": "2026-12-04T04:58:04+00:00",
+      "last_checked_at": "2026-12-04T04:58:04+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "High-Fidelity Data-Driven Dynamics Model for Reinforcement Learning-based Magnetic Control in HL-3 Tokamak"
+    },
+    "DOI:10.1109/jbhi.2025.3613485": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/jbhi.2025.3613485",
+      "identity_tokens": [
+        "DOI:10.1109/jbhi.2025.3613485"
+      ],
+      "reason": "タイトル自体が全夜睡眠データによる睡眠ステージ分類という医療・生体信号分類応用を明示しており、LLM推論システムの対象主題ではないためタイトルスクリーニングで除外した。",
+      "first_checked_at": "2026-12-04T04:58:04+00:00",
+      "last_checked_at": "2026-12-04T04:58:04+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "WN-Sleep: Modeling Whole-Night Data for Improved Sleep Staging Classification"
+    },
+    "arXiv:2508.11990": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2508.11990",
+      "identity_tokens": [
+        "arXiv:2508.11990"
+      ],
+      "reason": "周辺安定な未知非線形力学系の1ステップ予測をスペクトルフィルタリングで学習する理論研究であり、制御理論的な学習保証が主題で、LLM推論やその基盤技術とは無関係である。",
+      "first_checked_at": "2026-12-04T04:58:05+00:00",
+      "last_checked_at": "2026-12-04T04:58:05+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Universal Learning of Nonlinear Dynamics"
+    },
+    "arXiv:2510.24831": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.24831",
+      "identity_tokens": [
+        "arXiv:2510.24831"
+      ],
+      "reason": "LLMベースAIシステムの同一性持続を評価する概念的枠組みNarrative Continuity Testの提案であり、哲学的・評価論的な概念整理にとどまり、推論システムへの技術的貢献はない。",
+      "first_checked_at": "2026-12-04T04:58:05+00:00",
+      "last_checked_at": "2026-12-04T04:58:05+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "The Narrative Continuity Test: A Conceptual Framework for Evaluating Identity Persistence in AI Systems"
+    },
+    "arXiv:2511.14259": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2511.14259",
+      "identity_tokens": [
+        "arXiv:2511.14259"
+      ],
+      "reason": "画像操作の検出・局在化・説明を行うMLLMモデルManipShieldとベンチマークManipBenchの提案であり、メディアフォレンジクスという応用タスク専用のモデルで、推論効率化の対象ではない。",
+      "first_checked_at": "2026-12-04T04:58:05+00:00",
+      "last_checked_at": "2026-12-04T04:58:05+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "ManipShield: A Unified Framework for Image Manipulation Detection, Localization and Explanation"
+    },
+    "arXiv:2512.15634": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.15634",
+      "identity_tokens": [
+        "arXiv:2512.15634"
+      ],
+      "reason": "LoRAのランクを掃引してSFTとの知識保持・ドメイン頑健性を比較する評価研究であり、ファインチューニング設定の分析が中心で、推論時の効率やサービング機構に関する提案はない。",
+      "first_checked_at": "2026-12-04T04:58:05+00:00",
+      "last_checked_at": "2026-12-04T04:58:05+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "How Much is Too Much? Exploring LoRA Rank Trade-offs for Retaining Knowledge and Domain Robustness"
+    },
+    "DOI:10.1109/cvprw63382.2024.00204": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/cvprw63382.2024.00204",
+      "identity_tokens": [
+        "DOI:10.1109/cvprw63382.2024.00204"
+      ],
+      "reason": "EC商品検索向けに、トークンプルーニングを画像テキスト対のノイズ除去へ転用して視覚言語モデルの学習を改善する研究であり、電子商取引検索という応用と学習過程が主題で、推論システム技術ではない。",
+      "first_checked_at": "2026-12-04T04:58:05+00:00",
+      "last_checked_at": "2026-12-04T04:58:05+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "De-noised Vision-language Fusion Guided by Visual Cues for E-commerce Product Search"
+    },
+    "DOI:10.1109/sc41406.2024.00088": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/sc41406.2024.00088",
+      "identity_tokens": [
+        "DOI:10.1109/sc41406.2024.00088"
+      ],
+      "reason": "低ビットNPUとCPU上でHPL-MxP（混合精度LU分解）を高速化するアルゴリズム・ハードウェア協調最適化であり、対象はHPCベンチマークの科学計算性能であって、LLM推論の量子化やサービングとは目的もワークロードも異なる。",
+      "first_checked_at": "2026-12-04T04:58:05+00:00",
+      "last_checked_at": "2026-12-04T04:58:05+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Unlocking High Performance with Low-Bit NPUs and CPUs for Highly Optimized HPL-MxP on Cloud Brain II"
     }
   }
 }

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cf641b919b174280-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2408.16568",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2408.16568",
+    "identity_tokens": [
+      "arXiv:2408.16568"
+    ],
+    "reason": "xLSTMでマスクしたスペクトログラムから自己教師あり音声表現を学習するAxLSTMの提案であり、音響表現学習モデルの精度とパラメータ効率が主題で、LLM推論システムとは無関係である。",
+    "first_checked_at": "2026-12-04T04:58:04+00:00",
+    "last_checked_at": "2026-12-04T04:58:04+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "AxLSTMs: learning self-supervised audio representations with xLSTMs"
+  },
+  "processed_at": "2026-12-04T04:58:04+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cf641b919b17",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

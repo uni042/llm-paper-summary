@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-04T04:52:48+00:00",
-  "record_count": 12641,
+  "updated_at": "2026-12-04T04:58:05+00:00",
+  "record_count": 12648,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -203001,6 +203001,160 @@
       ],
       "borderline_recheck_count": 0,
       "title": "PRM-BAS: Enhancing Multimodal Reasoning through PRM-guided Beam Annealing Search"
+    },
+    "arXiv:2503.08398": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2503.08398",
+      "identity_tokens": [
+        "arXiv:2503.08398"
+      ],
+      "reason": "RAGの検索器をin-context relevanceでエンドツーエンドに調整し、0.2Bの検索器でも8B級LLMを用いる場合を上回る改善を示すなどRAGパイプラインとは関連するが、貢献の中心は検索関連性の学習による回答品質の向上であり、推論レイテンシやスループット等のサービング効率化ではないためborderlineとした。",
+      "first_checked_at": "2026-12-04T04:58:04+00:00",
+      "last_checked_at": "2026-12-04T04:58:04+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "OpenRAG: Optimizing RAG End-to-End via In-Context Retrieval Learning"
+    },
+    "arXiv:2505.18640": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.18640",
+      "identity_tokens": [
+        "arXiv:2505.18640"
+      ],
+      "reason": "マルチタスクLoRA適応でタスク異質性に応じた部分空間配分と多様性正則化を行い、追加構造なし・推論オーバーヘッドなしを掲げる点はデプロイと接するが、貢献の主体はファインチューニングの学習手法であり、推論システム側の機構（デコード、キャッシュ、スケジューリング等）は扱われていないためborderlineとした。",
+      "first_checked_at": "2026-12-04T04:58:04+00:00",
+      "last_checked_at": "2026-12-04T04:58:04+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "ThanoRA: Task Heterogeneity-Aware Multi-Task Low-Rank Adaptation"
+    },
+    "arXiv:2507.18515": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2507.18515",
+      "identity_tokens": [
+        "arXiv:2507.18515"
+      ],
+      "reason": "WeChatの大規模プロプライエタリコードベースでコード補完向けRAG（識別子ベース／類似度ベース、BM25と意味検索の併用）を実証評価した産業応用研究であり、LLM利用パイプラインの知見はあるものの、新しい推論機構や効率化技術の提案ではなく評価・経験報告が中心のためborderlineとした。",
+      "first_checked_at": "2026-12-04T04:58:04+00:00",
+      "last_checked_at": "2026-12-04T04:58:04+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Deep Dive into Retrieval-Augmented Generation for Code Completion: Experience on WeChat"
+    },
+    "DOI:10.1109/ic2e61754.2024.00027": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ic2e61754.2024.00027",
+      "identity_tokens": [
+        "DOI:10.1109/ic2e61754.2024.00027"
+      ],
+      "reason": "PaaSクラスタのコンテナイメージを走査してSBOMを生成するPraxiPaaSは、word2vecエンコーダ群によるスケーラブルなML推論パイプラインと推論時間の評価を含むクラウドシステムだが、目的は脆弱パッケージ発見という応用であり、LLM推論サービング一般の技術ではないためborderlineとした。",
+      "first_checked_at": "2026-12-04T04:58:04+00:00",
+      "last_checked_at": "2026-12-04T04:58:04+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "PraxiPaaS: A Decomposable Machine Learning System for Efficient Container Package Discovery"
+    },
+    "arXiv:2410.11878": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2410.11878",
+      "identity_tokens": [
+        "arXiv:2410.11878"
+      ],
+      "reason": "ハイパーネットワークとして神経陰関数を学習し、任意サイズのネットワークの重みを再学習なしにサンプリングできるNeural Metamorphosisは、75%圧縮率でも性能維持を示すなどモデル圧縮・生成と接するが、目的はアーキテクチャ横断の重み多様体の学習という学習パラダイムであり、推論デプロイ機構そのものではないためborderlineとした。",
+      "first_checked_at": "2026-12-04T04:58:04+00:00",
+      "last_checked_at": "2026-12-04T04:58:04+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Neural Metamorphosis"
+    },
+    "arXiv:2506.01869": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2506.01869",
+      "identity_tokens": [
+        "arXiv:2506.01869"
+      ],
+      "reason": "省資源ML（Frugal ML）の章として、モデル圧縮やエッジ/IoT向けの資源配慮、訓練と推論双方のエネルギー効率を分類整理しており推論効率化と関連はあるが、LLM推論システムに特化した具体的機構の提案ではなく広範な総説のためborderlineとした。",
+      "first_checked_at": "2026-12-04T04:58:04+00:00",
+      "last_checked_at": "2026-12-04T04:58:04+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Frugal Machine Learning for Energy-efficient, and Resource-aware Artificial Intelligence"
+    },
+    "DOI:10.1002/widm.70021": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1002/widm.70021",
+      "identity_tokens": [
+        "DOI:10.1002/widm.70021"
+      ],
+      "reason": "ラベル付き事例（ICL）とラベルなし検索 passages（RAG）のスコアを再計算して文脈選択を動的に統合するLU-RAGは、推論時の文脈構成というLLM実行パイプラインに触れるが、狙いは下流タスク性能の向上であり、レイテンシやコスト等の推論効率の改善は示されていないためborderlineとした。",
+      "first_checked_at": "2026-12-04T04:58:05+00:00",
+      "last_checked_at": "2026-12-04T04:58:05+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "The “Curious Case of Contexts” in Retrieval‐Augmented Generation With a Combination of Labeled and Unlabeled Data"
     }
   }
 }

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cf641b919b174280-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2503.08398",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2503.08398",
+    "identity_tokens": [
+      "arXiv:2503.08398"
+    ],
+    "reason": "RAGの検索器をin-context relevanceでエンドツーエンドに調整し、0.2Bの検索器でも8B級LLMを用いる場合を上回る改善を示すなどRAGパイプラインとは関連するが、貢献の中心は検索関連性の学習による回答品質の向上であり、推論レイテンシやスループット等のサービング効率化ではないためborderlineとした。",
+    "first_checked_at": "2026-12-04T04:58:04+00:00",
+    "last_checked_at": "2026-12-04T04:58:04+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "OpenRAG: Optimizing RAG End-to-End via In-Context Retrieval Learning"
+  },
+  "processed_at": "2026-12-04T04:58:04+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cf641b919b17",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cf641b919b174280-border-020",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2506.01869",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2506.01869",
+    "identity_tokens": [
+      "arXiv:2506.01869"
+    ],
+    "reason": "省資源ML（Frugal ML）の章として、モデル圧縮やエッジ/IoT向けの資源配慮、訓練と推論双方のエネルギー効率を分類整理しており推論効率化と関連はあるが、LLM推論システムに特化した具体的機構の提案ではなく広範な総説のためborderlineとした。",
+    "first_checked_at": "2026-12-04T04:58:04+00:00",
+    "last_checked_at": "2026-12-04T04:58:04+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Frugal Machine Learning for Energy-efficient, and Resource-aware Artificial Intelligence"
+  },
+  "processed_at": "2026-12-04T04:58:04+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cf641b919b17",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
