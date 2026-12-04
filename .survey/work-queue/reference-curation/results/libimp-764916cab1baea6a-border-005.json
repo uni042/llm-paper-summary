@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-764916cab1baea6a-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2503.18076",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2503.18076",
+    "identity_tokens": [
+      "arXiv:2503.18076"
+    ],
+    "reason": "生成向け投機的デコードを分類タスクへ転用し、軽量ワーカー群の多数決が一致すれば高コストなジャッジモデルを省略する枠組みであり、対象は生成サービングではない",
+    "first_checked_at": "2026-12-04T12:35:17+00:00",
+    "last_checked_at": "2026-12-04T12:35:17+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "A Multi-Model Adaptation of Speculative Decoding for Classification"
+  },
+  "processed_at": "2026-12-04T12:35:17+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-764916cab1ba",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-72896c57e07e8e7a-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2602.19244",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2602.19244",
+    "identity_tokens": [
+      "arXiv:2602.19244"
+    ],
+    "reason": "有向コントローラ合成における探索方策の強化学習が対象で、複数のRL専門家を事前信頼度ゲーティングで統合するSoft-MoEにより解けるパラメータ空間を広げる研究であり、形式合成・強化学習の手法であってLLM推論システムではないため対象外。",
+    "first_checked_at": "2026-12-04T12:35:17+00:00",
+    "last_checked_at": "2026-12-04T12:35:17+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Robust Exploration in Directed Controller Synthesis via Reinforcement Learning with Soft Mixture-of-Experts"
+  },
+  "processed_at": "2026-12-04T12:35:17+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-72896c57e07e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

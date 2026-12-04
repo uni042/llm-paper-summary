@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-72896c57e07e8e7a-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2609.05221",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2609.05221",
+    "identity_tokens": [
+      "arXiv:2609.05221"
+    ],
+    "reason": "教育用質問応答の説明可能推論が対象で、Gold-Anchored QLoRAとタスク対応MoEルーティング、グループ相対RLVRを組み合わせ説明の検証可能性を高める枠組みであり、学習と推論品質の応用研究であって推論システムの実行効率への貢献ではないため対象外。",
+    "first_checked_at": "2026-12-04T12:35:17+00:00",
+    "last_checked_at": "2026-12-04T12:35:17+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "A Verifier-Guided Explainable Reasoning Framework with Gold-Anchored QLoRA, Task-Aware Mixture-of-Experts, and Group-Relative RLVR"
+  },
+  "processed_at": "2026-12-04T12:35:17+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-72896c57e07e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

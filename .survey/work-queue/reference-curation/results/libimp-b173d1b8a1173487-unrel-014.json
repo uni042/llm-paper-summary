@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b173d1b8a1173487-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2504.03887",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2504.03887",
+    "identity_tokens": [
+      "arXiv:2504.03887"
+    ],
+    "reason": "深層学習学習ジョブのピークGPUメモリをCPU側の動的解析で予測するVeritasEstで、目的は学習時のOOM防止と学習ジョブの割当て最適化であり、推論基盤ではない。",
+    "first_checked_at": "2026-12-04T12:35:19+00:00",
+    "last_checked_at": "2026-12-04T12:35:19+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Accurate GPU Memory Prediction for Deep Learning Jobs through Dynamic Analysis"
+  },
+  "processed_at": "2026-12-04T12:35:19+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b173d1b8a117",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

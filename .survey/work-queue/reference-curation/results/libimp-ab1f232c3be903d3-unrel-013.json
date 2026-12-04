@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ab1f232c3be903d3-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2511.02331",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2511.02331",
+    "identity_tokens": [
+      "arXiv:2511.02331"
+    ],
+    "reason": "混合整数線形計画法（MILP）の解予測が対象で、問題インスタンスをタスク埋め込みで専門家へ振り分けるドメイン頑健MoE（RoME）により学習型ソルバーの汎化を狙う研究であり、組合せ最適化応用であってLLM推論システムではないため対象外。",
+    "first_checked_at": "2026-12-04T12:35:19+00:00",
+    "last_checked_at": "2026-12-04T12:35:19+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "RoME: Domain-Robust Mixture-of-Experts for MILP Solution Prediction across Domains"
+  },
+  "processed_at": "2026-12-04T12:35:19+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ab1f232c3be9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

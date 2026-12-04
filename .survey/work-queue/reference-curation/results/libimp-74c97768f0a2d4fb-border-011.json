@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-74c97768f0a2d4fb-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2508.17490",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2508.17490",
+    "identity_tokens": [
+      "arXiv:2508.17490"
+    ],
+    "reason": "TF-IDFによる文ランキングで長文文書の入力文脈を絞り、BERT系分類の推論時間を最大35%削減する手法だが、対象はマラーティー語ニュース分類の前処理でありLLMサービング機構ではないため関連は薄い。",
+    "first_checked_at": "2026-12-04T12:35:17+00:00",
+    "last_checked_at": "2026-12-04T12:35:17+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Efficient Zero-Shot Long Document Classification by Reducing Context Through Sentence Ranking"
+  },
+  "processed_at": "2026-12-04T12:35:17+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-74c97768f0a2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

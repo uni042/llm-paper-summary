@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ab1f232c3be903d3-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2209.15427",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2209.15427",
+    "identity_tokens": [
+      "arXiv:2209.15427"
+    ],
+    "reason": "Caffeへ量子化16/8ビット整数と16ビット浮動小数点のデータ型を追加し混合精度実行でメモリ削減と推論高速化を図り、AlexNet向けMoE変種で推論速度を上げる研究であり、推論向け量子化・混合精度の機構は関連するが対象はCNN画像分類と汎用GPU上のCaffeでありLLM推論への直接貢献は確認できないため関連が薄い。",
+    "first_checked_at": "2026-12-04T12:35:19+00:00",
+    "last_checked_at": "2026-12-04T12:35:19+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Tuning of Mixture-of-Experts Mixed-Precision Neural Networks"
+  },
+  "processed_at": "2026-12-04T12:35:19+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ab1f232c3be9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

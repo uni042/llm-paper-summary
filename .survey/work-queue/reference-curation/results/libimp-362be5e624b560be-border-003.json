@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-362be5e624b560be-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2403.17404",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2403.17404",
+    "identity_tokens": [
+      "arXiv:2403.17404"
+    ],
+    "reason": "Sparse MoEの汎化誤差をサンプル数・エキスパート数・ルーティング複雑性で理論解析する研究で、MoEのスパース化自体は推論コストと関わるが要旨の主目的は学習理論であり推論システムへの直接貢献は示されないためborderline。",
+    "first_checked_at": "2026-12-04T12:35:16+00:00",
+    "last_checked_at": "2026-12-04T12:35:16+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Generalization Error Analysis for Sparse Mixture-of-Experts: A Preliminary Study"
+  },
+  "processed_at": "2026-12-04T12:35:16+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-362be5e624b5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-04T12:31:55+00:00",
-  "record_count": 12861,
+  "updated_at": "2026-12-04T12:35:21+00:00",
+  "record_count": 12898,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -207857,6 +207857,821 @@
       ],
       "borderline_recheck_count": 0,
       "title": "AoI-Aware Agentic Federated Mixture-of-Digital-Twin Experts for 6G Vehicular Edge Intelligence"
+    },
+    "arXiv:2403.17404": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2403.17404",
+      "identity_tokens": [
+        "arXiv:2403.17404"
+      ],
+      "reason": "Sparse MoEの汎化誤差をサンプル数・エキスパート数・ルーティング複雑性で理論解析する研究で、MoEのスパース化自体は推論コストと関わるが要旨の主目的は学習理論であり推論システムへの直接貢献は示されないためborderline。",
+      "first_checked_at": "2026-12-04T12:35:16+00:00",
+      "last_checked_at": "2026-12-04T12:35:16+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Generalization Error Analysis for Sparse Mixture-of-Experts: A Preliminary Study"
+    },
+    "arXiv:2509.21391": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.21391",
+      "identity_tokens": [
+        "arXiv:2509.21391"
+      ],
+      "reason": "MixRAGはテキストグラフQA向けに複数の専門グラフ検索器と動的ルーティングでGraph-RAGを構成する応用研究で、推論時に外部知識を使うもののLLMサービングやデコード機構への貢献は要旨で確認できないためborderline。",
+      "first_checked_at": "2026-12-04T12:35:16+00:00",
+      "last_checked_at": "2026-12-04T12:35:16+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MixRAG : Mixture-of-Experts Retrieval-Augmented Generation for Textual Graph Understanding and Question Answering"
+    },
+    "arXiv:2510.20519": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.20519",
+      "identity_tokens": [
+        "arXiv:2510.20519"
+      ],
+      "reason": "Metis-HOMEはQwen2.5-VL-7Bをthinking／non-thinkingの2エキスパートへ分け軽量ルータで高速な直接推論も担わせるマルチモーダル推論モデルで、推論効率への言及はあるが主目的は推論能力と汎用理解の両立でありサービング機構の貢献は限定的なためborderline。",
+      "first_checked_at": "2026-12-04T12:35:16+00:00",
+      "last_checked_at": "2026-12-04T12:35:16+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Metis-HOME: Hybrid Optimized Mixture-of-Experts for Multimodal Reasoning"
+    },
+    "DOI:10.18653/v1/2026.acl-long.1331": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2026.acl-long.1331",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2026.acl-long.1331"
+      ],
+      "reason": "MoE LLMから文埋め込みを抽出する際の専門家配分が対象で、層ごとの専門家同質性とトークン寄与の不均衡に応じ層別・トークン別に専門家予算を動的配分するAEAを提案し追加の時間オーバーヘッドなしとされるが、主目的は埋め込み品質の改善であり推論高速化やサービングへの直接貢献は要旨で確認できないため関連が薄い。",
+      "first_checked_at": "2026-12-04T12:35:17+00:00",
+      "last_checked_at": "2026-12-04T12:35:17+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "AEA: Adaptive Expert Allocation Improves Sentence Embeddings from Mixture-of-Experts LLM"
+    },
+    "arXiv:2408.16264": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2408.16264",
+      "identity_tokens": [
+        "arXiv:2408.16264"
+      ],
+      "reason": "事実確認用に観点別の複数LoRAを学習しその接続をマッピングするLoraMapであり、LoRA統合には関わるが対象は推論精度の向上で、LLM推論実行の効率化機構ではないため関連は薄い。",
+      "first_checked_at": "2026-12-04T12:35:17+00:00",
+      "last_checked_at": "2026-12-04T12:35:17+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LoraMap: Harnessing the Power of LoRA Connections"
+    },
+    "arXiv:2411.06826": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2411.06826",
+      "identity_tokens": [
+        "arXiv:2411.06826"
+      ],
+      "reason": "多ドメイン推薦向けMoEで疎なゲーティングによりドメイン共有専門家と選択されたドメイン固有専門家だけを活性化するCESAAであり、専門家の選択的活性化はMoE推論と関連するが、対象は推薦モデルの拡張性でありLLM推論ではないため関連は薄い。",
+      "first_checked_at": "2026-12-04T12:35:17+00:00",
+      "last_checked_at": "2026-12-04T12:35:17+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Adaptive Conditional Expert Selection Network for Multi-domain Recommendation"
+    },
+    "arXiv:2504.07398": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2504.07398",
+      "identity_tokens": [
+        "arXiv:2504.07398"
+      ],
+      "reason": "多頭潜在Mambaで逐次推薦における自己注意の二次複雑度を抑えLLM統合による多ドメイン拡張にも触れるが、主目的は推薦システムの大規模化でありLLM推論機構の具体性が薄いためborderline。",
+      "first_checked_at": "2026-12-04T12:35:17+00:00",
+      "last_checked_at": "2026-12-04T12:35:17+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Novel Mamba-based Sequential Recommendation Method"
+    },
+    "arXiv:2508.17490": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2508.17490",
+      "identity_tokens": [
+        "arXiv:2508.17490"
+      ],
+      "reason": "TF-IDFによる文ランキングで長文文書の入力文脈を絞り、BERT系分類の推論時間を最大35%削減する手法だが、対象はマラーティー語ニュース分類の前処理でありLLMサービング機構ではないため関連は薄い。",
+      "first_checked_at": "2026-12-04T12:35:17+00:00",
+      "last_checked_at": "2026-12-04T12:35:17+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Efficient Zero-Shot Long Document Classification by Reducing Context Through Sentence Ranking"
+    },
+    "arXiv:2509.00100": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.00100",
+      "identity_tokens": [
+        "arXiv:2509.00100"
+      ],
+      "reason": "文書クラスタの重心へクエリをルーティングしクラスタ内だけを検索するMODEにより、RAGのベクトルDBと再ランキングを省いて検索遅延を下げる提案だが、小規模コーパス向け検索前段の工夫でLLM推論自体への貢献は限定的なためborderline。",
+      "first_checked_at": "2026-12-04T12:35:17+00:00",
+      "last_checked_at": "2026-12-04T12:35:17+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MODE: Mixture of Document Experts for RAG"
+    },
+    "arXiv:2510.10489": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.10489",
+      "identity_tokens": [
+        "arXiv:2510.10489"
+      ],
+      "reason": "画像生成Transformer向けにヘッド別適応型RoPE（HARoPE）で回転周波数の配分を学習可能化する提案であり、RoPE自体はLLMの注意機構と共通するが目的は画像生成の空間表現改善で推論効率化ではないため関連は薄い。",
+      "first_checked_at": "2026-12-04T12:35:17+00:00",
+      "last_checked_at": "2026-12-04T12:35:17+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Head-wise Adaptive Rotary Positional Encoding for Fine-Grained Image Generation"
+    },
+    "arXiv:2511.09109": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.09109",
+      "identity_tokens": [
+        "arXiv:2511.09109"
+      ],
+      "reason": "RAG推論の各ステップを前方・後方の情報距離で評価し多目的強化学習で最適化するBi-RARであり、LLMの検索付き推論過程には関わるがサービングやデコード実行の機構ではなく学習型の推論手法のため関連は薄い。",
+      "first_checked_at": "2026-12-04T12:35:17+00:00",
+      "last_checked_at": "2026-12-04T12:35:17+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Thinking Forward and Backward: Multi-Objective Reinforcement Learning for Retrieval-Augmented Reasoning"
+    },
+    "arXiv:2512.00053": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.00053",
+      "identity_tokens": [
+        "arXiv:2512.00053"
+      ],
+      "reason": "Vortex GPGPUのTensor Core向けに混合精度の融合内積ユニットTen-FourをFPGA実装し低精度形式やMX形式を支えるハードウェアだが、対象は汎用深層学習加速でありLLM推論に特化した機構は要旨に示されないため関連は薄い。",
+      "first_checked_at": "2026-12-04T12:35:17+00:00",
+      "last_checked_at": "2026-12-04T12:35:17+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Ten-Four: An Open-Source Fused Dot Product Unit for Mixed-Precision GPGPU Tensor Cores"
+    },
+    "arXiv:2608.21621": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.21621",
+      "identity_tokens": [
+        "arXiv:2608.21621"
+      ],
+      "reason": "Raspberry Pi 5上のオンデバイスNLP推論でリクエスト複雑度に応じ小モデルから大モデルへ段階的に回すモデル選択機構だが、対象は汎用NLPタスクのモデル選択でありLLMサービング機構自体の提案ではない",
+      "first_checked_at": "2026-12-04T12:35:17+00:00",
+      "last_checked_at": "2026-12-04T12:35:17+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "FrugalSOT - Frugal Search Over the Models"
+    },
+    "arXiv:2605.06225": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.06225",
+      "identity_tokens": [
+        "arXiv:2605.06225"
+      ],
+      "reason": "テキスト由来のKVバンクを選定層だけに潜在空間へ注入してLLMの人格や行動を操舵する手法であり、KV操作の目的は制御であって推論効率やサービング改善ではない",
+      "first_checked_at": "2026-12-04T12:35:17+00:00",
+      "last_checked_at": "2026-12-04T12:35:17+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Memory Inception: Latent-Space KV Cache Manipulation for Steering LLMs"
+    },
+    "DOI:10.32996/jcsts.2025.7.4.39": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.32996/jcsts.2025.7.4.39",
+      "identity_tokens": [
+        "DOI:10.32996/jcsts.2025.7.4.39"
+      ],
+      "reason": "推薦システムからLLM配置へのAI基盤の変遷を概説しvLLMのPagedAttentionを紹介する実装ガイド的論考であり、新規のサービング機構の提案ではない",
+      "first_checked_at": "2026-12-04T12:35:17+00:00",
+      "last_checked_at": "2026-12-04T12:35:17+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Scaling AI Infrastructure: From Recommendation Engines to LLM Deployment with PagedAttention"
+    },
+    "DOI:10.1109/cvidl70130.2026.11637972": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/cvidl70130.2026.11637972",
+      "identity_tokens": [
+        "DOI:10.1109/cvidl70130.2026.11637972"
+      ],
+      "reason": "視覚言語ナビゲーション向けに軽量モデルの高頻度反応探索と大規模モデルの低頻度計画を非同期投機的デコードで分離するが、主目的はロボット航行応用である",
+      "first_checked_at": "2026-12-04T12:35:17+00:00",
+      "last_checked_at": "2026-12-04T12:35:17+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Asynchronous Speculative Decoding for Low-Latency Vision-Language Navigation"
+    },
+    "arXiv:2503.18076": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2503.18076",
+      "identity_tokens": [
+        "arXiv:2503.18076"
+      ],
+      "reason": "生成向け投機的デコードを分類タスクへ転用し、軽量ワーカー群の多数決が一致すれば高コストなジャッジモデルを省略する枠組みであり、対象は生成サービングではない",
+      "first_checked_at": "2026-12-04T12:35:17+00:00",
+      "last_checked_at": "2026-12-04T12:35:17+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Multi-Model Adaptation of Speculative Decoding for Classification"
+    },
+    "SemanticScholar:2e68a8dd652706bfc3d26b5449dd2350836db8be": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:2e68a8dd652706bfc3d26b5449dd2350836db8be",
+      "identity_tokens": [
+        "SemanticScholar:2e68a8dd652706bfc3d26b5449dd2350836db8be",
+        "https://www.semanticscholar.org/paper/2e68a8dd652706bfc3d26b5449dd2350836db8be"
+      ],
+      "reason": "表構造認識モデル向けに表の行規則性を利用する解析的投機的デコードで高速化するが、主目的は文書画像の表認識応用であり汎用LLMデコード機構ではない",
+      "first_checked_at": "2026-12-04T12:35:17+00:00",
+      "last_checked_at": "2026-12-04T12:35:17+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "PIX-TAB: Efficient PIXel-Precise TABle Structure Recognition Approach with Speculative Decoding and Region-Based Image Segmentation"
+    },
+    "DOI:10.1109/icmla58977.2023.00151": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icmla58977.2023.00151",
+      "identity_tokens": [
+        "DOI:10.1109/icmla58977.2023.00151"
+      ],
+      "reason": "注意機構をルーティングゲートに使う汎用深層MoEアーキテクチャMoEAttの学習と汎用データセット評価であり、LLM推論や推論時効率への貢献は要旨で確認できない",
+      "first_checked_at": "2026-12-04T12:35:17+00:00",
+      "last_checked_at": "2026-12-04T12:35:17+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MoEAtt: A Deep Mixture of Experts Model using Attention-based Routing Gate"
+    },
+    "DOI:10.1145/3770743.3807700": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3770743.3807700",
+      "identity_tokens": [
+        "DOI:10.1145/3770743.3807700"
+      ],
+      "reason": "入力難易度に応じた動的専門家ルーティングと乗算器なし量子化ルーターでMoE-ViTの専門家FFN計算と遅延をZCU102上で削減するが、対象はViTのエッジ推論でありLLMではない",
+      "first_checked_at": "2026-12-04T12:35:17+00:00",
+      "last_checked_at": "2026-12-04T12:35:17+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Late Breaking Results: Efficient MoE-ViT Gating on Edge Accelerator via Dynamic Expert Routing and Quantized Router"
+    },
+    "DOI:10.1016/j.eswa.2025.129297": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1016/j.eswa.2025.129297",
+      "identity_tokens": [
+        "DOI:10.1016/j.eswa.2025.129297"
+      ],
+      "reason": "RAG向けに弱いattention関連を用いて知識セグメンテーションを改善するWADSegで、検索側の分割手法としては関連するが、LLM推論サービングや生成高速化への直接貢献は要旨からは薄い。",
+      "first_checked_at": "2026-12-04T12:35:17+00:00",
+      "last_checked_at": "2026-12-04T12:35:17+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "WADSeg: Exploiting weak attention associations for enhanced knowledge segmentation in RAG"
+    },
+    "DOI:10.1016/j.ress.2026.112736": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1016/j.ress.2026.112736",
+      "identity_tokens": [
+        "DOI:10.1016/j.ress.2026.112736"
+      ],
+      "reason": "需要・供給の不確実性下でインテリジェントエッジサービスへ頑健に資源配分する最適化研究で、エッジ資源配分としては関連するが対象は汎用エッジサービスでLLM推論特化の機構ではない。",
+      "first_checked_at": "2026-12-04T12:35:17+00:00",
+      "last_checked_at": "2026-12-04T12:35:17+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Robust resource allocation for intelligent edge services under demand and supply uncertainties"
+    },
+    "DOI:10.1109/icicml63543.2024.10957997": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icicml63543.2024.10957997",
+      "identity_tokens": [
+        "DOI:10.1109/icicml63543.2024.10957997"
+      ],
+      "reason": "コンピューティングパワーネットワークにおけるCPU・GPU等の計算資源スケジューリング戦略を総説した研究で、資源利用や公平性は推論基盤と接点があるがLLMサービング固有の機構ではない。",
+      "first_checked_at": "2026-12-04T12:35:17+00:00",
+      "last_checked_at": "2026-12-04T12:35:17+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Research Progress on Computing Resource Scheduling in Computing Power Network"
+    },
+    "DOI:10.1109/rtss66672.2025.00037": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/rtss66672.2025.00037",
+      "identity_tokens": [
+        "DOI:10.1109/rtss66672.2025.00037"
+      ],
+      "reason": "TensorRTを用いる組み込みGPU上のDNN推論を対象に、DNNを小チャンクへ分割し固定優先度制限付きプリエンプティブスケジューリングでマルチタスク推論のタイミング予測可能性を高める枠組みであり、推論スケジューリング機構自体は関連するが対象はLLMではなくサイバーフィジカル向けDNN推論のため関連が薄い。",
+      "first_checked_at": "2026-12-04T12:35:19+00:00",
+      "last_checked_at": "2026-12-04T12:35:19+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Real-Time Multitasking of Deep Neural Networks With Nvidia Tensorrt"
+    },
+    "arXiv:2209.15427": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2209.15427",
+      "identity_tokens": [
+        "arXiv:2209.15427"
+      ],
+      "reason": "Caffeへ量子化16/8ビット整数と16ビット浮動小数点のデータ型を追加し混合精度実行でメモリ削減と推論高速化を図り、AlexNet向けMoE変種で推論速度を上げる研究であり、推論向け量子化・混合精度の機構は関連するが対象はCNN画像分類と汎用GPU上のCaffeでありLLM推論への直接貢献は確認できないため関連が薄い。",
+      "first_checked_at": "2026-12-04T12:35:19+00:00",
+      "last_checked_at": "2026-12-04T12:35:19+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Tuning of Mixture-of-Experts Mixed-Precision Neural Networks"
+    },
+    "arXiv:2402.13253": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2402.13253",
+      "identity_tokens": [
+        "arXiv:2402.13253"
+      ],
+      "reason": "英語・アラビア語バイリンガルの医療MoE LLMであるBiMediXの構築、BiMed1.3M指示データとアラビア語医療ベンチマークの整備が主内容であり、8倍高速な推論との主張はあるものの推論システム上の機構的貢献は要旨で確認できず、医療応用モデルのため関連が薄い。",
+      "first_checked_at": "2026-12-04T12:35:19+00:00",
+      "last_checked_at": "2026-12-04T12:35:19+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "BiMediX: Bilingual Medical Mixture of Experts LLM"
+    },
+    "arXiv:2506.09440": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2506.09440",
+      "identity_tokens": [
+        "arXiv:2506.09440"
+      ],
+      "reason": "ロシア語LLMファミリーGigaChatのアーキテクチャ・事前学習過程とベンチマーク評価を報告するモデルレポートであり、MoEアーキテクチャ採用はあるもののサービングやデコード等の推論システム機構への貢献は要旨で確認できないため関連が薄い。",
+      "first_checked_at": "2026-12-04T12:35:19+00:00",
+      "last_checked_at": "2026-12-04T12:35:19+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "GigaChat Family: Efficient Russian Language Modeling Through Mixture of Experts Architecture"
+    },
+    "DOI:10.1145/3643832.3661885": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3643832.3661885",
+      "identity_tokens": [
+        "DOI:10.1145/3643832.3661885"
+      ],
+      "reason": "CoActoはモバイル‐サーバ協調型の汎用DNN推論オフロード実行系で、細粒度なDNN表現とモバイル・ネットワーク・サーバ資源の並行実行をスケジューリングするが、対象はLLMではなく一般のDNNモデル分割である。",
+      "first_checked_at": "2026-12-04T12:35:19+00:00",
+      "last_checked_at": "2026-12-04T12:35:19+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "CoActo: CoActive Neural Network Inference Offloading with Fine-grained and Concurrent Execution"
+    },
+    "arXiv:2604.21399": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.21399",
+      "identity_tokens": [
+        "arXiv:2604.21399"
+      ],
+      "reason": "WiFiオフロード網におけるLLM推論のタスク分解・計画フレームワークで、サブタスクの難易度と出力長を推定して割当てをスケジューリングするが、無線網側のシミュレーション評価が中心でサービング実装への直接貢献は限定的である。",
+      "first_checked_at": "2026-12-04T12:35:19+00:00",
+      "last_checked_at": "2026-12-04T12:35:19+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Task Decomposition and Planning Framework for Efficient LLM Inference in AI-Enabled WiFi-Offload Networks"
+    },
+    "DOI:10.1109/access.2024.3384233": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/access.2024.3384233",
+      "identity_tokens": [
+        "DOI:10.1109/access.2024.3384233"
+      ],
+      "reason": "適応的深さネットワークとフィードバック制御で目標遅延に合わせて深さを変えるQoS対応推論加速器だが、対象は汎用DNNでありLLMサービング固有の機構ではない。",
+      "first_checked_at": "2026-12-04T12:35:19+00:00",
+      "last_checked_at": "2026-12-04T12:35:19+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "QoS-Aware Inference Acceleration Using Adaptive Depth Neural Networks"
+    },
+    "arXiv:2611.20454": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.20454",
+      "identity_tokens": [
+        "arXiv:2611.20454"
+      ],
+      "reason": "潜在マルチエージェント間で受け渡されるKVキャッシュ・テンソルへ脆弱な透かしを埋め込み改ざん検出と層単位の位置特定を行うKVMARKで、KVキャッシュを扱うものの目的は完全性検証・セキュリティであり推論性能やサービング機構ではない。",
+      "first_checked_at": "2026-12-04T12:35:19+00:00",
+      "last_checked_at": "2026-12-04T12:35:19+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "KVMARK: Fragile Watermarking for KV-Cache Integrity in Latent Multi-Agent Systems"
+    },
+    "DOI:10.1142/s021800142640015x": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1142/s021800142640015x",
+      "identity_tokens": [
+        "DOI:10.1142/s021800142640015x"
+      ],
+      "reason": "英語教育AIデータセンタ向けに飢餓回避スケジューリングと断片化解消でGPU割当てを最適化するが、学習ジョブと推論サービスが混在する汎用GPUスケジューリングであり、LLMサービング固有の対象ではない。",
+      "first_checked_at": "2026-12-04T12:35:19+00:00",
+      "last_checked_at": "2026-12-04T12:35:19+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "GPU Scheduling Optimization for Distributed Deep Learning: Addressing Blocking and Fragmentation in English Teaching AI Scenarios"
+    },
+    "arXiv:2306.09552": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2306.09552",
+      "identity_tokens": [
+        "arXiv:2306.09552"
+      ],
+      "reason": "スパース・圧縮ニューラルネット向け推論エンジンEIE（ISCA'16）の回顧論文で、プルーニングと4ビット重み共有による加速の経緯と展望を述べるもので、新規のLLM推論機構の提案ではない。",
+      "first_checked_at": "2026-12-04T12:35:19+00:00",
+      "last_checked_at": "2026-12-04T12:35:19+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Retrospective: EIE: Efficient Inference Engine on Sparse and Compressed Neural Network"
+    },
+    "DOI:10.1109/hcs55958.2022.9895617": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/hcs55958.2022.9895617",
+      "identity_tokens": [
+        "DOI:10.1109/hcs55958.2022.9895617"
+      ],
+      "reason": "NIC内にテンソルアクセラレータを統合しCPU干渉なしの深層学習推論サービング（DLIS）を狙うVTA-NICだが、評価対象はResNet-18等の汎用DLモデルでLLM推論ではない。",
+      "first_checked_at": "2026-12-04T12:35:19+00:00",
+      "last_checked_at": "2026-12-04T12:35:19+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "VTA-NIC: Deep Learning Inference Serving in Network Interface Cards"
+    },
+    "DOI:10.1109/icsme67971.2026.00034": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icsme67971.2026.00034",
+      "identity_tokens": [
+        "DOI:10.1109/icsme67971.2026.00034"
+      ],
+      "reason": "コード補完向けに共有エキスパートと言語別エキスパートを持つスパースMoEアーキテクチャCoCoMoEを大規模コードモデルへ適用しFLOPsと推論遅延を削減するが、主眼はコード補完モデルのアーキテクチャ設計である。",
+      "first_checked_at": "2026-12-04T12:35:19+00:00",
+      "last_checked_at": "2026-12-04T12:35:19+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "CoCoMoE: Towards Efficient Code Completion with Sparse Mixture-of-Experts Architectures"
+    },
+    "arXiv:2611.08741": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.08741",
+      "identity_tokens": [
+        "arXiv:2611.08741"
+      ],
+      "reason": "浅い専門家と学習された停止機構で前方計算の深さを動的に変え、再学習なしに推論コストを調整できるLLMアーキテクチャAlterNetだが、初期ベンチマーク段階の提案である",
+      "first_checked_at": "2026-12-04T12:35:20+00:00",
+      "last_checked_at": "2026-12-04T12:35:20+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "AlterNet: Adaptive-Depth Mixture-of-Experts with Learned Halting for Elastic Inference"
+    },
+    "DOI:10.3390/s26020356": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.3390/s26020356",
+      "identity_tokens": [
+        "DOI:10.3390/s26020356"
+      ],
+      "reason": "IoT侵入検知向けに微調整BERTの埋め込みを協調オフロードするSEEDを提案するが、主目的はセキュリティ検知応用でありLLMサービングのオフロード機構ではない",
+      "first_checked_at": "2026-12-04T12:35:20+00:00",
+      "last_checked_at": "2026-12-04T12:35:20+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "From Edge Transformer to IoT Decisions: Offloaded Embeddings for Lightweight Intrusion Detection"
     }
   }
 }

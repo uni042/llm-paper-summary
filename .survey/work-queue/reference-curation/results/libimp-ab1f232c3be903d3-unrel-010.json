@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ab1f232c3be903d3-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2402.13412",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2402.13412",
+    "identity_tokens": [
+      "arXiv:2402.13412"
+    ],
+    "reason": "物理情報付きハード制約を課すニューラルPDEソルバーの学習が対象で、領域分解した各サブ領域をMoEの専門家が微分可能最適化で解くスケーリング手法であり、物理シミュレーション学習の手法であってLLM推論システムではないため対象外。",
+    "first_checked_at": "2026-12-04T12:35:19+00:00",
+    "last_checked_at": "2026-12-04T12:35:19+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Scaling physics-informed hard constraints with mixture-of-experts"
+  },
+  "processed_at": "2026-12-04T12:35:19+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ab1f232c3be9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

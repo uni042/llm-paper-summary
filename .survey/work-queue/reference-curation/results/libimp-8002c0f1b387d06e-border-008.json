@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8002c0f1b387d06e-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1016/j.ress.2026.112736",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1016/j.ress.2026.112736",
+    "identity_tokens": [
+      "DOI:10.1016/j.ress.2026.112736"
+    ],
+    "reason": "需要・供給の不確実性下でインテリジェントエッジサービスへ頑健に資源配分する最適化研究で、エッジ資源配分としては関連するが対象は汎用エッジサービスでLLM推論特化の機構ではない。",
+    "first_checked_at": "2026-12-04T12:35:17+00:00",
+    "last_checked_at": "2026-12-04T12:35:17+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Robust resource allocation for intelligent edge services under demand and supply uncertainties"
+  },
+  "processed_at": "2026-12-04T12:35:17+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8002c0f1b387",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

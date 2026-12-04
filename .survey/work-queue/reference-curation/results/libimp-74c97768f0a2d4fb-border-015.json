@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-74c97768f0a2d4fb-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2510.10489",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2510.10489",
+    "identity_tokens": [
+      "arXiv:2510.10489"
+    ],
+    "reason": "画像生成Transformer向けにヘッド別適応型RoPE（HARoPE）で回転周波数の配分を学習可能化する提案であり、RoPE自体はLLMの注意機構と共通するが目的は画像生成の空間表現改善で推論効率化ではないため関連は薄い。",
+    "first_checked_at": "2026-12-04T12:35:17+00:00",
+    "last_checked_at": "2026-12-04T12:35:17+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Head-wise Adaptive Rotary Positional Encoding for Fine-Grained Image Generation"
+  },
+  "processed_at": "2026-12-04T12:35:17+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-74c97768f0a2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

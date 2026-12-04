@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ab1f232c3be903d3-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2606.08535",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2606.08535",
+    "identity_tokens": [
+      "arXiv:2606.08535"
+    ],
+    "reason": "リモートセンシング単一画像超解像が対象で、N-Gram Context InjectionとMoE型FFNによる軽量TransformerでFLOPs削減とテクスチャ連続性を狙う画像復元モデルの提案であり、LLM推論システムへの貢献ではないため対象外。",
+    "first_checked_at": "2026-12-04T12:35:19+00:00",
+    "last_checked_at": "2026-12-04T12:35:19+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "NGram-MoSE: Efficient Remote Sensing Super-Resolution via N-Gram Context and Mixture-of-Experts"
+  },
+  "processed_at": "2026-12-04T12:35:19+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ab1f232c3be9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

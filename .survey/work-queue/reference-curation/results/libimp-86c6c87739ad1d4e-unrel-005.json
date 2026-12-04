@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-86c6c87739ad1d4e-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/dac63849.2025.11133374",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/dac63849.2025.11133374",
+    "identity_tokens": [
+      "DOI:10.1109/dac63849.2025.11133374"
+    ],
+    "reason": "高密度不揮発FPGA向けの配置可能性を意識したパッキング手法で、タイトル自体がFPGA物理設計を明示しておりLLM推論システムの対象外である。",
+    "first_checked_at": "2026-12-04T12:35:18+00:00",
+    "last_checked_at": "2026-12-04T12:35:18+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Routability-aware Packing for High-density Nonvolatile FPGAs"
+  },
+  "processed_at": "2026-12-04T12:35:18+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-86c6c87739ad",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
