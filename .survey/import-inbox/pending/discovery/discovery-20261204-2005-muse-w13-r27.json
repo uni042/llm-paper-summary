@@ -1,0 +1,234 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261204-w13-r27",
+ "reference_main_sha": "53a7be4a8ac03245b11d98fb5fc130d71439ec5c",
+ "record_count": 14,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2506.15156",
+   "identity_tokens": [
+    "arXiv:2506.15156",
+    "https://arxiv.org/abs/2506.15156"
+   ],
+   "title": "Emergence of Primacy and Recency Effect in Mamba: A Mechanistic Point of View",
+   "reason": "Mamba型状態空間言語モデルの初頭・新近効果を機構的に分析し、記憶を担うチャネルやデルタ変調再帰を特定しているが、推論高速化やサービングへの直接の技術提案ではなく解釈可能性の知見に留まるためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2506.15156",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:05:00+09:00",
+   "last_checked_at": "2026-12-04T20:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 471
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2507.05387",
+   "identity_tokens": [
+    "arXiv:2507.05387",
+    "https://arxiv.org/abs/2507.05387"
+   ],
+   "title": "The Generalization Ridge: Information Flow in Natural Language Generation",
+   "reason": "Transformerの層ごとの予測情報量と汎化の関係を情報理論的に分析する研究であり、推論・デコード・サービングの効率や機構への技術的貢献はabstractに示されていない。",
+   "source_url": "https://arxiv.org/abs/2507.05387",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:05:00+09:00",
+   "last_checked_at": "2026-12-04T20:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 472
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2507.12771",
+   "identity_tokens": [
+    "arXiv:2507.12771",
+    "https://arxiv.org/abs/2507.12771"
+   ],
+   "title": "Local Representative Token Guided Merging for Text-to-Image Generation",
+   "reason": "拡散モデルの注意におけるトークンマージで計算量削減を狙うが、対象はテキスト画像生成であり、推論時間はベースライン同等で主成果はFID等の画質改善であるため、LLM推論への貢献は間接的でborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2507.12771",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:05:00+09:00",
+   "last_checked_at": "2026-12-04T20:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 473
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2508.00454",
+   "identity_tokens": [
+    "arXiv:2508.00454",
+    "https://arxiv.org/abs/2508.00454"
+   ],
+   "title": "Learning an Efficient Multi-Turn Dialogue Evaluator from Multiple Judges",
+   "reason": "複数LLMジャッジの選好知識を単一モデルへ集約し対話評価の推論コストを大幅に下げるが、対象は評価器という特定用途の蒸留であり、汎用的なLLM推論システムの機構ではないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2508.00454",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:05:00+09:00",
+   "last_checked_at": "2026-12-04T20:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 474
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2508.10019",
+   "identity_tokens": [
+    "arXiv:2508.10019",
+    "https://arxiv.org/abs/2508.10019"
+   ],
+   "title": "Decoupling Understanding from Reasoning via Problem Space Mapping for Small-scale Model Reasoning",
+   "reason": "小規模言語モデルの推論能力を、問題空間への写像と反復学習による訓練フレームワークで高める研究であり、推論時の計算・メモリ・サービング機構への貢献ではない。",
+   "source_url": "https://arxiv.org/abs/2508.10019",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:05:00+09:00",
+   "last_checked_at": "2026-12-04T20:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 476
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2509.00079",
+   "identity_tokens": [
+    "arXiv:2509.00079",
+    "https://arxiv.org/abs/2509.00079"
+   ],
+   "title": "Entropy-Guided Loop: Achieving Reasoning through Uncertainty-Aware Generation",
+   "reason": "トークンレベルのエントロピー等の不確実性指標で再生成をトリガーするテスト時推論ループを提案し、小規模モデルで推論モデルの品質の約95%を約3分の1のコストで達成するなど、生成時のコストと品質を制御する推論手法として具体的な貢献が確認できる。",
+   "source_url": "https://arxiv.org/abs/2509.00079",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:05:00+09:00",
+   "last_checked_at": "2026-12-04T20:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 477
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2509.24318",
+   "identity_tokens": [
+    "arXiv:2509.24318",
+    "https://arxiv.org/abs/2509.24318"
+   ],
+   "title": "Similarity-Aware Selective State-Space Modeling for Semantic Correspondence",
+   "reason": "選択的状態空間モデルで4次元相関マップを効率化する画像間の意味対応付け手法であり、対象はコンピュータビジョン課題でLLM推論への直接貢献はない。",
+   "source_url": "https://arxiv.org/abs/2509.24318",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:05:00+09:00",
+   "last_checked_at": "2026-12-04T20:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 479
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2511.19947",
+   "identity_tokens": [
+    "arXiv:2511.19947",
+    "https://arxiv.org/abs/2511.19947"
+   ],
+   "title": "Towards Edge General Intelligence: Knowledge Distillation for Mobile Agentic AI",
+   "reason": "モバイルエッジ向けエージェントAIへの知識蒸留の適用を概説するサーベイで、オンデバイス推論やモデル圧縮と関連するが、無線通信向け蒸留が中心の総説であり具体的な推論システムの新規機構は示されないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2511.19947",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:05:00+09:00",
+   "last_checked_at": "2026-12-04T20:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 485
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2512.11503",
+   "identity_tokens": [
+    "arXiv:2512.11503",
+    "https://arxiv.org/abs/2512.11503"
+   ],
+   "title": "TSkel-Mamba: Temporal Dynamic Modeling via State Space Model for Human Skeleton-based Action Recognition",
+   "reason": "状態空間モデルとTransformerを組み合わせた骨格ベース行動認識の手法であり、対象は動画像の行動分類でLLM推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2512.11503",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:05:00+09:00",
+   "last_checked_at": "2026-12-04T20:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 487
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2603.21002",
+   "identity_tokens": [
+    "arXiv:2603.21002",
+    "https://arxiv.org/abs/2603.21002"
+   ],
+   "title": "SURF: Signature-Retained Fast Video Generation",
+   "reason": "低解像度プレビューとアップスケール用Refinerにより動画生成を12.5倍高速化する推論加速フレームワークだが、対象はWan2.1等の動画拡散モデルでありLLM推論ではないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2603.21002",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:05:00+09:00",
+   "last_checked_at": "2026-12-04T20:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 488
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1101/2024.09.28.615626",
+   "identity_tokens": [
+    "DOI:10.1101/2024.09.28.615626",
+    "https://doi.org/10.1101/2024.09.28.615626"
+   ],
+   "title": "FragLlama: Next-fragment prediction for molecular design",
+   "reason": "Llamaアーキテクチャを分子フラグメント予測へ転用した創薬向け分子設計モデルであり、LLMの推論機構ではなくドメイン応用である。",
+   "source_url": "https://doi.org/10.1101/2024.09.28.615626",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:05:00+09:00",
+   "last_checked_at": "2026-12-04T20:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 495
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ACCESS.2026.3716684",
+   "identity_tokens": [
+    "DOI:10.1109/ACCESS.2026.3716684",
+    "https://doi.org/10.1109/ACCESS.2026.3716684"
+   ],
+   "title": "SLM-A*: Compact Language-Guided Autonomous Agentic Planner for Risk-Aware Multi-UAV Path Planning",
+   "reason": "小型言語モデルをQLoRAで適応し複数UAVの経路計画を行う応用研究であり、量子化は既存手法の利用に留まりLLM推論システムへの技術的貢献はない。",
+   "source_url": "https://doi.org/10.1109/ACCESS.2026.3716684",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:05:00+09:00",
+   "last_checked_at": "2026-12-04T20:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 496
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/AIIM64537.2024.10934336",
+   "identity_tokens": [
+    "DOI:10.1109/AIIM64537.2024.10934336",
+    "https://doi.org/10.1109/AIIM64537.2024.10934336"
+   ],
+   "title": "MCodec: A Codec Architecture integrated Mamba for Speech Enhancement",
+   "reason": "Mambaを組み込んだ音声強調用コーデックアーキテクチャであり、対象は音声信号処理であってLLM推論への貢献はない。",
+   "source_url": "https://doi.org/10.1109/AIIM64537.2024.10934336",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:05:00+09:00",
+   "last_checked_at": "2026-12-04T20:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 497
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/BCI65088.2025.10931412",
+   "identity_tokens": [
+    "DOI:10.1109/BCI65088.2025.10931412",
+    "https://doi.org/10.1109/BCI65088.2025.10931412"
+   ],
+   "title": "Energy-Guided Topology Mamba for EEG-Based BCI",
+   "reason": "EEG信号のBCI向けにエネルギー誘導トポロジーをMambaへ導入する生体信号処理研究であり、LLM推論システムとは無関係である。",
+   "source_url": "https://doi.org/10.1109/BCI65088.2025.10931412",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-04T20:05:00+09:00",
+   "last_checked_at": "2026-12-04T20:05:00+09:00",
+   "linked_from": "worklist",
+   "worklist_rank": 498
+  }
+ ]
+}
