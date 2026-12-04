@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f1a6de509045e259-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:9c47b196bd72868f71b1dee959bb40a4c9efcbdb",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:9c47b196bd72868f71b1dee959bb40a4c9efcbdb",
+    "identity_tokens": [
+      "SemanticScholar:9c47b196bd72868f71b1dee959bb40a4c9efcbdb",
+      "https://www.semanticscholar.org/paper/9c47b196bd72868f71b1dee959bb40a4c9efcbdb"
+    ],
+    "reason": "Prefix-Tuningを注意ヘッドの外へ分離して現代LLMへのパラメータ効率的適応を回復させるPrefix-Tuning+の提案であり、対象は微調整の適応性能であって、推論時の接頭辞処理やKVキャッシュの効率化ではない。",
+    "first_checked_at": "2026-12-04T04:06:32+00:00",
+    "last_checked_at": "2026-12-04T04:06:32+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Prefix-Tuning+: Modernizing Prefix-Tuning through Attention Independent Prefix Data"
+  },
+  "processed_at": "2026-12-04T04:06:32+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f1a6de509045",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

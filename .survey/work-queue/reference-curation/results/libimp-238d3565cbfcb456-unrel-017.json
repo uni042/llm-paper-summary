@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-238d3565cbfcb456-unrel-017",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2210.06184",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2210.06184",
+    "identity_tokens": [
+      "arXiv:2210.06184"
+    ],
+    "reason": "画像を重み行列とみなす高速重みペインタは、シナプス学習規則の逐次適用で画像を生成し学習規則の可視化を狙う生成モデルの研究であり、性能も専用生成器に劣る段階でLLM推論の効率化とは無関係である。",
+    "first_checked_at": "2026-12-04T04:06:29+00:00",
+    "last_checked_at": "2026-12-04T04:06:29+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Images as Weight Matrices: Sequential Image Generation Through Synaptic Learning Rules"
+  },
+  "processed_at": "2026-12-04T04:06:29+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-238d3565cbfc",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

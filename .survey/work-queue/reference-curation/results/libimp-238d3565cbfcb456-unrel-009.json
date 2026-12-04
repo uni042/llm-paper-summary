@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-238d3565cbfcb456-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2504.07099",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2504.07099",
+    "identity_tokens": [
+      "arXiv:2504.07099"
+    ],
+    "reason": "周波数領域の時系列解析サーベイは、スペクトル変換時の因果性保持や不確実性定量化などの課題とベンチマークを100件超の研究から整理する総説であり、LLM推論システムの技術提案ではない。",
+    "first_checked_at": "2026-12-04T04:06:29+00:00",
+    "last_checked_at": "2026-12-04T04:06:29+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Time Series Analysis in Frequency Domain: A Survey of Open Challenges, Opportunities and Benchmarks"
+  },
+  "processed_at": "2026-12-04T04:06:29+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-238d3565cbfc",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

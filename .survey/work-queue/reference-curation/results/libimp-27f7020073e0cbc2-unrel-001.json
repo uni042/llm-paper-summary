@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-27f7020073e0cbc2-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.07167",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.07167",
+    "identity_tokens": [
+      "arXiv:2510.07167"
+    ],
+    "reason": "特許の階層テキスト分類をLLMの段階的推論として定式化し冷間開始と強化学習で訓練するRHCであり、分類応用の精度と説明可能性が主題で推論システムではない。",
+    "first_checked_at": "2026-12-04T04:06:29+00:00",
+    "last_checked_at": "2026-12-04T04:06:29+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Reasoning for Hierarchical Text Classification: The Case of Patents"
+  },
+  "processed_at": "2026-12-04T04:06:29+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-27f7020073e0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

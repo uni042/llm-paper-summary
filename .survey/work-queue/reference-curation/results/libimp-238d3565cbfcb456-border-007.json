@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-238d3565cbfcb456-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2308.02582",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2308.02582",
+    "identity_tokens": [
+      "arXiv:2308.02582"
+    ],
+    "reason": "Text-to-SQL向けの適応・分解プロンプティングは、テスト時のfew-shot検索を避けて固定の汎用プロンプトをオフライン合成することで推論時の検索コストを回避するが、主目的はドメイン汎化精度であり推論量の定量評価はないため貢献は間接的である。",
+    "first_checked_at": "2026-12-04T04:06:29+00:00",
+    "last_checked_at": "2026-12-04T04:06:29+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Adapt and Decompose: Efficient Generalization of Text-to-SQL via Domain Adapted Least-To-Most Prompting"
+  },
+  "processed_at": "2026-12-04T04:06:29+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-238d3565cbfc",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

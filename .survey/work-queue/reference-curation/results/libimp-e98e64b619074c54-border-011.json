@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e98e64b619074c54-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2507.09924",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2507.09924",
+    "identity_tokens": [
+      "arXiv:2507.09924"
+    ],
+    "reason": "LoRA専門家の動的拡張で生成検索索引の更新コストとパラメータ増加を抑えるが、主目的は検索コーパス更新であり推論サービングへの貢献は間接的である。",
+    "first_checked_at": "2026-12-04T04:06:32+00:00",
+    "last_checked_at": "2026-12-04T04:06:32+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "MixLoRA-DSI: Dynamically Expandable Mixture-of-LoRA Experts for Rehearsal-Free Generative Retrieval over Dynamic Corpora"
+  },
+  "processed_at": "2026-12-04T04:06:32+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e98e64b61907",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

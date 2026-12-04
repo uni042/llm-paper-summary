@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-dd8eaf8c86633acc-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2501.13567",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2501.13567",
+    "identity_tokens": [
+      "arXiv:2501.13567"
+    ],
+    "reason": "K-COMPは医療QA向けに検索文書へ知識を注入しながら自己回帰的に圧縮し読解モデルの入力トークンを減らす文脈圧縮だが、主目的は回答精度と幻覚抑制であり推論コスト削減の検証は中心ではない",
+    "first_checked_at": "2026-12-04T04:06:32+00:00",
+    "last_checked_at": "2026-12-04T04:06:32+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "K-COMP: Retrieval-Augmented Medical Domain Question Answering With Knowledge-Injected Compressor"
+  },
+  "processed_at": "2026-12-04T04:06:32+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-dd8eaf8c8663",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

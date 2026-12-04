@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-40cb3714d2fc2212-border-019",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2509.26011",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2509.26011",
+    "identity_tokens": [
+      "arXiv:2509.26011"
+    ],
+    "reason": "検索拡張生成の応答を文脈忠実度で判定する文脈型報酬モデルの構築であり、RAG構成要素には関わるが生成推論自体の高速化や資源削減への貢献は薄い。",
+    "first_checked_at": "2026-12-04T04:06:30+00:00",
+    "last_checked_at": "2026-12-04T04:06:30+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "RAGferee: Building Contextual Reward Models for Retrieval-Augmented Generation"
+  },
+  "processed_at": "2026-12-04T04:06:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-40cb3714d2fc",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

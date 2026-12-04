@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f1a6de509045e259-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1007/s00521-025-10975-3",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1007/s00521-025-10975-3",
+    "identity_tokens": [
+      "DOI:10.1007/s00521-025-10975-3"
+    ],
+    "reason": "LoRAによるパラメータ効率的微調整でデコーダ型モデルの機械読解（MRC-LLaMA）の精度を上げる研究で、量子化による資源制約デバイスへの展開検討は付随的であり、主目的は読解タスクの性能向上で推論機構の貢献は薄い。",
+    "first_checked_at": "2026-12-04T04:06:32+00:00",
+    "last_checked_at": "2026-12-04T04:06:32+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Enhancing text understanding of decoder-based model by leveraging parameter-efficient fine-tuning method"
+  },
+  "processed_at": "2026-12-04T04:06:32+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f1a6de509045",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

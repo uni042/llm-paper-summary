@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f1a6de509045e259-unrel-017",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:a0d8cbf0562b87afd345de20fffa6710de06c8ce",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:a0d8cbf0562b87afd345de20fffa6710de06c8ce",
+    "identity_tokens": [
+      "SemanticScholar:a0d8cbf0562b87afd345de20fffa6710de06c8ce",
+      "https://www.semanticscholar.org/paper/a0d8cbf0562b87afd345de20fffa6710de06c8ce"
+    ],
+    "reason": "完全公開の言語モデルOLMo 2の学習レシピ・データ混合・指示調整と能力評価を報告するモデルリリース論文であり、per-token効率も学習側の改善で、推論サービングやデコードの機構は扱われていない。",
+    "first_checked_at": "2026-12-04T04:06:33+00:00",
+    "last_checked_at": "2026-12-04T04:06:33+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "2 OLMo 2 Furious (COLM’s Version)"
+  },
+  "processed_at": "2026-12-04T04:06:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f1a6de509045",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

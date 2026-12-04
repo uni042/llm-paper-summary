@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f1a6de509045e259-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1007/978-3-030-92638-0_19",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1007/978-3-030-92638-0_19",
+    "identity_tokens": [
+      "DOI:10.1007/978-3-030-92638-0_19"
+    ],
+    "reason": "Earth Mover's Distanceによる多層自己蒸留でBERTを圧縮し2〜12倍高速な軽量学生モデルを得る手法であり、推論向け圧縮としての関連はあるが、機構は学習時の蒸留であり対象もBERT級モデルのタスク適応でサービング技術ではない。",
+    "first_checked_at": "2026-12-04T04:06:32+00:00",
+    "last_checked_at": "2026-12-04T04:06:32+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "MS-BERT: A Multi-layer Self-distillation Approach for BERT Compression Based on Earth Mover's Distance"
+  },
+  "processed_at": "2026-12-04T04:06:32+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f1a6de509045",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e98e64b619074c54-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.18653/v1/2024.emnlp-industry.116",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.18653/v1/2024.emnlp-industry.116",
+    "identity_tokens": [
+      "DOI:10.18653/v1/2024.emnlp-industry.116"
+    ],
+    "reason": "ローカルDBとWeb検索を組み合わせた生成QAの実運用検索システムで、ランク付けによる検索有効性向上が中心でありLLM推論自体の高速化機構は示されていない。",
+    "first_checked_at": "2026-12-04T04:06:32+00:00",
+    "last_checked_at": "2026-12-04T04:06:32+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Efficient Answer Retrieval System (EARS): Combining Local DB Search and Web Search for Generative QA"
+  },
+  "processed_at": "2026-12-04T04:06:32+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e98e64b61907",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
