@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c246df01b46a36f4-border-018",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2509.22951",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2509.22951",
+    "identity_tokens": [
+      "arXiv:2509.22951"
+    ],
+    "reason": "大規模MoEの量子化圧縮QMoEを、H100級サーバではなく統一メモリ4〜8GBのiPhone等のモバイル環境へ適用する構想を論じるTiny-QMoEだが、要旨は先行研究の紹介と制約の列挙が中心で、自身の圧縮機構や評価結果が具体的に示されないためborderlineとする。",
+    "first_checked_at": "2026-12-04T12:53:13+00:00",
+    "last_checked_at": "2026-12-04T12:53:13+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Tiny-QMoE"
+  },
+  "processed_at": "2026-12-04T12:53:13+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c246df01b46a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

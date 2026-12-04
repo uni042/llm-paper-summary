@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c246df01b46a36f4-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2503.00714",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2503.00714",
+    "identity_tokens": [
+      "arXiv:2503.00714"
+    ],
+    "reason": "主LLMが推論している間に小型補助LLMがデータベースを投機的に準備するWonderシステムで、クエリ形状予測による事前コンパイルやキャッシュ温めでSQL実行時間を最大31.8%削減するが、投機対象はDB側の作業でありLLMの投機的デコードやサービング自体への貢献ではないためborderlineとする。",
+    "first_checked_at": "2026-12-04T12:53:13+00:00",
+    "last_checked_at": "2026-12-04T12:53:13+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Speculative Ad-hoc Querying"
+  },
+  "processed_at": "2026-12-04T12:53:13+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c246df01b46a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

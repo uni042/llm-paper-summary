@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c246df01b46a36f4-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2509.03426",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2509.03426",
+    "identity_tokens": [
+      "arXiv:2509.03426"
+    ],
+    "reason": "密な動画キャプション生成向けに転移状態を持つ状態空間モデルでSSMを時間方向へ拡張し、オンライン生成と7分の1のFLOPsを示すが、対象は動画理解タスクのモデル改良でありLLM推論サービングの機構ではないため対象外。",
+    "first_checked_at": "2026-12-04T12:53:14+00:00",
+    "last_checked_at": "2026-12-04T12:53:14+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Time-Scaling State-Space Models for Dense Video Captioning"
+  },
+  "processed_at": "2026-12-04T12:53:14+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c246df01b46a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c610429c5b8237db-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.22075",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.22075",
+    "identity_tokens": [
+      "arXiv:2510.22075"
+    ],
+    "reason": "実世界のコード修復を対象とするエージェント強化学習がタイトル自体に明示され、推論サービングやデコード等の技術要素を含まない学習・応用研究のため対象外。",
+    "first_checked_at": "2026-12-04T12:53:14+00:00",
+    "last_checked_at": "2026-12-04T12:53:14+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Agentic Reinforcement Learning for Real-World Code Repair"
+  },
+  "processed_at": "2026-12-04T12:53:14+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c610429c5b82",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

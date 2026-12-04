@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-04T12:39:48+00:00",
-  "record_count": 12917,
+  "updated_at": "2026-12-04T12:53:14+00:00",
+  "record_count": 12949,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -209094,6 +209094,716 @@
       ],
       "borderline_recheck_count": 0,
       "title": "M O E: L EVERAGING U NSAFE D ATA TO T RAIN"
+    },
+    "DOI:10.1007/s11554-025-01670-6": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1007/s11554-025-01670-6",
+      "identity_tokens": [
+        "DOI:10.1007/s11554-025-01670-6"
+      ],
+      "reason": "モバイル端末上の汎用DNN推論を対象に、NPUの精度低下を補うNPU–GPU協調スケジューリングを提案するが、LLM推論に特化した機構ではなく対象は一般DNNのオンデバイス実行に留まるため保留寄り。",
+      "first_checked_at": "2026-12-04T12:53:11+00:00",
+      "last_checked_at": "2026-12-04T12:53:11+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Efficient NPU–GPU scheduling for real-time deep learning inference on mobile devices"
+    },
+    "arXiv:2610.34582": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.34582",
+      "identity_tokens": [
+        "arXiv:2610.34582"
+      ],
+      "reason": "数百〜数千ドルで学習した小規模スパースMoEモデル族HobbyLMが主題で、ラップトップCPU向けのRust推論エンジン実装も含むものの、主貢献はモデル学習とアーキテクチャ選定であり推論システムへの寄与は付随的なため保留寄り。",
+      "first_checked_at": "2026-12-04T12:53:11+00:00",
+      "last_checked_at": "2026-12-04T12:53:11+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "HobbyLM: A Sparse Mixture-of-Experts Model Family on a Hobby Budget"
+    },
+    "arXiv:2505.08719": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.08719",
+      "identity_tokens": [
+        "arXiv:2505.08719"
+      ],
+      "reason": "クラウドLLMのプライバシーと帯域制約に対し、ローカルSLMと協調するプライバシー配慮型ワイヤレス協調MoE枠組みPWC-MoEを提案するが、主眼は無線通信とプライバシーであり推論配置やサービング機構の具体性が薄いため保留寄り。",
+      "first_checked_at": "2026-12-04T12:53:11+00:00",
+      "last_checked_at": "2026-12-04T12:53:11+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "PWC-MoE: Privacy-Aware Wireless Collaborative Mixture of Experts"
+    },
+    "DOI:10.1109/isscc49663.2026.11409294": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/isscc49663.2026.11409294",
+      "identity_tokens": [
+        "DOI:10.1109/isscc49663.2026.11409294"
+      ],
+      "reason": "3nmプロセスの生成拡散アクセラレータMADiCとしてメモリ階層と演算子並列性をハードウェア–コンパイラ協調最適化するチップだが、対象はエッジでの拡散画像編集でありLLM推論アクセラレータではないため保留寄り。",
+      "first_checked_at": "2026-12-04T12:53:11+00:00",
+      "last_checked_at": "2026-12-04T12:53:11+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MADiC: A 3nm 7.4TOPS/mm2, 17.4TOPS/W Generative Diffusion Accelerator Enabled by Hardware-Compiler Co-Optimization of Memory Hierarchy and Operator Parallelism"
+    },
+    "arXiv:2510.05367": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.05367",
+      "identity_tokens": [
+        "arXiv:2510.05367"
+      ],
+      "reason": "拡散モデルによる動画生成推論を対象に、符号化・ノイズ除去・復号の段階別にキャッシュ由来のメモリ急増を抑えるLightCacheを提案するが、対象は動画生成でありLLM推論のキャッシュ機構ではないため保留寄り。",
+      "first_checked_at": "2026-12-04T12:53:11+00:00",
+      "last_checked_at": "2026-12-04T12:53:11+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LightCache: Memory-Efficient, Training-Free Acceleration for Video Generation"
+    },
+    "SemanticScholar:dc98e9c1ddea77a14dcbf6cc06b5dce7192b8679": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:dc98e9c1ddea77a14dcbf6cc06b5dce7192b8679",
+      "identity_tokens": [
+        "SemanticScholar:dc98e9c1ddea77a14dcbf6cc06b5dce7192b8679",
+        "https://www.semanticscholar.org/paper/dc98e9c1ddea77a14dcbf6cc06b5dce7192b8679"
+      ],
+      "reason": "多数モダリティ基盤モデル向けに時間依存でMoEルーティングを誘導するMERGEであり、MoE機構だが医療・センサー応用のモデル学習が主目的でLLM推論基盤ではない。",
+      "first_checked_at": "2026-12-04T12:53:11+00:00",
+      "last_checked_at": "2026-12-04T12:53:11+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "M ASSIVELY M ULTIMODAL F OUNDATION M ODELS : A F RAMEWORK FOR C APTURING D EPENDENCIES WITH S PECIALIZED M IXTURE - OF -E XPERTS"
+    },
+    "arXiv:2510.26008": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.26008",
+      "identity_tokens": [
+        "arXiv:2510.26008"
+      ],
+      "reason": "ホスト側ハードウェアテレメトリのみでクラウドMLワークロードのサイレントな非効率を検出・修復するUnveilを提案し、LLMサービングでもスループット損失の回復と推論レイテンシ最大43.48%削減を評価しているが、対象はLLM推論専用でなく汎用ML基盤の観測・診断が主目的のため保留寄り。",
+      "first_checked_at": "2026-12-04T12:53:12+00:00",
+      "last_checked_at": "2026-12-04T12:53:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Detecting Anomalies in Machine Learning Infrastructure via Hardware Telemetry"
+    },
+    "DOI:10.1109/tcsi.2025.3561245": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tcsi.2025.3561245",
+      "identity_tokens": [
+        "DOI:10.1109/tcsi.2025.3561245"
+      ],
+      "reason": "SHMTはSRAM/HBMハイブリッドCIMアーキテクチャでマルチモーダルTransformerのエンコーダ・デコーダ全体を加速し、自己回帰デコーダの冗長なKVキャッシュアクセス削減も扱うが、対象は画像キャプション等のマルチモーダルTransformerでありLLM推論専用ではないため保留寄り。",
+      "first_checked_at": "2026-12-04T12:53:12+00:00",
+      "last_checked_at": "2026-12-04T12:53:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SHMT: An SRAM and HBM Hybrid Computing-in-Memory Architecture With Optimized KV Cache for Multimodal Transformer"
+    },
+    "arXiv:2605.29135": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.29135",
+      "identity_tokens": [
+        "arXiv:2605.29135"
+      ],
+      "reason": "Rotary GPUはVRAM 8GBのコンシューマノートPC上でQwen系MoEモデルをローカル実行し6.3GB使用・21トークン/秒のデコードを報告するオンデバイス推論の探索的検討だが、ロータリ型常駐方式の機構詳細が要旨で不明瞭なため保留寄り。",
+      "first_checked_at": "2026-12-04T12:53:12+00:00",
+      "last_checked_at": "2026-12-04T12:53:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Rotary GPU: Exploring Local Execution Paths for Large Mixture-of-Experts Models Under Limited GPU Memory"
+    },
+    "arXiv:2610.21483": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.21483",
+      "identity_tokens": [
+        "arXiv:2610.21483"
+      ],
+      "reason": "FlashAttentionのパス内で注意統計量を物質化せず蓄積し、幻覚検出器向けの低オーバーヘッド特徴量を提供する改変だが、主目的はLLM応答の幻覚検出という評価・検出応用であり、注意カーネル改変はその手段に留まるため保留寄り。",
+      "first_checked_at": "2026-12-04T12:53:12+00:00",
+      "last_checked_at": "2026-12-04T12:53:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "FlashAttention with Statistics: Low-Overhead Attention Features for Compact Hallucination Detectors"
+    },
+    "arXiv:2610.25456": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.25456",
+      "identity_tokens": [
+        "arXiv:2610.25456"
+      ],
+      "reason": "System XはLLM意思決定モデルがテキスト応答時に自らのKVキャッシュから継続生成してプリフィル再実行を避けレイテンシを15〜37%削減するが、主内容はLoRA微調整による意思決定・応答モデルの精度と較正の評価であり、KV再利用は副次的機構のため保留寄り。",
+      "first_checked_at": "2026-12-04T12:53:12+00:00",
+      "last_checked_at": "2026-12-04T12:53:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "System X: An LLM Decision Model That Replies from Its Own KV Cache"
+    },
+    "arXiv:2508.01077": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2508.01077",
+      "identity_tokens": [
+        "arXiv:2508.01077"
+      ],
+      "reason": "GPTQが格子の最近ベクトル問題に対するBabaiの最近平面アルゴリズムと等価であることを証明する理論研究で、対象は推論向け重み量子化GPTQの幾何学的解釈だが、新たな量子化・推論機構の提案ではなく証明と示唆に留まるため保留寄り。",
+      "first_checked_at": "2026-12-04T12:53:12+00:00",
+      "last_checked_at": "2026-12-04T12:53:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "The Lattice Geometry of Neural Network Quantization - A Short Equivalence Proof of GPTQ and Babai's algorithm"
+    },
+    "DOI:10.1109/ibdap69915.2026.11677748": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ibdap69915.2026.11677748",
+      "identity_tokens": [
+        "DOI:10.1109/ibdap69915.2026.11677748"
+      ],
+      "reason": "Whisper-smallのFFNをスパースMoEへ再パラメータ化してタイ語・英語バイリンガルASRの精度を上げる変換・微調整研究で、トークン当たり活性パラメータ削減はあるものの主目的は音声認識応用の精度であり、LLM推論機構への貢献は薄いため保留寄り。",
+      "first_checked_at": "2026-12-04T12:53:12+00:00",
+      "last_checked_at": "2026-12-04T12:53:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Fine-Tuning Whisper with Sparse Mixture-of-Experts for Bilingual Thai–English ASR"
+    },
+    "DOI:10.1109/iscc70364.2026.11739921": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iscc70364.2026.11739921",
+      "identity_tokens": [
+        "DOI:10.1109/iscc70364.2026.11739921"
+      ],
+      "reason": "資源制約マイコン上での運転支援向けに、埋め込み意味ルータが専門SLMをオンデマンドで呼び出すシステムレベルMoEであるTinyMoEを提案しMCUで評価するが、対象は車載組込みNLUに限定され汎用LLM推論基盤としての寄与は限定的なため保留寄り。",
+      "first_checked_at": "2026-12-04T12:53:12+00:00",
+      "last_checked_at": "2026-12-04T12:53:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A TinyMoE Approach for Embedded Mixture-of-Experts in Driver Support Systems"
+    },
+    "DOI:10.1109/aiotc71250.2026.11689468": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/aiotc71250.2026.11689468",
+      "identity_tokens": [
+        "DOI:10.1109/aiotc71250.2026.11689468"
+      ],
+      "reason": "MoE言語モデルのスパースルーティングに着目し、安全アライメントが少数エキスパートへ集中する脆弱性を悪用するアーキテクチャ型バックドアを扱うが、推論性能やサービング機構ではなくセキュリティ攻撃の研究であるため保留寄り。",
+      "first_checked_at": "2026-12-04T12:53:12+00:00",
+      "last_checked_at": "2026-12-04T12:53:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Architectural Backdoors for Mixture-of-Experts Language Models: Exploiting Routing Vulnerabilities via Handcrafted Triggers"
+    },
+    "arXiv:2312.11511": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2312.11511",
+      "identity_tokens": [
+        "arXiv:2312.11511"
+      ],
+      "reason": "ComplexityNetは課題複雑度を予測して小さいモデルへ振り分けることでLLM利用の計算量を下げるが、実体はコード生成課題向けの複雑度分類モデルの学習であり、サービングシステムとしての機構は薄い。",
+      "first_checked_at": "2026-12-04T12:53:12+00:00",
+      "last_checked_at": "2026-12-04T12:53:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "ComplexityNet: Increasing LLM Inference Efficiency by Learning Task Complexity"
+    },
+    "DOI:10.25205/1818-7900-2025-23-4-44-61": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.25205/1818-7900-2025-23-4-44-61",
+      "identity_tokens": [
+        "DOI:10.25205/1818-7900-2025-23-4-44-61"
+      ],
+      "reason": "関数呼び出し向けにMistral-7Bへ4ビット量子化やShortGPT等の既存プルーニングを適用し精度と速度を比べた研究で、推論高速化に触れるものの新規のサービング・圧縮機構の提案は薄い。",
+      "first_checked_at": "2026-12-04T12:53:12+00:00",
+      "last_checked_at": "2026-12-04T12:53:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Research of inference speed optimization methods of large language models for function calling task"
+    },
+    "DOI:10.1145/3676641.3716264": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3676641.3716264",
+      "identity_tokens": [
+        "DOI:10.1145/3676641.3716264"
+      ],
+      "reason": "BlockDependはMLコンパイラのブロック単位依存解析で演算子間最適化とGPU並列化を図るDNN推論高速化だが、対象はDNN一般のコンパイルでありLLMサービング固有の機構ではないため関連は薄い。",
+      "first_checked_at": "2026-12-04T12:53:12+00:00",
+      "last_checked_at": "2026-12-04T12:53:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Optimizing Deep Learning Inference Efficiency through Block Dependency Analysis"
+    },
+    "SemanticScholar:2aac96bf55a1fd59f80ba91d7c92881183355843": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:2aac96bf55a1fd59f80ba91d7c92881183355843",
+      "identity_tokens": [
+        "SemanticScholar:2aac96bf55a1fd59f80ba91d7c92881183355843",
+        "https://www.semanticscholar.org/paper/2aac96bf55a1fd59f80ba91d7c92881183355843"
+      ],
+      "reason": "文書知識をLoRA型Knowledge Moduleへ蒸留し長文コンテキスト投入の推論コスト回避を狙うが、主眼はモジュールの学習法であり推論機構の新規性は薄い。",
+      "first_checked_at": "2026-12-04T12:53:13+00:00",
+      "last_checked_at": "2026-12-04T12:53:13+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "T RAINING P LUG - N -P LAY K NOWLEDGE M ODULES WITH D EEP C ONTEXT D ISTILLATION"
+    },
+    "SemanticScholar:41bc9382fa6723612dab5d78ae3258f9351d60a8": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:41bc9382fa6723612dab5d78ae3258f9351d60a8",
+      "identity_tokens": [
+        "SemanticScholar:41bc9382fa6723612dab5d78ae3258f9351d60a8",
+        "https://www.semanticscholar.org/paper/41bc9382fa6723612dab5d78ae3258f9351d60a8"
+      ],
+      "reason": "自然言語からGQLクエリを生成するNL2GQL応用で、スキーマ制約付き文法ガイド生成を使うが機構自体は既存の制約デコーディングの適用に留まる。",
+      "first_checked_at": "2026-12-04T12:53:13+00:00",
+      "last_checked_at": "2026-12-04T12:53:13+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Schema-Constrained Grammar-Guided Generation of GQL Queries from Natural Language"
+    },
+    "SemanticScholar:6da0415f10c075f58e4328ef320fd73d31ae80f6": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:6da0415f10c075f58e4328ef320fd73d31ae80f6",
+      "identity_tokens": [
+        "SemanticScholar:6da0415f10c075f58e4328ef320fd73d31ae80f6",
+        "https://www.semanticscholar.org/paper/6da0415f10c075f58e4328ef320fd73d31ae80f6"
+      ],
+      "reason": "地方新聞のタイムライン要約をオンプレミス運用するためプロンプト圧縮とトピックモデルを組み合わせる応用であり、圧縮は推論関連だが応用主目的。",
+      "first_checked_at": "2026-12-04T12:53:13+00:00",
+      "last_checked_at": "2026-12-04T12:53:13+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Towards Real-world Application of Timeline Summarization in a Local Media"
+    },
+    "SemanticScholar:a08925b126baf565806a10b1fb2df8483f226982": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:a08925b126baf565806a10b1fb2df8483f226982",
+      "identity_tokens": [
+        "SemanticScholar:a08925b126baf565806a10b1fb2df8483f226982",
+        "https://www.semanticscholar.org/paper/a08925b126baf565806a10b1fb2df8483f226982"
+      ],
+      "reason": "資源制約下で動く小型ニューロシンボリック・コパイロットを論じるセッション論文で、推論効率への言及はあるが具体的な推論機構は示されない。",
+      "first_checked_at": "2026-12-04T12:53:13+00:00",
+      "last_checked_at": "2026-12-04T12:53:13+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Neurosymbolic Customized and Compact CoPilots Neurosymbolic Customized and Compact CoPilots"
+    },
+    "SemanticScholar:d368b1aa9f6edf4252e6dd35ab39a2935e1aac2b": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:d368b1aa9f6edf4252e6dd35ab39a2935e1aac2b",
+      "identity_tokens": [
+        "SemanticScholar:d368b1aa9f6edf4252e6dd35ab39a2935e1aac2b",
+        "https://www.semanticscholar.org/paper/d368b1aa9f6edf4252e6dd35ab39a2935e1aac2b"
+      ],
+      "reason": "オンデバイスDNNを非対称に分割し並列ロードでモデル読込レイテンシを最大7倍短縮するが、対象はカメラ用DNNでLLM推論ではない。",
+      "first_checked_at": "2026-12-04T12:53:13+00:00",
+      "last_checked_at": "2026-12-04T12:53:13+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "R EINFORCEMENT L EARNING B ASED A SYMMETRICAL DNN M ODULARIZATION FOR O PTIMAL L OADING"
+    },
+    "arXiv:2406.15377": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2406.15377",
+      "identity_tokens": [
+        "arXiv:2406.15377"
+      ],
+      "reason": "モデル呼び出しを仲介するソフトウェア抽象『model caller』を既存のモデルサービング枠組みの先に置く提案で、予測レイテンシ低減や監視を謳うが、要旨ではレイテンシを下げる具体機構が示されずPythonライブラリ試作の域に留まるため、推論基盤との関連は薄くborderlineとする。",
+      "first_checked_at": "2026-12-04T12:53:13+00:00",
+      "last_checked_at": "2026-12-04T12:53:13+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Model Callers for Transforming Predictive and Generative AI Applications"
+    },
+    "arXiv:2411.10764": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2411.10764",
+      "identity_tokens": [
+        "arXiv:2411.10764"
+      ],
+      "reason": "深層学習アクセラレータ向け自動チューニングで、無効な構成を妥当性予測モデルで除きコンパイル過程の隠れ特徴で性能予測するML2Tunerの提案だが、対象はVTA/TVM系のコンパイル探索でありLLM推論カーネルの実行時最適化への直接貢献は要旨で確認できないためborderlineとする。",
+      "first_checked_at": "2026-12-04T12:53:13+00:00",
+      "last_checked_at": "2026-12-04T12:53:13+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "ML2Tuner: Efficient Code Tuning via Multi-Level Machine Learning Models"
+    },
+    "arXiv:2503.00714": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2503.00714",
+      "identity_tokens": [
+        "arXiv:2503.00714"
+      ],
+      "reason": "主LLMが推論している間に小型補助LLMがデータベースを投機的に準備するWonderシステムで、クエリ形状予測による事前コンパイルやキャッシュ温めでSQL実行時間を最大31.8%削減するが、投機対象はDB側の作業でありLLMの投機的デコードやサービング自体への貢献ではないためborderlineとする。",
+      "first_checked_at": "2026-12-04T12:53:13+00:00",
+      "last_checked_at": "2026-12-04T12:53:13+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Speculative Ad-hoc Querying"
+    },
+    "arXiv:2508.13599": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2508.13599",
+      "identity_tokens": [
+        "arXiv:2508.13599"
+      ],
+      "reason": "視覚向け状態空間モデルのトークン削減手法MaMeで、状態遷移パラメータΔを重要度指標としてトークンを統合し分類・動画・音声で効率と精度の両立を図るが、対象は視覚SSMでありLLM推論への直接適用や検証は要旨にないためborderlineとする。",
+      "first_checked_at": "2026-12-04T12:53:13+00:00",
+      "last_checked_at": "2026-12-04T12:53:13+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Towards Efficient Vision State Space Models via Token Merging"
+    },
+    "arXiv:2509.14622": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.14622",
+      "identity_tokens": [
+        "arXiv:2509.14622"
+      ],
+      "reason": "オンライン悪意意図検出のための敵対的蒸留RAGガードモデルADRAGで、149Mの小型生徒モデルが300QPSで最大5.6倍低レイテンシと謳うが、主目的は安全性検出という応用タスクであり、汎用のLLM推論機構への貢献は限定的なためborderlineとする。",
+      "first_checked_at": "2026-12-04T12:53:13+00:00",
+      "last_checked_at": "2026-12-04T12:53:13+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Adversarial Distilled Retrieval-Augmented Guarding Model for Online Malicious Intent Detection"
+    },
+    "arXiv:2509.22951": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.22951",
+      "identity_tokens": [
+        "arXiv:2509.22951"
+      ],
+      "reason": "大規模MoEの量子化圧縮QMoEを、H100級サーバではなく統一メモリ4〜8GBのiPhone等のモバイル環境へ適用する構想を論じるTiny-QMoEだが、要旨は先行研究の紹介と制約の列挙が中心で、自身の圧縮機構や評価結果が具体的に示されないためborderlineとする。",
+      "first_checked_at": "2026-12-04T12:53:13+00:00",
+      "last_checked_at": "2026-12-04T12:53:13+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Tiny-QMoE"
+    },
+    "arXiv:2610.21682": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.21682",
+      "identity_tokens": [
+        "arXiv:2610.21682"
+      ],
+      "reason": "MoE LLMのRLにおけるロールアウト（推論）側と学習側のルーティング不一致＝ルータードリフトを定量化し高ドリフト応答を除外するRDCで、推論エンジンと学習の不整合という推論隣接問題を扱うが、貢献の主目的はRL学習の安定化・精度であり推論サービング自体の改善ではないため保留。",
+      "first_checked_at": "2026-12-04T12:53:14+00:00",
+      "last_checked_at": "2026-12-04T12:53:14+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Router Drift Control: Mitigating Off-Policy Degradation in Mixture-of-Experts Reinforcement Learning"
+    },
+    "arXiv:2312.10636": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2312.10636",
+      "identity_tokens": [
+        "arXiv:2312.10636"
+      ],
+      "reason": "Graftはモバイルとサーバに分割された一般DNN断片を再整列してバッチングする推論サービングで機構は具体的だが、対象がLLMではなくハイブリッド深層学習一般に留まるため関連は薄い。",
+      "first_checked_at": "2026-12-04T12:53:14+00:00",
+      "last_checked_at": "2026-12-04T12:53:14+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Graft: Efficient Inference Serving for Hybrid Deep Learning With SLO Guarantees via DNN Re-Alignment"
+    },
+    "DOI:10.17559/tv-20231218001216": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.17559/tv-20231218001216",
+      "identity_tokens": [
+        "DOI:10.17559/tv-20231218001216"
+      ],
+      "reason": "トークン化とテキスト長管理によるNLPモデルのGPUメモリ削減を論じるが、対象はNLPモデル一般で、LLM推論時の具体的なメモリ機構やサービング効果の確認が不明瞭なため関連は薄い。",
+      "first_checked_at": "2026-12-04T12:53:14+00:00",
+      "last_checked_at": "2026-12-04T12:53:14+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Tokenization and Memory Optimization for Reducing GPU Load in NLP Deep Learning Models"
     }
   }
 }

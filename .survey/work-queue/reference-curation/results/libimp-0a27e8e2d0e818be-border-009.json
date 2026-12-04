@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0a27e8e2d0e818be-border-009",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/isscc49663.2026.11409294",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/isscc49663.2026.11409294",
+    "identity_tokens": [
+      "DOI:10.1109/isscc49663.2026.11409294"
+    ],
+    "reason": "3nmプロセスの生成拡散アクセラレータMADiCとしてメモリ階層と演算子並列性をハードウェア–コンパイラ協調最適化するチップだが、対象はエッジでの拡散画像編集でありLLM推論アクセラレータではないため保留寄り。",
+    "first_checked_at": "2026-12-04T12:53:11+00:00",
+    "last_checked_at": "2026-12-04T12:53:11+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "MADiC: A 3nm 7.4TOPS/mm2, 17.4TOPS/W Generative Diffusion Accelerator Enabled by Hardware-Compiler Co-Optimization of Memory Hierarchy and Operator Parallelism"
+  },
+  "processed_at": "2026-12-04T12:53:11+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0a27e8e2d0e8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

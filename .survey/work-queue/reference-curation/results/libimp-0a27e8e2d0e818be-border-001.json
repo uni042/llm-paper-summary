@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0a27e8e2d0e818be-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1007/s11554-025-01670-6",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1007/s11554-025-01670-6",
+    "identity_tokens": [
+      "DOI:10.1007/s11554-025-01670-6"
+    ],
+    "reason": "モバイル端末上の汎用DNN推論を対象に、NPUの精度低下を補うNPU–GPU協調スケジューリングを提案するが、LLM推論に特化した機構ではなく対象は一般DNNのオンデバイス実行に留まるため保留寄り。",
+    "first_checked_at": "2026-12-04T12:53:11+00:00",
+    "last_checked_at": "2026-12-04T12:53:11+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Efficient NPU–GPU scheduling for real-time deep learning inference on mobile devices"
+  },
+  "processed_at": "2026-12-04T12:53:11+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0a27e8e2d0e8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

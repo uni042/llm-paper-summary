@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9d15897911f4e92e-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:7160bb721da401ab5291b651b08f10a0306d011a",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:7160bb721da401ab5291b651b08f10a0306d011a",
+    "identity_tokens": [
+      "SemanticScholar:7160bb721da401ab5291b651b08f10a0306d011a",
+      "https://www.semanticscholar.org/paper/7160bb721da401ab5291b651b08f10a0306d011a"
+    ],
+    "reason": "知識グラフ補完で未見関係をオントロジーとテキストのグラフ専門家融合で表すDMoGであり、LLMのMoE推論とは無関係なKG手法。",
+    "first_checked_at": "2026-12-04T12:53:13+00:00",
+    "last_checked_at": "2026-12-04T12:53:13+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Mixture-of-Graphs: Zero-shot Relational Learning for Knowledge Graph by Fusing Ontology and Textual Experts"
+  },
+  "processed_at": "2026-12-04T12:53:13+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9d15897911f4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

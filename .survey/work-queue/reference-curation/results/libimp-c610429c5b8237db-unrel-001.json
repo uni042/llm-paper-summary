@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c610429c5b8237db-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.16466",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.16466",
+    "identity_tokens": [
+      "arXiv:2510.16466"
+    ],
+    "reason": "顧客レビューの動向をビジネス洞察へ変換するReviewSenseがタイトル自体に明示され、LLM推論の技術要素を含まない経営分析応用のため対象外。",
+    "first_checked_at": "2026-12-04T12:53:14+00:00",
+    "last_checked_at": "2026-12-04T12:53:14+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "ReviewSense: Transforming Customer Review Dynamics into Actionable Business Insights"
+  },
+  "processed_at": "2026-12-04T12:53:14+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c610429c5b82",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

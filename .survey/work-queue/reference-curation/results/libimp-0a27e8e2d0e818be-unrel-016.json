@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0a27e8e2d0e818be-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2502.16894",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2502.16894",
+    "identity_tokens": [
+      "arXiv:2502.16894"
+    ],
+    "reason": "LLMのLoRA微調整を対象に、SVD構造のMoEで事前知識を適応統合し全量微調整MoEに合わせる理論的スケーリングを導くGOATの提案で、学習・適応手法のみであり推論機構ではないため対象外。",
+    "first_checked_at": "2026-12-04T12:53:11+00:00",
+    "last_checked_at": "2026-12-04T12:53:11+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Make LoRA Great Again: Boosting LoRA with Adaptive Singular Values and Mixture-of-Experts Optimization Alignment"
+  },
+  "processed_at": "2026-12-04T12:53:11+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0a27e8e2d0e8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

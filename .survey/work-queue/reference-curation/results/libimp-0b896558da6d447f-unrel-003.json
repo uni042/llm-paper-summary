@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0b896558da6d447f-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:4b98fb0db1869dca125181e6d8b0afff43b3ca7a",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:4b98fb0db1869dca125181e6d8b0afff43b3ca7a",
+    "identity_tokens": [
+      "SemanticScholar:4b98fb0db1869dca125181e6d8b0afff43b3ca7a",
+      "https://www.semanticscholar.org/paper/4b98fb0db1869dca125181e6d8b0afff43b3ca7a"
+    ],
+    "reason": "トリノ工科大学のリポジトリ名のみで論文タイトルではなく、推論関連の主題が一切示されていない。",
+    "first_checked_at": "2026-12-04T12:53:11+00:00",
+    "last_checked_at": "2026-12-04T12:53:11+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "TORINO Repository ISTITUZIONALE"
+  },
+  "processed_at": "2026-12-04T12:53:11+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0b896558da6d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

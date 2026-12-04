@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-12-04T12:39:48+00:00",
-  "record_count": 26399,
+  "updated_at": "2026-12-04T12:53:14+00:00",
+  "record_count": 26509,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -405746,6 +405746,2341 @@
         "w"
       ],
       "title": "The Application Prospects of Artificial Intelligence (AI) in Intelligent Dialogue for Non-Player Characters (NPC) in Games"
+    },
+    "SemanticScholar:b74574da37b775bf813bd9a28a72ba13ea6d47b3": {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:b74574da37b775bf813bd9a28a72ba13ea6d47b3",
+      "identity_tokens": [
+        "SemanticScholar:b74574da37b775bf813bd9a28a72ba13ea6d47b3",
+        "https://www.semanticscholar.org/paper/b74574da37b775bf813bd9a28a72ba13ea6d47b3"
+      ],
+      "reason": "動的環境におけるDNNの分散学習手法の通信オーバーヘッドを比較した修士論文で、対象は学習の分散化のみでありLLM推論ではないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:11+00:00",
+      "last_checked_at": "2026-12-04T12:53:11+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Analysis and Comparison of Distributed Training Techniques for Deep Neural Networks in a Dynamic Environment"
+    },
+    "DOI:10.1007/s11390-025-4788-2": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1007/s11390-025-4788-2",
+      "identity_tokens": [
+        "DOI:10.1007/s11390-025-4788-2"
+      ],
+      "reason": "エッジでの深層学習学習を対象に、粗粒度テンソルを細粒度vTensorへ仮想化してGPU–CPU間スワップ量を実需要に合わせ学習スループットを上げる研究で、推論ではなく学習単独の高速化のため対象外。",
+      "first_checked_at": "2026-12-04T12:53:11+00:00",
+      "last_checked_at": "2026-12-04T12:53:11+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "vTensor-Based GPU Memory Management for Edge Deep Learning Training"
+    },
+    "DOI:10.1109/ijcnn64981.2025.11228317": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ijcnn64981.2025.11228317",
+      "identity_tokens": [
+        "DOI:10.1109/ijcnn64981.2025.11228317"
+      ],
+      "reason": "Ollamaを用いてQwen2.5やLlama3を多様なハードウェアで動かし性能とエネルギー効率を測る評価研究のみで、推論システムの新しい機構の提案がないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:11+00:00",
+      "last_checked_at": "2026-12-04T12:53:11+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "LLMs at the Edge: Performance and Efficiency Evaluation with Ollama on Diverse Hardware"
+    },
+    "arXiv:2605.03716": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.03716",
+      "identity_tokens": [
+        "arXiv:2605.03716"
+      ],
+      "reason": "RGBやRGB+X等のモダリティを統一的に扱うマルチモーダル視覚物体追跡OneTrackerV2とDual MoEによる融合が対象で、視覚追跡という応用タスクのモデル提案でありLLM推論ではないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:11+00:00",
+      "last_checked_at": "2026-12-04T12:53:11+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Unified Multimodal Visual Tracking with Dual Mixture-of-Experts"
+    },
+    "arXiv:2405.06088": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2405.06088",
+      "identity_tokens": [
+        "arXiv:2405.06088"
+      ],
+      "reason": "自動運転等に向けた3次元人体動作予測で時空間Transformer等の既存アーキテクチャを再現・評価するプロジェクトであり、MoEの利用も動作予測応用に閉じるためLLM推論とは対象外。",
+      "first_checked_at": "2026-12-04T12:53:11+00:00",
+      "last_checked_at": "2026-12-04T12:53:11+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "A Mixture of Experts Approach to 3D Human Motion Prediction"
+    },
+    "DOI:10.67231/kytb0e28": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.67231/kytb0e28",
+      "identity_tokens": [
+        "DOI:10.67231/kytb0e28"
+      ],
+      "reason": "医薬科学向けに生体テキスト・DNA・タンパク質・分子構造を統合表現学習するマルチモーダルMoEモデルSciMindの提案で、製薬応用が主目的でありLLM推論ではないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:11+00:00",
+      "last_checked_at": "2026-12-04T12:53:11+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "A Unified Multi-Modal Mixture-of-Experts Model for Integrated Representation Learning in Pharmaceutical Sciences"
+    },
+    "arXiv:2603.01511": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.01511",
+      "identity_tokens": [
+        "arXiv:2603.01511"
+      ],
+      "reason": "タンパク質活性部位同定を対象に、階層的なエキスパート検索と信頼性配慮融合を行う検索拡張マルチモーダルMoE（MERA）の提案で、創薬・タンパク質解析応用に閉じるため対象外。",
+      "first_checked_at": "2026-12-04T12:53:11+00:00",
+      "last_checked_at": "2026-12-04T12:53:11+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Multimodal Mixture-of-Experts with Retrieval Augmentation for Protein Active Site Identification"
+    },
+    "arXiv:2604.10544": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.10544",
+      "identity_tokens": [
+        "arXiv:2604.10544"
+      ],
+      "reason": "時系列基盤モデル向けにウェーブレットトークンと時系列トークンを共有エキスパートルーティングで統合するWaveMoEの提案で、対象は時系列予測応用でありLLM推論ではないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:11+00:00",
+      "last_checked_at": "2026-12-04T12:53:11+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "WaveMoE: A Wavelet-Enhanced Mixture-of-Experts Foundation Model for Time Series Forecasting"
+    },
+    "arXiv:2207.13880": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2207.13880",
+      "identity_tokens": [
+        "arXiv:2207.13880"
+      ],
+      "reason": "データ不足な材料物性予測を対象に、複数モデル・データセットの情報をMoE枠組みで自動統合し転移学習を上回る精度を示す研究で、材料科学応用に閉じるため対象外。",
+      "first_checked_at": "2026-12-04T12:53:11+00:00",
+      "last_checked_at": "2026-12-04T12:53:11+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Towards overcoming data scarcity in materials science: unifying models and datasets with a mixture of experts framework"
+    },
+    "arXiv:2503.08564": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.08564",
+      "identity_tokens": [
+        "arXiv:2503.08564"
+      ],
+      "reason": "脚式ロボットの多タスク歩行を対象に、MoEでマルチタスク強化学習の勾配競合を緩和し地形や歩容ごとにエキスパートを特化させるMoE-Locoの提案で、ロボット制御応用であり対象外。",
+      "first_checked_at": "2026-12-04T12:53:11+00:00",
+      "last_checked_at": "2026-12-04T12:53:11+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "MoE-Loco: Mixture of Experts for Multitask Locomotion"
+    },
+    "arXiv:2502.16894": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2502.16894",
+      "identity_tokens": [
+        "arXiv:2502.16894"
+      ],
+      "reason": "LLMのLoRA微調整を対象に、SVD構造のMoEで事前知識を適応統合し全量微調整MoEに合わせる理論的スケーリングを導くGOATの提案で、学習・適応手法のみであり推論機構ではないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:11+00:00",
+      "last_checked_at": "2026-12-04T12:53:11+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Make LoRA Great Again: Boosting LoRA with Adaptive Singular Values and Mixture-of-Experts Optimization Alignment"
+    },
+    "arXiv:1802.07417": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:1802.07417",
+      "identity_tokens": [
+        "arXiv:1802.07417"
+      ],
+      "reason": "MoEのパラメータ学習についてEM法や勾配法が局所最適に陥る問題に対し、一致性と効率性を証明可能な初の学習アルゴリズムを与える理論研究で、推論システムではなく学習理論のため対象外。",
+      "first_checked_at": "2026-12-04T12:53:11+00:00",
+      "last_checked_at": "2026-12-04T12:53:11+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Breaking the gridlock in Mixture-of-Experts: Consistent and Efficient Algorithms"
+    },
+    "arXiv:1910.07763": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:1910.07763",
+      "identity_tokens": [
+        "arXiv:1910.07763"
+      ],
+      "reason": "類似度ベース表現のクラスタリングと生成を対象に、VAEへMoEを組み込んだMoE-Sim-VAEという生成クラスタリングモデルの提案で、画像・生物データ応用に閉じLLM推論ではないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:11+00:00",
+      "last_checked_at": "2026-12-04T12:53:11+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Mixture-of-Experts Variational Autoencoder for clustering and generating from similarity-based representations"
+    },
+    "SemanticScholar:1d6bcacf566566ce21d96598df9d5b67627bebe0": {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:1d6bcacf566566ce21d96598df9d5b67627bebe0",
+      "identity_tokens": [
+        "SemanticScholar:1d6bcacf566566ce21d96598df9d5b67627bebe0",
+        "https://www.semanticscholar.org/paper/1d6bcacf566566ce21d96598df9d5b67627bebe0"
+      ],
+      "reason": "画像拡散モデルへのGNN適用という画像生成の異分野主題がタイトルに明示され、LLM推論の技術要素を含まない。",
+      "first_checked_at": "2026-12-04T12:53:11+00:00",
+      "last_checked_at": "2026-12-04T12:53:11+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "F ROM P ATCHES TO G RAPHS : T OWARDS I MAGE D IFFUSION M ODELS WITH GNN S"
+    },
+    "SemanticScholar:34994b4efff2e0188aaa61d4e8bdf5f2883a416c": {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:34994b4efff2e0188aaa61d4e8bdf5f2883a416c",
+      "identity_tokens": [
+        "SemanticScholar:34994b4efff2e0188aaa61d4e8bdf5f2883a416c",
+        "https://www.semanticscholar.org/paper/34994b4efff2e0188aaa61d4e8bdf5f2883a416c"
+      ],
+      "reason": "トーキングヘッド合成という映像生成の異分野応用がタイトルに明示され、LLM推論の技術要素を含まない。",
+      "first_checked_at": "2026-12-04T12:53:11+00:00",
+      "last_checked_at": "2026-12-04T12:53:11+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Multi-Resolution Multi-Reference Talking Head Synthesis via Implicit Warping"
+    },
+    "SemanticScholar:4b98fb0db1869dca125181e6d8b0afff43b3ca7a": {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:4b98fb0db1869dca125181e6d8b0afff43b3ca7a",
+      "identity_tokens": [
+        "SemanticScholar:4b98fb0db1869dca125181e6d8b0afff43b3ca7a",
+        "https://www.semanticscholar.org/paper/4b98fb0db1869dca125181e6d8b0afff43b3ca7a"
+      ],
+      "reason": "トリノ工科大学のリポジトリ名のみで論文タイトルではなく、推論関連の主題が一切示されていない。",
+      "first_checked_at": "2026-12-04T12:53:11+00:00",
+      "last_checked_at": "2026-12-04T12:53:11+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "TORINO Repository ISTITUZIONALE"
+    },
+    "SemanticScholar:7bae1cdc4cf223b822e9a67582eee24915742670": {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:7bae1cdc4cf223b822e9a67582eee24915742670",
+      "identity_tokens": [
+        "SemanticScholar:7bae1cdc4cf223b822e9a67582eee24915742670",
+        "https://www.semanticscholar.org/paper/7bae1cdc4cf223b822e9a67582eee24915742670"
+      ],
+      "reason": "鳥類音声分類BirdCLEFのプロトタイプネットワーク評価という異分野応用がタイトルに明示されている。",
+      "first_checked_at": "2026-12-04T12:53:11+00:00",
+      "last_checked_at": "2026-12-04T12:53:11+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Partial-Label Evaluation of Prototype Networks with Temporal Aggregation in BirdCLEF+ 2026"
+    },
+    "SemanticScholar:974770b93cd3d6e3bec60c38c313ee241b44b1f5": {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:974770b93cd3d6e3bec60c38c313ee241b44b1f5",
+      "identity_tokens": [
+        "SemanticScholar:974770b93cd3d6e3bec60c38c313ee241b44b1f5",
+        "https://www.semanticscholar.org/paper/974770b93cd3d6e3bec60c38c313ee241b44b1f5"
+      ],
+      "reason": "DNAナノポア配列解析のベースコーラーというバイオ分野応用がタイトルに明示され、LLM推論と無関係。",
+      "first_checked_at": "2026-12-04T12:53:11+00:00",
+      "last_checked_at": "2026-12-04T12:53:11+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "DNA Nanopore Sequencing Basecaller"
+    },
+    "SemanticScholar:c05041950adceefd6e1e06b53d81779b966c0754": {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:c05041950adceefd6e1e06b53d81779b966c0754",
+      "identity_tokens": [
+        "SemanticScholar:c05041950adceefd6e1e06b53d81779b966c0754",
+        "https://www.semanticscholar.org/paper/c05041950adceefd6e1e06b53d81779b966c0754"
+      ],
+      "reason": "高解像度軌跡データによる自然運転環境モデリングという交通分野主題がタイトルに明示され、LLM推論要素を含まない。",
+      "first_checked_at": "2026-12-04T12:53:11+00:00",
+      "last_checked_at": "2026-12-04T12:53:11+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Modeling Naturalistic Driving Environment with High-Resolution Trajectory Data"
+    },
+    "arXiv:2512.14471": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.14471",
+      "identity_tokens": [
+        "arXiv:2512.14471"
+      ],
+      "reason": "燃焼シミュレーションの硬い化学反応速度論をMambaベース神経オペレータKinetic-Mambaで予測する研究で、対象は熱化学状態の時間発展モデリングであり、LLM推論システムへの貢献はないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:12+00:00",
+      "last_checked_at": "2026-12-04T12:53:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Kinetic-Mamba: Mamba-Assisted Predictions of Stiff Chemical Kinetics"
+    },
+    "arXiv:2512.19354": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.19354",
+      "identity_tokens": [
+        "arXiv:2512.19354"
+      ],
+      "reason": "リモートセンシング画像の変化検出ReasonCDで、マルチモーダル大規模モデルの推論能力を暗黙的な関心変化領域の意味マイニングに利用する応用研究であり、LLM推論機構そのものへの貢献はないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:12+00:00",
+      "last_checked_at": "2026-12-04T12:53:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "ReasonCD: A Multimodal Reasoning Large Model for Implicit Change-of-Interest Semantic Mining"
+    },
+    "DOI:10.1016/j.inffus.2026.104792": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1016/j.inffus.2026.104792",
+      "identity_tokens": [
+        "DOI:10.1016/j.inffus.2026.104792"
+      ],
+      "reason": "複数UAVのMECネットワークにおける軌道・オフロード協調最適化LM-MARLが対象で、Mixture-of-Expertsはマルチエージェント強化学習のエージェント相互作用モデルとして使われるに過ぎず、LLMのMoE推論とは無関係なため対象外。",
+      "first_checked_at": "2026-12-04T12:53:12+00:00",
+      "last_checked_at": "2026-12-04T12:53:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Fusion of Mixture-of-Experts and Lyapunov Learning for Trajectory Optimization and Task Offloading in Multi-UAVs Networks"
+    },
+    "DOI:10.1145/3397271.3401178": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3397271.3401178",
+      "identity_tokens": [
+        "DOI:10.1145/3397271.3401178"
+      ],
+      "reason": "新規ユーザー・新規アイテムのコールドスタート推薦をランダム化訓練とMixture-of-Experts変換で解く推薦システム研究で、MoEは補助情報から協調フィルタリングへの変換器として使われ、LLM推論とは無関係なため対象外。",
+      "first_checked_at": "2026-12-04T12:53:12+00:00",
+      "last_checked_at": "2026-12-04T12:53:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Recommendation for New Users and New Items via Randomized Training and Mixture-of-Experts Transformation"
+    },
+    "DOI:10.1109/tmm.2021.3117064": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/tmm.2021.3117064",
+      "identity_tokens": [
+        "DOI:10.1109/tmm.2021.3117064"
+      ],
+      "reason": "細粒度視覚認識において注意機構で各エキスパートへ粒度の異なるデータを供給し多様性を高めるMixture-of-Expertsの学習法であり、画像分類の精度向上が目的でLLM推論システムへの貢献はないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:12+00:00",
+      "last_checked_at": "2026-12-04T12:53:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Enhancing Mixture-of-Experts by Leveraging Attention for Fine-Grained Recognition"
+    },
+    "arXiv:2209.05741": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2209.05741",
+      "identity_tokens": [
+        "arXiv:2209.05741"
+      ],
+      "reason": "医療コーパスを対象にBERTで長文分類を行うSkInがタイトル自体に明示され、LLM推論の技術要素を含まない医療NLP応用のため対象外。",
+      "first_checked_at": "2026-12-04T12:53:12+00:00",
+      "last_checked_at": "2026-12-04T12:53:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "SkIn: Skimming-Intensive Long-Text Classification Using BERT for Medical Corpus"
+    },
+    "arXiv:2310.07440": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2310.07440",
+      "identity_tokens": [
+        "arXiv:2310.07440"
+      ],
+      "reason": "距離重み付きTransネットワークによる画像補完がタイトル自体に明示され、LLM推論の技術要素を含まない画像処理応用のため対象外。",
+      "first_checked_at": "2026-12-04T12:53:12+00:00",
+      "last_checked_at": "2026-12-04T12:53:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Distance Weighted Trans Network for Image Completion"
+    },
+    "arXiv:2407.05176": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2407.05176",
+      "identity_tokens": [
+        "arXiv:2407.05176"
+      ],
+      "reason": "社会的・環境的に責任あるAIという倫理・社会論の主題がタイトル自体に明示され、LLM推論の技術要素を含まないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:12+00:00",
+      "last_checked_at": "2026-12-04T12:53:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Towards Socially and Environmentally Responsible AI"
+    },
+    "arXiv:2409.04120": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2409.04120",
+      "identity_tokens": [
+        "arXiv:2409.04120"
+      ],
+      "reason": "データ駆動型力学モデルの収束性と整合性に関する理論的検討がタイトル自体に明示され、LLM推論の技術要素を含まないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:12+00:00",
+      "last_checked_at": "2026-12-04T12:53:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "An updated look on the convergence and consistency of data-driven dynamical models"
+    },
+    "arXiv:2505.14206": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.14206",
+      "identity_tokens": [
+        "arXiv:2505.14206"
+      ],
+      "reason": "ウェアラブルセンサデータ合成における生成AIの課題と限界という応用分野の主題がタイトル自体に明示され、LLM推論の技術要素を含まないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:12+00:00",
+      "last_checked_at": "2026-12-04T12:53:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Challenges and Limitations of Generative AI in Synthesizing Wearable Sensor Data"
+    },
+    "arXiv:2505.18914": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.18914",
+      "identity_tokens": [
+        "arXiv:2505.18914"
+      ],
+      "reason": "相対論的流体力学向けのニューラルなRiemannソルバーがタイトル自体に明示され、数値物理シミュレーション応用でLLM推論の技術要素を含まないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:12+00:00",
+      "last_checked_at": "2026-12-04T12:53:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "A\"Neural\"Riemann solver for Relativistic Hydrodynamics"
+    },
+    "arXiv:2507.10809": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2507.10809",
+      "identity_tokens": [
+        "arXiv:2507.10809"
+      ],
+      "reason": "ドメイン外介入下でのイベント系列における因果関係シフトの解明という因果推論の主題がタイトル自体に明示され、LLM推論の技術要素を含まないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:12+00:00",
+      "last_checked_at": "2026-12-04T12:53:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Uncovering Causal Relation Shifts in Event Sequences under Out-of-Domain Interventions"
+    },
+    "arXiv:2507.16473": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2507.16473",
+      "identity_tokens": [
+        "arXiv:2507.16473"
+      ],
+      "reason": "オプション誘導抽象MDPにおける変分準同型による時間的抽象の学習という強化学習理論の主題がタイトル自体に明示され、LLM推論の技術要素を含まないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:12+00:00",
+      "last_checked_at": "2026-12-04T12:53:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Learning Temporal Abstractions via Variational Homomorphisms in Option-Induced Abstract MDPs"
+    },
+    "arXiv:2508.01994": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2508.01994",
+      "identity_tokens": [
+        "arXiv:2508.01994"
+      ],
+      "reason": "メラノーマ認識のための深層二重教師あり学習という医用画像認識応用がタイトル自体に明示され、LLM推論の技術要素を含まないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:12+00:00",
+      "last_checked_at": "2026-12-04T12:53:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Deeply Dual Supervised learning for melanoma recognition"
+    },
+    "arXiv:2508.06816": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2508.06816",
+      "identity_tokens": [
+        "arXiv:2508.06816"
+      ],
+      "reason": "メラノサイト病変セグメンテーション向けのアーティファクト抑制付き二重解像度残差アーキテクチャという医用画像応用がタイトル自体に明示され、LLM推論の技術要素を含まないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:12+00:00",
+      "last_checked_at": "2026-12-04T12:53:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "DualResolution Residual Architecture with Artifact Suppression for Melanocytic Lesion Segmentation"
+    },
+    "arXiv:1907.05346": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:1907.05346",
+      "identity_tokens": [
+        "arXiv:1907.05346"
+      ],
+      "reason": "タスク指向対話システムを対象に、議長ボットと複数の専門ボットを組み合わせて応答生成するニューラルMoE枠組みの提案で、対話モデル自体の応用であり推論サービングではないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:12+00:00",
+      "last_checked_at": "2026-12-04T12:53:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "A Modular Task-oriented Dialogue System Using a Neural Mixture-of-Experts"
+    },
+    "arXiv:2410.19225": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2410.19225",
+      "identity_tokens": [
+        "arXiv:2410.19225"
+      ],
+      "reason": "FPGA高位合成を対象に、階層型MoEでプラグマ設計等の学習を行う一般化手法の提案で、HLS支援という設計自動化応用に閉じLLM推論ではないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:12+00:00",
+      "last_checked_at": "2026-12-04T12:53:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Hierarchical Mixture of Experts: Generalizable Learning for High-Level Synthesis"
+    },
+    "DOI:10.1016/j.jneumeth.2026.110728": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1016/j.jneumeth.2026.110728",
+      "identity_tokens": [
+        "DOI:10.1016/j.jneumeth.2026.110728"
+      ],
+      "reason": "アルツハイマー病診断を対象に、MRIの容積特徴とエントロピー特徴を二経路MoEと自己注意ゲーティングで融合するDP-MoEの提案で、医用画像診断応用であり対象外。",
+      "first_checked_at": "2026-12-04T12:53:12+00:00",
+      "last_checked_at": "2026-12-04T12:53:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Dual-path mixture of experts for Alzheimer's diagnosis using volume and entropy MRI features."
+    },
+    "DOI:10.1109/icaace69793.2026.11508916": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/icaace69793.2026.11508916",
+      "identity_tokens": [
+        "DOI:10.1109/icaace69793.2026.11508916"
+      ],
+      "reason": "睡眠ステージ分類を対象に、異種の生理信号をクロスアテンションゲーティング付きスパースMoEで適応融合するDyM-MoESleepの提案で、臨床信号解析応用に閉じ対象外。",
+      "first_checked_at": "2026-12-04T12:53:12+00:00",
+      "last_checked_at": "2026-12-04T12:53:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "DyM-MoESleep: a Dynamic Mixture-Of-Experts Framework for Multimodal Sleep Staging"
+    },
+    "DOI:10.1109/icecet65726.2026.11632713": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/icecet65726.2026.11632713",
+      "identity_tokens": [
+        "DOI:10.1109/icecet65726.2026.11632713"
+      ],
+      "reason": "自律型水中ロボットの障害物回避を対象に、深度・速度・操舵・回避の4サブタスクへ専門家を分けたMoE強化学習アーキテクチャの提案で、水中ロボット制御応用であり対象外。",
+      "first_checked_at": "2026-12-04T12:53:12+00:00",
+      "last_checked_at": "2026-12-04T12:53:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "3D Obstacle Avoidance For Autonomous Underwater Vehicles Using Deep Reinforcement Learning With Mixture-of-Experts Architecture"
+    },
+    "DOI:10.1145/3770855.3818891": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3770855.3818891",
+      "identity_tokens": [
+        "DOI:10.1145/3770855.3818891"
+      ],
+      "reason": "マクロ経済予測を対象に、発展段階や国際的依存関係といった構造要因をMoEでモデル化する手法の提案で、経済予測応用に閉じLLM推論ではないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:12+00:00",
+      "last_checked_at": "2026-12-04T12:53:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Learning from Global History: A Mixture of Experts Approach to Model Structural Factors for Macroeconomic Forecasting"
+    },
+    "DOI:10.18653/v1/2026.acl-long.1634": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.18653/v1/2026.acl-long.1634",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2026.acl-long.1634"
+      ],
+      "reason": "多言語音声認識と音声翻訳の同時実行を対象に、階層トランスデューサへ言語条件付きMoEアダプタを導入するLCMA-SRTの提案で、音声モデル自体の応用であり推論システムではないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:12+00:00",
+      "last_checked_at": "2026-12-04T12:53:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "LCMA-SRT: Language-Conditional Mixture-of-Experts Adapters for Joint Multilingual Speech Recognition and Translation"
+    },
+    "DOI:10.3389/frobt.2026.1788395": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.3389/frobt.2026.1788395",
+      "identity_tokens": [
+        "DOI:10.3389/frobt.2026.1788395"
+      ],
+      "reason": "二足車輪脚ロボットの多モード移動を対象に、動的ゲーティングとTop-Kスパース活性化を持つMoE深層強化学習で歩行・走行の切替を扱う研究で、ロボット制御応用であり対象外。",
+      "first_checked_at": "2026-12-04T12:53:12+00:00",
+      "last_checked_at": "2026-12-04T12:53:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Adaptive multi-mode locomotion for bipedal wheel-legged robots via sparse mixture-of-experts deep reinforcement learning"
+    },
+    "DOI:10.1016/j.etran.2024.100383": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1016/j.etran.2024.100383",
+      "identity_tokens": [
+        "DOI:10.1016/j.etran.2024.100383"
+      ],
+      "reason": "FlashAttention-2とCNNを融合したモデルで電池容量・健全度を推定する電池診断応用が主目的であり、注意機構は応用モデルの部品に過ぎないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:12+00:00",
+      "last_checked_at": "2026-12-04T12:53:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Resource-Efficient Artificial Intelligence for Battery Capacity Estimation using Convolutional FlashAttention Fusion Networks"
+    },
+    "arXiv:2610.34135": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.34135",
+      "identity_tokens": [
+        "arXiv:2610.34135"
+      ],
+      "reason": "無線マルチパスパラメータ予測で環境側TransformerのKV状態をリンク間で再利用・圧縮する通信応用の研究で、対象は無線伝搬予測でありLLMのKVキャッシュではないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:12+00:00",
+      "last_checked_at": "2026-12-04T12:53:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Environment-Adaptive Dynamic KV Cache for Multi-Path Parameter Prediction"
+    },
+    "arXiv:2505.14010": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.14010",
+      "identity_tokens": [
+        "arXiv:2505.14010"
+      ],
+      "reason": "超高精細画像のデヘイジング用視覚Transformerで、大気散乱を意識したKVキャッシュにより特徴保持と学習高速化を図る画像復元応用であり、LLM推論とは無関係なため対象外。",
+      "first_checked_at": "2026-12-04T12:53:12+00:00",
+      "last_checked_at": "2026-12-04T12:53:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "UHD Image Dehazing via anDehazeFormer with Atmospheric-aware KV Cache"
+    },
+    "arXiv:2609.04159": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.04159",
+      "identity_tokens": [
+        "arXiv:2609.04159"
+      ],
+      "reason": "セキュリティ運用センター向けに認証グラフのトポロジ推論をグラフ符号化と強化学習へ切り離しLLMエージェントは叙述生成に限定するSOC応用であり、LLMサービング機構ではないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:12+00:00",
+      "last_checked_at": "2026-12-04T12:53:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "SENTINEL-RL: Offloading Topological Reasoning from LLM Agents in the Security Operations Center"
+    },
+    "DOI:10.1109/cyberc66434.2025.00042": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/cyberc66434.2025.00042",
+      "identity_tokens": [
+        "DOI:10.1109/cyberc66434.2025.00042"
+      ],
+      "reason": "テキストと音声を融合するLLMへLoRA、AWQ量子化、知識蒸留を組み込んで感情・医療応用で評価する応用フレームワークであり、量子化は既存手法の利用に留まるため対象外。",
+      "first_checked_at": "2026-12-04T12:53:12+00:00",
+      "last_checked_at": "2026-12-04T12:53:12+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Text-speech collaboration LLM embedding low-rank adaptation, activation-aware weight quantization and knowledge distillation"
+    },
+    "SemanticScholar:bfc4b683d3221b631c8aed9861cb87cdb3ad78e4": {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:bfc4b683d3221b631c8aed9861cb87cdb3ad78e4",
+      "identity_tokens": [
+        "SemanticScholar:bfc4b683d3221b631c8aed9861cb87cdb3ad78e4",
+        "https://www.semanticscholar.org/paper/bfc4b683d3221b631c8aed9861cb87cdb3ad78e4"
+      ],
+      "reason": "Facebookの大規模深層学習推薦モデルの分散学習を対象に、ZionEX基盤と埋め込みテーブル分割などで学習を高速化する学習専用システムであり、推論ではないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:13+00:00",
+      "last_checked_at": "2026-12-04T12:53:13+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "High-performance, Distributed Training of Large-scale Deep Learning Recommendation Models"
+    },
+    "SemanticScholar:1839bac9595318ada04e5da38179f3add3b68d9f": {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:1839bac9595318ada04e5da38179f3add3b68d9f",
+      "identity_tokens": [
+        "SemanticScholar:1839bac9595318ada04e5da38179f3add3b68d9f",
+        "https://www.semanticscholar.org/paper/1839bac9595318ada04e5da38179f3add3b68d9f"
+      ],
+      "reason": "マルチタスクBERTへのLoRA適用による下流NLPタスクの微調整手法であり、推論システムへの貢献はない学習・適応手法。",
+      "first_checked_at": "2026-12-04T12:53:13+00:00",
+      "last_checked_at": "2026-12-04T12:53:13+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Low Rank Adaptation for Multitask BERT"
+    },
+    "SemanticScholar:1fec6cda7bd573434ed941c4e9f06d5cf895acfe": {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:1fec6cda7bd573434ed941c4e9f06d5cf895acfe",
+      "identity_tokens": [
+        "SemanticScholar:1fec6cda7bd573434ed941c4e9f06d5cf895acfe",
+        "https://www.semanticscholar.org/paper/1fec6cda7bd573434ed941c4e9f06d5cf895acfe"
+      ],
+      "reason": "医療推論モデルの自己修正をDPO選好データ構築で学習させるMed-REFLであり、医療応用向けの学習手法で推論機構ではない。",
+      "first_checked_at": "2026-12-04T12:53:13+00:00",
+      "last_checked_at": "2026-12-04T12:53:13+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "M ED -REFL: E NHANCING C OMPLEX R EASONING VIA F INE - GRAINED S ELF -C ORRECTION"
+    },
+    "SemanticScholar:26a51460caea05a9f435dffad707c5a9d30320a5": {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:26a51460caea05a9f435dffad707c5a9d30320a5",
+      "identity_tokens": [
+        "SemanticScholar:26a51460caea05a9f435dffad707c5a9d30320a5",
+        "https://www.semanticscholar.org/paper/26a51460caea05a9f435dffad707c5a9d30320a5"
+      ],
+      "reason": "動画推論でフレームを動的に要求するFiCOTをGRPOで学習させる映像理解の学習フレームワークであり、LLM推論システムではない。",
+      "first_checked_at": "2026-12-04T12:53:13+00:00",
+      "last_checked_at": "2026-12-04T12:53:13+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "F RAME M IND : F RAME -I NTERLEAVED C HAIN - OF - T HOUGHT FOR V IDEO R EASONING VIA R EINFORCE - MENT L EARNING"
+    },
+    "SemanticScholar:30c9d41bda8eff950602f3031c028d10ff2f2c80": {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:30c9d41bda8eff950602f3031c028d10ff2f2c80",
+      "identity_tokens": [
+        "SemanticScholar:30c9d41bda8eff950602f3031c028d10ff2f2c80",
+        "https://www.semanticscholar.org/paper/30c9d41bda8eff950602f3031c028d10ff2f2c80"
+      ],
+      "reason": "事前学習モデルの微調整にNVIB正則化を入れて汎化を改善する学習手法であり、推論高速化・サービングへの貢献はない。",
+      "first_checked_at": "2026-12-04T12:53:13+00:00",
+      "last_checked_at": "2026-12-04T12:53:13+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "F INE -T UNING P RETRAINED M ODELS WITH NVIB FOR I MPROVED G ENERALISATION"
+    },
+    "SemanticScholar:3ff9a50774eaa73b3a5a6f13a311f95a42d9dcf8": {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:3ff9a50774eaa73b3a5a6f13a311f95a42d9dcf8",
+      "identity_tokens": [
+        "SemanticScholar:3ff9a50774eaa73b3a5a6f13a311f95a42d9dcf8",
+        "https://www.semanticscholar.org/paper/3ff9a50774eaa73b3a5a6f13a311f95a42d9dcf8"
+      ],
+      "reason": "画像分類の知識蒸留で教師・生徒の信頼度ギャップを球面正規化で縮めるSpherical KDであり、CV向け学習手法でLLM推論とは無関係。",
+      "first_checked_at": "2026-12-04T12:53:13+00:00",
+      "last_checked_at": "2026-12-04T12:53:13+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "R EDUCING THE C APACITY G AP VIA S PHERICAL K NOWLEDGE D ISTILLATION"
+    },
+    "SemanticScholar:47154379e1d424133375b06a43cb1ef65d411edf": {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:47154379e1d424133375b06a43cb1ef65d411edf",
+      "identity_tokens": [
+        "SemanticScholar:47154379e1d424133375b06a43cb1ef65d411edf",
+        "https://www.semanticscholar.org/paper/47154379e1d424133375b06a43cb1ef65d411edf"
+      ],
+      "reason": "動画拡散モデルをパラメータ効率的に事後チューニングして長尺生成を可能にするExVideo系の学習手法であり、LLM推論対象外。",
+      "first_checked_at": "2026-12-04T12:53:13+00:00",
+      "last_checked_at": "2026-12-04T12:53:13+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "IDEO : E XTENDING V IDEO D IFFUSION M ODELS VIA P ARAMETER -E FFICIENT P OST -T UNING"
+    },
+    "SemanticScholar:51461c8a34124eee9d78f0bd749113ae1be5964b": {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:51461c8a34124eee9d78f0bd749113ae1be5964b",
+      "identity_tokens": [
+        "SemanticScholar:51461c8a34124eee9d78f0bd749113ae1be5964b",
+        "https://www.semanticscholar.org/paper/51461c8a34124eee9d78f0bd749113ae1be5964b"
+      ],
+      "reason": "二階最適化のスペクトル前処理ESOでLLM学習のオプティマイザ状態と計算量を削減する学習最適化であり、推論ではない。",
+      "first_checked_at": "2026-12-04T12:53:13+00:00",
+      "last_checked_at": "2026-12-04T12:53:13+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "ESO: Efficient Spectral Preconditioner for Second-Order Optimization"
+    },
+    "SemanticScholar:577bf770050bca9729e1385ad7ef76df9c75abbe": {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:577bf770050bca9729e1385ad7ef76df9c75abbe",
+      "identity_tokens": [
+        "SemanticScholar:577bf770050bca9729e1385ad7ef76df9c75abbe",
+        "https://www.semanticscholar.org/paper/577bf770050bca9729e1385ad7ef76df9c75abbe"
+      ],
+      "reason": "DistilBERTの微調整とデータ拡張で頑健な抽出型QAを作る学生プロジェクトであり、推論システムへの貢献はない。",
+      "first_checked_at": "2026-12-04T12:53:13+00:00",
+      "last_checked_at": "2026-12-04T12:53:13+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Building a Robust QA system"
+    },
+    "SemanticScholar:638eb075df6abc53fda626fbb0e4863ce329fe4c": {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:638eb075df6abc53fda626fbb0e4863ce329fe4c",
+      "identity_tokens": [
+        "SemanticScholar:638eb075df6abc53fda626fbb0e4863ce329fe4c",
+        "https://www.semanticscholar.org/paper/638eb075df6abc53fda626fbb0e4863ce329fe4c"
+      ],
+      "reason": "インコンテキスト知識編集で検索ランカーを信頼度で融合するFWE-IKEであり、検索・編集精度の手法で推論基盤ではない。",
+      "first_checked_at": "2026-12-04T12:53:13+00:00",
+      "last_checked_at": "2026-12-04T12:53:13+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Conﬁdence-Aware Ranker Ensembles for Robust In-Context Knowledge Editing"
+    },
+    "SemanticScholar:7160bb721da401ab5291b651b08f10a0306d011a": {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:7160bb721da401ab5291b651b08f10a0306d011a",
+      "identity_tokens": [
+        "SemanticScholar:7160bb721da401ab5291b651b08f10a0306d011a",
+        "https://www.semanticscholar.org/paper/7160bb721da401ab5291b651b08f10a0306d011a"
+      ],
+      "reason": "知識グラフ補完で未見関係をオントロジーとテキストのグラフ専門家融合で表すDMoGであり、LLMのMoE推論とは無関係なKG手法。",
+      "first_checked_at": "2026-12-04T12:53:13+00:00",
+      "last_checked_at": "2026-12-04T12:53:13+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Mixture-of-Graphs: Zero-shot Relational Learning for Knowledge Graph by Fusing Ontology and Textual Experts"
+    },
+    "SemanticScholar:8711ad7255617c91fcbf0d61363cfffb1df4fb5a": {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:8711ad7255617c91fcbf0d61363cfffb1df4fb5a",
+      "identity_tokens": [
+        "SemanticScholar:8711ad7255617c91fcbf0d61363cfffb1df4fb5a",
+        "https://www.semanticscholar.org/paper/8711ad7255617c91fcbf0d61363cfffb1df4fb5a"
+      ],
+      "reason": "マルチタスク強化学習のポリシーにMoEゲーティングを適用するRLアーキテクチャであり、LLM推論システムではない。",
+      "first_checked_at": "2026-12-04T12:53:13+00:00",
+      "last_checked_at": "2026-12-04T12:53:13+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "G LOBAL R ECURRENT G ATING OF M IXTURE OF E X - PERTS FOR M ULTI - TASK R EINFORCEMENT L EARNING"
+    },
+    "SemanticScholar:b2d3dece2167018ccbdf4b85ccec85ce2a8aaf9b": {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:b2d3dece2167018ccbdf4b85ccec85ce2a8aaf9b",
+      "identity_tokens": [
+        "SemanticScholar:b2d3dece2167018ccbdf4b85ccec85ce2a8aaf9b",
+        "https://www.semanticscholar.org/paper/b2d3dece2167018ccbdf4b85ccec85ce2a8aaf9b"
+      ],
+      "reason": "長文生成能力を測るベンチマークSGTの提案と評価のみであり、推論システムの機構提案はない。",
+      "first_checked_at": "2026-12-04T12:53:13+00:00",
+      "last_checked_at": "2026-12-04T12:53:13+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "S PINNING THE G OLDEN T HREAD : B ENCHMARKING L ONG -F ORM G ENERATION IN L ANGUAGE M ODELS"
+    },
+    "SemanticScholar:d0d2bff5389477d78c810fc5055395b20089f0ef": {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:d0d2bff5389477d78c810fc5055395b20089f0ef",
+      "identity_tokens": [
+        "SemanticScholar:d0d2bff5389477d78c810fc5055395b20089f0ef",
+        "https://www.semanticscholar.org/paper/d0d2bff5389477d78c810fc5055395b20089f0ef"
+      ],
+      "reason": "オフライン強化学習の将来方策近似FPAによるLLM推論モデルの事後学習手法であり、学習効率の話で推論実行機構ではない。",
+      "first_checked_at": "2026-12-04T12:53:13+00:00",
+      "last_checked_at": "2026-12-04T12:53:13+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Future Policy Approximation for Offline Reinforcement Learning Improves Mathematical Reasoning"
+    },
+    "SemanticScholar:da8cc4e341c70a49504aa3e61baf4082d0e5b6b9": {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:da8cc4e341c70a49504aa3e61baf4082d0e5b6b9",
+      "identity_tokens": [
+        "SemanticScholar:da8cc4e341c70a49504aa3e61baf4082d0e5b6b9",
+        "https://www.semanticscholar.org/paper/da8cc4e341c70a49504aa3e61baf4082d0e5b6b9"
+      ],
+      "reason": "データエージェントにおける意味層・オーケストレーション・メモリ圧縮の効果を行動面から評価した研究であり、評価のみで推論機構の提案はない。",
+      "first_checked_at": "2026-12-04T12:53:13+00:00",
+      "last_checked_at": "2026-12-04T12:53:13+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Same Context, Different Agents: A Behavioral Study of Semantic Layers, Orchestration and Compaction in Data Agents"
+    },
+    "DOI:10.1109/tgrs.2025.3543498": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/tgrs.2025.3543498",
+      "identity_tokens": [
+        "DOI:10.1109/tgrs.2025.3543498"
+      ],
+      "reason": "ハイパースペクトル画像とLiDARの統合分類CPLP-DMoEsで、候補擬似ラベル剪定とデュアルMixture-of-Expertsによるマルチモーダル融合を行うリモートセンシング分類研究であり、LLM推論とは無関係なため対象外。",
+      "first_checked_at": "2026-12-04T12:53:13+00:00",
+      "last_checked_at": "2026-12-04T12:53:13+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Joint Classification of Hyperspectral Images and LiDAR Data Based on Candidate Pseudo Labels Pruning and Dual Mixture of Experts"
+    },
+    "arXiv:2606.12240": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.12240",
+      "identity_tokens": [
+        "arXiv:2606.12240"
+      ],
+      "reason": "液体ニューラルネットワークの多変量時系列予測に複数時間スケールのエキスパートを持つMulti-Rate MoEを導入するモデル設計で、タイトルに訓練高速化を掲げるものの要旨の主眼は時系列モデリング精度であり、LLM推論システムへの貢献はないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:13+00:00",
+      "last_checked_at": "2026-12-04T12:53:13+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Multi-Rate Mixture of Experts for Accelerating Liquid Neural Network Training"
+    },
+    "arXiv:2610.07207": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.07207",
+      "identity_tokens": [
+        "arXiv:2610.07207"
+      ],
+      "reason": "DRMoETはMoE Transformerの学習目的関数として、ルーティング不良時に訓練不足エキスパートへ送られる問題へ分布ロバスト最適化を適用する学習手法であり、推論時の機構ではなく学習単独の改善のため対象外。",
+      "first_checked_at": "2026-12-04T12:53:13+00:00",
+      "last_checked_at": "2026-12-04T12:53:13+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Distributionally Robust Mixture-of-Experts Training"
+    },
+    "DOI:10.1145/3696409.3700169": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3696409.3700169",
+      "identity_tokens": [
+        "DOI:10.1145/3696409.3700169"
+      ],
+      "reason": "大腸内視鏡画像の小ポリープセグメンテーションMoE-Polypで、境界・空間・グローバルの各エキスパートを持つMoE型デコーダを提案する医療画像解析研究であり、LLM推論とは無関係なため対象外。",
+      "first_checked_at": "2026-12-04T12:53:13+00:00",
+      "last_checked_at": "2026-12-04T12:53:13+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "MoE-Polyp: Shifting More Attention to Small Polyp Segmentation via Mixture-of-Experts"
+    },
+    "SemanticScholar:ef0b717336ab5815cd65fcc683ebeec654e321d2": {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:ef0b717336ab5815cd65fcc683ebeec654e321d2",
+      "identity_tokens": [
+        "SemanticScholar:ef0b717336ab5815cd65fcc683ebeec654e321d2",
+        "https://www.semanticscholar.org/paper/ef0b717336ab5815cd65fcc683ebeec654e321d2"
+      ],
+      "reason": "Douyin向けマルチモーダル埋め込みモデルDMEの技術報告で、対照事前学習と潜在推論・再構成による埋め込みの意味十分性を学習するモデル訓練が主内容であり、十億規模索引への効率はbi-encoderとしての性質に留まり、LLM推論サービング機構への直接貢献は要旨にないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:13+00:00",
+      "last_checked_at": "2026-12-04T12:53:13+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Douyin Multimodal Embedding Model Technical Report"
+    },
+    "SemanticScholar:f3794c9ea4e5c3f2d7bd465088f5cab6c09c1bca": {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:f3794c9ea4e5c3f2d7bd465088f5cab6c09c1bca",
+      "identity_tokens": [
+        "SemanticScholar:f3794c9ea4e5c3f2d7bd465088f5cab6c09c1bca",
+        "https://www.semanticscholar.org/paper/f3794c9ea4e5c3f2d7bd465088f5cab6c09c1bca"
+      ],
+      "reason": "Transformerのヘッドとフィルタに学習可能なマスクを当てて影響の大きいパラメータだけを更新する機械アンラーニング手法SPE-Unlearnの提案で、忘却権対応のための訓練側処理であり、推論実行の高速化やサービング機構ではないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:13+00:00",
+      "last_checked_at": "2026-12-04T12:53:13+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "S TRUCTURE -A WARE P ARAMETER -E FFICIENT M ACHINE U NLEARNING ON T RANSFORMER M ODELS"
+    },
+    "arXiv:2312.03734": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2312.03734",
+      "identity_tokens": [
+        "arXiv:2312.03734"
+      ],
+      "reason": "一方のモダリティ表現を条件として凍結した他方エンコーダへプロンプトを与える条件付きプロンプトチューニングとMoPEによるマルチモーダル融合の学習手法で、訓練可能パラメータ0.7%という学習効率の話であり、LLM推論システムへの貢献はないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:13+00:00",
+      "last_checked_at": "2026-12-04T12:53:13+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Conditional Prompt Tuning for Multimodal Fusion"
+    },
+    "arXiv:2408.10517": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2408.10517",
+      "identity_tokens": [
+        "arXiv:2408.10517"
+      ],
+      "reason": "オフライン強化学習向けにMambaのトークンミキサを密な系列ミキサへ置換したDecision MetaMambaの提案で、RLタスクの性能とパラメータ効率を競う応用研究であり、LLM推論の実行機構とは無関係なため対象外。",
+      "first_checked_at": "2026-12-04T12:53:13+00:00",
+      "last_checked_at": "2026-12-04T12:53:13+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Decision MetaMamba: Enhancing Selective SSM in Offline RL with Heterogeneous Sequence Mixing"
+    },
+    "arXiv:2501.16322": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2501.16322",
+      "identity_tokens": [
+        "arXiv:2501.16322"
+      ],
+      "reason": "勾配降下による行列分解の暗黙バイアスを、ノルム球制約と対角因子を持つ新しい分解モデルUDVで理論的・実験的に示す研究で、低ランク表現の学習理論が主内容であり、推論システムの機構ではないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:13+00:00",
+      "last_checked_at": "2026-12-04T12:53:13+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Implicit Bias in Matrix Factorization and its Explicit Realization in a New Architecture"
+    },
+    "arXiv:2503.13004": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.13004",
+      "identity_tokens": [
+        "arXiv:2503.13004"
+      ],
+      "reason": "3D点群生成の拡散モデルに潜在Mambaブロックと時間変化する周波数エンコーダを組み込んだTFDMの提案で、ShapeNetでの生成品質と生成時の計算量削減を扱う画像・3D生成応用であり、LLM推論システムとは無関係なため対象外。",
+      "first_checked_at": "2026-12-04T12:53:13+00:00",
+      "last_checked_at": "2026-12-04T12:53:13+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "TFDM: Time-Variant Frequency-Based Point Cloud Diffusion with Mamba"
+    },
+    "arXiv:2504.12323": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2504.12323",
+      "identity_tokens": [
+        "arXiv:2504.12323"
+      ],
+      "reason": "RAG導入がLLMの公平性へ与える影響をモデル規模・検索器・検索源を変えて実験分析し、FairFTとFairFilterで公平性改善を図る研究で、公平性の評価と緩和が主目的であり推論効率やサービング機構への貢献はないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:14+00:00",
+      "last_checked_at": "2026-12-04T12:53:14+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "The Other Side of the Coin: Exploring Fairness in Retrieval-Augmented Generation"
+    },
+    "arXiv:2506.12474": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2506.12474",
+      "identity_tokens": [
+        "arXiv:2506.12474"
+      ],
+      "reason": "逆強化学習で推論した多様な報酬関数とMambaブロック＋グラフ注意による交通エージェントの軌跡予測手法で、都市交差点・ラウンドアバウトでの運転行動モデリング応用であり、LLM推論とは無関係なため対象外。",
+      "first_checked_at": "2026-12-04T12:53:14+00:00",
+      "last_checked_at": "2026-12-04T12:53:14+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Generalizable Trajectory Prediction via Inverse Reinforcement Learning with Mamba-Graph Architecture"
+    },
+    "arXiv:2506.20699": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2506.20699",
+      "identity_tokens": [
+        "arXiv:2506.20699"
+      ],
+      "reason": "文脈の発見・維持を担う構造的学習理論StrLTと幅（width）の概念、足場と流れを分離するstructural decoupling原理を提示する一般化・整合性の理論論文で、推論システムの具体機構を扱わないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:14+00:00",
+      "last_checked_at": "2026-12-04T12:53:14+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Structural Decoupling: A Scaffold-Flow Theory of Generalization and Alignment"
+    },
+    "arXiv:2507.01213": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2507.01213",
+      "identity_tokens": [
+        "arXiv:2507.01213"
+      ],
+      "reason": "アスペクトベース感情分析向けにアスペクトゲート付きmLSTMとFlipMix融合を備えたxLSTMモデルAF-MATの提案で、製品レビュー等の意見抽出タスクの精度を競うNLP応用であり、LLM推論の実行機構ではないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:14+00:00",
+      "last_checked_at": "2026-12-04T12:53:14+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "AF-MAT: Aspect-aware Flip-and-Fuse xLSTM for Aspect-based Sentiment Analysis"
+    },
+    "arXiv:2508.20867": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2508.20867",
+      "identity_tokens": [
+        "arXiv:2508.20867"
+      ],
+      "reason": "複数情報源から検索して長文を合成するRAGを評価するベンチマークMSRS-Story／MSRS-Meetと評価枠組みの構築が主内容で、評価のみの研究であり推論システムへの機構的貢献はないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:14+00:00",
+      "last_checked_at": "2026-12-04T12:53:14+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "MSRS: Evaluating Multi-Source Retrieval-Augmented Generation"
+    },
+    "arXiv:2509.03426": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.03426",
+      "identity_tokens": [
+        "arXiv:2509.03426"
+      ],
+      "reason": "密な動画キャプション生成向けに転移状態を持つ状態空間モデルでSSMを時間方向へ拡張し、オンライン生成と7分の1のFLOPsを示すが、対象は動画理解タスクのモデル改良でありLLM推論サービングの機構ではないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:14+00:00",
+      "last_checked_at": "2026-12-04T12:53:14+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Time-Scaling State-Space Models for Dense Video Captioning"
+    },
+    "arXiv:2510.16466": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.16466",
+      "identity_tokens": [
+        "arXiv:2510.16466"
+      ],
+      "reason": "顧客レビューの動向をビジネス洞察へ変換するReviewSenseがタイトル自体に明示され、LLM推論の技術要素を含まない経営分析応用のため対象外。",
+      "first_checked_at": "2026-12-04T12:53:14+00:00",
+      "last_checked_at": "2026-12-04T12:53:14+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "ReviewSense: Transforming Customer Review Dynamics into Actionable Business Insights"
+    },
+    "arXiv:2510.22075": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.22075",
+      "identity_tokens": [
+        "arXiv:2510.22075"
+      ],
+      "reason": "実世界のコード修復を対象とするエージェント強化学習がタイトル自体に明示され、推論サービングやデコード等の技術要素を含まない学習・応用研究のため対象外。",
+      "first_checked_at": "2026-12-04T12:53:14+00:00",
+      "last_checked_at": "2026-12-04T12:53:14+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Agentic Reinforcement Learning for Real-World Code Repair"
+    },
+    "arXiv:2511.03943": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2511.03943",
+      "identity_tokens": [
+        "arXiv:2511.03943"
+      ],
+      "reason": "映像の行動局在化のための距離回帰と連続深度を扱うTemporal Zoom Networksがタイトル自体に明示され、LLM推論の技術要素を含まないコンピュータビジョン応用のため対象外。",
+      "first_checked_at": "2026-12-04T12:53:14+00:00",
+      "last_checked_at": "2026-12-04T12:53:14+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Temporal Zoom Networks: Distance Regression and Continuous Depth for Efficient Action Localization"
+    },
+    "arXiv:2511.12101": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2511.12101",
+      "identity_tokens": [
+        "arXiv:2511.12101"
+      ],
+      "reason": "拡散ポリシーの行動バックボーンの凍結・共有・縮小がタイトル自体に明示され、ロボット制御ポリシーのモデル設計でありLLM推論の技術要素を含まないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:14+00:00",
+      "last_checked_at": "2026-12-04T12:53:14+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Freeze, Share, Shrink: Rethinking the Action Backbone in Diffusion Policies"
+    },
+    "arXiv:2512.01010": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.01010",
+      "identity_tokens": [
+        "arXiv:2512.01010"
+      ],
+      "reason": "単位物理プリミティブによる科学コード合成Chain of Unit-Physicsがタイトル自体に明示され、科学計算コード生成の応用でありLLM推論システムの技術要素を含まないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:14+00:00",
+      "last_checked_at": "2026-12-04T12:53:14+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Chain of Unit-Physics: A Primitive-Centric Approach to Scientific Code Synthesis"
+    },
+    "arXiv:2512.06949": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.06949",
+      "identity_tokens": [
+        "arXiv:2512.06949"
+      ],
+      "reason": "非メラノーマ皮膚組織学の関係グラフ解析のための神経組織関係モデリングがタイトル自体に明示され、病理画像解析の医療応用でありLLM推論の技術要素を含まないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:14+00:00",
+      "last_checked_at": "2026-12-04T12:53:14+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Can We Go Beyond Visual Features? Neural Tissue Relation Modeling for Relational Graph Analysis in Non-Melanoma Skin Histology"
+    },
+    "DOI:10.3390/rs18193396": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.3390/rs18193396",
+      "identity_tokens": [
+        "DOI:10.3390/rs18193396"
+      ],
+      "reason": "赤外線小目標検出向けPTBD-Netで、階層特徴の双方向キャリブレーションと局所応答統計に基づくResponse-Aware MoEによる目標・背景識別が主内容であり、検出精度向上を目的とする画像処理応用でLLM推論機構への貢献はないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:14+00:00",
+      "last_checked_at": "2026-12-04T12:53:14+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "PTBD-Net: Bidirectional Hierarchical Calibration and Response-Aware Mixture of Experts for Infrared Small Target Detection"
+    },
+    "DOI:10.64898/2026.06.02.729708": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.64898/2026.06.02.729708",
+      "identity_tokens": [
+        "DOI:10.64898/2026.06.02.729708"
+      ],
+      "reason": "酵素配列から融解温度・最適温度・最適pHを予測するEnzOracleで、分類誘導型MoEは酵素の環境適応予測のためのバイオ応用であり、LLM推論システムとは無関係なため対象外。",
+      "first_checked_at": "2026-12-04T12:53:14+00:00",
+      "last_checked_at": "2026-12-04T12:53:14+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "EnzOracle: Mechanism-aware prediction of enzyme environmental adaptation via a classification-guided mixture-of-experts framework"
+    },
+    "arXiv:2603.15541": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.15541",
+      "identity_tokens": [
+        "arXiv:2603.15541"
+      ],
+      "reason": "全対近最短経路（APNSP）ルーティング向けの二層Ca-MoEで、局所／大域特徴の専門家による転送先選択とオンライン・メタ学習が主内容であり、対象はグラフ／ネットワーク経路探索であってLLMのMoE推論ではないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:14+00:00",
+      "last_checked_at": "2026-12-04T12:53:14+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Bridging Local and Global Knowledge: Cascaded Mixture-of-Experts Learning for Near-Shortest Path Routing"
+    },
+    "arXiv:2605.28229": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.28229",
+      "identity_tokens": [
+        "arXiv:2605.28229"
+      ],
+      "reason": "VLMの画像から動画への転移学習向けVidPrismで、空間理解と時間モデリングに特化した異種時間MoE・多レートサンプリングによる動画認識精度向上が目的であり、LLM推論サービングへの貢献はないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:14+00:00",
+      "last_checked_at": "2026-12-04T12:53:14+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "VidPrism: Heterogeneous Mixture of Experts for Image-to-Video Transfer"
+    },
+    "arXiv:2606.16580": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.16580",
+      "identity_tokens": [
+        "arXiv:2606.16580"
+      ],
+      "reason": "土壌有機炭素予測向けSpTGNNで、リモートセンシング特徴の異種グラフ注意と4ストリーム融合用スパースMoEは農業・環境予測応用であり、LLM推論システムとは無関係なため対象外。",
+      "first_checked_at": "2026-12-04T12:53:14+00:00",
+      "last_checked_at": "2026-12-04T12:53:14+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Multi-Modal Spatio-Temporal Graph Neural Network with Mixture of Experts for Soil Organic Carbon Prediction"
+    },
+    "arXiv:2608.22820": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.22820",
+      "identity_tokens": [
+        "arXiv:2608.22820"
+      ],
+      "reason": "視覚認識の公平性向けFAMoEで、サブグループ再重み付けとゲートエントロピー正則化によるルーティング誘発バイアスの学習時是正が主内容であり、推論実行の高速化・サービング機構ではないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:14+00:00",
+      "last_checked_at": "2026-12-04T12:53:14+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Fairness-Aware Mixture-of-Experts via Subgroup Reweighting and Gate Regularization"
+    },
+    "DOI:10.1109/tgrs.2022.3208226": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/tgrs.2022.3208226",
+      "identity_tokens": [
+        "DOI:10.1109/tgrs.2022.3208226"
+      ],
+      "reason": "プレスタック3パラメータ地震波インバージョン向けマルチタスク学習PMMOEで、専門家分割は地層物性推定のための地球物理応用であり、LLM推論とは無関係なため対象外。",
+      "first_checked_at": "2026-12-04T12:53:14+00:00",
+      "last_checked_at": "2026-12-04T12:53:14+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Pertinent Multigate Mixture-of-Experts-Based Prestack Three-Parameter Seismic Inversion"
+    },
+    "arXiv:2203.15258": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2203.15258",
+      "identity_tokens": [
+        "arXiv:2203.15258"
+      ],
+      "reason": "近平面異方性反射率の取得向け深層ゲート付きMoEで、測光測定から専用デコーダを選択する再構成手法はグラフィクス計測応用であり、ここでの効率は取得帯域の削減であってLLM推論効率ではないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:14+00:00",
+      "last_checked_at": "2026-12-04T12:53:14+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Efficient Reflectance Capture With a Deep Gated Mixture-of-Experts"
+    },
+    "arXiv:2412.05821": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2412.05821",
+      "identity_tokens": [
+        "arXiv:2412.05821"
+      ],
+      "reason": "マルチモーダル多段質問応答を含意木生成と統合する手法で、MoEは事実検索とQAのマルチタスク学習における知識共有・干渉防止に使われる応用側の仕組みであり、LLM推論システムへの貢献はないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:14+00:00",
+      "last_checked_at": "2026-12-04T12:53:14+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "An Entailment Tree Generation Approach for Multimodal Multi-Hop Question Answering with Mixture-of-Experts and Iterative Feedback Mechanism"
+    },
+    "DOI:10.1109/tmc.2025.3567179": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/tmc.2025.3567179",
+      "identity_tokens": [
+        "DOI:10.1109/tmc.2025.3567179"
+      ],
+      "reason": "モバイル視覚理解の継続学習向けMoEアダプタで、既存視覚モデルの重みを固定し新知識を低計算で追加学習することが主目的であり、対象は視覚モデルの継続適応であってLLM推論ではないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:14+00:00",
+      "last_checked_at": "2026-12-04T12:53:14+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Mixture-of-Experts as Continual Knowledge Adapter for Mobile Vision Understanding"
+    },
+    "DOI:10.1109/smc58881.2025.11342812": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/smc58881.2025.11342812",
+      "identity_tokens": [
+        "DOI:10.1109/smc58881.2025.11342812"
+      ],
+      "reason": "多視点マンモグラフィ分類向けMammo-Mambaで、MambaVisionにSequential MoEを組み込むのは乳癌CADの特徴精緻化のためであり、医療画像応用であってLLM推論システムとは無関係なため対象外。",
+      "first_checked_at": "2026-12-04T12:53:14+00:00",
+      "last_checked_at": "2026-12-04T12:53:14+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Mammo-Mamba: A Hybrid State-Space and Transformer Architecture with Sequential Mixture of Experts for Multi-View Mammography"
+    },
+    "DOI:10.1109/bigdata62323.2024.10825733": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/bigdata62323.2024.10825733",
+      "identity_tokens": [
+        "DOI:10.1109/bigdata62323.2024.10825733"
+      ],
+      "reason": "マルチモーダル医療LLM向けに事前学習済みMed MoEの重み複写と知識蒸留で医療タスクへ適応させる研究で、主目的は医療応用の精度と軽量化であり、推論サービング機構への直接貢献は要旨にないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:14+00:00",
+      "last_checked_at": "2026-12-04T12:53:14+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Knowledge Distillation in Mixture of Experts for Multi-Modal Medical LLMs"
+    },
+    "DOI:10.3390/info16060483": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.3390/info16060483",
+      "identity_tokens": [
+        "DOI:10.3390/info16060483"
+      ],
+      "reason": "文字レベルTransformerで基本MoE・top-k・容量係数ルーティングを比較し、MoEが学習時間増と推論速度低下（最大56%）を伴うことを示した実測評価で、新たな推論機構の提案ではなく対象規模もLLMサービングではないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:14+00:00",
+      "last_checked_at": "2026-12-04T12:53:14+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Dynamic Mixture of Experts for Adaptive Computation in Character-Level Transformers"
+    },
+    "arXiv:2409.02050": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2409.02050",
+      "identity_tokens": [
+        "arXiv:2409.02050"
+      ],
+      "reason": "コードスイッチング音声認識向けCollaborative-MoEで、言語識別（LID）重みによる専門家グループ協調はASR精度向上のための応用手法であり、MoEの効率的推論特性の維持は副次的言及に留まるため対象外。",
+      "first_checked_at": "2026-12-04T12:53:14+00:00",
+      "last_checked_at": "2026-12-04T12:53:14+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Enhancing Code-Switching Speech Recognition With LID-Based Collaborative Mixture of Experts Model"
+    },
+    "DOI:10.1038/s41598-025-98185-8": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1038/s41598-025-98185-8",
+      "identity_tokens": [
+        "DOI:10.1038/s41598-025-98185-8"
+      ],
+      "reason": "生物学文献データベース向けにBERTのMLPを専門家化したMoE拡張と共引用対照学習で科学文献埋め込みを改善する研究で、スループット維持は副次的性質であり主目的は生物分野の埋め込み精度であるため対象外。",
+      "first_checked_at": "2026-12-04T12:53:14+00:00",
+      "last_checked_at": "2026-12-04T12:53:14+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Contrastive learning and mixture of experts enables precise vector embeddings in biological databases"
+    },
+    "arXiv:2507.05685": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2507.05685",
+      "identity_tokens": [
+        "arXiv:2507.05685"
+      ],
+      "reason": "連邦学習とMoEを組み合わせた大規模AIモデルの学習が対象で、クライアントとエキスパートの動的整合という学習時の概念設計に留まり、LLM推論サービングへの貢献ではないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:14+00:00",
+      "last_checked_at": "2026-12-04T12:53:14+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Efficient Training of Large-Scale AI Models Through Federated Mixture-of-Experts: A System-Level Approach"
+    },
+    "DOI:10.1109/telfor67910.2025.11314365": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/telfor67910.2025.11314365",
+      "identity_tokens": [
+        "DOI:10.1109/telfor67910.2025.11314365"
+      ],
+      "reason": "Ollama上の31モデルをCPU/GPUで実行し電力とCO2を測るベンチマーク評価のみで、推論システムの新しい機構や最適化の提案がないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:14+00:00",
+      "last_checked_at": "2026-12-04T12:53:14+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Small Prompts, Big Energy and CO2 Impact: Benchmarking Ollama LLMs on CPU and GPU"
+    },
+    "DOI:10.21437/interspeech.2019-2799": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.21437/interspeech.2019-2799",
+      "identity_tokens": [
+        "DOI:10.21437/interspeech.2019-2799"
+      ],
+      "reason": "短編映画に対する観客の皮膚電気活動による注意水準を音声LSTM-MoEで予測する生理・映像応用の分類研究で、LLM推論とは無関係なため対象外。",
+      "first_checked_at": "2026-12-04T12:53:14+00:00",
+      "last_checked_at": "2026-12-04T12:53:14+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Predicting Group-Level Skin Attention to Short Movies from Audio-Based LSTM-Mixture of Experts Models"
+    },
+    "SemanticScholar:d3c0c7ecc8cf088e7a69e9810835788796c1b0f5": {
+      "classification": "unrelated",
+      "canonical_id": "SemanticScholar:d3c0c7ecc8cf088e7a69e9810835788796c1b0f5",
+      "identity_tokens": [
+        "SemanticScholar:d3c0c7ecc8cf088e7a69e9810835788796c1b0f5",
+        "https://www.semanticscholar.org/paper/d3c0c7ecc8cf088e7a69e9810835788796c1b0f5"
+      ],
+      "reason": "ドメイン外質問応答の汎化を目的に、専門モデルアンサンブルとしてのMoEとドメイン敵対的学習を比較するNLP応用研究で、MoE推論システムの機構ではないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:14+00:00",
+      "last_checked_at": "2026-12-04T12:53:14+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Comparing Mixture of Experts and Domain Adversarial Training with Data Augmentation in Out-of-Domain Question Answering"
+    },
+    "DOI:10.1109/tc.2022.3180991": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/tc.2022.3180991",
+      "identity_tokens": [
+        "DOI:10.1109/tc.2022.3180991"
+      ],
+      "reason": "HOMEはGPUメモリ不足下のDNN学習を対象にテンソルのスワップと再計算の配置を最適化する学習用メモリ管理であり、推論サービングではないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:14+00:00",
+      "last_checked_at": "2026-12-04T12:53:14+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "HOME: A Holistic GPU Memory Management Framework for Deep Learning"
+    },
+    "DOI:10.1109/ais69919.2026.11621081": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ais69919.2026.11621081",
+      "identity_tokens": [
+        "DOI:10.1109/ais69919.2026.11621081"
+      ],
+      "reason": "Hopper級GPUエンクレーブ下のvLLM性能を系列長とバッチ方針で定量化した機密推論のオーバーヘッド計測のみで、新しいサービング機構の提案がないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:14+00:00",
+      "last_checked_at": "2026-12-04T12:53:14+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Sealed Tokens, Open Throughput: LLM Serving Performance under Hopper-Class GPU Enclaves"
+    },
+    "arXiv:2605.25375": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.25375",
+      "identity_tokens": [
+        "arXiv:2605.25375"
+      ],
+      "reason": "地理的に分散したLLM学習のパイプライン並列スケジューリングを帯域と電力価格で最適化する学習専用の研究で、推論処理ではないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:14+00:00",
+      "last_checked_at": "2026-12-04T12:53:14+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Bandwidth-Aware and Cost-Efficient Pipeline Parallel Scheduling in Geo-Distributed LLM Training"
+    },
+    "arXiv:2508.02001": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2508.02001",
+      "identity_tokens": [
+        "arXiv:2508.02001"
+      ],
+      "reason": "ネットワーク基盤モデルをSmartNICへオフロードするトラフィック解析システムNepcoはセキュリティ向けネットワーク応用が主目的で、LLM推論基盤の研究ではないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:14+00:00",
+      "last_checked_at": "2026-12-04T12:53:14+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Versatile yet Efficient Network Traffic Analysis: Offloading Network Foundation Model to SmartNIC"
+    },
+    "DOI:10.1109/ccgrid57682.2023.00031": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ccgrid57682.2023.00031",
+      "identity_tokens": [
+        "DOI:10.1109/ccgrid57682.2023.00031"
+      ],
+      "reason": "重みバッファやテンソル圧縮によるパイプライン並列の提案は大規模モデルの学習高速化が目的で、推論サービングへの貢献ではないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:14+00:00",
+      "last_checked_at": "2026-12-04T12:53:14+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "A Deep Learning Pipeline Parallel Optimization Method"
+    },
+    "DOI:10.1145/3712031.3712325": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3712031.3712325",
+      "identity_tokens": [
+        "DOI:10.1145/3712031.3712325"
+      ],
+      "reason": "Libraはスワップと再計算を組み合わせたテンソル再実体化でDNN学習時のピークGPUメモリを下げる学習専用フレームワークであり、推論ではないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:14+00:00",
+      "last_checked_at": "2026-12-04T12:53:14+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "Libra: A Python-Level Tensor Re-Materialization Strategy for Reducing Deep Learning GPU Memory Usage"
+    },
+    "DOI:10.1145/3368926.3369690": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3368926.3369690",
+      "identity_tokens": [
+        "DOI:10.1145/3368926.3369690"
+      ],
+      "reason": "BK.Synapseは物体検出モデルの学習を複数ノードへ分散する学習フレームワークで、推論処理の高速化やサービング機構ではないため対象外。",
+      "first_checked_at": "2026-12-04T12:53:14+00:00",
+      "last_checked_at": "2026-12-04T12:53:14+00:00",
+      "linked_from": [
+        "i",
+        "k",
+        "l",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "title": "BK.Synapse: A scalable distributed training framework for deep learning"
     }
   }
 }

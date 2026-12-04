@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0a27e8e2d0e818be-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2505.08719",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2505.08719",
+    "identity_tokens": [
+      "arXiv:2505.08719"
+    ],
+    "reason": "クラウドLLMのプライバシーと帯域制約に対し、ローカルSLMと協調するプライバシー配慮型ワイヤレス協調MoE枠組みPWC-MoEを提案するが、主眼は無線通信とプライバシーであり推論配置やサービング機構の具体性が薄いため保留寄り。",
+    "first_checked_at": "2026-12-04T12:53:11+00:00",
+    "last_checked_at": "2026-12-04T12:53:11+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "PWC-MoE: Privacy-Aware Wireless Collaborative Mixture of Experts"
+  },
+  "processed_at": "2026-12-04T12:53:11+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0a27e8e2d0e8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

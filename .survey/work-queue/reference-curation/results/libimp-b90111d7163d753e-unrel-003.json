@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b90111d7163d753e-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.07207",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.07207",
+    "identity_tokens": [
+      "arXiv:2610.07207"
+    ],
+    "reason": "DRMoETはMoE Transformerの学習目的関数として、ルーティング不良時に訓練不足エキスパートへ送られる問題へ分布ロバスト最適化を適用する学習手法であり、推論時の機構ではなく学習単独の改善のため対象外。",
+    "first_checked_at": "2026-12-04T12:53:13+00:00",
+    "last_checked_at": "2026-12-04T12:53:13+00:00",
+    "linked_from": [
+      "i",
+      "k",
+      "l",
+      "o",
+      "r",
+      "s",
+      "t",
+      "w"
+    ],
+    "title": "Distributionally Robust Mixture-of-Experts Training"
+  },
+  "processed_at": "2026-12-04T12:53:13+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b90111d7163d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
