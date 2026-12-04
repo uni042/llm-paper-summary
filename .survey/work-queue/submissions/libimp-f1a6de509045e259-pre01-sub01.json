@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Serving Heterogeneous Machine Learning Models on Multi-GPU Servers with Spatio-Temporal Sharing",
+      "source_url": "https://www.semanticscholar.org/paper/de036947d8cfc1b6164d55b2470fd8020f086c4c",
+      "year": 2022,
+      "published": null,
+      "venue": "USENIX Annual Technical Conference",
+      "citation_count": 207,
+      "citation_count_source": "semantic_scholar",
+      "abstract": null,
+      "identifiers": [
+        "SemanticScholar:de036947d8cfc1b6164d55b2470fd8020f086c4c"
+      ],
+      "semantic_scholar_id": "de036947d8cfc1b6164d55b2470fd8020f086c4c",
+      "canonical_id": "SemanticScholar:de036947d8cfc1b6164d55b2470fd8020f086c4c",
+      "authors": [
+        "Seungbeom Choi",
+        "Sun-Ho Lee",
+        "Yeonjae Kim",
+        "Jongse Park",
+        "Youngjin Kwon",
+        "Jaehyuk Huh"
+      ],
+      "priority": 217,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 10,
+        "citations": 207,
+        "citation_count": 207,
+        "total": 217,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 1617,
+        "matched_prestigious_venue": "USENIX Annual Technical Conference"
+      },
+      "reason": "複数GPU上で異種MLモデルをSLO制約下でサービングするため、GPU空間分割による仮想GPU『gpulet』と時空間共有スケジューリング、干渉予測とオートスケールを提案しスループット61.7%向上を示した推論サービング基盤そのものの貢献である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "DVABatch: Diversity-aware Multi-Entry Multi-Exit Batching for Efficient Processing of DNN Services on GPUs",
+      "source_url": "https://www.semanticscholar.org/paper/2d27d6293268e92390f9aba0320fcea3fe4e7cd3",
+      "year": 2022,
+      "published": null,
+      "venue": "USENIX Annual Technical Conference",
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": null,
+      "identifiers": [
+        "SemanticScholar:2d27d6293268e92390f9aba0320fcea3fe4e7cd3"
+      ],
+      "semantic_scholar_id": "2d27d6293268e92390f9aba0320fcea3fe4e7cd3",
+      "canonical_id": "SemanticScholar:2d27d6293268e92390f9aba0320fcea3fe4e7cd3",
+      "authors": [
+        "Wei-Hao Cui",
+        "Han Zhao",
+        "Quan Chen",
+        "Hao Wei",
+        "Zi-Rui Li",
+        "De-Ze Zeng",
+        "Chao Li",
+        "Min-Yi Guo"
+      ],
+      "priority": 14,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 10,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 14,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 1617,
+        "matched_prestigious_venue": "USENIX Annual Technical Conference"
+      },
+      "reason": "DNNサービングのバッチ処理を多入口・多出口化するDVABatchを提案し、実行中バッチをnew/stretch/splitのメタ操作と段階別executorで調整して平均レイテンシ46.4%削減と最大2.12倍のスループットを示した推論実行時バッチングの直接貢献である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "BBP-DNS: Batch-Block Parallelism and Dual-NoC Scheduling for Accelerating GPT on Edge Devices",
+      "source_url": "https://doi.org/10.1109/ISEDA65950.2025.11100292",
+      "year": 2025,
+      "published": "2025-05-09",
+      "venue": "2025 International Symposium of Electronics Design Automation (ISEDA)",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": null,
+      "identifiers": [
+        "SemanticScholar:5a37831b6308052b2619c2bf251e6ad2a495c444"
+      ],
+      "semantic_scholar_id": "5a37831b6308052b2619c2bf251e6ad2a495c444",
+      "doi": "10.1109/ISEDA65950.2025.11100292",
+      "canonical_id": "DOI:10.1109/ISEDA65950.2025.11100292",
+      "authors": [
+        "Shuai Yuan",
+        "Dan Niu",
+        "Huatao Zhao",
+        "Shiyuan Liu",
+        "Zhou Jin",
+        "Chang-Yin Sun"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 574,
+        "matched_prestigious_venue": null
+      },
+      "reason": "エッジデバイスへのGPT展開のため、テンソル分割とバッチスケジューリングを自動化するBatch-Block並列化とDual-NoCスケジューリングを提案し、限られたメモリ・計算資源下でのエッジ推論実行を扱う推論システムの直接貢献である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-f1a6de509045",
+    "round": "libimp-f1a6de509045e259-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 3,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-f1a6de509045e259-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-f1a6de509045e259-pre01.json",
+    "receipt": "sha256:f51c6970492a45d5ba74b1058c3bacfbbf3c4330c779872c6616863e199ada46"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-f1a6de509045",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
