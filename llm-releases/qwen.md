@@ -8,6 +8,7 @@ Qwenファミリーの主要な新規公開・一般提供モデルを、新し�
 
 | リリース日 | モデル | 簡単な説明 | 公式リンク |
 |---|---|---|---|
+| 2026-12-04 | Qwen4-35B-A3B | Qwen4系列初の重み公開（open-weight）モデル。ネイティブマルチモーダルMoE（text / image / video入力→text出力）。主モデル約35B・1 tokenあたり有効約3B（HFブログは約3.8Bと併記）に、Per-Layer N-gram Embedding約20.5Bと複数トークン予測（MTP）約2Bを含み、総量は約56B。256 routed experts、40 layers、隠れ次元2048。線形注意（Gated DeltaNet）とQwen Sparse AttentionのハイブリッドにGatedResidualを組み合わせ、ネイティブcontext 1,048,576-token。ライセンスはApache-2.0。checkpointはBF16 / FP8 / OMLX / GGUF（Q4_K_M・Q6_K・Q8_0）で、Transformers・llama.cpp・vLLM・SGLang・MLX等へday-0対応。Apple Silicon M5・Q4量子化・draft 3-token条件でMTP投機的デコードにより生成速度+22%と発表（Qwen/HF側の自己申告値で独立検証なし）。Qwen Cloud API（モデル名 `qwen4-35b-a3b`）はモデルカード上で「soon」扱い。 | https://huggingface.co/blog/qwen4 |
 | 2026-11-16 | Qwen4-Max | Qwen4世代のflagshipが一般提供（GA）。11月11日のToken Plan限定previewを経て、従量課金API（Model Studio / QwenCloud）でも利用可能に。context length 1,000,000-token、text / image / video入力、thinkingは既定で有効、最大出力は131,072-token（thinking時は262,144-token）。総parameterは2.4T級とされるがactive parameter等の内訳は未公表。**重みは非公開で、fine-tuningも不可のAPI専用モデル**としてopen-weightと区別する。価格はシンガポールregionで入力$1.50 / 出力$4.50（各100万token）。 | https://www.alibabacloud.com/help/en/model-studio/qwen4-max |
 | 2026-09-02 | Qwen3.8-Max-0902 | Qwen3.8-Maxの更新snapshot。software開発、長時間tool実行、複数toolをまたぐ処理、chart / document / image / video理解を強化したAPIモデル。基盤は2.4T級MoEで、最大1M-token contextとmultimodal入力を維持する。**0902 snapshot自体のopen-weight checkpointは確認されておらず、ローカル実行用weightの公開とは別扱い。** | https://www.qwencloud.com/models/qwen3.8-max-0902 |
 | 2026-08-26 | Qwen3.8-Flash-Next | Qwen4へ向けた次世代architectureを先行採用したopen-weight multimodal MoE。非常に大きい総parameterを持ちながら、各tokenで選択するexpertを絞ってactive parametersを小さくし、dense modelより計算量を抑える設計。長contextとtext / visual入力を対象とする。 | https://qwen.ai/blog?id=qwen3.8-flash-next |
@@ -15,6 +16,13 @@ Qwenファミリーの主要な新規公開・一般提供モデルを、新し�
 | 2026-04-21 | Qwen3.6-27B | 約27B parameterを毎token使用するdense model。MoEのように一部expertだけを選ぶ構造ではないため、同程度の総parameterを持つMoEより1 tokenあたりの演算量は大きくなりやすい一方、実行構造は単純。量子化すれば単一workstationでのローカル利用も検討できるサイズ帯。 | https://qwen.ai/blog?id=qwen3.6-27b |
 | 2026-04-18 | Qwen3.6-Max-Preview | Qwen3.6世代の最大級APIモデルのpreview。複雑な推論、tool利用、長いmulti-step taskを主対象とする。preview提供であり、open-weight modelとは区別する。 | https://qwen.ai/blog?id=qwen3.6-max-preview |
 | 2026-04-15 | Qwen3.6-35B-A3B | 総約35Bのweightを持つ一方、1 tokenでは約3B相当のexpertだけを使うopen-weight MoE。model file自体は35B級の保存容量を必要とするが、tokenごとの主なexpert演算量は約3B級まで抑える設計。 | https://qwen.ai/blog?id=qwen3.6-35b-a3b |
+
+## Qwen4-35B-A3B 詳細
+
+Qwen TeamとHugging Faceの共同発表（2026-12-04）で公開された、Qwen4系列初の重み公開モデル。テキスト・画像・動画を入力しテキストを出力するネイティブマルチモーダルMoEで、線形注意（Gated DeltaNet）とQwen Sparse Attentionを層ごとに組み合わせるハイブリッド構成にGatedResidualを加え、長い文脈でも全位置へ同じ注意計算をかけ続けない設計を採る。主モデル約35B（有効約3B）とは別に、Per-Layer N-gram Embedding約20.5BとMTP約2Bを持つため、保存容量の見積もりは主モデルの数字だけでは足りない点に注意する。MTPは別draftモデルなしの投機的デコードに使え、発表条件（Apple Silicon M5・Q4量子化・draft 3-token）では生成速度+22%とされる（自己申告値）。
+
+- 公式blog: https://huggingface.co/blog/qwen4
+- Hugging Face: https://huggingface.co/Qwen/Qwen4-35B-A3B
 
 ## Qwen3.8-Flash-Next 詳細
 

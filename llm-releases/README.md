@@ -31,6 +31,7 @@ modelを比較するときは「flagship」「frontier」のような宣伝上�
 | 2026-11-18 | Gemini 4 Neon | Gemini | Gemini 4世代の新モデル。最大1M-token context、入力$3 / 出力$15。複雑なcoding・分析・科学workflow向けで、高速なtask完了を重視。 | [Gemini系](gemini.md) |
 | 2026-11-17 | Microsoft MAIモデル群 | Microsoft MAI | Ignite 2026で7モデルを発表。MAI Code 2 / Code 2 FlashとDecision 1.1が一般提供。数値はMicrosoft報告値。 | [Microsoft MAI系](microsoft-mai.md) |
 | 2026-11-17 | GPT-6.2 Astra / Sol | OpenAI GPT | GPT-6世代の更新。Astraは入力$8 / 出力$40へ20%値下げし、ChatGPT Work / CodexとAPIで提供（通常のChatには追加されない）。最大1,050,000-token context。 | [OpenAI GPT系](openai-gpt.md) |
+| 2026-12-04 | Qwen4-35B-A3B | Qwen | Qwen4系列初の重み公開モデル。ネイティブマルチモーダルMoE、主約35B・有効約3BにN-gram Embedding約20.5BとMTP約2Bを加え総量約56B。1,048,576-token context、Apache-2.0。 | [Qwen系](qwen.md) |
 | 2026-11-16 | Qwen4-Max | Qwen | Qwen4世代flagshipの一般提供。最大1M-token context、text / image / video入力。重み非公開・fine-tuning不可のAPI専用。 | [Qwen系](qwen.md) |
 | 2026-11-16 | Liquid AI d1.2 / d1.2-ultra | Liquid AI | 判断モデルの新版。音声入力と新task 5種を追加したhostedモデル（重み非公開）。旧d1系は非推奨化。 | [Liquid AI系](liquid-ai.md) |
 | 2026-11-12 | Gemini 4 Hydrogen | Gemini | 高速・実行tierの新モデル。最大1M-token context、一律価格$1.50 / $7.50。SearchのAI Modeで3.8 Flashのデフォルトを置換。 | [Gemini系](gemini.md) |

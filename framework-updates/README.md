@@ -69,6 +69,15 @@
 
 ## 最新更新
 
+### 2026-12-05 — Qwen4-35B-A3B公開／llama.cpp v1.1.1／Transformers v5.26.0／Ollama v0.40.21／ExLlamaV3 v1.7.0
+
+- **Qwen4-35B-A3B（2026-12-04 UTC、重み公開）**: Qwen4系列初のopen-weightモデル（LLMリリース側のQwen系ページに記録）。以下のフレームワーク更新はいずれもこの公開への同日対応が中心。
+- **llama.cpp v1.1.1（正式版、2026-12-04 UTC）＋開発ビルドb13000まで**: Qwen4-35B-A3B対応、decision-model向けバッチAPIの再構成（改名を含むAPI変更）、ggml v1.2.0更新等。速度倍率は未公表。[llama.cpp](inference-engines/llama-cpp/)
+- **Transformers v5.26.0（2026-12-04 UTC、正式版）**: Qwen4実装の追加と、RotaryEmbedding改名・Indexerリファクタのbreaking change 2件、カーネル移行（mamba-ssm v6 / flash-attn4 v2）。[Transformers](inference-engines/hugging-face-transformers/)
+- **Ollama v0.40.21（2026-12-04 UTC、正式版）**: Qwen4-35B-A3Bが利用可能に。内蔵llama.cppをb12973へ更新。[Ollama](inference-engines/ollama/)
+- **ExLlamaV3 v1.7.0（2026-12-04 UTC、正式版）**: Qwen4 variants対応、ROCmリグレッション修正、dense prefill等の性能改善（定量値なし）。[ExLlama](inference-engines/exllama/)
+- その他の監視対象（vLLM v0.34.0 / SGLang v0.5.23 / TensorRT-LLM v1.3.0正式版 / LMDeploy v0.18.0 / MLX v0.32.5 / MLX-LM v0.32.2 / DeepSpeed v0.20.2 / OpenVINO GenAI 2026.5.0.0 / ROCm 7.14.0等）と、Qwen以外のLLM系列（DeepSeek / Gemma / Llama / Mistral / GLM / Kimi / MiniMax / Phi / Nemotron / GPT / Claude / Gemini / Grok / MiniCPM / StepFun / Liquid AI）に重要更新なし。
+
 ### 2026-12-04 — llama.cpp開発ビルド b12969まで
 
 - **llama.cpp開発ビルド b12932〜b12969（2026-12-03 UTC）**: Vulkan Flash AttentionへのKV rows対応とSSM_SCAN最適化／coopmat2対応、ggml内部演算の追加とBF16対応可否判定の厳格化、ARM SVEの量子化GEMV、OpenVINO 2026.5更新等。正式版はv1.1.0のまま、速度倍率は未公表。[llama.cpp](inference-engines/llama-cpp/)

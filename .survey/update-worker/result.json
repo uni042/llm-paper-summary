@@ -1,16 +1,26 @@
 {
- "attempt_id": "muse-fwllm-20261204",
- "created_paths": [],
+ "schema_version": 1,
+ "attempt_id": "muse-fwllm-20261205",
  "kind": "framework_llm_update",
  "ok": true,
- "schema_version": 1,
- "summary": "2026-12-03 to 12-04 morning: 1 framework update recorded, 0 LLM updates. (1) llama.cpp dev builds continued b12931 -> b12969 (38 commits, compare b12931...b12969; latest b12969 published 2026-12-03T19:27Z, prerelease): Vulkan Flash Attention KV rows support (PR #33172), Vulkan SSM_SCAN optimizations and coopmat2 support (PR #32916) and K-quant dequant hoist in mul_mat_vecq (PR #31022), ggml internal ops (PR #33000) plus CUDA internal ops (PR #33600) and BF16 supports_op rejection for ops without a BF16 kernel (PR #33190), ARM SVE q6_k/q8_k GEMV (PR #29256), CUDA short-conv fusion (PR #33504) and DeepSeek indexer candidate mask memory cut (PR #33495), OpenVINO update to OV 2026.5 with model/mtmd support (PR #33505); new model support qwen4 (PR #33626, b12969 release body) and Amazon-FMR/Ergo noted as support only, not an LLM release; no speed multipliers published, formal release remains v1.1.0. No other new formal framework release in window (GitHub releases API checked for all 23 tracked repos): vLLM v0.34.0, SGLang v0.5.23, TensorRT-LLM v1.3.0 formal (v1.4.0rc5 prerelease only), Ollama v0.40.19 formal (v0.40.20-rc3 prerelease only), LMDeploy v0.18.0, vLLM-Omni v0.34.0, MLX v0.32.5, MLX-LM v0.32.2, LightLLM v1.2.0, ExLlamaV2 v0.3.2, ExLlamaV3 v1.6.9, ROCm rocm-7.14.0, DeepSpeed v0.20.2, Megatron-LM core_v0.20.1, torchtitan v0.4.0, TensorRT Edge-LLM v0.12.0, Accelerate v1.16.0, KTransformers v0.7.2, mistral.rs v0.9.5, OpenVINO GenAI 2026.5.0.0, TGI v3.3.7, Transformers v5.25.1 remain latest. All tracked LLM series (Qwen, DeepSeek, Gemma, Llama, Mistral, GLM, Kimi, MiniMax, Phi, Nemotron, GPT, Claude, Gemini, Grok, MiniCPM, StepFun, Liquid AI): no primary-confirmed new LLM release in window; HF API checks showed only modifications to existing repos (google medgemma-2 family created 2026-12-01 and only modified in window, openbmb MiniCPM5-15B-A2.5B family, LiquidAI LFM3 family, nvidia Nemotron-3.5-Transcribe / Alpamayo2, microsoft Aion-1.0), none a new release of a tracked LLM series in window. Prepared for direct apply by parent; NOT pushed. Pages fetched at main HEAD 14983efeb160c8e05e8933aada6088d3e140370c; blob SHAs before edit: llama-cpp 821e08fcb316141dd42e3e3a7cace608040dcb50, framework README 5b8887320c98d8ba5ba574e5e46750b611e0c68e. Previous attempt muse-fwllm-20261203 confirmed applied on main (.survey/update-worker/result.json).",
- "updated_existing_paths": [
+ "created_paths": [],
+ "updated_paths": [
+  "llm-releases/qwen.md",
+  "llm-releases/README.md",
   "framework-updates/inference-engines/llama-cpp/README.md",
+  "framework-updates/inference-engines/hugging-face-transformers/README.md",
+  "framework-updates/inference-engines/ollama/README.md",
+  "framework-updates/inference-engines/exllama/README.md",
   "framework-updates/README.md"
  ],
- "updated_paths": [
+ "updated_existing_paths": [
+  "llm-releases/qwen.md",
+  "llm-releases/README.md",
   "framework-updates/inference-engines/llama-cpp/README.md",
+  "framework-updates/inference-engines/hugging-face-transformers/README.md",
+  "framework-updates/inference-engines/ollama/README.md",
+  "framework-updates/inference-engines/exllama/README.md",
   "framework-updates/README.md"
- ]
+ ],
+ "summary": "2026-12-04 to 12-05 morning: 1 LLM update and 4 framework updates, all driven by the 2026-12-04 Qwen4 release. LLM (1): Qwen4-35B-A3B (2026-12-04, first open-weight Qwen4; native multimodal MoE, main ~35B / active ~3B (HF blog also states ~3.8B) plus Per-Layer N-gram Embedding ~20.5B and MTP ~2B for ~56B total, 256 routed experts, 40 layers, hidden 2048, Gated DeltaNet + Qwen Sparse Attention hybrid with GatedResidual, native context 1,048,576 tokens, Apache-2.0, BF16/FP8/OMLX/GGUF checkpoints, day-0 support in Transformers/llama.cpp/vLLM/SGLang/MLX; MTP speculative decoding +22% generation speed claimed under Apple Silicon M5 Q4 draft-3 conditions, self-reported). Frameworks (4): llama.cpp v1.1.1 formal (2026-12-04T08:21Z; Qwen4-35B-A3B support, decision-model batch API rework incl. rename llama_batch_ext_set_decision_order -> llama_batch_ext_set_pool_span_type, ggml v1.2.0) plus dev builds to b13000; Transformers v5.26.0 (Qwen4 architectures, breaking changes: RotaryEmbedding canonical-parents rename #50537 and Indexer refactor #51202, mamba-ssm v6 / flash-attn4 v2 kernel migration); Ollama v0.40.21 (qwen4 available, bundled llama.cpp bumped to b12973; note v0.40.20 now displays as formal on GitHub API, published 2026-11-28, not counted as new); ExLlamaV3 v1.7.0 (Qwen4 variants support, ROCm regression fix, dense prefill perf, no published multipliers). No other important updates: vLLM v0.34.0, SGLang v0.5.23, TensorRT-LLM v1.3.0 formal, LMDeploy v0.18.0, MLX v0.32.5, MLX-LM v0.32.2, DeepSpeed v0.20.2, OpenVINO GenAI 2026.5.0.0, ROCm 7.14.0 remain latest; LLM series DeepSeek/Gemma/Llama/Mistral/GLM/Kimi/MiniMax/Phi/Nemotron/GPT/Claude/Gemini/Grok/MiniCPM/StepFun/Liquid AI unchanged. Out-of-window items not counted: MiniMax-M4 (2026-12-03), MedGemma 2 (2026-12-03), Mistral Crashtral (teaser only). Pages fetched at main HEAD 8fde320996fe3fb90e45600f4c16868c03ce09a6 and re-verified at HEAD 39dc916c; pre-edit blob SHAs matched for all 7 pages. Previous attempt muse-fwllm-20261204 confirmed applied on main."
 }

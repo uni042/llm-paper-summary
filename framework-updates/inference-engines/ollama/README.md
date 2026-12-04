@@ -25,6 +25,15 @@ Ollamaの主要な機能・性能更新を継続的に記録する集約ペー�
 
 2026-06-03〜2026-09-03
 
+### 2026-12-04 — Ollama v0.40.21（正式版）
+
+2026-12-04 03:20 UTC公開。
+
+- **Qwen4-35B-A3Bが利用可能に**（`ollama run qwen4`）。Qwen4系列初の重み公開モデルへのローカル実行対応。
+- 内蔵llama.cppをb12973へ更新（PR #20145）。CUDA Windows-on-ARMプリセットにsm120を追加（PR #20138）。show APIのlicensesフィールドのドキュメント追加。
+- なお前回「公開候補版のみ」と記録したv0.40.20は、現在GitHub API上では正式版として表示されている（2026-11-28公開、MedGemma 2 / Molmo 3対応・Gemma 4の画像予算/ツールコール修正・MLX/llama.cpp更新）。rc→formal化のタイミングはAPIからは判別できないため、本runでは新規として数えない。
+- [公式release](https://github.com/ollama/ollama/releases/tag/v0.40.21)
+
 ### 2026-11-26 — Ollama v0.40.19（正式版）
 
 2026-11-26 17:52 UTC公開。前日に公開候補版（v0.40.19-rc0）として出ていたものの正式版。

@@ -100,6 +100,11 @@ b11888からb11912までの差分を追加。すべてpre-release開発ビルド
 
 一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b11901 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11905 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11909 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11910 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11912
 
+## 2026-12-04 — llama.cpp v1.1.1（正式版）＋ b12970〜b13000（開発ビルド）
+
+- **v1.1.1（正式版、2026-12-04 08:21 UTC）**: 正式版がv1.1.0からv1.1.1へ。新モデル対応としてQwen4-35B-A3B（Qwen4-Expグラフ、PR #33626）、Amazon-FMR/Ergo（1.1T MoE、MXFP4変換）、clef-omni、Apertus v1.5 8B/70B、MiniCPM5 MoE、Inkling-2-Mini用DFlash2 draft head。decision-model向けバッチAPIをpool spans / attention scopesへ再構成し、`llama_batch_ext_set_decision_order()` を `llama_batch_ext_set_pool_span_type()` へ改名する**API変更**を含む。llama-serverにshell toolのバックグラウンドタスク（`/tools/tasks`）を追加。ggmlは**v1.2.0**へ更新（FP8/NVFP4の量子化スケール対応、internal ops、実験的HRXバックエンド等）。速度倍率の公表値なし。[一次資料](https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1)
+- **開発ビルドはb13000（2026-12-04 21:54 UTC）まで進行**（いずれもpre-release）。v1.1.1以降の帯ではOpenVINOのQ2_0・Bonsai 2対応とNPU改善（PR #33652）、`-hf` の既定量子化優先順位へのQ4_K追加（PR #33686）、Hexagonのfused GLU / W8A8 matmul最適化等が入った。
+
 ## 2026-12-03 — llama.cpp b12932〜b12969（開発ビルド）
 
 b12931の続き。開発ビルドは b12969（2026-12-03 19:27 UTC）まで進んだ。いずれもpre-releaseの開発ビルドであり正式版ではない。番号の範囲であって全番号にreleaseがある意味ではない。重要変更だけを拾う（b12931→b12969の差分は38 commit）。

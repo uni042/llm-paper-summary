@@ -23,6 +23,12 @@ Hugging Face Transformersの主要な機能・性能更新を継続的に記録�
 
 ## 主要更新
 
+### 2026-12-04 — v5.26.0（released）
+
+- **Breaking changes 2件**: RotaryEmbeddingのcanonical parents化・改名（PR #50537）とIndexerのリファクタ（PR #51202）。既存モデルの位置埋め込みとindexer経路に触る変更で、カスタムコード側の追随が必要になり得る。
+- **カーネル移行**: mamba-ssm v6 / flash-attn4 v2へ移行し、Qwen3.5/3.6/3.8向けAtlas Gated DeltaNetカーネルをGB10 / Strix Haloで再有効化。線形注意系モデルの実行経路に関わる。
+- 新モデル追加（Qwen4 / Qwen4 MoE、Molmo3、WeatherNext 2、Liquid Codec等）も含むが、本ページの方針どおり対応追加自体は記録対象としない。条件付きの速度倍率はrelease noteにないため記録しない。[release](https://github.com/huggingface/transformers/releases/tag/v5.26.0)
+
 ### 2026-12-01 — v5.25.0（released）
 
 - **kernelsが既定依存・既定有効化（breaking）**: `kernels` packageがTransformersのbase dependencyになり、`from_pretrained` の `use_kernels` 既定がTrueへ変わった。RMSNorm・RoPE・activation・Mamba / FLA等の対応layerはHub kernelを自動で読み込むようになり、特にlinear attention系model（Qwen3.5等）で効果が大きいとされる。Flash Attentionも、flash-attn package未導入時はHub kernelへ自動fallbackするため `attn_implementation="flash_attention_2"` を追加installなしで使える。従来挙動へ戻すには `use_kernels=False` を渡す。条件付きの速度倍率はrelease noteにないため記録しない。[PR #47773](https://github.com/huggingface/transformers/pull/47773)
