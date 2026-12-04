@@ -1,0 +1,334 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261204-w04-c23::chunk-0001-of-0002",
+  "reference_main_sha": "26c8cf6d346ffa8d6f4bebb58c76b629d73c7a94",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2405.16681",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2405.16681",
+        "https://doi.org/10.48550/arXiv.2405.16681"
+      ],
+      "title": "Triple Preference Optimization: Achieving Better Alignment with Less Data in a Single Step Optimization",
+      "reason": "DPOの推論能力低下とノイズ感度を改善する単一ステップ選好最適化TPOの提案であり、学習時のアライメント手法であって推論効率化への技術的貢献はabstractにない。",
+      "source_url": "https://doi.org/10.48550/arXiv.2405.16681",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T12:45:00+09:00",
+      "last_checked_at": "2026-12-04T12:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 161
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2305.09764",
+      "identity_tokens": [
+        "arXiv:2305.09764",
+        "https://arxiv.org/abs/2305.09764"
+      ],
+      "title": "Application-Agnostic Language Modeling for On-Device ASR",
+      "reason": "オンデバイスASR向けに単一のアプリケーション非依存言語モデルでディスクサイズを半減し速度と精度を維持するアーキテクチャを提案しており、オンデバイス推論の制約への配慮はあるが対象はASR用言語モデルに限られLLM推論システムへの直接貢献は薄い。",
+      "source_url": "https://arxiv.org/abs/2305.09764",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T12:45:00+09:00",
+      "last_checked_at": "2026-12-04T12:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 163
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2402.11215",
+      "identity_tokens": [
+        "arXiv:2402.11215",
+        "https://arxiv.org/abs/2402.11215"
+      ],
+      "title": "AdAdaGrad: Adaptive Batch Size Schemes for Adaptive Gradient Methods",
+      "reason": "適応勾配法向け適応バッチサイズAdAdaGradの収束理論と汎化ギャップ緩和を扱う学習最適化の研究で、推論時の処理効率を対象としていない。",
+      "source_url": "https://arxiv.org/abs/2402.11215",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T12:45:00+09:00",
+      "last_checked_at": "2026-12-04T12:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 164
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2406.02431",
+      "identity_tokens": [
+        "arXiv:2406.02431",
+        "https://arxiv.org/abs/2406.02431"
+      ],
+      "title": "Reweighted Solutions for Weighted Low Rank Approximation",
+      "reason": "重み付き低ランク近似に重み行列で再重み付けする緩和解を与え少ないパラメータで保存できモデル圧縮への応用を示す理論研究であり、圧縮には関連するが推論システムへの直接適用はabstractで示されていない。",
+      "source_url": "https://arxiv.org/abs/2406.02431",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T12:45:00+09:00",
+      "last_checked_at": "2026-12-04T12:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 166
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2407.10347",
+      "identity_tokens": [
+        "arXiv:2407.10347",
+        "https://arxiv.org/abs/2407.10347"
+      ],
+      "title": "Enhancing Long-range Dependency with State Space Model and Kolmogorov-Arnold Networks for Aspect-based Sentiment Analysis",
+      "reason": "MambaとKANと構文GCNを組み合わせてアスペクトベース感情分析の長距離依存を扱う応用モデルであり、推論システムではなく感情分析タスクの精度改善が目的である。",
+      "source_url": "https://arxiv.org/abs/2407.10347",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T12:45:00+09:00",
+      "last_checked_at": "2026-12-04T12:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 167
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2506.00320",
+      "identity_tokens": [
+        "arXiv:2506.00320",
+        "https://arxiv.org/abs/2506.00320"
+      ],
+      "title": "Dyna-Think: Synergizing Reasoning, Acting, and World Model Simulation in AI Agents",
+      "reason": "内部ワールドモデル模擬を組み込んだ思考過程を模倣学習とDyna式学習で訓練しOSWorld等のエージェント能力を上げる枠組みで、推論コストやサービング効率の改善は示されていない。",
+      "source_url": "https://arxiv.org/abs/2506.00320",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T12:45:00+09:00",
+      "last_checked_at": "2026-12-04T12:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 169
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2506.17692",
+      "identity_tokens": [
+        "arXiv:2506.17692",
+        "https://arxiv.org/abs/2506.17692"
+      ],
+      "title": "Resource-Friendly Dynamic Enhancement Chain for Multi-Hop Question Answering",
+      "reason": "マルチホップQAで質問分解と軽量キーワード抽出によりトークン消費を大幅に削減し8BモデルでSOTA級性能を出す枠組みで、推論時のリソース削減には触れるが主目的はQAの推論チェーン品質であり推論基盤技術ではない。",
+      "source_url": "https://arxiv.org/abs/2506.17692",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T12:45:00+09:00",
+      "last_checked_at": "2026-12-04T12:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 170
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.10988",
+      "identity_tokens": [
+        "arXiv:2510.10988",
+        "https://arxiv.org/abs/2510.10988"
+      ],
+      "title": "Adversarial Robustness in One-Stage Learning-to-Defer",
+      "reason": "一段階Learning-to-Deferにおける敵対的摂動への頑健性を損失設計と整合性理論で扱う研究で、専門家への委任判定の頑健性が主題であり推論効率化とは無関係である。",
+      "source_url": "https://arxiv.org/abs/2510.10988",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T12:45:00+09:00",
+      "last_checked_at": "2026-12-04T12:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 171
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.04451",
+      "identity_tokens": [
+        "arXiv:2512.04451",
+        "https://arxiv.org/abs/2512.04451"
+      ],
+      "title": "Towards Streaming Video Understanding for Embodied Scenarios",
+      "reason": "身体性シナリオ向けストリーミング動画質問応答ベンチマークStreamEQAを構築し既存MLLMを評価した能力評価の研究で、推論システムへの技術的貢献はない。",
+      "source_url": "https://arxiv.org/abs/2512.04451",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T12:45:00+09:00",
+      "last_checked_at": "2026-12-04T12:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 172
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/TGRS.2025.3529749",
+      "identity_tokens": [
+        "DOI:10.1109/TGRS.2025.3529749",
+        "https://doi.org/10.1109/TGRS.2025.3529749"
+      ],
+      "title": "An Adaptive Dual-Supervised Cross-Deep Dependency Network for Pixel-Wise Classification",
+      "reason": "リモートセンシングのマルチスペクトルとパンクロマティック画像融合と画素単位分類のためのADCD-Netであり、衛星画像処理の応用モデルでLLM推論とは無関係である。",
+      "source_url": "https://doi.org/10.1109/TGRS.2025.3529749",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T12:45:00+09:00",
+      "last_checked_at": "2026-12-04T12:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 174
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3631447",
+      "identity_tokens": [
+        "DOI:10.1145/3631447",
+        "https://doi.org/10.1145/3631447"
+      ],
+      "title": "EarSE",
+      "reason": "市販ヘッドホンのブームマイクと超音波センシングで顔の調音ジェスチャを捉えるマルチモーダル音声強調ソリューションであり、音響処理の応用であって推論システムではない。",
+      "source_url": "https://doi.org/10.1145/3631447",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T12:45:00+09:00",
+      "last_checked_at": "2026-12-04T12:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 175
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.18653/v1/2026.acl-industry.38",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2026.acl-industry.38",
+        "https://doi.org/10.18653/v1/2026.acl-industry.38"
+      ],
+      "title": "From Short Video to Clickable Search: RLVR-Enabled Listwise Query Suggestion with Retrieval-Augmented Context",
+      "reason": "短尺動画下部の検索候補をリスト形式で生成するクエリ提案をRLVRと検索拡張文脈で改善する応用研究で、生成モデルの学習と評価指標が主題であり推論効率化ではない。",
+      "source_url": "https://doi.org/10.18653/v1/2026.acl-industry.38",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T12:45:00+09:00",
+      "last_checked_at": "2026-12-04T12:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 176
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2505.12493",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2505.12493",
+        "https://doi.org/10.48550/arXiv.2505.12493"
+      ],
+      "title": "UIShift: Enhancing VLM-based GUI Agents through Self-supervised Reinforcement Learning",
+      "reason": "GUI状態遷移の逆動力学を自己教師ありタスクとしてVLMを強化学習で訓練しGUI自動化精度を上げる手法で、学習手法が主題であり推論時の効率化ではない。",
+      "source_url": "https://doi.org/10.48550/arXiv.2505.12493",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T12:45:00+09:00",
+      "last_checked_at": "2026-12-04T12:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 177
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2207.10341",
+      "identity_tokens": [
+        "arXiv:2207.10341",
+        "https://arxiv.org/abs/2207.10341"
+      ],
+      "title": "UFO: Unified Feature Optimization",
+      "reason": "マルチタスク事前学習した統合モデルを下流タスク向けにトリミングしてモデルサイズと推論消費を削減しつつ精度を保つ展開パラダイムであり、圧縮による推論削減には関連するが主眼は学習とタスク統合の運用である。",
+      "source_url": "https://arxiv.org/abs/2207.10341",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T12:45:00+09:00",
+      "last_checked_at": "2026-12-04T12:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 179
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2407.18034",
+      "identity_tokens": [
+        "arXiv:2407.18034",
+        "https://arxiv.org/abs/2407.18034"
+      ],
+      "title": "AttentionHand: Text-driven Controllable Hand Image Generation for 3D Hand Reconstruction in the Wild",
+      "reason": "テキスト駆動で制御可能な手画像を生成して野外3D手再構成用データセットを補うAttentionHandであり、画像生成の応用で推論システムとは無関係である。",
+      "source_url": "https://arxiv.org/abs/2407.18034",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T12:45:00+09:00",
+      "last_checked_at": "2026-12-04T12:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 182
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2501.02772",
+      "identity_tokens": [
+        "arXiv:2501.02772",
+        "https://arxiv.org/abs/2501.02772"
+      ],
+      "title": "GeAR: Generation Augmented Retrieval",
+      "reason": "バイエンコーダに追加計算コストなしで生成による局所文脈を融合する文書検索手法GeARであり、検索効率には関連するがLLM推論・サービングへの直接の貢献は限定的である。",
+      "source_url": "https://arxiv.org/abs/2501.02772",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T12:45:00+09:00",
+      "last_checked_at": "2026-12-04T12:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 183
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.05491",
+      "identity_tokens": [
+        "arXiv:2503.05491",
+        "https://arxiv.org/abs/2503.05491"
+      ],
+      "title": "Statistical Deficiency for Task Inclusion Estimation",
+      "reason": "統計的欠損の観点からタスク間の包含関係を定義し情報十分性で推定する理論研究で、NLPパイプライン再構成への応用に留まり推論効率化を扱わない。",
+      "source_url": "https://arxiv.org/abs/2503.05491",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T12:45:00+09:00",
+      "last_checked_at": "2026-12-04T12:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 184
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2504.15188",
+      "identity_tokens": [
+        "arXiv:2504.15188",
+        "https://arxiv.org/abs/2504.15188"
+      ],
+      "title": "Synergistic Weak-Strong Collaboration by Aligning Preferences",
+      "reason": "専門特化した弱モデルが草稿を作り強モデルが精緻化する弱強協調枠組みで、協調推論の形態には関連するが最適化は弱モデルの選好微調整による能力拡張が目的で、推論コスト削減の機構はabstractで具体化されていない。",
+      "source_url": "https://arxiv.org/abs/2504.15188",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T12:45:00+09:00",
+      "last_checked_at": "2026-12-04T12:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 185
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2506.15266",
+      "identity_tokens": [
+        "arXiv:2506.15266",
+        "https://arxiv.org/abs/2506.15266"
+      ],
+      "title": "Thunder-DeID: Accurate and Efficient De-identification Framework for Korean Court Judgments",
+      "reason": "韓国裁判判決の個人情報匿名化データセットとDNNパイプラインを構築した法的文書処理の応用であり、効率の主張も匿名化性能に関するものでLLM推論システムではない。",
+      "source_url": "https://arxiv.org/abs/2506.15266",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T12:45:00+09:00",
+      "last_checked_at": "2026-12-04T12:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 186
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2508.18244",
+      "identity_tokens": [
+        "arXiv:2508.18244",
+        "https://arxiv.org/abs/2508.18244"
+      ],
+      "title": "Type-Compliant Adaptation Cascades: Adapting Programmatic LM Workflows to Data",
+      "reason": "型付き確率プログラムとしてLMワークフローを勾配ベースで適応させるTACsであり、プロンプト最適化の代替となる学習枠組みで推論時の処理効率を対象としていない。",
+      "source_url": "https://arxiv.org/abs/2508.18244",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-04T12:45:00+09:00",
+      "last_checked_at": "2026-12-04T12:45:00+09:00",
+      "linked_from": "worklist",
+      "worklist_rank": 187
+    }
+  ],
+  "parent_run_key": "muse-20261204-w04-c23",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 22
+}
