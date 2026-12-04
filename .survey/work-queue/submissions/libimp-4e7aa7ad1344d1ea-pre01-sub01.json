@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Log-Augmented Generation: Scaling Test-Time Reasoning with Reusable Computation",
+      "source_url": "https://arxiv.org/abs/2505.14398",
+      "year": 2025,
+      "published": "2025-05-20",
+      "venue": "arXiv.org",
+      "citation_count": 9,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "While humans naturally learn and adapt from past experiences, large language models (LLMs) and their agentic counterparts struggle to retain reasoning from previous tasks and apply them in future contexts. To address this limitation, we propose a novel framework, log-augmented generation (LAG) that directly reuses prior computation and reasoning from past logs at test time to enhance model's ability to learn from previous tasks and perform better on new, unseen challenges, all while keeping the system efficient and scalable. Specifically, our system represents task logs using key-value (KV) caches, encoding the full reasoning context of prior tasks while storing KV caches for only a selected subset of tokens. When a new task arises, LAG retrieves the KV values from relevant logs to augment generation. Our approach differs from reflection-based memory mechanisms by directly reusing prior reasoning and computations without requiring additional steps for knowledge extraction or distillation. Our method also goes beyond existing KV caching techniques, which primarily target efficiency gains rather than improving accuracy. Experiments on knowledge- and reasoning-intensive datasets demonstrate that our method significantly outperforms standard agentic systems that do not utilize logs, as well as existing solutions based on reflection and KV cache techniques.",
+      "identifiers": [
+        "SemanticScholar:fbb54e4681fb501bdaaaaf81825471c6e04c453f"
+      ],
+      "semantic_scholar_id": "fbb54e4681fb501bdaaaaf81825471c6e04c453f",
+      "canonical_id": "arXiv:2505.14398",
+      "arxiv_id": "2505.14398",
+      "doi": "10.48550/arXiv.2505.14398",
+      "authors": [
+        "P. Chen",
+        "Yi Zhang",
+        "Dan Roth",
+        "Samuel Madden",
+        "Jacob Andreas",
+        "Michael J. Cafarella"
+      ],
+      "priority": 9,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 9,
+        "citation_count": 9,
+        "total": 9,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 563,
+        "matched_prestigious_venue": null
+      },
+      "reason": "過去タスクの推論ログをKVキャッシュとして表現し、選択したトークン分だけKVを保持して、新タスク時に該当ログのKV値を取得して生成を拡張するLog-Augmented Generationを提案している。再利用可能な計算でテスト時推論をスケールさせる仕組みがabstractで具体的に示され、KVキャッシュ再利用による推論時計算の直接的な技術貢献があるためaccept。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "FPGA-Based Approximate Multiplier for FP8",
+      "source_url": "https://doi.org/10.1109/FCCM62733.2025.00079",
+      "year": 2025,
+      "published": "2025-05-04",
+      "venue": "IEEE Symposium on Field-Programmable Custom Computing Machines",
+      "citation_count": 6,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The 8-bit floating-point (FP8) data format has been increasingly adopted in neural network (NN) computations due to its superior dynamic range compared to traditional INT8. However, FP8-based multiplication, a core operation in NNs, still incurs significant power consumption. To address this issue, this paper presents an FPGA-based approximate multiplier design for FP8. Firstly, we conduct a bit-level analysis of the approximation method. Based on this analysis, we implement a fine-grained optimized design on mainstream FPGAs (AMD and Altera) using primitives and templates combined with physical layout constraints. Then, the accuracy and resource utilization of the FP8 approximate multiplier are evaluated and analyzed. The results indicate that, compared to previous FPGA-based 8-bit designs, our design achieves the minimal LUT consumption. Finally, we integrate the design into the inference phase of a representative NN model, demonstrating its excellent power efficiency. To the best of our knowledge, this is the first FPGA-based FP8 approximate multiplier design, which can serve as a benchmark for future designs and comparisons of FPGA-based low-precision floating-point approximate multipliers. The code of this work is available in our GitLab.",
+      "identifiers": [
+        "SemanticScholar:514efd500703ccb229ccdb7187b3ef44b7b3869a"
+      ],
+      "semantic_scholar_id": "514efd500703ccb229ccdb7187b3ef44b7b3869a",
+      "doi": "10.1109/FCCM62733.2025.00079",
+      "canonical_id": "DOI:10.1109/FCCM62733.2025.00079",
+      "authors": [
+        "Ruiqi Chen",
+        "Yangxintong Lyu",
+        "Han Bao",
+        "Jia-Yu Liu",
+        "Yanxiang Zhu",
+        "Shi-xiong Tang",
+        "Ming Ling",
+        "B. da Silva"
+      ],
+      "priority": 6,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 6,
+        "citation_count": 6,
+        "total": 6,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 579,
+        "matched_prestigious_venue": null
+      },
+      "reason": "FP8乗算の消費電力に対し、ビットレベルの近似解析に基づくFPGA向けFP8近似乗算器をプリミティブと物理配置制約で細粒度に最適化し、従来の8ビット設計比で最小のLUT消費を示し、代表的NNモデルの推論フェーズへ統合して電力効率を実証している。低精度推論演算ハードウェアへの直接的で具体的な貢献があるためaccept。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-4e7aa7ad1344",
+    "round": "libimp-4e7aa7ad1344d1ea-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 2,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-4e7aa7ad1344d1ea-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-4e7aa7ad1344d1ea-pre01.json",
+    "receipt": "sha256:63993563bbe9d93417181767f4d4abdcfaabfc7f24f5db966dfbde3baf971c05"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-4e7aa7ad1344",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

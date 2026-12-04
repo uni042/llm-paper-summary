@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Matryoshka Model Learning for Improved Elastic Student Models",
+      "source_url": "https://arxiv.org/abs/2505.23337",
+      "year": 2025,
+      "published": "2025-05-29",
+      "venue": "Knowledge Discovery and Data Mining",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Industry-grade ML models are carefully designed to meet rapidly evolving serving constraints, which requires significant resources for model development. In this paper, we propose MatTA, a framework for training multiple accurate Student models using a novel Teacher-TA-Student recipe. TA models are larger versions of the Student models with higher capacity, and thus allow Student models to better relate to the Teacher model and also bring in more domain-specific expertise. Furthermore, multiple accurate Student models can be extracted from the TA model. Therefore, despite only one training run, our methodology provides multiple servable options to trade off accuracy for lower serving cost. We demonstrate the proposed method, MatTA, on proprietary datasets and models. Its practical efficacy is underscored by live A/B tests within a production ML system, demonstrating 20% improvement on a key metric. We also demonstrate our method on GPT-2 Medium, a public model, and achieve relative improvements of over 24% on SAT Math and over 10% on the LAMBADA benchmark.",
+      "identifiers": [
+        "SemanticScholar:03d69d7ae83ef8a800cdf8f1b004d5f1870a66d5"
+      ],
+      "semantic_scholar_id": "03d69d7ae83ef8a800cdf8f1b004d5f1870a66d5",
+      "canonical_id": "arXiv:2505.23337",
+      "arxiv_id": "2505.23337",
+      "doi": "10.1145/3711896.3737245",
+      "authors": [
+        "C. Verma",
+        "A. Timmaraju",
+        "Cho-Jui Hsieh",
+        "Suyash Damle",
+        "N. Bui",
+        "Yang Zhang",
+        "Wen Chen",
+        "Xin Liu",
+        "Prateek Jain",
+        "I. Dhillon"
+      ],
+      "priority": 2,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 2,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 554,
+        "matched_prestigious_venue": null
+      },
+      "reason": "サービング制約の変化に対応するため、Teacher-TA-Studentレシピにより1回の学習で精度とサービングコストのトレードオフが異なる複数のStudentモデルを抽出できるMatTAフレームワークを提案し、本番MLシステムのA/Bテストで有効性を示している。デプロイ可能な弾力的モデル群を生成して推論コストを下げることが主目的であり、推論向けモデル圧縮・提供形態への直接の貢献がabstractで確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "MEL: Multi-level Ensemble Learning for Resource-Constrained Environments",
+      "source_url": "https://arxiv.org/abs/2506.20094",
+      "year": 2025,
+      "published": "2025-06-24",
+      "venue": "arXiv.org",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "AI inference at the edge is becoming increasingly common for low-latency services. However, edge environments are power- and resource-constrained, and susceptible to failures. Conventional failure resilience approaches, such as cloud failover or compressed backups, often compromise latency or accuracy, limiting their effectiveness for critical edge inference services. In this paper, we propose Multi-Level Ensemble Learning (MEL), a new framework for resilient edge inference that simultaneously trains multiple lightweight backup models capable of operating collaboratively, refining each other when multiple servers are available, and independently under failures while maintaining good accuracy. Specifically, we formulate our approach as a multi-objective optimization problem with a loss formulation that inherently encourages diversity among individual models to promote mutually refining representations, while ensuring each model maintains good standalone performance. Empirical evaluations across vision, language, and audio datasets show that MEL provides performance comparable to original architectures while also providing fault tolerance and deployment flexibility across edge platforms. Our results show that our ensemble model, sized at 40\\% of the original model, achieves similar performance, while preserving 95.6\\% of ensemble accuracy in the case of failures when trained using MEL.",
+      "identifiers": [
+        "SemanticScholar:785b850f3c8bf81d7afbfcc99e6305f9784796c6"
+      ],
+      "semantic_scholar_id": "785b850f3c8bf81d7afbfcc99e6305f9784796c6",
+      "canonical_id": "arXiv:2506.20094",
+      "arxiv_id": "2506.20094",
+      "doi": "10.48550/arXiv.2506.20094",
+      "authors": [
+        "Krishna Praneet Gudipaty",
+        "Walid A. Hanafy",
+        "Kaan Ozkara",
+        "Qian-Lin Liang",
+        "Jesse Milzman",
+        "Prashant J. Shenoy",
+        "S. Diggavi"
+      ],
+      "priority": 2,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 2,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 528,
+        "matched_prestigious_venue": null
+      },
+      "reason": "エッジ推論サービスの障害耐性のため、複数サーバで相互に補正し合い単独でも動作できる軽量なバックアップモデル群を同時学習するMulti-Level Ensemble Learning（MEL）を提案し、元モデルの40%のサイズで同等の性能と障害時の精度維持を示している。リソース制約下のエッジ推論の提供形態そのものを扱う直接の推論システム貢献である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-0fe442d54394",
+    "round": "libimp-0fe442d54394d5cf-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 2,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-0fe442d54394d5cf-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-0fe442d54394d5cf-pre01.json",
+    "receipt": "sha256:44ab175e4a1c8583a047ba043fe84d6a5ac4495ac9d05e9a6964c60586f67253"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-0fe442d54394",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

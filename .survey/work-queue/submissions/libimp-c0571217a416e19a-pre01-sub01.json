@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Enabling Efficient Sparse Multiplications on GPUs With Heuristic Adaptability",
+      "source_url": "https://doi.org/10.1109/TCAD.2024.3518413",
+      "year": 2025,
+      "published": "2025-06-01",
+      "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+      "citation_count": 7,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Sparse matrix-vector/matrix multiplication, namely SpMMul, has become a fundamental operation during model inference in various domains. Previous studies have explored numerous optimizations to accelerate it. However, to enable efficient end-to-end inference, the following challenges remain unsolved: 1) incomplete design space and time-consuming preprocessing. Previous methods optimize SpMMul in limited loops and neglect the potential space exploration for further optimization, resulting in >30% waste of computing power. In addition, the preprocessing overhead in SparseTIR and DTC-SpMM is <inline-formula> <tex-math notation=\"LaTeX\">$1000\\times $ </tex-math></inline-formula> larger than sparse computing; 2) incompatibility between static dataflow and dynamic input. A static dataflow can not always be efficient to all input, leading to >80% performance loss; and 3) simplistic algorithm performance analysis. Previous studies primarily analyze performance from algorithmic advantages, without considering other aspects like hardware and data features. To tackle the above challenges, we present DA-SpMMul, a Data-Aware heuristic GPU implementation for SpMMul in multiplatforms. DA-SpMMul creatively proposes: 1) complete design space based on theoretical computations and nontrivial implementations without preprocessing. We propose three orthogonal design principles based on theoretical computations and provide nontrivial implementations on standard formats, eliminating the complex preprocessing; 2) feature-enabled adaptive algorithm selection mechanism. We design a heuristic model to enable algorithm selection considering various features; and 3) comprehensive algorithm performance analysis. We extract the features from multiple perspectives and present a comprehensive performance analysis of all algorithms. DA-SpMMul supports PyTorch on both NVIDIA and AMD and achieves an average speedup of <inline-formula> <tex-math notation=\"LaTeX\">$3.33\\times $ </tex-math></inline-formula> and <inline-formula> <tex-math notation=\"LaTeX\">$3.02\\times $ </tex-math></inline-formula> over NVIDIA cuSPARSE, and <inline-formula> <tex-math notation=\"LaTeX\">$12.05\\times $ </tex-math></inline-formula> and <inline-formula> <tex-math notation=\"LaTeX\">$8.32\\times $ </tex-math></inline-formula> over AMD rocSPARSE for sparse matrix-vector multiplication and sparse matrix-matrix multiplication, and up to <inline-formula> <tex-math notation=\"LaTeX\">$1.48\\times $ </tex-math></inline-formula> speedup against the state-of-the-art open-source algorithm. Integrated with graph neural network framework, PyG, DA-SpMMul achieves up to <inline-formula> <tex-math notation=\"LaTeX\">$1.22\\times $ </tex-math></inline-formula> speedup on GCN inference.",
+      "identifiers": [
+        "SemanticScholar:dc467d2cf68affa0bdc31d3586ef9f50731bbcea"
+      ],
+      "semantic_scholar_id": "dc467d2cf68affa0bdc31d3586ef9f50731bbcea",
+      "doi": "10.1109/TCAD.2024.3518413",
+      "canonical_id": "DOI:10.1109/TCAD.2024.3518413",
+      "authors": [
+        "Jia-Ming Xu",
+        "Shan Huang",
+        "Jin-Hao Li",
+        "Gu-Yue Huang",
+        "Yuan Xie",
+        "Yu Wang",
+        "Guo-Hao Dai"
+      ],
+      "priority": 7,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 7,
+        "citation_count": 7,
+        "total": 7,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 551,
+        "matched_prestigious_venue": null
+      },
+      "reason": "モデル推論の基本演算である疎行列積SpMMulについて、設計空間探索の不足・前処理オーバーヘッド・動的入力への静的データフローの不適合を解消する、データ適応型ヒューリスティクスを持つGPU実装DA-SpMMulを提案している。エンドツーエンド推論の効率化を明示しカーネル水準の具体的な最適化がabstractで確認できるためacceptとする。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-c0571217a416",
+    "round": "libimp-c0571217a416e19a-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-c0571217a416e19a-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-c0571217a416e19a-pre01.json",
+    "receipt": "sha256:053db3c92425282c1c406d1d3339bc4ae7a597485078b88415bd644a865bad31"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-c0571217a416",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

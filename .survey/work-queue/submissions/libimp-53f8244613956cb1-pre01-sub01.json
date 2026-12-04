@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "CHASE: Channel-Aligned Structure Exploitation for Geometry-Aware Model Engineering",
+      "source_url": "https://arxiv.org/abs/2610.09476",
+      "year": 2026,
+      "published": "2026-10-07",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Geometric and Spectral Alignment (GSA) characterizes trained networks through spectral concentration, physical-channel alignment, support structure, and changes in singular bases. In this paper, we propose CHASE (Channel-Aligned Structure Exploitation) to use these structures in practical model design. CHASE covers six applications across model modification, reconfiguration, and compression. CORA, COEC, and CORAM apply GSA to parameter-efficient finetuning, structured-pruning compensation, and model merging. We further develop three new methods. CAGA uses GSA to identify multi-head attention heads that can share a KV representation and constructs the shared key and value heads through geometric alignment and low-rank subspace extraction. SAKV uses GSA to determine which adjacent layers can share a low-rank KV-cache representation and the retained rank for each layer group. CAPS uses GSA spectral structure to group output neurons and selects retained input channels separately for each group. Results from CORA, COEC, and CORAM establish the effectiveness of GSA for adaptation, pruning compensation, and model merging. Experiments on CAGA show that geometric shared-head construction substantially improves MHA-to-GQA conversion, and SAKV and CAPS improve over representative baselines for KV-cache compression and structured pruning. These results show that the structures identified by GSA can be used directly to design methods for a range of model operations.",
+      "identifiers": [
+        "SemanticScholar:438b6f214f224a8ed7c880c5f2c0287211f31450"
+      ],
+      "semantic_scholar_id": "438b6f214f224a8ed7c880c5f2c0287211f31450",
+      "canonical_id": "arXiv:2610.09476",
+      "arxiv_id": "2610.09476",
+      "authors": [
+        "Wei Wang",
+        "Wei Jiang",
+        "Zi-Ran Liu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 58,
+        "matched_prestigious_venue": null
+      },
+      "reason": "幾何・スペクトル整合（GSA）に基づくCHASEの中で、CAGAが注意ヘッド間でKV表現を共有する共有ヘッドを幾何整合と低ランク部分空間抽出で構築し、SAKVが隣接層間で低ランクKVキャッシュ表現を共有する層グループと保持ランクを決めるなど、KVキャッシュ圧縮への直接の手法を提示している。さらにCAPSによる構造化プルーニングも含み、MHAからGQAへの変換やKVキャッシュ圧縮で代表的ベースラインを上回る結果をabstractで具体的に示しているため、推論メモリ削減への直接貢献としてacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-53f824461395",
+    "round": "libimp-53f8244613956cb1-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-53f8244613956cb1-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-53f8244613956cb1-pre01.json",
+    "receipt": "sha256:13f007bdd55ccdeb906d05aa9329b25b1164412a796b42862a638d8bb97f4a1d"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-53f824461395",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
