@@ -1,0 +1,23 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261206-research-postread-b01",
+ "reference_main_sha": "d651367714b1fb532ba5c070e423971cd79802d3",
+ "record_count": 1,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2603.18773",
+   "identity_tokens": ["arXiv:2603.18773"],
+   "title": "Automatic Configuration of LLM Post-Training Pipelines",
+   "reason": "Research着手時の一次全文読解（v1・v2両版）で、対象がSFTとRLを組み合わせた学習後パイプラインのハイパーパラメータ構成選択（AutoPipe: 学習実行履歴から学ぶlearning-to-rankサロゲート＋ガウス過程残差サロゲートによるベイズ最適化＋早期停止シグナルからの性能予測）であり、全て学習コスト削減の仕組みと判明した。評価はMedQA・PubMedQA・BioASQ等のbiomedical reasoningでの構成選択性能で、latency/throughputの言及は両版とも0件、サービング・KVキャッシュ・推論ランタイムへの適用・評価は一切ないため、Research化せずborderlineとして記録し再試行しない。",
+   "source_url": "https://arxiv.org/abs/2603.18773",
+   "body_check": "research_fulltext_relevance_review: arXiv HTML v1 and v2 full text read; target is post-training (SFT/RL) hyperparameter configuration selection, no inference-system application or evaluation",
+   "first_checked_at": "2026-12-06T07:24:00+09:00",
+   "last_checked_at": "2026-12-06T07:24:00+09:00",
+   "linked_from": [],
+   "origin": "research_postread_relevance"
+  }
+ ]
+}
