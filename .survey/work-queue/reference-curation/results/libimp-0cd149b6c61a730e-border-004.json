@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0cd149b6c61a730e-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2604.18349",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2604.18349",
+    "identity_tokens": [
+      "arXiv:2604.18349",
+      "id:arXiv:2604.18349",
+      "url:https://arxiv.org/abs/2604.18349"
+    ],
+    "reason": "HiGMemはイベント要約とターン単位の二階層LLM誘導メモリにより従来比1桁少ない検索ターン数で応答文脈コストを下げる研究だが、検索品質とコンテキスト節約の中間に位置するため境界判定。",
+    "first_checked_at": "2026-12-05T17:34:13+00:00",
+    "last_checked_at": "2026-12-05T17:34:13+00:00",
+    "linked_from": [
+      "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "HiGMem: A Hierarchical and LLM-Guided Memory System for Long-Term Conversational Agents"
+  },
+  "processed_at": "2026-12-05T17:34:13+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0cd149b6c61a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

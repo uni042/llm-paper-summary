@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0cd149b6c61a730e-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2604.17132",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2604.17132",
+    "identity_tokens": [
+      "arXiv:2604.17132",
+      "id:arXiv:2604.17132",
+      "url:https://arxiv.org/abs/2604.17132"
+    ],
+    "reason": "AdaCDは過剰拒否を抑えつつ安全性を維持する対比デコーディング手法であり、アライメント・安全性出力制御が目的で推論効率・システム最適化ではないため除外。",
+    "first_checked_at": "2026-12-05T17:34:13+00:00",
+    "last_checked_at": "2026-12-05T17:34:13+00:00",
+    "linked_from": [
+      "papers/inference/05-speculative-decoding-moe/2025-2503.10135-gumiho-a-hybrid-architecture-to-prioritize-early-tokens-in-speculative-decoding.md",
+      "papers/inference/99-other-inference-systems/2025-2503.10135-gumiho-a-hybrid-architecture-to-prioritize-early-tokens-in-speculative-decoding.md"
+    ],
+    "title": "Please refuse to answer me! Mitigating Over-Refusal in Large Language Models via Adaptive Contrastive Decoding"
+  },
+  "processed_at": "2026-12-05T17:34:13+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0cd149b6c61a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

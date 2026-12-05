@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-05T03:34:47+00:00",
-  "record_count": 13023,
+  "updated_at": "2026-12-05T17:34:15+00:00",
+  "record_count": 13031,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -211163,9 +211163,9 @@
         "id:arXiv:2612.04959",
         "url:https://arxiv.org/abs/2612.04959"
       ],
-      "reason": "SedimentKVは自己回帰動画生成における中間KVキャッシュの保持方針を設計する研究で、KV保持機構を持つ一方ターゲットが動画生成品質の一貫性維持のため境界事例。",
+      "reason": "SedimentKVは自己回帰動画生成における中間KVキャッシュ保持の因果効果を分析し内容非依存の有界KVエビクションを提案しているが、対象がテキストLLMサービングではなく自己回帰動画生成であるため境界判定。",
       "first_checked_at": "2026-12-04T17:34:04+00:00",
-      "last_checked_at": "2026-12-04T17:34:04+00:00",
+      "last_checked_at": "2026-12-05T17:34:15+00:00",
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "What to Cache for Consistent Autoregressive Video Generation"
@@ -211178,9 +211178,9 @@
         "id:arXiv:2612.04928",
         "url:https://arxiv.org/abs/2612.04928"
       ],
-      "reason": "MURLは強化学習でストリーミング動画理解用ハイブリッドVLMの視覚トークン保持・履歴更新方策を学習する研究で、動画理解応用寄りだがメモリ更新圧縮を扱う境界事例。",
+      "reason": "MURLは線形注意ハイブリッドを含むストリーミング動画理解MLLM向けに視覚トークン保持方策を強化学習で学習する研究であり、メモリ圧縮を扱うものの動画理解タスク特化のため境界判定。",
       "first_checked_at": "2026-12-04T17:34:04+00:00",
-      "last_checked_at": "2026-12-04T17:34:04+00:00",
+      "last_checked_at": "2026-12-05T17:34:15+00:00",
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Learning Memory Update Policies for Streaming Video Understanding through Reinforcement Learning"
@@ -211193,9 +211193,9 @@
         "id:arXiv:2612.05210",
         "url:https://arxiv.org/abs/2612.05210"
       ],
-      "reason": "SpecWAMはWorld Action Models向けにキャッシュ認識ドラフトとバッチ内修正を行う投機的手法だが、ロボティクス行動生成ドメインに特化しているため境界事例。",
+      "reason": "SpecWAMはキャッシュ認識型ドラフト学生と単一バッチのチェック＆リドローによりWorld Action Modelの拡散行動チャンク生成を高速化する研究であり、投機的復号の着想を持つが対象がロボット行動モデルのため境界判定。",
       "first_checked_at": "2026-12-04T17:34:04+00:00",
-      "last_checked_at": "2026-12-04T17:34:04+00:00",
+      "last_checked_at": "2026-12-05T17:34:15+00:00",
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding"
@@ -211259,9 +211259,9 @@
         "id:arXiv:2612.05260",
         "url:https://arxiv.org/abs/2612.05260"
       ],
-      "reason": "SemMVはDB上のLLM意味クエリ処理においてマテリアライズドビューで過去判定結果を再利用しLLM呼出し回数を削減する研究で、推論基盤ではなくDBクエリ最適化寄りのため境界事例。",
+      "reason": "SemMVは増分更新されるデータベース上のLLM意味述語評価をマテリアライズドビューで再利用してLLM呼出し回数を削減するDB最適化システムであり、推論エンジン本体ではないため境界判定。",
       "first_checked_at": "2026-12-04T17:34:04+00:00",
-      "last_checked_at": "2026-12-04T17:34:04+00:00",
+      "last_checked_at": "2026-12-05T17:34:15+00:00",
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "SemMV: Materialized Views for Semantic Query Processing over Evolving Data"
@@ -211274,9 +211274,9 @@
         "id:arXiv:2612.05158",
         "url:https://arxiv.org/abs/2612.05158"
       ],
-      "reason": "SemCurveは1次元意味曲線ソートとPaged Attentionカーネルで動画拡散モデルの疎注意を高速化する研究で、カーネル適合は関連するが動画拡散ドメインのため境界事例。",
+      "reason": "SemCurveはpaged attentionカーネル互換の1次元意味曲線並べ替えによる学習不要スパース注意で動画拡散モデルを高速化する研究であり、カーネル関連技法を含むが対象が動画拡散生成のため境界判定。",
       "first_checked_at": "2026-12-04T17:34:04+00:00",
-      "last_checked_at": "2026-12-04T17:34:04+00:00",
+      "last_checked_at": "2026-12-05T17:34:13+00:00",
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Semantic Token Ordering for Faithful Video Diffusion Acceleration"
@@ -211333,6 +211333,142 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Sparse MoEs meet Efficient Ensembles"
+    },
+    "arXiv:2605.01386": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.01386",
+      "identity_tokens": [
+        "arXiv:2605.01386",
+        "id:arXiv:2605.01386",
+        "url:https://arxiv.org/abs/2605.01386"
+      ],
+      "reason": "MemORAIは対話型LLMエージェント向けに二重圧縮・来歴付きグラフ・動的PageRank検索で長期記憶を管理する研究だが、主に検索精度・整合性向上でありサービング計算基盤への直接貢献が限定的なため境界判定。",
+      "first_checked_at": "2026-12-05T17:34:13+00:00",
+      "last_checked_at": "2026-12-05T17:34:13+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MemORAI: Memory Organization and Retrieval via Adaptive Graph Intelligence for LLM Conversational Agents"
+    },
+    "arXiv:2604.18349": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.18349",
+      "identity_tokens": [
+        "arXiv:2604.18349",
+        "id:arXiv:2604.18349",
+        "url:https://arxiv.org/abs/2604.18349"
+      ],
+      "reason": "HiGMemはイベント要約とターン単位の二階層LLM誘導メモリにより従来比1桁少ない検索ターン数で応答文脈コストを下げる研究だが、検索品質とコンテキスト節約の中間に位置するため境界判定。",
+      "first_checked_at": "2026-12-05T17:34:13+00:00",
+      "last_checked_at": "2026-12-05T17:34:13+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "HiGMem: A Hierarchical and LLM-Guided Memory System for Long-Term Conversational Agents"
+    },
+    "arXiv:2306.02316": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2306.02316",
+      "identity_tokens": [
+        "arXiv:2306.02316",
+        "id:arXiv:2306.02316",
+        "url:https://arxiv.org/abs/2306.02316"
+      ],
+      "reason": "時間ステップ情報に応じて量子化間隔を動的調整する拡散モデル向けPTQ/QAT手法であり、反復生成モデルの量子化という関連はあるが対象が視覚拡散モデルのため境界判定。",
+      "first_checked_at": "2026-12-05T17:34:13+00:00",
+      "last_checked_at": "2026-12-05T17:34:13+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2206.01861-zeroquant-efficient-and-affordable-post-training-quantization-for-large-.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Temporal Dynamic Quantization for Diffusion Models"
+    },
+    "arXiv:2604.16839": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.16839",
+      "identity_tokens": [
+        "arXiv:2604.16839",
+        "id:arXiv:2604.16839",
+        "url:https://arxiv.org/abs/2604.16839"
+      ],
+      "reason": "HeLa-Memはヘッブ学習動態を持つエピソード記憶グラフと意味知識蒸留でLoCoMoのコンテキストトークン数を削減するエージェント記憶研究だが、ランタイム・スケジューリング機構は持たないため境界判定。",
+      "first_checked_at": "2026-12-05T17:34:13+00:00",
+      "last_checked_at": "2026-12-05T17:34:13+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "HeLa-Mem: Hebbian Learning and Associative Memory for LLM Agents"
+    },
+    "arXiv:2602.04998": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.04998",
+      "identity_tokens": [
+        "arXiv:2602.04998",
+        "id:arXiv:2602.04998",
+        "url:https://arxiv.org/abs/2602.04998"
+      ],
+      "reason": "LoRA変種9種を学習率・ランク等で広範再評価し学習率調整で性能差が1〜2%内に収まることをヘッシアン固有値解析で示した研究であり、効率的微調整に関連するがハイパーパラメータ検証中心のため境界判定。",
+      "first_checked_at": "2026-12-05T17:34:13+00:00",
+      "last_checked_at": "2026-12-05T17:34:13+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Learning Rate Matters: Vanilla LoRA May Suffice for LLM Fine-tuning"
+    },
+    "arXiv:2406.17706": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2406.17706",
+      "identity_tokens": [
+        "arXiv:2406.17706",
+        "id:arXiv:2406.17706",
+        "url:https://arxiv.org/abs/2406.17706"
+      ],
+      "reason": "FedBiOTは連合学習クライアントの計算・通信制約下でサーバ側圧縮モデルとクライアント側アダプタを二段階最適化する省資源LLMファインチューニング手法だが、連合学習のプライバシー・非独立同分布設定が主軸のため境界判定。",
+      "first_checked_at": "2026-12-05T17:34:14+00:00",
+      "last_checked_at": "2026-12-05T17:34:14+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2004.03844-on-the-effect-of-dropping-layers-of-pre-trained-transformer-models.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "FedBiOT: LLM Local Fine-tuning in Federated Learning without Full Model"
+    },
+    "arXiv:2310.08754": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2310.08754",
+      "identity_tokens": [
+        "arXiv:2310.08754",
+        "id:arXiv:2310.08754",
+        "url:https://arxiv.org/abs/2310.08754"
+      ],
+      "reason": "24本の2.6B LLM事前学習実験からトークナイザ設計が下流性能と最大68%の学習コスト差を生むことを示した研究であり、学習計算効率に関わるが事前学習言語学・語彙設計寄りであるため境界判定。",
+      "first_checked_at": "2026-12-05T17:34:14+00:00",
+      "last_checked_at": "2026-12-05T17:34:14+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2104.04473-efficient-large-scale-language-model-training-on-gpu-clusters-using-mega.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Tokenizer Choice For LLM Training: Negligible or Crucial?"
+    },
+    "arXiv:1910.05340": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:1910.05340",
+      "identity_tokens": [
+        "arXiv:1910.05340",
+        "id:arXiv:1910.05340",
+        "url:https://arxiv.org/abs/1910.05340"
+      ],
+      "reason": "EDENはデータ型ごとのビット誤り耐性に応じた近似DRAM領域割当と再学習でDNN推論の消費電力と遅延を削減する基盤研究だが、LLM以前の一般DNN対象であり歴史的近傍研究として境界判定。",
+      "first_checked_at": "2026-12-05T17:34:14+00:00",
+      "last_checked_at": "2026-12-05T17:34:14+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "EDEN: Enabling Energy-Efficient, High-Performance Deep Neural Network Inference Using Approximate DRAM"
     }
   }
 }

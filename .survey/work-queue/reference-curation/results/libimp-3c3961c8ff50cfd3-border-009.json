@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3c3961c8ff50cfd3-border-009",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:1910.05340",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:1910.05340",
+    "identity_tokens": [
+      "arXiv:1910.05340",
+      "id:arXiv:1910.05340",
+      "url:https://arxiv.org/abs/1910.05340"
+    ],
+    "reason": "EDENはデータ型ごとのビット誤り耐性に応じた近似DRAM領域割当と再学習でDNN推論の消費電力と遅延を削減する基盤研究だが、LLM以前の一般DNN対象であり歴史的近傍研究として境界判定。",
+    "first_checked_at": "2026-12-05T17:34:14+00:00",
+    "last_checked_at": "2026-12-05T17:34:14+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "EDEN: Enabling Energy-Efficient, High-Performance Deep Neural Network Inference Using Approximate DRAM"
+  },
+  "processed_at": "2026-12-05T17:34:14+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3c3961c8ff50",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

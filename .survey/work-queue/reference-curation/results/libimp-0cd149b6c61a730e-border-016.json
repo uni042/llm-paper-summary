@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0cd149b6c61a730e-border-016",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2602.04998",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2602.04998",
+    "identity_tokens": [
+      "arXiv:2602.04998",
+      "id:arXiv:2602.04998",
+      "url:https://arxiv.org/abs/2602.04998"
+    ],
+    "reason": "LoRA変種9種を学習率・ランク等で広範再評価し学習率調整で性能差が1〜2%内に収まることをヘッシアン固有値解析で示した研究であり、効率的微調整に関連するがハイパーパラメータ検証中心のため境界判定。",
+    "first_checked_at": "2026-12-05T17:34:13+00:00",
+    "last_checked_at": "2026-12-05T17:34:13+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Learning Rate Matters: Vanilla LoRA May Suffice for LLM Fine-tuning"
+  },
+  "processed_at": "2026-12-05T17:34:13+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0cd149b6c61a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3c3961c8ff50cfd3-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2612.04824",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2612.04824",
+    "identity_tokens": [
+      "arXiv:2612.04824",
+      "id:arXiv:2612.04824",
+      "url:https://arxiv.org/abs/2612.04824"
+    ],
+    "reason": "長期マルチエージェントにおける主張単位の失敗来歴から監督者の信頼度校正を測るCausalTrustBenchの提案であり、推論効率・サービング基盤や学習システムを扱わないため除外。",
+    "first_checked_at": "2026-12-04T17:34:04+00:00",
+    "last_checked_at": "2026-12-05T17:34:14+00:00",
+    "linked_from": [],
+    "title": "Causal Claim-to-Trust Graph: Calibrating Long-Horizon Trust from Claim-Level Failure Provenance"
+  },
+  "processed_at": "2026-12-05T17:34:14+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3c3961c8ff50",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

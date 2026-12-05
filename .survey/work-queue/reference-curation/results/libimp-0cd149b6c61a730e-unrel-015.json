@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0cd149b6c61a730e-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2603.11838",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2603.11838",
+    "identity_tokens": [
+      "arXiv:2603.11838",
+      "id:arXiv:2603.11838",
+      "url:https://arxiv.org/abs/2603.11838"
+    ],
+    "reason": "DatedGPTは2013〜2024年の年次データ遮断コーパスで1.3Bモデル群を学習し金融予測の先読みバイアスを検証する研究であり、推論・学習システム最適化ではないため除外。",
+    "first_checked_at": "2026-12-05T17:34:13+00:00",
+    "last_checked_at": "2026-12-05T17:34:13+00:00",
+    "linked_from": [
+      "papers/inference/13-sparse-attention/2026-2606.19348-deepseek-v4-towards-highly-efficient-million-token-context-intelligence.md"
+    ],
+    "title": "DatedGPT: Preventing Lookahead Bias in Large Language Models with Time-Aware Pretraining"
+  },
+  "processed_at": "2026-12-05T17:34:13+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0cd149b6c61a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

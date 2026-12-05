@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-12-04T22:22:16+00:00",
-  "record_count": 26791,
+  "updated_at": "2026-12-05T17:34:16+00:00",
+  "record_count": 26808,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -325369,9 +325369,9 @@
         "id:arXiv:2612.01682",
         "url:https://arxiv.org/abs/2612.01682"
       ],
-      "reason": "37万パラメータの小型デコーダTransformerをCPUで訓練・生成する教育的解説記事であり、新規の推論・学習システム研究や性能前進ではないため対象外。",
+      "reason": "370Kパラメータの小型デコーダTransformerをCPU上でPyTorch実装する教育的チュートリアル論文であり、新規のLLM推論・学習システム最適化や実証的貢献を持たないため除外。",
       "first_checked_at": "2026-12-02T22:44:31+00:00",
-      "last_checked_at": "2026-12-04T17:34:04+00:00",
+      "last_checked_at": "2026-12-05T17:34:14+00:00",
       "linked_from": [
         "latest_search arxiv_api"
       ],
@@ -413616,9 +413616,9 @@
         "id:arXiv:2612.05507",
         "url:https://arxiv.org/abs/2612.05507"
       ],
-      "reason": "要旨を確認した結果、本論文はベトナム語向けソブリンLLMであるVAI-1.3の継続事前学習・教師あり微調整・強化学習・蒸留からなるポストトレーニング pipeline の報告であり、投機的デコーディングへの言及は多トークン予測ヘッドの再調整という末尾の付随要素に留まり、LLM推論システム機構への貢献ではないためunrelatedとした。",
+      "reason": "VAI-1.3はNemotron 3 Super 120B基盤からベトナム語主権LLMを構築するCPT・SFT・RLVR・OPDパイプラインの報告であり、MTPヘッド再校正は付随的工程で推論・学習システム最適化が主題ではないため除外。",
       "first_checked_at": "2026-12-04T17:34:04+00:00",
-      "last_checked_at": "2026-12-04T22:22:15+00:00",
+      "last_checked_at": "2026-12-05T17:34:15+00:00",
       "linked_from": [],
       "title": "VAI-1.3: Sovereign Vietnamese LLMs through Frontier-Scale Post-Training"
     },
@@ -413902,11 +413902,285 @@
         "id:arXiv:2612.04824",
         "url:https://arxiv.org/abs/2612.04824"
       ],
-      "reason": "要旨を確認した結果、本論文は長期稼働するLLMエージェント系で推薦棄却の失敗原因を因果グラフとして保持し監督者の信頼較正を改善するCausal Claim-to-Trust Graphの提案であり、扱う対象はエージェントの監督・委譲判断であって推論・サービングの実行機構ではないためunrelatedとした。",
+      "reason": "長期マルチエージェントにおける主張単位の失敗来歴から監督者の信頼度校正を測るCausalTrustBenchの提案であり、推論効率・サービング基盤や学習システムを扱わないため除外。",
       "first_checked_at": "2026-12-04T17:34:04+00:00",
-      "last_checked_at": "2026-12-04T22:22:15+00:00",
+      "last_checked_at": "2026-12-05T17:34:14+00:00",
       "linked_from": [],
       "title": "Causal Claim-to-Trust Graph: Calibrating Long-Horizon Trust from Claim-Level Failure Provenance"
+    },
+    "arXiv:2601.10744": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.10744",
+      "identity_tokens": [
+        "arXiv:2601.10744",
+        "id:arXiv:2601.10744",
+        "url:https://arxiv.org/abs/2601.10744"
+      ],
+      "reason": "身体性エージェントの長期エピソード記憶探索ベンチマークLMEE-BenchとRLファインチューニング手法MemoryExplorerの提案であり、推論システム研究ではないため除外。",
+      "first_checked_at": "2026-12-05T17:34:13+00:00",
+      "last_checked_at": "2026-12-05T17:34:13+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2509.25140-reasoningbank-scaling-agent-self-evolving-with-reasoning-memory.md",
+        "papers/inference/99-other-inference-systems/2025-2509.25140-reasoningbank-scaling-agent-self-evolving-with-reasoning-memory.md"
+      ],
+      "title": "Explore with Long-term Memory: A Benchmark and Multimodal LLM-based Reinforcement Learning Framework for Embodied Exploration"
+    },
+    "arXiv:2407.14985": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2407.14985",
+      "identity_tokens": [
+        "arXiv:2407.14985",
+        "id:arXiv:2407.14985",
+        "url:https://arxiv.org/abs/2407.14985"
+      ],
+      "reason": "事前学習コーパスのn-gram頻度とLLM出力確率の相関から記憶と汎化を分析する研究であり、推論・学習システム最適化ではないため除外。",
+      "first_checked_at": "2026-12-05T17:34:13+00:00",
+      "last_checked_at": "2026-12-05T17:34:13+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2401.17377-infini-gram-scaling-unbounded-n-gram-language-models-to-a-trillion-token.md"
+      ],
+      "title": "Generalization v.s. Memorization: Tracing Language Models' Capabilities Back to Pretraining Data"
+    },
+    "arXiv:2207.06814": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2207.06814",
+      "identity_tokens": [
+        "arXiv:2207.06814",
+        "id:arXiv:2207.06814",
+        "url:https://arxiv.org/abs/2207.06814"
+      ],
+      "reason": "BERTINはスペイン語mC4コーパスのパープレキシティ標本抽出によりBERT事前学習ステップ数を半減させるデータ中心の言語モデル学習報告であり、システム基盤研究ではないため除外。",
+      "first_checked_at": "2026-12-05T17:34:13+00:00",
+      "last_checked_at": "2026-12-05T17:34:13+00:00",
+      "linked_from": [
+        "papers/inference/12-moe-parallelism-communication/2021-2101.03961-switch-transformers-scaling-to-trillion-parameter-models-with-simple-and.md"
+      ],
+      "title": "BERTIN: Efficient Pre-Training of a Spanish Language Model using Perplexity Sampling"
+    },
+    "arXiv:2604.09130": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.09130",
+      "identity_tokens": [
+        "arXiv:2604.09130",
+        "id:arXiv:2604.09130",
+        "url:https://arxiv.org/abs/2604.09130"
+      ],
+      "reason": "EquiformerV3は3D原子モデリング向けSE(3)同変グラフ注意Transformerの実装・活性化関数改善であり、分子シミュレーション領域でLLMシステム対象外のため除外。",
+      "first_checked_at": "2026-12-05T17:34:13+00:00",
+      "last_checked_at": "2026-12-05T17:34:13+00:00",
+      "linked_from": [
+        "papers/inference/12-moe-parallelism-communication/2021-2101.03961-switch-transformers-scaling-to-trillion-parameter-models-with-simple-and.md"
+      ],
+      "title": "EquiformerV3: Scaling Efficient, Expressive, and General SE(3)-Equivariant Graph Attention Transformers"
+    },
+    "arXiv:2604.27003": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.27003",
+      "identity_tokens": [
+        "arXiv:2604.27003",
+        "id:arXiv:2604.27003",
+        "url:https://arxiv.org/abs/2604.27003"
+      ],
+      "reason": "記憶拡張LLMエージェントにおける経験の表現軸と検索構成軸が継続学習の正負転移・忘却へ与える影響を調べる学習研究であり、推論・サービングシステム対象外のため除外。",
+      "first_checked_at": "2026-12-05T17:34:13+00:00",
+      "last_checked_at": "2026-12-05T17:34:13+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "title": "When Continual Learning Moves to Memory: A Study of Experience Reuse in LLM Agents"
+    },
+    "arXiv:2403.05612": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2403.05612",
+      "identity_tokens": [
+        "arXiv:2403.05612",
+        "id:arXiv:2403.05612",
+        "url:https://arxiv.org/abs/2403.05612"
+      ],
+      "reason": "SFT・RL・報酬モデル学習における未知データの教師信号がLLMのハルシネーション傾向をどう制御するかを検証する事実性・アライメント研究のため除外。",
+      "first_checked_at": "2026-12-05T17:34:13+00:00",
+      "last_checked_at": "2026-12-05T17:34:13+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "title": "Unfamiliar Finetuning Examples Control How Language Models Hallucinate"
+    },
+    "arXiv:2604.16909": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.16909",
+      "identity_tokens": [
+        "arXiv:2604.16909",
+        "id:arXiv:2604.16909",
+        "url:https://arxiv.org/abs/2604.16909"
+      ],
+      "reason": "PRISMはLLMのハルシネーションを記憶・指示・推論の3段階へ切り分けて診断する評価ベンチマークであり、推論や学習のシステム効率研究ではないため除外。",
+      "first_checked_at": "2026-12-05T17:34:13+00:00",
+      "last_checked_at": "2026-12-05T17:34:13+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "title": "PRISM: Probing Reasoning, Instruction, and Source Memory in LLM Hallucinations"
+    },
+    "arXiv:2404.02936": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2404.02936",
+      "identity_tokens": [
+        "arXiv:2404.02936",
+        "id:arXiv:2404.02936",
+        "url:https://arxiv.org/abs/2404.02936"
+      ],
+      "reason": "Min-K%++はLLMの事前学習データ含有（著作権・データ汚染）を局所最大値判定で検出するメンバーシップ推論手法であり、システム研究対象外のため除外。",
+      "first_checked_at": "2026-12-05T17:34:13+00:00",
+      "last_checked_at": "2026-12-05T17:34:13+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2312.00752-mamba-selective-state-space-linear-time-inference.md"
+      ],
+      "title": "Min-K%++: Improved Baseline for Detecting Pre-Training Data from Large Language Models"
+    },
+    "arXiv:2604.17132": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.17132",
+      "identity_tokens": [
+        "arXiv:2604.17132",
+        "id:arXiv:2604.17132",
+        "url:https://arxiv.org/abs/2604.17132"
+      ],
+      "reason": "AdaCDは過剰拒否を抑えつつ安全性を維持する対比デコーディング手法であり、アライメント・安全性出力制御が目的で推論効率・システム最適化ではないため除外。",
+      "first_checked_at": "2026-12-05T17:34:13+00:00",
+      "last_checked_at": "2026-12-05T17:34:13+00:00",
+      "linked_from": [
+        "papers/inference/05-speculative-decoding-moe/2025-2503.10135-gumiho-a-hybrid-architecture-to-prioritize-early-tokens-in-speculative-decoding.md",
+        "papers/inference/99-other-inference-systems/2025-2503.10135-gumiho-a-hybrid-architecture-to-prioritize-early-tokens-in-speculative-decoding.md"
+      ],
+      "title": "Please refuse to answer me! Mitigating Over-Refusal in Large Language Models via Adaptive Contrastive Decoding"
+    },
+    "arXiv:2601.11969": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.11969",
+      "identity_tokens": [
+        "arXiv:2601.11969",
+        "id:arXiv:2601.11969",
+        "url:https://arxiv.org/abs/2601.11969"
+      ],
+      "reason": "MemoryRewardBenchは8K〜128K文脈での長期記憶管理を評価する報酬モデルの能力を測るベンチマークであり、推論・学習システム最適化ではないため除外。",
+      "first_checked_at": "2026-12-05T17:34:13+00:00",
+      "last_checked_at": "2026-12-05T17:34:13+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "title": "MemoryRewardBench: Benchmarking Reward Models for Long-Term Memory Management in Large Language Models"
+    },
+    "arXiv:2603.11838": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.11838",
+      "identity_tokens": [
+        "arXiv:2603.11838",
+        "id:arXiv:2603.11838",
+        "url:https://arxiv.org/abs/2603.11838"
+      ],
+      "reason": "DatedGPTは2013〜2024年の年次データ遮断コーパスで1.3Bモデル群を学習し金融予測の先読みバイアスを検証する研究であり、推論・学習システム最適化ではないため除外。",
+      "first_checked_at": "2026-12-05T17:34:13+00:00",
+      "last_checked_at": "2026-12-05T17:34:13+00:00",
+      "linked_from": [
+        "papers/inference/13-sparse-attention/2026-2606.19348-deepseek-v4-towards-highly-efficient-million-token-context-intelligence.md"
+      ],
+      "title": "DatedGPT: Preventing Lookahead Bias in Large Language Models with Time-Aware Pretraining"
+    },
+    "arXiv:2304.06446": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2304.06446",
+      "identity_tokens": [
+        "arXiv:2304.06446",
+        "id:arXiv:2304.06446",
+        "url:https://arxiv.org/abs/2304.06446"
+      ],
+      "reason": "SpectFormerは画像認識（ImageNet/COCO）向けにスペクトル層と自己注意層を組み合わせたVision Transformerバックボーンであり、LLM推論・学習システムではないため除外。",
+      "first_checked_at": "2026-12-05T17:34:14+00:00",
+      "last_checked_at": "2026-12-05T17:34:14+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2105.03824-fnet-mixing-tokens-with-fourier-transforms.md"
+      ],
+      "title": "SpectFormer: Frequency and Attention is what you need in a Vision Transformer"
+    },
+    "arXiv:2301.08739": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2301.08739",
+      "identity_tokens": [
+        "arXiv:2301.08739",
+        "id:arXiv:2301.08739",
+        "url:https://arxiv.org/abs/2301.08739"
+      ],
+      "reason": "FlatFormerは自動運転向け3D点群LiDAR物体検出Transformerを窓ソート平坦化で高速化する手法であり、LLM推論・学習システム対象外のため除外。",
+      "first_checked_at": "2026-12-05T17:34:14+00:00",
+      "last_checked_at": "2026-12-05T17:34:14+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+      ],
+      "title": "FlatFormer: Flattened Window Attention for Efficient Point Cloud Transformer"
+    },
+    "arXiv:2606.04329": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.04329",
+      "identity_tokens": [
+        "arXiv:2606.04329",
+        "id:arXiv:2606.04329",
+        "url:https://arxiv.org/abs/2606.04329"
+      ],
+      "reason": "LLMエージェントの永続メモリに対するメモリポイズニング攻撃の脆弱性分類とベンチマークMPBenchのセキュリティ研究であり、エージェント推論ランタイムや効率最適化を扱わないため除外。",
+      "first_checked_at": "2026-12-05T17:34:14+00:00",
+      "last_checked_at": "2026-12-05T17:34:14+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2504.19413-mem0-building-production-ready-ai-agents-with-scalable-long-term-memory.md"
+      ],
+      "title": "From Untrusted Input to Trusted Memory: A Systematic Study of Memory Poisoning Attacks in LLM Agents"
+    },
+    "arXiv:2204.01680": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2204.01680",
+      "identity_tokens": [
+        "arXiv:2204.01680",
+        "id:arXiv:2204.01680",
+        "url:https://arxiv.org/abs/2204.01680"
+      ],
+      "reason": "TALLFormerは未編集動画の時間的行動位置特定（THUMOS14/ActivityNet）向けの長期メモリTransformerであり、コンピュータビジョン特化でLLMシステム対象外のため除外。",
+      "first_checked_at": "2026-12-05T17:34:14+00:00",
+      "last_checked_at": "2026-12-05T17:34:14+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2009.14794-rethinking-attention-with-performers.md"
+      ],
+      "title": "TALLFormer: Temporal Action Localization with Long-memory Transformer"
+    },
+    "arXiv:2406.11813": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2406.11813",
+      "identity_tokens": [
+        "arXiv:2406.11813",
+        "id:arXiv:2406.11813",
+        "url:https://arxiv.org/abs/2406.11813"
+      ],
+      "reason": "LLM事前学習における事実知識の獲得・忘却のべき乗則や重複データ除去の影響を解析する解釈・学習ダイナミクス研究であり、システム最適化ではないため除外。",
+      "first_checked_at": "2026-12-05T17:34:14+00:00",
+      "last_checked_at": "2026-12-05T17:34:14+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "title": "How Do Large Language Models Acquire Factual Knowledge During Pretraining?"
+    },
+    "arXiv:2008.04063": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2008.04063",
+      "identity_tokens": [
+        "arXiv:2008.04063",
+        "id:arXiv:2008.04063",
+        "url:https://arxiv.org/abs/2008.04063"
+      ],
+      "reason": "HOLMESはICU患者の連続波形データ向けに複数深層学習モデルをサブ秒制約でオンラインアンサンブル配信する医療応用システムであり、LLM推論基盤対象外のため除外。",
+      "first_checked_at": "2026-12-05T17:34:14+00:00",
+      "last_checked_at": "2026-12-05T17:34:14+00:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2017-1712.05889-ray-a-distributed-framework-for-emerging-ai-applications.md"
+      ],
+      "title": "HOLMES: Health OnLine Model Ensemble Serving for Deep Learning Models in Intensive Care Units"
     }
   }
 }

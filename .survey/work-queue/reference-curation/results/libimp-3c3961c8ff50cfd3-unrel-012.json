@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3c3961c8ff50cfd3-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2008.04063",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2008.04063",
+    "identity_tokens": [
+      "arXiv:2008.04063",
+      "id:arXiv:2008.04063",
+      "url:https://arxiv.org/abs/2008.04063"
+    ],
+    "reason": "HOLMESはICU患者の連続波形データ向けに複数深層学習モデルをサブ秒制約でオンラインアンサンブル配信する医療応用システムであり、LLM推論基盤対象外のため除外。",
+    "first_checked_at": "2026-12-05T17:34:14+00:00",
+    "last_checked_at": "2026-12-05T17:34:14+00:00",
+    "linked_from": [
+      "papers/inference/15-inference-simulation-emulation/2017-1712.05889-ray-a-distributed-framework-for-emerging-ai-applications.md"
+    ],
+    "title": "HOLMES: Health OnLine Model Ensemble Serving for Deep Learning Models in Intensive Care Units"
+  },
+  "processed_at": "2026-12-05T17:34:14+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3c3961c8ff50",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

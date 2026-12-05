@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3c3961c8ff50cfd3-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2406.17706",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2406.17706",
+    "identity_tokens": [
+      "arXiv:2406.17706",
+      "id:arXiv:2406.17706",
+      "url:https://arxiv.org/abs/2406.17706"
+    ],
+    "reason": "FedBiOTは連合学習クライアントの計算・通信制約下でサーバ側圧縮モデルとクライアント側アダプタを二段階最適化する省資源LLMファインチューニング手法だが、連合学習のプライバシー・非独立同分布設定が主軸のため境界判定。",
+    "first_checked_at": "2026-12-05T17:34:14+00:00",
+    "last_checked_at": "2026-12-05T17:34:14+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2020-2004.03844-on-the-effect-of-dropping-layers-of-pre-trained-transformer-models.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "FedBiOT: LLM Local Fine-tuning in Federated Learning without Full Model"
+  },
+  "processed_at": "2026-12-05T17:34:14+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3c3961c8ff50",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

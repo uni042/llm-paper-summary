@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3c3961c8ff50cfd3-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2310.08754",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2310.08754",
+    "identity_tokens": [
+      "arXiv:2310.08754",
+      "id:arXiv:2310.08754",
+      "url:https://arxiv.org/abs/2310.08754"
+    ],
+    "reason": "24本の2.6B LLM事前学習実験からトークナイザ設計が下流性能と最大68%の学習コスト差を生むことを示した研究であり、学習計算効率に関わるが事前学習言語学・語彙設計寄りであるため境界判定。",
+    "first_checked_at": "2026-12-05T17:34:14+00:00",
+    "last_checked_at": "2026-12-05T17:34:14+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2021-2104.04473-efficient-large-scale-language-model-training-on-gpu-clusters-using-mega.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Tokenizer Choice For LLM Training: Negligible or Crucial?"
+  },
+  "processed_at": "2026-12-05T17:34:14+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3c3961c8ff50",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
