@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-12-06 07:38:35 JST**
+> 自動生成: **2026-12-06 07:50:54 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -14,7 +14,7 @@
 | 収録候補論文数 | **2311** |
 | 未claim Research job | **2311** |
 | 直近24hのResearch処理完了 | **59** |
-| 最終Research処理完了 | **12-06 07:35:00 JST** |
+| 最終Research処理完了 | **12-06 07:40:00 JST** |
 | 最終Discovery探索完了 | **12-06 07:29:49 JST** |
 | 整合性異常 | **0** |
 
@@ -51,9 +51,9 @@
 
 | 指標 | 件数 |
 |---|---:|
-| 探索候補総数 | **157886** |
+| 探索候補総数 | **157905** |
 | 処理済み | **46065** |
-| 未処理Discovery候補 | **111821** |
+| 未処理Discovery候補 | **111840** |
 | 収録済み | **6120** |
 | Research / Audit候補へ昇格済み | **619** |
 | 無関係として除外 | **26608** |
@@ -63,18 +63,18 @@
 
 | 判定段階 | 件数 |
 |---|---:|
-| 未処理候補（フィルタ前） | **111821** |
+| 未処理候補（フィルタ前） | **111840** |
 | 機械規則による暫定隔離 | **2229** |
 | 拡張機械規則による追加隔離 | **1439** |
-| 機械規則通過後 | **108153** |
-| 系統内前方引用スコアによる選抜保留 | **27038** |
-| 暫定隔離合計 | **30706** |
-| **読解可能候補（隔離後）** | **81115** |
+| 機械規則通過後 | **108172** |
+| 系統内前方引用スコアによる選抜保留 | **27043** |
+| 暫定隔離合計 | **30711** |
+| **読解可能候補（隔離後）** | **81129** |
 | 前方引用が同一系統で2本以上の候補 | **441** |
 | 前方引用が同一系統で3本以上の候補 | **78** |
 
 - 選抜順: **同一系統の前方引用本数（最多系統）→系統内引用合計→技術的関連語→従来の優先度**。
-- 可逆選抜: **quarantine** / 機械規則通過候補から **75.0%** / 目標 **81115件**（監査復活枠なし）。
+- 可逆選抜: **quarantine** / 機械規則通過候補から **75.0%** / 目標 **81129件**（監査復活枠なし）。
 
 ### 拡張規則の判定と適用状況
 
@@ -88,8 +88,8 @@
 - 全数との差は暫定隔離数。元候補・引用プール・relevance判定台帳は削除せず、現在の候補identityから再計算する。
 
 - 消化率: **29.2%**
-- 現在の生在庫: 後方references **65321件** / 前方引用 **48338件**。後方候補を優先し、前方プールは後方プールに存在する同一identityを保持しません。
-- 前方・後方を統合してidentity重複を除いた未処理面は **112919件**。そこから既にResearch / Audit候補へ昇格したidentityを除いた値が上表の未処理Discovery候補です。
+- 現在の生在庫: 後方references **65341件** / 前方引用 **48338件**。後方候補を優先し、前方プールは後方プールに存在する同一identityを保持しません。
+- 前方・後方を統合してidentity重複を除いた未処理面は **112938件**。そこから既にResearch / Audit候補へ昇格したidentityを除いた値が上表の未処理Discovery候補です。
 - 処理済み = 収録済み + Research / Audit候補へ昇格済み + 無関係 + 微妙。前方引用・後方referencesの出自は区別せず、DOI/arXiv/title aliasを統合して数えます。
 - STATUS生成時にpaper実体、Research/Audit job、relevance台帳、現在の前方/後方候補からゼロベースで再計算します。
 
@@ -116,7 +116,7 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **12-05 13:46:32 JST（17時間52分前）** |
+| 最終maintenance完了 | **12-05 13:46:32 JST（18時間4分前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |
@@ -136,16 +136,16 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | 指標 | 現在値 |
 |---|---:|
-| 直近6hのResearch完了 | **20** |
+| 直近6hのResearch完了 | **21** |
 | 直近6hのDiscovery run | **6** |
 | 直近6hのDiscovery本文確認・分類 | **75** |
-| 最終Research完了 | **12-06 07:35:00 JST** |
+| 最終Research完了 | **12-06 07:40:00 JST** |
 | 最終Discovery完了 | **12-06 07:29:49 JST** |
 
 ### 最新Library-first run
 
-- Research: **12-06 07:35:00 JST** / worker — / run muse-20261206-r01 / 成果 **7件**
-  - evidence: .survey/import-inbox/results/research/2026-2605.01357-on-stable-long-form-generation-benchmarking-and-mitigating-length-volatility.json
+- Research: **12-06 07:40:00 JST** / worker — / run muse-20261206-r01 / 成果 **8件**
+  - evidence: .survey/import-inbox/results/research/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tuning-a-benchmark.json
 - Discovery: **12-06 07:29:49 JST** / worker muse / run muse-20261206-research-postread-b01
   - 本文確認・分類 **1件** / accept **0件** / unrelated+borderline **1件**
   - evidence: .survey/import-inbox/results/discovery/discovery-20261206-postread-muse-b01.json
