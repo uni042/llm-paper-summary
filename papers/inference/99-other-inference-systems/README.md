@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（982本）
+## 自動生成の論文一覧（989本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -1806,6 +1806,10 @@
   実装：[✓](https://doi.org/10.5281/zenodo.21180442) ・ リポジトリ内被引用：0  
   双方向リング・多次元トーラス網の両ポートを同時利用して通信距離を毎段3倍化し両方向受信を共同リダクションすることで、AllReduceのステップ数をlog3(n)へ半減しBruck法比3分の1の輻輳に抑え、3Dトーラス等の完了時間を5〜30%短縮するアルゴリズム。
 
+- **2026-02 · [TiFRe: Text-guided Video Frame Reduction for Efficient Video Multi-modal Large Language Models](2026-2602.08861-tifre-text-guided-video-frame-reduction-for-efficient-video-multi-modal-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  質問から対象物を抽出してCLIP類似度で関連フレームだけを選び、残りのフレーム情報を類似度重み付き平均でキーフレームへ融合することで、動画入力フレームを84.4%減らしながら精度を上げる前処理フレームワークを提案した研究。
+
 - **2026-02 · [Test-Time Scaling with Diffusion Language Models via Reward-Guided Stitching](2026-2602.22871-test-time-scaling-with-diffusion-language-models-via-reward-guided-stitc.md)**  
   実装：[✓](https://github.com/roymiles/diffusion-stitching) ・ リポジトリ内被引用：0  
   本論文はこの無駄に着目し、拡散言語モデルの安価な並列探索から中間ステップを再利用する仕組みを提案する。さらにピークメモリはQwen PRM構成で約42.8GB、比較AR単体の約14.4GBより大きい。
@@ -1941,6 +1945,10 @@
 - **2026-01 · [When to Think Fast and Slow? AMOR: Adaptive Entropy Gate for Hybrid Models](2026-2602.13215-when-to-think-fast-and-slow-amor-adaptive-entropy-gate-for-hybrid-models.md)**  
   実装：[✓](https://github.com/HaoranZhengRaul/AMOR) ・ リポジトリ内被引用：0  
   AMOR（適応的 Metacognitive Output Router）は、Mamba2またはGated DeltaNetの再帰型言語モデルに、トークンごとに必要性を判定して実行する注意ブロックを追加する方式である。ゲートの発火率は学習中に約40%となり、発火しない位置では注意の問い合わせと出力計算を省略する。
+
+- **2026-01 · [TSLM: Tree-Structured Language Modeling for Divergent Thinking](2026-2601.22688-tslm-tree-structured-language-modeling-for-divergent-thinking.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  成功も失敗も含む探索木全体を特殊トークンで直列化して学習させ、1回の生成で整合した分岐木を作って枝を選んで展開することで、外部探索の重複計算なしに体系的な探索を内在化した研究。
 
 - **2026-01 · [Towards Understanding Best Practices for Quantization of Vision-Language Models](2026-2601.15287-towards-understanding-best-practices-for-quantization-of-vision-language.md)**  
   実装：[✓](https://github.com/gautomdas/mmq) ・ リポジトリ内被引用：0  
@@ -2552,6 +2560,10 @@
   実装：[✓](https://github.com/dhruvdcoder/xlm-core) ・ リポジトリ内被引用：0  
   これに対して、非自己回帰言語モデルにはマスク拡散、挿入型生成、編集型生成など複数の方式がある。
 
+- **2025-12 · [VL-JEPA: Joint Embedding Predictive Architecture for Vision-language](2025-2512.10942-vl-jepa-joint-embedding-predictive-architecture-for-vision-language.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  答えのトークン列ではなく意味埋め込みを予測する共同埋め込み予測型の視覚言語モデルで、学習可能パラメータ約半分でトークン予測型を上回り、意味が変わったときだけ文章化する選択的デコードでデコード回数を約2.85倍削減した研究。
+
 - **2025-12 · [Think in Parallel, Answer as One: Logit Averaging for Open-Ended Reasoning](2025-2512.02874-think-in-parallel-answer-as-one-logit-averaging-for-open-ended-reasoning.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   K本の思考トレースを並列生成したのち回答フェーズのソフトマックス前ロジットを毎トークン平均して単一解を同期デコードすることで、多数決不能なコード生成やDeepResearch課題へテスト時並列計算を効かせるThinkMergeを提案した。
@@ -2788,6 +2800,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   推論モデルを検証可能報酬で強化学習するRLVR（Reinforcement Learning with Verifiable Rewards）では、正解が自動判定できる数学・コード課題を多数解かせ、rolloutごとの成否からpolicyを更新する。最大応答長を短く制限すれば安くなるが、途中の検証・再考を切り捨てることで、学習後の正答率が戻らない場合がある。
 
+- **2025-09 · [The LLM Already Knows: Estimating LLM-Perceived Question Difficulty via Hidden Representations](2025-2509.12886-the-llm-already-knows-estimating-llm-perceived-question-difficulty-via-h.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  生成過程を隠れ表現のマルコフ連鎖とみなし、初期状態の価値関数だけで質問の難しさを出力生成なしに推定する手法で、MMBenchでROC-AUC 94.15を記録し、難しい質問だけに再サンプリングを回す適応推論で生成量を削減した研究。
+
 - **2025-09 · [Semantic Agreement Enables Efficient Open-Ended LLM Cascades](2025-2509.21837-semantic-agreement-enables-efficient-open-ended-llm-cascades.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   複数の小さいモデルの出力同士の意味的な一致を振り分け信号にし、学習なし・ブラックボックス対応のまま、大きいモデルの計算量の40パーセントで同等以上の品質と最大61パーセントの遅延削減を達成する自由生成向けカスケード。
@@ -2959,6 +2975,10 @@
 - **2025-06 · [Exchangeability in Neural Network and its Application to Dynamic Pruning](2025-2506.02210-exchangeability-in-neural-network-and-its-application-to-dynamic-pruning.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   パラメータと中間値の交換可能性という対称性を使い、交換可能な値の一部だけを計算して統計的に打ち切りを判断する動的枝刈りExPruneを提案し、ReLUの負入力を早期予測する実体化で、精度低下なしにFLOPsを最大26.3%、精度低下1%以内で最大39.05%削減した理論主導の推論最適化。
+
+- **2025-06 · [ECoRAG: Evidentiality-guided Compression for Long Context RAG](2025-2506.05167-ecorag-evidentiality-guided-compression-for-long-context-rag.md)**  
+  実装：[✓](https://github.com/ldilab/ECoRAG) ・ リポジトリ内被引用：0  
+  各文が正解を支える根拠になるかという証拠性で検索文書を文単位に順序付けして残し、軽量な評価器が根拠の十分さを判定して不足分だけ文を足すことで、質問ごとに圧縮量を調整する検索拡張生成の文脈圧縮の研究。
 
 - **2025-06 · [Don't Pay Attention](2025-2506.11305-don-t-pay-attention.md)**  
   実装：[✓](https://github.com/rimads/avey-dpa) ・ リポジトリ内被引用：0  
@@ -3135,7 +3155,7 @@
 ### 3年前（2024-01〜2024-12）
 
 - **2024-08 · [Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters](2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md)**  
-  実装：✓ ・ リポジトリ内被引用：129  
+  実装：✓ ・ リポジトリ内被引用：130  
   本論文は、大規模言語モデル（LLM）の推論時に追加の計算予算を与える場合、その予算を何回の独立サンプリング、何段の探索、何回の逐次自己修正へ割り当てるべきかを分析する。さらに、小型モデルの推論時追加計算と、約14倍大きいモデルの事前学習を浮動小数点演算回数（FLOPs）で揃えて比較する。
 
 - **2024-09 · [OLMoE: Open Mixture-of-Experts Language Models](2024-2409.02060-olmoe-open-mixture-of-experts-language-models.md)**  
@@ -3570,6 +3590,10 @@
   実装：[✓](https://github.com/innovationcore/llmfactory) ・ リポジトリ内被引用：0  
   機関内向けに、データ管理から学習ジョブ管理、LoRAXによるマルチアダプタ推論までをセルフサービス化し、孤立した計算資源をCrescoのエージェント網で暗号化・テナント分離つきに束ねる安全なLLM基盤の構築報告。
 
+- **2024-01 · [LRP-QViT: Mixed-Precision Vision Transformer Quantization via Layer-wise Relevance Propagation](2024-2401.11243-lrp-qvit-mixed-precision-vision-transformer-quantization-via-layer-wise-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  予測への関連度を逆伝播させて各層の寄与を測り、重要な層へ厚くビットを配る混合精度量子化と、層正規化活性値の外れ値を丸める量子化を組み合わせ、4ビットでも精度低下を大幅に抑えた研究。
+
 - **2024-01 · [Infini-gram: Scaling Unbounded n-gram Language Models to a Trillion Tokens](2024-2401.17377-infini-gram-scaling-unbounded-n-gram-language-models-to-a-trillion-token.md)**  
   実装：[✓](https://github.com/liujch1998/infini-gram) ・ リポジトリ内被引用：0  
   従来のn-gram方式は直前の数トークンしか参照しないため、長い固有表現や定型句を扱いにくかった。
@@ -3856,6 +3880,10 @@
   実装：✓ ・ リポジトリ内被引用：22  
   Transformerの自己注意機構では、クエリとキーの積から得た各スコアをsoftmaxで正規化し、値ベクトルへの重みを生成する。原著のTSMC 7nm設計評価では、非正規化部の面積0.25倍・エネルギー0.10倍、正規化部の面積0.65倍・エネルギー0.39倍、MAC等を含む演算器全体の面積0.90倍・エネルギー0.43倍を報告する。
 
+- **2021-12 · [A Transferable Approach for Partitioning Machine Learning Models on Multi-Chip-Modules](2021-2112.04041-a-transferable-approach-for-partitioning-machine-learning-models-on-mult.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  強化学習の出した候補分割を制約ソルバーがハードウェア制約を満たす有効な分割へ直して報酬を密にし、事前学習した方策の転移で未見モデルへの探索を大幅に速くする、マルチチップモジュール向けモデル分割の研究。
+
 - **2021-11 · [SimpleTRON: Simple Transformer with O(N) Complexity](2021-2111.15588-simpletron-simple-transformer-with-o-n-complexity.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   Transformerの標準自己注意は、系列長L、各ヘッド次元dに対してQKᵀのL×L行列を作り、その各行をsoftmax正規化してVと掛ける。これにより過去の各位置との類似度を直接計算できるが、系列長に対して時間・中間注意行列のサイズが二乗で増える。各ヘッドについて、標準のsoftmax(QKᵀ/√d)Vを、Q(KᵀV)/√Lに置き換える。
@@ -3939,11 +3967,11 @@
 ### 9年前（2018-01〜2018-12）
 
 - **2018-11 · [GPipe: Efficient Training of Giant Neural Networks using Pipeline Parallelism](2018-1811.06965-gpipe-efficient-training-of-giant-neural-networks-using-pipeline-paralle.md)**  
-  実装：[✓](https://github.com/tensorflow/lingvo/blob/master/lingvo/core/gpipe.py) ・ リポジトリ内被引用：132  
+  実装：[✓](https://github.com/tensorflow/lingvo/blob/master/lingvo/core/gpipe.py) ・ リポジトリ内被引用：133  
   GPipeは、単一のGPUやTPUに収まらないニューラルネットワークを、層の連続区間ごとに複数の装置へ分割して学習する方式である。実際に学習した557百万パラメータのAmoebaNetはImageNet-2012の上位1件正解率84.4%、60億パラメータ・128層の多言語Transformerは102言語対で個別の二言語モデルを上回った。
 
 - **2018-06 · [PipeDream: Generalized Pipeline Parallelism for DNN Training](2018-1806.03377-pipedream-generalized-pipeline-parallelism-for-dnn-training.md)**  
-  実装：✓ ・ リポジトリ内被引用：103  
+  実装：✓ ・ リポジトリ内被引用：104  
   DNNの連続層を複数GPUへ割り当て、異なるミニバッチの順伝播と逆伝播を交互に重ねる。層の計算・通信費用を測って段を自動分割し、順伝播時の重み版を逆伝播まで保持することで非同期実行の整合性を保つ。
 
 - **2018-02 · [Horovod: fast and easy distributed deep learning in TensorFlow](2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md)**  
@@ -3957,6 +3985,6 @@
 ### 10年前（2017-01〜2017-12）
 
 - **2017-01 · [Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer](2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md)**  
-  実装：✓ ・ リポジトリ内被引用：407  
+  実装：✓ ・ リポジトリ内被引用：408  
   本論文は、ニューラルネットワークの総パラメータ数を増やすと各入力での計算量も増えるという密なモデルの制約を、入力ごとに一部の専門家だけを実行する条件付き計算によって緩和した基礎研究である。モデルの総容量を大きくしても、活性化する専門家数を固定すれば入力一件あたりの専門家演算量はほぼ一定にできる。ただし専門家を増やすだけでは高速にならない。
 <!-- survey:auto:end -->

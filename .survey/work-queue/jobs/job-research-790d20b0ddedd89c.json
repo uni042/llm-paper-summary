@@ -35,10 +35,15 @@
   "selection_reason": "リストワイズ再ランキングでスライディングウィンドウごとに重複生成されるCoTを、クエリ中心の推論を一度だけ生成して全ウィンドウで再利用する分離型枠組みQReasonにより排除し、非推論リランカーと組み合わせて遅延と冗長な推論を大幅に削減している。推論時の推論再利用による直接的な効率化貢献がabstractで具体的に確認できるため対象内とする。",
   "semantic_scholar_id": "6b8a5852dbb9b055b0629d355aa84a1ae21d3625",
   "source_url": "https://arxiv.org/abs/2609.30904",
-  "status": "ready",
+  "status": "superseded",
   "title": "QReason: Query-Focused Decoupled Chain-of-Thought for Efficient Passage Reranking",
   "type": "research",
   "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-05T12:39:26+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/19-inference-evaluation-benchmarking/2026-2609.30904-qreason-query-focused-decoupled-chain-of-thought-for-efficient-passage-r.md",
+  "represented_canonical_id": "arXiv:2609.30904",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

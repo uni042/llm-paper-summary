@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（346本）
+## 自動生成の論文一覧（349本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -454,6 +454,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   マスク拡散言語モデルの並列デコードで、層方向に安定した予測だけを候補にし、上流の未解決位置の累積エントロピーが予算を超える候補の確定を遅らせることで、固定ブロック順序なしに精度を保ちながら最高スループットを出す学習不要の確定規則。
 
+- **2026-09 · [QReason: Query-Focused Decoupled Chain-of-Thought for Efficient Passage Reranking](2026-2609.30904-qreason-query-focused-decoupled-chain-of-thought-for-efficient-passage-r.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  ウィンドウごとに繰り返されるクエリ推論を一度だけ生成する推論クエリへ分離し、全ウィンドウで再利用することで、再順位付けの精度を保ちながら遅延を大幅に下げた研究。
+
 - **2026-09 · [PrefixBench-H100: Characterizing Prefix Reuse and Time-to-First-Token in H100 LLM Serving](2026-2609.19657-prefixbench-h100-prefix-reuse-ttft.md)**  
   実装：[✓](https://doi.org/10.5281/zenodo.21725505) ・ リポジトリ内被引用：0  
   単一H100 NVL上でvLLMとTensorRT-LLMへ同じ要求列を送り、接頭辞キャッシュそのものの効果、容量超過、要求スケジューリングの差を切り分ける実測ベンチマーク。
@@ -585,6 +589,10 @@
 - **2026-08 · [DRLM: Deep Reinforcement Learning-Based LLM Query Orchestration in Edge Environments](2026-2609.00442-drlm-deep-reinforcement-learning-based-llm-query-orchestration-in-edge-e.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   クエリの意味分類に基づく品質推定と特徴ベースの遅延予測を、装置の負荷状態とともに因子化PPOへ入力し、エッジ上のモデル・装置・量子化の割当てをクエリごとに決めるLLMオーケストレーション。遅延最大51パーセント減と引き換えに正解率は最大8パーセント低下する。
+
+- **2026-08 · [Doc-REFRAG: Rethinking Multimodal Document Retrieval-Augmented Generation](2026-2608.30163-doc-refrag-rethinking-multimodal-document-retrieval-augmented-generation.md)**  
+  実装：[✓](https://github.com/Collab-Gen/Doc-REFRAG) ・ リポジトリ内被引用：0  
+  多数の検索文書画像を粗いチャンクへ圧縮し、質問に関係するチャンクだけを強化学習の選択器で細かく復元することで、多画像の文書検索拡張生成を速く正確にした研究。
 
 - **2026-08 · [DIVE: Dynamic Iterative Visual Evidence Construction for Efficient Vision-Language Models](2026-2608.04496-dive-dynamic-iterative-visual-evidence-construction-for-efficient-vision.md)**  
   実装：[✓](https://github.com/Zhong-Chenchen/DIVE) ・ リポジトリ内被引用：0  
@@ -954,6 +962,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   Ascend NPUのCubeとVectorの分離が招く転送と遊休を、二重ストリームのパイプライン、形適応タイリング、ShuffleK、SplitKで解消する半精度GEMMで、CATLASS比で平均3.56倍、利用率90%超を実測した研究。
 
+- **2026-01 · [AuroraEdge-V-2B: A Faster And Stronger Edge Visual Large Language Model](2026-2601.16615-auroraedge-v-2b-a-faster-and-stronger-edge-visual-large-language-model.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  視覚トークンを256個から64個へ圧縮し、圧縮前の視覚情報をテキストトークンへ融合して損失を補うことで、同規模モデルより約3倍高速に動作しながら11ベンチマーク中9件で最高スコアを取る2B級エッジ向け視覚言語モデルを構築した研究。
+
 ### 2年前（2025-01〜2025-12）
 
 - **2025-03 · [Stop Overthinking: A Survey on Efficient Reasoning for Large Language Models](2025-2503.16419-stop-overthinking-a-survey-on-efficient-reasoning-for-large-language-mod.md)**  
@@ -1271,7 +1283,7 @@
   この観測を使い、優先度別の二段階電力制御を行うPOLCAを提案する。著者らは本番トレースから生成した合成負荷を用いた離散事象シミュレーションで、既存の電力予算のままサーバーを30%多く配置しても、設定した遅延SLOを満たし、通常条件で電力ブレーキを起こさない結果を示した。
 
 - **2024-01 · [Escape Sky-high Cost: Early-stopping Self-Consistency for Multi-step Reasoning](2024-2401.10480-escape-sky-high-cost-early-stopping-self-consistency-for-multi-step-reas.md)**  
-  実装：[✓](https://github.com/Yiwei98/ESC) ・ リポジトリ内被引用：30  
+  実装：[✓](https://github.com/Yiwei98/ESC) ・ リポジトリ内被引用：31  
   多段階推論では、単一の思考連鎖（Chain-of-Thought、CoT）だけで回答すると、途中の偶然の誤りがそのまま最終回答に伝わる。自己整合性（自己整合性、SC）は同一問題から複数の思考連鎖を独立に標本化し、最終回答を多数決してこの変動を抑える。しかしSCは難しい問題にも簡単な問題にも、事前に決めた最大標本数を一律に使う。
 
 - **2024-02 · [A Comprehensive Evaluation of Quantization Strategies for Large Language Models](2024-2402.16775-a-comprehensive-evaluation-of-quantization-strategies-for-large-language.md)**  
