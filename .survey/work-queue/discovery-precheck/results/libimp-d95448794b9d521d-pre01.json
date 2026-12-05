@@ -1,0 +1,985 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-d95448794b9d521d-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-d95448794b9d",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2612.04793",
+    "arXiv:2612.04869",
+    "arXiv:2612.05048",
+    "arXiv:2612.05248",
+    "arXiv:2612.05252",
+    "arXiv:2612.05322",
+    "arXiv:2612.05370",
+    "arXiv:2612.05572",
+    "arXiv:2612.05672",
+    "arXiv:2612.05714",
+    "arXiv:2612.05716",
+    "arXiv:2612.05815",
+    "arXiv:2612.05921",
+    "arXiv:2612.06227",
+    "arXiv:2612.06276"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 15,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": false,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "83678e317a13accf55cdaba8cda3d509b06243b3",
+  "raw_search_result_count": 15,
+  "retrieval_duplicate_filtered_count": 5,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 10,
+  "provider_progress": {
+    "requested_count": 15,
+    "status_counts": {
+      "allowed": 10,
+      "filtered_by_snapshot": 5,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-05T17:54:33.802436+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2612.04793",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:bb9e97809c806332d32915ca3823d14300f592eb"
+    },
+    {
+      "requested_id": "arXiv:2612.04869",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:347a33e80a38691430db539e67786d3a5fc2441f"
+    },
+    {
+      "requested_id": "arXiv:2612.05048",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:8085b3a1b87df0ad1b72dd64dc2fb5a28d3f3b46"
+    },
+    {
+      "requested_id": "arXiv:2612.05248",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.05252",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:ea90a930924ac050be0c6e36e8c31ad87256776a"
+    },
+    {
+      "requested_id": "arXiv:2612.05322",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.05370",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:8864f24a1adbeaff414ae04fc4ea5b02ee2f5d0a"
+    },
+    {
+      "requested_id": "arXiv:2612.05572",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.05672",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.05714",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.05716",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.05815",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.05921",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.06227",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.06276",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "CoTAC: Codec-Prior-Guided Token Triage and Compression for Streaming Video Understanding",
+      "source_url": "https://arxiv.org/abs/2612.05248",
+      "year": 2026,
+      "published": "2026-12-03",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Multimodal large language models (MLLMs) have made substantial progress in video understanding. However, continuously accumulated visual tokens in streaming inputs create growing computation and memory costs. Most existing streaming methods typically select or compress tokens only after visual encoding or prefill, leaving substantial frontend overhead during online inference. Recent studies have explored codec priors, which naturally encode the spatiotemporal redundancy of videos, but these methods often require costly training and are rarely designed for causal streaming scenarios. To address these limitations, we propose CoTAC (Codec-Prior-Guided Token Triage and Compression for Streaming Video Understanding), a strictly causal, training-free, and plug-and-play framework that uses codec priors to guide sampling, token triage, and KV cache compression. Specifically, CoTAC adaptively samples frames according to their coding costs: all I-frames are retained as scene anchors, whereas P-frames are sampled densely in rapidly changing segments and sparsely in static segments. It then uses macroblock-level motion vectors to classify visual tokens into dynamic, static details, and background. Finally, CoTAC applies type-aware KV cache compression to remove spatiotemporal redundancy from both static and dynamic memories. This design maintains bounded memory usage for video streams of arbitrary length. Under the same 6K KV cache budget, CoTAC reduces peak GPU memory by up to 8.3% and time to first token (TTFT) by up to 26.4% compared with the most efficient competing method in our evaluation. It further achieves a steady-state real-time factor of 0.429 and strong accuracy among training-free methods, reaching 81.96% on StreamingBench and 62.32% on OVO-Bench.",
+      "identifiers": [
+        "SemanticScholar:e8bfe41e4fe333380fdb70fcd28a5ef8cd79c1bb"
+      ],
+      "semantic_scholar_id": "e8bfe41e4fe333380fdb70fcd28a5ef8cd79c1bb",
+      "canonical_id": "arXiv:2612.05248",
+      "arxiv_id": "2612.05248",
+      "authors": [
+        "Ying-Hao Zeng",
+        "Qian-Yu Wang",
+        "Yuan-Chao Bai",
+        "Jun-Jun Jiang",
+        "Xian-Ming Liu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Look Again, Then Trust: Question-Conditioned Zooming for Low-Resolution VLM Inference",
+      "source_url": "https://arxiv.org/abs/2612.05322",
+      "year": 2026,
+      "published": "2026-12-03",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Vision-language models (VLMs) spend most of their inference cost on visual tokens, so a natural strategy is to answer from a low-resolution view and look again only when needed. We study a training-free second look, question-conditioned visual zooming: the question-to-image attention already computed in the low-resolution pass selects a region, and the full-resolution tokens of that region are appended to the same KV cache, at about 0.45x the full-image time. At matched measured time it is on par with a ViCrop-style crop that re-encodes the region, while prefilling about half as many visual tokens; the crop is more accurate only when given more time. Our main finding concerns what the second look reveals: second-look stability, whether the answer survives the zoom, predicts agreement with full-image inference better than confidence (pre-registered on six models of four families, with exceptions), and better than random zoom, re-prompting, sampling consistency, P(True) and semantic entropy where tested; erasing the region's pixels removes the advantage. As an action, the zoom pays on images far above the full-image cap: on V* and HR-Bench 4K/8K it beats uniformly raising the resolution at matched time on Qwen2.5-VL-3B and -7B, and with a gate beats a confidence cascade on one of the two models; the gate itself adds little. We report where looking again does not pay and list every registered test, failures included.",
+      "identifiers": [
+        "SemanticScholar:3bf3e17558a6f4655495c5ce1ca27cd4983e34ea"
+      ],
+      "semantic_scholar_id": "3bf3e17558a6f4655495c5ce1ca27cd4983e34ea",
+      "canonical_id": "arXiv:2612.05322",
+      "arxiv_id": "2612.05322",
+      "authors": [
+        "Tan N. Do",
+        "T. A. Nguyen",
+        "Lan V. Truong"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "LOON: Efficient Self-Speculative Decoding for Looped Language Models on Mobile NPUs",
+      "source_url": "https://arxiv.org/abs/2612.05572",
+      "year": 2026,
+      "published": "2026-12-03",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Looped language models reuse weights across rounds, allowing deeper computation to improve reasoning within a fixed weight memory budget. This makes them attractive for smartphones. Sharing weights saves parameters, but generating each token still requires multiple sequential rounds of computation, slowing autoregressive decoding. We use self-speculative decoding on mobile NPUs to accelerate generation. Cross-round methods let a draft token start its first round while an earlier token advances through later rounds. This exposes parallelism within a decoding step, but existing methods struggle to exploit it fully on mobile NPUs. Tokens ready in the same step can share projection weights across rounds, but small batches can finish computing before the next weight block is ready. Even at the same batch size, attention becomes more expensive when tokens span more rounds and must read more distinct histories. At the output head, spare matrix rows offer a way to check drafts early and avoid further work on an incorrect continuation. We present LOON, a training-free inference system that accelerates self-speculative decoding for looped language models on mobile NPUs. StepPack batches projections by step to share weights. Its pipeline transfers and prepares the next block while the NPU multiplies the current one. RoundKV groups queries by round and writes KV entries in the attention kernel's native layout for direct reads. TileCheck uses spare rows in the output projection to check intermediate drafts and correct errors early. We evaluate all 27 combinations of three commercial phones, three looped models, and three benchmarks. Under the same speculative strategy, LOON delivers 1.31 to 3.94 times the decode throughput of the fastest baseline in each configuration, with no statistically significant accuracy loss and lower estimated energy per request.",
+      "identifiers": [
+        "SemanticScholar:1c31336e5073f43a4a935a4e508e8a4c04cd66f4"
+      ],
+      "semantic_scholar_id": "1c31336e5073f43a4a935a4e508e8a4c04cd66f4",
+      "canonical_id": "arXiv:2612.05572",
+      "arxiv_id": "2612.05572",
+      "authors": [
+        "Zhe Dong",
+        "Guan-Yu Cai",
+        "Ji-Liang Wang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Beyond the Drafting Boundary: Bi-Grained Self-Speculative Decoding via Verifier-Aligned Draft Subnets",
+      "source_url": "https://arxiv.org/abs/2612.05672",
+      "year": 2026,
+      "published": "2026-12-03",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "With the widespread deployment of large language models (LLMs) in long-sequence generation, the core optimization objective is shifting from solely improving model quality to balancing generation performance with autoregressive decoding efficiency. Existing self-speculative decoding methods address this challenge by reusing the target model as its own drafter; however, most designs rely on coarse-grained depth or module shortcuts, leaving substantial fine-grained computational redundancy on the draft side underutilized. To this end, we propose training-free bi-grained self-speculative decoding(Bi-SSD), a framework that achieves fine-grained optimization of draft-side computation by searching for verifier-aligned draft subnets within the unchanged target model. Specifically, we first perform analysis at both the block level and the MLP channel level to evaluate their impact on verifier acceptance rate and actual inference latency, based on which we construct draft subnets. Bi-SSD then jointly searches and materializes candidate draft subnets, determines whether to enable compensation based on validation set performance, and selects effective subnets according to the actual acceptance rate and inference speed observed during draft-verification processes. Finally, we introduce probe aware dynamic routing (PADR), which adaptively selects among candidate dynamic draft subnets, and integrates it with exact batched verification to improve inference throughput while preserving the output distribution of the target model. Experimental results demonstrate that Bi-SSD effectively reduces redundant computation on the draft side and improves practical inference throughput, achieving exact verification with the full target model without requiring additional training or introducing an independent draft model.",
+      "identifiers": [
+        "SemanticScholar:24887276a690eaba92288146179721b804bf57bc"
+      ],
+      "semantic_scholar_id": "24887276a690eaba92288146179721b804bf57bc",
+      "canonical_id": "arXiv:2612.05672",
+      "arxiv_id": "2612.05672",
+      "authors": [
+        "Xin-Xin Zhang",
+        "Pu Zhao",
+        "Cheng Ji",
+        "Chao Wu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Optimizing LLM Inference on Heterogeneous Edge SoCs with Operator-Level Controls",
+      "source_url": "https://arxiv.org/abs/2612.05714",
+      "year": 2026,
+      "published": "2026-12-03",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "On-device large language model (LLM) inference on heterogeneous edge systems-on-chip (SoCs) can improve privacy, latency, and energy efficiency. However, efficiently exploiting CPU-NPU heterogeneity is challenging because matrix multiplication (MM) performance varies substantially across tensor geometries and accelerator configurations, while NPU execution may also face limited accelerator-addressable memory. We present a two-stage framework for shape-aware MM placement in edge LLM inference. Stage 1 profiles each unique MM geometry across CPU and NPU configurations, while Stage 2 selects MM instances for NPU execution under the memory budget, accounting for activation buffers shared by equal-geometry MMs. We realize this framework in a 3,000-LOC Rockchip NPU backend for llama.cpp supporting fine-grained placement, multi-core NPU execution, and efficient memory and layout management. Across 18 model-quantization pairs, shape-aware placement improves average prefill/decode throughput by 32.9%/20.2% over the shape-unaware first-come, first-served (FCFS) strategy and 253.8%/12.6% over the CPU-only strategy, outperforming both in every pair.",
+      "identifiers": [
+        "SemanticScholar:8fb9f753fb9e16fa4c432c4479cfea17491a7c0a"
+      ],
+      "semantic_scholar_id": "8fb9f753fb9e16fa4c432c4479cfea17491a7c0a",
+      "canonical_id": "arXiv:2612.05714",
+      "arxiv_id": "2612.05714",
+      "authors": [
+        "Han-Zhang Ma",
+        "Qian-Jun Zheng",
+        "Bo-Hua Zou",
+        "Debayan Roy",
+        "Sudeep Kanav",
+        "Bin-Qi Sun",
+        "Lin Wang",
+        "Yu-Tao Liu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "SiblingAttention: Efficient Prefill-Decode Attention Parallelism via Tensor-Vector Specialization",
+      "source_url": "https://arxiv.org/abs/2612.05716",
+      "year": 2026,
+      "published": "2026-12-03",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "To improve GPU utilization, modern large language model (LLM) serving systems leverage hybrid batching and chunked prefill techniques to process prefill and decode requests together. While such batching naturally enables joint processing of prefill and decode tokens in the model's token-wise layers, attention requires dedicated techniques to exploit prefill-decode parallelism. POD-Attention enables concurrent prefill-decode attention execution within the same GPU streaming multiprocessor (SM), but contention between prefill and decode attention for tensor units (Tensor Cores) causes serialization while leaving vector units (CUDA Cores) underutilized. In this paper, we propose SiblingAttention, an attention kernel that enables effective intra-SM prefill-decode parallelism via tensor-vector specialization. SiblingAttention specializes warpgroups within each persistent CTA to execute either prefill or decode attention, mapping their major computations to the tensor and vector units, respectively, thus mitigating compute unit contention. Building on this, we introduce on-chip storage optimizations that reduce the memory footprints of individual warpgroups and asymmetrically allocate the register and shared memory resources, ensuring prefill-decode attention co-residency under hardware constraints. Furthermore, we develop adaptive work-tile scheduling that allows prefill warpgroups to switch roles and atomically acquire remaining decode work tiles, alleviating workload imbalance under decode-heavy scenarios. Evaluations on Hopper GPUs show that SiblingAttention achieves up to 2.07x mean speedup in prefill-decode attention over POD-Attention across diverse hybrid batch configurations, with near-optimal parallelism efficiency. When integrated into vLLM, SiblingAttention further improves end-to-end serving throughput by up to 15.4% and reduces P95 TTFT by up to 27.7% over POD-Attention.",
+      "identifiers": [
+        "SemanticScholar:794913c4f448b962fde1bfe2036f3645624a122d"
+      ],
+      "semantic_scholar_id": "794913c4f448b962fde1bfe2036f3645624a122d",
+      "canonical_id": "arXiv:2612.05716",
+      "arxiv_id": "2612.05716",
+      "authors": [
+        "Jian-Xing Xu",
+        "Yuanbo Wen",
+        "Yi-Han Wang",
+        "Jun Bi",
+        "Ji Xin",
+        "Xi-Yue Yu",
+        "Zi-Dong Du",
+        "Qi Guo"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "RSInfer: Re-architecting LLM Serving Engines for Fast, Safe, and Accountable Self-Improvement",
+      "source_url": "https://arxiv.org/abs/2612.05815",
+      "year": 2026,
+      "published": "2026-12-03",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "In agent-driven Recursive Self-Improvement (RSI), coding agents iteratively probe, rewrite, and benchmark schedulers, caches, and GPU kernels on a live LLM serving engine every few minutes. Existing engines (vLLM, SGLang, DeepInfer) bind mutable code to context-bound GPU weights, memory pools, communicators, and CUDA graphs, forcing 1-15.5 min restarts across 1-4 GPUs, while in-place patching and host dynamic updaters silently replay stale graphs, deadlock lockstep collectives, or mask bugs behind residual warm state. We present RSInfer, an LLM serving engine re-architected for fast, safe, and accountable RSI. RSInfer keeps early GPU binding on the data plane while turning state ownership, bindings, and identity into statically checked control-plane contracts. A stable, domain-agnostic microkernel decouples resident state units from stateless logic units so all serving code reloads in place in seconds (fast); typed GPU bindings (live, by-address, by-value) drive minimal rebuilds under a TLA+-checked epoch-aligned multi-rank transaction (safe); and canonical state identities pair residue-free reverts with asynchronous cold-start verification (accountable). RSInfer commits 1-GPU code and configuration edits in 1.00-2.22 s (32x-99x faster than warm vLLM/SGLang restarts) and 4-GPU graph reloads in a 5.18 s median. Across 4-12 h autonomous campaigns on three 27B-1.0T models (1-4 GPUs), it blocks 12 silent-corrupting kernels, reverts regressions with zero HBM residue, and catches a warm-masked cold-start bug. All three evolved engines outperform SGLang and prefix-cached DeepInfer, reaching 19.0%-31.8% higher output throughput on unseen 256K AgentX traces and 1.74x higher peak throughput on colocated 1.0T MoE traffic.",
+      "identifiers": [
+        "SemanticScholar:dc5a55382111b7b93c1859c4704cde0844b8f71e"
+      ],
+      "semantic_scholar_id": "dc5a55382111b7b93c1859c4704cde0844b8f71e",
+      "canonical_id": "arXiv:2612.05815",
+      "arxiv_id": "2612.05815",
+      "authors": [
+        "Tian-Yuan Wu",
+        "Wei Gao",
+        "Rui-Bo Fan",
+        "Chaokun Chang",
+        "Han-Feng Lu",
+        "Yue-Chen Tao",
+        "Ying-Hao Yu",
+        "Wei Wang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving",
+      "source_url": "https://arxiv.org/abs/2612.05921",
+      "year": 2026,
+      "published": "2026-12-03",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Native sparse attention reduces per-step computation and KV reads, yet still retains the full KV history, exhausting GPU HBM before long-context decoding saturates compute. Existing offloaders adopt a host-backed multi-tier KV cache (GPU-as-Cache) in which GPU-cached entries duplicate host DRAM copies. As modern GPU HBM approaches host DRAM capacity, this paradigm cannot convert growing HBM into runtime KV capacity, lacks HBM hardware scalability, and lets offloading overhead erode or degrade throughput. We present XPool, a zero-redundancy, near-zero-overhead multi-tier KV pool (GPU-as-Capacity) for prefill-decode (PD) disaggregated sparse-attention serving. By storing each main KV entry in one tier at steady state, XPool expands distinct main KV capacity from C to C + G with linear HBM scalability. To keep the resulting bidirectional writeback-recall chain off the critical path, XPool pairs an in-graph Token-Level KV Manager (prefill-heat placement, bucket-based eviction, MoE-window exchange on index-sharing layers, and local resolution-attention fusion on index-computing layers) with a PCIe Manager (pause-gated, chunked, dual-stream ingestion isolating urgent writebacks while RDMA continues). On an eight-GPU server node with HY4 and DeepSeek-V3.2, XPool delivers up to 3.44x active decode batch size and 62.6% higher throughput over same-engine GPU-only serving, up to 1.46x concurrency and 2.51x throughput over SGLang + HiSparse, and 14% higher throughput from PCIe Manager.",
+      "identifiers": [
+        "SemanticScholar:7e200048e469f6f2dd6c05bbf771378aaae5daf2"
+      ],
+      "semantic_scholar_id": "7e200048e469f6f2dd6c05bbf771378aaae5daf2",
+      "canonical_id": "arXiv:2612.05921",
+      "arxiv_id": "2612.05921",
+      "authors": [
+        "Dong-Hua Jiang",
+        "Yu-Qing Yang",
+        "Yang-Jia Hu",
+        "Wei Liu",
+        "Kai Liu",
+        "Jian-Chen Zhu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "HeadStart: Verifier-Guided Parallel Drafting for Speculative Decoding",
+      "source_url": "https://arxiv.org/abs/2612.06227",
+      "year": 2026,
+      "published": "2026-12-03",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Parallel drafters such as DFlash and DSpark generate token blocks efficiently, yet speculative decoding still serializes drafting and verification: the next block cannot be drafted until the current one is verified. In this paper, we introduce HEADSTART, a verifier-guided framework that overlaps these two operations. Specifically, a lightweight probe exploits intermediate verifier representations to rank likely verification outcomes, jointly predicting the first rejection position and its correction token. The frozen drafter then prepares outcome-conditioned continuations in a single packed pass, and the continuation that matches the final verifier verdict is reused. Since every reused proposal still undergoes standard target verification, HEADSTART preserves the output of sequential decoding under the evaluated greedy decoding settings. Experiments on seven benchmark suites with same-device execution on a single H200 show that HEADSTART improves AR-normalized speedup over sequential drafting by up to 54 and 44 percentage points with DFlash and DSpark, respectively.",
+      "identifiers": [
+        "SemanticScholar:5cda512f5dd4cb24e9ec2b88e940379a53dad1bf"
+      ],
+      "semantic_scholar_id": "5cda512f5dd4cb24e9ec2b88e940379a53dad1bf",
+      "canonical_id": "arXiv:2612.06227",
+      "arxiv_id": "2612.06227",
+      "authors": [
+        "Disha Maheshwari",
+        "Yong Liu",
+        "Y. Lin"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Not Every Token Deserves Softmax",
+      "source_url": "https://arxiv.org/abs/2612.06276",
+      "year": 2026,
+      "published": "2026-12-03",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Softmax and linear attention sit at opposite ends of a memory tradeoff because they compare tokens with different kernels. The former uses an exponential kernel and caches every token, growing memory linearly with length; the latter uses a linear kernel, which factorizes so that the past compresses into a fixed-size recurrent state, at the cost of limited recall. In both cases the kernel is fixed, so neither adapts computation or memory to the input. We introduce Attention Routing Kernels (Ark), an architecture that chooses the kernel separately for each token, in every layer and KV group. A learned router sends each token to exactly one of two memories: tokens that need the exponential kernel stay in a KV cache, and the rest are folded into a fixed-size recurrent state. Every query reads both memories. The routing split governs cost: training combines a linear-time recurrent pass with pairwise attention over retained keys, while inference carries a fixed-size recurrent state plus the retained entries in the KV cache. Across 400M--2B parameters, Ark is competitive with Transformers and with hybrids that interleave softmax- and linear-attention layers, while storing about 90% and 25--53% less memory, respectively. Ark's smaller memory thus speeds up long-context decoding: at 64K, the 2B model is $1.8\\times$ faster than a GLA hybrid and $3.8\\times$ faster than FlashAttention-4. Code is available at https://github.com/goombalab/ark.",
+      "identifiers": [
+        "SemanticScholar:79c371f7f59e4754abe7c47979288e8571ee4578"
+      ],
+      "semantic_scholar_id": "79c371f7f59e4754abe7c47979288e8571ee4578",
+      "canonical_id": "arXiv:2612.06276",
+      "arxiv_id": "2612.06276",
+      "authors": [
+        "Aviv Bick",
+        "Arshia Afzal",
+        "R. Waleffe",
+        "A. Lahoti",
+        "M. Patwary",
+        "Mohammad Shoeybi",
+        "B. Catanzaro",
+        "E. Xing",
+        "Albert Gu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2612.05248",
+      "identity_tokens": [
+        "id:SemanticScholar:e8bfe41e4fe333380fdb70fcd28a5ef8cd79c1bb",
+        "id:arXiv:2612.05248",
+        "title:cotac codecpriorguided token triage and compression for streaming video understanding",
+        "url:https://arxiv.org/abs/2612.05248"
+      ],
+      "record": {
+        "title": "CoTAC: Codec-Prior-Guided Token Triage and Compression for Streaming Video Understanding",
+        "source_url": "https://arxiv.org/abs/2612.05248",
+        "year": 2026,
+        "published": "2026-12-03",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Multimodal large language models (MLLMs) have made substantial progress in video understanding. However, continuously accumulated visual tokens in streaming inputs create growing computation and memory costs. Most existing streaming methods typically select or compress tokens only after visual encoding or prefill, leaving substantial frontend overhead during online inference. Recent studies have explored codec priors, which naturally encode the spatiotemporal redundancy of videos, but these methods often require costly training and are rarely designed for causal streaming scenarios. To address these limitations, we propose CoTAC (Codec-Prior-Guided Token Triage and Compression for Streaming Video Understanding), a strictly causal, training-free, and plug-and-play framework that uses codec priors to guide sampling, token triage, and KV cache compression. Specifically, CoTAC adaptively samples frames according to their coding costs: all I-frames are retained as scene anchors, whereas P-frames are sampled densely in rapidly changing segments and sparsely in static segments. It then uses macroblock-level motion vectors to classify visual tokens into dynamic, static details, and background. Finally, CoTAC applies type-aware KV cache compression to remove spatiotemporal redundancy from both static and dynamic memories. This design maintains bounded memory usage for video streams of arbitrary length. Under the same 6K KV cache budget, CoTAC reduces peak GPU memory by up to 8.3% and time to first token (TTFT) by up to 26.4% compared with the most efficient competing method in our evaluation. It further achieves a steady-state real-time factor of 0.429 and strong accuracy among training-free methods, reaching 81.96% on StreamingBench and 62.32% on OVO-Bench.",
+        "identifiers": [
+          "SemanticScholar:e8bfe41e4fe333380fdb70fcd28a5ef8cd79c1bb"
+        ],
+        "semantic_scholar_id": "e8bfe41e4fe333380fdb70fcd28a5ef8cd79c1bb",
+        "canonical_id": "arXiv:2612.05248",
+        "arxiv_id": "2612.05248",
+        "authors": [
+          "Ying-Hao Zeng",
+          "Qian-Yu Wang",
+          "Yuan-Chao Bai",
+          "Jun-Jun Jiang",
+          "Xian-Ming Liu"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 2,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.05322",
+      "identity_tokens": [
+        "id:SemanticScholar:3bf3e17558a6f4655495c5ce1ca27cd4983e34ea",
+        "id:arXiv:2612.05322",
+        "title:look again then trust questionconditioned zooming for lowresolution vlm inference",
+        "url:https://arxiv.org/abs/2612.05322"
+      ],
+      "record": {
+        "title": "Look Again, Then Trust: Question-Conditioned Zooming for Low-Resolution VLM Inference",
+        "source_url": "https://arxiv.org/abs/2612.05322",
+        "year": 2026,
+        "published": "2026-12-03",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Vision-language models (VLMs) spend most of their inference cost on visual tokens, so a natural strategy is to answer from a low-resolution view and look again only when needed. We study a training-free second look, question-conditioned visual zooming: the question-to-image attention already computed in the low-resolution pass selects a region, and the full-resolution tokens of that region are appended to the same KV cache, at about 0.45x the full-image time. At matched measured time it is on par with a ViCrop-style crop that re-encodes the region, while prefilling about half as many visual tokens; the crop is more accurate only when given more time. Our main finding concerns what the second look reveals: second-look stability, whether the answer survives the zoom, predicts agreement with full-image inference better than confidence (pre-registered on six models of four families, with exceptions), and better than random zoom, re-prompting, sampling consistency, P(True) and semantic entropy where tested; erasing the region's pixels removes the advantage. As an action, the zoom pays on images far above the full-image cap: on V* and HR-Bench 4K/8K it beats uniformly raising the resolution at matched time on Qwen2.5-VL-3B and -7B, and with a gate beats a confidence cascade on one of the two models; the gate itself adds little. We report where looking again does not pay and list every registered test, failures included.",
+        "identifiers": [
+          "SemanticScholar:3bf3e17558a6f4655495c5ce1ca27cd4983e34ea"
+        ],
+        "semantic_scholar_id": "3bf3e17558a6f4655495c5ce1ca27cd4983e34ea",
+        "canonical_id": "arXiv:2612.05322",
+        "arxiv_id": "2612.05322",
+        "authors": [
+          "Tan N. Do",
+          "T. A. Nguyen",
+          "Lan V. Truong"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 2,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.05572",
+      "identity_tokens": [
+        "id:SemanticScholar:1c31336e5073f43a4a935a4e508e8a4c04cd66f4",
+        "id:arXiv:2612.05572",
+        "title:loon efficient selfspeculative decoding for looped language models on mobile npus",
+        "url:https://arxiv.org/abs/2612.05572"
+      ],
+      "record": {
+        "title": "LOON: Efficient Self-Speculative Decoding for Looped Language Models on Mobile NPUs",
+        "source_url": "https://arxiv.org/abs/2612.05572",
+        "year": 2026,
+        "published": "2026-12-03",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Looped language models reuse weights across rounds, allowing deeper computation to improve reasoning within a fixed weight memory budget. This makes them attractive for smartphones. Sharing weights saves parameters, but generating each token still requires multiple sequential rounds of computation, slowing autoregressive decoding. We use self-speculative decoding on mobile NPUs to accelerate generation. Cross-round methods let a draft token start its first round while an earlier token advances through later rounds. This exposes parallelism within a decoding step, but existing methods struggle to exploit it fully on mobile NPUs. Tokens ready in the same step can share projection weights across rounds, but small batches can finish computing before the next weight block is ready. Even at the same batch size, attention becomes more expensive when tokens span more rounds and must read more distinct histories. At the output head, spare matrix rows offer a way to check drafts early and avoid further work on an incorrect continuation. We present LOON, a training-free inference system that accelerates self-speculative decoding for looped language models on mobile NPUs. StepPack batches projections by step to share weights. Its pipeline transfers and prepares the next block while the NPU multiplies the current one. RoundKV groups queries by round and writes KV entries in the attention kernel's native layout for direct reads. TileCheck uses spare rows in the output projection to check intermediate drafts and correct errors early. We evaluate all 27 combinations of three commercial phones, three looped models, and three benchmarks. Under the same speculative strategy, LOON delivers 1.31 to 3.94 times the decode throughput of the fastest baseline in each configuration, with no statistically significant accuracy loss and lower estimated energy per request.",
+        "identifiers": [
+          "SemanticScholar:1c31336e5073f43a4a935a4e508e8a4c04cd66f4"
+        ],
+        "semantic_scholar_id": "1c31336e5073f43a4a935a4e508e8a4c04cd66f4",
+        "canonical_id": "arXiv:2612.05572",
+        "arxiv_id": "2612.05572",
+        "authors": [
+          "Zhe Dong",
+          "Guan-Yu Cai",
+          "Ji-Liang Wang"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 2,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.05672",
+      "identity_tokens": [
+        "id:SemanticScholar:24887276a690eaba92288146179721b804bf57bc",
+        "id:arXiv:2612.05672",
+        "title:beyond the drafting boundary bigrained selfspeculative decoding via verifieraligned draft subnets",
+        "url:https://arxiv.org/abs/2612.05672"
+      ],
+      "record": {
+        "title": "Beyond the Drafting Boundary: Bi-Grained Self-Speculative Decoding via Verifier-Aligned Draft Subnets",
+        "source_url": "https://arxiv.org/abs/2612.05672",
+        "year": 2026,
+        "published": "2026-12-03",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "With the widespread deployment of large language models (LLMs) in long-sequence generation, the core optimization objective is shifting from solely improving model quality to balancing generation performance with autoregressive decoding efficiency. Existing self-speculative decoding methods address this challenge by reusing the target model as its own drafter; however, most designs rely on coarse-grained depth or module shortcuts, leaving substantial fine-grained computational redundancy on the draft side underutilized. To this end, we propose training-free bi-grained self-speculative decoding(Bi-SSD), a framework that achieves fine-grained optimization of draft-side computation by searching for verifier-aligned draft subnets within the unchanged target model. Specifically, we first perform analysis at both the block level and the MLP channel level to evaluate their impact on verifier acceptance rate and actual inference latency, based on which we construct draft subnets. Bi-SSD then jointly searches and materializes candidate draft subnets, determines whether to enable compensation based on validation set performance, and selects effective subnets according to the actual acceptance rate and inference speed observed during draft-verification processes. Finally, we introduce probe aware dynamic routing (PADR), which adaptively selects among candidate dynamic draft subnets, and integrates it with exact batched verification to improve inference throughput while preserving the output distribution of the target model. Experimental results demonstrate that Bi-SSD effectively reduces redundant computation on the draft side and improves practical inference throughput, achieving exact verification with the full target model without requiring additional training or introducing an independent draft model.",
+        "identifiers": [
+          "SemanticScholar:24887276a690eaba92288146179721b804bf57bc"
+        ],
+        "semantic_scholar_id": "24887276a690eaba92288146179721b804bf57bc",
+        "canonical_id": "arXiv:2612.05672",
+        "arxiv_id": "2612.05672",
+        "authors": [
+          "Xin-Xin Zhang",
+          "Pu Zhao",
+          "Cheng Ji",
+          "Chao Wu"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 2,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.05714",
+      "identity_tokens": [
+        "id:SemanticScholar:8fb9f753fb9e16fa4c432c4479cfea17491a7c0a",
+        "id:arXiv:2612.05714",
+        "title:optimizing llm inference on heterogeneous edge socs with operatorlevel controls",
+        "url:https://arxiv.org/abs/2612.05714"
+      ],
+      "record": {
+        "title": "Optimizing LLM Inference on Heterogeneous Edge SoCs with Operator-Level Controls",
+        "source_url": "https://arxiv.org/abs/2612.05714",
+        "year": 2026,
+        "published": "2026-12-03",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "On-device large language model (LLM) inference on heterogeneous edge systems-on-chip (SoCs) can improve privacy, latency, and energy efficiency. However, efficiently exploiting CPU-NPU heterogeneity is challenging because matrix multiplication (MM) performance varies substantially across tensor geometries and accelerator configurations, while NPU execution may also face limited accelerator-addressable memory. We present a two-stage framework for shape-aware MM placement in edge LLM inference. Stage 1 profiles each unique MM geometry across CPU and NPU configurations, while Stage 2 selects MM instances for NPU execution under the memory budget, accounting for activation buffers shared by equal-geometry MMs. We realize this framework in a 3,000-LOC Rockchip NPU backend for llama.cpp supporting fine-grained placement, multi-core NPU execution, and efficient memory and layout management. Across 18 model-quantization pairs, shape-aware placement improves average prefill/decode throughput by 32.9%/20.2% over the shape-unaware first-come, first-served (FCFS) strategy and 253.8%/12.6% over the CPU-only strategy, outperforming both in every pair.",
+        "identifiers": [
+          "SemanticScholar:8fb9f753fb9e16fa4c432c4479cfea17491a7c0a"
+        ],
+        "semantic_scholar_id": "8fb9f753fb9e16fa4c432c4479cfea17491a7c0a",
+        "canonical_id": "arXiv:2612.05714",
+        "arxiv_id": "2612.05714",
+        "authors": [
+          "Han-Zhang Ma",
+          "Qian-Jun Zheng",
+          "Bo-Hua Zou",
+          "Debayan Roy",
+          "Sudeep Kanav",
+          "Bin-Qi Sun",
+          "Lin Wang",
+          "Yu-Tao Liu"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 2,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.05716",
+      "identity_tokens": [
+        "id:SemanticScholar:794913c4f448b962fde1bfe2036f3645624a122d",
+        "id:arXiv:2612.05716",
+        "title:siblingattention efficient prefilldecode attention parallelism via tensorvector specialization",
+        "url:https://arxiv.org/abs/2612.05716"
+      ],
+      "record": {
+        "title": "SiblingAttention: Efficient Prefill-Decode Attention Parallelism via Tensor-Vector Specialization",
+        "source_url": "https://arxiv.org/abs/2612.05716",
+        "year": 2026,
+        "published": "2026-12-03",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "To improve GPU utilization, modern large language model (LLM) serving systems leverage hybrid batching and chunked prefill techniques to process prefill and decode requests together. While such batching naturally enables joint processing of prefill and decode tokens in the model's token-wise layers, attention requires dedicated techniques to exploit prefill-decode parallelism. POD-Attention enables concurrent prefill-decode attention execution within the same GPU streaming multiprocessor (SM), but contention between prefill and decode attention for tensor units (Tensor Cores) causes serialization while leaving vector units (CUDA Cores) underutilized. In this paper, we propose SiblingAttention, an attention kernel that enables effective intra-SM prefill-decode parallelism via tensor-vector specialization. SiblingAttention specializes warpgroups within each persistent CTA to execute either prefill or decode attention, mapping their major computations to the tensor and vector units, respectively, thus mitigating compute unit contention. Building on this, we introduce on-chip storage optimizations that reduce the memory footprints of individual warpgroups and asymmetrically allocate the register and shared memory resources, ensuring prefill-decode attention co-residency under hardware constraints. Furthermore, we develop adaptive work-tile scheduling that allows prefill warpgroups to switch roles and atomically acquire remaining decode work tiles, alleviating workload imbalance under decode-heavy scenarios. Evaluations on Hopper GPUs show that SiblingAttention achieves up to 2.07x mean speedup in prefill-decode attention over POD-Attention across diverse hybrid batch configurations, with near-optimal parallelism efficiency. When integrated into vLLM, SiblingAttention further improves end-to-end serving throughput by up to 15.4% and reduces P95 TTFT by up to 27.7% over POD-Attention.",
+        "identifiers": [
+          "SemanticScholar:794913c4f448b962fde1bfe2036f3645624a122d"
+        ],
+        "semantic_scholar_id": "794913c4f448b962fde1bfe2036f3645624a122d",
+        "canonical_id": "arXiv:2612.05716",
+        "arxiv_id": "2612.05716",
+        "authors": [
+          "Jian-Xing Xu",
+          "Yuanbo Wen",
+          "Yi-Han Wang",
+          "Jun Bi",
+          "Ji Xin",
+          "Xi-Yue Yu",
+          "Zi-Dong Du",
+          "Qi Guo"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 2,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.05815",
+      "identity_tokens": [
+        "id:SemanticScholar:dc5a55382111b7b93c1859c4704cde0844b8f71e",
+        "id:arXiv:2612.05815",
+        "title:rsinfer rearchitecting llm serving engines for fast safe and accountable selfimprovement",
+        "url:https://arxiv.org/abs/2612.05815"
+      ],
+      "record": {
+        "title": "RSInfer: Re-architecting LLM Serving Engines for Fast, Safe, and Accountable Self-Improvement",
+        "source_url": "https://arxiv.org/abs/2612.05815",
+        "year": 2026,
+        "published": "2026-12-03",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "In agent-driven Recursive Self-Improvement (RSI), coding agents iteratively probe, rewrite, and benchmark schedulers, caches, and GPU kernels on a live LLM serving engine every few minutes. Existing engines (vLLM, SGLang, DeepInfer) bind mutable code to context-bound GPU weights, memory pools, communicators, and CUDA graphs, forcing 1-15.5 min restarts across 1-4 GPUs, while in-place patching and host dynamic updaters silently replay stale graphs, deadlock lockstep collectives, or mask bugs behind residual warm state. We present RSInfer, an LLM serving engine re-architected for fast, safe, and accountable RSI. RSInfer keeps early GPU binding on the data plane while turning state ownership, bindings, and identity into statically checked control-plane contracts. A stable, domain-agnostic microkernel decouples resident state units from stateless logic units so all serving code reloads in place in seconds (fast); typed GPU bindings (live, by-address, by-value) drive minimal rebuilds under a TLA+-checked epoch-aligned multi-rank transaction (safe); and canonical state identities pair residue-free reverts with asynchronous cold-start verification (accountable). RSInfer commits 1-GPU code and configuration edits in 1.00-2.22 s (32x-99x faster than warm vLLM/SGLang restarts) and 4-GPU graph reloads in a 5.18 s median. Across 4-12 h autonomous campaigns on three 27B-1.0T models (1-4 GPUs), it blocks 12 silent-corrupting kernels, reverts regressions with zero HBM residue, and catches a warm-masked cold-start bug. All three evolved engines outperform SGLang and prefix-cached DeepInfer, reaching 19.0%-31.8% higher output throughput on unseen 256K AgentX traces and 1.74x higher peak throughput on colocated 1.0T MoE traffic.",
+        "identifiers": [
+          "SemanticScholar:dc5a55382111b7b93c1859c4704cde0844b8f71e"
+        ],
+        "semantic_scholar_id": "dc5a55382111b7b93c1859c4704cde0844b8f71e",
+        "canonical_id": "arXiv:2612.05815",
+        "arxiv_id": "2612.05815",
+        "authors": [
+          "Tian-Yuan Wu",
+          "Wei Gao",
+          "Rui-Bo Fan",
+          "Chaokun Chang",
+          "Han-Feng Lu",
+          "Yue-Chen Tao",
+          "Ying-Hao Yu",
+          "Wei Wang"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 2,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.05921",
+      "identity_tokens": [
+        "id:SemanticScholar:7e200048e469f6f2dd6c05bbf771378aaae5daf2",
+        "id:arXiv:2612.05921",
+        "title:xpool a zeroredundancy nearzerooverhead multitier kv pool for sparseattention llm serving",
+        "url:https://arxiv.org/abs/2612.05921"
+      ],
+      "record": {
+        "title": "XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving",
+        "source_url": "https://arxiv.org/abs/2612.05921",
+        "year": 2026,
+        "published": "2026-12-03",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Native sparse attention reduces per-step computation and KV reads, yet still retains the full KV history, exhausting GPU HBM before long-context decoding saturates compute. Existing offloaders adopt a host-backed multi-tier KV cache (GPU-as-Cache) in which GPU-cached entries duplicate host DRAM copies. As modern GPU HBM approaches host DRAM capacity, this paradigm cannot convert growing HBM into runtime KV capacity, lacks HBM hardware scalability, and lets offloading overhead erode or degrade throughput. We present XPool, a zero-redundancy, near-zero-overhead multi-tier KV pool (GPU-as-Capacity) for prefill-decode (PD) disaggregated sparse-attention serving. By storing each main KV entry in one tier at steady state, XPool expands distinct main KV capacity from C to C + G with linear HBM scalability. To keep the resulting bidirectional writeback-recall chain off the critical path, XPool pairs an in-graph Token-Level KV Manager (prefill-heat placement, bucket-based eviction, MoE-window exchange on index-sharing layers, and local resolution-attention fusion on index-computing layers) with a PCIe Manager (pause-gated, chunked, dual-stream ingestion isolating urgent writebacks while RDMA continues). On an eight-GPU server node with HY4 and DeepSeek-V3.2, XPool delivers up to 3.44x active decode batch size and 62.6% higher throughput over same-engine GPU-only serving, up to 1.46x concurrency and 2.51x throughput over SGLang + HiSparse, and 14% higher throughput from PCIe Manager.",
+        "identifiers": [
+          "SemanticScholar:7e200048e469f6f2dd6c05bbf771378aaae5daf2"
+        ],
+        "semantic_scholar_id": "7e200048e469f6f2dd6c05bbf771378aaae5daf2",
+        "canonical_id": "arXiv:2612.05921",
+        "arxiv_id": "2612.05921",
+        "authors": [
+          "Dong-Hua Jiang",
+          "Yu-Qing Yang",
+          "Yang-Jia Hu",
+          "Wei Liu",
+          "Kai Liu",
+          "Jian-Chen Zhu"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 2,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.06227",
+      "identity_tokens": [
+        "id:SemanticScholar:5cda512f5dd4cb24e9ec2b88e940379a53dad1bf",
+        "id:arXiv:2612.06227",
+        "title:headstart verifierguided parallel drafting for speculative decoding",
+        "url:https://arxiv.org/abs/2612.06227"
+      ],
+      "record": {
+        "title": "HeadStart: Verifier-Guided Parallel Drafting for Speculative Decoding",
+        "source_url": "https://arxiv.org/abs/2612.06227",
+        "year": 2026,
+        "published": "2026-12-03",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Parallel drafters such as DFlash and DSpark generate token blocks efficiently, yet speculative decoding still serializes drafting and verification: the next block cannot be drafted until the current one is verified. In this paper, we introduce HEADSTART, a verifier-guided framework that overlaps these two operations. Specifically, a lightweight probe exploits intermediate verifier representations to rank likely verification outcomes, jointly predicting the first rejection position and its correction token. The frozen drafter then prepares outcome-conditioned continuations in a single packed pass, and the continuation that matches the final verifier verdict is reused. Since every reused proposal still undergoes standard target verification, HEADSTART preserves the output of sequential decoding under the evaluated greedy decoding settings. Experiments on seven benchmark suites with same-device execution on a single H200 show that HEADSTART improves AR-normalized speedup over sequential drafting by up to 54 and 44 percentage points with DFlash and DSpark, respectively.",
+        "identifiers": [
+          "SemanticScholar:5cda512f5dd4cb24e9ec2b88e940379a53dad1bf"
+        ],
+        "semantic_scholar_id": "5cda512f5dd4cb24e9ec2b88e940379a53dad1bf",
+        "canonical_id": "arXiv:2612.06227",
+        "arxiv_id": "2612.06227",
+        "authors": [
+          "Disha Maheshwari",
+          "Yong Liu",
+          "Y. Lin"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 2,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.06276",
+      "identity_tokens": [
+        "id:SemanticScholar:79c371f7f59e4754abe7c47979288e8571ee4578",
+        "id:arXiv:2612.06276",
+        "title:not every token deserves softmax",
+        "url:https://arxiv.org/abs/2612.06276"
+      ],
+      "record": {
+        "title": "Not Every Token Deserves Softmax",
+        "source_url": "https://arxiv.org/abs/2612.06276",
+        "year": 2026,
+        "published": "2026-12-03",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Softmax and linear attention sit at opposite ends of a memory tradeoff because they compare tokens with different kernels. The former uses an exponential kernel and caches every token, growing memory linearly with length; the latter uses a linear kernel, which factorizes so that the past compresses into a fixed-size recurrent state, at the cost of limited recall. In both cases the kernel is fixed, so neither adapts computation or memory to the input. We introduce Attention Routing Kernels (Ark), an architecture that chooses the kernel separately for each token, in every layer and KV group. A learned router sends each token to exactly one of two memories: tokens that need the exponential kernel stay in a KV cache, and the rest are folded into a fixed-size recurrent state. Every query reads both memories. The routing split governs cost: training combines a linear-time recurrent pass with pairwise attention over retained keys, while inference carries a fixed-size recurrent state plus the retained entries in the KV cache. Across 400M--2B parameters, Ark is competitive with Transformers and with hybrids that interleave softmax- and linear-attention layers, while storing about 90% and 25--53% less memory, respectively. Ark's smaller memory thus speeds up long-context decoding: at 64K, the 2B model is $1.8\\times$ faster than a GLA hybrid and $3.8\\times$ faster than FlashAttention-4. Code is available at https://github.com/goombalab/ark.",
+        "identifiers": [
+          "SemanticScholar:79c371f7f59e4754abe7c47979288e8571ee4578"
+        ],
+        "semantic_scholar_id": "79c371f7f59e4754abe7c47979288e8571ee4578",
+        "canonical_id": "arXiv:2612.06276",
+        "arxiv_id": "2612.06276",
+        "authors": [
+          "Aviv Bick",
+          "Arshia Afzal",
+          "R. Waleffe",
+          "A. Lahoti",
+          "M. Patwary",
+          "Mohammad Shoeybi",
+          "B. Catanzaro",
+          "E. Xing",
+          "Albert Gu"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 2,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:5b7507d1860865534504baa52b6383cd8b357255457255f03bfbe8e1110fbc29",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

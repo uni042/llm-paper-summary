@@ -1,0 +1,453 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-0cd149b6c61a730e-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-0cd149b6c61a",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2601.07160",
+    "arXiv:2603.00196",
+    "arXiv:2603.18773",
+    "arXiv:2603.19935"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 4,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "83678e317a13accf55cdaba8cda3d509b06243b3",
+  "raw_search_result_count": 4,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 4,
+  "provider_progress": {
+    "requested_count": 4,
+    "status_counts": {
+      "allowed": 4,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-05T17:54:27.548380+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2601.07160",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2603.00196",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2603.18773",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2603.19935",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "AscendKernelGen: A Systematic Study of LLM-Based Kernel Generation for Neural Processing Units",
+      "source_url": "https://arxiv.org/abs/2601.07160",
+      "year": 2026,
+      "published": "2026-01-12",
+      "venue": "arXiv.org",
+      "citation_count": 18,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "To meet the ever-increasing demand for computational efficiency, Neural Processing Units (NPUs) have become critical in modern AI infrastructure. However, unlocking their full potential requires developing high-performance compute kernels using vendor-specific Domain-Specific Languages (DSLs), a task that demands deep hardware expertise and is labor-intensive. While Large Language Models (LLMs) have shown promise in general code generation, they struggle with the strict constraints and scarcity of training data in the NPU domain. Our preliminary study reveals that state-of-the-art general-purpose LLMs fail to generate functional complex kernels for Ascend NPUs, yielding a near-zero success rate. To address these challenges, we propose AscendKernelGen, a generation-evaluation integrated framework for NPU kernel development. We introduce Ascend-CoT, a high-quality dataset incorporating chain-of-thought reasoning derived from real-world kernel implementations, and KernelGen-LM, a domain-adaptive model trained via supervised fine-tuning and reinforcement learning with execution feedback. Furthermore, we design NPUKernelBench, a comprehensive benchmark for assessing compilation, correctness, and performance across varying complexity levels. Experimental results demonstrate that our approach significantly bridges the gap between general LLMs and hardware-specific coding. Specifically, the compilation success rate on complex Level-2 kernels improves from 0% to 95.5% (Pass@10), while functional correctness achieves 64.3% compared to the baseline's complete failure. These results highlight the critical role of domain-specific reasoning and rigorous evaluation in automating accelerator-aware code generation. AscendKernGen is available at https://huggingface.co/AscendKernelGen and https://github.com/weich97/NPUKernelBench.",
+      "identifiers": [
+        "SemanticScholar:d6feec044ae3c43a9f6c74e4ae10ef8f701758e3"
+      ],
+      "semantic_scholar_id": "d6feec044ae3c43a9f6c74e4ae10ef8f701758e3",
+      "canonical_id": "arXiv:2601.07160",
+      "arxiv_id": "2601.07160",
+      "doi": "10.48550/arXiv.2601.07160",
+      "authors": [
+        "Xin-Zi Cao",
+        "Jianyang Zhai",
+        "Pengfei Li",
+        "Zhi-Heng Hu",
+        "Cen Yan",
+        "Bing-Xu Mu",
+        "Guang-Huan Fang",
+        "B. She",
+        "Jiayu Li",
+        "Yi Su",
+        "Dong-Yan Tao",
+        "Xian-Song Huang",
+        "Fan Xu",
+        "Fei-Diao Yang",
+        "Yao Lu",
+        "Chang-Dong Wang",
+        "Yu-Tong Lu",
+        "Wei-Cheng Xue",
+        "Bin Zhou",
+        "Yong-Hong Tian"
+      ],
+      "priority": 118,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 18,
+        "citation_count": 18,
+        "total": 118,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 327,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Memori: A Persistent Memory Layer for Efficient, Context-Aware LLM Agents",
+      "source_url": "https://arxiv.org/abs/2603.19935",
+      "year": 2026,
+      "published": "2026-03-20",
+      "venue": "arXiv.org",
+      "citation_count": 15,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "As large language models (LLMs) evolve into autonomous agents, persistent memory at the API layer is essential for enabling context-aware behavior across LLMs and multi-session interactions. Existing approaches force vendor lock-in and rely on injecting large volumes of raw conversation into prompts, leading to high token costs and degraded performance. We introduce Memori, an LLM-agnostic persistent memory layer that treats memory as a data structuring problem. Its Advanced Augmentation pipeline converts unstructured dialogue into compact semantic triples and conversation summaries, enabling precise retrieval and coherent reasoning. Evaluated on the LoCoMo benchmark, Memori achieves 81.95% accuracy, outperforming existing memory systems while using only 1,294 tokens per query (~5% of full context). This results in substantial cost reductions, including 67% fewer tokens than competing approaches and over 20x savings compared to full-context methods. These results show that effective memory in LLM agents depends on structured representations instead of larger context windows, enabling scalable and cost-efficient deployment.",
+      "identifiers": [
+        "SemanticScholar:6df4d4180abc93b0830277dda5d9d8f621e3633b"
+      ],
+      "semantic_scholar_id": "6df4d4180abc93b0830277dda5d9d8f621e3633b",
+      "canonical_id": "arXiv:2603.19935",
+      "arxiv_id": "2603.19935",
+      "doi": "10.48550/arXiv.2603.19935",
+      "authors": [
+        "L. Borro",
+        "L. A. B. Macarini",
+        "Gordon Tindall",
+        "M. Montero",
+        "Adam B. Struck"
+      ],
+      "priority": 115,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 15,
+        "citation_count": 15,
+        "total": 115,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 260,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Your Inference Request Will Become a Black Box: Confidential Inference for Cloud-based Large Language Models",
+      "source_url": "https://arxiv.org/abs/2603.00196",
+      "year": 2026,
+      "published": "2026-02-27",
+      "venue": "Annual Meeting of the Association for Computational Linguistics",
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The increasing reliance on cloud-hosted Large Language Models (LLMs) exposes sensitive client data, such as prompts and responses, to potential privacy breaches by service providers. Existing approaches fail to ensure privacy, maintain model performance, and preserve computational efficiency simultaneously. To address this challenge, we propose Talaria, a confidential inference framework that partitions the LLM pipeline to protect client data without compromising the cloud's model intellectual property or inference quality. Talaria executes sensitive, weight-independent operations within a client-controlled Confidential Virtual Machine (CVM) while offloading weight-dependent computations to the cloud GPUs. The interaction between these environments is secured by our Reversible Masked Outsourcing (ReMO) protocol, which uses a hybrid masking technique to reversibly obscure intermediate data before outsourcing computations. Extensive evaluations show that Talaria can defend against state-of-the-art token inference attacks, reducing token reconstruction accuracy from over 97.5% to an average of 1.34%, all while being a lossless mechanism that guarantees output identical to the original model without significantly decreasing efficiency and scalability. To the best of our knowledge, this is the first work that ensures clients'prompts and responses remain inaccessible to the cloud, while also preserving model privacy, performance, and efficiency.",
+      "identifiers": [
+        "SemanticScholar:6957a674756c770d77e52b821abf1d804c9ae3ca"
+      ],
+      "semantic_scholar_id": "6957a674756c770d77e52b821abf1d804c9ae3ca",
+      "canonical_id": "arXiv:2603.00196",
+      "arxiv_id": "2603.00196",
+      "doi": "10.48550/arXiv.2603.00196",
+      "authors": [
+        "Chung-Ju Huang",
+        "Hui Zhao",
+        "Yuan-Peng He",
+        "Li-Jian Li",
+        "Wen-Pin Jiao",
+        "Zhi Jin",
+        "Pei-Xuan Chen",
+        "Le-Ye Wang"
+      ],
+      "priority": 114,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 10,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 114,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 281,
+        "matched_prestigious_venue": "Association for Computational Linguistics"
+      }
+    },
+    {
+      "title": "Automatic Configuration of LLM Post-Training Pipelines",
+      "source_url": "https://arxiv.org/abs/2603.18773",
+      "year": 2026,
+      "published": "2026-03-19",
+      "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "LLM post-training pipelines that combine supervised fine-tuning and reinforcement learning are difficult to configure under realistic compute budgets: the configuration space is high-dimensional and heterogeneous, stages are strongly coupled, and each end-to-end evaluation is expensive. We propose AutoPipe, a budget-aware two-phase framework for configuration selection in LLM post-training. Offline, AutoPipe learns a dataset-conditioned learning-to-rank surrogate from historical runs, capturing within-dataset preferences and providing transferable guidance toward promising regions of the configuration space. Online, for a new dataset, AutoPipe uses the offline guidance to steer Bayesian optimization and models dataset-specific deviations with a Gaussian-process residual surrogate. To reduce evaluation cost, each trial is early-stopped and scored by a learned predictor that maps early training signals to a low-cost proxy for final post-training performance. Experiments on biomedical reasoning tasks show that AutoPipe achieves performance comparable to full-fidelity HPO baselines at a fraction of their online cost, while outperforming offline-only approaches and early-stopped HPO variants.",
+      "identifiers": [
+        "SemanticScholar:4b348e2805932b1aa6c8f92bf680f4afca1c7b2a"
+      ],
+      "semantic_scholar_id": "4b348e2805932b1aa6c8f92bf680f4afca1c7b2a",
+      "canonical_id": "arXiv:2603.18773",
+      "arxiv_id": "2603.18773",
+      "doi": "10.48550/arXiv.2603.18773",
+      "authors": [
+        "Channe Chwa",
+        "Xin-Le Wu",
+        "Yao Lu"
+      ],
+      "priority": 114,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 10,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 114,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 261,
+        "matched_prestigious_venue": "Empirical Methods in Natural Language Processing"
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2601.07160",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2601.07160",
+        "id:SemanticScholar:d6feec044ae3c43a9f6c74e4ae10ef8f701758e3",
+        "id:arXiv:2601.07160",
+        "title:ascendkernelgen a systematic study of llmbased kernel generation for neural processing units",
+        "url:https://arxiv.org/abs/2601.07160"
+      ],
+      "record": {
+        "title": "AscendKernelGen: A Systematic Study of LLM-Based Kernel Generation for Neural Processing Units",
+        "source_url": "https://arxiv.org/abs/2601.07160",
+        "year": 2026,
+        "published": "2026-01-12",
+        "venue": "arXiv.org",
+        "citation_count": 18,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "To meet the ever-increasing demand for computational efficiency, Neural Processing Units (NPUs) have become critical in modern AI infrastructure. However, unlocking their full potential requires developing high-performance compute kernels using vendor-specific Domain-Specific Languages (DSLs), a task that demands deep hardware expertise and is labor-intensive. While Large Language Models (LLMs) have shown promise in general code generation, they struggle with the strict constraints and scarcity of training data in the NPU domain. Our preliminary study reveals that state-of-the-art general-purpose LLMs fail to generate functional complex kernels for Ascend NPUs, yielding a near-zero success rate. To address these challenges, we propose AscendKernelGen, a generation-evaluation integrated framework for NPU kernel development. We introduce Ascend-CoT, a high-quality dataset incorporating chain-of-thought reasoning derived from real-world kernel implementations, and KernelGen-LM, a domain-adaptive model trained via supervised fine-tuning and reinforcement learning with execution feedback. Furthermore, we design NPUKernelBench, a comprehensive benchmark for assessing compilation, correctness, and performance across varying complexity levels. Experimental results demonstrate that our approach significantly bridges the gap between general LLMs and hardware-specific coding. Specifically, the compilation success rate on complex Level-2 kernels improves from 0% to 95.5% (Pass@10), while functional correctness achieves 64.3% compared to the baseline's complete failure. These results highlight the critical role of domain-specific reasoning and rigorous evaluation in automating accelerator-aware code generation. AscendKernGen is available at https://huggingface.co/AscendKernelGen and https://github.com/weich97/NPUKernelBench.",
+        "identifiers": [
+          "SemanticScholar:d6feec044ae3c43a9f6c74e4ae10ef8f701758e3"
+        ],
+        "semantic_scholar_id": "d6feec044ae3c43a9f6c74e4ae10ef8f701758e3",
+        "canonical_id": "arXiv:2601.07160",
+        "arxiv_id": "2601.07160",
+        "doi": "10.48550/arXiv.2601.07160",
+        "authors": [
+          "Xin-Zi Cao",
+          "Jianyang Zhai",
+          "Pengfei Li",
+          "Zhi-Heng Hu",
+          "Cen Yan",
+          "Bing-Xu Mu",
+          "Guang-Huan Fang",
+          "B. She",
+          "Jiayu Li",
+          "Yi Su",
+          "Dong-Yan Tao",
+          "Xian-Song Huang",
+          "Fan Xu",
+          "Fei-Diao Yang",
+          "Yao Lu",
+          "Chang-Dong Wang",
+          "Yu-Tong Lu",
+          "Wei-Cheng Xue",
+          "Bin Zhou",
+          "Yong-Hong Tian"
+        ],
+        "priority": 118,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 18,
+          "citation_count": 18,
+          "total": 118,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 327,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2603.19935",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2603.19935",
+        "id:SemanticScholar:6df4d4180abc93b0830277dda5d9d8f621e3633b",
+        "id:arXiv:2603.19935",
+        "title:memori a persistent memory layer for efficient contextaware llm agents",
+        "url:https://arxiv.org/abs/2603.19935"
+      ],
+      "record": {
+        "title": "Memori: A Persistent Memory Layer for Efficient, Context-Aware LLM Agents",
+        "source_url": "https://arxiv.org/abs/2603.19935",
+        "year": 2026,
+        "published": "2026-03-20",
+        "venue": "arXiv.org",
+        "citation_count": 15,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "As large language models (LLMs) evolve into autonomous agents, persistent memory at the API layer is essential for enabling context-aware behavior across LLMs and multi-session interactions. Existing approaches force vendor lock-in and rely on injecting large volumes of raw conversation into prompts, leading to high token costs and degraded performance. We introduce Memori, an LLM-agnostic persistent memory layer that treats memory as a data structuring problem. Its Advanced Augmentation pipeline converts unstructured dialogue into compact semantic triples and conversation summaries, enabling precise retrieval and coherent reasoning. Evaluated on the LoCoMo benchmark, Memori achieves 81.95% accuracy, outperforming existing memory systems while using only 1,294 tokens per query (~5% of full context). This results in substantial cost reductions, including 67% fewer tokens than competing approaches and over 20x savings compared to full-context methods. These results show that effective memory in LLM agents depends on structured representations instead of larger context windows, enabling scalable and cost-efficient deployment.",
+        "identifiers": [
+          "SemanticScholar:6df4d4180abc93b0830277dda5d9d8f621e3633b"
+        ],
+        "semantic_scholar_id": "6df4d4180abc93b0830277dda5d9d8f621e3633b",
+        "canonical_id": "arXiv:2603.19935",
+        "arxiv_id": "2603.19935",
+        "doi": "10.48550/arXiv.2603.19935",
+        "authors": [
+          "L. Borro",
+          "L. A. B. Macarini",
+          "Gordon Tindall",
+          "M. Montero",
+          "Adam B. Struck"
+        ],
+        "priority": 115,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 15,
+          "citation_count": 15,
+          "total": 115,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 260,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2603.00196",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2603.00196",
+        "id:SemanticScholar:6957a674756c770d77e52b821abf1d804c9ae3ca",
+        "id:arXiv:2603.00196",
+        "title:your inference request will become a black box confidential inference for cloudbased large language models",
+        "url:https://arxiv.org/abs/2603.00196"
+      ],
+      "record": {
+        "title": "Your Inference Request Will Become a Black Box: Confidential Inference for Cloud-based Large Language Models",
+        "source_url": "https://arxiv.org/abs/2603.00196",
+        "year": 2026,
+        "published": "2026-02-27",
+        "venue": "Annual Meeting of the Association for Computational Linguistics",
+        "citation_count": 4,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "The increasing reliance on cloud-hosted Large Language Models (LLMs) exposes sensitive client data, such as prompts and responses, to potential privacy breaches by service providers. Existing approaches fail to ensure privacy, maintain model performance, and preserve computational efficiency simultaneously. To address this challenge, we propose Talaria, a confidential inference framework that partitions the LLM pipeline to protect client data without compromising the cloud's model intellectual property or inference quality. Talaria executes sensitive, weight-independent operations within a client-controlled Confidential Virtual Machine (CVM) while offloading weight-dependent computations to the cloud GPUs. The interaction between these environments is secured by our Reversible Masked Outsourcing (ReMO) protocol, which uses a hybrid masking technique to reversibly obscure intermediate data before outsourcing computations. Extensive evaluations show that Talaria can defend against state-of-the-art token inference attacks, reducing token reconstruction accuracy from over 97.5% to an average of 1.34%, all while being a lossless mechanism that guarantees output identical to the original model without significantly decreasing efficiency and scalability. To the best of our knowledge, this is the first work that ensures clients'prompts and responses remain inaccessible to the cloud, while also preserving model privacy, performance, and efficiency.",
+        "identifiers": [
+          "SemanticScholar:6957a674756c770d77e52b821abf1d804c9ae3ca"
+        ],
+        "semantic_scholar_id": "6957a674756c770d77e52b821abf1d804c9ae3ca",
+        "canonical_id": "arXiv:2603.00196",
+        "arxiv_id": "2603.00196",
+        "doi": "10.48550/arXiv.2603.00196",
+        "authors": [
+          "Chung-Ju Huang",
+          "Hui Zhao",
+          "Yuan-Peng He",
+          "Li-Jian Li",
+          "Wen-Pin Jiao",
+          "Zhi Jin",
+          "Pei-Xuan Chen",
+          "Le-Ye Wang"
+        ],
+        "priority": 114,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 10,
+          "citations": 4,
+          "citation_count": 4,
+          "total": 114,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 281,
+          "matched_prestigious_venue": "Association for Computational Linguistics"
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2603.18773",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2603.18773",
+        "id:SemanticScholar:4b348e2805932b1aa6c8f92bf680f4afca1c7b2a",
+        "id:arXiv:2603.18773",
+        "title:automatic configuration of llm posttraining pipelines",
+        "url:https://arxiv.org/abs/2603.18773"
+      ],
+      "record": {
+        "title": "Automatic Configuration of LLM Post-Training Pipelines",
+        "source_url": "https://arxiv.org/abs/2603.18773",
+        "year": 2026,
+        "published": "2026-03-19",
+        "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+        "citation_count": 4,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "LLM post-training pipelines that combine supervised fine-tuning and reinforcement learning are difficult to configure under realistic compute budgets: the configuration space is high-dimensional and heterogeneous, stages are strongly coupled, and each end-to-end evaluation is expensive. We propose AutoPipe, a budget-aware two-phase framework for configuration selection in LLM post-training. Offline, AutoPipe learns a dataset-conditioned learning-to-rank surrogate from historical runs, capturing within-dataset preferences and providing transferable guidance toward promising regions of the configuration space. Online, for a new dataset, AutoPipe uses the offline guidance to steer Bayesian optimization and models dataset-specific deviations with a Gaussian-process residual surrogate. To reduce evaluation cost, each trial is early-stopped and scored by a learned predictor that maps early training signals to a low-cost proxy for final post-training performance. Experiments on biomedical reasoning tasks show that AutoPipe achieves performance comparable to full-fidelity HPO baselines at a fraction of their online cost, while outperforming offline-only approaches and early-stopped HPO variants.",
+        "identifiers": [
+          "SemanticScholar:4b348e2805932b1aa6c8f92bf680f4afca1c7b2a"
+        ],
+        "semantic_scholar_id": "4b348e2805932b1aa6c8f92bf680f4afca1c7b2a",
+        "canonical_id": "arXiv:2603.18773",
+        "arxiv_id": "2603.18773",
+        "doi": "10.48550/arXiv.2603.18773",
+        "authors": [
+          "Channe Chwa",
+          "Xin-Le Wu",
+          "Yao Lu"
+        ],
+        "priority": 114,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 10,
+          "citations": 4,
+          "citation_count": 4,
+          "total": 114,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 261,
+          "matched_prestigious_venue": "Empirical Methods in Natural Language Processing"
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:7f01ea4a0b35a42b6282bbd37b0434fd11a100ba1168df18bd17f9621a3bb7f6",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
