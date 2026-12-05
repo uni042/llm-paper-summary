@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（165本）
+## 自動生成の論文一覧（166本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -665,6 +665,10 @@
 - **2022-07 · [STI: Turbocharge NLP Inference at the Edge via Elastic Pipelining](2022-2207.05022-sti-turbocharge-nlp-inference-at-the-edge-via-elastic-pipelining.md)**  
   実装：✓ ・ リポジトリ内被引用：8  
   Transformerをシャード単位で深さ・幅・ビット幅を調整できる弾力的なサブモデルにし、重要度順に入出力予算を配るパイプライン計画と小さなプリロードで、モバイル端末の数百ミリ秒目標を満たしながら常駐方式比でメモリを平均122倍削減する推論エンジン。
+
+- **2022-11 · [QuantPipe: Applying Adaptive Post-Training Quantization for Distributed Transformer Pipelines in Dynamic Edge Environments](2022-2211.04515-quantpipe-applying-adaptive-post-training-quantization-for-distributed-t.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  エッジのパイプライン並列推論で、段間の活性値転送を学習後量子化で圧縮し、帯域変動に合わせてビット幅を自動で切り替えることで、帯域が落ちても処理性能を保ち、2ビットでも実用精度を維持する。
 
 ### 6年前（2021-01〜2021-12）
 

@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（965本）
+## 自動生成の論文一覧（972本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -183,6 +183,10 @@
 - **2026-02 · [Out of the Memory Barrier: A Highly Memory Efficient Training System for LLMs with Million-Token Contexts](2026-2602.02108-out-of-the-memory-barrier-a-highly-memory-efficient-training-system-for-llms-with-million-token-contexts.md)**  
   実装：[✓](https://github.com/wenhaoli-xmu/OOMB) ・ リポジトリ内被引用：2  
   チャンク再計算・ページ化KV/勾配・非同期CPUオフロード・疎注意を統合し、Qwen2.5-7Bの4M文脈学習を単一H200で実現する。
+
+- **2026-02 · [Optimal Bayesian Stopping for Efficient Inference of Consistent LLM Answers](2026-2602.05395-optimal-bayesian-stopping-for-efficient-inference-of-consistent-llm-answ.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  自己整合性のサンプリング停止に分布形状の事前情報を入れた最適ベイズ停止を定式化し、最頻・第2位・その他の3区分を数える集約事後で漸近最適性が得られることを証明して、呼び出し回数を最大約5割削減する。
 
 - **2026-01 · [SimpleMem: Efficient Lifelong Memory for LLM Agents](2026-2601.02553-simplemem-efficient-lifelong-memory-for-llm-agents.md)**  
   実装：[✓](https://github.com/aiming-lab/SimpleMem) ・ リポジトリ内被引用：2  
@@ -412,10 +416,6 @@
   実装：✓ ・ リポジトリ内被引用：1  
   単一NPU障害時にサービング全体を再起動せず、要求状態・KVブロック表・MoE重み・通信領域・実行グラフを局所修復して大規模MoE推論を高速復旧する。
 
-- **2026-02 · [Optimal Bayesian Stopping for Efficient Inference of Consistent LLM Answers](2026-2602.05395-optimal-bayesian-stopping-for-efficient-inference-of-consistent-llm-answ.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  自己整合性のサンプリング停止に分布形状の事前情報を入れた最適ベイズ停止を定式化し、最頻・第2位・その他の3区分を数える集約事後で漸近最適性が得られることを証明して、呼び出し回数を最大約5割削減する。
-
 - **2026-02 · [On the Limits of Layer Pruning for Generative Reasoning in Large Language Models](2026-2602.01997-on-the-limits-of-layer-pruning-for-generative-reasoning-in-large-languag.md)**  
   実装：[✓](https://github.com/safal312/on-the-limits-of-layer-pruning) ・ リポジトリ内被引用：1  
   本研究は大規模言語モデルの層を丸ごと削る深さ方向の枝刈り（層 枝刈り）が、分類課題と生成型推論課題で異なる品質低下を起こす原因を調べる。主な実験では、層の約25%を除去し、元モデルが生成した回答を教師にして再学習する。
@@ -431,6 +431,10 @@
 - **2026-02 · [Improving Sampling for Masked Diffusion Models via Information Gain](2026-2602.18176-improving-sampling-for-masked-diffusion-models-via-information-gain.md)**  
   実装：[✓](https://github.com/yks23/Information-Gain-Sampler) ・ リポジトリ内被引用：1  
   モデルの再学習を要しない復号時のアルゴリズムである。Dream-7B-Instructで数学・コード・計画の6課題を評価した原著表2では、復号率K=2の平均正解率が53.4%、K=1で62.0%となる。
+
+- **2026-02 · [From Exact Hits to Close Enough: Semantic Caching for LLM Embeddings](2026-2603.03301-from-exact-hits-to-close-enough-semantic-caching-for-llm-embeddings.md)**  
+  実装：[✓](https://github.com/dbiton/SemanticCaching) ・ リポジトリ内被引用：1  
+  意味キャッシュの最適なオフライン置換は計算が困難であることを最大被覆問題への帰着で示し、被覆量や次のヒットで貪欲に選ぶ近似方針三種と、近傍ベクトルへ頻度を確率的に配るオンライン方針を九種のワークロードで比べ、頻度系の強さとオフラインとの大きな差を明らかにした。
 
 - **2026-02 · [Data Distribution Matters: A Data-Centric Perspective on Context Compression for Large Language Model](2026-2602.01778-data-distribution-matters-a-data-centric-perspective-on-context-compress.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -1090,6 +1094,10 @@
   実装：[✓](https://github.com/9yc/Reflex) ・ リポジトリ内被引用：0  
   フローマッチング型行動モデルの文脈を3領域へ分ける分割注意で正しいキャッシュ再利用を可能にし、非同期実行と組み合わせて推論2.58倍高速化と反応遅延の最大54パーセント削減を達成する。
 
+- **2026-07 · [QuasiMoTTo: Quasi-Monte Carlo Test-Time Scaling](2026-2607.01179-quasimotto-quasi-monte-carlo-test-time-scaling.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  生成の土台となる一様乱数を準モンテカルロ法で均等に散らし、相関しつつも各試行はモデルの分布どおりという並列抽出を実現して、同等の合格率に要るサンプルを25〜47%減らし、強化学習の訓練ステップも半減させる。
+
 - **2026-07 · [OS-Pruner: Pruning Chains-of-Thought of Reasoning Models via Optimal Stopping](2026-2607.11089-os-pruner-pruning-chains-of-thought-of-reasoning-models-via-optimal-stop.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   思考連鎖の打ち切りを最適停止問題として定式化し、凍結した基礎モデルへ小さな停止方策を差し込むことで、数学推論で生成長を20〜60パーセント減らしながら精度をほぼ保ち、固定しきい値の分類型早期終了より良い精度と効率の交換を示した研究。
@@ -1510,6 +1518,10 @@
   実装：[✓](https://anonymous.4open.science/r/adaptive_inverted_index_routing_code-D6FE/) ・ リポジトリ内被引用：0  
   本研究が解くのは、非常に多数の小さな専門家を使う混合専門家モデル（Mixture-of-Experts、MoE）で、専門家を選ぶルータ自身が高価になるという問題である。具体的には、入力トークンを最も近い符号語へ割り当て、その符号語に結び付いた専門家番号の候補表を取得する。著者は最大約10%の相対困惑度改善をPEERとの比較で報告する。
 
+- **2026-05 · [Adaptive Generate-Rank-Verify: Inference-Time Search with Costly Verification](2026-2605.17609-adaptive-generate-rank-verify-inference-time-search-with-costly-verifica.md)**  
+  実装：[✓](https://github.com/yhkalayci/efficient_query) ・ リポジトリ内被引用：0  
+  生成・順位付け・検証の推論時探索を能動探索として定式化し、生成と検証の規模を殻ごとに倍増させて問題ごとに適応する方針が、報酬の単調性の下で分布を知る最適の定数倍の費用に収まることを示し、数学とコード生成で固定方針より大幅に安く成功率100%を達成した。
+
 - **2026-04 · [When More Thinking Hurts: Overthinking in LLM Test-Time Compute Scaling](2026-2604.10739-when-more-thinking-hurts-overthinking-in-llm-test-time-compute-scaling.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   テスト時計算の限界効用が逓減し、長く考えすぎると正解を捨てる過剰思考が起きることを反転イベントの追跡で測り、難易度ごとに最適な思考長が違うことと、早期停止で計算を約4割節約しながら精度をほぼ保てることを示した計測研究。
@@ -1669,6 +1681,10 @@
 - **2026-03 · [Prompt Compression in Production Task Orchestration: A Pre-Registered Randomized Trial](2026-2603.23525-prompt-compression-in-production-task-orchestration-a-pre-registered-ran.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   評価対象は新しい圧縮モデルの開発でもGPUカーネルの高速化でもなく、指示のどの部分をどれだけ残すかという圧縮方針の費用対効果である。
+
+- **2026-03 · [One-Token Verification for Reasoning Correctness Estimation](2026-2603.01025-one-token-verification-for-reasoning-correctness-estimation.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  専用トークンを一個挿すだけで、推論モデル自身が蓄積済みの鍵値キャッシュを読み直して推論途中の正しさを一回の順伝播で推定する検証方式で、既存検証器を上回る精度と、早期終了による最大約90%のトークン削減を両立させる。
 
 - **2026-03 · [Mixture of Chapters: Scaling Learnt Memory in Transformers](2026-2603.21096-mixture-of-chapters-scaling-learnt-memory-in-transformers.md)**  
   実装：[✓](https://github.com/Tasmay-Tibrewal/Memory) ・ リポジトリ内被引用：0  
@@ -2988,6 +3004,10 @@
   実装：[✓](https://github.com/G-JWLee/TAMP) ・ リポジトリ内被引用：0  
   マルチモーダルモデルの枝刈りで、出力トークンの多様性が高い層ほど残すパラメータを増やし、注意スコアで選んだ代表入力トークンだけで重み重要度を計算することで、高スパーシティでも多モダリティ理解を保つ枠組みを提案した研究。
 
+- **2025-04 · [Syntactic and Semantic Control of Large Language Models via Sequential Monte Carlo](2025-2504.13139-syntactic-and-semantic-control-of-large-language-models-via-sequential-m.md)**  
+  実装：[✓](https://github.com/probcomp/genlm-control) ・ リポジトリ内被引用：0  
+  制約付き生成を全体の事後分布からのサンプリングと捉え、文法制約による提案、検証信号による重み補正、逐次リサンプリングで計算を有望な部分系列へ配り直すことで、小さいモデルでも大きなモデルを上回る精度を出す推論方式。
+
 - **2025-04 · [Scaling Test-Time Inference with Policy-Optimized, Dynamic Retrieval-Augmented Generation via KV Caching and Decoding](2025-2504.01281-scaling-test-time-inference-with-policy-optimized-dynamic-retrieval-augm.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   本研究は、外部文書を参照する検索拡張生成（RAG）を、検索タイミング、検索結果への忠実性、推論時のメモリ消費の三つの観点から改善する。提案は、方策最適化PORAG、選択的検索ATLAS、KV圧縮CRITICという異なる段階の機構を接続するものである。
@@ -3382,6 +3402,10 @@
   実装：[✓](https://github.com/Clement25/SharedLLM) ・ リポジトリ内被引用：0  
   一方、単純に過去文脈を一様圧縮すると、質問に必要な細かい事実まで失われやすい。論文要旨の速度改善（ストリーミング型比約2倍、エンコーダ・デコーダ型比約3倍）は対象実装・装置での比較であり、一般的なLLM推論のトークン/s改善倍率と同一視しない。
 
+- **2024-10 · [RevMUX: Data Multiplexing with Reversible Adapters for Efficient LLM Batch Inference](2024-2410.04519-revmux-data-multiplexing-with-reversible-adapters-for-efficient-llm-batc.md)**  
+  実装：[✓](https://github.com/xuyige/RevMUX) ・ リポジトリ内被引用：0  
+  二つの分類入力を可逆アダプタで一つの表現へ混ぜて基盤モデルを一度だけ通し、同じアダプタの逆演算で個別に戻すことで、基盤モデルを凍結したままバッチ推論を約1.5倍に速め、分類精度の低下を小さく抑える。
+
 - **2024-10 · [PF‐GEMV: Utilization maximizing architecture in fast matrix–vector multiplication for GPT‐2 inference](2024-246cb5647f8b-pf-gemv-utilization-maximizing-architecture-in-fast-matrix-vector-multip.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   外積型プロセッサでGEMV時に遊ぶ処理要素へ、ベクトル側ポートへ行列を折り返し低精度で詰めて流すPF-GEMVで、8×8配列の利用率を12.5%から93.7%へ上げ、GPT-2 largeのバッチ1推論をサイクル計算で約7倍速くするアクセラレータ方式。
@@ -3413,6 +3437,10 @@
 - **2024-09 · [Deploying Open-Source Large Language Models: A performance Analysis](2024-2409.14887-deploying-open-source-large-language-models-a-performance-analysis.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   vLLMでMistral系とLLaMA-3 70BをV100とA100の複数構成で実測し、同時リクエスト数とプロンプト長に対する100トークン生成時間を7構成分表にまとめ、Mixtral 8x7BではA100 2枚で総計最大約700トークン毎秒、A100 2枚で70B級が実用になるという配備目安を示した計測研究。
+
+- **2024-09 · [An Analog and Digital Hybrid Attention Accelerator for Transformers with Charge-based In-memory Computing](2024-2409.04940-an-analog-and-digital-hybrid-attention-accelerator-for-transformers-with.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  注意スコアの概算をメモリ内のアナログ計算で行って弱い相関のトークンの約75%を早期に捨て、残りだけをデジタルで正確に計算することで、精度をほぼ保ったまま注意機構を高速・低電力化する製造済みチップの研究。
 
 - **2024-09 · [Aggressive Post-Training Compression on Extremely Large Language Models](2024-2409.20094-aggressive-post-training-compression-on-extremely-large-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -3849,7 +3877,7 @@
 ### 8年前（2019-01〜2019-12）
 
 - **2019-09 · [Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism](2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md)**  
-  実装：[✓](https://github.com/NVIDIA/Megatron-LM) ・ リポジトリ内被引用：422  
+  実装：[✓](https://github.com/NVIDIA/Megatron-LM) ・ リポジトリ内被引用：423  
   この論文の対象は、巨大な言語モデルの学習時に、モデル重み・勾配・最適化器状態が単一GPUのメモリに収まらない問題である。従来のモデル全体を別の言語や専用コンパイラで書き直す方法とは異なり、PyTorchの既存Transformer実装へ少数の集約通信を挿入する設計である。
 
 - **2019-04 · [Mask-Predict: Parallel Decoding of Conditional Masked Language Models](2019-1904.09324-mask-predict-parallel-decoding-of-conditional-masked-language-models.md)**  

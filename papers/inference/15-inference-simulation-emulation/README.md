@@ -23,7 +23,7 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - [09-kernel-runtime-compilation](../09-kernel-runtime-compilation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（160本）
+## 自動生成の論文一覧（161本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/15-inference-simulation-emulation/)
 
@@ -667,6 +667,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2023-02 · [AccelTran: A Sparsity-Aware Accelerator for Dynamic Inference with Transformers](2023-2302.14705-acceltran-a-sparsity-aware-accelerator-for-dynamic-inference-with-transf.md)**  
   実装：✓ ・ リポジトリ内被引用：5  
   閾値比較だけで1クロックで活性値と重みを間引くDynaTranと、タイル化・データフロー・スパース配慮計算を備えたアクセラレータAccelTranを提案し、シミュレーションでサーバー版がA100比5.73倍のスループットと3.69倍低いエネルギーを示す。
+
+- **2023-10 · [KCTS: Knowledge-Constrained Tree Search Decoding with Token-Level Hallucination Detection](2023-2310.09044-kcts-knowledge-constrained-tree-search-decoding-with-token-level-halluci.md)**  
+  実装：[✓](https://github.com/HKUST-KnowComp/Knowledge-Constrained-Decoding) ・ リポジトリ内被引用：0  
+  凍結した言語モデルの生成を参照知識へ根拠づけるため、幻覚の開始点を予測する分類器のスコアでモンテカルロ木探索を誘導し、重みの追加学習なしに知識対話と要約の事実性を高めるデコード方式。
 
 - **2023-05 · [Lightening-Transformer: A Dynamically-Operated Optically-Interconnected Photonic Transformer Accelerator](2023-2305.19533-lightening-transformer-a-dynamically-operated-optically-interconnected-p.md)**  
   実装：[✓](https://github.com/zhuhanqing/Lightening-Transformer) ・ リポジトリ内被引用：0  
