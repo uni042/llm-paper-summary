@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（343本）
+## 自動生成の論文一覧（344本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -209,6 +209,10 @@
   各トークンの予測が深い層まで改訂され続ける割合（深い思考比率）を内部状態から測ることで、トークン数では捉えられない推論の質を定量化し、正解率との相関で長さ・信頼度の各指標を上回り、サンプル選択への応用で自己整合性の精度を約半分のコストで再現した研究。
 
 ### 直近12か月・未被引用（2026-01〜2026-12）
+
+- **2026-12 · [AlignKV: Exact Evidence Recovery via Future-Use Distillation and Block-Aligned KV Selection](2026-2612.01782-alignkv-exact-evidence-recovery-via-future-use-distillation-and-block-al.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  冗長性の低い証拠が一部欠けるだけで壊れる問題を、将来の注意を蒸留したブロック単位の選択で防ぎ、固定予算でも識別子のような文字列を丸ごと残して正確に復元できるようにする。
 
 - **2026-11 · [VAPOR: Improving Multimodal Reasoning with Sparse Visual Updates](2026-2611.33751-vapor-improving-multimodal-reasoning-with-sparse-visual-updates.md)**  
   実装：[✓](https://github.com/Su-my/VAPOR) ・ リポジトリ内被引用：0  
@@ -949,7 +953,7 @@
   本論文は、推論に特化した大規模言語モデルが長い思考連鎖（Chain-of-Thought; CoT）を生成することで正答率を高める一方、単純な質問にも冗長な検証や反復を行ってしまう「過剰思考」を減らす研究を整理したサーベイである。
 
 - **2025-02 · [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](2025-2502.05171-scaling-up-test-time-compute-with-latent-reasoning-a-recurrent-depth-app.md)**  
-  実装：[✓](https://github.com/seal-rg/recurrent-pretraining) ・ リポジトリ内被引用：51  
+  実装：[✓](https://github.com/seal-rg/recurrent-pretraining) ・ リポジトリ内被引用：52  
   この研究は、推論時の計算量を思考連鎖（chain-of-thought; CoT）の出力トークン数ではなく、モデル内部の反復深さで増やす。入力を処理するprelude、共有されるrecurrent core、出力を作るcodaにTransformerを分け、coreを推論時に何回でも反復する。
 
 - **2025-05 · [ServeGen: Workload Characterization and Generation of Large Language Model Serving in Production](2026-2505.09999-servegen-workload-characterization-and-generation-of-large-language-mode.md)**  

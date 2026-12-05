@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "d3553cfcce4ce77afd61ca8bcdacd6ebe0866b9e",
+  "base_commit": "dc79949992d8c04f3f6681796be007daf23253ee",
   "last_full_scan_at": "2026-12-03T22:40:09+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -2277,11 +2277,21 @@
     "2026-2611.37561-dmtp-a-better-first-token-for-block-drafting-via-mtp.json",
     "2026-2611.37708-servecast-predicting-llm-serving-throughput-and-latency-across-models-from-microbenchmarks.json",
     "2026-2611.37738-scaling-engram-inference-with-tiered-cxl-memory-and-cross-block-execution.json",
+    "2026-2611.40301-recue-hidden-state-recycling-for-vision-language-speculative-decoding.json",
+    "2026-2611.40486-a-shared-future-attention-direction-in-key-space-for-kv-cache-eviction.json",
+    "2026-2611.40808-cascade-cost-aware-chbm-array-accelerator-for-llm-decoding.json",
+    "2026-2611.41720-fast-to-start-slow-to-finish-revisiting-position-independent-caching-for-reasoning-models.json",
     "2026-2612.00644-specrouter-reusable-payoff-prediction-for-cost-aware-speculative-decoding.json",
+    "2026-2612.01105-car-kv-conditional-visual-kv-incremental-delivery-for-disaggregated-edge-vlm-serving.json",
     "2026-2612.01288-carve-efficient-cache-fused-rag-with-task-aware-recomputation-and-kv-scaling.json",
+    "2026-2612.01782-alignkv-exact-evidence-recovery-via-future-use-distillation-and-block-aligned-kv-selection.json",
+    "2026-2612.01990-rivet-router-informed-verifier-guided-expert-tailoring-for-moe-self-speculative-decoding.json",
+    "2026-2612.02874-mlp-cache-a-post-hoc-memory-compute-trade-off-for-transformer-inference.json",
+    "2026-2612.02990-dla-decomposed-latent-attention-for-looped-language-models.json",
     "2026-2612.03576-far-not-just-long-what-limits-long-context-speculative-decoding.json",
     "2026-2612.04814-dstreamer-acceptance-aligned-diffusion-streaming-for-high-throughput-serving-and-online-rlvr.json",
     "2026-2612.05145-xinfer-elastic-parallelism-and-load-balancing-for-long-tail-offline-llm-inference.json",
+    "2026-2612.05420-toward-an-adaptive-optimizer-for-generative-inference-with-large-language-models.json",
     "2026-2b611e85a822-layer-wise-heterogeneity-guided-heterogeneous-pruning-an-llm-compression-method.json",
     "2026-2bee00e318cb-lodar-layered-optimization-for-distributed-adaptive-llm-routing.json",
     "2026-2f321a2441b0-streamlining-long-chain-reasoning-via-differentiable-hierarchical-fusion.json",
@@ -60817,6 +60827,123 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2611.40301": {
+      "order": [
+        "2026-12-05T06:36:48+00:00",
+        "2026-2611.40301-recue-hidden-state-recycling-for-vision-language-speculative-decoding.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.40486": {
+      "order": [
+        "2026-12-05T06:36:50+00:00",
+        "2026-2611.40486-a-shared-future-attention-direction-in-key-space-for-kv-cache-eviction.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.40808": {
+      "order": [
+        "2026-12-05T06:36:52+00:00",
+        "2026-2611.40808-cascade-cost-aware-chbm-array-accelerator-for-llm-decoding.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.41720": {
+      "order": [
+        "2026-12-05T06:36:55+00:00",
+        "2026-2611.41720-fast-to-start-slow-to-finish-revisiting-position-independent-caching-for-reasoning-models.json"
+      ],
+      "status": "blocked_quality",
+      "result": {
+        "schema_version": 1,
+        "artifact_type": "research",
+        "status": "blocked_quality",
+        "source_sha256": "30995a36a9992b4c728fb4cc6506e638e3f2d447ee7c743a320050e4635db997",
+        "normalized_source_sha256": null,
+        "japanese_normalized": false,
+        "blocked_path": ".survey/import-inbox/blocked/research/2026-2611.41720-fast-to-start-slow-to-finish-revisiting-position-independent-caching-for-reasoning-models.md",
+        "canonical_id": "arXiv:2611.41720",
+        "worker_completed_at": "2026-12-05T15:40:00+09:00",
+        "worker_run_key": "muse-20261205-cont2-w5",
+        "quality_metrics": {
+          "quality_gate_version": "2026-10-07-v1",
+          "body_chars": 4402,
+          "body_paragraphs": 18,
+          "method_chars": 1711,
+          "method_paragraphs": 5,
+          "evaluation_chars": 489,
+          "limitation_chars": 292,
+          "insufficiency_flags": [
+            "評価説明量 489 < 500"
+          ]
+        },
+        "failures": [
+          "説明不足トリガー: 評価説明量 489 < 500"
+        ],
+        "processed_at": "2026-12-05T06:36:55+00:00"
+      },
+      "return_count": 1
+    },
+    "arXiv:2612.01105": {
+      "order": [
+        "2026-12-05T06:36:57+00:00",
+        "2026-2612.01105-car-kv-conditional-visual-kv-incremental-delivery-for-disaggregated-edge-vlm-serving.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.01782": {
+      "order": [
+        "2026-12-05T06:36:59+00:00",
+        "2026-2612.01782-alignkv-exact-evidence-recovery-via-future-use-distillation-and-block-aligned-kv-selection.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.01990": {
+      "order": [
+        "2026-12-05T06:37:02+00:00",
+        "2026-2612.01990-rivet-router-informed-verifier-guided-expert-tailoring-for-moe-self-speculative-decoding.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.02874": {
+      "order": [
+        "2026-12-05T06:37:04+00:00",
+        "2026-2612.02874-mlp-cache-a-post-hoc-memory-compute-trade-off-for-transformer-inference.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.02990": {
+      "order": [
+        "2026-12-05T06:37:06+00:00",
+        "2026-2612.02990-dla-decomposed-latent-attention-for-looped-language-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.05420": {
+      "order": [
+        "2026-12-05T06:37:09+00:00",
+        "2026-2612.05420-toward-an-adaptive-optimizer-for-generative-inference-with-large-language-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -76128,6 +76255,33 @@
     "arxiv:2607.01179": [
       "papers/inference/99-other-inference-systems/2026-2607.01179-quasimotto-quasi-monte-carlo-test-time-scaling.md",
       "papers/inference/99-other-inference-systems/2026-2607.01179-quasimotto-quasi-monte-carlo-test-time-scaling.md"
+    ],
+    "arxiv:2611.40301": [
+      "papers/inference/05-speculative-decoding-moe/2026-2611.40301-recue-hidden-state-recycling-for-vision-language-speculative-decoding.md"
+    ],
+    "arxiv:2611.40486": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2611.40486-a-shared-future-attention-direction-in-key-space-for-kv-cache-eviction.md"
+    ],
+    "arxiv:2611.40808": [
+      "papers/inference/99-other-inference-systems/2026-2611.40808-cost-aware-chbm-array-accelerator-for-llm-decoding.md"
+    ],
+    "arxiv:2612.01105": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.01105-car-kv-conditional-visual-kv-incremental-delivery-for-disaggregated-edge.md"
+    ],
+    "arxiv:2612.01782": [
+      "papers/inference/19-inference-evaluation-benchmarking/2026-2612.01782-alignkv-exact-evidence-recovery-via-future-use-distillation-and-block-al.md"
+    ],
+    "arxiv:2612.01990": [
+      "papers/inference/05-speculative-decoding-moe/2026-2612.01990-rivet-router-informed-verifier-guided-expert-tailoring-for-moe-self-spec.md"
+    ],
+    "arxiv:2612.02874": [
+      "papers/inference/99-other-inference-systems/2026-2612.02874-mlp-cache-a-post-hoc-memory-compute-trade-off-for-transformer-inference.md"
+    ],
+    "arxiv:2612.02990": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2612.02990-dla-decomposed-latent-attention-for-looped-language-models.md"
+    ],
+    "arxiv:2612.05420": [
+      "papers/inference/99-other-inference-systems/2026-2612.05420-toward-an-adaptive-optimizer-for-generative-inference-with-large-languag.md"
     ]
   }
 }

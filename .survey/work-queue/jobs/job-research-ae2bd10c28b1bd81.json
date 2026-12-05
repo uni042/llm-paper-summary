@@ -35,10 +35,15 @@
   "selection_reason": "要旨を確認した結果、本論文は分離型エッジVLMサービングで視覚KVの転送とデコード側メモリが瓶頸になる問題に対し、条件付き注意再構成でKVを選択しターン間で再利用するCAR-KVを提案し、累積KV転送を最大40.74%削減とKVメモリ89.3%削減を実測しており、分離サービングのKV配送機構へ直接貢献するためacceptとした。",
   "semantic_scholar_id": "a023a44b38eec5b9abc1dbccc231ac935c1c138f",
   "source_url": "https://arxiv.org/abs/2612.01105",
-  "status": "ready",
+  "status": "superseded",
   "title": "CAR-KV: Conditional Visual KV Incremental Delivery for Disaggregated Edge VLM Serving",
   "type": "research",
   "venue": null,
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-05T06:39:09+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.01105-car-kv-conditional-visual-kv-incremental-delivery-for-disaggregated-edge.md",
+  "represented_canonical_id": "arXiv:2612.01105",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

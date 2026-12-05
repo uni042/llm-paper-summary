@@ -5,7 +5,7 @@ Speculative decodingで1回のtarget LLM実行から複数tokenを確定し、�
 MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexpert数や重み転送量も増えやすいため、受理されそうなdraftだけを選ぶ、必要expertを先読みする、GPU常駐expertを優先する等の研究も含める。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（520本）
+## 自動生成の論文一覧（522本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/05-speculative-decoding-moe/)
 
@@ -19,7 +19,7 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
   対象 隠れ featuresで条件付けしたblock-diffusion drafterが候補列を1回で並列生成し、投機ドラフト自身の逐次待ちを除くDFlash。
 
 - **2026-07 · [DSpark: Confidence-Scheduled Speculative Decoding with Semi-Autoregressive Generation](2026-2607.05147-dspark-confidence-scheduled-speculative-decoding.md)**  
-  実装：[✓](https://github.com/deepseek-ai/DeepSpec) ・ リポジトリ内被引用：83  
+  実装：[✓](https://github.com/deepseek-ai/DeepSpec) ・ リポジトリ内被引用：84  
   並列ドラフトの後半受理率低下を軽量な逐次ヘッドで抑え、較正した接頭辞生存確率と実機処理能力から検証長を負荷適応で配分し、実トラフィックで同等処理能力時のユーザー当たり生成速度を57〜85%改善する。
 
 - **2026-05 · [Domino: Decoupling Causal Modeling from Autoregressive Drafting in Speculative Decoding](2026-2605.29707-domino-speculative-decoding.md)**  
@@ -67,7 +67,7 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
   MoE-Specは、候補木全体のルータ確率を層ごとに合算して専門家を予算B個へ絞り、各枝をその集合内で再選択して、木の拡大による検証重み読出しを抑える。
 
 - **2026-06 · [JetSpec: Breaking the Scaling Ceiling of Speculative Decoding with Parallel Tree Drafting](2026-2606.18394-jetspec-breaking-the-scaling-ceiling-of-speculative-decoding-with-parall.md)**  
-  実装：[✓](https://github.com/hao-ai-lab/JetSpec) ・ リポジトリ内被引用：13  
+  実装：[✓](https://github.com/hao-ai-lab/JetSpec) ・ リポジトリ内被引用：14  
   自己回帰型言語モデルは次トークンを逐次生成するため、出力長が伸びるほど復号遅延が蓄積する。投機的復号は小さなドラフト器が複数トークンを提案し、対象モデルがまとめて検証することで対象モデルの逐次順伝播回数を減らす。木予算256、貪欲復号設定のMATH-500では自己回帰復号比9.64倍、平均受理長10.76を報告する。
 
 - **2026-09 · [LoopSpec: Pipelined Self-Speculative Decoding for Looped Transformers](2026-2609.17184-loopspec-pipelined-self-speculative-looped-transformers.md)**  
@@ -688,6 +688,10 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
   実装：✓ ・ リポジトリ内被引用：0  
   ドラフト方式ごとの確定トークン数の予測と配備先ごとの費用見積もりを分離し、費用あたりで最速の方式だけを実行する選択器で、固定最強のEAGLE-3を16ワークロード平均で27パーセントから30パーセント上回った。
 
+- **2026-12 · [RIVET: Router-Informed, Verifier-Guided Expert Tailoring for MoE Self-Speculative Decoding](2026-2612.01990-rivet-router-informed-verifier-guided-expert-tailoring-for-moe-self-spec.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  MoE向けの学習なし・無損失な自己投機的デコードとして、検証履歴で飛ばすFFN層を選び、ルーターの累積質量とエントロピーで層ごとのエキスパート数を決め、受理履歴でドラフト長を調整する三段の判断を提案し、2種のMoEモデルと6タスクで最大1.55倍、マクロ平均約1.4倍の実測高速化とバッチ拡大への強さを示した。
+
 - **2026-12 · [Far, Not Just Long: What Limits Long-Context Speculative Decoding](2026-2612.03576-far-not-just-long-what-limits-long-context-speculative-decoding.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   長文脈で投機的復号の受理が落ちる主因は長さではなく、必要な本文がドラフトの有効範囲より遠いことだと特定し、対象が選んだ文を範囲内へ移すFreeLongで受理長を元の1.8倍から2.6倍へ回復させた。
@@ -723,6 +727,10 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
 - **2026-11 · [Seeing What Matters, Verifying What Pays: Load-Adaptive Speculative Decoding for Vision-Language Models](2026-2611.01617-seeing-what-matters-verifying-what-pays-load-adaptive-speculative-decodi.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   検証器の注意を再利用して現在の下書きが読む画像領域だけを八個選び下書き器へ渡し、負荷に応じて下書き木と存続確率による切り詰めを使い分けることで、視覚トークン八個で全画像並みの受理長の九十八・六パーセント以上を保ち、自己回帰復号比で文章最大五・一一倍・マルチモーダル最大三・二四倍のスループットを報告した。
+
+- **2026-11 · [ReCue: Hidden-State Recycling for Vision-Language Speculative Decoding](2026-2611.40301-recue-hidden-state-recycling-for-vision-language-speculative-decoding.md)**  
+  実装：[✓](https://github.com/whucs21Mzy/ReCue) ・ リポジトリ内被引用：0  
+  対象モデルの視覚条件付き隠れ状態を再利用し、根の直後の状態を推定して凍結した言語ヘッドで再利用候補を並べ替えることで、固定した検証予算の使い方を現在の画像や動画へ適応させ、画像で最大3.05倍のデコード高速化を得る投機的デコード方式。
 
 - **2026-11 · [REAL Loss: Optimizing Real Expected Acceptance Length for Speculative Decoding](2026-2611.14399-real-loss-optimizing-real-expected-acceptance-length-for-speculative-dec.md)**  
   実装：[✓](https://github.com/King-ty/speculators/tree/real-loss) ・ リポジトリ内被引用：0  
@@ -2043,7 +2051,7 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
 ### 4年前（2023-01〜2023-12）
 
 - **2023-02 · [Accelerating Large Language Model Decoding with Speculative Sampling](2023-2302.01318-speculative-sampling.md)**  
-  実装：✓ ・ リポジトリ内被引用：607  
+  実装：✓ ・ リポジトリ内被引用：609  
   小型モデルの複数候補を大型モデルで並列検証し、出力分布を変えず700億パラメータモデルのデコードを最大約2.5倍高速化。
 
 - **2023-05 · [SpecInfer: Accelerating Generative Large Language Model Serving with Tree-based Speculative Inference and Verification](2023-2305.09781-specinfer-tree-speculative-inference.md)**  

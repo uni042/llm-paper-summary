@@ -35,10 +35,15 @@
   "selection_reason": "要旨を確認した結果、本論文はループ言語モデルで複数ループ分のKV状態を保持する負担に対し、全ループ平均と低次元contrast codeへ分解して必要時に再構成するDLAとスライディング窓版DLA-SWを提案し、常駐メモリを最大23.5%削減しており、KVキャッシュ圧縮機構へ直接貢献するためacceptとした。",
   "semantic_scholar_id": "67fb9b1a1880ce212c6dca7afdfae9ad6847c315",
   "source_url": "https://arxiv.org/abs/2612.02990",
-  "status": "ready",
+  "status": "superseded",
   "title": "DLA: Decomposed Latent Attention for Looped Language Models",
   "type": "research",
   "venue": null,
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-05T06:39:09+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/07-kv-cache-optimization-compression/2026-2612.02990-dla-decomposed-latent-attention-for-looped-language-models.md",
+  "represented_canonical_id": "arXiv:2612.02990",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }
