@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-f9081c81381d6465-border-001",
+  "operation": "mark_borderline",
+  "canonical_id": "arXiv:2603.18773",
+  "reason": "Research着手時の一次全文読解（v1・v2両版）で、対象がSFTとRLを組み合わせた学習後パイプラインのハイパーパラメータ構成選択（AutoPipe: 学習実行履歴から学ぶlearning-to-rankサロゲート＋ガウス過程残差サロゲートによるベイズ最適化＋早期停止シグナルからの性能予測）であり、全て学習コスト削減の仕組みと判明した。評価はMedQA・PubMedQA・BioASQ等のbiomedical reasoningでの構成選択性能で、latency/throughputの言及は両版とも0件、サービング・KVキャッシュ・推論ランタイムへの適用・評価は一切ないため、Research化せずborderlineとして記録し再試行しない。",
+  "title": "Automatic Configuration of LLM Post-Training Pipelines",
+  "identity_tokens": [
+    "arXiv:2603.18773"
+  ],
+  "linked_from": [],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f9081c81381d",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}
