@@ -1,0 +1,376 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "antigravity-local",
+  "run_key": "antigravity-20261206-0233-r01::chunk-0003-of-0003",
+  "reference_main_sha": "b66d50f989db6b47bf147f8d38203ec76188d346",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.10744",
+      "identity_tokens": [
+        "id:arXiv:2601.10744",
+        "url:https://arxiv.org/abs/2601.10744"
+      ],
+      "title": "Explore with Long-term Memory: A Benchmark and Multimodal LLM-based Reinforcement Learning Framework for Embodied Exploration",
+      "reason": "身体性エージェントの長期エピソード記憶探索ベンチマークLMEE-BenchとRLファインチューニング手法MemoryExplorerの提案であり、推論システム研究ではないため除外。",
+      "source_url": "https://arxiv.org/abs/2601.10744",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T17:33:06+00:00",
+      "last_checked_at": "2026-12-05T17:33:06+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2509.25140-reasoningbank-scaling-agent-self-evolving-with-reasoning-memory.md",
+        "papers/inference/99-other-inference-systems/2025-2509.25140-reasoningbank-scaling-agent-self-evolving-with-reasoning-memory.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2407.14985",
+      "identity_tokens": [
+        "id:arXiv:2407.14985",
+        "url:https://arxiv.org/abs/2407.14985"
+      ],
+      "title": "Generalization v.s. Memorization: Tracing Language Models' Capabilities Back to Pretraining Data",
+      "reason": "事前学習コーパスのn-gram頻度とLLM出力確率の相関から記憶と汎化を分析する研究であり、推論・学習システム最適化ではないため除外。",
+      "source_url": "https://arxiv.org/abs/2407.14985",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T17:33:06+00:00",
+      "last_checked_at": "2026-12-05T17:33:06+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2401.17377-infini-gram-scaling-unbounded-n-gram-language-models-to-a-trillion-token.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.01386",
+      "identity_tokens": [
+        "id:arXiv:2605.01386",
+        "url:https://arxiv.org/abs/2605.01386"
+      ],
+      "title": "MemORAI: Memory Organization and Retrieval via Adaptive Graph Intelligence for LLM Conversational Agents",
+      "reason": "MemORAIは対話型LLMエージェント向けに二重圧縮・来歴付きグラフ・動的PageRank検索で長期記憶を管理する研究だが、主に検索精度・整合性向上でありサービング計算基盤への直接貢献が限定的なため境界判定。",
+      "source_url": "https://arxiv.org/abs/2605.01386",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T17:33:06+00:00",
+      "last_checked_at": "2026-12-05T17:33:06+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.18349",
+      "identity_tokens": [
+        "id:arXiv:2604.18349",
+        "url:https://arxiv.org/abs/2604.18349"
+      ],
+      "title": "HiGMem: A Hierarchical and LLM-Guided Memory System for Long-Term Conversational Agents",
+      "reason": "HiGMemはイベント要約とターン単位の二階層LLM誘導メモリにより従来比1桁少ない検索ターン数で応答文脈コストを下げる研究だが、検索品質とコンテキスト節約の中間に位置するため境界判定。",
+      "source_url": "https://arxiv.org/abs/2604.18349",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T17:33:06+00:00",
+      "last_checked_at": "2026-12-05T17:33:06+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2207.06814",
+      "identity_tokens": [
+        "id:arXiv:2207.06814",
+        "url:https://arxiv.org/abs/2207.06814"
+      ],
+      "title": "BERTIN: Efficient Pre-Training of a Spanish Language Model using Perplexity Sampling",
+      "reason": "BERTINはスペイン語mC4コーパスのパープレキシティ標本抽出によりBERT事前学習ステップ数を半減させるデータ中心の言語モデル学習報告であり、システム基盤研究ではないため除外。",
+      "source_url": "https://arxiv.org/abs/2207.06814",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T17:33:06+00:00",
+      "last_checked_at": "2026-12-05T17:33:06+00:00",
+      "linked_from": [
+        "papers/inference/12-moe-parallelism-communication/2021-2101.03961-switch-transformers-scaling-to-trillion-parameter-models-with-simple-and.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.09130",
+      "identity_tokens": [
+        "id:arXiv:2604.09130",
+        "url:https://arxiv.org/abs/2604.09130"
+      ],
+      "title": "EquiformerV3: Scaling Efficient, Expressive, and General SE(3)-Equivariant Graph Attention Transformers",
+      "reason": "EquiformerV3は3D原子モデリング向けSE(3)同変グラフ注意Transformerの実装・活性化関数改善であり、分子シミュレーション領域でLLMシステム対象外のため除外。",
+      "source_url": "https://arxiv.org/abs/2604.09130",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T17:33:06+00:00",
+      "last_checked_at": "2026-12-05T17:33:06+00:00",
+      "linked_from": [
+        "papers/inference/12-moe-parallelism-communication/2021-2101.03961-switch-transformers-scaling-to-trillion-parameter-models-with-simple-and.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2306.02316",
+      "identity_tokens": [
+        "id:arXiv:2306.02316",
+        "url:https://arxiv.org/abs/2306.02316"
+      ],
+      "title": "Temporal Dynamic Quantization for Diffusion Models",
+      "reason": "時間ステップ情報に応じて量子化間隔を動的調整する拡散モデル向けPTQ/QAT手法であり、反復生成モデルの量子化という関連はあるが対象が視覚拡散モデルのため境界判定。",
+      "source_url": "https://arxiv.org/abs/2306.02316",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T17:33:06+00:00",
+      "last_checked_at": "2026-12-05T17:33:06+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2206.01861-zeroquant-efficient-and-affordable-post-training-quantization-for-large-.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.16839",
+      "identity_tokens": [
+        "id:arXiv:2604.16839",
+        "url:https://arxiv.org/abs/2604.16839"
+      ],
+      "title": "HeLa-Mem: Hebbian Learning and Associative Memory for LLM Agents",
+      "reason": "HeLa-Memはヘッブ学習動態を持つエピソード記憶グラフと意味知識蒸留でLoCoMoのコンテキストトークン数を削減するエージェント記憶研究だが、ランタイム・スケジューリング機構は持たないため境界判定。",
+      "source_url": "https://arxiv.org/abs/2604.16839",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T17:33:06+00:00",
+      "last_checked_at": "2026-12-05T17:33:06+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.27003",
+      "identity_tokens": [
+        "id:arXiv:2604.27003",
+        "url:https://arxiv.org/abs/2604.27003"
+      ],
+      "title": "When Continual Learning Moves to Memory: A Study of Experience Reuse in LLM Agents",
+      "reason": "記憶拡張LLMエージェントにおける経験の表現軸と検索構成軸が継続学習の正負転移・忘却へ与える影響を調べる学習研究であり、推論・サービングシステム対象外のため除外。",
+      "source_url": "https://arxiv.org/abs/2604.27003",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T17:33:06+00:00",
+      "last_checked_at": "2026-12-05T17:33:06+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2403.05612",
+      "identity_tokens": [
+        "id:arXiv:2403.05612",
+        "url:https://arxiv.org/abs/2403.05612"
+      ],
+      "title": "Unfamiliar Finetuning Examples Control How Language Models Hallucinate",
+      "reason": "SFT・RL・報酬モデル学習における未知データの教師信号がLLMのハルシネーション傾向をどう制御するかを検証する事実性・アライメント研究のため除外。",
+      "source_url": "https://arxiv.org/abs/2403.05612",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T17:33:06+00:00",
+      "last_checked_at": "2026-12-05T17:33:06+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2603.19935",
+      "identity_tokens": [
+        "id:arXiv:2603.19935",
+        "url:https://arxiv.org/abs/2603.19935"
+      ],
+      "title": "Memori: A Persistent Memory Layer for Efficient, Context-Aware LLM Agents",
+      "reason": "MemoriはLLM非依存のAPI層永続メモリとして対話を意味トリプルへ構造化し、LoCoMoで1クエリあたり1,294トークン（フル文脈の約5%、競合比67%削減・20倍超節約）へ抑えエージェント推論コストを大幅削減するシステム研究のため採択。",
+      "source_url": "https://arxiv.org/abs/2603.19935",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T17:33:06+00:00",
+      "last_checked_at": "2026-12-05T17:33:06+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2504.19413-mem0-building-production-ready-ai-agents-with-scalable-long-term-memory.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2603.00196",
+      "identity_tokens": [
+        "id:arXiv:2603.00196",
+        "url:https://arxiv.org/abs/2603.00196"
+      ],
+      "title": "Your Inference Request Will Become a Black Box: Confidential Inference for Cloud-based Large Language Models",
+      "reason": "TalariaはクラウドLLM推論で重み非依存演算をクライアントCVM、重み依存演算をクラウドGPUへ分割し可逆マスク外部委託ReMOにより出力無損失・効率維持のままトークン復元率を1.34%へ抑える秘匿推論サービング基盤研究のため採択。",
+      "source_url": "https://arxiv.org/abs/2603.00196",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T17:33:06+00:00",
+      "last_checked_at": "2026-12-05T17:33:06+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2412.10652-centaur-bridging-the-impossible-trinity-of-privacy-efficiency-and-perfor.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.16909",
+      "identity_tokens": [
+        "id:arXiv:2604.16909",
+        "url:https://arxiv.org/abs/2604.16909"
+      ],
+      "title": "PRISM: Probing Reasoning, Instruction, and Source Memory in LLM Hallucinations",
+      "reason": "PRISMはLLMのハルシネーションを記憶・指示・推論の3段階へ切り分けて診断する評価ベンチマークであり、推論や学習のシステム効率研究ではないため除外。",
+      "source_url": "https://arxiv.org/abs/2604.16909",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T17:33:06+00:00",
+      "last_checked_at": "2026-12-05T17:33:06+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2404.02936",
+      "identity_tokens": [
+        "id:arXiv:2404.02936",
+        "url:https://arxiv.org/abs/2404.02936"
+      ],
+      "title": "Min-K%++: Improved Baseline for Detecting Pre-Training Data from Large Language Models",
+      "reason": "Min-K%++はLLMの事前学習データ含有（著作権・データ汚染）を局所最大値判定で検出するメンバーシップ推論手法であり、システム研究対象外のため除外。",
+      "source_url": "https://arxiv.org/abs/2404.02936",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T17:33:06+00:00",
+      "last_checked_at": "2026-12-05T17:33:06+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2312.00752-mamba-selective-state-space-linear-time-inference.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.17132",
+      "identity_tokens": [
+        "id:arXiv:2604.17132",
+        "url:https://arxiv.org/abs/2604.17132"
+      ],
+      "title": "Please refuse to answer me! Mitigating Over-Refusal in Large Language Models via Adaptive Contrastive Decoding",
+      "reason": "AdaCDは過剰拒否を抑えつつ安全性を維持する対比デコーディング手法であり、アライメント・安全性出力制御が目的で推論効率・システム最適化ではないため除外。",
+      "source_url": "https://arxiv.org/abs/2604.17132",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T17:33:06+00:00",
+      "last_checked_at": "2026-12-05T17:33:06+00:00",
+      "linked_from": [
+        "papers/inference/05-speculative-decoding-moe/2025-2503.10135-gumiho-a-hybrid-architecture-to-prioritize-early-tokens-in-speculative-decoding.md",
+        "papers/inference/99-other-inference-systems/2025-2503.10135-gumiho-a-hybrid-architecture-to-prioritize-early-tokens-in-speculative-decoding.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.11969",
+      "identity_tokens": [
+        "id:arXiv:2601.11969",
+        "url:https://arxiv.org/abs/2601.11969"
+      ],
+      "title": "MemoryRewardBench: Benchmarking Reward Models for Long-Term Memory Management in Large Language Models",
+      "reason": "MemoryRewardBenchは8K〜128K文脈での長期記憶管理を評価する報酬モデルの能力を測るベンチマークであり、推論・学習システム最適化ではないため除外。",
+      "source_url": "https://arxiv.org/abs/2601.11969",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T17:33:06+00:00",
+      "last_checked_at": "2026-12-05T17:33:06+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2603.18773",
+      "identity_tokens": [
+        "id:arXiv:2603.18773",
+        "url:https://arxiv.org/abs/2603.18773"
+      ],
+      "title": "Automatic Configuration of LLM Post-Training Pipelines",
+      "reason": "AutoPipeは結合したSFT＋RLポストトレーニングパイプラインに対し、学習済み早期終了代理予測器と2段階ベイズ最適化で探索計算コストを大幅削減する予算制約下LLM学習パイプライン自動構成研究のため採択。",
+      "source_url": "https://arxiv.org/abs/2603.18773",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T17:33:06+00:00",
+      "last_checked_at": "2026-12-05T17:33:06+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2026-2603.16104-efficient-llm-serving-agentic-workflows-helium.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.11838",
+      "identity_tokens": [
+        "id:arXiv:2603.11838",
+        "url:https://arxiv.org/abs/2603.11838"
+      ],
+      "title": "DatedGPT: Preventing Lookahead Bias in Large Language Models with Time-Aware Pretraining",
+      "reason": "DatedGPTは2013〜2024年の年次データ遮断コーパスで1.3Bモデル群を学習し金融予測の先読みバイアスを検証する研究であり、推論・学習システム最適化ではないため除外。",
+      "source_url": "https://arxiv.org/abs/2603.11838",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T17:33:06+00:00",
+      "last_checked_at": "2026-12-05T17:33:06+00:00",
+      "linked_from": [
+        "papers/inference/13-sparse-attention/2026-2606.19348-deepseek-v4-towards-highly-efficient-million-token-context-intelligence.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2601.07160",
+      "identity_tokens": [
+        "id:arXiv:2601.07160",
+        "url:https://arxiv.org/abs/2601.07160"
+      ],
+      "title": "AscendKernelGen: A Systematic Study of LLM-Based Kernel Generation for Neural Processing Units",
+      "reason": "AscendKernelGenはNPU向け高性能計算カーネルの自動生成・実行検証フレームワーク（Ascend-CoT、KernelGen-LM、NPUKernelBench）により難関Level-2カーネルのコンパイル成功率を0%から95.5%へ引き上げるアクセラレータカーネル研究のため採択。",
+      "source_url": "https://arxiv.org/abs/2601.07160",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T17:33:06+00:00",
+      "last_checked_at": "2026-12-05T17:33:06+00:00",
+      "linked_from": [
+        "papers/inference/09-kernel-runtime-compilation/2019-triton-an-intermediate-language-and-compiler-for-tiled-neural-network-computations.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.04998",
+      "identity_tokens": [
+        "id:arXiv:2602.04998",
+        "url:https://arxiv.org/abs/2602.04998"
+      ],
+      "title": "Learning Rate Matters: Vanilla LoRA May Suffice for LLM Fine-tuning",
+      "reason": "LoRA変種9種を学習率・ランク等で広範再評価し学習率調整で性能差が1〜2%内に収まることをヘッシアン固有値解析で示した研究であり、効率的微調整に関連するがハイパーパラメータ検証中心のため境界判定。",
+      "source_url": "https://arxiv.org/abs/2602.04998",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T17:33:06+00:00",
+      "last_checked_at": "2026-12-05T17:33:06+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "origin": "worklist_discovery_review"
+    }
+  ],
+  "parent_run_key": "antigravity-20261206-0233-r01",
+  "chunk_index": 3,
+  "chunk_count": 3,
+  "source_record_count": 60
+}

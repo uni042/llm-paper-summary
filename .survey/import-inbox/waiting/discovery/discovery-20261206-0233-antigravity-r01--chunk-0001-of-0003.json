@@ -1,0 +1,334 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "antigravity-local",
+  "run_key": "antigravity-20261206-0233-r01::chunk-0001-of-0003",
+  "reference_main_sha": "b66d50f989db6b47bf147f8d38203ec76188d346",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.06276",
+      "identity_tokens": [
+        "id:arXiv:2612.06276",
+        "url:https://arxiv.org/abs/2612.06276"
+      ],
+      "title": "Not Every Token Deserves Softmax",
+      "reason": "Arkは各層・KVグループごとにトークン単位でsoftmax注意（KVキャッシュ保持）と線形再帰状態（固定長状態）へ動的に振り分け、KV保持量を約90%/25%削減して推論メモリ効率を改善するハイブリッド注意アーキテクチャ研究のため採択。",
+      "source_url": "https://arxiv.org/abs/2612.06276",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T17:33:06+00:00",
+      "last_checked_at": "2026-12-05T17:33:06+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.05921",
+      "identity_tokens": [
+        "id:arXiv:2612.05921",
+        "url:https://arxiv.org/abs/2612.05921"
+      ],
+      "title": "XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving",
+      "reason": "XPoolはPD分離型Sparse Attention推論向けにGPU HBM重複を排したGPU-as-Capacity型の多階層KVプールを提案し、Token-Level KV ManagerとPCIe Managerの協調でHBM容量拡張をスループットへ直結させる研究のため採択。",
+      "source_url": "https://arxiv.org/abs/2612.05921",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T17:33:06+00:00",
+      "last_checked_at": "2026-12-05T17:33:06+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.05815",
+      "identity_tokens": [
+        "id:arXiv:2612.05815",
+        "url:https://arxiv.org/abs/2612.05815"
+      ],
+      "title": "RSInfer: Re-architecting LLM Serving Engines for Fast, Safe, and Accountable Self-Improvement",
+      "reason": "RSInferはコーディングエージェントによる推論エンジン（スケジューラ・キャッシュ・GPUカーネル）の高速な自己改善に向け、常駐GPU状態と無状態ロジックを分離し数秒で安全なインプレース再読込を実現するサービング基盤研究のため採択。",
+      "source_url": "https://arxiv.org/abs/2612.05815",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T17:33:06+00:00",
+      "last_checked_at": "2026-12-05T17:33:06+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.05370",
+      "identity_tokens": [
+        "id:arXiv:2612.05370",
+        "url:https://arxiv.org/abs/2612.05370"
+      ],
+      "title": "Layer-first Prefix KV Cache Loading for Low-latency Inference on Huawei CloudMatrix",
+      "reason": "Huawei CloudMatrixのUnifiedBus向けにプレフィックスKVキャッシュを層優先レイアウトへ再設計し、AIVの細粒度ロード・ストアで初期層先読みと計算重畳を行いP50ウォームスタートTTFTを11.4%削減する推論最適化研究のため採択。",
+      "source_url": "https://arxiv.org/abs/2612.05370",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T17:33:06+00:00",
+      "last_checked_at": "2026-12-05T17:33:06+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.05322",
+      "identity_tokens": [
+        "id:arXiv:2612.05322",
+        "url:https://arxiv.org/abs/2612.05322"
+      ],
+      "title": "Look Again, Then Trust: Question-Conditioned Zooming for Low-Resolution VLM Inference",
+      "reason": "低解像度VLM推論での質問条件付きズームにより、既存KVキャッシュへ高解像度領域トークンを追記して全画像推論の約0.45倍の時間で精度を保ち、2度見の安定性で確信度校正も行うVLM推論効率化研究のため採択。",
+      "source_url": "https://arxiv.org/abs/2612.05322",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T17:33:06+00:00",
+      "last_checked_at": "2026-12-05T17:33:06+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.05248",
+      "identity_tokens": [
+        "id:arXiv:2612.05248",
+        "url:https://arxiv.org/abs/2612.05248"
+      ],
+      "title": "CoTAC: Codec-Prior-Guided Token Triage and Compression for Streaming Video Understanding",
+      "reason": "CoTACは動画コーデックの符号量（I/Pフレーム）と動きベクトル事前情報を利用し、学習不要かつ因果的にストリーミングMLLMのフレームサンプリング・トークン選別・KVキャッシュ圧縮を行う推論効率化研究のため採択。",
+      "source_url": "https://arxiv.org/abs/2612.05248",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T17:33:06+00:00",
+      "last_checked_at": "2026-12-05T17:33:06+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.04959",
+      "identity_tokens": [
+        "id:arXiv:2612.04959",
+        "url:https://arxiv.org/abs/2612.04959"
+      ],
+      "title": "What to Cache for Consistent Autoregressive Video Generation",
+      "reason": "SedimentKVは自己回帰動画生成における中間KVキャッシュ保持の因果効果を分析し内容非依存の有界KVエビクションを提案しているが、対象がテキストLLMサービングではなく自己回帰動画生成であるため境界判定。",
+      "source_url": "https://arxiv.org/abs/2612.04959",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T17:33:06+00:00",
+      "last_checked_at": "2026-12-05T17:33:06+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.04928",
+      "identity_tokens": [
+        "id:arXiv:2612.04928",
+        "url:https://arxiv.org/abs/2612.04928"
+      ],
+      "title": "Learning Memory Update Policies for Streaming Video Understanding through Reinforcement Learning",
+      "reason": "MURLは線形注意ハイブリッドを含むストリーミング動画理解MLLM向けに視覚トークン保持方策を強化学習で学習する研究であり、メモリ圧縮を扱うものの動画理解タスク特化のため境界判定。",
+      "source_url": "https://arxiv.org/abs/2612.04928",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T17:33:06+00:00",
+      "last_checked_at": "2026-12-05T17:33:06+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.04793",
+      "identity_tokens": [
+        "id:arXiv:2612.04793",
+        "url:https://arxiv.org/abs/2612.04793"
+      ],
+      "title": "A Discrete-Event Simulation Framework for High-Bandwidth Flash",
+      "reason": "OCP HBF v0.7.0仕様を忠実に模擬する離散事象シミュレータを構築し（帯域誤差0.32%以内）、17種のDense/MoE/MLLM推論で重みとKVキャッシュ配置および書込み干渉の遅延影響を評価した推論システム研究のため採択。",
+      "source_url": "https://arxiv.org/abs/2612.04793",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T17:33:06+00:00",
+      "last_checked_at": "2026-12-05T17:33:06+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.06227",
+      "identity_tokens": [
+        "id:arXiv:2612.06227",
+        "url:https://arxiv.org/abs/2612.06227"
+      ],
+      "title": "HeadStart: Verifier-Guided Parallel Drafting for Speculative Decoding",
+      "reason": "HEADSTARTは並列ドラフタ（DFlash/DSpark）による投機的デコードで検証側中間表現の軽量プローブにより拒否位置と修正トークンを予測し、ドラフト生成と検証を重ねてH200単機で最大54ppの高速化を達成する研究のため採択。",
+      "source_url": "https://arxiv.org/abs/2612.06227",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T17:33:06+00:00",
+      "last_checked_at": "2026-12-05T17:33:06+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.05672",
+      "identity_tokens": [
+        "id:arXiv:2612.05672",
+        "url:https://arxiv.org/abs/2612.05672"
+      ],
+      "title": "Beyond the Drafting Boundary: Bi-Grained Self-Speculative Decoding via Verifier-Aligned Draft Subnets",
+      "reason": "Bi-SSDは学習不要の自己投機的デコードにおいてブロック単位とMLPチャネル単位の二粒度で検証受理率に整合したドラフト部分網を探索・実体化し、計算冗長性を削減して推論を高速化する研究のため採択。",
+      "source_url": "https://arxiv.org/abs/2612.05672",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T17:33:06+00:00",
+      "last_checked_at": "2026-12-05T17:33:06+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.05572",
+      "identity_tokens": [
+        "id:arXiv:2612.05572",
+        "url:https://arxiv.org/abs/2612.05572"
+      ],
+      "title": "LOON: Efficient Self-Speculative Decoding for Looped Language Models on Mobile NPUs",
+      "reason": "LOONはモバイルNPU上のループ型言語モデル向けに自己投機的デコードの投影重み共有（StepPack）と出力ヘッドでの早期棄却を導入し、スマートフォン向け推論を高速化するエッジLLMシステム研究のため採択。",
+      "source_url": "https://arxiv.org/abs/2612.05572",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T17:33:06+00:00",
+      "last_checked_at": "2026-12-05T17:33:06+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.05507",
+      "identity_tokens": [
+        "id:arXiv:2612.05507",
+        "url:https://arxiv.org/abs/2612.05507"
+      ],
+      "title": "VAI-1.3: Sovereign Vietnamese LLMs through Frontier-Scale Post-Training",
+      "reason": "VAI-1.3はNemotron 3 Super 120B基盤からベトナム語主権LLMを構築するCPT・SFT・RLVR・OPDパイプラインの報告であり、MTPヘッド再校正は付随的工程で推論・学習システム最適化が主題ではないため除外。",
+      "source_url": "https://arxiv.org/abs/2612.05507",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T17:33:06+00:00",
+      "last_checked_at": "2026-12-05T17:33:06+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.05252",
+      "identity_tokens": [
+        "id:arXiv:2612.05252",
+        "url:https://arxiv.org/abs/2612.05252"
+      ],
+      "title": "CurveK: Throughput-Curve Estimation for Batched Speculative Decoding",
+      "reason": "CurveKはバッチ化投機的デコードで検証器が返す受理深度からバッチ全体の throughput 曲線を推定して最適なドラフト長kを学習不要・無改修で動的選択するサービング制御研究のため採択。",
+      "source_url": "https://arxiv.org/abs/2612.05252",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T17:33:06+00:00",
+      "last_checked_at": "2026-12-05T17:33:06+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.05210",
+      "identity_tokens": [
+        "id:arXiv:2612.05210",
+        "url:https://arxiv.org/abs/2612.05210"
+      ],
+      "title": "SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding",
+      "reason": "SpecWAMはキャッシュ認識型ドラフト学生と単一バッチのチェック＆リドローによりWorld Action Modelの拡散行動チャンク生成を高速化する研究であり、投機的復号の着想を持つが対象がロボット行動モデルのため境界判定。",
+      "source_url": "https://arxiv.org/abs/2612.05210",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T17:33:06+00:00",
+      "last_checked_at": "2026-12-05T17:33:06+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.05048",
+      "identity_tokens": [
+        "id:arXiv:2612.05048",
+        "url:https://arxiv.org/abs/2612.05048"
+      ],
+      "title": "Native Draft Architectures for Speculative Decoding in the Coding Era",
+      "reason": "Spancastはコード生成エージェント向けに非Transformerの状態付きドラフト構造（Grouped State Channel＋Null-Key Attention）とMasked Parallel Tree Decodingを提案し、投機的デコードの受理長を伸ばす研究のため採択。",
+      "source_url": "https://arxiv.org/abs/2612.05048",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T17:33:06+00:00",
+      "last_checked_at": "2026-12-05T17:33:06+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.04869",
+      "identity_tokens": [
+        "id:arXiv:2612.04869",
+        "url:https://arxiv.org/abs/2612.04869"
+      ],
+      "title": "The Budget Decides the Drafter: Cross-Entropy Rates for Speculative Decoding",
+      "reason": "投機的デコードの鎖状プロトコルとBノード木プロトコルで受理率を支配する指標（全変動 vs 交差エントロピー率 log B/C_T(q)）が予算に依存することを理論証明し、鋭さ校正で対象モデル呼出しを削減する研究のため採択。",
+      "source_url": "https://arxiv.org/abs/2612.04869",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T17:33:06+00:00",
+      "last_checked_at": "2026-12-05T17:33:06+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.05716",
+      "identity_tokens": [
+        "id:arXiv:2612.05716",
+        "url:https://arxiv.org/abs/2612.05716"
+      ],
+      "title": "SiblingAttention: Efficient Prefill-Decode Attention Parallelism via Tensor-Vector Specialization",
+      "reason": "SiblingAttentionはハイブリッドバッチ実行時に同一SM内でワープロープをTensor Core向けプリフィルとCUDA Core向けデコードへ特化させ、資源競合を解消する永続CTA注意カーネル研究のため採択。",
+      "source_url": "https://arxiv.org/abs/2612.05716",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T17:33:06+00:00",
+      "last_checked_at": "2026-12-05T17:33:06+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.05714",
+      "identity_tokens": [
+        "id:arXiv:2612.05714",
+        "url:https://arxiv.org/abs/2612.05714"
+      ],
+      "title": "Optimizing LLM Inference on Heterogeneous Edge SoCs with Operator-Level Controls",
+      "reason": "異種エッジSoC（CPU-NPU）向けに演算形状別のプロファイルとメモリ予算制約下の二段階行列積配置をllama.cpp Rockchip NPUバックエンドへ実装し、プリフィル32.9%・デコード20.2%のスループット向上を示す研究のため採択。",
+      "source_url": "https://arxiv.org/abs/2612.05714",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T17:33:06+00:00",
+      "last_checked_at": "2026-12-05T17:33:06+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.05260",
+      "identity_tokens": [
+        "id:arXiv:2612.05260",
+        "url:https://arxiv.org/abs/2612.05260"
+      ],
+      "title": "SemMV: Materialized Views for Semantic Query Processing over Evolving Data",
+      "reason": "SemMVは増分更新されるデータベース上のLLM意味述語評価をマテリアライズドビューで再利用してLLM呼出し回数を削減するDB最適化システムであり、推論エンジン本体ではないため境界判定。",
+      "source_url": "https://arxiv.org/abs/2612.05260",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-05T17:33:06+00:00",
+      "last_checked_at": "2026-12-05T17:33:06+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "parent_run_key": "antigravity-20261206-0233-r01",
+  "chunk_index": 1,
+  "chunk_count": 3,
+  "source_record_count": 60
+}
