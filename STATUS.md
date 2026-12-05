@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-12-05 12:45:45 JST**
+> 自動生成: **2026-12-05 13:46:38 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -13,8 +13,8 @@
 |---|---:|
 | 収録候補論文数 | **2346** |
 | 未claim Research job | **2346** |
-| 直近24hのResearch処理完了 | **26** |
-| 最終Research処理完了 | **12-05 07:45:00 JST** |
+| 直近24hのResearch処理完了 | **35** |
+| 最終Research処理完了 | **12-05 13:00:00 JST** |
 | 最終Discovery探索完了 | **12-05 12:34:51 JST** |
 | 整合性異常 | **0** |
 
@@ -51,9 +51,9 @@
 
 | 指標 | 件数 |
 |---|---:|
-| 探索候補総数 | **157408** |
+| 探索候補総数 | **157434** |
 | 処理済み | **46021** |
-| 未処理Discovery候補 | **111387** |
+| 未処理Discovery候補 | **111413** |
 | 収録済み | **6070** |
 | Research / Audit候補へ昇格済み | **659** |
 | 無関係として除外 | **26588** |
@@ -63,18 +63,18 @@
 
 | 判定段階 | 件数 |
 |---|---:|
-| 未処理候補（フィルタ前） | **111387** |
+| 未処理候補（フィルタ前） | **111413** |
 | 機械規則による暫定隔離 | **2227** |
 | 拡張機械規則による追加隔離 | **1437** |
-| 機械規則通過後 | **107723** |
-| 系統内前方引用スコアによる選抜保留 | **26930** |
-| 暫定隔離合計 | **30594** |
-| **読解可能候補（隔離後）** | **80793** |
+| 機械規則通過後 | **107749** |
+| 系統内前方引用スコアによる選抜保留 | **26937** |
+| 暫定隔離合計 | **30601** |
+| **読解可能候補（隔離後）** | **80812** |
 | 前方引用が同一系統で2本以上の候補 | **413** |
 | 前方引用が同一系統で3本以上の候補 | **78** |
 
 - 選抜順: **同一系統の前方引用本数（最多系統）→系統内引用合計→技術的関連語→従来の優先度**。
-- 可逆選抜: **quarantine** / 機械規則通過候補から **75.0%** / 目標 **80793件**（監査復活枠なし）。
+- 可逆選抜: **quarantine** / 機械規則通過候補から **75.0%** / 目標 **80812件**（監査復活枠なし）。
 
 ### 拡張規則の判定と適用状況
 
@@ -88,8 +88,8 @@
 - 全数との差は暫定隔離数。元候補・引用プール・relevance判定台帳は削除せず、現在の候補identityから再計算する。
 
 - 消化率: **29.2%**
-- 現在の生在庫: 後方references **65077件** / 前方引用 **48183件**。後方候補を優先し、前方プールは後方プールに存在する同一identityを保持しません。
-- 前方・後方を統合してidentity重複を除いた未処理面は **112516件**。そこから既にResearch / Audit候補へ昇格したidentityを除いた値が上表の未処理Discovery候補です。
+- 現在の生在庫: 後方references **65105件** / 前方引用 **48183件**。後方候補を優先し、前方プールは後方プールに存在する同一identityを保持しません。
+- 前方・後方を統合してidentity重複を除いた未処理面は **112542件**。そこから既にResearch / Audit候補へ昇格したidentityを除いた値が上表の未処理Discovery候補です。
 - 処理済み = 収録済み + Research / Audit候補へ昇格済み + 無関係 + 微妙。前方引用・後方referencesの出自は区別せず、DOI/arXiv/title aliasを統合して数えます。
 - STATUS生成時にpaper実体、Research/Audit job、relevance台帳、現在の前方/後方候補からゼロベースで再計算します。
 
@@ -116,14 +116,14 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **12-05 10:56:29 JST（1時間49分前）** |
+| 最終maintenance完了 | **12-05 13:46:32 JST（6秒前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |
 | health errors / warnings | **0 / 0** |
 | metadata | **passed** |
 | metadata incomplete | **0** |
-| GC削除件数 | **71** |
+| GC削除件数 | **67** |
 | queue snapshot repaired | **true** |
 | index repairs | **0** |
 | quality regressions | **0** |
@@ -137,15 +137,15 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 | 指標 | 現在値 |
 |---|---:|
 | 直近6hのResearch完了 | **9** |
-| 直近6hのDiscovery run | **3** |
-| 直近6hのDiscovery本文確認・分類 | **3** |
-| 最終Research完了 | **12-05 07:45:00 JST** |
+| 直近6hのDiscovery run | **1** |
+| 直近6hのDiscovery本文確認・分類 | **1** |
+| 最終Research完了 | **12-05 13:00:00 JST** |
 | 最終Discovery完了 | **12-05 12:34:51 JST** |
 
 ### 最新Library-first run
 
-- Research: **12-05 07:45:00 JST** / worker — / run muse-20261205-research-a / 成果 **2件**
-  - evidence: .survey/import-inbox/results/research/2026-2611.20106-making-preemption-productive-in-long-output-llm-serving.json
+- Research: **12-05 13:00:00 JST** / worker — / run muse-20261205-cont1-w4 / 成果 **2件**
+  - evidence: .survey/import-inbox/results/research/2022-2211.04515-quantpipe-applying-adaptive-post-training-quantization-for-distributed-transformer-pipelines-in-dynamic-edge-environments.json
 - Discovery: **12-05 12:34:51 JST** / worker muse / run muse-20261205-cont1-research-postread-b01
   - 本文確認・分類 **1件** / accept **0件** / unrelated+borderline **1件**
   - evidence: .survey/import-inbox/results/discovery/discovery-20261205-1230-muse-cont1-postread.json
@@ -316,11 +316,11 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | 指標 | 件数 |
 |---|---:|
-| 成功result未照合のimmutable submission | **299** |
+| 成功result未照合のimmutable submission | **283** |
 | └ Research | **71** |
 | └ Audit | **2** |
 | └ Discovery | **143** |
-| └ Other/Unknown | **83** |
+| └ Other/Unknown | **67** |
 
 ### 厳格検証が未成立のcompleted job
 
