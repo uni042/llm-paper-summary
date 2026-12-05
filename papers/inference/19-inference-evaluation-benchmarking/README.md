@@ -1060,6 +1060,10 @@
   実装：✓ ・ リポジトリ内被引用：1  
   半構造化N:M疎性は、各M要素のうちN要素を残す制約を設ける。2:4、4:8、8:16、16:32はいずれも50%の要素をゼロ化するが、ブロックが大きいほど、どの要素を残すかの組合せが増える。したがって本研究は「半構造化活性疎性が現時点で実用上安全」と結論するより、将来ハードウェアの設計選択を促す精度とコストの基礎ベンチマークとして読むべきである。
 
+- **2025-08 · [TPLA: Tensor Parallel Latent Attention for Efficient Disaggregated Prefill and Decode Inference](2025-2508.15881-tpla-tensor-parallel-latent-attention-for-efficient-disaggregated-prefil.md)**  
+  実装：[✓](https://github.com/fxmeng/TransMLA) ・ リポジトリ内被引用：1  
+  TPLA（テンソル-Parallel Latent 注意機構）は、DeepSeek系列などで使われるMulti-Head Latent 注意機構（MLA）のKVキャッシュをGPUごとに複製する問題を解消するテンソル parallel（TP）方式である。
+
 - **2025-07 · [Characterizing State Space Model and Hybrid Language Model Performance with Long Context](2025-2507.12442-characterizing-state-space-model-and-hybrid-language-model-performance-w.md)**  
   実装：[✓](https://github.com/sapmitra/ssm-scope) ・ リポジトリ内被引用：1  
   近年はSSMと注意機構を組み合わせたHybridモデルも登場した。本論文は、RTX 4090（24GB）とJetson Orin Nano（8GB共有メモリ）を対象に、Transformer・SSM・Hybridの文脈長による性能逆転、メモリ上限、消費エネルギー、演算子別のボトルネックを計測したシステム特性評価である。
@@ -1179,10 +1183,6 @@
 - **2025-09 · [Accelerating RAG Systems: A Performance-Oriented Systematic Mapping](2025-d9e213765995-accelerating-rag-systems-a-performance-oriented-systematic-mapping.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   RAG高速化研究147件を性能志向のシステマティックマッピングで34件へ絞って分類し、焦点が検索精度からプリフィックス対応KV再利用やGPU加速などのサービング効率へ移る一方、評価指標の不統一と多言語対応の不足が残ることを示したサーベイ。
-
-- **2025-08 · [TPLA: Tensor Parallel Latent Attention for Efficient Disaggregated Prefill and Decode Inference](2025-2508.15881-tpla-tensor-parallel-latent-attention-for-efficient-disaggregated-prefil.md)**  
-  実装：[✓](https://github.com/fxmeng/TransMLA) ・ リポジトリ内被引用：0  
-  TPLA（テンソル-Parallel Latent 注意機構）は、DeepSeek系列などで使われるMulti-Head Latent 注意機構（MLA）のKVキャッシュをGPUごとに複製する問題を解消するテンソル parallel（TP）方式である。
 
 - **2025-08 · [Meta-Metrics and Best Practices for System-Level Inference Performance Benchmarking](2025-2508.10251-meta-metrics-and-best-practices-for-system-level-inference-performance-b.md)**  
   実装：[✓](https://github.com/IBM/fmwork) ・ リポジトリ内被引用：0  
