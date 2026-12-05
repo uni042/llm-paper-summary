@@ -1,7 +1,7 @@
 # Scheduled worker :00 worklist
 
 Worker: `scheduled-chat-00`  
-Generated: `2026-12-05T02:07:08+00:00`
+Generated: `2026-12-05T02:57:50+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -687,16 +687,16 @@ ready総数: **665** / 未claim総数: **665** / このworker向け: **222**
 | 438 | 14 | 1 | 1 | arXiv:2503.14917 | MASS: Mathematical Data Selection via Skill Graphs for Pretraining Large Language Models | 2025-03-18 | International Conference on Machine Learning | 4 | 1 | 正確な注意計算 / 入出力指向注意 / GPUカーネル最適化 / FlashAttention | [source](https://arxiv.org/abs/2503.14917) |
 | 439 | 14 | 1 | 1 | arXiv:2506.07154 | Syntactic Control of Language Models by Posterior Inference | 2025-06-08 | Annual Meeting of the Association for Computational Linguistics | 4 | 1 |  | [source](https://arxiv.org/abs/2506.07154) |
 | 440 | 14 | 1 | 1 | arXiv:2511.14868 | Hierarchical Token Prepending: Enhancing Information Flow in Decoder-based LLM Embeddings | 2025-11-18 | Annual Meeting of the Association for Computational Linguistics | 4 | 1 |  | [source](https://arxiv.org/abs/2511.14868) |
-| 441 | 13 | 1 | 1 | DOI:10.1109/MM.2020.3039835 | Distributed Deep Learning With GPU-FPGA Heterogeneous Computing | 2021-01-01 | IEEE Micro | 3 | 1 |  | [source](https://doi.org/10.1109/MM.2020.3039835) |
-| 442 | 13 | 1 | 1 | DOI:10.1109/TC.2024.3371794 | UniSched: A Unified Scheduler for Deep Learning Training Jobs With Different User Demands | 2024-06-01 | IEEE transactions on computers | 13 | 1 |  | [source](https://doi.org/10.1109/TC.2024.3371794) |
-| 443 | 13 | 1 | 1 | DOI:10.1145/3650200.3656593 | FASTEN: Fast GPU-accelerated Segmented Matrix Multiplication for Heterogenous Graph Neural Networks | 2024-05-30 | International Conference on Supercomputing | 3 | 1 |  | [source](https://doi.org/10.1145/3650200.3656593) |
-| 444 | 13 | 1 | 1 | DOI:10.52202/085713-1239 | Pinpointing Attention-Causal Communication in Language Models | 2025 | Neural Information Processing Systems | 3 | 1 | KV cache memory management / streaming inference / attention sinks / length extrapolation | [source](https://doi.org/10.52202/085713-1239) |
-| 445 | 13 | 1 | 1 | arXiv:2311.09615 | On Retrieval Augmentation and the Limitations of Language Model Training | 2023-11-16 | North American Chapter of the Association for Computational Linguistics | 3 | 1 |  | [source](https://arxiv.org/abs/2311.09615) |
-| 446 | 13 | 1 | 1 | arXiv:2405.15523 | The mosaic memory of large language models | 2024-05-24 | Nature Communications | 13 | 1 |  | [source](https://arxiv.org/abs/2405.15523) |
-| 447 | 13 | 1 | 1 | arXiv:2411.11266 | VersaTune: An Efficient Data Composition Framework for Training Multi-Capability LLMs | 2024-11-18 | Conference on Empirical Methods in Natural Language Processing | 3 | 1 |  | [source](https://arxiv.org/abs/2411.11266) |
-| 448 | 13 | 1 | 1 | arXiv:2507.03336 | Disambiguation-Centric Finetuning Makes Enterprise Tool-Calling LLMs More Realistic and Less Risky | 2025-07-04 | Annual Meeting of the Association for Computational Linguistics | 3 | 1 | 大規模モデル学習／分散学習メモリ最適化／DeepSpeed | [source](https://arxiv.org/abs/2507.03336) |
-| 449 | 13 | 1 | 1 | arXiv:2508.11733 | SafeSieve: From Heuristics to Experience in Progressive Pruning for LLM-based Multi-Agent Communication | 2025-08-15 | AAAI Conference on Artificial Intelligence | 13 | 1 |  | [source](https://arxiv.org/abs/2508.11733) |
-| 450 | 12 | 1 | 1 | DOI:10.1038/s41467-025-63794-4 | Demonstration of transformer-based ALBERT model on a 14nm analog AI inference chip | 2025-09-30 | Nature Communications | 12 | 1 |  | [source](https://doi.org/10.1038/s41467-025-63794-4) |
+| 441 | 13 | 1 | 1 | DOI:10.1109/DAC63849.2025.11133077 | 3D-CIMlet: A Chiplet Co-Design Framework for Heterogeneous In-Memory Acceleration of Edge LLM Inference and Continual Learning | 2025-06-22 | Design Automation Conference | 13 | 1 |  | [source](https://doi.org/10.1109/DAC63849.2025.11133077) |
+| 442 | 13 | 1 | 1 | DOI:10.1109/TC.2022.3214151 | Eidetic: An In-Memory Matrix Multiplication Accelerator for Neural Networks | 2023-06-01 | IEEE transactions on computers | 13 | 1 |  | [source](https://doi.org/10.1109/TC.2022.3214151) |
+| 443 | 13 | 1 | 1 | DOI:10.1145/3516807.3516820 | EOP: efficient operator partition for deep learning inference over edge servers | 2022-02-25 | International Conference on Virtual Execution Environments | 13 | 1 |  | [source](https://doi.org/10.1145/3516807.3516820) |
+| 444 | 13 | 1 | 1 | DOI:10.48550/arXiv.2401.00280 | Advancing TTP Analysis: Harnessing the Power of Encoder-Only and Decoder-Only Language Models with Retrieval Augmented Generation | 2023-12-30 | arXiv.org | 13 | 1 |  | [source](https://doi.org/10.48550/arXiv.2401.00280) |
+| 445 | 13 | 1 | 1 | arXiv:2211.10280 | TensAIR: Real-Time Training of Neural Networks from Data-streams | 2022-11-18 | International Conference on Machine Learning and Soft Computing | 3 | 1 |  | [source](https://arxiv.org/abs/2211.10280) |
+| 446 | 13 | 1 | 1 | arXiv:2402.15337 | Ranking Entities along Conceptual Space Dimensions with LLMs: An Analysis of Fine-Tuning Strategies | 2024-02-23 | Annual Meeting of the Association for Computational Linguistics | 3 | 1 |  | [source](https://arxiv.org/abs/2402.15337) |
+| 447 | 13 | 1 | 1 | arXiv:2409.17564 | General Compression Framework for Efficient Transformer Object Tracking | 2024-09-25 | IEEE International Conference on Computer Vision | 13 | 1 |  | [source](https://arxiv.org/abs/2409.17564) |
+| 448 | 13 | 1 | 1 | arXiv:2503.08796 | Robust Multi-Objective Controlled Decoding of Large Language Models | 2025-03-11 | arXiv.org | 13 | 1 |  | [source](https://arxiv.org/abs/2503.08796) |
+| 449 | 13 | 1 | 1 | arXiv:2508.11281 | ToxiFrench: Benchmarking and Enhancing Language Models via CoT Fine-Tuning for French Toxicity Detection | 2025-08-15 | Annual Meeting of the Association for Computational Linguistics | 3 | 1 |  | [source](https://arxiv.org/abs/2508.11281) |
+| 450 | 13 | 1 | 1 | arXiv:2510.14242 | Flip-Flop Consistency: Unsupervised Training for Robustness to Prompt Perturbations in LLMs | 2025-10-16 | Annual Meeting of the Association for Computational Linguistics | 3 | 1 | PyTorch 2 torch.compileの設計と評価を報告する論文。 | [source](https://arxiv.org/abs/2510.14242) |
 | 451 | 12 | 1 | 1 | DOI:10.1109/TITS.2024.3457815 | A Mixed-Precision Transformer Accelerator With Vector Tiling Systolic Array for License Plate Recognition in Unconstrained Scenarios | 2024-12-01 | IEEE transactions on intelligent transportation systems (Print) | 12 | 1 |  | [source](https://doi.org/10.1109/TITS.2024.3457815) |
 | 452 | 12 | 1 | 1 | DOI:10.3390/a16090398 | Variable Scale Pruning for Transformer Model Compression in End-to-End Speech Recognition | 2023-08-23 | Algorithms | 12 | 1 |  | [source](https://doi.org/10.3390/a16090398) |
 | 453 | 12 | 1 | 1 | DOI:10.52202/085713-5157 | Adaptive Fission: Post-training Encoding for Low-latency Spike Neural Networks | 2025 | Neural Information Processing Systems | 2 | 1 |  | [source](https://doi.org/10.52202/085713-5157) |

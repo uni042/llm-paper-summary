@@ -1,7 +1,7 @@
 # Scheduled worker :30 worklist
 
 Worker: `scheduled-chat-30`  
-Generated: `2026-12-05T02:07:09+00:00`
+Generated: `2026-12-05T02:57:50+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -687,15 +687,15 @@ ready総数: **665** / 未claim総数: **665** / このworker向け: **222**
 | 438 | 14 | 1 | 1 | arXiv:2504.08809 | Decoupling Contrastive Decoding: Robust Hallucination Mitigation in Multimodal Large Language Models | 2025-04-09 | Neural Information Processing Systems | 4 | 1 |  | [source](https://arxiv.org/abs/2504.08809) |
 | 439 | 14 | 1 | 1 | arXiv:2509.13514 | AQUA-LLM: Evaluating Accuracy, Quantization, and Adversarial Robustness Trade-offs in LLMs for Cybersecurity Question Answering | 2025-09-16 | International Conference on Machine Learning and Applications | 4 | 1 |  | [source](https://arxiv.org/abs/2509.13514) |
 | 440 | 13 | 1 | 1 | DOI:10.1002/cpe.7589 | Cross‐domain sentiment classification using decoding‐enhanced bidirectional encoder representations from transformers with disentangled attention | 2022-12-29 | Concurrency and Computation | 13 | 1 |  | [source](https://doi.org/10.1002/cpe.7589) |
-| 441 | 13 | 1 | 1 | DOI:10.1109/SLT54892.2023.10023442 | Transformer-Based Lip-Reading with Regularized Dropout and Relaxed Attention | 2023-01-09 | Spoken Language Technology Workshop | 13 | 1 |  | [source](https://doi.org/10.1109/SLT54892.2023.10023442) |
-| 442 | 13 | 1 | 1 | DOI:10.1109/TCE.2024.3414319 | Detecting Sequential Deepfake Manipulation via Spectral Transformer With Pyramid Attention in Consumer IoT | 2025-05-01 | IEEE transactions on consumer electronics | 13 | 1 |  | [source](https://doi.org/10.1109/TCE.2024.3414319) |
-| 443 | 13 | 1 | 1 | DOI:10.1145/3663760 | Multi-Hop Multi-View Memory Transformer for Session-Based Recommendation | 2024-05-08 | ACM Trans. Inf. Syst. | 13 | 1 |  | [source](https://doi.org/10.1145/3663760) |
-| 444 | 13 | 1 | 1 | DOI:10.7717/peerj-cs.2146 | MCV-UNet: a modified convolution & transformer hybrid encoder-decoder network with multi-scale information fusion for ultrasound image semantic segmentation | 2024-06-24 | PeerJ Computer Science | 13 | 1 |  | [source](https://doi.org/10.7717/peerj-cs.2146) |
-| 445 | 13 | 1 | 1 | arXiv:2312.02364 | Class-Discriminative Attention Maps for Vision Transformers | 2023-12-04 | Trans. Mach. Learn. Res. | 13 | 1 |  | [source](https://arxiv.org/abs/2312.02364) |
-| 446 | 13 | 1 | 1 | arXiv:2407.10756 | GTPT: Group-based Token Pruning Transformer for Efficient Human Pose Estimation | 2024-07-15 | European Conference on Computer Vision | 13 | 1 | 注意カーネル最適化 / 入出力認識アルゴリズム / 長文脈 / GPUメモリ階層 | [source](https://arxiv.org/abs/2407.10756) |
-| 447 | 13 | 1 | 1 | arXiv:2502.16433 | Sequence-level Large Language Model Training with Contrastive Preference Optimization | 2025-02-23 | North American Chapter of the Association for Computational Linguistics | 3 | 1 | 投機的デコード / 分布保存型デコード高速化 | [source](https://arxiv.org/abs/2502.16433) |
-| 448 | 13 | 1 | 1 | arXiv:2507.03668 | TRACE: Training and Inference-Time Interpretability Analysis for Language Models | 2025-07-04 | Conference on Empirical Methods in Natural Language Processing | 3 | 1 |  | [source](https://arxiv.org/abs/2507.03668) |
-| 449 | 13 | 1 | 1 | arXiv:2510.02370 | How Training Data Shapes the Use of Parametric and In-Context Knowledge in Language Models | 2025-09-29 | Annual Meeting of the Association for Computational Linguistics | 3 | 1 |  | [source](https://arxiv.org/abs/2510.02370) |
+| 441 | 13 | 1 | 1 | DOI:10.1109/MM.2020.3039835 | Distributed Deep Learning With GPU-FPGA Heterogeneous Computing | 2021-01-01 | IEEE Micro | 3 | 1 |  | [source](https://doi.org/10.1109/MM.2020.3039835) |
+| 442 | 13 | 1 | 1 | DOI:10.1109/TC.2024.3371794 | UniSched: A Unified Scheduler for Deep Learning Training Jobs With Different User Demands | 2024-06-01 | IEEE transactions on computers | 13 | 1 |  | [source](https://doi.org/10.1109/TC.2024.3371794) |
+| 443 | 13 | 1 | 1 | DOI:10.1145/3650200.3656593 | FASTEN: Fast GPU-accelerated Segmented Matrix Multiplication for Heterogenous Graph Neural Networks | 2024-05-30 | International Conference on Supercomputing | 3 | 1 |  | [source](https://doi.org/10.1145/3650200.3656593) |
+| 444 | 13 | 1 | 1 | DOI:10.52202/085713-1239 | Pinpointing Attention-Causal Communication in Language Models | 2025 | Neural Information Processing Systems | 3 | 1 | KV cache memory management / streaming inference / attention sinks / length extrapolation | [source](https://doi.org/10.52202/085713-1239) |
+| 445 | 13 | 1 | 1 | arXiv:2311.09615 | On Retrieval Augmentation and the Limitations of Language Model Training | 2023-11-16 | North American Chapter of the Association for Computational Linguistics | 3 | 1 |  | [source](https://arxiv.org/abs/2311.09615) |
+| 446 | 13 | 1 | 1 | arXiv:2405.15523 | The mosaic memory of large language models | 2024-05-24 | Nature Communications | 13 | 1 |  | [source](https://arxiv.org/abs/2405.15523) |
+| 447 | 13 | 1 | 1 | arXiv:2411.11266 | VersaTune: An Efficient Data Composition Framework for Training Multi-Capability LLMs | 2024-11-18 | Conference on Empirical Methods in Natural Language Processing | 3 | 1 |  | [source](https://arxiv.org/abs/2411.11266) |
+| 448 | 13 | 1 | 1 | arXiv:2507.03336 | Disambiguation-Centric Finetuning Makes Enterprise Tool-Calling LLMs More Realistic and Less Risky | 2025-07-04 | Annual Meeting of the Association for Computational Linguistics | 3 | 1 | 大規模モデル学習／分散学習メモリ最適化／DeepSpeed | [source](https://arxiv.org/abs/2507.03336) |
+| 449 | 13 | 1 | 1 | arXiv:2508.11733 | SafeSieve: From Heuristics to Experience in Progressive Pruning for LLM-based Multi-Agent Communication | 2025-08-15 | AAAI Conference on Artificial Intelligence | 13 | 1 |  | [source](https://arxiv.org/abs/2508.11733) |
 | 450 | 12 | 1 | 1 | DOI:10.1109/FAS-W.2019.00050 | Efficient Large-Scale Deep Learning Framework for Heterogeneous Multi-GPU Cluster | 2019-06-01 | 2019 IEEE 4th International Workshops on Foundations and Applications of Self* Systems (FAS*W) | 12 | 1 |  | [source](https://doi.org/10.1109/FAS-W.2019.00050) |
 | 451 | 12 | 1 | 1 | DOI:10.18653/v1/2025.emnlp-main.1295 | Refining Attention for Explainable and Noise-Robust Fact-Checking with Transformers | 2025 | Conference on Empirical Methods in Natural Language Processing | 2 | 1 |  | [source](https://doi.org/10.18653/v1/2025.emnlp-main.1295) |
 | 452 | 12 | 1 | 1 | DOI:10.3390/app15063011 | Prediction of Lithium Battery Voltage and State of Charge Using Multi-Head Attention BiLSTM Neural Network | 2025-03-11 | Applied Sciences | 12 | 1 |  | [source](https://doi.org/10.3390/app15063011) |
