@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（349本）
+## 自動生成の論文一覧（352本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -746,6 +746,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   道具呼出しごとの厳密な正しさを予測する較正済みDistilBERT分類器で、予算内で最も安い正解見込みモデルを選び不可能な要求は棄却することで、単一最良モデルより59パーセント安く高い正解率を出すエージェント向けモデルルーター。
 
+- **2026-05 · [On Stable Long-Form Generation: Benchmarking and Mitigating Length Volatility](2026-2605.01357-on-stable-long-form-generation-benchmarking-and-mitigating-length-volati.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  同じ指示でも出力長がばらつく長文生成の揮発性を、章立てベンチマークVOLTBenchで定量化し、制約への注意の崩壊・不安定という内部パターンを特定したうえで、節境界でのタイトル語ブーストと終了トークン抑制を組み合わせた学習不要のデコード時介入GLoBoで、平均出力長と長さの安定性を大きく改善した研究。
+
 - **2026-05 · [MindFusion: Communication-Efficient Mobile-Cloud Orchestration for MLLMs](2026-43a5561dce36-mindfusion-communication-efficient-mobile-cloud-orchestration-for-mllms.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   生データを端末に残すモバイルとクラウドの分割実行で、デコードをクラウド内に閉じさせる近道と画像特徴だけの8分の1圧縮により、最初のトークンまでの遅延を87パーセント減らしデコードを最大25倍速くしながら転送量を70パーセント以上削る方式。
@@ -966,6 +970,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   視覚トークンを256個から64個へ圧縮し、圧縮前の視覚情報をテキストトークンへ融合して損失を補うことで、同規模モデルより約3倍高速に動作しながら11ベンチマーク中9件で最高スコアを取る2B級エッジ向け視覚言語モデルを構築した研究。
 
+- **2026-01 · [AC^2-VLA: Action-Context-Aware Adaptive Computation in Vision-Language-Action Models for Efficient Robotic Manipulation](2026-2601.19634-ac-2-vla-action-context-aware-adaptive-computation-in-vision-language-ac.md)**  
+  実装：[✓](https://github.com/SunnyYWD/AC-2-VLA) ・ リポジトリ内被引用：0  
+  前ステップの行動を主信号とする行動事前条件から、認知キャッシュの再利用・視覚トークンの枝刈り・層スキップの三つのゲートを一つのルーターで同時に出し、行動誘導自己蒸留で密な方策の振る舞いを保つことで、視覚言語行動モデルの推論をFLOPs 29.4%・実測1.79倍まで軽くしながら成功率を維持した適応計算の方式。
+
 ### 2年前（2025-01〜2025-12）
 
 - **2025-03 · [Stop Overthinking: A Survey on Efficient Reasoning for Large Language Models](2025-2503.16419-stop-overthinking-a-survey-on-efficient-reasoning-for-large-language-mod.md)**  
@@ -985,7 +993,7 @@
   4か月・12モデル・35.4億要求の本番記録から、到着率、バースト、入力・出力長、画像・音声・動画、推論過程の分布を分析する。顧客ごとの比較的安定した特性と時間変動する到着率を合成し、現実的な推論ベンチマークを作る。
 
 - **2025-02 · [KernelBench: Can LLMs Write Efficient GPU Kernels?](2025-2502.10517-kernelbench-can-llms-write-efficient-gpu-kernels.md)**  
-  実装：[✓](https://github.com/ScalingIntelligence/KernelBench) ・ リポジトリ内被引用：30  
+  実装：[✓](https://github.com/ScalingIntelligence/KernelBench) ・ リポジトリ内被引用：31  
   一般的なプログラム合成では単体試験に通ることを重視するが、GPUカーネルの実用性は入力形状、メモリ階層、並列実行、命令セットに左右される。正しくても遅い実装を成功とみなさないことが設計の中心にある。例えばDeepSeek-R1の fast1 は単一演算12%、複合演算36%、モデル全体2%である。
 
 - **2025-04 · [Energy Considerations of Large Language Model Inference and Efficiency Optimizations](2025-2504.17674-energy-considerations-of-large-language-model-inference-and-efficiency-o.md)**  
@@ -1373,6 +1381,10 @@
 - **2024-04 · [Softmax Attention with Constant Cost per Token](2024-2404.05843-softmax-attention-with-constant-cost-per-token.md)**  
   実装：[✓](https://github.com/glassroom/heinsen_attention) ・ リポジトリ内被引用：0  
   クエリとキーの類似度を指数の内積の対数へ変えて注意を線形化し、固定サイズの隠れ状態の更新だけでトークンあたり定数費用の注意を実現する方式。
+
+- **2024-02 · [Revisiting Zeroth-Order Optimization for Memory-Efficient LLM Fine-Tuning: A Benchmark](2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md)**  
+  実装：[✓](https://github.com/ZO-Bench/ZO-LLM) ・ リポジトリ内被引用：0  
+  損失値の差分だけで勾配を推定し逆伝播を不要にするゼロ次最適化について、5種の方式と前方勾配を5モデル系統・複数タスク・5調整方式で初めて体系比較し、単純な方式ほどメモリが小さいこと、タスク整列と前方勾配の重要性、ブロック単位降下などの改良の効果を明らかにしたベンチマーク研究。
 
 ### 4年前（2023-01〜2023-12）
 

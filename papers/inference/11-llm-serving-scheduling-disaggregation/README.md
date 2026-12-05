@@ -3,7 +3,7 @@
 複数requestを複数GPU / nodeで処理するLLM servingについて、request順、batch、prefill / decodeのGPU配分、KV再利用・転送、request移動などを調整し、latencyとresource効率を改善する研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（740本）
+## 自動生成の論文一覧（741本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/11-llm-serving-scheduling-disaggregation/)
 
@@ -1666,6 +1666,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   量子化、品質ゲート、SLO認定つき性能測定、ベイズ調整を1本の分散パイプラインへ自動化した企業向けLLM最適化基盤。GPU当たり最大2.87倍のスループットと、専門家工数の大幅削減を実運用で示す。
 
+- **2026-01 · [A BERTology View of LLM Orchestrations: Token- and Layer-Selective Probes for Efficient Single-Pass Classification](2026-2601.13288-a-bertology-view-of-llm-orchestrations-token-and-layer-selective-probes-.md)**  
+  実装：[✓](https://github.com/gmeyoyan/LLM-Probing-Classifiers) ・ リポジトリ内被引用：0  
+  別ガードモデルを呼ばず、凍結したサービングモデルの全層・全トークンの隠れ状態を2段階で学習的に集約する軽いプローブで、生成と同じ順伝播の中で安全性や感情の分類まで済ませる再利用方式。
+
 ### 2年前（2025-01〜2025-12）
 
 - **2025-11 · [Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving](2024-2407.00079-mooncake-kvcache-centric-disaggregated-architecture.md)**  
@@ -2762,13 +2766,13 @@
   実装：[✓](https://github.com/inferflow/inferflow) ・ リポジトリ内被引用：3  
   Inferflowは、言語モデルの構造が頻繁に変化する状況で、モデルごとに推論エンジンのソースコードを書き足す負担を減らすことを主目的とした推論基盤である。この拡張性に加え、低ビット量子化と複数GPU分割による実行効率を追求する。
 
+- **2024-12 · [Centaur: Bridging the Impossible Trinity of Privacy, Efficiency, and Performance in Privacy-Preserving Transformer Inference](2024-2412.10652-centaur-bridging-the-impossible-trinity-of-privacy-efficiency-and-perfor.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  モデルパラメータはランダム置換、推論データは秘密分散で守る使い分けにより、精度を平文と同等に保ちながら既存の秘密保持Transformer推論を5.0倍から30.4倍高速化し、再構成攻撃への耐性も示すハイブリッド方式。
+
 - **2024-06 · [ME-Switch: A Memory-Efficient Expert Switching Framework for Large Language Models](2024-2406.09041-me-switch-a-memory-efficient-expert-switching-framework-for-large-langua.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   基盤モデル1つと、顕著チャネルだけ全精度で残す混合精度圧縮した差分重みで多数の専門モデルを切り替え提供する枠組み。領域分類ルーターが質問に合う専門モデルを自動選択する。
-
-- **2024-12 · [Centaur: Bridging the Impossible Trinity of Privacy, Efficiency, and Performance in Privacy-Preserving Transformer Inference](2024-2412.10652-centaur-bridging-the-impossible-trinity-of-privacy-efficiency-and-perfor.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  モデルパラメータはランダム置換、推論データは秘密分散で守る使い分けにより、精度を平文と同等に保ちながら既存の秘密保持Transformer推論を5.0倍から30.4倍高速化し、再構成攻撃への耐性も示すハイブリッド方式。
 
 - **2024-09 · [GLITCHES: GPU-FPGA LLM Inference Through a Collaborative Heterogeneous System](2024-f2a8773c290e-glitches-gpu-fpga-llm-inference-through-a-collaborative-heterogeneous-sy.md)**  
   実装：✓ ・ リポジトリ内被引用：1  

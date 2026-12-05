@@ -23,7 +23,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - [06-moe-quantization-compression](../06-moe-quantization-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（407本）
+## 自動生成の論文一覧（408本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/09-kernel-runtime-compilation/)
 
@@ -1014,6 +1014,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：✓ ・ リポジトリ内被引用：0  
   LatencyPrismは、本番の大規模言語モデル（LLM）推論で、ユーザーの体感品質に影響する遅延の一時的な増大を、サービスを止めずに検知し、原因の切り分けに必要な実行情報を取得するシステムである。
 
+- **2026-01 · [AscendKernelGen: A Systematic Study of LLM-Based Kernel Generation for Neural Processing Units](2026-2601.07160-ascendkernelgen-a-systematic-study-of-llm-based-kernel-generation-for-ne.md)**  
+  実装：[✓](https://github.com/weich97/NPUKernelBench) ・ リポジトリ内被引用：0  
+  実在カーネルの推論過程を教師データ化し、実行失敗を訂正教師へ戻す2段学習で、汎用モデルでは実行成功率ほぼ0%だったAscend NPU向けカーネル生成を、レベル2でコンパイル95.5%・実行64.3%（Pass@10）まで引き上げた生成・評価一体の研究。
+
 - **2026-01 · [A Survey of Quantization in LLM: Unlocking Potential Hardware Efficiency](2026-740889701e27-a-survey-of-quantization-in-llm-unlocking-potential-hardware-efficiency.md)**  
   実装：[✓](https://github.com/Qcompiler/llm_bench) ・ リポジトリ内被引用：0  
   LLM量子化を事前学習・微調整・推論の三段階と対象部位で体系化し、数学的基礎、外れ値対策、KVキャッシュ量子化、カーネル生成までを整理したサーベイで、混合精度が低ビットでも精度を保つ鍵だと示す。
@@ -1565,7 +1569,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 ### 4年前（2023-01〜2023-12）
 
 - **2023-07 · [FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning](2023-2307.08691-flashattention-2.md)**  
-  実装：[✓](https://github.com/Dao-AILab/flash-attention) ・ リポジトリ内被引用：718  
+  実装：[✓](https://github.com/Dao-AILab/flash-attention) ・ リポジトリ内被引用：719  
   初代FlashAttentionのオンライン・ソフトマックスとタイル分割を保ちつつ、行列積以外の演算とブロック・ワープ間の仕事分割を再設計し、A100で理論演算性能の最大73%と初代比約2倍の高速化を達成する。
 
 - **2023-10 · [Deja Vu: Contextual Sparsity for Efficient LLMs at Inference Time](2023-2310.17157-deja-vu-contextual-sparsity-for-efficient-llms-at-inference-time.md)**  

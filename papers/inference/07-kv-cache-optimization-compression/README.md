@@ -16,7 +16,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 方向は異なるが、いずれも**KV cacheがdecode時のmemory容量やmemory bandwidthのボトルネックになることを直接緩和する**研究として扱う。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（764本）
+## 自動生成の論文一覧（765本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/07-kv-cache-optimization-compression/)
 
@@ -2146,6 +2146,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2026-02 · [Hierarchical Adaptive Eviction for KV Cache Management in Multimodal Language Models](2026-2602.02197-hierarchical-adaptive-eviction-for-kv-cache-management-in-multimodal-lan.md)**  
   実装：[✓](https://github.com/maxindian/HAE_for_VLMs) ・ リポジトリ内被引用：0  
   視覚と言語を同じ自己注意機構で処理するマルチモーダル大規模言語モデルでは、画像から展開された視覚トークンが大量の鍵・値キャッシュ（KVキャッシュ）を消費する。
+
+- **2026-02 · [Efficient Long-Horizon Vision-Language-Action Models via Static-Dynamic Disentanglement](2026-2602.03983-efficient-long-horizon-vision-language-action-models-via-static-dynamic-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  画像トークンを多段階の静的トークンと動的トークンへ分離し、静的側は文脈に1部だけ置いてキャッシュも再利用することで、長い履歴を取り込みながら視覚言語行動モデルの推論を約2倍速くする方式。
 
 - **2026-02 · [Attn-GS: Attention-Guided Context Compression for Efficient Personalized LLMs](2026-2602.07778-attn-gs-attention-guided-context-compression-for-efficient-personalized-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

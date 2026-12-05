@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（989本）
+## 自動生成の論文一覧（991本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -1718,6 +1718,10 @@
   実装：[✓](https://github.com/Tasmay-Tibrewal/Memory) ・ リポジトリ内被引用：0  
   Mixture of Chapters（MoC）は、言語モデルが事前学習で獲得する知識を、通常の重みとは別の学習可能な潜在記憶として保持し、入力に必要な部分だけを交差注意（cross-注意機構）で取り出す設計である。元のmain原稿にあった主要な正負両方の結果を維持し、計算量の内訳、選択単位、実施済み実験と将来計画の区別を明確化した。
 
+- **2026-03 · [Memori: A Persistent Memory Layer for Efficient, Context-Aware LLM Agents](2026-2603.19935-memori-a-persistent-memory-layer-for-efficient-context-aware-llm-agents.md)**  
+  実装：[✓](https://github.com/MemoriLabs/Memori) ・ リポジトリ内被引用：0  
+  対話を意味トリプルと会話要約の二層へ変換して保存し、必要な事実だけを絞って取り出す永続メモリ層で、全履歴投入の約5%のトークン量でLoCoMo正解率81.95%を達成した研究。
+
 - **2026-03 · [MemBoost: A Memory-Boosted Framework for Cost-Aware LLM Inference](2026-2603.26557-memboost-a-memory-boosted-framework-for-cost-aware-llm-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   過去の回答を意味検索で再利用し、不足時だけ大規模モデルへ委ねて、その回答をメモリへ書き戻す三層の提供枠組みで、繰り返しの多い模擬負荷で小さいモデルでもオラクル並み以上の正解率を保ちながら高価な呼び出しを減らす。
@@ -1797,6 +1801,10 @@
 - **2026-03 · [Adapting Methods for Domain-Specific Japanese Small LMs: Scale, Architecture, and Quantization](2026-2603.18037-adapting-methods-for-domain-specific-japanese-small-lms-scale-architectu.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   日本語の専門分野向け小規模モデルの適応を、訓練規模の最適点、土台モデルの選択、適応後の量子化の安全性の三段階で検証し、最適規模は4千件、日本語の継続事前学習が決定的に効き、量子化の可否は注意の構造で決まることを示した。
+
+- **2026-02 · [Your Inference Request Will Become a Black Box: Confidential Inference for Cloud-based Large Language Models](2026-2603.00196-your-inference-request-will-become-a-black-box-confidential-inference-fo.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  重みを使う計算だけをクラウドGPUへ残し、重み不要な処理とKVキャッシュを機密仮想マシン内に置く分割と、可逆な加算マスクの外注方式で、出力ビット同一のままトークン復元精度を97.5%超から平均1.34%へ下げた機密推論の研究。
 
 - **2026-02 · [Unlocking Edge Fine-Tuning: A Sample-Efficient Language-Empowered Split Fine-Tuning Framework](2026-e0f5024d7632-unlocking-edge-fine-tuning-a-sample-efficient-language-empowered-split-f.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -3306,6 +3314,10 @@
   実装：✓ ・ リポジトリ内被引用：3  
   Platoは、長い回答を1トークンずつ逐次生成する代わりに、質問を意味的な小課題（node）へ分割し、その間の依存関係を有向非巡回グラフ（DAG）として表現することで、依存しない部分を並列生成するLLM推論システムである。
 
+- **2024-01 · [With Greater Text Comes Greater Necessity: Inference-Time Training Helps Long Text Generation](2024-2401.11504-with-greater-text-comes-greater-necessity-inference-time-training-helps-.md)**  
+  実装：[✓](https://github.com/TemporaryLoRA/Temp-LoRA) ・ リポジトリ内被引用：3  
+  本論文が扱うのは、数十万トークン規模の小説生成や長編翻訳を、短い注意窓しか持たない言語モデルで継続するときに発生する「古い情報の消失」と「長い鍵・値キャッシュ（KVキャッシュ）の費用」の両立問題である。近い文脈は通常の注意機構で直接読み、古い情報は一時的に変化した重みを介して利用する。
+
 - **2024-10 · [Scaling Laws for Mixed Quantization](2024-2410.06722-scaling-laws-for-mixed-quantization.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   低bitのLLM推論では、すべての重みや活性を同じ低精度へ変換するより、精度低下に敏感な部分を高精度で残す混合量子化が有効になる場合がある。
@@ -3321,10 +3333,6 @@
 - **2024-06 · [Recurrent Context Compression: Efficiently Expanding the Context Window of LLM](2024-2406.06110-recurrent-context-compression-efficiently-expanding-the-context-window-o.md)**  
   実装：[✓](https://github.com/WUHU-G/RCC_Transformer) ・ リポジトリ内被引用：2  
   通常のTransformerは、学習時の文脈窓を超えると品質が落ちやすいという別の問題もある。Recurrent Context Compression（RCC）は、長文を短い区間へ分割し、各区間の情報を少数の隠れベクトルへ圧縮して復号器に渡す方式である。主張する32倍圧縮時のBLEU-4約0.95は、特定の短文再構成タスクでの値である。
-
-- **2024-01 · [With Greater Text Comes Greater Necessity: Inference-Time Training Helps Long Text Generation](2024-2401.11504-with-greater-text-comes-greater-necessity-inference-time-training-helps-.md)**  
-  実装：[✓](https://github.com/TemporaryLoRA/Temp-LoRA) ・ リポジトリ内被引用：2  
-  本論文が扱うのは、数十万トークン規模の小説生成や長編翻訳を、短い注意窓しか持たない言語モデルで継続するときに発生する「古い情報の消失」と「長い鍵・値キャッシュ（KVキャッシュ）の費用」の両立問題である。近い文脈は通常の注意機構で直接読み、古い情報は一時的に変化した重みを介して利用する。
 
 - **2024-11 · [MemoryFormer: Minimize Transformer Computation by Removing Fully-Connected Layers](2024-2411.12992-memoryformer-minimize-transformer-computation-by-removing-fully-connecte.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
