@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-12-06 07:28:44 JST**
+> 自動生成: **2026-12-06 07:38:35 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -11,11 +11,11 @@
 
 | 指標 | 現在値 |
 |---|---:|
-| 収録候補論文数 | **2319** |
-| 未claim Research job | **2319** |
-| 直近24hのResearch処理完了 | **55** |
-| 最終Research処理完了 | **12-06 02:55:00 JST** |
-| 最終Discovery探索完了 | **12-06 07:25:55 JST** |
+| 収録候補論文数 | **2311** |
+| 未claim Research job | **2311** |
+| 直近24hのResearch処理完了 | **59** |
+| 最終Research処理完了 | **12-06 07:35:00 JST** |
+| 最終Discovery探索完了 | **12-06 07:29:49 JST** |
 | 整合性異常 | **0** |
 
 ## 16KB未満論文サマリーの再監査
@@ -41,9 +41,9 @@
 
 | 指標 | 件数 |
 |---|---:|
-| canonical_id確認済みの一意な候補論文 | **2319** |
+| canonical_id確認済みの一意な候補論文 | **2311** |
 | canonical_idなしの候補Research job | **0** |
-| 非終端Research job合計 | **2319** |
+| 非終端Research job合計 | **2311** |
 
 `canonical_id` がないjobは同一論文か別論文かを直接証明できないため、候補論文数へ推定加算しません。
 
@@ -51,45 +51,45 @@
 
 | 指標 | 件数 |
 |---|---:|
-| 探索候補総数 | **157614** |
+| 探索候補総数 | **157886** |
 | 処理済み | **46065** |
-| 未処理Discovery候補 | **111549** |
-| 収録済み | **6112** |
-| Research / Audit候補へ昇格済み | **628** |
+| 未処理Discovery候補 | **111821** |
+| 収録済み | **6120** |
+| Research / Audit候補へ昇格済み | **619** |
 | 無関係として除外 | **26608** |
-| 微妙として除外 | **12717** |
+| 微妙として除外 | **12718** |
 
 ### 探索候補の事前フィルタリング（可逆）
 
 | 判定段階 | 件数 |
 |---|---:|
-| 未処理候補（フィルタ前） | **111549** |
-| 機械規則による暫定隔離 | **2227** |
-| 拡張機械規則による追加隔離 | **1437** |
-| 機械規則通過後 | **107885** |
-| 系統内前方引用スコアによる選抜保留 | **26971** |
-| 暫定隔離合計 | **30635** |
-| **読解可能候補（隔離後）** | **80914** |
-| 前方引用が同一系統で2本以上の候補 | **413** |
+| 未処理候補（フィルタ前） | **111821** |
+| 機械規則による暫定隔離 | **2229** |
+| 拡張機械規則による追加隔離 | **1439** |
+| 機械規則通過後 | **108153** |
+| 系統内前方引用スコアによる選抜保留 | **27038** |
+| 暫定隔離合計 | **30706** |
+| **読解可能候補（隔離後）** | **81115** |
+| 前方引用が同一系統で2本以上の候補 | **441** |
 | 前方引用が同一系統で3本以上の候補 | **78** |
 
 - 選抜順: **同一系統の前方引用本数（最多系統）→系統内引用合計→技術的関連語→従来の優先度**。
-- 可逆選抜: **quarantine** / 機械規則通過候補から **75.0%** / 目標 **80914件**（監査復活枠なし）。
+- 可逆選抜: **quarantine** / 機械規則通過候補から **75.0%** / 目標 **81115件**（監査復活枠なし）。
 
 ### 拡張規則の判定と適用状況
 
 - 拡張規則モード: **quarantine**
-- 拡張規則に一致した候補: **1437件**（基本規則との重複を除去）
-- 実際の追加隔離: **1437件**
-- 分野別内訳: **{'expanded_domain:clinical_applications': 111, 'expanded_domain:content_moderation': 26, 'expanded_domain:educational_legal_applications': 26, 'expanded_domain:environmental_applications': 9, 'expanded_domain:financial_applications': 63, 'expanded_domain:geoscience_applications': 59, 'expanded_domain:materials_applications': 33, 'expanded_domain:vision_applications': 1110}**
+- 拡張規則に一致した候補: **1439件**（基本規則との重複を除去）
+- 実際の追加隔離: **1439件**
+- 分野別内訳: **{'expanded_domain:clinical_applications': 111, 'expanded_domain:content_moderation': 26, 'expanded_domain:educational_legal_applications': 26, 'expanded_domain:environmental_applications': 9, 'expanded_domain:financial_applications': 63, 'expanded_domain:geoscience_applications': 59, 'expanded_domain:materials_applications': 33, 'expanded_domain:vision_applications': 1112}**
 - 拡張規則がshadowの場合は件数だけを測定し隔離には含めない。quarantineの場合は上記の隔離合計へ算入する。一次論文・候補台帳は削除せず、隔離候補の自動監査再投入は行わない。
 
 - モード: 規則 **quarantine** / 教師あり分類器は撤去済み。
 - 全数との差は暫定隔離数。元候補・引用プール・relevance判定台帳は削除せず、現在の候補identityから再計算する。
 
 - 消化率: **29.2%**
-- 現在の生在庫: 後方references **65307件** / 前方引用 **48183件**。後方候補を優先し、前方プールは後方プールに存在する同一identityを保持しません。
-- 前方・後方を統合してidentity重複を除いた未処理面は **112656件**。そこから既にResearch / Audit候補へ昇格したidentityを除いた値が上表の未処理Discovery候補です。
+- 現在の生在庫: 後方references **65321件** / 前方引用 **48338件**。後方候補を優先し、前方プールは後方プールに存在する同一identityを保持しません。
+- 前方・後方を統合してidentity重複を除いた未処理面は **112919件**。そこから既にResearch / Audit候補へ昇格したidentityを除いた値が上表の未処理Discovery候補です。
 - 処理済み = 収録済み + Research / Audit候補へ昇格済み + 無関係 + 微妙。前方引用・後方referencesの出自は区別せず、DOI/arXiv/title aliasを統合して数えます。
 - STATUS生成時にpaper実体、Research/Audit job、relevance台帳、現在の前方/後方候補からゼロベースで再計算します。
 
@@ -97,18 +97,18 @@
 
 | 指標 | 件数 |
 |---|---:|
-| 収録論文seed台帳 | **6060** |
-| provider巡回可能 | **6048** |
+| 収録論文seed台帳 | **6120** |
+| provider巡回可能 | **6108** |
 | provider巡回不能 | **12** |
-| 1周以上完了 | **4430** |
-| 巡回中 | **35** |
-| 未巡回 | **1583** |
-| 今回run開始時due | **3482** |
-| 前方引用から保持中の未処理候補 | **48183** |
-| エラー状態保持seed | **35** |
+| 1周以上完了 | **4458** |
+| 巡回中 | **37** |
+| 未巡回 | **1613** |
+| 今回run開始時due | **3820** |
+| 前方引用から保持中の未処理候補 | **48338** |
+| エラー状態保持seed | **36** |
 
-- 初回カバレッジ完了率: **73.2%**
-- state最終更新: **12-05 07:30:20 JST**
+- 初回カバレッジ完了率: **73.0%**
+- state最終更新: **12-06 07:26:40 JST**
 - 1周完了後も年齢別cadenceで先頭ページから再巡回し、後から増えた被引用論文を補足します。
 
 ## 日次メンテナンス状態
@@ -116,7 +116,7 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **12-05 13:46:32 JST（17時間42分前）** |
+| 最終maintenance完了 | **12-05 13:46:32 JST（17時間52分前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |
@@ -136,19 +136,19 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | 指標 | 現在値 |
 |---|---:|
-| 直近6hのResearch完了 | **13** |
-| 直近6hのDiscovery run | **5** |
-| 直近6hのDiscovery本文確認・分類 | **74** |
-| 最終Research完了 | **12-06 02:55:00 JST** |
-| 最終Discovery完了 | **12-06 07:25:55 JST** |
+| 直近6hのResearch完了 | **20** |
+| 直近6hのDiscovery run | **6** |
+| 直近6hのDiscovery本文確認・分類 | **75** |
+| 最終Research完了 | **12-06 07:35:00 JST** |
+| 最終Discovery完了 | **12-06 07:29:49 JST** |
 
 ### 最新Library-first run
 
-- Research: **12-06 02:55:00 JST** / worker — / run antigravity-20261206-0255-r01 / 成果 **1件**
-  - evidence: .survey/import-inbox/results/research/2026-2603.20105-the-y-combinator-for-llms-solving-long-context-rot-with-calculus.json
-- Discovery: **12-06 07:25:55 JST** / worker muse / run muse-20261206-latest-title-screen-b01
+- Research: **12-06 07:35:00 JST** / worker — / run muse-20261206-r01 / 成果 **7件**
+  - evidence: .survey/import-inbox/results/research/2026-2605.01357-on-stable-long-form-generation-benchmarking-and-mitigating-length-volatility.json
+- Discovery: **12-06 07:29:49 JST** / worker muse / run muse-20261206-research-postread-b01
   - 本文確認・分類 **1件** / accept **0件** / unrelated+borderline **1件**
-  - evidence: .survey/import-inbox/results/discovery/discovery-20261206-0711-muse-title-screen-b01.json
+  - evidence: .survey/import-inbox/results/discovery/discovery-20261206-postread-muse-b01.json
 
 ### Codex探索成果の反映状況
 
@@ -288,7 +288,7 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | status | 件数 |
 |---|---:|
-| ready | **2319** |
+| ready | **2311** |
 
 ### 候補の重複・識別情報欠損
 
@@ -308,7 +308,7 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | 指標 | 件数 |
 |---|---:|
-| inference/training/survey配下の論文Markdown実体 | **6120** |
+| inference/training/survey配下の論文Markdown実体 | **6128** |
 
 ### immutable submissionの未照合
 
