@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-05T22:25:46+00:00",
-  "record_count": 13036,
+  "updated_at": "2026-12-05T22:29:44+00:00",
+  "record_count": 13037,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -211534,6 +211534,19 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Supporting Time Series and Tabular Foundation Models in BigQuery"
+    },
+    "arXiv:2603.18773": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.18773",
+      "identity_tokens": [
+        "arXiv:2603.18773"
+      ],
+      "reason": "Research着手時の一次全文読解（v1・v2両版）で、対象がSFTとRLを組み合わせた学習後パイプラインのハイパーパラメータ構成選択（AutoPipe: 学習実行履歴から学ぶlearning-to-rankサロゲート＋ガウス過程残差サロゲートによるベイズ最適化＋早期停止シグナルからの性能予測）であり、全て学習コスト削減の仕組みと判明した。評価はMedQA・PubMedQA・BioASQ等のbiomedical reasoningでの構成選択性能で、latency/throughputの言及は両版とも0件、サービング・KVキャッシュ・推論ランタイムへの適用・評価は一切ないため、Research化せずborderlineとして記録し再試行しない。",
+      "first_checked_at": "2026-12-05T22:29:44+00:00",
+      "last_checked_at": "2026-12-05T22:29:44+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Automatic Configuration of LLM Post-Training Pipelines"
     }
   }
 }
