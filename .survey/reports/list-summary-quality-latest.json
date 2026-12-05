@@ -17350,6 +17350,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/08-edge-on-device-llm-systems/2022-2211.04515-quantpipe-applying-adaptive-post-training-quantization-for-distributed-t.md",
+      "status": "PASS",
+      "summary": "エッジのパイプライン並列推論で、段間の活性値転送を学習後量子化で圧縮し、帯域変動に合わせてビット幅を自動で切り替えることで、帯域が落ちても処理性能を保ち、2ビットでも実用精度を維持する。",
+      "char_count": 93,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/08-edge-on-device-llm-systems/2023-2304.03986-swifttron-an-efficient-hardware-accelerator-for-quantized-transformers.md",
       "status": "PASS",
       "summary": "量子化トランスフォーマーの全演算を、再量子化ユニットと整数近似の非線形演算ユニットで浮動小数点へ戻さず実行する専用ASICで、RoBERTa-baseをGPU比3.81倍で実行する設計。",
@@ -34833,6 +34842,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/15-inference-simulation-emulation/2023-2310.09044-kcts-knowledge-constrained-tree-search-decoding-with-token-level-halluci.md",
+      "status": "PASS",
+      "summary": "凍結した言語モデルの生成を参照知識へ根拠づけるため、幻覚の開始点を予測する分類器のスコアでモンテカルロ木探索を誘導し、重みの追加学習なしに知識対話と要約の事実性を高めるデコード方式。",
+      "char_count": 91,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/15-inference-simulation-emulation/2023-2312.03134-llmcompass-enabling-efficient-hardware-design-for-large-language-model-i.md",
       "status": "PASS",
       "summary": "推論演算をタイル単位で模擬し、GPU/TPU型設計の速度・面積・費用を探索。プリフィルとデコードで異なる律速と、処理率対遅延の交換条件を定量化。",
@@ -47082,6 +47100,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/99-other-inference-systems/2024-2409.04940-an-analog-and-digital-hybrid-attention-accelerator-for-transformers-with.md",
+      "status": "PASS",
+      "summary": "注意スコアの概算をメモリ内のアナログ計算で行って弱い相関のトークンの約75%を早期に捨て、残りだけをデジタルで正確に計算することで、精度をほぼ保ったまま注意機構を高速・低電力化する製造済みチップの研究。",
+      "char_count": 101,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/99-other-inference-systems/2024-2409.06666-llama-omni-seamless-speech-interaction-with-large-language-models.md",
       "status": "PASS",
       "summary": "音声特徴をLlama-3.1-8Bへ直接入力し、言語モデルの隠れ状態からCTC型音声デコーダで並行合成。236ミリ秒の初期応答と音声品質の交換条件を実機評価する。",
@@ -47158,6 +47185,15 @@
       "status": "PASS",
       "summary": "制約違反時に確率分布を更新し、投機的サンプリングで接頭辞の保持位置を選ぶ制約付き復号。全文再生成より少ない計算で、強制復号より小さな確率分布の歪みを目指す。",
       "char_count": 78,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/99-other-inference-systems/2024-2410.04519-revmux-data-multiplexing-with-reversible-adapters-for-efficient-llm-batc.md",
+      "status": "PASS",
+      "summary": "二つの分類入力を可逆アダプタで一つの表現へ混ぜて基盤モデルを一度だけ通し、同じアダプタの逆演算で個別に戻すことで、基盤モデルを凍結したままバッチ推論を約1.5倍に速め、分類精度の低下を小さく抑える。",
+      "char_count": 99,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -48065,6 +48101,15 @@
       "summary": "aLoRAは呼び出し以前のトークンを基底モデルと同一重みで処理し、LoRA切替時の接頭辞KV再計算を回避する。vLLMの評価器単体で最大35倍高速化を報告。",
       "char_count": 78,
       "japanese_ratio": 0.8656716417910447,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/99-other-inference-systems/2025-2504.13139-syntactic-and-semantic-control-of-large-language-models-via-sequential-m.md",
+      "status": "PASS",
+      "summary": "制約付き生成を全体の事後分布からのサンプリングと捉え、文法制約による提案、検証信号による重み補正、逐次リサンプリングで計算を有望な部分系列へ配り直すことで、小さいモデルでも大きなモデルを上回る精度を出す推論方式。",
+      "char_count": 106,
+      "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
     },
@@ -50905,6 +50950,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/99-other-inference-systems/2026-2603.01025-one-token-verification-for-reasoning-correctness-estimation.md",
+      "status": "PASS",
+      "summary": "専用トークンを一個挿すだけで、推論モデル自身が蓄積済みの鍵値キャッシュを読み直して推論途中の正しさを一回の順伝播で推定する検証方式で、既存検証器を上回る精度と、早期終了による最大約90%のトークン削減を両立させる。",
+      "char_count": 107,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/99-other-inference-systems/2026-2603.01376-3basil-an-algorithmic-framework-for-sparse-plus-low-rank-compression-of-.md",
       "status": "PASS",
       "summary": "重みの疎＋低ランク分解を3ブロックの交互方向乗数法で同時最適化し、ブロック単位の出力整合で精緻化する一括圧縮で、困惑度の劣化を3割超縮め圧縮も2.5倍超高速化した。",
@@ -50946,6 +51000,15 @@
       "summary": "コンテキスト管理をページング問題として定式化し、推論本体から切り離した学習型コントローラと感度の頑健性 bound を提案する理論論文で、検証は合成トレースに限られる。",
       "char_count": 84,
       "japanese_ratio": 0.9367088607594937,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/99-other-inference-systems/2026-2603.03301-from-exact-hits-to-close-enough-semantic-caching-for-llm-embeddings.md",
+      "status": "PASS",
+      "summary": "意味キャッシュの最適なオフライン置換は計算が困難であることを最大被覆問題への帰着で示し、被覆量や次のヒットで貪欲に選ぶ近似方針三種と、近傍ベクトルへ頻度を確率的に配るオンライン方針を九種のワークロードで比べ、頻度系の強さとオフラインとの大きな差を明らかにした。",
+      "char_count": 130,
+      "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
     },
@@ -51942,6 +52005,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/99-other-inference-systems/2026-2605.17609-adaptive-generate-rank-verify-inference-time-search-with-costly-verifica.md",
+      "status": "PASS",
+      "summary": "生成・順位付け・検証の推論時探索を能動探索として定式化し、生成と検証の規模を殻ごとに倍増させて問題ごとに適応する方針が、報酬の単調性の下で分布を知る最適の定数倍の費用に収まることを示し、数学とコード生成で固定方針より大幅に安く成功率100%を達成した。",
+      "char_count": 126,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/99-other-inference-systems/2026-2605.17653-llmforge-multi-backend-hardware-aware-neural-architecture-search-with-in.md",
       "status": "PASS",
       "summary": "ヘッド数と次元を層ごとに独立化した注意で探索空間を約400倍に広げ、代理モデルと複数費用モデルで基板ごとに異なる最適形を求める端末向け構造探索で、300M級で検証損失2.798とエネルギー40パーセント減を両立する方式。",
@@ -52515,6 +52587,15 @@
       "status": "PASS",
       "summary": "CHERRYは重要トークン選択学習、隣接層平均と再帰展開、圧縮専門家の融合を組み合わせる。1B級韓国語モデルで効率改善を報告する一方、純粋な選択監督の崩壊と無圧縮モデルとの差を明示する。",
       "char_count": 93,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/99-other-inference-systems/2026-2607.01179-quasimotto-quasi-monte-carlo-test-time-scaling.md",
+      "status": "PASS",
+      "summary": "生成の土台となる一様乱数を準モンテカルロ法で均等に散らし、相関しつつも各試行はモデルの分布どおりという並列抽出を実現して、同等の合格率に要るサンプルを25〜47%減らし、強化学習の訓練ステップも半減させる。",
+      "char_count": 103,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -54819,8 +54900,8 @@
   ],
   "coverage": {
     "mode": "changed_plus_rotation_merged",
-    "audited_today": 844,
-    "carried_forward": 5225,
-    "total": 6069
+    "audited_today": 829,
+    "carried_forward": 5249,
+    "total": 6078
   }
 }
