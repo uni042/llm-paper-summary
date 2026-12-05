@@ -168,6 +168,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：[✓](https://github.com/huawei-csl/gdn-tri-inverse) ・ リポジトリ内被引用：1  
   デルタルール線形Transformerのボトルネックである三角逆行列を体系的に解析し、安定で高速な混合再帰法MXRと層融合MegaKernelによりNPU上でカーネル最大4.3倍の高速化を精度を保って達成した研究。
 
+- **2026-11 · [CacheWeave: Learning to Recompute for Efficient Position-Independent KV Caching](2026-2611.01735-cacheweave-learning-to-recompute-for-efficient-position-independent-kv-c.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  位置を問わない区画キャッシュの再利用へ適応したモデル自身で学習した選択器が、注意得点を使わずに再計算すべき区画を選ぶことで、予算百分の五で規則型二方式を全組で上回り完全な入力処理への相対低下を最大百分の八・三に抑え、初回トークン時間を最大十六・一倍、有効スループットを最大七・八倍にしたと報告した。
+
 - **2026-10 · [SparseDecoding: Decoding-Aware Pruning for Accurate and Efficient LLM Inference](2026-2610.12327-sparsedecoding-decoding-aware-pruning-for-accurate-and-efficient-llm-inf.md)**  
   実装：[✓](https://wang-qitong.github.io/SparseDecoding) ・ リポジトリ内被引用：1  
   枝刈りの較正を固定文からモデル自身の生成トークン（生成段階のみ）へ替えることで長文生成の品質劣化を抑え、ビットマスク走査の生成向け疎カーネルで最大1.48倍の復号高速化を得た。
@@ -389,10 +393,6 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-11 · [CipherFlow: Compiling AI Programs for Efficient Cryptographically Secure Inference](2026-2611.01450-cipherflow-compiling-ai-programs-for-efficient-cryptographically-secure-.md)**  
   実装：[✓](https://github.com/loopleap-lab/CipherFlow) ・ リポジトリ内被引用：0  
   暗号プリミティブの実測コストと暗号文の状態まで含めた計画探索で、準同型暗号とマルチパーティ計算の配置・変換・維持を自動決定し、静的配置より最大22倍速いセキュア推論プログラムを生成するコンパイラ。
-
-- **2026-11 · [CacheWeave: Learning to Recompute for Efficient Position-Independent KV Caching](2026-2611.01735-cacheweave-learning-to-recompute-for-efficient-position-independent-kv-c.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  位置を問わない区画キャッシュの再利用へ適応したモデル自身で学習した選択器が、注意得点を使わずに再計算すべき区画を選ぶことで、予算百分の五で規則型二方式を全組で上回り完全な入力処理への相対低下を最大百分の八・三に抑え、初回トークン時間を最大十六・一倍、有効スループットを最大七・八倍にしたと報告した。
 
 - **2026-11 · [Berth: SLO-Preserving GPU Sharing Without New Preemption](2026-2611.25091-berth-slo-preserving-gpu-sharing-without-new-preemption.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1615,7 +1615,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 ### 5年前（2022-01〜2022-12）
 
 - **2022-05 · [FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness](2022-2205.14135-flashattention.md)**  
-  実装：[✓](https://github.com/HazyResearch/flash-attention) ・ リポジトリ内被引用：998  
+  実装：[✓](https://github.com/HazyResearch/flash-attention) ・ リポジトリ内被引用：1000  
   タイル化、オンラインsoftmax、逆伝播時再計算により二次元注意行列の高帯域メモリ往復を避ける厳密注意カーネル。
 
 - **2022-06 · [LUT-GEMM: Quantized Matrix Multiplication based on LUTs for Efficient Inference in Large-Scale Generative Language Models](2022-2206.09557-lut-gemm-quantized-matrix-multiplication-based-on-luts-for-efficient-inf.md)**  
