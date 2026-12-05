@@ -274,6 +274,10 @@
   実装：[✓](https://github.com/acalabys/SERQ) ・ リポジトリ内被引用：1  
   SERQ（Saliency-Aware Low-Rank Error Reconstruction for LLM Quantization）は、LLMの線形層で重みと活性値をともに低ビット化した際の誤差を、小さな追加行列で補う後学習量子化（PTQ）手法である。
 
+- **2026-03 · [RAMP: Reinforcement Adaptive Mixed Precision Quantization for Efficient On Device LLM Inference](2026-2603.17891-ramp-reinforcement-adaptive-mixed-precision-quantization-for-efficient-o.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  層の十一項目の特徴だけを見てビット幅を逐次決める強化学習の方策により、七十億級モデルで困惑度五・五四を三・六八ギガバイトで達成して一様四ビットの代表方式を大きさと品質の両方で上回り、一つのモデルで学んだ方策が別系統・別規模のモデルへ再学習なしで移って直接学習と同等以上になることを示した。
+
 - **2026-03 · [OneComp: One-Line Revolution for Generative AI Model Compression](2026-2603.28845-onecomp-one-line-revolution-for-generative-ai-model-compression.md)**  
   実装：[✓](https://github.com/FujitsuResearch/OneCompression) ・ リポジトリ内被引用：1  
   大規模言語モデル（Large Language モデル; LLM）の重み量子化では、同じ平均ビット幅でも層ごとの感度、較正用入力の分布、丸め誤差の伝播、量子化後の品質回復方法によって性能が大きく変わる。Llama-3-8BとQwen3系の実験では、感度に応じた混合ビット幅割当や誤差伝播補正が量子化後の困惑度を改善した。
@@ -767,10 +771,6 @@
 - **2026-03 · [Structural Sensitivity in Compressed Transformers: Relative Error Propagation and Layer Removal](2026-2603.20991-structural-sensitivity-in-compressed-transformers-relative-error-propaga.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   層ごとの誤差の収縮率を測って圧縮誤差の伝播を説明し、その1からの距離で層削除を順位付ける訓練不要の物差しで、LLaMA-2-7Bの8層削除でパープレキシティをShortGPT比1.6倍低くし物理削除で1.22倍高速化する分析と手法。
-
-- **2026-03 · [RAMP: Reinforcement Adaptive Mixed Precision Quantization for Efficient On Device LLM Inference](2026-2603.17891-ramp-reinforcement-adaptive-mixed-precision-quantization-for-efficient-o.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  層の十一項目の特徴だけを見てビット幅を逐次決める強化学習の方策により、七十億級モデルで困惑度五・五四を三・六八ギガバイトで達成して一様四ビットの代表方式を大きさと品質の両方で上回り、一つのモデルで学んだ方策が別系統・別規模のモデルへ再学習なしで移って直接学習と同等以上になることを示した。
 
 - **2026-03 · [Mitigating the impact of activation smoothing on weights: A channel permutation and smoothing-based LLMs quantization method](2026-d621875e47b5-mitigating-the-impact-of-activation-smoothing-on-weights-a-channel-permu.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

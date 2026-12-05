@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（167本）
+## 自動生成の論文一覧（169本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -17,7 +17,7 @@
   アプリを切り替えるたびに履歴全体を再計算するか、ディスクへ退避したKVを読み戻すと、次の生成開始までの待ち時間が長くなる。正式出版版の実機評価では、一律8ビット圧縮を伴うチャンク退避方式に対し、コンテキスト切替遅延を最大20倍、平均9.7倍削減した。
 
 - **2026-08 · [FreeToken: Efficient Edge-Native MoE Serving with Bandwidth-Adaptive Execution](2026-2608.16157-freetoken-efficient-edge-native-moe-serving-with-bandwidth-adaptive-execution.md)**  
-  実装：[✓](https://github.com/FlashML-org/FreeToken) ・ リポジトリ内被引用：9  
+  実装：[✓](https://github.com/FlashML-org/FreeToken) ・ リポジトリ内被引用：10  
   FreeTokenは、混合専門家モデル（Mixture of エキスパート、MoE）の全専門家重みがGPUメモリに収まらない場合に、GPU・CPU・主記憶・PCIeを一つの推論基盤として使うローカル配信システムである。
 
 - **2026-04 · [MemExplorer: Navigating the Heterogeneous Memory Design Space for Agentic Inference NPUs](2026-2604.16007-memexplorer-navigating-the-heterogeneous-memory-design-space-for-agentic-inference-npus.md)**  
@@ -226,6 +226,10 @@
   実装：[✓](https://github.com/amirtaherin/hydra) ・ リポジトリ内被引用：0  
   Hydraは、エッジ向け統合SoCで動く大規模言語モデル（LLM）の推論を、事前充填（プリフィル）と復号（デコード）という二つの処理区間に分け、実行時間・CPU/GPU活動・主記憶帯域・電力・消費エネルギー・温度を対応付ける計測・解析基盤である。
 
+- **2026-08 · [Goodput Maximization for Large Language Model Edge Inference: A Two-Phase Maskable PPO Approach](2026-2608.25543-goodput-maximization-for-large-language-model-edge-inference-a-two-phase.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  無線エッジLLM推論のSLO達成リクエスト数（グッドプット）最大化問題をMINLPとして定式化し、アクションマスク付きPPOによるオフロード決定と上り閉形式解・下り最適貪欲帯域配分を交互実行するTP-MPPOを提案、報酬33.3〜87.5%増と高グッドプット率をシミュレーションで示した。
+
 - **2026-08 · [From Cloud to Crowd: Democratizing LLM Service With Decentralized Edge Collaboration for RAG](2026-2608.00922-from-cloud-to-crowd-democratizing-llm-service-with-decentralized-edge-co.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   エッジ機器同士で知識グラフと計算を共有し、クエリごとにモデルと検索量をバンディットで選ぶ分散RAGにより、クラウドLLMとの正解率差を半分以下へ縮め費用を最大98.4パーセント減らす協調推論基盤。
@@ -377,6 +381,10 @@
 - **2026-01 · [SwiftKV: An Edge-Oriented Attention Algorithm and Multi-Head Accelerator for Fast, Efficient LLM Decoding](2026-2601.10953-swiftkv-an-edge-oriented-attention-algorithm-and-multi-head-accelerator-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   KVキャッシュを一度だけ走査する単一パス注意と、注意と行列ベクトル積を同じ演算器で担う多ヘッドFPGA加速器で、エッジデコードの注意遅延を43パーセントから3.19パーセントへ下げる。
+
+- **2026-01 · [QEIL v2: Heterogeneous Computing for Edge Intelligence via Roofline-Derived Pareto-Optimal Energy Modeling and Multi-Objective Orchestration](2026-2602.06057-qeil-v2-heterogeneous-computing-for-edge-intelligence-via-roofline-deriv.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  CPU/iGPU/NPU/GPUの異種エッジ環境でのLLM推論配置を、ルーフライン基盤の算術飽和指数DASI・メモリ圧迫CPQ・CMOS熱収率Φと運動量付き多目的焼きなましPGSAM、さらに自己検証カスケードEAC/ARDE+CSVETで最適化するQEIL v2を提案し、7モデル群でエネルギー半減超と高IPWを達成した。
 
 - **2026-01 · [Advancing Model Refinement: Muon-Optimized Distillation and Quantization for LLM Deployment](2026-2601.09865-advancing-model-refinement-muon-optimized-distillation-and-quantization-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -591,11 +599,11 @@
 ### 3年前（2024-01〜2024-12）
 
 - **2024-06 · [PowerInfer-2: Fast Large Language Model Inference on a Smartphone](2024-2406.06282-powerinfer-2-fast-large-language-model-inference-on-a-smartphone.md)**  
-  実装：[✓](https://github.com/Tiiny-AI/PowerInfer) ・ リポジトリ内被引用：87  
+  実装：[✓](https://github.com/Tiiny-AI/PowerInfer) ・ リポジトリ内被引用：88  
   PowerInfer-2は、利用頻度を測った重みだけをスマホの高速メモリへ置き、残りをUFSから読みつつCPU・NPU計算と重ねて、容量不足と読出し待ちを減らす方式。
 
 - **2024-08 · [SwapMoE: Serving Off-the-shelf MoE-based Large Language Models with Tunable Memory Budget](2023-2308.15030-swapmoe-serving-off-the-shelf-moe-based-large-language-models-with-tunable-memor.md)**  
-  実装：✓ ・ リポジトリ内被引用：40  
+  実装：✓ ・ リポジトリ内被引用：41  
   SwapMoEは、全専門家をメモリに置けない問題に対し、層ごとの仮想枠へ入力で選ばれた専門家重みを入れ替え、メモリ容量と重み転送を抑える方式。
 
 - **2024-07 · [Mobile Edge Intelligence for Large Language Models: A Contemporary Survey](2024-2407.18921-mobile-edge-intelligence-for-large-language-models-a-contemporary-survey.md)**  

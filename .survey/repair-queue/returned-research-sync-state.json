@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "56512bc00423dbbb3e4a49e73c4a30e718037337",
+  "base_commit": "2500e43e79c4ed63747066938f2f82f051d34898",
   "last_full_scan_at": "2026-12-03T22:40:09+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -819,6 +819,7 @@
     "2026-2602.04491-greedy-gnorm-a-gradient-matrix-norm-based-alternative-to-attention-entropy-for-head-pruning.json",
     "2026-2602.04919-gradually-compacting-large-language-models-for-reasoning-like-a-boiling-frog.json",
     "2026-2602.05395-optimal-bayesian-stopping-for-efficient-inference-of-consistent-llm-answers.json",
+    "2026-2602.06057-qeil-v2-heterogeneous-computing-for-edge-intelligence-via-roofline-deriv.json",
     "2026-2602.06127-compressing-llms-with-mop-mixture-of-pruners.json",
     "2026-2602.06412-stopping-computation-for-converged-tokens-in-masked-diffusion-lm-decoding.json",
     "2026-2602.06454-relaygen-intra-generation-model-switching-for-efficient-reasoning.json",
@@ -929,6 +930,7 @@
     "2026-2603.19296-ttq-activation-aware-test-time-quantization-to-accelerate-llm-inference-on-the-fly.json",
     "2026-2603.19571-curvestream-boosting-streaming-video-understanding-in-mllms-via-curvatur.json",
     "2026-2603.19635-beaver-a-training-free-hierarchical-prompt-compression-method-via-struct.json",
+    "2026-2603.20105-the-y-combinator-for-llms-solving-long-context-rot-with-calculus.json",
     "2026-2603.20275-understanding-pruning-regimes-in-vision-language-models-through-domain-aware-layer-selection.json",
     "2026-2603.20492-ae-llm-adaptive-efficiency-optimization-for-large-language-models.json",
     "2026-2603.20711-roboecc-multi-factor-aware-edge-cloud-collaborative-deployment-for-vla-models.json",
@@ -1060,6 +1062,7 @@
     "2026-2604.26294-folding-tensor-and-sequence-parallelism-for-memory-efficient-transformers.json",
     "2026-2604.26378-coquant-joint-weight-activation-subspace-projection-for-mixed-precision-llms.json",
     "2026-2604.26881-faasmoe-a-serverless-framework-for-multi-tenant-mixture-of-experts-serving.json",
+    "2026-2604.27536-belief-guided-inference-control-for-large-language-model-services-via-ve.json",
     "2026-2604.28175-strait-perceiving-priority-and-interference-in-ml-inference-serving.json",
     "2026-2605.00519-silicon-showdown-performance-efficiency-and-ecosystem-barriers-in-consumer-grade-llm-inference.json",
     "2026-2605.00555-sim-fa-a-gpgpu-simulator-framework-for-fine-grained-asynchronous-pipeline-analysis.json",
@@ -1205,6 +1208,7 @@
     "2026-2606.11145-openpcc-open-and-confidential-llm-serving-on-commodity-tees.json",
     "2026-2606.11357-tilefuse-a-fused-mixed-precision-kernel-library-for-efficient-quantized-llm-inference.json",
     "2026-2606.11700-comprank-efficient-llm-reranking-via-token-level-compression-and-decoding-free-scoring.json",
+    "2026-2606.11716-a-fast-locality-simulator-for-gemm-design-space-exploration-on-multi-chi.json",
     "2026-2606.12487-phasequant-mitigating-activation-quantization-collapse-via-residual-stream-dynamics.json",
     "2026-2606.12935-mars-margin-adversarial-risk-controlled-stopping-for-parallel-llm-test-time-scaling.json",
     "2026-2606.13233-reset-accurate-latency-critical-nvfp4-reasoning-via-step-aware-temperature-scaling.json",
@@ -1460,6 +1464,7 @@
     "2026-2608.25115-less-can-be-more-relieving-rag-bottlenecks-via-evidence-frontloading-and-pressure-adaptive-budgeting.json",
     "2026-2608.25332-not-all-attention-heads-contribute-to-critical-visual-token-selection-head-aware-pruning-matters-more.json",
     "2026-2608.25542-reflection-steering-disentangling-reflection-from-reasoning-in-activation-space-for-token-efficient-inference.json",
+    "2026-2608.25543-goodput-maximization-for-large-language-model-edge-inference-a-two-phase.json",
     "2026-2608.26574-dependency-aware-revocable-decoding-for-efficient-diffusion-large-language-model-inference.json",
     "2026-2608.26575-benchmarking-confidential-computing-performance-on-nvidia-blackwell-gpus.json",
     "2026-2608.26806-multi-image-visual-token-pruning-in-large-visual-language-models.json",
@@ -2103,6 +2108,7 @@
     "2026-2611.04042-testing-processor-contracts-in-speculative-decoding-engines.json",
     "2026-2611.04055-hybridspec-throughput-aware-speculative-decoding-for-hybrid-gdn-moe-models.json",
     "2026-2611.04144-hypaic-personal-ai-computer-with-high-bandwidth-flash-for-high-performance-trillion-parameter-llm-inference.json",
+    "2026-2611.04222-gc-moe-overlapping-expert-parallel-token-dispatch-with-fp8-fp4-grouped-g.json",
     "2026-2611.04253-umload-fast-on-demand-model-loading-on-unified-memory-architecture.json",
     "2026-2611.04313-coarse-semantic-blocks-for-efficient-training-free-sparse-attention.json",
     "2026-2611.04327-anchor-augmented-cross-layer-recurrent-state-for-long-context-retrieval-in-test-time-training.json",
@@ -2112,10 +2118,12 @@
     "2026-2611.05611-hybrid-spark-adaptive-speculative-decoding-that-lets-the-content-choose-the-drafter.json",
     "2026-2611.05724-give-the-drafter-a-second-chance-to-guess-parallel-reconsideration-for-speculative-decoding.json",
     "2026-2611.05804-matching-the-training-time-weight-rule-in-inference-time-expert-deactivation.json",
+    "2026-2611.05903-echokv-self-corrective-kv-cache-eviction-via-iterative-query-feedback.json",
     "2026-2611.05991-a-controlled-experimental-evaluation-of-configuration-and-cache-architecture-in-llm-serving-engines.json",
     "2026-2611.06047-ri-prune-relation-and-information-aware-visual-token-pruning-for-multi-image-vision-language-models.json",
     "2026-2611.06057-vexpert-virtualizing-expert-storage-for-adaptive-load-balancing-in-distributed-moe-inference.json",
     "2026-2611.06084-shallow-encoding-emits-deep-memories.json",
+    "2026-2611.06138-kvguard-a-kv-cache-safety-checker-for-llm-serving-systems.json",
     "2026-2611.06147-safestart-mitigating-the-overlooked-safety-cost-of-active-expert-reduction-in-moe-serving.json",
     "2026-2611.06397-where-should-a-kv-cache-repair-budget-go-distractor-structure-and-contextual-compatibility-in-non-prefix-reuse.json",
     "2026-2611.06425-d3d-decoupled-diffusion-drafting-for-asynchronous-speculative-decoding.json",
@@ -2152,6 +2160,7 @@
     "2026-2611.10165-autoematic-runtime-adaptive-mixed-precision-llm-inference-via-automatic-exponent-mantissa-refinement.json",
     "2026-2611.10178-the-storage-view-of-kv-cache-characterizing-cache-behavior-across-llm-workloads.json",
     "2026-2611.10219-multi-gpu-moe-inference-with-adaptive-expert-offloading.json",
+    "2026-2611.10240-pace-keeping-the-right-tokens-in-the-kv-cache-is-not-enough-for-long-hor.json",
     "2026-2611.10432-d-real-acceptance-length-optimization-with-unbiased-gradients-for-speculative-decoding.json",
     "2026-2611.10469-hibana-fast-agentic-inference-on-unified-memory-devices.json",
     "2026-2611.10511-calfa-kv-joint-calibration-and-fisher-guided-anchors-for-1-bit-kv-cache-compression.json",
@@ -2160,6 +2169,7 @@
     "2026-2611.11223-sga-sparse-training-native-swiglu-gates-for-activation-sparse-and-low-bit-llms.json",
     "2026-2611.11402-a-per-step-load-balancing-engine-for-expert-parallel-moe-serving.json",
     "2026-2611.11696-direct-gpu-energy-measurements-of-batch-level-sharing-in-mixture-of-experts-and-recurrent-models.json",
+    "2026-2611.11857-overlapadvisor-modeling-and-adapting-computation-communication-overlap-f.json",
     "2026-2611.12062-translating-kv-caches-between-hybrid-attention-language-models-mla-latents-linear-attention-states-and-sparse-attention.json",
     "2026-2611.12240-prune-don-t-merge-expert-compression-of-mixture-of-experts-llms-on-multilingual-production-tasks.json",
     "2026-2611.12356-dforktree-accelerating-speculative-decoding-with-fork-aware-block-diffusion-draft-trees.json",
@@ -2173,6 +2183,7 @@
     "2026-2611.14399-real-loss-optimizing-real-expected-acceptance-length-for-speculative-decoding.json",
     "2026-2611.15069-difit-distribution-fidelity-guided-visual-token-pruning-for-multimodal-large-language-models.json",
     "2026-2611.15569-tracekv-policy-preserving-low-rank-kv-cache-compression-for-reasoning-vision-language-models.json",
+    "2026-2611.15842-fewer-expert-transfers-without-changing-routing-expert-eviction-for-moe.json",
     "2026-2611.16384-beyond-compressing-everything-contrastive-memory-learning-for-selective-context-compression.json",
     "2026-2611.18482-mmflash-faster-speculative-decoding-for-vision-language-models.json",
     "2026-2611.20006-glance-then-select-evidence-tempered-visual-token-selection-for-extremely-compressed-multimodal-llms.json",
@@ -2276,6 +2287,7 @@
     "2026-2611.34630-a-differential-computing-accelerator-for-llm-inference-leveraging-bit-slice-transition-sparsity.json",
     "2026-2611.34776-dfly2-turbocharging-long-context-speculative-decoding-by-sharing-the-target-s-sparsity.json",
     "2026-2611.34954-tool-relevance-aware-cache-eviction-with-conformal-guarantees-for-agenti.json",
+    "2026-2611.34983-ced-moe-reversible-service-tiers-from-frozen-expert-routers.json",
     "2026-2611.35524-upright-dram-on-logic-edge-connected-memory-cubes-for-bandwidth-bound-llm-inference.json",
     "2026-2611.35568-taro-temporal-reuse-of-top-ranked-kv-cache-entries-for-efficient-streaming-video-language-models.json",
     "2026-2611.35587-tree-speculative-decoding-with-in-call-kv-repair-on-a-commercial-static-graph-npu.json",
@@ -2298,6 +2310,7 @@
     "2026-2611.37738-scaling-engram-inference-with-tiered-cxl-memory-and-cross-block-execution.json",
     "2026-2611.40301-recue-hidden-state-recycling-for-vision-language-speculative-decoding.json",
     "2026-2611.40486-a-shared-future-attention-direction-in-key-space-for-kv-cache-eviction.json",
+    "2026-2611.40668-activation-aware-balancing-of-fused-cpu-and-gpu-expert-execution-for-off.json",
     "2026-2611.40808-cascade-cost-aware-chbm-array-accelerator-for-llm-decoding.json",
     "2026-2611.41720-fast-to-start-slow-to-finish-revisiting-position-independent-caching-for-reasoning-models.json",
     "2026-2612.00644-specrouter-reusable-payoff-prediction-for-cost-aware-speculative-decoding.json",
@@ -61135,6 +61148,123 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2602.06057": {
+      "order": [
+        "2026-12-05T17:55:19+00:00",
+        "2026-2602.06057-qeil-v2-heterogeneous-computing-for-edge-intelligence-via-roofline-deriv.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2603.20105": {
+      "order": [
+        "2026-12-05T17:55:21+00:00",
+        "2026-2603.20105-the-y-combinator-for-llms-solving-long-context-rot-with-calculus.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2604.27536": {
+      "order": [
+        "2026-12-05T17:55:23+00:00",
+        "2026-2604.27536-belief-guided-inference-control-for-large-language-model-services-via-ve.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2606.11716": {
+      "order": [
+        "2026-12-05T17:55:24+00:00",
+        "2026-2606.11716-a-fast-locality-simulator-for-gemm-design-space-exploration-on-multi-chi.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2608.25543": {
+      "order": [
+        "2026-12-05T17:55:26+00:00",
+        "2026-2608.25543-goodput-maximization-for-large-language-model-edge-inference-a-two-phase.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.04222": {
+      "order": [
+        "2026-12-05T17:55:28+00:00",
+        "2026-2611.04222-gc-moe-overlapping-expert-parallel-token-dispatch-with-fp8-fp4-grouped-g.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.05903": {
+      "order": [
+        "2026-12-05T17:55:30+00:00",
+        "2026-2611.05903-echokv-self-corrective-kv-cache-eviction-via-iterative-query-feedback.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.06138": {
+      "order": [
+        "2026-12-05T17:55:31+00:00",
+        "2026-2611.06138-kvguard-a-kv-cache-safety-checker-for-llm-serving-systems.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.10240": {
+      "order": [
+        "2026-12-05T17:55:33+00:00",
+        "2026-2611.10240-pace-keeping-the-right-tokens-in-the-kv-cache-is-not-enough-for-long-hor.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.11857": {
+      "order": [
+        "2026-12-05T17:55:34+00:00",
+        "2026-2611.11857-overlapadvisor-modeling-and-adapting-computation-communication-overlap-f.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.15842": {
+      "order": [
+        "2026-12-05T17:55:36+00:00",
+        "2026-2611.15842-fewer-expert-transfers-without-changing-routing-expert-eviction-for-moe.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.34983": {
+      "order": [
+        "2026-12-05T17:55:38+00:00",
+        "2026-2611.34983-ced-moe-reversible-service-tiers-from-frozen-expert-routers.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.40668": {
+      "order": [
+        "2026-12-05T17:55:40+00:00",
+        "2026-2611.40668-activation-aware-balancing-of-fused-cpu-and-gpu-expert-execution-for-off.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -76561,6 +76691,45 @@
     "arxiv:2609.30904": [
       "papers/inference/19-inference-evaluation-benchmarking/2026-2609.30904-qreason-query-focused-decoupled-chain-of-thought-for-efficient-passage-r.md",
       "papers/inference/19-inference-evaluation-benchmarking/2026-2609.30904-qreason-query-focused-decoupled-chain-of-thought-for-efficient-passage-r.md"
+    ],
+    "arxiv:2602.06057": [
+      "papers/inference/08-edge-on-device-llm-systems/2026-2602.06057-qeil-v2-heterogeneous-computing-for-edge-intelligence-via-roofline-deriv.md"
+    ],
+    "arxiv:2603.20105": [
+      "papers/inference/14-agentic-inference-serving-runtime/2026-2603.20105-the-y-combinator-for-llms-solving-long-context-rot-with-calculus.md"
+    ],
+    "arxiv:2604.27536": [
+      "papers/inference/23-model-routing-cascades/2026-2604.27536-belief-guided-inference-control-for-large-language-model-services-via-ve.md"
+    ],
+    "arxiv:2606.11716": [
+      "papers/inference/15-inference-simulation-emulation/2026-2606.11716-a-fast-locality-simulator-for-gemm-design-space-exploration-on-multi-chi.md"
+    ],
+    "arxiv:2608.25543": [
+      "papers/inference/08-edge-on-device-llm-systems/2026-2608.25543-goodput-maximization-for-large-language-model-edge-inference-a-two-phase.md"
+    ],
+    "arxiv:2611.04222": [
+      "papers/inference/12-moe-parallelism-communication/2026-2611.04222-gc-moe-overlapping-expert-parallel-token-dispatch-with-fp8-fp4-grouped-g.md"
+    ],
+    "arxiv:2611.05903": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2611.05903-echokv-self-corrective-kv-cache-eviction-via-iterative-query-feedback.md"
+    ],
+    "arxiv:2611.06138": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2611.06138-kvguard-a-kv-cache-safety-checker-for-llm-serving-systems.md"
+    ],
+    "arxiv:2611.10240": [
+      "papers/inference/14-agentic-inference-serving-runtime/2026-2611.10240-pace-keeping-the-right-tokens-in-the-kv-cache-is-not-enough-for-long-hor.md"
+    ],
+    "arxiv:2611.11857": [
+      "papers/inference/12-moe-parallelism-communication/2026-2611.11857-overlapadvisor-modeling-and-adapting-computation-communication-overlap-f.md"
+    ],
+    "arxiv:2611.15842": [
+      "papers/inference/01-offload-hierarchical-memory/2026-2611.15842-fewer-expert-transfers-without-changing-routing-expert-eviction-for-moe-.md"
+    ],
+    "arxiv:2611.34983": [
+      "papers/inference/02-adaptive-expert-computation-compression/2026-2611.34983-ced-moe-reversible-service-tiers-from-frozen-expert-routers.md"
+    ],
+    "arxiv:2611.40668": [
+      "papers/inference/01-offload-hierarchical-memory/2026-2611.40668-activation-aware-balancing-of-fused-cpu-and-gpu-expert-execution-for-off.md"
     ]
   }
 }

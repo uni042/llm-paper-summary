@@ -35,10 +35,15 @@
   "selection_reason": "GC-MoEはCUDA Green Contextsでデバイスを通信用と計算用のパーティションに分け、エキスパート並列のトークンディスパッチとFP8/FP4グループGEMMを独立に重ねるMoEデコード推論オペレータであり、DeepSeek等のデコードでMega MoEを上回る加速を示す直接の推論カーネル貢献のためacceptとする。",
   "semantic_scholar_id": "1e4397e54e5d9dcb0c51d7e44658c61305d027fe",
   "source_url": "https://arxiv.org/abs/2611.04222",
-  "status": "ready",
+  "status": "superseded",
   "title": "GC-MoE: Overlapping Expert-Parallel Token Dispatch with FP8/FP4 Grouped GEMM via CUDA Green Contexts",
   "type": "research",
   "venue": null,
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-05T17:57:05+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/12-moe-parallelism-communication/2026-2611.04222-gc-moe-overlapping-expert-parallel-token-dispatch-with-fp8-fp4-grouped-g.md",
+  "represented_canonical_id": "arXiv:2611.04222",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

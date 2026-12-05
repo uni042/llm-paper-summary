@@ -24,7 +24,7 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
 - [02-adaptive-expert-computation-compression](../02-adaptive-expert-computation-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（90本）
+## 自動生成の論文一覧（92本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/12-moe-parallelism-communication/)
 
@@ -69,6 +69,10 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
   実装：✓ ・ リポジトリ内被引用：2  
   EnergyLensは、演算を記号的に指定するだけで推論時のエネルギーと遅延を予測し、構成間のトレードオフを探索する枠組みである。
 
+- **2026-04 · [DWDP: Distributed Weight Data Parallelism for High-Performance LLM Inference on NVL72](2026-2604.01621-dwdp-distributed-weight-data-parallelism.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  DWDPは注意重みを各GPUへ複製し、MoE専門家重みだけをNVLinkドメイン内で分散する。必要重みを非同期先読みして全対全通信とGPU間同期を減らす。
+
 - **2026-08 · [TEMPO: Makespan-Aware Expert-Parallel Load Balancing Across Memory- and Compute-Bound Regimes](2026-2608.13057-tempo-makespan-aware-expert-parallel-load-balancing-across-memory-and-co.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   エキスパートの時間が平坦領域と線形領域の最大値で決まることを実測し、トークン数でも起動数でもなく最遅装置の時間そのものを最小化する配送で、混合領域の無駄な分割と偏りを同時に避けた負荷分散方式。
@@ -93,10 +97,6 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
   実装：✓ ・ リポジトリ内被引用：1  
   予測で専門家を動かす代わりに、現在の経路で過負荷かつ視覚偏重なランクの計算だけをその場で低精度化し、変換費用を通信へ隠すことで、多モダルMoEの遅延を1.10倍から1.32倍速くした実時間負荷調整方式。
 
-- **2026-04 · [DWDP: Distributed Weight Data Parallelism for High-Performance LLM Inference on NVL72](2026-2604.01621-dwdp-distributed-weight-data-parallelism.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  DWDPは注意重みを各GPUへ複製し、MoE専門家重みだけをNVLinkドメイン内で分散する。必要重みを非同期先読みして全対全通信とGPU間同期を減らす。
-
 - **2026-03 · [Expert Streaming: Accelerating Low-Batch MoE Inference via Multi-chiplet Architecture and Dynamic Expert Trajectory Scheduling](2026-2603.27624-expert-streaming-multichiplet-dynamic-trajectories.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   エキスパートストリーミングは専門家重みをチップレット間の細粒度マイクロスライスへ分け、高負荷・低負荷専門家を組み合わせてDDR読込、チップレット転送、計算を重ね、オンチップ容量不足を緩和する。
@@ -107,9 +107,17 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
   実装：✓ ・ リポジトリ内被引用：0  
   プリフィルではランク価格でトークン割り当てを寄せ、デコードでは忙しいランクのエキスパートを閉じることで、フェーズごとに違うMoEのランク負荷ピークを上位エキスパート保護の統一制約で下げ、プリフィル最大19パーセント高速化とデコード最大10パーセント短縮を品質低下1ポイント未満で実機示したMoEサービング方式。
 
+- **2026-11 · [OverlapAdvisor: Modeling and Adapting Computation-Communication Overlap for Distributed MoE Serving](2026-2611.11857-overlapadvisor-modeling-and-adapting-computation-communication-overlap-f.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  2粒度重畳モデルとべき乗則効率fittingで多様なMoE EP戦略を統一予測するOverlapAdvisorを提案し、SGLang/vLLM上で起動時66 μs・プロファイル不要の最速戦略選択（カーネル最大1.59倍・E2E最大31.72%向上）と既存手法の粒度改良を実現した。
+
 - **2026-11 · [Inference-Aware Congestion Control for Distributed MoE Inference](2026-2611.32083-inference-aware-congestion-control-for-distributed-moe-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   集合通信の依存関係とGPU側消費者の準備状態をACK/INTの輻輳制御へ取り込み、計算を実際に止めている転送へ帯域を寄せることで、リンク利用率だけを見るHPCCより平均TTFTを最大19.41パーセント、GPU待ちを54.86パーセント下げた分散MoE推論向け輻輳制御。
+
+- **2026-11 · [GC-MoE: Overlapping Expert-Parallel Token Dispatch with FP8/FP4 Grouped GEMM via CUDA Green Contexts](2026-2611.04222-gc-moe-overlapping-expert-parallel-token-dispatch-with-fp8-fp4-grouped-g.md)**  
+  実装：[✓](https://github.com/Bruce-Lee-LY/gc-moe) ・ リポジトリ内被引用：0  
+  CUDA Green ContextでGPUのSMを通信区画（B300で20 SM）と計算区画（128 SM）へ排他分割し、トークンリング同期と二重バッファ受信カウンタで末尾バリアを廃したFP8×FP4 MoE演算子GC-MoEにより、H20で平均1.188倍・B300で平均1.106〜1.123倍のデコード高速化を達成した。
 
 - **2026-11 · [Communicate the Change: Efficient Expert Parallelism via Activation Compression](2026-2611.22215-communicate-the-change-efficient-expert-parallelism-via-activation-compr.md)**  
   実装：[✓](https://github.com/McGill-NLP/EchoMoE) ・ リポジトリ内被引用：0  
@@ -254,7 +262,7 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
 ### 2年前（2025-01〜2025-12）
 
 - **2025-02 · [Comet: Fine-grained Computation-communication Overlapping for Mixture-of-Experts](2025-2502.19811-comet-fine-grained-computation-communication-overlapping-for-mixture-of-experts.md)**  
-  実装：[✓](https://github.com/bytedance/flux) ・ リポジトリ内被引用：41  
+  実装：[✓](https://github.com/bytedance/flux) ・ リポジトリ内被引用：42  
   Cometは、混合専門家モデル（Mixture-of-Experts; MoE）の専門家を複数GPUへ分散配置したときに生じる通信待ちを、専門家の行列計算と重ねて隠すための実行系である。著者らは8基のH800および8基のL20からなるGPU環境で、Mixtral-8×7B、Qwen2-MoE、Phi-3.5-MoEなどを評価した。
 
 - **2025-02 · [MoETuner: Optimized Mixture of Expert Serving with Balanced Expert Placement and Token Routing](2025-2502.06643-moetuner-balanced-expert-placement-token-routing.md)**  
@@ -392,7 +400,7 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
 ### 5年前（2022-01〜2022-12）
 
 - **2022-06 · [Tutel: Adaptive Mixture-of-Experts at Scale](2022-2206.03382-tutel-adaptive-mixture-of-experts-at-scale.md)**  
-  実装：[✓](https://github.com/microsoft/tutel) ・ リポジトリ内被引用：70  
+  実装：[✓](https://github.com/microsoft/tutel) ・ リポジトリ内被引用：71  
   Tutelは、混合専門家モデル（Mixture-of-Experts; MoE）で反復ごとに変わる専門家負荷へ実行系を追従させる分散実行基盤である。固定の並列化方式や固定の通信・計算パイプラインは、この変動に対して一つの実行形態しか使えず、通信時間または専門家計算時間のどちらかを無駄にしやすい。
 
 - **2022-10 · [Accelerating Distributed MoE Training and Inference with Lina](2022-2210.17223-accelerating-distributed-moe-training-and-inference-with-lina.md)**  

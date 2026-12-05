@@ -24,7 +24,7 @@
 - [10-kv-cache-offload-recomputation](../10-kv-cache-offload-recomputation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（129本）
+## 自動生成の論文一覧（131本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/14-agentic-inference-serving-runtime/)
 
@@ -218,6 +218,10 @@
 - **2026-11 · [RebaseKV: Hiding Prefill Latency in Multi-Agent LLMs via Optimistic Cache Alignment](2026-2611.35764-rebasekv-hiding-prefill-latency-in-multi-agent-llms-via-optimistic-cache.md)**  
   実装：[✓](https://github.com/jiayujack/rebasekv) ・ リポジトリ内被引用：0  
   前任のキャッシュで楽観的に下書きしながら正確なプリフィルを並行実行し、再生して正確な状態へ戻すことで、5エージェントGSM8Kで引き継ぎのTTFTを2.95倍短縮し、形式固定エージェントの正確経路化で精度を再計算と同等に保った研究。
+
+- **2026-11 · [PACE: Keeping the Right Tokens in the KV Cache Is Not Enough for Long-Horizon LLM Agents](2026-2611.10240-pace-keeping-the-right-tokens-in-the-kv-cache-is-not-enough-for-long-hor.md)**  
+  実装：[✓](https://github.com/CURRENTF/SparseEngine) ・ リポジトリ内被引用：0  
+  長期エージェント対話では必要トークンを残すだけではRoPE距離増大で機能低下することを解明し、計画依存グラフによる先見保持と上限8K以下の厳密再回転位置詰めを統合したKV管理エンジンPACE（SparseEngine上流統合済み）を提案、単一24 GB GPUで2Mトークン動作を実証した。
 
 - **2026-11 · [Octopus: One Brain, Many Branches for Latent-KV Multi-Agent Reinforcement Learning](2026-2611.06956-octopus-one-brain-many-branches-for-latent-kv-multi-agent-reinforcement-.md)**  
   実装：[✓](https://github.com/shatianming5/octopus) ・ リポジトリ内被引用：0  
@@ -427,6 +431,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   本論文は、問い合わせを小型LLMから大型LLMへ段階的に委譲するカスケード（cascade）に、必要なときだけ複数エージェントの討論（multi-agent deliberation）を挿入するCascadeDebateを提案する。Llama-3.2のMedQAでは標準カスケード68.20%に対し提案法86.44%を報告する。
 
+- **2026-03 · [The Y-Combinator for LLMs: Solving Long-Context Rot with λ-Calculus](2026-2603.20105-the-y-combinator-for-llms-solving-long-context-rot-with-calculus.md)**  
+  実装：[✓](https://github.com/lambda-calculus-LLM/lambda-RLM) ・ リポジトリ内被引用：0  
+  従来RLMのモデル生成自由REPL制御を、λ計算（不動点Yコンビネータ）と事前検証済み記号コンビネータ群による決定的実行基盤へ置換したλ-RLMを提案し、停止性・コスト上限の理論保証に加え9モデル×4長文課題でRLM比勝率81%・平均精度+19.4pp・4.0倍高速化を実証した。
+
 - **2026-03 · [From Inference Routing to Agent Orchestration: Declarative Policy Compilation with Cross-Layer Verification](2026-2603.27299-from-inference-routing-to-agent-orchestration-declarative-policy-compila.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   非チューリング完全なSemantic Router DSL（.sr）を推論ゲートウェイ・LangGraph/OpenClaw・MCP/A2A境界・Kubernetes/NETCONFへ同時コンパイルし、層間の設定乖離をコンパイラ不変条件として防ぐ検証基盤を提案した。
@@ -454,7 +462,7 @@
 ### 2年前（2025-01〜2025-12）
 
 - **2025-07 · [KVFlow: Efficient Prefix Caching for Accelerating LLM-Based Multi-Agent Workflows](2025-2507.07400-kvflow.md)**  
-  実装：✓ ・ リポジトリ内被引用：78  
+  実装：✓ ・ リポジトリ内被引用：79  
   エージェント実行グラフから将来再利用を予測してKV追出しとCPU→GPU先読みを制御し、SGLang HiCache比最大2.19倍高速化。
 
 - **2025-02 · [A-Mem: Agentic Memory for LLM Agents](2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md)**  

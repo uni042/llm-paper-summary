@@ -33,7 +33,7 @@
 この系統は複数論文からなる明確な近傍クラスタとしてDiscoveryの昇格ゲートを通過した。単一論文だけを理由に細分化せず、上記の分類境界を維持する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（37本）
+## 自動生成の論文一覧（38本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/23-model-routing-cascades/)
 
@@ -107,6 +107,10 @@
 - **2026-04 · [RankGuide: Tensor-Rank-Guided Routing and Steering for Efficient Reasoning](2026-2604.16694-rankguide-tensor-rank-guided-routing-and-steering-for-efficient-reasonin.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   隠れ状態のテンソルランクの崩壊を小さい推論モデルの失敗信号として使い、過信型の誤りを大きいモデルへ回し、高ランク校正だけで作ったステアリングベクトルで再検証を減らす協調推論の枠組み。
+
+- **2026-04 · [Belief-Guided Inference Control for Large Language Model Services via Verifiable Observations](2026-2604.27536-belief-guided-inference-control-for-large-language-model-services-via-ve.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  ブラックボックスLLMの応答信頼性を検証可能チェックと代理スコアのベイズ信念更新で推定し、POMDPの予算制約下アクター・クリティック制御でエスカレーションを最適化するVeroicにより、7タスクの品質対コスト比とリスク較正を改善した。
 
 - **2026-03 · [Confidence-Calibrated Small-Large Language Model Collaboration for Cost-Efficient Reasoning](2026-2603.03752-confidence-calibrated-small-large-language-model-collaboration-for-cost-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
