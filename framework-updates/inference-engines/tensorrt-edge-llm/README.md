@@ -15,6 +15,14 @@ TensorRT Edge-LLMの主要な機能・性能更新を継続的に記録する集
 
 ## 主要更新
 
+### 2026-12-05 — v0.12.1（released）
+
+- **Qwen4-35B-A3B対応**: NVFP4 base modelでDFlash2 / DDTree speculative decoding（ONNX export・checkpoint-direct build）を含む。FP16のONNX exportはper-layer embedding exportの問題で現状blockedであり、この経路はNVFP4 baseを使うよう明記されている。
+- **LiquidAI LFM2.5 / LFM3対応**: LFM2.5-2.6BとLFM3-1.7BのFP16対応（ONNX export・checkpoint-direct build）。
+- **生成制御・runtime**: chat / text completionへpresence・frequency・repetition penaltyを追加。Omni runtimeでstreaming speechを実行段階全体へ拡張。speculative decodingのmemory使用量を削減し、Gemma 4向けbounded sliding-window KV storageを含む。W2A16 MoEのThor上性能も改善。
+- **配布・互換性**: TensorRT 11のnative wheel payloadをJetson Thor（JetPack 7.2）とDGX Spark向けに追加（TensorRT 10 payloadと併存）。NVFP4 MoE reductionをThor / Blackwell datacenter GPUで決定的にし、既存のNVFP4 MoE engineはアップグレード後の再buildが必要とされる。
+- [公式release](https://github.com/NVIDIA/TensorRT-Edge-LLM/releases/tag/v0.12.1)
+
 ### 2026-11-14 — v0.12.0（released）
 
 - InternVL3向け初版Safety Runtime（QNX Standard互換）。

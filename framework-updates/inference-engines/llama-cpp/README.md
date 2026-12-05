@@ -100,6 +100,17 @@ b11888からb11912までの差分を追加。すべてpre-release開発ビルド
 
 一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b11901 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11905 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11909 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11910 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11912
 
+## 2026-12-05 — llama.cpp b13001〜b13019（開発ビルド）
+
+b13000の続き。開発ビルドは b13019（2026-12-05 18:27 UTC）まで進んだ。いずれもpre-releaseの開発ビルドであり正式版ではない。番号の範囲であって全番号にreleaseがある意味ではない。重要変更だけを拾う（b13000→b13019の差分は19 commit）。
+
+- **Qwen4系MTPの改善**: qwen4expでMTPのeh_projを全stream・全tokenに対する1回のmatmulへ統合（PR #33702）、MTP hidden入力のnormalizeをhc×n_embd全幅で実施（PR #33778）、qwen4expへのcontrol vector適用（PR #33786）。あわせてqwen35でMTP speculative decoding向けのd2t draft-vocabulary trimに対応（PR #29143）。いずれも生成速度の倍率は公表されていない。
+- **gated-attention系の早期token crop**: gated-attn architecture 5種で、最終層のgate / o_proj前にtoken cropを前倒しする最適化（PR #33734）。
+- **backend kernel**: HexagonのFlashAttention最適化とDSV4_HC_COMB対応（PR #33741、#33565）、CUDAのF8_E4M3 weight向けfew-row MMQ（PR #33584）とggml-cpuのf8_e4m3実装のgeneric／arch別分割（PR #33714）、VulkanのAMD RDNA3/4向けvision encoder性能改善（PR #33800）、CPU（ARM SVE）のq5_K 8x8 GEMV実装（PR #31736）。いずれも対象backend固有で倍率は公表されていない。
+- **分散・モデル内部**: RPCへInfiniBand / iWARP向けrdma_cm setup pathを追加（PR #28494）。Gemma 4 assistantのattention headを `-sm tensor` 時にshared target KVへ配置（PR #33659）。
+
+一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b13019 ; https://github.com/ggml-org/llama.cpp/compare/b13000...b13019
+
 ## 2026-12-04 — llama.cpp v1.1.1（正式版）＋ b12970〜b13000（開発ビルド）
 
 - **v1.1.1（正式版、2026-12-04 08:21 UTC）**: 正式版がv1.1.0からv1.1.1へ。新モデル対応としてQwen4-35B-A3B（Qwen4-Expグラフ、PR #33626）、Amazon-FMR/Ergo（1.1T MoE、MXFP4変換）、clef-omni、Apertus v1.5 8B/70B、MiniCPM5 MoE、Inkling-2-Mini用DFlash2 draft head。decision-model向けバッチAPIをpool spans / attention scopesへ再構成し、`llama_batch_ext_set_decision_order()` を `llama_batch_ext_set_pool_span_type()` へ改名する**API変更**を含む。llama-serverにshell toolのバックグラウンドタスク（`/tools/tasks`）を追加。ggmlは**v1.2.0**へ更新（FP8/NVFP4の量子化スケール対応、internal ops、実験的HRXバックエンド等）。速度倍率の公表値なし。[一次資料](https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1)

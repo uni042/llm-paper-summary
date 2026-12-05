@@ -69,6 +69,13 @@
 
 ## 最新更新
 
+### 2026-12-06 — SGLang v1.0.0／TensorRT Edge-LLM v0.12.1／llama.cpp開発ビルド b13019まで
+
+- **SGLang v1.0.0（正式版、2026-12-04 UTC）**: 0.5系を統合した初の1.x正式版（1,835 PRs）。非推奨flag・環境変数の削除、honorできない設定の起動停止／4xx化、管理routeへの `--admin-api-key` 必須化等のbreaking changeを含む。Rust製sgl-router 0.1.0がsgl-model-gatewayを置き換え、Rust frontend server（実験的）とhybrid model向けunified memory pool（実験的）を追加。新規対応12モデルとCambricon MLU対応も含む。性能値は条件付きの著者報告（DeepSeek-V4.1-Flash PD・GB300でGPU当たり最大+59%等）。[SGLang](inference-engines/sglang/)
+- **TensorRT Edge-LLM v0.12.1（正式版、2026-12-05 UTC）**: Qwen4-35B-A3B対応（NVFP4 baseでDFlash2 / DDTree speculative decoding）、LiquidAI LFM2.5-2.6B / LFM3-1.7BのFP16対応、生成penalty追加、speculative decodingのmemory削減、TensorRT 11 wheel payload（Jetson Thor / DGX Spark）追加。[TensorRT Edge-LLM](inference-engines/tensorrt-edge-llm/)
+- **llama.cpp開発ビルド b13001〜b13019（2026-12-05 UTC）**: Qwen4系MTPのmatmul統合・draft-vocabulary trim、gated-attention系の早期token crop、Hexagon FlashAttention / CUDA F8_E4M3 MMQ等のbackend kernel改善、RPCのrdma_cm対応。正式版はv1.1.1のまま、速度倍率は未公表。[llama.cpp](inference-engines/llama-cpp/)
+- **モデル新規公開は0件**。Ollama v0.40.22-rc0は公開候補版のみで正式版はv0.40.21のまま、TensorRT-LLM v1.4.0rc5も公開候補版のみで正式版はv1.3.0のまま。その他の監視対象（vLLM v0.34.0 / TensorRT-LLM v1.3.0正式版 / Transformers v5.26.0 / ExLlamaV3 v1.7.0 / LMDeploy v0.18.0 / vLLM-Omni v0.34.0 / MLX v0.32.5 / MLX-LM v0.32.2 / DeepSpeed v0.20.2 / OpenVINO GenAI 2026.5.0.0 / ROCm 7.14.0等）と、収録済みLLM系列（Qwen / DeepSeek / Gemma / Llama / Mistral / GLM / Kimi / MiniMax / Phi / Nemotron / GPT / Claude / Gemini / Grok / MiniCPM / StepFun / Liquid AI）に重要更新なし。HF上の既存repo修正（nvidia Nemotron-Labs-Sigma-distill系のファイル更新＝2026-11-12公開分の再掲、openbmb MiniCPM5-15B-A2.5BのGGUF変種追加）は新規LLM公開として記録しない。
+
 ### 2026-12-05 — Qwen4-35B-A3B公開／llama.cpp v1.1.1／Transformers v5.26.0／Ollama v0.40.21／ExLlamaV3 v1.7.0
 
 - **Qwen4-35B-A3B（2026-12-04 UTC、重み公開）**: Qwen4系列初のopen-weightモデル（LLMリリース側のQwen系ページに記録）。以下のフレームワーク更新はいずれもこの公開への同日対応が中心。

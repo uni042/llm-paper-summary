@@ -29,6 +29,17 @@ SGLangの主要な機能・性能更新を継続的に記録する集約ペー�
 
 以下の更新履歴は、**cache階層、長文処理、MoE負荷分散、speculative path、GPU同期削減**の拡張を追う。
 
+## 2026-12-05 — v1.0.0（正式版）
+
+- 1,835 PRs / 418 contributors。0.5系で開発した能力を統合し、1.x系を開始する初の正式版。1.xの方針として「明示した設定を黙って上書きするのはバグ」「文書化されたflag・環境変数・route・Engine APIは、先行する1.xで非推奨警告なしに削除・改名しない」「実験的機能は明示する」を掲げる（書面の互換性ポリシーは今後）。
+- **Breaking change（起動・契約の厳格化）**: 0.5で非推奨だったflag・選択値・環境変数を削除し、使用すると置換先を名指しして起動が止まる。honorできない設定は警告して調整・無視するのではなく、起動停止または4xxで拒否する。管理route（weight更新、LoRA load/unload、profiling、`/pause_generation`等）は `--admin-api-key`（または `SGLANG_ADMIN_API_KEY`）が必須となり、`--api-key` だけでは403になる。不正なrequestも後段で失敗・crashせず入口で4xxを返すよう対象を拡大。あわせてPD multiplexing（`--enable-pdmux`）と `--moe-runner-backend triton_kernel` を削除し、kernel packagingを変更（FA3は `sgl-fa3` wheel、FlashMLAは `sgl-flash-mla` wheelへ分離、`flash-attn-4` は既定でインストールしない）。
+- **sgl-router 0.1.0**: Rust製routerの初のversioned releaseで、PD分離構成を含むworker間振り分けを担う。従来の `sgl-model-gateway` はリポジトリから削除され、置き換えられた。SGLangのDocker imageに同梱される。
+- **Rust serving stack（実験的・既定off）**: Rust frontend server（`sglang-server`、`SGLANG_RUST_SERVER=1` で有効化）がPython serverのHTTP APIのほぼ全体（OpenAI chat/completions、`/v1/responses`、Anthropic Messages、Ollama、score、embeddings、rerank、session、管理・weight更新route、HTTP/2）をカバー。対応modelではchat renderingとmultimodal前処理もRust（`sglang-processor`）で実行する。
+- **Unified memory pool（実験的）**: hybrid Mamba/GDN・SWA model向けに `--enable-unified-memory` でKV poolとstate poolの固定分割をやめ、1つのbufferを共有して容量を負荷へ追従させる。
+- **性能（公式release記載・著者報告・条件付き）**: DeepSeek-V4.1-FlashのPD serving（GB300、agentic multi-turn）でGPU当たりthroughput最大+59%。同modelで長い共有prefix条件（4×B300）のfirst tokenが36〜49%早期化。Qwen3-235B FP8・TP4・MI325Xでは低concurrencyのoutput throughputが2倍超。Gemma-4（H200）ではFP8 KV cache（opt-in）で保持token数が2倍になりoutput throughput最大+25%。multi-LoRA + pipeline parallelismではLlama-3.1-70B（2×H200）でoutput throughput 5.6倍。Paged Expertsのdisk pagingにより、DeepSeek-V4-Flash（167 GB checkpoint）が16 GBのRTX 5070 Ti + 62 GB RAMで約14 tok/sで動作する。いずれも対象model・hardware・負荷条件に限定した値で、同時効果や他条件への外挿は保証しない。
+- **新モデル・platform**: 新規対応12モデル（Kimi-K3.1-Pro、ERNIE-5.5-Flash、LFM3系、Unlimited-OCR-2等。モデル自体の新規公開ではなくSGLang側の対応追加）。Cambricon MLU対応を追加し、T-Head SAIL PPU対応をMLA model・FA3/FlashMLA・MTP/EAGLE・CUDA Graphへ拡大。
+- [v1.0.0 release](https://github.com/sgl-project/sglang/releases/tag/v1.0.0) / [LMSYS公式ブログ](https://www.lmsys.org/blog/2026-12-04-sglang-v1)
+
 ## 2026-11-03 — v0.5.23（正式版）
 
 - 1,007 PRs / 257 contributors。新モデル: Muse Spark Open、Beam-1.0、MiniMax-M3.1-Flash、MiniCPM-V 4.7等。Google TPU7x対応（SGLang-TorchTPUプラグイン経由）。DockerはCUDA 13、ROCm 10等を提供。FlashInfer 0.7.2へ更新。
