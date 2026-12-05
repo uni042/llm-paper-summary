@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e5a81e4de3ceff35-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2110.03360",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2110.03360",
+    "identity_tokens": [
+      "arXiv:2110.03360"
+    ],
+    "reason": "Research着手時の一次全文読解で、対象がVision Transformer（ViT／V-MoE）の画像分類であり、疎なMoEと深層アンサンブルを組み合わせるEfficient Ensemble of Experts（E3）の精度・不確実性・ロバスト性評価が中心と判明した。効率の主張も深層アンサンブル比で最大45%少ないFLOPsというモデル計算量の話であり、LLM推論システム（サービング、スケジューリング、KVキャッシュ、バッチ推論ランタイム等）への直接の技術的貢献は確認できないため、Research化せずborderlineとして記録し再試行しない。",
+    "first_checked_at": "2026-12-05T03:34:46+00:00",
+    "last_checked_at": "2026-12-05T03:34:46+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Sparse MoEs meet Efficient Ensembles"
+  },
+  "processed_at": "2026-12-05T03:34:47+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e5a81e4de3ce",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
