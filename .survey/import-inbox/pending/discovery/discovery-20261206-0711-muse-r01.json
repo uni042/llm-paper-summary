@@ -1,0 +1,206 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261206-latest-b01",
+ "origin": "discovery_latest_search",
+ "reference_main_sha": "d651367714b1fb532ba5c070e423971cd79802d3",
+ "record_count": 13,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2612.05807",
+   "identity_tokens": [
+    "arXiv:2612.05807"
+   ],
+   "title": "Lens-MoRE: Unified Image Generation and Editing with Sparse-to-Dense Post-Training",
+   "reason": "要旨を確認した結果、本論文はテキスト画像生成と編集向け4Bモデルの統一ポストトレーニングとしてMoE-NFTとMoRE-OPDを提案するものであり、推論時にルーティングなしという記述は蒸留後の単一モデル化の帰結に留まり、LLM推論・サービングの実行機構への貢献ではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2612.05807",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-06T07:24:00+09:00",
+   "last_checked_at": "2026-12-06T07:24:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.05370",
+   "identity_tokens": [
+    "arXiv:2612.05370"
+   ],
+   "title": "Layer-first Prefix KV Cache Loading for Low-latency Inference on Huawei CloudMatrix",
+   "reason": "要旨を確認した結果、本論文はプリフィックスKVキャッシュのホスト・デバイス転送がTTFTのボトルネックになる問題に対し、層優先レイアウトとAIVによる細粒度転送で初期層プリフェッチと後続層転送の計算重畳を可能にし、CloudMatrix上でQwen3-32BのP50 TTFTを11.4%削減しており、KVキャッシュ基盤へ直接貢献するためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.05370",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-06T07:24:00+09:00",
+   "last_checked_at": "2026-12-06T07:24:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.05252",
+   "identity_tokens": [
+    "arXiv:2612.05252"
+   ],
+   "title": "CurveK: Throughput-Curve Estimation for Batched Speculative Decoding",
+   "reason": "要旨を確認した結果、本論文はバッチサービング下の投機的デコーディングで共通ドラフト長kの選択が受入パターンに依存する問題に対し、検証器が返す受入深さからスループット曲線を推定してピークを選ぶCurveKを提案し、vLLM上で8B・70Bモデルのスループットを改善しており、投機的デコーディングへ直接貢献するためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.05252",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-06T07:24:00+09:00",
+   "last_checked_at": "2026-12-06T07:24:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.05048",
+   "identity_tokens": [
+    "arXiv:2612.05048"
+   ],
+   "title": "Native Draft Architectures for Speculative Decoding in the Coding Era",
+   "reason": "要旨を確認した結果、本論文はコード生成向け投機的デコーディングで既存ドラフタがコードの反復構造を使えない問題に対し、Grouped State ChannelとNull-Key Attentionを持つ非Transformer型ドラフト機構SpancastとMasked Parallel Tree Decodingを提案し、受入長とトークン間レイテンシを改善しており、投機的デコーディングへ直接貢献するためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.05048",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-06T07:24:00+09:00",
+   "last_checked_at": "2026-12-06T07:24:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.04869",
+   "identity_tokens": [
+    "arXiv:2612.04869"
+   ],
+   "title": "The Budget Decides the Drafter: Cross-Entropy Rates for Speculative Decoding",
+   "reason": "要旨を確認した結果、本論文は投機的デコーディングのドラフタ評価がサービング予算に依存することを示し、木サイズに対する受入トークン数をドラフタの交差エントロピーで表す理論とプロトコルに応じたシャープネス較正を提案してvLLM実験で高速化を示しており、サービング下の投機的デコーディング設計へ直接貢献するためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.04869",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-06T07:24:00+09:00",
+   "last_checked_at": "2026-12-06T07:24:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.04793",
+   "identity_tokens": [
+    "arXiv:2612.04793"
+   ],
+   "title": "A Discrete-Event Simulation Framework for High-Bandwidth Flash",
+   "reason": "要旨を確認した結果、本論文はHigh-Bandwidth FlashのOCP仕様を資源単位で再現する離散イベントシミュレータを構築し、17種のLLMで重みとKVキャッシュの配置が推論スループットを左右することを示すものの、中心的な貢献は新規メモリデバイス自体の仕様検証と干渉解析であり、LLM推論システム機構の提案ではないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.04793",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-06T07:24:00+09:00",
+   "last_checked_at": "2026-12-06T07:24:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.04683",
+   "identity_tokens": [
+    "arXiv:2612.04683"
+   ],
+   "title": "Loop Deeper or Branch Wider? Final-Loop Mixtures for Looped Language Models",
+   "reason": "要旨を確認した結果、本論文はループ型言語モデルの最終ループを並列に分岐して混合するモデル構造を提案し、 perplexity改善と生成時間14-29%削減を示すものの、中心は言語モデルのアーキテクチャと学習比較であり、KVキャッシュ量は不変で推論実行系・サービング機構への具体的貢献は限定的であるためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.04683",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-06T07:24:00+09:00",
+   "last_checked_at": "2026-12-06T07:24:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.04608",
+   "identity_tokens": [
+    "arXiv:2612.04608"
+   ],
+   "title": "When Does a Cheaper LLM Serving Benchmark Pick the Wrong Deployment? A Preregistered Test Across Models and Engines",
+   "reason": "要旨を確認した結果、本論文はLLMサービングベンチマークが多呼出しアプリを独立リクエストへ平坦化することで配置選択を誤るかをvLLM・SGLangで事前登録検証した計測研究であり、サービング評価手法への示唆はあるものの、新規の推論・サービング機構や最適化の提案ではないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.04608",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-06T07:24:00+09:00",
+   "last_checked_at": "2026-12-06T07:24:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.04363",
+   "identity_tokens": [
+    "arXiv:2612.04363"
+   ],
+   "title": "Lightning Context Parallel",
+   "reason": "要旨を確認した結果、本論文は長文脈注意の文脈並列で集合通信とカーネルが分離する問題に対し、通信を単一のFlashAttention-4カーネルへ融合したLightning Context Parallelを提案し、B200上で既存文脈並列ライブラリ比で幾何平均最大1.39倍のカーネル高速化とvLLM-Omni等での前向きレイテンシ削減を示しており、注意カーネルと分散推論へ直接貢献するためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.04363",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-06T07:24:00+09:00",
+   "last_checked_at": "2026-12-06T07:24:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.04275",
+   "identity_tokens": [
+    "arXiv:2612.04275"
+   ],
+   "title": "Who Should Share a Scale? Correction-Aware Token Regrouping for Multimodal KV Cache Quantization",
+   "reason": "要旨を確認した結果、本論文はマルチモーダルKVキャッシュのブロック量子化でスケール共有相手が再構成誤差を左右する問題に対し、Jensen補正後の注意出力誤差でトークン再編を最適化するCATRを提案し、学習なしで実効ビット幅を14.0-24.9%削減しており、KVキャッシュ量子化へ直接貢献するためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.04275",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-06T07:24:00+09:00",
+   "last_checked_at": "2026-12-06T07:24:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2612.04466",
+   "identity_tokens": [
+    "arXiv:2612.04466"
+   ],
+   "title": "CASC: Cross-Attention Safety Critic for Failure Prediction and Mitigation",
+   "reason": "要旨を確認した結果、本論文は自動運転向けVLAの安全失敗を基盤モデルの潜在状態から予測するCross-Attention Safety Criticの提案であり、KVキャッシュへの言及は予測器の入力資源としての利用に留まり、扱う対象は運転行動の失敗予測・軽減であってLLM推論・サービング機構ではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2612.04466",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-06T07:24:00+09:00",
+   "last_checked_at": "2026-12-06T07:24:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.03355",
+   "identity_tokens": [
+    "arXiv:2612.03355"
+   ],
+   "title": "LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems",
+   "reason": "要旨を確認した結果、本論文は隠れ状態やKVキャッシュを交換するマルチエージェント潜在通信を統一的なレイテンシ・ペイロード会計で評価するLatentCommBenchを提案するものの、新規の推論通信機構ではなく既存手法がテキスト通信に劣るというベンチマーク・診断結果が中心であり、推論システムへの直接貢献は弱いためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.03355",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-06T07:24:00+09:00",
+   "last_checked_at": "2026-12-06T07:24:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.03125",
+   "identity_tokens": [
+    "arXiv:2612.03125"
+   ],
+   "title": "Supporting Time Series and Tabular Foundation Models in BigQuery",
+   "reason": "要旨を確認した結果、本論文はBigQuery内で時系列・表形式基盤モデルを動かすためのプリフィル・デコード分離やKVキャッシュ放送等の実行最適化を報告するものの、対象はLLMではなくTimesFM・TabFMのデータベース内推論であり、LLM推論システムへの適用は間接的であるためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.03125",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-06T07:24:00+09:00",
+   "last_checked_at": "2026-12-06T07:24:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261206-latest-title-screen-b01",
+ "origin": "discovery_latest_search",
+ "reference_main_sha": "d651367714b1fb532ba5c070e423971cd79802d3",
+ "record_count": 1,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2612.05130",
+   "identity_tokens": [
+    "arXiv:2612.05130"
+   ],
+   "title": "Normative Anatomical Modelling for Fair Glaucoma Diagnosis in Vision-Language Models",
+   "reason": "タイトルを確認した結果、本論文はタイトル自体に緑内障診断という眼科の疾病判定応用が明示されており、LLM推論システムへの技術的貢献を示す要素はタイトルに含まれないため、タイトル先行走査でunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2612.05130",
+   "body_check": "title_screen_only; abstract_not_read; body_not_read",
+   "first_checked_at": "2026-12-06T07:24:00+09:00",
+   "last_checked_at": "2026-12-06T07:24:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  }
+ ]
+}
