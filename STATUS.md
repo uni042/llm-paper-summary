@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-12-06 04:26:41 JST**
+> 自動生成: **2026-12-06 07:28:44 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -13,9 +13,9 @@
 |---|---:|
 | 収録候補論文数 | **2319** |
 | 未claim Research job | **2319** |
-| 直近24hのResearch処理完了 | **60** |
+| 直近24hのResearch処理完了 | **55** |
 | 最終Research処理完了 | **12-06 02:55:00 JST** |
-| 最終Discovery探索完了 | **12-06 03:03:29 JST** |
+| 最終Discovery探索完了 | **12-06 07:25:55 JST** |
 | 整合性異常 | **0** |
 
 ## 16KB未満論文サマリーの再監査
@@ -51,13 +51,13 @@
 
 | 指標 | 件数 |
 |---|---:|
-| 探索候補総数 | **157608** |
-| 処理済み | **46059** |
+| 探索候補総数 | **157614** |
+| 処理済み | **46065** |
 | 未処理Discovery候補 | **111549** |
 | 収録済み | **6112** |
-| Research / Audit候補へ昇格済み | **630** |
-| 無関係として除外 | **26605** |
-| 微妙として除外 | **12712** |
+| Research / Audit候補へ昇格済み | **628** |
+| 無関係として除外 | **26608** |
+| 微妙として除外 | **12717** |
 
 ### 探索候補の事前フィルタリング（可逆）
 
@@ -116,7 +116,7 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **12-05 13:46:32 JST（14時間40分前）** |
+| 最終maintenance完了 | **12-05 13:46:32 JST（17時間42分前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |
@@ -137,18 +137,18 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 | 指標 | 現在値 |
 |---|---:|
 | 直近6hのResearch完了 | **13** |
-| 直近6hのDiscovery run | **3** |
-| 直近6hのDiscovery本文確認・分類 | **60** |
+| 直近6hのDiscovery run | **5** |
+| 直近6hのDiscovery本文確認・分類 | **74** |
 | 最終Research完了 | **12-06 02:55:00 JST** |
-| 最終Discovery完了 | **12-06 03:03:29 JST** |
+| 最終Discovery完了 | **12-06 07:25:55 JST** |
 
 ### 最新Library-first run
 
 - Research: **12-06 02:55:00 JST** / worker — / run antigravity-20261206-0255-r01 / 成果 **1件**
   - evidence: .survey/import-inbox/results/research/2026-2603.20105-the-y-combinator-for-llms-solving-long-context-rot-with-calculus.json
-- Discovery: **12-06 03:03:29 JST** / worker antigravity-local / run antigravity-20261206-0233-r01::chunk-0001-of-0003
-  - 本文確認・分類 **20件** / accept **15件** / unrelated+borderline **5件**
-  - evidence: .survey/import-inbox/results/discovery/discovery-20261206-0233-antigravity-r01--chunk-0001-of-0003.json
+- Discovery: **12-06 07:25:55 JST** / worker muse / run muse-20261206-latest-title-screen-b01
+  - 本文確認・分類 **1件** / accept **0件** / unrelated+borderline **1件**
+  - evidence: .survey/import-inbox/results/discovery/discovery-20261206-0711-muse-title-screen-b01.json
 
 ### Codex探索成果の反映状況
 
