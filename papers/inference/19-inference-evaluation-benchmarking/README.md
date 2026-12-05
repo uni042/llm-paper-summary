@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（344本）
+## 自動生成の論文一覧（346本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -269,6 +269,10 @@
 - **2026-11 · [Glance, then Select: Evidence-Tempered Visual Token Selection for Extremely Compressed Multimodal LLMs](2026-2611.20006-glance-then-select-evidence-tempered-visual-token-selection-for-extremel.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   低解像度で全体を見て質問に関係する領域だけを原解像度で符号化し直す一瞥エンコーダと、証拠で傾けた多様性選択により、視覚トークン5%でQwen3.5-4Bの全トークン性能の91.6%を保持し、4K画像の初回トークンまでの時間を3.1倍速くした視覚トークン削減。
+
+- **2026-11 · [Fast to Start, Slow to Finish: Revisiting Position-Independent Caching for Reasoning Models](2026-2611.41720-fast-to-start-slow-to-finish-revisiting-position-independent-caching-for.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  位置非依存キャッシュの既存修復8手法を推論モデルで再評価すると、初トークンは速くても推論が長引いて完了が遅くなる場合があることを示し、損害の原因であるKVのずれを固定文での編纂・選択的再計算・平均変化の伝播の3段で直す学習不要レシピを提案する再評価と修復の研究。
 
 - **2026-11 · [Direct GPU Energy Measurements of Batch-Level Sharing in Mixture-of-Experts and Recurrent Models](2026-2611.11696-direct-gpu-energy-measurements-of-batch-level-sharing-in-mixture-of-expe.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -865,6 +869,10 @@
 - **2026-03 · [SCA: Segment-Wise CoT Compression with Answer Alignment](2026-2603.07598-sca-segment-wise-cot-compression-with-answer-alignment.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   生成文を思考と回答のセグメントへ分け、圧縮報酬を成功した思考トークンだけへ流し、回答は凍結した元モデルへの長さと分布の整合で守る後学習により、精度と回答の形を保ったまま思考トークンを3〜4割削るCoT圧縮方式。
+
+- **2026-03 · [EcoThink: A Green Adaptive Inference Framework for Sustainable and Accessible Agents](2026-2603.25498-ecothink-a-green-adaptive-inference-framework-for-sustainable-and-access.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  蒸留ルーターがクエリの複雑さを判定し、事実検索を検索拡張と量子化小型モデルの低エネルギー経路へ、複雑な推論だけを検証付きの深い経路へ振り分ける適応型推論を提案し、9ベンチマークで推論エネルギーを平均40.4パーセント、ウェブ知識検索では最大81.9パーセント削減しながら全体性能の統計的な有意差なしを実測した。
 
 - **2026-03 · [AE-LLM: Adaptive Efficiency Optimization for Large Language Models](2026-2603.20492-ae-llm-adaptive-efficiency-optimization-for-large-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

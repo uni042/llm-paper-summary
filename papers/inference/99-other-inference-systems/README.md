@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（975本）
+## 自動生成の論文一覧（982本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -610,6 +610,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   キャッシュしたチャンク状態をクエリ依存の重みで合成する方式で、混み合った長文脈でも選択的検索を保ち、上位N件だけ使うスパース版では符号化コストを文脈長ほぼ非依存にする。
 
+- **2026-10 · [VLA-ACL: Action-Consistent Visual Token Pruning for Efficient Vision-Language-Action Models](2026-2610.08133-vla-acl-action-consistent-visual-token-pruning-for-efficient-vision-lang.md)**  
+  実装：[✓](https://github.com/du-owen/VLA-ACL) ・ リポジトリ内被引用：0  
+  凍結した視覚言語行動モデルの前で視覚トークンを選ぶ軽量なスコアラを、枝刈り後の行動が全トークン時の教師行動と一致するよう学習することで、視覚トークンを最大87.5%削りながら成功率をほぼ保ち、計算量を最大75%削減する。
+
 - **2026-10 · [Video Codec-Guided Training-Free Token Compression for Video Large Language Models](2026-2610.12959-video-codec-guided-training-free-token-compression-for-video-large-langu.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   視覚トークン圧縮の決定コストに着目し、動画コーデックの残差で保護候補を絞り、動きベクトルを参照連鎖で伝播させて時間マージの候補を局所化することで、FlashVID同等の性能のまま特徴比較回数を最大96.6%削減した学習不要の研究。
@@ -1058,6 +1062,10 @@
   実装：[✓](https://github.com/taeilkim2465/agentic_memory_distillation) ・ リポジトリ内被引用：0  
   提案手法AMD（Agent メモリ Distillation）は、教師が成功した道具呼び出し軌跡から、作業全体の戦略を示す作業手順記憶（Workflow メモリ）、実際の道具呼び出し列を示す部分作業記憶（Subtask メモリ）、個別関数の呼び方を示す関数記憶（Function メモリ）を別々に構築する。
 
+- **2026-08 · [Aero Realtime: Fully Aligned Input-Output Streams for Low-Latency Streaming Multimodal Generation](2026-2608.08469-aero-realtime-fully-aligned-input-output-streams-for-low-latency-streami.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  映像・音声・テキスト出力を約80ミリ秒の共通時間格子へ整列させ、各スロットで語彙トークンか沈黙トークンを予測することで入力と出力を同時に進める4Bの二重ストリーミングモデルを提案し、KVキャッシュを再利用するデルタ型推論によりA6000を4台使った20分間の連続ストリームで処理遅れ中央値84ミリ秒、95パーセンタイル173ミリ秒を実測した。
+
 - **2026-07 · [Your Reasoning Model Knows What Counts: Self-Guided Chain-of-Thought Pruning for Efficient Reasoning](2026-c187be9e4f6f-your-reasoning-model-knows-what-counts-self-guided-chain-of-thought-prun.md)**  
   実装：[✓](https://github.com/HammerScholar/SGP-CoT) ・ リポジトリ内被引用：0  
   推論モデルの冗長な思考を、外部監督ではなくモデル自身の尤度で測った答えへの影響と一貫性への影響で切り分け、不要な推論単位だけを外した選好学習で、長さを20〜50%削りながら正解率を保つ自己誘導型枝刈り方式。
@@ -1193,6 +1201,10 @@
 - **2026-07 · [ChronoStitch: Training-Free Composition of Visual KV Memories for Long-Horizon Temporal Reasoning](2026-2607.19547-chronostitch-training-free-composition-of-visual-kv-memories-for-long-ho.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   独立に保存した視覚KVキャッシュを、3軸の回転位置への再基底化とずれの大きいトークンの選択的再計算で学習なしに合成し、時間推論の精度を素朴な連結より改善しつつ、共同プリフィルより3.3倍速く質問へ答える方法。
+
+- **2026-07 · [Auto: The AGI Compiler](2026-2607.04542-auto-the-agi-compiler.md)**  
+  実装：[✓](https://github.com/RightNow-AI/auto) ・ リポジトリ内被引用：0  
+  エージェントの振る舞いを記録して決定的な部分を測り、検証済みプログラムや蒸留専門家へ抽出して能力を物理的に封じたWebAssembly成果物として出し、校正済みガードと参照エージェントへのフォールバックで再コンパイルを回すコンパイラを提案し、560スパンの87.1パーセントの決定性と、300件ストリームでの限界コスト59から2マイクロドルへの低下を実測した。
 
 - **2026-07 · [An Efficient vLLM-Based Inference Pipeline for Unified Audio Understanding and Generation](2026-2607.02119-an-efficient-vllm-based-inference-pipeline-for-unified-audio-understandi.md)**  
   実装：[✓](https://github.com/whr-a/vllm/tree/opuslm) ・ リポジトリ内被引用：0  
@@ -1666,6 +1678,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   長文脈の大規模言語モデルでは、生成済み履歴を鍵値キャッシュ（KV キャッシュ）へ蓄積すると、復号のたびに参照する過去位置が増える。この方式は推論時学習（test-time 学習）と長文脈推論の接点にある。
 
+- **2026-04 · [A1: A Fully Transparent Open-Source, Adaptive and Efficient Truncated Vision-Language-Action Model](2026-2604.05672-a1-a-fully-transparent-open-source-adaptive-and-efficient-truncated-visi.md)**  
+  実装：[✓](https://github.com/ATeam-Research/A1) ・ リポジトリ内被引用：0  
+  中間層の行動一致度で視覚言語モデルの早期終了を判定し、フローマッチングのデノイジングを層をまたいでウォームスタートすることで、バックボーンと行動ヘッドを同時に打ち切り、LIBEROで推論時間を72.3%削減しながら成功率96.4%を保つ、完全オープンソースの視覚言語行動モデル。
+
 - **2026-03 · [Why Smaller Is Slower? Dimensional Misalignment in Compressed LLMs](2026-2604.09595-why-smaller-is-slower-dimensional-misalignment-in-compressed-llms.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   圧縮で生じる不規則な次元が実行基盤の整列条件を外してモデルを遅くする現象を三層で切り分け、同じ予算のまま全次元を整列した候補から動的計画法で選び直す後付けの枠組みで、前処理の遅延を最大約一・五倍の高速化まで回復したと報告した。
@@ -1729,6 +1745,10 @@
 - **2026-03 · [InfoDensity: Rewarding Information-Dense Traces for Efficient Reasoning](2026-2603.17310-infodensity-rewarding-information-dense-traces-for-efficient-reasoning.md)**  
   実装：[✓](https://github.com/amao0o0/InfoDensity) ・ リポジトリ内被引用：0  
   そこで、後方からの最大値包絡（suffix-max envelope）によって軌跡全体の形を要約し、同一問題に対する複数生成の相対的な長さで補正する報酬を設計した。原著表2では、DeepSeek-R1-Distill-Qwen-1.5Bの4ベンチマーク平均正答率が36.5%から50.8%へ上がり、平均生成長は11.1千から7.5千トークンへ短縮した。
+
+- **2026-03 · [HybridStitch: Token-Adaptive Model Stitching for Efficient Diffusion Generation](2026-2603.07815-hybridstitch-token-adaptive-model-stitching-for-efficient-diffusion-gene.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  採用されるトークン更新を割当ての単位とし、不一致と確信度のフィードバックで担当モデルをトークンごとに決め、モデル固有のKVバッファで部分実行の文脈を補完する学習不要の拡散生成高速化を提案し、画像生成で最大1.68倍、拡散言語モデルでスループット1.15から1.58倍と推定クエリ費用50から66パーセント減を品質を保って実測した。
 
 - **2026-03 · [HiCI: Hierarchical Construction-Integration for Long-Context Attention](2026-2603.20843-hici-hierarchical-construction-integration-for-long-context-attention.md)**  
   実装：[✓](https://github.com/zengxyyu/HiCI) ・ リポジトリ内被引用：0  
@@ -1837,6 +1857,10 @@
 - **2026-02 · [LLM-CoOpt: A Co-Design and Optimization Framework for Efficient LLM Inference on Heterogeneous Platforms](2026-2602.09323-llm-coopt-a-co-design-and-optimization-framework-for-efficient-llm-infer.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   LLM-CoOptは、一般的なGPUとはメモリ階層や実行単位が異なる計算装置にvLLMを移植したときの推論効率を改善するシステム最適化である。本文第4.3節の5種類のLLaMA系GPTQモデルでは、生成処理量が5.72～12.13%増加し、推論遅延が4.82～6.75%短縮した。
+
+- **2026-02 · [Learning Generative Selection for Best-of-N](2026-2602.02143-learning-generative-selection-for-best-of-n.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  正解が半数以下しか含まれない難しい候補集合から正しい解を選ぶ課題を自動検証付きで合成し、1.7Bの小さい推論モデルを強化学習で選択専用に鍛えることで、多数決や同規模のプロンプト選択を超え、大規模モデルの選択性能に迫る生成選択を実現する。
 
 - **2026-02 · [Krause Synchronization Transformers](2026-2602.11534-krause-synchronization-transformers.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -2037,7 +2061,7 @@
 ### 2年前（2025-01〜2025-12）
 
 - **2025-08 · [Dream 7B: Diffusion Large Language Models](2025-2508.15487-dream-7b-diffusion-large-language-models.md)**  
-  実装：[✓](https://github.com/DreamLM/Dream) ・ リポジトリ内被引用：167  
+  実装：[✓](https://github.com/DreamLM/Dream) ・ リポジトリ内被引用：168  
   自己回帰モデルから初期化した70億拡散言語モデルで、系列全体の反復復元により計画課題と任意順生成を強化し、推論反復数で品質と速度を調整する。
 
 - **2025-03 · [Block Diffusion: Interpolating Between Autoregressive and Diffusion Language Models](2025-2503.09573-block-diffusion-interpolating-between-autoregressive-and-diffusion-langu.md)**  
@@ -2065,7 +2089,7 @@
   Chain of 下書き（CoD）は、推論連鎖（Chain-of-Thought; CoT）の冗長な自然言語を減らし、必要な中間計算だけを短いドラフトとして生成させるprompting方式である。
 
 - **2025-03 · [Qwen2.5-Omni Technical Report](2025-2503.20215-qwen2-5-omni-technical-report.md)**  
-  実装：[✓](https://github.com/QwenLM/Qwen2.5-Omni) ・ リポジトリ内被引用：44  
+  実装：[✓](https://github.com/QwenLM/Qwen2.5-Omni) ・ リポジトリ内被引用：45  
   従来の視覚言語モデルや音声言語モデルを単に接続すると、動画フレームと音声の時間対応が失われやすく、音声出力のために全文の生成完了を待つ設計では初回音声までの遅延が大きい。原著の7B級モデルは、音声・映像を混合するOmniBenchで平均56.13%を示し、比較表のGemini 1.5 Proの42.91%を上回った。
 
 - **2025-02 · [Training Language Models to Reason Efficiently](2025-2502.04463-training-language-models-to-reason-efficiently.md)**  
@@ -2077,7 +2101,7 @@
   CoT-Valveは、推論モデルが簡単な問題にも長い思考連鎖（Chain of Thought、CoT）を生成してしまう無駄を減らし、同じ重みを基盤とするモデルで思考列の長さを柔軟に変える手法である。
 
 - **2025-09 · [Qwen3-Omni Technical Report](2025-2509.17765-qwen3-omni-technical-report.md)**  
-  実装：✓ ・ リポジトリ内被引用：34  
+  実装：✓ ・ リポジトリ内被引用：35  
   Qwen3-Omniは、テキスト、画像、音声、動画の入力を統合し、テキスト応答と音声応答を生成する大規模多モーダルモデルである。原著の理論的な初回パケット遅延は、同時要求1件で音声入力234ms、動画を含む入力547msである。
 
 - **2025-07 · [Step-3 is Large yet Affordable: Model-system Co-design for Cost-effective Decoding](2025-2507.19427-step-3-is-large-yet-affordable-model-system-co-design-for-cost-effective.md)**  
@@ -2101,7 +2125,7 @@
   従来の全履歴追記方式では、過去の検索結果が毎ターンのプロンプトへ残るため、文脈長に比例して鍵値キャッシュの容量が増え、注意計算や再入力の費用も高くなる。16目標の多段質問応答では、Qwen2.5-14B-Instructの完全一致数0.567に対しMEM1は1.97、ピークトークン数は3,840に対し1,040、推論時間は29.7秒に対し8.70秒だった。
 
 - **2025-05 · [Llama-Nemotron: Efficient Reasoning Models](2025-2505.00949-llama-nemotron-efficient-reasoning-models.md)**  
-  実装：✓ ・ リポジトリ内被引用：19  
+  実装：✓ ・ リポジトリ内被引用：20  
   Nano（80億）、Super（490億）、Ultra（2530億）の3規模を提供し、通常の会話と詳細な推論を同じモデルで切り替えられる。実測ではSuperが単一H100上、バッチ256の指定条件で元のLlama 3.3-70Bに対して5倍のスループットを報告し、Ultraは8枚のH100で元のLlama 3.1-405Bに対して1.71倍の遅延改善を得た。
 
 - **2025-10 · [DeepSeek-OCR: Contexts Optical Compression](2025-2510.18234-deepseek-ocr-contexts-optical-compression.md)**  
@@ -3150,13 +3174,13 @@
   実装：✓ ・ リポジトリ内被引用：30  
   本研究は、言語モデルの推論精度を高めるために長い自然言語の思考連鎖（Chain of Thought; CoT）を生成すると、回答前の自己回帰復号に多くの時間がかかる問題を扱う。自然言語の思考文を一度すべて生成してから圧縮する方式ではない。
 
+- **2024-09 · [Moshi: a speech-text foundation model for real-time dialogue](2024-2410.00037-moshi-a-speech-text-foundation-model-for-real-time-dialogue.md)**  
+  実装：[✓](https://github.com/kyutai-labs/moshi) ・ リポジトリ内被引用：27  
+  Moshiは、音声認識、テキストLLM、音声合成を順番に実行する音声対話システムを、入力音声を聞きながら出力音声を生成する全二重の音声言語モデルへ置き換える研究である。音声質問応答の零例評価では、MoshiがWeb Questions 26.6%、LLaMA Questions 62.3%、音声版TriviaQA 22.8%の正答率を示した。
+
 - **2024-12 · [NVILA: Efficient Frontier Visual Language Models](2024-2412.04468-nvila-efficient-frontier-visual-language-models.md)**  
   実装：[✓](https://github.com/NVlabs/VILA) ・ リポジトリ内被引用：26  
   NVILAは解像度を先に上げて必要な情報を取り込み、その後に空間・時間方向の冗長性を圧縮する「拡大してから圧縮する（scale-then-compress）」設計を採用する。
-
-- **2024-09 · [Moshi: a speech-text foundation model for real-time dialogue](2024-2410.00037-moshi-a-speech-text-foundation-model-for-real-time-dialogue.md)**  
-  実装：[✓](https://github.com/kyutai-labs/moshi) ・ リポジトリ内被引用：26  
-  Moshiは、音声認識、テキストLLM、音声合成を順番に実行する音声対話システムを、入力音声を聞きながら出力音声を生成する全二重の音声言語モデルへ置き換える研究である。音声質問応答の零例評価では、MoshiがWeb Questions 26.6%、LLaMA Questions 62.3%、音声版TriviaQA 22.8%の正答率を示した。
 
 - **2024-11 · [XGrammar: Flexible and Efficient Structured Generation Engine for Large Language Models](2024-2411.15100-xgrammar-flexible-and-efficient-structured-generation-engine-for-large-l.md)**  
   実装：[✓](https://github.com/mlc-ai/xgrammar) ・ リポジトリ内被引用：17  
@@ -3715,6 +3739,10 @@
 - **2023-05 · [Flover: A Temporal Fusion Framework for Efficient Autoregressive Model Parallel Inference](2023-2305.13484-flover-a-temporal-fusion-framework-for-efficient-autoregressive-model-pa.md)**  
   実装：[✓](https://github.com/YJHMITWEB/Flover) ・ リポジトリ内被引用：0  
   到着したリクエストを単一推論ストリームのイテレーション境界で融合し、終了分の孤立メモリを移動量最小のシャッフルで詰めることで、ポアソン到着でFasterTransformer比最大11.2倍、出力長ばらつき条件で6.8倍を達成した自己回帰モデル向け推論枠組み。
+
+- **2023-05 · [Fine-Tuning Language Models with Just Forward Passes](2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md)**  
+  実装：[✓](https://github.com/princeton-nlp/MeZO) ・ リポジトリ内被引用：0  
+  逆伝播を使わず順伝播2回だけの損失差から勾配を推定する0次最適化を、乱数種の再生成で推論と同じメモリに収まるよう実装し直し、30B級モデルまでファインチューニングできることを示した研究。
 
 - **2023-05 · [Finding the Pillars of Strength for Multi-Head Attention](2023-2305.14380-finding-the-pillars-of-strength-for-multi-head-attention.md)**  
   実装：[✓](https://github.com/SenticNet/GHA) ・ リポジトリ内被引用：0  

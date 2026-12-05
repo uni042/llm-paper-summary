@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（166本）
+## 自動生成の論文一覧（167本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -345,6 +345,10 @@
 - **2026-03 · [Trust-Aware Routing for Distributed Generative AI Inference at the Edge](2026-2603.28622-trust-aware-routing-for-distributed-generative-ai-inference-at-the-edge.md)**  
   実装：[✓](https://github.com/anonymous-123qh/g-trac/tree/main/deployment) ・ リポジトリ内被引用：0  
   G-TRAC（Generative Trust-Aware Routing and 適応的 Chaining）は、単一ノードでは実行できない生成AIモデルを複数の異種エッジ端末へ分割配置する際、どの端末の列を通して推論を進めるかを決める協調制御方式である。
+
+- **2026-03 · [RoboECC: Multi-Factor-Aware Edge-Cloud Collaborative Deployment for VLA Models](2026-2603.20711-roboecc-multi-factor-aware-edge-cloud-collaborative-deployment-for-vla-m.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  視覚言語行動モデルの構造とGPU性能をモデル化してエッジ・クラウド間の最適分割点を自動探索し、帯域変動はLSTM予測とパラメータ共有プール内の分割点移動で吸収することで、エッジ単独比で最大3.28倍の高速化を得る協調配置フレームワーク。
 
 - **2026-03 · [MobileLLM-Flash: Latency-Guided On-Device LLM Design for Industry Scale Deployment](2026-2603.15954-mobilellm-flash-latency-guided-on-device-llm-design-for-industry-scale-d.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
