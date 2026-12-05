@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-12-05T17:34:16+00:00",
-  "record_count": 26808,
+  "updated_at": "2026-12-05T22:25:46+00:00",
+  "record_count": 26811,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -414181,6 +414181,42 @@
         "papers/inference/15-inference-simulation-emulation/2017-1712.05889-ray-a-distributed-framework-for-emerging-ai-applications.md"
       ],
       "title": "HOLMES: Health OnLine Model Ensemble Serving for Deep Learning Models in Intensive Care Units"
+    },
+    "arXiv:2612.05807": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.05807",
+      "identity_tokens": [
+        "arXiv:2612.05807"
+      ],
+      "reason": "要旨を確認した結果、本論文はテキスト画像生成と編集向け4Bモデルの統一ポストトレーニングとしてMoE-NFTとMoRE-OPDを提案するものであり、推論時にルーティングなしという記述は蒸留後の単一モデル化の帰結に留まり、LLM推論・サービングの実行機構への貢献ではないためunrelatedとした。",
+      "first_checked_at": "2026-12-05T22:25:41+00:00",
+      "last_checked_at": "2026-12-05T22:25:41+00:00",
+      "linked_from": [],
+      "title": "Lens-MoRE: Unified Image Generation and Editing with Sparse-to-Dense Post-Training"
+    },
+    "arXiv:2612.04466": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.04466",
+      "identity_tokens": [
+        "arXiv:2612.04466"
+      ],
+      "reason": "要旨を確認した結果、本論文は自動運転向けVLAの安全失敗を基盤モデルの潜在状態から予測するCross-Attention Safety Criticの提案であり、KVキャッシュへの言及は予測器の入力資源としての利用に留まり、扱う対象は運転行動の失敗予測・軽減であってLLM推論・サービング機構ではないためunrelatedとした。",
+      "first_checked_at": "2026-12-05T22:25:41+00:00",
+      "last_checked_at": "2026-12-05T22:25:41+00:00",
+      "linked_from": [],
+      "title": "CASC: Cross-Attention Safety Critic for Failure Prediction and Mitigation"
+    },
+    "arXiv:2612.05130": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.05130",
+      "identity_tokens": [
+        "arXiv:2612.05130"
+      ],
+      "reason": "タイトルを確認した結果、本論文はタイトル自体に緑内障診断という眼科の疾病判定応用が明示されており、LLM推論システムへの技術的貢献を示す要素はタイトルに含まれないため、タイトル先行走査でunrelatedとした。",
+      "first_checked_at": "2026-12-05T22:25:43+00:00",
+      "last_checked_at": "2026-12-05T22:25:43+00:00",
+      "linked_from": [],
+      "title": "Normative Anatomical Modelling for Fair Glaucoma Diagnosis in Vision-Language Models"
     }
   }
 }

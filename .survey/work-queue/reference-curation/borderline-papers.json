@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-05T17:34:15+00:00",
-  "record_count": 13031,
+  "updated_at": "2026-12-05T22:25:46+00:00",
+  "record_count": 13036,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -211469,6 +211469,71 @@
       ],
       "borderline_recheck_count": 0,
       "title": "EDEN: Enabling Energy-Efficient, High-Performance Deep Neural Network Inference Using Approximate DRAM"
+    },
+    "arXiv:2612.04793": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.04793",
+      "identity_tokens": [
+        "arXiv:2612.04793"
+      ],
+      "reason": "要旨を確認した結果、本論文はHigh-Bandwidth FlashのOCP仕様を資源単位で再現する離散イベントシミュレータを構築し、17種のLLMで重みとKVキャッシュの配置が推論スループットを左右することを示すものの、中心的な貢献は新規メモリデバイス自体の仕様検証と干渉解析であり、LLM推論システム機構の提案ではないためborderlineとした。",
+      "first_checked_at": "2026-12-05T22:25:40+00:00",
+      "last_checked_at": "2026-12-05T22:25:40+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "A Discrete-Event Simulation Framework for High-Bandwidth Flash"
+    },
+    "arXiv:2612.04683": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.04683",
+      "identity_tokens": [
+        "arXiv:2612.04683"
+      ],
+      "reason": "要旨を確認した結果、本論文はループ型言語モデルの最終ループを並列に分岐して混合するモデル構造を提案し、 perplexity改善と生成時間14-29%削減を示すものの、中心は言語モデルのアーキテクチャと学習比較であり、KVキャッシュ量は不変で推論実行系・サービング機構への具体的貢献は限定的であるためborderlineとした。",
+      "first_checked_at": "2026-12-05T22:25:41+00:00",
+      "last_checked_at": "2026-12-05T22:25:41+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Loop Deeper or Branch Wider? Final-Loop Mixtures for Looped Language Models"
+    },
+    "arXiv:2612.04608": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.04608",
+      "identity_tokens": [
+        "arXiv:2612.04608"
+      ],
+      "reason": "要旨を確認した結果、本論文はLLMサービングベンチマークが多呼出しアプリを独立リクエストへ平坦化することで配置選択を誤るかをvLLM・SGLangで事前登録検証した計測研究であり、サービング評価手法への示唆はあるものの、新規の推論・サービング機構や最適化の提案ではないためborderlineとした。",
+      "first_checked_at": "2026-12-05T22:25:41+00:00",
+      "last_checked_at": "2026-12-05T22:25:41+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "When Does a Cheaper LLM Serving Benchmark Pick the Wrong Deployment? A Preregistered Test Across Models and Engines"
+    },
+    "arXiv:2612.03355": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.03355",
+      "identity_tokens": [
+        "arXiv:2612.03355"
+      ],
+      "reason": "要旨を確認した結果、本論文は隠れ状態やKVキャッシュを交換するマルチエージェント潜在通信を統一的なレイテンシ・ペイロード会計で評価するLatentCommBenchを提案するものの、新規の推論通信機構ではなく既存手法がテキスト通信に劣るというベンチマーク・診断結果が中心であり、推論システムへの直接貢献は弱いためborderlineとした。",
+      "first_checked_at": "2026-12-05T22:25:41+00:00",
+      "last_checked_at": "2026-12-05T22:25:41+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems"
+    },
+    "arXiv:2612.03125": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.03125",
+      "identity_tokens": [
+        "arXiv:2612.03125"
+      ],
+      "reason": "要旨を確認した結果、本論文はBigQuery内で時系列・表形式基盤モデルを動かすためのプリフィル・デコード分離やKVキャッシュ放送等の実行最適化を報告するものの、対象はLLMではなくTimesFM・TabFMのデータベース内推論であり、LLM推論システムへの適用は間接的であるためborderlineとした。",
+      "first_checked_at": "2026-12-05T22:25:41+00:00",
+      "last_checked_at": "2026-12-05T22:25:41+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Supporting Time Series and Tabular Foundation Models in BigQuery"
     }
   }
 }

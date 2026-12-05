@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-10c7314f7d570bb5-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.03125",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.03125",
+    "identity_tokens": [
+      "arXiv:2612.03125"
+    ],
+    "reason": "要旨を確認した結果、本論文はBigQuery内で時系列・表形式基盤モデルを動かすためのプリフィル・デコード分離やKVキャッシュ放送等の実行最適化を報告するものの、対象はLLMではなくTimesFM・TabFMのデータベース内推論であり、LLM推論システムへの適用は間接的であるためborderlineとした。",
+    "first_checked_at": "2026-12-05T22:25:41+00:00",
+    "last_checked_at": "2026-12-05T22:25:41+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Supporting Time Series and Tabular Foundation Models in BigQuery"
+  },
+  "processed_at": "2026-12-05T22:25:41+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-10c7314f7d57",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

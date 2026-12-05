@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-10c7314f7d570bb5-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.04608",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.04608",
+    "identity_tokens": [
+      "arXiv:2612.04608"
+    ],
+    "reason": "要旨を確認した結果、本論文はLLMサービングベンチマークが多呼出しアプリを独立リクエストへ平坦化することで配置選択を誤るかをvLLM・SGLangで事前登録検証した計測研究であり、サービング評価手法への示唆はあるものの、新規の推論・サービング機構や最適化の提案ではないためborderlineとした。",
+    "first_checked_at": "2026-12-05T22:25:41+00:00",
+    "last_checked_at": "2026-12-05T22:25:41+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "When Does a Cheaper LLM Serving Benchmark Pick the Wrong Deployment? A Preregistered Test Across Models and Engines"
+  },
+  "processed_at": "2026-12-05T22:25:41+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-10c7314f7d57",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
