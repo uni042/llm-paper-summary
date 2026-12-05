@@ -3712,6 +3712,10 @@
   実装：✓ ・ リポジトリ内被引用：1  
   本論文の主題は、圧縮済みモデルを一種類だけ作るのではなく、一度の圧縮学習から異なる実行時予算に対応できる層構成を取り出すことである。
 
+- **2023-05 · [Fine-Tuning Language Models with Just Forward Passes](2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md)**  
+  実装：[✓](https://github.com/princeton-nlp/MeZO) ・ リポジトリ内被引用：1  
+  逆伝播を使わず順伝播2回だけの損失差から勾配を推定する0次最適化を、乱数種の再生成で推論と同じメモリに収まるよう実装し直し、30B級モデルまでファインチューニングできることを示した研究。
+
 - **2023-01 · [AttMemo: Accelerating Self-Attention with Memoization on Big Memory Systems](2023-2301.09262-attmemo-accelerating-self-attention-with-memoization-on-big-memory-syste.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   Transformerの自己注意（self-注意機構）は、入力系列内のトークン間関係を行列として計算する。BERT、RoBERTa、DeBERTa、GPT-2（いずれも約1億パラメータ）を48コアのXeon CPUとDRAM/Optaneの合計最大1.6TBメモリで測定し、著者は平均22%、最大68%の推論速度向上を報告する。
@@ -3771,10 +3775,6 @@
 - **2023-05 · [Flover: A Temporal Fusion Framework for Efficient Autoregressive Model Parallel Inference](2023-2305.13484-flover-a-temporal-fusion-framework-for-efficient-autoregressive-model-pa.md)**  
   実装：[✓](https://github.com/YJHMITWEB/Flover) ・ リポジトリ内被引用：0  
   到着したリクエストを単一推論ストリームのイテレーション境界で融合し、終了分の孤立メモリを移動量最小のシャッフルで詰めることで、ポアソン到着でFasterTransformer比最大11.2倍、出力長ばらつき条件で6.8倍を達成した自己回帰モデル向け推論枠組み。
-
-- **2023-05 · [Fine-Tuning Language Models with Just Forward Passes](2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md)**  
-  実装：[✓](https://github.com/princeton-nlp/MeZO) ・ リポジトリ内被引用：0  
-  逆伝播を使わず順伝播2回だけの損失差から勾配を推定する0次最適化を、乱数種の再生成で推論と同じメモリに収まるよう実装し直し、30B級モデルまでファインチューニングできることを示した研究。
 
 - **2023-05 · [Finding the Pillars of Strength for Multi-Head Attention](2023-2305.14380-finding-the-pillars-of-strength-for-multi-head-attention.md)**  
   実装：[✓](https://github.com/SenticNet/GHA) ・ リポジトリ内被引用：0  
