@@ -9310,6 +9310,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/05-speculative-decoding-moe/2026-2610.23861-polygraph-plan-buffered-cuda-graphs-for-adaptive-speculative-decoding.md",
+      "status": "PASS",
+      "summary": "適応型投機的デコードの可変検証トークン幅M=Bdに対し、最大グリッド1本のCUDA Graphと28バイトGPUプランバッファのタイルガードにより、64本のグラフ事前生成（3,915ms→93ms）とパディング冗長計算（最大P99 33.4%減）を同時に回避する。",
+      "char_count": 132,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/05-speculative-decoding-moe/2026-2610.23935-factorization-guided-training-and-inference-for-diffusion-drafted-specul.md",
       "status": "PASS",
       "summary": "位置別損失の分解から接頭辞受理に沿う学習レシピを、スループットの分解から受理長と遅延の釣り合いで推論構成を選ぶ方針を、それぞれ導く拡散ドラフター投機的デコードの研究。",
@@ -9872,6 +9881,24 @@
       "status": "PASS",
       "summary": "ネイティブMTPに最初の1トークンだけを提案させ、その隠れ状態を残差注入した二重アンカー条件でDFlashが残りを並列予測する投機的デコードで、長文脈ワークロードの受理長をDFlash比最大28.25%、DFlash2比最大35.64%改善し、サービングスループットを最大23.75%高めた研究。",
       "char_count": 148,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/05-speculative-decoding-moe/2026-2612.00644-specrouter-reusable-payoff-prediction-for-cost-aware-speculative-decodin.md",
+      "status": "PASS",
+      "summary": "ドラフト方式ごとの確定トークン数の予測と配備先ごとの費用見積もりを分離し、費用あたりで最速の方式だけを実行する選択器で、固定最強のEAGLE-3を16ワークロード平均で27パーセントから30パーセント上回った。",
+      "char_count": 105,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/05-speculative-decoding-moe/2026-2612.03576-far-not-just-long-what-limits-long-context-speculative-decoding.md",
+      "status": "PASS",
+      "summary": "長文脈で投機的復号の受理が落ちる主因は長さではなく、必要な本文がドラフトの有効範囲より遠いことだと特定し、対象が選んだ文を範囲内へ移すFreeLongで受理長を元の1.8倍から2.6倍へ回復させた。",
+      "char_count": 99,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -13604,6 +13631,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/07-kv-cache-optimization-compression/2026-2605.24259-resident-kv-claims-a-conformance-contract-for-future-reuse-under-active-.md",
+      "status": "PASS",
+      "summary": "将来再利用用KV（常駐KV）と実行中アクティブKVが容量競合する際、書込み拒否やチャンク化では常駐崩壊を防げない境界をvLLMプローブで実証し、実体化述語と明示的な拒否・降格帰属を義務付ける適合性契約Resident KV Claimsを提案した。",
+      "char_count": 124,
+      "japanese_ratio": 0.883495145631068,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/07-kv-cache-optimization-compression/2026-2605.24786-conf-kv-confidence-aware-kv-cache-eviction-with-mixed-precision-storage-.md",
       "status": "PASS",
       "summary": "出力分布の確信度でKV保持予算を動的変更し、注意履歴・新しさ・INT8保存を組み合わせる。32K針検索91.4%だが削除済KVは復元できず、過信時の情報消失に弱い。",
@@ -14203,6 +14239,15 @@
       "summary": "凍結LLMのKVチャネル座標を直交変換で学習し、zfp・ブロック量子化・KIVI型量子化の実効ビット数を揃えたまま出力分布の劣化を抑える。",
       "char_count": 69,
       "japanese_ratio": 0.9482758620689655,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/07-kv-cache-optimization-compression/2026-2607.21599-decoupled-attention-fusion-accelerating-rag-with-efficient-kv-cache-reus.md",
+      "status": "PASS",
+      "summary": "RAG の事前計算 KV 再利用で文書間注意欠落を補う重要トークン自己注意と質問−文書自己注意を独立の密カーネルへ分離・状態融合する DAF により、Flash-Attention 互換性を保ちつつ 136k 文脈で TTFT を vLLM 比 5.6 倍・CacheBlend 比 2 倍高速化し精度も維持した。",
+      "char_count": 157,
+      "japanese_ratio": 0.9565217391304348,
       "failures": [],
       "warnings": []
     },
@@ -15604,6 +15649,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/07-kv-cache-optimization-compression/2026-2610.03135-page-entrokv-hardware-aligned-entropy-weighted-kv-cache-eviction-under-g.md",
+      "status": "PASS",
+      "summary": "GQAの物理KV共有に起因するヘッド独立選択の和集合膨張（最大5.1倍）と平均プールの検索ヘッド希釈を解消するため、シンク分離Rényi-2衝突エントロピーによるグループ重み付けプールとPagedAttentionページ単位max集約でエビクションし、UOR=1.000と検索信号保持を両立した。",
+      "char_count": 148,
+      "japanese_ratio": 0.9428571428571428,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/07-kv-cache-optimization-compression/2026-2610.03198-kv2-a-self-refining-kv-cache.md",
       "status": "PASS",
       "summary": "再利用型KV圧縮で、軽量な代理スコアが選んだ少数の文脈トークンだけを再構成クエリに使い、最終エビクションスコアを決める2段方式。予算2パーセントの極端な圧縮で比較対象との差が最大になる。",
@@ -16103,6 +16157,15 @@
       "status": "PASS",
       "summary": "MLAの共有潜在に対する2ビット量子化で、キー・バリュー射影が定める部分空間での回転学習と、閾値とゲインを結び付けたレンジ較正を合同で行い、保護なしでも最強の比較対象を平均1.1から3.8ポイント上回る精度と容量3.96倍を両立させる。",
       "char_count": 118,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/07-kv-cache-optimization-compression/2026-2610.21126-compression-does-not-end-at-selection-post-selection-positional-geometry.md",
+      "status": "PASS",
+      "summary": "スパースKV圧縮後の残留RoPE位置ギャップが証拠検索を損ねる問題を特定し、再プリフィルも予算増もなしでキー位相を連続時系列座標へ再回転・終端整列するRoPERelayにより、36比較中32件で回答品質を向上（最大+14.5%pt、全体時間増1.3〜2.7%）させた。",
+      "char_count": 134,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -16994,6 +17057,15 @@
       "status": "PASS",
       "summary": "クエリ条件付きの需要予測と値配慮のカバレッジで選んだK/Vを物理バイト予算へ厳密に詰める圧縮で、COCO 40MiBでCIDEr 111.48（VL-Cache比+3.64）とリクエスト時間19.65%減を達成したマルチモーダルKVキャッシュ研究。",
       "char_count": 124,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/07-kv-cache-optimization-compression/2026-2612.01288-carve-efficient-cache-fused-rag-with-task-aware-recomputation-and-kv-sca.md",
+      "status": "PASS",
+      "summary": "RAGのKVキャッシュ再利用で失われるチャンク間相互作用を、固有表現グラフで選んだチャンクペア単位で修復し、再利用側のVALUEベクトルへ位置依存のスケーリングを掛けて誤答誘導を抑えることで、同等の再計算率のトークン単位修復よりF1を平均4.1ポイント高め、フルプリフィル比でTTFTを最大62.31倍短縮した。",
+      "char_count": 156,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -20223,6 +20295,15 @@
       "status": "PASS",
       "summary": "バッチ内で同じ因果履歴を持つトークンを接頭辞木で一意化し、MLPや線形射影を重複実行せず、注意境界でのみ元系列へ展開する。Qwen3の再順位付け配信で要求遅延を1.44～1.59倍改善した。",
       "char_count": 95,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/09-kernel-runtime-compilation/2026-2601.16032-sawtooth-wavefront-reordering-enhanced-cutile-flashattention-on-nvidia-g.md",
+      "status": "PASS",
+      "summary": "NVIDIA GB10上でFlashAttentionのL2非強制ミス原因（80K長文脈超での循環走査による再利用距離超過）を解析し、KVタイルの走査方向を反復ごとに反転するSawtooth Wavefront ReorderingによりL2ミスを50〜67%削減しCuTileスループットを最大60%向上させた。",
+      "char_count": 157,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -23709,6 +23790,15 @@
       "status": "PASS",
       "summary": "バッチ推論で簡単なクエリだけを途中の出口から先に返す複数出口提供系で、ブリッジと規則ベースの出口判定、実負荷に基づく出口選択を組み合わせ、テイル遅延を増やさず平均遅延を約4割削減する。",
       "char_count": 92,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/11-llm-serving-scheduling-disaggregation/2022-2202.13481-paris-and-elsa-an-elastic-scheduling-algorithm-for-reconfigurable-multi-.md",
+      "status": "PASS",
+      "summary": "A100を大きさの異なる区画の混成へ自動で切り分けるPARISと、品質目標までの余裕を予測して一番小さい間に合う区画へ割り当てるELSAで、一律構成では両立しない低遅延と高いGPU利用率を実機で両立させた研究。",
+      "char_count": 105,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -29937,6 +30027,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2611.20106-making-preemption-productive-in-long-output-llm-serving.md",
+      "status": "PASS",
+      "summary": "長出力で追い出されたリクエストのKVをCPUへ正確な大きさで保存し、停止年齢で必ず復帰させて新規出力を保護することで、数分に及ぶ無界の停止を五十秒未満の有界な停止へ変え、尾の遅延と処理量を同時に改善する。",
+      "char_count": 102,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2611.24119-efair-fair-llm-serving-under-hourly-electricity-commitments.md",
       "status": "PASS",
       "summary": "1時間単位の電力約束の下で、待ち時間を含む実績を希望水準で正規化したスループットの低いリクエストから優先する辞書式の公平化を、振り分けと電力予約とGPU周波数の連動で実現し、下位側の正規化スループットを約3割改善しながら電力約束の偏差を0.26パーセント未満に抑えたサービング方式。",
@@ -30022,6 +30121,24 @@
       "status": "PASS",
       "summary": "パイプライン並列サービングの4種類のバブルに対し、層分割・チャンク長・ドラフト長・受付制御・プリフィルの細分化を共同最適化するHeadwayで、トークンスループットを同一配置で平均17.5%、分離構成で19.2%改善した研究。",
       "char_count": 113,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.04814-dstreamer-acceptance-aligned-diffusion-streaming-for-high-throughput-ser.md",
+      "status": "PASS",
+      "summary": "対象モデルのKVキャッシュを共有する単一パス並列ドラフト用アダプタを、拡散蒸留による初期化と、検証で生き残る接頭辞そのものを報酬にする強化学習で訓練し、別個のドラフト用KVキャッシュなしで高同時実行サービングとオンラインRLVRの両方を高速化した。",
+      "char_count": 124,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.05145-xinfer-elastic-parallelism-and-load-balancing-for-long-tail-offline-llm-.md",
+      "status": "PASS",
+      "summary": "長尾のオフライン推論で、性能モデルの予測に基づき実行中に並列配置を組み替えてデコードの算術強度を回復し、溢れたリクエストをノード内外へ再配分して、バッチ全体の完了時間を最大で既存エンジン比1.46倍まで縮める。",
+      "char_count": 105,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -30864,6 +30981,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/12-moe-parallelism-communication/2026-2608.16947-a-deterministic-constant-competitive-algorithm-for-dynamic-mixture-of-ex.md",
+      "status": "PASS",
+      "summary": "将来負荷未知の動的MoEレプリカGPU配置に対し、正値多面体追跡への帰着とヒステリシス付き決定論的経路丸めを導入し、乱択不要で専門家数・予算に依存しない定数競合比O(1)をLean 4で機械証明した。",
+      "char_count": 100,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/12-moe-parallelism-communication/2026-2608.22932-airmoe.md",
       "status": "PASS",
       "summary": "MoE専門家の無線分散実行で、複数端末の専門家出力を空中計算で同時集約し、層感度を考慮した電力制御と専門家配置によって無線歪みによる推論精度低下を抑える。",
@@ -30954,6 +31080,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/12-moe-parallelism-communication/2026-2610.16190-a-new-lens-on-multi-gpu-communication-api-level-memory-models-for-portab.md",
+      "status": "PASS",
+      "summary": "GPU デバイス主導片側通信（SHMEM）向けの厳密な API レベル記憶一貫性モデルを形式化し、com_id による対象限定順序付けとネットワークデータのキャッシュバイパスを rocSHMEM（MI300X）へ適用することで、L2 フラッシュ遅延を省き集団通信最大 2.48 倍・GEMM 融合通信 1.77 倍・DeepEP 1.18 倍の高速化を実証した。",
+      "char_count": 181,
+      "japanese_ratio": 0.8907563025210085,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/12-moe-parallelism-communication/2026-2610.18451-fasteep-fast-intra-instance-elastic-scaling-for-expert-parallel-moe-serv.md",
       "status": "PASS",
       "summary": "MoEサービングのエキスパート並列度を、親通信ドメインの保持・仮想アドレスを保つ物理ページ付け替え・休眠ワーカーの文脈保持という部分再利用で、インスタンス再構築なしに数秒で変更する弾性スケーリング方式。",
@@ -30985,6 +31120,15 @@
       "status": "PASS",
       "summary": "静的計画型アクセラレータにおいて各専門家の現チャンク負荷ランクに応じて固定容量レーンを動的に割り当て、デバイス・コア局所集約と超過時再実行を組み合わせてMoEプリフィルのパディングと通信を削る。",
       "char_count": 97,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/12-moe-parallelism-communication/2026-2611.11402-a-per-step-load-balancing-engine-for-expert-parallel-moe-serving.md",
+      "status": "PASS",
+      "summary": "MoEのエキスパート並列提供でステップごとに変わる負荷偏りを、線形計画ではなく負荷差の半分を整数で移す双方向緩和を数パス回して毎ステップ追い直すことで、厳密解法が起動できない64GPU規模でも最適分割の99.5%前後の実効利用率を保ち、静的配置から最大37.3ポイント回復した。",
+      "char_count": 139,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -34064,6 +34208,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/14-agentic-inference-serving-runtime/2026-2605.24914-mvr-cache-optimizing-semantic-caching-via-multi-vector-retrieval-and-lea.md",
+      "status": "PASS",
+      "summary": "学習型ポインタネットワークでプロンプトを句読点境界から適応分割し対称正規化 MaxSim（SMaxSim）で多ベクトル照合する MVR-cache を提案し、vCache 誤り上界制約下の強化学習訓練と HNSW Top-20 再ランクにより、保証を守ったままキャッシュヒット率を最大 37% 向上（ICML 2026 採択）。",
+      "char_count": 164,
+      "japanese_ratio": 0.9405940594059405,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/14-agentic-inference-serving-runtime/2026-2605.26289-stateful-inference-for-low-latency-multi-agent-tool-calling.md",
       "status": "PASS",
       "summary": "永続KVと基数木の系列別名参照、入力履歴投機でエージェント会話の差分だけを事前計算。L40S上の独自課題で遅延を短縮。",
@@ -34334,6 +34487,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/14-agentic-inference-serving-runtime/2026-2609.08318-attncompress-dynamic-attention-guided-trajectory-compression-for-softwar.md",
+      "status": "PASS",
+      "summary": "SEエージェント軌道のPPLスパイク構造分割・プロキシ注意重み評価・プリフィックスキャッシュ維持型3層ローリング再評価を組み合わせたAttnCompressにより、SWE-Bench-Verifiedで53.17%の解決率を保ちつつトークン21.6%・コスト33.6%削減を実現した。",
+      "char_count": 142,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/14-agentic-inference-serving-runtime/2026-2609.08566-bio-memart-biometric-aware-kv-cache-memory-for-multi-user-llm-agents.md",
       "status": "PASS",
       "summary": "共有KVキャッシュ記憶を意味類似度だけで検索せず、生体認証で所有者候補を先に絞ってからMemArtの検索・KV再利用を行う物理ユーザー認可層。",
@@ -34473,6 +34635,24 @@
       ]
     },
     {
+      "path": "papers/inference/14-agentic-inference-serving-runtime/2026-2610.05833-request-order-matters-cache-history-sensitivity-in-selective-kv-cache-re.md",
+      "status": "PASS",
+      "summary": "ローリング更新を行う長期エージェントの非プレフィックス KV 再利用でリクエスト処理順序により同一プロンプトの出力が変質する「キャッシュ履歴依存性」を明らかにし、連続性を保つ文書整列再計算で回答変動を 69.0%→26.1% へ抑制した（5.74倍高速化維持）。",
+      "char_count": 131,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/14-agentic-inference-serving-runtime/2026-2610.09307-vllm-omni-technical-report-a-unified-serving-runtime-for-omni-modality-g.md",
+      "status": "PASS",
+      "summary": "自己回帰・拡散・全二重音声・ロボット行動等の異種マルチステージ生成を、中央オーケストレータ・StagePool レプリカ群・OmniConnector（共有メモリ／RDMA データプレーン）と async_chunk・セッション制御で統合する vLLM-Omni のアーキテクチャおよび H100/H200 実機評価を体系報告した。",
+      "char_count": 166,
+      "japanese_ratio": 0.8761061946902655,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/14-agentic-inference-serving-runtime/2026-2610.13325-taking-tokenization-off-the-host-for-agentic-llm-serving.md",
       "status": "PASS",
       "summary": "符号化の全工程を1つのCUDAグラフとしてGPUで実行するトークン化器で、参照と同一のトークン番号を保ったまま、接頭辞活用時の応答開始を2倍以上速くし、前面の供給能力を大きく広げた。",
@@ -34585,6 +34765,15 @@
       "status": "PASS",
       "summary": "エージェント履歴のトークンをツール操作の置き換え関係でたどって削除候補を特定し、共有KVキャッシュの圧力と残留を見て確定する実行時エビクションで、サービス品質目標下のスループットを最良比較対象比20から73パーセント高めるエージェント提供手法。",
       "char_count": 122,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/14-agentic-inference-serving-runtime/2026-2611.34954-tool-relevance-aware-cache-eviction-with-conformal-guarantees-for-agenti.md",
+      "status": "PASS",
+      "summary": "エージェント推論でKVキャッシュの79〜92%を占めるツールスキーマに対し、ターン毎の関連度ランキングとConformal Risk Control（CRC）による保持数校正を組み合わせたTRACEにより、タスク成功率劣化を統計的に抑えながら3.9〜6.2倍のスキーマKVキャッシュ削減を実現した。",
+      "char_count": 149,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -35762,6 +35951,15 @@
       "warnings": [
         "日本語比率 78.3% < 警告基準 80.0%"
       ]
+    },
+    {
+      "path": "papers/inference/15-inference-simulation-emulation/2026-2609.28919-harness-tokenomics-a-router-for-the-enterprise-agentic-control-plane.md",
+      "status": "PASS",
+      "summary": "AI エージェント実行ハーネスのモデル専有プロンプトキャッシュ構造を数理モデル化し、長大ツールセッションでは最上位モデルのキャッシュ読込単価優位によりコスト逆転が起きる現象と損益分岐則を解明したうえで、既存会話を壊さず開始時・サイドレーン・サブエージェント起動時のみ振り分けるキャッシュ安全型ルーター（年間 13〜21% 削減）を提案した。",
+      "char_count": 170,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
     },
     {
       "path": "papers/inference/15-inference-simulation-emulation/2026-2609.34319-text-vision-synergistic-token-caching-a-training-free-framework-for-effi.md",
@@ -39520,6 +39718,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/16-weight-quantization-compression/2026-2610.11226-when-lower-reconstruction-loss-hurts-distributionally-robust-refinement-.md",
+      "status": "PASS",
+      "summary": "低ビット PTQ で校正再構成損失の低下が評価時・校正時モデル精度を悪化させる逆転現象を解明し、推論フォーマット不変のまま入力分布変動下の最悪再構成損失を最小化する事後整数コード洗練法 DRQ により、密モデルと MoE（Qwen3-30B-A3B）で追加推論負荷ゼロの精度改善を達成した。",
+      "char_count": 145,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/16-weight-quantization-compression/2026-2610.13767-dualquant-dual-scale-calibration-free-weight-and-activation-quantization.md",
       "status": "PASS",
       "summary": "重み再構成誤差の最小化で得た行と列の二重スケールを、そのまま活性値のチャネル再スケーリングに流用することで、調整データなしに重みと活性値の4ビット量子化をINT4からMX形式・NVFP4まで一つの手続きで実現する方式。",
@@ -42050,6 +42257,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/19-inference-evaluation-benchmarking/2026-2606.19719-closing-the-operational-gap-in-semantic-caching.md",
+      "status": "PASS",
+      "summary": "セマンティックキャッシュのオフライン指標 PR-AUC と固定しきい値運用の乖離を測る P-CHR AUC・ORR とギャップ分解を導入し、9検索器×10リランカー（74kクエリ）実験で PR-AUC 最高の BCE モデルが運用時に最悪となる逆転とプール内 softmax・学習目的の決定力を実証した（EMNLP 2026 採択）。",
+      "char_count": 167,
+      "japanese_ratio": 0.9313725490196079,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/19-inference-evaluation-benchmarking/2026-2606.21428-does-mixture-of-experts-actually-help-inference-on-consumer-and-edge-har.md",
       "status": "PASS",
       "summary": "専門家モデルの疎な活性化が辺縁実機で効くかを同一条件で実測し、Jetsonでは同じ有効規模の密モデルより約31パーセント遅く電力2.1倍・メモリ天井到達となり、費用は有効ではなく総パラメータに追随すること、経路選択は計算の9パーセント未満で主因でないことを示した。",
@@ -43087,6 +43303,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/19-inference-evaluation-benchmarking/2026-2611.05991-a-controlled-experimental-evaluation-of-configuration-and-cache-architec.md",
+      "status": "PASS",
+      "summary": "vLLMとSGLangの既定設定どうしの大きな性能差の大半はキャッシュではなく、長い入力処理を分割する既定の違いで説明できることを、片方だけを変える統制実験と待ち行列モデルで分解して示した評価研究。",
+      "char_count": 99,
+      "japanese_ratio": 0.9555555555555556,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/19-inference-evaluation-benchmarking/2026-2611.06047-ri-prune-relation-and-information-aware-visual-token-pruning-for-multi-i.md",
       "status": "PASS",
       "summary": "注意を使わず、クエリ関連度・画像間対応・画像内代表性の3信号でプロジェクタ出力の視覚トークンを画像別に選ぶ学習不要の枝刈りで、残存23.5パーセントで計算量を5.6倍減らしながらQwen2.5-VLの精度の96.2パーセントを維持した。",
@@ -43741,6 +43966,15 @@
       "status": "PASS",
       "summary": "Hankelスペクトルチャネルの先頭だけを残して1回の学習から複数予算の状態空間モデルを切り出す。ゲートと予算ドロップアウトで低予算の性能崩壊を防ぐが、B200上ではTransformerより遅い条件も明示する。",
       "char_count": 106,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/20-linear-recurrent-language-models/2026-2602.00534-aire-prune-asymptotic-impulse-response-energy-for-state-pruning-in-state.md",
+      "status": "PASS",
+      "summary": "SSMの各状態を無限時間軸のインパルス応答出力エネルギーで閉形式評価し、層別接頭辞正規化で全層比較・枝刈りするAIRE-Pruneにより、再学習なしでS5の状態数を平均60.8%削減（精度低下0.29%pt）し、H100上で1.23〜2.86倍の実推論高速化を達成した。",
+      "char_count": 135,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -54585,8 +54819,8 @@
   ],
   "coverage": {
     "mode": "changed_plus_rotation_merged",
-    "audited_today": 821,
-    "carried_forward": 5222,
-    "total": 6043
+    "audited_today": 844,
+    "carried_forward": 5225,
+    "total": 6069
   }
 }
