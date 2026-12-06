@@ -1,0 +1,283 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-4c0165f01770d9f4-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-4c0165f01770",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2606.02857",
+    "arXiv:2606.19528",
+    "arXiv:2612.02987",
+    "arXiv:2612.03253",
+    "arXiv:2612.04294",
+    "arXiv:2612.04363",
+    "arXiv:2612.04608"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 7,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": false,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "72a8b1823ea366d2c81fe2da658b4657bdf025fb",
+  "raw_search_result_count": 7,
+  "retrieval_duplicate_filtered_count": 5,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 2,
+  "provider_progress": {
+    "requested_count": 7,
+    "status_counts": {
+      "allowed": 2,
+      "filtered_by_snapshot": 5,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-06T17:46:24.866601+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2606.02857",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2606.19528",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.02987",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:2f125155eacd877846ec3b7e9ffa42e38b5177a4"
+    },
+    {
+      "requested_id": "arXiv:2612.03253",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:351aba5669fbda404f5ab756bfb5dc6caaff940a"
+    },
+    {
+      "requested_id": "arXiv:2612.04294",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:840ca160bfb58db85b171f20d57cb8a03ae522ca"
+    },
+    {
+      "requested_id": "arXiv:2612.04363",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:ad91f5cc02a57596ae15e02f2dc571570ac31368"
+    },
+    {
+      "requested_id": "arXiv:2612.04608",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:ee34dac67a6f78753bd4e7b244dad60f23acf6a8"
+    }
+  ],
+  "results": [
+    {
+      "title": "GRZO: Group-Relative Zeroth-Order Optimization for Large Language Model Fine-Tuning",
+      "source_url": "https://arxiv.org/abs/2606.02857",
+      "year": 2026,
+      "published": "2026-06-01",
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Zeroth-order (ZO) optimization is a memory-efficient alternative to backpropagation for fine-tuning large language models, but its deployment is limited by the high variance of gradient estimation. We propose GRZO, a Group-Relative Zeroth-Order optimizer that draws one pseudo-independent perturbation per mini-batch example and aggregates the per-example losses through group-relative normalization, raising the effective gradient-direction count from one to the batch size at no additional forward cost while preserving inference-level memory. We prove that GRZO is directionally unbiased with variance shrinking proportionally to the batch size, yielding a tighter nonconvex convergence bound than MeZO. Across RoBERTa-large, Llama3-8B, and OPT-13B over multiple tasks, GRZO improves average accuracy on Llama3-8B by $+3.0$ over MeZO at $23\\%$ lower peak GPU memory; as a drop-in replacement for the MeZO core, it lifts sparse, low-rank, and quantized ZO variants by $+6.0$ on average.",
+      "identifiers": [
+        "SemanticScholar:13afab161196fd055d118d03dd6197c2e4d708d1"
+      ],
+      "semantic_scholar_id": "13afab161196fd055d118d03dd6197c2e4d708d1",
+      "canonical_id": "arXiv:2606.02857",
+      "arxiv_id": "2606.02857",
+      "doi": "10.48550/arXiv.2606.02857",
+      "authors": [
+        "Li-Yan Tan",
+        "Ye-Quan Zhao",
+        "Yifan Yang",
+        "Rui-Jie Zhang",
+        "Xinling Yu",
+        "Zheng Zhang"
+      ],
+      "priority": 112,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 10,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 112,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 188,
+        "matched_prestigious_venue": "Empirical Methods in Natural Language Processing"
+      }
+    },
+    {
+      "title": "Techniques for Peak Memory Reduction for LoRA Fine-tuning of LLMs on Edge Devices",
+      "source_url": "https://arxiv.org/abs/2606.19528",
+      "year": 2026,
+      "published": "2026-06-17",
+      "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: Industry Track",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Fine-tuning of Large Language Models (LLMs) using Low-Rank Adaptation (LoRA) on an end-user's data offers personalized experiences while keeping data private, but faces severe memory constraints on consumer hardware. Peak memory during fine-tuning often exceeds device limits, especially for models with billions of parameters and long-context training data. This paper introduces a suite of complementary techniques to reduce memory footprint without sacrificing model quality: (1) base model quantization with on-the-fly dequantization, (2) memory-efficient checkpointing combining selective activation caching and disk offloading, (3) softmax approximation using semantically relevant token subsets, and (4) logits masking. Experiments on Llama-3.2 3B and Qwen-2.5 3B demonstrate up to $26\\times$ and $28\\times$ reduction in peak memory, enabling fine-tuning on resource-constrained devices.",
+      "identifiers": [
+        "SemanticScholar:2f8deeb37e811f6574959540e3285162a175e663"
+      ],
+      "semantic_scholar_id": "2f8deeb37e811f6574959540e3285162a175e663",
+      "canonical_id": "arXiv:2606.19528",
+      "arxiv_id": "2606.19528",
+      "doi": "10.48550/arXiv.2606.19528",
+      "authors": [
+        "Hassan Dbouk",
+        "Matthias Reisser",
+        "Prathamesh Mandke",
+        "Likhita Arun Navali",
+        "Christos Louizos"
+      ],
+      "priority": 111,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 10,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 111,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 172,
+        "matched_prestigious_venue": "Empirical Methods in Natural Language Processing"
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2606.02857",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2606.02857",
+        "id:SemanticScholar:13afab161196fd055d118d03dd6197c2e4d708d1",
+        "id:arXiv:2606.02857",
+        "title:grzo grouprelative zerothorder optimization for large language model finetuning",
+        "url:https://arxiv.org/abs/2606.02857"
+      ],
+      "record": {
+        "title": "GRZO: Group-Relative Zeroth-Order Optimization for Large Language Model Fine-Tuning",
+        "source_url": "https://arxiv.org/abs/2606.02857",
+        "year": 2026,
+        "published": "2026-06-01",
+        "venue": "Conference on Empirical Methods in Natural Language Processing",
+        "citation_count": 2,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Zeroth-order (ZO) optimization is a memory-efficient alternative to backpropagation for fine-tuning large language models, but its deployment is limited by the high variance of gradient estimation. We propose GRZO, a Group-Relative Zeroth-Order optimizer that draws one pseudo-independent perturbation per mini-batch example and aggregates the per-example losses through group-relative normalization, raising the effective gradient-direction count from one to the batch size at no additional forward cost while preserving inference-level memory. We prove that GRZO is directionally unbiased with variance shrinking proportionally to the batch size, yielding a tighter nonconvex convergence bound than MeZO. Across RoBERTa-large, Llama3-8B, and OPT-13B over multiple tasks, GRZO improves average accuracy on Llama3-8B by $+3.0$ over MeZO at $23\\%$ lower peak GPU memory; as a drop-in replacement for the MeZO core, it lifts sparse, low-rank, and quantized ZO variants by $+6.0$ on average.",
+        "identifiers": [
+          "SemanticScholar:13afab161196fd055d118d03dd6197c2e4d708d1"
+        ],
+        "semantic_scholar_id": "13afab161196fd055d118d03dd6197c2e4d708d1",
+        "canonical_id": "arXiv:2606.02857",
+        "arxiv_id": "2606.02857",
+        "doi": "10.48550/arXiv.2606.02857",
+        "authors": [
+          "Li-Yan Tan",
+          "Ye-Quan Zhao",
+          "Yifan Yang",
+          "Rui-Jie Zhang",
+          "Xinling Yu",
+          "Zheng Zhang"
+        ],
+        "priority": 112,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 10,
+          "citations": 2,
+          "citation_count": 2,
+          "total": 112,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 188,
+          "matched_prestigious_venue": "Empirical Methods in Natural Language Processing"
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2606.19528",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2606.19528",
+        "id:SemanticScholar:2f8deeb37e811f6574959540e3285162a175e663",
+        "id:arXiv:2606.19528",
+        "title:techniques for peak memory reduction for lora finetuning of llms on edge devices",
+        "url:https://arxiv.org/abs/2606.19528"
+      ],
+      "record": {
+        "title": "Techniques for Peak Memory Reduction for LoRA Fine-tuning of LLMs on Edge Devices",
+        "source_url": "https://arxiv.org/abs/2606.19528",
+        "year": 2026,
+        "published": "2026-06-17",
+        "venue": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: Industry Track",
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Fine-tuning of Large Language Models (LLMs) using Low-Rank Adaptation (LoRA) on an end-user's data offers personalized experiences while keeping data private, but faces severe memory constraints on consumer hardware. Peak memory during fine-tuning often exceeds device limits, especially for models with billions of parameters and long-context training data. This paper introduces a suite of complementary techniques to reduce memory footprint without sacrificing model quality: (1) base model quantization with on-the-fly dequantization, (2) memory-efficient checkpointing combining selective activation caching and disk offloading, (3) softmax approximation using semantically relevant token subsets, and (4) logits masking. Experiments on Llama-3.2 3B and Qwen-2.5 3B demonstrate up to $26\\times$ and $28\\times$ reduction in peak memory, enabling fine-tuning on resource-constrained devices.",
+        "identifiers": [
+          "SemanticScholar:2f8deeb37e811f6574959540e3285162a175e663"
+        ],
+        "semantic_scholar_id": "2f8deeb37e811f6574959540e3285162a175e663",
+        "canonical_id": "arXiv:2606.19528",
+        "arxiv_id": "2606.19528",
+        "doi": "10.48550/arXiv.2606.19528",
+        "authors": [
+          "Hassan Dbouk",
+          "Matthias Reisser",
+          "Prathamesh Mandke",
+          "Likhita Arun Navali",
+          "Christos Louizos"
+        ],
+        "priority": 111,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 10,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 111,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 172,
+          "matched_prestigious_venue": "Empirical Methods in Natural Language Processing"
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:36ead570a33ef4052b1f6c86a32384188366635432b45febe97efe47b4a82d69",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
