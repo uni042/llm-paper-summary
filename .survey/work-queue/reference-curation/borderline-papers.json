@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-06T22:32:28+00:00",
-  "record_count": 13047,
+  "updated_at": "2026-12-06T22:36:33+00:00",
+  "record_count": 13050,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -211694,6 +211694,51 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "DesireKV: Decoupling Sensitivity and Importance for Reasoning-Aware KV Cache Compression"
+    },
+    "DOI:10.1145/3566097.3567867": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3566097.3567867",
+      "identity_tokens": [
+        "DOI:10.1145/3566097.3567867"
+      ],
+      "reason": "Transformer向けシストリックアクセラレータの提案であり主題自体は範囲内だが、オープンアクセスの本文を取得できなかった。ACMデジタルライブラリは有料の壁の内側であり、著者所属機関（EPFL）のプロジェクトページにも全文はなく、Crossrefのメタデータのみ確認できた。二次情報ではCPU比58〜89倍の高速化が伝えられるが、一次資料の本文に基づくResearch化はできないため、OA本文が取得できないことを理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-06T22:36:29+00:00",
+      "last_checked_at": "2026-12-06T22:36:29+00:00",
+      "linked_from": [
+        "worker-worklist-00.json research_audit position 16"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "TiC-SAT: Tightly Coupled Systolic Accelerator for Transformers"
+    },
+    "arXiv:2211.11740": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2211.11740",
+      "identity_tokens": [
+        "arXiv:2211.11740"
+      ],
+      "reason": "wav2vec系の音声認識モデルの産業規模での展開に関する研究であり、主題は音響モデルの弱教師あり学習とスマートテレビでの提供実績（1日1,200万クエリ）である。入力長ごとに用意したCUDAグラフのプールへクエリを振り分けて600%の高速化を得たという推論実行の要素はあるが、対象は音声認識であり大規模言語モデルの推論システムではないため、本サーベイの中心範囲からは外れる。推論の振り分け機構に隣接性があるためborderlineとする。",
+      "first_checked_at": "2026-12-06T22:36:30+00:00",
+      "last_checked_at": "2026-12-06T22:36:30+00:00",
+      "linked_from": [
+        "worker-worklist-00.json research_audit position 21"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SpeechNet: Weakly Supervised, End-to-End Speech Recognition at Industrial Scale"
+    },
+    "DOI:10.3390/a15110419": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.3390/a15110419",
+      "identity_tokens": [
+        "DOI:10.3390/a15110419"
+      ],
+      "reason": "2019年から2022年の低消費電力AIアクセラレータ79件を対象とするサーベイであり、対象は主に10W以下のCNN／DNN向けアクセラレータで、Transformerや大規模言語モデルの推論は周辺的な扱いに留まる。ハードウェアの観点は本サーベイと隣接するが、個別の新規手法の提案ではなく既存研究の整理であり、対象期間・対象モデルの両面でLLM推論システムの中心範囲から外れるためborderlineとする。",
+      "first_checked_at": "2026-12-06T22:36:30+00:00",
+      "last_checked_at": "2026-12-06T22:36:30+00:00",
+      "linked_from": [
+        "worker-worklist-00.json research_audit position 15"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Recent Developments in Low-Power AI Accelerators: A Survey"
     }
   }
 }
