@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-a1b8a200d4871d2b-unrel-001",
+  "operation": "mark_unrelated",
+  "canonical_id": "arXiv:2606.02857",
+  "reason": "Research着手時の一次全文読解で、対象がLLM微調整専用のゼロ次最適化オプティマイザ（ミニバッチ内の例ごとに擬似独立な摂動を作り、損失差をGRPO式のグループ相対正規化で重み付けして勾配推定の分散を下げる手法）と判明した。評価はRoBERTa-large・Llama3-8B・OPT-13Bの微調整精度と学習時ピークメモリであり、「推論レベルメモリ」は順伝播のみで学習できる性質の表現にすぎず、推論・サービング・デコードへの適用や評価は一切ない。学習単独の効率化は本サーベイの対象範囲外（凍結範囲）のためResearch化せず記録し、再試行しない。",
+  "title": "GRZO: Group-Relative Zeroth-Order Optimization for Large Language Model Fine-Tuning",
+  "identity_tokens": [
+    "arXiv:2606.02857"
+  ],
+  "linked_from": [],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a1b8a200d487",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}
