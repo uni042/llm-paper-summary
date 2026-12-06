@@ -1,0 +1,25 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261207-rA1-prescreen-mars",
+ "reference_main_sha": "2f22b8d93b63ce9ba7e24659a8d327e2e2ab9eac",
+ "record_count": 1,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1609/aaai.v40i41.40753",
+   "identity_tokens": [
+    "DOI:10.1609/aaai.v40i41.40753"
+   ],
+   "title": "MARS: Multimodal Adaptive Reasoning Model for Avoiding Overthinking",
+   "reason": "一次全文を取得できなかったためResearch化できない。出版者はAAAI（DOI: 10.1609/aaai.v40i41.40753）で、同出版者のページは本runでボットチェック（Anubis）により本文へ到達できないことを同一経路の別論文で確認済みであり、公開プレプリント等の代替経路も確認できていない。本文取得不可として既存の微妙リスト経路へ理由付きで記録し、新しい証拠がある場合のみ再検討する。",
+   "source_url": "https://doi.org/10.1609/aaai.v40i41.40753",
+   "body_check": "prescreen_oa_recovery: publisher is AAAI OJS, whose article pages were blocked by a bot check in this run (verified on another AAAI DOI in the same batch); no public preprint route confirmed; abstract_and_fulltext_not_obtained",
+   "first_checked_at": "2026-12-07T07:30:00+09:00",
+   "last_checked_at": "2026-12-07T07:30:00+09:00",
+   "linked_from": [],
+   "origin": "research_prescreen_relevance"
+  }
+ ]
+}

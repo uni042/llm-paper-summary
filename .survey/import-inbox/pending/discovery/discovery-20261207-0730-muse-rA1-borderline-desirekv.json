@@ -1,0 +1,25 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261207-rA1-prescreen-desirekv",
+ "reference_main_sha": "2f22b8d93b63ce9ba7e24659a8d327e2e2ab9eac",
+ "record_count": 1,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1609/aaai.v40i25.39187",
+   "identity_tokens": [
+    "DOI:10.1609/aaai.v40i25.39187"
+   ],
+   "title": "DesireKV: Decoupling Sensitivity and Importance for Reasoning-Aware KV Cache Compression",
+   "reason": "主題は推論モデルのKVキャッシュ圧縮であり対象範囲内だが、一次全文を取得できなかった。出版者（AAAI）ページはボットチェック（Anubis）で遮断され本文へ到達できず、タイトル検索でもarXiv等の公開プレプリントは見つからなかった（二次要約サイトのみ）。OpenAlexでのOA確認は共有IPの429で打ち切られた。本文取得不可（publisher access blocked／OA copy not found）として既存の微妙リスト経路へ理由付きで記録し、新しい証拠がある場合のみ再検討する。",
+   "source_url": "https://doi.org/10.1609/aaai.v40i25.39187",
+   "body_check": "prescreen_oa_recovery: publisher DOI landing (AAAI OJS) blocked by bot check (Access Denied), web title search found no arXiv/preprint full text, OpenAlex OA lookup rate-limited (429, cut off per run rule); abstract_only_via_secondary_summary; fulltext_not_obtained",
+   "first_checked_at": "2026-12-07T07:30:00+09:00",
+   "last_checked_at": "2026-12-07T07:30:00+09:00",
+   "linked_from": [],
+   "origin": "research_prescreen_relevance"
+  }
+ ]
+}
