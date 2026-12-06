@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f4e8797c3d938fe3-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2602.01047",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2602.01047",
+    "identity_tokens": [
+      "arXiv:2602.01047",
+      "id:arXiv:2602.01047",
+      "url:https://arxiv.org/abs/2602.01047"
+    ],
+    "reason": "Residual Decoding (ResDec): LVLMの言語事前分布による幻覚を履歴ロジット変化から学習不要で補正するデコーディング手法だが、主眼は幻覚抑制と視覚グラウンディングであり推論速度・メモリ最適化ではない。",
+    "first_checked_at": "2026-12-06T17:34:13+00:00",
+    "last_checked_at": "2026-12-06T17:34:13+00:00",
+    "linked_from": [
+      "papers/inference/05-speculative-decoding-moe/2025-2507.11851-your-llm-knows-the-future-uncovering-its-multi-token-prediction-potentia.md",
+      "papers/inference/99-other-inference-systems/2025-2507.11851-your-llm-knows-the-future-uncovering-its-multi-token-prediction-potentia.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Residual Decoding: Mitigating Hallucinations in Large Vision-Language Models via History-Aware Residual Guidance"
+  },
+  "processed_at": "2026-12-06T17:34:13+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f4e8797c3d93",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

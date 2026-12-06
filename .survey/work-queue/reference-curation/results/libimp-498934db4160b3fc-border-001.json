@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-498934db4160b3fc-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.05322",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.05322",
+    "identity_tokens": [
+      "arXiv:2612.05322",
+      "id:arXiv:2612.05322",
+      "url:https://arxiv.org/abs/2612.05322"
+    ],
+    "reason": "VLM推論で低解像度パスの質問対画像注意から対象領域のみ高解像度トークンをKVキャッシュへ追記し約0.45倍の時間で再確認する手法だが、主眼はsecond-look安定性による信頼度推定とVQA正答率にあり推論基盤固有の最適化は副次的。",
+    "first_checked_at": "2026-12-04T17:34:03+00:00",
+    "last_checked_at": "2026-12-06T17:34:10+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Look Again, Then Trust: Question-Conditioned Zooming for Low-Resolution VLM Inference"
+  },
+  "processed_at": "2026-12-06T17:34:11+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-498934db4160",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

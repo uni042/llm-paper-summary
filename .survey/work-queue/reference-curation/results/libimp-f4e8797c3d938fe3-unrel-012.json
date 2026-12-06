@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f4e8797c3d938fe3-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2304.06648",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2304.06648",
+    "identity_tokens": [
+      "arXiv:2304.06648",
+      "id:arXiv:2304.06648",
+      "url:https://arxiv.org/abs/2304.06648"
+    ],
+    "reason": "DiffFit: 画像拡散モデルのバイアス項とスケーリング係数のみを微調整するパラメータ効率的ドメイン適応手法であり、画像拡散モデル研究。",
+    "first_checked_at": "2026-12-06T17:34:13+00:00",
+    "last_checked_at": "2026-12-06T17:34:13+00:00",
+    "linked_from": [
+      "papers/inference/12-moe-parallelism-communication/2021-2101.03961-switch-transformers-scaling-to-trillion-parameter-models-with-simple-and.md"
+    ],
+    "title": "DiffFit: Unlocking Transferability of Large Diffusion Models via Simple Parameter-Efficient Fine-Tuning"
+  },
+  "processed_at": "2026-12-06T17:34:13+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f4e8797c3d93",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

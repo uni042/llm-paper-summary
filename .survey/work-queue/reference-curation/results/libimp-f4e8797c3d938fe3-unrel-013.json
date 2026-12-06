@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f4e8797c3d938fe3-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2111.00207",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2111.00207",
+    "identity_tokens": [
+      "arXiv:2111.00207",
+      "id:arXiv:2111.00207",
+      "url:https://arxiv.org/abs/2111.00207"
+    ],
+    "reason": "PatchFormer: 3D点群処理向けにPatch Attentionで計算量を線形化したビジョンTransformerであり、点群CV研究でLLM無関係。",
+    "first_checked_at": "2026-12-06T17:34:13+00:00",
+    "last_checked_at": "2026-12-06T17:34:13+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2020-2009.14794-rethinking-attention-with-performers.md"
+    ],
+    "title": "PatchFormer: An Efficient Point Transformer with Patch Attention"
+  },
+  "processed_at": "2026-12-06T17:34:13+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f4e8797c3d93",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

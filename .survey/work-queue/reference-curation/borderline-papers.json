@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-05T22:29:44+00:00",
-  "record_count": 13037,
+  "updated_at": "2026-12-06T17:34:13+00:00",
+  "record_count": 13040,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -211133,9 +211133,9 @@
         "id:arXiv:2612.05322",
         "url:https://arxiv.org/abs/2612.05322"
       ],
-      "reason": "低解像度VLM推論で質問条件付きズーム（second-look）を同一KVキャッシュへ追記し0.45倍時間で推論する研究だが、主に視覚領域選択と確信度検証が主題のため境界事例。",
+      "reason": "VLM推論で低解像度パスの質問対画像注意から対象領域のみ高解像度トークンをKVキャッシュへ追記し約0.45倍の時間で再確認する手法だが、主眼はsecond-look安定性による信頼度推定とVQA正答率にあり推論基盤固有の最適化は副次的。",
       "first_checked_at": "2026-12-04T17:34:03+00:00",
-      "last_checked_at": "2026-12-04T17:34:03+00:00",
+      "last_checked_at": "2026-12-06T17:34:10+00:00",
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Look Again, Then Trust: Question-Conditioned Zooming for Low-Resolution VLM Inference"
@@ -211163,9 +211163,9 @@
         "id:arXiv:2612.04959",
         "url:https://arxiv.org/abs/2612.04959"
       ],
-      "reason": "SedimentKVは自己回帰動画生成における中間KVキャッシュ保持の因果効果を分析し内容非依存の有界KVエビクションを提案しているが、対象がテキストLLMサービングではなく自己回帰動画生成であるため境界判定。",
+      "reason": "SedimentKV: 長尺自己回帰動画生成向けに初期sinkと直近窓の間の中間KVキャッシュを均一に保持する学習不要ポリシーだが、対象が動画生成バックボーンの一貫性維持でありLLMテキスト・マルチモーダル推論基盤とはドメイン境界上。",
       "first_checked_at": "2026-12-04T17:34:04+00:00",
-      "last_checked_at": "2026-12-05T17:34:15+00:00",
+      "last_checked_at": "2026-12-06T17:34:11+00:00",
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "What to Cache for Consistent Autoregressive Video Generation"
@@ -211178,27 +211178,12 @@
         "id:arXiv:2612.04928",
         "url:https://arxiv.org/abs/2612.04928"
       ],
-      "reason": "MURLは線形注意ハイブリッドを含むストリーミング動画理解MLLM向けに視覚トークン保持方策を強化学習で学習する研究であり、メモリ圧縮を扱うものの動画理解タスク特化のため境界判定。",
+      "reason": "MURL: ハイブリッド線形注意VLMによるストリーミング動画理解向けにRLで視覚トークン保持・メモリ更新方策を学習する手法であり、推論ランタイム最適化よりも強化学習による動画QA精度向上が主軸。",
       "first_checked_at": "2026-12-04T17:34:04+00:00",
-      "last_checked_at": "2026-12-05T17:34:15+00:00",
+      "last_checked_at": "2026-12-06T17:34:11+00:00",
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Learning Memory Update Policies for Streaming Video Understanding through Reinforcement Learning"
-    },
-    "arXiv:2612.05210": {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2612.05210",
-      "identity_tokens": [
-        "arXiv:2612.05210",
-        "id:arXiv:2612.05210",
-        "url:https://arxiv.org/abs/2612.05210"
-      ],
-      "reason": "SpecWAMはキャッシュ認識型ドラフト学生と単一バッチのチェック＆リドローによりWorld Action Modelの拡散行動チャンク生成を高速化する研究であり、投機的復号の着想を持つが対象がロボット行動モデルのため境界判定。",
-      "first_checked_at": "2026-12-04T17:34:04+00:00",
-      "last_checked_at": "2026-12-05T17:34:15+00:00",
-      "linked_from": [],
-      "borderline_recheck_count": 0,
-      "title": "SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding"
     },
     "arXiv:1807.06629": {
       "classification": "borderline",
@@ -211259,27 +211244,12 @@
         "id:arXiv:2612.05260",
         "url:https://arxiv.org/abs/2612.05260"
       ],
-      "reason": "SemMVは増分更新されるデータベース上のLLM意味述語評価をマテリアライズドビューで再利用してLLM呼出し回数を削減するDB最適化システムであり、推論エンジン本体ではないため境界判定。",
+      "reason": "SemMV: 変化するデータ上のLLM意味クエリに対しマテリアライズドビューで過去判定結果を再利用しLLM呼出しを削減するデータベース最適化システム。LLM推論エンジン内部ではなくDBクエリ計画層のコスト削減。",
       "first_checked_at": "2026-12-04T17:34:04+00:00",
-      "last_checked_at": "2026-12-05T17:34:15+00:00",
+      "last_checked_at": "2026-12-06T17:34:11+00:00",
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "SemMV: Materialized Views for Semantic Query Processing over Evolving Data"
-    },
-    "arXiv:2612.05158": {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2612.05158",
-      "identity_tokens": [
-        "arXiv:2612.05158",
-        "id:arXiv:2612.05158",
-        "url:https://arxiv.org/abs/2612.05158"
-      ],
-      "reason": "SemCurveはpaged attentionカーネル互換の1次元意味曲線並べ替えによる学習不要スパース注意で動画拡散モデルを高速化する研究であり、カーネル関連技法を含むが対象が動画拡散生成のため境界判定。",
-      "first_checked_at": "2026-12-04T17:34:04+00:00",
-      "last_checked_at": "2026-12-05T17:34:13+00:00",
-      "linked_from": [],
-      "borderline_recheck_count": 0,
-      "title": "Semantic Token Ordering for Faithful Video Diffusion Acceleration"
     },
     "arXiv:2612.04985": {
       "classification": "borderline",
@@ -211547,6 +211517,92 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Automatic Configuration of LLM Post-Training Pipelines"
+    },
+    "arXiv:2604.09940": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.09940",
+      "identity_tokens": [
+        "arXiv:2604.09940",
+        "id:arXiv:2604.09940",
+        "url:https://arxiv.org/abs/2604.09940"
+      ],
+      "reason": "LLM本体とPEFTモジュールをゼロ次最適化と一次最適化のハイブリッドで同時更新するアルゴリズムと収束解析理論の提案であり、システム実装や実機スループット・メモリ工学の議論が薄い。",
+      "first_checked_at": "2026-12-06T17:34:11+00:00",
+      "last_checked_at": "2026-12-06T17:34:11+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "New Hybrid Fine-Tuning Paradigm for LLMs: Algorithm Design and Convergence Analysis Framework"
+    },
+    "arXiv:2602.01047": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.01047",
+      "identity_tokens": [
+        "arXiv:2602.01047",
+        "id:arXiv:2602.01047",
+        "url:https://arxiv.org/abs/2602.01047"
+      ],
+      "reason": "Residual Decoding (ResDec): LVLMの言語事前分布による幻覚を履歴ロジット変化から学習不要で補正するデコーディング手法だが、主眼は幻覚抑制と視覚グラウンディングであり推論速度・メモリ最適化ではない。",
+      "first_checked_at": "2026-12-06T17:34:13+00:00",
+      "last_checked_at": "2026-12-06T17:34:13+00:00",
+      "linked_from": [
+        "papers/inference/05-speculative-decoding-moe/2025-2507.11851-your-llm-knows-the-future-uncovering-its-multi-token-prediction-potentia.md",
+        "papers/inference/99-other-inference-systems/2025-2507.11851-your-llm-knows-the-future-uncovering-its-multi-token-prediction-potentia.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Residual Decoding: Mitigating Hallucinations in Large Vision-Language Models via History-Aware Residual Guidance"
+    },
+    "arXiv:2601.16979": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.16979",
+      "identity_tokens": [
+        "arXiv:2601.16979",
+        "id:arXiv:2601.16979",
+        "url:https://arxiv.org/abs/2601.16979"
+      ],
+      "reason": "OLMo-2 7B等の学習安定性解析のため10回未満のフォワード計算でヘシアン尖鋭度を近似する臨界尖鋭度λ_c指標の提案。大規模LLM学習の診断手法だが学習スループットやシステム最適化は対象外。",
+      "first_checked_at": "2026-12-06T17:34:13+00:00",
+      "last_checked_at": "2026-12-06T17:34:13+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Scalable Measure of Loss Landscape Curvature for Analyzing the Training Dynamics of LLMs"
+    },
+    "arXiv:2601.03785": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.03785",
+      "identity_tokens": [
+        "arXiv:2601.03785",
+        "id:arXiv:2601.03785",
+        "url:https://arxiv.org/abs/2601.03785"
+      ],
+      "reason": "Membox: 長期対話エージェント向けにTopic LoomとTrace Weaverで話題連続性に基づく階層メモリを構築するが、主に記憶構造と検索精度の改善であり推論ランタイム・KV・GPU資源管理ではない。",
+      "first_checked_at": "2026-12-06T17:34:13+00:00",
+      "last_checked_at": "2026-12-06T17:34:13+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Membox: Weaving Topic Continuity into Long-Range Memory for LLM Agents"
+    },
+    "arXiv:2601.21181": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.21181",
+      "identity_tokens": [
+        "arXiv:2601.21181",
+        "id:arXiv:2601.21181",
+        "url:https://arxiv.org/abs/2601.21181"
+      ],
+      "reason": "MAD: 視聴覚MLLMにおいてタスクに必要なモダリティ確率を自己評価し対照デコーディング分岐を動的重み付けしてクロスモーダル幻覚を抑える学習不要デコーディングだが、効率改善より幻覚抑制が主目的。",
+      "first_checked_at": "2026-12-06T17:34:13+00:00",
+      "last_checked_at": "2026-12-06T17:34:13+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2503.20215-qwen2-5-omni-technical-report.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MAD: Modality-Adaptive Decoding for Mitigating Cross-Modal Hallucinations in Multimodal Large Language Models"
     }
   }
 }
