@@ -1,7 +1,7 @@
 # Scheduled worker :30 worklist
 
 Worker: `scheduled-chat-30`  
-Generated: `2026-12-06T18:09:48+00:00`
+Generated: `2026-12-06T19:28:54+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -220,8 +220,8 @@ ready総数: **600** / 未claim総数: **600** / このworker向け: **200**
 
 ## リスト入り判定待ち Discovery候補
 
-未判定総数: **112357** / このworker向け: **500**
-事前選別: **quarantine** / 暫定隔離 **30846** / 監査再投入 **0** / 機械規則適用後 **108681** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
+未判定総数: **112373** / このworker向け: **500**
+事前選別: **quarantine** / 暫定隔離 **30850** / 監査再投入 **0** / 機械規則適用後 **108697** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
 
 | # | priority | 系統内引用最多 | 系統内引用合計 | identity | title | published | venue | 全被引用 | 参照関係 | 系統候補 | source |
 |---:|---:|---:|---:|---|---|---|---|---:|---:|---|---|
@@ -345,7 +345,7 @@ ready総数: **600** / 未claim総数: **600** / このworker向け: **200**
 | 118 | 69 | 1 | 1 | DOI:10.1109/infocom41043.2020.9155269 | Communication-Efficient Distributed Deep Learning with Merged Gradient Sparsification on GPUs | 2020-07-01 | IEEE Conference on Computer Communications | 69 | 1 |  | [source](https://doi.org/10.1109/infocom41043.2020.9155269) |
 | 119 | 46 | 1 | 1 | arXiv:1910.01196 | Accelerating Data Loading in Deep Neural Network Training | 2019-10-02 | International Conference on High Performance Computing | 46 | 1 |  | [source](https://arxiv.org/abs/1910.01196) |
 | 120 | 40 | 1 | 1 | DOI:10.3390/rs11243056 | Remote Sensing Big Data Classification with High Performance Distributed Deep Learning | 2019-12-17 | Remote Sensing | 40 | 1 |  | [source](https://doi.org/10.3390/rs11243056) |
-| 121 | 31 | 1 | 1 | arXiv:2412.11556 | Token Prepending: A Training-Free Approach for Eliciting Better Sentence Embeddings from LLMs | 2024-12-16 | Annual Meeting of the Association for Computational Linguistics | 21 | 1 |  | [source](https://arxiv.org/abs/2412.11556) |
+| 121 | 31 | 1 | 1 | arXiv:2408.01008 | Tensor Train Low-rank Approximation (TT-LoRA): Democratizing AI with Accelerated LLMs | 2024-08-02 | International Conference on Machine Learning and Applications | 21 | 1 |  | [source](https://arxiv.org/abs/2408.01008) |
 | 122 | 30 | 1 | 1 | arXiv:2509.10918 | ToMA: Token Merge with Attention for Diffusion Models | 2025-09-13 | International Conference on Machine Learning | 20 | 1 | 正確な注意計算 / 入出力指向注意 / GPUカーネル最適化 / FlashAttention | [source](https://arxiv.org/abs/2509.10918) |
 | 123 | 27 | 1 | 1 | arXiv:2108.04811 | Binary Complex Neural Network Acceleration on FPGA : (Invited Paper) | 2021-07-01 | IEEE International Conference on Application-Specific Systems, Architectures, and Processors | 27 | 1 |  | [source](https://arxiv.org/abs/2108.04811) |
 | 124 | 24 | 1 | 1 | DOI:10.1109/HPCA53966.2022.00018 | Enabling Efficient Large-Scale Deep Learning Training with Cache Coherent Disaggregated Memory Systems | 2022-04-01 | International Symposium on High-Performance Computer Architecture | 14 | 1 |  | [source](https://doi.org/10.1109/HPCA53966.2022.00018) |

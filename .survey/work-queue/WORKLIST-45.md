@@ -1,7 +1,7 @@
 # Scheduled worker :45 worklist
 
 Worker: `scheduled-chat-45`  
-Generated: `2026-12-06T18:09:48+00:00`
+Generated: `2026-12-06T19:28:54+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -220,8 +220,8 @@ ready総数: **600** / 未claim総数: **600** / このworker向け: **200**
 
 ## リスト入り判定待ち Discovery候補
 
-未判定総数: **112357** / このworker向け: **500**
-事前選別: **quarantine** / 暫定隔離 **30846** / 監査再投入 **0** / 機械規則適用後 **108681** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
+未判定総数: **112373** / このworker向け: **500**
+事前選別: **quarantine** / 暫定隔離 **30850** / 監査再投入 **0** / 機械規則適用後 **108697** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
 
 | # | priority | 系統内引用最多 | 系統内引用合計 | identity | title | published | venue | 全被引用 | 参照関係 | 系統候補 | source |
 |---:|---:|---:|---:|---|---|---|---|---:|---:|---|---|
@@ -345,7 +345,7 @@ ready総数: **600** / 未claim総数: **600** / このworker向け: **200**
 | 118 | 69 | 1 | 1 | arXiv:2408.02222 | Cross-modulated Attention Transformer for RGBT Tracking | 2024-08-05 | AAAI Conference on Artificial Intelligence | 69 | 1 |  | [source](https://arxiv.org/abs/2408.02222) |
 | 119 | 43 | 1 | 1 | DOI:10.1109/TPDS.2022.3195664 | HiTDL: High-Throughput Deep Learning Inference at the Hybrid Mobile Edge | 2022-12-01 | IEEE Transactions on Parallel and Distributed Systems | 43 | 1 |  | [source](https://doi.org/10.1109/TPDS.2022.3195664) |
 | 120 | 40 | 1 | 1 | arXiv:2402.09709 | ME- ViT: A Single-Load Memory-Efficient FPGA Accelerator for Vision Transformers | 2023-12-18 | International Conference on High Performance Computing | 40 | 1 | 注意カーネル最適化 / 入出力認識アルゴリズム / 長文脈 / GPUメモリ階層 | [source](https://arxiv.org/abs/2402.09709) |
-| 121 | 30 | 1 | 1 | DOI:10.1007/s11227-020-03200-6 | Training deep neural networks: a static load balancing approach | 2020-03-02 | Journal of Supercomputing | 20 | 1 |  | [source](https://doi.org/10.1007/s11227-020-03200-6) |
+| 121 | 31 | 1 | 1 | arXiv:2412.11556 | Token Prepending: A Training-Free Approach for Eliciting Better Sentence Embeddings from LLMs | 2024-12-16 | Annual Meeting of the Association for Computational Linguistics | 21 | 1 |  | [source](https://arxiv.org/abs/2412.11556) |
 | 122 | 29 | 1 | 1 | DOI:10.1109/RTAS54340.2022.00020 | FA2: Fast, Accurate Autoscaling for Serving Deep Learning Inference with SLA Guarantees | 2022-05-01 | IEEE Real Time Technology and Applications Symposium | 29 | 1 |  | [source](https://doi.org/10.1109/RTAS54340.2022.00020) |
 | 123 | 27 | 1 | 1 | arXiv:2506.06485 | Task Matters: Knowledge Requirements Shape LLM Responses to Context-Memory Conflict | 2025-06-06 | Annual Meeting of the Association for Computational Linguistics | 17 | 1 |  | [source](https://arxiv.org/abs/2506.06485) |
 | 124 | 24 | 1 | 1 | arXiv:2407.19580 | Mini-batch Coresets for Memory-efficient Language Model Training on Data Mixtures | 2024-07-28 | International Conference on Learning Representations | 14 | 1 |  | [source](https://arxiv.org/abs/2407.19580) |

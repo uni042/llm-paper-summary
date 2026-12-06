@@ -1,7 +1,7 @@
 # Scheduled worker :00 worklist
 
 Worker: `scheduled-chat-00`  
-Generated: `2026-12-06T18:09:48+00:00`
+Generated: `2026-12-06T19:28:54+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -220,8 +220,8 @@ ready総数: **600** / 未claim総数: **600** / このworker向け: **200**
 
 ## リスト入り判定待ち Discovery候補
 
-未判定総数: **112357** / このworker向け: **500**
-事前選別: **quarantine** / 暫定隔離 **30846** / 監査再投入 **0** / 機械規則適用後 **108681** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
+未判定総数: **112373** / このworker向け: **500**
+事前選別: **quarantine** / 暫定隔離 **30850** / 監査再投入 **0** / 機械規則適用後 **108697** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
 
 | # | priority | 系統内引用最多 | 系統内引用合計 | identity | title | published | venue | 全被引用 | 参照関係 | 系統候補 | source |
 |---:|---:|---:|---:|---|---|---|---|---:|---:|---|---|
@@ -345,7 +345,7 @@ ready総数: **600** / 未claim総数: **600** / このworker向け: **200**
 | 118 | 75 | 1 | 1 | arXiv:1903.02596 | Buddy Compression: Enabling Larger Memory for Deep Learning and HPC Workloads on GPUs | 2019-03-06 | International Symposium on Computer Architecture | 65 | 1 |  | [source](https://arxiv.org/abs/1903.02596) |
 | 119 | 64 | 1 | 1 | DOI:10.1016/j.jpdc.2020.11.005 | Communication optimization strategies for distributed deep neural network training: A survey | 2020-11-23 | J. Parallel Distributed Comput. | 64 | 1 |  | [source](https://doi.org/10.1016/j.jpdc.2020.11.005) |
 | 120 | 40 | 1 | 1 | DOI:10.1109/CLOUD.2019.00097 | Efficient Deep Learning Hyperparameter Tuning Using Cloud Infrastructure: Intelligent Distributed Hyperparameter Tuning with Bayesian Optimization in the Cloud | 2019-07-01 | IEEE International Conference on Cloud Computing | 40 | 1 |  | [source](https://doi.org/10.1109/CLOUD.2019.00097) |
-| 121 | 31 | 1 | 1 | arXiv:2408.01008 | Tensor Train Low-rank Approximation (TT-LoRA): Democratizing AI with Accelerated LLMs | 2024-08-02 | International Conference on Machine Learning and Applications | 21 | 1 |  | [source](https://arxiv.org/abs/2408.01008) |
+| 121 | 35 | 1 | 1 | DOI:10.1007/s11227-020-03200-6 | Training deep neural networks: a static load balancing approach | 2020-03-02 | Journal of Supercomputing | 25 | 1 |  | [source](https://doi.org/10.1007/s11227-020-03200-6) |
 | 122 | 30 | 1 | 1 | DOI:10.1109/JIOT.2023.3313514 | DISNET: Distributed Micro-Split Deep Learning in Heterogeneous Dynamic IoT | 2024-02-15 | IEEE Internet of Things Journal | 30 | 1 |  | [source](https://doi.org/10.1109/JIOT.2023.3313514) |
 | 123 | 28 | 1 | 1 | DOI:10.1109/TPDS.2020.3047638 | E2bird: Enhanced Elastic Batch for Improving Responsiveness and Throughput of Deep Learning Services | 2021-06-01 | IEEE Transactions on Parallel and Distributed Systems | 28 | 1 |  | [source](https://doi.org/10.1109/TPDS.2020.3047638) |
 | 124 | 26 | 1 | 1 | arXiv:2311.06322 | Post-training Quantization with Progressive Calibration and Activation Relaxing for Text-to-Image Diffusion Models | 2023-11-10 | European Conference on Computer Vision | 26 | 1 |  | [source](https://arxiv.org/abs/2311.06322) |
