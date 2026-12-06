@@ -1,0 +1,363 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "antigravity-local",
+  "run_key": "antigravity-20261207-0230-r01::chunk-0002-of-0003",
+  "reference_main_sha": "c15a8ceb0ccc9fb8ac91887a63dcc16a33efae6d",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.04824",
+      "identity_tokens": [
+        "id:arXiv:2612.04824",
+        "url:https://arxiv.org/abs/2612.04824"
+      ],
+      "title": "Causal Claim-to-Trust Graph: Calibrating Long-Horizon Trust from Claim-Level Failure Provenance",
+      "reason": "長期LLMエージェント監督者向けに失敗原因・永続性・解決状態を記録するCausal Claim-to-Trust GraphとベンチマークCausalTrustBenchを提案する研究であり、推論システム・計算効率の研究ではない。",
+      "source_url": "https://arxiv.org/abs/2612.04824",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-06T17:32:51+00:00",
+      "last_checked_at": "2026-12-06T17:32:51+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.05158",
+      "identity_tokens": [
+        "id:arXiv:2612.05158",
+        "url:https://arxiv.org/abs/2612.05158"
+      ],
+      "title": "Semantic Token Ordering for Faithful Video Diffusion Acceleration",
+      "reason": "SemCurve: HunyuanVideo/Wan2.2等の動画拡散モデル向けにRoPE後クエリ・キーを1次元意味曲線に並べてページ化スパース注意を高速化する手法であり、動画拡散生成が対象でLLM推論ではない。",
+      "source_url": "https://arxiv.org/abs/2612.05158",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-06T17:32:51+00:00",
+      "last_checked_at": "2026-12-06T17:32:51+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.04294",
+      "identity_tokens": [
+        "id:arXiv:2612.04294",
+        "url:https://arxiv.org/abs/2612.04294"
+      ],
+      "title": "Cadence: Regulating the Speculation Externality in LLM Serving",
+      "reason": "Cadence: SGLangのバッチ化投機的復号で遅いリクエストが他リクエストのステップ遅延を押し上げる「投機外部性」を制御し、各リクエストのAR比遅延上限から許容ステップ遅延を決定するコントローラ（05-speculative / 11-serving）。",
+      "source_url": "https://arxiv.org/abs/2612.04294",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-06T17:32:51+00:00",
+      "last_checked_at": "2026-12-06T17:32:51+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.04608",
+      "identity_tokens": [
+        "id:arXiv:2612.04608",
+        "url:https://arxiv.org/abs/2612.04608"
+      ],
+      "title": "When Does a Cheaper LLM Serving Benchmark Pick the Wrong Deployment? A Preregistered Test Across Models and Engines",
+      "reason": "vLLM・SGLangを用いた事前登録評価実験により、マルチコール依存を平坦化した安価なLLMサービングベンチマークがデプロイ選定で最大23.8〜30.8ppの過剰損失を招く条件を実証（19-inference-evaluation-benchmarking）。",
+      "source_url": "https://arxiv.org/abs/2612.04608",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-06T17:32:51+00:00",
+      "last_checked_at": "2026-12-06T17:32:51+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.02987",
+      "identity_tokens": [
+        "id:arXiv:2612.02987",
+        "url:https://arxiv.org/abs/2612.02987"
+      ],
+      "title": "PACER: Accelerating Mixture-of-Experts LLM Inference on High Bandwidth Flash Memory via Resource-Aware Expert Prefetching and Caching",
+      "reason": "PACER: High-Bandwidth Flash（HBF）搭載加速器でのMoE推論向けに、遊休HBM帯域・KV非占有HBM容量を用いたリソース認識型エキスパート先読みとヒント保護キャッシュ置換をハード・ソフト協調設計（03-expert-prefetch / 01-offload）。",
+      "source_url": "https://arxiv.org/abs/2612.02987",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-06T17:32:51+00:00",
+      "last_checked_at": "2026-12-06T17:32:51+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.04363",
+      "identity_tokens": [
+        "id:arXiv:2612.04363",
+        "url:https://arxiv.org/abs/2612.04363"
+      ],
+      "title": "Lightning Context Parallel",
+      "reason": "Lightning Context Parallel (LCP): Ulysses/KV All-Gather/Pass-Q等のコンテキスト並列NVLink通信をFlashAttention-4単一カーネル内へ融合し、SM競合と別コレクティブ・レイアウトコピーを排除（09-kernel / 12-parallelism）。",
+      "source_url": "https://arxiv.org/abs/2612.04363",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-06T17:32:51+00:00",
+      "last_checked_at": "2026-12-06T17:32:51+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.03253",
+      "identity_tokens": [
+        "id:arXiv:2612.03253",
+        "url:https://arxiv.org/abs/2612.03253"
+      ],
+      "title": "WeaveLayer: A General-Purpose Inference Framework Designed to Be Built by Coding Agents",
+      "reason": "WeaveLayer: コーディングエージェントによる開発・リファクタリングを前提に自己完結Opとモデル非依存ランタイムで設計されDeepSeek-V等にも対応する汎用LLM/マルチモーダル推論フレームワーク（11-serving / 09-kernel）。",
+      "source_url": "https://arxiv.org/abs/2612.03253",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-06T17:32:51+00:00",
+      "last_checked_at": "2026-12-06T17:32:51+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.15808",
+      "identity_tokens": [
+        "id:arXiv:2601.15808",
+        "url:https://arxiv.org/abs/2601.15808"
+      ],
+      "title": "Inference-Time Scaling of Verification: Self-Evolving Deep Research Agents via Test-Time Rubric-Guided Verification",
+      "reason": "Deep Research Agentの失敗分類体系に基づくルーブリック検証器DeepVerifierで推論時自己進化を行うエージェント品質向上研究であり、LLM推論・学習システム効率とは別系統。",
+      "source_url": "https://arxiv.org/abs/2601.15808",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-06T17:32:51+00:00",
+      "last_checked_at": "2026-12-06T17:32:51+00:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2023-2310.09044-kcts-knowledge-constrained-tree-search-decoding-with-token-level-halluci.md",
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.03764",
+      "identity_tokens": [
+        "id:arXiv:2601.03764",
+        "url:https://arxiv.org/abs/2601.03764"
+      ],
+      "title": "Learning Shrinks the Hard Tail: Training-Dependent Inference Scaling in a Solvable Linear Model",
+      "reason": "最終層ファインチューニングの可解線形モデル（LID）上でpass@k失敗率の訓練データ依存スケーリング則を導出した理論研究であり、LLM推論・学習システム実装ではない。",
+      "source_url": "https://arxiv.org/abs/2601.03764",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-06T17:32:51+00:00",
+      "last_checked_at": "2026-12-06T17:32:51+00:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2023-2310.09044-kcts-knowledge-constrained-tree-search-decoding-with-token-level-halluci.md",
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2606.02857",
+      "identity_tokens": [
+        "id:arXiv:2606.02857",
+        "url:https://arxiv.org/abs/2606.02857"
+      ],
+      "title": "GRZO: Group-Relative Zeroth-Order Optimization for Large Language Model Fine-Tuning",
+      "reason": "GRZO: ミニバッチ例ごとの擬似独立摂動とグループ相対正規化により追加フォワード計算なしで勾配推定分散を削減し、Llama3-8Bのゼロ次微調整ピークGPUメモリをMeZO比23%削減・精度+3.0向上（学習メモリ効率化）。",
+      "source_url": "https://arxiv.org/abs/2606.02857",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-06T17:32:51+00:00",
+      "last_checked_at": "2026-12-06T17:32:51+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.05756",
+      "identity_tokens": [
+        "id:arXiv:2604.05756",
+        "url:https://arxiv.org/abs/2604.05756"
+      ],
+      "title": "Controlling Distributional Bias in Multi-Round LLM Generation via KL-Optimized Fine-Tuning",
+      "reason": "複数回生成における属性分布（性別・人種等）を目標分布に揃えるKL最適化ファインチューニング手法であり、バイアス制御・アライメント研究で推論・学習システムではない。",
+      "source_url": "https://arxiv.org/abs/2604.05756",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-06T17:32:51+00:00",
+      "last_checked_at": "2026-12-06T17:32:51+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.09940",
+      "identity_tokens": [
+        "id:arXiv:2604.09940",
+        "url:https://arxiv.org/abs/2604.09940"
+      ],
+      "title": "New Hybrid Fine-Tuning Paradigm for LLMs: Algorithm Design and Convergence Analysis Framework",
+      "reason": "LLM本体とPEFTモジュールをゼロ次最適化と一次最適化のハイブリッドで同時更新するアルゴリズムと収束解析理論の提案であり、システム実装や実機スループット・メモリ工学の議論が薄い。",
+      "source_url": "https://arxiv.org/abs/2604.09940",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-06T17:32:51+00:00",
+      "last_checked_at": "2026-12-06T17:32:51+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.07026",
+      "identity_tokens": [
+        "id:arXiv:2602.07026",
+        "url:https://arxiv.org/abs/2602.07026"
+      ],
+      "title": "Modality Gap-Driven Subspace Alignment Training Paradigm For Multimodal Large Language Models",
+      "reason": "マルチモーダル対照学習におけるモダリティギャップの幾何学的分解と学習不要アライメントReAlignの提案であり、表現空間アライメント研究で推論・学習システム効率ではない。",
+      "source_url": "https://arxiv.org/abs/2602.07026",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-06T17:32:51+00:00",
+      "last_checked_at": "2026-12-06T17:32:51+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2508.18265-internvl3-5-advancing-open-source-multimodal-models-in-versatility-reaso.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.21996",
+      "identity_tokens": [
+        "id:arXiv:2601.21996",
+        "url:https://arxiv.org/abs/2601.21996"
+      ],
+      "title": "Mechanistic Data Attribution: Tracing the Training Origins of Interpretable LLM Units",
+      "reason": "Mechanistic Data Attribution (MDA): 影響関数を用いてPythia等のインダクションヘッド形成に寄与した訓練データを特定する機械的解釈性研究。",
+      "source_url": "https://arxiv.org/abs/2601.21996",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-06T17:32:51+00:00",
+      "last_checked_at": "2026-12-06T17:32:51+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.11550",
+      "identity_tokens": [
+        "id:arXiv:2602.11550",
+        "url:https://arxiv.org/abs/2602.11550"
+      ],
+      "title": "TS-Memory: Plug-and-Play Memory for Time Series Foundation Models",
+      "reason": "TS-Memory: 時系列基盤モデル（TSFM）向けにkNN検索教師から蒸留した軽量メモリアダプタで分布シフト適応を行う時系列予測研究であり、LLM推論システムではない。",
+      "source_url": "https://arxiv.org/abs/2602.11550",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-06T17:32:51+00:00",
+      "last_checked_at": "2026-12-06T17:32:51+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2404.12457-ragcache-efficient-knowledge-caching-for-retrieval-augmented-generation.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2606.19528",
+      "identity_tokens": [
+        "id:arXiv:2606.19528",
+        "url:https://arxiv.org/abs/2606.19528"
+      ],
+      "title": "Techniques for Peak Memory Reduction for LoRA Fine-tuning of LLMs on Edge Devices",
+      "reason": "エッジ端末でのLoRA微調整向けに、オンザフライ逆量子化・選択的活性値キャッシュとディスク退避・意味的トークン部分集合Softmax近似・ロジットマスクを組み合わせピークメモリを最大26〜28倍削減（08-edge / 学習メモリ削減）。",
+      "source_url": "https://arxiv.org/abs/2606.19528",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-06T17:32:51+00:00",
+      "last_checked_at": "2026-12-06T17:32:51+00:00",
+      "linked_from": [
+        "papers/inference/01-offload-hierarchical-memory/2021-2101.06840-zero-offload-democratizing-billion-scale-model-training.md",
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.21345",
+      "identity_tokens": [
+        "id:arXiv:2606.21345",
+        "url:https://arxiv.org/abs/2606.21345"
+      ],
+      "title": "Factual Retrieval in LLMs Is a Redundant, Distributed and Non-Contiguous Process",
+      "reason": "LLaMA 3.1/Qwen3 8Bにおける事実属性検索の計算経路を層パッチングで解析し冗長・非連続性を示した解釈性研究であり、推論最適化システムではない。",
+      "source_url": "https://arxiv.org/abs/2606.21345",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-06T17:32:51+00:00",
+      "last_checked_at": "2026-12-06T17:32:51+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2203.14680-transformer-feed-forward-layers-build-predictions-by-promoting-concepts-.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.21394",
+      "identity_tokens": [
+        "id:arXiv:2602.21394",
+        "url:https://arxiv.org/abs/2602.21394"
+      ],
+      "title": "MemoPhishAgent: Memory-Augmented Multi-Modal LLM Agent for Phishing URL Detection",
+      "reason": "MemoPhishAgent: エピソード記憶とツール連携を用いたフィッシングURL検知マルチモーダルLLMエージェントであり、セキュリティ応用タスクが主軸。",
+      "source_url": "https://arxiv.org/abs/2602.21394",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-06T17:32:51+00:00",
+      "last_checked_at": "2026-12-06T17:32:51+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.00477",
+      "identity_tokens": [
+        "id:arXiv:2602.00477",
+        "url:https://arxiv.org/abs/2602.00477"
+      ],
+      "title": "Intention-Adaptive LLM Fine-Tuning for Text Revision Generation",
+      "reason": "文章改訂生成向けに意図適応的にLLM層を選択してファインチューニングするIntention-Tuningの提案であり、NLP応用タスク研究。",
+      "source_url": "https://arxiv.org/abs/2602.00477",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-06T17:32:51+00:00",
+      "last_checked_at": "2026-12-06T17:32:51+00:00",
+      "linked_from": [
+        "papers/inference/04-conditional-computation/2024-layerskip-enabling-early-exit-inference-and-self-speculative-decoding.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.07659",
+      "identity_tokens": [
+        "id:arXiv:2604.07659",
+        "url:https://arxiv.org/abs/2604.07659"
+      ],
+      "title": "Efficient and Effective Internal Memory Retrieval for LLM-Based Healthcare Prediction",
+      "reason": "K2K: 医療予測タスクで外部RAGをモデル内部パラメータ記憶の活性化プローブ検索へ置き換える臨床NLP応用研究（医療ドメイン特化）。",
+      "source_url": "https://arxiv.org/abs/2604.07659",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-06T17:32:51+00:00",
+      "last_checked_at": "2026-12-06T17:32:51+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2502.13542-activation-aware-probe-query-effective-key-value-retrieval-for-long-cont.md"
+      ],
+      "origin": "worklist_discovery_review"
+    }
+  ],
+  "parent_run_key": "antigravity-20261207-0230-r01",
+  "chunk_index": 2,
+  "chunk_count": 3,
+  "source_record_count": 57
+}
