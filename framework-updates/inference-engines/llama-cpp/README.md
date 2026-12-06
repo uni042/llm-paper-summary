@@ -100,6 +100,18 @@ b11888からb11912までの差分を追加。すべてpre-release開発ビルド
 
 一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b11901 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11905 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11909 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11910 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11912
 
+## 2026-12-06 — llama.cpp b13020〜b13034（開発ビルド）
+
+b13019の続き。開発ビルドは b13034（2026-12-06 19:13 UTC）まで進んだ（この帯でrelease tagが付いたのは b13023・b13024・b13026・b13028・b13029・b13030・b13032・b13033・b13034）。いずれもpre-releaseの開発ビルドであり正式版ではない。番号の範囲であって全番号にreleaseがある意味ではない。重要変更だけを拾う（b13019→b13034の差分は15 commitで、大半はWeb UI・Docker・テストの修正）。
+
+- **Hexagon backend**: Gated Delta Netの最適化とfusion改善（PR #33831）、fused MUL_MAT_NXでの混合量子化型対応（PR #33861）。hybrid recurrent系モデルのHexagon実行向けで、倍率は公表されていない。
+- **MoE expertの読み込み**: moe-cacheで、アップロード済みexpertのdirect I/O読み出しをpipelined化（PR #33698）。CPU側へ置いたexpertの読み込み待ちを計算と重ねる方向の変更で、公式の速度値は公表されていない。
+- **Metal backend**: F8_E4M3のnative対応を追加（PR #33533）。あわせて量子化KV向けFlashAttentionのkv_rows追加bufferサイズ計算を修正（PR #33887、正確性修正）。
+- **Vulkan backend**: OUT_PRODでstrided F32入力に対応（PR #33538）。MoltenVKではBDA（buffer device address）を無効化（PR #33865、互換性対応）。
+- **CUDA**: MUL_MAT_ID / ADD_IDで id=-1 のslotをskip（PR #33618）。MoE routingで無効slot分の処理を省く変更で、倍率は公表されていない。
+
+一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b13034 ; https://github.com/ggml-org/llama.cpp/compare/b13019...b13034
+
 ## 2026-12-05 — llama.cpp b13001〜b13019（開発ビルド）
 
 b13000の続き。開発ビルドは b13019（2026-12-05 18:27 UTC）まで進んだ。いずれもpre-releaseの開発ビルドであり正式版ではない。番号の範囲であって全番号にreleaseがある意味ではない。重要変更だけを拾う（b13000→b13019の差分は19 commit）。

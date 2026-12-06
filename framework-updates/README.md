@@ -69,6 +69,11 @@
 
 ## 最新更新
 
+### 2026-12-07 — llama.cpp開発ビルド b13034まで
+
+- **llama.cpp開発ビルド b13020〜b13034（2026-12-06 UTC）**: HexagonのGated Delta Net最適化・混合量子化fused matmul、moe-cacheのexpert読み出しpipelined化、MetalのF8_E4M3 native対応、CUDAのMoE無効slot skip等。いずれもpre-releaseで、正式版はv1.1.1のまま、速度倍率は未公表。[llama.cpp](inference-engines/llama-cpp/)
+- **モデル新規公開は0件**。その他の監視対象フレームワーク（vLLM v0.34.0 / vLLM-Omni v0.34.0 / SGLang v1.0.0 / TensorRT-LLM v1.3.0正式版（v1.4.0rc5は公開候補版のみ） / TensorRT Edge-LLM v0.12.1 / Ollama v0.40.21正式版（v0.40.22-rc0は公開候補版のみ） / LightLLM v1.2.0 / ExLlamaV3 v1.7.0 / LMDeploy v0.18.0 / MLX v0.32.5 / MLX-LM v0.32.2 / ROCm 7.14.0 / DeepSpeed v0.20.2 / Megatron Core core_v0.20.1 / torchtitan v0.4.0）と、収録済みLLM系列（Qwen / DeepSeek / Gemma / Llama / Mistral / GLM / Kimi / MiniMax / Phi / Nemotron（nvidia） / GPT / Claude / Gemini / Grok / MiniCPM / StepFun / Liquid AI / Meta Muse / Recursive）に重要更新なし。HF上の既存repo修正（nvidia Nemotron-Labs-Sigma-distill系のファイル更新＝2026-11-12公開分の再掲）は新規LLM公開として記録しない。OpenAI GPT-6.2 Cyber（2026-12-01発表）は適格顧客向けearly access予告の段階でmodel ID・価格・system card未公表のため、正式公開として記録しない。xAI Grok 4.8はティザーのみで未公開。
+
 ### 2026-12-06 — SGLang v1.0.0／TensorRT Edge-LLM v0.12.1／llama.cpp開発ビルド b13019まで
 
 - **SGLang v1.0.0（正式版、2026-12-04 UTC）**: 0.5系を統合した初の1.x正式版（1,835 PRs）。非推奨flag・環境変数の削除、honorできない設定の起動停止／4xx化、管理routeへの `--admin-api-key` 必須化等のbreaking changeを含む。Rust製sgl-router 0.1.0がsgl-model-gatewayを置き換え、Rust frontend server（実験的）とhybrid model向けunified memory pool（実験的）を追加。新規対応12モデルとCambricon MLU対応も含む。性能値は条件付きの著者報告（DeepSeek-V4.1-Flash PD・GB300でGPU当たり最大+59%等）。[SGLang](inference-engines/sglang/)
