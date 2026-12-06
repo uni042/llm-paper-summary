@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7177bc9d6309dc38-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1145/3843179.3858056",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1145/3843179.3858056",
+    "identity_tokens": [
+      "DOI:10.1145/3843179.3858056",
+      "SemanticScholar:04a4ea8b5f93c78a9abd6d7ce6fffa8fbf60df5c"
+    ],
+    "reason": "Research着手前のOA回収で一次全文を取得できなかった。OpenAlexではOA（hybrid、CC-BY）とされるがbest_oa_locationはDOIランディングページのみでpdf_urlがなく、リポジトリ側の全文も存在しない。Semantic ScholarのopenAccessPdfもDOIランディングページを指すのみで、ACM Digital Libraryの論文ページとPDFは403で取得できず、arXivのタイトル検索でも著者版は見つからなかった。要旨上はエージェント型LLMサービングのKVキャッシュ再利用に関する対象範囲内の論文だが、本文を読めない以上Researchの品質ゲートを通せないため、既存のborderline記録経路で理由付きで記録し、再試行しない（新しい証拠がある場合のみ再検討する）。微妙リスト（borderline-papers.json）には本DOIは未掲載であることを確認済み。",
+    "first_checked_at": "2026-12-06T22:38:30+00:00",
+    "last_checked_at": "2026-12-06T22:38:30+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "PRISM: Predictive KV Cache Discovery for Agentic LLM Serving at Internet Scale"
+  },
+  "processed_at": "2026-12-06T22:38:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7177bc9d6309",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
