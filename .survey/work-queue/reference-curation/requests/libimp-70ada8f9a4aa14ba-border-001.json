@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-70ada8f9a4aa14ba-border-001",
+  "operation": "mark_borderline",
+  "canonical_id": "arXiv:2211.11740",
+  "reason": "wav2vec系の音声認識モデルの産業規模での展開に関する研究であり、主題は音響モデルの弱教師あり学習とスマートテレビでの提供実績（1日1,200万クエリ）である。入力長ごとに用意したCUDAグラフのプールへクエリを振り分けて600%の高速化を得たという推論実行の要素はあるが、対象は音声認識であり大規模言語モデルの推論システムではないため、本サーベイの中心範囲からは外れる。推論の振り分け機構に隣接性があるためborderlineとする。",
+  "title": "SpeechNet: Weakly Supervised, End-to-End Speech Recognition at Industrial Scale",
+  "identity_tokens": [
+    "arXiv:2211.11740",
+    "https://arxiv.org/abs/2211.11740"
+  ],
+  "linked_from": [
+    "worker-worklist-00.json research_audit position 21"
+  ],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-70ada8f9a4aa",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}
