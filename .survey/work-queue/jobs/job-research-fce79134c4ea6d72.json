@@ -35,10 +35,15 @@
   "selection_reason": "BLASTは線形層の重みに内在する構造を学習・活用するBlock-Level Adaptive Structured行列で、Llama-7B等の大規模基盤モデルを2倍圧縮しつつ性能劣化を最小に抑え、推論時の密な行列ベクトル演算の計算量を削減するもので、推論向け圧縮の直接の技術的貢献が一次要旨で確認できるためacceptとする。",
   "semantic_scholar_id": "3c031c914241fc5f2fffd16c10569f55dec5912e",
   "source_url": "https://arxiv.org/abs/2410.21262",
-  "status": "ready",
+  "status": "superseded",
   "title": "BLAST: Block-Level Adaptive Structured Matrices for Efficient Deep Neural Network Inference",
   "type": "research",
   "venue": "Neural Information Processing Systems",
   "workflow_version": 10,
-  "year": 2024
+  "year": 2024,
+  "superseded_at": "2026-12-06T18:02:08+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/16-weight-quantization-compression/2024-2410.21262-blast-block-level-adaptive-structured-matrices-for-efficient-deep-neural.md",
+  "represented_canonical_id": "arXiv:2410.21262",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

@@ -24,7 +24,7 @@
 - [10-kv-cache-offload-recomputation](../10-kv-cache-offload-recomputation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（131本）
+## 自動生成の論文一覧（132本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/14-agentic-inference-serving-runtime/)
 
@@ -410,6 +410,10 @@
 - **2026-05 · [Compiling Agentic Workflows into LLM Weights: Near-Frontier Quality at Two Orders of Magnitude Less Cost](2026-2605.22502-compiling-agentic-workflows-into-llm-weights-near-frontier-quality-at-tw.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   この論文が扱うのは、複雑な業務フローチャートに従う対話型エージェントを、毎回外部の制御プログラムから指示される大規模言語モデルとして実装する必要があるのか、という問題である。別の構成としてフローチャート全体を毎回のシステム入力に含める方法もあるが、手順が長くなるほど入力トークンが増える。
+
+- **2026-05 · [Agent Capsules: Quality-Gated Granularity Control for Multi-Agent LLM Pipelines](2026-2605.00410-agent-capsules-quality-gated-granularity-control-for-multi-agent-llm-pip.md)**  
+  実装：[✓](https://github.com/aray-17/agent-capsules) ・ リポジトリ内被引用：0  
+  マルチエージェントLLMパイプラインにおいて、協調オーバーヘッド等の行動指紋と移動平均品質ゲートで実行粒度を適応制御し、3段エスカレーション梯子とトポロジー文脈制御により品質を保ったままLangGraph比最大51%・MIPROv2比68%のトークン削減を達成したランタイム。
 
 - **2026-04 · [VineLM: Trie-Based Fine-Grained Control for Agentic Workflows](2026-2605.23914-vinelm-trie-based-fine-grained-control-for-agentic-workflows.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

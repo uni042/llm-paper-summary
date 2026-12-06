@@ -35,10 +35,15 @@
   "selection_reason": "abstractはLLMリランカーがクエリごとに同一文書を繰り返し処理する冗長性を問題視し、文書表現をオフラインで圧縮したprefix状態として事前計算・保存し、オンラインではクエリとスコアトークンのみを処理して再利用するDoPRを提案する。文書側メモリ最大8.0倍削減とレイテンシ最大8.04倍高速化をNDCG@10の97.1〜99.5%保持で実測しており、プレフィックス／KV再利用による推論効率化への直接の技術的貢献が具体的に確認できる。",
   "semantic_scholar_id": "fd3ab35346e5064d0e7031079d0218a69e23bb19",
   "source_url": "https://arxiv.org/abs/2609.03311",
-  "status": "ready",
+  "status": "superseded",
   "title": "DoPR: Reusable Compressed Document Prefixes for Efficient LLM Reranking",
   "type": "research",
   "venue": "Conference on Empirical Methods in Natural Language Processing",
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-06T18:02:08+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/07-kv-cache-optimization-compression/2026-2609.03311-dopr-reusable-compressed-document-prefixes-for-efficient-llm-reranking.md",
+  "represented_canonical_id": "arXiv:2609.03311",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

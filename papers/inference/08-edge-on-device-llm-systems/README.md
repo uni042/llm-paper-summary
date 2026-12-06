@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（169本）
+## 自動生成の論文一覧（171本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -67,6 +67,10 @@
 - **2026-09 · [PELM: Power Efficient On-Device LLM Inference with Speculative Decoding and Dynamic Voltage Frequency Scaling](2026-2609.09662-pelm-speculative-decoding-dvfs.md)**  
   実装：[✓](https://github.com/imec-nu/PELM) ・ リポジトリ内被引用：1  
   DVFS・自己投機的デコード・可変検証深度を深層強化学習で共同制御し、端末LLMで最大23.1%高速化・52.4%エネルギー削減を達成する。
+
+- **2026-09 · [PastForward: Faster On-Device GUI Agents via Computational Experience Reuse](2026-2609.32166-pastforward-faster-on-device-gui-agents-via-computational-experience-reu.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  過去の出力隠れ状態索引による無損失マルチトークン検証デコード、画面遷移記憶を用いた操作待ち時間中の投機的次ステップ推論、およびRoPE回転補正によるローリング画像KV引継ぎを統合し、エッジ実機GUIエージェントを1.63〜2.36倍高速化したシステム。
 
 - **2026-09 · [MCSched: Memory-Controller-Aware Scheduling for Embodied LLM Workloads on NVIDIA Jetson](2026-fd0d3fa4e564-mcsched-memory-controller-aware-scheduling-for-embodied-llm-workloads-on-nvidia-jetson.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -448,6 +452,10 @@
   実装：✓ ・ リポジトリ内被引用：3  
   ZeroQATは、推論時に使う低ビット重み・活性値を、学習時にも実際に量子化した状態で評価し、その結果に基づいて量子化認識学習を行う方法である。
 
+- **2025-05 · [CE-LSLM: Efficient Large-Small Language Model Inference and Communication via Cloud-Edge Collaboration](2025-2505.14085-ce-lslm-efficient-large-small-language-model-inference-and-communication.md)**  
+  実装：✓ ・ リポジトリ内被引用：3  
+  クラウドに大きな言語モデル（LLM）を置き、端末やエッジに小さな言語モデル（SLM）を置く場合、単純な分担には二つの問題がある。システムプロンプトのように複数ユーザー間で再利用可能な文脈と、個人の質問のようにローカルに保持すべき入力を分離できれば、両者の妥協点を作れる。
+
 - **2025-03 · [Optimal Expert Selection for Distributed Mixture-of-Experts at the Wireless Edge](2025-2503.13421-optimal-expert-selection-for-distributed-mixture-of-experts-at-the-wireless-edge.md)**  
   実装：✓ ・ リポジトリ内被引用：3  
   提案方式の中核は、品質制約の下で消費エネルギーが小さい専門家集合を探す動的専門家選択（動的 専門家 Selection; DES）と、無線資源割当まで結合した共同専門家・副搬送波割当（Joint 専門家 and Subcarrier Allocation; JESA）である。
@@ -455,10 +463,6 @@
 - **2025-10 · [ECVL-ROUTER: Scenario-Aware Routing for Vision-Language Models](2025-2510.27256-ecvl-router-scenario-aware-routing-for-vision-language-models.md)**  
   実装：[✓](https://anonymous.4open.science/r/ECVL-Router-977D) ・ リポジトリ内被引用：2  
   大規模なクラウドVLMは難しい質問に強い反面、すべての質問をクラウドで処理すると、単純な画像説明にも大きなモデルの計算費用と応答待ち時間がかかる。そこで、問い合わせごとに処理先を決める「モデルルーティング」が推論サービングの重要な設計問題になる。
-
-- **2025-05 · [CE-LSLM: Efficient Large-Small Language Model Inference and Communication via Cloud-Edge Collaboration](2025-2505.14085-ce-lslm-efficient-large-small-language-model-inference-and-communication.md)**  
-  実装：✓ ・ リポジトリ内被引用：2  
-  クラウドに大きな言語モデル（LLM）を置き、端末やエッジに小さな言語モデル（SLM）を置く場合、単純な分担には二つの問題がある。システムプロンプトのように複数ユーザー間で再利用可能な文脈と、個人の質問のようにローカルに保持すべき入力を分離できれば、両者の妥協点を作れる。
 
 - **2025-12 · [LOIP: Collaborative LLM Inference with Offloading-based Pipeline Parallelism on Edge Devices](2025-2512.21835-loip-collaborative-llm-inference-with-offloading-based-pipeline-parallel.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -667,7 +671,7 @@
 ### 5年前（2022-01〜2022-12）
 
 - **2022-06 · [Language model compression with weighted low-rank factorization](2022-2207.00112-language-model-compression-with-weighted-low-rank-factorization.md)**  
-  実装：✓ ・ リポジトリ内被引用：67  
+  実装：✓ ・ リポジトリ内被引用：68  
   本論文は、事前学習・タスク別微調整を終えた言語モデルの大きな線形層を、低ランクの二つの行列に置き換える圧縮方法を扱う。著者らは、特異値が小さい成分を除去しても必ずしもタスクへの影響が小さくないことをBERTの実験で示した。
 
 - **2022-03 · [Overcoming Oscillations in Quantization-Aware Training](2022-2203.11086-overcoming-oscillations-in-quantization-aware-training.md)**  
@@ -691,6 +695,10 @@
 - **2021-03 · [Hardware Acceleration of Fully Quantized BERT for Efficient Natural Language Processing](2021-2103.02800-hardware-acceleration-of-fully-quantized-bert-for-efficient-natural-lang.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   BERTの全要素を整数・固定小数点へ落とす完全量子化と、ビット幅再構成可能な演算器を持つFPGAアクセラレータの協調設計で、重み7.94倍圧縮とCPU比28.91倍の電力効率を得る方式。
+
+- **2021-02 · [Dancing along Battery: Enabling Transformer with Run-time Reconfigurability on Mobile Devices](2021-2102.06336-dancing-along-battery-enabling-transformer-with-run-time-reconfigurabili.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  ブロック構造化剪定による単一共有バックボーンと強化学習で探したDVFS周波数別パターン集合を45ms以下で切替協調させ、モバイル実機のバッテリ駆動推論回数を最大4.96倍へ延長した枠組み。
 
 ### 7年前（2020-01〜2020-12）
 

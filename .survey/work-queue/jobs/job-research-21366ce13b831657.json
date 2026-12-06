@@ -35,10 +35,15 @@
   "selection_reason": "一次要旨は、微調整済みモデルと事前学習モデルの差分（deltaパラメータ）をランダムに落とすDAREが高剪定率・大deltaで失敗する問題に対し、再スケーリング係数を修正するDAREx-qとAdamR正則化を組み合わせたDAREx-L2で改善し、複数微調整モデルの保存冗長性と応答時間を削減するモデル圧縮手法であり、LoRA等のPEFTや構造的剪定とも組み合わせ可能と確認できるため採用とする。",
   "semantic_scholar_id": "b8afc2c9db13c8804d82ae4c4e76557653ca94ed",
   "source_url": "https://arxiv.org/abs/2410.09344",
-  "status": "ready",
+  "status": "superseded",
   "title": "DARE the Extreme: Revisiting Delta-Parameter Pruning For Fine-Tuned Models",
   "type": "research",
   "venue": "International Conference on Learning Representations",
   "workflow_version": 10,
-  "year": 2024
+  "year": 2024,
+  "superseded_at": "2026-12-06T18:02:08+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2410.09344-dare-the-extreme-revisiting-delta-parameter-pruning-for-fine-tuned-model.md",
+  "represented_canonical_id": "arXiv:2410.09344",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

@@ -35,10 +35,15 @@
   "selection_reason": "FLRCはLLM推論向け低ランク圧縮として、層ごとに最適なランク配分を細粒度に決定し、デコード時の品質劣化を抑えるprogressive low-rank decodingを組み合わせ、メモリ使用量と計算量を削減する。圧縮対象・適用先がLLM推論そのもので、機構と効果が一次要旨で具体的に確認できる。",
   "semantic_scholar_id": "3944cba8c8e740d230870a148397d5edb8c8a4c4",
   "source_url": "https://arxiv.org/abs/2510.09332",
-  "status": "ready",
+  "status": "superseded",
   "title": "FLRC: Fine-grained Low-Rank Compressor for Efficient LLM Inference",
   "type": "research",
   "venue": "Conference on Empirical Methods in Natural Language Processing",
   "workflow_version": 10,
-  "year": 2025
+  "year": 2025,
+  "superseded_at": "2026-12-06T18:02:08+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/16-weight-quantization-compression/2025-2510.09332-flrc-fine-grained-low-rank-compressor-for-efficient-llm-inference.md",
+  "represented_canonical_id": "arXiv:2510.09332",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

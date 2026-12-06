@@ -16,7 +16,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 方向は異なるが、いずれも**KV cacheがdecode時のmemory容量やmemory bandwidthのボトルネックになることを直接緩和する**研究として扱う。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（765本）
+## 自動生成の論文一覧（766本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/07-kv-cache-optimization-compression/)
 
@@ -1682,6 +1682,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2026-09 · [DPS: Dual-Mode Precision LLM Serving with Semi-Unified Memory](2026-2609.34380-dps-dual-mode-precision-llm-serving-with-semi-unified-memory.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   KV圧力が高いときだけ入れ子型の低精度実行へ切り替え、残差の重みメモリをKVブロックへ転用することで、バースト時のプリエンプションとSLO違反を抑える二重精度サービング方式。
+
+- **2026-09 · [DoPR: Reusable Compressed Document Prefixes for Efficient LLM Reranking](2026-2609.03311-dopr-reusable-compressed-document-prefixes-for-efficient-llm-reranking.md)**  
+  実装：[✓](https://github.com/dbylynn/DoPR) ・ リポジトリ内被引用：0  
+  自己注意の顕著性で選んだクエリ非依存の文書トークン隠れ状態を構造化マスクとRankNet損失で圧縮表現へ学習し、そのプレフィックスKV状態をオフライン保存して複数クエリ間で再利用することで、メモリ8.0倍削減・最大8.04倍以上の高速化と97.1〜99.5%の精度維持を両立したLLMリランカー。
 
 - **2026-09 · [Divergence Timing and Cumulative Disagreement under KV-Cache Eviction](2026-2609.16617-divergence-timing-and-cumulative-disagreement-under-kv-cache-eviction.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

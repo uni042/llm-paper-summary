@@ -5,7 +5,7 @@
 MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり、この系統では主にTransformer本体の実行深度や処理対象tokenを動的に変える。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（269本）
+## 自動生成の論文一覧（276本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/04-conditional-computation/)
 
@@ -352,6 +352,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
   実装：✓ ・ リポジトリ内被引用：0  
   視覚トークンの重要度を相関ではなく介入の効果で測り、一次近似と層ごとの媒介分解で段階的に枝刈りすることで、強い削減でも性能を保ち計算量を約11倍減らす視覚言語モデルの枝刈り。
 
+- **2026-10 · [Calibration-Free Early Stopping for Chain-of-Thought Reasoning via E-processes](2026-2610.25212-calibration-free-early-stopping-for-chain-of-thought-reasoning-via-e-pro.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  位置・速度分解による双対e-processとVilleの不等式を用い、検証セット校正ゼロかつ任意の停止時刻で誤報上界を保ちながらCoT推論を早期確定・早期棄権する手法（EMNLP 2026 Findings）。
+
 - **2026-10 · [Bifocal: Training-Free Mixed Granularity Visual Token Pruning for Multimodal LLMs](2026-2610.18399-bifocal-training-free-mixed-granularity-visual-token-pruning-for-multimo.md)**  
   実装：[✓](https://github.com/EIT-NLP/Bifocal) ・ リポジトリ内被引用：0  
   視覚トークンの枝刈りで細粒度課題が崩れる問題に対し、質問焦点と画像自体の証拠へ別予算を配る混合粒度の学習不要な2段階枝刈りで、全能力群で未圧縮比90パーセント超を保った。
@@ -416,6 +420,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
   実装：[✓](https://eidoslab.github.io/TORINO) ・ リポジトリ内被引用：0  
   凍結スパースオートエンコーダの共有活性概念グラフで画像パッチをグループ化して剪定・統合し、追加学習なしで画像複雑度に応じた動的視覚トークン削減を行う。
 
+- **2026-07 · [Thinking Once Is Enough: Intermediate-Layer Evidence Routing for High-Resolution VQA](2026-2607.27830-thinking-once-is-enough-intermediate-layer-evidence-routing-for-high-res.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  追加の画像クロップや再エンコードなしに1回の視覚パス中間層で質問クエリ別独立最小被覆と8×8背景グリッド要約を行い、VRAM約4GB削減とDeepScan比97.2%高速化を両立しつつHR-VQA精度を大きく伸ばした手法。
+
 - **2026-07 · [Structured Redundancy Modeling for Efficient Visual Token Pruning in High-Resolution MLLMs](2026-2607.23046-structured-redundancy-modeling-for-efficient-visual-token-pruning-in-hig.md)**  
   実装：[✓](https://github.com/cvsp-lab/SFPruner) ・ リポジトリ内被引用：0  
   後段の言語モデルがそれらすべてを処理すると、注意演算とKVキャッシュの負担が増えるため、重要な視覚トークンだけを残す枝刈りが有効である。Qwen2.5-VL-7Bで平均512トークンを残す条件では、CDPrunerの選択時間112.4msに対し2.5msで、約110msを選択段階から削減する。
@@ -431,6 +439,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
 - **2026-07 · [SelectInfer: Selective Neuron Loading and Computation for On-Device LLMs](2026-2607.18081-selectinfer-selective-neuron-loading-and-computation-for-on-device-llms.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   オフラインで重要FFNニューロンを選別して必要分だけロードし、入力ごとの活性で計算対象も絞ることで、端末LLMのメモリ量と計算量を独立に調整する方式。
+
+- **2026-07 · [Reduce Tokens, Refine Semantics: Training-Free Acceleration of Vision-Language Models](2026-2607.27700-reduce-tokens-refine-semantics-training-free-acceleration-of-vision-lang.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  VLM射影器への多方向摂動で選んだ多様なアンカー視覚トークンに対し、帰属信頼度ゲートを通過した残余トークンの信号のみをソフト注入して表現を較正し、94.4%削減時でも96.4%の性能維持と最大2.30倍の推論高速化を実現した学習不要手法。
 
 - **2026-07 · [Per-Token Fixed-Point Convergence in Depth-Recurrent Transformers](2026-2607.14427-per-token-fixed-point-convergence-in-depth-recurrent-transformers.md)**  
   実装：[✓](https://github.com/jlognn/depth-recurrent-convergence) ・ リポジトリ内被引用：0  
@@ -572,6 +584,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
   実装：✓ ・ リポジトリ内被引用：0  
   推論モデルの反省のうち40〜58%を占める自己検算の85〜95%が結論を変えない過剰確認である実態を解明し、過去の検算成否を蓄積した経験プールへのBM25検索と強い抑制プロンプト挿入により戦略転換を守りつつ冗長検算だけを抑える学習不要の推論時制御（EDS）を提案した。
 
+- **2026-02 · [Restoring Exploration after Post-Training: Latent Exploration Decoding for Large Reasoning Models](2026-2602.01698-restoring-exploration-after-post-training-latent-exploration-decoding-fo.md)**  
+  実装：[✓](https://github.com/AlbertTan404/LED) ・ リポジトリ内被引用：0  
+  RL事後訓練で最終層が過集中しても中間層には探索エントロピーが残る非対称性を活かし、top-k限定累積和と最大エントロピー深さ選択・思考区間限定分岐でLRMのpass@n探索能力を無学習で回復させたデコード法。
+
 - **2026-02 · [QTALE: Quantization-Robust Token-Adaptive Layer Execution for LLMs](2026-2602.10431-qtale-quantization-robust-token-adaptive-layer-execution-for-llms.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   LLMの推論負荷を下げるには、重みを少ないビットで保持する量子化（量子化）と、トークンごとに不要なTransformer層を省く動的層実行（トークン-適応的 層 execution）が補完的である。
@@ -600,9 +616,17 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
   実装：✓ ・ リポジトリ内被引用：0  
   フレーム選択の重要度をトークン配分へ引き継ぐ階層的な視覚予算配分で、動画推論のトークンを学習なしに削る。保持率を半分にしても精度はむしろ上がる条件がある。
 
+- **2026-01 · [Mitigating Cognitive Inertia in Large Reasoning Models via Latent Spike Steering](2026-2601.22484-mitigating-cognitive-inertia-in-large-reasoning-models-via-latent-spike-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  隠れ状態L2スパイクをMADとSPRで捉え、更新ベクトルのコサイン反転と記憶バンク再帰判定に基づき自然言語誘導句を注入することで、追加学習なしにLRMの過思考ループと推論硬直を矯正する手法。
+
 - **2026-01 · [Efficient Token Pruning for LLaDA-V](2026-2601.20168-efficient-token-pruning-for-llada-v.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   拡散型の視覚言語モデルLLaDA-Vでは意味の集約が中層から深層で遅れて起きることを注意の実測で示し、最初の拡散ステップの中深層で視覚トークンを間引くことで、計算量を最大63パーセント減らしながら平均で相対性能95パーセント台を保つ枝刈り法。
+
+- **2026-01 · [ConMax: Confidence-Maximizing Compression for Efficient Chain-of-Thought Reasoning](2026-2601.04973-conmax-confidence-maximizing-compression-for-efficient-chain-of-thought-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  凍結した補助推論モデルが評価する回答信頼度と推論信頼度の重み付き和をGRPO報酬として冗長な思考連鎖を自動圧縮し、生成した圧縮データでSFTした7Bモデルの推論長を43%削減しつつ精度低下を0.7ポイントに抑えた研究。
 
 - **2026-01 · [ChunkWise LoRA: Adaptive Sequence Partitioning for Memory-Efficient Low-Rank Adaptation and Accelerated LLM Inference](2026-2601.21109-chunkwise-lora-adaptive-sequence-partitioning-for-memory-efficient-low-r.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -619,7 +643,7 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
   従来は注意重みを使って重要そうなトークンを残す方式が多かった。LLaVA-Next-7Bの画像トークンを2880から320へ削減した条件では、総推論時間が36分16秒から18分13秒、事前充填時間が22分51秒から7分38秒へ短縮し、鍵値キャッシュは1512.1MBから168.0MBへ減少した。
 
 - **2025-04 · [Dynamic Early Exit in Reasoning Models](2025-2504.15895-dynamic-early-exit-in-reasoning-models.md)**  
-  実装：[✓](https://github.com/iie-ycx/DEER) ・ リポジトリ内被引用：71  
+  実装：[✓](https://github.com/iie-ycx/DEER) ・ リポジトリ内被引用：72  
   DEERは推論途中で最終回答を試し、自己評価の確信度が高ければ思考連鎖を終了し、低ければ元地点から続行する。追加学習なしで過剰な再検討を減らす。
 
 - **2025-06 · [Beyond Attention or Similarity: Maximizing Conditional Diversity for Token Pruning in MLLMs](2025-2506.10967-beyond-attention-or-similarity-maximizing-conditional-diversity-for-toke.md)**  
@@ -745,6 +769,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
 - **2025-09 · [Pyramid Token Pruning for High-Resolution Large Vision-Language Models via Region, Token, and Instruction-Guided Importance](2025-2509.15704-pyramid-token-pruning-for-high-resolution-large-vision-language-models-v.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   Pyramid Token Pruning（PTP）は、追加学習なしで、画像全体に対するタイルの重要度、タイル内部のパッチ重要度、ユーザーの指示文に対するパッチ関連度を三段階で組み合わせる方式である。
+
+- **2025-08 · [Accelerating LLM Reasoning via Early Rejection with Partial Reward Modeling](2025-2508.01969-accelerating-llm-reasoning-via-early-rejection-with-partial-reward-model.md)**  
+  実装：[✓](https://github.com/scheshmi/accelerated-reasoning-ER-PRM) ・ リポジトリ内被引用：1  
+  過程報酬モデル(PRM)を再学習なしでτトークン時点の部分報酬評価器として転用し、見込みの薄い探索ビームをステップ途中で早期棄却することで精度を維持しつつ推論FLOPsを最大9倍削減した手法。
 
 - **2025-07 · [SimLens for Early Exit in Large Language Models: Eliciting Accurate Latent Predictions with One More Token](2025-2507.17618-simlens-for-early-exit-in-large-language-models-eliciting-accurate-laten.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
