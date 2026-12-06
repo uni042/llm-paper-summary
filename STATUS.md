@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-12-06 10:51:25 JST**
+> 自動生成: **2026-12-06 13:23:09 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -13,7 +13,7 @@
 |---|---:|
 | 収録候補論文数 | **2311** |
 | 未claim Research job | **2311** |
-| 直近24hのResearch処理完了 | **60** |
+| 直近24hのResearch処理完了 | **51** |
 | 最終Research処理完了 | **12-06 07:55:00 JST** |
 | 最終Discovery探索完了 | **12-06 07:29:49 JST** |
 | 整合性異常 | **0** |
@@ -116,14 +116,14 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **12-06 10:51:19 JST（5秒前）** |
+| 最終maintenance完了 | **12-06 13:23:02 JST（6秒前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |
 | health errors / warnings | **0 / 0** |
 | metadata | **passed** |
 | metadata incomplete | **0** |
-| GC削除件数 | **263** |
+| GC削除件数 | **6** |
 | queue snapshot repaired | **true** |
 | index repairs | **0** |
 | quality regressions | **0** |
@@ -136,7 +136,7 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | 指標 | 現在値 |
 |---|---:|
-| 直近6hのResearch完了 | **9** |
+| 直近6hのResearch完了 | **5** |
 | 直近6hのDiscovery run | **3** |
 | 直近6hのDiscovery本文確認・分類 | **15** |
 | 最終Research完了 | **12-06 07:55:00 JST** |
