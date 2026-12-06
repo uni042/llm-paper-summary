@@ -1569,7 +1569,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 ### 4年前（2023-01〜2023-12）
 
 - **2023-07 · [FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning](2023-2307.08691-flashattention-2.md)**  
-  実装：[✓](https://github.com/Dao-AILab/flash-attention) ・ リポジトリ内被引用：719  
+  実装：[✓](https://github.com/Dao-AILab/flash-attention) ・ リポジトリ内被引用：720  
   初代FlashAttentionのオンライン・ソフトマックスとタイル分割を保ちつつ、行列積以外の演算とブロック・ワープ間の仕事分割を再設計し、A100で理論演算性能の最大73%と初代比約2倍の高速化を達成する。
 
 - **2023-10 · [Deja Vu: Contextual Sparsity for Efficient LLMs at Inference Time](2023-2310.17157-deja-vu-contextual-sparsity-for-efficient-llms-at-inference-time.md)**  
@@ -1600,6 +1600,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：[✓](https://github.com/haoliuhl/ringattention) ・ リポジトリ内被引用：5  
   注意だけでなくFFNまで系列ブロック内で融合して学習時活性を保持しないBPT。A100/TPU v4でメモリ効率型注意より2〜4倍長い文脈を学習可能にし、1B・16Kでは通常Transformer比1.20倍の学習スループットを示す。
 
+- **2023-02 · [The Framework Tax: Disparities Between Inference Efficiency in NLP Research and Deployment](2023-2302.06117-the-framework-tax-disparities-between-inference-efficiency-in-nlp-resear.md)**  
+  実装：[✓](https://github.com/JaredFern/Framework-Tax) ・ リポジトリ内被引用：1  
+  小さなバッチでは基盤のカーネル起動などの固定費が推論遅延を支配し演算量が予測指標にならないことを実測で示し、静的コンパイル型の実行環境がバッチ一で即時実行型より平均七一・三八パーセント速いことと、幅は無償で増やせる一方で深さは遅延を増やすことを明らかにした。
+
 - **2023-10 · [Improving Computation and Memory Efficiency for Real-world Transformer Inference on GPUs](2023-dfdf93e19be2-improving-computation-and-memory-efficiency-for-real-world-transformer-i.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   系列長の裾の重い分布が生むゼロ埋めの冗長を、自己注意の有効ミニブロックだけを実行する細粒度処理とブロック配置、チャンク単位のメモリ管理で削り、モデル全体の遅延と中間結果のメモリを大きく減らす統合解法。
@@ -1612,14 +1616,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：[✓](https://github.com/intel/intel-extension-for-transformers) ・ リポジトリ内被引用：0  
   4x1ブロック疎性とINT8を前提に、VNNI向けJIT生成SpMMカーネルでCPUの疎なトランスフォーマー推論を高速化するスタック。既存疎ライブラリを1桁上回り、密GEMM比でも最大5倍。
 
-- **2023-02 · [The Framework Tax: Disparities Between Inference Efficiency in NLP Research and Deployment](2023-2302.06117-the-framework-tax-disparities-between-inference-efficiency-in-nlp-resear.md)**  
-  実装：[✓](https://github.com/JaredFern/Framework-Tax) ・ リポジトリ内被引用：0  
-  小さなバッチでは基盤のカーネル起動などの固定費が推論遅延を支配し演算量が予測指標にならないことを実測で示し、静的コンパイル型の実行環境がバッチ一で即時実行型より平均七一・三八パーセント速いことと、幅は無償で増やせる一方で深さは遅延を増やすことを明らかにした。
-
 ### 5年前（2022-01〜2022-12）
 
 - **2022-05 · [FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness](2022-2205.14135-flashattention.md)**  
-  実装：[✓](https://github.com/HazyResearch/flash-attention) ・ リポジトリ内被引用：1003  
+  実装：[✓](https://github.com/HazyResearch/flash-attention) ・ リポジトリ内被引用：1004  
   タイル化、オンラインsoftmax、逆伝播時再計算により二次元注意行列の高帯域メモリ往復を避ける厳密注意カーネル。
 
 - **2022-06 · [LUT-GEMM: Quantized Matrix Multiplication based on LUTs for Efficient Inference in Large-Scale Generative Language Models](2022-2206.09557-lut-gemm-quantized-matrix-multiplication-based-on-luts-for-efficient-inf.md)**  
