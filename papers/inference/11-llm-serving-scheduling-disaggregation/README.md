@@ -3,7 +3,7 @@
 複数requestを複数GPU / nodeで処理するLLM servingについて、request順、batch、prefill / decodeのGPU配分、KV再利用・転送、request移動などを調整し、latencyとresource効率を改善する研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（743本）
+## 自動生成の論文一覧（746本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/11-llm-serving-scheduling-disaggregation/)
 
@@ -1514,6 +1514,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   GPU通信へ無損失圧縮を融合し、点対点通信の分割送信とNCCL内融合によって通信量と余分なメモリアクセスを減らす方式。
 
+- **2026-04 · [Towards On-the-Fly Snapshot Memory Compression for Low-Latency Elastic Inference Serving Systems](2026-7c0010b95f86-towards-on-the-fly-snapshot-memory-compression-for-low-latency-elastic-i.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  スナップショットの保存と復元の経路へページ単位の圧縮を組み込んだCRIU-LZ4により、vLLMの起動を46〜59%短縮し、スナップショットを最大6倍小さくした研究。
+
 - **2026-04 · [Strait: Perceiving Priority and Interference in ML Inference Serving](2026-2604.28175-strait-perceiving-priority-and-interference-in-ml-inference-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   データ転送の競合と演算干渉を分けて予測し、その予測で締切を破らないバッチだけを投入する優先度つきスケジューリングにより、高優先度タスクの締切違反率を1.02から11.18ポイント下げた推論サービングシステム。
@@ -2790,6 +2794,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   バタフライ疎性の交換パターンを多層データフローグラフへ編成し直し、処理要素アレイ上をデータが流れる形で再利用を最大化することで、GPUではキャッシュ効率が崩れる注意の疎性計算を最大14.34倍高速化しエネルギー効率を11.14倍にした再構成可能データフロー方式。
 
+- **2024-11 · [In Defense of Structural Sparse Adapters for Concurrent LLM Serving](2024-372ed2e92fcc-in-defense-of-structural-sparse-adapters-for-concurrent-llm-serving.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  構造的疎アダプタの形が揃う性質を使い、多数のアダプタを統合レイアウトで一括計算するSpartanServeにより、アダプタ96個の同時提供でS-LoRA比2.12倍の高速化を達成した研究。
+
 - **2024-11 · [EconoServe: Maximizing Multi-Resource Utilization with SLO Guarantees in LLM Serving](2024-2411.06364-econoserve-maximizing-multi-resource-utilization-with-slo-guarantees-in-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   EconoServeはLLMサービングでGPUの演算能力とKVキャッシュ（KVC）容量を同時に活用するための、プリフィルとgenerationの責任分離・時間同期バッチ・KVCの時間的再利用を組み合わせたスケジューラである。
@@ -2957,6 +2965,10 @@
 - **2022-04 · [Accelerating Attention through Gradient-Based Learned Runtime Pruning](2022-2204.03227-accelerating-attention-through-gradient-based-learned-runtime-pruning.md)**  
   実装：✓ ・ リポジトリ内被引用：8  
   本論文は、Transformerの自己注意における「どの単語対の関連度が小さいかは入力が来るまで分からない」という制約を、学習可能な層別閾値と専用演算器の共同設計で解く。
+
+- **2022-07 · [Serving Heterogeneous Machine Learning Models on Multi-GPU Servers with Spatio-Temporal Sharing](2022-86ae29947ea5-serving-heterogeneous-machine-learning-models-on-multi-gpu-servers-with-.md)**  
+  実装：[✓](https://github.com/casys-kaist/glet) ・ リポジトリ内被引用：0  
+  GPUの空間分割（MPS）で仮想GPU「gpulet」を作り、バッチサイズ・時間共有・空間共有の3次元を、L2とDRAM帯域から予測する干渉モデル付きで探索するマルチモデル推論スケジューラ。SLOを守りながら従来の時間共有方式より平均61.7%高いスループットを実機で達成した。
 
 - **2022-06 · [PAME: precision-aware multi-exit DNN serving for reducing latencies of batched inferences](2022-04cb6c841249-pame-precision-aware-multi-exit-dnn-serving-for-reducing-latencies-of-ba.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

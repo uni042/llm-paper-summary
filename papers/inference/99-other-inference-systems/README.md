@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（1003本）
+## 自動生成の論文一覧（1007本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -1113,6 +1113,10 @@
 - **2026-07 · [SCOPE: Boosting LLM Efficiency with Scoped Position Encoding](2026-c67f95485dce-scope-boosting-llm-efficiency-with-scoped-position-encoding.md)**  
   実装：[✓](https://github.com/oncemoe/ScoPE) ・ リポジトリ内被引用：0  
   注意ヘッドごとに指数的に広がる振り返り範囲を与える構造的疎性を位置符号化そのものとして使う方式で、算術的な位置信号なしに長さ外挿と検索精度をRoPEより高め、長文脈プリフィルを約2倍速くする。
+
+- **2026-07 · [SADA: Bridging In-Context Learning and Fine-Tuning via State-Aligned Distillation Adapters](2026-4a2ffc89c4cb-sada-bridging-in-context-learning-and-fine-tuning-via-state-aligned-dist.md)**  
+  実装：[✓](https://github.com/Taylor-Gavel/SADA) ・ リポジトリ内被引用：0  
+  履歴を固定長のメモリ状態へ圧縮し低ランクの重み差分として注入するSADAにより、文脈長に依らない推論メモリで、20ショット分類が文脈内学習を上回った研究。
 
 - **2026-07 · [RSCE: Training-Free Residual Stream Encoding for Persistent Context Amortization](2026-1cd332146598-rsce-training-free-residual-stream-encoding-for-persistent-context-amort.md)**  
   実装：[✓](https://anonymous.4open.science/r/RSCE-2E4C/) ・ リポジトリ内被引用：0  
@@ -2792,6 +2796,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   本論文は、2:4構造化剪定をVLAへ適用すると、一般的な言語モデルよりはるかに深刻な性能崩壊が起こることを示し、剪定で失われた重み成分を低ランク補正で部分的に復元するGLUESTICKを提案する。
 
+- **2025-10 · [Dissecting Transformers: A CLEAR Perspective Towards Green AI](2025-2510.02810-dissecting-transformers-a-clear-perspective-towards-green-ai.md)**  
+  実装：[✓](https://anonymous.4open.science/r/CLEAR-D487) ・ リポジトリ内被引用：0  
+  部品だけを多数回繰り返し実行して消費電力を割り出す測定手法CLEARにより、15モデルの部品別消費をばらつき9.5%未満で測り、捕捉率90%以上を達成した研究。
+
 - **2025-10 · [Deconstructing Attention: Investigating Design Principles for Effective Language Modeling](2025-2510.11602-deconstructing-attention-investigating-design-principles-for-effective-l.md)**  
   実装：[✓](https://github.com/HUIYINXUE/DeconAttn) ・ リポジトリ内被引用：0  
   標準Transformerの注意機構は、現在のトークンが過去のトークンから情報を集めるために、現在層のhidden stateからQ・K・Vを生成し、QK内積をsoftmaxで正規化してVを混合する。
@@ -2951,6 +2959,10 @@
 - **2025-07 · [GeLaCo: An Evolutionary Approach to Layer Compression](2025-2507.10059-gelaco-an-evolutionary-approach-to-layer-compression.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   層崩壊の融合案を進化的に探索する圧縮手法。残差寄与の類似度とKLを適応度に、融合係数まで含めて最適化し、圧縮率と品質のパレート前線も推定する。Llama系で比較対象をほぼ一貫して上回る。
+
+- **2025-07 · [Frequency-Aware Autoregressive Modeling for Efficient High-Resolution Image Synthesis](2025-2507.20454-frequency-aware-autoregressive-modeling-for-efficient-high-resolution-im.md)**  
+  実装：[✓](https://github.com/Caesarhhh/SparseVAR) ・ リポジトリ内被引用：0  
+  高解像度の段階で低周波のトークンを動的に除外し、アンカーの複写で埋めるSparseVARにより、Infinity-2Bの推論遅延を約51%削減しながらGenEvalスコアの低下を0.0051に抑えた研究。
 
 - **2025-07 · [Enhancing RAG Efficiency with Adaptive Context Compression](2025-2507.22931-enhancing-rag-efficiency-with-adaptive-context-compression.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -3573,6 +3585,10 @@
 - **2024-06 · [On Efficient Language and Vision Assistants for Visually-Situated Natural Language Understanding: What Matters in Reading and Reasoning](2024-2406.11823-on-efficient-language-and-vision-assistants-for-visually-situated-natura.md)**  
   実装：[✓](https://github.com/naver-ai/elva) ・ リポジトリ内被引用：0  
   本論文は、視覚と言語を組み合わせた助手（Vision-Language Assistant; VLA）が文書画像を理解する際の推論資源を削減しながら、画像中の文字を読み取る精度を維持するためのモデル設計を調べる。
+
+- **2024-06 · [Improving Large Models with Small models: Lower Costs and Better Performance](2024-2406.15471-improving-large-models-with-small-models-lower-costs-and-better-performa.md)**  
+  実装：[✓](https://github.com/Anfeather/Data-Shunt) ・ リポジトリ内被引用：0  
+  小モデルの確信度で入力を振り分け、大モデルへの呼び出しを必要分だけに絞る協働の枠組みDS+により、感情分析で精度を94.43%から95.64%へ上げながら費用を31.18%まで下げた研究。
 
 - **2024-06 · [Decoding with Limited Teacher Supervision Requires Understanding When to Trust the Teacher](2024-2406.18002-decoding-with-limited-teacher-supervision-requires-understanding-when-to.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

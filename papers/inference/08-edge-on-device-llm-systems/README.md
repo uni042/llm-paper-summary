@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（171本）
+## 自動生成の論文一覧（172本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -637,6 +637,10 @@
 - **2024-12 · [Deploying Foundation Model Powered Agent Services: A Survey](2024-2412.13437-deploying-foundation-model-powered-agent-services-a-survey.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   本論文は、基盤モデル（foundation モデル）を使うエージェントサービスを、端末、エッジ、クラウドにまたがる異種資源上へ配備する際のシステム技術を整理した文献サーベイである。
+
+- **2024-11 · [EASTER: Learning to Split Transformers at the Edge Robustly](2024-98ba30692c49-easter-learning-to-split-transformers-at-the-edge-robustly.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  ニューロンの分割と複製の設計を自動探索するEASTERにより、Vicuna-7Bのデバイスあたりメモリを65.80%減らし、4台中3台の故障でも精度の崩れを抑えた研究。
 
 - **2024-09 · [Hermes: Memory-Efficient Pipeline Inference for Large Models on Edge Devices](2024-2409.04249-hermes-memory-efficient-pipeline-inference-for-large-models-on-edge-devi.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
