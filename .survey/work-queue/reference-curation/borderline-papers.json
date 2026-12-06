@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-06T17:34:13+00:00",
-  "record_count": 13040,
+  "updated_at": "2026-12-06T22:32:28+00:00",
+  "record_count": 13047,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -211603,6 +211603,97 @@
       ],
       "borderline_recheck_count": 0,
       "title": "MAD: Modality-Adaptive Decoding for Mitigating Cross-Modal Hallucinations in Multimodal Large Language Models"
+    },
+    "DOI:10.1109/icipai70034.2026.11605673": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icipai70034.2026.11605673",
+      "identity_tokens": [
+        "DOI:10.1109/icipai70034.2026.11605673"
+      ],
+      "reason": "主題はサーバーレスML推論のコールドスタート削減であり対象範囲に近いが、一次全文を取得できなかった。OpenAlexの記録でOA状態がclosed、best_oa_locationなし、リポジトリ全文なし（any_repository_has_fulltext=false）を確認し、正本はIEEE（ICIPAI 2026）の購読制ページである。本文取得不可（closed access／OAなし）として既存の微妙リスト経路へ理由付きで記録し、新しい証拠がある場合のみ再検討する。",
+      "first_checked_at": "2026-12-06T22:32:25+00:00",
+      "last_checked_at": "2026-12-06T22:32:25+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Cold-Start Budgeting for Serverless ML Inference via Workload Forecasting and Model State Tiering"
+    },
+    "arXiv:2606.19528": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.19528",
+      "identity_tokens": [
+        "arXiv:2606.19528"
+      ],
+      "reason": "Research着手時の一次全文読解で、測定対象がLoRA微調整の順伝播・逆伝播1パス分のピークメモリであり、ボトルネックは逆伝播のための活性値保持と明記されていた。提案要素（ベースモデルの量子化とオンザフライ逆量子化、選択的活性値キャッシュとディスクオフロードを組み合わせたチェックポイント、意味的関連トークン部分集合によるsoftmax近似、logitsマスキング）は実行時メモリ管理の技術として推論システムと隣接するが、評価はLlama-3.2 3B・Qwen-2.5 3Bの微調整メモリ削減（最大26〜28倍）に限られ、推論時のメモリ・遅延・スループットの評価はないため、即Researchの根拠が弱くborderlineとして記録し再試行しない。",
+      "first_checked_at": "2026-12-06T22:32:26+00:00",
+      "last_checked_at": "2026-12-06T22:32:26+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Techniques for Peak Memory Reduction for LoRA Fine-tuning of LLMs on Edge Devices"
+    },
+    "DOI:10.1109/eecct71142.2026.11746543": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/eecct71142.2026.11746543",
+      "identity_tokens": [
+        "DOI:10.1109/eecct71142.2026.11746543"
+      ],
+      "reason": "主題は分離型LLMサービングのKVキャッシュ移行（PiKV-Serve）であり対象範囲内だが、一次全文を取得できなかった。OpenAlexの記録でOA状態がclosed、best_oa_locationなし、リポジトリ全文なしを確認した。ResearchGate側の記録（DOI: 10.13140/rg.2.2.34759.25768）にもPDF URLはなく、正本はIEEE（EECCT 2026）の購読制ページである。本文取得不可（closed access／OAなし）として既存の微妙リスト経路へ理由付きで記録し、新しい証拠がある場合のみ再検討する。",
+      "first_checked_at": "2026-12-06T22:32:26+00:00",
+      "last_checked_at": "2026-12-06T22:32:26+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Pipelined KV Cache Migration for Disaggregated LLM Serving on Heterogeneous Edge-Cloud Testbeds"
+    },
+    "DOI:10.1109/tvlsi.2025.3604705": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tvlsi.2025.3604705",
+      "identity_tokens": [
+        "DOI:10.1109/tvlsi.2025.3604705"
+      ],
+      "reason": "主題はFPGA上のMoE Vision Transformer推論アクセラレータであり対象範囲に近いが、一次全文を取得できなかった。Semantic Scholarの記録でopenAccessPdfが空（Unpaywall経由でもOA PDFなし）を確認し、正本はIEEE Transactions on VLSI Systemsの購読制ページである。本文取得不可（closed access／OAなし）として既存の微妙リスト経路へ理由付きで記録し、新しい証拠がある場合のみ再検討する。",
+      "first_checked_at": "2026-12-06T22:32:26+00:00",
+      "last_checked_at": "2026-12-06T22:32:26+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "MoE-Sched: Enabling Efficient FPGA Deployment of Mixture-of-Experts Vision Transformers via Coordinated Scheduling"
+    },
+    "DOI:10.1609/aaai.v40i41.40753": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1609/aaai.v40i41.40753",
+      "identity_tokens": [
+        "DOI:10.1609/aaai.v40i41.40753"
+      ],
+      "reason": "一次全文を取得できなかったためResearch化できない。出版者はAAAI（DOI: 10.1609/aaai.v40i41.40753）で、同出版者のページは本runでボットチェック（Anubis）により本文へ到達できないことを同一経路の別論文で確認済みであり、公開プレプリント等の代替経路も確認できていない。本文取得不可として既存の微妙リスト経路へ理由付きで記録し、新しい証拠がある場合のみ再検討する。",
+      "first_checked_at": "2026-12-06T22:32:27+00:00",
+      "last_checked_at": "2026-12-06T22:32:27+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "MARS: Multimodal Adaptive Reasoning Model for Avoiding Overthinking"
+    },
+    "DOI:10.1109/ccsb71176.2026.11716474": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ccsb71176.2026.11716474",
+      "identity_tokens": [
+        "DOI:10.1109/ccsb71176.2026.11716474"
+      ],
+      "reason": "主題はマルチツールLLMサービングの中間状態再利用であり対象範囲内だが、一次全文を取得できなかった。IEEE（CCSB 2026）の購読制ページが正本で、タイトル検索でも著者リポジトリ等の公開PDFは見つからず、OpenAlexでのOA確認は共有IPの429で打ち切られた。購読の壁を迂回する手段は使わず、本文取得不可（closed access／OAなし）として既存の微妙リスト経路へ理由付きで記録し、新しい証拠がある場合のみ再検討する。",
+      "first_checked_at": "2026-12-06T22:32:27+00:00",
+      "last_checked_at": "2026-12-06T22:32:27+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "FlowCache: Workflow-Aware Intermediate-State Reuse for Multi-Tool LLM Serving"
+    },
+    "DOI:10.1609/aaai.v40i25.39187": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1609/aaai.v40i25.39187",
+      "identity_tokens": [
+        "DOI:10.1609/aaai.v40i25.39187"
+      ],
+      "reason": "主題は推論モデルのKVキャッシュ圧縮であり対象範囲内だが、一次全文を取得できなかった。出版者（AAAI）ページはボットチェック（Anubis）で遮断され本文へ到達できず、タイトル検索でもarXiv等の公開プレプリントは見つからなかった（二次要約サイトのみ）。OpenAlexでのOA確認は共有IPの429で打ち切られた。本文取得不可（publisher access blocked／OA copy not found）として既存の微妙リスト経路へ理由付きで記録し、新しい証拠がある場合のみ再検討する。",
+      "first_checked_at": "2026-12-06T22:32:28+00:00",
+      "last_checked_at": "2026-12-06T22:32:28+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "DesireKV: Decoupling Sensitivity and Importance for Reasoning-Aware KV Cache Compression"
     }
   }
 }

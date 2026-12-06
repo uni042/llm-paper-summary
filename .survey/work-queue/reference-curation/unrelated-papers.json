@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-12-06T17:34:14+00:00",
-  "record_count": 26835,
+  "updated_at": "2026-12-06T22:32:28+00:00",
+  "record_count": 26836,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -414603,6 +414603,18 @@
         "papers/inference/99-other-inference-systems/2024-2401.17377-infini-gram-scaling-unbounded-n-gram-language-models-to-a-trillion-token.md"
       ],
       "title": "Alignment Whack-a-Mole : Finetuning Activates Verbatim Recall of Copyrighted Books in Large Language Models"
+    },
+    "arXiv:2606.02857": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.02857",
+      "identity_tokens": [
+        "arXiv:2606.02857"
+      ],
+      "reason": "Research着手時の一次全文読解で、対象がLLM微調整専用のゼロ次最適化オプティマイザ（ミニバッチ内の例ごとに擬似独立な摂動を作り、損失差をGRPO式のグループ相対正規化で重み付けして勾配推定の分散を下げる手法）と判明した。評価はRoBERTa-large・Llama3-8B・OPT-13Bの微調整精度と学習時ピークメモリであり、「推論レベルメモリ」は順伝播のみで学習できる性質の表現にすぎず、推論・サービング・デコードへの適用や評価は一切ない。学習単独の効率化は本サーベイの対象範囲外（凍結範囲）のためResearch化せず記録し、再試行しない。",
+      "first_checked_at": "2026-12-06T22:32:27+00:00",
+      "last_checked_at": "2026-12-06T22:32:27+00:00",
+      "linked_from": [],
+      "title": "GRZO: Group-Relative Zeroth-Order Optimization for Large Language Model Fine-Tuning"
     }
   }
 }
