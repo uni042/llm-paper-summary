@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-12-06 07:50:54 JST**
+> 自動生成: **2026-12-06 10:22:54 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -13,8 +13,8 @@
 |---|---:|
 | 収録候補論文数 | **2311** |
 | 未claim Research job | **2311** |
-| 直近24hのResearch処理完了 | **59** |
-| 最終Research処理完了 | **12-06 07:40:00 JST** |
+| 直近24hのResearch処理完了 | **60** |
+| 最終Research処理完了 | **12-06 07:55:00 JST** |
 | 最終Discovery探索完了 | **12-06 07:29:49 JST** |
 | 整合性異常 | **0** |
 
@@ -65,9 +65,9 @@
 |---|---:|
 | 未処理候補（フィルタ前） | **111840** |
 | 機械規則による暫定隔離 | **2229** |
-| 拡張機械規則による追加隔離 | **1439** |
-| 機械規則通過後 | **108172** |
-| 系統内前方引用スコアによる選抜保留 | **27043** |
+| 拡張機械規則による追加隔離 | **1440** |
+| 機械規則通過後 | **108171** |
+| 系統内前方引用スコアによる選抜保留 | **27042** |
 | 暫定隔離合計 | **30711** |
 | **読解可能候補（隔離後）** | **81129** |
 | 前方引用が同一系統で2本以上の候補 | **441** |
@@ -79,9 +79,9 @@
 ### 拡張規則の判定と適用状況
 
 - 拡張規則モード: **quarantine**
-- 拡張規則に一致した候補: **1439件**（基本規則との重複を除去）
-- 実際の追加隔離: **1439件**
-- 分野別内訳: **{'expanded_domain:clinical_applications': 111, 'expanded_domain:content_moderation': 26, 'expanded_domain:educational_legal_applications': 26, 'expanded_domain:environmental_applications': 9, 'expanded_domain:financial_applications': 63, 'expanded_domain:geoscience_applications': 59, 'expanded_domain:materials_applications': 33, 'expanded_domain:vision_applications': 1112}**
+- 拡張規則に一致した候補: **1440件**（基本規則との重複を除去）
+- 実際の追加隔離: **1440件**
+- 分野別内訳: **{'expanded_domain:clinical_applications': 111, 'expanded_domain:content_moderation': 26, 'expanded_domain:educational_legal_applications': 26, 'expanded_domain:environmental_applications': 9, 'expanded_domain:financial_applications': 63, 'expanded_domain:geoscience_applications': 59, 'expanded_domain:materials_applications': 33, 'expanded_domain:vision_applications': 1113}**
 - 拡張規則がshadowの場合は件数だけを測定し隔離には含めない。quarantineの場合は上記の隔離合計へ算入する。一次論文・候補台帳は削除せず、隔離候補の自動監査再投入は行わない。
 
 - モード: 規則 **quarantine** / 教師あり分類器は撤去済み。
@@ -116,7 +116,7 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **12-05 13:46:32 JST（18時間4分前）** |
+| 最終maintenance完了 | **12-05 13:46:32 JST（20時間36分前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |
@@ -136,16 +136,16 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | 指標 | 現在値 |
 |---|---:|
-| 直近6hのResearch完了 | **21** |
-| 直近6hのDiscovery run | **6** |
-| 直近6hのDiscovery本文確認・分類 | **75** |
-| 最終Research完了 | **12-06 07:40:00 JST** |
+| 直近6hのResearch完了 | **9** |
+| 直近6hのDiscovery run | **3** |
+| 直近6hのDiscovery本文確認・分類 | **15** |
+| 最終Research完了 | **12-06 07:55:00 JST** |
 | 最終Discovery完了 | **12-06 07:29:49 JST** |
 
 ### 最新Library-first run
 
-- Research: **12-06 07:40:00 JST** / worker — / run muse-20261206-r01 / 成果 **8件**
-  - evidence: .survey/import-inbox/results/research/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tuning-a-benchmark.json
+- Research: **12-06 07:55:00 JST** / worker — / run muse-20261206-r01 / 成果 **9件**
+  - evidence: .survey/import-inbox/results/research/2026-2602.03230-eventflash-towards-efficient-mllms-for-event-based-vision.json
 - Discovery: **12-06 07:29:49 JST** / worker muse / run muse-20261206-research-postread-b01
   - 本文確認・分類 **1件** / accept **0件** / unrelated+borderline **1件**
   - evidence: .survey/import-inbox/results/discovery/discovery-20261206-postread-muse-b01.json
