@@ -25,7 +25,7 @@
 - [08-edge-on-device-llm-systems](../08-edge-on-device-llm-systems/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（422本）
+## 自動生成の論文一覧（423本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/16-weight-quantization-compression/)
 
@@ -391,6 +391,10 @@
 - **2026-10 · [OSFP4: Joint Optimization of Diagonal Smoothing and Block Scales for NVFP4 Quantization](2026-2610.08231-osfp4-joint-optimization-of-diagonal-smoothing-and-block-scales-for-nvfp.md)**  
   実装：[✓](https://github.com/neriahbd/OSFP4) ・ リポジトリ内被引用：0  
   NVFP4量子化で、射影ごとの対角平滑化とブロック尺度を、ディザ付き量子化の損失で共同最適化し、最後に決定的尺度を探し直す学習後量子化。同条件の比較手法中で最高の平均精度を保ちながらネイティブ実行の効率をほぼ維持する。
+
+- **2026-10 · [MXCode: Vector Quantization for MX-Native Inference at Scale](2026-2611.00403-mxcode-vector-quantization-for-mx-native-inference-at-scale.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  ベクトル量子化の約2ビット保存とMX形式FP4のネイティブ計算を両立させる重み圧縮。コードブックとスケールの扱いが違う3方式（PostScale、PreScale、PreScale+）を備え、235B〜753Bのモデルで品質を保ち、提供時の読み込みメモリをFP4比で約半分にした。
 
 - **2026-10 · [Loopy: Low-Bit Quantization Framework for Looped Language Models](2026-2610.05265-loopy-low-bit-quantization-framework-for-looped-language-models.md)**  
   実装：[✓](https://github.com/Shameless0817/Loopy-review.git) ・ リポジトリ内被引用：0  

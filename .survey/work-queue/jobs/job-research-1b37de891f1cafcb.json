@@ -35,10 +35,15 @@
   "selection_reason": "音声LLMでは音声トークン率の高さからKVキャッシュがメモリ・帯域・デコードコストを支配する問題に対し、音声アテンションの性質分析に基づき階層キー空間索引とヘッド間競合による検索予算配分を行うC3を提案し、長文音声タスクでKVアクセス予算を抑えつつデコード効率とメモリ拡張性を改善しており、推論機構への直接貢献が確認できる。",
   "semantic_scholar_id": "b73d79a9b69e1292ef75ea5fcaa08ab5b33b3d87",
   "source_url": "https://arxiv.org/abs/2611.00333",
-  "status": "ready",
+  "status": "superseded",
   "title": "C3: Speech-Guided KV Retrieval for Long-Context SpeechLLM Inference",
   "type": "research",
   "venue": null,
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-07T12:33:19+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/99-other-inference-systems/2026-2611.00333-c3-speech-guided-kv-retrieval-for-long-context-speechllm-inference.md",
+  "represented_canonical_id": "arXiv:2611.00333",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

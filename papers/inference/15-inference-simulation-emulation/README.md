@@ -23,7 +23,7 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - [09-kernel-runtime-compilation](../09-kernel-runtime-compilation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（166本）
+## 自動生成の論文一覧（167本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/15-inference-simulation-emulation/)
 
@@ -229,6 +229,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2026-10 · [SimServing: Native-Execution Simulation for Evolution-Resilient LLM Serving Configuration Tuning](2026-4fa7ab93c4a9-simserving-native-execution-simulation-for-evolution-resilient-llm-servi.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   サービング管理ソフトウェアを再実装せずそのまま実行しGPU計算だけを遅延推定器へ替えることで、上流進化にずれない模擬を実現し、予測誤差を13.8パーセントから4.9パーセントへ下げた設定調整基盤。
+
+- **2026-10 · [ROSS: Dual-Plane Simulation for Efficient and Accurate LLM Serving Systems](2026-2611.34978-ross-dual-plane-simulation-for-efficient-and-accurate-llm-serving-system.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  LLM提供シミュレータを、段階単位の回帰で反復遅延を予測するデータプレーンと、フレームワーク本物の制御モジュールを模擬状態で呼ぶ制御プレーンに分離した研究。中央値誤差6%未満で実実行比11倍超の高速化を達成し、構成探索とボトルネック診断の事例を示した。
 
 - **2026-10 · [LODAR: layered optimization for distributed adaptive LLM routing](2026-2bee00e318cb-lodar-layered-optimization-for-distributed-adaptive-llm-routing.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

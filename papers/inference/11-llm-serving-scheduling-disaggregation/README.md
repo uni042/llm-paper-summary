@@ -3,7 +3,7 @@
 複数requestを複数GPU / nodeで処理するLLM servingについて、request順、batch、prefill / decodeのGPU配分、KV再利用・転送、request移動などを調整し、latencyとresource効率を改善する研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（761本）
+## 自動生成の論文一覧（762本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/11-llm-serving-scheduling-disaggregation/)
 
@@ -1069,6 +1069,10 @@
 - **2026-10 · [CEMA-Router: Infrastructure-Aware Batch Routing for LLM Inference in Cloud-Edge Systems](2026-2610.26171-cema-router-infrastructure-aware-batch-routing-for-llm-inference-in-clou.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   クラウド・エッジのLLM推論で、品質・費用・エネルギー・完了時刻を1つの目的関数にしてバッチ単位で行き先を決めるCEMA-Routerを提案する方式。実機6ノードでUniRoute比で目的関数が最大86%下がり、エネルギーは最大33.8%、完了時刻は最大30.1%短くなった一方、品質損失と判断時間は増えた。
+
+- **2026-10 · [Capacity Planning for Resource-Constrained Clinical LLM Serving](2026-2611.01152-capacity-planning-for-resource-constrained-clinical-llm-serving.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  固定GPU予算の臨床LLM提供では、振り分け規則より艦隊構成（小さいモデルと大きいモデルの台数配分）が遅延と長文脈カバレッジを決めることを、4基のA100での24構成の実測で示した容量計画研究。大1台構成のボトルネックには容量認識型の昇格抑制が効き、平均遅延を11〜13%下げた。
 
 - **2026-10 · [Batch-Paced: Fixed-Budget Batch Decoding in Discrete Diffusion Language Models](2026-2610.17917-batch-paced-fixed-budget-batch-decoding-in-discrete-diffusion-language-m.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

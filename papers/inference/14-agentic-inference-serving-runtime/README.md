@@ -24,7 +24,7 @@
 - [10-kv-cache-offload-recomputation](../10-kv-cache-offload-recomputation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（134本）
+## 自動生成の論文一覧（135本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/14-agentic-inference-serving-runtime/)
 
@@ -214,6 +214,10 @@
   カーネルを意味を保つテンプレートへ書き換えてから資源制約下でパラメータ探索を行う二段階方式で、SGLangの実カーネルを最大3.55倍まで高速化した。
 
 ### 直近12か月・未被引用（2026-01〜2026-12）
+
+- **2026-11 · [Warpline: Binary-Level Tracing and Unified Evidence for Agentic GPU Kernel Optimization](2026-2611.04331-warpline-binary-level-tracing-and-unified-evidence-for-agentic-gpu-kerne.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  GPUカーネル最適化エージェント向けに、コンパイル済みバイナリを解析して再コンパイルなしでプローブを自動挿入し、トレースとハードウェアプロファイルを統一タイムラインへ統合する証拠生成基盤Warpline。オーバーヘッド中央値1.2%・命令保持率99.9%で既存トレーサを大きく上回り、エージェントの最適化は幾何平均7.69倍の高速化に到達した。
 
 - **2026-11 · [Towards Fair Resource Sharing in Agentic LLM Serving](2026-2611.23558-towards-fair-resource-sharing-in-agentic-llm-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

@@ -1,9 +1,24 @@
 {
   "schema_version": 1,
   "artifact_type": "research",
-  "status": "blocked_import",
-  "source_sha256": "79a994f7527c055ec45ddb10d0a896cf969862a63e3dbda4b745b9ddd271d782",
-  "blocked_path": ".survey/import-inbox/blocked/research/2026-2611.01152-capacity-planning-for-resource-constrained-clinical-llm-serving.md",
-  "error": "ParserError: while parsing a block collection\n  in \"<unicode string>\", line 71, column 3:\n      - \"\"https://arxiv.org/abs/2611.0 ... \n      ^\nexpected <block end>, but found '<scalar>'\n  in \"<unicode string>\", line 71, column 7:\n      - \"\"https://arxiv.org/abs/2611.01152\"\"\n          ^",
-  "processed_at": "2026-12-07T08:17:12+00:00"
+  "status": "imported",
+  "source_sha256": "f90f073d4792222e2d067b4f5c4d63c7fb63293e64a680eb87abff3c6f07f10d",
+  "canonical_id": "arXiv:2611.01152",
+  "paper_path": "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2611.01152-capacity-planning-for-resource-constrained-clinical-llm-serving.md",
+  "lineage": "11-llm-serving-scheduling-disaggregation",
+  "audit_status": "PASS",
+  "japanese_normalized": false,
+  "worker_completed_at": "2026-12-07T17:10:00+09:00",
+  "worker_run_key": "muse-20261207-cont2-K",
+  "quality_metrics": {
+    "quality_gate_version": "2026-10-07-v1",
+    "body_chars": 5668,
+    "body_paragraphs": 22,
+    "method_chars": 2029,
+    "method_paragraphs": 6,
+    "evaluation_chars": 1296,
+    "limitation_chars": 283,
+    "insufficiency_flags": []
+  },
+  "processed_at": "2026-12-07T12:31:04+00:00"
 }

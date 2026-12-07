@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（365本）
+## 自動生成の論文一覧（366本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -453,6 +453,10 @@
 - **2026-10 · [Different Tasks, Different Timesteps: Temporal Task-Aware Quantization for Diffusion Language Models](2026-2610.31198-different-tasks-different-timesteps-temporal-task-aware-quantization-for.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   拡散言語モデルの量子化感度がタスクとデノイジング時期で変わることを示し、ラベルなし信号で感度の高い時間窓へ活性値精度を寄せるT2Quantを提案する方式。平均4ビットのまま既存量子化3手法の全組合せで平均精度が上がり、最大6.7ポイント改善した。
+
+- **2026-10 · [Compute Has Shape: Self-Morphing the Internal Computation of Frozen LLMs](2026-2610.38382-compute-has-shape-self-morphing-the-internal-computation-of-frozen-llms.md)**  
+  実装：[✓](https://github.com/creator-xi/SelfMorph) ・ リポジトリ内被引用：0  
+  凍結したLLMの内部計算の形（そのまま、層の繰り返し、隠れ状態の分岐）を、プロンプトの隠れ状態軌跡を読む軽量選択器が入力ごとに選ぶ推論時適応。3モデルで分布内ベンチマーク平均8.06%の相対改善を達成した。
 
 - **2026-10 · [CARET: Training-Free Test-Time Scaling for Repository-Level Code Completion](2026-2610.04837-caret-training-free-test-time-scaling-for-repository-level-code-completi.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

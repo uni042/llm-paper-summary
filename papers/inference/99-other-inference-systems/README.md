@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（1023本）
+## 自動生成の論文一覧（1025本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -874,6 +874,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   KVキャッシュの再構成誤差ではなく受け手の注意と予測の振る舞いを学習信号にして、別モデルへプリフィルなしで文脈を引き継ぐCacheLinkを提案し、4モデルペア全てで最良の平均性能と32Kで最大7.27倍の引き継ぎ高速化を示す研究。
 
+- **2026-10 · [C3: Speech-Guided KV Retrieval for Long-Context SpeechLLM Inference](2026-2611.00333-c3-speech-guided-kv-retrieval-for-long-context-speechllm-inference.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  音声LLMの長文脈推論で、キーの階層クラスタリング、KVグループ内の共有予算競合、分割・統合による適応解像度を組み合わせ、厳しい検索予算でも生成ドリフトを抑えるKV検索手法。針探し課題では64個の検索KVで無損失回復を達成した。
+
 - **2026-10 · [Building a Nested LADDER for LLM Unstructured Post-Training Pruning](2026-2610.28773-building-a-nested-ladder-for-llm-unstructured-post-training-pruning.md)**  
   実装：[✓](https://anonymous.4open.science/r/ladder/) ・ リポジトリ内被引用：0  
   非構造化枝刈りの層別スパース率配分を、現在のモデルで実測した限界ダメージの小さい層から少しずつ確定していく増分方式で決め、予算間で正確に入れ子になるマスク列と、70%以上の高スパース率での頑健性を得る配分プロトコル。
@@ -885,6 +889,10 @@
 - **2026-10 · [Breaking Diffusion: Parallel Reasoning with Draft Refinement](2026-2610.26542-breaking-diffusion-parallel-reasoning-with-draft-refinement.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   拡散の逆遷移を捨て、完全な下書きを並列に書き直し、トークン自身の証拠を割り引いたキャビティエネルギーで候補を採否する推論方式で、6MモデルがCountdown-5で44.4パーセント、Sudoku-Extremeで93.9パーセントを記録する。
+
+- **2026-10 · [Birth, Death and Diff: Insertion-Based Sequence Generation with Corrections](2026-2610.3431-birth-death-and-diff-insertion-based-sequence-generation-with-correction.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  挿入ベースのマスク拡散モデルに置換と削除の訂正操作を加え、積極的な並列デコードの誤りを後から直せるようにした生成手法。OpenWebTextで生成パープレキシティをFlexMDMの約半分にし、TinyGSMでは半分の前方計算回数で同じ精度を達成した。
 
 - **2026-10 · [Beyond 4 bits: Data-Centric Post-training Quantization and Recovery](2026-2610.28537-beyond-4-bits-data-centric-post-training-quantization-and-recovery.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

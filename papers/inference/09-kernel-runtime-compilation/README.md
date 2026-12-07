@@ -23,7 +23,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - [06-moe-quantization-compression](../06-moe-quantization-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（416本）
+## 自動生成の論文一覧（418本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/09-kernel-runtime-compilation/)
 
@@ -514,6 +514,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：✓ ・ リポジトリ内被引用：0  
   推論レプリカの遊休メモリを、実行中PEFTステップの保存済み活性値1個単位で推論へ引き渡し、ステップを捨てずに逆伝播の再計算で取り戻す細粒度GPUメモリ共有方式。
 
+- **2026-10 · [LoRAForge: Co-Designing Post-Hoc Compression and Execution for Efficient Multi-LoRA Serving](2026-2611.01256-loraforge-co-designing-post-hoc-compression-and-execution-for-efficient-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  訓練済みLoRAアダプタの事後圧縮と、保持ランクに特化した実行系を「保持ランク契約」でつないだマルチLoRA提供システム。パラメータを約1/12に圧縮しても艦隊平均スコアの低下は最大1.2ポイントで、トークンスループットはMI250Xで1.59倍、GH200で1.92倍になった。
+
 - **2026-10 · [Learning Structured Sparsity for Large Models: Bridging Model Compressibility and Efficient Inference](2026-2610.31897-learning-structured-sparsity-for-large-models-bridging-model-compressibi.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   重みの低ランク成分と構造化スパース成分を学習時に一体で学び、単一チェックポイントから複数メモリ予算へゼロショットで圧縮し、ブロック専用カーネルでメモリ削減を実際の推論高速化へ変換する、エッジ推論向けの弾性圧縮の枠組み。
@@ -557,6 +561,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-10 · [Causal Attention on CPU: A Cache-Aware and Load-Balanced Scheduling Kernel for Prefill](2026-2610.38809-causal-attention-on-cpu-a-cache-aware-and-load-balanced-scheduling-kerne.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   CPUのL3とL2キャッシュへ注意のループ構造を合わせ、因果マスクで生じるスレッド間の負荷不均衡を費用優先の共有キューで均すことで、長文脈プリフィルのCPU注意カーネルを最大2.01倍速くしTTFTを最大1.74倍改善する方式。
+
+- **2026-10 · [Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement](2026-2612.02459-born-attention-is-linear-exact-sub-quadratic-attention-and-constant-stat.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  Born規則注意が密度行列特徴写像による有限カーネルと正確に一致することを示し、近似でない線形時間形式と定数状態デコードを実現した研究。100万トークンのデコードではFlashAttention-2比で19倍高速、状態は500倍小さい一方、ソフトマックスとの品質差は別途残る。
 
 - **2026-10 · [BiLoCo: Binary Low-Rank Corrections for Post-Training Quantization](2026-2610.32243-biloco-binary-low-rank-corrections-for-post-training-quantization.md)**  
   実装：[✓](https://github.com/jindavid/BiLoCo) ・ リポジトリ内被引用：0  
@@ -1701,7 +1709,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 ### 8年前（2019-01〜2019-12）
 
 - **2019-06 · [Triton: An Intermediate Language and Compiler for Tiled Neural Network Computations](2019-triton-an-intermediate-language-and-compiler-for-tiled-neural-network-computations.md)**  
-  実装：[✓](https://github.com/triton-lang/triton) ・ リポジトリ内被引用：250  
+  実装：[✓](https://github.com/triton-lang/triton) ・ リポジトリ内被引用：251  
   深層学習の演算を高速なGPUカーネルにするには、数式を記述するだけでは足りない。入力配列のどの部分をまとめて読み出し、何回再利用し、どのスレッドに配り、いつ共有メモリへ移すかによって性能が大きく変わる。既存のcuBLASやcuDNNが対象とする標準演算なら高性能な実装を利用できるが、新しい行列演算や不規則な参照を伴う演算では、そのまま使えない。
 
 - **2019-10 · [Structured Pruning of Large Language Models](2019-1910.04732-structured-pruning-of-large-language-models.md)**  
