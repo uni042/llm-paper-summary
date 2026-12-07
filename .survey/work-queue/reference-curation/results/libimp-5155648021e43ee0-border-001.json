@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5155648021e43ee0-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.32065",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.32065",
+    "identity_tokens": [
+      "arXiv:2610.32065"
+    ],
+    "reason": "全文を読解した結果、本論文の主貢献は完全準同型暗号（FHE）下でゲート付き活性化関数を近似する多項式構成の数理であり、評価もCKKS暗号文に対する単一活性化の誤差と遅延、および凍結モデルの平文品質が中心である。暗号化推論の遅延削減という推論効率への接続は実在し、区間[-5,5]で既存手法比3.25倍の高速化などが示されるが、LLM提供システムとしての機構（スケジューリング、メモリ階層、バッチ処理、スループット）の評価はなく、収録範囲の中心である推論システムへの技術的貢献としては境界領域と判断した。Researchとしてではなく、読解後の関連性判定としてborderlineで記録する。",
+    "first_checked_at": "2026-12-07T08:17:50+00:00",
+    "last_checked_at": "2026-12-07T08:17:50+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "SPA: Structure-Preserving Approximation of Gated Activations under FHE"
+  },
+  "processed_at": "2026-12-07T08:17:50+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5155648021e4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

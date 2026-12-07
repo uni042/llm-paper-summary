@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c167928de545dc4b-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.13860",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.13860",
+    "identity_tokens": [
+      "arXiv:2611.13860"
+    ],
+    "reason": "Research着手時の一次全文読解で、本論文の主貢献はLLM推論システムの技術ではなく、現代NVIDIA GPU（H20・H100・A800・RTX 4090）のメモリ階層をSASSレベルのマイクロベンチマークでリバースエンジニアリングし（L1／分散L2／定数キャッシュの連想度・ハッシュ関数・置換ポリシー・コヒーレンスを初解明）、サイクルレベルシミュレータAccelSimのモデルへ統合してシミュレーション精度（MAPE）を改善することであると判明した。評価対象は汎用GPUベンチマークと並ぶ一分類としてLLM演算子（vLLM／PyTorch由来、Qwen3-30B-A3B形状）が含まれるものの、目的はアーキテクチャシミュレーションの忠実度であり、推論の実行時メモリ管理・スケジューリング・serving性能そのものへの技術的貢献ではない。DiscussionでvLLMのpaged-attentionデコードカーネルへL2認識配置を適用し1.10〜1.12倍を得た応用は示されるが副次的であり、推論基盤の計測として関連はあるものの直接貢献が薄いためResearch化せずborderlineとして記録する。",
+    "first_checked_at": "2026-12-07T08:17:50+00:00",
+    "last_checked_at": "2026-12-07T08:17:50+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Uncovering the Memory Hierarchy of Modern NVIDIA GPUs for Accurate Simulation"
+  },
+  "processed_at": "2026-12-07T08:17:50+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c167928de545",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

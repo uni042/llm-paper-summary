@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-07T08:15:34+00:00",
-  "record_count": 13127,
+  "updated_at": "2026-12-07T08:17:51+00:00",
+  "record_count": 13135,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -212927,6 +212927,166 @@
       ],
       "borderline_recheck_count": 0,
       "title": "ASCENT: Scale-complementary external state for frozen long-context language models"
+    },
+    "DOI:10.1145/3799682.3841041": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3799682.3841041",
+      "identity_tokens": [
+        "DOI:10.1145/3799682.3841041",
+        "openalex:W7225123882"
+      ],
+      "reason": "一次abstract（OpenAlex）では、局所性感受ハッシュでKVエントリを粗く分割し、バケット内では積量子化とオフライン事前計算コードブックで近似類似度を見積もり、最後に厳密な再ランキングを行う粗密2段のKV検索フレームワークであり、スコア連動のブロック単位CPU/GPUキャッシュ管理も備えるため、対象範囲（長文脈推論のKV検索）に直接該当する。しかし一次全文が取得できず、機構の詳細・評価数値・再現条件を確認できないためResearch化の根拠が不足する。本文取得を再試行しないprescreen記録としてborderlineに分類する。",
+      "first_checked_at": "2026-12-07T08:17:49+00:00",
+      "last_checked_at": "2026-12-07T08:17:49+00:00",
+      "linked_from": [
+        "(",
+        ")",
+        "-",
+        "1",
+        "4",
+        "9",
+        "_",
+        "a",
+        "c",
+        "d",
+        "e",
+        "g",
+        "h",
+        "i",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "r",
+        "s",
+        "t",
+        "u",
+        "w",
+        "x"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LSH-KV: Efficient KV Cache Retrieval for Long-Context LLM Inference via Locality-Sensitive Hashing"
+    },
+    "DOI:10.1109/tpds.2026.3728847": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tpds.2026.3728847",
+      "identity_tokens": [
+        "DOI:10.1109/tpds.2026.3728847"
+      ],
+      "reason": "一次全文を取得できなかったためResearch化できない。OpenAlexではoa_status=closedでOA版・リポジトリ全文なし、Semantic ScholarでもopenAccessPdfは空（CLOSED）と確認した。IEEE TPDS掲載の購読論文であり、MECでの大規模モデルキャッシュと推論オフロードという主題自体は推論システムに近いが、本文未読のままでは機構・評価を検証できず、既存のborderline記録経路で記録する。再試行はOA版が現れた場合のみ。",
+      "first_checked_at": "2026-12-07T08:17:49+00:00",
+      "last_checked_at": "2026-12-07T08:17:49+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Collaborative Large Model Caching and Inference Offloading With Parameter Sharing in MEC"
+    },
+    "arXiv:2611.03040": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.03040",
+      "identity_tokens": [
+        "arXiv:2611.03040"
+      ],
+      "reason": "全文精読の結果、本論文の貢献の中心は自然言語オートエンコーダによる活性値の説明を編集して推論モデルの振る舞いを制御する解釈可能性・制御手法であり、生成トークンの削減（GSM8Kで45.8%減・精度-0.82ポイント、MATH-500で31.3%減・-3.05ポイント）は推論内容そのものを変えることで得られる副次的効果である。キャッシュ、スケジューリング、カーネル、バッチング等の提供システム機構はなく、難問では全規模で3〜7ポイントの精度低下が残るため、LLM推論システムへの直接の技術的貢献としては境界と判定する。",
+      "first_checked_at": "2026-12-07T08:17:49+00:00",
+      "last_checked_at": "2026-12-07T08:17:49+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "VERS: Steering Reasoning Models by Editing Their Activation Explanations"
+    },
+    "arXiv:2610.32065": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.32065",
+      "identity_tokens": [
+        "arXiv:2610.32065"
+      ],
+      "reason": "全文を読解した結果、本論文の主貢献は完全準同型暗号（FHE）下でゲート付き活性化関数を近似する多項式構成の数理であり、評価もCKKS暗号文に対する単一活性化の誤差と遅延、および凍結モデルの平文品質が中心である。暗号化推論の遅延削減という推論効率への接続は実在し、区間[-5,5]で既存手法比3.25倍の高速化などが示されるが、LLM提供システムとしての機構（スケジューリング、メモリ階層、バッチ処理、スループット）の評価はなく、収録範囲の中心である推論システムへの技術的貢献としては境界領域と判断した。Researchとしてではなく、読解後の関連性判定としてborderlineで記録する。",
+      "first_checked_at": "2026-12-07T08:17:50+00:00",
+      "last_checked_at": "2026-12-07T08:17:50+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "SPA: Structure-Preserving Approximation of Gated Activations under FHE"
+    },
+    "arXiv:2611.03142": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.03142",
+      "identity_tokens": [
+        "arXiv:2611.03142"
+      ],
+      "reason": "全文精読の結果、本論文の主目的は事前学習の品質向上であり、層間KV共有を勾配経路として捉える構造的正則化の分析と、0.5B〜16Bモデルの事前学習での下流性能改善（16B MoEでMMLU-Pro +7.0%等）が貢献の中心である。KVキャッシュ約3分の1削減とプリフィル短縮は共有アーキテクチャの副次的効果として報告されるが、共有自体は既存の層間KV共有の系譜にあり、提供時のキャッシュ管理や推論実行系への新規機構はないため、推論システムへの貢献は境界と判定する。",
+      "first_checked_at": "2026-12-07T08:17:50+00:00",
+      "last_checked_at": "2026-12-07T08:17:50+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "DepthGraft: Structural Regularization through Hierarchical Cross-Layer KV Reconstruction"
+    },
+    "arXiv:2611.13860": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.13860",
+      "identity_tokens": [
+        "arXiv:2611.13860"
+      ],
+      "reason": "Research着手時の一次全文読解で、本論文の主貢献はLLM推論システムの技術ではなく、現代NVIDIA GPU（H20・H100・A800・RTX 4090）のメモリ階層をSASSレベルのマイクロベンチマークでリバースエンジニアリングし（L1／分散L2／定数キャッシュの連想度・ハッシュ関数・置換ポリシー・コヒーレンスを初解明）、サイクルレベルシミュレータAccelSimのモデルへ統合してシミュレーション精度（MAPE）を改善することであると判明した。評価対象は汎用GPUベンチマークと並ぶ一分類としてLLM演算子（vLLM／PyTorch由来、Qwen3-30B-A3B形状）が含まれるものの、目的はアーキテクチャシミュレーションの忠実度であり、推論の実行時メモリ管理・スケジューリング・serving性能そのものへの技術的貢献ではない。DiscussionでvLLMのpaged-attentionデコードカーネルへL2認識配置を適用し1.10〜1.12倍を得た応用は示されるが副次的であり、推論基盤の計測として関連はあるものの直接貢献が薄いためResearch化せずborderlineとして記録する。",
+      "first_checked_at": "2026-12-07T08:17:50+00:00",
+      "last_checked_at": "2026-12-07T08:17:50+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Uncovering the Memory Hierarchy of Modern NVIDIA GPUs for Accurate Simulation"
+    },
+    "DOI:10.1145/3799682.3840901": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3799682.3840901",
+      "identity_tokens": [
+        "DOI:10.1145/3799682.3840901",
+        "openalex:W7225097341"
+      ],
+      "reason": "一次abstract（OpenAlex）では、層ごとの量子化感度をオフライン較正で測って層をクラスタリングし、異種精度の初期構成を探索したうえで、オンラインではLayer Activity Scoreで精度を調整し、階層的な残差コード表現で精度の昇降格を支えるKVキャッシュ量子化であり、対象範囲（KVキャッシュ量子化）に直接該当する。しかし一次全文が取得できず、機構の詳細・評価数値・再現条件を確認できないためResearch化の根拠が不足する。本文取得を再試行しないprescreen記録としてborderlineに分類する。",
+      "first_checked_at": "2026-12-07T08:17:51+00:00",
+      "last_checked_at": "2026-12-07T08:17:51+00:00",
+      "linked_from": [
+        "(",
+        ")",
+        "-",
+        "1",
+        "4",
+        "8",
+        "_",
+        "a",
+        "c",
+        "d",
+        "e",
+        "g",
+        "h",
+        "i",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "r",
+        "s",
+        "t",
+        "u",
+        "w",
+        "x"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LuWu: Adaptive Layer-wise Heterogeneous KV Cache Quantization"
+    },
+    "arXiv:2611.39396": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.39396",
+      "identity_tokens": [
+        "arXiv:2611.39396"
+      ],
+      "reason": "Research着手時の一次全文読解で、本論文の対象はLLMではなく、画像分類のMLP-Mixer-B/16と時系列予測のTiny Time Mixersであることが判明した。機構自体はパイプライン並列の分散推論であり、分割点で中間活性を学習済み線形射影と固定閾値で短い整数コードへ符号化し（トークンあたり12〜120ビット、FP32比で最大2,048倍削減）、受信側がチャネル混合の出力をルックアップテーブルから読むことで通信量と受信側計算を減らすという、推論システムとして読める内容である。しかし評価はCIFAR-10/100の精度とETT・Weatherの予測MSEのみで、実エッジデバイスでの遅延・スループット・エネルギーの測定はなく（実験はV100上で精度のみ）、LLMやTransformerへの適用・検証も一切ない。分散推論の通信圧縮という関連はあるが、対象モデルとタスクが画像・時系列であり、LLM推論システムへの直接の技術的貢献が確認できないためResearch化せずborderlineとして記録する。",
+      "first_checked_at": "2026-12-07T08:17:51+00:00",
+      "last_checked_at": "2026-12-07T08:17:51+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Distributed Inference of Mixers via Pipelined Lookup-table Encoding"
     }
   }
 }

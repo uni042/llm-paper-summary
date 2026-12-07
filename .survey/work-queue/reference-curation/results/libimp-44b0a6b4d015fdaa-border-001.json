@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-44b0a6b4d015fdaa-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.03040",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.03040",
+    "identity_tokens": [
+      "arXiv:2611.03040"
+    ],
+    "reason": "全文精読の結果、本論文の貢献の中心は自然言語オートエンコーダによる活性値の説明を編集して推論モデルの振る舞いを制御する解釈可能性・制御手法であり、生成トークンの削減（GSM8Kで45.8%減・精度-0.82ポイント、MATH-500で31.3%減・-3.05ポイント）は推論内容そのものを変えることで得られる副次的効果である。キャッシュ、スケジューリング、カーネル、バッチング等の提供システム機構はなく、難問では全規模で3〜7ポイントの精度低下が残るため、LLM推論システムへの直接の技術的貢献としては境界と判定する。",
+    "first_checked_at": "2026-12-07T08:17:49+00:00",
+    "last_checked_at": "2026-12-07T08:17:49+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "VERS: Steering Reasoning Models by Editing Their Activation Explanations"
+  },
+  "processed_at": "2026-12-07T08:17:49+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-44b0a6b4d015",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
