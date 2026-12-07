@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261207-cont3-O",
+  "reference_main_sha": "b22008b441ce443a9b5b70d4a61c3f879468b196",
+  "record_count": 1,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.12376",
+      "identity_tokens": [
+        "arXiv:2604.12376",
+        "2604.12376"
+      ],
+      "title": "Cooperative Memory Paging with Keyword Bookmarks for Long-Horizon LLM Conversations",
+      "reason": "著者が著者権と貢献の合意に関する内部確認を理由に版を取り下げており、arXivにPDFが存在せず一次全文が取得できない。取り下げられた版を根拠にResearchを作成することはできないため、著者取り下げを理由としてborderlineに記録する。再試行はしない。",
+      "source_url": "https://arxiv.org/abs/2604.12376",
+      "body_check": "prescreen_oa_retrieval: arXivのabsページでv2がwithdrawnであること、取り下げ理由（authorship and contribution agreementsに関する内部確認）と『No PDF available』を確認した。arXiv HTML版もwithdrawnページのみで本文なし。代替の公開本文（出版社版・著者リポジトリ）は存在しない。abstractのみ確認し本文は読めていない。",
+      "first_checked_at": "2026-12-07",
+      "last_checked_at": "2026-12-07",
+      "linked_from": "worker-worklist-00.json",
+      "origin": "research_prescreen_relevance",
+      "worklist_rank": 123
+    }
+  ]
+}
