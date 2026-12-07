@@ -88,6 +88,10 @@
   実装：[✓](https://github.com/stephen122204/mantra-energy/tree/paper-1) ・ リポジトリ内被引用：1  
   量子化エージェントのエネルギーをトークン単位ではなく完了タスク単位で測り直し、4ビットがトークン当たりでは安くても課題によっては完了当たり最大3.5倍高くなることと、その主因が余分なトークンであることを実機測定で示した。
 
+- **2026-10 · [Dynamic Expert Pruning for Multi-Agent Systems](2026-2610.02951-dynamic-expert-pruning-for-multi-agent-systems.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  エージェントのシステムプロンプトとタスク入力から、そのリクエスト専用のエキスパート保持マスクを軽量予測器が1回のフォワードで予測し、静的枝刈りが崩壊する保持率25%でも使える精度を保つ動的エキスパート枝刈り。
+
 - **2026-09 · [Reliable Parallel Decoding in Masked Diffusion Language Models](2026-2609.36452-reliable-parallel-decoding-in-masked-diffusion-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   マスク拡散言語モデルの並列デコードで、層方向に安定した予測だけを候補にし、上流の未解決位置の累積エントロピーが予算を超える候補の確定を遅らせることで、固定ブロック順序なしに精度を保ちながら最高スループットを出す学習不要の確定規則。
@@ -223,6 +227,10 @@
 - **2026-02 · [Adaptive Test-Time Compute Allocation for Block Diffusion Language Models in Complex Reasoning](2026-2602.09555-adaptive-test-time-compute-allocation-for-block-diffusion-language-model.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   ブロック拡散言語モデルのテスト時計算配分として、信頼度の平均で閾値を上下限つきで適応させるデコードと、探索は大きいブロック・推敲は小さいブロックで生成する2段階方式を提案し、高速化と精度向上を両立させた研究。
+
+- **2026-01 · [ProfInfer: An eBPF-based Fine-Grained LLM Inference Profiler](2026-2601.20755-profinfer-an-ebpf-based-fine-grained-llm-inference-profiler.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  拡張バークレーパケットフィルタの動的プローブで推論エンジンを書き換えずに四つの粒度で計測し、演算子・時系列・統計の三つの図へ変換する、速度低下4パーセント未満の細粒度プロファイラ。
 
 ### 直近12か月・未被引用（2026-01〜2026-12）
 
@@ -433,10 +441,6 @@
 - **2026-10 · [Fewer Bits, More Tries: Recovering Capability Under Memory Constraints](2026-2610.15372-fewer-bits-more-tries-recovering-capability-under-memory-constraints.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   小さい・低ビットのモデルを並列に複数回試行しテストで検証して選ぶことで、失われた一発正解率の多くを回復できることを示し、7Bの8回試行が32Bの1回にメモリ約4分の1で匹敵・上回ることを実測する分析研究。
-
-- **2026-10 · [Dynamic Expert Pruning for Multi-Agent Systems](2026-2610.02951-dynamic-expert-pruning-for-multi-agent-systems.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  エージェントのシステムプロンプトとタスク入力から、そのリクエスト専用のエキスパート保持マスクを軽量予測器が1回のフォワードで予測し、静的枝刈りが崩壊する保持率25%でも使える精度を保つ動的エキスパート枝刈り。
 
 - **2026-10 · [DoubtLess: Training-Free Contrastive Decoding for Efficient Reasoning](2026-2610.18862-doubtless-training-free-contrastive-decoding-for-efficient-reasoning.md)**  
   実装：[✓](https://github.com/leoluolol/DoubtLess) ・ リポジトリ内被引用：0  
@@ -978,10 +982,6 @@
   実装：✓ ・ リポジトリ内被引用：0  
   同質なマルチエージェントワークフローを単一エージェントの多ターン会話で実行し、共有KVキャッシュで重なる文脈の再入力を消すことで性能を保ったまま推論費用を下げ、さらに性能と費用を同時に狙う自動設計OneFlowでその利得を広げられることを示した研究。
 
-- **2026-01 · [ProfInfer: An eBPF-based Fine-Grained LLM Inference Profiler](2026-2601.20755-profinfer-an-ebpf-based-fine-grained-llm-inference-profiler.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  拡張バークレーパケットフィルタの動的プローブで推論エンジンを書き換えずに四つの粒度で計測し、演算子・時系列・統計の三つの図へ変換する、速度低下4パーセント未満の細粒度プロファイラ。
-
 - **2026-01 · [Pay for Hints, Not Answers: LLM Shepherding for Cost-Efficient Inference](2026-2601.22132-pay-for-hints-not-answers-llm-shepherding-for-cost-efficient-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   大規模モデルの応答全体ではなく先頭の接頭辞だけをヒントとして買い、小規模モデルに最終応答を書かせる費用配分で、目標精度を保ちながら推論費用を33から65パーセント削減した。
@@ -1033,7 +1033,7 @@
   画像を1枚だけ扱う場合でも自己注意と中間活性の負荷が増え、動画ではフレーム数にほぼ比例して言語モデルの文脈が膨らむ。別の学習可能なクエリを使った圧縮器が、言語モデルへ渡す視覚トークンを最少1個にする。
 
 - **2025-05 · [ServeGen: Workload Characterization and Generation of Large Language Model Serving in Production](2026-2505.09999-servegen-workload-characterization-and-generation-of-large-language-mode.md)**  
-  実装：[✓](https://github.com/alibaba/ServeGen) ・ リポジトリ内被引用：42  
+  実装：[✓](https://github.com/alibaba/ServeGen) ・ リポジトリ内被引用：43  
   4か月・12モデル・35.4億要求の本番記録から、到着率、バースト、入力・出力長、画像・音声・動画、推論過程の分布を分析する。顧客ごとの比較的安定した特性と時間変動する到着率を合成し、現実的な推論ベンチマークを作る。
 
 - **2025-02 · [KernelBench: Can LLMs Write Efficient GPU Kernels?](2025-2502.10517-kernelbench-can-llms-write-efficient-gpu-kernels.md)**  
@@ -1073,7 +1073,7 @@
   映像が長くなると入力トークン数が増え、自己注意と全結合層の計算費用、入力事前充填の遅延、メモリ消費が増える。既存の視覚トークン圧縮は、各フレームに同じ保持率を適用する場合が多い。
 
 - **2025-09 · [MCBP: A Memory-Compute Efficient LLM Inference Accelerator Leveraging Bit-Slice-enabled Sparsity and Repetitiveness](2025-2509.10372-mcbp-a-memory-compute-efficient-llm-inference-accelerator-leveraging-bit.md)**  
-  実装：✓ ・ リポジトリ内被引用：6  
+  実装：✓ ・ リポジトリ内被引用：7  
   重みをビットの層へ分解して見える重複と疎さを3つの滞留へ効かせる専用加速器で、A100比9.43倍の高速化と31.1倍のエネルギー効率をシミュレーション評価で示した。
 
 - **2025-11 · [From Prompts to Power: Measuring the Energy Footprint of LLM Inference](2025-2511.05597-from-prompts-to-power-measuring-the-energy-footprint-of-llm-inference.md)**  

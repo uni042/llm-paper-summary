@@ -316,6 +316,10 @@
   実装：✓ ・ リポジトリ内被引用：1  
   主フローだけがプロンプトとKVを担い補助フローは続きだけを厚くする二流化で、検証損失の漸近値を2.9416から2.9013へ下げ、専門家の段階別配分を可能にする。
 
+- **2026-07 · [Conformal LLM Routing with Distribution-Free Safety Guarantees](2026-e6f6b46aa46d-conformal-llm-routing-with-distribution-free-safety-guarantees.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  質問文だけを見て振り分け先を決めるルータに、失敗率の分布自由な保証を付けた研究。埋め込み上の軽量ゲートが安全性を採点し、正確な二項信頼上限でしきい値を逆算することで、安いモデルへ送った質問の違反率が許容度を超える確率をδ以下に抑える。成立可否を事前に判定する診断付き。
+
 - **2026-07 · [CoMem: Reusing Transformer Depth across Queries with Persistent Intermediate Residuals](2026-2607.28263-comem-reusing-transformer-depth-across-queries-with-persistent-intermedi.md)**  
   実装：[✓](https://github.com/liuhanzuo/Mixture-of-Memory) ・ リポジトリ内被引用：1  
   CoMemはTransformerのどこまでを文書単独で先払い計算するかを新たな制御変数とし、文書の中間残差（residual state）を永続保存して、問い合わせ時は上位層のみ再実行する方式である。
@@ -1269,10 +1273,6 @@
 - **2026-07 · [CrisPrune: Combining Contextual Relevance and Intrinsic Saliency for Efficient Visual Token Pruning in MLLMs](2026-4c0debf4203a-crisprune-combining-contextual-relevance-and-intrinsic-saliency-for-effi.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   視覚顕著性の頑健な正規化、二源のテキスト関連、行列式点過程による多様性つき選択を組み合わせた学習不要の視覚トークン枝刈りで、LLaVA-NeXTの視覚トークン94.4%削減とFLOPs13分の1化を性能97%維持で実現する方式CrisPrune。
-
-- **2026-07 · [Conformal LLM Routing with Distribution-Free Safety Guarantees](2026-e6f6b46aa46d-conformal-llm-routing-with-distribution-free-safety-guarantees.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  質問文だけを見て振り分け先を決めるルータに、失敗率の分布自由な保証を付けた研究。埋め込み上の軽量ゲートが安全性を採点し、正確な二項信頼上限でしきい値を逆算することで、安いモデルへ送った質問の違反率が許容度を超える確率をδ以下に抑える。成立可否を事前に判定する診断付き。
 
 - **2026-07 · [CLARO: Controlled Attribute-Driven Reasoning Optimization for Efficient Chain-of-Thought](2026-682e6def443e-claro-controlled-attribute-driven-reasoning-optimization-for-efficient-c.md)**  
   実装：[✓](https://github.com/odedsc/CLARO) ・ リポジトリ内被引用：0  
@@ -2364,6 +2364,10 @@
   実装：[✓](https://github.com/allenai/bolmo-core) ・ リポジトリ内被引用：2  
   本研究の中心課題は、強力なサブワード言語モデルをすべて一から学習し直さずに、文字の細部を直接扱えるバイト単位のモデルへ変えることである。推論速度は圧縮率に依存し、元モデルに近い4.4バイト/パッチではBolmoの方が遅い。
 
+- **2025-12 · [BitStopper: An Efficient Transformer Attention Accelerator via Stage-fusion and Early Termination](2025-2512.06457-bitstopper-an-efficient-transformer-attention-accelerator-via-stage-fusi.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  キーを1ビットずつ読みながら部分スコアで不要トークンを早期に打ち切り、独立したスパース予測段を消した注意アクセラレータ。Sanger比2.03倍、SOFA比1.89倍の高速化を品質悪化ほぼなしで得る。
+
 - **2025-12 · [AdmTree: Compressing Lengthy Context with Adaptive Semantic Trees](2025-2512.04550-admtree-compressing-lengthy-context-with-adaptive-semantic-trees.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   AdmTreeは、長い文書を大規模言語モデル（LLM）へ入力する際、入力トークンを短い潜在表現へ圧縮しつつ、局所的な事実と文書全体の意味を両立して保持する方式である。LongBenchの評価では、Llama-2-7Bを基盤にしたAdmTreeの平均得点は44.1で、活性値 Beaconの40.1を上回った。
@@ -2379,6 +2383,10 @@
 - **2025-11 · [Re-FORC: Adaptive Reward Prediction for Efficient Chain-of-Thought Reasoning](2025-2511.02130-re-forc-adaptive-reward-prediction-for-efficient-chain-of-thought-reason.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   追加の思考トークンに対する期待報酬の曲線を予測し、ギッティンズ指標で早期停止、モデル選択、テスト時スケーリングを統一的に決める計算配分手法。
+
+- **2025-11 · [LAPA: Log-Domain Prediction-Driven Dynamic Sparsity Accelerator for Transformer Model](2025-2512.07855-lapa-log-domain-prediction-driven-dynamic-sparsity-accelerator-for-trans.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  QKV生成と注意の両段階へ動的スパース化を広げるクロスステージスパース化を、片側だけ対数変換するALOC、多ラウンド段階絞り込みのMRSA、ソート不要のDDFで低電力に予測し、28nm実装でSpatten比3.52倍のエネルギー効率を達成したTransformerアクセラレータの協調設計。
 
 - **2025-11 · [Beyond Fixed-Length Calibration for Post-Training Compression of LLMs](2025-572d81dfcf74-beyond-fixed-length-calibration-for-post-training-compression-of-llms.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
@@ -2472,10 +2480,6 @@
   実装：[✓](https://github.com/EvelynZhang-epiclab/D2Pruner) ・ リポジトリ内被引用：1  
   注意の位置バイアスを差し引いて重要度を直し、空間と意味のハイブリッドグラフ上で最大独立集合を選ぶことで、視覚トークンを90パーセント削っても局所化性能の85.7パーセントを保ち、プリフィルを最大5.09倍速くした学習不要のマルチモーダルモデル向けトークン枝刈り。
 
-- **2025-12 · [BitStopper: An Efficient Transformer Attention Accelerator via Stage-fusion and Early Termination](2025-2512.06457-bitstopper-an-efficient-transformer-attention-accelerator-via-stage-fusi.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  キーを1ビットずつ読みながら部分スコアで不要トークンを早期に打ち切り、独立したスパース予測段を消した注意アクセラレータ。Sanger比2.03倍、SOFA比1.89倍の高速化を品質悪化ほぼなしで得る。
-
 - **2025-12 · [Asynchronous Reasoning: Training-Free Interactive Thinking LLMs](2025-2512.10931-asynchronous-reasoning-training-free-interactive-thinking-llms.md)**  
   実装：[✓](https://github.com/yandex-research/AsyncReasoning) ・ リポジトリ内被引用：1  
   推論時計算を増やすほど対話の即応性が下がるという問題である。二つの流れがそれぞれ通常の「入力→思考→回答」という順序で文脈を見ているように、鍵・値キャッシュ（KV キャッシュ）の論理的な並びを切り替える。
@@ -2491,10 +2495,6 @@
 - **2025-11 · [Mitigating Sequential Dependencies: A Survey of Algorithms and Systems for Generation-Refinement Frameworks in Autoregressive Models](2025-d5b03c1b33e0-mitigating-sequential-dependencies-a-survey-of-algorithms-and-systems-fo.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   対象は、草案トークンを安く先読みし、より高品質なターゲットモデルで検証する投機的復号だけでなく、複数位置を仮置きして反復修正するJacobi型方式や、検索・n-gramによる草案再利用まで含む。付録A1では公開実装を用い、単一NVIDIA A100 80GB、バッチ1、貪欲復号という条件で11方式を六課題比較した。
-
-- **2025-11 · [LAPA: Log-Domain Prediction-Driven Dynamic Sparsity Accelerator for Transformer Model](2025-2512.07855-lapa-log-domain-prediction-driven-dynamic-sparsity-accelerator-for-trans.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  QKV生成と注意の両段階へ動的スパース化を広げるクロスステージスパース化を、片側だけ対数変換するALOC、多ラウンド段階絞り込みのMRSA、ソート不要のDDFで低電力に予測し、28nm実装でSpatten比3.52倍のエネルギー効率を達成したTransformerアクセラレータの協調設計。
 
 - **2025-11 · [DeCoRL: Decoupling Reasoning Chains via Parallel Sub-Step Generation and Cascaded Reinforcement for Interpretable and Scalable RLHF](2025-2511.19097-decorl-decoupling-reasoning-chains-via-parallel-sub-step-generation-and-.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -3318,13 +3318,13 @@
   実装：[✓](https://github.com/NVlabs/VILA) ・ リポジトリ内被引用：26  
   NVILAは解像度を先に上げて必要な情報を取り込み、その後に空間・時間方向の冗長性を圧縮する「拡大してから圧縮する（scale-then-compress）」設計を採用する。
 
+- **2024-11 · [XGrammar: Flexible and Efficient Structured Generation Engine for Large Language Models](2024-2411.15100-xgrammar-flexible-and-efficient-structured-generation-engine-for-large-l.md)**  
+  実装：[✓](https://github.com/mlc-ai/xgrammar) ・ リポジトリ内被引用：18  
+  構造化生成の文法チェックを高速化するため、語彙を事前検査できるトークンと実行時検査が必要なトークンに分け、前者はマスクをキャッシュし、後者は永続スタックで処理し、文法計算をGPU推論と重ねるエンジン。既存ライブラリより最大で100倍以上速く、サービング全体ではほぼゼロの追加コストになった。
+
 - **2024-04 · [LongVLM: Efficient Long Video Understanding via Large Language Models](2024-2404.03384-longvlm-efficient-long-video-understanding-via-large-language-models.md)**  
   実装：[✓](https://github.com/ziplab/LongVLM) ・ リポジトリ内被引用：18  
   LongVLMは、長時間動画を入力する視覚言語モデル（Vision-Language モデル; VLM）で、画像符号化器から出る大量の視覚トークンを短時間区間ごとに統合する。100フレームを224×224画素で符号化し、元のパッチ特徴が約25,600トークンになる設定で、10区間×30トークンと全体特徴5トークンの計305視覚トークンへまとめる。
-
-- **2024-11 · [XGrammar: Flexible and Efficient Structured Generation Engine for Large Language Models](2024-2411.15100-xgrammar-flexible-and-efficient-structured-generation-engine-for-large-l.md)**  
-  実装：[✓](https://github.com/mlc-ai/xgrammar) ・ リポジトリ内被引用：17  
-  構造化生成の文法チェックを高速化するため、語彙を事前検査できるトークンと実行時検査が必要なトークンに分け、前者はマスクをキャッシュし、後者は永続スタックで処理し、文法計算をGPU推論と重ねるエンジン。既存ライブラリより最大で100倍以上速く、サービング全体ではほぼゼロの追加コストになった。
 
 - **2024-08 · [Mini-Omni: Language Models Can Hear, Talk While Thinking in Streaming](2024-2408.16725-mini-omni-language-models-can-hear-talk-while-thinking-in-streaming.md)**  
   実装：[✓](https://github.com/gpt-omni/mini-omni) ・ リポジトリ内被引用：16  
@@ -3737,7 +3737,7 @@
   大規模言語モデルの回転位置埋め込み（Rotary Position Embedding、RoPE）は、クエリとキーを位置に応じた角度だけ回転し、両者の内積が相対位置を反映するように設計される。128Kまでのパスキー検索では7B・13Bとも平均正答率99.4%を報告する。
 
 - **2023-10 · [Ring Attention with Blockwise Transformers for Near-Infinite Context](2023-2310.01889-ring-attention-blockwise-transformers.md)**  
-  実装：[✓](https://github.com/lhao499/llm_large_context) ・ リポジトリ内被引用：133  
+  実装：[✓](https://github.com/lhao499/llm_large_context) ・ リポジトリ内被引用：134  
   キー・値ブロックをリング転送しながらブロック注意計算を重畳し、系列長に依存しない活性化メモリで最大文脈長をデバイス数に比例して拡張する分散注意方式。
 
 - **2023-04 · [Learning to Compress Prompts with Gist Tokens](2023-2304.08467-learning-to-compress-prompts-with-gist-tokens.md)**  
@@ -3931,7 +3931,7 @@
 ### 5年前（2022-01〜2022-12）
 
 - **2022-06 · [DeepSpeed Inference: Enabling Efficient Inference of Transformer Models at Unprecedented Scale](2022-2207.00032-deepspeed-inference-enabling-efficient-inference-of-transformer-models-at-unprecedented-scale.md)**  
-  実装：[✓](https://github.com/microsoft/DeepSpeed) ・ リポジトリ内被引用：218  
+  実装：[✓](https://github.com/microsoft/DeepSpeed) ・ リポジトリ内被引用：220  
   単一の量子化方式や一種類の並列化を万能解とせず、GPU内実行向けのDeepSpeed Transformerと、CPU主記憶・NVMeを使うZeRO-Inferenceという二つの経路を組み合わせる。
 
 - **2022-02 · [ST-MoE: Designing Stable and Transferable Sparse Expert Models](2022-2202.08906-st-moe-designing-stable-and-transferable-sparse-expert-models.md)**  
@@ -3997,7 +3997,7 @@
 ### 6年前（2021-01〜2021-12）
 
 - **2021-04 · [Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM](2021-2104.04473-efficient-large-scale-language-model-training-on-gpu-clusters-using-mega.md)**  
-  実装：[✓](https://github.com/NVIDIA/Megatron-LM) ・ リポジトリ内被引用：119  
+  実装：[✓](https://github.com/NVIDIA/Megatron-LM) ・ リポジトリ内被引用：120  
   本論文は、巨大言語モデルの学習を数千基のGPUへ拡張するとき、メモリ容量、層内の集合通信、パイプラインの空泡、ノード間転送の重複が性能を制限する問題を扱う。パイプラインでは前向きと後向きを交互に処理する1F1Bを使い、さらに一つのGPUに複数の離れたモデル片を割り当てて空泡を短くする。
 
 - **2021-12 · [Self-attention Does Not Need O(n^2) Memory](2021-2112.05682-self-attention-does-not-need-o-n-2-memory.md)**  
@@ -4085,7 +4085,7 @@
   翻訳文の長さを最初に予測し、最初の反復では全位置を同時に予測する。2019年の機械翻訳実験では、WMT14英語→ドイツ語において基礎CMLMの10反復が27.03 BLEU、同等規模の自己回帰Transformerが27.74 BLEUとなった。
 
 - **2019-07 · [Large Memory Layers with Product Keys](2019-1907.05242-large-memory-layers-with-product-keys.md)**  
-  実装：[✓](https://github.com/facebookresearch/XLM) ・ リポジトリ内被引用：18  
+  実装：[✓](https://github.com/facebookresearch/XLM) ・ リポジトリ内被引用：19  
   本論文の積キー記憶層（Product Key メモリ; PKM）は、二つの部分キー集合の直積で巨大なキー集合を暗黙的に作り、各部分集合の上位候補だけを調べて全積キー集合に対する正確な上位選択を行う。検索結果に対応する少数の値ベクトルだけを読み出して加重和を計算するため、総パラメータ容量と活性計算量を分離できる。
 
 - **2019-11 · [Mask-Predict: Parallel Decoding of Conditional Masked Language Models](2019-0bc18ef37a7d-mask-predict-parallel-decoding-of-conditional-masked-language-models.md)**  
@@ -4121,6 +4121,6 @@
 ### 10年前（2017-01〜2017-12）
 
 - **2017-01 · [Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer](2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md)**  
-  実装：✓ ・ リポジトリ内被引用：414  
+  実装：✓ ・ リポジトリ内被引用：417  
   本論文は、ニューラルネットワークの総パラメータ数を増やすと各入力での計算量も増えるという密なモデルの制約を、入力ごとに一部の専門家だけを実行する条件付き計算によって緩和した基礎研究である。モデルの総容量を大きくしても、活性化する専門家数を固定すれば入力一件あたりの専門家演算量はほぼ一定にできる。ただし専門家を増やすだけでは高速にならない。
 <!-- survey:auto:end -->

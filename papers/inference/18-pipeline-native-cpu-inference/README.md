@@ -16,11 +16,11 @@ CPU向け単一トークン推論で、Transformerの層間依存構造、重み
 
 ### 注目：直近12か月・リポジトリ内で被引用（2026-01〜2026-12）
 
-該当なし。
+- **2026-08 · [Pipeline-Native Transformers: Co-Designing Model Architecture and CPU Inference for Bandwidth-Efficient Autoregressive Decode](2026-2608.23841-pipeline-native-transformers.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  毎トークン、実際に使う重みを読み込むため、実行順と配置はメモリ帯域を左右する。本論文は、汎用Transformerを実行するランタイムだけを最適化する従来の分離設計を見直し、層間依存関係を変更したモデル構造とCPU推論ランタイムを一緒に設計する独立研究報告である。
 
 ### 直近12か月・未被引用（2026-01〜2026-12）
 
-- **2026-08 · [Pipeline-Native Transformers: Co-Designing Model Architecture and CPU Inference for Bandwidth-Efficient Autoregressive Decode](2026-2608.23841-pipeline-native-transformers.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  毎トークン、実際に使う重みを読み込むため、実行順と配置はメモリ帯域を左右する。本論文は、汎用Transformerを実行するランタイムだけを最適化する従来の分離設計を見直し、層間依存関係を変更したモデル構造とCPU推論ランタイムを一緒に設計する独立研究報告である。
+該当なし。
 <!-- survey:auto:end -->
