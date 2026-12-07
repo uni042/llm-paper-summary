@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-6e11b13bb826a47f-border-001",
+  "operation": "mark_borderline",
+  "canonical_id": "arXiv:2611.03142",
+  "reason": "全文精読の結果、本論文の主目的は事前学習の品質向上であり、層間KV共有を勾配経路として捉える構造的正則化の分析と、0.5B〜16Bモデルの事前学習での下流性能改善（16B MoEでMMLU-Pro +7.0%等）が貢献の中心である。KVキャッシュ約3分の1削減とプリフィル短縮は共有アーキテクチャの副次的効果として報告されるが、共有自体は既存の層間KV共有の系譜にあり、提供時のキャッシュ管理や推論実行系への新規機構はないため、推論システムへの貢献は境界と判定する。",
+  "title": "DepthGraft: Structural Regularization through Hierarchical Cross-Layer KV Reconstruction",
+  "identity_tokens": [
+    "arXiv:2611.03142",
+    "https://arxiv.org/abs/2611.03142"
+  ],
+  "linked_from": [],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6e11b13bb826",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}
