@@ -35,10 +35,15 @@
   "selection_reason": "prefillを大モデル・decodeを小モデルに分離し、学習したKVステッチングモジュールで大モデルのプロンプトキャッシュを小モデルのキャッシュレイアウトへ変換する分離推論手法で、推論システムへの直接貢献が具体的に示されている",
   "semantic_scholar_id": "a35d6d13f13d4a5ef17b97f1d713090c2f9c757a",
   "source_url": "https://arxiv.org/abs/2611.11761",
-  "status": "ready",
+  "status": "superseded",
   "title": "BridgeKV: Large-Model Prefill and Small-Model Decoding for LLM Inference via KV Cache Translation",
   "type": "research",
   "venue": null,
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-07T08:19:47+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/07-kv-cache-optimization-compression/2026-2611.11761-bridgekv-large-model-prefill-and-small-model-decoding-for-llm-inference-.md",
+  "represented_canonical_id": "arXiv:2611.11761",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

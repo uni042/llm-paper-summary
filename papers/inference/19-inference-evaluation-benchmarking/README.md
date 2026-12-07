@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（360本）
+## 自動生成の論文一覧（362本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -290,6 +290,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   拡散言語モデルの並列デコードで、位置間の相互作用を類似度という代理指標ではなく、確定が他位置の確信度へ与える変化として主パス内のプローブで実測し、平均場デコード比でステップ数を3分の1以上削減しつつ正解率差を平均約1.1ポイントに抑えた、学習不要の確定判定手法。
 
+- **2026-11 · [MatMoE: Matryoshka Mixture-of-Experts with Dynamic Mixed-Precision Quantization for Efficient Inference](2026-2611.01704-matmoe-matryoshka-mixture-of-experts-with-dynamic-mixed-precision-quanti.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  MoE向け動的混合精度量子化。1モデルを複数精度で実行できるマトリョーシカPTQ、丸めビットの余分な読みを消す床関数＋補償量子化、ルーティングスコアによる実行時ビット幅配分を組み合わせ、PMQ比で精度4.0〜18.3%向上、Raspberry Pi 5でllama.cpp比1.3〜3.7倍を達成した。
+
 - **2026-11 · [Matching Workloads to Blackwell: Power-Resolved Benchmarking of NVIDIA B200 and B300 across HPC and AI Workloads](2026-2610.41919-matching-workloads-to-blackwell-power-resolved-benchmarking-of-nvidia-b2.md)**  
   実装：[✓](https://github.com/MohsenZand/GPUBenchmarking) ・ リポジトリ内被引用：0  
   新旧のデータセンター向け図形処理装置を二つの独立クラスタで横断測定し、新装置が畳み込みで最大五・六倍、七百億の言語モデル推論で二十四から二十七パーセント遅い一方で大きな行列積の負荷では速いこと、遅さは基板電力の低さからカーネルごとの費用に帰着すること、同一半導体でも提供基盤の版で最初のトークンまでの時間が二・一倍変わることを示した。
@@ -321,6 +325,10 @@
 - **2026-11 · [AutoEMatic: Runtime-Adaptive Mixed-Precision LLM Inference via Automatic Exponent-Mantissa Refinement](2026-2611.10165-autoematic-runtime-adaptive-mixed-precision-llm-inference-via-automatic-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   次トークンの不確かさと層の更新量を実行時に観測して層ごとの精度を2、4、6ビットから選び、単一のNVFP4表現から全精度を導く形式とカーネルで、精度と速度を両立させる実行時適応型の混合精度推論。
+
+- **2026-11 · [Adaptive Entropy-Sparing for Efficient Reasoning](2026-2611.11901-adaptive-entropy-sparing-for-efficient-reasoning.md)**  
+  実装：[✓](https://github.com/MobiusDai/AES) ・ リポジトリ内被引用：0  
+  推論軌跡の高エントロピートークンが冗長な検証分岐の引き金になるという実測に基づき、最短正解軌跡を超えたサフィックスの高エントロピー位置だけアドバンテージを削るGRPO整形。精度を上げながら生成長を最大52.9%削減し、一様な長さペナルティの精度劣化を回避した。
 
 - **2026-11 · [ACSeL: Adaptive Configuration Search for Hardware-Constrained LLM Inference](2026-2611.07570-acsel-adaptive-configuration-search-for-hardware-constrained-llm-inferen.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1001,7 +1009,7 @@
 ### 2年前（2025-01〜2025-12）
 
 - **2025-03 · [Stop Overthinking: A Survey on Efficient Reasoning for Large Language Models](2025-2503.16419-stop-overthinking-a-survey-on-efficient-reasoning-for-large-language-mod.md)**  
-  実装：[✓](https://github.com/Eclipsess/Awesome-Efficient-Reasoning-LLMs) ・ リポジトリ内被引用：70  
+  実装：[✓](https://github.com/Eclipsess/Awesome-Efficient-Reasoning-LLMs) ・ リポジトリ内被引用：71  
   本論文は、推論に特化した大規模言語モデルが長い思考連鎖（Chain-of-Thought; CoT）を生成することで正答率を高める一方、単純な質問にも冗長な検証や反復を行ってしまう「過剰思考」を減らす研究を整理したサーベイである。
 
 - **2025-02 · [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](2025-2502.05171-scaling-up-test-time-compute-with-latent-reasoning-a-recurrent-depth-app.md)**  
@@ -1453,7 +1461,7 @@
 ### 6年前（2021-01〜2021-12）
 
 - **2021-10 · [Efficiently Modeling Long Sequences with Structured State Spaces](2021-2111.00396-efficiently-modeling-long-sequences-with-structured-state-spaces.md)**  
-  実装：[✓](https://github.com/HazyResearch/state-spaces) ・ リポジトリ内被引用：146  
+  実装：[✓](https://github.com/HazyResearch/state-spaces) ・ リポジトリ内被引用：147  
   自己注意（self-注意機構）は系列長Lに対して二次の注意行列を作るため、1万〜数万ステップの系列では計算・メモリ負荷が大きくなる。論文はLong Range Arena（LRA）の全課題で当時の最良水準を更新し、長さ16,384のPath-Xで88%正解率を達成した。
 
 - **2021-11 · [You Only Sample (Almost) Once: Linear Cost Self-Attention Via Bernoulli Sampling](2021-2111.09714-you-only-sample-almost-once-linear-cost-self-attention-via-bernoulli-sam.md)**  

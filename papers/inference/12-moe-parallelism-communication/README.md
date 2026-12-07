@@ -24,7 +24,7 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
 - [02-adaptive-expert-computation-compression](../02-adaptive-expert-computation-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（92本）
+## 自動生成の論文一覧（93本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/12-moe-parallelism-communication/)
 
@@ -110,6 +110,10 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
 - **2026-11 · [OverlapAdvisor: Modeling and Adapting Computation-Communication Overlap for Distributed MoE Serving](2026-2611.11857-overlapadvisor-modeling-and-adapting-computation-communication-overlap-f.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   2粒度重畳モデルとべき乗則効率fittingで多様なMoE EP戦略を統一予測するOverlapAdvisorを提案し、SGLang/vLLM上で起動時66 μs・プロファイル不要の最速戦略選択（カーネル最大1.59倍・E2E最大31.72%向上）と既存手法の粒度改良を実現した。
+
+- **2026-11 · [One-Sided Expert-Parallel All-to-All for Mixture-of-Experts Inference over NVLink](2026-2611.13188-one-sided-expert-parallel-all-to-all-for-mixture-of-experts-inference-ov.md)**  
+  実装：[✓](https://docs.flashinfer.ai/generated/flashinfer.moe_ep.NVLinkOneSidedAlltoAll.html) ・ リポジトリ内被引用：0  
+  メタデータ交換なしにトークンを送信先のランク-majorバッファへ直接書き込む一方向EP 全対全。DeepEP比で通信1.2〜3.0倍、MoE層で最大2.4倍速く、融合型MegaMoEにもデコード規模のバッチでは勝つ。同期は小バッチ向けSentinelと大バッチ向けFenceの2方式。
 
 - **2026-11 · [Inference-Aware Congestion Control for Distributed MoE Inference](2026-2611.32083-inference-aware-congestion-control-for-distributed-moe-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -278,7 +282,7 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
   トークンと専門家の活性化親和性を事前学習し、専門家配置と要求・トークン配置を協調させてMoEの全対全通信を削減する推論方式。
 
 - **2025-11 · [GPU-Initiated Networking for NCCL](2025-2511.15076-gpu-initiated-networking-for-nccl.md)**  
-  実装：[✓](https://github.com/NVIDIA/nccl) ・ リポジトリ内被引用：12  
+  実装：[✓](https://github.com/NVIDIA/nccl) ・ リポジトリ内被引用：13  
   NCCL 2.28へGPUカーネルからRDMAを直接起動できるGINを追加し、直接GPU→NICとCPU代理を同一APIで切替。DeepEPのMoE通信をNVSHMEM相当の性能でNCCLへ統合する。
 
 - **2025-09 · [GRACE-MoE: Grouping and Replication with Locality-Aware Routing for Efficient Distributed MoE Inference](2025-2509.25041-grace-moe-grouping-and-replication-with-locality-aware-routing-for-efficient-distributed-moe-inference.md)**  
@@ -301,6 +305,10 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
   実装：✓ ・ リポジトリ内被引用：6  
   その知見を将来のウェハ級GPU設計へ適用すると四モデル平均6.6倍、既存GPU向けプリフィル認識型専門家配置ではMoE計算を最大1.25倍高速化した。
 
+- **2025-09 · [HD-MoE: Hybrid and Dynamic Parallelism for Mixture-of-Expert LLMs with 3D Near-Memory Processing](2025-2509.09420-hd-moe-hybrid-and-dynamic-parallelism-for-mixture-of-expert-llms-with-3d.md)**  
+  実装：[✓](https://github.com/angerybob/HD-MoE) ・ リポジトリ内被引用：6  
+  推論時には直近の専門家選択を用いて次層の負荷を予測し、過負荷になりそうな専門家を限られた時間内に事前配信し、追加通信を増やさない範囲でトークンを空いた節点へ振り分ける。
+
 - **2025-08 · [Accelerating Edge Inference for Distributed MoE Models with Latency-Optimized Expert Placement](2025-2508.12851-dancemoe-latency-optimized-edge-expert-placement.md)**  
   実装：✓ ・ リポジトリ内被引用：6  
   活性化頻度とエントロピーに基づく専門家配置と費用認識型移行により、異種エッジMoE推論の遠隔通信と遅延を削減する。
@@ -312,10 +320,6 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
 - **2025-10 · [ElasticMoE: An Efficient Auto Scaling Method for Mixture-of-Experts Models](2025-2510.02613-elasticmoe-an-efficient-auto-scaling-method-for-mixture-of-experts-model.md)**  
   実装：✓ ・ リポジトリ内被引用：5  
   数十台の装置にまたがる複製を丸ごと増やす方式は容量を大きな単位でしか増減できず、追加のために全重みを読み直す時間もかかる。拡張操作の所要時間は最速の比較方式の約0.11倍であり、最良条件では約9倍短い。
-
-- **2025-09 · [HD-MoE: Hybrid and Dynamic Parallelism for Mixture-of-Expert LLMs with 3D Near-Memory Processing](2025-2509.09420-hd-moe-hybrid-and-dynamic-parallelism-for-mixture-of-expert-llms-with-3d.md)**  
-  実装：[✓](https://github.com/angerybob/HD-MoE) ・ リポジトリ内被引用：5  
-  推論時には直近の専門家選択を用いて次層の負荷を予測し、過負荷になりそうな専門家を限られた時間内に事前配信し、追加通信を増やさない範囲でトークンを空いた節点へ振り分ける。
 
 - **2025-05 · [Occult: Optimizing Collaborative Communication across Experts for Accelerated Parallel MoE Training and Inference](2025-2505.13345-occult-collaborative-expert-communication.md)**  
   実装：[✓](https://github.com/UNITES-Lab/Occult) ・ リポジトリ内被引用：3  
@@ -329,6 +333,10 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
   実装：✓ ・ リポジトリ内被引用：2  
   分離専門家並列で注意・共有専門家・専門家計算と双方向通信を細粒度タスクへ分割し、粒度と実行順を性能モデルから同時最適化して、最適化済みPPPipe比でスループットを最大1.61倍へ高める。
 
+- **2025-11 · [FarSkip-Collective: Unhobbling Blocking Communication in Mixture of Experts Models](2025-2511.11505-farskip-collective-unhobbling-blocking-communication-in-mixture-of-exper.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  残差の結線を変えて集合通信の結果を次の層へ後付けにし、古い・部分的な活性値で計算を先行させることで通信と計算を重ねる専門家混合の変換法で、109Bまでの全層変換と自己蒸留による精度回復、推論と学習の両方での重なりを実証する。
+
 - **2025-08 · [HAP: Hybrid Adaptive Parallelism for Efficient Mixture-of-Experts Inference](2025-2508.19373-hap-hybrid-adaptive-parallelism-for-efficient-mixture-of-experts-inferen.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   入力処理では多数トークンをまとめて計算するため通信量と演算量が大きいが、復号では1トークンずつ進むため重み読出しと専門家間の負荷不均衡が目立つ。各候補の遅延を演算・通信の実測から予測し、GPUメモリに収まる組合せだけを残す。
@@ -336,10 +344,6 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
 - **2025-08 · [FlashCommunication V2: Bit Splitting and Spike Reserving for Any Bit Communication](2025-2508.03760-flashcommunication-v2-bit-splitting-and-spike-reserving-for-any-bit-comm.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   集合通信のデータを任意ビット幅で量子化して送る通信方式。ビット分割で不規則なビット幅を扱い、スパイク保存で外れ値を残して2ビット化の崩壊を防ぐ。PCIeノードでは階層通信のパイプライン化も併用する。
-
-- **2025-11 · [FarSkip-Collective: Unhobbling Blocking Communication in Mixture of Experts Models](2025-2511.11505-farskip-collective-unhobbling-blocking-communication-in-mixture-of-exper.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  残差の結線を変えて集合通信の結果を次の層へ後付けにし、古い・部分的な活性値で計算を先行させることで通信と計算を重ねる専門家混合の変換法で、109Bまでの全層変換と自己蒸留による精度回復、推論と学習の両方での重なりを実証する。
 
 - **2025-11 · [DMA-Latte: Expanding the Reach of DMA Offloads to Latency-bound ML Communication](2025-2511.06605-dma-latte-expanding-the-reach-of-dma-offloads-to-latency-bound-ml-commun.md)**  
   実装：[✓](https://github.com/AMDResearch/AMD-DMA-Latte) ・ リポジトリ内被引用：1  

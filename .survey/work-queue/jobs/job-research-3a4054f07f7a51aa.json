@@ -35,10 +35,15 @@
   "selection_reason": "Elastic Precision（Coffee）は長文脈LLM推論向けの実行時精度割当てアーキテクチャで、固定した平均ビット幅予算の下、GEMMタイルの両入力の統計から出力誤差を推定してサブアレイごとに入力ビット幅を選択し、推定と転送・計算を重ねてストールを抑え、同じ読み出し経路で注意誘導のKV読み出しも行いメモリトラフィックを削減する。長文脈デコードでPLENA比最大2.55倍のスループットと2.61倍のエネルギー効率を投影しており、対象がLLM推論の量子化実行機構そのものである。",
   "semantic_scholar_id": "bc598ad60f1a8ef29e964030a547b3e5e8ea32a7",
   "source_url": "https://arxiv.org/abs/2611.00915",
-  "status": "ready",
+  "status": "superseded",
   "title": "Elastic Precision: Software-Hardware Co-Design of a Mixed-Precision Architecture for Long-Context LLM Inference",
   "type": "research",
   "venue": null,
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-07T08:19:47+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/99-other-inference-systems/2026-2611.00915-elastic-precision-software-hardware-co-design-of-a-mixed-precision-archi.md",
+  "represented_canonical_id": "arXiv:2611.00915",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

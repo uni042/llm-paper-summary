@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "b54ad22921a9efb54120d72af6198deaf363ce66",
+  "base_commit": "058d56f09a292aa55e9eca3c22f1cad988daa4e3",
   "last_full_scan_at": "2026-12-03T22:40:09+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -2029,6 +2029,7 @@
     "2026-2610.33923-queuing-for-inference-dynamic-memory-footprints-and-costly-preemption.json",
     "2026-2610.34056-intra-interleaved-non-contiguous-token-sparse-attention.json",
     "2026-2610.34103-t2d-target-to-draft-model-pruning-adaptation-for-efficient-speculative-decoding.json",
+    "2026-2610.34310-birth-death-and-diff-insertion-based-sequence-generation-with-corrections.json",
     "2026-2610.34436-prefix-keys-and-values-matter-late-ripe-caching-for-self-speculative-decoding-in-looped-language-models.json",
     "2026-2610.34519-triage-efficient-vision-language-action-inference-needs-both-reuse-and-pruning.json",
     "2026-2610.34717-vla-hwbench-where-the-time-goes-when-vla-models-run-on-edge-hardware.json",
@@ -2074,6 +2075,7 @@
     "2026-2610.38329-a-case-study-of-a-multi-agent-kernel-optimization-loop-that-learns-a-new-ai-accelerator.json",
     "2026-2610.38331-multi-token-prediction-done-right.json",
     "2026-2610.38355-flatcake-a-flat-kvcache-storage-architecture-for-llm-serving.json",
+    "2026-2610.38382-compute-has-shape-self-morphing-the-internal-computation-of-frozen-llms.json",
     "2026-2610.38578-dual-deltanet-value-side-memory-reorganization-for-linear-attention.json",
     "2026-2610.38809-causal-attention-on-cpu-a-cache-aware-and-load-balanced-scheduling-kernel-for-prefill.json",
     "2026-2610.38822-copyloop-fast-looped-transformer-decoding-via-context-copying-and-shallow-screening.json",
@@ -2126,8 +2128,10 @@
     "2026-2611.00051-tenonagent-virtualizing-execution-residency-for-memory-oversubscribed-llm-agents.json",
     "2026-2611.00058-causalprune-counterfactual-causal-token-pruning-for-efficient-large-vision-language-models.json",
     "2026-2611.00117-anchorkv-lossless-key-value-cache-reconstruction-from-layer-sparse-residual-anchors.json",
+    "2026-2611.00333-c3-speech-guided-kv-retrieval-for-long-context-speechllm-inference.json",
     "2026-2611.00351-sieve-preserving-cross-image-evidence-via-depth-aware-token-compression.json",
     "2026-2611.00391-rethinking-kv-cache-eviction-for-agentic-llm-serving.json",
+    "2026-2611.00403-mxcode-vector-quantization-for-mx-native-inference-at-scale.json",
     "2026-2611.00408-tileweave-heterogeneous-tiling-for-sparse-prefill-on-mobile-socs.json",
     "2026-2611.00421-ranklane-efficient-moe-prefill-on-accelerators-with-ranked-expert-capaci.json",
     "2026-2611.00486-integer-exact-microscaling-running-mxfp4-language-models-on-int8-matrix-units.json",
@@ -2137,12 +2141,18 @@
     "2026-2611.00646-when-shards-fly-cross-tensor-in-flight-conversion-for-low-latency-low-memory-weight-updates-in-disaggregated-rl.json",
     "2026-2611.00652-inference-first-training-underneath-layer-granular-lora-co-serving-with-layerloom.json",
     "2026-2611.00881-lads-lease-aware-delivery-scheduling-of-tool-results-for-language-model-agents.json",
+    "2026-2611.00915-elastic-precision-software-hardware-co-design-of-a-mixed-precision-architecture-for-long-context-llm-inference.json",
     "2026-2611.00967-rtp-llm-building-an-evolvable-and-reliable-llm-inference-engine-at-alibaba-scale.json",
     "2026-2611.01022-jet-qsparse-accelerating-agentic-llm-inference-with-4-bit-sparse-attention.json",
+    "2026-2611.01077-multi-turn-semantic-caching-for-low-cost-llm-serving.json",
     "2026-2611.01089-scute-exact-batched-serving-for-peft-adapters-beyond-lora.json",
+    "2026-2611.01152-capacity-planning-for-resource-constrained-clinical-llm-serving.json",
     "2026-2611.01182-fast-and-exact-relative-position-attention-via-structure-aware-kernels.json",
+    "2026-2611.01256-loraforge-co-designing-post-hoc-compression-and-execution-for-efficient-multi-lora-serving.json",
+    "2026-2611.01404-serving-agentic-robot-fleets-workload-characterization-kv-cache-thrashing-and-admission-control.json",
     "2026-2611.01450-cipherflow-compiling-ai-programs-for-efficient-cryptographically-secure-inference.json",
     "2026-2611.01617-seeing-what-matters-verifying-what-pays-load-adaptive-speculative-decoding-for-vision-language-models.json",
+    "2026-2611.01704-matmoe-matryoshka-mixture-of-experts-with-dynamic-mixed-precision-quantization-for-efficient-inference.json",
     "2026-2611.01715-earlyselectkv-anticipatory-kv-selection-via-cross-layer-query-proxies.json",
     "2026-2611.01735-cacheweave-learning-to-recompute-for-efficient-position-independent-kv-caching.json",
     "2026-2611.01859-apto-self-adaptive-cpu-gpu-hybrid-moe-inference-on-shared-pcs.json",
@@ -2173,6 +2183,7 @@
     "2026-2611.04313-coarse-semantic-blocks-for-efficient-training-free-sparse-attention.json",
     "2026-2611.04327-anchor-augmented-cross-layer-recurrent-state-for-long-context-retrieval-in-test-time-training.json",
     "2026-2611.04401-liquidcp-decoupling-attention-tasks-from-communication-and-kernel-boundaries-in-context-parallelism.json",
+    "2026-2611.04488-perseus-a-full-stack-system-for-homomorphic-model-inference.json",
     "2026-2611.04671-leansparse-memory-efficient-serving-for-native-sparse-attention-llms.json",
     "2026-2611.04794-accelerating-offloading-based-moe-inference-by-interleaving-concurrent-requests.json",
     "2026-2611.05611-hybrid-spark-adaptive-speculative-decoding-that-lets-the-content-choose-the-drafter.json",
@@ -2205,18 +2216,24 @@
     "2026-2611.07542-flashoffloading-low-latency-kv-cache-offloading-for-long-context-llm-serving.json",
     "2026-2611.07570-acsel-adaptive-configuration-search-for-hardware-constrained-llm-inference.json",
     "2026-2611.07593-tact-kv-tri-axis-cosine-transform-for-compressing-volumetric-kv-caches-in-medical-vlms.json",
+    "2026-2611.07707-camp-context-aware-mapping-and-placement-for-llms-on-3d-imc-arrays.json",
     "2026-2611.08082-dictllm-post-training-compression-of-large-language-model-with-dictionary-kernels.json",
     "2026-2611.08307-measured-coupling-for-parallel-decoding-in-diffusion-language-models.json",
     "2026-2611.08362-specctmc-exact-speculative-simulation-of-diffusion-language-model-continuous-time-markov-chains.json",
     "2026-2611.08363-strataflux-memory-hierarchy-native-low-bit-llm-inference.json",
     "2026-2611.08638-mortis-compiler-guided-kv-cache-management-for-llm-agent-programs.json",
     "2026-2611.08669-chainflow-few-step-latent-flow-matching-for-speculative-decoding.json",
+    "2026-2611.08713-resserve-accurate-and-efficient-fp4-llm-inference-with-residue-compensation.json",
     "2026-2611.08770-rekv-overlapping-quantized-kv-transfer-and-suffix-recomputation.json",
     "2026-2611.09028-scout-before-you-route-predicting-task-success-and-token-count-from-a-small-llm-prefill.json",
     "2026-2611.09092-adaalloc-adaptive-visual-token-allocation-for-long-video-question-answering.json",
     "2026-2611.09225-fused-softmax-for-efficient-quantized-attention.json",
+    "2026-2611.09239-duet-dual-sparse-inference-for-block-diffusion-language-models.json",
+    "2026-2611.09424-mine-entropy-coded-memory-efficient-inference-for-large-language-models.json",
     "2026-2611.09474-nebula-distributed-position-independent-caching-for-llm-serving.json",
     "2026-2611.09598-transformer-fsq-discrete-latents-for-extreme-kv-cache-compression.json",
+    "2026-2611.09709-ridgefill-training-free-late-layer-cache-fill-for-faster-prefill.json",
+    "2026-2611.09715-intent-aware-caching-for-efficient-llm-serving.json",
     "2026-2611.09825-bitdecoding-fp4-native-fp4-kv-cache-decoding-via-algorithm-system-co-design.json",
     "2026-2611.10049-lorazor-trimming-adapter-execution-for-efficient-multi-lora-serving.json",
     "2026-2611.10096-coordinated-mixed-precision-kv-cache-quantization-for-efficient-llm-based-multi-agent-systems.json",
@@ -2234,12 +2251,15 @@
     "2026-2611.11223-sga-sparse-training-native-swiglu-gates-for-activation-sparse-and-low-bit-llms.json",
     "2026-2611.11402-a-per-step-load-balancing-engine-for-expert-parallel-moe-serving.json",
     "2026-2611.11696-direct-gpu-energy-measurements-of-batch-level-sharing-in-mixture-of-experts-and-recurrent-models.json",
+    "2026-2611.11761-bridgekv-large-model-prefill-and-small-model-decoding-for-llm-inference-via-kv-cache-translation.json",
     "2026-2611.11857-overlapadvisor-modeling-and-adapting-computation-communication-overlap-f.json",
+    "2026-2611.11901-adaptive-entropy-sparing-for-efficient-reasoning.json",
     "2026-2611.12062-translating-kv-caches-between-hybrid-attention-language-models-mla-latents-linear-attention-states-and-sparse-attention.json",
     "2026-2611.12240-prune-don-t-merge-expert-compression-of-mixture-of-experts-llms-on-multilingual-production-tasks.json",
     "2026-2611.12356-dforktree-accelerating-speculative-decoding-with-fork-aware-block-diffusion-draft-trees.json",
     "2026-2611.13017-multi-future-drafting-mixture-block-drafters-for-tree-verified-speculative-decoding.json",
     "2026-2611.13176-shadowprefill-keeping-your-next-model-warm-for-per-step-model-routing-in-agentic-llm-serving.json",
+    "2026-2611.13188-one-sided-expert-parallel-all-to-all-for-mixture-of-experts-inference-over-nvlink.json",
     "2026-2611.13378-looping-deeper-without-growing-the-kv-cache-recurrent-depth-for-causal-encoder-decoders.json",
     "2026-2611.13412-bursts-that-outlast-themselves-persistent-degradation-in-prefix-cached-agent-serving.json",
     "2026-2611.13442-forespark-joint-draft-and-verification-budget-scheduling-for-parallel-speculative-decoding.json",
@@ -62427,6 +62447,132 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2611.00915": {
+      "order": [
+        "2026-12-07T08:17:09+00:00",
+        "2026-2611.00915-elastic-precision-software-hardware-co-design-of-a-mixed-precision-architecture-for-long-context-llm-inference.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.01077": {
+      "order": [
+        "2026-12-07T08:17:12+00:00",
+        "2026-2611.01077-multi-turn-semantic-caching-for-low-cost-llm-serving.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.01404": {
+      "order": [
+        "2026-12-07T08:17:14+00:00",
+        "2026-2611.01404-serving-agentic-robot-fleets-workload-characterization-kv-cache-thrashing-and-admission-control.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.01704": {
+      "order": [
+        "2026-12-07T08:17:17+00:00",
+        "2026-2611.01704-matmoe-matryoshka-mixture-of-experts-with-dynamic-mixed-precision-quantization-for-efficient-inference.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.04488": {
+      "order": [
+        "2026-12-07T08:17:19+00:00",
+        "2026-2611.04488-perseus-a-full-stack-system-for-homomorphic-model-inference.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.07707": {
+      "order": [
+        "2026-12-07T08:17:22+00:00",
+        "2026-2611.07707-camp-context-aware-mapping-and-placement-for-llms-on-3d-imc-arrays.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.08713": {
+      "order": [
+        "2026-12-07T08:17:24+00:00",
+        "2026-2611.08713-resserve-accurate-and-efficient-fp4-llm-inference-with-residue-compensation.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.09239": {
+      "order": [
+        "2026-12-07T08:17:27+00:00",
+        "2026-2611.09239-duet-dual-sparse-inference-for-block-diffusion-language-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.09424": {
+      "order": [
+        "2026-12-07T08:17:30+00:00",
+        "2026-2611.09424-mine-entropy-coded-memory-efficient-inference-for-large-language-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.09709": {
+      "order": [
+        "2026-12-07T08:17:32+00:00",
+        "2026-2611.09709-ridgefill-training-free-late-layer-cache-fill-for-faster-prefill.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.09715": {
+      "order": [
+        "2026-12-07T08:17:35+00:00",
+        "2026-2611.09715-intent-aware-caching-for-efficient-llm-serving.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.11761": {
+      "order": [
+        "2026-12-07T08:17:37+00:00",
+        "2026-2611.11761-bridgekv-large-model-prefill-and-small-model-decoding-for-llm-inference-via-kv-cache-translation.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.11901": {
+      "order": [
+        "2026-12-07T08:17:40+00:00",
+        "2026-2611.11901-adaptive-entropy-sparing-for-efficient-reasoning.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.13188": {
+      "order": [
+        "2026-12-07T08:17:42+00:00",
+        "2026-2611.13188-one-sided-expert-parallel-all-to-all-for-mixture-of-experts-inference-over-nvlink.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -78244,6 +78390,48 @@
     "arxiv:2611.38968": [
       "papers/inference/07-kv-cache-optimization-compression/2026-2611.38968-joint-kv-cache-and-recurrent-state-quantization-in-hybrid-linear-attenti.md",
       "papers/inference/07-kv-cache-optimization-compression/2026-2611.38968-joint-kv-cache-and-recurrent-state-quantization-in-hybrid-linear-attenti.md"
+    ],
+    "arxiv:2611.00915": [
+      "papers/inference/99-other-inference-systems/2026-2611.00915-elastic-precision-software-hardware-co-design-of-a-mixed-precision-archi.md"
+    ],
+    "arxiv:2611.01077": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2611.01077-multi-turn-semantic-caching-for-low-cost-llm-serving.md"
+    ],
+    "arxiv:2611.01404": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2611.01404-serving-agentic-robot-fleets-workload-characterization-kv-cache-thrashin.md"
+    ],
+    "arxiv:2611.01704": [
+      "papers/inference/19-inference-evaluation-benchmarking/2026-2611.01704-matmoe-matryoshka-mixture-of-experts-with-dynamic-mixed-precision-quanti.md"
+    ],
+    "arxiv:2611.04488": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2611.04488-perseus-a-full-stack-system-for-homomorphic-model-inference.md"
+    ],
+    "arxiv:2611.07707": [
+      "papers/inference/15-inference-simulation-emulation/2026-2611.07707-camp-context-aware-mapping-and-placement-for-llms-on-3d-imc-arrays.md"
+    ],
+    "arxiv:2611.08713": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2611.08713-resserve-accurate-and-efficient-fp4-llm-inference-with-residue-compensat.md"
+    ],
+    "arxiv:2611.09239": [
+      "papers/inference/99-other-inference-systems/2026-2611.09239-duet-dual-sparse-inference-for-block-diffusion-language-models.md"
+    ],
+    "arxiv:2611.09424": [
+      "papers/inference/16-weight-quantization-compression/2026-2611.09424-mine-entropy-coded-memory-efficient-inference-for-large-language-models.md"
+    ],
+    "arxiv:2611.09709": [
+      "papers/inference/99-other-inference-systems/2026-2611.09709-ridgefill-training-free-late-layer-cache-fill-for-faster-prefill.md"
+    ],
+    "arxiv:2611.09715": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2611.09715-intent-aware-caching-for-efficient-llm-serving.md"
+    ],
+    "arxiv:2611.11761": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2611.11761-bridgekv-large-model-prefill-and-small-model-decoding-for-llm-inference-.md"
+    ],
+    "arxiv:2611.11901": [
+      "papers/inference/19-inference-evaluation-benchmarking/2026-2611.11901-adaptive-entropy-sparing-for-efficient-reasoning.md"
+    ],
+    "arxiv:2611.13188": [
+      "papers/inference/12-moe-parallelism-communication/2026-2611.13188-one-sided-expert-parallel-all-to-all-for-mixture-of-experts-inference-ov.md"
     ]
   }
 }

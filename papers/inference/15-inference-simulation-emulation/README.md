@@ -23,7 +23,7 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - [09-kernel-runtime-compilation](../09-kernel-runtime-compilation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（164本）
+## 自動生成の論文一覧（165本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/15-inference-simulation-emulation/)
 
@@ -205,6 +205,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2026-11 · [GPUFREELINSCALELLM: Architecting Memory Hierarchy for Scalable LLM Inference on SIMD Multicores](2026-2611.37426-gpufreelinscalellm-architecting-memory-hierarchy-for-scalable-llm-infere.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   SIMD化したデコードの行列ベクトル積で律速になる私設L2のプリフェッチ適時性を、先読み距離と発行数を分離したD12/K1で改善し、DRAMコントローラをコア数とともに増やす階層構成により、64コアで最大127.55倍、完全なデコードステップで114.0倍の高速化をシミュレーションで示した研究。
+
+- **2026-11 · [CAMP: Context-Aware Mapping and Placement for LLMs on 3D-IMC Arrays](2026-2611.07707-camp-context-aware-mapping-and-placement-for-llms-on-3d-imc-arrays.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  3D-IMCアクセラレータ向けに、推論文脈が生む演算間の競合をコンフリクト行列で表し、貪欲配置とビーム探索でテンソル並列度とバッチ並列性の折衷を最適化するオフライン重み配置法。利用率を42.4%から60.3%へ上げ、MVMスループット最大2.0倍（シミュレーション）。
 
 - **2026-11 · [A Differential Computing Accelerator for LLM Inference Leveraging Bit-Slice Transition Sparsity](2026-2611.34630-a-differential-computing-accelerator-for-llm-inference-leveraging-bit-sl.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -504,6 +508,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
   実装：[✓](https://github.com/Wenyueh/latency_optimization_with_priority_constraints) ・ リポジトリ内被引用：1  
   本論文は、LLMのオンライン推論に到着する要求を単なる先着順や予測実行時間順ではなく、要求文面から推定される緊急度を第一の優先基準として実行するスケジューラを提案する。実データ条件で最も緊急な要求の正規化待ち時間がFCFS比最大167.3倍短縮した条件がある。
 
+- **2025-01 · [Atleus: Accelerating Transformers on the Edge Enabled by 3D Heterogeneous Manycore Architectures](2025-2501.09588-atleus-accelerating-transformers-on-the-edge-enabled-by-3d-heterogeneous.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  静的な重み計算をReRAMのメモリ内計算へ、動的計算とLoRAをシストリックアレイへ分担させ、3次元積層と層内パイプラインでつなぐことで、書き換え耐久の問題を避けながら微調整と推論の両方をGPU比最大56倍の速度と64.5倍のエネルギー効率で実行するエッジ向け異種アクセラレータ。
+
 - **2025-12 · [TEAS: TOKEN- AND ENERGY-AWARE AUTOSCALING FOR COST-EFFICIENT LLM SERVING](2025-e4d39853fadd-teas-token-and-energy-aware-autoscaling-for-cost-efficient-llm-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   LLMサービングの台数制御を、実効トークンによる負荷計測、コールドスタート先を見た予測と実測誤差の余裕、バースト度に応じた目標利用率、エネルギー損益分岐に基づく縮小遅延で作り替え、バースト時にSLO達成率を大きく守るオートスケーラTEAS。
@@ -591,10 +599,6 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2025-02 · [Distributed On-Device LLM Inference With Over-the-Air Computation](2025-2502.12559-distributed-on-device-llm-inference-with-over-the-air-computation.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   テンソル並列のオールリデュースを無線チャネルの重ね合わせで一括計算するオーバー・ジ・エア集約と、モデル割り当てとビームフォーミングの混合時間スケール最適化により、端末側分散推論の生成時間をデジタル集約比で最大約3倍短縮した研究。
-
-- **2025-01 · [Atleus: Accelerating Transformers on the Edge Enabled by 3D Heterogeneous Manycore Architectures](2025-2501.09588-atleus-accelerating-transformers-on-the-edge-enabled-by-3d-heterogeneous.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  静的な重み計算をReRAMのメモリ内計算へ、動的計算とLoRAをシストリックアレイへ分担させ、3次元積層と層内パイプラインでつなぐことで、書き換え耐久の問題を避けながら微調整と推論の両方をGPU比最大56倍の速度と64.5倍のエネルギー効率で実行するエッジ向け異種アクセラレータ。
 
 ### 3年前（2024-01〜2024-12）
 

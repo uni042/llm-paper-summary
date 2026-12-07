@@ -35,10 +35,15 @@
   "selection_reason": "重み行列とKVキャッシュの読み出しが律速となるLLM推論を3D積層インメモリ計算アレイへ載せる際、推論コンテキストを衝突行列として捉えてスループット最適な重み配置をプロファイル駆動で探索するCAMPにより利用率を42.4%から60.3%へ上げ最大2.0倍のスループットを得る配置手法であり、推論アクセラレータへの直接貢献が明確なため採用。",
   "semantic_scholar_id": "13e517f6962a49716a1aa15ee524e84c7fcc79af",
   "source_url": "https://arxiv.org/abs/2611.07707",
-  "status": "ready",
+  "status": "superseded",
   "title": "CAMP: Context-Aware Mapping and Placement for LLMs on 3D-IMC Arrays",
   "type": "research",
   "venue": null,
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-07T08:19:47+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/15-inference-simulation-emulation/2026-2611.07707-camp-context-aware-mapping-and-placement-for-llms-on-3d-imc-arrays.md",
+  "represented_canonical_id": "arXiv:2611.07707",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }
