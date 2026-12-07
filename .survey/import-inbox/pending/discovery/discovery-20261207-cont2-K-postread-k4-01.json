@@ -1,0 +1,27 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261207-cont2-K",
+ "reference_main_sha": "a52503236fdb37196094a0b91768fea687afc89a",
+ "record_count": 1,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2611.03040",
+   "identity_tokens": [
+    "arXiv:2611.03040",
+    "https://arxiv.org/abs/2611.03040"
+   ],
+   "title": "VERS: Steering Reasoning Models by Editing Their Activation Explanations",
+   "reason": "全文精読の結果、本論文の貢献の中心は自然言語オートエンコーダによる活性値の説明を編集して推論モデルの振る舞いを制御する解釈可能性・制御手法であり、生成トークンの削減（GSM8Kで45.8%減・精度-0.82ポイント、MATH-500で31.3%減・-3.05ポイント）は推論内容そのものを変えることで得られる副次的効果である。キャッシュ、スケジューリング、カーネル、バッチング等の提供システム機構はなく、難問では全規模で3〜7ポイントの精度低下が残るため、LLM推論システムへの直接の技術的貢献としては境界と判定する。",
+   "source_url": "https://arxiv.org/abs/2611.03040",
+   "body_check": "research_fulltext_relevance_review: arXiv HTML全文（v1）を通読。VERS（Verbalize, Edit, Reconstruct, Steer）は1本の推論トレースの疑念箇所での説明編集から固定のステアリング方向を作り段落区切りで加える手法で、評価はGSM8K全テストとMATH-500でのトークン数と精度のトレードオフ、Qwen3大規模モデル（最大235B-A22B）への方向の転移（30〜35%節約）、競技問題での失敗分析が中心。本文に提供基盤・メモリ管理・実行時システムの機構は含まれないことを確認した。",
+   "worklist_rank": 67,
+   "origin": "research_postread_relevance",
+   "first_checked_at": "2026-12-07T18:05:00+09:00",
+   "last_checked_at": "2026-12-07T18:05:00+09:00",
+   "linked_from": []
+  }
+ ]
+}
