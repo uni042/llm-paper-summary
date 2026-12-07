@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-52023181acb263be-border-001",
+  "operation": "mark_borderline",
+  "canonical_id": "arXiv:2611.12435",
+  "reason": "本文はGemmini行列エンジンを共有する2つのRISC-V SoC（Saturn RVVベクトル処理系ME-VEとelastic CGRA系ME-RE）を構築し、SwiGLUのSiLUとAttentionのsoftmaxという非線形演算だけをN=16〜128の小規模行列でサイクル数比較したハードウェアアーキテクチャ研究である。対象演算はLLMの構成要素だが、実モデルでの推論・サービング評価はなく、LLM推論システムへの貢献は演算子レベルの間接的なものにとどまるためborderlineとする。",
+  "title": "To SIMD or Not to SIMD: Comparing RVV vs. CGRA SoCs for Non-Linear Functions in AI",
+  "identity_tokens": [
+    "arXiv:2611.12435",
+    "2611.12435"
+  ],
+  "linked_from": [
+    "worker-worklist-45.json"
+  ],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-52023181acb2",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}
