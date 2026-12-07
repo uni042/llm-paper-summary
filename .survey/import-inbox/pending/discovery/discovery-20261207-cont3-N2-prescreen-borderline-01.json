@@ -1,0 +1,181 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261207-cont3-N2",
+ "reference_main_sha": "b22008b441ce443a9b5b70d4a61c3f879468b196",
+ "record_count": 10,
+ "origin": "research_prescreen_relevance",
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/2575-8411.2026.00030",
+   "identity_tokens": [
+    "DOI:10.1109/2575-8411.2026.00030",
+    "https://doi.org/10.1109/2575-8411.2026.00030"
+   ],
+   "title": "TurboInfer: Targeting Age of Model Inference Optimization for Joint Model Inference in Edge Cloud Systems",
+   "reason": "エッジクラウドでの共同モデル推論の鮮度（Age of Model Inference）を対象とする推論最適化を題するICDCS論文だが、一次全文を取得できなかった。OpenAlex best_oa_locationおよびlocationsを確認したがOA本文はなくoa_statusはclosedだった。Semantic Scholar openAccessPdfは照会初回にHTTP 429が返り、その時点でS2経路は打ち切った。出版社（IEEE）ページは購読制で一次全文を取得できなかった。本文未読のため推論システムへの貢献を確定できず、prescreen borderlineとして記録し再試行しない。",
+   "source_url": "https://doi.org/10.1109/2575-8411.2026.00030",
+   "body_check": "research_prescreen_oa_retrieval: OpenAlex best_oa_location/locations、Semantic Scholar openAccessPdf（初回照会で429のため打ち切り）、出版社IEEEページの順に公開本文の有無を確認した（本文未読）",
+   "first_checked_at": "2026-12-07T21:32:00+09:00",
+   "last_checked_at": "2026-12-07T21:32:00+09:00",
+   "linked_from": [
+    "worker-worklist-00.json research_audit rank 109"
+   ]
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ICDCSW72724.2026.00013",
+   "identity_tokens": [
+    "DOI:10.1109/ICDCSW72724.2026.00013",
+    "https://doi.org/10.1109/ICDCSW72724.2026.00013"
+   ],
+   "title": "Non-Redundant and Hotness-Aware Caching for Low-Latency Retrieval-Augmented Generation",
+   "reason": "冗長性を排し人気度を意識したキャッシュによる低遅延RAGを題するICDCSW論文で、キャッシュ設計は対象範囲に近い主題だが、一次全文を取得できなかった。OpenAlex best_oa_locationおよびlocationsを確認したがOA本文はなくoa_statusはclosedだった。Semantic Scholar openAccessPdfは照会初回にHTTP 429が返り、その時点でS2経路は打ち切った。出版社（IEEE）ページは購読制で一次全文を取得できなかった。本文未読のため推論システムへの貢献を確定できず、prescreen borderlineとして記録し再試行しない。",
+   "source_url": "https://doi.org/10.1109/ICDCSW72724.2026.00013",
+   "body_check": "research_prescreen_oa_retrieval: OpenAlex best_oa_location/locations、Semantic Scholar openAccessPdf（初回照会で429のため打ち切り）、出版社IEEEページの順に公開本文の有無を確認した（本文未読）",
+   "first_checked_at": "2026-12-07T21:32:00+09:00",
+   "last_checked_at": "2026-12-07T21:32:00+09:00",
+   "linked_from": [
+    "worker-worklist-45.json research_audit rank 109"
+   ]
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/IJCNN69854.2026.11729008",
+   "identity_tokens": [
+    "DOI:10.1109/IJCNN69854.2026.11729008",
+    "https://doi.org/10.1109/IJCNN69854.2026.11729008"
+   ],
+   "title": "Dynamic Semantic Adaptation for Efficient Large Language Model Inference",
+   "reason": "動的意味適応による効率的なLLM推論を題するIJCNN論文だが、機構の具体像を確認できる一次全文を取得できなかった。OpenAlex best_oa_locationおよびlocationsを確認したがOA本文はなくoa_statusはclosedだった。Semantic Scholar openAccessPdfは照会初回にHTTP 429が返り、その時点でS2経路は打ち切った。出版社（IEEE）ページは購読制で一次全文を取得できなかった。本文未読のため推論システムへの貢献を確定できず、prescreen borderlineとして記録し再試行しない。",
+   "source_url": "https://doi.org/10.1109/IJCNN69854.2026.11729008",
+   "body_check": "research_prescreen_oa_retrieval: OpenAlex best_oa_location/locations、Semantic Scholar openAccessPdf（初回照会で429のため打ち切り）、出版社IEEEページの順に公開本文の有無を確認した（本文未読）",
+   "first_checked_at": "2026-12-07T21:32:00+09:00",
+   "last_checked_at": "2026-12-07T21:32:00+09:00",
+   "linked_from": [
+    "worker-worklist-00.json research_audit rank 110"
+   ]
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/IJCNN69854.2026.11729243",
+   "identity_tokens": [
+    "DOI:10.1109/IJCNN69854.2026.11729243",
+    "https://doi.org/10.1109/IJCNN69854.2026.11729243"
+   ],
+   "title": "BiKV: Bi-granularity KV-Cache Optimization with Adjacent-layer Reuse and Modality-Specific Pruning",
+   "reason": "隣接層再利用とモダリティ別枝刈りによる二粒度KVキャッシュ最適化BiKVを題するIJCNN論文で、KVキャッシュは対象範囲の中核主題だが、一次全文を取得できなかった。OpenAlex best_oa_locationおよびlocationsを確認したがOA本文はなくoa_statusはclosedだった。Semantic Scholar openAccessPdfは照会初回にHTTP 429が返り、その時点でS2経路は打ち切った。出版社（IEEE）ページは購読制で一次全文を取得できなかった。本文未読のため推論システムへの貢献を確定できず、prescreen borderlineとして記録し再試行しない。",
+   "source_url": "https://doi.org/10.1109/IJCNN69854.2026.11729243",
+   "body_check": "research_prescreen_oa_retrieval: OpenAlex best_oa_location/locations、Semantic Scholar openAccessPdf（初回照会で429のため打ち切り）、出版社IEEEページの順に公開本文の有無を確認した（本文未読）",
+   "first_checked_at": "2026-12-07T21:32:00+09:00",
+   "last_checked_at": "2026-12-07T21:32:00+09:00",
+   "linked_from": [
+    "worker-worklist-30.json research_audit rank 110"
+   ]
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/IJCNN69854.2026.11729976",
+   "identity_tokens": [
+    "DOI:10.1109/IJCNN69854.2026.11729976",
+    "https://doi.org/10.1109/IJCNN69854.2026.11729976"
+   ],
+   "title": "Light Wings: More Efficient Speculative Decoding Via Linear Attention",
+   "reason": "線形注意による効率的な投機的デコードLight Wingsを題するIJCNN論文で、投機的デコードは対象範囲の中核主題だが、一次全文を取得できなかった。OpenAlex best_oa_locationおよびlocationsを確認したがOA本文はなくoa_statusはclosedだった。Semantic Scholar openAccessPdfは照会初回にHTTP 429が返り、その時点でS2経路は打ち切った。出版社（IEEE）ページは購読制で一次全文を取得できなかった。本文未読のため推論システムへの貢献を確定できず、prescreen borderlineとして記録し再試行しない。",
+   "source_url": "https://doi.org/10.1109/IJCNN69854.2026.11729976",
+   "body_check": "research_prescreen_oa_retrieval: OpenAlex best_oa_location/locations、Semantic Scholar openAccessPdf（初回照会で429のため打ち切り）、出版社IEEEページの順に公開本文の有無を確認した（本文未読）",
+   "first_checked_at": "2026-12-07T21:32:00+09:00",
+   "last_checked_at": "2026-12-07T21:32:00+09:00",
+   "linked_from": [
+    "worker-worklist-45.json research_audit rank 110"
+   ]
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/MIPRO70003.2026.11591742",
+   "identity_tokens": [
+    "DOI:10.1109/MIPRO70003.2026.11591742",
+    "https://doi.org/10.1109/MIPRO70003.2026.11591742"
+   ],
+   "title": "Characterizing Prefill and Decode Regimes for Edge LLM Inference",
+   "reason": "エッジLLM推論のプリフィルとデコードの様相の特性評価を題するMIPRO論文で、推論基盤の計測は対象範囲に含まれる主題だが、一次全文を取得できなかった。OpenAlex best_oa_locationおよびlocationsを確認したがOA本文はなくoa_statusはclosedだった。Semantic Scholar openAccessPdfは照会初回にHTTP 429が返り、その時点でS2経路は打ち切った。出版社（IEEE）ページは購読制で一次全文を取得できなかった。本文未読のため推論システムへの貢献を確定できず、prescreen borderlineとして記録し再試行しない。",
+   "source_url": "https://doi.org/10.1109/MIPRO70003.2026.11591742",
+   "body_check": "research_prescreen_oa_retrieval: OpenAlex best_oa_location/locations、Semantic Scholar openAccessPdf（初回照会で429のため打ち切り）、出版社IEEEページの順に公開本文の有無を確認した（本文未読）",
+   "first_checked_at": "2026-12-07T21:32:00+09:00",
+   "last_checked_at": "2026-12-07T21:32:00+09:00",
+   "linked_from": [
+    "worker-worklist-00.json research_audit rank 112"
+   ]
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ISCAS66217.2026.11562375",
+   "identity_tokens": [
+    "DOI:10.1109/ISCAS66217.2026.11562375",
+    "https://doi.org/10.1109/ISCAS66217.2026.11562375"
+   ],
+   "title": "CIM-Pruner: A Dual-Mode Compute-In-Memory Macro for Efficient VLMs with Intra-Chunk Token Pruning and Merging",
+   "reason": "チャンク内トークン枝刈りと統合を持つVLM向け計算インメモリマクロCIM-Prunerを題するISCAS論文で、推論ハードウェアは対象範囲に近い主題だが、一次全文を取得できなかった。OpenAlex best_oa_locationおよびlocationsを確認したがOA本文はなくoa_statusはclosedだった。Semantic Scholar openAccessPdfは照会初回にHTTP 429が返り、その時点でS2経路は打ち切った。出版社（IEEE）ページは購読制で一次全文を取得できなかった。本文未読のため推論システムへの貢献を確定できず、prescreen borderlineとして記録し再試行しない。",
+   "source_url": "https://doi.org/10.1109/ISCAS66217.2026.11562375",
+   "body_check": "research_prescreen_oa_retrieval: OpenAlex best_oa_location/locations、Semantic Scholar openAccessPdf（初回照会で429のため打ち切り）、出版社IEEEページの順に公開本文の有無を確認した（本文未読）",
+   "first_checked_at": "2026-12-07T21:32:00+09:00",
+   "last_checked_at": "2026-12-07T21:32:00+09:00",
+   "linked_from": [
+    "worker-worklist-30.json research_audit rank 112"
+   ]
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ISCAS66217.2026.11562469",
+   "identity_tokens": [
+    "DOI:10.1109/ISCAS66217.2026.11562469",
+    "https://doi.org/10.1109/ISCAS66217.2026.11562469"
+   ],
+   "title": "Top-V: A Flexible and Programmable Top-K Acceleration Framework Based on the RISC-V ISA",
+   "reason": "RISC-V ISAに基づくTop-K加速フレームワークTop-Vを題するISCAS論文だが、LLM推論への適用の具体像を確認できる一次全文を取得できなかった。OpenAlex best_oa_locationおよびlocationsを確認したがOA本文はなくoa_statusはclosedだった。Semantic Scholar openAccessPdfは照会初回にHTTP 429が返り、その時点でS2経路は打ち切った。出版社（IEEE）ページは購読制で一次全文を取得できなかった。本文未読のため推論システムへの貢献を確定できず、prescreen borderlineとして記録し再試行しない。",
+   "source_url": "https://doi.org/10.1109/ISCAS66217.2026.11562469",
+   "body_check": "research_prescreen_oa_retrieval: OpenAlex best_oa_location/locations、Semantic Scholar openAccessPdf（初回照会で429のため打ち切り）、出版社IEEEページの順に公開本文の有無を確認した（本文未読）",
+   "first_checked_at": "2026-12-07T21:32:00+09:00",
+   "last_checked_at": "2026-12-07T21:32:00+09:00",
+   "linked_from": [
+    "worker-worklist-45.json research_audit rank 112"
+   ]
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ISCAS66217.2026.11562994",
+   "identity_tokens": [
+    "DOI:10.1109/ISCAS66217.2026.11562994",
+    "https://doi.org/10.1109/ISCAS66217.2026.11562994"
+   ],
+   "title": "A Reconfigurable Multi-Precision MAC with Bin-Based FP8 Accumulation for Edge AI",
+   "reason": "ビン方式FP8累算を持つエッジAI向け再構成可能多精度MACを題するISCAS論文だが、LLM推論システムへの接続を確認できる一次全文を取得できなかった。OpenAlex best_oa_locationおよびlocationsを確認したがOA本文はなくoa_statusはclosedだった。Semantic Scholar openAccessPdfは照会初回にHTTP 429が返り、その時点でS2経路は打ち切った。出版社（IEEE）ページは購読制で一次全文を取得できなかった。本文未読のため推論システムへの貢献を確定できず、prescreen borderlineとして記録し再試行しない。",
+   "source_url": "https://doi.org/10.1109/ISCAS66217.2026.11562994",
+   "body_check": "research_prescreen_oa_retrieval: OpenAlex best_oa_location/locations、Semantic Scholar openAccessPdf（初回照会で429のため打ち切り）、出版社IEEEページの順に公開本文の有無を確認した（本文未読）",
+   "first_checked_at": "2026-12-07T21:32:00+09:00",
+   "last_checked_at": "2026-12-07T21:32:00+09:00",
+   "linked_from": [
+    "worker-worklist-00.json research_audit rank 113"
+   ]
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ISCAS66217.2026.11563057",
+   "identity_tokens": [
+    "DOI:10.1109/ISCAS66217.2026.11563057",
+    "https://doi.org/10.1109/ISCAS66217.2026.11563057"
+   ],
+   "title": "3D-TANoC: Thermal-Aware 3D LLM Accelerator with Hierarchical NoC and Operator-Aware Dataflow Mapping Strategy",
+   "reason": "階層型NoCと演算子認識データフロー写像を持つ熱考慮3D LLMアクセラレータ3D-TANoCを題するISCAS論文で、LLM推論ハードウェアは対象範囲の主題だが、一次全文を取得できなかった。OpenAlex best_oa_locationおよびlocationsを確認したがOA本文はなくoa_statusはclosedだった。Semantic Scholar openAccessPdfは照会初回にHTTP 429が返り、その時点でS2経路は打ち切った。出版社（IEEE）ページは購読制で一次全文を取得できなかった。本文未読のため推論システムへの貢献を確定できず、prescreen borderlineとして記録し再試行しない。",
+   "source_url": "https://doi.org/10.1109/ISCAS66217.2026.11563057",
+   "body_check": "research_prescreen_oa_retrieval: OpenAlex best_oa_location/locations、Semantic Scholar openAccessPdf（初回照会で429のため打ち切り）、出版社IEEEページの順に公開本文の有無を確認した（本文未読）",
+   "first_checked_at": "2026-12-07T21:32:00+09:00",
+   "last_checked_at": "2026-12-07T21:32:00+09:00",
+   "linked_from": [
+    "worker-worklist-30.json research_audit rank 113"
+   ]
+  }
+ ]
+}
