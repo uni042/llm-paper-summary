@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-07T03:43:43+00:00",
-  "record_count": 13076,
+  "updated_at": "2026-12-07T03:59:13+00:00",
+  "record_count": 13077,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -212098,6 +212098,19 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Training with Quantization Noise for Extreme Fixed-Point Compression"
+    },
+    "arXiv:2612.02283": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.02283",
+      "identity_tokens": [
+        "arXiv:2612.02283"
+      ],
+      "reason": "Research着手時の一次全文読解で、本論文の中心はKVキャッシュ圧縮そのものの推論システム技術ではなく、凍結したLLM向けに圧縮済みKV接頭辞を生成するエミッタネットワークの学習レシピ（知識保存と指示追従の逐次学習で起きるアンカリング効果／壊滅的忘却と、低重みの再構成目的による保持）と、エージェントのツール呼び出し忠実度を測る新規ベンチマークDomainBenchの設計であると判明した。評価はツール名・引数キー・引数値のF1のみで、遅延・スループット・実メモリ量などの推論システム指標の測定はなく、圧縮率も公称4倍の固定条件である。KV圧縮が題材ではあるが主貢献は学習手法とエージェント評価にあり、推論システムへの直接の技術的貢献が薄いためResearch化せずborderlineとして記録する。",
+      "first_checked_at": "2026-12-07T03:59:11+00:00",
+      "last_checked_at": "2026-12-07T03:59:11+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Anchor: Amortized KV-Cache Compaction for Procedural Skills"
     }
   }
 }
