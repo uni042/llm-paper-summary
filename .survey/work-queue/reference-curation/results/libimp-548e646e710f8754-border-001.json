@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-548e646e710f8754-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2608.17485",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2608.17485",
+    "identity_tokens": [
+      "arXiv:2608.17485"
+    ],
+    "reason": "一次全文を読解した結果、本論文はLLM APIの中継（リレー）経路において、共有される上流クレデンシャルを通じて顧客間のプロンプトキャッシュ分離が崩れる箇所を測定し、抽出可能性と防御契約を論じるセキュリティ測定研究である。プロンプトキャッシュという推論基盤の構成要素を直接扱うものの、貢献は分離の喪失箇所の特定と防御要件であり、キャッシュの効率・スループット・遅延といった推論システムとしての性能機構や改善ではないため、境界としてborderlineに記録する。",
+    "first_checked_at": "2026-12-07T12:41:01+00:00",
+    "last_checked_at": "2026-12-07T12:41:01+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "KeyPooling: Measuring Where LLM API Relay Paths Collapse Prompt Cache Isolation"
+  },
+  "processed_at": "2026-12-07T12:41:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-548e646e710f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

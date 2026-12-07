@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9a8e1fad3e2aa8a2-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.18653/v1/2026.acl-short.74",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.18653/v1/2026.acl-short.74",
+    "identity_tokens": [
+      "DOI:10.18653/v1/2026.acl-short.74",
+      "https://aclanthology.org/2026.acl-short.74/"
+    ],
+    "reason": "全文読解の結果、対象はWMT英独・中英翻訳における語彙制約付き機械翻訳であり、非自己回帰モデルDAT向けの探索デコードLexMAPの提案と、自己回帰ビーム探索との振る舞い比較（MAP劣化、位置バイアス、確率質量の分布）が主題である。評価はBLEU・COMET・MetricX等の翻訳品質が中心で、LLMの推論・サービング・デコード効率への技術的貢献はなく、対象モデルも従来型の翻訳モデルであるため対象外（unrelated）と判定した。",
+    "first_checked_at": "2026-12-07T12:41:02+00:00",
+    "last_checked_at": "2026-12-07T12:41:02+00:00",
+    "linked_from": [
+      "work-20261207-cont1/pool-remaining.json",
+      "worker-worklist research_audit rank 132 (job-research-d859cc9fdeb2a491)"
+    ],
+    "title": "Diving into the Decoding Space of Non-Autoregressive Models via Lexically Constrained Search"
+  },
+  "processed_at": "2026-12-07T12:41:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9a8e1fad3e2a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

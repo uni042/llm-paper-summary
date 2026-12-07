@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e0822e11aa018d6f-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2608.05499",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2608.05499",
+    "identity_tokens": [
+      "arXiv:2608.05499"
+    ],
+    "reason": "一次全文を読解した結果、本論文は構造化枝刈りと混合精度量子化をLLMプランナとプロファイリングで自動化する圧縮フレームワークだが、評価対象はResNet、VGG7、ViT、DeiT、Swin等の画像分類モデル（ImageNet-1kとCIFAR-10）に限られ、言語モデルの圧縮や推論の評価は一切ない。圧縮技術そのものはLLM推論効率化と方法論的に隣接するものの、本サーベイの対象であるLLM推論システムへの直接の実証がないため、境界としてborderlineに記録する。",
+    "first_checked_at": "2026-12-07T12:41:02+00:00",
+    "last_checked_at": "2026-12-07T12:41:02+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "APQF: Agentic Profiling-Guided Structured Pruning and Mixed-Precision Quantization with Adaptive Fine-Tuning"
+  },
+  "processed_at": "2026-12-07T12:41:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e0822e11aa01",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

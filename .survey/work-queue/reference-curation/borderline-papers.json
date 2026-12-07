@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-07T12:39:29+00:00",
-  "record_count": 13156,
+  "updated_at": "2026-12-07T12:41:03+00:00",
+  "record_count": 13166,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -213471,6 +213471,144 @@
       ],
       "borderline_recheck_count": 0,
       "title": "FlashGEMM: Mesh-Aware Efficient GEMM for 3D-Stacked LLM Accelerators"
+    },
+    "arXiv:2608.06033": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.06033",
+      "identity_tokens": [
+        "arXiv:2608.06033"
+      ],
+      "reason": "一次全文を読解した結果、本論文はAIエージェントのワークフローが実行時に明かす依存呼び出しを、ネットワーク上のサービス複製と経路へ割り当てるオンラインのネットワーク制御問題（agentic service graph embedding）を定式化し、将来の呼び出しのために容量を改訂可能な予約で保護する制御器を提案するものである。エージェント実行の資源配分という点では分散推論のスケジューリングに隣接するが、対象資源はネットワーク容量と複製配置であり、GPU上のLLMサービングや推論機構そのものの評価ではないため、境界としてborderlineに記録する。",
+      "first_checked_at": "2026-12-07T12:41:01+00:00",
+      "last_checked_at": "2026-12-07T12:41:01+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "ASGE-RR: Agentic Service Graph Embedding with Revisable Reservations for Dynamic AI-Agent Calls"
+    },
+    "arXiv:2608.17485": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.17485",
+      "identity_tokens": [
+        "arXiv:2608.17485"
+      ],
+      "reason": "一次全文を読解した結果、本論文はLLM APIの中継（リレー）経路において、共有される上流クレデンシャルを通じて顧客間のプロンプトキャッシュ分離が崩れる箇所を測定し、抽出可能性と防御契約を論じるセキュリティ測定研究である。プロンプトキャッシュという推論基盤の構成要素を直接扱うものの、貢献は分離の喪失箇所の特定と防御要件であり、キャッシュの効率・スループット・遅延といった推論システムとしての性能機構や改善ではないため、境界としてborderlineに記録する。",
+      "first_checked_at": "2026-12-07T12:41:01+00:00",
+      "last_checked_at": "2026-12-07T12:41:01+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "KeyPooling: Measuring Where LLM API Relay Paths Collapse Prompt Cache Isolation"
+    },
+    "DOI:10.18653/v1/2026.acl-industry.30": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2026.acl-industry.30",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2026.acl-industry.30",
+        "https://aclanthology.org/2026.acl-industry.30/"
+      ],
+      "reason": "全文読解の結果、主目的はコード生成の正確性（HumanEval・MBPPのPass@1）向上であり、提案の中核は単体テストの実行フィードバックで導くMCTS探索とReflexion型の修復である。推論時計算の条件付き配分（greedyが失敗したときだけ探索を起動し、平均約1.5倍のトークン費用でBest-of-10相当）という推論技術の側面はあるものの、サービング基盤・デコード機構・メモリ管理への技術的貢献はなく、評価も能力ベンチマーク中心で絶対遅延の実測もないため、即Researchの根拠は弱くborderlineとした。",
+      "first_checked_at": "2026-12-07T12:41:01+00:00",
+      "last_checked_at": "2026-12-07T12:41:01+00:00",
+      "linked_from": [
+        "work-20261207-cont1/pool-remaining.json",
+        "worker-worklist research_audit rank 131 (job-research-9f650a686386c58c)"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Reason-Code: Reliable Code Generation via Test-Driven Monte Carlo Tree Search"
+    },
+    "DOI:10.1109/pimrc69400.2026.11711747": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/pimrc69400.2026.11711747",
+      "identity_tokens": [
+        "DOI:10.1109/pimrc69400.2026.11711747"
+      ],
+      "reason": "Mixture-of-Agentsシステムのタスクスケジューリングでジョブ完了時間を最小化するIEEE PIMRC 2026論文だが、一次全文をオープンアクセス経路から取得できなかった。OpenAlexではclosedでOAロケーションがなく、Semantic Scholarは初回アクセスでHTTP 429となり本runの規則により打ち切った。著者リポジトリ等の軽い確認でもdblpの会議目次と著者の出版物ページしか見つからず全文へ到達できなかったため、規則に従い再試行しないprescreen borderlineとして記録する。",
+      "first_checked_at": "2026-12-07T12:41:01+00:00",
+      "last_checked_at": "2026-12-07T12:41:01+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Minimize Job Completion Time via Task Scheduling in Mixture-of-Agents Systems"
+    },
+    "DOI:10.1109/iseda70083.2026.11751399": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iseda70083.2026.11751399",
+      "identity_tokens": [
+        "DOI:10.1109/iseda70083.2026.11751399"
+      ],
+      "reason": "主題はLLM推論向け3D-NANDインメモリコンピューティングであり対象範囲に直接関係するが、一次全文を取得できなかった。OpenAlexではOA状態がclosedでbest_oa_locationがなく、リポジトリ全文もなし（any_repository_has_fulltext=false）、Semantic ScholarでもopenAccessPdfはCLOSED（isOpenAccess=false）であり、正本はIEEE ISEDA 2026の購読制ページである。購読の壁を迂回する手段は使わず、本文取得不可（closed access／OAなし）として既存の微妙リスト経路へ理由付きで記録し、再試行は新しい証拠がある場合のみとする。",
+      "first_checked_at": "2026-12-07T12:41:01+00:00",
+      "last_checked_at": "2026-12-07T12:41:01+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "NICE: 3D-NAND-Based In-Memory-Computing with In-Situ ECC-Protection for Fault-Tolerant and Efficient LLM Inference"
+    },
+    "DOI:10.1109/icetci68937.2026.11610760": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icetci68937.2026.11610760",
+      "identity_tokens": [
+        "DOI:10.1109/icetci68937.2026.11610760"
+      ],
+      "reason": "主題はサービスメッシュとモデルプーリングに基づくLLM高並行推論サービスフレームワークであり対象範囲に直接関係するが、一次全文を取得できなかった。OpenAlexではOA状態がclosedでbest_oa_locationがなく、リポジトリ全文もなし（any_repository_has_fulltext=false）、Semantic ScholarでもopenAccessPdfはCLOSED（isOpenAccess=false）であり、正本はIEEE ICETCI 2026の購読制ページである。購読の壁を迂回する手段は使わず、本文取得不可（closed access／OAなし）として既存の微妙リスト経路へ理由付きで記録し、再試行は新しい証拠がある場合のみとする。",
+      "first_checked_at": "2026-12-07T12:41:02+00:00",
+      "last_checked_at": "2026-12-07T12:41:02+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "A High-Concurrency Inference Service Framework for Large Language Models Based on Service Mesh and Model Pooling"
+    },
+    "arXiv:2608.27244": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.27244",
+      "identity_tokens": [
+        "arXiv:2608.27244"
+      ],
+      "reason": "一次全文を読解した結果、本論文はSQLへLLM呼び出しを組み込む意味的データ処理システム（Snowflake Cortex AISQL）について、メモ化・フィルタ順序付け・カスケードルーティングをオンライン学習で組み合わせる枠組みを提案するもので、主たる貢献はデータベースのクエリ最適化側にある。LLM呼び出し費用の削減という点ではルーティングに隣接するが、提示される11.4倍は独立性仮定の下での解析的な上限であり現実的には約8倍とされる事例検討が中心で、推論サービングやデコード等の推論システム自体の機構・実測ではないため、境界としてborderlineに記録する。",
+      "first_checked_at": "2026-12-07T12:41:02+00:00",
+      "last_checked_at": "2026-12-07T12:41:02+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Compositional Online Learning for Semantic Data Processing Systems"
+    },
+    "DOI:10.1109/icde65706.2026.00285": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icde65706.2026.00285",
+      "identity_tokens": [
+        "DOI:10.1109/icde65706.2026.00285"
+      ],
+      "reason": "主題はDBAPPSecurityに配備されたエッジ・クラウド協調のスロークエリ分析フレームワークであり、LLM推論システムそのものへの技術的貢献はタイトルからは確認できないが、一次全文を取得できなかったため関連性判定を確定できない。OpenAlexではOA状態がclosedでbest_oa_locationがなく、リポジトリ全文もなし（any_repository_has_fulltext=false）、Semantic ScholarでもopenAccessPdfはCLOSED（isOpenAccess=false）であり、正本はIEEE ICDE 2026の購読制ページである。購読の壁を迂回する手段は使わず、本文取得不可（closed access／OAなし）として既存の微妙リスト経路へ理由付きで記録し、再試行は新しい証拠がある場合のみとする。",
+      "first_checked_at": "2026-12-07T12:41:02+00:00",
+      "last_checked_at": "2026-12-07T12:41:02+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "D2SQA: An Edge-Cloud Collaborative Slow Query Analysis Framework Deployed at DBAPPSecurity"
+    },
+    "arXiv:2608.05499": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.05499",
+      "identity_tokens": [
+        "arXiv:2608.05499"
+      ],
+      "reason": "一次全文を読解した結果、本論文は構造化枝刈りと混合精度量子化をLLMプランナとプロファイリングで自動化する圧縮フレームワークだが、評価対象はResNet、VGG7、ViT、DeiT、Swin等の画像分類モデル（ImageNet-1kとCIFAR-10）に限られ、言語モデルの圧縮や推論の評価は一切ない。圧縮技術そのものはLLM推論効率化と方法論的に隣接するものの、本サーベイの対象であるLLM推論システムへの直接の実証がないため、境界としてborderlineに記録する。",
+      "first_checked_at": "2026-12-07T12:41:02+00:00",
+      "last_checked_at": "2026-12-07T12:41:02+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "APQF: Agentic Profiling-Guided Structured Pruning and Mixed-Precision Quantization with Adaptive Fine-Tuning"
+    },
+    "DOI:10.18653/v1/2026.findings-acl.1841": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2026.findings-acl.1841",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2026.findings-acl.1841",
+        "https://aclanthology.org/2026.findings-acl.1841/"
+      ],
+      "reason": "全文読解の結果、提案SEAL-Samplingはサンプリング段階の候補フィルタリング手法だが、目的は推論効率ではなく指示追従の出力品質（AlpacaEval 2.0で+1.8%、IFEvalで+2.2%）であり、むしろトークンあたり最大12msの追加遅延を伴う。ロジットに混在するプロンプト無関係成分を注意ベースの帰属で分離するというデコード機構の知見はあるものの、スループット・メモリ・サービングへの技術的貢献は示されておらず、即Researchの根拠は弱いためborderlineとした。",
+      "first_checked_at": "2026-12-07T12:41:02+00:00",
+      "last_checked_at": "2026-12-07T12:41:02+00:00",
+      "linked_from": [
+        "work-20261207-cont1/pool-remaining.json",
+        "worker-worklist research_audit rank 133 (job-research-3186af4dce339fc5)"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "What Tokens Truly Matter? The Logit Conflation Problem in LLM Sampling"
     }
   }
 }
