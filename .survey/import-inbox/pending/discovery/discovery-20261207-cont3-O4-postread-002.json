@@ -1,0 +1,26 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261207-cont3-O",
+ "reference_main_sha": "b22008b441ce443a9b5b70d4a61c3f879468b196",
+ "record_count": 1,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2601.02144",
+   "identity_tokens": [
+    "arXiv:2601.02144"
+   ],
+   "title": "Routing by Analogy: kNN-Augmented Expert Assignment for Mixture-of-Experts",
+   "reason": "一次全文を読解した結果、本論文はMoEのルーティングを対象とするが、貢献は推論効率ではなく分布シフト下でのエキスパート割当ての精度改善である。参照集合へオフラインで局所最適な割当てを蓄え、推論時にトークンごとにkNN検索して凍結ルータと類似度ベースで混合するkNN-MoEは、OLMoE・GPT-OSS・Qwen3でゼロショット比の精度改善を示す一方、トークンごとの近傍検索という推論時オーバーヘッドを追加し、遅延は参照集合サイズとともに増えることが論文自身のTable 8で示されている。スループット・遅延・メモリのいずれでも推論システムとしての改善はなく、評価はQAベンチマークの精度のみであるため、Research化せずborderlineとして記録する。",
+   "source_url": "https://arxiv.org/abs/2601.02144",
+   "body_check": "research_fulltext_relevance_review: read full HTML text and PDF (method Section 4 memory construction and confidence-aware adaptive mixing, results Section 5.2 accuracy tables for OLMoE/GPT-OSS/Qwen3, discussion Sections 6.2-6.5 including memory construction and inference costs, Appendix C.2 load balancing). The only reported outcome metric is task accuracy; per-token FAISS retrieval adds inference latency that grows with reference-set size (Table 8) and the paper reports no throughput, latency or memory improvement for serving. Routing quality adaptation is MoE-related but the inference-system efficiency contribution is negative-to-absent, hence borderline rather than accept.",
+   "first_checked_at": "2026-12-07T21:42:00+09:00",
+   "last_checked_at": "2026-12-07T21:42:00+09:00",
+   "linked_from": [],
+   "origin": "research_postread_relevance",
+   "worklist_rank": 129
+  }
+ ]
+}

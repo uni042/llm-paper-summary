@@ -1,0 +1,26 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261207-cont3-O",
+ "reference_main_sha": "b22008b441ce443a9b5b70d4a61c3f879468b196",
+ "record_count": 1,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2602.12641",
+   "identity_tokens": [
+    "arXiv:2602.12641"
+   ],
+   "title": "Artic: AI-oriented Real-time Communication for MLLM Video Assistant",
+   "reason": "一次全文を読解した結果、本論文の主貢献はMLLMビデオアシスタント向けリアルタイム通信（RTC）の転送制御であり、提案はMLLMの精度飽和を利用してビットレートを先回りで抑えるReCapABRと、応答に重要な領域へビットレートを配分するZeCoStream、劣化動画理解ベンチマークDeViBenchからなる。実ネットワークトレース上のプロトタイプで精度15.12%改善・遅延135.31ms削減を示すが、これは映像配送と符号化の最適化であり、MLLM自体のサービング・デコード・メモリといった推論システム機構は変更も評価もされていない。本サーベイの中心であるLLM推論システムへの直接の技術的貢献はネットワーク層に留まるため、Research化せずborderlineとして記録する。",
+   "source_url": "https://arxiv.org/abs/2602.12641",
+   "body_check": "research_fulltext_relevance_review: read full HTML text and PDF (abstract, motivation and measurement study Sections 2.1-2.4, ReCapABR Section 4, ZeCoStream Section 5, DeViBench Section 6, evaluation Sections 7.1-7.5). All mechanisms act on video transport/encoding (bitrate capping from accuracy saturation, confidence-based bitrate control, grounding-then-prediction region allocation); the MLLM is a black-box consumer of the stream and no inference serving, decoding, KV-cache or scheduling mechanism is proposed or evaluated. Headline gains (accuracy +15.12%, latency -135.31 ms) are QoE gains of the RTC layer, hence borderline rather than accept.",
+   "first_checked_at": "2026-12-07T21:42:00+09:00",
+   "last_checked_at": "2026-12-07T21:42:00+09:00",
+   "linked_from": [],
+   "origin": "research_postread_relevance",
+   "worklist_rank": 128
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261207-cont3-O",
+ "reference_main_sha": "b22008b441ce443a9b5b70d4a61c3f879468b196",
+ "record_count": 1,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2601.01298",
+   "identity_tokens": [
+    "arXiv:2601.01298"
+   ],
+   "title": "Warp-Cortex: An Asynchronous, Memory-Efficient Architecture for Million-Agent Cognitive Scaling on Consumer Hardware",
+   "reason": "一次全文を読解した結果、本論文は単一モデルインスタンスの重み共有と、KVキャッシュからランドマークだけを残すTopological Synapseで多数のエージェントを同時実行する枠組みを提案するが、推論システムとしての実証が極めて薄い。重み共有は通常の単一インスタンス共有と同等であり、実測はQwen2.5-0.5B-Instructでのエージェント数対VRAM（100エージェントで2.2GB）のみで、ランドマーク圧縮による回答品質の評価はなく、スループットや遅延は「緩やかに劣化する」と述べるだけで数値がない。タイトルの100万エージェントに対しても実測は100、理論容量でも400程度に留まる。機構の新規部分（Validation Gate、Referential Injection）も定量評価されておらず、LLM推論システムへの検証済みの技術的貢献とは言えないため、Research化せずborderlineとして記録する。",
+   "source_url": "https://arxiv.org/abs/2601.01298",
+   "body_check": "research_fulltext_relevance_review: read full HTML text and PDF (architecture Sections 3.1-3.6 River/Stream topology, Prism singleton weight sharing, Topological Synapse landmark selection, Cortex Router, Validation Gate, Referential Injection; implementation Section 4 PyTorch/CUDA streams; evaluation Sections 5.1-5.2). Empirical evidence is limited to VRAM vs agent count for Qwen2.5-0.5B-Instruct on an RTX-class GPU (100 agents, 2.22 GB total); there is no quality evaluation of the 98% context-token reduction, no measured throughput or latency (only a qualitative graceful-degradation claim), and no evaluation of the validation gate threshold or referential injection. Title-scale claim (million agents) is unsupported by the paper's own numbers (100 measured, about 400 theoretical), hence borderline rather than accept.",
+   "first_checked_at": "2026-12-07T21:42:00+09:00",
+   "last_checked_at": "2026-12-07T21:42:00+09:00",
+   "linked_from": [],
+   "origin": "research_postread_relevance",
+   "worklist_rank": 130
+  }
+ ]
+}

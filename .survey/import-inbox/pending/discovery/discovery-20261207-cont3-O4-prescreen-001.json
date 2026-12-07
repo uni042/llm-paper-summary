@@ -1,0 +1,26 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261207-cont3-O",
+ "reference_main_sha": "b22008b441ce443a9b5b70d4a61c3f879468b196",
+ "record_count": 1,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1145/3748173.3779572",
+   "identity_tokens": [
+    "DOI:10.1145/3748173.3779572"
+   ],
+   "title": "FARE: A Fine-grained Pipelined Reconfigurable FlashAttention Kernel",
+   "reason": "主題はFPGA向けFlashAttentionカーネルの細粒度パイプライン化であり対象範囲内だが、一次全文を取得できなかった。OpenAlexではhybrid OA（CC-BY）扱いだがbest_oa_locationはDOIランディングのみでPDF URLはなく、Semantic ScholarのopenAccessPdfもDOI自体を指すだけで実ファイルではなく、出版社ACM Digital Libraryは取得が403で拒否され、著者リポジトリ版やarXiv版もウェブ検索で見つからなかった。全文なしでは品質ゲートを満たすResearchを書けないため、試した経路を明記してborderlineとして記録し、再試行は新しいOA証拠がある場合のみとする。",
+   "source_url": "https://doi.org/10.1145/3748173.3779572",
+   "body_check": "prescreen_oa_unavailable: OpenAlex checked (is_oa true, oa_status hybrid, license cc-by, best_oa_location landing_page_url only, pdf_url null, any_repository_has_fulltext false); Semantic Scholar checked (isOpenAccess true, openAccessPdf url is the DOI itself, status HYBRID, no direct file); publisher ACM DL attempted via curl (PDF and HTML both HTTP 403) and via page fetch (HTTP 403); web search for author-repository or arXiv version returned only OpenAlex/Crossref metadata, no manuscript; fulltext_not_obtained_publisher_blocked",
+   "first_checked_at": "2026-12-07T21:40:00+09:00",
+   "last_checked_at": "2026-12-07T21:40:00+09:00",
+   "linked_from": [],
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 127
+  }
+ ]
+}
