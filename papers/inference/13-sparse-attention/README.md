@@ -23,7 +23,7 @@
 - [11-llm-serving-scheduling-disaggregation](../11-llm-serving-scheduling-disaggregation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（272本）
+## 自動生成の論文一覧（273本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/13-sparse-attention/)
 
@@ -33,7 +33,7 @@
 ### 注目：直近12か月・リポジトリ内で被引用（2026-01〜2026-12）
 
 - **2026-04 · [DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence](2026-2606.19348-deepseek-v4-towards-highly-efficient-million-token-context-intelligence.md)**  
-  実装：[✓](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro/tree/main/inference) ・ リポジトリ内被引用：114  
+  実装：[✓](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro/tree/main/inference) ・ リポジトリ内被引用：116  
   長いコンテキストのデコードでは、各生成トークンが過去の大量のKey/Valueを参照するため、KVのメモリ占有量と注意演算が制約になる。DeepSeek-V4は一様な密注意を用いず、圧縮疎注意（Compressed Sparse 注意機構、CSA）と高圧縮注意（Heavily Compressed 注意機構、HCA）を交互に配置する。
 
 - **2026-02 · [GLM-5: from Vibe Coding to Agentic Engineering](2026-2602.15763-glm-5-from-vibe-coding-to-agentic-engineering.md)**  
@@ -365,6 +365,10 @@
 - **2026-11 · [L2C2: Enhancing Large-scale Chiplets for Agent Long-Context LLM Inference with Sparse and Distributed Attention](2026-2611.33691-l2c2-enhancing-large-scale-chiplets-for-agent-long-context-llm-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   チップレット上の分散スパース注意を、部分プリフィルのSplit-Comm注意と長さ適応の双モード、デコードのトークン交互割当てと動的キャッシュ分散で最適化するL2C2を提案し、シミュレーションで部分プリフィル1.45倍、デコード1.53倍の高速化を示した。
+
+- **2026-11 · [KVSeal: Serving Long-Context LLMs with Losslessly Compressed KV Caches](2026-2611.40469-kvseal-serving-long-context-llms-with-losslessly-compressed-kv-caches.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  BF16指数部の集中を利用したページ局所の可逆圧縮を、常駐KVキャッシュの標準形式にする提供システム。固定長符号＋上限付きエスケープ記録で各ページが独立にビット完全復元でき、生／圧縮ページを混在させたまま融合注意で消費する。物理圧縮約1.3倍、デコード注意最大1.27倍、エンドツーエンド最大1.19倍、最大文脈長24.0〜26.4%増を達成した。
 
 - **2026-11 · [IndexerStage: Staging Indexer-K across Memory Tiers for Sparse-Attention LLM Serving](2026-2611.28625-indexerstage-staging-indexer-k-across-memory-tiers-for-sparse-attention-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -923,11 +927,11 @@
 ### 3年前（2024-01〜2024-12）
 
 - **2024-06 · [Quest: Query-Aware Sparsity for Efficient Long-Context LLM Inference](2024-2406.10774-quest.md)**  
-  実装：[✓](https://github.com/mit-han-lab/Quest) ・ リポジトリ内被引用：386  
+  実装：[✓](https://github.com/mit-han-lab/Quest) ・ リポジトリ内被引用：387  
   KVページのキー最小・最大値と現在クエリから重要度上界を推定し、上位ページだけを読むことで全KVを保持したまま長文脈注意の帯域を削減し最大7.03倍高速化。
 
 - **2024-07 · [MInference 1.0: Accelerating Pre-filling for Long-Context LLMs via Dynamic Sparse Attention](2024-2407.02490-minference.md)**  
-  実装：[✓](https://github.com/microsoft/MInference) ・ リポジトリ内被引用：252  
+  実装：[✓](https://github.com/microsoft/MInference) ・ リポジトリ内被引用：253  
   注意ヘッドを3種の疎パターンへ割り当て、入力ごとの重要位置を動的推定して長文脈プリフィルを専用GPUカーネルで高速化する。
 
 - **2024-09 · [RetrievalAttention: Accelerating Long-Context LLM Inference via Vector Retrieval](2024-2409.10516-retrievalattention-accelerating-long-context-llm-inference-via-vector-re.md)**  

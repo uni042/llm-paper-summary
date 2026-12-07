@@ -23,7 +23,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - [06-moe-quantization-compression](../06-moe-quantization-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（409本）
+## 自動生成の論文一覧（411本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/09-kernel-runtime-compilation/)
 
@@ -52,13 +52,13 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：[✓](https://github.com/camail-official/LinearAttentionPruning) ・ リポジトリ内被引用：6  
   線形注意（linear 注意機構）は、通常のソフトマックス注意と異なり、過去のトークンを固定サイズの行列型状態へ逐次圧縮できる。Gated DeltaNet 1.3Bでは、状態次元を50%削減し回復用微調整を行った場合、WikiText-2困惑度は元モデル16.8に対しDRRQRで16.3、ゼロショット平均精度は59.4から58.0となった。
 
+- **2026-09 · [LeapQuant: Efficient Linear Attention with Accurate Recurrent State Quantization](2026-2609.38166-leapquant-efficient-linear-attention-with-accurate-recurrent-state-quant.md)**  
+  実装：[✓](https://github.com/leapquant/LeapQuant) ・ リポジトリ内被引用：5  
+  線形注意の再帰状態を窓ごとに1回だけ量子化し、外れ値を高精度の補償トークンへ逃がす学習不要の方式で、8ビットでも精度をほぼ保ちながら状態転送を3.4倍減らしデコードを高速化した。
+
 - **2026-05 · [KVBuffer: IO-aware Serving for Linear Attention](2026-2605.19049-kvbuffer-io-aware-serving-for-linear-attention.md)**  
   実装：✓ ・ リポジトリ内被引用：5  
   KVBufferは、線形注意（linear 注意機構）を使う大規模言語モデル（LLM）の推論サービングにおいて、毎トークン更新される大きな内部状態へのメモリアクセスを減らすための機構である。
-
-- **2026-09 · [LeapQuant: Efficient Linear Attention with Accurate Recurrent State Quantization](2026-2609.38166-leapquant-efficient-linear-attention-with-accurate-recurrent-state-quant.md)**  
-  実装：[✓](https://github.com/leapquant/LeapQuant) ・ リポジトリ内被引用：4  
-  線形注意の再帰状態を窓ごとに1回だけ量子化し、外れ値を高精度の補償トークンへ逃がす学習不要の方式で、8ビットでも精度をほぼ保ちながら状態転送を3.4倍減らしデコードを高速化した。
 
 - **2026-06 · [FOCUS: DLLMs Know How to Tame Their Compute Bound](2026-2601.23278-focus-dllms-know-how-to-tame-their-compute-bound.md)**  
   実装：[✓](https://github.com/sands-lab/FOCUS) ・ リポジトリ内被引用：4  
@@ -370,6 +370,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：✓ ・ リポジトリ内被引用：0  
   Gemma 4の全体注意層でキーと値が同じ射影から決まる冗長性を使い、640値の行を二つの重なるビューで既存カーネルに読ませてKVキャッシュを一度だけ保存することで、注意カーネル無改変のまま定常デコードのKVメモリを1.34倍から1.40倍小さくするvLLM試作。
 
+- **2026-11 · [PrefixChain: Compact Prefix Caching for Hybrid LLMs](2026-2611.40264-prefixchain-compact-prefix-caching-for-hybrid-llms.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  ハイブリッドLLMの再帰状態チェックポイントを、ビデオ符号化に倣ったI状態／低ランク残差P状態の閉ループチェーンで31.3〜55.7倍に圧縮する接頭辞キャッシュ基盤。非同期の層グループ符号化、単一融合カーネルでの復元、依存関係付き破棄を備え、同じメモリで最大12.1倍の復帰位置を保持して平均TTFTを最大5.03倍短縮した。
+
 - **2026-11 · [LoRazor: Trimming Adapter Execution for Efficient Multi-LoRA Serving](2026-2611.10049-lorazor-trimming-adapter-execution-for-efficient-multi-lora-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   アダプタは生成の最後まで要らないという観測から、リクエスト単位でアダプタを早期に外す判断と、外した分だけカーネル起動を縮める実行を組み合わせ、精度低下を小さく抑えて最大3.02倍のスループットを得たマルチLoRA提供方式。
@@ -413,6 +417,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-11 · [AscMLA: Unlocking FP4 Efficiency for Long-Context MLA Decoding through Asymmetric Scaling](2026-2611.26106-ascmla-unlocking-fp4-efficiency-for-long-context-mla-decoding-through-as.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   MLAの共有潜在をFP4化するとキー側と値側でブロック・スケールの軸が食い違う問題に対し、符号は1つに共有したまま値側はトークン単位スケールを確率へ畳み込み、キー側は16チャネル単位スケールを後から合わせる非対称スケーリングと、寿命の違う2種のスケールの配送最適化で…
+
+- **2026-11 · [AdaptShift: Reducing GPU Energy in LLM Serving under Changing Loads and Variable Clock Transition Delays](2026-2611.41045-adaptshift-reducing-gpu-energy-in-llm-serving-under-changing-loads-and-v.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  遷移遅延を明示的にモデル化した、イテレーション単位のGPU周波数制御器。カーネル合成型の遅延予測でSLO充足可能な周波数を絞り、実行＋アイドル両方のエネルギーで最適点を選び、下方シフトは持続時間と遷移時間分布から見合う場合だけ実行する。デフォルト比でエネルギー20.0〜40.2%削減、SLO違反率を保ちながら達成した。
 
 - **2026-11 · [A Masked Future Is Not a Hidden Future: Keeping MXFP8 Attention Causal](2026-2611.36044-a-masked-future-is-not-a-hidden-future-keeping-mxfp8-attention-causal.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1029,7 +1037,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 ### 2年前（2025-01〜2025-12）
 
 - **2025-01 · [FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving](2025-2501.01005-flashinfer-attention-engine-serving.md)**  
-  実装：[✓](https://github.com/flashinfer-ai/flashinfer) ・ リポジトリ内被引用：250  
+  実装：[✓](https://github.com/flashinfer-ai/flashinfer) ・ リポジトリ内被引用：252  
   多様なKV配置と注意派生形をブロック疎形式と実行時コンパイルで統一し、可変系列長を固定CTAへ動的に負荷均衡しながらCUDAグラフ互換性も保つ、LLMサービング向け高性能注意エンジン。
 
 - **2025-03 · [POD-Attention: Unlocking Full Prefill-Decode Overlap for Faster LLM Inference](2025-pod-attention.md)**  
@@ -1072,6 +1080,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：[✓](https://github.com/microsoft/tokenweave) ・ リポジトリ内被引用：14  
   GPU実行波を考慮した2分割とAllReduce–RMSNorm融合により、小さなテンソル並列バッチでも通信と計算を重ね、遅延とスループットを改善する。
 
+- **2025-04 · [70% Size, 100% Accuracy: Lossless LLM Compression for Efficient GPU Inference via Dynamic-Length Float (DFloat11)](2025-2504.11651-70-size-100-accuracy-lossless-llm-compression-for-efficient-gpu-inferenc.md)**  
+  実装：[✓](https://github.com/LeanModels/DFloat11) ・ リポジトリ内被引用：14  
+  DFloat11は、大規模言語モデルのBFloat16重みを数値を変えずに圧縮し、推論時にGPU上で必要な部分だけ復号する方式である。Llama 3.1 405Bの重み容量は約811.71GBから551.22GBへ減り、8台の80GB GPUを持つ単一ノードで可逆推論できる。
+
 - **2025-09 · [Towards Robust Agentic CUDA Kernel Benchmarking, Verification, and Optimization](2025-2509.14279-towards-robust-agentic-cuda-kernel-benchmarking-verification-and-optimization.md)**  
   実装：[✓](https://github.com/SakanaAI/robust-kbench) ・ リポジトリ内被引用：13  
   固定入力などを悪用した「高速だが一般化しないCUDA」を弾くrobust-kbenchと、翻訳・LLM検証・進化的最適化を統合したエージェントを提案し、KernelBenchの見かけの平均3.13倍高速化が堅牢化後1.49倍へ下がることを示す。
@@ -1079,10 +1091,6 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2025-09 · [Astra: A Multi-Agent System for GPU Kernel Performance Optimization](2025-2509.07506-astra-a-multi-agent-system-for-gpu-kernel-performance-optimization.md)**  
   実装：[✓](https://github.com/Anjiang-Wei/Astra) ・ リポジトリ内被引用：13  
   高水準PyTorchからCUDAを一から生成するのではなく、SGLangに既に存在する正しいCUDAカーネルを出発点にし、試験・プロファイル・計画・実装を別々の大規模言語モデル（Large Language モデル; LLM）エージェントへ分担する。
-
-- **2025-04 · [70% Size, 100% Accuracy: Lossless LLM Compression for Efficient GPU Inference via Dynamic-Length Float (DFloat11)](2025-2504.11651-70-size-100-accuracy-lossless-llm-compression-for-efficient-gpu-inferenc.md)**  
-  実装：[✓](https://github.com/LeanModels/DFloat11) ・ リポジトリ内被引用：13  
-  DFloat11は、大規模言語モデルのBFloat16重みを数値を変えずに圧縮し、推論時にGPU上で必要な部分だけ復号する方式である。Llama 3.1 405Bの重み容量は約811.71GBから551.22GBへ減り、8台の80GB GPUを持つ単一ノードで可逆推論できる。
 
 - **2025-04 · [Efficient and Adaptable Overlapping for Computation and Communication via Signaling and Reordering](2025-2504.19519-efficient-and-adaptable-overlapping-for-computation-and-communication-vi.md)**  
   実装：[✓](https://github.com/infinigence/FlashOverlap) ・ リポジトリ内被引用：10  
@@ -1573,7 +1581,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 ### 4年前（2023-01〜2023-12）
 
 - **2023-07 · [FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning](2023-2307.08691-flashattention-2.md)**  
-  実装：[✓](https://github.com/Dao-AILab/flash-attention) ・ リポジトリ内被引用：723  
+  実装：[✓](https://github.com/Dao-AILab/flash-attention) ・ リポジトリ内被引用：724  
   初代FlashAttentionのオンライン・ソフトマックスとタイル分割を保ちつつ、行列積以外の演算とブロック・ワープ間の仕事分割を再設計し、A100で理論演算性能の最大73%と初代比約2倍の高速化を達成する。
 
 - **2023-10 · [Deja Vu: Contextual Sparsity for Efficient LLMs at Inference Time](2023-2310.17157-deja-vu-contextual-sparsity-for-efficient-llms-at-inference-time.md)**  

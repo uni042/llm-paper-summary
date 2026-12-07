@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "cd1e8c8a2510a1c3196ae9d5de2abc3e896a5f9c",
+  "base_commit": "4dbad7258b26959dd1a6b2ffd5cf34cc5a66fba9",
   "last_full_scan_at": "2026-12-03T22:40:09+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -273,6 +273,7 @@
     "2024-2407.04147-an-adaptive-language-agnostic-pruning-method-for-greener-language-models-for-code.json",
     "2024-2407.11717-turbo-informativity-driven-acceleration-plug-in-for-vision-language-large-models.json",
     "2024-2407.12070-co-designing-binarized-transformer-and-hardware-accelerator-for-efficient-end-to-end-edge-deployment.json",
+    "2024-2407.14843-a-tale-of-two-scales-reconciling-horizontal-and-vertical-scaling-for-inference-serving-systems.json",
     "2024-2407.15131-token-picker-accelerating-attention-in-text-generation-with-minimized-memory-transfer-via-probability-estimation.json",
     "2024-2407.19775-model-agnostic-hybrid-sharding-for-heterogeneous-distributed-inference.json",
     "2024-2407.19947-inference-acceleration-for-large-language-models-using-stairs-assisted-greedy-generation.json",
@@ -760,6 +761,7 @@
     "2026-0ef8e5385098-reasoning-aware-error-bounded-kv-cache-compression-and-sparse-attention-for-long-context-llms.json",
     "2026-14c95b8b5d41-perplexity-spectrum-calibration-for-post-training-pruning-of-large-language-models.json",
     "2026-14ed0b92764b-a-survey-on-edge-multimodal-large-models-compression-inference-acceleration-and-applications.json",
+    "2026-1796cc5d3189-component-aware-self-speculative-decoding-in-hybrid-language-models.json",
     "2026-1b586a81703a-myopia-rectification-kv-cache-pruning-for-mllms-via-dynamic-attention-subsidy-and-token-reclamation.json",
     "2026-1b6cd9d3f031-benchmarking-large-language-model-inference-on-limited-resource-edge-systems.json",
     "2026-1f137626e007-orca-an-efficient-computing-architecture-for-fault-tolerant-large-language-model-inference-via-outlier-aware-recalculati.json",
@@ -2362,14 +2364,24 @@
     "2026-2611.37561-dmtp-a-better-first-token-for-block-drafting-via-mtp.json",
     "2026-2611.37708-servecast-predicting-llm-serving-throughput-and-latency-across-models-from-microbenchmarks.json",
     "2026-2611.37738-scaling-engram-inference-with-tiered-cxl-memory-and-cross-block-execution.json",
+    "2026-2611.40264-prefixchain-compact-prefix-caching-for-hybrid-llms.json",
     "2026-2611.40301-recue-hidden-state-recycling-for-vision-language-speculative-decoding.json",
+    "2026-2611.40457-tamer-taming-write-amplification-and-wear-to-extend-high-bandwidth-flash-lifetime-for-llm-serving.json",
+    "2026-2611.40469-kvseal-serving-long-context-llms-with-losslessly-compressed-kv-caches.json",
     "2026-2611.40486-a-shared-future-attention-direction-in-key-space-for-kv-cache-eviction.json",
+    "2026-2611.40538-let2gain-efficient-llm-inference-on-2.5d-chiplet-architecture-using-2t-gain-cell-memory.json",
     "2026-2611.40668-activation-aware-balancing-of-fused-cpu-and-gpu-expert-execution-for-off.json",
     "2026-2611.40808-cascade-cost-aware-chbm-array-accelerator-for-llm-decoding.json",
+    "2026-2611.41045-adaptshift-reducing-gpu-energy-in-llm-serving-under-changing-loads-and-variable-clock-transition-delays.json",
     "2026-2611.41720-fast-to-start-slow-to-finish-revisiting-position-independent-caching-for-reasoning-models.json",
     "2026-2612.00644-specrouter-reusable-payoff-prediction-for-cost-aware-speculative-decoding.json",
+    "2026-2612.00844-standin-restoring-position-and-attention-mass-in-training-free-visual-token-pruning.json",
+    "2026-2612.00989-speculative-loop-an-empirical-analysis-of-draft-depth-for-loop-transformers.json",
     "2026-2612.01105-car-kv-conditional-visual-kv-incremental-delivery-for-disaggregated-edge-vlm-serving.json",
+    "2026-2612.01154-adaptive-token-selection-via-dynamic-routing-tree-for-video-large-language-models.json",
+    "2026-2612.01233-attnex-sparse-attention-indexing-with-per-layer-head-allocation-and-streaming-top-k.json",
     "2026-2612.01288-carve-efficient-cache-fused-rag-with-task-aware-recomputation-and-kv-scaling.json",
+    "2026-2612.01389-less-random-more-incoherent-greedy-hadamard-alignment-for-llm-quantization.json",
     "2026-2612.01605-prompt-based-speculative-decoding-for-grammatical-error-correction.json",
     "2026-2612.01782-alignkv-exact-evidence-recovery-via-future-use-distillation-and-block-aligned-kv-selection.json",
     "2026-2612.01823-dual-band-attention-efficient-llm-inference-with-lightweight-block-sparsity-estimation.json",
@@ -2385,10 +2397,16 @@
     "2026-2612.03576-far-not-just-long-what-limits-long-context-speculative-decoding.json",
     "2026-2612.04275-who-should-share-a-scale-correction-aware-token-regrouping-for-multimodal-kv-cache-quantization.json",
     "2026-2612.04294-cadence-regulating-the-speculation-externality-in-llm-serving.json",
+    "2026-2612.04321-unwrite-deleting-records-from-linear-attention-memory-without-replay.json",
+    "2026-2612.04363-lightning-context-parallel.json",
     "2026-2612.04814-dstreamer-acceptance-aligned-diffusion-streaming-for-high-throughput-serving-and-online-rlvr.json",
+    "2026-2612.04869-the-budget-decides-the-drafter-cross-entropy-rates-for-speculative-decoding.json",
+    "2026-2612.05048-native-draft-architectures-for-speculative-decoding-in-the-coding-era.json",
     "2026-2612.05145-xinfer-elastic-parallelism-and-load-balancing-for-long-tail-offline-llm-inference.json",
     "2026-2612.05252-curvek-throughput-curve-estimation-for-batched-speculative-decoding.json",
+    "2026-2612.05370-layer-first-prefix-kv-cache-loading-for-low-latency-inference-on-huawei-cloudmatrix.json",
     "2026-2612.05420-toward-an-adaptive-optimizer-for-generative-inference-with-large-language-models.json",
+    "2026-2612.05572-loon-efficient-self-speculative-decoding-for-looped-language-models-on-mobile-npus.json",
     "2026-2612.05672-beyond-the-drafting-boundary-bi-grained-self-speculative-decoding-via-verifier-aligned-draft-subnets.json",
     "2026-2612.05714-optimizing-llm-inference-on-heterogeneous-edge-socs-with-operator-level-controls.json",
     "2026-2612.05716-siblingattention-efficient-prefill-decode-attention-parallelism-via-tensor-vector-specialization.json",
@@ -2436,6 +2454,7 @@
     "2026-a2b6831ca639-gcpt-gradient-aware-clustering-method-for-efficient-post-training-quantization-in-large-neural-networks.json",
     "2026-acb7a0c83c9d-efficient-low-precision-gemm-on-ascend-npu-hgemm-s-synergy-of-pipeline-scheduling-tiling-and-memory-optimization.json",
     "2026-b05762d80b35-gradient-enhancement-task-aware-post-training-quantization.json",
+    "2026-b23c92ad0cfd-sieveserve-adaptive-visual-token-pruning-for-reliable-and-efficient-multimodal-llm-inference.json",
     "2026-b998fcf375b2-ojbkq-objective-joint-babai-klein-based-quantization.json",
     "2026-be7fa99be335-interaction-effects-in-hybrid-compression-of-small-language-models.json",
     "2026-c303fad14871-latentllm-activation-aware-transform-to-multi-head-latent-attention.json",
@@ -2445,6 +2464,7 @@
     "2026-ca88519757de-coral-co-evolutionary-optimization-of-routing-and-adaptive-prompts-for-cost-efficient-llm-deployment.json",
     "2026-component-aware-self-speculative-decoding-for-hybrid-language-models.json",
     "2026-component-aware-self-speculative-decoding-hybrid-language-models.json",
+    "2026-d025f632227b-bridging-cpu-and-gpu-autoscaling-for-cost-efficient-inference-serving.json",
     "2026-dda87ed1e7bb-hardwired-neuron-language-processing-units-as-general-purpose-cognitive-substrates.json",
     "2026-de7f1d0908f4-o-p-s-erve-opportunistic-llm-inference-over-fragmented-gpu-capacity-in-hpc-systems.json",
     "2026-e6f6b46aa46d-conformal-llm-routing-with-distribution-free-safety-guarantees.json",
@@ -29811,10 +29831,10 @@
     },
     "DOI:10.1016/j.compeleceng.2026.111505": {
       "order": [
-        "2026-11-30T08:40:07+00:00",
-        "2026-component-aware-self-speculative-decoding-hybrid-language-models.json"
+        "2026-12-07T04:19:01+00:00",
+        "2026-1796cc5d3189-component-aware-self-speculative-decoding-in-hybrid-language-models.json"
       ],
-      "status": "already_represented",
+      "status": "imported",
       "result": null,
       "return_count": 2
     },
@@ -62006,6 +62026,177 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2407.14843": {
+      "order": [
+        "2026-12-07T04:18:56+00:00",
+        "2024-2407.14843-a-tale-of-two-scales-reconciling-horizontal-and-vertical-scaling-for-inference-serving-systems.json"
+      ],
+      "status": "already_represented",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.40264": {
+      "order": [
+        "2026-12-07T04:19:03+00:00",
+        "2026-2611.40264-prefixchain-compact-prefix-caching-for-hybrid-llms.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.40457": {
+      "order": [
+        "2026-12-07T04:19:05+00:00",
+        "2026-2611.40457-tamer-taming-write-amplification-and-wear-to-extend-high-bandwidth-flash-lifetime-for-llm-serving.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.40469": {
+      "order": [
+        "2026-12-07T04:19:08+00:00",
+        "2026-2611.40469-kvseal-serving-long-context-llms-with-losslessly-compressed-kv-caches.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.40538": {
+      "order": [
+        "2026-12-07T04:19:10+00:00",
+        "2026-2611.40538-let2gain-efficient-llm-inference-on-2.5d-chiplet-architecture-using-2t-gain-cell-memory.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.41045": {
+      "order": [
+        "2026-12-07T04:19:13+00:00",
+        "2026-2611.41045-adaptshift-reducing-gpu-energy-in-llm-serving-under-changing-loads-and-variable-clock-transition-delays.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.00844": {
+      "order": [
+        "2026-12-07T04:19:18+00:00",
+        "2026-2612.00844-standin-restoring-position-and-attention-mass-in-training-free-visual-token-pruning.json"
+      ],
+      "status": "already_represented",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.00989": {
+      "order": [
+        "2026-12-07T04:19:22+00:00",
+        "2026-2612.00989-speculative-loop-an-empirical-analysis-of-draft-depth-for-loop-transformers.json"
+      ],
+      "status": "already_represented",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.01154": {
+      "order": [
+        "2026-12-07T04:19:27+00:00",
+        "2026-2612.01154-adaptive-token-selection-via-dynamic-routing-tree-for-video-large-language-models.json"
+      ],
+      "status": "already_represented",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.01233": {
+      "order": [
+        "2026-12-07T04:19:32+00:00",
+        "2026-2612.01233-attnex-sparse-attention-indexing-with-per-layer-head-allocation-and-streaming-top-k.json"
+      ],
+      "status": "already_represented",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.01389": {
+      "order": [
+        "2026-12-07T04:19:37+00:00",
+        "2026-2612.01389-less-random-more-incoherent-greedy-hadamard-alignment-for-llm-quantization.json"
+      ],
+      "status": "already_represented",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.04321": {
+      "order": [
+        "2026-12-07T04:19:41+00:00",
+        "2026-2612.04321-unwrite-deleting-records-from-linear-attention-memory-without-replay.json"
+      ],
+      "status": "already_represented",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.04363": {
+      "order": [
+        "2026-12-07T04:19:46+00:00",
+        "2026-2612.04363-lightning-context-parallel.json"
+      ],
+      "status": "already_represented",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.04869": {
+      "order": [
+        "2026-12-07T04:19:51+00:00",
+        "2026-2612.04869-the-budget-decides-the-drafter-cross-entropy-rates-for-speculative-decoding.json"
+      ],
+      "status": "already_represented",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.05048": {
+      "order": [
+        "2026-12-07T04:19:56+00:00",
+        "2026-2612.05048-native-draft-architectures-for-speculative-decoding-in-the-coding-era.json"
+      ],
+      "status": "already_represented",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.05370": {
+      "order": [
+        "2026-12-07T04:20:00+00:00",
+        "2026-2612.05370-layer-first-prefix-kv-cache-loading-for-low-latency-inference-on-huawei-cloudmatrix.json"
+      ],
+      "status": "already_represented",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.05572": {
+      "order": [
+        "2026-12-07T04:20:05+00:00",
+        "2026-2612.05572-loon-efficient-self-speculative-decoding-for-looped-language-models-on-mobile-npus.json"
+      ],
+      "status": "already_represented",
+      "result": null,
+      "return_count": 0
+    },
+    "DOI:10.18653/2026.emnlp-main.648": {
+      "order": [
+        "2026-12-07T04:20:08+00:00",
+        "2026-b23c92ad0cfd-sieveserve-adaptive-visual-token-pruning-for-reliable-and-efficient-multimodal-llm-inference.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "DOI:10.1145/3805621.3807643": {
+      "order": [
+        "2026-12-07T04:20:10+00:00",
+        "2026-d025f632227b-bridging-cpu-and-gpu-autoscaling-for-cost-efficient-inference-serving.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -77703,6 +77894,30 @@
     "doi:10.3390/fi18020088": [
       "papers/inference/15-inference-simulation-emulation/2026-4649933e480b-sparta-sparse-parallel-architecture-for-real-time-threat-analysis-for-li.md",
       "papers/inference/15-inference-simulation-emulation/2026-4649933e480b-sparta-sparse-parallel-architecture-for-real-time-threat-analysis-for-li.md"
+    ],
+    "doi:10.1016/j.compeleceng.2026.111505": [
+      "papers/inference/05-speculative-decoding-moe/2026-2605.01106-component-aware-self-speculative-decoding-in-hybrid-language-models.md"
+    ],
+    "arxiv:2611.40264": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2611.40264-prefixchain-compact-prefix-caching-for-hybrid-llms.md"
+    ],
+    "arxiv:2611.40457": [
+      "papers/inference/15-inference-simulation-emulation/2026-2611.40457-tamer-taming-write-amplification-and-wear-to-extend-high-bandwidth-flash.md"
+    ],
+    "arxiv:2611.40469": [
+      "papers/inference/13-sparse-attention/2026-2611.40469-kvseal-serving-long-context-llms-with-losslessly-compressed-kv-caches.md"
+    ],
+    "arxiv:2611.40538": [
+      "papers/inference/99-other-inference-systems/2026-2611.40538-let2gain-efficient-llm-inference-on-2-5d-chiplet-architecture-using-2t-g.md"
+    ],
+    "arxiv:2611.41045": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2611.41045-adaptshift-reducing-gpu-energy-in-llm-serving-under-changing-loads-and-v.md"
+    ],
+    "doi:10.18653/2026.emnlp-main.648": [
+      "papers/inference/19-inference-evaluation-benchmarking/2026-b23c92ad0cfd-sieveserve-adaptive-visual-token-pruning-for-reliable-and-efficient-mult.md"
+    ],
+    "doi:10.1145/3805621.3807643": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-d025f632227b-bridging-cpu-and-gpu-autoscaling-for-cost-efficient-inference-serving.md"
     ]
   }
 }

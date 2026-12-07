@@ -44,6 +44,8 @@ references:
 references_checked_at: '2026-12-07'
 references_source: primary-reference-section
 references_total: 33
+last_audited: null
+audit_version: 0
 ---
 
 # CPUとGPUのオートスケーリングを橋渡しする費用効率の良い推論サービング（VCG）
