@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-084c7710faa18fb2-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/ihmsc70922.2026.00019",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/ihmsc70922.2026.00019",
+    "identity_tokens": [
+      "DOI:10.1109/ihmsc70922.2026.00019"
+    ],
+    "reason": "一次abstractでは、視覚トークンとテキストトークンで統計的性質が異なる点に着目し、モダリティごとにビット配分を変える不均一なKVキャッシュ量子化（視覚3K+2V・テキスト4K+4V、平均3.10ビット）で一様4K+4Vとの精度差の約58%を回復するとされ、対象範囲（VLMのKVキャッシュ量子化）に直接該当する。しかし一次全文が取得できず、機構の詳細・評価条件・再現可能性を確認できないためResearch化の根拠が不足する。本文取得を再試行しないprescreen記録としてborderlineに分類する。",
+    "first_checked_at": "2026-12-07T12:46:11+00:00",
+    "last_checked_at": "2026-12-07T12:46:11+00:00",
+    "linked_from": [
+      "worker-worklist research_audit (pool-remaining idx 248)"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Modal-Aware Heterogeneous KV Cache Quantization for Vision-Language Models"
+  },
+  "processed_at": "2026-12-07T12:46:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-084c7710faa1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

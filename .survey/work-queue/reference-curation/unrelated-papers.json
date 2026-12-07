@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-12-07T12:41:03+00:00",
-  "record_count": 26843,
+  "updated_at": "2026-12-07T12:46:14+00:00",
+  "record_count": 26844,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -414715,6 +414715,20 @@
         "worker-worklist research_audit rank 132 (job-research-d859cc9fdeb2a491)"
       ],
       "title": "Diving into the Decoding Space of Non-Autoregressive Models via Lexically Constrained Search"
+    },
+    "arXiv:2608.02378": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.02378",
+      "identity_tokens": [
+        "arXiv:2608.02378"
+      ],
+      "reason": "一次全文を読解した結果、本論文は完全準同型暗号によるプライベート推論を、公開エンコーダを平文でオフロードし小さな私有予測器だけを暗号化評価する分割で高速化する研究だが、対象はResNet系バックボーンによる画像分類（一般画像・医用画像）と音声タスクの分類サービスであり、言語モデル・LLM推論・トークン処理は一切登場しない。評価も推論0.4〜2.2秒・通信量最大10.8MBという分類タスク上の数値で、LLM推論システムへの直接の技術的貢献は確認できないため、対象範囲外としてunrelatedに分類する。",
+      "first_checked_at": "2026-12-07T12:46:13+00:00",
+      "last_checked_at": "2026-12-07T12:46:13+00:00",
+      "linked_from": [
+        "worker-worklist research_audit (pool-remaining idx 246)"
+      ],
+      "title": "Gecko: Fast Private Inference via Secure Public Encoder Offloading"
     }
   }
 }

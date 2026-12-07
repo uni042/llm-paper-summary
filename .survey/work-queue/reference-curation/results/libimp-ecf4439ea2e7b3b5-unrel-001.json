@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ecf4439ea2e7b3b5-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2608.02378",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2608.02378",
+    "identity_tokens": [
+      "arXiv:2608.02378"
+    ],
+    "reason": "一次全文を読解した結果、本論文は完全準同型暗号によるプライベート推論を、公開エンコーダを平文でオフロードし小さな私有予測器だけを暗号化評価する分割で高速化する研究だが、対象はResNet系バックボーンによる画像分類（一般画像・医用画像）と音声タスクの分類サービスであり、言語モデル・LLM推論・トークン処理は一切登場しない。評価も推論0.4〜2.2秒・通信量最大10.8MBという分類タスク上の数値で、LLM推論システムへの直接の技術的貢献は確認できないため、対象範囲外としてunrelatedに分類する。",
+    "first_checked_at": "2026-12-07T12:46:13+00:00",
+    "last_checked_at": "2026-12-07T12:46:13+00:00",
+    "linked_from": [
+      "worker-worklist research_audit (pool-remaining idx 246)"
+    ],
+    "title": "Gecko: Fast Private Inference via Secure Public Encoder Offloading"
+  },
+  "processed_at": "2026-12-07T12:46:14+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ecf4439ea2e7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

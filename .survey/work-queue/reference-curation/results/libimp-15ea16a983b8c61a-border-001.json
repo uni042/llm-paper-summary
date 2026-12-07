@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-15ea16a983b8c61a-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2608.04618",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2608.04618",
+    "identity_tokens": [
+      "arXiv:2608.04618"
+    ],
+    "reason": "一次全文（PDF変換テキスト）を読解した結果、本論文の主貢献は異種言語モデルのアンサンブルにおける「回答の置き換え権限」を、アンカー回答への2つの信頼サンプルの一致というラベルなしイベントでゲートする決定規則と、その精度差を被覆率と保護部分集合上の優位へ厳密に分解する恒等式の理論であり、評価もLiveCodeBench-v6とGPQA-Diamondの正答率が中心である。推論コストは呼び出し回数（期待値8−5q回）の会計にとどまり、著者自身がトークン優位の主張を明示的に避けており、レイテンシ・スループット・サービング機構の実装や測定はない。推論時の多モデル協調という接点はあるが、LLM推論システムへの技術的貢献が薄い境界例のためResearch化せずborderlineとして記録する。",
+    "first_checked_at": "2026-12-07T12:46:12+00:00",
+    "last_checked_at": "2026-12-07T12:46:12+00:00",
+    "linked_from": [
+      "worker-worklist research_audit (pool-remaining idx 244)"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Agreement Before Diversity: Verification-First Complementarity for Heterogeneous Language-Model Coordination"
+  },
+  "processed_at": "2026-12-07T12:46:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-15ea16a983b8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6a455d2c884c2103-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/tpami.2026.3717905",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/tpami.2026.3717905",
+    "identity_tokens": [
+      "DOI:10.1109/tpami.2026.3717905"
+    ],
+    "reason": "一次abstractでは、1ビットLLMの活性化外れ値に対し、量子化とスパース化を組み合わせたBitNet v2 a4.8と、オンラインHadamard変換で活性化分布を整えるH-BitLinearによる全面4ビット活性化のBitNet v2を提示し、対象範囲（低ビット量子化・推論向け圧縮）に直接該当する。しかし一次全文が取得できず、さらにarXiv版は副題も構成も異なる（a4.8とv2を統合したジャーナル拡張版と同一とは確認できない）ため、arXiv全文でのResearch化は行わず、本文取得を再試行しないprescreen記録としてborderlineに分類する。",
+    "first_checked_at": "2026-12-07T12:46:12+00:00",
+    "last_checked_at": "2026-12-07T12:46:12+00:00",
+    "linked_from": [
+      "worker-worklist research_audit (pool-remaining idx 251)"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "BitNet v2: Low-Bit and Sparsified Activations for 1-Bit Large Language Models"
+  },
+  "processed_at": "2026-12-07T12:46:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6a455d2c884c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
