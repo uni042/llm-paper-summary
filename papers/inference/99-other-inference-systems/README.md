@@ -392,6 +392,10 @@
   実装：✓ ・ リポジトリ内被引用：1  
   拡散言語モデルで、未来文脈の有無による予測の乖離を自己完結性として測り、意味的に完結した位置で可変長にブロックを確定する方式と訓練の整合で、土台モデルを最大10.36ポイント改善した。
 
+- **2026-04 · [When More Thinking Hurts: Overthinking in LLM Test-Time Compute Scaling](2026-2604.10739-when-more-thinking-hurts-overthinking-in-llm-test-time-compute-scaling.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  テスト時計算の限界効用が逓減し、長く考えすぎると正解を捨てる過剰思考が起きることを反転イベントの追跡で測り、難易度ごとに最適な思考長が違うことと、早期停止で計算を約4割節約しながら精度をほぼ保てることを示した計測研究。
+
 - **2026-04 · [Tandem: Riding Together with Large and Small Language Models for Efficient Reasoning](2026-2604.23623-tandem-riding-together-with-large-and-small-language-models-for-efficien.md)**  
   実装：[✓](https://github.com/Applied-Machine-Learning-Lab/ACL2026_Tandem) ・ リポジトリ内被引用：1  
   Tandemは、推論型大規模言語モデルが難問を解く際に生成する長い思考列を、より安価な小型言語モデルへ部分的に委ねる協調推論方式である。
@@ -1678,10 +1682,6 @@
   実装：[✓](https://github.com/yhkalayci/efficient_query) ・ リポジトリ内被引用：0  
   生成・順位付け・検証の推論時探索を能動探索として定式化し、生成と検証の規模を殻ごとに倍増させて問題ごとに適応する方針が、報酬の単調性の下で分布を知る最適の定数倍の費用に収まることを示し、数学とコード生成で固定方針より大幅に安く成功率100%を達成した。
 
-- **2026-04 · [When More Thinking Hurts: Overthinking in LLM Test-Time Compute Scaling](2026-2604.10739-when-more-thinking-hurts-overthinking-in-llm-test-time-compute-scaling.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  テスト時計算の限界効用が逓減し、長く考えすぎると正解を捨てる過剰思考が起きることを反転イベントの追跡で測り、難易度ごとに最適な思考長が違うことと、早期停止で計算を約4割節約しながら精度をほぼ保てることを示した計測研究。
-
 - **2026-04 · [VisPCO: Visual Token Pruning Configuration Optimization via Budget-Aware Pareto-Frontier Learning for Vision-Language Models](2026-2604.15188-vispco-visual-token-pruning-configuration-optimization-via-budget-aware-.md)**  
   実装：[✓](https://github.com/JHW5981/VisPCO) ・ リポジトリ内被引用：0  
   視覚トークン枝刈りの層ごとの比率設定を予算つきのパレート最適化として勾配で自動探索する枠組みで、予算半分の条件で無作為設定の平均から平均成績を約八ポイント回復し、経験的な最適曲線へほぼ一致する設定を約一時間で得たと報告した。
@@ -2708,6 +2708,10 @@
   実装：[✓](https://github.com/vectozavr/thanos) ・ リポジトリ内被引用：1  
   Thanosは、大規模言語モデル（LLM）の学習済み重みを、少数の校正データだけで剪定するpost-学習 枝刈り手法である。原著Table 2では、LLaMA-3 8Bを30%構造化剪定したWikiText-2困惑度（PPL）がSparseGPTの82.19、Thanos（外れ値行保護α=0.1）の36.61となる。
 
+- **2025-04 · [LVLM_CSP: Accelerating Large Vision Language Models via Clustering, Scattering, and Pruning for Reasoning Segmentation](2025-2504.10854-lvlm-csp-accelerating-large-vision-language-models-via-clustering-scatte.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  推論セグメンテーション向けに、代表トークンでの粗推論→全トークンの再投入→[SEG]注意での大胆な枝刈りという学習不要の3段階で画像トークンを間引き、計算量65パーセント削減と精度実質維持を両立した手法。
+
 - **2025-04 · [Empower Vision Applications with LoRA LMM](2025-2411.00915-empower-vision-applications-with-lora-lmm.md)**  
   実装：[✓](https://github.com/mi150/VaLoRA) ・ リポジトリ内被引用：1  
   オンラインでは入力形状に合うタイル構成を事前探索したATMMカーネルを使い、LoRAを基盤重みへ統合するモード、統合しないモード、両者を混ぜるdeLoRAモードを負荷に応じて選ぶ。
@@ -3256,10 +3260,6 @@
   実装：[✓](https://github.com/LeiLiLab/OSCA) ・ リポジトリ内被引用：0  
   サンプル計算量を生成設定間で混ぜて配る混合配分を学習するOSCA。純粋配分の最適値をも上回り、コード生成で128倍、推論課題で25倍少ない計算で同等精度を達成し、エージェント課題にも効く。
 
-- **2025-04 · [LVLM_CSP: Accelerating Large Vision Language Models via Clustering, Scattering, and Pruning for Reasoning Segmentation](2025-2504.10854-lvlm-csp-accelerating-large-vision-language-models-via-clustering-scatte.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  推論セグメンテーション向けに、代表トークンでの粗推論→全トークンの再投入→[SEG]注意での大胆な枝刈りという学習不要の3段階で画像トークンを間引き、計算量65パーセント削減と精度実質維持を両立した手法。
-
 - **2025-04 · [HERA: Hybrid Edge-cloud Resource Allocation for Cost-Efficient AI Agents](2025-2504.00434-hera-hybrid-edge-cloud-resource-allocation-for-cost-efficient-ai-agents.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   エージェントのサブタスク連鎖では振り分けが後続へ波及することに着目し、類似度予測・S-L距離・収束検出・サブタスク分解を階層化した振り分けで、サブタスクの約46パーセントをローカル小モデルへ逃がしてクラウド費用を19〜30パーセント削減する。
@@ -3387,7 +3387,7 @@
   Moshiは、音声認識、テキストLLM、音声合成を順番に実行する音声対話システムを、入力音声を聞きながら出力音声を生成する全二重の音声言語モデルへ置き換える研究である。音声質問応答の零例評価では、MoshiがWeb Questions 26.6%、LLaMA Questions 62.3%、音声版TriviaQA 22.8%の正答率を示した。
 
 - **2024-11 · [XGrammar: Flexible and Efficient Structured Generation Engine for Large Language Models](2024-2411.15100-xgrammar-flexible-and-efficient-structured-generation-engine-for-large-l.md)**  
-  実装：[✓](https://github.com/mlc-ai/xgrammar) ・ リポジトリ内被引用：18  
+  実装：[✓](https://github.com/mlc-ai/xgrammar) ・ リポジトリ内被引用：19  
   構造化生成の文法チェックを高速化するため、語彙を事前検査できるトークンと実行時検査が必要なトークンに分け、前者はマスクをキャッシュし、後者は永続スタックで処理し、文法計算をGPU推論と重ねるエンジン。既存ライブラリより最大で100倍以上速く、サービング全体ではほぼゼロの追加コストになった。
 
 - **2024-04 · [LongVLM: Efficient Long Video Understanding via Large Language Models](2024-2404.03384-longvlm-efficient-long-video-understanding-via-large-language-models.md)**  
@@ -3415,7 +3415,7 @@
   従来のカスケード方式では、音声認識が入力を文字起こしし、その文字列を大規模言語モデルへ渡し、生成されたテキストを音声合成器へ送る。
 
 - **2024-03 · [SynCode: LLM Generation with Grammar Augmentation](2024-2403.01632-syncode-llm-generation-with-grammar-augmentation.md)**  
-  実装：[✓](https://github.com/structuredllm/syncode) ・ リポジトリ内被引用：12  
+  実装：[✓](https://github.com/structuredllm/syncode) ・ リポジトリ内被引用：13  
   SynCodeは、言語モデルがJSON、SQL、Python、Goなどの形式言語を生成する際に、文脈自由文法（CFG）を満たすトークンだけを次の候補として残す制約付き復号方式である。
 
 - **2024-02 · [A Survey on Transformer Compression](2024-2402.05964-a-survey-on-transformer-compression.md)**  
@@ -4007,7 +4007,7 @@
   ST-MoEは専門家混合（Mixture-of-Experts、MoE）モデルを単に巨大化するのではなく、学習の発散を防ぎ、下流の多様な自然言語課題で密モデルを上回るための設計を検討する研究である。ただしこれはモデル全体をGPUメモリ12GBで動かせるという意味ではなく、専門家の重み配置と分散通信を含めた大規模学習システムの研究である。
 
 - **2022-02 · [Competition-Level Code Generation with AlphaCode](2022-2203.07814-competition-level-code-generation-with-alphacode.md)**  
-  実装：✓ ・ リポジトリ内被引用：29  
+  実装：✓ ・ リポジトリ内被引用：31  
   AlphaCodeは、自然言語で与えられた競技プログラミング問題から、正しい実行プログラムを見つけるための生成・探索・選別システムである。評価では2021年12月のCodeforcesの10大会を後から模擬し、各問題最大10提出という条件で、参加者中の順位が平均して上位54.3%に相当した。
 
 - **2022-07 · [FNet: Mixing Tokens with Fourier Transforms](2022-2105.03824-fnet-mixing-tokens-with-fourier-transforms.md)**  
