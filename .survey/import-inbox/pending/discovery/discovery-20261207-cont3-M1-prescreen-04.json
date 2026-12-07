@@ -1,0 +1,27 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261207-cont3-M1",
+ "reference_main_sha": "b22008b441ce443a9b5b70d4a61c3f879468b196",
+ "record_count": 1,
+ "origin": "research_prescreen_relevance",
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/icip61757.2026.11629936",
+   "identity_tokens": [
+    "doi:10.1109/icip61757.2026.11629936"
+   ],
+   "title": "HSSP: Training-Free Visual Token Pruning with Head Selection and Spatial Constraints",
+   "reason": "ヘッド選択と空間制約による学習不要の視覚トークン枝刈りHSSPを題するICIP論文で、視覚トークン削減はVLM推論効率化の対象範囲の中核主題だが、一次全文を取得できなかった。OpenAlexではoa_statusがclosedでOA locationがなく、Semantic Scholarは初回リクエストでHTTP 429となり規則によりこのrunでは打ち切った。出版社IEEEは購読制で、ICIP 2026公式の採択論文一覧で掲載は確認できたが本文はなく、著者リポジトリ等の公開経路も見つからなかった。本文未読のため枝刈り機構の具体像を確定できず、prescreen borderlineとして記録し再試行しない。",
+   "source_url": "https://doi.org/10.1109/icip61757.2026.11629936",
+   "body_check": "research_prescreen_oa_retrieval: OpenAlex best_oa_location/locations（closed・OA locationなし）、Semantic Scholar（初回リクエストでHTTP 429のため打ち切り）、出版社IEEE（購読制）、ICIP 2026公式採択一覧（掲載のみで本文なし）と著者リポジトリ等の公開経路の軽い確認の順に公開本文の有無を確認した（本文未読）",
+   "first_checked_at": "2026-12-07T21:36:00+09:00",
+   "last_checked_at": "2026-12-07T21:36:00+09:00",
+   "linked_from": [
+    "worker-worklist-30.json research_audit rank 91"
+   ]
+  }
+ ]
+}
