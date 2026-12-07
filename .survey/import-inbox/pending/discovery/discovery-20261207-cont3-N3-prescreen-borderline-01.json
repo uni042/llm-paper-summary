@@ -1,0 +1,137 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261207-cont3-N3",
+ "reference_main_sha": "b22008b441ce443a9b5b70d4a61c3f879468b196",
+ "record_count": 7,
+ "origin": "research_prescreen_relevance",
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1145/3801487.3801814",
+   "identity_tokens": [
+    "DOI:10.1145/3801487.3801814",
+    "https://doi.org/10.1145/3801487.3801814"
+   ],
+   "title": "SABRE: A Compression-Aware BF16 Accelerator for Neuromorphic Attention",
+   "reason": "ニューロモルフィック注意向けの圧縮配慮型BF16アクセラレータを題するACM（CF ’26）論文。OpenAlexではhybrid OA扱いだがPDFリンクはなく、ACMのPDF取得はチャレンジ画面で遮断され、Semantic ScholarのopenAccessPdfも実体がなかった。OpenAlex（best_oa_location・locations）でOA本文なしを確認し、Semantic ScholarのopenAccessPdfも空（OA扱いなし）だった。出版社ページは購読壁の内側で、著者リポジトリ等の公開写しも検索で見つからなかったため一次全文を取得できなかった。本文未読のため推論システムへの貢献を確定できず、prescreen borderlineとして記録し再試行しない。",
+   "source_url": "https://doi.org/10.1145/3801487.3801814",
+   "body_check": "prescreen_oa_retrieval: OpenAlex best_oa_location/locations確認（PDFなし）、Semantic Scholar openAccessPdf確認（実体なし）、ACM出版社PDF取得試行（遮断）、著者リポジトリ検索（該当なし）。本文未読",
+   "first_checked_at": "2026-12-07T21:35:00+09:00",
+   "last_checked_at": "2026-12-07T21:35:00+09:00",
+   "linked_from": [
+    "worker-worklist-00.json research_audit rank 114"
+   ],
+   "origin": "research_prescreen_relevance"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/INFOCOM59046.2026.11571263",
+   "identity_tokens": [
+    "DOI:10.1109/INFOCOM59046.2026.11571263",
+    "https://doi.org/10.1109/INFOCOM59046.2026.11571263"
+   ],
+   "title": "STAR: Smart Network-Aware AI-for-RAN Routing",
+   "reason": "AI-for-RANのネットワーク配慮型ルーティングを題するINFOCOM 2026論文だが、OpenAlex（best_oa_location・locations）でOA本文なしを確認し、Semantic ScholarのopenAccessPdfも空（OA扱いなし）だった。出版社ページは購読壁の内側で、著者リポジトリ等の公開写しも検索で見つからなかったため一次全文を取得できなかった。本文未読のため推論システムへの貢献を確定できず、prescreen borderlineとして記録し再試行しない。なお主題自体も無線アクセス網側のルーティングであり、LLM推論システムとの接続は本文で確認できていない。",
+   "source_url": "https://doi.org/10.1109/INFOCOM59046.2026.11571263",
+   "body_check": "prescreen_oa_retrieval: OpenAlex（closed、OA locationなし）、Semantic Scholar（openAccessPdfなし）、IEEE出版社ページ（購読制）、著者プレプリント検索（該当なし）。本文未読",
+   "first_checked_at": "2026-12-07T21:35:00+09:00",
+   "last_checked_at": "2026-12-07T21:35:00+09:00",
+   "linked_from": [
+    "worker-worklist-45.json research_audit rank 114"
+   ],
+   "origin": "research_prescreen_relevance"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/INFOCOM59046.2026.11571299",
+   "identity_tokens": [
+    "DOI:10.1109/INFOCOM59046.2026.11571299",
+    "https://doi.org/10.1109/INFOCOM59046.2026.11571299"
+   ],
+   "title": "EP-VLMI: Early-Start Progressive VLM Inference for Fast Responses over Narrow and High-Latency Mobile Networks",
+   "reason": "狭帯域・高遅延モバイル網でのVLM推論の早期開始・段階的実行を題するINFOCOM 2026論文で、主題は推論システムに近いが、OpenAlex（best_oa_location・locations）でOA本文なしを確認し、Semantic ScholarのopenAccessPdfも空（OA扱いなし）だった。出版社ページは購読壁の内側で、著者リポジトリ等の公開写しも検索で見つからなかったため一次全文を取得できなかった。本文未読のため推論システムへの貢献を確定できず、prescreen borderlineとして記録し再試行しない。",
+   "source_url": "https://doi.org/10.1109/INFOCOM59046.2026.11571299",
+   "body_check": "prescreen_oa_retrieval: OpenAlex（closed、OA locationなし）、Semantic Scholar（openAccessPdfなし）、IEEE出版社ページ（購読制）、著者プレプリント検索（該当なし）。本文未読",
+   "first_checked_at": "2026-12-07T21:35:00+09:00",
+   "last_checked_at": "2026-12-07T21:35:00+09:00",
+   "linked_from": [
+    "worker-worklist-00.json research_audit rank 115"
+   ],
+   "origin": "research_prescreen_relevance"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/FCCM68464.2026.00075",
+   "identity_tokens": [
+    "DOI:10.1109/FCCM68464.2026.00075",
+    "https://doi.org/10.1109/FCCM68464.2026.00075"
+   ],
+   "title": "Reconfigurable Computing Challenge: Deploying SmolVLA Model on an AMD XDNA NPU",
+   "reason": "AMD XDNA NPUへSmolVLAを配備するFCCM 2026のリコンフィギュラブル・コンピューティング・チャレンジ論文（2位入賞）だが、OpenAlex（best_oa_location・locations）でOA本文なしを確認し、Semantic ScholarのopenAccessPdfも空（OA扱いなし）だった。出版社ページは購読壁の内側で、著者リポジトリ等の公開写しも検索で見つからなかったため一次全文を取得できなかった。本文未読のため推論システムへの貢献を確定できず、prescreen borderlineとして記録し再試行しない。なお見つかったarXivの技術報告はXDNA 2向けの別著者による別論文であり、本論文の本文とは同一でないため代用しなかった。",
+   "source_url": "https://doi.org/10.1109/FCCM68464.2026.00075",
+   "body_check": "prescreen_oa_retrieval: OpenAlex（closed、OA locationなし）、Semantic Scholar（openAccessPdfなし）、IEEE出版社ページ（購読制）、著者ページ・arXiv検索（本論文と同一の公開写しなし）。本文未読",
+   "first_checked_at": "2026-12-07T21:35:00+09:00",
+   "last_checked_at": "2026-12-07T21:35:00+09:00",
+   "linked_from": [
+    "worker-worklist-00.json research_audit rank 116"
+   ],
+   "origin": "research_prescreen_relevance"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/icassp55912.2026.11460991",
+   "identity_tokens": [
+    "DOI:10.1109/icassp55912.2026.11460991",
+    "https://doi.org/10.1109/icassp55912.2026.11460991"
+   ],
+   "title": "Efficient Audio-Visual Inference Via Token Clustering And Modality Fusion",
+   "reason": "トークンクラスタリングとモダリティ融合による音声・映像推論の効率化を題するICASSP 2026論文だが、OpenAlex（best_oa_location・locations）でOA本文なしを確認し、Semantic ScholarのopenAccessPdfも空（OA扱いなし）だった。出版社ページは購読壁の内側で、著者リポジトリ等の公開写しも検索で見つからなかったため一次全文を取得できなかった。本文未読のため推論システムへの貢献を確定できず、prescreen borderlineとして記録し再試行しない。",
+   "source_url": "https://doi.org/10.1109/icassp55912.2026.11460991",
+   "body_check": "prescreen_oa_retrieval: OpenAlex（closed、OA locationなし）、Semantic Scholar（openAccessPdfなし）、IEEE出版社ページ（購読制）、著者プレプリント検索（該当なし）。本文未読",
+   "first_checked_at": "2026-12-07T21:35:00+09:00",
+   "last_checked_at": "2026-12-07T21:35:00+09:00",
+   "linked_from": [
+    "worker-worklist-30.json research_audit rank 117"
+   ],
+   "origin": "research_prescreen_relevance"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/icassp55912.2026.11464865",
+   "identity_tokens": [
+    "DOI:10.1109/icassp55912.2026.11464865",
+    "https://doi.org/10.1109/icassp55912.2026.11464865"
+   ],
+   "title": "Learning to Cascade: A Pomdp Approach to Sequential Model Selection",
+   "reason": "逐次モデル選択をPOMDPで定式化するカスケード学習を題するICASSP 2026論文で、モデルカスケードは推論コスト削減と接続しうるが、OpenAlex（best_oa_location・locations）でOA本文なしを確認し、Semantic ScholarのopenAccessPdfも空（OA扱いなし）だった。出版社ページは購読壁の内側で、著者リポジトリ等の公開写しも検索で見つからなかったため一次全文を取得できなかった。本文未読のため推論システムへの貢献を確定できず、prescreen borderlineとして記録し再試行しない。",
+   "source_url": "https://doi.org/10.1109/icassp55912.2026.11464865",
+   "body_check": "prescreen_oa_retrieval: OpenAlex（closed、OA locationなし）、Semantic Scholar（openAccessPdfなし）、IEEE出版社ページ（購読制）、著者プレプリント検索（該当なし）。本文未読",
+   "first_checked_at": "2026-12-07T21:35:00+09:00",
+   "last_checked_at": "2026-12-07T21:35:00+09:00",
+   "linked_from": [
+    "worker-worklist-45.json research_audit rank 117"
+   ],
+   "origin": "research_prescreen_relevance"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/CVIDL70130.2026.11638023",
+   "identity_tokens": [
+    "DOI:10.1109/CVIDL70130.2026.11638023",
+    "https://doi.org/10.1109/CVIDL70130.2026.11638023"
+   ],
+   "title": "CAE2-CRC: Risk-Aware Early Exit with Calibrated Reliability Control",
+   "reason": "較正された信頼性制御を伴うリスク配慮型早期終了を題するCVIDL 2026論文で、早期終了は推論効率化と接続しうるが、OpenAlex（best_oa_location・locations）でOA本文なしを確認し、Semantic ScholarのopenAccessPdfも空（OA扱いなし）だった。出版社ページは購読壁の内側で、著者リポジトリ等の公開写しも検索で見つからなかったため一次全文を取得できなかった。本文未読のため推論システムへの貢献を確定できず、prescreen borderlineとして記録し再試行しない。",
+   "source_url": "https://doi.org/10.1109/CVIDL70130.2026.11638023",
+   "body_check": "prescreen_oa_retrieval: OpenAlex（closed、OA locationなし）、Semantic Scholar（openAccessPdfなし）、IEEE出版社ページ（購読制）、著者プレプリント検索（該当なし）。本文未読",
+   "first_checked_at": "2026-12-07T21:35:00+09:00",
+   "last_checked_at": "2026-12-07T21:35:00+09:00",
+   "linked_from": [
+    "worker-worklist-30.json research_audit rank 118"
+   ],
+   "origin": "research_prescreen_relevance"
+  }
+ ]
+}
