@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-07T08:09:17+00:00",
-  "record_count": 13118,
+  "updated_at": "2026-12-07T08:10:56+00:00",
+  "record_count": 13120,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -212696,6 +212696,38 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "MoE-Lego: A Plane-Grained System for Dynamic-Precision MoE Offloading"
+    },
+    "arXiv:2610.03741": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.03741",
+      "identity_tokens": [
+        "arXiv:2610.03741"
+      ],
+      "reason": "分散MoE推論の集約を無線の over-the-air 計算で置き換える発想自体はLLM推論の通信ボトルネックに向けられているが、一次カテゴリは cs.IT で、論文の中心は基地局ごとの電力制約下での受信コンバイナとプリコーダの共同最適化とロジット感度で重み付けした集約歪み（WSMSE）の最小化という無線送受信機設計にある。サービングシステムとしての実装・スケジューリング・メモリ管理の設計はなく、評価も無線シミュレーションとOpenCompassリプレイによる通信歪みの影響測定が中心のため、全文読解後にborderlineと判定した。",
+      "first_checked_at": "2026-12-07T08:10:53+00:00",
+      "last_checked_at": "2026-12-07T08:10:53+00:00",
+      "linked_from": [
+        "worker-worklist-30.json research_audit rank 88"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Logit-Aware MIMO AirComp for Distributed Mixture-of-Experts LLM Inference over Wireless Edge Networks"
+    },
+    "DOI:10.1145/3828523.3857042": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3828523.3857042",
+      "identity_tokens": [
+        "ATC 2026",
+        "DOI:10.1145/3828523.3857042",
+        "DittoCache"
+      ],
+      "reason": "DittoCacheはホストメモリへオフロードしたKVCacheをGPU中心の制御で取得するKVCacheサブシステムであり題材自体はLLM推論システムの対象範囲内だが、一次全文を取得できず機構の詳細と評価数値を一次資料で確認できないため、Research化の根拠が不足しborderlineとして記録する。",
+      "first_checked_at": "2026-12-07T08:10:54+00:00",
+      "last_checked_at": "2026-12-07T08:10:54+00:00",
+      "linked_from": [
+        "worker-worklist-30.json"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "DittoCache: From CPU-Orchestrated to GPU-Centric KVCache for Efficient LLM Decoding"
     }
   }
 }
