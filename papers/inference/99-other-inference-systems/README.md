@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（1037本）
+## 自動生成の論文一覧（1040本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -1174,6 +1174,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   枝刈り単位同士の相関を再構成誤差の非対角成分として定式化し、相互作用を見る貪欲選択と層ごとの圧縮率配分で構造化枝刈りを行う方式で、20%枝刈り時の平均精度で先行手法を上回った研究。
 
+- **2026-08 · [CoBa: Cost-Effective Test-Time Scaling via Compute-Balanced Routing](2026-2608.07424-coba-cost-effective-test-time-scaling-via-compute-balanced-routing.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  本論文はテスト時推論をこの計算配分の問題として定式化し、生成、検証、停止のどれへ次の計算を配るかを決めるルーティング方針CoBa（Compute-Balanced Routing）を提案する。
+
 - **2026-08 · [Aggregating Visual Information with Optimal Transport for VideoLM Token Compression](2026-2608.20473-aggregating-visual-information-with-optimal-transport-for-videolm-token-.md)**  
   実装：[✓](https://github.com/ernie-research/AVIOT) ・ リポジトリ内被引用：0  
   視覚トークンの圧縮を最適輸送として定式化し、輸送対応から圧縮表現と出所情報を同時に得る方式で、質問に応じた配分と多粒度の集約を組み合わせ、10倍圧縮でも精度をほぼ保った研究。
@@ -1233,6 +1237,10 @@
 - **2026-07 · [Reflex: Real-Time VLA Control through Streaming Inference](2026-2607.14695-reflex-real-time-vla-control-through-streaming-inference.md)**  
   実装：[✓](https://github.com/9yc/Reflex) ・ リポジトリ内被引用：0  
   フローマッチング型行動モデルの文脈を3領域へ分ける分割注意で正しいキャッシュ再利用を可能にし、非同期実行と組み合わせて推論2.58倍高速化と反応遅延の最大54パーセント削減を達成する。
+
+- **2026-07 · [RACC: Regret-Aware Confidence Calibration for Consistent Masked Discrete Diffusion Decoding](2026-cf4cdf4886eb-racc-regret-aware-confidence-calibration-for-consistent-masked-discrete-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  拡散LLMのデコードで、確定済みトークンの確信度が後の文脈で急落する「後悔」信号をモメンタムアンカーで検出し、候補の優先順位を下げることで論理矛盾を未然に防ぐ学習不要のデコード枠組みRACCの研究。追加計算なしでHumanEvalの精度をほぼ倍増させた。
 
 - **2026-07 · [QuasiMoTTo: Quasi-Monte Carlo Test-Time Scaling](2026-2607.01179-quasimotto-quasi-monte-carlo-test-time-scaling.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1297,6 +1305,10 @@
 - **2026-07 · [Efficient Frame Selection for Long Videos at Test Time with Attention-Based MLLM Selectors](2026-2607.15689-efficient-frame-selection-for-long-videos-at-test-time-with-attention-ba.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   小さなマルチモーダルモデルの中間層のクロスモーダル注意を関連度スコアへ変換し、フレーム数とトークン数の配分を動的計画法で予算内に較正する学習不要の長尺動画フレーム選択で、32フレーム予算で等間隔サンプリングを最大11.5ポイント上回った。
+
+- **2026-07 · [Dual Activation-Weight Sparsity: A Training-Free Framework for Efficient Large Language Model Compression](2026-c359c7f05fd2-dual-activation-weight-sparsity-a-training-free-framework-for-efficient-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  活性値を大きさで3層に分け、大きいものは全精度の重み、中程度は大きさ基準で枝刈りした重み、小さいものは破棄とする二重スパース化DAWSの研究。50%スパースでも密モデルの性能の98%以上を保ち、WANDA型の重みマスクより大きさ基準のマスクが安定で有利なことを示した。
 
 - **2026-07 · [Deputy: Accelerating Large Language Model Inference with Dynamic Low-Rank Substitution](2026-475f29630847-deputy-accelerating-large-language-model-inference-with-dynamic-low-rank.md)**  
   実装：[✓](https://github.com/yuhua-zhou/Deputy) ・ リポジトリ内被引用：0  
@@ -3327,7 +3339,7 @@
 ### 3年前（2024-01〜2024-12）
 
 - **2024-08 · [Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters](2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md)**  
-  実装：✓ ・ リポジトリ内被引用：135  
+  実装：✓ ・ リポジトリ内被引用：136  
   本論文は、大規模言語モデル（LLM）の推論時に追加の計算予算を与える場合、その予算を何回の独立サンプリング、何段の探索、何回の逐次自己修正へ割り当てるべきかを分析する。さらに、小型モデルの推論時追加計算と、約14倍大きいモデルの事前学習を浮動小数点演算回数（FLOPs）で揃えて比較する。
 
 - **2024-09 · [OLMoE: Open Mixture-of-Experts Language Models](2024-2409.02060-olmoe-open-mixture-of-experts-language-models.md)**  
@@ -3367,7 +3379,7 @@
   本研究は、言語モデルの推論精度を高めるために長い自然言語の思考連鎖（Chain of Thought; CoT）を生成すると、回答前の自己回帰復号に多くの時間がかかる問題を扱う。自然言語の思考文を一度すべて生成してから圧縮する方式ではない。
 
 - **2024-12 · [NVILA: Efficient Frontier Visual Language Models](2024-2412.04468-nvila-efficient-frontier-visual-language-models.md)**  
-  実装：[✓](https://github.com/NVlabs/VILA) ・ リポジトリ内被引用：27  
+  実装：[✓](https://github.com/NVlabs/VILA) ・ リポジトリ内被引用：28  
   NVILAは解像度を先に上げて必要な情報を取り込み、その後に空間・時間方向の冗長性を圧縮する「拡大してから圧縮する（scale-then-compress）」設計を採用する。
 
 - **2024-09 · [Moshi: a speech-text foundation model for real-time dialogue](2024-2410.00037-moshi-a-speech-text-foundation-model-for-real-time-dialogue.md)**  
@@ -4137,7 +4149,7 @@
   この論文の対象は、巨大な言語モデルの学習時に、モデル重み・勾配・最適化器状態が単一GPUのメモリに収まらない問題である。従来のモデル全体を別の言語や専用コンパイラで書き直す方法とは異なり、PyTorchの既存Transformer実装へ少数の集約通信を挿入する設計である。
 
 - **2019-04 · [Mask-Predict: Parallel Decoding of Conditional Masked Language Models](2019-1904.09324-mask-predict-parallel-decoding-of-conditional-masked-language-models.md)**  
-  実装：[✓](https://github.com/facebookresearch/Mask-Predict) ・ リポジトリ内被引用：20  
+  実装：[✓](https://github.com/facebookresearch/Mask-Predict) ・ リポジトリ内被引用：21  
   翻訳文の長さを最初に予測し、最初の反復では全位置を同時に予測する。2019年の機械翻訳実験では、WMT14英語→ドイツ語において基礎CMLMの10反復が27.03 BLEU、同等規模の自己回帰Transformerが27.74 BLEUとなった。
 
 - **2019-07 · [Large Memory Layers with Product Keys](2019-1907.05242-large-memory-layers-with-product-keys.md)**  

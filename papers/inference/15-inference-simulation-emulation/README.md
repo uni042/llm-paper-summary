@@ -23,7 +23,7 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - [09-kernel-runtime-compilation](../09-kernel-runtime-compilation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（167本）
+## 自動生成の論文一覧（169本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/15-inference-simulation-emulation/)
 
@@ -84,6 +84,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
   実装：[✓](https://doi.org/10.5281/zenodo.22133686) ・ リポジトリ内被引用：3  
   さらに既存のLLMサービングシミュレータVidurを拡張したVidur-Agentへトレースを入力し、GPU配分、接頭辞キャッシュ（prefix キャッシュ）、事前充填と復号の分離、要求の処理順を変えてタスク完了時間を比較する。
 
+- **2026-02 · [TOM: A Ternary Read-only Memory Accelerator for LLM-powered Edge Intelligence](2026-2602.20662-tom-a-ternary-read-only-memory-accelerator-for-llm-powered-edge-intellig.md)**  
+  実装：✓ ・ リポジトリ内被引用：3  
+  TOMは、三値重み（ternary 重み）を持つ大規模言語モデル（LLM）をエッジ端末で低遅延・低消費電力に動かすための、読出し専用メモリ（ROM）と静的ランダムアクセスメモリ（SRAM）の混合専用回路である。重みを毎トークン外部メモリから転送する方式と異なり、固定ベースモデルの重みをROMとしてオンチップへ焼き込み、各演算器の近くに分散配置する。
+
 - **2026-02 · [Harmonia: Algorithm-Hardware Co-Design for Memory- and Compute-Efficient BFP-based LLM Inference](2026-2602.04595-harmonia-algorithm-hardware-co-design-for-memory-and-compute-efficient-b.md)**  
   実装：✓ ・ リポジトリ内被引用：3  
   LLMの推論ではモデル重みだけでなく、各層で生じる活性化と、長い入力履歴を保持する鍵・値キャッシュ（KVキャッシュ）がメモリ容量・帯域・演算器の面積を消費する。重みだけを4ビット整数へ量子化しても、活性化がFP16のままでは浮動小数点と整数の混合積和演算を処理する回路が必要になる。
@@ -107,10 +111,6 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2026-05 · [BAGEN: Are LLM Agents Budget-Aware?](2026-2606.00198-bagen-are-llm-agents-budget-aware.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   通常の評価では、タスクの成否と終了後の消費トークン数を記録するが、実行途中のエージェント自身が残りの必要予算を理解していたかは別問題である。BAGEN（Budget-Aware Agent）は、残予算の自己推定を独立した能力として定義し、途中状態ごとに「完了に必要な資源の下限・上限」または「完了不可能」を回答させる評価枠組みを提案する。
-
-- **2026-02 · [TOM: A Ternary Read-only Memory Accelerator for LLM-powered Edge Intelligence](2026-2602.20662-tom-a-ternary-read-only-memory-accelerator-for-llm-powered-edge-intellig.md)**  
-  実装：✓ ・ リポジトリ内被引用：2  
-  TOMは、三値重み（ternary 重み）を持つ大規模言語モデル（LLM）をエッジ端末で低遅延・低消費電力に動かすための、読出し専用メモリ（ROM）と静的ランダムアクセスメモリ（SRAM）の混合専用回路である。重みを毎トークン外部メモリから転送する方式と異なり、固定ベースモデルの重みをROMとしてオンチップへ焼き込み、各演算器の近くに分散配置する。
 
 - **2026-11 · [HyPAIC: Personal AI Computer with High Bandwidth Flash for High Performance Trillion-Parameter LLM Inference](2026-2611.04144-hypaic-personal-ai-computer-with-high-bandwidth-flash-for-high-performan.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -338,6 +338,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
   実装：✓ ・ リポジトリ内被引用：0  
   実行状態を待ち行列と一緒に制御対象へ入れた拡張背圧を提案し、安定負荷の拡大と遅延の大幅削減をシミュレーションで、実システムでも有効スループットの改善を示した。
 
+- **2026-08 · [Ankhdjet: An Open-Source Compiler for Mask-Programmed Ternary Compute-in-ROM on an Open PDK](2026-2608.26206-ankhdjet-an-open-source-compiler-for-mask-programmed-ternary-compute-in-.md)**  
+  実装：[✓](https://github.com/mpai17/ankhdjet) ・ リポジトリ内被引用：0  
+  三値量子化のBitNet b1.58は各重みを1.58ビットまで圧縮し、2Bパラメータ規模で品質が保たれると報告されており、重みを読み出し専用のマスクへ物理的に焼き込むモデル専用シリコンが現実味を帯びた。
+
 - **2026-07 · [Learning to Compress: Energy-Aware Large Language Model Serving via Adaptive KV Caching](2026-30a04bed718a-learning-to-compress-energy-aware-large-language-model-serving-via-adapt.md)**  
   実装：[✓](https://github.com/cybsbbb/LLM_energy_optimization_rl) ・ リポジトリ内被引用：0  
   電力価格と負荷を見てKVキャッシュの圧縮率を10秒ごとに強化学習で切り替えるサービング制御で、シミュレーション上、無圧縮よりエネルギーを約20パーセント減らしつつ成功率97パーセントと品質を大きく保つ。
@@ -369,6 +373,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2026-06 · [LASER: Load-Aware Serving with Early-Exit for Reasoning LLMs at the Edge](2026-2606.31580-laser-load-aware-serving-with-early-exit-for-reasoning-llms-at-the-edge.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   推論モデルの早期終了を固定しきい値から負荷連動へ変え、難易度と負荷で推論予算の上限も割り当てることで、平均遅延を17から38パーセント減らし期限内完了率を3から6ポイント上げた（正解率は平均約1ポイント低下）。
+
+- **2026-06 · [Adaptive Task Scheduling for Edge Large Language Models Based on Multi-Source Sensing Context](2026-bf075b269301-adaptive-task-scheduling-for-edge-large-language-models-based-on-multi-s.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  環境・ハードウェア・ネットワーク・タスクの4系統のセンシング情報を1つの文脈ベクトルへ融合し、締め切り、待ち時間、空き資源、負荷、予測エネルギーを混ぜた動的優先度スコアでエッジLLMのタスク割り当てを区間ごとに計算し直す適応型スケジューラ。
 
 - **2026-06 · [A Fast Locality Simulator for GEMM Design-Space Exploration on Multi-Chiplet GPUs](2026-2606.11716-a-fast-locality-simulator-for-gemm-design-space-exploration-on-multi-chi.md)**  
   実装：[✓](https://github.com/gthparch/chiplet_locality_simulator) ・ リポジトリ内被引用：0  

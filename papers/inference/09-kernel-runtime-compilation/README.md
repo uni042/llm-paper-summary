@@ -23,7 +23,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - [06-moe-quantization-compression](../06-moe-quantization-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（419本）
+## 自動生成の論文一覧（421本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/09-kernel-runtime-compilation/)
 
@@ -762,6 +762,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：[✓](https://github.com/ayghri/KATA) ・ リポジトリ内被引用：0  
   論文はこの「容量の壁」を単なる実装問題ではなく、特徴空間内で互いに区別可能なキー方向を何個置けるかという球面充填問題として扱う。KATA（Kernelized Linear 注意機構 活性値）は、注意重みの非負性を保証する対称錐の特徴写像を設計軸に置く。
 
+- **2026-07 · [Hardware-Validated HLS Engines and Design-Time HBM Partitioning for AI Inference on AMD Alveo V80](2026-319d570a110c-hardware-validated-hls-engines-and-design-time-hbm-partitioning-for-ai-i.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  HBM搭載FPGAのAlveo V80で、公称帯域を実効性能へ変える鍵であるテンソルのチャネル配置を、再利用とアクセスパターンから設計時に決める分割フレームワークと、3段階HLSフローによる9つの推論エンジンの実機検証を提示する。INT8のDSP半減とINT4の非削減、チャネルストライピングによるLMヘッドの6.81倍高速化を実シリコンで確認した。
+
 - **2026-07 · [GRID: Grammar-Railed Decoding for Enterprise SQL Generation](2026-2607.11951-grid-grammar-railed-decoding-for-enterprise-sql-generation.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   構文解析の構成でマスクをキー付けし文法自体を接頭辞判定器にするGRIDは、健全性などの4保証と監査再生を備え、vLLM提供の上乗せ+1.51%でSpider実行正解率94.5%を達成した。
@@ -821,6 +825,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-06 · [FuseFSS: Efficient Secure LLM Inference with Function Secret Sharing](2026-2606.09551-fusefss-efficient-secure-llm-inference-with-function-secret-sharing.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   2サーバ秘匿推論の非線形演算を演算子ごとの手作りプロトコルから、区間と多項式片と述語の仕様を2回の関数秘密分散評価へ落とす単一コンパイラへ置き換え、精度を保って1.24から1.50倍高速化する研究。
+
+- **2026-06 · [Efficient multi-tenant LoRA serving via SGMV-specific operator autotuning](2026-f4f125ac790b-efficient-multi-tenant-lora-serving-via-sgmv-specific-operator-autotunin.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  マルチテナントLoRAサービングのSGMV演算子について、タイル化・キャッシュ・仮想スレッドの構成空間をグラフ化し、ハードウェアを意識したマルコフ型探索で自動調整するGD2O。Llama-2でスループット1.29〜1.52倍を達成し、探索の費用とオンライン適用の限界まで実測して報告する。
 
 - **2026-06 · [Demystifying Numerical Instability in LLM Inference: Achieving Reproducible Inference for Mission-Critical Tasks with HEAL](2026-2606.21023-demystifying-numerical-instability-in-llm-inference-achieving-reproducib.md)**  
   実装：[✓](https://github.com/ucla-systems/HEAL) ・ リポジトリ内被引用：0  

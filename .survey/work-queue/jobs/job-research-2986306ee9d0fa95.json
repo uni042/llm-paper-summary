@@ -35,10 +35,15 @@
   "selection_reason": "本論文はAMD Alveo V80 FPGA上のAI推論に向け、テンソルの再利用・アクセスパターンに応じてBRAM/URAM・単一HBMチャネル・複数チャネルストライピングへ割り当てる設計時HBMパーティショニングと3段階HLSフローを提案し、BERT注意ブロックやGPT-2 Smallを含む9種の推論エンジンを実機検証している。推論ハードウェアのメモリ帯域活用への直接貢献としてacceptとする。",
   "semantic_scholar_id": "c5d9cdbb2fe6bbd536b5c6ee38a6b442285c6746",
   "source_url": "https://doi.org/10.3390/electronics15143093",
-  "status": "ready",
+  "status": "superseded",
   "title": "Hardware-Validated HLS Engines and Design-Time HBM Partitioning for AI Inference on AMD Alveo V80",
   "type": "research",
   "venue": "Electronics",
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-07T12:58:51+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/09-kernel-runtime-compilation/2026-319d570a110c-hardware-validated-hls-engines-and-design-time-hbm-partitioning-for-ai-i.md",
+  "represented_canonical_id": "DOI:10.3390/electronics15143093",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

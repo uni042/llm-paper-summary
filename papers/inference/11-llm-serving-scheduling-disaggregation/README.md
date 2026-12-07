@@ -3,7 +3,7 @@
 複数requestを複数GPU / nodeで処理するLLM servingについて、request順、batch、prefill / decodeのGPU配分、KV再利用・転送、request移動などを調整し、latencyとresource効率を改善する研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（764本）
+## 自動生成の論文一覧（765本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/11-llm-serving-scheduling-disaggregation/)
 
@@ -1322,6 +1322,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   SpecBoxはLLM生成中に将来のツール利用を推測して隔離実行環境を投機起動し、依存グラフ先読み・結果キャッシュ・共有メモリ転送を組み合わせてエージェントサービングの初回起動遅延と常時予約メモリを両立改善する。
 
+- **2026-07 · [Risk-Aware LLM Serving with Multi-Horizon Demand Forecasting, Admission Control, and Capacity Explanation Cards](2026-acddf6300955-risk-aware-llm-serving-with-multi-horizon-demand-forecasting-admission-c.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  LLMサービスの需要予測・不確実性較正・容量選択・受付制御・説明カードを1つのリスク選択の連鎖として実装し、実運用トレースで評価した研究。点予測の安さと静的確保の無駄の間で、違反率とコストの対応を明示的に選べる形にした。
+
 - **2026-07 · [QUARTZ: Quantile-Aware Routing and Queueing for TTFT SLOs in LLM Serving](2026-925996defd10-quartz-quantile-aware-routing-and-queueing-for-ttft-slos-in-llm-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   大規模言語モデル（LLM）のオンライン推論では、初回トークン時間（Time To First Token; TTFT）が対話の応答性を左右する。平均遅延が小さくても、長い検索拡張生成（Retrieval-Augmented Generation; RAG）の要求が先頭に並ぶと、短い対話要求まで待たされ、99パーセンタイル（P99）の遅延が悪化する。
@@ -2324,6 +2328,10 @@
   実装：✓ ・ リポジトリ内被引用：1  
   プリフィルの巨大な活性値転送がデコードを待たせる競合を、転送のチャンク分割と重み付き優先スケジューリング、空き時間に合わせたチャンク量の即時決定、マイクロバッチ拡張で解く分散サービングMoLinkを提案し、RTX 4090の3台構成でTTFTを最大46%削減した。
 
+- **2025-11 · [Adaptive Scheduling of Multimodal Large Language Model in Intelligent Edge Computing](2025-aa3980d056fb-adaptive-scheduling-of-multimodal-large-language-model-in-intelligent-ed.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  MLLMを符号器とLLMへ分離して異種エッジデバイスへ分散配置し、符号化の構成（コンポーネント・電力・負荷）選択を安全制約付きGP-UCBバンディットで適応的に決める方式。実測駆動の評価で総エネルギーを比較対象より13〜40%削減した。
+
 - **2025-10 · [From Principles to Practice: A Systematic Study of LLM Serving on Multi-core NPUs](2025-2510.05632-systematic-study-multicore-npu-llm-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   マルチコアNPU向け多層シミュレータで、テンソル分割・コア配置・SRAM/HBM管理・プリフィルとデコードの分離/融合をQwen3各サイズで比較し、入力長・通信競合・負荷構成ごとに有利な設計を明らかにする研究。
@@ -2431,10 +2439,6 @@
 - **2025-11 · [DyOrc: Efficient Serving of Dynamic Machine Learning Workflows](2025-05067fc6be56-dyorc-efficient-serving-of-dynamic-machine-learning-workflows.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   条件分岐で呼ぶ部品が変わる動的ワークフローを、部品ごとの独立サービス化とリクエストをまたぐバッチ処理、マルコフ予測による投機的スケジューリングと先行ロード、同一デバイス内のゼロコピー受け渡しで高速化し、実測で平均遅延を最大198%改善したサービングシステム。
-
-- **2025-11 · [Adaptive Scheduling of Multimodal Large Language Model in Intelligent Edge Computing](2025-aa3980d056fb-adaptive-scheduling-of-multimodal-large-language-model-in-intelligent-ed.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  MLLMを符号器とLLMへ分離して異種エッジデバイスへ分散配置し、符号化の構成（コンポーネント・電力・負荷）選択を安全制約付きGP-UCBバンディットで適応的に決める方式。実測駆動の評価で総エネルギーを比較対象より13〜40%削減した。
 
 - **2025-11 · [A Scalable NorthPole System with End-to-End Vertical Integration for Low-Latency and Energy-Efficient LLM Inference](2025-2511.15950-a-scalable-northpole-system-with-end-to-end-vertical-integration-for-low.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -2933,7 +2937,7 @@
   複数のLLM呼び出しや条件分岐をランタイムが1つのプログラムとして理解し、共有接頭辞のKV再利用・並列実行・構造化出力生成をまとめて効率化する推論システム。
 
 - **2023-11 · [Splitwise: Efficient Generative LLM Inference Using Phase Splitting](2023-2311.18677-splitwise-efficient-generative-llm-inference-phase-splitting.md)**  
-  実装：[✓](https://github.com/Mutinifni/splitwise-sim) ・ リポジトリ内被引用：664  
+  実装：[✓](https://github.com/Mutinifni/splitwise-sim) ・ リポジトリ内被引用：665  
   プリフィルとデコードを別の計算機群へ分け、それぞれに向くGPU世代・電力設定・台数を使い分けて、クラスタ全体のスループット・コスト・消費電力を改善するサービング設計。
 
 - **2023-08 · [SARATHI: Efficient LLM Inference by Piggybacking Decodes with Chunked Prefills](2023-2308.16369-sarathi.md)**  
@@ -3023,7 +3027,7 @@
   出力トークンを1個生成するたびにスケジューラへ制御を戻し、終わった要求を外して新着要求を追加する。さらに、長さの違う要求を同じバッチで処理できるよう、注意機構だけを要求ごとに分け、それ以外の演算はトークン単位でまとめて実行する分散LLMサービングシステム。
 
 - **2022-11 · [Efficiently Scaling Transformer Inference](2022-2211.05102-efficiently-scaling-transformer-inference.md)**  
-  実装：✓ ・ リポジトリ内被引用：361  
+  実装：✓ ・ リポジトリ内被引用：362  
   TPU v4上の大規模Transformer推論を通信・メモリ・計算モデルから設計し、2D重み固定/重み収集の切替とバッチ分割MQAで540B級の低遅延・高MFU・長文脈を両立する。
 
 - **2022-04 · [Accelerating Attention through Gradient-Based Learned Runtime Pruning](2022-2204.03227-accelerating-attention-through-gradient-based-learned-runtime-pruning.md)**  

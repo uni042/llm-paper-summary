@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（176本）
+## 自動生成の論文一覧（179本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -234,6 +234,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   重み・3ビット鍵値キャッシュ・専門家退避を統合し、圧縮表現のまま注意計算して120B MoEを17.2GB、14.85トークン毎秒で実行する。
 
+- **2026-08 · [Large Models for Small Devices: Recent Advances and Empirical Analysis of Edge AI Deployment](2026-2608.15693-large-models-for-small-devices-recent-advances-and-empirical-analysis-of.md)**  
+  実装：[✓](https://github.com/Arnavvvkumar/deployment) ・ リポジトリ内被引用：0  
+  リソースの限られたエッジ機器で大規模モデルを動かすには、モデル圧縮でサイズと計算量を下げる必要がある。代表結果は、手法の優劣がタスクで逆転することである。
+
 - **2026-08 · [Hydra: Phase-Aware Workload Characterization of LLM Inference across Edge SoC Generations, Backends, and Quantization Levels](2026-2608.25053-hydra-phase-aware-workload-characterization-of-llm-inference-across-edge.md)**  
   実装：[✓](https://github.com/amirtaherin/hydra) ・ リポジトリ内被引用：0  
   Hydraは、エッジ向け統合SoCで動く大規模言語モデル（LLM）の推論を、事前充填（プリフィル）と復号（デコード）という二つの処理区間に分け、実行時間・CPU/GPU活動・主記憶帯域・電力・消費エネルギー・温度を対応付ける計測・解析基盤である。
@@ -253,6 +257,10 @@
 - **2026-08 · [Event-Driven Language Models with Sparse Neural Activity for Neuromorphic Hardware](2026-2608.30439-event-driven-language-models-with-sparse-neural-activity-for-neuromorphi.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   量子化された線形注意モデルの全射影に、射影ごとに学習する閾値で小さい活性値をゼロ化する仕組みと疎さの損失を入れ、有効演算を最大約4倍減らし、イベント駆動の多チップ基盤では密モデル比5.4倍のスループットが投影されることを示した研究。
+
+- **2026-08 · [Clustering and Token Denoising for Faster and More Robust VLMs](2026-2608.19285-clustering-and-token-denoising-for-faster-and-more-robust-vlms.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  代表的なLLaVAでは576個から729個に達し、注意機構の計算量がトークン数の二乗で増えるため、推論の費用と遅延を押し上げ、エッジ配置を難しくする。
 
 - **2026-08 · [Broadcast Rate Limits in Wi-Fi: A Forgotten Bottleneck for Collaborative Edge LLM Inference](2026-2608.02341-broadcast-rate-limits-in-wi-fi-a-forgotten-bottleneck-for-collaborative-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -397,6 +405,10 @@
 - **2026-02 · [Floe: Federated Specialization for Real-Time LLM-SLM Inference](2026-2602.14302-floe-federated-specialization-for-real-time-llm-slm-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   異機種対応のクラスタ化連合LoRA学習と二段階オンデバイス・プライバシー隔離、1ms未満のBGEルータおよび200msタイムアウト付きロジット融合により、クラウドLLMとエッジSLMを実時間協調させるFloeを提案した。
+
+- **2026-02 · [Design and Verification of a Query-Aware External Memory Pipeline for Small Language Models](2026-add82f68fe68-design-and-verification-of-a-query-aware-external-memory-pipeline-for-sm.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  文脈枠の小さい小規模モデル向けに、対話履歴を外部に置いてクエリごとに必要分だけ取り出すパイプラインを作り、鍵事実の回復率を切り捨ての6倍にしながらトークンと遅延も減らした。
 
 - **2026-01 · [SwiftKV: An Edge-Oriented Attention Algorithm and Multi-Head Accelerator for Fast, Efficient LLM Decoding](2026-2601.10953-swiftkv-an-edge-oriented-attention-algorithm-and-multi-head-accelerator-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
