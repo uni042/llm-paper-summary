@@ -44,6 +44,10 @@
   実装：✓ ・ リポジトリ内被引用：6  
   しかし推論時に呼ばれない専門家も含めて大量の重みを保持する必要があり、GPUメモリの制約が厳しい。専門家を削除、低ランク編集、統合する方式はこの常駐重みを減らせるが、圧縮後の性能が元モデルより大きく落ちることがある。
 
+- **2026-09 · [STEPQuant: When and Where Errors Matter in Delta-Rule Recurrent State Quantization](2026-2609.38169-stepquant-when-and-where-errors-matter-in-delta-rule-recurrent-state-qua.md)**  
+  実装：[✓](https://github.com/Dreamer-Toby/STEPQuant) ・ リポジトリ内被引用：4  
+  Gated DeltaNetやKimi Delta 注意機構の状態は通常FP32で保持され、要求ごとに持続するため、重みを4ビットへ圧縮した後は状態プールの容量がサービングの律速となり得る。
+
 - **2026-05 · [Language Modeling with Hyperspherical Flows](2026-2605.11125-language-modeling-with-hyperspherical-flows.md)**  
   実装：[✓](https://github.com/jdeschena/s-flm) ・ リポジトリ内被引用：4  
   S-FLMは代わりに次元 d の単位超球面 S^{d-1} 上へトークンを配置し、雑音ベクトルから正しい単語埋め込みへ回転する経路を学習する。
@@ -52,9 +56,9 @@
   実装：✓ ・ リポジトリ内被引用：4  
   DORAは、大規模言語モデル（Large Language モデル; LLM）の強化学習（Reinforcement Learning; RL）による後学習を、生成する応答の長さが大きく偏る状況でも効率よく進めるシステムである。
 
-- **2026-09 · [STEPQuant: When and Where Errors Matter in Delta-Rule Recurrent State Quantization](2026-2609.38169-stepquant-when-and-where-errors-matter-in-delta-rule-recurrent-state-qua.md)**  
-  実装：[✓](https://github.com/Dreamer-Toby/STEPQuant) ・ リポジトリ内被引用：3  
-  Gated DeltaNetやKimi Delta 注意機構の状態は通常FP32で保持され、要求ごとに持続するため、重みを4ビットへ圧縮した後は状態プールの容量がサービングの律速となり得る。
+- **2026-09 · [Low-Bit Recurrent States in Hybrid Language Models](2026-2609.30950-low-bit-recurrent-states-in-hybrid-language-models.md)**  
+  実装：✓ ・ リポジトリ内被引用：3  
+  再帰状態の量子化誤差が減衰率に応じて蓄積する点に着目し、グラミアン由来の持続重みと正規化範囲でビット幅を混合配分することで、較正なしに平均4ビットで過剰な負の対数尤度を最良の比較対象比3.3から27.9倍削減した。
 
 - **2026-07 · [LightRot: A Light-Weighted Rotation Scheme and Architecture for Accurate Low-Bit Large Language Model Inference](2026-2607.27704-lightrot-a-light-weighted-rotation-scheme-and-architecture-for-accurate-.md)**  
   実装：✓ ・ リポジトリ内被引用：3  
@@ -63,6 +67,10 @@
 - **2026-06 · [Posterior Refinement: Fast Language Generation via Any-Order Flow Maps](2026-2606.24773-posterior-refinement-fast-language-generation-via-any-order-flow-maps.md)**  
   実装：[✓](https://github.com/MananAg007/posterior-refinement) ・ リポジトリ内被引用：3  
   フローマップにマスク型条件付けを入れて全体生成と事後確信度を両立させ、確信の低いトークンだけを再生成する反復で、関数評価を最大32分の1にしながら拡散系比較対象に並ぶ非自己回帰生成方式。
+
+- **2026-06 · [Extreme Low-Bit Inference in Reasoning Models: Failure Modes and Targeted Recovery](2026-2606.02011-extreme-low-bit-inference-in-reasoning-models-failure-modes-and-targeted.md)**  
+  実装：[✓](https://github.com/brain-lab-research/quantized-reasoning) ・ リポジトリ内被引用：3  
+  2ビット推論の失敗を推論過程の崩れとして診断し、半精度の計画と繰り返し救済を崩れた領域だけへ入れることで、MATH-500の正解率を8Bで17.2から74.2パーセントへ、32Bで65.0から87.2パーセントへ回復させた。
 
 - **2026-06 · [End-to-End Context Compression at Scale](2026-2606.09659-end-to-end-context-compression-at-scale.md)**  
   実装：[✓](https://github.com/LeonLixyz/LCLM) ・ リポジトリ内被引用：3  
@@ -84,9 +92,13 @@
   実装：[✓](https://github.com/yuezhouhu/residual-context-diffusion) ・ リポジトリ内被引用：3  
   マスク型拡散大規模言語モデル（dLLM）は、複数のトークン位置を同時に予測し、確信度が高い位置だけを確定しながら残りを反復更新する。SDAR-8Bでブロック長64のMATH500正答率は通常の逐次ノイズ除去（Sequential Denoising、SeqD）の64.20%から74.40%へ、AIME24は7.08%から18.75%へ改善する。
 
-- **2026-09 · [Low-Bit Recurrent States in Hybrid Language Models](2026-2609.30950-low-bit-recurrent-states-in-hybrid-language-models.md)**  
+- **2026-11 · [MOAI: Module-Optimizing Architecture for non-interactive secure transformer Inference](2026-2611.13641-moai-module-optimizing-architecture-for-non-interactive-secure-transform.md)**  
+  実装：[✓](https://github.com/dtc2025ag/MOAI) ・ リポジトリ内被引用：2  
+  準同型暗号による非対話型の安全なトランスフォーマー推論で、パッキング統一と回転なしの非線形評価とインターリーブバッチングにより回転を大幅に減らし、評価時間を52.8パーセント削減した研究。
+
+- **2026-09 · [Online Draft Co-Training for Speculative Decoding in Large-Scale, Long-Context RL Post-Training](2026-2609.07108-online-draft-co-training-for-speculative-decoding-in-large-scale-long-context-rl-post-training.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
-  再帰状態の量子化誤差が減衰率に応じて蓄積する点に着目し、グラミアン由来の持続重みと正規化範囲でビット幅を混合配分することで、較正なしに平均4ビットで過剰な負の対数尤度を最良の比較対象比3.3から27.9倍削減した。
+  長文脈RLで投機的復号のドラフトを方策と同時更新するため、分岐注意を文脈並列リングへ統合し、中間特徴をパイプライン外のTapChannelで輸送して、最大122B規模で学習品質を保ちつつ最大1.88倍の全体高速化を得る。
 
 - **2026-08 · [OpRAG: A Resource-Deterministic Runtime for GPU-Backed Multi-Stage RAG Workflows](2026-2608.08340-oprag-resource-deterministic-rag-runtime.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
@@ -103,10 +115,6 @@
 - **2026-06 · [Memory is Reconstructed, Not Retrieved: Graph Memory for LLM Agents](2026-2606.06036-memory-is-reconstructed-not-retrieved-graph-memory-for-llm-agents.md)**  
   実装：[✓](https://github.com/Ji-shuo/MRAgent) ・ リポジトリ内被引用：2  
   MRAgent（メモリ Reasoning 構成 for LLM Agents）は、対話記憶を「手掛かり（Cue）・関連タグ（Tag）・記憶内容（Content）」の三者関係として整理し、LLMが現在までに得た証拠に応じて次の検索操作を選ぶ能動的な記憶再構成を提案する。
-
-- **2026-06 · [Extreme Low-Bit Inference in Reasoning Models: Failure Modes and Targeted Recovery](2026-2606.02011-extreme-low-bit-inference-in-reasoning-models-failure-modes-and-targeted.md)**  
-  実装：[✓](https://github.com/brain-lab-research/quantized-reasoning) ・ リポジトリ内被引用：2  
-  2ビット推論の失敗を推論過程の崩れとして診断し、半精度の計画と繰り返し救済を崩れた領域だけへ入れることで、MATH-500の正解率を8Bで17.2から74.2パーセントへ、32Bで65.0から87.2パーセントへ回復させた。
 
 - **2026-06 · [Do Transformers Need Three Projections? Systematic Study of QKV Variants](2026-2606.04032-do-transformers-need-three-projections-systematic-study-of-qkv-variants.md)**  
   実装：[✓](https://github.com/anushamadan02/Do-Transformers-Need-3-Projections) ・ リポジトリ内被引用：2  
@@ -220,13 +228,21 @@
   実装：[✓](https://github.com/Shavit-Lab/Whisper) ・ リポジトリ内被引用：1  
   枝刈りで守るべきものを活性値の大きさから入力対の出力差へ広げ、層単位・ニューロン単位・二階再構成の三方式で、高いスパース率ほどスパースジーピーティーやワンダに対する改善が広がることを示す。
 
+- **2026-11 · [Quantizing Recurrent Language Models Is Easier Than You Think](2026-2611.01864-quantizing-recurrent-language-models-is-easier-than-you-think.md)**  
+  実装：[✓](https://github.com/camail-official/LoReS) ・ リポジトリ内被引用：1  
+  リカレント言語モデルの量子化を状態外と状態内へ分け、減衰型リカレンスは外れ値が弱く量子化しやすいことと、バリュー軸グルーピング・減衰ベース混合精度・確率的丸めからなるLoReSで状態を8ビット化しても大規模ハイブリッドの精度がほぼ保たれることを示す研究。
+
 - **2026-11 · [Perceive Once, Escalate on Demand: Handing Off Visual KV Memory from Small to Large VLMs](2026-2611.26902-perceive-once-escalate-on-demand-handing-off-visual-kv-memory-from-small.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   小さい視覚言語モデルのKVキャッシュを大きいモデルへ渡すとき、相手のキャッシュへの忠実な回帰ではなく相手自身の回答から写像を蒸留することで、履歴の再エンコードなしに大きいモデルの判断を引き出せることを示した、カスケードの受け渡し経路の研究。
 
-- **2026-11 · [MOAI: Module-Optimizing Architecture for non-interactive secure transformer Inference](2026-2611.13641-moai-module-optimizing-architecture-for-non-interactive-secure-transform.md)**  
-  実装：[✓](https://github.com/dtc2025ag/MOAI) ・ リポジトリ内被引用：1  
-  準同型暗号による非対話型の安全なトランスフォーマー推論で、パッキング統一と回転なしの非線形評価とインターリーブバッチングにより回転を大幅に減らし、評価時間を52.8パーセント削減した研究。
+- **2026-10 · [When Dynamic Scaling Fails: A Scale-State Feedback Governs Recurrent-State Quantization in Linear-Attention and SSM LLMs](2026-2610.15139-when-dynamic-scaling-fails-a-scale-state-feedback-governs-recurrent-stat.md)**  
+  実装：[✓](https://avalon-s.github.io/dynamic-scaling-fails/) ・ リポジトリ内被引用：1  
+  再帰状態の量子化が短い評価では安全に見えて長いデコードで崩れる現象を、曝露長という軸で測定し、動的スケーリングの破綻がスケールと状態のフィードバックであることを介入実験で示し、外れ値対策よりスケールの封じ込めが効くことを明らかにした分析研究。
+
+- **2026-10 · [Static Bootstrap Placement for Encrypted Language Model Decoding](2026-2610.04912-static-bootstrap-placement-for-encrypted-language-model-decoding.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  一つの静的な配置規則で暗号化デコードのブートストラップ費用を文脈長の閉形式にし、トークン選択から書き戻しまで暗号の下でループ全体をサーバ側で回してクライアントをオフラインにする方式。
 
 - **2026-10 · [ParaTTT: Parallelizing Test-Time Training Layers with Deep Memories](2026-2610.38255-parattt-parallelizing-test-time-training-layers-with-deep-memories.md)**  
   実装：[✓](https://github.com/ntumm120/paraTTT) ・ リポジトリ内被引用：1  
@@ -255,10 +271,6 @@
 - **2026-09 · [SMat-Attention: Structured Long-Context Sequence Modeling](2026-2609.36062-smat-attention-structured-long-context-sequence-modeling.md)**  
   実装：[✓](https://anonymous.4open.science/r/smat_attention/README.md) ・ リポジトリ内被引用：1  
   SMat-注意機構は、過去へのアクセスを「任意の過去トークン」か「全履歴を一つに要約」かの二択とせず、選択できる過去トークン集合の組合せ的な豊かさをVC次元dで制御する。実験では、Mamba-2やGated DeltaNetに学習可能なプロフィールと4つの要約読出しを追加し、複数キー検索で精度を改善した。
-
-- **2026-09 · [Online Draft Co-Training for Speculative Decoding in Large-Scale, Long-Context RL Post-Training](2026-2609.07108-online-draft-co-training-for-speculative-decoding-in-large-scale-long-context-rl-post-training.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  長文脈RLで投機的復号のドラフトを方策と同時更新するため、分岐注意を文脈並列リングへ統合し、中間特徴をパイプライン外のTapChannelで輸送して、最大122B規模で学習品質を保ちつつ最大1.88倍の全体高速化を得る。
 
 - **2026-09 · [HEAT: Faster Fully Homomorphic Inference via Approximations-Weights Co-Adaptation](2026-2609.01730-heat-faster-fully-homomorphic-inference-via-approximations-weights-co-ad.md)**  
   実装：[✓](https://github.com/gladia-research-group/heat) ・ リポジトリ内被引用：1  
@@ -315,6 +327,10 @@
 - **2026-06 · [Improving Visual Token Reduction via Rectifying Distortions for Efficient Multimodal LLM Inference](2026-2606.01711-improving-visual-token-reduction-via-rectifying-distortions-for-efficien.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   視覚トークン削減（Visual Token Reduction; VTR）は不要なパッチを削除したり、似た特徴を統合したりして系列を短くする。LLaVA-1.5-7Bの8種類の画像理解課題で、視覚トークンを576個から64個へ減らすHoloVの平均保持率は92.2%だが、RESTOREを加えると96.5%になる。
+
+- **2026-06 · [Do Value Vectors in Deep Layers Need Context from the Residual Stream?](2026-2606.02780-do-value-vectors-in-deep-layers-need-context-from-the-residual-stream.md)**  
+  実装：[✓](https://github.com/RiddleHe/nanochat) ・ リポジトリ内被引用：1  
+  通常の自己注意（self-注意機構）は、各層の残差ストリームから問い合わせベクトル（Query）、鍵ベクトル（Key）、値ベクトル（Value）を計算する。結果として、深い層では元のトークン自体の情報から作った値だけを用いる方が、標準の文脈依存値より良い検証損失を示した。
 
 - **2026-05 · [XtraMAC: An Efficient MAC Architecture for Mixed-Precision LLM Inference on FPGA](2026-2605.06052-xtramac-an-efficient-mac-architecture-for-mixed-precision-llm-inference-.md)**  
   実装：[✓](https://github.com/Xtra-Computing/XtraMAC) ・ リポジトリ内被引用：1  
@@ -546,10 +562,6 @@
   実装：[✓](https://github.com/Approximate-Science/llama.cpp-ridgefill) ・ リポジトリ内被引用：0  
   分割層の状態から後段層の入力を閉形式のリッジ回帰で予測し、後段層は自前の射影だけを実行してキャッシュを埋める、学習不要のプリフィル短縮法。末尾と選ばれた行は正確に計算する。Qwen3.8-27BでTTFT 1.25〜1.31倍、品質低下はRULERで1.2〜1.4ポイント（区間は0を含む）。
 
-- **2026-11 · [Quantizing Recurrent Language Models Is Easier Than You Think](2026-2611.01864-quantizing-recurrent-language-models-is-easier-than-you-think.md)**  
-  実装：[✓](https://github.com/camail-official/LoReS) ・ リポジトリ内被引用：0  
-  リカレント言語モデルの量子化を状態外と状態内へ分け、減衰型リカレンスは外れ値が弱く量子化しやすいことと、バリュー軸グルーピング・減衰ベース混合精度・確率的丸めからなるLoReSで状態を8ビット化しても大規模ハイブリッドの精度がほぼ保たれることを示す研究。
-
 - **2026-11 · [PURA: Video Token Pruning via Unified Spatiotemporal Redundancy Assessment](2026-2611.34521-pura-video-token-pruning-via-unified-spatiotemporal-redundancy-assessmen.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   各視覚トークンの空間参照と時間参照を表現誤差と重要度からなる1つの除去コストで競わせ、動画ごとに空間と時間の枝刈り配分を自動で決める学習不要の圧縮で、圧縮自体の時間を111.7倍短縮し保持率5パーセントでも比較対象の10パーセント時を上回る精度を保った動画トークン枝刈り。
@@ -662,10 +674,6 @@
   実装：[✓](https://github.com/RocoreMatrix/YANchor) ・ リポジトリ内被引用：0  
   回帰圧縮と局所注意に、重要度で残す検索可能な記憶アンカーを加え、生成時間は長さに比例しメモリは一定のまま、AIME平均82.93パーセントの長距離推論を実現する4B級モデル。
 
-- **2026-10 · [When Dynamic Scaling Fails: A Scale-State Feedback Governs Recurrent-State Quantization in Linear-Attention and SSM LLMs](2026-2610.15139-when-dynamic-scaling-fails-a-scale-state-feedback-governs-recurrent-stat.md)**  
-  実装：[✓](https://avalon-s.github.io/dynamic-scaling-fails/) ・ リポジトリ内被引用：0  
-  再帰状態の量子化が短い評価では安全に見えて長いデコードで崩れる現象を、曝露長という軸で測定し、動的スケーリングの破綻がスケールと状態のフィードバックであることを介入実験で示し、外れ値対策よりスケールの封じ込めが効くことを明らかにした分析研究。
-
 - **2026-10 · [Weighted State Souping for Efficient Long-Context Retrieval](2026-2610.25621-weighted-state-souping-for-efficient-long-context-retrieval.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   キャッシュしたチャンク状態をクエリ依存の重みで合成する方式で、混み合った長文脈でも選択的検索を保ち、上位N件だけ使うスパース版では符号化コストを文脈長ほぼ非依存にする。
@@ -693,10 +701,6 @@
 - **2026-10 · [TAP: Efficient Long-Horizon Agent Pruning via Trajectory-Anchored Recovery](2026-2610.09074-tap-efficient-long-horizon-agent-pruning-via-trajectory-anchored-recover.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   教師軌跡へ文脈を固定したオンポリシー蒸留と、その回復目的によるチャネル再評価を交互に回す反復プルーニングで、RL訓練エージェントのFFNを60〜80パーセント削ってもタスク成功率を大きく保ち、成功あたり費用を下げる枠組み。
-
-- **2026-10 · [Static Bootstrap Placement for Encrypted Language Model Decoding](2026-2610.04912-static-bootstrap-placement-for-encrypted-language-model-decoding.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  一つの静的な配置規則で暗号化デコードのブートストラップ費用を文脈長の閉形式にし、トークン選択から書き戻しまで暗号の下でループ全体をサーバ側で回してクライアントをオフラインにする方式。
 
 - **2026-10 · [SpectrumQuant: Spectrum Alignment for LLM Quantization](2026-2610.20303-spectrumquant-spectrum-alignment-for-llm-quantization.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1385,10 +1389,6 @@
 - **2026-06 · [Does the Same Token Mean the Same State? MoE Routing as Signal for Reasoning Control](2026-2606.22798-does-the-same-token-mean-the-same-state-moe-routing-as-signal-for-reason.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   同一トークンIDでもMoEルータが選ぶエキスパート状態が問題文脈や解答ベースンを分離する性質を用い、解答文字列を読まずに境界・デリミタ窓のルーティングK近傍密度で複数ロールアウトを選択するRADを提案し、数学で多数決並み・コードやエージェントパッチ選択で優位な選択を達成した。
-
-- **2026-06 · [Do Value Vectors in Deep Layers Need Context from the Residual Stream?](2026-2606.02780-do-value-vectors-in-deep-layers-need-context-from-the-residual-stream.md)**  
-  実装：[✓](https://github.com/RiddleHe/nanochat) ・ リポジトリ内被引用：0  
-  通常の自己注意（self-注意機構）は、各層の残差ストリームから問い合わせベクトル（Query）、鍵ベクトル（Key）、値ベクトル（Value）を計算する。結果として、深い層では元のトークン自体の情報から作った値だけを用いる方が、標準の文脈依存値より良い検証損失を示した。
 
 - **2026-06 · [CRePE: Convolution-aware Relative Importance in Post-training Pruning with Efficient Search](2026-2606.01544-crepe-convolution-aware-relative-importance-in-post-training-pruning-wit.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -3733,7 +3733,7 @@
 ### 4年前（2023-01〜2023-12）
 
 - **2023-08 · [YaRN: Efficient Context Window Extension of Large Language Models](2023-2309.00071-yarn-efficient-context-window-extension-of-large-language-models.md)**  
-  実装：[✓](https://github.com/jquesnelle/yarn) ・ リポジトリ内被引用：159  
+  実装：[✓](https://github.com/jquesnelle/yarn) ・ リポジトリ内被引用：160  
   大規模言語モデルの回転位置埋め込み（Rotary Position Embedding、RoPE）は、クエリとキーを位置に応じた角度だけ回転し、両者の内積が相対位置を反映するように設計される。128Kまでのパスキー検索では7B・13Bとも平均正答率99.4%を報告する。
 
 - **2023-10 · [Ring Attention with Blockwise Transformers for Near-Infinite Context](2023-2310.01889-ring-attention-blockwise-transformers.md)**  
@@ -4121,6 +4121,6 @@
 ### 10年前（2017-01〜2017-12）
 
 - **2017-01 · [Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer](2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md)**  
-  実装：✓ ・ リポジトリ内被引用：412  
+  実装：✓ ・ リポジトリ内被引用：414  
   本論文は、ニューラルネットワークの総パラメータ数を増やすと各入力での計算量も増えるという密なモデルの制約を、入力ごとに一部の専門家だけを実行する条件付き計算によって緩和した基礎研究である。モデルの総容量を大きくしても、活性化する専門家数を固定すれば入力一件あたりの専門家演算量はほぼ一定にできる。ただし専門家を増やすだけでは高速にならない。
 <!-- survey:auto:end -->
