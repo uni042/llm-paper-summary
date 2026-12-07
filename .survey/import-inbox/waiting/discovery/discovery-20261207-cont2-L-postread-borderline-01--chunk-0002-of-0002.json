@@ -1,0 +1,48 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261207-cont2-L::chunk-0002-of-0002",
+  "reference_main_sha": "a52503236fdb37196094a0b91768fea687afc89a",
+  "record_count": 2,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.34942",
+      "identity_tokens": [
+        "arXiv:2609.34942",
+        "https://arxiv.org/abs/2609.34942"
+      ],
+      "title": "Resolution as a First-Class Decision: Task-Conditioned Routing for Efficient Multimodal Large Language Models",
+      "reason": "Task-Conditioned Resolution RoutingはMLLMで入力解像度を静的ハイパーパラメータとせず、軽量なクロスモーダルルータがクエリごとに最小十分な圧縮レベルを予測する研究である。視覚トークン削減という推論効率の入口を扱うが、中心はルータ学習と50万件データセット構築であり、推論システムとしての実行機構の評価は限定的なためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2609.34942",
+      "body_check": "research_fulltext_relevance_review: arXiv HTML全文テキストを取得し、要旨・手法構成・結論を確認して関連性を再判定した",
+      "first_checked_at": "2026-12-07T17:10:00+09:00",
+      "last_checked_at": "2026-12-07T17:10:00+09:00",
+      "linked_from": [
+        "worker-worklist-45.json research_audit rank 85"
+      ]
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.30784",
+      "identity_tokens": [
+        "arXiv:2609.30784",
+        "https://arxiv.org/abs/2609.30784"
+      ],
+      "title": "Symbiotic Architecture for Post-Hoc Audio Extension of Frozen Language Models",
+      "reason": "凍結LLMの重みを更新せず、インジェクタが音声条件ベクトルをKVキャッシュへ直接書き込むことで音声理解を持たせる共生アーキテクチャである。KVキャッシュへの注入という機構は推論基盤に触れるが、目的はモダリティ拡張という能力付与であり、効率化は注入コストの副次的な主張に留まるためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2609.30784",
+      "body_check": "research_fulltext_relevance_review: arXiv HTML全文テキストを取得し、要旨・手法構成・結論を確認して関連性を再判定した",
+      "first_checked_at": "2026-12-07T17:10:00+09:00",
+      "last_checked_at": "2026-12-07T17:10:00+09:00",
+      "linked_from": [
+        "worker-worklist-00.json research_audit rank 87"
+      ]
+    }
+  ],
+  "parent_run_key": "muse-20261207-cont2-L",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 22
+}

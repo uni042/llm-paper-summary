@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-7d3677535be7d277-border-020",
+  "operation": "mark_borderline",
+  "canonical_id": "arXiv:2609.34590",
+  "reason": "Answer-Convergence Stoppingは長文をチャンク単位に読む際、各チャンク後に凍結モデルの現在の答え状態をプローブし、確信度と安定性が満たされれば学習不要で読み止める規則である。読み込み計算の早期停止は推論効率に直接触れるが、対象は長文読解の停止判定に限られ、サービングやメモリ機構への展開はないためborderlineとする。",
+  "title": "The Model Knows When to Stop: Training-Free Early Stopping for Long-Context Reading",
+  "identity_tokens": [
+    "arXiv:2609.34590",
+    "https://arxiv.org/abs/2609.34590"
+  ],
+  "linked_from": [
+    "worker-worklist-30.json research_audit rank 85"
+  ],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7d3677535be7",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}
