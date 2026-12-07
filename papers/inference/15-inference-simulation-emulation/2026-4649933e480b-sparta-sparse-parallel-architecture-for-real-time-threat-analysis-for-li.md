@@ -1,7 +1,7 @@
 ---
-canonical_id: "DOI:10.3390/fi18020088"
+canonical_id: DOI:10.3390/fi18020088
 arxiv_id: null
-doi: "10.3390/fi18020088"
+doi: 10.3390/fi18020088
 openreview_id: null
 arxiv_categories:
   primary: null
@@ -9,49 +9,76 @@ arxiv_categories:
 last_audited: null
 audit_version: 0
 quality_self_review_passed: true
-quality_self_review_version: "2026-10-07-v1"
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 5217
 quality_method_chars: 1978
 quality_evaluation_chars: 753
 quality_limitation_chars: 333
-storage_targets: ["papers/inference/99-other-inference-systems"]
-bottlenecks: ["非構造化枝刈りの細粒度な非ゼロ分布とテンソルコアの粗いタイル計算の不一致", "共有メモリのバンク競合による帯域低下と遅延のばらつき", "スパース形式の復号に伴う実行時オーバーヘッド"]
-hardware_details: "評価は実機ではなく、GPGPU-Sim 4.0／Accel-Simによるサイクル精度シミュレーション（RTX 3070相当の構成）、電力はAccelWattch、面積はSamsung 8nmプロセスへの換算"
-quality_effect: "無損失（重みの配置換えとアドレス変換のみで、計算結果そのものは変えない。枝刈り自体の近似は前提として与えられる）"
-evidence_locations: ["Abstract", "Section 4.1", "Section 4.2", "Section 5.1", "Section 5.2", "Section 6.1", "Section 6.2", "Section 6.3", "Section 6.4", "Section 6.5", "Figure 7", "Figure 8", "Figure 10", "Figure 11", "Table 2"]
+storage_targets:
+- papers/inference/99-other-inference-systems
+bottlenecks:
+- 非構造化枝刈りの細粒度な非ゼロ分布とテンソルコアの粗いタイル計算の不一致
+- 共有メモリのバンク競合による帯域低下と遅延のばらつき
+- スパース形式の復号に伴う実行時オーバーヘッド
+hardware_details: 評価は実機ではなく、GPGPU-Sim 4.0／Accel-Simによるサイクル精度シミュレーション（RTX 3070相当の構成）、電力はAccelWattch、面積はSamsung 8nmプロセスへの換算
+quality_effect: 無損失（重みの配置換えとアドレス変換のみで、計算結果そのものは変えない。枝刈り自体の近似は前提として与えられる）
+evidence_locations:
+- Abstract
+- Section 4.1
+- Section 4.2
+- Section 5.1
+- Section 5.2
+- Section 6.1
+- Section 6.2
+- Section 6.3
+- Section 6.4
+- Section 6.5
+- Figure 7
+- Figure 8
+- Figure 10
+- Figure 11
+- Table 2
 references:
-  - canonical_id: arXiv:2302.13971
-  - canonical_id: arXiv:2309.10305
-  - canonical_id: arXiv:1609.07843
+- canonical_id: arXiv:2302.13971
+- canonical_id: arXiv:2309.10305
+- canonical_id: arXiv:1609.07843
 references_checked_at: 2026-12-07
 references_source: primary-reference-section
 references_total: 32
-title: "SPARTA: Sparse Parallel Architecture for Real-Time Threat Analysis for Lightweight Edge Network Defense"
-summary: "非構造化枝刈りで得た細粒度のスパース重みは、テンソルコアの粗いタイル単位計算ではゼロ要素の計算が無駄になり、共有メモリのバンク競合で帯域も落ちる。本論文のSPARTAは、重みの再編成をオフラインへ寄せ、実行時は小さなアドレス変換回路だけで済ませる協調設計である。類似した列同士を寄せる順列でスパース分布を整えたうえで、行位置が重なるサブコア同士は併合しないという制約をグラフ彩色問題として解き、非ゼロをテンソルコアのタイルへ衝突なく詰め込む。実行時は、共有メモリ入出力の直前に置いたオフセット駆動のアドレス再配置回路が活性値をその場で集め直し、二重バッファのパイプラインで転送と計算を重ねる。Accel-Simによるシミュレーション評価では、LLaMA系モデルのスパース行列積でFlash-LLM比で平均2.35倍（最大5.05倍）、エンドツーエンド推論で同3.0倍を報告し、追加回路の面積はGPUダイの0.2%程度と見積もる。評価は実機ではなくシミュレーションである。応用動機はエッジでのネットワーク脅威解析だが、機構と評価の実体はスパースLLM推論の高速化である。"
-list_summary: "非構造化枝刈りの重みを、グラフ彩色で解く衝突なし併合と列順列でテンソルコアのタイルへ詰め直し、共有メモリ直前のアドレス再配置回路で活性値を集めるスパース推論の協調設計。シミュレーションでFlash-LLM比平均2.35倍（演算子）、エンドツーエンド3.0倍を報告する。"
+title: 'SPARTA: Sparse Parallel Architecture for Real-Time Threat Analysis for Lightweight Edge Network Defense'
+summary: 非構造化枝刈りで得た細粒度のスパース重みは、テンソルコアの粗いタイル単位計算ではゼロ要素の計算が無駄になり、共有メモリのバンク競合で帯域も落ちる。本論文のSPARTAは、重みの再編成をオフラインへ寄せ、実行時は小さなアドレス変換回路だけで済ませる協調設計である。類似した列同士を寄せる順列でスパース分布を整えたうえで、行位置が重なるサブコア同士は併合しないという制約をグラフ彩色問題として解き、非ゼロをテンソルコアのタイルへ衝突なく詰め込む。実行時は、共有メモリ入出力の直前に置いたオフセット駆動のアドレス再配置回路が活性値をその場で集め直し、二重バッファのパイプラインで転送と計算を重ねる。Accel-Simによるシミュレーション評価では、LLaMA系モデルのスパース行列積でFlash-LLM比で平均2.35倍（最大5.05倍）、エンドツーエンド推論で同3.0倍を報告し、追加回路の面積はGPUダイの0.2%程度と見積もる。評価は実機ではなくシミュレーションである。応用動機はエッジでのネットワーク脅威解析だが、機構と評価の実体はスパースLLM推論の高速化である。
+list_summary: 非構造化枝刈りの重みを、グラフ彩色で解く衝突なし併合と列順列でテンソルコアのタイルへ詰め直し、共有メモリ直前のアドレス再配置回路で活性値を集めるスパース推論の協調設計。シミュレーションでFlash-LLM比平均2.35倍（演算子）、エンドツーエンド3.0倍を報告する。
 authors:
-  - "Shi Li"
-  - "Xiyun Mi"
-  - "Lin Zhang"
-  - "Ye Lu"
-authors_affiliations: "College of Cryptology and Cyber Science, Nankai University; Chinese Institute of New Generation Artificial Intelligence Development Strategies, Nankai University"
+- Shi Li
+- Xiyun Mi
+- Lin Zhang
+- Ye Lu
+authors_affiliations: College of Cryptology and Cyber Science, Nankai University; Chinese Institute of New Generation Artificial Intelligence Development Strategies, Nankai University
 published: 2026-02-06
-publication: "Future Internet 2026, 18(2), 88 (MDPI)"
-publication_type: "journal"
-publication_status: "Published"
-lineage: "papers/inference/99-other-inference-systems"
-topics: ["スパース推論", "枝刈り", "テンソルコア", "ハードウェア協調設計", "エッジ推論"]
-importance: "スパース重みの併合可否をグラフ彩色へ帰着させ、バンク競合なしをオフラインで保証してから実行時回路を最小化する設計分担を示した研究。スパース推論アクセラレータの配置換え系譜に位置する。"
-hardware_evaluation: "シミュレーション評価のみ（Accel-Sim／GPGPU-Sim 4.0、RTX 3070相当構成）。実GPUでの実測はない。"
-source: "https://doi.org/10.3390/fi18020088"
-sources: ["https://doi.org/10.3390/fi18020088", "https://www.mdpi.com/1999-5903/18/2/88"]
+publication: Future Internet 2026, 18(2), 88 (MDPI)
+publication_type: journal
+publication_status: Published
+lineage: papers/inference/99-other-inference-systems
+topics:
+- スパース推論
+- 枝刈り
+- テンソルコア
+- ハードウェア協調設計
+- エッジ推論
+importance: スパース重みの併合可否をグラフ彩色へ帰着させ、バンク競合なしをオフラインで保証してから実行時回路を最小化する設計分担を示した研究。スパース推論アクセラレータの配置換え系譜に位置する。
+hardware_evaluation: シミュレーション評価のみ（Accel-Sim／GPGPU-Sim 4.0、RTX 3070相当構成）。実GPUでの実測はない。
+source: https://doi.org/10.3390/fi18020088
+sources:
+- https://doi.org/10.3390/fi18020088
+- https://www.mdpi.com/1999-5903/18/2/88
 code: null
-implementation: "GPGPU-Sim 4.0とAccel-Simを拡張したシミュレータ実装。コード公開の記載はなく、シミュレーションデータは著者への請求で提供とされる。"
+implementation: GPGPU-Sim 4.0とAccel-Simを拡張したシミュレータ実装。コード公開の記載はなく、シミュレーションデータは著者への請求で提供とされる。
 last_checked: 2026-12-07
 worker_id: muse
 worker_run_key: muse-20261207-cont1-E
-worker_completed_at: "2026-12-07T12:55:00+09:00"
+worker_completed_at: '2026-12-07T12:55:00+09:00'
 reference_main_sha: 0f2ff2a721a9ee323df44dd8b47497b65b343a57
+implementation_status: official-code-not-confirmed
 ---
 
 # SPARTA: Sparse Parallel Architecture for Real-Time Threat Analysis for Lightweight Edge Network Defense

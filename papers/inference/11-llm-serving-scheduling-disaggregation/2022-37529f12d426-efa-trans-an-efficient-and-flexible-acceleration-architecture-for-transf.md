@@ -1,7 +1,7 @@
 ---
-canonical_id: "DOI:10.3390/electronics11213550"
+canonical_id: DOI:10.3390/electronics11213550
 arxiv_id: null
-doi: "10.3390/electronics11213550"
+doi: 10.3390/electronics11213550
 openreview_id: null
 arxiv_categories:
   primary: null
@@ -9,49 +9,75 @@ arxiv_categories:
 last_audited: null
 audit_version: 0
 quality_self_review_passed: true
-quality_self_review_version: "2026-10-07-v1"
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 5490
 quality_method_chars: 2530
 quality_evaluation_chars: 575
 quality_limitation_chars: 292
-storage_targets: ["papers/inference/99-other-inference-systems"]
-bottlenecks: ["演算子ごとに専用回路を並べる設計の構成不可能性", "非線形関数（ソフトマックス・層正規化）がクリティカルパスに乗る遅延", "密計算とスパース計算で別系統になる非互換性"]
-hardware_details: "Xilinx ZCU102 FPGAへRTL実装。密構成185MHz、密・スパース両対応構成150MHz。比較用のCPUはIntel Core i5-4460、GPUはNVIDIA RTX 3060（PyTorch実行）"
-quality_effect: "近似（INT8量子化と枝刈りを併用）。IWSLT 2016独英翻訳でBLEUは枝刈り後に30.41→31.05、INT8量子化後に30.65と報告"
-evidence_locations: ["Abstract", "Section 3.1", "Section 3.2", "Section 3.3", "Section 3.4", "Section 3.5", "Section 3.6", "Section 4", "Section 5.1", "Section 5.3", "Section 5.4", "Table 4", "Table 5", "Table 6"]
+storage_targets:
+- papers/inference/99-other-inference-systems
+bottlenecks:
+- 演算子ごとに専用回路を並べる設計の構成不可能性
+- 非線形関数（ソフトマックス・層正規化）がクリティカルパスに乗る遅延
+- 密計算とスパース計算で別系統になる非互換性
+hardware_details: Xilinx ZCU102 FPGAへRTL実装。密構成185MHz、密・スパース両対応構成150MHz。比較用のCPUはIntel Core i5-4460、GPUはNVIDIA RTX 3060（PyTorch実行）
+quality_effect: 近似（INT8量子化と枝刈りを併用）。IWSLT 2016独英翻訳でBLEUは枝刈り後に30.41→31.05、INT8量子化後に30.65と報告
+evidence_locations:
+- Abstract
+- Section 3.1
+- Section 3.2
+- Section 3.3
+- Section 3.4
+- Section 3.5
+- Section 3.6
+- Section 4
+- Section 5.1
+- Section 5.3
+- Section 5.4
+- Table 4
+- Table 5
+- Table 6
 references:
-  - canonical_id: arXiv:1810.04805
-  - canonical_id: arXiv:2010.11929
-  - canonical_id: arXiv:2012.09852
-  - canonical_id: arXiv:2009.08065
-  - canonical_id: arXiv:1711.02782
+- canonical_id: arXiv:1810.04805
+- canonical_id: arXiv:2010.11929
+- canonical_id: arXiv:2012.09852
+- canonical_id: arXiv:2009.08065
+- canonical_id: arXiv:1711.02782
 references_checked_at: 2026-12-07
 references_source: primary-reference-section
 references_total: 19
-title: "EFA-Trans: An Efficient and Flexible Acceleration Architecture for Transformers"
-summary: "TransformerのFPGAアクセラレータは、演算子ごとに専用回路を並べる設計では構成変更に弱く、層全体の推論を最後まで実行できないものも多い。本論文のEFA-Transは、並列度を設定可能な行列計算アレイ（MCA）を中心に、ソフトマックス専用コアと層正規化専用コア、転置を書き込み時に済ませるオンチップメモリ、バンクバランス枝刈りに対応するスパース前処理ユニットを組み合わせ、密計算とスパース計算の両方を同一アーキテクチャで実行できるようにしたFPGA向け推論アーキテクチャである。二重バッファによる細粒度スケジューリングで転送と計算を重ね、性能解析モデルで並列度と枝刈り率の組合せを決める。Xilinx ZCU102への実装では、エネルギー効率がCPU比23.74倍・GPU比7.58倍、DSPあたりスループットが先行FPGA実装比で3.59〜21.07倍と報告する。評価はIWSLT 2016の小規模なTransformer翻訳モデル1層中心であり、現在の大規模言語モデルのサービングとは規模が大きく異なる。"
-list_summary: "設定可能な行列計算アレイ、ソフトマックス／層正規化の専用コア、転置を済ませるメモリ設計とスパース前処理で、Transformer層全体の推論を密・スパース両対応で実行するFPGAアクセラレータ。ZCU102実装でCPU比23.74倍・GPU比7.58倍のエネルギー効率を報告する。"
+title: 'EFA-Trans: An Efficient and Flexible Acceleration Architecture for Transformers'
+summary: TransformerのFPGAアクセラレータは、演算子ごとに専用回路を並べる設計では構成変更に弱く、層全体の推論を最後まで実行できないものも多い。本論文のEFA-Transは、並列度を設定可能な行列計算アレイ（MCA）を中心に、ソフトマックス専用コアと層正規化専用コア、転置を書き込み時に済ませるオンチップメモリ、バンクバランス枝刈りに対応するスパース前処理ユニットを組み合わせ、密計算とスパース計算の両方を同一アーキテクチャで実行できるようにしたFPGA向け推論アーキテクチャである。二重バッファによる細粒度スケジューリングで転送と計算を重ね、性能解析モデルで並列度と枝刈り率の組合せを決める。Xilinx ZCU102への実装では、エネルギー効率がCPU比23.74倍・GPU比7.58倍、DSPあたりスループットが先行FPGA実装比で3.59〜21.07倍と報告する。評価はIWSLT 2016の小規模なTransformer翻訳モデル1層中心であり、現在の大規模言語モデルのサービングとは規模が大きく異なる。
+list_summary: 設定可能な行列計算アレイ、ソフトマックス／層正規化の専用コア、転置を済ませるメモリ設計とスパース前処理で、Transformer層全体の推論を密・スパース両対応で実行するFPGAアクセラレータ。ZCU102実装でCPU比23.74倍・GPU比7.58倍のエネルギー効率を報告する。
 authors:
-  - "Xin Yang"
-  - "Tao Su"
-authors_affiliations: "School of Electronics and Information Technology, Sun Yat-sen University"
+- Xin Yang
+- Tao Su
+authors_affiliations: School of Electronics and Information Technology, Sun Yat-sen University
 published: 2022-10-31
-publication: "Electronics 2022, 11(21), 3550 (MDPI)"
-publication_type: "journal"
-publication_status: "Published"
-lineage: "papers/inference/99-other-inference-systems"
-topics: ["FPGAアクセラレータ", "Transformer推論", "ハードウェア設計", "スパース計算", "オンチップメモリ"]
-importance: "Transformer専用FPGA設計において、構成可能な計算アレイと非線形コアの最適化、密・スパース両対応を1つのアーキテクチャへ統合した初期の実装研究。後のTransformerアクセラレータ設計の比較対象として位置する。"
-hardware_evaluation: "実機評価。Xilinx ZCU102へRTL実装し、Vivado 2019.2で合成・配置。CPU／GPUとの比較も実測。"
-source: "https://doi.org/10.3390/electronics11213550"
-sources: ["https://doi.org/10.3390/electronics11213550", "https://www.mdpi.com/2079-9292/11/21/3550"]
+publication: Electronics 2022, 11(21), 3550 (MDPI)
+publication_type: journal
+publication_status: Published
+lineage: papers/inference/99-other-inference-systems
+topics:
+- FPGAアクセラレータ
+- Transformer推論
+- ハードウェア設計
+- スパース計算
+- オンチップメモリ
+importance: Transformer専用FPGA設計において、構成可能な計算アレイと非線形コアの最適化、密・スパース両対応を1つのアーキテクチャへ統合した初期の実装研究。後のTransformerアクセラレータ設計の比較対象として位置する。
+hardware_evaluation: 実機評価。Xilinx ZCU102へRTL実装し、Vivado 2019.2で合成・配置。CPU／GPUとの比較も実測。
+source: https://doi.org/10.3390/electronics11213550
+sources:
+- https://doi.org/10.3390/electronics11213550
+- https://www.mdpi.com/2079-9292/11/21/3550
 code: null
-implementation: "RTLで開発しVivado 2019.2で実装。コード公開の記載はなく、データは著者への請求制とされる。"
+implementation: RTLで開発しVivado 2019.2で実装。コード公開の記載はなく、データは著者への請求制とされる。
 last_checked: 2026-12-07
 worker_id: muse
 worker_run_key: muse-20261207-cont1-E
-worker_completed_at: "2026-12-07T13:00:00+09:00"
+worker_completed_at: '2026-12-07T13:00:00+09:00'
 reference_main_sha: 0f2ff2a721a9ee323df44dd8b47497b65b343a57
+implementation_status: official-code-not-confirmed
 ---
 
 # EFA-Trans: An Efficient and Flexible Acceleration Architecture for Transformers
