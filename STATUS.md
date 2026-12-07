@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-12-07 18:05:43 JST**
+> 自動生成: **2026-12-07 20:34:10 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -13,8 +13,8 @@
 |---|---:|
 | 収録候補論文数 | **2187** |
 | 未claim Research job | **2187** |
-| 直近24hのResearch処理完了 | **146** |
-| 最終Research処理完了 | **12-07 18:05:00 JST** |
+| 直近24hのResearch処理完了 | **149** |
+| 最終Research処理完了 | **12-07 18:50:00 JST** |
 | 最終Discovery探索完了 | **12-07 17:15:40 JST** |
 | 整合性異常 | **0** |
 
@@ -116,7 +116,7 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **12-07 11:04:58 JST（7時間0分前）** |
+| 最終maintenance完了 | **12-07 11:04:58 JST（9時間29分前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |
@@ -136,16 +136,16 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | 指標 | 現在値 |
 |---|---:|
-| 直近6hのResearch完了 | **111** |
-| 直近6hのDiscovery run | **16** |
-| 直近6hのDiscovery本文確認・分類 | **36** |
-| 最終Research完了 | **12-07 18:05:00 JST** |
+| 直近6hのResearch完了 | **73** |
+| 直近6hのDiscovery run | **5** |
+| 直近6hのDiscovery本文確認・分類 | **25** |
+| 最終Research完了 | **12-07 18:50:00 JST** |
 | 最終Discovery完了 | **12-07 17:15:40 JST** |
 
 ### 最新Library-first run
 
-- Research: **12-07 18:05:00 JST** / worker — / run muse-20261207-cont2-K / 成果 **20件**
-  - evidence: .survey/import-inbox/results/research/2026-2611.04488-perseus-a-full-stack-system-for-homomorphic-model-inference.json
+- Research: **12-07 18:50:00 JST** / worker — / run muse-20261207-cont2-K / 成果 **23件**
+  - evidence: .survey/import-inbox/results/research/2026-2611.05269-toolsched-resource-efficient-tool-scheduling-for-shared-host-llm-agents.json
 - Discovery: **12-07 17:15:40 JST** / worker muse / run muse-20261207-cont2-K
   - 本文確認・分類 **1件** / accept **0件** / unrelated+borderline **1件**
   - evidence: .survey/import-inbox/results/discovery/discovery-20261207-cont2-K-postread-k2-01.json
