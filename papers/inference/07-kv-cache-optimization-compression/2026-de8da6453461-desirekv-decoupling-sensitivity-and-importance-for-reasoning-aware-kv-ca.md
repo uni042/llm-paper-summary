@@ -1,65 +1,84 @@
 ---
-canonical_id: "DOI:10.1609/aaai.v40i25.39187"
-doi: "10.1609/aaai.v40i25.39187"
+canonical_id: DOI:10.1609/aaai.v40i25.39187
+doi: 10.1609/aaai.v40i25.39187
 openreview_id: null
 last_audited: null
 audit_version: 0
 quality_self_review_passed: true
-quality_self_review_version: "2026-10-07-v1"
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 5850
 quality_method_chars: 2267
 quality_evaluation_chars: 1231
 quality_limitation_chars: 333
-storage_targets: ["papers/inference/99-other-inference-systems"]
-bottlenecks: ["推論モデルの長い思考連鎖が作るKVキャッシュのメモリ増大", "重要度と量子化感度を同一視する一様な圧縮判断"]
-hardware_details: "NVIDIA H20 GPU（メモリ96GB条件でスループット計測）。対象はDeepSeek-R1-Distill-Qwen-7BとDeepSeek-R1-Distill-Llama-8B"
-quality_effect: "近似（KVキャッシュの量子化とエビクションを併用）。平均精度損失はBF16比で1.2%と1.0%"
-evidence_locations: ["abstract", "Table 1", "Table 2", "Table 3", "Table 4", "Figure 2", "Figure 3", "Figure 5"]
+storage_targets:
+- papers/inference/99-other-inference-systems
+bottlenecks:
+- 推論モデルの長い思考連鎖が作るKVキャッシュのメモリ増大
+- 重要度と量子化感度を同一視する一様な圧縮判断
+hardware_details: NVIDIA H20 GPU（メモリ96GB条件でスループット計測）。対象はDeepSeek-R1-Distill-Qwen-7BとDeepSeek-R1-Distill-Llama-8B
+quality_effect: 近似（KVキャッシュの量子化とエビクションを併用）。平均精度損失はBF16比で1.2%と1.0%
+evidence_locations:
+- abstract
+- Table 1
+- Table 2
+- Table 3
+- Table 4
+- Figure 2
+- Figure 3
+- Figure 5
 references:
-  - canonical_id: arXiv:2404.14469
-  - canonical_id: arXiv:2406.02069
-  - canonical_id: arXiv:2401.18079
-  - canonical_id: arXiv:2402.02750
-  - canonical_id: arXiv:2410.10819
-  - canonical_id: arXiv:2410.21465
-  - canonical_id: arXiv:2502.00299
-  - canonical_id: arXiv:2103.03874
-  - canonical_id: arXiv:2110.14168
-  - canonical_id: arXiv:2403.01241
-  - canonical_id: arXiv:2407.11550
-  - canonical_id: arXiv:2412.12094
-  - canonical_id: arXiv:2501.12948
+- canonical_id: arXiv:2404.14469
+- canonical_id: arXiv:2406.02069
+- canonical_id: arXiv:2401.18079
+- canonical_id: arXiv:2402.02750
+- canonical_id: arXiv:2410.10819
+- canonical_id: arXiv:2410.21465
+- canonical_id: arXiv:2502.00299
+- canonical_id: arXiv:2103.03874
+- canonical_id: arXiv:2110.14168
+- canonical_id: arXiv:2403.01241
+- canonical_id: arXiv:2407.11550
+- canonical_id: arXiv:2412.12094
+- canonical_id: arXiv:2501.12948
 references_checked_at: 2026-12-07
 references_source: primary-reference-section
 references_total: 38
-title: "DesireKV: Decoupling Sensitivity and Importance for Reasoning-Aware KV Cache Compression"
-summary: "思考連鎖を長く生成する推論モデルでは、生成トークン数が1万を超えるとKVキャッシュがモデル重みを上回るメモリを消費する。従来のKVキャッシュ圧縮は、注意スコアで測る重要度だけを頼りにエビクションや量子化を決めてきたが、本論文は推論系列では重要度と量子化への感度がほぼ無相関（決定係数0.018）であり、混同すると精度が崩れることを示す。DesireKVは、直近トークンの注意で履歴トークンの重要度を測り、キーのブロック単位の外れ値統計で感度を測る2軸の座標系を作り、重要で頑健なトークンは量子化、重要で敏感なトークンは高精度保持、重要でないトークンはエビクションという象限別の処置を周期的に適用する。さらに生成信頼度が急落した直後のトークンを推論の転換点として保護する。DeepSeek-R1-Distill-Llama-8Bでは平均2.9ビット相当まで圧縮しながら精度損失を平均1.0%に抑え、96GB制約下でBF16比193.1%のスループット改善を報告する。"
-list_summary: "推論系列ではKVキャッシュの重要度と量子化感度がほぼ独立である点に着目し、注意による重要度とキーの外れ値統計による感度を別々に測って、保持・量子化・エビクションを象限別に割り当てる周期圧縮方式。推論の転換点トークンの保護も組み合わせ、約5.5倍のメモリ削減と最大2.93倍のスループットを精度損失約1%で実現する。"
+title: 'DesireKV: Decoupling Sensitivity and Importance for Reasoning-Aware KV Cache Compression'
+summary: 思考連鎖を長く生成する推論モデルでは、生成トークン数が1万を超えるとKVキャッシュがモデル重みを上回るメモリを消費する。従来のKVキャッシュ圧縮は、注意スコアで測る重要度だけを頼りにエビクションや量子化を決めてきたが、本論文は推論系列では重要度と量子化への感度がほぼ無相関（決定係数0.018）であり、混同すると精度が崩れることを示す。DesireKVは、直近トークンの注意で履歴トークンの重要度を測り、キーのブロック単位の外れ値統計で感度を測る2軸の座標系を作り、重要で頑健なトークンは量子化、重要で敏感なトークンは高精度保持、重要でないトークンはエビクションという象限別の処置を周期的に適用する。さらに生成信頼度が急落した直後のトークンを推論の転換点として保護する。DeepSeek-R1-Distill-Llama-8Bでは平均2.9ビット相当まで圧縮しながら精度損失を平均1.0%に抑え、96GB制約下でBF16比193.1%のスループット改善を報告する。
+list_summary: 推論系列ではKVキャッシュの重要度と量子化感度がほぼ独立である点に着目し、注意による重要度とキーの外れ値統計による感度を別々に測って、保持・量子化・エビクションを象限別に割り当てる周期圧縮方式。推論の転換点トークンの保護も組み合わせ、約5.5倍のメモリ削減と最大2.93倍のスループットを精度損失約1%で実現する。
 authors:
-  - "Pengyu Cheng"
-  - "Jiacheng Wang"
-  - "Tianle Chen"
-  - "Bei Liu"
-  - "Xiaofeng Hou"
-  - "Jiacheng Liu"
-authors_affiliations: "香港科技大学、西安交通大学、上海交通大学"
+- Pengyu Cheng
+- Jiacheng Wang
+- Tianle Chen
+- Bei Liu
+- Xiaofeng Hou
+- Jiacheng Liu
+authors_affiliations: 香港科技大学、西安交通大学、上海交通大学
 published: 2026-01-01
-publication: "Proceedings of the AAAI Conference on Artificial Intelligence (AAAI-26)"
-publication_type: "conference"
-publication_status: "Published"
-lineage: "papers/inference/99-other-inference-systems"
-topics: ["KVキャッシュ圧縮", "推論モデル", "混合精度量子化", "エビクション", "思考連鎖"]
-importance: "KVキャッシュ圧縮の判断軸を重要度の1軸から重要度と感度の2軸へ分離し、その独立性を実測で示したうえで、推論系列特有の転換点保護まで含めたオンライン圧縮として実装した研究。"
-hardware_evaluation: "実機評価。NVIDIA H20 GPU上でDeepSeek-R1-Distill-Qwen-7BとDeepSeek-R1-Distill-Llama-8Bを評価し、ピークメモリと96GB制約下のスループットを実測。"
-source: "AAAI Proceedings (OJS)"
-sources: ["https://doi.org/10.1609/aaai.v40i25.39187", "https://ojs.aaai.org/index.php/AAAI/article/view/39187"]
+publication: Proceedings of the AAAI Conference on Artificial Intelligence (AAAI-26)
+publication_type: conference
+publication_status: Published
+lineage: papers/inference/99-other-inference-systems
+topics:
+- KVキャッシュ圧縮
+- 推論モデル
+- 混合精度量子化
+- エビクション
+- 思考連鎖
+importance: KVキャッシュ圧縮の判断軸を重要度の1軸から重要度と感度の2軸へ分離し、その独立性を実測で示したうえで、推論系列特有の転換点保護まで含めたオンライン圧縮として実装した研究。
+hardware_evaluation: 実機評価。NVIDIA H20 GPU上でDeepSeek-R1-Distill-Qwen-7BとDeepSeek-R1-Distill-Llama-8Bを評価し、ピークメモリと96GB制約下のスループットを実測。
+source: AAAI Proceedings (OJS)
+sources:
+- https://doi.org/10.1609/aaai.v40i25.39187
+- https://ojs.aaai.org/index.php/AAAI/article/view/39187
 code: null
-implementation: "公式コードの公開は一次資料で確認できない。圧縮は生成中に周期的に実行され、全手法で同じ圧縮間隔を用いて比較している。"
+implementation: 公式コードの公開は一次資料で確認できない。圧縮は生成中に周期的に実行され、全手法で同じ圧縮間隔を用いて比較している。
 last_checked: 2026-12-07
 worker_id: muse
 worker_run_key: muse-20261207-cont1-D
-worker_completed_at: "2026-12-07T12:35:04+09:00"
+worker_completed_at: '2026-12-07T12:35:04+09:00'
 reference_main_sha: 0f2ff2a721a9ee323df44dd8b47497b65b343a57
+implementation_status: official-code-not-confirmed
 ---
 
 # DesireKV: Decoupling Sensitivity and Importance for Reasoning-Aware KV Cache Compression

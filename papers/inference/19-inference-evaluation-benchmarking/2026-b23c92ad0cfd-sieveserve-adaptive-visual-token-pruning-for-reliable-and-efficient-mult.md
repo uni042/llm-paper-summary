@@ -1,64 +1,81 @@
 ---
-canonical_id: "DOI:10.18653/2026.emnlp-main.648"
-doi: "10.18653/2026.emnlp-main.648"
+canonical_id: DOI:10.18653/2026.emnlp-main.648
+doi: 10.18653/2026.emnlp-main.648
 openreview_id: null
 last_audited: null
 audit_version: 0
 quality_self_review_passed: true
-quality_self_review_version: "2026-10-07-v1"
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 6195
 quality_method_chars: 2034
 quality_evaluation_chars: 1325
 quality_limitation_chars: 281
-storage_targets: ["papers/inference/99-other-inference-systems"]
-bottlenecks: ["動的解像度MLLMで視覚トークンがTTFTとKVキャッシュを支配すること", "中間層プルーニングが本番推論エンジンの構造不変条件と衝突すること", "一様なプルーニング率が情報密度の高いタスクで精度を崩壊させること"]
-hardware_details: "精度評価はNVIDIA A100-80GB 1基（lmms-eval）、サービング評価はA100 4基（データ並列4、テンソル並列1）。対象モデルはQwen2.5-VL-7BとInternVL3-8B"
-quality_effect: "近似（視覚トークンのプルーニング）。全16のモデル・ベンチマーク組で精度保持率95%以上、情報密度の高いタスクでは97.8%以上を維持"
-evidence_locations: ["abstract", "Figure 1", "Figure 3", "Table 1", "Appendix A"]
+storage_targets:
+- papers/inference/99-other-inference-systems
+bottlenecks:
+- 動的解像度MLLMで視覚トークンがTTFTとKVキャッシュを支配すること
+- 中間層プルーニングが本番推論エンジンの構造不変条件と衝突すること
+- 一様なプルーニング率が情報密度の高いタスクで精度を崩壊させること
+hardware_details: 精度評価はNVIDIA A100-80GB 1基（lmms-eval）、サービング評価はA100 4基（データ並列4、テンソル並列1）。対象モデルはQwen2.5-VL-7BとInternVL3-8B
+quality_effect: 近似（視覚トークンのプルーニング）。全16のモデル・ベンチマーク組で精度保持率95%以上、情報密度の高いタスクでは97.8%以上を維持
+evidence_locations:
+- abstract
+- Figure 1
+- Figure 3
+- Table 1
+- Appendix A
 references:
-  - canonical_id: arXiv:2308.12966
-  - canonical_id: arXiv:2502.13923
-  - canonical_id: arXiv:2210.09461
-  - canonical_id: arXiv:2406.02069
-  - canonical_id: arXiv:2404.16821
-  - canonical_id: arXiv:2306.13394
-  - canonical_id: arXiv:2404.14469
-  - canonical_id: arXiv:2507.10069
-  - canonical_id: arXiv:2403.15388
-  - canonical_id: arXiv:2501.01005
-  - canonical_id: arXiv:2312.07104
-  - canonical_id: arXiv:2504.10479
+- canonical_id: arXiv:2308.12966
+- canonical_id: arXiv:2502.13923
+- canonical_id: arXiv:2210.09461
+- canonical_id: arXiv:2406.02069
+- canonical_id: arXiv:2404.16821
+- canonical_id: arXiv:2306.13394
+- canonical_id: arXiv:2404.14469
+- canonical_id: arXiv:2507.10069
+- canonical_id: arXiv:2403.15388
+- canonical_id: arXiv:2501.01005
+- canonical_id: arXiv:2312.07104
+- canonical_id: arXiv:2504.10479
 references_checked_at: 2026-12-07
 references_source: primary-reference-section
 references_total: 58
-title: "SieveServe: Adaptive Visual Token Pruning for Reliable and Efficient Multimodal LLM Inference"
-summary: "動的解像度のマルチモーダルLLMでは、1枚の画像が数千の視覚トークンへ展開され、TTFT（最初のトークンまでの時間）とKVキャッシュを支配する。視覚トークンのプルーニングは有力な対策だが、既存手法の多くはLLMの中間層でトークン数を変えるため、ブロック単位のKVキャッシュ、融合カーネル、プリフィックスキャッシュといった本番推論エンジンの構造不変条件と衝突し、さらに一様なプルーニング率は文書・図表のような情報密度の高いタスクで精度を崩壊させる。本論文は、プルーニングをLLM投入前に完結させる視覚中心型だけが5つのエンジン不変条件をすべて満たすことを示し、そのうえでリクエストごとに強度を変える適応機構として、クエリの複雑さを判定するQCRと画像の情報密度を検出するDIGの2つの軽量ガードを提案する。vLLMへ実装し、Qwen2.5-VL-7BとInternVL3-8Bで全ベンチマークの精度保持率95%以上を維持しながら、P90のTTFTを最大5.4倍短縮し、SLO制約下のスループットを2.2〜2.7倍に高めた。"
-list_summary: "視覚トークンのプルーニングをLLM投入前に完結させることで本番エンジンの不変条件を満たし、クエリ複雑さと画像の情報密度という2つの軽量ガードでリクエストごとにプルーニング強度を適応させるvLLM実装。精度保持率95%以上を保ちながらP90 TTFTを5.4倍短縮し、SLO下スループットを最大2.7倍にする。"
+title: 'SieveServe: Adaptive Visual Token Pruning for Reliable and Efficient Multimodal LLM Inference'
+summary: 動的解像度のマルチモーダルLLMでは、1枚の画像が数千の視覚トークンへ展開され、TTFT（最初のトークンまでの時間）とKVキャッシュを支配する。視覚トークンのプルーニングは有力な対策だが、既存手法の多くはLLMの中間層でトークン数を変えるため、ブロック単位のKVキャッシュ、融合カーネル、プリフィックスキャッシュといった本番推論エンジンの構造不変条件と衝突し、さらに一様なプルーニング率は文書・図表のような情報密度の高いタスクで精度を崩壊させる。本論文は、プルーニングをLLM投入前に完結させる視覚中心型だけが5つのエンジン不変条件をすべて満たすことを示し、そのうえでリクエストごとに強度を変える適応機構として、クエリの複雑さを判定するQCRと画像の情報密度を検出するDIGの2つの軽量ガードを提案する。vLLMへ実装し、Qwen2.5-VL-7BとInternVL3-8Bで全ベンチマークの精度保持率95%以上を維持しながら、P90のTTFTを最大5.4倍短縮し、SLO制約下のスループットを2.2〜2.7倍に高めた。
+list_summary: 視覚トークンのプルーニングをLLM投入前に完結させることで本番エンジンの不変条件を満たし、クエリ複雑さと画像の情報密度という2つの軽量ガードでリクエストごとにプルーニング強度を適応させるvLLM実装。精度保持率95%以上を保ちながらP90 TTFTを5.4倍短縮し、SLO下スループットを最大2.7倍にする。
 authors:
-  - "Xiao Li"
-  - "Xiao Shi"
-  - "Cheng Zhang"
-  - "Sa Wang"
-  - "Zhining Zhang"
-  - "Xiaofang Zhao"
-authors_affiliations: "中国科学院計算技術研究所（Institute of Computing Technology, Chinese Academy of Sciences）"
+- Xiao Li
+- Xiao Shi
+- Cheng Zhang
+- Sa Wang
+- Zhining Zhang
+- Xiaofang Zhao
+authors_affiliations: 中国科学院計算技術研究所（Institute of Computing Technology, Chinese Academy of Sciences）
 published: 2026-10-24
-publication: "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026), pages 14918–14934"
-publication_type: "conference"
-publication_status: "Published"
-lineage: "papers/inference/99-other-inference-systems"
-topics: ["視覚トークンプルーニング", "マルチモーダルLLMサービング", "vLLM", "TTFT", "適応的推論"]
-importance: "プルーニングの配置場所そのものをエンジン互換性の観点から定式化し、LLM投入前の視覚中心型だけが本番サービングへ載ることを示したうえで、精度安全性をリクエスト単位の適応判断で担保した研究。"
-hardware_evaluation: "実機評価。精度はA100-80GB 1基でlmms-evalにより8ベンチマークを測定し、サービングはA100 4基のvLLM上で実ワークロードの到着過程を与えてTTFTとSLOスループットを実測。"
-source: "ACL Anthology"
-sources: ["https://doi.org/10.18653/2026.emnlp-main.648", "https://aclanthology.org/2026.emnlp-main.648.pdf"]
+publication: Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026), pages 14918–14934
+publication_type: conference
+publication_status: Published
+lineage: papers/inference/99-other-inference-systems
+topics:
+- 視覚トークンプルーニング
+- マルチモーダルLLMサービング
+- vLLM
+- TTFT
+- 適応的推論
+importance: プルーニングの配置場所そのものをエンジン互換性の観点から定式化し、LLM投入前の視覚中心型だけが本番サービングへ載ることを示したうえで、精度安全性をリクエスト単位の適応判断で担保した研究。
+hardware_evaluation: 実機評価。精度はA100-80GB 1基でlmms-evalにより8ベンチマークを測定し、サービングはA100 4基のvLLM上で実ワークロードの到着過程を与えてTTFTとSLOスループットを実測。
+source: ACL Anthology
+sources:
+- https://doi.org/10.18653/2026.emnlp-main.648
+- https://aclanthology.org/2026.emnlp-main.648.pdf
 code: null
-implementation: "vLLM v0.16の自己完結モジュールとして実装（約17ファイル、約4,000行）。vLLM本体の5ファイルへ接続し、プルーニングバックエンドはHoloV、DivPrune、PiToMe、SVD-Pruneを差し替え可能にしている。公式コードの公開は一次資料で確認できない。"
+implementation: vLLM v0.16の自己完結モジュールとして実装（約17ファイル、約4,000行）。vLLM本体の5ファイルへ接続し、プルーニングバックエンドはHoloV、DivPrune、PiToMe、SVD-Pruneを差し替え可能にしている。公式コードの公開は一次資料で確認できない。
 last_checked: 2026-12-07
 worker_id: muse
 worker_run_key: muse-20261207-cont1-G
-worker_completed_at: "2026-12-07T12:52:00+09:00"
+worker_completed_at: '2026-12-07T12:52:00+09:00'
 reference_main_sha: 239aecd94b6b05b273774b22936a675555c402c1
+implementation_status: official-code-not-confirmed
 ---
 
 # SieveServe: Adaptive Visual Token Pruning for Reliable and Efficient Multimodal LLM Inference
