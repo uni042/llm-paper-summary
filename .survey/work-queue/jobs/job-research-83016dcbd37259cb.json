@@ -35,10 +35,15 @@
   "selection_reason": "大規模モデルをオフラインで文書から検証済み知識ストアを構築する側へ回し、実行時は軽量ルータ・決定的レンダラ・1B級モデルだけを動かすサービング構成により、8GBラップトップで応答時間を約4,465msから518msへ短縮し実効131 tokens/sを実測しており、大規模モデルを実行経路から外す推論サービング設計として直接の貢献が一次要旨で確認できるためacceptとする。",
   "semantic_scholar_id": "52bdce9b0e24fb11b1abc04387639de5f08d00dc",
   "source_url": "https://arxiv.org/abs/2606.12154",
-  "status": "ready",
+  "status": "superseded",
   "title": "The Brain That Goes Quiet: Serving a Large Model's Knowledge at 131 Tokens per Second on an 8 GB Laptop by Removing the Large Model from the Runtime Path",
   "type": "research",
   "venue": "arXiv.org",
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-07T18:01:33+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/08-edge-on-device-llm-systems/2026-2606.12154-the-brain-that-goes-quiet-serving-a-large-model-s-knowledge-at-131-token.md",
+  "represented_canonical_id": "arXiv:2606.12154",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

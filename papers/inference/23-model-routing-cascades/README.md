@@ -33,7 +33,7 @@
 この系統は複数論文からなる明確な近傍クラスタとしてDiscoveryの昇格ゲートを通過した。単一論文だけを理由に細分化せず、上記の分類境界を維持する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（40本）
+## 自動生成の論文一覧（43本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/23-model-routing-cascades/)
 
@@ -88,9 +88,17 @@
   実装：[✓](https://github.com/SimranKoul2026/HybridInfer) ・ リポジトリ内被引用：0  
   実スマートフォン上の熱余裕度APIとクエリ複雑度を用いるQ学習ルーターに局所性ボーナスを組込み、端末GPUの不安定性を回避しながら品質・コスト・遅延を両立する。
 
+- **2026-06 · [EntroRouter: Learning Efficient Model Routing via Entropy Regulation](2026-2606.29424-entrorouter-learning-efficient-model-routing-via-entropy-regulation.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  Soft Supervisionによる高エントロピーSFT初期化とオフライン能力参照Soft Anchor付きGRPO制御により、多段階崩壊を回避して最強モデルの98.3%精度・コスト48.25%削減を達成する単発LLMルータ。
+
 - **2026-05 · [When Should LLMs Reason? Adaptive Inference Routing via Entropy Dynamics](2026-2605.22873-when-should-llms-reason-adaptive-inference-routing-via-entropy-dynamics.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   先頭64トークンのエントロピー軌跡（累積値・単調傾向・局所変動比）に基づく学習不要3分岐ルーティング基盤EDRMにより、7種のLLM・15課題でCoT同等精度を保ちつつ16〜55%のトークン削減を達成した。
+
+- **2026-05 · [SynConfRoute: Syntax-Aware Routing for Efficient Code Completion with Small CodeLLMs](2026-2605.04894-synconfroute-syntax-aware-routing-for-efficient-code-completion-with-sma.md)**  
+  実装：[✓](https://doi.org/10.5281/zenodo.19882218) ・ リポジトリ内被引用：0  
+  小型CodeLLMの先頭3トークン確信度と軽量パーサによる構文検証を組み合わせ、ローカル端末の秘密保持・低遅延と社内大型モデルの高精度を両立して単独大型モデルも上回るpass@1を達成する学習不要ルーターSynConfRoute。
 
 - **2026-05 · [Semantic-Aware Intelligent Request Routing in Multi-Model LLM Backend Gateways](2026-5c886960494f-semantic-aware-intelligent-request-routing-in-multi-model-llm-backend-ga.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -99,6 +107,10 @@
 - **2026-05 · [Policy-Guided Stepwise Model Routing for Cost-Effective Reasoning](2026-2605.06116-policy-guided-stepwise-model-routing-for-cost-effective-reasoning.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   思考連鎖の中間状態ごとに小型モデル継続か大型モデルへの昇格かを決める段階的ルーティングを制約つき決定問題として定式化し、小型制御ポリシーの強化学習と閾値較正を同時に行うことで、過程報酬モデルなしに精度とコストのトレードオフを改善した研究。
+
+- **2026-05 · [OrcaRouter: A Production-Oriented LLM Router with Hybrid Offline–Online Learning](2026-2605.30736-orcarouter-a-production-oriented-llm-router-with-hybrid-offline-online-l.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  424次元軽量特徴とLinUCB文脈付きバンディットに、オフライン全情報リッジ初期化とオンライン部分情報更新を統合し、RouterArenaで2位を達成した本番向けLLMルータ。
 
 - **2026-05 · [Beyond Query Memorization: Large Language Model Routing with Query Decomposition and Historical Matching](2026-2605.25558-beyond-query-memorization-large-language-model-routing-with-query-decomp.md)**  
   実装：[✓](https://github.com/lvbotenbest/DecoR) ・ リポジトリ内被引用：0  
@@ -150,6 +162,10 @@
   実装：[✓](https://github.com/katanemo/archgw) ・ リポジトリ内被引用：2  
   Domain-Action二階層の自然言語ルート方針への生成型マッチングとモデル割り当て分離により、再学習なしで新モデルを追加でき商用大型モデルを上回る嗜好整合ルーティングを1.5Bモデルで実現する。
 
+- **2025-02 · [GATEKEEPER: Improving Model Cascades Through Confidence Tuning](2025-2502.19335-gatekeeper-improving-model-cascades-through-confidence-tuning.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  GATEKEEPERは、軽量な小型モデルと高精度だが高価な大型モデルを組み合わせる二段推論カスケードに対して、小型モデルの確信度そのものを委譲判断に適した形へ学習し直す方式である。評価は正答率と委譲率の曲線を主軸としており、実サービング基盤におけるGPU処理量や末尾遅延の改善を直接測ったものではない。
+
 - **2025-09 · [IPR: Intelligent Prompt Routing with User-Controlled Quality-Cost Trade-offs](2025-2509.06274-ipr-intelligent-prompt-routing-with-user-controlled-quality-cost-trade-o.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   入力文だけから各候補モデルの応答品質を連続値で予測し、利用者が許容度で決める閾値以上の候補から最も安いものを選ぶ振り分けで、クロード系列で最強モデルと品質同等を保ちながら費用を四十三・九パーセント削減し、新モデル追加も凍結した符号器への軽い適合だけで済むようにしたと報告した。
@@ -157,10 +173,6 @@
 - **2025-06 · [SPECS: Faster Test-Time Scaling through Speculative Drafts and Dynamic Switching](2025-2506.15733-specs-faster-test-time-scaling-through-speculative-drafts-and-dynamic-sw.md)**  
   実装：[✓](https://github.com/mert-cemri/SPECS) ・ リポジトリ内被引用：1  
   第二に、最初は大型モデルで推論経路を確立し、途中報酬が十分高くなった時点で小型モデルへ切り替えることで、難しい初期推論と比較的容易な続きを分担する。原著v2のQwen2.5モデル対によるMATH500・ビーム幅8の評価では、大型モデルのみのビーム探索が正答率71.3%、平均13.6秒に対し、SPECSは79.5%、11.3秒であった。
-
-- **2025-02 · [GATEKEEPER: Improving Model Cascades Through Confidence Tuning](2025-2502.19335-gatekeeper-improving-model-cascades-through-confidence-tuning.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  GATEKEEPERは、軽量な小型モデルと高精度だが高価な大型モデルを組み合わせる二段推論カスケードに対して、小型モデルの確信度そのものを委譲判断に適した形へ学習し直す方式である。評価は正答率と委譲率の曲線を主軸としており、実サービング基盤におけるGPU処理量や末尾遅延の改善を直接測ったものではない。
 
 - **2025-11 · [PRISM: Privacy-Aware Routing for Adaptive Cloud-Edge LLM Inference via Semantic Sketch Collaboration](2025-2511.22788-prism-privacy-aware-routing-for-adaptive-cloud-edge-llm-inference-via-se.md)**  
   実装：[✓](https://github.com/Junfei-Z/PRISM) ・ リポジトリ内被引用：0  
@@ -191,7 +203,7 @@
 ### 4年前（2023-01〜2023-12）
 
 - **2023-05 · [FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance](2023-2305.05176-frugalgpt-how-to-use-large-language-models-while-reducing-cost-and-impro.md)**  
-  実装：[✓](https://github.com/stanford-futuredata/FrugalGPT) ・ リポジトリ内被引用：157  
+  実装：[✓](https://github.com/stanford-futuredata/FrugalGPT) ・ リポジトリ内被引用：160  
   FrugalGPTは、価格・正確さ・誤答の種類が異なる複数の大規模言語モデル（LLM）を、予算を超えずに組み合わせる推論時のサービス選択方式である。
 
 - **2023-11 · [Routing to the Expert: Efficient Reward-guided Ensemble of Large Language Models](2023-2311.08692-routing-to-the-expert-efficient-reward-guided-ensemble-of-large-language.md)**  

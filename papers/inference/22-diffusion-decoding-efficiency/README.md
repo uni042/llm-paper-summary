@@ -29,7 +29,7 @@ Include inference-time methods whose primary mechanism schedules, selects, branc
 この系統は複数論文からなる明確な近傍クラスタとしてDiscoveryの昇格ゲートを通過した。単一論文だけを理由に細分化せず、上記の分類境界を維持する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（48本）
+## 自動生成の論文一覧（50本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/22-diffusion-decoding-efficiency/)
 
@@ -47,7 +47,7 @@ Include inference-time methods whose primary mechanism schedules, selects, branc
   依存推定は拡散モデルの1回の前向き計算で得た状態を利用し、正確な依存行列を作るためにマスク位置ごとに追加推論する方式を避ける。
 
 - **2026-02 · [Swordsman: Entropy-Driven Adaptive Block Partition for Efficient Diffusion Language Models](2026-2602.04399-swordsman-entropy-driven-adaptive-block-partition-for-efficient-diffusio.md)**  
-  実装：✓ ・ リポジトリ内被引用：5  
+  実装：✓ ・ リポジトリ内被引用：6  
   Swordsmanは、拡散言語モデル（Diffusion Language モデル、DLM）の生成速度と品質を改善するため、出力列を固定長で区切るブロック復号を、モデルの予測エントロピーに応じて動的に区切る方式へ変更する。
 
 - **2026-06 · [Mean-Field Parallel Decoding for Discrete Diffusion Language Models](2026-2606.15805-mean-field-parallel-decoding-for-discrete-diffusion-language-models.md)**  
@@ -152,6 +152,10 @@ Include inference-time methods whose primary mechanism schedules, selects, branc
   実装：[✓](https://ming053l.github.io/c4-dllm.github.io/) ・ リポジトリ内被引用：0  
   拡散言語モデルの局所確定加速と大域早期終了を、改訂履歴に適応する停止規則で協調させる学習不要の枠組み。ステップを最大95パーセント削り、実測で最大18.6倍高速化する。
 
+- **2026-06 · [SemBlock: Semantic Boundary Dynamic Blocks for Diffusion LLMs](2026-2606.04964-semblock-semantic-boundary-dynamic-blocks-for-diffusion-llms.md)**  
+  実装：[✓](https://github.com/TH-AI-Lab-PKU/SemBlock) ・ リポジトリ内被引用：0  
+  凍結DLMの隣接隠れ状態から自然言語・数学・コードの意味境界を学習的に予測して半自己回帰ブロック長を動的制御し、既存AdaBlockより高品質かつ効率的に生成する枠組み。
+
 - **2026-06 · [SAID: Accelerating Diffusion-Based Language Models via Scaffold-Aware Iterative Decoding](2026-2606.04974-said-accelerating-diffusion-based-language-models-via-scaffold-aware-ite.md)**  
   実装：[✓](https://github.com/TH-AI-Lab-PKU/SAID) ・ リポジトリ内被引用：0  
   拡散言語モデルのデノイジングを偶数位置の骨格構築と奇数位置の1回・階層的詳細補完へ再配分し、追加学習なしで最大9.10倍の推論高速化を実現する。
@@ -192,6 +196,10 @@ Include inference-time methods whose primary mechanism schedules, selects, branc
   実装：✓ ・ リポジトリ内被引用：0  
   マスク長依存の対数確信度バイアス k log L を指数探索プロービングで除去した指標 CL(L) を用い、推論中に残長を双方向微調整することで追加学習なしに可変長穴埋め（HumanEval-Infilling +13.4pt）と汎用推論精度を両立させる手法。
 
+- **2026-01 · [ρ-EOS: Training-free Bidirectional Variable-Length Control for Masked Diffusion LLMs](2026-2601.22527-eos-training-free-bidirectional-variable-length-control-for-masked-diffu.md)**  
+  実装：[✓](https://github.com/yjyddq/rho-EOS) ・ リポジトリ内被引用：0  
+  マスク拡散LLMの各デノイジング歩で残余マスク位置における暗黙的EOS密度を計測し、過不足に応じてMASK長の拡張と縮小を単一ループかつ学習不要で両方向制御することで精度維持と実行時間削減を両立する手法。
+
 - **2026-01 · [Plan, Verify and Fill: A Structured Parallel Decoding Approach for Diffusion Language Models](2026-2601.12247-plan-verify-and-fill-a-structured-parallel-decoding-approach-for-diffusi.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   拡散言語モデルで構造的な計画トークンを検証付きで先に確定し、詰まれば自己回帰的な穴埋めへ切り替える学習不要の復号で、前向き計算回数を最大65パーセント削減した。
@@ -219,7 +227,7 @@ Include inference-time methods whose primary mechanism schedules, selects, branc
   これに対してマスク型拡散言語モデルは、あるブロック内の複数トークンを一度に予測し、まだ不確かな位置だけを再びマスクして次の反復で更新する。
 
 - **2025-12 · [Learning Unmasking Policies for Diffusion Language Models](2025-2512.09106-learning-unmasking-policies-for-diffusion-language-models.md)**  
-  実装：[✓](https://github.com/apple/ml-rl-dllm) ・ リポジトリ内被引用：10  
+  実装：[✓](https://github.com/apple/ml-rl-dllm) ・ リポジトリ内被引用：11  
   拡散言語モデル（diffusion language モデル）は、左から右へ一語ずつ出力する自己回帰型モデルと異なり、未確定位置をマスクした系列全体を繰り返し予測し、複数位置を同じ前向き計算で確定できる。
 
 - **2025-11 · [From Bits to Rounds: Parallel Decoding with Exploration for Diffusion Language Models](2025-2511.21103-from-bits-to-rounds-parallel-decoding-with-exploration-for-diffusion-lan.md)**  

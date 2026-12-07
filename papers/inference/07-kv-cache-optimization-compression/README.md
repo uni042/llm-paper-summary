@@ -16,7 +16,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 方向は異なるが、いずれも**KV cacheがdecode時のmemory容量やmemory bandwidthのボトルネックになることを直接緩和する**研究として扱う。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（778本）
+## 自動生成の論文一覧（781本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/07-kv-cache-optimization-compression/)
 
@@ -26,7 +26,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 ### 注目：直近12か月・リポジトリ内で被引用（2026-01〜2026-12）
 
 - **2026-07 · [Gemma 4 Technical Report](2026-2607.02770-gemma-4-technical-report.md)**  
-  実装：✓ ・ リポジトリ内被引用：64  
+  実装：✓ ・ リポジトリ内被引用：65  
   密モデルと混合専門家モデルを含むGemma 4の技術報告。局所・大域注意の配置、キー・値キャッシュ共有、キーの値への再利用、部分回転位置符号化、量子化対応学習、複数トークン予測ドラフタ、12Bの符号化器不要構成を組み合わせ、推論時の重み容量・KV容量・復号費用をそれぞれ減らす。数値はモデル系列・量子化形式・文脈長ごとに区別して読む必要がある。
 
 - **2026-03 · [Sparse-dLLM: Accelerating Diffusion LLMs with Dynamic Cache Eviction](2025-2508.02558-sparse-dllm-dynamic-cache-eviction.md)**  
@@ -122,7 +122,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
   文書ごとに位置非依存で直接連結できる圧縮KVを学習抽出し、非prefix再利用のプリフィル削減とKV保存・転送・デコード帯域削減を同時に狙う。
 
 - **2026-04 · [When Hidden States Drift: Can KV Caches Rescue Long-Range Speculative Decoding?](2026-2604.26412-when-hidden-states-drift-can-kv-caches-rescue-long-range-speculative-dec.md)**  
-  実装：✓ ・ リポジトリ内被引用：7  
+  実装：✓ ・ リポジトリ内被引用：8  
   投機的復号（投機的復号）は、小さなドラフトモデルが先の複数トークンを提案し、大きな対象モデルが一括で検証することで逐次生成の遅延を減らす。Qwen3-8Bでの実験では、KV再利用は後方の投機ステップの受理率を改善し、混成方式は小規模な逐次受理評価で平均受理トークン数を2.37から2.54へ増やした。
 
 - **2026-04 · [IceCache: Memory-efficient KV-cache Management for Long-Sequence LLMs](2026-2604.10539-icecache-semantic-kv-offload.md)**  
@@ -148,6 +148,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2026-01 · [OrbitFlow: SLO-Aware Long-Context LLM Serving with Fine-Grained KV Cache Reconfiguration](2026-2601.10729-orbitflow-slo-aware-kv-cache-reconfiguration.md)**  
   実装：[✓](https://github.com/omnia-postech/OrbitFlow) ・ リポジトリ内被引用：7  
   OrbitFlowは、要求ごとのKVのGPU常駐量とCPU退避間隔をSLOに応じて動的再配置し、退避KVの転送を層計算へ重ねて長文待ち時間を減らす。
+
+- **2026-09 · [H-Spec: Parallel Speculative Decoding Without a Drafter-Side KV Cache](2026-2609.24197-h-spec-parallel-speculative-decoding-without-a-drafter-side-kv-cache.md)**  
+  実装：✓ ・ リポジトリ内被引用：6  
+  H-Specは、投機的復号（投機的復号）の軽量な候補生成器であるドラフターが、対象モデルの隠れ状態を各入力位置で別の鍵・値キャッシュ（KV キャッシュ）へ射影して保存する方式に対し、その追加キャッシュを廃止するための混成Mamba・注意ドラフターである。
 
 - **2026-08 · [Output-Aware Rotation for INT2 KV-Cache Quantization](2026-2608.02691-output-aware-rotation-int2-kv-cache.md)**  
   実装：[✓](https://github.com/daniel-eai/Output-Aware-INT2-KV-Cache-Quantization) ・ リポジトリ内被引用：6  
@@ -192,10 +196,6 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2026-10 · [Hybrid Latent Attention for Looped Language Models](2026-2610.07940-hybrid-latent-attention-for-looped-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：5  
   古いトークンを全ループ共有の潜在として保存し再構成せず直接読み、直近分だけ正確なKVを残す注意機構で、キャッシュを10.7倍圧縮し16K文脈の復号を最大7.4倍高速化した。
-
-- **2026-09 · [H-Spec: Parallel Speculative Decoding Without a Drafter-Side KV Cache](2026-2609.24197-h-spec-parallel-speculative-decoding-without-a-drafter-side-kv-cache.md)**  
-  実装：✓ ・ リポジトリ内被引用：5  
-  H-Specは、投機的復号（投機的復号）の軽量な候補生成器であるドラフターが、対象モデルの隠れ状態を各入力位置で別の鍵・値キャッシュ（KV キャッシュ）へ射影して保存する方式に対し、その追加キャッシュを廃止するための混成Mamba・注意ドラフターである。
 
 - **2026-09 · [AgentKV: Phase-Aware KV Eviction for Agentic LLMs](2026-2609.14872-agentkv-phase-aware-kv-eviction-agentic-llms.md)**  
   実装：[✓](https://github.com/LiuTaowen-Tony/agentkv) ・ リポジトリ内被引用：5  
@@ -1031,6 +1031,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 
 ### 直近12か月・未被引用（2026-01〜2026-12）
 
+- **2026-12 · [LinearSpec: Drafting from the Target's Memory for Long-Context Speculative Decoding in Hybrid Vision-Language Models](2026-2612.02985-linearspec-drafting-from-the-target-s-memory-for-long-context-speculativ.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  ハイブリッドVLMの既存Gated DeltaNet状態と最上位アテンションKVキャッシュをドラフタがゼロKVキャッシュで直接参照・継続し、128K長文・ページ画像文書でDFlash比+17.1%高速化と同時収容数+72%増を実現するブロック投機手法。
+
 - **2026-12 · [DLA: Decomposed Latent Attention for Looped Language Models](2026-2612.02990-dla-decomposed-latent-attention-for-looped-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   ループ型言語モデルのKVキャッシュを、全次元の跨ループ平均と低次元のコントラストコードへ分解して保存し、必要なループの状態を読み取り時に再構成することで、同等の総コード幅のLLAより平均常駐メモリを23.5%減らし、直近窓を持つ型では学習と推論のキャッシュ依存関係を一致させながらHLAより15.2%減らした。
@@ -1038,6 +1042,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2026-12 · [CARVE: Efficient Cache-Fused RAG with Task-Aware Recomputation and KV-Scaling](2026-2612.01288-carve-efficient-cache-fused-rag-with-task-aware-recomputation-and-kv-sca.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   RAGのKVキャッシュ再利用で失われるチャンク間相互作用を、固有表現グラフで選んだチャンクペア単位で修復し、再利用側のVALUEベクトルへ位置依存のスケーリングを掛けて誤答誘導を抑えることで、同等の再計算率のトークン単位修復よりF1を平均4.1ポイント高め、フルプリフィル比でTTFTを最大62.31倍短縮した。
+
+- **2026-12 · [AttnEx: Sparse-Attention Indexing with Per-Layer Head Allocation and Streaming Top-k](2026-2612.01233-attnex-sparse-attention-indexing-with-per-layer-head-allocation-and-stre.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  スパースアテンション用インデクサの層別アテンション被覆率に基づく軽量ヘッド数再配分と、スコア行列を出さない1パスストリーミングFP8融合Top-kカーネルにより、品質維持のまま1M長文TTFTを最大1.76倍加速するvLLM/SGLangプラグイン。
 
 - **2026-11 · [Where Should a KV-Cache Repair Budget Go? Distractor Structure and Contextual Compatibility in Non-Prefix Reuse](2026-2611.06397-where-should-a-kv-cache-repair-budget-go-distractor-structure-and-contex.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -2063,6 +2071,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
   実装：✓ ・ リポジトリ内被引用：0  
   長文脈LLMの生成では、過去トークンの鍵・値（KV）キャッシュが入力長にほぼ比例して増え、GPUメモリと注意計算の負担になる。Meta-Softは二つの機構を組み合わせる。生成1万トークンの別実験では、完全KVより大きなバッチと高い処理量を達成するが、SnapKVより生成処理量は低い。
 
+- **2026-05 · [LongAttnComp: Cross-Family Context Compression for Long-Context Reasoning](2026-2606.01336-longattncomp-cross-family-context-compression-for-long-context-reasoning.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  Llama-3.1-8B初期13層＋軽量交差注意圧縮器に固定長トークン分割・予算制約top-p・2段階微調整を組み合わせ、100k超文脈を16kへ圧縮して異種大規模推論モデル群へ汎用転移させる手法。
+
 - **2026-05 · [KVCapsule: Efficient Sequential KV Cache Compression for Vision-Language Models with Asymmetric Redundancy](2026-2605.16439-kvcapsule-efficient-sequential-kv-cache-compression-for-vision-language-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   KVCapsuleは、視覚言語モデルの画像トークンが作る鍵・値キャッシュを、単に重要度の低いトークンから削除するのではなく、後で復元できる表現へ圧縮する手法である。五つの視覚言語モデルと画像・動画評価で、視覚KVを平均約60%削減しながら多くの品質指標を保つ。
@@ -2776,7 +2788,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
   Key分布に合わせたチャネル別・RoPE前・非一様・外れ値分離量子化で、3ビットKVを約4.8倍圧縮しつつパープレキシティ悪化0.1未満を実現する。
 
 - **2024-05 · [DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model](2024-2405.04434-deepseek-v2-mla.md)**  
-  実装：✓ ・ リポジトリ内被引用：451  
+  実装：✓ ・ リポジトリ内被引用：452  
   通常の多頭注意（Multi-Head 注意機構; MHA）では、系列長が伸びるほどKVキャッシュが線形に増え、GPU高帯域メモリ（High Bandwidth メモリ; HBM）に置ける同時要求数や最大文脈長を圧迫する。
 
 - **2024-06 · [PyramidKV: Dynamic KV Cache Compression based on Pyramidal Information Funneling](2024-2406.02069-pyramidkv.md)**  

@@ -5,7 +5,7 @@ MoEで次に使われるexpertを**routing結果が確定する前に予測し�
 一部の手法はexpertを小さく分けたり、予測したexpertをそのまま使うなどして、予測ミス時の追加I/Oまで減らす。将来需要の予測をcache保持判断に使い、必ずしも先読み転送しない方式も含む。最終目的が推論高速化であるため、予測器自体に学習が必要でもこの系統に分類する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（21本）
+## 自動生成の論文一覧（22本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/03-expert-prefetch/)
 
@@ -52,6 +52,10 @@ MoEで次に使われるexpertを**routing結果が確定する前に予測し�
 
 ### 直近12か月・未被引用（2026-01〜2026-12）
 
+- **2026-12 · [PACER: Accelerating Mixture-of-Experts LLM Inference on High Bandwidth Flash Memory via Resource-Aware Expert Prefetching and Caching](2026-2612.02987-pacer-accelerating-mixture-of-experts-llm-inference-on-high-bandwidth-fl.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  HBF搭載GPUでのMoE推論に向け、空きHBM帯域・KV残余容量・節約リード数に応じた資源認識プリフェッチとヒント保護キャッシュ置換をハード・ソフト協調実装し、FLINT比1.46倍高速化と3.54倍長寿命化を実現。
+
 - **2026-10 · [PDScope: Breaking the Prefill-Decode Seesaw for Memory-Bound MoE Inference](2026-2610.39216-pdscope-breaking-the-prefill-decode-seesaw-for-memory-bound-moe-inferenc.md)**  
   実装：[✓](https://github.com/nezha-Anonymous/PDScope) ・ リポジトリ内被引用：0  
   専門家の転送をめぐる入力処理と生成の板挟みを、段階別の予測・層をまたぐ計画・静的な実行の三層で解き、主流モデルで入力処理を最大十・三倍、生成を最大六・一倍速くし、次層予測の当たり率も九割超を示した。
@@ -89,7 +93,7 @@ MoEで次に使われるexpertを**routing結果が確定する前に予測し�
 ### 3年前（2024-01〜2024-12）
 
 - **2024-10 · [ProMoE: Fast MoE-based LLM Serving using Proactive Caching](2024-2410.22134-promoe-fast-moe-based-llm-serving-using-proactive-caching.md)**  
-  実装：[✓](https://github.com/promoe-opensource/promoe) ・ リポジトリ内被引用：53  
+  実装：[✓](https://github.com/promoe-opensource/promoe) ・ リポジトリ内被引用：54  
   ProMoEは数層先のルーティングから必要な専門家を予測し、CPUからGPUへ分割転送する。誤予測を止め、到着済みから実行して、重み転送待ちを計算の裏に隠す。
 
 - **2024-12 · [DAOP: Data-Aware Offloading and Predictive Pre-Calculation for Efficient MoE Inference](2024-2501.10375-daop-data-aware-offloading-and-predictive-pre-calculation-for-efficient-moe-infe.md)**  

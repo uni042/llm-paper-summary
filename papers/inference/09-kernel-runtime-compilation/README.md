@@ -23,7 +23,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - [06-moe-quantization-compression](../06-moe-quantization-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（421本）
+## 自動生成の論文一覧（422本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/09-kernel-runtime-compilation/)
 
@@ -319,6 +319,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-04 · [An Empirical Study of LLM Serving in Confidential GPUs](2026-6489368bb8a1-an-empirical-study-of-llm-serving-in-confidential-gpus.md)**  
   実装：[✓](https://github.com/bearhw/Confidential-GPU-LLM-Serving-Performance-Profiling) ・ リポジトリ内被引用：1  
   機密GPU上でvLLMとSGLangを2種の機密仮想マシンで実測し、暗号化の上乗せがフレームワークのメモリ管理とスケジューリングで大きく変わり、オンラインでは最大で約4倍へ膨らみ、通常向け最適化が逆効果になり得ることを示した実証研究。
+
+- **2026-04 · [Active Imitation Learning for Thermal- and Kernel-Aware LFM Inference on 3D S-NUCA Many-Cores](2026-2604.11948-active-imitation-learning-for-thermal-and-kernel-aware-lfm-inference-on-.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  提案方式AILFM（Active Imitation Learning for LFMs）は、コアごとの命令実行率、最終段キャッシュのミス率、平均キャッシュ距離、電力予算、温度を観測し、どのカーネルをどのコアに割り当てると温度上限を守りながら実行時間を短縮できるかを判断する。
 
 - **2026-03 · [Sparser, Faster, Lighter Transformer Language Models](2026-2603.23198-sparser-faster-lighter-transformer-language-models.md)**  
   実装：[✓](https://github.com/SakanaAI/sparser-faster-llms) ・ リポジトリ内被引用：1  
@@ -762,6 +766,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：[✓](https://github.com/ayghri/KATA) ・ リポジトリ内被引用：0  
   論文はこの「容量の壁」を単なる実装問題ではなく、特徴空間内で互いに区別可能なキー方向を何個置けるかという球面充填問題として扱う。KATA（Kernelized Linear 注意機構 活性値）は、注意重みの非負性を保証する対称錐の特徴写像を設計軸に置く。
 
+- **2026-07 · [HEMERA: A Heterogeneous Memory-Centric Accelerator with Recursive Dataflow for Edge-Constrained State-Space-Duality Models Inference](2026-2607.22022-hemera-a-heterogeneous-memory-centric-accelerator-with-recursive-dataflo.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  Mamba-2の行列型SSDを二乗中間メモリ不要かつ数学等価な再帰ストリーム則へ再構成し、デジタルSRAM CIMと専用再帰エンジンおよびNAND-eDRAM-SRAM階層でA100融合カーネル比最大3.6倍高速・27倍省電力化するアクセラレータ。
+
 - **2026-07 · [Hardware-Validated HLS Engines and Design-Time HBM Partitioning for AI Inference on AMD Alveo V80](2026-319d570a110c-hardware-validated-hls-engines-and-design-time-hbm-partitioning-for-ai-i.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   HBM搭載FPGAのAlveo V80で、公称帯域を実効性能へ変える鍵であるテンソルのチャネル配置を、再利用とアクセスパターンから設計時に決める分割フレームワークと、3段階HLSフローによる9つの推論エンジンの実機検証を提示する。INT8のDSP半減とINT4の非削減、チャネルストライピングによるLMヘッドの6.81倍高速化を実シリコンで確認した。
@@ -993,10 +1001,6 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-04 · [ClusterFusion++: Expanding Cluster-Level Fusion to Full Transformer-Block Decoding](2026-2604.23553-clusterfusion-expanding-cluster-level-fusion-to-full-transformer-block-d.md)**  
   実装：[✓](https://github.com/superk668/ClusterFusionPlus) ・ リポジトリ内被引用：0  
   クラスタ単位の協調で融合範囲をTransformerブロック全体のデコードへ広げ、中間テンソルのチップ外往復と起動費用を消すことで、Pythia系モデルで最大1.34倍のデコード高速化を得たカーネル実装。
-
-- **2026-04 · [Active Imitation Learning for Thermal- and Kernel-Aware LFM Inference on 3D S-NUCA Many-Cores](2026-2604.11948-active-imitation-learning-for-thermal-and-kernel-aware-lfm-inference-on-.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  提案方式AILFM（Active Imitation Learning for LFMs）は、コアごとの命令実行率、最終段キャッシュのミス率、平均キャッシュ距離、電力予算、温度を観測し、どのカーネルをどのコアに割り当てると温度上限を守りながら実行時間を短縮できるかを判断する。
 
 - **2026-03 · [TRINE: A Token-Aware, Runtime-Adaptive FPGA Inference Engine for Multimodal AI](2026-2603.22867-trine-a-token-aware-runtime-adaptive-fpga-inference-engine-for-multimoda.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

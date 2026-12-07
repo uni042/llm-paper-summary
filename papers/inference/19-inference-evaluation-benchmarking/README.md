@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（368本）
+## 自動生成の論文一覧（371本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -245,6 +245,10 @@
   拡張バークレーパケットフィルタの動的プローブで推論エンジンを書き換えずに四つの粒度で計測し、演算子・時系列・統計の三つの図へ変換する、速度低下4パーセント未満の細粒度プロファイラ。
 
 ### 直近12か月・未被引用（2026-01〜2026-12）
+
+- **2026-12 · [Speculative Loop: An Empirical Analysis of Draft Depth for Loop Transformers](2026-2612.00989-speculative-loop-an-empirical-analysis-of-draft-depth-for-loop-transform.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  Loop Transformerにおける追加訓練不要の浅層自己投機デコーディングについて、ループ深さと窓幅の結合コスト解析・状態再利用条件・vLLM実測およびEAGLE比較を行った実証研究。
 
 - **2026-12 · [AlignKV: Exact Evidence Recovery via Future-Use Distillation and Block-Aligned KV Selection](2026-2612.01782-alignkv-exact-evidence-recovery-via-future-use-distillation-and-block-al.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -718,6 +722,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   プロンプトを全部繰り返す代わりに、負の対数尤度が高い情報密度の高いトークンだけを初期層ゲートで選んで繰り返し、全繰り返しの精度利得をKVキャッシュ59.4パーセントで近似する選択的拡張。
 
+- **2026-07 · [How Fast Can Reward Models Score? A Systems Study of C++ and PyTorch Inference Runtimes for RLHF](2026-2607.19712-how-fast-can-reward-models-score-a-systems-study-of-c-and-pytorch-infere.md)**  
+  実装：[✓](https://github.com/vishnup22/reward-model-benchmarks) ・ リポジトリ内被引用：0  
+  RLHF報酬モデルの推論バックエンド（C++ ONNX・Python ONNX・PyTorch eager・torch.compile・FastAPI）、バッチ戦略、並列度を独立プロセス反復と95%信頼区間で検証したシステム計測研究。
+
 - **2026-07 · [From Static Inference to Dynamic Interaction: A Survey of Streaming Large Language Models](2026-73c7c240d868-from-static-inference-to-dynamic-interaction-a-survey-of-streaming-large.md)**  
   実装：[✓](https://github.com/EIT-NLP/Awesome-Streaming-LLMs) ・ リポジトリ内被引用：0  
   さらに同時入出力で生じる注意依存の競合、位置IDの衝突、読み書きタイミングの決定を、アーキテクチャと制御ポリシーの独立した設計軸として比較する。
@@ -813,6 +821,10 @@
 - **2026-05 · [Switchcraft: AI Model Router for Agentic Tool Calling](2026-2605.07112-switchcraft-ai-model-router-for-agentic-tool-calling.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   道具呼出しごとの厳密な正しさを予測する較正済みDistilBERT分類器で、予算内で最も安い正解見込みモデルを選び不可能な要求は棄却することで、単一最良モデルより59パーセント安く高い正解率を出すエージェント向けモデルルーター。
+
+- **2026-05 · [Sustained 70B-Class AWQ Inference on a Single NVIDIA L20: Throughput, Stability, Energy, and Quality Characterization](2026-2609.05420-sustained-70b-class-awq-inference-on-a-single-nvidia-l20-throughput-stab.md)**  
+  実装：[✓](https://github.com/Kevin-Li-2025/llm-quant-bench) ・ リポジトリ内被引用：0  
+  単一48GBのNVIDIA L20上でvLLM＋AWQ MarlinによりQwen2.5-72B-Instruct-AWQを24時間無障害稼働させ、スループット・テール遅延・GPU消費電力・絶対品質の運用境界と未検証事項を定量化した技術報告。
 
 - **2026-05 · [On Stable Long-Form Generation: Benchmarking and Mitigating Length Volatility](2026-2605.01357-on-stable-long-form-generation-benchmarking-and-mitigating-length-volati.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1037,7 +1049,7 @@
   本論文は、推論に特化した大規模言語モデルが長い思考連鎖（Chain-of-Thought; CoT）を生成することで正答率を高める一方、単純な質問にも冗長な検証や反復を行ってしまう「過剰思考」を減らす研究を整理したサーベイである。
 
 - **2025-02 · [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](2025-2502.05171-scaling-up-test-time-compute-with-latent-reasoning-a-recurrent-depth-app.md)**  
-  実装：[✓](https://github.com/seal-rg/recurrent-pretraining) ・ リポジトリ内被引用：56  
+  実装：[✓](https://github.com/seal-rg/recurrent-pretraining) ・ リポジトリ内被引用：57  
   この研究は、推論時の計算量を思考連鎖（chain-of-thought; CoT）の出力トークン数ではなく、モデル内部の反復深さで増やす。入力を処理するprelude、共有されるrecurrent core、出力を作るcodaにTransformerを分け、coreを推論時に何回でも反復する。
 
 - **2025-01 · [LLaVA-Mini: Efficient Image and Video Large Multimodal Models with One Vision Token](2025-2501.03895-llava-mini-efficient-image-and-video-large-multimodal-models-with-one-vi.md)**  
@@ -1461,7 +1473,7 @@
   困惑度（perplexity）がほぼ維持されても、圧縮モデルの事実知識や指示追従は失われ得る。知識をモデル内部から答える課題と、外部文脈を与える検索・要約を分けて評価することで、枝刈りと量子化の能力別の弱点を可視化する。
 
 - **2023-09 · [Large Language Model Routing with Benchmark Datasets](2023-2309.15789-large-language-model-routing-with-benchmark-datasets.md)**  
-  実装：[✓](https://github.com/UMich-FATML/llm-routing) ・ リポジトリ内被引用：26  
+  実装：[✓](https://github.com/UMich-FATML/llm-routing) ・ リポジトリ内被引用：27  
   しかし実際のサービスでは、数学問題、法務文書、要約、常識質問など、タスクごとに得意なモデルが異なる。常に最も大きいモデルを呼ぶ方式は品質を得やすい反面、必要以上の推論計算を消費する。これらは品質と必要なモデル呼出し回数の評価であり、実際のGPU実行時間・請求金額の削減倍率を測定したものではない（原著§5、表1・2）。
 
 - **2023-05 · [A Quantitative Review on Language Model Efficiency Research](2023-2306.01768-a-quantitative-review-on-language-model-efficiency-research.md)**  

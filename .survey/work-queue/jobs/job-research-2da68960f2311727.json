@@ -35,10 +35,15 @@
   "selection_reason": "トークン単位ではなく隠れベクトルのスライス単位でエキスパートへルーティングするSliceMoEを提案し、スライス単位の容量損失や融合バッチGEMMカーネルにより負荷偏りを抑え、密モデル比で最大1.7倍の推論高速化とトークンMoE比でのperplexity改善を示すMoE推論アーキテクチャであり直接貢献が確認できるため採用。",
   "semantic_scholar_id": "0209fa1ae694ed1ec49a179c4e851cb7cf067183",
   "source_url": "https://arxiv.org/abs/2510.04286",
-  "status": "ready",
+  "status": "superseded",
   "title": "SliceMoE: Routing Embedding Slices Instead of Tokens for Fine-Grained and Balanced Transformer Scaling",
   "type": "research",
   "venue": "Conference on Empirical Methods in Natural Language Processing",
   "workflow_version": 10,
-  "year": 2025
+  "year": 2025,
+  "superseded_at": "2026-12-07T18:01:33+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/02-adaptive-expert-computation-compression/2025-2510.04286-slicemoe-routing-embedding-slices-instead-of-tokens-for-fine-grained-and.md",
+  "represented_canonical_id": "arXiv:2510.04286",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

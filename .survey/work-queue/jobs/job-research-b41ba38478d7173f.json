@@ -35,10 +35,15 @@
   "selection_reason": "100kトークン超の長文脈でprefillコストを下げるため、AttnCompを長文脈向けに発展させ、軽量な交差注意スコアリング層の微調整、トークン単位チャンキング、トークン予算top-p、位置並べ替え、形式非依存クエリ解析を組み合わせたLongAttnCompを提案する。InfiniteBench Code-Debugで全長文脈と同等以上の精度を保ちつつ学習不要ベースラインを上回り、3系統4モデルへ転移することも示しており、長文脈LLM推論の文脈圧縮として直接の貢献が確認できる。",
   "semantic_scholar_id": "c47d5a901d9e325126e2c61d921487399fc6c0b2",
   "source_url": "https://arxiv.org/abs/2606.01336",
-  "status": "ready",
+  "status": "superseded",
   "title": "LongAttnComp: Cross-Family Context Compression for Long-Context Reasoning",
   "type": "research",
   "venue": "arXiv.org",
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-07T18:01:33+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/07-kv-cache-optimization-compression/2026-2606.01336-longattncomp-cross-family-context-compression-for-long-context-reasoning.md",
+  "represented_canonical_id": "arXiv:2606.01336",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

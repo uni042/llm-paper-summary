@@ -24,7 +24,7 @@
 - [10-kv-cache-offload-recomputation](../10-kv-cache-offload-recomputation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（135本）
+## 自動生成の論文一覧（136本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/14-agentic-inference-serving-runtime/)
 
@@ -406,6 +406,10 @@
 - **2026-05 · [Share More, Search Less: Collaborative Parallel Thinking for Efficient Test-Time Scaling](2026-2605.27030-share-more-search-less-collaborative-parallel-thinking-for-efficient-tes.md)**  
   実装：[✓](https://github.com/WangXinglin/CPT) ・ リポジトリ内被引用：0  
   並列Test-Time Scalingでの重複再探索を解消するため、固定ステップ境界で簡潔な中間知見を抽出・重複排除して共有配信し適応スケジュール制御する学習不要枠組みCPTにより、数学推論での精度–遅延パレートフロンティアを向上させた。
+
+- **2026-05 · [Predictive Prefetching for Retrieval-Augmented Generation](2026-2605.17989-predictive-prefetching-for-retrieval-augmented-generation.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  LLM中上層の隠れ状態・アテンション・値ベクトルから将来の知識不足を8〜16トークン先読みし、待機長とキャッシュ重複を判定してT5で検索クエリを先行実行することでRAGのTTFTを62.4%・E2E遅延を43.5%削減する非同期先読み基盤。
 
 - **2026-05 · [MVR-cache: Optimizing Semantic Caching via Multi-Vector Retrieval and Learned Prompt Segmentation](2026-2605.24914-mvr-cache-optimizing-semantic-caching-via-multi-vector-retrieval-and-lea.md)**  
   実装：[✓](https://github.com/PKU-SDS-lab/MVR-Cache) ・ リポジトリ内被引用：0  

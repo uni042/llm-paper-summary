@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（179本）
+## 自動生成の論文一覧（182本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -290,6 +290,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   ATSInferはテンソルごとのGPU常駐価値を実測し、CPU計算・PCIe転送・GPU計算を重ねて、VRAM不足時の転送待ちとCPU律速を減らす方式。
 
+- **2026-06 · [The Brain That Goes Quiet: Serving a Large Model's Knowledge at 131 Tokens per Second on an 8 GB Laptop by Removing the Large Model from the Runtime Path](2026-2606.12154-the-brain-that-goes-quiet-serving-a-large-model-s-knowledge-at-131-token.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  35B級MoEモデルをオフライン知識抽出・検証専用に限定し、実行時はBM25ルータと決定論レンダラ＋1B伝達モデルのみを動かして8GBノートPCで131 tok/s・518ms応答を実現する設計研究。
+
 - **2026-06 · [Ternary Mamba: Grouped Quantization-Aware Training of W1.58A16 State Space Models](2026-2606.18114-ternary-mamba-grouped-quantization-aware-training-of-w1-58a16-state-spac.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   学習済みMamba-2 1.3Bへグループ単位の三値量子化対応学習と知識蒸留を適用し、わずか1億トークン規模の追加学習で重みを3.61倍圧縮してゼロからの二値学習にほぼ並ぶ精度へ届かせ、学習可能スケールによるゼロ比率崩壊と事後補正の不転移を明らかにした研究。
@@ -306,6 +310,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   大きな言語モデル一つですべての入力を処理する設計は、簡単なサービス振り分けにも大きな推論費用と遅延を要する。著者はキプロスの文化財を題材にしたInterwovenXR仮想博物館で実装し、Jetson Orin NX 8GBを用いて複数の小型モデルを比較した。
 
+- **2026-06 · [Fast Transformer Inference on ARM-Based HMPSoCs](2026-2606.02836-fast-transformer-inference-on-arm-based-hmpsocs.md)**  
+  実装：[✓](https://github.com/dondavan/fast-transformer-on-acl) ・ リポジトリ内被引用：0  
+  ARM Compute LibraryへNEON/OpenCL製Transformerカーネル群を追加してTVM比平均2.2〜2.3倍高速化し、さらに組込みSoCの共有メモリ上でメモリ律速層をCPU・計算律速層をGPUへコピーレスで割り振る層切替推論により最大15.72%遅延を削減した研究。
+
 - **2026-06 · [Efficient On-Device Diffusion LLM Inference with Mobile NPU](2026-2606.13740-llada-cpp-mobile-npu-diffusion-llm-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   スマートフォンNPU向けに多ブロック投機復号、CPU側の疎な改訂、NPU可視メモリの交換最適化を統合し、LLaDA-8Bを接頭辞KV再利用付きCPU基準比17～42倍高速化する。
@@ -317,6 +325,10 @@
 - **2026-05 · [Intelligence Delivery Network: Toward an Internet Architecture for the AI Age](2026-2605.13235-intelligence-delivery-network-toward-an-internet-architecture-for-the-ai.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   提案のIntelligence Delivery Network（IDN）は、CDNが人気コンテンツを需要の近くへ配置する発想を、AIの「能力」へ拡張する。
+
+- **2026-05 · [Going Beyond the Edge: Distributed Inference of Transformer Models on Ultra-Low-Power Wireless Devices](2026-2605.15694-going-beyond-the-edge-distributed-inference-of-transformer-models-on-ult.md)**  
+  実装：[✓](https://github.com/Data-Science-in-Mechanical-Engineering/CATS) ・ リポジトリ内被引用：0  
+  無線メッシュ上の超低電力MCU向けに選択列配信プリミティブSomeGather・特徴分割・パケット損失模擬Dropoutを統合し、単体上限14倍のTransformer分散推論を実機実証した手法。
 
 - **2026-05 · [EdgeServing: Deadline-Aware Multi-DNN Serving at the Edge](2026-2605.05527-edgeserving-deadline-aware-multi-dnn-serving-at-the-edge.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -492,6 +504,10 @@
   実装：[✓](https://anonymous.4open.science/r/ECVL-Router-977D) ・ リポジトリ内被引用：2  
   大規模なクラウドVLMは難しい質問に強い反面、すべての質問をクラウドで処理すると、単純な画像説明にも大きなモデルの計算費用と応答待ち時間がかかる。そこで、問い合わせごとに処理先を決める「モデルルーティング」が推論サービングの重要な設計問題になる。
 
+- **2025-05 · [ASTRA: Communication-Efficient Acceleration for Multi-Device Transformer Inference](2025-2505.19342-astra-communication-efficient-acceleration-for-multi-device-transformer-.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  帯域制約下の多デバイスTransformer推論で、シーケンス並列に混合精度アテンション（ローカルは全精度、非ローカルはベクトル量子化コードで送信）を組み合わせ、ノイズ増強量子化と分散クラストークンで精度を守りながら通信量を最大2457.6分の1に圧縮した研究。
+
 - **2025-12 · [LOIP: Collaborative LLM Inference with Offloading-based Pipeline Parallelism on Edge Devices](2025-2512.21835-loip-collaborative-llm-inference-with-offloading-based-pipeline-parallel.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   LOIPは、端末ごとのメモリ容量・演算性能が異なる複数のNVIDIA Jetsonを連携させ、モデルのパラメータを量子化・枝刈りせずに推論するための実行基盤である。
@@ -519,10 +535,6 @@
 - **2025-05 · [RAP: Runtime Adaptive Pruning for LLM Inference](2025-2505.17138-rap-runtime-adaptive-pruning-for-llm-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   固定の剪定率でモデル重みだけを削る方式は、短い入力では過剰に品質を落とし、長い入力ではKVキャッシュの増加を補えないことがある。
-
-- **2025-05 · [ASTRA: Communication-Efficient Acceleration for Multi-Device Transformer Inference](2025-2505.19342-astra-communication-efficient-acceleration-for-multi-device-transformer-.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  帯域制約下の多デバイスTransformer推論で、シーケンス並列に混合精度アテンション（ローカルは全精度、非ローカルはベクトル量子化コードで送信）を組み合わせ、ノイズ増強量子化と分散クラストークンで精度を守りながら通信量を最大2457.6分の1に圧縮した研究。
 
 - **2025-04 · [Mosaic: Composite Projection Pruning for Resource-efficient LLMs](2025-2504.06323-mosaic-composite-projection-pruning-for-resource-efficient-llms.md)**  
   実装：[✓](https://github.com/blessonvar/Mosaic) ・ リポジトリ内被引用：1  

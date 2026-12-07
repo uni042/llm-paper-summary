@@ -35,10 +35,15 @@
   "selection_reason": "RLHFでポリシー更新をブロックする報酬モデルスコアリングについて、ONNX Runtime上のネイティブC++推論エンジンを構築し、PyTorch eager等とCPU/GPUで系統比較したシステム研究である。出力一致の検証、バッチ戦略が言語やランタイム選択より効くこと、高速化の主因がONNX Runtime自体にあることまで切り分けており、LLM関連推論ランタイムの計測・最適化として直接の貢献が確認できる。",
   "semantic_scholar_id": "8c8bfceed6eb96353e38003f7ce683db6db85d6a",
   "source_url": "https://arxiv.org/abs/2607.19712",
-  "status": "ready",
+  "status": "superseded",
   "title": "How Fast Can Reward Models Score? A Systems Study of C++ and PyTorch Inference Runtimes for RLHF",
   "type": "research",
   "venue": "arXiv.org",
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-07T18:01:33+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/19-inference-evaluation-benchmarking/2026-2607.19712-how-fast-can-reward-models-score-a-systems-study-of-c-and-pytorch-infere.md",
+  "represented_canonical_id": "arXiv:2607.19712",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }
