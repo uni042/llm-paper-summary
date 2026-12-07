@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-06T22:38:33+00:00",
-  "record_count": 13051,
+  "updated_at": "2026-12-07T03:40:34+00:00",
+  "record_count": 13056,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -211753,6 +211753,71 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "PRISM: Predictive KV Cache Discovery for Agentic LLM Serving at Internet Scale"
+    },
+    "arXiv:2602.18292": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.18292",
+      "identity_tokens": [
+        "arXiv:2602.18292"
+      ],
+      "reason": "Research着手時の一次全文読解で、本論文はデコードを確率単体上の正則化付き最適化として再定式化する理論的枠組みと、その応用として複数サンプル系パイプライン向けに設計したBest-of-Kサンプラーの提案であると判明した。評価はMATH500・GPQA・HumanEvalの正解率が中心で、追加の計算費用は1トークンあたり約1秒の増加として言及されるのみであり、スループット・遅延・メモリなどの推論システム指標の評価や、サービングへの統合はない。デコードに隣接するが主目的はサンプリングの理論と生成品質であり、推論システムへの直接の技術的貢献が薄いためResearch化せずborderlineとして記録する。",
+      "first_checked_at": "2026-12-07T03:40:31+00:00",
+      "last_checked_at": "2026-12-07T03:40:31+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Decoding as Optimisation on the Probability Simplex: From Top-K to Top-P (Nucleus) to Best-of-K Samplers"
+    },
+    "arXiv:2604.06798": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.06798",
+      "identity_tokens": [
+        "arXiv:2604.06798"
+      ],
+      "reason": "主題はMoEモデルの二値化による推論効率化であり対象範囲内だが、arXiv上で著者により取り下げられた論文であることを一次確認した。取り下げ理由には所属表記の誤りに加えてNGES節の根本的な導出誤りが明記されており、著者取り下げは本文取得不可の理由として既存の微妙リスト経路へ理由付きで記録する対象に当たる。再検討は新しい版や別配布先などの新しい証拠がある場合のみとし、取り下げ版の内容ではResearch化しない。",
+      "first_checked_at": "2026-12-07T03:40:32+00:00",
+      "last_checked_at": "2026-12-07T03:40:32+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "MoBiE: Efficient Inference of Mixture of Binary Experts under Post-Training Quantization"
+    },
+    "DOI:10.1109/infocom59046.2026.11571457": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/infocom59046.2026.11571457",
+      "identity_tokens": [
+        "DOI:10.1109/infocom59046.2026.11571457"
+      ],
+      "reason": "主題はサーバレス推論の層単位タスクスケジューリングであり対象範囲内だが、一次全文を取得できなかった。OpenAlexではOA状態がclosedでbest_oa_locationがなくリポジトリ全文もなし、Semantic ScholarでもopenAccessPdfはCLOSEDであり、正本はIEEE INFOCOM 2026の購読制ページである。購読の壁を迂回する手段は使わず、本文取得不可（closed access／OAなし）として既存の微妙リスト経路へ理由付きで記録し、新しい証拠がある場合のみ再検討する。",
+      "first_checked_at": "2026-12-07T03:40:32+00:00",
+      "last_checked_at": "2026-12-07T03:40:32+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Lazy but Efficient: Layer-Wise Task Scheduling with Lazy Pulling for Fast Serverless Inference"
+    },
+    "arXiv:2603.25711": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.25711",
+      "identity_tokens": [
+        "arXiv:2603.25711"
+      ],
+      "reason": "Research着手時の一次全文読解で、本論文のVISAGEはマルチモーダル拡散LLMのマスク解除デコードにおいて、クロス注意分布の空間エントロピーで視覚的根拠の不足を測り、トークンの確定順位を再ランキングする学習不要の推論時デコード介入であると判明した。ただし評価はHallusionBench・POPE・MMMU・MMEの生成品質と幻覚抑制のみで、遅延・スループット・メモリ等の推論効率指標は『無視できるオーバーヘッド』という定性的主張にとどまり実測がない。対象モデルも単一のMMaDAに限られ、主目的は推論効率ではなく生成品質の改善であるため、推論システムへの直接の技術的貢献が薄いとしてResearch化せずborderlineとして記録する。",
+      "first_checked_at": "2026-12-07T03:40:34+00:00",
+      "last_checked_at": "2026-12-07T03:40:34+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Seeing to Ground: Visual Attention for Hallucination-Resilient MDLLMs"
+    },
+    "arXiv:2609.19745": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.19745",
+      "identity_tokens": [
+        "arXiv:2609.19745"
+      ],
+      "reason": "Research着手時の一次全文読解で、本論文の中核はMLLMの細粒度知覚を改善するための領域提案ネットワーク（RPN）を領域単位の強化学習（Vision-RL2）で学習する学習手法であると判明した。粗い視点で位置を特定し選択領域へ解像度を集中させる解像度分離は推論時の視覚トークン削減と遅延改善を動機としており推論コストの比較も含むが、推論システムとしての新規機構は学習済み提案器の利用に限られ、貢献の中心は知覚精度を上げるための学習アルゴリズムにある。推論システムへの直接の技術的貢献が薄いためResearch化せずborderlineとして記録する。",
+      "first_checked_at": "2026-12-07T03:40:34+00:00",
+      "last_checked_at": "2026-12-07T03:40:34+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Region-Level Policy Optimization for Fine-grained MLLM Perception"
     }
   }
 }

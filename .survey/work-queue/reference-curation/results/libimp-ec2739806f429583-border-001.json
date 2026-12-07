@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ec2739806f429583-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2609.19745",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2609.19745",
+    "identity_tokens": [
+      "arXiv:2609.19745"
+    ],
+    "reason": "Research着手時の一次全文読解で、本論文の中核はMLLMの細粒度知覚を改善するための領域提案ネットワーク（RPN）を領域単位の強化学習（Vision-RL2）で学習する学習手法であると判明した。粗い視点で位置を特定し選択領域へ解像度を集中させる解像度分離は推論時の視覚トークン削減と遅延改善を動機としており推論コストの比較も含むが、推論システムとしての新規機構は学習済み提案器の利用に限られ、貢献の中心は知覚精度を上げるための学習アルゴリズムにある。推論システムへの直接の技術的貢献が薄いためResearch化せずborderlineとして記録する。",
+    "first_checked_at": "2026-12-07T03:40:34+00:00",
+    "last_checked_at": "2026-12-07T03:40:34+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Region-Level Policy Optimization for Fine-grained MLLM Perception"
+  },
+  "processed_at": "2026-12-07T03:40:34+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ec2739806f42",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

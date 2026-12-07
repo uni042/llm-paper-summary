@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-04c3539616b770ae-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2602.18292",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2602.18292",
+    "identity_tokens": [
+      "arXiv:2602.18292"
+    ],
+    "reason": "Research着手時の一次全文読解で、本論文はデコードを確率単体上の正則化付き最適化として再定式化する理論的枠組みと、その応用として複数サンプル系パイプライン向けに設計したBest-of-Kサンプラーの提案であると判明した。評価はMATH500・GPQA・HumanEvalの正解率が中心で、追加の計算費用は1トークンあたり約1秒の増加として言及されるのみであり、スループット・遅延・メモリなどの推論システム指標の評価や、サービングへの統合はない。デコードに隣接するが主目的はサンプリングの理論と生成品質であり、推論システムへの直接の技術的貢献が薄いためResearch化せずborderlineとして記録する。",
+    "first_checked_at": "2026-12-07T03:40:31+00:00",
+    "last_checked_at": "2026-12-07T03:40:31+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Decoding as Optimisation on the Probability Simplex: From Top-K to Top-P (Nucleus) to Best-of-K Samplers"
+  },
+  "processed_at": "2026-12-07T03:40:32+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-04c3539616b7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
