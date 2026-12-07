@@ -1,0 +1,27 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261207-cont2-K",
+ "reference_main_sha": "a52503236fdb37196094a0b91768fea687afc89a",
+ "record_count": 1,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2611.03142",
+   "identity_tokens": [
+    "arXiv:2611.03142",
+    "https://arxiv.org/abs/2611.03142"
+   ],
+   "title": "DepthGraft: Structural Regularization through Hierarchical Cross-Layer KV Reconstruction",
+   "reason": "全文精読の結果、本論文の主目的は事前学習の品質向上であり、層間KV共有を勾配経路として捉える構造的正則化の分析と、0.5B〜16Bモデルの事前学習での下流性能改善（16B MoEでMMLU-Pro +7.0%等）が貢献の中心である。KVキャッシュ約3分の1削減とプリフィル短縮は共有アーキテクチャの副次的効果として報告されるが、共有自体は既存の層間KV共有の系譜にあり、提供時のキャッシュ管理や推論実行系への新規機構はないため、推論システムへの貢献は境界と判定する。",
+   "source_url": "https://arxiv.org/abs/2611.03142",
+   "body_check": "research_fulltext_relevance_review: arXiv HTML全文（v1）を通読。DepthGraftは浅層・中層のソースペアから深層KVを再構成する階層的KV共有アーキテクチャで、実験の主軸は密モデルとMoEの事前学習（GQAとMLAの両設定）における下流タスク改善と学習動態・表現幾何の分析であり、効率の記述は付録のKVキャッシュ量とプリフィル費用の分析にとどまる。推論提供システムとしての評価（スループット、遅延、同時提供）は本文にないことを確認した。",
+   "worklist_rank": 68,
+   "origin": "research_postread_relevance",
+   "first_checked_at": "2026-12-07T18:05:00+09:00",
+   "last_checked_at": "2026-12-07T18:05:00+09:00",
+   "linked_from": []
+  }
+ ]
+}
