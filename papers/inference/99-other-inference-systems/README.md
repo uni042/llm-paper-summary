@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（1034本）
+## 自動生成の論文一覧（1037本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -1150,9 +1150,21 @@
   実装：✓ ・ リポジトリ内被引用：0  
   出力エントロピーを最終トークン埋め込みから予測する線形プローブで問題の難しさを連続信号として推定し、自己整合性のサンプリング本数を問題ごとに比例配分することで、正解率をほぼ保ったままトークン消費を最大76.7パーセント削減した効率的なテスト時計算配分の研究。
 
+- **2026-08 · [HiSC: Hierarchical Spatial Clustering Token Compression for Efficient 3D Scene Understanding](2026-2608.04610-hisc-hierarchical-spatial-clustering-token-compression-for-efficient-3d-.md)**  
+  実装：[✓](https://github.com/elecreak/HiSC) ・ リポジトリ内被引用：0  
+  3D VLMの視覚トークン圧縮をトークン単位の選択から空間クラスタ単位の処理へ変える学習不要の手法。推論前のグラフマージで重複観測を畳み、LLM内では物体中心クラスタへ予算を配って層ごとに段階圧縮する。トークンを約90%削っても未圧縮比92.46%の性能を保ち、約50%保持ではほぼ無損失だった。
+
 - **2026-08 · [GSTEP: Global Spatio-Temporal Density-Driven Visual Token Pruning for Efficient Video Large Language Models](2026-2608.03083-gstep-global-spatio-temporal-density-driven-visual-token-pruning-for-eff.md)**  
   実装：[✓](https://github.com/yeluoy/GSTEP) ・ リポジトリ内被引用：0  
   区間単位の予算割当てをやめ、空間密度と平滑化した時間密度を掛けたトークン単位の密度で動画全体から一括にサンプリングすることで、75%の視覚トークン枝刈りでも平均性能をほぼ保ち、エンドツーエンドで1.17倍速くした動画大規模言語モデル向けの学習不要な枝刈り方式。
+
+- **2026-08 · [F-WANDA: Fisher-Reweighted Post-Training Pruning for Sustainable Deployment of Large Language Models](2026-2608.00481-f-wanda-fisher-reweighted-post-training-pruning-for-sustainable-deployme.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  Wandaの行一様な枝刈り予算を、逆伝播1回で得た出力ニューロンごとの経験的フィッシャー量に応じて再配分する学習後枝刈り。知識系タスクの精度をWanda比+1.4〜1.6ポイント改善し、枝刈りエネルギーは高品質なSparseGPTの約3分の1に収まる。
+
+- **2026-08 · [Efficient Grammar-Constrained Decoding via Parser Stack Classification](2026-2608.03065-efficient-grammar-constrained-decoding-via-parser-stack-classification.md)**  
+  実装：[✓](https://github.com/Gompyn/PSC) ・ リポジトリ内被引用：0  
+  文法制約デコードのマスク計算を、語彙全体へのパーサ適用から、パーサスタックの1回分類へ置き換える手法。受理条件を有限状態機械として事前合成することで計算量を語彙サイズから切り離し、マスク計算を最大700倍高速化、スループットを無制約デコード並みにした。
 
 - **2026-08 · [CRAFT: Compression via Recursive Adaptive Fusion of Video Tokens for Vision-Language Models](2026-2608.01644-craft-compression-via-recursive-adaptive-fusion-of-video-tokens-for-visi.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -3315,7 +3327,7 @@
 ### 3年前（2024-01〜2024-12）
 
 - **2024-08 · [Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters](2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md)**  
-  実装：✓ ・ リポジトリ内被引用：134  
+  実装：✓ ・ リポジトリ内被引用：135  
   本論文は、大規模言語モデル（LLM）の推論時に追加の計算予算を与える場合、その予算を何回の独立サンプリング、何段の探索、何回の逐次自己修正へ割り当てるべきかを分析する。さらに、小型モデルの推論時追加計算と、約14倍大きいモデルの事前学習を浮動小数点演算回数（FLOPs）で揃えて比較する。
 
 - **2024-09 · [OLMoE: Open Mixture-of-Experts Language Models](2024-2409.02060-olmoe-open-mixture-of-experts-language-models.md)**  
@@ -3813,7 +3825,7 @@
   Skeleton-of-Thought（SoT）はモデル内部の注意カーネルを変えず、回答を「骨格作成」と「各項目の独立展開」に分解して、後半を並列実行する。高速化の源泉は総トークン数を必ず減らすことではなく、長い1本の逐次デコードを複数の短いデコードへ分け、クリティカルパスを短くする点にある。
 
 - **2023-07 · [Efficient Guided Generation for Large Language Models](2023-2307.09702-efficient-guided-generation-for-large-language-models.md)**  
-  実装：[✓](https://github.com/dottxt-ai/outlines) ・ リポジトリ内被引用：34  
+  実装：[✓](https://github.com/dottxt-ai/outlines) ・ リポジトリ内被引用：35  
   従来方式は、各生成ステップで語彙中のN個のトークン文字列を照合し、現在の部分出力に続けてよいかを調べるため、制約判定が少なくとも語彙数に比例する。
 
 - **2023-12 · [Honeybee: Locality-enhanced Projector for Multimodal LLM](2023-2312.06742-honeybee-locality-enhanced-projector-for-multimodal-llm.md)**  

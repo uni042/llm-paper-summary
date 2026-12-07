@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（367本）
+## 自動生成の論文一覧（368本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -231,6 +231,10 @@
 - **2026-02 · [Think Deep, Not Just Long: Measuring LLM Reasoning Effort via Deep-Thinking Tokens](2026-2602.13517-think-deep-not-just-long-measuring-llm-reasoning-effort-via-deep-thinkin.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   各トークンの予測が深い層まで改訂され続ける割合（深い思考比率）を内部状態から測ることで、トークン数では捉えられない推論の質を定量化し、正解率との相関で長さ・信頼度の各指標を上回り、サンプル選択への応用で自己整合性の精度を約半分のコストで再現した研究。
+
+- **2026-02 · [CoRefine: Confidence-Guided Self-Refinement for Adaptive Test-Time Compute](2026-2602.08948-corefine-confidence-guided-self-refinement-for-adaptive-test-time-comput.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  推論トレース全体の信頼度の動態を小さなConv1Dコントローラで読み、停止・再検討・別方針を選ぶ適応型の自己洗練により、512サンプルの多数決と同等以上の精度を約190分の1のトークンで達成した研究。
 
 - **2026-02 · [Adaptive Test-Time Compute Allocation for Block Diffusion Language Models in Complex Reasoning](2026-2602.09555-adaptive-test-time-compute-allocation-for-block-diffusion-language-model.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -690,6 +694,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   ウェーブレット変換で時間の傾向と空間の細部を周波数で分離し、場面変化で関連度の揺れを整え、質問に合う高周波だけを強めてから予算配分する学習不要の動画トークン圧縮で、10倍圧縮でも全入力の99.6パーセントの性能を保った。
 
+- **2026-07 · [SVR: Self-Verifying Refinement via Joint Verdict-Confidence Reinforcement Learning for Adaptive Test-Time Compute](2026-2607.28457-svr-self-verifying-refinement-via-joint-verdict-confidence-reinforcement.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  モデル自身の自己検証（正誤判定と信頼度）を推論時の計算配分の制御信号として学習させる多ターン強化学習。固定ホライズンで学習し、停止は推論時にだけ適応化する分離により、数学推論で多数決10サンプル相当の精度を約半分のトークンで達成した。
+
 - **2026-07 · [Seeing the End at Step Zero: Accelerating Diffusion MLLMs via MLP Sparsity-Aware Truncation](2026-2607.14557-seeing-the-end-at-step-zero-accelerating-diffusion-mllms-via-mlp-sparsit.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   拡散型マルチモーダルモデルの初回ステップでMLP活性の疎さから応答の終わりを検出して冗長な末尾を一括切り捨てる学習不要の方式で、精度を保ちながらスループットを最大約31倍にした。
@@ -961,10 +969,6 @@
 - **2026-02 · [Gradually Compacting Large Language Models for Reasoning Like a Boiling Frog](2026-2602.04919-gradually-compacting-large-language-models-for-reasoning-like-a-boiling-.md)**  
   実装：[✓](https://github.com/Arrebol-logos/PTL) ・ リポジトリ内被引用：0  
   枝刈りと回復学習を小刻みに繰り返すループで推論モデルを段階的に縮め、一括枝刈りの急激な精度崩壊を避けながら約4割のパラメータ削減とFLOPs削減、実行時効率の向上を精度ほぼ維持で得る段階的圧縮方式。
-
-- **2026-02 · [CoRefine: Confidence-Guided Self-Refinement for Adaptive Test-Time Compute](2026-2602.08948-corefine-confidence-guided-self-refinement-for-adaptive-test-time-comput.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  推論トレース全体の信頼度の動態を小さなConv1Dコントローラで読み、停止・再検討・別方針を選ぶ適応型の自己洗練により、512サンプルの多数決と同等以上の精度を約190分の1のトークンで達成した研究。
 
 - **2026-02 · [Beyond Accuracy: Decomposing the Reasoning Efficiency of LLMs](2026-2602.09805-beyond-accuracy-decomposing-the-reasoning-efficiency-of-llms.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
