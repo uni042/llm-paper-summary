@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261207-cont3-M3",
+  "reference_main_sha": "b22008b441ce443a9b5b70d4a61c3f879468b196",
+  "record_count": 1,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.04618",
+      "identity_tokens": [
+        "arXiv:2608.04618"
+      ],
+      "title": "Agreement Before Diversity: Verification-First Complementarity for Heterogeneous Language-Model Coordination",
+      "reason": "一次全文（PDF変換テキスト）を読解した結果、本論文の主貢献は異種言語モデルのアンサンブルにおける「回答の置き換え権限」を、アンカー回答への2つの信頼サンプルの一致というラベルなしイベントでゲートする決定規則と、その精度差を被覆率と保護部分集合上の優位へ厳密に分解する恒等式の理論であり、評価もLiveCodeBench-v6とGPQA-Diamondの正答率が中心である。推論コストは呼び出し回数（期待値8−5q回）の会計にとどまり、著者自身がトークン優位の主張を明示的に避けており、レイテンシ・スループット・サービング機構の実装や測定はない。推論時の多モデル協調という接点はあるが、LLM推論システムへの技術的貢献が薄い境界例のためResearch化せずborderlineとして記録する。",
+      "source_url": "https://arxiv.org/abs/2608.04618",
+      "body_check": "research_fulltext_relevance_review: PDF-converted full text read (abstract, Sections 1-9, Appendix A); contribution is a verification-gated replacement decision rule for heterogeneous LM ensembles with exact accuracy decomposition identities; evaluation is benchmark accuracy on LiveCodeBench-v6 (n=175) and GPQA-Diamond (n=180); cost is counted only in model calls (expected 8-5q), no serving system, latency or throughput measurement, and the paper explicitly disclaims a headline token advantage",
+      "first_checked_at": "2026-12-07T21:52:00+09:00",
+      "last_checked_at": "2026-12-07T21:52:00+09:00",
+      "linked_from": [
+        "worker-worklist research_audit (pool-remaining idx 244)"
+      ],
+      "origin": "research_postread_relevance",
+      "worklist_rank": 95
+    }
+  ]
+}
