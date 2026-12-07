@@ -1,0 +1,25 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261207-cont1-E",
+ "reference_main_sha": "0f2ff2a721a9ee323df44dd8b47497b65b343a57",
+ "record_count": 1,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "SemanticScholar:44af7adad3f9cb2efdf7aef98ca400f69e415ded",
+   "identity_tokens": [
+    "SemanticScholar:44af7adad3f9cb2efdf7aef98ca400f69e415ded"
+   ],
+   "title": "Parameter and Memory Efficient Pretraining via Low-rank Riemannian Optimization",
+   "reason": "Research着手時の一次全文読解（ICLR 2025 proceedingsの公開PDF）で、本論文の主貢献は事前学習の最適化手法（低ランク因子の積で重みを表し、リーマン多様体上の最急降下に沿って因子対を同時更新するオプティマイザLORO）と判明した。推論時のメモリ54%削減と2.2倍高速化は低ランク構造そのものの副次的な性質として報告されるが、推論システム・サービング・デコードへの機構的な貢献や推論基盤での評価はなく、評価の中心は事前学習の困惑度と学習速度である。学習単独の効率化は対象範囲の凍結範囲に近く、推論への具体的適用も弱いためResearch化せず記録し、再試行しない。なおSemantic ScholarとOpenAlexのAPIは共有IPの429で打ち切ったが、出版社（ICLR proceedings）のOA PDFで全文確認が完了したため判定は本文に基づく。",
+   "source_url": "https://www.semanticscholar.org/paper/44af7adad3f9cb2efdf7aef98ca400f69e415ded",
+   "body_check": "research_fulltext_relevance_review: ICLR 2025 proceedings PDF full text read (abstract, introduction, method, experiments); contribution is a pretraining optimizer (LORO), inference speedup is a byproduct of low-rank parameterization without inference-system contribution or serving evaluation; S2/OpenAlex API lookups rate-limited (429, cut off per rule), OA full text obtained via publisher proceedings",
+   "first_checked_at": "2026-12-07T12:40:00+09:00",
+   "last_checked_at": "2026-12-07T12:40:00+09:00",
+   "linked_from": [],
+   "origin": "research_postread_relevance"
+  }
+ ]
+}
