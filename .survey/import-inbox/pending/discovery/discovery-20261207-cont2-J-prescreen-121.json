@@ -1,0 +1,26 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261207-cont2-J",
+ "reference_main_sha": "a52503236fdb37196094a0b91768fea687afc89a",
+ "record_count": 1,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1145/3828523.3857102",
+   "identity_tokens": [
+    "DOI:10.1145/3828523.3857102"
+   ],
+   "title": "IgniteServe: Accelerating LLM Serving Engine Cold Starts via Fine-Grained Parallelization",
+   "reason": "主題はLLMサービングエンジンのコールドスタート短縮であり対象範囲内だが、一次全文を取得できなかった。OpenAlexではCC-BYのOA扱いだが最良OAロケーションはDOIランディングのみ（PDF URLなし）、Semantic ScholarのopenAccessPdfもDOI自体を指すだけで実ファイルではなく、出版社ACM Digital LibraryのPDFは403で取得できず、タイトルでのarXiv検索でもarXiv版は見つからなかった。二次解説だけで数値を補うことはしないため、試した経路を明記してborderlineとして記録し、再試行は新しいOA証拠がある場合のみとする。",
+   "source_url": "https://doi.org/10.1145/3828523.3857102",
+   "body_check": "prescreen_oa_unavailable: OpenAlex checked (is_oa true, CC-BY, best_oa_location landing_page_url only, pdf_url null); Semantic Scholar checked (openAccessPdf url is the DOI itself, status GOLD, no direct file); publisher ACM DL PDF attempted via curl, HTTP 403; Unpaywall returned no OA location; arXiv title search returned no matching preprint; fulltext_not_obtained_publisher_blocked",
+   "first_checked_at": "2026-12-07T17:02:00+09:00",
+   "last_checked_at": "2026-12-07T17:02:00+09:00",
+   "linked_from": [],
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 54
+  }
+ ]
+}
