@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-12-07 13:24:05 JST**
+> 自動生成: **2026-12-07 13:33:53 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -11,10 +11,10 @@
 
 | 指標 | 現在値 |
 |---|---:|
-| 収録候補論文数 | **2259** |
-| 未claim Research job | **2259** |
-| 直近24hのResearch処理完了 | **56** |
-| 最終Research処理完了 | **12-07 13:22:00 JST** |
+| 収録候補論文数 | **2257** |
+| 未claim Research job | **2257** |
+| 直近24hのResearch処理完了 | **62** |
+| 最終Research処理完了 | **12-07 13:30:00 JST** |
 | 最終Discovery探索完了 | **12-07 13:02:44 JST** |
 | 整合性異常 | **0** |
 
@@ -41,9 +41,9 @@
 
 | 指標 | 件数 |
 |---|---:|
-| canonical_id確認済みの一意な候補論文 | **2259** |
+| canonical_id確認済みの一意な候補論文 | **2257** |
 | canonical_idなしの候補Research job | **0** |
-| 非終端Research job合計 | **2259** |
+| 非終端Research job合計 | **2257** |
 
 `canonical_id` がないjobは同一論文か別論文かを直接証明できないため、候補論文数へ推定加算しません。
 
@@ -54,10 +54,10 @@
 | 探索候補総数 | **158162** |
 | 処理済み | **46094** |
 | 未処理Discovery候補 | **112068** |
-| 収録済み | **6174** |
-| Research / Audit候補へ昇格済み | **520** |
+| 収録済み | **6176** |
+| Research / Audit候補へ昇格済み | **519** |
 | 無関係として除外 | **26633** |
-| 微妙として除外 | **12767** |
+| 微妙として除外 | **12766** |
 
 ### 探索候補の事前フィルタリング（可逆）
 
@@ -116,7 +116,7 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **12-07 11:04:58 JST（2時間19分前）** |
+| 最終maintenance完了 | **12-07 11:04:58 JST（2時間28分前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |
@@ -136,16 +136,16 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | 指標 | 現在値 |
 |---|---:|
-| 直近6hのResearch完了 | **37** |
-| 直近6hのDiscovery run | **23** |
-| 直近6hのDiscovery本文確認・分類 | **23** |
-| 最終Research完了 | **12-07 13:22:00 JST** |
+| 直近6hのResearch完了 | **41** |
+| 直近6hのDiscovery run | **15** |
+| 直近6hのDiscovery本文確認・分類 | **15** |
+| 最終Research完了 | **12-07 13:30:00 JST** |
 | 最終Discovery完了 | **12-07 13:02:44 JST** |
 
 ### 最新Library-first run
 
-- Research: **12-07 13:22:00 JST** / worker — / run muse-20261207-cont1-H / 成果 **6件**
-  - evidence: .survey/import-inbox/results/research/2026-2612.02987-pacer-accelerating-mixture-of-experts-llm-inference-on-high-bandwidth-flash-memory-via-resource-aware-expert-prefetching-and-caching.json
+- Research: **12-07 13:30:00 JST** / worker — / run muse-20261207-cont1-F / 成果 **3件**
+  - evidence: .survey/import-inbox/results/research/2025-14570eb03bb8-ttd-sql-tree-guided-token-decoding-for-efficient-and-schema-aware-sql-generation.json
 - Discovery: **12-07 13:02:44 JST** / worker muse / run muse-20261207-cont1-G
   - 本文確認・分類 **1件** / accept **0件** / unrelated+borderline **1件**
   - evidence: .survey/import-inbox/results/discovery/discovery-20261207-cont1-G-postread-2406.03092.json
@@ -288,7 +288,7 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | status | 件数 |
 |---|---:|
-| ready | **2259** |
+| ready | **2257** |
 
 ### 候補の重複・識別情報欠損
 
@@ -308,7 +308,7 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | 指標 | 件数 |
 |---|---:|
-| inference/training/survey配下の論文Markdown実体 | **6182** |
+| inference/training/survey配下の論文Markdown実体 | **6184** |
 
 ### immutable submissionの未照合
 
