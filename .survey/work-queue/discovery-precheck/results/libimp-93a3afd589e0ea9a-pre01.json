@@ -1,0 +1,997 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-93a3afd589e0ea9a-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-93a3afd589e0",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2612.05252",
+    "arXiv:2612.05572",
+    "arXiv:2612.05672",
+    "arXiv:2612.06227",
+    "arXiv:2612.06571",
+    "arXiv:2612.07005",
+    "arXiv:2612.07221",
+    "arXiv:2612.07388",
+    "arXiv:2612.07395",
+    "arXiv:2612.07603",
+    "arXiv:2612.07680",
+    "arXiv:2612.07748",
+    "arXiv:2612.07778",
+    "arXiv:2612.07902"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 14,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": false,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "428ce88f0f74b6b2762004d85f8cd672a5879625",
+  "raw_search_result_count": 14,
+  "retrieval_duplicate_filtered_count": 4,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 10,
+  "provider_progress": {
+    "requested_count": 14,
+    "status_counts": {
+      "allowed": 10,
+      "filtered_by_snapshot": 4,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-07T17:44:15.363409+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2612.05252",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:ea90a930924ac050be0c6e36e8c31ad87256776a"
+    },
+    {
+      "requested_id": "arXiv:2612.05572",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:1c31336e5073f43a4a935a4e508e8a4c04cd66f4"
+    },
+    {
+      "requested_id": "arXiv:2612.05672",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:24887276a690eaba92288146179721b804bf57bc"
+    },
+    {
+      "requested_id": "arXiv:2612.06227",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:5cda512f5dd4cb24e9ec2b88e940379a53dad1bf"
+    },
+    {
+      "requested_id": "arXiv:2612.06571",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.07005",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.07221",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.07388",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.07395",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.07603",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.07680",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.07748",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.07778",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.07902",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Phase-Aware Orchestration for Generative AI Serving at the Wireless Edge",
+      "source_url": "https://arxiv.org/abs/2612.06571",
+      "year": 2026,
+      "published": "2026-12-03",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Interactive generative artificial intelligence at the wireless edge must simultaneously control time to first token (TTFT), time per output token (TPOT), finite key-value (KV) cache, heterogeneous compute, and user mobility. Treating requests as indivisible jobs obscures a central conflict: long prefills delay active decodes, whereas strict decode priority can starve new sessions. We present phase-aware edge orchestration (PAEO), an online policy that combines cache-reserved admission, backlog- and cache-aware placement, deadline-guarded chunked prefill, and feasibility-gated KV-state migration. PAEO uses only information available online, including an estimated output length, and requires linear work in the number of candidate edge nodes per arrival. A reproducible discrete-event study compares five policies over 20 common-random-number seeds. At the highest tested load, PAEO raises the fraction of all arrivals completing within both service-level objectives (SLOs) from 47.6% under decode-first to 69.9%, while decode-first retains lower TPOT. With moderate inter-edge bandwidth and 70% mobile sessions, PAEO adds 45.7 percentage points of mobile-session success; under constrained backhaul, the advantage disappears. Results expose when phase protection, cache reservation, placement, and migration help, rather than asserting universal dominance.",
+      "identifiers": [
+        "SemanticScholar:085f2a3902fa44bc5f0aa991add9446bdfb8cfa9"
+      ],
+      "semantic_scholar_id": "085f2a3902fa44bc5f0aa991add9446bdfb8cfa9",
+      "canonical_id": "arXiv:2612.06571",
+      "arxiv_id": "2612.06571",
+      "authors": [
+        "Zi-Ru Chen",
+        "Fa-Quan Wang",
+        "Xing Hao",
+        "Lin X. Cai"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 4,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "CED-Loop: Depth Looping for Memory-Bound Decoder Inference",
+      "source_url": "https://arxiv.org/abs/2612.07005",
+      "year": 2026,
+      "published": "2026-12-04",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Long-context agentic inference increasingly relies on prefill-decode (PD) disaggregation to separate compute-bound prefill from memory-bound decode. While the Causal Encoder-Decoder (CED) architecture halves prefill computation by splitting the model into an encoder and a decoder that reuses the encoder's global KV cache, it introduces a bandwidth-bound prefill tail where full model weights are read for very few tokens. Conversely, Looped Transformers compress parameter storage by a factor of r via in-place weight reuse without changing logical FLOPs, shrinking the resident weight footprint and easing memory-movement bottlenecks. Together, looping and CED naturally complement each other to boost overall serving throughput. To overcome this memory-movement bottleneck, we propose CED-Loop, a hybrid architecture that trades decoder parameters for recurrent iterations. Specifically, CED-Loop consolidates independent decoder layers into fewer physical blocks executed r times in place, cutting distinct decoder parameters by roughly r-fold while preserving logical depth and per-token FLOPs. To prevent iterative collapse into uniform repetition, each step integrates dedicated normalizations, residual scalers, and a shared loop embedding. Furthermore, a single global KV projection computed at the encoder-decoder boundary is reused across all blocks and iterations. This collapses the KV cache from a dense, layer-proportional state into a single global cache plus bounded local windows, rendering KV memory invariant to r. Despite achieving significant reductions in KV cache and memory footprint compared to non-looped and dense models, CED-Loop maintains on-par training behavior and evaluation results, exhibiting no noticeable degradation in either model quality or convergence.",
+      "identifiers": [
+        "SemanticScholar:4a9aec69e1d58851db3f3564af8043c460315c02"
+      ],
+      "semantic_scholar_id": "4a9aec69e1d58851db3f3564af8043c460315c02",
+      "canonical_id": "arXiv:2612.07005",
+      "arxiv_id": "2612.07005",
+      "authors": [
+        "Xin-Yu Nan",
+        "Zi-Nan Wang",
+        "He Huang",
+        "Zhi-Yuan Lin",
+        "Zhen-Zhe Sun",
+        "Peng Geng"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "DepthPivot: Moving the Prefill-Decode Boundary in LLM Serving",
+      "source_url": "https://arxiv.org/abs/2612.07221",
+      "year": 2026,
+      "published": "2026-12-04",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Prefill-Decode (PD) disaggregation is used to run the two phases of LLM serving on separate GPU pools, but each request is handed off to the decode pool only after the final model layer. Thus, prompt computation is entirely performed on the prefill GPUs, which become a queueing bottleneck under bursty workloads, while decode GPUs retain spare capacity. Existing systems reorder requests, redirect them, or split prompts by tokens, but none considers splitting a single request across the GPU pools by layer. We present DepthPivot, which moves the handoff boundary to an intermediate layer based on the current load of both GPU pools, so decode GPUs run the remaining layers alongside ongoing decoding. Specifically, an online controller adapts the split to the load of both prefill and decode GPU pools, and a decode-side scheduler chooses the chunk size for the remaining prompt computation based on the Time-Per-Output-Token (TPOT) margins of active decode requests. We implement DepthPivot on vLLM and evaluate it on production-derived and synthetic traces across two 4-GPU testbeds and models ranging from 4B to 24B; across 19 settings, it improves global Service-Level-Objective (SLO) attainment over the strongest baseline by a median of 23 and up to 44 percentage points. We will release the source code to support reproducibility and further investigations.",
+      "identifiers": [
+        "SemanticScholar:35ffd2bafcc44a89c44e939a568c011c40bc76bb"
+      ],
+      "semantic_scholar_id": "35ffd2bafcc44a89c44e939a568c011c40bc76bb",
+      "canonical_id": "arXiv:2612.07221",
+      "arxiv_id": "2612.07221",
+      "authors": [
+        "Hao Zhou",
+        "Long Zhou",
+        "M. Ibrahimi",
+        "S. Miano",
+        "Xin Zhang",
+        "Zheng Zhang",
+        "F. Musumeci",
+        "M. Tornatore"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "RIHA: An RRAM-in-HBM Architecture for Capacity and Bandwidth Scaling in Long-Context LLM Inference",
+      "source_url": "https://arxiv.org/abs/2612.07388",
+      "year": 2026,
+      "published": "2026-12-04",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language model (LLM) inference serves ever longer contexts. In decoding, every new token reads all weights and the keys and values of all earlier tokens, the KV cache. As the KV cache grows, the HBM stacks first run out of capacity for more requests (the capacity wall), and the requests that fit cannot be read fast enough (the bandwidth wall). Between the two walls, the throughput rises little, so the added capacity must also compute. Existing designs cross only one wall, replace the GPU or the DRAM cells, or add a device next to the GPU. We observe that the back end of line (BEOL) of every HBM die holds only wiring, while RRAM crossbars are BEOL-compatible. We therefore propose RIHA, an RRAM-in-HBM architecture that integrates RRAM monolithically on the Base die and on the DRAM dies, without changing the GPU or the stack height. The RRAM stores the KV cache and computes attention in place. A cluster of arrays shares multiply-accumulate units under the arrays, so one read serves all query heads of a group and the arrays are only read. The GPU drives the RRAM with six commands, and the runtime fills it with the data used least per read, including the routed experts of MoE models. On an NVIDIA B200 GPU with eight HBM3E stacks and a logic-process Base die as in AttAcc and Duplex, RIHA raises the capacity per stack from 24 GiB to 50 GiB and the decoding throughput of GPT-3 175B, Llama-3-70B and Qwen3-235B to 4.1-5.3$\\times$ that of the B200 at 21%-42% of the energy per token, 2.7-3.5$\\times$ that of Duplex. With the parameters of fabricated crosspoint memories it reaches 2.7-4.2$\\times$, and on a Rubin GPU with HBM4 2.3-4.2$\\times$, while added capacity alone gives only 1.1-1.3$\\times$. On public request traces, a cell needs at most $1.1\\times10^{7}$ writes in five years.",
+      "identifiers": [
+        "SemanticScholar:04b3de4ac7ef94866e511d414d20b2600d7d767b"
+      ],
+      "semantic_scholar_id": "04b3de4ac7ef94866e511d414d20b2600d7d767b",
+      "canonical_id": "arXiv:2612.07388",
+      "arxiv_id": "2612.07388",
+      "authors": [
+        "Hao-Ran Wang",
+        "Jie Ren",
+        "Nazek El-atab"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+      "source_url": "https://arxiv.org/abs/2612.07395",
+      "year": 2026,
+      "published": "2026-12-04",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is governed by matrix-units arithmetic intensity, special-function hardware throughput, and the orchestration of computation, communication, and memory access. We present MiniMax Sparse Attention 2 (MSA2), which is co-designed with these hardware constraints. The Main Branch introduces a shared-KV MQA with expanded query heads and larger head dimensions, which elevates arithmetic intensity, amortizes softmax exponential costs, and enables fine-grained block selection. The Index Branch scores blocks by a simple maximum over multi-head logits using only low-precision matrix multiplications and max reductions, and compresses its keys with a learned softmax pooling. A 2-layer lookahead further feeds each indexer from earlier hidden states, moving index scoring and KV loading off the critical path and enabling full KV-cache offloading during decoding. On the systems side, we develop highly efficient kernels for sparse attention, Top-k selection, and the KL loss that achieve high hardware utilization. For training, our context-parallel system, MagiSparse, balances causal workloads and overlaps mask-aware, hierarchical KV communication with computation at low compute-unit cost. Deployed in every attention layer of MiniMax-M4, MSA2 reduces the per-token, per-layer KV cache by 4 times over MiniMax-M3 and achieves 4.48 times and 8.00 times the sparse attention TFLOP/s of MSA in FP8 prefill and decoding.",
+      "identifiers": [
+        "SemanticScholar:3e481b6978fccb47fa1ad9cb27d92c7a2ab7ef91"
+      ],
+      "semantic_scholar_id": "3e481b6978fccb47fa1ad9cb27d92c7a2ab7ef91",
+      "canonical_id": "arXiv:2612.07395",
+      "arxiv_id": "2612.07395",
+      "authors": [
+        "Xun-Hao Lai",
+        "Vito Zhang",
+        "Yu-Feng Yang",
+        "Wei-Qi Xu",
+        "Xiao-Yu He",
+        "Xiao-Long Li",
+        "Yan-Xi Wu",
+        "Hai-Chao Zhu",
+        "Qing-Liang Zhang",
+        "Da Chen",
+        "Zi-Hang Ma",
+        "Xing-Yi Han",
+        "Y. Ao",
+        "Song-Quan Zhu",
+        "Jin-Kai Hu",
+        "Zhao-Wu Pan",
+        "Ze-Kun Li",
+        "Jia-Yao Li",
+        "Zi-Yao Ren",
+        "Si-Min Xiong",
+        "Jing-Kai Zhou",
+        "Hao-Hai Sun",
+        "Peng-Yu Zhao"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Run Exact, Rest Compressed: Slot-Efficient Recurrent State Caching for Hybrid LLM Serving",
+      "source_url": "https://arxiv.org/abs/2612.07603",
+      "year": 2026,
+      "published": "2026-12-04",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Hybrid language models replace most attention layers with linear-attention or state-space layers that carry a fixed-size recurrent state. In serving, this state is the scarce resource: prefix caching needs copies of it, and engines either reserve several full-precision state slots per request, which caps concurrency while memory sits idle, or compress the running state, which costs up to 11 points of reasoning accuracy. We show that this dilemma comes from giving one precision to two different uses of the state. A running state is rewritten at every token, so its rounding errors accumulate in proportion to a head's memory length; a resting state, held as a snapshot or a cached prefix, is rounded once, and we prove that the recurrence contracts this error and bounds it per output channel when the state is quantized along its value axis. StateTier therefore runs exact and rests compressed: each request owns a single fp32 running state, every resting copy is an int8 checkpoint allocated on demand, and one elastic memory pool is shared by running states, checkpoints and the KV cache. On production hybrid models from two architecture families, StateTier preserves fp32 accuracy and delivers up to 2.2x the serving throughput of the best exact configuration of SGLang, with no calibration data and no memory split to tune.",
+      "identifiers": [
+        "SemanticScholar:3055a6f2efc8b31041e27bb740748c66a478af4b"
+      ],
+      "semantic_scholar_id": "3055a6f2efc8b31041e27bb740748c66a478af4b",
+      "canonical_id": "arXiv:2612.07603",
+      "arxiv_id": "2612.07603",
+      "authors": [
+        "Run-Guo Li",
+        "De-Zhen Lu",
+        "Ling-Xiang Gao"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Rider: Effective Acceleration of Rollback-Capable Diffusion Language Models",
+      "source_url": "https://arxiv.org/abs/2612.07680",
+      "year": 2026,
+      "published": "2026-12-04",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Rollback-capable diffusion language models (DLMs) can retract and correct erroneous tokens. However, rolling back a single token can change hidden states at other positions. These changes make existing key-value (KV) caches difficult to reuse directly. Local corrections thus require full-sequence recomputation, substantially increasing inference costs. Efficient KV caching that supports rollback is therefore key to faster decoding at lower cost. In this paper, we propose Rider, a Rollback-aware Inference method for Diffusion with Efficient Revision. Rider identifies positions with consistent predictions across consecutive recomputations. It then caches and reuses their KV states and outputs. To keep these cached positions revisable, Rider periodically recomputes them. It also restores local computation after token changes or rollback. Because small confidence fluctuations can trigger frequent, ineffective rollbacks, we roll back only candidates whose maximum prediction probability drops by more than a threshold. Together, these mechanisms preserve revision capability while reducing both per-iteration computation and the extra iterations introduced by rollback. Across multiple models and benchmarks, Rider achieves up to a 7.50x speedup over native decoding with 73.31 percent fewer decoding steps and improves task scores over a SOTA baseline by up to 14.23 percentage points. Speedup over native decoding reaches 7.72x with long prompts, and stricter late-stage filtering cuts remaining steps by 39.1 percent. These results establish Rider as a highly efficient decoder that provides a new paradigm for accelerating rollback-capable DLMs.",
+      "identifiers": [
+        "SemanticScholar:f4e835e5f5707e943ba436219969e8c8e9b72ca8"
+      ],
+      "semantic_scholar_id": "f4e835e5f5707e943ba436219969e8c8e9b72ca8",
+      "canonical_id": "arXiv:2612.07680",
+      "arxiv_id": "2612.07680",
+      "authors": [
+        "Xu-Ning He",
+        "Qing-Yuan Shi",
+        "Bing-Huan Wang",
+        "Yu Wu",
+        "Xue Jiang",
+        "Yi-Hong Dong"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Distillation Without Completion: Decoupling On-Policy Distillation from Full Vocabularies and Full Rollouts",
+      "source_url": "https://arxiv.org/abs/2612.07748",
+      "year": 2026,
+      "published": "2026-12-04",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "On-policy distillation (OPD) trains a student language model on its own rollouts with teacher supervision, mitigating train-inference mismatch. Standard OPD evaluates full-vocabulary KL at every token and, inheriting the episode loop of reinforcement learning, waits for every rollout to finish before updating. Yet neither constraint is inherent to OPD: a small set of sampled candidates suffices for teacher supervision, and causal teacher feedback depends only on the current prefix, allowing updates without waiting for completion. We introduce Distillation Without Completion (DWC), which decouples OPD updates from both full vocabularies and full rollouts to improve token training efficiency without degrading quality. On the vocabulary side, DWC computes restricted forward KL over a student-sampled candidate subset, eliminating dense output projections for both teacher and student. On the rollout side, DWC submits fixed-length windows early, trims long tails via stochastic boundary stopping, and reuses recomputed prefixes for cheap extra supervision. Across multi-update windows, lagged synchronization with sync-boundary termination avoids cross-version KV-cache rebuilds. On a single H100, DWC raises supervised token throughput by 29.1% over Full OPD (3,634 vs. 2,814 obs/GPU-s), completes math reasoning distillation 1.61x faster (3.32 vs. 5.36 h), and lifts six-benchmark macro-average accuracy from 53.41% to 55.02%. Code is available at https://github.com/dwe-lab/DWC.",
+      "identifiers": [
+        "SemanticScholar:3ed04e4c6d3a37684ac842db3802d79a25053cbe"
+      ],
+      "semantic_scholar_id": "3ed04e4c6d3a37684ac842db3802d79a25053cbe",
+      "canonical_id": "arXiv:2612.07748",
+      "arxiv_id": "2612.07748",
+      "authors": [
+        "Yu-Yang Zhang",
+        "Yu-Xin Li"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "What a KV-Cache Trace Must Preserve for Replay",
+      "source_url": "https://arxiv.org/abs/2612.07778",
+      "year": 2026,
+      "published": "2026-12-04",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "One parent reference and one fresh-block count per request reconstruct which complete prompt prefixes share KV-cache identity. Given a fixed touch sequence, corresponding initial state and policy inputs, this relation preserves serial replay under label-equivariant transitions. Across six public traces, source and decoded releases agree on aggregate counts and parsed-hole digests in twelve x86 PrefixSim comparisons, each policy covering 1,113,046 requests and 1,293,782,180 complete-block occurrences. In two 20,000-request windows, the chronological layout uses 24.7--26.3% fewer compressed identity bytes on TraceB and 10.4--10.7% fewer on Chutes than an exact sorted trie under matched codecs. The size ordering reverses under zstd on a six-request synthetic fixture. In timestamp LRU replay at 8,192 blocks, widening admission from one to 128 workers raises the served-block hit rate and lowers the offered-block rate on TraceA, Thinking and FreeInference. In a pilot comparing one-token SGLang requests with a short-service simulator, client submission and simulator admission orders differ on FreeInference. On the held-out window, final-page-adjusted aggregate errors stay within 0.36% while per-request agreement is 91.13--92.33%.",
+      "identifiers": [
+        "SemanticScholar:7198e4fd37b33254bf711d503787666e6bc9ea2b"
+      ],
+      "semantic_scholar_id": "7198e4fd37b33254bf711d503787666e6bc9ea2b",
+      "canonical_id": "arXiv:2612.07778",
+      "arxiv_id": "2612.07778",
+      "authors": [
+        "Zi-Xin Jia",
+        "Cheng-Zhu Zhang",
+        "Si-Wei Chen",
+        "Qian-Yi Zhou",
+        "Hui-Xuan Liang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "CENT$: Cost-Efficient Token Serving at Scale",
+      "source_url": "https://arxiv.org/abs/2612.07902",
+      "year": 2026,
+      "published": "2026-12-04",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "KV reuse reduces redundant computation in agentic LLM serving, but shifts the economic burden toward retaining and retrieving large amounts of context. DRAM-backed caches provide fast access at high capacity and power costs, while SSD-backed caches offer economical capacity but incur retrieval and host-side I/O overheads. We present CENTS (Cost-EfficieNt Token serving at Scale), a remote KV caching system that co-designs CXL-hybrid memory hardware and serving software for cost-efficient token serving. Its key insight is to manage limited device DRAM as an explicit staging space whose lifecycle follows prefix retrieval and GPU transfer completion. By coordinating KV placement, device-side staging, and GPUDirect RDMA transfers, CENTS serves a terabyte-scale shared KV pool with a small DRAM footprint. Across the Opus 4.5 and Kimi-K2 coding-agent workloads and LMSYS-Chat-1M, CENTS retains 82.7%, 95.2%, and 75.5% of DRAM-only throughput, respectively. A more detailed comparison on the chat workload shows that CENTS achieves 1.70$\\times$ and 2.04$\\times$ higher throughput than optimized software-managed DRAM-SSD and SSD-backed caching, respectively.",
+      "identifiers": [
+        "SemanticScholar:e73d188adbcdb67e70200b638a27eb29c0bdefdc"
+      ],
+      "semantic_scholar_id": "e73d188adbcdb67e70200b638a27eb29c0bdefdc",
+      "canonical_id": "arXiv:2612.07902",
+      "arxiv_id": "2612.07902",
+      "authors": [
+        "Hakbeom Jang",
+        "Inho Song",
+        "Younghun Min",
+        "Junki Park",
+        "Hoshik Kim",
+        "Sam H. Noh",
+        "Jongryool Kim"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2612.06571",
+      "identity_tokens": [
+        "id:SemanticScholar:085f2a3902fa44bc5f0aa991add9446bdfb8cfa9",
+        "id:arXiv:2612.06571",
+        "title:phaseaware orchestration for generative ai serving at the wireless edge",
+        "url:https://arxiv.org/abs/2612.06571"
+      ],
+      "record": {
+        "title": "Phase-Aware Orchestration for Generative AI Serving at the Wireless Edge",
+        "source_url": "https://arxiv.org/abs/2612.06571",
+        "year": 2026,
+        "published": "2026-12-03",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Interactive generative artificial intelligence at the wireless edge must simultaneously control time to first token (TTFT), time per output token (TPOT), finite key-value (KV) cache, heterogeneous compute, and user mobility. Treating requests as indivisible jobs obscures a central conflict: long prefills delay active decodes, whereas strict decode priority can starve new sessions. We present phase-aware edge orchestration (PAEO), an online policy that combines cache-reserved admission, backlog- and cache-aware placement, deadline-guarded chunked prefill, and feasibility-gated KV-state migration. PAEO uses only information available online, including an estimated output length, and requires linear work in the number of candidate edge nodes per arrival. A reproducible discrete-event study compares five policies over 20 common-random-number seeds. At the highest tested load, PAEO raises the fraction of all arrivals completing within both service-level objectives (SLOs) from 47.6% under decode-first to 69.9%, while decode-first retains lower TPOT. With moderate inter-edge bandwidth and 70% mobile sessions, PAEO adds 45.7 percentage points of mobile-session success; under constrained backhaul, the advantage disappears. Results expose when phase protection, cache reservation, placement, and migration help, rather than asserting universal dominance.",
+        "identifiers": [
+          "SemanticScholar:085f2a3902fa44bc5f0aa991add9446bdfb8cfa9"
+        ],
+        "semantic_scholar_id": "085f2a3902fa44bc5f0aa991add9446bdfb8cfa9",
+        "canonical_id": "arXiv:2612.06571",
+        "arxiv_id": "2612.06571",
+        "authors": [
+          "Zi-Ru Chen",
+          "Fa-Quan Wang",
+          "Xing Hao",
+          "Lin X. Cai"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 4,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.07005",
+      "identity_tokens": [
+        "id:SemanticScholar:4a9aec69e1d58851db3f3564af8043c460315c02",
+        "id:arXiv:2612.07005",
+        "title:cedloop depth looping for memorybound decoder inference",
+        "url:https://arxiv.org/abs/2612.07005"
+      ],
+      "record": {
+        "title": "CED-Loop: Depth Looping for Memory-Bound Decoder Inference",
+        "source_url": "https://arxiv.org/abs/2612.07005",
+        "year": 2026,
+        "published": "2026-12-04",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Long-context agentic inference increasingly relies on prefill-decode (PD) disaggregation to separate compute-bound prefill from memory-bound decode. While the Causal Encoder-Decoder (CED) architecture halves prefill computation by splitting the model into an encoder and a decoder that reuses the encoder's global KV cache, it introduces a bandwidth-bound prefill tail where full model weights are read for very few tokens. Conversely, Looped Transformers compress parameter storage by a factor of r via in-place weight reuse without changing logical FLOPs, shrinking the resident weight footprint and easing memory-movement bottlenecks. Together, looping and CED naturally complement each other to boost overall serving throughput. To overcome this memory-movement bottleneck, we propose CED-Loop, a hybrid architecture that trades decoder parameters for recurrent iterations. Specifically, CED-Loop consolidates independent decoder layers into fewer physical blocks executed r times in place, cutting distinct decoder parameters by roughly r-fold while preserving logical depth and per-token FLOPs. To prevent iterative collapse into uniform repetition, each step integrates dedicated normalizations, residual scalers, and a shared loop embedding. Furthermore, a single global KV projection computed at the encoder-decoder boundary is reused across all blocks and iterations. This collapses the KV cache from a dense, layer-proportional state into a single global cache plus bounded local windows, rendering KV memory invariant to r. Despite achieving significant reductions in KV cache and memory footprint compared to non-looped and dense models, CED-Loop maintains on-par training behavior and evaluation results, exhibiting no noticeable degradation in either model quality or convergence.",
+        "identifiers": [
+          "SemanticScholar:4a9aec69e1d58851db3f3564af8043c460315c02"
+        ],
+        "semantic_scholar_id": "4a9aec69e1d58851db3f3564af8043c460315c02",
+        "canonical_id": "arXiv:2612.07005",
+        "arxiv_id": "2612.07005",
+        "authors": [
+          "Xin-Yu Nan",
+          "Zi-Nan Wang",
+          "He Huang",
+          "Zhi-Yuan Lin",
+          "Zhen-Zhe Sun",
+          "Peng Geng"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 3,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.07221",
+      "identity_tokens": [
+        "id:SemanticScholar:35ffd2bafcc44a89c44e939a568c011c40bc76bb",
+        "id:arXiv:2612.07221",
+        "title:depthpivot moving the prefilldecode boundary in llm serving",
+        "url:https://arxiv.org/abs/2612.07221"
+      ],
+      "record": {
+        "title": "DepthPivot: Moving the Prefill-Decode Boundary in LLM Serving",
+        "source_url": "https://arxiv.org/abs/2612.07221",
+        "year": 2026,
+        "published": "2026-12-04",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Prefill-Decode (PD) disaggregation is used to run the two phases of LLM serving on separate GPU pools, but each request is handed off to the decode pool only after the final model layer. Thus, prompt computation is entirely performed on the prefill GPUs, which become a queueing bottleneck under bursty workloads, while decode GPUs retain spare capacity. Existing systems reorder requests, redirect them, or split prompts by tokens, but none considers splitting a single request across the GPU pools by layer. We present DepthPivot, which moves the handoff boundary to an intermediate layer based on the current load of both GPU pools, so decode GPUs run the remaining layers alongside ongoing decoding. Specifically, an online controller adapts the split to the load of both prefill and decode GPU pools, and a decode-side scheduler chooses the chunk size for the remaining prompt computation based on the Time-Per-Output-Token (TPOT) margins of active decode requests. We implement DepthPivot on vLLM and evaluate it on production-derived and synthetic traces across two 4-GPU testbeds and models ranging from 4B to 24B; across 19 settings, it improves global Service-Level-Objective (SLO) attainment over the strongest baseline by a median of 23 and up to 44 percentage points. We will release the source code to support reproducibility and further investigations.",
+        "identifiers": [
+          "SemanticScholar:35ffd2bafcc44a89c44e939a568c011c40bc76bb"
+        ],
+        "semantic_scholar_id": "35ffd2bafcc44a89c44e939a568c011c40bc76bb",
+        "canonical_id": "arXiv:2612.07221",
+        "arxiv_id": "2612.07221",
+        "authors": [
+          "Hao Zhou",
+          "Long Zhou",
+          "M. Ibrahimi",
+          "S. Miano",
+          "Xin Zhang",
+          "Zheng Zhang",
+          "F. Musumeci",
+          "M. Tornatore"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 3,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.07388",
+      "identity_tokens": [
+        "id:SemanticScholar:04b3de4ac7ef94866e511d414d20b2600d7d767b",
+        "id:arXiv:2612.07388",
+        "title:riha an rraminhbm architecture for capacity and bandwidth scaling in longcontext llm inference",
+        "url:https://arxiv.org/abs/2612.07388"
+      ],
+      "record": {
+        "title": "RIHA: An RRAM-in-HBM Architecture for Capacity and Bandwidth Scaling in Long-Context LLM Inference",
+        "source_url": "https://arxiv.org/abs/2612.07388",
+        "year": 2026,
+        "published": "2026-12-04",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Large language model (LLM) inference serves ever longer contexts. In decoding, every new token reads all weights and the keys and values of all earlier tokens, the KV cache. As the KV cache grows, the HBM stacks first run out of capacity for more requests (the capacity wall), and the requests that fit cannot be read fast enough (the bandwidth wall). Between the two walls, the throughput rises little, so the added capacity must also compute. Existing designs cross only one wall, replace the GPU or the DRAM cells, or add a device next to the GPU. We observe that the back end of line (BEOL) of every HBM die holds only wiring, while RRAM crossbars are BEOL-compatible. We therefore propose RIHA, an RRAM-in-HBM architecture that integrates RRAM monolithically on the Base die and on the DRAM dies, without changing the GPU or the stack height. The RRAM stores the KV cache and computes attention in place. A cluster of arrays shares multiply-accumulate units under the arrays, so one read serves all query heads of a group and the arrays are only read. The GPU drives the RRAM with six commands, and the runtime fills it with the data used least per read, including the routed experts of MoE models. On an NVIDIA B200 GPU with eight HBM3E stacks and a logic-process Base die as in AttAcc and Duplex, RIHA raises the capacity per stack from 24 GiB to 50 GiB and the decoding throughput of GPT-3 175B, Llama-3-70B and Qwen3-235B to 4.1-5.3$\\times$ that of the B200 at 21%-42% of the energy per token, 2.7-3.5$\\times$ that of Duplex. With the parameters of fabricated crosspoint memories it reaches 2.7-4.2$\\times$, and on a Rubin GPU with HBM4 2.3-4.2$\\times$, while added capacity alone gives only 1.1-1.3$\\times$. On public request traces, a cell needs at most $1.1\\times10^{7}$ writes in five years.",
+        "identifiers": [
+          "SemanticScholar:04b3de4ac7ef94866e511d414d20b2600d7d767b"
+        ],
+        "semantic_scholar_id": "04b3de4ac7ef94866e511d414d20b2600d7d767b",
+        "canonical_id": "arXiv:2612.07388",
+        "arxiv_id": "2612.07388",
+        "authors": [
+          "Hao-Ran Wang",
+          "Jie Ren",
+          "Nazek El-atab"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 3,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.07395",
+      "identity_tokens": [
+        "id:SemanticScholar:3e481b6978fccb47fa1ad9cb27d92c7a2ab7ef91",
+        "id:arXiv:2612.07395",
+        "title:minimax sparse attention 2 hardwareefficient longcontext modeling at frontier scale",
+        "url:https://arxiv.org/abs/2612.07395"
+      ],
+      "record": {
+        "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+        "source_url": "https://arxiv.org/abs/2612.07395",
+        "year": 2026,
+        "published": "2026-12-04",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is governed by matrix-units arithmetic intensity, special-function hardware throughput, and the orchestration of computation, communication, and memory access. We present MiniMax Sparse Attention 2 (MSA2), which is co-designed with these hardware constraints. The Main Branch introduces a shared-KV MQA with expanded query heads and larger head dimensions, which elevates arithmetic intensity, amortizes softmax exponential costs, and enables fine-grained block selection. The Index Branch scores blocks by a simple maximum over multi-head logits using only low-precision matrix multiplications and max reductions, and compresses its keys with a learned softmax pooling. A 2-layer lookahead further feeds each indexer from earlier hidden states, moving index scoring and KV loading off the critical path and enabling full KV-cache offloading during decoding. On the systems side, we develop highly efficient kernels for sparse attention, Top-k selection, and the KL loss that achieve high hardware utilization. For training, our context-parallel system, MagiSparse, balances causal workloads and overlaps mask-aware, hierarchical KV communication with computation at low compute-unit cost. Deployed in every attention layer of MiniMax-M4, MSA2 reduces the per-token, per-layer KV cache by 4 times over MiniMax-M3 and achieves 4.48 times and 8.00 times the sparse attention TFLOP/s of MSA in FP8 prefill and decoding.",
+        "identifiers": [
+          "SemanticScholar:3e481b6978fccb47fa1ad9cb27d92c7a2ab7ef91"
+        ],
+        "semantic_scholar_id": "3e481b6978fccb47fa1ad9cb27d92c7a2ab7ef91",
+        "canonical_id": "arXiv:2612.07395",
+        "arxiv_id": "2612.07395",
+        "authors": [
+          "Xun-Hao Lai",
+          "Vito Zhang",
+          "Yu-Feng Yang",
+          "Wei-Qi Xu",
+          "Xiao-Yu He",
+          "Xiao-Long Li",
+          "Yan-Xi Wu",
+          "Hai-Chao Zhu",
+          "Qing-Liang Zhang",
+          "Da Chen",
+          "Zi-Hang Ma",
+          "Xing-Yi Han",
+          "Y. Ao",
+          "Song-Quan Zhu",
+          "Jin-Kai Hu",
+          "Zhao-Wu Pan",
+          "Ze-Kun Li",
+          "Jia-Yao Li",
+          "Zi-Yao Ren",
+          "Si-Min Xiong",
+          "Jing-Kai Zhou",
+          "Hao-Hai Sun",
+          "Peng-Yu Zhao"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 3,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.07603",
+      "identity_tokens": [
+        "id:SemanticScholar:3055a6f2efc8b31041e27bb740748c66a478af4b",
+        "id:arXiv:2612.07603",
+        "title:run exact rest compressed slotefficient recurrent state caching for hybrid llm serving",
+        "url:https://arxiv.org/abs/2612.07603"
+      ],
+      "record": {
+        "title": "Run Exact, Rest Compressed: Slot-Efficient Recurrent State Caching for Hybrid LLM Serving",
+        "source_url": "https://arxiv.org/abs/2612.07603",
+        "year": 2026,
+        "published": "2026-12-04",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Hybrid language models replace most attention layers with linear-attention or state-space layers that carry a fixed-size recurrent state. In serving, this state is the scarce resource: prefix caching needs copies of it, and engines either reserve several full-precision state slots per request, which caps concurrency while memory sits idle, or compress the running state, which costs up to 11 points of reasoning accuracy. We show that this dilemma comes from giving one precision to two different uses of the state. A running state is rewritten at every token, so its rounding errors accumulate in proportion to a head's memory length; a resting state, held as a snapshot or a cached prefix, is rounded once, and we prove that the recurrence contracts this error and bounds it per output channel when the state is quantized along its value axis. StateTier therefore runs exact and rests compressed: each request owns a single fp32 running state, every resting copy is an int8 checkpoint allocated on demand, and one elastic memory pool is shared by running states, checkpoints and the KV cache. On production hybrid models from two architecture families, StateTier preserves fp32 accuracy and delivers up to 2.2x the serving throughput of the best exact configuration of SGLang, with no calibration data and no memory split to tune.",
+        "identifiers": [
+          "SemanticScholar:3055a6f2efc8b31041e27bb740748c66a478af4b"
+        ],
+        "semantic_scholar_id": "3055a6f2efc8b31041e27bb740748c66a478af4b",
+        "canonical_id": "arXiv:2612.07603",
+        "arxiv_id": "2612.07603",
+        "authors": [
+          "Run-Guo Li",
+          "De-Zhen Lu",
+          "Ling-Xiang Gao"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 3,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.07680",
+      "identity_tokens": [
+        "id:SemanticScholar:f4e835e5f5707e943ba436219969e8c8e9b72ca8",
+        "id:arXiv:2612.07680",
+        "title:rider effective acceleration of rollbackcapable diffusion language models",
+        "url:https://arxiv.org/abs/2612.07680"
+      ],
+      "record": {
+        "title": "Rider: Effective Acceleration of Rollback-Capable Diffusion Language Models",
+        "source_url": "https://arxiv.org/abs/2612.07680",
+        "year": 2026,
+        "published": "2026-12-04",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Rollback-capable diffusion language models (DLMs) can retract and correct erroneous tokens. However, rolling back a single token can change hidden states at other positions. These changes make existing key-value (KV) caches difficult to reuse directly. Local corrections thus require full-sequence recomputation, substantially increasing inference costs. Efficient KV caching that supports rollback is therefore key to faster decoding at lower cost. In this paper, we propose Rider, a Rollback-aware Inference method for Diffusion with Efficient Revision. Rider identifies positions with consistent predictions across consecutive recomputations. It then caches and reuses their KV states and outputs. To keep these cached positions revisable, Rider periodically recomputes them. It also restores local computation after token changes or rollback. Because small confidence fluctuations can trigger frequent, ineffective rollbacks, we roll back only candidates whose maximum prediction probability drops by more than a threshold. Together, these mechanisms preserve revision capability while reducing both per-iteration computation and the extra iterations introduced by rollback. Across multiple models and benchmarks, Rider achieves up to a 7.50x speedup over native decoding with 73.31 percent fewer decoding steps and improves task scores over a SOTA baseline by up to 14.23 percentage points. Speedup over native decoding reaches 7.72x with long prompts, and stricter late-stage filtering cuts remaining steps by 39.1 percent. These results establish Rider as a highly efficient decoder that provides a new paradigm for accelerating rollback-capable DLMs.",
+        "identifiers": [
+          "SemanticScholar:f4e835e5f5707e943ba436219969e8c8e9b72ca8"
+        ],
+        "semantic_scholar_id": "f4e835e5f5707e943ba436219969e8c8e9b72ca8",
+        "canonical_id": "arXiv:2612.07680",
+        "arxiv_id": "2612.07680",
+        "authors": [
+          "Xu-Ning He",
+          "Qing-Yuan Shi",
+          "Bing-Huan Wang",
+          "Yu Wu",
+          "Xue Jiang",
+          "Yi-Hong Dong"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 3,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.07748",
+      "identity_tokens": [
+        "id:SemanticScholar:3ed04e4c6d3a37684ac842db3802d79a25053cbe",
+        "id:arXiv:2612.07748",
+        "title:distillation without completion decoupling onpolicy distillation from full vocabularies and full rollouts",
+        "url:https://arxiv.org/abs/2612.07748"
+      ],
+      "record": {
+        "title": "Distillation Without Completion: Decoupling On-Policy Distillation from Full Vocabularies and Full Rollouts",
+        "source_url": "https://arxiv.org/abs/2612.07748",
+        "year": 2026,
+        "published": "2026-12-04",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "On-policy distillation (OPD) trains a student language model on its own rollouts with teacher supervision, mitigating train-inference mismatch. Standard OPD evaluates full-vocabulary KL at every token and, inheriting the episode loop of reinforcement learning, waits for every rollout to finish before updating. Yet neither constraint is inherent to OPD: a small set of sampled candidates suffices for teacher supervision, and causal teacher feedback depends only on the current prefix, allowing updates without waiting for completion. We introduce Distillation Without Completion (DWC), which decouples OPD updates from both full vocabularies and full rollouts to improve token training efficiency without degrading quality. On the vocabulary side, DWC computes restricted forward KL over a student-sampled candidate subset, eliminating dense output projections for both teacher and student. On the rollout side, DWC submits fixed-length windows early, trims long tails via stochastic boundary stopping, and reuses recomputed prefixes for cheap extra supervision. Across multi-update windows, lagged synchronization with sync-boundary termination avoids cross-version KV-cache rebuilds. On a single H100, DWC raises supervised token throughput by 29.1% over Full OPD (3,634 vs. 2,814 obs/GPU-s), completes math reasoning distillation 1.61x faster (3.32 vs. 5.36 h), and lifts six-benchmark macro-average accuracy from 53.41% to 55.02%. Code is available at https://github.com/dwe-lab/DWC.",
+        "identifiers": [
+          "SemanticScholar:3ed04e4c6d3a37684ac842db3802d79a25053cbe"
+        ],
+        "semantic_scholar_id": "3ed04e4c6d3a37684ac842db3802d79a25053cbe",
+        "canonical_id": "arXiv:2612.07748",
+        "arxiv_id": "2612.07748",
+        "authors": [
+          "Yu-Yang Zhang",
+          "Yu-Xin Li"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 3,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.07778",
+      "identity_tokens": [
+        "id:SemanticScholar:7198e4fd37b33254bf711d503787666e6bc9ea2b",
+        "id:arXiv:2612.07778",
+        "title:what a kvcache trace must preserve for replay",
+        "url:https://arxiv.org/abs/2612.07778"
+      ],
+      "record": {
+        "title": "What a KV-Cache Trace Must Preserve for Replay",
+        "source_url": "https://arxiv.org/abs/2612.07778",
+        "year": 2026,
+        "published": "2026-12-04",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "One parent reference and one fresh-block count per request reconstruct which complete prompt prefixes share KV-cache identity. Given a fixed touch sequence, corresponding initial state and policy inputs, this relation preserves serial replay under label-equivariant transitions. Across six public traces, source and decoded releases agree on aggregate counts and parsed-hole digests in twelve x86 PrefixSim comparisons, each policy covering 1,113,046 requests and 1,293,782,180 complete-block occurrences. In two 20,000-request windows, the chronological layout uses 24.7--26.3% fewer compressed identity bytes on TraceB and 10.4--10.7% fewer on Chutes than an exact sorted trie under matched codecs. The size ordering reverses under zstd on a six-request synthetic fixture. In timestamp LRU replay at 8,192 blocks, widening admission from one to 128 workers raises the served-block hit rate and lowers the offered-block rate on TraceA, Thinking and FreeInference. In a pilot comparing one-token SGLang requests with a short-service simulator, client submission and simulator admission orders differ on FreeInference. On the held-out window, final-page-adjusted aggregate errors stay within 0.36% while per-request agreement is 91.13--92.33%.",
+        "identifiers": [
+          "SemanticScholar:7198e4fd37b33254bf711d503787666e6bc9ea2b"
+        ],
+        "semantic_scholar_id": "7198e4fd37b33254bf711d503787666e6bc9ea2b",
+        "canonical_id": "arXiv:2612.07778",
+        "arxiv_id": "2612.07778",
+        "authors": [
+          "Zi-Xin Jia",
+          "Cheng-Zhu Zhang",
+          "Si-Wei Chen",
+          "Qian-Yi Zhou",
+          "Hui-Xuan Liang"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 3,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.07902",
+      "identity_tokens": [
+        "id:SemanticScholar:e73d188adbcdb67e70200b638a27eb29c0bdefdc",
+        "id:arXiv:2612.07902",
+        "title:cent costefficient token serving at scale",
+        "url:https://arxiv.org/abs/2612.07902"
+      ],
+      "record": {
+        "title": "CENT$: Cost-Efficient Token Serving at Scale",
+        "source_url": "https://arxiv.org/abs/2612.07902",
+        "year": 2026,
+        "published": "2026-12-04",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "KV reuse reduces redundant computation in agentic LLM serving, but shifts the economic burden toward retaining and retrieving large amounts of context. DRAM-backed caches provide fast access at high capacity and power costs, while SSD-backed caches offer economical capacity but incur retrieval and host-side I/O overheads. We present CENTS (Cost-EfficieNt Token serving at Scale), a remote KV caching system that co-designs CXL-hybrid memory hardware and serving software for cost-efficient token serving. Its key insight is to manage limited device DRAM as an explicit staging space whose lifecycle follows prefix retrieval and GPU transfer completion. By coordinating KV placement, device-side staging, and GPUDirect RDMA transfers, CENTS serves a terabyte-scale shared KV pool with a small DRAM footprint. Across the Opus 4.5 and Kimi-K2 coding-agent workloads and LMSYS-Chat-1M, CENTS retains 82.7%, 95.2%, and 75.5% of DRAM-only throughput, respectively. A more detailed comparison on the chat workload shows that CENTS achieves 1.70$\\times$ and 2.04$\\times$ higher throughput than optimized software-managed DRAM-SSD and SSD-backed caching, respectively.",
+        "identifiers": [
+          "SemanticScholar:e73d188adbcdb67e70200b638a27eb29c0bdefdc"
+        ],
+        "semantic_scholar_id": "e73d188adbcdb67e70200b638a27eb29c0bdefdc",
+        "canonical_id": "arXiv:2612.07902",
+        "arxiv_id": "2612.07902",
+        "authors": [
+          "Hakbeom Jang",
+          "Inho Song",
+          "Younghun Min",
+          "Junki Park",
+          "Hoshik Kim",
+          "Sam H. Noh",
+          "Jongryool Kim"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 3,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:0ad0d8188adb6b712889b573621070173891f33850a536f937a069072bb0a20c",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
