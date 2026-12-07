@@ -48,6 +48,10 @@
   実装：[✓](https://github.com/Dreamer-Toby/STEPQuant) ・ リポジトリ内被引用：4  
   Gated DeltaNetやKimi Delta 注意機構の状態は通常FP32で保持され、要求ごとに持続するため、重みを4ビットへ圧縮した後は状態プールの容量がサービングの律速となり得る。
 
+- **2026-06 · [End-to-End Context Compression at Scale](2026-2606.09659-end-to-end-context-compression-at-scale.md)**  
+  実装：[✓](https://github.com/LeonLixyz/LCLM) ・ リポジトリ内被引用：4  
+  LCLM（Latent Context Language モデル）は、長いテキストを先に小型encoderで短い連続ベクトル列へ変換し、その列を大きいdecoderへ渡すコンテキスト圧縮方式である。
+
 - **2026-05 · [Language Modeling with Hyperspherical Flows](2026-2605.11125-language-modeling-with-hyperspherical-flows.md)**  
   実装：[✓](https://github.com/jdeschena/s-flm) ・ リポジトリ内被引用：4  
   S-FLMは代わりに次元 d の単位超球面 S^{d-1} 上へトークンを配置し、雑音ベクトルから正しい単語埋め込みへ回転する経路を学習する。
@@ -71,10 +75,6 @@
 - **2026-06 · [Extreme Low-Bit Inference in Reasoning Models: Failure Modes and Targeted Recovery](2026-2606.02011-extreme-low-bit-inference-in-reasoning-models-failure-modes-and-targeted.md)**  
   実装：[✓](https://github.com/brain-lab-research/quantized-reasoning) ・ リポジトリ内被引用：3  
   2ビット推論の失敗を推論過程の崩れとして診断し、半精度の計画と繰り返し救済を崩れた領域だけへ入れることで、MATH-500の正解率を8Bで17.2から74.2パーセントへ、32Bで65.0から87.2パーセントへ回復させた。
-
-- **2026-06 · [End-to-End Context Compression at Scale](2026-2606.09659-end-to-end-context-compression-at-scale.md)**  
-  実装：[✓](https://github.com/LeonLixyz/LCLM) ・ リポジトリ内被引用：3  
-  LCLM（Latent Context Language モデル）は、長いテキストを先に小型encoderで短い連続ベクトル列へ変換し、その列を大きいdecoderへ渡すコンテキスト圧縮方式である。
 
 - **2026-04 · [Efficient Test-Time Scaling via Temporal Reasoning Aggregation](2026-2604.17304-efficient-test-time-scaling-via-temporal-reasoning-aggregation.md)**  
   実装：[✓](https://github.com/qianfantianyuzhouzhou/TRACE) ・ リポジトリ内被引用：3  
@@ -268,6 +268,10 @@
   実装：✓ ・ リポジトリ内被引用：1  
   位置依存のノイズスケジュールでトークンごとに拡散の時計をずらし、可変長生成とKVキャッシュを連続拡散言語モデルへ持ち込んだ半自己回帰型の枠組みで、拡散モデル最良のパープレキシティ19.5を達成する。
 
+- **2026-09 · [VPRune: Efficient Training-free Pre-LLM Visual Token Pruning](2026-2609.24485-vprune-efficient-training-free-pre-llm-visual-token-pruning.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  LLM入力前の視覚トークン枝刈りで精度が落ちる3原因（テキスト誘導バイアス、破棄トークンの情報損失、位置の歪み）へ、視覚のみの多様性選択・類似度による情報再利用・位置保存復元で対処する学習不要の枠組み。70%削減でも全トークン性能の94.87%を保持し、エッジCPUでプリフィルを38.0%短縮した。
+
 - **2026-09 · [Tensor Decomposition of Transformer Key-Value Caches: Spectral Structure and Format Comparison](2026-2609.28029-tensor-decomposition-of-transformer-key-value-caches-spectral-structure-.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   この研究は、自己回帰Transformerの鍵・値キャッシュ（key-value キャッシュ; KVキャッシュ）を、注意ヘッド・トークン・特徴・隣接層の四つの軸を持つテンソルとして扱い、どの軸が実際に低ランク圧縮できるのかを調べる。RoPE後の鍵を圧縮すると、RoPE前に圧縮する場合に比べて同じ保存量での再構成誤差が相対41〜64%増す。
@@ -311,6 +315,10 @@
 - **2026-08 · [A Layer Importance Metric for Quantization Accounting for the Speed-Quality Trade-off in Autoregressive Models](2026-2608.26926-a-layer-importance-metric-for-quantization-accounting-for-the-speed-qual.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   量子化の情報保持をSQNRで、速度利得をルーフライン型の解析予測で測り、重み付きで統合する層重要度指標を提案し、再実行なしの速度予測が平均誤差約3.4パーセントで実測と合うことを示した。
+
+- **2026-07 · [VisCo: Leveraging Large Language Models as Intrinsic Encoders for Visual Token Compression](2026-2607.12756-visco-leveraging-large-language-models-as-intrinsic-encoders-for-visual-.md)**  
+  実装：[✓](https://github.com/Zyvpeng/VisCo) ・ リポジトリ内被引用：1  
+  メモリトークンと層ごとのメモリKVでVLM自身に視覚情報を自己圧縮させるVisCoは、576トークンから32トークンへの圧縮で保持率91.8%、1トークンでも85.3%を維持し、高圧縮率で従来法を引き離した。
 
 - **2026-07 · [SWE-Pruner Pro: The Coder LLM Already Knows What to Prune](2026-2607.18213-swe-pruner-pro-the-coder-llm-already-knows-what-to-prune.md)**  
   実装：[✓](https://github.com/Ayanami1314/swe-pruner-pro) ・ リポジトリ内被引用：1  
@@ -910,10 +918,6 @@
   実装：✓ ・ リポジトリ内被引用：0  
   軽量エンコーダの類似度分布のエントロピーで意味検索と新しさの配分を適応させ、対象Video-LLMの視覚符号化を選ばれた観測だけに限定することで、ストリーミング動画理解の視覚処理費用を半分以下にする学習不要の証拠配分。
 
-- **2026-09 · [VPRune: Efficient Training-free Pre-LLM Visual Token Pruning](2026-2609.24485-vprune-efficient-training-free-pre-llm-visual-token-pruning.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  LLM入力前の視覚トークン枝刈りで精度が落ちる3原因（テキスト誘導バイアス、破棄トークンの情報損失、位置の歪み）へ、視覚のみの多様性選択・類似度による情報再利用・位置保存復元で対処する学習不要の枠組み。70%削減でも全トークン性能の94.87%を保持し、エッジCPUでプリフィルを38.0%短縮した。
-
 - **2026-09 · [Train Overcomplete, Deploy Compact: Scaling Recovery Capacity for Structured LLM Pruning](2026-2609.06974-train-overcomplete-deploy-compact-scaling-recovery-capacity-for-structur.md)**  
   実装：[✓](https://github.com/mmai-laboratory/OverRep) ・ リポジトリ内被引用：0  
   枝刈りの回復段階だけを一時的に過完備化して大きな容量で学習し、配備時には代数的に畳み込んで小型構造へ戻すことで、推論時の追加費用なしに保持性能を最大8.4ポイント上げた構造化枝刈りの回復手法。
@@ -1161,10 +1165,6 @@
 - **2026-07 · [What to Keep, What to Forget: A Rate-Distortion View of Memory Compaction in LLMs and Agents](2026-2607.08032-what-to-keep-what-to-forget-a-rate-distortion-view-of-memory-compaction-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   KVキャッシュ、入力プロンプト、固定長内部状態、エージェント記憶の圧縮を率歪み最適化で統一し、7軸分類とCOMPACT-Benchを提案するサーベイ。RTX 4060・Qwen2.5-1.5Bの参照実験では、KV保持予算約25%未満でneedle検索がほぼ失敗し、反復要約の事実再現率0.33〜0.56に対して検索可能な原文アーカイブは約0.95だった。
-
-- **2026-07 · [VisCo: Leveraging Large Language Models as Intrinsic Encoders for Visual Token Compression](2026-2607.12756-visco-leveraging-large-language-models-as-intrinsic-encoders-for-visual-.md)**  
-  実装：[✓](https://github.com/Zyvpeng/VisCo) ・ リポジトリ内被引用：0  
-  メモリトークンと層ごとのメモリKVでVLM自身に視覚情報を自己圧縮させるVisCoは、576トークンから32トークンへの圧縮で保持率91.8%、1トークンでも85.3%を維持し、高圧縮率で従来法を引き離した。
 
 - **2026-07 · [VDAR-Router: Adaptive LLMs Routing via Verbalized Query Difficulty Analysis Retrieval](2026-2607.18098-vdar-router-adaptive-llms-routing-via-verbalized-query-difficulty-analys.md)**  
   実装：[✓](https://github.com/NYCU-NLP-Lab/VDAR-Router) ・ リポジトリ内被引用：0  
@@ -2253,7 +2253,7 @@
   再帰型言語モデル（Recursive Language モデル; RLM）は、長い入力を大規模言語モデルの注意窓へ丸ごと入れる代わりに、持続的なプログラム実行環境の変数として保存し、モデル自身がコードを生成して入力の必要箇所を調査・分割・変換する推論方式である。
 
 - **2025-10 · [StreamingTOM: Streaming Token Compression for Efficient Video Understanding](2025-2510.18269-streamingtom-streaming-token-compression-for-efficient-video-understandi.md)**  
-  実装：✓ ・ リポジトリ内被引用：12  
+  実装：✓ ・ リポジトリ内被引用：13  
   未来フレームを使わず、隣接フレームとの変化と顕著さでフレームごとに五十トークンだけを言語モデルへ通し、残りを四ビットで蓄積して質問時に必要な分だけ復元することで、鍵値キャッシュを一五・七倍に圧縮しながら無学習方式で最良の精度を示した。
 
 - **2025-06 · [MiniMax-M1: Scaling Test-Time Compute Efficiently with Lightning Attention](2025-2506.13585-minimax-m1-scaling-test-time-compute-efficiently-with-lightning-attentio.md)**  
@@ -3741,7 +3741,7 @@
   キー・値ブロックをリング転送しながらブロック注意計算を重畳し、系列長に依存しない活性化メモリで最大文脈長をデバイス数に比例して拡張する分散注意方式。
 
 - **2023-04 · [Learning to Compress Prompts with Gist Tokens](2023-2304.08467-learning-to-compress-prompts-with-gist-tokens.md)**  
-  実装：[✓](https://github.com/jayelm/gisting) ・ リポジトリ内被引用：123  
+  実装：[✓](https://github.com/jayelm/gisting) ・ リポジトリ内被引用：124  
   指示の鍵・値状態をそのままキャッシュすれば再計算は減るものの、保持する状態の長さは指示トークン数に比例する。Jesse Muらの研究は、指示の意味を短い要旨トークン（gist トークン）の内部状態へ集約し、後続の異なる入力に再利用する「要旨化（gisting）」を提案する。
 
 - **2023-07 · [In-context Autoencoder for Context Compression in a Large Language Model](2023-2307.06945-in-context-autoencoder-for-context-compression-in-a-large-language-model.md)**  
@@ -3958,6 +3958,10 @@
   実装：[✓](https://github.com/hikvision-research/Unified-Normalization) ・ リポジトリ内被引用：2  
   UNはTransformerのオフライン 正規化を、活性値/勾配統計の平滑化と適応型 外れ値除去で安定化し、固定統計を線形層へ融合してSwin-Tで31.2% スループット向上を示す。
 
+- **2022-11 · [Numerical Optimizations for Weighted Low-rank Estimation on Language Models](2022-2211.09718-numerical-optimizations-for-weighted-low-rank-estimation-on-language-mod.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  パラメータごとのFisher情報で重み付けした低ランク近似を、切替点を解析解から決めるAdamSGDで解くことで、BERT圧縮で微調整なし平均69.3とSVDの39.0を大きく上回り、高圧縮率や既に小型のモデルへの追加圧縮でも優位を保った研究。
+
 - **2022-11 · [DBA: Efficient Transformer With Dynamic Bilinear Low-Rank Attention](2022-2211.16368-dba-efficient-transformer-with-dynamic-bilinear-low-rank-attention.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   DBA（動的 Bilinear Low-Rank 注意機構）は、通常のTransformer注意計算における系列長nと特徴次元dの二つの大きさを同時に小さくする方式である。長さ4,096のbyte-level text分類では通常Transformerに対する相対速度6.1倍、ピークメモリ比0.09を報告する。
@@ -3965,10 +3969,6 @@
 - **2022-11 · [Zero-Shot Dynamic Quantization for Transformer Inference](2022-2211.09744-zero-shot-dynamic-quantization-for-transformer-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   推論時にトークン最大値の四分位範囲から外れ値の境界を動的に決めて活性値を切り捨てることで、学習もキャリブレーションもなしにBERT系モデルの8ビット量子化の精度低下の大半を回復する方式。
-
-- **2022-11 · [Numerical Optimizations for Weighted Low-rank Estimation on Language Models](2022-2211.09718-numerical-optimizations-for-weighted-low-rank-estimation-on-language-mod.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  パラメータごとのFisher情報で重み付けした低ランク近似を、切替点を解析解から決めるAdamSGDで解くことで、BERT圧縮で微調整なし平均69.3とSVDの39.0を大きく上回り、高圧縮率や既に小型のモデルへの追加圧縮でも優位を保った研究。
 
 - **2022-10 · [QuaLA-MiniLM: a Quantized Length Adaptive MiniLM](2022-2210.17114-quala-minilm-a-quantized-length-adaptive-minilm.md)**  
   実装：[✓](https://github.com/intel/intel-extension-for-transformers/tree/main/examples/huggingface/pytorch/question-answering/dynamic) ・ リポジトリ内被引用：0  
@@ -4035,7 +4035,7 @@
   FTRANSは、Transformerの重み行列を拡張ブロック循環行列（enhanced block-circulant matrix; BCM）に置き換える構造化圧縮と、その圧縮表現を直接計算する再構成可能論理回路（field-programmable gate array; FPGA）の専用構成を同時設計した研究である。
 
 - **2020-12 · [MiniLMv2: Multi-Head Self-Attention Relation Distillation for Compressing Pretrained Transformers](2020-2012.15828-minilmv2-multi-head-self-attention-relation-distillation-for-compressing.md)**  
-  実装：[✓](https://github.com/microsoft/unilm/tree/master/minilm) ・ リポジトリ内被引用：18  
+  実装：[✓](https://github.com/microsoft/unilm/tree/master/minilm) ・ リポジトリ内被引用：19  
   教師と生徒の注意頭数を揃える制約を外し、Query・Key・Valueのトークン間関係を共通の「関係頭」で比較する。推論速度の改善は蒸留後の小型モデルによるもので、実行時に教師を参照する方式ではない。
 
 - **2020-02 · [Compressing Large-Scale Transformer-Based Models: A Case Study on BERT](2020-2002.11985-compressing-large-scale-transformer-based-models-a-case-study-on-bert.md)**  
