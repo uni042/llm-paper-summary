@@ -35,10 +35,15 @@
   "selection_reason": "一次要旨はDNN実行基盤ASPENの提案で、演算子単位の同期バリアを取り除きDNNを細粒度タイルのデータフローグラフとして表現し、実行時に並列機会を動的に発見・スケジューリングすることでTorchScriptやTVM等の既存推論システムを最大3.2倍・4.3倍上回ることを示しており、推論実行時並列化への直接の技術的貢献が確認できるため採用とする。",
   "semantic_scholar_id": "cc930c0691f1e20029931b2253fc7c5438275d0f",
   "source_url": "https://www.semanticscholar.org/paper/cc930c0691f1e20029931b2253fc7c5438275d0f",
-  "status": "ready",
+  "status": "superseded",
   "title": "ASPEN: Breaking Operator Barriers for Efficient Parallelization of Deep Neural Networks",
   "type": "research",
   "venue": "Neural Information Processing Systems",
   "workflow_version": 10,
-  "year": 2023
+  "year": 2023,
+  "superseded_at": "2026-12-07T04:04:54+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/11-llm-serving-scheduling-disaggregation/2023-4ae69342b457-aspen-breaking-operator-barriers-for-efficient-parallelization-of-deep-n.md",
+  "represented_canonical_id": "SemanticScholar:cc930c0691f1e20029931b2253fc7c5438275d0f",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

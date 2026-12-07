@@ -50,6 +50,8 @@ references:
 references_checked_at: '2026-12-07'
 references_source: primary-reference-section
 references_total: 65
+last_audited: null
+audit_version: 0
 ---
 
 # DVABatch：多様性を意識した多入口多出口バッチ処理によるDNNサービスの効率化

@@ -23,7 +23,7 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - [09-kernel-runtime-compilation](../09-kernel-runtime-compilation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（162本）
+## 自動生成の論文一覧（163本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/15-inference-simulation-emulation/)
 
@@ -421,6 +421,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2026-02 · [TriGen: NPU Architecture for End-to-End Acceleration of Large Language Models based on SW-HW Co-Design](2026-2602.12962-trigen-npu-architecture-for-end-to-end-acceleration-of-large-language-mo.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   TriGenは、モバイルや組込み機器のようにSRAM容量とDRAM帯域が厳しく制限される環境で、Transformer型LLMの線形演算だけでなくRMSNorm、softmax、SiLUなどの非線形演算を含むモデル全体を一つのNPU設計で実行する研究である。
+
+- **2026-02 · [SPARTA: Sparse Parallel Architecture for Real-Time Threat Analysis for Lightweight Edge Network Defense](2026-4649933e480b-sparta-sparse-parallel-architecture-for-real-time-threat-analysis-for-li.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  非構造化枝刈りの重みを、グラフ彩色で解く衝突なし併合と列順列でテンソルコアのタイルへ詰め直し、共有メモリ直前のアドレス再配置回路で活性値を集めるスパース推論の協調設計。シミュレーションでFlash-LLM比平均2.35倍（演算子）、エンドツーエンド3.0倍を報告する。
 
 - **2026-02 · [Multi-Agentic AI for Fairness-Aware and Accelerated Multi-modal Large Model Inference in Real-world Mobile Edge Networks](2026-2602.07215-multi-agentic-ai-for-fairness-aware-and-accelerated-multi-modal-large-mo.md)**  
   実装：[✓](https://github.com/hpn-bristol/agentic-edge-lm) ・ リポジトリ内被引用：0  

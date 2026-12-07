@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（353本）
+## 自動生成の論文一覧（354本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -1135,6 +1135,10 @@
 - **2025-12 · [HyperVL: An Efficient and Dynamic Multimodal Large Language Model for Edge Devices](2025-2512.14052-hypervl-an-efficient-and-dynamic-multimodal-large-language-model-for-edg.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   視覚解像度圧縮器で入力ごとに縮小率を予測して視覚トークンを減らし、二重整合学習で大小二つの視覚エンコーダを一つの言語モデルへそろえて切替可能にした、端末向けマルチモーダルモデル。
+
+- **2025-11 · [TTD-SQL: Tree-Guided Token Decoding for Efficient and Schema-Aware SQL Generation](2025-14570eb03bb8-ttd-sql-tree-guided-token-decoding-for-efficient-and-schema-aware-sql-ge.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  SQLキーワードとスキーマ要素のトークン列を決定木として事前に用意し、続きが一意に定まるトークンをLLMのフォワードパスなしに自動補完することで、Text-to-SQLのデコードを最大約20%高速化し、スキーマに存在しない列名の生成を抑える手法を提案した研究。
 
 - **2025-11 · [Object-Centric Vision Token Pruning for Vision Language Models](2025-2511.20439-object-centric-vision-token-pruning-for-vision-language-models.md)**  
   実装：[✓](https://github.com/GarryLarry010131/OC-VTP) ・ リポジトリ内被引用：0  

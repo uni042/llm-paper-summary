@@ -41,6 +41,8 @@ references:
 references_checked_at: '2026-12-07'
 references_source: primary-reference-section
 references_total: 54
+last_audited: null
+audit_version: 0
 ---
 
 # ASPEN：演算子バリアを破るDNNの細粒度並列実行

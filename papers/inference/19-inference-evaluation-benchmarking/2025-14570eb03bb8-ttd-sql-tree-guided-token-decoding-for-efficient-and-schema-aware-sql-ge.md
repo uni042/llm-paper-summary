@@ -40,6 +40,8 @@ references:
 references_checked_at: '2026-12-07'
 references_source: primary-reference-section
 references_total: 40
+last_audited: null
+audit_version: 0
 ---
 
 # TTD-SQL：木ガイド付きトークンデコードによる効率的でスキーマ整合なSQL生成

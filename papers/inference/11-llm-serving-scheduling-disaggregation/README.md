@@ -3,7 +3,7 @@
 複数requestを複数GPU / nodeで処理するLLM servingについて、request順、batch、prefill / decodeのGPU配分、KV再利用・転送、request移動などを調整し、latencyとresource効率を改善する研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（746本）
+## 自動生成の論文一覧（749本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/11-llm-serving-scheduling-disaggregation/)
 
@@ -2944,6 +2944,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   線形注意はその費用を下げる有力な手段だが、双方向の文脈全体を一度に圧縮する設計を、そのまま因果的な次トークン予測へ移すと、問い合わせごとに圧縮を作り直すことになり得る。A100 80GBの測定では、16,384トークン時のLAVOメモリは9,337MB、相対速度は通常注意比22.0倍と記載されている。
 
+- **2023-12 · [ASPEN: Breaking Operator Barriers for Efficient Parallelization of Deep Neural Networks](2023-4ae69342b457-aspen-breaking-operator-barriers-for-efficient-parallelization-of-deep-n.md)**  
+  実装：[✓](https://github.com/cakeng/ASPEN/tree/ASPEN_NeurIPS/) ・ リポジトリ内被引用：0  
+  DNNの演算子完了を待つ同期バリアをなくし、テンソルをタイルへ割った依存グラフを各コアが独立に辿って実行することで、演算子をまたいだ並列計算の機会を動的に拾い上げる実行方式ASPENを提案し、CPU推論で既存フレームワーク比で最大3.2〜6.2倍の高速化を示した研究。
+
 - **2023-10 · [CoFRIS: Coordinated Frequency and Resource Scaling for GPU Inference Servers](2023-3a8afdfe7b84-cofris-coordinated-frequency-and-resource-scaling-for-gpu-inference-serv.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   GPU推論サーバの遅延スラックを、周波数スケーリングとCU資源スケーリングの協調で電力削減へ変えるCoFRIS。RPSごとの最適構成表を実行時に参照し、MI50実機と電力モデルで平均電力28%削減（無対策比）を示した。
@@ -2966,9 +2970,17 @@
   実装：✓ ・ リポジトリ内被引用：8  
   本論文は、Transformerの自己注意における「どの単語対の関連度が小さいかは入力が来るまで分からない」という制約を、学習可能な層別閾値と専用演算器の共同設計で解く。
 
+- **2022-10 · [EFA-Trans: An Efficient and Flexible Acceleration Architecture for Transformers](2022-37529f12d426-efa-trans-an-efficient-and-flexible-acceleration-architecture-for-transf.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  設定可能な行列計算アレイ、ソフトマックス／層正規化の専用コア、転置を済ませるメモリ設計とスパース前処理で、Transformer層全体の推論を密・スパース両対応で実行するFPGAアクセラレータ。ZCU102実装でCPU比23.74倍・GPU比7.58倍のエネルギー効率を報告する。
+
 - **2022-07 · [Serving Heterogeneous Machine Learning Models on Multi-GPU Servers with Spatio-Temporal Sharing](2022-86ae29947ea5-serving-heterogeneous-machine-learning-models-on-multi-gpu-servers-with-.md)**  
   実装：[✓](https://github.com/casys-kaist/glet) ・ リポジトリ内被引用：0  
   GPUの空間分割（MPS）で仮想GPU「gpulet」を作り、バッチサイズ・時間共有・空間共有の3次元を、L2とDRAM帯域から予測する干渉モデル付きで探索するマルチモデル推論スケジューラ。SLOを守りながら従来の時間共有方式より平均61.7%高いスループットを実機で達成した。
+
+- **2022-07 · [DVABatch: Diversity-aware Multi-Entry Multi-Exit Batching for Efficient Processing of DNN Services on GPUs](2022-16865377ba08-dvabatch-diversity-aware-multi-entry-multi-exit-batching-for-efficient-p.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  実行中のバッチへクエリが途中から参加し、終わったクエリから抜け、演算子ごとにバッチを割り直せる「多入口多出口」のバッチ処理を、new・stretch・splitの3つのメタ操作で実現し、DNNサービングの平均遅延46.4%削減と最大2.12倍のスループット改善を示した研究。
 
 - **2022-06 · [PAME: precision-aware multi-exit DNN serving for reducing latencies of batched inferences](2022-04cb6c841249-pame-precision-aware-multi-exit-dnn-serving-for-reducing-latencies-of-ba.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
