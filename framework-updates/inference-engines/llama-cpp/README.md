@@ -100,6 +100,19 @@ b11888からb11912までの差分を追加。すべてpre-release開発ビルド
 
 一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b11901 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11905 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11909 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11910 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11912
 
+## 2026-12-07 — llama.cpp b13035〜b13056（開発ビルド）
+
+b13034の続き。開発ビルドは b13056（2026-12-07 21:54 UTC）まで進んだ（b13034→b13056の差分は22 commit。この帯でreleaseがない番号もある）。いずれもpre-releaseの開発ビルドであり正式版ではない。番号の範囲であって全番号にreleaseがある意味ではない。重要変更だけを拾う。
+
+- **Vulkan backend**: Flash Attentionのsplit_k最適化とMLA最適化（PR #33267。RTX 5090・4096 KVのMLA decode FAでcoopmat2 128 headsが124.8→37.7 µs、GLM-4.7-Flash tg64で+15.0%と記載。ただしRTX 4070ではdecode FAは測定誤差範囲内とされ、環境依存の値として扱う）。あわせてIQ4_NL向けscalar MMQ（integer dot）matmulを追加（PR #31764）。
+- **Lightning indexerのF8_E4M3対応**: Metal（b13046、PR #33911）とCUDA（b13047、PR #33913）の両方でF8_E4M3のK tensorを受理し、FP8 indexer cacheをGPU上に保持できるようにした。sparse attention系のindexer cacheのmemory配置に関わる変更で、一般モデルの速度倍率は公表されていない。
+- **Metal backend**: F16 / BF16のsrc0向けdirect mul_mm tensor pathを追加（PR #33917）。未使用のFA_TYPESマクロも整理（b13045）。
+- **CUDA backend**: Qwen4 experimental向けにSIGMOID -> SCALE -> DSV4_HC_POSTの3演算融合を追加（b13036、PR #33707）、IC*KH*KWが小さい場合のim2col高速化（b13037、PR #33791）、CUB cumsumのrow strides対応と非連続行のreject（b13056、PR #33576）。
+- **HIP / SYCL backend**: HIPでwarp_prefix_inclusive_sumのDPP pathを実装（b13035、PR #32867）。SYCLでXMX enablementの第1弾（XMX Compat layer、b13039、PR #32728）、top_k mask実装（b13051、PR #33697）、get_rowsのint overflow修正（b13050、PR #33657）。
+- **server / common**: Anthropic向けnamed tool supportを追加（b13040、PR #33931）、テンプレートがmedia markerを落とす問題を修正（b13041、PR #33933）、MoE cache有効時（-lm auto）にhost expertsをpin（b13042、PR #33612）、oneOf / anyOfがschema rootを共有する場合のproperties保持（PR #33927）、qwen3-coder parserの空文字列パラメータ修正（b13044、PR #33772）。その他cpp-httplib 0.70.0へのvendor更新（PR #33829）等。
+
+一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b13056 ; https://github.com/ggml-org/llama.cpp/compare/b13034...b13056
+
 ## 2026-12-06 — llama.cpp b13020〜b13034（開発ビルド）
 
 b13019の続き。開発ビルドは b13034（2026-12-06 19:13 UTC）まで進んだ（この帯でrelease tagが付いたのは b13023・b13024・b13026・b13028・b13029・b13030・b13032・b13033・b13034）。いずれもpre-releaseの開発ビルドであり正式版ではない。番号の範囲であって全番号にreleaseがある意味ではない。重要変更だけを拾う（b13019→b13034の差分は15 commitで、大半はWeb UI・Docker・テストの修正）。

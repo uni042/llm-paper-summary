@@ -26,6 +26,12 @@ ExLlamaV2には期間内の本質的更新がなく、後継のExLlamaV3を同�
 
 固定的に「このlayerは全部CPU」と決めるのではなく、GPU memory残量や利用状況に合わせて一部expert・cacheをCPUへ移すため、VRAM容量とPCIe / CPU RAM bandwidthのtrade-offを細かく調整できる。
 
+## 2026-12-07 — ExLlamaV3 v1.7.1（正式版）
+
+- **大きなchunk sizeでのVRAM overheadを大幅削減**（release note原文: Much reduced VRAM overhead for larger chunk sizes）。長contextや大きいchunkでprefillする際のVRAM圧迫を下げる変更だが、削減量の数値は公表されていないため記録しない。
+- Windows wheelのCPU kernelsをClangでbuildするよう変更。Hy4（Hy4-Flash）のtensor parallelism（TP）に関する修正、tokenizerの修正、GB10 / DGX Spark向けのtuningを含む。その他多数の最適化を含むが、release noteに条件付きの速度数値はなく、倍率は記録しない。
+- [公式release](https://github.com/turboderp-org/exllamav3/releases/tag/v1.7.1)
+
 ## 2026-12-04 — ExLlamaV3 v1.7.0（正式版）
 
 - **Qwen4 variants対応**（Qwen4ForConditionalGeneration等）。Qwen4系列の重み公開モデルをExLlamaV3の実行経路で扱えるようにする対応。

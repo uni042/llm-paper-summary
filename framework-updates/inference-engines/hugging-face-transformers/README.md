@@ -23,6 +23,12 @@ Hugging Face Transformersの主要な機能・性能更新を継続的に記録�
 
 ## 主要更新
 
+### 2026-12-07 — v5.27.0（released）
+
+- **新モデル追加**: Cohere ASR v2（Conformer encoder-decoderの音声認識、2.15Bと0.45B "nano"、14言語対応等）。Transformersへのモデル実装追加であり、本ページの方針どおり対応追加自体は要点として扱わない。
+- **Breaking changes**: Granite docling v2の命名変更、Flash Attentionがmask overlayをsilently dropする条件ではraiseするよう変更、Expertsの "auto" 実装がforwardごとにbatched_mm / grouped_mmを選択、Continuous Batchingがforward passの実測でcacheをsizingするよう変更。一般的な推論経路の挙動に触る変更で、移行時は注意が要る。
+- **Kernels / bugfix**: MXFP4 GPT-OSS向けMegaBlocks MoE kernelをCPU / XPUで復旧。Qwen4-ExpとQwen4 MoEのCPU / disk offload修正、Qwen4 MTPの修正、Qwen3-VL / Emu3 / LFM2 / LFM3 decoderのtensor parallelism下でのsharding修正等を含む。条件付きの速度倍率はrelease noteにないため記録しない。[release](https://github.com/huggingface/transformers/releases/tag/v5.27.0)
+
 ### 2026-12-04 — v5.26.0（released）
 
 - **Breaking changes 2件**: RotaryEmbeddingのcanonical parents化・改名（PR #50537）とIndexerのリファクタ（PR #51202）。既存モデルの位置埋め込みとindexer経路に触る変更で、カスタムコード側の追随が必要になり得る。

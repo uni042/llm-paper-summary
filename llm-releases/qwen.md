@@ -24,6 +24,13 @@ Qwen TeamとHugging Faceの共同発表（2026-12-04）で公開された、Qwen
 - 公式blog: https://huggingface.co/blog/qwen4
 - Hugging Face: https://huggingface.co/Qwen/Qwen4-35B-A3B
 
+## Qwen4-35B-A3B 更新
+
+### 2026-12-07 — MTP weights更新
+
+- 既収録モデルQwen4-35B-A3B（2026-12-03公開）の **MTP weights更新（変更詳細・性能差は一次情報に未公表）**。BF16版 `Qwen/Qwen4-35B-A3B` のcommit "Update MTP weights (1207)"（2026-12-07 12:22 UTC）と、FP8版 `Qwen/Qwen4-35B-A3B-FP8` のcommit "Update MTP weights and model card (1207)"（同日12:20 UTC、model card更新を含む）を1件として記録する。MTP（Multi-Token Prediction）は投機的デコード用の複数token予測の重みであり、その差し替えである点はcommitタイトルから具体的だが、どの重みがどう変わったかや性能差は一次情報に明記されていないため、数値や効果は記録しない。新規モデル公開ではない。
+- 一次資料: https://huggingface.co/Qwen/Qwen4-35B-A3B ; https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8
+
 ## Qwen3.8-Flash-Next 詳細
 
 Qwen公式の2026-08-26公開版を2026-09-08に再確認した。**重み公開（open-weight）**のマルチモーダル混合エキスパート（Mixture of Experts; MoE）で、主モデル125Bに51BのN-gram embeddingを加え、1 tokenあたりの有効パラメータは6B。Gated DeltaNetとQwen Sparse Attentionを組み合わせ、長い履歴の全位置へ常に同じ計算をかけるのではなく、圧縮状態と重要部分の選択を使って長文脈のattention費用を抑える。

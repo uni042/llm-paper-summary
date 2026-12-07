@@ -69,6 +69,14 @@
 
 ## 最新更新
 
+### 2026-12-08 — llama.cpp開発ビルド b13056まで／ExLlamaV3 v1.7.1／Transformers v5.27.0／Qwen4-35B-A3B MTP weights更新
+
+- **llama.cpp開発ビルド b13035〜b13056（2026-12-07 UTC）**: Vulkan Flash Attentionのsplit_k・MLA最適化とIQ4_NL scalar MMQ、Lightning indexerのF8_E4M3対応（Metal / CUDA）、Metalのdirect mul_mm tensor path、CUDAのQwen4 experimental向け3演算融合、serverのAnthropic向けnamed tool support等。いずれもpre-releaseで、正式版はv1.1.1のまま。Vulkan MLAの数値はRTX 5090の限定測定で、RTX 4070では誤差範囲内とされる。[llama.cpp](inference-engines/llama-cpp/)
+- **ExLlamaV3 v1.7.1（2026-12-07 UTC、正式版）**: 大きなchunk sizeでのVRAM overheadを大幅削減、Windows wheelのCPU kernelsをClang buildへ変更、Hy4のTP修正、tokenizer修正、GB10 / DGX Spark向けtuning等。削減量・速度の数値は未公表。[ExLlama](inference-engines/exllama/)
+- **Transformers v5.27.0（2026-12-07 UTC、正式版）**: Cohere ASR v2のモデル実装追加、Flash Attentionのmask overlay条件でのraise化等のbreaking changes、MXFP4 GPT-OSS向けMegaBlocks MoE kernelのCPU / XPU復旧、Qwen4系のoffload・MTP修正等。速度倍率は未公表。[Transformers](inference-engines/hugging-face-transformers/)
+- **Qwen4-35B-A3B MTP weights更新（2026-12-07 UTC、LLMリリース側のQwen系ページに記録）**: BF16版とFP8版でMTP（複数token予測）weightsを差し替え（FP8版はmodel card更新を含む）。MTP weights更新（変更詳細・性能差は一次情報に未公表）で、新規モデル公開ではない。
+- **モデル新規公開は0件**。その他の監視対象フレームワーク（vLLM v0.34.0 / vLLM-Omni v0.34.0 / SGLang v1.0.0 / TensorRT-LLM v1.3.0正式版（v1.4.0rc5は公開候補版のみ） / TensorRT Edge-LLM v0.12.1 / Ollama v0.40.21正式版（v0.40.22-rc0は公開候補版のみ） / LightLLM v1.2.0 / LMDeploy v0.18.0 / MLX v0.32.5 / MLX-LM v0.32.2）と、Qwen以外の収録済みLLM系列に重要更新なし。
+
 ### 2026-12-07 — llama.cpp開発ビルド b13034まで
 
 - **llama.cpp開発ビルド b13020〜b13034（2026-12-06 UTC）**: HexagonのGated Delta Net最適化・混合量子化fused matmul、moe-cacheのexpert読み出しpipelined化、MetalのF8_E4M3 native対応、CUDAのMoE無効slot skip等。いずれもpre-releaseで、正式版はv1.1.1のまま、速度倍率は未公表。[llama.cpp](inference-engines/llama-cpp/)
