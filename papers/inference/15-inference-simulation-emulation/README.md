@@ -642,6 +642,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
   実装：✓ ・ リポジトリ内被引用：5  
   AndaはこのFP-INT行列積を対象に、活性値の格納形式、各演算モジュールへ割り当てる精度、専用回路の三つを共同最適化する研究である。
 
+- **2024-11 · [SoftmAP: Software-Hardware Co-design for Integer-Only Softmax on Associative Processors](2024-2411.17847-softmap-software-hardware-co-design-for-integer-only-softmax-on-associat.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  ソフトマックスの指数関数を整数のみの2次多項式近似へ置き換え、ビットシリアル・ワードパラレルな連想プロセッサへ写像する協調設計SoftmAPの研究。精度が保てる混合精度の選定と、GPU比で最大3桁のエネルギー削減見積もりを示した。
+
 - **2024-11 · [MAS-Attention: Memory-Aware Stream Processing for Attention Acceleration on Resource-Constrained Edge Devices](2024-2411.17720-mas-attention-memory-aware-stream-processing-for-attention-acceleration-.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   MAS-注意機構は、演算資源とオンチップ記憶容量が限られる端末向けニューラル演算器において、正確な注意機構を高速化する計算配置方式である。著者らは、改変TileFlow・Timeloop・Accelergyによる端末向け演算器のシミュレーションで、FLATに対する注意演算サイクルの最大2.75倍の高速化、最大54.03%の推定消費エネルギー削減を報告した。
@@ -653,10 +657,6 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2024-12 · [Distributed Inference with Minimal Off-Chip Traffic for Transformers on Low-Power MCUs](2024-2412.04372-distributed-inference-with-minimal-off-chip-traffic-for-transformers-on-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   重みを複製しないテンソル並列型分割で小型Transformerを複数MCUへ分散し、オンチップだけで推論してオフチップアクセスを消す方式。シミュレーションでTinyLlama自己回帰が8チップ26.1倍、MobileBERTが4チップ4.7倍の高速化を示した。
-
-- **2024-11 · [SoftmAP: Software-Hardware Co-design for Integer-Only Softmax on Associative Processors](2024-2411.17847-softmap-software-hardware-co-design-for-integer-only-softmax-on-associat.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  ソフトマックスの指数関数を整数のみの2次多項式近似へ置き換え、ビットシリアル・ワードパラレルな連想プロセッサへ写像する協調設計SoftmAPの研究。精度が保てる混合精度の選定と、GPU比で最大3桁のエネルギー削減見積もりを示した。
 
 - **2024-09 · [CMN: a co-designed neural architecture search for efficient computing-in-memory-based mixture-of-experts](2024-26667446fd09-cmn-a-co-designed-neural-architecture-search-for-efficient-computing-in-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -681,7 +681,7 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 ### 4年前（2023-01〜2023-12）
 
 - **2023-12 · [LLMCompass: Enabling Efficient Hardware Design for Large Language Model Inference](2023-2312.03134-llmcompass-enabling-efficient-hardware-design-for-large-language-model-i.md)**  
-  実装：[✓](https://github.com/PrincetonUniversity/LLMCompass) ・ リポジトリ内被引用：43  
+  実装：[✓](https://github.com/PrincetonUniversity/LLMCompass) ・ リポジトリ内被引用：44  
   入力はモデルの計算グラフと装置構成であり、出力は演算子別・推論段階別の遅延、チップ面積、製造費用の推定値である。性能推定と面積・費用推定を同一の設計空間で組み合わせるため、最速のチップだけでなく、価格に見合った推論性能を評価できる。
 
 - **2023-10 · [Sia: Heterogeneity-aware, goodput-optimized ML-cluster scheduling](2023-2c2071afa90d-sia-heterogeneity-aware-goodput-optimized-ml-cluster-scheduling.md)**  
