@@ -25,7 +25,7 @@
 - [08-edge-on-device-llm-systems](../08-edge-on-device-llm-systems/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（421本）
+## 自動生成の論文一覧（422本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/16-weight-quantization-compression/)
 
@@ -327,6 +327,10 @@
 - **2026-11 · [MINE: Entropy-coded Memory-efficient Inference for Large Language Models](2026-2611.09424-mine-entropy-coded-memory-efficient-inference-for-large-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   量子化済み重みの統計的偏りを無損失エントロピー符号化で詰め、復号と行列ベクトル積を融合したカーネルで読みながら使うvLLMプラグイン。パラメータをテンソルとGPUごとに自動調整してメモリ予算内で最速の符号化を選び、EntQuant 2.1ビット版で最速ベースライン比2.52倍（RTX 4060 Ti）の単一ストリームデコードを達成した。
+
+- **2026-11 · [CMPQ: Compensatory Quantization via Input-Aware Hessian Damping](2026-2611.39190-cmpq-compensatory-quantization-via-input-aware-hessian-damping.md)**  
+  実装：[✓](https://github.com/pd90506/CMP-Q) ・ リポジトリ内被引用：0  
+  量子化の上流ノイズを、入力方向の信頼性の証拠としてヘッセ行列へ折り込む学習後量子化。補償の予算を清浄な方向へ寄せることで、2ビットで従来手法が崩壊する条件でも精度を保持し、推論時の費用は無変更。
 
 - **2026-11 · [Calibration of Large Model Quantization based on HiFloat4 Format](2026-2610.41112-calibration-of-large-model-quantization-based-on-hifloat4-format.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1559,7 +1563,7 @@
   Wanda（重みと活性による枝刈り、枝刈り by 重み and 活性値）は、大規模言語モデルの線形層を追加学習も残存重みの更新も行わず疎化する方法である。LLaMA-7Bを50%非構造疎化したとき、WikiTextの困惑度は単純大きさ枝刈り17.29、Wanda 7.26、SparseGPT 7.22であり、軽い処理でも品質を大幅に保てる。
 
 - **2023-08 · [OmniQuant: Omnidirectionally Calibrated Quantization for Large Language Models](2023-2308.13137-omniquant-omnidirectionally-calibrated-quantization-for-large-language-m.md)**  
-  実装：[✓](https://github.com/OpenGVLab/OmniQuant) ・ リポジトリ内被引用：308  
+  実装：[✓](https://github.com/OpenGVLab/OmniQuant) ・ リポジトリ内被引用：309  
   大規模言語モデルの重みを16ビットから4ビット、3ビット、2ビットへ縮めると、保存容量と重み転送量を大きく削減できる。一方、極低ビットでは重みや活性値の少数の外れ値が量子化範囲を広げ、重要な値の量子化刻みが粗くなって出力品質が崩れる。LLaMA-2 7B～70Bは128個の校正系列とA100 40GB 1基で1～16時間の処理が可能と報告される。
 
 - **2023-07 · [QuIP: 2-Bit Quantization of Large Language Models With Guarantees](2023-2307.13304-quip-2-bit-quantization-of-large-language-models-with-guarantees.md)**  
@@ -1571,7 +1575,7 @@
   二次感度に基づく非一様量子化と、外れ値・高感度重みだけをFP16疎行列へ逃がすDense-and-Sparse分解により、3-bit級でも品質を保ちながら重み転送量と生成遅延を削減する。
 
 - **2023-06 · [SpQR: A Sparse-Quantized Representation for Near-Lossless LLM Weight Compression](2023-2306.03078-spqr-a-sparse-quantized-representation-for-near-lossless-llm-weight-compression.md)**  
-  実装：[✓](https://github.com/Vahe1994/SpQR) ・ リポジトリ内被引用：224  
+  実装：[✓](https://github.com/Vahe1994/SpQR) ・ リポジトリ内被引用：225  
   高感度な少数重みだけを十六ビット疎表現に逃がし、残りと量子化尺度を三〜四ビット化してほぼ無損失圧縮する混合重み表現。
 
 - **2023-05 · [LLM-QAT: Data-Free Quantization Aware Training for Large Language Models](2023-2305.17888-llm-qat-data-free-quantization-aware-training-for-large-language-models.md)**  
@@ -1669,7 +1673,7 @@
 ### 5年前（2022-01〜2022-12）
 
 - **2022-10 · [GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers](2022-2210.17323-gptq.md)**  
-  実装：[✓](https://github.com/IST-DASLab/gptq) ・ リポジトリ内被引用：893  
+  実装：[✓](https://github.com/IST-DASLab/gptq) ・ リポジトリ内被引用：895  
   二次情報に基づく誤差補償をGPU向けに再設計し、175B級LLMを数時間で3〜4bit化して単一A100実行と約3.24倍の生成高速化を実現した基礎的GPTQ研究。
 
 - **2022-11 · [SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models](2022-2211.10438-smoothquant-accurate-and-efficient-post-training-quantization-for-large-language-models.md)**  

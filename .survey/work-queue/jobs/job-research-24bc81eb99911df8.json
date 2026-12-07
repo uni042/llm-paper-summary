@@ -35,10 +35,15 @@
   "selection_reason": "要旨を確認した結果、本論文はループTransformerで再帰深さに比例して増えるKVキャッシュを、トークンごとの共有ベース潜在と段別潜在へ分離するTALAを提案し、全層・全再帰でベースを共有してKV保存量を削減しており、KVキャッシュ機構へ直接貢献するためacceptとした。",
   "semantic_scholar_id": "78ebcc4de72d9b7c4fd26c728cf6eaeda3549ba8",
   "source_url": "https://arxiv.org/abs/2611.39694",
-  "status": "ready",
+  "status": "superseded",
   "title": "Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents",
   "type": "research",
   "venue": null,
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-07T08:27:38+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/07-kv-cache-optimization-compression/2026-2611.39694-breaking-the-kv-cache-bottleneck-in-looped-transformers-with-shared-toke.md",
+  "represented_canonical_id": "arXiv:2611.39694",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

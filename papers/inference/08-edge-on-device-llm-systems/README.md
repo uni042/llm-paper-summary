@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（172本）
+## 自動生成の論文一覧（174本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -134,6 +134,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   プリフィルをクラウドGPU、デコードをGPUとエッジFPGAへ分ける分離型サービングで、FPGA容量を織り込んだ役割分担と帯域適応型のKV圧縮と層単位転送により、500Mbps回線の長文質問応答でクラウドのみ比グッドプット4.11倍と遅延56.2パーセント減を出す協調推論システム。
 
+- **2026-11 · [Enabling Large Model Inference in Dynamic and Heterogeneous Mobile Robots by Incorporating Collaborative Inference and Model Context Protocol](2026-b9ab191b4bfd-enabling-large-model-inference-in-dynamic-and-heterogeneous-mobile-robot.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  移動ロボットとエッジサーバの協調推論をMCPで統制する枠組み。登録・ハートビートによる発見、資源量に応じたモデル大小の切替、離脱予測に基づく分割の事前複製を備え、8BモデルでTTFTを0.956秒から0.565秒へ、離脱後の復旧待ちを19.802秒から0.003秒へ短縮した実機検証。
+
 - **2026-11 · [Any-Rate: Half-Bit Multi-Precision LLM Quantization with Coded Bit-Planes](2026-2611.34402-any-rate-half-bit-multi-precision-llm-quantization-with-coded-bit-planes.md)**  
   実装：[✓](https://github.com/hoonki2002/Any-Rate) ・ リポジトリ内被引用：0  
   8重みのブロックでビットプレーンをハミング符号語へ制限して0.5ビット刻みの精度を作り、モード別の誤差フィードバック目標で全モードを共同符号化することで、1つのチェックポイントから2から8ビットを読み分け、2ビットでもFP16精度の69パーセントを保つ入れ子型多精度量子化。
@@ -153,6 +157,10 @@
 - **2026-10 · [Seeing at the Edge: Energy Characterization of Vision-Language Model Inference on Edge Platforms](2026-2610.20136-seeing-at-the-edge-energy-characterization-of-vision-language-model-infe.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   PiとJetsonの4つの実行経路で視覚言語モデルのシステム全体エネルギーを測り、固定費と出力比例分へ分解して、NPUとGPUの有利さが出力長で逆転することを示した計測研究。
+
+- **2026-10 · [Inference-Time Compute Allocation in LLMs: Dynamic Depth and Token Selection for Efficient Problem Solving](2026-4affd4cfa548-inference-time-compute-allocation-in-llms-dynamic-depth-and-token-select.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  入力の難しさとトークンの重要度を学習なしで見積り、使う層の深さとフル計算するトークンを入力ごとに配分し直す動的推論フレームワークD²TS-LLMを提案し、性能が落ちそうになると段階的にフル計算へ戻す監視付きフォールバックで、LLaMA-7BでFLOPsを58.7%削りながらスコア低下を0.68%に抑えた。
 
 - **2026-10 · [HydraLLM: Adaptive Width Slicing for Elastic Text and Vision-Language Models](2026-2610.23455-hydrallm-adaptive-width-slicing-for-elastic-text-and-vision-language-mod.md)**  
   実装：[✓](https://github.com/tuhh-ncps/hydrallm) ・ リポジトリ内被引用：0  

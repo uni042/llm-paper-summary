@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（1020本）
+## 自動生成の論文一覧（1023本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -267,6 +267,10 @@
 - **2026-08 · [When Entropy Is Not Enough: Reclaiming Lost Semantics in LLM Output Length Prediction](2026-2608.15592-when-entropy-is-not-enough-reclaiming-lost-semantics-in-llm-output-lengt.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   プリフィル中の注意から意味の重みを取り出し位置バイアスを除いた上で、エントロピーによる不確かさの重みと融合して出力長分布を予測し、長さに応じたスケジューリングのパディングと待ちを減らす研究。
+
+- **2026-08 · [Think in Sets for Streaming Video Token Compression](2026-2608.01169-think-in-sets-for-streaming-video-token-compression.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  ストリーミング動画のトークン圧縮を集合選択として定式化し、容量制限つき履歴参照バンクと二分岐の被覆目的で、既に伝えた内容と重なるトークンを避けながら新規の内容を残すことで、精度の99.6%を保ちプリフィル遅延を46%削減した学習なしの圧縮器。
 
 - **2026-08 · [TailSieve: Partial-Rollout-Guided Tail Routing for LLM Rollouts](2026-2608.22788-tailsieve-partial-rollout-guided-tail-routing-for-llm-rollouts.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -554,6 +558,14 @@
   実装：✓ ・ リポジトリ内被引用：0  
   固定のノイズ除去スケジュールが最適でないことを示し、ペア校正と同時ブートストラップ限界で効用と退化ガードレールを一緒に認証して最安の候補だけを配備し、駄目なら完全スケジュールへ戻る配備ルールで、デノイザ評価回数をタスクにより1.33倍から8.0倍まで減らすことを認証した研究。
 
+- **2026-11 · [NestMSQ: Nested Multi-State Quantization for Fast and Accurate LLM Prefill and Decoding](2026-2611.39201-nestmsq-nested-multi-state-quantization-for-fast-and-accurate-llm-prefil.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  1つの8ビットチェックポイントから重みと活性化の4モードを読み分け、相や負荷で精度を切り替える入れ子量子化。モードごとにキャリブレーションの流れと作業状態を分けることで補償の衝突を避け、専用モデルから平均精度1.3ポイント以内を保つ。
+
+- **2026-11 · [Native Compressed Attention: Trainable Attention with Non-Uniform KV Compression](2026-2612.00550-native-compressed-attention-trainable-attention-with-non-uniform-kv-comp.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  既存モデルへ短い微調整で組み込む学習可能なKV圧縮注意。重要なトークンをアンカーとして残し残りをサマリーへ統合する非一様圧縮と、ヘッドごとの予算配分により、プリフィルとデコードを通して4〜8倍圧縮で未圧縮並みの精度を保つ。
+
 - **2026-11 · [MXFP4 for LLM Inference: Complementary Post-Training Quantization Techniques and Their Interactions](2026-2611.32873-mxfp4-for-llm-inference-complementary-post-training-quantization-techniq.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   6モデルと3つのマイクロスケーリング形式で回転、PTQ、スケール選択の組合せを系統的に振り、効くレシピが形式依存であること（MXFP4は回転とGPTQで約3ポイント回復、NVFP4は回転で悪化しがち）を示し、較正不要のスケール選択Midmaxを提案した量子化レシピの研究。
@@ -593,6 +605,10 @@
 - **2026-11 · [FrontierReplay: Split-Free Exact Prefix Caching for Hybrid Language Models](2026-2611.26020-frontierreplay-split-free-exact-prefix-caching-for-hybrid-language-model.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   ハイブリッドモデルでプリフィックス再利用が終わる位置はターンの境界など予測可能だと実測し、プリフィルを切断せず回帰層の入力ログから状態だけを再計算して正確なチェックポイントを作ることで、有効スループットを最大4.26倍にし初回トークン時間を最大89パーセント減らしたキャッシュ方式。
+
+- **2026-11 · [From Overhead to Memory: Consolidating Visual Evidence into Timestamps for Temporal-Aware Token Compression in Streaming Video LLMs](2026-2611.41777-from-overhead-to-memory-consolidating-visual-evidence-into-timestamps-fo.md)**  
+  実装：[✓](https://github.com/JiaqiLi404/TEC.git) ・ リポジトリ内被引用：0  
+  捨てる視覚トークンの証拠を、保持トークンへの折り畳み（CoverFold）とタイムスタンプへの注意経由の転送（TEC）で残す、学習不要のストリーミング動画トークン圧縮。保持率12.5%で未圧縮精度の94.7%を回復し、1時間のストリームを14.44GiBで処理する。
 
 - **2026-11 · [flash-comm: Self-Synchronizing Collective Communication for LLM Decoding](2026-2611.06634-flash-comm-self-synchronizing-collective-communication-for-llm-decoding.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1045,10 +1061,6 @@
 - **2026-08 · [TurboBus: Pooling PCIe Bandwidth for LLM Workloads via Scale-Up Fabrics](2026-2fe550669a96-turbobus-pooling-pcie-bandwidth-for-llm-workloads-via-scale-up-fabrics.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   GPU間高速ファブリックを中継路として他GPUの空きPCIeリンクを借用し、モデル読込の初回トークン待ち時間を最大40%削減、鍵値退避推論を最大1.6倍高速化する。
-
-- **2026-08 · [Think in Sets for Streaming Video Token Compression](2026-2608.01169-think-in-sets-for-streaming-video-token-compression.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  ストリーミング動画のトークン圧縮を集合選択として定式化し、容量制限つき履歴参照バンクと二分岐の被覆目的で、既に伝えた内容と重なるトークンを避けながら新規の内容を残すことで、精度の99.6%を保ちプリフィル遅延を46%削減した学習なしの圧縮器。
 
 - **2026-08 · [The Parser Already Knows: Lightweight Bias Correction in Constrained Decoding](2026-2608.10137-the-parser-already-knows-lightweight-bias-correction-in-constrained-deco.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

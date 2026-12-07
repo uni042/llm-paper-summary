@@ -23,7 +23,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - [06-moe-quantization-compression](../06-moe-quantization-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（415本）
+## 自動生成の論文一覧（416本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/09-kernel-runtime-compilation/)
 
@@ -365,6 +365,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-11 · [ZYFA: Speed and Accuracy of FP8 FlashAttention on AMD CDNA4](2026-2611.07496-zyfa-speed-and-accuracy-of-fp8-flashattention-on-amd-cdna4.md)**  
   実装：[✓](https://github.com/Zyphra/zyfa) ・ リポジトリ内被引用：0  
   MI355X向けFP8フラッシュアテンションで、指数関数を使わない確率近似とピンポン型の重ね合わせとブロック単位の拡大丸めにより、実活性値でベンダー製カーネル比1.16〜1.76倍の速度と62〜78%低い誤差を達成したカーネル研究。
+
+- **2026-11 · [Write, Return, Reserve: KV Memory for Multi-User CPU LLM Servers under a Memory Budget](2026-2612.02487-write-return-reserve-kv-memory-for-multi-user-cpu-llm-servers-under-a-me.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  llama.cppのCPUサーバーでKVページを初回書き込み時にコミットし、終了時に返却し、最悪ケースを予約するプロキシで入場制御する方式。Qwen2.5-1.5B・16k文脈ではピークメモリが未改変版の12.3分の1になり、スループットは同等を維持、メモリ上限下ではCPU飽和前まで1.17〜1.26倍のスループットを得た。
 
 - **2026-11 · [WEAVE: Compressing State Changes Along Native Evolution in Linear Attention LLMs](2026-2611.36893-weave-compressing-state-changes-along-native-evolution-in-linear-attenti.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1439,7 +1443,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   高速な融合注意カーネルを「注意変種ごとに手書きする」方式から、利用者が意味だけを書きコンパイラが高速カーネルへ落とす方式へ変える。
 
 - **2024-10 · [SageAttention: Accurate 8-Bit Attention for Plug-and-play Inference Acceleration](2024-2410.02367-sageattention-accurate-8-bit-attention-for-plug-and-play-inference-accel.md)**  
-  実装：[✓](https://github.com/thu-ml/SageAttention) ・ リポジトリ内被引用：40  
+  実装：[✓](https://github.com/thu-ml/SageAttention) ・ リポジトリ内被引用：41  
   一般的なモデル量子化は全結合層の重み・活性へ集中するが、長い文脈では注意行列を計算するQKᵀと、注意重みを値へ適用するPVの行列積が大きな費用を占める。RTX 4090での注意カーネルの演算性能は、FlashAttention-2比で概ね2.1倍、xformers比で概ね2.7倍と報告される。
 
 - **2024-06 · [T-MAC: CPU Renaissance via Table Lookup for Low-Bit LLM Deployment on Edge](2024-2407.00088-t-mac-cpu-renaissance-via-table-lookup-for-low-bit-llm-deployment-on-edg.md)**  
@@ -1647,7 +1651,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 ### 5年前（2022-01〜2022-12）
 
 - **2022-05 · [FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness](2022-2205.14135-flashattention.md)**  
-  実装：[✓](https://github.com/HazyResearch/flash-attention) ・ リポジトリ内被引用：1006  
+  実装：[✓](https://github.com/HazyResearch/flash-attention) ・ リポジトリ内被引用：1007  
   タイル化、オンラインsoftmax、逆伝播時再計算により二次元注意行列の高帯域メモリ往復を避ける厳密注意カーネル。
 
 - **2022-06 · [LUT-GEMM: Quantized Matrix Multiplication based on LUTs for Efficient Inference in Large-Scale Generative Language Models](2022-2206.09557-lut-gemm-quantized-matrix-multiplication-based-on-luts-for-efficient-inf.md)**  
@@ -1707,6 +1711,6 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 ### 9年前（2018-01〜2018-12）
 
 - **2018-05 · [Online normalizer calculation for softmax](2018-1805.02867-online-normalizer-calculation-for-softmax.md)**  
-  実装：[✓](https://github.com/NVIDIA/online-softmax) ・ リポジトリ内被引用：88  
+  実装：[✓](https://github.com/NVIDIA/online-softmax) ・ リポジトリ内被引用：89  
   本論文は、数値的に安全なソフトマックスの出力を変えずに、入力配列を読み直す回数を減らす「オンライン正規化子（online normalizer）」を提案する。著者らのTesla V100での単精度実装では、ソフトマックス単体で最大約1.3倍の高速化が報告される。
 <!-- survey:auto:end -->
