@@ -1,7 +1,7 @@
 ---
-canonical_id: "DOI:10.1145/3799682.3841146"
+canonical_id: DOI:10.1145/3799682.3841146
 arxiv_id: null
-doi: "10.1145/3799682.3841146"
+doi: 10.1145/3799682.3841146
 arxiv_categories:
   primary: null
   cross_list: []
@@ -9,51 +9,78 @@ openreview_id: null
 last_audited: null
 audit_version: 0
 quality_self_review_passed: true
-quality_self_review_version: "2026-10-07-v1"
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 5637
 quality_method_chars: 2170
 quality_evaluation_chars: 671
 quality_limitation_chars: 241
-storage_targets: ["papers/inference/99-other-inference-systems"]
-bottlenecks: ["連続バッチングではKVキャッシュ容量が尽きるとリクエストがプリエンプションされ、破棄したKVの再計算がTTFTと遅延を悪化させること", "補助GPUへ全リクエストを常時オフロードする静的方式は、KV圧力の低いときに無駄な転送を生み、補助GPUが弱いと今度はそちらがボトルネックになること", "モデル並列でKV容量を増やす方法はモデル実行構造そのものを変えるため、容量不足への対処としては間接的で高価なこと"]
-hardware_details: "モデルGPUにNVIDIA L40S（48GB）、注意GPUにRTX 4000 Ada（20GB）またはL40Sを使う異種構成。2×Xeon Gold 6548Y+、1TiB DDR5、PCIe Gen4 x16接続。vLLM v0.10.2上に実装。モデルはLlama-2-13B（TP1）とQwen2.5-72B（TP4）、いずれもFP16"
-quality_effect: "無損失（注意の実行場所とKVの配置を変えるだけで、計算結果は変わらない）。Llama-2-13Bで正規化トークン遅延がベースラインvLLM比で最大1.23倍低く、静的全オフロード比では1.80倍低い。Qwen2.5-72B（MPS最適化つき）ではTTFTが15.07倍低く、遅延飽和の開始が最大1.43倍遅れる"
-evidence_locations: ["Abstract", "Section 1", "Section 3.1", "Section 3.2", "Section 4.1", "Section 4.2", "Section 4.3", "Section 4.4", "Section 5.1", "Section 5.2", "Section 5.5", "Section 5.6", "Table 2", "Table 4"]
+storage_targets:
+- papers/inference/99-other-inference-systems
+bottlenecks:
+- 連続バッチングではKVキャッシュ容量が尽きるとリクエストがプリエンプションされ、破棄したKVの再計算がTTFTと遅延を悪化させること
+- 補助GPUへ全リクエストを常時オフロードする静的方式は、KV圧力の低いときに無駄な転送を生み、補助GPUが弱いと今度はそちらがボトルネックになること
+- モデル並列でKV容量を増やす方法はモデル実行構造そのものを変えるため、容量不足への対処としては間接的で高価なこと
+hardware_details: モデルGPUにNVIDIA L40S（48GB）、注意GPUにRTX 4000 Ada（20GB）またはL40Sを使う異種構成。2×Xeon Gold 6548Y+、1TiB DDR5、PCIe Gen4 x16接続。vLLM v0.10.2上に実装。モデルはLlama-2-13B（TP1）とQwen2.5-72B（TP4）、いずれもFP16
+quality_effect: 無損失（注意の実行場所とKVの配置を変えるだけで、計算結果は変わらない）。Llama-2-13Bで正規化トークン遅延がベースラインvLLM比で最大1.23倍低く、静的全オフロード比では1.80倍低い。Qwen2.5-72B（MPS最適化つき）ではTTFTが15.07倍低く、遅延飽和の開始が最大1.43倍遅れる
+evidence_locations:
+- Abstract
+- Section 1
+- Section 3.1
+- Section 3.2
+- Section 4.1
+- Section 4.2
+- Section 4.3
+- Section 4.4
+- Section 5.1
+- Section 5.2
+- Section 5.5
+- Section 5.6
+- Table 2
+- Table 4
 references:
-  - canonical_id: arXiv:2309.06180
-  - canonical_id: arXiv:2309.11998
-  - canonical_id: arXiv:2401.09670
+- canonical_id: arXiv:2309.06180
+- canonical_id: arXiv:2309.11998
+- canonical_id: arXiv:2401.09670
 references_checked_at: 2026-12-07
 references_source: primary-reference-section
 references_total: 30
-title: "AegisKV: Runtime Headroom Control for Online LLM Serving via Adaptive Attention Offloading"
-summary: "連続バッチングで提供するオンラインLLMサービングでは、同時リクエストのKVキャッシュが容量を超えるとリクエストがプリエンプションされ、破棄したKVの再計算がTTFTと遅延を悪化させる。補助GPUへ注意とKVを逃がす注意オフロード（AO）は容量を広げるが、全リクエストを常時逃がす静的方式（Lamina）は、圧力が低いときにTTFTを最大33%悪化させ、補助GPUが弱いと最大157%悪化させることを本論文は実測で示す。本論文のAegisKVは、AOを容量拡張ではなく実行時KVヘッドルームの制御機構と捉え直し、モデルGPU側と補助GPU側の両方の圧力信号を見るフィードバック制御でオフロード度（補助GPUに常駐させるリクエスト数の目標）を増減させ、KVフットプリントの大きい新規リクエストから選んで逃がす。KVの配置と所有権はAegisKV-Storeが両GPUで管理し、AegisKV-FlowがKV転送とデコード実行を重ねる。vLLMへ実装し、Llama-2-13B（L40S＋RTX 4000 Ada）とQwen2.5-72Bで評価した結果、正規化トークン遅延はベースライン比で最大1.23倍低く静的全オフロード比で1.80倍低く、Qwen2.5-72BではMPS最適化によりTTFTが15.07倍低下し、遅延飽和の開始が最大1.43倍遅れた。補助GPU追加のコスト増4.8%に対して飽和点の処理率は42.9%向上した。"
-list_summary: "補助GPUへの注意オフロードを常時全量ではなく、両GPUのKV圧力を見るフィードバック制御で必要な分だけ有効化し、実行時のKVヘッドルームを保つvLLM統合システム。静的全オフロードの過剰・不足の両方の失敗を避け、正規化遅延をベースライン比最大1.23倍改善、コスト効率も向上させた。"
+title: 'AegisKV: Runtime Headroom Control for Online LLM Serving via Adaptive Attention Offloading'
+summary: 連続バッチングで提供するオンラインLLMサービングでは、同時リクエストのKVキャッシュが容量を超えるとリクエストがプリエンプションされ、破棄したKVの再計算がTTFTと遅延を悪化させる。補助GPUへ注意とKVを逃がす注意オフロード（AO）は容量を広げるが、全リクエストを常時逃がす静的方式（Lamina）は、圧力が低いときにTTFTを最大33%悪化させ、補助GPUが弱いと最大157%悪化させることを本論文は実測で示す。本論文のAegisKVは、AOを容量拡張ではなく実行時KVヘッドルームの制御機構と捉え直し、モデルGPU側と補助GPU側の両方の圧力信号を見るフィードバック制御でオフロード度（補助GPUに常駐させるリクエスト数の目標）を増減させ、KVフットプリントの大きい新規リクエストから選んで逃がす。KVの配置と所有権はAegisKV-Storeが両GPUで管理し、AegisKV-FlowがKV転送とデコード実行を重ねる。vLLMへ実装し、Llama-2-13B（L40S＋RTX 4000 Ada）とQwen2.5-72Bで評価した結果、正規化トークン遅延はベースライン比で最大1.23倍低く静的全オフロード比で1.80倍低く、Qwen2.5-72BではMPS最適化によりTTFTが15.07倍低下し、遅延飽和の開始が最大1.43倍遅れた。補助GPU追加のコスト増4.8%に対して飽和点の処理率は42.9%向上した。
+list_summary: 補助GPUへの注意オフロードを常時全量ではなく、両GPUのKV圧力を見るフィードバック制御で必要な分だけ有効化し、実行時のKVヘッドルームを保つvLLM統合システム。静的全オフロードの過剰・不足の両方の失敗を避け、正規化遅延をベースライン比最大1.23倍改善、コスト効率も向上させた。
 authors:
-  - "Kihyun Kim"
-  - "Seong Jang"
-  - "Min Heo"
-  - "Jinwoo Kim"
-  - "James J. Kim"
-  - "Youngjae Kim"
-authors_affiliations: "Sogang University, Seoul, Republic of Korea; Soteria Inc., Seoul, Republic of Korea"
+- Kihyun Kim
+- Seong Jang
+- Min Heo
+- Jinwoo Kim
+- James J. Kim
+- Youngjae Kim
+authors_affiliations: Sogang University, Seoul, Republic of Korea; Soteria Inc., Seoul, Republic of Korea
 published: 2026-11-06
-publication: "Proceedings of the 35th ACM International Conference on Information and Knowledge Management (CIKM '26)"
-publication_type: "conference"
-publication_status: "Published"
-lineage: "papers/inference/99-other-inference-systems"
-topics: ["注意オフロード", "KVキャッシュ管理", "連続バッチング", "異種GPU", "オンラインサービング", "プリエンプション回避"]
-importance: "注意オフロードの成否が容量の大きさではなく「いつ・どれだけ有効化するか」の制御で決まることを実測で示し、オフロード度を両側の圧力で閉ループ制御する設計を提示した研究。安価な補助GPUの追加で既存クラスタの提供容量を広げる費用対効果の分析まで含む。"
-hardware_evaluation: "実機測定。L40SをモデルGPU、RTX 4000 Ada（またはL40S）を注意GPUとする異種構成で、ShareGPT、Azure Conversation Trace、合成デコード重ワークロードをポアソン到着で流し、TTFT・正規化トークン遅延・飽和点をvLLMベースラインと静的全オフロード（Lamina方式）と比較。"
-source: "https://doi.org/10.1145/3799682.3841146"
-sources: ["https://doi.org/10.1145/3799682.3841146", "https://discos.sogang.ac.kr/file/2026/intl_conf/CIKM_2026_K_Kim.pdf"]
+publication: Proceedings of the 35th ACM International Conference on Information and Knowledge Management (CIKM '26)
+publication_type: conference
+publication_status: Published
+lineage: papers/inference/99-other-inference-systems
+topics:
+- 注意オフロード
+- KVキャッシュ管理
+- 連続バッチング
+- 異種GPU
+- オンラインサービング
+- プリエンプション回避
+importance: 注意オフロードの成否が容量の大きさではなく「いつ・どれだけ有効化するか」の制御で決まることを実測で示し、オフロード度を両側の圧力で閉ループ制御する設計を提示した研究。安価な補助GPUの追加で既存クラスタの提供容量を広げる費用対効果の分析まで含む。
+hardware_evaluation: 実機測定。L40SをモデルGPU、RTX 4000 Ada（またはL40S）を注意GPUとする異種構成で、ShareGPT、Azure Conversation Trace、合成デコード重ワークロードをポアソン到着で流し、TTFT・正規化トークン遅延・飽和点をvLLMベースラインと静的全オフロード（Lamina方式）と比較。
+source: https://doi.org/10.1145/3799682.3841146
+sources:
+- https://doi.org/10.1145/3799682.3841146
+- https://discos.sogang.ac.kr/file/2026/intl_conf/CIKM_2026_K_Kim.pdf
 code: null
-implementation: "vLLM v0.10.2上に実装。静的全オフロードの比較対象（Lamina方式）も公開実装がないためvLLM内へ自前実装し、オフロード方針以外のコードパスをAegisKVと共有させている。AegisKV自体のコード公開URLは論文中に確認できなかった。"
+implementation: vLLM v0.10.2上に実装。静的全オフロードの比較対象（Lamina方式）も公開実装がないためvLLM内へ自前実装し、オフロード方針以外のコードパスをAegisKVと共有させている。AegisKV自体のコード公開URLは論文中に確認できなかった。
 last_checked: 2026-12-07
 worker_id: muse
 worker_run_key: muse-20261207-cont2-K
-worker_completed_at: "2026-12-07T17:10:00+09:00"
+worker_completed_at: '2026-12-07T17:10:00+09:00'
 reference_main_sha: a52503236fdb37196094a0b91768fea687afc89a
+implementation_status: official-code-not-confirmed
 ---
 
 # AegisKV: Runtime Headroom Control for Online LLM Serving via Adaptive Attention Offloading

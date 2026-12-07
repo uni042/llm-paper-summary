@@ -1,7 +1,7 @@
 ---
-canonical_id: "DOI:10.37394/23205.2026.25.21"
+canonical_id: DOI:10.37394/23205.2026.25.21
 arxiv_id: null
-doi: "10.37394/23205.2026.25.21"
+doi: 10.37394/23205.2026.25.21
 openreview_id: null
 arxiv_categories:
   primary: null
@@ -9,7 +9,7 @@ arxiv_categories:
 last_audited: null
 audit_version: 0
 quality_self_review_passed: true
-quality_self_review_version: "2026-10-07-v1"
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 5339
 quality_method_chars: 2126
 quality_evaluation_chars: 1359
@@ -20,41 +20,42 @@ hardware_details: null
 quality_effect: null
 evidence_locations: []
 references:
-  - "arXiv:2302.13971"
-  - "arXiv:2210.17323"
-  - "10.1609/aaai.v40i38.40502"
-  - "10.18653/v1/2025.findings-acl.154"
-  - "10.18653/v1/2025.emnlp-main.1263"
-  - "10.52202/085713-0164"
+- arXiv:2302.13971
+- arXiv:2210.17323
+- 10.1609/aaai.v40i38.40502
+- 10.18653/v1/2025.findings-acl.154
+- 10.18653/v1/2025.emnlp-main.1263
+- 10.52202/085713-0164
 references_checked_at: 2026-12-07
 references_source: primary-reference-section
 references_total: 17
-title: "Inference-Time Compute Allocation in LLMs: Dynamic Depth and Token Selection for Efficient Problem Solving"
-summary: "静的推論は易しい入力にも全層・全トークンの計算を払うため、エッジや遅延敏感なクラウドでは計算とメモリが無駄になる。本論文のD²TS-LLMは、追加学習なしの軽量パーセプトロンで入力難易度とトークン重要度を推定し、実行する層の割合と、フル計算するコアトークン／軽量計算で済ませる非コアトークンの振り分けを jointly に決める。さらに予測エントロピーとキートークン一致度から性能指標を監視し、閾値を割ればコアトークン追加→層追加→フル推論の順にフォールバックして性能損失を上限内に保つ。LLaMA-7B・32k文脈でFLOPs削減58.7%・高速化2.47倍・平均スコア低下0.68%を報告する。"
-list_summary: "入力の難しさとトークンの重要度を学習なしで見積り、使う層の深さとフル計算するトークンを入力ごとに配分し直す動的推論フレームワークD²TS-LLMを提案し、性能が落ちそうになると段階的にフル計算へ戻す監視付きフォールバックで、LLaMA-7BでFLOPsを58.7%削りながらスコア低下を0.68%に抑えた。"
+title: 'Inference-Time Compute Allocation in LLMs: Dynamic Depth and Token Selection for Efficient Problem Solving'
+summary: 静的推論は易しい入力にも全層・全トークンの計算を払うため、エッジや遅延敏感なクラウドでは計算とメモリが無駄になる。本論文のD²TS-LLMは、追加学習なしの軽量パーセプトロンで入力難易度とトークン重要度を推定し、実行する層の割合と、フル計算するコアトークン／軽量計算で済ませる非コアトークンの振り分けを jointly に決める。さらに予測エントロピーとキートークン一致度から性能指標を監視し、閾値を割ればコアトークン追加→層追加→フル推論の順にフォールバックして性能損失を上限内に保つ。LLaMA-7B・32k文脈でFLOPs削減58.7%・高速化2.47倍・平均スコア低下0.68%を報告する。
+list_summary: 入力の難しさとトークンの重要度を学習なしで見積り、使う層の深さとフル計算するトークンを入力ごとに配分し直す動的推論フレームワークD²TS-LLMを提案し、性能が落ちそうになると段階的にフル計算へ戻す監視付きフォールバックで、LLaMA-7BでFLOPsを58.7%削りながらスコア低下を0.68%に抑えた。
 authors:
-  - "Yuhao Liao"
-  - "Zijian Zeng"
-authors_affiliations: "Institute of Computer Science & Digital Innovation, UCSI University, Kuala Lumpur, Malaysia"
+- Yuhao Liao
+- Zijian Zeng
+authors_affiliations: Institute of Computer Science & Digital Innovation, UCSI University, Kuala Lumpur, Malaysia
 published: 2026-10-23
-publication: "WSEAS Transactions on Computers"
-publication_type: "journal-article"
-publication_status: "Published"
-lineage: ""
+publication: WSEAS Transactions on Computers
+publication_type: journal-article
+publication_status: Published
+lineage: ''
 topics: []
-importance: ""
-hardware_evaluation: "NVIDIA RTX 4090 (24GB) and NVIDIA A100 (80GB)"
-source: "https://wseas.com/journals/computers/2026/a425105-021(2026).pdf"
+importance: ''
+hardware_evaluation: NVIDIA RTX 4090 (24GB) and NVIDIA A100 (80GB)
+source: https://wseas.com/journals/computers/2026/a425105-021(2026).pdf
 sources:
-  - "https://wseas.com/journals/computers/2026/a425105-021(2026).pdf"
-  - "https://doi.org/10.37394/23205.2026.25.21"
+- https://wseas.com/journals/computers/2026/a425105-021(2026).pdf
+- https://doi.org/10.37394/23205.2026.25.21
 code: null
-implementation: "Hugging Face Transformers and vLLM compatible plug-in framework (paper statement); no official code URL is given in the paper"
+implementation: Hugging Face Transformers and vLLM compatible plug-in framework (paper statement); no official code URL is given in the paper
 last_checked: 2026-12-07
 worker_id: muse
 worker_run_key: muse-20261207-cont2-L
-worker_completed_at: "2026-12-07T17:05:00+09:00"
+worker_completed_at: '2026-12-07T17:05:00+09:00'
 reference_main_sha: a52503236fdb37196094a0b91768fea687afc89a
+implementation_status: official-code-not-confirmed
 ---
 
 # Inference-Time Compute Allocation in LLMs: Dynamic Depth and Token Selection for Efficient Problem Solving

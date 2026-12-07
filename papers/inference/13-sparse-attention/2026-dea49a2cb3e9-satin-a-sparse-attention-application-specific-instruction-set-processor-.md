@@ -1,7 +1,7 @@
 ---
-canonical_id: "DOI:10.1007/s44443-026-01313-1"
+canonical_id: DOI:10.1007/s44443-026-01313-1
 arxiv_id: null
-doi: "10.1007/s44443-026-01313-1"
+doi: 10.1007/s44443-026-01313-1
 openreview_id: null
 arxiv_categories:
   primary: null
@@ -9,44 +9,67 @@ arxiv_categories:
 last_audited: null
 audit_version: 0
 quality_self_review_passed: true
-quality_self_review_version: "2026-10-07-v1"
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 8404
 quality_method_chars: 3380
 quality_evaluation_chars: 1574
 quality_limitation_chars: 588
-storage_targets: ["papers/inference/99-other-inference-systems"]
-bottlenecks: ["自己注意の二乗計算量", "デコード時のKVキャッシュのメモリ転送", "スパース化と混合精度が別々に最適化されることによる精度保証の欠如"]
-hardware_details: "28nm CMOS合成、800MHz、オンチップSRAM 512KB（うちビットスライスKVストレージ256KB）、面積3.18mm²、消費電力0.36W。実シリコンではなく合成・合成後シミュレーションによる推定"
-quality_effect: "近似（トークン枝刈りとビットプレーン単位の段階的精度）。精度予算ε=1%でタスク精度の損失は概ね0.5ポイント前後"
-evidence_locations: ["abstract", "Table 6", "Table 7", "Table 8", "Table 9", "Table 10", "Table 11", "Table 12", "Section 4.7", "Section 5.5"]
+storage_targets:
+- papers/inference/99-other-inference-systems
+bottlenecks:
+- 自己注意の二乗計算量
+- デコード時のKVキャッシュのメモリ転送
+- スパース化と混合精度が別々に最適化されることによる精度保証の欠如
+hardware_details: 28nm CMOS合成、800MHz、オンチップSRAM 512KB（うちビットスライスKVストレージ256KB）、面積3.18mm²、消費電力0.36W。実シリコンではなく合成・合成後シミュレーションによる推定
+quality_effect: 近似（トークン枝刈りとビットプレーン単位の段階的精度）。精度予算ε=1%でタスク精度の損失は概ね0.5ポイント前後
+evidence_locations:
+- abstract
+- Table 6
+- Table 7
+- Table 8
+- Table 9
+- Table 10
+- Table 11
+- Table 12
+- Section 4.7
+- Section 5.5
 references:
-  - canonical_id: "doi:10.1109/jssc.2024.3402174"
-references_checked_at: "2026-12-07"
-references_source: "primary-reference-section"
+- canonical_id: doi:10.1109/jssc.2024.3402174
+references_checked_at: '2026-12-07'
+references_source: primary-reference-section
 references_total: 34
-title: "SATIN: a sparse attention application-specific instruction-set processor with custom mixed-precision extensions for energy-efficient edge inference of transformer large language models"
-summary: "エッジでのTransformer推論では、自己注意の二乗コストと、デコード時にKVキャッシュを繰り返し読み出すメモリ転送が支配的であり、従来のアクセラレータはスパース化と混合精度を別々の固定機能として扱い、個々の推論に対する精度保証も持たなかった。本論文のSATINは、枝刈りをビット幅ゼロという極端な場合として再解釈し、スパース化と混合精度をビットプレーン精度という単一の抽象へ統合したRISC-Vベースの命令セットプロセッサである。最上位ビットから順に計算するビットシリアル演算の途中結果である部分和から、単調に締まっていく誤差 bound を伴う重要度信号をほぼ追加コストなしに得て、その1つの信号でクエリ・キー側のトークンスパース化、バリュー側のソフトマックス重みに比例した段階的精度、KVキャッシュの重要度適応型フェッチ深さの3機構を駆動する。全体の精度予算εをコンパイラが層・ヘッドごとの感度で配分するため、各推論は検証可能な精度証明書を持つ。28nm合成の推定では、ε=1%で精度損失が概ね0.5ポイント前後に収まり、有効エネルギー効率は約43.5TOPS/W、全精度比で約2.33倍の高速化、長文脈デコードのKV読み出しは稠密方式の約3分の1まで減る。"
-list_summary: "枝刈りをビット幅ゼロとみなしてスパース化と混合精度をビットプレーン精度へ統合し、MSB優先の部分和から得る誤差 bound 付き重要度信号1つで、トークン枝刈り・バリュー側の段階的精度・KVフェッチ深さを連動させるRISC-V命令セットプロセッサ。精度予算εにより推論ごとの精度証明書を持ち、ε=1%で精度損失約0.5ポイント、約43.5TOPS/Wと全精度比2.33倍を合成推定で示す。"
+title: 'SATIN: a sparse attention application-specific instruction-set processor with custom mixed-precision extensions for energy-efficient edge inference of transformer large language models'
+summary: エッジでのTransformer推論では、自己注意の二乗コストと、デコード時にKVキャッシュを繰り返し読み出すメモリ転送が支配的であり、従来のアクセラレータはスパース化と混合精度を別々の固定機能として扱い、個々の推論に対する精度保証も持たなかった。本論文のSATINは、枝刈りをビット幅ゼロという極端な場合として再解釈し、スパース化と混合精度をビットプレーン精度という単一の抽象へ統合したRISC-Vベースの命令セットプロセッサである。最上位ビットから順に計算するビットシリアル演算の途中結果である部分和から、単調に締まっていく誤差 bound を伴う重要度信号をほぼ追加コストなしに得て、その1つの信号でクエリ・キー側のトークンスパース化、バリュー側のソフトマックス重みに比例した段階的精度、KVキャッシュの重要度適応型フェッチ深さの3機構を駆動する。全体の精度予算εをコンパイラが層・ヘッドごとの感度で配分するため、各推論は検証可能な精度証明書を持つ。28nm合成の推定では、ε=1%で精度損失が概ね0.5ポイント前後に収まり、有効エネルギー効率は約43.5TOPS/W、全精度比で約2.33倍の高速化、長文脈デコードのKV読み出しは稠密方式の約3分の1まで減る。
+list_summary: 枝刈りをビット幅ゼロとみなしてスパース化と混合精度をビットプレーン精度へ統合し、MSB優先の部分和から得る誤差 bound 付き重要度信号1つで、トークン枝刈り・バリュー側の段階的精度・KVフェッチ深さを連動させるRISC-V命令セットプロセッサ。精度予算εにより推論ごとの精度証明書を持ち、ε=1%で精度損失約0.5ポイント、約43.5TOPS/Wと全精度比2.33倍を合成推定で示す。
 authors:
-  - "Zhaoyu Lu"
-authors_affiliations: "New York University"
+- Zhaoyu Lu
+authors_affiliations: New York University
 published: 2026-09-25
-publication: "Journal of King Saud University Computer and Information Sciences"
-publication_type: "journal"
-publication_status: "Published"
-lineage: "papers/inference/99-other-inference-systems"
-topics: ["スパース注意", "混合精度", "ビットプレーン演算", "ASIP", "RISC-Vカスタム命令", "KVキャッシュ", "エッジ推論"]
-importance: "スパース化・精度・メモリアクセスを別々の最適化軸ではなく1つの重要度信号と1つの精度予算で統合し、プログラム可能な命令セット上で推論単位の誤差証明まで与えた設計研究。"
-hardware_evaluation: "実シリコンではなく、28nm標準セルライブラリによる論理合成と合成後シミュレーション、精度はPyTorch固定小数点シミュレーションで評価。比較対象の数値は各原論文の公表値で、実測か推定かを論文が区別して記載"
-source: "Springer (Journal of King Saud University Computer and Information Sciences)"
-sources: ["https://doi.org/10.1007/s44443-026-01313-1"]
+publication: Journal of King Saud University Computer and Information Sciences
+publication_type: journal
+publication_status: Published
+lineage: papers/inference/99-other-inference-systems
+topics:
+- スパース注意
+- 混合精度
+- ビットプレーン演算
+- ASIP
+- RISC-Vカスタム命令
+- KVキャッシュ
+- エッジ推論
+importance: スパース化・精度・メモリアクセスを別々の最適化軸ではなく1つの重要度信号と1つの精度予算で統合し、プログラム可能な命令セット上で推論単位の誤差証明まで与えた設計研究。
+hardware_evaluation: 実シリコンではなく、28nm標準セルライブラリによる論理合成と合成後シミュレーション、精度はPyTorch固定小数点シミュレーションで評価。比較対象の数値は各原論文の公表値で、実測か推定かを論文が区別して記載
+source: Springer (Journal of King Saud University Computer and Information Sciences)
+sources:
+- https://doi.org/10.1007/s44443-026-01313-1
 code: null
-implementation: "公式コードの公開は一次資料で確認できない（データは請求に応じて提供と記載）。RISC-VスカラコアにQKユニット、IMPユニット、PVユニットの3つのビットプレーン実行ユニットを接続した試作設計で、FPGAは非同期コントローラの機能検証に使用"
-last_checked: "2026-12-07"
+implementation: 公式コードの公開は一次資料で確認できない（データは請求に応じて提供と記載）。RISC-VスカラコアにQKユニット、IMPユニット、PVユニットの3つのビットプレーン実行ユニットを接続した試作設計で、FPGAは非同期コントローラの機能検証に使用
+last_checked: '2026-12-07'
 worker_id: muse
 worker_run_key: muse-20261207-cont2-L
-worker_completed_at: "2026-12-07T17:04:10+09:00"
+worker_completed_at: '2026-12-07T17:04:10+09:00'
 reference_main_sha: a52503236fdb37196094a0b91768fea687afc89a
+implementation_status: official-code-not-confirmed
 ---
 
 # SATIN: a sparse attention application-specific instruction-set processor with custom mixed-precision extensions for energy-efficient edge inference of transformer large language models

@@ -1,7 +1,7 @@
 ---
-canonical_id: "DOI:10.3390/s26216976"
+canonical_id: DOI:10.3390/s26216976
 arxiv_id: null
-doi: "10.3390/s26216976"
+doi: 10.3390/s26216976
 openreview_id: null
 arxiv_categories:
   primary: null
@@ -9,55 +9,82 @@ arxiv_categories:
 last_audited: null
 audit_version: 0
 quality_self_review_passed: true
-quality_self_review_version: "2026-10-07-v1"
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 5293
 quality_method_chars: 2750
 quality_evaluation_chars: 654
 quality_limitation_chars: 311
-storage_targets: ["papers/inference/99-other-inference-systems"]
-bottlenecks: ["移動ロボットはGPU資源が乏しく大規模モデルを単独で実行できず、クラウド推論は遅延・接続・費用の面で不安定なこと", "協調推論の参加ノードが移動で出入りし、モデル分割を保持するノードの離脱が推論を中断させること", "異種のロボットやサーバが協調に参加するための統一的な発見・登録・呼出しの仕組みがないこと"]
-hardware_details: "4070 Ti（12GB）サーバ×2台（エッジ側）、Jetson Orin Nano（8GB）×2台、Jetson AGX Orin（64GB）×1台を実験室WiFiで接続。平均RTT 3.952ミリ秒、平均TCPスループット105.14Mbps。モデルはFP16のLlama-3.2-3B-Instruct、Meta-Llama-3-8B-Instruct、Llama-2-13B"
-quality_effect: "近似なし（協調実行そのもの。モデル分割と配置による実測）。予測的バックアップにより離脱後初回リクエストの復旧待ちを19.802秒から0.003秒へ短縮"
-evidence_locations: ["Abstract", "Section 3.1", "Section 3.2", "Section 3.3", "Section 5", "Section 6.1", "Section 6.2", "Section 6.3", "Section 6.4", "Section 6.5", "Section 6.6", "Table 1", "Table 2", "Table 5"]
+storage_targets:
+- papers/inference/99-other-inference-systems
+bottlenecks:
+- 移動ロボットはGPU資源が乏しく大規模モデルを単独で実行できず、クラウド推論は遅延・接続・費用の面で不安定なこと
+- 協調推論の参加ノードが移動で出入りし、モデル分割を保持するノードの離脱が推論を中断させること
+- 異種のロボットやサーバが協調に参加するための統一的な発見・登録・呼出しの仕組みがないこと
+hardware_details: 4070 Ti（12GB）サーバ×2台（エッジ側）、Jetson Orin Nano（8GB）×2台、Jetson AGX Orin（64GB）×1台を実験室WiFiで接続。平均RTT 3.952ミリ秒、平均TCPスループット105.14Mbps。モデルはFP16のLlama-3.2-3B-Instruct、Meta-Llama-3-8B-Instruct、Llama-2-13B
+quality_effect: 近似なし（協調実行そのもの。モデル分割と配置による実測）。予測的バックアップにより離脱後初回リクエストの復旧待ちを19.802秒から0.003秒へ短縮
+evidence_locations:
+- Abstract
+- Section 3.1
+- Section 3.2
+- Section 3.3
+- Section 5
+- Section 6.1
+- Section 6.2
+- Section 6.3
+- Section 6.4
+- Section 6.5
+- Section 6.6
+- Table 1
+- Table 2
+- Table 5
 references:
-  - canonical_id: arXiv:2001.08361
-  - canonical_id: arXiv:2112.04216
-  - canonical_id: arXiv:2207.06390
-  - canonical_id: arXiv:2209.01188
-  - canonical_id: arXiv:2303.03378
-  - canonical_id: arXiv:2406.09246
-  - canonical_id: arXiv:2410.16227
-  - canonical_id: arXiv:2502.11007
-  - canonical_id: arXiv:2505.16278
-  - canonical_id: arXiv:2506.24044
+- canonical_id: arXiv:2001.08361
+- canonical_id: arXiv:2112.04216
+- canonical_id: arXiv:2207.06390
+- canonical_id: arXiv:2209.01188
+- canonical_id: arXiv:2303.03378
+- canonical_id: arXiv:2406.09246
+- canonical_id: arXiv:2410.16227
+- canonical_id: arXiv:2502.11007
+- canonical_id: arXiv:2505.16278
+- canonical_id: arXiv:2506.24044
 references_checked_at: 2026-12-07
 references_source: primary-reference-section
 references_total: 39
-title: "Enabling Large Model Inference in Dynamic and Heterogeneous Mobile Robots by Incorporating Collaborative Inference and Model Context Protocol"
-summary: "移動ロボットはGPUメモリが乏しく大規模モデルを単独で実行できず、クラウド推論は遅延と費用と接続の不安定さを抱える。本論文は、近傍のロボットとエッジサーバの資源を束ねて1つのモデルを分割実行する協調推論を、モデルコンテキストプロトコル（MCP）で統制する枠組みを提案し、実機プロトタイプで検証した。固定配置のオーケストレーションサーバがMCPツールとして登録・ハートビート・モデル照会・推論実行を提供し、異種ノードが標準インタフェースで参加できる。資源変動には、安定したエッジだけで保持できる小モデルと、移動ノードの参加で初めて保持できる大モデルを切り替える動的モデル選択で対応し、離脱しそうなノードが保持する分割は残留時間の推定が短いものから優先して予備ノードへ事前に複製する予測的バックアップで守る。実測では、4070 Tiサーバ2台とJetson群の協調で8Bモデルの最初のトークンまでの時間（TTFT）が単独実行0.956秒から0.565秒へ下がり、MCP呼出しの追加オーバーヘッドは平均39.71ミリ秒、予測的バックアップは離脱後の復旧待ちを19.802秒から0.003秒へ、応答全体を34.752秒から11.496秒へ短縮した。"
-list_summary: "移動ロボットとエッジサーバの協調推論をMCPで統制する枠組み。登録・ハートビートによる発見、資源量に応じたモデル大小の切替、離脱予測に基づく分割の事前複製を備え、8BモデルでTTFTを0.956秒から0.565秒へ、離脱後の復旧待ちを19.802秒から0.003秒へ短縮した実機検証。"
+title: Enabling Large Model Inference in Dynamic and Heterogeneous Mobile Robots by Incorporating Collaborative Inference and Model Context Protocol
+summary: 移動ロボットはGPUメモリが乏しく大規模モデルを単独で実行できず、クラウド推論は遅延と費用と接続の不安定さを抱える。本論文は、近傍のロボットとエッジサーバの資源を束ねて1つのモデルを分割実行する協調推論を、モデルコンテキストプロトコル（MCP）で統制する枠組みを提案し、実機プロトタイプで検証した。固定配置のオーケストレーションサーバがMCPツールとして登録・ハートビート・モデル照会・推論実行を提供し、異種ノードが標準インタフェースで参加できる。資源変動には、安定したエッジだけで保持できる小モデルと、移動ノードの参加で初めて保持できる大モデルを切り替える動的モデル選択で対応し、離脱しそうなノードが保持する分割は残留時間の推定が短いものから優先して予備ノードへ事前に複製する予測的バックアップで守る。実測では、4070 Tiサーバ2台とJetson群の協調で8Bモデルの最初のトークンまでの時間（TTFT）が単独実行0.956秒から0.565秒へ下がり、MCP呼出しの追加オーバーヘッドは平均39.71ミリ秒、予測的バックアップは離脱後の復旧待ちを19.802秒から0.003秒へ、応答全体を34.752秒から11.496秒へ短縮した。
+list_summary: 移動ロボットとエッジサーバの協調推論をMCPで統制する枠組み。登録・ハートビートによる発見、資源量に応じたモデル大小の切替、離脱予測に基づく分割の事前複製を備え、8BモデルでTTFTを0.956秒から0.565秒へ、離脱後の復旧待ちを19.802秒から0.003秒へ短縮した実機検証。
 authors:
-  - "Qiang Han"
-  - "Josh Dafoe"
-  - "Bo Chen"
-authors_affiliations: "Department of Computer Science, Michigan Technological University, USA"
+- Qiang Han
+- Josh Dafoe
+- Bo Chen
+authors_affiliations: Department of Computer Science, Michigan Technological University, USA
 published: 2026-11-04
-publication: "Sensors 2026, 26(21), 6976 (MDPI)"
-publication_type: "journal"
-publication_status: "Published"
-lineage: "papers/inference/99-other-inference-systems"
-topics: ["協調推論", "分散推論", "エッジ推論", "モデル分割", "MCP", "移動ロボット"]
-importance: "協調推論の弱点である「参加ノードの動的な出入り」と「異種ノードの参加手続き」を、安定した統制点（アンカー）と標準プロトコルで扱う設計を実機で示した研究。離脱予測による分割の事前複製は、モビリティのある分散推論一般に転用できる。"
-hardware_evaluation: "実機測定。4070 Tiサーバ2台、Jetson Orin Nano 2台、Jetson AGX Orin 1台の実験室WiFi環境で、3モデル・14トポロジ構成のエンドツーエンド遅延と、モデル切替・離脱復旧の過渡性能を測定。"
-source: "https://doi.org/10.3390/s26216976"
-sources: ["https://doi.org/10.3390/s26216976", "https://pmc.ncbi.nlm.nih.gov/articles/PMC13766538/"]
+publication: Sensors 2026, 26(21), 6976 (MDPI)
+publication_type: journal
+publication_status: Published
+lineage: papers/inference/99-other-inference-systems
+topics:
+- 協調推論
+- 分散推論
+- エッジ推論
+- モデル分割
+- MCP
+- 移動ロボット
+importance: 協調推論の弱点である「参加ノードの動的な出入り」と「異種ノードの参加手続き」を、安定した統制点（アンカー）と標準プロトコルで扱う設計を実機で示した研究。離脱予測による分割の事前複製は、モビリティのある分散推論一般に転用できる。
+hardware_evaluation: 実機測定。4070 Tiサーバ2台、Jetson Orin Nano 2台、Jetson AGX Orin 1台の実験室WiFi環境で、3モデル・14トポロジ構成のエンドツーエンド遅延と、モデル切替・離脱復旧の過渡性能を測定。
+source: https://doi.org/10.3390/s26216976
+sources:
+- https://doi.org/10.3390/s26216976
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC13766538/
 code: null
-implementation: "3モジュール構成。ロボット側MCPクライアント、集中型MCPサーバ（統制とPetalsクライアントを兼ねる）、Petalsによる協調推論バックエンド（近年のCUDAでビルドできない不具合を著者らが修正）。MCPサーバ自体は重みを持たず、生成要求をPetalsへ転送する。論文中に本枠組み自体の公式コードURLの記載は確認できなかった。"
+implementation: 3モジュール構成。ロボット側MCPクライアント、集中型MCPサーバ（統制とPetalsクライアントを兼ねる）、Petalsによる協調推論バックエンド（近年のCUDAでビルドできない不具合を著者らが修正）。MCPサーバ自体は重みを持たず、生成要求をPetalsへ転送する。論文中に本枠組み自体の公式コードURLの記載は確認できなかった。
 last_checked: 2026-12-07
 worker_id: muse
 worker_run_key: muse-20261207-cont2-K
-worker_completed_at: "2026-12-07T17:30:00+09:00"
+worker_completed_at: '2026-12-07T17:30:00+09:00'
 reference_main_sha: a52503236fdb37196094a0b91768fea687afc89a
+implementation_status: official-code-not-confirmed
 ---
 
 # Enabling Large Model Inference in Dynamic and Heterogeneous Mobile Robots by Incorporating Collaborative Inference and Model Context Protocol

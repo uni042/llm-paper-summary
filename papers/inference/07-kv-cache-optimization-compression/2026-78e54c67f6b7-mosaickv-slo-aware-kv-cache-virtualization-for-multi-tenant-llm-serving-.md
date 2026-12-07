@@ -1,51 +1,80 @@
 ---
-canonical_id: "DOI:10.1145/3815789.3827960"
-doi: "10.1145/3815789.3827960"
+canonical_id: DOI:10.1145/3815789.3827960
+doi: 10.1145/3815789.3827960
 openreview_id: null
 last_audited: null
 audit_version: 0
 quality_self_review_passed: true
-quality_self_review_version: "2026-10-07-v1"
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 4750
 quality_method_chars: 1492
 quality_evaluation_chars: 960
 quality_limitation_chars: 284
-storage_targets: ["papers/inference/99-other-inference-systems"]
-bottlenecks: ["マルチテナント環境ではKVキャッシュがHBMを超過加入し、ドライバ管理の反応的なページングがp99 TTFTの急騰を招いてSLOを破ること", "既存エンジンはKVをHBM常駐前提で最適化しており、テナント間でのメモリ配分と転送タイミングをSLOと結びつけて制御する仕組みがないこと", "ホストへのオフロードを行う既存方式は転送をブロッキングな罰として扱い、層ごとのアクセスの規則性を使った計画的な重ね合わせをしないこと"]
-hardware_details: "8基のNVIDIA H100 SXM 80GB（NVLink 4.0、NVSwitch）、デュアルAMD EPYC 9654、ホストメモリ1TB DDR5-4800。CUDA 12.4、PyTorch 2.4.0、vLLM 0.6.2を拡張（Python約3,200行、CUDA C++約800行）"
-quality_effect: "モデルの変更や精度のトレードオフなしに、SLO条件下のグッドプットを1.93〜2.31倍へ改善し、ピークHBM KVフットプリントを38%削減。対話テナントのp99 TTFTはバースト時も378〜386ミリ秒でSLO内に収まる"
-evidence_locations: ["abstract", "Section 3", "Section 4.1", "Section 4.2", "Section 5.1", "Section 5.2", "Section 6.1", "Section 6.2", "Section 7", "Table 1", "Table 4", "Table 5", "Table 6", "Figure 2", "Figure 6", "Figure 9"]
+storage_targets:
+- papers/inference/99-other-inference-systems
+bottlenecks:
+- マルチテナント環境ではKVキャッシュがHBMを超過加入し、ドライバ管理の反応的なページングがp99 TTFTの急騰を招いてSLOを破ること
+- 既存エンジンはKVをHBM常駐前提で最適化しており、テナント間でのメモリ配分と転送タイミングをSLOと結びつけて制御する仕組みがないこと
+- ホストへのオフロードを行う既存方式は転送をブロッキングな罰として扱い、層ごとのアクセスの規則性を使った計画的な重ね合わせをしないこと
+hardware_details: 8基のNVIDIA H100 SXM 80GB（NVLink 4.0、NVSwitch）、デュアルAMD EPYC 9654、ホストメモリ1TB DDR5-4800。CUDA 12.4、PyTorch 2.4.0、vLLM 0.6.2を拡張（Python約3,200行、CUDA C++約800行）
+quality_effect: モデルの変更や精度のトレードオフなしに、SLO条件下のグッドプットを1.93〜2.31倍へ改善し、ピークHBM KVフットプリントを38%削減。対話テナントのp99 TTFTはバースト時も378〜386ミリ秒でSLO内に収まる
+evidence_locations:
+- abstract
+- Section 3
+- Section 4.1
+- Section 4.2
+- Section 5.1
+- Section 5.2
+- Section 6.1
+- Section 6.2
+- Section 7
+- Table 1
+- Table 4
+- Table 5
+- Table 6
+- Figure 2
+- Figure 6
+- Figure 9
 references:
-  - canonical_id: arXiv:2311.18677
-  - canonical_id: arXiv:2303.06865
-  - canonical_id: arXiv:2312.12456
+- canonical_id: arXiv:2311.18677
+- canonical_id: arXiv:2303.06865
+- canonical_id: arXiv:2312.12456
 references_checked_at: 2026-12-07
 references_source: primary-reference-section
 references_total: 44
-title: "MosaicKV: SLO-Aware KV-Cache Virtualization for Multi-Tenant LLM Serving in the Cloud"
-summary: "クラウドのマルチテナントLLMサービングでは、KVキャッシュがHBMを超過加入し、ドライバの反応的なページングがp99 TTFTを急騰させてSLOを破る。本論文はKVキャッシュを仮想化し、スケジュール可能で移行可能な資源として扱うMosaicKVを提案する。仮想ページ単位でHBM、ホストDRAM、DMAステージングの配置を明示的に管理し、テナントごとのSLOまでの余裕（スラック）を推定するスケジューラが、デコードのマイクロバッチ構成とテナントごとのHBM予算とプリフェッチ窓を5ミリ秒ごとに共同で決める。デコードの層ごとのアクセス規則性を利用し、次の層のページを計算中に先読みすることで、オフロードを反応的なページングから計画的なパイプラインへ変える。8基のH100で64テナントを処理する評価では、SLO条件下のグッドプットが1.93〜2.31倍、ピークHBM KVフットプリントは38%削減され、フラッシュクラウド時も対話テナントのp99 TTFTは378〜386ミリ秒でSLO内に収まった。"
-list_summary: "KVキャッシュを仮想化し、SLOスラックに基づくスケジューリングと層先行プリフェッチでHBMとDRAMの配置を計画的に制御するマルチテナント向けサービング層。64テナントでSLO条件下グッドプット1.93〜2.31倍、HBM使用量38%削減。"
+title: 'MosaicKV: SLO-Aware KV-Cache Virtualization for Multi-Tenant LLM Serving in the Cloud'
+summary: クラウドのマルチテナントLLMサービングでは、KVキャッシュがHBMを超過加入し、ドライバの反応的なページングがp99 TTFTを急騰させてSLOを破る。本論文はKVキャッシュを仮想化し、スケジュール可能で移行可能な資源として扱うMosaicKVを提案する。仮想ページ単位でHBM、ホストDRAM、DMAステージングの配置を明示的に管理し、テナントごとのSLOまでの余裕（スラック）を推定するスケジューラが、デコードのマイクロバッチ構成とテナントごとのHBM予算とプリフェッチ窓を5ミリ秒ごとに共同で決める。デコードの層ごとのアクセス規則性を利用し、次の層のページを計算中に先読みすることで、オフロードを反応的なページングから計画的なパイプラインへ変える。8基のH100で64テナントを処理する評価では、SLO条件下のグッドプットが1.93〜2.31倍、ピークHBM KVフットプリントは38%削減され、フラッシュクラウド時も対話テナントのp99 TTFTは378〜386ミリ秒でSLO内に収まった。
+list_summary: KVキャッシュを仮想化し、SLOスラックに基づくスケジューリングと層先行プリフェッチでHBMとDRAMの配置を計画的に制御するマルチテナント向けサービング層。64テナントでSLO条件下グッドプット1.93〜2.31倍、HBM使用量38%削減。
 authors:
-  - "Rui Li"
-  - "Shuang Cao"
-authors_affiliations: "一次資料の著者所属は本稿確認範囲では取得できなかったため未記載"
+- Rui Li
+- Shuang Cao
+authors_affiliations: 一次資料の著者所属は本稿確認範囲では取得できなかったため未記載
 published: 2026-11-18
-publication: "Proceedings of the 2026 ACM Symposium on Cloud Computing (SoCC '26), pp. 198-211"
-publication_type: "conference"
-publication_status: "Published"
-lineage: "papers/inference/99-other-inference-systems"
-topics: ["KVキャッシュ", "仮想化", "マルチテナント", "SLO", "オフロード", "LLMサービング"]
-importance: "KVキャッシュの仮想化をGPUメモリ内部のページング（PagedAttention）からメモリ階層をまたぐ配置制御へ拡張し、テナントごとのSLOスラックをメモリ予算の配分原理にした点が新しい。バースト時のテール安定性を、アドミッション制御ではなく計画的プリフェッチで得る設計は、共有GPUフリートの運用に直接使える知見である。"
-hardware_evaluation: "実機測定。8基H100の単一サーバで3モデル・64テナント・1週間の本番トレース再生（各条件5回、各120分）により、グッドプット、p99遅延、HBM使用量を測定。"
-source: "https://doi.org/10.1145/3815789.3827960"
-sources: ["https://doi.org/10.1145/3815789.3827960", "https://acm-stag.literatumonline.com/doi/10.1145/3815789.3827960"]
+publication: Proceedings of the 2026 ACM Symposium on Cloud Computing (SoCC '26), pp. 198-211
+publication_type: conference
+publication_status: Published
+lineage: papers/inference/99-other-inference-systems
+topics:
+- KVキャッシュ
+- 仮想化
+- マルチテナント
+- SLO
+- オフロード
+- LLMサービング
+importance: KVキャッシュの仮想化をGPUメモリ内部のページング（PagedAttention）からメモリ階層をまたぐ配置制御へ拡張し、テナントごとのSLOスラックをメモリ予算の配分原理にした点が新しい。バースト時のテール安定性を、アドミッション制御ではなく計画的プリフェッチで得る設計は、共有GPUフリートの運用に直接使える知見である。
+hardware_evaluation: 実機測定。8基H100の単一サーバで3モデル・64テナント・1週間の本番トレース再生（各条件5回、各120分）により、グッドプット、p99遅延、HBM使用量を測定。
+source: https://doi.org/10.1145/3815789.3827960
+sources:
+- https://doi.org/10.1145/3815789.3827960
+- https://acm-stag.literatumonline.com/doi/10.1145/3815789.3827960
 code: null
-implementation: "vLLM 0.6.2への拡張として実装（Python約3,200行、CUDA C++約800行）。評価スクリプトとトレース要約は著者への請求で入手可能とされ、一般公開リポジトリは確認できなかったためcodeはnullとした。"
+implementation: vLLM 0.6.2への拡張として実装（Python約3,200行、CUDA C++約800行）。評価スクリプトとトレース要約は著者への請求で入手可能とされ、一般公開リポジトリは確認できなかったためcodeはnullとした。
 last_checked: 2026-12-07
 worker_id: muse
 worker_run_key: muse-20261207-cont2-J
-worker_completed_at: "2026-12-07T17:06:00+09:00"
+worker_completed_at: '2026-12-07T17:06:00+09:00'
 reference_main_sha: a52503236fdb37196094a0b91768fea687afc89a
+implementation_status: official-code-not-confirmed
 ---
 
 # MosaicKV: SLO-Aware KV-Cache Virtualization for Multi-Tenant LLM Serving in the Cloud
