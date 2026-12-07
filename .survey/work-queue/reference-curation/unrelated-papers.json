@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-12-07T12:46:14+00:00",
-  "record_count": 26844,
+  "updated_at": "2026-12-07T17:34:29+00:00",
+  "record_count": 26864,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -413616,9 +413616,9 @@
         "id:arXiv:2612.05507",
         "url:https://arxiv.org/abs/2612.05507"
       ],
-      "reason": "VAI-1.3: Nemotron 3 Super 120B-A12Bをベースに80Bトークンの継続事前学習・SFT・RLVR・OPDで構築したベトナム語ソブリンLLM。MTPヘッド再較正の言及はあるが主貢献は低資源言語適応と事後学習パイプライン。",
+      "reason": "Regional sovereign Vietnamese LLM post-training pipeline built on Nemotron 3 Super 120B-A12B; language adaptation model report rather than inference/training systems research.",
       "first_checked_at": "2026-12-04T17:34:04+00:00",
-      "last_checked_at": "2026-12-06T17:34:11+00:00",
+      "last_checked_at": "2026-12-07T17:34:27+00:00",
       "linked_from": [],
       "title": "VAI-1.3: Sovereign Vietnamese LLMs through Frontier-Scale Post-Training"
     },
@@ -414226,9 +414226,9 @@
         "id:arXiv:2612.05210",
         "url:https://arxiv.org/abs/2612.05210"
       ],
-      "reason": "SpecWAM: ロボット操作向けWorld Action Modelの10ステップ行動チャンク拡散生成を3.3M LoRAドラフトとteacher並列補正で高速化する手法であり、ロボティクス行動拡散モデルが対象でLLM推論システムではない。",
+      "reason": "Draft-and-correct action-chunk denoising for robotics world action models on RoboTwin 2.0; embodied robotics control outside LLM inference/training systems.",
       "first_checked_at": "2026-12-06T17:34:11+00:00",
-      "last_checked_at": "2026-12-06T17:34:11+00:00",
+      "last_checked_at": "2026-12-07T17:34:26+00:00",
       "linked_from": [],
       "title": "SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding"
     },
@@ -414240,9 +414240,9 @@
         "id:arXiv:2612.05158",
         "url:https://arxiv.org/abs/2612.05158"
       ],
-      "reason": "SemCurve: HunyuanVideo/Wan2.2等の動画拡散モデル向けにRoPE後クエリ・キーを1次元意味曲線に並べてページ化スパース注意を高速化する手法であり、動画拡散生成が対象でLLM推論ではない。",
+      "reason": "SemCurve orders post-RoPE queries/keys along 1D semantic curves for paged sparse attention in 720p video diffusion (HunyuanVideo/Wan2.2); video generation rather than LLM systems.",
       "first_checked_at": "2026-12-06T17:34:11+00:00",
-      "last_checked_at": "2026-12-06T17:34:11+00:00",
+      "last_checked_at": "2026-12-07T17:34:26+00:00",
       "linked_from": [],
       "title": "Semantic Token Ordering for Faithful Video Diffusion Acceleration"
     },
@@ -414729,6 +414729,325 @@
         "worker-worklist research_audit (pool-remaining idx 246)"
       ],
       "title": "Gecko: Fast Private Inference via Secure Public Encoder Offloading"
+    },
+    "arXiv:2612.05260": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.05260",
+      "identity_tokens": [
+        "arXiv:2612.05260",
+        "id:arXiv:2612.05260",
+        "url:https://arxiv.org/abs/2612.05260"
+      ],
+      "reason": "Materialized views and query rewriter (SemMV) to avoid redundant LLM predicate calls in relational semantic queries; database query optimization rather than LLM runtime systems.",
+      "first_checked_at": "2026-12-07T17:34:26+00:00",
+      "last_checked_at": "2026-12-07T17:34:26+00:00",
+      "linked_from": [],
+      "title": "SemMV: Materialized Views for Semantic Query Processing over Evolving Data"
+    },
+    "arXiv:2603.24422": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.24422",
+      "identity_tokens": [
+        "arXiv:2603.24422",
+        "id:arXiv:2603.24422",
+        "url:https://arxiv.org/abs/2603.24422"
+      ],
+      "reason": "OneSearch-V2 industrial e-commerce generative search and retrieval framework optimizing user CTR and order volume; commercial search application outside LLM systems.",
+      "first_checked_at": "2026-12-07T17:34:26+00:00",
+      "last_checked_at": "2026-12-07T17:34:26+00:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2025-2507.00715-earn-efficient-inference-acceleration-for-llm-based-generative-recommend.md",
+        "papers/inference/99-other-inference-systems/2025-2502.21074-codi-compressing-chain-of-thought-into-continuous-space-via-self-distill.md"
+      ],
+      "title": "OneSearch-V2: The Latent Reasoning Enhanced Self-distillation Generative Search Framework"
+    },
+    "arXiv:2602.21189": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.21189",
+      "identity_tokens": [
+        "arXiv:2602.21189",
+        "id:arXiv:2602.21189",
+        "url:https://arxiv.org/abs/2602.21189"
+      ],
+      "reason": "Analyzes gradient conflict and prompt interference between Pass@k and Pass@1 optimization in RL post-training; RL loss behavior study without training/inference system mechanisms.",
+      "first_checked_at": "2026-12-07T17:34:26+00:00",
+      "last_checked_at": "2026-12-07T17:34:26+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2203.07814-competition-level-code-generation-with-alphacode.md"
+      ],
+      "title": "Prompt Interference in LLM Post-Training: Why Pass@k Optimization Can Degrade Pass@1"
+    },
+    "arXiv:2603.09232": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.09232",
+      "identity_tokens": [
+        "arXiv:2603.09232",
+        "id:arXiv:2603.09232",
+        "url:https://arxiv.org/abs/2603.09232"
+      ],
+      "reason": "Evaluates how contrastive decoding reduces audio-ignorance errors in Large Audio Language Models; audio modality hallucination analysis outside LLM systems.",
+      "first_checked_at": "2026-12-07T17:34:26+00:00",
+      "last_checked_at": "2026-12-07T17:34:26+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2503.20215-qwen2-5-omni-technical-report.md"
+      ],
+      "title": "How Contrastive Decoding Enhances Large Audio Language Models?"
+    },
+    "arXiv:2601.17376": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.17376",
+      "identity_tokens": [
+        "arXiv:2601.17376",
+        "id:arXiv:2601.17376",
+        "url:https://arxiv.org/abs/2601.17376"
+      ],
+      "reason": "Perturbation-based diversified sampling scaling for Time Series Foundation Models; time-series forecasting domain outside LLM systems.",
+      "first_checked_at": "2026-12-07T17:34:26+00:00",
+      "last_checked_at": "2026-12-07T17:34:26+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2410.20290-fast-best-of-n-decoding-via-speculative-rejection.md"
+      ],
+      "title": "Diversified Scaling Inference in Time Series Foundation Models"
+    },
+    "arXiv:2605.24941": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.24941",
+      "identity_tokens": [
+        "arXiv:2605.24941",
+        "id:arXiv:2605.24941",
+        "url:https://arxiv.org/abs/2605.24941"
+      ],
+      "reason": "MEMDRIFT benchmarks memory-induced tool-call parameter drift across MCP servers; agent alignment/security study rather than inference or runtime efficiency.",
+      "first_checked_at": "2026-12-07T17:34:26+00:00",
+      "last_checked_at": "2026-12-07T17:34:26+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2026-2601.02553-simplemem-efficient-lifelong-memory-for-llm-agents.md"
+      ],
+      "title": "Memory-Induced Tool-Drift in LLM Agents"
+    },
+    "arXiv:2612.07278": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.07278",
+      "identity_tokens": [
+        "arXiv:2612.07278",
+        "id:arXiv:2612.07278",
+        "url:https://arxiv.org/abs/2612.07278"
+      ],
+      "reason": "Convergence-aware visual token routing for LiDAR-guided 3D driving scene reconstruction with Diffusion Transformers; autonomous-driving vision application outside LLM systems.",
+      "first_checked_at": "2026-12-07T17:34:27+00:00",
+      "last_checked_at": "2026-12-07T17:34:27+00:00",
+      "linked_from": [],
+      "title": "SwiftCrafter: Convergence-Aware Token Routing for Efficient LiDAR-Guided Driving Scene Reconstruction"
+    },
+    "arXiv:2612.07400": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.07400",
+      "identity_tokens": [
+        "arXiv:2612.07400",
+        "id:arXiv:2612.07400",
+        "url:https://arxiv.org/abs/2612.07400"
+      ],
+      "reason": "Evolutionary optimization of prompt instructions and few-shot demonstrations for tabular classification; application-level prompting outside LLM inference/training systems.",
+      "first_checked_at": "2026-12-07T17:34:27+00:00",
+      "last_checked_at": "2026-12-07T17:34:27+00:00",
+      "linked_from": [],
+      "title": "Evolutionary In-Context Learning for Classification with Large Language Models"
+    },
+    "arXiv:2601.18217": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.18217",
+      "identity_tokens": [
+        "arXiv:2601.18217",
+        "id:arXiv:2601.18217",
+        "url:https://arxiv.org/abs/2601.18217"
+      ],
+      "reason": "Studies how environment state richness and planning complexity affect cross-domain generalization in agent RL post-training; RL generalization study outside systems.",
+      "first_checked_at": "2026-12-07T17:34:28+00:00",
+      "last_checked_at": "2026-12-07T17:34:28+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md"
+      ],
+      "title": "Paying Less Generalization Tax: A Cross-Domain Generalization Study of RL Training for LLM Agents"
+    },
+    "arXiv:2604.15809": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.15809",
+      "identity_tokens": [
+        "arXiv:2604.15809",
+        "id:arXiv:2604.15809",
+        "url:https://arxiv.org/abs/2604.15809"
+      ],
+      "reason": "Modulates text-to-visual token attention flow during VLM decoding to reduce object hallucination and improve VQA accuracy; perceptual accuracy method without efficiency gains.",
+      "first_checked_at": "2026-12-07T17:34:28+00:00",
+      "last_checked_at": "2026-12-07T17:34:28+00:00",
+      "linked_from": [
+        "papers/inference/04-conditional-computation/2025-2503.13108-lifting-the-veil-on-visual-information-flow-in-mllms-unlocking-pathways-.md",
+        "papers/inference/99-other-inference-systems/2024-2403.06764-an-image-is-worth-1-2-tokens-after-layer-2-plug-and-play-inference-accel.md"
+      ],
+      "title": "Aligning What Vision-Language Models See and Perceive with Adaptive Information Flow"
+    },
+    "arXiv:2604.16359": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.16359",
+      "identity_tokens": [
+        "arXiv:2604.16359",
+        "id:arXiv:2604.16359",
+        "url:https://arxiv.org/abs/2604.16359"
+      ],
+      "reason": "LLM4Log systematic literature review of 145 papers on LLM-based software log parsing and AIOps; downstream software engineering survey outside LLM systems.",
+      "first_checked_at": "2026-12-07T17:34:28+00:00",
+      "last_checked_at": "2026-12-07T17:34:28+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2507.08523-inferlog-accelerating-llm-inference-for-online-log-parsing-via-icl-orien.md",
+        "papers/inference/99-other-inference-systems/2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md"
+      ],
+      "title": "LLM4Log: A Systematic Review of Large Language Model-based Log Analysis"
+    },
+    "arXiv:2601.04110": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.04110",
+      "identity_tokens": [
+        "arXiv:2601.04110",
+        "id:arXiv:2601.04110",
+        "url:https://arxiv.org/abs/2601.04110"
+      ],
+      "reason": "CausalMixFT uses Structural Causal Models for synthetic data augmentation in tabular foundation model fine-tuning; tabular ML outside LLM systems.",
+      "first_checked_at": "2026-12-07T17:34:28+00:00",
+      "last_checked_at": "2026-12-07T17:34:28+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+      ],
+      "title": "Causal Data Augmentation for Robust Fine-Tuning of Tabular Foundation Models"
+    },
+    "arXiv:2602.10346": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.10346",
+      "identity_tokens": [
+        "arXiv:2602.10346",
+        "id:arXiv:2602.10346",
+        "url:https://arxiv.org/abs/2602.10346"
+      ],
+      "reason": "Top-W Wasserstein-regularized token truncation rule balancing probability mass and entropy for open-ended text quality; decoding sampler heuristic without system efficiency focus.",
+      "first_checked_at": "2026-12-07T17:34:28+00:00",
+      "last_checked_at": "2026-12-07T17:34:28+00:00",
+      "linked_from": [
+        "papers/inference/05-speculative-decoding-moe/2022-2211.17192-speculative-decoding.md"
+      ],
+      "title": "Geometry-Aware Decoding with Wasserstein-Regularized Truncation and Mass Penalties for Large Language Models"
+    },
+    "arXiv:2605.29960": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.29960",
+      "identity_tokens": [
+        "arXiv:2605.29960",
+        "id:arXiv:2605.29960",
+        "url:https://arxiv.org/abs/2605.29960"
+      ],
+      "reason": "MemPoison backdoor attack bypassing selective memory pipelines in LLM agents; adversarial security attack outside inference/training system design.",
+      "first_checked_at": "2026-12-07T17:34:28+00:00",
+      "last_checked_at": "2026-12-07T17:34:28+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "title": "MemPoison: Bypassing Selective Memory Mechanisms to Plant Backdoors in LLM Agents"
+    },
+    "arXiv:2610.17540": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.17540",
+      "identity_tokens": [
+        "arXiv:2610.17540",
+        "id:arXiv:2610.17540",
+        "url:https://arxiv.org/abs/2610.17540"
+      ],
+      "reason": "TacitVLA decouples reasoning generation from action-expert conditioning in robotics Vision-Language-Action models; embodied manipulation/driving outside LLM systems.",
+      "first_checked_at": "2026-12-07T17:34:28+00:00",
+      "last_checked_at": "2026-12-07T17:34:28+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2506.07639-fast-ecot-efficient-embodied-chain-of-thought-via-thoughts-reuse.md",
+        "papers/inference/99-other-inference-systems/2026-2601.09708-fast-thinkact-efficient-vision-language-action-reasoning-via-verbalizabl.md"
+      ],
+      "title": "TacitVLA: Reasoning Vision-Language-Action Models Without Reasoning Latency"
+    },
+    "arXiv:2604.03616": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.03616",
+      "identity_tokens": [
+        "arXiv:2604.03616",
+        "id:arXiv:2604.03616",
+        "url:https://arxiv.org/abs/2604.03616"
+      ],
+      "reason": "Diagnoses accuracy degradation from JSON/XML structured output prompts and proposes two-pass reformatting; prompting/output-format study outside inference systems.",
+      "first_checked_at": "2026-12-07T17:34:28+00:00",
+      "last_checked_at": "2026-12-07T17:34:28+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2307.09702-efficient-guided-generation-for-large-language-models.md",
+        "papers/inference/99-other-inference-systems/2025-2504.13139-syntactic-and-semantic-control-of-large-language-models-via-sequential-m.md"
+      ],
+      "title": "The Format Tax"
+    },
+    "arXiv:2601.07320": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.07320",
+      "identity_tokens": [
+        "arXiv:2601.07320",
+        "id:arXiv:2601.07320",
+        "url:https://arxiv.org/abs/2601.07320"
+      ],
+      "reason": "Segmental Advantage Estimation replaces token-level GAE with segment-boundary advantage estimation for PPO on RLVR tasks; RL credit assignment without system efficiency focus.",
+      "first_checked_at": "2026-12-07T17:34:28+00:00",
+      "last_checked_at": "2026-12-07T17:34:28+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2203.07814-competition-level-code-generation-with-alphacode.md"
+      ],
+      "title": "Segmental Advantage Estimation: Enhancing PPO for Long-Context LLM Training"
+    },
+    "arXiv:2604.16557": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.16557",
+      "identity_tokens": [
+        "arXiv:2604.16557",
+        "id:arXiv:2604.16557",
+        "url:https://arxiv.org/abs/2604.16557"
+      ],
+      "reason": "S-GRPO injects ground-truth trajectories into failed RL groups for LVLM post-training; multimodal RL alignment method outside systems research.",
+      "first_checked_at": "2026-12-07T17:34:28+00:00",
+      "last_checked_at": "2026-12-07T17:34:28+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2508.18265-internvl3-5-advancing-open-source-multimodal-models-in-versatility-reaso.md"
+      ],
+      "title": "S-GRPO: Unified Post-Training for Large Vision-Language Models"
+    },
+    "arXiv:2606.05885": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.05885",
+      "identity_tokens": [
+        "arXiv:2606.05885",
+        "id:arXiv:2606.05885",
+        "url:https://arxiv.org/abs/2606.05885"
+      ],
+      "reason": "ECPO calibrates step-level credit variance for long-horizon agent RL on ALFWorld and WebShop; RL advantage estimation algorithm outside LLM systems.",
+      "first_checked_at": "2026-12-07T17:34:28+00:00",
+      "last_checked_at": "2026-12-07T17:34:28+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "title": "When Denser Credit Is Not Enough: Evidence-Calibrated Policy Optimization for Long-Horizon LLM Agent Training"
+    },
+    "arXiv:2601.05741": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.05741",
+      "identity_tokens": [
+        "arXiv:2601.05741",
+        "id:arXiv:2601.05741",
+        "url:https://arxiv.org/abs/2601.05741"
+      ],
+      "reason": "ViTNT-FIQA training-free face image quality assessment using intermediate ViT patch embedding stability; computer vision biometrics outside LLM systems.",
+      "first_checked_at": "2026-12-07T17:34:28+00:00",
+      "last_checked_at": "2026-12-07T17:34:28+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-3c0f54f14532-berxit-early-exiting-for-bert-with-better-fine-tuning-and-extension-to-r.md"
+      ],
+      "title": "ViTNT-FIQA: Training-Free Face Image Quality Assessment With Vision Transformers"
     }
   }
 }

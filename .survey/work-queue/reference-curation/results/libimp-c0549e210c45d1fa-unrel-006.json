@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c0549e210c45d1fa-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2604.16359",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2604.16359",
+    "identity_tokens": [
+      "arXiv:2604.16359",
+      "id:arXiv:2604.16359",
+      "url:https://arxiv.org/abs/2604.16359"
+    ],
+    "reason": "LLM4Log systematic literature review of 145 papers on LLM-based software log parsing and AIOps; downstream software engineering survey outside LLM systems.",
+    "first_checked_at": "2026-12-07T17:34:28+00:00",
+    "last_checked_at": "2026-12-07T17:34:28+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2507.08523-inferlog-accelerating-llm-inference-for-online-log-parsing-via-icl-orien.md",
+      "papers/inference/99-other-inference-systems/2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md"
+    ],
+    "title": "LLM4Log: A Systematic Review of Large Language Model-based Log Analysis"
+  },
+  "processed_at": "2026-12-07T17:34:28+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c0549e210c45",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

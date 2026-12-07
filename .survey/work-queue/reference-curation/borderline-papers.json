@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-07T12:46:14+00:00",
-  "record_count": 13209,
+  "updated_at": "2026-12-07T17:34:29+00:00",
+  "record_count": 13219,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -211236,21 +211236,6 @@
       "borderline_recheck_count": 0,
       "title": "Natural Compression for Distributed Deep Learning"
     },
-    "arXiv:2612.05260": {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2612.05260",
-      "identity_tokens": [
-        "arXiv:2612.05260",
-        "id:arXiv:2612.05260",
-        "url:https://arxiv.org/abs/2612.05260"
-      ],
-      "reason": "SemMV: 変化するデータ上のLLM意味クエリに対しマテリアライズドビューで過去判定結果を再利用しLLM呼出しを削減するデータベース最適化システム。LLM推論エンジン内部ではなくDBクエリ計画層のコスト削減。",
-      "first_checked_at": "2026-12-04T17:34:04+00:00",
-      "last_checked_at": "2026-12-06T17:34:11+00:00",
-      "linked_from": [],
-      "borderline_recheck_count": 0,
-      "title": "SemMV: Materialized Views for Semantic Query Processing over Evolving Data"
-    },
     "arXiv:2612.04985": {
       "classification": "borderline",
       "canonical_id": "arXiv:2612.04985",
@@ -214264,6 +214249,192 @@
       ],
       "borderline_recheck_count": 0,
       "title": "BitNet v2: Low-Bit and Sparsified Activations for 1-Bit Large Language Models"
+    },
+    "arXiv:2606.05315": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.05315",
+      "identity_tokens": [
+        "arXiv:2606.05315",
+        "id:arXiv:2606.05315",
+        "url:https://arxiv.org/abs/2606.05315"
+      ],
+      "reason": "LoRi distills implicit chain-of-thought hidden-state trajectories in a shared low-rank subspace; touches compact latent reasoning without reporting inference latency or memory savings.",
+      "first_checked_at": "2026-12-07T17:34:25+00:00",
+      "last_checked_at": "2026-12-07T17:34:25+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2502.21074-codi-compressing-chain-of-thought-into-continuous-space-via-self-distill.md",
+        "papers/inference/99-other-inference-systems/2025-2506.18582-parallel-continuous-chain-of-thought-with-jacobi-iteration.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LoRi: Low-Rank Distillation for Implicit Reasoning"
+    },
+    "arXiv:2602.03615": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.03615",
+      "identity_tokens": [
+        "arXiv:2602.03615",
+        "id:arXiv:2602.03615",
+        "url:https://arxiv.org/abs/2602.03615"
+      ],
+      "reason": "KTV performs two-stage keyframe clustering and visual token pruning for training-free long-video VLMs; multimodal token reduction scoped to VideoQA rather than general LLM runtime.",
+      "first_checked_at": "2026-12-07T17:34:26+00:00",
+      "last_checked_at": "2026-12-07T17:34:26+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2410.04417-sparsevlm-visual-token-sparsification-for-efficient-vision-language-mode.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "KTV: Keyframes and Key Tokens Selection for Efficient Training-Free Video LLMs"
+    },
+    "arXiv:2612.07418": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.07418",
+      "identity_tokens": [
+        "arXiv:2612.07418",
+        "id:arXiv:2612.07418",
+        "url:https://arxiv.org/abs/2612.07418"
+      ],
+      "reason": "Trains a prefill KV importance predictor with localization-focused teacher supervision for GUI-agent VLMs; KV compression mechanism is relevant but scoped to GUI grounding.",
+      "first_checked_at": "2026-12-07T17:34:27+00:00",
+      "last_checked_at": "2026-12-07T17:34:27+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "PACE: Predicting Action-Critical Evidence for KV Cache Compression in GUI Agents"
+    },
+    "arXiv:2612.06975": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.06975",
+      "identity_tokens": [
+        "arXiv:2612.06975",
+        "id:arXiv:2612.06975",
+        "url:https://arxiv.org/abs/2612.06975"
+      ],
+      "reason": "Demonstrates divergence between KV eviction and quantization importance rankings in VLN agents via OpKV; focused on vision-language navigation despite generalizable KV compression insight.",
+      "first_checked_at": "2026-12-07T17:34:27+00:00",
+      "last_checked_at": "2026-12-07T17:34:27+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "How Far Can We Compress? On the Limits of KV Caching for Vision-and-Language Navigation"
+    },
+    "arXiv:2612.06572": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.06572",
+      "identity_tokens": [
+        "arXiv:2612.06572",
+        "id:arXiv:2612.06572",
+        "url:https://arxiv.org/abs/2612.06572"
+      ],
+      "reason": "Introduces Pair-Decoupled RoPE for VLM spatial grounding alongside a fused single-pass Triton attention kernel; primarily positional encoding rather than an inference system.",
+      "first_checked_at": "2026-12-07T17:34:27+00:00",
+      "last_checked_at": "2026-12-07T17:34:27+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Pair-Decoupled Rotary Position Embeddings: Resolving Cross-Image Phase Collisions and 2D Collapse in Vision-Language Models"
+    },
+    "arXiv:2601.03320": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.03320",
+      "identity_tokens": [
+        "arXiv:2601.03320",
+        "id:arXiv:2601.03320",
+        "url:https://arxiv.org/abs/2601.03320"
+      ],
+      "reason": "R^2VPO replaces PPO/GRPO ratio clipping with ratio-variance regularization and off-policy reuse to halve rollout counts; primarily RL policy optimization with secondary rollout savings.",
+      "first_checked_at": "2026-12-07T17:34:28+00:00",
+      "last_checked_at": "2026-12-07T17:34:28+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Ratio-Variance Regularized Policy Optimization for Efficient LLM Fine-tuning"
+    },
+    "arXiv:2605.11169": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.11169",
+      "identity_tokens": [
+        "arXiv:2605.11169",
+        "id:arXiv:2605.11169",
+        "url:https://arxiv.org/abs/2605.11169"
+      ],
+      "reason": "OLIVIA places an online contextual linear bandit over frozen hidden states for ReAct agent action adaptation to cut wasted tool calls; borderline agent algorithm vs serving runtime.",
+      "first_checked_at": "2026-12-07T17:34:28+00:00",
+      "last_checked_at": "2026-12-07T17:34:28+00:00",
+      "linked_from": [
+        "papers/inference/05-speculative-decoding-moe/2024-2409.10644-improving-multi-candidate-speculative-decoding.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "OLIVIA: Online Learning via Inference-time Action Adaptation for Decision Making in LLM ReAct Agents"
+    },
+    "arXiv:2604.16453": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.16453",
+      "identity_tokens": [
+        "arXiv:2604.16453",
+        "id:arXiv:2604.16453",
+        "url:https://arxiv.org/abs/2604.16453"
+      ],
+      "reason": "Training-free Sequential Monte Carlo reward-guided decoding for code and math; test-time probabilistic sampling algorithm without systems-level throughput or memory optimization.",
+      "first_checked_at": "2026-12-07T17:34:28+00:00",
+      "last_checked_at": "2026-12-07T17:34:28+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md",
+        "papers/inference/99-other-inference-systems/2025-2504.13139-syntactic-and-semantic-control-of-large-language-models-via-sequential-m.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Sampling for Quality: Training-Free Reward-Guided LLM Decoding via Sequential Monte Carlo"
+    },
+    "arXiv:2601.20861": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.20861",
+      "identity_tokens": [
+        "arXiv:2601.20861",
+        "id:arXiv:2601.20861",
+        "url:https://arxiv.org/abs/2601.20861"
+      ],
+      "reason": "Measures catastrophic forgetting and dense L2 update norms in memory-efficient Evolutionary Strategies vs GRPO; relevant to gradient-free fine-tuning trade-offs without new system design.",
+      "first_checked_at": "2026-12-07T17:34:28+00:00",
+      "last_checked_at": "2026-12-07T17:34:28+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md",
+        "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Evolutionary Strategies lead to Catastrophic Forgetting in LLMs"
+    },
+    "arXiv:2601.19847": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.19847",
+      "identity_tokens": [
+        "arXiv:2601.19847",
+        "id:arXiv:2601.19847",
+        "url:https://arxiv.org/abs/2601.19847"
+      ],
+      "reason": "AdaRAS applies test-time activation steering to reasoning-critical neurons to raise AIME accuracy without extra sampling; inference-time intervention focused on accuracy rather than latency/memory.",
+      "first_checked_at": "2026-12-07T17:34:28+00:00",
+      "last_checked_at": "2026-12-07T17:34:28+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Identifying and Transferring Reasoning-Critical Neurons: Improving LLM Inference Reliability via Activation Steering"
+    },
+    "arXiv:2604.14669": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.14669",
+      "identity_tokens": [
+        "arXiv:2604.14669",
+        "id:arXiv:2604.14669",
+        "url:https://arxiv.org/abs/2604.14669"
+      ],
+      "reason": "Derives Hessian-spectrum mean-square stability bounds and edge-of-stability behavior for zeroth-order optimizers (ZO-GD/ZO-Adam); theoretical complement to memory-efficient ZO fine-tuning.",
+      "first_checked_at": "2026-12-07T17:34:28+00:00",
+      "last_checked_at": "2026-12-07T17:34:28+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md",
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md",
+        "papers/inference/99-other-inference-systems/2024-2406.16793-adam-mini-use-fewer-learning-rates-to-gain-more.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Zeroth-Order Optimization at the Edge of Stability"
     }
   }
 }
