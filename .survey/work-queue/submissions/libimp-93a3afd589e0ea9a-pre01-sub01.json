@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Phase-Aware Orchestration for Generative AI Serving at the Wireless Edge",
+      "source_url": "https://arxiv.org/abs/2612.06571",
+      "year": 2026,
+      "published": "2026-12-03",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Interactive generative artificial intelligence at the wireless edge must simultaneously control time to first token (TTFT), time per output token (TPOT), finite key-value (KV) cache, heterogeneous compute, and user mobility. Treating requests as indivisible jobs obscures a central conflict: long prefills delay active decodes, whereas strict decode priority can starve new sessions. We present phase-aware edge orchestration (PAEO), an online policy that combines cache-reserved admission, backlog- and cache-aware placement, deadline-guarded chunked prefill, and feasibility-gated KV-state migration. PAEO uses only information available online, including an estimated output length, and requires linear work in the number of candidate edge nodes per arrival. A reproducible discrete-event study compares five policies over 20 common-random-number seeds. At the highest tested load, PAEO raises the fraction of all arrivals completing within both service-level objectives (SLOs) from 47.6% under decode-first to 69.9%, while decode-first retains lower TPOT. With moderate inter-edge bandwidth and 70% mobile sessions, PAEO adds 45.7 percentage points of mobile-session success; under constrained backhaul, the advantage disappears. Results expose when phase protection, cache reservation, placement, and migration help, rather than asserting universal dominance.",
+      "identifiers": [
+        "SemanticScholar:085f2a3902fa44bc5f0aa991add9446bdfb8cfa9"
+      ],
+      "semantic_scholar_id": "085f2a3902fa44bc5f0aa991add9446bdfb8cfa9",
+      "canonical_id": "arXiv:2612.06571",
+      "arxiv_id": "2612.06571",
+      "authors": [
+        "Zi-Ru Chen",
+        "Fa-Quan Wang",
+        "Xing Hao",
+        "Lin X. Cai"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 4,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Online phase-aware edge serving orchestration (PAEO) combining cache-reserved admission, deadline-guarded chunked prefill, and KV-state migration for TTFT/TPOT SLOs.",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "CED-Loop: Depth Looping for Memory-Bound Decoder Inference",
+      "source_url": "https://arxiv.org/abs/2612.07005",
+      "year": 2026,
+      "published": "2026-12-04",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Long-context agentic inference increasingly relies on prefill-decode (PD) disaggregation to separate compute-bound prefill from memory-bound decode. While the Causal Encoder-Decoder (CED) architecture halves prefill computation by splitting the model into an encoder and a decoder that reuses the encoder's global KV cache, it introduces a bandwidth-bound prefill tail where full model weights are read for very few tokens. Conversely, Looped Transformers compress parameter storage by a factor of r via in-place weight reuse without changing logical FLOPs, shrinking the resident weight footprint and easing memory-movement bottlenecks. Together, looping and CED naturally complement each other to boost overall serving throughput. To overcome this memory-movement bottleneck, we propose CED-Loop, a hybrid architecture that trades decoder parameters for recurrent iterations. Specifically, CED-Loop consolidates independent decoder layers into fewer physical blocks executed r times in place, cutting distinct decoder parameters by roughly r-fold while preserving logical depth and per-token FLOPs. To prevent iterative collapse into uniform repetition, each step integrates dedicated normalizations, residual scalers, and a shared loop embedding. Furthermore, a single global KV projection computed at the encoder-decoder boundary is reused across all blocks and iterations. This collapses the KV cache from a dense, layer-proportional state into a single global cache plus bounded local windows, rendering KV memory invariant to r. Despite achieving significant reductions in KV cache and memory footprint compared to non-looped and dense models, CED-Loop maintains on-par training behavior and evaluation results, exhibiting no noticeable degradation in either model quality or convergence.",
+      "identifiers": [
+        "SemanticScholar:4a9aec69e1d58851db3f3564af8043c460315c02"
+      ],
+      "semantic_scholar_id": "4a9aec69e1d58851db3f3564af8043c460315c02",
+      "canonical_id": "arXiv:2612.07005",
+      "arxiv_id": "2612.07005",
+      "authors": [
+        "Xin-Yu Nan",
+        "Zi-Nan Wang",
+        "He Huang",
+        "Zhi-Yuan Lin",
+        "Zhen-Zhe Sun",
+        "Peng Geng"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      },
+      "reason": "CED-Loop consolidates decoder layers into recurrent in-place looped blocks under Causal Encoder-Decoder PD disaggregation to cut resident weight footprint and memory-bandwidth pressure.",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "DepthPivot: Moving the Prefill-Decode Boundary in LLM Serving",
+      "source_url": "https://arxiv.org/abs/2612.07221",
+      "year": 2026,
+      "published": "2026-12-04",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Prefill-Decode (PD) disaggregation is used to run the two phases of LLM serving on separate GPU pools, but each request is handed off to the decode pool only after the final model layer. Thus, prompt computation is entirely performed on the prefill GPUs, which become a queueing bottleneck under bursty workloads, while decode GPUs retain spare capacity. Existing systems reorder requests, redirect them, or split prompts by tokens, but none considers splitting a single request across the GPU pools by layer. We present DepthPivot, which moves the handoff boundary to an intermediate layer based on the current load of both GPU pools, so decode GPUs run the remaining layers alongside ongoing decoding. Specifically, an online controller adapts the split to the load of both prefill and decode GPU pools, and a decode-side scheduler chooses the chunk size for the remaining prompt computation based on the Time-Per-Output-Token (TPOT) margins of active decode requests. We implement DepthPivot on vLLM and evaluate it on production-derived and synthetic traces across two 4-GPU testbeds and models ranging from 4B to 24B; across 19 settings, it improves global Service-Level-Objective (SLO) attainment over the strongest baseline by a median of 23 and up to 44 percentage points. We will release the source code to support reproducibility and further investigations.",
+      "identifiers": [
+        "SemanticScholar:35ffd2bafcc44a89c44e939a568c011c40bc76bb"
+      ],
+      "semantic_scholar_id": "35ffd2bafcc44a89c44e939a568c011c40bc76bb",
+      "canonical_id": "arXiv:2612.07221",
+      "arxiv_id": "2612.07221",
+      "authors": [
+        "Hao Zhou",
+        "Long Zhou",
+        "M. Ibrahimi",
+        "S. Miano",
+        "Xin Zhang",
+        "Zheng Zhang",
+        "F. Musumeci",
+        "M. Tornatore"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      },
+      "reason": "DepthPivot dynamically shifts the prefill-decode disaggregation boundary to intermediate transformer layers in vLLM based on pool load and active TPOT SLO margins.",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "RIHA: An RRAM-in-HBM Architecture for Capacity and Bandwidth Scaling in Long-Context LLM Inference",
+      "source_url": "https://arxiv.org/abs/2612.07388",
+      "year": 2026,
+      "published": "2026-12-04",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language model (LLM) inference serves ever longer contexts. In decoding, every new token reads all weights and the keys and values of all earlier tokens, the KV cache. As the KV cache grows, the HBM stacks first run out of capacity for more requests (the capacity wall), and the requests that fit cannot be read fast enough (the bandwidth wall). Between the two walls, the throughput rises little, so the added capacity must also compute. Existing designs cross only one wall, replace the GPU or the DRAM cells, or add a device next to the GPU. We observe that the back end of line (BEOL) of every HBM die holds only wiring, while RRAM crossbars are BEOL-compatible. We therefore propose RIHA, an RRAM-in-HBM architecture that integrates RRAM monolithically on the Base die and on the DRAM dies, without changing the GPU or the stack height. The RRAM stores the KV cache and computes attention in place. A cluster of arrays shares multiply-accumulate units under the arrays, so one read serves all query heads of a group and the arrays are only read. The GPU drives the RRAM with six commands, and the runtime fills it with the data used least per read, including the routed experts of MoE models. On an NVIDIA B200 GPU with eight HBM3E stacks and a logic-process Base die as in AttAcc and Duplex, RIHA raises the capacity per stack from 24 GiB to 50 GiB and the decoding throughput of GPT-3 175B, Llama-3-70B and Qwen3-235B to 4.1-5.3$\\times$ that of the B200 at 21%-42% of the energy per token, 2.7-3.5$\\times$ that of Duplex. With the parameters of fabricated crosspoint memories it reaches 2.7-4.2$\\times$, and on a Rubin GPU with HBM4 2.3-4.2$\\times$, while added capacity alone gives only 1.1-1.3$\\times$. On public request traces, a cell needs at most $1.1\\times10^{7}$ writes in five years.",
+      "identifiers": [
+        "SemanticScholar:04b3de4ac7ef94866e511d414d20b2600d7d767b"
+      ],
+      "semantic_scholar_id": "04b3de4ac7ef94866e511d414d20b2600d7d767b",
+      "canonical_id": "arXiv:2612.07388",
+      "arxiv_id": "2612.07388",
+      "authors": [
+        "Hao-Ran Wang",
+        "Jie Ren",
+        "Nazek El-atab"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Monolithic RRAM-in-HBM PIM architecture storing KV cache and routed MoE experts in place with near-data attention MAC units to overcome capacity and bandwidth walls.",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+      "source_url": "https://arxiv.org/abs/2612.07395",
+      "year": 2026,
+      "published": "2026-12-04",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is governed by matrix-units arithmetic intensity, special-function hardware throughput, and the orchestration of computation, communication, and memory access. We present MiniMax Sparse Attention 2 (MSA2), which is co-designed with these hardware constraints. The Main Branch introduces a shared-KV MQA with expanded query heads and larger head dimensions, which elevates arithmetic intensity, amortizes softmax exponential costs, and enables fine-grained block selection. The Index Branch scores blocks by a simple maximum over multi-head logits using only low-precision matrix multiplications and max reductions, and compresses its keys with a learned softmax pooling. A 2-layer lookahead further feeds each indexer from earlier hidden states, moving index scoring and KV loading off the critical path and enabling full KV-cache offloading during decoding. On the systems side, we develop highly efficient kernels for sparse attention, Top-k selection, and the KL loss that achieve high hardware utilization. For training, our context-parallel system, MagiSparse, balances causal workloads and overlaps mask-aware, hierarchical KV communication with computation at low compute-unit cost. Deployed in every attention layer of MiniMax-M4, MSA2 reduces the per-token, per-layer KV cache by 4 times over MiniMax-M3 and achieves 4.48 times and 8.00 times the sparse attention TFLOP/s of MSA in FP8 prefill and decoding.",
+      "identifiers": [
+        "SemanticScholar:3e481b6978fccb47fa1ad9cb27d92c7a2ab7ef91"
+      ],
+      "semantic_scholar_id": "3e481b6978fccb47fa1ad9cb27d92c7a2ab7ef91",
+      "canonical_id": "arXiv:2612.07395",
+      "arxiv_id": "2612.07395",
+      "authors": [
+        "Xun-Hao Lai",
+        "Vito Zhang",
+        "Yu-Feng Yang",
+        "Wei-Qi Xu",
+        "Xiao-Yu He",
+        "Xiao-Long Li",
+        "Yan-Xi Wu",
+        "Hai-Chao Zhu",
+        "Qing-Liang Zhang",
+        "Da Chen",
+        "Zi-Hang Ma",
+        "Xing-Yi Han",
+        "Y. Ao",
+        "Song-Quan Zhu",
+        "Jin-Kai Hu",
+        "Zhao-Wu Pan",
+        "Ze-Kun Li",
+        "Jia-Yao Li",
+        "Zi-Yao Ren",
+        "Si-Min Xiong",
+        "Jing-Kai Zhou",
+        "Hao-Hai Sun",
+        "Peng-Yu Zhao"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Hardware co-designed sparse attention (MSA2) combining shared-KV MQA, 2-layer lookahead indexing for full KV offloading during decode, and custom top-k/sparse kernels.",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-93a3afd589e0",
+    "round": "libimp-93a3afd589e0ea9a-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 10,
+    "round_submission_count": 2,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-93a3afd589e0ea9a-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-93a3afd589e0ea9a-pre01.json",
+    "receipt": "sha256:0ad0d8188adb6b712889b573621070173891f33850a536f937a069072bb0a20c"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-93a3afd589e0",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
