@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "b5907189324838edb38f7954cf88709e9cef0b6d",
+  "base_commit": "19460cd040b897dab85603a4768695ebae403bb1",
   "last_full_scan_at": "2026-12-03T22:40:09+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -756,15 +756,18 @@
     "2025-lesft-unlocking-edge-fine-tuning-sample-efficient-language-empowered-split-fine-tuning.json",
     "2025-oraclekv-question-independent-kv-cache-eviction.json",
     "2025-pqcache-product-quantization-based-kvcache-for-long-context-llm-inference.json",
+    "2026-014810a06b54-tokenrouter-uncertainty-guided-token-level-routing-for-efficient-llm-reasoning.json",
     "2026-077aa1e5b2da-evolving-llms-from-next-token-prediction-to-multi-token-prediction-via-self-distillation.json",
     "2026-0ed1914daa9a-reducing-language-model-inference-latency-using-cpu-assisted-serving.json",
     "2026-0ef8e5385098-reasoning-aware-error-bounded-kv-cache-compression-and-sparse-attention-for-long-context-llms.json",
+    "2026-11a12b55d684-not-all-local-llms-are-equal-a-benchmark-of-energy-and-performance.json",
     "2026-14c95b8b5d41-perplexity-spectrum-calibration-for-post-training-pruning-of-large-language-models.json",
     "2026-14ed0b92764b-a-survey-on-edge-multimodal-large-models-compression-inference-acceleration-and-applications.json",
     "2026-1796cc5d3189-component-aware-self-speculative-decoding-in-hybrid-language-models.json",
     "2026-1b586a81703a-myopia-rectification-kv-cache-pruning-for-mllms-via-dynamic-attention-subsidy-and-token-reclamation.json",
     "2026-1b6cd9d3f031-benchmarking-large-language-model-inference-on-limited-resource-edge-systems.json",
     "2026-1f137626e007-orca-an-efficient-computing-architecture-for-fault-tolerant-large-language-model-inference-via-outlier-aware-recalculati.json",
+    "2026-1f5b8ce43a18-pure-post-hoc-unlocking-and-refinement-for-discrete-diffusion-decoding.json",
     "2026-250fdcfdf661-moe-balance-unleashing-the-full-potential-of-cpu-gpu-heterogeneity-for-efficient-moe-inference.json",
     "2026-2601.02512-green-llm-techniques-in-action-how-effective-are-existing-techniques-for-improving-the-energy-efficiency-of-llm-based-ap.json",
     "2026-2601.03067-joint-encoding-of-kv-cache-blocks-for-scalable-llm-serving.json",
@@ -857,6 +860,7 @@
     "2026-2602.05395-optimal-bayesian-stopping-for-efficient-inference-of-consistent-llm-answers.json",
     "2026-2602.06057-qeil-v2-heterogeneous-computing-for-edge-intelligence-via-roofline-deriv.json",
     "2026-2602.06127-compressing-llms-with-mop-mixture-of-pruners.json",
+    "2026-2602.06252-d-legion-a-scalable-many-core-architecture-for-accelerating-matrix-multiplication-in-quantized-llms.json",
     "2026-2602.06412-stopping-computation-for-converged-tokens-in-masked-diffusion-lm-decoding.json",
     "2026-2602.06454-relaygen-intra-generation-model-switching-for-efficient-reasoning.json",
     "2026-2602.06527-hyper-bridging-exploration-and-exploitation-for-scalable-llm-reasoning-with-hypothesis-path-expansion-and-reduction.json",
@@ -874,6 +878,7 @@
     "2026-2602.08798-cryptogen-secure-transformer-generation-with-encrypted-kv-cache-reuse.json",
     "2026-2602.08861-tifre-text-guided-video-frame-reduction-for-efficient-video-mllms.json",
     "2026-2602.08948-corefine-confidence-guided-self-refinement-for-adaptive-test-time-compute.json",
+    "2026-2602.09438-breaking-the-pre-sampling-barrier-activation-informed-difficulty-aware-self-consistency.json",
     "2026-2602.09555-adaptive-test-time-compute-allocation-for-block-diffusion-language-models-in-complex-reasoning.json",
     "2026-2602.09805-beyond-accuracy-decomposing-the-reasoning-efficiency-of-llms.json",
     "2026-2602.10021-decoupled-reasoning-with-implicit-fact-tokens-drift-a-dual-model-framework-for-efficient-long-context-inference.json",
@@ -923,6 +928,7 @@
     "2026-2603.00196-your-inference-request-will-become-a-black-box-confidential-inference-for-cloud-based-large-language-models.json",
     "2026-2603.00356-token-management-in-multi-tenant-ai-inference-platforms.json",
     "2026-2603.01025-one-token-verification-for-reasoning-correctness-estimation.json",
+    "2026-2603.01243-suffix-constrained-greedy-search-algorithms-for-causal-language-models.json",
     "2026-2603.01376-3basil-an-algorithmic-framework-for-sparse-plus-low-rank-compression-of-llms.json",
     "2026-2603.01661-hero-adaptive-orchestration-of-retrieval-augmented-generation-on-heterogeneous-mobile-soc.json",
     "2026-2603.01875-kdflow-a-user-friendly-and-efficient-knowledge-distillation-framework-fo.json",
@@ -969,6 +975,7 @@
     "2026-2603.17946-care-covariance-aware-and-rank-enhanced-decomposition-for-enabling-multi-head-latent-attention.json",
     "2026-2603.18037-adapting-methods-for-domain-specific-japanese-small-lms-scale-architecture-and-quantization.json",
     "2026-2603.19296-ttq-activation-aware-test-time-quantization-to-accelerate-llm-inference-on-the-fly.json",
+    "2026-2603.19338-dapa-distribution-aware-piecewise-activation-functions-for-on-device-transformer-inference-and-training.json",
     "2026-2603.19571-curvestream-boosting-streaming-video-understanding-in-mllms-via-curvatur.json",
     "2026-2603.19635-beaver-a-training-free-hierarchical-prompt-compression-method-via-struct.json",
     "2026-2603.19935-memori-a-persistent-memory-layer-for-efficient-context-aware-llm-agents.json",
@@ -982,6 +989,7 @@
     "2026-2603.22324-daq-delta-aware-quantization-for-post-training-llm-weight-compression.json",
     "2026-2603.22867-trine-a-token-aware-runtime-adaptive-fpga-inference-engine-for-multimodal-ai.json",
     "2026-2603.22911-forestprune-high-ratio-visual-token-compression-for-video-mllms.json",
+    "2026-2603.23013-knowledge-access-beats-model-size-memory-augmented-routing-for-persistent-ai-agents.json",
     "2026-2603.23198-sparser-faster-lighter-transformer-language-models.json",
     "2026-2603.23516-msa-memory-sparse-attention-for-efficient-end-to-end-memory-model-scaling-to-100m-tokens.json",
     "2026-2603.23575-apreqel-adaptive-mixed-precision-quantization-for-edge-llms.json",
@@ -1006,6 +1014,7 @@
     "2026-2603.29437-segpruner-semantic-geometric-visual-token-pruner-for-3d-question-answering.json",
     "2026-2603.29813-compiling-code-llms-into-lightweight-executables.json",
     "2026-2603.29913-sisa-a-scale-in-systolic-array-for-gemm-acceleration.json",
+    "2026-2603.30035-reward-based-online-llm-routing-via-neuralucb.json",
     "2026-2604.00028-sequence-aware-split-heuristic-to-mitigate-sm-underutilization-in-flashattention-3-low-head-count-decoding.json",
     "2026-2604.00136-paretobandit-budget-paced-adaptive-routing-for-non-stationary-llm-serving.json",
     "2026-2604.00317-from-skew-to-symmetry-node-interconnect-multi-path-balancing-with-execution-time-planning-for-modern-gpu-clusters.json",
@@ -1014,6 +1023,7 @@
     "2026-2604.01220-universal-yoco-for-efficient-depth-scaling.json",
     "2026-2604.01609-swift-svd-theoretical-optimality-meets-practical-efficiency-in-low-rank-llm-compression.json",
     "2026-2604.01881-hieravid-hierarchical-token-pruning-for-fast-video-large-language-models.json",
+    "2026-2604.02292-taming-the-exponential-a-fast-softmax-surrogate-for-integer-native-edge-inference.json",
     "2026-2604.02340-not-all-denoising-steps-are-equal-model-scheduling-for-faster-masked-diffusion-language-models.json",
     "2026-2604.02556-fast-nf4-dequantization-kernels-for-large-language-model-inference.json",
     "2026-2604.02570-wsvd-weighted-low-rank-approximation-for-fast-and-efficient-execution-of-low-precision-vision-language-models.json",
@@ -1045,6 +1055,7 @@
     "2026-2604.09150-think-less-know-more-state-aware-reasoning-compression-with-knowledge-gu.json",
     "2026-2604.09377-task-aware-llm-routing-with-multi-level-task-profile-guided-data-synthesis-for-cold-start.json",
     "2026-2604.09558-vtc-dnn-compilation-with-virtual-tensors-for-data-movement-elimination.json",
+    "2026-2604.09593-benchmarking-compound-ai-applications-for-hardware-software-co-design.json",
     "2026-2604.09595-why-smaller-is-slower-dimensional-misalignment-in-compressed-llms.json",
     "2026-2604.09722-configspec-profiling-based-configuration-selection-for-distributed-edge-cloud-speculative-llm-serving.json",
     "2026-2604.09742-efficient-matrix-implementation-for-rotary-position-embedding.json",
@@ -1083,12 +1094,14 @@
     "2026-2604.17297-crisp-compressing-redundancy-in-chain-of-thought-via-intrinsic-saliency.json",
     "2026-2604.17627-slo-guard-crash-aware-budget-consistent-autotuning-for-slo-constrained-llm-servi.json",
     "2026-2604.17709-deinfer-efficient-parallel-inferencing-for-decomposed-large-language-models.json",
+    "2026-2604.18567-latent-phase-shift-rollback-inference-time-error-correction-via-residual-stream-monitoring-and-kv-cac.json",
     "2026-2604.18995-r2-dllm-accelerating-diffusion-large-language-models-via-spatio-temporal-redundancy-reduction.json",
     "2026-2604.19145-st-prune-training-free-spatio-temporal-token-pruning-for-vision-language-models-in-autonomous-driving.json",
     "2026-2604.19503-realb-real-time-load-balancing-for-multimodal-moe-inference.json",
     "2026-2604.20500-efficient-test-time-inference-via-deterministic-exploration-of-truncated-decoding-trees.json",
     "2026-2604.20819-stream-cqsa-exact-out-of-memory-recovery-for-attention.json",
     "2026-2604.21057-traces-tagging-reasoning-steps-for-adaptive-cost-efficient-early-stopping.json",
+    "2026-2604.21361-time-causality-and-observability-failures-in-distributed-ai-inference-systems.json",
     "2026-2604.22050-layerboost-layer-aware-attention-reduction-for-efficient-llms.json",
     "2026-2604.22281-docprune-efficient-document-question-answering-via-background-question-and-comprehension-aware-token-pruning.json",
     "2026-2604.22577-quantclaw-precision-where-it-matters-for-openclaw.json",
@@ -1096,12 +1109,15 @@
     "2026-2604.22881-mtserve-efficient-serving-for-generative-recommendation-models-with-hier.json",
     "2026-2604.23108-mixture-of-heterogeneous-grouped-experts-for-language-modeling.json",
     "2026-2604.23553-clusterfusion-expanding-cluster-level-fusion-to-full-transformer-block-decoding.json",
+    "2026-2604.23647-hardware-efficient-softmax-and-layer-normalization-with-guaranteed-normalization-for-edge-devic.json",
     "2026-2604.23717-headrouter-dynamic-head-weight-routing-for-task-adaptive-audio-token-pruning.json",
     "2026-2604.23994-when-to-commit-towards-variable-size-self-contained-blocks-for-discrete-diffusion-language-models.json",
+    "2026-2604.24927-large-language-models-explore-by-latent-distilling.json",
     "2026-2604.25317-fusioncim-accelerating-llm-inference-with-fusion-driven-computing-in-memory-architecture.json",
     "2026-2604.25724-scalable-inference-architectures-for-compound-ai-systems-a-production-deployment-study.json",
     "2026-2604.26039-ramp-runtime-aware-megakernel-polymorphism-for-mixture-of-experts.json",
     "2026-2604.26103-amma-a-multi-chiplet-memory-centric-architecture-for-low-latency-1m-context-attention-serving.json",
+    "2026-2604.26173-entropy-centroids-as-intrinsic-rewards-for-test-time-scaling.json",
     "2026-2604.26209-breaking-the-autoregressive-chain-hyper-parallel-decoding-for-efficient-llm-based-attribute-value-extraction.json",
     "2026-2604.26294-folding-tensor-and-sequence-parallelism-for-memory-efficient-transformers.json",
     "2026-2604.26378-coquant-joint-weight-activation-subspace-projection-for-mixed-precision-llms.json",
@@ -1190,6 +1206,7 @@
     "2026-2605.24019-mgvq-synergizing-multi-dimensional-sensitivity-aware-and-gradient-hessian-fusion-for-vector-quantization.json",
     "2026-2605.24217-identifying-and-mitigating-systemic-measurement-bias-in-production-llm-inference-benchmarks.json",
     "2026-2605.24259-resident-kv-claims-a-conformance-contract-for-future-reuse-under-active.json",
+    "2026-2605.24391-mx-safe-versatile-inference-and-training-proof-microscaling-format-with-on-the-fly-exponent-and-mantissa-bit-allocation.json",
     "2026-2605.24914-mvr-cache-optimizing-semantic-caching-via-multi-vector-retrieval-and-lea.json",
     "2026-2605.24930-h2mt-semantic-hierarchy-aware-hierarchical-memory-transformer.json",
     "2026-2605.25179-locality-matters-for-training-free-audio-token-compression-in-audio-language-models.json",
@@ -1318,6 +1335,7 @@
     "2026-2607.01792-partrep-learning-what-to-repeat-for-decoder-only-llms.json",
     "2026-2607.01916-contextsniper-anttrail-s-token-efficient-code-memory-for-repository-leve.json",
     "2026-2607.02119-an-efficient-vllm-based-inference-pipeline-for-unified-audio-understanding-and-generation.json",
+    "2026-2607.02518-glm-5-serving-parameter-tuning-for-openclaw-single-deployment-maas-inference-optimi.json",
     "2026-2607.02521-tile-level-activation-overlap-for-efficient-llm-inference.json",
     "2026-2607.02522-multi-turn-distributed-inference-with-mixture-of-experts-for-6g-edge-cloud-networks.json",
     "2026-2607.03050-omnifocus-query-guided-modality-balanced-token-compression-for-omni-modal-large-language-models.json",
@@ -1401,12 +1419,14 @@
     "2026-2607.23373-ultravit-latency-optimized-on-device-vision-encoder-for-large-vision-lan.json",
     "2026-2607.23373-ultravit-latency-optimized-on-device-vision-encoder-for-large-vision-language-models.json",
     "2026-2607.23445-omni-prune-query-aware-unified-token-pruning-for-efficient-omnimodal-large-language-models.json",
+    "2026-2607.23913-gots-greedy-orthogonal-token-selection-for-high-resolution-vision-language-models.json",
     "2026-2607.24148-a-motion-aware-vector-quantization-framework-with-centroid-reuse-for-efficient-vla-inference.json",
     "2026-2607.25018-conformal-cascade-distribution-free-accuracy-guarantees-for-multi-tier-llm-inference.json",
     "2026-2607.25335-every-time-i-hire-a-linguist-inference-costs-go-down-on-linguistic-rules-as-effective.json",
     "2026-2607.25504-at-the-roofline-sparse-tensor-contractions-on-vector-processors-for-tran.json",
     "2026-2607.25504-at-the-roofline-sparse-tensor-contractions-on-vector-processors-for-transformer-inference.json",
     "2026-2607.25669-omnidelta-skill-driven-budget-allocation-for-token-compression-in-omni-llms.json",
+    "2026-2607.25915-penelope-localized-latent-recurrence-for-efficient-structured-reasoning.json",
     "2026-2607.26076-fincacheserve-dependency-consistent-answer-reuse-for-cost-efficient-rag-serving-over-mutable-enterprise-documents.json",
     "2026-2607.27591-prox-training-free-ffn-activation-sparsity-via-approximate-intermediate-channel-salience-in-llms.json",
     "2026-2607.27692-recall-before-you-rank-similarity-guided-top-k-reuse-for-efficient-long-context-attention.json",
@@ -63046,6 +63066,186 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "DOI:10.18653/2026.findings-emnlp.1891": {
+      "order": [
+        "2026-12-07T12:42:40+00:00",
+        "2026-014810a06b54-tokenrouter-uncertainty-guided-token-level-routing-for-efficient-llm-reasoning.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "DOI:10.1145/3786148.3788630": {
+      "order": [
+        "2026-12-07T12:42:42+00:00",
+        "2026-11a12b55d684-not-all-local-llms-are-equal-a-benchmark-of-energy-and-performance.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "DOI:10.18653/v1/2026.findings-acl.1234": {
+      "order": [
+        "2026-12-07T12:42:44+00:00",
+        "2026-1f5b8ce43a18-pure-post-hoc-unlocking-and-refinement-for-discrete-diffusion-decoding.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2602.06252": {
+      "order": [
+        "2026-12-07T12:42:46+00:00",
+        "2026-2602.06252-d-legion-a-scalable-many-core-architecture-for-accelerating-matrix-multiplication-in-quantized-llms.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2602.09438": {
+      "order": [
+        "2026-12-07T12:42:47+00:00",
+        "2026-2602.09438-breaking-the-pre-sampling-barrier-activation-informed-difficulty-aware-self-consistency.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2603.01243": {
+      "order": [
+        "2026-12-07T12:42:49+00:00",
+        "2026-2603.01243-suffix-constrained-greedy-search-algorithms-for-causal-language-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2603.19338": {
+      "order": [
+        "2026-12-07T12:42:51+00:00",
+        "2026-2603.19338-dapa-distribution-aware-piecewise-activation-functions-for-on-device-transformer-inference-and-training.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2603.23013": {
+      "order": [
+        "2026-12-07T12:42:52+00:00",
+        "2026-2603.23013-knowledge-access-beats-model-size-memory-augmented-routing-for-persistent-ai-agents.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2603.30035": {
+      "order": [
+        "2026-12-07T12:42:54+00:00",
+        "2026-2603.30035-reward-based-online-llm-routing-via-neuralucb.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2604.02292": {
+      "order": [
+        "2026-12-07T12:42:56+00:00",
+        "2026-2604.02292-taming-the-exponential-a-fast-softmax-surrogate-for-integer-native-edge-inference.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2604.09593": {
+      "order": [
+        "2026-12-07T12:42:58+00:00",
+        "2026-2604.09593-benchmarking-compound-ai-applications-for-hardware-software-co-design.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2604.18567": {
+      "order": [
+        "2026-12-07T12:42:59+00:00",
+        "2026-2604.18567-latent-phase-shift-rollback-inference-time-error-correction-via-residual-stream-monitoring-and-kv-cac.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2604.21361": {
+      "order": [
+        "2026-12-07T12:43:01+00:00",
+        "2026-2604.21361-time-causality-and-observability-failures-in-distributed-ai-inference-systems.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2604.23647": {
+      "order": [
+        "2026-12-07T12:43:03+00:00",
+        "2026-2604.23647-hardware-efficient-softmax-and-layer-normalization-with-guaranteed-normalization-for-edge-devic.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2604.24927": {
+      "order": [
+        "2026-12-07T12:43:04+00:00",
+        "2026-2604.24927-large-language-models-explore-by-latent-distilling.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2604.26173": {
+      "order": [
+        "2026-12-07T12:43:06+00:00",
+        "2026-2604.26173-entropy-centroids-as-intrinsic-rewards-for-test-time-scaling.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2605.24391": {
+      "order": [
+        "2026-12-07T12:43:08+00:00",
+        "2026-2605.24391-mx-safe-versatile-inference-and-training-proof-microscaling-format-with-on-the-fly-exponent-and-mantissa-bit-allocation.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2607.02518": {
+      "order": [
+        "2026-12-07T12:43:10+00:00",
+        "2026-2607.02518-glm-5-serving-parameter-tuning-for-openclaw-single-deployment-maas-inference-optimi.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2607.23913": {
+      "order": [
+        "2026-12-07T12:43:13+00:00",
+        "2026-2607.23913-gots-greedy-orthogonal-token-selection-for-high-resolution-vision-language-models.json"
+      ],
+      "status": "already_represented",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2607.25915": {
+      "order": [
+        "2026-12-07T12:43:16+00:00",
+        "2026-2607.25915-penelope-localized-latent-recurrence-for-efficient-structured-reasoning.json"
+      ],
+      "status": "already_represented",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -79090,6 +79290,60 @@
     ],
     "arxiv:2612.02459": [
       "papers/inference/09-kernel-runtime-compilation/2026-2612.02459-born-attention-is-linear-exact-sub-quadratic-attention-and-constant-stat.md"
+    ],
+    "doi:10.18653/2026.findings-emnlp.1891": [
+      "papers/inference/99-other-inference-systems/2026-014810a06b54-tokenrouter-uncertainty-guided-token-level-routing-for-efficient-llm-rea.md"
+    ],
+    "doi:10.1145/3786148.3788630": [
+      "papers/inference/19-inference-evaluation-benchmarking/2026-11a12b55d684-not-all-local-llms-are-equal-a-benchmark-of-energy-and-performance.md"
+    ],
+    "doi:10.18653/v1/2026.findings-acl.1234": [
+      "papers/inference/99-other-inference-systems/2026-1f5b8ce43a18-pure-post-hoc-unlocking-and-refinement-for-discrete-diffusion-decoding.md"
+    ],
+    "arxiv:2602.06252": [
+      "papers/inference/99-other-inference-systems/2026-2602.06252-d-legion-a-scalable-many-core-architecture-for-accelerating-matrix-multi.md"
+    ],
+    "arxiv:2602.09438": [
+      "papers/inference/99-other-inference-systems/2026-2602.09438-breaking-the-pre-sampling-barrier-activation-informed-difficulty-aware-s.md"
+    ],
+    "arxiv:2603.01243": [
+      "papers/inference/99-other-inference-systems/2026-2603.01243-suffix-constrained-greedy-search-algorithms-for-causal-language-models.md"
+    ],
+    "arxiv:2603.19338": [
+      "papers/inference/08-edge-on-device-llm-systems/2026-2603.19338-dapa-distribution-aware-piecewise-activation-functions-for-on-device-tra.md"
+    ],
+    "arxiv:2603.23013": [
+      "papers/inference/99-other-inference-systems/2026-2603.23013-knowledge-access-beats-model-size-memory-augmented-routing-for-persisten.md"
+    ],
+    "arxiv:2603.30035": [
+      "papers/inference/99-other-inference-systems/2026-2603.30035-reward-based-online-llm-routing-via-neuralucb.md"
+    ],
+    "arxiv:2604.02292": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2604.02292-taming-the-exponential-a-fast-softmax-surrogate-for-integer-native-edge-.md"
+    ],
+    "arxiv:2604.09593": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2604.09593-benchmarking-compound-ai-applications-for-hardware-software-co-design.md"
+    ],
+    "arxiv:2604.18567": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2604.18567-latent-phase-shift-rollback-inference-time-error-correction-via-residual.md"
+    ],
+    "arxiv:2604.21361": [
+      "papers/inference/99-other-inference-systems/2026-2604.21361-time-causality-and-observability-failures-in-distributed-ai-inference-sy.md"
+    ],
+    "arxiv:2604.23647": [
+      "papers/inference/08-edge-on-device-llm-systems/2026-2604.23647-hardware-efficient-softmax-and-layer-normalization-with-guaranteed-norma.md"
+    ],
+    "arxiv:2604.24927": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2604.24927-large-language-models-explore-by-latent-distilling.md"
+    ],
+    "arxiv:2604.26173": [
+      "papers/inference/99-other-inference-systems/2026-2604.26173-entropy-centroids-as-intrinsic-rewards-for-test-time-scaling.md"
+    ],
+    "arxiv:2605.24391": [
+      "papers/inference/16-weight-quantization-compression/2026-2605.24391-mx-safe-versatile-inference-and-training-proof-microscaling-format-with-.md"
+    ],
+    "arxiv:2607.02518": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2607.02518-glm-5-serving-parameter-tuning-for-openclaw-single-deployment-maas-infer.md"
     ]
   }
 }

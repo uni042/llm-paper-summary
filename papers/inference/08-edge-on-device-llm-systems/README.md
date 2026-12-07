@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（174本）
+## 自動生成の論文一覧（176本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -346,6 +346,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   モダリティ欠損マスクに応じてアテンションヘッド・FFN・Sparse-MoE内部チャネルを微調整なしでゼロショット枝刈りするSentryGateとスパースGQAのSentryAttendを統合し、エッジ実機でメモリ28.2%減・遅延最大1.63倍短縮・枝刈り精度12.7%改善を達成したSentryFuse。
 
+- **2026-04 · [Hardware-Efficient Softmax and Layer Normalization with Guaranteed Normalization for Edge Devices](2026-2604.23647-hardware-efficient-softmax-and-layer-normalization-with-guaranteed-norma.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  正規化（Σp=1、σ=1）を崩さないことを設計条件に組み込んだ、エッジ向けSoftmax／LayerNormハードウェア。指数の2テーブル分解と固定小数点除算、圧縮Newton逆平方根で面積を先行研究比最大11倍／14倍削減し、スコア指向タスクの精度劣化を0.1%未満に抑えた。
+
 - **2026-04 · [EdgeFM: Efficient Edge Inference for Vision-Language Models](2026-2604.27476-edgefm-efficient-edge-inference-for-vision-language-models.md)**  
   実装：[✓](https://github.com/windog-labs/edge-fm-x) ・ リポジトリ内被引用：0  
   本研究は、産業用エッジ装置で視覚・言語モデル（Vision-Language モデル, VLM）と大規模言語モデル（Large Language モデル, LLM）を低遅延で動かすための推論基盤EdgeFMを提案する。
@@ -373,6 +377,10 @@
 - **2026-03 · [FlexServe: A Fast and Secure LLM Serving System for Mobile Devices with Flexible Resource Isolation](2026-2603.09046-flexserve-secure-mobile-llm-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   TrustZoneのアクセス権と資源管理権を分離してページ単位セキュアメモリと切替可能NPUを実現し、LLM向けキャッシュ・回収・先読みでセキュア端末内推論の起動遅延を大幅に削減する。
+
+- **2026-03 · [DAPA: Distribution Aware Piecewise Activation Functions for On-Device Transformer Inference and Training](2026-2603.19338-dapa-distribution-aware-piecewise-activation-functions-for-on-device-tra.md)**  
+  実装：[✓](https://github.com/MayerUser/DAPA_Activation) ・ リポジトリ内被引用：0  
+  活性化入力の実分布に合わせて近似の区間を配るDAPAと、分布で重み付けした誤差尺度DWMSEにより、精度を保ったままGELU計算を16倍速くし、DSP使用量を16分の1にした。
 
 - **2026-02 · [QuickGrasp: Responsive Video-Language Querying Service via Accelerated Tokenization and Edge-Augmented Inference](2026-2603.00126-quickgrasp-responsive-video-language-querying-service-via-accelerated-to.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

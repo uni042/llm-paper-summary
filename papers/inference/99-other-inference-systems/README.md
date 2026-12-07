@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（1025本）
+## 自動生成の論文一覧（1034本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -714,6 +714,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   凍結LLMの内部表現と学習した検索トークンだけで証拠チャンクを選び、外部検索モデルなしにコーパス検索と長文脈推論を一つの選択機構で統一する方式。
 
+- **2026-10 · [TokenRouter: Uncertainty-Guided Token-Level Routing for Efficient LLM Reasoning](2026-014810a06b54-tokenrouter-uncertainty-guided-token-level-routing-for-efficient-llm-rea.md)**  
+  実装：[✓](https://github.com/sznnzs/TokenRouter) ・ リポジトリ内被引用：0  
+  小さいモデルの出力エントロピーを平滑化して難所を検出し、予算へ追従する自己較正型の閾値制御と区間持続型の介入で、トークン単位に大きいモデルへ切り替えるルーティング制御器TokenRouterの研究。大きいモデル単独の精度の99%以上を保ち、その担当トークンを最大で約6割まで減らした。
+
 - **2026-10 · [The Physical Cost of Context: Quality-Constrained Resource Accounting for Coding Agents](2026-2610.34763-the-physical-cost-of-context-quality-constrained-resource-accounting-for.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   文脈方針の評価を論理トークンから実行プリフィル・KV滞在・エネルギーへ直し、品質ゲートを通った方針だけを比べる会計手順で、先読みは呼出しとエネルギーを3割強減らす一方、履歴削除はトークンを減らしても実行量を6倍に増やすことを示す。
@@ -1218,6 +1222,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   生成の土台となる一様乱数を準モンテカルロ法で均等に散らし、相関しつつも各試行はモデルの分布どおりという並列抽出を実現して、同等の合格率に要るサンプルを25〜47%減らし、強化学習の訓練ステップも半減させる。
 
+- **2026-07 · [PURE: Post-hoc Unlocking and REfinement for Discrete Diffusion Decoding](2026-1f5b8ce43a18-pure-post-hoc-unlocking-and-refinement-for-discrete-diffusion-decoding.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  拡散LLMの完成済み下書きについて、誤りを支える局所文脈ごと再マスクして短い追加ステップで直す事後洗練PUREの研究。誤り位置を正確に知っても点単位の修正では同じ誤答が戻る「文脈ロックイン」を実証し、GSM8Kで最大12.9点の改善を得た。
+
 - **2026-07 · [OS-Pruner: Pruning Chains-of-Thought of Reasoning Models via Optimal Stopping](2026-2607.11089-os-pruner-pruning-chains-of-thought-of-reasoning-models-via-optimal-stop.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   思考連鎖の打ち切りを最適停止問題として定式化し、凍結した基礎モデルへ小さな停止方策を差し込むことで、数学推論で生成長を20〜60パーセント減らしながら精度をほぼ保ち、固定しきい値の分類型早期終了より良い精度と効率の交換を示した研究。
@@ -1658,6 +1666,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   本論文は、通常の自己回帰（autoregressive; AR）生成が1トークンごとに逐次的な前向き計算を必要とする問題に対し、連続潜在空間上の流れ合わせ（flow matching）と混合専門家（mixture of エキスパート; MoE）を組み合わせる非自己回帰（non-autoregressive; NAR）モデルYANを提案する。
 
+- **2026-04 · [Time, Causality, and Observability Failures in Distributed AI Inference Systems](2026-2604.21361-time-causality-and-observability-failures-in-distributed-ai-inference-sy.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  分散AI推論の観測可能性が、数ミリ秒の時計ずれで機能正常のまま静かに因果的に壊れることを実証した計測研究。違反の出現境界は3〜5msで、二値の因果健全性シグナルと ε＜Δtmin という安全条件の定式化を提案した。
+
 - **2026-04 · [Thinking Without Words: Efficient Latent Reasoning with Abstract Chain-of-Thought](2026-2604.22709-thinking-without-words-efficient-latent-reasoning-with-abstract-chain-of.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   自然言語CoTは数学や多段階推論の正答率を改善するが、途中の推論を文章として一語ずつ生成するため、長い回答までの待ち時間と生成トークン費用を増やす。推論内容を短縮する手法には、文章を途中で打ち切る方式、自然言語のCoTを段階的に内在化する方式、連続ベクトルの潜在思考を繰り返す方式などがある。
@@ -1750,6 +1762,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   対象モデルを凍結し、その出力分布を1トークンずらして教師にする自己蒸留で軽量なマルチトークン予測モジュールを後付け学習する方式。Qwen3-8Bで受理長が従来のラベル学習の2.35から2.52へ上がり、学習量は対象モデルの事前学習の450分の1で済む。
 
+- **2026-04 · [Entropy Centroids as Intrinsic Rewards for Test-Time Scaling](2026-2604.26173-entropy-centroids-as-intrinsic-rewards-for-test-time-scaling.md)**  
+  実装：[✓](https://github.com/hkust-nlp/entropy-centroid) ・ リポジトリ内被引用：0  
+  高エントロピーの塊（HEP）の重心位置を内在報酬とし、序盤に探索し後半に収束した軌跡を選ぶテスト時スケーリングの選択手法。外部報酬モデルなしで、30組合せ全てでPass@1を上回り平均+5.3%を記録した。
+
 - **2026-04 · [Efficient Test-Time Inference via Deterministic Exploration of Truncated Decoding Trees](2026-2604.20500-efficient-test-time-inference-via-deterministic-exploration-of-truncated.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   打ち切り標本のデコード木を復元標本せず相異なる葉として決定的に列挙し、共有プリフィックスの再利用と早期停止で、自己整合性より少ない新規トークンで高い多数決正解率とコード通過率を得るテスト時推論法。
@@ -1790,6 +1806,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   文脈窓が2倍になるとワットあたりトークンが半分になる1/W則を解析的に導き、文脈長ルーティングがGPU世代交代より大きな省エネ手段であり、両者の利得が乗算で重なることを示す分析研究。
 
+- **2026-03 · [Suffix-Constrained Greedy Search Algorithms for Causal Language Models](2026-2603.01243-suffix-constrained-greedy-search-algorithms-for-causal-language-models.md)**  
+  実装：[✓](https://github.com/ayoubhammal/suffix-constrained-generation) ・ リポジトリ内被引用：0  
+  出力の末尾だけを文法で縛る接尾辞制約生成を定式化し、最大2本の仮説で済む貪欲探索により、自由な推論を保ったまま最終回答の書式を保証できることを示した。
+
 - **2026-03 · [SMIDT: High-Performance Inference Framework for MoE Models with Dynamic Top-K Routing](2026-54f7280fdcf0-smidt-high-performance-inference-framework-for-moe-models-with-dynamic-t.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   動的Top-Kルーティングで層ごとに変わるMoEの計算量を、モジュール単位のパイプライン分割、余剰メモリを使うエキスパート複製DPMoE、二分探索と動的計画法による並列構成の自動探索で均し、手作業調整比で最大3.13倍のスループットを得たMoE推論フレームワークSMIDT。
@@ -1801,6 +1821,10 @@
 - **2026-03 · [SecDTD: Dynamic Token Drop for Secure Transformers Inference](2026-2603.13670-secdtd-dynamic-token-drop-for-secure-transformers-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   安全なTransformer推論向けに、ソフトマックス前スコア付けMCNと秘匿中央値選択OMSelでトークンドロップを前倒しし、暗号文で最も高いソフトマックスまで削って最大4.47倍の高速化を精度維持で示す。
+
+- **2026-03 · [Reward-Based Online LLM Routing via NeuralUCB](2026-2603.30035-reward-based-online-llm-routing-via-neuralucb.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  選択したモデルの結果しか見えない条件で、効用予測とNeuralUCBの不確実性ボーナスによりクエリごとにLLMを選ぶオンラインルーティングを学習し、最高品質モデル常時選択の約3分の1のコストで競合する報酬を得た。
 
 - **2026-03 · [ReLope: KL-Regularized LoRA Probes for Multimodal LLM Routing](2026-2603.24787-relope-kl-regularized-lora-probes-for-multimodal-llm-routing.md)**  
   実装：[✓](https://github.com/Spinozaaa/ReLope) ・ リポジトリ内被引用：0  
@@ -1845,6 +1869,10 @@
 - **2026-03 · [Large Language Model as Token Compressor and Decompressor](2026-2603.25340-large-language-model-as-token-compressor-and-decompressor.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   既成の言語モデルをLoRAで適応させ、長文を離散・可変長のZトークンへ圧縮して復号も行う自動符号化で、内容に応じた配分により長文脈のメモリと遅延を大きく削った。
+
+- **2026-03 · [Knowledge Access Beats Model Size: Memory Augmented Routing for Persistent AI Agents](2026-2603.23013-knowledge-access-beats-model-size-memory-augmented-routing-for-persisten.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  対話メモリの注入と信頼度ルーティングの相互作用を要因実験で分離し、メモリはルーティング判断を変えずに安い経路の答えの正しさを変えること、知識へのアクセスがモデル規模を上回ることを示した。
 
 - **2026-03 · [KDFlow: A User-Friendly and Efficient Knowledge Distillation Framework for Large Language Models](2026-2603.01875-kdflow-a-user-friendly-and-efficient-knowledge-distillation-framework-fo.md)**  
   実装：[✓](https://github.com/songmzhang/KDFlow) ・ リポジトリ内被引用：0  
@@ -2026,9 +2054,17 @@
   実装：[✓](https://github.com/Lancelot-Xie/DRIFT) ・ リポジトリ内被引用：0  
   軽量な知識モデルが長文書のチャンクをクエリ条件付きで潜在的な事実トークンへ圧縮し、大きな推論モデルは生文ではなく圧縮表現だけを読んで答えることで、32倍圧縮でもLongBench v2の精度を20.87パーセントから29.22パーセントへ上げ、256kトークン文書で平均7倍速くした二重モデルの長文脈推論。
 
+- **2026-02 · [D-Legion: A Scalable Many-Core Architecture for Accelerating Matrix Multiplication in Quantized LLMs](2026-2602.06252-d-legion-a-scalable-many-core-architecture-for-accelerating-matrix-multi.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  量子化LLMの行列積を、適応精度の小コアを束ねたLegion単位で並列化し、並列アキュムレータとNoCマルチキャストで部分和とタイル転送を削るメニーコアアーキテクチャ。BitNetの注意ワークロードで単一コア系比最大8.2倍の低遅延と最大3.8倍のメモリ削減をシミュレーションで示した。
+
 - **2026-02 · [Confidence-Driven Multi-Scale Model Selection for Cost-Efficient Inference](2026-2602.22090-confidence-driven-multi-scale-model-selection-for-cost-efficient-inferen.md)**  
   実装：[✓](https://github.com/NYCU-NLP-Lab/ConfDrivenInference) ・ リポジトリ内被引用：0  
   小さいモデルの選択肢確率P(T)と隠れ状態から学習した正答可能性P(IK)で自信度を測り、不確かなクエリだけを大きいモデルへ引き上げることで、MMLUで最大モデル並みの精度を保ちながら計算量を最大で約44パーセント、GPT-4oのトークンを約60パーセント削減した多段階モデル選択の研究。
+
+- **2026-02 · [Breaking the Pre-Sampling Barrier: Activation-Informed Difficulty-Aware Self-Consistency](2026-2602.09438-breaking-the-pre-sampling-barrier-activation-informed-difficulty-aware-s.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  FFN活性値から難易度を読み取る線形プローブで自己整合性のサンプル数を問題ごとに決めるACTSC。事前サンプリングなしに、易問は1サンプル・難問は動的窓推論へ振り分け、精度を保ちながらサンプル数を最大87.1%削減した。
 
 - **2026-02 · [BAPS: A Fine-Grained Low-Precision Scheme for Softmax in Attention via Block-Aware Precision reScaling](2026-2602.02071-baps-a-fine-grained-low-precision-scheme-for-softmax-in-attention-via-bl.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -3279,7 +3315,7 @@
 ### 3年前（2024-01〜2024-12）
 
 - **2024-08 · [Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters](2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md)**  
-  実装：✓ ・ リポジトリ内被引用：132  
+  実装：✓ ・ リポジトリ内被引用：133  
   本論文は、大規模言語モデル（LLM）の推論時に追加の計算予算を与える場合、その予算を何回の独立サンプリング、何段の探索、何回の逐次自己修正へ割り当てるべきかを分析する。さらに、小型モデルの推論時追加計算と、約14倍大きいモデルの事前学習を浮動小数点演算回数（FLOPs）で揃えて比較する。
 
 - **2024-09 · [OLMoE: Open Mixture-of-Experts Language Models](2024-2409.02060-olmoe-open-mixture-of-experts-language-models.md)**  
@@ -3354,6 +3390,10 @@
   実装：[✓](https://github.com/ictnlp/LLaMA-Omni) ・ リポジトリ内被引用：13  
   従来のカスケード方式では、音声認識が入力を文字起こしし、その文字列を大規模言語モデルへ渡し、生成されたテキストを音声合成器へ送る。
 
+- **2024-02 · [A Survey on Transformer Compression](2024-2402.05964-a-survey-on-transformer-compression.md)**  
+  実装：✓ ・ リポジトリ内被引用：12  
+  論文はTransformer圧縮を、構造を保つ圧縮（量子化・知識蒸留）と、構造を変える圧縮（枝刈り・効率的なモデル構造）という二つの上位観点で整理する。
+
 - **2024-10 · [SIGMA: Secure GPT Inference with Function Secret Sharing](2024-c544a15b6867-sigma-secure-gpt-inference-with-function-secret-sharing.md)**  
   実装：[✓](https://github.com/mpc-msri/EzPC/tree/master/GPU-MPC/experiments/sigma) ・ リポジトリ内被引用：11  
   SIGMAは関数秘密分散（Function Secret Sharing; FSS）によって複雑な非線形演算を二者間で実現し、事前に作った暗号鍵を使ってオンライン時の通信を抑える。代表結果は、系列長128の二者間オンライン推論において、既存のGPU秘匿計算系CrypTenより12.2～19倍短い実行時間である。
@@ -3361,10 +3401,6 @@
 - **2024-03 · [SynCode: LLM Generation with Grammar Augmentation](2024-2403.01632-syncode-llm-generation-with-grammar-augmentation.md)**  
   実装：[✓](https://github.com/structuredllm/syncode) ・ リポジトリ内被引用：11  
   SynCodeは、言語モデルがJSON、SQL、Python、Goなどの形式言語を生成する際に、文脈自由文法（CFG）を満たすトークンだけを次の候補として残す制約付き復号方式である。
-
-- **2024-02 · [A Survey on Transformer Compression](2024-2402.05964-a-survey-on-transformer-compression.md)**  
-  実装：✓ ・ リポジトリ内被引用：11  
-  論文はTransformer圧縮を、構造を保つ圧縮（量子化・知識蒸留）と、構造を変える圧縮（枝刈り・効率的なモデル構造）という二つの上位観点で整理する。
 
 - **2024-01 · [APAR: LLMs Can Do Auto-Parallel Auto-Regressive Decoding](2024-2401.06761-apar-llms-can-do-auto-parallel-auto-regressive-decoding.md)**  
   実装：✓ ・ リポジトリ内被引用：11  
@@ -4085,7 +4121,7 @@
 ### 8年前（2019-01〜2019-12）
 
 - **2019-09 · [Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism](2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md)**  
-  実装：[✓](https://github.com/NVIDIA/Megatron-LM) ・ リポジトリ内被引用：427  
+  実装：[✓](https://github.com/NVIDIA/Megatron-LM) ・ リポジトリ内被引用：428  
   この論文の対象は、巨大な言語モデルの学習時に、モデル重み・勾配・最適化器状態が単一GPUのメモリに収まらない問題である。従来のモデル全体を別の言語や専用コンパイラで書き直す方法とは異なり、PyTorchの既存Transformer実装へ少数の集約通信を挿入する設計である。
 
 - **2019-04 · [Mask-Predict: Parallel Decoding of Conditional Masked Language Models](2019-1904.09324-mask-predict-parallel-decoding-of-conditional-masked-language-models.md)**  
@@ -4111,7 +4147,7 @@
 ### 9年前（2018-01〜2018-12）
 
 - **2018-11 · [GPipe: Efficient Training of Giant Neural Networks using Pipeline Parallelism](2018-1811.06965-gpipe-efficient-training-of-giant-neural-networks-using-pipeline-paralle.md)**  
-  実装：[✓](https://github.com/tensorflow/lingvo/blob/master/lingvo/core/gpipe.py) ・ リポジトリ内被引用：133  
+  実装：[✓](https://github.com/tensorflow/lingvo/blob/master/lingvo/core/gpipe.py) ・ リポジトリ内被引用：134  
   GPipeは、単一のGPUやTPUに収まらないニューラルネットワークを、層の連続区間ごとに複数の装置へ分割して学習する方式である。実際に学習した557百万パラメータのAmoebaNetはImageNet-2012の上位1件正解率84.4%、60億パラメータ・128層の多言語Transformerは102言語対で個別の二言語モデルを上回った。
 
 - **2018-06 · [PipeDream: Generalized Pipeline Parallelism for DNN Training](2018-1806.03377-pipedream-generalized-pipeline-parallelism-for-dnn-training.md)**  

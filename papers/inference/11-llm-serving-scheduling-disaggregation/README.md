@@ -3,7 +3,7 @@
 複数requestを複数GPU / nodeで処理するLLM servingについて、request順、batch、prefill / decodeのGPU配分、KV再利用・転送、request移動などを調整し、latencyとresource効率を改善する研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（762本）
+## 自動生成の論文一覧（764本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/11-llm-serving-scheduling-disaggregation/)
 
@@ -1594,6 +1594,14 @@
   実装：✓ ・ リポジトリ内被引用：0  
   埋め込み型のモデル選択を秘密分散のマルチパーティ計算で実行し、エンコーダの非線形演算の置き換え、多段階蒸留、定数ラウンドのトップk探索で、平文と同等のルーティング品質と素朴な暗号実装の約20倍の高速化を両立する枠組み。
 
+- **2026-04 · [Large Language Models Explore by Latent Distilling](2026-2604.24927-large-language-models-explore-by-latent-distilling.md)**  
+  実装：[✓](https://github.com/LinesHogan/tLLM) ・ リポジトリ内被引用：0  
+  浅層→深層の表現遷移を予測する軽量モジュールの予測誤差を新規性としてデコードを誘導するサンプリング手法ESamp。バッチ共有のオンライン学習で並列候補が意味的に重ならないよう協調し、Pass@k効率と多様性をオーバーヘッド5%未満で改善した。
+
+- **2026-04 · [GLM-5 Serving Parameter Tuning for OpenClaw: Single-Deployment MaaS Inference Optimization for Long-Context Agent Workloads](2026-2607.02518-glm-5-serving-parameter-tuning-for-openclaw-single-deployment-maas-infer.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  長文脈エージェント負荷に合わせ、GLM-5サービングのチャンク化プリフィル・TP/PP配分・同時実行数を実測で調整した技術レポート。推奨構成3072／TP4／PP4／同時実行24は保守的基準比でスループット約11%増、平均TTFT 25.5%減、要求あたりコスト10.4%減を記録した。
+
 - **2026-04 · [FineServe: A Fine-Grained Dataset and Characterization of Global LLM Serving Workloads](2026-2607.19349-fineserve-a-fine-grained-dataset-and-characterization-of-global-llm-serv.md)**  
   実装：[✓](https://github.com/hihiztc1/FineServe) ・ リポジトリ内被引用：0  
   世界規模の商用プラットフォームから4か月・14.8億リクエストを収集し、アーキテクチャ・規模・タスク意図の軸で到着とトークン挙動の異質性を明らかにした実ワークロードデータセットと、その知見を再現する混成ワークロード生成器。
@@ -1792,13 +1800,13 @@
   実装：✓ ・ リポジトリ内被引用：28  
   新LLMを代表プロンプト群へのクラスタ別誤差ベクトルで表現し、ルータ再学習なしで動的モデルプールへ追加するUniRouteが、30超の未観測LLMを含む評価でK-NN/ZeroRouterを上回る。
 
+- **2025-02 · [ModServe: Modality- and Stage-Aware Resource Disaggregation for Scalable Multimodal Model Serving](2025-2502.00937-modserve.md)**  
+  実装：✓ ・ リポジトリ内被引用：27  
+  画像処理・画像符号化とテキスト生成を独立プールへ分離し、モダリティ別ルーティングと自動拡縮でLMMの末尾遅延とGPU費用を削減する。
+
 - **2025-04 · [semi-PD: Towards Efficient LLM Serving via Phase-Wise Disaggregated Computation and Unified Storage](2025-2504.19867-semi-pd-phase-wise-disaggregated-unified-storage.md)**  
   実装：✓ ・ リポジトリ内被引用：26  
   入力処理と逐次生成の計算をSM単位で分離しつつ高帯域メモリを共有し、完全分離方式のKV転送と保存容量の偏りを除いてエンドツーエンド遅延を最大2.58倍改善する。
-
-- **2025-02 · [ModServe: Modality- and Stage-Aware Resource Disaggregation for Scalable Multimodal Model Serving](2025-2502.00937-modserve.md)**  
-  実装：✓ ・ リポジトリ内被引用：26  
-  画像処理・画像符号化とテキスト生成を独立プールへ分離し、モダリティ別ルーティングと自動拡縮でLMMの末尾遅延とGPU費用を削減する。
 
 - **2025-01 · [Efficiently Serving Large Multimodal Models Using EPD Disaggregation](2025-2501.05460-efficiently-serving-large-multimodal-models-using-epd-disaggregation.md)**  
   実装：[✓](https://github.com/vbdi/epdserve) ・ リポジトリ内被引用：26  
@@ -2643,7 +2651,7 @@
   異種GPUとネットワークを容量付き有向グラフへ写像し、最大流を目的に層配置をMILPで決め、最大流比率に沿って要求ごとの経路を選ぶことで、固定パイプラインの遊休GPUと通信混雑を減らすLLMサービング方式。
 
 - **2024-10 · [GraphRouter: A Graph-based Router for LLM Selections](2024-2410.03834-graphrouter-a-graph-based-router-for-llm-selections.md)**  
-  実装：[✓](https://github.com/ulab-uiuc/GraphRouter) ・ リポジトリ内被引用：40  
+  実装：[✓](https://github.com/ulab-uiuc/GraphRouter) ・ リポジトリ内被引用：41  
   常に最大モデルを使うと費用が高く、常に最小モデルを使うと精度が不足する。従来の二択ルータやモデル名だけを埋め込む方式では、候補モデルが増えた場合や新しいモデルが登場した場合に適切な選択が難しい。原著の主表では、品質と費用を同等に重視した条件の報酬が0.209となり、比較対象の最高0.196を上回った。
 
 - **2024-04 · [Mélange: Cost Efficient Large Language Model Serving by Exploiting GPU Heterogeneity](2024-2404.14527-m-lange-cost-efficient-large-language-model-serving-by-exploiting-gpu-he.md)**  

@@ -16,7 +16,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 方向は異なるが、いずれも**KV cacheがdecode時のmemory容量やmemory bandwidthのボトルネックになることを直接緩和する**研究として扱う。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（774本）
+## 自動生成の論文一覧（776本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/07-kv-cache-optimization-compression/)
 
@@ -2119,6 +2119,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
   実装：✓ ・ リポジトリ内被引用：0  
   多頭潜在注意（multi-head latent 注意機構、MLA）はトークンごとのKVを低次元潜在へ圧縮するが、文脈の全トークンを保持し、注意計算も全長に対して行う。
 
+- **2026-04 · [Latent Phase-Shift Rollback: Inference-Time Error Correction via Residual Stream Monitoring and KV-Cache Steering](2026-2604.18567-latent-phase-shift-rollback-inference-time-error-correction-via-residual.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  残差ストリームの方向反転を検出してKVキャッシュを巻き戻し、ステアリングベクトルで再デコードする推論時誤り訂正LPSR。8BモデルでMATH-500を28.8%から44.0%へ改善し、検出最適層と修正最適層が異なるという解離現象も発見した。
+
 - **2026-04 · [High Throughput and Low Latency LLM Serving via Adaptive KV Caching](2026-e8ff0256681f-high-throughput-and-low-latency-llm-serving-via-adaptive-kv-caching.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   推論のデコード（デコード）段階では、過去トークンの鍵・値（KV）キャッシュが高帯域幅メモリ（HBM）を占有する一方、演算器であるストリーミング・マルチプロセッサ（SM）は遊休しやすい。従来のvLLMの退避・再計算は、主にメモリ不足で停止した要求のKV全体を扱う。
@@ -2170,6 +2174,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2026-03 · [Beyond Token Eviction: Mixed-Dimension Budget Allocation for Efficient KV Cache Compression](2026-2603.20616-beyond-token-eviction-mixed-dimension-budget-allocation-for-efficient-kv.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   MixedDimKVは、長文推論の鍵・値キャッシュ（key-value キャッシュ、KVキャッシュ）を「トークンを残すか破棄するか」だけで制御する従来の方式を拡張し、各トークンに異なる保持次元数を割り当てる圧縮方式である。
+
+- **2026-03 · [Benchmarking Compound AI Applications for Hardware-Software Co-Design](2026-2604.09593-benchmarking-compound-ai-applications-for-hardware-software-co-design.md)**  
+  実装：[✓](https://github.com/mit-caisys/caisys-bench) ・ リポジトリ内被引用：0  
+  複合AIアプリケーションの横断ベンチマークで、部品ごとの資源支配率と構成感度を実測し、キャッシュを意識したプロンプト再順序付けと粘着ルーティングで遅延とエネルギーを大きく改善できることを示した。
 
 - **2026-02 · [More Than a Quick Glance: Overcoming the Greedy Bias in KV-Cache Compression](2026-2602.02199-more-than-a-quick-glance-overcoming-the-greedy-bias-in-kv-cache-compress.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -3102,7 +3110,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
   累積注意のヘビーヒッターと最新トークンを動的保持し、20%程度のKV予算で品質を維持しながらメモリ・スループットを改善する。
 
 - **2023-05 · [GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints](2023-2305.13245-gqa.md)**  
-  実装：✓ ・ リポジトリ内被引用：444  
+  実装：✓ ・ リポジトリ内被引用：445  
   標準の多頭注意（Multi-Head 注意機構; MHA）は各クエリ頭に独立した鍵頭と値頭を持つため、復号時には全KV頭のキャッシュを読み出す必要がある。
 
 - **2023-10 · [Model Tells You What to Discard: Adaptive KV Cache Compression for LLMs](2023-2310.01801-fastgen.md)**  

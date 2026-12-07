@@ -35,10 +35,15 @@
   "selection_reason": "GPUのないCPUのみ推論という現実的なオンデバイス配置条件で、5つのローカルLLMをHumanEval-XとMBPP+上で評価し、精度・実行時間・エネルギー消費のトレードオフと、3-shotプロンプティングがコード品質を落とさず実行時間とエネルギーを改善することを計測した研究であり、ローカル／オンデバイスLLM推論の計測基盤への直接の貢献が確認できる。",
   "semantic_scholar_id": "ed37e917ba2613776d54893957cfc7da0e10d7fe",
   "source_url": "https://doi.org/10.1145/3786148.3788630",
-  "status": "ready",
+  "status": "superseded",
   "title": "Not All Local LLMs Are Equal: A Benchmark of Energy and Performance",
   "type": "research",
   "venue": "GREENS@ICSE",
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-07T12:44:42+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/19-inference-evaluation-benchmarking/2026-11a12b55d684-not-all-local-llms-are-equal-a-benchmark-of-energy-and-performance.md",
+  "represented_canonical_id": "DOI:10.1145/3786148.3788630",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }
