@@ -1,0 +1,210 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-5fb131d0783be36d-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-5fb131d0783b",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2612.07005",
+    "arXiv:2612.07221",
+    "arXiv:2612.07388",
+    "arXiv:2612.07395",
+    "arXiv:2612.07418",
+    "arXiv:2612.07603",
+    "arXiv:2612.07680",
+    "arXiv:2612.07902"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 8,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": false,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "c0e20f1310a14350882189eb7c5524d7f03b4ccf",
+  "raw_search_result_count": 8,
+  "retrieval_duplicate_filtered_count": 7,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 1,
+  "provider_progress": {
+    "requested_count": 8,
+    "status_counts": {
+      "allowed": 1,
+      "filtered_by_snapshot": 7,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-07T22:22:24.285006+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2612.07005",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:4a9aec69e1d58851db3f3564af8043c460315c02"
+    },
+    {
+      "requested_id": "arXiv:2612.07221",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:35ffd2bafcc44a89c44e939a568c011c40bc76bb"
+    },
+    {
+      "requested_id": "arXiv:2612.07388",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:04b3de4ac7ef94866e511d414d20b2600d7d767b"
+    },
+    {
+      "requested_id": "arXiv:2612.07395",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:3e481b6978fccb47fa1ad9cb27d92c7a2ab7ef91"
+    },
+    {
+      "requested_id": "arXiv:2612.07418",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.07603",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:3055a6f2efc8b31041e27bb740748c66a478af4b"
+    },
+    {
+      "requested_id": "arXiv:2612.07680",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:f4e835e5f5707e943ba436219969e8c8e9b72ca8"
+    },
+    {
+      "requested_id": "arXiv:2612.07902",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:e73d188adbcdb67e70200b638a27eb29c0bdefdc"
+    }
+  ],
+  "results": [
+    {
+      "title": "PACE: Predicting Action-Critical Evidence for KV Cache Compression in GUI Agents",
+      "source_url": "https://arxiv.org/abs/2612.07418",
+      "year": 2026,
+      "published": "2026-12-04",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Graphical user interface (GUI) agents powered by vision-language models use high-resolution screenshots to operate mobile, desktop, and web interfaces. The resulting long multimodal interaction histories increase key-value (KV) cache storage requirements and decoding costs, raising action latency and reducing prediction accuracy. However, existing KV cache compression methods often select entries using prefill attention and representations, which may not reflect the information needed for precise localization during action generation. Meanwhile, averaging attention over all response queries may further dilute the localization signal associated with coordinate queries. To address these challenges, we introduce PACE, a framework for Predicting Action-Critical Evidence for KV cache compression in GUI agents, which trains a prefill importance predictor using supervision from responses generated by a frozen teacher with the full KV cache, allowing KV selection to anticipate the information needed during action generation. To preserve the localization signal in this supervision, Localization-focused Supervision (LFS) assigns greater weight to coordinate queries when aggregating Joint-KV sensitivities into teacher importance scores. Experiments on five GUI benchmarks and two backbones show that PACE improves performance at low prompt token retention ratios, reaching 38.01% accuracy on ScreenSpot-Pro using UI-TARS-1.5-7B at 3% retention, exceeding the strongest evaluated baseline's 37.19% even at 10% retention.",
+      "identifiers": [
+        "SemanticScholar:7855305d0b9f7c9ea4e0c1f4e9f1e785f1e6c6a1"
+      ],
+      "semantic_scholar_id": "7855305d0b9f7c9ea4e0c1f4e9f1e785f1e6c6a1",
+      "canonical_id": "arXiv:2612.07418",
+      "arxiv_id": "2612.07418",
+      "authors": [
+        "Hao-Xiang Lei",
+        "Wei-Kai Xu",
+        "Yu-Han Zhan",
+        "Yun-Ren Feng",
+        "Si-Lin Zhou",
+        "Zhuo Chen",
+        "Li-Si Chen",
+        "Shuo Shang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2612.07418",
+      "identity_tokens": [
+        "id:SemanticScholar:7855305d0b9f7c9ea4e0c1f4e9f1e785f1e6c6a1",
+        "id:arXiv:2612.07418",
+        "title:pace predicting actioncritical evidence for kv cache compression in gui agents",
+        "url:https://arxiv.org/abs/2612.07418"
+      ],
+      "record": {
+        "title": "PACE: Predicting Action-Critical Evidence for KV Cache Compression in GUI Agents",
+        "source_url": "https://arxiv.org/abs/2612.07418",
+        "year": 2026,
+        "published": "2026-12-04",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Graphical user interface (GUI) agents powered by vision-language models use high-resolution screenshots to operate mobile, desktop, and web interfaces. The resulting long multimodal interaction histories increase key-value (KV) cache storage requirements and decoding costs, raising action latency and reducing prediction accuracy. However, existing KV cache compression methods often select entries using prefill attention and representations, which may not reflect the information needed for precise localization during action generation. Meanwhile, averaging attention over all response queries may further dilute the localization signal associated with coordinate queries. To address these challenges, we introduce PACE, a framework for Predicting Action-Critical Evidence for KV cache compression in GUI agents, which trains a prefill importance predictor using supervision from responses generated by a frozen teacher with the full KV cache, allowing KV selection to anticipate the information needed during action generation. To preserve the localization signal in this supervision, Localization-focused Supervision (LFS) assigns greater weight to coordinate queries when aggregating Joint-KV sensitivities into teacher importance scores. Experiments on five GUI benchmarks and two backbones show that PACE improves performance at low prompt token retention ratios, reaching 38.01% accuracy on ScreenSpot-Pro using UI-TARS-1.5-7B at 3% retention, exceeding the strongest evaluated baseline's 37.19% even at 10% retention.",
+        "identifiers": [
+          "SemanticScholar:7855305d0b9f7c9ea4e0c1f4e9f1e785f1e6c6a1"
+        ],
+        "semantic_scholar_id": "7855305d0b9f7c9ea4e0c1f4e9f1e785f1e6c6a1",
+        "canonical_id": "arXiv:2612.07418",
+        "arxiv_id": "2612.07418",
+        "authors": [
+          "Hao-Xiang Lei",
+          "Wei-Kai Xu",
+          "Yu-Han Zhan",
+          "Yun-Ren Feng",
+          "Si-Lin Zhou",
+          "Zhuo Chen",
+          "Li-Si Chen",
+          "Shuo Shang"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 3,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:d3155355585914d165939264d375d96fee9e2960999e3349dc430d87482e7ecb",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
