@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-7317eb258002b0e8-border-001",
+  "operation": "mark_borderline",
+  "canonical_id": "arXiv:2603.10781",
+  "reason": "一次全文を読解した結果、本論文の主貢献は、視覚言語モデルの内部活性のスカラー値をプロービングしてカテゴリ型VQAの分類器として使うSuper Neuronsの発見と、その分類精度・頑健性の評価である。副産物として、浅い層のニューロンで最初の生成トークンの時点で早期終了でき最大5.10倍の高速化が得られるとするが、これは生成そのものの高速化ではなく、カテゴリ分類タスクに限ってモデル出力を閾値分類器へ置き換えるもので、著者自身も対象をカテゴリ型VQAに限定すると明記している。LLM推論システム（生成のデコード、サービング、メモリ）への直接貢献は限定的なため、Research化せずborderlineとして記録する。",
+  "title": "Taking Shortcuts for Categorical VQA Using Super Neurons",
+  "identity_tokens": [
+    "arXiv:2603.10781"
+  ],
+  "linked_from": [],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7317eb258002",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}

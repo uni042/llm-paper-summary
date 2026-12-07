@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-9ed1d02f733292a7-border-001",
+  "operation": "mark_borderline",
+  "canonical_id": "arXiv:2603.16367",
+  "reason": "一次全文を読解した結果、本論文は入力依存ゲーティングでMLPのユニットを選択的に実行する条件付き計算の枠組みであり、機構自体はMoE推論や条件付き計算と発想を共有する。しかし評価はMNIST、CIFAR-10、Tiny ImageNet、Speech Commands、PBMC3k上の小規模MLPに限られ、TransformerやLLMへの適用・評価は一切なく、著者自身がTransformer拡張を今後の課題と明記している。計算量も実測の遅延ではなくゲート活性率に基づく代理指標（Compute Proxy、RelMAC）で、実効速度の裏づけがない。LLM推論システムへの直接の技術的貢献が現時点では確認できないため、Research化せずborderlineとして記録する。",
+  "title": "DynamicGate MLP Conditional Computation via Learned Structural Dropout and Input Dependent Gating for Functional Plasticity",
+  "identity_tokens": [
+    "arXiv:2603.16367"
+  ],
+  "linked_from": [],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9ed1d02f7332",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}
