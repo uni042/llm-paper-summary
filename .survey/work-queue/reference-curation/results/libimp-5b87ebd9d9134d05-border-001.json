@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5b87ebd9d9134d05-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2604.17433",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2604.17433",
+    "identity_tokens": [
+      "arXiv:2604.17433"
+    ],
+    "reason": "自己整合性に必要なサンプル数を、思考連鎖（CoT）とプログラム思考（PoT）のアンサンブルとベイズ合意モデルによる早期停止で2サンプルまで減らす推論戦略の研究である。生成回数の削減は推論コストに触れるが、貢献は推論アルゴリズムとサンプリング方針にあり、実行基盤・メモリ・スケジューリングといった推論システムへの技術的貢献は本文の範囲で確認できないためborderlineとする。",
+    "first_checked_at": "2026-12-07T03:42:15+00:00",
+    "last_checked_at": "2026-12-07T03:42:15+00:00",
+    "linked_from": [
+      "pool-remaining.json index 33 (worker-worklist-45.json research_audit)"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Self-Consistency from Only Two Samples: CoT-PoT Ensembling for Efficient LLM Reasoning"
+  },
+  "processed_at": "2026-12-07T03:42:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5b87ebd9d913",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

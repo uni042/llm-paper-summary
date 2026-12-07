@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-07T03:40:34+00:00",
-  "record_count": 13056,
+  "updated_at": "2026-12-07T03:42:18+00:00",
+  "record_count": 13066,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -211818,6 +211818,156 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Region-Level Policy Optimization for Fine-grained MLLM Perception"
+    },
+    "DOI:10.1145/3721427": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3721427",
+      "identity_tokens": [
+        "DOI:10.1145/3721427"
+      ],
+      "reason": "AIアクセラレータの資源共有における効率・公平性・安全性のサーベイであり、関連主題ではあるが、オープンアクセス本文を取得できなかった。OpenAlexではOAロケーションがなく、Semantic ScholarではopenAccessPdfがCLOSEDと示され、出版社（ACM）本文は購読制である。一次本文に基づくResearch化ができないため、OAなしを理由にborderlineとして記録する。再試行はしない。",
+      "first_checked_at": "2026-12-07T03:42:14+00:00",
+      "last_checked_at": "2026-12-07T03:42:14+00:00",
+      "linked_from": [
+        "pool-remaining.json index 43 (worker-worklist-45.json research_audit)"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "On Efficiency, Fairness and Security in AI Accelerator Resource Sharing: A Survey"
+    },
+    "arXiv:2506.07434": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2506.07434",
+      "identity_tokens": [
+        "arXiv:2506.07434"
+      ],
+      "reason": "弱いドラフトモデルで生成を始め、強いモデルへ切り替える弱から強へのデコードで、低資源での選好アライメントを実現する手法である。デコード時のモデル切替は推論過程を使うが、論文の主目的はアライメント品質の改善であり、時間効率の評価は副次的な一節にとどまる。推論の高速化や資源削減を目的とするシステム技術ではないためborderlineとする。",
+      "first_checked_at": "2026-12-07T03:42:15+00:00",
+      "last_checked_at": "2026-12-07T03:42:15+00:00",
+      "linked_from": [
+        "pool-remaining.json index 34 (worker-worklist-30.json research_audit)"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Well Begun is Half Done: Low-resource Preference Alignment by Weak-to-Strong Decoding"
+    },
+    "arXiv:2609.03675": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.03675",
+      "identity_tokens": [
+        "arXiv:2609.03675"
+      ],
+      "reason": "ストリーミング動画理解のために、新規性に基づくフレームフィルタリングとクエリ固有の証拠精緻化で処理するフレームを粗から細へ絞る手法である。視覚トークン量の削減は推論効率に触れるが、主たる貢献は動画理解の精度と効率の両立であり、対象はビデオLLMの入力選択に限られる。サービングやKVキャッシュ等の推論システム機構への直接の技術的貢献は本文の範囲で薄いため、境界としてborderlineとする。",
+      "first_checked_at": "2026-12-07T03:42:15+00:00",
+      "last_checked_at": "2026-12-07T03:42:15+00:00",
+      "linked_from": [
+        "pool-remaining.json index 30 (worker-worklist-30.json research_audit)"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "CoFiE: Coarse-to-Fine Evidence Selection for Efficient Streaming Video Understanding"
+    },
+    "arXiv:2604.17433": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.17433",
+      "identity_tokens": [
+        "arXiv:2604.17433"
+      ],
+      "reason": "自己整合性に必要なサンプル数を、思考連鎖（CoT）とプログラム思考（PoT）のアンサンブルとベイズ合意モデルによる早期停止で2サンプルまで減らす推論戦略の研究である。生成回数の削減は推論コストに触れるが、貢献は推論アルゴリズムとサンプリング方針にあり、実行基盤・メモリ・スケジューリングといった推論システムへの技術的貢献は本文の範囲で確認できないためborderlineとする。",
+      "first_checked_at": "2026-12-07T03:42:15+00:00",
+      "last_checked_at": "2026-12-07T03:42:15+00:00",
+      "linked_from": [
+        "pool-remaining.json index 33 (worker-worklist-45.json research_audit)"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Self-Consistency from Only Two Samples: CoT-PoT Ensembling for Efficient LLM Reasoning"
+    },
+    "DOI:10.1109/mm.2025.3592570": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/mm.2025.3592570",
+      "identity_tokens": [
+        "DOI:10.1109/mm.2025.3592570"
+      ],
+      "reason": "SambaNova SN40Lデータフローアクセラレータ上での投機的デコードの実装報告であり主題自体は範囲内だが、オープンアクセス本文を取得できなかった。OpenAlexではOAロケーションがなく、Semantic ScholarでもopenAccessPdfは提供されず、出版社（IEEE Micro）本文は購読制で、著者版の公開も検索で確認できなかった。一次本文に基づくResearch化ができないため、OAなしを理由にborderlineとして記録する。再試行はしない。",
+      "first_checked_at": "2026-12-07T03:42:15+00:00",
+      "last_checked_at": "2026-12-07T03:42:15+00:00",
+      "linked_from": [
+        "pool-remaining.json index 44 (worker-worklist-30.json research_audit)"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Speculative Decoding on the SN40L Reconfigurable Dataflow Unit"
+    },
+    "arXiv:2509.23314": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.23314",
+      "identity_tokens": [
+        "arXiv:2509.23314"
+      ],
+      "reason": "再帰深度トランスフォーマーの潜在ダイナミクスを二つのスケールで実測分析し、幾何学に着想を得た早期終了のトレードオフを小規模に比較した実証研究である。早期終了は推論効率に触れるが、論文の中心はアーキテクチャ内部動態の観測と分析であり、推論システムとしての機構提案や提供基盤での評価は本文の範囲で限定的なためborderlineとする。",
+      "first_checked_at": "2026-12-07T03:42:16+00:00",
+      "last_checked_at": "2026-12-07T03:42:16+00:00",
+      "linked_from": [
+        "pool-remaining.json index 38 (worker-worklist-30.json research_audit)"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Two-Scale Latent Dynamics for Recurrent-Depth Transformers"
+    },
+    "DOI:10.23919/date56975.2023.10137196": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.23919/date56975.2023.10137196",
+      "identity_tokens": [
+        "DOI:10.23919/date56975.2023.10137196"
+      ],
+      "reason": "階層型ビジョントランスフォーマーのウィンドウアテンション向け再構成可能アクセラレータであり主題はハードウェア加速だが、オープンアクセス本文を取得できなかった。OpenAlexではOAロケーションがなく、Semantic ScholarではopenAccessPdfがCLOSEDと示され、出版社（IEEE）ページは購読制である。一次本文に基づくResearch化ができないため、OAなしを理由にborderlineとして記録する。再試行はしない。",
+      "first_checked_at": "2026-12-07T03:42:16+00:00",
+      "last_checked_at": "2026-12-07T03:42:16+00:00",
+      "linked_from": [
+        "pool-remaining.json index 41 (worker-worklist-45.json research_audit)"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "RAWAtten: Reconfigurable Accelerator for Window Attention in Hierarchical Vision Transformers"
+    },
+    "arXiv:2506.00329": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2506.00329",
+      "identity_tokens": [
+        "arXiv:2506.00329"
+      ],
+      "reason": "テキストから動画を生成する拡散トランスフォーマーについて、層の出力を適応的に再利用して生成を高速化する手法である。推論の高速化そのものは扱うが、対象は拡散モデルの動画生成であり、本サーベイの対象であるLLM推論システム（サービング、KVキャッシュ、デコード機構等）とは実行モデルが異なる。隣接領域の高速化としてborderlineとする。",
+      "first_checked_at": "2026-12-07T03:42:16+00:00",
+      "last_checked_at": "2026-12-07T03:42:16+00:00",
+      "linked_from": [
+        "pool-remaining.json index 36 (worker-worklist-30.json research_audit)"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Foresight: Adaptive Layer Reuse for Accelerated and High-Quality Text-to-Video Generation"
+    },
+    "arXiv:2410.08481": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2410.08481",
+      "identity_tokens": [
+        "arXiv:2410.08481"
+      ],
+      "reason": "生成中にフレーズ単位の動的語彙を構築し、動的フレーズ符号化器で言語モデリングと生成の質を高める手法である。系列圧縮の評価はあるものの、主題は語彙表現と生成品質であり、推論の実行基盤・スループット・メモリに関するシステム技術の提案ではない。本文を読んだ範囲で推論システムへの直接貢献は薄いためborderlineとする。",
+      "first_checked_at": "2026-12-07T03:42:17+00:00",
+      "last_checked_at": "2026-12-07T03:42:17+00:00",
+      "linked_from": [
+        "pool-remaining.json index 37 (worker-worklist-45.json research_audit)"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Generation with Dynamic Vocabulary"
+    },
+    "arXiv:2506.18952": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2506.18952",
+      "identity_tokens": [
+        "arXiv:2506.18952"
+      ],
+      "reason": "限られた計算予算での質問応答のために、階層的系列蒸留、適応的文脈圧縮を伴う検索拡張生成、低ビット最適化を組み合わせたRAGパイプラインの提案である。効率を掲げるものの、貢献は応用パイプラインの構成と精度・費用の実測にあり、推論基盤そのものの機構（実行時、キャッシュ、スケジューリング）への技術的貢献は本文の範囲で薄いためborderlineとする。",
+      "first_checked_at": "2026-12-07T03:42:18+00:00",
+      "last_checked_at": "2026-12-07T03:42:18+00:00",
+      "linked_from": [
+        "pool-remaining.json index 42 (worker-worklist-30.json research_audit)"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LLMs on a Budget? Say HOLA"
     }
   }
 }

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-56eafd5cff3affee-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2609.03675",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2609.03675",
+    "identity_tokens": [
+      "arXiv:2609.03675"
+    ],
+    "reason": "ストリーミング動画理解のために、新規性に基づくフレームフィルタリングとクエリ固有の証拠精緻化で処理するフレームを粗から細へ絞る手法である。視覚トークン量の削減は推論効率に触れるが、主たる貢献は動画理解の精度と効率の両立であり、対象はビデオLLMの入力選択に限られる。サービングやKVキャッシュ等の推論システム機構への直接の技術的貢献は本文の範囲で薄いため、境界としてborderlineとする。",
+    "first_checked_at": "2026-12-07T03:42:15+00:00",
+    "last_checked_at": "2026-12-07T03:42:15+00:00",
+    "linked_from": [
+      "pool-remaining.json index 30 (worker-worklist-30.json research_audit)"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "CoFiE: Coarse-to-Fine Evidence Selection for Efficient Streaming Video Understanding"
+  },
+  "processed_at": "2026-12-07T03:42:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-56eafd5cff3a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

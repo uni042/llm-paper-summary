@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f4cb9b3cdc72289d-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2506.18952",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2506.18952",
+    "identity_tokens": [
+      "arXiv:2506.18952"
+    ],
+    "reason": "限られた計算予算での質問応答のために、階層的系列蒸留、適応的文脈圧縮を伴う検索拡張生成、低ビット最適化を組み合わせたRAGパイプラインの提案である。効率を掲げるものの、貢献は応用パイプラインの構成と精度・費用の実測にあり、推論基盤そのものの機構（実行時、キャッシュ、スケジューリング）への技術的貢献は本文の範囲で薄いためborderlineとする。",
+    "first_checked_at": "2026-12-07T03:42:18+00:00",
+    "last_checked_at": "2026-12-07T03:42:18+00:00",
+    "linked_from": [
+      "pool-remaining.json index 42 (worker-worklist-30.json research_audit)"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "LLMs on a Budget? Say HOLA"
+  },
+  "processed_at": "2026-12-07T03:42:18+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f4cb9b3cdc72",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

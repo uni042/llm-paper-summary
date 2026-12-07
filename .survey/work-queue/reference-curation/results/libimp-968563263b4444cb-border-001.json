@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-968563263b4444cb-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2506.00329",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2506.00329",
+    "identity_tokens": [
+      "arXiv:2506.00329"
+    ],
+    "reason": "テキストから動画を生成する拡散トランスフォーマーについて、層の出力を適応的に再利用して生成を高速化する手法である。推論の高速化そのものは扱うが、対象は拡散モデルの動画生成であり、本サーベイの対象であるLLM推論システム（サービング、KVキャッシュ、デコード機構等）とは実行モデルが異なる。隣接領域の高速化としてborderlineとする。",
+    "first_checked_at": "2026-12-07T03:42:16+00:00",
+    "last_checked_at": "2026-12-07T03:42:16+00:00",
+    "linked_from": [
+      "pool-remaining.json index 36 (worker-worklist-30.json research_audit)"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Foresight: Adaptive Layer Reuse for Accelerated and High-Quality Text-to-Video Generation"
+  },
+  "processed_at": "2026-12-07T03:42:16+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-968563263b44",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
