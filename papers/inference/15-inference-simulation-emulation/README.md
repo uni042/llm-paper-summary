@@ -92,6 +92,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
   実装：✓ ・ リポジトリ内被引用：3  
   LLMの推論ではモデル重みだけでなく、各層で生じる活性化と、長い入力履歴を保持する鍵・値キャッシュ（KVキャッシュ）がメモリ容量・帯域・演算器の面積を消費する。重みだけを4ビット整数へ量子化しても、活性化がFP16のままでは浮動小数点と整数の混合積和演算を処理する回路が必要になる。
 
+- **2026-11 · [HyPAIC: Personal AI Computer with High Bandwidth Flash for High Performance Trillion-Parameter LLM Inference](2026-2611.04144-hypaic-personal-ai-computer-with-high-bandwidth-flash-for-high-performan.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  容量不足の個人用AI計算機へ高帯域フラッシュを組み込み、重みは読み取り専用でフラッシュへ、実行時データはLPDDRへ置く配置で、1兆級MoEを1台で動かし電力あたり性能を最大3.59倍にしたアーキテクチャ提案。
+
 - **2026-05 · [MoE-Hub: Taming Software Complexity for Seamless MoE Overlap with Hardware-Accelerated Communication on Multi-GPU Systems](2026-2605.05888-moe-hub-taming-software-complexity-for-seamless-moe-overlap-with-hardwar.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   提案方式は、ルータが決めた論理宛先だけでトークン行を送信できるst.rowsp命令と、受信側で実際の格納行を割り当てるアドレス割当装置（Address Allocation Unit; AAU）を導入する。
@@ -111,10 +115,6 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2026-05 · [BAGEN: Are LLM Agents Budget-Aware?](2026-2606.00198-bagen-are-llm-agents-budget-aware.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   通常の評価では、タスクの成否と終了後の消費トークン数を記録するが、実行途中のエージェント自身が残りの必要予算を理解していたかは別問題である。BAGEN（Budget-Aware Agent）は、残予算の自己推定を独立した能力として定義し、途中状態ごとに「完了に必要な資源の下限・上限」または「完了不可能」を回答させる評価枠組みを提案する。
-
-- **2026-11 · [HyPAIC: Personal AI Computer with High Bandwidth Flash for High Performance Trillion-Parameter LLM Inference](2026-2611.04144-hypaic-personal-ai-computer-with-high-bandwidth-flash-for-high-performan.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  容量不足の個人用AI計算機へ高帯域フラッシュを組み込み、重みは読み取り専用でフラッシュへ、実行時データはLPDDRへ置く配置で、1兆級MoEを1台で動かし電力あたり性能を最大3.59倍にしたアーキテクチャ提案。
 
 - **2026-10 · [ePACT: Energy-Performance-Aware Commitment Tracking for LLM Serving](2026-2610.01784-epact-energy-performance-aware-commitment-tracking-for-llm-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -650,6 +650,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
   実装：✓ ・ リポジトリ内被引用：5  
   AndaはこのFP-INT行列積を対象に、活性値の格納形式、各演算モジュールへ割り当てる精度、専用回路の三つを共同最適化する研究である。
 
+- **2024-12 · [Distributed Inference with Minimal Off-Chip Traffic for Transformers on Low-Power MCUs](2024-2412.04372-distributed-inference-with-minimal-off-chip-traffic-for-transformers-on-.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  重みを複製しないテンソル並列型分割で小型Transformerを複数MCUへ分散し、オンチップだけで推論してオフチップアクセスを消す方式。シミュレーションでTinyLlama自己回帰が8チップ26.1倍、MobileBERTが4チップ4.7倍の高速化を示した。
+
 - **2024-11 · [SoftmAP: Software-Hardware Co-design for Integer-Only Softmax on Associative Processors](2024-2411.17847-softmap-software-hardware-co-design-for-integer-only-softmax-on-associat.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   ソフトマックスの指数関数を整数のみの2次多項式近似へ置き換え、ビットシリアル・ワードパラレルな連想プロセッサへ写像する協調設計SoftmAPの研究。精度が保てる混合精度の選定と、GPU比で最大3桁のエネルギー削減見積もりを示した。
@@ -661,10 +665,6 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2024-12 · [TruncFormer: Private LLM Inference Using Only Truncations](2024-2412.01042-truncformer-private-llm-inference-using-only-truncations.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   非線形演算を加算・乗算・切り捨ての列へ展開し、切り捨てを溢れが起きる場所だけへ静的に置くことで、任意の言語モデルへ使えるプライベート推論の変換枠組み。
-
-- **2024-12 · [Distributed Inference with Minimal Off-Chip Traffic for Transformers on Low-Power MCUs](2024-2412.04372-distributed-inference-with-minimal-off-chip-traffic-for-transformers-on-.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  重みを複製しないテンソル並列型分割で小型Transformerを複数MCUへ分散し、オンチップだけで推論してオフチップアクセスを消す方式。シミュレーションでTinyLlama自己回帰が8チップ26.1倍、MobileBERTが4チップ4.7倍の高速化を示した。
 
 - **2024-09 · [CMN: a co-designed neural architecture search for efficient computing-in-memory-based mixture-of-experts](2024-26667446fd09-cmn-a-co-designed-neural-architecture-search-for-efficient-computing-in-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
