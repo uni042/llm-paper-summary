@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5fb131d0783be36d-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.07748",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.07748",
+    "identity_tokens": [
+      "arXiv:2612.07748"
+    ],
+    "reason": "要旨を確認した結果、本論文はオンポリシー蒸留で候補部分集合への制限付きKLと完了を待たない固定長ウィンドウ提出により教師付きトークン訓練スループットを29.1%上げるDWCを提案するが、主目的は蒸留の訓練効率であり、同期境界でのKVキャッシュ再構築回避も訓練側の副次的機構に留まり、推論サービングへの直接貢献は薄いためborderlineとした。",
+    "first_checked_at": "2026-12-07T22:19:05+00:00",
+    "last_checked_at": "2026-12-07T22:19:05+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Distillation Without Completion: Decoupling On-Policy Distillation from Full Vocabularies and Full Rollouts"
+  },
+  "processed_at": "2026-12-07T22:19:05+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5fb131d0783b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

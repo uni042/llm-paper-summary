@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5fb131d0783be36d-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2612.07540",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2612.07540",
+    "identity_tokens": [
+      "arXiv:2612.07540"
+    ],
+    "reason": "要旨を確認した結果、本論文は量子化された全結合ReLUネットワークをブラックボックス問い合わせだけで復元する暗号解析的モデル抽出攻撃をfloat32・int16活性化へ拡張したものであり、対象はエッジデバイス上の小規模ネットワークのセキュリティ評価であって、LLM推論・サービングの実行機構への貢献ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-07T22:19:05+00:00",
+    "last_checked_at": "2026-12-07T22:19:05+00:00",
+    "linked_from": [],
+    "title": "Cryptanalytic Extraction of Deeper Quantized Neural Networks Beyond float64"
+  },
+  "processed_at": "2026-12-07T22:19:05+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5fb131d0783b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

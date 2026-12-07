@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-12-07T17:34:29+00:00",
-  "record_count": 26864,
+  "updated_at": "2026-12-07T22:19:07+00:00",
+  "record_count": 26865,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -414833,9 +414833,9 @@
         "id:arXiv:2612.07278",
         "url:https://arxiv.org/abs/2612.07278"
       ],
-      "reason": "Convergence-aware visual token routing for LiDAR-guided 3D driving scene reconstruction with Diffusion Transformers; autonomous-driving vision application outside LLM systems.",
+      "reason": "要旨を確認した結果、本論文はLiDAR誘導の運転シーン再構成で拡散モデルの一様なデノイジングが冗長な問題に対し、収束した視覚トークンをDiT推論から迂回させるSwiftCrafterを提案するものであり、KVキャッシュはLiDAR特徴の再計算回避という付随的用途に留まり、主目的は3次元シーン再構成であってLLM推論システムへの貢献ではないためunrelatedとした。",
       "first_checked_at": "2026-12-07T17:34:27+00:00",
-      "last_checked_at": "2026-12-07T17:34:27+00:00",
+      "last_checked_at": "2026-12-07T22:19:05+00:00",
       "linked_from": [],
       "title": "SwiftCrafter: Convergence-Aware Token Routing for Efficient LiDAR-Guided Driving Scene Reconstruction"
     },
@@ -414847,9 +414847,9 @@
         "id:arXiv:2612.07400",
         "url:https://arxiv.org/abs/2612.07400"
       ],
-      "reason": "Evolutionary optimization of prompt instructions and few-shot demonstrations for tabular classification; application-level prompting outside LLM inference/training systems.",
+      "reason": "要旨を確認した結果、本論文はLLMによる表形式分類で分類指示文と少数ショット事例の選択を進化的枠組みで共同最適化し従来の機械学習分類器と比較するものであり、適応はモデル内部ではなく文脈情報の最適化にあり、LLM推論・サービングの実行機構への貢献ではないためunrelatedとした。",
       "first_checked_at": "2026-12-07T17:34:27+00:00",
-      "last_checked_at": "2026-12-07T17:34:27+00:00",
+      "last_checked_at": "2026-12-07T22:19:05+00:00",
       "linked_from": [],
       "title": "Evolutionary In-Context Learning for Classification with Large Language Models"
     },
@@ -415048,6 +415048,18 @@
         "papers/inference/99-other-inference-systems/2021-3c0f54f14532-berxit-early-exiting-for-bert-with-better-fine-tuning-and-extension-to-r.md"
       ],
       "title": "ViTNT-FIQA: Training-Free Face Image Quality Assessment With Vision Transformers"
+    },
+    "arXiv:2612.07540": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.07540",
+      "identity_tokens": [
+        "arXiv:2612.07540"
+      ],
+      "reason": "要旨を確認した結果、本論文は量子化された全結合ReLUネットワークをブラックボックス問い合わせだけで復元する暗号解析的モデル抽出攻撃をfloat32・int16活性化へ拡張したものであり、対象はエッジデバイス上の小規模ネットワークのセキュリティ評価であって、LLM推論・サービングの実行機構への貢献ではないためunrelatedとした。",
+      "first_checked_at": "2026-12-07T22:19:05+00:00",
+      "last_checked_at": "2026-12-07T22:19:05+00:00",
+      "linked_from": [],
+      "title": "Cryptanalytic Extraction of Deeper Quantized Neural Networks Beyond float64"
     }
   }
 }

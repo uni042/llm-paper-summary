@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-07T17:34:29+00:00",
-  "record_count": 13219,
+  "updated_at": "2026-12-07T22:19:07+00:00",
+  "record_count": 13221,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -214308,9 +214308,9 @@
         "id:arXiv:2612.06975",
         "url:https://arxiv.org/abs/2612.06975"
       ],
-      "reason": "Demonstrates divergence between KV eviction and quantization importance rankings in VLN agents via OpKV; focused on vision-language navigation despite generalizable KV compression insight.",
+      "reason": "要旨を確認した結果、本論文は視覚言語ナビゲーションで視覚KVキャッシュの削除と量子化を単一のアテンション重要度で決める前提を問い直し、削除はアテンション・精度配分は再構成損失で決めるOpKVにより約18倍圧縮でも成功率を保持するが、対象はVLNエージェントの視覚KVに限定された応用固有の評価とオラクル分析が中心で、汎用的なLLMサービング機構としての貢献は限定的なためborderlineとした。",
       "first_checked_at": "2026-12-07T17:34:27+00:00",
-      "last_checked_at": "2026-12-07T17:34:27+00:00",
+      "last_checked_at": "2026-12-07T22:19:05+00:00",
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "How Far Can We Compress? On the Limits of KV Caching for Vision-and-Language Navigation"
@@ -214435,6 +214435,32 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Zeroth-Order Optimization at the Edge of Stability"
+    },
+    "arXiv:2612.07778": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.07778",
+      "identity_tokens": [
+        "arXiv:2612.07778"
+      ],
+      "reason": "要旨を確認した結果、本論文は親参照と新規ブロック数だけで完全なプロンプト接頭辞のKVキャッシュ同一性を再構成できることを示しPrefixSimの再演でトレースが保持すべき情報を定めるものだが、提案はサービング実行機構そのものではなくトレース表現と再演忠実度の方法論であり、推論システムへの直接の性能機構は提示されていないためborderlineとした。",
+      "first_checked_at": "2026-12-07T22:19:05+00:00",
+      "last_checked_at": "2026-12-07T22:19:05+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "What a KV-Cache Trace Must Preserve for Replay"
+    },
+    "arXiv:2612.07748": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.07748",
+      "identity_tokens": [
+        "arXiv:2612.07748"
+      ],
+      "reason": "要旨を確認した結果、本論文はオンポリシー蒸留で候補部分集合への制限付きKLと完了を待たない固定長ウィンドウ提出により教師付きトークン訓練スループットを29.1%上げるDWCを提案するが、主目的は蒸留の訓練効率であり、同期境界でのKVキャッシュ再構築回避も訓練側の副次的機構に留まり、推論サービングへの直接貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-07T22:19:05+00:00",
+      "last_checked_at": "2026-12-07T22:19:05+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Distillation Without Completion: Decoupling On-Policy Distillation from Full Vocabularies and Full Rollouts"
     }
   }
 }
