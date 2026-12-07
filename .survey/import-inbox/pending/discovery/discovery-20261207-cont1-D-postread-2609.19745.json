@@ -1,0 +1,26 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261207-cont1-D",
+ "reference_main_sha": "0f2ff2a721a9ee323df44dd8b47497b65b343a57",
+ "record_count": 1,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2609.19745",
+   "identity_tokens": [
+    "arXiv:2609.19745"
+   ],
+   "title": "Region-Level Policy Optimization for Fine-grained MLLM Perception",
+   "reason": "Research着手時の一次全文読解で、本論文の中核はMLLMの細粒度知覚を改善するための領域提案ネットワーク（RPN）を領域単位の強化学習（Vision-RL2）で学習する学習手法であると判明した。粗い視点で位置を特定し選択領域へ解像度を集中させる解像度分離は推論時の視覚トークン削減と遅延改善を動機としており推論コストの比較も含むが、推論システムとしての新規機構は学習済み提案器の利用に限られ、貢献の中心は知覚精度を上げるための学習アルゴリズムにある。推論システムへの直接の技術的貢献が薄いためResearch化せずborderlineとして記録する。",
+   "source_url": "https://arxiv.org/abs/2609.19745",
+   "body_check": "research_fulltext_relevance_review: arXiv PDF full text read (abstract, introduction, method, inference-cost analysis); core contribution is region-level RL training of a proposal network for MLLM perception, inference token/latency reduction is a secondary effect of the trained proposer",
+   "first_checked_at": "2026-12-07T12:38:51+09:00",
+   "last_checked_at": "2026-12-07T12:38:51+09:00",
+   "linked_from": [],
+   "origin": "research_postread_relevance",
+   "worklist_rank": 5
+  }
+ ]
+}

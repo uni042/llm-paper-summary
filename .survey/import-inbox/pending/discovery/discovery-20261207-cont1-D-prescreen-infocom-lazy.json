@@ -1,0 +1,26 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261207-cont1-D",
+ "reference_main_sha": "0f2ff2a721a9ee323df44dd8b47497b65b343a57",
+ "record_count": 1,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/INFOCOM59046.2026.11571457",
+   "identity_tokens": [
+    "DOI:10.1109/INFOCOM59046.2026.11571457"
+   ],
+   "title": "Lazy but Efficient: Layer-Wise Task Scheduling with Lazy Pulling for Fast Serverless Inference",
+   "reason": "主題はサーバレス推論の層単位タスクスケジューリングであり対象範囲内だが、一次全文を取得できなかった。OpenAlexではOA状態がclosedでbest_oa_locationがなくリポジトリ全文もなし、Semantic ScholarでもopenAccessPdfはCLOSEDであり、正本はIEEE INFOCOM 2026の購読制ページである。購読の壁を迂回する手段は使わず、本文取得不可（closed access／OAなし）として既存の微妙リスト経路へ理由付きで記録し、新しい証拠がある場合のみ再検討する。",
+   "source_url": "https://doi.org/10.1109/INFOCOM59046.2026.11571457",
+   "body_check": "prescreen_oa_recovery: OpenAlex work record checked (oa_status=closed, best_oa_location=null, any_repository_has_fulltext=false), Semantic Scholar graph record checked (openAccessPdf status=CLOSED), publisher DOI landing is IEEE subscription; abstract_not_read_beyond_registry_metadata; fulltext_not_obtained",
+   "first_checked_at": "2026-12-07T12:38:51+09:00",
+   "last_checked_at": "2026-12-07T12:38:51+09:00",
+   "linked_from": [],
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 8
+  }
+ ]
+}
