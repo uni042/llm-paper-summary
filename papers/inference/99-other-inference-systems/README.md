@@ -2680,6 +2680,10 @@
   実装：[✓](https://figshare.com/s/1a30559050bc43d5fefd) ・ リポジトリ内被引用：1  
   自前ホストのCodeLLMサービングで、最終利用時刻・再読み込み時間・将来需要・タスク重要度の4要素からエビクションスコアを計算して追い出し先を決めるCACEを提案し、LRU比でTTFT最大70%減・読み込みオーバーヘッド最大31%減を実機で示した研究。
 
+- **2025-06 · [Attention2D: Communication Efficient Distributed Self-Attention Mechanism](2025-2503.15758-attention2d-communication-efficient-distributed-self-attention-mechanism.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  長文脈の自己注意をGPU間で分割する際、Ring 注意機構などの従来の一次元コンテキスト並列では、各GPUが自分のクエリ部分を担当しても、全てのキー・バリュー（KV）を順に受け取る必要がある。A100を16枚または64枚使用したGPT-3型モデルの学習では、Ring 注意機構に対してNOがそれぞれ2.4倍以上・4倍以上の学習性能を示す。
+
 - **2025-05 · [Lossless Token Sequence Compression via Meta-Tokens](2025-2506.00307-lossless-token-sequence-compression-via-meta-tokens.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   繰り返すトークン部分列をプロンプト専用辞書付きのメタトークンへ置換する無損失なプロンプト圧縮で、木構造理解では27パーセント短縮しても精度低下が1ポイント未満にとどまる方式。
@@ -3171,10 +3175,6 @@
 - **2025-06 · [Don't Pay Attention](2025-2506.11305-don-t-pay-attention.md)**  
   実装：[✓](https://github.com/rimads/avey-dpa) ・ リポジトリ内被引用：0  
   本論文は、Transformerの自己注意とRNN系の再帰状態の双方を用いず、長い系列から関連部分だけを選択してトークン間の相互作用を計算する言語モデルAveyを提案する。一方、一般NLPのゼロショット平均精度は1.52BではTransformer++の52.54%に対してAveyは51.53%で、全面的な品質優位ではない。
-
-- **2025-06 · [Attention2D: Communication Efficient Distributed Self-Attention Mechanism](2025-2503.15758-attention2d-communication-efficient-distributed-self-attention-mechanism.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  長文脈の自己注意をGPU間で分割する際、Ring 注意機構などの従来の一次元コンテキスト並列では、各GPUが自分のクエリ部分を担当しても、全てのキー・バリュー（KV）を順に受け取る必要がある。A100を16枚または64枚使用したGPT-3型モデルの学習では、Ring 注意機構に対してNOがそれぞれ2.4倍以上・4倍以上の学習性能を示す。
 
 - **2025-06 · [Advancing Decoding Strategies: Enhancements in Locally Typical Sampling for LLMs](2025-2506.05387-advancing-decoding-strategies-enhancements-in-locally-typical-sampling-f.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -3805,7 +3805,7 @@
   大規模言語モデルの回転位置埋め込み（Rotary Position Embedding、RoPE）は、クエリとキーを位置に応じた角度だけ回転し、両者の内積が相対位置を反映するように設計される。128Kまでのパスキー検索では7B・13Bとも平均正答率99.4%を報告する。
 
 - **2023-10 · [Ring Attention with Blockwise Transformers for Near-Infinite Context](2023-2310.01889-ring-attention-blockwise-transformers.md)**  
-  実装：[✓](https://github.com/lhao499/llm_large_context) ・ リポジトリ内被引用：134  
+  実装：[✓](https://github.com/lhao499/llm_large_context) ・ リポジトリ内被引用：135  
   キー・値ブロックをリング転送しながらブロック注意計算を重畳し、系列長に依存しない活性化メモリで最大文脈長をデバイス数に比例して拡張する分散注意方式。
 
 - **2023-04 · [Learning to Compress Prompts with Gist Tokens](2023-2304.08467-learning-to-compress-prompts-with-gist-tokens.md)**  

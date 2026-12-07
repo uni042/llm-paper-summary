@@ -137,6 +137,10 @@
   実装：✓ ・ リポジトリ内被引用：1  
   短い流入急増が接頭辞キャッシュの溢れとセッション滞留のフィードバックで持続障害になる準安定障害を実機で示し、流体モデルで脆弱条件を導いた上で、固定優先度・予測ピークによる受付制限・デコードメモリ貸し出しで防ぐ方式を提案した。
 
+- **2026-10 · [vLLM-Omni Technical Report: A Unified Serving Runtime for Omni-Modality Generation](2026-2610.09307-vllm-omni-technical-report-a-unified-serving-runtime-for-omni-modality-g.md)**  
+  実装：[✓](https://github.com/vllm-project/vllm-omni) ・ リポジトリ内被引用：1  
+  自己回帰・拡散・全二重音声・ロボット行動等の異種マルチステージ生成を、中央オーケストレータ・StagePool レプリカ群・OmniConnector（共有メモリ／RDMA データプレーン）と asyncchunk・セッション制御で統合する vLLM-Omni のアーキテクチャおよび H100/H200 実機評価を体系報告した。
+
 - **2026-10 · [Taking Tokenization off the Host for Agentic LLM Serving](2026-2610.13325-taking-tokenization-off-the-host-for-agentic-llm-serving.md)**  
   実装：[✓](https://github.com/Msiavashi/GraphTok) ・ リポジトリ内被引用：1  
   符号化の全工程を1つのCUDAグラフとしてGPUで実行するトークン化器で、参照と同一のトークン番号を保ったまま、接頭辞活用時の応答開始を2倍以上速くし、前面の供給能力を大きく広げた。
@@ -250,10 +254,6 @@
 - **2026-11 · [Bursts That Outlast Themselves: Persistent Degradation in Prefix-Cached Agent Serving](2026-2611.13412-bursts-that-outlast-themselves-persistent-degradation-in-prefix-cached-a.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   数分のバーストがKVプールを溢れさせ、ヒット率約1割の劣化が負荷回復後も続く準安定故障を対照実験で示し、受付済みセッションの一時停止とKV需要の予算制御が回復と予防に効くことを示した研究。
-
-- **2026-10 · [vLLM-Omni Technical Report: A Unified Serving Runtime for Omni-Modality Generation](2026-2610.09307-vllm-omni-technical-report-a-unified-serving-runtime-for-omni-modality-g.md)**  
-  実装：[✓](https://github.com/vllm-project/vllm-omni) ・ リポジトリ内被引用：0  
-  自己回帰・拡散・全二重音声・ロボット行動等の異種マルチステージ生成を、中央オーケストレータ・StagePool レプリカ群・OmniConnector（共有メモリ／RDMA データプレーン）と asyncchunk・セッション制御で統合する vLLM-Omni のアーキテクチャおよび H100/H200 実機評価を体系報告した。
 
 - **2026-10 · [Thought Blocks: Non-Autoregressive Latent Communication for Multi-Agent Systems via Trajectory-to-State Compilation](2026-2610.23056-thought-blocks-non-autoregressive-latent-communication-for-multi-agent-s.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
