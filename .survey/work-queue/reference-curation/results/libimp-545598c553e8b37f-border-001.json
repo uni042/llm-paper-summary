@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-545598c553e8b37f-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2606.07383",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2606.07383",
+    "identity_tokens": [
+      "arXiv:2606.07383"
+    ],
+    "reason": "一次全文を読んだ。RhinoVLAはロボット操作のための視覚言語行動（VLA）モデルであり、トークン効率の良いQwen3-VLバックボーン、View Registry、72次元の物理状態行動スロット、ロボット別LoRAという統一インターフェースと、エッジSoC（Huixi R1）へのハードウェア意識的コンパイル・混合精度・並列視覚符号化による11.69Hzのエンドツーエンド推論を報告する。推論の高速化要素は含むものの、論文の主たる貢献はロボットポリシーモデルと異種ロボット間の学習インターフェースであり、評価の中心も操作タスクの成功率である。対象範囲であるLLM推論システムへの直接貢献とは言い切れないためpostread borderlineとする。",
+    "first_checked_at": "2026-12-07T12:44:24+00:00",
+    "last_checked_at": "2026-12-07T12:44:24+00:00",
+    "linked_from": [
+      "worker-worklist-45.json research_audit rank 106"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "RhinoVLA Technical Report"
+  },
+  "processed_at": "2026-12-07T12:44:24+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-545598c553e8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

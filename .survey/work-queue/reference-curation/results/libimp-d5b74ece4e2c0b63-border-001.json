@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d5b74ece4e2c0b63-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2606.12563",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2606.12563",
+    "identity_tokens": [
+      "arXiv:2606.12563"
+    ],
+    "reason": "一次全文を読んだ。Arborはカーネル最適化・演算子融合・KVキャッシュ管理・量子化・スケジューリング等を対象に、自律エージェントへ最適化ツリーと探索方策（深さ優先掃引、バンディット、群れ、エージェント駆動）を与え、探索構造がエージェントの振る舞いと得られる最適化の性質をどう変えるかを検証する研究である。推論モデルで+40〜+193%の改善が報告されるものの、主たる貢献は推論システムの機構そのものではなく、エージェントの探索方策と評価枠組み（効率・接地・頑健性の4次元10指標）であり、学習基盤や推薦学習への適用も同格に扱われる。推論システムへの直接の技術的貢献とは言い切れないためpostread borderlineとする。",
+    "first_checked_at": "2026-12-07T12:44:26+00:00",
+    "last_checked_at": "2026-12-07T12:44:26+00:00",
+    "linked_from": [
+      "worker-worklist-45.json research_audit rank 105"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Arbor: How Search Policy Shapes Agent Behavior in System Optimization"
+  },
+  "processed_at": "2026-12-07T12:44:26+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d5b74ece4e2c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

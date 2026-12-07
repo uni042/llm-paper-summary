@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-40ef1a00e175efe9-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2606.06820",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2606.06820",
+    "identity_tokens": [
+      "arXiv:2606.06820"
+    ],
+    "reason": "一次全文を読んだ。SCALEは、エージェント型LLMシステムのワークフローDAGを異種クラスタへ割り当てる深層強化学習スケジューラであり、クロスアテンション型ポインタネットワークと構造化表現正則化により、16ノードで訓練して32・48ノードへ再訓練なしで汎化させる。ただしスケジューリング対象は汎用のワークフロープリミティブであり、評価も応答時間のシミュレーションが中心で、LLM推論サービング固有の機構（KVキャッシュ、バッチ形成、プリフィル/デコード等）への技術的貢献は確認できない。推論基盤のスケジューリングに隣接するが貢献の中心は汎用DAGスケジューリングの学習であるためpostread borderlineとする。",
+    "first_checked_at": "2026-12-07T12:44:23+00:00",
+    "last_checked_at": "2026-12-07T12:44:23+00:00",
+    "linked_from": [
+      "worker-worklist-30.json research_audit rank 106"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "SCALE: Scalable Cross-Attention Learning with Extrapolation for Agentic Workflow Scheduling"
+  },
+  "processed_at": "2026-12-07T12:44:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-40ef1a00e175",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

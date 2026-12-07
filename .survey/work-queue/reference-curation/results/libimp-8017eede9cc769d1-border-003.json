@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8017eede9cc769d1-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.08305",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.08305",
+    "identity_tokens": [
+      "arXiv:2605.08305"
+    ],
+    "reason": "LLMSYS-HPOBenchは実世界のLLMシステムのハイパーパラメータ最適化（HPO）のための初のライブベンチマークスイートで、364,450件の設定と932の設定条件、推論目的指標を含むログを提供する。しかし貢献はAutoML側のHPOアルゴリズム評価基盤であり、推論システム自体の機構・高速化・資源削減を提案するものではない。LLMシステムの運用最適化とは接続するが、サーベイの対象である推論システム技術への直接貢献とは言えないためborderlineとする。",
+    "first_checked_at": "2026-12-07T12:44:24+00:00",
+    "last_checked_at": "2026-12-07T12:44:24+00:00",
+    "linked_from": [
+      "worker-worklist-45.json research_audit rank 116"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "LLMSYS-HPOBench: Hyperparameter Optimization Benchmark Suite for Real-World LLM Systems"
+  },
+  "processed_at": "2026-12-07T12:44:24+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8017eede9cc7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

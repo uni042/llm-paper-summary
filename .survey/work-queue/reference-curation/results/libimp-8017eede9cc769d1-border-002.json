@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8017eede9cc769d1-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.18807",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.18807",
+    "identity_tokens": [
+      "arXiv:2605.18807"
+    ],
+    "reason": "ブロックベース二重デコーダは、双方向注意のブロック内自己注意とブロック間因果クロス注意を組み合わせた二重因果マスクにより、全トークンへの損失監督と静的な系列パッキングを両立させる事前学習アーキテクチャの提案であり、スケーリング則実験が主評価である。推論時にKVキャッシュとトークンあたり計算を少なくとも3分の2削減すると主張するが、これはアーキテクチャ由来の性質の提示にとどまり、推論ランタイムやサービングの機構・実測評価はなく、主貢献は学習効率とモデルアーキテクチャ側にあるためborderlineとする。",
+    "first_checked_at": "2026-12-07T12:44:24+00:00",
+    "last_checked_at": "2026-12-07T12:44:24+00:00",
+    "linked_from": [
+      "worker-worklist-30.json research_audit rank 116"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Block-Based Double Decoders"
+  },
+  "processed_at": "2026-12-07T12:44:24+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8017eede9cc7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
