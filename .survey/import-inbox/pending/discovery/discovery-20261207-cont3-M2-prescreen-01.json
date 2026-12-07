@@ -1,0 +1,26 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261207-cont3-M2",
+ "reference_main_sha": "b22008b441ce443a9b5b70d4a61c3f879468b196",
+ "record_count": 1,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/pimrc69400.2026.11711747",
+   "identity_tokens": [
+    "DOI:10.1109/pimrc69400.2026.11711747"
+   ],
+   "title": "Minimize Job Completion Time via Task Scheduling in Mixture-of-Agents Systems",
+   "reason": "Mixture-of-Agentsシステムのタスクスケジューリングでジョブ完了時間を最小化するIEEE PIMRC 2026論文だが、一次全文をオープンアクセス経路から取得できなかった。OpenAlexではclosedでOAロケーションがなく、Semantic Scholarは初回アクセスでHTTP 429となり本runの規則により打ち切った。著者リポジトリ等の軽い確認でもdblpの会議目次と著者の出版物ページしか見つからず全文へ到達できなかったため、規則に従い再試行しないprescreen borderlineとして記録する。",
+   "source_url": "https://doi.org/10.1109/PIMRC69400.2026.11711747",
+   "body_check": "research_prescreen_relevance: full text not obtained in this run; routes tried: OpenAlex (closed access, no OA location), Semantic Scholar (HTTP 429 on first attempt, cut off per run rule, no retry), and one light web search for an author repository / open copy, which surfaced only the dblp PIMRC 2026 proceedings listing and an author publications page, no full text",
+   "first_checked_at": "2026-12-07T21:56:00+09:00",
+   "last_checked_at": "2026-12-07T21:56:00+09:00",
+   "linked_from": [],
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 91
+  }
+ ]
+}
