@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-07T12:37:46+00:00",
-  "record_count": 13143,
+  "updated_at": "2026-12-07T12:39:29+00:00",
+  "record_count": 13156,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -213194,6 +213194,283 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Artic: AI-oriented Real-time Communication for MLLM Video Assistant"
+    },
+    "DOI:10.1145/3770743.3803904": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3770743.3803904",
+      "identity_tokens": [
+        "DOI:10.1145/3770743.3803904"
+      ],
+      "reason": "KLダイバージェンスを利用した階層的なMoE枝刈りフレームワークを題するDAC 2026論文で、MoE推論の圧縮は対象範囲の中心的主題だが、一次全文を取得できなかったため貢献の具体的内容を確定できず、prescreen borderlineとして記録し再試行しない。",
+      "first_checked_at": "2026-12-07T12:39:26+00:00",
+      "last_checked_at": "2026-12-07T12:39:26+00:00",
+      "linked_from": [
+        "worker-worklist-30.json research_audit rank 98"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "KL-MoE: A Hierarchical MoE Pruning Framework Exploiting KL Divergence"
+    },
+    "DOI:10.1145/3770743.3803944": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3770743.3803944",
+      "identity_tokens": [
+        "DOI:10.1145/3770743.3803944"
+      ],
+      "reason": "帯域幅を意識した階層型HB-DRAMアクセラレータによるLLM推論高速化を題するDAC 2026論文で、推論向けアクセラレータは対象範囲の中心的主題だが、一次全文を取得できなかったため設計と評価の具体的内容を確定できず、prescreen borderlineとして記録し再試行しない。",
+      "first_checked_at": "2026-12-07T12:39:26+00:00",
+      "last_checked_at": "2026-12-07T12:39:26+00:00",
+      "linked_from": [
+        "worker-worklist-45.json research_audit rank 98"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "HiBand: A Hierarchical Bandwidth-Aware HB-DRAM Accelerator with Array-Level Co-Execution and Reconfigurable NoC for LLM Inference"
+    },
+    "DOI:10.1145/3770743.3803947": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3770743.3803947",
+      "identity_tokens": [
+        "DOI:10.1145/3770743.3803947"
+      ],
+      "reason": "デバイス内並列性によるスループット指向の投機的デコードを題するDAC 2026論文で、投機的デコードは対象範囲の中心的主題だが、一次全文を取得できなかったため手法と評価の具体的内容を確定できず、prescreen borderlineとして記録し再試行しない。",
+      "first_checked_at": "2026-12-07T12:39:26+00:00",
+      "last_checked_at": "2026-12-07T12:39:26+00:00",
+      "linked_from": [
+        "worker-worklist-00.json research_audit rank 99"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Throughput-Oriented Speculative Decoding via Intra-Device Parallelism"
+    },
+    "DOI:10.1145/3770743.3804140": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3770743.3804140",
+      "identity_tokens": [
+        "DOI:10.1145/3770743.3804140"
+      ],
+      "reason": "長いプレフィックスを持つLLMサービング向けのI/O効率のよいプレフィックスKVキャッシュ検索を題するDAC 2026論文で、KVキャッシュは対象範囲の中心的主題だが、一次全文を取得できなかったため手法と評価の具体的内容を確定できず、prescreen borderlineとして記録し再試行しない。",
+      "first_checked_at": "2026-12-07T12:39:26+00:00",
+      "last_checked_at": "2026-12-07T12:39:26+00:00",
+      "linked_from": [
+        "worker-worklist-30.json research_audit rank 99"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Marlin: I/O-Efficient Prefix KV Cache Retrieval for Long-Prefix LLM Serving"
+    },
+    "DOI:10.1145/3770743.3804204": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3770743.3804204",
+      "identity_tokens": [
+        "DOI:10.1145/3770743.3804204"
+      ],
+      "reason": "LLMサービングの負荷分散を最適化する消失訂正符号化プレフィックスKVキャッシュを題するDAC 2026論文で、KVキャッシュと分散サービングは対象範囲の中心的主題だが、一次全文を取得できなかったため手法と評価の具体的内容を確定できず、prescreen borderlineとして記録し再試行しない。",
+      "first_checked_at": "2026-12-07T12:39:26+00:00",
+      "last_checked_at": "2026-12-07T12:39:26+00:00",
+      "linked_from": [
+        "worker-worklist-45.json research_audit rank 99"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "ECPrefix: Erasure-Coded Prefix KV Cache for Optimizing Load Balancing in Large Language Model Serving"
+    },
+    "DOI:10.1145/3770743.3804211": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3770743.3804211",
+      "identity_tokens": [
+        "DOI:10.1145/3770743.3804211"
+      ],
+      "reason": "二値符号化量子化によるFP-INT GEMM加速の計算エンジンを題するDAC 2026論文で、量子化と推論向けアクセラレータは対象範囲の中心的主題だが、一次全文を取得できなかったため設計と評価の具体的内容を確定できず、prescreen borderlineとして記録し再試行しない。",
+      "first_checked_at": "2026-12-07T12:39:26+00:00",
+      "last_checked_at": "2026-12-07T12:39:26+00:00",
+      "linked_from": [
+        "worker-worklist-00.json research_audit rank 100"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "CORE: Compact, Optimized, and Resource-Efficient Compute Engine for FP-INT GEMM Acceleration with Binary Coding Quantization"
+    },
+    "DOI:10.1145/3770743.3804242": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3770743.3804242",
+      "identity_tokens": [
+        "DOI:10.1145/3770743.3804242"
+      ],
+      "reason": "分散エッジLLM推論向けのパーソナライズされた通信効率のよいMoEシステムを題するDAC 2026論文で、MoE推論と分散推論は対象範囲の中心的主題だが、一次全文を取得できなかったため手法と評価の具体的内容を確定できず、prescreen borderlineとして記録し再試行しない。",
+      "first_checked_at": "2026-12-07T12:39:26+00:00",
+      "last_checked_at": "2026-12-07T12:39:26+00:00",
+      "linked_from": [
+        "worker-worklist-30.json research_audit rank 100"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Pegasus: Personalized and Communication-Efficient Mixture-of-Experts System for Distributed Edge LLM Inference"
+    },
+    "DOI:10.1145/3805802": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3805802",
+      "identity_tokens": [
+        "DOI:10.1145/3805802"
+      ],
+      "reason": "電力制約下のGPU推論スループット最適化で対象範囲との関連は強いが、一次全文へ到達できず機構と評価を確認できないためResearchへ進めない。誌面はCC BYのOA扱いだが実際の本文取得経路が閉ざされているため、取得不可としてborderlineに記録する。再試行はしない。",
+      "first_checked_at": "2026-12-07T12:39:27+00:00",
+      "last_checked_at": "2026-12-07T12:39:27+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "PctoDL: Adaptive GPU Throughput Optimization for Deep Learning Inference with Power Constraints"
+    },
+    "arXiv:2604.12376": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.12376",
+      "identity_tokens": [
+        "arXiv:2604.12376"
+      ],
+      "reason": "著者が著者権と貢献の合意に関する内部確認を理由に版を取り下げており、arXivにPDFが存在せず一次全文が取得できない。取り下げられた版を根拠にResearchを作成することはできないため、著者取り下げを理由としてborderlineに記録する。再試行はしない。",
+      "first_checked_at": "2026-12-07T12:39:27+00:00",
+      "last_checked_at": "2026-12-07T12:39:27+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Cooperative Memory Paging with Keyword Bookmarks for Long-Horizon LLM Conversations"
+    },
+    "DOI:10.23919/date69613.2026.11539126": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.23919/date69613.2026.11539126",
+      "identity_tokens": [
+        "DOI:10.23919/date69613.2026.11539126"
+      ],
+      "reason": "MoE向けの再構成可能なNoCアクセラレータという題目で推論システムへの関連は強いが、一次全文が取得できず機構と評価の裏づけが取れないためResearchへ進めない。本文取得不可（closed access、OA版なし）のため、既存の微妙リストへの反映用にborderlineとして記録する。再試行はしない。",
+      "first_checked_at": "2026-12-07T12:39:28+00:00",
+      "last_checked_at": "2026-12-07T12:39:28+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "DyNAMoE: Dynamic Reconfigurable NoC-based Accelerator for Mixture-of-Expert Models"
+    },
+    "DOI:10.1145/3774904.3792127": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3774904.3792127",
+      "identity_tokens": [
+        "DOI:10.1145/3774904.3792127"
+      ],
+      "reason": "VLMサービングのクラウド・エンド間オフロードとアダプタのスケジューリングという題目で対象範囲との関連は強いが、一次全文が取得できず機構と評価を確認できないためResearchへ進めない。本文取得不可（ACM側で403、著者版なし）のためborderlineとして記録する。再試行はしない。",
+      "first_checked_at": "2026-12-07T12:39:28+00:00",
+      "last_checked_at": "2026-12-07T12:39:28+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Task-Aware Cloud-End Offloading for Vision-Language Model Serving via Dynamic Modality-Specific Adapter Scheduling"
+    },
+    "DOI:10.23919/date69613.2026.11539465": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.23919/date69613.2026.11539465",
+      "identity_tokens": [
+        "DOI:10.23919/date69613.2026.11539465"
+      ],
+      "reason": "整数のみの非線形関数近似によるクロスモーダル推論の効率化という題目で対象範囲との関連はあるが、一次全文が取得できず近似方式と評価条件を確認できないためResearchへ進めない。本文取得不可（closed access、OA版なし）のためborderlineとして記録する。再試行はしない。",
+      "first_checked_at": "2026-12-07T12:39:29+00:00",
+      "last_checked_at": "2026-12-07T12:39:29+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "3",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "APEX: Integer-only Non-linear Function Approximation for Efficient Cross-Modal Inference"
+    },
+    "DOI:10.23919/date69613.2026.11539481": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.23919/date69613.2026.11539481",
+      "identity_tokens": [
+        "DOI:10.23919/date69613.2026.11539481"
+      ],
+      "reason": "3次元積層LLMアクセラレータ向けのメッシュ考慮GEMMという題目で推論カーネルへの関連は強いが、一次全文が取得できず機構と評価を確認できないためResearchへ進めない。本文取得不可（closed access、OA版なし）のためborderlineとして記録する。再試行はしない。",
+      "first_checked_at": "2026-12-07T12:39:29+00:00",
+      "last_checked_at": "2026-12-07T12:39:29+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "4",
+        "5",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "FlashGEMM: Mesh-Aware Efficient GEMM for 3D-Stacked LLM Accelerators"
     }
   }
 }
