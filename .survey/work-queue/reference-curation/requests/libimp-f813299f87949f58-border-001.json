@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-f813299f87949f58-border-001",
+  "operation": "mark_borderline",
+  "canonical_id": "SemanticScholar:37127a02d129cb733377458d2f155997e3fd622f",
+  "reason": "Research着手時の一次全文読解（arXiv:2004.07320 HTML全文、ICLR 2021）で、本論文は量子化対応学習の拡張（順伝播ごとに重みのランダムな部分集合だけを量子化し、残りへ偏りのない勾配を流すことで、積量子化のような極端な圧縮でも学習を成立させる手法）と判明した。成果はRoBERTaを14MBへ圧縮してMNLI 82.5%、EfficientNet-B3を3.3MBへ圧縮してImageNet 80.0%というモデルサイズと精度の交換条件であり、推論システム・実行時・サービングの機構や評価は含まれない。圧縮モデルが推論へ使われる前提はあるが、主貢献は学習手法であり推論システムへの直接貢献が薄いためResearch化せず記録し、再試行しない。なおSemantic ScholarとOpenAlexのAPIは共有IPの429で打ち切ったが、arXivの公開全文で確認が完了したため判定は本文に基づく。",
+  "title": "Training with Quantization Noise for Extreme Fixed-Point Compression",
+  "identity_tokens": [
+    "SemanticScholar:37127a02d129cb733377458d2f155997e3fd622f"
+  ],
+  "linked_from": [],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f813299f8794",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}

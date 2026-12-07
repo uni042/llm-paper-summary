@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-efe2791625828b14-border-001",
+  "operation": "mark_borderline",
+  "canonical_id": "SemanticScholar:44af7adad3f9cb2efdf7aef98ca400f69e415ded",
+  "reason": "Research着手時の一次全文読解（ICLR 2025 proceedingsの公開PDF）で、本論文の主貢献は事前学習の最適化手法（低ランク因子の積で重みを表し、リーマン多様体上の最急降下に沿って因子対を同時更新するオプティマイザLORO）と判明した。推論時のメモリ54%削減と2.2倍高速化は低ランク構造そのものの副次的な性質として報告されるが、推論システム・サービング・デコードへの機構的な貢献や推論基盤での評価はなく、評価の中心は事前学習の困惑度と学習速度である。学習単独の効率化は対象範囲の凍結範囲に近く、推論への具体的適用も弱いためResearch化せず記録し、再試行しない。なおSemantic ScholarとOpenAlexのAPIは共有IPの429で打ち切ったが、出版社（ICLR proceedings）のOA PDFで全文確認が完了したため判定は本文に基づく。",
+  "title": "Parameter and Memory Efficient Pretraining via Low-rank Riemannian Optimization",
+  "identity_tokens": [
+    "SemanticScholar:44af7adad3f9cb2efdf7aef98ca400f69e415ded"
+  ],
+  "linked_from": [],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-efe279162582",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}
