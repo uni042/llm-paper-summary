@@ -1,7 +1,7 @@
 ---
-canonical_id: 'DOI:10.18653/2026.emnlp-main.2280'
+canonical_id: DOI:10.18653/2026.emnlp-main.2280
 arxiv_id: null
-doi: '10.18653/2026.emnlp-main.2280'
+doi: 10.18653/2026.emnlp-main.2280
 openreview_id: null
 arxiv_categories:
   primary: null
@@ -9,72 +9,73 @@ arxiv_categories:
 last_audited: null
 audit_version: 0
 quality_self_review_passed: true
-quality_self_review_version: '2026-10-07-v1'
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 5197
 quality_method_chars: 1824
 quality_evaluation_chars: 1067
 quality_limitation_chars: 254
 storage_targets: []
 bottlenecks: []
-hardware_details: '学習は8基のA800からなる単一ノード、効率測定は単一NVIDIA GPU（4Kチャンク）'
+hardware_details: 学習は8基のA800からなる単一ノード、効率測定は単一NVIDIA GPU（4Kチャンク）
 quality_effect: null
 evidence_locations: []
 references:
-  - 'arXiv:1308.3432'
-  - 'arXiv:1804.05685'
-  - 'arXiv:2010.05478'
-  - 'arXiv:2305.14233'
-  - 'arXiv:2308.14508'
-  - 'arXiv:2310.01801'
-  - 'arXiv:2312.04985'
-  - 'arXiv:2403.05530'
-  - 'arXiv:2404.06654'
-  - 'arXiv:2405.04434'
-  - 'arXiv:2405.12345'
-  - 'arXiv:2406.14909'
-  - 'arXiv:2407.11550'
-  - 'arXiv:2407.15891'
-  - 'arXiv:2410.02660'
-  - 'arXiv:2410.19258'
-  - 'arXiv:2412.19437'
-  - 'arXiv:2501.12948'
-  - 'arXiv:2503.00979'
-  - 'arXiv:2506.17121'
+- arXiv:1308.3432
+- arXiv:1804.05685
+- arXiv:2010.05478
+- arXiv:2305.14233
+- arXiv:2308.14508
+- arXiv:2310.01801
+- arXiv:2312.04985
+- arXiv:2403.05530
+- arXiv:2404.06654
+- arXiv:2405.04434
+- arXiv:2405.12345
+- arXiv:2406.14909
+- arXiv:2407.11550
+- arXiv:2407.15891
+- arXiv:2410.02660
+- arXiv:2410.19258
+- arXiv:2412.19437
+- arXiv:2501.12948
+- arXiv:2503.00979
+- arXiv:2506.17121
 references_checked_at: 2026-12-07
 references_source: primary-reference-section
 references_total: 45
 title: 'HS-SFT: Hybrid Sparse Supervised Fine-tuning for Offline LLM KV Cache Eviction'
-summary: 'KVキャッシュのエビクションを推論前に固定するオフライン方式は、プリフィル高速化と相性がよい反面、注意スコアで動的に捨てるオンライン方式より精度が落ちやすい。本論文は、固定したスパースパターンの下で教師あり微調整（SFT）を行うだけでオフライン方式の精度劣化を大きく回復できることを示し、さらにHS-SFTとして、層ごとにストリーミングヘッドのローカルウィンドウ予算をストレートスルー推定器で離散学習し、小さい予算へ寄せる事前分布とのKLダイバージェンスで均衡させる方式を提案する。Llama-3-8B-1048KではKV予算10%でLongBench平均29.6点と同一SFT条件のDuo-Attention（26.3点）を上回り、100Kデコードで2.8倍の高速化と1.8倍のメモリ削減を報告する。'
-list_summary: '固定スパースパターンの下での教師あり微調整でオフラインKVエビクションの精度劣化を回復し、層ごとのローカルウィンドウ予算をSTEで学習するHS-SFTを提案した研究。KV予算10%でもオンライン方式に迫る精度を保ち、100Kデコードで2.8倍高速化した。'
+summary: KVキャッシュのエビクションを推論前に固定するオフライン方式は、プリフィル高速化と相性がよい反面、注意スコアで動的に捨てるオンライン方式より精度が落ちやすい。本論文は、固定したスパースパターンの下で教師あり微調整（SFT）を行うだけでオフライン方式の精度劣化を大きく回復できることを示し、さらにHS-SFTとして、層ごとにストリーミングヘッドのローカルウィンドウ予算をストレートスルー推定器で離散学習し、小さい予算へ寄せる事前分布とのKLダイバージェンスで均衡させる方式を提案する。Llama-3-8B-1048KではKV予算10%でLongBench平均29.6点と同一SFT条件のDuo-Attention（26.3点）を上回り、100Kデコードで2.8倍の高速化と1.8倍のメモリ削減を報告する。
+list_summary: 固定スパースパターンの下での教師あり微調整でオフラインKVエビクションの精度劣化を回復し、層ごとのローカルウィンドウ予算をSTEで学習するHS-SFTを提案した研究。KV予算10%でもオンライン方式に迫る精度を保ち、100Kデコードで2.8倍高速化した。
 authors:
-  - 'Yuxin Zhang'
-  - 'Ruobing Xie'
-  - 'Wenhao Li'
-  - 'Jun Xia'
-  - 'Xiawu Zheng'
-  - 'Xingwu Sun'
-  - 'Di Wang'
-  - 'Rongrong Ji'
-authors_affiliations: 'Xiamen University、Tencent'
+- Yuxin Zhang
+- Ruobing Xie
+- Wenhao Li
+- Jun Xia
+- Xiawu Zheng
+- Xingwu Sun
+- Di Wang
+- Rongrong Ji
+authors_affiliations: Xiamen University、Tencent
 published: 2026-10-01
-publication: 'Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing'
-publication_type: 'conference'
-publication_status: 'Published'
+publication: Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing
+publication_type: conference
+publication_status: Published
 lineage: ''
 topics: []
 importance: ''
-hardware_evaluation: 'Llama-2-7B-32K、Llama-3-8B-262K/1048KでLongBench、RULER-16K、NIAHを評価。効率は単一NVIDIA GPU上でプリフィル／デコードの遅延とメモリを実測。'
-source: 'https://aclanthology.org/2026.emnlp-main.2280/'
+hardware_evaluation: Llama-2-7B-32K、Llama-3-8B-262K/1048KでLongBench、RULER-16K、NIAHを評価。効率は単一NVIDIA GPU上でプリフィル／デコードの遅延とメモリを実測。
+source: https://aclanthology.org/2026.emnlp-main.2280/
 sources:
-  - 'https://aclanthology.org/2026.emnlp-main.2280/'
-  - 'https://aclanthology.org/2026.emnlp-main.2280.pdf'
+- https://aclanthology.org/2026.emnlp-main.2280/
+- https://aclanthology.org/2026.emnlp-main.2280.pdf
 code: null
-implementation: 'UltraChat-200Kから1Bトークンを用いたSFT。学習時はGuoらのブロックスパース注意カーネルを使用。論文中に公式コード公開先の記載は確認できなかった。'
+implementation: UltraChat-200Kから1Bトークンを用いたSFT。学習時はGuoらのブロックスパース注意カーネルを使用。論文中に公式コード公開先の記載は確認できなかった。
 last_checked: 2026-12-07
-worker_id: 'muse'
-worker_run_key: 'muse-20261207-cont3-O'
+worker_id: muse
+worker_run_key: muse-20261207-cont3-O
 worker_completed_at: '2026-12-07T21:45:00+09:00'
-reference_main_sha: 'b22008b441ce443a9b5b70d4a61c3f879468b196'
+reference_main_sha: b22008b441ce443a9b5b70d4a61c3f879468b196
+implementation_status: official-code-not-confirmed
 ---
 
 # HS-SFT: Hybrid Sparse Supervised Fine-tuning for Offline LLM KV Cache Eviction

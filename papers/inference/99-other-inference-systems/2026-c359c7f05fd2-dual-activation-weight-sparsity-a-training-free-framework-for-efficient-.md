@@ -1,7 +1,7 @@
 ---
-canonical_id: 'DOI:10.18653/v1/2026.acl-long.378'
+canonical_id: DOI:10.18653/v1/2026.acl-long.378
 arxiv_id: null
-doi: '10.18653/v1/2026.acl-long.378'
+doi: 10.18653/v1/2026.acl-long.378
 openreview_id: null
 arxiv_categories:
   primary: null
@@ -9,60 +9,61 @@ arxiv_categories:
 last_audited: null
 audit_version: 0
 quality_self_review_passed: true
-quality_self_review_version: '2026-10-07-v1'
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 4121
 quality_method_chars: 1395
 quality_evaluation_chars: 888
 quality_limitation_chars: 202
 storage_targets: []
 bottlenecks: []
-hardware_details: 'NVIDIA A6000、バッチサイズ8、lm-evalによる評価'
+hardware_details: NVIDIA A6000、バッチサイズ8、lm-evalによる評価
 quality_effect: null
 evidence_locations: []
 references:
-  - 'arXiv:2305.11627'
-  - 'arXiv:2306.11695'
-  - 'arXiv:2307.09288'
-  - 'arXiv:2310.04564'
-  - 'arXiv:2310.06825'
-  - 'arXiv:2312.12456'
-  - 'arXiv:2408.14690'
-  - 'arXiv:2508.02128'
+- arXiv:2305.11627
+- arXiv:2306.11695
+- arXiv:2307.09288
+- arXiv:2310.04564
+- arXiv:2310.06825
+- arXiv:2312.12456
+- arXiv:2408.14690
+- arXiv:2508.02128
 references_checked_at: 2026-12-07
 references_source: primary-reference-section
 references_total: 26
 title: 'Dual Activation-Weight Sparsity: A Training-Free Framework for Efficient Large Language Model Compression'
-summary: '重みの枝刈りは静的なマスクしか作れず、活性値のスパース化は重みの重要度を無視して一様に処理する。本論文は、活性値のエネルギーが少数のニューロンへ極端に集中すること（約15%のニューロンが75%超の出力エネルギーを担う）と、利用可能なスパース性がモジュールごとに大きく異なることを実測し、活性値を大きさで3層に分けて処理を変える学習不要の枠組みDAWSを提案する。大きい活性値は全精度の重みを通し、中程度は大きさ基準で枝刈りした疎な重みを通し、小さい活性値は捨てる。重みのマスクは活性値統計を使うWANDA型ではなく大きさのみで決めることでサンプル間で完全に安定させ、モジュール間の予算配分とモジュール内の活性値／重みスパース比は2段階の階層探索で決める。50%スパースでLlama-3-8Bの平均精度68.15と密モデルの98%以上を保ち、TEALやR-Sparseを上回った。'
-list_summary: '活性値を大きさで3層に分け、大きいものは全精度の重み、中程度は大きさ基準で枝刈りした重み、小さいものは破棄とする二重スパース化DAWSの研究。50%スパースでも密モデルの性能の98%以上を保ち、WANDA型の重みマスクより大きさ基準のマスクが安定で有利なことを示した。'
+summary: 重みの枝刈りは静的なマスクしか作れず、活性値のスパース化は重みの重要度を無視して一様に処理する。本論文は、活性値のエネルギーが少数のニューロンへ極端に集中すること（約15%のニューロンが75%超の出力エネルギーを担う）と、利用可能なスパース性がモジュールごとに大きく異なることを実測し、活性値を大きさで3層に分けて処理を変える学習不要の枠組みDAWSを提案する。大きい活性値は全精度の重みを通し、中程度は大きさ基準で枝刈りした疎な重みを通し、小さい活性値は捨てる。重みのマスクは活性値統計を使うWANDA型ではなく大きさのみで決めることでサンプル間で完全に安定させ、モジュール間の予算配分とモジュール内の活性値／重みスパース比は2段階の階層探索で決める。50%スパースでLlama-3-8Bの平均精度68.15と密モデルの98%以上を保ち、TEALやR-Sparseを上回った。
+list_summary: 活性値を大きさで3層に分け、大きいものは全精度の重み、中程度は大きさ基準で枝刈りした重み、小さいものは破棄とする二重スパース化DAWSの研究。50%スパースでも密モデルの性能の98%以上を保ち、WANDA型の重みマスクより大きさ基準のマスクが安定で有利なことを示した。
 authors:
-  - 'Luoyang Sun'
-  - 'Guangyan Li'
-  - 'Cheng Deng'
-  - 'Haifeng Zhang'
-  - 'Jian Zhao'
-  - 'Yongqiang Tang'
-  - 'Wensheng Zhang'
-  - 'Jun Wang'
-authors_affiliations: 'Institute of Automation, Chinese Academy of Sciences、University of Chinese Academy of Sciences、University of Edinburgh、Zhongguancun Academy、Guangzhou University、University College London'
+- Luoyang Sun
+- Guangyan Li
+- Cheng Deng
+- Haifeng Zhang
+- Jian Zhao
+- Yongqiang Tang
+- Wensheng Zhang
+- Jun Wang
+authors_affiliations: Institute of Automation, Chinese Academy of Sciences、University of Chinese Academy of Sciences、University of Edinburgh、Zhongguancun Academy、Guangzhou University、University College London
 published: 2026-07-01
 publication: 'Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)'
-publication_type: 'conference'
-publication_status: 'Published'
+publication_type: conference
+publication_status: Published
 lineage: ''
 topics: []
 importance: ''
-hardware_evaluation: 'A6000上でLlama-3-8B、Llama-2-7B、Mistral-7BをWikiText-2のパープレキシティと8つの下流タスクで評価。実測の高速化倍率は報告されていない。'
-source: 'https://aclanthology.org/2026.acl-long.378/'
+hardware_evaluation: A6000上でLlama-3-8B、Llama-2-7B、Mistral-7BをWikiText-2のパープレキシティと8つの下流タスクで評価。実測の高速化倍率は報告されていない。
+source: https://aclanthology.org/2026.acl-long.378/
 sources:
-  - 'https://aclanthology.org/2026.acl-long.378/'
-  - 'https://aclanthology.org/2026.acl-long.378.pdf'
+- https://aclanthology.org/2026.acl-long.378/
+- https://aclanthology.org/2026.acl-long.378.pdf
 code: null
-implementation: '学習不要。重みマスクはオフラインに事前計算でき、活性値の振り分けは推論時に閾値で動的に行う。公式コード公開先は論文中に確認できなかった。'
+implementation: 学習不要。重みマスクはオフラインに事前計算でき、活性値の振り分けは推論時に閾値で動的に行う。公式コード公開先は論文中に確認できなかった。
 last_checked: 2026-12-07
-worker_id: 'muse'
-worker_run_key: 'muse-20261207-cont3-O'
+worker_id: muse
+worker_run_key: muse-20261207-cont3-O
 worker_completed_at: '2026-12-07T22:08:00+09:00'
-reference_main_sha: 'b22008b441ce443a9b5b70d4a61c3f879468b196'
+reference_main_sha: b22008b441ce443a9b5b70d4a61c3f879468b196
+implementation_status: official-code-not-confirmed
 ---
 
 # Dual Activation-Weight Sparsity: A Training-Free Framework for Efficient Large Language Model Compression

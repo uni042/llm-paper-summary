@@ -1,7 +1,7 @@
 ---
-canonical_id: 'DOI:10.18653/2026.findings-emnlp.1793'
+canonical_id: DOI:10.18653/2026.findings-emnlp.1793
 arxiv_id: null
-doi: '10.18653/2026.findings-emnlp.1793'
+doi: 10.18653/2026.findings-emnlp.1793
 openreview_id: null
 arxiv_categories:
   primary: null
@@ -9,53 +9,54 @@ arxiv_categories:
 last_audited: null
 audit_version: 0
 quality_self_review_passed: true
-quality_self_review_version: '2026-10-07-v1'
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 3956
 quality_method_chars: 1258
 quality_evaluation_chars: 982
 quality_limitation_chars: 231
 storage_targets: []
 bottlenecks: []
-hardware_details: 'NVIDIA A100 80GB、Hugging Face TransformersとPyTorchによる実装'
+hardware_details: NVIDIA A100 80GB、Hugging Face TransformersとPyTorchによる実装
 quality_effect: null
 evidence_locations: []
 references:
-  - 'arXiv:2308.12950'
-  - 'arXiv:2402.02750'
-  - 'arXiv:2406.02069'
-  - 'arXiv:2407.21783'
+- arXiv:2308.12950
+- arXiv:2402.02750
+- arXiv:2406.02069
+- arXiv:2407.21783
 references_checked_at: 2026-12-07
 references_source: primary-reference-section
 references_total: 22
 title: 'ConsistKV: Layer Adaptive KV Cache Compression via Cross Layer Consensus'
-summary: 'KVキャッシュ圧縮の多くは層ごとに独立にトークンの重要度を推定するが、本論文は重要なトークンが近傍層の間で共有される「文脈アンカー」と、特定の層でだけ重要なトークンに分かれることを実測し、両方を残す方式ConsistKVを提案する。各層について近傍層の重要度スコアを類似度重みで集約したコンセンサススコアと、局所スコアからコンセンサスを引いた残差である多様性スコアを作り、シンクと直近トークンに加えて両者を予算内で保持する。さらに層間の不一致量とスコアのエントロピーから層ごとのキャッシュ需要を推定し、全体予算を深さ方向へ適応配分する。LongBenchではLlama-3.1-8Bで予算10%時に平均34.36点と同一予算の比較手法中最高となり、32KのRULER検索課題でも保持率20%で最良手法を17点上回った。'
-list_summary: '近傍層で共有される重要トークンと層固有の重要トークンの両方を残し、層間の不一致とエントロピーから層別予算を適応配分するKVキャッシュ圧縮ConsistKVの研究。LongBenchで同一予算の比較手法中最高の平均スコアを記録した。'
+summary: KVキャッシュ圧縮の多くは層ごとに独立にトークンの重要度を推定するが、本論文は重要なトークンが近傍層の間で共有される「文脈アンカー」と、特定の層でだけ重要なトークンに分かれることを実測し、両方を残す方式ConsistKVを提案する。各層について近傍層の重要度スコアを類似度重みで集約したコンセンサススコアと、局所スコアからコンセンサスを引いた残差である多様性スコアを作り、シンクと直近トークンに加えて両者を予算内で保持する。さらに層間の不一致量とスコアのエントロピーから層ごとのキャッシュ需要を推定し、全体予算を深さ方向へ適応配分する。LongBenchではLlama-3.1-8Bで予算10%時に平均34.36点と同一予算の比較手法中最高となり、32KのRULER検索課題でも保持率20%で最良手法を17点上回った。
+list_summary: 近傍層で共有される重要トークンと層固有の重要トークンの両方を残し、層間の不一致とエントロピーから層別予算を適応配分するKVキャッシュ圧縮ConsistKVの研究。LongBenchで同一予算の比較手法中最高の平均スコアを記録した。
 authors:
-  - 'Dongjie Xu'
-  - 'Kai Qian'
-  - 'Weijie Shi'
-  - 'Fenglei Jin'
-  - 'Jiajie Xu'
-authors_affiliations: 'Soochow University、The Hong Kong University of Science and Technology、Tencent Inc.'
+- Dongjie Xu
+- Kai Qian
+- Weijie Shi
+- Fenglei Jin
+- Jiajie Xu
+authors_affiliations: Soochow University、The Hong Kong University of Science and Technology、Tencent Inc.
 published: 2026-10-01
 publication: 'Findings of the Association for Computational Linguistics: EMNLP 2026'
-publication_type: 'conference'
-publication_status: 'Published'
+publication_type: conference
+publication_status: Published
 lineage: ''
 topics: []
 importance: ''
-hardware_evaluation: 'NVIDIA A100 80GB上でLlama-3.1-8B-Instruct、Mistral-7B-Instruct-v0.3、Gemma-3-4B-ItをLongBenchとRULER 32Kで評価し、遅延とデコードスループットも実測。'
-source: 'https://aclanthology.org/2026.findings-emnlp.1793/'
+hardware_evaluation: NVIDIA A100 80GB上でLlama-3.1-8B-Instruct、Mistral-7B-Instruct-v0.3、Gemma-3-4B-ItをLongBenchとRULER 32Kで評価し、遅延とデコードスループットも実測。
+source: https://aclanthology.org/2026.findings-emnlp.1793/
 sources:
-  - 'https://aclanthology.org/2026.findings-emnlp.1793/'
-  - 'https://aclanthology.org/2026.findings-emnlp.1793.pdf'
+- https://aclanthology.org/2026.findings-emnlp.1793/
+- https://aclanthology.org/2026.findings-emnlp.1793.pdf
 code: null
-implementation: '学習不要の推論時圧縮。Hugging Face TransformersとPyTorchで実装。論文中に公式コード公開先の記載は確認できなかった。'
+implementation: 学習不要の推論時圧縮。Hugging Face TransformersとPyTorchで実装。論文中に公式コード公開先の記載は確認できなかった。
 last_checked: 2026-12-07
-worker_id: 'muse'
-worker_run_key: 'muse-20261207-cont3-O'
+worker_id: muse
+worker_run_key: muse-20261207-cont3-O
 worker_completed_at: '2026-12-07T21:52:00+09:00'
-reference_main_sha: 'b22008b441ce443a9b5b70d4a61c3f879468b196'
+reference_main_sha: b22008b441ce443a9b5b70d4a61c3f879468b196
+implementation_status: official-code-not-confirmed
 ---
 
 # ConsistKV: Layer Adaptive KV Cache Compression via Cross Layer Consensus

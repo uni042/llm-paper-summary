@@ -1,56 +1,76 @@
 ---
-canonical_id: "DOI:10.3390/electronics15143093"
+canonical_id: DOI:10.3390/electronics15143093
 arxiv_id: null
 arxiv_categories:
   primary: null
   cross_list: []
-doi: "10.3390/electronics15143093"
+doi: 10.3390/electronics15143093
 openreview_id: null
 last_audited: null
 audit_version: 0
 quality_self_review_passed: true
-quality_self_review_version: "2026-10-07-v1"
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 6846
 quality_method_chars: 2435
 quality_evaluation_chars: 1264
 quality_limitation_chars: 483
-storage_targets: ["papers/inference/99-other-inference-systems"]
-bottlenecks: ["HBM搭載FPGAでは総帯域が多数の独立チャネルへ分散しており、テンソルのチャネル配置を決める設計判断がHLSフローから見えないため、公称帯域が実効性能へ変換されない"]
-hardware_details: "AMD Alveo V80（Versal HBM、7nm、LUT 260万、DSP58 10,848個、HBM2e 32GB、64疑似チャネルで合計820GB/s、各チャネル12.8GB/s）。9エンジン全てをVitis HLS 2024.2で合成し400MHzで配置配線・実機実行"
-quality_effect: "量子化の影響を実機で切り分けた点が中心。GEMMではINT8がFP32比でDSP58を27個から14個へほぼ半減させる一方、INT4は計算資源をさらに減らさず、メモリ配置の手段としてのみ働く"
-evidence_locations: ["Abstract", "Section 3", "Section 5", "Section 6", "Table 4", "Table 6", "Table 7", "Section 7.7", "Table 14", "Section 8"]
+storage_targets:
+- papers/inference/99-other-inference-systems
+bottlenecks:
+- HBM搭載FPGAでは総帯域が多数の独立チャネルへ分散しており、テンソルのチャネル配置を決める設計判断がHLSフローから見えないため、公称帯域が実効性能へ変換されない
+hardware_details: AMD Alveo V80（Versal HBM、7nm、LUT 260万、DSP58 10,848個、HBM2e 32GB、64疑似チャネルで合計820GB/s、各チャネル12.8GB/s）。9エンジン全てをVitis HLS 2024.2で合成し400MHzで配置配線・実機実行
+quality_effect: 量子化の影響を実機で切り分けた点が中心。GEMMではINT8がFP32比でDSP58を27個から14個へほぼ半減させる一方、INT4は計算資源をさらに減らさず、メモリ配置の手段としてのみ働く
+evidence_locations:
+- Abstract
+- Section 3
+- Section 5
+- Section 6
+- Table 4
+- Table 6
+- Table 7
+- Section 7.7
+- Table 14
+- Section 8
 references:
-  - canonical_id: "arXiv:2010.06075"
-  - canonical_id: "arXiv:2103.05579"
-references_checked_at: "2026-12-07"
-references_source: "primary-reference-section"
+- canonical_id: arXiv:2010.06075
+- canonical_id: arXiv:2103.05579
+references_checked_at: '2026-12-07'
+references_source: primary-reference-section
 references_total: 22
-title: "Hardware-Validated HLS Engines and Design-Time HBM Partitioning for AI Inference on AMD Alveo V80"
-summary: "HBM搭載FPGAは低遅延で精度を自由に選べるAI推論の基盤として魅力的だが、高レベル合成（HLS）フローは、テンソルを多数の独立メモリチャネルへどう配るかをほとんど制御できない。AMD Alveo V80の公称820GB/sは64個の疑似チャネルの合計であり、各チャネルは12.8GB/sで頭打ちになるため、実際に届く帯域はテンソルからチャネルへの配置判断で決まる。本論文は2つの結び付いた貢献からなる方法論を提示する。第1は設計時分割フレームワークで、各テンソルの再利用とアクセスパターンに応じて、オンチップ（BRAM/URAM）格納、単一HBMチャネル、複数チャネルへのストライピングのいずれかへ割り当てる。第2は、機能基準、展開と分割によるスループット抽出、精度を意識したDSPパッキングの3段階に分けたHLSフローである。方法論はパラメータ可変GEMM、ResNet-18、ViT-Small、BERT注意ブロック、GPT-2 Smallの5モデルカーネルを通して開発され、GEMM（FP32、INT8、INT4）、畳み込み、注意、層正規化、SoftMax、プーリング、埋め込み参照の9エンジンとして実現された。全エンジンが実機のAlveo V80上で400MHzのタイミングを正のスラックで閉じ、実測のサイクル数と配置配線後の利用率が報告される。実機で確認された中心結果は、INT8がGEMMのDSP58使用量をFP32の27個から14個へほぼ半減させる一方、INT4は計算をさらに減らさずメモリ配置の手段としてのみ働くことである。帯域の前提も実機で検証され、1から64チャネルの走査で総帯域がデバイスピークの5%から13%以内までほぼ線形に伸び、GPT-2のLMヘッドのオペランドを単一チャネルからフレームワークの割り当てる8チャネルへ広げると6.81倍の高速化が実測された。なおモデル全体の合成 bound やルーフライン分類、配置フレームワーク自体は解析的な設計時結果であり、エンドツーエンドの実測性能ではないことが明記されている。"
-list_summary: "HBM搭載FPGAのAlveo V80で、公称帯域を実効性能へ変える鍵であるテンソルのチャネル配置を、再利用とアクセスパターンから設計時に決める分割フレームワークと、3段階HLSフローによる9つの推論エンジンの実機検証を提示する。INT8のDSP半減とINT4の非削減、チャネルストライピングによるLMヘッドの6.81倍高速化を実シリコンで確認した。"
+title: Hardware-Validated HLS Engines and Design-Time HBM Partitioning for AI Inference on AMD Alveo V80
+summary: HBM搭載FPGAは低遅延で精度を自由に選べるAI推論の基盤として魅力的だが、高レベル合成（HLS）フローは、テンソルを多数の独立メモリチャネルへどう配るかをほとんど制御できない。AMD Alveo V80の公称820GB/sは64個の疑似チャネルの合計であり、各チャネルは12.8GB/sで頭打ちになるため、実際に届く帯域はテンソルからチャネルへの配置判断で決まる。本論文は2つの結び付いた貢献からなる方法論を提示する。第1は設計時分割フレームワークで、各テンソルの再利用とアクセスパターンに応じて、オンチップ（BRAM/URAM）格納、単一HBMチャネル、複数チャネルへのストライピングのいずれかへ割り当てる。第2は、機能基準、展開と分割によるスループット抽出、精度を意識したDSPパッキングの3段階に分けたHLSフローである。方法論はパラメータ可変GEMM、ResNet-18、ViT-Small、BERT注意ブロック、GPT-2 Smallの5モデルカーネルを通して開発され、GEMM（FP32、INT8、INT4）、畳み込み、注意、層正規化、SoftMax、プーリング、埋め込み参照の9エンジンとして実現された。全エンジンが実機のAlveo V80上で400MHzのタイミングを正のスラックで閉じ、実測のサイクル数と配置配線後の利用率が報告される。実機で確認された中心結果は、INT8がGEMMのDSP58使用量をFP32の27個から14個へほぼ半減させる一方、INT4は計算をさらに減らさずメモリ配置の手段としてのみ働くことである。帯域の前提も実機で検証され、1から64チャネルの走査で総帯域がデバイスピークの5%から13%以内までほぼ線形に伸び、GPT-2のLMヘッドのオペランドを単一チャネルからフレームワークの割り当てる8チャネルへ広げると6.81倍の高速化が実測された。なおモデル全体の合成 bound やルーフライン分類、配置フレームワーク自体は解析的な設計時結果であり、エンドツーエンドの実測性能ではないことが明記されている。
+list_summary: HBM搭載FPGAのAlveo V80で、公称帯域を実効性能へ変える鍵であるテンソルのチャネル配置を、再利用とアクセスパターンから設計時に決める分割フレームワークと、3段階HLSフローによる9つの推論エンジンの実機検証を提示する。INT8のDSP半減とINT4の非削減、チャネルストライピングによるLMヘッドの6.81倍高速化を実シリコンで確認した。
 authors:
-  - "Andrei-Alexandru Ulmămei"
-  - "Vlad-Gabriel Șerbu"
-authors_affiliations: "National University of Science and Technology Politehnica Bucharest"
+- Andrei-Alexandru Ulmămei
+- Vlad-Gabriel Șerbu
+authors_affiliations: National University of Science and Technology Politehnica Bucharest
 published: 2026-07-14
-publication: "Electronics (MDPI)"
-publication_type: "journal"
-publication_status: "Published"
-lineage: "papers/inference/99-other-inference-systems"
-topics: ["FPGA", "HLS", "HBM", "AI推論アクセラレータ", "テンソル配置", "量子化", "Alveo V80"]
-importance: "多数チャネルHBMを持つFPGAで、帯域を決めるテンソル配置の判断を暗黙の設計慣行から明示的な再利用可能規則へ引き上げ、その前提と代表判断を実機で検証した方法論研究。"
-hardware_evaluation: "実機検証。9エンジン全てをAlveo V80実機で実行しサイクル数を計測、配置配線後の利用率と電力見積もりを報告。比較対象はNVIDIA Titan RTX（GPU、eager PyTorch）とIntel Xeon W-3223（CPU）。モデル全体の合成結果は解析的bound"
-source: "MDPI Electronics"
+publication: Electronics (MDPI)
+publication_type: journal
+publication_status: Published
+lineage: papers/inference/99-other-inference-systems
+topics:
+- FPGA
+- HLS
+- HBM
+- AI推論アクセラレータ
+- テンソル配置
+- 量子化
+- Alveo V80
+importance: 多数チャネルHBMを持つFPGAで、帯域を決めるテンソル配置の判断を暗黙の設計慣行から明示的な再利用可能規則へ引き上げ、その前提と代表判断を実機で検証した方法論研究。
+hardware_evaluation: 実機検証。9エンジン全てをAlveo V80実機で実行しサイクル数を計測、配置配線後の利用率と電力見積もりを報告。比較対象はNVIDIA Titan RTX（GPU、eager PyTorch）とIntel Xeon W-3223（CPU）。モデル全体の合成結果は解析的bound
+source: MDPI Electronics
 sources:
-  - https://doi.org/10.3390/electronics15143093
-  - https://www.mdpi.com/2079-9292/15/14/3093/pdf?version=1784030676
+- https://doi.org/10.3390/electronics15143093
+- https://www.mdpi.com/2079-9292/15/14/3093/pdf?version=1784030676
 code: null
-implementation: "公式コードの公開は一次資料で確認できない。エンジンはVitis HLS 2024.2で実装され、AMD AVEDプラットフォーム上で実機実行される"
-last_checked: "2026-12-07"
+implementation: 公式コードの公開は一次資料で確認できない。エンジンはVitis HLS 2024.2で実装され、AMD AVEDプラットフォーム上で実機実行される
+last_checked: '2026-12-07'
 worker_id: muse
 worker_run_key: muse-20261207-cont3-M5
-worker_completed_at: "2026-12-07T21:40:00+09:00"
+worker_completed_at: '2026-12-07T21:40:00+09:00'
 reference_main_sha: b22008b441ce443a9b5b70d4a61c3f879468b196
+implementation_status: official-code-not-confirmed
 ---
 
 # Hardware-Validated HLS Engines and Design-Time HBM Partitioning for AI Inference on AMD Alveo V80

@@ -1,51 +1,67 @@
 ---
-canonical_id: "DOI:10.1007/s44443-026-00937-7"
-doi: "10.1007/s44443-026-00937-7"
+canonical_id: DOI:10.1007/s44443-026-00937-7
+doi: 10.1007/s44443-026-00937-7
 openreview_id: null
 last_audited: null
 audit_version: 0
 quality_self_review_passed: true
-quality_self_review_version: "2026-10-07-v1"
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 4722
 quality_method_chars: 1688
 quality_evaluation_chars: 1317
 quality_limitation_chars: 302
-storage_targets: ["papers/inference/99-other-inference-systems"]
-bottlenecks: ["マルチテナントLoRAサービングで、リクエストごとに異なるアダプタを処理するSGMV演算子の実装が静的で、GPU世代やワークロードに合わせた調整ができないこと"]
-hardware_details: "NVIDIA A100 80GBとRTX 4090で評価。対象モデルはLlama-2 7Bと13B、LoRAランクは主として16、バッチサイズ32"
-quality_effect: "無損失（カーネル構成の探索であり、計算の意味は変えない）。探索自体に4.76〜5.34秒の壁時計コストがかかる"
-evidence_locations: ["Abstract", "Section 3", "Section 4.1", "Section 4.2", "Section 4.3", "Section 4.4", "Section 4.5", "Section 4.6"]
+storage_targets:
+- papers/inference/99-other-inference-systems
+bottlenecks:
+- マルチテナントLoRAサービングで、リクエストごとに異なるアダプタを処理するSGMV演算子の実装が静的で、GPU世代やワークロードに合わせた調整ができないこと
+hardware_details: NVIDIA A100 80GBとRTX 4090で評価。対象モデルはLlama-2 7Bと13B、LoRAランクは主として16、バッチサイズ32
+quality_effect: 無損失（カーネル構成の探索であり、計算の意味は変えない）。探索自体に4.76〜5.34秒の壁時計コストがかかる
+evidence_locations:
+- Abstract
+- Section 3
+- Section 4.1
+- Section 4.2
+- Section 4.3
+- Section 4.4
+- Section 4.5
+- Section 4.6
 references: []
-references_checked_at: "2026-12-07"
-references_source: "primary-reference-section"
+references_checked_at: '2026-12-07'
+references_source: primary-reference-section
 references_total: 29
-title: "Efficient multi-tenant LoRA serving via SGMV-specific operator autotuning"
-summary: "低ランク適応（LoRA）は大規模言語モデルの微調整の主流手法だが、複数の利用者が異なるアダプタを使うマルチテナントなサービングでは、推論基盤に特有の非効率が生じる。Punicaが導入したSGMV（Segmented Gather Matrix-Vector Multiplication）は、共有する基盤モデルの計算を1回に保ったまま、リクエストごとに異なる低ランク行列をまとめて処理する演算子である。しかしその実装は静的であり、GPUのアーキテクチャ世代やワークロードの分布に合わせた構成調整ができない。本論文のGD2Oは、SGMV専用の演算子自動調整の枠組みであり、タイル化、キャッシュ、仮想スレッドという3つの調整次元からなる構成空間をグラフとして組織し、ハードウェアを意識したマルコフ型の確率的探索で構成を選ぶ。各遷移の確率は、現在の演算子の計算量とメモリ挙動から導く利得関数で決まり、対象GPUの仕様（キャッシュ容量、帯域、バンク幅、ピーク性能）を制約として取り込む。Llama-2 7Bと13B、NVIDIA A100とRTX 4090での評価では、マルチテナントLoRAサービングのスループットが1.29〜1.52倍に改善した。一様分布のワークロードでは7Bで1,521トークン毎秒となり、Punicaの998トークン毎秒を上回る。同じ構成空間と探索予算の下では、ランダム探索やグリッド探索よりも演算子遅延が13.4〜16.5%低く、探索方法自体の寄与も分離して示されている。一方、探索をオンラインで実行すると最初のトークン到達時間が154ミリ秒から5,231ミリ秒へ悪化するため、著者らは本手法を初期化時やオフラインの調整として使い、構成をキャッシュして再利用する運用を推奨している。"
-list_summary: "マルチテナントLoRAサービングのSGMV演算子について、タイル化・キャッシュ・仮想スレッドの構成空間をグラフ化し、ハードウェアを意識したマルコフ型探索で自動調整するGD2O。Llama-2でスループット1.29〜1.52倍を達成し、探索の費用とオンライン適用の限界まで実測して報告する。"
+title: Efficient multi-tenant LoRA serving via SGMV-specific operator autotuning
+summary: 低ランク適応（LoRA）は大規模言語モデルの微調整の主流手法だが、複数の利用者が異なるアダプタを使うマルチテナントなサービングでは、推論基盤に特有の非効率が生じる。Punicaが導入したSGMV（Segmented Gather Matrix-Vector Multiplication）は、共有する基盤モデルの計算を1回に保ったまま、リクエストごとに異なる低ランク行列をまとめて処理する演算子である。しかしその実装は静的であり、GPUのアーキテクチャ世代やワークロードの分布に合わせた構成調整ができない。本論文のGD2Oは、SGMV専用の演算子自動調整の枠組みであり、タイル化、キャッシュ、仮想スレッドという3つの調整次元からなる構成空間をグラフとして組織し、ハードウェアを意識したマルコフ型の確率的探索で構成を選ぶ。各遷移の確率は、現在の演算子の計算量とメモリ挙動から導く利得関数で決まり、対象GPUの仕様（キャッシュ容量、帯域、バンク幅、ピーク性能）を制約として取り込む。Llama-2 7Bと13B、NVIDIA A100とRTX 4090での評価では、マルチテナントLoRAサービングのスループットが1.29〜1.52倍に改善した。一様分布のワークロードでは7Bで1,521トークン毎秒となり、Punicaの998トークン毎秒を上回る。同じ構成空間と探索予算の下では、ランダム探索やグリッド探索よりも演算子遅延が13.4〜16.5%低く、探索方法自体の寄与も分離して示されている。一方、探索をオンラインで実行すると最初のトークン到達時間が154ミリ秒から5,231ミリ秒へ悪化するため、著者らは本手法を初期化時やオフラインの調整として使い、構成をキャッシュして再利用する運用を推奨している。
+list_summary: マルチテナントLoRAサービングのSGMV演算子について、タイル化・キャッシュ・仮想スレッドの構成空間をグラフ化し、ハードウェアを意識したマルコフ型探索で自動調整するGD2O。Llama-2でスループット1.29〜1.52倍を達成し、探索の費用とオンライン適用の限界まで実測して報告する。
 authors:
-  - "Chao Zhang"
-  - "Gang Zhou"
-  - "Teng Fu"
-  - "Jicang Lu"
-authors_affiliations: ""
+- Chao Zhang
+- Gang Zhou
+- Teng Fu
+- Jicang Lu
+authors_affiliations: ''
 published: 2026-06-15
-publication: "Journal of King Saud University - Computer and Information Sciences"
-publication_type: "journal"
-publication_status: "Published"
-lineage: "papers/inference/99-other-inference-systems"
-topics: ["LoRAサービング", "マルチテナント", "演算子自動調整", "SGMV", "カーネル最適化"]
-importance: "LoRAサービングの要であるSGMV演算子に、汎用コンパイラではなく演算子固有の構成空間と利得関数を持つ自動調整を持ち込んだ研究。探索費用の定量化と、オンライン探索の不適合という負の結果まで含めて報告している。"
-hardware_evaluation: "実機評価。NVIDIA A100 80GBとRTX 4090、Llama-2 7B/13B、合成ワークロード4種、バッチサイズ32、1,000リクエスト"
-source: "Springer (publisher OA)"
+publication: Journal of King Saud University - Computer and Information Sciences
+publication_type: journal
+publication_status: Published
+lineage: papers/inference/99-other-inference-systems
+topics:
+- LoRAサービング
+- マルチテナント
+- 演算子自動調整
+- SGMV
+- カーネル最適化
+importance: LoRAサービングの要であるSGMV演算子に、汎用コンパイラではなく演算子固有の構成空間と利得関数を持つ自動調整を持ち込んだ研究。探索費用の定量化と、オンライン探索の不適合という負の結果まで含めて報告している。
+hardware_evaluation: 実機評価。NVIDIA A100 80GBとRTX 4090、Llama-2 7B/13B、合成ワークロード4種、バッチサイズ32、1,000リクエスト
+source: Springer (publisher OA)
 sources:
-  - https://doi.org/10.1007/s44443-026-00937-7
+- https://doi.org/10.1007/s44443-026-00937-7
 code: null
-implementation: "機関の知的財産審査のため現時点ではコード未公開。受理後に中核実装と再現スクリプトを公開予定と明記されている"
-last_checked: "2026-12-07"
+implementation: 機関の知的財産審査のため現時点ではコード未公開。受理後に中核実装と再現スクリプトを公開予定と明記されている
+last_checked: '2026-12-07'
 worker_id: muse
 worker_run_key: muse-20261207-cont3-N1
-worker_completed_at: "2026-12-07T21:30:00+09:00"
+worker_completed_at: '2026-12-07T21:30:00+09:00'
 reference_main_sha: b22008b441ce443a9b5b70d4a61c3f879468b196
+implementation_status: official-code-not-confirmed
 ---
 
 # Efficient multi-tenant LoRA serving via SGMV-specific operator autotuning

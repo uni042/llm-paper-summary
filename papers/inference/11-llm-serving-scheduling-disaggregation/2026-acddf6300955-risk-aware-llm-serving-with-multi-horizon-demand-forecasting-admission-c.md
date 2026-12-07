@@ -1,118 +1,145 @@
 ---
-canonical_id: "DOI:10.60087/jaigs.v10i01.489"
-doi: "10.60087/jaigs.v10i01.489"
+canonical_id: DOI:10.60087/jaigs.v10i01.489
+doi: 10.60087/jaigs.v10i01.489
 openreview_id: null
 last_audited: null
 audit_version: 0
 quality_self_review_passed: true
-quality_self_review_version: "2026-10-07-v1"
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 6004
 quality_method_chars: 1511
 quality_evaluation_chars: 1709
 quality_limitation_chars: 363
-storage_targets: ["papers/inference/99-other-inference-systems"]
-bottlenecks: ["LLMサービスのトークン需要は季節性を持ちながら急峻に跳ねるため、点予測に基づく容量確保は危険で、一様な予備容量は無駄が大きいこと", "予測精度だけでは容量判断を擁護できず、不確実性のリスク水準を明示的に選んで受付制御と結びつける必要があること"]
-hardware_details: "実測ではなく公開トレースのリプレイ評価。BurstGPT_1（Azure OpenAIの実運用トレース、1,429,737リクエスト、約61日分）にはハードウェア・レイテンシ・価格のフィールドがなく、容量は15分区間あたりの確保トークン数として定義される"
-quality_effect: "容量計画のリスク指標で評価。1時間先の90%コンフォーマル上限ポリシーはコスト指数3.223（観測需要比）で容量違反率5.802%。応答長ゲートによる受付制御は受理済み負荷の違反を0にしつつ85.472%（中央値ゲート）のリクエストを受理"
-evidence_locations: ["abstract", "Section 1", "Section 3.1", "Section 3.2", "Section 3.3", "Section 3.4", "Section 4.2", "Section 4.3", "Section 4.4", "Section 4.5", "Section 5", "Section 6", "Table I", "Table VI", "Table VIII", "Table IX", "Table X", "Table XI"]
+storage_targets:
+- papers/inference/99-other-inference-systems
+bottlenecks:
+- LLMサービスのトークン需要は季節性を持ちながら急峻に跳ねるため、点予測に基づく容量確保は危険で、一様な予備容量は無駄が大きいこと
+- 予測精度だけでは容量判断を擁護できず、不確実性のリスク水準を明示的に選んで受付制御と結びつける必要があること
+hardware_details: 実測ではなく公開トレースのリプレイ評価。BurstGPT_1（Azure OpenAIの実運用トレース、1,429,737リクエスト、約61日分）にはハードウェア・レイテンシ・価格のフィールドがなく、容量は15分区間あたりの確保トークン数として定義される
+quality_effect: 容量計画のリスク指標で評価。1時間先の90%コンフォーマル上限ポリシーはコスト指数3.223（観測需要比）で容量違反率5.802%。応答長ゲートによる受付制御は受理済み負荷の違反を0にしつつ85.472%（中央値ゲート）のリクエストを受理
+evidence_locations:
+- abstract
+- Section 1
+- Section 3.1
+- Section 3.2
+- Section 3.3
+- Section 3.4
+- Section 4.2
+- Section 4.3
+- Section 4.4
+- Section 4.5
+- Section 5
+- Section 6
+- Table I
+- Table VI
+- Table VIII
+- Table IX
+- Table X
+- Table XI
 references:
-  - canonical_id: DOI:10.1145/3711896.3737413
-  - canonical_id: DOI:10.51519/journalisi.v7i3.1170
-  - canonical_id: DOI:10.51903/jtie.v4i3.498
-  - canonical_id: DOI:10.51903/jtie.v4i1.546
-  - canonical_id: DOI:10.1145/3419111.3421285
-  - canonical_id: DOI:10.51903/jtie.v5i1.548
-  - canonical_id: DOI:10.1109/aivrv67401.2025.11350369
-  - canonical_id: DOI:10.51903/ijgd.v3i1.3723
-  - canonical_id: DOI:10.51903/jtie.v5i2.545
-  - canonical_id: DOI:10.18637/jss.v027.i03
-  - canonical_id: DOI:10.32866/001c.157499
-  - canonical_id: DOI:10.51903/jtie.v4i2.540
-  - canonical_id: DOI:10.1109/icecai66283.2025.11171441
-  - canonical_id: DOI:10.51903/jtie.v4i1.485
-  - canonical_id: DOI:10.51903/jtie.v5i1.493
-  - canonical_id: DOI:10.51903/jtie.v4i2.501
-  - canonical_id: DOI:10.51903/jtie.v4i3.466
-  - canonical_id: DOI:10.51903/jtie.v5i2.538
-  - canonical_id: DOI:10.2307/1913643
-  - canonical_id: DOI:10.1080/01621459.2017.1307116
-  - canonical_id: DOI:10.51903/jtie.v4i3.529
-  - canonical_id: DOI:10.51903/jtie.v4i2.536
-  - canonical_id: DOI:10.28989/avitec.v8i2.3974
-  - canonical_id: DOI:10.51903/jtie.v5i2.530
-  - canonical_id: DOI:10.51903/jtie.v4i3.500
-  - canonical_id: DOI:10.51903/jtie.v5i1.468
-  - canonical_id: DOI:10.51903/jtie.v5i1.503
-  - canonical_id: DOI:10.24042/ijecs.v6i1.30533
-  - canonical_id: DOI:10.51903/jtie.v5i1.539
-  - canonical_id: DOI:10.51903/jtie.v4i3.543
-  - canonical_id: DOI:10.51903/jtie.v4i2.535
-  - canonical_id: arXiv:2511.19481
-  - canonical_id: DOI:10.51903/ijgd.v4i1.3552
-  - canonical_id: DOI:10.51903/jtie.v5i1.537
-  - canonical_id: DOI:10.51903/ijgd.v3i2.3698
-  - canonical_id: DOI:10.51903/jtie.v5i2.541
-  - canonical_id: DOI:10.51903/jtie.v5i1.549
-  - canonical_id: DOI:10.64780/rolsj.v2i2.225
-  - canonical_id: DOI:10.51903/jtie.v4i3.542
-  - canonical_id: DOI:10.51903/jtie.v5i2.544
-  - canonical_id: DOI:10.18196/eist.v6i2.31232
-  - canonical_id: DOI:10.64229/j6d7fr94
-  - canonical_id: DOI:10.51903/jtie.v5i2.534
-  - canonical_id: DOI:10.54732/jeecs.v11i1.3
-  - canonical_id: DOI:10.51903/ijgd.v4i1.3703
-  - canonical_id: DOI:10.51903/jtie.v4i1.531
-  - canonical_id: DOI:10.54254/2755-2721/64/20241350
-  - canonical_id: DOI:10.33474/infotron.v6i1.24923
-  - canonical_id: DOI:10.51903/ijgd.v4i1.3699
-  - canonical_id: DOI:10.51903/jtie.v4i2.502
-  - canonical_id: DOI:10.51903/ijgd.v3i2.3616
-  - canonical_id: DOI:10.51903/ijgd.v3i2.3696
-  - canonical_id: DOI:10.51903/ijgd.v3i2.3701
-  - canonical_id: DOI:10.51903/ijgd.v3i2.3709
-  - canonical_id: DOI:10.51903/ijgd.v3i2.3710
-  - canonical_id: DOI:10.51903/ijgd.v3i1.3715
-  - canonical_id: DOI:10.51903/ijgd.v3i2.3697
-  - canonical_id: DOI:10.54732/jeecs.v11i1.2
-  - canonical_id: DOI:10.51903/jtie.v4i2.490
-  - canonical_id: DOI:10.51903/ijgd.v3i1.3713
-  - canonical_id: DOI:10.51903/ijgd.v3i1.3714
-  - canonical_id: DOI:10.51903/ijgd.v4i1.3702
-  - canonical_id: DOI:10.51903/ijgd.v3i1.3661
-  - canonical_id: DOI:10.51903/jtie.v4i3.491
-  - canonical_id: DOI:10.51903/jtie.v4i2.522
-  - canonical_id: DOI:10.51903/jtie.v4i2.523
-  - canonical_id: DOI:10.51903/jtie.v4i3.492
-  - canonical_id: DOI:10.1016/j.ijforecast.2006.03.001
-  - canonical_id: arXiv:1803.01271
+- canonical_id: DOI:10.1145/3711896.3737413
+- canonical_id: DOI:10.51519/journalisi.v7i3.1170
+- canonical_id: DOI:10.51903/jtie.v4i3.498
+- canonical_id: DOI:10.51903/jtie.v4i1.546
+- canonical_id: DOI:10.1145/3419111.3421285
+- canonical_id: DOI:10.51903/jtie.v5i1.548
+- canonical_id: DOI:10.1109/aivrv67401.2025.11350369
+- canonical_id: DOI:10.51903/ijgd.v3i1.3723
+- canonical_id: DOI:10.51903/jtie.v5i2.545
+- canonical_id: DOI:10.18637/jss.v027.i03
+- canonical_id: DOI:10.32866/001c.157499
+- canonical_id: DOI:10.51903/jtie.v4i2.540
+- canonical_id: DOI:10.1109/icecai66283.2025.11171441
+- canonical_id: DOI:10.51903/jtie.v4i1.485
+- canonical_id: DOI:10.51903/jtie.v5i1.493
+- canonical_id: DOI:10.51903/jtie.v4i2.501
+- canonical_id: DOI:10.51903/jtie.v4i3.466
+- canonical_id: DOI:10.51903/jtie.v5i2.538
+- canonical_id: DOI:10.2307/1913643
+- canonical_id: DOI:10.1080/01621459.2017.1307116
+- canonical_id: DOI:10.51903/jtie.v4i3.529
+- canonical_id: DOI:10.51903/jtie.v4i2.536
+- canonical_id: DOI:10.28989/avitec.v8i2.3974
+- canonical_id: DOI:10.51903/jtie.v5i2.530
+- canonical_id: DOI:10.51903/jtie.v4i3.500
+- canonical_id: DOI:10.51903/jtie.v5i1.468
+- canonical_id: DOI:10.51903/jtie.v5i1.503
+- canonical_id: DOI:10.24042/ijecs.v6i1.30533
+- canonical_id: DOI:10.51903/jtie.v5i1.539
+- canonical_id: DOI:10.51903/jtie.v4i3.543
+- canonical_id: DOI:10.51903/jtie.v4i2.535
+- canonical_id: arXiv:2511.19481
+- canonical_id: DOI:10.51903/ijgd.v4i1.3552
+- canonical_id: DOI:10.51903/jtie.v5i1.537
+- canonical_id: DOI:10.51903/ijgd.v3i2.3698
+- canonical_id: DOI:10.51903/jtie.v5i2.541
+- canonical_id: DOI:10.51903/jtie.v5i1.549
+- canonical_id: DOI:10.64780/rolsj.v2i2.225
+- canonical_id: DOI:10.51903/jtie.v4i3.542
+- canonical_id: DOI:10.51903/jtie.v5i2.544
+- canonical_id: DOI:10.18196/eist.v6i2.31232
+- canonical_id: DOI:10.64229/j6d7fr94
+- canonical_id: DOI:10.51903/jtie.v5i2.534
+- canonical_id: DOI:10.54732/jeecs.v11i1.3
+- canonical_id: DOI:10.51903/ijgd.v4i1.3703
+- canonical_id: DOI:10.51903/jtie.v4i1.531
+- canonical_id: DOI:10.54254/2755-2721/64/20241350
+- canonical_id: DOI:10.33474/infotron.v6i1.24923
+- canonical_id: DOI:10.51903/ijgd.v4i1.3699
+- canonical_id: DOI:10.51903/jtie.v4i2.502
+- canonical_id: DOI:10.51903/ijgd.v3i2.3616
+- canonical_id: DOI:10.51903/ijgd.v3i2.3696
+- canonical_id: DOI:10.51903/ijgd.v3i2.3701
+- canonical_id: DOI:10.51903/ijgd.v3i2.3709
+- canonical_id: DOI:10.51903/ijgd.v3i2.3710
+- canonical_id: DOI:10.51903/ijgd.v3i1.3715
+- canonical_id: DOI:10.51903/ijgd.v3i2.3697
+- canonical_id: DOI:10.54732/jeecs.v11i1.2
+- canonical_id: DOI:10.51903/jtie.v4i2.490
+- canonical_id: DOI:10.51903/ijgd.v3i1.3713
+- canonical_id: DOI:10.51903/ijgd.v3i1.3714
+- canonical_id: DOI:10.51903/ijgd.v4i1.3702
+- canonical_id: DOI:10.51903/ijgd.v3i1.3661
+- canonical_id: DOI:10.51903/jtie.v4i3.491
+- canonical_id: DOI:10.51903/jtie.v4i2.522
+- canonical_id: DOI:10.51903/jtie.v4i2.523
+- canonical_id: DOI:10.51903/jtie.v4i3.492
+- canonical_id: DOI:10.1016/j.ijforecast.2006.03.001
+- canonical_id: arXiv:1803.01271
 references_checked_at: 2026-12-07
 references_source: primary-reference-section
 references_total: 73
-title: "Risk-Aware LLM Serving with Multi-Horizon Demand Forecasting, Admission Control, and Capacity Explanation Cards"
-summary: "LLMサービスの需要は季節的なパターンを持ちながら急峻に跳ねるため、点予測で容量を決めるのは危険で、一様な予備を積むのは無駄が大きい。本論文は、需要予測から容量判断までの連鎖を1つのリスク選択の問題として組み立てる。BurstGPTの実運用トレース1,429,737件（約61日）を15分区間へ集約し、5つの小型予測器でリクエスト数とトークン数を15分先・1時間先・6時間先まで予測する。検証集合で選ばれたトークン予測器のテスト誤差は各ホライズンで平均絶対誤差64,716.70、77,321.65、113,388.62トークンだった。予測区間は分割コンフォーマル法で較正し、容量ポリシーはその上限側で選ぶ。1時間先の90%コンフォーマル上限は、観測需要の3.223倍のコストで容量違反率5.802%となり、点予測ポリシー（コスト0.641だが違反率59.841%）と静的な95パーセンタイル確保（コスト10.205、違反なし）の中間に位置する。さらに、訓練データだけから引く応答長の中央値・90パーセンタイルのゲートを受付制御に使うと、受理した負荷についての違反は消え、受理率は85.472%と74.337%だった。判断の根拠は、予測値・バッファ・ベースライン・実績・状態を並べた容量説明カードで運用者へ提示される。"
-list_summary: "LLMサービスの需要予測・不確実性較正・容量選択・受付制御・説明カードを1つのリスク選択の連鎖として実装し、実運用トレースで評価した研究。点予測の安さと静的確保の無駄の間で、違反率とコストの対応を明示的に選べる形にした。"
+title: Risk-Aware LLM Serving with Multi-Horizon Demand Forecasting, Admission Control, and Capacity Explanation Cards
+summary: LLMサービスの需要は季節的なパターンを持ちながら急峻に跳ねるため、点予測で容量を決めるのは危険で、一様な予備を積むのは無駄が大きい。本論文は、需要予測から容量判断までの連鎖を1つのリスク選択の問題として組み立てる。BurstGPTの実運用トレース1,429,737件（約61日）を15分区間へ集約し、5つの小型予測器でリクエスト数とトークン数を15分先・1時間先・6時間先まで予測する。検証集合で選ばれたトークン予測器のテスト誤差は各ホライズンで平均絶対誤差64,716.70、77,321.65、113,388.62トークンだった。予測区間は分割コンフォーマル法で較正し、容量ポリシーはその上限側で選ぶ。1時間先の90%コンフォーマル上限は、観測需要の3.223倍のコストで容量違反率5.802%となり、点予測ポリシー（コスト0.641だが違反率59.841%）と静的な95パーセンタイル確保（コスト10.205、違反なし）の中間に位置する。さらに、訓練データだけから引く応答長の中央値・90パーセンタイルのゲートを受付制御に使うと、受理した負荷についての違反は消え、受理率は85.472%と74.337%だった。判断の根拠は、予測値・バッファ・ベースライン・実績・状態を並べた容量説明カードで運用者へ提示される。
+list_summary: LLMサービスの需要予測・不確実性較正・容量選択・受付制御・説明カードを1つのリスク選択の連鎖として実装し、実運用トレースで評価した研究。点予測の安さと静的確保の無駄の間で、違反率とコストの対応を明示的に選べる形にした。
 authors:
-  - "Miranda Bai"
-authors_affiliations: "ヴァンダービルト大学コンピュータサイエンス（Vanderbilt University, Nashville, TN, USA）"
+- Miranda Bai
+authors_affiliations: ヴァンダービルト大学コンピュータサイエンス（Vanderbilt University, Nashville, TN, USA）
 published: 2026-07-30
-publication: "Journal of Artificial Intelligence General science (JAIGS), Volume 10, Issue 01"
-publication_type: "journal"
-publication_status: "Published"
-lineage: "papers/inference/99-other-inference-systems"
-topics: ["LLMサービング", "需要予測", "容量計画", "受付制御", "コンフォーマル予測"]
-importance: "サービングの容量判断を予測精度の問題からリスク選択の問題へ置き直し、予測・較正・容量・受付・説明を時系列順のリプレイで一貫評価した研究。ハードウェアに依存しないトークン容量の定義で、判断の再現可能性を確保している。"
-hardware_evaluation: "実機測定なし。公開トレースの時系列順リプレイによるオフライン評価で、ハードウェア・レイテンシ・エネルギー・価格は対象外と明記される。予測器の学習はLightGBM 4.6.0の決定的なCPU学習等、小型の古典的手法で構成される。"
-source: "https://doi.org/10.60087/jaigs.v10i01.489"
+publication: Journal of Artificial Intelligence General science (JAIGS), Volume 10, Issue 01
+publication_type: journal
+publication_status: Published
+lineage: papers/inference/99-other-inference-systems
+topics:
+- LLMサービング
+- 需要予測
+- 容量計画
+- 受付制御
+- コンフォーマル予測
+importance: サービングの容量判断を予測精度の問題からリスク選択の問題へ置き直し、予測・較正・容量・受付・説明を時系列順のリプレイで一貫評価した研究。ハードウェアに依存しないトークン容量の定義で、判断の再現可能性を確保している。
+hardware_evaluation: 実機測定なし。公開トレースの時系列順リプレイによるオフライン評価で、ハードウェア・レイテンシ・エネルギー・価格は対象外と明記される。予測器の学習はLightGBM 4.6.0の決定的なCPU学習等、小型の古典的手法で構成される。
+source: https://doi.org/10.60087/jaigs.v10i01.489
 sources:
-  - https://doi.org/10.60087/jaigs.v10i01.489
-  - https://newjaigs.com/index.php/JAIGS/article/download/489/397
+- https://doi.org/10.60087/jaigs.v10i01.489
+- https://newjaigs.com/index.php/JAIGS/article/download/489/397
 code: null
-implementation: "論文記述ベースのオフライン分析。予測器は季節ナイーブ、ARIMA(8,1,0)、LightGBM（40個の時間特徴）、固定特徴写像のTCN-liteとTransformer-liteで、シード20260729を固定。著者の公開コードへの言及は本文に見当たらない。"
+implementation: 論文記述ベースのオフライン分析。予測器は季節ナイーブ、ARIMA(8,1,0)、LightGBM（40個の時間特徴）、固定特徴写像のTCN-liteとTransformer-liteで、シード20260729を固定。著者の公開コードへの言及は本文に見当たらない。
 last_checked: 2026-12-07
 worker_id: muse
 worker_run_key: muse-20261207-cont3-M3
-worker_completed_at: "2026-12-07T21:37:32+09:00"
+worker_completed_at: '2026-12-07T21:37:32+09:00'
 reference_main_sha: b22008b441ce443a9b5b70d4a61c3f879468b196
+implementation_status: official-code-not-confirmed
 ---
 
 # Risk-Aware LLM Serving with Multi-Horizon Demand Forecasting, Admission Control, and Capacity Explanation Cards

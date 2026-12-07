@@ -1,7 +1,7 @@
 ---
-canonical_id: 'DOI:10.1109/EITCE70137.2026.11634410'
+canonical_id: DOI:10.1109/EITCE70137.2026.11634410
 arxiv_id: null
-doi: '10.1109/eitce70137.2026.11634410'
+doi: 10.1109/eitce70137.2026.11634410
 openreview_id: null
 arxiv_categories:
   primary: null
@@ -9,61 +9,76 @@ arxiv_categories:
 last_audited: null
 audit_version: 0
 quality_self_review_passed: true
-quality_self_review_version: '2026-10-07-v1'
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 5378
 quality_method_chars: 2073
 quality_evaluation_chars: 1051
 quality_limitation_chars: 260
-storage_targets: ['papers/inference/99-other-inference-systems']
-bottlenecks: ['エッジノードの計算・メモリ・ネットワーク条件が変動する中で、静的なタスクスケジューリングではキューの蓄積、推論遅延、エネルギー浪費、負荷の偏りが同時に起きること']
-hardware_details: 'CPUのみとGPU支援の混在する6台の異種エッジノードからなるシミュレーションクラスタと、小規模な実機プロトタイプ（テレメトリ収集つき）'
-quality_effect: '無損失（モデルの計算自体は変えず、タスクの実行順序と配置だけを変える）。精度への影響は扱わない'
-evidence_locations: ['abstract', 'Section II', 'Section III', 'Section IV', 'Table III', 'Table IV']
+storage_targets:
+- papers/inference/99-other-inference-systems
+bottlenecks:
+- エッジノードの計算・メモリ・ネットワーク条件が変動する中で、静的なタスクスケジューリングではキューの蓄積、推論遅延、エネルギー浪費、負荷の偏りが同時に起きること
+hardware_details: CPUのみとGPU支援の混在する6台の異種エッジノードからなるシミュレーションクラスタと、小規模な実機プロトタイプ（テレメトリ収集つき）
+quality_effect: 無損失（モデルの計算自体は変えず、タスクの実行順序と配置だけを変える）。精度への影響は扱わない
+evidence_locations:
+- abstract
+- Section II
+- Section III
+- Section IV
+- Table III
+- Table IV
 references:
-  - '10.1109/jproc.2021.3119950'
-  - '10.1016/j.iotcps.2023.02.004'
-  - '10.1145/3724420'
-  - '10.1109/ojcomms.2024.3456549'
-  - '10.1109/tmc.2024.3415661'
-  - '10.26599/tst.2025.9010166'
-  - '10.1145/3774908'
-  - '10.1007/s10586-024-04893-7'
-  - '10.1016/j.future.2021.10.013'
-  - '10.1109/tnse.2021.3115054'
-  - '10.1016/j.comcom.2021.04.028'
-  - '10.1016/j.comcom.2023.06.021'
-  - '10.1016/j.jnca.2022.103568'
-  - '10.1609/aaai.v38i10.28960'
+- 10.1109/jproc.2021.3119950
+- 10.1016/j.iotcps.2023.02.004
+- 10.1145/3724420
+- 10.1109/ojcomms.2024.3456549
+- 10.1109/tmc.2024.3415661
+- 10.26599/tst.2025.9010166
+- 10.1145/3774908
+- 10.1007/s10586-024-04893-7
+- 10.1016/j.future.2021.10.013
+- 10.1109/tnse.2021.3115054
+- 10.1016/j.comcom.2021.04.028
+- 10.1016/j.comcom.2023.06.021
+- 10.1016/j.jnca.2022.103568
+- 10.1609/aaai.v38i10.28960
 references_checked_at: '2026-12-07'
-references_source: 'primary-reference-section'
+references_source: primary-reference-section
 references_total: 15
-title: 'Adaptive Task Scheduling for Edge Large Language Models Based on Multi-Source Sensing Context'
-summary: 'エッジでLLMサービスを動かすと、ノードの計算資源、メモリ、温度、電池、リンク品質が刻々と変わる一方で、リクエスト側もトークン長、モダリティ、締め切りがばらばらに届く。到着順に処理するFCFSや固定重みのラウンドロビンのような静的スケジューリングはこの変動を見ないため、キューが積み上がり、遅延とエネルギーが悪化し、速いノードへ負荷が偏る。本論文は、環境、ハードウェア、ネットワーク、タスクの4系統のセンシング情報を正規化した文脈ベクトルへ融合し、その文脈からタスクとノードの組ごとに動的優先度スコアを計算して、容量・メモリ・締め切りの制約を満たす範囲で貪欲に割り当てる適応型スケジューラを提案する。スコアの係数はソフトマックスで正規化され、遅延、エネルギー、締め切り、負荷均衡の目標違反に応じて区間ごとに有界の範囲で更新される閉ループを持つ。6台の異種エッジノードのシミュレーションと実機プロトタイプを組み合わせた評価では、同時タスク数100〜800の範囲で、FCFSに対して平均推論遅延を18.7〜26.3%削減し、総合エネルギー消費を15.2%減らし、資源利用率を21.5%、負荷均衡スコアを19.1%改善した。構成要素の除去実験では、ハードウェア文脈を外すと遅延が8.4%増え、フィードバック更新を止めると負荷均衡の改善が19.1%から11.3%へ縮む。スケジューラ自体の計算は800同時タスクでも2.8ミリ秒未満であり、制御側が新たなボトルネックにはならない。比較対象がFCFSと重みつきラウンドロビンという単純な静的方策に限られ、実LLMワークロードの大規模実測ではない点は読み手が割り引くべき条件である。'
-list_summary: '環境・ハードウェア・ネットワーク・タスクの4系統のセンシング情報を1つの文脈ベクトルへ融合し、締め切り、待ち時間、空き資源、負荷、予測エネルギーを混ぜた動的優先度スコアでエッジLLMのタスク割り当てを区間ごとに計算し直す適応型スケジューラ。シミュレーションと実機プロトタイプの併用評価で、FCFS比で遅延18.7〜26.3%削減、エネルギー15.2%削減、負荷均衡19.1%改善を報告する。'
+title: Adaptive Task Scheduling for Edge Large Language Models Based on Multi-Source Sensing Context
+summary: エッジでLLMサービスを動かすと、ノードの計算資源、メモリ、温度、電池、リンク品質が刻々と変わる一方で、リクエスト側もトークン長、モダリティ、締め切りがばらばらに届く。到着順に処理するFCFSや固定重みのラウンドロビンのような静的スケジューリングはこの変動を見ないため、キューが積み上がり、遅延とエネルギーが悪化し、速いノードへ負荷が偏る。本論文は、環境、ハードウェア、ネットワーク、タスクの4系統のセンシング情報を正規化した文脈ベクトルへ融合し、その文脈からタスクとノードの組ごとに動的優先度スコアを計算して、容量・メモリ・締め切りの制約を満たす範囲で貪欲に割り当てる適応型スケジューラを提案する。スコアの係数はソフトマックスで正規化され、遅延、エネルギー、締め切り、負荷均衡の目標違反に応じて区間ごとに有界の範囲で更新される閉ループを持つ。6台の異種エッジノードのシミュレーションと実機プロトタイプを組み合わせた評価では、同時タスク数100〜800の範囲で、FCFSに対して平均推論遅延を18.7〜26.3%削減し、総合エネルギー消費を15.2%減らし、資源利用率を21.5%、負荷均衡スコアを19.1%改善した。構成要素の除去実験では、ハードウェア文脈を外すと遅延が8.4%増え、フィードバック更新を止めると負荷均衡の改善が19.1%から11.3%へ縮む。スケジューラ自体の計算は800同時タスクでも2.8ミリ秒未満であり、制御側が新たなボトルネックにはならない。比較対象がFCFSと重みつきラウンドロビンという単純な静的方策に限られ、実LLMワークロードの大規模実測ではない点は読み手が割り引くべき条件である。
+list_summary: 環境・ハードウェア・ネットワーク・タスクの4系統のセンシング情報を1つの文脈ベクトルへ融合し、締め切り、待ち時間、空き資源、負荷、予測エネルギーを混ぜた動的優先度スコアでエッジLLMのタスク割り当てを区間ごとに計算し直す適応型スケジューラ。シミュレーションと実機プロトタイプの併用評価で、FCFS比で遅延18.7〜26.3%削減、エネルギー15.2%削減、負荷均衡19.1%改善を報告する。
 authors:
-  - 'Yihui Feng'
-  - 'Ya-Hui Yang'
-  - 'Tian Liao'
-authors_affiliations: 'Rose-Hulman Institute of Technology; University of Minnesota Twin Cities; Northeastern University'
+- Yihui Feng
+- Ya-Hui Yang
+- Tian Liao
+authors_affiliations: Rose-Hulman Institute of Technology; University of Minnesota Twin Cities; Northeastern University
 published: 2026-06-15
-publication: 'EITCE 2026 (Research Square preprint)'
-publication_type: 'conference-paper'
-publication_status: 'Preprint'
-lineage: 'papers/inference/99-other-inference-systems'
-topics: ['エッジ推論', 'タスクスケジューリング', '文脈認識', '資源配分', '負荷均衡', 'エネルギー最適化']
-importance: 'エッジLLMのスケジューリングで、汎用の計算タスク向けオフロード研究が見落としてきたトークン長、KVキャッシュ圧、モダリティ、締め切りといったLLM固有の要求記述子を、ノード側テレメトリと同じ文脈表現へ入れて制御する設計を示した研究。'
-hardware_evaluation: 'シミュレーション（異種6ノード）と小規模実機プロトタイプの併用。具体的なデバイス型番やモデル名は一次資料で特定できない'
-source: 'https://www.researchsquare.com/article/rs-10009913/latest.pdf'
+publication: EITCE 2026 (Research Square preprint)
+publication_type: conference-paper
+publication_status: Preprint
+lineage: papers/inference/99-other-inference-systems
+topics:
+- エッジ推論
+- タスクスケジューリング
+- 文脈認識
+- 資源配分
+- 負荷均衡
+- エネルギー最適化
+importance: エッジLLMのスケジューリングで、汎用の計算タスク向けオフロード研究が見落としてきたトークン長、KVキャッシュ圧、モダリティ、締め切りといったLLM固有の要求記述子を、ノード側テレメトリと同じ文脈表現へ入れて制御する設計を示した研究。
+hardware_evaluation: シミュレーション（異種6ノード）と小規模実機プロトタイプの併用。具体的なデバイス型番やモデル名は一次資料で特定できない
+source: https://www.researchsquare.com/article/rs-10009913/latest.pdf
 sources:
-  - 'https://www.researchsquare.com/article/rs-10009913/latest.pdf'
-  - 'https://doi.org/10.1109/EITCE70137.2026.11634410'
+- https://www.researchsquare.com/article/rs-10009913/latest.pdf
+- https://doi.org/10.1109/EITCE70137.2026.11634410
 code: null
-implementation: '公式コードの公開は一次資料で確認できない。スケジューラはエッジクラスタ近傍に置く軽量コントローラとして実装される'
+implementation: 公式コードの公開は一次資料で確認できない。スケジューラはエッジクラスタ近傍に置く軽量コントローラとして実装される
 last_checked: '2026-12-07'
 worker_id: muse
 worker_run_key: muse-20261207-cont3-N2
 worker_completed_at: '2026-12-07T21:32:00+09:00'
 reference_main_sha: b22008b441ce443a9b5b70d4a61c3f879468b196
+implementation_status: official-code-not-confirmed
 ---
 
 # Adaptive Task Scheduling for Edge Large Language Models Based on Multi-Source Sensing Context

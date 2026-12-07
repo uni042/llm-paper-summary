@@ -1,7 +1,7 @@
 ---
-canonical_id: 'DOI:10.18653/v1/2026.findings-acl.1234'
+canonical_id: DOI:10.18653/v1/2026.findings-acl.1234
 arxiv_id: null
-doi: '10.18653/v1/2026.findings-acl.1234'
+doi: 10.18653/v1/2026.findings-acl.1234
 openreview_id: null
 arxiv_categories:
   primary: null
@@ -9,54 +9,55 @@ arxiv_categories:
 last_audited: null
 audit_version: 0
 quality_self_review_passed: true
-quality_self_review_version: '2026-10-07-v1'
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 4154
 quality_method_chars: 1358
 quality_evaluation_chars: 942
 quality_limitation_chars: 264
 storage_targets: []
 bottlenecks: []
-hardware_details: 'NVIDIA H200'
+hardware_details: NVIDIA H200
 quality_effect: null
 evidence_locations: []
 references:
-  - 'arXiv:2110.14168'
-  - 'arXiv:2510.06303'
-  - 'arXiv:2512.15745'
+- arXiv:2110.14168
+- arXiv:2510.06303
+- arXiv:2512.15745
 references_checked_at: 2026-12-07
 references_source: primary-reference-section
 references_total: 46
 title: 'PURE: Post-hoc Unlocking and REfinement for Discrete Diffusion Decoding'
-summary: 'マスク付き拡散LLMの標準デコードは一度確定したトークンを直せないため、序盤の誤りが固定化する。本論文は生成完了後の下書きを対象に、誤ったトークンだけを再マスクしても周囲のトークンが誤りを支えて同じ誤答が再生成される「文脈ロックイン」という現象を、オラクル実験で実証したうえで、学習不要の事後洗練アルゴリズムPUREを提案する。生成過程で記録した確信度の低下量（不安定性スコア）が大きい位置を種として選び、その局所ウィンドウをまとめて再マスクし、さらに前方の文脈トークンを確率的に緩めて再マスクすることで、誤りを支える局所証拠を崩してから短い洗練チェーンで再生成する。LLaDA-8BのGSM8Kでは、下書き61.41%に対し洗練予算10ステップで71.70%、40ステップで74.27%まで改善し、粗い下書き（1ステップあたり4トークン確定）でも最大16.99点の改善を示した。'
-list_summary: '拡散LLMの完成済み下書きについて、誤りを支える局所文脈ごと再マスクして短い追加ステップで直す事後洗練PUREの研究。誤り位置を正確に知っても点単位の修正では同じ誤答が戻る「文脈ロックイン」を実証し、GSM8Kで最大12.9点の改善を得た。'
+summary: マスク付き拡散LLMの標準デコードは一度確定したトークンを直せないため、序盤の誤りが固定化する。本論文は生成完了後の下書きを対象に、誤ったトークンだけを再マスクしても周囲のトークンが誤りを支えて同じ誤答が再生成される「文脈ロックイン」という現象を、オラクル実験で実証したうえで、学習不要の事後洗練アルゴリズムPUREを提案する。生成過程で記録した確信度の低下量（不安定性スコア）が大きい位置を種として選び、その局所ウィンドウをまとめて再マスクし、さらに前方の文脈トークンを確率的に緩めて再マスクすることで、誤りを支える局所証拠を崩してから短い洗練チェーンで再生成する。LLaDA-8BのGSM8Kでは、下書き61.41%に対し洗練予算10ステップで71.70%、40ステップで74.27%まで改善し、粗い下書き（1ステップあたり4トークン確定）でも最大16.99点の改善を示した。
+list_summary: 拡散LLMの完成済み下書きについて、誤りを支える局所文脈ごと再マスクして短い追加ステップで直す事後洗練PUREの研究。誤り位置を正確に知っても点単位の修正では同じ誤答が戻る「文脈ロックイン」を実証し、GSM8Kで最大12.9点の改善を得た。
 authors:
-  - 'Yangryeol Park'
-  - 'Kunhui Lee'
-  - 'Hanback Choi'
-  - 'Cheoneum Park'
-  - 'Donghyeon Jeon'
-  - 'Inho Kang'
-  - 'Seung-Hoon Na'
-authors_affiliations: 'UNIST、HBNU、NAVER Corporation'
+- Yangryeol Park
+- Kunhui Lee
+- Hanback Choi
+- Cheoneum Park
+- Donghyeon Jeon
+- Inho Kang
+- Seung-Hoon Na
+authors_affiliations: UNIST、HBNU、NAVER Corporation
 published: 2026-07-01
 publication: 'Findings of the Association for Computational Linguistics: ACL 2026'
-publication_type: 'conference'
-publication_status: 'Published'
+publication_type: conference
+publication_status: Published
 lineage: ''
 topics: []
 importance: ''
-hardware_evaluation: 'H200上でLLaDA-8B-InstructとLLaDA-1.5を7ベンチマークで評価。効率は総ノイズ除去ステップ数（モデル評価回数）で比較。'
-source: 'https://aclanthology.org/2026.findings-acl.1234/'
+hardware_evaluation: H200上でLLaDA-8B-InstructとLLaDA-1.5を7ベンチマークで評価。効率は総ノイズ除去ステップ数（モデル評価回数）で比較。
+source: https://aclanthology.org/2026.findings-acl.1234/
 sources:
-  - 'https://aclanthology.org/2026.findings-acl.1234/'
-  - 'https://aclanthology.org/2026.findings-acl.1234.pdf'
+- https://aclanthology.org/2026.findings-acl.1234/
+- https://aclanthology.org/2026.findings-acl.1234.pdf
 code: null
-implementation: '学習不要の推論アルゴリズム。単一ブロックのマスク拡散デコードを前提とし、ブロック分割やKVキャッシュ併用の設定では未検証。公式コード公開先は論文中に確認できなかった。'
+implementation: 学習不要の推論アルゴリズム。単一ブロックのマスク拡散デコードを前提とし、ブロック分割やKVキャッシュ併用の設定では未検証。公式コード公開先は論文中に確認できなかった。
 last_checked: 2026-12-07
-worker_id: 'muse'
-worker_run_key: 'muse-20261207-cont3-O'
+worker_id: muse
+worker_run_key: muse-20261207-cont3-O
 worker_completed_at: '2026-12-07T22:24:00+09:00'
-reference_main_sha: 'b22008b441ce443a9b5b70d4a61c3f879468b196'
+reference_main_sha: b22008b441ce443a9b5b70d4a61c3f879468b196
+implementation_status: official-code-not-confirmed
 ---
 
 # PURE: Post-hoc Unlocking and REfinement for Discrete Diffusion Decoding

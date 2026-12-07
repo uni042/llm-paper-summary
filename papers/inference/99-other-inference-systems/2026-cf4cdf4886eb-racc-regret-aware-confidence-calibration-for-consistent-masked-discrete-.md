@@ -1,7 +1,7 @@
 ---
-canonical_id: 'DOI:10.18653/v1/2026.findings-acl.1138'
+canonical_id: DOI:10.18653/v1/2026.findings-acl.1138
 arxiv_id: null
-doi: '10.18653/v1/2026.findings-acl.1138'
+doi: 10.18653/v1/2026.findings-acl.1138
 openreview_id: null
 arxiv_categories:
   primary: null
@@ -9,59 +9,60 @@ arxiv_categories:
 last_audited: null
 audit_version: 0
 quality_self_review_passed: true
-quality_self_review_version: '2026-10-07-v1'
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 3860
 quality_method_chars: 1203
 quality_evaluation_chars: 850
 quality_limitation_chars: 246
 storage_targets: []
 bottlenecks: []
-hardware_details: 'NVIDIA A100 64GB×8のサーバで単一GPU実行、CUDA 12.7'
+hardware_details: NVIDIA A100 64GB×8のサーバで単一GPU実行、CUDA 12.7
 quality_effect: null
 evidence_locations: []
 references:
-  - 'arXiv:1904.09324'
-  - 'arXiv:2103.03874'
-  - 'arXiv:2108.07732'
-  - 'arXiv:2110.14168'
-  - 'arXiv:2303.08774'
-  - 'arXiv:2305.11738'
-  - 'arXiv:2310.01798'
-  - 'arXiv:2407.21783'
-  - 'arXiv:2508.13021'
-  - 'arXiv:2508.15260'
+- arXiv:1904.09324
+- arXiv:2103.03874
+- arXiv:2108.07732
+- arXiv:2110.14168
+- arXiv:2303.08774
+- arXiv:2305.11738
+- arXiv:2310.01798
+- arXiv:2407.21783
+- arXiv:2508.13021
+- arXiv:2508.15260
 references_checked_at: 2026-12-07
 references_source: primary-reference-section
 references_total: 24
 title: 'RACC: Regret-Aware Confidence Calibration for Consistent Masked Discrete Diffusion Decoding'
-summary: 'マスク付き離散拡散モデル（拡散LLM）のデコードでは、各ノイズ除去ステップの瞬間的な確率だけを見てトークンを確定する静的なサンプラが主流だが、双方向注意のおかげでモデル内部では「前に確定したトークンが後の文脈と矛盾する」ことが確率の急落として現れる。本論文はこの時間変化を捉える学習不要のデコード枠組みRACCを提案する。各位置の確信度の履歴を指数移動平均のモメンタムアンカーで追跡し、アンカーを大きく下回る落下を「後悔」信号として、候補のスコアへ指数型の罰則を掛けて確定の優先順位を下げる。追加のフォワード計算は不要で、通常の生成で捨てられていた全系列ロジットを再利用する。LLaDA-1.5のHumanEvalで通常の確信度サンプラの23.70%から45.73%へほぼ倍増させ、スループットは基準サンプラと同等（17.76対17.92トークン毎秒）を保った。'
-list_summary: '拡散LLMのデコードで、確定済みトークンの確信度が後の文脈で急落する「後悔」信号をモメンタムアンカーで検出し、候補の優先順位を下げることで論理矛盾を未然に防ぐ学習不要のデコード枠組みRACCの研究。追加計算なしでHumanEvalの精度をほぼ倍増させた。'
+summary: マスク付き離散拡散モデル（拡散LLM）のデコードでは、各ノイズ除去ステップの瞬間的な確率だけを見てトークンを確定する静的なサンプラが主流だが、双方向注意のおかげでモデル内部では「前に確定したトークンが後の文脈と矛盾する」ことが確率の急落として現れる。本論文はこの時間変化を捉える学習不要のデコード枠組みRACCを提案する。各位置の確信度の履歴を指数移動平均のモメンタムアンカーで追跡し、アンカーを大きく下回る落下を「後悔」信号として、候補のスコアへ指数型の罰則を掛けて確定の優先順位を下げる。追加のフォワード計算は不要で、通常の生成で捨てられていた全系列ロジットを再利用する。LLaDA-1.5のHumanEvalで通常の確信度サンプラの23.70%から45.73%へほぼ倍増させ、スループットは基準サンプラと同等（17.76対17.92トークン毎秒）を保った。
+list_summary: 拡散LLMのデコードで、確定済みトークンの確信度が後の文脈で急落する「後悔」信号をモメンタムアンカーで検出し、候補の優先順位を下げることで論理矛盾を未然に防ぐ学習不要のデコード枠組みRACCの研究。追加計算なしでHumanEvalの精度をほぼ倍増させた。
 authors:
-  - 'Qinglin Zeng'
-  - 'Jusheng Zhang'
-  - 'Jing Yang'
-  - 'Ningyuan Liu'
-  - 'Keze Wang'
-authors_affiliations: 'Sun Yat-sen University'
+- Qinglin Zeng
+- Jusheng Zhang
+- Jing Yang
+- Ningyuan Liu
+- Keze Wang
+authors_affiliations: Sun Yat-sen University
 published: 2026-07-01
 publication: 'Findings of the Association for Computational Linguistics: ACL 2026'
-publication_type: 'conference'
-publication_status: 'Published'
+publication_type: conference
+publication_status: Published
 lineage: ''
 topics: []
 importance: ''
-hardware_evaluation: 'A100単一GPUでLLaDA-8B-InstructとLLaDA-1.5を6ベンチマークで評価し、HumanEvalではモデル評価回数とスループットも実測。'
-source: 'https://aclanthology.org/2026.findings-acl.1138/'
+hardware_evaluation: A100単一GPUでLLaDA-8B-InstructとLLaDA-1.5を6ベンチマークで評価し、HumanEvalではモデル評価回数とスループットも実測。
+source: https://aclanthology.org/2026.findings-acl.1138/
 sources:
-  - 'https://aclanthology.org/2026.findings-acl.1138/'
-  - 'https://aclanthology.org/2026.findings-acl.1138.pdf'
+- https://aclanthology.org/2026.findings-acl.1138/
+- https://aclanthology.org/2026.findings-acl.1138.pdf
 code: null
-implementation: '学習不要のデコード時枠組み。追加計算は位置ごとのスカラー演算のみ。公式コード公開先は論文中に確認できなかった。'
+implementation: 学習不要のデコード時枠組み。追加計算は位置ごとのスカラー演算のみ。公式コード公開先は論文中に確認できなかった。
 last_checked: 2026-12-07
-worker_id: 'muse'
-worker_run_key: 'muse-20261207-cont3-O'
+worker_id: muse
+worker_run_key: muse-20261207-cont3-O
 worker_completed_at: '2026-12-07T22:16:00+09:00'
-reference_main_sha: 'b22008b441ce443a9b5b70d4a61c3f879468b196'
+reference_main_sha: b22008b441ce443a9b5b70d4a61c3f879468b196
+implementation_status: official-code-not-confirmed
 ---
 
 # RACC: Regret-Aware Confidence Calibration for Consistent Masked Discrete Diffusion Decoding

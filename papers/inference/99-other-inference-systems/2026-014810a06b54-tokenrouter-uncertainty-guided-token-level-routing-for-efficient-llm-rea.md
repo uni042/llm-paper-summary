@@ -1,7 +1,7 @@
 ---
-canonical_id: 'DOI:10.18653/2026.findings-emnlp.1891'
+canonical_id: DOI:10.18653/2026.findings-emnlp.1891
 arxiv_id: null
-doi: '10.18653/2026.findings-emnlp.1891'
+doi: 10.18653/2026.findings-emnlp.1891
 openreview_id: null
 arxiv_categories:
   primary: null
@@ -9,56 +9,57 @@ arxiv_categories:
 last_audited: null
 audit_version: 0
 quality_self_review_passed: true
-quality_self_review_version: '2026-10-07-v1'
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 4512
 quality_method_chars: 1646
 quality_evaluation_chars: 967
 quality_limitation_chars: 246
 storage_targets: []
 bottlenecks: []
-hardware_details: 'NVIDIA H100 80GB（ほかにL20、RTX 4090で遅延測定）。制御器はCPU上で動作'
+hardware_details: NVIDIA H100 80GB（ほかにL20、RTX 4090で遅延測定）。制御器はCPU上で動作
 quality_effect: null
 evidence_locations: []
 references:
-  - 'arXiv:2110.14168'
-  - 'arXiv:2502.01976'
-  - 'arXiv:2502.18036'
-  - 'arXiv:2505.09388'
+- arXiv:2110.14168
+- arXiv:2502.01976
+- arXiv:2502.18036
+- arXiv:2505.09388
 references_checked_at: 2026-12-07
 references_source: primary-reference-section
 references_total: 39
 title: 'TokenRouter: Uncertainty-Guided Token-Level Routing for Efficient LLM Reasoning'
-summary: '推論タスクでは生成の途中で難所と平易な区間が交互に現れるため、リクエスト全体を小さいモデルか大きいモデルかへ振り分けるクエリ単位のルーティングでは粒度が合わない。本論文は、小さいモデルの出力エントロピーを不確実性の信号として、トークン単位で大きいモデルへ切り替えるブラックボックスなランタイム制御器TokenRouterを提案する。カルマン型の平滑化でエントロピーのノイズを抑えて潜在的な難しさを推定し、指数移動平均で正規化した異常スコアと目標予算へ追従する比例制御で介入閾値を自己較正し、異常の深刻さに応じて大きいモデルの介入を一定区間持続させることで切替の振動を防ぐ。DeepSeek-R1-Distill-Qwenの1.5Bと14Bの組では、純粋な大きいモデル単独の精度の99%以上を保ちながら、大きいモデルの担当トークンを56.2%から76.0%へ削減した。'
-list_summary: '小さいモデルの出力エントロピーを平滑化して難所を検出し、予算へ追従する自己較正型の閾値制御と区間持続型の介入で、トークン単位に大きいモデルへ切り替えるルーティング制御器TokenRouterの研究。大きいモデル単独の精度の99%以上を保ち、その担当トークンを最大で約6割まで減らした。'
+summary: 推論タスクでは生成の途中で難所と平易な区間が交互に現れるため、リクエスト全体を小さいモデルか大きいモデルかへ振り分けるクエリ単位のルーティングでは粒度が合わない。本論文は、小さいモデルの出力エントロピーを不確実性の信号として、トークン単位で大きいモデルへ切り替えるブラックボックスなランタイム制御器TokenRouterを提案する。カルマン型の平滑化でエントロピーのノイズを抑えて潜在的な難しさを推定し、指数移動平均で正規化した異常スコアと目標予算へ追従する比例制御で介入閾値を自己較正し、異常の深刻さに応じて大きいモデルの介入を一定区間持続させることで切替の振動を防ぐ。DeepSeek-R1-Distill-Qwenの1.5Bと14Bの組では、純粋な大きいモデル単独の精度の99%以上を保ちながら、大きいモデルの担当トークンを56.2%から76.0%へ削減した。
+list_summary: 小さいモデルの出力エントロピーを平滑化して難所を検出し、予算へ追従する自己較正型の閾値制御と区間持続型の介入で、トークン単位に大きいモデルへ切り替えるルーティング制御器TokenRouterの研究。大きいモデル単独の精度の99%以上を保ち、その担当トークンを最大で約6割まで減らした。
 authors:
-  - 'Zhenning Shi'
-  - 'Yijia Zhu'
-  - 'Junhan Shi'
-  - 'Xun Zhang'
-  - 'Congcong Miao'
-  - 'Guorui Xie'
-  - 'Yong Jiang'
-  - 'Qing Li'
-authors_affiliations: 'Peng Cheng Laboratory、Tsinghua Shenzhen International Graduate School、Fuzhou University、National University of Singapore'
+- Zhenning Shi
+- Yijia Zhu
+- Junhan Shi
+- Xun Zhang
+- Congcong Miao
+- Guorui Xie
+- Yong Jiang
+- Qing Li
+authors_affiliations: Peng Cheng Laboratory、Tsinghua Shenzhen International Graduate School、Fuzhou University、National University of Singapore
 published: 2026-10-01
 publication: 'Findings of the Association for Computational Linguistics: EMNLP 2026'
-publication_type: 'conference'
-publication_status: 'Published'
+publication_type: conference
+publication_status: Published
 lineage: ''
 topics: []
 importance: ''
-hardware_evaluation: 'H100 80GB上でDeepSeek-R1-Distill-Qwenの1.5B／7B／14Bの組を評価。エンドツーエンド遅延はH100、L20、RTX 4090の3機種で実測。'
-source: 'https://aclanthology.org/2026.findings-emnlp.1891/'
+hardware_evaluation: H100 80GB上でDeepSeek-R1-Distill-Qwenの1.5B／7B／14Bの組を評価。エンドツーエンド遅延はH100、L20、RTX 4090の3機種で実測。
+source: https://aclanthology.org/2026.findings-emnlp.1891/
 sources:
-  - 'https://aclanthology.org/2026.findings-emnlp.1891/'
-  - 'https://aclanthology.org/2026.findings-emnlp.1891.pdf'
-code: 'https://github.com/sznnzs/TokenRouter'
-implementation: 'モデル無改変のブラックボックス制御。制御器はCPU上で動作し、状態は10MB未満。両モデルのKVキャッシュを保持して再開時は不足分だけを再計算する。'
+- https://aclanthology.org/2026.findings-emnlp.1891/
+- https://aclanthology.org/2026.findings-emnlp.1891.pdf
+code: https://github.com/sznnzs/TokenRouter
+implementation: モデル無改変のブラックボックス制御。制御器はCPU上で動作し、状態は10MB未満。両モデルのKVキャッシュを保持して再開時は不足分だけを再計算する。
 last_checked: 2026-12-07
-worker_id: 'muse'
-worker_run_key: 'muse-20261207-cont3-O'
+worker_id: muse
+worker_run_key: muse-20261207-cont3-O
 worker_completed_at: '2026-12-07T22:00:00+09:00'
-reference_main_sha: 'b22008b441ce443a9b5b70d4a61c3f879468b196'
+reference_main_sha: b22008b441ce443a9b5b70d4a61c3f879468b196
+implementation_status: official-code-available
 ---
 
 # TokenRouter: Uncertainty-Guided Token-Level Routing for Efficient LLM Reasoning
