@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7d3677535be7d277-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.01140",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.01140",
+    "identity_tokens": [
+      "arXiv:2610.01140"
+    ],
+    "reason": "ReSolveは複数候補の推論過程を再利用し、候補が割れた場合にだけ生成的モデレーションを呼ぶ学習不要のテスト時推論手順で、数学問題での正解数を多数決より改善する。推論時計算の再利用ではあるが、対象は推論品質の改善手順であり、システム効率や資源削減の機構・評価は限定的なためborderlineとする。",
+    "first_checked_at": "2026-12-07T08:07:12+00:00",
+    "last_checked_at": "2026-12-07T08:07:12+00:00",
+    "linked_from": [
+      "worker-worklist-45.json research_audit rank 81"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "ReSolve: Reusing Candidate Reasoning through Selective Generative Moderation"
+  },
+  "processed_at": "2026-12-07T08:07:13+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7d3677535be7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

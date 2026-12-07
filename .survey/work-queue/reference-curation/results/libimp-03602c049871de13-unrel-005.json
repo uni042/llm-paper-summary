@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-03602c049871de13-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2609.33412",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2609.33412",
+    "identity_tokens": [
+      "arXiv:2609.33412"
+    ],
+    "reason": "State-Space Visual Reasoningは開ループVLA計画における状態表現ミスマッチに対し、静的視覚文脈・言語制約・GRUで更新する潜在状態を分離する推論アーキテクチャである。主題はロボット計画の視覚推論能力であり、推論システムへの貢献はないためunrelatedとする。",
+    "first_checked_at": "2026-12-07T08:07:10+00:00",
+    "last_checked_at": "2026-12-07T08:07:10+00:00",
+    "linked_from": [
+      "worker-worklist-30.json research_audit rank 86"
+    ],
+    "title": "Resolving State-Representation Mismatch: State-Space Visual Reasoning for Open-Loop VLA Planning"
+  },
+  "processed_at": "2026-12-07T08:07:10+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-03602c049871",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

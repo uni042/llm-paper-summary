@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7d3677535be7d277-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.31931",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.31931",
+    "identity_tokens": [
+      "arXiv:2610.31931"
+    ],
+    "reason": "TWIGは重みを符号・2の冪シフト・ゼロゲート・共有テーブル参照という離散決定の木として表す重み表現の提案であり、量子化・枝刈り・低ランク分解・コードブックを単一表現の編集として統一する。推論向け圧縮と接続するが、主眼は表現の統一理論と固定重みチップ向け回路化・量子アニーリング定式化にあり、推論システムとしての実行時機構やサービング評価はないためborderlineとする。",
+    "first_checked_at": "2026-12-07T08:07:12+00:00",
+    "last_checked_at": "2026-12-07T08:07:12+00:00",
+    "linked_from": [
+      "worker-worklist-30.json research_audit rank 74"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Every Weight Is a Path of Shared Discrete Decisions"
+  },
+  "processed_at": "2026-12-07T08:07:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7d3677535be7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

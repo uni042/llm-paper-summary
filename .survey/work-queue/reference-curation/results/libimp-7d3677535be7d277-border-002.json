@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7d3677535be7d277-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.27588",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.27588",
+    "identity_tokens": [
+      "arXiv:2610.27588"
+    ],
+    "reason": "ASCENDEVOLVEはAscend NPU向けカーネル生成をLLMエージェントが行う際、プラットフォーム文書・ツールキットヘッダ・運用リポジトリから構築した外部知識ベースを検索して進化的カーネル探索の各段を根拠付ける手法である。カーネル生成支援のエージェント基盤が主題で、生成されたカーネル自体の推論システムへの組み込みや推論実行の機構ではないためborderlineとする。",
+    "first_checked_at": "2026-12-07T08:07:12+00:00",
+    "last_checked_at": "2026-12-07T08:07:12+00:00",
+    "linked_from": [
+      "worker-worklist-45.json research_audit rank 74"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Beyond Experience: Knowledge-Guided Evolution for NPU Kernel Generation"
+  },
+  "processed_at": "2026-12-07T08:07:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7d3677535be7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

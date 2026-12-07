@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-03602c049871de13-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2609.31588",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2609.31588",
+    "identity_tokens": [
+      "arXiv:2609.31588"
+    ],
+    "reason": "RePlayは多ターン音声対話で事前録音行を検索して再生するシステムであり、今後の応答が復元可能になる層とフレームをプローブで特定し軽量な検索ヘッドへ置換する。対象は音声対話の応答再生という応用システムであり、LLM推論システムの対象範囲外としてunrelatedとする。",
+    "first_checked_at": "2026-12-07T08:07:10+00:00",
+    "last_checked_at": "2026-12-07T08:07:10+00:00",
+    "linked_from": [
+      "worker-worklist-30.json research_audit rank 87"
+    ],
+    "title": "RePlay: Retrieval-Based Voice Playback for Multi-Turn spoken dialogue"
+  },
+  "processed_at": "2026-12-07T08:07:10+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-03602c049871",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

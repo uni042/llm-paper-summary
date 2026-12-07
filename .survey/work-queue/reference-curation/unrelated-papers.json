@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-12-06T22:32:28+00:00",
-  "record_count": 26836,
+  "updated_at": "2026-12-07T08:07:15+00:00",
+  "record_count": 26842,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -414615,6 +414615,90 @@
       "last_checked_at": "2026-12-06T22:32:27+00:00",
       "linked_from": [],
       "title": "GRZO: Group-Relative Zeroth-Order Optimization for Large Language Model Fine-Tuning"
+    },
+    "arXiv:2610.25525": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.25525",
+      "identity_tokens": [
+        "arXiv:2610.25525"
+      ],
+      "reason": "StopLossはコーディングエージェントの実行が検証に失敗しそうかを小規模な外部モニタで予測し早期に打ち切る手法であり、対象はエージェント運用の失敗検出である。LLM推論そのものの計算・メモリ・提供機構への技術的貢献はなく、推論システムの対象範囲外としてunrelatedとする。",
+      "first_checked_at": "2026-12-07T08:07:10+00:00",
+      "last_checked_at": "2026-12-07T08:07:10+00:00",
+      "linked_from": [
+        "worker-worklist-00.json research_audit rank 77"
+      ],
+      "title": "StopLoss: Teaching Agents to Predict Failure and Stop Early"
+    },
+    "arXiv:2610.22681": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.22681",
+      "identity_tokens": [
+        "arXiv:2610.22681"
+      ],
+      "reason": "EgoP2Cは一人称動画の空間推論のために計画・知覚・合成の過程を単一VLMへ内在化する学習手法であり、教師アダプタとMoE生徒のファインチューニングが中心である。主題は視覚言語モデルの推論能力の学習であり、推論システムへの貢献はないためunrelatedとする。",
+      "first_checked_at": "2026-12-07T08:07:10+00:00",
+      "last_checked_at": "2026-12-07T08:07:10+00:00",
+      "linked_from": [
+        "worker-worklist-30.json research_audit rank 78"
+      ],
+      "title": "EgoP$^{2}$C: Internalizing Plan-Perceive-Compose for Spatial Reasoning in Egocentric Video"
+    },
+    "arXiv:2610.01382": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.01382",
+      "identity_tokens": [
+        "arXiv:2610.01382"
+      ],
+      "reason": "Gacha Decodingは多様な生成を引き出すため多様性を指示追従問題として扱い、外部乱数と組み合わせて応答空間のモードを探索する推論時手法である。目的は生成の多様性という品質軸であり、効率・メモリ・スループット等の推論システムへの貢献は示されていないためunrelatedとする。",
+      "first_checked_at": "2026-12-07T08:07:10+00:00",
+      "last_checked_at": "2026-12-07T08:07:10+00:00",
+      "linked_from": [
+        "worker-worklist-00.json research_audit rank 82"
+      ],
+      "title": "Gacha Decoding: Eliciting Diverse Generations Through Instruction Following"
+    },
+    "arXiv:2609.33166": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.33166",
+      "identity_tokens": [
+        "arXiv:2609.33166"
+      ],
+      "reason": "オンライン文脈内強化学習で履歴削除の下流影響を予測して文脈を選ぶ枠組みを、SUMO運転シミュレーションで評価した研究である。対象は強化学習エージェントの文脈管理と運転タスクであり、LLM推論システムの機構ではないためunrelatedとする。",
+      "first_checked_at": "2026-12-07T08:07:10+00:00",
+      "last_checked_at": "2026-12-07T08:07:10+00:00",
+      "linked_from": [
+        "worker-worklist-00.json research_audit rank 86"
+      ],
+      "title": "Downstream-Aware Context Selection for Online In-Context Reinforcement Learning"
+    },
+    "arXiv:2609.33412": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.33412",
+      "identity_tokens": [
+        "arXiv:2609.33412"
+      ],
+      "reason": "State-Space Visual Reasoningは開ループVLA計画における状態表現ミスマッチに対し、静的視覚文脈・言語制約・GRUで更新する潜在状態を分離する推論アーキテクチャである。主題はロボット計画の視覚推論能力であり、推論システムへの貢献はないためunrelatedとする。",
+      "first_checked_at": "2026-12-07T08:07:10+00:00",
+      "last_checked_at": "2026-12-07T08:07:10+00:00",
+      "linked_from": [
+        "worker-worklist-30.json research_audit rank 86"
+      ],
+      "title": "Resolving State-Representation Mismatch: State-Space Visual Reasoning for Open-Loop VLA Planning"
+    },
+    "arXiv:2609.31588": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.31588",
+      "identity_tokens": [
+        "arXiv:2609.31588"
+      ],
+      "reason": "RePlayは多ターン音声対話で事前録音行を検索して再生するシステムであり、今後の応答が復元可能になる層とフレームをプローブで特定し軽量な検索ヘッドへ置換する。対象は音声対話の応答再生という応用システムであり、LLM推論システムの対象範囲外としてunrelatedとする。",
+      "first_checked_at": "2026-12-07T08:07:10+00:00",
+      "last_checked_at": "2026-12-07T08:07:10+00:00",
+      "linked_from": [
+        "worker-worklist-30.json research_audit rank 87"
+      ],
+      "title": "RePlay: Retrieval-Based Voice Playback for Multi-Turn spoken dialogue"
     }
   }
 }

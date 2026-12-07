@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a2b06afe43bbabec-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2609.30784",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2609.30784",
+    "identity_tokens": [
+      "arXiv:2609.30784"
+    ],
+    "reason": "凍結LLMの重みを更新せず、インジェクタが音声条件ベクトルをKVキャッシュへ直接書き込むことで音声理解を持たせる共生アーキテクチャである。KVキャッシュへの注入という機構は推論基盤に触れるが、目的はモダリティ拡張という能力付与であり、効率化は注入コストの副次的な主張に留まるためborderlineとする。",
+    "first_checked_at": "2026-12-07T08:07:13+00:00",
+    "last_checked_at": "2026-12-07T08:07:13+00:00",
+    "linked_from": [
+      "worker-worklist-00.json research_audit rank 87"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Symbiotic Architecture for Post-Hoc Audio Extension of Frozen Language Models"
+  },
+  "processed_at": "2026-12-07T08:07:13+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a2b06afe43bb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

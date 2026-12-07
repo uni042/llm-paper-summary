@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7d3677535be7d277-border-018",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2609.37743",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2609.37743",
+    "identity_tokens": [
+      "arXiv:2609.37743"
+    ],
+    "reason": "ContextRenderはツール結果の後段再利用を実行依存グラフ（Tool-Flow Analysis）で追跡し、観測再利用・新しさ・意味的関連で固定予算内に文脈を選ぶエージェント文脈管理である。文脈削減はトークンコストに効くが、主題はエージェントの履歴選択であり、LLM推論システムのキャッシュやスケジューリング機構ではないためborderlineとする。",
+    "first_checked_at": "2026-12-07T08:07:13+00:00",
+    "last_checked_at": "2026-12-07T08:07:13+00:00",
+    "linked_from": [
+      "worker-worklist-00.json research_audit rank 84"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "ContextRender: From Execution Dependencies to Agent Context"
+  },
+  "processed_at": "2026-12-07T08:07:13+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7d3677535be7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

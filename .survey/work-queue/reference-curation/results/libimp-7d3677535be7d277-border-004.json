@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7d3677535be7d277-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.22951",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.22951",
+    "identity_tokens": [
+      "arXiv:2610.22951"
+    ],
+    "reason": "MambaActはflow-matching型VLAポリシーπ0.5のTransformerアクションエキスパートをMambaベースへ置換し、Context Compressorで視覚言語条件を圧縮して反復デノイジングの推論コストを下げる研究である。効率化の対象はロボット制御用VLAのアクション生成に限定され、LLM推論システム一般への機構ではないためborderlineとする。",
+    "first_checked_at": "2026-12-07T08:07:12+00:00",
+    "last_checked_at": "2026-12-07T08:07:12+00:00",
+    "linked_from": [
+      "worker-worklist-30.json research_audit rank 77"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "MambaAct: Efficient Mamba Action Experts for Flow-Matching Vision-Language-Action Models"
+  },
+  "processed_at": "2026-12-07T08:07:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7d3677535be7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

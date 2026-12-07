@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7d3677535be7d277-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.09476",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.09476",
+    "identity_tokens": [
+      "arXiv:2610.09476"
+    ],
+    "reason": "CHASEはスペクトル集中やチャネル整列といった学習済みネットワークの幾何構造（GSA）を、ファインチューニング・枝刈り補償・モデルマージ・KV表現共有（CAGA/SAKV）など6用途へ使うモデル工学の研究群である。KV共有を含むものの全体は学習・モデル改変手法の集合であり、推論システムへの直接貢献は一部に限られるためborderlineとする。",
+    "first_checked_at": "2026-12-07T08:07:12+00:00",
+    "last_checked_at": "2026-12-07T08:07:12+00:00",
+    "linked_from": [
+      "worker-worklist-45.json research_audit rank 80"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "CHASE: Channel-Aligned Structure Exploitation for Geometry-Aware Model Engineering"
+  },
+  "processed_at": "2026-12-07T08:07:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7d3677535be7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

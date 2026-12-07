@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7d3677535be7d277-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.20642",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.20642",
+    "identity_tokens": [
+      "arXiv:2610.20642"
+    ],
+    "reason": "CoTSは潜在推論において離散トークンへのコミットと軟らかい潜在状態の保持をステップごとに競争的に選ぶ学習不要の枠組みである。復号過程への介入ではあるが、狙いは推論品質の改善であり、計算量削減や推論システムの効率機構としての評価は限定的なためborderlineとする。",
+    "first_checked_at": "2026-12-07T08:07:12+00:00",
+    "last_checked_at": "2026-12-07T08:07:12+00:00",
+    "linked_from": [
+      "worker-worklist-30.json research_audit rank 80"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "CoTS: Competitive Token Selection for Latent Reasoning in Large Language Models"
+  },
+  "processed_at": "2026-12-07T08:07:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7d3677535be7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
