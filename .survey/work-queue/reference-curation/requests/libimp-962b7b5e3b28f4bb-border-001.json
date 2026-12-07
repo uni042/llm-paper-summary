@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-962b7b5e3b28f4bb-border-001",
+  "operation": "mark_borderline",
+  "canonical_id": "arXiv:2601.01298",
+  "reason": "一次全文を読解した結果、本論文は単一モデルインスタンスの重み共有と、KVキャッシュからランドマークだけを残すTopological Synapseで多数のエージェントを同時実行する枠組みを提案するが、推論システムとしての実証が極めて薄い。重み共有は通常の単一インスタンス共有と同等であり、実測はQwen2.5-0.5B-Instructでのエージェント数対VRAM（100エージェントで2.2GB）のみで、ランドマーク圧縮による回答品質の評価はなく、スループットや遅延は「緩やかに劣化する」と述べるだけで数値がない。タイトルの100万エージェントに対しても実測は100、理論容量でも400程度に留まる。機構の新規部分（Validation Gate、Referential Injection）も定量評価されておらず、LLM推論システムへの検証済みの技術的貢献とは言えないため、Research化せずborderlineとして記録する。",
+  "title": "Warp-Cortex: An Asynchronous, Memory-Efficient Architecture for Million-Agent Cognitive Scaling on Consumer Hardware",
+  "identity_tokens": [
+    "arXiv:2601.01298"
+  ],
+  "linked_from": [],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-962b7b5e3b28",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}
