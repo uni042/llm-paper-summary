@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-07T08:12:43+00:00",
-  "record_count": 13124,
+  "updated_at": "2026-12-07T08:15:34+00:00",
+  "record_count": 13127,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -212843,6 +212843,90 @@
       ],
       "borderline_recheck_count": 0,
       "title": "A Direction-Aware Framework for Post-Training Compression"
+    },
+    "DOI:10.1145/3767308.3836530": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3767308.3836530",
+      "identity_tokens": [
+        "DOI:10.1145/3767308.3836530"
+      ],
+      "reason": "『Attention Switch is All You Need: Collaborative Token and KV Compression for Long Video Inference in Hybrid MLLMs』はACM International Conference on Multimedia（Proceedings of the 34th ACM International Conference on Multimedia）掲載で、ハイブリッドMLLMの長尺動画推論におけるトークンとKVの協調圧縮という推論システム中核の主題であり、タイトルからは対象範囲への直接の関連が強い。しかし一次全文を取得できず、機構・評価条件・代表結果を一次資料で裏付けられないため、Researchの根拠が得られない境界として記録する。再試行は新しい証拠（別配布先の著者版公開等）がある場合のみとする。",
+      "first_checked_at": "2026-12-07T08:15:31+00:00",
+      "last_checked_at": "2026-12-07T08:15:31+00:00",
+      "linked_from": [
+        "-",
+        ".",
+        "0",
+        "e",
+        "i",
+        "j",
+        "k",
+        "l",
+        "n",
+        "o",
+        "r",
+        "s",
+        "t",
+        "w"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Attention Switch is All You Need: Collaborative Token and KV Compression for Long Video Inference in Hybrid MLLMs"
+    },
+    "arXiv:2611.12435": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.12435",
+      "identity_tokens": [
+        "arXiv:2611.12435"
+      ],
+      "reason": "本文はGemmini行列エンジンを共有する2つのRISC-V SoC（Saturn RVVベクトル処理系ME-VEとelastic CGRA系ME-RE）を構築し、SwiGLUのSiLUとAttentionのsoftmaxという非線形演算だけをN=16〜128の小規模行列でサイクル数比較したハードウェアアーキテクチャ研究である。対象演算はLLMの構成要素だが、実モデルでの推論・サービング評価はなく、LLM推論システムへの貢献は演算子レベルの間接的なものにとどまるためborderlineとする。",
+      "first_checked_at": "2026-12-07T08:15:32+00:00",
+      "last_checked_at": "2026-12-07T08:15:32+00:00",
+      "linked_from": [
+        "worker-worklist-45.json"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "To SIMD or Not to SIMD: Comparing RVV vs. CGRA SoCs for Non-Linear Functions in AI"
+    },
+    "arXiv:2611.10175": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.10175",
+      "identity_tokens": [
+        "DOI:10.1016/j.array.2026.101399",
+        "arXiv:2611.10175"
+      ],
+      "reason": "全文を読解した結果、本論文の主たる貢献は「外部状態の利得がリーダーモデルの規模と状態予算の共同スケーリングで増える」というスケール相補性の定式化と、その統計的検証（BABILong/RULERでの要因実験）にある。外部状態の書き手は評価対象の文書族ごとに用意する正規表現ベースのスキーマ抽出器（last-writeマップ、追記ログ、カウンタ）であり、汎用の推論システム機構ではない。論文自身も「スループットを主要な評価軸とはしない」と明記し、デコード時間比やFLOP削減は付随的なシステム会計に留まる。長文脈推論の外部メモリという点で関連はあるが、LLM推論システムへの技術的貢献が薄く評価・理論が主目的であるためborderlineとする。",
+      "first_checked_at": "2026-12-07T08:15:33+00:00",
+      "last_checked_at": "2026-12-07T08:15:33+00:00",
+      "linked_from": [
+        "(",
+        ")",
+        "-",
+        "1",
+        "4",
+        "7",
+        "_",
+        "a",
+        "c",
+        "d",
+        "e",
+        "g",
+        "h",
+        "i",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "r",
+        "s",
+        "t",
+        "u",
+        "w",
+        "x"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "ASCENT: Scale-complementary external state for frozen long-context language models"
     }
   }
 }
