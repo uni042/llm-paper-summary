@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "96cdda5fa6a94a51013e6781310dc34d828125fd",
+  "base_commit": "dd66322719c12f76e58e2c2c22f56ce8ce67b48a",
   "last_full_scan_at": "2026-12-03T22:40:09+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -2373,6 +2373,7 @@
     "2026-2611.40668-activation-aware-balancing-of-fused-cpu-and-gpu-expert-execution-for-off.json",
     "2026-2611.40808-cascade-cost-aware-chbm-array-accelerator-for-llm-decoding.json",
     "2026-2611.41045-adaptshift-reducing-gpu-energy-in-llm-serving-under-changing-loads-and-variable-clock-transition-delays.json",
+    "2026-2611.41127-indexserve-disaggregating-the-indexer-as-a-service-for-efficient-sparse-attention-llm-serving.json",
     "2026-2611.41720-fast-to-start-slow-to-finish-revisiting-position-independent-caching-for-reasoning-models.json",
     "2026-2612.00644-specrouter-reusable-payoff-prediction-for-cost-aware-speculative-decoding.json",
     "2026-2612.00844-standin-restoring-position-and-attention-mass-in-training-free-visual-token-pruning.json",
@@ -2465,8 +2466,10 @@
     "2026-component-aware-self-speculative-decoding-for-hybrid-language-models.json",
     "2026-component-aware-self-speculative-decoding-hybrid-language-models.json",
     "2026-d025f632227b-bridging-cpu-and-gpu-autoscaling-for-cost-efficient-inference-serving.json",
+    "2026-d0644b8fd8dd-architecting-long-context-large-language-model-acceleration-with-packingprefetch-scheduler-and-ultralarge-capacity-on-ch.json",
     "2026-dda87ed1e7bb-hardwired-neuron-language-processing-units-as-general-purpose-cognitive-substrates.json",
     "2026-de7f1d0908f4-o-p-s-erve-opportunistic-llm-inference-over-fragmented-gpu-capacity-in-hpc-systems.json",
+    "2026-de8da6453461-desirekv-decoupling-sensitivity-and-importance-for-reasoning-aware-kv-cache-compression.json",
     "2026-e6f6b46aa46d-conformal-llm-routing-with-distribution-free-safety-guarantees.json",
     "2026-ed5f0e8fb57d-xami-expert-aware-adaptive-compression-for-mixture-of-experts-on-sparse-tensor-cores.json",
     "2026-f2a77ecc52ae-towards-a-solution-to-the-management-scaling-paradox-in-distributed-llm-inference.json",
@@ -62197,6 +62200,33 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2611.41127": {
+      "order": [
+        "2026-12-07T04:24:32+00:00",
+        "2026-2611.41127-indexserve-disaggregating-the-indexer-as-a-service-for-efficient-sparse-attention-llm-serving.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "DOI:10.1109/MM.2026.3669502": {
+      "order": [
+        "2026-12-07T04:24:38+00:00",
+        "2026-d0644b8fd8dd-architecting-long-context-large-language-model-acceleration-with-packingprefetch-scheduler-and-ultralarge-capacity-on-ch.json"
+      ],
+      "status": "already_represented",
+      "result": null,
+      "return_count": 0
+    },
+    "DOI:10.1609/aaai.v40i25.39187": {
+      "order": [
+        "2026-12-07T04:24:41+00:00",
+        "2026-de8da6453461-desirekv-decoupling-sensitivity-and-importance-for-reasoning-aware-kv-cache-compression.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -77926,6 +77956,12 @@
     "doi:10.1145/3805621.3807643": [
       "papers/inference/11-llm-serving-scheduling-disaggregation/2026-d025f632227b-bridging-cpu-and-gpu-autoscaling-for-cost-efficient-inference-serving.md",
       "papers/inference/11-llm-serving-scheduling-disaggregation/2026-d025f632227b-bridging-cpu-and-gpu-autoscaling-for-cost-efficient-inference-serving.md"
+    ],
+    "arxiv:2611.41127": [
+      "papers/inference/13-sparse-attention/2026-2611.41127-indexserve-disaggregating-the-indexer-as-a-service-for-efficient-sparse-.md"
+    ],
+    "doi:10.1609/aaai.v40i25.39187": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-de8da6453461-desirekv-decoupling-sensitivity-and-importance-for-reasoning-aware-kv-ca.md"
     ]
   }
 }
