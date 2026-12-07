@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-1e93239e691487e1-border-002",
+  "operation": "mark_borderline",
+  "canonical_id": "arXiv:2606.01080",
+  "reason": "ThinkSwitchは、thinkingモデルの推論痕跡を取り除いた答えだけをinstructモデルへQLoRAで蒸留し、重み補間（SLERP）でthinking側へ戻す反復ループにより、推論時に推論痕跡を出さずに済む直接回答の精度を上げる学習手法である。狙いは推論トークンの削減だが、貢献の実体は事後学習ループであり、評価はAIME 2026とPubMedQAの各30問の正解率のみで、出力トークン数・遅延・スループット等の推論システム指標は測られていない。推論効率への接続が間接的で規模も概念実証段階のためpostread borderlineとする。",
+  "title": "ThinkSwitch: Context Distillation with LoRA and Weight Interpolation for Specific-Purpose Reasoning Tasks",
+  "identity_tokens": [
+    "arXiv:2606.01080",
+    "https://arxiv.org/abs/2606.01080"
+  ],
+  "linked_from": [
+    "worker-worklist-00.json research_audit rank 111"
+  ],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1e93239e6914",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}

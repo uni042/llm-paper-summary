@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-cd8ed6df48368dc8-border-002",
+  "operation": "mark_borderline",
+  "canonical_id": "DOI:10.1109/INFOCOM59046.2026.11571263",
+  "reason": "AI-for-RANのネットワーク配慮型ルーティングを題するINFOCOM 2026論文だが、OpenAlex（best_oa_location・locations）でOA本文なしを確認し、Semantic ScholarのopenAccessPdfも空（OA扱いなし）だった。出版社ページは購読壁の内側で、著者リポジトリ等の公開写しも検索で見つからなかったため一次全文を取得できなかった。本文未読のため推論システムへの貢献を確定できず、prescreen borderlineとして記録し再試行しない。なお主題自体も無線アクセス網側のルーティングであり、LLM推論システムとの接続は本文で確認できていない。",
+  "title": "STAR: Smart Network-Aware AI-for-RAN Routing",
+  "identity_tokens": [
+    "DOI:10.1109/INFOCOM59046.2026.11571263",
+    "https://doi.org/10.1109/INFOCOM59046.2026.11571263"
+  ],
+  "linked_from": [
+    "worker-worklist-45.json research_audit rank 114"
+  ],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cd8ed6df4836",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}

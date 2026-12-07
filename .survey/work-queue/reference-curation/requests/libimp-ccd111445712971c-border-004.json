@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-ccd111445712971c-border-004",
+  "operation": "mark_borderline",
+  "canonical_id": "DOI:10.1109/IJCNN69854.2026.11729243",
+  "reason": "隣接層再利用とモダリティ別枝刈りによる二粒度KVキャッシュ最適化BiKVを題するIJCNN論文で、KVキャッシュは対象範囲の中核主題だが、一次全文を取得できなかった。OpenAlex best_oa_locationおよびlocationsを確認したがOA本文はなくoa_statusはclosedだった。Semantic Scholar openAccessPdfは照会初回にHTTP 429が返り、その時点でS2経路は打ち切った。出版社（IEEE）ページは購読制で一次全文を取得できなかった。本文未読のため推論システムへの貢献を確定できず、prescreen borderlineとして記録し再試行しない。",
+  "title": "BiKV: Bi-granularity KV-Cache Optimization with Adjacent-layer Reuse and Modality-Specific Pruning",
+  "identity_tokens": [
+    "DOI:10.1109/IJCNN69854.2026.11729243",
+    "https://doi.org/10.1109/IJCNN69854.2026.11729243"
+  ],
+  "linked_from": [
+    "worker-worklist-30.json research_audit rank 110"
+  ],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ccd111445712",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}

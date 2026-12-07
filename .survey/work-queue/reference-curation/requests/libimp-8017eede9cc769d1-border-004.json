@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-8017eede9cc769d1-border-004",
+  "operation": "mark_borderline",
+  "canonical_id": "arXiv:2605.00536",
+  "reason": "TempusはAMD Versal AI Edge向けに、固定した16基のAIE-MLコアを時間方向に繰り返し実行して行列積を処理する資源不変型GEMMフレームワークで、607 GOPS・10.677Wを報告する。しかし評価はGEMMワークロード単体にとどまり、TransformerやLLMのエンドツーエンド推論への統合・実測はなく、対象もLLM推論に限らない汎用行列積加速である。推論カーネルとの接続は間接的であり、現時点の証拠ではborderlineとする。",
+  "title": "Tempus: A Temporally Scalable Resource-Invariant GEMM Streaming Framework for Versal AI Edge",
+  "identity_tokens": [
+    "arXiv:2605.00536",
+    "https://arxiv.org/abs/2605.00536"
+  ],
+  "linked_from": [
+    "worker-worklist-00.json research_audit rank 118"
+  ],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8017eede9cc7",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}

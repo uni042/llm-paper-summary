@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-cd8ed6df48368dc8-border-007",
+  "operation": "mark_borderline",
+  "canonical_id": "DOI:10.1109/CVIDL70130.2026.11638023",
+  "reason": "較正された信頼性制御を伴うリスク配慮型早期終了を題するCVIDL 2026論文で、早期終了は推論効率化と接続しうるが、OpenAlex（best_oa_location・locations）でOA本文なしを確認し、Semantic ScholarのopenAccessPdfも空（OA扱いなし）だった。出版社ページは購読壁の内側で、著者リポジトリ等の公開写しも検索で見つからなかったため一次全文を取得できなかった。本文未読のため推論システムへの貢献を確定できず、prescreen borderlineとして記録し再試行しない。",
+  "title": "CAE2-CRC: Risk-Aware Early Exit with Calibrated Reliability Control",
+  "identity_tokens": [
+    "DOI:10.1109/CVIDL70130.2026.11638023",
+    "https://doi.org/10.1109/CVIDL70130.2026.11638023"
+  ],
+  "linked_from": [
+    "worker-worklist-30.json research_audit rank 118"
+  ],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cd8ed6df4836",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}
