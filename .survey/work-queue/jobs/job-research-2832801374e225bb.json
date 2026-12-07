@@ -35,10 +35,15 @@
   "selection_reason": "長文脈をWorker LLM群へ分割して局所グラウンディングを並列化しDriver LLMが集約するGrounding-Reasoning分離の分散推論DISCOにより、100万トークンでも推論コストを80%以上削減する長文脈推論方式であり対象範囲に該当する。",
   "semantic_scholar_id": "44a13dcac7734bb236c44e44ff0f89d5fc18dca4",
   "source_url": "https://arxiv.org/abs/2609.33485",
-  "status": "ready",
+  "status": "superseded",
   "title": "DISCO: Distributed Long Context Scaling with Grounding-Reasoning Disaggregation",
   "type": "research",
   "venue": "arXiv.org",
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-07T08:15:03+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/14-agentic-inference-serving-runtime/2026-2609.33485-disco-distributed-long-context-scaling-with-grounding-reasoning-disaggre.md",
+  "represented_canonical_id": "arXiv:2609.33485",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

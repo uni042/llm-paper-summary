@@ -35,10 +35,15 @@
   "selection_reason": "LoopZipはループ型VLM向けに視覚集約で候補プールを圧縮し呼出し間の注意平均でトークンを選択、重み共有の値補正で出力偏差を抑える学習不要の視覚トークン圧縮であり、vLLM・SGLang上でピークメモリ58%削減と最大2.47倍高速化を示す推論効率化貢献である。",
   "semantic_scholar_id": "bbaa7e2c212186d22be0c5b1ac47c84d7829601f",
   "source_url": "https://arxiv.org/abs/2611.22728",
-  "status": "ready",
+  "status": "superseded",
   "title": "LoopZip: Visual Token Compression for Efficient Looped Vision-Language Models",
   "type": "research",
   "venue": null,
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-07T08:15:03+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/99-other-inference-systems/2026-2611.22728-loopzip-visual-token-compression-for-efficient-looped-vision-language-mo.md",
+  "represented_canonical_id": "arXiv:2611.22728",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

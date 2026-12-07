@@ -24,7 +24,7 @@
 - [10-kv-cache-offload-recomputation](../10-kv-cache-offload-recomputation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（132本）
+## 自動生成の論文一覧（133本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/14-agentic-inference-serving-runtime/)
 
@@ -307,6 +307,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   DynBranchは、エージェント型大規模言語モデルの推論基盤で生じる分岐解決障壁（branch-resolution barrier）を短縮するサービング方式である。4枚のH200 NVLでQwen3-32Bを提供する評価では、4種類のエージェント処理の各条件で、外部比較方式のうち最良のものに対して低負荷時の平均遅延を14～32%削減した。
 
+- **2026-09 · [DISCO: Distributed Long Context Scaling with Grounding-Reasoning Disaggregation](2026-2609.33485-disco-distributed-long-context-scaling-with-grounding-reasoning-disaggre.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  長文文脈をシャード化して軽量ワーカ群に並列で根拠抽出させ、強化学習で訓練した中央ドライバが抽出と統合の計画グラフを反復再計画する分離型の長文文脈推論で、100万トークンでも精度を保ち、 frontier級モデルと同精度を費用6分の1で得た。
+
 - **2026-09 · [DeepEdu-v1: Efficient and Scalable Agentic LLMs for Vietnamese Education](2026-2609.31568-deepedu-v1-efficient-and-scalable-agentic-llms-for-vietnamese-education.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   教育アプリケーション論文という題名だが、SCRはLLM推論基盤へ独立に適用できる方式であり、本サーベイではこちらを中心に扱う。
@@ -466,11 +470,11 @@
 ### 2年前（2025-01〜2025-12）
 
 - **2025-07 · [KVFlow: Efficient Prefix Caching for Accelerating LLM-Based Multi-Agent Workflows](2025-2507.07400-kvflow.md)**  
-  実装：✓ ・ リポジトリ内被引用：79  
+  実装：✓ ・ リポジトリ内被引用：80  
   エージェント実行グラフから将来再利用を予測してKV追出しとCPU→GPU先読みを制御し、SGLang HiCache比最大2.19倍高速化。
 
 - **2025-04 · [Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory](2025-2504.19413-mem0-building-production-ready-ai-agents-with-scalable-long-term-memory.md)**  
-  実装：[✓](https://mem0.ai/research) ・ リポジトリ内被引用：43  
+  実装：[✓](https://mem0.ai/research) ・ リポジトリ内被引用：44  
   Mem0は、長期にわたり対話を続ける大規模言語モデル（LLM）エージェントに対し、毎回の質問で過去の全会話を読み直す代わりに、今後も必要になる事実だけを抽出・統合・検索する外部記憶基盤を提案する。
 
 - **2025-02 · [A-Mem: Agentic Memory for LLM Agents](2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md)**  

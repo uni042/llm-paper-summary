@@ -268,6 +268,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：[✓](https://github.com/facebookexperimental/triton) ・ リポジトリ内被引用：1  
   ワープグループ単位で役割と依存を明示する実行モデルをTritonの拡張として実装し、行列積で約200行の記述のまま最先端実装と同等の性能と、異なるベンダーへの移植を両立した。
 
+- **2026-05 · [Eliminating Hidden Serialization in Multi-Node Megakernel Communication](2026-2605.00686-eliminating-hidden-serialization-in-multi-node-megakernel-communication.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  提案システムPerseusは、(1)GPU側でデータ転送と通知を分離し、宛先群ごとに順序保証をまとめる分離通知（decoupled signaling）、(2)CPUプロキシが転送完了を待つ代わりに、NICのハードウェアfenceフラグで通知の順序を保証するNIC側順序制御（NIC-side ordering）を組み合わせる。
+
 - **2026-05 · [DynaFlow: Transparent and Flexible Intra-Device Parallelism via Programmable Operator Scheduling](2026-2605.21603-dynaflow-transparent-and-flexible-intra-device-parallelism-via-programma.md)**  
   実装：[✓](https://github.com/uw-syfi/DynaFlow) ・ リポジトリ内被引用：1  
   複数の演算子を重畳する最適化自体は既知だが、実際のvLLMやSGLangへ組み込むにはモデル実行順序の大規模な変更が必要であり、入力長・バッチ量・GPU世代で最適な重畳方式も変わる。従来の配信・学習システム6種類へ代表的な装置内並列方式を導入し、元のシステム比で最大1.29倍の端から端までの処理量を実測した。
@@ -295,6 +299,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-04 · [DeInfer: Efficient Parallel Inferencing for Decomposed Large Language Models](2026-2604.17709-deinfer-efficient-parallel-inferencing-for-decomposed-large-language-mod.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   分解済みLLMの並列推論を、低ランク空間での通信と固定バッファによるKV再構成で高速化し、NVLinkなし構成で最初のトークンまでの時間を約83パーセント削減する専用推論基盤。
+
+- **2026-04 · [Continuous Semantic Caching for Low-Cost LLM Serving](2026-2604.20021-continuous-semantic-caching-for-low-cost-llm-serving.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  キャッシュの容量は有限であり、どの応答を保存すれば推論費用と不一致費用の合計を小さくできるかが問題になる。提案の中心は、近い問い合わせを代表点へまとめるε-netによる離散化と、観測された一部の推論費用から周辺の費用を推定するカーネルリッジ回帰（カーネル ridge regression; KRR）である。
 
 - **2026-04 · [Bit-by-Bit: Progressive QAT Strategy with Outlier Channel Splitting for Stable Low-Bit LLMs](2026-2604.07888-bit-by-bit-progressive-qat-strategy-with-outlier-channel-splitting-for-s.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -862,10 +870,6 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：[✓](https://github.com/deep-spin/entmaxkv) ・ リポジトリ内被引用：0  
   疎なデコードは必要そうなトークンやページだけを読むが、softmaxは有限スコアを持つ全トークンに正の確率を割り当てるため、どれほど小さくても捨てた確率質量が残る。
 
-- **2026-05 · [Eliminating Hidden Serialization in Multi-Node Megakernel Communication](2026-2605.00686-eliminating-hidden-serialization-in-multi-node-megakernel-communication.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  提案システムPerseusは、(1)GPU側でデータ転送と通知を分離し、宛先群ごとに順序保証をまとめる分離通知（decoupled signaling）、(2)CPUプロキシが転送完了を待つ代わりに、NICのハードウェアfenceフラグで通知の順序を保証するNIC側順序制御（NIC-side ordering）を組み合わせる。
-
 - **2026-05 · [Demystifying the Mixture of Experts Serving Tax](2026-b71f37ac28fc-demystifying-the-mixture-of-experts-serving-tax.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   本論文は、Mixture-of-Experts（MoE）が「1トークン当たりに実行する演算量を減らせる」という設計上の利点と、実際のGPUサービングで低遅延・高スループットを得られることの間にある差を調べるシステム特性分析研究である。
@@ -941,10 +945,6 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-04 · [Cross-Platform Fused MoE Dispatch in Triton: Portable Expert Routing Without CUDA](2026-2605.23911-cross-platform-fused-moe-dispatch-in-triton-portable-expert-routing-with.md)**  
   実装：[✓](https://github.com/bassrehab/triton-kernels) ・ リポジトリ内被引用：0  
   MoE層の順伝播全体をTritonだけで実装し、ブロック計画型のグループ行列積とゲート・アップ射影の融合で起動回数を5回へ固定することで、A100でMegablocksの89から131%の性能を保ちながら、同じコードがAMD MI300Xでも動く移植性を得た研究。
-
-- **2026-04 · [Continuous Semantic Caching for Low-Cost LLM Serving](2026-2604.20021-continuous-semantic-caching-for-low-cost-llm-serving.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  キャッシュの容量は有限であり、どの応答を保存すれば推論費用と不一致費用の合計を小さくできるかが問題になる。提案の中心は、近い問い合わせを代表点へまとめるε-netによる離散化と、観測された一部の推論費用から周辺の費用を推定するカーネルリッジ回帰（カーネル ridge regression; KRR）である。
 
 - **2026-04 · [ClusterFusion++: Expanding Cluster-Level Fusion to Full Transformer-Block Decoding](2026-2604.23553-clusterfusion-expanding-cluster-level-fusion-to-full-transformer-block-d.md)**  
   実装：[✓](https://github.com/superk668/ClusterFusionPlus) ・ リポジトリ内被引用：0  
@@ -1435,7 +1435,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   ニューロン同士の相互情報量で冗長性を測り、カーネル幅の新しい推定で精度を高めた、教師なし・再学習不要の全結合層の構造的枝刈り手法。
 
 - **2024-06 · [FLUX: Fast Software-based Communication Overlap On GPUs Through Kernel Fusion](2024-2406.06858-flux-fast-software-based-communication-overlap-on-gpus-through-kernel-fu.md)**  
-  実装：[✓](https://github.com/bytedance/flux) ・ リポジトリ内被引用：36  
+  実装：[✓](https://github.com/bytedance/flux) ・ リポジトリ内被引用：37  
   テンソル並列では、行列の列や行をGPUごとに分割して計算する。各GPUが自分の部分を処理しても、次の行列積が必要とする入力を集める全収集（AllGather）、あるいは計算結果を加算して分散する縮約散布（ReduceScatter）が必要になる。通信の完了を待ってから次の行列積を始めると、GPUが計算できない待機時間が生じる。
 
 - **2024-02 · [Any-Precision LLM: Low-Cost Deployment of Multiple, Different-Sized LLMs](2024-2402.10517-any-precision-llm-low-cost-deployment-of-multiple-different-sized-llms.md)**  

@@ -24,7 +24,7 @@
 - [08-edge-on-device-llm-systems](../08-edge-on-device-llm-systems/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（49本）
+## 自動生成の論文一覧（50本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/17-pim-near-data-acceleration/)
 
@@ -54,6 +54,10 @@
   HBMベースダイ上で重みを読み出しながら逆量子化し、GPU側CUDA逆量子化と中間重みの余分なHBM往復を除去する近メモリ推論機構。
 
 ### 直近12か月・未被引用（2026-01〜2026-12）
+
+- **2026-11 · [Tetris: Accelerating Composable Test-Time Scaling on GPU-PIM Systems via Adaptive Mapping, Control, and Memory Management](2026-2611.38943-tetris-accelerating-composable-test-time-scaling-on-gpu-pim-systems-via-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  組み合わせ可能な検証器なしTTS向けに、アクション境界での動的GPU-PIMマッピング、コントローラ局所KV管理、投機的な制御準備を組み合わせたGPU-PIMアーキテクチャ。シミュレーションでGPU比最大8.89倍、同一基盤のORCHES-AB比でMoE平均1.87倍を示した。
 
 - **2026-11 · [HELIX: HEterogeneous LLM Inference with FleXible and Fine-Grained Partitioning](2026-2611.06513-helix-heterogeneous-llm-inference-with-flexible-and-fine-grained-partiti.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

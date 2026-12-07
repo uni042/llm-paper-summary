@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（355本）
+## 自動生成の論文一覧（360本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -88,6 +88,10 @@
   実装：[✓](https://github.com/stephen122204/mantra-energy/tree/paper-1) ・ リポジトリ内被引用：1  
   量子化エージェントのエネルギーをトークン単位ではなく完了タスク単位で測り直し、4ビットがトークン当たりでは安くても課題によっては完了当たり最大3.5倍高くなることと、その主因が余分なトークンであることを実機測定で示した。
 
+- **2026-09 · [Reliable Parallel Decoding in Masked Diffusion Language Models](2026-2609.36452-reliable-parallel-decoding-in-masked-diffusion-language-models.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  マスク拡散言語モデルの並列デコードで、層方向に安定した予測だけを候補にし、上流の未解決位置の累積エントロピーが予算を超える候補の確定を遅らせることで、固定ブロック順序なしに精度を保ちながら最高スループットを出す学習不要の確定規則。
+
 - **2026-09 · [Dissecting GPU Utilization for LLM Inference on Nvidia Hopper](2026-2609.12923-dissecting-gpu-utilization-llm-inference-hopper.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   H100上のLLM推論を8種類のNsight指標で分解し、デコードでは帯域待ちに加えGMMA m64固定断片の1.56～12.5%充填やwave損失が単一SM利用率に隠れることを示す。
@@ -143,6 +147,10 @@
 - **2026-06 · [Does Mixture-of-Experts Actually Help Inference on Consumer and Edge Hardware? An Empirical Study](2026-2606.21428-does-mixture-of-experts-actually-help-inference-on-consumer-and-edge-har.md)**  
   実装：[✓](https://github.com/Analytics-Everywhere-Lab/edge-moe) ・ リポジトリ内被引用：1  
   専門家モデルの疎な活性化が辺縁実機で効くかを同一条件で実測し、Jetsonでは同じ有効規模の密モデルより約31パーセント遅く電力2.1倍・メモリ天井到達となり、費用は有効ではなく総パラメータに追随すること、経路選択は計算の9パーセント未満で主因でないことを示した。
+
+- **2026-06 · [Closing the Operational Gap in Semantic Caching](2026-2606.19719-closing-the-operational-gap-in-semantic-caching.md)**  
+  実装：[✓](https://github.com/aditeyabaral/operational-gap-semantic-caching) ・ リポジトリ内被引用：1  
+  セマンティックキャッシュのオフライン指標 PR-AUC と固定しきい値運用の乖離を測る P-CHR AUC・ORR とギャップ分解を導入し、9検索器×10リランカー（74kクエリ）実験で PR-AUC 最高の BCE モデルが運用時に最悪となる逆転とプール内 softmax・学習目的の決定力を実証した（EMNLP 2026 採択）。
 
 - **2026-06 · [Breaking the Ice: Analyzing Cold Start Latency in vLLM](2026-2606.07362-breaking-the-ice-analyzing-cold-start-latency-in-vllm.md)**  
   実装：[✓](https://github.com/upb-cn/vllm-startup-profiler) ・ リポジトリ内被引用：1  
@@ -208,6 +216,10 @@
   実装：✓ ・ リポジトリ内被引用：1  
   各トークンの予測が深い層まで改訂され続ける割合（深い思考比率）を内部状態から測ることで、トークン数では捉えられない推論の質を定量化し、正解率との相関で長さ・信頼度の各指標を上回り、サンプル選択への応用で自己整合性の精度を約半分のコストで再現した研究。
 
+- **2026-02 · [Adaptive Test-Time Compute Allocation for Block Diffusion Language Models in Complex Reasoning](2026-2602.09555-adaptive-test-time-compute-allocation-for-block-diffusion-language-model.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  ブロック拡散言語モデルのテスト時計算配分として、信頼度の平均で閾値を上下限つきで適応させるデコードと、探索は大きいブロック・推敲は小さいブロックで生成する2段階方式を提案し、高速化と精度向上を両立させた研究。
+
 ### 直近12か月・未被引用（2026-01〜2026-12）
 
 - **2026-12 · [AlignKV: Exact Evidence Recovery via Future-Use Distillation and Block-Aligned KV Selection](2026-2612.01782-alignkv-exact-evidence-recovery-via-future-use-distillation-and-block-al.md)**  
@@ -226,6 +238,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   三値接続にグループスケーリングと全出力行共有のソーススケーリングを組み合わせてオンライン蒸留で同時学習し、コンパクト符号化とテーブル参照計算でCPU実行まで最適化することで、9B級モデルを2.53GBのファイルでノートPCのCPU上32.19トークン毎秒で動かし、7ベンチマーク平均でBF16教師の76.9%の能力を保った研究。
 
+- **2026-11 · [Temporal Expert Caching for Accelerating Inference in MoE Diffusion Language Models](2026-2611.36634-temporal-expert-caching-for-accelerating-inference-in-moe-diffusion-lang.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  MoE拡散言語モデルのデノイジングステップ間の時間的局所性（隠れ状態類似度0.97、ルーティング重なり0.94〜0.97）を使い、エキスパート出力キャッシュ＋時間的プリフェッチ＋CPUフォールバックの3階層で重み転送を減らす方式。12GB予算でHF Accelerate比の中央値9倍の高速化を精度を保って達成した。
+
 - **2026-11 · [SpecCompact: Accelerating LLM Agent Context Compaction with Slot-Parallel Semantic Speculative Verification](2026-2611.06876-speccompact-accelerating-llm-agent-context-compaction-with-slot-parallel.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   エージェント要約のスロットは独立生成でも情報を保てるという観測を使い、小型ドラフタの並列草案を対象モデルが行単位で意味検証と局所修復する方式で、圧縮を最大5.63倍、実利用では中央値8.68倍速くした枠組み。
@@ -242,6 +258,14 @@
   実装：✓ ・ リポジトリ内被引用：0  
   エキスパート削減によるMoE高速化が精度をほぼ保ったまま拒否だけを弱めることを実測で示し、原因が応答の冒頭にあることを特定して、冒頭だけ全エキスパートで計算するSafeStartで高速化の大半と拒否の両方を保つ対策を与えた研究。
 
+- **2026-11 · [RScale: Routing-Aware Token-Adaptive Output Correction for Dynamic Expert Skipping in Mixture-of-Experts LLMs](2026-2611.36514-rscale-routing-aware-token-adaptive-output-correction-for-dynamic-expert.md)**  
+  実装：[✓](https://github.com/zzh-thu-22/RScale) ・ リポジトリ内被引用：0  
+  エキスパートスキッピングで生じる出力エネルギーの変化がトークンごとに違うことに着目し、ルーターゲートの2次モーメント比から作るトークン適応スカラーで層別分布整合（LDA）を変調する補正法RScale。5モデル×5規則×9ベンチマークでLDAを全モデル1.70〜3.73ポイント上回り、速度の犠牲はほぼない。
+
+- **2026-11 · [Routes of Reasoning: Reading and Reshaping Test-Time Compute in MoE Models](2026-2611.05919-routes-of-reasoning-reading-and-reshaping-test-time-compute-in-moe-model.md)**  
+  実装：[✓](https://github.com/swang-ai/reasoning-moe) ・ リポジトリ内被引用：0  
+  MoEのルーターロジットから推論行動（計画・実行・内省など6種）が残差ストリームとほぼ同等に読めることを示し、行動関連エキスパートのルータースコアを推論時に編集して過剰思考を止める学習不要の介入を提案。4モデル・4ベンチマークで生成トークンを中央値30.4%削減し、精度低下は最大0.5ポイントだった。
+
 - **2026-11 · [RI-Prune: Relation and Information Aware Visual Token Pruning for Multi-Image Vision-Language Models](2026-2611.06047-ri-prune-relation-and-information-aware-visual-token-pruning-for-multi-i.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   注意を使わず、クエリ関連度・画像間対応・画像内代表性の3信号でプロジェクタ出力の視覚トークンを画像別に選ぶ学習不要の枝刈りで、残存23.5パーセントで計算量を5.6倍減らしながらQwen2.5-VLの精度の96.2パーセントを維持した。
@@ -249,6 +273,10 @@
 - **2026-11 · [R^2-Omni: Reducing Structural and Precision Redundancy in Omni-LLMs for Long-Form Generation](2026-2611.03247-r-2-omni-reducing-structural-and-precision-redundancy-in-omni-llms-for-l.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   質問への注意ではなく時空間類似と局所連続性でマルチモーダルトークンを統合し、残したKVキャッシュの値の精度を注意出力誤差と音声映像の整合で配分することで、長文生成の品質を保ちながらメモリを約5倍削減する手法。
+
+- **2026-11 · [PACT: Certifying What Is Written in Parallel Decoding of Diffusion Language Models](2026-2611.04152-pact-certifying-what-is-written-in-parallel-decoding-of-diffusion-langua.md)**  
+  実装：[✓](https://github.com/LiZaiyuan0619/PACT) ・ リポジトリ内被引用：0  
+  拡散言語モデルの並列デコードで、分布ではなく実際に引かれたトークンを先に確定させ、その対数確率の合計で書き込み集合を認証する学習不要のコミット規則PACT。集合レベルカットと位置の間隔空けにより、品質を揃えた条件で公開済み5規則すべてより少ない前方パス回数でデコードでき、依存項は約半分になった。
 
 - **2026-11 · [MultiTurnRoute: A Platform for Building and Evaluating Multi-Turn LLM Routers](2026-2611.10848-multiturnroute-a-platform-for-building-and-evaluating-multi-turn-llm-rou.md)**  
   実装：[✓](https://github.com/loopleap-lab/MultiTurnRoute) ・ リポジトリ内被引用：0  
@@ -273,6 +301,10 @@
 - **2026-11 · [Fast to Start, Slow to Finish: Revisiting Position-Independent Caching for Reasoning Models](2026-2611.41720-fast-to-start-slow-to-finish-revisiting-position-independent-caching-for.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   位置非依存キャッシュの既存修復8手法を推論モデルで再評価すると、初トークンは速くても推論が長引いて完了が遅くなる場合があることを示し、損害の原因であるKVのずれを固定文での編纂・選択的再計算・平均変化の伝播の3段で直す学習不要レシピを提案する再評価と修復の研究。
+
+- **2026-11 · [DRAMA: Dissecting Attention Redundancy for Accelerating Multimodal Diffusion Large Language Models](2026-2611.16345-drama-dissecting-attention-redundancy-for-accelerating-multimodal-diffus.md)**  
+  実装：[✓](https://github.com/CindyHung20/DRAMA) ・ リポジトリ内被引用：0  
+  マルチモーダル拡散LLMの注意冗長性を空間軸（視覚トークンへの集中）と時間軸（ステップ間の安定化）で測定し、視覚トークン剪定SVTPと適応停止SGASに変換した学習なしの加速枠組み。LLaDA-Vで最大平均18.67倍、精度低下は構成により1.9〜3.4ポイント。
 
 - **2026-11 · [Direct GPU Energy Measurements of Batch-Level Sharing in Mixture-of-Experts and Recurrent Models](2026-2611.11696-direct-gpu-energy-measurements-of-batch-level-sharing-in-mixture-of-expe.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -453,10 +485,6 @@
 - **2026-09 · [Separating Stream Stability from Long-Term Recall in Language Models](2026-2609.07282-stream-stability-long-term-recall-threeh.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   長時間生成の安定性・過去情報への因果アクセス・タスク効用をThreeHの3到達距離へ分離し、注意シンクの安定生成を長期記憶と誤認しない評価契約を示す。
-
-- **2026-09 · [Reliable Parallel Decoding in Masked Diffusion Language Models](2026-2609.36452-reliable-parallel-decoding-in-masked-diffusion-language-models.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  マスク拡散言語モデルの並列デコードで、層方向に安定した予測だけを候補にし、上流の未解決位置の累積エントロピーが予算を超える候補の確定を遅らせることで、固定ブロック順序なしに精度を保ちながら最高スループットを出す学習不要の確定規則。
 
 - **2026-09 · [QReason: Query-Focused Decoupled Chain-of-Thought for Efficient Passage Reranking](2026-2609.30904-qreason-query-focused-decoupled-chain-of-thought-for-efficient-passage-r.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -722,10 +750,6 @@
   実装：[✓](https://github.com/mingwho/slm-research) ・ リポジトリ内被引用：0  
   本論文は、アクセス頻度の低い小型言語モデル（Small Language モデル; SLM）を、要求が来たときだけ起動するサーバーレス基盤で提供する際の遅延を測る研究である。利用者の要求がないときに実行環境をゼロへ縮退させられる反面、次の要求時にはコンテナを起こし、量子化重みを読み込み、トークンを生成する必要がある。
 
-- **2026-06 · [Closing the Operational Gap in Semantic Caching](2026-2606.19719-closing-the-operational-gap-in-semantic-caching.md)**  
-  実装：[✓](https://github.com/aditeyabaral/operational-gap-semantic-caching) ・ リポジトリ内被引用：0  
-  セマンティックキャッシュのオフライン指標 PR-AUC と固定しきい値運用の乖離を測る P-CHR AUC・ORR とギャップ分解を導入し、9検索器×10リランカー（74kクエリ）実験で PR-AUC 最高の BCE モデルが運用時に最悪となる逆転とプール内 softmax・学習目的の決定力を実証した（EMNLP 2026 採択）。
-
 - **2026-06 · [Characterizing Software Aging in GPU-Based LLM Serving Systems](2026-2606.11916-characterizing-software-aging-in-gpu-based-llm-serving-systems.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   6種類のGPU LLMサービング構成を計216時間連続運転し、全構成でホスト側のメモリ経年劣化を検出。リーク率はvLLM V1単体+1.8KB/時からTriton+V0の+157KB/時まで大差があり、配置・ランタイム選択が長期信頼性を左右することを示す。
@@ -918,10 +942,6 @@
   実装：✓ ・ リポジトリ内被引用：0  
   MI325X 8台で2350億から1兆パラメータの4モデルを実測し、注意機構ごとにブロック大きさ・カーネル・KV方針・並列度を変える必要があること、テキストでは密モデル毎秒15,944トークンと活性37億の専門家混合モデル毎秒15,343トークンがほぼ並ぶこと、全モデルが同時約500件で帯域律速に飽和することを示した。
 
-- **2026-02 · [Adaptive Test-Time Compute Allocation for Block Diffusion Language Models in Complex Reasoning](2026-2602.09555-adaptive-test-time-compute-allocation-for-block-diffusion-language-model.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  ブロック拡散言語モデルのテスト時計算配分として、信頼度の平均で閾値を上下限つきで適応させるデコードと、探索は大きいブロック・推敲は小さいブロックで生成する2段階方式を提案し、高速化と精度向上を両立させた研究。
-
 - **2026-02 · [1-Bit Wonder: Improving QAT Performance in the Low-Bit Regime through K-Means Quantization](2026-2602.15563-1-bit-wonder-improving-qat-performance-in-the-low-bit-regime-through-k-m.md)**  
   実装：[✓](https://github.com/Aleph-Alpha-Research/1-Bit-Wonder) ・ リポジトリ内被引用：0  
   固定した推論メモリ予算の下でビット幅とパラメータ数の配分をスケーリング則で分析し、k-means量子化とQATにより1ビット重みが生成系下流タスクで最良になることを示した研究。
@@ -981,11 +1001,11 @@
 ### 2年前（2025-01〜2025-12）
 
 - **2025-03 · [Stop Overthinking: A Survey on Efficient Reasoning for Large Language Models](2025-2503.16419-stop-overthinking-a-survey-on-efficient-reasoning-for-large-language-mod.md)**  
-  実装：[✓](https://github.com/Eclipsess/Awesome-Efficient-Reasoning-LLMs) ・ リポジトリ内被引用：69  
+  実装：[✓](https://github.com/Eclipsess/Awesome-Efficient-Reasoning-LLMs) ・ リポジトリ内被引用：70  
   本論文は、推論に特化した大規模言語モデルが長い思考連鎖（Chain-of-Thought; CoT）を生成することで正答率を高める一方、単純な質問にも冗長な検証や反復を行ってしまう「過剰思考」を減らす研究を整理したサーベイである。
 
 - **2025-02 · [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](2025-2502.05171-scaling-up-test-time-compute-with-latent-reasoning-a-recurrent-depth-app.md)**  
-  実装：[✓](https://github.com/seal-rg/recurrent-pretraining) ・ リポジトリ内被引用：52  
+  実装：[✓](https://github.com/seal-rg/recurrent-pretraining) ・ リポジトリ内被引用：53  
   この研究は、推論時の計算量を思考連鎖（chain-of-thought; CoT）の出力トークン数ではなく、モデル内部の反復深さで増やす。入力を処理するprelude、共有されるrecurrent core、出力を作るcodaにTransformerを分け、coreを推論時に何回でも反復する。
 
 - **2025-01 · [LLaVA-Mini: Efficient Image and Video Large Multimodal Models with One Vision Token](2025-2501.03895-llava-mini-efficient-image-and-video-large-multimodal-models-with-one-vi.md)**  
@@ -1083,6 +1103,10 @@
 - **2025-11 · [MemSearcher: Training LLMs to Reason, Search and Manage Memory via End-to-End Reinforcement Learning](2025-2511.02805-memsearcher-training-llms-to-reason-search-and-manage-memory-via-end-to-.md)**  
   実装：[✓](https://github.com/icip-cas/MemSearcher) ・ リポジトリ内被引用：1  
   検索エージェント（search agent）が外部検索を何度も行うと、思考、検索クエリ、検索結果を全て会話履歴に追記する従来のReAct方式では、ターンが増えるにつれて入力文脈が長くなる。検索エージェントの入力文脈はほぼ一定長で、論文の評価条件では4,000トークン未満を維持する。
+
+- **2025-10 · [Finish First, Perfect Later: Test-Time Token-Level Cross-Validation for Diffusion Large Language Models](2025-2510.05090-finish-first-perfect-later-test-time-token-level-cross-validation-for-di.md)**  
+  実装：[✓](https://github.com/Rachum-thu/tolerator) ・ リポジトリ内被引用：1  
+  拡散言語モデルの確定済みトークンを直せない問題に対し、まず全体を埋めてから部分集合を再マスクして予測し直す相互検証リファインメントを後段に置く、学習不要の2段階デコードToleratorを提案し、同一計算予算で2モデル・5ベンチマークの品質改善を示した研究。
 
 - **2025-10 · [CARES: Context-Aware Resolution Selector for VLMs](2025-2510.19496-cares-context-aware-resolution-selector-for-vlms.md)**  
   実装：[✓](https://github.com/mkimhi/CARES) ・ リポジトリ内被引用：1  
@@ -1191,10 +1215,6 @@
 - **2025-10 · [Higher-order Linear Attention](2025-2510.27258-higher-order-linear-attention.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   Higher-order Linear 注意機構（HLA）は、より高次の相互作用を、低次のモーメントと補正統計の組合せへ因数分解する。
-
-- **2025-10 · [Finish First, Perfect Later: Test-Time Token-Level Cross-Validation for Diffusion Large Language Models](2025-2510.05090-finish-first-perfect-later-test-time-token-level-cross-validation-for-di.md)**  
-  実装：[✓](https://github.com/Rachum-thu/tolerator) ・ リポジトリ内被引用：0  
-  拡散言語モデルの確定済みトークンを直せない問題に対し、まず全体を埋めてから部分集合を再マスクして予測し直す相互検証リファインメントを後段に置く、学習不要の2段階デコードToleratorを提案し、同一計算予算で2モデル・5ベンチマークの品質改善を示した研究。
 
 - **2025-09 · [Retrieval-of-Thought: Efficient Reasoning via Reusing Thoughts](2025-2509.21743-retrieval-of-thought-efficient-reasoning-via-reusing-thoughts.md)**  
   実装：[✓](https://github.com/ahme0599/Retrieval-of-Thought) ・ リポジトリ内被引用：0  

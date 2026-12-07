@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "ad8d8209cfac182fb4bd5c458e83db227d288f39",
+  "base_commit": "11c31227ddeb00ba988d8dc80b75cac20d1950d2",
   "last_full_scan_at": "2026-12-03T22:40:09+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -1633,6 +1633,7 @@
     "2026-2609.33135-mpfa-hardware-efficient-train-free-qk4v8-flashattention-kernels-on-blackwell-gpus.json",
     "2026-2609.33465-gsm-efficient-language-modeling-with-shared-global-state.json",
     "2026-2609.33477-just-let-linear-states-forget-the-distant-past-prefix-caching-via-suffix-replay-for-hybrid-llms.json",
+    "2026-2609.33485-disco-distributed-long-context-scaling-with-grounding-reasoning-disaggregation.json",
     "2026-2609.33503-relaxkv-recomputation-guided-by-the-query-with-sparse-context-attention-for-efficient-kv-cache-reuse.json",
     "2026-2609.33698-one-latent-many-tokens-jointly-learning-compressed-embeddings-for-efficient-language-diffusion.json",
     "2026-2609.33977-groupmask-layer-adaptive-group-wise-sparsity-for-semi-structured-llm-pruning.json",
@@ -2016,6 +2017,8 @@
     "2026-2610.32711-beyond-hotness-high-resolution-memory-characterization-of-cloud-and-llm-workloads-for-tiered-memory-with-arm-spe.json",
     "2026-2610.32784-video-memcomp-taylor-guided-sensitivity-aware-memory-management-for-streaming-video-understanding.json",
     "2026-2610.32878-advancing-svd-based-llm-compression-via-layer-wise-error-model-search.json",
+    "2026-2610.32991-teqco-temporal-quota-consistency-for-training-free-video-token-compression.json",
+    "2026-2610.32992-contexttom-training-free-video-vlm-acceleration-with-early-spatial-context.json",
     "2026-2610.33006-linear-time-context-compression-with-state-space-encoding.json",
     "2026-2610.33076-double-kv-cache-optimization-on-apple-silicon-block-fp4-radial-quantization-and-fused-metal-kernels.json",
     "2026-2610.33215-vision-token-pruning-via-query-vision-interaction-decomposition.json",
@@ -2164,6 +2167,7 @@
     "2026-2611.04042-testing-processor-contracts-in-speculative-decoding-engines.json",
     "2026-2611.04055-hybridspec-throughput-aware-speculative-decoding-for-hybrid-gdn-moe-models.json",
     "2026-2611.04144-hypaic-personal-ai-computer-with-high-bandwidth-flash-for-high-performance-trillion-parameter-llm-inference.json",
+    "2026-2611.04152-pact-certifying-what-is-written-in-parallel-decoding-of-diffusion-language-models.json",
     "2026-2611.04222-gc-moe-overlapping-expert-parallel-token-dispatch-with-fp8-fp4-grouped-g.json",
     "2026-2611.04253-umload-fast-on-demand-model-loading-on-unified-memory-architecture.json",
     "2026-2611.04313-coarse-semantic-blocks-for-efficient-training-free-sparse-attention.json",
@@ -2174,7 +2178,9 @@
     "2026-2611.05611-hybrid-spark-adaptive-speculative-decoding-that-lets-the-content-choose-the-drafter.json",
     "2026-2611.05724-give-the-drafter-a-second-chance-to-guess-parallel-reconsideration-for-speculative-decoding.json",
     "2026-2611.05804-matching-the-training-time-weight-rule-in-inference-time-expert-deactivation.json",
+    "2026-2611.05894-recap-context-aware-prediction-recycling-with-request-local-and-persistent-memories-for-multimodal-speculative-decoding.json",
     "2026-2611.05903-echokv-self-corrective-kv-cache-eviction-via-iterative-query-feedback.json",
+    "2026-2611.05919-routes-of-reasoning-reading-and-reshaping-test-time-compute-in-moe-models.json",
     "2026-2611.05991-a-controlled-experimental-evaluation-of-configuration-and-cache-architecture-in-llm-serving-engines.json",
     "2026-2611.06047-ri-prune-relation-and-information-aware-visual-token-pruning-for-multi-image-vision-language-models.json",
     "2026-2611.06057-vexpert-virtualizing-expert-storage-for-adaptive-load-balancing-in-distributed-moe-inference.json",
@@ -2207,6 +2213,7 @@
     "2026-2611.08669-chainflow-few-step-latent-flow-matching-for-speculative-decoding.json",
     "2026-2611.08770-rekv-overlapping-quantized-kv-transfer-and-suffix-recomputation.json",
     "2026-2611.09028-scout-before-you-route-predicting-task-success-and-token-count-from-a-small-llm-prefill.json",
+    "2026-2611.09092-adaalloc-adaptive-visual-token-allocation-for-long-video-question-answering.json",
     "2026-2611.09225-fused-softmax-for-efficient-quantized-attention.json",
     "2026-2611.09474-nebula-distributed-position-independent-caching-for-llm-serving.json",
     "2026-2611.09598-transformer-fsq-discrete-latents-for-extreme-kv-cache-compression.json",
@@ -2217,8 +2224,10 @@
     "2026-2611.10178-the-storage-view-of-kv-cache-characterizing-cache-behavior-across-llm-workloads.json",
     "2026-2611.10219-multi-gpu-moe-inference-with-adaptive-expert-offloading.json",
     "2026-2611.10240-pace-keeping-the-right-tokens-in-the-kv-cache-is-not-enough-for-long-hor.json",
+    "2026-2611.10418-beyond-query-similarity-safety-conditioned-cache-routing-for-llm-response-reuse.json",
     "2026-2611.10432-d-real-acceptance-length-optimization-with-unbiased-gradients-for-speculative-decoding.json",
     "2026-2611.10469-hibana-fast-agentic-inference-on-unified-memory-devices.json",
+    "2026-2611.10486-test-time-scaling-for-diffusion-language-models-with-frequency-aware-remasking.json",
     "2026-2611.10511-calfa-kv-joint-calibration-and-fisher-guided-anchors-for-1-bit-kv-cache-compression.json",
     "2026-2611.10848-multiturnroute-a-platform-for-building-and-evaluating-multi-turn-llm-routers.json",
     "2026-2611.11036-when-is-high-bandwidth-flash-cost-effective-for-llm-inference.json",
@@ -2240,10 +2249,14 @@
     "2026-2611.15069-difit-distribution-fidelity-guided-visual-token-pruning-for-multimodal-large-language-models.json",
     "2026-2611.15569-tracekv-policy-preserving-low-rank-kv-cache-compression-for-reasoning-vision-language-models.json",
     "2026-2611.15842-fewer-expert-transfers-without-changing-routing-expert-eviction-for-moe.json",
+    "2026-2611.16345-drama-dissecting-attention-redundancy-for-accelerating-multimodal-diffusion-large-language-models.json",
     "2026-2611.16384-beyond-compressing-everything-contrastive-memory-learning-for-selective-context-compression.json",
+    "2026-2611.18459-callo-serving-cache-miss-requests-with-speculative-decoding-on-invalidated-kv-under-prefill-decode-disaggregation.json",
     "2026-2611.18482-mmflash-faster-speculative-decoding-for-vision-language-models.json",
     "2026-2611.20006-glance-then-select-evidence-tempered-visual-token-selection-for-extremely-compressed-multimodal-llms.json",
     "2026-2611.20106-making-preemption-productive-in-long-output-llm-serving.json",
+    "2026-2611.20565-memory-efficient-speculative-decoding-with-quantized-draft-kv-cache.json",
+    "2026-2611.21274-surma-efficient-fine-grained-communication-offload-for-superpod.json",
     "2026-2611.21917-lost-in-a-few-heads-diagnosing-and-repairing-block-selection-in-sparse-attention.json",
     "2026-2611.22019-computed-permutation-trellis-coding-near-optimal-quantization-from-two-multiplications-and-a-64-byte-table.json",
     "2026-2611.22086-hycoinfer-cloud-edge-collaborative-inference-for-large-language-models-on-heterogeneous-gpu-fpga-architectures.json",
@@ -2251,6 +2264,7 @@
     "2026-2611.22215-communicate-the-change-efficient-expert-parallelism-via-activation-compression.json",
     "2026-2611.22280-xm-sparse-high-throughput-sparse-attention-llm-serving-over-scale-up-memory-pools.json",
     "2026-2611.22296-specsearch-towards-hardware-aware-efficient-speculative-decoding.json",
+    "2026-2611.22728-loopzip-visual-token-compression-for-efficient-looped-vision-language-models.json",
     "2026-2611.22746-laflash-capacity-driven-acceleration-for-coding-agent-workflows-via-qlc-hbf.json",
     "2026-2611.23035-storing-the-gemma-4-k-v-cache-once-exact-global-kv-memory-savings-in-a-paged-serving-engine-with-unchanged-attention-ker.json",
     "2026-2611.23558-towards-fair-resource-sharing-in-agentic-llm-serving.json",
@@ -2347,6 +2361,7 @@
     "2026-2611.35524-upright-dram-on-logic-edge-connected-memory-cubes-for-bandwidth-bound-llm-inference.json",
     "2026-2611.35568-taro-temporal-reuse-of-top-ranked-kv-cache-entries-for-efficient-streaming-video-language-models.json",
     "2026-2611.35587-tree-speculative-decoding-with-in-call-kv-repair-on-a-commercial-static-graph-npu.json",
+    "2026-2611.35589-closed-form-fisher-guided-compression-rate-allocation-for-large-language-models.json",
     "2026-2611.35704-tokensimv3-full-stack-simulation-for-agentic-llm-serving-and-hardware-software-co-design.json",
     "2026-2611.35764-rebasekv-hiding-prefill-latency-in-multi-agent-llms-via-optimistic-cache-alignment.json",
     "2026-2611.36044-a-masked-future-is-not-a-hidden-future-keeping-mxfp8-attention-causal.json",
@@ -2354,6 +2369,8 @@
     "2026-2611.36290-specgui-co-designing-phase-specialised-speculative-decoding-and-visual-token-pruning-for-efficient-gui-agents.json",
     "2026-2611.36349-kvfocus-a-perturbation-theoretic-token-risk-score-for-selective-kv-cache-reuse-in-rag.json",
     "2026-2611.36480-ternix-learning-and-deploying-ternary-language-models-with-shared-scaling.json",
+    "2026-2611.36514-rscale-routing-aware-token-adaptive-output-correction-for-dynamic-expert-skipping-in-mixture-of-experts-llms.json",
+    "2026-2611.36634-temporal-expert-caching-for-accelerating-inference-in-moe-diffusion-language-models.json",
     "2026-2611.36649-evicastkv-query-conditioned-multimodal-kv-cache-compression.json",
     "2026-2611.36722-mind-the-gap-minimizing-bubbles-in-pipeline-parallel-llm-serving.json",
     "2026-2611.36893-weave-compressing-state-changes-along-native-evolution-in-linear-attention-llms.json",
@@ -2364,6 +2381,9 @@
     "2026-2611.37561-dmtp-a-better-first-token-for-block-drafting-via-mtp.json",
     "2026-2611.37708-servecast-predicting-llm-serving-throughput-and-latency-across-models-from-microbenchmarks.json",
     "2026-2611.37738-scaling-engram-inference-with-tiered-cxl-memory-and-cross-block-execution.json",
+    "2026-2611.37751-rtaq-reasoning-termination-aware-quantization-for-mixture-of-experts-architectures.json",
+    "2026-2611.38943-tetris-accelerating-composable-test-time-scaling-on-gpu-pim-systems-via-adaptive-mapping.json",
+    "2026-2611.38968-joint-kv-cache-and-recurrent-state-quantization-in-hybrid-linear-attention-llms.json",
     "2026-2611.40264-prefixchain-compact-prefix-caching-for-hybrid-llms.json",
     "2026-2611.40301-recue-hidden-state-recycling-for-vision-language-speculative-decoding.json",
     "2026-2611.40457-tamer-taming-write-amplification-and-wear-to-extend-high-bandwidth-flash-lifetime-for-llm-serving.json",
@@ -62227,6 +62247,186 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2609.33485": {
+      "order": [
+        "2026-12-07T08:12:12+00:00",
+        "2026-2609.33485-disco-distributed-long-context-scaling-with-grounding-reasoning-disaggregation.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2610.32991": {
+      "order": [
+        "2026-12-07T08:12:15+00:00",
+        "2026-2610.32991-teqco-temporal-quota-consistency-for-training-free-video-token-compression.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2610.32992": {
+      "order": [
+        "2026-12-07T08:12:18+00:00",
+        "2026-2610.32992-contexttom-training-free-video-vlm-acceleration-with-early-spatial-context.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.04152": {
+      "order": [
+        "2026-12-07T08:12:20+00:00",
+        "2026-2611.04152-pact-certifying-what-is-written-in-parallel-decoding-of-diffusion-language-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.05894": {
+      "order": [
+        "2026-12-07T08:12:22+00:00",
+        "2026-2611.05894-recap-context-aware-prediction-recycling-with-request-local-and-persistent-memories-for-multimodal-speculative-decoding.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.05919": {
+      "order": [
+        "2026-12-07T08:12:25+00:00",
+        "2026-2611.05919-routes-of-reasoning-reading-and-reshaping-test-time-compute-in-moe-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.09092": {
+      "order": [
+        "2026-12-07T08:12:27+00:00",
+        "2026-2611.09092-adaalloc-adaptive-visual-token-allocation-for-long-video-question-answering.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.10418": {
+      "order": [
+        "2026-12-07T08:12:30+00:00",
+        "2026-2611.10418-beyond-query-similarity-safety-conditioned-cache-routing-for-llm-response-reuse.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.10486": {
+      "order": [
+        "2026-12-07T08:12:32+00:00",
+        "2026-2611.10486-test-time-scaling-for-diffusion-language-models-with-frequency-aware-remasking.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.16345": {
+      "order": [
+        "2026-12-07T08:12:35+00:00",
+        "2026-2611.16345-drama-dissecting-attention-redundancy-for-accelerating-multimodal-diffusion-large-language-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.18459": {
+      "order": [
+        "2026-12-07T08:12:37+00:00",
+        "2026-2611.18459-callo-serving-cache-miss-requests-with-speculative-decoding-on-invalidated-kv-under-prefill-decode-disaggregation.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.20565": {
+      "order": [
+        "2026-12-07T08:12:40+00:00",
+        "2026-2611.20565-memory-efficient-speculative-decoding-with-quantized-draft-kv-cache.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.21274": {
+      "order": [
+        "2026-12-07T08:12:42+00:00",
+        "2026-2611.21274-surma-efficient-fine-grained-communication-offload-for-superpod.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.22728": {
+      "order": [
+        "2026-12-07T08:12:44+00:00",
+        "2026-2611.22728-loopzip-visual-token-compression-for-efficient-looped-vision-language-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.35589": {
+      "order": [
+        "2026-12-07T08:12:47+00:00",
+        "2026-2611.35589-closed-form-fisher-guided-compression-rate-allocation-for-large-language-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.36514": {
+      "order": [
+        "2026-12-07T08:12:49+00:00",
+        "2026-2611.36514-rscale-routing-aware-token-adaptive-output-correction-for-dynamic-expert-skipping-in-mixture-of-experts-llms.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.36634": {
+      "order": [
+        "2026-12-07T08:12:52+00:00",
+        "2026-2611.36634-temporal-expert-caching-for-accelerating-inference-in-moe-diffusion-language-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.37751": {
+      "order": [
+        "2026-12-07T08:12:54+00:00",
+        "2026-2611.37751-rtaq-reasoning-termination-aware-quantization-for-mixture-of-experts-architectures.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.38943": {
+      "order": [
+        "2026-12-07T08:12:56+00:00",
+        "2026-2611.38943-tetris-accelerating-composable-test-time-scaling-on-gpu-pim-systems-via-adaptive-mapping.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.38968": {
+      "order": [
+        "2026-12-07T08:12:59+00:00",
+        "2026-2611.38968-joint-kv-cache-and-recurrent-state-quantization-in-hybrid-linear-attention-llms.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -77964,6 +78164,66 @@
     "doi:10.1609/aaai.v40i25.39187": [
       "papers/inference/07-kv-cache-optimization-compression/2026-de8da6453461-desirekv-decoupling-sensitivity-and-importance-for-reasoning-aware-kv-ca.md",
       "papers/inference/07-kv-cache-optimization-compression/2026-de8da6453461-desirekv-decoupling-sensitivity-and-importance-for-reasoning-aware-kv-ca.md"
+    ],
+    "arxiv:2609.33485": [
+      "papers/inference/14-agentic-inference-serving-runtime/2026-2609.33485-disco-distributed-long-context-scaling-with-grounding-reasoning-disaggre.md"
+    ],
+    "arxiv:2610.32991": [
+      "papers/inference/99-other-inference-systems/2026-2610.32991-teqco-temporal-quota-consistency-for-training-free-video-token-compressi.md"
+    ],
+    "arxiv:2610.32992": [
+      "papers/inference/99-other-inference-systems/2026-2610.32992-contexttom-training-free-video-vlm-acceleration-with-early-spatial-conte.md"
+    ],
+    "arxiv:2611.04152": [
+      "papers/inference/19-inference-evaluation-benchmarking/2026-2611.04152-pact-certifying-what-is-written-in-parallel-decoding-of-diffusion-langua.md"
+    ],
+    "arxiv:2611.05894": [
+      "papers/inference/05-speculative-decoding-moe/2026-2611.05894-recap-context-aware-prediction-recycling-with-request-local-and-persiste.md"
+    ],
+    "arxiv:2611.05919": [
+      "papers/inference/19-inference-evaluation-benchmarking/2026-2611.05919-routes-of-reasoning-reading-and-reshaping-test-time-compute-in-moe-model.md"
+    ],
+    "arxiv:2611.09092": [
+      "papers/inference/99-other-inference-systems/2026-2611.09092-adaalloc-adaptive-visual-token-allocation-for-long-video-question-answer.md"
+    ],
+    "arxiv:2611.10418": [
+      "papers/inference/99-other-inference-systems/2026-2611.10418-beyond-query-similarity-safety-conditioned-cache-routing-for-llm-respons.md"
+    ],
+    "arxiv:2611.10486": [
+      "papers/inference/99-other-inference-systems/2026-2611.10486-test-time-scaling-for-diffusion-language-models-with-frequency-aware-rem.md"
+    ],
+    "arxiv:2611.16345": [
+      "papers/inference/19-inference-evaluation-benchmarking/2026-2611.16345-drama-dissecting-attention-redundancy-for-accelerating-multimodal-diffus.md"
+    ],
+    "arxiv:2611.18459": [
+      "papers/inference/05-speculative-decoding-moe/2026-2611.18459-callo-serving-cache-miss-requests-with-speculative-decoding-on-invalidat.md"
+    ],
+    "arxiv:2611.20565": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2611.20565-memory-efficient-speculative-decoding-with-quantized-draft-kv-cache.md"
+    ],
+    "arxiv:2611.21274": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2611.21274-surma-efficient-fine-grained-communication-offload-for-superpod.md"
+    ],
+    "arxiv:2611.22728": [
+      "papers/inference/99-other-inference-systems/2026-2611.22728-loopzip-visual-token-compression-for-efficient-looped-vision-language-mo.md"
+    ],
+    "arxiv:2611.35589": [
+      "papers/inference/99-other-inference-systems/2026-2611.35589-closed-form-fisher-guided-compression-rate-allocation-for-large-language.md"
+    ],
+    "arxiv:2611.36514": [
+      "papers/inference/19-inference-evaluation-benchmarking/2026-2611.36514-rscale-routing-aware-token-adaptive-output-correction-for-dynamic-expert.md"
+    ],
+    "arxiv:2611.36634": [
+      "papers/inference/19-inference-evaluation-benchmarking/2026-2611.36634-temporal-expert-caching-for-accelerating-inference-in-moe-diffusion-lang.md"
+    ],
+    "arxiv:2611.37751": [
+      "papers/inference/06-moe-quantization-compression/2026-2611.37751-rtaq-reasoning-termination-aware-quantization-for-mixture-of-experts-arc.md"
+    ],
+    "arxiv:2611.38943": [
+      "papers/inference/17-pim-near-data-acceleration/2026-2611.38943-tetris-accelerating-composable-test-time-scaling-on-gpu-pim-systems-via-.md"
+    ],
+    "arxiv:2611.38968": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2611.38968-joint-kv-cache-and-recurrent-state-quantization-in-hybrid-linear-attenti.md"
     ]
   }
 }

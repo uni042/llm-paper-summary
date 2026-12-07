@@ -35,10 +35,15 @@
   "selection_reason": "拡散言語モデルのテスト時スケーリングを推論計算とデコード戦略の適応的配分として定式化し、易しい問題は高速サンプラで解き難しい問題にはデノイジング過程で予測が頻繁に変わるトークンを優先的に確定するfrequency-aware remaskingを適用する二段階手法を提案する論文である。MATH-500やHumanEvalでの精度・カバレッジ改善が示され、拡散モデルのデコード制御への直接貢献としてacceptとした。",
   "semantic_scholar_id": "d139ba536cc78d13ec8015bc93151b197c93e38e",
   "source_url": "https://arxiv.org/abs/2611.10486",
-  "status": "ready",
+  "status": "superseded",
   "title": "Test-Time Scaling for Diffusion Language Models with Frequency-Aware Remasking",
   "type": "research",
   "venue": null,
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-07T08:15:03+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/99-other-inference-systems/2026-2611.10486-test-time-scaling-for-diffusion-language-models-with-frequency-aware-rem.md",
+  "represented_canonical_id": "arXiv:2611.10486",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }
