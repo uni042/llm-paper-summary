@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-62fb415ee88be954-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:8ed00582f7a027dd5af73f01ae82ac867702673b",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:8ed00582f7a027dd5af73f01ae82ac867702673b",
+    "identity_tokens": [
+      "SemanticScholar:8ed00582f7a027dd5af73f01ae82ac867702673b"
+    ],
+    "reason": "Research着手時の一次全文読解（arXiv:2411.07641 HTML全文）で、本論文はデコード時のサンプリング規則の提案（ソフトマックス前のロジットがガウス型のノイズ領域と情報領域に分かれるという観測に基づき、標準偏差の倍数で閾値を切るtop-nσ）と判明した。評価はGPQA・GSM8K・AQuA・MATHの推論課題の正解率が中心で、温度不変性などの理論解析はあるものの、遅延・スループット・メモリ等の推論システム面の評価はなく、効率への言及はソート不要という実装上の性質に留まる。デコードに触れるが主貢献は生成品質であり、推論システムへの技術的貢献が薄いためResearch化せず記録し、再試行しない。なおSemantic ScholarとOpenAlexのAPIは共有IPの429で打ち切ったが、arXivの公開全文で確認が完了したため判定は本文に基づく。",
+    "first_checked_at": "2026-12-07T03:43:41+00:00",
+    "last_checked_at": "2026-12-07T03:43:41+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Top-nσ: Eliminating Noise in Logit Space for Robust Token Sampling of LLM"
+  },
+  "processed_at": "2026-12-07T03:43:41+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-62fb415ee88b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

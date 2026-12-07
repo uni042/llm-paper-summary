@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-07T03:42:18+00:00",
-  "record_count": 13066,
+  "updated_at": "2026-12-07T03:43:43+00:00",
+  "record_count": 13076,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -211968,6 +211968,136 @@
       ],
       "borderline_recheck_count": 0,
       "title": "LLMs on a Budget? Say HOLA"
+    },
+    "arXiv:2506.12721": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2506.12721",
+      "identity_tokens": [
+        "arXiv:2506.12721"
+      ],
+      "reason": "Research着手時の一次全文読解（arXiv HTML全文）で、本論文はテスト時計算の配分をバンディット学習として定式化し、クエリの難易度を逐次推定して計算量を配分するアルゴリズムの提案と判明した。評価はMATH-500で最大11.10ポイント、AIME25で最大10.82ポイント、LiveCodeBenchで最大11.23ポイントの正解率改善であり、対象は数学・コード課題の精度である。推論時の計算配分には触れるが、サービング基盤・スケジューリング実装・遅延やスループットの評価はなく、主貢献は学習理論寄りの配分アルゴリズムと精度評価であるため、推論システムへの技術的貢献が薄いとしてResearch化せず記録し、再試行しない。",
+      "first_checked_at": "2026-12-07T03:43:40+00:00",
+      "last_checked_at": "2026-12-07T03:43:40+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Strategic Scaling of Test-Time Compute: A Bandit Learning Approach"
+    },
+    "SemanticScholar:8ed00582f7a027dd5af73f01ae82ac867702673b": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:8ed00582f7a027dd5af73f01ae82ac867702673b",
+      "identity_tokens": [
+        "SemanticScholar:8ed00582f7a027dd5af73f01ae82ac867702673b"
+      ],
+      "reason": "Research着手時の一次全文読解（arXiv:2411.07641 HTML全文）で、本論文はデコード時のサンプリング規則の提案（ソフトマックス前のロジットがガウス型のノイズ領域と情報領域に分かれるという観測に基づき、標準偏差の倍数で閾値を切るtop-nσ）と判明した。評価はGPQA・GSM8K・AQuA・MATHの推論課題の正解率が中心で、温度不変性などの理論解析はあるものの、遅延・スループット・メモリ等の推論システム面の評価はなく、効率への言及はソート不要という実装上の性質に留まる。デコードに触れるが主貢献は生成品質であり、推論システムへの技術的貢献が薄いためResearch化せず記録し、再試行しない。なおSemantic ScholarとOpenAlexのAPIは共有IPの429で打ち切ったが、arXivの公開全文で確認が完了したため判定は本文に基づく。",
+      "first_checked_at": "2026-12-07T03:43:41+00:00",
+      "last_checked_at": "2026-12-07T03:43:41+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Top-nσ: Eliminating Noise in Logit Space for Robust Token Sampling of LLM"
+    },
+    "DOI:10.1109/twc.2024.3497923": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/twc.2024.3497923",
+      "identity_tokens": [
+        "DOI:10.1109/twc.2024.3497923"
+      ],
+      "reason": "主題は無線ネットワークにおける生成LLMのエッジ推論フレームワーク（バッチングと量子化を含む資源配分の最適化）であり対象範囲内だが、一次全文を取得できなかった。OpenAlexではOAステータスclosed（OA locationなし）と確認でき、タイトルでのウェブ検索とarXiv検索でも著者プレプリントは見つからなかった（大学リポジトリの書誌ページは要旨のみ）。出版社（IEEE Transactions on Wireless Communications）本文は購読制で到達できない。本文取得不可（closed access／OAなし）として既存の微妙リスト経路へ理由付きで記録し、新しい証拠がある場合のみ再検討する。",
+      "first_checked_at": "2026-12-07T03:43:42+00:00",
+      "last_checked_at": "2026-12-07T03:43:42+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Beyond the Cloud: Edge Inference for Generative Large Language Models in Wireless Networks"
+    },
+    "DOI:10.1016/j.knosys.2026.115311": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1016/j.knosys.2026.115311",
+      "identity_tokens": [
+        "DOI:10.1016/j.knosys.2026.115311"
+      ],
+      "reason": "主題はGrouped Query Attentionのクエリクラスタリングによる改良であり、KV共有によるデコード高速化と関わる対象範囲に近い内容だが、一次全文を取得できなかった。OpenAlexではSSRNプレプリント（DOI:10.2139/ssrn.5554117）がgreen OAとして示されたが、SSRNのページで取得できたのは要旨のみで、PDF配送は403で遮断され本文へ到達できなかった。出版社（Elsevier, Knowledge-Based Systems）本文は購読制である。本文取得不可（OA copy download blocked／publisher paywalled）として既存の微妙リスト経路へ理由付きで記録し、新しい証拠がある場合のみ再検討する。",
+      "first_checked_at": "2026-12-07T03:43:42+00:00",
+      "last_checked_at": "2026-12-07T03:43:42+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Grouped query attention supported with graph-based query clustering"
+    },
+    "DOI:10.1109/tpds.2024.3430063": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tpds.2024.3430063",
+      "identity_tokens": [
+        "DOI:10.1109/tpds.2024.3430063"
+      ],
+      "reason": "主題はMPSによる空間共有を前提としたマルチGPU推論のスケジューリング調整であり対象範囲内だが、一次全文を取得できなかった。OpenAlexではOAステータスclosed（OA locationなし）と確認でき、タイトルでのウェブ検索とarXiv検索でも本論文のプレプリントは見つからなかった（同主題の別論文のみ）。出版社（IEEE Transactions on Parallel and Distributed Systems）本文は購読制で到達できない。本文取得不可（closed access／OAなし）として既存の微妙リスト経路へ理由付きで記録し、新しい証拠がある場合のみ再検討する。",
+      "first_checked_at": "2026-12-07T03:43:42+00:00",
+      "last_checked_at": "2026-12-07T03:43:42+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "InSS: An Intelligent Scheduling Orchestrator for Multi-GPU Inference With Spatio-Temporal Sharing"
+    },
+    "DOI:10.1109/ispass69572.2026.00060": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ispass69572.2026.00060",
+      "identity_tokens": [
+        "DOI:10.1109/ispass69572.2026.00060"
+      ],
+      "reason": "主題はスパース行列形式（CSR／CSC／BSR／COO）とCPU／GPUライブラリの相互作用の特性評価であり、LLM推論システムへの直接の適用は要旨からは読み取れないが、一次全文を取得できなかったため即Researchの根拠も対象外の確定もできない。OpenAlexではOAステータスclosed（best_oa_locationなし、リポジトリ全文なし）と確認でき、arXivタイトル検索でもプレプリントは見つからなかった。出版社（IEEE）本文は購読制で到達できない。本文取得不可（closed access／OAなし）として既存の微妙リスト経路へ理由付きで記録し、新しい証拠がある場合のみ再検討する。",
+      "first_checked_at": "2026-12-07T03:43:42+00:00",
+      "last_checked_at": "2026-12-07T03:43:42+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Situla: Studying the Interplay of Sparse Formats and CPU/GPU Libraries"
+    },
+    "DOI:10.1109/tc.2025.3643434": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tc.2025.3643434",
+      "identity_tokens": [
+        "DOI:10.1109/tc.2025.3643434"
+      ],
+      "reason": "主題はクラスタ型RAGシステムにおけるCXLメモリの性能分析と最適化であり、埋め込み検索のメモリ容量・帯域問題を扱う対象範囲に近い内容だが、一次全文を取得できなかった。OpenAlexではOAステータスclosed（OA locationなし）と確認でき、arXivタイトル検索でもプレプリントは見つからなかった。出版社（IEEE Transactions on Computers）本文は購読制で到達できない。本文取得不可（closed access／OAなし）として既存の微妙リスト経路へ理由付きで記録し、新しい証拠がある場合のみ再検討する。",
+      "first_checked_at": "2026-12-07T03:43:43+00:00",
+      "last_checked_at": "2026-12-07T03:43:43+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Performance Analysis and CXL Memory Optimization in Cluster-Based RAG Systems"
+    },
+    "SemanticScholar:44af7adad3f9cb2efdf7aef98ca400f69e415ded": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:44af7adad3f9cb2efdf7aef98ca400f69e415ded",
+      "identity_tokens": [
+        "SemanticScholar:44af7adad3f9cb2efdf7aef98ca400f69e415ded"
+      ],
+      "reason": "Research着手時の一次全文読解（ICLR 2025 proceedingsの公開PDF）で、本論文の主貢献は事前学習の最適化手法（低ランク因子の積で重みを表し、リーマン多様体上の最急降下に沿って因子対を同時更新するオプティマイザLORO）と判明した。推論時のメモリ54%削減と2.2倍高速化は低ランク構造そのものの副次的な性質として報告されるが、推論システム・サービング・デコードへの機構的な貢献や推論基盤での評価はなく、評価の中心は事前学習の困惑度と学習速度である。学習単独の効率化は対象範囲の凍結範囲に近く、推論への具体的適用も弱いためResearch化せず記録し、再試行しない。なおSemantic ScholarとOpenAlexのAPIは共有IPの429で打ち切ったが、出版社（ICLR proceedings）のOA PDFで全文確認が完了したため判定は本文に基づく。",
+      "first_checked_at": "2026-12-07T03:43:43+00:00",
+      "last_checked_at": "2026-12-07T03:43:43+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Parameter and Memory Efficient Pretraining via Low-rank Riemannian Optimization"
+    },
+    "DOI:10.1109/imcom69009.2026.11360798": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/imcom69009.2026.11360798",
+      "identity_tokens": [
+        "DOI:10.1109/imcom69009.2026.11360798"
+      ],
+      "reason": "主題はクラウド・エッジ協調におけるビデオ言語モデルの推論オフロードであり対象範囲内だが、一次全文を取得できなかった。OpenAlexではOAステータスclosed（OA locationなし、リポジトリ全文なし）と確認でき、arXivタイトル検索でもプレプリントは見つからなかった。出版社（IEEE, IMCOM）本文は購読制で到達できない。本文取得不可（closed access／OAなし）として既存の微妙リスト経路へ理由付きで記録し、新しい証拠がある場合のみ再検討する。",
+      "first_checked_at": "2026-12-07T03:43:43+00:00",
+      "last_checked_at": "2026-12-07T03:43:43+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Video Language Model Inference Offloading in Cloud-Edge Collaboration: A Decoupled Approach"
+    },
+    "SemanticScholar:37127a02d129cb733377458d2f155997e3fd622f": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:37127a02d129cb733377458d2f155997e3fd622f",
+      "identity_tokens": [
+        "SemanticScholar:37127a02d129cb733377458d2f155997e3fd622f"
+      ],
+      "reason": "Research着手時の一次全文読解（arXiv:2004.07320 HTML全文、ICLR 2021）で、本論文は量子化対応学習の拡張（順伝播ごとに重みのランダムな部分集合だけを量子化し、残りへ偏りのない勾配を流すことで、積量子化のような極端な圧縮でも学習を成立させる手法）と判明した。成果はRoBERTaを14MBへ圧縮してMNLI 82.5%、EfficientNet-B3を3.3MBへ圧縮してImageNet 80.0%というモデルサイズと精度の交換条件であり、推論システム・実行時・サービングの機構や評価は含まれない。圧縮モデルが推論へ使われる前提はあるが、主貢献は学習手法であり推論システムへの直接貢献が薄いためResearch化せず記録し、再試行しない。なおSemantic ScholarとOpenAlexのAPIは共有IPの429で打ち切ったが、arXivの公開全文で確認が完了したため判定は本文に基づく。",
+      "first_checked_at": "2026-12-07T03:43:43+00:00",
+      "last_checked_at": "2026-12-07T03:43:43+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Training with Quantization Noise for Extreme Fixed-Point Compression"
     }
   }
 }

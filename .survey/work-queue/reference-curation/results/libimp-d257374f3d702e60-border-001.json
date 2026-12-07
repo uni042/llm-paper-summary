@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d257374f3d702e60-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/tc.2025.3643434",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/tc.2025.3643434",
+    "identity_tokens": [
+      "DOI:10.1109/tc.2025.3643434"
+    ],
+    "reason": "主題はクラスタ型RAGシステムにおけるCXLメモリの性能分析と最適化であり、埋め込み検索のメモリ容量・帯域問題を扱う対象範囲に近い内容だが、一次全文を取得できなかった。OpenAlexではOAステータスclosed（OA locationなし）と確認でき、arXivタイトル検索でもプレプリントは見つからなかった。出版社（IEEE Transactions on Computers）本文は購読制で到達できない。本文取得不可（closed access／OAなし）として既存の微妙リスト経路へ理由付きで記録し、新しい証拠がある場合のみ再検討する。",
+    "first_checked_at": "2026-12-07T03:43:43+00:00",
+    "last_checked_at": "2026-12-07T03:43:43+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Performance Analysis and CXL Memory Optimization in Cluster-Based RAG Systems"
+  },
+  "processed_at": "2026-12-07T03:43:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d257374f3d70",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
