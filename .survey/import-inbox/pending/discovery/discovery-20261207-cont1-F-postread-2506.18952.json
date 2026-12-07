@@ -1,0 +1,28 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261207-cont1-F",
+ "reference_main_sha": "0f2ff2a721a9ee323df44dd8b47497b65b343a57",
+ "record_count": 1,
+ "origin": "research_postread_relevance",
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2506.18952",
+   "identity_tokens": [
+    "arXiv:2506.18952",
+    "https://arxiv.org/abs/2506.18952"
+   ],
+   "title": "LLMs on a Budget? Say HOLA",
+   "reason": "限られた計算予算での質問応答のために、階層的系列蒸留、適応的文脈圧縮を伴う検索拡張生成、低ビット最適化を組み合わせたRAGパイプラインの提案である。効率を掲げるものの、貢献は応用パイプラインの構成と精度・費用の実測にあり、推論基盤そのものの機構（実行時、キャッシュ、スケジューリング）への技術的貢献は本文の範囲で薄いためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2506.18952",
+   "body_check": "research_fulltext_relevance_review: arXiv HTML全文（手法3、実験5、追加分析6）を読解し関連性を再判定した。RAG応用パイプラインが中心で推論システム機構への貢献は薄いと判断した。",
+   "first_checked_at": "2026-12-07T14:00:00+09:00",
+   "last_checked_at": "2026-12-07T14:00:00+09:00",
+   "linked_from": [
+    "pool-remaining.json index 42 (worker-worklist-30.json research_audit)"
+   ]
+  }
+ ]
+}

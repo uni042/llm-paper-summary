@@ -1,0 +1,28 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261207-cont1-F",
+ "reference_main_sha": "0f2ff2a721a9ee323df44dd8b47497b65b343a57",
+ "record_count": 1,
+ "origin": "research_postread_relevance",
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2506.00329",
+   "identity_tokens": [
+    "arXiv:2506.00329",
+    "https://arxiv.org/abs/2506.00329"
+   ],
+   "title": "Foresight: Adaptive Layer Reuse for Accelerated and High-Quality Text-to-Video Generation",
+   "reason": "テキストから動画を生成する拡散トランスフォーマーについて、層の出力を適応的に再利用して生成を高速化する手法である。推論の高速化そのものは扱うが、対象は拡散モデルの動画生成であり、本サーベイの対象であるLLM推論システム（サービング、KVキャッシュ、デコード機構等）とは実行モデルが異なる。隣接領域の高速化としてborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2506.00329",
+   "body_check": "research_fulltext_relevance_review: arXiv HTML全文（手法3、実験4）を読解し関連性を再判定した。対象は拡散型テキスト動画生成の高速化でありLLM推論システムの範囲外に近いと判断した。",
+   "first_checked_at": "2026-12-07T14:00:00+09:00",
+   "last_checked_at": "2026-12-07T14:00:00+09:00",
+   "linked_from": [
+    "pool-remaining.json index 36 (worker-worklist-30.json research_audit)"
+   ]
+  }
+ ]
+}

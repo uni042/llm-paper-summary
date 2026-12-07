@@ -1,0 +1,28 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261207-cont1-F",
+ "reference_main_sha": "0f2ff2a721a9ee323df44dd8b47497b65b343a57",
+ "record_count": 1,
+ "origin": "research_postread_relevance",
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2506.07434",
+   "identity_tokens": [
+    "arXiv:2506.07434",
+    "https://arxiv.org/abs/2506.07434"
+   ],
+   "title": "Well Begun is Half Done: Low-resource Preference Alignment by Weak-to-Strong Decoding",
+   "reason": "弱いドラフトモデルで生成を始め、強いモデルへ切り替える弱から強へのデコードで、低資源での選好アライメントを実現する手法である。デコード時のモデル切替は推論過程を使うが、論文の主目的はアライメント品質の改善であり、時間効率の評価は副次的な一節にとどまる。推論の高速化や資源削減を目的とするシステム技術ではないためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2506.07434",
+   "body_check": "research_fulltext_relevance_review: arXiv HTML全文（手法2.1-2.4、実験3.1-3.10）を読解し関連性を再判定した。主目的は選好アライメントであり推論効率化は副次的と判断した。",
+   "first_checked_at": "2026-12-07T14:00:00+09:00",
+   "last_checked_at": "2026-12-07T14:00:00+09:00",
+   "linked_from": [
+    "pool-remaining.json index 34 (worker-worklist-30.json research_audit)"
+   ]
+  }
+ ]
+}
