@@ -1,0 +1,28 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261207-cont3-N1",
+ "reference_main_sha": "b22008b441ce443a9b5b70d4a61c3f879468b196",
+ "origin": "research_postread_relevance",
+ "record_count": 1,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2606.06820",
+   "identity_tokens": [
+    "arXiv:2606.06820",
+    "https://arxiv.org/abs/2606.06820"
+   ],
+   "title": "SCALE: Scalable Cross-Attention Learning with Extrapolation for Agentic Workflow Scheduling",
+   "reason": "一次全文を読んだ。SCALEは、エージェント型LLMシステムのワークフローDAGを異種クラスタへ割り当てる深層強化学習スケジューラであり、クロスアテンション型ポインタネットワークと構造化表現正則化により、16ノードで訓練して32・48ノードへ再訓練なしで汎化させる。ただしスケジューリング対象は汎用のワークフロープリミティブであり、評価も応答時間のシミュレーションが中心で、LLM推論サービング固有の機構（KVキャッシュ、バッチ形成、プリフィル/デコード等）への技術的貢献は確認できない。推論基盤のスケジューリングに隣接するが貢献の中心は汎用DAGスケジューリングの学習であるためpostread borderlineとする。",
+   "source_url": "https://arxiv.org/abs/2606.06820",
+   "body_check": "research_fulltext_relevance_review: arXiv HTML全文を読解。Section 3の問題定式化（ワークフローDAGとクラスタモデル、MDP化）、Section 4のクロスアテンション・ポインタネットワークとSRR、評価（N=48で平均応答時間8.9%減、N=128以上は未検証という限界記述）を確認。LLM推論サービング機構への直接貢献がないことを確認した。",
+   "linked_from": [
+    "worker-worklist-30.json research_audit rank 106"
+   ],
+   "first_checked_at": "2026-12-07T21:35:00+09:00",
+   "last_checked_at": "2026-12-07T21:35:00+09:00"
+  }
+ ]
+}

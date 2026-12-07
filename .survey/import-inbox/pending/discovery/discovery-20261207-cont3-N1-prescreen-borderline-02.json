@@ -1,0 +1,28 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261207-cont3-N1",
+ "reference_main_sha": "b22008b441ce443a9b5b70d4a61c3f879468b196",
+ "origin": "research_prescreen_relevance",
+ "record_count": 1,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1145/3818618",
+   "identity_tokens": [
+    "DOI:10.1145/3818618",
+    "https://doi.org/10.1145/3818618"
+   ],
+   "title": "MoonPoly: Bridging Code Generation and Adaptive Execution via Micro-Kernel Polymerization for Optimizing Dynamic-Shape Tensor Operators",
+   "reason": "動的形状テンソル演算子のコード生成と適応実行を扱うACM Transactions on Architecture and Code Optimization論文。OpenAlex・Semantic ScholarともOAとされ公開PDFはACMに所在するが、ACMの全経路（pdf・fullHtml）がこの環境からボット遮断で取得できず、リポジトリ等の代替公開本文もなかった。本文未読のため機構と数値を検証できず、prescreen borderlineとして記録し再試行しない。",
+   "source_url": "https://doi.org/10.1145/3818618",
+   "body_check": "prescreen OA retrieval: OpenAlex best_oa_location（ACM PDF https://dl.acm.org/doi/pdf/10.1145/3818618）→ Semantic Scholar openAccessPdf（同一URL）→ 出版社のpdf・fullHtml経路を複数回試行し全てボット遮断（Just a momentページ）→ OpenAlex locations全件確認（ACMのみ）。一次全文は未取得・未読。",
+   "linked_from": [
+    "worker-worklist-00.json research_audit rank 108"
+   ],
+   "first_checked_at": "2026-12-07T21:35:00+09:00",
+   "last_checked_at": "2026-12-07T21:35:00+09:00"
+  }
+ ]
+}
