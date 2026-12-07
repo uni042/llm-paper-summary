@@ -1,0 +1,27 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261207-cont2-L",
+ "reference_main_sha": "a52503236fdb37196094a0b91768fea687afc89a",
+ "record_count": 1,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.03741",
+   "identity_tokens": [
+    "arXiv:2610.03741",
+    "https://arxiv.org/abs/2610.03741"
+   ],
+   "title": "Logit-Aware MIMO AirComp for Distributed Mixture-of-Experts LLM Inference over Wireless Edge Networks",
+   "reason": "分散MoE推論の集約を無線の over-the-air 計算で置き換える発想自体はLLM推論の通信ボトルネックに向けられているが、一次カテゴリは cs.IT で、論文の中心は基地局ごとの電力制約下での受信コンバイナとプリコーダの共同最適化とロジット感度で重み付けした集約歪み（WSMSE）の最小化という無線送受信機設計にある。サービングシステムとしての実装・スケジューリング・メモリ管理の設計はなく、評価も無線シミュレーションとOpenCompassリプレイによる通信歪みの影響測定が中心のため、全文読解後にborderlineと判定した。",
+   "source_url": "https://arxiv.org/abs/2610.03741",
+   "body_check": "research_fulltext_relevance_review: arXiv HTML全文を読解し、システムモデル・最適化定式化・評価構成を確認して関連性を再判定した",
+   "first_checked_at": "2026-12-07T17:12:00+09:00",
+   "last_checked_at": "2026-12-07T17:12:00+09:00",
+   "linked_from": [
+    "worker-worklist-30.json research_audit rank 88"
+   ]
+  }
+ ]
+}
