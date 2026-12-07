@@ -1,0 +1,30 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261207-cont3-O",
+ "reference_main_sha": "b22008b441ce443a9b5b70d4a61c3f879468b196",
+ "record_count": 1,
+ "origin": "research_postread_relevance",
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.18653/v1/2026.findings-acl.1841",
+   "identity_tokens": [
+    "DOI:10.18653/v1/2026.findings-acl.1841",
+    "https://aclanthology.org/2026.findings-acl.1841/"
+   ],
+   "title": "What Tokens Truly Matter? The Logit Conflation Problem in LLM Sampling",
+   "reason": "全文読解の結果、提案SEAL-Samplingはサンプリング段階の候補フィルタリング手法だが、目的は推論効率ではなく指示追従の出力品質（AlpacaEval 2.0で+1.8%、IFEvalで+2.2%）であり、むしろトークンあたり最大12msの追加遅延を伴う。ロジットに混在するプロンプト無関係成分を注意ベースの帰属で分離するというデコード機構の知見はあるものの、スループット・メモリ・サービングへの技術的貢献は示されておらず、即Researchの根拠は弱いためborderlineとした。",
+   "source_url": "https://doi.org/10.18653/v1/2026.findings-acl.1841",
+   "body_check": "research_fulltext_relevance_review: ACL Anthology公式PDF（Findings of ACL 2026, pp.36943-36961）全文を通読。評価は指示追従・制御生成・推論タスクの品質指標が中心で、効率については追加遅延10.5ms（LLaMA-3-8B実測）の報告のみであり、推論システムの効率化への直接貢献を確認できなかった。",
+   "first_checked_at": "2026-12-07T22:32:00+09:00",
+   "last_checked_at": "2026-12-07T22:32:00+09:00",
+   "linked_from": [
+    "worker-worklist research_audit rank 133 (job-research-3186af4dce339fc5)",
+    "work-20261207-cont1/pool-remaining.json"
+   ],
+   "worklist_rank": 133
+  }
+ ]
+}

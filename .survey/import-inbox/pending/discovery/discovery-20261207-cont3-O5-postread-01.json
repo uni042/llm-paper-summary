@@ -1,0 +1,30 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261207-cont3-O",
+ "reference_main_sha": "b22008b441ce443a9b5b70d4a61c3f879468b196",
+ "record_count": 1,
+ "origin": "research_postread_relevance",
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.18653/v1/2026.acl-industry.30",
+   "identity_tokens": [
+    "DOI:10.18653/v1/2026.acl-industry.30",
+    "https://aclanthology.org/2026.acl-industry.30/"
+   ],
+   "title": "Reason-Code: Reliable Code Generation via Test-Driven Monte Carlo Tree Search",
+   "reason": "全文読解の結果、主目的はコード生成の正確性（HumanEval・MBPPのPass@1）向上であり、提案の中核は単体テストの実行フィードバックで導くMCTS探索とReflexion型の修復である。推論時計算の条件付き配分（greedyが失敗したときだけ探索を起動し、平均約1.5倍のトークン費用でBest-of-10相当）という推論技術の側面はあるものの、サービング基盤・デコード機構・メモリ管理への技術的貢献はなく、評価も能力ベンチマーク中心で絶対遅延の実測もないため、即Researchの根拠は弱くborderlineとした。",
+   "source_url": "https://aclanthology.org/2026.acl-industry.30/",
+   "body_check": "research_fulltext_relevance_review: ACL Anthology公式PDF（Proceedings of ACL 2026 Industry Track, pp.447-458）全文を通読。MCTS+実行フィードバックによるコード生成の信頼性向上が主貢献で、推論費用は相対トークン量のみ、対象は単一ローカルモデル（Apple Silicon上のMLX、Qwen2.5-Coder-7B 4bit）であり推論システムへの直接貢献を確認できなかった。",
+   "first_checked_at": "2026-12-07T22:32:00+09:00",
+   "last_checked_at": "2026-12-07T22:32:00+09:00",
+   "linked_from": [
+    "worker-worklist research_audit rank 131 (job-research-9f650a686386c58c)",
+    "work-20261207-cont1/pool-remaining.json"
+   ],
+   "worklist_rank": 131
+  }
+ ]
+}
