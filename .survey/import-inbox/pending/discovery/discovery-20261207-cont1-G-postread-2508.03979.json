@@ -1,0 +1,26 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261207-cont1-G",
+ "reference_main_sha": "239aecd94b6b05b273774b22936a675555c402c1",
+ "record_count": 1,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2508.03979",
+   "identity_tokens": [
+    "arXiv:2508.03979"
+   ],
+   "title": "Confidence-Weighted Token Set Cover for Early Hypothesis Pruning in Self-Consistency",
+   "reason": "Research着手時の一次全文読解で、本論文は自己整合性（self-consistency）の複数サンプル生成において、信頼度で重み付けしたトークン集合被覆により有望でない仮説を早期に打ち切るテスト時サンプリングアルゴリズムであると判明した。トークン削減率はMath500で最大34.2%（N=64）に達するが、AIMEでは0.1〜28.3%と小さく、評価指標は正解率と生成トークン数のみである。vLLM上の単一A100での実験は含むものの、サービングシステムへの統合やスループット・遅延などの推論システム指標の評価はなく、主目的はサンプリング効率と生成品質であるため、推論システムへの直接の技術的貢献が薄いとしてResearch化せずborderlineとして記録する。",
+   "source_url": "https://arxiv.org/abs/2508.03979",
+   "body_check": "research_fulltext_relevance_review: arXiv full text read (abstract, method, experiments on Math500/AIME with 5 LLMs 1.5B-14B on vLLM, ablations); contribution is a test-time sampling/pruning algorithm evaluated on accuracy and generated-token counts only, with no serving-system integration or latency/throughput evaluation",
+   "first_checked_at": "2026-12-07T12:55:00+09:00",
+   "last_checked_at": "2026-12-07T12:55:00+09:00",
+   "linked_from": [],
+   "origin": "research_postread_relevance",
+   "worklist_rank": 24
+  }
+ ]
+}

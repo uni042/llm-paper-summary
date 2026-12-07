@@ -1,0 +1,26 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261207-cont1-G",
+ "reference_main_sha": "239aecd94b6b05b273774b22936a675555c402c1",
+ "record_count": 1,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2407.12638",
+   "identity_tokens": [
+    "arXiv:2407.12638"
+   ],
+   "title": "ARTEMIS: A Mixed Analog-Stochastic In-DRAM Accelerator for Transformer Neural Networks",
+   "reason": "Research着手時の一次資料読解で、本論文のARTEMISはTransformerネットワーク全般（NLPとビジョンの双方）を対象とする、混合アナログ・確率計算のin-DRAMアクセラレータであると判明した。GPU／TPU／CPUや既存PIMに対する3.0倍以上の高速化、1.8倍のエネルギー削減という主張は解析・シミュレーションに基づくハードウェアアーキテクチャの評価であり、実在のLLMサービングシステムとしての実装や実測ではない。LLM推論システムへの直接の技術的貢献が薄いためResearch化せずborderlineとして記録する。",
+   "source_url": "https://arxiv.org/abs/2407.12638",
+   "body_check": "research_fulltext_relevance_review: arXiv primary text read (abstract and paper body); contribution is a mixed analog-stochastic in-DRAM accelerator architecture for Transformer networks generally (NLP and vision) with analysis-based speedup/energy claims, not an implemented or measured LLM serving system",
+   "first_checked_at": "2026-12-07T12:55:00+09:00",
+   "last_checked_at": "2026-12-07T12:55:00+09:00",
+   "linked_from": [],
+   "origin": "research_postread_relevance",
+   "worklist_rank": 29
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261207-cont1-G",
+ "reference_main_sha": "239aecd94b6b05b273774b22936a675555c402c1",
+ "record_count": 1,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/SC41406.2024.00044",
+   "identity_tokens": [
+    "DOI:10.1109/SC41406.2024.00044"
+   ],
+   "title": "SMIless: Serving DAG-based Inference with Dynamic Invocations under Serverless Computing",
+   "reason": "SC24論文。非arXivのため§2のOA回収経路を順に試したが、一次全文を取得できなかった。OpenAlex（work W4405756303）ではoa_statusがclosed、best_oa_locationはnull、any_repository_has_fulltextはfalseだった。Semantic Scholar（paperId 78baed8af3f6bb972ddb33b2de63f63791b2a83f）でもopenAccessPdfの状態はCLOSEDだった。出版社IEEEは有料壁の内側である。要旨からは、サーバレス計算上でDAG型のML推論を、資源構成とコールドスタートの適応的プリウォーミングを共同最適化して提供し、SLAを満たしつつ最大5.73倍のコスト削減を得る内容と分かるが、全文で推論システムとしての寄与範囲を確認できないため、Research化せずborderline（prescreen）として記録する。再試行は新しいOA証拠が得られた場合に限る。",
+   "source_url": "https://doi.org/10.1109/SC41406.2024.00044",
+   "body_check": "research_prescreen_oa_unavailable: tried routes in order - OpenAlex work W4405756303 (oa_status closed, best_oa_location null, any_repository_has_fulltext false); Semantic Scholar paperId 78baed8af3f6bb972ddb33b2de63f63791b2a83f (openAccessPdf status CLOSED); publisher IEEE paywalled. Only the abstract was available; full text could not be obtained, so the paper is recorded as borderline without a Research write-up",
+   "first_checked_at": "2026-12-07T12:55:00+09:00",
+   "last_checked_at": "2026-12-07T12:55:00+09:00",
+   "linked_from": [],
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 27
+  }
+ ]
+}
