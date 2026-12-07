@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-1ce1374dcd287237-border-001",
+  "operation": "mark_borderline",
+  "canonical_id": "DOI:10.3390/jlpea16040052",
+  "reason": "主題はLLM推論におけるKVキャッシュ性能の特性評価（文脈長、注意アーキテクチャ、GPUメモリ常駐性）であり対象範囲内だが、一次全文を取得できなかった。OpenAlexではbest_oa_locationがMDPI公式PDF（CC BYのGOLD OA）を指すことを確認し、Semantic ScholarでもopenAccessPdfはGOLD（CCBY）で同じMDPI PDFを指したが、出版社MDPIのページ・PDFともこのVMからはHTTP 403（Access Denied）で取得できず、preprints.orgの著者稿（DOI:10.20944/preprints202609.2725.v1）も同様に取得できなかった。全文なしでは品質ゲートを満たすResearchを書けないため、試した取得経路を明記してborderlineとして記録し、再試行しない。再検討は別配布先で全文が取得できる等の新しい証拠がある場合のみとする。",
+  "title": "Characterizing KV-Cache Performance in Large Language Model Inference: Context Length, Attention Architecture, and GPU Memory Residency",
+  "identity_tokens": [
+    "DOI:10.3390/jlpea16040052",
+    "10.3390/jlpea16040052"
+  ],
+  "linked_from": [
+    "worklist:worker-worklist-30.json",
+    "pool-remaining.json#index161"
+  ],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1ce1374dcd28",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}
