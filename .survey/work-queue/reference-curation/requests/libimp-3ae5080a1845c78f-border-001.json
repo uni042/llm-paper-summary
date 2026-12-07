@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-3ae5080a1845c78f-border-001",
+  "operation": "mark_borderline",
+  "canonical_id": "DOI:10.1109/SC41406.2024.00044",
+  "reason": "SC24論文。非arXivのため§2のOA回収経路を順に試したが、一次全文を取得できなかった。OpenAlex（work W4405756303）ではoa_statusがclosed、best_oa_locationはnull、any_repository_has_fulltextはfalseだった。Semantic Scholar（paperId 78baed8af3f6bb972ddb33b2de63f63791b2a83f）でもopenAccessPdfの状態はCLOSEDだった。出版社IEEEは有料壁の内側である。要旨からは、サーバレス計算上でDAG型のML推論を、資源構成とコールドスタートの適応的プリウォーミングを共同最適化して提供し、SLAを満たしつつ最大5.73倍のコスト削減を得る内容と分かるが、全文で推論システムとしての寄与範囲を確認できないため、Research化せずborderline（prescreen）として記録する。再試行は新しいOA証拠が得られた場合に限る。",
+  "title": "SMIless: Serving DAG-based Inference with Dynamic Invocations under Serverless Computing",
+  "identity_tokens": [
+    "DOI:10.1109/SC41406.2024.00044"
+  ],
+  "linked_from": [],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3ae5080a1845",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}
