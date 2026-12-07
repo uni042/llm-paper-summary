@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7a12c6d6923cfcc6-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2509.07103",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2509.07103",
+    "identity_tokens": [
+      "arXiv:2509.07103"
+    ],
+    "reason": "Research着手時の一次全文読解で、本論文のlmKANはスプラインのルックアップテーブルで線形層を置き換える汎用のニューラルネットワーク層であり、深層学習全般の高次元写像を対象とするアーキテクチャ提案であると判明した。推論FLOPs最大6.0倍削減、表形式ベンチマークでH100スループット10倍超、CNNでFLOPs 1.6〜2.1倍削減という結果は汎用モデルの計算効率に関するもので、LLM推論システムに固有の機構やサービング評価はない。推論システムへの直接の技術的貢献が薄いためResearch化せずborderlineとして記録する。",
+    "first_checked_at": "2026-12-07T04:02:39+00:00",
+    "last_checked_at": "2026-12-07T04:02:39+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Lookup multivariate Kolmogorov-Arnold Networks"
+  },
+  "processed_at": "2026-12-07T04:02:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7a12c6d6923c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d864b720ffe2bcea-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2504.08137",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2504.08137",
+    "identity_tokens": [
+      "arXiv:2504.08137"
+    ],
+    "reason": "Research着手時の一次全文読解で、本論文のCAMPは量子化GEMMをベクトル／SIMDユニットで高速化するハイブリッド乗算器のマイクロアーキテクチャであり、評価対象はLLMに限らずCNNを含む機械学習全般の行列積であると判明した。A64FXで最大17倍、RISC-Vで最大23倍の行列積改善を面積増+1%／+4%で得るという結果は汎用MLハードウェアの成果であり、LLM推論システムに固有の機構やサービング評価はない。推論システムへの直接の技術的貢献が薄いためResearch化せずborderlineとして記録する。",
+    "first_checked_at": "2026-12-07T04:02:40+00:00",
+    "last_checked_at": "2026-12-07T04:02:40+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Empowering Vector Architectures for ML: The CAMP Architecture for Matrix Multiplication"
+  },
+  "processed_at": "2026-12-07T04:02:40+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d864b720ffe2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

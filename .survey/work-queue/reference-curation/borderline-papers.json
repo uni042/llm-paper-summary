@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-07T03:59:13+00:00",
-  "record_count": 13077,
+  "updated_at": "2026-12-07T04:02:40+00:00",
+  "record_count": 13089,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -212111,6 +212111,162 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Anchor: Amortized KV-Cache Compaction for Procedural Skills"
+    },
+    "DOI:10.1109/sc41406.2024.00044": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/sc41406.2024.00044",
+      "identity_tokens": [
+        "DOI:10.1109/sc41406.2024.00044"
+      ],
+      "reason": "SC24論文。非arXivのため§2のOA回収経路を順に試したが、一次全文を取得できなかった。OpenAlex（work W4405756303）ではoa_statusがclosed、best_oa_locationはnull、any_repository_has_fulltextはfalseだった。Semantic Scholar（paperId 78baed8af3f6bb972ddb33b2de63f63791b2a83f）でもopenAccessPdfの状態はCLOSEDだった。出版社IEEEは有料壁の内側である。要旨からは、サーバレス計算上でDAG型のML推論を、資源構成とコールドスタートの適応的プリウォーミングを共同最適化して提供し、SLAを満たしつつ最大5.73倍のコスト削減を得る内容と分かるが、全文で推論システムとしての寄与範囲を確認できないため、Research化せずborderline（prescreen）として記録する。再試行は新しいOA証拠が得られた場合に限る。",
+      "first_checked_at": "2026-12-07T04:02:38+00:00",
+      "last_checked_at": "2026-12-07T04:02:38+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "SMIless: Serving DAG-based Inference with Dynamic Invocations under Serverless Computing"
+    },
+    "arXiv:2407.12638": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2407.12638",
+      "identity_tokens": [
+        "arXiv:2407.12638"
+      ],
+      "reason": "Research着手時の一次資料読解で、本論文のARTEMISはTransformerネットワーク全般（NLPとビジョンの双方）を対象とする、混合アナログ・確率計算のin-DRAMアクセラレータであると判明した。GPU／TPU／CPUや既存PIMに対する3.0倍以上の高速化、1.8倍のエネルギー削減という主張は解析・シミュレーションに基づくハードウェアアーキテクチャの評価であり、実在のLLMサービングシステムとしての実装や実測ではない。LLM推論システムへの直接の技術的貢献が薄いためResearch化せずborderlineとして記録する。",
+      "first_checked_at": "2026-12-07T04:02:39+00:00",
+      "last_checked_at": "2026-12-07T04:02:39+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "ARTEMIS: A Mixed Analog-Stochastic In-DRAM Accelerator for Transformer Neural Networks"
+    },
+    "DOI:10.1109/tc.2026.3733643": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tc.2026.3733643",
+      "identity_tokens": [
+        "DOI:10.1109/tc.2026.3733643"
+      ],
+      "reason": "主題は異種エッジデバイス間のテンソル並列による分散協調LLM推論であり対象範囲内だが、一次全文を取得できなかった。OpenAlexではクローズドアクセス（OAロケーションなし）、Semantic ScholarでもopenAccessPdfはCLOSEDで空、出版社のIEEE Xploreは有料購読限定でOA版はなく、arXiv版も存在しない。全文なしでは品質ゲートを満たすResearchを書けないため、取得を試みた経路を明記してborderlineとして記録する。再検討はOA版や著者稿が新たに公開されるなどの新しい証拠がある場合のみとする。",
+      "first_checked_at": "2026-12-07T04:02:39+00:00",
+      "last_checked_at": "2026-12-07T04:02:39+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Enabling Distributed Cooperative Full-Size LLM Inference With Tensor Parallelism Across Heterogeneous Edge Devices"
+    },
+    "arXiv:2509.07103": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.07103",
+      "identity_tokens": [
+        "arXiv:2509.07103"
+      ],
+      "reason": "Research着手時の一次全文読解で、本論文のlmKANはスプラインのルックアップテーブルで線形層を置き換える汎用のニューラルネットワーク層であり、深層学習全般の高次元写像を対象とするアーキテクチャ提案であると判明した。推論FLOPs最大6.0倍削減、表形式ベンチマークでH100スループット10倍超、CNNでFLOPs 1.6〜2.1倍削減という結果は汎用モデルの計算効率に関するもので、LLM推論システムに固有の機構やサービング評価はない。推論システムへの直接の技術的貢献が薄いためResearch化せずborderlineとして記録する。",
+      "first_checked_at": "2026-12-07T04:02:39+00:00",
+      "last_checked_at": "2026-12-07T04:02:39+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Lookup multivariate Kolmogorov-Arnold Networks"
+    },
+    "arXiv:2508.03979": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2508.03979",
+      "identity_tokens": [
+        "arXiv:2508.03979"
+      ],
+      "reason": "Research着手時の一次全文読解で、本論文は自己整合性（self-consistency）の複数サンプル生成において、信頼度で重み付けしたトークン集合被覆により有望でない仮説を早期に打ち切るテスト時サンプリングアルゴリズムであると判明した。トークン削減率はMath500で最大34.2%（N=64）に達するが、AIMEでは0.1〜28.3%と小さく、評価指標は正解率と生成トークン数のみである。vLLM上の単一A100での実験は含むものの、サービングシステムへの統合やスループット・遅延などの推論システム指標の評価はなく、主目的はサンプリング効率と生成品質であるため、推論システムへの直接の技術的貢献が薄いとしてResearch化せずborderlineとして記録する。",
+      "first_checked_at": "2026-12-07T04:02:39+00:00",
+      "last_checked_at": "2026-12-07T04:02:39+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Confidence-Weighted Token Set Cover for Early Hypothesis Pruning in Self-Consistency"
+    },
+    "arXiv:2512.23379": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.23379",
+      "identity_tokens": [
+        "arXiv:2512.23379"
+      ],
+      "reason": "Research着手時の一次全文読解で、本論文は14BのDiTによる音声駆動アバター生成が主題であり、自己修正型の双方向蒸留による生成品質の維持と無限長ストリーミングが中核であると判明した。推論高速化の要素（xDiTのハイブリッド系列並列で単一ステップ約5倍、Parallel VAE約5倍、FlashAttention-3、起動遅延0.87秒・32FPS）を含むものの、これらは映像生成パイプラインの要素技術であり、対象はLLM推論ではなく、主目的はアバター生成の品質とリアルタイム性である。LLM推論システムへの直接の技術的貢献が薄いためResearch化せずborderlineとして記録する。",
+      "first_checked_at": "2026-12-07T04:02:39+00:00",
+      "last_checked_at": "2026-12-07T04:02:39+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "SoulX-FlashTalk: Real-Time Infinite Streaming of Audio-Driven Avatars via Self-Correcting Bidirectional Distillation"
+    },
+    "arXiv:2406.03092": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2406.03092",
+      "identity_tokens": [
+        "arXiv:2406.03092"
+      ],
+      "reason": "Research着手時の一次全文読解で、本論文のFragRelは外部メモリを持つ階層型LLMにおいて、断片間の関係を捉える関係認識型の断片検索を提案する検索・記憶機構であると判明した。評価は長編ストーリー理解、リポジトリ単位のコード生成、長期対話というタスク品質の指標が中心であり、推論のスループット・遅延・メモリ効率といった推論システム指標の評価やサービング統合はない。主目的は検索品質の改善であるため、推論システムへの直接の技術的貢献が薄いとしてResearch化せずborderlineとして記録する。",
+      "first_checked_at": "2026-12-07T04:02:40+00:00",
+      "last_checked_at": "2026-12-07T04:02:40+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "FragRel: Exploiting Fragment-level Relations in the External Memory of Large Language Models"
+    },
+    "DOI:10.1109/tc.2026.3731999": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tc.2026.3731999",
+      "identity_tokens": [
+        "DOI:10.1109/tc.2026.3731999"
+      ],
+      "reason": "主題は階層型KVキャッシュ剪定によるLLM推論の効率化であり対象範囲内だが、一次全文を取得できなかった。OpenAlexではクローズドアクセス（OAロケーションなし、リポジトリ全文なし）、Semantic ScholarでもopenAccessPdfはCLOSEDで空、出版社のIEEE Xploreは有料購読限定でOA版はなく、arXiv版も存在しない。全文なしでは品質ゲートを満たすResearchを書けないため、取得を試みた経路を明記してborderlineとして記録する。再検討はOA版や著者稿が新たに公開されるなどの新しい証拠がある場合のみとする。",
+      "first_checked_at": "2026-12-07T04:02:40+00:00",
+      "last_checked_at": "2026-12-07T04:02:40+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "LevelKV: Hierarchical KV Cache Pruning for Efficient and Reliable LLM Inference"
+    },
+    "arXiv:2511.22973": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.22973",
+      "identity_tokens": [
+        "arXiv:2511.22973"
+      ],
+      "reason": "Research着手時の一次全文読解で、本論文は分単位の長尺動画生成が主題であり、意味的な疎KVキャッシュとBlock Forcing学習を組み合わせて相互作用の一貫性と誤りの蓄積を抑える生成手法であると判明した。評価はInterVBenchとVDE指標（VDE-Subject +22.2%、VDE-Clarity +19.4%）という動画生成の品質指標が中心であり、疎KVキャッシュは生成品質のための機構であってLLM推論のメモリ・スループット最適化ではない。主目的は動画生成品質であるため、推論システムへの直接の技術的貢献が薄いとしてResearch化せずborderlineとして記録する。",
+      "first_checked_at": "2026-12-07T04:02:40+00:00",
+      "last_checked_at": "2026-12-07T04:02:40+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "BIFE: Better Interaction, Fewer Errors for Minute-Long Video Generation"
+    },
+    "arXiv:2504.08137": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2504.08137",
+      "identity_tokens": [
+        "arXiv:2504.08137"
+      ],
+      "reason": "Research着手時の一次全文読解で、本論文のCAMPは量子化GEMMをベクトル／SIMDユニットで高速化するハイブリッド乗算器のマイクロアーキテクチャであり、評価対象はLLMに限らずCNNを含む機械学習全般の行列積であると判明した。A64FXで最大17倍、RISC-Vで最大23倍の行列積改善を面積増+1%／+4%で得るという結果は汎用MLハードウェアの成果であり、LLM推論システムに固有の機構やサービング評価はない。推論システムへの直接の技術的貢献が薄いためResearch化せずborderlineとして記録する。",
+      "first_checked_at": "2026-12-07T04:02:40+00:00",
+      "last_checked_at": "2026-12-07T04:02:40+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Empowering Vector Architectures for ML: The CAMP Architecture for Matrix Multiplication"
+    },
+    "DOI:10.18653/v1/2026.acl-long.1282": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2026.acl-long.1282",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2026.acl-long.1282"
+      ],
+      "reason": "Research着手時の一次全文読解（ACL 2026長編論文、pp.27829–27846）で、本論文は疎自己符号化器の概念空間で最大概念被覆として定式化し、限界意味利得による貪欲選択でLVLMの視覚トークンを削減するプルーニング手法であると判明した。視覚トークン削減は推論効率に隣接するが、評価はLLaVA-1.5、LLaVA-NeXT、Qwen2.5-VLに対するオフラインのベンチマーク精度のみであり、サービング統合、遅延・スループットの実測、エンジン互換性の検証はない。主目的は精度を保つプルーニング基準の提案であるため、推論システムへの直接の技術的貢献が薄いとしてResearch化せずborderlineとして記録する。",
+      "first_checked_at": "2026-12-07T04:02:40+00:00",
+      "last_checked_at": "2026-12-07T04:02:40+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Semantically Comprehensive Token Pruning in LVLMs via Maximizing Concept Coverage"
+    },
+    "DOI:10.1109/tpds.2026.3746050": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tpds.2026.3746050",
+      "identity_tokens": [
+        "DOI:10.1109/tpds.2026.3746050"
+      ],
+      "reason": "主題は低遅延LLM推論のためのリモートKV再利用であり対象範囲内だが、一次全文を取得できなかった。OpenAlex経路はHTTP 429（レート制限）のため手順どおり打ち切り、Semantic ScholarではopenAccessPdfがCLOSEDで空、出版社のIEEE Xploreは有料購読限定でOA版はなく、arXiv版も存在しない。全文なしでは品質ゲートを満たすResearchを書けないため、試みた経路と打ち切り理由を明記してborderlineとして記録する。再検討はOA版や著者稿が新たに公開されるなどの新しい証拠がある場合のみとする。",
+      "first_checked_at": "2026-12-07T04:02:40+00:00",
+      "last_checked_at": "2026-12-07T04:02:40+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "FlexKV: Resource-Efficient Remote KV Reuse for Low-Latency LLM Inference"
     }
   }
 }

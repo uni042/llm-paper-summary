@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b2dfc187c00412ca-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/tc.2026.3731999",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/tc.2026.3731999",
+    "identity_tokens": [
+      "DOI:10.1109/tc.2026.3731999"
+    ],
+    "reason": "主題は階層型KVキャッシュ剪定によるLLM推論の効率化であり対象範囲内だが、一次全文を取得できなかった。OpenAlexではクローズドアクセス（OAロケーションなし、リポジトリ全文なし）、Semantic ScholarでもopenAccessPdfはCLOSEDで空、出版社のIEEE Xploreは有料購読限定でOA版はなく、arXiv版も存在しない。全文なしでは品質ゲートを満たすResearchを書けないため、取得を試みた経路を明記してborderlineとして記録する。再検討はOA版や著者稿が新たに公開されるなどの新しい証拠がある場合のみとする。",
+    "first_checked_at": "2026-12-07T04:02:40+00:00",
+    "last_checked_at": "2026-12-07T04:02:40+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "LevelKV: Hierarchical KV Cache Pruning for Efficient and Reliable LLM Inference"
+  },
+  "processed_at": "2026-12-07T04:02:40+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b2dfc187c004",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
