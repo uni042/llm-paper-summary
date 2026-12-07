@@ -35,10 +35,15 @@
   "selection_reason": "共有ホスト上で複数LLMエージェントがシェルコマンドを競合しOOM等を起こす問題に対し、エージェントが資源需要ヒントを添えて要求しホストの実時間資源状況とスケジューリングアルゴリズムで実行タイミングをずらすMCPサーバToolSchedを提案する論文である。資源利用率148.4%改善とコマンドスループット29.4%改善を示しており、LLMエージェント実行基盤の資源スケジューリングへの直接貢献としてacceptとした。",
   "semantic_scholar_id": "4f600b727bcbcef2fa1a3716b6355283cbb46b29",
   "source_url": "https://arxiv.org/abs/2611.05269",
-  "status": "ready",
+  "status": "superseded",
   "title": "ToolSched: Resource-Efficient Tool Scheduling for Shared-Host LLM Agents",
   "type": "research",
   "venue": null,
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-07T08:23:59+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2611.05269-toolsched-resource-efficient-tool-scheduling-for-shared-host-llm-agents.md",
+  "represented_canonical_id": "arXiv:2611.05269",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

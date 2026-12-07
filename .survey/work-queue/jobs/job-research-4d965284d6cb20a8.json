@@ -35,10 +35,15 @@
   "selection_reason": "DeepSeek系のEngram n-gramテーブル（203GB）がホストDRAMを占有する問題に対し、層ごとのプリフェッチ期限とセッション再利用をモデル化し、SGLang内にデコードCUDAグラフとビット正確に動作するSlackTierを実装してNVMe／RDMA配置でTPOT悪化1.4%以内にホストメモリを212GiBから34GiBへ削減しており、LLMサービングのオフロードへの直接貢献が確認できる。",
   "semantic_scholar_id": "d3a6f7247703fc32d2dfbf0bab95c7528da2fdfb",
   "source_url": "https://arxiv.org/abs/2611.13413",
-  "status": "ready",
+  "status": "superseded",
   "title": "Placing LLM Lookup Tables by Per-Layer Prefetch Deadlines",
   "type": "research",
   "venue": null,
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-07T08:23:59+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2611.13413-placing-llm-lookup-tables-by-per-layer-prefetch-deadlines.md",
+  "represented_canonical_id": "arXiv:2611.13413",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

@@ -35,10 +35,15 @@
   "selection_reason": "全リクエストを高性能モデルで処理するコストを避けるため、タスク固有の正しさ基準に合わせてコストと精度の信号を学習し推論前にモデルを選択するARouteを提案し、バッチ型とストリーミング型の両方式で予算内精度を最大11.9ポイント改善しカスケード比で最大2.8倍高速に処理するモデルルーティングであり、LLMサービングの振り分けへの直接貢献が確認できるため採用。",
   "semantic_scholar_id": "c11c1e9be454c3585a1a037390e8ef91cc18650c",
   "source_url": "https://arxiv.org/abs/2611.13209",
-  "status": "ready",
+  "status": "superseded",
   "title": "ARoute: Task-Aligned Batch and Streaming Model Routing",
   "type": "research",
   "venue": null,
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-07T08:23:59+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2611.13209-aroute-task-aligned-batch-and-streaming-model-routing.md",
+  "represented_canonical_id": "arXiv:2611.13209",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

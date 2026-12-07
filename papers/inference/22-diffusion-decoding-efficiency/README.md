@@ -70,6 +70,10 @@ Include inference-time methods whose primary mechanism schedules, selects, branc
   実装：✓ ・ リポジトリ内被引用：1  
   投機的 Correctionは、拡散言語モデル（Diffusion Language モデル、DLM）が持つ双方向の修正能力を、実際の文章生成へ生かすための二段階復号方式である。flash–flashではGSM8Kの正答率を0.848から0.899へ改善し、同じ問題集合のモデル実行時間を18.77秒から15.96秒へ短縮した。
 
+- **2026-06 · [Walk fast but be careful: Understanding Parallel Sampling in Masked Diffusion](2026-2606.22976-walk-fast-but-be-careful-understanding-parallel-sampling-in-masked-diffu.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  グラフ上のランダムウォークで並列開示の誤差を条件付き依存として分離測定し、エントロピー基準が構造依存で一様に最適でないことを示した上で、分離子を開示する二分サンプラーで対数ステップの厳密な並列生成を実現するマスク拡散の研究。
+
 - **2026-06 · [Supportive Token Revealing for Fast Diffusion Language Model Decoding](2026-2606.04236-supportive-token-revealing-for-fast-diffusion-language-model-decoding.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   離散拡散言語モデルの並列復号において進行速度と注意支援の不足を軽量ゲートで検知し、劣モジュラ施設配置被覆最大化で文脈の要となるアンカー位置を選んで事前開示することでNFE削減と精度・速度の同時改善を図る後付け無学習モジュール。
@@ -147,10 +151,6 @@ Include inference-time methods whose primary mechanism schedules, selects, branc
 - **2026-07 · [Commit Locally, Exit Globally: Coordinating Adaptive Sampling and Early Exit in Diffusion Language Models](2026-2607.28166-commit-locally-exit-globally-coordinating-adaptive-sampling-and-early-ex.md)**  
   実装：[✓](https://ming053l.github.io/c4-dllm.github.io/) ・ リポジトリ内被引用：0  
   拡散言語モデルの局所確定加速と大域早期終了を、改訂履歴に適応する停止規則で協調させる学習不要の枠組み。ステップを最大95パーセント削り、実測で最大18.6倍高速化する。
-
-- **2026-06 · [Walk fast but be careful: Understanding Parallel Sampling in Masked Diffusion](2026-2606.22976-walk-fast-but-be-careful-understanding-parallel-sampling-in-masked-diffu.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  グラフ上のランダムウォークで並列開示の誤差を条件付き依存として分離測定し、エントロピー基準が構造依存で一様に最適でないことを示した上で、分離子を開示する二分サンプラーで対数ステップの厳密な並列生成を実現するマスク拡散の研究。
 
 - **2026-06 · [SAID: Accelerating Diffusion-Based Language Models via Scaffold-Aware Iterative Decoding](2026-2606.04974-said-accelerating-diffusion-based-language-models-via-scaffold-aware-ite.md)**  
   実装：[✓](https://github.com/TH-AI-Lab-PKU/SAID) ・ リポジトリ内被引用：0  

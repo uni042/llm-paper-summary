@@ -34,6 +34,10 @@ MoEで次に使われるexpertを**routing結果が確定する前に予測し�
   実装：✓ ・ リポジトリ内被引用：2  
   不要な専門家をCPU側に退避し、必要時だけGPUへ読み込む方式は容量を節約するが、CPU・GPU間の転送が推論遅延を支配する。
 
+- **2026-10 · [DeepInfer-Mac: Running a 750B-Class MoE on a 24 GB Laptop](2026-2610.36564-deepinfer-mac-running-a-750b-class-moe-on-a-24-gb-laptop.md)**  
+  実装：[✓](https://github.com/haoruilee/DeepInfer-Mac) ・ リポジトリ内被引用：1  
+  750B級MoEの作業集合だけを24GBメモリに置き、専門家をSSDからGPUバッファへ直接読む実行系で、毎秒0.21から0.72トークンの生成と先行読みによる21.0パーセントの改善を実測した事例研究。
+
 - **2026-06 · [SpecPrefetch: Parameter-Efficient Expert Prefetching for Sparse MoE Foundation Models](2026-2607.24787-specprefetch-parameter-efficient-expert-prefetching-for-sparse-moe-foundation-mo.md)**  
   実装：[✓](https://github.com/wei390/SpecPrefetch) ・ リポジトリ内被引用：1  
   SpecPrefetchは、混合専門家モデル（Mixture of エキスパート、MoE）の重みをGPUにすべて置けない環境で、必要な専門家をストレージから読み込む待ち時間を短縮する研究である。提案方式は、一つ前の層の状態から次層で使いそうな専門家を軽量な予測器で推定し、現在層の計算と専門家の非同期転送を重ねる。
@@ -51,10 +55,6 @@ MoEで次に使われるexpertを**routing結果が確定する前に予測し�
 - **2026-10 · [PDScope: Breaking the Prefill-Decode Seesaw for Memory-Bound MoE Inference](2026-2610.39216-pdscope-breaking-the-prefill-decode-seesaw-for-memory-bound-moe-inferenc.md)**  
   実装：[✓](https://github.com/nezha-Anonymous/PDScope) ・ リポジトリ内被引用：0  
   専門家の転送をめぐる入力処理と生成の板挟みを、段階別の予測・層をまたぐ計画・静的な実行の三層で解き、主流モデルで入力処理を最大十・三倍、生成を最大六・一倍速くし、次層予測の当たり率も九割超を示した。
-
-- **2026-10 · [DeepInfer-Mac: Running a 750B-Class MoE on a 24 GB Laptop](2026-2610.36564-deepinfer-mac-running-a-750b-class-moe-on-a-24-gb-laptop.md)**  
-  実装：[✓](https://github.com/haoruilee/DeepInfer-Mac) ・ リポジトリ内被引用：0  
-  750B級MoEの作業集合だけを24GBメモリに置き、専門家をSSDからGPUバッファへ直接読む実行系で、毎秒0.21から0.72トークンの生成と先行読みによる21.0パーセントの改善を実測した事例研究。
 
 - **2026-05 · [Efficient MoE Inference on Single Consumer-grade GPU with Dynamic Expert Caching](2020-2026.00101-efficient-moe-inference-on-single-consumer-grade-gpu-with-dynamic-expert-caching.md)**  
   実装：[✓](https://github.com/rzhang772/SMOE) ・ リポジトリ内被引用：0  

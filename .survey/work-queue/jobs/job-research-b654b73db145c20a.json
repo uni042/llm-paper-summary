@@ -35,10 +35,15 @@
   "selection_reason": "層ごとに独立なKV表現をキャッシュする従来方式に対し、第1層に全次元のベースKVを持ち後続層は低次元のデルタKVで更新するKVPathを提案し、GQAでKVキャッシュ容量を最大68%、MLAで55%削減しつつ性能を維持・改善したことを示しており、KVキャッシュ圧縮というLLM推論の中核的課題への直接の貢献が確認できる。",
   "semantic_scholar_id": "9c250d6309e07b7e4bd579f5658487944205310d",
   "source_url": "https://arxiv.org/abs/2611.16072",
-  "status": "ready",
+  "status": "superseded",
   "title": "KVPath: Connecting Key-Value Representations Across Transformer Layers",
   "type": "research",
   "venue": null,
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-07T08:23:59+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/09-kernel-runtime-compilation/2026-2611.16072-kvpath-connecting-key-value-representations-across-transformer-layers.md",
+  "represented_canonical_id": "arXiv:2611.16072",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

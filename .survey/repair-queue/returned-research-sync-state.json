@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "11654863a80ccc0f9f8ae118201c219b6e21e728",
+  "base_commit": "15360a6cbd4d9e86cc3c6c733a073d50f592e68d",
   "last_full_scan_at": "2026-12-03T22:40:09+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -1603,6 +1603,7 @@
     "2026-2609.26052-optimizing-denoising-trajectories-in-dllms-a-lightweight-evolutionary-heuristic-approach.json",
     "2026-2609.26177-magnitude-profile-pruning-calibration-free-structured-attention-head-removal-for-transformer-compression.json",
     "2026-2609.26779-cliffcompaction-cost-efficient-compaction-for-long-horizon-coding-agents.json",
+    "2026-2609.27453-implementation-and-evaluation-of-bitnet-inference-on-a-cgla-by-signed-int4-instructions.json",
     "2026-2609.28919-harness-tokenomics-a-router-for-the-enterprise-agentic-control-plane.json",
     "2026-2609.29219-schedules-are-solvable-symbols-tuning-free-compilation-of-tile-programs-on-dataflow-architectures.json",
     "2026-2609.29343-speech-block-influence-component-specific-layer-scoring-for-pruning-speech-llms.json",
@@ -1911,6 +1912,7 @@
     "2026-2610.21808-roleq-role-aligned-scales-for-converting-language-models-to-ternary.json",
     "2026-2610.21810-n-gram-memories-at-two-bits-quantizing-lookup-tables-in-large-language-models.json",
     "2026-2610.21815-exact-makespan-bounds-and-the-gpipe-homogeneity-bias-for-heterogeneous-llm-inference-pipelines.json",
+    "2026-2610.22016-close-enough-is-nowhere-near-fidelity-consumability-decoupling-in-kv-caches.json",
     "2026-2610.22026-augment-the-cache-replace-the-activation-a-2x2-study-of-internal-state-sharing.json",
     "2026-2610.22099-tips-a-tiny-inference-time-policy-for-scaling-in-diffusion-language-models.json",
     "2026-2610.22130-dropkv-decoupling-residual-output-perturbation-for-near-optimal-kv-cache-eviction.json",
@@ -1950,9 +1952,13 @@
     "2026-2610.25219-gksm-gpu-memory-deduplication-at-driver-layer-for-serverless-llm-inference.json",
     "2026-2610.25621-weighted-state-souping-for-efficient-long-context-retrieval.json",
     "2026-2610.25675-lirquant-an-efficient-locally-isolated-rotation-quantization-method-for-large-language-models.json",
+    "2026-2610.25679-loop-recovery-aligned-iterative-layer-pruning-via-on-policy-distillation.json",
     "2026-2610.25717-fine-grained-units-flat-decisions-hierarchical-micro-expert-pruning-for-mixture-of-experts-models.json",
     "2026-2610.25908-calm-consistency-aware-logit-masking-in-decoding-space-for-mitigating-overthinking.json",
+    "2026-2610.26040-balance-aware-pivot-selection-for-parallel-diffusion-llm-decoding.json",
     "2026-2610.26083-mx-like-tensor-core-for-llm-inference-with-npu-integration-via-hardware-software-co-design-exploration.json",
+    "2026-2610.26171-cema-router-infrastructure-aware-batch-routing-for-llm-inference-in-cloud-edge-systems.json",
+    "2026-2610.26296-answering-while-you-type-optimizing-time-to-answer-with-streaming-generation.json",
     "2026-2610.26531-reanchor-reusing-rejected-verifier-states-for-diffusion-drafting.json",
     "2026-2610.26542-breaking-diffusion-parallel-reasoning-with-draft-refinement.json",
     "2026-2610.26660-tandem-serving-hybrid-linear-attention-gui-agents-on-mobile-npus.json",
@@ -2000,6 +2006,7 @@
     "2026-2610.30951-openattention-one-percent-is-enough-with-tail-proxies.json",
     "2026-2610.31098-rift-kv-cache-compression-for-draft-models-with-complementary-compressibility-training.json",
     "2026-2610.31169-saria-persistence-aware-kv-caching-with-coordinated-dram-ssd-reload-for-llm-agents.json",
+    "2026-2610.31198-different-tasks-different-timesteps-temporal-task-aware-quantization-for-diffusion-language-models.json",
     "2026-2610.31309-extreme-compression-of-per-layer-embeddings-via-cross-layer-latent-vector-quantization.json",
     "2026-2610.31338-valuspec-plug-and-play-candidate-valuation-before-target-verification-for-tree-based-speculative-decoding.json",
     "2026-2610.31433-drift-says-when-budget-says-how-much-rate-controlled-kv-re-selection-for-long-form-multimodal-generation.json",
@@ -2140,6 +2147,7 @@
     "2026-2611.00547-bitllm-efficient-low-bit-conversion-hiding-llm-decoding-on-mobile-gpus.json",
     "2026-2611.00646-when-shards-fly-cross-tensor-in-flight-conversion-for-low-latency-low-memory-weight-updates-in-disaggregated-rl.json",
     "2026-2611.00652-inference-first-training-underneath-layer-granular-lora-co-serving-with-layerloom.json",
+    "2026-2611.00654-gatetrim-adaptive-rank-quantization-for-large-language-models.json",
     "2026-2611.00881-lads-lease-aware-delivery-scheduling-of-tool-results-for-language-model-agents.json",
     "2026-2611.00915-elastic-precision-software-hardware-co-design-of-a-mixed-precision-architecture-for-long-context-llm-inference.json",
     "2026-2611.00967-rtp-llm-building-an-evolvable-and-reliable-llm-inference-engine-at-alibaba-scale.json",
@@ -2185,7 +2193,10 @@
     "2026-2611.04401-liquidcp-decoupling-attention-tasks-from-communication-and-kernel-boundaries-in-context-parallelism.json",
     "2026-2611.04488-perseus-a-full-stack-system-for-homomorphic-model-inference.json",
     "2026-2611.04671-leansparse-memory-efficient-serving-for-native-sparse-attention-llms.json",
+    "2026-2611.04715-zerogr-filtering-first-constrained-decoding-for-generative-recommendation.json",
     "2026-2611.04794-accelerating-offloading-based-moe-inference-by-interleaving-concurrent-requests.json",
+    "2026-2611.05104-workload-static-optical-circuit-switching-for-scalable-llm-inference-decode.json",
+    "2026-2611.05269-toolsched-resource-efficient-tool-scheduling-for-shared-host-llm-agents.json",
     "2026-2611.05611-hybrid-spark-adaptive-speculative-decoding-that-lets-the-content-choose-the-drafter.json",
     "2026-2611.05724-give-the-drafter-a-second-chance-to-guess-parallel-reconsideration-for-speculative-decoding.json",
     "2026-2611.05804-matching-the-training-time-weight-rule-in-inference-time-expert-deactivation.json",
@@ -2260,17 +2271,22 @@
     "2026-2611.13017-multi-future-drafting-mixture-block-drafters-for-tree-verified-speculative-decoding.json",
     "2026-2611.13176-shadowprefill-keeping-your-next-model-warm-for-per-step-model-routing-in-agentic-llm-serving.json",
     "2026-2611.13188-one-sided-expert-parallel-all-to-all-for-mixture-of-experts-inference-over-nvlink.json",
+    "2026-2611.13209-aroute-task-aligned-batch-and-streaming-model-routing.json",
     "2026-2611.13378-looping-deeper-without-growing-the-kv-cache-recurrent-depth-for-causal-encoder-decoders.json",
     "2026-2611.13412-bursts-that-outlast-themselves-persistent-degradation-in-prefix-cached-agent-serving.json",
+    "2026-2611.13413-placing-llm-lookup-tables-by-per-layer-prefetch-deadlines.json",
     "2026-2611.13442-forespark-joint-draft-and-verification-budget-scheduling-for-parallel-speculative-decoding.json",
     "2026-2611.13641-moai-module-optimizing-architecture-for-non-interactive-secure-transformer-inference.json",
     "2026-2611.14051-can-kv-cache-be-reused-across-model-updates-a-deepseek-v4-flash-case-study.json",
+    "2026-2611.14246-sinkstate-on-the-fly-svd-of-recurrent-states-for-efficient-hybrid-llm-serving.json",
     "2026-2611.14399-real-loss-optimizing-real-expected-acceptance-length-for-speculative-decoding.json",
     "2026-2611.15069-difit-distribution-fidelity-guided-visual-token-pruning-for-multimodal-large-language-models.json",
     "2026-2611.15569-tracekv-policy-preserving-low-rank-kv-cache-compression-for-reasoning-vision-language-models.json",
     "2026-2611.15842-fewer-expert-transfers-without-changing-routing-expert-eviction-for-moe.json",
+    "2026-2611.16072-kvpath-connecting-key-value-representations-across-transformer-layers.json",
     "2026-2611.16345-drama-dissecting-attention-redundancy-for-accelerating-multimodal-diffusion-large-language-models.json",
     "2026-2611.16384-beyond-compressing-everything-contrastive-memory-learning-for-selective-context-compression.json",
+    "2026-2611.16661-reducing-batch-makespan-for-llm-agent-workloads-through-inference-environment-coordination.json",
     "2026-2611.18459-callo-serving-cache-miss-requests-with-speculative-decoding-on-invalidated-kv-under-prefill-decode-disaggregation.json",
     "2026-2611.18482-mmflash-faster-speculative-decoding-for-vision-language-models.json",
     "2026-2611.20006-glance-then-select-evidence-tempered-visual-token-selection-for-extremely-compressed-multimodal-llms.json",
@@ -2377,6 +2393,7 @@
     "2026-2611.34630-a-differential-computing-accelerator-for-llm-inference-leveraging-bit-slice-transition-sparsity.json",
     "2026-2611.34776-dfly2-turbocharging-long-context-speculative-decoding-by-sharing-the-target-s-sparsity.json",
     "2026-2611.34954-tool-relevance-aware-cache-eviction-with-conformal-guarantees-for-agenti.json",
+    "2026-2611.34978-ross-dual-plane-simulation-for-efficient-and-accurate-llm-serving-systems.json",
     "2026-2611.34983-ced-moe-reversible-service-tiers-from-frozen-expert-routers.json",
     "2026-2611.35524-upright-dram-on-logic-edge-connected-memory-cubes-for-bandwidth-bound-llm-inference.json",
     "2026-2611.35568-taro-temporal-reuse-of-top-ranked-kv-cache-entries-for-efficient-streaming-video-language-models.json",
@@ -2390,9 +2407,11 @@
     "2026-2611.36349-kvfocus-a-perturbation-theoretic-token-risk-score-for-selective-kv-cache-reuse-in-rag.json",
     "2026-2611.36480-ternix-learning-and-deploying-ternary-language-models-with-shared-scaling.json",
     "2026-2611.36514-rscale-routing-aware-token-adaptive-output-correction-for-dynamic-expert-skipping-in-mixture-of-experts-llms.json",
+    "2026-2611.36547-keep-dynamic-expert-sparsification-for-mixture-of-experts-models.json",
     "2026-2611.36634-temporal-expert-caching-for-accelerating-inference-in-moe-diffusion-language-models.json",
     "2026-2611.36649-evicastkv-query-conditioned-multimodal-kv-cache-compression.json",
     "2026-2611.36722-mind-the-gap-minimizing-bubbles-in-pipeline-parallel-llm-serving.json",
+    "2026-2611.36851-presage-server-aware-configuration-and-predictive-scheduling-for-llm-agent-serving.json",
     "2026-2611.36893-weave-compressing-state-changes-along-native-evolution-in-linear-attention-llms.json",
     "2026-2611.36929-hbfresh-selective-refresh-management-for-llm-inference-on-high-bandwidth-flash.json",
     "2026-2611.37426-gpufreelinscalellm-architecting-memory-hierarchy-for-scalable-llm-inference-on-simd-multicores.json",
@@ -2402,6 +2421,7 @@
     "2026-2611.37708-servecast-predicting-llm-serving-throughput-and-latency-across-models-from-microbenchmarks.json",
     "2026-2611.37738-scaling-engram-inference-with-tiered-cxl-memory-and-cross-block-execution.json",
     "2026-2611.37751-rtaq-reasoning-termination-aware-quantization-for-mixture-of-experts-architectures.json",
+    "2026-2611.38572-adatree-serving-aware-adaptive-tree-construction-for-speculative-decoding.json",
     "2026-2611.38943-tetris-accelerating-composable-test-time-scaling-on-gpu-pim-systems-via-adaptive-mapping.json",
     "2026-2611.38968-joint-kv-cache-and-recurrent-state-quantization-in-hybrid-linear-attention-llms.json",
     "2026-2611.40264-prefixchain-compact-prefix-caching-for-hybrid-llms.json",
@@ -62573,6 +62593,177 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2609.27453": {
+      "order": [
+        "2026-12-07T08:21:44+00:00",
+        "2026-2609.27453-implementation-and-evaluation-of-bitnet-inference-on-a-cgla-by-signed-int4-instructions.json"
+      ],
+      "status": "already_represented",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2610.22016": {
+      "order": [
+        "2026-12-07T08:21:46+00:00",
+        "2026-2610.22016-close-enough-is-nowhere-near-fidelity-consumability-decoupling-in-kv-caches.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2610.25679": {
+      "order": [
+        "2026-12-07T08:21:50+00:00",
+        "2026-2610.25679-loop-recovery-aligned-iterative-layer-pruning-via-on-policy-distillation.json"
+      ],
+      "status": "already_represented",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2610.26040": {
+      "order": [
+        "2026-12-07T08:21:52+00:00",
+        "2026-2610.26040-balance-aware-pivot-selection-for-parallel-diffusion-llm-decoding.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2610.26171": {
+      "order": [
+        "2026-12-07T08:21:54+00:00",
+        "2026-2610.26171-cema-router-infrastructure-aware-batch-routing-for-llm-inference-in-cloud-edge-systems.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2610.26296": {
+      "order": [
+        "2026-12-07T08:21:58+00:00",
+        "2026-2610.26296-answering-while-you-type-optimizing-time-to-answer-with-streaming-generation.json"
+      ],
+      "status": "already_represented",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2610.31198": {
+      "order": [
+        "2026-12-07T08:22:00+00:00",
+        "2026-2610.31198-different-tasks-different-timesteps-temporal-task-aware-quantization-for-diffusion-language-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.00654": {
+      "order": [
+        "2026-12-07T08:22:02+00:00",
+        "2026-2611.00654-gatetrim-adaptive-rank-quantization-for-large-language-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.04715": {
+      "order": [
+        "2026-12-07T08:22:04+00:00",
+        "2026-2611.04715-zerogr-filtering-first-constrained-decoding-for-generative-recommendation.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.05104": {
+      "order": [
+        "2026-12-07T08:22:06+00:00",
+        "2026-2611.05104-workload-static-optical-circuit-switching-for-scalable-llm-inference-decode.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.05269": {
+      "order": [
+        "2026-12-07T08:22:08+00:00",
+        "2026-2611.05269-toolsched-resource-efficient-tool-scheduling-for-shared-host-llm-agents.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.13209": {
+      "order": [
+        "2026-12-07T08:22:09+00:00",
+        "2026-2611.13209-aroute-task-aligned-batch-and-streaming-model-routing.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.13413": {
+      "order": [
+        "2026-12-07T08:22:11+00:00",
+        "2026-2611.13413-placing-llm-lookup-tables-by-per-layer-prefetch-deadlines.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.14246": {
+      "order": [
+        "2026-12-07T08:22:13+00:00",
+        "2026-2611.14246-sinkstate-on-the-fly-svd-of-recurrent-states-for-efficient-hybrid-llm-serving.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.16072": {
+      "order": [
+        "2026-12-07T08:22:15+00:00",
+        "2026-2611.16072-kvpath-connecting-key-value-representations-across-transformer-layers.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.16661": {
+      "order": [
+        "2026-12-07T08:22:18+00:00",
+        "2026-2611.16661-reducing-batch-makespan-for-llm-agent-workloads-through-inference-environment-coordination.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.36547": {
+      "order": [
+        "2026-12-07T08:22:20+00:00",
+        "2026-2611.36547-keep-dynamic-expert-sparsification-for-mixture-of-experts-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.36851": {
+      "order": [
+        "2026-12-07T08:22:22+00:00",
+        "2026-2611.36851-presage-server-aware-configuration-and-predictive-scheduling-for-llm-agent-serving.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.38572": {
+      "order": [
+        "2026-12-07T08:22:23+00:00",
+        "2026-2611.38572-adatree-serving-aware-adaptive-tree-construction-for-speculative-decoding.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -78446,6 +78637,54 @@
     "arxiv:2611.13188": [
       "papers/inference/12-moe-parallelism-communication/2026-2611.13188-one-sided-expert-parallel-all-to-all-for-mixture-of-experts-inference-ov.md",
       "papers/inference/12-moe-parallelism-communication/2026-2611.13188-one-sided-expert-parallel-all-to-all-for-mixture-of-experts-inference-ov.md"
+    ],
+    "arxiv:2610.22016": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2610.22016-close-enough-is-nowhere-near-fidelity-consumability-decoupling-in-kv-cac.md"
+    ],
+    "arxiv:2610.26040": [
+      "papers/inference/19-inference-evaluation-benchmarking/2026-2610.26040-balance-aware-pivot-selection-for-parallel-diffusion-llm-decoding.md"
+    ],
+    "arxiv:2610.26171": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2610.26171-cema-router-infrastructure-aware-batch-routing-for-llm-inference-in-clou.md"
+    ],
+    "arxiv:2610.31198": [
+      "papers/inference/19-inference-evaluation-benchmarking/2026-2610.31198-different-tasks-different-timesteps-temporal-task-aware-quantization-for.md"
+    ],
+    "arxiv:2611.00654": [
+      "papers/inference/99-other-inference-systems/2026-2611.00654-gatetrim-adaptive-rank-quantization-for-large-language-models.md"
+    ],
+    "arxiv:2611.04715": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2611.04715-zerogr-filtering-first-constrained-decoding-for-generative-recommendatio.md"
+    ],
+    "arxiv:2611.05104": [
+      "papers/inference/99-other-inference-systems/2026-2611.05104-workload-static-optical-circuit-switching-for-scalable-llm-inference-dec.md"
+    ],
+    "arxiv:2611.05269": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2611.05269-toolsched-resource-efficient-tool-scheduling-for-shared-host-llm-agents.md"
+    ],
+    "arxiv:2611.13209": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2611.13209-aroute-task-aligned-batch-and-streaming-model-routing.md"
+    ],
+    "arxiv:2611.13413": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2611.13413-placing-llm-lookup-tables-by-per-layer-prefetch-deadlines.md"
+    ],
+    "arxiv:2611.14246": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2611.14246-sinkstate-on-the-fly-svd-of-recurrent-states-for-efficient-hybrid-llm-se.md"
+    ],
+    "arxiv:2611.16072": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2611.16072-kvpath-connecting-key-value-representations-across-transformer-layers.md"
+    ],
+    "arxiv:2611.16661": [
+      "papers/inference/19-inference-evaluation-benchmarking/2026-2611.16661-reducing-batch-makespan-for-llm-agent-workloads-through-inference-enviro.md"
+    ],
+    "arxiv:2611.36547": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2611.36547-keep-dynamic-expert-sparsification-for-mixture-of-experts-models.md"
+    ],
+    "arxiv:2611.36851": [
+      "papers/inference/14-agentic-inference-serving-runtime/2026-2611.36851-presage-server-aware-configuration-and-predictive-scheduling-for-llm-age.md"
+    ],
+    "arxiv:2611.38572": [
+      "papers/inference/05-speculative-decoding-moe/2026-2611.38572-adatree-serving-aware-adaptive-tree-construction-for-speculative-decodin.md"
     ]
   }
 }

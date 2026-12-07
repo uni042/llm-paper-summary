@@ -35,10 +35,15 @@
   "selection_reason": "本論文はLLM推論と環境インタラクションを交互に行うエージェントタスクのバッチ実行に対し、ハイブリッドLLM向けにKVキャッシュと再帰状態へのGPUメモリ配分を決めるワークロードベース資源モデル、キャッシュ再利用を促す軌跡配慮ルーティング／スケジューリング、環境容量制約下でサンプル受け入れと実行を分離するChain-Advancing Action Schedulingを組み合わせ、Ling-3.0／3.1-Flashの実評価でバッチmakespanを10.4〜65.0%削減する。推論側のメモリ配分・ルーティング・スケジューリング機構が主題である。",
   "semantic_scholar_id": "a6165e0d954b12d234e94ded3c50ce94af7cbcc4",
   "source_url": "https://arxiv.org/abs/2611.16661",
-  "status": "ready",
+  "status": "superseded",
   "title": "Reducing Batch Makespan for LLM Agent Workloads through Inference-Environment Coordination",
   "type": "research",
   "venue": null,
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-07T08:23:59+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/19-inference-evaluation-benchmarking/2026-2611.16661-reducing-batch-makespan-for-llm-agent-workloads-through-inference-enviro.md",
+  "represented_canonical_id": "arXiv:2611.16661",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

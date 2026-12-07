@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（362本）
+## 自動生成の論文一覧（365本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -270,6 +270,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   注意を使わず、クエリ関連度・画像間対応・画像内代表性の3信号でプロジェクタ出力の視覚トークンを画像別に選ぶ学習不要の枝刈りで、残存23.5パーセントで計算量を5.6倍減らしながらQwen2.5-VLの精度の96.2パーセントを維持した。
 
+- **2026-11 · [Reducing Batch Makespan for LLM Agent Workloads through Inference-Environment Coordination](2026-2611.16661-reducing-batch-makespan-for-llm-agent-workloads-through-inference-enviro.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  エージェントバッチのメイクスパン削減のため、ハイブリッドLLMのKVキャッシュ／再帰状態の容量モデルによる配分と参照並行度、軌跡ラベルのLBCHルーティングとルーティング-prefixスケジューリング、受付と環境実行の分離＋CAASをSGLangに実装。ライブ評価で10.4%〜65.0%のメイクスパン削減をスコア不変で達成した。
+
 - **2026-11 · [R^2-Omni: Reducing Structural and Precision Redundancy in Omni-LLMs for Long-Form Generation](2026-2611.03247-r-2-omni-reducing-structural-and-precision-redundancy-in-omni-llms-for-l.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   質問への注意ではなく時空間類似と局所連続性でマルチモーダルトークンを統合し、残したKVキャッシュの値の精度を注意出力誤差と音声映像の整合で配分することで、長文生成の品質を保ちながらメモリを約5倍削減する手法。
@@ -434,6 +438,10 @@
   実装：[✓](https://github.com/leoluolol/DoubtLess) ・ リポジトリ内被引用：0  
   小さい推論モデルに簡潔な読みと冗長な読みの二通りで途中経過を読ませ、そのロジット差で大きいモデルを毎ステップ誘導し、学習なしで思考連鎖を31%短縮しながら正解率を保つ対照デコード。
 
+- **2026-10 · [Different Tasks, Different Timesteps: Temporal Task-Aware Quantization for Diffusion Language Models](2026-2610.31198-different-tasks-different-timesteps-temporal-task-aware-quantization-for.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  拡散言語モデルの量子化感度がタスクとデノイジング時期で変わることを示し、ラベルなし信号で感度の高い時間窓へ活性値精度を寄せるT2Quantを提案する方式。平均4ビットのまま既存量子化3手法の全組合せで平均精度が上がり、最大6.7ポイント改善した。
+
 - **2026-10 · [CARET: Training-Free Test-Time Scaling for Repository-Level Code Completion](2026-2610.04837-caret-training-free-test-time-scaling-for-repository-level-code-completi.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   コード補完の推論パイプライン全体を対象に、「検索で得た文脈が当たっているかを生成側のばらつきで判定する」「長い文脈はキャッシュしてサンプリングを安くする」「候補の正しさを後方の既存コードで検証する」という3つの工夫を、学習なしで組み合わせる研究。検索の改良だけでは届かない精度を、生成段のテスト時計算で取りにいく。
@@ -445,6 +453,10 @@
 - **2026-10 · [Cache Locally, Recompute Selectively for Streaming Video Understanding](2026-2610.29229-cache-locally-recompute-selectively-for-streaming-video-understanding.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   ストリーミング動画理解で、アイドル時間に短い注意ウィンドウで安くプリフィルしてKVを貯め、質問が来たら全層で頻繁に検索されたクエリ関連トークンだけを再計算してキャッシュを上書きすることで、文脈ミスマッチを直しながら総計算量まで減らす学習不要の方式。
+
+- **2026-10 · [Balance-Aware Pivot Selection for Parallel Diffusion LLM Decoding](2026-2610.26040-balance-aware-pivot-selection-for-parallel-diffusion-llm-decoding.md)**  
+  実装：[✓](https://anonymous.4open.science/r/DLM_random_pivot-EE62/) ・ リポジトリ内被引用：0  
+  拡散言語モデルの並列デコードで、マスク区間の中央を信頼度条件付きで優先確定し区間を均衡分割するBPDを提案する方式。3モデル・5課題の15条件中13条件で品質・スループット合成指標が最良となり、スループットは最大で通常デコードの10.35倍に達した。
 
 - **2026-10 · [A Case Study of a Multi-Agent Kernel-Optimization Loop That Learns a New AI Accelerator](2026-2610.38329-a-case-study-of-a-multi-agent-kernel-optimization-loop-that-learns-a-new.md)**  
   実装：[✓](https://github.com/bgchun-fs/multi-agent-kernel-gen-loop) ・ リポジトリ内被引用：0  
@@ -1437,7 +1449,7 @@
   困惑度（perplexity）がほぼ維持されても、圧縮モデルの事実知識や指示追従は失われ得る。知識をモデル内部から答える課題と、外部文脈を与える検索・要約を分けて評価することで、枝刈りと量子化の能力別の弱点を可視化する。
 
 - **2023-09 · [Large Language Model Routing with Benchmark Datasets](2023-2309.15789-large-language-model-routing-with-benchmark-datasets.md)**  
-  実装：[✓](https://github.com/UMich-FATML/llm-routing) ・ リポジトリ内被引用：25  
+  実装：[✓](https://github.com/UMich-FATML/llm-routing) ・ リポジトリ内被引用：26  
   しかし実際のサービスでは、数学問題、法務文書、要約、常識質問など、タスクごとに得意なモデルが異なる。常に最も大きいモデルを呼ぶ方式は品質を得やすい反面、必要以上の推論計算を消費する。これらは品質と必要なモデル呼出し回数の評価であり、実際のGPU実行時間・請求金額の削減倍率を測定したものではない（原著§5、表1・2）。
 
 - **2023-05 · [A Quantitative Review on Language Model Efficiency Research](2023-2306.01768-a-quantitative-review-on-language-model-efficiency-research.md)**  
