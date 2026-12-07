@@ -1,0 +1,24 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261207-cont2-J",
+  "reference_main_sha": "a52503236fdb37196094a0b91768fea687afc89a",
+  "record_count": 1,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3828523.3857042",
+      "identity_tokens": ["DOI:10.1145/3828523.3857042", "DittoCache", "ATC 2026"],
+      "title": "DittoCache: From CPU-Orchestrated to GPU-Centric KVCache for Efficient LLM Decoding",
+      "reason": "DittoCacheはホストメモリへオフロードしたKVCacheをGPU中心の制御で取得するKVCacheサブシステムであり題材自体はLLM推論システムの対象範囲内だが、一次全文を取得できず機構の詳細と評価数値を一次資料で確認できないため、Research化の根拠が不足しborderlineとして記録する。",
+      "source_url": "https://doi.org/10.1145/3828523.3857042",
+      "body_check": "prescreen_fulltext_unavailable; checked: OpenAlex (best_oa_locationはDOIランディングのみでPDFなし、gold OA・CC-BY表示), Semantic Scholar (openAccessPdfはDOIランディングを指すのみ), ACM Digital Library PDF (Cloudflareチャレンジで取得不可), ACM公式ステージング全文ページ (当該DOIは検索で確認できず), arXivタイトル検索 (同一タイトルのarXiv版なし。LiteCache等の別論文のみ); abstractはSemantic Scholar経由で一部確認したが本文・評価節は未読",
+      "first_checked_at": "2026-12-07",
+      "last_checked_at": "2026-12-07",
+      "linked_from": ["worker-worklist-30.json"],
+      "origin": "research_prescreen_relevance",
+      "worklist_rank": 53
+    }
+  ]
+}
