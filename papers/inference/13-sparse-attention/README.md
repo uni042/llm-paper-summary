@@ -23,7 +23,7 @@
 - [11-llm-serving-scheduling-disaggregation](../11-llm-serving-scheduling-disaggregation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（274本）
+## 自動生成の論文一覧（275本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/13-sparse-attention/)
 
@@ -497,6 +497,10 @@
 - **2026-09 · [SPIMOE: Exploiting Hybrid Sparsity for Reasoning MoE Inference on Heterogeneous PIM Architectures](2026-2609.34612-spimoe-exploiting-hybrid-sparsity-for-reasoning-moe-inference-on-heterog.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   注意と専門家計算をSRAM型とHBM型の異種メモリ内計算へ分離し、ブロック疎注意によるKV削減と適応型ルーティングによる負荷均衡を組み合わせた、長推論MoE向けのアルゴリズムとハードウェアの協調設計。
+
+- **2026-09 · [SATIN: a sparse attention application-specific instruction-set processor with custom mixed-precision extensions for energy-efficient edge inference of transformer large language models](2026-dea49a2cb3e9-satin-a-sparse-attention-application-specific-instruction-set-processor-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  枝刈りをビット幅ゼロとみなしてスパース化と混合精度をビットプレーン精度へ統合し、MSB優先の部分和から得る誤差 bound 付き重要度信号1つで、トークン枝刈り・バリュー側の段階的精度・KVフェッチ深さを連動させるRISC-V命令セットプロセッサ。
 
 - **2026-09 · [SANTA++: Sampling Attention through Representative Keys](2026-2609.35629-santa-sampling-attention-through-representative-keys.md)**  
   実装：[✓](https://github.com/OPUSLab/santapp-kernel-demo) ・ リポジトリ内被引用：0  
