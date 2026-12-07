@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-07T08:07:15+00:00",
-  "record_count": 13115,
+  "updated_at": "2026-12-07T08:09:17+00:00",
+  "record_count": 13118,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -212657,6 +212657,45 @@
       ],
       "borderline_recheck_count": 0,
       "title": "MoCoP: Modality-Collaborative Layer-Wise Pruning for Large Vision-Language Models"
+    },
+    "DOI:10.1145/3828523.3857102": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3828523.3857102",
+      "identity_tokens": [
+        "DOI:10.1145/3828523.3857102"
+      ],
+      "reason": "主題はLLMサービングエンジンのコールドスタート短縮であり対象範囲内だが、一次全文を取得できなかった。OpenAlexではCC-BYのOA扱いだが最良OAロケーションはDOIランディングのみ（PDF URLなし）、Semantic ScholarのopenAccessPdfもDOI自体を指すだけで実ファイルではなく、出版社ACM Digital LibraryのPDFは403で取得できず、タイトルでのarXiv検索でもarXiv版は見つからなかった。二次解説だけで数値を補うことはしないため、試した経路を明記してborderlineとして記録し、再試行は新しいOA証拠がある場合のみとする。",
+      "first_checked_at": "2026-12-07T08:09:12+00:00",
+      "last_checked_at": "2026-12-07T08:09:12+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "IgniteServe: Accelerating LLM Serving Engine Cold Starts via Fine-Grained Parallelization"
+    },
+    "arXiv:2611.16523": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.16523",
+      "identity_tokens": [
+        "arXiv:2611.16523"
+      ],
+      "reason": "一次全文を読解した結果、本論文は期限付きストリーミング推論の一般手法であり、対象は金融板情報（FI-2010）と合成ストリーム上の小型分類モデル（教師0.24〜31.9Mパラメータ、Transformer・Mamba-2等の5系統）である。非同期に走る大モデルの古い潜在状態を軽量アップデータで現在へ同期する機構は推論システム技術として関連するが、LLMや言語モデルのサービングへの適用・評価は論文内に一切なく、本サーベイの中心であるLLM推論システムへの直接の技術的貢献は確認できないため、Research化せずborderlineとして記録する。",
+      "first_checked_at": "2026-12-07T08:09:15+00:00",
+      "last_checked_at": "2026-12-07T08:09:15+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "RESYNC: Residual Latent-State Synchronization for Deadline-Bound Streaming Inference"
+    },
+    "DOI:10.1145/3828523.3857064": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3828523.3857064",
+      "identity_tokens": [
+        "DOI:10.1145/3828523.3857064"
+      ],
+      "reason": "主題は動的精度MoEオフロードによるLLM推論システムであり対象範囲内だが、一次全文を取得できなかった。OpenAlexではCC-BYのOA扱いで最良OAロケーションはDOIランディングのみ（PDF URLなし）、Semantic ScholarのopenAccessPdfもDOI自体を指すだけで実ファイルではなく、出版社ACM Digital LibraryのPDFは403で取得できず、タイトルでのarXiv検索でもarXiv版は見つからなかった。全文なしでは品質ゲートを満たすResearchを書けないため、試した経路を明記してborderlineとして記録し、再試行は新しいOA証拠がある場合のみとする。",
+      "first_checked_at": "2026-12-07T08:09:15+00:00",
+      "last_checked_at": "2026-12-07T08:09:15+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "MoE-Lego: A Plane-Grained System for Dynamic-Precision MoE Offloading"
     }
   }
 }

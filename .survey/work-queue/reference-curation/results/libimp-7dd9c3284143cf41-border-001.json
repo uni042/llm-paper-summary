@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7dd9c3284143cf41-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.16523",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.16523",
+    "identity_tokens": [
+      "arXiv:2611.16523"
+    ],
+    "reason": "一次全文を読解した結果、本論文は期限付きストリーミング推論の一般手法であり、対象は金融板情報（FI-2010）と合成ストリーム上の小型分類モデル（教師0.24〜31.9Mパラメータ、Transformer・Mamba-2等の5系統）である。非同期に走る大モデルの古い潜在状態を軽量アップデータで現在へ同期する機構は推論システム技術として関連するが、LLMや言語モデルのサービングへの適用・評価は論文内に一切なく、本サーベイの中心であるLLM推論システムへの直接の技術的貢献は確認できないため、Research化せずborderlineとして記録する。",
+    "first_checked_at": "2026-12-07T08:09:15+00:00",
+    "last_checked_at": "2026-12-07T08:09:15+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "RESYNC: Residual Latent-State Synchronization for Deadline-Bound Streaming Inference"
+  },
+  "processed_at": "2026-12-07T08:09:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7dd9c3284143",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
