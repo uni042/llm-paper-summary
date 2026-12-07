@@ -1,0 +1,384 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261207-cont2-L",
+ "reference_main_sha": "a52503236fdb37196094a0b91768fea687afc89a",
+ "record_count": 22,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.31931",
+   "identity_tokens": [
+    "arXiv:2610.31931",
+    "https://arxiv.org/abs/2610.31931"
+   ],
+   "title": "Every Weight Is a Path of Shared Discrete Decisions",
+   "reason": "TWIGは重みを符号・2の冪シフト・ゼロゲート・共有テーブル参照という離散決定の木として表す重み表現の提案であり、量子化・枝刈り・低ランク分解・コードブックを単一表現の編集として統一する。推論向け圧縮と接続するが、主眼は表現の統一理論と固定重みチップ向け回路化・量子アニーリング定式化にあり、推論システムとしての実行時機構やサービング評価はないためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2610.31931",
+   "body_check": "research_fulltext_relevance_review: arXiv HTML全文テキストを取得し、要旨・手法構成・結論を確認して関連性を再判定した",
+   "first_checked_at": "2026-12-07T17:10:00+09:00",
+   "last_checked_at": "2026-12-07T17:10:00+09:00",
+   "linked_from": [
+    "worker-worklist-30.json research_audit rank 74"
+   ]
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.27588",
+   "identity_tokens": [
+    "arXiv:2610.27588",
+    "https://arxiv.org/abs/2610.27588"
+   ],
+   "title": "Beyond Experience: Knowledge-Guided Evolution for NPU Kernel Generation",
+   "reason": "ASCENDEVOLVEはAscend NPU向けカーネル生成をLLMエージェントが行う際、プラットフォーム文書・ツールキットヘッダ・運用リポジトリから構築した外部知識ベースを検索して進化的カーネル探索の各段を根拠付ける手法である。カーネル生成支援のエージェント基盤が主題で、生成されたカーネル自体の推論システムへの組み込みや推論実行の機構ではないためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2610.27588",
+   "body_check": "research_fulltext_relevance_review: arXiv HTML全文テキストを取得し、要旨・手法構成・結論を確認して関連性を再判定した",
+   "first_checked_at": "2026-12-07T17:10:00+09:00",
+   "last_checked_at": "2026-12-07T17:10:00+09:00",
+   "linked_from": [
+    "worker-worklist-45.json research_audit rank 74"
+   ]
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.28393",
+   "identity_tokens": [
+    "arXiv:2610.28393",
+    "https://arxiv.org/abs/2610.28393"
+   ],
+   "title": "When Copying Is Hard: Copy-Constrained Decoding for Exact Span Reproduction",
+   "reason": "長文脈中の対象スパンを逐語複写する能力のベンチマークを構築し、凍結LLMへ差し込むコピー制約プラグインCopyGenで複写を制御過程化する研究である。復号時の制約機構は推論過程に触れるが、主題は能力測定と正確な再現という生成品質であり、スループット・メモリ・遅延といった推論効率への貢献は示されていないためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2610.28393",
+   "body_check": "research_fulltext_relevance_review: arXiv HTML全文テキストを取得し、要旨・手法構成・結論を確認して関連性を再判定した",
+   "first_checked_at": "2026-12-07T17:10:00+09:00",
+   "last_checked_at": "2026-12-07T17:10:00+09:00",
+   "linked_from": [
+    "worker-worklist-00.json research_audit rank 75"
+   ]
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.22951",
+   "identity_tokens": [
+    "arXiv:2610.22951",
+    "https://arxiv.org/abs/2610.22951"
+   ],
+   "title": "MambaAct: Efficient Mamba Action Experts for Flow-Matching Vision-Language-Action Models",
+   "reason": "MambaActはflow-matching型VLAポリシーπ0.5のTransformerアクションエキスパートをMambaベースへ置換し、Context Compressorで視覚言語条件を圧縮して反復デノイジングの推論コストを下げる研究である。効率化の対象はロボット制御用VLAのアクション生成に限定され、LLM推論システム一般への機構ではないためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2610.22951",
+   "body_check": "research_fulltext_relevance_review: arXiv HTML全文テキストを取得し、要旨・手法構成・結論を確認して関連性を再判定した",
+   "first_checked_at": "2026-12-07T17:10:00+09:00",
+   "last_checked_at": "2026-12-07T17:10:00+09:00",
+   "linked_from": [
+    "worker-worklist-30.json research_audit rank 77"
+   ]
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.23767",
+   "identity_tokens": [
+    "arXiv:2610.23767",
+    "https://arxiv.org/abs/2610.23767"
+   ],
+   "title": "TileDRAM: Compiler-Controlled Tile-to-DRAM Layouts for 3D DRAM GPGPUs",
+   "reason": "TileDRAMはCUローカル3D DRAMを持つGPGPU向けに、テンソルのタイルをDRAMアドレス空間へどう配置するかをコンパイラ可視の抽象として導入し、ロウバッファ競合を減らすコンパイラ・ランタイム基盤である。対象は汎用GPGPUのメモリ配置であり、LLM推論固有のワークロードや推論システムへの適用は確認できないためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2610.23767",
+   "body_check": "research_fulltext_relevance_review: arXiv HTML全文テキストを取得し、要旨・手法構成・結論を確認して関連性を再判定した",
+   "first_checked_at": "2026-12-07T17:10:00+09:00",
+   "last_checked_at": "2026-12-07T17:10:00+09:00",
+   "linked_from": [
+    "worker-worklist-45.json research_audit rank 77"
+   ]
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.22695",
+   "identity_tokens": [
+    "arXiv:2610.22695",
+    "https://arxiv.org/abs/2610.22695"
+   ],
+   "title": "Chance-Constrained Personalized LLM Routing with Online Preference Learning",
+   "reason": "ユーザ嗜好をオンラインで学習しながら、累積推論コスト最小化と応答品質の信頼性を確率制約付き文脈バンディットとして解く個人化LLMルーティングの理論研究である。モデル選択というサービング隣接の問題を扱うが、実システム実装やサービング指標の実測はなく理論保証が中心のためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2610.22695",
+   "body_check": "research_fulltext_relevance_review: arXiv HTML全文テキストを取得し、要旨・手法構成・結論を確認して関連性を再判定した",
+   "first_checked_at": "2026-12-07T17:10:00+09:00",
+   "last_checked_at": "2026-12-07T17:10:00+09:00",
+   "linked_from": [
+    "worker-worklist-45.json research_audit rank 78"
+   ]
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.18784",
+   "identity_tokens": [
+    "arXiv:2610.18784",
+    "https://arxiv.org/abs/2610.18784"
+   ],
+   "title": "Pack Light, CarryOn: Building Object-Oriented Context for Long-Horizon Agents",
+   "reason": "CarryOnは長期エージェントの継続を対話履歴ではなく再利用可能なタスクオブジェクト（continuation carrier）中心に組織するオブジェクト指向コンテキストランタイムである。文脈構築とプレフィックス再利用に触れるが、主題はエージェントの状態管理であり、LLM推論エンジン側のキャッシュやスケジューリング機構ではないためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2610.18784",
+   "body_check": "research_fulltext_relevance_review: arXiv HTML全文テキストを取得し、要旨・手法構成・結論を確認して関連性を再判定した",
+   "first_checked_at": "2026-12-07T17:10:00+09:00",
+   "last_checked_at": "2026-12-07T17:10:00+09:00",
+   "linked_from": [
+    "worker-worklist-00.json research_audit rank 79"
+   ]
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.16427",
+   "identity_tokens": [
+    "arXiv:2610.16427",
+    "https://arxiv.org/abs/2610.16427"
+   ],
+   "title": "Resample the Answer: Where to Spend Test-Time Compute in Recursive Reasoning",
+   "reason": "Tiny Recursive Modelのテスト時計算について、失敗した軌跡の再開時に答え状態yと推論状態zのどちらを再サンプリングすべきかを制御実験で比較した研究である。テスト時計算の配分という推論隣接の知見だが、対象は再帰推論モデルの潜在状態操作に限られ、推論システムの機構や効率評価の枠組みではないためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2610.16427",
+   "body_check": "research_fulltext_relevance_review: arXiv HTML全文テキストを取得し、要旨・手法構成・結論を確認して関連性を再判定した",
+   "first_checked_at": "2026-12-07T17:10:00+09:00",
+   "last_checked_at": "2026-12-07T17:10:00+09:00",
+   "linked_from": [
+    "worker-worklist-30.json research_audit rank 79"
+   ]
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.14299",
+   "identity_tokens": [
+    "arXiv:2610.14299",
+    "https://arxiv.org/abs/2610.14299"
+   ],
+   "title": "RUBATO: Decoupled Clocks Allow Full-Duplex Models to Think as Fast as They Can",
+   "reason": "RUBATOは全二重音声モデルの思考ストリームが固定復号レートに縛られる問題に対し、ストリームごとにハードウェア適応的な速度で復号できる多ストリーム位置符号化を提案する。復号レートの非同期化は推論過程に触れるが、対象は音声全二重モデル固有のアーキテクチャであり、汎用LLM推論システムへの貢献は限定的なためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2610.14299",
+   "body_check": "research_fulltext_relevance_review: arXiv HTML全文テキストを取得し、要旨・手法構成・結論を確認して関連性を再判定した",
+   "first_checked_at": "2026-12-07T17:10:00+09:00",
+   "last_checked_at": "2026-12-07T17:10:00+09:00",
+   "linked_from": [
+    "worker-worklist-45.json research_audit rank 79"
+   ]
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.11216",
+   "identity_tokens": [
+    "arXiv:2610.11216",
+    "https://arxiv.org/abs/2610.11216"
+   ],
+   "title": "The Lattice of Transition Laws",
+   "reason": "拡散モデルと自己回帰モデルを1つの汚染格子上の経路として統一し、復号スケジュールのコストを並列ステップが捨てる依存関係として定義する理論研究である。復号スケジュールの予測可能性という推論隣接の理論だが、実装や推論システムでの実測はなく、生成モデル理論が中心のためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2610.11216",
+   "body_check": "research_fulltext_relevance_review: arXiv HTML全文テキストを取得し、要旨・手法構成・結論を確認して関連性を再判定した",
+   "first_checked_at": "2026-12-07T17:10:00+09:00",
+   "last_checked_at": "2026-12-07T17:10:00+09:00",
+   "linked_from": [
+    "worker-worklist-00.json research_audit rank 80"
+   ]
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.20642",
+   "identity_tokens": [
+    "arXiv:2610.20642",
+    "https://arxiv.org/abs/2610.20642"
+   ],
+   "title": "CoTS: Competitive Token Selection for Latent Reasoning in Large Language Models",
+   "reason": "CoTSは潜在推論において離散トークンへのコミットと軟らかい潜在状態の保持をステップごとに競争的に選ぶ学習不要の枠組みである。復号過程への介入ではあるが、狙いは推論品質の改善であり、計算量削減や推論システムの効率機構としての評価は限定的なためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2610.20642",
+   "body_check": "research_fulltext_relevance_review: arXiv HTML全文テキストを取得し、要旨・手法構成・結論を確認して関連性を再判定した",
+   "first_checked_at": "2026-12-07T17:10:00+09:00",
+   "last_checked_at": "2026-12-07T17:10:00+09:00",
+   "linked_from": [
+    "worker-worklist-30.json research_audit rank 80"
+   ]
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.09476",
+   "identity_tokens": [
+    "arXiv:2610.09476",
+    "https://arxiv.org/abs/2610.09476"
+   ],
+   "title": "CHASE: Channel-Aligned Structure Exploitation for Geometry-Aware Model Engineering",
+   "reason": "CHASEはスペクトル集中やチャネル整列といった学習済みネットワークの幾何構造（GSA）を、ファインチューニング・枝刈り補償・モデルマージ・KV表現共有（CAGA/SAKV）など6用途へ使うモデル工学の研究群である。KV共有を含むものの全体は学習・モデル改変手法の集合であり、推論システムへの直接貢献は一部に限られるためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2610.09476",
+   "body_check": "research_fulltext_relevance_review: arXiv HTML全文テキストを取得し、要旨・手法構成・結論を確認して関連性を再判定した",
+   "first_checked_at": "2026-12-07T17:10:00+09:00",
+   "last_checked_at": "2026-12-07T17:10:00+09:00",
+   "linked_from": [
+    "worker-worklist-45.json research_audit rank 80"
+   ]
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.05940",
+   "identity_tokens": [
+    "arXiv:2610.05940",
+    "https://arxiv.org/abs/2610.05940"
+   ],
+   "title": "ReMem: Streaming Video Understanding With Long Context Retention",
+   "reason": "ReMemはストリーミング動画理解で入力が長くなるほど長期文脈が失われる問題に対し、メモリを二つの観点から使う学習不要の適応手法でVLMをオンライン処理へ転用する研究である。トークン圧縮やメモリ保持は推論効率に触れるが、主題は動画理解の文脈保持能力であり、推論システムの機構ではないためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2610.05940",
+   "body_check": "research_fulltext_relevance_review: arXiv HTML全文テキストを取得し、要旨・手法構成・結論を確認して関連性を再判定した",
+   "first_checked_at": "2026-12-07T17:10:00+09:00",
+   "last_checked_at": "2026-12-07T17:10:00+09:00",
+   "linked_from": [
+    "worker-worklist-00.json research_audit rank 81"
+   ]
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.07327",
+   "identity_tokens": [
+    "arXiv:2610.07327",
+    "https://arxiv.org/abs/2610.07327"
+   ],
+   "title": "SharedKV-BT: Node-Local Typed Decisions for Behavior-Tree Agents",
+   "reason": "SharedKV-BTは行動木エージェントの各ノードの型付き決定を、共有プレフィックスのKVを再利用して並列にスコアリングし自己回帰生成より2.36〜4.15倍速く決定する手法である。共有KVの再利用は推論機構に触れるが、適用先はロボット操作・移動ナビゲーション・コンピュータ操作のエージェント決定であり、LLMサービング一般の機構ではないためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2610.07327",
+   "body_check": "research_fulltext_relevance_review: arXiv HTML全文テキストを取得し、要旨・手法構成・結論を確認して関連性を再判定した",
+   "first_checked_at": "2026-12-07T17:10:00+09:00",
+   "last_checked_at": "2026-12-07T17:10:00+09:00",
+   "linked_from": [
+    "worker-worklist-30.json research_audit rank 81"
+   ]
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.01140",
+   "identity_tokens": [
+    "arXiv:2610.01140",
+    "https://arxiv.org/abs/2610.01140"
+   ],
+   "title": "ReSolve: Reusing Candidate Reasoning through Selective Generative Moderation",
+   "reason": "ReSolveは複数候補の推論過程を再利用し、候補が割れた場合にだけ生成的モデレーションを呼ぶ学習不要のテスト時推論手順で、数学問題での正解数を多数決より改善する。推論時計算の再利用ではあるが、対象は推論品質の改善手順であり、システム効率や資源削減の機構・評価は限定的なためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2610.01140",
+   "body_check": "research_fulltext_relevance_review: arXiv HTML全文テキストを取得し、要旨・手法構成・結論を確認して関連性を再判定した",
+   "first_checked_at": "2026-12-07T17:10:00+09:00",
+   "last_checked_at": "2026-12-07T17:10:00+09:00",
+   "linked_from": [
+    "worker-worklist-45.json research_audit rank 81"
+   ]
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2609.38931",
+   "identity_tokens": [
+    "arXiv:2609.38931",
+    "https://arxiv.org/abs/2609.38931"
+   ],
+   "title": "Adaptive Self-Consistency: From Black-Box Sampling to Distribution-Valued Feedback",
+   "reason": "自己整合性において各軌跡の最終答え分布（log確率）が見えるgrey-box設定を定式化し、分布値観測による逐次モード同定で必要なサンプル数を止めどきまで含めて理論的に特徴付ける研究である。サンプリング早期停止は推論コスト削減に接続するが、中心は統計的同定の理論であり実装システムの評価は限定的なためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2609.38931",
+   "body_check": "research_fulltext_relevance_review: arXiv HTML全文テキストを取得し、要旨・手法構成・結論を確認して関連性を再判定した",
+   "first_checked_at": "2026-12-07T17:10:00+09:00",
+   "last_checked_at": "2026-12-07T17:10:00+09:00",
+   "linked_from": [
+    "worker-worklist-30.json research_audit rank 83"
+   ]
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2609.37012",
+   "identity_tokens": [
+    "arXiv:2609.37012",
+    "https://arxiv.org/abs/2609.37012"
+   ],
+   "title": "CADOC: Cache-Aware Dynamic Object Context for Long-Horizon Agents",
+   "reason": "CADOCは長期エージェントで構造化オブジェクトをコンパクトなCardへ置換しつつ原文をオンデマンド取得可能に保ち、置換のバッチ化をプレフィックスキャッシュ再構築コストとのEOQ的トレードオフで決めるオンラインアルゴリズムである。キャッシュ再利用を意識する点は推論隣接だが、主題はエージェント文脈管理であり推論エンジン側の機構ではないためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2609.37012",
+   "body_check": "research_fulltext_relevance_review: arXiv HTML全文テキストを取得し、要旨・手法構成・結論を確認して関連性を再判定した",
+   "first_checked_at": "2026-12-07T17:10:00+09:00",
+   "last_checked_at": "2026-12-07T17:10:00+09:00",
+   "linked_from": [
+    "worker-worklist-45.json research_audit rank 83"
+   ]
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2609.37743",
+   "identity_tokens": [
+    "arXiv:2609.37743",
+    "https://arxiv.org/abs/2609.37743"
+   ],
+   "title": "ContextRender: From Execution Dependencies to Agent Context",
+   "reason": "ContextRenderはツール結果の後段再利用を実行依存グラフ（Tool-Flow Analysis）で追跡し、観測再利用・新しさ・意味的関連で固定予算内に文脈を選ぶエージェント文脈管理である。文脈削減はトークンコストに効くが、主題はエージェントの履歴選択であり、LLM推論システムのキャッシュやスケジューリング機構ではないためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2609.37743",
+   "body_check": "research_fulltext_relevance_review: arXiv HTML全文テキストを取得し、要旨・手法構成・結論を確認して関連性を再判定した",
+   "first_checked_at": "2026-12-07T17:10:00+09:00",
+   "last_checked_at": "2026-12-07T17:10:00+09:00",
+   "linked_from": [
+    "worker-worklist-00.json research_audit rank 84"
+   ]
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2609.37772",
+   "identity_tokens": [
+    "arXiv:2609.37772",
+    "https://arxiv.org/abs/2609.37772"
+   ],
+   "title": "Urgent Actions Go First: Urgency-Aware Denoising for Real-Time VLA Control",
+   "reason": "Urgency-Aware Denoisingはflow-matching型VLAでアクションチャンク内の実行緊急度が異なることを使い、緊急アクションを少ないデノイジング段で先に解放し残りを物理実行と重ねて refine する推論時枠組みである。推論遅延の削減機構だが対象はロボット制御VLAに限定され、LLM推論システム一般への貢献ではないためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2609.37772",
+   "body_check": "research_fulltext_relevance_review: arXiv HTML全文テキストを取得し、要旨・手法構成・結論を確認して関連性を再判定した",
+   "first_checked_at": "2026-12-07T17:10:00+09:00",
+   "last_checked_at": "2026-12-07T17:10:00+09:00",
+   "linked_from": [
+    "worker-worklist-30.json research_audit rank 84"
+   ]
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2609.34590",
+   "identity_tokens": [
+    "arXiv:2609.34590",
+    "https://arxiv.org/abs/2609.34590"
+   ],
+   "title": "The Model Knows When to Stop: Training-Free Early Stopping for Long-Context Reading",
+   "reason": "Answer-Convergence Stoppingは長文をチャンク単位に読む際、各チャンク後に凍結モデルの現在の答え状態をプローブし、確信度と安定性が満たされれば学習不要で読み止める規則である。読み込み計算の早期停止は推論効率に直接触れるが、対象は長文読解の停止判定に限られ、サービングやメモリ機構への展開はないためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2609.34590",
+   "body_check": "research_fulltext_relevance_review: arXiv HTML全文テキストを取得し、要旨・手法構成・結論を確認して関連性を再判定した",
+   "first_checked_at": "2026-12-07T17:10:00+09:00",
+   "last_checked_at": "2026-12-07T17:10:00+09:00",
+   "linked_from": [
+    "worker-worklist-30.json research_audit rank 85"
+   ]
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2609.34942",
+   "identity_tokens": [
+    "arXiv:2609.34942",
+    "https://arxiv.org/abs/2609.34942"
+   ],
+   "title": "Resolution as a First-Class Decision: Task-Conditioned Routing for Efficient Multimodal Large Language Models",
+   "reason": "Task-Conditioned Resolution RoutingはMLLMで入力解像度を静的ハイパーパラメータとせず、軽量なクロスモーダルルータがクエリごとに最小十分な圧縮レベルを予測する研究である。視覚トークン削減という推論効率の入口を扱うが、中心はルータ学習と50万件データセット構築であり、推論システムとしての実行機構の評価は限定的なためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2609.34942",
+   "body_check": "research_fulltext_relevance_review: arXiv HTML全文テキストを取得し、要旨・手法構成・結論を確認して関連性を再判定した",
+   "first_checked_at": "2026-12-07T17:10:00+09:00",
+   "last_checked_at": "2026-12-07T17:10:00+09:00",
+   "linked_from": [
+    "worker-worklist-45.json research_audit rank 85"
+   ]
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2609.30784",
+   "identity_tokens": [
+    "arXiv:2609.30784",
+    "https://arxiv.org/abs/2609.30784"
+   ],
+   "title": "Symbiotic Architecture for Post-Hoc Audio Extension of Frozen Language Models",
+   "reason": "凍結LLMの重みを更新せず、インジェクタが音声条件ベクトルをKVキャッシュへ直接書き込むことで音声理解を持たせる共生アーキテクチャである。KVキャッシュへの注入という機構は推論基盤に触れるが、目的はモダリティ拡張という能力付与であり、効率化は注入コストの副次的な主張に留まるためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2609.30784",
+   "body_check": "research_fulltext_relevance_review: arXiv HTML全文テキストを取得し、要旨・手法構成・結論を確認して関連性を再判定した",
+   "first_checked_at": "2026-12-07T17:10:00+09:00",
+   "last_checked_at": "2026-12-07T17:10:00+09:00",
+   "linked_from": [
+    "worker-worklist-00.json research_audit rank 87"
+   ]
+  }
+ ]
+}
