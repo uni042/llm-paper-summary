@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-12-07 07:52:19 JST**
+> 自動生成: **2026-12-07 09:44:37 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -13,8 +13,8 @@
 |---|---:|
 | 収録候補論文数 | **2276** |
 | 未claim Research job | **2276** |
-| 直近24hのResearch処理完了 | **37** |
-| 最終Research処理完了 | **12-07 07:50:00 JST** |
+| 直近24hのResearch処理完了 | **47** |
+| 最終Research処理完了 | **12-07 09:25:00 JST** |
 | 最終Discovery探索完了 | **12-07 07:38:37 JST** |
 | 整合性異常 | **0** |
 
@@ -116,7 +116,7 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **12-06 13:23:02 JST（18時間29分前）** |
+| 最終maintenance完了 | **12-06 13:23:02 JST（20時間21分前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |
@@ -136,16 +136,16 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | 指標 | 現在値 |
 |---|---:|
-| 直近6hのResearch完了 | **24** |
-| 直近6hのDiscovery run | **15** |
-| 直近6hのDiscovery本文確認・分類 | **69** |
-| 最終Research完了 | **12-07 07:50:00 JST** |
+| 直近6hのResearch完了 | **17** |
+| 直近6hのDiscovery run | **12** |
+| 直近6hのDiscovery本文確認・分類 | **12** |
+| 最終Research完了 | **12-07 09:25:00 JST** |
 | 最終Discovery完了 | **12-07 07:38:37 JST** |
 
 ### 最新Library-first run
 
-- Research: **12-07 07:50:00 JST** / worker — / run muse-20261207-rC1 / 成果 **4件**
-  - evidence: .survey/import-inbox/results/research/2026-2612.05672-beyond-the-drafting-boundary-bi-grained-self-speculative-decoding-via-verifier-aligned-draft-subnets.json
+- Research: **12-07 09:25:00 JST** / worker — / run muse-20261207-rB1 / 成果 **7件**
+  - evidence: .survey/import-inbox/results/research/0000-4a2ffc89c4cb-sada-bridging-in-context-learning-and-fine-tuning-via-state-aligned-distillation-adapters.json
 - Discovery: **12-07 07:38:37 JST** / worker muse / run muse-20261207-rC1
   - 本文確認・分類 **1件** / accept **0件** / unrelated+borderline **1件**
   - evidence: .survey/import-inbox/results/discovery/discovery-20261207-0826-muse-rC1-borderline-prism.json
