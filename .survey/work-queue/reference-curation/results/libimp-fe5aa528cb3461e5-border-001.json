@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-fe5aa528cb3461e5-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2602.12641",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2602.12641",
+    "identity_tokens": [
+      "arXiv:2602.12641"
+    ],
+    "reason": "一次全文を読解した結果、本論文の主貢献はMLLMビデオアシスタント向けリアルタイム通信（RTC）の転送制御であり、提案はMLLMの精度飽和を利用してビットレートを先回りで抑えるReCapABRと、応答に重要な領域へビットレートを配分するZeCoStream、劣化動画理解ベンチマークDeViBenchからなる。実ネットワークトレース上のプロトタイプで精度15.12%改善・遅延135.31ms削減を示すが、これは映像配送と符号化の最適化であり、MLLM自体のサービング・デコード・メモリといった推論システム機構は変更も評価もされていない。本サーベイの中心であるLLM推論システムへの直接の技術的貢献はネットワーク層に留まるため、Research化せずborderlineとして記録する。",
+    "first_checked_at": "2026-12-07T12:37:46+00:00",
+    "last_checked_at": "2026-12-07T12:37:46+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Artic: AI-oriented Real-time Communication for MLLM Video Assistant"
+  },
+  "processed_at": "2026-12-07T12:37:46+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-fe5aa528cb34",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

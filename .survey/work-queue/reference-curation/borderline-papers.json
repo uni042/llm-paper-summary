@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-07T08:20:59+00:00",
-  "record_count": 13136,
+  "updated_at": "2026-12-07T12:37:46+00:00",
+  "record_count": 13143,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -213103,6 +213103,97 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Characterizing KV-Cache Performance in Large Language Model Inference: Context Length, Attention Architecture, and GPU Memory Residency"
+    },
+    "arXiv:2602.13804": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.13804",
+      "identity_tokens": [
+        "arXiv:2602.13804"
+      ],
+      "reason": "arXivの現行版（v2、2026-11-09改訂）は著者自身により取り下げられている。取り下げ理由は、主定理Theorem 1の証明がAppendix A.5のLemma 3の誤った主張に依存しているというもので、論文の中核である指数的保証の正しさが著者自身によって否定されている。現行版のHTML・PDFは取得できず（404）、残るv1 PDFは取り下げで失効した版のため、これを根拠にResearchを作成することはできない。よってborderlineとして記録し、再試行は著者が修正版を再投稿する等の新しい証拠がある場合のみとする。",
+      "first_checked_at": "2026-12-07T12:37:43+00:00",
+      "last_checked_at": "2026-12-07T12:37:43+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Attention in Constant Time: Vashista Sparse Attention for Long-Context Decoding with Exponential Guarantees"
+    },
+    "arXiv:2601.02144": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.02144",
+      "identity_tokens": [
+        "arXiv:2601.02144"
+      ],
+      "reason": "一次全文を読解した結果、本論文はMoEのルーティングを対象とするが、貢献は推論効率ではなく分布シフト下でのエキスパート割当ての精度改善である。参照集合へオフラインで局所最適な割当てを蓄え、推論時にトークンごとにkNN検索して凍結ルータと類似度ベースで混合するkNN-MoEは、OLMoE・GPT-OSS・Qwen3でゼロショット比の精度改善を示す一方、トークンごとの近傍検索という推論時オーバーヘッドを追加し、遅延は参照集合サイズとともに増えることが論文自身のTable 8で示されている。スループット・遅延・メモリのいずれでも推論システムとしての改善はなく、評価はQAベンチマークの精度のみであるため、Research化せずborderlineとして記録する。",
+      "first_checked_at": "2026-12-07T12:37:44+00:00",
+      "last_checked_at": "2026-12-07T12:37:44+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Routing by Analogy: kNN-Augmented Expert Assignment for Mixture-of-Experts"
+    },
+    "DOI:10.1145/3748173.3779572": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3748173.3779572",
+      "identity_tokens": [
+        "DOI:10.1145/3748173.3779572"
+      ],
+      "reason": "主題はFPGA向けFlashAttentionカーネルの細粒度パイプライン化であり対象範囲内だが、一次全文を取得できなかった。OpenAlexではhybrid OA（CC-BY）扱いだがbest_oa_locationはDOIランディングのみでPDF URLはなく、Semantic ScholarのopenAccessPdfもDOI自体を指すだけで実ファイルではなく、出版社ACM Digital Libraryは取得が403で拒否され、著者リポジトリ版やarXiv版もウェブ検索で見つからなかった。全文なしでは品質ゲートを満たすResearchを書けないため、試した経路を明記してborderlineとして記録し、再試行は新しいOA証拠がある場合のみとする。",
+      "first_checked_at": "2026-12-07T12:37:44+00:00",
+      "last_checked_at": "2026-12-07T12:37:44+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "FARE: A Fine-grained Pipelined Reconfigurable FlashAttention Kernel"
+    },
+    "arXiv:2601.01298": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.01298",
+      "identity_tokens": [
+        "arXiv:2601.01298"
+      ],
+      "reason": "一次全文を読解した結果、本論文は単一モデルインスタンスの重み共有と、KVキャッシュからランドマークだけを残すTopological Synapseで多数のエージェントを同時実行する枠組みを提案するが、推論システムとしての実証が極めて薄い。重み共有は通常の単一インスタンス共有と同等であり、実測はQwen2.5-0.5B-Instructでのエージェント数対VRAM（100エージェントで2.2GB）のみで、ランドマーク圧縮による回答品質の評価はなく、スループットや遅延は「緩やかに劣化する」と述べるだけで数値がない。タイトルの100万エージェントに対しても実測は100、理論容量でも400程度に留まる。機構の新規部分（Validation Gate、Referential Injection）も定量評価されておらず、LLM推論システムへの検証済みの技術的貢献とは言えないため、Research化せずborderlineとして記録する。",
+      "first_checked_at": "2026-12-07T12:37:45+00:00",
+      "last_checked_at": "2026-12-07T12:37:45+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Warp-Cortex: An Asynchronous, Memory-Efficient Architecture for Million-Agent Cognitive Scaling on Consumer Hardware"
+    },
+    "DOI:10.1109/ccwc67433.2026.11393741": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ccwc67433.2026.11393741",
+      "identity_tokens": [
+        "DOI:10.1109/ccwc67433.2026.11393741"
+      ],
+      "reason": "主題はマルチモーダル視覚言語モデルの推論向け多層キャッシュであり対象範囲内だが、一次全文を取得できなかった。OpenAlexではclosed accessでbest_oa_locationはなく、Semantic ScholarでもisOpenAccess false・openAccessPdfは空であり、出版社IEEEの本文は購読側で、ウェブ検索で見つかるのは要旨を転載した二次ミラーと学会プログラムのみで著者リポジトリ版は見つからなかった。全文なしでは品質ゲートを満たすResearchを書けないため、試した経路を明記してborderlineとして記録し、再試行は新しいOA証拠がある場合のみとする。",
+      "first_checked_at": "2026-12-07T12:37:45+00:00",
+      "last_checked_at": "2026-12-07T12:37:45+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Attention-Aware Multi-Level Caching for Efficient Multimodal Vision-Language Inference"
+    },
+    "DOI:10.1109/lca.2026.3678312": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/lca.2026.3678312",
+      "identity_tokens": [
+        "DOI:10.1109/lca.2026.3678312"
+      ],
+      "reason": "主題はシストリックアレイ上のFlashAttention実行のデータフロー戦略であり対象範囲内だが、一次全文を取得できなかった。OpenAlexではclosed accessでbest_oa_locationはなく、Semantic ScholarでもopenAccessPdfは空であり、出版社IEEE Computer Architecture Lettersの本文は購読側で、ウェブ検索で確認できたのはdblpの掲載一覧のみで著者リポジトリ版やプレプリントは見つからなかった。全文なしでは品質ゲートを満たすResearchを書けないため、試した経路を明記してborderlineとして記録し、再試行は新しいOA証拠がある場合のみとする。",
+      "first_checked_at": "2026-12-07T12:37:46+00:00",
+      "last_checked_at": "2026-12-07T12:37:46+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "FlowFlash: An Efficient Dataflow Strategy for FlashAttention Execution on Systolic Arrays"
+    },
+    "arXiv:2602.12641": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.12641",
+      "identity_tokens": [
+        "arXiv:2602.12641"
+      ],
+      "reason": "一次全文を読解した結果、本論文の主貢献はMLLMビデオアシスタント向けリアルタイム通信（RTC）の転送制御であり、提案はMLLMの精度飽和を利用してビットレートを先回りで抑えるReCapABRと、応答に重要な領域へビットレートを配分するZeCoStream、劣化動画理解ベンチマークDeViBenchからなる。実ネットワークトレース上のプロトタイプで精度15.12%改善・遅延135.31ms削減を示すが、これは映像配送と符号化の最適化であり、MLLM自体のサービング・デコード・メモリといった推論システム機構は変更も評価もされていない。本サーベイの中心であるLLM推論システムへの直接の技術的貢献はネットワーク層に留まるため、Research化せずborderlineとして記録する。",
+      "first_checked_at": "2026-12-07T12:37:46+00:00",
+      "last_checked_at": "2026-12-07T12:37:46+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Artic: AI-oriented Real-time Communication for MLLM Video Assistant"
     }
   }
 }

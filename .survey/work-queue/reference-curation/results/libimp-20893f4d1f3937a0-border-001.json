@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-20893f4d1f3937a0-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2602.13804",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2602.13804",
+    "identity_tokens": [
+      "arXiv:2602.13804"
+    ],
+    "reason": "arXivの現行版（v2、2026-11-09改訂）は著者自身により取り下げられている。取り下げ理由は、主定理Theorem 1の証明がAppendix A.5のLemma 3の誤った主張に依存しているというもので、論文の中核である指数的保証の正しさが著者自身によって否定されている。現行版のHTML・PDFは取得できず（404）、残るv1 PDFは取り下げで失効した版のため、これを根拠にResearchを作成することはできない。よってborderlineとして記録し、再試行は著者が修正版を再投稿する等の新しい証拠がある場合のみとする。",
+    "first_checked_at": "2026-12-07T12:37:43+00:00",
+    "last_checked_at": "2026-12-07T12:37:43+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Attention in Constant Time: Vashista Sparse Attention for Long-Context Decoding with Exponential Guarantees"
+  },
+  "processed_at": "2026-12-07T12:37:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-20893f4d1f39",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

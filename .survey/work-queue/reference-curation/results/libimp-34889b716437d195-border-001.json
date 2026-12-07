@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-34889b716437d195-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2601.02144",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2601.02144",
+    "identity_tokens": [
+      "arXiv:2601.02144"
+    ],
+    "reason": "一次全文を読解した結果、本論文はMoEのルーティングを対象とするが、貢献は推論効率ではなく分布シフト下でのエキスパート割当ての精度改善である。参照集合へオフラインで局所最適な割当てを蓄え、推論時にトークンごとにkNN検索して凍結ルータと類似度ベースで混合するkNN-MoEは、OLMoE・GPT-OSS・Qwen3でゼロショット比の精度改善を示す一方、トークンごとの近傍検索という推論時オーバーヘッドを追加し、遅延は参照集合サイズとともに増えることが論文自身のTable 8で示されている。スループット・遅延・メモリのいずれでも推論システムとしての改善はなく、評価はQAベンチマークの精度のみであるため、Research化せずborderlineとして記録する。",
+    "first_checked_at": "2026-12-07T12:37:44+00:00",
+    "last_checked_at": "2026-12-07T12:37:44+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Routing by Analogy: kNN-Augmented Expert Assignment for Mixture-of-Experts"
+  },
+  "processed_at": "2026-12-07T12:37:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-34889b716437",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

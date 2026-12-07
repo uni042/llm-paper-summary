@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-41f5f21dc6c2cd00-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1145/3748173.3779572",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1145/3748173.3779572",
+    "identity_tokens": [
+      "DOI:10.1145/3748173.3779572"
+    ],
+    "reason": "主題はFPGA向けFlashAttentionカーネルの細粒度パイプライン化であり対象範囲内だが、一次全文を取得できなかった。OpenAlexではhybrid OA（CC-BY）扱いだがbest_oa_locationはDOIランディングのみでPDF URLはなく、Semantic ScholarのopenAccessPdfもDOI自体を指すだけで実ファイルではなく、出版社ACM Digital Libraryは取得が403で拒否され、著者リポジトリ版やarXiv版もウェブ検索で見つからなかった。全文なしでは品質ゲートを満たすResearchを書けないため、試した経路を明記してborderlineとして記録し、再試行は新しいOA証拠がある場合のみとする。",
+    "first_checked_at": "2026-12-07T12:37:44+00:00",
+    "last_checked_at": "2026-12-07T12:37:44+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "FARE: A Fine-grained Pipelined Reconfigurable FlashAttention Kernel"
+  },
+  "processed_at": "2026-12-07T12:37:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-41f5f21dc6c2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

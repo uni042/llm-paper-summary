@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a82c5aac53f4bd6c-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/ccwc67433.2026.11393741",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/ccwc67433.2026.11393741",
+    "identity_tokens": [
+      "DOI:10.1109/ccwc67433.2026.11393741"
+    ],
+    "reason": "主題はマルチモーダル視覚言語モデルの推論向け多層キャッシュであり対象範囲内だが、一次全文を取得できなかった。OpenAlexではclosed accessでbest_oa_locationはなく、Semantic ScholarでもisOpenAccess false・openAccessPdfは空であり、出版社IEEEの本文は購読側で、ウェブ検索で見つかるのは要旨を転載した二次ミラーと学会プログラムのみで著者リポジトリ版は見つからなかった。全文なしでは品質ゲートを満たすResearchを書けないため、試した経路を明記してborderlineとして記録し、再試行は新しいOA証拠がある場合のみとする。",
+    "first_checked_at": "2026-12-07T12:37:45+00:00",
+    "last_checked_at": "2026-12-07T12:37:45+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Attention-Aware Multi-Level Caching for Efficient Multimodal Vision-Language Inference"
+  },
+  "processed_at": "2026-12-07T12:37:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a82c5aac53f4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
