@@ -1,5 +1,5 @@
 ---
-canonical_id: "SemanticScholar:de036947d8cfc1b6164d55b2470fd8020f086c4c"
+canonical_id: SemanticScholar:de036947d8cfc1b6164d55b2470fd8020f086c4c
 arxiv_id: null
 doi: null
 openreview_id: null
@@ -9,48 +9,74 @@ arxiv_categories:
 last_audited: null
 audit_version: 0
 quality_self_review_passed: true
-quality_self_review_version: "2026-10-07-v1"
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 6626
 quality_method_chars: 2757
 quality_evaluation_chars: 852
 quality_limitation_chars: 383
-storage_targets: ["papers/inference/99-other-inference-systems"]
-bottlenecks: ["SLO制約下でGPUの並列実行資源が遊ぶ低利用率", "粗い時間共有によるモデル間の待ち", "空間分割時の干渉による遅延予測のずれ"]
-hardware_details: "推論サーバ2台、各NVIDIA RTX 2080 Ti 2基（11GB GDDR6、帯域616GB/秒）、Xeon E5-2630 v4 20コア、DRAM 192GB、サーバ間10Gbps、CUDA 10.2、PyTorch 1.10"
-quality_effect: "無損失（モデルの計算内容は変えず、GPU資源の配分とスケジューリングのみを変更）"
-evidence_locations: ["abstract", "Figure 1", "Figure 4", "Figure 5", "Figure 6", "Figure 7", "Figure 10", "Figure 13", "Figure 14", "Figure 15", "Figure 16", "Table 2", "Table 3"]
+storage_targets:
+- papers/inference/99-other-inference-systems
+bottlenecks:
+- SLO制約下でGPUの並列実行資源が遊ぶ低利用率
+- 粗い時間共有によるモデル間の待ち
+- 空間分割時の干渉による遅延予測のずれ
+hardware_details: 推論サーバ2台、各NVIDIA RTX 2080 Ti 2基（11GB GDDR6、帯域616GB/秒）、Xeon E5-2630 v4 20コア、DRAM 192GB、サーバ間10Gbps、CUDA 10.2、PyTorch 1.10
+quality_effect: 無損失（モデルの計算内容は変えず、GPU資源の配分とスケジューリングのみを変更）
+evidence_locations:
+- abstract
+- Figure 1
+- Figure 4
+- Figure 5
+- Figure 6
+- Figure 7
+- Figure 10
+- Figure 13
+- Figure 14
+- Figure 15
+- Figure 16
+- Table 2
+- Table 3
 references: []
 references_checked_at: 2026-12-07
 references_source: primary-reference-section
 references_total: 48
-title: "Serving Heterogeneous Machine Learning Models on Multi-GPU Servers with Spatio-Temporal Sharing"
-summary: "複数の機械学習モデルを複数GPUでオンライン推論サービングする際、各リクエストのサービス品質目標（SLO、応答遅延の上限）を守ろうとすると、バッチを大きくできずGPUの膨大な並列実行資源が遊んでしまう。本論文は、GPUの計算資源を割合で切り分ける空間分割（NVIDIA MPS）を時間共有と組み合わせ、物理GPUから仮想GPU「gpulet」を作る抽象化と、その上でバッチサイズ・時間共有・空間共有の3次元を貪欲に探索する弾性分割スケジューラを提案する。同一GPUへ複数モデルを同時実行する際の干渉は、L2キャッシュ利用率とDRAM帯域利用率から遅延増加を予測する線形回帰モデルでスケジューリングへ織り込む。代表結果として、RTX 2080 Tiを4基使う実機評価で、SLOを満たす最大スループットが時間共有スケジューラ（NexusのSBP）比で平均61.7%向上し、ゲーム解析シナリオでは毎秒690リクエストから毎秒1,650リクエストへ増えて、同一性能に必要なGPUコスト換算で58.2%の節約に相当した。"
-list_summary: "GPUの空間分割（MPS）で仮想GPU「gpulet」を作り、バッチサイズ・時間共有・空間共有の3次元を、L2とDRAM帯域から予測する干渉モデル付きで探索するマルチモデル推論スケジューラ。SLOを守りながら従来の時間共有方式より平均61.7%高いスループットを実機で達成した。"
+title: Serving Heterogeneous Machine Learning Models on Multi-GPU Servers with Spatio-Temporal Sharing
+summary: 複数の機械学習モデルを複数GPUでオンライン推論サービングする際、各リクエストのサービス品質目標（SLO、応答遅延の上限）を守ろうとすると、バッチを大きくできずGPUの膨大な並列実行資源が遊んでしまう。本論文は、GPUの計算資源を割合で切り分ける空間分割（NVIDIA MPS）を時間共有と組み合わせ、物理GPUから仮想GPU「gpulet」を作る抽象化と、その上でバッチサイズ・時間共有・空間共有の3次元を貪欲に探索する弾性分割スケジューラを提案する。同一GPUへ複数モデルを同時実行する際の干渉は、L2キャッシュ利用率とDRAM帯域利用率から遅延増加を予測する線形回帰モデルでスケジューリングへ織り込む。代表結果として、RTX 2080 Tiを4基使う実機評価で、SLOを満たす最大スループットが時間共有スケジューラ（NexusのSBP）比で平均61.7%向上し、ゲーム解析シナリオでは毎秒690リクエストから毎秒1,650リクエストへ増えて、同一性能に必要なGPUコスト換算で58.2%の節約に相当した。
+list_summary: GPUの空間分割（MPS）で仮想GPU「gpulet」を作り、バッチサイズ・時間共有・空間共有の3次元を、L2とDRAM帯域から予測する干渉モデル付きで探索するマルチモデル推論スケジューラ。SLOを守りながら従来の時間共有方式より平均61.7%高いスループットを実機で達成した。
 authors:
-  - "Seungbeom Choi"
-  - "Sunho Lee"
-  - "Yeonjae Kim"
-  - "Jongse Park"
-  - "Youngjin Kwon"
-  - "Jaehyuk Huh"
-authors_affiliations: "School of Computing, KAIST"
+- Seungbeom Choi
+- Sunho Lee
+- Yeonjae Kim
+- Jongse Park
+- Youngjin Kwon
+- Jaehyuk Huh
+authors_affiliations: School of Computing, KAIST
 published: 2022-07-11
-publication: "USENIX Annual Technical Conference 2022 (USENIX ATC '22)"
-publication_type: "conference"
-publication_status: "Published"
-lineage: "papers/inference/99-other-inference-systems"
-topics: ["推論サービング", "GPUスケジューリング", "空間分割", "MPS", "SLO", "マルチモデル"]
-importance: "GPU空間分割を推論サービングの資源抽象化（gpulet）として定式化し、干渉予測まで含めて実機で検証した初期の代表研究。後のMIG／MPS併用サービングやGPU共有スケジューリングの基礎に位置する。"
-hardware_evaluation: "実機評価。RTX 2080 Ti搭載サーバ2台（計4GPU）、拡張性評価ではコンテナで8GPU相当まで拡張。"
-source: "USENIX ATC '22 proceedings (open access PDF)"
-sources: ["https://www.usenix.org/system/files/atc22-choi-seungbeom.pdf", "https://www.usenix.org/conference/atc22/presentation/choi-seungbeom"]
-code: "https://github.com/casys-kaist/glet"
-implementation: "PyTorch 1.10ベースのプロトタイプ。フロントエンドサーバがスケジューリングを決め、バックエンドサーバがMPSでGPUを分割して実行する。分割はプロキシプロセスの生成で実現し、再編成周期は20秒。アーティファクトはZenodo（DOI: 10.5281/zenodo.6544909）にも公開。"
+publication: USENIX Annual Technical Conference 2022 (USENIX ATC '22)
+publication_type: conference
+publication_status: Published
+lineage: papers/inference/99-other-inference-systems
+topics:
+- 推論サービング
+- GPUスケジューリング
+- 空間分割
+- MPS
+- SLO
+- マルチモデル
+importance: GPU空間分割を推論サービングの資源抽象化（gpulet）として定式化し、干渉予測まで含めて実機で検証した初期の代表研究。後のMIG／MPS併用サービングやGPU共有スケジューリングの基礎に位置する。
+hardware_evaluation: 実機評価。RTX 2080 Ti搭載サーバ2台（計4GPU）、拡張性評価ではコンテナで8GPU相当まで拡張。
+source: USENIX ATC '22 proceedings (open access PDF)
+sources:
+- https://www.usenix.org/system/files/atc22-choi-seungbeom.pdf
+- https://www.usenix.org/conference/atc22/presentation/choi-seungbeom
+code: https://github.com/casys-kaist/glet
+implementation: 'PyTorch 1.10ベースのプロトタイプ。フロントエンドサーバがスケジューリングを決め、バックエンドサーバがMPSでGPUを分割して実行する。分割はプロキシプロセスの生成で実現し、再編成周期は20秒。アーティファクトはZenodo（DOI: 10.5281/zenodo.6544909）にも公開。'
 last_checked: 2026-12-07
 worker_id: muse
 worker_run_key: muse-20261207-rA1
-worker_completed_at: "2026-12-07T07:27:00+09:00"
+worker_completed_at: '2026-12-07T07:27:00+09:00'
 reference_main_sha: 2f22b8d93b63ce9ba7e24659a8d327e2e2ab9eac
+implementation_status: official-code-available
 ---
 
 # Serving Heterogeneous Machine Learning Models on Multi-GPU Servers with Spatio-Temporal Sharing
