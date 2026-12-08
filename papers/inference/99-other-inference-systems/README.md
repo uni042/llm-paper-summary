@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（1040本）
+## 自動生成の論文一覧（1042本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -2900,6 +2900,10 @@
   実装：[✓](https://anonymous.4open.science/r/AutoPrune) ・ リポジトリ内被引用：0  
   LLM自身にグラフ駆動の思考連鎖で枝刈り式を発見させ、重み分布の歪度で層ごとの削り方を変える配分と組み合わせることで、60パーセント枝刈りでもLLaMA-1 13BのパープレキシティをWandaの8.56から7.63へ改善した自動枝刈り設計。
 
+- **2025-11 · [AdaptMerge: Inference Time Adaptive Visual and Language-Guided Token Merging for Efficient Large Multimodal Models](2025-728f9e4d4229-adaptmerge-inference-time-adaptive-visual-and-language-guided-token-merg.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  視覚エンコーダ内では特徴の多様性、言語モデル入力段ではテキストプロンプトとの関連度を見て視覚トークンを適応的にマージするAdaptMergeを提案し、計算量約35%削減とエンドツーエンド遅延約44%改善を、既存の削減手法より高い精度で示した研究。
+
 - **2025-10 · [Value-State Gated Attention for Mitigating Extreme-Token Phenomena in Transformers](2025-2510.09017-value-state-gated-attention-for-mitigating-extreme-token-phenomena-in-tr.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   アテンションシンクと値状態ドレインを生む相互強化サイクルを、値ベクトル自身から計算するゲートで勾配経路ごと断ち、活性値外れ値と量子化劣化を抑える注意機構の改変。
@@ -3769,6 +3773,10 @@
 - **2024-04 · [CATP: Cross-Attention Token Pruning for Accuracy Preserved Multimodal Model Inference](2024-2404.08567-catp-cross-attention-token-pruning-for-accuracy-preserved-multimodal-mod.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   Q-Formerのクロス注意確率への投票でクエリトークンの重要度を決めてLLMデコーダへの入力を枝刈りし、既存の枝刈り基準より精度低下を抑えたマルチモーダル推論の圧縮方式。ただし速度実測はなく精度低下自体は大きい。
+
+- **2024-03 · [Implementation of language models within an infrastructure designed for Natural Language Processing](2024-fac14f3e6aea-implementation-of-language-models-within-an-infrastructure-designed-for-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  言語モデルの実運用基盤への実装を、E5とLlama-2で実行形式・数値形式・CPU/GPU別に実測し、推論速度が出力長で大きく変わるため区間ごとに評価すべきことと、8ビット量子化がf16より遅くなる逆転があることを示した計測研究。
 
 - **2024-03 · [IM-Unpack: Training and Inference with Arbitrarily Low Precision Integers](2024-2403.07339-im-unpack-training-and-inference-with-arbitrarily-low-precision-integers.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

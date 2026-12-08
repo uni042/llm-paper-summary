@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（182本）
+## 自動生成の論文一覧（183本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -429,6 +429,10 @@
 - **2026-01 · [QEIL v2: Heterogeneous Computing for Edge Intelligence via Roofline-Derived Pareto-Optimal Energy Modeling and Multi-Objective Orchestration](2026-2602.06057-qeil-v2-heterogeneous-computing-for-edge-intelligence-via-roofline-deriv.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   CPU/iGPU/NPU/GPUの異種エッジ環境でのLLM推論配置を、ルーフライン基盤の算術飽和指数DASI・メモリ圧迫CPQ・CMOS熱収率Φと運動量付き多目的焼きなましPGSAM、さらに自己検証カスケードEAC/ARDE+CSVETで最適化するQEIL v2を提案し、7モデル群でエネルギー半減超と高IPWを達成した。
+
+- **2026-01 · [Performance Modeling & Mapping of LLM Inference on Heterogeneous Vectorized CGRAs](2026-c2dfdc370fc8-performance-modeling-mapping-of-llm-inference-on-heterogeneous-vectorize.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  CGRAへLLM推論を載せるための、誤差0.9%の解析的性能モデルとマッピング基盤。処理要素数やベクトルサイズの設計空間を高速に探索でき、ワットあたり性能で関連研究の1.8倍から2.8倍を示した。
 
 - **2026-01 · [Advancing Model Refinement: Muon-Optimized Distillation and Quantization for LLM Deployment](2026-2601.09865-advancing-model-refinement-muon-optimized-distillation-and-quantization-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

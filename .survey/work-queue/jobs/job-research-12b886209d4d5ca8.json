@@ -35,10 +35,15 @@
   "selection_reason": "Rectified Sparse Attention（ReSA）はブロック疎注意と周期的な密なforwardによるKVキャッシュ再整列（rectification）を組み合わせ、疎デコードで蓄積する近似誤差を有界化する手法であり、256K長デコードで最大3.77倍のend-to-end高速化とほぼ無劣化の生成品質を一次要旨で示している。長系列生成の推論効率化への直接貢献としてacceptとする。",
   "semantic_scholar_id": "4c9e7a7a155b92890cf42bfd544c5f714099bb82",
   "source_url": "https://doi.org/10.18653/v1/2026.findings-acl.348",
-  "status": "ready",
+  "status": "superseded",
   "title": "Rectified Sparse Attention for Efficient Long-Sequence Generation",
   "type": "research",
   "venue": "Annual Meeting of the Association for Computational Linguistics",
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-08T11:29:39+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/13-sparse-attention/2026-6d9a58dbd824-rectified-sparse-attention-for-efficient-long-sequence-generation.md",
+  "represented_canonical_id": "DOI:10.18653/v1/2026.findings-acl.348",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }
