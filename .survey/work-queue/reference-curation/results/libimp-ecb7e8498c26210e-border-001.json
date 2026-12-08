@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ecb7e8498c26210e-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.63317/5o97c4anqod5",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.63317/5o97c4anqod5",
+    "identity_tokens": [
+      "DOI:10.63317/5o97c4anqod5"
+    ],
+    "reason": "全文（LREC 2026 proceedingsのOA PDF）を読んで再判定した。ネストした行列学習で単一モデルから複数サイズの学生モデルを切り出すモデル圧縮の学習手法であり、推論遅延の削減が動機として述べられるものの、評価は文埋め込みのSTSベンチマークにおけるSpearman相関のみで、推論時間・スループット・メモリの実測は行われていない。推論システムへの貢献の根拠が弱いためborderlineとする。",
+    "first_checked_at": "2026-12-08T11:21:50+00:00",
+    "last_checked_at": "2026-12-08T11:21:50+00:00",
+    "linked_from": [
+      "pool-remaining-new.json index 203 (worker-worklist-30.json research_audit rank 69)"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Multi-Scale Model Compression via Nested Matrix Learning"
+  },
+  "processed_at": "2026-12-08T11:21:50+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ecb7e8498c26",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b8c1744b3a6518e2-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/icancs65819.2025.11377729",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/icancs65819.2025.11377729",
+    "identity_tokens": [
+      "DOI:10.1109/icancs65819.2025.11377729"
+    ],
+    "reason": "LLMの分散推論ソフトウェアを扱い対象範囲内だが、OpenAlexでclosedと判定されOA版がなく、IEEEの本文を取得できなかった。全文なしでは品質ゲートを満たすResearchを書けないため、試した経路を明記してborderlineとして記録し、再試行は新しいOA証拠がある場合のみとする。",
+    "first_checked_at": "2026-12-08T11:21:49+00:00",
+    "last_checked_at": "2026-12-08T11:21:49+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Distributed Inference Software for Large Language Models"
+  },
+  "processed_at": "2026-12-08T11:21:49+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b8c1744b3a65",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-dcc5f3cf36d25b82-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.18653/v1/2025.mathnlp-main.11",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.18653/v1/2025.mathnlp-main.11",
+    "identity_tokens": [
+      "DOI:10.18653/v1/2025.mathnlp-main.11"
+    ],
+    "reason": "全文（ACL AnthologyのOA PDF）を読んで再判定した。制約付きデコードを構文制約から論理制約へ拡張し、チェスと命題論理の解決証明で違法な手や不健全な証明ステップを生成段階で防ぐ内容であり、デコード制御として推論過程に触れるものの、主目的は生成の論理的正しさの保証であって、推論システムの速度・メモリ・スループットへの技術的貢献は、トークン毎秒で測ったオーバーヘッドが小さいという確認にとどまる。推論効率化への直接貢献が薄いためborderlineとする。",
+    "first_checked_at": "2026-12-08T11:21:50+00:00",
+    "last_checked_at": "2026-12-08T11:21:50+00:00",
+    "linked_from": [
+      "pool-remaining-new.json index 191 (worker-worklist-30.json research_audit rank 49)"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Logically Constrained Decoding"
+  },
+  "processed_at": "2026-12-08T11:21:50+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-dcc5f3cf36d2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

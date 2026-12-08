@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7043d40d5ec35bef-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:70be9f69f89f461f69c22ddfd2dba6b5fe05239d",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:70be9f69f89f461f69c22ddfd2dba6b5fe05239d",
+    "identity_tokens": [
+      "SemanticScholar:70be9f69f89f461f69c22ddfd2dba6b5fe05239d"
+    ],
+    "reason": "遺伝的アルゴリズムでコード向けLLMを枝刈りするGenePruneで圧縮の観点では対象範囲に近いが、Semantic Scholar APIがHTTP 429を返し当該runではS2経路を打ち切ったため、OA本文の所在を確認できなかった。全文なしでは品質ゲートを満たすResearchを書けないため、試した経路を明記してborderlineとして記録し、再試行は新しいOA証拠がある場合のみとする。",
+    "first_checked_at": "2026-12-08T11:21:48+00:00",
+    "last_checked_at": "2026-12-08T11:21:48+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "G ENE P RUNE : A UTOMATED P RUNING OF L ARGE L AN - GUAGE M ODELS FOR C ODE USING G ENETIC A LGO - RITHM"
+  },
+  "processed_at": "2026-12-08T11:21:48+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7043d40d5ec3",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

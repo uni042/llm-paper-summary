@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5e5f49727d43c06d-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:50bb76ef7895b50c41dd727d0553c718d9ad8c97",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:50bb76ef7895b50c41dd727d0553c718d9ad8c97",
+    "identity_tokens": [
+      "SemanticScholar:50bb76ef7895b50c41dd727d0553c718d9ad8c97"
+    ],
+    "reason": "テスト時スケーリングの適応制御を扱う論文で推論時の計算配分に関わるが、Semantic Scholarの応答ではオープンアクセスではなくabstractも伏せられており、出典として示されたOpenReviewのPDF取得もHTML応答で遮断され、一次全文を確認できなかった。全文なしでは品質ゲートを満たすResearchを書けないため、試した経路を明記してborderlineとして記録し、再試行は新しいOA証拠がある場合のみとする。",
+    "first_checked_at": "2026-12-08T11:21:48+00:00",
+    "last_checked_at": "2026-12-08T11:21:48+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "A DAPTIVE C ONTROL FOR T EST - TIME S CALING"
+  },
+  "processed_at": "2026-12-08T11:21:48+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5e5f49727d43",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
