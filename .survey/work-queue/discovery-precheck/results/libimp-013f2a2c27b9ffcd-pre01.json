@@ -1,0 +1,439 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-013f2a2c27b9ffcd-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-013f2a2c27b9",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2612.10247",
+    "arXiv:2612.10360",
+    "arXiv:2612.10513",
+    "arXiv:2612.10955",
+    "arXiv:2612.11196",
+    "arXiv:2612.11419",
+    "arXiv:2612.11533",
+    "arXiv:2612.11575",
+    "arXiv:2612.11620",
+    "arXiv:2612.11674"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 10,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": false,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "a8898246e446a5cb9073a8a2a2a859728addd8da",
+  "raw_search_result_count": 4,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 4,
+  "provider_progress": {
+    "requested_count": 10,
+    "status_counts": {
+      "allowed": 4,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 3,
+      "provider_error": 3,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch",
+      "semantic_scholar_single"
+    ]
+  },
+  "progress_observed_at": "2026-12-08T22:57:46.376169+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2612.10247",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.10360",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.10513",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.10955",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.11196",
+      "status": "provider_unresolved",
+      "lookup_route": "semantic_scholar_single"
+    },
+    {
+      "requested_id": "arXiv:2612.11419",
+      "status": "provider_error",
+      "lookup_route": "semantic_scholar_single",
+      "error": "explicit identifier lookup failed: HTTP Error 429: "
+    },
+    {
+      "requested_id": "arXiv:2612.11533",
+      "status": "provider_unresolved",
+      "lookup_route": "semantic_scholar_single"
+    },
+    {
+      "requested_id": "arXiv:2612.11575",
+      "status": "provider_error",
+      "lookup_route": "semantic_scholar_single",
+      "error": "explicit identifier lookup failed: HTTP Error 429: "
+    },
+    {
+      "requested_id": "arXiv:2612.11620",
+      "status": "provider_unresolved",
+      "lookup_route": "semantic_scholar_single"
+    },
+    {
+      "requested_id": "arXiv:2612.11674",
+      "status": "provider_error",
+      "lookup_route": "semantic_scholar_single",
+      "error": "explicit identifier lookup failed: HTTP Error 429: "
+    }
+  ],
+  "results": [
+    {
+      "title": "GPU-Initiated CPU Expert Offload on Intel GPUs: Device-Side Hand-off Pitfalls and the Exposed CPU Step",
+      "source_url": "https://arxiv.org/abs/2612.10247",
+      "year": 2026,
+      "published": "2026-12-07",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Hybrid CPU-GPU inference serves a Mixture-of-Experts (MoE) model that does not fit in GPU memory by computing some experts on the host CPU, with one CPU hand-off per MoE layer. Ostinato recently moved this hand-off from host callbacks into GPU kernels on NVIDIA GPUs, through a device-side mailbox in mapped host memory. We bring the mechanism to Intel GPUs, in SGLang with kt-kernel's AMX experts on an Arc Pro B60 and a Xeon 6980P. The B60 does not declare atomic access to host memory shared with the CPU. A kernel that waits on such memory anyway lost 76-84% of the CPU's updates with atomic loads, and with plain loads saw host writes only in runs where another process used, or may have used, the device. With the completion word in device memory mapped into the host, 2,132,000 round trips, fully checked on the device, were correct, and a round trip adds 10 $\\mu$s to a recorded graph. For Qwen3-30B-A3B (61 GB) on one 24 GB B60, the decode step then records into one device graph, the hand-off's host path of about 8 ms per token is gone, and the CPU expert step it used to hide becomes the critical path. We find two causes on the dual-socket Xeon. Each GPU phase slows the next CPU step by 30-40%, also under the performance governor, because the uncore clock falls from 2.2 to 1.4 GHz while the CPU waits; holding it up removes the slowdown. And the kernel's batch-1 task split leaves most threads idle. Light DRAM traffic from spare cores during GPU phases and a finer, bit-identical task split shorten the CPU step from 277 to 166 $\\mu$s per layer. With them and SGLang's XPU attention, a token takes 16.2-17.0 ms, against 24.1-25.6 ms for the unchanged host-orchestrated bridge in six same-day comparisons (1.42-1.58x) and 18.3 ms for the bridge with the same changes, which help it too. The CPU-side changes leave every GSM8K answer unchanged; the XPU attention costs 0.8 points (95.2 to 94.4%).",
+      "identifiers": [
+        "SemanticScholar:0d750eb3daeccfc479ada60c5003635730020f5e"
+      ],
+      "semantic_scholar_id": "0d750eb3daeccfc479ada60c5003635730020f5e",
+      "canonical_id": "arXiv:2612.10247",
+      "arxiv_id": "2612.10247",
+      "authors": [
+        "Siju Samuel"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "A Memory You Can't Recall Is No Memory at All: MEMENTO for Query-Agnostic KV Cache Compression in Multi-Turn Inference",
+      "source_url": "https://arxiv.org/abs/2612.10360",
+      "year": 2026,
+      "published": "2026-12-07",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "In multi-turn agentic inference the information a turn needs can lie anywhere in a context that grows without bound across user requests and tool interactions, yet a limited budget forces the KV cache (the model's memory) to keep only the entries that look most important now, evicting the rest before it is known if a later turn will need them. We argue that such a memory is useful only when it is both available and accessible to attention: the entries worth retaining are not those that look important now but those future queries will attend to. Yet existing eviction policies score tokens by static heuristics or current-query attention, so a token that spikes once can outlive one that later queries attend to repeatedly, only to remain inaccessible itself. We propose MEMENTO, a training-free KV cache eviction method that measures accessibility directly by letting the model reread its memory context. Since decoding is memory-bound, MEMENTO batches rereading into the decoding forward pass at a cost of only $1+\\epsilon$ forward passes per step. Our geometric analysis shows that the tokens MEMENTO retains are accessible to more future queries than those selected by current-query attention, so that at the same budget it incurs a lower expected attention-output error. Across BrowseComp-Plus, $\\tau^2$-bench, and SWE-bench Verified with two 30B-scale reasoning models, MEMENTO outperforms eviction baselines and, with Muse-Glimmer-30B, nearly matches full-cache accuracy on BrowseComp-Plus and SWE-bench Verified with as little as 12% of the full-attention KV cache.",
+      "identifiers": [
+        "SemanticScholar:7d98268525f724ec9415c7ac9a9c7a23a3ff6b13"
+      ],
+      "semantic_scholar_id": "7d98268525f724ec9415c7ac9a9c7a23a3ff6b13",
+      "canonical_id": "arXiv:2612.10360",
+      "arxiv_id": "2612.10360",
+      "authors": [
+        "Liang-Zhao Chen",
+        "Hoang Anh Duy Le",
+        "Jian-Wen Xie",
+        "Zhuang Wang",
+        "Anshumali Shrivastava",
+        "Zhao-Zhuo Xu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "LoopSeer: Budgeted Forest Verification for Looped Mixture-of-Experts Language Models",
+      "source_url": "https://arxiv.org/abs/2612.10513",
+      "year": 2026,
+      "published": "2026-12-07",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Looped Mixture-of-Experts (Looped MoE) models scale test-time reasoning by iterating a shared sparse core, yet decoding remains bottlenecked by expert memory bandwidth as each pass loads every expert activated across candidate tokens. We introduce LoopSeer, a lossless, training-free speculative decoding framework addressing three obstacles. First, it aligns drafter feature extraction layers to matching prelude, core, and coda stages across loop counts. Second, since wide draft trees stall once expert loading cost outweighs the gain from extra accepted tokens, it locks a hardware-matched budget and allocates slots globally across requests by survival score. Third, it verifies all passes synchronously using causal short convolution windows along each token's root-to-node path, preventing sibling corruption in flat buffers. Across two Inkling 2 Mini family checkpoints on 4 reasoning and coding benchmarks, LoopSeer delivers up to 2.37x single-request speedup with an external drafter, over twofold native speedup with zero external weights, and 1.47x to 2.22x batched speedup up to 1,837 tok/s with top dynamic throughput.",
+      "identifiers": [
+        "SemanticScholar:fa39f7599ce0ebf230d1abbf486efcc3c0a4ca69"
+      ],
+      "semantic_scholar_id": "fa39f7599ce0ebf230d1abbf486efcc3c0a4ca69",
+      "canonical_id": "arXiv:2612.10513",
+      "arxiv_id": "2612.10513",
+      "authors": [
+        "Mu-Han Xiao",
+        "Shi-Jian Li"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "CrossReplay: Prefix Caching Across Hybrid Language Models",
+      "source_url": "https://arxiv.org/abs/2612.10955",
+      "year": 2026,
+      "published": "2026-12-07",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "In multi-agent workflows, transferring internal states during cross-model communication can spare the receiving model from repeating prefill over context already processed by the sender. For hybrid models, however, existing transfer methods require recurrent states that may be unavailable at intermediate prefix boundaries. We present CrossReplay, to our knowledge the first framework for cross-model prefix caching in hybrid models that reconstructs the recurrent cache on demand at matched prefix boundaries without stored checkpoints. CrossReplay exploits heterogeneity in model computational cost and task accuracy by jointly designing what to transfer and where to reconstruct. Source Replay replays sparse hidden anchors on the source model, then transfers and maps the resulting recurrent cache state. Target Replay transfers the selected anchors, maps them into the target model's hidden space, and replays them on the target. Across seven long-context tasks on Qwen3.5 4B<->9B, the two paths achieve median utility of 98.8-99.8% for 4B->9B and 94.5% for 9B->4B relative to full target prefill. With source caches available, reconstruction of synthetic 64K-token prefixes achieves 91-98x and 68-73x speedups in cache-ready latency over target prefill in the two directions, respectively.",
+      "identifiers": [
+        "SemanticScholar:157d19dd78ce457bc3a0919cb0e60142ea3e53b4"
+      ],
+      "semantic_scholar_id": "157d19dd78ce457bc3a0919cb0e60142ea3e53b4",
+      "canonical_id": "arXiv:2612.10955",
+      "arxiv_id": "2612.10955",
+      "authors": [
+        "Zi-Mo Zhang",
+        "Yi-Rui Liu",
+        "Zhan Qin",
+        "Jia-Wei Shao",
+        "Kui Ren",
+        "Xue-Long Li"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2612.10247",
+      "identity_tokens": [
+        "id:SemanticScholar:0d750eb3daeccfc479ada60c5003635730020f5e",
+        "id:arXiv:2612.10247",
+        "title:gpuinitiated cpu expert offload on intel gpus deviceside handoff pitfalls and the exposed cpu step",
+        "url:https://arxiv.org/abs/2612.10247"
+      ],
+      "record": {
+        "title": "GPU-Initiated CPU Expert Offload on Intel GPUs: Device-Side Hand-off Pitfalls and the Exposed CPU Step",
+        "source_url": "https://arxiv.org/abs/2612.10247",
+        "year": 2026,
+        "published": "2026-12-07",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Hybrid CPU-GPU inference serves a Mixture-of-Experts (MoE) model that does not fit in GPU memory by computing some experts on the host CPU, with one CPU hand-off per MoE layer. Ostinato recently moved this hand-off from host callbacks into GPU kernels on NVIDIA GPUs, through a device-side mailbox in mapped host memory. We bring the mechanism to Intel GPUs, in SGLang with kt-kernel's AMX experts on an Arc Pro B60 and a Xeon 6980P. The B60 does not declare atomic access to host memory shared with the CPU. A kernel that waits on such memory anyway lost 76-84% of the CPU's updates with atomic loads, and with plain loads saw host writes only in runs where another process used, or may have used, the device. With the completion word in device memory mapped into the host, 2,132,000 round trips, fully checked on the device, were correct, and a round trip adds 10 $\\mu$s to a recorded graph. For Qwen3-30B-A3B (61 GB) on one 24 GB B60, the decode step then records into one device graph, the hand-off's host path of about 8 ms per token is gone, and the CPU expert step it used to hide becomes the critical path. We find two causes on the dual-socket Xeon. Each GPU phase slows the next CPU step by 30-40%, also under the performance governor, because the uncore clock falls from 2.2 to 1.4 GHz while the CPU waits; holding it up removes the slowdown. And the kernel's batch-1 task split leaves most threads idle. Light DRAM traffic from spare cores during GPU phases and a finer, bit-identical task split shorten the CPU step from 277 to 166 $\\mu$s per layer. With them and SGLang's XPU attention, a token takes 16.2-17.0 ms, against 24.1-25.6 ms for the unchanged host-orchestrated bridge in six same-day comparisons (1.42-1.58x) and 18.3 ms for the bridge with the same changes, which help it too. The CPU-side changes leave every GSM8K answer unchanged; the XPU attention costs 0.8 points (95.2 to 94.4%).",
+        "identifiers": [
+          "SemanticScholar:0d750eb3daeccfc479ada60c5003635730020f5e"
+        ],
+        "semantic_scholar_id": "0d750eb3daeccfc479ada60c5003635730020f5e",
+        "canonical_id": "arXiv:2612.10247",
+        "arxiv_id": "2612.10247",
+        "authors": [
+          "Siju Samuel"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.10360",
+      "identity_tokens": [
+        "id:SemanticScholar:7d98268525f724ec9415c7ac9a9c7a23a3ff6b13",
+        "id:arXiv:2612.10360",
+        "title:a memory you cant recall is no memory at all memento for queryagnostic kv cache compression in multiturn inference",
+        "url:https://arxiv.org/abs/2612.10360"
+      ],
+      "record": {
+        "title": "A Memory You Can't Recall Is No Memory at All: MEMENTO for Query-Agnostic KV Cache Compression in Multi-Turn Inference",
+        "source_url": "https://arxiv.org/abs/2612.10360",
+        "year": 2026,
+        "published": "2026-12-07",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "In multi-turn agentic inference the information a turn needs can lie anywhere in a context that grows without bound across user requests and tool interactions, yet a limited budget forces the KV cache (the model's memory) to keep only the entries that look most important now, evicting the rest before it is known if a later turn will need them. We argue that such a memory is useful only when it is both available and accessible to attention: the entries worth retaining are not those that look important now but those future queries will attend to. Yet existing eviction policies score tokens by static heuristics or current-query attention, so a token that spikes once can outlive one that later queries attend to repeatedly, only to remain inaccessible itself. We propose MEMENTO, a training-free KV cache eviction method that measures accessibility directly by letting the model reread its memory context. Since decoding is memory-bound, MEMENTO batches rereading into the decoding forward pass at a cost of only $1+\\epsilon$ forward passes per step. Our geometric analysis shows that the tokens MEMENTO retains are accessible to more future queries than those selected by current-query attention, so that at the same budget it incurs a lower expected attention-output error. Across BrowseComp-Plus, $\\tau^2$-bench, and SWE-bench Verified with two 30B-scale reasoning models, MEMENTO outperforms eviction baselines and, with Muse-Glimmer-30B, nearly matches full-cache accuracy on BrowseComp-Plus and SWE-bench Verified with as little as 12% of the full-attention KV cache.",
+        "identifiers": [
+          "SemanticScholar:7d98268525f724ec9415c7ac9a9c7a23a3ff6b13"
+        ],
+        "semantic_scholar_id": "7d98268525f724ec9415c7ac9a9c7a23a3ff6b13",
+        "canonical_id": "arXiv:2612.10360",
+        "arxiv_id": "2612.10360",
+        "authors": [
+          "Liang-Zhao Chen",
+          "Hoang Anh Duy Le",
+          "Jian-Wen Xie",
+          "Zhuang Wang",
+          "Anshumali Shrivastava",
+          "Zhao-Zhuo Xu"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.10513",
+      "identity_tokens": [
+        "id:SemanticScholar:fa39f7599ce0ebf230d1abbf486efcc3c0a4ca69",
+        "id:arXiv:2612.10513",
+        "title:loopseer budgeted forest verification for looped mixtureofexperts language models",
+        "url:https://arxiv.org/abs/2612.10513"
+      ],
+      "record": {
+        "title": "LoopSeer: Budgeted Forest Verification for Looped Mixture-of-Experts Language Models",
+        "source_url": "https://arxiv.org/abs/2612.10513",
+        "year": 2026,
+        "published": "2026-12-07",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Looped Mixture-of-Experts (Looped MoE) models scale test-time reasoning by iterating a shared sparse core, yet decoding remains bottlenecked by expert memory bandwidth as each pass loads every expert activated across candidate tokens. We introduce LoopSeer, a lossless, training-free speculative decoding framework addressing three obstacles. First, it aligns drafter feature extraction layers to matching prelude, core, and coda stages across loop counts. Second, since wide draft trees stall once expert loading cost outweighs the gain from extra accepted tokens, it locks a hardware-matched budget and allocates slots globally across requests by survival score. Third, it verifies all passes synchronously using causal short convolution windows along each token's root-to-node path, preventing sibling corruption in flat buffers. Across two Inkling 2 Mini family checkpoints on 4 reasoning and coding benchmarks, LoopSeer delivers up to 2.37x single-request speedup with an external drafter, over twofold native speedup with zero external weights, and 1.47x to 2.22x batched speedup up to 1,837 tok/s with top dynamic throughput.",
+        "identifiers": [
+          "SemanticScholar:fa39f7599ce0ebf230d1abbf486efcc3c0a4ca69"
+        ],
+        "semantic_scholar_id": "fa39f7599ce0ebf230d1abbf486efcc3c0a4ca69",
+        "canonical_id": "arXiv:2612.10513",
+        "arxiv_id": "2612.10513",
+        "authors": [
+          "Mu-Han Xiao",
+          "Shi-Jian Li"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.10955",
+      "identity_tokens": [
+        "id:SemanticScholar:157d19dd78ce457bc3a0919cb0e60142ea3e53b4",
+        "id:arXiv:2612.10955",
+        "title:crossreplay prefix caching across hybrid language models",
+        "url:https://arxiv.org/abs/2612.10955"
+      ],
+      "record": {
+        "title": "CrossReplay: Prefix Caching Across Hybrid Language Models",
+        "source_url": "https://arxiv.org/abs/2612.10955",
+        "year": 2026,
+        "published": "2026-12-07",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "In multi-agent workflows, transferring internal states during cross-model communication can spare the receiving model from repeating prefill over context already processed by the sender. For hybrid models, however, existing transfer methods require recurrent states that may be unavailable at intermediate prefix boundaries. We present CrossReplay, to our knowledge the first framework for cross-model prefix caching in hybrid models that reconstructs the recurrent cache on demand at matched prefix boundaries without stored checkpoints. CrossReplay exploits heterogeneity in model computational cost and task accuracy by jointly designing what to transfer and where to reconstruct. Source Replay replays sparse hidden anchors on the source model, then transfers and maps the resulting recurrent cache state. Target Replay transfers the selected anchors, maps them into the target model's hidden space, and replays them on the target. Across seven long-context tasks on Qwen3.5 4B<->9B, the two paths achieve median utility of 98.8-99.8% for 4B->9B and 94.5% for 9B->4B relative to full target prefill. With source caches available, reconstruction of synthetic 64K-token prefixes achieves 91-98x and 68-73x speedups in cache-ready latency over target prefill in the two directions, respectively.",
+        "identifiers": [
+          "SemanticScholar:157d19dd78ce457bc3a0919cb0e60142ea3e53b4"
+        ],
+        "semantic_scholar_id": "157d19dd78ce457bc3a0919cb0e60142ea3e53b4",
+        "canonical_id": "arXiv:2612.10955",
+        "arxiv_id": "2612.10955",
+        "authors": [
+          "Zi-Mo Zhang",
+          "Yi-Rui Liu",
+          "Zhan Qin",
+          "Jia-Wei Shao",
+          "Kui Ren",
+          "Xue-Long Li"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:571489bcd59988383538212c4e7cad8f8ecc8486f1ec3853bc07fcfe28a71dcb",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

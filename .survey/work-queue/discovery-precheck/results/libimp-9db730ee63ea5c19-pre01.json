@@ -1,0 +1,398 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-9db730ee63ea5c19-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-9db730ee63ea",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1109/comnetsat68601.2025.11324462",
+    "arXiv:2511.20032",
+    "arXiv:2611.16487",
+    "arXiv:2611.17605"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 4,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "a8898246e446a5cb9073a8a2a2a859728addd8da",
+  "raw_search_result_count": 4,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 4,
+  "provider_progress": {
+    "requested_count": 4,
+    "status_counts": {
+      "allowed": 4,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-08T22:55:45.156214+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1109/comnetsat68601.2025.11324462",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2511.20032",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.16487",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.17605",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Tell Model Where to Look: Mitigating Hallucinations in MLLMs by Vision-Guided Attention",
+      "source_url": "https://arxiv.org/abs/2511.20032",
+      "year": 2025,
+      "published": "2025-11-25",
+      "venue": "Computer Vision and Pattern Recognition",
+      "citation_count": 14,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Visual attention serves as the primary mechanism through which MLLMs interpret visual information; however, its limited localization capability often leads to hallucinations. We observe that although MLLMs can accurately extract visual semantics from visual tokens, they fail to fully leverage this advantage during subsequent inference. To address this limitation, we propose Vision-Guided Attention (VGA), a training-free method that first constructs precise visual grounding by exploiting the semantic content of visual tokens, and then uses this grounding to guide the model's focus toward relevant visual regions. In image captioning, VGA further refines this guidance dynamically during generation by suppressing regions that have already been described. In VGA, each token undergoes only a single forward pass, introducing a negligible latency overhead. In addition, VGA is fully compatible with efficient attention implementations such as FlashAttention. Extensive experiments across diverse MLLMs and multiple hallucination benchmarks demonstrate that VGA achieves state-of-the-art dehallucination performance. Further analysis confirms that explicit visual guidance plays a crucial role in enhancing the visual understanding capabilities of MLLMs.",
+      "identifiers": [
+        "SemanticScholar:155d4803d46f12dd527c4356b2411d0f6806d4ec"
+      ],
+      "semantic_scholar_id": "155d4803d46f12dd527c4356b2411d0f6806d4ec",
+      "canonical_id": "arXiv:2511.20032",
+      "arxiv_id": "2511.20032",
+      "doi": "10.48550/arXiv.2511.20032",
+      "authors": [
+        "Jian-Fei Zhao",
+        "Feng Zhang",
+        "Xin Sun",
+        "Chong Feng",
+        "Zhi-Xing Tan"
+      ],
+      "priority": 14,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 14,
+        "citation_count": 14,
+        "total": 14,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 378,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "HeMeR: Heterogeneous Memory Reconciliation for Embodied Agents via Structured KV Reuse",
+      "source_url": "https://arxiv.org/abs/2611.16487",
+      "year": 2026,
+      "published": "2026-11-12",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Embodied agents make decisions by combining information from heterogeneous memory modules, including declarative memory for explicit knowledge, procedural memory for learned routines, and working memory for current observations. During interaction, the memory contents required for decision making change with the agent's state, goal, and task progress, while many contents remain shared across consecutive decisions. However, existing memory modules are typically accessed through separate interfaces, so each updated memory context is often processed as a new input to the foundation model. This prevents selective key-value (KV) cache reuse for unchanged memory contents and forces full KV cache recomputation even when much of the memory context remains valid. We introduce HeMeR, an inference framework that performs KV reconciliation between dynamically updated memory contexts and reusable KV states. HeMeR tracks declarative, procedural, and working memory contents across action decisions, preserves KV states for unchanged contents, and reconciles only the KV states affected by memory-content updates. This enables efficient and stable inference as memory contents evolve during interaction. We evaluate HeMeR on ALFWorld, Habitat, and real-world robotic deployments requiring coordinated use of heterogeneous memory contents. In the real-world setting, HeMeR achieves 83.20% task success and reduces per-step inference time from 2.94 to 1.87 seconds compared with MemRL, while preserving compatible KV states as task progress updates the memory context.",
+      "identifiers": [
+        "SemanticScholar:299a4c48566bbabbf0daa3fa6eceee4a14cc1609"
+      ],
+      "semantic_scholar_id": "299a4c48566bbabbf0daa3fa6eceee4a14cc1609",
+      "canonical_id": "arXiv:2611.16487",
+      "arxiv_id": "2611.16487",
+      "authors": [
+        "S. Chun",
+        "Wonje Choi",
+        "Jin-Woo Jang",
+        "Taeyoon Kwack",
+        "Honguk Woo"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 26,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Choosing Quantized Code LLMs by File Size and Energy per Solved Task",
+      "source_url": "https://arxiv.org/abs/2611.17605",
+      "year": 2026,
+      "published": "2026-11-13",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "A developer running a code assistant on a laptop downloads one model file, and local inference moves the energy of every request onto that machine. A common rule says a larger model at lower precision tends to beat a smaller one at higher precision. We ran 24 GGUF files of Qwen2.5-Coder at four sizes on a fanless MacBook Air M2 and priced each in energy per solved task on 542 EvalPlus tasks. The result is a selection guide indexed by Ollama's listed file size, with an evidence label on each pick. At 1 and 2 GB it picks the q4_K_M files of the 1.5B and 3B models, both on the correctness and energy frontier under every accounting. At 3 GB as listed, the larger-model rule picks 7B-q2_K, the only measured 7B file that fits, and there it does not pay. That file brings no significant gain in solves over the 2 GB pick, 3B-q4_K_M, and the 90% CI limits any 3B-q4_K_M deficit to 2.4 points. Yet 7B-q2_K needs 2.03 times the energy per solved task on CPU, GPU and memory rails, or 1.66 to 1.81 times on whole-system power. On HumanEval+, five alternating session pairs give a ratio of 1.925 against 1.956 in the main grid. At 8 GB, 7B-q6_K buys a significant gain over the 2 GB pick at a higher energy price. From 1.5B up, q4_K_M trails the highest precision measured at its size by less than 3 points (90% CI). We release per-task results, power logs and the analysis script.",
+      "identifiers": [
+        "SemanticScholar:9c254f57aa18e9082cef9cddd3d09190f5301836"
+      ],
+      "semantic_scholar_id": "9c254f57aa18e9082cef9cddd3d09190f5301836",
+      "canonical_id": "arXiv:2611.17605",
+      "arxiv_id": "2611.17605",
+      "authors": [
+        "Aditi Patodiya"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 25,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Semantics-Preserving Dynamic Pruning for Split Inference in Log Anomaly Detection",
+      "source_url": "https://doi.org/10.1109/COMNETSAT68601.2025.11324462",
+      "year": 2025,
+      "published": "2025-12-11",
+      "venue": "2025 IEEE International Conference on Communication, Networks and Satellite (COMNETSAT)",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Deep learning models are widely used to analyze large-scale data and detect abnormal behavior in practical systems. However, current token pruning approaches for inference acceleration face notable limitations: attention-based or threshold-based strategies risk discarding semantically important tokens, while methods that introduce additional training objectives increase optimization complexity. To address this problem, we propose SemPrune, a semantics-preserving token pruning method designed to reduce communication overhead in split inference architectures. SemPrune does not require labeled data for training. Instead, it learns a predictor to determine the optimal pruning ratio. SemPrune combines L2-norm-based importance scoring with a learned pruning ratio predictor trained by a semantics-preserving loss, enabling adaptive token retention while minimizing activation size. Experimental results across multiple log datasets show that SemPrune substantially reduces activation transmission to only 0.59%–1.75% of the original, while maintaining comparable accuracy with minimal F1 score degradation for anomaly detection.",
+      "identifiers": [
+        "SemanticScholar:f90cbe4501f785469ffdf5b48dadbc5e2a03f7d0"
+      ],
+      "semantic_scholar_id": "f90cbe4501f785469ffdf5b48dadbc5e2a03f7d0",
+      "doi": "10.1109/COMNETSAT68601.2025.11324462",
+      "canonical_id": "DOI:10.1109/COMNETSAT68601.2025.11324462",
+      "authors": [
+        "Hsin-Yun Hsu",
+        "W. Liao"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 362,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2511.20032",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2511.20032",
+        "id:SemanticScholar:155d4803d46f12dd527c4356b2411d0f6806d4ec",
+        "id:arXiv:2511.20032",
+        "title:tell model where to look mitigating hallucinations in mllms by visionguided attention",
+        "url:https://arxiv.org/abs/2511.20032"
+      ],
+      "record": {
+        "title": "Tell Model Where to Look: Mitigating Hallucinations in MLLMs by Vision-Guided Attention",
+        "source_url": "https://arxiv.org/abs/2511.20032",
+        "year": 2025,
+        "published": "2025-11-25",
+        "venue": "Computer Vision and Pattern Recognition",
+        "citation_count": 14,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Visual attention serves as the primary mechanism through which MLLMs interpret visual information; however, its limited localization capability often leads to hallucinations. We observe that although MLLMs can accurately extract visual semantics from visual tokens, they fail to fully leverage this advantage during subsequent inference. To address this limitation, we propose Vision-Guided Attention (VGA), a training-free method that first constructs precise visual grounding by exploiting the semantic content of visual tokens, and then uses this grounding to guide the model's focus toward relevant visual regions. In image captioning, VGA further refines this guidance dynamically during generation by suppressing regions that have already been described. In VGA, each token undergoes only a single forward pass, introducing a negligible latency overhead. In addition, VGA is fully compatible with efficient attention implementations such as FlashAttention. Extensive experiments across diverse MLLMs and multiple hallucination benchmarks demonstrate that VGA achieves state-of-the-art dehallucination performance. Further analysis confirms that explicit visual guidance plays a crucial role in enhancing the visual understanding capabilities of MLLMs.",
+        "identifiers": [
+          "SemanticScholar:155d4803d46f12dd527c4356b2411d0f6806d4ec"
+        ],
+        "semantic_scholar_id": "155d4803d46f12dd527c4356b2411d0f6806d4ec",
+        "canonical_id": "arXiv:2511.20032",
+        "arxiv_id": "2511.20032",
+        "doi": "10.48550/arXiv.2511.20032",
+        "authors": [
+          "Jian-Fei Zhao",
+          "Feng Zhang",
+          "Xin Sun",
+          "Chong Feng",
+          "Zhi-Xing Tan"
+        ],
+        "priority": 14,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 14,
+          "citation_count": 14,
+          "total": 14,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 378,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.16487",
+      "identity_tokens": [
+        "id:SemanticScholar:299a4c48566bbabbf0daa3fa6eceee4a14cc1609",
+        "id:arXiv:2611.16487",
+        "title:hemer heterogeneous memory reconciliation for embodied agents via structured kv reuse",
+        "url:https://arxiv.org/abs/2611.16487"
+      ],
+      "record": {
+        "title": "HeMeR: Heterogeneous Memory Reconciliation for Embodied Agents via Structured KV Reuse",
+        "source_url": "https://arxiv.org/abs/2611.16487",
+        "year": 2026,
+        "published": "2026-11-12",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Embodied agents make decisions by combining information from heterogeneous memory modules, including declarative memory for explicit knowledge, procedural memory for learned routines, and working memory for current observations. During interaction, the memory contents required for decision making change with the agent's state, goal, and task progress, while many contents remain shared across consecutive decisions. However, existing memory modules are typically accessed through separate interfaces, so each updated memory context is often processed as a new input to the foundation model. This prevents selective key-value (KV) cache reuse for unchanged memory contents and forces full KV cache recomputation even when much of the memory context remains valid. We introduce HeMeR, an inference framework that performs KV reconciliation between dynamically updated memory contexts and reusable KV states. HeMeR tracks declarative, procedural, and working memory contents across action decisions, preserves KV states for unchanged contents, and reconciles only the KV states affected by memory-content updates. This enables efficient and stable inference as memory contents evolve during interaction. We evaluate HeMeR on ALFWorld, Habitat, and real-world robotic deployments requiring coordinated use of heterogeneous memory contents. In the real-world setting, HeMeR achieves 83.20% task success and reduces per-step inference time from 2.94 to 1.87 seconds compared with MemRL, while preserving compatible KV states as task progress updates the memory context.",
+        "identifiers": [
+          "SemanticScholar:299a4c48566bbabbf0daa3fa6eceee4a14cc1609"
+        ],
+        "semantic_scholar_id": "299a4c48566bbabbf0daa3fa6eceee4a14cc1609",
+        "canonical_id": "arXiv:2611.16487",
+        "arxiv_id": "2611.16487",
+        "authors": [
+          "S. Chun",
+          "Wonje Choi",
+          "Jin-Woo Jang",
+          "Taeyoon Kwack",
+          "Honguk Woo"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 26,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.17605",
+      "identity_tokens": [
+        "id:SemanticScholar:9c254f57aa18e9082cef9cddd3d09190f5301836",
+        "id:arXiv:2611.17605",
+        "title:choosing quantized code llms by file size and energy per solved task",
+        "url:https://arxiv.org/abs/2611.17605"
+      ],
+      "record": {
+        "title": "Choosing Quantized Code LLMs by File Size and Energy per Solved Task",
+        "source_url": "https://arxiv.org/abs/2611.17605",
+        "year": 2026,
+        "published": "2026-11-13",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "A developer running a code assistant on a laptop downloads one model file, and local inference moves the energy of every request onto that machine. A common rule says a larger model at lower precision tends to beat a smaller one at higher precision. We ran 24 GGUF files of Qwen2.5-Coder at four sizes on a fanless MacBook Air M2 and priced each in energy per solved task on 542 EvalPlus tasks. The result is a selection guide indexed by Ollama's listed file size, with an evidence label on each pick. At 1 and 2 GB it picks the q4_K_M files of the 1.5B and 3B models, both on the correctness and energy frontier under every accounting. At 3 GB as listed, the larger-model rule picks 7B-q2_K, the only measured 7B file that fits, and there it does not pay. That file brings no significant gain in solves over the 2 GB pick, 3B-q4_K_M, and the 90% CI limits any 3B-q4_K_M deficit to 2.4 points. Yet 7B-q2_K needs 2.03 times the energy per solved task on CPU, GPU and memory rails, or 1.66 to 1.81 times on whole-system power. On HumanEval+, five alternating session pairs give a ratio of 1.925 against 1.956 in the main grid. At 8 GB, 7B-q6_K buys a significant gain over the 2 GB pick at a higher energy price. From 1.5B up, q4_K_M trails the highest precision measured at its size by less than 3 points (90% CI). We release per-task results, power logs and the analysis script.",
+        "identifiers": [
+          "SemanticScholar:9c254f57aa18e9082cef9cddd3d09190f5301836"
+        ],
+        "semantic_scholar_id": "9c254f57aa18e9082cef9cddd3d09190f5301836",
+        "canonical_id": "arXiv:2611.17605",
+        "arxiv_id": "2611.17605",
+        "authors": [
+          "Aditi Patodiya"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 25,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/comnetsat68601.2025.11324462",
+      "identity_tokens": [
+        "id:DOI:10.1109/comnetsat68601.2025.11324462",
+        "id:SemanticScholar:f90cbe4501f785469ffdf5b48dadbc5e2a03f7d0",
+        "title:semanticspreserving dynamic pruning for split inference in log anomaly detection",
+        "url:https://doi.org/10.1109/COMNETSAT68601.2025.11324462"
+      ],
+      "record": {
+        "title": "Semantics-Preserving Dynamic Pruning for Split Inference in Log Anomaly Detection",
+        "source_url": "https://doi.org/10.1109/COMNETSAT68601.2025.11324462",
+        "year": 2025,
+        "published": "2025-12-11",
+        "venue": "2025 IEEE International Conference on Communication, Networks and Satellite (COMNETSAT)",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Deep learning models are widely used to analyze large-scale data and detect abnormal behavior in practical systems. However, current token pruning approaches for inference acceleration face notable limitations: attention-based or threshold-based strategies risk discarding semantically important tokens, while methods that introduce additional training objectives increase optimization complexity. To address this problem, we propose SemPrune, a semantics-preserving token pruning method designed to reduce communication overhead in split inference architectures. SemPrune does not require labeled data for training. Instead, it learns a predictor to determine the optimal pruning ratio. SemPrune combines L2-norm-based importance scoring with a learned pruning ratio predictor trained by a semantics-preserving loss, enabling adaptive token retention while minimizing activation size. Experimental results across multiple log datasets show that SemPrune substantially reduces activation transmission to only 0.59%–1.75% of the original, while maintaining comparable accuracy with minimal F1 score degradation for anomaly detection.",
+        "identifiers": [
+          "SemanticScholar:f90cbe4501f785469ffdf5b48dadbc5e2a03f7d0"
+        ],
+        "semantic_scholar_id": "f90cbe4501f785469ffdf5b48dadbc5e2a03f7d0",
+        "doi": "10.1109/COMNETSAT68601.2025.11324462",
+        "canonical_id": "DOI:10.1109/COMNETSAT68601.2025.11324462",
+        "authors": [
+          "Hsin-Yun Hsu",
+          "W. Liao"
+        ],
+        "priority": 0,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 0,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 362,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:261cee6ae3edca268022c3f1dc2e740f8545ba921ad287182dd460903391257c",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

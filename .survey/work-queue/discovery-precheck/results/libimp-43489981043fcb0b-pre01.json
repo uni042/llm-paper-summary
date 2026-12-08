@@ -1,0 +1,410 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-43489981043fcb0b-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-43489981043f",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1109/islped65674.2025.11261801",
+    "DOI:10.1145/3658617.3697645",
+    "DOI:10.1145/3658617.3697671",
+    "arXiv:2511.12056"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 4,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "a8898246e446a5cb9073a8a2a2a859728addd8da",
+  "raw_search_result_count": 4,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 4,
+  "provider_progress": {
+    "requested_count": 4,
+    "status_counts": {
+      "allowed": 4,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-08T22:56:04.275795+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1109/islped65674.2025.11261801",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1145/3658617.3697645",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1145/3658617.3697671",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2511.12056",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Accelerator for LLM-Enhanced GNN with Product Quantization and Unified Indexing",
+      "source_url": "https://doi.org/10.1145/3658617.3697645",
+      "year": 2025,
+      "published": "2025-01-20",
+      "venue": "Asia and South Pacific Design Automation Conference",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "To alleviate the vulnerability of graph neural networks (GNNs) on unseen graphs, many works propose to integrate large language models (LLMs) into GNNs, called graph foundation models (GFMs). The LLM-enhanced GNN, a typical integration method of GFMs, has achieved state-of-the-art performance in most graph-related tasks. However, intensive general matrix multiplications (GEMMs) overhead of LLMs poses a significant challenge to end-to-end inference latency. The introduction of LLMs brings 100× more workload than original GNNs, with GEMMs accounting for more than 99%, becoming the bottleneck of end-to-end inference. To tackle the above challenge, we present GFMEngine, an algorithm and hardware co-design accelerator supporting LLM-enhanced GNNs at multiple levels. (1) At the algorithm level, we point out that the computational precision of LLMs has little impact on the end-to-end accuracy, and propose a product-quantization-based (PQ-based) matrix multiplication for LLMs to alleviate the intensive GEMMs in LLMs, reducing more than 70% computation with negligible accuracy loss. (2) At the hardware level, we point out that the implementation of PQ-based matrix multiplication effectively alleviates the intensive GEMMs but results in a substantial increase in dynamic memory access. Coupled with the dynamic memory access inherent in GNNs, we design a unified indexing unit as the hardware support, reducing ~ 30% memory access in end-to-end inference. (3) At the compilation level, we further design an extensible instruction set architecture as the software support, GFM-ISA, for various real-world GFM tasks. We implement GFMEngine with TSMC 28nm process, and extensive experiments show that GFMEngine achieves up to 3.93×, 38.66×, 22.32×, 2.96× speedup and up to 102.52×, 37.82×, 28.37×, 2.56× energy efficiency improvement compared with NVIDIA Tesla A100 and the domain-specific accelerators, SGCN, MEGA, FACT, respectively.",
+      "identifiers": [
+        "SemanticScholar:ce35e63b2e4cf448cc7d19867acdc7b824102663"
+      ],
+      "semantic_scholar_id": "ce35e63b2e4cf448cc7d19867acdc7b824102663",
+      "doi": "10.1145/3658617.3697645",
+      "canonical_id": "DOI:10.1145/3658617.3697645",
+      "authors": [
+        "Jia-Ming Xu",
+        "Jin-Hao Li",
+        "Jun Liu",
+        "Hao Zhou",
+        "Guo-Hao Dai"
+      ],
+      "priority": 2,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 2,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 687,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "TWDP: A Vision Transformer Accelerator with Token-Weight Dual-Pruning Strategy for Edge Device Deployment",
+      "source_url": "https://doi.org/10.1145/3658617.3697671",
+      "year": 2025,
+      "published": "2025-01-20",
+      "venue": "Asia and South Pacific Design Automation Conference",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Vision Transformers (ViTs) have attracted significant attention due to their superior accuracy compared to convolutional neural networks (CNNs) in various computer vision tasks. However, their substantial computational load and significant memory footprint lead to excessive delay and considerable data storage overhead, posing challenges for resource-limited edge device deployment. To address these issues, we present TWDP, a vision transformer accelerator employing a Token-Weight Dual-Pruning strategy to enhance the efficiency of the inference process. Firstly, we propose a parameter-free self-adaptive token pruning method to skip redundant computations in an image-dependent manner. Secondly, we apply a Hessian-aware layer-wise N:M weight pruning approach to minimize storage overhead, memory access, and computational power consumption. Additionally, to manage the complex computing patterns in ViTs, an overlapping dataflow is utilized to further reduce temporal storage and inference latency. Implemented and evaluated under an industrial 28nm technology, the proposed TWDP framework reduces 66.1% weight storage requirements and achieves an energy efficiency of 2070.9 FPS/W. Compared to state-of-the-art architectures, TWDP obtains a 1.6× energy efficiency improvement with negligible accuracy loss, demonstrating the superiority of TWDP in edge device deployment scenarios.",
+      "identifiers": [
+        "SemanticScholar:638a86be7db53a19bb59c8eb1ed807c3683898f2"
+      ],
+      "semantic_scholar_id": "638a86be7db53a19bb59c8eb1ed807c3683898f2",
+      "doi": "10.1145/3658617.3697671",
+      "canonical_id": "DOI:10.1145/3658617.3697671",
+      "authors": [
+        "Guang Yang",
+        "Xin-Ming Yan",
+        "Hui Kou",
+        "Zi-Han Zou",
+        "Qing-Wen Wei",
+        "Hao Cai",
+        "Bo Liu"
+      ],
+      "priority": 2,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 2,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 687,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Optimizing Heterogeneous Compute-in-Memory with Hybrid Dataflow and In-Network Reduction for Vision Transformer",
+      "source_url": "https://doi.org/10.1109/ISLPED65674.2025.11261801",
+      "year": 2025,
+      "published": "2025-08-06",
+      "venue": "International Symposium on Low Power Electronics and Design",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Transformer models have shown remarkable performance in AI tasks. However, their large model sizes and large-scale matrix computations heavily press the memory bandwidth. Compute-in-memory (CIM) solutions have emerged to address these issues by integrating computation into memory. Nevertheless, existing scalable and heterogeneous CIM designs further suffer from inefficiencies caused by isolated mapping strategies and communication redundancy. To address these issues, we propose Cross-Type Mapped Dataflow, an architecture-dataflow co-design that enables efficient and collaborative analog-digital CIM execution.Our approach features a heterogeneous analog-digital CIM architecture with flat network-on-chip (NoC) interconnects, enabling seamless cross-type communication. The core innovations include: a Hybrid Dataflow that schedules idle CIMs for cross-type collaboration on vector-matrix multiplication, and an In-Network Reduction (INR) mechanism that eliminates redundant data transfers by embedding Reduction operations within NoC communication. Experimental results show an average 3.57× speedup and 2.78× energy efficiency improvement over Homogeneous DCIM architecture. Optimized by the proposed Hybrid Dataflow and INR, our heterogeneous CIMs further achieve an average 4.63× speedup and 2.59× energy efficiency improvement over state-of-the-art X-Former-like design across various ViT workloads.",
+      "identifiers": [
+        "SemanticScholar:3aa7fcb970b63063cf0dbddb8187bdaf715ef3de"
+      ],
+      "semantic_scholar_id": "3aa7fcb970b63063cf0dbddb8187bdaf715ef3de",
+      "doi": "10.1109/ISLPED65674.2025.11261801",
+      "canonical_id": "DOI:10.1109/ISLPED65674.2025.11261801",
+      "authors": [
+        "Ze-Xin Fu",
+        "Yihang Zuo",
+        "Yu-Zhe Ma",
+        "Jiayi Huang"
+      ],
+      "priority": 2,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 2,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 489,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "PipeDiT: Accelerating Diffusion Transformers in Video Generation with Task Pipelining and Model Decoupling",
+      "source_url": "https://arxiv.org/abs/2511.12056",
+      "year": 2025,
+      "published": "2025-11-15",
+      "venue": "AAAI Conference on Artificial Intelligence",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Video generation has been advancing rapidly, and diffusion transformer (DiT) based models have demonstrated remarkable capabilities. However, their practical deployment is often hindered by slow inference speeds and high memory consumption. In this paper, we propose a novel pipelining framework named PipeDiT to accelerate video generation, which is equipped with three main innovations. First, we design a pipelining algorithm (PipeSP) for sequence parallelism (SP) to enable the computation of latent generation and communication among multiple GPUs to be pipelined, thus reducing the inference latency. Second, we propose DeDiVAE to decouple the diffusion module and the VAE module into two GPU groups whose executions can also be pipelined to reduce the memory consumption and inference latency. Third, to better utilize the GPU resources in the VAE group, we propose an attention co-processing (Aco) method to further reduce the overall video generation latency. We integrate our PipeDiT into both OpenSoraPlan and HunyuanVideo, two state-of-the-art open-source video generation frameworks, and conduct extensive experiments on two 8-GPU systems. Experimental results show that, under many common resolution and timestep configurations, our PipeDiT achieves 1.06× to 4.02× speedups over OpenSoraPlan and HunyuanVideo.",
+      "identifiers": [
+        "SemanticScholar:83b8b621857cefe9ed4c2eb7159e51a373b0d595"
+      ],
+      "semantic_scholar_id": "83b8b621857cefe9ed4c2eb7159e51a373b0d595",
+      "canonical_id": "arXiv:2511.12056",
+      "arxiv_id": "2511.12056",
+      "doi": "10.48550/arXiv.2511.12056",
+      "authors": [
+        "Si-Jie Wang",
+        "Qiang Wang",
+        "Shao-Huai Shi"
+      ],
+      "priority": 2,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 2,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 388,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:DOI:10.1145/3658617.3697645",
+      "identity_tokens": [
+        "id:DOI:10.1145/3658617.3697645",
+        "id:SemanticScholar:ce35e63b2e4cf448cc7d19867acdc7b824102663",
+        "title:accelerator for llmenhanced gnn with product quantization and unified indexing",
+        "url:https://doi.org/10.1145/3658617.3697645"
+      ],
+      "record": {
+        "title": "Accelerator for LLM-Enhanced GNN with Product Quantization and Unified Indexing",
+        "source_url": "https://doi.org/10.1145/3658617.3697645",
+        "year": 2025,
+        "published": "2025-01-20",
+        "venue": "Asia and South Pacific Design Automation Conference",
+        "citation_count": 2,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "To alleviate the vulnerability of graph neural networks (GNNs) on unseen graphs, many works propose to integrate large language models (LLMs) into GNNs, called graph foundation models (GFMs). The LLM-enhanced GNN, a typical integration method of GFMs, has achieved state-of-the-art performance in most graph-related tasks. However, intensive general matrix multiplications (GEMMs) overhead of LLMs poses a significant challenge to end-to-end inference latency. The introduction of LLMs brings 100× more workload than original GNNs, with GEMMs accounting for more than 99%, becoming the bottleneck of end-to-end inference. To tackle the above challenge, we present GFMEngine, an algorithm and hardware co-design accelerator supporting LLM-enhanced GNNs at multiple levels. (1) At the algorithm level, we point out that the computational precision of LLMs has little impact on the end-to-end accuracy, and propose a product-quantization-based (PQ-based) matrix multiplication for LLMs to alleviate the intensive GEMMs in LLMs, reducing more than 70% computation with negligible accuracy loss. (2) At the hardware level, we point out that the implementation of PQ-based matrix multiplication effectively alleviates the intensive GEMMs but results in a substantial increase in dynamic memory access. Coupled with the dynamic memory access inherent in GNNs, we design a unified indexing unit as the hardware support, reducing ~ 30% memory access in end-to-end inference. (3) At the compilation level, we further design an extensible instruction set architecture as the software support, GFM-ISA, for various real-world GFM tasks. We implement GFMEngine with TSMC 28nm process, and extensive experiments show that GFMEngine achieves up to 3.93×, 38.66×, 22.32×, 2.96× speedup and up to 102.52×, 37.82×, 28.37×, 2.56× energy efficiency improvement compared with NVIDIA Tesla A100 and the domain-specific accelerators, SGCN, MEGA, FACT, respectively.",
+        "identifiers": [
+          "SemanticScholar:ce35e63b2e4cf448cc7d19867acdc7b824102663"
+        ],
+        "semantic_scholar_id": "ce35e63b2e4cf448cc7d19867acdc7b824102663",
+        "doi": "10.1145/3658617.3697645",
+        "canonical_id": "DOI:10.1145/3658617.3697645",
+        "authors": [
+          "Jia-Ming Xu",
+          "Jin-Hao Li",
+          "Jun Liu",
+          "Hao Zhou",
+          "Guo-Hao Dai"
+        ],
+        "priority": 2,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 2,
+          "citation_count": 2,
+          "total": 2,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 687,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1145/3658617.3697671",
+      "identity_tokens": [
+        "id:DOI:10.1145/3658617.3697671",
+        "id:SemanticScholar:638a86be7db53a19bb59c8eb1ed807c3683898f2",
+        "title:twdp a vision transformer accelerator with tokenweight dualpruning strategy for edge device deployment",
+        "url:https://doi.org/10.1145/3658617.3697671"
+      ],
+      "record": {
+        "title": "TWDP: A Vision Transformer Accelerator with Token-Weight Dual-Pruning Strategy for Edge Device Deployment",
+        "source_url": "https://doi.org/10.1145/3658617.3697671",
+        "year": 2025,
+        "published": "2025-01-20",
+        "venue": "Asia and South Pacific Design Automation Conference",
+        "citation_count": 2,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Vision Transformers (ViTs) have attracted significant attention due to their superior accuracy compared to convolutional neural networks (CNNs) in various computer vision tasks. However, their substantial computational load and significant memory footprint lead to excessive delay and considerable data storage overhead, posing challenges for resource-limited edge device deployment. To address these issues, we present TWDP, a vision transformer accelerator employing a Token-Weight Dual-Pruning strategy to enhance the efficiency of the inference process. Firstly, we propose a parameter-free self-adaptive token pruning method to skip redundant computations in an image-dependent manner. Secondly, we apply a Hessian-aware layer-wise N:M weight pruning approach to minimize storage overhead, memory access, and computational power consumption. Additionally, to manage the complex computing patterns in ViTs, an overlapping dataflow is utilized to further reduce temporal storage and inference latency. Implemented and evaluated under an industrial 28nm technology, the proposed TWDP framework reduces 66.1% weight storage requirements and achieves an energy efficiency of 2070.9 FPS/W. Compared to state-of-the-art architectures, TWDP obtains a 1.6× energy efficiency improvement with negligible accuracy loss, demonstrating the superiority of TWDP in edge device deployment scenarios.",
+        "identifiers": [
+          "SemanticScholar:638a86be7db53a19bb59c8eb1ed807c3683898f2"
+        ],
+        "semantic_scholar_id": "638a86be7db53a19bb59c8eb1ed807c3683898f2",
+        "doi": "10.1145/3658617.3697671",
+        "canonical_id": "DOI:10.1145/3658617.3697671",
+        "authors": [
+          "Guang Yang",
+          "Xin-Ming Yan",
+          "Hui Kou",
+          "Zi-Han Zou",
+          "Qing-Wen Wei",
+          "Hao Cai",
+          "Bo Liu"
+        ],
+        "priority": 2,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 2,
+          "citation_count": 2,
+          "total": 2,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 687,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/islped65674.2025.11261801",
+      "identity_tokens": [
+        "id:DOI:10.1109/islped65674.2025.11261801",
+        "id:SemanticScholar:3aa7fcb970b63063cf0dbddb8187bdaf715ef3de",
+        "title:optimizing heterogeneous computeinmemory with hybrid dataflow and innetwork reduction for vision transformer",
+        "url:https://doi.org/10.1109/ISLPED65674.2025.11261801"
+      ],
+      "record": {
+        "title": "Optimizing Heterogeneous Compute-in-Memory with Hybrid Dataflow and In-Network Reduction for Vision Transformer",
+        "source_url": "https://doi.org/10.1109/ISLPED65674.2025.11261801",
+        "year": 2025,
+        "published": "2025-08-06",
+        "venue": "International Symposium on Low Power Electronics and Design",
+        "citation_count": 2,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Transformer models have shown remarkable performance in AI tasks. However, their large model sizes and large-scale matrix computations heavily press the memory bandwidth. Compute-in-memory (CIM) solutions have emerged to address these issues by integrating computation into memory. Nevertheless, existing scalable and heterogeneous CIM designs further suffer from inefficiencies caused by isolated mapping strategies and communication redundancy. To address these issues, we propose Cross-Type Mapped Dataflow, an architecture-dataflow co-design that enables efficient and collaborative analog-digital CIM execution.Our approach features a heterogeneous analog-digital CIM architecture with flat network-on-chip (NoC) interconnects, enabling seamless cross-type communication. The core innovations include: a Hybrid Dataflow that schedules idle CIMs for cross-type collaboration on vector-matrix multiplication, and an In-Network Reduction (INR) mechanism that eliminates redundant data transfers by embedding Reduction operations within NoC communication. Experimental results show an average 3.57× speedup and 2.78× energy efficiency improvement over Homogeneous DCIM architecture. Optimized by the proposed Hybrid Dataflow and INR, our heterogeneous CIMs further achieve an average 4.63× speedup and 2.59× energy efficiency improvement over state-of-the-art X-Former-like design across various ViT workloads.",
+        "identifiers": [
+          "SemanticScholar:3aa7fcb970b63063cf0dbddb8187bdaf715ef3de"
+        ],
+        "semantic_scholar_id": "3aa7fcb970b63063cf0dbddb8187bdaf715ef3de",
+        "doi": "10.1109/ISLPED65674.2025.11261801",
+        "canonical_id": "DOI:10.1109/ISLPED65674.2025.11261801",
+        "authors": [
+          "Ze-Xin Fu",
+          "Yihang Zuo",
+          "Yu-Zhe Ma",
+          "Jiayi Huang"
+        ],
+        "priority": 2,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 2,
+          "citation_count": 2,
+          "total": 2,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 489,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2511.12056",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2511.12056",
+        "id:SemanticScholar:83b8b621857cefe9ed4c2eb7159e51a373b0d595",
+        "id:arXiv:2511.12056",
+        "title:pipedit accelerating diffusion transformers in video generation with task pipelining and model decoupling",
+        "url:https://arxiv.org/abs/2511.12056"
+      ],
+      "record": {
+        "title": "PipeDiT: Accelerating Diffusion Transformers in Video Generation with Task Pipelining and Model Decoupling",
+        "source_url": "https://arxiv.org/abs/2511.12056",
+        "year": 2025,
+        "published": "2025-11-15",
+        "venue": "AAAI Conference on Artificial Intelligence",
+        "citation_count": 2,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Video generation has been advancing rapidly, and diffusion transformer (DiT) based models have demonstrated remarkable capabilities. However, their practical deployment is often hindered by slow inference speeds and high memory consumption. In this paper, we propose a novel pipelining framework named PipeDiT to accelerate video generation, which is equipped with three main innovations. First, we design a pipelining algorithm (PipeSP) for sequence parallelism (SP) to enable the computation of latent generation and communication among multiple GPUs to be pipelined, thus reducing the inference latency. Second, we propose DeDiVAE to decouple the diffusion module and the VAE module into two GPU groups whose executions can also be pipelined to reduce the memory consumption and inference latency. Third, to better utilize the GPU resources in the VAE group, we propose an attention co-processing (Aco) method to further reduce the overall video generation latency. We integrate our PipeDiT into both OpenSoraPlan and HunyuanVideo, two state-of-the-art open-source video generation frameworks, and conduct extensive experiments on two 8-GPU systems. Experimental results show that, under many common resolution and timestep configurations, our PipeDiT achieves 1.06× to 4.02× speedups over OpenSoraPlan and HunyuanVideo.",
+        "identifiers": [
+          "SemanticScholar:83b8b621857cefe9ed4c2eb7159e51a373b0d595"
+        ],
+        "semantic_scholar_id": "83b8b621857cefe9ed4c2eb7159e51a373b0d595",
+        "canonical_id": "arXiv:2511.12056",
+        "arxiv_id": "2511.12056",
+        "doi": "10.48550/arXiv.2511.12056",
+        "authors": [
+          "Si-Jie Wang",
+          "Qiang Wang",
+          "Shao-Huai Shi"
+        ],
+        "priority": 2,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 2,
+          "citation_count": 2,
+          "total": 2,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 388,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:729ffe90cad31ab4b2d2bd83ad6f59dbb8fd9402b469200c9731bd5b0fb810d3",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

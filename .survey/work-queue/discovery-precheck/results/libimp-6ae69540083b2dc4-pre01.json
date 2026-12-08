@@ -1,0 +1,404 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-6ae69540083b2dc4-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-6ae69540083b",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1109/tcc.2025.3626959",
+    "DOI:10.1145/3769695.3771675",
+    "DOI:10.23919/date64628.2025.10993092",
+    "arXiv:2503.17422"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 4,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "a8898246e446a5cb9073a8a2a2a859728addd8da",
+  "raw_search_result_count": 4,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 4,
+  "provider_progress": {
+    "requested_count": 4,
+    "status_counts": {
+      "allowed": 4,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-08T22:55:40.015617+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1109/tcc.2025.3626959",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1145/3769695.3771675",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.23919/date64628.2025.10993092",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2503.17422",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "DOTS: DRAM-PIM Optimization for Tall and Skinny GEMM Operations in LLM Inference",
+      "source_url": "https://doi.org/10.23919/DATE64628.2025.10993092",
+      "year": 2025,
+      "published": "2025-03-31",
+      "venue": "Design, Automation and Test in Europe",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "For large language models (LLMs), increasing token lengths require smaller batch sizes due to increase in memory requirement for KV caching, leading to under-utilization of processing units and memory bandwidth bottleneck in NPUs. To address the challenge, we propose DOTS, a new DRAM-PIM architecture that can handle both GEMV and GEMM efficiently, even outperforming NPUs in GEMM operations when batch sizes are small. The proposed DRAM-PIM reduces power consumption and latency caused by frequent DRAM row activation switching in conventional DRAM PIMs with negligible hardware overhead. Simulation results show that our proposed design achieves throughput improvements of 1.83x, 1.92x, and 1.7x over GPU, NPU, and heterogeneous NPU/PIM systems, respectively, for models as large as or larger than OPT-175B.",
+      "identifiers": [
+        "SemanticScholar:b360def0ef674a686258da0b6932cb9646453f7c"
+      ],
+      "semantic_scholar_id": "b360def0ef674a686258da0b6932cb9646453f7c",
+      "doi": "10.23919/DATE64628.2025.10993092",
+      "canonical_id": "DOI:10.23919/DATE64628.2025.10993092",
+      "authors": [
+        "Gyeonghwan Park",
+        "Sanghyeok Han",
+        "B. Yoon",
+        "Jae-Joon Kim"
+      ],
+      "priority": 2,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 2,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 617,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "V-Seek: Accelerating LLM Reasoning on Open-hardware Server-class RISC-V Platforms",
+      "source_url": "https://arxiv.org/abs/2503.17422",
+      "year": 2025,
+      "published": "2025-03-21",
+      "venue": "arXiv.org",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The recent exponential growth of Large Language Models (LLMs) has relied on GPU-based systems. However, CPUs are emerging as a flexible and lower-cost alternative, especially when targeting inference and reasoning workloads. RISC-V is rapidly gaining traction in this area, given its open and vendor-neutral ISA. However, the RISC-V hardware for LLM workloads and the corresponding software ecosystem are not fully mature and streamlined, given the requirement of domain-specific tuning. This paper aims at filling this gap, focusing on optimizing LLM inference on the Sophon SG2042, the first commercially available many-core RISC-V CPU with vector processing capabilities. On two recent state-of-the-art LLMs optimized for reasoning, DeepSeek R1 Distill Llama 8B and DeepSeek R1 Distill QWEN 14B, we achieve 4.32/2.29 token/s for token generation and 6.54/3.68 token/s for prompt processing, with a speed up of up 2.9x/3.0x compared to our baseline.",
+      "identifiers": [
+        "SemanticScholar:e000d1d44e8aeae7835dd009129a9c7203cc455d"
+      ],
+      "semantic_scholar_id": "e000d1d44e8aeae7835dd009129a9c7203cc455d",
+      "canonical_id": "arXiv:2503.17422",
+      "arxiv_id": "2503.17422",
+      "doi": "10.48550/arXiv.2503.17422",
+      "authors": [
+        "J. J. Poveda Rodrigo",
+        "Mohamed Amine Ahmdi",
+        "A. Burrello",
+        "Daniele Jahier Pagliari",
+        "L. Benini"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 627,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Resource Aware Deep Learning Model Partitioning and Allocation for Inference Task in Clusters With Heterogeneous Graphics Processing Units",
+      "source_url": "https://doi.org/10.1109/TCC.2025.3626959",
+      "year": 2025,
+      "published": "2025-10-01",
+      "venue": "IEEE Transactions on Cloud Computing",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Deep learning (DL) models have rapidly evolved, and their scales have become larger. Pipeline parallelism is used to execute a large-scale DL model. In pipeline parallelism, DL models are partitioned and allocated graphics processing units (GPUs) to execute each partition. However, to execute numerous DL services in clusters with heterogeneous GPUs, a DL model partitioning that considers a specific type and number of GPUs available and the GPUs allocated for the service is required. We propose resource aware model partitioning and allocation (RAMPA) to execute more DL services while satisfying the performance requirements. RAMPA minimizes the allocation of important resources for future DL service execution to avoid inhibiting future DL service execution. We define the resource allocation cost based on resource importance. Furthermore, we formulate the impact of model partitioning and allocated resources on service performance. We define an optimization problem to minimize resource allocation costs while satisfying service performance requirements. We evaluated the effectiveness of RAMPA by simulating the execution of DL services in clusters with heterogeneous GPUs. The results demonstrate that more services can be executed while satisfying performance requirements compared to the conventional method. RAMPA enabled efficient GPU utilization to deliver many DL services.",
+      "identifiers": [
+        "SemanticScholar:b9bc6f94fdf465671627b98f78df2205d0778116"
+      ],
+      "semantic_scholar_id": "b9bc6f94fdf465671627b98f78df2205d0778116",
+      "doi": "10.1109/TCC.2025.3626959",
+      "canonical_id": "DOI:10.1109/TCC.2025.3626959",
+      "authors": [
+        "Akishige Ikoma",
+        "Yuichi Ohsita",
+        "M. Murata"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 433,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Latency-Optimal Load Balancing For Distributed MoE Inference",
+      "source_url": "https://doi.org/10.1145/3769695.3771675",
+      "year": 2025,
+      "published": "2025-11-30",
+      "venue": "Proceedings of the 1st Workshop on Inter-networking challenges for AI",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Expert parallelism (EP) has emerged as a promising approach for scaling mixture-of-experts (MoE) inference across multiple devices. However, EP often leads to uneven workload distribution among devices, resulting in degraded performance and inefficient hardware utilization. Prior work addressed this issue by either employing auxiliary loss functions during training to encourage balanced token distribution or by dynamically replicating or reallocating experts across devices during inference. The latter approach can easily adapt to varying workloads, but leads to high data movement overheads that can impact end-to-end latencies and throughput. In this work, we address this issue of high data movement overheads by proposing a novel latency-optimal algorithm for expert replication and reallocation. Our approach is capable of achieving up to a 12.5% reduction in MoE execution latency over naive expert assignment and enables us to load balance 2× more frequently compared to existing approaches in the literature.",
+      "identifiers": [
+        "SemanticScholar:3e20a977de2ac3bee5c23e760c971884794dd60f"
+      ],
+      "semantic_scholar_id": "3e20a977de2ac3bee5c23e760c971884794dd60f",
+      "doi": "10.1145/3769695.3771675",
+      "canonical_id": "DOI:10.1145/3769695.3771675",
+      "authors": [
+        "Venkata Pavan Kumar Miriyala",
+        "German Sviridov",
+        "Bing-Xu Chen",
+        "Haris Javaid"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 373,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:DOI:10.23919/date64628.2025.10993092",
+      "identity_tokens": [
+        "id:DOI:10.23919/date64628.2025.10993092",
+        "id:SemanticScholar:b360def0ef674a686258da0b6932cb9646453f7c",
+        "title:dots drampim optimization for tall and skinny gemm operations in llm inference",
+        "url:https://doi.org/10.23919/DATE64628.2025.10993092"
+      ],
+      "record": {
+        "title": "DOTS: DRAM-PIM Optimization for Tall and Skinny GEMM Operations in LLM Inference",
+        "source_url": "https://doi.org/10.23919/DATE64628.2025.10993092",
+        "year": 2025,
+        "published": "2025-03-31",
+        "venue": "Design, Automation and Test in Europe",
+        "citation_count": 2,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "For large language models (LLMs), increasing token lengths require smaller batch sizes due to increase in memory requirement for KV caching, leading to under-utilization of processing units and memory bandwidth bottleneck in NPUs. To address the challenge, we propose DOTS, a new DRAM-PIM architecture that can handle both GEMV and GEMM efficiently, even outperforming NPUs in GEMM operations when batch sizes are small. The proposed DRAM-PIM reduces power consumption and latency caused by frequent DRAM row activation switching in conventional DRAM PIMs with negligible hardware overhead. Simulation results show that our proposed design achieves throughput improvements of 1.83x, 1.92x, and 1.7x over GPU, NPU, and heterogeneous NPU/PIM systems, respectively, for models as large as or larger than OPT-175B.",
+        "identifiers": [
+          "SemanticScholar:b360def0ef674a686258da0b6932cb9646453f7c"
+        ],
+        "semantic_scholar_id": "b360def0ef674a686258da0b6932cb9646453f7c",
+        "doi": "10.23919/DATE64628.2025.10993092",
+        "canonical_id": "DOI:10.23919/DATE64628.2025.10993092",
+        "authors": [
+          "Gyeonghwan Park",
+          "Sanghyeok Han",
+          "B. Yoon",
+          "Jae-Joon Kim"
+        ],
+        "priority": 2,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 2,
+          "citation_count": 2,
+          "total": 2,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 617,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2503.17422",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2503.17422",
+        "id:SemanticScholar:e000d1d44e8aeae7835dd009129a9c7203cc455d",
+        "id:arXiv:2503.17422",
+        "title:vseek accelerating llm reasoning on openhardware serverclass riscv platforms",
+        "url:https://arxiv.org/abs/2503.17422"
+      ],
+      "record": {
+        "title": "V-Seek: Accelerating LLM Reasoning on Open-hardware Server-class RISC-V Platforms",
+        "source_url": "https://arxiv.org/abs/2503.17422",
+        "year": 2025,
+        "published": "2025-03-21",
+        "venue": "arXiv.org",
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "The recent exponential growth of Large Language Models (LLMs) has relied on GPU-based systems. However, CPUs are emerging as a flexible and lower-cost alternative, especially when targeting inference and reasoning workloads. RISC-V is rapidly gaining traction in this area, given its open and vendor-neutral ISA. However, the RISC-V hardware for LLM workloads and the corresponding software ecosystem are not fully mature and streamlined, given the requirement of domain-specific tuning. This paper aims at filling this gap, focusing on optimizing LLM inference on the Sophon SG2042, the first commercially available many-core RISC-V CPU with vector processing capabilities. On two recent state-of-the-art LLMs optimized for reasoning, DeepSeek R1 Distill Llama 8B and DeepSeek R1 Distill QWEN 14B, we achieve 4.32/2.29 token/s for token generation and 6.54/3.68 token/s for prompt processing, with a speed up of up 2.9x/3.0x compared to our baseline.",
+        "identifiers": [
+          "SemanticScholar:e000d1d44e8aeae7835dd009129a9c7203cc455d"
+        ],
+        "semantic_scholar_id": "e000d1d44e8aeae7835dd009129a9c7203cc455d",
+        "canonical_id": "arXiv:2503.17422",
+        "arxiv_id": "2503.17422",
+        "doi": "10.48550/arXiv.2503.17422",
+        "authors": [
+          "J. J. Poveda Rodrigo",
+          "Mohamed Amine Ahmdi",
+          "A. Burrello",
+          "Daniele Jahier Pagliari",
+          "L. Benini"
+        ],
+        "priority": 1,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 1,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 627,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/tcc.2025.3626959",
+      "identity_tokens": [
+        "id:DOI:10.1109/tcc.2025.3626959",
+        "id:SemanticScholar:b9bc6f94fdf465671627b98f78df2205d0778116",
+        "title:resource aware deep learning model partitioning and allocation for inference task in clusters with heterogeneous graphics processing units",
+        "url:https://doi.org/10.1109/TCC.2025.3626959"
+      ],
+      "record": {
+        "title": "Resource Aware Deep Learning Model Partitioning and Allocation for Inference Task in Clusters With Heterogeneous Graphics Processing Units",
+        "source_url": "https://doi.org/10.1109/TCC.2025.3626959",
+        "year": 2025,
+        "published": "2025-10-01",
+        "venue": "IEEE Transactions on Cloud Computing",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Deep learning (DL) models have rapidly evolved, and their scales have become larger. Pipeline parallelism is used to execute a large-scale DL model. In pipeline parallelism, DL models are partitioned and allocated graphics processing units (GPUs) to execute each partition. However, to execute numerous DL services in clusters with heterogeneous GPUs, a DL model partitioning that considers a specific type and number of GPUs available and the GPUs allocated for the service is required. We propose resource aware model partitioning and allocation (RAMPA) to execute more DL services while satisfying the performance requirements. RAMPA minimizes the allocation of important resources for future DL service execution to avoid inhibiting future DL service execution. We define the resource allocation cost based on resource importance. Furthermore, we formulate the impact of model partitioning and allocated resources on service performance. We define an optimization problem to minimize resource allocation costs while satisfying service performance requirements. We evaluated the effectiveness of RAMPA by simulating the execution of DL services in clusters with heterogeneous GPUs. The results demonstrate that more services can be executed while satisfying performance requirements compared to the conventional method. RAMPA enabled efficient GPU utilization to deliver many DL services.",
+        "identifiers": [
+          "SemanticScholar:b9bc6f94fdf465671627b98f78df2205d0778116"
+        ],
+        "semantic_scholar_id": "b9bc6f94fdf465671627b98f78df2205d0778116",
+        "doi": "10.1109/TCC.2025.3626959",
+        "canonical_id": "DOI:10.1109/TCC.2025.3626959",
+        "authors": [
+          "Akishige Ikoma",
+          "Yuichi Ohsita",
+          "M. Murata"
+        ],
+        "priority": 0,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 0,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 433,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1145/3769695.3771675",
+      "identity_tokens": [
+        "id:DOI:10.1145/3769695.3771675",
+        "id:SemanticScholar:3e20a977de2ac3bee5c23e760c971884794dd60f",
+        "title:latencyoptimal load balancing for distributed moe inference",
+        "url:https://doi.org/10.1145/3769695.3771675"
+      ],
+      "record": {
+        "title": "Latency-Optimal Load Balancing For Distributed MoE Inference",
+        "source_url": "https://doi.org/10.1145/3769695.3771675",
+        "year": 2025,
+        "published": "2025-11-30",
+        "venue": "Proceedings of the 1st Workshop on Inter-networking challenges for AI",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Expert parallelism (EP) has emerged as a promising approach for scaling mixture-of-experts (MoE) inference across multiple devices. However, EP often leads to uneven workload distribution among devices, resulting in degraded performance and inefficient hardware utilization. Prior work addressed this issue by either employing auxiliary loss functions during training to encourage balanced token distribution or by dynamically replicating or reallocating experts across devices during inference. The latter approach can easily adapt to varying workloads, but leads to high data movement overheads that can impact end-to-end latencies and throughput. In this work, we address this issue of high data movement overheads by proposing a novel latency-optimal algorithm for expert replication and reallocation. Our approach is capable of achieving up to a 12.5% reduction in MoE execution latency over naive expert assignment and enables us to load balance 2× more frequently compared to existing approaches in the literature.",
+        "identifiers": [
+          "SemanticScholar:3e20a977de2ac3bee5c23e760c971884794dd60f"
+        ],
+        "semantic_scholar_id": "3e20a977de2ac3bee5c23e760c971884794dd60f",
+        "doi": "10.1145/3769695.3771675",
+        "canonical_id": "DOI:10.1145/3769695.3771675",
+        "authors": [
+          "Venkata Pavan Kumar Miriyala",
+          "German Sviridov",
+          "Bing-Xu Chen",
+          "Haris Javaid"
+        ],
+        "priority": 0,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 0,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 373,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:c1c0cdceb833e6630b835f2d46403095c200739f2f7ffba2ea06c9675385b5c3",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
