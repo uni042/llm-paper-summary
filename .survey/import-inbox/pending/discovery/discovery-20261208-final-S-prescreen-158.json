@@ -1,0 +1,26 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261208-final-S",
+ "reference_main_sha": "e4e29c7437af6f0a99c92cfaa20e3a03cdb74ca8",
+ "record_count": 1,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/APSIPAASC65261.2025.11249034",
+   "identity_tokens": [
+    "DOI:10.1109/APSIPAASC65261.2025.11249034"
+   ],
+   "title": "NOCTUA: A High-Efficiency Reconfigurable NoC-Based Transformer Universal Accelerator",
+   "reason": "NoCベースの再構成可能なTransformer汎用アクセラレータNOCTUAで対象範囲内だが、OpenAlexでclosedと判定されOA版がなく、IEEEの本文を取得できなかった。全文なしでは品質ゲートを満たすResearchを書けないため、試した経路を明記してborderlineとして記録し、再試行は新しいOA証拠がある場合のみとする。",
+   "source_url": "https://doi.org/10.1109/APSIPAASC65261.2025.11249034",
+   "body_check": "prescreen_oa_unavailable: OpenAlex: is_oa=False, oa_status=closed, best_oa_location pdf_url=None, pdf_locations=0; publisher IEEE Xplore subscription-walled; fulltext_not_obtained_closed_access",
+   "first_checked_at": "2026-12-08T20:55:00+09:00",
+   "last_checked_at": "2026-12-08T20:55:00+09:00",
+   "linked_from": [],
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 57
+  }
+ ]
+}
