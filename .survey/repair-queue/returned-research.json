@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact_type": "returned_research_queue",
-  "generated_at": "2026-12-08T11:39:33+00:00",
+  "generated_at": "2026-12-08T11:48:52+00:00",
   "policy": {
     "priority": "before normal Research/Discovery work",
     "assignment": "sha256(canonical_id)[0] mod 3",
@@ -318,38 +318,11 @@
       "worker_run_key": "muse-final-20261124-b14w2"
     },
     {
-      "canonical_id": "arXiv:2312.11488",
-      "title": null,
-      "source_url": "https://arxiv.org/abs/2312.11488",
-      "returned_at": "2026-12-08T11:26:43+00:00",
-      "return_count": 2,
-      "assigned_worker": "scheduled-chat-00",
-      "reason": "blocked_quality",
-      "failures": [
-        "説明不足トリガー: 手法説明量 694 < 700"
-      ],
-      "quality_metrics": {
-        "quality_gate_version": "2026-10-07-v1",
-        "body_chars": 2356,
-        "body_paragraphs": 12,
-        "method_chars": 694,
-        "method_paragraphs": 3,
-        "evaluation_chars": 600,
-        "limitation_chars": 159,
-        "insufficiency_flags": [
-          "手法説明量 694 < 700"
-        ]
-      },
-      "blocked_path": ".survey/import-inbox/blocked/research/2023-2312.11488-keep-your-friends-close-leveraging-affinity-groups-to-accelerate-ai-inference-wo.md",
-      "import_result_path": ".survey/import-inbox/results/research/2023-2312.11488-keep-your-friends-close-leveraging-affinity-groups-to-accelerate-ai-inference-wo.json",
-      "worker_run_key": "muse-20261208-final-Q"
-    },
-    {
       "canonical_id": "arXiv:2309.17361",
-      "title": null,
+      "title": "Network Memory Footprint Compression Through Jointly Learnable Codebooks and Mappings",
       "source_url": "https://arxiv.org/abs/2309.17361",
-      "returned_at": "2026-12-08T11:31:52+00:00",
-      "return_count": 1,
+      "returned_at": "2026-12-08T11:47:04+00:00",
+      "return_count": 2,
       "assigned_worker": "scheduled-chat-45",
       "reason": "blocked_quality",
       "failures": [
@@ -367,9 +340,36 @@
           "評価説明量 495 < 500"
         ]
       },
-      "blocked_path": ".survey/import-inbox/blocked/research/2023-2309.17361-network-memory-footprint-compression-through-jointly-learnable-codebooks-and-mappings.md",
-      "import_result_path": ".survey/import-inbox/results/research/2023-2309.17361-network-memory-footprint-compression-through-jointly-learnable-codebooks-and-mappings.json",
+      "blocked_path": ".survey/import-inbox/blocked/research/retry-research-4f77ed47d4b9--2023-2309.17361-network-memory-footprint-compression-through-jointly-learnable-codebooks-and-mappings.md",
+      "import_result_path": ".survey/import-inbox/results/research/retry-research-4f77ed47d4b9--2023-2309.17361-network-memory-footprint-compression-through-jointly-learnable-codebooks-and-mappings.json",
       "worker_run_key": "muse-20261208-final-ra"
+    },
+    {
+      "canonical_id": "arXiv:2312.11488",
+      "title": "Keep Your Friends Close: Leveraging Affinity Groups to Accelerate AI Inference Workflows",
+      "source_url": "arXiv",
+      "returned_at": "2026-12-08T11:47:06+00:00",
+      "return_count": 3,
+      "assigned_worker": "scheduled-chat-00",
+      "reason": "blocked_quality",
+      "failures": [
+        "説明不足トリガー: 手法説明量 694 < 700"
+      ],
+      "quality_metrics": {
+        "quality_gate_version": "2026-10-07-v1",
+        "body_chars": 2356,
+        "body_paragraphs": 12,
+        "method_chars": 694,
+        "method_paragraphs": 3,
+        "evaluation_chars": 600,
+        "limitation_chars": 159,
+        "insufficiency_flags": [
+          "手法説明量 694 < 700"
+        ]
+      },
+      "blocked_path": ".survey/import-inbox/blocked/research/retry-research-a50d86d9209a--2023-2312.11488-keep-your-friends-close-leveraging-affinity-groups-to-accelerate-ai-inference-wo.md",
+      "import_result_path": ".survey/import-inbox/results/research/retry-research-a50d86d9209a--2023-2312.11488-keep-your-friends-close-leveraging-affinity-groups-to-accelerate-ai-inference-wo.json",
+      "worker_run_key": "muse-20261208-final-Q"
     }
   ]
 }

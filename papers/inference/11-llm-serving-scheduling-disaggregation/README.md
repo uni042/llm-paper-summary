@@ -3,7 +3,7 @@
 複数requestを複数GPU / nodeで処理するLLM servingについて、request順、batch、prefill / decodeのGPU配分、KV再利用・転送、request移動などを調整し、latencyとresource効率を改善する研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（770本）
+## 自動生成の論文一覧（771本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/11-llm-serving-scheduling-disaggregation/)
 
@@ -825,6 +825,10 @@
 - **2026-12 · [DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR](2026-2612.04814-dstreamer-acceptance-aligned-diffusion-streaming-for-high-throughput-ser.md)**  
   実装：[✓](https://github.com/apple-aiml-research/ml-dStreamer) ・ リポジトリ内被引用：0  
   対象モデルのKVキャッシュを共有する単一パス並列ドラフト用アダプタを、拡散蒸留による初期化と、検証で生き残る接頭辞そのものを報酬にする強化学習で訓練し、別個のドラフト用KVキャッシュなしで高同時実行サービングとオンラインRLVRの両方を高速化した。
+
+- **2026-12 · [CENT$: Cost-Efficient Token Serving at Scale](2026-2612.07902-cent-cost-efficient-token-serving-at-scale.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  CXLハイブリッドメモリの内蔵DRAMを、接頭辞取得と転送完了に連動したステージング空間として管理し、テラバイト級の共有KVプールを小さなDRAMで賄う、費用効率を狙った遠隔KVキャッシュ基盤。
 
 - **2026-12 · [CAR-KV: Conditional Visual KV Incremental Delivery for Disaggregated Edge VLM Serving](2026-2612.01105-car-kv-conditional-visual-kv-incremental-delivery-for-disaggregated-edge.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

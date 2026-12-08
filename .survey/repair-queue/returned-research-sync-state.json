@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "1f96c7eab56b9bf83397273c70173b11791ab2be",
+  "base_commit": "629151e1e3c3f1983eea2e98d1d93f3b2e1af157",
   "last_full_scan_at": "2026-12-03T22:40:09+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -2616,6 +2616,14 @@
     "2026-2612.06227-headstart-verifier-guided-parallel-drafting-for-speculative-decoding.json",
     "2026-2612.06276-not-every-token-deserves-softmax.json",
     "2026-2612.06571-phase-aware-orchestration-for-generative-ai-serving-at-the-wireless-edge.json",
+    "2026-2612.07005-ced-loop-depth-looping-for-memory-bound-decoder-inference.json",
+    "2026-2612.07221-depthpivot-moving-the-prefill-decode-boundary-in-llm-serving.json",
+    "2026-2612.07388-riha-an-rram-in-hbm-architecture-for-capacity-and-bandwidth-scaling-in-long-context-llm-inference.json",
+    "2026-2612.07395-minimax-sparse-attention-2-hardware-efficient-long-context-modeling-at-frontier-scale.json",
+    "2026-2612.07603-run-exact-rest-compressed-slot-efficient-recurrent-state-caching-for-hybrid-llm.json",
+    "2026-2612.07680-rider-effective-acceleration-of-rollback-capable-diffusion-language-models.json",
+    "2026-2612.07778-what-a-kv-cache-trace-must-preserve-for-replay.json",
+    "2026-2612.07902-cent-cost-efficient-token-serving-at-scale.json",
     "2026-2b611e85a822-layer-wise-heterogeneity-guided-heterogeneous-pruning-an-llm-compression-method.json",
     "2026-2bee00e318cb-lodar-layered-optimization-for-distributed-adaptive-llm-routing.json",
     "2026-2f321a2441b0-streamlining-long-chain-reasoning-via-differentiable-hierarchical-fusion.json",
@@ -8176,6 +8184,7 @@
     "retry-research-4f391342139a--libfile_da18bfc3945081918b96cf6aca2eff68--2026-2602.22896-dysl-vla-dynamic-static-layer-skipping-research-20261016-1800-scheduled-c.json",
     "retry-research-4f45eb58cfae--libfile_d5d0f1c0574881919a7ba930599ff86f--2026-2606.04050-liftquant-fractional-bitwidth-research-20261016-1430-scheduled-chat-30-r0.json",
     "retry-research-4f71a46b2c49--libfile_83bf42cc3aa08191b70ced95a7bb283b--2607.29591-reskv.json",
+    "retry-research-4f77ed47d4b9--2023-2309.17361-network-memory-footprint-compression-through-jointly-learnable-codebooks-and-mappings.json",
     "retry-research-5003334e2fe3--libfile_618336cd1fd08191beb1ac22c445ad6d--2026-2609.39816-prefix-invariant-fast-matmul-research-20261018-1230-scheduled-chat-30-r01.json",
     "retry-research-50081473d982--libfile_4b5ed874d4ac81919b5ec7e3ecd02469--2026-2609.26368-hysparse2-two-level-kv-sharing-research-quality-repair-20261029-0950-sche.json",
     "retry-research-502ef2a09303--libfile_ae96f206c8d881918b2bae69f0af502b--2026-2605.15206-agentstop-local-agent-energy-research-20261014-0030-scheduled-chat-30-r01.json",
@@ -8522,6 +8531,7 @@
     "retry-research-a47c91d6a3ac--libfile_608715f0ee9881919fd7050286c3bcc9--2024-2407.05690-transact-transitional-activation-pruning-research-20261020-1000-scheduled.json",
     "retry-research-a490d69e96fd--libfile_4773195740408191be0f95d8462c7168--2025-2507.17417-comprehensive-llm-quantization-evaluation-research-20261030-1303-schedule.json",
     "retry-research-a4957a409a45--libfile_39bbd72cc26481919d651249663a0ae4--2026-2606.25091-edge-cloud-speculative-decoding-economics-research-20261016-1730-schedule.json",
+    "retry-research-a50d86d9209a--2023-2312.11488-keep-your-friends-close-leveraging-affinity-groups-to-accelerate-ai-inference-wo.json",
     "retry-research-a5167678ba1e--libfile_f048275ce0e8819195379eba56be6ecd--2026-2607.16721-half-the-experts-all-the-code-research-20261013-1600-scheduled-chat-00-r0.json",
     "retry-research-a55740704ade--libfile_6c0ca3dcff7881919578ee715c8bc008--2026-2603.02096-fluxmem-hierarchical-streaming-video-memory-research-20261014-1745-schedu.json",
     "retry-research-a5fb4e7cebf0--libfile_be5fe8f771f48191ad7b3cb8c47fb260--2025-2511.06247-tetris-chunkwise-dynamic-sequence-parallelism-research-20261019-1900-sche.json",
@@ -61958,8 +61968,8 @@
     },
     "arXiv:2309.17361": {
       "order": [
-        "2026-12-08T11:31:52+00:00",
-        "2023-2309.17361-network-memory-footprint-compression-through-jointly-learnable-codebooks-and-mappings.json"
+        "2026-12-08T11:47:04+00:00",
+        "retry-research-4f77ed47d4b9--2023-2309.17361-network-memory-footprint-compression-through-jointly-learnable-codebooks-and-mappings.json"
       ],
       "status": "blocked_quality",
       "result": {
@@ -61969,7 +61979,7 @@
         "source_sha256": "51ac03d8117ad5a3889737e3f7bb9d44810bbe6d554d3219bc55affbb430b22c",
         "normalized_source_sha256": null,
         "japanese_normalized": false,
-        "blocked_path": ".survey/import-inbox/blocked/research/2023-2309.17361-network-memory-footprint-compression-through-jointly-learnable-codebooks-and-mappings.md",
+        "blocked_path": ".survey/import-inbox/blocked/research/retry-research-4f77ed47d4b9--2023-2309.17361-network-memory-footprint-compression-through-jointly-learnable-codebooks-and-mappings.md",
         "canonical_id": "arXiv:2309.17361",
         "worker_completed_at": "2026-12-08T20:15:42+09:00",
         "worker_run_key": "muse-20261208-final-ra",
@@ -61988,9 +61998,9 @@
         "failures": [
           "説明不足トリガー: 評価説明量 495 < 500"
         ],
-        "processed_at": "2026-12-08T11:31:52+00:00"
+        "processed_at": "2026-12-08T11:47:04+00:00"
       },
-      "return_count": 1
+      "return_count": 2
     },
     "arXiv:2406.15471": {
       "order": [
@@ -63803,8 +63813,8 @@
     },
     "arXiv:2312.11488": {
       "order": [
-        "2026-12-08T11:26:43+00:00",
-        "2023-2312.11488-keep-your-friends-close-leveraging-affinity-groups-to-accelerate-ai-inference-wo.json"
+        "2026-12-08T11:47:06+00:00",
+        "retry-research-a50d86d9209a--2023-2312.11488-keep-your-friends-close-leveraging-affinity-groups-to-accelerate-ai-inference-wo.json"
       ],
       "status": "blocked_quality",
       "result": {
@@ -63814,7 +63824,7 @@
         "source_sha256": "293366bffaa41726478870e883a676e5cc5eac54fe6e1e9d57d4dd1952a9fc7c",
         "normalized_source_sha256": null,
         "japanese_normalized": false,
-        "blocked_path": ".survey/import-inbox/blocked/research/2023-2312.11488-keep-your-friends-close-leveraging-affinity-groups-to-accelerate-ai-inference-wo.md",
+        "blocked_path": ".survey/import-inbox/blocked/research/retry-research-a50d86d9209a--2023-2312.11488-keep-your-friends-close-leveraging-affinity-groups-to-accelerate-ai-inference-wo.md",
         "canonical_id": "arXiv:2312.11488",
         "worker_completed_at": "2026-12-08T20:25:00+09:00",
         "worker_run_key": "muse-20261208-final-Q",
@@ -63833,9 +63843,9 @@
         "failures": [
           "説明不足トリガー: 手法説明量 694 < 700"
         ],
-        "processed_at": "2026-12-08T11:26:43+00:00"
+        "processed_at": "2026-12-08T11:47:06+00:00"
       },
-      "return_count": 2
+      "return_count": 3
     },
     "arXiv:2312.15388": {
       "order": [
@@ -64293,6 +64303,78 @@
         "2026-2612.06571-phase-aware-orchestration-for-generative-ai-serving-at-the-wireless-edge.json"
       ],
       "status": "already_represented",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.07005": {
+      "order": [
+        "2026-12-08T11:46:36+00:00",
+        "2026-2612.07005-ced-loop-depth-looping-for-memory-bound-decoder-inference.json"
+      ],
+      "status": "already_represented",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.07221": {
+      "order": [
+        "2026-12-08T11:46:40+00:00",
+        "2026-2612.07221-depthpivot-moving-the-prefill-decode-boundary-in-llm-serving.json"
+      ],
+      "status": "already_represented",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.07388": {
+      "order": [
+        "2026-12-08T11:46:42+00:00",
+        "2026-2612.07388-riha-an-rram-in-hbm-architecture-for-capacity-and-bandwidth-scaling-in-long-context-llm-inference.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.07395": {
+      "order": [
+        "2026-12-08T11:46:46+00:00",
+        "2026-2612.07395-minimax-sparse-attention-2-hardware-efficient-long-context-modeling-at-frontier-scale.json"
+      ],
+      "status": "already_represented",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.07603": {
+      "order": [
+        "2026-12-08T11:46:50+00:00",
+        "2026-2612.07603-run-exact-rest-compressed-slot-efficient-recurrent-state-caching-for-hybrid-llm.json"
+      ],
+      "status": "already_represented",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.07680": {
+      "order": [
+        "2026-12-08T11:46:52+00:00",
+        "2026-2612.07680-rider-effective-acceleration-of-rollback-capable-diffusion-language-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.07778": {
+      "order": [
+        "2026-12-08T11:46:56+00:00",
+        "2026-2612.07778-what-a-kv-cache-trace-must-preserve-for-replay.json"
+      ],
+      "status": "already_represented",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.07902": {
+      "order": [
+        "2026-12-08T11:46:58+00:00",
+        "2026-2612.07902-cent-cost-efficient-token-serving-at-scale.json"
+      ],
+      "status": "imported",
       "result": null,
       "return_count": 0
     }
@@ -80713,6 +80795,15 @@
     ],
     "arxiv:2612.06276": [
       "papers/inference/07-kv-cache-optimization-compression/2026-2612.06276-not-every-token-deserves-softmax.md"
+    ],
+    "arxiv:2612.07388": [
+      "papers/inference/15-inference-simulation-emulation/2026-2612.07388-riha-an-rram-in-hbm-architecture-for-capacity-and-bandwidth-scaling-in-l.md"
+    ],
+    "arxiv:2612.07680": [
+      "papers/inference/99-other-inference-systems/2026-2612.07680-rider-effective-acceleration-of-rollback-capable-diffusion-language-mode.md"
+    ],
+    "arxiv:2612.07902": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.07902-cent-cost-efficient-token-serving-at-scale.md"
     ]
   }
 }

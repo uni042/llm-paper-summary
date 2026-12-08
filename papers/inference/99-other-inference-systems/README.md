@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（1053本）
+## 自動生成の論文一覧（1054本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -549,6 +549,10 @@
 - **2026-12 · [Toward an Adaptive Optimizer for Generative Inference with Large Language Models](2026-2612.05420-toward-an-adaptive-optimizer-for-generative-inference-with-large-languag.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   LLM推論の最適化選択を人手の静的設定から外すため、トークン列・KV状態・モデル束縛の論理状態と論理制約で生成を表し、コストモデルで物理プランを選び、状態変化に応じて物理・論理の再計画を行う適応型最適化器のビジョンを提示し、H100とA100の2つのケーススタディで物理実現間の最大1.9倍のスループット差と配置予測の有効性を示した。
+
+- **2026-12 · [Rider: Effective Acceleration of Rollback-Capable Diffusion Language Models](2026-2612.07680-rider-effective-acceleration-of-rollback-capable-diffusion-language-mode.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  予測が連続一致した位置のKVを再利用し、確信度の低下が大きい候補だけをロールバックすることで、ロールバック可能な拡散言語モデルの再計算と無駄なステップを同時に削り、最大7.50倍に高速化した。
 
 - **2026-12 · [MLP Cache: A Post-Hoc Memory-Compute Trade-off for Transformer Inference](2026-2612.02874-mlp-cache-a-post-hoc-memory-compute-trade-off-for-transformer-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -2249,7 +2253,7 @@
 ### 2年前（2025-01〜2025-12）
 
 - **2025-08 · [Dream 7B: Diffusion Large Language Models](2025-2508.15487-dream-7b-diffusion-large-language-models.md)**  
-  実装：[✓](https://github.com/DreamLM/Dream) ・ リポジトリ内被引用：175  
+  実装：[✓](https://github.com/DreamLM/Dream) ・ リポジトリ内被引用：176  
   自己回帰モデルから初期化した70億拡散言語モデルで、系列全体の反復復元により計画課題と任意順生成を強化し、推論反復数で品質と速度を調整する。
 
 - **2025-03 · [Block Diffusion: Interpolating Between Autoregressive and Diffusion Language Models](2025-2503.09573-block-diffusion-interpolating-between-autoregressive-and-diffusion-langu.md)**  
