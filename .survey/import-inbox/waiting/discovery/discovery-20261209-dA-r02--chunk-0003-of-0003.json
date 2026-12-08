@@ -1,0 +1,195 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261209-dA-r02::chunk-0003-of-0003",
+  "reference_main_sha": "1cf1d34362a3c9aca9cc0d854a147731f506d108",
+  "record_count": 10,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.03869",
+      "identity_tokens": [
+        "arXiv:2605.03869"
+      ],
+      "title": "On Adaptivity in Zeroth-Order Optimization",
+      "reason": "要旨を確認した結果、本論文は「We investigate the effectiveness of adaptive zeroth-order (ZO) optimization for memory-constrained fine-tuning」とあるように学習・ファインチューニング側の高速化が主目的で、推論システムへの具体的な適用が確認できないため、凍結範囲としてunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2605.03869",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md",
+        "papers/inference/99-other-inference-systems/2026-2601.08584-ministral-3.md"
+      ],
+      "worklist_rank": 71
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.02869",
+      "identity_tokens": [
+        "arXiv:2606.02869"
+      ],
+      "title": "ZOAF: Towards Efficient Zeroth-Order Optimization for Analog/RF Circuit Design",
+      "reason": "要旨を確認した結果、本論文は「Circuit optimization is an indispensable step in analog/RF IC design. Classical fast gradient-based optimizati」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2606.02869",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md",
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md"
+      ],
+      "worklist_rank": 72
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.17347",
+      "identity_tokens": [
+        "arXiv:2607.17347"
+      ],
+      "title": "Adapting Embedding Models for Agent Capability Retrieval",
+      "reason": "要旨を確認した結果、本論文は「Open agent marketplaces list native agents, tool bundles, and reusable skill packages in the same search inter」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2607.17347",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2502.20576-omnirouter-budget-and-performance-controllable-multi-llm-routing.md",
+        "papers/inference/23-model-routing-cascades/2025-2506.16655-arch-router-aligning-llm-routing-with-human-preferences.md",
+        "papers/inference/99-other-inference-systems/2025-2502.20576-omnirouter-budget-and-performance-controllable-multi-llm-routing.md"
+      ],
+      "worklist_rank": 72
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.3390/fi18050265",
+      "identity_tokens": [
+        "DOI:10.3390/fi18050265"
+      ],
+      "title": "Graph-Aware Scheduling for Multi-Agent Workflows in Edge-Cloud Environments",
+      "reason": "要旨を確認した結果、本論文は「Multi-agent workflows have emerged as an important execution pattern for intelligent applications, where speci」とあるように対象がLLM推論システムの技術（サービング、KVキャッシュ、量子化、デコード等）とは異なる主題であり、直接の技術的貢献が確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.3390/fi18050265",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2504.00434-hera-hybrid-edge-cloud-resource-allocation-for-cost-efficient-ai-agents.md",
+        "papers/survey/09-edge-llm/2025-2410.11845-edge-llm-review.md"
+      ],
+      "worklist_rank": 74
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.04651",
+      "identity_tokens": [
+        "arXiv:2605.04651"
+      ],
+      "title": "FAAST: Forward-Only Associative Learning via Closed-Form Fast Weights for Test-Time Supervised Adaptation",
+      "reason": "要旨を確認した結果、本論文は「Adapting pretrained models typically involves a trade-off between the high training costs of backpropagation a」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2605.04651",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md",
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md"
+      ],
+      "worklist_rank": 74
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.03738",
+      "identity_tokens": [
+        "arXiv:2607.03738"
+      ],
+      "title": "Attending to Multimodal Generation One Token at a Time",
+      "reason": "要旨を確認した結果、本論文は「Multimodal large language models (MLLMs) generate responses autoregressively, integrating visual and linguisti」とあるように推論・モデル効率化に関連するものの、推論システムへの直接貢献の機構や適用先が要旨では不明瞭で即Researchの根拠が弱いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2607.03738",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/04-conditional-computation/2025-2503.13108-lifting-the-veil-on-visual-information-flow-in-mllms-unlocking-pathways-.md",
+        "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+      ],
+      "worklist_rank": 74
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.15510",
+      "identity_tokens": [
+        "arXiv:2505.15510"
+      ],
+      "title": "Visual Thoughts: A Unified Perspective of Understanding Multimodal Chain-of-Thought",
+      "reason": "要旨を確認した結果、本論文は「Large Vision-Language Models (LVLMs) have achieved significant success in multimodal tasks, with multimodal ch」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2505.15510",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/04-conditional-computation/2025-2503.13108-lifting-the-veil-on-visual-information-flow-in-mllms-unlocking-pathways-.md",
+        "papers/inference/99-other-inference-systems/2019-1905.10650-are-sixteen-heads-really-better-than-one.md"
+      ],
+      "worklist_rank": 75
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.12427",
+      "identity_tokens": [
+        "arXiv:2610.12427"
+      ],
+      "title": "FastBench: Can Streaming VLMs Perceive High-Dynamic Real-World Streams?",
+      "reason": "要旨を確認した結果、本論文は「Streaming Video Large Language Models (VLMs) enable continuous video understanding, yet existing benchmarks fo」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2610.12427",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2406.11816-videollm-online-online-video-large-language-model-for-streaming-video.md",
+        "papers/inference/99-other-inference-systems/2025-2503.06220-streammind-unlocking-full-frame-rate-streaming-video-dialogue-through-ev.md"
+      ],
+      "worklist_rank": 75
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2404.07060",
+      "identity_tokens": [
+        "arXiv:2404.07060"
+      ],
+      "title": "Groundedness in Retrieval-augmented Long-form Generation: An Empirical Study",
+      "reason": "要旨を確認した結果、本論文は「We present an empirical study of groundedness in long-form question answering (LFQA) by retrieval-augmented la」とあるように学習・ファインチューニング側の高速化が主目的で、推論システムへの具体的な適用が確認できないため、凍結範囲としてunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2404.07060",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2023-2310.09044-kcts-knowledge-constrained-tree-search-decoding-with-token-level-halluci.md",
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "worklist_rank": 76
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2501.02020",
+      "identity_tokens": [
+        "arXiv:2501.02020"
+      ],
+      "title": "Enhancing Uncertainty Modeling with Semantic Graph for Hallucination Detection",
+      "reason": "要旨を確認した結果、本論文は「Large Language Models (LLMs) are prone to hallucination with non-factual or unfaithful statements, which under」とあるように推論・モデル効率化に関連するものの、推論システムへの直接貢献の機構や適用先が要旨では不明瞭で即Researchの根拠が弱いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2501.02020",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2023-2310.09044-kcts-knowledge-constrained-tree-search-decoding-with-token-level-halluci.md",
+        "papers/inference/99-other-inference-systems/2024-2404.10136-language-model-cascades-token-level-uncertainty-and-beyond.md"
+      ],
+      "worklist_rank": 76
+    }
+  ],
+  "parent_run_key": "muse-20261209-dA-r02",
+  "chunk_index": 3,
+  "chunk_count": 3,
+  "source_record_count": 50
+}

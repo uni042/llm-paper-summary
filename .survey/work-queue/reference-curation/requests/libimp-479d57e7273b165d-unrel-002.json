@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-479d57e7273b165d-unrel-002",
+  "operation": "mark_unrelated",
+  "canonical_id": "arXiv:2610.02199",
+  "reason": "要旨を確認した結果、本論文は「Full-parameter fine-tuning of large language models (LLMs) incurs substantial optimizer state memory overhead,」とあるように学習・ファインチューニング側の高速化が主目的で、推論システムへの具体的な適用が確認できないため、凍結範囲としてunrelatedとした。",
+  "title": "TACO: Ternary Absolute-max Column-wise One-sparse Optimizer for LLM Fine-Tuning",
+  "identity_tokens": [
+    "arXiv:2610.02199"
+  ],
+  "linked_from": [
+    "papers/inference/99-other-inference-systems/2021-2110.02861-8-bit-optimizers-via-block-wise-quantization.md",
+    "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md"
+  ],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-479d57e7273b",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}
