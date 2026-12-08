@@ -1,0 +1,917 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261209-dA-r01",
+  "reference_main_sha": "1cf1d34362a3c9aca9cc0d854a147731f506d108",
+  "record_count": 50,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.27189",
+      "identity_tokens": [
+        "arXiv:2609.27189"
+      ],
+      "title": "ZOCheck: CPU-Shadow Checkpointing for Zeroth-Order LLM Fine-Tuning",
+      "reason": "要旨を確認した結果、本論文は「Zeroth-order (ZO) optimization is an attractive option for memory-efficient LLM fine-tuning, but its fault tol」とあるように学習・ファインチューニング側の高速化が主目的で、推論システムへの具体的な適用が確認できないため、凍結範囲としてunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2609.27189",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md",
+        "papers/inference/99-other-inference-systems/2023-075d73797107-gemini-fast-failure-recovery-in-distributed-training-with-in-memory-chec.md",
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md"
+      ],
+      "worklist_rank": 7
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.10610",
+      "identity_tokens": [
+        "arXiv:2611.10610"
+      ],
+      "title": "Efficient LLM Adaptation with Forward-Only Passes",
+      "reason": "要旨を確認した結果、本論文は「Large language model (LLM) inference serving is undergoing rapid growth and large-scale deployment, motivating」に示されるようにinference servingに関する具体的な推論システム機構を提案し、LLM推論の効率化へ直接貢献するためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2611.10610",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md",
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md",
+        "papers/inference/99-other-inference-systems/2024-2405.15877-basis-selection-low-rank-decomposition-of-pretrained-large-language-mode.md"
+      ],
+      "worklist_rank": 7
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.02199",
+      "identity_tokens": [
+        "arXiv:2610.02199"
+      ],
+      "title": "TACO: Ternary Absolute-max Column-wise One-sparse Optimizer for LLM Fine-Tuning",
+      "reason": "要旨を確認した結果、本論文は「Full-parameter fine-tuning of large language models (LLMs) incurs substantial optimizer state memory overhead,」とあるように学習・ファインチューニング側の高速化が主目的で、推論システムへの具体的な適用が確認できないため、凍結範囲としてunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2610.02199",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2110.02861-8-bit-optimizers-via-block-wise-quantization.md",
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md"
+      ],
+      "worklist_rank": 12
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.12401",
+      "identity_tokens": [
+        "arXiv:2604.12401"
+      ],
+      "title": "Three Birds, One Stone: Solving the Communication-Memory-Privacy Trilemma in LLM Fine-tuning Over Wireless Networks with Zeroth-Order Optimization",
+      "reason": "要旨を確認した結果、本論文は「Federated Learning (FL) offers a promising pathway for collaboratively fine-tuning Large Language Models (LLMs」とあるように推論・モデル効率化に関連するものの、推論システムへの直接貢献の機構や適用先が要旨では不明瞭で即Researchの根拠が弱いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2604.12401",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2104.04473-efficient-large-scale-language-model-training-on-gpu-clusters-using-mega.md",
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md"
+      ],
+      "worklist_rank": 13
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/AICAS57966.2023.10168656",
+      "identity_tokens": [
+        "DOI:10.1109/AICAS57966.2023.10168656"
+      ],
+      "title": "Deep Learning Compiler Optimization on Multi-Chiplet Architecture",
+      "reason": "要旨を確認した結果、本論文は「Multi-chiplet architecture can provide a high-performance solution for new tasks such as deep learning models.」とあるように対象がLLM推論システムの技術（サービング、KVキャッシュ、量子化、デコード等）とは異なる主題であり、直接の技術的貢献が確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1109/AICAS57966.2023.10168656",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1807.08887-supporting-very-large-models-using-automatic-dataflow-graph-partitioning.md",
+        "papers/inference/99-other-inference-systems/2021-2112.04041-a-transferable-approach-for-partitioning-machine-learning-models-on-mult.md"
+      ],
+      "worklist_rank": 15
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2511.16943",
+      "identity_tokens": [
+        "arXiv:2511.16943"
+      ],
+      "title": "RASTP: Representation-Aware Semantic Token Pruning for Generative Recommendation with Semantic Identifiers",
+      "reason": "要旨を確認した結果、本論文は「Generative recommendation systems typically leverage Semantic Identifiers (SIDs), which represent each item as」に示されるようにkv cacheに関する具体的な推論システム機構を提案し、LLM推論の効率化へ直接貢献するためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2511.16943",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2024-2406.12335-attention-score-is-not-all-you-need-for-token-importance-indicator-in-kv.md",
+        "papers/inference/07-kv-cache-optimization-compression/2025-2507.00715-earn-efficient-inference-acceleration-for-llm-based-generative-recommend.md"
+      ],
+      "worklist_rank": 15
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/TPDS.2024.3431189",
+      "identity_tokens": [
+        "DOI:10.1109/TPDS.2024.3431189"
+      ],
+      "title": "ElasticBatch: A Learning-Augmented Elastic Scheduling System for Batch Inference on MIG",
+      "reason": "要旨を確認した結果、本論文は「As deep learning (DL) technologies become ubiquitous, GPU clusters are deployed for inference tasks with consi」に示されるようにscheduling.*(llm|inference)に関する具体的な推論システム機構を提案し、LLM推論の効率化へ直接貢献するためacceptとした。",
+      "source_url": "https://doi.org/10.1109/TPDS.2024.3431189",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2020-2006.02464-serving-dnns-like-clockwork-performance-predictability-from-the-bottom-u.md",
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2022-2202.13481-paris-and-elsa-an-elastic-scheduling-algorithm-for-reconfigurable-multi-.md"
+      ],
+      "worklist_rank": 16
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.13675",
+      "identity_tokens": [
+        "arXiv:2611.13675"
+      ],
+      "title": "OpticalRAG: Pixel-Space Compression for Token-Efficient Retrieval-Augmented Generation",
+      "reason": "要旨を確認した結果、本論文は「Retrieval-augmented generation (RAG) is bottlenecked by the token budget of large language models: feeding lon」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2611.13675",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2506.05167-ecorag-evidentiality-guided-compression-for-long-context-rag.md",
+        "papers/inference/99-other-inference-systems/2025-2510.18234-deepseek-ocr-contexts-optical-compression.md"
+      ],
+      "worklist_rank": 16
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.04558",
+      "identity_tokens": [
+        "arXiv:2512.04558"
+      ],
+      "title": "On the Limits of Test-Time Compute: Sequential Reward Filtering for Better Inference",
+      "reason": "要旨を確認した結果、本論文は「Test-time compute (TTC) has become an increasingly prominent paradigm for enhancing large language models (LLM」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2512.04558",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md",
+        "papers/inference/99-other-inference-systems/2025-2505.18149-first-finish-search-efficient-test-time-scaling-in-large-language-models.md"
+      ],
+      "worklist_rank": 17
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1016/j.suscom.2026.101347",
+      "identity_tokens": [
+        "DOI:10.1016/j.suscom.2026.101347"
+      ],
+      "title": "Data-driven multi-objective optimization of ML inference hardware configurations for energy, performance and cost",
+      "reason": "要旨を確認した結果、本論文は「Selecting ML inference hardware requires balancing energy, performance, and cost, a core sustainable computing」とあるように推論・モデル効率化に関連するものの、推論システムへの直接貢献の機構や適用先が要旨では不明瞭で即Researchの根拠が弱いためborderlineとした。",
+      "source_url": "https://doi.org/10.1016/j.suscom.2026.101347",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2407.03583-loki-a-system-for-serving-ml-inference-pipelines-with-hardware-and-accur.md",
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2024-slo-aware-gpu-dvfs-for-energy-efficient-llm-inference-serving.md"
+      ],
+      "worklist_rank": 19
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.10644",
+      "identity_tokens": [
+        "arXiv:2601.10644"
+      ],
+      "title": "RoutIR: Fast Serving of Retrieval Pipelines for Retrieval-Augmented Generation",
+      "reason": "要旨を確認した結果、本論文は「Retrieval models are key components of Retrieval-Augmented Generation (RAG) systems, which generate search que」とあるように推論・モデル効率化に関連するものの、推論システムへの直接貢献の機構や適用先が要旨では不明瞭で即Researchの根拠が弱いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2601.10644",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2405.13792-xrag-extreme-context-compression-for-retrieval-augmented-generation-with.md",
+        "papers/inference/99-other-inference-systems/2025-2506.05167-ecorag-evidentiality-guided-compression-for-long-context-rag.md"
+      ],
+      "worklist_rank": 19
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.06914",
+      "identity_tokens": [
+        "arXiv:2602.06914"
+      ],
+      "title": "Seeing Beyond Redundancy: Task Complexity's Role in Vision Token Specialization in VLLMs",
+      "reason": "要旨を確認した結果、本論文は「Vision capabilities in vision large language models (VLLMs) have consistently lagged behind their linguistic c」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2602.06914",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/04-conditional-computation/2025-2503.13108-lifting-the-veil-on-visual-information-flow-in-mllms-unlocking-pathways-.md",
+        "papers/inference/99-other-inference-systems/2024-2410.17247-pyramiddrop-accelerating-your-large-vision-language-models-via-pyramid-v.md"
+      ],
+      "worklist_rank": 21
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.17290",
+      "identity_tokens": [
+        "arXiv:2604.17290"
+      ],
+      "title": "Probabilistic Programs of Thought",
+      "reason": "要旨を確認した結果、本論文は「LLMs are widely used for code generation and mathematical reasoning tasks where they are required to generate 」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2604.17290",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md",
+        "papers/inference/99-other-inference-systems/2025-2504.13139-syntactic-and-semantic-control-of-large-language-models-via-sequential-m.md"
+      ],
+      "worklist_rank": 21
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.17537",
+      "identity_tokens": [
+        "arXiv:2605.17537"
+      ],
+      "title": "Self-supervised Hierarchical Visual Reasoning with World Model",
+      "reason": "要旨を確認した結果、本論文は「3D open-world environments with adversarial opponents remain a core challenge for reinforcement learning due t」とあるように対象がLLM推論システムの技術（サービング、KVキャッシュ、量子化、デコード等）とは異なる主題であり、直接の技術的貢献が確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2605.17537",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2506.07639-fast-ecot-efficient-embodied-chain-of-thought-via-thoughts-reuse.md",
+        "papers/inference/99-other-inference-systems/2026-2601.09708-fast-thinkact-efficient-vision-language-action-reasoning-via-verbalizabl.md"
+      ],
+      "worklist_rank": 22
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.17679",
+      "identity_tokens": [
+        "arXiv:2610.17679"
+      ],
+      "title": "Dynamic K-Head: Difficulty-Supervised Budget Selection for Continuous Latent Reasoning",
+      "reason": "要旨を確認した結果、本論文は「Chain-of-thought (CoT) improves reasoning but incurs substantial autoregressive rationale cost. Continuous CoT」とあるように対象がLLM推論システムの技術（サービング、KVキャッシュ、量子化、デコード等）とは異なる主題であり、直接の技術的貢献が確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2610.17679",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2502.21074-codi-compressing-chain-of-thought-into-continuous-space-via-self-distill.md",
+        "papers/inference/99-other-inference-systems/2025-2506.18582-parallel-continuous-chain-of-thought-with-jacobi-iteration.md"
+      ],
+      "worklist_rank": 22
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.34598",
+      "identity_tokens": [
+        "arXiv:2609.34598"
+      ],
+      "title": "Summarize Before Grounding: Query-Guided Chunk Condensation for Long-Video Temporal Grounding",
+      "reason": "要旨を確認した結果、本論文は「Video temporal grounding (VTG) aims to localize the video interval corresponding to a language query. Recent l」とあるように対象がLLM推論システムの技術（サービング、KVキャッシュ、量子化、デコード等）とは異なる主題であり、直接の技術的貢献が確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2609.34598",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/04-conditional-computation/2025-2503.13108-lifting-the-veil-on-visual-information-flow-in-mllms-unlocking-pathways-.md",
+        "papers/inference/99-other-inference-systems/2024-2410.17434-longvu-spatiotemporal-adaptive-compression-for-long-video-language-under.md"
+      ],
+      "worklist_rank": 23
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.08296",
+      "identity_tokens": [
+        "arXiv:2610.08296"
+      ],
+      "title": "OxiGen: Oxidation-State-Aware Crystal Generation",
+      "reason": "要旨を確認した結果、本論文は「Generative models have the potential to accelerate inorganic materials discovery by enabling inverse design, b」とあるように推論・モデル効率化に関連するものの、推論システムへの直接貢献の機構や適用先が要旨では不明瞭で即Researchの根拠が弱いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2610.08296",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2505.23061-dingo-constrained-inference-for-diffusion-llms.md",
+        "papers/inference/99-other-inference-systems/2026-2607.07026-constrained-decoding-for-diffusion-language-models-via-efficient-inferen.md"
+      ],
+      "worklist_rank": 23
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.19890",
+      "identity_tokens": [
+        "arXiv:2610.19890"
+      ],
+      "title": "Frustratingly Easy Majority Voting Using Length Conditioning",
+      "reason": "要旨を確認した結果、本論文は「Majority Voting (MV) is a simple and widely used strategy which improves the reasoning accuracy of Large Langu」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2610.19890",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2501.00663-titans-learning-to-memorize-at-test-time.md",
+        "papers/inference/99-other-inference-systems/2025-2505.18149-first-finish-search-efficient-test-time-scaling-in-large-language-models.md"
+      ],
+      "worklist_rank": 23
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.29934",
+      "identity_tokens": [
+        "arXiv:2610.29934"
+      ],
+      "title": "ToM2Vec: Continuous Theory-of-Mind Tokens for Multi-Agent Coordination",
+      "reason": "要旨を確認した結果、本論文は「Forming an accurate theory-of-mind (ToM) is key to successful multi-agent collaboration and requires reasoning」とあるように推論・モデル効率化に関連するものの、推論システムへの直接貢献の機構や適用先が要旨では不明瞭で即Researchの根拠が弱いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2610.29934",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2502.21074-codi-compressing-chain-of-thought-into-continuous-space-via-self-distill.md",
+        "papers/inference/99-other-inference-systems/2025-2506.18582-parallel-continuous-chain-of-thought-with-jacobi-iteration.md"
+      ],
+      "worklist_rank": 24
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.11177",
+      "identity_tokens": [
+        "arXiv:2611.11177"
+      ],
+      "title": "When Are Nearby Experts Composable? Cross-Task Model Merging in Neural Thickets",
+      "reason": "要旨を確認した結果、本論文は「Random perturbations around a shared checkpoint can produce experts for distinct tasks, but shared origin does」とあるように対象がLLM推論システムの技術（サービング、KVキャッシュ、量子化、デコード等）とは異なる主題であり、直接の技術的貢献が確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2611.11177",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md",
+        "papers/inference/99-other-inference-systems/2026-2601.09473-simmerge-learning-to-select-merge-operators-from-similarity-signals.md"
+      ],
+      "worklist_rank": 24
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2504.20740",
+      "identity_tokens": [
+        "arXiv:2504.20740"
+      ],
+      "title": "Formal and Empirical Study of Metadata-Based Profiling for Resource Management in the Computing Continuum",
+      "reason": "要旨を確認した結果、本論文は「We present and formalize a general approach for profiling workload by leveraging only a priori available stati」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2504.20740",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2402.18789-flexllm-token-level-co-serving-of-llm-inference-and-finetuning.md",
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2407.03583-loki-a-system-for-serving-ml-inference-pipelines-with-hardware-and-accur.md"
+      ],
+      "worklist_rank": 25
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.06271",
+      "identity_tokens": [
+        "arXiv:2610.06271"
+      ],
+      "title": "VLA-ZO: Fast Zeroth-Order Adaptation for Vision-Language-Action Models",
+      "reason": "要旨を確認した結果、本論文は「Adapting vision-language-action (VLA) models to deployment-time distribution shifts is important for reliable 」とあるように推論・モデル効率化に関連するものの、推論システムへの直接貢献の機構や適用先が要旨では不明瞭で即Researchの根拠が弱いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2610.06271",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md",
+        "papers/inference/21-static-structured-pruning/2025-2506.01844-smolvla-a-vision-language-action-model-for-affordable-and-efficient-robo.md",
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md",
+        "papers/inference/99-other-inference-systems/2025-2506.01844-smolvla-a-vision-language-action-model-for-affordable-and-efficient-robo.md"
+      ],
+      "worklist_rank": 34
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.24969",
+      "identity_tokens": [
+        "arXiv:2611.24969"
+      ],
+      "title": "Global Importance Estimation for KV Cache Eviction",
+      "reason": "要旨を確認した結果、本論文は「Memory consumption of the key-value (KV) cache remains a central bottleneck for long-context LLM inference. We」に示されるようにkv cacheに関する具体的な推論システム機構を提案し、LLM推論の効率化へ直接貢献するためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2611.24969",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2025-2505.10951-subgcache-accelerating-graph-based-rag-with-subgraph-level-kv-cache.md",
+        "papers/inference/99-other-inference-systems/2025-2506.07334-graph-kv-breaking-sequence-via-injecting-structural-biases-into-large-la.md"
+      ],
+      "worklist_rank": 36
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.24002",
+      "identity_tokens": [
+        "arXiv:2603.24002"
+      ],
+      "title": "Stochastic Dimension Zeroth-Order Estimator: Stable and Memory-Efficient Training of PINNs",
+      "reason": "要旨を確認した結果、本論文は「Physics-Informed Neural Networks (PINNs) for high-dimensional and high-order partial differential equations (P」とあるように対象がLLM推論システムの技術（サービング、KVキャッシュ、量子化、デコード等）とは異なる主題であり、直接の技術的貢献が確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2603.24002",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md",
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md"
+      ],
+      "worklist_rank": 37
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.00650",
+      "identity_tokens": [
+        "arXiv:2605.00650"
+      ],
+      "title": "AdaMeZO: Adam-style Zeroth-Order Optimizer for LLM Fine-tuning Without Maintaining the Moments",
+      "reason": "要旨を確認した結果、本論文は「Fine-tuning LLMs is necessary for various dedicated downstream tasks, but classic backpropagation-based fine-t」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2605.00650",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md",
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md",
+        "papers/inference/99-other-inference-systems/2024-2406.16793-adam-mini-use-fewer-learning-rates-to-gain-more.md"
+      ],
+      "worklist_rank": 37
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2402.15173",
+      "identity_tokens": [
+        "arXiv:2402.15173"
+      ],
+      "title": "Second-Order Fine-Tuning without Pain for LLMs: A Hessian Informed Zeroth-Order Optimizer",
+      "reason": "要旨を確認した結果、本論文は「Fine-tuning large language models (LLMs) with classic first-order optimizers entails prohibitive GPU memory du」とあるように学習・ファインチューニング側の高速化が主目的で、推論システムへの具体的な適用が確認できないため、凍結範囲としてunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2402.15173",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md",
+        "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+      ],
+      "worklist_rank": 38
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2506.09034",
+      "identity_tokens": [
+        "arXiv:2506.09034"
+      ],
+      "title": "FZOO: Fast Zeroth-Order Optimizer for Fine-Tuning Large Language Models towards Adam-Scale Speed",
+      "reason": "要旨を確認した結果、本論文は「Fine-tuning large language models (LLMs) often faces GPU memory bottlenecks: the backward pass of first-order 」に示されるようにinference.*gpuに関する具体的な推論システム機構を提案し、LLM推論の効率化へ直接貢献するためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2506.09034",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md",
+        "papers/inference/99-other-inference-systems/2021-2110.02861-8-bit-optimizers-via-block-wise-quantization.md"
+      ],
+      "worklist_rank": 38
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.02688",
+      "identity_tokens": [
+        "arXiv:2611.02688"
+      ],
+      "title": "Accelerating LLM Pretraining with Zeroth-Order Curvature on Idle Serving Compute",
+      "reason": "要旨を確認した結果、本論文は「LLM pretraining is increasingly compute-intensive, while substantial inference serving compute remains idle du」に示されるようにinference servingに関する具体的な推論システム機構を提案し、LLM推論の効率化へ直接貢献するためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2611.02688",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md",
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md"
+      ],
+      "worklist_rank": 38
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2312.13000",
+      "identity_tokens": [
+        "arXiv:2312.13000"
+      ],
+      "title": "Accelerator-driven Data Arrangement to Minimize Transformers Run-time on Multi-core Architectures",
+      "reason": "要旨を確認した結果、本論文は「The increasing complexity of transformer models in artificial intelligence expands their computational costs, 」とあるように推論・モデル効率化に関連するものの、推論システムへの直接貢献の機構や適用先が要旨では不明瞭で即Researchの根拠が弱いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2312.13000",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2022-37529f12d426-efa-trans-an-efficient-and-flexible-acceleration-architecture-for-transf.md",
+        "papers/inference/99-other-inference-systems/2020-2007.08563-ftrans-energy-efficient-acceleration-of-transformers-using-fpga.md"
+      ],
+      "worklist_rank": 39
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.04710",
+      "identity_tokens": [
+        "arXiv:2601.04710"
+      ],
+      "title": "Steering the Noise: Turning Random Perturbations Into Effective Descent for Memory-Efficient LLM Fine-Tuning",
+      "reason": "要旨を確認した結果、本論文は「Fine-tuning large language models (LLMs) achieves strong performance but is often limited by the memory overhe」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2601.04710",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/01-offload-hierarchical-memory/2021-2101.06840-zero-offload-democratizing-billion-scale-model-training.md",
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md"
+      ],
+      "worklist_rank": 40
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.03019",
+      "identity_tokens": [
+        "arXiv:2602.03019"
+      ],
+      "title": "FedKRSO: Communication and Memory Efficient Federated Fine-Tuning of Large Language Models",
+      "reason": "要旨を確認した結果、本論文は「Fine-tuning is essential to adapt general-purpose large language models (LLMs) to domain-specific tasks. As a 」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2602.03019",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md",
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md"
+      ],
+      "worklist_rank": 40
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.04436",
+      "identity_tokens": [
+        "arXiv:2603.04436"
+      ],
+      "title": "ZorBA: Zeroth-order Federated Fine-tuning of LLMs with Heterogeneous Block Activation",
+      "reason": "要旨を確認した結果、本論文は「Federated fine-tuning of large language models (LLMs) enables collaborative tuning across distributed clients.」とあるように学習・ファインチューニング側の高速化が主目的で、推論システムへの具体的な適用が確認できないため、凍結範囲としてunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2603.04436",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md",
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md"
+      ],
+      "worklist_rank": 40
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2401.04343",
+      "identity_tokens": [
+        "arXiv:2401.04343"
+      ],
+      "title": "Private Fine-tuning of Large Language Models with Zeroth-order Optimization",
+      "reason": "要旨を確認した結果、本論文は「Differentially private stochastic gradient descent (DP-SGD) allows models to be trained in a privacy-preservin」とあるように学習・ファインチューニング側の高速化が主目的で、推論システムへの具体的な適用が確認できないため、凍結範囲としてunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2401.04343",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md",
+        "papers/training/01-training-offload-memory-systems/2019-1910.02054-zero.md"
+      ],
+      "worklist_rank": 41
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.09511",
+      "identity_tokens": [
+        "arXiv:2603.09511"
+      ],
+      "title": "TrainDeeploy: Hardware-Accelerated Parameter-Efficient Fine-Tuning of Small Transformer Models at the Extreme Edge",
+      "reason": "要旨を確認した結果、本論文は「On-device tuning of deep neural networks enables long-term adaptation at the edge while preserving data privac」とあるように推論・モデル効率化に関連するものの、推論システムへの直接貢献の機構や適用先が要旨では不明瞭で即Researchの根拠が弱いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2603.09511",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/09-kernel-runtime-compilation/2024-2408.04413-deeploy-enabling-energy-efficient-deployment-of-small-language-models-on.md",
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md"
+      ],
+      "worklist_rank": 41
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.35947",
+      "identity_tokens": [
+        "arXiv:2609.35947"
+      ],
+      "title": "FluxLite: Inference-Time Proposal Control for Discrete Diffusion Models",
+      "reason": "要旨を確認した結果、本論文は「Many inference-time tasks for pretrained discrete diffusion models and diffusion language models reduce to dra」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2609.35947",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/22-diffusion-decoding-efficiency/2026-2602.01842-prism-efficient-test-time-scaling-via-hierarchical-search-and-self-verif.md",
+        "papers/inference/99-other-inference-systems/2025-2504.13139-syntactic-and-semantic-control-of-large-language-models-via-sequential-m.md",
+        "papers/inference/99-other-inference-systems/2026-2602.01842-prism-efficient-test-time-scaling-via-hierarchical-search-and-self-verif.md"
+      ],
+      "worklist_rank": 41
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2501.01059",
+      "identity_tokens": [
+        "arXiv:2501.01059"
+      ],
+      "title": "Dynamic Attention-Guided Context Decoding for Mitigating Context Faithfulness Hallucinations in Large Language Models",
+      "reason": "要旨を確認した結果、本論文は「Large language models (LLMs) often exhibit Context Faithfulness Hallucinations, where outputs deviate from ret」とあるように推論・モデル効率化に関連するものの、推論システムへの直接貢献の機構や適用先が要旨では不明瞭で即Researchの根拠が弱いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2501.01059",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2023-2309.17453-streamingllm.md",
+        "papers/inference/15-inference-simulation-emulation/2023-2310.09044-kcts-knowledge-constrained-tree-search-decoding-with-token-level-halluci.md"
+      ],
+      "worklist_rank": 42
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.23657",
+      "identity_tokens": [
+        "arXiv:2505.23657"
+      ],
+      "title": "Active Layer-Contrastive Decoding Reduces Hallucination in Large Language Model Generation",
+      "reason": "要旨を確認した結果、本論文は「Recent decoding methods improve the factuality of large language models (LLMs) by refining how the next token 」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2505.23657",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2024-2405.04434-deepseek-v2-mla.md",
+        "papers/inference/15-inference-simulation-emulation/2023-2310.09044-kcts-knowledge-constrained-tree-search-decoding-with-token-level-halluci.md"
+      ],
+      "worklist_rank": 42
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2508.17670",
+      "identity_tokens": [
+        "arXiv:2508.17670"
+      ],
+      "title": "CoCoA: Confidence and Context-Aware Adaptive Decoding for Resolving Knowledge Conflicts in Large Language Models",
+      "reason": "要旨を確認した結果、本論文は「Faithful generation in large language models (LLMs) is challenged by knowledge conflicts between parametric me」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2508.17670",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2023-2310.09044-kcts-knowledge-constrained-tree-search-decoding-with-token-level-halluci.md",
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "worklist_rank": 42
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/COINS69995.2026.11715626",
+      "identity_tokens": [
+        "DOI:10.1109/COINS69995.2026.11715626"
+      ],
+      "title": "Memory Energy Efficiency for Edge LLM Inference in AIoT Platforms",
+      "reason": "要旨を確認した結果、本論文は「The usage of Large Language Models (LLMs) in Internet of Things (IoT) applications is severely limited by the 」とあるように推論・モデル効率化に関連するものの、推論システムへの直接貢献の機構や適用先が要旨では不明瞭で即Researchの根拠が弱いためborderlineとした。",
+      "source_url": "https://doi.org/10.1109/COINS69995.2026.11715626",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/16-weight-quantization-compression/2025-2503.11663-meadow-memory-efficient-dataflow-and-data-packing-for-low-power-edge-llm.md",
+        "papers/inference/99-other-inference-systems/2025-2505.03745-accllm-accelerating-long-context-llm-inference-via-algorithm-hardware-co.md"
+      ],
+      "worklist_rank": 43
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2502.11513",
+      "identity_tokens": [
+        "arXiv:2502.11513"
+      ],
+      "title": "MaZO: Masked Zeroth-Order Optimization for Multi-Task Fine-Tuning of Large Language Models",
+      "reason": "要旨を確認した結果、本論文は「Large language models have demonstrated exceptional capabilities across diverse tasks, but their fine-tuning d」とあるように学習・ファインチューニング側の高速化が主目的で、推論システムへの具体的な適用が確認できないため、凍結範囲としてunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2502.11513",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md",
+        "papers/inference/99-other-inference-systems/2023-2301.00774-sparsegpt-massive-language-models-can-be-accurately-pruned-in-one-shot.md"
+      ],
+      "worklist_rank": 43
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/TMC.2026.3733238",
+      "identity_tokens": [
+        "DOI:10.1109/TMC.2026.3733238"
+      ],
+      "title": "Scaling LLMs via Collaboration: Efficient LLM Inference Across Resource-Constrained Devices",
+      "reason": "要旨を確認した結果、本論文は「Large language models (LLMs) deliver remarkable capabilities but remain difficult to deploy on memory- and com」に示されるようにdecoding.*(accelerat|speedup|latency)に関する具体的な推論システム機構を提案し、LLM推論の効率化へ直接貢献するためacceptとした。",
+      "source_url": "https://doi.org/10.1109/TMC.2026.3733238",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2412.15127-adaptive-pruning-for-large-language-models-with-structural-importance-aw.md",
+        "papers/inference/99-other-inference-systems/2025-2502.17728-llm-inference-acceleration-via-efficient-operation-fusion.md"
+      ],
+      "worklist_rank": 44
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3795866.3844151",
+      "identity_tokens": [
+        "DOI:10.1145/3795866.3844151"
+      ],
+      "title": "Prism: Efficient Zeroth-Order Fine-Tuning for On-Device LLMs",
+      "reason": "要旨を確認した結果、本論文は「On-device fine-tuning of Large Language Models (LLMs) is becoming increasingly important for personalized AI a」とあるように推論・モデル効率化に関連するものの、推論システムへの直接貢献の機構や適用先が要旨では不明瞭で即Researchの根拠が弱いためborderlineとした。",
+      "source_url": "https://doi.org/10.1145/3795866.3844151",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md",
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md"
+      ],
+      "worklist_rank": 44
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.18181",
+      "identity_tokens": [
+        "arXiv:2602.18181"
+      ],
+      "title": "SeedFlood: A Step Toward Scalable Decentralized Fine-Tuning of LLMs",
+      "reason": "要旨を確認した結果、本論文は「This work presents SeedFlood, a new approach to decentralized LLM fine-tuning designed to scale across large m」とあるように学習・ファインチューニング側の高速化が主目的で、推論システムへの具体的な適用が確認できないため、凍結範囲としてunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2602.18181",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/01-offload-hierarchical-memory/2022-2209.01188-petals-collaborative-inference-and-fine-tuning-of-large-models.md",
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md"
+      ],
+      "worklist_rank": 45
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.10503",
+      "identity_tokens": [
+        "arXiv:2605.10503"
+      ],
+      "title": "SLASH the Sink: Sharpening Structural Attention Inside LLMs",
+      "reason": "要旨を確認した結果、本論文は「Large Language Models (LLMs) show remarkable semantic understanding but often struggle with structural underst」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2605.10503",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2023-2309.17453-streamingllm.md",
+        "papers/inference/99-other-inference-systems/2025-2506.07334-graph-kv-breaking-sequence-via-injecting-structural-biases-into-large-la.md"
+      ],
+      "worklist_rank": 45
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.18886",
+      "identity_tokens": [
+        "arXiv:2505.18886"
+      ],
+      "title": "KerZOO: Kernel Function Informed Zeroth-Order Optimization for Accurate and Accelerated LLM Fine-Tuning",
+      "reason": "要旨を確認した結果、本論文は「Large language models (LLMs) have demonstrated impressive capabilities across numerous NLP tasks. Nevertheless」とあるように学習・ファインチューニング側の高速化が主目的で、推論システムへの具体的な適用が確認できないため、凍結範囲としてunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2505.18886",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md",
+        "papers/inference/99-other-inference-systems/2022-2211.10438-smoothquant-accurate-and-efficient-post-training-quantization-for-large-language-models.md"
+      ],
+      "worklist_rank": 46
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.03209",
+      "identity_tokens": [
+        "arXiv:2606.03209"
+      ],
+      "title": "DECA: Decentralizing Block-Wise Adam for Efficient LLM Full-Parameter Fine-Tuning on Non-IID Data",
+      "reason": "要旨を確認した結果、本論文は「Fine-tuning large language models (LLMs) in privacy-sensitive and resource-constrained environments remains ch」とあるように学習・ファインチューニング側の高速化が主目的で、推論システムへの具体的な適用が確認できないため、凍結範囲としてunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2606.03209",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/01-offload-hierarchical-memory/2021-2101.06840-zero-offload-democratizing-billion-scale-model-training.md",
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md",
+        "papers/inference/99-other-inference-systems/2024-2406.16793-adam-mini-use-fewer-learning-rates-to-gain-more.md"
+      ],
+      "worklist_rank": 46
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.10792",
+      "identity_tokens": [
+        "arXiv:2611.10792"
+      ],
+      "title": "Zeroth-Order Riemannian Optimization on Fixed-Rank Manifolds for LLM Fine-Tuning",
+      "reason": "要旨を確認した結果、本論文は「Zeroth-order (ZO) optimization finds descent directions from function values alone without backpropagation, ma」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2611.10792",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md",
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md"
+      ],
+      "worklist_rank": 46
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2506.17264",
+      "identity_tokens": [
+        "arXiv:2506.17264"
+      ],
+      "title": "OAT-Rephrase: Optimization-Aware Training Data Rephrasing for Zeroth-Order LLM Fine-Tuning",
+      "reason": "要旨を確認した結果、本論文は「Fine-tuning large language models (LLMs) using zeroth-order optimization (ZO) offers a memory-efficient altern」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2506.17264",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2024-372ed2e92fcc-in-defense-of-structural-sparse-adapters-for-concurrent-llm-serving.md",
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md"
+      ],
+      "worklist_rank": 47
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2507.20067",
+      "identity_tokens": [
+        "arXiv:2507.20067"
+      ],
+      "title": "PITA: Preference-Guided Inference-Time Alignment for LLM Post-Training",
+      "reason": "要旨を確認した結果、本論文は「Inference-time alignment enables large language models (LLMs) to generate outputs aligned with end-user prefer」とあるように推論・モデル効率化に関連するものの、推論システムへの直接貢献の機構や適用先が要旨では不明瞭で即Researchの根拠が弱いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2507.20067",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2023-2310.09044-kcts-knowledge-constrained-tree-search-decoding-with-token-level-halluci.md",
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+      ],
+      "worklist_rank": 47
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.02190",
+      "identity_tokens": [
+        "arXiv:2610.02190"
+      ],
+      "title": "Trust the Direction, Search the Step: Zero-and-First-Order Methods for LLM Fine-Tuning",
+      "reason": "要旨を確認した結果、本論文は「Step-size selection remains a central challenge in large-scale neural network optimization; conservative steps」とあるように学習・ファインチューニング側の高速化が主目的で、推論システムへの具体的な適用が確認できないため、凍結範囲としてunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2610.02190",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md",
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md"
+      ],
+      "worklist_rank": 48
+    }
+  ]
+}
