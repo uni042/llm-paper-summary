@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-479d57e7273b165d-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2604.12401",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2604.12401",
+    "identity_tokens": [
+      "arXiv:2604.12401"
+    ],
+    "reason": "要旨を確認した結果、本論文は「Federated Learning (FL) offers a promising pathway for collaboratively fine-tuning Large Language Models (LLMs」とあるように推論・モデル効率化に関連するものの、推論システムへの直接貢献の機構や適用先が要旨では不明瞭で即Researchの根拠が弱いためborderlineとした。",
+    "first_checked_at": "2026-12-08T22:22:47+00:00",
+    "last_checked_at": "2026-12-08T22:22:47+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2021-2104.04473-efficient-large-scale-language-model-training-on-gpu-clusters-using-mega.md",
+      "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Three Birds, One Stone: Solving the Communication-Memory-Privacy Trilemma in LLM Fine-tuning Over Wireless Networks with Zeroth-Order Optimization"
+  },
+  "processed_at": "2026-12-08T22:22:47+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-479d57e7273b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

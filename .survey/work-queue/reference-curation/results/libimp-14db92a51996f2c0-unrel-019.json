@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-14db92a51996f2c0-unrel-019",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2512.13638",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2512.13638",
+    "identity_tokens": [
+      "arXiv:2512.13638"
+    ],
+    "reason": "要旨を確認した結果、本論文は「Tile-based many-Processing Element (PE) accelerators can achieve competitive performance on General Matrix Mul」とあるように対象がLLM推論システムの技術（サービング、KVキャッシュ、量子化、デコード等）とは異なる主題であり、直接の技術的貢献が確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-08T22:22:46+00:00",
+    "last_checked_at": "2026-12-08T22:22:46+00:00",
+    "linked_from": [
+      "papers/inference/09-kernel-runtime-compilation/2025-2502.04563-waferllm-large-language-model-inference-at-wafer-scale.md",
+      "papers/inference/15-inference-simulation-emulation/2025-2505.18824-flatattention-dataflow-and-fabric-collectives-co-optimization-for-effici.md"
+    ],
+    "title": "Design in Tiles: Automating GEMM Deployment on Tile-Based Many-PE Accelerators"
+  },
+  "processed_at": "2026-12-08T22:22:46+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-14db92a51996",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

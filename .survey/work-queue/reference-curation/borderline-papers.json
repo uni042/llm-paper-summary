@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-08T22:20:45+00:00",
-  "record_count": 13386,
+  "updated_at": "2026-12-08T22:22:51+00:00",
+  "record_count": 13446,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -216866,6 +216866,972 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Training at Long Context via an Adaptive-Size Refreshable Memory"
+    },
+    "arXiv:2506.04430": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2506.04430",
+      "identity_tokens": [
+        "arXiv:2506.04430"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Fine-tuning Large Language Models (LLMs) is essential for adapting pre-trained models to downstream tasks. Yet」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:45+00:00",
+      "last_checked_at": "2026-12-08T22:22:45+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md",
+        "papers/inference/99-other-inference-systems/2021-2110.02861-8-bit-optimizers-via-block-wise-quantization.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Leveraging Coordinate Momentum in SignSGD and Muon: Memory-Optimized Zero-Order"
+    },
+    "arXiv:2510.14703": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.14703",
+      "identity_tokens": [
+        "arXiv:2510.14703"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Large language models (LLMs) excel at function calling, but inference scaling has been explored mainly for uns」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:46+00:00",
+      "last_checked_at": "2026-12-08T22:22:46+00:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2023-2310.09044-kcts-knowledge-constrained-tree-search-decoding-with-token-level-halluci.md",
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "ToolPRM: Fine-Grained Inference Scaling of Structured Outputs for Function Calling"
+    },
+    "arXiv:2505.20237": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.20237",
+      "identity_tokens": [
+        "arXiv:2505.20237"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Efficient deployment of large audio-language models for speech translation remains challenging due to their si」とあるように推論・モデル効率化に関連するものの、推論システムへの直接貢献の機構や適用先が要旨では不明瞭で即Researchの根拠が弱いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:46+00:00",
+      "last_checked_at": "2026-12-08T22:22:46+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2004.03844-on-the-effect-of-dropping-layers-of-pre-trained-transformer-models.md",
+        "papers/inference/99-other-inference-systems/2025-2503.06291-iterabre-iterative-recovery-aided-block-reduction.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Efficient Speech Translation through Model Compression and Knowledge Distillation"
+    },
+    "arXiv:2506.21833": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2506.21833",
+      "identity_tokens": [
+        "arXiv:2506.21833"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Forward-mode automatic differentiation (FmAD) and zero-order (ZO) optimization are increasingly proposed as me」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:46+00:00",
+      "last_checked_at": "2026-12-08T22:22:46+00:00",
+      "linked_from": [
+        "papers/inference/16-weight-quantization-compression/2022-2210.17323-gptq.md",
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Memory Savings at What Cost? A Study of Alternatives to Backpropagation"
+    },
+    "arXiv:2412.20251": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2412.20251",
+      "identity_tokens": [
+        "arXiv:2412.20251"
+      ],
+      "reason": "要旨を確認した結果、本論文は「The rapid development of LLMs has sparked extensive research into their factual knowledge. Current works find 」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:46+00:00",
+      "last_checked_at": "2026-12-08T22:22:46+00:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2023-2310.09044-kcts-knowledge-constrained-tree-search-decoding-with-token-level-halluci.md",
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "ComparisonQA: Evaluating Factuality Robustness of LLMs Through Knowledge Frequency Control and Uncertainty"
+    },
+    "arXiv:2410.12040": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2410.12040",
+      "identity_tokens": [
+        "arXiv:2410.12040"
+      ],
+      "reason": "要旨を確認した結果、本論文は「While Large Language Models (LLMs) have showcased remarkable proficiency in reasoning, there is still a concer」とあるように推論・モデル効率化に関連するものの、推論システムへの直接貢献の機構や適用先が要旨では不明瞭で即Researchの根拠が弱いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:46+00:00",
+      "last_checked_at": "2026-12-08T22:22:46+00:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2023-2310.09044-kcts-knowledge-constrained-tree-search-decoding-with-token-level-halluci.md",
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Concept-Reversed Winograd Schema Challenge: Evaluating and Improving Robust Reasoning in Large Language Models via Abstraction"
+    },
+    "arXiv:2505.20573": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.20573",
+      "identity_tokens": [
+        "arXiv:2505.20573"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Large language models (LLMs) have demonstrated strong performance in various robot control tasks. However, the」とあるように推論・モデル効率化に関連するものの、推論システムへの直接貢献の機構や適用先が要旨では不明瞭で即Researchの根拠が弱いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:46+00:00",
+      "last_checked_at": "2026-12-08T22:22:46+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md",
+        "papers/inference/99-other-inference-systems/2025-2504.13139-syntactic-and-semantic-control-of-large-language-models-via-sequential-m.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Collision- and Reachability-Aware Multi-Robot Control with Grounded LLM Planners"
+    },
+    "arXiv:2508.16070": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2508.16070",
+      "identity_tokens": [
+        "arXiv:2508.16070"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Approximately 283 million people worldwide live with visual impairments, motivating increasing research into l」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:46+00:00",
+      "last_checked_at": "2026-12-08T22:22:46+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2406.11816-videollm-online-online-video-large-language-model-for-streaming-video.md",
+        "papers/inference/19-inference-evaluation-benchmarking/2025-2505.09498-flash-vl-2b-optimizing-vision-language-model-performance-for-ultra-low-l.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Less Redundancy: Boosting Practicality of Vision Language Model in Walking Assistants"
+    },
+    "arXiv:2603.09642": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.09642",
+      "identity_tokens": [
+        "arXiv:2603.09642"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Modern edge applications increasingly require multi-DNN inference systems to execute tasks on heterogeneous pr」とあるように推論・モデル効率化に関連するものの、推論システムへの直接貢献の機構や適用先が要旨では不明瞭で即Researchの根拠が弱いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:46+00:00",
+      "last_checked_at": "2026-12-08T22:22:46+00:00",
+      "linked_from": [
+        "papers/inference/08-edge-on-device-llm-systems/2024-2406.06282-powerinfer-2-fast-large-language-model-inference-on-a-smartphone.md",
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2407.03583-loki-a-system-for-serving-ml-inference-pipelines-with-hardware-and-accur.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Multi-DNN Inference of Sparse Models on Edge SoCs"
+    },
+    "arXiv:2407.05718": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2407.05718",
+      "identity_tokens": [
+        "arXiv:2407.05718"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Grounding external knowledge can enhance the factuality of responses in dialogue generation. However, excessiv」とあるように推論・モデル効率化に関連するものの、推論システムへの直接貢献の機構や適用先が要旨では不明瞭で即Researchの根拠が弱いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:46+00:00",
+      "last_checked_at": "2026-12-08T22:22:46+00:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2023-2310.09044-kcts-knowledge-constrained-tree-search-decoding-with-token-level-halluci.md",
+        "papers/inference/99-other-inference-systems/2023-2310.06694-sheared-llama-accelerating-language-model-pre-training-via-structured-pr.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Factuality and Diversity Reconciled Decoding Method for Knowledge-Grounded Dialogue Generation"
+    },
+    "arXiv:2504.20740": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2504.20740",
+      "identity_tokens": [
+        "arXiv:2504.20740"
+      ],
+      "reason": "要旨を確認した結果、本論文は「We present and formalize a general approach for profiling workload by leveraging only a priori available stati」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:47+00:00",
+      "last_checked_at": "2026-12-08T22:22:47+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2402.18789-flexllm-token-level-co-serving-of-llm-inference-and-finetuning.md",
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2407.03583-loki-a-system-for-serving-ml-inference-pipelines-with-hardware-and-accur.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Formal and Empirical Study of Metadata-Based Profiling for Resource Management in the Computing Continuum"
+    },
+    "arXiv:2610.06271": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.06271",
+      "identity_tokens": [
+        "arXiv:2610.06271"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Adapting vision-language-action (VLA) models to deployment-time distribution shifts is important for reliable 」とあるように推論・モデル効率化に関連するものの、推論システムへの直接貢献の機構や適用先が要旨では不明瞭で即Researchの根拠が弱いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:47+00:00",
+      "last_checked_at": "2026-12-08T22:22:47+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md",
+        "papers/inference/21-static-structured-pruning/2025-2506.01844-smolvla-a-vision-language-action-model-for-affordable-and-efficient-robo.md",
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md",
+        "papers/inference/99-other-inference-systems/2025-2506.01844-smolvla-a-vision-language-action-model-for-affordable-and-efficient-robo.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "VLA-ZO: Fast Zeroth-Order Adaptation for Vision-Language-Action Models"
+    },
+    "arXiv:2605.00650": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.00650",
+      "identity_tokens": [
+        "arXiv:2605.00650"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Fine-tuning LLMs is necessary for various dedicated downstream tasks, but classic backpropagation-based fine-t」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:47+00:00",
+      "last_checked_at": "2026-12-08T22:22:47+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md",
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md",
+        "papers/inference/99-other-inference-systems/2024-2406.16793-adam-mini-use-fewer-learning-rates-to-gain-more.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "AdaMeZO: Adam-style Zeroth-Order Optimizer for LLM Fine-tuning Without Maintaining the Moments"
+    },
+    "arXiv:2312.13000": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2312.13000",
+      "identity_tokens": [
+        "arXiv:2312.13000"
+      ],
+      "reason": "要旨を確認した結果、本論文は「The increasing complexity of transformer models in artificial intelligence expands their computational costs, 」とあるように推論・モデル効率化に関連するものの、推論システムへの直接貢献の機構や適用先が要旨では不明瞭で即Researchの根拠が弱いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:47+00:00",
+      "last_checked_at": "2026-12-08T22:22:47+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2022-37529f12d426-efa-trans-an-efficient-and-flexible-acceleration-architecture-for-transf.md",
+        "papers/inference/99-other-inference-systems/2020-2007.08563-ftrans-energy-efficient-acceleration-of-transformers-using-fpga.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Accelerator-driven Data Arrangement to Minimize Transformers Run-time on Multi-core Architectures"
+    },
+    "arXiv:2601.04710": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.04710",
+      "identity_tokens": [
+        "arXiv:2601.04710"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Fine-tuning large language models (LLMs) achieves strong performance but is often limited by the memory overhe」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:47+00:00",
+      "last_checked_at": "2026-12-08T22:22:47+00:00",
+      "linked_from": [
+        "papers/inference/01-offload-hierarchical-memory/2021-2101.06840-zero-offload-democratizing-billion-scale-model-training.md",
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Steering the Noise: Turning Random Perturbations Into Effective Descent for Memory-Efficient LLM Fine-Tuning"
+    },
+    "arXiv:2602.03019": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.03019",
+      "identity_tokens": [
+        "arXiv:2602.03019"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Fine-tuning is essential to adapt general-purpose large language models (LLMs) to domain-specific tasks. As a 」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:47+00:00",
+      "last_checked_at": "2026-12-08T22:22:47+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md",
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "FedKRSO: Communication and Memory Efficient Federated Fine-Tuning of Large Language Models"
+    },
+    "arXiv:2603.09511": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.09511",
+      "identity_tokens": [
+        "arXiv:2603.09511"
+      ],
+      "reason": "要旨を確認した結果、本論文は「On-device tuning of deep neural networks enables long-term adaptation at the edge while preserving data privac」とあるように推論・モデル効率化に関連するものの、推論システムへの直接貢献の機構や適用先が要旨では不明瞭で即Researchの根拠が弱いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:47+00:00",
+      "last_checked_at": "2026-12-08T22:22:47+00:00",
+      "linked_from": [
+        "papers/inference/09-kernel-runtime-compilation/2024-2408.04413-deeploy-enabling-energy-efficient-deployment-of-small-language-models-on.md",
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "TrainDeeploy: Hardware-Accelerated Parameter-Efficient Fine-Tuning of Small Transformer Models at the Extreme Edge"
+    },
+    "arXiv:2609.35947": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.35947",
+      "identity_tokens": [
+        "arXiv:2609.35947"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Many inference-time tasks for pretrained discrete diffusion models and diffusion language models reduce to dra」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:47+00:00",
+      "last_checked_at": "2026-12-08T22:22:47+00:00",
+      "linked_from": [
+        "papers/inference/22-diffusion-decoding-efficiency/2026-2602.01842-prism-efficient-test-time-scaling-via-hierarchical-search-and-self-verif.md",
+        "papers/inference/99-other-inference-systems/2025-2504.13139-syntactic-and-semantic-control-of-large-language-models-via-sequential-m.md",
+        "papers/inference/99-other-inference-systems/2026-2602.01842-prism-efficient-test-time-scaling-via-hierarchical-search-and-self-verif.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "FluxLite: Inference-Time Proposal Control for Discrete Diffusion Models"
+    },
+    "arXiv:2501.01059": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2501.01059",
+      "identity_tokens": [
+        "arXiv:2501.01059"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Large language models (LLMs) often exhibit Context Faithfulness Hallucinations, where outputs deviate from ret」とあるように推論・モデル効率化に関連するものの、推論システムへの直接貢献の機構や適用先が要旨では不明瞭で即Researchの根拠が弱いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:47+00:00",
+      "last_checked_at": "2026-12-08T22:22:47+00:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2023-2309.17453-streamingllm.md",
+        "papers/inference/15-inference-simulation-emulation/2023-2310.09044-kcts-knowledge-constrained-tree-search-decoding-with-token-level-halluci.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Dynamic Attention-Guided Context Decoding for Mitigating Context Faithfulness Hallucinations in Large Language Models"
+    },
+    "arXiv:2505.23657": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.23657",
+      "identity_tokens": [
+        "arXiv:2505.23657"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Recent decoding methods improve the factuality of large language models (LLMs) by refining how the next token 」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:47+00:00",
+      "last_checked_at": "2026-12-08T22:22:47+00:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2024-2405.04434-deepseek-v2-mla.md",
+        "papers/inference/15-inference-simulation-emulation/2023-2310.09044-kcts-knowledge-constrained-tree-search-decoding-with-token-level-halluci.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Active Layer-Contrastive Decoding Reduces Hallucination in Large Language Model Generation"
+    },
+    "arXiv:2508.17670": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2508.17670",
+      "identity_tokens": [
+        "arXiv:2508.17670"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Faithful generation in large language models (LLMs) is challenged by knowledge conflicts between parametric me」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:47+00:00",
+      "last_checked_at": "2026-12-08T22:22:47+00:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2023-2310.09044-kcts-knowledge-constrained-tree-search-decoding-with-token-level-halluci.md",
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "CoCoA: Confidence and Context-Aware Adaptive Decoding for Resolving Knowledge Conflicts in Large Language Models"
+    },
+    "DOI:10.1109/coins69995.2026.11715626": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/coins69995.2026.11715626",
+      "identity_tokens": [
+        "DOI:10.1109/coins69995.2026.11715626"
+      ],
+      "reason": "要旨を確認した結果、本論文は「The usage of Large Language Models (LLMs) in Internet of Things (IoT) applications is severely limited by the 」とあるように推論・モデル効率化に関連するものの、推論システムへの直接貢献の機構や適用先が要旨では不明瞭で即Researchの根拠が弱いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:47+00:00",
+      "last_checked_at": "2026-12-08T22:22:47+00:00",
+      "linked_from": [
+        "papers/inference/16-weight-quantization-compression/2025-2503.11663-meadow-memory-efficient-dataflow-and-data-packing-for-low-power-edge-llm.md",
+        "papers/inference/99-other-inference-systems/2025-2505.03745-accllm-accelerating-long-context-llm-inference-via-algorithm-hardware-co.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Memory Energy Efficiency for Edge LLM Inference in AIoT Platforms"
+    },
+    "arXiv:2604.12401": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.12401",
+      "identity_tokens": [
+        "arXiv:2604.12401"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Federated Learning (FL) offers a promising pathway for collaboratively fine-tuning Large Language Models (LLMs」とあるように推論・モデル効率化に関連するものの、推論システムへの直接貢献の機構や適用先が要旨では不明瞭で即Researchの根拠が弱いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:47+00:00",
+      "last_checked_at": "2026-12-08T22:22:47+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2104.04473-efficient-large-scale-language-model-training-on-gpu-clusters-using-mega.md",
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Three Birds, One Stone: Solving the Communication-Memory-Privacy Trilemma in LLM Fine-tuning Over Wireless Networks with Zeroth-Order Optimization"
+    },
+    "arXiv:2611.13675": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.13675",
+      "identity_tokens": [
+        "arXiv:2611.13675"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Retrieval-augmented generation (RAG) is bottlenecked by the token budget of large language models: feeding lon」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:47+00:00",
+      "last_checked_at": "2026-12-08T22:22:47+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2506.05167-ecorag-evidentiality-guided-compression-for-long-context-rag.md",
+        "papers/inference/99-other-inference-systems/2025-2510.18234-deepseek-ocr-contexts-optical-compression.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "OpticalRAG: Pixel-Space Compression for Token-Efficient Retrieval-Augmented Generation"
+    },
+    "arXiv:2512.04558": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.04558",
+      "identity_tokens": [
+        "arXiv:2512.04558"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Test-time compute (TTC) has become an increasingly prominent paradigm for enhancing large language models (LLM」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:47+00:00",
+      "last_checked_at": "2026-12-08T22:22:47+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md",
+        "papers/inference/99-other-inference-systems/2025-2505.18149-first-finish-search-efficient-test-time-scaling-in-large-language-models.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "On the Limits of Test-Time Compute: Sequential Reward Filtering for Better Inference"
+    },
+    "DOI:10.1016/j.suscom.2026.101347": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1016/j.suscom.2026.101347",
+      "identity_tokens": [
+        "DOI:10.1016/j.suscom.2026.101347"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Selecting ML inference hardware requires balancing energy, performance, and cost, a core sustainable computing」とあるように推論・モデル効率化に関連するものの、推論システムへの直接貢献の機構や適用先が要旨では不明瞭で即Researchの根拠が弱いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:47+00:00",
+      "last_checked_at": "2026-12-08T22:22:47+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2407.03583-loki-a-system-for-serving-ml-inference-pipelines-with-hardware-and-accur.md",
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2024-slo-aware-gpu-dvfs-for-energy-efficient-llm-inference-serving.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Data-driven multi-objective optimization of ML inference hardware configurations for energy, performance and cost"
+    },
+    "arXiv:2601.10644": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.10644",
+      "identity_tokens": [
+        "arXiv:2601.10644"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Retrieval models are key components of Retrieval-Augmented Generation (RAG) systems, which generate search que」とあるように推論・モデル効率化に関連するものの、推論システムへの直接貢献の機構や適用先が要旨では不明瞭で即Researchの根拠が弱いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:47+00:00",
+      "last_checked_at": "2026-12-08T22:22:47+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2405.13792-xrag-extreme-context-compression-for-retrieval-augmented-generation-with.md",
+        "papers/inference/99-other-inference-systems/2025-2506.05167-ecorag-evidentiality-guided-compression-for-long-context-rag.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "RoutIR: Fast Serving of Retrieval Pipelines for Retrieval-Augmented Generation"
+    },
+    "arXiv:2602.06914": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.06914",
+      "identity_tokens": [
+        "arXiv:2602.06914"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Vision capabilities in vision large language models (VLLMs) have consistently lagged behind their linguistic c」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:47+00:00",
+      "last_checked_at": "2026-12-08T22:22:47+00:00",
+      "linked_from": [
+        "papers/inference/04-conditional-computation/2025-2503.13108-lifting-the-veil-on-visual-information-flow-in-mllms-unlocking-pathways-.md",
+        "papers/inference/99-other-inference-systems/2024-2410.17247-pyramiddrop-accelerating-your-large-vision-language-models-via-pyramid-v.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Seeing Beyond Redundancy: Task Complexity's Role in Vision Token Specialization in VLLMs"
+    },
+    "arXiv:2604.17290": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.17290",
+      "identity_tokens": [
+        "arXiv:2604.17290"
+      ],
+      "reason": "要旨を確認した結果、本論文は「LLMs are widely used for code generation and mathematical reasoning tasks where they are required to generate 」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:47+00:00",
+      "last_checked_at": "2026-12-08T22:22:47+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md",
+        "papers/inference/99-other-inference-systems/2025-2504.13139-syntactic-and-semantic-control-of-large-language-models-via-sequential-m.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Probabilistic Programs of Thought"
+    },
+    "arXiv:2610.08296": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.08296",
+      "identity_tokens": [
+        "arXiv:2610.08296"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Generative models have the potential to accelerate inorganic materials discovery by enabling inverse design, b」とあるように推論・モデル効率化に関連するものの、推論システムへの直接貢献の機構や適用先が要旨では不明瞭で即Researchの根拠が弱いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:47+00:00",
+      "last_checked_at": "2026-12-08T22:22:47+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2505.23061-dingo-constrained-inference-for-diffusion-llms.md",
+        "papers/inference/99-other-inference-systems/2026-2607.07026-constrained-decoding-for-diffusion-language-models-via-efficient-inferen.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "OxiGen: Oxidation-State-Aware Crystal Generation"
+    },
+    "arXiv:2610.19890": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.19890",
+      "identity_tokens": [
+        "arXiv:2610.19890"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Majority Voting (MV) is a simple and widely used strategy which improves the reasoning accuracy of Large Langu」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:47+00:00",
+      "last_checked_at": "2026-12-08T22:22:47+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2501.00663-titans-learning-to-memorize-at-test-time.md",
+        "papers/inference/99-other-inference-systems/2025-2505.18149-first-finish-search-efficient-test-time-scaling-in-large-language-models.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Frustratingly Easy Majority Voting Using Length Conditioning"
+    },
+    "arXiv:2610.29934": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.29934",
+      "identity_tokens": [
+        "arXiv:2610.29934"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Forming an accurate theory-of-mind (ToM) is key to successful multi-agent collaboration and requires reasoning」とあるように推論・モデル効率化に関連するものの、推論システムへの直接貢献の機構や適用先が要旨では不明瞭で即Researchの根拠が弱いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:47+00:00",
+      "last_checked_at": "2026-12-08T22:22:47+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2502.21074-codi-compressing-chain-of-thought-into-continuous-space-via-self-distill.md",
+        "papers/inference/99-other-inference-systems/2025-2506.18582-parallel-continuous-chain-of-thought-with-jacobi-iteration.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "ToM2Vec: Continuous Theory-of-Mind Tokens for Multi-Agent Coordination"
+    },
+    "arXiv:2606.02869": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.02869",
+      "identity_tokens": [
+        "arXiv:2606.02869"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Circuit optimization is an indispensable step in analog/RF IC design. Classical fast gradient-based optimizati」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:48+00:00",
+      "last_checked_at": "2026-12-08T22:22:48+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md",
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "ZOAF: Towards Efficient Zeroth-Order Optimization for Analog/RF Circuit Design"
+    },
+    "arXiv:2607.17347": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.17347",
+      "identity_tokens": [
+        "arXiv:2607.17347"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Open agent marketplaces list native agents, tool bundles, and reusable skill packages in the same search inter」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:48+00:00",
+      "last_checked_at": "2026-12-08T22:22:48+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2502.20576-omnirouter-budget-and-performance-controllable-multi-llm-routing.md",
+        "papers/inference/23-model-routing-cascades/2025-2506.16655-arch-router-aligning-llm-routing-with-human-preferences.md",
+        "papers/inference/99-other-inference-systems/2025-2502.20576-omnirouter-budget-and-performance-controllable-multi-llm-routing.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Adapting Embedding Models for Agent Capability Retrieval"
+    },
+    "arXiv:2605.04651": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.04651",
+      "identity_tokens": [
+        "arXiv:2605.04651"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Adapting pretrained models typically involves a trade-off between the high training costs of backpropagation a」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:48+00:00",
+      "last_checked_at": "2026-12-08T22:22:48+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md",
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "FAAST: Forward-Only Associative Learning via Closed-Form Fast Weights for Test-Time Supervised Adaptation"
+    },
+    "arXiv:2607.03738": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.03738",
+      "identity_tokens": [
+        "arXiv:2607.03738"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Multimodal large language models (MLLMs) generate responses autoregressively, integrating visual and linguisti」とあるように推論・モデル効率化に関連するものの、推論システムへの直接貢献の機構や適用先が要旨では不明瞭で即Researchの根拠が弱いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:48+00:00",
+      "last_checked_at": "2026-12-08T22:22:48+00:00",
+      "linked_from": [
+        "papers/inference/04-conditional-computation/2025-2503.13108-lifting-the-veil-on-visual-information-flow-in-mllms-unlocking-pathways-.md",
+        "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Attending to Multimodal Generation One Token at a Time"
+    },
+    "arXiv:2505.15510": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.15510",
+      "identity_tokens": [
+        "arXiv:2505.15510"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Large Vision-Language Models (LVLMs) have achieved significant success in multimodal tasks, with multimodal ch」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:48+00:00",
+      "last_checked_at": "2026-12-08T22:22:48+00:00",
+      "linked_from": [
+        "papers/inference/04-conditional-computation/2025-2503.13108-lifting-the-veil-on-visual-information-flow-in-mllms-unlocking-pathways-.md",
+        "papers/inference/99-other-inference-systems/2019-1905.10650-are-sixteen-heads-really-better-than-one.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Visual Thoughts: A Unified Perspective of Understanding Multimodal Chain-of-Thought"
+    },
+    "arXiv:2610.12427": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.12427",
+      "identity_tokens": [
+        "arXiv:2610.12427"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Streaming Video Large Language Models (VLMs) enable continuous video understanding, yet existing benchmarks fo」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:48+00:00",
+      "last_checked_at": "2026-12-08T22:22:48+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2406.11816-videollm-online-online-video-large-language-model-for-streaming-video.md",
+        "papers/inference/99-other-inference-systems/2025-2503.06220-streammind-unlocking-full-frame-rate-streaming-video-dialogue-through-ev.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "FastBench: Can Streaming VLMs Perceive High-Dynamic Real-World Streams?"
+    },
+    "arXiv:2501.02020": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2501.02020",
+      "identity_tokens": [
+        "arXiv:2501.02020"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Large Language Models (LLMs) are prone to hallucination with non-factual or unfaithful statements, which under」とあるように推論・モデル効率化に関連するものの、推論システムへの直接貢献の機構や適用先が要旨では不明瞭で即Researchの根拠が弱いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:48+00:00",
+      "last_checked_at": "2026-12-08T22:22:48+00:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2023-2310.09044-kcts-knowledge-constrained-tree-search-decoding-with-token-level-halluci.md",
+        "papers/inference/99-other-inference-systems/2024-2404.10136-language-model-cascades-token-level-uncertainty-and-beyond.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Enhancing Uncertainty Modeling with Semantic Graph for Hallucination Detection"
+    },
+    "arXiv:2505.13672": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.13672",
+      "identity_tokens": [
+        "arXiv:2505.13672"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Inference-time scaling has emerged as a powerful alternative to parameter scaling for improving language model」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:49+00:00",
+      "last_checked_at": "2026-12-08T22:22:49+00:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2023-2310.09044-kcts-knowledge-constrained-tree-search-decoding-with-token-level-halluci.md",
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A*-Decoding: Token-Efficient Inference Scaling"
+    },
+    "DOI:10.1007/s10462-024-10896-y": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1007/s10462-024-10896-y",
+      "identity_tokens": [
+        "DOI:10.1007/s10462-024-10896-y"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Recently, large language models (LLMs) have attracted considerable attention due to their remarkable capabilit」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:49+00:00",
+      "last_checked_at": "2026-12-08T22:22:49+00:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2023-2310.09044-kcts-knowledge-constrained-tree-search-decoding-with-token-level-halluci.md",
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Towards trustworthy LLMs: a review on debiasing and dehallucinating in large language models"
+    },
+    "arXiv:2608.27351": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.27351",
+      "identity_tokens": [
+        "arXiv:2608.27351"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Evolution Strategies (ES) have recently emerged as a memory-efficient post-training paradigm for LLM reasoning」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:49+00:00",
+      "last_checked_at": "2026-12-08T22:22:49+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md",
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Understanding Evolution Strategies for LLM Reasoning: Broader Reasoning Coverage than GRPO"
+    },
+    "arXiv:2608.01624": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.01624",
+      "identity_tokens": [
+        "arXiv:2608.01624"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Adapting a language model to a task no longer requires training all of its weights, and a line of parameter-ef」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:49+00:00",
+      "last_checked_at": "2026-12-08T22:22:49+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md",
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Not the Dimension, the Norm: What Matters in Gradient-Free Weight Perturbation of Language Models"
+    },
+    "arXiv:2608.05040": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.05040",
+      "identity_tokens": [
+        "arXiv:2608.05040"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Direct preference optimization (DPO) is now a standard method for aligning large language models (LLMs) using 」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:49+00:00",
+      "last_checked_at": "2026-12-08T22:22:49+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md",
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Private Direct Preference Optimization for LLM Alignment"
+    },
+    "arXiv:2603.19144": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.19144",
+      "identity_tokens": [
+        "arXiv:2603.19144"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Large language models (LLMs) exhibit pronounced social biases. Output-level or data-optimization--based debias」とあるように推論・モデル効率化に関連するものの、推論システムへの直接貢献の機構や適用先が要旨では不明瞭で即Researchの根拠が弱いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:49+00:00",
+      "last_checked_at": "2026-12-08T22:22:49+00:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2023-2309.17453-streamingllm.md",
+        "papers/inference/99-other-inference-systems/2025-2506.07334-graph-kv-breaking-sequence-via-injecting-structural-biases-into-large-la.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "UGID: Unified Graph Isomorphism for Debiasing Large Language Models"
+    },
+    "arXiv:2507.05557": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2507.05557",
+      "identity_tokens": [
+        "arXiv:2507.05557"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Test-time scaling has emerged as a promising paradigm in language modeling, leveraging additional computationa」とあるように推論・モデル効率化に関連するものの、推論システムへの直接貢献の機構や適用先が要旨では不明瞭で即Researchの根拠が弱いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:49+00:00",
+      "last_checked_at": "2026-12-08T22:22:49+00:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2023-2310.09044-kcts-knowledge-constrained-tree-search-decoding-with-token-level-halluci.md",
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Enhancing Test-Time Scaling of Large Language Models with Hierarchical Retrieval-Augmented MCTS"
+    },
+    "arXiv:2611.05066": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.05066",
+      "identity_tokens": [
+        "arXiv:2611.05066"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Multimodal discrete diffusion language models (dLLMs) generate responses through iterative mask prediction and」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:49+00:00",
+      "last_checked_at": "2026-12-08T22:22:49+00:00",
+      "linked_from": [
+        "papers/inference/04-conditional-computation/2025-2503.13108-lifting-the-veil-on-visual-information-flow-in-mllms-unlocking-pathways-.md",
+        "papers/inference/07-kv-cache-optimization-compression/2025-2505.22618-fast-dllm-kv-cache-parallel-decoding.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "VIGOR: Visual Gain Ordering for Hallucination Mitigation in Multimodal Discrete Diffusion Language Models"
+    },
+    "arXiv:2611.32147": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.32147",
+      "identity_tokens": [
+        "arXiv:2611.32147"
+      ],
+      "reason": "要旨を確認した結果、本論文は「First-order reinforcement learning, such as Group Relative Policy Optimization (GRPO), is widely used to post-」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:49+00:00",
+      "last_checked_at": "2026-12-08T22:22:49+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md",
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "ARS-VLM: Visually Aligned Augmented Random Search for Vision-Language Models"
+    },
+    "DOI:10.1145/3641584.3641642": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3641584.3641642",
+      "identity_tokens": [
+        "DOI:10.1145/3641584.3641642"
+      ],
+      "reason": "要旨を確認した結果、本論文は「The Multi-Head Attention (MHA) is an important part of the Vision Transformer (ViT) network. It can both speed」とあるように推論・モデル効率化に関連するものの、推論システムへの直接貢献の機構や適用先が要旨では不明瞭で即Researchの根拠が弱いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:49+00:00",
+      "last_checked_at": "2026-12-08T22:22:49+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2022-37529f12d426-efa-trans-an-efficient-and-flexible-acceleration-architecture-for-transf.md",
+        "papers/inference/13-sparse-attention/2021-0aaecf5ce8bb-sanger-a-co-design-framework-for-enabling-sparse-attention-using-reconfi.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Design and Implementation of Encoder for Vision Transformer Networks Based on Active Reconfigurable Array Processors"
+    },
+    "arXiv:2605.03373": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.03373",
+      "identity_tokens": [
+        "arXiv:2605.03373"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Classical optimization theory establishes that zeroth-order (ZO) algorithms suffer from a dimension-dependent 」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:49+00:00",
+      "last_checked_at": "2026-12-08T22:22:49+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md",
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Learning Dynamics of Zeroth-Order Optimization: A Kernel Perspective"
+    },
+    "arXiv:2607.01125": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.01125",
+      "identity_tokens": [
+        "arXiv:2607.01125"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Zeroth-order (ZO) optimization enables fine-tuning large language models when backpropagation is unavailable o」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:49+00:00",
+      "last_checked_at": "2026-12-08T22:22:49+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md",
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "ZO-Act: Efficient Zeroth-Order Fine-Tuning via One-Shot Activation-Informed Low-Rank Subspaces"
+    },
+    "arXiv:2502.05539": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2502.05539",
+      "identity_tokens": [
+        "arXiv:2502.05539"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Low-rank adaptation (LoRA) has been demonstrated effective in reducing the trainable parameter number when fin」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:49+00:00",
+      "last_checked_at": "2026-12-08T22:22:49+00:00",
+      "linked_from": [
+        "papers/inference/08-edge-on-device-llm-systems/2024-98ba30692c49-easter-learning-to-split-transformers-at-the-edge-robustly.md",
+        "papers/inference/99-other-inference-systems/2021-2110.02861-8-bit-optimizers-via-block-wise-quantization.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SSH: Sparse Spectrum Adaptation via Discrete Hartley Transformation"
+    },
+    "arXiv:2410.09103": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2410.09103",
+      "identity_tokens": [
+        "arXiv:2410.09103"
+      ],
+      "reason": "要旨を確認した結果、本論文は「We present a new adaptation method MaCP, Minimal yet Mighty adaptive Cosine Projection, that achieves exceptio」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:50+00:00",
+      "last_checked_at": "2026-12-08T22:22:50+00:00",
+      "linked_from": [
+        "papers/inference/08-edge-on-device-llm-systems/2024-98ba30692c49-easter-learning-to-split-transformers-at-the-edge-robustly.md",
+        "papers/inference/99-other-inference-systems/2021-2110.02861-8-bit-optimizers-via-block-wise-quantization.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MaCP: Minimal yet Mighty Adaptation via Hierarchical Cosine Projection"
+    },
+    "arXiv:2511.22134": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.22134",
+      "identity_tokens": [
+        "arXiv:2511.22134"
+      ],
+      "reason": "要旨を確認した結果、本論文は「To build a generalizable Vision-Language-Action (VLA) model with strong reasoning ability, a common strategy i」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:50+00:00",
+      "last_checked_at": "2026-12-08T22:22:50+00:00",
+      "linked_from": [
+        "papers/inference/21-static-structured-pruning/2025-2506.01844-smolvla-a-vision-language-action-model-for-affordable-and-efficient-robo.md",
+        "papers/inference/99-other-inference-systems/2025-2506.01844-smolvla-a-vision-language-action-model-for-affordable-and-efficient-robo.md",
+        "papers/inference/99-other-inference-systems/2025-2506.07639-fast-ecot-efficient-embodied-chain-of-thought-via-thoughts-reuse.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "DualVLA: Building a Generalizable Embodied Agent via Partial Decoupling of Reasoning and Action"
+    },
+    "arXiv:2510.19245": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.19245",
+      "identity_tokens": [
+        "arXiv:2510.19245"
+      ],
+      "reason": "要旨を確認した結果、本論文は「LLMs have recently demonstrated strong potential in simulating online shopper behavior. Prior work has improve」とあるように推論・モデル効率化に関連するものの、推論システムへの直接貢献の機構や適用先が要旨では不明瞭で即Researchの根拠が弱いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:50+00:00",
+      "last_checked_at": "2026-12-08T22:22:50+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md",
+        "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "See, Think, Act: Online Shopper Behavior Simulation with VLM Agents"
+    },
+    "DOI:10.1145/3795866.3844151": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3795866.3844151",
+      "identity_tokens": [
+        "DOI:10.1145/3795866.3844151"
+      ],
+      "reason": "要旨を確認した結果、本論文は「On-device fine-tuning of Large Language Models (LLMs) is becoming increasingly important for personalized AI a」とあるように推論・モデル効率化に関連するものの、推論システムへの直接貢献の機構や適用先が要旨では不明瞭で即Researchの根拠が弱いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:50+00:00",
+      "last_checked_at": "2026-12-08T22:22:50+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md",
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Prism: Efficient Zeroth-Order Fine-Tuning for On-Device LLMs"
+    },
+    "arXiv:2605.10503": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.10503",
+      "identity_tokens": [
+        "arXiv:2605.10503"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Large Language Models (LLMs) show remarkable semantic understanding but often struggle with structural underst」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:50+00:00",
+      "last_checked_at": "2026-12-08T22:22:50+00:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2023-2309.17453-streamingllm.md",
+        "papers/inference/99-other-inference-systems/2025-2506.07334-graph-kv-breaking-sequence-via-injecting-structural-biases-into-large-la.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SLASH the Sink: Sharpening Structural Attention Inside LLMs"
+    },
+    "arXiv:2611.10792": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.10792",
+      "identity_tokens": [
+        "arXiv:2611.10792"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Zeroth-order (ZO) optimization finds descent directions from function values alone without backpropagation, ma」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:50+00:00",
+      "last_checked_at": "2026-12-08T22:22:50+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md",
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Zeroth-Order Riemannian Optimization on Fixed-Rank Manifolds for LLM Fine-Tuning"
+    },
+    "arXiv:2506.17264": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2506.17264",
+      "identity_tokens": [
+        "arXiv:2506.17264"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Fine-tuning large language models (LLMs) using zeroth-order optimization (ZO) offers a memory-efficient altern」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:50+00:00",
+      "last_checked_at": "2026-12-08T22:22:50+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2024-372ed2e92fcc-in-defense-of-structural-sparse-adapters-for-concurrent-llm-serving.md",
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "OAT-Rephrase: Optimization-Aware Training Data Rephrasing for Zeroth-Order LLM Fine-Tuning"
+    },
+    "arXiv:2507.20067": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2507.20067",
+      "identity_tokens": [
+        "arXiv:2507.20067"
+      ],
+      "reason": "要旨を確認した結果、本論文は「Inference-time alignment enables large language models (LLMs) to generate outputs aligned with end-user prefer」とあるように推論・モデル効率化に関連するものの、推論システムへの直接貢献の機構や適用先が要旨では不明瞭で即Researchの根拠が弱いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:22:50+00:00",
+      "last_checked_at": "2026-12-08T22:22:50+00:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2023-2310.09044-kcts-knowledge-constrained-tree-search-decoding-with-token-level-halluci.md",
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "PITA: Preference-Guided Inference-Time Alignment for LLM Post-Training"
     }
   }
 }

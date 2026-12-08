@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-14db92a51996f2c0-border-017",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2603.09642",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2603.09642",
+    "identity_tokens": [
+      "arXiv:2603.09642"
+    ],
+    "reason": "要旨を確認した結果、本論文は「Modern edge applications increasingly require multi-DNN inference systems to execute tasks on heterogeneous pr」とあるように推論・モデル効率化に関連するものの、推論システムへの直接貢献の機構や適用先が要旨では不明瞭で即Researchの根拠が弱いためborderlineとした。",
+    "first_checked_at": "2026-12-08T22:22:46+00:00",
+    "last_checked_at": "2026-12-08T22:22:46+00:00",
+    "linked_from": [
+      "papers/inference/08-edge-on-device-llm-systems/2024-2406.06282-powerinfer-2-fast-large-language-model-inference-on-a-smartphone.md",
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2407.03583-loki-a-system-for-serving-ml-inference-pipelines-with-hardware-and-accur.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Multi-DNN Inference of Sparse Models on Edge SoCs"
+  },
+  "processed_at": "2026-12-08T22:22:46+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-14db92a51996",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

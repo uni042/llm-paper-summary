@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9db730ee63ea5c19-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.05066",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.05066",
+    "identity_tokens": [
+      "arXiv:2611.05066"
+    ],
+    "reason": "要旨を確認した結果、本論文は「Multimodal discrete diffusion language models (dLLMs) generate responses through iterative mask prediction and」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+    "first_checked_at": "2026-12-08T22:22:49+00:00",
+    "last_checked_at": "2026-12-08T22:22:49+00:00",
+    "linked_from": [
+      "papers/inference/04-conditional-computation/2025-2503.13108-lifting-the-veil-on-visual-information-flow-in-mllms-unlocking-pathways-.md",
+      "papers/inference/07-kv-cache-optimization-compression/2025-2505.22618-fast-dllm-kv-cache-parallel-decoding.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "VIGOR: Visual Gain Ordering for Hallucination Mitigation in Multimodal Discrete Diffusion Language Models"
+  },
+  "processed_at": "2026-12-08T22:22:49+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9db730ee63ea",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

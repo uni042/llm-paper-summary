@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-80e36f21a2b2c95e-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2505.15510",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2505.15510",
+    "identity_tokens": [
+      "arXiv:2505.15510"
+    ],
+    "reason": "要旨を確認した結果、本論文は「Large Vision-Language Models (LVLMs) have achieved significant success in multimodal tasks, with multimodal ch」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+    "first_checked_at": "2026-12-08T22:22:48+00:00",
+    "last_checked_at": "2026-12-08T22:22:48+00:00",
+    "linked_from": [
+      "papers/inference/04-conditional-computation/2025-2503.13108-lifting-the-veil-on-visual-information-flow-in-mllms-unlocking-pathways-.md",
+      "papers/inference/99-other-inference-systems/2019-1905.10650-are-sixteen-heads-really-better-than-one.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Visual Thoughts: A Unified Perspective of Understanding Multimodal Chain-of-Thought"
+  },
+  "processed_at": "2026-12-08T22:22:48+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-80e36f21a2b2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

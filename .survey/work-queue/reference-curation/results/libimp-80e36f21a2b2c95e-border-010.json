@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-80e36f21a2b2c95e-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2501.02020",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2501.02020",
+    "identity_tokens": [
+      "arXiv:2501.02020"
+    ],
+    "reason": "要旨を確認した結果、本論文は「Large Language Models (LLMs) are prone to hallucination with non-factual or unfaithful statements, which under」とあるように推論・モデル効率化に関連するものの、推論システムへの直接貢献の機構や適用先が要旨では不明瞭で即Researchの根拠が弱いためborderlineとした。",
+    "first_checked_at": "2026-12-08T22:22:48+00:00",
+    "last_checked_at": "2026-12-08T22:22:48+00:00",
+    "linked_from": [
+      "papers/inference/15-inference-simulation-emulation/2023-2310.09044-kcts-knowledge-constrained-tree-search-decoding-with-token-level-halluci.md",
+      "papers/inference/99-other-inference-systems/2024-2404.10136-language-model-cascades-token-level-uncertainty-and-beyond.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Enhancing Uncertainty Modeling with Semantic Graph for Hallucination Detection"
+  },
+  "processed_at": "2026-12-08T22:22:49+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-80e36f21a2b2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

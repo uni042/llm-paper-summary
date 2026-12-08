@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c1c7a0ebb2f86ba0-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2507.20067",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2507.20067",
+    "identity_tokens": [
+      "arXiv:2507.20067"
+    ],
+    "reason": "要旨を確認した結果、本論文は「Inference-time alignment enables large language models (LLMs) to generate outputs aligned with end-user prefer」とあるように推論・モデル効率化に関連するものの、推論システムへの直接貢献の機構や適用先が要旨では不明瞭で即Researchの根拠が弱いためborderlineとした。",
+    "first_checked_at": "2026-12-08T22:22:50+00:00",
+    "last_checked_at": "2026-12-08T22:22:50+00:00",
+    "linked_from": [
+      "papers/inference/15-inference-simulation-emulation/2023-2310.09044-kcts-knowledge-constrained-tree-search-decoding-with-token-level-halluci.md",
+      "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "PITA: Preference-Guided Inference-Time Alignment for LLM Post-Training"
+  },
+  "processed_at": "2026-12-08T22:22:50+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c1c7a0ebb2f8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

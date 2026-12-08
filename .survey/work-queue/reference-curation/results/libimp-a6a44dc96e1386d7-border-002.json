@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a6a44dc96e1386d7-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2410.09103",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2410.09103",
+    "identity_tokens": [
+      "arXiv:2410.09103"
+    ],
+    "reason": "要旨を確認した結果、本論文は「We present a new adaptation method MaCP, Minimal yet Mighty adaptive Cosine Projection, that achieves exceptio」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+    "first_checked_at": "2026-12-08T22:22:50+00:00",
+    "last_checked_at": "2026-12-08T22:22:50+00:00",
+    "linked_from": [
+      "papers/inference/08-edge-on-device-llm-systems/2024-98ba30692c49-easter-learning-to-split-transformers-at-the-edge-robustly.md",
+      "papers/inference/99-other-inference-systems/2021-2110.02861-8-bit-optimizers-via-block-wise-quantization.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "MaCP: Minimal yet Mighty Adaptation via Hierarchical Cosine Projection"
+  },
+  "processed_at": "2026-12-08T22:22:50+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a6a44dc96e13",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

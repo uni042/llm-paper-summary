@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-364f15945382344d-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2609.35947",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2609.35947",
+    "identity_tokens": [
+      "arXiv:2609.35947"
+    ],
+    "reason": "要旨を確認した結果、本論文は「Many inference-time tasks for pretrained discrete diffusion models and diffusion language models reduce to dra」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+    "first_checked_at": "2026-12-08T22:22:47+00:00",
+    "last_checked_at": "2026-12-08T22:22:47+00:00",
+    "linked_from": [
+      "papers/inference/22-diffusion-decoding-efficiency/2026-2602.01842-prism-efficient-test-time-scaling-via-hierarchical-search-and-self-verif.md",
+      "papers/inference/99-other-inference-systems/2025-2504.13139-syntactic-and-semantic-control-of-large-language-models-via-sequential-m.md",
+      "papers/inference/99-other-inference-systems/2026-2602.01842-prism-efficient-test-time-scaling-via-hierarchical-search-and-self-verif.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "FluxLite: Inference-Time Proposal Control for Discrete Diffusion Models"
+  },
+  "processed_at": "2026-12-08T22:22:47+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-364f15945382",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

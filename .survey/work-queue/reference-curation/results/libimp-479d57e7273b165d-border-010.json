@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-479d57e7273b165d-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2604.17290",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2604.17290",
+    "identity_tokens": [
+      "arXiv:2604.17290"
+    ],
+    "reason": "要旨を確認した結果、本論文は「LLMs are widely used for code generation and mathematical reasoning tasks where they are required to generate 」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+    "first_checked_at": "2026-12-08T22:22:47+00:00",
+    "last_checked_at": "2026-12-08T22:22:47+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md",
+      "papers/inference/99-other-inference-systems/2025-2504.13139-syntactic-and-semantic-control-of-large-language-models-via-sequential-m.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Probabilistic Programs of Thought"
+  },
+  "processed_at": "2026-12-08T22:22:47+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-479d57e7273b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

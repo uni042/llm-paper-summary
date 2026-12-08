@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-14db92a51996f2c0-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2506.21833",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2506.21833",
+    "identity_tokens": [
+      "arXiv:2506.21833"
+    ],
+    "reason": "要旨を確認した結果、本論文は「Forward-mode automatic differentiation (FmAD) and zero-order (ZO) optimization are increasingly proposed as me」とあるように推論に関連する分析・評価・調査が中心で、サービングやデコード等のシステム機構への直接の技術的貢献は要旨からは薄いためborderlineとした。",
+    "first_checked_at": "2026-12-08T22:22:46+00:00",
+    "last_checked_at": "2026-12-08T22:22:46+00:00",
+    "linked_from": [
+      "papers/inference/16-weight-quantization-compression/2022-2210.17323-gptq.md",
+      "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Memory Savings at What Cost? A Study of Alternatives to Backpropagation"
+  },
+  "processed_at": "2026-12-08T22:22:46+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-14db92a51996",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
