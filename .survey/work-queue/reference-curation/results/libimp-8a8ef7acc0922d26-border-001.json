@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8a8ef7acc0922d26-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2509.25136",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2509.25136",
+    "identity_tokens": [
+      "arXiv:2509.25136"
+    ],
+    "reason": "全文読解の結果、低ランク因数分解による圧縮の一般化と予算配分の理論は推論圧縮に関連するが、評価はCIFAR-10とImageNet-1K上のCNNと視覚トランスフォーマーのみで、大規模言語モデルの推論での検証が一切ない。LLM推論システムへの適用は理論上の可能性に留まるため境界と判定した。",
+    "first_checked_at": "2026-12-08T11:26:03+00:00",
+    "last_checked_at": "2026-12-08T11:26:03+00:00",
+    "linked_from": [
+      "worker-worklist research_audit (pool-remaining-new index 19-32, P2)"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "BALF: Budgeted Activation-Aware Low-Rank Factorization for Fine-Tuning-Free Model Compression"
+  },
+  "processed_at": "2026-12-08T11:26:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8a8ef7acc092",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

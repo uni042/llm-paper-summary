@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-73696a432a9df146-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2409.19745",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2409.19745",
+    "identity_tokens": [
+      "arXiv:2409.19745"
+    ],
+    "reason": "全文読解の結果、主題は検索拡張生成の文脈認識を高めるための注意ヘッドの再重み付けであり、評価もRAGタスクの精度が中心である。推論オーバーヘッドがゼロという主張は効率化ではなく悪化させない性質にすぎず、スループット・遅延・メモリなど推論システムへの直接の技術的貢献は確認できないため対象外と判定した。",
+    "first_checked_at": "2026-12-08T11:26:03+00:00",
+    "last_checked_at": "2026-12-08T11:26:03+00:00",
+    "linked_from": [
+      "worker-worklist research_audit (pool-remaining-new index 19-32, P2)"
+    ],
+    "title": "PEAR: Position-Embedding-Agnostic Attention Re-weighting Enhances Retrieval-Augmented Generation with Zero Inference Overhead"
+  },
+  "processed_at": "2026-12-08T11:26:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-73696a432a9d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

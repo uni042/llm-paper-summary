@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-50c2a8a88c531604-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2509.03746",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2509.03746",
+    "identity_tokens": [
+      "arXiv:2509.03746"
+    ],
+    "reason": "全文読解の結果、アイテムIDを単一トークン化し2段階ソフトマックスで1ステップデコードする工夫により推論を5〜14倍高速化するが、機構全体が大規模推薦カタログのアイテム語彙に特化しており、評価もAmazon推薦データセットのRecallとNDCGが中心である。主目的が推薦応用であり推論機構の一般性が限られるため境界と判定した。",
+    "first_checked_at": "2026-12-08T11:26:03+00:00",
+    "last_checked_at": "2026-12-08T11:26:03+00:00",
+    "linked_from": [
+      "worker-worklist research_audit (pool-remaining-new index 19-32, P2)"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Efficient Item ID Generation for Large-Scale LLM-based Recommendation"
+  },
+  "processed_at": "2026-12-08T11:26:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-50c2a8a88c53",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

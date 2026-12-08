@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bd53c4b52cd9272b-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2509.16476",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2509.16476",
+    "identity_tokens": [
+      "arXiv:2509.16476"
+    ],
+    "reason": "全文読解の結果、視覚トークンを最大84.2パーセント削減しプリフィルを最大11.6倍高速化する効率化はあるが、その駆動信号がウェアラブル機器で計測した人間の視線という特殊な外部入力に依存し、視線が得られない通常のVLM推論へは適用できない。機構が視線入力という応用条件に強く結びついているため境界と判定した。",
+    "first_checked_at": "2026-12-08T11:26:04+00:00",
+    "last_checked_at": "2026-12-08T11:26:04+00:00",
+    "linked_from": [
+      "worker-worklist research_audit (pool-remaining-new index 19-32, P2)"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "GazeVLM: Gaze-Guided Foveated Inference for Efficient Vision-Language Models"
+  },
+  "processed_at": "2026-12-08T11:26:04+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bd53c4b52cd9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-aa1ef84fc7c784cb-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2511.04136",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2511.04136",
+    "identity_tokens": [
+      "arXiv:2511.04136"
+    ],
+    "reason": "全文読解の結果、主題はCMOS互換プラットフォーム上の大規模光電子ニューロンというデバイス実装の提案と数値解析であり、GPT-3級で12.6POPSや74TOPS/Wという数値も実測ではなく解析上の見積もりである。推論ハードウェアの方向性はあるが、デバイス物理と回路構成が中心で、実機の推論システムとしての実装や評価がなく、推論システムへの直接の技術的貢献は弱いため境界と判定した。",
+    "first_checked_at": "2026-12-08T11:26:04+00:00",
+    "last_checked_at": "2026-12-08T11:26:04+00:00",
+    "linked_from": [
+      "pool-remaining-new.json index 33-44 (worker P3)"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Implementation of transformer-based LLMs with large-scale optoelectronic neurons on a CMOS compatible platform"
+  },
+  "processed_at": "2026-12-08T11:26:04+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-aa1ef84fc7c7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

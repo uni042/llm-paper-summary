@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d1b6307cc3b58801-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2602.17155",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2602.17155",
+    "identity_tokens": [
+      "arXiv:2602.17155"
+    ],
+    "reason": "全文読解の結果、主題はゼロ次最適化による学習・ファインチューニングの勾配推定を、部分空間射影とMuon式のスペクトル直交化で改善する学習手法であり、評価もSST-2やCIFAR-100のファインチューニング精度とクエリ数・学習時間である。メモリ効率の主張も逆伝播を避ける学習時のもので、推論実行・サービング・デコードなど推論システムへの具体的適用は本文中に確認できず、学習単独の高速化として対象範囲外と判定した。",
+    "first_checked_at": "2026-12-08T11:26:04+00:00",
+    "last_checked_at": "2026-12-08T11:26:04+00:00",
+    "linked_from": [
+      "worker-worklist research_audit (pool-remaining-new.json)"
+    ],
+    "title": "Powering Up Zeroth-Order Training via Subspace Gradient Orthogonalization"
+  },
+  "processed_at": "2026-12-08T11:26:04+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d1b6307cc3b5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

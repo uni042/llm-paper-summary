@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-08T11:24:23+00:00",
-  "record_count": 13346,
+  "updated_at": "2026-12-08T11:26:05+00:00",
+  "record_count": 13354,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -214449,19 +214449,6 @@
       "borderline_recheck_count": 0,
       "title": "What a KV-Cache Trace Must Preserve for Replay"
     },
-    "arXiv:2612.07748": {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2612.07748",
-      "identity_tokens": [
-        "arXiv:2612.07748"
-      ],
-      "reason": "要旨を確認した結果、本論文はオンポリシー蒸留で候補部分集合への制限付きKLと完了を待たない固定長ウィンドウ提出により教師付きトークン訓練スループットを29.1%上げるDWCを提案するが、主目的は蒸留の訓練効率であり、同期境界でのKVキャッシュ再構築回避も訓練側の副次的機構に留まり、推論サービングへの直接貢献は薄いためborderlineとした。",
-      "first_checked_at": "2026-12-07T22:19:05+00:00",
-      "last_checked_at": "2026-12-07T22:19:05+00:00",
-      "linked_from": [],
-      "borderline_recheck_count": 0,
-      "title": "Distillation Without Completion: Decoupling On-Policy Distillation from Full Vocabularies and Full Rollouts"
-    },
     "DOI:10.1109/cloudcom67567.2025.11331339": {
       "classification": "borderline",
       "canonical_id": "DOI:10.1109/cloudcom67567.2025.11331339",
@@ -216157,6 +216144,141 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Towards Profits Optimization in LLM Inference Model Deployment at the Network Edge"
+    },
+    "arXiv:2511.00086": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.00086",
+      "identity_tokens": [
+        "arXiv:2511.00086"
+      ],
+      "reason": "全文読解の結果、主題は複数LLMの協調グラフとしてテスト時計算の配分を探索する枠組みと、LLMエージェントによるグラフ探索の最適化であり、評価も数学・推論タスクの精度と探索効率が中心である。FLOPs予算や遅延目的は扱うものの、推論実行・サービング・メモリなど推論システムの機構そのものへの貢献は間接的で、境界と判定した。",
+      "first_checked_at": "2026-12-08T11:26:02+00:00",
+      "last_checked_at": "2026-12-08T11:26:02+00:00",
+      "linked_from": [
+        "worker-worklist research_audit (pool-remaining-new index 19-32, P2)"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Generalizing Test-time Compute-optimal Scaling as an Optimizable Graph"
+    },
+    "arXiv:2509.03746": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.03746",
+      "identity_tokens": [
+        "arXiv:2509.03746"
+      ],
+      "reason": "全文読解の結果、アイテムIDを単一トークン化し2段階ソフトマックスで1ステップデコードする工夫により推論を5〜14倍高速化するが、機構全体が大規模推薦カタログのアイテム語彙に特化しており、評価もAmazon推薦データセットのRecallとNDCGが中心である。主目的が推薦応用であり推論機構の一般性が限られるため境界と判定した。",
+      "first_checked_at": "2026-12-08T11:26:03+00:00",
+      "last_checked_at": "2026-12-08T11:26:03+00:00",
+      "linked_from": [
+        "worker-worklist research_audit (pool-remaining-new index 19-32, P2)"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Efficient Item ID Generation for Large-Scale LLM-based Recommendation"
+    },
+    "arXiv:2501.02342": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2501.02342",
+      "identity_tokens": [
+        "arXiv:2501.02342"
+      ],
+      "reason": "全文読解の結果、主題は車載機能呼び出しという特定用途への小規模言語モデルの適応であり、構造化枝刈り・回復学習・量子化はいずれも既存手法の適用で、評価も車載タスクの精度と毎秒11トークンの生成速度が中心である。推論システム一般への新しい機構の貢献は薄く、応用主目的として境界と判定した。",
+      "first_checked_at": "2026-12-08T11:26:03+00:00",
+      "last_checked_at": "2026-12-08T11:26:03+00:00",
+      "linked_from": [
+        "worker-worklist research_audit (pool-remaining-new index 19-32, P2)"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Optimizing Small Language Models for In-Vehicle Function-Calling"
+    },
+    "arXiv:2506.00189": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2506.00189",
+      "identity_tokens": [
+        "arXiv:2506.00189"
+      ],
+      "reason": "全文読解の結果、主題は推論時の推論量を制御信号で調整できるよう大規模推論モデルを条件付き蒸留微調整で学習する手法であり、評価はAIME2024やMATH500の正解率と推論長制御の追随性が中心である。テスト時計算の制御という観点は推論費用と関係するが、遅延、スループット、サービング機構の測定や推論システムへの技術的貢献は示されていないため境界と判定した。",
+      "first_checked_at": "2026-12-08T11:26:03+00:00",
+      "last_checked_at": "2026-12-08T11:26:03+00:00",
+      "linked_from": [
+        "pool-remaining-new.json index 33-44 (worker P3)"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Control-R: Towards controllable test-time scaling"
+    },
+    "arXiv:2510.03561": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.03561",
+      "identity_tokens": [
+        "arXiv:2510.03561"
+      ],
+      "reason": "全文読解の結果、主題は固定サイズの短期メモリを持つイベント駆動型の新しい言語モデルアーキテクチャReactive Transformerの提案であり、会話コストが二乗から線形になるという主張も、検証は合成データ上の小規模な概念実証に限られる。既存モデルの推論システムを最適化する機構ではなく、新規アーキテクチャの設計と能力の実証が中心であるため境界と判定した。",
+      "first_checked_at": "2026-12-08T11:26:03+00:00",
+      "last_checked_at": "2026-12-08T11:26:03+00:00",
+      "linked_from": [
+        "pool-remaining-new.json index 33-44 (worker P3)"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Reactive Transformer (RxT) - Stateful Real-Time Processing for Event-Driven Reactive Language Models"
+    },
+    "arXiv:2509.25136": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.25136",
+      "identity_tokens": [
+        "arXiv:2509.25136"
+      ],
+      "reason": "全文読解の結果、低ランク因数分解による圧縮の一般化と予算配分の理論は推論圧縮に関連するが、評価はCIFAR-10とImageNet-1K上のCNNと視覚トランスフォーマーのみで、大規模言語モデルの推論での検証が一切ない。LLM推論システムへの適用は理論上の可能性に留まるため境界と判定した。",
+      "first_checked_at": "2026-12-08T11:26:03+00:00",
+      "last_checked_at": "2026-12-08T11:26:03+00:00",
+      "linked_from": [
+        "worker-worklist research_audit (pool-remaining-new index 19-32, P2)"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "BALF: Budgeted Activation-Aware Low-Rank Factorization for Fine-Tuning-Free Model Compression"
+    },
+    "arXiv:2511.04136": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.04136",
+      "identity_tokens": [
+        "arXiv:2511.04136"
+      ],
+      "reason": "全文読解の結果、主題はCMOS互換プラットフォーム上の大規模光電子ニューロンというデバイス実装の提案と数値解析であり、GPT-3級で12.6POPSや74TOPS/Wという数値も実測ではなく解析上の見積もりである。推論ハードウェアの方向性はあるが、デバイス物理と回路構成が中心で、実機の推論システムとしての実装や評価がなく、推論システムへの直接の技術的貢献は弱いため境界と判定した。",
+      "first_checked_at": "2026-12-08T11:26:04+00:00",
+      "last_checked_at": "2026-12-08T11:26:04+00:00",
+      "linked_from": [
+        "pool-remaining-new.json index 33-44 (worker P3)"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Implementation of transformer-based LLMs with large-scale optoelectronic neurons on a CMOS compatible platform"
+    },
+    "arXiv:2505.23337": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.23337",
+      "identity_tokens": [
+        "arXiv:2505.23337"
+      ],
+      "reason": "全文読解の結果、主題はTeacher-TA-Studentという蒸留の学習レシピで、1回の学習から大きさの異なる複数の生徒モデルを取り出す学習フレームワークである。サービング制約への適合や本番A/Bテストでの主要指標20パーセント改善は示されるが、評価の中心は学習済みモデルの精度であり、推論実行時のメモリ、スケジューリング、デコードなど推論システムの機構への直接の技術的貢献は薄いため境界と判定した。",
+      "first_checked_at": "2026-12-08T11:26:04+00:00",
+      "last_checked_at": "2026-12-08T11:26:04+00:00",
+      "linked_from": [
+        "pool-remaining-new.json index 33-44 (worker P3)"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Matryoshka Model Learning for Improved Elastic Student Models"
+    },
+    "arXiv:2509.16476": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.16476",
+      "identity_tokens": [
+        "arXiv:2509.16476"
+      ],
+      "reason": "全文読解の結果、視覚トークンを最大84.2パーセント削減しプリフィルを最大11.6倍高速化する効率化はあるが、その駆動信号がウェアラブル機器で計測した人間の視線という特殊な外部入力に依存し、視線が得られない通常のVLM推論へは適用できない。機構が視線入力という応用条件に強く結びついているため境界と判定した。",
+      "first_checked_at": "2026-12-08T11:26:04+00:00",
+      "last_checked_at": "2026-12-08T11:26:04+00:00",
+      "linked_from": [
+        "worker-worklist research_audit (pool-remaining-new index 19-32, P2)"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "GazeVLM: Gaze-Guided Foveated Inference for Efficient Vision-Language Models"
     }
   }
 }

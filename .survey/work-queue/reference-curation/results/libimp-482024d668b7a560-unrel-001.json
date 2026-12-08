@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-482024d668b7a560-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2612.07748",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2612.07748",
+    "identity_tokens": [
+      "arXiv:2612.07748"
+    ],
+    "reason": "全文読解の結果、主題はオンポリシー蒸留という学習過程の効率化であり、語彙側では候補部分集合への制限KLで教師・生徒の全語彙射影を省き、ロールアウト側では固定長ウィンドウの早期提出と確率的境界停止で更新を完了待ちから切り離す。評価も教師ありトークンスループット、蒸留完了時間、下流精度であり、対象は学習パイプラインのスループットであって、学習済みモデルの推論サービングやデコードへの適用機構は本文中に確認できないため、学習単独の高速化として対象範囲外と判定した。",
+    "first_checked_at": "2026-12-08T11:26:03+00:00",
+    "last_checked_at": "2026-12-08T11:26:03+00:00",
+    "linked_from": [
+      "worker-worklist research_audit (pool-remaining-new.json)"
+    ],
+    "title": "Distillation Without Completion: Decoupling On-Policy Distillation from Full Vocabularies and Full Rollouts"
+  },
+  "processed_at": "2026-12-08T11:26:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-482024d668b7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

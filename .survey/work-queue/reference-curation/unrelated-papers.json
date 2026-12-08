@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-12-07T22:19:07+00:00",
-  "record_count": 26865,
+  "updated_at": "2026-12-08T11:26:05+00:00",
+  "record_count": 26869,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -415060,6 +415060,62 @@
       "last_checked_at": "2026-12-07T22:19:05+00:00",
       "linked_from": [],
       "title": "Cryptanalytic Extraction of Deeper Quantized Neural Networks Beyond float64"
+    },
+    "arXiv:2612.07748": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.07748",
+      "identity_tokens": [
+        "arXiv:2612.07748"
+      ],
+      "reason": "全文読解の結果、主題はオンポリシー蒸留という学習過程の効率化であり、語彙側では候補部分集合への制限KLで教師・生徒の全語彙射影を省き、ロールアウト側では固定長ウィンドウの早期提出と確率的境界停止で更新を完了待ちから切り離す。評価も教師ありトークンスループット、蒸留完了時間、下流精度であり、対象は学習パイプラインのスループットであって、学習済みモデルの推論サービングやデコードへの適用機構は本文中に確認できないため、学習単独の高速化として対象範囲外と判定した。",
+      "first_checked_at": "2026-12-08T11:26:03+00:00",
+      "last_checked_at": "2026-12-08T11:26:03+00:00",
+      "linked_from": [
+        "worker-worklist research_audit (pool-remaining-new.json)"
+      ],
+      "title": "Distillation Without Completion: Decoupling On-Policy Distillation from Full Vocabularies and Full Rollouts"
+    },
+    "arXiv:2409.19745": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2409.19745",
+      "identity_tokens": [
+        "arXiv:2409.19745"
+      ],
+      "reason": "全文読解の結果、主題は検索拡張生成の文脈認識を高めるための注意ヘッドの再重み付けであり、評価もRAGタスクの精度が中心である。推論オーバーヘッドがゼロという主張は効率化ではなく悪化させない性質にすぎず、スループット・遅延・メモリなど推論システムへの直接の技術的貢献は確認できないため対象外と判定した。",
+      "first_checked_at": "2026-12-08T11:26:03+00:00",
+      "last_checked_at": "2026-12-08T11:26:03+00:00",
+      "linked_from": [
+        "worker-worklist research_audit (pool-remaining-new index 19-32, P2)"
+      ],
+      "title": "PEAR: Position-Embedding-Agnostic Attention Re-weighting Enhances Retrieval-Augmented Generation with Zero Inference Overhead"
+    },
+    "arXiv:2602.17155": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.17155",
+      "identity_tokens": [
+        "arXiv:2602.17155"
+      ],
+      "reason": "全文読解の結果、主題はゼロ次最適化による学習・ファインチューニングの勾配推定を、部分空間射影とMuon式のスペクトル直交化で改善する学習手法であり、評価もSST-2やCIFAR-100のファインチューニング精度とクエリ数・学習時間である。メモリ効率の主張も逆伝播を避ける学習時のもので、推論実行・サービング・デコードなど推論システムへの具体的適用は本文中に確認できず、学習単独の高速化として対象範囲外と判定した。",
+      "first_checked_at": "2026-12-08T11:26:04+00:00",
+      "last_checked_at": "2026-12-08T11:26:04+00:00",
+      "linked_from": [
+        "worker-worklist research_audit (pool-remaining-new.json)"
+      ],
+      "title": "Powering Up Zeroth-Order Training via Subspace Gradient Orthogonalization"
+    },
+    "arXiv:2601.17261": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.17261",
+      "identity_tokens": [
+        "arXiv:2601.17261"
+      ],
+      "reason": "全文読解の結果、主題はLLMファインチューニング向けのゼロ次最適化であり、前向き計算で得た活性値の部分空間へ摂動を制限して勾配推定の方向精度を上げる学習手法である。評価はQwen3やPanguの下流タスク精度、真の勾配とのコサイン類似度、学習時ピークメモリであり、推論時のメモリ比較もファインチューニング実行可能性の文脈に限られる。推論サービングやデコード機構への具体的適用は確認できず、学習単独の範囲として対象範囲外と判定した。",
+      "first_checked_at": "2026-12-08T11:26:05+00:00",
+      "last_checked_at": "2026-12-08T11:26:05+00:00",
+      "linked_from": [
+        "worker-worklist research_audit (pool-remaining-new.json)"
+      ],
+      "title": "AGZO: Activation-Guided Zeroth-Order Optimization for LLM Fine-Tuning"
     }
   }
 }

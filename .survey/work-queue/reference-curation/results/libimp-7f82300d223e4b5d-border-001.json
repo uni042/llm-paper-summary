@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7f82300d223e4b5d-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2510.03561",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2510.03561",
+    "identity_tokens": [
+      "arXiv:2510.03561"
+    ],
+    "reason": "全文読解の結果、主題は固定サイズの短期メモリを持つイベント駆動型の新しい言語モデルアーキテクチャReactive Transformerの提案であり、会話コストが二乗から線形になるという主張も、検証は合成データ上の小規模な概念実証に限られる。既存モデルの推論システムを最適化する機構ではなく、新規アーキテクチャの設計と能力の実証が中心であるため境界と判定した。",
+    "first_checked_at": "2026-12-08T11:26:03+00:00",
+    "last_checked_at": "2026-12-08T11:26:03+00:00",
+    "linked_from": [
+      "pool-remaining-new.json index 33-44 (worker P3)"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Reactive Transformer (RxT) - Stateful Real-Time Processing for Event-Driven Reactive Language Models"
+  },
+  "processed_at": "2026-12-08T11:26:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7f82300d223e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
