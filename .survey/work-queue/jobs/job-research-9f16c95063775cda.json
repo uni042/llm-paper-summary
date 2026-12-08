@@ -35,10 +35,15 @@
   "selection_reason": "高解像度画像で膨らむ視覚トークン列によるVLM推論コストを学習なしで下げるため、クエリ関連性を目的とし視覚被覆を予算較正された支援として扱い、被覆のみの貪欲列から作るサイズ索引付き参照と関連性・被覆の交互選択で部分集合を選ぶStackTokを提案する。5つのVLMと10ベンチマークで評価しており、視覚トークン削減によるVLM推論高速化への直接貢献がabstractで具体的に確認できる。",
   "semantic_scholar_id": "48e3f7da14d7c415052a2302a686691c02117f0e",
   "source_url": "https://arxiv.org/abs/2609.16841",
-  "status": "ready",
+  "status": "superseded",
   "title": "StackTok: Accelerating VLMs Inference with Budget-Adaptive Visual Token Selection",
   "type": "research",
   "venue": "arXiv.org",
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-08T11:44:19+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/19-inference-evaluation-benchmarking/2026-2609.16841-stacktok-accelerating-vlms-inference-with-budget-adaptive-visual-token-s.md",
+  "represented_canonical_id": "arXiv:2609.16841",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

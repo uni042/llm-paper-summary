@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "19774026d689a7194acc7e2a3d363786b27b9775",
+  "base_commit": "d03e232ad023a7b040b382921e392afc4677c07b",
   "last_full_scan_at": "2026-12-03T22:40:09+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -1691,6 +1691,7 @@
     "2026-2609.14706-waterkron-and-flipflop-hessian-information-theoretically-grounded-quantization-with-kronecker-factored-hessians.json",
     "2026-2609.15838-per-matrix-optimality-is-not-enough-three-level-optimization-for-low-rank-llm-compression.json",
     "2026-2609.15992-optimal-model-activation-policies-for-inference-networks-of-llms.json",
+    "2026-2609.16009-vectorization-of-narrow-matrix-multiplication-for-ascend-ai-inference-acceleration.json",
     "2026-2609.16841-stacktok-accelerating-vlms-inference-with-budget-adaptive-visual-token-selection.json",
     "2026-2609.16915-rosetta-efficient-and-accurate-privacy-preserving-llm-decoding-via-hybrid-ckks-tfhe.json",
     "2026-2609.17346-where-should-a-document-live-context-representations-or-parameters.json",
@@ -2614,6 +2615,7 @@
     "2026-2612.05921-xpool-a-zero-redundancy-near-zero-overhead-multi-tier-kv-pool-for-sparse-attention-llm-serving.json",
     "2026-2612.06227-headstart-verifier-guided-parallel-drafting-for-speculative-decoding.json",
     "2026-2612.06276-not-every-token-deserves-softmax.json",
+    "2026-2612.06571-phase-aware-orchestration-for-generative-ai-serving-at-the-wireless-edge.json",
     "2026-2b611e85a822-layer-wise-heterogeneity-guided-heterogeneous-pruning-an-llm-compression-method.json",
     "2026-2bee00e318cb-lodar-layered-optimization-for-distributed-adaptive-llm-routing.json",
     "2026-2f321a2441b0-streamlining-long-chain-reasoning-via-differentiable-hierarchical-fusion.json",
@@ -64275,6 +64277,24 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2609.16009": {
+      "order": [
+        "2026-12-08T11:41:36+00:00",
+        "2026-2609.16009-vectorization-of-narrow-matrix-multiplication-for-ascend-ai-inference-acceleration.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.06571": {
+      "order": [
+        "2026-12-08T11:42:30+00:00",
+        "2026-2612.06571-phase-aware-orchestration-for-generative-ai-serving-at-the-wireless-edge.json"
+      ],
+      "status": "already_represented",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -80656,6 +80676,9 @@
     "arxiv:2605.15208": [
       "papers/inference/19-inference-evaluation-benchmarking/2026-2605.15208-quantization-undoes-alignment-bias-emergence-in-compressed-llms-across-m.md",
       "papers/inference/19-inference-evaluation-benchmarking/2026-2605.15208-quantization-undoes-alignment-bias-emergence-in-compressed-llms-across-m.md"
+    ],
+    "arxiv:2609.16009": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2609.16009-vectorization-of-narrow-matrix-multiplication-for-ascend-ai-inference-ac.md"
     ]
   }
 }

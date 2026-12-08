@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（377本）
+## 自動生成の論文一覧（378本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -513,6 +513,10 @@
 - **2026-09 · [STAR-Pro: Stage-Wise Token Adaptive Reduction with Progressive Refinement for Efficient Large Vision-Language Models](2026-2609.05916-star-pro-stage-wise-token-adaptive-reduction-with-progressive-refinement.md)**  
   実装：[✓](https://github.com/EasonAI-5589/starpro) ・ リポジトリ内被引用：0  
   融合前はピボット付きQRで特徴被覆を保つ候補プールを作り、デコーダ内では深さで変わる注意に合わせて段階的に絞る2段階の視覚トークン削減で、90.5パーセント削減でも性能の92.7パーセント保持と2.24倍高速化を両立した。
+
+- **2026-09 · [StackTok: Accelerating VLMs Inference with Budget-Adaptive Visual Token Selection](2026-2609.16841-stacktok-accelerating-vlms-inference-with-budget-adaptive-visual-token-s.md)**  
+  実装：[✓](https://github.com/wongzbb/StackToK) ・ リポジトリ内被引用：0  
+  関連性を目的、被覆を支えとして、予算と質問に応じて釣り合いを変える学習不要の視覚トークン選択器StackTokを提案し、視覚トークンの5.6%で全トークン性能の95.26%を保った。
 
 - **2026-09 · [Stable Answers, Unfinished Reasoning: Why Self-Consensus Is Not a Safe Early-Exit Signal](2026-2609.09989-stable-answers-unfinished-reasoning-why-self-consensus-is-not-a-safe-ear.md)**  
   実装：[✓](https://github.com/Antony-zdh/stable-answers-unfinished-reasoning) ・ リポジトリ内被引用：0  

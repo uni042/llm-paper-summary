@@ -23,7 +23,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - [06-moe-quantization-compression](../06-moe-quantization-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（423本）
+## 自動生成の論文一覧（426本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/09-kernel-runtime-compilation/)
 
@@ -374,6 +374,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：✓ ・ リポジトリ内被引用：0  
   トレリス符号化をブロック封止でオンラインKVキャッシュへ持ち込み、ブロック平均減算で回転では除けないチャネルオフセットを取り除く低ビットKV圧縮。較正なしで3ビット以上は実質無損失、2ビットでメモリ6.6倍圧縮と精度低下0.37ポイント、vLLMで64K文脈のデコードスループット最大3.44倍を達成した。
 
+- **2026-12 · [RSInfer: Rethinking Inference Infrastructure When AI Agents Become the Systems Engineers](2026-2612.05815-rsinfer-rethinking-inference-infrastructure-when-ai-agents-become-the-sy.md)**  
+  実装：[✓](https://github.com/open-agent-infra/RSInfer) ・ リポジトリ内被引用：0  
+  エージェントがサービングエンジン自体を書き換え続ける自己改善のために、状態と論理を分けて数秒で安全に差し替えられるRSInferを提案し、変更確定を再起動比で32倍から99倍高速化し、自律改善の実運用まで示した。
+
 - **2026-12 · [Lightning Context Parallel](2026-2612.04363-lightning-context-parallel.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   Blackwell向けFlashAttention-4の遊休ワープ15にNVLink対称メモリ通信と出力LSE併合を完全融合し、5種CPアルゴリズムを単一カーネル化して13既存ライブラリ比最大1.39倍高速化する手法。
@@ -690,6 +694,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：✓ ・ リポジトリ内被引用：0  
   各トークンについて一部の専門家だけを選択するため演算回数は節約できるが、専門家の選択がルータの計算後に確定するため、選ばれた専門家の重みを高帯域幅メモリ（HBM）から片上の明示管理メモリへ転送する時間が残る。従来の単純な専門家重み圧縮だけでは、索引検索や形式変換の計算が増えて総遅延が悪化し得る。
 
+- **2026-08 · [Vectorization of Narrow Matrix Multiplication for Ascend AI Inference Acceleration](2026-2609.16009-vectorization-of-narrow-matrix-multiplication-for-ascend-ai-inference-ac.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  Ascend NPUで細い行列積を遊んでいるVector Unitへ逃がしCube Unitの後続演算と重ねるカーネル最適化を、DeepSeek-V3のMLA演算子へ適用して1トークン処理を実機で平均20%高速化した。
+
 - **2026-08 · [UnionSparse: An Index-Efficient Sparsity Framework for Low-Bit Sparse LLM Inference on Edge](2026-2608.09291-unionsparse-index-efficient-low-bit-sparse-inference.md)**  
   実装：[✓](https://github.com/Victor-Alen/UnionSparse) ・ リポジトリ内被引用：0  
   低ビット化で相対的に増える疎行列の位置情報負担をPMRで定量化し、共有ビットマップ表現と並列復号カーネルを共同設計してJetson上の小バッチ疎推論を高速化する。
@@ -809,6 +817,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-07 · [A Modern Multimodal Assistant on a 6 GB 2011 GPU: Stage-Validated, All-GPU CUDA Inference for Fermi](2026-2607.14568-a-modern-multimodal-assistant-on-a-6-gb-2011-gpu-stage-validated-all-gpu.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   2011年の6GB GPUへ現代的なマルチモーダル助手を全GPUで移植した手作り推論エンジンの報告で、ベンダー行列積の活用、再帰層のチャンク化、注意の書き換えにより、プリフィル毎秒361〜408トークンと画像質問1.7秒を段階検証付きで達成した。
+
+- **2026-06 · [Toward a Small ML Runtime Stack for Raspberry Pi 5 QPUs](2026-2606.09905-toward-a-small-ml-runtime-stack-for-raspberry-pi-5-qpus.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  Raspberry Pi 5のQPUを機械学習の実行先にする小さなランタイムの積み重ねを構築し、タイル化行列積の基盤と整数実行でNumPy比最大94.38倍のカーネル性能と、演算子水準での優位を示した。
 
 - **2026-06 · [TileMaxSim: Roofline Regimes and Compression Limits for Fused GPU MaxSim Scoring](2026-2606.26439-tilemaxsim-roofline-regimes-and-compression-limits-for-fused-gpu-maxsim-.md)**  
   実装：[✓](https://github.com/ashutoshuiuc/tilemaxsim) ・ リポジトリ内被引用：0  
@@ -1216,6 +1228,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：[✓](https://github.com/thuml/FlashBias) ・ リポジトリ内被引用：3  
   注意バイアスを低ランク分解してクエリとキーへ埋め込み、二乗のメモリ読み込みを消すことでバイアス付き注意を無損失から近似まで含めて高速化した方式。
 
+- **2025-05 · [FireQ: Fast INT4-FP8 Kernel and RoPE-aware Quantization for LLM Inference Acceleration](2025-2505.20839-fireq-fast-int4-fp8-kernel-and-rope-aware-quantization-for-llm-inference.md)**  
+  実装：✓ ・ リポジトリ内被引用：3  
+  重みINT4・活性FP8の混合精度カーネルとRoPE配慮の外れ値平滑化、3段パイプラインの注意カーネルを共同設計した量子化推論手法。FFNでQServe比1.68倍、プリフィルで1.26倍を精度を保って達成。
+
 - **2025-04 · [Tilus: A Tile-Level GPGPU Programming Language for Low-Precision Computation](2025-2504.12984-tilus-a-tile-level-gpgpu-programming-language-for-low-precision-computat.md)**  
   実装：[✓](https://github.com/NVIDIA/tilus) ・ リポジトリ内被引用：3  
   一から八ビットの任意幅の低精度型を原生的に扱い、配置の代数と再解釈で配置変換を消しパイプライン化を保つタイル単位の言語で、低精度カーネルが既存コンパイラより一・七五倍と二・六一倍、手書きカーネルより一・二九倍と一・〇三倍速くなった。
@@ -1259,10 +1275,6 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2025-05 · [Low-Cost FlashAttention with Fused Exponential and Multiplication Hardware Operators](2025-2505.14314-low-cost-flashattention-with-fused-exponential-and-multiplication-hardwa.md)**  
   実装：[✓](https://github.com/ic-lab-duth/Fused-ExpMul) ・ リポジトリ内被引用：2  
   本論文は、FlashAttention-2の計算アルゴリズムを変えるのではなく、オンラインsoftmaxに必要な指数関数とValueベクトル乗算をASIC上の一つの演算器へまとめるハードウェア最適化を提案する。
-
-- **2025-05 · [FireQ: Fast INT4-FP8 Kernel and RoPE-aware Quantization for LLM Inference Acceleration](2025-2505.20839-fireq-fast-int4-fp8-kernel-and-rope-aware-quantization-for-llm-inference.md)**  
-  実装：✓ ・ リポジトリ内被引用：2  
-  重みINT4・活性FP8の混合精度カーネルとRoPE配慮の外れ値平滑化、3段パイプラインの注意カーネルを共同設計した量子化推論手法。FFNでQServe比1.68倍、プリフィルで1.26倍を精度を保って達成。
 
 - **2025-04 · [GPU Performance Portability needs Autotuning](2025-2505.03780-gpu-performance-portability-needs-autotuning.md)**  
   実装：[✓](https://github.com/foundation-model-stack/vllm-triton-backend) ・ リポジトリ内被引用：2  

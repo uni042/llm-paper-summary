@@ -35,10 +35,15 @@
   "selection_reason": "視覚自己回帰生成（next-scale/next-frame予測）ではブロック単位デコードによりKVキャッシュ統計が言語モデルと異なりメモリが重みを上回る問題に対し、outlierチャネルのfeature軸・block軸構造を分析し、チューニング不要のKVキャッシュ量子化VAR-Qを提案しており、KVキャッシュ量子化という推論システム中核技術への直接貢献がある。",
   "semantic_scholar_id": "8acea79ea2aa5c8df4a58658e83144cb57a95014",
   "source_url": "https://arxiv.org/abs/2611.05380",
-  "status": "ready",
+  "status": "superseded",
   "title": "VAR-Q: Tuning-free KV Cache Quantization for Visual Autoregressive Image and Video Generation",
   "type": "research",
   "venue": null,
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-08T11:44:19+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/07-kv-cache-optimization-compression/2026-2611.05380-var-q-tuning-free-kv-cache-quantization-for-visual-autoregressive-image-.md",
+  "represented_canonical_id": "arXiv:2611.05380",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

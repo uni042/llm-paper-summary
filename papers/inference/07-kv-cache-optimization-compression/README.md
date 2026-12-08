@@ -16,7 +16,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 方向は異なるが、いずれも**KV cacheがdecode時のmemory容量やmemory bandwidthのボトルネックになることを直接緩和する**研究として扱う。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（781本）
+## 自動生成の論文一覧（784本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/07-kv-cache-optimization-compression/)
 
@@ -1031,6 +1031,14 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 
 ### 直近12か月・未被引用（2026-01〜2026-12）
 
+- **2026-12 · [Unwrite: Deleting Records from Linear Attention Memory without Replay](2026-2612.04321-unwrite-deleting-records-from-linear-attention-memory-without-replay.md)**  
+  実装：[✓](https://github.com/yihao-qiao/Unwrite) ・ リポジトリ内被引用：0  
+  線形注意の再帰状態から記録を消すため、記録なしの反実仮想状態を読み込みと並行して維持し差分を低ランクで持つUnwriteを提案し、削除を約1.4ミリ秒、再処理比で最大739倍高速に行えることを示した。
+
+- **2026-12 · [Not Every Token Deserves Softmax](2026-2612.06276-not-every-token-deserves-softmax.md)**  
+  実装：[✓](https://github.com/goombalab/ark) ・ リポジトリ内被引用：0  
+  注意のカーネルを層ではなくトークン単位で選び、要るトークンだけをKVキャッシュへ残すArkを提案し、メモリをTransformer比で約90%減らし、64K文脈のデコードを最大3.8倍高速化した。
+
 - **2026-12 · [LinearSpec: Drafting from the Target's Memory for Long-Context Speculative Decoding in Hybrid Vision-Language Models](2026-2612.02985-linearspec-drafting-from-the-target-s-memory-for-long-context-speculativ.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   ハイブリッドVLMの既存Gated DeltaNet状態と最上位アテンションKVキャッシュをドラフタがゼロKVキャッシュで直接参照・継続し、128K長文・ページ画像文書でDFlash比+17.1%高速化と同時収容数+72%増を実現するブロック投機手法。
@@ -1870,6 +1878,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2026-07 · [VarRate: Training-Free Variable-Rate KV Cache Compression for Long-Context LLMs](2026-2607.15498-varrate-training-free-variable-rate-kv-cache-compression.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   トークンを削除せず、注意顕著度に応じて各トークンの低ランク表現へ可変容量を配る学習不要KV圧縮で、20%メモリ予算でもLongBench平均を非圧縮から0.8点以内に保ち、再利用時の不可逆削除崩壊を抑える。
+
+- **2026-07 · [VAR-Q: Tuning-free KV Cache Quantization for Visual Autoregressive Image and Video Generation](2026-2611.05380-var-q-tuning-free-kv-cache-quantization-for-visual-autoregressive-image-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  視覚自己回帰モデルのKVキャッシュの外れ値が特徴軸と塊軸で組織化されることを解明し、二軸でグループ化する調整不要の量子化VAR-QでKVメモリを最大78.5%削減し、バッチを最大6倍に拡大した。
 
 - **2026-07 · [SALT: Salience-Aware Lexical Trie for Long-Context Compression](2026-2607.17486-salt-salience-aware-lexical-trie-for-long-context-compression.md)**  
   実装：[✓](https://github.com/oteomamo/SALT) ・ リポジトリ内被引用：0  
@@ -2780,7 +2792,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
   プロンプト末尾の観測窓から各注意ヘッドが将来参照する位置を推定し、重要KVだけをクラスタ単位で残して長文復号を軽量化する手法。
 
 - **2024-02 · [KIVI: A Tuning-Free Asymmetric 2bit Quantization for KV Cache](2024-2402.02750-kivi.md)**  
-  実装：[✓](https://github.com/jy-yuan/KIVI) ・ リポジトリ内被引用：514  
+  実装：[✓](https://github.com/jy-yuan/KIVI) ・ リポジトリ内被引用：515  
   KIVIは、自己注意の鍵・値キャッシュ（KV キャッシュ）を追加学習なしで2ビットに圧縮する方式である。Llama-2-7Bを用いた単一A100 80GBの実機実験では、ピークメモリ（モデル重みを含む）が最大2.6分の1となり、同程度のメモリ上限で最大4倍のバッチを処理できる。
 
 - **2024-01 · [KVQuant: Towards 10 Million Context Length LLM Inference with KV Cache Quantization](2024-2401.18079-kvquant.md)**  
@@ -2788,7 +2800,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
   Key分布に合わせたチャネル別・RoPE前・非一様・外れ値分離量子化で、3ビットKVを約4.8倍圧縮しつつパープレキシティ悪化0.1未満を実現する。
 
 - **2024-05 · [DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model](2024-2405.04434-deepseek-v2-mla.md)**  
-  実装：✓ ・ リポジトリ内被引用：453  
+  実装：✓ ・ リポジトリ内被引用：454  
   通常の多頭注意（Multi-Head 注意機構; MHA）では、系列長が伸びるほどKVキャッシュが線形に増え、GPU高帯域メモリ（High Bandwidth メモリ; HBM）に置ける同時要求数や最大文脈長を圧迫する。
 
 - **2024-06 · [PyramidKV: Dynamic KV Cache Compression based on Pyramidal Information Funneling](2024-2406.02069-pyramidkv.md)**  
@@ -2816,7 +2828,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
   MiniCacheは層内のトークン選別や低ビット化だけでなく、隣り合う層のあいだにも冗長性があると観察し、中層以降で同じ位置のKV状態を共有表現へ統合する。
 
 - **2024-03 · [Jamba: A Hybrid Transformer-Mamba Language Model](2024-2403.19887-jamba-a-hybrid-transformer-mamba-language-model.md)**  
-  実装：✓ ・ リポジトリ内被引用：107  
+  実装：✓ ・ リポジトリ内被引用：108  
   系列が長くなると鍵値キャッシュ（KVキャッシュ）の容量と読出し量が増え、GPUのメモリ容量・帯域を圧迫する。さらに混合専門家モデル（Mixture-of-Experts、MoE）を一部の前向き全結合層へ導入し、総パラメータ容量とトークン当たりの有効計算量を分離する。
 
 - **2024-10 · [MagicPIG: LSH Sampling for Efficient LLM Generation](2024-2410.16179-magicpig-lsh-sampling-efficient-llm-generation.md)**  

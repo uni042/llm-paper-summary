@@ -35,10 +35,15 @@
   "selection_reason": "Arkは各層・KVグループごとにトークン単位でsoftmax注意（KVキャッシュ保持）と線形再帰状態（固定長状態）へ動的に振り分け、KV保持量を約90%/25%削減して推論メモリ効率を改善するハイブリッド注意アーキテクチャ研究のため採択。",
   "semantic_scholar_id": "79c371f7f59e4754abe7c47979288e8571ee4578",
   "source_url": "https://arxiv.org/abs/2612.06276",
-  "status": "ready",
+  "status": "superseded",
   "title": "Not Every Token Deserves Softmax",
   "type": "research",
   "venue": null,
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-08T11:44:19+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/07-kv-cache-optimization-compression/2026-2612.06276-not-every-token-deserves-softmax.md",
+  "represented_canonical_id": "arXiv:2612.06276",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }
