@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（1046本）
+## 自動生成の論文一覧（1052本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -2293,7 +2293,7 @@
   単純に総パラメータや活性パラメータを減らすのではなく、モデルの注意機構とサービング時のGPU配置を一緒に設計し、長い思考系列の復号費用を下げる。
 
 - **2025-04 · [Reasoning Models Can Be Effective Without Thinking](2025-2504.09858-reasoning-models-can-be-effective-without-thinking.md)**  
-  実装：✓ ・ リポジトリ内被引用：30  
+  実装：✓ ・ リポジトリ内被引用：31  
   大規模推論モデルは、最終回答の前に長い思考列（chain of thought、CoT）を生成することで数学、プログラミング、定理証明の精度を高めている。形式定理証明では長い思考より3.3～3.7倍少ないトークンで同程度のpass@kを得る。
 
 - **2025-02 · [CODI: Compressing Chain-of-Thought into Continuous Space via Self-Distillation](2025-2502.21074-codi-compressing-chain-of-thought-into-continuous-space-via-self-distill.md)**  
@@ -2309,7 +2309,7 @@
   従来の全履歴追記方式では、過去の検索結果が毎ターンのプロンプトへ残るため、文脈長に比例して鍵値キャッシュの容量が増え、注意計算や再入力の費用も高くなる。16目標の多段質問応答では、Qwen2.5-14B-Instructの完全一致数0.567に対しMEM1は1.97、ピークトークン数は3,840に対し1,040、推論時間は29.7秒に対し8.70秒だった。
 
 - **2025-05 · [Llama-Nemotron: Efficient Reasoning Models](2025-2505.00949-llama-nemotron-efficient-reasoning-models.md)**  
-  実装：✓ ・ リポジトリ内被引用：20  
+  実装：✓ ・ リポジトリ内被引用：21  
   Nano（80億）、Super（490億）、Ultra（2530億）の3規模を提供し、通常の会話と詳細な推論を同じモデルで切り替えられる。実測ではSuperが単一H100上、バッチ256の指定条件で元のLlama 3.3-70Bに対して5倍のスループットを報告し、Ultraは8枚のH100で元のLlama 3.1-405Bに対して1.71倍の遅延改善を得た。
 
 - **2025-10 · [DeepSeek-OCR: Contexts Optical Compression](2025-2510.18234-deepseek-ocr-contexts-optical-compression.md)**  
@@ -2780,6 +2780,10 @@
   実装：[✓](https://github.com/YucanGuo/RouteRAG) ・ リポジトリ内被引用：0  
   RouteRAGは、言語モデルが推論途中に外部知識を調べる際、通常の文書検索、知識グラフ検索、両者の混合検索を状況に応じて切り替える方策を強化学習で獲得する検索拡張生成方式である。
 
+- **2025-12 · [ReflCtrl: Controlling LLM Reflection Efficiently via Representation Engineering](2025-2512.13979-reflctrl-controlling-llm-reflection-efficiently-via-representation-engin.md)**  
+  実装：[✓](https://github.com/Trustworthy-ML-Lab/ReflCtrl) ・ リポジトリ内被引用：0  
+  推論モデルの反省ステップと非反省ステップの隠れ表現の平均差から反省方向を抽出し、ステップ開始位置だけにその方向を加減する介入で反省頻度を制御する方法。強いモデルでは推論トークンを最大43.2%削減しても正解率をほぼ維持できる。
+
 - **2025-12 · [Prefill vs. Decode Bottlenecks: SRAM-Frequency Tradeoffs and the Memory-Bandwidth Ceiling](2025-2512.22066-prefill-vs-decode-bottlenecks-sram-frequency-tradeoffs-and-the-memory-ba.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   OpenRAM・改変LLMCompass・ScaleSIM・配置配線後解析を統合し、LLM推論のプリフィルとデコードにおけるオンチップSRAM容量・動作周波数・外部メモリ帯域の相互作用を定量化して「32〜64KB小型SRAM＋高周波数」のEDP最適点と帯域上限による周波数飽和を解明する研究。
@@ -2803,6 +2807,10 @@
 - **2025-12 · [MIDUS: Memory-Infused Depth Up-Scaling](2025-2512.13751-midus-memory-infused-depth-up-scaling.md)**  
   実装：[✓](https://github.com/MLAI-Yonsei/midus-hml) ・ リポジトリ内被引用：0  
   MIDUS（メモリ-Infused Depth Up-Scaling）は、既存の言語モデルの層数を増やすDepth Up-Scaling（DUS）の追加パラメータと計算を削減するモデル拡張方式である。
+
+- **2025-12 · [Low-Rank Prehab: Preparing Neural Networks for SVD Compression](2025-2512.01980-low-rank-prehab-preparing-neural-networks-for-svd-compression.md)**  
+  実装：[✓](https://github.com/niqretnuh/PREHAB-SVD) ・ リポジトリ内被引用：0  
+  SVD圧縮の前に、活性値で白化した重みの安定ランクを下げる短い事前微調整を挟み、重みを低ランク向きに整えてから切り捨てることで、LLaMA-7Bの圧縮率60%でパープレキシティをSVD-LLM比29.8%削減した圧縮前処理。
 
 - **2025-12 · [LangCompress: Language-Aware Compression of Large Language Models](2025-1015f01478e5-langcompress-language-aware-compression-of-large-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -2840,6 +2848,10 @@
   実装：[✓](https://github.com/Amirhosein-gh98/Gnosis) ・ リポジトリ内被引用：0  
   回答文中の自己申告の確信度も、誤った回答に対して高い確信を示す問題がある。提案方式は、生成モデル本体の重みを変更せず、生成中に現れる隠れ状態（Hidden States）と注意重み（注意機構 Maps）の時系列的な特徴を抽出する。これは判定器の時間比較であり、回答を生成する言語モデル全体が37倍または99倍速くなるという意味ではない。
 
+- **2025-12 · [BLURR: A Boosted Low-Resource Inference for Vision-Language-Action Models](2025-2512.11769-blurr-a-boosted-low-resource-inference-for-vision-language-action-models.md)**  
+  実装：[✓](https://github.com/JijiKing-Sam/BLURR-A-Boosted-Low-Resource-Inference-for-Vision-Language-Action-Model) ・ リポジトリ内被引用：0  
+  VLAのチェックポイントを変えずに被せる推論ラッパー。指示文のプリフィックスKVキャッシュ、BF16とコンパイルとFlashAttentionによるデコーダ高速化、単一ステップ化の組み合わせで、ステップ遅延を約9.5倍短縮しVRAMを半分近くにしながら成功率を維持する。
+
 - **2025-11 · [Word Salad Chopper: Reasoning Models Waste A Ton Of Decoding Budget On Useless Repetitions, Self-Knowingly](2025-2511.00536-word-salad-chopper-reasoning-models-waste-a-ton-of-decoding-budget-on-us.md)**  
   実装：[✓](https://github.com/wenyaxie023/WordSaladChopper) ・ リポジトリ内被引用：0  
   推論モデルの無意味な反復を区切りトークンの隠れ状態で検出して切り取り再生成させる軽量部品で、生成長を最大57パーセント削り正解率をほぼ保つ。
@@ -2859,6 +2871,10 @@
 - **2025-11 · [Streaming Tensor Programs: A Streaming Abstraction for Dynamic Parallelism](2025-2511.07776-streaming-tensor-programs-a-streaming-abstraction-for-dynamic-parallelis.md)**  
   実装：[✓](https://github.com/stanford-ppl/step_artifact) ・ リポジトリ内被引用：0  
   SDAは演算器とメモリをチップ上へ分散配置し、演算間を先入先出のストリームで接続する。著者はMixtral-8x7B、Qwen3-30B-A3BのMoE層と全モデル、AzureLLMInferenceDataset由来のKV長分布を用い、サイクル近似シミュレータで評価する。
+
+- **2025-11 · [SCALE: Selective Resource Allocation for Overcoming Performance Bottlenecks in Mathematical Test-time Scaling](2025-2512.00466-scale-selective-resource-allocation-for-overcoming-performance-bottlenec.md)**  
+  実装：[✓](https://github.com/XiaoYang66/DualThinking) ・ リポジトリ内被引用：0  
+  数学問題を部分問題へ分解し、難易度に応じて高速処理と熟考処理へ振り分けることで、テスト時計算を選択的に配分する枠組み。Qwen3-32BのAIME25で正解率が13.75ポイント向上し、総トークンは33〜53%削減された。
 
 - **2025-11 · [Reasoning under Uncertainty: Efficient LLM Inference via Unsupervised Confidence Dilution and Convergent Adaptive Sampling](2025-d2978f34ccfa-reasoning-under-uncertainty-efficient-llm-inference-via-unsupervised-con.md)**  
   実装：[✓](https://github.com/sznnzs/Trustworthy-LLM-Reasoning) ・ リポジトリ内被引用：0  
@@ -2935,6 +2951,10 @@
 - **2025-10 · [MossNet: Mixture of State-Space Experts is a Multi-Head Attention](2025-2510.26182-mossnet-mixture-of-state-space-experts-is-a-multi-head-attention.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   複数の状態空間専門家の混合が線形化したmulti-head 注意機構の形に展開できることを示し、従来の単一状態のSSMより表現力を高める。8x200M+モデルは2.8兆トークン学習後、top-2（活性477M）で7課題平均53.5%、Qwen2.5-0.5Bの47.7%を上回るが、学習トークン数・モデル構造が異なる。
+
+- **2025-10 · [H1B-KV: Hybrid One-Bit Caches for Memory-Efficient Large Language Model Inference](2025-2510.05529-h1b-kv-hybrid-one-bit-caches-for-memory-efficient-large-language-model-i.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  キーを1ビットの二値スケッチ、値を4ビット量子化へ同時に圧縮し、温度と値射影だけの軽い微調整で品質を戻すことで、7Bモデル8k文脈のKVキャッシュを約73倍に圧縮した。
 
 - **2025-10 · [From Local to Global: Revisiting Structured Pruning Paradigms for Large Language Models](2025-2510.18030-from-local-to-global-revisiting-structured-pruning-paradigms-for-large-l.md)**  
   実装：[✓](https://github.com/uncc-efficient-ai/GISP) ・ リポジトリ内被引用：0  
@@ -3348,6 +3368,10 @@
   実装：[✓](https://aclanthology.org/2025.coling-main.243/) ・ リポジトリ内被引用：0  
   目標スパース率に応じて非一様配分のずれと解法を切り替える学習後枝刈りで、低率では相対重要度のマスク、高率ではヘッセ再構成を使い、全率域で安定した精度を狙う方式。
 
+- **2025-01 · [HyAtten: Hybrid Photonic-Digital Architecture for Accelerating Attention Mechanism](2025-2501.11286-hyatten-hybrid-photonic-digital-architecture-for-accelerating-attention-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  アナログ信号の85%以上は4ビット変換で足りるという観測に基づき、低分解能信号を多数の低分解能ADCを持つフォトニックダイで、高分解能信号をデジタルダイで処理するハイブリッド光・デジタル注意加速器。基準のフォトニック加速器に対し単位面積あたり性能9.8倍・エネルギー効率2.2倍、精度低下0.3%未満を解析評価で報告する。
+
 - **2025-01 · [Deriving Coding-Specific Sub-Models from LLMs using Resource-Efficient Pruning](2025-2501.05248-deriving-coding-specific-sub-models-from-llms-using-resource-efficient-p.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   Wandaの校正データを対象領域のものへ替えるだけで、再学習なしに領域・言語特化のサブモデルを切り出せることを示した研究。50%の非構造化枝刈りで、最良サブモデルは全領域で領域別校正から得られ、言語別サブモデルは自言語のHumanEvalで最も高い精度を保った。
@@ -3355,7 +3379,7 @@
 ### 3年前（2024-01〜2024-12）
 
 - **2024-08 · [Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters](2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md)**  
-  実装：✓ ・ リポジトリ内被引用：137  
+  実装：✓ ・ リポジトリ内被引用：139  
   本論文は、大規模言語モデル（LLM）の推論時に追加の計算予算を与える場合、その予算を何回の独立サンプリング、何段の探索、何回の逐次自己修正へ割り当てるべきかを分析する。さらに、小型モデルの推論時追加計算と、約14倍大きいモデルの事前学習を浮動小数点演算回数（FLOPs）で揃えて比較する。
 
 - **2024-09 · [OLMoE: Open Mixture-of-Experts Language Models](2024-2409.02060-olmoe-open-mixture-of-experts-language-models.md)**  

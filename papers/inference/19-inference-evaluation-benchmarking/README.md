@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（374本）
+## 自動生成の論文一覧（377本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -826,6 +826,10 @@
   実装：[✓](https://github.com/Kevin-Li-2025/llm-quant-bench) ・ リポジトリ内被引用：0  
   単一48GBのNVIDIA L20上でvLLM＋AWQ MarlinによりQwen2.5-72B-Instruct-AWQを24時間無障害稼働させ、スループット・テール遅延・GPU消費電力・絶対品質の運用境界と未検証事項を定量化した技術報告。
 
+- **2026-05 · [Quantization Undoes Alignment: Bias Emergence in Compressed LLMs Across Models and Precision Levels](2026-2605.15208-quantization-undoes-alignment-bias-emergence-in-compressed-llms-across-m.md)**  
+  実装：[✓](https://github.com/plawanrath/compression-bias-amplification) ・ リポジトリ内被引用：0  
+  3モデル×5精度の統制実験で、量子化がパープレキシティに映らないまま新たなバイアスを項目単位で生む用量反応を示し、集計指標だけの圧縮評価の盲点を実証した分析研究。
+
 - **2026-05 · [On Stable Long-Form Generation: Benchmarking and Mitigating Length Volatility](2026-2605.01357-on-stable-long-form-generation-benchmarking-and-mitigating-length-volati.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   同じ指示でも出力長がばらつく長文生成の揮発性を、章立てベンチマークVOLTBenchで定量化し、制約への注意の崩壊・不安定という内部パターンを特定したうえで、節境界でのタイトル語ブーストと終了トークン抑制を組み合わせた学習不要のデコード時介入GLoBoで、平均出力長と長さの安定性を大きく改善した研究。
@@ -1045,7 +1049,7 @@
 ### 2年前（2025-01〜2025-12）
 
 - **2025-03 · [Stop Overthinking: A Survey on Efficient Reasoning for Large Language Models](2025-2503.16419-stop-overthinking-a-survey-on-efficient-reasoning-for-large-language-mod.md)**  
-  実装：[✓](https://github.com/Eclipsess/Awesome-Efficient-Reasoning-LLMs) ・ リポジトリ内被引用：73  
+  実装：[✓](https://github.com/Eclipsess/Awesome-Efficient-Reasoning-LLMs) ・ リポジトリ内被引用：75  
   本論文は、推論に特化した大規模言語モデルが長い思考連鎖（Chain-of-Thought; CoT）を生成することで正答率を高める一方、単純な質問にも冗長な検証や反復を行ってしまう「過剰思考」を減らす研究を整理したサーベイである。
 
 - **2025-02 · [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](2025-2502.05171-scaling-up-test-time-compute-with-latent-reasoning-a-recurrent-depth-app.md)**  
@@ -1147,6 +1151,14 @@
 - **2025-11 · [MemSearcher: Training LLMs to Reason, Search and Manage Memory via End-to-End Reinforcement Learning](2025-2511.02805-memsearcher-training-llms-to-reason-search-and-manage-memory-via-end-to-.md)**  
   実装：[✓](https://github.com/icip-cas/MemSearcher) ・ リポジトリ内被引用：1  
   検索エージェント（search agent）が外部検索を何度も行うと、思考、検索クエリ、検索結果を全て会話履歴に追記する従来のReAct方式では、ターンが増えるにつれて入力文脈が長くなる。検索エージェントの入力文脈はほぼ一定長で、論文の評価条件では4,000トークン未満を維持する。
+
+- **2025-11 · [Cmprsr: Abstractive Token-Level Question-Agnostic Prompt Compressor](2025-2511.12281-cmprsr-abstractive-token-level-question-agnostic-prompt-compressor.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  小さなLLMに大きなLLMへの入力を要約的に圧縮させる枠組み。Qwen3-4Bを最良の無調整圧縮器の出力で教師あり学習し、長さと品質の二重報酬のGRPOで仕上げた圧縮器は、指定圧縮率への追随と下流性能の保持で抽出型の最良手法を上回る。
+
+- **2025-10 · [TrajSelector: Harnessing Latent Representations for Efficient and Effective Best-of-N in Large Reasoning Model](2025-2510.16449-trajselector-harnessing-latent-representations-for-efficient-and-effecti.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  サンプラーが生成した推論軌跡のステップ末尾の隠れ状態だけを0.6Bの軽量スコアモデルで採点し、平均して最良の軌跡を選ぶBest-of-N方式。7B級のプロセス報酬モデルを別途配備せず、ステップ単位のラベルなしで学習でき、Best-of-32で多数決を4.61ポイント上回る。
 
 - **2025-10 · [Higher-order Linear Attention](2025-2510.27258-higher-order-linear-attention.md)**  
   実装：✓ ・ リポジトリ内被引用：1  

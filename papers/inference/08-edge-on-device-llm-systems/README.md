@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（184本）
+## 自動生成の論文一覧（186本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -580,6 +580,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   モバイルLLM推論のファイルアクセスを実トレースで分析し、一回走査・ホット集合・重みループの3パターンを抽出して、ホット集合の全量保持とループのピン留めを行うバッファキャッシュ方針と必要容量の見積もり式を提案し、端末級ごとの実行可能モデル規模を示した研究。
 
+- **2025-11 · [On-Demand Multi-Task Sparsity for Efficient Large-Model Deployment on Edge Devices](2025-2511.19986-on-demand-multi-task-sparsity-for-efficient-large-model-deployment-on-ed.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  重みをブロック単位に分け、タスク間でスパース構造を揃えて切替え時の差分読み込みだけにする枠組み。実車エッジ環境でタスク切替えを平均6.6倍超高速化し、精度を維持した。
+
 - **2025-11 · [Joint Partitioning and Placement of Foundation Models for Real-Time Edge AI](2025-2512.01039-joint-partitioning-and-placement-of-foundation-models-for-real-time-edge.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   基盤モデルの層分割とエッジノードへの配置を実行時に決め直す適応型分割推論の枠組みを定式化し、想定シナリオの期待値として帯域20Mb/sで遅延を500ミリ秒から200ミリ秒へ下げる見積もりを示したオーケストレーション研究。
@@ -599,6 +603,10 @@
 - **2025-10 · [ShishuLM: Achieving Optimal and Efficient Parameterization with Low Attention Transformer Models](2025-2510.13860-shishulm-achieving-optimal-and-efficient-parameterization-with-low-atten.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   後半層の注意の冗長性に基づき、上位層を全結合だけのブロックへ置き換えて事前学習する効率的な言語モデル。注意を約3分の2残す構成で土台と同等の品質と生成効率の改善を示し、重み共有でさらに容量を削る。
+
+- **2025-10 · [Enabling Near-realtime Remote Sensing via Satellite–Ground Collaboration of Large Vision–Language Models](2025-2510.24242-enabling-near-realtime-remote-sensing-via-satellite-ground-collaboration.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  衛星には小型の視覚言語モデルと地上知識アーカイブの部分集合、地上には大型モデルと完全なアーカイブを置き、短い通信窓で衛星側アーカイブを適応更新しつつ、類似度と信頼度の2段階テストで処理場所を振り分ける衛星・地上協調推論。平均遅延を76〜95%短縮し精度も維持・向上させる。
 
 - **2025-09 · [Context-Driven Performance Modeling for Causal Inference Operators on Neural Processing Units](2025-2509.25155-context-driven-performance-modeling-for-causal-inference-operators-on-ne.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -709,7 +717,7 @@
 ### 4年前（2023-01〜2023-12）
 
 - **2023-08 · [EdgeMoE: Empowering Sparse Large Language Models on Mobile Devices](2023-2308.14352-edgemoe.md)**  
-  実装：[✓](https://github.com/UbiquitousLearning/mllm) ・ リポジトリ内被引用：72  
+  実装：[✓](https://github.com/UbiquitousLearning/mllm) ・ リポジトリ内被引用：73  
   MoE エキスパートを外部ストレージ化し、エキスパート別混合量子化と活性相関に基づく先読み・キャッシュでモバイル推論のI/O律速を緩和する。
 
 - **2023-09 · [LLMCad: Fast and Scalable On-device Large Language Model Inference](2023-2309.04255-llmcad-fast-and-scalable-on-device-large-language-model-inference.md)**  
@@ -723,7 +731,7 @@
 ### 5年前（2022-01〜2022-12）
 
 - **2022-06 · [Language model compression with weighted low-rank factorization](2022-2207.00112-language-model-compression-with-weighted-low-rank-factorization.md)**  
-  実装：✓ ・ リポジトリ内被引用：69  
+  実装：✓ ・ リポジトリ内被引用：70  
   本論文は、事前学習・タスク別微調整を終えた言語モデルの大きな線形層を、低ランクの二つの行列に置き換える圧縮方法を扱う。著者らは、特異値が小さい成分を除去しても必ずしもタスクへの影響が小さくないことをBERTの実験で示した。
 
 - **2022-03 · [Overcoming Oscillations in Quantization-Aware Training](2022-2203.11086-overcoming-oscillations-in-quantization-aware-training.md)**  

@@ -23,7 +23,7 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - [09-kernel-runtime-compilation](../09-kernel-runtime-compilation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（169本）
+## 自動生成の論文一覧（170本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/15-inference-simulation-emulation/)
 
@@ -555,6 +555,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2025-12 · [Argus: Token Aware Distributed LLM Inference Optimization](2025-2512.22925-argus-token-aware-distributed-llm-inference-optimization.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   生成前に出力トークン長を予測するLASと、リアプノフ最適化で長期QoEを解くオフロード決定IODCCを組み合わせ、エッジ・クラウド間のリクエスト振り分けを自己回帰生成の時間ばらつきに適応させるArgusを提案し、実トレースのシミュレーションで比較手法を上回る。
+
+- **2025-11 · [PICNIC: Silicon Photonic Interconnected Chiplets with Computational Network and In-memory Computing for LLM Inference Acceleration](2025-2511.04036-picnic-silicon-photonic-interconnected-chiplets-with-computational-netwo.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  RRAMインメモリ計算とシリコンフォトニクス相互接続を備えた3D積層チップレットのLLM推論アクセラレータ。重み転送の排除と、層単位のクラスタ電源制御で、A100比30倍、H100比57倍のエネルギー効率をシミュレーションで示す。
 
 - **2025-11 · [Multiplexed Heterogeneous LLM Serving via Stage-Aligned Parallelism](2025-832f2fc32711-multiplexed-heterogeneous-llm-serving-via-stage-aligned-parallelism.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
