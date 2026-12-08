@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-fb721cc0e4c628a7-unrel-001",
+  "operation": "mark_unrelated",
+  "canonical_id": "arXiv:2601.17261",
+  "reason": "全文読解の結果、主題はLLMファインチューニング向けのゼロ次最適化であり、前向き計算で得た活性値の部分空間へ摂動を制限して勾配推定の方向精度を上げる学習手法である。評価はQwen3やPanguの下流タスク精度、真の勾配とのコサイン類似度、学習時ピークメモリであり、推論時のメモリ比較もファインチューニング実行可能性の文脈に限られる。推論サービングやデコード機構への具体的適用は確認できず、学習単独の範囲として対象範囲外と判定した。",
+  "title": "AGZO: Activation-Guided Zeroth-Order Optimization for LLM Fine-Tuning",
+  "identity_tokens": [
+    "arXiv:2601.17261",
+    "https://arxiv.org/abs/2601.17261"
+  ],
+  "linked_from": [
+    "worker-worklist research_audit (pool-remaining-new.json)"
+  ],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-fb721cc0e4c6",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}
