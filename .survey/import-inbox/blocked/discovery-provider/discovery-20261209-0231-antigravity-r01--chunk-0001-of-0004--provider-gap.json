@@ -2,9 +2,9 @@
   "schema_version": 2,
   "artifact_type": "discovery_run",
   "worker_id": "antigravity-local",
-  "run_key": "antigravity-20261209-0231-r01::chunk-0001-of-0004",
+  "run_key": "antigravity-20261209-0231-r01::provider-gap",
   "reference_main_sha": "8f0036f36f2a527dc35d96a739f318a617de0e60",
-  "record_count": 20,
+  "record_count": 15,
   "records": [
     {
       "classification": "accept",
@@ -32,22 +32,6 @@
       "title": "What Learned KV-Cache Compensation Actually Repairs",
       "reason": "Analyzes joint layer calibration in KV-cache compression (CalKV) and isolates systematic shift compensation versus document-specific statistics during inference.",
       "source_url": "https://arxiv.org/abs/2612.11620",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-08T17:32:59+00:00",
-      "last_checked_at": "2026-12-08T17:32:59+00:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
-    },
-    {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2612.11602",
-      "identity_tokens": [
-        "id:arXiv:2612.11602",
-        "url:https://arxiv.org/abs/2612.11602"
-      ],
-      "title": "MIRAGE: Unlocking Proactive Video Understanding from Image Streams",
-      "reason": "Streaming VLM avoiding KV-cache storage of video frames via cross-attention and timestamp text tokens, though primarily centered on proactive streaming video QA datasets.",
-      "source_url": "https://arxiv.org/abs/2612.11602",
       "body_check": "abstract_screen_only; body_not_read",
       "first_checked_at": "2026-12-08T17:32:59+00:00",
       "last_checked_at": "2026-12-08T17:32:59+00:00",
@@ -135,38 +119,6 @@
       "origin": "discovery_latest_search"
     },
     {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2612.10902",
-      "identity_tokens": [
-        "id:arXiv:2612.10902",
-        "url:https://arxiv.org/abs/2612.10902"
-      ],
-      "title": "StreamScribe: Streaming Audio-Visual Dense Video Captioning for Long Videos",
-      "reason": "Streaming audio-visual dense video captioning framework maintaining a bounded reusable KV cache over long videos, focused largely on video captioning benchmarks.",
-      "source_url": "https://arxiv.org/abs/2612.10902",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-08T17:32:59+00:00",
-      "last_checked_at": "2026-12-08T17:32:59+00:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
-    },
-    {
-      "classification": "unrelated",
-      "canonical_id": "arXiv:2612.10366",
-      "identity_tokens": [
-        "id:arXiv:2612.10366",
-        "url:https://arxiv.org/abs/2612.10366"
-      ],
-      "title": "SemWM: Data-Efficient Streaming World Models with Semantic Action Priors",
-      "reason": "Trains four-step streaming world models (SemWM) on MiniMax-H3 with semantic action priors and consistency distillation rather than LLM inference or serving systems.",
-      "source_url": "https://arxiv.org/abs/2612.10366",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-08T17:32:59+00:00",
-      "last_checked_at": "2026-12-08T17:32:59+00:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
-    },
-    {
       "classification": "accept",
       "canonical_id": "arXiv:2612.10360",
       "identity_tokens": [
@@ -231,22 +183,6 @@
       "origin": "discovery_latest_search"
     },
     {
-      "classification": "unrelated",
-      "canonical_id": "arXiv:2612.11667",
-      "identity_tokens": [
-        "id:arXiv:2612.11667",
-        "url:https://arxiv.org/abs/2612.11667"
-      ],
-      "title": "SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics",
-      "reason": "Distills LLM judgments on S&P500 corporate disclosures into embedding classifiers (SWELL) for quantitative equity research rather than LLM inference efficiency.",
-      "source_url": "https://arxiv.org/abs/2612.11667",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-08T17:32:59+00:00",
-      "last_checked_at": "2026-12-08T17:32:59+00:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
-    },
-    {
       "classification": "accept",
       "canonical_id": "arXiv:2612.11374",
       "identity_tokens": [
@@ -256,22 +192,6 @@
       "title": "Estimating the Energy of LLM Inference Services on Unmeasured GPUs",
       "reason": "Analytical service energy and ITL predictor (WattGPU+) estimating mean GPU power draw, latency, and Azure-trace weekly energy on unmeasured GPUs from public specs.",
       "source_url": "https://arxiv.org/abs/2612.11374",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-08T17:32:59+00:00",
-      "last_checked_at": "2026-12-08T17:32:59+00:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
-    },
-    {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2612.11230",
-      "identity_tokens": [
-        "id:arXiv:2612.11230",
-        "url:https://arxiv.org/abs/2612.11230"
-      ],
-      "title": "SandWeaver: A Workload-aware Sandbox Service for Post-training Coding Agents",
-      "reason": "Workload-aware CPU sandbox manager (SandWeaver) decoupling interactive commands from deferred verification in RLVR coding-agent rollouts, targeting post-training rather than pure serving.",
-      "source_url": "https://arxiv.org/abs/2612.11230",
       "body_check": "abstract_screen_only; body_not_read",
       "first_checked_at": "2026-12-08T17:32:59+00:00",
       "last_checked_at": "2026-12-08T17:32:59+00:00",
@@ -330,5 +250,23 @@
   "parent_run_key": "antigravity-20261209-0231-r01",
   "chunk_index": 1,
   "chunk_count": 4,
-  "source_record_count": 68
+  "source_record_count": 68,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261209-0231-antigravity-r01--chunk-0001-of-0004.json",
+  "provider_gap_ids": [
+    "arXiv:2612.10247",
+    "arXiv:2612.10291",
+    "arXiv:2612.10360",
+    "arXiv:2612.10513",
+    "arXiv:2612.10826",
+    "arXiv:2612.10955",
+    "arXiv:2612.10981",
+    "arXiv:2612.11196",
+    "arXiv:2612.11374",
+    "arXiv:2612.11419",
+    "arXiv:2612.11484",
+    "arXiv:2612.11533",
+    "arXiv:2612.11575",
+    "arXiv:2612.11620",
+    "arXiv:2612.11674"
+  ]
 }

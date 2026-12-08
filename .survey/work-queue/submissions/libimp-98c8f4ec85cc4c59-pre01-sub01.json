@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "No Time Like the Present: Agentic Test-Time Training for LLM Agents",
+      "source_url": "https://arxiv.org/abs/2607.03441",
+      "year": 2026,
+      "published": "2026-07-03",
+      "venue": "arXiv.org",
+      "citation_count": 6,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "LLM agents often degrade over long episodes: as trajectories grow, they revisit explored states, repeat failed actions, and lose strategies that previously worked. Test-time training (TTT) offers a way to adapt model weights to the evolving task state, but existing LLM TTT methods largely adapt once to a fixed input. We study continuous TTT in multi-turn agent episodes, where each update changes the policy that generates later training text. This creates a self-training loop that helps when new trajectory information appears, but can amplify drift when the agent gets stuck and repeatedly trains on similar text. We find that update-text repetition distinguishes these regimes and introduce Agentic Test-Time Training (aTTT), a token-level reweighting method that downweights the loss on tokens appearing in repeated $n$-grams from prior updates while leaving novel tokens fully weighted. To run such updates inside live episodes, we build a concurrent serving system using vLLM's runtime LoRA API, limiting overhead to 1.9$\\times$ the no-TTT cost. aTTT improves success by up to 5.0 points on ALFWorld and 4.9 points on SWE-bench Lite. The gains concentrate where models already have task competence but drift over long trajectories, suggesting that aTTT mainly preserves existing competence rather than teaching new abilities.",
+      "identifiers": [
+        "SemanticScholar:bfebacaba0e5e929e1eefe3fa7413ab372ec372a"
+      ],
+      "semantic_scholar_id": "bfebacaba0e5e929e1eefe3fa7413ab372ec372a",
+      "canonical_id": "arXiv:2607.03441",
+      "arxiv_id": "2607.03441",
+      "doi": "10.48550/arXiv.2607.03441",
+      "authors": [
+        "Yan-Bo Wang",
+        "Jin Hao",
+        "Yu-Ze Shi",
+        "Kun Yuan",
+        "Ming Sun"
+      ],
+      "priority": 106,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 6,
+        "citation_count": 6,
+        "total": 106,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 158,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Continuous multi-turn agentic test-time training (aTTT) integrated with a concurrent vLLM runtime LoRA serving system capping overhead at 1.9x.",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "worklist_discovery_review"
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-98c8f4ec85cc",
+    "round": "libimp-98c8f4ec85cc4c59-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-98c8f4ec85cc4c59-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-98c8f4ec85cc4c59-pre01.json",
+    "receipt": "sha256:cd3b9fa2de7464da639034067c2e1e2292f8aae64d1d045ae3e40bbd6dff0ea9"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-98c8f4ec85cc",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
