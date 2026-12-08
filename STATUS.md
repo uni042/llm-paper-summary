@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-12-09 07:43:13 JST**
+> 自動生成: **2026-12-09 07:56:29 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -15,7 +15,7 @@
 | 未claim Research job | **2080** |
 | 直近24hのResearch処理完了 | **122** |
 | 最終Research処理完了 | **12-09 02:53:00 JST** |
-| 最終Discovery探索完了 | **12-09 07:35:00 JST** |
+| 最終Discovery探索完了 | **12-09 07:52:00 JST** |
 | 整合性異常 | **0** |
 
 ## 16KB未満論文サマリーの再監査
@@ -116,7 +116,7 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **12-08 17:39:39 JST（14時間3分前）** |
+| 最終maintenance完了 | **12-08 17:39:39 JST（14時間16分前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |
@@ -137,18 +137,18 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 | 指標 | 現在値 |
 |---|---:|
 | 直近6hのResearch完了 | **17** |
-| 直近6hのDiscovery run | **62** |
-| 直近6hのDiscovery本文確認・分類 | **950** |
+| 直近6hのDiscovery run | **85** |
+| 直近6hのDiscovery本文確認・分類 | **1295** |
 | 最終Research完了 | **12-09 02:53:00 JST** |
-| 最終Discovery完了 | **12-09 07:35:00 JST** |
+| 最終Discovery完了 | **12-09 07:52:00 JST** |
 
 ### 最新Library-first run
 
 - Research: **12-09 02:53:00 JST** / worker — / run antigravity-20261209-0231-r01 / 成果 **17件**
   - evidence: .survey/import-inbox/results/research/2026-2612.04869-the-budget-decides-the-drafter-cross-entropy-rates-for-speculative-decod.json
-- Discovery: **12-09 07:35:00 JST** / worker muse / run muse-20261209-dD-r01::chunk-0001-of-0003
-  - 本文確認・分類 **20件** / accept **3件** / unrelated+borderline **17件**
-  - evidence: .survey/import-inbox/waiting/discovery/discovery-20261209-0735-muse-dD-r01--chunk-0001-of-0003.json
+- Discovery: **12-09 07:52:00 JST** / worker muse / run muse-20261209-dG-r01::chunk-0001-of-0003
+  - 本文確認・分類 **20件** / accept **0件** / unrelated+borderline **20件**
+  - evidence: .survey/import-inbox/waiting/discovery/discovery-20261209-dG-r01--chunk-0001-of-0003.json
 
 ### Codex探索成果の反映状況
 
