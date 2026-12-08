@@ -1,0 +1,354 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261209-dE-r01::chunk-0002-of-0003",
+  "reference_main_sha": "1cf1d34362a3c9aca9cc0d854a147731f506d108",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/IJCNN64981.2025.11228839",
+      "identity_tokens": [
+        "DOI:10.1109/IJCNN64981.2025.11228839"
+      ],
+      "title": "MoEFuse: Degradation-Aware Fusion of Infrared and Visible Images Using Mixture of Experts",
+      "reason": "要旨を確認した結果、本論文は冒頭で「Image fusion combines information from different images to create a more comprehensive and informative scene r」と述べる主題を扱っており、学習・能力評価・応用・理論分析のいずれかが中心で、LLM推論システムへの直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1109/IJCNN64981.2025.11228839",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:45:00+09:00",
+      "last_checked_at": "2026-12-09T07:45:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+      ],
+      "worklist_rank": 128
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ACDSA67686.2026.11468130",
+      "identity_tokens": [
+        "DOI:10.1109/ACDSA67686.2026.11468130"
+      ],
+      "title": "Optimizing Machine Learning Inference Serving Systems: A Survey",
+      "reason": "要旨を確認した結果、本論文はML推論サービングシステムの最適化技法を整理するサーベイであり、新規の推論システム機構の提案ではないため、LLM推論システムへの直接貢献としては弱くborderlineとした。",
+      "source_url": "https://doi.org/10.1109/ACDSA67686.2026.11468130",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:45:00+09:00",
+      "last_checked_at": "2026-12-09T07:45:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2407.03583-loki-a-system-for-serving-ml-inference-pipelines-with-hardware-and-accur.md"
+      ],
+      "worklist_rank": 129
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2402.02320",
+      "identity_tokens": [
+        "arXiv:2402.02320"
+      ],
+      "title": "Spin: An Efficient Secure Computation Framework with GPU Acceleration",
+      "reason": "要旨を確認した結果、本論文はGPU加速した汎用秘密計算（MPC）フレームワークSpinで、Transformer推論は適用例の一つにとどまりLLM推論への特化度が低いため、LLM推論システムへの直接貢献としては弱くborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2402.02320",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:45:00+09:00",
+      "last_checked_at": "2026-12-09T07:45:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2307.12533-puma-secure-inference-of-llama-7b-in-five-minutes.md"
+      ],
+      "worklist_rank": 130
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/ICCD65941.2025.00060",
+      "identity_tokens": [
+        "DOI:10.1109/ICCD65941.2025.00060"
+      ],
+      "title": "IasRT: Interference-Aware and SLO-Driven GPU Scheduling for Real-Time DNN Inference",
+      "reason": "要旨を確認した結果、本論文はカーネル単位の干渉プロファイリングとSLO駆動のGPU共有により、リアルタイムDNN推論の応答性を保つスケジューラIasRTを提案・報告しており、LLM推論システムへの直接の技術的貢献が一次要旨で具体的に確認できるためacceptとした。",
+      "source_url": "https://doi.org/10.1109/ICCD65941.2025.00060",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:45:00+09:00",
+      "last_checked_at": "2026-12-09T07:45:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2020-2008.12260-pollux-co-adaptive-cluster-scheduling-for-goodput-optimized-deep-learnin.md"
+      ],
+      "worklist_rank": 131
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ICC59461.2026.11587886",
+      "identity_tokens": [
+        "DOI:10.1109/ICC59461.2026.11587886"
+      ],
+      "title": "ADPS-Sat: Adaptive Distributed Patch-Sequence Scheduling for Satellite-Edge Vision Transformers",
+      "reason": "要旨を確認した結果、本論文は衛星間リンクでViT推論を協調実行するパッチ列スケジューリングで、対象はリモートセンシングViTという特定応用の分散推論ため、LLM推論システムへの直接貢献としては弱くborderlineとした。",
+      "source_url": "https://doi.org/10.1109/ICC59461.2026.11587886",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:45:00+09:00",
+      "last_checked_at": "2026-12-09T07:45:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2408.07802-kraken-inherently-parallel-transformers-for-efficient-multi-device-infer.md"
+      ],
+      "worklist_rank": 132
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3801487.3801822",
+      "identity_tokens": [
+        "DOI:10.1145/3801487.3801822"
+      ],
+      "title": "How Much Energy Is Wasted in LLM operations? Evidence from Kernel-Level DVFS",
+      "reason": "要旨を確認した結果、本論文はLLMの学習と推論の双方を対象にカーネル単位DVFSのエネルギー浪費を実測する研究で、推論単独の機構提案ではないため、LLM推論システムへの直接貢献としては弱くborderlineとした。",
+      "source_url": "https://doi.org/10.1145/3801487.3801822",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:45:00+09:00",
+      "last_checked_at": "2026-12-09T07:45:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2408.00741-dynamollm.md"
+      ],
+      "worklist_rank": 133
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.15684",
+      "identity_tokens": [
+        "arXiv:2605.15684"
+      ],
+      "title": "ElasticDiT: Efficient Diffusion Transformers via Elastic Architecture and Sparse Attention for High-Resolution Image Generation on Mobile Devices",
+      "reason": "要旨を確認した結果、本論文はモバイル向け拡散Transformerの弾性アーキテクチャとスパース注意で、対象は画像生成モデルでありLLM推論ではないため、LLM推論システムへの直接貢献としては弱くborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2605.15684",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:45:00+09:00",
+      "last_checked_at": "2026-12-09T07:45:00+09:00",
+      "linked_from": [
+        "papers/inference/13-sparse-attention/2025-2502.13189-moba.md"
+      ],
+      "worklist_rank": 134
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.09590",
+      "identity_tokens": [
+        "arXiv:2607.09590"
+      ],
+      "title": "PAC-ACT: Post-training Actor-Critic for Action Chunking Transformers",
+      "reason": "要旨を確認した結果、本論文は冒頭で「Precision industrial contact manipulation requires reliable robot policies under pose perturbations and contac」と述べる主題を扱っており、学習・能力評価・応用・理論分析のいずれかが中心で、LLM推論システムへの直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2607.09590",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:45:00+09:00",
+      "last_checked_at": "2026-12-09T07:45:00+09:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2024-2411.02359-deer-vla-dynamic-inference-of-multimodal-large-language-models-for-effic.md"
+      ],
+      "worklist_rank": 135
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:1903.02596",
+      "identity_tokens": [
+        "arXiv:1903.02596"
+      ],
+      "title": "Buddy Compression: Enabling Larger Memory for Deep Learning and HPC Workloads on GPUs",
+      "reason": "要旨を確認した結果、本論文はGPUメモリを圧縮して実効容量と帯域を増やすBuddy Compressionで、対象は深層学習とHPC全般のメモリ層であり推論特化ではないため、LLM推論システムへの直接貢献としては弱くborderlineとした。",
+      "source_url": "https://arxiv.org/abs/1903.02596",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:45:00+09:00",
+      "last_checked_at": "2026-12-09T07:45:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1807.08887-supporting-very-large-models-using-automatic-dataflow-graph-partitioning.md"
+      ],
+      "worklist_rank": 136
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1016/j.jpdc.2020.11.005",
+      "identity_tokens": [
+        "DOI:10.1016/j.jpdc.2020.11.005"
+      ],
+      "title": "Communication optimization strategies for distributed deep neural network training: A survey",
+      "reason": "要旨を確認した結果、本論文は冒頭で「Abstract Recent trends in high-performance computing and deep learning have led to the proliferation of studie」と述べる主題を扱っており、学習・能力評価・応用・理論分析のいずれかが中心で、LLM推論システムへの直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1016/j.jpdc.2020.11.005",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:45:00+09:00",
+      "last_checked_at": "2026-12-09T07:45:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "worklist_rank": 137
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/CLOUD.2019.00097",
+      "identity_tokens": [
+        "DOI:10.1109/CLOUD.2019.00097"
+      ],
+      "title": "Efficient Deep Learning Hyperparameter Tuning Using Cloud Infrastructure: Intelligent Distributed Hyperparameter Tuning with Bayesian Optimization in the Cloud",
+      "reason": "要旨を確認した結果、本論文は冒頭で「The paper discusses how we can leverage cloud infrastructure for efficient hyperparameter tuning of deep neura」と述べる主題を扱っており、学習・能力評価・応用・理論分析のいずれかが中心で、LLM推論システムへの直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1109/CLOUD.2019.00097",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:45:00+09:00",
+      "last_checked_at": "2026-12-09T07:45:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "worklist_rank": 138
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1007/s11227-020-03200-6",
+      "identity_tokens": [
+        "DOI:10.1007/s11227-020-03200-6"
+      ],
+      "title": "Training deep neural networks: a static load balancing approach",
+      "reason": "要旨を確認した結果、本論文は冒頭で「Deep neural networks are currently trained under data-parallel setups on high-performance computing (HPC) plat」と述べる主題を扱っており、学習・能力評価・応用・理論分析のいずれかが中心で、LLM推論システムへの直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1007/s11227-020-03200-6",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:45:00+09:00",
+      "last_checked_at": "2026-12-09T07:45:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "worklist_rank": 139
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/JIOT.2023.3313514",
+      "identity_tokens": [
+        "DOI:10.1109/JIOT.2023.3313514"
+      ],
+      "title": "DISNET: Distributed Micro-Split Deep Learning in Heterogeneous Dynamic IoT",
+      "reason": "要旨を確認した結果、本論文はIoTエッジでのDNN協調実行のためのマイクロ分割DISNETで、対象は汎用DNNでありLLM推論への特化度が低いため、LLM推論システムへの直接貢献としては弱くborderlineとした。",
+      "source_url": "https://doi.org/10.1109/JIOT.2023.3313514",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:45:00+09:00",
+      "last_checked_at": "2026-12-09T07:45:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2006.04152-bert-loses-patience-fast-and-robust-inference-with-early-exit.md"
+      ],
+      "worklist_rank": 140
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/TPDS.2020.3047638",
+      "identity_tokens": [
+        "DOI:10.1109/TPDS.2020.3047638"
+      ],
+      "title": "E2bird: Enhanced Elastic Batch for Improving Responsiveness and Throughput of Deep Learning Services",
+      "reason": "要旨を確認した結果、本論文はバッチング操作の改善とデータ転送・計算の重なりにより、GPU上の深層学習サービングの応答性とスループットを高めるE2birdを提案・報告しており、LLM推論システムへの直接の技術的貢献が一次要旨で具体的に確認できるためacceptとした。",
+      "source_url": "https://doi.org/10.1109/TPDS.2020.3047638",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:45:00+09:00",
+      "last_checked_at": "2026-12-09T07:45:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "worklist_rank": 141
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2311.06322",
+      "identity_tokens": [
+        "arXiv:2311.06322"
+      ],
+      "title": "Post-training Quantization with Progressive Calibration and Activation Relaxing for Text-to-Image Diffusion Models",
+      "reason": "要旨を確認した結果、本論文はテキスト画像拡散モデル向けの訓練後量子化PCRで、対象は拡散生成モデルでありLLM推論ではないため、LLM推論システムへの直接貢献としては弱くborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2311.06322",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:45:00+09:00",
+      "last_checked_at": "2026-12-09T07:45:00+09:00",
+      "linked_from": [
+        "papers/inference/08-edge-on-device-llm-systems/2022-2203.11086-overcoming-oscillations-in-quantization-aware-training.md"
+      ],
+      "worklist_rank": 142
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2308.07650",
+      "identity_tokens": [
+        "arXiv:2308.07650"
+      ],
+      "title": "EQ-Net: Elastic Quantization Neural Networks",
+      "reason": "要旨を確認した結果、本論文は量子化形式を弾性的に切り替える重み共有スーパーネットEQ-Netで、量子化ネットワークの学習方式が中心であり推論実行系ではないため、LLM推論システムへの直接貢献としては弱くborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2308.07650",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:45:00+09:00",
+      "last_checked_at": "2026-12-09T07:45:00+09:00",
+      "linked_from": [
+        "papers/inference/08-edge-on-device-llm-systems/2022-2203.11086-overcoming-oscillations-in-quantization-aware-training.md"
+      ],
+      "worklist_rank": 143
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2306.08289",
+      "identity_tokens": [
+        "arXiv:2306.08289"
+      ],
+      "title": "A2CiD2: Accelerating Asynchronous Communication in Decentralized Deep Learning",
+      "reason": "要旨を確認した結果、本論文は冒頭で「Distributed training of Deep Learning models has been critical to many recent successes in the field. Current 」と述べる主題を扱っており、学習・能力評価・応用・理論分析のいずれかが中心で、LLM推論システムへの直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2306.08289",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:45:00+09:00",
+      "last_checked_at": "2026-12-09T07:45:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "worklist_rank": 144
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1093/jamia/ocae220",
+      "identity_tokens": [
+        "DOI:10.1093/jamia/ocae220"
+      ],
+      "title": "Foundation model-driven distributed learning for enhanced retinal age prediction",
+      "reason": "要旨を確認した結果、本論文は冒頭で「OBJECTIVES: The retinal age gap (RAG) is emerging as a potential biomarker for various diseases of the human b」と述べる主題を扱っており、学習・能力評価・応用・理論分析のいずれかが中心で、LLM推論システムへの直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1093/jamia/ocae220",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:45:00+09:00",
+      "last_checked_at": "2026-12-09T07:45:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2002.11985-compressing-large-scale-transformer-based-models-a-case-study-on-bert.md"
+      ],
+      "worklist_rank": 145
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2024.emnlp-industry.38",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2024.emnlp-industry.38"
+      ],
+      "title": "FanLoRA: Fantastic LoRAs and Where to Find Them in Large Language Model Fine-tuning",
+      "reason": "要旨を確認した結果、本論文はマルチテナント時のLoRA遅延に触れるが、主題は大規模指示チューニングでのLoRAモジュール重要度評価と微調整フレームワークFanLoRAであり推論サービング機構ではないため、LLM推論システムへの直接貢献としては弱くborderlineとした。",
+      "source_url": "https://doi.org/10.18653/v1/2024.emnlp-industry.38",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:45:00+09:00",
+      "last_checked_at": "2026-12-09T07:45:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1905.10650-are-sixteen-heads-really-better-than-one.md"
+      ],
+      "worklist_rank": 146
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2002.10105",
+      "identity_tokens": [
+        "arXiv:2002.10105"
+      ],
+      "title": "Communication Contention Aware Scheduling of Multiple Deep Learning Training Jobs",
+      "reason": "要旨を確認した結果、本論文は冒頭で「Distributed Deep Learning (DDL) has rapidly grown its popularity since it helps boost the training performance」と述べる主題を扱っており、学習・能力評価・応用・理論分析のいずれかが中心で、LLM推論システムへの直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2002.10105",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:45:00+09:00",
+      "last_checked_at": "2026-12-09T07:45:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "worklist_rank": 147
+    }
+  ],
+  "parent_run_key": "muse-20261209-dE-r01",
+  "chunk_index": 2,
+  "chunk_count": 3,
+  "source_record_count": 50
+}
