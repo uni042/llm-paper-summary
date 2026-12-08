@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-12-08 11:15:31 JST**
+> 自動生成: **2026-12-08 17:45:40 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -13,8 +13,8 @@
 |---|---:|
 | 収録候補論文数 | **2137** |
 | 未claim Research job | **2137** |
-| 直近24hのResearch処理完了 | **177** |
-| 最終Research処理完了 | **12-07 22:24:00 JST** |
+| 直近24hのResearch処理完了 | **84** |
+| 最終Research処理完了 | **12-08 11:55:00 JST** |
 | 最終Discovery探索完了 | **12-08 07:26:33 JST** |
 | 整合性異常 | **0** |
 
@@ -116,14 +116,14 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **12-08 11:10:31 JST（4分前）** |
+| 最終maintenance完了 | **12-08 17:39:39 JST（6分前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |
 | health errors / warnings | **0 / 0** |
 | metadata | **passed** |
 | metadata incomplete | **0** |
-| GC削除件数 | **186** |
+| GC削除件数 | **77** |
 | queue snapshot repaired | **true** |
 | index repairs | **0** |
 | quality regressions | **0** |
@@ -136,16 +136,16 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | 指標 | 現在値 |
 |---|---:|
-| 直近6hのResearch完了 | **0** |
-| 直近6hのDiscovery run | **1** |
-| 直近6hのDiscovery本文確認・分類 | **14** |
-| 最終Research完了 | **12-07 22:24:00 JST** |
+| 直近6hのResearch完了 | **10** |
+| 直近6hのDiscovery run | **0** |
+| 直近6hのDiscovery本文確認・分類 | **0** |
+| 最終Research完了 | **12-08 11:55:00 JST** |
 | 最終Discovery完了 | **12-08 07:26:33 JST** |
 
 ### 最新Library-first run
 
-- Research: **12-07 22:24:00 JST** / worker — / run muse-20261207-cont3-O / 成果 **23件**
-  - evidence: .survey/import-inbox/results/research/2026-1f5b8ce43a18-pure-post-hoc-unlocking-and-refinement-for-discrete-diffusion-decoding.json
+- Research: **12-08 11:55:00 JST** / worker — / run antigravity-20261208-0233-r01 / 成果 **22件**
+  - evidence: .survey/import-inbox/results/research/2026-2612.04363-lightning-context-parallel.json
 - Discovery: **12-08 07:26:33 JST** / worker muse / run discovery-latest-20261208-0711
   - 本文確認・分類 **14件** / accept **8件** / unrelated+borderline **6件**
   - evidence: .survey/import-inbox/results/discovery/discovery-20261208-0711-muse-latest.json
