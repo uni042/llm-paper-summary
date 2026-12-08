@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-ad5fb04089347644-border-001",
+  "operation": "mark_borderline",
+  "canonical_id": "DOI:10.1016/j.softx.2025.102183",
+  "reason": "分散Ollama推論のフレームワークHiveを述べるSoftwareX論文で対象範囲内であり、OpenAlexではgold OAとされるが、best_oa_locationにPDF URLがなく、ElsevierのCDNへ直接請求するとAPIエラー（INVALID REQUEST）が返り、本文ファイルを取得できなかった。全文なしでは品質ゲートを満たすResearchを書けないため、試した経路を明記してborderlineとして記録し、再試行は新しいOA証拠がある場合のみとする。",
+  "title": "Hive: A secure, scalable framework for distributed Ollama inference",
+  "identity_tokens": [
+    "DOI:10.1016/j.softx.2025.102183"
+  ],
+  "linked_from": [],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ad5fb0408934",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}
