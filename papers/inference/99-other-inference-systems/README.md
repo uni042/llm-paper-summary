@@ -148,6 +148,10 @@
   実装：[✓](https://github.com/seal-rg/streaming) ・ リポジトリ内被引用：2  
   Multi-Stream LLMsは、利用者、回答、内部思考、監査などの役割を独立したトークン列へ割り当て、一回の前向き計算で各列の次トークンを同時に生成するモデル形式を提案する。
 
+- **2026-05 · [Dynamic Prompt Compression for Efficient Inference of Large Language Models](2026-2504.11004-dynamic-prompt-compression-for-efficient-inference-of-large-language-mod.md)**  
+  実装：[✓](https://github.com/Fhujinwu/DCP) ・ リポジトリ内被引用：2  
+  プロンプト圧縮をマルコフ決定過程として逐次決定化し、黒箱モデルなしで学習できる報酬とカリキュラム学習で、課題非依存に最大12.9倍の圧縮と性能維持を両立した方式LLM-DCP。
+
 - **2026-05 · [BubbleSpec: Turning Long-Tail Bubbles into Speculative Rollout Drafts for Synchronous Reinforcement Learning](2026-2605.08862-bubblespec-turning-long-tail-bubbles-into-speculative-rollout-drafts-for.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   従来の非同期化はこの待ちを減らせるが、生成時の方策と更新時の方策がずれるという別の問題を持ち込む。候補が誤っていても棄却サンプリングで目標分布へ戻すため、古い方策の出力を無条件に採用する方式とは異なる。通常のVerlと比べ、復号ステップ数は48.9～56.8%減、ロールアウト時間は30.0～45.2%減である。
@@ -371,10 +375,6 @@
 - **2026-05 · [Tensor Cache: Eviction-conditioned Associative Memory for Transformers](2026-2605.22884-tensor-cache-eviction-conditioned-associative-memory-for-transformers.md)**  
   実装：[✓](https://github.com/kswain98/tensor-cache) ・ リポジトリ内被引用：1  
   長文脈や同時要求数が増えるほどキャッシュの占有量が増え、GPUメモリ容量と帯域を圧迫する。学習可能なゲートでL1の局所注意出力とL2の読出しを融合することで、固定容量を保ちながら窓外の情報を予測へ戻す。
-
-- **2026-05 · [Dynamic Prompt Compression for Efficient Inference of Large Language Models](2026-2504.11004-dynamic-prompt-compression-for-efficient-inference-of-large-language-mod.md)**  
-  実装：[✓](https://github.com/Fhujinwu/DCP) ・ リポジトリ内被引用：1  
-  プロンプト圧縮をマルコフ決定過程として逐次決定化し、黒箱モデルなしで学習できる報酬とカリキュラム学習で、課題非依存に最大12.9倍の圧縮と性能維持を両立した方式LLM-DCP。
 
 - **2026-05 · [ConQuR: Corner Aligned Activation Quantization via Optimized Rotations for LLMs](2026-2605.10793-conqur-corner-aligned-activation-quantization-via-optimized-rotations-fo.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -2488,9 +2488,17 @@
   実装：✓ ・ リポジトリ内被引用：2  
   中間層の注意で文書の関連度を測り、累積注意が閾値へ達するまでだけ文書を残す適応型圧縮で、検索拡張生成の正解率を無圧縮より上げながら入力を17倍に圧縮し遅延を半分にする方式。
 
+- **2025-08 · [GM-Skip: Metric-Guided Transformer Block Skipping for Efficient Vision-Language Models](2025-2508.18227-gm-skip-metric-guided-transformer-block-skipping-for-efficient-vision-la.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  視覚言語モデルのTransformerブロックを、タスク指標を実測しながら落としても痛くないものから貪欲にスキップし、逆順削除で初期層を守ることで、分類精度を保ちながら推論遅延を下げるフレームワーク。
+
 - **2025-06 · [Parallel Continuous Chain-of-Thought with Jacobi Iteration](2025-2506.18582-parallel-continuous-chain-of-thought-with-jacobi-iteration.md)**  
   実装：[✓](https://github.com/whyNLP/PCCoT) ・ リポジトリ内被引用：2  
   連続思考の逐次依存をヤコビ反復で並列化し、数学推論の正解率を保ったまま学習と推論の時間をほぼ半減させる。
+
+- **2025-06 · [Latent Multi-Head Attention for Small Language Models](2025-2506.09342-latent-multi-head-attention-for-small-language-models.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  本研究は、大規模LLMで利用される多頭潜在注意（Multi-head Latent 注意機構、MLA）の低ランクKV表現が、数千万〜数億パラメータ規模の小型GPTでも有効かを調べる。
 
 - **2025-06 · [Graph-KV: Breaking Sequence via Injecting Structural Biases into Large Language Models](2025-2506.07334-graph-kv-breaking-sequence-via-injecting-structural-biases-into-large-la.md)**  
   実装：[✓](https://github.com/Graph-COM/GraphKV) ・ リポジトリ内被引用：2  
@@ -2644,13 +2652,13 @@
   実装：[✓](https://github.com/sazzadadib/Z-Pruner) ・ リポジトリ内被引用：1  
   重みの行・列正規化から作るゼットスコアの三乗とモデル族別の活性値スケーリングで重要度を決め、再学習も重み更新もなしに50%枝刈りして、大規模モデルで最低のパープレキシティと最速級の枝刈り時間を両立する学習後枝刈り。
 
+- **2025-08 · [SCOPE: A Generative Approach for LLM Prompt Compression](2025-2508.15813-scope-a-generative-approach-for-llm-prompt-compression.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  プロンプトを意味的チャンクへ分けて軽量要約モデルで書き換える学習不要の生成型プロンプト圧縮で、トークン削除型より文脈の整合性を保ち、高圧縮率ほど選択型の比較対象への優位が大きくなる方式。
+
 - **2025-08 · [Not All Errors Are Created Equal: ASCoT Addresses Late-Stage Fragility in Efficient LLM Reasoning](2025-2508.05282-not-all-errors-are-created-equal-ascot-addresses-late-stage-fragility-in.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   誤り注入の実験で終盤の段の誤りほど最終答えを壊すことを示し、意味の薄いトークンの間引きと、位置で重み付けした危険度が高い段だけの二経路修正を組み合わせ、八十億規模モデルで生成トークンを約二割減らしつつ正解率の低下を一・一ポイントに抑えたと報告した。
-
-- **2025-08 · [GM-Skip: Metric-Guided Transformer Block Skipping for Efficient Vision-Language Models](2025-2508.18227-gm-skip-metric-guided-transformer-block-skipping-for-efficient-vision-la.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  視覚言語モデルのTransformerブロックを、タスク指標を実測しながら落としても痛くないものから貪欲にスキップし、逆順削除で初期層を守ることで、分類精度を保ちながら推論遅延を下げるフレームワーク。
 
 - **2025-08 · [DTRNet: Dynamic Token Routing Network to Reduce Quadratic Costs in Transformers](2025-2509.00925-dtrnet-dynamic-token-routing-network-to-reduce-quadratic-costs-in-transf.md)**  
   実装：[✓](https://github.com/Aman26Sharma/DTRNet) ・ リポジトリ内被引用：1  
@@ -2675,10 +2683,6 @@
 - **2025-06 · [ReCUT: Balancing Reasoning Length and Accuracy in LLMs via Stepwise Trails and Preference Optimization](2025-2506.10822-recut-balancing-reasoning-length-and-accuracy-in-llms-via-stepwise-trail.md)**  
   実装：[✓](https://github.com/NEUIR/ReCUT) ・ リポジトリ内被引用：1  
   段階ごとに長い続きと短い続きを試し報酬で一歩ずつ選ぶ探索で選好データを作り、正確さ重視と短さ重視の二モデルをパラメータ補間で統合することで、数学推論の平均トークンを約四二パーセント減らしながら正解率を四三・九から四五・七パーセントへ上げた。
-
-- **2025-06 · [Latent Multi-Head Attention for Small Language Models](2025-2506.09342-latent-multi-head-attention-for-small-language-models.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  本研究は、大規模LLMで利用される多頭潜在注意（Multi-head Latent 注意機構、MLA）の低ランクKV表現が、数千万〜数億パラメータ規模の小型GPTでも有効かを調べる。
 
 - **2025-06 · [Efficient Reasoning Through Suppression of Self-Affirmation Reflections in Large Reasoning Models](2025-2506.12353-efficient-reasoning-through-suppression-of-self-affirmation-reflections-.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -3088,10 +3092,6 @@
   実装：✓ ・ リポジトリ内被引用：0  
   予測可能なクエリの応答をオフラインで事前計算して830MBのストレージへ保存し、意味検索でヒットすれば推論を回避することで、品質を保ったまま実効遅延を最大17.3%削減したストレージ支援型の推論高速化の研究。
 
-- **2025-08 · [SCOPE: A Generative Approach for LLM Prompt Compression](2025-2508.15813-scope-a-generative-approach-for-llm-prompt-compression.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  プロンプトを意味的チャンクへ分けて軽量要約モデルで書き換える学習不要の生成型プロンプト圧縮で、トークン削除型より文脈の整合性を保ち、高圧縮率ほど選択型の比較対象への優位が大きくなる方式。
-
 - **2025-08 · [Hardwired-Neurons Language Processing Units as General-Purpose Cognitive Substrates](2025-2508.16151-hardwired-neurons-language-processing-units-as-general-purpose-cognitive.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   LLMの重みを金属配線の形状として回路へ埋め込み、メモリアクセスを消すことで桁違いのスループットとエネルギー効率を狙う言語処理ユニットと、その製造を成立させる配線埋め込み方法の提案。
@@ -3411,7 +3411,7 @@
   RADDは吸収型離散拡散の逆過程で必要な条件付き確率を時刻から切り離し、マスク配置が変わらないステップの推論を省略する。理論的な損失の等価性と、実際の生成時間・困惑度の双方を検証した研究。
 
 - **2024-06 · [A Survey on Mixture of Experts in Large Language Models](2024-2407.06204-a-survey-on-mixture-of-experts-in-large-language-models.md)**  
-  実装：[✓](https://github.com/withinmiaov/A-Survey-on-Mixture-of-Experts-in-LLMs) ・ リポジトリ内被引用：40  
+  実装：[✓](https://github.com/withinmiaov/A-Survey-on-Mixture-of-Experts-in-LLMs) ・ リポジトリ内被引用：41  
   全パラメータ数を大きくしても活性化する部分を限定できるが、実機では選択された専門家へのトークン転送、専門家ごとの負荷の偏り、GPU間の全対全通信、巨大な専門家重みの配置・退避が新たな律速になる。
 
 - **2024-12 · [C3oT: Generating Shorter Chain-of-Thought without Compromising Effectiveness](2024-2412.11664-c3ot-generating-shorter-chain-of-thought-without-compromising-effectiven.md)**  
@@ -3865,7 +3865,7 @@
   キー・値ブロックをリング転送しながらブロック注意計算を重畳し、系列長に依存しない活性化メモリで最大文脈長をデバイス数に比例して拡張する分散注意方式。
 
 - **2023-04 · [Learning to Compress Prompts with Gist Tokens](2023-2304.08467-learning-to-compress-prompts-with-gist-tokens.md)**  
-  実装：[✓](https://github.com/jayelm/gisting) ・ リポジトリ内被引用：124  
+  実装：[✓](https://github.com/jayelm/gisting) ・ リポジトリ内被引用：125  
   指示の鍵・値状態をそのままキャッシュすれば再計算は減るものの、保持する状態の長さは指示トークン数に比例する。Jesse Muらの研究は、指示の意味を短い要旨トークン（gist トークン）の内部状態へ集約し、後続の異なる入力に再利用する「要旨化（gisting）」を提案する。
 
 - **2023-07 · [In-context Autoencoder for Context Compression in a Large Language Model](2023-2307.06945-in-context-autoencoder-for-context-compression-in-a-large-language-model.md)**  
@@ -4201,7 +4201,7 @@
 ### 8年前（2019-01〜2019-12）
 
 - **2019-09 · [Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism](2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md)**  
-  実装：[✓](https://github.com/NVIDIA/Megatron-LM) ・ リポジトリ内被引用：430  
+  実装：[✓](https://github.com/NVIDIA/Megatron-LM) ・ リポジトリ内被引用：432  
   この論文の対象は、巨大な言語モデルの学習時に、モデル重み・勾配・最適化器状態が単一GPUのメモリに収まらない問題である。従来のモデル全体を別の言語や専用コンパイラで書き直す方法とは異なり、PyTorchの既存Transformer実装へ少数の集約通信を挿入する設計である。
 
 - **2019-04 · [Mask-Predict: Parallel Decoding of Conditional Masked Language Models](2019-1904.09324-mask-predict-parallel-decoding-of-conditional-masked-language-models.md)**  

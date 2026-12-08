@@ -708,13 +708,13 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
   実装：✓ ・ リポジトリ内被引用：5  
   閾値比較だけで1クロックで活性値と重みを間引くDynaTranと、タイル化・データフロー・スパース配慮計算を備えたアクセラレータAccelTranを提案し、シミュレーションでサーバー版がA100比5.73倍のスループットと3.69倍低いエネルギーを示す。
 
+- **2023-05 · [Lightening-Transformer: A Dynamically-Operated Optically-Interconnected Photonic Transformer Accelerator](2023-2305.19533-lightening-transformer-a-dynamically-operated-optically-interconnected-p.md)**  
+  実装：[✓](https://github.com/zhuhanqing/Lightening-Transformer) ・ リポジトリ内被引用：1  
+  両辺とも動的な行列積を光の干渉で一括計算する動的フォトニックテンソルコアと光配信による入力共有で、従来の光加速器比でエネルギー2.6倍以上・遅延12倍以上の改善をシミュレーションで示したTransformer向け光加速器。
+
 - **2023-10 · [KCTS: Knowledge-Constrained Tree Search Decoding with Token-Level Hallucination Detection](2023-2310.09044-kcts-knowledge-constrained-tree-search-decoding-with-token-level-halluci.md)**  
   実装：[✓](https://github.com/HKUST-KnowComp/Knowledge-Constrained-Decoding) ・ リポジトリ内被引用：0  
   凍結した言語モデルの生成を参照知識へ根拠づけるため、幻覚の開始点を予測する分類器のスコアでモンテカルロ木探索を誘導し、重みの追加学習なしに知識対話と要約の事実性を高めるデコード方式。
-
-- **2023-05 · [Lightening-Transformer: A Dynamically-Operated Optically-Interconnected Photonic Transformer Accelerator](2023-2305.19533-lightening-transformer-a-dynamically-operated-optically-interconnected-p.md)**  
-  実装：[✓](https://github.com/zhuhanqing/Lightening-Transformer) ・ リポジトリ内被引用：0  
-  両辺とも動的な行列積を光の干渉で一括計算する動的フォトニックテンソルコアと光配信による入力共有で、従来の光加速器比でエネルギー2.6倍以上・遅延12倍以上の改善をシミュレーションで示したTransformer向け光加速器。
 
 ### 7年前（2020-01〜2020-12）
 

@@ -1164,6 +1164,10 @@
   実装：✓ ・ リポジトリ内被引用：1  
   サンプラーが生成した推論軌跡のステップ末尾の隠れ状態だけを0.6Bの軽量スコアモデルで採点し、平均して最良の軌跡を選ぶBest-of-N方式。7B級のプロセス報酬モデルを別途配備せず、ステップ単位のラベルなしで学習でき、Best-of-32で多数決を4.61ポイント上回る。
 
+- **2025-10 · [RECON: Reasoning with Condensation for Efficient Retrieval-Augmented Generation](2025-2510.10448-recon-reasoning-with-condensation-for-efficient-retrieval-augmented-gene.md)**  
+  実装：[✓](https://github.com/allfornancy/RECON) ・ リポジトリ内被引用：1  
+  RL型RAGの推論ループ内に、関連性事前学習と多観点蒸留で訓練した専用要約器を挟み、文脈長を35%・推論時間を30.9%削減しながらQA精度も上げた文脈圧縮の枠組み。
+
 - **2025-10 · [Higher-order Linear Attention](2025-2510.27258-higher-order-linear-attention.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   Higher-order Linear 注意機構（HLA）は、より高次の相互作用を、低次のモーメントと補正統計の組合せへ因数分解する。
@@ -1263,10 +1267,6 @@
 - **2025-10 · [Sparse Query Attention (SQA): A Computationally Efficient Attention Mechanism with Query Heads Reduction](2025-2510.01817-sparse-query-attention-sqa-a-computationally-efficient-attention-mechani.md)**  
   実装：[✓](https://github.com/RxAI-dev/rxnn-Attention) ・ リポジトリ内被引用：0  
   キー・バリューではなくクエリヘッドを減らすことで注意スコア計算の演算量そのものをHq/H倍へ削り、計算律速な学習・長文処理で最大約3.4倍の高速化を示した注意アーキテクチャ。
-
-- **2025-10 · [RECON: Reasoning with Condensation for Efficient Retrieval-Augmented Generation](2025-2510.10448-recon-reasoning-with-condensation-for-efficient-retrieval-augmented-gene.md)**  
-  実装：[✓](https://github.com/allfornancy/RECON) ・ リポジトリ内被引用：0  
-  RL型RAGの推論ループ内に、関連性事前学習と多観点蒸留で訓練した専用要約器を挟み、文脈長を35%・推論時間を30.9%削減しながらQA精度も上げた文脈圧縮の枠組み。
 
 - **2025-10 · [RCPU: Rotation-Constrained Error Compensation for Structured Pruning of a Large Language Model](2025-2510.07782-rcpu-rotation-constrained-error-compensation-for-structured-pruning-of-a.md)**  
   実装：[✓](https://github.com/harutaro/rcpu) ・ リポジトリ内被引用：0  
@@ -1383,7 +1383,7 @@
 ### 3年前（2024-01〜2024-12）
 
 - **2024-01 · [BurstGPT: A Real-world Workload Dataset to Optimize LLM Serving Systems](2024-2401.17644-burstgpt-real-world-llm-serving-workload-dataset.md)**  
-  実装：[✓](https://github.com/HPMLL/BurstGPT) ・ リポジトリ内被引用：96  
+  実装：[✓](https://github.com/HPMLL/BurstGPT) ・ リポジトリ内被引用：97  
   Azure OpenAI GPTサービスの1031万件・213日分の実トレースと再生基盤BurstGPT-Perfを公開し、平均RPSだけを揃えた合成負荷では見えないバースト、会話間隔、応答長、失敗がサービング評価の結論を変えることを示す。
 
 - **2024-03 · [The Unreasonable Ineffectiveness of the Deeper Layers](2024-2403.17887-the-unreasonable-ineffectiveness-of-the-deeper-layers.md)**  
@@ -1430,6 +1430,10 @@
   実装：[✓](https://github.com/MLGroupJLU/RWKV-Survey) ・ リポジトリ内被引用：2  
   RWKVは、過去の情報を固定形状の再帰状態へ畳み込むことで、生成時に全トークンのKVを保持しない設計を取る。
 
+- **2024-10 · [LLMCBench: Benchmarking Large Language Model Compression for Efficient Deployment](2024-2410.21352-llmcbench-benchmarking-large-language-model-compression-for-efficient-de.md)**  
+  実装：[✓](https://github.com/AboveParadise/LLMCBench) ・ リポジトリ内被引用：2  
+  圧縮性能から信頼性までの6軸で疎化と量子化の代表7手法を統一測定し、量子化が性能保持で優れること、重みのみ量子化が汎化で安定すること、疎化は学習が軽いが配布基盤の対応が未熟なことを明らかにした。
+
 - **2024-09 · [Archon: An Architecture Search Framework for Inference-Time Techniques](2024-2409.15254-archon-an-architecture-search-framework-for-inference-time-techniques.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   生成・融合・順位付け・批判・検証などの推論時技法の部品とモデルの組み合わせをベイズ最適化で自動探索し、課題と計算予算に合わせた推論アーキテクチャを組むことで、フロンティアモデルを平均15.1パーセント上回りながら推論呼び出しを20パーセント減らした構成探索フレームワーク。
@@ -1437,10 +1441,6 @@
 - **2024-02 · [Reusing Softmax Hardware Unit for GELU Computation in Transformers](2024-2402.10118-reusing-softmax-hardware-unit-for-gelu-computation-in-transformers.md)**  
   実装：[✓](https://github.com/ic-lab-duth/SIMD-Softmax.git) ・ リポジトリ内被引用：2  
   活性化関数の近似形が2要素ソフトマックスと一致することに着目し、既存のソフトマックス回路を小さく改変して活性化も並列計算できるようにすることで、別回路構成より面積6.1パーセント減と電力11.9パーセント減を精度低下なしに得た統合ハードウェアユニット。
-
-- **2024-10 · [LLMCBench: Benchmarking Large Language Model Compression for Efficient Deployment](2024-2410.21352-llmcbench-benchmarking-large-language-model-compression-for-efficient-de.md)**  
-  実装：[✓](https://github.com/AboveParadise/LLMCBench) ・ リポジトリ内被引用：1  
-  圧縮性能から信頼性までの6軸で疎化と量子化の代表7手法を統一測定し、量子化が性能保持で優れること、重みのみ量子化が汎化で安定すること、疎化は学習が軽いが配布基盤の対応が未熟なことを明らかにした。
 
 - **2024-09 · [AVG-LLaVA: An Efficient Large Multimodal Model with Adaptive Visual Granularity](2024-2410.02745-avg-llava-an-efficient-large-multimodal-model-with-adaptive-visual-granu.md)**  
   実装：[✓](https://github.com/DeepLearnXMU/AVG-LLaVA) ・ リポジトリ内被引用：1  

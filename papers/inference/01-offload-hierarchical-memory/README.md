@@ -516,6 +516,10 @@ GPUメモリに収まらないLLMを動かすため、主に**model weightやMoE
   実装：✓ ・ リポジトリ内被引用：1  
   適応しきい値で活性FFNニューロンだけを読み、3D NAND近傍処理とDRAM内処理を統合してエッジLLMのPCIe重量転送を回避する。
 
+- **2025-07 · [A Satellite-Ground Synergistic Large Vision-Language Model System for Earth Observation](2025-2507.05731-a-satellite-ground-synergistic-large-vision-language-model-system-for-ea.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  衛星の小型モデルと地上の大型モデルを、信頼度による振り分けと注意に基づく送信前圧縮で協調させるSpaceVerseを提案し、精度を平均31.2%上げながら遅延を51.2%削減した。
+
 - **2025-04 · [MOM: Memory-Efficient Offloaded Mini-Sequence Inference for Long Context Language Models](2025-2504.12526-mom-memory-efficient-offloaded-mini-sequence-inference-for-long-context-.md)**  
   実装：[✓](https://github.com/TianyiZhu877/MOM) ・ リポジトリ内被引用：1  
   MOM（メモリ-efficient オフロード Mini-sequence Inference）は、長文脈LLMの推論でGPUメモリを圧迫する二種類のデータ、すなわちMLP中間活性と注意機構のKVキャッシュを別々の方法で削減する方式である。
@@ -531,10 +535,6 @@ GPUメモリに収まらないLLMを動かすため、主に**model weightやMoE
 - **2025-09 · [Tiny but Mighty: A Software-Hardware Co-Design Approach for Efficient Multimodal Inference on Battery-Powered Small Devices](2025-2510.05109-tiny-but-mighty-a-software-hardware-co-design-approach-for-efficient-mul.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   マルチモーダルモデルをモジュールへ分けNPUとGPUへ動的に割り振るNanomindを専用ハードウェアとゼロコピー受け渡しと混合量子化で実装し、エネルギー42.3パーセント削減と電池で最大20.8時間の動作を得る協調設計。
-
-- **2025-07 · [A Satellite-Ground Synergistic Large Vision-Language Model System for Earth Observation](2025-2507.05731-a-satellite-ground-synergistic-large-vision-language-model-system-for-ea.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  衛星の小型モデルと地上の大型モデルを、信頼度による振り分けと注意に基づく送信前圧縮で協調させるSpaceVerseを提案し、精度を平均31.2%上げながら遅延を51.2%削減した。
 
 - **2025-04 · [WindVE: Collaborative CPU-NPU Vector Embedding](2025-2504.14941-windve-collaborative-cpu-npu-vector-embedding.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -587,7 +587,7 @@ GPUメモリに収まらないLLMを動かすため、主に**model weightやMoE
   注意演算とその他をH20/H100へ分離し、CPU非介在通信と自動分割・パイプラインで層間通信を隠して、同費用vLLM比16.1〜90.1%高いデコードスループットを得る。
 
 - **2024-09 · [Cambricon-LLM: A Chiplet-Based Hybrid Architecture for On-Device Inference of 70B LLM](2024-2409.15654-cambricon-llm-chiplet-flash-inference.md)**  
-  実装：✓ ・ リポジトリ内被引用：18  
+  実装：✓ ・ リポジトリ内被引用：19  
   NPUと演算機能付きNANDフラッシュをチップレット接続し、重み近傍計算とハードウェア認識タイル化で70B級の端末内推論を実現する。
 
 - **2024-09 · [TwinPilots: A New Computing Paradigm for GPU-CPU Parallel LLM Inference](2024-3688351.3689164-twinpilots-a-new-computing-paradigm-for-gpu-cpu-parallel-llm-inference.md)**  
@@ -603,7 +603,7 @@ GPUメモリに収まらないLLMを動かすため、主に**model weightやMoE
   一般keyを最近傍探索可能な空間へ写像し、重要な注意先だけをPrioritized DCIで選んで、再学習なしにCPU長文注意を高速化する方式。
 
 - **2024-05 · [MoNDE: Mixture of Near-Data Experts for Large-Scale Sparse Models](2024-2405.18832-monde-mixture-of-experts-neural-network-inference-with-near-data-processing.md)**  
-  実装：✓ ・ リポジトリ内被引用：6  
+  実装：✓ ・ リポジトリ内被引用：7  
   GPUメモリに収まらない場合、ホストメモリから選択された専門家の重みを転送して計算する。本論文の重要な前提は、演算機能付き拡張メモリを新たに設計する研究であり、既存の通常DRAMやSSDにそのまま適用できるCPUオフロード手法ではないことである。
 
 - **2024-10 · [Optimizing Mixture-of-Experts Inference Time Combining Model Deployment and Communication Scheduling](2024-2410.17043-aurora-moe-deployment-communication-scheduling.md)**  
@@ -643,7 +643,7 @@ GPUメモリに収まらないLLMを動かすため、主に**model weightやMoE
   MoEの不均衡とGPU容量不足を、訓練時のElastic MoE＋2D先読みと、推論時のCPU/GPU ring型section実行で処理し、DeepSpeed比で訓練33%・推論13%のスループット向上を報告する。
 
 - **2022-09 · [Petals: Collaborative Inference and Fine-tuning of Large Models](2022-2209.01188-petals-collaborative-inference-and-fine-tuning-of-large-models.md)**  
-  実装：[✓](https://petals.ml) ・ リポジトリ内被引用：25  
+  実装：[✓](https://petals.ml) ・ リポジトリ内被引用：26  
   Petalsは、単一の利用者が巨大言語モデル全体を保持できなくても、複数の参加者がそれぞれ一部のTransformer層をGPUに置くことで、モデル全体を分散実行できるようにするシステムである。
 
 ### 6年前（2021-01〜2021-12）
