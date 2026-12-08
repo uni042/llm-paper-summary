@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-a90f2091a8c4fd97-border-001",
+  "operation": "mark_borderline",
+  "canonical_id": "arXiv:2506.14753",
+  "reason": "本文はテキストから画像を生成する拡散モデル群（Stable Diffusion XL等の9モデル）へのプロンプト単位のコスト考慮ルーティング（CATImage）であり、対象は画像生成の計算配分であってLLMの推論・サービングではない。モデル間ルーティングという機構自体はLLMサービングと通じるが、本論文の機構・評価（COCOとDiffusionDBでの画像品質とデノイジングステップ数）は画像生成に閉じており、LLM推論システムへの直接の技術的貢献は確認できないため境界とした。",
+  "title": "Cost-Aware Routing for Efficient Text-To-Image Generation",
+  "identity_tokens": [
+    "arXiv:2506.14753"
+  ],
+  "linked_from": [
+    "r",
+    "e",
+    "s",
+    "e",
+    "a",
+    "r",
+    "c",
+    "h",
+    "_",
+    "p",
+    "o",
+    "o",
+    "l",
+    "_",
+    "2",
+    "0",
+    "2",
+    "6",
+    "1",
+    "2",
+    "0",
+    "8"
+  ],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a90f2091a8c4",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}
