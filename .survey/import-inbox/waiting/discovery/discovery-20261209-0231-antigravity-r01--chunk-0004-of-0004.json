@@ -1,0 +1,158 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "antigravity-local",
+  "run_key": "antigravity-20261209-0231-r01::chunk-0004-of-0004",
+  "reference_main_sha": "8f0036f36f2a527dc35d96a739f318a617de0e60",
+  "record_count": 8,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.25847",
+      "identity_tokens": [
+        "id:arXiv:2604.25847",
+        "url:https://arxiv.org/abs/2604.25847"
+      ],
+      "title": "From Soliloquy to Agora: Memory-Enhanced LLM Agents with Decentralized Debate for Optimization Modeling",
+      "reason": "Multi-agent decentralized debate and memory bank (Agora-Opt) for operations-research optimization modeling, outside LLM inference systems.",
+      "source_url": "https://arxiv.org/abs/2604.25847",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-08T17:32:59+00:00",
+      "last_checked_at": "2026-12-08T17:32:59+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.14191",
+      "identity_tokens": [
+        "id:arXiv:2605.14191",
+        "url:https://arxiv.org/abs/2605.14191"
+      ],
+      "title": "CoReDiT: Spatial Coherence-Guided Token Pruning and Reconstruction for Efficient Diffusion Transformers",
+      "reason": "Spatial coherence-guided token pruning and progressive schedule (CoReDiT) cutting DiT self-attention FLOPs 55% and accelerating mobile NPU visual generation 1.72x.",
+      "source_url": "https://arxiv.org/abs/2605.14191",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-08T17:32:59+00:00",
+      "last_checked_at": "2026-12-08T17:32:59+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2107.00910-learned-token-pruning-for-transformers.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.21468",
+      "identity_tokens": [
+        "id:arXiv:2605.21468",
+        "url:https://arxiv.org/abs/2605.21468"
+      ],
+      "title": "You Only Need Minimal RLVR Training: Extrapolating LLMs via Rank-1 Trajectories",
+      "reason": "Extrapolates RLVR post-training checkpoints along rank-1 parameter trajectories (RELEX) to save RL training compute, unrelated to inference systems.",
+      "source_url": "https://arxiv.org/abs/2605.21468",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-08T17:32:59+00:00",
+      "last_checked_at": "2026-12-08T17:32:59+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2607.03441",
+      "identity_tokens": [
+        "id:arXiv:2607.03441",
+        "url:https://arxiv.org/abs/2607.03441"
+      ],
+      "title": "No Time Like the Present: Agentic Test-Time Training for LLM Agents",
+      "reason": "Continuous multi-turn agentic test-time training (aTTT) integrated with a concurrent vLLM runtime LoRA serving system capping overhead at 1.9x.",
+      "source_url": "https://arxiv.org/abs/2607.03441",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-08T17:32:59+00:00",
+      "last_checked_at": "2026-12-08T17:32:59+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.11774",
+      "identity_tokens": [
+        "id:arXiv:2605.11774",
+        "url:https://arxiv.org/abs/2605.11774"
+      ],
+      "title": "From Token to Token Pair: Efficient Prompt Compression for Large Language Models in Clinical Prediction",
+      "reason": "Domain-specific medical token-pair encoding (MedTPE) merging frequent EHR tokens to cut prompt length 31% and clinical inference latency 34-63%.",
+      "source_url": "https://arxiv.org/abs/2605.11774",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-08T17:32:59+00:00",
+      "last_checked_at": "2026-12-08T17:32:59+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2506.00307-lossless-token-sequence-compression-via-meta-tokens.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.13994",
+      "identity_tokens": [
+        "id:arXiv:2601.13994",
+        "url:https://arxiv.org/abs/2601.13994"
+      ],
+      "title": "torch-sla: Differentiable Sparse Linear Algebra with Adjoint Solvers and Sparse Tensor Parallelism for PyTorch",
+      "reason": "Differentiable sparse linear algebra library (torch-sla) with adjoint solvers for PyTorch scientific computing, unrelated to LLM inference systems.",
+      "source_url": "https://arxiv.org/abs/2601.13994",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-08T17:32:59+00:00",
+      "last_checked_at": "2026-12-08T17:32:59+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.19249",
+      "identity_tokens": [
+        "id:arXiv:2601.19249",
+        "url:https://arxiv.org/abs/2601.19249"
+      ],
+      "title": "GLOVE: Global Verifier for LLM Memory-Environment Realignment",
+      "reason": "Active-probing memory verifier (GLOVE) for realigning agent memory under environment drift, cognitive agent design rather than inference systems.",
+      "source_url": "https://arxiv.org/abs/2601.19249",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-08T17:32:59+00:00",
+      "last_checked_at": "2026-12-08T17:32:59+00:00",
+      "linked_from": [
+        "papers/inference/09-kernel-runtime-compilation/2025-2508.19828-memory-r1-enhancing-large-language-model-agents-to-manage-and-utilize-me.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.03318",
+      "identity_tokens": [
+        "id:arXiv:2603.03318",
+        "url:https://arxiv.org/abs/2603.03318"
+      ],
+      "title": "Quantum-Inspired Self-Attention in a Large Language Model",
+      "reason": "Integrates quantum-inspired self-attention into GPT-1 (2.6x slower inference) evaluated on character/word error rates rather than inference efficiency.",
+      "source_url": "https://arxiv.org/abs/2603.03318",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-08T17:32:59+00:00",
+      "last_checked_at": "2026-12-08T17:32:59+00:00",
+      "linked_from": [
+        "papers/inference/16-weight-quantization-compression/2023-2306.11222-losparse-structured-compression-of-large-language-models-based-on-low-rank-and-sparse-approximation.md"
+      ],
+      "origin": "worklist_discovery_review"
+    }
+  ],
+  "parent_run_key": "antigravity-20261209-0231-r01",
+  "chunk_index": 4,
+  "chunk_count": 4,
+  "source_record_count": 68
+}

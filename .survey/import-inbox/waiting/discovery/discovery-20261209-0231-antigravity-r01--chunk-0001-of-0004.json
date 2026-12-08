@@ -1,0 +1,334 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "antigravity-local",
+  "run_key": "antigravity-20261209-0231-r01::chunk-0001-of-0004",
+  "reference_main_sha": "8f0036f36f2a527dc35d96a739f318a617de0e60",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.11674",
+      "identity_tokens": [
+        "id:arXiv:2612.11674",
+        "url:https://arxiv.org/abs/2612.11674"
+      ],
+      "title": "Sieve: Adaptive Late Materialization of FP8 KV for Sparse-Attention Prefill",
+      "reason": "Persistent sparse-attention operator for FP8 KV caches that dynamically selects per-request late materialization in a dedicated warp group for long-context agentic prefill.",
+      "source_url": "https://arxiv.org/abs/2612.11674",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-08T17:32:59+00:00",
+      "last_checked_at": "2026-12-08T17:32:59+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.11620",
+      "identity_tokens": [
+        "id:arXiv:2612.11620",
+        "url:https://arxiv.org/abs/2612.11620"
+      ],
+      "title": "What Learned KV-Cache Compensation Actually Repairs",
+      "reason": "Analyzes joint layer calibration in KV-cache compression (CalKV) and isolates systematic shift compensation versus document-specific statistics during inference.",
+      "source_url": "https://arxiv.org/abs/2612.11620",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-08T17:32:59+00:00",
+      "last_checked_at": "2026-12-08T17:32:59+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.11602",
+      "identity_tokens": [
+        "id:arXiv:2612.11602",
+        "url:https://arxiv.org/abs/2612.11602"
+      ],
+      "title": "MIRAGE: Unlocking Proactive Video Understanding from Image Streams",
+      "reason": "Streaming VLM avoiding KV-cache storage of video frames via cross-attention and timestamp text tokens, though primarily centered on proactive streaming video QA datasets.",
+      "source_url": "https://arxiv.org/abs/2612.11602",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-08T17:32:59+00:00",
+      "last_checked_at": "2026-12-08T17:32:59+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.11533",
+      "identity_tokens": [
+        "id:arXiv:2612.11533",
+        "url:https://arxiv.org/abs/2612.11533"
+      ],
+      "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+      "reason": "Speculative decoding framework (LoopMax) reusing weights and final-loop prefix KV cache with cross-depth verification for looped Transformers, yielding 9.9x average decode speedup.",
+      "source_url": "https://arxiv.org/abs/2612.11533",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-08T17:32:59+00:00",
+      "last_checked_at": "2026-12-08T17:32:59+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.11484",
+      "identity_tokens": [
+        "id:arXiv:2612.11484",
+        "url:https://arxiv.org/abs/2612.11484"
+      ],
+      "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
+      "reason": "2.74T MoE model co-designed with MiniMax Sparse Attention 2 and MFlashKV enabling direct runtime KV-cache offloading to SSDs without latency degradation.",
+      "source_url": "https://arxiv.org/abs/2612.11484",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-08T17:32:59+00:00",
+      "last_checked_at": "2026-12-08T17:32:59+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.11419",
+      "identity_tokens": [
+        "id:arXiv:2612.11419",
+        "url:https://arxiv.org/abs/2612.11419"
+      ],
+      "title": "Residency Is Not Enough: Where Agent Prompts Lose the Prefix Cache, and What the Serving Layer Can Recover",
+      "reason": "Measures rewrite vs eviction prefix-cache losses on production agent traces and introduces a serving-layer history stabilizer and residency scheduler cutting prefill per call by 40%.",
+      "source_url": "https://arxiv.org/abs/2612.11419",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-08T17:32:59+00:00",
+      "last_checked_at": "2026-12-08T17:32:59+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.11196",
+      "identity_tokens": [
+        "id:arXiv:2612.11196",
+        "url:https://arxiv.org/abs/2612.11196"
+      ],
+      "title": "SALT: Fail-Fast Session Admission for Prefix-Cached LLM Serving under Overload",
+      "reason": "Fail-fast session-level admission control (SALT) for prefix-cached vLLM serving using online life-table KV-cache footprints to prevent metastable overload collapse.",
+      "source_url": "https://arxiv.org/abs/2612.11196",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-08T17:32:59+00:00",
+      "last_checked_at": "2026-12-08T17:32:59+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.10955",
+      "identity_tokens": [
+        "id:arXiv:2612.10955",
+        "url:https://arxiv.org/abs/2612.10955"
+      ],
+      "title": "CrossReplay: Prefix Caching Across Hybrid Language Models",
+      "reason": "Cross-model prefix caching framework (CrossReplay) for hybrid language models reconstructing recurrent cache states on demand from sparse hidden anchors.",
+      "source_url": "https://arxiv.org/abs/2612.10955",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-08T17:32:59+00:00",
+      "last_checked_at": "2026-12-08T17:32:59+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.10902",
+      "identity_tokens": [
+        "id:arXiv:2612.10902",
+        "url:https://arxiv.org/abs/2612.10902"
+      ],
+      "title": "StreamScribe: Streaming Audio-Visual Dense Video Captioning for Long Videos",
+      "reason": "Streaming audio-visual dense video captioning framework maintaining a bounded reusable KV cache over long videos, focused largely on video captioning benchmarks.",
+      "source_url": "https://arxiv.org/abs/2612.10902",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-08T17:32:59+00:00",
+      "last_checked_at": "2026-12-08T17:32:59+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.10366",
+      "identity_tokens": [
+        "id:arXiv:2612.10366",
+        "url:https://arxiv.org/abs/2612.10366"
+      ],
+      "title": "SemWM: Data-Efficient Streaming World Models with Semantic Action Priors",
+      "reason": "Trains four-step streaming world models (SemWM) on MiniMax-H3 with semantic action priors and consistency distillation rather than LLM inference or serving systems.",
+      "source_url": "https://arxiv.org/abs/2612.10366",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-08T17:32:59+00:00",
+      "last_checked_at": "2026-12-08T17:32:59+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.10360",
+      "identity_tokens": [
+        "id:arXiv:2612.10360",
+        "url:https://arxiv.org/abs/2612.10360"
+      ],
+      "title": "A Memory You Can't Recall Is No Memory at All: MEMENTO for Query-Agnostic KV Cache Compression in Multi-Turn Inference",
+      "reason": "Training-free KV-cache eviction policy (MEMENTO) for multi-turn agentic inference that batches memory rereading into decoding forward passes at 1+epsilon cost.",
+      "source_url": "https://arxiv.org/abs/2612.10360",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-08T17:32:59+00:00",
+      "last_checked_at": "2026-12-08T17:32:59+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.11575",
+      "identity_tokens": [
+        "id:arXiv:2612.11575",
+        "url:https://arxiv.org/abs/2612.11575"
+      ],
+      "title": "SamePath: Full-Stack Deterministic LLM Inference Across GPU Generations and Vendors",
+      "reason": "Full-stack serving system (SamePath) guaranteeing bit-identical deterministic BF16 LLM inference across NVIDIA and AMD GPU generations by enforcing arithmetic operation ordering.",
+      "source_url": "https://arxiv.org/abs/2612.11575",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-08T17:32:59+00:00",
+      "last_checked_at": "2026-12-08T17:32:59+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.10981",
+      "identity_tokens": [
+        "id:arXiv:2612.10981",
+        "url:https://arxiv.org/abs/2612.10981"
+      ],
+      "title": "Auditing and Extending Constant-Memory Hybrid Reasoning Models: Theory, Intervention-Based Diagnostics, and Transactional Serving on EdgeRock-4B",
+      "reason": "Audits constant-memory hybrid reasoning model EdgeRock-4B (372M RMA parameters, 97.76 MiB state) with H100 transactional serving throughput and cold-to-warm latency benchmarks.",
+      "source_url": "https://arxiv.org/abs/2612.10981",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-08T17:32:59+00:00",
+      "last_checked_at": "2026-12-08T17:32:59+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.10513",
+      "identity_tokens": [
+        "id:arXiv:2612.10513",
+        "url:https://arxiv.org/abs/2612.10513"
+      ],
+      "title": "LoopSeer: Budgeted Forest Verification for Looped Mixture-of-Experts Language Models",
+      "reason": "Lossless training-free speculative decoding (LoopSeer) for Looped MoE models using hardware-matched expert-loading budgets and causal short-conv forest verification.",
+      "source_url": "https://arxiv.org/abs/2612.10513",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-08T17:32:59+00:00",
+      "last_checked_at": "2026-12-08T17:32:59+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.11667",
+      "identity_tokens": [
+        "id:arXiv:2612.11667",
+        "url:https://arxiv.org/abs/2612.11667"
+      ],
+      "title": "SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics",
+      "reason": "Distills LLM judgments on S&P500 corporate disclosures into embedding classifiers (SWELL) for quantitative equity research rather than LLM inference efficiency.",
+      "source_url": "https://arxiv.org/abs/2612.11667",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-08T17:32:59+00:00",
+      "last_checked_at": "2026-12-08T17:32:59+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.11374",
+      "identity_tokens": [
+        "id:arXiv:2612.11374",
+        "url:https://arxiv.org/abs/2612.11374"
+      ],
+      "title": "Estimating the Energy of LLM Inference Services on Unmeasured GPUs",
+      "reason": "Analytical service energy and ITL predictor (WattGPU+) estimating mean GPU power draw, latency, and Azure-trace weekly energy on unmeasured GPUs from public specs.",
+      "source_url": "https://arxiv.org/abs/2612.11374",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-08T17:32:59+00:00",
+      "last_checked_at": "2026-12-08T17:32:59+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.11230",
+      "identity_tokens": [
+        "id:arXiv:2612.11230",
+        "url:https://arxiv.org/abs/2612.11230"
+      ],
+      "title": "SandWeaver: A Workload-aware Sandbox Service for Post-training Coding Agents",
+      "reason": "Workload-aware CPU sandbox manager (SandWeaver) decoupling interactive commands from deferred verification in RLVR coding-agent rollouts, targeting post-training rather than pure serving.",
+      "source_url": "https://arxiv.org/abs/2612.11230",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-08T17:32:59+00:00",
+      "last_checked_at": "2026-12-08T17:32:59+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.10826",
+      "identity_tokens": [
+        "id:arXiv:2612.10826",
+        "url:https://arxiv.org/abs/2612.10826"
+      ],
+      "title": "PLD-Prune: Training-Free Visual Token Reduction via Pseudo-Label-Guided Logit Decomposition",
+      "reason": "Training-free visual token reduction (PLD-Prune) using salient region anchoring and pseudo-label logit decomposition without extra forward passes to cut VLM inference overhead.",
+      "source_url": "https://arxiv.org/abs/2612.10826",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-08T17:32:59+00:00",
+      "last_checked_at": "2026-12-08T17:32:59+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.10291",
+      "identity_tokens": [
+        "id:arXiv:2612.10291",
+        "url:https://arxiv.org/abs/2612.10291"
+      ],
+      "title": "AI Token Economics: A Cross-Layer Cost Model for LLM Inference on GPU, Optical, and CXL Memory Infrastructure",
+      "reason": "Cross-layer analytical cost and step-time model for LLM inference validating DeepSeek-V3/R1 production deployment, KV quantization, MLA, OPU, CXL pools, and PNM.",
+      "source_url": "https://arxiv.org/abs/2612.10291",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-08T17:32:59+00:00",
+      "last_checked_at": "2026-12-08T17:32:59+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.10247",
+      "identity_tokens": [
+        "id:arXiv:2612.10247",
+        "url:https://arxiv.org/abs/2612.10247"
+      ],
+      "title": "GPU-Initiated CPU Expert Offload on Intel GPUs: Device-Side Hand-off Pitfalls and the Exposed CPU Step",
+      "reason": "Ports device-initiated CPU MoE expert offload to Intel Arc Pro B60 + Xeon 6980P in SGLang/kt-kernel, diagnosing non-atomic host-memory failures and exposed CPU-step bottlenecks.",
+      "source_url": "https://arxiv.org/abs/2612.10247",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-08T17:32:59+00:00",
+      "last_checked_at": "2026-12-08T17:32:59+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "parent_run_key": "antigravity-20261209-0231-r01",
+  "chunk_index": 1,
+  "chunk_count": 4,
+  "source_record_count": 68
+}
