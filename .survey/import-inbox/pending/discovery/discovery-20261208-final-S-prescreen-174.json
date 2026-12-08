@@ -1,0 +1,26 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261208-final-S",
+ "reference_main_sha": "e4e29c7437af6f0a99c92cfaa20e3a03cdb74ca8",
+ "record_count": 1,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "SemanticScholar:50bb76ef7895b50c41dd727d0553c718d9ad8c97",
+   "identity_tokens": [
+    "SemanticScholar:50bb76ef7895b50c41dd727d0553c718d9ad8c97"
+   ],
+   "title": "A DAPTIVE C ONTROL FOR T EST - TIME S CALING",
+   "reason": "テスト時スケーリングの適応制御を扱う論文で推論時の計算配分に関わるが、Semantic Scholarの応答ではオープンアクセスではなくabstractも伏せられており、出典として示されたOpenReviewのPDF取得もHTML応答で遮断され、一次全文を確認できなかった。全文なしでは品質ゲートを満たすResearchを書けないため、試した経路を明記してborderlineとして記録し、再試行は新しいOA証拠がある場合のみとする。",
+   "source_url": "https://www.semanticscholar.org/paper/50bb76ef7895b50c41dd727d0553c718d9ad8c97",
+   "body_check": "prescreen_oa_unavailable: Semantic Scholar record: isOpenAccess=false, openAccessPdf url empty, abstract elided by publisher with pointer to OpenReview pdf id GXbTHRBSA4; direct fetch of that OpenReview PDF returned HTML, not a PDF; fulltext_not_obtained",
+   "first_checked_at": "2026-12-08T20:55:00+09:00",
+   "last_checked_at": "2026-12-08T20:55:00+09:00",
+   "linked_from": [],
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 88
+  }
+ ]
+}
