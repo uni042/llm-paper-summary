@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-77aea3f97efb22b4-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2603.14636",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2603.14636",
+    "identity_tokens": [
+      "arXiv:2603.14636"
+    ],
+    "reason": "要旨を確認した結果、本論文は音声言語モデルの推論時隠れ状態ステアリングで推論時介入を扱うが、対象は推論能力の改善でありサービング機構ではないため、LLM推論システムへの直接貢献としては弱くborderlineとした。",
+    "first_checked_at": "2026-12-08T22:29:47+00:00",
+    "last_checked_at": "2026-12-08T22:29:47+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2025-2503.20215-qwen2-5-omni-technical-report.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Nudging Hidden States: Training-Free Model Steering for Chain-of-Thought Reasoning in Large Audio-Language Models"
+  },
+  "processed_at": "2026-12-08T22:29:47+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-77aea3f97efb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
