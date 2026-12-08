@@ -35,10 +35,15 @@
   "selection_reason": "StateTier separates running fp32 recurrent state from int8 resting prefix checkpoints in a unified elastic pool with KV cache for hybrid SSM/linear-attention serving.",
   "semantic_scholar_id": "3055a6f2efc8b31041e27bb740748c66a478af4b",
   "source_url": "https://arxiv.org/abs/2612.07603",
-  "status": "ready",
+  "status": "superseded",
   "title": "Run Exact, Rest Compressed: Slot-Efficient Recurrent State Caching for Hybrid LLM Serving",
   "type": "research",
   "venue": null,
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-08T17:58:13+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.07603-run-exact-rest-compressed-slot-efficient-recurrent-state-caching-for-hyb.md",
+  "represented_canonical_id": "arXiv:2612.07603",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

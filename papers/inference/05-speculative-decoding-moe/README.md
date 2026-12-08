@@ -5,7 +5,7 @@ Speculative decodingで1回のtarget LLM実行から複数tokenを確定し、�
 MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexpert数や重み転送量も増えやすいため、受理されそうなdraftだけを選ぶ、必要expertを先読みする、GPU常駐expertを優先する等の研究も含める。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（537本）
+## 自動生成の論文一覧（541本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/05-speculative-decoding-moe/)
 
@@ -19,7 +19,7 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
   対象 隠れ featuresで条件付けしたblock-diffusion drafterが候補列を1回で並列生成し、投機ドラフト自身の逐次待ちを除くDFlash。
 
 - **2026-07 · [DSpark: Confidence-Scheduled Speculative Decoding with Semi-Autoregressive Generation](2026-2607.05147-dspark-confidence-scheduled-speculative-decoding.md)**  
-  実装：[✓](https://github.com/deepseek-ai/DeepSpec) ・ リポジトリ内被引用：92  
+  実装：[✓](https://github.com/deepseek-ai/DeepSpec) ・ リポジトリ内被引用：94  
   並列ドラフトの後半受理率低下を軽量な逐次ヘッドで抑え、較正した接頭辞生存確率と実機処理能力から検証長を負荷適応で配分し、実トラフィックで同等処理能力時のユーザー当たり生成速度を57〜85%改善する。
 
 - **2026-05 · [Domino: Decoupling Causal Modeling from Autoregressive Drafting in Speculative Decoding](2026-2605.29707-domino-speculative-decoding.md)**  
@@ -71,16 +71,16 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
   MoE-Specは、候補木全体のルータ確率を層ごとに合算して専門家を予算B個へ絞り、各枝をその集合内で再選択して、木の拡大による検証重み読出しを抑える。
 
 - **2026-09 · [LoopSpec: Pipelined Self-Speculative Decoding for Looped Transformers](2026-2609.17184-loopspec-pipelined-self-speculative-looped-transformers.md)**  
-  実装：[✓](https://github.com/kaist-flexml-lab/loopspec) ・ リポジトリ内被引用：13  
+  実装：[✓](https://github.com/kaist-flexml-lab/loopspec) ・ リポジトリ内被引用：14  
   ループ型Transformerの中間再帰状態を投機提案に使い、未来ドラフトと現在検証をパイプライン化して最大6.83倍高速化する。
+
+- **2026-09 · [WaveFront Decoding: Parallelized Self-Speculative Decoding for Looped Language Models](2026-2609.23033-wavefront-decoding-parallelized-self-speculative-decoding-for-looped-lan.md)**  
+  実装：[✓](https://github.com/summerbro-hhj/wavefront-decoding) ・ リポジトリ内被引用：12  
+  ループ型モデルで、位置ごとに深さの違う状態を1回の重み共有ブロック呼び出しに束ねて草案と検証を同時並行化する学習不要の復号で、自己回帰生成の最大4.81倍の高速化を示した。
 
 - **2026-07 · [D-cut: Adaptive Verification Depth Pruning for Batched Speculative Decoding](2026-2607.14647-d-cut-adaptive-verification-depth-pruning.md)**  
   実装：✓ ・ リポジトリ内被引用：12  
   投機的復号は小さなドラフト器が複数トークンを先に提案し、大きな対象モデルがまとめて検証することで逐次実行回数を減らす。高並行条件では長ドラフト基準の自己回帰復号比平均高速化率1.26倍を1.65倍へ引き上げ、30個のモデル・課題組合せ中29個で改善した。
-
-- **2026-09 · [WaveFront Decoding: Parallelized Self-Speculative Decoding for Looped Language Models](2026-2609.23033-wavefront-decoding-parallelized-self-speculative-decoding-for-looped-lan.md)**  
-  実装：[✓](https://github.com/summerbro-hhj/wavefront-decoding) ・ リポジトリ内被引用：11  
-  ループ型モデルで、位置ごとに深さの違う状態を1回の重み共有ブロック呼び出しに束ねて草案と検証を同時並行化する学習不要の復号で、自己回帰生成の最大4.81倍の高速化を示した。
 
 - **2026-05 · [Draft-OPD: On-Policy Distillation for Speculative Draft Models](2026-2605.29343-draft-opd.md)**  
   実装：[✓](https://github.com/haodilei/Draft-OPD) ・ リポジトリ内被引用：11  
@@ -126,6 +126,10 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
   実装：[✓](https://github.com/lshAlgorithm/MoE-SpAc) ・ リポジトリ内被引用：8  
   MoE-SpAcは、投機的復号で先に見える専門家需要を集計し、VRAMに残す専門家・先読みする重み・CPUで計算する専門家を制約付きで同時に配置して、端末の転送待ちを減らす。
 
+- **2026-09 · [DFlow: Enabling Verifier Information Flow in Block Diffusion Speculative Decoding](2026-2609.06498-dflow-verifier-information-flow-block-diffusion.md)**  
+  実装：✓ ・ リポジトリ内被引用：7  
+  検証済みだが棄却された後続位置の対象モデル中間表現を次の投機生成回へ再利用し、対象モデルの追加計算なしでブロック拡散型投機的復号の平均受理長を約10〜13%改善する。
+
 - **2026-08 · [DARTree: Speculative Diffusion Decoding with Autoregressive Draft Trees](2026-2608.13524-dartree-speculative-diffusion-decoding-with-autoregressive-draft-trees.md)**  
   実装：[✓](https://github.com/VILA-Lab/DARTree) ・ リポジトリ内被引用：7  
   投機的復号では軽量な提案器が複数の候補トークンを作り、大きな目標モデルがまとめて検証する。Qwen3-4B、温度0、GSM8Kでは平均受理長12.97トークン、同一環境で測定した通常自己回帰復号に対して9.73倍の復号速度向上を報告する。
@@ -146,13 +150,13 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
   実装：✓ ・ リポジトリ内被引用：7  
   少数の経路選択専門家だけで同じMoE自身をドラフト化し、GPUを専門家キャッシュとして生成・検証間で再利用することで、CPU退避を伴う端末MoE復号を最大3.72倍高速化する。
 
+- **2026-10 · [ReplaySSM: Cache SSM Inputs, Not State](2026-2610.13778-replayssm-cache-ssm-inputs-not-state.md)**  
+  実装：[✓](https://github.com/Johnny-Liou/ReplaySSM) ・ リポジトリ内被引用：6  
+  SSMの状態を毎ステップ書く代わりに、チェックポイントと直近入力のバッファから状態を再構成する形へ変え、状態書き込みを窓ごと1回へ減らすことで、標準デコードを最大1.47倍、投機的デコードを約1.8倍高速化し、低精度状態の誤差蓄積も断ち切ったvLLM向けのサービング方式。
+
 - **2026-10 · [DLite: History-free Speculative Decoding for Agentic AI](2026-2610.23787-dlite-history-free-speculative-decoding-for-agentic-ai.md)**  
   実装：[✓](https://github.com/SJTU-DAI-Sys/DLite) ・ リポジトリ内被引用：6  
   下書き側の履歴KVを廃し、対象モデルの隠れ状態と局所予測だけで投機する履歴なしの下書き方式で、エージェント課題の受理長を既存最良比で最大70パーセント改善した。
-
-- **2026-09 · [DFlow: Enabling Verifier Information Flow in Block Diffusion Speculative Decoding](2026-2609.06498-dflow-verifier-information-flow-block-diffusion.md)**  
-  実装：✓ ・ リポジトリ内被引用：6  
-  検証済みだが棄却された後続位置の対象モデル中間表現を次の投機生成回へ再利用し、対象モデルの追加計算なしでブロック拡散型投機的復号の平均受理長を約10〜13%改善する。
 
 - **2026-07 · [Windowed-MTP: Removing the Full-Context Draft-KV Tax at Million-Token Context](2026-2607.21535-windowed-mtp-removing-the-full-context-draft-kv-tax-at-million-token-con.md)**  
   実装：[✓](https://github.com/avalliappan-nvidia/windowed-mtp-b200) ・ リポジトリ内被引用：6  
@@ -174,6 +178,10 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
   実装：[✓](https://github.com/mbsong/KNN-SSD) ・ リポジトリ内被引用：6  
   KNN-SSDは、同一LLMの一部層を飛ばす自己投機的復号で、入力ドメインが変わると固定skip-層集合の受理率・速度が悪化する問題を扱う。ドメイン別の最適skip集合をBayesian Optimizationで事前探索し、最後の隠れ状態をK-meansで代表化したアンカーへのKNN類似度から入力ごとに集合を選ぶ。
 
+- **2026-02 · [Variational Speculative Decoding: Rethinking Draft Training from Token Likelihood to Sequence Acceptance](2026-2602.05774-variational-speculative-decoding-rethinking-draft-training-from-token-li.md)**  
+  実装：[✓](https://github.com/LV-Lab-SMU/VSD) ・ リポジトリ内被引用：6  
+  投機的復号では草案モデルが先の複数トークンをまとめて提案し、大きな目標モデルが一回の並列計算で検証する。
+
 - **2026-02 · [Speculative Decoding with a Speculative Vocabulary](2026-2602.13836-speculative-decoding-with-a-speculative-vocabulary.md)**  
   実装：[✓](https://github.com/SamsungLabs/SpecVocab) ・ リポジトリ内被引用：6  
   SpecVocabは、投機的復号（投機的復号）の小型ドラフトモデルが次のトークンを予測する際、語彙全体への出力射影を行わず、文脈ごとに予測した候補語だけを精密計算する手法である。Qwen3 8BのSpec-Benchでは、再現したEAGLE-3の平均受理長4.78から5.01へ、平均スループット235.1から245.2トークン/秒へ改善した。
@@ -181,10 +189,6 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
 - **2026-02 · [HSD: Training-Free Acceleration for Document Parsing Vision-Language Models with Hierarchical Speculative Decoding](2026-2602.12957-hsd-training-free-acceleration-for-document-parsing-vision-language-mode.md)**  
   実装：[✓](https://github.com/whlscut/HSD) ・ リポジトリ内被引用：6  
   文書画像をMarkdownや構造化テキストへ変換する視覚言語モデルは、表・数式・本文・読順を一貫して扱えるが、長いページの結果を自己回帰的に1トークンずつ生成するため、出力が長いほど遅延が増える。著者らはこの二つの方式を競合関係とせず、軽量パイプラインの領域下書きを、強力な視覚言語モデルで段階的に検証する方式を提案する。
-
-- **2026-10 · [ReplaySSM: Cache SSM Inputs, Not State](2026-2610.13778-replayssm-cache-ssm-inputs-not-state.md)**  
-  実装：[✓](https://github.com/Johnny-Liou/ReplaySSM) ・ リポジトリ内被引用：5  
-  SSMの状態を毎ステップ書く代わりに、チェックポイントと直近入力のバッファから状態を再構成する形へ変え、状態書き込みを窓ごと1回へ減らすことで、標準デコードを最大1.47倍、投機的デコードを約1.8倍高速化し、低精度状態の誤差蓄積も断ち切ったvLLM向けのサービング方式。
 
 - **2026-09 · [Shallow Queries, Mature Values: Depth-Asynchronous Self-Speculation for Looped Transformers](2026-2609.34538-shallow-queries-mature-values-depth-asynchronous-self-speculation-for-lo.md)**  
   実装：✓ ・ リポジトリ内被引用：5  
@@ -214,10 +218,6 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
   実装：[✓](https://github.com/togethercomputer/aurora) ・ リポジトリ内被引用：5  
   実配信の採用・棄却トレースからドラフトモデルを非同期更新し、停止なしで重みを差し替える閉ループ型の投機的復号により、初日配備と分布変化への継続適応を実現する。
 
-- **2026-02 · [Variational Speculative Decoding: Rethinking Draft Training from Token Likelihood to Sequence Acceptance](2026-2602.05774-variational-speculative-decoding-rethinking-draft-training-from-token-li.md)**  
-  実装：[✓](https://github.com/LV-Lab-SMU/VSD) ・ リポジトリ内被引用：5  
-  投機的復号では草案モデルが先の複数トークンをまとめて提案し、大きな目標モデルが一回の並列計算で検証する。
-
 - **2026-01 · [WISP: Waste- and Interference-Suppressed Distributed Speculative LLM Serving at the Edge via Dynamic Drafting and SLO-Aware Batching](2026-2601.11652-wisp-distributed-speculative-serving-edge.md)**  
   実装：✓ ・ リポジトリ内被引用：5  
   WISPは、エッジで最初の棄却位置を予測して下書きを止め、サーバーでSLO余裕と検証時間から異種要求をバッチ分離し、無駄計算と干渉を減らす。
@@ -233,6 +233,10 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
 - **2026-09 · [Draft in Parallel, Condition Through Depth: Adjacent Causal Injection for Speculative Decoding](2026-2609.36173-draft-in-parallel-condition-through-depth-adjacent-causal-injection-for-.md)**  
   実装：✓ ・ リポジトリ内被引用：4  
   投機的復号（投機的復号）は、軽量な下書き器が候補トークン列を提案し、対象LLMが一括検証する。Qwen3-8Bの7課題、温度0での平均受理長は、DFlashの3.77トークン/回からDSpineの4.82トークン/回へ増加し、相対改善率は27.8%となる。
+
+- **2026-09 · [CAST: Cost-Aware Speculative Trees from One-Pass Block Drafters](2026-2610.00321-cast-cost-aware-speculative-trees-from-one-pass-block-drafters.md)**  
+  実装：[✓](https://github.com/js-lee-AI/CAST) ・ リポジトリ内被引用：4  
+  最初の方で対象モデルの選ぶトークンと異なれば、後続の候補をいくら正しく予測していても、そのラウンドで確定できるトークンは短くなる。H100 SXMのQwen3-8Bでは、逐次復号比の平均高速化がDFlashの4.38倍からCASTの5.62倍へ改善した。
 
 - **2026-08 · [Vision Is Not Overhead: One-Pass Block Drafting for Lossless Speculative Decoding in Vision-Language Models](2026-2609.00355-glance-vlm-speculative-decoding.md)**  
   実装：[✓](https://github.com/js-lee-AI/GLANCE。実運用比較はSGLang) ・ リポジトリ内被引用：4  
@@ -278,6 +282,10 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
   実装：[✓](https://github.com/y-x-zhao/AngelSpec-EDR) ・ リポジトリ内被引用：3  
   投機的復号をマルコフ報酬過程で表し、期待復号ラウンド数に正確に等しい目的関数EDRで並列ドラフト器を学習する理論と手法で、2種の最新ドラフト器の平均受理長を9課題すべてで改善した。
 
+- **2026-10 · [ReaDy: Recurrent States as Dynamic Context for Speculative Drafting in Hybrid Linear Attention Large Language Models](2026-2610.20503-ready-recurrent-states-as-dynamic-context-for-speculative-drafting-in-hy.md)**  
+  実装：[✓](https://github.com/StartLuxLabs/ReaDy) ・ リポジトリ内被引用：3  
+  下書き位置ごとの学習クエリで対象の再帰状態を読み、隠れ特徴に無い文脈を補う投機的下書きで、土台方式比でスループット7.97パーセント増と自己回帰比3.16倍を得た。
+
 - **2026-10 · [D-Loop: Looped Diffusion Drafting for Speculative Decoding](2026-2610.06011-d-loop-looped-diffusion-drafting-for-speculative-decoding.md)**  
   実装：✓ ・ リポジトリ内被引用：3  
   拡散ドラフターをパラメータ共有のまま2回回し、1回目の接頭辞を条件に接尾辞を再生成することで、追加モジュールなしにブロック内因果条件付けを入れ、繰り返しの罠を解いて受理長と速度を伸ばす方式。
@@ -289,10 +297,6 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
 - **2026-09 · [Unlocking Lossless Speedups in LLMs via Discrete Diffusion](2026-2609.04010-unlocking-lossless-speedups-in-llms-via-discrete-diffusion.md)**  
   実装：[✓](https://github.com/ifm-ai/uno) ・ リポジトリ内被引用：3  
   元の自己回帰モデル分布を保ったまま追加した離散拡散重みで複数トークンを並列提案し、専用サンプラで正しく補正して、逐次デコードの重み読出し回数を減らす。
-
-- **2026-09 · [CAST: Cost-Aware Speculative Trees from One-Pass Block Drafters](2026-2610.00321-cast-cost-aware-speculative-trees-from-one-pass-block-drafters.md)**  
-  実装：[✓](https://github.com/js-lee-AI/CAST) ・ リポジトリ内被引用：3  
-  最初の方で対象モデルの選ぶトークンと異なれば、後続の候補をいくら正しく予測していても、そのラウンドで確定できるトークンは短くなる。H100 SXMのQwen3-8Bでは、逐次復号比の平均高速化がDFlashの4.38倍からCASTの5.62倍へ改善した。
 
 - **2026-09 · [Acceptance-Aware Draft Model Training for Speculative Decoding](2026-2609.24150-acceptance-aware-draft-model-training-for-speculative-decoding.md)**  
   実装：✓ ・ リポジトリ内被引用：3  
@@ -370,10 +374,6 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
   実装：✓ ・ リポジトリ内被引用：2  
   見えるキーの個数に応じて下書きのクエリを拡大し、注意の希釈を抑えて長い生成でも受理を保つ、学習不要の投機的復号の補正で、逐次生成比最大3.19倍の高速化を得た。
 
-- **2026-10 · [ReaDy: Recurrent States as Dynamic Context for Speculative Drafting in Hybrid Linear Attention Large Language Models](2026-2610.20503-ready-recurrent-states-as-dynamic-context-for-speculative-drafting-in-hy.md)**  
-  実装：[✓](https://github.com/StartLuxLabs/ReaDy) ・ リポジトリ内被引用：2  
-  下書き位置ごとの学習クエリで対象の再帰状態を読み、隠れ特徴に無い文脈を補う投機的下書きで、土台方式比でスループット7.97パーセント増と自己回帰比3.16倍を得た。
-
 - **2026-10 · [On the SPOT: Enhancing Speculative Decoding for Diffusion Language Models via Commit-Order Prediction](2026-2610.22543-on-the-spot-enhancing-speculative-decoding-for-diffusion-language-models.md)**  
   実装：[✓](https://github.com/Eliezer318/SPOT-dLLM) ・ リポジトリ内被引用：2  
   対象モデルの古い出力分布から次に確定する位置の順序だけを小さいモデルで予測し、候補状態の木を状態一致で検証する無損失な投機的復号で、拡散言語モデルの実行回数を最大6.8倍減らした。
@@ -381,6 +381,10 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
 - **2026-10 · [Long-Context Drafting Does Not Require Long-Context Drafters](2026-2610.20865-long-context-drafting-does-not-require-long-context-drafters.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   公開済みの短文脈ドラフタを再訓練せず、注意の窓化で費用を一定にし、回転位置番号の再基準化で受理の崩壊を防ぐことで、200万トークンまで短文脈と同じ高速化を保つ手法。
+
+- **2026-10 · [CopyLoop: Fast Looped Transformer Decoding via Context Copying and Shallow Screening](2026-2610.38822-copyloop-fast-looped-transformer-decoding-via-context-copying-and-shallo.md)**  
+  実装：[✓](https://github.com/dualverse-ai/copyloop) ・ リポジトリ内被引用：2  
+  過去文脈のコピーで複数トークンの候補を安く作り、浅い再帰深さでの照合で誤りを早期に落とし、検証と新規投入を重ねることで、ループ型Transformerのデコードを学習不要で最大10.70倍速くする方式。
 
 - **2026-10 · [Beyond the Point Mass: Acceptance-Derived Weights and Distributional Losses for Speculative Decoding](2026-2610.28355-beyond-the-point-mass-acceptance-derived-weights-and-distributional-loss.md)**  
   実装：[✓](https://github.com/Lucas-TY/D-PAL-SpecForge) ・ リポジトリ内被引用：2  
@@ -494,6 +498,10 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
   実装：✓ ・ リポジトリ内被引用：2  
   投機的復号（投機的復号）は、小さなドラフトモデルが先に複数のトークンを提案し、大きな対象モデルがまとめて検証することで、自己回帰生成の逐次的な待ち時間を削減する。
 
+- **2026-11 · [Wavefront: Low-Rank Drafting with Parallel Causal Refinement for Speculative Decoding](2026-2611.31638-wavefront-low-rank-drafting-with-parallel-causal-refinement-for-speculat.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  補正ヘッドが基本予測の大半を決めているという計測に基づき、基本読み出しを低ランクへ縮小して容量を全体接頭辞を見る並列補正ヘッドへ移し、固定回数のJacobi反復をCUDAグラフ化することで、並列ドラフトのスループットを最強比較対象より最大で約29パーセント上げた投機的復号方式。
+
 - **2026-11 · [Seeing What Matters, Verifying What Pays: Load-Adaptive Speculative Decoding for Vision-Language Models](2026-2611.01617-seeing-what-matters-verifying-what-pays-load-adaptive-speculative-decodi.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   検証器の注意を再利用して現在の下書きが読む画像領域だけを八個選び下書き器へ渡し、負荷に応じて下書き木と存続確率による切り詰めを使い分けることで、視覚トークン八個で全画像並みの受理長の九十八・六パーセント以上を保ち、自己回帰復号比で文章最大五・一一倍・マルチモーダル最大三・二四倍のスループットを報告した。
@@ -510,6 +518,10 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
   実装：[✓](https://github.com/zZzZ9zZ9/LoopCache) ・ リポジトリ内被引用：1  
   ループ型トランスフォーマーの自己投機的デコードで、中間ループの予測を信頼度で選んで下書きを更新し、KVキャッシュ読みを周期的に1ループ分へ抑えて厳密検証を無損失に保つことで、波形方式に対して平均10倍を超える高速化を得た長文脈向けデコード方式。
 
+- **2026-11 · [Look Back, Draft Ahead: Corrective Prefix Attention for Parallel Speculative Decoding](2026-2611.31112-look-back-draft-ahead-corrective-prefix-attention-for-parallel-speculati.md)**  
+  実装：[✓](https://github.com/MohammadMahdi1375/vLLM_NPU) ・ リポジトリ内被引用：1  
+  並列ドラフトの候補ペア相互作用を事前に表化し、先行選択への注意を表引きだけで実行する修正機構と、きれいな接頭辞での自己回帰補助学習により、Qwen3対象で貪欲デコード平均3.35倍と3.37倍の高速化を達成した並列投機的デコード。
+
 - **2026-11 · [HybridSpec: Throughput-Aware Speculative Decoding for Hybrid GDN–MoE Models](2026-2611.04055-hybridspec-throughput-aware-speculative-decoding-for-hybrid-gdn-moe-mode.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   混合型の対象で検証長が費用を急増させる問題に対し、受理の見込みと実測遅延から検証長を GPU 上で選び、振り分け境界での補正と並列な状態再構築を組み合わせる方式で、自己回帰より一・七五倍から一・八八倍、素の並列起草より一・三〇倍から一・三三倍速くなったと報告した。
@@ -517,6 +529,10 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
 - **2026-11 · [Hybrid Spark: Adaptive Speculative Decoding That Lets the Content Choose the Drafter](2026-2611.05611-hybrid-spark-adaptive-speculative-decoding-that-lets-the-content-choose-.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   モデル型と複写型の下書きを毎段両方走らせ、複写型へ校正済みの受理推定を持たせ、検証枠の価格で両者を同じ物差しで比べて要求ごとに選ぶことで、編集ではモデル型のみより最大一点六二倍速く、対話では互角を保ったと報告した。
+
+- **2026-11 · [DForkTree: Accelerating Speculative Decoding with Fork-Aware Block Diffusion Draft Trees](2026-2611.12356-dforktree-accelerating-speculative-decoding-with-fork-aware-block-diffus.md)**  
+  実装：[✓](https://github.com/Perseus037/DForkTree) ・ リポジトリ内被引用：1  
+  周辺分布が分岐直後に崩れることを測定で示し、対象生成文の三つ組みの相互情報量で分岐側を付け直して最適な木を厳密に作る学習なしの方法で、最も強い木の従来方式より最大九・九パーセント速く、自己回帰比で平均最大四・七五倍を報告した。
 
 - **2026-10 · [Phase-Scoped Query Layouts for Reference-Preserving Speculative Decoding](2026-2610.03228-phase-scoped-query-layouts-for-reference-preserving-speculative-decoding.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -538,6 +554,10 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
   実装：✓ ・ リポジトリ内被引用：1  
   小さい下書きモデルを対象モデルの行動列で学習して行動投機の一致率を大幅に上げ、エージェント課題全体を最大約1.6倍高速化した研究で、高速化を見積もる遅延の枠組みも併せて示した。
 
+- **2026-10 · [JetSpec++: Foresight Parallel Drafting with Self Refinements](2026-2610.19792-jetspec-foresight-parallel-drafting-with-self-refinements.md)**  
+  実装：[✓](https://github.com/hao-ai-lab/JetSpec) ・ リポジトリ内被引用：1  
+  投機的復号は、小型のドラフトモデルが複数トークンを提案し、大型のターゲットモデルが一括検証することで、自己回帰生成の直列回数を減らす。原著のGB200上の単一要求サービング実験では、Qwen3-8Bを対象にGSM8KでDSparkの744.3 トークン/sから1148.8 トークン/s、MATH-500で902.1から1361.1 トークン/sへ改善した。
+
 - **2026-10 · [FlashMap: Flow Map Speculative Decoding](2026-2610.24365-flashmap-flow-map-speculative-decoding.md)**  
   実装：[✓](https://github.com/al-jshen/flashmap) ・ リポジトリ内被引用：1  
   連続フローを流れ写像へ蒸留した下書き器で、ブロック内のトークン間依存を1回の計算で表し、独立予測の拡散型下書き器より全課題で速い最大6.1倍の無損失加速を得た。
@@ -550,13 +570,13 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
   実装：[✓](https://github.com/naver-ai/DLoop) ・ リポジトリ内被引用：1  
   DLoopは、投機的復号の「下書きモデルが候補を一段生成し、対象モデルが一回検証する」という交互構造を変更する方式である。原著のH100 80GB、bf16、8ベンチマークの平均では、既存のEAGLE-3、DFlash、Domino、DSpark、MTPにDLoopを追加したとき、壁時計時間に基づく高速化倍率が約5〜41%改善した。
 
-- **2026-10 · [CopyLoop: Fast Looped Transformer Decoding via Context Copying and Shallow Screening](2026-2610.38822-copyloop-fast-looped-transformer-decoding-via-context-copying-and-shallo.md)**  
-  実装：[✓](https://github.com/dualverse-ai/copyloop) ・ リポジトリ内被引用：1  
-  過去文脈のコピーで複数トークンの候補を安く作り、浅い再帰深さでの照合で誤りを早期に落とし、検証と新規投入を重ねることで、ループ型Transformerのデコードを学習不要で最大10.70倍速くする方式。
-
 - **2026-10 · [An Empirical Study of Speculative Decoding on Software Engineering Tasks](2026-2604.26469-an-empirical-study-of-speculative-decoding-on-software-engineering-tasks.md)**  
   実装：[✓](https://github.com/AltriaSetsuna/speculative-decoding-empirical) ・ リポジトリ内被引用：1  
   投機的復号（投機的復号）は、安価な草稿生成器が複数トークンを先読みし、大きな対象モデルが一度の前向き計算でまとめて検証することで、通常の逐次復号に必要な対象モデル呼び出し回数を減らす。一般的な対話ベンチマークでの高速化は、ソフトウェア工学の作業にそのまま当てはまらない。
+
+- **2026-10 · [AgSpec: Pushing the Limits of Retrieval-Based Speculative Decoding in Coding Agent Pipelines](2026-2610.01108-agspec-pushing-the-limits-of-retrieval-based-speculative-decoding-in-cod.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  AgSpecは、コード生成エージェント（Coding Agent）が繰り返し使う文章やコードを検索し、投機的復号（投機的復号; SD）の草稿として再利用する方式である。
 
 - **2026-09 · [SEED: Self-Speculative Decoding via Implicit Encoder-Decoder](2026-2609.36590-seed-self-speculative-decoding-via-implicit-encoder-decoder.md)**  
   実装：[✓](https://github.com/lhk2004/SEED) ・ リポジトリ内被引用：1  
@@ -720,6 +740,10 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
 
 ### 直近12か月・未被引用（2026-01〜2026-12）
 
+- **2026-12 · [The Budget Decides the Drafter: Cross-Entropy Rates for Speculative Decoding](2026-2612.04869-the-budget-decides-the-drafter-cross-entropy-rates-for-speculative-decod.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  投機的デコーディングのノード予算とプロトコル（鎖か木か）が評価指標（TVか交差エントロピー率か）と最適ロジットシャープネスβを決め、10応答較正だけでターゲット呼び出しを10〜14%削減することを証明・実証した研究。
+
 - **2026-12 · [SpecRouter: Reusable Payoff Prediction for Cost-Aware Speculative Decoding](2026-2612.00644-specrouter-reusable-payoff-prediction-for-cost-aware-speculative-decodin.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   ドラフト方式ごとの確定トークン数の予測と配備先ごとの費用見積もりを分離し、費用あたりで最速の方式だけを実行する選択器で、固定最強のEAGLE-3を16ワークロード平均で27パーセントから30パーセント上回った。
@@ -732,13 +756,25 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
   実装：[✓](https://github.com/richardxoldman/gec-speculative-decoding) ・ リポジトリ内被引用：0  
   文法誤り訂正向けに、入力文自体をドラフト源とするプロンプトベース投機的デコードをバッチサービング条件で系統評価し、最長マッチの同点を推定原稿位置への近さで解くPAN-SDを提案した研究。バッチ1で最大12.24倍の高速化、ドラフトモデル方式は60構成中53構成で自己回帰より低速という結果を示し、利得が編集率とバッチサイズで決まることを明らかにした。
 
+- **2026-12 · [Native Draft Architectures for Speculative Decoding in the Coding Era](2026-2612.05048-native-draft-architectures-for-speculative-decoding-in-the-coding-era.md)**  
+  実装：[✓](https://github.com/Hoyant-Su/Spancast) ・ リポジトリ内被引用：0  
+  コード生成特有の反復構文と稀な分岐に最適化し、Grouped State Channel・Null-Key 注意機構・定数深さマスク並列ツリー復号を組み合わせた98.6Mのターゲット非依存ネイティブドラフタ（平均受理長最大12.31）。
+
 - **2026-12 · [LoopD: Diffusion Drafting for Looped Language Models](2026-2612.03418-loopd-diffusion-drafting-for-looped-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   ループ型モデルの浅いループを拡散型の下書き役に変え、検証と重ねて発行することで専用ステップなしに塊提案を行うLoopDを提案し、Ouro-1.4Bで最大5.76倍の無損失な高速化を示した。
 
+- **2026-12 · [HeadStart: Verifier-Guided Parallel Drafting for Speculative Decoding](2026-2612.06227-headstart-verifier-guided-parallel-drafting-for-speculative-decoding.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  検証フォワードパス約4/5層目の中間表現から受理境界・修正トークンを軽量プローブで予測し、凍結並列ドラフタを同一GPU別ストリームで重畳実行して最大+54 pp高速化する投機的デコーディング枠組み。
+
 - **2026-12 · [Far, Not Just Long: What Limits Long-Context Speculative Decoding](2026-2612.03576-far-not-just-long-what-limits-long-context-speculative-decoding.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   長文脈で投機的復号の受理が落ちる主因は長さではなく、必要な本文がドラフトの有効範囲より遠いことだと特定し、対象が選んだ文を範囲内へ移すFreeLongで受理長を元の1.8倍から2.6倍へ回復させた。
+
+- **2026-12 · [EAAR: Reliability-Controlled Verification for Visual Autoregressive Speculative Decoding](2026-2612.09566-eaar-reliability-controlled-verification-for-visual-autoregressive-specu.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  視覚自己回帰モデルの投機的デコーディングに対し、ターゲットエントロピー連動の近傍サイズ・確率質量二重ゲートで不正確受諾の信頼性を制御し、最大4.80倍のステップ圧縮を実現する学習不要の検証側ポリシー（AAAI 2027）。
 
 - **2026-12 · [CurveK: Throughput-Curve Estimation for Batched Speculative Decoding](2026-2612.05252-curvek-throughput-curve-estimation-for-batched-speculative-decoding.md)**  
   実装：[✓](https://github.com/Alibaba-VELLDEPTH/CurveK) ・ リポジトリ内被引用：0  
@@ -751,10 +787,6 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
 - **2026-11 · [When to Speculate, When to Learn: Workload-Aware Control for Online Self-Evolving Speculative Decoding](2026-2612.00081-when-to-speculate-when-to-learn-workload-aware-control-for-online-self-e.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   ドラフターのオンライン学習と投機実行を1基のGPUで両立させる効用認識型コントローラー。負荷依存フロンティアで受付長をスループットへ換算し、学習の干渉コストと将来利益を出力トークンという共通単位で比較して、投機のオン・オフ、学習量、学習の終了を決める。
-
-- **2026-11 · [Wavefront: Low-Rank Drafting with Parallel Causal Refinement for Speculative Decoding](2026-2611.31638-wavefront-low-rank-drafting-with-parallel-causal-refinement-for-speculat.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  補正ヘッドが基本予測の大半を決めているという計測に基づき、基本読み出しを低ランクへ縮小して容量を全体接頭辞を見る並列補正ヘッドへ移し、固定回数のJacobi反復をCUDAグラフ化することで、並列ドラフトのスループットを最強比較対象より最大で約29パーセント上げた投機的復号方式。
 
 - **2026-11 · [Tree Speculative Decoding with In-Call KV Repair on a Commercial Static-Graph NPU](2026-2611.35587-tree-speculative-decoding-with-in-call-kv-repair-on-a-commercial-static-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -820,10 +852,6 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
   実装：[✓](https://github.com/whucs21Mzy/loopahead) ・ リポジトリ内被引用：0  
   ループ型Transformer向けの学習不要な自己投機デコードLoopAhead。早期ボーナスロジットでドラフトを更新し続け、選ばれたパスを計算済み状態ごとブロック波面で前進させることで、SGLang自己回帰比3.75〜7.97倍、LoopSpec比でも全ペアで上回る高速化を示した。
 
-- **2026-11 · [Look Back, Draft Ahead: Corrective Prefix Attention for Parallel Speculative Decoding](2026-2611.31112-look-back-draft-ahead-corrective-prefix-attention-for-parallel-speculati.md)**  
-  実装：[✓](https://github.com/MohammadMahdi1375/vLLM_NPU) ・ リポジトリ内被引用：0  
-  並列ドラフトの候補ペア相互作用を事前に表化し、先行選択への注意を表引きだけで実行する修正機構と、きれいな接頭辞での自己回帰補助学習により、Qwen3対象で貪欲デコード平均3.35倍と3.37倍の高速化を達成した並列投機的デコード。
-
 - **2026-11 · [LEGOSpec: A Composable and Efficient Framework for Speculative Draft Design and Training](2026-2611.33004-legospec-a-composable-and-efficient-framework-for-speculative-draft-desi.md)**  
   実装：[✓](https://github.com/SJTU-DAI-Sys/LEGOSpec) ・ リポジトリ内被引用：0  
   ドラフトを4部品へ分解して学習条件を揃えた対照実験で部品効果を分離し、長文脈向けバックボーンと並列補正と階層型教師を組み合わせたDFluxで受理長を最大34.7パーセント伸ばし、ドラフト学習そのものも最大1.79倍速くした投機的復号の設計・学習フレームワーク。
@@ -883,10 +911,6 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
 - **2026-11 · [DMTP: A Better First Token for Block Drafting via MTP](2026-2611.37561-dmtp-a-better-first-token-for-block-drafting-via-mtp.md)**  
   実装：[✓](https://huggingface.co/Piggy12/Qwen3.6-27B-DMTP) ・ リポジトリ内被引用：0  
   ネイティブMTPに最初の1トークンだけを提案させ、その隠れ状態を残差注入した二重アンカー条件でDFlashが残りを並列予測する投機的デコードで、長文脈ワークロードの受理長をDFlash比最大28.25%、DFlash2比最大35.64%改善し、サービングスループットを最大23.75%高めた研究。
-
-- **2026-11 · [DForkTree: Accelerating Speculative Decoding with Fork-Aware Block Diffusion Draft Trees](2026-2611.12356-dforktree-accelerating-speculative-decoding-with-fork-aware-block-diffus.md)**  
-  実装：[✓](https://github.com/Perseus037/DForkTree) ・ リポジトリ内被引用：0  
-  周辺分布が分岐直後に崩れることを測定で示し、対象生成文の三つ組みの相互情報量で分岐側を付け直して最適な木を厳密に作る学習なしの方法で、最も強い木の従来方式より最大九・九パーセント速く、自己回帰比で平均最大四・七五倍を報告した。
 
 - **2026-11 · [D3D: Decoupled Diffusion Drafting for Asynchronous Speculative Decoding](2026-2611.06425-d3d-decoupled-diffusion-drafting-for-asynchronous-speculative-decoding.md)**  
   実装：[✓](https://github.com/fudan-generative-vision/D3D) ・ リポジトリ内被引用：0  
@@ -1016,10 +1040,6 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
   実装：[✓](https://github.com/EIT-NLP/Nucleus-Speculative-Decoding) ・ リポジトリ内被引用：0  
   投機的デコードの検証に、対象モデルの核集合へ入る下書きトークンの追加受理を組み込み、分布のずれを受理の伸びとちょうど等しい量に抑えながら検証の無駄を減らす検証規則。学習も追加の順伝播も不要。
 
-- **2026-10 · [JetSpec++: Foresight Parallel Drafting with Self Refinements](2026-2610.19792-jetspec-foresight-parallel-drafting-with-self-refinements.md)**  
-  実装：[✓](https://github.com/hao-ai-lab/JetSpec) ・ リポジトリ内被引用：0  
-  投機的復号は、小型のドラフトモデルが複数トークンを提案し、大型のターゲットモデルが一括検証することで、自己回帰生成の直列回数を減らす。原著のGB200上の単一要求サービング実験では、Qwen3-8Bを対象にGSM8KでDSparkの744.3 トークン/sから1148.8 トークン/s、MATH-500で902.1から1361.1 トークン/sへ改善した。
-
 - **2026-10 · [HyCo: Hybrid Drafting for Cost-Efficient Mobile-Cloud Speculative Decoding](2026-2610.21436-hyco-hybrid-drafting-for-cost-efficient-mobile-cloud-speculative-decodin.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   検証モデルのMTPヘッドをスマホ側で走らせて草案の深さを作り、SLMの1パスで代替分岐を足すことで、NPUの逐次パスを増やさずにサーバGPU時間をCloud+MTP比で最大38.6パーセント削減した端末・クラウド投機的デコード。
@@ -1075,10 +1095,6 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
 - **2026-10 · [Answering While You Type: Optimizing Time-to-Answer with Streaming Generation](2026-2610.26296-answering-while-you-type-optimizing-time-to-answer-with-streaming-genera.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   依頼の入力中に回答を作り始め、送信後に残る計算だけを評価軸にする逐次生成を提案し、拡散モデルで送信後の実時間を平均1.88倍短縮し、自己回帰モデルでも中央値で最大14.4倍の残余高速化を示した。
-
-- **2026-10 · [AgSpec: Pushing the Limits of Retrieval-Based Speculative Decoding in Coding Agent Pipelines](2026-2610.01108-agspec-pushing-the-limits-of-retrieval-based-speculative-decoding-in-cod.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  AgSpecは、コード生成エージェント（Coding Agent）が繰り返し使う文章やコードを検索し、投機的復号（投機的復号; SD）の草稿として再利用する方式である。
 
 - **2026-10 · [Adaptive Multi-Token Prediction: How far should we go?](2026-2610.28619-adaptive-multi-token-prediction-how-far-should-we-go.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1442,13 +1458,13 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
   実装：✓ ・ リポジトリ内被引用：17  
   本稿は、大規模言語モデル（LLM）の自己回帰復号に伴う逐次依存を、候補列の生成（generation）と修正・検証（refinement）に分離して整理した技術サーベイである。
 
+- **2025-05 · [DREAM: Drafting with Refined Target Features and Entropy-Adaptive Cross-Attention Fusion for Multimodal Speculative Decoding](2025-2505.19201-dream-drafting-with-refined-target-features-and-entropy-adaptive-cross-a.md)**  
+  実装：[✓](https://github.com/SAI-Lab-NYU/DREAM) ・ リポジトリ内被引用：16  
+  投機的復号（投機的復号）は小さな下書きモデルが複数の候補トークンを生成し、大きな検証モデルがまとめて受理判定することで逐次生成の反復回数を減らす。NeurIPS 2025版の評価ではLLaVA-v1.6-Vicuna、Pixtral、SmolVLM、Gemma3を対象とし、A100で通常の自己回帰復号比1.5～3.6倍程度の高速化を報告する。
+
 - **2025-10 · [SP-MoE: Speculative Decoding and Prefetching for Accelerating MoE-based Model Inference](2025-2510.10302-sp-moe-speculative-decoding-and-prefetching-for-accelerating-moe-based-model-inf.md)**  
   実装：✓ ・ リポジトリ内被引用：15  
   本論文は、混合専門家（Mixture-of-Experts、MoE）モデルの重みを中央処理装置メモリへ退避する環境で、投機的復号（投機的復号）を併用すると検証段階に多数の専門家が必要となり、中央処理装置から画像処理装置への重み転送が競合する問題を扱う。
-
-- **2025-05 · [DREAM: Drafting with Refined Target Features and Entropy-Adaptive Cross-Attention Fusion for Multimodal Speculative Decoding](2025-2505.19201-dream-drafting-with-refined-target-features-and-entropy-adaptive-cross-a.md)**  
-  実装：[✓](https://github.com/SAI-Lab-NYU/DREAM) ・ リポジトリ内被引用：15  
-  投機的復号（投機的復号）は小さな下書きモデルが複数の候補トークンを生成し、大きな検証モデルがまとめて受理判定することで逐次生成の反復回数を減らす。NeurIPS 2025版の評価ではLLaVA-v1.6-Vicuna、Pixtral、SmolVLM、Gemma3を対象とし、A100で通常の自己回帰復号比1.5～3.6倍程度の高速化を報告する。
 
 - **2025-02 · [GRIFFIN: Effective Token Alignment for Faster Speculative Decoding](2025-2502.11018-griffin-effective-token-alignment-for-faster-speculative-decoding.md)**  
   実装：[✓](https://github.com/hsj576/GRIFFIN) ・ リポジトリ内被引用：15  
@@ -1534,6 +1550,10 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
   実装：[✓](https://github.com/mandt-lab/ptp) ・ リポジトリ内被引用：7  
   投機的復号（投機的復号）は小さなモデルに先読みさせて大きなモデルでまとめて検証するが、草案モデル自身が1トークンずつ順次生成する費用は残る。Vicuna-7Bを教師として学習したPTPは、RTX A6000単体でSpecBenchの6種類の文章生成課題において、通常の自己回帰生成比で平均2.40倍の実時間高速化を報告した。
 
+- **2025-10 · [Accelerating Mobile Language Model via Speculative Decoding and NPU-Coordinated Execution](2025-2510.15312-accelerating-mobile-language-model-via-speculative-decoding-and-npu-coor.md)**  
+  実装：✓ ・ リポジトリ内被引用：7  
+  sd.npuは、スマートフォン上で検索拡張生成（retrieval-augmented generation; RAG）を動かすとき、モバイル神経処理装置（neural processing unit; NPU）の演算器を使い切れない問題を、実行時制御と推測復号（投機的復号）の両側から解決するシステムである。
+
 - **2025-04 · [Dynamic-Width Speculative Beam Decoding for LLM Inference](2025-2409.16560-dynamic-width-speculative-beam-decoding-for-llm-inference.md)**  
   実装：[✓](https://github.com/ZongyueQin/DSBD) ・ リポジトリ内被引用：7  
   動的幅投機的ビーム復号（Dynamic-Width 投機的 Beam Decoding; DSBD）は、単一系列の投機的復号（投機的復号）の速度利得と、複数候補系列を保持するビームサンプリング（beam sampling）の品質利得を両立するための方式である。
@@ -1550,9 +1570,9 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
   実装：[✓](https://anonymous.4open.science/r/owl-BFB8) ・ リポジトリ内被引用：6  
   OWLは、投機的復号（投機的復号）において、入力文脈がドラフトモデルの学習時の長さを超えると候補トークンの受理数が急減する問題を扱う。投機的復号は、小型のドラフトモデルが将来の複数トークンを予測し、大型の対象モデルがそれらをまとめて検証することで、対象モデルの逐次実行回数を減らす。
 
-- **2025-10 · [Accelerating Mobile Language Model via Speculative Decoding and NPU-Coordinated Execution](2025-2510.15312-accelerating-mobile-language-model-via-speculative-decoding-and-npu-coor.md)**  
+- **2025-05 · [Scaling Laws for Speculative Decoding](2025-2505.07858-scaling-laws-for-speculative-decoding.md)**  
   実装：✓ ・ リポジトリ内被引用：6  
-  sd.npuは、スマートフォン上で検索拡張生成（retrieval-augmented generation; RAG）を動かすとき、モバイル神経処理装置（neural processing unit; NPU）の演算器を使い切れない問題を、実行時制御と推測復号（投機的復号）の両側から解決するシステムである。
+  投機的復号の速度はドラフトの受理率だけでは決まらない。ドラフト事前学習、層数、対象モデルの検証幅を別々に測り、GPUのメモリ帯域と演算能力の境界に合わせて検証候補を絞る設計を示す。
 
 - **2025-03 · [Collaborative Speculative Inference for Efficient LLM Inference Serving](2025-2503.10325-collaborative-speculative-inference-for-efficient-llm-inference-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：6  
@@ -1565,10 +1585,6 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
 - **2025-10 · [HiSpec: Hierarchical Speculative Decoding for LLMs](2025-2510.01336-hispec-hierarchical-speculative-decoding-for-llms.md)**  
   実装：✓ ・ リポジトリ内被引用：5  
   HiSpecは、投機的復号の律速が候補トークンの作成ではなく巨大な対象モデルによる検証に移っていることを踏まえ、同じ早期退出モデルの浅い層・中間層・最終層をそれぞれドラフト生成・中間検証・最終検証へ割り当てる階層型の復号方式である。
-
-- **2025-05 · [Scaling Laws for Speculative Decoding](2025-2505.07858-scaling-laws-for-speculative-decoding.md)**  
-  実装：✓ ・ リポジトリ内被引用：5  
-  投機的復号の速度はドラフトの受理率だけでは決まらない。ドラフト事前学習、層数、対象モデルの検証幅を別々に測り、GPUのメモリ帯域と演算能力の境界に合わせて検証候補を絞る設計を示す。
 
 - **2025-05 · [Ghidorah: Fast LLM Inference on Edge with Speculative Decoding and Hetero-Core Parallelism](2025-2505.23219-ghidorah-fast-llm-inference-on-edge-with-speculative-decoding-and-hetero.md)**  
   実装：✓ ・ リポジトリ内被引用：5  
@@ -1876,13 +1892,13 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
   実装：✓ ・ リポジトリ内被引用：133  
   一般的な自己回帰言語モデルは、各位置までの文脈から直後の一つのトークンを予測する。これに対して複数トークン予測（Multi-トークン Prediction; MTP）は、同じ位置の共有表現から、1個先だけでなく2個先、3個先、4個先など複数の未来トークンを別々の出力ヘッドで予測するよう学習する。この研究には二つの独立した成果がある。
 
+- **2024-02 · [Hydra: Sequentially-Dependent Draft Heads for Medusa Decoding](2024-2402.05109-hydra-sequentially-dependent-draft-heads-for-medusa-decoding.md)**  
+  実装：[✓](https://github.com/zankner/Hydra) ・ リポジトリ内被引用：126  
+  投機的復号（投機的復号）は、安価な下書きモデルが複数の将来トークンを予測し、元の大きな言語モデルが候補をまとめて検証することで、1回の高価な順伝播で複数トークンを確定させる。単一要求のVicuna 7B/13B/33Bで通常の自己回帰生成に対しそれぞれ2.70/2.50/2.53倍、Medusaに対し1.27/1.27/1.31倍の処理率を報告する。
+
 - **2024-07 · [Online Speculative Decoding](2023-2310.07177-online-speculative-decoding.md)**  
   実装：[✓](https://github.com/LiuXiaoxuanPKU/OSD) ・ リポジトリ内被引用：125  
   投機的復号で得られる目標モデルの確率分布を教師信号として下書きモデルをオンライン更新し、問い合わせ分布の変化に追従して受理率と推論速度を高める方式。
-
-- **2024-02 · [Hydra: Sequentially-Dependent Draft Heads for Medusa Decoding](2024-2402.05109-hydra-sequentially-dependent-draft-heads-for-medusa-decoding.md)**  
-  実装：[✓](https://github.com/zankner/Hydra) ・ リポジトリ内被引用：125  
-  投機的復号（投機的復号）は、安価な下書きモデルが複数の将来トークンを予測し、元の大きな言語モデルが候補をまとめて検証することで、1回の高価な順伝播で複数トークンを確定させる。単一要求のVicuna 7B/13B/33Bで通常の自己回帰生成に対しそれぞれ2.70/2.50/2.53倍、Medusaに対し1.27/1.27/1.31倍の処理率を報告する。
 
 - **2024-02 · [Sequoia: Scalable, Robust, and Hardware-aware Speculative Decoding](2024-2402.12374-sequoia-scalable-robust-and-hardware-aware-speculative-decoding.md)**  
   実装：[✓](https://github.com/Infini-AI-Lab/Sequoia) ・ リポジトリ内被引用：94  
@@ -2111,7 +2127,7 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
 ### 4年前（2023-01〜2023-12）
 
 - **2023-02 · [Accelerating Large Language Model Decoding with Speculative Sampling](2023-2302.01318-speculative-sampling.md)**  
-  実装：✓ ・ リポジトリ内被引用：628  
+  実装：✓ ・ リポジトリ内被引用：632  
   小型モデルの複数候補を大型モデルで並列検証し、出力分布を変えず700億パラメータモデルのデコードを最大約2.5倍高速化。
 
 - **2023-05 · [SpecInfer: Accelerating Generative Large Language Model Serving with Tree-based Speculative Inference and Verification](2023-2305.09781-specinfer-tree-speculative-inference.md)**  

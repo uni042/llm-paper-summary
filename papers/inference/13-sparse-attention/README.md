@@ -37,11 +37,11 @@
   長いコンテキストのデコードでは、各生成トークンが過去の大量のKey/Valueを参照するため、KVのメモリ占有量と注意演算が制約になる。DeepSeek-V4は一様な密注意を用いず、圧縮疎注意（Compressed Sparse 注意機構、CSA）と高圧縮注意（Heavily Compressed 注意機構、HCA）を交互に配置する。
 
 - **2026-02 · [GLM-5: from Vibe Coding to Agentic Engineering](2026-2602.15763-glm-5-from-vibe-coding-to-agentic-engineering.md)**  
-  実装：[✓](https://github.com/zai-org/GLM-5) ・ リポジトリ内被引用：91  
+  実装：[✓](https://github.com/zai-org/GLM-5) ・ リポジトリ内被引用：92  
   前世代GLM-4.5の3550億/320億活性と比較すると、総容量を増やしながら毎トークンの計算増加を限定する設計である。論文は長系列の注意計算で約1.5〜2倍の削減効果を述べるが、これは全システムの要求処理率が一律2倍になるという意味ではない。
 
 - **2026-03 · [IndexCache: Accelerating Sparse Attention via Cross-Layer Index Reuse](2026-2603.12201-indexcache-cross-layer-index-reuse.md)**  
-  実装：✓ ・ リポジトリ内被引用：39  
+  実装：✓ ・ リポジトリ内被引用：40  
   各層で繰り返す疎注意のトークン選択を一部の層だけで計算し、後続層に再利用する。30B DSAモデルの200K文脈でインデクサ計算を75%削減し、プリフィルを1.82倍、デコードを1.48倍高速化した。
 
 - **2026-08 · [On the Design of Qwen3.8-Next Architecture: Evaluation, Efficiency, and Training Stability](2026-2608.30320-on-the-design-of-qwen3-8-next-architecture-evaluation-efficiency-and-tra.md)**  
@@ -195,6 +195,10 @@
 - **2026-11 · [DFly2: Turbocharging Long-Context Speculative Decoding by Sharing the Target's Sparsity](2026-2611.34776-dfly2-turbocharging-long-context-speculative-decoding-by-sharing-the-tar.md)**  
   実装：[✓](https://github.com/Tencent/AngelSpec) ・ リポジトリ内被引用：1  
   ネイティブスパースなターゲットのKVキャッシュと位置選択をブロック並列ドラフタが共有し、独自キャッシュと選択計算をなくすことで、長文脈とエージェント系で受理長の優位が10.0〜31.5%へ広がり、高同時実行でも62〜81%多いスループットを出した。
+
+- **2026-10 · [UlaCache: Unified Logical Addressing for Sparse LLM Serving](2026-2610.29820-ulacache-unified-logical-addressing-for-sparse-llm-serving.md)**  
+  実装：[✓](https://github.com/scitix/UlaCache) ・ リポジトリ内被引用：1  
+  GPUとCPUのメモリを1つの論理アドレス空間にまとめ、複製ではなく異なるKVを置くことで有効容量を増やすKV管理システム。テンソル並列の複製も排し、共有プールの置換を並列化したLRUで処理することで、同一予算でHiSparseの最大11.4倍のKV容量と高いデコードスループットを得る。
 
 - **2026-10 · [Spin: Shadow Predictive Indexer for Sparse Attention](2026-2610.09025-spin-shadow-predictive-indexer-for-sparse-attention.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -429,10 +433,6 @@
 - **2026-11 · [ANOR: Scaling Sparse Attention with a GPU-PNM Computing Hierarchy](2026-2611.30417-anor-scaling-sparse-attention-with-a-gpu-pnm-computing-hierarchy.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   疎注意の選択局所性を使い、注意の大半をGPU側キャッシュのヒットで、ミスだけをCXL-PNMで計算し、更新量の制限と読み取り再利用と負荷適応のキャッシュ配分で、デコードスループットを退避方式の2.3倍へ上げたGPUとPNMの階層型疎注意システム。
-
-- **2026-10 · [UlaCache: Unified Logical Addressing for Sparse LLM Serving](2026-2610.29820-ulacache-unified-logical-addressing-for-sparse-llm-serving.md)**  
-  実装：[✓](https://github.com/scitix/UlaCache) ・ リポジトリ内被引用：0  
-  GPUとCPUのメモリを1つの論理アドレス空間にまとめ、複製ではなく異なるKVを置くことで有効容量を増やすKV管理システム。テンソル並列の複製も排し、共有プールの置換を並列化したLRUで処理することで、同一予算でHiSparseの最大11.4倍のKV容量と高いデコードスループットを得る。
 
 - **2026-10 · [Stratified Sparse Attention: Reducing the Sparse-to-Dense Gap at Extreme Sparsity](2026-2610.28441-stratified-sparse-attention-reducing-the-sparse-to-dense-gap-at-extreme-.md)**  
   実装：[✓](https://github.com/skylight-org/SSA-Paper-Code) ・ リポジトリ内被引用：0  

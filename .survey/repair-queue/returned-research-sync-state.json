@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "f078ce7c19339a490487470247e9b360f944209e",
+  "base_commit": "c5f4edb92363580294ae92b58d1ef503e3dc188d",
   "last_full_scan_at": "2026-12-03T22:40:09+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -193,6 +193,7 @@
     "2023-2309.01729-softmax-bias-correction-for-quantized-generative-models.json",
     "2023-2309.05210-understanding-the-impact-of-post-training-quantization-on-large-language-models.json",
     "2023-2309.17361-network-memory-footprint-compression-through-jointly-learnable-codebooks-and-mappings.json",
+    "2023-2309.17361-network-memory-footprint-compression-through-jointly-learnable-codebooks.json",
     "2023-2310.09044-kcts-knowledge-constrained-tree-search-decoding-with-token-level-hallucination-detection.json",
     "2023-2310.10054-nash-a-simple-unified-framework-of-structured-pruning-for-accelerating-encoder-decoder-language-models.json",
     "2023-2310.12818-boosting-inference-efficiency-unleashing-the-power-of-parameter-shared-pre-trained-language-models.json",
@@ -411,6 +412,7 @@
     "2025-2502.05798-streamdcim-a-tile-based-streaming-digital-cim-accelerator-with-mixed-stationary-cross-forwarding-dataflow-for-multimodal.json",
     "2025-2502.05947-acceleration-multiple-heads-decoding-for-llm-via-dynamic-tree-attention.json",
     "2025-2502.06844-exploring-model-invariance-with-discrete-search-for-ultra-low-bit-quantization.json",
+    "2025-2502.08807-intar-inter-task-auto-reconfigurable-accelerator-design-for-high-data-vo.json",
     "2025-2502.08807-intar-inter-task-auto-reconfigurable-accelerator-design-for-high-data-volume-variation-in-dnns.json",
     "2025-2502.10001-embbert-attention-under-2-mb-memory.json",
     "2025-2502.10216-forget-the-data-and-fine-tuning-just-fold-the-network-to-compress.json",
@@ -1551,6 +1553,7 @@
     "2026-2608.03649-when-do-fewer-visual-tokens-accelerate-multimodal-inference-a-break-even-study-across-decision-locations-and-hardware.json",
     "2026-2608.03812-omnipack-unified-token-compression-for-efficient-omni-modal-large-language-models.json",
     "2026-2608.03918-when-and-where-to-look-adaptive-visual-evidence-scheduling-for-efficient-long-video-understanding.json",
+    "2026-2608.03918-when-and-where-to-look-adaptive-visual-evidence-scheduling-for-efficient.json",
     "2026-2608.04132-ruta-principled-visual-token-allocation-via-rate-utility-optimization.json",
     "2026-2608.04169-on-design-principles-for-efficient-heterogeneous-dram-pim-gpu-systems.json",
     "2026-2608.04401-elbow-based-moe-routing-a-training-free-inference-time-plugin-for-expert-selection.json",
@@ -2578,6 +2581,7 @@
     "2026-2612.01233-attnex-sparse-attention-indexing-with-per-layer-head-allocation-and-stre.json",
     "2026-2612.01233-attnex-sparse-attention-indexing-with-per-layer-head-allocation-and-streaming-top-k.json",
     "2026-2612.01288-carve-efficient-cache-fused-rag-with-task-aware-recomputation-and-kv-scaling.json",
+    "2026-2612.01389-less-random-more-incoherent-greedy-hadamard-alignment-for-llm-quantizati.json",
     "2026-2612.01389-less-random-more-incoherent-greedy-hadamard-alignment-for-llm-quantization.json",
     "2026-2612.01605-prompt-based-speculative-decoding-for-grammatical-error-correction.json",
     "2026-2612.01782-alignkv-exact-evidence-recovery-via-future-use-distillation-and-block-aligned-kv-selection.json",
@@ -2601,18 +2605,24 @@
     "2026-2612.04321-unwrite-deleting-records-from-linear-attention-memory-without-replay.json",
     "2026-2612.04363-lightning-context-parallel.json",
     "2026-2612.04814-dstreamer-acceptance-aligned-diffusion-streaming-for-high-throughput-serving-and-online-rlvr.json",
+    "2026-2612.04869-the-budget-decides-the-drafter-cross-entropy-rates-for-speculative-decod.json",
     "2026-2612.04869-the-budget-decides-the-drafter-cross-entropy-rates-for-speculative-decoding.json",
     "2026-2612.05048-native-draft-architectures-for-speculative-decoding-in-the-coding-era.json",
     "2026-2612.05145-xinfer-elastic-parallelism-and-load-balancing-for-long-tail-offline-llm-inference.json",
     "2026-2612.05252-curvek-throughput-curve-estimation-for-batched-speculative-decoding.json",
     "2026-2612.05370-layer-first-prefix-kv-cache-loading-for-low-latency-inference-on-huawei-cloudmatrix.json",
+    "2026-2612.05370-layer-first-prefix-kv-cache-loading-for-low-latency-inference-on-huawei.json",
     "2026-2612.05420-toward-an-adaptive-optimizer-for-generative-inference-with-large-language-models.json",
+    "2026-2612.05572-loon-efficient-self-speculative-decoding-for-looped-language-models-on-m.json",
     "2026-2612.05572-loon-efficient-self-speculative-decoding-for-looped-language-models-on-mobile-npus.json",
     "2026-2612.05672-beyond-the-drafting-boundary-bi-grained-self-speculative-decoding-via-verifier-aligned-draft-subnets.json",
     "2026-2612.05714-optimizing-llm-inference-on-heterogeneous-edge-socs-with-operator-level-controls.json",
+    "2026-2612.05714-optimizing-llm-inference-on-heterogeneous-edge-socs-with-operator-level.json",
+    "2026-2612.05716-siblingattention-efficient-prefill-decode-attention-parallelism-via-tens.json",
     "2026-2612.05716-siblingattention-efficient-prefill-decode-attention-parallelism-via-tensor-vector-specialization.json",
     "2026-2612.05815-rsinfer-re-architecting-llm-serving-engines-for-fast-safe-and-accountable-self-improvement.json",
     "2026-2612.05921-xpool-a-zero-redundancy-near-zero-overhead-multi-tier-kv-pool-for-sparse-attention-llm-serving.json",
+    "2026-2612.05921-xpool-a-zero-redundancy-near-zero-overhead-multi-tier-kv-pool-for-sparse.json",
     "2026-2612.06227-headstart-verifier-guided-parallel-drafting-for-speculative-decoding.json",
     "2026-2612.06276-not-every-token-deserves-softmax.json",
     "2026-2612.06571-phase-aware-orchestration-for-generative-ai-serving-at-the-wireless-edge.json",
@@ -2620,10 +2630,12 @@
     "2026-2612.07221-depthpivot-moving-the-prefill-decode-boundary-in-llm-serving.json",
     "2026-2612.07388-riha-an-rram-in-hbm-architecture-for-capacity-and-bandwidth-scaling-in-long-context-llm-inference.json",
     "2026-2612.07395-minimax-sparse-attention-2-hardware-efficient-long-context-modeling-at-frontier-scale.json",
+    "2026-2612.07603-run-exact-rest-compressed-slot-efficient-recurrent-state-caching-for-hyb.json",
     "2026-2612.07603-run-exact-rest-compressed-slot-efficient-recurrent-state-caching-for-hybrid-llm.json",
     "2026-2612.07680-rider-effective-acceleration-of-rollback-capable-diffusion-language-models.json",
     "2026-2612.07778-what-a-kv-cache-trace-must-preserve-for-replay.json",
     "2026-2612.07902-cent-cost-efficient-token-serving-at-scale.json",
+    "2026-2612.09566-eaar-reliability-controlled-verification-for-visual-autoregressive-specu.json",
     "2026-2b611e85a822-layer-wise-heterogeneity-guided-heterogeneous-pruning-an-llm-compression-method.json",
     "2026-2bee00e318cb-lodar-layered-optimization-for-distributed-adaptive-llm-routing.json",
     "2026-2f321a2441b0-streamlining-long-chain-reasoning-via-differentiable-hierarchical-fusion.json",
@@ -61968,38 +61980,11 @@
     },
     "arXiv:2309.17361": {
       "order": [
-        "2026-12-08T11:47:04+00:00",
-        "retry-research-4f77ed47d4b9--2023-2309.17361-network-memory-footprint-compression-through-jointly-learnable-codebooks-and-mappings.json"
+        "2026-12-08T17:54:23+00:00",
+        "2023-2309.17361-network-memory-footprint-compression-through-jointly-learnable-codebooks.json"
       ],
-      "status": "blocked_quality",
-      "result": {
-        "schema_version": 1,
-        "artifact_type": "research",
-        "status": "blocked_quality",
-        "source_sha256": "51ac03d8117ad5a3889737e3f7bb9d44810bbe6d554d3219bc55affbb430b22c",
-        "normalized_source_sha256": null,
-        "japanese_normalized": false,
-        "blocked_path": ".survey/import-inbox/blocked/research/retry-research-4f77ed47d4b9--2023-2309.17361-network-memory-footprint-compression-through-jointly-learnable-codebooks-and-mappings.md",
-        "canonical_id": "arXiv:2309.17361",
-        "worker_completed_at": "2026-12-08T20:15:42+09:00",
-        "worker_run_key": "muse-20261208-final-ra",
-        "quality_metrics": {
-          "quality_gate_version": "2026-10-07-v1",
-          "body_chars": 4243,
-          "body_paragraphs": 26,
-          "method_chars": 1391,
-          "method_paragraphs": 5,
-          "evaluation_chars": 495,
-          "limitation_chars": 242,
-          "insufficiency_flags": [
-            "評価説明量 495 < 500"
-          ]
-        },
-        "failures": [
-          "説明不足トリガー: 評価説明量 495 < 500"
-        ],
-        "processed_at": "2026-12-08T11:47:04+00:00"
-      },
+      "status": "imported",
+      "result": null,
       "return_count": 3
     },
     "arXiv:2406.15471": {
@@ -62013,10 +61998,10 @@
     },
     "arXiv:2502.08807": {
       "order": [
-        "2026-12-08T11:27:16+00:00",
-        "2025-2502.08807-intar-inter-task-auto-reconfigurable-accelerator-design-for-high-data-volume-variation-in-dnns.json"
+        "2026-12-08T17:54:27+00:00",
+        "2025-2502.08807-intar-inter-task-auto-reconfigurable-accelerator-design-for-high-data-vo.json"
       ],
-      "status": "already_represented",
+      "status": "imported",
       "result": null,
       "return_count": 0
     },
@@ -62157,10 +62142,10 @@
     },
     "arXiv:2608.03918": {
       "order": [
-        "2026-12-07T04:01:37+00:00",
-        "2026-2608.03918-when-and-where-to-look-adaptive-visual-evidence-scheduling-for-efficient-long-video-understanding.json"
+        "2026-12-08T17:54:33+00:00",
+        "2026-2608.03918-when-and-where-to-look-adaptive-visual-evidence-scheduling-for-efficient.json"
       ],
-      "status": "already_represented",
+      "status": "imported",
       "result": null,
       "return_count": 0
     },
@@ -62238,28 +62223,28 @@
     },
     "arXiv:2612.05714": {
       "order": [
-        "2026-12-08T11:42:18+00:00",
-        "2026-2612.05714-optimizing-llm-inference-on-heterogeneous-edge-socs-with-operator-level-controls.json"
+        "2026-12-08T17:54:53+00:00",
+        "2026-2612.05714-optimizing-llm-inference-on-heterogeneous-edge-socs-with-operator-level.json"
       ],
-      "status": "already_represented",
+      "status": "imported",
       "result": null,
       "return_count": 0
     },
     "arXiv:2612.05716": {
       "order": [
-        "2026-12-07T04:02:21+00:00",
-        "2026-2612.05716-siblingattention-efficient-prefill-decode-attention-parallelism-via-tensor-vector-specialization.json"
+        "2026-12-08T17:54:56+00:00",
+        "2026-2612.05716-siblingattention-efficient-prefill-decode-attention-parallelism-via-tens.json"
       ],
-      "status": "already_represented",
+      "status": "imported",
       "result": null,
       "return_count": 0
     },
     "arXiv:2612.05921": {
       "order": [
-        "2026-12-08T11:42:24+00:00",
-        "2026-2612.05921-xpool-a-zero-redundancy-near-zero-overhead-multi-tier-kv-pool-for-sparse-attention-llm-serving.json"
+        "2026-12-08T17:55:00+00:00",
+        "2026-2612.05921-xpool-a-zero-redundancy-near-zero-overhead-multi-tier-kv-pool-for-sparse.json"
       ],
-      "status": "already_represented",
+      "status": "imported",
       "result": null,
       "return_count": 0
     },
@@ -62373,10 +62358,10 @@
     },
     "arXiv:2612.01389": {
       "order": [
-        "2026-12-08T11:41:53+00:00",
-        "2026-2612.01389-less-random-more-incoherent-greedy-hadamard-alignment-for-llm-quantization.json"
+        "2026-12-08T17:54:37+00:00",
+        "2026-2612.01389-less-random-more-incoherent-greedy-hadamard-alignment-for-llm-quantizati.json"
       ],
-      "status": "already_represented",
+      "status": "imported",
       "result": null,
       "return_count": 0
     },
@@ -62400,10 +62385,10 @@
     },
     "arXiv:2612.04869": {
       "order": [
-        "2026-12-08T11:42:05+00:00",
-        "2026-2612.04869-the-budget-decides-the-drafter-cross-entropy-rates-for-speculative-decoding.json"
+        "2026-12-08T17:54:40+00:00",
+        "2026-2612.04869-the-budget-decides-the-drafter-cross-entropy-rates-for-speculative-decod.json"
       ],
-      "status": "already_represented",
+      "status": "imported",
       "result": null,
       "return_count": 0
     },
@@ -62418,19 +62403,19 @@
     },
     "arXiv:2612.05370": {
       "order": [
-        "2026-12-08T11:42:11+00:00",
-        "2026-2612.05370-layer-first-prefix-kv-cache-loading-for-low-latency-inference-on-huawei-cloudmatrix.json"
+        "2026-12-08T17:54:47+00:00",
+        "2026-2612.05370-layer-first-prefix-kv-cache-loading-for-low-latency-inference-on-huawei.json"
       ],
-      "status": "already_represented",
+      "status": "imported",
       "result": null,
       "return_count": 0
     },
     "arXiv:2612.05572": {
       "order": [
-        "2026-12-07T04:20:05+00:00",
-        "2026-2612.05572-loon-efficient-self-speculative-decoding-for-looped-language-models-on-mobile-npus.json"
+        "2026-12-08T17:54:50+00:00",
+        "2026-2612.05572-loon-efficient-self-speculative-decoding-for-looped-language-models-on-m.json"
       ],
-      "status": "already_represented",
+      "status": "imported",
       "result": null,
       "return_count": 0
     },
@@ -64344,10 +64329,10 @@
     },
     "arXiv:2612.07603": {
       "order": [
-        "2026-12-08T11:46:50+00:00",
-        "2026-2612.07603-run-exact-rest-compressed-slot-efficient-recurrent-state-caching-for-hybrid-llm.json"
+        "2026-12-08T17:55:13+00:00",
+        "2026-2612.07603-run-exact-rest-compressed-slot-efficient-recurrent-state-caching-for-hyb.json"
       ],
-      "status": "already_represented",
+      "status": "imported",
       "result": null,
       "return_count": 0
     },
@@ -64373,6 +64358,15 @@
       "order": [
         "2026-12-08T11:46:58+00:00",
         "2026-2612.07902-cent-cost-efficient-token-serving-at-scale.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.09566": {
+      "order": [
+        "2026-12-08T17:55:16+00:00",
+        "2026-2612.09566-eaar-reliability-controlled-verification-for-visual-autoregressive-specu.json"
       ],
       "status": "imported",
       "result": null,
@@ -80807,6 +80801,42 @@
     "arxiv:2612.07902": [
       "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.07902-cent-cost-efficient-token-serving-at-scale.md",
       "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.07902-cent-cost-efficient-token-serving-at-scale.md"
+    ],
+    "arxiv:2309.17361": [
+      "papers/inference/16-weight-quantization-compression/2023-2309.17361-network-memory-footprint-compression-through-jointly-learnable-codebooks.md"
+    ],
+    "arxiv:2502.08807": [
+      "papers/inference/99-other-inference-systems/2025-2502.08807-intar-inter-task-auto-reconfigurable-accelerator-design-for-high-data-vo.md"
+    ],
+    "arxiv:2608.03918": [
+      "papers/inference/04-conditional-computation/2026-2608.03918-when-and-where-to-look-adaptive-visual-evidence-scheduling-for-efficient.md"
+    ],
+    "arxiv:2612.01389": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2612.01389-less-random-more-incoherent-greedy-hadamard-alignment-for-llm-quantizati.md"
+    ],
+    "arxiv:2612.04869": [
+      "papers/inference/05-speculative-decoding-moe/2026-2612.04869-the-budget-decides-the-drafter-cross-entropy-rates-for-speculative-decod.md"
+    ],
+    "arxiv:2612.05370": [
+      "papers/inference/10-kv-cache-offload-recomputation/2026-2612.05370-layer-first-prefix-kv-cache-loading-for-low-latency-inference-on-huawei-.md"
+    ],
+    "arxiv:2612.05572": [
+      "papers/inference/08-edge-on-device-llm-systems/2026-2612.05572-loon-efficient-self-speculative-decoding-for-looped-language-models-on-m.md"
+    ],
+    "arxiv:2612.05714": [
+      "papers/inference/08-edge-on-device-llm-systems/2026-2612.05714-optimizing-llm-inference-on-heterogeneous-edge-socs-with-operator-level-.md"
+    ],
+    "arxiv:2612.05716": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2612.05716-siblingattention-efficient-prefill-decode-attention-parallelism-via-tens.md"
+    ],
+    "arxiv:2612.05921": [
+      "papers/inference/10-kv-cache-offload-recomputation/2026-2612.05921-xpool-a-zero-redundancy-near-zero-overhead-multi-tier-kv-pool-for-sparse.md"
+    ],
+    "arxiv:2612.07603": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.07603-run-exact-rest-compressed-slot-efficient-recurrent-state-caching-for-hyb.md"
+    ],
+    "arxiv:2612.09566": [
+      "papers/inference/05-speculative-decoding-moe/2026-2612.09566-eaar-reliability-controlled-verification-for-visual-autoregressive-specu.md"
     ]
   }
 }

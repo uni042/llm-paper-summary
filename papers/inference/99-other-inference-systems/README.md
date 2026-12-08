@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（1054本）
+## 自動生成の論文一覧（1056本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -40,13 +40,13 @@
   実装：✓ ・ リポジトリ内被引用：7  
   視覚・言語・行動モデル（vision-language-action モデル; VLA）は、画像と自然言語の指示を統合し、ロボットの連続した操作を生成する。
 
+- **2026-09 · [STEPQuant: When and Where Errors Matter in Delta-Rule Recurrent State Quantization](2026-2609.38169-stepquant-when-and-where-errors-matter-in-delta-rule-recurrent-state-qua.md)**  
+  実装：[✓](https://github.com/Dreamer-Toby/STEPQuant) ・ リポジトリ内被引用：6  
+  Gated DeltaNetやKimi Delta 注意機構の状態は通常FP32で保持され、要求ごとに持続するため、重みを4ビットへ圧縮した後は状態プールの容量がサービングの律速となり得る。
+
 - **2026-02 · [Is Retraining-Free Enough? The Necessity of Router Calibration for Efficient MoE Compression](2026-2603.02217-is-retraining-free-enough-the-necessity-of-router-calibration-for-effici.md)**  
   実装：✓ ・ リポジトリ内被引用：6  
   しかし推論時に呼ばれない専門家も含めて大量の重みを保持する必要があり、GPUメモリの制約が厳しい。専門家を削除、低ランク編集、統合する方式はこの常駐重みを減らせるが、圧縮後の性能が元モデルより大きく落ちることがある。
-
-- **2026-09 · [STEPQuant: When and Where Errors Matter in Delta-Rule Recurrent State Quantization](2026-2609.38169-stepquant-when-and-where-errors-matter-in-delta-rule-recurrent-state-qua.md)**  
-  実装：[✓](https://github.com/Dreamer-Toby/STEPQuant) ・ リポジトリ内被引用：5  
-  Gated DeltaNetやKimi Delta 注意機構の状態は通常FP32で保持され、要求ごとに持続するため、重みを4ビットへ圧縮した後は状態プールの容量がサービングの律速となり得る。
 
 - **2026-07 · [LightRot: A Light-Weighted Rotation Scheme and Architecture for Accurate Low-Bit Large Language Model Inference](2026-2607.27704-lightrot-a-light-weighted-rotation-scheme-and-architecture-for-accurate-.md)**  
   実装：✓ ・ リポジトリ内被引用：4  
@@ -569,6 +569,10 @@
 - **2026-12 · [MLP Cache: A Post-Hoc Memory-Compute Trade-off for Transformer Inference](2026-2612.02874-mlp-cache-a-post-hoc-memory-compute-trade-off-for-transformer-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   凍結したMLPの繰り返し現れる入力領域を小さな局所予測器として事後に保存する近似キャッシュを提案し、グラフスペクトル座標による領域階層と木の動的計画法による予算配分で、Qwen3.5-9BのMLP呼び出しの24から28パーセントを置換してバッチ1デコードで最大1.38倍を実測し、利得が成り立つ条件をヒット率と固定費の損益規則として定量化した。
+
+- **2026-12 · [CED-Loop: Depth Looping for Memory-Bound Decoder Inference](2026-2612.07005-ced-loop-depth-looping-for-memory-bound-decoder-inference.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  因果エンコーダ・デコーダ（CED）のデコーダ層を物理ブロックのインプレース反復（r回）へ統合して重みと待機メモリを削減しつつ、境界での単一グローバルKV射影共有と反復別正規化・ループ埋め込みによりKV容量増を防いで帯域律速デコードを改善するモデル構造。
 
 - **2026-12 · [Adaptive Token Selection via Dynamic Routing Tree for Video Large Language Models](2026-2612.01154-adaptive-token-selection-via-dynamic-routing-tree-for-video-large-langua.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -3347,6 +3351,10 @@
 - **2025-02 · [Online Pseudo-average Shifting Attention (PASA) for Robust Low-precision LLM Inference: Algorithms and Numerical Analysis](2025-2503.01873-online-pseudo-average-shifting-attention-pasa-for-robust-low-precision-l.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   キーの擬似平均を行列積で引くオンライン処理と最大値の補正で、フラッシュアテンション全体を半精度化しても桁あふれしないようにする数値安定化手法。実モデルで注意スコアの値域を半精度の範囲へ戻した。
+
+- **2025-02 · [InTAR: Inter-Task Auto-Reconfigurable Accelerator Design for High Data Volume Variation in DNNs](2025-2502.08807-intar-inter-task-auto-reconfigurable-accelerator-design-for-high-data-vo.md)**  
+  実装：[✓](https://github.com/OswaldHe/InTAR) ・ リポジトリ内被引用：0  
+  タスク間でデータ量が大きく変動するDNNに対し、設計時決定の静的スケジュールで逐次・パイプライン・並列モードを10〜20ナノ秒で自動切替するHLS対応FPGAアクセラレータ設計パラダイム。
 
 - **2025-02 · [HASSLE-free: A unified Framework for Sparse plus Low-Rank Matrix Decomposition for LLMs](2025-2502.00899-hassle-free-a-unified-framework-for-sparse-plus-low-rank-matrix-decompos.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

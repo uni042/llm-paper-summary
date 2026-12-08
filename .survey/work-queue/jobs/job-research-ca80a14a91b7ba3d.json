@@ -35,10 +35,15 @@
   "selection_reason": "SiblingAttentionはハイブリッドバッチ実行時に同一SM内でワープロープをTensor Core向けプリフィルとCUDA Core向けデコードへ特化させ、資源競合を解消する永続CTA注意カーネル研究のため採択。",
   "semantic_scholar_id": "794913c4f448b962fde1bfe2036f3645624a122d",
   "source_url": "https://arxiv.org/abs/2612.05716",
-  "status": "ready",
+  "status": "superseded",
   "title": "SiblingAttention: Efficient Prefill-Decode Attention Parallelism via Tensor-Vector Specialization",
   "type": "research",
   "venue": null,
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-08T17:58:13+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/09-kernel-runtime-compilation/2026-2612.05716-siblingattention-efficient-prefill-decode-attention-parallelism-via-tens.md",
+  "represented_canonical_id": "arXiv:2612.05716",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

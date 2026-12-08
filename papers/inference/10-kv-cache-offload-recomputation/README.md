@@ -21,7 +21,7 @@ weightやexpert全般を含む汎用memory hierarchyは `Offload / Hierarchical 
 実行場所やmemory tierは異なるが、共通して**KVをlocal GPU HBMだけへ固定すると容量や転送帯域が限界になる問題を避ける、またはその限界を定量化する**研究として扱う。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（139本）
+## 自動生成の論文一覧（141本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/10-kv-cache-offload-recomputation/)
 
@@ -43,7 +43,7 @@ weightやexpert全般を含む汎用memory hierarchyは `Offload / Hierarchical 
   長い入力文脈や過去の会話を再利用する大規模言語モデル（LLM）の配信では、過去の入力を処理した際の鍵・値キャッシュ（KVキャッシュ）を保存しておけば、同じ接頭辞を再計算せずに済む。提案するのは、KVブロックに対応するGPU向けオブジェクト、GPUから非同期で要求を発行・完了確認する待ち行列、推論カーネルの実行余裕に応じて読み書きを配置する制御の三つである。
 
 - **2026-08 · [HiSparse: Scaling Sparse-Attention Decoding with Hierarchical KV Cache Management](2026-2608.07009-hisparse-hierarchical-kv-sparse-attention.md)**  
-  実装：[✓](https://github.com/sgl-project/sglang) ・ リポジトリ内被引用：14  
+  実装：[✓](https://github.com/sgl-project/sglang) ・ リポジトリ内被引用：15  
   疎注意が実際に読むtop-k KVだけを固定サイズHBMキャッシュへ置き、全履歴はホストDRAMに保持してLRU・融合CUDA取得・共有選択の正確な先読みで補うことで、出力を変えず長文デコードのHBM容量壁を外す方式。
 
 - **2026-07 · [Learning Agent Execution for KV-Cache Management in Agentic Serving](2026-2608.14624-cachescout.md)**  
@@ -296,6 +296,14 @@ weightやexpert全般を含む汎用memory hierarchyは `Offload / Hierarchical 
 
 ### 直近12か月・未被引用（2026-01〜2026-12）
 
+- **2026-12 · [XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving](2026-2612.05921-xpool-a-zero-redundancy-near-zero-overhead-multi-tier-kv-pool-for-sparse.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  GPU HBMとホストDRAM間の重複保持を廃したゼロ冗長KVプール（容量C+G）と、CUDAグラフ内バケット追い出し・MoE計算窓での交換重畳・一時停止ゲート付きPCIe制御により、疎注意LLMのPD分離推論で高バッチと低オーバーヘッドを両立する基盤。
+
+- **2026-12 · [Layer-first Prefix KV Cache Loading for Low-latency Inference on Huawei CloudMatrix](2026-2612.05370-layer-first-prefix-kv-cache-loading-for-low-latency-inference-on-huawei-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  Huawei CloudMatrixのUnifiedBus上で、一括SDMA転送を層優先スケジュール＋AIVコアのロード／ストア融合転送へ置き換え、第0層到着即計算と後続層の計算重畳によりウォームスタートTTFTを11.4%短縮する手法。
+
 - **2026-10 · [uGDS: A User-Space Development Kit for High-Performance GPU Direct Storage](2026-2610.30868-ugds-a-user-space-development-kit-for-high-performance-gpu-direct-storag.md)**  
   実装：[✓](https://github.com/ScaleX-IO/uGDS) ・ リポジトリ内被引用：0  
   NVMeの制御経路全体をユーザ空間へ移し、同期・バッチ・ストリーム順序の3種の入出力を特権設定だけのカーネル補助で支えるGPUダイレクトストレージ基盤。小さい入出力の遅延とバッチ帯域、LMCacheでの先頭トークン時間を大きく改善する。
@@ -363,7 +371,7 @@ weightやexpert全般を含む汎用memory hierarchyは `Offload / Hierarchical 
 ### 2年前（2025-01〜2025-12）
 
 - **2025-10 · [LMCache: An Efficient KV Cache Layer for Enterprise-Scale LLM Inference](2025-2510.09665-lmcache.md)**  
-  実装：[✓](https://github.com/LMCache/LMCache) ・ リポジトリ内被引用：198  
+  実装：[✓](https://github.com/LMCache/LMCache) ・ リポジトリ内被引用：199  
   LMCacheはKVを独立オブジェクトとしてページ集約し、複数要求・推論エンジン・保存階層間で検索／転送し、接頭辞再計算とGPU・I/O待ちを減らす基盤。
 
 - **2025-02 · [KVLink: Accelerating Large Language Models via Efficient KV Cache Reuse](2025-2502.16002-kvlink.md)**  

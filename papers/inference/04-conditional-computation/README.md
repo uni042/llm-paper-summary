@@ -5,7 +5,7 @@
 MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり、この系統では主にTransformer本体の実行深度や処理対象tokenを動的に変える。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（276本）
+## 自動生成の論文一覧（278本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/04-conditional-computation/)
 
@@ -392,6 +392,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
   実装：✓ ・ リポジトリ内被引用：0  
   VIP-Routerは画像と質問ごとにFastV、VisionZip、PruMerge+、DART、無圧縮Fullから最適なvisual-トークン 枝刈り方針を選ぶ軽量ルータ。枝刈り-sensitiveなVTC-Bench Group Aでは5保持率平均accuracy 40.35%→51.19%、utility 30.88→37.68。
 
+- **2026-08 · [When and Where to Look: Adaptive Visual Evidence Scheduling for Efficient Long Video Understanding](2026-2608.03918-when-and-where-to-look-adaptive-visual-evidence-scheduling-for-efficient.md)**  
+  実装：[✓](https://github.com/AK-DREAM/EcoFrame) ・ リポジトリ内被引用：0  
+  VLM自身の出力エントロピーでフレーム予算の早期終了・拡大を判定し、RoPE前深層アテンションの時間セル伝播で追加候補探索先を誘導することで、エージェント反復なしに長尺動画推論を適応化する学習不要スケジューラ。
+
 - **2026-08 · [HAP: Head-Adaptive Visual Token Pruning via Cross-Modal Alignment](2026-2608.23921-hap-head-adaptive-visual-token-pruning-via-cross-modal-alignment.md)**  
   実装：[✓](https://github.com/baokou-fw2/HAP) ・ リポジトリ内被引用：0  
   視覚トークン枝刈りで全ヘッド一様平均が抱える雑音混入を、ヘッドごとのプロンプト整合度PAQで重み付けする二段集約へ置き換え、LLaVA-1.5-7Bでトークン5.6パーセント保持でも相対性能99.1パーセントと2.82倍の高速化を両立させる学習不要の枝刈り。
@@ -599,6 +603,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
 - **2026-02 · [PETS: A Principled Framework Towards Optimal Trajectory Allocation for Efficient Test-Time Self-Consistency](2026-2602.16745-pets-a-principled-framework-towards-optimal-trajectory-allocation-for-ef.md)**  
   実装：[✓](https://github.com/ZDCSlab/PETS) ・ リポジトリ内被引用：0  
   無限予算多数決との一致率を最大化する軌跡配分最適化フレームワーク PETS を提案し、クラウドソーシング帰着型のオフラインOKG配分と4サンプル事前判定によるオンライン一括配分により、GPQAで完全自己一貫性に要する軌跡数を最大75%（オフライン）・55%（オンライン）削減した。
+
+- **2026-02 · [EventFlash: Towards Efficient MLLMs for Event-Based Vision](2026-2602.03230-eventflash-towards-efficient-mllms-for-event-based-vision.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  イベントカメラの時空間疎性に着目し、非同期スパイク強度・意味類似度・密度重みによる適応的時間窓統合と、画素密度変調付きトークン削減を組み合わせることで、最大1,000ビン処理と12.4倍の推論高速化を実現するMLLM。
 
 - **2026-02 · [DySL-VLA: Efficient Vision-Language-Action Model Inference via Dynamic-Static Layer-Skipping for Robot Manipulation](2026-2602.22896-dysl-vla-efficient-vision-language-action-model-inference-via-dynamic-st.md)**  
   実装：[✓](https://github.com/PKU-SEC-Lab/DYSL_VLA) ・ リポジトリ内被引用：0  

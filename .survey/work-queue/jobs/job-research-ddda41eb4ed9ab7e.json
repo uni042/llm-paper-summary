@@ -35,10 +35,15 @@
   "selection_reason": "要旨を確認した結果、本論文はLLM量子化のHadamard前処理について、ランダム符号反転の代わりに較正データから貪欲に整列させるGHAを提案し、特にKVキャッシュ量子化で量子化後の品質改善と推論時の小さな追加計算を示しており、LLM量子化手法へ直接貢献するためacceptとした。",
   "semantic_scholar_id": "9608d455ceb73e9a6d0de04a8fc4f09c41a3903c",
   "source_url": "https://arxiv.org/abs/2612.01389",
-  "status": "ready",
+  "status": "superseded",
   "title": "Less Random, More Incoherent: Greedy Hadamard Alignment for LLM Quantization",
   "type": "research",
   "venue": "Volume 1",
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-08T17:58:13+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/07-kv-cache-optimization-compression/2026-2612.01389-less-random-more-incoherent-greedy-hadamard-alignment-for-llm-quantizati.md",
+  "represented_canonical_id": "arXiv:2612.01389",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

@@ -35,10 +35,15 @@
   "selection_reason": "XPoolはPD分離型Sparse Attention推論向けにGPU HBM重複を排したGPU-as-Capacity型の多階層KVプールを提案し、Token-Level KV ManagerとPCIe Managerの協調でHBM容量拡張をスループットへ直結させる研究のため採択。",
   "semantic_scholar_id": "7e200048e469f6f2dd6c05bbf771378aaae5daf2",
   "source_url": "https://arxiv.org/abs/2612.05921",
-  "status": "ready",
+  "status": "superseded",
   "title": "XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving",
   "type": "research",
   "venue": null,
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-08T17:58:13+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/10-kv-cache-offload-recomputation/2026-2612.05921-xpool-a-zero-redundancy-near-zero-overhead-multi-tier-kv-pool-for-sparse.md",
+  "represented_canonical_id": "arXiv:2612.05921",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

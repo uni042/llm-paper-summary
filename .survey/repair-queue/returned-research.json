@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact_type": "returned_research_queue",
-  "generated_at": "2026-12-08T11:49:00+00:00",
+  "generated_at": "2026-12-08T17:58:15+00:00",
   "policy": {
     "priority": "before normal Research/Discovery work",
     "assignment": "sha256(canonical_id)[0] mod 3",
@@ -12,7 +12,7 @@
     ],
     "completion": "removed after a later imported/already_represented receipt, or an earlier imported receipt verified against a published paper of the same canonical_id"
   },
-  "count": 13,
+  "count": 12,
   "entries": [
     {
       "canonical_id": "DOI:10.1145/3725338",
@@ -318,36 +318,9 @@
       "worker_run_key": "muse-final-20261124-b14w2"
     },
     {
-      "canonical_id": "arXiv:2309.17361",
-      "title": "Network Memory Footprint Compression Through Jointly Learnable Codebooks and Mappings",
-      "source_url": "https://arxiv.org/abs/2309.17361",
-      "returned_at": "2026-12-08T11:47:04+00:00",
-      "return_count": 3,
-      "assigned_worker": "scheduled-chat-45",
-      "reason": "blocked_quality",
-      "failures": [
-        "説明不足トリガー: 評価説明量 495 < 500"
-      ],
-      "quality_metrics": {
-        "quality_gate_version": "2026-10-07-v1",
-        "body_chars": 4243,
-        "body_paragraphs": 26,
-        "method_chars": 1391,
-        "method_paragraphs": 5,
-        "evaluation_chars": 495,
-        "limitation_chars": 242,
-        "insufficiency_flags": [
-          "評価説明量 495 < 500"
-        ]
-      },
-      "blocked_path": ".survey/import-inbox/blocked/research/retry-research-4f77ed47d4b9--2023-2309.17361-network-memory-footprint-compression-through-jointly-learnable-codebooks-and-mappings.md",
-      "import_result_path": ".survey/import-inbox/results/research/retry-research-4f77ed47d4b9--2023-2309.17361-network-memory-footprint-compression-through-jointly-learnable-codebooks-and-mappings.json",
-      "worker_run_key": "muse-20261208-final-ra"
-    },
-    {
       "canonical_id": "arXiv:2312.11488",
-      "title": "Keep Your Friends Close: Leveraging Affinity Groups to Accelerate AI Inference Workflows",
-      "source_url": "arXiv",
+      "title": null,
+      "source_url": "https://arxiv.org/abs/2312.11488",
       "returned_at": "2026-12-08T11:47:06+00:00",
       "return_count": 4,
       "assigned_worker": "scheduled-chat-00",
