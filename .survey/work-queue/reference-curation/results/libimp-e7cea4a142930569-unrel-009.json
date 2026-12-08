@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e7cea4a142930569-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2309.11856",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2309.11856",
+    "identity_tokens": [
+      "arXiv:2309.11856"
+    ],
+    "reason": "要旨を確認した結果、本論文はGNN学習の活性化マップをブロック量子化で圧縮して学習メモリを削減する研究で、対象は学習時のメモリであるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+    "first_checked_at": "2026-12-08T22:24:57+00:00",
+    "last_checked_at": "2026-12-08T22:24:57+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2021-2110.02861-8-bit-optimizers-via-block-wise-quantization.md"
+    ],
+    "title": "Activation Compression of Graph Neural Networks Using Block-Wise Quantization with Improved Variance Minimization"
+  },
+  "processed_at": "2026-12-08T22:24:57+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e7cea4a14293",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

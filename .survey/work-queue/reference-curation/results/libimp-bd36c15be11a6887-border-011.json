@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bd36c15be11a6887-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.10193",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.10193",
+    "identity_tokens": [
+      "arXiv:2611.10193"
+    ],
+    "reason": "要旨を確認した結果、本論文はプロンプト適応型の費用対効果ルーティングPISAとそのアンサンブル拡張の提案だが、ベンチマーク上でのルーティング方策の評価が中心でサービング基盤への実装貢献は薄いため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+    "first_checked_at": "2026-12-08T22:24:57+00:00",
+    "last_checked_at": "2026-12-08T22:24:57+00:00",
+    "linked_from": [
+      "papers/inference/19-inference-evaluation-benchmarking/2025-2505.16221-lightrouter-towards-efficient-llm-collaboration-with-minimal-overhead.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Ensemble Routing for Prompt-Adaptive Cost-Aware LLM Inference"
+  },
+  "processed_at": "2026-12-08T22:24:57+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bd36c15be11a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

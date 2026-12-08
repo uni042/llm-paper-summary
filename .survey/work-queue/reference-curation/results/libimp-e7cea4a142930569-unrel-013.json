@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e7cea4a142930569-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2509.09097",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2509.09097",
+    "identity_tokens": [
+      "arXiv:2509.09097"
+    ],
+    "reason": "要旨を確認した結果、本論文はオンデバイスLLMの連合ファインチューニングに差分プライバシを組み込むDP-FedLoRAの研究で、対象は学習であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+    "first_checked_at": "2026-12-08T22:24:57+00:00",
+    "last_checked_at": "2026-12-08T22:24:57+00:00",
+    "linked_from": [
+      "papers/survey/09-edge-llm/2025-2410.11845-edge-llm-review.md"
+    ],
+    "title": "DP-FedLoRA: Privacy-Enhanced Federated Fine-Tuning for On-Device Large Language Models"
+  },
+  "processed_at": "2026-12-08T22:24:57+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e7cea4a14293",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

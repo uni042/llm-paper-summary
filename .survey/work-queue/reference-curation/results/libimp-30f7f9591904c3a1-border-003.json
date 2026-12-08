@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-30f7f9591904c3a1-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.27994",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.27994",
+    "identity_tokens": [
+      "arXiv:2611.27994"
+    ],
+    "reason": "要旨を確認した結果、本論文は6Gエッジでのデバイス協調LLM推論の4形態を実機で統一評価した実証論文であり、新しい推論システムの提案ではなく既存形態の測定・分析が中心であるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+    "first_checked_at": "2026-12-08T22:24:54+00:00",
+    "last_checked_at": "2026-12-08T22:24:54+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2408.00008-scalellm-a-resource-frugal-llm-serving-framework-by-optimizing-end-to-en.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Rethinking Edge-Device Collaborative LLM Inference for 6G AI Edge: An Empirical Evaluation"
+  },
+  "processed_at": "2026-12-08T22:24:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-30f7f9591904",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

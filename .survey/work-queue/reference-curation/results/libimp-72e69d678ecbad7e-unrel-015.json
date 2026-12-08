@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-72e69d678ecbad7e-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2511.08558",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2511.08558",
+    "identity_tokens": [
+      "arXiv:2511.08558"
+    ],
+    "reason": "要旨を確認した結果、本論文はスパイキングニューラルネットの復号に超次元計算を組み合わせる手法の研究で、ニューロモルフィックな分類手法が主題であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+    "first_checked_at": "2026-12-08T22:24:55+00:00",
+    "last_checked_at": "2026-12-08T22:24:55+00:00",
+    "linked_from": [
+      "papers/inference/09-kernel-runtime-compilation/2024-d5ec11366816-pytorch-2-faster-machine-learning-through-dynamic-python-bytecode-transf.md"
+    ],
+    "title": "Hyperdimensional decoding of spiking neural networks"
+  },
+  "processed_at": "2026-12-08T22:24:55+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-72e69d678ecb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8c2455068a90a268-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2607.29079",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2607.29079",
+    "identity_tokens": [
+      "arXiv:2607.29079"
+    ],
+    "reason": "要旨を確認した結果、本論文は高速化したマルチモーダル拡散LLMの出力内容ドリフトを診断しKVキャッシュ更新間隔との速度・一致度フロンティアを測る分析研究で、新しいサービング機構の提案ではないため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+    "first_checked_at": "2026-12-08T22:24:56+00:00",
+    "last_checked_at": "2026-12-08T22:24:56+00:00",
+    "linked_from": [
+      "papers/inference/07-kv-cache-optimization-compression/2025-2505.22618-fast-dllm-kv-cache-parallel-decoding.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Faster but Different: Diagnosing and Controlling Content Drift in Accelerated Multimodal Diffusion Language Models"
+  },
+  "processed_at": "2026-12-08T22:24:56+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8c2455068a90",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

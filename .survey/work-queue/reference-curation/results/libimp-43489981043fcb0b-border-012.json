@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-43489981043fcb0b-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2507.10340",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2507.10340",
+    "identity_tokens": [
+      "arXiv:2507.10340"
+    ],
+    "reason": "要旨を確認した結果、本論文はテキストプロンプトで層・時刻ごとのビット精度を選ぶ拡散モデル量子化QLIPの提案で、対象は画像生成拡散モデルであるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+    "first_checked_at": "2026-12-08T22:24:54+00:00",
+    "last_checked_at": "2026-12-08T22:24:54+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2309.01729-softmax-bias-correction-for-quantized-generative-models.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Text Embedding Knows How to Quantize Text-Guided Diffusion Models"
+  },
+  "processed_at": "2026-12-08T22:24:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-43489981043f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

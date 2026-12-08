@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e7cea4a142930569-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2508.02240",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2508.02240",
+    "identity_tokens": [
+      "arXiv:2508.02240"
+    ],
+    "reason": "要旨を確認した結果、本論文は拡散Transformerの特徴キャッシュ予測を信頼度ゲート付きTaylor展開で行う推論高速化だが、拡散モデル固有の特徴再利用手法であり推論システム一般への貢献は限定的であるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+    "first_checked_at": "2026-12-08T22:24:57+00:00",
+    "last_checked_at": "2026-12-08T22:24:57+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Forecasting When to Forecast: Accelerating Diffusion Models with Confidence-Gated Taylor"
+  },
+  "processed_at": "2026-12-08T22:24:57+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e7cea4a14293",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e7cea4a142930569-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2508.03469",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2508.03469",
+    "identity_tokens": [
+      "arXiv:2508.03469"
+    ],
+    "reason": "要旨を確認した結果、本論文はLVLMのKVキャッシュ内のテキスト文脈を圧縮して視覚注意低下を抑えるIKODは幻覚軽減が目的のデコード手法であり、KV操作は品質改善の手段にとどまるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+    "first_checked_at": "2026-12-08T22:24:57+00:00",
+    "last_checked_at": "2026-12-08T22:24:57+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2405.05803-boosting-multimodal-large-language-models-with-visual-tokens-withdrawal-.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "IKOD: Mitigating Visual Attention Degradation in Large Vision-Language Models"
+  },
+  "processed_at": "2026-12-08T22:24:57+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e7cea4a14293",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-30f7f9591904c3a1-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1145/3630108",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1145/3630108",
+    "identity_tokens": [
+      "DOI:10.1145/3630108"
+    ],
+    "reason": "要旨を確認した結果、本論文はGPU Direct StorageでNVMe SSDからGPUへのテンソルデータ転送を高速化するFastensorはチェックポイント等の学習時I/Oを対象としており推論経路の最適化ではないため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+    "first_checked_at": "2026-12-08T22:24:54+00:00",
+    "last_checked_at": "2026-12-08T22:24:54+00:00",
+    "linked_from": [
+      "papers/training/01-training-offload-memory-systems/2021-2104.07857-zero-infinity-breaking-the-gpu-memory-wall-for-extreme-scale-deep-learning.md"
+    ],
+    "title": "Fastensor: Optimise the Tensor I/O Path from SSD to GPU for Deep Learning Training"
+  },
+  "processed_at": "2026-12-08T22:24:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-30f7f9591904",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f890eda48e8b438f-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2208.02070",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2208.02070",
+    "identity_tokens": [
+      "arXiv:2208.02070"
+    ],
+    "reason": "要旨を確認した結果、本論文は圧縮済み言語モデルのファインチューニングをLearnerモジュールで効率化する研究で、対象は下流タスクへの学習・適応であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+    "first_checked_at": "2026-12-08T22:24:58+00:00",
+    "last_checked_at": "2026-12-08T22:24:58+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2020-2002.11985-compressing-large-scale-transformer-based-models-a-case-study-on-bert.md"
+    ],
+    "title": "Efficient Fine-Tuning of Compressed Language Models with Learners"
+  },
+  "processed_at": "2026-12-08T22:24:58+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f890eda48e8b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

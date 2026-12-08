@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-48b9c2e684aa310c-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1007/s10791-026-10449-7",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1007/s10791-026-10449-7",
+    "identity_tokens": [
+      "DOI:10.1007/s10791-026-10449-7"
+    ],
+    "reason": "要旨を確認した結果、本論文はマルチモーダルLLM展開のトークン化経済を価格体系から分析する費用研究であり、技術的な推論システムの提案は含まれないため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+    "first_checked_at": "2026-12-08T22:24:55+00:00",
+    "last_checked_at": "2026-12-08T22:24:55+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Cost efficient multimodal LLM deployment integrating tokenization economics MLOps and FinOps environments"
+  },
+  "processed_at": "2026-12-08T22:24:55+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-48b9c2e684aa",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

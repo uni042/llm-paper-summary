@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8c2455068a90a268-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.26636",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.26636",
+    "identity_tokens": [
+      "arXiv:2605.26636"
+    ],
+    "reason": "要旨を確認した結果、本論文は事前学習済みViTの全注意ブロックを線形・窓注意へ置換探索して効率的なモデル族JetViTを得る手法で、サービング機構ではなくモデルアーキテクチャ側の変換であるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+    "first_checked_at": "2026-12-08T22:24:56+00:00",
+    "last_checked_at": "2026-12-08T22:24:56+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2019-1901.10430-pay-less-attention-with-lightweight-and-dynamic-convolutions.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "JetViT: Efficient High-Resolution Vision Transformer with Post-Training Attention Search"
+  },
+  "processed_at": "2026-12-08T22:24:56+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8c2455068a90",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

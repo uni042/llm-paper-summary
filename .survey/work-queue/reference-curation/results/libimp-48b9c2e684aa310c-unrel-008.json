@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-48b9c2e684aa310c-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.07047",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.07047",
+    "identity_tokens": [
+      "arXiv:2610.07047"
+    ],
+    "reason": "要旨を確認した結果、本論文は音声分離のための疎な専門家ルーティング付き分離モデルSEALの研究で、音響信号処理のモデルが主題であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+    "first_checked_at": "2026-12-08T22:24:55+00:00",
+    "last_checked_at": "2026-12-08T22:24:55+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2022-2202.08906-st-moe-designing-stable-and-transferable-sparse-expert-models.md"
+    ],
+    "title": "SEAL: Mixture-Closed Additive Reconstruction and Refinement-Aware Expert Routing for Efficient Speech Separation"
+  },
+  "processed_at": "2026-12-08T22:24:55+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-48b9c2e684aa",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

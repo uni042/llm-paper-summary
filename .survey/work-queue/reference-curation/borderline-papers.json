@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-08T22:22:51+00:00",
-  "record_count": 13446,
+  "updated_at": "2026-12-08T22:24:58+00:00",
+  "record_count": 13524,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -217832,6 +217832,1177 @@
       ],
       "borderline_recheck_count": 0,
       "title": "PITA: Preference-Guided Inference-Time Alignment for LLM Post-Training"
+    },
+    "arXiv:2611.22757": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.22757",
+      "identity_tokens": [
+        "arXiv:2611.22757"
+      ],
+      "reason": "要旨を確認した結果、本論文はループ型拡散Transformerの共有ブロックを再帰的重要度でプルーニングするLoopPruneは特定アーキテクチャのモデル圧縮手法であり推論機構の提案ではないため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:53+00:00",
+      "last_checked_at": "2026-12-08T22:24:53+00:00",
+      "linked_from": [
+        "papers/inference/06-moe-quantization-compression/2025-c628deb0da62-discovering-important-experts-for-mixture-of-experts-models-pruning-thro.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LoopPrune: Recurrent Pruning for Looped Diffusion Transformers"
+    },
+    "arXiv:2611.27994": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.27994",
+      "identity_tokens": [
+        "arXiv:2611.27994"
+      ],
+      "reason": "要旨を確認した結果、本論文は6Gエッジでのデバイス協調LLM推論の4形態を実機で統一評価した実証論文であり、新しい推論システムの提案ではなく既存形態の測定・分析が中心であるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:54+00:00",
+      "last_checked_at": "2026-12-08T22:24:54+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2408.00008-scalellm-a-resource-frugal-llm-serving-framework-by-optimizing-end-to-en.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Rethinking Edge-Device Collaborative LLM Inference for 6G AI Edge: An Empirical Evaluation"
+    },
+    "arXiv:2508.06160": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2508.06160",
+      "identity_tokens": [
+        "arXiv:2508.06160"
+      ],
+      "reason": "要旨を確認した結果、本論文は拡散モデルの展開で denoising ステップ削減とステップ単価削減のどちらが計算最適かを検討し特徴再利用で高速化するPostDiffの提案で、拡散モデル固有の展開検討にとどまるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:54+00:00",
+      "last_checked_at": "2026-12-08T22:24:54+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Fewer Denoising Steps or Cheaper Per-Step Inference: Towards Compute-Optimal Diffusion Model Deployment"
+    },
+    "arXiv:2208.14046": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2208.14046",
+      "identity_tokens": [
+        "arXiv:2208.14046"
+      ],
+      "reason": "要旨を確認した結果、本論文はGPUクラスタ上でハイパーパラメータ探索からアンサンブル推論までを行うAutoMLワークフローの研究で、推論速度はアンサンブル選択の一目的にすぎず学習側の自動化が中心であるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:54+00:00",
+      "last_checked_at": "2026-12-08T22:24:54+00:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2017-1712.05889-ray-a-distributed-framework-for-emerging-ai-applications.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Deep Neural Networks ensemble workflow from hyperparameter search to inference leveraging GPU clusters"
+    },
+    "arXiv:2311.16133": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2311.16133",
+      "identity_tokens": [
+        "arXiv:2311.16133"
+      ],
+      "reason": "要旨を確認した結果、本論文は拡散モデルをCPU推論向けに量子化配慮学習と蒸留で量子化する手法で、特定モデル種の量子化適用事例であり汎用の推論機構ではないため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:54+00:00",
+      "last_checked_at": "2026-12-08T22:24:54+00:00",
+      "linked_from": [
+        "papers/inference/16-weight-quantization-compression/2022-2210.17323-gptq.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Effective Quantization for Diffusion Models on CPUs"
+    },
+    "arXiv:2401.09596": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2401.09596",
+      "identity_tokens": [
+        "arXiv:2401.09596"
+      ],
+      "reason": "要旨を確認した結果、本論文は線形加算注意を持つTransformerブロックでGANを効率化するLadaGANは生成モデルアーキテクチャ自体の設計であり、推論システムへの貢献はアーキテクチャ効率にとどまるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:54+00:00",
+      "last_checked_at": "2026-12-08T22:24:54+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2102.03902-nystr-mformer-a-nystr-m-based-algorithm-for-approximating-self-attention.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Efficient generative adversarial networks using linear additive-attention Transformers"
+    },
+    "DOI:10.1109/iccad66269.2025.11240783": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iccad66269.2025.11240783",
+      "identity_tokens": [
+        "DOI:10.1109/iccad66269.2025.11240783"
+      ],
+      "reason": "要旨を確認した結果、本論文は敵対的パッチ防御のためのトークンプルーニング機構STEMとその専用アクセラレータの提案で、主眼はViTの頑健性であり推論コスト削減は防御機構の副次効果であるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:54+00:00",
+      "last_checked_at": "2026-12-08T22:24:54+00:00",
+      "linked_from": [
+        "papers/inference/13-sparse-attention/2020-2012.09852-spatten-efficient-sparse-attention-architecture-with-cascade-token-and-head-pruning.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Secure Token Pruning Mechanism and Accelerator for Vision Transformer"
+    },
+    "DOI:10.1109/icsa-c65153.2025.00075": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icsa-c65153.2025.00075",
+      "identity_tokens": [
+        "DOI:10.1109/icsa-c65153.2025.00075"
+      ],
+      "reason": "要旨を確認した結果、本論文はLLMをガードレール検出器としてサービングアーキテクチャへ組み込む経験報告であり、性能やアクセス制御の設計トレードオフの記述が中心で新規の推論機構は薄いため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:54+00:00",
+      "last_checked_at": "2026-12-08T22:24:54+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Serving LLMs as Detectors in Workflows with Guardrails"
+    },
+    "DOI:10.1109/ijcnn60899.2024.10650879": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ijcnn60899.2024.10650879",
+      "identity_tokens": [
+        "DOI:10.1109/ijcnn60899.2024.10650879"
+      ],
+      "reason": "要旨を確認した結果、本論文は重み情報の同期変化に基づく訓練前プルーニング手法の提案で、汎用ニューラルネットのモデル圧縮手法であり特定の推論システムへの適用は示されていないため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:54+00:00",
+      "last_checked_at": "2026-12-08T22:24:54+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2403.12688-seven-pruning-transformer-model-by-reserving-sentinels.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Pruning neural networks by synchronously changing weight information"
+    },
+    "DOI:10.1117/12.3014158": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1117/12.3014158",
+      "identity_tokens": [
+        "DOI:10.1117/12.3014158"
+      ],
+      "reason": "要旨を確認した結果、本論文は多段階知識蒸留を併用したViTの低ビット量子化手法で、特定モデル種の量子化適用であり推論システム一般への貢献は限定的であるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:54+00:00",
+      "last_checked_at": "2026-12-08T22:24:54+00:00",
+      "linked_from": [
+        "papers/inference/08-edge-on-device-llm-systems/2022-2203.11086-overcoming-oscillations-in-quantization-aware-training.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Vision transformer quantization with multi-step knowledge distillation"
+    },
+    "arXiv:2409.13999": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2409.13999",
+      "identity_tokens": [
+        "arXiv:2409.13999"
+      ],
+      "reason": "要旨を確認した結果、本論文は事前学習ViTへ複数出口を組み込む適応手法METは推論効率を狙うが、転移学習の適応方法としての側面が主で推論機構の新規性は出口付き微調整にとどまるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:54+00:00",
+      "last_checked_at": "2026-12-08T22:24:54+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2407.06204-a-survey-on-mixture-of-experts-in-large-language-models.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Multiple-Exit Tuning: Towards Inference-Efficient Adaptation for Vision Transformer"
+    },
+    "arXiv:2507.10340": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2507.10340",
+      "identity_tokens": [
+        "arXiv:2507.10340"
+      ],
+      "reason": "要旨を確認した結果、本論文はテキストプロンプトで層・時刻ごとのビット精度を選ぶ拡散モデル量子化QLIPの提案で、対象は画像生成拡散モデルであるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:54+00:00",
+      "last_checked_at": "2026-12-08T22:24:54+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2309.01729-softmax-bias-correction-for-quantized-generative-models.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Text Embedding Knows How to Quantize Text-Guided Diffusion Models"
+    },
+    "DOI:10.52202/085713-4937": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.52202/085713-4937",
+      "identity_tokens": [
+        "DOI:10.52202/085713-4937"
+      ],
+      "reason": "要旨を確認した結果、本論文は仮想試着モデルの評価器として学習したVLLMと推論時スケーリングへの応用だが、ファッション生成応用が主体で推論機構の貢献は応用内にとどまるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:54+00:00",
+      "last_checked_at": "2026-12-08T22:24:54+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "VTON-VLLM: Aligning Virtual Try-On Models with Human Preferences"
+    },
+    "DOI:10.18653/v1/2025.emnlp-industry.4": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2025.emnlp-industry.4",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2025.emnlp-industry.4"
+      ],
+      "reason": "要旨を確認した結果、本論文は動画コンテンツ発見という応用システムVENUSでVLLM推論を拡張しているが、主題はコンテンツ審査応用のシステム構築であり推論機構の新規性は薄いため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:54+00:00",
+      "last_checked_at": "2026-12-08T22:24:54+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2112.06905-glam-efficient-scaling-of-language-models-with-mixture-of-experts.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "VENUS: A VLLM-driven Video Content Discovery System for Real Application Scenarios"
+    },
+    "arXiv:2607.26316": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.26316",
+      "identity_tokens": [
+        "arXiv:2607.26316"
+      ],
+      "reason": "要旨を確認した結果、本論文はMoE推論のルートブロック整列が量子化行列積の数値軌跡を決めることを単一フィクスチャで示した機構研究であり、診断的分析にとどまり改善手法の提案ではないため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/inference/01-offload-hierarchical-memory/2026-2606.21868-wisp-working-set-moe-serving-low-resource-hardware.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Route-Block Membership Selects Packed-AWQ Arithmetic: A Controlled Single-Fixture Mechanism Study"
+    },
+    "arXiv:2608.01437": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.01437",
+      "identity_tokens": [
+        "arXiv:2608.01437"
+      ],
+      "reason": "要旨を確認した結果、本論文はマルチモーダル継続指示チューニングにおける専門家ルーティングの飽和をベンチマークで示した分析研究で、推論機構の提案ではないため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Beyond Routing Saturation: A Long-Horizon Class-Incremental Perspective on Expert Routing in Multimodal Continual Instruction Tuning"
+    },
+    "arXiv:2505.02502": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.02502",
+      "identity_tokens": [
+        "arXiv:2505.02502"
+      ],
+      "reason": "要旨を確認した結果、本論文は公開LLM展開をインターネット規模で測定した実証研究であり、サービングの暴露状況と脆弱性の調査が中心で推論機構の提案ではないため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2407.12391-llm-inference-serving-survey-of-recent-advances-and-opportunities.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Unveiling the Landscape of LLM Deployment in the Wild: An Empirical Study"
+    },
+    "DOI:10.1007/s10791-026-10449-7": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1007/s10791-026-10449-7",
+      "identity_tokens": [
+        "DOI:10.1007/s10791-026-10449-7"
+      ],
+      "reason": "要旨を確認した結果、本論文はマルチモーダルLLM展開のトークン化経済を価格体系から分析する費用研究であり、技術的な推論システムの提案は含まれないため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Cost efficient multimodal LLM deployment integrating tokenization economics MLOps and FinOps environments"
+    },
+    "DOI:10.1109/i-pact65952.2025.11307857": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/i-pact65952.2025.11307857",
+      "identity_tokens": [
+        "DOI:10.1109/i-pact65952.2025.11307857"
+      ],
+      "reason": "要旨を確認した結果、本論文は軽量LLMを消費者向けハードウェアで動かすための量子化・プルーニング・蒸留の適用研究だが、学術メタデータ向け微調整の事例研究であり推論機構の新規性は薄いため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2004.11886-lite-transformer-with-long-short-range-attention.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Fine-Tuning and Optimizing Lightweight LLMs for Domain-Specific Use Cases"
+    },
+    "DOI:10.1117/12.3089395": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1117/12.3089395",
+      "identity_tokens": [
+        "DOI:10.1117/12.3089395"
+      ],
+      "reason": "要旨を確認した結果、本論文は鉄道監視向けViTの訓練後量子化ViT-Quantの提案で、特定応用向けViT量子化の適用事例であるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2401.11243-lrp-qvit-mixed-precision-vision-transformer-quantization-via-layer-wise-.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "ViT-quant: module-specific optimization for post-training quantization of vision transformers"
+    },
+    "DOI:10.1145/3689236.3689870": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3689236.3689870",
+      "identity_tokens": [
+        "DOI:10.1145/3689236.3689870"
+      ],
+      "reason": "要旨を確認した結果、本論文はViTのデータフリー量子化に頑健性強化を加えたRE-ViTの提案で、特定モデル種の量子化手法にとどまるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2004.07320-training-with-quantization-noise-for-extreme-model-compression.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Robustness-Enhanced Data-Free Quantization for Vision Transformer"
+    },
+    "DOI:10.1145/3797823.3797829": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3797823.3797829",
+      "identity_tokens": [
+        "DOI:10.1145/3797823.3797829"
+      ],
+      "reason": "要旨を確認した結果、本論文は分散LLM学習の性能エミュレータLLMEmuは学習システム最適化のための模擬ツールであり、推論基盤のシミュレーションではなく学習のエミュレーションであるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/training/01-training-offload-memory-systems/2019-1910.02054-zero.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LLMEmu: A Lightweight Performance Emulator for High-Fidelity Distributed LLM Training"
+    },
+    "DOI:10.3390/a18120798": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.3390/a18120798",
+      "identity_tokens": [
+        "DOI:10.3390/a18120798"
+      ],
+      "reason": "要旨を確認した結果、本論文は感情分類用BERTの注意ヘッドを宝くじ仮説でプルーニングする研究で、特定タスクのモデル圧縮事例であるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1905.10650-are-sixteen-heads-really-better-than-one.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Genetic-Based Lottery Ticket Pruning for Transformers in Sentiment Classification: Realized Through Lottery Sample Selection"
+    },
+    "arXiv:2402.10107": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2402.10107",
+      "identity_tokens": [
+        "arXiv:2402.10107"
+      ],
+      "reason": "要旨を確認した結果、本論文は拡散言語モデルの埋め込み空間を量子化して制御性と推論速度を狙うQE-CDLMだが、拡散言語モデル固有の埋め込み量子化でありサービングへの適用は示されていないため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1910.06188-q8bert-quantized-8bit-bert.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Quantized Embedding Vectors for Controllable Diffusion Language Models"
+    },
+    "arXiv:2404.11916": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2404.11916",
+      "identity_tokens": [
+        "arXiv:2404.11916"
+      ],
+      "reason": "要旨を確認した結果、本論文は言語モデル内のタスク専門家を推論時に特定して有効化するDoEは推論コスト削減を狙うが、タスク別部分構造の同定手法が中心で実行基盤への貢献は薄いため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2402.12065-wkvquant-quantizing-weight-and-key-value-cache-for-large-language-models.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Unplug and Play Language Models: Decomposing Experts in Language Models at Inference Time"
+    },
+    "arXiv:2504.04196": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2504.04196",
+      "identity_tokens": [
+        "arXiv:2504.04196"
+      ],
+      "reason": "要旨を確認した結果、本論文はViTのグループ構造プルーニングがドメイン汎化へ与える影響を測る研究で、推論高速化はプルーニングの副次的測定にとどまるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/inference/16-weight-quantization-compression/2024-2401.15024-slicegpt-compress-large-language-models-by-deleting-rows-and-columns.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "The Effects of Grouped Structural Global Pruning of Vision Transformers on Domain Generalisation"
+    },
+    "DOI:10.1088/1742-6596/2897/1/012005": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1088/1742-6596/2897/1/012005",
+      "identity_tokens": [
+        "DOI:10.1088/1742-6596/2897/1/012005"
+      ],
+      "reason": "要旨を確認した結果、本論文はViTの構造プルーニングと演算子融合を組み合わせたGPU推論高速化の枠組みだが、単一モデル圧縮と融合の適用事例でありサービング機構への貢献は薄いため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2002.08307-compressing-bert-studying-the-effects-of-weight-pruning-on-transfer-lear.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Efficient inference of Vision Transformer with structural pruning and operator fusion on GPU"
+    },
+    "DOI:10.1109/ijcnn60899.2024.10651470": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ijcnn60899.2024.10651470",
+      "identity_tokens": [
+        "DOI:10.1109/ijcnn60899.2024.10651470"
+      ],
+      "reason": "要旨を確認した結果、本論文はタンパク質言語モデルの推論をチャンク化ルックアップと細粒度量子化でメモリ効率化するMEFoldだが、対象はタンパク質折り畳み応用モデルであり汎用推論機構ではないため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2001.04451-reformer-the-efficient-transformer.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MEFold: Memory-Efficient Optimization for Protein Language Models via Chunk and Quantization"
+    },
+    "DOI:10.1145/3727648.3727765": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3727648.3727765",
+      "identity_tokens": [
+        "DOI:10.1145/3727648.3727765"
+      ],
+      "reason": "要旨を確認した結果、本論文はLLaMA 3のデコーダ層を小型学生モデルへ蒸留する圧縮事例の研究で、特定モデルの蒸留適用であり推論システムへの一般化された貢献は薄いため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/inference/16-weight-quantization-compression/2023-2306.00978-awq.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Scaling Down LLaMA 3: Advanced Compression Techniques and Knowledge Distillation for Resource-Efficient Language Models"
+    },
+    "arXiv:2304.00114": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2304.00114",
+      "identity_tokens": [
+        "arXiv:2304.00114"
+      ],
+      "reason": "要旨を確認した結果、本論文は疎な言語モデルで稠密検索の推論を高速化するDense Sparse Retrievalの検討で、対象は検索応用における言語モデル推論の効率測定であるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2301.00774-sparsegpt-massive-language-models-can-be-accurately-pruned-in-one-shot.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Dense Sparse Retrieval: Using Sparse Language Models for Inference Efficient Dense Retrieval"
+    },
+    "arXiv:2510.15992": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.15992",
+      "identity_tokens": [
+        "arXiv:2510.15992"
+      ],
+      "reason": "要旨を確認した結果、本論文はカスタムLLMの蒸留をサーバ選択から展開まで自動化するStratosは分散クラウドでの蒸留パイプラインであり、推論サービングではなくモデル作成工程の自動化が主題であるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/inference/16-weight-quantization-compression/2023-2306.00978-awq.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Stratos: An End-to-End Distillation Pipeline for Customized LLMs under Distributed Cloud Environments"
+    },
+    "DOI:10.1002/spe.70069": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1002/spe.70069",
+      "identity_tokens": [
+        "DOI:10.1002/spe.70069"
+      ],
+      "reason": "要旨を確認した結果、本論文は実世界のML推論サービングの実務を複数事例で調査した研究であり、推論サービングに関する経験的知見の整理にとどまり新規機構の提案はないため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:56+00:00",
+      "last_checked_at": "2026-12-08T22:24:56+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2312.15234-towards-efficient-generative-large-language-model-serving-a-survey-from-.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Perspectives On Machine Learning Inference Serving in Real‐World Settings"
+    },
+    "arXiv:2401.01543": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2401.01543",
+      "identity_tokens": [
+        "arXiv:2401.01543"
+      ],
+      "reason": "要旨を確認した結果、本論文は混合精度量子化をワンショットの重み結合学習で再学習なしに行う手法で、汎用モデル圧縮手法であり推論システムへの適用実証は薄いため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:56+00:00",
+      "last_checked_at": "2026-12-08T22:24:56+00:00",
+      "linked_from": [
+        "papers/inference/08-edge-on-device-llm-systems/2022-2203.11086-overcoming-oscillations-in-quantization-aware-training.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Retraining-free Model Quantization via One-Shot Weight-Coupling Learning"
+    },
+    "DOI:10.52202/079017-3360": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.52202/079017-3360",
+      "identity_tokens": [
+        "DOI:10.52202/079017-3360"
+      ],
+      "reason": "要旨を確認した結果、本論文はオフロード音声理解のプライバシ保護を軽量マスク生成で実現するSILENCEはリソース制約デバイス向けの仕組みだが、音声理解応用に特化し推論基盤への一般性は限られるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:56+00:00",
+      "last_checked_at": "2026-12-08T22:24:56+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2307.12533-puma-secure-inference-of-llama-7b-in-five-minutes.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SILENCE: Protecting privacy in offloaded speech understanding on resource-constrained devices"
+    },
+    "DOI:10.1109/eei70303.2026.11640575": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/eei70303.2026.11640575",
+      "identity_tokens": [
+        "DOI:10.1109/eei70303.2026.11640575"
+      ],
+      "reason": "要旨を確認した結果、本論文は6G端末エージェントの推論オフロード先を期限違反リスク予測でオンライン選択するP-DRARの提案だが、ネットワーク編成の最適化が中心で推論実行機構への貢献は薄いため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:56+00:00",
+      "last_checked_at": "2026-12-08T22:24:56+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Prediction-Driven Inference Offloading and Risk-Aware Session Orchestration and Reselection Mechanism for 6G UE Agents"
+    },
+    "DOI:10.1109/icdcsw72724.2026.00027": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icdcsw72724.2026.00027",
+      "identity_tokens": [
+        "DOI:10.1109/icdcsw72724.2026.00027"
+      ],
+      "reason": "要旨を確認した結果、本論文は異種パイプライン並列の学習と推論の性能予測と計画を行うHAP5だが、学習と推論の双方を対象とする予測フレームワークであり推論専用の機構ではないため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:56+00:00",
+      "last_checked_at": "2026-12-08T22:24:56+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2104.04473-efficient-large-scale-language-model-training-on-gpu-clusters-using-mega.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "HAP5: Heterogeneity-Aware Pipeline Parallelism Planning and Performance Prediction"
+    },
+    "arXiv:2606.29775": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.29775",
+      "identity_tokens": [
+        "arXiv:2606.29775"
+      ],
+      "reason": "要旨を確認した結果、本論文はMIG分割GPU上で機械学習モデルのジョブをスケジューリングするSMART-MIGだが、対象は汎用MLジョブでありLLM推論に固有の機構は示されていないため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:56+00:00",
+      "last_checked_at": "2026-12-08T22:24:56+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2022-2202.13481-paris-and-elsa-an-elastic-scheduling-algorithm-for-reconfigurable-multi-.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SMART-MIG: A Learning Framework for Scalable and Energy-Efficient GPU Scheduling"
+    },
+    "DOI:10.1145/3696443.3708939": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3696443.3708939",
+      "identity_tokens": [
+        "DOI:10.1145/3696443.3708939"
+      ],
+      "reason": "要旨を確認した結果、本論文はGPUカーネル実行をJITコンパイルで実行時最適化するProteusだが、対象は汎用HPCカーネルであり深層学習推論への適用は要旨で確認できないため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:56+00:00",
+      "last_checked_at": "2026-12-08T22:24:56+00:00",
+      "linked_from": [
+        "papers/inference/09-kernel-runtime-compilation/2019-triton-an-intermediate-language-and-compiler-for-tiled-neural-network-computations.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Proteus: Portable Runtime Optimization of GPU Kernel Execution with Just-in-Time Compilation"
+    },
+    "DOI:10.1109/dac63849.2025.11132627": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/dac63849.2025.11132627",
+      "identity_tokens": [
+        "DOI:10.1109/dac63849.2025.11132627"
+      ],
+      "reason": "要旨を確認した結果、本論文はPTXレベルの命令織り込みによるGPUカーネル融合GoPTXは汎用GPUカーネルの最適化であり、深層学習推論ワークロードへの適用実証は要旨で確認できないため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:56+00:00",
+      "last_checked_at": "2026-12-08T22:24:56+00:00",
+      "linked_from": [
+        "papers/inference/09-kernel-runtime-compilation/2024-d5ec11366816-pytorch-2-faster-machine-learning-through-dynamic-python-bytecode-transf.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "GoPTX: Fine-grained GPU Kernel Fusion by PTX-level Instruction Flow Weaving"
+    },
+    "DOI:10.48550/arxiv.2401.11983": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.48550/arxiv.2401.11983",
+      "identity_tokens": [
+        "DOI:10.48550/arxiv.2401.11983",
+        "arXiv:2401.11983"
+      ],
+      "reason": "要旨を確認した結果、本論文はオフロード音声理解のプライバシ保護を短期的詳細の選択的マスクで軽量化するシステムだが、音声応用に特化しており推論基盤への一般性は限られるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:56+00:00",
+      "last_checked_at": "2026-12-08T22:24:56+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2307.12533-puma-secure-inference-of-llama-7b-in-five-minutes.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Lightweight Protection for Privacy in Offloaded Speech Understanding"
+    },
+    "DOI:10.1609/aaai.v40i48.42332": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1609/aaai.v40i48.42332",
+      "identity_tokens": [
+        "DOI:10.1609/aaai.v40i48.42332"
+      ],
+      "reason": "要旨を確認した結果、本論文は長コンテキストLLMの配置・圧縮・スケジューリングを結合最適化として定式化する提案段階の枠組みで、実装済みシステムとしての評価が要旨では確認できないため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:56+00:00",
+      "last_checked_at": "2026-12-08T22:24:56+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Algorithms for Context Engineering in LLM Inference: Optimization of Placement, Compression, and Scheduling"
+    },
+    "DOI:10.3390/app16063103": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.3390/app16063103",
+      "identity_tokens": [
+        "DOI:10.3390/app16063103"
+      ],
+      "reason": "要旨を確認した結果、本論文は会話感情認識という応用モデルDDVLMに重みのみ量子化のエッジ展開パイプラインを組み合わせたもので、量子化は応用モデルに従属する要素にとどまるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:56+00:00",
+      "last_checked_at": "2026-12-08T22:24:56+00:00",
+      "linked_from": [
+        "papers/inference/16-weight-quantization-compression/2023-2306.00978-awq.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Dual-Distillation Vision-Language Model for Multimodal Emotion Recognition in Conversation with Quantized Edge Deployment"
+    },
+    "DOI:10.3390/app16147267": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.3390/app16147267",
+      "identity_tokens": [
+        "DOI:10.3390/app16147267"
+      ],
+      "reason": "要旨を確認した結果、本論文は量子化済み小型LLMをロボット制御に使う際の遅延・精度をllama.cpp上で比較測定したベンチマーク研究で、新しい推論機構の提案ではないため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:56+00:00",
+      "last_checked_at": "2026-12-08T22:24:56+00:00",
+      "linked_from": [
+        "papers/inference/16-weight-quantization-compression/2022-2208.07339-llm-int8-8-bit-matrix-multiplication-for-transformers-at-scale.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Benchmarking Quantized Edge LLMs for Natural Language Mobile Robot Control"
+    },
+    "DOI:10.3390/su182111245": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.3390/su182111245",
+      "identity_tokens": [
+        "DOI:10.3390/su182111245"
+      ],
+      "reason": "要旨を確認した結果、本論文は医療質問応答という応用のためにLoRAと4ビットGGUF量子化を組み合わせてノートPCのCPUで動かす事例研究で、主目的は医療QAの実証であるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:56+00:00",
+      "last_checked_at": "2026-12-08T22:24:56+00:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2025-e7e57b78f540-a-deployment-aware-framework-for-carbon-and-water-efficient-llm-serving.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MediLITE-QA: Energy-Efficient Medical Question Answering with a Quantized Domain-Specific Language Model on a Commodity Laptop CPU"
+    },
+    "DOI:10.71097/ijsat.v17.i2.11323": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.71097/ijsat.v17.i2.11323",
+      "identity_tokens": [
+        "DOI:10.71097/ijsat.v17.i2.11323"
+      ],
+      "reason": "要旨を確認した結果、本論文はLLMのメモリ効率化手法を容量・速度・環境影響の3軸で整理した比較サーベイであり、推論技術そのものへの新規の技術的貢献は示されていないため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:56+00:00",
+      "last_checked_at": "2026-12-08T22:24:56+00:00",
+      "linked_from": [
+        "papers/inference/17-pim-near-data-acceleration/2025-2511.12286-sangam-chiplet-based-dram-pim-accelerator-with-cxl-integration-for-llm-i.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Memory-Efficient LLM Training and Inference: Balancing Capacity, Speed, and Environmental Impact"
+    },
+    "arXiv:2409.20181": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2409.20181",
+      "identity_tokens": [
+        "arXiv:2409.20181"
+      ],
+      "reason": "要旨を確認した結果、本論文は参照情報を用いる訓練不要のデコード拡張パラダイムRTDの提案だが、主眼は下流タスクへの適応能力であり推論速度はむしろ低下するトレードオフが述べられているため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:56+00:00",
+      "last_checked_at": "2026-12-08T22:24:56+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2305.13245-gqa.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Reference Trustable Decoding: A Training-Free Augmentation Paradigm for Large Language Models"
+    },
+    "arXiv:2605.09492": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.09492",
+      "identity_tokens": [
+        "arXiv:2605.09492"
+      ],
+      "reason": "要旨を確認した結果、本論文は複数デコード経路の対照により事実信頼性を高める適応的対照デコードAPCDの提案で、狙いは生成品質の改善であり推論システムの効率化への貢献は限定的であるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:56+00:00",
+      "last_checked_at": "2026-12-08T22:24:56+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2410.20290-fast-best-of-n-decoding-via-speculative-rejection.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "APCD: Adaptive Path-Contrastive Decoding for Reliable Large Language Model Generation"
+    },
+    "arXiv:2605.19290": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.19290",
+      "identity_tokens": [
+        "arXiv:2605.19290"
+      ],
+      "reason": "要旨を確認した結果、本論文はUAVが本来任務を遂行しながら地上デバイスの特徴オフロードを担う協調エッジ推論の枠組みだが、MoE型階層強化学習による軌跡・オフロード制御が中心の応用寄り構成であるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:56+00:00",
+      "last_checked_at": "2026-12-08T22:24:56+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "UAV-Assisted Cooperative Edge Inference for Low-Altitude Economy via MoE-based Hierarchical Deep Reinforcement Learning"
+    },
+    "arXiv:2605.26636": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.26636",
+      "identity_tokens": [
+        "arXiv:2605.26636"
+      ],
+      "reason": "要旨を確認した結果、本論文は事前学習済みViTの全注意ブロックを線形・窓注意へ置換探索して効率的なモデル族JetViTを得る手法で、サービング機構ではなくモデルアーキテクチャ側の変換であるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:56+00:00",
+      "last_checked_at": "2026-12-08T22:24:56+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2019-1901.10430-pay-less-attention-with-lightweight-and-dynamic-convolutions.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "JetViT: Efficient High-Resolution Vision Transformer with Post-Training Attention Search"
+    },
+    "arXiv:2605.31429": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.31429",
+      "identity_tokens": [
+        "arXiv:2605.31429"
+      ],
+      "reason": "要旨を確認した結果、本論文は視覚トークンを内部で劣化させる分岐を共有層から作るYARDによりLVLMの幻覚を抑える対照デコード手法で、主目的は生成品質であり2パス回避による遅延削減は副次的であるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:56+00:00",
+      "last_checked_at": "2026-12-08T22:24:56+00:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2023-2309.17453-streamingllm.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "YARD: Y-Architecture Register Decoding for Efficient Hallucination Mitigation in Large Vision-Language Models"
+    },
+    "arXiv:2606.22935": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.22935",
+      "identity_tokens": [
+        "arXiv:2606.22935"
+      ],
+      "reason": "要旨を確認した結果、本論文はプルーニングと量子化を組み合わせた汎用ニューラルネット圧縮に圧縮済みモデルへのMoEルーティングを重ねる手法で、特定の推論システムへの適用は示されていないため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:56+00:00",
+      "last_checked_at": "2026-12-08T22:24:56+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Hybrid Compression: Integrating Pruning and Quantization for Optimized Neural Networks"
+    },
+    "arXiv:2607.29079": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.29079",
+      "identity_tokens": [
+        "arXiv:2607.29079"
+      ],
+      "reason": "要旨を確認した結果、本論文は高速化したマルチモーダル拡散LLMの出力内容ドリフトを診断しKVキャッシュ更新間隔との速度・一致度フロンティアを測る分析研究で、新しいサービング機構の提案ではないため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:56+00:00",
+      "last_checked_at": "2026-12-08T22:24:56+00:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2025-2505.22618-fast-dllm-kv-cache-parallel-decoding.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Faster but Different: Diagnosing and Controlling Content Drift in Accelerated Multimodal Diffusion Language Models"
+    },
+    "arXiv:2512.08213": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.08213",
+      "identity_tokens": [
+        "arXiv:2512.08213"
+      ],
+      "reason": "要旨を確認した結果、本論文は量子化LLMのシェルコマンド生成におけるパッケージ幻覚を測る実証研究で、量子化の影響評価であり推論機構の提案ではないため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:56+00:00",
+      "last_checked_at": "2026-12-08T22:24:56+00:00",
+      "linked_from": [
+        "papers/inference/16-weight-quantization-compression/2022-2210.17323-gptq.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Secure or Suspect? Investigating Package Hallucinations of Shell Command in Original and Quantized LLMs"
+    },
+    "DOI:10.1109/aixse64906.2025.00023": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/aixse64906.2025.00023",
+      "identity_tokens": [
+        "DOI:10.1109/aixse64906.2025.00023"
+      ],
+      "reason": "要旨を確認した結果、本論文はMCPサーバのコンテナ化がLLM推論に与えるオーバーヘッドを比較測定したベンチマーク研究で、新しい推論機構の提案ではないため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:56+00:00",
+      "last_checked_at": "2026-12-08T22:24:56+00:00",
+      "linked_from": [
+        "papers/inference/09-kernel-runtime-compilation/2021-2010.05680-turbotransformers-an-efficient-gpu-serving-system-for-transformer-models.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Evaluating Containerization Overhead in MCP Servers for Scalable LLM Inference: A Comparative Benchmark Study"
+    },
+    "DOI:10.1109/bdpc63545.2025.11135711": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/bdpc63545.2025.11135711",
+      "identity_tokens": [
+        "DOI:10.1109/bdpc63545.2025.11135711"
+      ],
+      "reason": "要旨を確認した結果、本論文は完全準同型暗号上のTransformer安全推論を効率行列積で高速化するEMMFormerだが、暗号化推論という特殊用途に限定され通常のサービングへの適用は示されていないため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:56+00:00",
+      "last_checked_at": "2026-12-08T22:24:56+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-0ed2662d9eee-iron-private-inference-on-transformers.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "EMMFormer: Secure Transformer Inference with Efficient Matrix Multiplication"
+    },
+    "DOI:10.1109/hipc66333.2025.00018": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/hipc66333.2025.00018",
+      "identity_tokens": [
+        "DOI:10.1109/hipc66333.2025.00018"
+      ],
+      "reason": "要旨を確認した結果、本論文はメモリ制約デバイス向けDNN展開のための関連性伝播ガイド付き圧縮フレームワークだが、MNIST等の小規模モデルでの汎用圧縮手法であり推論システムへの実証は薄いため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:56+00:00",
+      "last_checked_at": "2026-12-08T22:24:56+00:00",
+      "linked_from": [
+        "papers/inference/21-static-structured-pruning/2025-2502.10216-forget-the-data-and-fine-tuning-just-fold-the-network-to-compress.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Layer-Wise Relevance Propagation (LRP)-Guided Clustering-Based Compression Framework for Deploying Deep Neural Network Models on Memory-Constrained Devices"
+    },
+    "DOI:10.1109/icaibd64986.2025.11082001": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icaibd64986.2025.11082001",
+      "identity_tokens": [
+        "DOI:10.1109/icaibd64986.2025.11082001"
+      ],
+      "reason": "要旨を確認した結果、本論文は指示追従の制約検証を対照デコードで行うACDは生成品質の改善手法であり、推論効率への貢献は並列検証による副次的なものにとどまるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:56+00:00",
+      "last_checked_at": "2026-12-08T22:24:56+00:00",
+      "linked_from": [
+        "papers/inference/05-speculative-decoding-moe/2022-2211.17192-speculative-decoding.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Adaptive Contrastive Decoding for Instruction-Following in Large Language Models"
+    },
+    "DOI:10.1109/ictc66702.2025.11388901": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ictc66702.2025.11388901",
+      "identity_tokens": [
+        "DOI:10.1109/ictc66702.2025.11388901"
+      ],
+      "reason": "要旨を確認した結果、本論文はGPU・Inferentia2・TPUでのLLMサービング遅延を実測しSLOを満たす構成を探索した評価研究で、新しいサービング機構の提案ではなくプロファイリングが中心であるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:56+00:00",
+      "last_checked_at": "2026-12-08T22:24:56+00:00",
+      "linked_from": [
+        "papers/inference/09-kernel-runtime-compilation/2024-2311.03285-s-lora-serving-thousands-of-concurrent-lora-adapters.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Latency-Aware Optimization Strategies for Efficient LLMs Serving on Heterogeneous Accelerators"
+    },
+    "arXiv:2609.11412": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.11412",
+      "identity_tokens": [
+        "arXiv:2609.11412"
+      ],
+      "reason": "要旨を確認した結果、本論文は音声LLMの音声エンコーダを段階的に圧縮するX-AuTは特定モデルQwen3-ASRのエンコーダ削減手法であり、推論コスト削減はそのモデルの圧縮に従属するため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:57+00:00",
+      "last_checked_at": "2026-12-08T22:24:57+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1909.11556-reducing-transformer-depth-on-demand-with-structured-dropout.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "X-AuT: Progressive Audio-Encoder Compression for Speech LLMs with Cross-Scale Distillation"
+    },
+    "arXiv:2610.16813": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.16813",
+      "identity_tokens": [
+        "arXiv:2610.16813"
+      ],
+      "reason": "要旨を確認した結果、本論文はビジョン基盤モデルからタスク特化の小規模サブネットを抽出する構造プルーニングCarve VFMで、推論コスト削減は特定モデル圧縮の効果として示されているため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:57+00:00",
+      "last_checked_at": "2026-12-08T22:24:57+00:00",
+      "linked_from": [
+        "papers/inference/01-offload-hierarchical-memory/2024-2403.12983-osscar-one-shot-structured-pruning-in-vision-and-language-models-with-co.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Carve VFM: Carving Specialists out of Generalists, Automatic Task-Specific Compression of Vision Foundation Models"
+    },
+    "arXiv:2610.20980": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.20980",
+      "identity_tokens": [
+        "arXiv:2610.20980"
+      ],
+      "reason": "要旨を確認した結果、本論文はGPUカーネル最適化スクリプトを生成する小型言語モデルを構築する学習手法であり、カーネル実行時そのものではなく最適化スクリプト生成モデルの訓練が主題であるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:57+00:00",
+      "last_checked_at": "2026-12-08T22:24:57+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2511.15915-accelopt-a-self-improving-llm-agentic-system-for-ai-accelerator-kernel-o.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "How to Train Your Little Dragon: Teaching a Small Language Model to Construct and Refine GPU Optimization Scripts"
+    },
+    "arXiv:2610.23249": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.23249",
+      "identity_tokens": [
+        "arXiv:2610.23249"
+      ],
+      "reason": "要旨を確認した結果、本論文は小型から大型LLMへの信頼度ベースルーティングを多言語・多タスクで系統的に評価した研究で、ルーティング機構の新規提案ではなく評価が中心であるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:57+00:00",
+      "last_checked_at": "2026-12-08T22:24:57+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2026-2604.22520-routelmt-learned-sample-routing-for-hybrid-llm-translation-deployment.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Who Pays for Efficient Inference? Confidence-Based Small-to-Large LLM Routing Across Tasks and Languages"
+    },
+    "arXiv:2611.02028": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.02028",
+      "identity_tokens": [
+        "arXiv:2611.02028"
+      ],
+      "reason": "要旨を確認した結果、本論文はLLMが生成したGPUカーネルをLean 4で形式検証するLARKの枠組みであり、カーネルの性能最適化ではなく正しさの証明が主題であるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:57+00:00",
+      "last_checked_at": "2026-12-08T22:24:57+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2025-2502.10517-kernelbench-can-llms-write-efficient-gpu-kernels.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LARK: Lean-Assisted Reasoning for LLM-Generated GPU Kernels"
+    },
+    "arXiv:2611.04107": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.04107",
+      "identity_tokens": [
+        "arXiv:2611.04107"
+      ],
+      "reason": "要旨を確認した結果、本論文は不確実性に応じた停止トークン調整でLLM応答の冗長さを抑えるMinimalLMは出力長制御による生成品質管理が主眼で、遅延削減は短文化の副次効果であるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:57+00:00",
+      "last_checked_at": "2026-12-08T22:24:57+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2502.12067-tokenskip-controllable-chain-of-thought-compression-in-llms.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Say Less, Mean Better: Training-Free Verbosity Control for Language Models"
+    },
+    "arXiv:2611.10193": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.10193",
+      "identity_tokens": [
+        "arXiv:2611.10193"
+      ],
+      "reason": "要旨を確認した結果、本論文はプロンプト適応型の費用対効果ルーティングPISAとそのアンサンブル拡張の提案だが、ベンチマーク上でのルーティング方策の評価が中心でサービング基盤への実装貢献は薄いため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:57+00:00",
+      "last_checked_at": "2026-12-08T22:24:57+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2025-2505.16221-lightrouter-towards-efficient-llm-collaboration-with-minimal-overhead.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Ensemble Routing for Prompt-Adaptive Cost-Aware LLM Inference"
+    },
+    "DOI:10.56127/ijst.v3i3.1958": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.56127/ijst.v3i3.1958",
+      "identity_tokens": [
+        "DOI:10.56127/ijst.v3i3.1958"
+      ],
+      "reason": "要旨を確認した結果、本論文は超低消費電力デバイス向け小型言語モデルの三値量子化等を扱うが、連合ファインチューニングやプライバシ機構を含むオンデバイス適応の包括研究で推論最適化は一要素であるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:57+00:00",
+      "last_checked_at": "2026-12-08T22:24:57+00:00",
+      "linked_from": [
+        "papers/inference/08-edge-on-device-llm-systems/2024-2407.18921-mobile-edge-intelligence-for-large-language-models-a-contemporary-survey.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Efficient TinyML Architectures for On-Device Small Language Models: Privacy-Preserving Inference at the Edge"
+    },
+    "arXiv:2407.08205": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2407.08205",
+      "identity_tokens": [
+        "arXiv:2407.08205"
+      ],
+      "reason": "要旨を確認した結果、本論文は光メモリ内での演算によりCNNを高速化するOPIMAは光PIMアーキテクチャの提案だが、推論専用設計か学習を含むのか要旨から判別しにくく推論への適用範囲が不明瞭であるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:57+00:00",
+      "last_checked_at": "2026-12-08T22:24:57+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2403.14123-ai-and-memory-wall.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "OPIMA: Optical Processing-in-Memory for Convolutional Neural Network Acceleration"
+    },
+    "DOI:10.1109/icimtech63123.2024.10780864": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icimtech63123.2024.10780864",
+      "identity_tokens": [
+        "DOI:10.1109/icimtech63123.2024.10780864"
+      ],
+      "reason": "要旨を確認した結果、本論文は知識グラフで意味キャッシュ検索を補強してLLM応答の再利用を図る機構の提案だが、小規模な検証にとどまりサービング基盤としての貢献は薄いため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:57+00:00",
+      "last_checked_at": "2026-12-08T22:24:57+00:00",
+      "linked_from": [
+        "papers/inference/01-offload-hierarchical-memory/2023-2303.06865-flexgen-high-throughput-generative-inference-of-large-language-models-with-a-single-gpu.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Knowledge Graph-Enhanced Semantic Cache for Low-Latency and Cost-Effective Inference in Large Language Models"
+    },
+    "DOI:10.23919/eusipco55093.2022.9909765": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.23919/eusipco55093.2022.9909765",
+      "identity_tokens": [
+        "DOI:10.23919/eusipco55093.2022.9909765"
+      ],
+      "reason": "要旨を確認した結果、本論文はモバイル向け音声認識Transformerをプルーニングと量子化で圧縮する研究で、特定の音声認識モデルの展開向け圧縮事例であるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:57+00:00",
+      "last_checked_at": "2026-12-08T22:24:57+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2002.11985-compressing-large-scale-transformer-based-models-a-case-study-on-bert.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Transformer Model Compression for End-to-End Speech Recognition on Mobile Devices"
+    },
+    "arXiv:2505.21591": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.21591",
+      "identity_tokens": [
+        "arXiv:2505.21591"
+      ],
+      "reason": "要旨を確認した結果、本論文は拡散モデル向け4ビット浮動小数点量子化MSFPの提案で、量子化対象が拡散モデルの重み・活性化でありLLM推論への直接適用は示されていないため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:57+00:00",
+      "last_checked_at": "2026-12-08T22:24:57+00:00",
+      "linked_from": [
+        "papers/inference/16-weight-quantization-compression/2023-2310.16836-llm-fp4-4-bit-floating-point-quantized-transformers.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Pioneering 4-Bit FP Quantization for Diffusion Models: Mixup-Sign Quantization and Timestep-Aware Fine-Tuning"
+    },
+    "arXiv:2508.02240": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2508.02240",
+      "identity_tokens": [
+        "arXiv:2508.02240"
+      ],
+      "reason": "要旨を確認した結果、本論文は拡散Transformerの特徴キャッシュ予測を信頼度ゲート付きTaylor展開で行う推論高速化だが、拡散モデル固有の特徴再利用手法であり推論システム一般への貢献は限定的であるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:57+00:00",
+      "last_checked_at": "2026-12-08T22:24:57+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Forecasting When to Forecast: Accelerating Diffusion Models with Confidence-Gated Taylor"
+    },
+    "arXiv:2508.03469": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2508.03469",
+      "identity_tokens": [
+        "arXiv:2508.03469"
+      ],
+      "reason": "要旨を確認した結果、本論文はLVLMのKVキャッシュ内のテキスト文脈を圧縮して視覚注意低下を抑えるIKODは幻覚軽減が目的のデコード手法であり、KV操作は品質改善の手段にとどまるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:57+00:00",
+      "last_checked_at": "2026-12-08T22:24:57+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2405.05803-boosting-multimodal-large-language-models-with-visual-tokens-withdrawal-.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "IKOD: Mitigating Visual Attention Degradation in Large Vision-Language Models"
+    },
+    "DOI:10.1109/jetcas.2025.3596593": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/jetcas.2025.3596593",
+      "identity_tokens": [
+        "DOI:10.1109/jetcas.2025.3596593"
+      ],
+      "reason": "要旨を確認した結果、本論文は先端パッケージング技術の組合せをLLMアクセラレータ向けに探索するシステム・技術協調最適化の方法論であり、具体的なアクセラレータや推論機構の実証は要旨で確認できないため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:57+00:00",
+      "last_checked_at": "2026-12-08T22:24:57+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2104.04473-efficient-large-scale-language-model-training-on-gpu-clusters-using-mega.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "System-Technology Co-Optimization Methodology for LLM Accelerators With Advanced Packaging"
+    },
+    "DOI:10.1109/lsp.2026.3675911": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/lsp.2026.3675911",
+      "identity_tokens": [
+        "DOI:10.1109/lsp.2026.3675911"
+      ],
+      "reason": "要旨を確認した結果、本論文はカメラ制御付き画像・動画拡散モデル向けに極線幾何事前情報をブロック疎注意へ組み込む手法で、拡散モデルの注意機構改変であり推論高速化は高解像度生成の一側面であるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:57+00:00",
+      "last_checked_at": "2026-12-08T22:24:57+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2407.08608-flashattention-3-fast-and-accurate-attention-with-asynchrony-and-low-pre.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "CamI2V-Epipolar: Epipolar-Constrained Block Sparse Attention for Camera-Controlled Image-to-Video Diffusion Model"
+    },
+    "DOI:10.1109/tmc.2025.3558203": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tmc.2025.3558203",
+      "identity_tokens": [
+        "DOI:10.1109/tmc.2025.3558203"
+      ],
+      "reason": "要旨を確認した結果、本論文はモバイル向け拡散モデル推論をルックアップテーブル近似で高速化するLUT-Diffの提案で、拡散モデル固有の近似計算手法にとどまるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:58+00:00",
+      "last_checked_at": "2026-12-08T22:24:58+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2004.07320-training-with-quantization-noise-for-extreme-model-compression.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Efficient and Adaptive Diffusion Model Inference Through Lookup Table on Mobile Devices"
+    },
+    "arXiv:2502.04056": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2502.04056",
+      "identity_tokens": [
+        "arXiv:2502.04056"
+      ],
+      "reason": "要旨を確認した結果、本論文は拡散Transformer向けの時間認識量子化TQ-DiTの提案で、量子化対象が拡散モデルでありLLM推論システムへの直接の貢献は示されていないため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:58+00:00",
+      "last_checked_at": "2026-12-08T22:24:58+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2211.10438-smoothquant-accurate-and-efficient-post-training-quantization-for-large-language-models.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "TQ-DiT: Efficient Time-Aware Quantization for Diffusion Transformers"
+    },
+    "DOI:10.1109/access.2025.3558956": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/access.2025.3558956",
+      "identity_tokens": [
+        "DOI:10.1109/access.2025.3558956"
+      ],
+      "reason": "要旨を確認した結果、本論文はCNNの訓練後量子化で活性化と重みの量子化難度を平滑化により配分するConvolution Smoothは汎用CNN向けの量子化手法であり、推論システムへの適用実証は薄いため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:58+00:00",
+      "last_checked_at": "2026-12-08T22:24:58+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2211.10438-smoothquant-accurate-and-efficient-post-training-quantization-for-large-language-models.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Convolution Smooth: A Post-Training Quantization Method for Convolutional Neural Networks"
+    },
+    "DOI:10.1109/airc64931.2025.11077484": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/airc64931.2025.11077484",
+      "identity_tokens": [
+        "DOI:10.1109/airc64931.2025.11077484"
+      ],
+      "reason": "要旨を確認した結果、本論文はチャットボット向けLLM推論アーキテクチャ5種をvLLM等で比較測定した性能分析であり、新しいサービング機構の提案ではなくアーキテクチャ評価であるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:24:58+00:00",
+      "last_checked_at": "2026-12-08T22:24:58+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Scaling LLM Inference Architectures: A Performance Analysis for Chatbot Applications"
     }
   }
 }

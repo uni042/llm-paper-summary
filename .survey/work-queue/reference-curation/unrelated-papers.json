@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-12-08T22:22:51+00:00",
-  "record_count": 26944,
+  "updated_at": "2026-12-08T22:24:58+00:00",
+  "record_count": 27027,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -416249,6 +416249,1170 @@
         "papers/inference/99-other-inference-systems/2023-2312.00752-mamba-selective-state-space-linear-time-inference.md"
       ],
       "title": "Delta-Attention-Block-based time series forecasting model for automatic risk zone detection"
+    },
+    "arXiv:2611.20635": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.20635",
+      "identity_tokens": [
+        "arXiv:2611.20635"
+      ],
+      "reason": "要旨を確認した結果、本論文は選好最適化を零次最適化でメモリ効率よく行うCA-ZODPOの研究で、対象はLLMのアライメント学習であり推論への適用は示されていないため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:54+00:00",
+      "last_checked_at": "2026-12-08T22:24:54+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md"
+      ],
+      "title": "Contrastive Activation-Guided Zeroth-Order Preference Optimisation for Memory-Efficient LLM Alignment"
+    },
+    "DOI:10.1145/3630108": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3630108",
+      "identity_tokens": [
+        "DOI:10.1145/3630108"
+      ],
+      "reason": "要旨を確認した結果、本論文はGPU Direct StorageでNVMe SSDからGPUへのテンソルデータ転送を高速化するFastensorはチェックポイント等の学習時I/Oを対象としており推論経路の最適化ではないため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:54+00:00",
+      "last_checked_at": "2026-12-08T22:24:54+00:00",
+      "linked_from": [
+        "papers/training/01-training-offload-memory-systems/2021-2104.07857-zero-infinity-breaking-the-gpu-memory-wall-for-extreme-scale-deep-learning.md"
+      ],
+      "title": "Fastensor: Optimise the Tensor I/O Path from SSD to GPU for Deep Learning Training"
+    },
+    "arXiv:2208.14228": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2208.14228",
+      "identity_tokens": [
+        "arXiv:2208.14228"
+      ],
+      "reason": "要旨を確認した結果、本論文は資源弾力性のもとで精度一貫性を保つ弾力的分散学習システムEasyScaleの研究で、対象は深層学習の学習実行であり推論ではないため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:54+00:00",
+      "last_checked_at": "2026-12-08T22:24:54+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2020-2008.12260-pollux-co-adaptive-cluster-scheduling-for-goodput-optimized-deep-learnin.md"
+      ],
+      "title": "EasyScale: Accuracy-consistent Elastic Training for Deep Learning"
+    },
+    "arXiv:2402.07529": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2402.07529",
+      "identity_tokens": [
+        "arXiv:2402.07529"
+      ],
+      "reason": "要旨を確認した結果、本論文は分散学習の通信を同型準同型な無損失圧縮とネットワーク内集約で削減する研究で、対象は学習時の勾配通信であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:54+00:00",
+      "last_checked_at": "2026-12-08T22:24:54+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-e4ac6d84ba9c-efficient-sparse-collective-communication-and-its-application-to-acceler.md"
+      ],
+      "title": "Accelerating Distributed Deep Learning using Lossless Homomorphic Compression"
+    },
+    "DOI:10.1109/jsac.2023.3242733": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/jsac.2023.3242733",
+      "identity_tokens": [
+        "DOI:10.1109/jsac.2023.3242733"
+      ],
+      "reason": "要旨を確認した結果、本論文は分散データ並列学習の疎な勾配集合通信をスケッチで圧縮するS2Reducerの研究で、対象は学習時のAllReduce通信であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:54+00:00",
+      "last_checked_at": "2026-12-08T22:24:54+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-e4ac6d84ba9c-efficient-sparse-collective-communication-and-its-application-to-acceler.md"
+      ],
+      "title": "Compressed Collective Sparse-Sketch for Distributed Data-Parallel Training of Deep Learning Models"
+    },
+    "arXiv:2503.17469": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.17469",
+      "identity_tokens": [
+        "arXiv:2503.17469"
+      ],
+      "reason": "要旨を確認した結果、本論文は異種クラスタ上の分散学習でミニバッチを比例制御により適応調整するOmniLearnの研究で、対象は学習のストラグラー緩和であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:54+00:00",
+      "last_checked_at": "2026-12-08T22:24:54+00:00",
+      "linked_from": [
+        "papers/training/01-training-offload-memory-systems/2019-1910.02054-zero.md"
+      ],
+      "title": "OmniLearn: A Framework for Distributed Deep Learning Over Heterogeneous Clusters"
+    },
+    "arXiv:2512.12677": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.12677",
+      "identity_tokens": [
+        "arXiv:2512.12677"
+      ],
+      "reason": "要旨を確認した結果、本論文は因果LLMをテキスト分類へファインチューニングする2方式を量子化とLoRAで比較する研究で、学習・適応手法の評価が主題であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:54+00:00",
+      "last_checked_at": "2026-12-08T22:24:54+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2110.02861-8-bit-optimizers-via-block-wise-quantization.md"
+      ],
+      "title": "Fine-Tuning Causal LLMs for Text Classification: Embedding-Based vs. Instruction-Based Approaches"
+    },
+    "DOI:10.1063/5.0070711": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1063/5.0070711",
+      "identity_tokens": [
+        "DOI:10.1063/5.0070711"
+      ],
+      "reason": "要旨を確認した結果、本論文はシリコンフォトニクススイッチによるサーバ再編成で分散深層学習の通信を高速化するアーキテクチャ研究で、対象は学習基盤であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:54+00:00",
+      "last_checked_at": "2026-12-08T22:24:54+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "title": "Distributed Deep Learning Training Using Silicon Photonic Switched Architectures"
+    },
+    "DOI:10.1109/icccn58024.2023.10230190": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/icccn58024.2023.10230190",
+      "identity_tokens": [
+        "DOI:10.1109/icccn58024.2023.10230190"
+      ],
+      "reason": "要旨を確認した結果、本論文はエッジデバイス網でデータ・モデル並列の分散学習を行うDMPの研究で、対象はエッジでの学習実行であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:54+00:00",
+      "last_checked_at": "2026-12-08T22:24:54+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2004.07320-training-with-quantization-noise-for-extreme-model-compression.md"
+      ],
+      "title": "A Data and Model Parallelism based Distributed Deep Learning System in a Network of Edge Devices"
+    },
+    "DOI:10.1145/3459637.3482412": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3459637.3482412",
+      "identity_tokens": [
+        "DOI:10.1145/3459637.3482412"
+      ],
+      "reason": "要旨を確認した結果、本論文はパラメータサーバ型集中学習の通信ボトルネックを非対称通信で緩和するALADDINの研究で、対象は分散学習アルゴリズムであるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:54+00:00",
+      "last_checked_at": "2026-12-08T22:24:54+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "title": "ALADDIN: Asymmetric Centralized Training for Distributed Deep Learning"
+    },
+    "DOI:10.1109/bigdata55660.2022.10021055": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/bigdata55660.2022.10021055",
+      "identity_tokens": [
+        "DOI:10.1109/bigdata55660.2022.10021055"
+      ],
+      "reason": "要旨を確認した結果、本論文はエッジデバイス網での分散DNN学習を悪意あるデバイス検出で信頼可能にするTrustMeの研究で、対象は学習であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:54+00:00",
+      "last_checked_at": "2026-12-08T22:24:54+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "title": "Trustworthy Distributed Deep Neural Network Training in an Edge Device Network"
+    },
+    "DOI:10.1109/bigdata62323.2024.10825823": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/bigdata62323.2024.10825823",
+      "identity_tokens": [
+        "DOI:10.1109/bigdata62323.2024.10825823"
+      ],
+      "reason": "要旨を確認した結果、本論文はパラメータサーバ型分散LLM学習の通信を適応的トラフィック制御スイッチで削減するSwitchATCの研究で、対象は学習であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:54+00:00",
+      "last_checked_at": "2026-12-08T22:24:54+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-e4ac6d84ba9c-efficient-sparse-collective-communication-and-its-application-to-acceler.md"
+      ],
+      "title": "Communication-Efficient Distributed LLM Training with Adaptive Traffic Control"
+    },
+    "DOI:10.1109/pact58117.2023.00020": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/pact58117.2023.00020",
+      "identity_tokens": [
+        "DOI:10.1109/pact58117.2023.00020"
+      ],
+      "reason": "要旨を確認した結果、本論文はGNN学習の汎化疎計算をHalide拡張コンパイラで高速化するG-Sparseの研究で、対象はグラフ学習の計算であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:54+00:00",
+      "last_checked_at": "2026-12-08T22:24:54+00:00",
+      "linked_from": [
+        "papers/inference/09-kernel-runtime-compilation/2019-triton-an-intermediate-language-and-compiler-for-tiled-neural-network-computations.md"
+      ],
+      "title": "G-Sparse: Compiler-Driven Acceleration for Generalized Sparse Computation for Graph Neural Networks on Modern GPUs"
+    },
+    "DOI:10.1117/12.3078485": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1117/12.3078485",
+      "identity_tokens": [
+        "DOI:10.1117/12.3078485"
+      ],
+      "reason": "要旨を確認した結果、本論文は企業ワークフロー自動化のためのエージェントAIシステム構成を述べるアーキテクチャ論文で、LLM推論システムへの技術的貢献は確認できないため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:54+00:00",
+      "last_checked_at": "2026-12-08T22:24:54+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+      ],
+      "title": "LLMs and LVMs for agentic AI: a GPU-accelerated multimodal system architecture for RAG-grounded, explainable, and adaptive intelligence"
+    },
+    "DOI:10.1145/3297001.3297037": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3297001.3297037",
+      "identity_tokens": [
+        "DOI:10.1145/3297001.3297037"
+      ],
+      "reason": "要旨を確認した結果、本論文はTensorFlowベースの分散深層学習をクラウドで使うためのツールEasyDistの論文で、対象は学習であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:54+00:00",
+      "last_checked_at": "2026-12-08T22:24:54+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "title": "EasyDist: An End-to-End Distributed Deep Learning Tool for Cloud"
+    },
+    "DOI:10.21105/joss.04073": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.21105/joss.04073",
+      "identity_tokens": [
+        "DOI:10.21105/joss.04073"
+      ],
+      "reason": "要旨を確認した結果、本論文はKerasモデルをSpark上で分散学習させるライブラリElephasの紹介論文で、対象は学習であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:54+00:00",
+      "last_checked_at": "2026-12-08T22:24:54+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "title": "Elephas: Distributed Deep Learning with Keras & Spark"
+    },
+    "DOI:10.1145/3690642": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3690642",
+      "identity_tokens": [
+        "DOI:10.1145/3690642"
+      ],
+      "reason": "要旨を確認した結果、本論文はビジョン言語モデルによるマルチモーダル皮肉検出の応用研究で、推論システムへの技術的貢献は確認できないため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2024-2405.04434-deepseek-v2-mla.md"
+      ],
+      "title": "S3 Agent: Unlocking the Power of VLLM for Zero-Shot Multi-Modal Sarcasm Detection"
+    },
+    "DOI:10.1080/29966892.2026.2717820": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1080/29966892.2026.2717820",
+      "identity_tokens": [
+        "DOI:10.1080/29966892.2026.2717820"
+      ],
+      "reason": "要旨を確認した結果、本論文はAIプラットフォームの専門家ルーティングを産業組織論の理論モデルで分析する経済学論文で、技術的な推論システムの研究ではないため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/inference/12-moe-parallelism-communication/2021-2101.03961-switch-transformers-scaling-to-trillion-parameter-models-with-simple-and.md"
+      ],
+      "title": "Expert routing and self-preferencing on AI platforms"
+    },
+    "arXiv:2605.20667": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.20667",
+      "identity_tokens": [
+        "arXiv:2605.20667"
+      ],
+      "reason": "要旨を確認した結果、本論文はRGB・赤外の無人機検出というリモートセンシング応用にMoE融合を用いるLER-YOLOの研究で、検出応用が主題であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+      ],
+      "title": "LER-YOLO: Reliability-Aware Expert Routing for Misaligned RGB-Infrared UAV Detection"
+    },
+    "arXiv:2610.07047": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.07047",
+      "identity_tokens": [
+        "arXiv:2610.07047"
+      ],
+      "reason": "要旨を確認した結果、本論文は音声分離のための疎な専門家ルーティング付き分離モデルSEALの研究で、音響信号処理のモデルが主題であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2202.08906-st-moe-designing-stable-and-transferable-sparse-expert-models.md"
+      ],
+      "title": "SEAL: Mixture-Closed Additive Reconstruction and Refinement-Aware Expert Routing for Efficient Speech Separation"
+    },
+    "arXiv:2509.04853": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.04853",
+      "identity_tokens": [
+        "arXiv:2509.04853"
+      ],
+      "reason": "要旨を確認した結果、本論文は拡散方策と専門家ルーティングを組み合わせた自動運転の意思決定手法KDPの研究で、運転応用が主題であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2407.06204-a-survey-on-mixture-of-experts-in-large-language-models.md"
+      ],
+      "title": "A Knowledge-Driven Diffusion Policy for End-to-End Autonomous Driving Based on Expert Routing"
+    },
+    "DOI:10.1145/3726010.3726012": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3726010.3726012",
+      "identity_tokens": [
+        "DOI:10.1145/3726010.3726012"
+      ],
+      "reason": "要旨を確認した結果、本論文は自動車文書向けPDFチャットボットにグラフRAGを適用する応用研究で、推論システムへの技術的貢献は確認できないため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/inference/09-kernel-runtime-compilation/2023-2312.04511-an-llm-compiler-for-parallel-function-calling.md"
+      ],
+      "title": "Enhancing Automotive PDF Chatbots: A Graph RAG Approach with Custom Function Calling for Locally Deployed Ollama Models"
+    },
+    "DOI:10.3724/2096-7004.di.2025.0114": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.3724/2096-7004.di.2025.0114",
+      "identity_tokens": [
+        "DOI:10.3724/2096-7004.di.2025.0114"
+      ],
+      "reason": "要旨を確認した結果、本論文は科学テキストの多ラベル分類に専門家ルーティングを組み合わせる分類フレームワークの研究で、テキスト分類タスクが主題であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/inference/06-moe-quantization-compression/2024-2405.16646-provably-effective-pruning-finetuned-sparse-moe.md"
+      ],
+      "title": "Semantically-Guided Two-Stage Classification for Scientific Texts: Integrating Structural Awareness and Expert Routing"
+    },
+    "arXiv:2502.18468": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2502.18468",
+      "identity_tokens": [
+        "arXiv:2502.18468"
+      ],
+      "reason": "要旨を確認した結果、本論文はAI支援ソフトウェア開発の幻覚とセキュリティリスクを体系化したSoK論文で、開発支援ツールのリスク分析が主題であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2305.17126-large-language-models-as-tool-makers.md"
+      ],
+      "title": "SOK: Exploring Hallucinations and Security Risks in AI-Assisted Software Development with Insights for LLM Deployment"
+    },
+    "DOI:10.1109/tmc.2025.3609546": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/tmc.2025.3609546",
+      "identity_tokens": [
+        "DOI:10.1109/tmc.2025.3609546"
+      ],
+      "reason": "要旨を確認した結果、本論文はモバイルエッジ計算の汎用タスクオフロードをハイブリッド行動空間で最適化する研究で、深層学習推論に固有の機構は扱われていないため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/survey/09-edge-llm/2025-2410.11845-edge-llm-review.md"
+      ],
+      "title": "E2E Hybrid Computation Offloading for Complex MEC System"
+    },
+    "arXiv:2601.14980": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.14980",
+      "identity_tokens": [
+        "arXiv:2601.14980"
+      ],
+      "reason": "要旨を確認した結果、本論文は分散エッジネットワークのADMM協調計算とプライバシ保護を扱う最適化アルゴリズムの研究で、推論システムが対象ではないため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/inference/01-offload-hierarchical-memory/2024-3688351.3689164-twinpilots-a-new-computing-paradigm-for-gpu-cpu-parallel-llm-inference.md"
+      ],
+      "title": "Parallel Collaborative ADMM Privacy Computing and Adaptive GPU Acceleration for Distributed Edge Networks"
+    },
+    "DOI:10.5220/0010359601350142": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.5220/0010359601350142",
+      "identity_tokens": [
+        "DOI:10.5220/0010359601350142"
+      ],
+      "reason": "要旨を確認した結果、本論文は複数クラウドへ分散深層学習の学習環境を自動展開するプラットフォームの論文で、対象は学習基盤の配備であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "title": "Deployment Service for Scalable Distributed Deep Learning Training on Multiple Clouds"
+    },
+    "arXiv:2102.08550": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2102.08550",
+      "identity_tokens": [
+        "arXiv:2102.08550"
+      ],
+      "reason": "要旨を確認した結果、本論文は異種クラスタ向け適応的半同期並列の分散深層学習モデルOscarsの研究で、対象は学習であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "title": "Oscars: Adaptive Semi-Synchronous Parallel Model for Distributed Deep Learning with Global View"
+    },
+    "arXiv:2408.11500": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2408.11500",
+      "identity_tokens": [
+        "arXiv:2408.11500"
+      ],
+      "reason": "要旨を確認した結果、本論文はノード特徴をスライスして分散GNN学習を行うSliceGCNの研究で、対象は学習であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+      ],
+      "title": "Slicing Input Features to Accelerate Deep Learning: A Case Study with Graph Neural Networks"
+    },
+    "arXiv:2504.10883": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2504.10883",
+      "identity_tokens": [
+        "arXiv:2504.10883"
+      ],
+      "reason": "要旨を確認した結果、本論文は可逆U-Netと可逆注意で拡散モデルの学習メモリを抑えるアーキテクチャの研究で、対象は医用画像生成モデルの学習であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/training/01-training-offload-memory-systems/2021-2104.07857-zero-infinity-breaking-the-gpu-memory-wall-for-extreme-scale-deep-learning.md"
+      ],
+      "title": "Bringing together invertible UNets with invertible attention modules for memory-efficient diffusion models"
+    },
+    "arXiv:2509.15024": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.15024",
+      "identity_tokens": [
+        "arXiv:2509.15024"
+      ],
+      "reason": "要旨を確認した結果、本論文はグラフクラスタリング向けに注意機構を復活させる手法の研究で、教師なしグラフ学習のタスク手法であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2024-2407.18003-keep-the-cost-down-a-review-on-methods-to-optimize-llm-s-kv-cache-consum.md"
+      ],
+      "title": "Attention Beyond Neighborhoods: Reviving Transformer for Graph Clustering"
+    },
+    "arXiv:2509.21619": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.21619",
+      "identity_tokens": [
+        "arXiv:2509.21619"
+      ],
+      "reason": "要旨を確認した結果、本論文はViTの事前学習途中でLoRAへ切り替えるPreLoRAの研究で、対象は学習の効率化であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/training/01-training-offload-memory-systems/2019-1910.02054-zero.md"
+      ],
+      "title": "PreLoRA: Hybrid Pre-training of Vision Transformers with Full Training and Low-Rank Adapters"
+    },
+    "arXiv:2512.14585": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.14585",
+      "identity_tokens": [
+        "arXiv:2512.14585"
+      ],
+      "reason": "要旨を確認した結果、本論文はネパール語GPT-2の学習とトークナイザ構築の研究で、低資源言語モデルの学習が主題であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+      ],
+      "title": "Towards Nepali-language LLMs: Efficient GPT training with a Nepali BPE tokenizer"
+    },
+    "arXiv:2607.20175": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.20175",
+      "identity_tokens": [
+        "arXiv:2607.20175"
+      ],
+      "reason": "要旨を確認した結果、本論文は自動運転の世界・行動モデルへ知覚事前情報を専門家ルーティングで統合するPerceptDriveの研究で、運転応用が主題であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+      ],
+      "title": "PerceptDrive: Perception Prior World-Action Modeling with Adaptive Expert Routing for End-to-End Autonomous Driving"
+    },
+    "DOI:10.1109/access.2025.3548318": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/access.2025.3548318",
+      "identity_tokens": [
+        "DOI:10.1109/access.2025.3548318"
+      ],
+      "reason": "要旨を確認した結果、本論文はスパイキングニューラルネット向け積分発火ニューロンの回路設計の論文で、回路レベルの検討であり推論システムへの技術的貢献は確認できないため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/inference/06-moe-quantization-compression/2024-2407.14417-mixture-of-experts-with-mixture-of-precisions-for-tuning-quality-of-service.md"
+      ],
+      "title": "Time-Frame Integrate-and-Fire Neuron Circuit for Low Energy Inference Hardware Spiking Neural Networks"
+    },
+    "DOI:10.1109/cict64037.2024.10899634": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/cict64037.2024.10899634",
+      "identity_tokens": [
+        "DOI:10.1109/cict64037.2024.10899634"
+      ],
+      "reason": "要旨を確認した結果、本論文は深層学習学習のGPU性能要因を分析し学習時間の予測モデルを作る研究で、対象は学習であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2302.11665-alpaserve.md"
+      ],
+      "title": "GPU-Based Performance Analysis of Deep Learning Training"
+    },
+    "DOI:10.1109/globecom54140.2023.10437397": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/globecom54140.2023.10437397",
+      "identity_tokens": [
+        "DOI:10.1109/globecom54140.2023.10437397"
+      ],
+      "reason": "要旨を確認した結果、本論文は分散深層学習のネットワーク内集約を複数スイッチで協調させるMS-INAの研究で、対象は学習時の集約通信であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "title": "Multi-Switch Cooperative In-Network Aggregation for Distributed Deep Learning"
+    },
+    "DOI:10.1109/icme59968.2025.11210148": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/icme59968.2025.11210148",
+      "identity_tokens": [
+        "DOI:10.1109/icme59968.2025.11210148"
+      ],
+      "reason": "要旨を確認した結果、本論文は連合LLM微調整の零次最適化に適応的モーメンタムを入れるFedAdamZOの研究で、対象は学習であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2407.08608-flashattention-3-fast-and-accurate-attention-with-asynchrony-and-low-pre.md"
+      ],
+      "title": "FedAdamZO: a Zeroth-order Adaptive Momentum Method for Memory-efficient Fine-tuning of Federated Large Language Models"
+    },
+    "DOI:10.1109/nnice58320.2023.10105718": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/nnice58320.2023.10105718",
+      "identity_tokens": [
+        "DOI:10.1109/nnice58320.2023.10105718"
+      ],
+      "reason": "要旨を確認した結果、本論文は分散学習の勾配通信を層別top-k疎化で計算と重ね合わせるLKGS-SGDの研究で、対象は学習であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "title": "Layer-wise Top-$k$ Gradient Sparsification for Distributed Deep Learning"
+    },
+    "DOI:10.1109/ojcs.2026.3685799": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ojcs.2026.3685799",
+      "identity_tokens": [
+        "DOI:10.1109/ojcs.2026.3685799"
+      ],
+      "reason": "要旨を確認した結果、本論文はサイバーセキュリティ等のタスク向けにオープンLLMを微調整する手法比較の研究で、学習・適応の評価が主題であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2305.14152-memory-efficient-fine-tuning-of-compressed-large-language-models-via-sub.md"
+      ],
+      "title": "Fine-Tuning Open-Source Large Language Models for Cybersecurity and IT Support: A Comparative Study on LLM Fine-Tuning Techniques"
+    },
+    "arXiv:2302.13741": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2302.13741",
+      "identity_tokens": [
+        "arXiv:2302.13741"
+      ],
+      "reason": "要旨を確認した結果、本論文は地域分散計算システムでの分散学習の通信と配置をGNNで最適化するHulkの研究で、対象は学習であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md"
+      ],
+      "title": "Hulk: Graph Neural Networks for Optimizing Regionally Distributed Computing Systems"
+    },
+    "arXiv:2411.17866": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2411.17866",
+      "identity_tokens": [
+        "arXiv:2411.17866"
+      ],
+      "reason": "要旨を確認した結果、本論文はTransformer事前学習の分散学習へ符号モーメンタムとローカルステップを組み合わせる研究で、対象は学習であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/training/01-training-offload-memory-systems/2019-1910.02054-zero.md"
+      ],
+      "title": "Distributed Sign Momentum with Local Steps for Training Transformers"
+    },
+    "arXiv:2505.22042": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.22042",
+      "identity_tokens": [
+        "arXiv:2505.22042"
+      ],
+      "reason": "要旨を確認した結果、本論文はLLMの学習サンプル順序の影響を再学習なしに推定する枠組みの研究で、対象は学習過程の分析であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md"
+      ],
+      "title": "Estimating the Effects of Sample Training Orders for Large Language Models without Retraining"
+    },
+    "arXiv:2511.08558": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2511.08558",
+      "identity_tokens": [
+        "arXiv:2511.08558"
+      ],
+      "reason": "要旨を確認した結果、本論文はスパイキングニューラルネットの復号に超次元計算を組み合わせる手法の研究で、ニューロモルフィックな分類手法が主題であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:55+00:00",
+      "last_checked_at": "2026-12-08T22:24:55+00:00",
+      "linked_from": [
+        "papers/inference/09-kernel-runtime-compilation/2024-d5ec11366816-pytorch-2-faster-machine-learning-through-dynamic-python-bytecode-transf.md"
+      ],
+      "title": "Hyperdimensional decoding of spiking neural networks"
+    },
+    "DOI:10.1109/icoin68469.2026.11480500": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/icoin68469.2026.11480500",
+      "identity_tokens": [
+        "DOI:10.1109/icoin68469.2026.11480500"
+      ],
+      "reason": "要旨を確認した結果、本論文はハイブリッドクラウドでの分散学習ワークフローを比例バッチ割当てと勾配圧縮で設計する研究で、対象は学習であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:56+00:00",
+      "last_checked_at": "2026-12-08T22:24:56+00:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2017-1712.05889-ray-a-distributed-framework-for-emerging-ai-applications.md"
+      ],
+      "title": "A Design of Distributed Training Workflow for Hybrid Cloud"
+    },
+    "arXiv:2101.08734": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2101.08734",
+      "identity_tokens": [
+        "arXiv:2101.08734"
+      ],
+      "reason": "要旨を確認した結果、本論文は分散学習のデータ取込みI/Oボトルネックを予測的プリフェッチで解くNoPFSの研究で、対象は学習時のI/Oであるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:56+00:00",
+      "last_checked_at": "2026-12-08T22:24:56+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "title": "Clairvoyant Prefetching for Distributed Machine Learning I/O"
+    },
+    "arXiv:2006.02924": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2006.02924",
+      "identity_tokens": [
+        "arXiv:2006.02924"
+      ],
+      "reason": "要旨を確認した結果、本論文は分散学習の勾配合算を適応的に行うAdasumの研究で、対象は学習アルゴリズムであるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:56+00:00",
+      "last_checked_at": "2026-12-08T22:24:56+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md"
+      ],
+      "title": "Scaling Distributed Training with Adaptive Summation"
+    },
+    "DOI:10.1002/cpe.4989": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1002/cpe.4989",
+      "identity_tokens": [
+        "DOI:10.1002/cpe.4989"
+      ],
+      "reason": "要旨を確認した結果、本論文はHorovod等の分散学習ソリューションを大規模システムで性能分析する研究で、対象は学習であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:56+00:00",
+      "last_checked_at": "2026-12-08T22:24:56+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "title": "TensorFlow at Scale: Performance and productivity analysis of distributed training with Horovod, MLSL, and Cray PE ML"
+    },
+    "DOI:10.1145/3503222.3507735": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3503222.3507735",
+      "identity_tokens": [
+        "DOI:10.1145/3503222.3507735"
+      ],
+      "reason": "要旨を確認した結果、本論文はNASのスーパーネット学習をパイプライン並列化するNASPipeの研究で、対象は学習であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:56+00:00",
+      "last_checked_at": "2026-12-08T22:24:56+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md"
+      ],
+      "title": "NASPipe: high performance and reproducible pipeline parallel supernet training via causal synchronous parallelism"
+    },
+    "DOI:10.1109/icoin68469.2026.11480581": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/icoin68469.2026.11480581",
+      "identity_tokens": [
+        "DOI:10.1109/icoin68469.2026.11480581"
+      ],
+      "reason": "要旨を確認した結果、本論文は地理分散GPUデータセンタへ学習ジョブを配置するエネルギー配慮スケジューラの研究で、対象は学習ジョブのスケジューリングであるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:56+00:00",
+      "last_checked_at": "2026-12-08T22:24:56+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2024-slo-aware-gpu-dvfs-for-energy-efficient-llm-inference-serving.md"
+      ],
+      "title": "Energy-Aware Distributed Data-Center GPU Scheduling via Constrained Hybrid SAC with Adaptive Frequency"
+    },
+    "DOI:10.1109/icassp55912.2026.11461930": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/icassp55912.2026.11461930",
+      "identity_tokens": [
+        "DOI:10.1109/icassp55912.2026.11461930"
+      ],
+      "reason": "要旨を確認した結果、本論文はモバイルIoTの計算オフロードをStackelberg型意思決定モデルで扱う研究で、汎用タスクオフロードであり推論に固有の機構はないため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:56+00:00",
+      "last_checked_at": "2026-12-08T22:24:56+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-4587313dce71-poster-pipellm-pipeline-llm-inference-on-heterogeneous-devices-with-sequ.md"
+      ],
+      "title": "G2LST: Global to Local Stackelberg Decision Model for Computation Offloading Under Mobile Internet of Things"
+    },
+    "arXiv:2307.11617": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2307.11617",
+      "identity_tokens": [
+        "arXiv:2307.11617"
+      ],
+      "reason": "要旨を確認した結果、本論文は分散機械学習の完全非同期SGDを勾配追跡で頑健化するR-FASTの研究で、対象は学習であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:56+00:00",
+      "last_checked_at": "2026-12-08T22:24:56+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "title": "Robust Fully-Asynchronous Methods for Distributed Training over General Architecture"
+    },
+    "DOI:10.1002/cpe.70021": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1002/cpe.70021",
+      "identity_tokens": [
+        "DOI:10.1002/cpe.70021"
+      ],
+      "reason": "要旨を確認した結果、本論文はRayとGPUで分散並列化したネットワーク侵入検知システムの研究で、セキュリティ応用が主題であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:56+00:00",
+      "last_checked_at": "2026-12-08T22:24:56+00:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2017-1712.05889-ray-a-distributed-framework-for-emerging-ai-applications.md"
+      ],
+      "title": "A Distributed Parallel Network Intrusion Detection System Based on Ray Framework With GPU Acceleration"
+    },
+    "DOI:10.1109/icpads60453.2023.00415": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/icpads60453.2023.00415",
+      "identity_tokens": [
+        "DOI:10.1109/icpads60453.2023.00415"
+      ],
+      "reason": "要旨を確認した結果、本論文は分散学習のネットワーク内集約にデータセンタ内の遊休サーバを使う研究で、対象は学習時の集約であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:56+00:00",
+      "last_checked_at": "2026-12-08T22:24:56+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2104.04473-efficient-large-scale-language-model-training-on-gpu-clusters-using-mega.md"
+      ],
+      "title": "Accelerating Distributed Training through In-network Aggregation with Idle Resources in Data Centers"
+    },
+    "DOI:10.55145/ajest.2026.05.01.009": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.55145/ajest.2026.05.01.009",
+      "identity_tokens": [
+        "DOI:10.55145/ajest.2026.05.01.009"
+      ],
+      "reason": "要旨を確認した結果、本論文はCIFAR-10のCNN学習をMirroredStrategyで分散化して学習時間を測る研究で、推論への具体的適用が確認できない学習単独の高速化であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:56+00:00",
+      "last_checked_at": "2026-12-08T22:24:56+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "title": "Optimizing Training Time in Deep Learning Models Using Distributed Computing Techniques"
+    },
+    "arXiv:2604.16715": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.16715",
+      "identity_tokens": [
+        "arXiv:2604.16715"
+      ],
+      "reason": "要旨を確認した結果、本論文は大規模グラフ上のGraph Transformerの分散学習を並列化戦略の自動選択で高速化する研究で、推論ではなく学習の高速化が目的であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:56+00:00",
+      "last_checked_at": "2026-12-08T22:24:56+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2104.04473-efficient-large-scale-language-model-training-on-gpu-clusters-using-mega.md"
+      ],
+      "title": "Scalable and Adaptive Parallel Training of Graph Transformer on Large Graphs"
+    },
+    "DOI:10.1109/apsec66846.2025.00099": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/apsec66846.2025.00099",
+      "identity_tokens": [
+        "DOI:10.1109/apsec66846.2025.00099"
+      ],
+      "reason": "要旨を確認した結果、本論文はオープン領域QA向けに検索文脈を抽出圧縮する学生モデルをLLM指導で訓練するQEC-LLMの研究で、QA応用の圧縮モデル学習が主題であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:56+00:00",
+      "last_checked_at": "2026-12-08T22:24:56+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2310.04408-recomp-improving-retrieval-augmented-lms-with-compression-and-selective-.md"
+      ],
+      "title": "QEC-LLM: Training Query-focused Extractive Compression Model with LLM-guiding for Open Domain QA"
+    },
+    "DOI:10.1109/globecom54140.2023.10436745": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/globecom54140.2023.10436745",
+      "identity_tokens": [
+        "DOI:10.1109/globecom54140.2023.10436745"
+      ],
+      "reason": "要旨を確認した結果、本論文はパラメータサーバ型分散DNN学習の性能モデルを構築してボトルネック検出を行う研究で、対象は学習であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:56+00:00",
+      "last_checked_at": "2026-12-08T22:24:56+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "title": "Performance Modeling and Analysis of Distributed Deep Neural Network Training with Parameter Server"
+    },
+    "DOI:10.1109/itoec63606.2025.10968368": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/itoec63606.2025.10968368",
+      "identity_tokens": [
+        "DOI:10.1109/itoec63606.2025.10968368"
+      ],
+      "reason": "要旨を確認した結果、本論文はRing-AllReduceのパラメータ同期に複数経路伝送を適用するRingMPの研究で、対象は分散学習の同期通信であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:56+00:00",
+      "last_checked_at": "2026-12-08T22:24:56+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "title": "Multi-Path Transmission for Parameter Synchronization in Distributed Deep Learning"
+    },
+    "arXiv:2610.06993": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.06993",
+      "identity_tokens": [
+        "arXiv:2610.06993"
+      ],
+      "reason": "要旨を確認した結果、本論文は進化戦略によるLLMのフルパラメータファインチューニングを難易度再重み付けで改善するDART-ESの研究で、学習手法そのものが対象であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:57+00:00",
+      "last_checked_at": "2026-12-08T22:24:57+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md"
+      ],
+      "title": "DART-ES: Difficulty-Aware Reweighting and Targeted Replay for Fine-Tuning LLMs with Evolution Strategies"
+    },
+    "arXiv:2610.15254": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.15254",
+      "identity_tokens": [
+        "arXiv:2610.15254"
+      ],
+      "reason": "要旨を確認した結果、本論文はLLM学習コーパスの重複排除・汚染検査に使うサフィックス配列をGPUで構築するCascadeの研究で、対象は学習データの索引付け基盤であり推論ではないため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:57+00:00",
+      "last_checked_at": "2026-12-08T22:24:57+00:00",
+      "linked_from": [
+        "papers/inference/05-speculative-decoding-moe/2024-2408.04678-crest-effectively-compacting-a-datastore-for-retrieval-based-speculative.md"
+      ],
+      "title": "Cascade: GPU-Accelerated Out-of-Core Suffix Array Construction for LLM Corpora"
+    },
+    "arXiv:2610.37720": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.37720",
+      "identity_tokens": [
+        "arXiv:2610.37720"
+      ],
+      "reason": "要旨を確認した結果、本論文はメモリ制約ノード上のMoE学習で専門家の保持割当てと逆伝播需要の再較正を行うLRMoEの研究で、対象は推論ではなくMoE学習であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:57+00:00",
+      "last_checked_at": "2026-12-08T22:24:57+00:00",
+      "linked_from": [
+        "papers/inference/12-moe-parallelism-communication/2025-2502.19811-comet-fine-grained-computation-communication-overlapping-for-mixture-of-experts.md"
+      ],
+      "title": "LRMoE: Demand-Side Load Re-Calibration for Efficient MoE Training on Memory-Constrained Nodes"
+    },
+    "arXiv:2610.37973": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.37973",
+      "identity_tokens": [
+        "arXiv:2610.37973"
+      ],
+      "reason": "要旨を確認した結果、本論文は推薦向けLLMの教師あり微調整の入力コストを履歴圧縮と木構造バッチで下げるMerge and Branchの研究で、学習効率化が目的であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:57+00:00",
+      "last_checked_at": "2026-12-08T22:24:57+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2511.00413-tree-training-accelerating-agentic-llms-training-via-shared-prefix-reuse.md"
+      ],
+      "title": "Merge and Branch: Efficient Tree-Structured Supervised Fine-Tuning of LLMs for Recommendation"
+    },
+    "DOI:10.3390/app12010292": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.3390/app12010292",
+      "identity_tokens": [
+        "DOI:10.3390/app12010292"
+      ],
+      "reason": "要旨を確認した結果、本論文はパラメータサーバ型分散学習の同期オーバーヘッドを非同期学習アルゴリズムSHATで削減する研究で、対象は学習であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:57+00:00",
+      "last_checked_at": "2026-12-08T22:24:57+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "title": "SHAT: A Novel Asynchronous Training Algorithm That Provides Fast Model Convergence in Distributed Deep Learning"
+    },
+    "DOI:10.1109/sbac-pad55451.2022.00013": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/sbac-pad55451.2022.00013",
+      "identity_tokens": [
+        "DOI:10.1109/sbac-pad55451.2022.00013"
+      ],
+      "reason": "要旨を確認した結果、本論文は分散深層学習の学習実行におけるサイレントデータ破損の影響を調べる信頼性研究で、推論システムへの技術的貢献はないため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:57+00:00",
+      "last_checked_at": "2026-12-08T22:24:57+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "title": "Exploring the Effects of Silent Data Corruption in Distributed Deep Learning Training"
+    },
+    "DOI:10.1109/medcom67532.2025.11405074": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/medcom67532.2025.11405074",
+      "identity_tokens": [
+        "DOI:10.1109/medcom67532.2025.11405074"
+      ],
+      "reason": "要旨を確認した結果、本論文はSpark上でデータ並列学習を回す分散深層学習の方法論の論文で、対象は大規模データ学習の実行基盤であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:57+00:00",
+      "last_checked_at": "2026-12-08T22:24:57+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "title": "Orchestrating Distributed Deep Learning atop Spark: A Systems-Centric Pathway for Scalable Big Data Training"
+    },
+    "DOI:10.12694/scpe.v21i2.1727": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.12694/scpe.v21i2.1727",
+      "identity_tokens": [
+        "DOI:10.12694/scpe.v21i2.1727"
+      ],
+      "reason": "要旨を確認した結果、本論文はハイブリッド勾配計算による分散ニューラルネット学習の精度・速度改善の研究で、対象は学習であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:57+00:00",
+      "last_checked_at": "2026-12-08T22:24:57+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "title": "A Distributed Neural Network Training Method Based on Hybrid Gradient Computing"
+    },
+    "arXiv:2309.11856": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2309.11856",
+      "identity_tokens": [
+        "arXiv:2309.11856"
+      ],
+      "reason": "要旨を確認した結果、本論文はGNN学習の活性化マップをブロック量子化で圧縮して学習メモリを削減する研究で、対象は学習時のメモリであるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:57+00:00",
+      "last_checked_at": "2026-12-08T22:24:57+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2110.02861-8-bit-optimizers-via-block-wise-quantization.md"
+      ],
+      "title": "Activation Compression of Graph Neural Networks Using Block-Wise Quantization with Improved Variance Minimization"
+    },
+    "arXiv:2509.09097": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.09097",
+      "identity_tokens": [
+        "arXiv:2509.09097"
+      ],
+      "reason": "要旨を確認した結果、本論文はオンデバイスLLMの連合ファインチューニングに差分プライバシを組み込むDP-FedLoRAの研究で、対象は学習であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:57+00:00",
+      "last_checked_at": "2026-12-08T22:24:57+00:00",
+      "linked_from": [
+        "papers/survey/09-edge-llm/2025-2410.11845-edge-llm-review.md"
+      ],
+      "title": "DP-FedLoRA: Privacy-Enhanced Federated Fine-Tuning for On-Device Large Language Models"
+    },
+    "DOI:10.1145/3712285.3759893": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3712285.3759893",
+      "identity_tokens": [
+        "DOI:10.1145/3712285.3759893"
+      ],
+      "reason": "要旨を確認した結果、本論文はHPC上のLLM学習ワークロードへ故障注入して失敗挙動と耐故障枠組みを調べる研究で、対象は学習の信頼性であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:57+00:00",
+      "last_checked_at": "2026-12-08T22:24:57+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2104.04473-efficient-large-scale-language-model-training-on-gpu-clusters-using-mega.md"
+      ],
+      "title": "Exploring and Mitigating Failure Behavior of Large Language Model Training Workloads in HPC Systems"
+    },
+    "DOI:10.1109/access.2022.3148126": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/access.2022.3148126",
+      "identity_tokens": [
+        "DOI:10.1109/access.2022.3148126"
+      ],
+      "reason": "要旨を確認した結果、本論文はパラメータサーバ方式の分散GNN学習を階層型インメモリ基盤で大規模化するGDLLの研究で、対象は学習であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:57+00:00",
+      "last_checked_at": "2026-12-08T22:24:57+00:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2017-1712.05889-ray-a-distributed-framework-for-emerging-ai-applications.md"
+      ],
+      "title": "GDLL: A Scalable and Share Nothing Architecture based Distributed Graph Neural Networks Framework"
+    },
+    "DOI:10.1109/ccgrid49817.2020.00-13": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ccgrid49817.2020.00-13",
+      "identity_tokens": [
+        "DOI:10.1109/ccgrid49817.2020.00-13"
+      ],
+      "reason": "要旨を確認した結果、本論文は分散・大規模深層学習のプログラミングモデルやツールを概観する性能分析の論文で、推論への具体的技術貢献は確認できないため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:57+00:00",
+      "last_checked_at": "2026-12-08T22:24:57+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "title": "Performance Analysis of Distributed and Scalable Deep Learning"
+    },
+    "DOI:10.1109/isit54713.2023.10206933": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/isit54713.2023.10206933",
+      "identity_tokens": [
+        "DOI:10.1109/isit54713.2023.10206933"
+      ],
+      "reason": "要旨を確認した結果、本論文は分散深層学習の並列計算へ符号化を導入してストラグラー耐性と通信削減を図る研究で、対象は学習であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:58+00:00",
+      "last_checked_at": "2026-12-08T22:24:58+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md"
+      ],
+      "title": "Coded Parallelism for Distributed Deep Learning"
+    },
+    "DOI:10.1109/tnnls.2024.3517535": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/tnnls.2024.3517535",
+      "identity_tokens": [
+        "DOI:10.1109/tnnls.2024.3517535"
+      ],
+      "reason": "要旨を確認した結果、本論文はハイパースペクトル画像解釈という遠隔センシング応用の分散学習に勾配圧縮を組み合わせた研究で、応用向け学習が主題であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:58+00:00",
+      "last_checked_at": "2026-12-08T22:24:58+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "title": "Distributed Deep Learning With Gradient Compression for Big Remote Sensing Image Interpretation"
+    },
+    "arXiv:2303.04759": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2303.04759",
+      "identity_tokens": [
+        "arXiv:2303.04759"
+      ],
+      "reason": "要旨を確認した結果、本論文は深層学習コンパイラRAFは自動微分や混合精度を含む学習ワークロードの全体最適化を対象としており、推論コンパイラではないため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:58+00:00",
+      "last_checked_at": "2026-12-08T22:24:58+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md",
+        "papers/inference/99-other-inference-systems/2020-2006.09616-dynamic-tensor-rematerialization.md"
+      ],
+      "title": "RAF: Holistic Compilation for Deep Learning Model Training"
+    },
+    "DOI:10.1109/iccc202255925.2022.9922765": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/iccc202255925.2022.9922765",
+      "identity_tokens": [
+        "DOI:10.1109/iccc202255925.2022.9922765"
+      ],
+      "reason": "要旨を確認した結果、本論文は分散深層学習フレームワークHorovodをクラウド基盤で測定評価した参照アーキテクチャ評価の研究で、対象は学習であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:58+00:00",
+      "last_checked_at": "2026-12-08T22:24:58+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "title": "Evaluation of a distributed deep learning framework as a reference architecture for a cloud environment"
+    },
+    "DOI:10.1109/tc.2025.3525604": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/tc.2025.3525604",
+      "identity_tokens": [
+        "DOI:10.1109/tc.2025.3525604"
+      ],
+      "reason": "要旨を確認した結果、本論文は分散学習の勾配集約をプログラマブルスイッチへオフロードする際の輸送プロトコルAC-ATPの研究で、対象は学習通信であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:58+00:00",
+      "last_checked_at": "2026-12-08T22:24:58+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "title": "Asynchronous Control Based Aggregation Transport Protocol for Distributed Deep Learning"
+    },
+    "arXiv:2110.02140": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2110.02140",
+      "identity_tokens": [
+        "arXiv:2110.02140"
+      ],
+      "reason": "要旨を確認した結果、本論文は分散SGDの疎な勾配集合通信をカウントスケッチで圧縮するS2 Reducerの研究で、対象は学習時の通信であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:58+00:00",
+      "last_checked_at": "2026-12-08T22:24:58+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-e4ac6d84ba9c-efficient-sparse-collective-communication-and-its-application-to-acceler.md"
+      ],
+      "title": "S2 Reducer: High-Performance Sparse Communication to Accelerate Distributed Deep Learning"
+    },
+    "arXiv:2208.02070": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2208.02070",
+      "identity_tokens": [
+        "arXiv:2208.02070"
+      ],
+      "reason": "要旨を確認した結果、本論文は圧縮済み言語モデルのファインチューニングをLearnerモジュールで効率化する研究で、対象は下流タスクへの学習・適応であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:58+00:00",
+      "last_checked_at": "2026-12-08T22:24:58+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2002.11985-compressing-large-scale-transformer-based-models-a-case-study-on-bert.md"
+      ],
+      "title": "Efficient Fine-Tuning of Compressed Language Models with Learners"
+    },
+    "arXiv:2403.11204": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2403.11204",
+      "identity_tokens": [
+        "arXiv:2403.11204"
+      ],
+      "reason": "要旨を確認した結果、本論文はモデルをGPU間に分割し合成中間ラベルで各部分を個別に学習させる分割学習の研究で、対象は学習であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:58+00:00",
+      "last_checked_at": "2026-12-08T22:24:58+00:00",
+      "linked_from": [
+        "papers/training/01-training-offload-memory-systems/2019-1910.02054-zero.md"
+      ],
+      "title": "Partitioned neural network training via synthetic intermediate labels"
+    },
+    "arXiv:2404.14632": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2404.14632",
+      "identity_tokens": [
+        "arXiv:2404.14632"
+      ],
+      "reason": "要旨を確認した結果、本論文は分散学習向けハードウェアアクセラレータの設計空間をワークロード認識で探索する研究で、対象は学習用アクセラレータ探索であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:58+00:00",
+      "last_checked_at": "2026-12-08T22:24:58+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md"
+      ],
+      "title": "Workload-Aware Hardware Accelerator Mining for Distributed Deep Learning Training"
+    },
+    "arXiv:2406.05881": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2406.05881",
+      "identity_tokens": [
+        "arXiv:2406.05881"
+      ],
+      "reason": "要旨を確認した結果、本論文は基盤モデルで報酬を合成して軽量なロボット制御方策を学習させる研究で、ロボット応用と方策学習が主題であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:58+00:00",
+      "last_checked_at": "2026-12-08T22:24:58+00:00",
+      "linked_from": [
+        "papers/inference/21-static-structured-pruning/2025-2506.01844-smolvla-a-vision-language-action-model-for-affordable-and-efficient-robo.md",
+        "papers/inference/99-other-inference-systems/2025-2506.01844-smolvla-a-vision-language-action-model-for-affordable-and-efficient-robo.md"
+      ],
+      "title": "Training Fast Robot Policies with Slow Foundation Models"
+    },
+    "DOI:10.1109/bibm58861.2023.10386023": {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/bibm58861.2023.10386023",
+      "identity_tokens": [
+        "DOI:10.1109/bibm58861.2023.10386023"
+      ],
+      "reason": "要旨を確認した結果、本論文はナノポア塩基呼出しというゲノム解析応用のTransformerモデルTransCallerの研究で、応用モデルの精度・速度が主題であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "first_checked_at": "2026-12-08T22:24:58+00:00",
+      "last_checked_at": "2026-12-08T22:24:58+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2007.04825-fast-transformers-with-clustered-attention.md"
+      ],
+      "title": "TransCaller: An End-to-end Accelerated Transformer-based Nanopore Basecaller on GPUs"
     }
   }
 }

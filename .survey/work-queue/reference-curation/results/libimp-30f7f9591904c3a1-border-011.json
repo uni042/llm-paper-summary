@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-30f7f9591904c3a1-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2401.09596",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2401.09596",
+    "identity_tokens": [
+      "arXiv:2401.09596"
+    ],
+    "reason": "要旨を確認した結果、本論文は線形加算注意を持つTransformerブロックでGANを効率化するLadaGANは生成モデルアーキテクチャ自体の設計であり、推論システムへの貢献はアーキテクチャ効率にとどまるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+    "first_checked_at": "2026-12-08T22:24:54+00:00",
+    "last_checked_at": "2026-12-08T22:24:54+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2021-2102.03902-nystr-mformer-a-nystr-m-based-algorithm-for-approximating-self-attention.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Efficient generative adversarial networks using linear additive-attention Transformers"
+  },
+  "processed_at": "2026-12-08T22:24:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-30f7f9591904",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

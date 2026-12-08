@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-48b9c2e684aa310c-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2505.02502",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2505.02502",
+    "identity_tokens": [
+      "arXiv:2505.02502"
+    ],
+    "reason": "要旨を確認した結果、本論文は公開LLM展開をインターネット規模で測定した実証研究であり、サービングの暴露状況と脆弱性の調査が中心で推論機構の提案ではないため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+    "first_checked_at": "2026-12-08T22:24:55+00:00",
+    "last_checked_at": "2026-12-08T22:24:55+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2407.12391-llm-inference-serving-survey-of-recent-advances-and-opportunities.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Unveiling the Landscape of LLM Deployment in the Wild: An Empirical Study"
+  },
+  "processed_at": "2026-12-08T22:24:55+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-48b9c2e684aa",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

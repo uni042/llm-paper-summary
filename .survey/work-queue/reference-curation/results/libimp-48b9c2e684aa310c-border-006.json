@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-48b9c2e684aa310c-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2607.26316",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2607.26316",
+    "identity_tokens": [
+      "arXiv:2607.26316"
+    ],
+    "reason": "要旨を確認した結果、本論文はMoE推論のルートブロック整列が量子化行列積の数値軌跡を決めることを単一フィクスチャで示した機構研究であり、診断的分析にとどまり改善手法の提案ではないため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+    "first_checked_at": "2026-12-08T22:24:55+00:00",
+    "last_checked_at": "2026-12-08T22:24:55+00:00",
+    "linked_from": [
+      "papers/inference/01-offload-hierarchical-memory/2026-2606.21868-wisp-working-set-moe-serving-low-resource-hardware.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Route-Block Membership Selects Packed-AWQ Arithmetic: A Controlled Single-Fixture Mechanism Study"
+  },
+  "processed_at": "2026-12-08T22:24:55+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-48b9c2e684aa",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

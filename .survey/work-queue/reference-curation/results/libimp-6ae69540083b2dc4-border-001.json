@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6ae69540083b2dc4-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/i-pact65952.2025.11307857",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/i-pact65952.2025.11307857",
+    "identity_tokens": [
+      "DOI:10.1109/i-pact65952.2025.11307857"
+    ],
+    "reason": "要旨を確認した結果、本論文は軽量LLMを消費者向けハードウェアで動かすための量子化・プルーニング・蒸留の適用研究だが、学術メタデータ向け微調整の事例研究であり推論機構の新規性は薄いため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+    "first_checked_at": "2026-12-08T22:24:55+00:00",
+    "last_checked_at": "2026-12-08T22:24:55+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2020-2004.11886-lite-transformer-with-long-short-range-attention.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Fine-Tuning and Optimizing Lightweight LLMs for Domain-Specific Use Cases"
+  },
+  "processed_at": "2026-12-08T22:24:55+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6ae69540083b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

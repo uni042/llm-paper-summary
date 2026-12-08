@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9b5dbcffa7d7e092-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/apsec66846.2025.00099",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/apsec66846.2025.00099",
+    "identity_tokens": [
+      "DOI:10.1109/apsec66846.2025.00099"
+    ],
+    "reason": "要旨を確認した結果、本論文はオープン領域QA向けに検索文脈を抽出圧縮する学生モデルをLLM指導で訓練するQEC-LLMの研究で、QA応用の圧縮モデル学習が主題であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+    "first_checked_at": "2026-12-08T22:24:56+00:00",
+    "last_checked_at": "2026-12-08T22:24:56+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2310.04408-recomp-improving-retrieval-augmented-lms-with-compression-and-selective-.md"
+    ],
+    "title": "QEC-LLM: Training Query-focused Extractive Compression Model with LLM-guiding for Open Domain QA"
+  },
+  "processed_at": "2026-12-08T22:24:56+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9b5dbcffa7d7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
