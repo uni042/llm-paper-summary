@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-08T17:34:30+00:00",
-  "record_count": 13376,
+  "updated_at": "2026-12-08T22:20:45+00:00",
+  "record_count": 13386,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -216512,21 +216512,6 @@
       "borderline_recheck_count": 0,
       "title": "Drift-Aware LLM Routing with Sparse Contexts and Shared Budgets"
     },
-    "arXiv:2612.10628": {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2612.10628",
-      "identity_tokens": [
-        "arXiv:2612.10628",
-        "id:arXiv:2612.10628",
-        "url:https://arxiv.org/abs/2612.10628"
-      ],
-      "reason": "Diagnostic protocol (StudentProbe) measuring why training-free feature caching and sparse attention behave differently on distilled few-step video diffusion models.",
-      "first_checked_at": "2026-12-08T17:34:28+00:00",
-      "last_checked_at": "2026-12-08T17:34:28+00:00",
-      "linked_from": [],
-      "borderline_recheck_count": 0,
-      "title": "StudentProbe: What Survives Distillation in Training-Free Video Diffusion Acceleration"
-    },
     "arXiv:2612.09566": {
       "classification": "borderline",
       "canonical_id": "arXiv:2612.09566",
@@ -216535,9 +216520,9 @@
         "id:arXiv:2612.09566",
         "url:https://arxiv.org/abs/2612.09566"
       ],
-      "reason": "Entropy-scheduled verifier-side policy (EAAR) for visual autoregressive speculative decoding achieving 3.69x-4.80x step compression on image generation.",
+      "reason": "要旨を確認した結果、本論文は視覚自己回帰型の画像生成における投機的デコードについて、厳密検証の棄却と緩和検証の画質劣化のジレンマに対しエントロピーで調整する信頼性制御検証EAARを提案するが、適用先は画像生成でありLLM推論システムへの貢献は手法の転用可能性にとどまるためborderlineとした。",
       "first_checked_at": "2026-12-08T17:34:29+00:00",
-      "last_checked_at": "2026-12-08T17:34:29+00:00",
+      "last_checked_at": "2026-12-08T22:20:44+00:00",
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "EAAR: Reliability-Controlled Verification for Visual Autoregressive Speculative Decoding"
@@ -216700,50 +216685,187 @@
       "borderline_recheck_count": 0,
       "title": "Reject, Resample, Repeat: Understanding Parallel Reasoning in Language Model Inference"
     },
-    "arXiv:2612.11602": {
+    "arXiv:2612.10269": {
       "classification": "borderline",
-      "canonical_id": "arXiv:2612.11602",
+      "canonical_id": "arXiv:2612.10269",
       "identity_tokens": [
-        "arXiv:2612.11602",
-        "id:arXiv:2612.11602",
-        "url:https://arxiv.org/abs/2612.11602"
+        "arXiv:2612.10269"
       ],
-      "reason": "Streaming VLM avoiding KV-cache storage of video frames via cross-attention and timestamp text tokens, though primarily centered on proactive streaming video QA datasets.",
-      "first_checked_at": "2026-12-08T17:34:30+00:00",
-      "last_checked_at": "2026-12-08T17:34:30+00:00",
+      "reason": "要旨を確認した結果、本論文は実運用エージェント向けモデルルーティングについて、プレフィックスキャッシュの課金と弱いモデルによるステップ数膨張をオフラインでモデル化し実コストで提携モデルを選ぶRelay-Routerを提案するが、対象はモデル選択の意思決定層であり推論実行系そのものへの技術的貢献は間接的なためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:20:41+00:00",
+      "last_checked_at": "2026-12-08T22:20:41+00:00",
       "linked_from": [],
       "borderline_recheck_count": 0,
-      "title": "MIRAGE: Unlocking Proactive Video Understanding from Image Streams"
+      "title": "Relay-Router: A Model Routing System for Real-World Agents"
     },
-    "arXiv:2612.10902": {
+    "arXiv:2612.10291": {
       "classification": "borderline",
-      "canonical_id": "arXiv:2612.10902",
+      "canonical_id": "arXiv:2612.10291",
       "identity_tokens": [
-        "arXiv:2612.10902",
-        "id:arXiv:2612.10902",
-        "url:https://arxiv.org/abs/2612.10902"
+        "arXiv:2612.10291"
       ],
-      "reason": "Streaming audio-visual dense video captioning framework maintaining a bounded reusable KV cache over long videos, focused largely on video captioning benchmarks.",
-      "first_checked_at": "2026-12-08T17:34:30+00:00",
-      "last_checked_at": "2026-12-08T17:34:30+00:00",
+      "reason": "要旨を確認した結果、本論文はGPU・光・CXLメモリ基盤上のLLM推論について、アーキテクチャ・システム・ハードウェア層を一組のステップ時間とコスト式で表す横断的なトークンコスト分析モデルを構築するが、内容は経済・コストの分析モデルであり実行系の機構への貢献はないためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:20:42+00:00",
+      "last_checked_at": "2026-12-08T22:20:42+00:00",
       "linked_from": [],
       "borderline_recheck_count": 0,
-      "title": "StreamScribe: Streaming Audio-Visual Dense Video Captioning for Long Videos"
+      "title": "AI Token Economics: A Cross-Layer Cost Model for LLM Inference on GPU, Optical, and CXL Memory Infrastructure"
     },
-    "arXiv:2612.11230": {
+    "arXiv:2612.10721": {
       "classification": "borderline",
-      "canonical_id": "arXiv:2612.11230",
+      "canonical_id": "arXiv:2612.10721",
       "identity_tokens": [
-        "arXiv:2612.11230",
-        "id:arXiv:2612.11230",
-        "url:https://arxiv.org/abs/2612.11230"
+        "arXiv:2612.10721"
       ],
-      "reason": "Workload-aware CPU sandbox manager (SandWeaver) decoupling interactive commands from deferred verification in RLVR coding-agent rollouts, targeting post-training rather than pure serving.",
-      "first_checked_at": "2026-12-08T17:34:30+00:00",
-      "last_checked_at": "2026-12-08T17:34:30+00:00",
+      "reason": "要旨を確認した結果、本論文はMoE推論のルーティング情報がバッチ干渉やキャッシュ・タイミングのサイドチャネルから利用者の属性等を漏らすことを示し、下限と対策機構を論じるもので、推論システムと関連は深いが主貢献はプライバシー分析と防御であり効率化機構への貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:20:42+00:00",
+      "last_checked_at": "2026-12-08T22:20:42+00:00",
       "linked_from": [],
       "borderline_recheck_count": 0,
-      "title": "SandWeaver: A Workload-aware Sandbox Service for Post-training Coding Agents"
+      "title": "The Price of Hiding the Route: Lower Bounds and Mechanisms for Routing Privacy in Mixture-of-Experts Inference"
+    },
+    "arXiv:2612.10826": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.10826",
+      "identity_tokens": [
+        "arXiv:2612.10826"
+      ],
+      "reason": "要旨を確認した結果、本論文は視覚言語モデルの推論について、擬似ラベル誘導のロジット分解で視覚トークンを学習不要に削減するPLD-Pruneを提案し計算量とメモリを減らすが、対象はVLMの視覚トークン剪定でありLLMサービング機構への貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:20:42+00:00",
+      "last_checked_at": "2026-12-08T22:20:42+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "PLD-Prune: Training-Free Visual Token Reduction via Pseudo-Label-Guided Logit Decomposition"
+    },
+    "arXiv:2612.10981": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.10981",
+      "identity_tokens": [
+        "arXiv:2612.10981"
+      ],
+      "reason": "要旨を確認した結果、本論文は定数メモリのハイブリッド推論モデルEdgeRock-4Bについて、パラメータと履歴サイズの監査、不変量の理論、介入ベース診断を行いエッジ向けトランザクション型サービングにも触れるが、中心は監査と診断でありサービング機構の具体的な貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:20:42+00:00",
+      "last_checked_at": "2026-12-08T22:20:42+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Auditing and Extending Constant-Memory Hybrid Reasoning Models: Theory, Intervention-Based Diagnostics, and Transactional Serving on EdgeRock-4B"
+    },
+    "arXiv:2612.11374": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.11374",
+      "identity_tokens": [
+        "arXiv:2612.11374"
+      ],
+      "reason": "要旨を確認した結果、本論文は自己ホスト型LLM推論サービスのエネルギー推定について、未計測GPUでも公開仕様から平均電力・トークン間遅延・サービング容量を予測するWattGPU+を提案するが、内容はサービングの計測・予測ツールの提供であり実行系の機構そのものへの貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:20:42+00:00",
+      "last_checked_at": "2026-12-08T22:20:42+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Estimating the Energy of LLM Inference Services on Unmeasured GPUs"
+    },
+    "arXiv:2612.11484": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.11484",
+      "identity_tokens": [
+        "arXiv:2612.11484"
+      ],
+      "reason": "要旨を確認した結果、本論文はオープンウェイトのマルチモーダルMoEモデルMiniMax-M4の技術報告で、ハードウェアを意識したモデル・システム協調設計やHBM容量対策にも触れるが、主貢献はモデルそのものの公開であり推論システムの機構への独立した貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:20:42+00:00",
+      "last_checked_at": "2026-12-08T22:20:42+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints"
+    },
+    "arXiv:2612.08372": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.08372",
+      "identity_tokens": [
+        "arXiv:2612.08372"
+      ],
+      "reason": "要旨を確認した結果、本論文は重みと論理プレフィックスが固定でも実行方法の違いで貪欲デコードの決定が変わる実行脆弱性をmargin-displacement geometryで分析し多様性駆動の頑健性探索のベースラインを示すもので、推論の決定性に関する計測・分析が中心でサービング機構への直接の技術的貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:20:44+00:00",
+      "last_checked_at": "2026-12-08T22:20:44+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Execution Fragility in LLM Inference: Margin-Displacement Geometry and Strong Baselines for Diversity-Driven Robustness Search"
+    },
+    "arXiv:2612.08451": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.08451",
+      "identity_tokens": [
+        "arXiv:2612.08451"
+      ],
+      "reason": "要旨を確認した結果、本論文はマルチモーダルエージェントの履歴視覚証拠の保持について、圧縮条件付き視覚適応、損失誘導のメモリ配分、キャッシュを意識した実行を統合するEffiMemを提案するが、主目的はエージェントのメモリ管理でありKVキャッシュ最適化はその一要素にとどまるためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:20:44+00:00",
+      "last_checked_at": "2026-12-08T22:20:44+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization"
+    },
+    "arXiv:2612.08643": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.08643",
+      "identity_tokens": [
+        "arXiv:2612.08643"
+      ],
+      "reason": "要旨を確認した結果、本論文はKubernetes上のエージェントAIワークロードについて、ツール実行フェーズとGPU側LLM推論フェーズで変動するフットプリントに対し使用履歴なしでリソースを適正化するプロビジョニング枠組みを提案するが、対象はクラスタ資源配分であり推論実行系そのものへの貢献は間接的なためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:20:44+00:00",
+      "last_checked_at": "2026-12-08T22:20:44+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "An AI-Native Multi-Agent Resource Provisioning Framework for Right-Sizing Agentic AI Workloads on Kubernetes"
+    },
+    "arXiv:2612.08657": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.08657",
+      "identity_tokens": [
+        "arXiv:2612.08657"
+      ],
+      "reason": "要旨を確認した結果、本論文はストリーミング映像からの3次元形状再構成について、因果注意で増え続けるKVキャッシュをフレーム単位で安定に保持し定数コスト化するOVGGT++を提案するが、適用先は視覚幾何モデルでありLLM推論システムへの貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:20:44+00:00",
+      "last_checked_at": "2026-12-08T22:20:44+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "OVGGT++: Stable KV-Cache Retention for Constant-Cost Streaming Visual Geometry"
+    },
+    "arXiv:2612.08683": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.08683",
+      "identity_tokens": [
+        "arXiv:2612.08683"
+      ],
+      "reason": "要旨を確認した結果、本論文はマルチエージェントLLMスウォームで異なるモデル族間でもKVキャッシュを介して内部状態を直接転送し単語を生成せず通信できることを示すが、主貢献はエージェント間通信の能力実証であり推論サービング機構への適用は示唆にとどまるためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:20:44+00:00",
+      "last_checked_at": "2026-12-08T22:20:44+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Universal Neuralese: Cross-Family KV-Cache Communication for Multi-Agent LLM Swarms"
+    },
+    "arXiv:2612.09458": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.09458",
+      "identity_tokens": [
+        "arXiv:2612.09458"
+      ],
+      "reason": "要旨を確認した結果、本論文は二者間セキュア計算でのLLM推論について、認可された公開指示を秘密フィールドより前に並べ替えることで因果注意のコストを下げられるかをPythia-70M/160Mの小規模実験で検証するもので、対象が特殊な暗号計算設定で規模も小さく汎用の推論システムへの貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:20:44+00:00",
+      "last_checked_at": "2026-12-08T22:20:44+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "PrefixLift: Authorized Prompt Reordering for Selective Two-Party LLM Inference"
+    },
+    "arXiv:2612.10052": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.10052",
+      "identity_tokens": [
+        "arXiv:2612.10052"
+      ],
+      "reason": "要旨を確認した結果、本論文はTransformerのKVペアが文脈とともに線形に増える問題に対し、ウィンドウ境界ごとに最新クエリで再評価してサイズが適応する更新可能なメモリRefMemを提案するが、主眼は長文脈学習のメモリ機構であり推論時の効果は学習と併記される位置づけのためborderlineとした。",
+      "first_checked_at": "2026-12-08T22:20:44+00:00",
+      "last_checked_at": "2026-12-08T22:20:44+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Training at Long Context via an Adaptive-Size Refreshable Memory"
     }
   }
 }

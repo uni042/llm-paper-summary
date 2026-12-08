@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-be2e51e1e11030d9-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.08451",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.08451",
+    "identity_tokens": [
+      "arXiv:2612.08451"
+    ],
+    "reason": "要旨を確認した結果、本論文はマルチモーダルエージェントの履歴視覚証拠の保持について、圧縮条件付き視覚適応、損失誘導のメモリ配分、キャッシュを意識した実行を統合するEffiMemを提案するが、主目的はエージェントのメモリ管理でありKVキャッシュ最適化はその一要素にとどまるためborderlineとした。",
+    "first_checked_at": "2026-12-08T22:20:44+00:00",
+    "last_checked_at": "2026-12-08T22:20:44+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization"
+  },
+  "processed_at": "2026-12-08T22:20:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-be2e51e1e110",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

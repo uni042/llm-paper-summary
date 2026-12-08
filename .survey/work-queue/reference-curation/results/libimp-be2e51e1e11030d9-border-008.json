@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-be2e51e1e11030d9-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.10052",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.10052",
+    "identity_tokens": [
+      "arXiv:2612.10052"
+    ],
+    "reason": "要旨を確認した結果、本論文はTransformerのKVペアが文脈とともに線形に増える問題に対し、ウィンドウ境界ごとに最新クエリで再評価してサイズが適応する更新可能なメモリRefMemを提案するが、主眼は長文脈学習のメモリ機構であり推論時の効果は学習と併記される位置づけのためborderlineとした。",
+    "first_checked_at": "2026-12-08T22:20:44+00:00",
+    "last_checked_at": "2026-12-08T22:20:44+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Training at Long Context via an Adaptive-Size Refreshable Memory"
+  },
+  "processed_at": "2026-12-08T22:20:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-be2e51e1e110",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
