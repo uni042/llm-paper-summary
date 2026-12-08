@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "bb45e0d9c15c6ffb03c96d44ea426070d1abd491",
+  "base_commit": "6fff8ff70a4fcf85012e683a1518bc66c7d53d3a",
   "last_full_scan_at": "2026-12-03T22:40:09+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -61936,12 +61936,39 @@
     },
     "arXiv:2309.17361": {
       "order": [
-        "2026-12-06T22:40:10+00:00",
+        "2026-12-08T11:31:52+00:00",
         "2023-2309.17361-network-memory-footprint-compression-through-jointly-learnable-codebooks-and-mappings.json"
       ],
-      "status": "already_represented",
-      "result": null,
-      "return_count": 0
+      "status": "blocked_quality",
+      "result": {
+        "schema_version": 1,
+        "artifact_type": "research",
+        "status": "blocked_quality",
+        "source_sha256": "51ac03d8117ad5a3889737e3f7bb9d44810bbe6d554d3219bc55affbb430b22c",
+        "normalized_source_sha256": null,
+        "japanese_normalized": false,
+        "blocked_path": ".survey/import-inbox/blocked/research/2023-2309.17361-network-memory-footprint-compression-through-jointly-learnable-codebooks-and-mappings.md",
+        "canonical_id": "arXiv:2309.17361",
+        "worker_completed_at": "2026-12-08T20:15:42+09:00",
+        "worker_run_key": "muse-20261208-final-ra",
+        "quality_metrics": {
+          "quality_gate_version": "2026-10-07-v1",
+          "body_chars": 4243,
+          "body_paragraphs": 26,
+          "method_chars": 1391,
+          "method_paragraphs": 5,
+          "evaluation_chars": 495,
+          "limitation_chars": 242,
+          "insufficiency_flags": [
+            "評価説明量 495 < 500"
+          ]
+        },
+        "failures": [
+          "説明不足トリガー: 評価説明量 495 < 500"
+        ],
+        "processed_at": "2026-12-08T11:31:52+00:00"
+      },
+      "return_count": 1
     },
     "arXiv:2406.15471": {
       "order": [
@@ -80331,36 +80358,47 @@
       "papers/inference/99-other-inference-systems/2024-fac14f3e6aea-implementation-of-language-models-within-an-infrastructure-designed-for-.md"
     ],
     "arxiv:2403.13835": [
+      "papers/inference/99-other-inference-systems/2024-2403.13835-smart-automatically-scaling-down-language-models-with-accuracy-guarantee.md",
       "papers/inference/99-other-inference-systems/2024-2403.13835-smart-automatically-scaling-down-language-models-with-accuracy-guarantee.md"
     ],
     "arxiv:2504.20348": [
+      "papers/inference/08-edge-on-device-llm-systems/2025-2504.20348-carboncall-sustainability-aware-function-calling-for-large-language-mode.md",
       "papers/inference/08-edge-on-device-llm-systems/2025-2504.20348-carboncall-sustainability-aware-function-calling-for-large-language-mode.md"
     ],
     "arxiv:2505.02351": [
+      "papers/inference/13-sparse-attention/2025-2505.02351-opt-gptq-an-optimized-gptq-combining-sparse-attention-and-quantization-t.md",
       "papers/inference/13-sparse-attention/2025-2505.02351-opt-gptq-an-optimized-gptq-combining-sparse-attention-and-quantization-t.md"
     ],
     "arxiv:2505.11344": [
+      "papers/inference/99-other-inference-systems/2025-2505.11344-dynamic-base-model-shift-for-delta-compression.md",
       "papers/inference/99-other-inference-systems/2025-2505.11344-dynamic-base-model-shift-for-delta-compression.md"
     ],
     "arxiv:2506.11274": [
+      "papers/inference/99-other-inference-systems/2025-2506.11274-learning-a-continue-thinking-token-for-enhanced-test-time-scaling.md",
       "papers/inference/99-other-inference-systems/2025-2506.11274-learning-a-continue-thinking-token-for-enhanced-test-time-scaling.md"
     ],
     "arxiv:2507.05731": [
+      "papers/inference/01-offload-hierarchical-memory/2025-2507.05731-a-satellite-ground-synergistic-large-vision-language-model-system-for-ea.md",
       "papers/inference/01-offload-hierarchical-memory/2025-2507.05731-a-satellite-ground-synergistic-large-vision-language-model-system-for-ea.md"
     ],
     "arxiv:2509.00217": [
+      "papers/inference/12-moe-parallelism-communication/2025-2509.00217-learning-to-shard-rl-for-co-optimizing-the-parallelism-degrees-and-per-o.md",
       "papers/inference/12-moe-parallelism-communication/2025-2509.00217-learning-to-shard-rl-for-co-optimizing-the-parallelism-degrees-and-per-o.md"
     ],
     "arxiv:2509.04162": [
+      "papers/inference/19-inference-evaluation-benchmarking/2025-2509.04162-real-time-fpga-based-transformers-vlms-for-vision-tasks-sota-designs-and.md",
       "papers/inference/19-inference-evaluation-benchmarking/2025-2509.04162-real-time-fpga-based-transformers-vlms-for-vision-tasks-sota-designs-and.md"
     ],
     "arxiv:2509.14199": [
+      "papers/inference/19-inference-evaluation-benchmarking/2025-2509.14199-dense-video-understanding-with-gated-residual-tokenization.md",
       "papers/inference/19-inference-evaluation-benchmarking/2025-2509.14199-dense-video-understanding-with-gated-residual-tokenization.md"
     ],
     "arxiv:2509.16686": [
+      "papers/inference/19-inference-evaluation-benchmarking/2025-2509.16686-eg-mla-embedding-gated-multi-head-latent-attention-for-scalable-and-effi.md",
       "papers/inference/19-inference-evaluation-benchmarking/2025-2509.16686-eg-mla-embedding-gated-multi-head-latent-attention-for-scalable-and-effi.md"
     ],
     "arxiv:2509.22984": [
+      "papers/inference/99-other-inference-systems/2025-2509.22984-from-deferral-to-learning-online-in-context-knowledge-distillation-for-l.md",
       "papers/inference/99-other-inference-systems/2025-2509.22984-from-deferral-to-learning-online-in-context-knowledge-distillation-for-l.md"
     ]
   }
