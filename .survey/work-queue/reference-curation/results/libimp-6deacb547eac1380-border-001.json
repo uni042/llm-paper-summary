@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6deacb547eac1380-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:5fdae4c5b603e0412376ec30d223bbb632778e51",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:5fdae4c5b603e0412376ec30d223bbb632778e51",
+    "identity_tokens": [
+      "SemanticScholar:5fdae4c5b603e0412376ec30d223bbb632778e51",
+      "https://www.semanticscholar.org/paper/5fdae4c5b603e0412376ec30d223bbb632778e51"
+    ],
+    "reason": "「LLM Inference Performance on Chiplet-based Architectures and Systems」は推論効率に関連する主題だが、Semantic Scholar APIが429（レート制限）を返し詳細を確認できず、規則により同APIはこのrunでは打ち切った。arXivタイトル検索でも同一論文の公開版は見つからず、一次本文を取得できないためborderlineとして記録する。再試行はしない。",
+    "first_checked_at": "2026-12-08T11:24:22+00:00",
+    "last_checked_at": "2026-12-08T11:24:22+00:00",
+    "linked_from": [
+      "pool-remaining-new.json index 214 (worker-worklist-30.json research_audit rank 88)"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "LLM Inference Performance on Chiplet-based Architectures and Systems"
+  },
+  "processed_at": "2026-12-08T11:24:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6deacb547eac",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
