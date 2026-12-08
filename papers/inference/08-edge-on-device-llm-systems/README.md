@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（183本）
+## 自動生成の論文一覧（184本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -635,6 +635,10 @@
 - **2025-05 · [A Unified and Resource-Aware Framework for Adaptive Inference Acceleration on Edge and Embedded Platforms](2025-177e2a269635-a-unified-and-resource-aware-framework-for-adaptive-inference-accelerati.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   混合精度量子化・疎な注意・動的エキスパートルーティングをトークン複雑度の推定で統合し、入力とハードウェアへ適応する推論加速フレームワーク。LLaMA-7Bで遅延58%・メモリ57%削減、Jetson Orin NXとA100の両方で評価した。
+
+- **2025-04 · [CarbonCall: Sustainability-Aware Function Calling for Large Language Models on Edge Devices](2025-2504.20348-carboncall-sustainability-aware-function-calling-for-large-language-mode.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  エッジでのLLM関数呼び出しに対し、埋め込み検索と再順位付けでツール候補を絞り、電力の炭素強度予測で電力上限を動かし、スループットが落ちたら量子化の強いモデル版へ切り替える枠組み。炭素排出を最大52%、消費電力と実行時間を30%削減する。
 
 - **2025-02 · [CoSMoEs: Compact Sparse Mixture of Experts](2025-2503.00245-cosmoes-compact-sparse-mixture-of-experts.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

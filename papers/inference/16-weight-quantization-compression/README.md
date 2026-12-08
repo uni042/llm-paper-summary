@@ -1480,6 +1480,10 @@
   実装：✓ ・ リポジトリ内被引用：1  
   ESPACEはこの順序を逆転させ、入力活性化を較正済みの低次元空間へ射影してから元の重みで学習し、推論時だけ結合則で圧縮重みへ置き換える。GPT3、Llama2、Nemotron4の複数モデルで、20〜55%程度の圧縮に対するPPL、下流精度、GEMMレイテンシ、プリフィル TTFTを評価する。
 
+- **2024-10 · [DeltaDQ: Ultra-High Delta Compression for Fine-Tuned LLMs via Group-wise Dropout and Separate Quantization](2024-2410.08666-deltadq-ultra-high-delta-compression-for-fine-tuned-llms-via-group-wise-.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  デルタ重みの中間積が均衡する性質を使い、グループ単位ドロップアウトで疎化し値域別に分離量子化することで、微調整モデルの差分を最大512倍まで圧縮する方式。
+
 - **2024-08 · [LLM-Barber: Block-Aware Rebuilder for Sparsity Mask in One-Shot for Large Language Models](2024-2408.10631-llm-barber-block-aware-rebuilder-for-sparsity-mask-in-one-shot-for-large.md)**  
   実装：[✓](https://github.com/YupengSu/LLM-Barber) ・ リポジトリ内被引用：1  
   枝刈り後のモデルで重みの重要度が変わることに着目し、ブロック単位の再構成誤差の勾配と重みの積でマスクを作り直して、重要になった重みを復活させ不要になった重みを落とす、再学習なしの一括マスク再構築。
@@ -1523,10 +1527,6 @@
 - **2024-10 · [Error Diffusion: Post Training Quantization with Block-Scaled Number Formats for Neural Networks](2024-2410.11203-error-diffusion-post-training-quantization-with-block-scaled-number-form.md)**  
   実装：[✓](https://github.com/ROCm/tensorcast) ・ リポジトリ内被引用：0  
   ブロックスケール数値形式に対応する学習後量子化手法EDを提案し、活性値の変化を伝播させながら量子化誤差を全層へ拡散させる較正と、形式エミュレーション用ライブラリTensorCastを与えた研究。
-
-- **2024-10 · [DeltaDQ: Ultra-High Delta Compression for Fine-Tuned LLMs via Group-wise Dropout and Separate Quantization](2024-2410.08666-deltadq-ultra-high-delta-compression-for-fine-tuned-llms-via-group-wise-.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  デルタ重みの中間積が均衡する性質を使い、グループ単位ドロップアウトで疎化し値域別に分離量子化することで、微調整モデルの差分を最大512倍まで圧縮する方式。
 
 - **2024-10 · [BLAST: Block-Level Adaptive Structured Matrices for Efficient Deep Neural Network Inference](2024-2410.21262-blast-block-level-adaptive-structured-matrices-for-efficient-deep-neural.md)**  
   実装：[✓](https://github.com/changwoolee/BLAST) ・ リポジトリ内被引用：0  
@@ -1681,7 +1681,7 @@
 ### 5年前（2022-01〜2022-12）
 
 - **2022-10 · [GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers](2022-2210.17323-gptq.md)**  
-  実装：[✓](https://github.com/IST-DASLab/gptq) ・ リポジトリ内被引用：902  
+  実装：[✓](https://github.com/IST-DASLab/gptq) ・ リポジトリ内被引用：903  
   二次情報に基づく誤差補償をGPU向けに再設計し、175B級LLMを数時間で3〜4bit化して単一A100実行と約3.24倍の生成高速化を実現した基礎的GPTQ研究。
 
 - **2022-11 · [SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models](2022-2211.10438-smoothquant-accurate-and-efficient-post-training-quantization-for-large-language-models.md)**  

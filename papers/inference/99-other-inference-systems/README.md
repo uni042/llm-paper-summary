@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（1042本）
+## 自動生成の論文一覧（1046本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -2253,7 +2253,7 @@
   マスク率をデータに応じて区間制限する学習方式と、清浄系列・雑音系列を特殊注意で同時処理する実装を導入した。
 
 - **2025-03 · [L1: Controlling How Long A Reasoning Model Thinks With Reinforcement Learning](2025-2503.04697-l1-controlling-how-long-a-reasoning-model-thinks-with-reinforcement-lear.md)**  
-  実装：[✓](https://github.com/cmu-l3/l1) ・ リポジトリ内被引用：70  
+  実装：[✓](https://github.com/cmu-l3/l1) ・ リポジトリ内被引用：71  
   長い思考は難問での正答率を上げ得るが、単純な問題に数千トークンを費やすと不要な逐次生成が増える。著者が提案する長さ制御方策最適化（Length Controlled Policy Optimization、LCPO）には二種類ある。指定長との平均偏差は数学課題で約3%である。
 
 - **2025-09 · [Fast-dLLM v2: Efficient Block-Diffusion LLM](2025-2509.26328-fast-dllm-v2-block-diffusion-hierarchical-cache.md)**  
@@ -2724,6 +2724,10 @@
   実装：[✓](https://github.com/3DAgentWorld/Toolkit-for-Prompt-Compression) ・ リポジトリ内被引用：1  
   本論文は、長いプロンプトを事前に短縮してLLMへ渡すテキスト入力の圧縮について、6種類の方式を同一の評価枠組みで比較する実証研究である。また、単一A6000 GPU上の圧縮器処理時間はSCRLの67ms/入力からKiSの2410ms/入力まで大きく異なる。
 
+- **2025-03 · [VQToken: Neural Discrete Token Representation Learning for Extreme Token Reduction in Video Large Language Models](2025-2503.16980-vqtoken-neural-discrete-token-representation-learning-for-extreme-token-.md)**  
+  実装：[✓](https://github.com/Hai-chao-Zhang/VQToken) ・ リポジトリ内被引用：1  
+  視覚トークンを適応型ベクトル量子化で離散コードブックへ写し、位置はトークンハッシュで保持することで、動画入力を元長の0.07〜0.14%まで縮めながら精度低下を小さく抑えた極端トークン削減の枠組み。
+
 - **2025-03 · [Union of Experts: Adapting Hierarchical Routing to Equivalently Decomposed Transformer](2025-2503.02495-union-of-experts-adapting-hierarchical-routing-to-equivalently-decompose.md)**  
   実装：[✓](https://github.com/YujiaoYang-work/UoE) ・ リポジトリ内被引用：1  
   本論文は、Mixture-of-Experts（MoE）の疎活性化をMLPブロックだけに限定せず、注意ブロックとMLPブロックをともに、機能的に等価な部分計算から構成される専門家集合へ分解するUnion-of-Experts（UoE）を提案する。
@@ -3028,6 +3032,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   ステップ数を条件として学習し、大きな1歩が多歩の合成と一致する一貫性と、区間積分した累積スカラーによる更新で、離散フローマッチングの生成を1024ステップから8ステップへ減らして同等のパープレキシティを保つ方式。
 
+- **2025-09 · [From Deferral to Learning: Online In-Context Knowledge Distillation for LLM Cascades](2025-2509.22984-from-deferral-to-learning-online-in-context-knowledge-distillation-for-l.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  強モデルが解いた問題から再利用可能な解法方略を蓄え、類似クエリで弱モデルの文脈へ差し込むInter-Cascade。静的なカスケードを推論中に学ぶ仕組みへ変え、強モデル呼出しを最大48.05%削減した。
+
 - **2025-09 · [Frame-Stacked Local Transformers For Efficient Multi-Codebook Speech Generation](2025-2509.19592-frame-stacked-local-transformers-for-efficient-multi-codebook-speech-gen.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   Koel-TTSとNanoCodecを使ったLibriTTS評価では、積層係数2で自己回帰型が従来の非積層・全コード並列方式の2.1倍、MaskGIT型が3.1倍の推論処理量を示した。
@@ -3160,6 +3168,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   MoTE（Mixture of Ternary Experts）は、画像と言語を扱うマルチモーダル言語モデルを密な事前学習済みモデルからMoEへ拡張する際、既存のFFNを高精度の共有専門家として保持し、新たな経路選択専門家だけを三値の重みで学習する方式である。
 
+- **2025-06 · [Learning a Continue-Thinking Token for Enhanced Test-Time Scaling](2025-2506.11274-learning-a-continue-thinking-token-for-enhanced-test-time-scaling.md)**  
+  実装：[✓](https://github.com/liranringel/learning-continue-thinking-token) ・ リポジトリ内被引用：0  
+  思考終了トークンの差し替えで推論を強制継続させる予算強制について、差し替える先を固定文字列ではなく専用トークンにし、その埋め込み1本だけを強化学習で学習する方法。全重み凍結のまま、Llama 8B蒸留モデルでGSM8K正解率を固定トークンの84.90%から93.78%へ引き上げた。
+
 - **2025-06 · [Hardware Accelerator for Approximation-Based Softmax and Layer Normalization in Transformers](2025-02de92d76b9a-hardware-accelerator-for-approximation-based-softmax-and-layer-normaliza.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   Softmaxの指数を区分線形近似、LayerNormの平方根をニュートン・ラフソン反復で近似し、逐次実行に着目してデータパスを共有する統合FPGAアクセラレータは、分類精度の低下1%以内でSoftmaxを最大7.6倍、LayerNormを最大2.0倍高速化する。
@@ -3244,6 +3256,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   エッジでマルチモーダルLLM（MLLM）を実行する際、画像などをトークンに変換するエンコーダ、入力トークンをまとめて処理するLLM プリフィル、出力トークンを逐次生成するデコードでは、計算とメモリの比率が大きく異なる。ただし、これらは実チップを製造して測定した数字ではなく、シミュレーション・実装設計評価に基づく比較である。
 
+- **2025-05 · [Dynamic Base model Shift for Delta Compression](2025-2505.11344-dynamic-base-model-shift-for-delta-compression.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  デルタ圧縮の基準であるベースモデルを事前学習済みモデルに固定せず、全タスク共通の圧縮ベースベクトルとタスクごとの2つのスカラー係数で動かす方法。極端な圧縮率での性能崩壊を、係数だけの低コスト学習で大きく回復させる。
+
 - **2025-05 · [Analog Foundation Models](2025-2505.09663-analog-foundation-models.md)**  
   実装：[✓](https://github.com/IBM/analog-foundation-models) ・ リポジトリ内被引用：0  
   アナログインメモリ計算のノイズと低精度の入力量子化へ大規模言語モデルを頑健化する訓練法で、知識蒸留の後にノイズ注入と重みの切り捨てと静的量子化を組み合わせ、ハードウェア現実的なノイズ下でも16ビット精度との平均差をPhi-3-miniで3.7ポイントまで縮める方式。
@@ -3271,10 +3287,6 @@
 - **2025-04 · [Bi-directional Model Cascading with Proxy Confidence](2025-2504.19391-bi-directional-model-cascading-with-proxy-confidence.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   モデルカスケードの回送判断を、小モデルの中間層由来の自信と、大モデルを呼ばずに自信を予測する補助モデルの双方向で決める方式を提案し、LLaMA-2 13B→70Bで同等精度の回送率を最大42.5%削減した研究。
-
-- **2025-03 · [VQToken: Neural Discrete Token Representation Learning for Extreme Token Reduction in Video Large Language Models](2025-2503.16980-vqtoken-neural-discrete-token-representation-learning-for-extreme-token-.md)**  
-  実装：[✓](https://github.com/Hai-chao-Zhang/VQToken) ・ リポジトリ内被引用：0  
-  視覚トークンを適応型ベクトル量子化で離散コードブックへ写し、位置はトークンハッシュで保持することで、動画入力を元長の0.07〜0.14%まで縮めながら精度低下を小さく抑えた極端トークン削減の枠組み。
 
 - **2025-03 · [Text Compression for Efficient Language Generation](2025-2503.11426-text-compression-for-efficient-language-generation.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -3343,7 +3355,7 @@
 ### 3年前（2024-01〜2024-12）
 
 - **2024-08 · [Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters](2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md)**  
-  実装：✓ ・ リポジトリ内被引用：136  
+  実装：✓ ・ リポジトリ内被引用：137  
   本論文は、大規模言語モデル（LLM）の推論時に追加の計算予算を与える場合、その予算を何回の独立サンプリング、何段の探索、何回の逐次自己修正へ割り当てるべきかを分析する。さらに、小型モデルの推論時追加計算と、約14倍大きいモデルの事前学習を浮動小数点演算回数（FLOPs）で揃えて比較する。
 
 - **2024-09 · [OLMoE: Open Mixture-of-Experts Language Models](2024-2409.02060-olmoe-open-mixture-of-experts-language-models.md)**  
@@ -3773,6 +3785,10 @@
 - **2024-04 · [CATP: Cross-Attention Token Pruning for Accuracy Preserved Multimodal Model Inference](2024-2404.08567-catp-cross-attention-token-pruning-for-accuracy-preserved-multimodal-mod.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   Q-Formerのクロス注意確率への投票でクエリトークンの重要度を決めてLLMデコーダへの入力を枝刈りし、既存の枝刈り基準より精度低下を抑えたマルチモーダル推論の圧縮方式。ただし速度実測はなく精度低下自体は大きい。
+
+- **2024-03 · [SMART: Automatically Scaling Down Language Models with Accuracy Guarantees for Reduced Processing Fees](2024-2403.13835-smart-automatically-scaling-down-language-models-with-accuracy-guarantee.md)**  
+  実装：[✓](https://github.com/saehanjo/smart-llms) ・ リポジトリ内被引用：0  
+  最上位モデルの出力との一致率に統計的な保証を付けたうえで、安いモデルへの置き換えと混合配分を自動決定するAPI推論の費用削減枠組み。プロファイリングの早期打ち切りで検証費用自体も最適化し、GPT-4単独比で最大25.6倍の費用削減を達成する。
 
 - **2024-03 · [Implementation of language models within an infrastructure designed for Natural Language Processing](2024-fac14f3e6aea-implementation-of-language-models-within-an-infrastructure-designed-for-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

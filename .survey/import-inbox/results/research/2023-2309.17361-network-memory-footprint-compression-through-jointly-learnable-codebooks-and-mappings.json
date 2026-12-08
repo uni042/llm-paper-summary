@@ -1,21 +1,28 @@
 {
   "schema_version": 1,
   "artifact_type": "research",
-  "status": "already_represented",
-  "source_sha256": "bc865e576ac12b94c8905e2513d4850de3e20693f3c16a4895ca56e8d3215f16",
+  "status": "blocked_quality",
+  "source_sha256": "51ac03d8117ad5a3889737e3f7bb9d44810bbe6d554d3219bc55affbb430b22c",
+  "normalized_source_sha256": null,
+  "japanese_normalized": false,
+  "blocked_path": ".survey/import-inbox/blocked/research/2023-2309.17361-network-memory-footprint-compression-through-jointly-learnable-codebooks-and-mappings.md",
   "canonical_id": "arXiv:2309.17361",
-  "paper_path": "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md",
-  "worker_completed_at": "2026-12-07T08:22:00+09:00",
-  "worker_run_key": "muse-20261207-rC1",
+  "worker_completed_at": "2026-12-08T20:15:42+09:00",
+  "worker_run_key": "muse-20261208-final-ra",
   "quality_metrics": {
     "quality_gate_version": "2026-10-07-v1",
-    "body_chars": 4961,
-    "body_paragraphs": 34,
-    "method_chars": 1721,
-    "method_paragraphs": 9,
-    "evaluation_chars": 961,
-    "limitation_chars": 214,
-    "insufficiency_flags": []
+    "body_chars": 4243,
+    "body_paragraphs": 26,
+    "method_chars": 1391,
+    "method_paragraphs": 5,
+    "evaluation_chars": 495,
+    "limitation_chars": 242,
+    "insufficiency_flags": [
+      "評価説明量 495 < 500"
+    ]
   },
-  "processed_at": "2026-12-06T22:40:10+00:00"
+  "failures": [
+    "説明不足トリガー: 評価説明量 495 < 500"
+  ],
+  "processed_at": "2026-12-08T11:31:52+00:00"
 }

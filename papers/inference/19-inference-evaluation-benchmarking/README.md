@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（371本）
+## 自動生成の論文一覧（374本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -1264,6 +1264,10 @@
   実装：[✓](https://github.com/ahme0599/Retrieval-of-Thought) ・ リポジトリ内被引用：0  
   過去の推論ステップを逐次辺と意味辺の思考グラフへ整理し、推論時に報酬誘導の走査で問題固有のテンプレートを動的に組み立てて生成を誘導することで、正解率を保ちながら出力トークンを最大約40%、遅延を最大82%、コストを最大59%削減する推論時効率化の枠組み。
 
+- **2025-09 · [Real Time FPGA Based Transformers & VLMs for Vision Tasks: SOTA Designs and Optimizations](2025-2509.04162-real-time-fpga-based-transformers-vlms-for-vision-tasks-sota-designs-and.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  TransformerとVLMのFPGA推論について、デバイス分類ごとの性能と効率の範囲、メモリ階層・データフロー・量子化・疎性・ツールチェーンの設計要因、VLM特有の異種計算とクロスアテンションの管理を横断整理したサーベイ。標準ベンチマークの不足が比較の障害になっている点も指摘する。
+
 - **2025-09 · [PLaMo 2 Technical Report](2025-2509.04897-plamo-2-technical-report.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   PLaMo 2 Technical Reportは、Preferred Networksが開発した日本語向け大規模言語モデル系列のアーキテクチャ、学習・蒸留、長文脈対応、推論実装と量子化をまとめた技術報告である。推論側では、31BモデルのBF16重みが約63GB、KVキャッシュが約110KB/トークンであり、32K文脈だけで約3.6GBのKVを使う。
@@ -1272,9 +1276,17 @@
   実装：[✓](https://github.com/Blacktower27/HIVTP) ・ リポジトリ内被引用：0  
   視覚エンコーダ中間層の注意で視覚トークンの重要度を測り、領域単位の大域保持と窓単位の局所保持の二段で間引く学習不要の枝刈りで、LLaVA系の初回トークン時間を最大で約半分にしスループットを最大6割上げる。
 
+- **2025-09 · [EG-MLA: Embedding-Gated Multi-head Latent Attention for Scalable and Efficient LLMs](2025-2509.16686-eg-mla-embedding-gated-multi-head-latent-attention-for-scalable-and-effi.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  圧縮したKV潜在ベクトルへトークン埋め込みのゲートを掛けて表現力を補うEG-MLA。MHA比91.6%、MLA比でも最大59.9%のKVキャッシュ削減を、精度を保ったまま達成した。
+
 - **2025-09 · [Efficient Fine-Grained GPU Performance Modeling for Distributed Deep Learning of LLM](2025-2509.22832-efficient-fine-grained-gpu-performance-modeling-for-distributed-deep-lea.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   本論文は、こうした複雑さをブラックボックスの「モデルサイズから学習時間を推定する式」だけで扱うのではなく、演算・通信プリミティブの実測回帰器と、実行依存関係を反映した時間軸モデルを組み合わせることで、実際の学習反復時間を予測する手法を提案する。
+
+- **2025-09 · [Dense Video Understanding with Gated Residual Tokenization](2025-2509.14199-dense-video-understanding-with-gated-residual-tokenization.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  高フレームレート動画のトークン化を、動きで静止領域を飛ばすゲートと場面単位の統合の二段で軽くするGRTを提案し、トークン化遅延を46.4%減らし、トークンを14%まで削減した。
 
 - **2025-09 · [Certainty-Guided Reasoning in Large Language Models: A Dynamic Thinking Budget Approach](2025-2509.07820-certainty-guided-reasoning-in-large-language-models-a-dynamic-thinking-b.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1371,7 +1383,7 @@
   多段階推論では、単一の思考連鎖（Chain-of-Thought、CoT）だけで回答すると、途中の偶然の誤りがそのまま最終回答に伝わる。自己整合性（自己整合性、SC）は同一問題から複数の思考連鎖を独立に標本化し、最終回答を多数決してこの変動を抑える。しかしSCは難しい問題にも簡単な問題にも、事前に決めた最大標本数を一律に使う。
 
 - **2024-02 · [A Comprehensive Evaluation of Quantization Strategies for Large Language Models](2024-2402.16775-a-comprehensive-evaluation-of-quantization-strategies-for-large-language.md)**  
-  実装：[✓](https://github.com/cordercorder/quant_eval) ・ リポジトリ内被引用：25  
+  実装：[✓](https://github.com/cordercorder/quant_eval) ・ リポジトリ内被引用：26  
   本論文は、新しい量子化器を提案するものではなく、既存の量子化方式をモデル能力、指示追従・整合性、推論効率という異なる観点で測り直す比較実験である。論文のSpQR実装は低ビットの値域を模擬しながら高精度形式で重みを保持しており、品質の比較には使えても実メモリ削減を実証しない。
 
 - **2024-11 · [Lynx: Enabling Efficient MoE Inference through Dynamic Batch-Aware Expert Selection](2024-2411.08982-lynx-enabling-efficient-moe-inference-through-dynamic-batch-aware-expert.md)**  

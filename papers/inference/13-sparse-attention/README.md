@@ -23,7 +23,7 @@
 - [11-llm-serving-scheduling-disaggregation](../11-llm-serving-scheduling-disaggregation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（276本）
+## 自動生成の論文一覧（277本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/13-sparse-attention/)
 
@@ -927,6 +927,10 @@
 - **2025-06 · [Accelerating Sparse Transformer Inference on GPU](2025-2506.06095-accelerating-sparse-transformer-inference-on-gpu.md)**  
   実装：[✓](https://github.com/HeyDavid633/PPoPP26-pap161-AE) ・ リポジトリ内被引用：0  
   STOF（Sparse Transformer with Operator Fusion）は、Transformerの疎な注意マスクをGPU上で実際の計算削減へ結び付けることと、注意演算の後に続く行列積・正規化・加算などの融合境界を入力形状に応じて選ぶことを、ひとつの推論実行基盤として扱う。主張は二層に分けて読む必要がある。
+
+- **2025-05 · [Opt-GPTQ: An Optimized GPTQ Combining Sparse Attention and Quantization Techniques](2025-2505.02351-opt-gptq-an-optimized-gptq-combining-sparse-attention-and-quantization-t.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  DCU上のvLLMで、グループ化クエリ注意とページ型キャッシュ管理、ALiBi、メモリプール事前確保を組み合わせ、GPTQ量子化LLaMA系モデルのスループットを最大3.47%改善した実装最適化。
 
 - **2025-02 · [Neural Attention Search](2025-2502.13251-neural-attention-search.md)**  
   実装：[✓](https://github.com/automl/NeuralAttentionSearch) ・ リポジトリ内被引用：0  

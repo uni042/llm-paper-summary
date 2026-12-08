@@ -24,7 +24,7 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
 - [02-adaptive-expert-computation-compression](../02-adaptive-expert-computation-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（93本）
+## 自動生成の論文一覧（94本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/12-moe-parallelism-communication/)
 
@@ -356,6 +356,10 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
 - **2025-08 · [Leveraging Expert Usage to Speed up LLM Inference with Expert Parallelism](2025-bd3d059f0121-leveraging-expert-usage-to-speed-up-llm-inference-with-expert-parallelis.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   エキスパートの共起確率を使って共起の多い組を別GPUへ分ける静的配置を定式化し、NP完全性の証明とマッチングによる動的選択、貪欲配置を提示する。メモリが乏しい条件では期待並列時間がランダム配置より約30パーセント下がる。
+
+- **2025-08 · [Learning to Shard: RL for Co-optimizing the Parallelism Degrees and Per-operator Sharding Dimensions in Distributed LLM Inference](2025-2509.00217-learning-to-shard-rl-for-co-optimizing-the-parallelism-degrees-and-per-o.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  並列の次数と演算子ごとの分割次元を強化学習で同時に探索し、高性能戦略の履歴から学ぶ方策で、Megatron-LMの経験則を上回る分散推論の並列化戦略を短い探索で見つける。
 
 - **2025-07 · [Photonic Fabric Platform for AI Accelerators](2025-2507.14000-photonic-fabric-platform-for-ai-accelerators.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

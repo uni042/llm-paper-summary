@@ -35,10 +35,15 @@
   "selection_reason": "LLMカスケードで類似クエリのたびに高コストな強モデルを冗長に呼ぶ問題に対し、強モデルの解法戦略を動的リポジトリに蓄積し類似検索で弱モデルの文脈に注入するInter-Cascadeを提案し、強モデル呼び出しを最大48%削減する推論時フレームワークであり、推論コスト削減への直接貢献が確認できる。",
   "semantic_scholar_id": "82f8c68b4ff6f4b6d2423069ea4869095067b627",
   "source_url": "https://arxiv.org/abs/2509.22984",
-  "status": "ready",
+  "status": "superseded",
   "title": "From Deferral to Learning: Online In-Context Knowledge Distillation for LLM Cascades",
   "type": "research",
   "venue": null,
   "workflow_version": 10,
-  "year": 2025
+  "year": 2025,
+  "superseded_at": "2026-12-08T11:34:35+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/99-other-inference-systems/2025-2509.22984-from-deferral-to-learning-online-in-context-knowledge-distillation-for-l.md",
+  "represented_canonical_id": "arXiv:2509.22984",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

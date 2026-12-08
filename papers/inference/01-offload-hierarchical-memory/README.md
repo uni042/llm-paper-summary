@@ -3,7 +3,7 @@
 GPUメモリに収まらないLLMを動かすため、主に**model weightやMoE expert**をCPU memory、peer GPU HBM、SSD / Flashなどへ置き、必要な部分だけGPUへ移す、CPU/GPUで分担して計算する、storage側で計算する研究をまとめる。KV cache固有のoffloadは [KV Cache Offload / Recomputation](../10-kv-cache-offload-recomputation/) に分離する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（157本）
+## 自動生成の論文一覧（158本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/01-offload-hierarchical-memory/)
 
@@ -531,6 +531,10 @@ GPUメモリに収まらないLLMを動かすため、主に**model weightやMoE
 - **2025-09 · [Tiny but Mighty: A Software-Hardware Co-Design Approach for Efficient Multimodal Inference on Battery-Powered Small Devices](2025-2510.05109-tiny-but-mighty-a-software-hardware-co-design-approach-for-efficient-mul.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   マルチモーダルモデルをモジュールへ分けNPUとGPUへ動的に割り振るNanomindを専用ハードウェアとゼロコピー受け渡しと混合量子化で実装し、エネルギー42.3パーセント削減と電池で最大20.8時間の動作を得る協調設計。
+
+- **2025-07 · [A Satellite-Ground Synergistic Large Vision-Language Model System for Earth Observation](2025-2507.05731-a-satellite-ground-synergistic-large-vision-language-model-system-for-ea.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  衛星の小型モデルと地上の大型モデルを、信頼度による振り分けと注意に基づく送信前圧縮で協調させるSpaceVerseを提案し、精度を平均31.2%上げながら遅延を51.2%削減した。
 
 - **2025-04 · [WindVE: Collaborative CPU-NPU Vector Embedding](2025-2504.14941-windve-collaborative-cpu-npu-vector-embedding.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
