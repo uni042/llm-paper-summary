@@ -1,7 +1,7 @@
 # Scheduled worker :00 worklist
 
 Worker: `scheduled-chat-00`  
-Generated: `2026-12-08T17:44:04+00:00`
+Generated: `2026-12-08T17:58:08+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -377,9 +377,9 @@ ready総数: **75** / 未claim総数: **75** / このworker向け: **25**
 | 325 | 51 | 1 | 1 | arXiv:2112.06126 | Neural Network Quantization for Efficient Inference: A Survey | 2021-12-08 | arXiv.org | 51 | 1 |  | [source](https://arxiv.org/abs/2112.06126) |
 | 326 | 51 | 1 | 1 | arXiv:2506.20701 | Diffusion Tree Sampling: Scalable inference-time alignment of diffusion models | 2025-06-25 | Neural Information Processing Systems | 41 | 1 |  | [source](https://arxiv.org/abs/2506.20701) |
 | 327 | 50 | 1 | 1 | arXiv:2505.12082 | Model Merging in Pre-training of Large Language Models | 2025-05-17 | Neural Information Processing Systems | 40 | 1 |  | [source](https://arxiv.org/abs/2505.12082) |
-| 328 | 48 | 1 | 1 | arXiv:1810.01021 | Large batch size training of neural networks with adversarial training and second-order information | 2018-09-27 | arXiv.org | 48 | 1 |  | [source](https://arxiv.org/abs/1810.01021) |
-| 329 | 48 | 1 | 1 | arXiv:2503.09543 | PolyPythias: Stability and Outliers across Fifty Language Model Pre-Training Runs | 2025-03-12 | International Conference on Learning Representations | 38 | 1 |  | [source](https://arxiv.org/abs/2503.09543) |
-| 330 | 47 | 1 | 1 | DOI:10.1073/pnas.2405840121 | Democratizing protein language models with parameter-efficient fine-tuning | 2024-06-20 | Proceedings of the National Academy of Sciences of the United States of America | 47 | 1 |  | [source](https://doi.org/10.1073/pnas.2405840121) |
+| 328 | 49 | 1 | 1 | arXiv:2306.00398 | Preference-grounded Token-level Guidance for Language Model Fine-tuning | 2023-06-01 | Neural Information Processing Systems | 39 | 1 |  | [source](https://arxiv.org/abs/2306.00398) |
+| 329 | 48 | 1 | 1 | arXiv:2311.13721 | Nova: Generative Language Models for Assembly Code with Hierarchical Attention and Contrastive Learning | 2023-11-22 | International Conference on Learning Representations | 38 | 1 | KV cache memory management / streaming inference / attention sinks / length extrapolation | [source](https://arxiv.org/abs/2311.13721) |
+| 330 | 48 | 1 | 1 | arXiv:2508.00413 | DC-AE 1.5: Accelerating Diffusion Model Convergence with Structured Latent Space | 2025-08-01 | IEEE International Conference on Computer Vision | 48 | 1 | PyTorch 2 torch.compileの設計と評価を報告する論文。 | [source](https://arxiv.org/abs/2508.00413) |
 | 331 | 47 | 1 | 1 | arXiv:2212.01853 | Toward Efficient Language Model Pretraining and Downstream Adaptation via Self-Evolution: A Case Study on SuperGLUE | 2022-12-04 | arXiv.org | 47 | 1 |  | [source](https://arxiv.org/abs/2212.01853) |
 | 332 | 46 | 1 | 1 | DOI:10.1016/j.ymeth.2022.04.009 | Decoding Selective Auditory Attention with EEG using A Transformer Model. | 2022-04-01 | Methods | 46 | 1 |  | [source](https://doi.org/10.1016/j.ymeth.2022.04.009) |
 | 333 | 46 | 1 | 1 | arXiv:2412.19792 | InfAlign: Inference-aware language model alignment | 2024-12-27 | International Conference on Machine Learning | 36 | 1 |  | [source](https://arxiv.org/abs/2412.19792) |

@@ -1,7 +1,7 @@
 # Scheduled worker :45 worklist
 
 Worker: `scheduled-chat-45`  
-Generated: `2026-12-08T17:44:04+00:00`
+Generated: `2026-12-08T17:58:08+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -376,9 +376,9 @@ ready総数: **75** / 未claim総数: **75** / このworker向け: **25**
 | 324 | 51 | 1 | 1 | DOI:10.1109/TCE.2023.3280165 | LKAT-GAN: A GAN for Thermal Infrared Image Colorization Based on Large Kernel and AttentionUNet-Transformer | 2023-08-01 | IEEE transactions on consumer electronics | 51 | 1 |  | [source](https://doi.org/10.1109/TCE.2023.3280165) |
 | 325 | 51 | 1 | 1 | arXiv:2406.02958 | PrE-Text: Training Language Models on Private Federated Data in the Age of LLMs | 2024-06-05 | International Conference on Machine Learning | 41 | 1 | LLM Serving / Scheduling / Disaggregation | [source](https://arxiv.org/abs/2406.02958) |
 | 326 | 50 | 1 | 1 | DOI:10.1145/3392717.3392771 | NV-group: link-efficient reduction for distributed deep learning on modern dense GPU systems | 2020-06-29 | International Conference on Supercomputing | 40 | 1 |  | [source](https://doi.org/10.1145/3392717.3392771) |
-| 327 | 49 | 1 | 1 | arXiv:2306.00398 | Preference-grounded Token-level Guidance for Language Model Fine-tuning | 2023-06-01 | Neural Information Processing Systems | 39 | 1 |  | [source](https://arxiv.org/abs/2306.00398) |
-| 328 | 48 | 1 | 1 | arXiv:2311.13721 | Nova: Generative Language Models for Assembly Code with Hierarchical Attention and Contrastive Learning | 2023-11-22 | International Conference on Learning Representations | 38 | 1 | KV cache memory management / streaming inference / attention sinks / length extrapolation | [source](https://arxiv.org/abs/2311.13721) |
-| 329 | 48 | 1 | 1 | arXiv:2508.00413 | DC-AE 1.5: Accelerating Diffusion Model Convergence with Structured Latent Space | 2025-08-01 | IEEE International Conference on Computer Vision | 48 | 1 | PyTorch 2 torch.compileの設計と評価を報告する論文。 | [source](https://arxiv.org/abs/2508.00413) |
+| 327 | 49 | 1 | 1 | arXiv:2006.04229 | Pre-training Polish Transformer-based Language Models at Scale | 2020-06-07 | International Conference on Artificial Intelligence and Soft Computing | 49 | 1 |  | [source](https://arxiv.org/abs/2006.04229) |
+| 328 | 48 | 1 | 1 | arXiv:2310.09639 | DPZero: Private Fine-Tuning of Language Models without Backpropagation | 2023-10-14 | International Conference on Machine Learning | 38 | 1 | 大規模モデル学習／分散学習メモリ最適化／DeepSpeed | [source](https://arxiv.org/abs/2310.09639) |
+| 329 | 48 | 1 | 1 | arXiv:2503.12271 | Reflect-DiT: Inference-Time Scaling for Text-to-Image Diffusion Transformers via In-Context Reflection | 2025-03-15 | IEEE International Conference on Computer Vision | 48 | 1 |  | [source](https://arxiv.org/abs/2503.12271) |
 | 330 | 47 | 1 | 1 | arXiv:2112.12786 | ELSA: Enhanced Local Self-Attention for Vision Transformer | 2021-12-23 | arXiv.org | 47 | 1 |  | [source](https://arxiv.org/abs/2112.12786) |
 | 331 | 47 | 1 | 1 | arXiv:2406.16897 | InstructPatentGPT: training patent language models to follow instructions with human feedback | 2024-05-08 | Artificial Intelligence and Law | 47 | 1 | Training / Optimizer State Quantization and Memory Reduction | [source](https://arxiv.org/abs/2406.16897) |
 | 332 | 46 | 1 | 1 | arXiv:2005.10627 | Dynamic Sparsity Neural Networks for Automatic Speech Recognition | 2020-05-16 | IEEE International Conference on Acoustics, Speech, and Signal Processing | 46 | 1 |  | [source](https://arxiv.org/abs/2005.10627) |

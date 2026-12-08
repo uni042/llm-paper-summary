@@ -1,7 +1,7 @@
 # Scheduled worker :30 worklist
 
 Worker: `scheduled-chat-30`  
-Generated: `2026-12-08T17:44:04+00:00`
+Generated: `2026-12-08T17:58:08+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -376,9 +376,9 @@ ready総数: **75** / 未claim総数: **75** / このworker向け: **25**
 | 324 | 51 | 1 | 1 | DOI:10.1049/stg2.12191 | Review of the opportunities and challenges to accelerate mass‐scale application of smart grids with large‐language models | 2024-11-06 | IET Smart Grid | 51 | 1 | state space models / selective SSM / recurrent inference / hardware-aware sequence modeling | [source](https://doi.org/10.1049/stg2.12191) |
 | 325 | 51 | 1 | 1 | arXiv:2306.02010 | Memorization Capacity of Multi-Head Attention in Transformers | 2023-06-03 | International Conference on Learning Representations | 41 | 1 |  | [source](https://arxiv.org/abs/2306.02010) |
 | 326 | 50 | 1 | 1 | DOI:10.1109/iThings/GreenCom/CPSCom/SmartData.2019.00205 | Fast Deep Learning Training through Intelligently Freezing Layers | 2019-07-01 | 2019 International Conference on Internet of Things (iThings) and IEEE Green Computing and Communications (GreenCom) and IEEE Cyber, Physical and Social Computing (CPSCom) and IEEE Smart Data (SmartData) | 50 | 1 |  | [source](https://doi.org/10.1109/iThings/GreenCom/CPSCom/SmartData.2019.00205) |
-| 327 | 49 | 1 | 1 | arXiv:2006.04229 | Pre-training Polish Transformer-based Language Models at Scale | 2020-06-07 | International Conference on Artificial Intelligence and Soft Computing | 49 | 1 |  | [source](https://arxiv.org/abs/2006.04229) |
-| 328 | 48 | 1 | 1 | arXiv:2310.09639 | DPZero: Private Fine-Tuning of Language Models without Backpropagation | 2023-10-14 | International Conference on Machine Learning | 38 | 1 | 大規模モデル学習／分散学習メモリ最適化／DeepSpeed | [source](https://arxiv.org/abs/2310.09639) |
-| 329 | 48 | 1 | 1 | arXiv:2503.12271 | Reflect-DiT: Inference-Time Scaling for Text-to-Image Diffusion Transformers via In-Context Reflection | 2025-03-15 | IEEE International Conference on Computer Vision | 48 | 1 |  | [source](https://arxiv.org/abs/2503.12271) |
+| 327 | 49 | 1 | 1 | DOI:10.1073/pnas.2405840121 | Democratizing protein language models with parameter-efficient fine-tuning | 2024-06-20 | Proceedings of the National Academy of Sciences of the United States of America | 49 | 1 |  | [source](https://doi.org/10.1073/pnas.2405840121) |
+| 328 | 48 | 1 | 1 | arXiv:1810.01021 | Large batch size training of neural networks with adversarial training and second-order information | 2018-09-27 | arXiv.org | 48 | 1 |  | [source](https://arxiv.org/abs/1810.01021) |
+| 329 | 48 | 1 | 1 | arXiv:2503.09543 | PolyPythias: Stability and Outliers across Fifty Language Model Pre-Training Runs | 2025-03-12 | International Conference on Learning Representations | 38 | 1 |  | [source](https://arxiv.org/abs/2503.09543) |
 | 330 | 47 | 1 | 1 | DOI:10.1109/EMBC46164.2021.9630210 | Gated Transformer for Decoding Human Brain EEG Signals | 2021-11-01 | Annual International Conference of the IEEE Engineering in Medicine and Biology Society | 47 | 1 | sparse attention / long-context Transformer | [source](https://doi.org/10.1109/EMBC46164.2021.9630210) |
 | 331 | 47 | 1 | 1 | arXiv:2406.15575 | Sketch-GNN: Scalable Graph Neural Networks with Sublinear Training Complexity | 2024-06-21 | Neural Information Processing Systems | 37 | 1 |  | [source](https://arxiv.org/abs/2406.15575) |
 | 332 | 46 | 1 | 1 | arXiv:1912.00120 | One-Shot Pruning of Recurrent Neural Networks by Jacobian Spectrum Evaluation | 2019-11-30 | International Conference on Learning Representations | 36 | 1 |  | [source](https://arxiv.org/abs/1912.00120) |
