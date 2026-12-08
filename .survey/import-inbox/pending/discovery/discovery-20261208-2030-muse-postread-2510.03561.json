@@ -1,0 +1,28 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261208-final-P3-postread-2510.03561",
+ "reference_main_sha": "e4e29c7437af6f0a99c92cfaa20e3a03cdb74ca8",
+ "record_count": 1,
+ "origin": "research_postread_relevance",
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2510.03561",
+   "identity_tokens": [
+    "arXiv:2510.03561",
+    "https://arxiv.org/abs/2510.03561"
+   ],
+   "title": "Reactive Transformer (RxT) - Stateful Real-Time Processing for Event-Driven Reactive Language Models",
+   "reason": "全文読解の結果、主題は固定サイズの短期メモリを持つイベント駆動型の新しい言語モデルアーキテクチャReactive Transformerの提案であり、会話コストが二乗から線形になるという主張も、検証は合成データ上の小規模な概念実証に限られる。既存モデルの推論システムを最適化する機構ではなく、新規アーキテクチャの設計と能力の実証が中心であるため境界と判定した。",
+   "source_url": "https://arxiv.org/abs/2510.03561",
+   "body_check": "research_fulltext_relevance_review: arXiv HTML全文を通読し、合成データの概念実証段階の新規アーキテクチャ提案であることを確認した",
+   "first_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-08",
+   "linked_from": [
+    "pool-remaining-new.json index 33-44 (worker P3)"
+   ]
+  }
+ ]
+}

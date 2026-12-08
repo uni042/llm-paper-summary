@@ -1,0 +1,28 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261208-final-P2-postread-2409.19745",
+ "reference_main_sha": "e4e29c7437af6f0a99c92cfaa20e3a03cdb74ca8",
+ "record_count": 1,
+ "origin": "research_postread_relevance",
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2409.19745",
+   "identity_tokens": [
+    "arXiv:2409.19745",
+    "https://arxiv.org/abs/2409.19745"
+   ],
+   "title": "PEAR: Position-Embedding-Agnostic Attention Re-weighting Enhances Retrieval-Augmented Generation with Zero Inference Overhead",
+   "reason": "全文読解の結果、主題は検索拡張生成の文脈認識を高めるための注意ヘッドの再重み付けであり、評価もRAGタスクの精度が中心である。推論オーバーヘッドがゼロという主張は効率化ではなく悪化させない性質にすぎず、スループット・遅延・メモリなど推論システムへの直接の技術的貢献は確認できないため対象外と判定した。",
+   "source_url": "https://arxiv.org/abs/2409.19745",
+   "body_check": "research_fulltext_relevance_review: arXiv HTML全文を通読し、貢献が代理タスクで同定した文脈抑制ヘッドへの学習可能な係数による再重み付けという精度改善手法であり、推論効率の改善機構を持たないことを確認した",
+   "first_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-08",
+   "linked_from": [
+    "worker-worklist research_audit (pool-remaining-new index 19-32, P2)"
+   ]
+  }
+ ]
+}

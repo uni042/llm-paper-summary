@@ -1,0 +1,28 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261208-final-P3-postread-2511.04136",
+ "reference_main_sha": "e4e29c7437af6f0a99c92cfaa20e3a03cdb74ca8",
+ "record_count": 1,
+ "origin": "research_postread_relevance",
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2511.04136",
+   "identity_tokens": [
+    "arXiv:2511.04136",
+    "https://arxiv.org/abs/2511.04136"
+   ],
+   "title": "Implementation of transformer-based LLMs with large-scale optoelectronic neurons on a CMOS compatible platform",
+   "reason": "全文読解の結果、主題はCMOS互換プラットフォーム上の大規模光電子ニューロンというデバイス実装の提案と数値解析であり、GPT-3級で12.6POPSや74TOPS/Wという数値も実測ではなく解析上の見積もりである。推論ハードウェアの方向性はあるが、デバイス物理と回路構成が中心で、実機の推論システムとしての実装や評価がなく、推論システムへの直接の技術的貢献は弱いため境界と判定した。",
+   "source_url": "https://arxiv.org/abs/2511.04136",
+   "body_check": "research_fulltext_relevance_review: arXiv PDF全文を通読し、数値解析中心のデバイス提案で実機推論評価がないことを確認した",
+   "first_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-08",
+   "linked_from": [
+    "pool-remaining-new.json index 33-44 (worker P3)"
+   ]
+  }
+ ]
+}

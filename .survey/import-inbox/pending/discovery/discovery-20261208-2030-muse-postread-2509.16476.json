@@ -1,0 +1,28 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261208-final-P2-postread-2509.16476",
+ "reference_main_sha": "e4e29c7437af6f0a99c92cfaa20e3a03cdb74ca8",
+ "record_count": 1,
+ "origin": "research_postread_relevance",
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2509.16476",
+   "identity_tokens": [
+    "arXiv:2509.16476",
+    "https://arxiv.org/abs/2509.16476"
+   ],
+   "title": "GazeVLM: Gaze-Guided Foveated Inference for Efficient Vision-Language Models",
+   "reason": "全文読解の結果、視覚トークンを最大84.2パーセント削減しプリフィルを最大11.6倍高速化する効率化はあるが、その駆動信号がウェアラブル機器で計測した人間の視線という特殊な外部入力に依存し、視線が得られない通常のVLM推論へは適用できない。機構が視線入力という応用条件に強く結びついているため境界と判定した。",
+   "source_url": "https://arxiv.org/abs/2509.16476",
+   "body_check": "research_fulltext_relevance_review: arXiv HTML全文を通読し、視覚トークン削減の機構が計測済み視線によるROI抽出とGaze-2SCALE表現に依存し、視線計測を前提とする応用条件でのみ成立することを確認した",
+   "first_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-08",
+   "linked_from": [
+    "worker-worklist research_audit (pool-remaining-new index 19-32, P2)"
+   ]
+  }
+ ]
+}

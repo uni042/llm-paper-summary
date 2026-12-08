@@ -1,0 +1,28 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261208-final-P2-postread-2511.00086",
+ "reference_main_sha": "e4e29c7437af6f0a99c92cfaa20e3a03cdb74ca8",
+ "record_count": 1,
+ "origin": "research_postread_relevance",
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2511.00086",
+   "identity_tokens": [
+    "arXiv:2511.00086",
+    "https://arxiv.org/abs/2511.00086"
+   ],
+   "title": "Generalizing Test-time Compute-optimal Scaling as an Optimizable Graph",
+   "reason": "全文読解の結果、主題は複数LLMの協調グラフとしてテスト時計算の配分を探索する枠組みと、LLMエージェントによるグラフ探索の最適化であり、評価も数学・推論タスクの精度と探索効率が中心である。FLOPs予算や遅延目的は扱うものの、推論実行・サービング・メモリなど推論システムの機構そのものへの貢献は間接的で、境界と判定した。",
+   "source_url": "https://arxiv.org/abs/2511.00086",
+   "body_check": "research_fulltext_relevance_review: arXiv HTML全文を通読し、貢献がテスト時スケーリングのグラフ定式化とAgent-REINFORCEによる探索であり、推論システムの実行機構ではなく計算配分の探索手法であることを確認した",
+   "first_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-08",
+   "linked_from": [
+    "worker-worklist research_audit (pool-remaining-new index 19-32, P2)"
+   ]
+  }
+ ]
+}

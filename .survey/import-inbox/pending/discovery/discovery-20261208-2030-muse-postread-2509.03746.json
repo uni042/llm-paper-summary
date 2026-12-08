@@ -1,0 +1,28 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261208-final-P2-postread-2509.03746",
+ "reference_main_sha": "e4e29c7437af6f0a99c92cfaa20e3a03cdb74ca8",
+ "record_count": 1,
+ "origin": "research_postread_relevance",
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2509.03746",
+   "identity_tokens": [
+    "arXiv:2509.03746",
+    "https://arxiv.org/abs/2509.03746"
+   ],
+   "title": "Efficient Item ID Generation for Large-Scale LLM-based Recommendation",
+   "reason": "全文読解の結果、アイテムIDを単一トークン化し2段階ソフトマックスで1ステップデコードする工夫により推論を5〜14倍高速化するが、機構全体が大規模推薦カタログのアイテム語彙に特化しており、評価もAmazon推薦データセットのRecallとNDCGが中心である。主目的が推薦応用であり推論機構の一般性が限られるため境界と判定した。",
+   "source_url": "https://arxiv.org/abs/2509.03746",
+   "body_check": "research_fulltext_relevance_review: arXiv HTML全文を通読し、高速化の機構が推薦カタログのアイテムID表現とクラスタ化されたソフトマックスに特化し、汎用のLLM推論への転用が示されていないことを確認した",
+   "first_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-08",
+   "linked_from": [
+    "worker-worklist research_audit (pool-remaining-new index 19-32, P2)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261208-final-P1-postread-2602.17155",
+ "reference_main_sha": "e4e29c7437af6f0a99c92cfaa20e3a03cdb74ca8",
+ "record_count": 1,
+ "origin": "research_postread_relevance",
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2602.17155",
+   "identity_tokens": [
+    "arXiv:2602.17155",
+    "https://arxiv.org/abs/2602.17155"
+   ],
+   "title": "Powering Up Zeroth-Order Training via Subspace Gradient Orthogonalization",
+   "reason": "全文読解の結果、主題はゼロ次最適化による学習・ファインチューニングの勾配推定を、部分空間射影とMuon式のスペクトル直交化で改善する学習手法であり、評価もSST-2やCIFAR-100のファインチューニング精度とクエリ数・学習時間である。メモリ効率の主張も逆伝播を避ける学習時のもので、推論実行・サービング・デコードなど推論システムへの具体的適用は本文中に確認できず、学習単独の高速化として対象範囲外と判定した。",
+   "source_url": "https://arxiv.org/abs/2602.17155",
+   "body_check": "research_fulltext_relevance_review: arXiv HTML全文（v3）を通読し、ZO-Muonの機構（部分空間射影と勾配直交化）と評価（LLM／ViTファインチューニングの精度・クエリ効率）がすべて学習過程を対象とし、推論システムへの適用記述がないことを確認した。",
+   "first_checked_at": "2026-12-08T20:30:00+09:00",
+   "last_checked_at": "2026-12-08T20:30:00+09:00",
+   "linked_from": [
+    "worker-worklist research_audit (pool-remaining-new.json)"
+   ],
+   "worklist_rank": 1
+  }
+ ]
+}

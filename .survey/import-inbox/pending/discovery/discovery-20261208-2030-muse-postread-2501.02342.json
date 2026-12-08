@@ -1,0 +1,28 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261208-final-P2-postread-2501.02342",
+ "reference_main_sha": "e4e29c7437af6f0a99c92cfaa20e3a03cdb74ca8",
+ "record_count": 1,
+ "origin": "research_postread_relevance",
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2501.02342",
+   "identity_tokens": [
+    "arXiv:2501.02342",
+    "https://arxiv.org/abs/2501.02342"
+   ],
+   "title": "Optimizing Small Language Models for In-Vehicle Function-Calling",
+   "reason": "全文読解の結果、主題は車載機能呼び出しという特定用途への小規模言語モデルの適応であり、構造化枝刈り・回復学習・量子化はいずれも既存手法の適用で、評価も車載タスクの精度と毎秒11トークンの生成速度が中心である。推論システム一般への新しい機構の貢献は薄く、応用主目的として境界と判定した。",
+   "source_url": "https://arxiv.org/abs/2501.02342",
+   "body_check": "research_fulltext_relevance_review: arXiv HTML全文を通読し、手法がPhi-3 miniへの既存の構造化枝刈り・ヒーリング・量子化の適用であり、主眼が車載機能呼び出しのタスク精度と車載実装にあることを確認した",
+   "first_checked_at": "2026-12-08",
+   "last_checked_at": "2026-12-08",
+   "linked_from": [
+    "worker-worklist research_audit (pool-remaining-new index 19-32, P2)"
+   ]
+  }
+ ]
+}
