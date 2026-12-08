@@ -1,0 +1,29 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261208-final-T",
+ "reference_main_sha": "e4e29c7437af6f0a99c92cfaa20e3a03cdb74ca8",
+ "record_count": 1,
+ "origin": "research_prescreen_relevance",
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1145/3696443.3708944",
+   "identity_tokens": [
+    "DOI:10.1145/3696443.3708944",
+    "https://doi.org/10.1145/3696443.3708944"
+   ],
+   "title": "CUrator: An Efficient LLM Execution Engine with Optimized Integration of CUDA Libraries",
+   "reason": "「CUrator: An Efficient LLM Execution Engine with Optimized Integration of CUDA Libraries」は推論効率に関連する主題で、OpenAlex上はOA扱いだが、OAロケーションは出版社ページのみで、リポジトリ等の公開PDFは確認できず、出版社ページは403または購読制で本文へ到達できなかった。一次本文を取得できないため、OA本文なしを理由にborderlineとして記録する。再試行はしない。",
+   "source_url": "https://doi.org/10.1145/3696443.3708944",
+   "body_check": "prescreen_oa_unavailable: OpenAlex（is_oa=true、best_oa_locationは出版社ページ）→出版社ページ（403／購読制）→arXivタイトル検索（同一論文なし、または対象外）の順に確認し、公開本文へ到達できなかった。本文未読。",
+   "first_checked_at": "2026-12-08T20:55:00+09:00",
+   "last_checked_at": "2026-12-08T20:55:00+09:00",
+   "linked_from": [
+    "pool-remaining-new.json index 198 (worker-worklist-30.json research_audit rank 63)"
+   ],
+   "worklist_rank": 63
+  }
+ ]
+}
