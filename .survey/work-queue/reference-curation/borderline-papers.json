@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-07T22:19:07+00:00",
-  "record_count": 13221,
+  "updated_at": "2026-12-08T11:18:40+00:00",
+  "record_count": 13257,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -214461,6 +214461,474 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Distillation Without Completion: Decoupling On-Policy Distillation from Full Vocabularies and Full Rollouts"
+    },
+    "DOI:10.1109/cloudcom67567.2025.11331339": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/cloudcom67567.2025.11331339",
+      "identity_tokens": [
+        "DOI:10.1109/cloudcom67567.2025.11331339"
+      ],
+      "reason": "エッジAI向けにカーネルレベルのゼロコピーでモデルをオンデマンドロードするModelMapの論文だが、公開本文がclosedで取得できず、ロード機構と評価を一次全文で確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-08T11:18:35+00:00",
+      "last_checked_at": "2026-12-08T11:18:35+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "ModelMap: Kernel-Level Zero-Copy On-Demand Model Loading for Edge AI"
+    },
+    "SemanticScholar:0c0ace90cb398b60e096db8b8fac21267cb3a8d3": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:0c0ace90cb398b60e096db8b8fac21267cb3a8d3",
+      "identity_tokens": [
+        "SemanticScholar:0c0ace90cb398b60e096db8b8fac21267cb3a8d3"
+      ],
+      "reason": "次文予測で推論を高速・長文・高精度にするSentenceVAEの論文だが、Semantic Scholarの公開PDFはなく、OpenAlex題名検索も429で打ち切りとなり、一次全文で機構と評価を確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-08T11:18:35+00:00",
+      "last_checked_at": "2026-12-08T11:18:35+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "SentenceVAE: Faster, Longer and More Accurate Inference with Next-sentence Prediction for Large Language Models"
+    },
+    "DOI:10.1109/icce-asia67487.2025.11263662": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icce-asia67487.2025.11263662",
+      "identity_tokens": [
+        "DOI:10.1109/icce-asia67487.2025.11263662"
+      ],
+      "reason": "マルチPIMでのLLM推論の動的オフロード最適化の論文だが、公開本文がclosedで取得できず、オフロード方策と評価を一次全文で確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-08T11:18:36+00:00",
+      "last_checked_at": "2026-12-08T11:18:36+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Dynamic Offloading Optimization for Multi-Pim LLM Inference"
+    },
+    "DOI:10.1109/access.2026.3678895": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/access.2026.3678895",
+      "identity_tokens": [
+        "DOI:10.1109/access.2026.3678895"
+      ],
+      "reason": "資源制約NPU向けリアルタイム音声翻訳のソフトウェア・ハードウェア協調設計で、主題は音声翻訳タスク側の実装であり、IEEE Accessの公開PDFも502で取得できず、LLM推論への直接貢献を確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-08T11:18:36+00:00",
+      "last_checked_at": "2026-12-08T11:18:36+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Software–Hardware Co-Design for Real-Time Speech Translation on Resource-Constrained NPUs"
+    },
+    "DOI:10.1145/3676536.3676837": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3676536.3676837",
+      "identity_tokens": [
+        "DOI:10.1145/3676536.3676837"
+      ],
+      "reason": "転置可能なデジタルSRAM CIMでTransformerを加速するアーキテクチャ論文だが、ACMの公開PDFは403で取得できず、リポジトリ版もなく、データフローと評価を一次全文で確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-08T11:18:36+00:00",
+      "last_checked_at": "2026-12-08T11:18:36+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "TP-DCIM: Transposable Digital SRAM CIM Architecture for Energy Efficient and High Throughput Transformer Acceleration"
+    },
+    "DOI:10.1109/ecie65947.2025.11086814": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ecie65947.2025.11086814",
+      "identity_tokens": [
+        "DOI:10.1109/ecie65947.2025.11086814"
+      ],
+      "reason": "協調エッジ環境でヘッド選択を動的に行うTransformer推論の論文だが、公開本文がclosedで取得できず、選択機構と評価を一次全文で確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-08T11:18:36+00:00",
+      "last_checked_at": "2026-12-08T11:18:36+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "ETDH: Efficient Transformer Inference with Dynamic Head Selection in Collaborative Edge Environments"
+    },
+    "DOI:10.1109/dsn48063.2020.00036": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/dsn48063.2020.00036",
+      "identity_tokens": [
+        "DOI:10.1109/dsn48063.2020.00036"
+      ],
+      "reason": "分散機械学習サービスグラフの高可用性に関する論文で、主題は推論性能ではなく障害時の可用性であり、公開本文もclosedで取得できず、推論システムへの直接の効率貢献を確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-08T11:18:36+00:00",
+      "last_checked_at": "2026-12-08T11:18:36+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "HAMS: High Availability for Distributed Machine Learning Service Graphs"
+    },
+    "SemanticScholar:241680de8426f35071a4402992f35ea6cea4d2b3": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:241680de8426f35071a4402992f35ea6cea4d2b3",
+      "identity_tokens": [
+        "SemanticScholar:241680de8426f35071a4402992f35ea6cea4d2b3"
+      ],
+      "reason": "LL(1)文法による扱いやすい制約付き生成の論文で、主題は文法制約の形式的な扱いであり、Semantic Scholarの公開PDFリンクは空で本文を取得できず、推論システムへの性能機構を確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-08T11:18:36+00:00",
+      "last_checked_at": "2026-12-08T11:18:36+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Tractable Constrained Generation with LL(1) Grammars"
+    },
+    "SemanticScholar:239589a76e90688d92a3f9e487054f95554f8b07": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:239589a76e90688d92a3f9e487054f95554f8b07",
+      "identity_tokens": [
+        "SemanticScholar:239589a76e90688d92a3f9e487054f95554f8b07"
+      ],
+      "reason": "エッジでTransformerを頑健に分割学習するEASTERの記録で、主題は分割学習であり推論実行の機構ではなく、Semantic Scholarの公開PDFもなく、一次全文を確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-08T11:18:37+00:00",
+      "last_checked_at": "2026-12-08T11:18:37+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "UvA-DARE (Digital Academic Repository) EASTER: Learning to Split Transformers at the Edge Robustly"
+    },
+    "DOI:10.1109/ieeedata.2025.3552083": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ieeedata.2025.3552083",
+      "identity_tokens": [
+        "DOI:10.1109/ieeedata.2025.3552083"
+      ],
+      "reason": "エッジデバイス向け生成AIベンチマークのデータセット記述論文であり、推論システムの機構そのものではなく計測用データの提供が中心で、公開本文もIEEE側で取得できず、推論効率への直接の技術貢献を一次全文で確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-08T11:18:37+00:00",
+      "last_checked_at": "2026-12-08T11:18:37+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Descriptor: Benchmark Dataset for Generative AI on Edge Devices (BeDGED)"
+    },
+    "SemanticScholar:acaaa08dba4a23b0b68a2c455ded10f7146674b6": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:acaaa08dba4a23b0b68a2c455ded10f7146674b6",
+      "identity_tokens": [
+        "SemanticScholar:acaaa08dba4a23b0b68a2c455ded10f7146674b6"
+      ],
+      "reason": "報酬誘導型の投機的デコードでLLM推論を効率化する論文だが、UvA-DAREリポジトリ記録でSemantic Scholarの公開PDFはなく、一次全文で受理機構と評価を確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-08T11:18:37+00:00",
+      "last_checked_at": "2026-12-08T11:18:37+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "UvA-DARE (Digital Academic Repository) Reward-Guided Speculative Decoding for Efficient LLM Reasoning"
+    },
+    "DOI:10.1109/iseda65950.2025.11100292": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iseda65950.2025.11100292",
+      "identity_tokens": [
+        "DOI:10.1109/iseda65950.2025.11100292"
+      ],
+      "reason": "エッジ機器上のGPT加速のためのバッチ・ブロック並列とデュアルNoCスケジューリングの論文だが、公開本文がclosedで取得できず、並列化機構と評価を一次全文で確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-08T11:18:37+00:00",
+      "last_checked_at": "2026-12-08T11:18:37+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "BBP-DNS: Batch-Block Parallelism and Dual-NoC Scheduling for Accelerating GPT on Edge Devices"
+    },
+    "DOI:10.1109/aicas54282.2022.9869924": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/aicas54282.2022.9869924",
+      "identity_tokens": [
+        "DOI:10.1109/aicas54282.2022.9869924"
+      ],
+      "reason": "自己注意のエネルギー効率化を狙うハードウェア寄りの論文だが、リポジトリ版はZORAのボット確認とKTH DiVAの全文リンク切れで取得できず、出版社版も公開されておらず、機構と評価を一次全文で確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-08T11:18:37+00:00",
+      "last_checked_at": "2026-12-08T11:18:37+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Enabling Energy-Efficient Inference for Self-Attention Mechanisms in Neural Networks"
+    },
+    "DOI:10.1109/flta67013.2025.11336447": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/flta67013.2025.11336447",
+      "identity_tokens": [
+        "DOI:10.1109/flta67013.2025.11336447"
+      ],
+      "reason": "LoRAエキスパートのホットスワップとルーティングによる連合学習の効率化が主題で、学習側の仕組みが中心であり、公開本文もclosedで取得できず、推論サービングへの直接貢献を確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-08T11:18:37+00:00",
+      "last_checked_at": "2026-12-08T11:18:37+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "FedLoRASwitch: Efficient Federated Learning via LoRA Expert Hotswapping and Routing"
+    },
+    "DOI:10.1117/12.3061241": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1117/12.3061241",
+      "identity_tokens": [
+        "DOI:10.1117/12.3061241"
+      ],
+      "reason": "学習・推論統合基盤でのLLM投機的推論を扱う論文だが、公開本文がclosedで取得できず、投機機構と評価条件を一次全文で確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-08T11:18:37+00:00",
+      "last_checked_at": "2026-12-08T11:18:37+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Research on LLM speculative inference in training-inference integrated computing infrastructure scenarios"
+    },
+    "DOI:10.1109/hdis60872.2023.10499636": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/hdis60872.2023.10499636",
+      "identity_tokens": [
+        "DOI:10.1109/hdis60872.2023.10499636"
+      ],
+      "reason": "遊休資源を使ってLLM推論効率を上げるLeftoverの論文だが、公開本文がclosedで取得できず、資源活用の機構と評価を一次全文で確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-08T11:18:37+00:00",
+      "last_checked_at": "2026-12-08T11:18:37+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Leftover: Improving Large Language Model Inference Efficiency by Leveraging Idle Resources"
+    },
+    "DOI:10.1145/3735654.3735937": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3735654.3735937",
+      "identity_tokens": [
+        "DOI:10.1145/3735654.3735937"
+      ],
+      "reason": "GPU外実行のためのバッファ管理を扱うBuffer Managementの論文だが、ACMの公開PDFは403で取得できず、バッファ方策と評価を一次全文で確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-08T11:18:38+00:00",
+      "last_checked_at": "2026-12-08T11:18:38+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Buffer Management for Out-of-GPU LLM Execution"
+    },
+    "DOI:10.1109/access.2024.3470512": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/access.2024.3470512",
+      "identity_tokens": [
+        "DOI:10.1109/access.2024.3470512"
+      ],
+      "reason": "心理言語学でトークンオーバーヘッドを減らすLinguaShrinkの論文で、主題は入力トークン削減の言語処理側にあり、IEEE Accessの公開PDFもステージング経路が502で取得できず、推論システム機構を確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-08T11:18:38+00:00",
+      "last_checked_at": "2026-12-08T11:18:38+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "LinguaShrink: Reducing Token Overhead With Psycholinguistics"
+    },
+    "DOI:10.1049/ell2.70137": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1049/ell2.70137",
+      "identity_tokens": [
+        "DOI:10.1049/ell2.70137"
+      ],
+      "reason": "融合カーネルとビットレベル冗長性除去によるエネルギー効率のよい注意加速器BLADEの論文だが、Wileyの公開PDFは403で、プレプリント版も403で取得できず、機構と評価を一次全文で確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-08T11:18:38+00:00",
+      "last_checked_at": "2026-12-08T11:18:38+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "BLADE: Energy‐efficient attention accelerator with fused kernel and bit‐level redundancy elimination"
+    },
+    "DOI:10.1109/ic3ina68387.2025.11325643": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ic3ina68387.2025.11325643",
+      "identity_tokens": [
+        "DOI:10.1109/ic3ina68387.2025.11325643"
+      ],
+      "reason": "政府アーカイブ知識グラフへの質問応答のためのトポロジー配慮キャッシュの論文で、主題は知識グラフ質問応答側であり、公開本文もclosedで、LLM推論機構への直接貢献を確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-08T11:18:38+00:00",
+      "last_checked_at": "2026-12-08T11:18:38+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "SKV-Cache: A Topology-Aware Cache Framework for Efficient Question Answering over Governmental Archival KGs"
+    },
+    "DOI:10.1109/tpds.2024.3466913": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tpds.2024.3466913",
+      "identity_tokens": [
+        "DOI:10.1109/tpds.2024.3466913"
+      ],
+      "reason": "大規模DNNモデルの分散実行スケジュール構成の論文だが、対象は汎用DNNの分散実行であり、OpenAlex・Unpaywallともclosedで本文を取得できず、LLM推論への具体的な適用を確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-08T11:18:38+00:00",
+      "last_checked_at": "2026-12-08T11:18:38+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Efficient Schedule Construction for Distributed Execution of Large DNN Models"
+    },
+    "DOI:10.1109/socc62300.2024.10737795": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/socc62300.2024.10737795",
+      "identity_tokens": [
+        "DOI:10.1109/socc62300.2024.10737795"
+      ],
+      "reason": "TransformerのGELU活性化をMSDF演算で高速化するハードウェア加速器の論文だが、OpenAlex・Unpaywallともclosedで公開本文がなく、回路方式と評価条件を一次全文で確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-08T11:18:39+00:00",
+      "last_checked_at": "2026-12-08T11:18:39+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "GELU-MSDF: A Hardware Accelerator for Transformer’s GELU Activation Function Using Most Significant Digit First Computation"
+    },
+    "DOI:10.23919/isc.2025.11018266": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.23919/isc.2025.11018266",
+      "identity_tokens": [
+        "DOI:10.23919/isc.2025.11018266"
+      ],
+      "reason": "LLM向けにレール最適化したPCIeトポロジの論文だが、公開本文がclosedで取得できず、トポロジの機構と推論性能への効果を一次全文で確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-08T11:18:39+00:00",
+      "last_checked_at": "2026-12-08T11:18:39+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Rail Optimized PCIe Topologies for LLMs"
+    },
+    "SemanticScholar:6ba19b8188dab40ae4d6d06153f95d28be9c65c9": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:6ba19b8188dab40ae4d6d06153f95d28be9c65c9",
+      "identity_tokens": [
+        "SemanticScholar:6ba19b8188dab40ae4d6d06153f95d28be9c65c9"
+      ],
+      "reason": "分散機械学習を加速する量子化AllReduce（EQuARX）の論文だが、主題は学習側の集合通信であり、Semantic Scholarの公開PDFもなく、推論への直接適用を一次全文で確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-08T11:18:39+00:00",
+      "last_checked_at": "2026-12-08T11:18:39+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "EQuARX: E fﬁcient Qu antized A ll R educe in X LA for Distributed Machine Learning Acceleration"
+    },
+    "DOI:10.1109/edgecom66327.2025.00030": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/edgecom66327.2025.00030",
+      "identity_tokens": [
+        "DOI:10.1109/edgecom66327.2025.00030"
+      ],
+      "reason": "TEEを使うオンデバイス言語モデルの適応的レイヤリングSEALの論文だが、公開本文がclosedで取得できず、レイヤリング機構と推論費用を一次全文で確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-08T11:18:39+00:00",
+      "last_checked_at": "2026-12-08T11:18:39+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "SEAL: Secure and Efficient Adaptive Layering for On-Device Language Models with TEE"
+    },
+    "DOI:10.1145/3762660": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3762660",
+      "identity_tokens": [
+        "DOI:10.1145/3762660"
+      ],
+      "reason": "深層学習推論のテンソル演算子を高並列に生成するSwiftの論文だが、ACMの公開PDFは403で取得できず、コード生成機構と評価を一次全文で確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-08T11:18:39+00:00",
+      "last_checked_at": "2026-12-08T11:18:39+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Swift: High Parallelism Program Generation of Tensor Operators for Accelerating Deep Learning Inference"
+    },
+    "DOI:10.1145/3676536.3697137": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3676536.3697137",
+      "identity_tokens": [
+        "DOI:10.1145/3676536.3697137"
+      ],
+      "reason": "全文を読んだ結果、本論文はICCAD 2024の招待論文であり、著者らが先行研究で発表したフォトニック加速器の取り組みを概説するもので、最大14倍のスループット等の数値も先行加速器の評価の再掲に当たり、新規の推論システムの提案と評価を一次論文として提示するものではないためborderlineとした。",
+      "first_checked_at": "2026-12-08T11:18:39+00:00",
+      "last_checked_at": "2026-12-08T11:18:39+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Invited Paper Shedding Light on LLMs: Harnessing Photonic Neural Networks for Accelerating LLMs"
+    },
+    "DOI:10.48786/edbt.2025.103": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.48786/edbt.2025.103",
+      "identity_tokens": [
+        "DOI:10.48786/edbt.2025.103"
+      ],
+      "reason": "全文を読んだ結果、本論文はTranSQLとしてTransformer推論をSQLへ翻訳しLLaMA3 8Bの生成をClickHouse上で実演するデモンストレーション論文であり、重みの関係表化・行列積のSQL化・KVキャッシュの表管理は示されるものの、生成速度や資源効率の定量評価は提示されず、実演シナリオの提示に留まるため、即Researchの根拠が弱くborderlineとした。",
+      "first_checked_at": "2026-12-08T11:18:39+00:00",
+      "last_checked_at": "2026-12-08T11:18:39+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Database is All You Need: Serving LLMs with Relational Queries"
+    },
+    "DOI:10.1145/3673038.3673122": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3673038.3673122",
+      "identity_tokens": [
+        "DOI:10.1145/3673038.3673122"
+      ],
+      "reason": "複数DNN推論モデルのためのGPUメモリ管理型サービングシステムの論文だが、ACMの公開PDFは403で取得できず、メモリ管理機構と評価を一次全文で確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-08T11:18:40+00:00",
+      "last_checked_at": "2026-12-08T11:18:40+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "GMM: An Efficient GPU Memory Management-based Model Serving System for Multiple DNN Inference Models"
+    },
+    "DOI:10.1145/3680207.3765655": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3680207.3765655",
+      "identity_tokens": [
+        "DOI:10.1145/3680207.3765655"
+      ],
+      "reason": "エッジでの分散LLMデコードを文脈に応じて加速するポスター論文だが、ACMの公開PDFは403で取得できず、短報ゆえ機構と評価の詳細を一次全文で確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-08T11:18:40+00:00",
+      "last_checked_at": "2026-12-08T11:18:40+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Poster: Coda: Context-aware Acceleration for Distributed LLM Decoding in Edge"
+    },
+    "DOI:10.1109/tifs.2026.3729524": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tifs.2026.3729524",
+      "identity_tokens": [
+        "DOI:10.1109/tifs.2026.3729524"
+      ],
+      "reason": "敵対的ファインチューニングを用いるプライバシー保護LLM推論PI-SAFEの論文だが、公開本文がclosedで取得できず、プライバシー機構と推論費用の評価を一次全文で確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-08T11:18:40+00:00",
+      "last_checked_at": "2026-12-08T11:18:40+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "PI-SAFE: Practical Privacy-Preserving LLM Inference With Adversarial Fine-Tuning for Optimized Utility"
+    },
+    "DOI:10.1109/coniiti68560.2025.11366136": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/coniiti68560.2025.11366136",
+      "identity_tokens": [
+        "DOI:10.1109/coniiti68560.2025.11366136"
+      ],
+      "reason": "限られた計算資源でのLLM推論をノード数とTTFT・TPSの関係で測る分析論文だが、公開本文がclosedで取得できず、新しい推論機構ではなく計測報告に留まるか一次全文で確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-08T11:18:40+00:00",
+      "last_checked_at": "2026-12-08T11:18:40+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Inference Analysis of LLMs with Limited Computational Resources: A Study on the Impact of Node Count on TTFT and TPS for LLaMa 3.2 1B"
+    },
+    "DOI:10.1109/globecom59602.2025.11432267": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/globecom59602.2025.11432267",
+      "identity_tokens": [
+        "DOI:10.1109/globecom59602.2025.11432267"
+      ],
+      "reason": "エッジネットワークへの遅延配慮型LLM配置の論文だが、公開本文がclosedで取得できず、配置アルゴリズムと評価条件を一次全文で確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-08T11:18:40+00:00",
+      "last_checked_at": "2026-12-08T11:18:40+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Latency-Aware LLM Deployment over Edge Networks"
+    },
+    "DOI:10.1109/icnp65844.2025.11192399": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icnp65844.2025.11192399",
+      "identity_tokens": [
+        "DOI:10.1109/icnp65844.2025.11192399"
+      ],
+      "reason": "類似検索と配信のための分散ベクトルオーバーレイのポスター論文で、主題はベクトル検索のネットワーク側であり、公開本文もclosedで、LLM推論実行への直接貢献を確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-08T11:18:40+00:00",
+      "last_checked_at": "2026-12-08T11:18:40+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Poster: Vortex: Efficient Decentralized Vector Overlay for Similarity Search and Delivery"
+    },
+    "DOI:10.1109/tnse.2025.3621342": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tnse.2025.3621342",
+      "identity_tokens": [
+        "DOI:10.1109/tnse.2025.3621342"
+      ],
+      "reason": "不確実性を考慮した推論を計算力ネットワークへ配置する論文だが、公開本文がclosedで取得できず、配置機構と評価条件を一次全文で確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-08T11:18:40+00:00",
+      "last_checked_at": "2026-12-08T11:18:40+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "RobGenX: Uncertainty-Aware Inference in eXtreme Computing Power Networks"
+    },
+    "DOI:10.1109/apccas67402.2025.11376941": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/apccas67402.2025.11376941",
+      "identity_tokens": [
+        "DOI:10.1109/apccas67402.2025.11376941"
+      ],
+      "reason": "層正規化のための圧縮Reciprocal Newton法を扱う回路寄りの論文だが、公開本文がclosedで取得できず、近似方式と推論全体への効果を一次全文で確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-08T11:18:40+00:00",
+      "last_checked_at": "2026-12-08T11:18:40+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "CoRN-LN: Compressed Reciprocal Newton Method for Efficient Layer Normalization"
     }
   }
 }

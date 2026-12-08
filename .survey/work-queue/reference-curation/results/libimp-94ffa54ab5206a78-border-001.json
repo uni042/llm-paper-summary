@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-94ffa54ab5206a78-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/tpds.2024.3466913",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/tpds.2024.3466913",
+    "identity_tokens": [
+      "DOI:10.1109/tpds.2024.3466913"
+    ],
+    "reason": "大規模DNNモデルの分散実行スケジュール構成の論文だが、対象は汎用DNNの分散実行であり、OpenAlex・Unpaywallともclosedで本文を取得できず、LLM推論への具体的な適用を確認できないためborderlineとした。",
+    "first_checked_at": "2026-12-08T11:18:38+00:00",
+    "last_checked_at": "2026-12-08T11:18:38+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Efficient Schedule Construction for Distributed Execution of Large DNN Models"
+  },
+  "processed_at": "2026-12-08T11:18:38+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-94ffa54ab520",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3443c3158c11f7f1-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:241680de8426f35071a4402992f35ea6cea4d2b3",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:241680de8426f35071a4402992f35ea6cea4d2b3",
+    "identity_tokens": [
+      "SemanticScholar:241680de8426f35071a4402992f35ea6cea4d2b3"
+    ],
+    "reason": "LL(1)文法による扱いやすい制約付き生成の論文で、主題は文法制約の形式的な扱いであり、Semantic Scholarの公開PDFリンクは空で本文を取得できず、推論システムへの性能機構を確認できないためborderlineとした。",
+    "first_checked_at": "2026-12-08T11:18:36+00:00",
+    "last_checked_at": "2026-12-08T11:18:36+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Tractable Constrained Generation with LL(1) Grammars"
+  },
+  "processed_at": "2026-12-08T11:18:36+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3443c3158c11",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

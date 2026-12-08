@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f23e336265c8ddc2-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/globecom59602.2025.11432267",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/globecom59602.2025.11432267",
+    "identity_tokens": [
+      "DOI:10.1109/globecom59602.2025.11432267"
+    ],
+    "reason": "エッジネットワークへの遅延配慮型LLM配置の論文だが、公開本文がclosedで取得できず、配置アルゴリズムと評価条件を一次全文で確認できないためborderlineとした。",
+    "first_checked_at": "2026-12-08T11:18:40+00:00",
+    "last_checked_at": "2026-12-08T11:18:40+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Latency-Aware LLM Deployment over Edge Networks"
+  },
+  "processed_at": "2026-12-08T11:18:40+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f23e336265c8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

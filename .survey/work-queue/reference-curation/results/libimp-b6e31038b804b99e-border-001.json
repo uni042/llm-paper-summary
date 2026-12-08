@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b6e31038b804b99e-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.23919/isc.2025.11018266",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.23919/isc.2025.11018266",
+    "identity_tokens": [
+      "DOI:10.23919/isc.2025.11018266"
+    ],
+    "reason": "LLM向けにレール最適化したPCIeトポロジの論文だが、公開本文がclosedで取得できず、トポロジの機構と推論性能への効果を一次全文で確認できないためborderlineとした。",
+    "first_checked_at": "2026-12-08T11:18:39+00:00",
+    "last_checked_at": "2026-12-08T11:18:39+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Rail Optimized PCIe Topologies for LLMs"
+  },
+  "processed_at": "2026-12-08T11:18:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b6e31038b804",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

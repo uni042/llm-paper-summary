@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0bec3a358e3b126d-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:0c0ace90cb398b60e096db8b8fac21267cb3a8d3",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:0c0ace90cb398b60e096db8b8fac21267cb3a8d3",
+    "identity_tokens": [
+      "SemanticScholar:0c0ace90cb398b60e096db8b8fac21267cb3a8d3"
+    ],
+    "reason": "次文予測で推論を高速・長文・高精度にするSentenceVAEの論文だが、Semantic Scholarの公開PDFはなく、OpenAlex題名検索も429で打ち切りとなり、一次全文で機構と評価を確認できないためborderlineとした。",
+    "first_checked_at": "2026-12-08T11:18:35+00:00",
+    "last_checked_at": "2026-12-08T11:18:35+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "SentenceVAE: Faster, Longer and More Accurate Inference with Next-sentence Prediction for Large Language Models"
+  },
+  "processed_at": "2026-12-08T11:18:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0bec3a358e3b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-df512cb8b0b0c693-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1145/3680207.3765655",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1145/3680207.3765655",
+    "identity_tokens": [
+      "DOI:10.1145/3680207.3765655"
+    ],
+    "reason": "エッジでの分散LLMデコードを文脈に応じて加速するポスター論文だが、ACMの公開PDFは403で取得できず、短報ゆえ機構と評価の詳細を一次全文で確認できないためborderlineとした。",
+    "first_checked_at": "2026-12-08T11:18:40+00:00",
+    "last_checked_at": "2026-12-08T11:18:40+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Poster: Coda: Context-aware Acceleration for Distributed LLM Decoding in Edge"
+  },
+  "processed_at": "2026-12-08T11:18:40+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-df512cb8b0b0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
