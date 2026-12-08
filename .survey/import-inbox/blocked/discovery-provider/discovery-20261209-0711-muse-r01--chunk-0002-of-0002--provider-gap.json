@@ -1,0 +1,114 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261209-latest-b01::provider-gap",
+  "origin": "discovery_latest_search",
+  "reference_main_sha": "0eba225c0203700cdbd100633e5346f3142a4cc2",
+  "record_count": 6,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.11196",
+      "identity_tokens": [
+        "arXiv:2612.11196"
+      ],
+      "title": "SALT: Fail-Fast Session Admission for Prefix-Cached LLM Serving under Overload",
+      "reason": "要旨を確認した結果、本論文はプレフィックスキャッシュ型LLMサービングについて、過負荷時にキャッシュ保持と実行中リクエストの競合でvLLMがメタステーブル崩壊する問題に対し、受付できないセッションを駐車せずフェイルファストで入場制御するSALTを提案しており、サービング基盤へ直接貢献するためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.11196",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:20:00+09:00",
+      "last_checked_at": "2026-12-09T07:20:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.11419",
+      "identity_tokens": [
+        "arXiv:2612.11419"
+      ],
+      "title": "Residency Is Not Enough: Where Agent Prompts Lose the Prefix Cache, and What the Serving Layer Can Recover",
+      "reason": "要旨を確認した結果、本論文はエージェントのプロンプトがプレフィックスキャッシュの再利用を失う要因を、エージェント側の書き換えとエンジン側のエビクションに分け、実運用トレースで両者を計測しサービング層で回復できる分を示しており、プレフィックスキャッシュ運用へ直接貢献するためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.11419",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:20:00+09:00",
+      "last_checked_at": "2026-12-09T07:20:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.11533",
+      "identity_tokens": [
+        "arXiv:2612.11533"
+      ],
+      "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+      "reason": "要旨を確認した結果、本論文はループ型Transformerの投機的デコードについて、ドラフト予測と全深さターゲットの不一致で受理プレフィックスが短くなる問題に対し、積極的な投機を行うLoopMaxを提案しており、投機的デコードへ直接貢献するためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.11533",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:20:00+09:00",
+      "last_checked_at": "2026-12-09T07:20:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.11575",
+      "identity_tokens": [
+        "arXiv:2612.11575"
+      ],
+      "title": "SamePath: Full-Stack Deterministic LLM Inference Across GPU Generations and Vendors",
+      "reason": "要旨を確認した結果、本論文はLLM推論の決定性について、スケジューリングや投機的デコード等のランタイム、カーネルとコンパイラ、ハードウェア命令セットにまたがる非決定性の要因を全スタックで抑え、GPU世代やベンダーをまたいでビット単位で同一の出力を得るSamePathを提案しており、サービング基盤へ直接貢献するためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.11575",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:20:00+09:00",
+      "last_checked_at": "2026-12-09T07:20:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.11620",
+      "identity_tokens": [
+        "arXiv:2612.11620"
+      ],
+      "title": "What Learned KV-Cache Compensation Actually Repairs",
+      "reason": "要旨を確認した結果、本論文は事前学習済みTransformerのKVキャッシュ圧縮について、破棄トークンへの学習型補償（CalKV）が何を修復するのかを、全層を共同で較正した場合にのみ効果が出ることまで含めて解明し補償法自体も示しており、KVキャッシュ圧縮へ直接貢献するためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.11620",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:20:00+09:00",
+      "last_checked_at": "2026-12-09T07:20:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.11674",
+      "identity_tokens": [
+        "arXiv:2612.11674"
+      ],
+      "title": "Sieve: Adaptive Late Materialization of FP8 KV for Sparse-Attention Prefill",
+      "reason": "要旨を確認した結果、本論文はスパース注意プリフィルにおけるFP8 KVキャッシュについて、BF16への変換を全体一括でもクエリごとでもない形で適応的に遅延具体化するSieveを提案し、長いキャッシュ済み文脈への追記が多いエージェントサービングで効果を示しており、KVキャッシュ基盤へ直接貢献するためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.11674",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:20:00+09:00",
+      "last_checked_at": "2026-12-09T07:20:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "parent_run_key": "muse-20261209-latest-b01",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 39,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261209-0711-muse-r01--chunk-0002-of-0002.json",
+  "provider_gap_ids": [
+    "arXiv:2612.11196",
+    "arXiv:2612.11419",
+    "arXiv:2612.11533",
+    "arXiv:2612.11575",
+    "arXiv:2612.11620",
+    "arXiv:2612.11674"
+  ]
+}
