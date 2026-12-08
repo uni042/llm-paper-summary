@@ -1,0 +1,26 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261208-final-S",
+ "reference_main_sha": "e4e29c7437af6f0a99c92cfaa20e3a03cdb74ca8",
+ "record_count": 1,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2506.01827",
+   "identity_tokens": [
+    "arXiv:2506.01827"
+   ],
+   "title": "Memory Access Characterization of Large Language Models in CPU Environment and its Potential Impacts",
+   "reason": "一次全文を読解した結果、本論文はCPU環境でllama.cppとQwenモデルを用い、キャッシュ構成を変えた実験とメモリアクセスのトレースからLLMのメモリアクセス特性を明らかにする特性評価研究であり、学位論文形式の構成（献辞や用語集を含む）で提示されている。キャッシュアーキテクチャ改善への示唆はあるが、実装して効果を実測した推論システム機構の提案ではないため、Research化せずborderlineとして記録する。",
+   "source_url": "https://arxiv.org/abs/2506.01827",
+   "body_check": "research_fulltext_relevance_review: read full arXiv HTML (abstract, Sections 1-2 and experiments). Two experiments: cache-configuration sweeps with llama.cpp/Qwen and a memory-footprint trace, aimed at identifying potential cache-architecture optimizations for CPU-only LLM inference. It is a characterization study in thesis format without a proposed and evaluated inference mechanism, hence borderline.",
+   "first_checked_at": "2026-12-08T20:50:00+09:00",
+   "last_checked_at": "2026-12-08T20:50:00+09:00",
+   "linked_from": [],
+   "origin": "research_postread_relevance",
+   "worklist_rank": 60
+  }
+ ]
+}
