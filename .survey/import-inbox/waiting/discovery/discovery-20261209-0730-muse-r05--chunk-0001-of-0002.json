@@ -1,0 +1,354 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261209-dC-r05::chunk-0001-of-0002",
+  "reference_main_sha": "1cf1d34362a3c9aca9cc0d854a147731f506d108",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/TCC.2025.3626959",
+      "identity_tokens": [
+        "DOI:10.1109/TCC.2025.3626959"
+      ],
+      "title": "Resource Aware Deep Learning Model Partitioning and Allocation for Inference Task in Clusters With Heterogeneous Graphics Processing Units",
+      "reason": "要旨を確認した結果、本論文は異種GPUクラスタで多数の推論サービスを実行するため、資源重要度を考慮してDLモデルのパイプライン分割と割当てを行うRAMPAを提案するため、LLM推論システムへの直接の技術的貢献が一次要旨で具体的に確認できると判断しacceptとした。",
+      "source_url": "https://doi.org/10.1109/TCC.2025.3626959",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2302.11665-alpaserve.md"
+      ],
+      "worklist_rank": 218
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/i-PACT65952.2025.11307857",
+      "identity_tokens": [
+        "DOI:10.1109/i-PACT65952.2025.11307857"
+      ],
+      "title": "Fine-Tuning and Optimizing Lightweight LLMs for Domain-Specific Use Cases",
+      "reason": "要旨を確認した結果、本論文は軽量LLMを消費者向けハードウェアで動かすための量子化・プルーニング・蒸留の適用研究だが、学術メタデータ向け微調整の事例研究であり推論機構の新規性は薄いため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "source_url": "https://doi.org/10.1109/i-PACT65952.2025.11307857",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2004.11886-lite-transformer-with-long-short-range-attention.md"
+      ],
+      "worklist_rank": 218
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1117/12.3089395",
+      "identity_tokens": [
+        "DOI:10.1117/12.3089395"
+      ],
+      "title": "ViT-quant: module-specific optimization for post-training quantization of vision transformers",
+      "reason": "要旨を確認した結果、本論文は鉄道監視向けViTの訓練後量子化ViT-Quantの提案で、特定応用向けViT量子化の適用事例であるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "source_url": "https://doi.org/10.1117/12.3089395",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2401.11243-lrp-qvit-mixed-precision-vision-transformer-quantization-via-layer-wise-.md"
+      ],
+      "worklist_rank": 218
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3689236.3689870",
+      "identity_tokens": [
+        "DOI:10.1145/3689236.3689870"
+      ],
+      "title": "Robustness-Enhanced Data-Free Quantization for Vision Transformer",
+      "reason": "要旨を確認した結果、本論文はViTのデータフリー量子化に頑健性強化を加えたRE-ViTの提案で、特定モデル種の量子化手法にとどまるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "source_url": "https://doi.org/10.1145/3689236.3689870",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2004.07320-training-with-quantization-noise-for-extreme-model-compression.md"
+      ],
+      "worklist_rank": 219
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1145/3769695.3771675",
+      "identity_tokens": [
+        "DOI:10.1145/3769695.3771675"
+      ],
+      "title": "Latency-Optimal Load Balancing For Distributed MoE Inference",
+      "reason": "要旨を確認した結果、本論文は専門家並列による分散MoE推論で専門家の複製・再配置に伴うデータ移動を遅延最適アルゴリズムで抑え、実行遅延を最大12.5%削減するため、LLM推論システムへの直接の技術的貢献が一次要旨で具体的に確認できると判断しacceptとした。",
+      "source_url": "https://doi.org/10.1145/3769695.3771675",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/training/02-distributed-heterogeneous-moe-training/2023-2304.03946-flexmoe-scaling-large-scale-sparse-pre-trained-model-training-via-dynamic-device.md"
+      ],
+      "worklist_rank": 219
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3797823.3797829",
+      "identity_tokens": [
+        "DOI:10.1145/3797823.3797829"
+      ],
+      "title": "LLMEmu: A Lightweight Performance Emulator for High-Fidelity Distributed LLM Training",
+      "reason": "要旨を確認した結果、本論文は分散LLM学習の性能エミュレータLLMEmuは学習システム最適化のための模擬ツールであり、推論基盤のシミュレーションではなく学習のエミュレーションであるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "source_url": "https://doi.org/10.1145/3797823.3797829",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/training/01-training-offload-memory-systems/2019-1910.02054-zero.md"
+      ],
+      "worklist_rank": 220
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.23919/DATE64628.2025.10993092",
+      "identity_tokens": [
+        "DOI:10.23919/DATE64628.2025.10993092"
+      ],
+      "title": "DOTS: DRAM-PIM Optimization for Tall and Skinny GEMM Operations in LLM Inference",
+      "reason": "要旨を確認した結果、本論文はKVキャッシュ増大でバッチが小さくなるLLM推論向けに、GEMVとGEMMの双方を効率化するDRAM-PIMアーキテクチャDOTSを提案するため、LLM推論システムへの直接の技術的貢献が一次要旨で具体的に確認できると判断しacceptとした。",
+      "source_url": "https://doi.org/10.23919/DATE64628.2025.10993092",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/17-pim-near-data-acceleration/2024-attacc-unleashing-the-power-of-pim-for-batched-transformer-based-generative-model-inference.md"
+      ],
+      "worklist_rank": 220
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.3390/a18120798",
+      "identity_tokens": [
+        "DOI:10.3390/a18120798"
+      ],
+      "title": "Genetic-Based Lottery Ticket Pruning for Transformers in Sentiment Classification: Realized Through Lottery Sample Selection",
+      "reason": "要旨を確認した結果、本論文は感情分類用BERTの注意ヘッドを宝くじ仮説でプルーニングする研究で、特定タスクのモデル圧縮事例であるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "source_url": "https://doi.org/10.3390/a18120798",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1905.10650-are-sixteen-heads-really-better-than-one.md"
+      ],
+      "worklist_rank": 221
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.5220/0010359601350142",
+      "identity_tokens": [
+        "DOI:10.5220/0010359601350142"
+      ],
+      "title": "Deployment Service for Scalable Distributed Deep Learning Training on Multiple Clouds",
+      "reason": "要旨を確認した結果、本論文は複数クラウドへ分散深層学習の学習環境を自動展開するプラットフォームの論文で、対象は学習基盤の配備であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "source_url": "https://doi.org/10.5220/0010359601350142",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "worklist_rank": 221
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2102.08550",
+      "identity_tokens": [
+        "arXiv:2102.08550"
+      ],
+      "title": "Oscars: Adaptive Semi-Synchronous Parallel Model for Distributed Deep Learning with Global View",
+      "reason": "要旨を確認した結果、本論文は異種クラスタ向け適応的半同期並列の分散深層学習モデルOscarsの研究で、対象は学習であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2102.08550",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "worklist_rank": 221
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2402.10107",
+      "identity_tokens": [
+        "arXiv:2402.10107"
+      ],
+      "title": "Quantized Embedding Vectors for Controllable Diffusion Language Models",
+      "reason": "要旨を確認した結果、本論文は拡散言語モデルの埋め込み空間を量子化して制御性と推論速度を狙うQE-CDLMだが、拡散言語モデル固有の埋め込み量子化でありサービングへの適用は示されていないため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2402.10107",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1910.06188-q8bert-quantized-8bit-bert.md"
+      ],
+      "worklist_rank": 222
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2404.11916",
+      "identity_tokens": [
+        "arXiv:2404.11916"
+      ],
+      "title": "Unplug and Play Language Models: Decomposing Experts in Language Models at Inference Time",
+      "reason": "要旨を確認した結果、本論文は言語モデル内のタスク専門家を推論時に特定して有効化するDoEは推論コスト削減を狙うが、タスク別部分構造の同定手法が中心で実行基盤への貢献は薄いため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2404.11916",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2402.12065-wkvquant-quantizing-weight-and-key-value-cache-for-large-language-models.md"
+      ],
+      "worklist_rank": 222
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2408.11500",
+      "identity_tokens": [
+        "arXiv:2408.11500"
+      ],
+      "title": "Slicing Input Features to Accelerate Deep Learning: A Case Study with Graph Neural Networks",
+      "reason": "要旨を確認した結果、本論文はノード特徴をスライスして分散GNN学習を行うSliceGCNの研究で、対象は学習であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2408.11500",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+      ],
+      "worklist_rank": 222
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2503.17422",
+      "identity_tokens": [
+        "arXiv:2503.17422"
+      ],
+      "title": "V-Seek: Accelerating LLM Reasoning on Open-hardware Server-class RISC-V Platforms",
+      "reason": "要旨を確認した結果、本論文はサーバ級RISC-V CPU Sophon SG2042上で推論向けに最適化し、推論・推論的生成ワークロードでのトークン処理性能を実測して示すため、LLM推論システムへの直接の技術的貢献が一次要旨で具体的に確認できると判断しacceptとした。",
+      "source_url": "https://arxiv.org/abs/2503.17422",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/survey/03-inference-engines/2024-2402.16363-llm-inference-unveiled.md"
+      ],
+      "worklist_rank": 223
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2504.04196",
+      "identity_tokens": [
+        "arXiv:2504.04196"
+      ],
+      "title": "The Effects of Grouped Structural Global Pruning of Vision Transformers on Domain Generalisation",
+      "reason": "要旨を確認した結果、本論文はViTのグループ構造プルーニングがドメイン汎化へ与える影響を測る研究で、推論高速化はプルーニングの副次的測定にとどまるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2504.04196",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/16-weight-quantization-compression/2024-2401.15024-slicegpt-compress-large-language-models-by-deleting-rows-and-columns.md"
+      ],
+      "worklist_rank": 223
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2504.10883",
+      "identity_tokens": [
+        "arXiv:2504.10883"
+      ],
+      "title": "Bringing together invertible UNets with invertible attention modules for memory-efficient diffusion models",
+      "reason": "要旨を確認した結果、本論文は可逆U-Netと可逆注意で拡散モデルの学習メモリを抑えるアーキテクチャの研究で、対象は医用画像生成モデルの学習であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2504.10883",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/training/01-training-offload-memory-systems/2021-2104.07857-zero-infinity-breaking-the-gpu-memory-wall-for-extreme-scale-deep-learning.md"
+      ],
+      "worklist_rank": 223
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.15024",
+      "identity_tokens": [
+        "arXiv:2509.15024"
+      ],
+      "title": "Attention Beyond Neighborhoods: Reviving Transformer for Graph Clustering",
+      "reason": "要旨を確認した結果、本論文はグラフクラスタリング向けに注意機構を復活させる手法の研究で、教師なしグラフ学習のタスク手法であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2509.15024",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2024-2407.18003-keep-the-cost-down-a-review-on-methods-to-optimize-llm-s-kv-cache-consum.md"
+      ],
+      "worklist_rank": 224
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.21619",
+      "identity_tokens": [
+        "arXiv:2509.21619"
+      ],
+      "title": "PreLoRA: Hybrid Pre-training of Vision Transformers with Full Training and Low-Rank Adapters",
+      "reason": "要旨を確認した結果、本論文はViTの事前学習途中でLoRAへ切り替えるPreLoRAの研究で、対象は学習の効率化であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2509.21619",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/training/01-training-offload-memory-systems/2019-1910.02054-zero.md"
+      ],
+      "worklist_rank": 224
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.14585",
+      "identity_tokens": [
+        "arXiv:2512.14585"
+      ],
+      "title": "Towards Nepali-language LLMs: Efficient GPT training with a Nepali BPE tokenizer",
+      "reason": "要旨を確認した結果、本論文はネパール語GPT-2の学習とトークナイザ構築の研究で、低資源言語モデルの学習が主題であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2512.14585",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+      ],
+      "worklist_rank": 225
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.20175",
+      "identity_tokens": [
+        "arXiv:2607.20175"
+      ],
+      "title": "PerceptDrive: Perception Prior World-Action Modeling with Adaptive Expert Routing for End-to-End Autonomous Driving",
+      "reason": "要旨を確認した結果、本論文は自動運転の世界・行動モデルへ知覚事前情報を専門家ルーティングで統合するPerceptDriveの研究で、運転応用が主題であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2607.20175",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+      ],
+      "worklist_rank": 225
+    }
+  ],
+  "parent_run_key": "muse-20261209-dC-r05",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 36
+}

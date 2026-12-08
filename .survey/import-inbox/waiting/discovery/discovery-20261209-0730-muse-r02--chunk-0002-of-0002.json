@@ -1,0 +1,286 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261209-dC-r02::chunk-0002-of-0002",
+  "reference_main_sha": "1cf1d34362a3c9aca9cc0d854a147731f506d108",
+  "record_count": 16,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.3390/app12010292",
+      "identity_tokens": [
+        "DOI:10.3390/app12010292"
+      ],
+      "title": "SHAT: A Novel Asynchronous Training Algorithm That Provides Fast Model Convergence in Distributed Deep Learning",
+      "reason": "要旨を確認した結果、本論文はパラメータサーバ型分散学習の同期オーバーヘッドを非同期学習アルゴリズムSHATで削減する研究で、対象は学習であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "source_url": "https://doi.org/10.3390/app12010292",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "worklist_rank": 187
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.56127/ijst.v3i3.1958",
+      "identity_tokens": [
+        "DOI:10.56127/ijst.v3i3.1958"
+      ],
+      "title": "Efficient TinyML Architectures for On-Device Small Language Models: Privacy-Preserving Inference at the Edge",
+      "reason": "要旨を確認した結果、本論文は超低消費電力デバイス向け小型言語モデルの三値量子化等を扱うが、連合ファインチューニングやプライバシ機構を含むオンデバイス適応の包括研究で推論最適化は一要素であるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "source_url": "https://doi.org/10.56127/ijst.v3i3.1958",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/08-edge-on-device-llm-systems/2024-2407.18921-mobile-edge-intelligence-for-large-language-models-a-contemporary-survey.md"
+      ],
+      "worklist_rank": 187
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2407.08205",
+      "identity_tokens": [
+        "arXiv:2407.08205"
+      ],
+      "title": "OPIMA: Optical Processing-in-Memory for Convolutional Neural Network Acceleration",
+      "reason": "要旨を確認した結果、本論文は光メモリ内での演算によりCNNを高速化するOPIMAは光PIMアーキテクチャの提案だが、推論専用設計か学習を含むのか要旨から判別しにくく推論への適用範囲が不明瞭であるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2407.08205",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2403.14123-ai-and-memory-wall.md"
+      ],
+      "worklist_rank": 187
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ICIMTech63123.2024.10780864",
+      "identity_tokens": [
+        "DOI:10.1109/ICIMTech63123.2024.10780864"
+      ],
+      "title": "Knowledge Graph-Enhanced Semantic Cache for Low-Latency and Cost-Effective Inference in Large Language Models",
+      "reason": "要旨を確認した結果、本論文は知識グラフで意味キャッシュ検索を補強してLLM応答の再利用を図る機構の提案だが、小規模な検証にとどまりサービング基盤としての貢献は薄いため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "source_url": "https://doi.org/10.1109/ICIMTech63123.2024.10780864",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/01-offload-hierarchical-memory/2023-2303.06865-flexgen-high-throughput-generative-inference-of-large-language-models-with-a-single-gpu.md"
+      ],
+      "worklist_rank": 188
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/SBAC-PAD55451.2022.00013",
+      "identity_tokens": [
+        "DOI:10.1109/SBAC-PAD55451.2022.00013"
+      ],
+      "title": "Exploring the Effects of Silent Data Corruption in Distributed Deep Learning Training",
+      "reason": "要旨を確認した結果、本論文は分散深層学習の学習実行におけるサイレントデータ破損の影響を調べる信頼性研究で、推論システムへの技術的貢献はないため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "source_url": "https://doi.org/10.1109/SBAC-PAD55451.2022.00013",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "worklist_rank": 188
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/medcom67532.2025.11405074",
+      "identity_tokens": [
+        "DOI:10.1109/medcom67532.2025.11405074"
+      ],
+      "title": "Orchestrating Distributed Deep Learning atop Spark: A Systems-Centric Pathway for Scalable Big Data Training",
+      "reason": "要旨を確認した結果、本論文はSpark上でデータ並列学習を回す分散深層学習の方法論の論文で、対象は大規模データ学習の実行基盤であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "source_url": "https://doi.org/10.1109/medcom67532.2025.11405074",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "worklist_rank": 188
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.12694/scpe.v21i2.1727",
+      "identity_tokens": [
+        "DOI:10.12694/scpe.v21i2.1727"
+      ],
+      "title": "A Distributed Neural Network Training Method Based on Hybrid Gradient Computing",
+      "reason": "要旨を確認した結果、本論文はハイブリッド勾配計算による分散ニューラルネット学習の精度・速度改善の研究で、対象は学習であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "source_url": "https://doi.org/10.12694/scpe.v21i2.1727",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "worklist_rank": 189
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.23919/eusipco55093.2022.9909765",
+      "identity_tokens": [
+        "DOI:10.23919/eusipco55093.2022.9909765"
+      ],
+      "title": "Transformer Model Compression for End-to-End Speech Recognition on Mobile Devices",
+      "reason": "要旨を確認した結果、本論文はモバイル向け音声認識Transformerをプルーニングと量子化で圧縮する研究で、特定の音声認識モデルの展開向け圧縮事例であるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "source_url": "https://doi.org/10.23919/eusipco55093.2022.9909765",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2002.11985-compressing-large-scale-transformer-based-models-a-case-study-on-bert.md"
+      ],
+      "worklist_rank": 189
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2309.11856",
+      "identity_tokens": [
+        "arXiv:2309.11856"
+      ],
+      "title": "Activation Compression of Graph Neural Networks Using Block-Wise Quantization with Improved Variance Minimization",
+      "reason": "要旨を確認した結果、本論文はGNN学習の活性化マップをブロック量子化で圧縮して学習メモリを削減する研究で、対象は学習時のメモリであるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2309.11856",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2110.02861-8-bit-optimizers-via-block-wise-quantization.md"
+      ],
+      "worklist_rank": 190
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.21591",
+      "identity_tokens": [
+        "arXiv:2505.21591"
+      ],
+      "title": "Pioneering 4-Bit FP Quantization for Diffusion Models: Mixup-Sign Quantization and Timestep-Aware Fine-Tuning",
+      "reason": "要旨を確認した結果、本論文は拡散モデル向け4ビット浮動小数点量子化MSFPの提案で、量子化対象が拡散モデルの重み・活性化でありLLM推論への直接適用は示されていないため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2505.21591",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/16-weight-quantization-compression/2023-2310.16836-llm-fp4-4-bit-floating-point-quantized-transformers.md"
+      ],
+      "worklist_rank": 190
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2508.02240",
+      "identity_tokens": [
+        "arXiv:2508.02240"
+      ],
+      "title": "Forecasting When to Forecast: Accelerating Diffusion Models with Confidence-Gated Taylor",
+      "reason": "要旨を確認した結果、本論文は拡散Transformerの特徴キャッシュ予測を信頼度ゲート付きTaylor展開で行う推論高速化だが、拡散モデル固有の特徴再利用手法であり推論システム一般への貢献は限定的であるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2508.02240",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+      ],
+      "worklist_rank": 190
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2508.03469",
+      "identity_tokens": [
+        "arXiv:2508.03469"
+      ],
+      "title": "IKOD: Mitigating Visual Attention Degradation in Large Vision-Language Models",
+      "reason": "要旨を確認した結果、本論文はLVLMのKVキャッシュ内のテキスト文脈を圧縮して視覚注意低下を抑えるIKODは幻覚軽減が目的のデコード手法であり、KV操作は品質改善の手段にとどまるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2508.03469",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2405.05803-boosting-multimodal-large-language-models-with-visual-tokens-withdrawal-.md"
+      ],
+      "worklist_rank": 191
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.09097",
+      "identity_tokens": [
+        "arXiv:2509.09097"
+      ],
+      "title": "DP-FedLoRA: Privacy-Enhanced Federated Fine-Tuning for On-Device Large Language Models",
+      "reason": "要旨を確認した結果、本論文はオンデバイスLLMの連合ファインチューニングに差分プライバシを組み込むDP-FedLoRAの研究で、対象は学習であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2509.09097",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/survey/09-edge-llm/2025-2410.11845-edge-llm-review.md"
+      ],
+      "worklist_rank": 191
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3712285.3759893",
+      "identity_tokens": [
+        "DOI:10.1145/3712285.3759893"
+      ],
+      "title": "Exploring and Mitigating Failure Behavior of Large Language Model Training Workloads in HPC Systems",
+      "reason": "要旨を確認した結果、本論文はHPC上のLLM学習ワークロードへ故障注入して失敗挙動と耐故障枠組みを調べる研究で、対象は学習の信頼性であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "source_url": "https://doi.org/10.1145/3712285.3759893",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2104.04473-efficient-large-scale-language-model-training-on-gpu-clusters-using-mega.md"
+      ],
+      "worklist_rank": 191
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ACCESS.2022.3148126",
+      "identity_tokens": [
+        "DOI:10.1109/ACCESS.2022.3148126"
+      ],
+      "title": "GDLL: A Scalable and Share Nothing Architecture based Distributed Graph Neural Networks Framework",
+      "reason": "要旨を確認した結果、本論文はパラメータサーバ方式の分散GNN学習を階層型インメモリ基盤で大規模化するGDLLの研究で、対象は学習であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "source_url": "https://doi.org/10.1109/ACCESS.2022.3148126",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2017-1712.05889-ray-a-distributed-framework-for-emerging-ai-applications.md"
+      ],
+      "worklist_rank": 192
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/CCGrid49817.2020.00-13",
+      "identity_tokens": [
+        "DOI:10.1109/CCGrid49817.2020.00-13"
+      ],
+      "title": "Performance Analysis of Distributed and Scalable Deep Learning",
+      "reason": "要旨を確認した結果、本論文は分散・大規模深層学習のプログラミングモデルやツールを概観する性能分析の論文で、推論への具体的技術貢献は確認できないため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+      "source_url": "https://doi.org/10.1109/CCGrid49817.2020.00-13",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "worklist_rank": 192
+    }
+  ],
+  "parent_run_key": "muse-20261209-dC-r02",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 36
+}
