@@ -1,0 +1,285 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-4142b2e09d607f7d-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-4142b2e09d60",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2608.10333",
+    "arXiv:2608.13959",
+    "arXiv:2612.08211",
+    "arXiv:2612.08874",
+    "arXiv:2612.09298",
+    "arXiv:2612.09817",
+    "arXiv:2612.10091",
+    "arXiv:2612.10105"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 8,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": false,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "c5f4edb92363580294ae92b58d1ef503e3dc188d",
+  "raw_search_result_count": 2,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 2,
+  "provider_progress": {
+    "requested_count": 8,
+    "status_counts": {
+      "allowed": 2,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 3,
+      "provider_error": 3,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch",
+      "semantic_scholar_single"
+    ]
+  },
+  "progress_observed_at": "2026-12-08T17:56:17.394375+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2608.10333",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2608.13959",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.08211",
+      "status": "provider_unresolved",
+      "lookup_route": "semantic_scholar_single"
+    },
+    {
+      "requested_id": "arXiv:2612.08874",
+      "status": "provider_error",
+      "lookup_route": "semantic_scholar_single",
+      "error": "explicit identifier lookup failed: HTTP Error 429: "
+    },
+    {
+      "requested_id": "arXiv:2612.09298",
+      "status": "provider_unresolved",
+      "lookup_route": "semantic_scholar_single"
+    },
+    {
+      "requested_id": "arXiv:2612.09817",
+      "status": "provider_error",
+      "lookup_route": "semantic_scholar_single",
+      "error": "explicit identifier lookup failed: HTTP Error 429: "
+    },
+    {
+      "requested_id": "arXiv:2612.10091",
+      "status": "provider_unresolved",
+      "lookup_route": "semantic_scholar_single"
+    },
+    {
+      "requested_id": "arXiv:2612.10105",
+      "status": "provider_error",
+      "lookup_route": "semantic_scholar_single",
+      "error": "explicit identifier lookup failed: HTTP Error 429: "
+    }
+  ],
+  "results": [
+    {
+      "title": "MERA: Model Evolution and Routing with Skill Adaptation for Agentic Systems at Scale",
+      "source_url": "https://arxiv.org/abs/2608.10333",
+      "year": 2026,
+      "published": "2026-08-11",
+      "venue": "arXiv.org",
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "LLM agents execute heterogeneous sequences of model calls within a single task: some invocations require careful reasoning, while others are structured steps such as formatting or tool-argument construction. Prior routing methods exploit this asymmetry by assigning easy invocations to a cheaper small model and difficult ones to a large model. Such policies reduce inference cost, but they leave the small model's capability unchanged, so attainable savings remain bounded by the work the student can already solve. MERA instead improves the small model itself, using a single model invocation as the unit of adaptation. In each cycle, MERA replays failed student invocations to obtain execution-verified teacher demonstrations, distills recurring procedures into an iteratively updated SkillBook, and fine-tunes a student LoRA adapter via supervised learning and optional GRPO. Routing serves as supporting machinery for deployment: the improved student is served behind a cost-calibrated router with verifier-backed fallback, and a candidate SkillBook, adapter, or router is admitted only when joint replay preserves task quality. Empirically, four-cycle adaptation raises Qwen2.5-Coder-1.5B from 28.7% to 49.7% pass on held-out HumanEval+MBPP. Under verifier-backed fallback, the deployed policy retains 88.3% pass at 60.8% of always-Luna cost. On TAU-2, a fine-tuned Qwen3.5-2B improves from 14/35 to 18/35 and matches an unadapted 4B model. These results indicate that verifier-backed multi-cycle adaptation can increase small-model capability, rather than only routing around a fixed student.",
+      "identifiers": [
+        "SemanticScholar:e7d7b6a5bc4a59ec3c6f6ab294f75618f208b4a9"
+      ],
+      "semantic_scholar_id": "e7d7b6a5bc4a59ec3c6f6ab294f75618f208b4a9",
+      "canonical_id": "arXiv:2608.10333",
+      "arxiv_id": "2608.10333",
+      "doi": "10.48550/arXiv.2608.10333",
+      "authors": [
+        "Yu-Hang Yao",
+        "Ze-Yu Wang",
+        "Wan-Yi Chen",
+        "Tong Yang",
+        "Yu-Hang Han",
+        "Jie Xiao",
+        "Cheng-Ke Bao",
+        "Tianyi Zhao",
+        "Lynn Ai",
+        "Eric Yang",
+        "Tian-Yu Shi"
+      ],
+      "priority": 104,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 104,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 119,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Repair, Not Improvement: Decomposing Constrained Decoding in Tool-Call Abstention",
+      "source_url": "https://arxiv.org/abs/2608.13959",
+      "year": 2026,
+      "published": "2026-08-14",
+      "venue": "arXiv.org",
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "A tool-calling router has to pick the right tool when one applies and decline when none does. Restricting the decoder to a grammar over the tool names is the standard remedy for the first, and on small models it buys a large accuracy gain. Recent work separates the loss caused by asking for a format from the loss caused by enforcing it at decode time. The second is small, which made enforcement look nearly free. The same work declines to extend that to function calling, where a constraint decides which answers exist rather than how one is written. Declining to call anything is the answer it most easily removes, and the one a router can least afford to lose. A grammar decides which tokens may be emitted and where generation stops, and a two-condition design charges both to the restriction. We therefore run three conditions over one prompt: free generation, generation stopped at the first line, and both applied together. We evaluate open-weight models from 0.6B to 4B on the same items in English and Korean, comparing the languages item by item. The two-condition contrast is negative on abstention accuracy in four of six cells with intervals excluding zero, and positive in none, costing -29.5 points at worst. On the smallest model in Korean the stop costs -20.0 points, the restriction returns +19.5, and together they leave -0.5. What the restriction gives back is readable output, not judgment. Of the 698 abstentions it repairs, 545 had no readable answer at all and 0 were correct decisions the scoring rule rejected. On items that do need a tool the contrast is positive throughout, and abstention is reported first because it is the registered measure. Both preregistered claims about language fail: Korean does not lose more of the abstentions it holds without the constraint, and the removed mass does not explain what does.",
+      "identifiers": [
+        "SemanticScholar:a3f5005392e1cfbea3e8ee55659d1affd33cdda5"
+      ],
+      "semantic_scholar_id": "a3f5005392e1cfbea3e8ee55659d1affd33cdda5",
+      "canonical_id": "arXiv:2608.13959",
+      "arxiv_id": "2608.13959",
+      "doi": "10.48550/arXiv.2608.13959",
+      "authors": [
+        "Jan Lee"
+      ],
+      "priority": 104,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 104,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 116,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2608.10333",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2608.10333",
+        "id:SemanticScholar:e7d7b6a5bc4a59ec3c6f6ab294f75618f208b4a9",
+        "id:arXiv:2608.10333",
+        "title:mera model evolution and routing with skill adaptation for agentic systems at scale",
+        "url:https://arxiv.org/abs/2608.10333"
+      ],
+      "record": {
+        "title": "MERA: Model Evolution and Routing with Skill Adaptation for Agentic Systems at Scale",
+        "source_url": "https://arxiv.org/abs/2608.10333",
+        "year": 2026,
+        "published": "2026-08-11",
+        "venue": "arXiv.org",
+        "citation_count": 4,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "LLM agents execute heterogeneous sequences of model calls within a single task: some invocations require careful reasoning, while others are structured steps such as formatting or tool-argument construction. Prior routing methods exploit this asymmetry by assigning easy invocations to a cheaper small model and difficult ones to a large model. Such policies reduce inference cost, but they leave the small model's capability unchanged, so attainable savings remain bounded by the work the student can already solve. MERA instead improves the small model itself, using a single model invocation as the unit of adaptation. In each cycle, MERA replays failed student invocations to obtain execution-verified teacher demonstrations, distills recurring procedures into an iteratively updated SkillBook, and fine-tunes a student LoRA adapter via supervised learning and optional GRPO. Routing serves as supporting machinery for deployment: the improved student is served behind a cost-calibrated router with verifier-backed fallback, and a candidate SkillBook, adapter, or router is admitted only when joint replay preserves task quality. Empirically, four-cycle adaptation raises Qwen2.5-Coder-1.5B from 28.7% to 49.7% pass on held-out HumanEval+MBPP. Under verifier-backed fallback, the deployed policy retains 88.3% pass at 60.8% of always-Luna cost. On TAU-2, a fine-tuned Qwen3.5-2B improves from 14/35 to 18/35 and matches an unadapted 4B model. These results indicate that verifier-backed multi-cycle adaptation can increase small-model capability, rather than only routing around a fixed student.",
+        "identifiers": [
+          "SemanticScholar:e7d7b6a5bc4a59ec3c6f6ab294f75618f208b4a9"
+        ],
+        "semantic_scholar_id": "e7d7b6a5bc4a59ec3c6f6ab294f75618f208b4a9",
+        "canonical_id": "arXiv:2608.10333",
+        "arxiv_id": "2608.10333",
+        "doi": "10.48550/arXiv.2608.10333",
+        "authors": [
+          "Yu-Hang Yao",
+          "Ze-Yu Wang",
+          "Wan-Yi Chen",
+          "Tong Yang",
+          "Yu-Hang Han",
+          "Jie Xiao",
+          "Cheng-Ke Bao",
+          "Tianyi Zhao",
+          "Lynn Ai",
+          "Eric Yang",
+          "Tian-Yu Shi"
+        ],
+        "priority": 104,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 4,
+          "citation_count": 4,
+          "total": 104,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 119,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2608.13959",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2608.13959",
+        "id:SemanticScholar:a3f5005392e1cfbea3e8ee55659d1affd33cdda5",
+        "id:arXiv:2608.13959",
+        "title:repair not improvement decomposing constrained decoding in toolcall abstention",
+        "url:https://arxiv.org/abs/2608.13959"
+      ],
+      "record": {
+        "title": "Repair, Not Improvement: Decomposing Constrained Decoding in Tool-Call Abstention",
+        "source_url": "https://arxiv.org/abs/2608.13959",
+        "year": 2026,
+        "published": "2026-08-14",
+        "venue": "arXiv.org",
+        "citation_count": 4,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "A tool-calling router has to pick the right tool when one applies and decline when none does. Restricting the decoder to a grammar over the tool names is the standard remedy for the first, and on small models it buys a large accuracy gain. Recent work separates the loss caused by asking for a format from the loss caused by enforcing it at decode time. The second is small, which made enforcement look nearly free. The same work declines to extend that to function calling, where a constraint decides which answers exist rather than how one is written. Declining to call anything is the answer it most easily removes, and the one a router can least afford to lose. A grammar decides which tokens may be emitted and where generation stops, and a two-condition design charges both to the restriction. We therefore run three conditions over one prompt: free generation, generation stopped at the first line, and both applied together. We evaluate open-weight models from 0.6B to 4B on the same items in English and Korean, comparing the languages item by item. The two-condition contrast is negative on abstention accuracy in four of six cells with intervals excluding zero, and positive in none, costing -29.5 points at worst. On the smallest model in Korean the stop costs -20.0 points, the restriction returns +19.5, and together they leave -0.5. What the restriction gives back is readable output, not judgment. Of the 698 abstentions it repairs, 545 had no readable answer at all and 0 were correct decisions the scoring rule rejected. On items that do need a tool the contrast is positive throughout, and abstention is reported first because it is the registered measure. Both preregistered claims about language fail: Korean does not lose more of the abstentions it holds without the constraint, and the removed mass does not explain what does.",
+        "identifiers": [
+          "SemanticScholar:a3f5005392e1cfbea3e8ee55659d1affd33cdda5"
+        ],
+        "semantic_scholar_id": "a3f5005392e1cfbea3e8ee55659d1affd33cdda5",
+        "canonical_id": "arXiv:2608.13959",
+        "arxiv_id": "2608.13959",
+        "doi": "10.48550/arXiv.2608.13959",
+        "authors": [
+          "Jan Lee"
+        ],
+        "priority": 104,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 4,
+          "citation_count": 4,
+          "total": 104,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 116,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:77034a92f3269f72905cad542efd534fd83e0a7480070fbe144aa510261ebf4e",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

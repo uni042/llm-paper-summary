@@ -1,0 +1,164 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-da36a738324c6a73-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-da36a738324c",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2612.10247",
+    "arXiv:2612.10291",
+    "arXiv:2612.10360",
+    "arXiv:2612.10513",
+    "arXiv:2612.10826",
+    "arXiv:2612.10955",
+    "arXiv:2612.10981",
+    "arXiv:2612.11196",
+    "arXiv:2612.11374",
+    "arXiv:2612.11419",
+    "arXiv:2612.11484",
+    "arXiv:2612.11533",
+    "arXiv:2612.11575",
+    "arXiv:2612.11620",
+    "arXiv:2612.11674"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 15,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": false,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "c5f4edb92363580294ae92b58d1ef503e3dc188d",
+  "raw_search_result_count": 0,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 0,
+  "provider_progress": {
+    "requested_count": 15,
+    "status_counts": {
+      "allowed": 0,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 15,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-08T17:54:23.628124+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2612.10247",
+      "status": "provider_error",
+      "lookup_route": "semantic_scholar_batch",
+      "error": "explicit identifier lookup failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "requested_id": "arXiv:2612.10291",
+      "status": "provider_error",
+      "lookup_route": "semantic_scholar_batch",
+      "error": "explicit identifier lookup failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "requested_id": "arXiv:2612.10360",
+      "status": "provider_error",
+      "lookup_route": "semantic_scholar_batch",
+      "error": "explicit identifier lookup failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "requested_id": "arXiv:2612.10513",
+      "status": "provider_error",
+      "lookup_route": "semantic_scholar_batch",
+      "error": "explicit identifier lookup failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "requested_id": "arXiv:2612.10826",
+      "status": "provider_error",
+      "lookup_route": "semantic_scholar_batch",
+      "error": "explicit identifier lookup failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "requested_id": "arXiv:2612.10955",
+      "status": "provider_error",
+      "lookup_route": "semantic_scholar_batch",
+      "error": "explicit identifier lookup failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "requested_id": "arXiv:2612.10981",
+      "status": "provider_error",
+      "lookup_route": "semantic_scholar_batch",
+      "error": "explicit identifier lookup failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "requested_id": "arXiv:2612.11196",
+      "status": "provider_error",
+      "lookup_route": "semantic_scholar_batch",
+      "error": "explicit identifier lookup failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "requested_id": "arXiv:2612.11374",
+      "status": "provider_error",
+      "lookup_route": "semantic_scholar_batch",
+      "error": "explicit identifier lookup failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "requested_id": "arXiv:2612.11419",
+      "status": "provider_error",
+      "lookup_route": "semantic_scholar_batch",
+      "error": "explicit identifier lookup failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "requested_id": "arXiv:2612.11484",
+      "status": "provider_error",
+      "lookup_route": "semantic_scholar_batch",
+      "error": "explicit identifier lookup failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "requested_id": "arXiv:2612.11533",
+      "status": "provider_error",
+      "lookup_route": "semantic_scholar_batch",
+      "error": "explicit identifier lookup failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "requested_id": "arXiv:2612.11575",
+      "status": "provider_error",
+      "lookup_route": "semantic_scholar_batch",
+      "error": "explicit identifier lookup failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "requested_id": "arXiv:2612.11620",
+      "status": "provider_error",
+      "lookup_route": "semantic_scholar_batch",
+      "error": "explicit identifier lookup failed: HTTP Error 400: Bad Request"
+    },
+    {
+      "requested_id": "arXiv:2612.11674",
+      "status": "provider_error",
+      "lookup_route": "semantic_scholar_batch",
+      "error": "explicit identifier lookup failed: HTTP Error 400: Bad Request"
+    }
+  ],
+  "results": [],
+  "allowed_records": [],
+  "receipt": "sha256:79b8b09a5133f32c5710b3322b38b62d5c0ba3621073948162d88b5837be631e",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
