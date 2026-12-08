@@ -1,58 +1,74 @@
 ---
-canonical_id: "DOI:10.4230/OASIcs.PARMA-DITAM.2026.8"
-doi: "10.4230/OASIcs.PARMA-DITAM.2026.8"
+canonical_id: DOI:10.4230/OASIcs.PARMA-DITAM.2026.8
+doi: 10.4230/OASIcs.PARMA-DITAM.2026.8
 openreview_id: null
 last_audited: null
 audit_version: 0
 quality_self_review_passed: true
-quality_self_review_version: "2026-10-07-v1"
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 3661
 quality_method_chars: 1316
 quality_evaluation_chars: 695
 quality_limitation_chars: 603
-storage_targets: ["papers/inference/99-other-inference-systems"]
-bottlenecks: ["CGRAのような再構成可能アクセラレータでは、構成パラメータの組合せが膨大で、実測や詳細シミュレーションだけではLLM推論向けの設計空間探索が間に合わないこと", "既存のCGRA基盤は浮動小数点演算やLLM特有の非線形演算への対応が不足し、そのままではTransformer推論を載せられないこと"]
-hardware_details: "対象はR-Blocksを拡張した異種混合CGRA。22nm技術ノードで評価し、処理要素数、ベクトルサイズ、メモリ構成を設計パラメータとして探索する。モデルはLlama2のFP32版とINT8量子化版"
-quality_effect: "解析的性能モデルの平均サイクル誤差は0.9%であり、22nm評価で関連研究REVAMP比1.8倍、CFEACT比2.8倍のワットあたりピーク性能を達成した"
-evidence_locations: ["abstract", "Section 1", "Section 2", "Section 3", "Section 4", "Section 5"]
+storage_targets:
+- papers/inference/99-other-inference-systems
+bottlenecks:
+- CGRAのような再構成可能アクセラレータでは、構成パラメータの組合せが膨大で、実測や詳細シミュレーションだけではLLM推論向けの設計空間探索が間に合わないこと
+- 既存のCGRA基盤は浮動小数点演算やLLM特有の非線形演算への対応が不足し、そのままではTransformer推論を載せられないこと
+hardware_details: 対象はR-Blocksを拡張した異種混合CGRA。22nm技術ノードで評価し、処理要素数、ベクトルサイズ、メモリ構成を設計パラメータとして探索する。モデルはLlama2のFP32版とINT8量子化版
+quality_effect: 解析的性能モデルの平均サイクル誤差は0.9%であり、22nm評価で関連研究REVAMP比1.8倍、CFEACT比2.8倍のワットあたりピーク性能を達成した
+evidence_locations:
+- abstract
+- Section 1
+- Section 2
+- Section 3
+- Section 4
+- Section 5
 references:
-  - canonical_id: DOI:10.1145/3656642
-  - canonical_id: arXiv:2307.09288
+- canonical_id: DOI:10.1145/3656642
+- canonical_id: arXiv:2307.09288
 references_checked_at: 2026-12-08
 references_source: primary-reference-section
 references_total: 35
-title: "Performance Modeling & Mapping of LLM Inference on Heterogeneous Vectorized CGRAs"
-summary: "粗粒度再構成可能アーキテクチャ（CGRA）は、汎用プロセッサの柔軟さとASICの電力効率を併せ持つエッジ向け加速基盤だが、処理要素数、ベクトルサイズ、メモリ構成といった設計パラメータの組合せが膨大で、LLM推論を載せる構成を実測だけで探すのは現実的でない。本論文は、平均サイクル誤差0.9%の解析的性能モデルと、R-Blocks CGRAを浮動小数点対応へ拡張した実装基盤、FP32とINT8のLlama2を載せるコンパイルとマッピングの流れを一体で提供する。性能モデルで設計空間を高速に絞り込めるため、構成探索が実用的な時間で回る。22nm技術ノードでの評価では、関連研究のREVAMPと比べて1.8倍、CFEACTと比べて2.8倍のワットあたりピーク性能を示した。"
-list_summary: "CGRAへLLM推論を載せるための、誤差0.9%の解析的性能モデルとマッピング基盤。処理要素数やベクトルサイズの設計空間を高速に探索でき、ワットあたり性能で関連研究の1.8倍から2.8倍を示した。"
+title: Performance Modeling & Mapping of LLM Inference on Heterogeneous Vectorized CGRAs
+summary: 粗粒度再構成可能アーキテクチャ（CGRA）は、汎用プロセッサの柔軟さとASICの電力効率を併せ持つエッジ向け加速基盤だが、処理要素数、ベクトルサイズ、メモリ構成といった設計パラメータの組合せが膨大で、LLM推論を載せる構成を実測だけで探すのは現実的でない。本論文は、平均サイクル誤差0.9%の解析的性能モデルと、R-Blocks CGRAを浮動小数点対応へ拡張した実装基盤、FP32とINT8のLlama2を載せるコンパイルとマッピングの流れを一体で提供する。性能モデルで設計空間を高速に絞り込めるため、構成探索が実用的な時間で回る。22nm技術ノードでの評価では、関連研究のREVAMPと比べて1.8倍、CFEACTと比べて2.8倍のワットあたりピーク性能を示した。
+list_summary: CGRAへLLM推論を載せるための、誤差0.9%の解析的性能モデルとマッピング基盤。処理要素数やベクトルサイズの設計空間を高速に探索でき、ワットあたり性能で関連研究の1.8倍から2.8倍を示した。
 authors:
-  - "Dionysios Kefallinos"
-  - "Georgios Alexandris"
-  - "Alexis Maras"
-  - "Panagiotis Chaidos"
-  - "Manil Dev Gomony"
-  - "Henk Corporaal"
-  - "Dimitrios Soudris"
-  - "Sotirios Xydis"
-authors_affiliations: "National Technical University of Athens、Eindhoven University of Technology"
+- Dionysios Kefallinos
+- Georgios Alexandris
+- Alexis Maras
+- Panagiotis Chaidos
+- Manil Dev Gomony
+- Henk Corporaal
+- Dimitrios Soudris
+- Sotirios Xydis
+authors_affiliations: National Technical University of Athens、Eindhoven University of Technology
 published: 2026-01-01
-publication: "PARMA-DITAM 2026（OASIcs Vol. 141）"
-publication_type: "conference"
-publication_status: "Published"
-lineage: "papers/inference/99-other-inference-systems"
-topics: ["CGRA", "性能モデリング", "設計空間探索", "エッジ推論", "Llama2", "マッピング"]
-importance: "LLM推論のアクセラレータ設計で、詳細シミュレーションの前に解析モデルで構成を絞り込む流れを示した。モデルの誤差0.9%という精度が、探索の信頼性を担保している。"
-hardware_evaluation: "22nm技術ノードでのアーキテクチャ評価。Llama2のFP32版とINT8量子化版の前方計算全体を単一CGRAインスタンスへマッピングし、性能モデルのサイクル誤差と、関連研究とのワットあたりピーク性能を比較した。実チップ測定ではない。"
-source: "https://doi.org/10.4230/OASIcs.PARMA-DITAM.2026.8"
+publication: PARMA-DITAM 2026（OASIcs Vol. 141）
+publication_type: conference
+publication_status: Published
+lineage: papers/inference/99-other-inference-systems
+topics:
+- CGRA
+- 性能モデリング
+- 設計空間探索
+- エッジ推論
+- Llama2
+- マッピング
+importance: LLM推論のアクセラレータ設計で、詳細シミュレーションの前に解析モデルで構成を絞り込む流れを示した。モデルの誤差0.9%という精度が、探索の信頼性を担保している。
+hardware_evaluation: 22nm技術ノードでのアーキテクチャ評価。Llama2のFP32版とINT8量子化版の前方計算全体を単一CGRAインスタンスへマッピングし、性能モデルのサイクル誤差と、関連研究とのワットあたりピーク性能を比較した。実チップ測定ではない。
+source: https://doi.org/10.4230/OASIcs.PARMA-DITAM.2026.8
 sources:
-  - https://doi.org/10.4230/OASIcs.PARMA-DITAM.2026.8
-  - https://drops.dagstuhl.de/storage/01oasics/oasics-vol141-parma-ditam2026/OASIcs.PARMA-DITAM.2026.8/OASIcs.PARMA-DITAM.2026.8.pdf
+- https://doi.org/10.4230/OASIcs.PARMA-DITAM.2026.8
+- https://drops.dagstuhl.de/storage/01oasics/oasics-vol141-parma-ditam2026/OASIcs.PARMA-DITAM.2026.8/OASIcs.PARMA-DITAM.2026.8.pdf
 code: null
-implementation: "R-Blocks基盤の拡張と専用コンパイラによるマッピングフローが述べられている。公式コードの公開URLは一次資料で確認できない。"
+implementation: R-Blocks基盤の拡張と専用コンパイラによるマッピングフローが述べられている。公式コードの公開URLは一次資料で確認できない。
 last_checked: 2026-12-08
 worker_id: muse
 worker_run_key: muse-20261208-final-S
-worker_completed_at: "2026-12-08T20:45:00+09:00"
+worker_completed_at: '2026-12-08T20:45:00+09:00'
 reference_main_sha: e4e29c7437af6f0a99c92cfaa20e3a03cdb74ca8
+implementation_status: official-code-not-confirmed
 ---
 
 # Performance Modeling & Mapping of LLM Inference on Heterogeneous Vectorized CGRAs

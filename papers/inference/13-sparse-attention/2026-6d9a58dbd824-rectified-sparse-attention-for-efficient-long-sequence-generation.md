@@ -1,7 +1,7 @@
 ---
-canonical_id: "DOI:10.18653/v1/2026.findings-acl.348"
+canonical_id: DOI:10.18653/v1/2026.findings-acl.348
 arxiv_id: null
-doi: "10.18653/v1/2026.findings-acl.348"
+doi: 10.18653/v1/2026.findings-acl.348
 openreview_id: null
 arxiv_categories:
   primary: null
@@ -9,71 +9,96 @@ arxiv_categories:
 last_audited: null
 audit_version: 0
 quality_self_review_passed: true
-quality_self_review_version: "2026-10-07-v1"
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 5809
 quality_method_chars: 2498
 quality_evaluation_chars: 891
 quality_limitation_chars: 260
-storage_targets: ["papers/inference/99-other-inference-systems"]
-bottlenecks: ["長文生成でデコードのたびに全KVキャッシュを読む帯域費用", "ブロック疎注意の近似誤差が自己回帰生成で蓄積し品質が崩れること"]
-hardware_details: "効率評価はNVIDIA H100-80GB GPU。対象はDeepSeek-R1-Distill-Qwen 1.5B／7B、Qwen2.5、Qwen3系（最大32B、付録）"
-quality_effect: "近似（ブロック疎デコード）だが、周期的な密な再符号化（リクティフィケーション）で誤差の蓄積を一定窓へ抑え、密注意に近い生成品質を保つと報告"
-evidence_locations: ["Abstract", "Section 2.1", "Section 2.2", "Section 2.3", "Section 2.4", "Section 3.1", "Section 3.2", "Section 3.3", "Section 3.4", "Table 1", "Table 2", "Figure 6", "Figure 7", "Figure 8"]
+storage_targets:
+- papers/inference/99-other-inference-systems
+bottlenecks:
+- 長文生成でデコードのたびに全KVキャッシュを読む帯域費用
+- ブロック疎注意の近似誤差が自己回帰生成で蓄積し品質が崩れること
+hardware_details: 効率評価はNVIDIA H100-80GB GPU。対象はDeepSeek-R1-Distill-Qwen 1.5B／7B、Qwen2.5、Qwen3系（最大32B、付録）
+quality_effect: 近似（ブロック疎デコード）だが、周期的な密な再符号化（リクティフィケーション）で誤差の蓄積を一定窓へ抑え、密注意に近い生成品質を保つと報告
+evidence_locations:
+- Abstract
+- Section 2.1
+- Section 2.2
+- Section 2.3
+- Section 2.4
+- Section 3.1
+- Section 3.2
+- Section 3.3
+- Section 3.4
+- Table 1
+- Table 2
+- Figure 6
+- Figure 7
+- Figure 8
 references:
-  - canonical_id: arXiv:2308.16369
-  - canonical_id: arXiv:2305.13245
-  - canonical_id: arXiv:2401.10774
-  - canonical_id: arXiv:2410.16179
-  - canonical_id: arXiv:2506.08889
-  - canonical_id: arXiv:2410.13276
-  - canonical_id: arXiv:2501.12948
-  - canonical_id: arXiv:2402.14008
-  - canonical_id: arXiv:2401.08671
-  - canonical_id: arXiv:2412.16720
-  - canonical_id: arXiv:2406.10774
-  - canonical_id: arXiv:2402.04617
-  - canonical_id: arXiv:2309.17453
-  - canonical_id: arXiv:2412.15115
-  - canonical_id: arXiv:2501.15383
-  - canonical_id: arXiv:2412.03213
-  - canonical_id: arXiv:2502.13189
-  - canonical_id: arXiv:2502.11089
-  - canonical_id: arXiv:2401.15077
-  - canonical_id: arXiv:2403.05530
+- canonical_id: arXiv:2308.16369
+- canonical_id: arXiv:2305.13245
+- canonical_id: arXiv:2401.10774
+- canonical_id: arXiv:2410.16179
+- canonical_id: arXiv:2506.08889
+- canonical_id: arXiv:2410.13276
+- canonical_id: arXiv:2501.12948
+- canonical_id: arXiv:2402.14008
+- canonical_id: arXiv:2401.08671
+- canonical_id: arXiv:2412.16720
+- canonical_id: arXiv:2406.10774
+- canonical_id: arXiv:2402.04617
+- canonical_id: arXiv:2309.17453
+- canonical_id: arXiv:2412.15115
+- canonical_id: arXiv:2501.15383
+- canonical_id: arXiv:2412.03213
+- canonical_id: arXiv:2502.13189
+- canonical_id: arXiv:2502.11089
+- canonical_id: arXiv:2401.15077
+- canonical_id: arXiv:2403.05530
 references_checked_at: 2026-12-08
 references_source: primary-reference-section
 references_total: 20
-title: "Rectified Sparse Attention for Efficient Long-Sequence Generation"
-summary: "長い生成では、デコードの各ステップで蓄積した全KVキャッシュへ注意を向けるため、メモリアクセスが文脈長に比例して増え、遅延とスループットを支配する。ブロック単位で読むブロックを絞る疎注意はアクセスを減らせるが、近似で外したブロックの誤差が自己回帰生成の中で蓄積し、生成が長くなるほど品質が崩れる。本論文のRectified Sparse Attention（ReSA）は、学習不要のブロック疎デコードと、周期的な密な再符号化であるデンス・リクティフィケーションを交互に回す。疎デコードではキーをブロックへ分け、各ブロックの最小・最大ベクトルからクエリとの関連度を見積もって読むブロックを選び、直近ブロックは常時保持する。生成トークン数がリクティフィケーション頻度（既定32ステップ）に達するたびに、直近の生成分をまとめて密注意で再符号化し、KVキャッシュを無損失な状態へ戻すため、近似誤差は一定窓の中に閉じ込められる。数学推論ではDeepSeek-R1-Distill-Qwen 7Bで密注意の平均60.72に対しReSAが60.52とほぼ無損失を保ち、256K文脈で最大3.77倍のエンドツーエンド高速化を報告する。"
-list_summary: "ブロック疎デコードでKVキャッシュへのアクセスを絞り、32ステップごとに直近の生成分を密注意で再符号化してKVキャッシュを無損失へ戻すことで、近似誤差の蓄積を一定窓へ抑える学習不要の長文生成向け疎注意。数学推論で密注意にほぼ並ぶ品質を保ち、256K文脈で最大3.77倍の高速化を報告する。"
+title: Rectified Sparse Attention for Efficient Long-Sequence Generation
+summary: 長い生成では、デコードの各ステップで蓄積した全KVキャッシュへ注意を向けるため、メモリアクセスが文脈長に比例して増え、遅延とスループットを支配する。ブロック単位で読むブロックを絞る疎注意はアクセスを減らせるが、近似で外したブロックの誤差が自己回帰生成の中で蓄積し、生成が長くなるほど品質が崩れる。本論文のRectified Sparse Attention（ReSA）は、学習不要のブロック疎デコードと、周期的な密な再符号化であるデンス・リクティフィケーションを交互に回す。疎デコードではキーをブロックへ分け、各ブロックの最小・最大ベクトルからクエリとの関連度を見積もって読むブロックを選び、直近ブロックは常時保持する。生成トークン数がリクティフィケーション頻度（既定32ステップ）に達するたびに、直近の生成分をまとめて密注意で再符号化し、KVキャッシュを無損失な状態へ戻すため、近似誤差は一定窓の中に閉じ込められる。数学推論ではDeepSeek-R1-Distill-Qwen 7Bで密注意の平均60.72に対しReSAが60.52とほぼ無損失を保ち、256K文脈で最大3.77倍のエンドツーエンド高速化を報告する。
+list_summary: ブロック疎デコードでKVキャッシュへのアクセスを絞り、32ステップごとに直近の生成分を密注意で再符号化してKVキャッシュを無損失へ戻すことで、近似誤差の蓄積を一定窓へ抑える学習不要の長文生成向け疎注意。数学推論で密注意にほぼ並ぶ品質を保ち、256K文脈で最大3.77倍の高速化を報告する。
 authors:
-  - "Yutao Sun"
-  - "Tianzhu Ye"
-  - "Li Dong"
-  - "Yuqing Xia"
-  - "Jian Chen"
-  - "Yizhao Gao"
-  - "Shijie Cao"
-  - "Jianyong Wang"
-  - "Furu Wei"
-authors_affiliations: "Tsinghua University; Microsoft Research; The University of Hong Kong"
+- Yutao Sun
+- Tianzhu Ye
+- Li Dong
+- Yuqing Xia
+- Jian Chen
+- Yizhao Gao
+- Shijie Cao
+- Jianyong Wang
+- Furu Wei
+authors_affiliations: Tsinghua University; Microsoft Research; The University of Hong Kong
 published: 2026-07-01
-publication: "Findings of ACL 2026"
-publication_type: "conference"
-publication_status: "Published"
-lineage: "papers/inference/99-other-inference-systems"
-topics: ["疎注意", "KVキャッシュ", "長文生成", "デコード高速化", "ブロック疎注意"]
-importance: "疎デコードの弱点である誤差蓄積を、生成済み区間の周期的な密再符号化という小さな追加費用で断ち切る設計を示した研究。学習不要で既存の疎注意カーネルへ組み込めるため、長文推論サービングの実装候補として参照価値がある。"
-hardware_evaluation: "NVIDIA H100-80GB上で、Qwen3 1.7B系の効率測定とDeepSeek-R1-Distill-Qwen 1.5B／7Bの品質測定を行った実機評価。カーネルはTileLang系のグループブロック疎注意実装を使う。"
-source: "https://doi.org/10.18653/v1/2026.findings-acl.348"
-sources: ["https://doi.org/10.18653/v1/2026.findings-acl.348", "https://aclanthology.org/2026.findings-acl.348.pdf"]
+publication: Findings of ACL 2026
+publication_type: conference
+publication_status: Published
+lineage: papers/inference/99-other-inference-systems
+topics:
+- 疎注意
+- KVキャッシュ
+- 長文生成
+- デコード高速化
+- ブロック疎注意
+importance: 疎デコードの弱点である誤差蓄積を、生成済み区間の周期的な密再符号化という小さな追加費用で断ち切る設計を示した研究。学習不要で既存の疎注意カーネルへ組み込めるため、長文推論サービングの実装候補として参照価値がある。
+hardware_evaluation: NVIDIA H100-80GB上で、Qwen3 1.7B系の効率測定とDeepSeek-R1-Distill-Qwen 1.5B／7Bの品質測定を行った実機評価。カーネルはTileLang系のグループブロック疎注意実装を使う。
+source: https://doi.org/10.18653/v1/2026.findings-acl.348
+sources:
+- https://doi.org/10.18653/v1/2026.findings-acl.348
+- https://aclanthology.org/2026.findings-acl.348.pdf
 code: null
-implementation: "論文本文に公式コードURLの明示は確認できなかった。実装はTileLangによるグループブロック疎注意（GBSA）カーネルと、Flash Decoding型の分割実行・共有KV取得を行う専用デコードカーネルからなる。"
+implementation: 論文本文に公式コードURLの明示は確認できなかった。実装はTileLangによるグループブロック疎注意（GBSA）カーネルと、Flash Decoding型の分割実行・共有KV取得を行う専用デコードカーネルからなる。
 last_checked: 2026-12-08
 worker_id: muse
 worker_run_key: muse-20261208-final-U
-worker_completed_at: "2026-12-08T20:15:00+09:00"
+worker_completed_at: '2026-12-08T20:15:00+09:00'
 reference_main_sha: e4e29c7437af6f0a99c92cfaa20e3a03cdb74ca8
+implementation_status: official-code-not-confirmed
 ---
 
 # Rectified Sparse Attention for Efficient Long-Sequence Generation
