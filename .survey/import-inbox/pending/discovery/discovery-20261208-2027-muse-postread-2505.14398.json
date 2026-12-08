@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261208-final-rb-postread-2505.14398",
+  "reference_main_sha": "e4e29c7437af6f0a99c92cfaa20e3a03cdb74ca8",
+  "record_count": 1,
+  "origin": "research_postread_relevance",
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.14398",
+      "identity_tokens": [
+        "arXiv:2505.14398"
+      ],
+      "title": "Log-Augmented Generation: Scaling Test-Time Reasoning with Reusable Computation",
+      "reason": "過去タスクの推論ログをKVキャッシュ形式で保持し再利用する機構はあるが、論文の主目的はエージェント型推論の精度向上であり、効率の評価も遅延やスループットではなく推論の反復回数で測られている。KV表現は精度を保つための手段に位置づけられ、推論システムとしてのメモリ・帯域・実行時間の分析がないため、推論システムへの直接貢献は境界的である。",
+      "source_url": "https://arxiv.org/abs/2505.14398",
+      "body_check": "research_fulltext_relevance_review: arXiv HTML v1 の全文（LAGの枠組み、エンコードと保存を分けるKV表現、Musique・2WikiMultiHop・GPQA・MMLU-Proでの評価、保存量の分析）を読解。Hugging Face TransformersとLlama-3.1-8B-Instructによる精度評価が中心で、推論基盤の性能測定がないことを確認した。",
+      "first_checked_at": "2026-12-08T20:12:00+09:00",
+      "last_checked_at": "2026-12-08T20:12:00+09:00",
+      "linked_from": "research_pool_20261208"
+    }
+  ]
+}

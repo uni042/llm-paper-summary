@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "reference_main_sha": "e4e29c7437af6f0a99c92cfaa20e3a03cdb74ca8",
+  "record_count": 1,
+  "origin": "research_postread_relevance",
+  "run_key": "muse-20261208-final-ra-postread-2601.05501",
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.05501",
+      "identity_tokens": [
+        "arXiv:2601.05501"
+      ],
+      "title": "Hi-ZFO: Hierarchical Zeroth- and First-Order LLM Fine-Tuning via Importance-Guided Tensor Selection",
+      "reason": "重要度に基づくテンソル分割でゼロ次最適化と一次最適化を層ごとに使い分ける、LLMの微調整（学習）専用の最適化手法である。学習時間と学習時メモリの削減は報告されるが、推論の高速化・サービング・KVキャッシュなど推論システムへの機構や評価は本文に含まれず、推論への貢献は学習済みモデルを使うという間接的なものにとどまるため。",
+      "source_url": "https://arxiv.org/abs/2601.05501",
+      "body_check": "research_fulltext_relevance_review: HTML全文（序論・手法・実験・感度分析・結論・限界）を読解。全評価が微調整後のタスクスコアと学習時間・学習メモリであり、推論時の指標や推論基盤への適用が本文にないことを確認した。",
+      "first_checked_at": "2026-12-08T20:15:42+09:00",
+      "last_checked_at": "2026-12-08T20:15:42+09:00",
+      "linked_from": "research_pool_20261208"
+    }
+  ]
+}

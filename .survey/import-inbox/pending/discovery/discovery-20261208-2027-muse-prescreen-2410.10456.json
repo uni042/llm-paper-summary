@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261208-final-r-prescreen-2410.10456",
+  "reference_main_sha": "e4e29c7437af6f0a99c92cfaa20e3a03cdb74ca8",
+  "record_count": 1,
+  "origin": "research_prescreen_relevance",
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2410.10456",
+      "identity_tokens": [
+        "arXiv:2410.10456"
+      ],
+      "title": "Ada-K Routing: Boosting the Efficiency of MoE-based LLMs",
+      "reason": "arXiv上で著者により取り下げ済み（withdrawn）のため一次全文が存在せず、MoEルーティング機構の本文確認とResearch原稿の作成ができない。取り下げ理由は共著者間で投稿合意に至らなかった旨がarXiv APIコメントに明記されている。",
+      "source_url": "https://arxiv.org/abs/2410.10456",
+      "body_check": "prescreen_only; arxiv_abs_and_pdf_withdrawn_notice_checked; body_not_available",
+      "first_checked_at": "2026-12-08T20:26:53+09:00",
+      "last_checked_at": "2026-12-08T20:26:53+09:00",
+      "linked_from": "research_pool_20261208"
+    }
+  ]
+}

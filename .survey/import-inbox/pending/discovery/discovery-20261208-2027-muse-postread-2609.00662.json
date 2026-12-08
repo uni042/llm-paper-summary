@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261208-final-rb-postread-2609.00662",
+  "reference_main_sha": "e4e29c7437af6f0a99c92cfaa20e3a03cdb74ca8",
+  "record_count": 1,
+  "origin": "research_postread_relevance",
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.00662",
+      "identity_tokens": [
+        "arXiv:2609.00662"
+      ],
+      "title": "Drift-Aware LLM Routing with Sparse Contexts and Shared Budgets",
+      "reason": "複数モデルのLLMサービスへの要求振り分けを扱い推論サービングに隣接するが、本文の中心は疎な文脈付きバンディットとしての定式化と後悔上限の理論解析であり、実証は4モデルクラスと2予算の合成実験のみで、実サービング基盤での遅延・スループット・メモリの測定や推論エンジンへの統合がないため、推論システムへの直接の技術的貢献が薄い。",
+      "source_url": "https://arxiv.org/abs/2609.00662",
+      "body_check": "research_fulltext_relevance_review: arXiv HTML v1 の全文（問題定式化、DR-Sparse方針、信頼区間から後悔への定理、合成実験の節と実運用測定プロトコルの節）を読解。評価は合成データ上の効用保持率（clairvoyant比97-98%）のみで、実推論システムの性能指標は本文のどこにも測定されていないことを確認した。",
+      "first_checked_at": "2026-12-08T20:12:00+09:00",
+      "last_checked_at": "2026-12-08T20:12:00+09:00",
+      "linked_from": "research_pool_20261208"
+    }
+  ]
+}
