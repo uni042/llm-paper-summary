@@ -1,0 +1,29 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261208-final-T",
+ "reference_main_sha": "e4e29c7437af6f0a99c92cfaa20e3a03cdb74ca8",
+ "record_count": 1,
+ "origin": "research_prescreen_relevance",
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "SemanticScholar:f0070479ddcaf6015014196b70234ccf878bb59a",
+   "identity_tokens": [
+    "SemanticScholar:f0070479ddcaf6015014196b70234ccf878bb59a",
+    "https://www.semanticscholar.org/paper/f0070479ddcaf6015014196b70234ccf878bb59a"
+   ],
+   "title": "MoQ: Mixture-of-format Activation Quantization for Communication-efficient AI Inference System",
+   "reason": "「MoQ: Mixture-of-format Activation Quantization for Communication-efficient AI Inference System」は推論効率に関連する主題だが、Semantic Scholar APIが429（レート制限）を返し詳細を確認できず、規則により同APIはこのrunでは打ち切った。arXivタイトル検索でも同一論文の公開版は見つからず、一次本文を取得できないためborderlineとして記録する。再試行はしない。",
+   "source_url": "https://www.semanticscholar.org/paper/f0070479ddcaf6015014196b70234ccf878bb59a",
+   "body_check": "prescreen_oa_unavailable: Semantic Scholar APIが429を返したため規則により打ち切り→arXivタイトル検索（同一論文なし）。OA本文に到達できなかった。本文未読。",
+   "first_checked_at": "2026-12-08T20:55:00+09:00",
+   "last_checked_at": "2026-12-08T20:55:00+09:00",
+   "linked_from": [
+    "pool-remaining-new.json index 193 (worker-worklist-30.json research_audit rank 52)"
+   ],
+   "worklist_rank": 52
+  }
+ ]
+}
