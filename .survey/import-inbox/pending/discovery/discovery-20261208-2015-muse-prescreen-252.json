@@ -1,0 +1,27 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "discovery-20261208-final-U-prescreen-252",
+ "origin": "research_prescreen_relevance",
+ "reference_main_sha": "e4e29c7437af6f0a99c92cfaa20e3a03cdb74ca8",
+ "record_count": 1,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "SemanticScholar:0c0ace90cb398b60e096db8b8fac21267cb3a8d3",
+   "identity_tokens": [
+    "SemanticScholar:0c0ace90cb398b60e096db8b8fac21267cb3a8d3"
+   ],
+   "title": "SentenceVAE: Faster, Longer and More Accurate Inference with Next-sentence Prediction for Large Language Models",
+   "reason": "次文予測で推論を高速・長文・高精度にするSentenceVAEの論文だが、Semantic Scholarの公開PDFはなく、OpenAlex題名検索も429で打ち切りとなり、一次全文で機構と評価を確認できないためborderlineとした。",
+   "source_url": "https://www.semanticscholar.org/paper/0c0ace90cb398b60e096db8b8fac21267cb3a8d3",
+   "body_check": "prescreen_oa_retrieval_only; body_not_read: Semantic ScholarでopenAccessPdfなしを確認し、OpenAlex題名検索は429で打ち切り、公開本文は得られなかった",
+   "first_checked_at": "2026-12-08T20:15:00+09:00",
+   "last_checked_at": "2026-12-08T20:15:00+09:00",
+   "linked_from": [],
+   "origin": "research_prescreen_relevance",
+   "worklist_rank": 86
+  }
+ ]
+}
