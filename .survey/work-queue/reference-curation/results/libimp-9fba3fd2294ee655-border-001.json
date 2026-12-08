@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9fba3fd2294ee655-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2506.20094",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2506.20094",
+    "identity_tokens": [
+      "arXiv:2506.20094"
+    ],
+    "reason": "MELは、エッジサーバの障害時に段階的に性能を落として継続するための、小型バックアップモデルのアンサンブルを同時学習する枠組みであり、評価対象は画像分類・音声認識などの汎用DNN（EfficientNet-B0、ResNet50、ViT-B/16、DeepSpeech2）である。エッジ推論の耐障害性という主題は推論システムと関連するが、貢献の中心は多様性を促す損失による学習方法であり、LLM推論のサービング・メモリ・デコード機構への技術的貢献は確認できないため境界とした。",
+    "first_checked_at": "2026-12-08T11:29:16+00:00",
+    "last_checked_at": "2026-12-08T11:29:16+00:00",
+    "linked_from": [
+      "0",
+      "1",
+      "2",
+      "6",
+      "8",
+      "_",
+      "a",
+      "c",
+      "e",
+      "h",
+      "l",
+      "o",
+      "p",
+      "r",
+      "s"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "MEL: Multi-level Ensemble Learning for Resource-Constrained Environments"
+  },
+  "processed_at": "2026-12-08T11:29:16+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9fba3fd2294e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

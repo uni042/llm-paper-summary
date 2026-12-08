@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-98ec78f6044577ba-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2410.10456",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2410.10456",
+    "identity_tokens": [
+      "arXiv:2410.10456"
+    ],
+    "reason": "arXiv上で著者により取り下げ済み（withdrawn）のため一次全文が存在せず、MoEルーティング機構の本文確認とResearch原稿の作成ができない。取り下げ理由は共著者間で投稿合意に至らなかった旨がarXiv APIコメントに明記されている。",
+    "first_checked_at": "2026-12-08T11:29:16+00:00",
+    "last_checked_at": "2026-12-08T11:29:16+00:00",
+    "linked_from": [
+      "0",
+      "1",
+      "2",
+      "6",
+      "8",
+      "_",
+      "a",
+      "c",
+      "e",
+      "h",
+      "l",
+      "o",
+      "p",
+      "r",
+      "s"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Ada-K Routing: Boosting the Efficiency of MoE-based LLMs"
+  },
+  "processed_at": "2026-12-08T11:29:16+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-98ec78f60445",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

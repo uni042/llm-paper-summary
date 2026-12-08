@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5600e8092acf2d43-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2505.14398",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2505.14398",
+    "identity_tokens": [
+      "arXiv:2505.14398"
+    ],
+    "reason": "過去タスクの推論ログをKVキャッシュ形式で保持し再利用する機構はあるが、論文の主目的はエージェント型推論の精度向上であり、効率の評価も遅延やスループットではなく推論の反復回数で測られている。KV表現は精度を保つための手段に位置づけられ、推論システムとしてのメモリ・帯域・実行時間の分析がないため、推論システムへの直接貢献は境界的である。",
+    "first_checked_at": "2026-12-08T11:29:16+00:00",
+    "last_checked_at": "2026-12-08T11:29:16+00:00",
+    "linked_from": [
+      "0",
+      "1",
+      "2",
+      "6",
+      "8",
+      "_",
+      "a",
+      "c",
+      "e",
+      "h",
+      "l",
+      "o",
+      "p",
+      "r",
+      "s"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Log-Augmented Generation: Scaling Test-Time Reasoning with Reusable Computation"
+  },
+  "processed_at": "2026-12-08T11:29:16+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5600e8092acf",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

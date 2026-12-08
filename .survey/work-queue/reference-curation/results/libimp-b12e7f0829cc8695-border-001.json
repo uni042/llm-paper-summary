@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b12e7f0829cc8695-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2609.00662",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2609.00662",
+    "identity_tokens": [
+      "arXiv:2609.00662"
+    ],
+    "reason": "複数モデルのLLMサービスへの要求振り分けを扱い推論サービングに隣接するが、本文の中心は疎な文脈付きバンディットとしての定式化と後悔上限の理論解析であり、実証は4モデルクラスと2予算の合成実験のみで、実サービング基盤での遅延・スループット・メモリの測定や推論エンジンへの統合がないため、推論システムへの直接の技術的貢献が薄い。",
+    "first_checked_at": "2026-12-08T11:29:16+00:00",
+    "last_checked_at": "2026-12-08T11:29:16+00:00",
+    "linked_from": [
+      "0",
+      "1",
+      "2",
+      "6",
+      "8",
+      "_",
+      "a",
+      "c",
+      "e",
+      "h",
+      "l",
+      "o",
+      "p",
+      "r",
+      "s"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Drift-Aware LLM Routing with Sparse Contexts and Shared Budgets"
+  },
+  "processed_at": "2026-12-08T11:29:16+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b12e7f0829cc",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-08T11:26:05+00:00",
-  "record_count": 13354,
+  "updated_at": "2026-12-08T11:29:17+00:00",
+  "record_count": 13362,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -216279,6 +216279,238 @@
       ],
       "borderline_recheck_count": 0,
       "title": "GazeVLM: Gaze-Guided Foveated Inference for Efficient Vision-Language Models"
+    },
+    "arXiv:2604.07772": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.07772",
+      "identity_tokens": [
+        "arXiv:2604.07772"
+      ],
+      "reason": "オープンワールド動画異常検知という応用タスクのモデル論文であり、主目的は異常の定位・分類・説明生成の精度である。視覚トークンのマージやストリーミングメモリといった推論効率化の部品は含むが、それらは当該タスク専用の枠組みの中でだけ評価されており、汎用のLLM推論システムとしての機構の新規性や他ワークロードでの検証は示されていないため。",
+      "first_checked_at": "2026-12-08T11:29:15+00:00",
+      "last_checked_at": "2026-12-08T11:29:15+00:00",
+      "linked_from": [
+        "0",
+        "1",
+        "2",
+        "6",
+        "8",
+        "_",
+        "a",
+        "c",
+        "e",
+        "h",
+        "l",
+        "o",
+        "p",
+        "r",
+        "s"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "ESOM: Efficiently Understanding Streaming Video Anomalies with Open-world Dynamic Definitions"
+    },
+    "arXiv:2506.15714": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2506.15714",
+      "identity_tokens": [
+        "arXiv:2506.15714"
+      ],
+      "reason": "自己注意を線形計算量のラプラス変換機構へ置き換えるモデルアーキテクチャの提案であり、長文脈での推論コスト削減という動機は推論効率と関連する。しかし評価は約5000万パラメータの小規模モデルの学習品質（パープレキシティ・BLEU・F1）のみで、実在の大規模言語モデルでの推論スループット・遅延・KVキャッシュへの影響は測定されておらず、推論システムとしての貢献は理論上の計算量にとどまるため。",
+      "first_checked_at": "2026-12-08T11:29:15+00:00",
+      "last_checked_at": "2026-12-08T11:29:15+00:00",
+      "linked_from": [
+        "0",
+        "1",
+        "2",
+        "6",
+        "8",
+        "_",
+        "a",
+        "c",
+        "e",
+        "h",
+        "l",
+        "o",
+        "p",
+        "r",
+        "s"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Adaptive Two Sided Laplace Transforms: A Learnable, Interpretable, and Scalable Replacement for Self-Attention"
+    },
+    "arXiv:2601.05501": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.05501",
+      "identity_tokens": [
+        "arXiv:2601.05501"
+      ],
+      "reason": "重要度に基づくテンソル分割でゼロ次最適化と一次最適化を層ごとに使い分ける、LLMの微調整（学習）専用の最適化手法である。学習時間と学習時メモリの削減は報告されるが、推論の高速化・サービング・KVキャッシュなど推論システムへの機構や評価は本文に含まれず、推論への貢献は学習済みモデルを使うという間接的なものにとどまるため。",
+      "first_checked_at": "2026-12-08T11:29:15+00:00",
+      "last_checked_at": "2026-12-08T11:29:15+00:00",
+      "linked_from": [
+        "0",
+        "1",
+        "2",
+        "6",
+        "8",
+        "_",
+        "a",
+        "c",
+        "e",
+        "h",
+        "l",
+        "o",
+        "p",
+        "r",
+        "s"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Hi-ZFO: Hierarchical Zeroth- and First-Order LLM Fine-Tuning via Importance-Guided Tensor Selection"
+    },
+    "arXiv:2505.14398": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.14398",
+      "identity_tokens": [
+        "arXiv:2505.14398"
+      ],
+      "reason": "過去タスクの推論ログをKVキャッシュ形式で保持し再利用する機構はあるが、論文の主目的はエージェント型推論の精度向上であり、効率の評価も遅延やスループットではなく推論の反復回数で測られている。KV表現は精度を保つための手段に位置づけられ、推論システムとしてのメモリ・帯域・実行時間の分析がないため、推論システムへの直接貢献は境界的である。",
+      "first_checked_at": "2026-12-08T11:29:16+00:00",
+      "last_checked_at": "2026-12-08T11:29:16+00:00",
+      "linked_from": [
+        "0",
+        "1",
+        "2",
+        "6",
+        "8",
+        "_",
+        "a",
+        "c",
+        "e",
+        "h",
+        "l",
+        "o",
+        "p",
+        "r",
+        "s"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Log-Augmented Generation: Scaling Test-Time Reasoning with Reusable Computation"
+    },
+    "arXiv:2410.10456": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2410.10456",
+      "identity_tokens": [
+        "arXiv:2410.10456"
+      ],
+      "reason": "arXiv上で著者により取り下げ済み（withdrawn）のため一次全文が存在せず、MoEルーティング機構の本文確認とResearch原稿の作成ができない。取り下げ理由は共著者間で投稿合意に至らなかった旨がarXiv APIコメントに明記されている。",
+      "first_checked_at": "2026-12-08T11:29:16+00:00",
+      "last_checked_at": "2026-12-08T11:29:16+00:00",
+      "linked_from": [
+        "0",
+        "1",
+        "2",
+        "6",
+        "8",
+        "_",
+        "a",
+        "c",
+        "e",
+        "h",
+        "l",
+        "o",
+        "p",
+        "r",
+        "s"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Ada-K Routing: Boosting the Efficiency of MoE-based LLMs"
+    },
+    "arXiv:2506.20094": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2506.20094",
+      "identity_tokens": [
+        "arXiv:2506.20094"
+      ],
+      "reason": "MELは、エッジサーバの障害時に段階的に性能を落として継続するための、小型バックアップモデルのアンサンブルを同時学習する枠組みであり、評価対象は画像分類・音声認識などの汎用DNN（EfficientNet-B0、ResNet50、ViT-B/16、DeepSpeech2）である。エッジ推論の耐障害性という主題は推論システムと関連するが、貢献の中心は多様性を促す損失による学習方法であり、LLM推論のサービング・メモリ・デコード機構への技術的貢献は確認できないため境界とした。",
+      "first_checked_at": "2026-12-08T11:29:16+00:00",
+      "last_checked_at": "2026-12-08T11:29:16+00:00",
+      "linked_from": [
+        "0",
+        "1",
+        "2",
+        "6",
+        "8",
+        "_",
+        "a",
+        "c",
+        "e",
+        "h",
+        "l",
+        "o",
+        "p",
+        "r",
+        "s"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MEL: Multi-level Ensemble Learning for Resource-Constrained Environments"
+    },
+    "arXiv:2506.14753": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2506.14753",
+      "identity_tokens": [
+        "arXiv:2506.14753"
+      ],
+      "reason": "本文はテキストから画像を生成する拡散モデル群（Stable Diffusion XL等の9モデル）へのプロンプト単位のコスト考慮ルーティング（CATImage）であり、対象は画像生成の計算配分であってLLMの推論・サービングではない。モデル間ルーティングという機構自体はLLMサービングと通じるが、本論文の機構・評価（COCOとDiffusionDBでの画像品質とデノイジングステップ数）は画像生成に閉じており、LLM推論システムへの直接の技術的貢献は確認できないため境界とした。",
+      "first_checked_at": "2026-12-08T11:29:16+00:00",
+      "last_checked_at": "2026-12-08T11:29:16+00:00",
+      "linked_from": [
+        "0",
+        "1",
+        "2",
+        "6",
+        "8",
+        "_",
+        "a",
+        "c",
+        "e",
+        "h",
+        "l",
+        "o",
+        "p",
+        "r",
+        "s"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Cost-Aware Routing for Efficient Text-To-Image Generation"
+    },
+    "arXiv:2609.00662": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.00662",
+      "identity_tokens": [
+        "arXiv:2609.00662"
+      ],
+      "reason": "複数モデルのLLMサービスへの要求振り分けを扱い推論サービングに隣接するが、本文の中心は疎な文脈付きバンディットとしての定式化と後悔上限の理論解析であり、実証は4モデルクラスと2予算の合成実験のみで、実サービング基盤での遅延・スループット・メモリの測定や推論エンジンへの統合がないため、推論システムへの直接の技術的貢献が薄い。",
+      "first_checked_at": "2026-12-08T11:29:16+00:00",
+      "last_checked_at": "2026-12-08T11:29:16+00:00",
+      "linked_from": [
+        "0",
+        "1",
+        "2",
+        "6",
+        "8",
+        "_",
+        "a",
+        "c",
+        "e",
+        "h",
+        "l",
+        "o",
+        "p",
+        "r",
+        "s"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Drift-Aware LLM Routing with Sparse Contexts and Shared Budgets"
     }
   }
 }

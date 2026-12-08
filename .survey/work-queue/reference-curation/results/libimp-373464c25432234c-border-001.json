@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-373464c25432234c-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2604.07772",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2604.07772",
+    "identity_tokens": [
+      "arXiv:2604.07772"
+    ],
+    "reason": "オープンワールド動画異常検知という応用タスクのモデル論文であり、主目的は異常の定位・分類・説明生成の精度である。視覚トークンのマージやストリーミングメモリといった推論効率化の部品は含むが、それらは当該タスク専用の枠組みの中でだけ評価されており、汎用のLLM推論システムとしての機構の新規性や他ワークロードでの検証は示されていないため。",
+    "first_checked_at": "2026-12-08T11:29:15+00:00",
+    "last_checked_at": "2026-12-08T11:29:15+00:00",
+    "linked_from": [
+      "0",
+      "1",
+      "2",
+      "6",
+      "8",
+      "_",
+      "a",
+      "c",
+      "e",
+      "h",
+      "l",
+      "o",
+      "p",
+      "r",
+      "s"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "ESOM: Efficiently Understanding Streaming Video Anomalies with Open-world Dynamic Definitions"
+  },
+  "processed_at": "2026-12-08T11:29:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-373464c25432",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
