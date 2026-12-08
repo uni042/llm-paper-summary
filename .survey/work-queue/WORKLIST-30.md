@@ -1,7 +1,7 @@
 # Scheduled worker :30 worklist
 
 Worker: `scheduled-chat-30`  
-Generated: `2026-12-07T23:28:16+00:00`
+Generated: `2026-12-08T02:14:43+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -118,7 +118,7 @@ ready総数: **264** / 未claim総数: **264** / このworker向け: **88**
 | 3 | 1 | 6 | 6 | SemanticScholar:7a1ad871ad53bf6dc201101f7d2f59e1ebc2f61c | T WIN KV: A C OMPOSABLE R EPAIR P ASS FOR KV C ACHE E VICTION VIA P AIRWISE K EY R EDUNDANCY |  |  | 1 | 6 | KV cache memory management / streaming inference / attention sinks / length extrapolation, KV-cache compression / attention-based token selection / long-context inference, kv-cache-optimization-compression | [source](https://www.semanticscholar.org/paper/7a1ad871ad53bf6dc201101f7d2f59e1ebc2f61c) |
 | 4 | 10 | 3 | 3 | DOI:10.1109/MM.2025.3575361 | Splitwise: Efficient Generative LLM Inference Using Phase Splitting | 2025-07-01 | IEEE Micro | 0 | 3 | LLM Serving / Scheduling / Disaggregation, LLM serving scheduling / chunked prefill / iteration-level scheduling / pipeline parallelism | [source](https://doi.org/10.1109/MM.2025.3575361) |
 | 5 | 0 | 2 | 7 | SemanticScholar:8f75ea35c30c188795ffc64afefbc4bf5c531fa4 | Dynamic Expert Quantization for Scalable Mixture-of-Experts Inference |  |  | 0 | 7 | Expert Prefetch, MoE inference systems / expert parallelism / model compression / knowledge distillation, MoE routing / expert choice / heterogeneous conditional computation, Quantization × MoE × Offload, post-training quantization / second-order compression / weight-only LLM inference, 重み専用量子化 / 推論カーネル | [source](https://www.semanticscholar.org/paper/8f75ea35c30c188795ffc64afefbc4bf5c531fa4) |
-| 6 | 101 | 2 | 4 | DOI:10.1016/j.sysarc.2026.104019 | DARCS: Deadline- and reliability-constrained scheduling for LLM-based agentic workflows on heterogeneous edge infrastructure | 2026-12-01 | Journal of systems architecture | 1 | 4 | LLM Serving / Scheduling / Disaggregation | [source](https://doi.org/10.1016/j.sysarc.2026.104019) |
+| 6 | 102 | 2 | 4 | DOI:10.1016/j.sysarc.2026.104019 | DARCS: Deadline- and reliability-constrained scheduling for LLM-based agentic workflows on heterogeneous edge infrastructure | 2026-12-01 | Journal of systems architecture | 2 | 4 | LLM Serving / Scheduling / Disaggregation | [source](https://doi.org/10.1016/j.sysarc.2026.104019) |
 | 7 | 10 | 2 | 3 | arXiv:2611.10610 | Efficient LLM Adaptation with Forward-Only Passes | 2026-11-07 |  | 0 | 3 | papers/inference/99-other-inference-systems | [source](https://arxiv.org/abs/2611.10610) |
 | 8 | 0 | 2 | 3 | SemanticScholar:c3f099c479edee3e0f738dcae1f93f1c62e5ebfe | Optimization Method Design and Implementation of Transformer Model for Long Sequence Data |  |  | 0 | 3 | inference-systems, sparse attention / long-context Transformer | [source](https://www.semanticscholar.org/paper/c3f099c479edee3e0f738dcae1f93f1c62e5ebfe) |
 | 9 | 0 | 2 | 3 | SemanticScholar:c4370c3637e29ca6cd1035116544802ed12fe896 | Near-Infinite Sub-Quadratic Convolutional Attention |  |  | 0 | 3 | sparse attention / long-context Transformer | [source](https://www.semanticscholar.org/paper/c4370c3637e29ca6cd1035116544802ed12fe896) |
