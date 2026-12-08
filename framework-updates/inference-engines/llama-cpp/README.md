@@ -100,6 +100,17 @@ b11888からb11912までの差分を追加。すべてpre-release開発ビルド
 
 一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b11901 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11905 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11909 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11910 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11912
 
+## 2026-12-08 — llama.cpp b13057〜b13083（開発ビルド）
+
+b13056の続き。開発ビルドは b13083（2026-12-08 21:04 UTC）まで進んだ（b13056→b13083の差分は27 commit。この帯でrelease tagが付いたのは b13059・b13065・b13067・b13068・b13069・b13070・b13071・b13072・b13074・b13075・b13077・b13079・b13081・b13082・b13083）。いずれもpre-releaseの開発ビルドであり正式版ではない（正式版はv1.1.1のまま）。番号の範囲であって全番号にreleaseがある意味ではない。重要変更だけを拾う。
+
+- **CUDA backend**: q8_0 KV cache向けsparse Flash Attention decodeを追加（b13077、PR #33682）。選択されたcellだけをK/V rowsとして変換・gatherすることで、量子化cacheでもdecodeがcache深さに対してdense vec kernelへ落ちずsparse pathを使えるようにした。対象はQSA系の選択的attention経路で、一般モデルの速度倍率は公表されていない。
+- **Metal backend**: F8_E4M3 KV cache向けsparse FA pathの有効化（PR #33990）、同形式向け `kv_rows` 対応（PR #34025）と逆量子化の最適化（PR #33999）、sparse pathでのF16 KV scratch省略（PR #33978）、非量子化KVでのFA F16 dequant scratch省略（PR #33915）。
+- **SYCL / Vulkan / ggml**: SYCLでMUL_MAT / MUL_MAT_IDへのweight scale対応（PR #33385）。Vulkanで0.5直下・大きな奇数に対するROUNDを修正（PR #33528）。ggml-allocでview parentのin-place再利用（PR #34030）、in-place演算のbackend scheduling修正（PR #33716）等。
+- **model / server / その他**: command-r / cohere2向けuntied lm_head対応（PR #33896）、GroveMoEのadjugate experts入力とrouting weight修正（PR #33071）、既にpin済みのexpertをdirect I/Oで再取得しないようにするmoe-cache修正（PR #33966）、失敗したdecodeでabortされたslotのprompt消去（PR #33777）。残りはWeb UIの整理・再構成が中心。
+
+一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b13083 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13077 ; https://github.com/ggml-org/llama.cpp/compare/b13056...b13083
+
 ## 2026-12-07 — llama.cpp b13035〜b13056（開発ビルド）
 
 b13034の続き。開発ビルドは b13056（2026-12-07 21:54 UTC）まで進んだ（b13034→b13056の差分は22 commit。この帯でreleaseがない番号もある）。いずれもpre-releaseの開発ビルドであり正式版ではない。番号の範囲であって全番号にreleaseがある意味ではない。重要変更だけを拾う。

@@ -69,6 +69,12 @@
 
 ## 最新更新
 
+### 2026-12-09 — vLLM v0.35.0／llama.cpp開発ビルド b13083まで
+
+- **vLLM v0.35.0（2026-12-08 UTC、正式版）**: 新モデル対応（Kimi K3.1 Pro、Tencent HY4 / HY4 Flash、Inkling 2 Small / Mini、Nemotron Shortcut、Nemotron Labs Diffusion、LFM3-Omni、MiniCPM5、Granite Docling、ShieldGemma 2等）とDeepSeek-V4.1のA100 / H100対応を追加。既定はPython 3.14、CUDA 13.2.1（FlashInfer 0.7.6.post1）、ROCm 10.1へ移行。Mamba1・DBRX・TeleChat系等の削除を含む。性能値は著者報告・条件付き（GB300のGLM-5.3-FlashでE2E throughput +27.0%等）。[vLLM](inference-engines/vllm/)
+- **llama.cpp開発ビルド b13057〜b13083（2026-12-08 UTC）**: CUDAのq8_0 KV cache向けsparse Flash Attention decode（b13077）、MetalのF8_E4M3 KV向けsparse FA path、SYCLのweight scale対応等。いずれもpre-releaseで、正式版はv1.1.1のまま、一般モデルの速度倍率は未公表。[llama.cpp](inference-engines/llama-cpp/)
+- **モデル新規公開は0件**。vLLMの新規対応モデルはフレームワーク側の対応追加として記録し、新規LLM公開としては数えない。本attemptで記録する更新は上記2件。
+
 ### 2026-12-08 — llama.cpp開発ビルド b13056まで／ExLlamaV3 v1.7.1／Transformers v5.27.0／Qwen4-35B-A3B MTP weights更新
 
 - **llama.cpp開発ビルド b13035〜b13056（2026-12-07 UTC）**: Vulkan Flash Attentionのsplit_k・MLA最適化とIQ4_NL scalar MMQ、Lightning indexerのF8_E4M3対応（Metal / CUDA）、Metalのdirect mul_mm tensor path、CUDAのQwen4 experimental向け3演算融合、serverのAnthropic向けnamed tool support等。いずれもpre-releaseで、正式版はv1.1.1のまま。Vulkan MLAの数値はRTX 5090の限定測定で、RTX 4070では誤差範囲内とされる。[llama.cpp](inference-engines/llama-cpp/)

@@ -44,6 +44,15 @@ vLLMの主要な機能・性能更新を継続的に記録する集約ページ�
 
 - **ROCm DeepSeek-V4.1のmHC post + delayed pre projectionを融合 — merged 2026-09-14 UTC**: AITER fused kernelで小batch decodeの各seamから1 launchを除去。40 layer × 2 seamでforward stepあたり80 launchを削減し、MI355X・TP4の二方向crossover測定でmean ITL **6.9015 → 6.8141 ms（-1.28%）**。[PR #56513](https://github.com/vllm-project/vllm/pull/56513)
 
+## 2026-12-08 — v0.35.0（正式版）
+
+- 1,709 commits / 571 contributors（うち新規193名）を含む正式版。**新モデル対応**: Kimi K3.1 Pro（Blackwell / MI355X、DCP・P/D分離・GQA DSpark draft対応）、Tencent HY4 / HY4 Flash（multimodal・DFly投機的デコード・ROCm MI355X対応）、Inkling 2 Small / Mini、NVIDIA Nemotron Shortcut（text・MTP・vision-language）と Nemotron Labs Diffusion 3B / 8B、Liquid AI LFM3-Omni、MiniCPM5-15B-A2.5B、IBM Granite Docling、ShieldGemma 2（`/classify`向け）。Transformers backend経由で OmniASR / Youtu-LLM、Base Labs mammoth-1 / elephant-1 も追加。あわせて **DeepSeek-V4.1 の A100（SM80）/ H100（SM90）対応**を追加。
+- **既定runtimeの更新（breaking寄り）**: 全release Docker imageの既定が Python 3.12 → **Python 3.14**、既定CUDA buildが CUDA 13.0 → **CUDA 13.2.1（FlashInfer 0.7.6.post1）**、ROCmが **ROCm 10.1**（AITER v0.1.30.post2 / MORI v1.2.4）へ移行。
+- **性能（いずれも著者報告・条件付きで、一般化しない）**: GLM-5.3-Flashで `latency_specialized` をGB300既定化しE2E throughput **+27.0%**、MiniMax-M3.1-FlashのCuTe DSL specialized decodeがGB300・concurrency 1でdecode step **32〜33%高速化**、Qwen4Exp Blackwell FP8 QSAでdecode / verify **2.63倍**・prefill **1.37〜1.42倍**、ROCmではDeepSeek-V4.1-Flash TP8 `--monokernel`（gfx942）が8×MI300Xでdecode step **2.16倍（c=1）**等。
+- **engine core / serving**: DSpine投機的デコード、anchor-first DFlash / DFlash2、P/D prefiller向け `prefill_context_kv_only`、`--async-scheduling-depth`、pure TPでのdual-batch overlap、HiSparseのGLM-5.3-Flash / HY4 Flash / QSA等への拡張、GDS KV offloading等を追加。
+- **削除・非推奨（breaking change）**: Mamba1のモデル・kernelを削除。DBRX、TeleChat2 / 3、TeleFLM、OpenPangu-VL、`JinaEmbeddingsV5Model`、`lm-format-enforcer` backend、`--mamba-cache-mode` / `--log-config-file` / `--disable-cascade-attn` 等を削除。embedding / lm_head LoRAはopt-in化。legacy `grpc_server` / `api_server` / `run_batch` と TorchAO量子化backendは v0.37.0 で削除予定として非推奨化。
+- [v0.35.0 release](https://github.com/vllm-project/vllm/releases/tag/v0.35.0)
+
 ## 2026-11-16 — v0.34.0（正式版）
 
 - 1,061 commits / 412 contributors。**Extensible KV cacheがデフォルト有効**になり、warmupとCUDA graph capture後に実際に空いているmemoryからKV cacheサイズを決める。`gpu_memory_utilization`のデフォルトは1.0。公式例ではMiniMax-M3（H200）でKV容量が433k→672k tokensへ拡大し高concurrencyでthroughput向上・TTFT低下、一方で一部モデルではTPOTがconcurrency 128で+6〜18%になり得ると明記されている。無効化は `--gpu-memory-utilization 0.9` または `--no-enable-extensible-kv-cache`。
