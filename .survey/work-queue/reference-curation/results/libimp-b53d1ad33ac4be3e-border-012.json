@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b53d1ad33ac4be3e-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2606.05713",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2606.05713",
+    "identity_tokens": [
+      "arXiv:2606.05713",
+      "id:arXiv:2606.05713",
+      "url:https://arxiv.org/abs/2606.05713"
+    ],
+    "reason": "Replaces generative text decoding with single-pass hidden-state regression readout on Qwen2.5-Omni-7B to lower latency and improve continuous sentiment accuracy.",
+    "first_checked_at": "2026-12-08T17:34:30+00:00",
+    "last_checked_at": "2026-12-08T17:34:30+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2025-2503.20215-qwen2-5-omni-technical-report.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Beyond Generative Decoding: Discriminative Hidden-State Readout from a Native Omni-Modal LLM for Multimodal Sentiment Analysis"
+  },
+  "processed_at": "2026-12-08T17:34:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b53d1ad33ac4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

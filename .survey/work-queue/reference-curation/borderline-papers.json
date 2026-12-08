@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-08T11:29:17+00:00",
-  "record_count": 13362,
+  "updated_at": "2026-12-08T17:34:30+00:00",
+  "record_count": 13376,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -216511,6 +216511,239 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Drift-Aware LLM Routing with Sparse Contexts and Shared Budgets"
+    },
+    "arXiv:2612.10628": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.10628",
+      "identity_tokens": [
+        "arXiv:2612.10628",
+        "id:arXiv:2612.10628",
+        "url:https://arxiv.org/abs/2612.10628"
+      ],
+      "reason": "Diagnostic protocol (StudentProbe) measuring why training-free feature caching and sparse attention behave differently on distilled few-step video diffusion models.",
+      "first_checked_at": "2026-12-08T17:34:28+00:00",
+      "last_checked_at": "2026-12-08T17:34:28+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "StudentProbe: What Survives Distillation in Training-Free Video Diffusion Acceleration"
+    },
+    "arXiv:2612.09566": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.09566",
+      "identity_tokens": [
+        "arXiv:2612.09566",
+        "id:arXiv:2612.09566",
+        "url:https://arxiv.org/abs/2612.09566"
+      ],
+      "reason": "Entropy-scheduled verifier-side policy (EAAR) for visual autoregressive speculative decoding achieving 3.69x-4.80x step compression on image generation.",
+      "first_checked_at": "2026-12-08T17:34:29+00:00",
+      "last_checked_at": "2026-12-08T17:34:29+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "EAAR: Reliability-Controlled Verification for Visual Autoregressive Speculative Decoding"
+    },
+    "arXiv:2603.27420": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.27420",
+      "identity_tokens": [
+        "arXiv:2603.27420",
+        "id:arXiv:2603.27420",
+        "url:https://arxiv.org/abs/2603.27420"
+      ],
+      "reason": "Carbon-aware adaptive model partitioning and green scheduling (CarbonEdge) for general distributed edge deep learning inference, not LLM-specific serving.",
+      "first_checked_at": "2026-12-08T17:34:29+00:00",
+      "last_checked_at": "2026-12-08T17:34:29+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2502.05043-ecoserve-carbon-aware-ai-inference.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "CarbonEdge: Carbon-Aware Deep Learning Inference Framework for Sustainable Edge Computing"
+    },
+    "arXiv:2602.23111": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.23111",
+      "identity_tokens": [
+        "arXiv:2602.23111",
+        "id:arXiv:2602.23111",
+        "url:https://arxiv.org/abs/2602.23111"
+      ],
+      "reason": "Activation memory compression via SVD principal plus random orthogonal subspaces (PRAC) cutting LLM training memory by up to 36%; Training is frozen in the survey.",
+      "first_checked_at": "2026-12-08T17:34:29+00:00",
+      "last_checked_at": "2026-12-08T17:34:29+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md",
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md",
+        "papers/inference/99-other-inference-systems/2024-2406.16793-adam-mini-use-fewer-learning-rates-to-gain-more.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "PRAC: Principal-Random Subspace for LLM Activation Compression and Memory-Efficient Training"
+    },
+    "arXiv:2609.34306": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.34306",
+      "identity_tokens": [
+        "arXiv:2609.34306",
+        "id:arXiv:2609.34306",
+        "url:https://arxiv.org/abs/2609.34306"
+      ],
+      "reason": "Single-forward-pass parallel Semantic-ID decoding via average probability velocity (SPRINT) for generative recommendation (8.39-10.04x speedup), domain-specific to RecSys.",
+      "first_checked_at": "2026-12-08T17:34:29+00:00",
+      "last_checked_at": "2026-12-08T17:34:29+00:00",
+      "linked_from": [
+        "papers/inference/05-speculative-decoding-moe/2025-2511.18793-nezha-a-zero-sacrifice-and-hyperspeed-decoding-architecture-for-generati.md",
+        "papers/inference/07-kv-cache-optimization-compression/2025-2507.00715-earn-efficient-inference-acceleration-for-llm-based-generative-recommend.md",
+        "papers/inference/99-other-inference-systems/2025-2511.18793-nezha-a-zero-sacrifice-and-hyperspeed-decoding-architecture-for-generati.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SPRINT: Single-Step Generative Recommendation via Average Probability Velocity"
+    },
+    "arXiv:2605.14191": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.14191",
+      "identity_tokens": [
+        "arXiv:2605.14191",
+        "id:arXiv:2605.14191",
+        "url:https://arxiv.org/abs/2605.14191"
+      ],
+      "reason": "Spatial coherence-guided token pruning and progressive schedule (CoReDiT) cutting DiT self-attention FLOPs 55% and accelerating mobile NPU visual generation 1.72x.",
+      "first_checked_at": "2026-12-08T17:34:29+00:00",
+      "last_checked_at": "2026-12-08T17:34:29+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2107.00910-learned-token-pruning-for-transformers.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "CoReDiT: Spatial Coherence-Guided Token Pruning and Reconstruction for Efficient Diffusion Transformers"
+    },
+    "arXiv:2605.11774": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.11774",
+      "identity_tokens": [
+        "arXiv:2605.11774",
+        "id:arXiv:2605.11774",
+        "url:https://arxiv.org/abs/2605.11774"
+      ],
+      "reason": "Domain-specific medical token-pair encoding (MedTPE) merging frequent EHR tokens to cut prompt length 31% and clinical inference latency 34-63%.",
+      "first_checked_at": "2026-12-08T17:34:29+00:00",
+      "last_checked_at": "2026-12-08T17:34:29+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2506.00307-lossless-token-sequence-compression-via-meta-tokens.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "From Token to Token Pair: Efficient Prompt Compression for Large Language Models in Clinical Prediction"
+    },
+    "arXiv:2603.05315": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.05315",
+      "identity_tokens": [
+        "arXiv:2603.05315",
+        "id:arXiv:2603.05315",
+        "url:https://arxiv.org/abs/2603.05315"
+      ],
+      "reason": "Training-free DiT intermediate feature caching (SpectralCache) with timestep scheduling and cumulative error budgets achieving 2.46x speedup on FLUX.1-schnell image generation.",
+      "first_checked_at": "2026-12-08T17:34:30+00:00",
+      "last_checked_at": "2026-12-08T17:34:30+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Frequency-Aware Error-Bounded Caching for Accelerating Diffusion Transformers"
+    },
+    "arXiv:2605.29000": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.29000",
+      "identity_tokens": [
+        "arXiv:2605.29000",
+        "id:arXiv:2605.29000",
+        "url:https://arxiv.org/abs/2605.29000"
+      ],
+      "reason": "Studies lossy semantic text compression via strategic word deletion rules and LLM reconstruction, adjacent to prompt compression but focused on text recovery.",
+      "first_checked_at": "2026-12-08T17:34:30+00:00",
+      "last_checked_at": "2026-12-08T17:34:30+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2310.06201-compressing-context-to-enhance-inference-efficiency-of-large-language-mo.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Text-Preserving Lossy Text Compression: A Study of Strategic Deletion and LLM Reconstruction"
+    },
+    "arXiv:2606.05713": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.05713",
+      "identity_tokens": [
+        "arXiv:2606.05713",
+        "id:arXiv:2606.05713",
+        "url:https://arxiv.org/abs/2606.05713"
+      ],
+      "reason": "Replaces generative text decoding with single-pass hidden-state regression readout on Qwen2.5-Omni-7B to lower latency and improve continuous sentiment accuracy.",
+      "first_checked_at": "2026-12-08T17:34:30+00:00",
+      "last_checked_at": "2026-12-08T17:34:30+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2503.20215-qwen2-5-omni-technical-report.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Beyond Generative Decoding: Discriminative Hidden-State Readout from a Native Omni-Modal LLM for Multimodal Sentiment Analysis"
+    },
+    "arXiv:2603.07887": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.07887",
+      "identity_tokens": [
+        "arXiv:2603.07887",
+        "id:arXiv:2603.07887",
+        "url:https://arxiv.org/abs/2603.07887"
+      ],
+      "reason": "Analyzes particle-filtering Sequential Monte Carlo (SMC) test-time reasoning under process-reward evaluation budgets, studying accuracy-cost trade-offs without system runtime work.",
+      "first_checked_at": "2026-12-08T17:34:30+00:00",
+      "last_checked_at": "2026-12-08T17:34:30+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2504.13139-syntactic-and-semantic-control-of-large-language-models-via-sequential-m.md",
+        "papers/inference/99-other-inference-systems/2025-2506.04118-guided-speculative-inference-for-efficient-test-time-alignment-of-llms.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Reject, Resample, Repeat: Understanding Parallel Reasoning in Language Model Inference"
+    },
+    "arXiv:2612.11602": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.11602",
+      "identity_tokens": [
+        "arXiv:2612.11602",
+        "id:arXiv:2612.11602",
+        "url:https://arxiv.org/abs/2612.11602"
+      ],
+      "reason": "Streaming VLM avoiding KV-cache storage of video frames via cross-attention and timestamp text tokens, though primarily centered on proactive streaming video QA datasets.",
+      "first_checked_at": "2026-12-08T17:34:30+00:00",
+      "last_checked_at": "2026-12-08T17:34:30+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "MIRAGE: Unlocking Proactive Video Understanding from Image Streams"
+    },
+    "arXiv:2612.10902": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.10902",
+      "identity_tokens": [
+        "arXiv:2612.10902",
+        "id:arXiv:2612.10902",
+        "url:https://arxiv.org/abs/2612.10902"
+      ],
+      "reason": "Streaming audio-visual dense video captioning framework maintaining a bounded reusable KV cache over long videos, focused largely on video captioning benchmarks.",
+      "first_checked_at": "2026-12-08T17:34:30+00:00",
+      "last_checked_at": "2026-12-08T17:34:30+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "StreamScribe: Streaming Audio-Visual Dense Video Captioning for Long Videos"
+    },
+    "arXiv:2612.11230": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.11230",
+      "identity_tokens": [
+        "arXiv:2612.11230",
+        "id:arXiv:2612.11230",
+        "url:https://arxiv.org/abs/2612.11230"
+      ],
+      "reason": "Workload-aware CPU sandbox manager (SandWeaver) decoupling interactive commands from deferred verification in RLVR coding-agent rollouts, targeting post-training rather than pure serving.",
+      "first_checked_at": "2026-12-08T17:34:30+00:00",
+      "last_checked_at": "2026-12-08T17:34:30+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "SandWeaver: A Workload-aware Sandbox Service for Post-training Coding Agents"
     }
   }
 }
