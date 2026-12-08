@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-31c0529de7ca0ecf-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2509.22044",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2509.22044",
+    "identity_tokens": [
+      "arXiv:2509.22044"
+    ],
+    "reason": "一次全文を読解した結果、本論文は探索モデルが並列に候補解を生成し統合モデルがそれらを統合する2段階の推論フレームワークであり、主目的は複雑課題の解法能力の向上である。並列サンプリングの計算配分には関係するが、貢献の中心は推論戦略と正解率であり、推論システムの実行効率の機構や評価ではないためborderlineとする。",
+    "first_checked_at": "2026-12-08T11:20:14+00:00",
+    "last_checked_at": "2026-12-08T11:20:14+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "A2R: An Asymmetric Two-Stage Reasoning Framework for Parallel Reasoning"
+  },
+  "processed_at": "2026-12-08T11:20:14+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-31c0529de7ca",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

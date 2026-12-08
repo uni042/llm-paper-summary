@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7e63835eb8d00551-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2506.01827",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2506.01827",
+    "identity_tokens": [
+      "arXiv:2506.01827"
+    ],
+    "reason": "一次全文を読解した結果、本論文はCPU環境でllama.cppとQwenモデルを用い、キャッシュ構成を変えた実験とメモリアクセスのトレースからLLMのメモリアクセス特性を明らかにする特性評価研究であり、学位論文形式の構成（献辞や用語集を含む）で提示されている。キャッシュアーキテクチャ改善への示唆はあるが、実装して効果を実測した推論システム機構の提案ではないため、Research化せずborderlineとして記録する。",
+    "first_checked_at": "2026-12-08T11:20:15+00:00",
+    "last_checked_at": "2026-12-08T11:20:15+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Memory Access Characterization of Large Language Models in CPU Environment and its Potential Impacts"
+  },
+  "processed_at": "2026-12-08T11:20:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7e63835eb8d0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-910a364b0aa67617-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/icca66035.2025.11430741",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/icca66035.2025.11430741",
+    "identity_tokens": [
+      "DOI:10.1109/icca66035.2025.11430741"
+    ],
+    "reason": "Kubernetes環境でのLLMエージェント型ワークロードの性能最適化を扱い対象範囲内だが、OpenAlexのgreen OAが指すTechRxivのPDFは取得時にHTMLが返り本文ファイルを得られず、IEEE版の本文も取得できなかった。全文なしでは品質ゲートを満たすResearchを書けないため、試した経路を明記してborderlineとして記録し、再試行は新しいOA証拠がある場合のみとする。",
+    "first_checked_at": "2026-12-08T11:20:15+00:00",
+    "last_checked_at": "2026-12-08T11:20:15+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Performance Optimization of LLM-Based Agentic Workloads in Kubernetes Environments: Bottlenecks, Root Causes, and Solutions"
+  },
+  "processed_at": "2026-12-08T11:20:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-910a364b0aa6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

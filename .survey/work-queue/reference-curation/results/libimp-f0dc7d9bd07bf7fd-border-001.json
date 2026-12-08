@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f0dc7d9bd07bf7fd-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2511.03830",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2511.03830",
+    "identity_tokens": [
+      "arXiv:2511.03830"
+    ],
+    "reason": "一次全文を読解した結果、本論文は多ラベル文章分類を二分質問の列へ分解し、プリフィックスキャッシュで短文推論を効率化する応用研究であり、評価は感情・心理の24次元の分類性能が中心である。キャッシュの利用は既存機構の応用に留まり、推論システムへの新しい技術的貢献は薄いためborderlineとする。",
+    "first_checked_at": "2026-12-08T11:20:17+00:00",
+    "last_checked_at": "2026-12-08T11:20:17+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Divide, Cache, Conquer: Dichotomic Prompting for Efficient Multi-Label LLM-Based Classification"
+  },
+  "processed_at": "2026-12-08T11:20:17+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f0dc7d9bd07b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

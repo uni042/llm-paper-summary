@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a1c508e8975d457c-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.18653/v1/2026.acl-long.1213",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.18653/v1/2026.acl-long.1213",
+    "identity_tokens": [
+      "DOI:10.18653/v1/2026.acl-long.1213"
+    ],
+    "reason": "ACL Anthologyの一次全文（要旨と序論）を確認した結果、本論文の主貢献はマルチモーダルLLMの視覚特徴アライメントを、キャプショントークンで誘導する非対称な深さ混合（Mixture-of-Depths）で効率化することであり、対象はアライメント学習の計算冗長性の削減である。推論時のサービングやデコードの機構ではなく、学習段階の整列モジュールの改良のため、Research化せずborderlineとして記録する。",
+    "first_checked_at": "2026-12-08T11:20:16+00:00",
+    "last_checked_at": "2026-12-08T11:20:16+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Cat-MoD: Accelerating Multimodal Alignment via Caption Token Guided Asymmetric Mixture-of-Depths"
+  },
+  "processed_at": "2026-12-08T11:20:16+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a1c508e8975d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

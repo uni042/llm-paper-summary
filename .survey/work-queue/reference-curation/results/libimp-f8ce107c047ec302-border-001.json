@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f8ce107c047ec302-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2505.14992",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2505.14992",
+    "identity_tokens": [
+      "arXiv:2505.14992"
+    ],
+    "reason": "一次全文を読解した結果、本論文の主目的はオンデバイスLLMによるスキーマ対応情報抽出の精度と効率であり、識別用と抽出用の2つのLoRAと増分スキーマキャッシュで冗長計算を減らす。キャッシュによる高速化の要素はあるが、貢献の中心は情報抽出という応用タスクの方式であり、汎用の推論システム機構ではないためborderlineとする。",
+    "first_checked_at": "2026-12-08T11:20:17+00:00",
+    "last_checked_at": "2026-12-08T11:20:17+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Effective and Efficient Schema-aware Information Extraction Using On-Device Large Language Models"
+  },
+  "processed_at": "2026-12-08T11:20:17+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f8ce107c047e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

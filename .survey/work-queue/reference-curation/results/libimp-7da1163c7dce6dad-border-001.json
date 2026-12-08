@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7da1163c7dce6dad-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2510.14913",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2510.14913",
+    "identity_tokens": [
+      "arXiv:2510.14913"
+    ],
+    "reason": "一次全文を読解した結果、本論文はテスト時スケーリングで生成型検証器の代わりに識別型検証器と自己整合性を組み合わせる方式の実証分析であり、評価は固定計算予算での推論課題の正解率が中心である。計算予算の配分という観点は推論効率に触れるが、主貢献は推論戦略の選択に関する知見であり、推論システムの機構提案ではないためborderlineとする。",
+    "first_checked_at": "2026-12-08T11:20:15+00:00",
+    "last_checked_at": "2026-12-08T11:20:15+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Budget-aware Test-time Scaling via Discriminative Verification"
+  },
+  "processed_at": "2026-12-08T11:20:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7da1163c7dce",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

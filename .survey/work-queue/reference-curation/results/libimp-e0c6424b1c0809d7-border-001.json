@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e0c6424b1c0809d7-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2509.00079",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2509.00079",
+    "identity_tokens": [
+      "arXiv:2509.00079"
+    ],
+    "reason": "一次全文を読解した結果、本論文はトークンレベルの不確実性で再推論を起動する軽量なテスト時ループであり、小モデルの回答品質を大規模な推論モデルへ近づけることが主目的である。選択的再実行でコストを抑える発想は推論効率に触れるが、評価は技術的質問への回答品質と費用の概算が中心で、サービング統合やシステム指標の実測はないためborderlineとする。",
+    "first_checked_at": "2026-12-08T11:20:17+00:00",
+    "last_checked_at": "2026-12-08T11:20:17+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Entropy-Guided Loop: Achieving Reasoning through Uncertainty-Aware Generation"
+  },
+  "processed_at": "2026-12-08T11:20:17+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e0c6424b1c08",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

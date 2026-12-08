@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4b122c3bff8d70d3-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2512.24713",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2512.24713",
+    "identity_tokens": [
+      "arXiv:2512.24713"
+    ],
+    "reason": "arXivの当該ページが著者による取り下げ（withdrawn）を示しており、HTML版もPDF版も本文が提供されていない。取り下げられた論文は一次全文による品質ゲートを満たすResearchの対象にできないため、理由を明記してborderlineとして記録し、再試行は新しい版や別配布先の証拠がある場合のみとする。",
+    "first_checked_at": "2026-12-08T11:20:14+00:00",
+    "last_checked_at": "2026-12-08T11:20:14+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "FPGA Co-Design for Efficient N:M Sparse and Quantized Model Inference"
+  },
+  "processed_at": "2026-12-08T11:20:14+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4b122c3bff8d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

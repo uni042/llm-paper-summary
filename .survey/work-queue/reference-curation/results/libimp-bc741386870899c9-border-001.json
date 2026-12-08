@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bc741386870899c9-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:bc987eb89f1ce494c1482509366fc642e75988b2",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:bc987eb89f1ce494c1482509366fc642e75988b2",
+    "identity_tokens": [
+      "SemanticScholar:bc987eb89f1ce494c1482509366fc642e75988b2"
+    ],
+    "reason": "分散AIタスク向けの即時通信を扱う論文で、分散推論の通信に関わる可能性があるが、Semantic Scholar APIがHTTP 429を返し当該runではS2経路を打ち切ったため、一次abstractとOA本文の確認ができなかった。根拠不足を3分類へ押し込まず、取得経路の状況を明記してborderlineとして記録する。",
+    "first_checked_at": "2026-12-08T11:20:16+00:00",
+    "last_checked_at": "2026-12-08T11:20:16+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Immediate Communication for Distributed AI Tasks"
+  },
+  "processed_at": "2026-12-08T11:20:16+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bc7413868708",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

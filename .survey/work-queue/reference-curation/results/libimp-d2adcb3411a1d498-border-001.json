@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d2adcb3411a1d498-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2502.01906",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2502.01906",
+    "identity_tokens": [
+      "arXiv:2502.01906"
+    ],
+    "reason": "一次全文を読解した結果、本論文の主貢献は大規模ビジョン言語モデルの注意を視覚同士、テキストから視覚、テキスト同士へ分解し、位置符号化の偏りを正すことで視覚理解の品質を上げるアーキテクチャ改良であり、効率は分解による柔軟性の副次的な利点に留まる。推論システムとしてのメモリやスループットの体系的な評価が主眼ではないため、Research化せずborderlineとして記録する。",
+    "first_checked_at": "2026-12-08T11:20:17+00:00",
+    "last_checked_at": "2026-12-08T11:20:17+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "D-Attn: Decomposed Attention for Large Vision-and-Language Models"
+  },
+  "processed_at": "2026-12-08T11:20:17+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d2adcb3411a1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

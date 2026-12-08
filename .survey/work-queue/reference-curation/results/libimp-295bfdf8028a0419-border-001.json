@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-295bfdf8028a0419-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2411.18010",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2411.18010",
+    "identity_tokens": [
+      "arXiv:2411.18010"
+    ],
+    "reason": "一次全文を読解した結果、本論文は無線環境でのLLMサービスを対象に、小型モデルによるプロンプト圧縮と深層強化学習による送信電力配分を組み合わせる枠組みであり、応答時間の約17%削減は無線通信条件に強く依存する。貢献の中心は無線資源配分とプロンプト圧縮の連合最適化で、推論基盤そのものの機構ではないためborderlineとする。",
+    "first_checked_at": "2026-12-08T11:20:13+00:00",
+    "last_checked_at": "2026-12-08T11:20:13+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "JPPO: Joint Power and Prompt Optimization for Accelerated Large Language Model Services"
+  },
+  "processed_at": "2026-12-08T11:20:13+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-295bfdf8028a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

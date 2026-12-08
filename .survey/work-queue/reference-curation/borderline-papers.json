@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-08T11:18:40+00:00",
-  "record_count": 13257,
+  "updated_at": "2026-12-08T11:20:18+00:00",
+  "record_count": 13296,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -214929,6 +214929,513 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "CoRN-LN: Compressed Reciprocal Newton Method for Efficient Layer Normalization"
+    },
+    "arXiv:2508.01180": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2508.01180",
+      "identity_tokens": [
+        "arXiv:2508.01180"
+      ],
+      "reason": "一次全文を読解した結果、本論文はキロコアRISC-Vクラスタ上で注意ベースモデルを配置する際の共有メモリマッピングを動的に割り当てる方式であり、対象ハードウェアとメモリ階層に強く特化したアーキテクチャ研究である。推論配置への関連はあるが、LLMサービング一般への適用や実測範囲が限定的なためborderlineとする。",
+      "first_checked_at": "2026-12-08T11:20:12+00:00",
+      "last_checked_at": "2026-12-08T11:20:12+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "A Dynamic Allocation Scheme for Adaptive Shared-Memory Mapping on Kilo-core RV Clusters for Attention-Based Model Deployment"
+    },
+    "arXiv:2509.23633": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.23633",
+      "identity_tokens": [
+        "arXiv:2509.23633"
+      ],
+      "reason": "一次全文を読解した結果、本論文は明示的な推論トークンを潜在的な思考ベクトルへ置き換えるモデル学習の枠組みであり、短いスケッチで訓練したコードブックと、速い推論と遅い推論を切り替えるルーティングで過剰思考を抑える。トークン削減という効率の側面はあるが、貢献の中心はモデルの学習法と推論能力の設計であり、推論システムの実行機構ではないためborderlineとする。",
+      "first_checked_at": "2026-12-08T11:20:13+00:00",
+      "last_checked_at": "2026-12-08T11:20:13+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Fast Thinking for Large Language Models"
+    },
+    "arXiv:2312.12430": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2312.12430",
+      "identity_tokens": [
+        "arXiv:2312.12430"
+      ],
+      "reason": "一次全文を読解した結果、本論文は検索拡張生成の前段でタイトルだけを対象に再ランキングする手法であり、クエリ符号化のブロードキャストで通過文再ランキング比20倍から40倍の高速化を示す。対象は情報検索の再ランキングという応用処理であり、LLM推論システムの機構ではないためborderlineとする。",
+      "first_checked_at": "2026-12-08T11:20:13+00:00",
+      "last_checked_at": "2026-12-08T11:20:13+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Efficient Title Reranker for Fast and Improved Knowledge-Intense NLP"
+    },
+    "arXiv:2411.18010": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2411.18010",
+      "identity_tokens": [
+        "arXiv:2411.18010"
+      ],
+      "reason": "一次全文を読解した結果、本論文は無線環境でのLLMサービスを対象に、小型モデルによるプロンプト圧縮と深層強化学習による送信電力配分を組み合わせる枠組みであり、応答時間の約17%削減は無線通信条件に強く依存する。貢献の中心は無線資源配分とプロンプト圧縮の連合最適化で、推論基盤そのものの機構ではないためborderlineとする。",
+      "first_checked_at": "2026-12-08T11:20:13+00:00",
+      "last_checked_at": "2026-12-08T11:20:13+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "JPPO: Joint Power and Prompt Optimization for Accelerated Large Language Model Services"
+    },
+    "DOI:10.1109/lca.2023.3323482": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/lca.2023.3323482",
+      "identity_tokens": [
+        "DOI:10.1109/lca.2023.3323482"
+      ],
+      "reason": "Transformer向けの特異値分解ベース行列積のハードウェア設計で対象範囲に近いが、OpenAlexでclosedと判定されOA版がなく、IEEEの本文を取得できなかった。全文なしでは品質ゲートを満たすResearchを書けないため、試した経路を明記してborderlineとして記録し、再試行は新しいOA証拠がある場合のみとする。",
+      "first_checked_at": "2026-12-08T11:20:13+00:00",
+      "last_checked_at": "2026-12-08T11:20:13+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "A Hardware-Friendly Tiled Singular-Value Decomposition-Based Matrix Multiplication for Transformer-Based Models"
+    },
+    "arXiv:2308.02970": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2308.02970",
+      "identity_tokens": [
+        "arXiv:2308.02970"
+      ],
+      "reason": "一次全文を読解した結果、本論文はクラウドへ配置したGPT系モデルの資源管理について、特徴と課題、解決の方向性、将来課題を整理する展望・フレームワーク提示であり、実装と実測による推論システムの評価を伴わない。資源管理という主題はサービングに隣接するが、技術的貢献が整理と提案に留まるためborderlineとする。",
+      "first_checked_at": "2026-12-08T11:20:13+00:00",
+      "last_checked_at": "2026-12-08T11:20:13+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Resource Management for GPT-based Model Deployed on Clouds: Challenges, Solutions, and Future Directions"
+    },
+    "DOI:10.1109/mm.2025.3589955": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/mm.2025.3589955",
+      "identity_tokens": [
+        "DOI:10.1109/mm.2025.3589955"
+      ],
+      "reason": "IEEE Microの特集論文で注意アクセラレータ設計の関心分離を扱い対象範囲内だが、OpenAlexでclosedと判定されOA版が存在せず、IEEEの本文は購読制の壁の内側にあるため一次全文を取得できなかった。全文なしでは品質ゲートを満たすResearchを書けないため、試した経路を明記してborderlineとして記録し、再試行は新しいOA証拠がある場合のみとする。",
+      "first_checked_at": "2026-12-08T11:20:13+00:00",
+      "last_checked_at": "2026-12-08T11:20:13+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "From TeAAL to FuseMax: Separation of Concerns for Attention Accelerator Design"
+    },
+    "arXiv:2509.22044": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.22044",
+      "identity_tokens": [
+        "arXiv:2509.22044"
+      ],
+      "reason": "一次全文を読解した結果、本論文は探索モデルが並列に候補解を生成し統合モデルがそれらを統合する2段階の推論フレームワークであり、主目的は複雑課題の解法能力の向上である。並列サンプリングの計算配分には関係するが、貢献の中心は推論戦略と正解率であり、推論システムの実行効率の機構や評価ではないためborderlineとする。",
+      "first_checked_at": "2026-12-08T11:20:14+00:00",
+      "last_checked_at": "2026-12-08T11:20:14+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "A2R: An Asymmetric Two-Stage Reasoning Framework for Parallel Reasoning"
+    },
+    "DOI:10.1109/bigdata62323.2024.10825152": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/bigdata62323.2024.10825152",
+      "identity_tokens": [
+        "DOI:10.1109/bigdata62323.2024.10825152"
+      ],
+      "reason": "生成中のドメイン対応LLMルーティングを扱い対象範囲に近いが、OpenAlexでclosedと判定されOA版がなく、IEEEの本文を取得できなかった。全文なしでは品質ゲートを満たすResearchを書けないため、試した経路を明記してborderlineとして記録し、再試行は新しいOA証拠がある場合のみとする。",
+      "first_checked_at": "2026-12-08T11:20:14+00:00",
+      "last_checked_at": "2026-12-08T11:20:14+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Domain-Aware LLM Routing During Generation"
+    },
+    "DOI:10.1145/3658617.3697570": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3658617.3697570",
+      "identity_tokens": [
+        "DOI:10.1145/3658617.3697570"
+      ],
+      "reason": "トランジスタレス3D Metal-ROMのコンピュートインメモリでTransformerをチップへ載せる設計で対象範囲内だが、OpenAlexのhybrid OAが指すACM Digital LibraryのPDFは取得時にHTMLの遮断ページが返り、本文ファイルを得られなかった。全文なしでは品質ゲートを満たすResearchを書けないため、試した経路を明記してborderlineとして記録し、再試行は新しいOA証拠がある場合のみとする。",
+      "first_checked_at": "2026-12-08T11:20:14+00:00",
+      "last_checked_at": "2026-12-08T11:20:14+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "3D-METRO: Deploy Large-Scale Transformer Model on A Chip Using Transistor-Less 3D-Metal-ROM-Based Compute-in-Memory Macro"
+    },
+    "arXiv:2512.24713": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.24713",
+      "identity_tokens": [
+        "arXiv:2512.24713"
+      ],
+      "reason": "arXivの当該ページが著者による取り下げ（withdrawn）を示しており、HTML版もPDF版も本文が提供されていない。取り下げられた論文は一次全文による品質ゲートを満たすResearchの対象にできないため、理由を明記してborderlineとして記録し、再試行は新しい版や別配布先の証拠がある場合のみとする。",
+      "first_checked_at": "2026-12-08T11:20:14+00:00",
+      "last_checked_at": "2026-12-08T11:20:14+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "FPGA Co-Design for Efficient N:M Sparse and Quantized Model Inference"
+    },
+    "DOI:10.1117/12.3066960": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1117/12.3066960",
+      "identity_tokens": [
+        "DOI:10.1117/12.3066960"
+      ],
+      "reason": "Tritonの行列積をテンソルコア向けに最適化する内容で対象範囲に近いが、OpenAlexでclosedと判定されOA版がなく、SPIEの本文を取得できなかった。全文なしでは品質ゲートを満たすResearchを書けないため、試した経路を明記してborderlineとして記録し、再試行は新しいOA証拠がある場合のみとする。",
+      "first_checked_at": "2026-12-08T11:20:14+00:00",
+      "last_checked_at": "2026-12-08T11:20:14+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Optimization of Triton matrix multiplication for tensor core"
+    },
+    "DOI:10.1109/iscas58744.2024.10558275": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iscas58744.2024.10558275",
+      "identity_tokens": [
+        "DOI:10.1109/iscas58744.2024.10558275"
+      ],
+      "reason": "近似メモリでLLMのエネルギー散逸を減らす回路系の会議論文で対象範囲に近いが、OpenAlexでclosedと判定されOA版がなく、IEEEの本文を取得できなかった。全文なしでは品質ゲートを満たすResearchを書けないため、試した経路を明記してborderlineとして記録し、再試行は新しいOA証拠がある場合のみとする。",
+      "first_checked_at": "2026-12-08T11:20:14+00:00",
+      "last_checked_at": "2026-12-08T11:20:14+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Reducing the Energy Dissipation of Large Language Models (LLMs) with Approximate Memories"
+    },
+    "arXiv:2511.17044": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.17044",
+      "identity_tokens": [
+        "arXiv:2511.17044"
+      ],
+      "reason": "一次全文を読解した結果、本論文は文書ごとにLoRAアダプタを作るパラメトリックRAGの訓練・保存コストを、共有アダプタ群と潜在ルーティングで削減する方式であり、主目的は検索拡張生成の知識取り込みの効率化である。推論コストの削減は動機の一つだが、貢献の中心はRAGのパラメータ化手法であり、推論システムの実行機構ではないためborderlineとする。",
+      "first_checked_at": "2026-12-08T11:20:15+00:00",
+      "last_checked_at": "2026-12-08T11:20:15+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Parametric Retrieval-Augmented Generation using Latent Routing of LoRA Adapters"
+    },
+    "arXiv:2501.11286": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2501.11286",
+      "identity_tokens": [
+        "arXiv:2501.11286"
+      ],
+      "reason": "一次全文を読解した結果、本論文は注意機構を光電子ハイブリッドで実装するアクセラレータの提案であり、貢献の中心は光デバイスとCMOSの回路・アーキテクチャ設計である。注意計算という推論の中核を対象にする点は関連が深いが、LLM推論システム全体での統合やエンドツーエンド評価はなく、デバイス研究としての性格が強いためborderlineとする。",
+      "first_checked_at": "2026-12-08T11:20:15+00:00",
+      "last_checked_at": "2026-12-08T11:20:15+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Hybrid Photonic-digital Accelerator for Attention Mechanism"
+    },
+    "arXiv:2510.14913": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.14913",
+      "identity_tokens": [
+        "arXiv:2510.14913"
+      ],
+      "reason": "一次全文を読解した結果、本論文はテスト時スケーリングで生成型検証器の代わりに識別型検証器と自己整合性を組み合わせる方式の実証分析であり、評価は固定計算予算での推論課題の正解率が中心である。計算予算の配分という観点は推論効率に触れるが、主貢献は推論戦略の選択に関する知見であり、推論システムの機構提案ではないためborderlineとする。",
+      "first_checked_at": "2026-12-08T11:20:15+00:00",
+      "last_checked_at": "2026-12-08T11:20:15+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Budget-aware Test-time Scaling via Discriminative Verification"
+    },
+    "arXiv:2506.01827": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2506.01827",
+      "identity_tokens": [
+        "arXiv:2506.01827"
+      ],
+      "reason": "一次全文を読解した結果、本論文はCPU環境でllama.cppとQwenモデルを用い、キャッシュ構成を変えた実験とメモリアクセスのトレースからLLMのメモリアクセス特性を明らかにする特性評価研究であり、学位論文形式の構成（献辞や用語集を含む）で提示されている。キャッシュアーキテクチャ改善への示唆はあるが、実装して効果を実測した推論システム機構の提案ではないため、Research化せずborderlineとして記録する。",
+      "first_checked_at": "2026-12-08T11:20:15+00:00",
+      "last_checked_at": "2026-12-08T11:20:15+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Memory Access Characterization of Large Language Models in CPU Environment and its Potential Impacts"
+    },
+    "DOI:10.1145/3746252.3760990": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3746252.3760990",
+      "identity_tokens": [
+        "DOI:10.1145/3746252.3760990"
+      ],
+      "reason": "大規模モデルと小規模モデルの協調における費用配分を扱い対象範囲に近いが、OpenAlexではgreen OAとされるもののPDF URLのある保存場所が示されず、出版社ACMの本文も取得できなかった。全文なしでは品質ゲートを満たすResearchを書けないため、試した経路を明記してborderlineとして記録し、再試行は新しいOA証拠がある場合のみとする。",
+      "first_checked_at": "2026-12-08T11:20:15+00:00",
+      "last_checked_at": "2026-12-08T11:20:15+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "A Cost-Aware Approach for Collaborating Large Language Models and Small Language Models"
+    },
+    "DOI:10.1109/icca66035.2025.11430741": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icca66035.2025.11430741",
+      "identity_tokens": [
+        "DOI:10.1109/icca66035.2025.11430741"
+      ],
+      "reason": "Kubernetes環境でのLLMエージェント型ワークロードの性能最適化を扱い対象範囲内だが、OpenAlexのgreen OAが指すTechRxivのPDFは取得時にHTMLが返り本文ファイルを得られず、IEEE版の本文も取得できなかった。全文なしでは品質ゲートを満たすResearchを書けないため、試した経路を明記してborderlineとして記録し、再試行は新しいOA証拠がある場合のみとする。",
+      "first_checked_at": "2026-12-08T11:20:15+00:00",
+      "last_checked_at": "2026-12-08T11:20:15+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Performance Optimization of LLM-Based Agentic Workloads in Kubernetes Environments: Bottlenecks, Root Causes, and Solutions"
+    },
+    "arXiv:2412.04778": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2412.04778",
+      "identity_tokens": [
+        "arXiv:2412.04778"
+      ],
+      "reason": "一次全文を読解した結果、本論文はTransformerの層正規化に相当するL2正規化を反復法で高速化する数値演算マクロの提案であり、評価は収束精度とCMOS実装のレイテンシ（サイクル数）が中心である。推論システム全体のスループットやメモリ移動への効果は間接的で、LLM推論への統合評価はないため、部品技術としてborderlineとする。",
+      "first_checked_at": "2026-12-08T11:20:15+00:00",
+      "last_checked_at": "2026-12-08T11:20:15+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "IterL2Norm: Fast Iterative L2-Normalization"
+    },
+    "arXiv:2505.14467": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.14467",
+      "identity_tokens": [
+        "arXiv:2505.14467"
+      ],
+      "reason": "一次全文を読解した結果、本論文の主貢献は適応計算手法LACを転用して推論時に活性化しない層（Void）を検出・分析し、層飛ばしで精度がむしろ改善する事例を示す分析研究であり、提案されるのは検出手法と観測結果であって、サービングやデコードの効率を実測で示す推論システム機構ではない。層飛ばしの効率上の含意は示唆に留まり、遅延やスループットの評価がないため、Research化せずborderlineとして記録する。",
+      "first_checked_at": "2026-12-08T11:20:15+00:00",
+      "last_checked_at": "2026-12-08T11:20:15+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Void in Language Models"
+    },
+    "DOI:10.18653/v1/2026.acl-long.1213": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2026.acl-long.1213",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2026.acl-long.1213"
+      ],
+      "reason": "ACL Anthologyの一次全文（要旨と序論）を確認した結果、本論文の主貢献はマルチモーダルLLMの視覚特徴アライメントを、キャプショントークンで誘導する非対称な深さ混合（Mixture-of-Depths）で効率化することであり、対象はアライメント学習の計算冗長性の削減である。推論時のサービングやデコードの機構ではなく、学習段階の整列モジュールの改良のため、Research化せずborderlineとして記録する。",
+      "first_checked_at": "2026-12-08T11:20:16+00:00",
+      "last_checked_at": "2026-12-08T11:20:16+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Cat-MoD: Accelerating Multimodal Alignment via Caption Token Guided Asymmetric Mixture-of-Depths"
+    },
+    "DOI:10.1016/j.softx.2025.102183": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1016/j.softx.2025.102183",
+      "identity_tokens": [
+        "DOI:10.1016/j.softx.2025.102183"
+      ],
+      "reason": "分散Ollama推論のフレームワークHiveを述べるSoftwareX論文で対象範囲内であり、OpenAlexではgold OAとされるが、best_oa_locationにPDF URLがなく、ElsevierのCDNへ直接請求するとAPIエラー（INVALID REQUEST）が返り、本文ファイルを取得できなかった。全文なしでは品質ゲートを満たすResearchを書けないため、試した経路を明記してborderlineとして記録し、再試行は新しいOA証拠がある場合のみとする。",
+      "first_checked_at": "2026-12-08T11:20:16+00:00",
+      "last_checked_at": "2026-12-08T11:20:16+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Hive: A secure, scalable framework for distributed Ollama inference"
+    },
+    "arXiv:2502.11155": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2502.11155",
+      "identity_tokens": [
+        "arXiv:2502.11155"
+      ],
+      "reason": "一次全文を読解した結果、本論文は価値モデルの不確実性を分布として表すUVMとGroup Thompson Samplingにより、言語モデルの推論探索で検証器の誤りによる有望な経路の枝刈りを防ぐ探索アルゴリズムの研究であり、対象は推論時の探索の質である。生成の計算資源配分という観点はあるが、サービング、デコード、メモリ等の推論システム機構の提案や実測はなく、GSM8KやMATH等の解法カバレッジが主指標のため、Research化せずborderlineとして記録する。",
+      "first_checked_at": "2026-12-08T11:20:16+00:00",
+      "last_checked_at": "2026-12-08T11:20:16+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Robust Search with Uncertainty-Aware Value Models for Language Model Reasoning"
+    },
+    "SemanticScholar:bc987eb89f1ce494c1482509366fc642e75988b2": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:bc987eb89f1ce494c1482509366fc642e75988b2",
+      "identity_tokens": [
+        "SemanticScholar:bc987eb89f1ce494c1482509366fc642e75988b2"
+      ],
+      "reason": "分散AIタスク向けの即時通信を扱う論文で、分散推論の通信に関わる可能性があるが、Semantic Scholar APIがHTTP 429を返し当該runではS2経路を打ち切ったため、一次abstractとOA本文の確認ができなかった。根拠不足を3分類へ押し込まず、取得経路の状況を明記してborderlineとして記録する。",
+      "first_checked_at": "2026-12-08T11:20:16+00:00",
+      "last_checked_at": "2026-12-08T11:20:16+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Immediate Communication for Distributed AI Tasks"
+    },
+    "DOI:10.1145/3676536.3676740": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3676536.3676740",
+      "identity_tokens": [
+        "DOI:10.1145/3676536.3676740"
+      ],
+      "reason": "LLMチップレット設計の電力協調最適化を扱い対象範囲内だが、OpenAlexのgold OAが指すACM Digital LibraryのPDFは取得時にHTMLの遮断ページが返り、本文ファイルを得られなかった。全文なしでは品質ゲートを満たすResearchを書けないため、試した経路を明記してborderlineとして記録し、再試行は新しいOA証拠がある場合のみとする。",
+      "first_checked_at": "2026-12-08T11:20:16+00:00",
+      "last_checked_at": "2026-12-08T11:20:16+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Hierarchical Power Co-Optimization and Management for LLM Chiplet Designs"
+    },
+    "arXiv:2510.22679": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.22679",
+      "identity_tokens": [
+        "arXiv:2510.22679"
+      ],
+      "reason": "一次全文を読解した結果、本論文の主貢献は最初の生成トークンの対数確率ベクトルから定型応答（拒否・挨拶等）をk-NNで分類する検出手法であり、早期終了や小モデルへの振り向けは応用として示唆されるに留まり、サービング基盤への統合や遅延・コストの実測評価はない。推論効率への接続はあるが、貢献の中心は応答種別の分類であるためborderlineとする。",
+      "first_checked_at": "2026-12-08T11:20:16+00:00",
+      "last_checked_at": "2026-12-08T11:20:16+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Do Stop Me Now: Detecting Boilerplate Responses with a Single Iteration"
+    },
+    "DOI:10.1145/3649329.3658253": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3649329.3658253",
+      "identity_tokens": [
+        "DOI:10.1145/3649329.3658253"
+      ],
+      "reason": "XORベースの注意機構でTransformerの効率を上げる設計で対象範囲に近いが、OpenAlexでclosedと判定されOA版がなく、ACMの本文を取得できなかった。全文なしでは品質ゲートを満たすResearchを書けないため、試した経路を明記してborderlineとして記録し、再試行は新しいOA証拠がある場合のみとする。",
+      "first_checked_at": "2026-12-08T11:20:17+00:00",
+      "last_checked_at": "2026-12-08T11:20:17+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "On the Design of Novel XOR-based Attention Mechanism for Enhanced Efficiency of Transformers"
+    },
+    "arXiv:2502.01906": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2502.01906",
+      "identity_tokens": [
+        "arXiv:2502.01906"
+      ],
+      "reason": "一次全文を読解した結果、本論文の主貢献は大規模ビジョン言語モデルの注意を視覚同士、テキストから視覚、テキスト同士へ分解し、位置符号化の偏りを正すことで視覚理解の品質を上げるアーキテクチャ改良であり、効率は分解による柔軟性の副次的な利点に留まる。推論システムとしてのメモリやスループットの体系的な評価が主眼ではないため、Research化せずborderlineとして記録する。",
+      "first_checked_at": "2026-12-08T11:20:17+00:00",
+      "last_checked_at": "2026-12-08T11:20:17+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "D-Attn: Decomposed Attention for Large Vision-and-Language Models"
+    },
+    "arXiv:2505.17242": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.17242",
+      "identity_tokens": [
+        "arXiv:2505.17242"
+      ],
+      "reason": "一次全文を読解した結果、本論文は複数候補の集約による最小ベイズリスクデコードへ報酬と類似度の信号を取り込む理論的枠組みであり、評価は数学・コード課題の正解率と精度・計算量の交換条件が中心である。推論時の計算配分には関係するが、主貢献はデコードアルゴリズムの理論と生成品質であり、サービング統合やシステム指標の評価はないためborderlineとする。",
+      "first_checked_at": "2026-12-08T11:20:17+00:00",
+      "last_checked_at": "2026-12-08T11:20:17+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Optimal Policy Minimum Bayesian Risk"
+    },
+    "arXiv:2509.00079": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.00079",
+      "identity_tokens": [
+        "arXiv:2509.00079"
+      ],
+      "reason": "一次全文を読解した結果、本論文はトークンレベルの不確実性で再推論を起動する軽量なテスト時ループであり、小モデルの回答品質を大規模な推論モデルへ近づけることが主目的である。選択的再実行でコストを抑える発想は推論効率に触れるが、評価は技術的質問への回答品質と費用の概算が中心で、サービング統合やシステム指標の実測はないためborderlineとする。",
+      "first_checked_at": "2026-12-08T11:20:17+00:00",
+      "last_checked_at": "2026-12-08T11:20:17+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Entropy-Guided Loop: Achieving Reasoning through Uncertainty-Aware Generation"
+    },
+    "arXiv:2412.18948": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2412.18948",
+      "identity_tokens": [
+        "arXiv:2412.18948"
+      ],
+      "reason": "一次全文を読解した結果、本論文は近似乗算方式L-Mulをハードウェアへ実装し消費電力を評価する研究であり、対象は演算器という汎用部品である。LLM推論の行列演算への適用は動機として挙がるが、モデル規模での精度・速度の統合評価はなく、推論システムへの直接の貢献は薄いためborderlineとする。",
+      "first_checked_at": "2026-12-08T11:20:17+00:00",
+      "last_checked_at": "2026-12-08T11:20:17+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "A Power-Efficient Hardware Implementation of L-Mul"
+    },
+    "arXiv:2510.10560": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.10560",
+      "identity_tokens": [
+        "arXiv:2510.10560"
+      ],
+      "reason": "一次全文を読解した結果、本論文は1.58ビットの符号化器とエピソードメモリを組み合わせたエッジ向けマルチモーダルモデルのアーキテクチャ提案であり、評価は画像文章生成の品質と資源制約下の動作が中心である。量子化とメモリの工夫は含むが、貢献の中心はモデルアーキテクチャであり、推論システムの機構や実測の効率評価は限定的なためborderlineとする。",
+      "first_checked_at": "2026-12-08T11:20:17+00:00",
+      "last_checked_at": "2026-12-08T11:20:17+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "BitMar: Low-Bit Multimodal Fusion with Episodic Memory for Edge Devices"
+    },
+    "arXiv:2403.16863": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2403.16863",
+      "identity_tokens": [
+        "arXiv:2403.16863"
+      ],
+      "reason": "一次全文を読解した結果、本論文はGPUのネイティブ命令スケジュールを確率的な命令摂動で自動調整するSIPの提案であり、対象はCUDAカーネル一般の命令スケジューリングである。LLMの訓練・推論カーネルが動機として挙げられるが、評価は命令スケジュールの探索と1000万件のテストサンプルによる検証が中心で、LLM推論システムとしてのエンドツーエンド評価や特定の推論機構への統合は示されていないため、Research化せずborderlineとして記録する。",
+      "first_checked_at": "2026-12-08T11:20:17+00:00",
+      "last_checked_at": "2026-12-08T11:20:17+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "SIP: Autotuning GPU Native Schedules via Stochastic Instruction Perturbation"
+    },
+    "arXiv:2511.03830": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.03830",
+      "identity_tokens": [
+        "arXiv:2511.03830"
+      ],
+      "reason": "一次全文を読解した結果、本論文は多ラベル文章分類を二分質問の列へ分解し、プリフィックスキャッシュで短文推論を効率化する応用研究であり、評価は感情・心理の24次元の分類性能が中心である。キャッシュの利用は既存機構の応用に留まり、推論システムへの新しい技術的貢献は薄いためborderlineとする。",
+      "first_checked_at": "2026-12-08T11:20:17+00:00",
+      "last_checked_at": "2026-12-08T11:20:17+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Divide, Cache, Conquer: Dichotomic Prompting for Efficient Multi-Label LLM-Based Classification"
+    },
+    "arXiv:2606.17930": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.17930",
+      "identity_tokens": [
+        "arXiv:2606.17930"
+      ],
+      "reason": "一次全文を読解した結果、本論文はフロンティアモデルのベンチマーク評価が推論時計算量の配分にどう依存するかを測定した評価方法論の研究であり、推論システムの機構や高速化の提案はない。推論計算の扱いには関係するが、対象は評価プロトコルの設計であり、推論システムへの直接の技術的貢献はないためborderlineとする。",
+      "first_checked_at": "2026-12-08T11:20:17+00:00",
+      "last_checked_at": "2026-12-08T11:20:17+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "How Inference Compute Shapes Frontier LLM Evaluation"
+    },
+    "arXiv:2505.14992": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.14992",
+      "identity_tokens": [
+        "arXiv:2505.14992"
+      ],
+      "reason": "一次全文を読解した結果、本論文の主目的はオンデバイスLLMによるスキーマ対応情報抽出の精度と効率であり、識別用と抽出用の2つのLoRAと増分スキーマキャッシュで冗長計算を減らす。キャッシュによる高速化の要素はあるが、貢献の中心は情報抽出という応用タスクの方式であり、汎用の推論システム機構ではないためborderlineとする。",
+      "first_checked_at": "2026-12-08T11:20:17+00:00",
+      "last_checked_at": "2026-12-08T11:20:17+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Effective and Efficient Schema-aware Information Extraction Using On-Device Large Language Models"
+    },
+    "DOI:10.1145/3774904.3793038": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3774904.3793038",
+      "identity_tokens": [
+        "DOI:10.1145/3774904.3793038"
+      ],
+      "reason": "ASPLOS系の会議論文としてLLM推論のモデルルーティングによる省エネルギー化を扱い対象範囲に近いが、DOIがOpenAlexで404となり一次全文の所在を確認できず、出版社経由の本文も取得できなかった。全文なしでは品質ゲートを満たすResearchを書けないため、試した経路を明記してborderlineとして記録し、再試行は新しいOA証拠がある場合のみとする。",
+      "first_checked_at": "2026-12-08T11:20:17+00:00",
+      "last_checked_at": "2026-12-08T11:20:17+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Route-and-Reason: Energy-Efficient Scaling of LLM Reasoning via Reinforced Model Routing"
+    },
+    "arXiv:2506.15649": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2506.15649",
+      "identity_tokens": [
+        "arXiv:2506.15649"
+      ],
+      "reason": "一次全文を読解した結果、本論文の主目的は画像キャプションの忠実さと詳細さの改善であり、価値モデルによる2段階の推論時探索とマージン調整で幻覚を抑える生成品質の研究である。既存の価値誘導手法比で4倍超の高速化は報告されるが、比較対象は同種の探索手法に限られ、サービングやメモリ等の推論システム指標の評価はないためborderlineとする。",
+      "first_checked_at": "2026-12-08T11:20:18+00:00",
+      "last_checked_at": "2026-12-08T11:20:18+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Dual-Stage Value-Guided Inference with Margin-Based Reward Adjustment for Fast and Faithful VLM Captioning"
     }
   }
 }

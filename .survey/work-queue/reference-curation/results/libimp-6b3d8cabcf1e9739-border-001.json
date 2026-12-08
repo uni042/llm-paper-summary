@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6b3d8cabcf1e9739-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2511.17044",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2511.17044",
+    "identity_tokens": [
+      "arXiv:2511.17044"
+    ],
+    "reason": "一次全文を読解した結果、本論文は文書ごとにLoRAアダプタを作るパラメトリックRAGの訓練・保存コストを、共有アダプタ群と潜在ルーティングで削減する方式であり、主目的は検索拡張生成の知識取り込みの効率化である。推論コストの削減は動機の一つだが、貢献の中心はRAGのパラメータ化手法であり、推論システムの実行機構ではないためborderlineとする。",
+    "first_checked_at": "2026-12-08T11:20:15+00:00",
+    "last_checked_at": "2026-12-08T11:20:15+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Parametric Retrieval-Augmented Generation using Latent Routing of LoRA Adapters"
+  },
+  "processed_at": "2026-12-08T11:20:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6b3d8cabcf1e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
