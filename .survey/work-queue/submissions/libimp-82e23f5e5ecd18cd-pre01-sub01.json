@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Model Selection for Latency-Critical Inference Serving",
+      "source_url": "https://doi.org/10.1145/3627703.3629565",
+      "year": 2024,
+      "published": "2024-04-22",
+      "venue": "European Conference on Computer Systems",
+      "citation_count": 29,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "In an inference service system, model selection and scheduling (MS&S) schemes map inference queries to trained machine learning (ML) models, hosted on a finite set of workers, to solicit accurate predictions within strict latency targets. MS&S is challenged by both varying query load and stochastic query inter-arrival patterns; however, state-of-the-art MS&S approaches conservatively account for load exclusively. In this paper, we first show that explicitly considering inter-arrival patterns creates opportunities to map queries to higher-accuracy (higher-latency) models during intermittent arrival lulls. We then propose RAMSIS, a framework for generating MS&S policies that exploits this finding. RAMSIS leverages a statistical problem model of query load and inter-arrival pattern to produce policies that maximize accuracy given some latency target. We evaluate RAMSIS-generated MS&S policies alongside state-of-the-art approaches. Notably, RAMSIS requires as low as 50.00% (on average 18.77%) fewer resources to achieve the same accuracy for an ImageNet image classification task given 26 trained models.",
+      "identifiers": [
+        "SemanticScholar:2e581de473030592d6f02ed764438730f086ef4b"
+      ],
+      "semantic_scholar_id": "2e581de473030592d6f02ed764438730f086ef4b",
+      "doi": "10.1145/3627703.3629565",
+      "canonical_id": "DOI:10.1145/3627703.3629565",
+      "authors": [
+        "Daniel Mendoza",
+        "Francisco Romero",
+        "Caroline Trippel"
+      ],
+      "priority": 29,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 29,
+        "citation_count": 29,
+        "total": 29,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 960,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文は遅延制約の厳しい推論サービスで到着パターンを考慮してモデル選択とスケジューリング方策を生成するRAMSISを提案するため、LLM推論システムへの直接の技術的貢献が一次要旨で具体的に確認できると判断しacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-82e23f5e5ecd",
+    "round": "libimp-82e23f5e5ecd18cd-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-82e23f5e5ecd18cd-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-82e23f5e5ecd18cd-pre01.json",
+    "receipt": "sha256:11a96dda4cc02d8121d75caa354d725ae39536e803c71ad06b2ba23db079fa94"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-82e23f5e5ecd",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

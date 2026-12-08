@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "A Compiler-Aware Framework for Partitioned Neural Network Inference on FPGA DPUs",
+      "source_url": "https://doi.org/10.64552/wipiec.v12i2.144",
+      "year": 2026,
+      "published": "2026-08-25",
+      "venue": "WiPiEC Journal - Works in Progress in Embedded Computing Journal",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The increasing adoption of Artificial Intelligence is driving the development of larger and more accurate neu-ral networks. However, their high computational cost leads to significant inference latency, especially on resource-constrained embedded platforms such as FPGA-based systems. To address this issue, AMD introduced the Deep Learning Processing Unit, an accelerator integrated into the Vitis AI toolchain for efficient execution of quantized neural networks. Nevertheless, models with many parameters can be difficult to deploy on a single board due to latency or capacity constraints. In these scenarios, splitting a model into separately compilable fragments becomes useful for more flexible deployment. This process is not immediate within the Vitis AI flow. Our analysis shows that manually partitioning a network into independently compiled sub-networks can remove compiler optimizations. In particular, losing the global view of the quantized XIR graph can prevent the toolchain from preserving DPU mapping, moving accelerable operations to the CPU and causing severe performance degradation. Based on this observation, we analyze the Vitis AI compiler and propose an XIR-level splitting framework that generates independently compilable .xmodel fragments while preserving the context required for DPU mapping. The approach keeps the workflow high-level, without requiring advanced hardware design expertise or low-level design changes. Experimental results on CNN and ConvViT-based models show that naive splitting can introduce slowdowns up to ×249 on CNNs and ×542 on ConvViT variants. The proposed framework restores correct DPU mapping by addressing boundary-context loss and incomplete dependency collection, bringing latency back to the expected range for hardware-accelerated execution.",
+      "identifiers": [
+        "SemanticScholar:3c0813830aa95b942f3234971dc64e1d3d692ec7"
+      ],
+      "semantic_scholar_id": "3c0813830aa95b942f3234971dc64e1d3d692ec7",
+      "doi": "10.64552/wipiec.v12i2.144",
+      "canonical_id": "DOI:10.64552/wipiec.v12i2.144",
+      "authors": [
+        "Federico Buccellato",
+        "Luca Mannini",
+        "C. De Sio"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 105,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文はAMDのFPGA向けDPUで大きなニューラルネットを推論するために、モデルを個別にコンパイル可能な断片へ分割するコンパイラ配慮型の分割推論フレームワークを提案するため、LLM推論システムへの直接の技術的貢献が一次要旨で具体的に確認できると判断しacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-8c2455068a90",
+    "round": "libimp-8c2455068a90a268-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 6,
+    "round_submission_count": 2,
+    "round_submission_index": 2,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-8c2455068a90a268-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-8c2455068a90a268-pre01.json",
+    "receipt": "sha256:425266b6f032d0c665b71aa2156c1c2ae2ac872a2c3440b1e13b3acf19a4b196"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-8c2455068a90",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

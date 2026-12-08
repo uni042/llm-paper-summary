@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Interference-Aware Latency Prediction With Kernels For Deep Neural Network",
+      "source_url": "https://doi.org/10.1109/IAECST57965.2022.10062171",
+      "year": 2022,
+      "published": "2022-12-09",
+      "venue": "2022 4th International Academic Exchange Conference on Science and Technology Innovation (IAECST)",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "With the popularity of artificial intelligence applications, deep neural network (DNN) inference workloads are becoming more common in cloud servers. To improve GPU utilization, a GPU executes multiple workloads simultaneously, inevitably leading to resource contention and increasing inference latency. We propose a kernel-based latency prediction method that can more accurately predict the latency in the case of mutual interference between multiple workloads. The method uses the kernel parameters decomposed during the DNN inference to predict the latency of each kernel. It obtains the impact of interference on each model by the amount of data exchanged between the L1 cache, L2 cache, and GPU memory during the execution of each model. We conduct experiments on popular models. The results show that compared with the state-of-the-art multi-model coexistence prediction method, our method reduces the average error by 52% when predicting the latency of a single model and by 62%, 51%, and 58% when predicting the co-location of two, three, and four models.",
+      "identifiers": [
+        "SemanticScholar:ece69ca1c23be6dbb2e7f6a9800daa500a0a9c91"
+      ],
+      "semantic_scholar_id": "ece69ca1c23be6dbb2e7f6a9800daa500a0a9c91",
+      "doi": "10.1109/IAECST57965.2022.10062171",
+      "canonical_id": "DOI:10.1109/IAECST57965.2022.10062171",
+      "authors": [
+        "Peijie Huang",
+        "Xiu-Feng Sui",
+        "Dawei Liu",
+        "Liyue Zhu"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 1460,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文は複数推論ワークロードがGPUを共有する際の干渉をカーネル単位のデータ交換量からモデル化し、推論遅延を予測する手法を提案するため、LLM推論システムへの直接の技術的貢献が一次要旨で具体的に確認できると判断しacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Accelerating Transformers with Fourier-Based Attention for Efficient On-Device Inference",
+      "source_url": "https://doi.org/10.1109/ISOCC59558.2023.10396620",
+      "year": 2023,
+      "published": "2023-10-25",
+      "venue": "International SoC Design Conference",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Multi-head attention based transformers have achieved significant success in various natural language processing applications. However, their quadratic computation complexity and low arithmetic intensity present challenges for inference acceleration. To address this issue, attention mechanisms based on Fourier transforms have been proposed. Nevertheless, the acceleration of complex arithmetic involved in Fourier transform on systolic array based edge devices remains unexplored. In this paper, we analyze the inference of transformers on VTA, a tensor accelerator designed for mobile devices, and propose an efficient mapping of Fourier based attention on VTA. Our experimental results demonstrate that on-device inference of Fourier based attention can improve inference latency up to 70.7% and 29.6% on average compared to Multi-head attention.",
+      "identifiers": [
+        "SemanticScholar:572a45273d7e4a6570a3a1d5920b846340aa46b8"
+      ],
+      "semantic_scholar_id": "572a45273d7e4a6570a3a1d5920b846340aa46b8",
+      "doi": "10.1109/ISOCC59558.2023.10396620",
+      "canonical_id": "DOI:10.1109/ISOCC59558.2023.10396620",
+      "authors": [
+        "Hyeonjin Jo",
+        "Chaerin Sim",
+        "Jaewoo Park",
+        "Jongeun Lee"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 1140,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文はフーリエ変換ベース注意をモバイル向けテンソルアクセラレータVTAへ効率的に写像し、オンデバイスTransformer推論の遅延を平均29.6%改善するため、LLM推論システムへの直接の技術的貢献が一次要旨で具体的に確認できると判断しacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Provably Efficient Online Batch Scheduling for Deep Learning Inference",
+      "source_url": "https://doi.org/10.1109/HPCC64274.2024.00115",
+      "year": 2024,
+      "published": "2024-12-13",
+      "venue": "IEEE International Conference on High Performance Computing and Communications",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Graphics processing units (GPUs) are widely used to enhance deep learning inference throughput through batch processing, where multiple inference requests are processed simultaneously. When inference requests arrive randomly, waiting for more requests to form a batch can improve throughput but increases latency. Therefore, designing efficient batch scheduling strategies is crucial to strike a good balance. Current batch scheduling strategies are primarily heuristic and non-preemptive, meaning the next batch is scheduled only after the current one completes. In this paper, we first demonstrate that no non-preemptive online batch scheduling algorithm can achieve a constant competitive ratio that does not depend on system configuration parameters. We further propose a preemption restart based online batch scheduling algorithm, and theoretically prove that it achieves a constant competitive ratio. Finally, we demonstrate the effectiveness of our proposed algorithm through extensive simulations.",
+      "identifiers": [
+        "SemanticScholar:2f650ee443499a203759e38dd3302c26080867b7"
+      ],
+      "semantic_scholar_id": "2f650ee443499a203759e38dd3302c26080867b7",
+      "doi": "10.1109/HPCC64274.2024.00115",
+      "canonical_id": "DOI:10.1109/HPCC64274.2024.00115",
+      "authors": [
+        "Bin Tang",
+        "Yulu Xie",
+        "Shi Chen",
+        "Siyuan Zhou",
+        "Bao-Liu Ye"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 725,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文はGPUバッチ処理による深層学習推論のオンラインスケジューリングにプリエンプション再開型アルゴリズムを提案し競合比の理論保証を与えるため、LLM推論システムへの直接の技術的貢献が一次要旨で具体的に確認できると判断しacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Large Language Model Inference over Edge-assisted IoT: An Cost-efficient Optimization Method",
+      "source_url": "https://doi.org/10.1109/ICCC65529.2025.11148968",
+      "year": 2025,
+      "published": "2025-08-10",
+      "venue": "2025 IEEE/CIC International Conference on Communications in China (ICCC)",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "With the widespread adoption of Internet of Things (IoT) devices and the rapid advancement of edge computing technologies, there is a growing demand for the application of Large Language Models (LLMs) in IoT environments assisted by edge computing. However, unlike the batch processing inference mode of traditional artificial intelligence tasks, the inference process of large language models exhibits significant iterative characteristics. This results in the processing time of a single request not only depending on its task complexity but also being influenced by other requests within the same batch. Therefore, when designing scheduling strategies, it is essential to comprehensively consider the overall processing situation of each batch of tasks. Based on this, this study proposes an innovative finegrained scheduling method. This method first intelligently selects requests that need to be offloaded based on the real-time load status of computing nodes and network conditions. Secondly, by predicting the length of received requests, it dynamically adjusts the number of requests per batch to maximize the alignment of request processing times, thereby optimizing the overall system performance.",
+      "identifiers": [
+        "SemanticScholar:51009a1522ecd7d5ded81942dddade21b304b65d"
+      ],
+      "semantic_scholar_id": "51009a1522ecd7d5ded81942dddade21b304b65d",
+      "doi": "10.1109/ICCC65529.2025.11148968",
+      "canonical_id": "DOI:10.1109/ICCC65529.2025.11148968",
+      "authors": [
+        "Yi-Ying Lin",
+        "Su Yao",
+        "Mu Wang",
+        "Sheng-Lun Wei",
+        "Xingyan Chen",
+        "Hong-Ke Zhang"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 485,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文はエッジ支援IoT環境でのLLM推論についてバッチ内他要求の影響を考慮した細粒度スケジューリング手法を提案し費用効率を最適化するため、LLM推論システムへの直接の技術的貢献が一次要旨で具体的に確認できると判断しacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Prompt2Length: A Lightweight Model for Predicting Output Length in LLM Inference",
+      "source_url": "https://doi.org/10.1109/AIAHPC66801.2025.11290434",
+      "year": 2025,
+      "published": "2025-09-19",
+      "venue": "2025 5th International Conference on Artificial Intelligence, Automation and High Performance Computing (AIAHPC)",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Accurate prediction of output length in large language model (LLM) inference is critical for efficient resource management, yet remains challenging due to the high variability and semantics-dependent nature of generated responses. In this work, we propose Prompt2Length, a lightweight and effective framework that predicts the output length bucket of an LLM request based solely on its input prompt. Our approach leverages a DistilBERT-based architecture for computational efficiency and introduces two key enhancements: a normal distribution-based filtering strategy to improve training stability by reducing outlier bias, and a semantic-preserving prompt augmentation method that enhances sensitivity to length-controlling linguistic cues. Evaluated across five diverse NLP tasks, Prompt2Length achieves state-of-the-art accuracy, with up to 96.8% accuracy and significant gains on complex tasks. Experimental results also show rapid convergence and robust performance, demonstrating that Prompt2Length enables accurate and efficient length prediction, making it a practical solution for optimizing LLM inference serving systems.",
+      "identifiers": [
+        "SemanticScholar:6c65e0d30d0ec472d7cbd46d935ee27566d01bdf"
+      ],
+      "semantic_scholar_id": "6c65e0d30d0ec472d7cbd46d935ee27566d01bdf",
+      "doi": "10.1109/AIAHPC66801.2025.11290434",
+      "canonical_id": "DOI:10.1109/AIAHPC66801.2025.11290434",
+      "authors": [
+        "Hao-Yi Niu",
+        "Lu Lin",
+        "Wei-Chi Zhao",
+        "Feng Gao",
+        "Xiang Gao"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 445,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文はプロンプトのみからLLM応答の出力長バケットを軽量モデルで予測するPrompt2Lengthを提案し、推論時の資源管理に使える予測器を示すため、LLM推論システムへの直接の技術的貢献が一次要旨で具体的に確認できると判断しacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-9b5dbcffa7d7",
+    "round": "libimp-9b5dbcffa7d7e092-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 7,
+    "round_submission_count": 2,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-9b5dbcffa7d7e092-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-9b5dbcffa7d7e092-pre01.json",
+    "receipt": "sha256:ef14f7449e4d658523c3216aa54b4f9b3b478a84770486b5f74c7797e78c7d65"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-9b5dbcffa7d7",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "BAQET: BRAM-aware Quantization for Efficient Transformer Inference via Stream-based Architecture on an FPGA",
+      "source_url": "https://doi.org/10.1145/3706628.3708849",
+      "year": 2025,
+      "published": "2025-02-27",
+      "venue": "Symposium on Field Programmable Gate Arrays",
+      "citation_count": 3,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "FPGAs are a compelling substrate for supporting machine learning inference. Tools such as High-Level Synthesis and hls4ml can shorten the development cycle for deploying ML algorithms on FPGAs, but can struggle to handle the large on-chip storage needed for many of these models. In particular the high BRAM usage found in many of these flows can cause Place & Route failures during synthesis. In this paper we propose using a Simulated-Annealing based flow to perform BRAM-aware quantization. This approach trades off inference accuracy with BRAM usage, to provide a high-quality inference engine that still meets on-chip resource constraints. We demonstrate this flow for Transformer-based machine learning algorithms, which include Flash Attention in a Stream-based Dataflow architecture. Our system imposes minimal accuracy drops, yet can reduce BRAM usage by 20%-50%, and improve power efficiency by 264%-812% compared to existing Transformer-based accelerators on FPGAs",
+      "identifiers": [
+        "SemanticScholar:94ae9e5d2c575ec1cf0211e11e8d5c566a216d6e"
+      ],
+      "semantic_scholar_id": "94ae9e5d2c575ec1cf0211e11e8d5c566a216d6e",
+      "doi": "10.1145/3706628.3708849",
+      "canonical_id": "DOI:10.1145/3706628.3708849",
+      "authors": [
+        "Ling-Chi Yang",
+        "Chi-Jui Chen",
+        "Trung Le",
+        "Bo-Cheng Lai",
+        "S. Hauck",
+        "Shih-Chieh Hsu"
+      ],
+      "priority": 3,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 3,
+        "citation_count": 3,
+        "total": 3,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 649,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文はFPGAのBRAM使用量を意識した量子化とFlash Attentionを含むストリーム型データフローでTransformer推論エンジンを構成するBAQETを提案するため、LLM推論システムへの直接の技術的貢献が一次要旨で具体的に確認できると判断しacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Efficient Inference on GPUs for the Sparse Deep Neural Network Graph Challenge 2020",
+      "source_url": "https://arxiv.org/abs/2007.14152",
+      "year": 2020,
+      "published": "2020-07-28",
+      "venue": "arXiv.org",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "This paper presents GPU performance optimization and scaling results for the Sparse Deep Neural Network Challenge 2020. Demands for network quality have increased rapidly, pushing the size and thus the memory requirements of many neural networks beyond the capacity of available accelerators. Sparse deep neural networks (SpDNN) have shown promise for reigning in the memory footprint of large neural networks. However, there is room for improvement in implementing SpDNN operations on GPUs. This work presents optimized sparse matrix multiplication (SpMM) kernels fused with the ReLU function. The optimized kernels reuse input feature maps from the shared memory and sparse weights from registers. For multi-GPU parallelism, our SpDNN implementation duplicates weights and statically partition the feature maps across GPUs. Results for the challenge benchmarks show that the proposed kernel design and multi-GPU parallelization achieve up to 180 TeraEdges per second inference throughput. These results are up to 4.3x faster for a single GPU and an order of magnitude faster at full scale than those of the champion of the 2019 Sparse Deep Neural Network Graph Challenge for the same generation of NVIDIA V100 GPUs. Using the same implementation, we also show single-GPU throughput on NVIDIA A100 is 2.37x faster than V100.",
+      "identifiers": [
+        "SemanticScholar:fcbc8ca10a807874d2f6f84a0f1e5d71ee8e4835"
+      ],
+      "semantic_scholar_id": "fcbc8ca10a807874d2f6f84a0f1e5d71ee8e4835",
+      "canonical_id": "arXiv:2007.14152",
+      "arxiv_id": "2007.14152",
+      "doi": "10.48550/arXiv.2007.14152",
+      "authors": [
+        "Mert Hidayetoğlu",
+        "C. Pearson",
+        "Vikram Sharma Mailthody",
+        "E. Ebrahimi",
+        "Jinjun Xiong",
+        "Rakesh Nagi",
+        "Wen-mei W. Hwu"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 2324,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文は疎なDNN推論の疎行列積カーネルをReLUと融合し共有メモリ再利用と複数GPU分割で高速化する実装を報告するため、LLM推論システムへの直接の技術的貢献が一次要旨で具体的に確認できると判断しacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "ViTa: Optimizing Vision Transformer Operators on Domain-Specific Accelerators",
+      "source_url": "https://doi.org/10.1109/ISPA63168.2024.00058",
+      "year": 2024,
+      "published": "2024-10-30",
+      "venue": "International Symposium on Image and Signal Processing and Analysis",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Domain-specific devices accelerate the inference of deep learning models, whose performance is sensitive to hardware resources. Large artificial intelligence models, especially those involving self-attention, have extensive computational demands that challenge efficient execution on accelerators. Due to restricted search space on resource-constrained hardware, some approaches require significant engineering effort to develop platform-specific optimization code or find suboptimal programs with search-based automatic compilers.This paper proposes ViTa, a framework for deploying vision Transformer models on resource-constrained hardware. First, ViTa adopts an analytical approach to modify the model structure, reducing computational load without sacrificing accuracy. Secondly, we divide computations into tiles and map them to computing units to enhance memory access and computational efficiency. Providing an abstract hardware layer to guide tiling and mapping can improve the model deployment efficiency. Experiments demonstrate that ViTa can reduce memory bandwidth by 43% and FLOPs by 56% while maintaining accuracy. Compared with the Vendor library, the inference time on various accelerators is reduced by an average of 24%.",
+      "identifiers": [
+        "SemanticScholar:ab1fc7695d29d60ac6a932c8e6a1609d13025d75"
+      ],
+      "semantic_scholar_id": "ab1fc7695d29d60ac6a932c8e6a1609d13025d75",
+      "doi": "10.1109/ISPA63168.2024.00058",
+      "canonical_id": "DOI:10.1109/ISPA63168.2024.00058",
+      "authors": [
+        "Peng-Yu Mu",
+        "Yi Liu",
+        "Yue Zhou",
+        "Rui Wang"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 769,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文はドメイン固有アクセラレータ向けにViTの演算子をタイル分割してメモリアクセスと演算配置を最適化する展開フレームワークViTaを提案するため、LLM推論システムへの直接の技術的貢献が一次要旨で具体的に確認できると判断しacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Accelerating Sparse Deep Learning via Multi-Layer Tensor Reordering and Partitioning",
+      "source_url": "https://doi.org/10.1109/HPEC67600.2025.11196476",
+      "year": 2025,
+      "published": "2025-09-15",
+      "venue": "IEEE Conference on High Performance Extreme Computing",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Sparse deep learning models reduce memory and computational costs by eliminating redundant parameters; however, many inference engines and hardware platforms lack native support for sparse computation, resulting in underutilized performance. We propose a reordering and partitioning framework that transforms sparse parameter tensors into a singly-bordered block diagonal form, concentrating nonzeros into diagonal and border blocks. The resulting tensors are split into smaller and denser sublayers that enable parallel execution across compute units. In sparsity-aware runtimes, sublayers can run concurrently using specialized sparse kernels. On platforms limited to dense operations, the same partitioning increases compute density and improves the efficiency of standard dense kernels. We formulate this transformation as a hypergraph partitioning problem and extend it to reorder multiple layers jointly, eliminating costly activation reshuffling. Experiments on synthetic and real-world models demonstrate significant reductions in compute, memory usage, and inference latency across diverse hardware targets. Our method complements existing compilers and inference pipelines, enabling scalable and efficient deployment of sparse models.",
+      "identifiers": [
+        "SemanticScholar:52c622d60d19fc039343c08acb85354d16e12efb"
+      ],
+      "semantic_scholar_id": "52c622d60d19fc039343c08acb85354d16e12efb",
+      "doi": "10.1109/HPEC67600.2025.11196476",
+      "canonical_id": "DOI:10.1109/HPEC67600.2025.11196476",
+      "authors": [
+        "Gunduz Vehbi Demirci",
+        "Çagatay Dikici",
+        "Tim Atherton"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 449,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文は疎なパラメータテンソルをブロック対角形へ並べ替えて分割し、推論エンジンやハードウェアで密な部分層として並列実行できるようにする変換フレームワークを提案するため、LLM推論システムへの直接の技術的貢献が一次要旨で具体的に確認できると判断しacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Design of a High-Performance Transformer Accelerator Based on FPGA",
+      "source_url": "https://doi.org/10.1109/DSInS68311.2025.11329897",
+      "year": 2025,
+      "published": "2025-11-07",
+      "venue": "2025 5th International Conference on Digital Society and Intelligent Systems (DSInS)",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Deploying Transformer models on FPGA platforms faces challenges such as intensive computation, high memory bandwidth demand, and the costly implementation of nonlinear operators like Softmax. To address these issues, this work presents a hybrid FPGA accelerator architecture that integrates intra-block pipelining with inter-block temporal multiplexing, achieving a balanced trade-off between throughput and hardware resource utilization. Moreover, a function-approximation-based Softmax normalization is proposed, replacing exponential operations with lightweight shift-and-add computations to significantly reduce DSP and LUT usage while preserving numerical accuracy. Implemented on a Xilinx ZC706 FPGA at $\\mathbf{1 5 0 ~ M H z}$, the proposed design attains a throughput of 106.6 GOPS, a latency of 24.1 ms, and an energy efficiency of $40.1 \\text{GOPS} / \\mathrm{W}$, while consuming only 2.66 W of power. Compared with representative FPGA-based Transformer accelerators, the proposed design achieves substantial improvements in both latency and energy efficiency, demonstrating strong real-time performance and power savings. Experimental results confirm that the proposed approach maintains comparable accuracy on Transformer benchmarks while significantly improving computational efficiency, offering a practical and scalable solution for deploying Transformer models on resource-constrained FPGA platforms.",
+      "identifiers": [
+        "SemanticScholar:ad59fa194836cf69641f33723de56528347105a2"
+      ],
+      "semantic_scholar_id": "ad59fa194836cf69641f33723de56528347105a2",
+      "doi": "10.1109/DSInS68311.2025.11329897",
+      "canonical_id": "DOI:10.1109/DSInS68311.2025.11329897",
+      "authors": [
+        "Wei Zhao",
+        "Zhouqi Ren",
+        "Meng Yan",
+        "Ting Su",
+        "Jia-Bao Gao"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 396,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文はTransformerをFPGAへ実装する際にブロック内パイプラインと時間多重化を組み合わせ、近似Softmaxで資源使用を抑えたアクセラレータを設計するため、LLM推論システムへの直接の技術的貢献が一次要旨で具体的に確認できると判断しacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-72e69d678ecb",
+    "round": "libimp-72e69d678ecbad7e-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 5,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-72e69d678ecbad7e-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-72e69d678ecbad7e-pre01.json",
+    "receipt": "sha256:6a84c1c07829549a2d841f99be7aa55873bce9e619cb109b2446ca286f6783ed"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-72e69d678ecb",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
