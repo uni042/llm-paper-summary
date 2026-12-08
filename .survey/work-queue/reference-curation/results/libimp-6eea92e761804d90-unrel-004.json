@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6eea92e761804d90-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2504.10923",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2504.10923",
+    "identity_tokens": [
+      "arXiv:2504.10923"
+    ],
+    "reason": "タイトルを確認した結果、本論文は風力発電予測というエネルギー応用を扱う主題がタイトル自体に明示されており、LLM推論システムとは無関係な異分野応用であるため、タイトル先行走査でunrelatedとした。",
+    "first_checked_at": "2026-12-08T22:27:22+00:00",
+    "last_checked_at": "2026-12-08T22:27:22+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2020-2001.04451-reformer-the-efficient-transformer.md"
+    ],
+    "title": "Fast-Powerformer: A Memory-Efficient Transformer for Accurate Mid-Term Wind Power Forecasting"
+  },
+  "processed_at": "2026-12-08T22:27:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6eea92e76180",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

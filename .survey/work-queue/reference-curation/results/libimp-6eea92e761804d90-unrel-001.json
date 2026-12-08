@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6eea92e761804d90-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.2118/234918-ms",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.2118/234918-ms",
+    "identity_tokens": [
+      "DOI:10.2118/234918-ms"
+    ],
+    "reason": "タイトルを確認した結果、本論文は石油・ガス応用向けLLMのドメイン適応を扱う主題がタイトル自体に明示されており、LLM推論システムとは無関係な異分野応用であるため、タイトル先行走査でunrelatedとした。",
+    "first_checked_at": "2026-12-08T22:27:22+00:00",
+    "last_checked_at": "2026-12-08T22:27:22+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+    ],
+    "title": "Naija-Petro AI: Adapting Large Language Models (LLMs) for Oil and Gas Applications Through Domain-Specific Fine-Tuning"
+  },
+  "processed_at": "2026-12-08T22:27:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6eea92e76180",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

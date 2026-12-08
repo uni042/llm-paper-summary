@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-911f3227ff73a83d-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/ie69249.2026.11539033",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/ie69249.2026.11539033",
+    "identity_tokens": [
+      "DOI:10.1109/ie69249.2026.11539033"
+    ],
+    "reason": "要旨を確認した結果、本論文は単一LLM上のマルチエージェント教育システムのメモリ構成を効率の観点で比較したアブレーション研究であり、応用システムの効率測定にとどまるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+    "first_checked_at": "2026-12-08T22:27:23+00:00",
+    "last_checked_at": "2026-12-08T22:27:23+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2306.07174-augmenting-language-models-with-long-term-memory.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Multi-Agent Educational System With a Single Large Language Model: an Ablation Study of Memory Configurations and Efficiency"
+  },
+  "processed_at": "2026-12-08T22:27:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-911f3227ff73",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

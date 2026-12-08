@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-08T22:24:58+00:00",
-  "record_count": 13524,
+  "updated_at": "2026-12-08T22:27:24+00:00",
+  "record_count": 13530,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -219003,6 +219003,96 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Scaling LLM Inference Architectures: A Performance Analysis for Chatbot Applications"
+    },
+    "DOI:10.1109/ijcnn64981.2025.11229052": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ijcnn64981.2025.11229052",
+      "identity_tokens": [
+        "DOI:10.1109/ijcnn64981.2025.11229052"
+      ],
+      "reason": "要旨を確認した結果、本論文はエッジ協調によるAIGC推論をモデル分割と強化学習スケジューリングで最適化する機構だが、生成応用の分割配置の検討が中心でサービング機構の実証は薄いため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:27:23+00:00",
+      "last_checked_at": "2026-12-08T22:27:23+00:00",
+      "linked_from": [
+        "papers/inference/08-edge-on-device-llm-systems/2023-2309.04255-llmcad-fast-and-scalable-on-device-large-language-model-inference.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "High-Adaptive Edge AIGC Collaborative Inference Optimization Mechanism"
+    },
+    "DOI:10.1109/mwscas60917.2024.10658822": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/mwscas60917.2024.10658822",
+      "identity_tokens": [
+        "DOI:10.1109/mwscas60917.2024.10658822"
+      ],
+      "reason": "要旨を確認した結果、本論文はFlash Attentionの処理要素を18nm CMOSへ集積する実現可能性を検討した回路サイズ決定の研究であり、推論システムとしての実証は回路見積りにとどまるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:27:23+00:00",
+      "last_checked_at": "2026-12-08T22:27:23+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Exploration of Low-Energy Floating-Point Flash Attention Mechanism for 18nm FD-SOI CMOS Integration at the Edge"
+    },
+    "DOI:10.3390/fi12070113": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.3390/fi12070113",
+      "identity_tokens": [
+        "DOI:10.3390/fi12070113"
+      ],
+      "reason": "要旨を確認した結果、本論文は深層畳み込みネット向け効率的ハードウェアアーキテクチャの最新サーベイであり、新規の推論機構の提案は含まれないため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:27:23+00:00",
+      "last_checked_at": "2026-12-08T22:27:23+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "An Updated Survey of Efficient Hardware Architectures for Accelerating Deep Convolutional Neural Networks"
+    },
+    "DOI:10.1109/tcasai.2025.3596210": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tcasai.2025.3596210",
+      "identity_tokens": [
+        "DOI:10.1109/tcasai.2025.3596210"
+      ],
+      "reason": "要旨を確認した結果、本論文はスパイキングViT向けの疎演算アクセラレータの提案だが、身体性知能向けの特殊なスパイキングアーキテクチャであり通常の推論システムへの適用範囲は限られるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:27:23+00:00",
+      "last_checked_at": "2026-12-08T22:27:23+00:00",
+      "linked_from": [
+        "papers/inference/09-kernel-runtime-compilation/2024-2405.19284-optimizing-foundation-model-inference-on-a-many-tiny-core-open-source-ri.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A 28nm Spiking Vision Transformer Accelerator With Dual-Path Sparse Compute Core and EMA-Free Self-Attention Engine for Embodied Intelligence"
+    },
+    "DOI:10.1109/ie69249.2026.11539033": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ie69249.2026.11539033",
+      "identity_tokens": [
+        "DOI:10.1109/ie69249.2026.11539033"
+      ],
+      "reason": "要旨を確認した結果、本論文は単一LLM上のマルチエージェント教育システムのメモリ構成を効率の観点で比較したアブレーション研究であり、応用システムの効率測定にとどまるため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:27:23+00:00",
+      "last_checked_at": "2026-12-08T22:27:23+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2306.07174-augmenting-language-models-with-long-term-memory.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Multi-Agent Educational System With a Single Large Language Model: an Ablation Study of Memory Configurations and Efficiency"
+    },
+    "DOI:10.1109/jiot.2026.3667906": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/jiot.2026.3667906",
+      "identity_tokens": [
+        "DOI:10.1109/jiot.2026.3667906"
+      ],
+      "reason": "要旨を確認した結果、本論文は多鍵準同型暗号で検証可能なプライバシ保護推論を行うプロトコル群の提案だが、暗号化推論という特殊用途であり通常のサービングへの適用は示されていないため、推論システムへの直接の貢献が薄いと判断しborderlineとした。",
+      "first_checked_at": "2026-12-08T22:27:23+00:00",
+      "last_checked_at": "2026-12-08T22:27:23+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2508.19525-breaking-the-layer-barrier-remodeling-private-transformer-inference-with.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Verifiable Privacy-Preserving Neural Network Inference via Multi-Key Homomorphic Encryption"
     }
   }
 }

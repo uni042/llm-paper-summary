@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-911f3227ff73a83d-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.34133/research.0467",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.34133/research.0467",
+    "identity_tokens": [
+      "DOI:10.34133/research.0467"
+    ],
+    "reason": "要旨を確認した結果、本論文は深層学習における因果推論手法のサーベイであり、ここでの推論は統計的因果推論を指しLLM推論システムとは無関係であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+    "first_checked_at": "2026-12-08T22:27:23+00:00",
+    "last_checked_at": "2026-12-08T22:27:23+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2404.14294-a-survey-on-efficient-inference-for-large-language-models.md"
+    ],
+    "title": "Causal Inference Meets Deep Learning: A Comprehensive Survey"
+  },
+  "processed_at": "2026-12-08T22:27:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-911f3227ff73",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

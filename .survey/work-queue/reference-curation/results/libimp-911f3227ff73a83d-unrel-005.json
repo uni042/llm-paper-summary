@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-911f3227ff73a83d-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2512.00398",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2512.00398",
+    "identity_tokens": [
+      "arXiv:2512.00398"
+    ],
+    "reason": "要旨を確認した結果、本論文は電波天文学の単パルス検出ツールHeimdallをGPU最適化する研究で、天文観測応用が主題であるため、LLM推論システムへの直接の技術的貢献が確認できないと判断しunrelatedとした。",
+    "first_checked_at": "2026-12-08T22:27:23+00:00",
+    "last_checked_at": "2026-12-08T22:27:23+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2403.02310-sarathi-serve-chunked-prefills-stall-free-scheduling.md"
+    ],
+    "title": "Heimdall++: Optimizing GPU Utilization and Pipeline Parallelism for Efficient Single-Pulse Detection"
+  },
+  "processed_at": "2026-12-08T22:27:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-911f3227ff73",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
