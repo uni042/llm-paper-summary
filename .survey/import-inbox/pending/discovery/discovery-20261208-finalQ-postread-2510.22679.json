@@ -1,0 +1,26 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261208-final-Q",
+ "reference_main_sha": "e4e29c7437af6f0a99c92cfaa20e3a03cdb74ca8",
+ "record_count": 1,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2510.22679",
+   "identity_tokens": [
+    "arXiv:2510.22679"
+   ],
+   "title": "Do Stop Me Now: Detecting Boilerplate Responses with a Single Iteration",
+   "reason": "一次全文を読解した結果、本論文の主貢献は最初の生成トークンの対数確率ベクトルから定型応答（拒否・挨拶等）をk-NNで分類する検出手法であり、早期終了や小モデルへの振り向けは応用として示唆されるに留まり、サービング基盤への統合や遅延・コストの実測評価はない。推論効率への接続はあるが、貢献の中心は応答種別の分類であるためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2510.22679",
+   "body_check": "research_fulltext_relevance_review: arXiv HTML full text read (abstract, method, experiments, conclusion); main contribution is 定型応答の検出, with no direct inference-system mechanism contribution sufficient for Research",
+   "first_checked_at": "2026-12-08T20:40:00+09:00",
+   "last_checked_at": "2026-12-08T20:40:00+09:00",
+   "linked_from": [],
+   "origin": "research_postread_relevance",
+   "worklist_rank": 75
+  }
+ ]
+}

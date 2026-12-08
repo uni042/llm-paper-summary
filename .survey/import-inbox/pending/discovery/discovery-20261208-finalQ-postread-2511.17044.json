@@ -1,0 +1,26 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261208-final-Q",
+ "reference_main_sha": "e4e29c7437af6f0a99c92cfaa20e3a03cdb74ca8",
+ "record_count": 1,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2511.17044",
+   "identity_tokens": [
+    "arXiv:2511.17044"
+   ],
+   "title": "Parametric Retrieval-Augmented Generation using Latent Routing of LoRA Adapters",
+   "reason": "一次全文を読解した結果、本論文は文書ごとにLoRAアダプタを作るパラメトリックRAGの訓練・保存コストを、共有アダプタ群と潜在ルーティングで削減する方式であり、主目的は検索拡張生成の知識取り込みの効率化である。推論コストの削減は動機の一つだが、貢献の中心はRAGのパラメータ化手法であり、推論システムの実行機構ではないためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2511.17044",
+   "body_check": "research_fulltext_relevance_review: arXiv HTML full text read (abstract, method, experiments, conclusion); main contribution is LoRAアダプタの潜在ルーティングによるパラメトリックRAG, with no direct inference-system mechanism contribution sufficient for Research",
+   "first_checked_at": "2026-12-08T20:40:00+09:00",
+   "last_checked_at": "2026-12-08T20:40:00+09:00",
+   "linked_from": [],
+   "origin": "research_postread_relevance",
+   "worklist_rank": 24
+  }
+ ]
+}

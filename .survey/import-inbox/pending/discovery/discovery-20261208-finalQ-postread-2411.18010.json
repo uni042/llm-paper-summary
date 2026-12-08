@@ -1,0 +1,26 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261208-final-Q",
+ "reference_main_sha": "e4e29c7437af6f0a99c92cfaa20e3a03cdb74ca8",
+ "record_count": 1,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2411.18010",
+   "identity_tokens": [
+    "arXiv:2411.18010"
+   ],
+   "title": "JPPO: Joint Power and Prompt Optimization for Accelerated Large Language Model Services",
+   "reason": "一次全文を読解した結果、本論文は無線環境でのLLMサービスを対象に、小型モデルによるプロンプト圧縮と深層強化学習による送信電力配分を組み合わせる枠組みであり、応答時間の約17%削減は無線通信条件に強く依存する。貢献の中心は無線資源配分とプロンプト圧縮の連合最適化で、推論基盤そのものの機構ではないためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2411.18010",
+   "body_check": "research_fulltext_relevance_review: arXiv HTML full text read (abstract, method, experiments, conclusion); main contribution is 無線LLMサービスのプロンプト圧縮と電力配分, with no direct inference-system mechanism contribution sufficient for Research",
+   "first_checked_at": "2026-12-08T20:40:00+09:00",
+   "last_checked_at": "2026-12-08T20:40:00+09:00",
+   "linked_from": [],
+   "origin": "research_postread_relevance",
+   "worklist_rank": 28
+  }
+ ]
+}
