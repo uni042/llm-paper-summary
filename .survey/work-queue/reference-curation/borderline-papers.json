@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-09T14:50:25+00:00",
-  "record_count": 14594,
+  "updated_at": "2026-12-09T15:15:59+00:00",
+  "record_count": 14615,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -233452,6 +233452,279 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Budget-Aware LLM Discovery via Cost-Calibrated Frontier Utility"
+    },
+    "arXiv:2604.08369": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.08369",
+      "identity_tokens": [
+        "arXiv:2604.08369"
+      ],
+      "reason": "要旨は「Inference-time compute scaling has emerged as a powerful technique for improving the reliability of large language model (LLM) agents, but existing methods apply compute 」と述べ推論効率・圧縮・注意計算等に関連するが、対象が非LLM/拡散/CNN/ハードウェア寄りかLLM推論への直接適用が限定的なためborderlineとする。",
+      "first_checked_at": "2026-12-09T15:15:50+00:00",
+      "last_checked_at": "2026-12-09T15:15:50+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Don't Overthink It: Inter-Rollout Action Agreement as a Free Adaptive-Compute Signal for LLM Agents"
+    },
+    "DOI:10.1109/isscc49663.2026.11409297": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/isscc49663.2026.11409297",
+      "identity_tokens": [
+        "DOI:10.1109/isscc49663.2026.11409297"
+      ],
+      "reason": "要旨は「We present a DTCO-designed high-retention multi-mode ReRAM nvCIM macro supporting linear MLC (L-MLC), non-linear MLC (NL-MLC), and SLC modes for Mamba, Transformer, and C」と述べ推論効率・圧縮・注意計算等に関連するが、対象が非LLM/拡散/CNN/ハードウェア寄りかLLM推論への直接適用が限定的なためborderlineとする。",
+      "first_checked_at": "2026-12-09T15:15:52+00:00",
+      "last_checked_at": "2026-12-09T15:15:52+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "A 22nm 96Mb 50.6-to-90.2TFLOPS/W Non-Linear MLC ReRAM CIM Macro with High-Retention for Mamba/Transformer/CNN"
+    },
+    "arXiv:2602.18093": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.18093",
+      "identity_tokens": [
+        "arXiv:2602.18093"
+      ],
+      "reason": "要旨は「Diffusion Transformers (DiT) have emerged as a widely adopted backbone for high-fidelity image and video generation, yet their iterative denoising process incurs high com」と述べ推論効率・圧縮・注意計算等に関連するが、対象が非LLM/拡散/CNN/ハードウェア寄りかLLM推論への直接適用が限定的なためborderlineとする。",
+      "first_checked_at": "2026-12-09T15:15:52+00:00",
+      "last_checked_at": "2026-12-09T15:15:52+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Predict to Skip: Linear Multistep Feature Forecasting for Efficient Diffusion Transformers"
+    },
+    "arXiv:2601.06428": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.06428",
+      "identity_tokens": [
+        "arXiv:2601.06428"
+      ],
+      "reason": "要旨は「Diffusion Language Models (DLMs) decode multiple tokens in parallel, but aggressive multi-token decoding amplifies cross-token dependency errors and can sharply degrade g」と述べ推論効率・圧縮・注意計算等に関連するが、対象が非LLM/拡散/CNN/ハードウェア寄りかLLM推論への直接適用が限定的なためborderlineとする。",
+      "first_checked_at": "2026-12-09T15:15:53+00:00",
+      "last_checked_at": "2026-12-09T15:15:53+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "BackPlay: Head-Only Look-Back Self-Correction for Diffusion Language Models"
+    },
+    "arXiv:2606.20047": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.20047",
+      "identity_tokens": [
+        "arXiv:2606.20047"
+      ],
+      "reason": "要旨は「Conversational and tool-using LLM agents operate over a context window that fills from several directions simultaneously. As a session proceeds, the agent accumulates use」と述べ推論効率・圧縮・注意計算等に関連するが、対象が非LLM/拡散/CNN/ハードウェア寄りかLLM推論への直接適用が限定的なためborderlineとする。",
+      "first_checked_at": "2026-12-09T15:15:53+00:00",
+      "last_checked_at": "2026-12-09T15:15:53+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "PACMS: Submodular Context Selection as a Pluggable Engine for LLM Agents"
+    },
+    "DOI:10.1609/aaai.v40i13.38032": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1609/aaai.v40i13.38032",
+      "identity_tokens": [
+        "DOI:10.1609/aaai.v40i13.38032"
+      ],
+      "reason": "要旨は「Recent advances in multimodal large language models (MLLMs) have demonstrated strong capabilities in addressing open-world segmentation tasks. However, the substantial co」と述べ推論効率・圧縮・注意計算等に関連するが、対象が非LLM/拡散/CNN/ハードウェア寄りかLLM推論への直接適用が限定的なためborderlineとする。",
+      "first_checked_at": "2026-12-09T15:15:54+00:00",
+      "last_checked_at": "2026-12-09T15:15:54+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Efficient Segmentation with Multimodal Large Language Model via Token Routing"
+    },
+    "DOI:10.1109/bigdata66926.2025.11401026": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/bigdata66926.2025.11401026",
+      "identity_tokens": [
+        "DOI:10.1109/bigdata66926.2025.11401026"
+      ],
+      "reason": "要旨は「Widespread availability of GPUs has made parallelizing scientific and machine learning computations popular in both industry and academia. However, developing systems tha」と述べ推論効率・圧縮・注意計算等に関連するが、対象が非LLM/拡散/CNN/ハードウェア寄りかLLM推論への直接適用が限定的なためborderlineとする。",
+      "first_checked_at": "2026-12-09T15:15:54+00:00",
+      "last_checked_at": "2026-12-09T15:15:54+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "GPU Native Computation of Scalable Tensor Programs"
+    },
+    "DOI:10.1117/12.3055304": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1117/12.3055304",
+      "identity_tokens": [
+        "DOI:10.1117/12.3055304"
+      ],
+      "reason": "要旨は「Image classification models are mainly used as components called backbone networks in object detectors. The backbone network extracts features from the input image to gen」と述べ推論効率・圧縮・注意計算等に関連するが、対象が非LLM/拡散/CNN/ハードウェア寄りかLLM推論への直接適用が限定的なためborderlineとする。",
+      "first_checked_at": "2026-12-09T15:15:54+00:00",
+      "last_checked_at": "2026-12-09T15:15:54+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Approach to lightweighting backbone network models through quantization and Bayesian optimization"
+    },
+    "arXiv:2211.13449": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2211.13449",
+      "identity_tokens": [
+        "arXiv:2211.13449"
+      ],
+      "reason": "要旨は「Diffusion models have found widespread adoption in various areas. However, their sampling process is slow because it requires hundreds to thousands of network evaluations」と述べ推論効率・圧縮・注意計算等に関連するが、対象が非LLM/拡散/CNN/ハードウェア寄りかLLM推論への直接適用が限定的なためborderlineとする。",
+      "first_checked_at": "2026-12-09T15:15:54+00:00",
+      "last_checked_at": "2026-12-09T15:15:54+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Fast Sampling of Diffusion Models via Operator Learning"
+    },
+    "DOI:10.1145/3706890.3706983": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3706890.3706983",
+      "identity_tokens": [
+        "DOI:10.1145/3706890.3706983"
+      ],
+      "reason": "要旨は「Medical image segmentation plays an important role in computer-aid diagnosis. In the past years, convolutional neural networks, especially the UNet-based architectures wi」と述べ推論効率・圧縮・注意計算等に関連するが、対象が非LLM/拡散/CNN/ハードウェア寄りかLLM推論への直接適用が限定的なためborderlineとする。",
+      "first_checked_at": "2026-12-09T15:15:54+00:00",
+      "last_checked_at": "2026-12-09T15:15:54+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "E2E-LANet: Unleashing the Potential of Linear Attention for High-Resolution Medical Image Segmentation via Pretraining Distillation"
+    },
+    "DOI:10.1109/access.2025.3619975": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/access.2025.3619975",
+      "identity_tokens": [
+        "DOI:10.1109/access.2025.3619975"
+      ],
+      "reason": "要旨は「Deploying large, pretrained models on resource limited devices remains a fundamental challenge in machine learning. While model merging and low-rank compression represent」と述べ推論効率・圧縮・注意計算等に関連するが、対象が非LLM/拡散/CNN/ハードウェア寄りかLLM推論への直接適用が限定的なためborderlineとする。",
+      "first_checked_at": "2026-12-09T15:15:54+00:00",
+      "last_checked_at": "2026-12-09T15:15:54+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Adaptive Rank Pruning: Dynamic Low-Rank Model Merging and Compression for Efficient AI Deployment"
+    },
+    "DOI:10.1109/icnp65844.2025.11192434": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icnp65844.2025.11192434",
+      "identity_tokens": [
+        "DOI:10.1109/icnp65844.2025.11192434"
+      ],
+      "reason": "要旨は「Mobile-cloud collaborative Convolutional Neural Network (CNN) inference enables the efficient execution of CNN models by offloading partial inference workloads from mobil」と述べ推論効率・圧縮・注意計算等に関連するが、対象が非LLM/拡散/CNN/ハードウェア寄りかLLM推論への直接適用が限定的なためborderlineとする。",
+      "first_checked_at": "2026-12-09T15:15:54+00:00",
+      "last_checked_at": "2026-12-09T15:15:54+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Robust Mobile-Cloud Collaborative CNN Inference under Unreliable Wireless Networks"
+    },
+    "arXiv:2406.07488": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2406.07488",
+      "identity_tokens": [
+        "arXiv:2406.07488"
+      ],
+      "reason": "要旨は「Transformers have excelled in many tasks including vision. However, efficient deployment of transformer models in low-latency or high-throughput applications is hindered 」と述べ推論効率・圧縮・注意計算等に関連するが、対象が非LLM/拡散/CNN/ハードウェア寄りかLLM推論への直接適用が限定的なためborderlineとする。",
+      "first_checked_at": "2026-12-09T15:15:54+00:00",
+      "last_checked_at": "2026-12-09T15:15:54+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "ReduceFormer: Attention with Tensor Reduction by Summation"
+    },
+    "arXiv:2204.14217": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2204.14217",
+      "identity_tokens": [
+        "arXiv:2204.14217"
+      ],
+      "reason": "要旨は「The development of the transformer-based text-to-image models are impeded by its slow generation and complexity for high-resolution images. In this work, we put forward a」と述べ推論効率・圧縮・注意計算等に関連するが、対象が非LLM/拡散/CNN/ハードウェア寄りかLLM推論への直接適用が限定的なためborderlineとする。",
+      "first_checked_at": "2026-12-09T15:15:54+00:00",
+      "last_checked_at": "2026-12-09T15:15:54+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "CogView2: Faster and Better Text-to-Image Generation via Hierarchical Transformers"
+    },
+    "arXiv:2011.14808": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2011.14808",
+      "identity_tokens": [
+        "arXiv:2011.14808"
+      ],
+      "reason": "要旨は「Edge computing and artificial intelligence (AI), especially deep learning for nowadays, are gradually intersecting to build a novel system, called edge intelligence. Howe」と述べ推論効率・圧縮・注意計算等に関連するが、対象が非LLM/拡散/CNN/ハードウェア寄りかLLM推論への直接適用が限定的なためborderlineとする。",
+      "first_checked_at": "2026-12-09T15:15:54+00:00",
+      "last_checked_at": "2026-12-09T15:15:54+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Bringing AI To Edge: From Deep Learning's Perspective"
+    },
+    "arXiv:2601.07396": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.07396",
+      "identity_tokens": [
+        "arXiv:2601.07396"
+      ],
+      "reason": "要旨は「Diffusion Transformer (DiT) models have achieved unprecedented quality in image and video generation, yet their iterative sampling process remains computationally prohibi」と述べ推論効率・圧縮・注意計算等に関連するが、対象が非LLM/拡散/CNN/ハードウェア寄りかLLM推論への直接適用が限定的なためborderlineとする。",
+      "first_checked_at": "2026-12-09T15:15:56+00:00",
+      "last_checked_at": "2026-12-09T15:15:56+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Forecast the Principal, Stabilize the Residual: Subspace-Aware Feature Caching for Efficient Diffusion Transformers"
+    },
+    "DOI:10.3390/app142311198": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.3390/app142311198",
+      "identity_tokens": [
+        "DOI:10.3390/app142311198"
+      ],
+      "reason": "要旨は「Large Language Models (LLMs), based on transformer architecture, have demonstrated remarkable capabilities in natural language processing tasks, enabling machines to gene」と述べ推論効率・圧縮・注意計算等に関連するが、対象が非LLM/拡散/CNN/ハードウェア寄りかLLM推論への直接適用が限定的なためborderlineとする。",
+      "first_checked_at": "2026-12-09T15:15:58+00:00",
+      "last_checked_at": "2026-12-09T15:15:58+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "InMemQK: A Product Quantization Based MatMul Module for Compute-in-Memory Attention Macro"
+    },
+    "DOI:10.1109/ner61569.2025.11588947": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ner61569.2025.11588947",
+      "identity_tokens": [
+        "DOI:10.1109/ner61569.2025.11588947"
+      ],
+      "reason": "要旨はBCI向け神経デコーダLFADSを8bit整数へ量子化しQATで推論速度と軽量化を狙うが、対象は脳信号デコード応用でシミュレーション評価に留まりLLM推論への貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T15:15:59+00:00",
+      "last_checked_at": "2026-12-09T15:15:59+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Toward Lightweight and Fast Inference Neural Decoder Design Using Quantization-Aware Training: A Simulation Study"
+    },
+    "DOI:10.1109/access.2026.3746630": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/access.2026.3746630",
+      "identity_tokens": [
+        "DOI:10.1109/access.2026.3746630"
+      ],
+      "reason": "要旨は完全準同型暗号の遅延・暗号文膨張・帯域ボトルネックとGPU/FPGA/ASIC加速を概観するレビューで、暗号化推論に隣接するがLLM推論機構の具体的提案ではないためborderlineとした。",
+      "first_checked_at": "2026-12-09T15:15:59+00:00",
+      "last_checked_at": "2026-12-09T15:15:59+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Fully Homomorphic Encryption and Artificial Intelligence: A Review of Architectures, Optimizations, and Distributed Privacy"
+    },
+    "arXiv:1908.06315": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:1908.06315",
+      "identity_tokens": [
+        "arXiv:1908.06315"
+      ],
+      "reason": "要旨は固定点方程式で隠れ特徴を陰に定義する予測規則として深層学習を一般化する理論枠組みで、推論の定式化には関わるが実行システムや効率機構の提案ではないためborderlineとした。",
+      "first_checked_at": "2026-12-09T15:15:59+00:00",
+      "last_checked_at": "2026-12-09T15:15:59+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Implicit Deep Learning"
+    },
+    "arXiv:2602.08169": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.08169",
+      "identity_tokens": [
+        "arXiv:2602.08169"
+      ],
+      "reason": "要旨は推論時の活性化加算が隠れ状態の大きさを壊す問題に対し、目標方向への球面回転で大きさを保つSpherical Steeringを提案するが、対象は挙動制御であり推論効率の機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-09T15:15:59+00:00",
+      "last_checked_at": "2026-12-09T15:15:59+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Spherical Steering: Geometry-Aware Activation Rotation for Language Models"
     }
   }
 }

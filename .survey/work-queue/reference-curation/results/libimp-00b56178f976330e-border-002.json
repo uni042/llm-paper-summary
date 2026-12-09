@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-00b56178f976330e-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2604.08369",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2604.08369",
+    "identity_tokens": [
+      "arXiv:2604.08369"
+    ],
+    "reason": "要旨は「Inference-time compute scaling has emerged as a powerful technique for improving the reliability of large language model (LLM) agents, but existing methods apply compute 」と述べ推論効率・圧縮・注意計算等に関連するが、対象が非LLM/拡散/CNN/ハードウェア寄りかLLM推論への直接適用が限定的なためborderlineとする。",
+    "first_checked_at": "2026-12-09T15:15:50+00:00",
+    "last_checked_at": "2026-12-09T15:15:50+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Don't Overthink It: Inter-Rollout Action Agreement as a Free Adaptive-Compute Signal for LLM Agents"
+  },
+  "processed_at": "2026-12-09T15:15:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-00b56178f976",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

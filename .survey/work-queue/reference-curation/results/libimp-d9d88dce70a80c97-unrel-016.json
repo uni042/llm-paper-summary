@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d9d88dce70a80c97-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2603.09206",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2603.09206",
+    "identity_tokens": [
+      "arXiv:2603.09206"
+    ],
+    "reason": "要旨は「Self-evolving has emerged as a key paradigm for improving foundational models such as Large Language Models (LLMs) and Vision Language Models (VLMs) with minimal human in」を主内容としており、主題は学習・推論能力評価・応用・他分野手法であって、LLM推論システム（サービング/KVキャッシュ/デコード等）への直接の技術的貢献は確認できないためunrelatedとする。",
+    "first_checked_at": "2026-12-09T15:15:58+00:00",
+    "last_checked_at": "2026-12-09T15:15:58+00:00",
+    "linked_from": [],
+    "title": "MM-Zero: Self-Evolving Multi-Model Vision Language Models From Zero Data"
+  },
+  "processed_at": "2026-12-09T15:15:58+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d9d88dce70a8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

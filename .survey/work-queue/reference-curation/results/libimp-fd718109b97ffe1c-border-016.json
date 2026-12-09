@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-fd718109b97ffe1c-border-016",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2602.08169",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2602.08169",
+    "identity_tokens": [
+      "arXiv:2602.08169"
+    ],
+    "reason": "要旨は推論時の活性化加算が隠れ状態の大きさを壊す問題に対し、目標方向への球面回転で大きさを保つSpherical Steeringを提案するが、対象は挙動制御であり推論効率の機構ではないためborderlineとした。",
+    "first_checked_at": "2026-12-09T15:15:59+00:00",
+    "last_checked_at": "2026-12-09T15:15:59+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Spherical Steering: Geometry-Aware Activation Rotation for Language Models"
+  },
+  "processed_at": "2026-12-09T15:15:59+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-fd718109b97f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
