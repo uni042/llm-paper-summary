@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-21ce2101f2d92cc2-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/dsaa53316.2021.9564126",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/dsaa53316.2021.9564126",
+    "identity_tokens": [
+      "DOI:10.1109/dsaa53316.2021.9564126"
+    ],
+    "reason": "要旨を確認した結果、本論文は「Transformer models have shown significant advances recently based on the general concept of Attention — to focus on specifically important and relevant parts of the input data」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+    "first_checked_at": "2026-12-09T04:05:03+00:00",
+    "last_checked_at": "2026-12-09T04:05:03+00:00",
+    "linked_from": [],
+    "title": "Constructing Global Coherence Representations: Identifying Interpretability and Coherences of Transformer Attention in Time Series Data"
+  },
+  "processed_at": "2026-12-09T04:05:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-21ce2101f2d9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

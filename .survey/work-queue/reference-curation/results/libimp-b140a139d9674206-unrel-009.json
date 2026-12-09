@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b140a139d9674206-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2404.12460",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2404.12460",
+    "identity_tokens": [
+      "arXiv:2404.12460"
+    ],
+    "reason": "要旨を確認した結果、本論文は「Vehicular trajectory data from geolocation telematics is vital for analyzing urban mobility patterns」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+    "first_checked_at": "2026-12-09T04:05:07+00:00",
+    "last_checked_at": "2026-12-09T04:05:07+00:00",
+    "linked_from": [],
+    "title": "NLP-enabled Trajectory Map-matching in Urban Road Networks using a Transformer-based Encoder-decoder"
+  },
+  "processed_at": "2026-12-09T04:05:07+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b140a139d967",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

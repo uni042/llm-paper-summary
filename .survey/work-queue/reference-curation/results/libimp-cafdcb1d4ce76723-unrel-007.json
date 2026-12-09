@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cafdcb1d4ce76723-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.20965",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.20965",
+    "identity_tokens": [
+      "arXiv:2610.20965"
+    ],
+    "reason": "要旨を確認した結果、本論文は「Large multimodal models have achieved remarkable progress by scaling model capacity and training on massive paired multimodal data」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+    "first_checked_at": "2026-12-09T04:05:08+00:00",
+    "last_checked_at": "2026-12-09T04:05:08+00:00",
+    "linked_from": [],
+    "title": "MSP: Modality Self-Play for Training Multimodal LLMs Without Paired Cross-Modal Data"
+  },
+  "processed_at": "2026-12-09T04:05:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cafdcb1d4ce7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
