@@ -1,0 +1,130 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261209-c3freshA-r04",
+ "reference_main_sha": "a3aafda09da5c4fd092fa35de91649d2e67daff6",
+ "record_count": 8,
+ "records": [
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1109/LES.2025.3538827",
+   "identity_tokens": [
+    "DOI:10.1109/LES.2025.3538827"
+   ],
+   "title": "Empowering Edge Devices With Processing-in-Memory for On-Device Language Inference",
+   "reason": "要旨を確認した結果、本論文はオンデバイス言語推論のメモリウォールに対し、Samsung PIMで線形層をオフロードする効果をGemma・Qwen2・TinyBERTの推論段で実測し、CPU比で平均1.92倍のエンドツーエンド高速化を示しており、オンデバイスLLM推論のアクセラレーションへ直接貢献するためacceptとした。",
+   "source_url": "https://doi.org/10.1109/LES.2025.3538827",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 472
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.13320",
+   "identity_tokens": [
+    "arXiv:2510.13320"
+   ],
+   "title": "RockNet: Distributed Learning on Ultra-Low-Power Devices",
+   "reason": "要旨を確認した結果、本論文は「As Machine Learning (ML) becomes integral to Cyber-Physical Systems (CPS), there is growing interest in shifting training from traditional cloud-based to on-device processing (TinyML), for example, due to privacy and lat」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2510.13320",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 476
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1145/3543507.3583351",
+   "identity_tokens": [
+    "DOI:10.1145/3543507.3583351"
+   ],
+   "title": "Quantize Sequential Recommenders Without Private Data",
+   "reason": "要旨を確認した結果、本論文は「Deep neural networks have achieved great success in sequential recommendation systems」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚／拡散モデル・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+   "source_url": "https://doi.org/10.1145/3543507.3583351",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 480
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2411.07632",
+   "identity_tokens": [
+    "arXiv:2411.07632"
+   ],
+   "title": "RPCAcc: A High-Performance and Reconfigurable PCIe-attached RPC Accelerator",
+   "reason": "要旨を確認した結果、本論文は「The emerging microservice/serverless-based cloud programming paradigm and the rising networking speeds leave the RPC stack as the predominant data center tax」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2411.07632",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 484
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/IJCNN54540.2023.10191108",
+   "identity_tokens": [
+    "DOI:10.1109/IJCNN54540.2023.10191108"
+   ],
+   "title": "FastAct: A Lightweight Actor Compression Framework for Fast Policy Learning",
+   "reason": "要旨を確認した結果、本論文は「Deep reinforcement learning outperforms humans in a variety of complex decision-making tasks」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/IJCNN54540.2023.10191108",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 488
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2211.00621",
+   "identity_tokens": [
+    "arXiv:2211.00621"
+   ],
+   "title": "Expression Acceleration: Seamless Parallelization of Typed High-Level Languages",
+   "reason": "要旨を確認した結果、本論文は「Efficient parallelization of algorithms on general-purpose GPUs is essential in many areas today」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚／拡散モデル・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2211.00621",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 492
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2508.19671",
+   "identity_tokens": [
+    "arXiv:2508.19671"
+   ],
+   "title": "Hybrid Decoding: Rapid Pass and Selective Detailed Correction for Sequence Models",
+   "reason": "要旨を確認した結果、本論文は「Recently, Transformer-based encoder-decoder models have demonstrated strong performance in multilingual speech recognition」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚／拡散モデル・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2508.19671",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 496
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/IPDPS64566.2025.00010",
+   "identity_tokens": [
+    "DOI:10.1109/IPDPS64566.2025.00010"
+   ],
+   "title": "TOSS: Tiering of Serverless Snapshots for Memory-Efficient Serverless Computing",
+   "reason": "要旨を確認した結果、本論文は「Serverless computing is an emerging cloud computing paradigm where users offload functions to serverless platforms that manage their own execution environments」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/IPDPS64566.2025.00010",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 500
+  }
+ ]
+}
