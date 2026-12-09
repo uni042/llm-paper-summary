@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-09T22:38:24+00:00",
-  "record_count": 14696,
+  "updated_at": "2026-12-09T22:43:18+00:00",
+  "record_count": 14704,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -234877,6 +234877,124 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Dictionary-Aligned Concept Control for Safeguarding Multimodal LLMs"
+    },
+    "arXiv:2610.33391": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.33391",
+      "identity_tokens": [
+        "arXiv:2610.33391"
+      ],
+      "reason": "拡散言語モデルの構築論で、逐次生成が推論時にGPUを遊ばせる問題を動機に並列生成を掲げるが、本論文の中心はモデル構築・事前学習側であり推論システム機構の提案ではないためborderlineとした。",
+      "first_checked_at": "2026-12-09T22:43:10+00:00",
+      "last_checked_at": "2026-12-09T22:43:10+00:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2026-2607.01775-set-diffusion-interpolating-token-orderings-between-autoregression-and-d.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "How To Build A Modern Diffusion Language Model"
+    },
+    "arXiv:2410.04029": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2410.04029",
+      "identity_tokens": [
+        "arXiv:2410.04029"
+      ],
+      "reason": "音声トークンを粗い音節単位へ統合するSyllableLMはトークン数削減を通じて音声LMの系列長に影響しうるが、要旨の主眼は意味単位の学習であり推論システム機構は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T22:43:11+00:00",
+      "last_checked_at": "2026-12-09T22:43:11+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "SyllableLM: Learning Coarse Semantic Units for Speech Language Models"
+    },
+    "arXiv:2503.06708": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2503.06708",
+      "identity_tokens": [
+        "arXiv:2503.06708"
+      ],
+      "reason": "ツール呼び出しの過剰依存を整合により抑え速度・コストとのトレードオフを扱うが、手法の本体はアライメント学習であり、推論システムの実行機構への直接貢献とは言い難いためborderlineとした。",
+      "first_checked_at": "2026-12-09T22:43:11+00:00",
+      "last_checked_at": "2026-12-09T22:43:11+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Alignment for Efficient Tool Calling of Large Language Models"
+    },
+    "arXiv:2502.04510": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2502.04510",
+      "identity_tokens": [
+        "arXiv:2502.04510"
+      ],
+      "reason": "複数LLMをDAGとして協調生成させるマルチLLMシステムの役割と重みを最適化する研究で、システム構成には触れるが主眼は協調生成の有用性最大化であり推論基盤の効率貢献は副次的なためborderlineとした。",
+      "first_checked_at": "2026-12-09T22:43:11+00:00",
+      "last_checked_at": "2026-12-09T22:43:11+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Heterogeneous Swarms: Jointly Optimizing Model Roles and Weights for Multi-LLM Systems"
+    },
+    "arXiv:2306.04779": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2306.04779",
+      "identity_tokens": [
+        "arXiv:2306.04779"
+      ],
+      "reason": "集積シリコンマイクロ共振器によるフォトニックニューラルネットを扱い計算ハードウェアとの関連はあるが、汎用NN向けの展望寄りの内容でLLM推論への具体的な適用や実測が要旨から確認しにくいためborderlineとした。",
+      "first_checked_at": "2026-12-09T22:43:14+00:00",
+      "last_checked_at": "2026-12-09T22:43:14+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2203.07814-competition-level-code-generation-with-alphacode.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Photonic neural networks based on integrated silicon microresonators"
+    },
+    "arXiv:2607.11683": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.11683",
+      "identity_tokens": [
+        "arXiv:2607.11683"
+      ],
+      "reason": "GraphRAGエンジンRAGUは検索拡張生成のシステム実装だが、主眼は知識グラフ構築の品質と検索であり、LLM推論の実行効率やサービング機構への貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T22:43:16+00:00",
+      "last_checked_at": "2026-12-09T22:43:16+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "RAGU: A Multi-Step GraphRAG Engine with a Compact Domain-Adapted LLM"
+    },
+    "arXiv:2608.13574": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.13574",
+      "identity_tokens": [
+        "arXiv:2608.13574"
+      ],
+      "reason": "ツール使用LLMエージェント向けのガバナンス付きランタイムハーネスAgentaoは実行時基盤ではあるが、対象は権限・監査等の統治であり推論性能や推論システム機構への貢献ではないためborderlineとした。",
+      "first_checked_at": "2026-12-09T22:43:16+00:00",
+      "last_checked_at": "2026-12-09T22:43:16+00:00",
+      "linked_from": [
+        "papers/inference/09-kernel-runtime-compilation/2024-2403.16971-aios-llm-agent-operating-system.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Agentao: A Policy-Governed Runtime Harness for Embeddable Tool-Using LLM Agents"
+    },
+    "arXiv:2608.23554": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.23554",
+      "identity_tokens": [
+        "arXiv:2608.23554"
+      ],
+      "reason": "離散拡散モデルのサンプリング効率を次元依存性の改善として理論的に示す研究で、生成サンプリングの効率には関係するが対象は拡散モデルの理論解析でありLLM推論システムへの直接貢献は弱いためborderlineとした。",
+      "first_checked_at": "2026-12-09T22:43:16+00:00",
+      "last_checked_at": "2026-12-09T22:43:16+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2026-2406.03736-your-absorbing-discrete-diffusion-secretly-models-the-conditional-distri.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Provably adaptive sampling with uniform and remasking discrete diffusion models"
     }
   }
 }

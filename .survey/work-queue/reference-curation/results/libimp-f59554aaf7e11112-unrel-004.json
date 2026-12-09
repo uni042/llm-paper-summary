@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f59554aaf7e11112-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1016/j.neunet.2024.106855",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1016/j.neunet.2024.106855",
+    "identity_tokens": [
+      "DOI:10.1016/j.neunet.2024.106855"
+    ],
+    "reason": "タイトル先行走査の対象で、タイトル自体が長期EEGからのてんかん発作検出という医療信号検出の応用であることを明示しており、LLM推論システムとは異分野の主題であることがタイトルだけで明白なためunrelatedとした。",
+    "first_checked_at": "2026-12-09T22:43:18+00:00",
+    "last_checked_at": "2026-12-09T22:43:18+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2019-1904.10509-generating-long-sequences-with-sparse-transformers.md"
+    ],
+    "title": "CNN-Informer: A hybrid deep learning model for seizure detection on long-term EEG"
+  },
+  "processed_at": "2026-12-09T22:43:18+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f59554aaf7e1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

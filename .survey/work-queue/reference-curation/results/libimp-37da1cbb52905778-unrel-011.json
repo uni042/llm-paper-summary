@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-37da1cbb52905778-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2306.08891",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2306.08891",
+    "identity_tokens": [
+      "arXiv:2306.08891"
+    ],
+    "reason": "要旨を確認した結果、本論文「Interleaving Pre-Trained Language Models and Large Language Models for Zero-Shot NL2SQL Generation」は冒頭で「Zero-shot NL2SQL is crucial in achieving natural language to SQL that is adaptive to new environments (e.g., n」と述べる内容が中心であり、LLM推論・サービング・デコード・KVキャッシュ等の推論システムへの直接の技術的貢献が確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T22:43:11+00:00",
+    "last_checked_at": "2026-12-09T22:43:11+00:00",
+    "linked_from": [],
+    "title": "Interleaving Pre-Trained Language Models and Large Language Models for Zero-Shot NL2SQL Generation"
+  },
+  "processed_at": "2026-12-09T22:43:11+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-37da1cbb5290",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
