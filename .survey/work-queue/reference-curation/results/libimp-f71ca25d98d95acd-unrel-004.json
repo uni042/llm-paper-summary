@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f71ca25d98d95acd-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.3348/kjr.2019.0653",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.3348/kjr.2019.0653",
+    "identity_tokens": [
+      "DOI:10.3348/kjr.2019.0653"
+    ],
+    "reason": "タイトル自体が全身外傷CTでの肋骨骨折検出という医用画像診断応用を明示しており、LLM推論システムとは無関係な異分野応用のためタイトル走査で対象外とする。",
+    "first_checked_at": "2026-12-09T22:38:24+00:00",
+    "last_checked_at": "2026-12-09T22:38:24+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Assessment of a Deep Learning Algorithm for the Detection of Rib Fractures on Whole-Body Trauma Computed Tomography"
+  },
+  "processed_at": "2026-12-09T22:38:24+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f71ca25d98d9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
