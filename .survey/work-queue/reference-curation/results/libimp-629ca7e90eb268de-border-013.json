@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-629ca7e90eb268de-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2609.05635",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2609.05635",
+    "identity_tokens": [
+      "arXiv:2609.05635"
+    ],
+    "reason": "要旨冒頭「GPU applications on unified-memory (UMA) edge platforms」を確認した結果、本論文は統合メモリSoCでホスト・デバイス間バッファを統合し冗長なデータ移動を避けるもので、推論との関連はあるが機構の具体性・直接性が薄いためborderlineとした。",
+    "first_checked_at": "2026-12-09T12:20:01+00:00",
+    "last_checked_at": "2026-12-09T12:20:01+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Echo: Merging Host Device Buffers to Avoid Redundant Data Movement on Unified Memory SoCs"
+  },
+  "processed_at": "2026-12-09T12:20:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-629ca7e90eb2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

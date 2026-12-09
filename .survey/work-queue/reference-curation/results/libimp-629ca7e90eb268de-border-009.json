@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-629ca7e90eb268de-border-009",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.3390/computers15100718",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.3390/computers15100718",
+    "identity_tokens": [
+      "DOI:10.3390/computers15100718"
+    ],
+    "reason": "要旨冒頭「Split inference lets a mobile device run the first laye」を確認した結果、本論文はモビリティとプライバシー漏洩リスクを考慮した適応型分割推論を提案するもので、対象がLLM以外のモデルでありLLM推論システムへの貢献は限定的であるためborderlineとした。",
+    "first_checked_at": "2026-12-09T12:20:01+00:00",
+    "last_checked_at": "2026-12-09T12:20:01+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "MobiTrust: Risk-Bounded Adaptive Split Inference Under Mobility, Privacy Leakage, and Latent-Space Attacks"
+  },
+  "processed_at": "2026-12-09T12:20:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-629ca7e90eb2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
