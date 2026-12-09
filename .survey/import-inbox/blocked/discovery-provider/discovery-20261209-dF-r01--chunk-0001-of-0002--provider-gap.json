@@ -1,0 +1,72 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261209-dF-r01::provider-gap",
+  "reference_main_sha": "1cf1d34362a3c9aca9cc0d854a147731f506d108",
+  "record_count": 3,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2311.08756",
+      "identity_tokens": [
+        "arXiv:2311.08756"
+      ],
+      "title": "Accelerating Toeplitz Neural Network with Constant-time Inference Complexity",
+      "reason": "要旨を確認した結果、本論文はToeplitz Neural Networkを推論時にState Space Modelへ閉形式で変換し、言語モデリングで定数時間の推論複雑度を実現する変換手法ETSCを提案・報告しており、LLM推論システムへの直接の技術的貢献が一次要旨で具体的に確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2311.08756",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:28:00+09:00",
+      "last_checked_at": "2026-12-09T07:28:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2009.14794-rethinking-attention-with-performers.md"
+      ],
+      "worklist_rank": 419
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1145/3453688.3461740",
+      "identity_tokens": [
+        "DOI:10.1145/3453688.3461740"
+      ],
+      "title": "HMC-TRAN: A Tensor-core Inspired Hierarchical Model Compression for Transformer-based DNNs on GPU",
+      "reason": "要旨を確認した結果、本論文はTensorコアを意識した階層的モデル圧縮HMC-TRANで、ブロック単位の重み枝刈りと低ランク分解によりTransformerのGPU上の遅延と重み容量を削減する手法を提案・報告しており、LLM推論システムへの直接の技術的貢献が一次要旨で具体的に確認できるためacceptとした。",
+      "source_url": "https://doi.org/10.1145/3453688.3461740",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:28:00+09:00",
+      "last_checked_at": "2026-12-09T07:28:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2001.04451-reformer-the-efficient-transformer.md"
+      ],
+      "worklist_rank": 424
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.48550/arXiv.2203.02094",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2203.02094",
+        "arXiv:2203.02094"
+      ],
+      "title": "LiteTransformerSearch: Training-free On-device Search for Efficient Autoregressive Language Models",
+      "reason": "要旨を確認した結果、本論文は学習不要のオンデバイス探索LiteTransformerSearchにより、自己回帰言語モデルの効率的なアーキテクチャを端末上で探索しオンデバイス推論を効率化する手法を提案・報告しており、LLM推論システムへの直接の技術的貢献が一次要旨で具体的に確認できるためacceptとした。",
+      "source_url": "https://doi.org/10.48550/arXiv.2203.02094",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:28:00+09:00",
+      "last_checked_at": "2026-12-09T07:28:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2005.14187-hat-hardware-aware-transformers-for-efficient-natural-language-processin.md"
+      ],
+      "worklist_rank": 425
+    }
+  ],
+  "parent_run_key": "muse-20261209-dF-r01",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 40,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261209-dF-r01--chunk-0001-of-0002.json",
+  "provider_gap_ids": [
+    "DOI:10.1145/3453688.3461740",
+    "arXiv:2203.02094",
+    "arXiv:2311.08756"
+  ]
+}

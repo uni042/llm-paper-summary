@@ -1,0 +1,35 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261209-dB-r04::provider-gap",
+  "reference_main_sha": "1cf1d34362a3c9aca9cc0d854a147731f506d108",
+  "record_count": 1,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1609/aaai.v39i1.32088",
+      "identity_tokens": [
+        "DOI:10.1609/aaai.v39i1.32088"
+      ],
+      "title": "Portcullis: A Scalable and Verifiable Privacy Gateway for Third-Party LLM Inference",
+      "reason": "要旨を確認した結果、本論文はBusinesses using third-party LLMs face privacy risks from exposed prompts.という内容であり、これはLLM／Transformer推論の実行・メモリ・カーネル・スケジューリング等への直接の技術的貢献が一次要旨で具体的に確認できるためacceptとした。",
+      "source_url": "https://doi.org/10.1609/aaai.v39i1.32088",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:35:00+09:00",
+      "last_checked_at": "2026-12-09T07:35:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-93b16acfd7b9-bumblebee-secure-two-party-inference-framework-for-large-transformers.md"
+      ],
+      "worklist_rank": 415
+    }
+  ],
+  "parent_run_key": "muse-20261209-dB-r04",
+  "chunk_index": 1,
+  "chunk_count": 3,
+  "source_record_count": 45,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261209-dB-r04--chunk-0001-of-0003.json",
+  "provider_gap_ids": [
+    "DOI:10.1609/aaai.v39i1.32088"
+  ]
+}

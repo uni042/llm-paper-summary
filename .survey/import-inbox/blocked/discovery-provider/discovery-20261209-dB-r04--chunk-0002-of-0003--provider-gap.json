@@ -1,0 +1,71 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261209-dB-r04::provider-gap",
+  "reference_main_sha": "1cf1d34362a3c9aca9cc0d854a147731f506d108",
+  "record_count": 3,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1145/3696443.3708924",
+      "identity_tokens": [
+        "DOI:10.1145/3696443.3708924"
+      ],
+      "title": "ANT-ACE: An FHE Compiler Framework for Automating Neural Network Inference",
+      "reason": "要旨を確認した結果、本論文はFully Homomorphic Encryption (FHE) facilitates computations on encrypted data without requiring access to the decryption key, offeという内容であり、これはLLM／Transformer推論の実行・メモリ・カーネル・スケジューリング等への直接の技術的貢献が一次要旨で具体的に確認できるためacceptとした。",
+      "source_url": "https://doi.org/10.1145/3696443.3708924",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:35:00+09:00",
+      "last_checked_at": "2026-12-09T07:35:00+09:00",
+      "linked_from": [
+        "papers/inference/09-kernel-runtime-compilation/2019-triton-an-intermediate-language-and-compiler-for-tiled-neural-network-computations.md"
+      ],
+      "worklist_rank": 425
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:1909.13654",
+      "identity_tokens": [
+        "arXiv:1909.13654"
+      ],
+      "title": "Serving Recurrent Neural Networks Efficiently with a Spatial Accelerator",
+      "reason": "要旨を確認した結果、本論文はRecurrent Neural Network (RNN) applications form a major class of AI-powered, low-latency data center workloads.という内容であり、これはLLM／Transformer推論の実行・メモリ・カーネル・スケジューリング等への直接の技術的貢献が一次要旨で具体的に確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/1909.13654",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:35:00+09:00",
+      "last_checked_at": "2026-12-09T07:35:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2016-1606.09274-compression-of-neural-machine-translation-models-via-pruning.md"
+      ],
+      "worklist_rank": 431
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1145/3649329.3655896",
+      "identity_tokens": [
+        "DOI:10.1145/3649329.3655896"
+      ],
+      "title": "INSPIRE: Accelerating Deep Neural Networks via Hardware-friendly Index-Pair Encoding",
+      "reason": "要旨を確認した結果、本論文はDeep Neural Network (DNN) inference consumes significant computing resources and development efforts due to the growing model sizeという内容であり、これはLLM／Transformer推論の実行・メモリ・カーネル・スケジューリング等への直接の技術的貢献が一次要旨で具体的に確認できるためacceptとした。",
+      "source_url": "https://doi.org/10.1145/3649329.3655896",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:35:00+09:00",
+      "last_checked_at": "2026-12-09T07:35:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2005.03842-gobo-quantizing-attention-based-nlp-models-for-low-latency-and-energy-ef.md"
+      ],
+      "worklist_rank": 444
+    }
+  ],
+  "parent_run_key": "muse-20261209-dB-r04",
+  "chunk_index": 2,
+  "chunk_count": 3,
+  "source_record_count": 45,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261209-dB-r04--chunk-0002-of-0003.json",
+  "provider_gap_ids": [
+    "DOI:10.1145/3649329.3655896",
+    "DOI:10.1145/3696443.3708924",
+    "arXiv:1909.13654"
+  ]
+}
