@@ -1,0 +1,149 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-356ce033682d508f-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-356ce033682d",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2401.06885"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 1,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "6e4092ea4086f24b3edec9b8a35c52cbadb6b755",
+  "raw_search_result_count": 1,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 1,
+  "provider_progress": {
+    "requested_count": 1,
+    "status_counts": {
+      "allowed": 1,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-09T08:24:05.984479+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2401.06885",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Accelerating Neural Networks for Large Language Models and Graph Processing with Silicon Photonics",
+      "source_url": "https://arxiv.org/abs/2401.06885",
+      "year": 2024,
+      "published": "2024-01-12",
+      "venue": "Design, Automation and Test in Europe",
+      "citation_count": 9,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "In the rapidly evolving landscape of artificial intelligence., large language models (LLMs) and graph processing have emerged as transformative technologies for natural language processing (NLP)., computer vision., and graph-structured data applications. However., the complex structures of these models pose challenges for acceleration on conventional electronic platforms. In this paper., we describe novel hardware accelerators based on silicon photonics to accelerate transformer neural networks that are used in LLMs and graph neural networks for graph data processing. Our analysis demonstrates that both hardware accelerators achieve at least $10.2\\times$ throughput improvement and $3.8\\times$ better energy efficiency over multiple state-of-the-art electronic hardware accelerators designed for LLMs and graph processing.",
+      "identifiers": [
+        "SemanticScholar:fc8e6f68f27543335ac4c20a7f00074a5d5de62d"
+      ],
+      "semantic_scholar_id": "fc8e6f68f27543335ac4c20a7f00074a5d5de62d",
+      "canonical_id": "arXiv:2401.06885",
+      "arxiv_id": "2401.06885",
+      "doi": "10.48550/arXiv.2401.06885",
+      "authors": [
+        "Salma Afifi",
+        "Febin P. Sunny",
+        "Mahdi Nikdast",
+        "Sudeep Pasricha"
+      ],
+      "priority": 9,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 9,
+        "citation_count": 9,
+        "total": 9,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 1062,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2401.06885",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2401.06885",
+        "id:SemanticScholar:fc8e6f68f27543335ac4c20a7f00074a5d5de62d",
+        "id:arXiv:2401.06885",
+        "title:accelerating neural networks for large language models and graph processing with silicon photonics",
+        "url:https://arxiv.org/abs/2401.06885"
+      ],
+      "record": {
+        "title": "Accelerating Neural Networks for Large Language Models and Graph Processing with Silicon Photonics",
+        "source_url": "https://arxiv.org/abs/2401.06885",
+        "year": 2024,
+        "published": "2024-01-12",
+        "venue": "Design, Automation and Test in Europe",
+        "citation_count": 9,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "In the rapidly evolving landscape of artificial intelligence., large language models (LLMs) and graph processing have emerged as transformative technologies for natural language processing (NLP)., computer vision., and graph-structured data applications. However., the complex structures of these models pose challenges for acceleration on conventional electronic platforms. In this paper., we describe novel hardware accelerators based on silicon photonics to accelerate transformer neural networks that are used in LLMs and graph neural networks for graph data processing. Our analysis demonstrates that both hardware accelerators achieve at least $10.2\\times$ throughput improvement and $3.8\\times$ better energy efficiency over multiple state-of-the-art electronic hardware accelerators designed for LLMs and graph processing.",
+        "identifiers": [
+          "SemanticScholar:fc8e6f68f27543335ac4c20a7f00074a5d5de62d"
+        ],
+        "semantic_scholar_id": "fc8e6f68f27543335ac4c20a7f00074a5d5de62d",
+        "canonical_id": "arXiv:2401.06885",
+        "arxiv_id": "2401.06885",
+        "doi": "10.48550/arXiv.2401.06885",
+        "authors": [
+          "Salma Afifi",
+          "Febin P. Sunny",
+          "Mahdi Nikdast",
+          "Sudeep Pasricha"
+        ],
+        "priority": 9,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 9,
+          "citation_count": 9,
+          "total": 9,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 1062,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:3a21998e3e85e8156a9ec8246a1cebb4b36350888d4023c0e1278d77bd0b6fba",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
