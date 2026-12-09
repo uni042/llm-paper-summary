@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "PIECE: Projection-Invariant Normalization for Energy-Aware Compression in Efficient Transformer Inference on Chiplets",
+      "source_url": "https://doi.org/10.1109/AICAS69579.2026.11762028",
+      "year": 2026,
+      "published": "2026-09-01",
+      "venue": "International Conference on Artificial Intelligence Circuits and Systems",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Chiplet-based architectures for deploying large Transformers suffer from significant communication latency. This is mainly due to limited Network-on-Package (NoP) bandwidth, especially in Weight-Gathered dataflows. Optimizing this is difficult because non-linear normalization prevents pre-communication compression, and fixed-rank methods ignore layer-wise variations. To address this, we propose Projection-Invariant Normalization and Energy-Aware Compression (PIECE). Architecturally, PIECE enables pre-communication compression on activations by decoupling Normalization statistics with an energy-ratio correction factor. On the other hand, PIECE dynamically learns optimal per-layer compression ranks by differentiable soft-gating and knowledge distillation. Evaluations of vision and language models show that the proposed PIECE outperforms fixed-rank baselines. It can reduce end-to-end inference latency by up to 18.17% in the CV task and 20.31% in the NLP task. Furthermore, compared to the baseline, PIECE improves the top-1 accuracy of ViT-Base and AIMv2-lit by 3.63% (at 59% retention) and 1.09% (at 70% retention), respectively, while reducing the perplexity of OPT-1.3B by 0.38 at 68% retention.",
+      "identifiers": [
+        "SemanticScholar:9f5a2b7880f22a9b020f9872bedd772b238d2b02"
+      ],
+      "semantic_scholar_id": "9f5a2b7880f22a9b020f9872bedd772b238d2b02",
+      "doi": "10.1109/AICAS69579.2026.11762028",
+      "canonical_id": "DOI:10.1109/AICAS69579.2026.11762028",
+      "authors": [
+        "Tzu-Ching Yang",
+        "Jiing-Ping Wang",
+        "An-Yeu Andy Wu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 99,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文はチップレット上Transformer推論の通信前圧縮を可能にする射影不変正規化PIECEであり、パッケージ内通信遅延とエネルギーを削減する機構を提案・報告しており、LLM推論システムへの直接の技術的貢献が一次要旨で具体的に確認できるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-b5be906d029c",
+    "round": "libimp-b5be906d029ca2ac-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-b5be906d029ca2ac-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-b5be906d029ca2ac-pre01.json",
+    "receipt": "sha256:279ad0831cf9a4fb46dc5acf701cacf753d99c9e5a9df675309d7741ab15cc62"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-b5be906d029c",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

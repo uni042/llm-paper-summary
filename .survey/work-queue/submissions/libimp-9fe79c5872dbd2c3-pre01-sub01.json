@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "FlexInfer: a high-performance inference system for long-context large language models",
+      "source_url": "https://doi.org/10.1117/12.3114918",
+      "year": 2026,
+      "published": "2026-05-12",
+      "venue": "Conference on Electronic Information Engineering and Data Processing",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large Language Models (LLMs) have revolutionized natural language processing technology and demonstrated enormous potential in handling long context. However, the Transformer-base architecture reliance on self-attention mechanisms, which leads to substantial computational and memory overheads. Due to the quadratic complexity of attention computation during the prefill stage and the massive GPU memory occupation caused by storing extensive Key-Value Cache (KV Cache) in the decoding stage, efficiently serving these long-context models still faces severe challenges of excessive memory overhead and high computation costs. To address this issue, we propose FlexInfer, a high-performance LLM inference system that incorporates sparse attention and KV Cache discarding techniques to alleviate computational and memory issues. By discarding non-critical KV caches and performing selective computation based on attention weights, the system reduces the computational overhead of the attention mechanism in the prefill stage and the memory overhead in the decoding stage. This method unifies different sparsity patterns across multiple dimensions of LLMs into a single framework, enabling more flexible computation of various sparsity patterns at both the Layer-Level and Head-Level. FlexInfer fully considers the sparsity differences between model layers and attention heads, achieving efficiency and performance improvements through an adaptive sparsity pattern detection algorithm and highperformance sparse attention optimization. Specifically, we profile the sparsity pattern of different model layers during the offline analysis phase. For layers with low sparsity, more KV caches are retained to ensure accuracy. Additionally, we observe that sparsity varies among different attention heads: for heads with high sparsity, only a small amount of compressed KV caches are retained for subsequent attention computation. Experimental results show that while maintaining the accuracy of long-context processing, FlexInfer accelerates LLM prefill by 1.7x and decoding by 3.4x on average compared to vLLM.",
+      "identifiers": [
+        "SemanticScholar:3b3920eb7b4bff12f221c77d0059c86bed19da64"
+      ],
+      "semantic_scholar_id": "3b3920eb7b4bff12f221c77d0059c86bed19da64",
+      "doi": "10.1117/12.3114918",
+      "canonical_id": "DOI:10.1117/12.3114918",
+      "authors": [
+        "Jun-Lin Lv"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 211,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文は長文脈LLMのprefill計算量とKVキャッシュ占有を対象に、長文脈推論を高性能化する推論システムFlexInferを提案・報告しており、LLM推論システムへの直接の技術的貢献が一次要旨で具体的に確認できるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-9fe79c5872db",
+    "round": "libimp-9fe79c5872dbd2c3-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-9fe79c5872dbd2c3-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-9fe79c5872dbd2c3-pre01.json",
+    "receipt": "sha256:639a4debcdb333fe54450e7657fb0a39d8f83f29803c0b3c87cf96306f6c9e56"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-9fe79c5872db",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
