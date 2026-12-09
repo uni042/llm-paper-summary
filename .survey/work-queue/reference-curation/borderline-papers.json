@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-09T22:31:43+00:00",
-  "record_count": 14680,
+  "updated_at": "2026-12-09T22:33:28+00:00",
+  "record_count": 14686,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -234637,6 +234637,96 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Identifying and Mitigating Position Bias of Multi-image Vision-Language Models"
+    },
+    "arXiv:2406.17328": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2406.17328",
+      "identity_tokens": [
+        "arXiv:2406.17328"
+      ],
+      "reason": "出力分布の距離を双空間で測るホワイトボックス知識蒸留によりLLMを小規模モデルへ圧縮する手法であり、推論向け圧縮に関わるが、要旨の主眼は蒸留の分布整合の改善で推論時評価の位置づけが弱いためborderlineとする。",
+      "first_checked_at": "2026-12-09T22:33:23+00:00",
+      "last_checked_at": "2026-12-09T22:33:23+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Dual-Space Knowledge Distillation for Large Language Models"
+    },
+    "arXiv:1812.01329": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:1812.01329",
+      "identity_tokens": [
+        "arXiv:1812.01329"
+      ],
+      "reason": "命令型プログラムを記号グラフ実行へ変換し深層学習を高速かつ柔軟に実行するフレームワークJANUSの提案であり、DL実行基盤として推論実行にも関わるが、LLMを対象としたシステムではなく古典的な学習・推論混在の実行系であるためborderlineとする。",
+      "first_checked_at": "2026-12-09T22:33:24+00:00",
+      "last_checked_at": "2026-12-09T22:33:24+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "JANUS: Fast and Flexible Deep Learning via Symbolic Graph Execution of Imperative Programs"
+    },
+    "arXiv:1904.04163": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:1904.04163",
+      "identity_tokens": [
+        "arXiv:1904.04163"
+      ],
+      "reason": "大規模RNN言語モデルやそのアンサンブルの大きなメモリと計算量を、信頼正則化付き知識蒸留で削減しようとする研究であり、言語モデルの圧縮として推論効率に関わるが、対象はRNNLMで手法も学習側の蒸留であるためborderlineとする。",
+      "first_checked_at": "2026-12-09T22:33:25+00:00",
+      "last_checked_at": "2026-12-09T22:33:25+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Knowledge Distillation for Recurrent Neural Network Language Modeling with Trust Regularization"
+    },
+    "arXiv:2608.26235": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.26235",
+      "identity_tokens": [
+        "arXiv:2608.26235"
+      ],
+      "reason": "推論モデルの追加思考トークンが精度に見合うかをToken Economy Scoreで測るトークン経済学の測定研究であり、展開文脈ごとの推論コスト評価には関係するが、サービング機構そのものの提案はないためborderlineとする。",
+      "first_checked_at": "2026-12-09T22:33:26+00:00",
+      "last_checked_at": "2026-12-09T22:33:26+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "The Reasoning Tax: Token Economics of LLM Reasoning Across Task Types and Deployment Contexts"
+    },
+    "arXiv:2609.02264": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.02264",
+      "identity_tokens": [
+        "arXiv:2609.02264"
+      ],
+      "reason": "クエリごとにLLMマルチエージェントの通信トポロジを償却的に設計し精度と効率を両立させる研究であり、推論時のエージェント実行効率に関わるものの、対象はエージェント編成であってLLMサービング機構ではないためborderlineとする。",
+      "first_checked_at": "2026-12-09T22:33:26+00:00",
+      "last_checked_at": "2026-12-09T22:33:26+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Codebook Agent: Amortized Topology Design for LLM Multi-Agent Systems"
+    },
+    "arXiv:2611.07866": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.07866",
+      "identity_tokens": [
+        "arXiv:2611.07866"
+      ],
+      "reason": "推薦時に生成していた思考テキストを潜在推論へ置き換え、推論時の余分なトークン生成を減らすLatentRecの提案であり、推論コスト削減の機構はあるが主目的がLLM推薦の精度・効率化であるためborderlineとする。",
+      "first_checked_at": "2026-12-09T22:33:26+00:00",
+      "last_checked_at": "2026-12-09T22:33:26+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Do Recommenders Need to Think in Words? Latent Reasoning for Efficient LLM-Based Recommendation"
     }
   }
 }

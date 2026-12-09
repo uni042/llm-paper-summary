@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3d9fab306ad14c63-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2402.00795",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2402.00795",
+    "identity_tokens": [
+      "arXiv:2402.00795"
+    ],
+    "reason": "LLMが力学系の支配原理を文脈内学習で捉えるかを調べる分析であり、推論システムではないため対象外とする。",
+    "first_checked_at": "2026-12-09T22:33:23+00:00",
+    "last_checked_at": "2026-12-09T22:33:23+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "LLMs learn governing principles of dynamical systems, revealing an in-context neural scaling law"
+  },
+  "processed_at": "2026-12-09T22:33:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3d9fab306ad1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
