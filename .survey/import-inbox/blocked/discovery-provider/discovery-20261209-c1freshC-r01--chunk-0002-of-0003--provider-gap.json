@@ -1,0 +1,33 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261209-c1freshC-r01::provider-gap",
+  "reference_main_sha": "36970e41a7575f2190f10d0bd9f4e807b9c77718",
+  "record_count": 1,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/AICAS59952.2024.10595874",
+      "identity_tokens": [
+        "DOI:10.1109/AICAS59952.2024.10595874"
+      ],
+      "title": "Real Post-Training Quantization Framework for Resource-Optimized Multiplier in LLMs",
+      "reason": "要旨を確認した結果、本論文はLLMの学習後量子化について、総ビット数ではなく浮動小数点乗算の仮数ビットというハードウェア資源を最小化する観点から、分布に基づく量子化対象選択と指数バイアス付きMSE量子化を備えた実PTQフレームワークを提案しており、推論向け量子化へ直接貢献するためacceptとした。",
+      "source_url": "https://doi.org/10.1109/AICAS59952.2024.10595874",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:20:00+09:00",
+      "last_checked_at": "2026-12-09T13:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 336
+    }
+  ],
+  "parent_run_key": "muse-20261209-c1freshC-r01",
+  "chunk_index": 2,
+  "chunk_count": 3,
+  "source_record_count": 60,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261209-c1freshC-r01--chunk-0002-of-0003.json",
+  "provider_gap_ids": [
+    "DOI:10.1109/aicas59952.2024.10595874"
+  ]
+}
