@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "The Solution for the AIGC Inference Performance Optimization Competition",
+      "source_url": "https://arxiv.org/abs/2407.04991",
+      "year": 2024,
+      "published": "2024-07-06",
+      "venue": "arXiv.org",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "In recent years, the rapid advancement of large-scale pre-trained language models based on transformer architectures has revolutionized natural language processing tasks. Among these, ChatGPT has gained widespread popularity, demonstrating human-level conversational abilities and attracting over 100 million monthly users by late 2022. Concurrently, Baidu's commercial deployment of the Ernie Wenxin model has significantly enhanced marketing effectiveness through AI-driven technologies. This paper focuses on optimizing high-performance inference for Ernie models, emphasizing GPU acceleration and leveraging the Paddle inference framework. We employ techniques such as Faster Transformer for efficient model processing, embedding layer pruning to reduce computational overhead, and FP16 half-precision inference for enhanced computational efficiency. Additionally, our approach integrates efficient data handling strategies using multi-process parallel processing to minimize latency. Experimental results demonstrate that our optimized solution achieves up to an 8.96x improvement in inference speed compared to standard methods, while maintaining competitive performance.",
+      "identifiers": [
+        "SemanticScholar:ac2de949adce88d5933675560d0ac449d116dea2"
+      ],
+      "semantic_scholar_id": "ac2de949adce88d5933675560d0ac449d116dea2",
+      "canonical_id": "arXiv:2407.04991",
+      "arxiv_id": "2407.04991",
+      "doi": "10.48550/arXiv.2407.04991",
+      "authors": [
+        "Si-Shun Pan",
+        "Hao-Nan Xu",
+        "Zhonghua Wan",
+        "Yang Yang"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 886,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Ernieモデルの推論性能最適化コンペティションの解法であり、FasterTransformer、埋め込み層の剪定、FP16半精度推論、マルチプロセス並列のデータ処理を組み合わせて推論速度を最大8.96倍に改善した、実践的な推論最適化の報告である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-c06a34fcfb0c",
+    "round": "libimp-c06a34fcfb0c5eb3-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 6,
+    "round_submission_count": 2,
+    "round_submission_index": 2,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-c06a34fcfb0c5eb3-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-c06a34fcfb0c5eb3-pre01.json",
+    "receipt": "sha256:0f23f90d7fc882859af5c231ad75d0622f52a6b8ff8bf264523fb566920d9a59"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-c06a34fcfb0c",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

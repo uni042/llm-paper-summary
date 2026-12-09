@@ -2,62 +2,11 @@
   "schema_version": 2,
   "artifact_type": "discovery_run",
   "worker_id": "muse",
-  "run_key": "muse-20261210-dB-r02::chunk-0002-of-0003",
+  "run_key": "muse-20261210-dB-r02::provider-gap",
   "reference_main_sha": "ec23da4c4a100ba4cfd6e8ef8ba1d20749febae5",
-  "record_count": 20,
+  "record_count": 13,
   "origin": "discovery_worklist",
   "records": [
-    {
-      "classification": "unrelated",
-      "canonical_id": "arXiv:2311.08505",
-      "identity_tokens": [
-        "arXiv:2311.08505"
-      ],
-      "title": "Semi-Structured Chain-of-Thought: Integrating Multiple Sources of Knowledge for Improved Language Model Reasoning",
-      "reason": "パラメータ記憶・構造化知識・非構造化知識を統合する半構造化プロンプティングによる多段QAの改善であり、プロンプト手法であって推論基盤の機構ではない。",
-      "source_url": "https://arxiv.org/abs/2311.08505",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-10T07:20:00+09:00",
-      "last_checked_at": "2026-12-10T07:20:00+09:00",
-      "linked_from": [
-        "worker-worklist discovery_review"
-      ],
-      "worklist_rank": 498
-    },
-    {
-      "classification": "unrelated",
-      "canonical_id": "arXiv:2402.03507",
-      "identity_tokens": [
-        "arXiv:2402.03507"
-      ],
-      "title": "Neural networks for abstraction and reasoning",
-      "reason": "ARC課題に対するニューロシンボリック解法PeARLやLLMの編成を検討する研究であり、抽象推論能力の研究であって推論システムとは無関係である。",
-      "source_url": "https://arxiv.org/abs/2402.03507",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-10T07:20:00+09:00",
-      "last_checked_at": "2026-12-10T07:20:00+09:00",
-      "linked_from": [
-        "worker-worklist discovery_review"
-      ],
-      "worklist_rank": 499
-    },
-    {
-      "classification": "unrelated",
-      "canonical_id": "arXiv:2404.15228",
-      "identity_tokens": [
-        "arXiv:2404.15228"
-      ],
-      "title": "Re-Thinking Inverse Graphics With Large Language Models",
-      "reason": "LLMが視覚埋め込みを構造化された3Dシーン表現へ自己回帰的にデコードする逆グラフィックス枠組みIG-LLMであり、3D理解の応用であって推論基盤の機構ではない。",
-      "source_url": "https://arxiv.org/abs/2404.15228",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-10T07:20:00+09:00",
-      "last_checked_at": "2026-12-10T07:20:00+09:00",
-      "linked_from": [
-        "worker-worklist discovery_review"
-      ],
-      "worklist_rank": 500
-    },
     {
       "classification": "accept",
       "canonical_id": "arXiv:2610.29183",
@@ -178,23 +127,6 @@
       "worklist_rank": 76
     },
     {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2509.14391",
-      "identity_tokens": [
-        "arXiv:2509.14391"
-      ],
-      "title": "Q-ROAR: Outlier-Aware Rescaling for RoPE Position Interpolation in Quantized Long-Context LLMs",
-      "reason": "RoPE位置補間とPTQの併用で生じる外れ値シフト等を診断し、周波数帯域ごとのスケールを重み側で調整して量子化された長文脈モデルの精度を回復する手法だが、得られるのは精度回復であり、推論の高速化やメモリ削減をもたらす新たな機構やその測定はない。",
-      "source_url": "https://arxiv.org/abs/2509.14391",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-10T07:20:00+09:00",
-      "last_checked_at": "2026-12-10T07:20:00+09:00",
-      "linked_from": [
-        "worker-worklist discovery_review"
-      ],
-      "worklist_rank": 77
-    },
-    {
       "classification": "accept",
       "canonical_id": "DOI:10.1145/3680207.3765696",
       "identity_tokens": [
@@ -210,40 +142,6 @@
         "worker-worklist discovery_review"
       ],
       "worklist_rank": 78
-    },
-    {
-      "classification": "borderline",
-      "canonical_id": "DOI:10.1109/IWQoS61813.2024.10682929",
-      "identity_tokens": [
-        "DOI:10.1109/IWQoS61813.2024.10682929"
-      ],
-      "title": "Towards Efficient Compound Large Language Model System Serving in the Wild",
-      "reason": "複合LLMシステムのサービングにおける時間的・位相的な不確実性を指摘し、DAGで表した段階への優先度ベーススケジューリングを提案するが、ポスター発表で結果は予備的とされており、スケジューリング機構の詳細や本格的なサービング評価が要旨からは確認できない。",
-      "source_url": "https://doi.org/10.1109/IWQoS61813.2024.10682929",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-10T07:20:00+09:00",
-      "last_checked_at": "2026-12-10T07:20:00+09:00",
-      "linked_from": [
-        "worker-worklist discovery_review"
-      ],
-      "worklist_rank": 79
-    },
-    {
-      "classification": "borderline",
-      "canonical_id": "DOI:10.1109/APSIPAASC63619.2025.10849235",
-      "identity_tokens": [
-        "DOI:10.1109/APSIPAASC63619.2025.10849235"
-      ],
-      "title": "Transformer Attention Matrix Multiplication Design using 4 × 4 Systolic Arrays",
-      "reason": "BERTの自己注意の行列積を4×4シストリックアレイへ並列分割するFPGA設計で、シミュレーションとZybo 7020での合成により66.9%の高速化を示すが、小規模アレイでの設計検討にとどまり、LLM推論システムとしての評価規模が限定的である。",
-      "source_url": "https://doi.org/10.1109/APSIPAASC63619.2025.10849235",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-10T07:20:00+09:00",
-      "last_checked_at": "2026-12-10T07:20:00+09:00",
-      "linked_from": [
-        "worker-worklist discovery_review"
-      ],
-      "worklist_rank": 80
     },
     {
       "classification": "accept",
@@ -329,27 +227,26 @@
         "worker-worklist discovery_review"
       ],
       "worklist_rank": 101
-    },
-    {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2102.08220",
-      "identity_tokens": [
-        "arXiv:2102.08220"
-      ],
-      "title": "Non-Autoregressive Text Generation with Pre-trained Language Models",
-      "reason": "BERTを骨格とする非自己回帰生成と、出力長の柔軟化やratio-firstデコーディングによって生成速度の優位を保ちつつ品質を上げる手法だが、対象は要約・文圧縮・機械翻訳の生成品質であり、現在のLLMサービングにおける推論効率の評価はない。",
-      "source_url": "https://arxiv.org/abs/2102.08220",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-10T07:20:00+09:00",
-      "last_checked_at": "2026-12-10T07:20:00+09:00",
-      "linked_from": [
-        "worker-worklist discovery_review"
-      ],
-      "worklist_rank": 142
     }
   ],
   "parent_run_key": "muse-20261210-dB-r02",
   "chunk_index": 2,
   "chunk_count": 3,
-  "source_record_count": 60
+  "source_record_count": 60,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261210-0720-muse-dB-r02--chunk-0002-of-0003.json",
+  "provider_gap_ids": [
+    "DOI:10.1016/j.rineng.2026.112807",
+    "DOI:10.1109/aicas59952.2024.10595874",
+    "DOI:10.1109/iccd65941.2025.00022",
+    "DOI:10.1109/iccd65941.2025.00084",
+    "DOI:10.1109/tcsi.2026.3738032",
+    "DOI:10.1109/tnse.2026.3747152",
+    "DOI:10.1145/3680207.3765696",
+    "DOI:10.1145/3770743.3804029",
+    "arXiv:2510.21844",
+    "arXiv:2606.09879",
+    "arXiv:2610.29183",
+    "arXiv:2611.07217",
+    "arXiv:2611.17857"
+  ]
 }

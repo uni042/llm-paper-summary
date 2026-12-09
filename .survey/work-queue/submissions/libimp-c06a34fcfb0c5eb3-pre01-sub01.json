@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "DepthCache: Depth-Guided Training-Free Visual Token Merging for Vision-Language-Action Model Inference",
+      "source_url": "https://arxiv.org/abs/2603.10469",
+      "year": 2026,
+      "published": "2026-03-11",
+      "venue": "IEEE/RJS International Conference on Intelligent RObots and Systems",
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Vision-Language-Action (VLA) models enable generalist robotic manipulation but suffer from high inference latency. This bottleneck stems from the massive number of visual tokens processed by large language backbones. Existing methods either prune or merge tokens uniformly, degrading the spatial reasoning essential for robotic control. We present DepthCache, a training-free framework that leverages depth as a structural prior for visual token compression. It partitions observations into depth-based regions and applies spatially differentiated merge ratios, preserving the near-field workspace while compressing the distant background. To exploit temporal redundancy, DepthCache distributes the merging process across consecutive frames, ensuring consistent representations while reducing per-step computation. A motion-adaptive pipeline further optimizes auxiliary view compression based on end-effector dynamics. The framework requires no model modification, generalizing across diverse VLA architectures. On the LIBERO benchmark, DepthCache achieves up to 1.28× inference speedup with less than 1% average success rate degradation across three VLA models (π0.5, OpenVLA, GR00T), whereas pruning and merging baselines incur 4–24% degradation at comparable compression. Real-world experiments on a physical manipulator demonstrate that DepthCache enables faster task throughput and more responsive closed-loop control in latency-sensitive scenarios.",
+      "identifiers": [
+        "SemanticScholar:349a9a94f5d47624a65a84e9125fd430f18f6fea"
+      ],
+      "semantic_scholar_id": "349a9a94f5d47624a65a84e9125fd430f18f6fea",
+      "canonical_id": "arXiv:2603.10469",
+      "arxiv_id": "2603.10469",
+      "doi": "10.1109/IROS61738.2026.11777372",
+      "authors": [
+        "Yu-Quan Li",
+        "Lian-Jie Ma",
+        "Han Ding",
+        "Li-Jun Zhu"
+      ],
+      "priority": 104,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 104,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 273,
+        "matched_prestigious_venue": null
+      },
+      "reason": "VLAモデルの視覚トークン過多による推論遅延に対し、深度を構造的な事前情報として領域ごとにマージ比率を変え、時間方向にもマージを分散させる学習不要の視覚トークン圧縮DepthCacheで、LIBEROで最大1.28倍の推論高速化を成功率低下1%未満で達成し、実機マニピュレータでも検証している。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "APOLLO: Operator-Level Adaptive Mixed-Precision Optimization for Efficient Large Model Inference",
+      "source_url": "https://doi.org/10.1109/ICICR69256.2026.00090",
+      "year": 2026,
+      "published": "2026-06-01",
+      "venue": "2026 3rd International Conference on Intelligent Computing and Robotics (ICICR)",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The rapid proliferation of Transformer-based large models has significantly advanced artificial intelligence applications, yet their high computational and memory costs remain a major obstacle to efficient and scalable inference across diverse deployment scenarios, including GPUs, AI accelerators, and edge devices. Mixed-precision inference is a widely adopted optimization technique to reduce inference overhead; however, existing approaches typically rely on uniform or coarse-grained precision configurations, failing to exploit the heterogeneous numerical precision requirements of different operators within Transformer architectures. In this work, we propose APOLLO, an operator-level adaptive mixed-precision optimization framework designed for efficient and general-purpose large model inference. APOLLO systematically analyzes the numerical precision sensitivity of key Transformer operators, such as attention mechanisms, feed-forward networks, normalization, and softmax, and formulates inference optimization as a joint precision-performance constrained problem. Based on this formulation, APOLLO introduces an adaptive operator-level precision assignment strategy that dynamically selects the most appropriate numerical precision for each operator, aiming to minimize inference latency and computation cost while preserving output quality. The proposed framework is lightweight and can be seamlessly integrated into existing inference engines without modifying model architectures, making it suitable for industrial-scale deployment. Extensive experiments on representative Transformer models demonstrate that APOLLO consistently outperforms uniform mixed-precision baselines. Compared with FP16 inference, APOLLO achieves up to $1.25 \\times$ inference speedup, while maintaining negligible accuracy degradation (within 0.3%) on standard NLP and vision benchmarks. By exploiting operator-level precision sensitivity, APOLLO delivers a superior latency-accuracy trade-off, highlighting the effectiveness of fine-grained mixed-precision optimization for efficient large model inference.",
+      "identifiers": [
+        "SemanticScholar:f67fa863aedee59ce7c9e6f7f7245bc66ab8c9a9"
+      ],
+      "semantic_scholar_id": "f67fa863aedee59ce7c9e6f7f7245bc66ab8c9a9",
+      "doi": "10.1109/ICICR69256.2026.00090",
+      "canonical_id": "DOI:10.1109/ICICR69256.2026.00090",
+      "authors": [
+        "Jing-Si Zhang",
+        "Xiao-Lei Sun"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 191,
+        "matched_prestigious_venue": null
+      },
+      "reason": "注意・FFN・正規化・ソフトマックスなど演算子ごとの数値精度感度を分析し、精度-性能の制約問題として定式化して演算子単位の適応混合精度を割り当てる推論最適化フレームワークAPOLLOであり、既存の推論エンジンへ統合可能で、FP16比で最大1.25倍の高速化を精度低下0.3%以内で示している。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Adaptive Inference Batching using Policy Gradients",
+      "source_url": "https://arxiv.org/abs/2607.05272",
+      "year": 2026,
+      "published": "2026-07-06",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Inference serving systems must balance throughput and latency under bursty, heterogeneous workloads, yet the industry standard remains static batching policies that require manual tuning and cannot adapt to shifting traffic. We investigate whether reinforcement learning (RL) can learn adaptive batching and routing policies that outperform these heuristics, training REINFORCE and PPO agents on a discrete-event simulator validated against queuing theory and production traces (Azure Functions, BurstGPT). We formulate the problem as an MDP over queue state, request type and GPU availability, evaluating across standard Poisson traffic, extreme bursts, real-world traces and heterogeneous multi-GPU routing. Our central finding is a clear boundary condition for RL's value in systems problems. In single-GPU settings, a well-tuned static batching policy is already near-optimal under Poisson-like arrivals and RL offers only marginal gains (+0.1% to +1.0%). In multi-GPU heterogeneous routing, however, where fast and slow requests compete for shared resources, the agent discovers a workload-segregation policy that eliminates Head-of-Line blocking, yielding a 3.5x (348%) improvement over Round-Robin and a 48% improvement over the strongest heuristic baseline (Shortest-Queue), with 60% higher throughput and 25% lower latency while respecting SLA constraints. The policy generalizes to unseen bursty and real-world traffic despite training only on synthetic Poisson arrivals and an attention-augmented policy network converges roughly 20% faster than an MLP baseline. These results suggest RL's advantage over engineered heuristics concentrates in combinatorial, multi-resource decisions rather than single-resource temporal scheduling, a practical distinction for deciding where learned policies justify their engineering cost in production inference infrastructure.",
+      "identifiers": [
+        "SemanticScholar:3c62886855197e6419f56ffda8e8af526bc1cc1a"
+      ],
+      "semantic_scholar_id": "3c62886855197e6419f56ffda8e8af526bc1cc1a",
+      "canonical_id": "arXiv:2607.05272",
+      "arxiv_id": "2607.05272",
+      "doi": "10.48550/arXiv.2607.05272",
+      "authors": [
+        "Ruslan Sharifullin"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 156,
+        "matched_prestigious_venue": null
+      },
+      "reason": "推論サービングのバッチングとルーティングをMDPとして定式化し、実運用トレースで検証した離散イベントシミュレータ上でREINFORCE/PPOエージェントを学習させる適応バッチングの研究であり、単一GPUでは静的政策がほぼ最適という境界条件と、異種マルチGPUルーティングでのワークロード分離による3.5倍の改善を実証している。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Caracterização da Inferência de LLMs Limitada por Memória em Hierarquias de DRAM e Memória Persistente",
+      "source_url": "https://doi.org/10.5753/eradsp.2026.30867",
+      "year": 2026,
+      "published": "2026-09-02",
+      "venue": "Anais da XVII Escola Regional de Alto Desempenho de São Paulo (ERAD-SP 2026)",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "A inferência de Modelos de Linguagem de Grande Escala (LLMs) em ambientes exclusivamente baseados em CPU é fundamentalmente limitada pela capacidade e pela largura de banda da memória principal (DRAM). Este trabalho investiga a estratificação de memória (memory tiering) que distribui os três componentes internos do Transformer (pesos de atenção, pesos da rede Feed-Forward e KV-Cache) entre DRAM local e uma camada de maior capacidade e maior latência (Intel Optane DC). Sobre dois modelos LLaMA de 8B com arquiteturas de atenção distintas (MHA e GQA), constatamos que o componente dominante na degradação de vazão depende do regime de contexto: a FFN domina sob contextos curtos e o KV-Cache sob contextos longos. A partir desses achados, formulam-se cinco diretrizes práticas de alocação.",
+      "identifiers": [
+        "SemanticScholar:e1aa0292b3c10bc881de1096ceaf8b7f058862d1"
+      ],
+      "semantic_scholar_id": "e1aa0292b3c10bc881de1096ceaf8b7f058862d1",
+      "doi": "10.5753/eradsp.2026.30867",
+      "canonical_id": "DOI:10.5753/eradsp.2026.30867",
+      "authors": [
+        "Luísa Leona Cattai",
+        "Alexandro Baldassin"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 98,
+        "matched_prestigious_venue": null
+      },
+      "reason": "CPUのみの環境でLLM推論がDRAM容量と帯域に律速される状況において、注意重み・FFN重み・KVキャッシュの3要素をローカルDRAMとIntel Optane永続メモリ層へ配分するメモリ階層化を、MHAとGQAで異なるLLaMA 8Bで実測し、文脈長のレジームごとに律速要素が変わることと5つの配置指針を導いた推論計測の研究である。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "RecoGEM: A Serving System for Production-Scale Generative Recommendation",
+      "source_url": "https://arxiv.org/abs/2611.12296",
+      "year": 2026,
+      "published": "2026-11-09",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Generative recommendation (GR) is moving industrial recommender systems (RecSys) from scoring candidate items to autoregressively generating item identifiers. This shift promises higher recommendation quality, but makes serving substantially harder: each request executes a short sequence of dependent decoding steps that explore a large item space and select promising candidates on the latency-critical path. GR not only creates structural mismatches with conventional RecSys pipelines, but also challenges the architectural and optimization assumptions of LLM serving stacks, making direct adoption of existing systems difficult. We present RecoGEM, our production GR serving system. RecoGEM uses a runtime--engine decoupling architecture to move GR-specific serving responsibilities, such as candidate-state transitions and live artifact updates, to a dedicated runtime. Its execution engine exploits GR's short token sequences, large candidate populations, and predictable step shapes to optimize self-attention, candidate selection, and execution planning. RecoGEM has been deployed for over nine months across our production lines, serving applications with hundreds of millions of users and supporting more than ten GR model families. On our OneModel production workloads, RecoGEM reaches over 1,000 QPS per serving instance with P99 latency below 35 ms and a 2.88$\\times$ throughput improvement over representative baselines.",
+      "identifiers": [
+        "SemanticScholar:1cde606db0cc4221a65884588692d652da664002"
+      ],
+      "semantic_scholar_id": "1cde606db0cc4221a65884588692d652da664002",
+      "canonical_id": "arXiv:2611.12296",
+      "arxiv_id": "2611.12296",
+      "authors": [
+        "Xiang-Rui Yang",
+        "Yun-Feng Zhao",
+        "Jia-Wei Yang",
+        "Fang-Peng Zhang",
+        "En-Rui Zhao",
+        "Liang Zeng",
+        "Cheng Peng",
+        "Min-Hui Xie",
+        "Jia-Qi Liu",
+        "Xiao Liang",
+        "Yi-Ming Qiu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 30,
+        "matched_prestigious_venue": null
+      },
+      "reason": "生成型推薦の短い依存デコード列と大規模な候補空間がLLMサービングスタックの前提と合わない問題に対し、ランタイム-エンジン分離アーキテクチャと注意・候補選択・実行計画の最適化を備えた本番サービングシステムRecoGEMであり、9か月以上の実運用でP99レイテンシ35ms未満とスループット2.88倍を示している。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-c06a34fcfb0c",
+    "round": "libimp-c06a34fcfb0c5eb3-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 6,
+    "round_submission_count": 2,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-c06a34fcfb0c5eb3-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-c06a34fcfb0c5eb3-pre01.json",
+    "receipt": "sha256:0f23f90d7fc882859af5c231ad75d0622f52a6b8ff8bf264523fb566920d9a59"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-c06a34fcfb0c",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
