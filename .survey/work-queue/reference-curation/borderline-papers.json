@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-09T14:37:08+00:00",
-  "record_count": 14560,
+  "updated_at": "2026-12-09T14:38:57+00:00",
+  "record_count": 14569,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -233010,6 +233010,123 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Parallel Thinking, Sequential Answering: Bridging NAR and AR for Efficient Reasoning"
+    },
+    "arXiv:2606.03895": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.03895",
+      "identity_tokens": [
+        "arXiv:2606.03895"
+      ],
+      "reason": "要旨を確認した結果、本論文は永続プロセスやチェックポイントを持つLLMエージェント向けのライブラリOS基盤（Agent libOS）を提示しエージェントのランタイムに触れるが、主眼は権限・情報フローの安全性機構でありLLM推論の実行性能やサービング機構への貢献ではないためborderlineとした。",
+      "first_checked_at": "2026-12-09T14:38:53+00:00",
+      "last_checked_at": "2026-12-09T14:38:53+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Agent libOS: A Runtime Substrate for Capability-Controlled Self-Evolving LLM Agents"
+    },
+    "arXiv:2603.23140": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.23140",
+      "identity_tokens": [
+        "arXiv:2603.23140"
+      ],
+      "reason": "要旨を確認した結果、本論文は生成モデルサービスのプロンプトに対するモデル選択を多様性考慮の文脈バンディット（DAK-UCB）で行うルーティング手法であり、LLMサービスの選択層に触れるものの品質・多様性指標に基づく選択が主眼で推論スケジューリングへの貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T14:38:53+00:00",
+      "last_checked_at": "2026-12-09T14:38:53+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "DAK-UCB: Diversity-Aware Prompt Routing for LLMs and Generative Models"
+    },
+    "DOI:10.1109/icmew59549.2023.00095": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icmew59549.2023.00095",
+      "identity_tokens": [
+        "DOI:10.1109/icmew59549.2023.00095"
+      ],
+      "reason": "要旨を確認した結果、本論文はTensorFlow/OpenVINOの呼び出しスタック生成のオーバーヘッドを排した軽量モデル配備パイプラインで推論速度を改善するとするが、対象は汎用の軽量ニューラルネットでありLLM推論への適用や機構の具体性が要旨からは限定的であるためborderlineとした。",
+      "first_checked_at": "2026-12-09T14:38:56+00:00",
+      "last_checked_at": "2026-12-09T14:38:56+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Method to Deploy Lightweight Models with a Novel Pipeline for Efficient Inference"
+    },
+    "DOI:10.1145/3746027.3761991": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3746027.3761991",
+      "identity_tokens": [
+        "DOI:10.1145/3746027.3761991"
+      ],
+      "reason": "要旨を確認した結果、本論文はWan 2.1-14Bの画像→動画生成を量子化とGPU高速化で効率化するチャレンジの報告であり、推論効率化の技術要素は含むものの論文自体はコンペティションの枠組みとベースラインの提示が主内容であるためborderlineとした。",
+      "first_checked_at": "2026-12-09T14:38:56+00:00",
+      "last_checked_at": "2026-12-09T14:38:56+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "ACM Multimedia 2025 Grand Challenge report for Image-to-Video Generation Model Acceleration"
+    },
+    "arXiv:2402.11780": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2402.11780",
+      "identity_tokens": [
+        "arXiv:2402.11780"
+      ],
+      "reason": "要旨冒頭「With the recent growth in demand for large-scale deep n」を確認した結果、本論文は計算インメモリハードウェア向けにDNNアーキテクチャとメモリ階層構成を共同最適化するもので、対象がLLM以外のモデルでありLLM推論システムへの貢献は限定的であるためborderlineとした。",
+      "first_checked_at": "2026-12-09T14:38:57+00:00",
+      "last_checked_at": "2026-12-09T14:38:57+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "CiMNet: Towards Joint Optimization for DNN Architecture and Configuration for Compute-In-Memory Hardware"
+    },
+    "DOI:10.1109/scecs65243.2025.11065186": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/scecs65243.2025.11065186",
+      "identity_tokens": [
+        "DOI:10.1109/scecs65243.2025.11065186"
+      ],
+      "reason": "要旨冒頭「With the rapid advancement of edge-cloud collaboration,」を確認した結果、本論文は困難サンプルをクラウドへ送る大小モデル協調でエッジ・クラウド推論を行う枠組みを提案するもので、対象がLLM以外のモデルでありLLM推論システムへの貢献は限定的であるためborderlineとした。",
+      "first_checked_at": "2026-12-09T14:38:57+00:00",
+      "last_checked_at": "2026-12-09T14:38:57+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Efficient and Accurate Inference in Edge-Cloud Framework via Large and Small Model Collaboration"
+    },
+    "arXiv:2512.08524": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.08524",
+      "identity_tokens": [
+        "arXiv:2512.08524"
+      ],
+      "reason": "要旨冒頭「Multimodal language models (MLLMs) require large parame」を確認した結果、本論文は超複素乗算層への漸進的再パラメータ化でマルチモーダル言語モデルを圧縮するもので、主目的は応用・品質改善であり推論システムへの貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T14:38:57+00:00",
+      "last_checked_at": "2026-12-09T14:38:57+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Beyond Real Weights: Hypercomplex Representations for Stable Quantization"
+    },
+    "DOI:10.1126/science.abp8064": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1126/science.abp8064",
+      "identity_tokens": [
+        "DOI:10.1126/science.abp8064"
+      ],
+      "reason": "要旨冒頭「Nanoscale ionic programmable resistors for analog deep 」を確認した結果、本論文はアナログ深層学習向けにナノ秒動作のプロトン性プログラマブル抵抗素子を実証するもので、対象がLLM以外のモデルでありLLM推論システムへの貢献は限定的であるためborderlineとした。",
+      "first_checked_at": "2026-12-09T14:38:57+00:00",
+      "last_checked_at": "2026-12-09T14:38:57+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Nanosecond protonic programmable resistors for analog deep learning"
+    },
+    "arXiv:2601.18220": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.18220",
+      "identity_tokens": [
+        "arXiv:2601.18220"
+      ],
+      "reason": "要旨冒頭「Forced alignment (FA) predicts start and end timestamps」を確認した結果、本論文は音声LLMのスロット充填化で多言語強制アライメントを非自己回帰化するLLM-ForcedAlignerを提案するもので、主目的は応用・品質改善であり推論システムへの貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T14:38:57+00:00",
+      "last_checked_at": "2026-12-09T14:38:57+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "LLM-ForcedAligner: A Non-Autoregressive and Accurate LLM-Based Forced Aligner for Multilingual and Long-Form Speech"
     }
   }
 }

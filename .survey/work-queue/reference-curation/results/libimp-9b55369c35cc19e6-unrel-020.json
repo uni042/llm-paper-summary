@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9b55369c35cc19e6-unrel-020",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/jbhi.2026.3658588",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/jbhi.2026.3658588",
+    "identity_tokens": [
+      "DOI:10.1109/jbhi.2026.3658588"
+    ],
+    "reason": "タイトルを確認した結果、本論文は「1型糖尿病の血糖予測のためのLLMフレームワーク（疾病予測）」を主題としており、対象外主題がタイトル自体に明示されているため、タイトル先行走査でunrelatedとした。LLM推論システムの実行系に関する主題はタイトルからは読み取れない。",
+    "first_checked_at": "2026-12-09T14:38:55+00:00",
+    "last_checked_at": "2026-12-09T14:38:55+00:00",
+    "linked_from": [],
+    "title": "DiabLLM: An LLM-Based Framework for Blood Glucose Prediction in Type 1 Diabetes"
+  },
+  "processed_at": "2026-12-09T14:38:55+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9b55369c35cc",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

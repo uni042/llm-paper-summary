@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ef24d6c67b73cb76-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1101/2022.02.27.22271257",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1101/2022.02.27.22271257",
+    "identity_tokens": [
+      "DOI:10.1101/2022.02.27.22271257"
+    ],
+    "reason": "要旨冒頭「Objective To develop a large pretrained clinical langua」を確認した結果、本論文は電子カルテ等の臨床テキストで事前学習した臨床言語モデルGatorTronを構築する研究であるもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T14:38:57+00:00",
+    "last_checked_at": "2026-12-09T14:38:57+00:00",
+    "linked_from": [],
+    "title": "GatorTron: A Large Clinical Language Model to Unlock Patient Information from Unstructured Electronic Health Records"
+  },
+  "processed_at": "2026-12-09T14:38:57+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ef24d6c67b73",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
