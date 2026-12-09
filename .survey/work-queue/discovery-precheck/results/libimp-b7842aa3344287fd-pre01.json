@@ -1,0 +1,312 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-b7842aa3344287fd-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-b7842aa33442",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1109/aicas69579.2026.11761750",
+    "DOI:10.1109/icaira72375.2026.11768871",
+    "DOI:10.1109/tdsc.2024.3431590"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 3,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "884fde012029aa0793caa7923733ed2dbf0ce39d",
+  "raw_search_result_count": 3,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 3,
+  "provider_progress": {
+    "requested_count": 3,
+    "status_counts": {
+      "allowed": 3,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-09T00:49:32.641155+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1109/aicas69579.2026.11761750",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1109/icaira72375.2026.11768871",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1109/tdsc.2024.3431590",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "CrossNet: A Low-Latency MLaaS Framework for Privacy-Preserving Neural Network Inference on Resource-Limited Devices",
+      "source_url": "https://doi.org/10.1109/TDSC.2024.3431590",
+      "year": 2025,
+      "published": "2025-03-01",
+      "venue": "IEEE Transactions on Dependable and Secure Computing",
+      "citation_count": 14,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "With the development of cryptographic tools such as Fully Homomorphic Encryption (FHE) and secure Multiparty Computation (MPC), privacy-preserving Machine Learning as a Service (MLaaS) has gained attractiveness for its security when it comes to utilizing cross-domain data. However, cryptographic tools are characterized by huge overhead, which results in the MLaaS quality being unbearably degraded, especially for latency-sensitive MLaaS applications. In this paper, we focus on the problem of low-latency inference associated with MLaaS and propose CrossNet, a Privacy-preserving Neural Network Inference (PPNI) framework based on FHE, for applications with limited client-side computational and communication resources. CrossNet performs model transformations on neural networks so that they can be evaluated in an FHE-friendly manner. Model transformation introduces limited interactions between client and server, thus restricting inference latency. In addition, CrossNet includes a series of layer constructions where elaborate encoding forms and computational orders are designed to further reduce the overhead of transformed layers. CrossNet outperforms the existing FHE-based frameworks by 4x efficiency and reduces nearly 30% inference latency on ResNet-50 in a resource-limited setting.",
+      "identifiers": [
+        "SemanticScholar:24c60f1d97623dee90876698bf736465051d1bb5"
+      ],
+      "semantic_scholar_id": "24c60f1d97623dee90876698bf736465051d1bb5",
+      "doi": "10.1109/TDSC.2024.3431590",
+      "canonical_id": "DOI:10.1109/TDSC.2024.3431590",
+      "authors": [
+        "Yu Lin",
+        "Tianling Zhang",
+        "Yunlong Mao",
+        "S. Zhong"
+      ],
+      "priority": 14,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 14,
+        "citation_count": 14,
+        "total": 14,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 648,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "ADORE-VLM: Attention-Dynamics–Oriented Re-Entry–Based Early Exiting for Accelerating Vision–Language Model Inference",
+      "source_url": "https://doi.org/10.1109/AICAS69579.2026.11761750",
+      "year": 2026,
+      "published": "2026-09-01",
+      "venue": "International Conference on Artificial Intelligence Circuits and Systems",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large-scale vision–language models (VLMs) have achieved remarkable success in various multimodal reasoning tasks. However, their autoregressive architecture introduces substantial inference latency, as each token must sequentially propagate through all decoder layers. Although several early exit techniques have been proposed to mitigate this inefficiency, the progressive fusion of visual and linguistic representations across layers in VLMs often causes significant accuracy degradation when exiting prematurely. To overcome this limitation, we propose ADORE-VLM, a training-free early exit framework that quantitatively detects layer-wise stabilization by analyzing the convergence of attention dynamics. After the exit point, a Re-entry mechanism reactivates several final layers to refine the representations and ensure output consistency. Unlike confidence-based or classifier-based approaches, ADORE-VLM introduces no additional parameters or computational overhead and can be seamlessly integrated into existing models. Experiments on LLaVA-1.5-7B demonstrate a 19.7% reduction in the average number of utilized layers while retaining 95.7% of original accuracy, achieving efficient and stable inference without retraining.",
+      "identifiers": [
+        "SemanticScholar:527efd6dc3ee53a5ab0ac13246fd7ffb377e7bf6"
+      ],
+      "semantic_scholar_id": "527efd6dc3ee53a5ab0ac13246fd7ffb377e7bf6",
+      "doi": "10.1109/AICAS69579.2026.11761750",
+      "canonical_id": "DOI:10.1109/AICAS69579.2026.11761750",
+      "authors": [
+        "Tackwoo Nam",
+        "Gilha Lee",
+        "H. Kim"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 99,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "A Performance and Cost Evaluation Framework for Serverless Large Language Model Inference",
+      "source_url": "https://doi.org/10.1109/ICAIRA72375.2026.11768871",
+      "year": 2026,
+      "published": "2026-09-01",
+      "venue": "2026 International Conference on Artificial Intelligence Research and Application (ICAIRA)",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Serverless deployment of Large Language Model (LLM) inference promises elastic, pay-per-use scaling, but its practical viability hinges on two quantities that existing studies treat separately: cold-start latency and per-invocation cost. This paper benchmarks serverless LLM inference across a controlled configuration space spanning five platform architectures, five model-parameter tiers (1B-70B), three quantization levels, and two concurrency-provisioning modes, generating a 6,000-invocation corpus with explicit, auditable latency and cost structure. From this corpus, a log-linear cold-start-latency model and a structural billing-based cost model are fitted, achieving coefficients of determination of 0.839 and 0.916, respectively. The cold-start-latency model shows that model size is the dominant driver, adding approximately 256 ms of latency per gigabyte of post-quantization weight. Provisioned concurrency reduces the cold-start rate 18.32-fold relative to on-demand invocation, cutting mean total latency by 58.35% and mean cost per 1,000 tokens by 51.0%, while aggressive (int4) quantization independently raises throughput by 57.26% and lowers cost per 1,000 tokens by 59.53% relative to full-precision inference. Together, these models let practitioners’ reason jointly about the latency-cost trade-off of serverless LLM deployment rather than optimizing either quantity in isolation, and identify platform-and model-dependent conditions under which provisioned concurrency is, and is not, cost-effective.",
+      "identifiers": [
+        "SemanticScholar:c9967322d6bdab58f9df0037040b3ccea8b5d86b"
+      ],
+      "semantic_scholar_id": "c9967322d6bdab58f9df0037040b3ccea8b5d86b",
+      "doi": "10.1109/ICAIRA72375.2026.11768871",
+      "canonical_id": "DOI:10.1109/ICAIRA72375.2026.11768871",
+      "authors": [
+        "Karan Gupta",
+        "Shania Rasheed Nalagath",
+        "Himani Thathera"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 99,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:DOI:10.1109/tdsc.2024.3431590",
+      "identity_tokens": [
+        "id:DOI:10.1109/tdsc.2024.3431590",
+        "id:SemanticScholar:24c60f1d97623dee90876698bf736465051d1bb5",
+        "title:crossnet a lowlatency mlaas framework for privacypreserving neural network inference on resourcelimited devices",
+        "url:https://doi.org/10.1109/TDSC.2024.3431590"
+      ],
+      "record": {
+        "title": "CrossNet: A Low-Latency MLaaS Framework for Privacy-Preserving Neural Network Inference on Resource-Limited Devices",
+        "source_url": "https://doi.org/10.1109/TDSC.2024.3431590",
+        "year": 2025,
+        "published": "2025-03-01",
+        "venue": "IEEE Transactions on Dependable and Secure Computing",
+        "citation_count": 14,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "With the development of cryptographic tools such as Fully Homomorphic Encryption (FHE) and secure Multiparty Computation (MPC), privacy-preserving Machine Learning as a Service (MLaaS) has gained attractiveness for its security when it comes to utilizing cross-domain data. However, cryptographic tools are characterized by huge overhead, which results in the MLaaS quality being unbearably degraded, especially for latency-sensitive MLaaS applications. In this paper, we focus on the problem of low-latency inference associated with MLaaS and propose CrossNet, a Privacy-preserving Neural Network Inference (PPNI) framework based on FHE, for applications with limited client-side computational and communication resources. CrossNet performs model transformations on neural networks so that they can be evaluated in an FHE-friendly manner. Model transformation introduces limited interactions between client and server, thus restricting inference latency. In addition, CrossNet includes a series of layer constructions where elaborate encoding forms and computational orders are designed to further reduce the overhead of transformed layers. CrossNet outperforms the existing FHE-based frameworks by 4x efficiency and reduces nearly 30% inference latency on ResNet-50 in a resource-limited setting.",
+        "identifiers": [
+          "SemanticScholar:24c60f1d97623dee90876698bf736465051d1bb5"
+        ],
+        "semantic_scholar_id": "24c60f1d97623dee90876698bf736465051d1bb5",
+        "doi": "10.1109/TDSC.2024.3431590",
+        "canonical_id": "DOI:10.1109/TDSC.2024.3431590",
+        "authors": [
+          "Yu Lin",
+          "Tianling Zhang",
+          "Yunlong Mao",
+          "S. Zhong"
+        ],
+        "priority": 14,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 14,
+          "citation_count": 14,
+          "total": 14,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 648,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/aicas69579.2026.11761750",
+      "identity_tokens": [
+        "id:DOI:10.1109/aicas69579.2026.11761750",
+        "id:SemanticScholar:527efd6dc3ee53a5ab0ac13246fd7ffb377e7bf6",
+        "title:adorevlm attentiondynamicsoriented reentrybased early exiting for accelerating visionlanguage model inference",
+        "url:https://doi.org/10.1109/AICAS69579.2026.11761750"
+      ],
+      "record": {
+        "title": "ADORE-VLM: Attention-Dynamics–Oriented Re-Entry–Based Early Exiting for Accelerating Vision–Language Model Inference",
+        "source_url": "https://doi.org/10.1109/AICAS69579.2026.11761750",
+        "year": 2026,
+        "published": "2026-09-01",
+        "venue": "International Conference on Artificial Intelligence Circuits and Systems",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Large-scale vision–language models (VLMs) have achieved remarkable success in various multimodal reasoning tasks. However, their autoregressive architecture introduces substantial inference latency, as each token must sequentially propagate through all decoder layers. Although several early exit techniques have been proposed to mitigate this inefficiency, the progressive fusion of visual and linguistic representations across layers in VLMs often causes significant accuracy degradation when exiting prematurely. To overcome this limitation, we propose ADORE-VLM, a training-free early exit framework that quantitatively detects layer-wise stabilization by analyzing the convergence of attention dynamics. After the exit point, a Re-entry mechanism reactivates several final layers to refine the representations and ensure output consistency. Unlike confidence-based or classifier-based approaches, ADORE-VLM introduces no additional parameters or computational overhead and can be seamlessly integrated into existing models. Experiments on LLaVA-1.5-7B demonstrate a 19.7% reduction in the average number of utilized layers while retaining 95.7% of original accuracy, achieving efficient and stable inference without retraining.",
+        "identifiers": [
+          "SemanticScholar:527efd6dc3ee53a5ab0ac13246fd7ffb377e7bf6"
+        ],
+        "semantic_scholar_id": "527efd6dc3ee53a5ab0ac13246fd7ffb377e7bf6",
+        "doi": "10.1109/AICAS69579.2026.11761750",
+        "canonical_id": "DOI:10.1109/AICAS69579.2026.11761750",
+        "authors": [
+          "Tackwoo Nam",
+          "Gilha Lee",
+          "H. Kim"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 99,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/icaira72375.2026.11768871",
+      "identity_tokens": [
+        "id:DOI:10.1109/icaira72375.2026.11768871",
+        "id:SemanticScholar:c9967322d6bdab58f9df0037040b3ccea8b5d86b",
+        "title:a performance and cost evaluation framework for serverless large language model inference",
+        "url:https://doi.org/10.1109/ICAIRA72375.2026.11768871"
+      ],
+      "record": {
+        "title": "A Performance and Cost Evaluation Framework for Serverless Large Language Model Inference",
+        "source_url": "https://doi.org/10.1109/ICAIRA72375.2026.11768871",
+        "year": 2026,
+        "published": "2026-09-01",
+        "venue": "2026 International Conference on Artificial Intelligence Research and Application (ICAIRA)",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Serverless deployment of Large Language Model (LLM) inference promises elastic, pay-per-use scaling, but its practical viability hinges on two quantities that existing studies treat separately: cold-start latency and per-invocation cost. This paper benchmarks serverless LLM inference across a controlled configuration space spanning five platform architectures, five model-parameter tiers (1B-70B), three quantization levels, and two concurrency-provisioning modes, generating a 6,000-invocation corpus with explicit, auditable latency and cost structure. From this corpus, a log-linear cold-start-latency model and a structural billing-based cost model are fitted, achieving coefficients of determination of 0.839 and 0.916, respectively. The cold-start-latency model shows that model size is the dominant driver, adding approximately 256 ms of latency per gigabyte of post-quantization weight. Provisioned concurrency reduces the cold-start rate 18.32-fold relative to on-demand invocation, cutting mean total latency by 58.35% and mean cost per 1,000 tokens by 51.0%, while aggressive (int4) quantization independently raises throughput by 57.26% and lowers cost per 1,000 tokens by 59.53% relative to full-precision inference. Together, these models let practitioners’ reason jointly about the latency-cost trade-off of serverless LLM deployment rather than optimizing either quantity in isolation, and identify platform-and model-dependent conditions under which provisioned concurrency is, and is not, cost-effective.",
+        "identifiers": [
+          "SemanticScholar:c9967322d6bdab58f9df0037040b3ccea8b5d86b"
+        ],
+        "semantic_scholar_id": "c9967322d6bdab58f9df0037040b3ccea8b5d86b",
+        "doi": "10.1109/ICAIRA72375.2026.11768871",
+        "canonical_id": "DOI:10.1109/ICAIRA72375.2026.11768871",
+        "authors": [
+          "Karan Gupta",
+          "Shania Rasheed Nalagath",
+          "Himani Thathera"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 99,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:d8140437929cc0cc777fa059ea6597295e5948a15d371bf483cc1f65cbafee5a",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
