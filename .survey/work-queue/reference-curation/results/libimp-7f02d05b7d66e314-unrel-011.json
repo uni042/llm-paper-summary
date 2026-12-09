@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7f02d05b7d66e314-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.23919/date56975.2023.10137121",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.23919/date56975.2023.10137121",
+    "identity_tokens": [
+      "DOI:10.23919/date56975.2023.10137121"
+    ],
+    "reason": "要旨を確認した結果、本論文は双方向重み剪定BDWPと疎加速器SATでN:M疎DNN学習のスループットを1.89〜12.49倍高めるCESTであり、対象が学習の高速化であるためunrelatedとした。",
+    "first_checked_at": "2026-12-09T08:14:51+00:00",
+    "last_checked_at": "2026-12-09T08:14:51+00:00",
+    "linked_from": [],
+    "title": "CEST: Computation-Efficient N:M Sparse Training for Deep Neural Networks"
+  },
+  "processed_at": "2026-12-09T08:14:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7f02d05b7d66",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

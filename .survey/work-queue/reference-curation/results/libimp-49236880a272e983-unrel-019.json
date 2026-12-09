@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-49236880a272e983-unrel-019",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2007.00433",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2007.00433",
+    "identity_tokens": [
+      "arXiv:2007.00433"
+    ],
+    "reason": "要旨を確認した結果、本論文はRing-AllReduceのハンドシェイク overhead をShuffle-Exchange通信で減らし分散SGD学習を最大5倍高速化するSESGDであり、学習通信の最適化であるためunrelatedとした。",
+    "first_checked_at": "2026-12-09T08:14:50+00:00",
+    "last_checked_at": "2026-12-09T08:14:50+00:00",
+    "linked_from": [],
+    "title": "Shuffle-Exchange Brings Faster: Reduce the Idle Time During Communication for Decentralized Neural Network Training"
+  },
+  "processed_at": "2026-12-09T08:14:50+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-49236880a272",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

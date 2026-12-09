@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-49236880a272e983-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/iccad66269.2025.11240724",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/iccad66269.2025.11240724",
+    "identity_tokens": [
+      "DOI:10.1109/iccad66269.2025.11240724"
+    ],
+    "reason": "要旨を確認した結果、本論文はスパイクトークン棄却と異種ReRAM-CIMでスパイキングTransformerを加速するSPARTAであり、対象がSNNでLLM推論への転用可能性にとどまるためborderlineとした。",
+    "first_checked_at": "2026-12-09T08:14:50+00:00",
+    "last_checked_at": "2026-12-09T08:14:50+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "SPARTA: Spike-Aware Token Skipping Co-Optimization with Heterogeneous ReRAM-CIM Architecture for Spiking Transformer Acceleration"
+  },
+  "processed_at": "2026-12-09T08:14:50+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-49236880a272",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

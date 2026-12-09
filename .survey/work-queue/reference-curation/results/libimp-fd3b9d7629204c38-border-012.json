@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-fd3b9d7629204c38-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1145/3722567.3727849",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1145/3722567.3727849",
+    "identity_tokens": [
+      "DOI:10.1145/3722567.3727849"
+    ],
+    "reason": "要旨を確認した結果、本論文はハイブリッドViTをエッジデバイス群へ並列分割し学習可能量子化とJPEG圧縮で通信を抑えedgeViT-XXSを最大1.74倍高速化するが、対象がViT推論であるためborderlineとした。",
+    "first_checked_at": "2026-12-09T08:14:53+00:00",
+    "last_checked_at": "2026-12-09T08:14:53+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Efficient Inference of parallel partitioned hybrid-Vision Transformers"
+  },
+  "processed_at": "2026-12-09T08:14:53+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-fd3b9d762920",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

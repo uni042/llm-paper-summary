@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c7438a06564ca129-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1101/2024.12.09.627458",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1101/2024.12.09.627458",
+    "identity_tokens": [
+      "DOI:10.1101/2024.12.09.627458"
+    ],
+    "reason": "要旨を確認した結果、本論文は分割ベクトル量子化による教師あり表現学習scVQCで単一細胞の細胞種アノテーションを行うものであり、生物学応用でLLM推論と無関係であるためunrelatedとした。",
+    "first_checked_at": "2026-12-09T08:14:52+00:00",
+    "last_checked_at": "2026-12-09T08:14:52+00:00",
+    "linked_from": [],
+    "title": "Tissue-Specific Cell Type Annotation with Supervised Representation Learning using Split Vector Quantization and Its Comparisons with Single-cell Foundation Models"
+  },
+  "processed_at": "2026-12-09T08:14:52+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c7438a06564c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-32073499bfdbed4c-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2505.09361",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2505.09361",
+    "identity_tokens": [
+      "arXiv:2505.09361"
+    ],
+    "reason": "要旨を確認した結果、本論文はGNNのメッセージ伝播等全構成要素へ整数ビット幅を選ぶMixQ-GNN混合精度量子化であり、対象がGNN推論でLLMへの適用は転用可能性にとどまるためborderlineとした。",
+    "first_checked_at": "2026-12-09T08:14:48+00:00",
+    "last_checked_at": "2026-12-09T08:14:48+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Efficient Mixed Precision Quantization in Graph Neural Networks"
+  },
+  "processed_at": "2026-12-09T08:14:49+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-32073499bfdb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

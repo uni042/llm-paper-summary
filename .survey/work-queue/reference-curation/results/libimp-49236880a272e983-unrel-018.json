@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-49236880a272e983-unrel-018",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.63317/4r6d7kkqzhmh",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.63317/4r6d7kkqzhmh",
+    "identity_tokens": [
+      "DOI:10.63317/4r6d7kkqzhmh"
+    ],
+    "reason": "要旨を確認した結果、本論文はreducible holdout lossを系列損失へ拡張し言語モデル事前学習のステップ数を平均21.5%削減するデータ選択手法であり、学習効率化単独であるためunrelatedとした。",
+    "first_checked_at": "2026-12-09T08:14:50+00:00",
+    "last_checked_at": "2026-12-09T08:14:50+00:00",
+    "linked_from": [],
+    "title": "Sequence Reducible Holdout Loss for Language Model Pretraining"
+  },
+  "processed_at": "2026-12-09T08:14:50+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-49236880a272",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

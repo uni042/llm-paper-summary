@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ec7d3795783557dd-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2508.12361",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2508.12361",
+    "identity_tokens": [
+      "arXiv:2508.12361"
+    ],
+    "reason": "要旨を確認した結果、本論文は拡散モデルの推論時スケーリングでSMC粒子のFunnel Scheduleと適応温度によりNFE不変で品質を上げるものであり、推論時探索の機構はLLMへ転用し得るが対象が拡散モデルであるためborderlineとした。",
+    "first_checked_at": "2026-12-09T08:14:53+00:00",
+    "last_checked_at": "2026-12-09T08:14:53+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Navigating the Exploration-Exploitation Tradeoff in Inference-Time Scaling of Diffusion Models"
+  },
+  "processed_at": "2026-12-09T08:14:53+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ec7d37957835",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

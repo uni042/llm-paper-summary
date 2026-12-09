@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c7438a06564ca129-border-016",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.23919/ccc55666.2022.9901868",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.23919/ccc55666.2022.9901868",
+    "identity_tokens": [
+      "DOI:10.23919/ccc55666.2022.9901868"
+    ],
+    "reason": "要旨を確認した結果、本論文はメタネットワークで多タスク言語モデルの蒸留圧縮構造を自動生成するAutoDistillerであり、圧縮による推論軽量化との関連はあるが検証は分類タスクの微調整段階にとどまるためborderlineとした。",
+    "first_checked_at": "2026-12-09T08:14:52+00:00",
+    "last_checked_at": "2026-12-09T08:14:52+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "AutoDistiller: An Automatic Compression Method for Multi-task Language Models"
+  },
+  "processed_at": "2026-12-09T08:14:52+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c7438a06564c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

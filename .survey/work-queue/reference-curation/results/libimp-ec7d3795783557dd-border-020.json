@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ec7d3795783557dd-border-020",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2512.03019",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2512.03019",
+    "identity_tokens": [
+      "arXiv:2512.03019"
+    ],
+    "reason": "要旨を確認した結果、本論文はLLM-as-a-Judgeの推論時計算でn個の思考・評価サンプルをBradley-Terry-Davidson型に分布校正して集約する手法であり、推論時計算の配分に関わるが目的が評価精度でサービング効率ではないためborderlineとした。",
+    "first_checked_at": "2026-12-09T08:14:53+00:00",
+    "last_checked_at": "2026-12-09T08:14:53+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Distribution-Calibrated Inference time compute for Thinking LLM-as-a-Judge"
+  },
+  "processed_at": "2026-12-09T08:14:53+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ec7d37957835",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
