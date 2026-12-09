@@ -1,0 +1,760 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261209-c3freshD-r03",
+ "reference_main_sha": "a3aafda09da5c4fd092fa35de91649d2e67daff6",
+ "record_count": 50,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2603.06617",
+   "identity_tokens": [
+    "arXiv:2603.06617"
+   ],
+   "title": "Evo: Autoregressive-Diffusion Large Language Models with Evolving Balance",
+   "reason": "要旨冒頭『a duality latent trajectory model that bridges autoregressive and diffusion-based language generation』。自己回帰と拡散を統一する言語生成モデルのデコード方式であり、生成推論に触れるが主眼はモデリングの枠組みのためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2603.06617",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 287
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.20519",
+   "identity_tokens": [
+    "arXiv:2605.20519"
+   ],
+   "title": "Codec-Robust Attacks on Audio LLMs",
+   "reason": "要旨冒頭『Prior attacks on Audio Large Language Models demonstrated that carefully crafted waveform-domain perturbations』。音声LLMへのコーデック頑健な敵対攻撃の提案であり、攻撃手法が主目的のためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2605.20519",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 291
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.24392",
+   "identity_tokens": [
+    "arXiv:2607.24392"
+   ],
+   "title": "When LLM Defenses Backfire: Characterizing Safety, Performance, and Cost Trade-offs",
+   "reason": "要旨冒頭『Jailbreak defenses are essential for protecting large language models』。脱獄防御の性能・過剰拒否・推論コストのトレードオフを測る実証研究であり、評価のみで推論機構の提案はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2607.24392",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 295
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2610.13500",
+   "identity_tokens": [
+    "arXiv:2610.13500"
+   ],
+   "title": "Phonology-Aware Speaker Extraction Frontend for Audio LLMs",
+   "reason": "要旨冒頭『Target speaker extraction is a key frontend for enabling audio large language models』。音声LLMの前段となる話者抽出フロントエンドの効率化という音声応用であり、LLM推論への貢献は薄いためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2610.13500",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 299
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/DAC56929.2023.10247713",
+   "identity_tokens": [
+    "DOI:10.1109/DAC56929.2023.10247713"
+   ],
+   "title": "Condense: A Framework for Device and Frequency Adaptive Neural Network Models on the Edge",
+   "reason": "要旨冒頭『an important yet under-explored problem is the supporting of DNNs for diverse edge devices』。多様なエッジデバイスとDVFS変動へ単一モデルを即時再構成する枠組みであり、オンデバイス推論に関連するが汎用DNN対象のためborderlineとした。",
+   "source_url": "https://doi.org/10.1109/DAC56929.2023.10247713",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 303
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2508.09149",
+   "identity_tokens": [
+    "arXiv:2508.09149"
+   ],
+   "title": "Semantic-aware LLM orchestration for proactive resource management in predictive digital twin vehicular networks",
+   "reason": "要旨冒頭『current management systems are essentially fixed and reactive』。車両エッジ計算の資源管理にLLMを編成役として用いる応用枠組みであり、推論システムの貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2508.09149",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 307
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/BIBM66473.2025.11356369",
+   "identity_tokens": [
+    "DOI:10.1109/BIBM66473.2025.11356369"
+   ],
+   "title": "Efficient Partitioning Deep Learning Models for Medical Image Analysis on Iot Devices",
+   "reason": "要旨冒頭『more and more researchers are focusing on how to better deploy deep learning models on resource-constrained edge devices』。医用画像解析モデルのIoT分割実行という医療応用であり、応用主目的のためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/BIBM66473.2025.11356369",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 311
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2508.08875",
+   "identity_tokens": [
+    "arXiv:2508.08875"
+   ],
+   "title": "Oblivionis: A Lightweight Learning and Unlearning Framework for Federated Large Language Models",
+   "reason": "要旨冒頭『while federated LLM frameworks effectively enable collaborative training』。連合LLM学習におけるデータ忘却の枠組みであり、学習・ガバナンス側の研究のためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2508.08875",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 315
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/LRA.2025.3623040",
+   "identity_tokens": [
+    "DOI:10.1109/LRA.2025.3623040"
+   ],
+   "title": "Human-Inspired Compliance Manipulation for Multi-Stiffness Assembly via a Mamba-2-Enhanced Transformer Framework",
+   "reason": "要旨冒頭『In robotic assembly, environmental stiffness critically governs contact force responses』。ロボット組立の柔軟制御へのMamba-2拡張Transformer適用であり、ロボット応用のためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/LRA.2025.3623040",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 319
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1145/3721201.3721387",
+   "identity_tokens": [
+    "DOI:10.1145/3721201.3721387"
+   ],
+   "title": "Trigger-Finder: A Real-Time Freezing-of-Gait Trigger Detection System Using an Instruction-Tuned Multimodal Large Language Model",
+   "reason": "要旨冒頭『Freezing of Gait is a debilitating symptom of Parkinson disease』。すくみ足の引き金検出にマルチモーダルLLMを用いる医療応用であり、推論のオフロードは実装上の選択にすぎないためunrelatedとした。",
+   "source_url": "https://doi.org/10.1145/3721201.3721387",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 327
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ACCESS.2026.3696386",
+   "identity_tokens": [
+    "DOI:10.1109/ACCESS.2026.3696386"
+   ],
+   "title": "A Resilient Edge-Cloud Orchestration Framework for Sustaining Tactical Intelligence Continuity in LLM-Enabled V2X Systems",
+   "reason": "要旨冒頭『Integrating Multimodal Large Language Models into Vehicle-to-Everything systems』。V2X向けエッジ・クラウド編成の応用枠組みであり、車両応用が主目的のためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/ACCESS.2026.3696386",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 331
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/MLSP62443.2025.11204208",
+   "identity_tokens": [
+    "DOI:10.1109/MLSP62443.2025.11204208"
+   ],
+   "title": "MPRDiff: Mixed Precision Restorative Diffusion Model with Incoherence Processing",
+   "reason": "要旨冒頭『diffusion models have emerged as powerful tools for image restoration, generating diverse and high-quality samples』。画像復元拡散モデルの混合精度量子化による展開効率化であり、推論圧縮に関連するが対象は拡散モデルのためborderlineとした。",
+   "source_url": "https://doi.org/10.1109/MLSP62443.2025.11204208",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 335
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.21079/11681/35881",
+   "identity_tokens": [
+    "DOI:10.21079/11681/35881"
+   ],
+   "title": "Use of convolutional neural networks for semantic image segmentation across different computing systems",
+   "reason": "要旨冒頭『automate the interpretation of large and complex geospatial data』。UAS画像の意味セグメンテーションにおけるGPU並列化の事例報告であり、地理空間応用のためunrelatedとした。",
+   "source_url": "https://doi.org/10.21079/11681/35881",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 339
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2509.24425",
+   "identity_tokens": [
+    "arXiv:2509.24425"
+   ],
+   "title": "BiHDTrans: binary hyperdimensional transformer for efficient multivariate time series classification",
+   "reason": "要旨冒頭『The proliferation of Internet-of-Things devices has led to an unprecedented volume of multivariate time series data』。時系列分類向け二値ハイパーディメンショナルTransformerの提案であり、時系列応用のためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2509.24425",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 343
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2603.22280",
+   "identity_tokens": [
+    "arXiv:2603.22280"
+   ],
+   "title": "DualCoT-VLA: Visual-Linguistic Chain of Thought via Parallel Reasoning for Vision-Language-Action Models",
+   "reason": "要旨冒頭『Vision-Language-Action models map visual observations and language instructions directly to robotic actions』。視覚・言語CoTの並列推論で自己回帰デコードの遅延に対処するVLA手法であり、推論遅延対策を含むがロボットモデル手法のためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2603.22280",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 347
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/TKDE.2026.3668991",
+   "identity_tokens": [
+    "DOI:10.1109/TKDE.2026.3668991"
+   ],
+   "title": "Not All Data are What You Need: A Data-Efficient Training Method Using Heterogeneous Hardware",
+   "reason": "要旨冒頭『Training acceleration is crucial for the further development of deep learning』。代表事例選択によるデータ効率的学習の枠組みであり、学習側のためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/TKDE.2026.3668991",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 351
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2603.01783",
+   "identity_tokens": [
+    "arXiv:2603.01783"
+   ],
+   "title": "GAM-RAG: Gain-Adaptive Memory for Evolving Retrieval in Retrieval-Augmented Generation",
+   "reason": "要旨冒頭『many implementations rely on pre-built indices that remain static after construction』。反復する検索経験を蓄積してRAGの推論時検索遅延と計算を減らす枠組みであり、推論時検索の効率化に関連するが機構は検索メモリの更新のためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2603.01783",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 355
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1186/s13677-026-00939-w",
+   "identity_tokens": [
+    "DOI:10.1186/s13677-026-00939-w"
+   ],
+   "title": "Selective semantic state editing for private edge-cloud inference in SLMs",
+   "reason": "要旨冒頭『Edge-cloud collaborative inference in small language models offloads intermediate latent representations』。小型言語モデルのエッジ・クラウド協調推論における潜在状態のプライバシ編集機構であり、推論分割の境界に介入するが主題はプライバシ保護のためborderlineとした。",
+   "source_url": "https://doi.org/10.1186/s13677-026-00939-w",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 359
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2606.07317",
+   "identity_tokens": [
+    "arXiv:2606.07317"
+   ],
+   "title": "Gated Bidirectional Linear Attention for Generative Retrieval",
+   "reason": "要旨冒頭『In recommender systems, generative retrieval typically uses an encoder-decoder setup』。生成検索エンコーダの二次的注意を線形時間化する双方向線形注意層であり、注意機構の効率化だが対象は推薦検索のためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2606.07317",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 363
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.21437/INTERSPEECH.2020-1791",
+   "identity_tokens": [
+    "DOI:10.21437/INTERSPEECH.2020-1791"
+   ],
+   "title": "A Federated Approach in Training Acoustic Models",
+   "reason": "要旨冒頭『a novel platform for Acoustic Model training based on Federated Learning』。音響モデルの連合学習プラットフォームであり、学習側の研究のためunrelatedとした。",
+   "source_url": "https://doi.org/10.21437/INTERSPEECH.2020-1791",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 371
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2305.11203",
+   "identity_tokens": [
+    "arXiv:2305.11203"
+   ],
+   "title": "PDP: Parameter-free Differentiable Pruning is All You Need",
+   "reason": "要旨冒頭『DNN pruning is a popular way to reduce the size of a model, improve the inference latency』。視覚・言語タスク横断の微分可能枝刈りでモデルサイズと推論遅延を下げる手法であり、推論圧縮に関連するが学習時手法のためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2305.11203",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 375
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ICNP59255.2023.10355574",
+   "identity_tokens": [
+    "DOI:10.1109/ICNP59255.2023.10355574"
+   ],
+   "title": "Preemptive Switch Memory Usage to Accelerate Training Jobs with Shared In-Network Aggregation",
+   "reason": "要旨冒頭『In-Network Aggregation for distributed training』。ネットワーク内集約のスイッチメモリを先取りスケジュールする学習高速化であり、学習側のためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/ICNP59255.2023.10355574",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 379
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.14778/3704965.3704977",
+   "identity_tokens": [
+    "DOI:10.14778/3704965.3704977"
+   ],
+   "title": "Scaling your Hybrid CPU-GPU DBMS to Multiple GPUs",
+   "reason": "要旨冒頭『GPU-accelerated databases have been gaining popularity』。ハイブリッドCPU-GPUデータベースのマルチGPU化であり、データベースの研究で推論とは無関係のためunrelatedとした。",
+   "source_url": "https://doi.org/10.14778/3704965.3704977",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 383
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2411.03171",
+   "identity_tokens": [
+    "arXiv:2411.03171"
+   ],
+   "title": "Navigating Extremes: Dynamic Sparsity in Large Output Space",
+   "reason": "要旨冒頭『Dynamic Sparse Training has emerged as an alternative to post-training pruning』。大規模出力空間分類における動的疎学習の研究であり、学習側のためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2411.03171",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 387
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/2575-8411.2026.00009",
+   "identity_tokens": [
+    "DOI:10.1109/2575-8411.2026.00009"
+   ],
+   "title": "FractalGPU: Fair and Elastic GPU Sharing for General-Purpose Computing",
+   "reason": "要旨冒頭『Modern GPU clusters can exhibit underutilization under static allocation』。ドライバレベルの弾性仮想GPU共有で推論サービングを含む混在ワークロードの利用率を上げる枠組みであり、GPU共有基盤だが汎用計算向けのためborderlineとした。",
+   "source_url": "https://doi.org/10.1109/2575-8411.2026.00009",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 395
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ICDCS54860.2022.00039",
+   "identity_tokens": [
+    "DOI:10.1109/ICDCS54860.2022.00039"
+   ],
+   "title": "Performance Optimization of Machine Learning Inference under Latency and Server Power Constraints",
+   "reason": "要旨冒頭『Power capping is an important technique for high-density servers』。遅延とサーバ電力の制約下でモデルサイズを調整しML推論精度を最適化する制御枠組みであり、推論運用に関連するが汎用ML対象のためborderlineとした。",
+   "source_url": "https://doi.org/10.1109/ICDCS54860.2022.00039",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 399
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/JIOT.2026.3667346",
+   "identity_tokens": [
+    "DOI:10.1109/JIOT.2026.3667346"
+   ],
+   "title": "A Learned-PPR Decoding Scheme for Partial Packet Recovery in Network Coding",
+   "reason": "要旨冒頭『Network coding has proven to offer significant benefits in long-distance and broadcast transmissions』。ネットワーク符号化の部分パケット復号にニューラルネットを用いる通信方式であり、LLM推論とは無関係のためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/JIOT.2026.3667346",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 403
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/WCCCT69960.2026.11549630",
+   "identity_tokens": [
+    "DOI:10.1109/WCCCT69960.2026.11549630"
+   ],
+   "title": "Experimental Demonstration of Congestion Prediction in AI Data Center Networks with Multiple Training Jobs",
+   "reason": "要旨冒頭『a novel congestion prediction scheme for AI data center networks』。分散学習トラフィックの輻輳予測と輻輳制御最適化であり、学習ネットワーク側の研究のためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/WCCCT69960.2026.11549630",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 407
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1145/3801487.3801836",
+   "identity_tokens": [
+    "DOI:10.1145/3801487.3801836"
+   ],
+   "title": "SMX: A RISC-V ISA Extension for Scale-Adaptive Quantized Softmax",
+   "reason": "要旨冒頭『The softmax function is a fundamental component of modern neural network inference』。埋め込み向けRISC-VコアでのINT8ソフトマックスをISA拡張で高速化する研究であり、推論カーネルのハードウェア支援だが汎用NN対象のためborderlineとした。",
+   "source_url": "https://doi.org/10.1145/3801487.3801836",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 411
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.23919/DATE69613.2026.11539091",
+   "identity_tokens": [
+    "DOI:10.23919/DATE69613.2026.11539091"
+   ],
+   "title": "Communication-Aware Hybrid Parallelism Mapping for Low-Cost MCM-based DNN Accelerators",
+   "reason": "要旨冒頭『The growing scale of deep neural networks has surpassed the capacity of single-chip accelerators』。マルチチップモジュール型CNNアクセラレータの通信配慮型ハイブリッド並列マッピングであり、推論ハードウェアに関連するがCNN対象のためborderlineとした。",
+   "source_url": "https://doi.org/10.23919/DATE69613.2026.11539091",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 415
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2304.08594",
+   "identity_tokens": [
+    "arXiv:2304.08594"
+   ],
+   "title": "AdaMTL: Adaptive Input-dependent Inference for Efficient Multi-Task Learning",
+   "reason": "要旨冒頭『Multi-task learning represents an effective approach where multiple tasks share an encoder』。入力依存の適応的推論方策で共有エンコーダの不要計算を省く枠組みであり、動的推論に関連するが対象はAR向け視覚マルチタスクのためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2304.08594",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 419
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2605.07750",
+   "identity_tokens": [
+    "arXiv:2605.07750"
+   ],
+   "title": "Accelerating Precise End-to-End Simulation: Latency-Sensitive Many-core System Modeling",
+   "reason": "要旨冒頭『Modern large language model workloads put increasing demands on parallel compute capability』。LLMワークロードを想定した多コアアクセラレータの高速な性能モデリング手法であり、推論ハードウェア設計の評価手法にとどまるためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2605.07750",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 423
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.20254",
+   "identity_tokens": [
+    "arXiv:2606.20254"
+   ],
+   "title": "Quantization as a Malicious Task: Removing Quantization-Conditioned Backdoors via Task Arithmetic",
+   "reason": "要旨冒頭『recent studies have revealed a new security threat known as Quantization-Conditioned Backdoors』。量子化条件付きバックドアをタスク算術で除去する防御手法であり、量子化の応用だが主題はセキュリティ防御のためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2606.20254",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 427
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2608.00693",
+   "identity_tokens": [
+    "arXiv:2608.00693"
+   ],
+   "title": "AttnLink: Turning Attention into Schema Links for Text-to-SQL",
+   "reason": "要旨冒頭『Schema linking is a critical component of Text-to-SQL systems』。LLMの注意をスキーマリンクのスコアに転用し単一プリフィルで順位付けする手法であり、Text-to-SQL応用のタスク手法のためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2608.00693",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 431
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.02914",
+   "identity_tokens": [
+    "arXiv:2610.02914"
+   ],
+   "title": "Custom Forcing: Training-Free Subject Customization for Autoregressive Video Generation",
+   "reason": "要旨冒頭『Autoregressive video models can generate minute-long videos in real time』。自己回帰動画モデルの永続KVキャッシュに参照アンカーを保持する学習不要のカスタマイズ手法であり、KVキャッシュ活用だが対象は動画生成のためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2610.02914",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 435
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2610.15394",
+   "identity_tokens": [
+    "arXiv:2610.15394"
+   ],
+   "title": "WUSPruner: Second-Moment-Optimal Transforms for Structured Pruning",
+   "reason": "要旨冒頭『Structured pruning is typically formulated as identifying which model dimensions to remove』。二次モーメント最適な基底変換に基づくLLMの構造化枝刈り枠組みであり、LLM推論圧縮への直接の技術的貢献が具体的に確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2610.15394",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 439
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2611.04164",
+   "identity_tokens": [
+    "arXiv:2611.04164"
+   ],
+   "title": "What Remains in Sight? Autoregressive Video Decoding as Representation-Guided Context Rewriting",
+   "reason": "要旨冒頭『most inference pipelines still decide the visible past implicitly through recent windows, compressed caches, or external memory』。自己回帰動画デコードの可視文脈を表現誘導で書き換える学習不要手法であり、キャッシュ／文脈選択の観点で関連するが対象は動画生成のためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2611.04164",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 443
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2611.12956",
+   "identity_tokens": [
+    "arXiv:2611.12956"
+   ],
+   "title": "ADIndex: Layer-Adaptive Sparse Attention Indexing via Group-Level Distillation",
+   "reason": "要旨冒頭『DeepSeek Sparse Attention reduces the computational cost of attention through token-level selection』。長文脈推論で支配的となる疎注意インデクサの全接頭辞走査を層適応・グループ蒸留で削減する手法であり、LLM推論の注意機構への直接の貢献が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2611.12956",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 447
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1145/3572848.3577484",
+   "identity_tokens": [
+    "DOI:10.1145/3572848.3577484"
+   ],
+   "title": "Elastic Averaging for Efficient Pipelined DNN Training",
+   "reason": "要旨冒頭『pipeline parallelism-based frameworks partition the model across GPUs』。弾性平均化によるパイプライン並列学習の高速化であり、学習側のためunrelatedとした。",
+   "source_url": "https://doi.org/10.1145/3572848.3577484",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 451
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2205.12105",
+   "identity_tokens": [
+    "arXiv:2205.12105"
+   ],
+   "title": "HiVLP: Hierarchical Vision-Language Pre-Training for Fast Image-Text Retrieval",
+   "reason": "要旨冒頭『the emergence of vision-language pre-training has brought cross-modal retrieval to a new era』。画像・テキスト検索の階層的事前学習による高速化であり、検索応用が主目的のためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2205.12105",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 455
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2109.02018",
+   "identity_tokens": [
+    "arXiv:2109.02018"
+   ],
+   "title": "Tolerating Adversarial Attacks and Byzantine Faults in Distributed Machine Learning",
+   "reason": "要旨冒頭『Adversarial attacks attempt to disrupt the training, retraining and utilizing of artificial intelligence models』。敵対攻撃とビザンチン障害に耐える分散学習アルゴリズムであり、学習側のためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2109.02018",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 459
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/LCA.2025.3527458",
+   "identity_tokens": [
+    "DOI:10.1109/LCA.2025.3527458"
+   ],
+   "title": "Cooperative Memory Deduplication With Intel Data Streaming Accelerator",
+   "reason": "要旨冒頭『Memory deduplication plays a critical role in reducing memory consumption』。カーネルの同一ページ統合をDSAへオフロードするメモリ重複排除の研究であり、LLMは動機付けにすぎず推論機構ではないためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/LCA.2025.3527458",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 463
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1145/3676536.3676779",
+   "identity_tokens": [
+    "DOI:10.1145/3676536.3676779"
+   ],
+   "title": "EPipe: Pipeline Inference Framework with High-Quality Offline Parallelism Planning for Heterogeneous Edge Devices",
+   "reason": "要旨冒頭『Pipeline parallelism is essential for edge computing』。異種エッジデバイス向けにオフラインで並列計画を行うパイプライン推論枠組みであり、分散推論に関連するが汎用DNN対象のためborderlineとした。",
+   "source_url": "https://doi.org/10.1145/3676536.3676779",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 467
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.05148",
+   "identity_tokens": [
+    "arXiv:2510.05148"
+   ],
+   "title": "Every Step Counts: Decoding Trajectories as Authorship Fingerprints of dLLMs",
+   "reason": "要旨冒頭『Discrete Diffusion Large Language Models have recently emerged as a competitive paradigm』。拡散LLMのデコード軌跡を著者帰属の指紋として用いる分析であり、推論高速化ではなく帰属判定が目的のためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2510.05148",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 471
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2410.01813",
+   "identity_tokens": [
+    "arXiv:2410.01813"
+   ],
+   "title": "Privacy-Preserving SAM Quantization for Efficient Edge Intelligence in Healthcare",
+   "reason": "要旨冒頭『Segment Anything Model excels in intelligent image segmentation』。医療データのプライバシを保つSAMのデータ不要量子化であり、推論圧縮の手法だが対象は医療画像セグメンテーションのためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2410.01813",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 475
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/TPDS.2024.3431910",
+   "identity_tokens": [
+    "DOI:10.1109/TPDS.2024.3431910"
+   ],
+   "title": "DeepTM: Efficient Tensor Management in Heterogeneous Memory for DNN Training",
+   "reason": "要旨冒頭『training large-scale DNN models often encounters significant memory bottlenecks』。異種メモリ上での学習用テンソル管理であり、学習側のためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/TPDS.2024.3431910",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 479
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2205.06946",
+   "identity_tokens": [
+    "arXiv:2205.06946"
+   ],
+   "title": "Unified Distributed Environment",
+   "reason": "要旨冒頭『an environment virtualization toolkit for reinforcement learning research』。強化学習研究のための環境仮想化ツールキットであり、推論とは無関係のためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2205.06946",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 483
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/DAC63849.2025.11133246",
+   "identity_tokens": [
+    "DOI:10.1109/DAC63849.2025.11133246"
+   ],
+   "title": "BLOOM: Bit-Slice Framework for DNN Acceleration with Mixed-Precision",
+   "reason": "要旨冒頭『Model quantization offers a promising solution to bridge the gap between DNN size and hardware capacity』。ビットスライスによる混合精度量子化と対応アーキテクチャの提案であり、推論加速ハードウェアだが汎用DNN対象のためborderlineとした。",
+   "source_url": "https://doi.org/10.1109/DAC63849.2025.11133246",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 487
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2505.03946",
+   "identity_tokens": [
+    "arXiv:2505.03946"
+   ],
+   "title": "Decentralized Distributed Proximal Policy Optimization (DD-PPO) for High Performance Computing Scheduling on Multi-User Systems",
+   "reason": "要旨冒頭『Resource allocation in High Performance Computing environments presents a complex challenge』。HPCジョブスケジューリングへの分散PPO適用であり、計算基盤の運用研究で推論とは無関係のためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2505.03946",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 495
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ICETISI67983.2025.11405876",
+   "identity_tokens": [
+    "DOI:10.1109/ICETISI67983.2025.11405876"
+   ],
+   "title": "Grouped Query Attention for Dual-Output Generative Modeling: Narrative and Visual Prompt Generation in Educational Storytelling",
+   "reason": "要旨冒頭『the Grouped Query Attention StoryTeller, a GPT-3-based generative model designed to produce educational narratives』。教育用物語生成モデルの学習研究であり、GQAは効率の主張にとどまり応用主目的のためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/ICETISI67983.2025.11405876",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 499
+  }
+ ]
+}
