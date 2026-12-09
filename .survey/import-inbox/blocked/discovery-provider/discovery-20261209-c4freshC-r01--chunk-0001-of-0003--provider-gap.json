@@ -1,0 +1,49 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261209-c4freshC-r01::provider-gap",
+  "reference_main_sha": "5d48dce6ea6c2e2bbcee95b2b50eb663ad2d00df",
+  "record_count": 2,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/MILCOM64451.2025.11310356",
+      "identity_tokens": [
+        "DOI:10.1109/MILCOM64451.2025.11310356"
+      ],
+      "title": "Decentralized Model-Distributed Inference",
+      "reason": "要旨は「We introduce and study the problem of decentralized model distribution, where a deep neural network is partitioned into fixed blocks of layers, and the assignment of thes」と述べ、LLM/モデル推論の実行方式・分散配置・サービング効率へ直接寄与する具体的手法と評価を含むため、推論システムへの直接貢献としてacceptとする。",
+      "source_url": "https://doi.org/10.1109/MILCOM64451.2025.11310356",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:33:20+09:00",
+      "last_checked_at": "2026-12-09T23:33:20+09:00",
+      "linked_from": [],
+      "worklist_rank": 232
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2407.04991",
+      "identity_tokens": [
+        "arXiv:2407.04991"
+      ],
+      "title": "The Solution for the AIGC Inference Performance Optimization Competition",
+      "reason": "要旨は「In recent years, the rapid advancement of large-scale pre-trained language models based on transformer architectures has revolutionized natural language processing tasks.」と述べ、LLM/モデル推論の実行方式・分散配置・サービング効率へ直接寄与する具体的手法と評価を含むため、推論システムへの直接貢献としてacceptとする。",
+      "source_url": "https://arxiv.org/abs/2407.04991",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:33:20+09:00",
+      "last_checked_at": "2026-12-09T23:33:20+09:00",
+      "linked_from": [],
+      "worklist_rank": 240
+    }
+  ],
+  "parent_run_key": "muse-20261209-c4freshC-r01",
+  "chunk_index": 1,
+  "chunk_count": 3,
+  "source_record_count": 60,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261209-c4freshC-r01--chunk-0001-of-0003.json",
+  "provider_gap_ids": [
+    "DOI:10.1109/milcom64451.2025.11310356",
+    "arXiv:2407.04991"
+  ]
+}
