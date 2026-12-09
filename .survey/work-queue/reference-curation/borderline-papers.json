@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-09T00:51:40+00:00",
-  "record_count": 13616,
+  "updated_at": "2026-12-09T01:06:32+00:00",
+  "record_count": 13652,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -220388,6 +220388,546 @@
       ],
       "borderline_recheck_count": 0,
       "title": "QuantumGPT: Adaptive Gated Head Pruning for Efficient Decoder-Only Language Models"
+    },
+    "DOI:10.1109/tcsvt.2024.3439600": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tcsvt.2024.3439600",
+      "identity_tokens": [
+        "DOI:10.1109/tcsvt.2024.3439600"
+      ],
+      "reason": "要旨を確認した結果、本論文はFPGAによるVision Transformerアクセラレータであり、対象は画像モデルでLLM推論への特化度が低い汎用設計ため、LLM推論システムへの直接貢献としては弱くborderlineとした。",
+      "first_checked_at": "2026-12-09T01:06:25+00:00",
+      "last_checked_at": "2026-12-09T01:06:25+00:00",
+      "linked_from": [
+        "papers/inference/08-edge-on-device-llm-systems/2021-2103.02800-hardware-acceleration-of-fully-quantized-bert-for-efficient-natural-lang.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A 109-GOPs/W FPGA-Based Vision Transformer Accelerator With Weight-Loop Dataflow Featuring Data Reusing and Resource Saving"
+    },
+    "DOI:10.1145/3650200.3656598": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3650200.3656598",
+      "identity_tokens": [
+        "DOI:10.1145/3650200.3656598"
+      ],
+      "reason": "要旨を確認した結果、本論文はGPUデータセンタの深層学習訓練ジョブ用スケジューラの自動構成調整であり、対象フェーズは推論ではなく学習ため、LLM推論システムへの直接貢献としては弱くborderlineとした。",
+      "first_checked_at": "2026-12-09T01:06:26+00:00",
+      "last_checked_at": "2026-12-09T01:06:26+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2020-2008.12260-pollux-co-adaptive-cluster-scheduling-for-goodput-optimized-deep-learnin.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "AutoSched: An Adaptive Self-configured Framework for Scheduling Deep Learning Training Workloads"
+    },
+    "DOI:10.1109/cvpr52734.2025.02806": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/cvpr52734.2025.02806",
+      "identity_tokens": [
+        "DOI:10.1109/cvpr52734.2025.02806"
+      ],
+      "reason": "要旨を確認した結果、本論文はエッジ向けVision Transformerのモデル圧縮DeepCompress-ViTであり、対象は画像モデルでLLMではないため、LLM推論システムへの直接貢献としては弱くborderlineとした。",
+      "first_checked_at": "2026-12-09T01:06:26+00:00",
+      "last_checked_at": "2026-12-09T01:06:26+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2402.17764-the-era-of-1-bit-llms-all-large-language-models-are-in-1-58-bits.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "DeepCompress-ViT: Rethinking Model Compression to Enhance Efficiency of Vision Transformers at the Edge"
+    },
+    "arXiv:2112.02346": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2112.02346",
+      "identity_tokens": [
+        "arXiv:2112.02346"
+      ],
+      "reason": "要旨を確認した結果、本論文はFPGAネットリストのスパース化による汎用DNN推論の効率化であり、LLM推論への特化度が低いため、LLM推論システムへの直接貢献としては弱くborderlineとした。",
+      "first_checked_at": "2026-12-09T01:06:26+00:00",
+      "last_checked_at": "2026-12-09T01:06:26+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2016-1606.09274-compression-of-neural-machine-translation-models-via-pruning.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Logic Shrinkage: Learned FPGA Netlist Sparsity for Efficient Neural Network Inference"
+    },
+    "DOI:10.1109/icme66108.2026.11791714": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icme66108.2026.11791714",
+      "identity_tokens": [
+        "DOI:10.1109/icme66108.2026.11791714"
+      ],
+      "reason": "要旨を確認した結果、本論文はVision Transformers (ViTs) offer remarkable performance but face deployment challenges due to extreme activation distributions in という内容であり、推論との関連は要旨から読み取れるものの、主たる貢献は応用・品質改善・計測・学習側に寄っており、推論システムへの直接の技術的貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T01:06:26+00:00",
+      "last_checked_at": "2026-12-09T01:06:26+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2401.11243-lrp-qvit-mixed-precision-vision-transformer-quantization-via-layer-wise-.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LIMQ-ViT: Mixed-Precision Post-Training Quantization for Vision Transformer via Layer Importance-Guided Bit-width Allocation"
+    },
+    "DOI:10.1109/ijcnn69854.2026.11728937": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ijcnn69854.2026.11728937",
+      "identity_tokens": [
+        "DOI:10.1109/ijcnn69854.2026.11728937"
+      ],
+      "reason": "要旨を確認した結果、本論文はLarge language model (LLM) agents often degrade in long-horizon, multi-session, and multi-speaker interactions due to noise accumuという内容であり、推論との関連は要旨から読み取れるものの、主たる貢献は応用・品質改善・計測・学習側に寄っており、推論システムへの直接の技術的貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T01:06:26+00:00",
+      "last_checked_at": "2026-12-09T01:06:26+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "HIM: A Human-Inspired Memory Loop for LLM Agents via Encoding, Consolidation, and Retrieval"
+    },
+    "DOI:10.1109/infocom59046.2026.11571718": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/infocom59046.2026.11571718",
+      "identity_tokens": [
+        "DOI:10.1109/infocom59046.2026.11571718"
+      ],
+      "reason": "要旨を確認した結果、本論文はLarge Language Models (LLMs) that employ extended Chain-of-Thought (CoT) decoding incur substantial inference-time computation, raという内容であり、推論との関連は要旨から読み取れるものの、主たる貢献は応用・品質改善・計測・学習側に寄っており、推論システムへの直接の技術的貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T01:06:26+00:00",
+      "last_checked_at": "2026-12-09T01:06:26+00:00",
+      "linked_from": [
+        "papers/inference/05-speculative-decoding-moe/2025-2503.15921-spin-heterogeneous-speculative-model-serving.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Network-Compute Trade-offs in Resource Depletion Attacks on LLM Inference Services"
+    },
+    "arXiv:2112.08193": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2112.08193",
+      "identity_tokens": [
+        "arXiv:2112.08193"
+      ],
+      "reason": "要旨を確認した結果、本論文はAccelerating the neural network inference by FPGA has emerged as a popular option, since the reconfigurability and high performancという内容であり、推論との関連は要旨から読み取れるものの、主たる貢献は応用・品質改善・計測・学習側に寄っており、推論システムへの直接の技術的貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T01:06:26+00:00",
+      "last_checked_at": "2026-12-09T01:06:26+00:00",
+      "linked_from": [
+        "papers/inference/12-moe-parallelism-communication/2021-2101.03961-switch-transformers-scaling-to-trillion-parameter-models-with-simple-and.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "N3H-Core: Neuron-designed Neural Network Accelerator via FPGA-based Heterogeneous Computing Cores"
+    },
+    "arXiv:2609.24196": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.24196",
+      "identity_tokens": [
+        "arXiv:2609.24196"
+      ],
+      "reason": "要旨を確認した結果、本論文はLooped Language Models (LoopLMs) perform \"latent reasoning\" by recursively refining internal latent representations with shared weという内容であり、推論との関連は要旨から読み取れるものの、主たる貢献は応用・品質改善・計測・学習側に寄っており、推論システムへの直接の技術的貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T01:06:26+00:00",
+      "last_checked_at": "2026-12-09T01:06:26+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2025-2502.05171-scaling-up-test-time-compute-with-latent-reasoning-a-recurrent-depth-app.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LoopCD: Loop-wise Contrastive Decoding for Improving Reasoning in Looped Language Models"
+    },
+    "DOI:10.52202/085713-5513": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.52202/085713-5513",
+      "identity_tokens": [
+        "DOI:10.52202/085713-5513"
+      ],
+      "reason": "要旨を確認した結果、本論文はMulti-Model Contrastive Decoding (MCD) integrates pretrained LM with evil and truthful models for contrastive decoding to alleviatという内容であり、推論との関連は要旨から読み取れるものの、主たる貢献は応用・品質改善・計測・学習側に寄っており、推論システムへの直接の技術的貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T01:06:26+00:00",
+      "last_checked_at": "2026-12-09T01:06:26+00:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2023-2310.09044-kcts-knowledge-constrained-tree-search-decoding-with-token-level-halluci.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Alleviating Hallucinations in Large Language Models through Multi-Model Contrastive Decoding and Dynamic Hallucination Detection"
+    },
+    "DOI:10.1109/cluster.2019.8890989": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/cluster.2019.8890989",
+      "identity_tokens": [
+        "DOI:10.1109/cluster.2019.8890989"
+      ],
+      "reason": "要旨を確認した結果、本論文はThe use of deep learning (DL) on HPC resources has become common as scientists explore and exploit DL methods to solve domain probという内容であり、推論との関連は要旨から読み取れるものの、主たる貢献は応用・品質改善・計測・学習側に寄っており、推論システムへの直接の技術的貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T01:06:26+00:00",
+      "last_checked_at": "2026-12-09T01:06:26+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Quantifying the Impact of Memory Errors in Deep Learning"
+    },
+    "arXiv:2311.00428": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2311.00428",
+      "identity_tokens": [
+        "arXiv:2311.00428"
+      ],
+      "reason": "要旨を確認した結果、本論文はWhile multi-exit neural networks are regarded as a promising solution for making efficient inference via early exits, combating adという内容であり、推論との関連は要旨から読み取れるものの、主たる貢献は応用・品質改善・計測・学習側に寄っており、推論システムへの直接の技術的貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T01:06:26+00:00",
+      "last_checked_at": "2026-12-09T01:06:26+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2006.04152-bert-loses-patience-fast-and-robust-inference-with-early-exit.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "NEO-KD: Knowledge-Distillation-Based Adversarial Training for Robust Multi-Exit Neural Networks"
+    },
+    "arXiv:2503.19462": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2503.19462",
+      "identity_tokens": [
+        "arXiv:2503.19462"
+      ],
+      "reason": "要旨を確認した結果、本論文はDiffusion models have achieved remarkable progress in the field of video generation.という内容であり、推論との関連は要旨から読み取れるものの、主たる貢献は応用・品質改善・計測・学習側に寄っており、推論システムへの直接の技術的貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T01:06:27+00:00",
+      "last_checked_at": "2026-12-09T01:06:27+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2405.21060-transformers-are-ssms-generalized-models-and-efficient-algorithms-throug.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "AccVideo: Accelerating Video Diffusion Model with Synthetic Dataset"
+    },
+    "arXiv:2307.01684": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2307.01684",
+      "identity_tokens": [
+        "arXiv:2307.01684"
+      ],
+      "reason": "要旨を確認した結果、本論文はGraph Neural Networks (GNNs) have gained growing interest in miscellaneous applications owing to their outstanding ability in extrという内容であり、推論との関連は要旨から読み取れるものの、主たる貢献は応用・品質改善・計測・学習側に寄っており、推論システムへの直接の技術的貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T01:06:27+00:00",
+      "last_checked_at": "2026-12-09T01:06:27+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2020-2006.02464-serving-dnns-like-clockwork-performance-predictability-from-the-bottom-u.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Serving Graph Neural Networks With Distributed Fog Servers for Smart IoT Services"
+    },
+    "arXiv:2505.20045": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.20045",
+      "identity_tokens": [
+        "arXiv:2505.20045"
+      ],
+      "reason": "要旨を確認した結果、本論文はWhile large language models (LLMs) have become highly capable, they remain prone to factual inaccuracies, commonly referred to as という内容であり、推論との関連は要旨から読み取れるものの、主たる貢献は応用・品質改善・計測・学習側に寄っており、推論システムへの直接の技術的貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T01:06:27+00:00",
+      "last_checked_at": "2026-12-09T01:06:27+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Efficient Hallucination Detection for LLMs Using Uncertainty-Aware Attention Heads"
+    },
+    "arXiv:2410.05318": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2410.05318",
+      "identity_tokens": [
+        "arXiv:2410.05318"
+      ],
+      "reason": "要旨を確認した結果、本論文はDespite significant advancements in the general capability of large language models (LLMs), they continue to struggle with consistという内容であり、推論との関連は要旨から読み取れるものの、主たる貢献は応用・品質改善・計測・学習側に寄っており、推論システムへの直接の技術的貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T01:06:27+00:00",
+      "last_checked_at": "2026-12-09T01:06:27+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Improving LLM Reasoning through Scaling Inference Computation with Collaborative Verification"
+    },
+    "DOI:10.1145/3482898.3483363": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3482898.3483363",
+      "identity_tokens": [
+        "DOI:10.1145/3482898.3483363"
+      ],
+      "reason": "要旨を確認した結果、本論文はData center networks (DCNs) have widely deployed RDMA to support data-intensive applications such as machine learning.という内容であり、推論との関連は要旨から読み取れるものの、主たる貢献は応用・品質改善・計測・学習側に寄っており、推論システムへの直接の技術的貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T01:06:27+00:00",
+      "last_checked_at": "2026-12-09T01:06:27+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Accelerating Distributed Deep Learning using Multi-Path RDMA in Data Center Networks"
+    },
+    "arXiv:2505.18855": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.18855",
+      "identity_tokens": [
+        "arXiv:2505.18855"
+      ],
+      "reason": "要旨を確認した結果、本論文はThis work investigates the optimal allocation of inference compute across three key scaling factors in video vision language modelという内容であり、推論との関連は要旨から読み取れるものの、主たる貢献は応用・品質改善・計測・学習側に寄っており、推論システムへの直接の技術的貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T01:06:27+00:00",
+      "last_checked_at": "2026-12-09T01:06:27+00:00",
+      "linked_from": [
+        "papers/inference/05-speculative-decoding-moe/2022-2211.17192-speculative-decoding.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Inference Compute-Optimal Video Vision Language Models"
+    },
+    "arXiv:2507.03668": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2507.03668",
+      "identity_tokens": [
+        "arXiv:2507.03668"
+      ],
+      "reason": "要旨を確認した結果、本論文はUnderstanding when and how linguistic knowledge emerges during language model training remains a central challenge for interpretabという内容であり、推論との関連は要旨から読み取れるものの、主たる貢献は応用・品質改善・計測・学習側に寄っており、推論システムへの直接の技術的貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T01:06:27+00:00",
+      "last_checked_at": "2026-12-09T01:06:27+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1905.09418-analyzing-multi-head-self-attention-specialized-heads-do-the-heavy-lifti.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "TRACE: Training and Inference-Time Interpretability Analysis for Language Models"
+    },
+    "DOI:10.1109/tcsii.2025.3547340": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tcsii.2025.3547340",
+      "identity_tokens": [
+        "DOI:10.1109/tcsii.2025.3547340"
+      ],
+      "reason": "要旨を確認した結果、本論文はQuantization is an important technique for the acceleration of transformer-based neural networks.という内容であり、推論との関連は要旨から読み取れるものの、主たる貢献は応用・品質改善・計測・学習側に寄っており、推論システムへの直接の技術的貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T01:06:27+00:00",
+      "last_checked_at": "2026-12-09T01:06:27+00:00",
+      "linked_from": [
+        "papers/inference/16-weight-quantization-compression/2023-olive-accelerating-large-language-models-via-hardware-friendly-outlier-victim-pair-quantization.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "HEAT: Efficient Vision Transformer Accelerator With Hybrid-Precision Quantization"
+    },
+    "DOI:10.1126/sciadv.ado1058": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1126/sciadv.ado1058",
+      "identity_tokens": [
+        "DOI:10.1126/sciadv.ado1058"
+      ],
+      "reason": "要旨を確認した結果、本論文はThe brain is dynamic, associative, and efficient.という内容であり、推論との関連は要旨から読み取れるものの、主たる貢献は応用・品質改善・計測・学習側に寄っており、推論システムへの直接の技術的貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T01:06:27+00:00",
+      "last_checked_at": "2026-12-09T01:06:27+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Semantic memory–based dynamic neural network using memristive ternary CIM and CAM for 2D and 3D vision"
+    },
+    "DOI:10.1145/3649329.3656231": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3649329.3656231",
+      "identity_tokens": [
+        "DOI:10.1145/3649329.3656231"
+      ],
+      "reason": "要旨を確認した結果、本論文はExisting quantization approaches incur significant accuracy loss when compressing hybrid convolution and transformer models with lという内容であり、推論との関連は要旨から読み取れるものの、主たる貢献は応用・品質改善・計測・学習側に寄っており、推論システムへの直接の技術的貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T01:06:27+00:00",
+      "last_checked_at": "2026-12-09T01:06:27+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-a15e1294d14f-tprune.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "RL-PTQ: RL-based Mixed Precision Quantization for Hybrid Vision Transformers"
+    },
+    "arXiv:2305.12901": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2305.12901",
+      "identity_tokens": [
+        "arXiv:2305.12901"
+      ],
+      "reason": "要旨を確認した結果、本論文はVision transformers (ViTs) have achieved remarkable performance in various computer vision tasks.という内容であり、推論との関連は要旨から読み取れるものの、主たる貢献は応用・品質改善・計測・学習側に寄っており、推論システムへの直接の技術的貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T01:06:28+00:00",
+      "last_checked_at": "2026-12-09T01:06:28+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2101.01321-i-bert-integer-only-bert-quantization.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "TSPTQ-ViT: Two-Scaled Post-Training Quantization for Vision Transformer"
+    },
+    "arXiv:2406.12042": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2406.12042",
+      "identity_tokens": [
+        "arXiv:2406.12042"
+      ],
+      "reason": "要旨を確認した結果、本論文はText-to-image (T2I) diffusion models have demonstrated impressive image generation capabilities.という内容であり、推論との関連は要旨から読み取れるものの、主たる貢献は応用・品質改善・計測・学習側に寄っており、推論システムへの直接の技術的貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T01:06:28+00:00",
+      "last_checked_at": "2026-12-09T01:06:28+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2309.01729-softmax-bias-correction-for-quantized-generative-models.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Not All Prompts Are Made Equal: Prompt-based Pruning of Text-to-Image Diffusion Models"
+    },
+    "arXiv:2407.19807": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2407.19807",
+      "identity_tokens": [
+        "arXiv:2407.19807"
+      ],
+      "reason": "要旨を確認した結果、本論文はWe focus on the problem of fusing two or more heterogeneous large language models (LLMs) to leverage their complementary strengthsという内容であり、推論との関連は要旨から読み取れるものの、主たる貢献は応用・品質改善・計測・学習側に寄っており、推論システムへの直接の技術的貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T01:06:28+00:00",
+      "last_checked_at": "2026-12-09T01:06:28+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2305.05176-frugalgpt-how-to-use-large-language-models-while-reducing-cost-and-impro.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Cool-Fusion: Fuse Large Language Models without Training"
+    },
+    "arXiv:2210.09147": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2210.09147",
+      "identity_tokens": [
+        "arXiv:2210.09147"
+      ],
+      "reason": "要旨を確認した結果、本論文はIn this paper, we present PARTIME, a software library written in Python and based on PyTorch, designed specifically to speed up neという内容であり、推論との関連は要旨から読み取れるものの、主たる貢献は応用・品質改善・計測・学習側に寄っており、推論システムへの直接の技術的貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T01:06:28+00:00",
+      "last_checked_at": "2026-12-09T01:06:28+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "PARTIME: Scalable and Parallel Processing Over Time with Deep Neural Networks"
+    },
+    "arXiv:2407.13088": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2407.13088",
+      "identity_tokens": [
+        "arXiv:2407.13088"
+      ],
+      "reason": "要旨を確認した結果、本論文はDeep learning (DL) has demonstrated significant success across diverse fields, leading to the construction of dedicated GPU acceleという内容であり、推論との関連は要旨から読み取れるものの、主たる貢献は応用・品質改善・計測・学習側に寄っており、推論システムへの直接の技術的貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T01:06:28+00:00",
+      "last_checked_at": "2026-12-09T01:06:28+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2020-2008.12260-pollux-co-adaptive-cluster-scheduling-for-goodput-optimized-deep-learnin.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Scheduling Deep Learning Jobs in Multi-Tenant GPU Clusters via Wise Resource Sharing"
+    },
+    "arXiv:2507.08422": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2507.08422",
+      "identity_tokens": [
+        "arXiv:2507.08422"
+      ],
+      "reason": "要旨を確認した結果、本論文はDiffusion transformers (DiTs) offer excellent scalability for high-fidelity generation, but their computational overhead poses a gという内容であり、推論との関連は要旨から読み取れるものの、主たる貢献は応用・品質改善・計測・学習側に寄っており、推論システムへの直接の技術的貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T01:06:28+00:00",
+      "last_checked_at": "2026-12-09T01:06:28+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Training-free Mixed-Resolution Latent Upsampling for Spatially Accelerated Diffusion Transformers"
+    },
+    "arXiv:2510.11962": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.11962",
+      "identity_tokens": [
+        "arXiv:2510.11962"
+      ],
+      "reason": "要旨を確認した結果、本論文はDiffusion models are renowned for their generative capabilities, yet their pretraining processes exhibit distinct phases of learniという内容であり、推論との関連は要旨から読み取れるものの、主たる貢献は応用・品質改善・計測・学習側に寄っており、推論システムへの直接の技術的貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T01:06:28+00:00",
+      "last_checked_at": "2026-12-09T01:06:28+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2301.00774-sparsegpt-massive-language-models-can-be-accurately-pruned-in-one-shot.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MosaicDiff: Training-free Structural Pruning for Diffusion Model Acceleration Reflecting Pretraining Dynamics"
+    },
+    "DOI:10.1109/iccece69169.2026.11399818": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iccece69169.2026.11399818",
+      "identity_tokens": [
+        "DOI:10.1109/iccece69169.2026.11399818"
+      ],
+      "reason": "要旨を確認した結果、本論文はIn Retrieval-Augmented Generation (RAG), large language models (LLMs) typically utilize the top-k contexts returned by a retrieverという内容であり、推論との関連は要旨から読み取れるものの、主たる貢献は応用・品質改善・計測・学習側に寄っており、推論システムへの直接の技術的貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T01:06:28+00:00",
+      "last_checked_at": "2026-12-09T01:06:28+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "DARF-RAG:A Retrieval-Augmented Generation Document Filtering Algorithm Based on Deep Attention of Language Models"
+    },
+    "DOI:10.1109/iccsdfai70505.2026.11648054": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iccsdfai70505.2026.11648054",
+      "identity_tokens": [
+        "DOI:10.1109/iccsdfai70505.2026.11648054"
+      ],
+      "reason": "要旨を確認した結果、本論文はLLM-based agents are now used for tasks that run across many steps — planning, tool use, and decision-making over long horizons.という内容であり、推論との関連は要旨から読み取れるものの、主たる貢献は応用・品質改善・計測・学習側に寄っており、推論システムへの直接の技術的貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T01:06:28+00:00",
+      "last_checked_at": "2026-12-09T01:06:28+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Self-Reflective LLM Agents with Quality-Aware Episodic Memory for Multi-Step Task Completion"
+    },
+    "DOI:10.1145/3628446": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3628446",
+      "identity_tokens": [
+        "DOI:10.1145/3628446"
+      ],
+      "reason": "要旨を確認した結果、本論文はNeural networks (NNs) have become one of the most important tools for artificial intelligence.という内容であり、推論との関連は要旨から読み取れるものの、主たる貢献は応用・品質改善・計測・学習側に寄っており、推論システムへの直接の技術的貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T01:06:29+00:00",
+      "last_checked_at": "2026-12-09T01:06:29+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-0ed2662d9eee-iron-private-inference-on-transformers.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Towards Practical Secure Neural Network Inference: The Journey So Far and the Road Ahead"
+    },
+    "DOI:10.1109/tpds.2021.3136245": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tpds.2021.3136245",
+      "identity_tokens": [
+        "DOI:10.1109/tpds.2021.3136245"
+      ],
+      "reason": "要旨を確認した結果、本論文はModern GPU clusters are designed to support distributed Deep Learning jobs from multiple tenants concurrently.という内容であり、推論との関連は要旨から読み取れるものの、主たる貢献は応用・品質改善・計測・学習側に寄っており、推論システムへの直接の技術的貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T01:06:30+00:00",
+      "last_checked_at": "2026-12-09T01:06:30+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2020-2008.12260-pollux-co-adaptive-cluster-scheduling-for-goodput-optimized-deep-learnin.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "ASTRAEA: A Fair Deep Learning Scheduler for Multi-tenant GPU Clusters"
+    },
+    "arXiv:2406.11497": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2406.11497",
+      "identity_tokens": [
+        "arXiv:2406.11497"
+      ],
+      "reason": "要旨を確認した結果、本論文はRetrieval-Augmented Generation (RAG) can alleviate hallucinations of Large Language Models (LLMs) by referencing external documentという内容であり、推論との関連は要旨から読み取れるものの、主たる貢献は応用・品質改善・計測・学習側に寄っており、推論システムへの直接の技術的貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T01:06:30+00:00",
+      "last_checked_at": "2026-12-09T01:06:30+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1905.09418-analyzing-multi-head-self-attention-specialized-heads-do-the-heavy-lifti.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "CrAM: Credibility-Aware Attention Modification in LLMs for Combating Misinformation in RAG"
+    },
+    "DOI:10.1109/pmbs56514.2022.00007": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/pmbs56514.2022.00007",
+      "identity_tokens": [
+        "DOI:10.1109/pmbs56514.2022.00007"
+      ],
+      "reason": "要旨を確認した結果、本論文はScientific applications are increasingly adopting Artificial Intelligence (AI) techniques to advance science.という内容であり、推論との関連は要旨から読み取れるものの、主たる貢献は応用・品質改善・計測・学習側に寄っており、推論システムへの直接の技術的貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T01:06:30+00:00",
+      "last_checked_at": "2026-12-09T01:06:30+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2104.04473-efficient-large-scale-language-model-training-on-gpu-clusters-using-mega.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Comprehensive Evaluation of Novel AI Accelerators for Deep Learning Workloads"
+    },
+    "DOI:10.52202/068431-1301": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.52202/068431-1301",
+      "identity_tokens": [
+        "DOI:10.52202/068431-1301"
+      ],
+      "reason": "要旨を確認した結果、本論文はJump Self-attention (JAT) defines higher-order self-attention using spectral convolution on dot-product feature map, interchangeabという内容であり、推論との関連は要旨から読み取れるものの、主たる貢献は応用・品質改善・計測・学習側に寄っており、推論システムへの直接の技術的貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T01:06:31+00:00",
+      "last_checked_at": "2026-12-09T01:06:31+00:00",
+      "linked_from": [
+        "papers/inference/12-moe-parallelism-communication/2021-2101.03961-switch-transformers-scaling-to-trillion-parameter-models-with-simple-and.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Jump Self-attention: Capturing High-order Statistics in Transformers"
     }
   }
 }

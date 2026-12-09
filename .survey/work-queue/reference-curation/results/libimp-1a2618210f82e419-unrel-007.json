@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1a2618210f82e419-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2407.02747",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2407.02747",
+    "identity_tokens": [
+      "arXiv:2407.02747"
+    ],
+    "reason": "要旨を確認した結果、本論文はIn this paper, we explore the properties of loss curvature with respect to input data in deep neural networks.という内容であり、一次要旨の範囲ではLLM推論システムへの直接の技術的貢献が確認できず、学習・応用・能力評価等が中心であるためunrelatedとした。",
+    "first_checked_at": "2026-12-09T01:06:26+00:00",
+    "last_checked_at": "2026-12-09T01:06:26+00:00",
+    "linked_from": [
+      "papers/inference/09-kernel-runtime-compilation/2024-d5ec11366816-pytorch-2-faster-machine-learning-through-dynamic-python-bytecode-transf.md"
+    ],
+    "title": "Curvature Clues: Decoding Deep Learning Privacy with Input Loss Curvature"
+  },
+  "processed_at": "2026-12-09T01:06:26+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1a2618210f82",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

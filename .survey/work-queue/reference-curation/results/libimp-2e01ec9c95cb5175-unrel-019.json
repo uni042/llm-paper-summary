@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2e01ec9c95cb5175-unrel-019",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2506.01339",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2506.01339",
+    "identity_tokens": [
+      "arXiv:2506.01339"
+    ],
+    "reason": "要旨を確認した結果、本論文はMachine unlearning offers a promising solution to privacy and safety concerns in large language models (LLMs) by selectively removという内容であり、一次要旨の範囲ではLLM推論システムへの直接の技術的貢献が確認できず、学習・応用・能力評価等が中心であるためunrelatedとした。",
+    "first_checked_at": "2026-12-09T01:06:27+00:00",
+    "last_checked_at": "2026-12-09T01:06:27+00:00",
+    "linked_from": [
+      "papers/inference/07-kv-cache-optimization-compression/2024-2405.04434-deepseek-v2-mla.md"
+    ],
+    "title": "Invariance Makes LLM Unlearning Resilient Even to Unanticipated Downstream Fine-Tuning"
+  },
+  "processed_at": "2026-12-09T01:06:27+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2e01ec9c95cb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

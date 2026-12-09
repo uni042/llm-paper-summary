@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4943db6cbb3234cf-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/dac18072.2020.9218538",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/dac18072.2020.9218538",
+    "identity_tokens": [
+      "DOI:10.1109/dac18072.2020.9218538"
+    ],
+    "reason": "要旨を確認した結果、本論文はWe propose FlexReduce, an efficient and flexible all-reduce algorithm for distributed deep learning under irregular network hierarという内容であり、一次要旨の範囲ではLLM推論システムへの直接の技術的貢献が確認できず、学習・応用・能力評価等が中心であるためunrelatedとした。",
+    "first_checked_at": "2026-12-09T01:06:28+00:00",
+    "last_checked_at": "2026-12-09T01:06:28+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+    ],
+    "title": "FlexReduce: Flexible All-reduce for Distributed Deep Learning on Asymmetric Network Topology"
+  },
+  "processed_at": "2026-12-09T01:06:28+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4943db6cbb32",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

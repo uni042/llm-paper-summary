@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2d471dd57d495c5a-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2503.19462",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2503.19462",
+    "identity_tokens": [
+      "arXiv:2503.19462"
+    ],
+    "reason": "要旨を確認した結果、本論文はDiffusion models have achieved remarkable progress in the field of video generation.という内容であり、推論との関連は要旨から読み取れるものの、主たる貢献は応用・品質改善・計測・学習側に寄っており、推論システムへの直接の技術的貢献は薄いためborderlineとした。",
+    "first_checked_at": "2026-12-09T01:06:27+00:00",
+    "last_checked_at": "2026-12-09T01:06:27+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2405.21060-transformers-are-ssms-generalized-models-and-efficient-algorithms-throug.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "AccVideo: Accelerating Video Diffusion Model with Synthetic Dataset"
+  },
+  "processed_at": "2026-12-09T01:06:27+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2d471dd57d49",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
