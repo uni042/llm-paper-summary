@@ -35,10 +35,15 @@
   "selection_reason": "要旨を確認した結果、本論文は分離型LLM推論でプリフィル・デコード間のKV転送がボトルネックになる問題に対し、KVキャッシュ圧縮を準同型に実行して重い逆量子化を排除するHACKを提案し、長プロンプトでの転送量と計算時間を同時に削減しており、分離型推論のKVキャッシュ圧縮へ直接貢献するためacceptとした。",
   "semantic_scholar_id": "c481430eab1a7c8c59433283ae6223708a9d69de",
   "source_url": "https://arxiv.org/abs/2502.03589",
-  "status": "ready",
+  "status": "superseded",
   "title": "HACK: Homomorphic Acceleration via Compression of the Key-Value Cache for Disaggregated LLM Inference",
   "type": "research",
   "venue": "Conference on Applications, Technologies, Architectures, and Protocols for Computer Communication",
   "workflow_version": 10,
-  "year": 2025
+  "year": 2025,
+  "superseded_at": "2026-12-09T17:57:58+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/10-kv-cache-offload-recomputation/2025-2502.03589-hack-homomorphic-acceleration-via-compression-of-the-key-value-cache-for.md",
+  "represented_canonical_id": "arXiv:2502.03589",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

@@ -24,7 +24,7 @@
 - [10-kv-cache-offload-recomputation](../10-kv-cache-offload-recomputation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（136本）
+## 自動生成の論文一覧（140本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/14-agentic-inference-serving-runtime/)
 
@@ -343,6 +343,10 @@
   実装：[✓](https://github.com/josefchen/ready-cohorts) ・ リポジトリ内被引用：0  
   LLMエージェントの制御遷移をGPUでまとめる前提として、期限内に集まる仕事量の上限を厳密パッキングで測り、判断をホストへ戻さないデバイス常駐の効果を実測で切り分けた研究。
 
+- **2026-08 · [MERA: Model Evolution and Routing with Skill Adaptation for Agentic Systems at Scale](2026-2608.10333-mera-model-evolution-and-routing-with-skill-adaptation-for-agentic-syste.md)**  
+  実装：[✓](https://github.com/yh-yao/MERA-Evolve) ・ リポジトリ内被引用：0  
+  失敗したエージェント呼出しの実行検証トレースからSkillBook・LoRA・ルーターを順番に更新し、小型モデル自体の能力を引き上げて配備コストを約4割削減する適応基盤MERA。
+
 - **2026-08 · [AsymSpec: Context-Asymmetric Speculative Decoding for Agentic LLMs](2026-2608.26004-asymspec-context-asymmetric-speculative-decoding-for-agentic-llms.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   軽量ドラフターだけが完全文脈を読み、完全/圧縮文脈のロジット差δと文脈発散連動の受理ゲートで、圧縮文脈しか見ない大規模検証器の精度を回復する非対称推測復号。
@@ -366,6 +370,10 @@
 - **2026-07 · [ORACLE: Agentic AI Orchestrator Routing via Adaptive Verifier Calibration Feedback](2026-2607.22465-oracle-agentic-ai-orchestrator-routing-via-adaptive-verifier-calibration.md)**  
   実装：[✓](https://github.com/ORACLE-org/ORACLE) ・ リポジトリ内被引用：0  
   課題種別に合った検証器の割当て、検証を経路から外す遅延フィードバック、ピークKV予約による受付と振替を組み合わせ、異種混在の流れで精度を最大7ポイント上げ、同時実行のスループットを最大1.8倍にした。
+
+- **2026-07 · [No Time Like the Present: Agentic Test-Time Training for LLM Agents](2026-2607.03441-no-time-like-the-present-agentic-test-time-training-for-llm-agents.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  同一エピソード内の継続LoRA更新で反復n-gramトークンの損失重みを下げて自己強化ドリフトを防ぎ、vLLM非同期LoRA切替でALFWorldやSWE-benchを改善するaTTT。
 
 - **2026-07 · [Keeping the Cache Warm Pays: Keepalive Economics for Agentic Workloads](2026-2607.19214-keeping-the-cache-warm-pays-keepalive-economics-for-agentic-workloads.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -402,6 +410,10 @@
 - **2026-06 · [Libra: Efficient Resource Management for Agentic RL Post-Training](2026-2606.03077-libra-efficient-resource-management-for-agentic-rl-post-training.md)**  
   実装：[✓](https://github.com/NetX-lab/Libra) ・ リポジトリ内被引用：0  
   Libraは、ツール呼び出しを伴う大規模言語モデル（LLM）の強化学習後学習において、軌跡生成（Rollout）と勾配更新（学習）の双方を対象とする資源管理システムである。原著の最大改善はパイプライン処理能力4.2倍、報酬収束までの実時間2.7倍であり、初版の3.0倍・2.5倍と混同してはならない。
+
+- **2026-06 · [Learning to Route LLMs from Implicit Cost-Performance Preferences via Meta-Learning](2026-2606.06178-learning-to-route-llms-from-implicit-cost-performance-preferences-via-me.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  少数の応答ペア比較からメタ学習済みエンコーダが利用者の暗黙なコスト・品質嗜好zを推論し、Gated Residual変調方策で再学習なしに最適LLMへ振り分けるMetaRouter。
 
 - **2026-05 · [Share More, Search Less: Collaborative Parallel Thinking for Efficient Test-Time Scaling](2026-2605.27030-share-more-search-less-collaborative-parallel-thinking-for-efficient-tes.md)**  
   実装：[✓](https://github.com/WangXinglin/CPT) ・ リポジトリ内被引用：0  
@@ -454,6 +466,10 @@
 - **2026-03 · [The Y-Combinator for LLMs: Solving Long-Context Rot with λ-Calculus](2026-2603.20105-the-y-combinator-for-llms-solving-long-context-rot-with-calculus.md)**  
   実装：[✓](https://github.com/lambda-calculus-LLM/lambda-RLM) ・ リポジトリ内被引用：0  
   従来RLMのモデル生成自由REPL制御を、λ計算（不動点Yコンビネータ）と事前検証済み記号コンビネータ群による決定的実行基盤へ置換したλ-RLMを提案し、停止性・コスト上限の理論保証に加え9モデル×4長文課題でRLM比勝率81%・平均精度+19.4pp・4.0倍高速化を実証した。
+
+- **2026-03 · [KAIJU: An Executive Kernel for Intent-Gated Execution of LLM Agents](2026-2604.02375-kaiju-an-executive-kernel-for-intent-gated-execution-of-llm-agents.md)**  
+  実装：[✓](https://github.com/compdeep/kaiju) ・ リポジトリ内被引用：0  
+  LLM推論層から依存解決・並列ツール起動・4変数認可ゲートを切り離す実行カーネルKAIJUにより、エージェントの二乗コンテキスト膨張と対話ループ依存の安全脆弱性を解消する。
 
 - **2026-03 · [From Inference Routing to Agent Orchestration: Declarative Policy Compilation with Cross-Layer Verification](2026-2603.27299-from-inference-routing-to-agent-orchestration-declarative-policy-compila.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（188本）
+## 自動生成の論文一覧（191本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -326,6 +326,10 @@
   実装：[✓](https://github.com/dondavan/fast-transformer-on-acl) ・ リポジトリ内被引用：0  
   ARM Compute LibraryへNEON/OpenCL製Transformerカーネル群を追加してTVM比平均2.2〜2.3倍高速化し、さらに組込みSoCの共有メモリ上でメモリ律速層をCPU・計算律速層をGPUへコピーレスで割り振る層切替推論により最大15.72%遅延を削減した研究。
 
+- **2026-05 · [VitaLLM: A Versatile and Tiny Accelerator for Mixed-Precision LLM Inference on Edge Devices](2026-2605.00320-vitallm-a-versatile-and-tiny-accelerator-for-mixed-precision-llm-inferen.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  3値×INTとINT8注意を共有Booth演算器とヘッド単位パイプライン、比較器レス疎注意LOPで統合し、0.214 mm²・59 mWで3B BitNetを72.46 tok/sで動かすエッジアクセラレータ。
+
 - **2026-05 · [Keyword Matters: Unveiling the Energy Sensitivity of On-Device LLM Prompting](2026-2607.22568-keyword-matters-unveiling-the-energy-sensitivity-of-on-device-llm-prompt.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   従来の推論効率化は量子化、剪定、推論カーネル、KVキャッシュ管理などモデル・実装側の変更が中心だった。論文で強調される18.5%、62.6%等は後者の相対値であり、別モデルや別端末の絶対エネルギーをそのまま比較した値ではない。
@@ -366,6 +370,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   SHIELDはBF16活性値を符号・指数・仮数と寿命で分け、短命な仮数のeDRAM更新を止め、長寿命KVは周期を延ばして保持エネルギーを減らす方式。
 
+- **2026-04 · [Progressive Semantic Communication for Efficient Edge-Cloud Vision-Language Models](2026-2604.26508-progressive-semantic-communication-for-efficient-edge-cloud-vision-langu.md)**  
+  実装：[✓](https://github.com/open-ep/ProSemComVLM) ・ リポジトリ内被引用：0  
+  既存VLMを凍結したまま視覚潜在表現を粗→密の漸進チャンクへ符号化して品質推定付きで段階送信し、1 Mbps帯域下のエッジ・クラウド推論遅延とNPU電力を大幅に削減する実機実証研究。
+
 - **2026-04 · [MUXQ: Mixed-to-Uniform Precision MatriX Quantization via Low-Rank Outlier Decomposition](2026-2604.04701-muxq-mixed-to-uniform-precision-matrix-quantization-via-low-rank-outlier.md)**  
   実装：[✓](https://github.com/GillchLee/MUXQ) ・ リポジトリ内被引用：0  
   活性値の外れ値チャネルを本体と低ランク補助行列へ分解して大きさを分散させ、混合精度を使わない一様な整数量子化で半精度に近い困惑度を保つ量子化手法。GPT-2の3規模で素朴な量子化を一貫して上回ることを示した研究。
@@ -373,6 +381,10 @@
 - **2026-04 · [Modality-Aware Zero-Shot Pruning and Sparse Attention for Efficient Multimodal Edge Inference](2026-2604.08971-modality-aware-zero-shot-pruning-and-sparse-attention-for-efficient-mult.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   モダリティ欠損マスクに応じてアテンションヘッド・FFN・Sparse-MoE内部チャネルを微調整なしでゼロショット枝刈りするSentryGateとスパースGQAのSentryAttendを統合し、エッジ実機でメモリ28.2%減・遅延最大1.63倍短縮・枝刈り精度12.7%改善を達成したSentryFuse。
+
+- **2026-04 · [MATCHA: Efficient Deployment of Deep Neural Networks on Multi-Accelerator Heterogeneous Edge SoCs](2026-2604.09124-matcha-efficient-deployment-of-deep-neural-networks-on-multi-accelerator.md)**  
+  実装：[✓](https://github.com/eml-eda/match) ・ リポジトリ内被引用：0  
+  OS非搭載の異種アクセラレータ混載エッジSoC向けに、タイル単位パターン照合・制約計画スケジューリング・非同期メールボックス協調実行を統合生成しMATCH比最大35%高速化するMATCHA。
 
 - **2026-04 · [Hardware-Efficient Softmax and Layer Normalization with Guaranteed Normalization for Edge Devices](2026-2604.23647-hardware-efficient-softmax-and-layer-normalization-with-guaranteed-norma.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -528,6 +540,10 @@
   実装：✓ ・ リポジトリ内被引用：1  
   LOIPは、端末ごとのメモリ容量・演算性能が異なる複数のNVIDIA Jetsonを連携させ、モデルのパラメータを量子化・枝刈りせずに推論するための実行基盤である。
 
+- **2025-12 · [Collaborative Edge-to-Server Inference for Vision-Language Models](2025-2512.16349-collaborative-edge-to-server-inference-for-vision-language-models.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  縮小画像でVLM初期推論した際に出力最小エントロピーが高い場合だけ注意マップ由来の局所領域クロップを端末へ追加要求し、二段階のエントロピー比較（δ=0.1）で誤劣化も防ぐエッジ・サーバ協調VLM推論基盤を提案した。
+
 - **2025-12 · [ActionFlow: A Pipelined Action Acceleration for Vision Language Models on Edge](2025-2512.20276-actionflow-a-pipelined-action-acceleration-for-vision-language-models-on.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   連続制御の現在フレームのプリフィルと過去フレームのデコードを1バッチへ詰めるリクエスト間パイプライン化で、再学習なしにエッジ上の視覚言語行動モデルを2.55倍高速化する推論基盤。
@@ -567,10 +583,6 @@
 - **2025-12 · [Efficient Vision-Language Reasoning via Adaptive Token Pruning](2025-2512.12701-efficient-vision-language-reasoning-via-adaptive-token-pruning.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   ViTとLLMの境界でCLS自己注意による物体顕著度とCLIPテキスト・パッチ間類似度を重みαで統合し、再学習もモデル内部改変もなしに重要視覚トークン上位K個だけを通す適応型トークン枝刈りATPの設計と予備評価を示した。
-
-- **2025-12 · [Collaborative Edge-to-Server Inference for Vision-Language Models](2025-2512.16349-collaborative-edge-to-server-inference-for-vision-language-models.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  縮小画像でVLM初期推論した際に出力最小エントロピーが高い場合だけ注意マップ由来の局所領域クロップを端末へ追加要求し、二段階のエントロピー比較（δ=0.1）で誤劣化も防ぐエッジ・サーバ協調VLM推論基盤を提案した。
 
 - **2025-12 · [AutoNeural: Co-Designing Vision-Language Models for NPU Inference](2025-2512.02924-autoneural-co-designing-vision-language-models-for-npu-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

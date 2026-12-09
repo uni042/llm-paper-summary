@@ -23,7 +23,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - [06-moe-quantization-compression](../06-moe-quantization-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（427本）
+## 自動生成の論文一覧（428本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/09-kernel-runtime-compilation/)
 
@@ -1364,6 +1364,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：✓ ・ リポジトリ内被引用：0  
   FFNの複数ヘッド化を、比率を保つ並列サブネットワークとSRAM上でオンライン計算する融合カーネルで実用化し、SwiGLUよりメモリを3から5倍削減し推論を最大1.08倍速くしながら品質も改善した研究。
 
+- **2025-11 · [Tell Model Where to Look: Mitigating Hallucinations in MLLMs by Vision-Guided Attention](2025-2511.20032-tell-model-where-to-look-mitigating-hallucinations-in-mllms-by-vision-gu.md)**  
+  実装：[✓](https://github.com/beta-nlp/VGA) ・ リポジトリ内被引用：0  
+  視覚トークンの語彙ロジットから抽出した空間グラウンディングを加法分離でFlashAttention互換のまま自己注意出力へ足し込み、単一パス・微小遅延でMLLMの幻覚を抑えるVGA。
+
 - **2025-11 · [Kunlun Anomaly Troubleshooter: Enabling Kernel-Level Anomaly Detection and Causal Reasoning for Large Model Distributed Inference](2025-2511.05978-kunlun-anomaly-troubleshooter-enabling-kernel-level-anomaly-detection-an.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   大規模モデルの分散推論では、複数のGPUワーカーがモデル並列化の演算、集合通信、メモリ操作、要求処理を協調して実行する。本論文のKunlun Anomaly Troubleshooter（KAT）は、検出と説明を分離する。Outpostの異常イベント検出では適合率88.4%、再現率93.6%、F1値90.1%、偽陽性率0.27%を報告する。
@@ -1645,7 +1649,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 ### 4年前（2023-01〜2023-12）
 
 - **2023-07 · [FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning](2023-2307.08691-flashattention-2.md)**  
-  実装：[✓](https://github.com/Dao-AILab/flash-attention) ・ リポジトリ内被引用：733  
+  実装：[✓](https://github.com/Dao-AILab/flash-attention) ・ リポジトリ内被引用：734  
   初代FlashAttentionのオンライン・ソフトマックスとタイル分割を保ちつつ、行列積以外の演算とブロック・ワープ間の仕事分割を再設計し、A100で理論演算性能の最大73%と初代比約2倍の高速化を達成する。
 
 - **2023-10 · [Deja Vu: Contextual Sparsity for Efficient LLMs at Inference Time](2023-2310.17157-deja-vu-contextual-sparsity-for-efficient-llms-at-inference-time.md)**  

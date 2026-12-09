@@ -25,7 +25,7 @@
 - [08-edge-on-device-llm-systems](../08-edge-on-device-llm-systems/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（425本）
+## 自動生成の論文一覧（428本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/16-weight-quantization-compression/)
 
@@ -708,6 +708,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   重みの低ビット化とKVの低ビット化は別々の手法が発展してきたが、ビット幅を固定した符号化では、量子化後の符号分布が偏っていても同じ長さの符号を全要素へ割り当てるため、統計的な冗長性が残る。
 
+- **2026-06 · [EPTS: Elastic Post-Training Sparsity for Efficient Large Language Model Compression](2026-2606.25285-epts-elastic-post-training-sparsity-for-efficient-large-language-model-c.md)**  
+  実装：[✓](https://github.com/xuke225/EPTS) ・ リポジトリ内被引用：0  
+  1回の再構成で低〜高スパース率を弾力的に切り替えられるよう、累積継承型階層LoRA（MS-HiLoRA）とスパース間特徴融合（MSFM）を統合し70%スパース時も低劣化と2.96倍高速デコードを示すEPTS。
+
 - **2026-06 · [Activation- and Influence-Aware Ranks (AIR): Function-Preserving SVD Compression for LLMs](2026-2606.19993-activation-and-influence-aware-ranks-air-function-preserving-svd-compres.md)**  
   実装：[✓](https://github.com/NicodeHarder/air) ・ リポジトリ内被引用：0  
   活性プロファイルと逆伝播の影響度行列を組み合わせ、閉形式の交代最小二乗走査で近似誤差を影響度の高い重みから遠ざける特異値分解圧縮。活性のみの方式より高圧縮で品質を保ち、較正データも大幅に減らせる。
@@ -843,6 +847,10 @@
 - **2026-02 · [LATMiX: Learnable Affine Transformations for Microscaling Quantization of LLMs](2026-2602.17681-latmix-learnable-affine-transformations-for-microscaling-quantization-of.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   LATMiXは、低ビット量子化で問題になる活性値の外れ値を、量子化する前の可逆な座標変換によって緩和する事後量子化手法である。Qwen3-4BのMXFP4では単純GPTQの7課題平均62.11%に対しLATMiX-LUは64.74%、MXINT4では55.09%に対し63.63%である。
+
+- **2026-02 · [Differentially Private and Communication Efficient Large Language Model Split Inference via Stochastic Quantization and Soft Prompt](2026-2602.11513-differentially-private-and-communication-efficient-large-language-model-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  端末側での埋め込み低次元射影＋差分プライベート確率的量子化と、サーバ側のソフトプロンプト補償により、端末側LLM不要で通信効率と生成品質を両立する分割推論基盤DEL。
 
 - **2026-02 · [COMPOT: Calibration-Optimized Matrix Procrustes Orthogonalization for Transformers Compression](2026-2602.15200-compot-calibration-optimized-matrix-procrustes-orthogonalization-for-tra.md)**  
   実装：[✓](https://github.com/mts-ai/COMPOT) ・ リポジトリ内被引用：0  
@@ -1317,7 +1325,7 @@
   加算量子化による言語モデル圧縮（AQLM）は、重みの極低ビット量子化における「小さいモデルを高精度で保持した方が、巨大モデルを2ビットにするより良い」という従来の精度対容量の関係を改善する研究である。Llama 2 7B・13B・70B、Mixtral 8×7B、Mistral 7Bを評価する。
 
 - **2024-02 · [The Era of 1-bit LLMs: All Large Language Models are in 1.58 Bits](2024-2402.17764-the-era-of-1-bit-llms-all-large-language-models-are-in-1-58-bits.md)**  
-  実装：✓ ・ リポジトリ内被引用：103  
+  実装：✓ ・ リポジトリ内被引用：104  
   狙いは、学習済みFP16/BF16モデルを後から近似する事後学習量子化ではなく、モデル自体を極低bit表現へ適応させ、品質を維持したまま重み転送・行列積・メモリ容量の支配項を小さくすることにある。
 
 - **2024-06 · [DuQuant: Distributing Outliers via Dual Transformation Makes Stronger Quantized LLMs](2024-2406.01721-duquant-distributing-outliers-via-dual-transformation-makes-stronger-quantized-llms.md)**  
@@ -1556,6 +1564,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   Llama2 7Bの重みの指数分布の偏りを利用し、重みをコードと追加データへ分けてコードだけをANSでエントロピー符号化することで、値を変えずに重みを約66%へ圧縮し、約200 LUTのFPGA展開器で毎クロック1要素を供給できる無損失重み圧縮と、そのカスタム数値型への一般化。
 
+- **2024-01 · [CompactifAI: Extreme Compression of Large Language Models using Quantum-Inspired Tensor Networks](2024-2401.14109-compactifai-extreme-compression-of-large-language-models-using-quantum-i.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  自己注意とMLPの重みを層別感度に応じて行列積演算子（MPO）へ分解して回復再学習し、パラメータ70%減・メモリ93%減と推論25%高速化を両立するモデル圧縮手法CompactifAI。
+
 ### 4年前（2023-01〜2023-12）
 
 - **2023-01 · [SparseGPT: Massive Language Models Can Be Accurately Pruned in One-Shot](2023-2301.00774-sparsegpt-massive-language-models-can-be-accurately-pruned-in-one-shot.md)**  
@@ -1685,7 +1697,7 @@
 ### 5年前（2022-01〜2022-12）
 
 - **2022-10 · [GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers](2022-2210.17323-gptq.md)**  
-  実装：[✓](https://github.com/IST-DASLab/gptq) ・ リポジトリ内被引用：905  
+  実装：[✓](https://github.com/IST-DASLab/gptq) ・ リポジトリ内被引用：906  
   二次情報に基づく誤差補償をGPU向けに再設計し、175B級LLMを数時間で3〜4bit化して単一A100実行と約3.24倍の生成高速化を実現した基礎的GPTQ研究。
 
 - **2022-11 · [SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models](2022-2211.10438-smoothquant-accurate-and-efficient-post-training-quantization-for-large-language-models.md)**  

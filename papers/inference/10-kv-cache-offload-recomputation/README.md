@@ -21,7 +21,7 @@ weightやexpert全般を含む汎用memory hierarchyは `Offload / Hierarchical 
 実行場所やmemory tierは異なるが、共通して**KVをlocal GPU HBMだけへ固定すると容量や転送帯域が限界になる問題を避ける、またはその限界を定量化する**研究として扱う。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（141本）
+## 自動生成の論文一覧（143本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/10-kv-cache-offload-recomputation/)
 
@@ -360,6 +360,10 @@ weightやexpert全般を含む汎用memory hierarchyは `Offload / Hierarchical 
   実装：[✓](https://github.com/TianheMICALab/AdaptiveKV) ・ リポジトリ内被引用：0  
   KVをCPU側のDDRメモリへ退避すると容量を拡張できるが、複数GPUが同じホストメモリを読むと帯域が競合し、デコードが転送待ちになる。単一H100を用いた制限帯域の評価でOPT-1.3B/30BのTPP比スループットを1.32～1.80倍へ、ShareGPT由来の連続3,200要求では1.90倍へ改善した。
 
+- **2026-06 · [Context-Driven Incremental Compression for Multi-Turn Dialogue Generation](2026-2606.12411-context-driven-incremental-compression-for-multi-turn-dialogue-generatio.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  マルチターン対話を話題別の書き換え可能な潜在記憶スロットで管理し、検索・凍結生成・逐次圧縮・書戻しループと1ホップTBPTTにより428ターンまで安定遅延3〜3.5秒と最低PPLを保つC-DIC。
+
 - **2026-04 · [MTServe: Efficient Serving for Generative Recommendation Models with Hierarchical Caches](2026-2604.22881-mtserve-efficient-serving-for-generative-recommendation-models-with-hier.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   膨大なユーザー別履歴KVを持つ生成型推薦向けにGPU 32トークンページ×CPU 1024トークンチャンクの二層レイアウトと4ストリーム非同期転送・ゼロコピー追い出しを統合し、GPU限定比で最大1.83倍（再計算比3.10倍）・ヒット率98.71%を実現する階層KVサービング基盤。
@@ -498,6 +502,10 @@ weightやexpert全般を含む汎用memory hierarchyは `Offload / Hierarchical 
   実装：✓ ・ リポジトリ内被引用：2  
   TRACEはCXLメモリ装置内で重み・KVをビット面再配置して無損失圧縮し、精度別別名で不要ビット面を読まず、CXL帯域・DRAM読出し・エネルギーを減らす方式。
 
+- **2025-02 · [HACK: Homomorphic Acceleration via Compression of the Key-Value Cache for Disaggregated LLM Inference](2025-2502.03589-hack-homomorphic-acceleration-via-compression-of-the-key-value-cache-for.md)**  
+  実装：[✓](https://anonymous.4open.science/r/HKVQ) ・ リポジトリ内被引用：2  
+  分離型LLM推論のKV転送と逆量子化負荷をなくすため、2ビット量子化KV上の準同型整数行列積・整数和再利用・末尾FP16退避をFlashAttention-2へ統合しJCTを最大70.9%短縮するHACK。
+
 - **2025-02 · [Exploiting Sparsity for Long Context Inference: Million Token Contexts on Commodity GPUs](2025-2502.06766-exploiting-sparsity-for-long-context-inference-million-token-contexts-on.md)**  
   実装：[✓](https://github.com/ryansynk/topk-decoding) ・ リポジトリ内被引用：2  
   長文脈の推論では、モデル重みだけでなく過去のkey/valueを保持するKVキャッシュがGPUメモリを圧迫する。すべてのKVをCPUへオフロードしても、生成トークンごとに全量をGPUへ戻せばPCIe転送がボトルネックになる。特に重要なのは、100万トークン文脈のプリフィルを16GB級GPUだけで実行した研究ではないという点である。
@@ -541,7 +549,7 @@ weightやexpert全般を含む汎用memory hierarchyは `Offload / Hierarchical 
   ShadowKVはキーを低ランク要約と代表値としてGPUに残し、値だけCPUへ置いて重要チャンクの値を選択転送し、長文KVの容量とPCIe転送量を減らす方式。
 
 - **2024-02 · [InfLLM: Training-Free Long-Context Extrapolation for LLMs with an Efficient Context Memory](2024-2402.04617-infllm-training-free-long-context-extrapolation-for-llms-with-an-efficie.md)**  
-  実装：[✓](https://github.com/thunlp/InfLLM) ・ リポジトリ内被引用：112  
+  実装：[✓](https://github.com/thunlp/InfLLM) ・ リポジトリ内被引用：113  
   InfLLMは、短い文脈長で事前学習された大規模言語モデル（LLM）を、重みの追加学習なしに非常に長い入力へ適用する方式である。
 
 - **2024-10 · [EPIC: Efficient Position-Independent Caching for Serving Large Language Models](2024-2410.15332-epic-position-independent-caching.md)**  
@@ -595,7 +603,7 @@ weightやexpert全般を含む汎用memory hierarchyは `Offload / Hierarchical 
 ### 4年前（2023-01〜2023-12）
 
 - **2023-10 · [CacheGen: KV Cache Compression and Streaming for Fast Large Language Model Serving](2024-2310.07240-cachegen.md)**  
-  実装：[✓](https://github.com/UChi-JCL/CacheGen) ・ リポジトリ内被引用：207  
+  実装：[✓](https://github.com/UChi-JCL/CacheGen) ・ リポジトリ内被引用：208  
   KVキャッシュを差分・層別量子化・算術符号化で転送用ビットストリーム化し、帯域適応ストリーミングで長文脈再利用のTTFTを削減する。
 
 - **2023-11 · [Prompt Cache: Modular Attention Reuse for Low-Latency Inference](2023-2311.04934-prompt-cache.md)**  

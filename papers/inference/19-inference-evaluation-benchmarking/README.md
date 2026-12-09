@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（378本）
+## 自動生成の論文一覧（379本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -626,6 +626,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   品質推定器を使わず、停止とモデル選択を強化学習の方策として直接学ぶカスケードルーティングで、予測誤差と決定損失のずれを解消し、性能とコストの釣り合いを改善する。
 
+- **2026-08 · [Repair, Not Improvement: Decomposing Constrained Decoding in Tool-Call Abstention](2026-2608.13959-repair-not-improvement-decomposing-constrained-decoding-in-tool-call-abs.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  ツール名enum制約デコードを「改行停止」と「語彙マスク」へ分解し、棄権精度が自由生成比最大29.5ポイント悪化する要因は判断改善でなく出力修復に過ぎないと示した実証研究。
+
 - **2026-08 · [Reasoning-Aware Compression: Identifying and Protecting Vulnerable Reasoning Circuits for Energy-Efficient LLM Deployment](2026-2609.05512-reasoning-aware-compression-identifying-and-protecting-vulnerable-reason.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   推論モデルの全モジュールを1つずつINT4化して精度低下を測る摂動走査で脆弱な推論回路を特定し、上位だけをFP16へ戻す選択的量子化により、ProofWriterでFP16比+12ポイント・エネルギー9.7%減という両立点を実測した研究。
@@ -1192,6 +1196,10 @@
   実装：[✓](https://github.com/fxmeng/TransMLA) ・ リポジトリ内被引用：1  
   TPLA（テンソル-Parallel Latent 注意機構）は、DeepSeek系列などで使われるMulti-Head Latent 注意機構（MLA）のKVキャッシュをGPUごとに複製する問題を解消するテンソル parallel（TP）方式である。
 
+- **2025-07 · [Efficient Deployment of Vision-Language Models on Mobile Devices: A Case Study on OnePlus 13R](2025-2507.08505-efficient-deployment-of-vision-language-models-on-mobile-devices-a-case-.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  OnePlus 13R実機で視覚言語モデル3種とモバイル推論フレームワーク3種を横断測定し、同じモデルでも実行系で遅延が約2倍違い、トークン生成のCPU偏重とNPU未使用が熱と電力の支配要因であることを示した実測研究。
+
 - **2025-07 · [Characterizing State Space Model and Hybrid Language Model Performance with Long Context](2025-2507.12442-characterizing-state-space-model-and-hybrid-language-model-performance-w.md)**  
   実装：[✓](https://github.com/sapmitra/ssm-scope) ・ リポジトリ内被引用：1  
   近年はSSMと注意機構を組み合わせたHybridモデルも登場した。本論文は、RTX 4090（24GB）とJetson Orin Nano（8GB共有メモリ）を対象に、Transformer・SSM・Hybridの文脈長による性能逆転、メモリ上限、消費エネルギー、演算子別のボトルネックを計測したシステム特性評価である。
@@ -1324,10 +1332,6 @@
   実装：✓ ・ リポジトリ内被引用：0  
   バッチ推論で生じる資源競合による推論圧縮を、A/B/C判定の選好データとGRPOで単一質問推論へ移植し、正解率を上げながらトークンを約31%削減した過剰思考の制御手法。
 
-- **2025-07 · [Efficient Deployment of Vision-Language Models on Mobile Devices: A Case Study on OnePlus 13R](2025-2507.08505-efficient-deployment-of-vision-language-models-on-mobile-devices-a-case-.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  OnePlus 13R実機で視覚言語モデル3種とモバイル推論フレームワーク3種を横断測定し、同じモデルでも実行系で遅延が約2倍違い、トークン生成のCPU偏重とNPU未使用が熱と電力の支配要因であることを示した実測研究。
-
 - **2025-06 · [LaVi: Efficient Large Vision-Language Models via Internal Feature Modulation](2025-2506.16691-lavi-efficient-large-vision-language-models-via-internal-feature-modulat.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   視覚トークンをテキストへ連結せず、視覚特徴から作った差分で言語モデルのレイヤー正規化のアフィンパラメータをトークンごとに書き換えて視覚情報を内部状態へ注入することで、系列長を増やさずに計算量94.0%削減と3.1倍の高速化を精度維持のまま達成した視覚言語モデル。
@@ -1387,7 +1391,7 @@
   Azure OpenAI GPTサービスの1031万件・213日分の実トレースと再生基盤BurstGPT-Perfを公開し、平均RPSだけを揃えた合成負荷では見えないバースト、会話間隔、応答長、失敗がサービング評価の結論を変えることを示す。
 
 - **2024-03 · [The Unreasonable Ineffectiveness of the Deeper Layers](2024-2403.17887-the-unreasonable-ineffectiveness-of-the-deeper-layers.md)**  
-  実装：✓ ・ リポジトリ内被引用：67  
+  実装：✓ ・ リポジトリ内被引用：68  
   削除したい層数を決め、入力・出力間の角距離が最小の連続ブロックを選択し、実際に層を除去する。Llama-2系列の5-shot MMLUでは削除率45〜55%付近で急落するが、Qwen系列では約20%付近で急落する。
 
 - **2024-04 · [Characterizing Power Management Opportunities for LLMs in the Cloud](2024-ad611bbc0cdc-characterizing-power-management-opportunities-for-llms-in-the-cloud.md)**  
