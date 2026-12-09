@@ -1,0 +1,38 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261209-c1heldB-r01",
+ "reference_main_sha": "36970e41a7575f2190f10d0bd9f4e807b9c77718",
+ "record_count": 2,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:ac27d9bdf0ef7e8c25090d68e8e958f7e6c6c213",
+   "identity_tokens": [
+    "SemanticScholar:ac27d9bdf0ef7e8c25090d68e8e958f7e6c6c213"
+   ],
+   "title": "Knowledge-Based Systems",
+   "reason": "再試行でarXiv経由の要旨を取得した結果、本レコードはベイジアンネットワークや影響図を用いた確率推論を知識ベースシステムで扱う古典的な内容であり、LLM推論システムへの技術的貢献は確認できないためunrelatedとした。",
+   "source_url": "http://arxiv.org/abs/1304.2372v1",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:10:00+09:00",
+   "last_checked_at": "2026-12-09T13:10:00+09:00",
+   "linked_from": []
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "SemanticScholar:0300d2f5058e0258b0381797183ead39c284a543",
+   "identity_tokens": [
+    "SemanticScholar:0300d2f5058e0258b0381797183ead39c284a543"
+   ],
+   "title": "Future Generation Computer Systems",
+   "reason": "再試行でarXiv経由の要旨を取得した結果、本レコードは学術誌Future Generation Computer Systems自体の沿革と位置づけを紹介する記事であり、論文としての技術的貢献はなくLLM推論システムとは無関係なためunrelatedとした。",
+   "source_url": "http://arxiv.org/abs/2207.14442v1",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:10:00+09:00",
+   "last_checked_at": "2026-12-09T13:10:00+09:00",
+   "linked_from": []
+  }
+ ]
+}
