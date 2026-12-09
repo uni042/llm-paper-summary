@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-dbb6384ef0d1779f-unrel-019",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:b36762af87e35e0fb796b460b675fa4d8714367f",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:b36762af87e35e0fb796b460b675fa4d8714367f",
+    "identity_tokens": [
+      "SemanticScholar:b36762af87e35e0fb796b460b675fa4d8714367f"
+    ],
+    "reason": "タイトルを確認した結果、本論文はニューラルネットワーク訓練のメモリ削減規則であり、主題は学習時のメモリ最適化であるため、タイトル先行走査でunrelatedとした。",
+    "first_checked_at": "2026-12-09T12:18:22+00:00",
+    "last_checked_at": "2026-12-09T12:18:22+00:00",
+    "linked_from": [],
+    "title": "The Maximum-Memory Rule: Reducing Memory in Neural Network Training"
+  },
+  "processed_at": "2026-12-09T12:18:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-dbb6384ef0d1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

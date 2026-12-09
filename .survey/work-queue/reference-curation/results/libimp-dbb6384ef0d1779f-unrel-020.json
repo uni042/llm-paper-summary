@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-dbb6384ef0d1779f-unrel-020",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:ebe9f1470ef07664b204d97a7a27f38a288e47ff",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:ebe9f1470ef07664b204d97a7a27f38a288e47ff",
+    "identity_tokens": [
+      "SemanticScholar:ebe9f1470ef07664b204d97a7a27f38a288e47ff"
+    ],
+    "reason": "タイトルを確認した結果、本論文はLLMの地理情報品質の決定要因（量子化・微調整等の影響）の分析であり、主題は能力評価であるため、タイトル先行走査でunrelatedとした。",
+    "first_checked_at": "2026-12-09T12:18:22+00:00",
+    "last_checked_at": "2026-12-09T12:18:22+00:00",
+    "linked_from": [],
+    "title": "Determinants of Geographic Information Quality in Large Language Models: Effects of Model Family, Scale, Language, Quantization, and Fine-tuning"
+  },
+  "processed_at": "2026-12-09T12:18:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-dbb6384ef0d1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
