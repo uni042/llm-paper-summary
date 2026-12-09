@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-af6a9bbf92845129-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2303.14474",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2303.14474",
+    "identity_tokens": [
+      "arXiv:2303.14474"
+    ],
+    "reason": "骨格の行動認識に高次ハイパーグラフと多順序Transformerを用いる3Mformerであり、行動認識タスクの研究であって推論システムとは無関係である。",
+    "first_checked_at": "2026-12-09T22:31:40+00:00",
+    "last_checked_at": "2026-12-09T22:31:40+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "3Mformer: Multi-order Multi-mode Transformer for Skeletal Action Recognition"
+  },
+  "processed_at": "2026-12-09T22:31:40+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-af6a9bbf9284",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

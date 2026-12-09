@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-095ccc8b346ce7e2-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2410.22552",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2410.22552",
+    "identity_tokens": [
+      "arXiv:2410.22552"
+    ],
+    "reason": "ウェブエージェント向けに意図を発見し、意図予測器のヒントでLLMエージェントの意思決定を改善するAuto-Intentであり、エージェント能力の拡張であって推論基盤の機構ではない。",
+    "first_checked_at": "2026-12-09T22:31:35+00:00",
+    "last_checked_at": "2026-12-09T22:31:35+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Auto-Intent: Automated Intent Discovery and Self-Exploration for Large Language Model Web Agents"
+  },
+  "processed_at": "2026-12-09T22:31:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-095ccc8b346c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

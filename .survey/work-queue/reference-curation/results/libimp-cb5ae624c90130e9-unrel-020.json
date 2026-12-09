@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cb5ae624c90130e9-unrel-020",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2109.06980",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2109.06980",
+    "identity_tokens": [
+      "arXiv:2109.06980"
+    ],
+    "reason": "トランスクリプトから認知症を識別するTransformerモデルとその解釈可能性の研究であり、医療分野の分類応用であってLLM推論システムとは無関係である。",
+    "first_checked_at": "2026-12-09T22:31:42+00:00",
+    "last_checked_at": "2026-12-09T22:31:42+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Explainable Identification of Dementia From Transcripts Using Transformer Networks"
+  },
+  "processed_at": "2026-12-09T22:31:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cb5ae624c901",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6bba88b985d8bc98-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.3390/s23010062",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.3390/s23010062",
+    "identity_tokens": [
+      "DOI:10.3390/s23010062"
+    ],
+    "reason": "多様なセンサシステムにおける深層学習の応用を横断的に調査するサーベイであり、センサデータ解析の概説であってLLM推論システムとは無関係である。",
+    "first_checked_at": "2026-12-09T22:31:39+00:00",
+    "last_checked_at": "2026-12-09T22:31:39+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Deep Learning in Diverse Intelligent Sensor Based Systems"
+  },
+  "processed_at": "2026-12-09T22:31:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6bba88b985d8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

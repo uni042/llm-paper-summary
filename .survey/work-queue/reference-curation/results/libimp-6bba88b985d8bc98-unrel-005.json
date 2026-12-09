@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6bba88b985d8bc98-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.17516",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.17516",
+    "identity_tokens": [
+      "arXiv:2510.17516"
+    ],
+    "reason": "人間行動のシミュレーション忠実度を測る大規模ベンチマークSimBenchであり、推論時計算を増やしても忠実度が上がらないという観察も含む能力評価であって、推論基盤の機構はない。",
+    "first_checked_at": "2026-12-09T22:31:38+00:00",
+    "last_checked_at": "2026-12-09T22:31:38+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "SimBench: Benchmarking the Ability of Large Language Models to Simulate Human Behaviors"
+  },
+  "processed_at": "2026-12-09T22:31:38+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6bba88b985d8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

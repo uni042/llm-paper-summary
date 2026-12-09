@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0adef6c10c53c4bc-unrel-018",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2604.12115",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2604.12115",
+    "identity_tokens": [
+      "arXiv:2604.12115"
+    ],
+    "reason": "層ごとの躊躇信号で較正を発動する学習不要のデコーディングにより視覚言語モデルの幻覚を抑えるHTDCであり、計算オーバーヘッドとのトレードオフも幻覚対策の設計要素であって、主目的は生成の忠実性である。",
+    "first_checked_at": "2026-12-09T22:31:36+00:00",
+    "last_checked_at": "2026-12-09T22:31:36+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "HTDC: Hesitation-Triggered Differential Calibration for Mitigating Hallucination in Large Vision-Language Models"
+  },
+  "processed_at": "2026-12-09T22:31:36+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0adef6c10c53",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

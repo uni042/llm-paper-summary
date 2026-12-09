@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2331edbaf64a2c08-border-016",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2606.09877",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2606.09877",
+    "identity_tokens": [
+      "arXiv:2606.09877"
+    ],
+    "reason": "文書ストリームから固定トークン予算のもとで、事前充填したKVキャッシュとして編纂したウィキを維持し、重要度スコアでプロアクティブにピン留めする枠組みを後悔の bound で定式化しているが、評価はQA品質と後悔であり、レイテンシやスループット等のサービング性能の測定はない。",
+    "first_checked_at": "2026-12-09T22:31:36+00:00",
+    "last_checked_at": "2026-12-09T22:31:36+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Streaming Knowledge Compilation: Proactive Materiality-Scored Pinning for Time-Evolving LLM Wikis"
+  },
+  "processed_at": "2026-12-09T22:31:36+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2331edbaf64a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

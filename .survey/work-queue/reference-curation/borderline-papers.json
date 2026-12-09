@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-09T22:19:38+00:00",
-  "record_count": 14663,
+  "updated_at": "2026-12-09T22:31:43+00:00",
+  "record_count": 14680,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -234382,6 +234382,261 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "StripeAttn: Continuous Temporal Stripes for Training-Free Sparse Attention in Joint Audio-Video Generation"
+    },
+    "arXiv:2603.28972": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.28972",
+      "identity_tokens": [
+        "arXiv:2603.28972"
+      ],
+      "reason": "オンプレミスの小型モデルでプロンプトを要約・最適化し、高リスクのクエリを適切なモデルへルーティングして、クラウド送信トークン量と運用コストを45%削減する枠組みだが、主目的はプライバシー保護であり、機構もプロンプト処理とルーティングの提案レベルで、サービング性能の評価は限定的である。",
+      "first_checked_at": "2026-12-09T22:31:35+00:00",
+      "last_checked_at": "2026-12-09T22:31:35+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Privacy Guard & Token Parsimony by Prompt and Context Handling and LLM Routing"
+    },
+    "arXiv:2206.10668": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2206.10668",
+      "identity_tokens": [
+        "arXiv:2206.10668"
+      ],
+      "reason": "意味解析データセット群と文法で制約したデコーディングインターフェースを提供するベンチマークであり、制約付きデコーディング自体は推論時の生成制御に関わるものの、主貢献は解析タスクの評価基盤であって、推論効率の機構や性能測定は含まれない。",
+      "first_checked_at": "2026-12-09T22:31:36+00:00",
+      "last_checked_at": "2026-12-09T22:31:36+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "BenchCLAMP: A Benchmark for Evaluating Language Models on Syntactic and Semantic Parsing"
+    },
+    "arXiv:2402.13137": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2402.13137",
+      "identity_tokens": [
+        "arXiv:2402.13137"
+      ],
+      "reason": "凍結した言語モデル上に載る言語アダプタの内部動作を解析し、一部のアダプタをスキップしても性能が落ちないことを示すが、提案は解析知見にとどまり、推論計算削減の機構として実装・評価されたものではないため境界的である。",
+      "first_checked_at": "2026-12-09T22:31:36+00:00",
+      "last_checked_at": "2026-12-09T22:31:36+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "The Hidden Space of Transformer Language Adapters"
+    },
+    "arXiv:2605.11683": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.11683",
+      "identity_tokens": [
+        "arXiv:2605.11683"
+      ],
+      "reason": "ViTの推論時に軽量な強化学習エージェントがブロックごとにトークンマージ戦略を決め、精度制約のもとで計算削減を最大化する動的トークン削減の枠組みDORAだが、対象は画像分類のViTであり、LLMやVLMの推論への適用は示されていない。",
+      "first_checked_at": "2026-12-09T22:31:36+00:00",
+      "last_checked_at": "2026-12-09T22:31:36+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "DORA: Dynamic Online Reinforcement Agent for Token Merging in Vision Transformers"
+    },
+    "arXiv:2605.17359": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.17359",
+      "identity_tokens": [
+        "arXiv:2605.17359"
+      ],
+      "reason": "マルチエージェントLLM協調のトポロジ探索をオフラインの事前学習へ移すことで、推論時のトークン消費とオンライン探索のオーバーヘッドを減らすTopoPriorだが、主たる評価は協調推論の精度向上であり、推論システムとしての機構はエージェント編成の初期化にとどまる。",
+      "first_checked_at": "2026-12-09T22:31:36+00:00",
+      "last_checked_at": "2026-12-09T22:31:36+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Learning Transferable Topology Priors for Multi-Agent LLM Collaboration Across Domains"
+    },
+    "arXiv:2606.09877": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.09877",
+      "identity_tokens": [
+        "arXiv:2606.09877"
+      ],
+      "reason": "文書ストリームから固定トークン予算のもとで、事前充填したKVキャッシュとして編纂したウィキを維持し、重要度スコアでプロアクティブにピン留めする枠組みを後悔の bound で定式化しているが、評価はQA品質と後悔であり、レイテンシやスループット等のサービング性能の測定はない。",
+      "first_checked_at": "2026-12-09T22:31:36+00:00",
+      "last_checked_at": "2026-12-09T22:31:36+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Streaming Knowledge Compilation: Proactive Materiality-Scored Pinning for Time-Evolving LLM Wikis"
+    },
+    "arXiv:2606.31247": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.31247",
+      "identity_tokens": [
+        "arXiv:2606.31247"
+      ],
+      "reason": "音声言語モデルに動的で制御可能なフレームレートを導入し、6.25Hzで12.5Hz比で推論時間を約半減させる品質と速度のトレードオフを示すFlexiSLMだが、主たる貢献は音声トークン表現を持つ音声言語モデルの構築であり、汎用的な推論システムの機構ではない。",
+      "first_checked_at": "2026-12-09T22:31:37+00:00",
+      "last_checked_at": "2026-12-09T22:31:37+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "FlexiSLM: A Spoken Language Model with Dynamic and Controllable Frame Rates"
+    },
+    "arXiv:2608.28138": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.28138",
+      "identity_tokens": [
+        "arXiv:2608.28138"
+      ],
+      "reason": "固定トークン予算のもとでFlashVIDの視覚トークン圧縮を組み込み、フルトークン教師からの蒸留で圧縮した学生の意味保持を回復するビデオVLM適応の枠組みToken-Budget Distillationであり、推論のトークン削減自体は既存圧縮の利用であって、本論文の主貢献は微調整による精度回復である。",
+      "first_checked_at": "2026-12-09T22:31:37+00:00",
+      "last_checked_at": "2026-12-09T22:31:37+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Token-Budget Distillation: Transferring Full-Token Semantics to Compressed Video Vision-Language Models"
+    },
+    "arXiv:2310.01434": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2310.01434",
+      "identity_tokens": [
+        "arXiv:2310.01434"
+      ],
+      "reason": "4GBメモリのモバイル端末で3BパラメータのGPT系LLMをネイティブコードと量子化で動作させるオンデバイス推論の実装報告だが、量子化手法や実行機構の新規性・定量評価が要旨では具体化されず、微調整済みモデルの応用紹介としての色合いが強い。",
+      "first_checked_at": "2026-12-09T22:31:41+00:00",
+      "last_checked_at": "2026-12-09T22:31:41+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Revolutionizing Mobile Interaction: Enabling a 3 Billion Parameter GPT LLM on Mobile"
+    },
+    "arXiv:2610.23613": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.23613",
+      "identity_tokens": [
+        "arXiv:2610.23613"
+      ],
+      "reason": "ドラフトモデルが大半のトークンを生成しターゲットモデルを短い修正区間だけ呼ぶ疎な協調デコーディングにおいて、軌跡形状の特徴による呼び出しタイミング予測を提案するが、評価軸は開ループスケジュールに対する精度向上であり、遅延やスループットの改善量は要旨で示されていない。",
+      "first_checked_at": "2026-12-09T22:31:41+00:00",
+      "last_checked_at": "2026-12-09T22:31:41+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Trajectory-Triggered Sparse Collaborative Decoding"
+    },
+    "arXiv:2601.01608": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.01608",
+      "identity_tokens": [
+        "arXiv:2601.01608"
+      ],
+      "reason": "トークンレベルの疎性を誘導信号として使うことで、疎に学習した拡散モデルの推論時FLOPsを25-58%削減しスループットも上げる手法だが、対象は画像拡散モデルの推論であり、LLM推論システムへの直接の適用や評価はない。",
+      "first_checked_at": "2026-12-09T22:31:41+00:00",
+      "last_checked_at": "2026-12-09T22:31:41+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Guiding Token-Sparse Diffusion Models"
+    },
+    "arXiv:2509.14391": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.14391",
+      "identity_tokens": [
+        "arXiv:2509.14391"
+      ],
+      "reason": "RoPE位置補間とPTQの併用で生じる外れ値シフト等を診断し、周波数帯域ごとのスケールを重み側で調整して量子化された長文脈モデルの精度を回復する手法だが、得られるのは精度回復であり、推論の高速化やメモリ削減をもたらす新たな機構やその測定はない。",
+      "first_checked_at": "2026-12-09T22:31:41+00:00",
+      "last_checked_at": "2026-12-09T22:31:41+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Q-ROAR: Outlier-Aware Rescaling for RoPE Position Interpolation in Quantized Long-Context LLMs"
+    },
+    "DOI:10.1109/iwqos61813.2024.10682929": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iwqos61813.2024.10682929",
+      "identity_tokens": [
+        "DOI:10.1109/iwqos61813.2024.10682929"
+      ],
+      "reason": "複合LLMシステムのサービングにおける時間的・位相的な不確実性を指摘し、DAGで表した段階への優先度ベーススケジューリングを提案するが、ポスター発表で結果は予備的とされており、スケジューリング機構の詳細や本格的なサービング評価が要旨からは確認できない。",
+      "first_checked_at": "2026-12-09T22:31:41+00:00",
+      "last_checked_at": "2026-12-09T22:31:41+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Towards Efficient Compound Large Language Model System Serving in the Wild"
+    },
+    "DOI:10.1109/apsipaasc63619.2025.10849235": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/apsipaasc63619.2025.10849235",
+      "identity_tokens": [
+        "DOI:10.1109/apsipaasc63619.2025.10849235"
+      ],
+      "reason": "BERTの自己注意の行列積を4×4シストリックアレイへ並列分割するFPGA設計で、シミュレーションとZybo 7020での合成により66.9%の高速化を示すが、小規模アレイでの設計検討にとどまり、LLM推論システムとしての評価規模が限定的である。",
+      "first_checked_at": "2026-12-09T22:31:41+00:00",
+      "last_checked_at": "2026-12-09T22:31:41+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Transformer Attention Matrix Multiplication Design using 4 × 4 Systolic Arrays"
+    },
+    "arXiv:2102.08220": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2102.08220",
+      "identity_tokens": [
+        "arXiv:2102.08220"
+      ],
+      "reason": "BERTを骨格とする非自己回帰生成と、出力長の柔軟化やratio-firstデコーディングによって生成速度の優位を保ちつつ品質を上げる手法だが、対象は要約・文圧縮・機械翻訳の生成品質であり、現在のLLMサービングにおける推論効率の評価はない。",
+      "first_checked_at": "2026-12-09T22:31:41+00:00",
+      "last_checked_at": "2026-12-09T22:31:41+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Non-Autoregressive Text Generation with Pre-trained Language Models"
+    },
+    "DOI:10.1109/tbcas.2024.3357509": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tbcas.2024.3357509",
+      "identity_tokens": [
+        "DOI:10.1109/tbcas.2024.3357509"
+      ],
+      "reason": "脳波によるてんかん発作検出用の小型TransformerをMCU向けにハードウェア指向で設計し、GAP9上で13.7ms・0.31mJ/推論を実測しているが、対象は医療信号モデルであり、LLM推論への機構的なつながりは限定的である。",
+      "first_checked_at": "2026-12-09T22:31:42+00:00",
+      "last_checked_at": "2026-12-09T22:31:42+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Reducing False Alarms in Wearable Seizure Detection With EEGformer: A Compact Transformer Model for MCUs"
+    },
+    "arXiv:2503.13792": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2503.13792",
+      "identity_tokens": [
+        "arXiv:2503.13792"
+      ],
+      "reason": "マルチ画像視覚言語モデルの位置バイアスを、画像間因果注意と双方向注意の線形補間で緩和する学習不要の推論時注意改変SoFAであるが、目的は推論品質の偏りの是正であり、効率やスループット等のシステム評価はない。",
+      "first_checked_at": "2026-12-09T22:31:42+00:00",
+      "last_checked_at": "2026-12-09T22:31:42+00:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Identifying and Mitigating Position Bias of Multi-image Vision-Language Models"
     }
   }
 }

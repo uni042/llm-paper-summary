@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cac713bb4f6ddfe6-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2311.08505",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2311.08505",
+    "identity_tokens": [
+      "arXiv:2311.08505"
+    ],
+    "reason": "パラメータ記憶・構造化知識・非構造化知識を統合する半構造化プロンプティングによる多段QAの改善であり、プロンプト手法であって推論基盤の機構ではない。",
+    "first_checked_at": "2026-12-09T22:31:41+00:00",
+    "last_checked_at": "2026-12-09T22:31:41+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Semi-Structured Chain-of-Thought: Integrating Multiple Sources of Knowledge for Improved Language Model Reasoning"
+  },
+  "processed_at": "2026-12-09T22:31:41+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cac713bb4f6d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

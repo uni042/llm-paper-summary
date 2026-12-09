@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3d72c7e5b640782f-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2607.02983",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2607.02983",
+    "identity_tokens": [
+      "arXiv:2607.02983"
+    ],
+    "reason": "医療診断を反復的な証拠探索タスクとして定式化し、RLVRと検査シミュレータでLLMを学習する臨床推論の研究であり、診断能力が目的であって推論システムとは無関係である。",
+    "first_checked_at": "2026-12-09T22:31:37+00:00",
+    "last_checked_at": "2026-12-09T22:31:37+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Reinforcement Learning for Evidence-Seeking Diagnostic Reasoning with Large Language Models"
+  },
+  "processed_at": "2026-12-09T22:31:37+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3d72c7e5b640",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

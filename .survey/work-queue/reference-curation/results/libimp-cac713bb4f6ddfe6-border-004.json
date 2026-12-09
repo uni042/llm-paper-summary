@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cac713bb4f6ddfe6-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2509.14391",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2509.14391",
+    "identity_tokens": [
+      "arXiv:2509.14391"
+    ],
+    "reason": "RoPE位置補間とPTQの併用で生じる外れ値シフト等を診断し、周波数帯域ごとのスケールを重み側で調整して量子化された長文脈モデルの精度を回復する手法だが、得られるのは精度回復であり、推論の高速化やメモリ削減をもたらす新たな機構やその測定はない。",
+    "first_checked_at": "2026-12-09T22:31:41+00:00",
+    "last_checked_at": "2026-12-09T22:31:41+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Q-ROAR: Outlier-Aware Rescaling for RoPE Position Interpolation in Quantized Long-Context LLMs"
+  },
+  "processed_at": "2026-12-09T22:31:41+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cac713bb4f6d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

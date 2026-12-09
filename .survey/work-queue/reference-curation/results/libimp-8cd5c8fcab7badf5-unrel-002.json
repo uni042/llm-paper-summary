@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8cd5c8fcab7badf5-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2311.13246",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2311.13246",
+    "identity_tokens": [
+      "arXiv:2311.13246"
+    ],
+    "reason": "人手修正を学習したモデルで指示データセットを自動改訂し、指示チューニングのデータ品質を上げるCoachLMであり、学習データ管理の手法であって推論システムではない。",
+    "first_checked_at": "2026-12-09T22:31:39+00:00",
+    "last_checked_at": "2026-12-09T22:31:39+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "CoachLM: Automatic Instruction Revisions Improve the Data Quality in LLM Instruction Tuning"
+  },
+  "processed_at": "2026-12-09T22:31:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8cd5c8fcab7b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3d72c7e5b640782f-unrel-020",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.34993",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.34993",
+    "identity_tokens": [
+      "arXiv:2610.34993"
+    ],
+    "reason": "交通異常推論のチャレンジ向けに、LoRA調整モデルと4ビット量子化モデルをLLM判定器で選ぶ二専門家の枠組みであり、量子化も参加モデルの一要素にすぎず、交通映像理解のコンペ応用が中心である。",
+    "first_checked_at": "2026-12-09T22:31:37+00:00",
+    "last_checked_at": "2026-12-09T22:31:37+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Reason or Recite: Complementary Specialists with an LLM Judge for Traffic Anomaly Reasoning"
+  },
+  "processed_at": "2026-12-09T22:31:37+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3d72c7e5b640",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

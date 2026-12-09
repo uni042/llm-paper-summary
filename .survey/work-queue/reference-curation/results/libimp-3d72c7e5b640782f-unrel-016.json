@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3d72c7e5b640782f-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2609.33289",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2609.33289",
+    "identity_tokens": [
+      "arXiv:2609.33289"
+    ],
+    "reason": "複数製品の市場で売り手のLLMエージェントをRLVRで学習する交渉エージェントの研究であり、市場戦略の学習であって推論基盤とは無関係である。",
+    "first_checked_at": "2026-12-09T22:31:37+00:00",
+    "last_checked_at": "2026-12-09T22:31:37+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Learning to Sell: Reinforcement Learning for Strategic Large Language Model Agents in Multi-Product Markets"
+  },
+  "processed_at": "2026-12-09T22:31:37+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3d72c7e5b640",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

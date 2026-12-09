@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-af6a9bbf92845129-unrel-019",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2406.06822",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2406.06822",
+    "identity_tokens": [
+      "arXiv:2406.06822"
+    ],
+    "reason": "コード補完モデルへのバックドア攻撃をLLM支援で構築するCodeBreakerであり、攻撃手法の研究であって推論システムへの貢献はない。",
+    "first_checked_at": "2026-12-09T22:31:41+00:00",
+    "last_checked_at": "2026-12-09T22:31:41+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "An LLM-Assisted Easy-to-Trigger Backdoor Attack on Code Completion Models: Injecting Disguised Vulnerabilities against Strong Detection"
+  },
+  "processed_at": "2026-12-09T22:31:41+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-af6a9bbf9284",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

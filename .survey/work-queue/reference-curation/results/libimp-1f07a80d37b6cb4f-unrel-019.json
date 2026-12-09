@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1f07a80d37b6cb4f-unrel-019",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2408.00665",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2408.00665",
+    "identity_tokens": [
+      "arXiv:2408.00665"
+    ],
+    "reason": "LLMをコントローラとしてマルチモーダル学習パイプラインを自動構築するAutoMLフレームワークAutoM3Lであり、学習の自動化が対象であって推論システムの機構はない。",
+    "first_checked_at": "2026-12-09T22:31:36+00:00",
+    "last_checked_at": "2026-12-09T22:31:36+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "AutoM3L: An Automated Multimodal Machine Learning Framework with Large Language Models"
+  },
+  "processed_at": "2026-12-09T22:31:36+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1f07a80d37b6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

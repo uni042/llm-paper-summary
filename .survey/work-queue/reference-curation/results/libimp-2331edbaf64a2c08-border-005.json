@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2331edbaf64a2c08-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.17359",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.17359",
+    "identity_tokens": [
+      "arXiv:2605.17359"
+    ],
+    "reason": "マルチエージェントLLM協調のトポロジ探索をオフラインの事前学習へ移すことで、推論時のトークン消費とオンライン探索のオーバーヘッドを減らすTopoPriorだが、主たる評価は協調推論の精度向上であり、推論システムとしての機構はエージェント編成の初期化にとどまる。",
+    "first_checked_at": "2026-12-09T22:31:36+00:00",
+    "last_checked_at": "2026-12-09T22:31:36+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Learning Transferable Topology Priors for Multi-Agent LLM Collaboration Across Domains"
+  },
+  "processed_at": "2026-12-09T22:31:36+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2331edbaf64a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

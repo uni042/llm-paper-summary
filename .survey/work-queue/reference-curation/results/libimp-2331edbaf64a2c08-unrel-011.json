@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2331edbaf64a2c08-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2605.31445",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2605.31445",
+    "identity_tokens": [
+      "arXiv:2605.31445"
+    ],
+    "reason": "交渉シナリオでLLMエージェントの誠実さと信じやすさを評価し、利益目的の微調整の影響を調べる研究であり、エージェント行動の評価であって推論基盤とは無関係である。",
+    "first_checked_at": "2026-12-09T22:31:36+00:00",
+    "last_checked_at": "2026-12-09T22:31:36+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Used Car Salesbots? Honesty and Credulity of LLMs as Bargaining Agents under Partial Information"
+  },
+  "processed_at": "2026-12-09T22:31:36+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2331edbaf64a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

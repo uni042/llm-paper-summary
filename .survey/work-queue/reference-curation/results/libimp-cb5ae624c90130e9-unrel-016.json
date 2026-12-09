@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cb5ae624c90130e9-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2501.03747",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2501.03747",
+    "identity_tokens": [
+      "arXiv:2501.03747"
+    ],
+    "reason": "時系列をLLMの言語環境へ文脈レベルで整合させるContext-Alignmentとその少数ショット実装であり、時系列タスクの能力活性化であって推論システムではない。",
+    "first_checked_at": "2026-12-09T22:31:42+00:00",
+    "last_checked_at": "2026-12-09T22:31:42+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Context-Alignment: Activating and Enhancing LLM Capabilities in Time Series"
+  },
+  "processed_at": "2026-12-09T22:31:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cb5ae624c901",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

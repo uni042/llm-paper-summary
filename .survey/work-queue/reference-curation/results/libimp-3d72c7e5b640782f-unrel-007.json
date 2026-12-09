@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3d72c7e5b640782f-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2608.01652",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2608.01652",
+    "identity_tokens": [
+      "arXiv:2608.01652"
+    ],
+    "reason": "明示的な同期と陳腐化の検出で長期のマルチエージェント協調を行う計画・実行フレームワークSyncPlanであり、実行時間の短さも協調方式の結果であって、LLMサービングの機構ではない。",
+    "first_checked_at": "2026-12-09T22:31:37+00:00",
+    "last_checked_at": "2026-12-09T22:31:37+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "SyncPlan: Long-Horizon LLM Coordination with Explicit Synchronization and Adaptive Correction"
+  },
+  "processed_at": "2026-12-09T22:31:37+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3d72c7e5b640",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3d72c7e5b640782f-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2608.26120",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2608.26120",
+    "identity_tokens": [
+      "arXiv:2608.26120"
+    ],
+    "reason": "逐次モンテカルロとレプリカ交換によって自己回帰LLMの生成分布を誘導・スケールするサンプリングの枠組みであり、生成品質のスケーリングが目的で、計算を増やす方向の手法であって推論効率の機構ではない。",
+    "first_checked_at": "2026-12-09T22:31:37+00:00",
+    "last_checked_at": "2026-12-09T22:31:37+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Recipes for Steering and Scaling LLMs via Sampling"
+  },
+  "processed_at": "2026-12-09T22:31:37+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3d72c7e5b640",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

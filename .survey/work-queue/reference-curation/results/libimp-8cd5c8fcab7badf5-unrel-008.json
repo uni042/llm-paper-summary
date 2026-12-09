@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8cd5c8fcab7badf5-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2505.22586",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2505.22586",
+    "identity_tokens": [
+      "arXiv:2505.22586"
+    ],
+    "reason": "MLPベクトルを解釈可能な特徴へ分解し、概念に対応する方向をパラメータから除去する概念消去手法PISCESであり、知識編集であって推論システムではない。",
+    "first_checked_at": "2026-12-09T22:31:39+00:00",
+    "last_checked_at": "2026-12-09T22:31:39+00:00",
+    "linked_from": [
+      "worker-worklist discovery_review"
+    ],
+    "title": "Precise In-Parameter Concept Erasure in Large Language Models"
+  },
+  "processed_at": "2026-12-09T22:31:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8cd5c8fcab7b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
