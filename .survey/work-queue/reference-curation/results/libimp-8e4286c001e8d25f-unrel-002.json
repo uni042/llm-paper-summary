@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8e4286c001e8d25f-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1038/s41598-025-02299-y",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1038/s41598-025-02299-y",
+    "identity_tokens": [
+      "DOI:10.1038/s41598-025-02299-y"
+    ],
+    "reason": "タイトル先行走査の対象で、タイトル自体が網膜疾患（黄斑ドゥルーゼン等）の検出という眼科医療応用であることを明示しており、LLM推論システムとは異分野の主題であることがタイトルだけで明白なためunrelatedとした。",
+    "first_checked_at": "2026-12-09T01:12:26+00:00",
+    "last_checked_at": "2026-12-09T01:12:26+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2020-2006.16362-multi-head-attention-collaborate-instead-of-concatenate.md"
+    ],
+    "title": "Residual self-attention vision transformer for detecting acquired vitelliform lesions and age-related macular drusen"
+  },
+  "processed_at": "2026-12-09T01:12:26+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8e4286c001e8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ff21b5a220127982-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1145/3725843.3756046",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1145/3725843.3756046",
+    "identity_tokens": [
+      "DOI:10.1145/3725843.3756046"
+    ],
+    "reason": "要旨を確認した結果、本論文は拡散モデルのスパース性を利用するハードウェア加速S-DMAであり、対象は画像生成の拡散モデルでLLM推論ではないため、LLM推論システムへの直接貢献としては弱くborderlineとした。",
+    "first_checked_at": "2026-12-09T01:12:27+00:00",
+    "last_checked_at": "2026-12-09T01:12:27+00:00",
+    "linked_from": [
+      "papers/inference/13-sparse-attention/2021-0aaecf5ce8bb-sanger-a-co-design-framework-for-enabling-sparse-attention-using-reconfi.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "S-DMA: Sparse Diffusion Models Acceleration via Spatiality-Aware Prediction and Dimension-Adaptive Dataflow"
+  },
+  "processed_at": "2026-12-09T01:12:27+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ff21b5a22012",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

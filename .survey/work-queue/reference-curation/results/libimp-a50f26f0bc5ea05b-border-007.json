@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a50f26f0bc5ea05b-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/hpca47549.2020.00036",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/hpca47549.2020.00036",
+    "identity_tokens": [
+      "DOI:10.1109/hpca47549.2020.00036"
+    ],
+    "reason": "要旨を確認した結果、本論文は異種アクセラレータ向けテンソル分割AccParであり、対象はDNN学習側の並列化で推論実行系への特化度が低いため、LLM推論システムへの直接貢献としては弱くborderlineとした。",
+    "first_checked_at": "2026-12-09T01:12:26+00:00",
+    "last_checked_at": "2026-12-09T01:12:26+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2019-1807.08887-supporting-very-large-models-using-automatic-dataflow-graph-partitioning.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "AccPar: Tensor Partitioning for Heterogeneous Deep Learning Accelerators"
+  },
+  "processed_at": "2026-12-09T01:12:26+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a50f26f0bc5e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

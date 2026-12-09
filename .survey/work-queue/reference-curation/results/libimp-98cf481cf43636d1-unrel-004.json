@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-98cf481cf43636d1-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2509.24945",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2509.24945",
+    "identity_tokens": [
+      "arXiv:2509.24945"
+    ],
+    "reason": "要旨を確認した結果、本論文は冒頭で「The paradigm shift in large language models (LLMs) from instinctive responses to chain-of-thought (CoT) reason」と述べる主題を扱っており、学習・能力評価・応用・理論分析のいずれかが中心で、LLM推論システムへの直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T01:12:26+00:00",
+    "last_checked_at": "2026-12-09T01:12:26+00:00",
+    "linked_from": [
+      "papers/inference/13-sparse-attention/2025-2506.05333-kinetics-rethinking-test-time-scaling-laws.md"
+    ],
+    "title": "MobileLLM-R1: Exploring the Limits of Sub-Billion Language Model Reasoners with Open Training Recipes"
+  },
+  "processed_at": "2026-12-09T01:12:26+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-98cf481cf436",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
