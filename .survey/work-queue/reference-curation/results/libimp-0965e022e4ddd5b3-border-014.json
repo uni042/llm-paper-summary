@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0965e022e4ddd5b3-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2607.20791",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2607.20791",
+    "identity_tokens": [
+      "arXiv:2607.20791"
+    ],
+    "reason": "要旨冒頭『increasing the entropy of the token probability distribution via high temperatures has also been shown to weaken the model refusal response』。KVキャッシュを再利用する貪欲プローブで拒否挙動を保つデコード手法であり、デコード機構そのものだが目的が安全性維持で効率貢献は副次的なためborderlineとした。",
+    "first_checked_at": "2026-12-09T14:35:01+00:00",
+    "last_checked_at": "2026-12-09T14:35:01+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Refusal-Gated Decoding: Preserving Refusal Behavior Under High-Temperature Sampling"
+  },
+  "processed_at": "2026-12-09T14:35:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0965e022e4dd",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

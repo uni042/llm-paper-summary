@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0f74cffab22f5edf-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.11854",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.11854",
+    "identity_tokens": [
+      "arXiv:2611.11854"
+    ],
+    "reason": "要旨冒頭『Vision-language-action models pair a vision-language backbone with an action head』。VLAの視覚言語バックボーンと行動ヘッドを非同期分離して制御レートを推論遅延から切り離す構成であり、推論遅延対策だがロボット制御応用が主眼のためborderlineとした。",
+    "first_checked_at": "2026-12-09T14:35:01+00:00",
+    "last_checked_at": "2026-12-09T14:35:01+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Decoupled Asynchronous System for Humanoids (DASH): Latency-Agnostic Scaling of Vision-Language-Action Models for Humanoid Manipulation"
+  },
+  "processed_at": "2026-12-09T14:35:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0f74cffab22f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

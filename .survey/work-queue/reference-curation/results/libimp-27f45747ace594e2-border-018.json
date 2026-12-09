@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-27f45747ace594e2-border-018",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2603.01623",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2603.01623",
+    "identity_tokens": [
+      "arXiv:2603.01623"
+    ],
+    "reason": "要旨冒頭『Diffusion models have become the dominant tool for high-fidelity image and video generation, yet are critically bottlenecked by their inference speed』。拡散サンプリングの特徴キャッシュ再利用をスペクトル予測で拡張する高速化手法であり、推論高速化だが対象は拡散モデルのためborderlineとした。",
+    "first_checked_at": "2026-12-09T14:35:03+00:00",
+    "last_checked_at": "2026-12-09T14:35:03+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Adaptive Spectral Feature Forecasting for Diffusion Sampling Acceleration"
+  },
+  "processed_at": "2026-12-09T14:35:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-27f45747ace5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

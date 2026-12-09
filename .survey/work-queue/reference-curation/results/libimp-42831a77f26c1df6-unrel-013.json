@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-42831a77f26c1df6-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2606.20254",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2606.20254",
+    "identity_tokens": [
+      "arXiv:2606.20254"
+    ],
+    "reason": "要旨冒頭『recent studies have revealed a new security threat known as Quantization-Conditioned Backdoors』。量子化条件付きバックドアをタスク算術で除去する防御手法であり、量子化の応用だが主題はセキュリティ防御のためunrelatedとした。",
+    "first_checked_at": "2026-12-09T14:35:04+00:00",
+    "last_checked_at": "2026-12-09T14:35:04+00:00",
+    "linked_from": [],
+    "title": "Quantization as a Malicious Task: Removing Quantization-Conditioned Backdoors via Task Arithmetic"
+  },
+  "processed_at": "2026-12-09T14:35:04+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-42831a77f26c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

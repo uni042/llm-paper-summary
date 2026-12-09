@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-27f45747ace594e2-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1007/s44443-026-00870-9",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1007/s44443-026-00870-9",
+    "identity_tokens": [
+      "DOI:10.1007/s44443-026-00870-9"
+    ],
+    "reason": "要旨冒頭『The rapid proliferation of GPU-free consumer edge robots』。家庭用エッジロボットのナビゲーションにRLとLLMを組み合わせる応用研究であり、推論機構の提案ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T14:35:03+00:00",
+    "last_checked_at": "2026-12-09T14:35:03+00:00",
+    "linked_from": [],
+    "title": "Toward edge-intelligent consumer robots: a decoupled RL–LLM architecture for robust navigation under partial observability"
+  },
+  "processed_at": "2026-12-09T14:35:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-27f45747ace5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

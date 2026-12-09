@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-42831a77f26c1df6-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.07750",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.07750",
+    "identity_tokens": [
+      "arXiv:2605.07750"
+    ],
+    "reason": "要旨冒頭『Modern large language model workloads put increasing demands on parallel compute capability』。LLMワークロードを想定した多コアアクセラレータの高速な性能モデリング手法であり、推論ハードウェア設計の評価手法にとどまるためborderlineとした。",
+    "first_checked_at": "2026-12-09T14:35:04+00:00",
+    "last_checked_at": "2026-12-09T14:35:04+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Accelerating Precise End-to-End Simulation: Latency-Sensitive Many-core System Modeling"
+  },
+  "processed_at": "2026-12-09T14:35:04+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-42831a77f26c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-173dfc0c88c6616c-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2604.23375",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2604.23375",
+    "identity_tokens": [
+      "arXiv:2604.23375"
+    ],
+    "reason": "タイトルを確認した結果、本論文は医用画像解析向けモデル圧縮という医療画像応用を対象としており、タイトル自体に異分野応用主題が明示されLLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T14:35:02+00:00",
+    "last_checked_at": "2026-12-09T14:35:02+00:00",
+    "linked_from": [],
+    "title": "Hierarchical Spatio-Channel Clustering for Efficient Model Compression in Medical Image Analysis"
+  },
+  "processed_at": "2026-12-09T14:35:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-173dfc0c88c6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

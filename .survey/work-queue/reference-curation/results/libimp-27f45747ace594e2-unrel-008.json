@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-27f45747ace594e2-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.03010",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.03010",
+    "identity_tokens": [
+      "arXiv:2610.03010"
+    ],
+    "reason": "要旨冒頭『Large language models are increasingly used in software engineering, including agentic systems』。エージェント型LLMの精度・レイテンシ・エネルギー消費を比較する実証研究で、推論システムの新たな機構の提案ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T14:35:03+00:00",
+    "last_checked_at": "2026-12-09T14:35:03+00:00",
+    "linked_from": [],
+    "title": "Engineering Sustainable Agents: A Systematic Comparison of Agentic LLMs for Developer Workflows"
+  },
+  "processed_at": "2026-12-09T14:35:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-27f45747ace5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

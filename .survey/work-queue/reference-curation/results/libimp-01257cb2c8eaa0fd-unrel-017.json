@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-01257cb2c8eaa0fd-unrel-017",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2607.25650",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2607.25650",
+    "identity_tokens": [
+      "arXiv:2607.25650"
+    ],
+    "reason": "要旨冒頭『The power demands of large-scale AI training increasingly exceed the capacity of any single data center』。地理分散学習のエネルギー効率を階層集約で改善する学習システムであり、推論ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T14:35:01+00:00",
+    "last_checked_at": "2026-12-09T14:35:01+00:00",
+    "linked_from": [],
+    "title": "PowerScale: Energy-Efficient Geo-Distributed Model Training with Federated Datacenter Power"
+  },
+  "processed_at": "2026-12-09T14:35:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-01257cb2c8ea",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

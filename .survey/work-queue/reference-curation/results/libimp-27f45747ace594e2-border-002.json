@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-27f45747ace594e2-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/infocom52122.2024.10621164",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/infocom52122.2024.10621164",
+    "identity_tokens": [
+      "DOI:10.1109/infocom52122.2024.10621164"
+    ],
+    "reason": "要旨冒頭『how pre-trained LLMs can be fine-tuned to tailor to specific needs of enterprises』。LLMをクライアント端末へ分割配置する分散微調整パラダイムで配置・通信の最適化を含むが、対象は学習側のシステムであり推論サービングではないためborderlineとした。",
+    "first_checked_at": "2026-12-09T14:35:02+00:00",
+    "last_checked_at": "2026-12-09T14:35:02+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Titanic: Towards Production Federated Learning with Large Language Models"
+  },
+  "processed_at": "2026-12-09T14:35:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-27f45747ace5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

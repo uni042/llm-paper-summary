@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0f74cffab22f5edf-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2311.04604",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2311.04604",
+    "identity_tokens": [
+      "arXiv:2311.04604"
+    ],
+    "reason": "要旨冒頭『Distributed learning and adaptation have received significant interest』。非同期メッセージパッシングとゼロ次最適化による分散学習の理論・応用研究であり、推論とは無関係のためunrelatedとした。",
+    "first_checked_at": "2026-12-09T14:35:02+00:00",
+    "last_checked_at": "2026-12-09T14:35:02+00:00",
+    "linked_from": [],
+    "title": "Asynchronous Message-Passing and Zeroth-Order Optimization Based Distributed Learning With a Use-Case in Resource Allocation in Communication Networks"
+  },
+  "processed_at": "2026-12-09T14:35:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0f74cffab22f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

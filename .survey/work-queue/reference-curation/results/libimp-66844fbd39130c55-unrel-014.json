@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-66844fbd39130c55-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2509.24425",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2509.24425",
+    "identity_tokens": [
+      "arXiv:2509.24425"
+    ],
+    "reason": "要旨冒頭『The proliferation of Internet-of-Things devices has led to an unprecedented volume of multivariate time series data』。時系列分類向け二値ハイパーディメンショナルTransformerの提案であり、時系列応用のためunrelatedとした。",
+    "first_checked_at": "2026-12-09T14:35:05+00:00",
+    "last_checked_at": "2026-12-09T14:35:05+00:00",
+    "linked_from": [],
+    "title": "BiHDTrans: binary hyperdimensional transformer for efficient multivariate time series classification"
+  },
+  "processed_at": "2026-12-09T14:35:05+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-66844fbd3913",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

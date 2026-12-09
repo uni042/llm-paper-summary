@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cc3a4d8173d068a7-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:f8998ca6daa438eada7875ca4823df0661121602",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:f8998ca6daa438eada7875ca4823df0661121602",
+    "identity_tokens": [
+      "SemanticScholar:f8998ca6daa438eada7875ca4823df0661121602"
+    ],
+    "reason": "要旨を確認した結果、本論文は「Distributed machine learning (ML) can bring more computational resources to bear than single-machine learning」という分散学習の提案で、全結合ネットワークを狭いサブネットワークに分解して局所学習するIndependent Subnet Trainingにより学習時間を短縮するものであり、対象は学習そのものの分散化であって推論・サービングの機構ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T14:35:07+00:00",
+    "last_checked_at": "2026-12-09T14:35:07+00:00",
+    "linked_from": [],
+    "title": "Distributed Learning of Deep Neural Networks using Independent Subnet Training"
+  },
+  "processed_at": "2026-12-09T14:35:07+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cc3a4d8173d0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

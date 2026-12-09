@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a71e6a79bb4a7559-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/icetisi67983.2025.11405876",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/icetisi67983.2025.11405876",
+    "identity_tokens": [
+      "DOI:10.1109/icetisi67983.2025.11405876"
+    ],
+    "reason": "要旨冒頭『the Grouped Query Attention StoryTeller, a GPT-3-based generative model designed to produce educational narratives』。教育用物語生成モデルの学習研究であり、GQAは効率の主張にとどまり応用主目的のためunrelatedとした。",
+    "first_checked_at": "2026-12-09T14:35:07+00:00",
+    "last_checked_at": "2026-12-09T14:35:07+00:00",
+    "linked_from": [],
+    "title": "Grouped Query Attention for Dual-Output Generative Modeling: Narrative and Visual Prompt Generation in Educational Storytelling"
+  },
+  "processed_at": "2026-12-09T14:35:07+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a71e6a79bb4a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

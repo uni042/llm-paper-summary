@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0965e022e4ddd5b3-border-009",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/tcad.2025.3604731",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/tcad.2025.3604731",
+    "identity_tokens": [
+      "DOI:10.1109/tcad.2025.3604731"
+    ],
+    "reason": "要旨冒頭『Deep neural networks compressed using Tensor-Train decomposition significantly reduce model size』。テンソルトレイン形式DNNの推論をRRAM計算メモリで高速化する設計であり、推論ハードウェアだが汎用DNN対象のためborderlineとした。",
+    "first_checked_at": "2026-12-09T14:35:01+00:00",
+    "last_checked_at": "2026-12-09T14:35:01+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "TT-RRAM: Joint Improvement of Sparsity and Repetition in Tensor-Train Inference With Fused Processing on RRAM Accelerators"
+  },
+  "processed_at": "2026-12-09T14:35:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0965e022e4dd",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

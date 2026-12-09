@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1229270f677c583a-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1145/3795077.3795111",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1145/3795077.3795111",
+    "identity_tokens": [
+      "DOI:10.1145/3795077.3795111"
+    ],
+    "reason": "要旨冒頭『The shift from cloud-based to on-device large language model inference is transforming mobile software engineering』。オンデバイスLLM関連特許の動向分析であり、技術的貢献の提案ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T14:35:02+00:00",
+    "last_checked_at": "2026-12-09T14:35:02+00:00",
+    "linked_from": [],
+    "title": "Mapping the Patent Frontier of On-Device LLMs in Mobile Software Engineering"
+  },
+  "processed_at": "2026-12-09T14:35:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1229270f677c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

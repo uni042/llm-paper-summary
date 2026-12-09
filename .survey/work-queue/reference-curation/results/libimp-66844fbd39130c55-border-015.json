@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-66844fbd39130c55-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2603.22280",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2603.22280",
+    "identity_tokens": [
+      "arXiv:2603.22280"
+    ],
+    "reason": "要旨冒頭『Vision-Language-Action models map visual observations and language instructions directly to robotic actions』。視覚・言語CoTの並列推論で自己回帰デコードの遅延に対処するVLA手法であり、推論遅延対策を含むがロボットモデル手法のためborderlineとした。",
+    "first_checked_at": "2026-12-09T14:35:05+00:00",
+    "last_checked_at": "2026-12-09T14:35:05+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "DualCoT-VLA: Visual-Linguistic Chain of Thought via Parallel Reasoning for Vision-Language-Action Models"
+  },
+  "processed_at": "2026-12-09T14:35:05+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-66844fbd3913",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

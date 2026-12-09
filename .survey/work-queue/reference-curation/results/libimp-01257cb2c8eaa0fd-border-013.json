@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-01257cb2c8eaa0fd-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/tcsi.2025.3649659",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/tcsi.2025.3649659",
+    "identity_tokens": [
+      "DOI:10.1109/tcsi.2025.3649659"
+    ],
+    "reason": "要旨冒頭『The deployment of large language models is critically dependent on the key-value cache』。KVキャッシュ用SRAMのBTI劣化を検出・管理する回路設計であり、KVキャッシュ基盤に直接関係するが主題は信頼性であり推論性能機構ではないためborderlineとした。",
+    "first_checked_at": "2026-12-09T14:35:00+00:00",
+    "last_checked_at": "2026-12-09T14:35:00+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Design of an Aging-Aware Memory With BTI-Mitigated SA and System-Visible Lifetime Management"
+  },
+  "processed_at": "2026-12-09T14:35:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-01257cb2c8ea",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

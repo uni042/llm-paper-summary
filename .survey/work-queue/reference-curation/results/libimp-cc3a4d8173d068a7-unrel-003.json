@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cc3a4d8173d068a7-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:34762f88cc4df2e83ecdb67ec04bf07e47ed68e4",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:34762f88cc4df2e83ecdb67ec04bf07e47ed68e4",
+    "identity_tokens": [
+      "SemanticScholar:34762f88cc4df2e83ecdb67ec04bf07e47ed68e4"
+    ],
+    "reason": "要旨を確認した結果、本論文は「Attention is a key mechanism for information selection in both biological brains and many state-of-the-art deep neural networks」という読解課題におけるTransformerの注意分布と人間の眼球運動の類似を分析した認知科学寄りの研究であり、推論システムの機構への貢献ではなく能力・挙動の分析にとどまるためunrelatedとした。",
+    "first_checked_at": "2026-12-09T12:36:45+00:00",
+    "last_checked_at": "2026-12-09T14:35:07+00:00",
+    "linked_from": [],
+    "title": "Deep Neural Networks Evolve Human-like Attention Distribution during Reading Comprehension"
+  },
+  "processed_at": "2026-12-09T14:35:07+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cc3a4d8173d0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

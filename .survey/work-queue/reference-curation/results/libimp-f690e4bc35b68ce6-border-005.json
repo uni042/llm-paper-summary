@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f690e4bc35b68ce6-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2209.02882",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2209.02882",
+    "identity_tokens": [
+      "arXiv:2209.02882"
+    ],
+    "reason": "要旨冒頭『Sparse compiler is a promising solution for sparse tensor algebra optimization』。GPU向け疎テンソル代数コンパイラの最適化手法であり、カーネル／コンパイラ基盤として関連するがLLM推論固有ではないためborderlineとした。",
+    "first_checked_at": "2026-12-09T14:35:08+00:00",
+    "last_checked_at": "2026-12-09T14:35:08+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Sgap: towards efficient sparse tensor algebra compilation for GPU"
+  },
+  "processed_at": "2026-12-09T14:35:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f690e4bc35b6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f690e4bc35b68ce6-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.21608",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.21608",
+    "identity_tokens": [
+      "arXiv:2611.21608"
+    ],
+    "reason": "要旨冒頭『Language models typically increase per-token computation through deeper or looped layers』。トークン方向に持続する潜在ストリームが注意・KVキャッシュ書込み・デコードを条件付ける言語モデルアーキテクチャであり、推論機構と結びつくが主眼はモデリング性能のためborderlineとした。",
+    "first_checked_at": "2026-12-09T14:35:08+00:00",
+    "last_checked_at": "2026-12-09T14:35:08+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Latent Lattice Language Models"
+  },
+  "processed_at": "2026-12-09T14:35:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f690e4bc35b6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

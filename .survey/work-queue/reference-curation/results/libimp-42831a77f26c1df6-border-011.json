@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-42831a77f26c1df6-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2304.08594",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2304.08594",
+    "identity_tokens": [
+      "arXiv:2304.08594"
+    ],
+    "reason": "要旨冒頭『Multi-task learning represents an effective approach where multiple tasks share an encoder』。入力依存の適応的推論方策で共有エンコーダの不要計算を省く枠組みであり、動的推論に関連するが対象はAR向け視覚マルチタスクのためborderlineとした。",
+    "first_checked_at": "2026-12-09T14:35:04+00:00",
+    "last_checked_at": "2026-12-09T14:35:04+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "AdaMTL: Adaptive Input-dependent Inference for Efficient Multi-Task Learning"
+  },
+  "processed_at": "2026-12-09T14:35:04+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-42831a77f26c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

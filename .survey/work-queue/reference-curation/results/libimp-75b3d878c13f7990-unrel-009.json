@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-75b3d878c13f7990-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:7cb50ca998c4f2e92d865940edca0fad180418de",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:7cb50ca998c4f2e92d865940edca0fad180418de",
+    "identity_tokens": [
+      "SemanticScholar:7cb50ca998c4f2e92d865940edca0fad180418de"
+    ],
+    "reason": "タイトルを確認した結果、本レコードは生物医学画像解析と計算物理学のための深層学習の学習改善という異分野応用における学習手法の研究であり、LLM推論システムとは無関係なことがタイトル自体に明示されているため、タイトル先行走査でunrelatedとした。",
+    "first_checked_at": "2026-12-09T14:35:05+00:00",
+    "last_checked_at": "2026-12-09T14:35:05+00:00",
+    "linked_from": [],
+    "title": "Improving training of deep learning for biomedical image analysis and computational physics"
+  },
+  "processed_at": "2026-12-09T14:35:05+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-75b3d878c13f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
