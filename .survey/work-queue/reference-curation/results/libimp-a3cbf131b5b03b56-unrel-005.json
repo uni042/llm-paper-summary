@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a3cbf131b5b03b56-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2503.04779",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2503.04779",
+    "identity_tokens": [
+      "arXiv:2503.04779"
+    ],
+    "reason": "要旨を確認した結果、本論文は形式仕様推論タスクFormalBenchを構築しLLMのプログラム意味論推論能力を包括的に評価するベンチマーク研究であるもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T08:35:17+00:00",
+    "last_checked_at": "2026-12-09T08:35:17+00:00",
+    "linked_from": [],
+    "title": "Can LLMs Reason About Program Semantics? A Comprehensive Evaluation of LLMs on Formal Specification Inference"
+  },
+  "processed_at": "2026-12-09T08:35:17+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a3cbf131b5b0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

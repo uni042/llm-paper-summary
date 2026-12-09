@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-95f44a3312e056fc-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2410.07263",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2410.07263",
+    "identity_tokens": [
+      "arXiv:2410.07263"
+    ],
+    "reason": "要旨を確認した結果、本論文はメモリ拡張Transformerが一次最適化法の全体を実装できることを示し、混合専門家によるテスト時適応へ展開する理論研究であるもので、推論との関連はあるが機構の具体性・直接性が薄いためborderlineとした。",
+    "first_checked_at": "2026-12-09T08:35:16+00:00",
+    "last_checked_at": "2026-12-09T08:35:16+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Toward generalizable learning of all (linear) first-order methods via memory augmented Transformers"
+  },
+  "processed_at": "2026-12-09T08:35:16+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-95f44a3312e0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

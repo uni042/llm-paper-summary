@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4ce31c5221cead1f-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2511.17876",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2511.17876",
+    "identity_tokens": [
+      "arXiv:2511.17876"
+    ],
+    "reason": "要旨を確認した結果、本論文は発散的思考の指標で報酬を与える強化学習により言語モデルの物語生成やコード生成の創造性を高める学習枠組みを提案するもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T08:35:14+00:00",
+    "last_checked_at": "2026-12-09T08:35:14+00:00",
+    "linked_from": [],
+    "title": "Training Emergent Joint Associations: A Reinforcement Learning Approach to Creative Thinking in Language Models"
+  },
+  "processed_at": "2026-12-09T08:35:14+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4ce31c5221ce",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

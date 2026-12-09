@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4ce31c5221cead1f-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2512.22337",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2512.22337",
+    "identity_tokens": [
+      "arXiv:2512.22337"
+    ],
+    "reason": "要旨を確認した結果、本論文はLoRAによる教師あり微調整で生じる壊滅的な能力劣化を、初期モデルとのKLダイバージェンス罰則と近似リプレイで抑える学習手順を提案するもので、学習側の手順が中心であり推論実行系への直接の貢献は薄いためborderlineとした。",
+    "first_checked_at": "2026-12-09T08:35:14+00:00",
+    "last_checked_at": "2026-12-09T08:35:14+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "The Effectiveness of Approximate Regularized Replay for Efficient Supervised Fine-Tuning of Large Language Models"
+  },
+  "processed_at": "2026-12-09T08:35:14+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4ce31c5221ce",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

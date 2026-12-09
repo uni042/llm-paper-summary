@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4ce31c5221cead1f-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.3103/s1060992x25601770",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.3103/s1060992x25601770",
+    "identity_tokens": [
+      "DOI:10.3103/s1060992x25601770"
+    ],
+    "reason": "要旨を確認した結果、本論文は反伝播を使わず順伝播のみで勾配を近似するゼロ次最適化手法12種をLLM微調整のメモリ使用量と品質の観点から比較評価するもので、内容は分析・評価・計測にとどまり推論機構の提案はないためborderlineとした。",
+    "first_checked_at": "2026-12-09T08:35:14+00:00",
+    "last_checked_at": "2026-12-09T08:35:14+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Performance Study of Modern Zeroth-Order Optimization Methods for LLM Fine-Tuning"
+  },
+  "processed_at": "2026-12-09T08:35:14+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4ce31c5221ce",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

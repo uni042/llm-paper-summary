@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a3cbf131b5b03b56-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2602.00062",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2602.00062",
+    "identity_tokens": [
+      "arXiv:2602.00062"
+    ],
+    "reason": "要旨を確認した結果、本論文は逆伝播を局所損失で分離し層ごとの勾配を同時計算するモデル並列学習SCPLでニューラルネットワークの学習スループットを高めるもので、学習側の手順が中心であり推論実行系への直接の貢献は薄いためborderlineとした。",
+    "first_checked_at": "2026-12-09T08:35:17+00:00",
+    "last_checked_at": "2026-12-09T08:35:17+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "SCPL: Enhancing Neural Network Training Throughput with Decoupled Local Losses and Model Parallelism"
+  },
+  "processed_at": "2026-12-09T08:35:17+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a3cbf131b5b0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-95f44a3312e056fc-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2407.07848",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2407.07848",
+    "identity_tokens": [
+      "arXiv:2407.07848"
+    ],
+    "reason": "要旨を確認した結果、本論文はReLU TransformerのMLP活性化疎性が層と学習過程でどう変化するかを分析し疎性活用への含意を論じるもので、内容は分析・評価・計測にとどまり推論機構の提案はないためborderlineとした。",
+    "first_checked_at": "2026-12-09T08:35:16+00:00",
+    "last_checked_at": "2026-12-09T08:35:16+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Uncovering Layer-Dependent Activation Sparsity Patterns in ReLU Transformers"
+  },
+  "processed_at": "2026-12-09T08:35:16+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-95f44a3312e0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
