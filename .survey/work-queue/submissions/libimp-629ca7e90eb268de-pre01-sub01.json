@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "SPARE: State-Aware Recurrent Memory Compression for Efficient Hybrid Language Models",
+      "source_url": "https://arxiv.org/abs/2611.07552",
+      "year": 2026,
+      "published": "2026-11-05",
+      "venue": null,
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Modern hybrid language models increasingly incorporate recurrent architectures, including gated linear attention and selective state-space models, to improve inference efficiency. While these architectures summarize historical information in fixed-size states, recurrent memory often exhibits substantial low-rank redundancy, offering opportunities for further compression. To exploit this redundancy, we introduce SPARE (State Projection for Accelerated Recurrent Execution), a training-free framework that compresses recurrent memory into fixed low-dimensional subspaces. SPARE constructs these subspaces through principal component analysis of recurrent-state statistics and supports rank allocation across layers and heads. Crucially, SPARE maintains and updates recurrent states directly in the compact space, enabling efficient recurrent reads and writes without online decomposition or dense-state reconstruction. This design reduces both recurrent-state memory traffic and per-request storage, improving decoding efficiency and supporting higher inference concurrency. Across two hybrid language models, OLMo Hybrid 7B and Granite 4.0 H-Small, SPARE achieves 4-fold recurrent-state compression and up to 2.00x peak full-model decoding throughput, while preserving or improving six-task average retrieval accuracy with its quality-oriented configuration.",
+      "identifiers": [
+        "SemanticScholar:a49abc64c4850cd6d43b34a57b57949cfddf0727"
+      ],
+      "semantic_scholar_id": "a49abc64c4850cd6d43b34a57b57949cfddf0727",
+      "canonical_id": "arXiv:2611.07552",
+      "arxiv_id": "2611.07552",
+      "authors": [
+        "Ke Wan",
+        "Zai-Yi Zheng",
+        "Chen Chen"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 34,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨冒頭「Modern hybrid language models increasingly incorporate 」を確認した結果、本論文は回帰状態の低ランク冗長性を利用し線形注意デコーディングを高速化するSPAREを提案するもので、LLM推論システムへ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "SptcAttn: Accelerating Long-Context Attention with Diagonal Stripes using Sparse Tensor Core",
+      "source_url": "https://doi.org/10.1145/3828523.3857028",
+      "year": 2026,
+      "published": "2026-11-14",
+      "venue": "Proceedings of the 2026 ACM SIGOPS Annual Technical Conference",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Long-context LLM inference is increasingly bottlenecked by attention, whose computational cost grows quadratically with sequence length. To alleviate this, recent research has proposed various sparse attention methods that compute only the important regions of the attention matrix. However, on GPUs, this selection operates at block granularity, where each block is either fully computed or entirely skipped. Blocks that partially overlap the selected regions still compute all entries inside them, introducing redundant work. We observe that this redundancy is not random but inherits the geometric structure of the selected pattern, creating an opportunity for hardware-accelerated sparse execution. We present SptcAttn, a system that exploits this band structure by losslessly mapping it to the 2:4 structured sparsity format of Sparse Tensor Cores (SpTCs), without discarding any score selected by the sparse attention pattern. SptcAttn combines three mechanisms: (1) a deterministic column permutation that converts band matrices into SpTC-compatible layout, (2) a block pair selection strategy that constructs well-formed band tiles from diagonal stripes without tile overlap, and (3) kernel integration that absorbs the permutation and metadata preparation into the fused FlashAttention pipeline without explicit data movement. SptcAttn achieves up to 1.55 × kernel speedup over the fastest existing sparse kernel. In end-to-end prefill, it preserves the accuracy of the underlying sparse-attention method and achieves an additional 1.06 × –1.08 × speedup over MInference for sequence lengths of 200K–500K, with a 6.58 × speedup over the dense-attention baseline at a sequence length of 500K.",
+      "identifiers": [
+        "SemanticScholar:8e4eac9c9e7c00dccd341621d95bc9f748a4832a"
+      ],
+      "semantic_scholar_id": "8e4eac9c9e7c00dccd341621d95bc9f748a4832a",
+      "doi": "10.1145/3828523.3857028",
+      "canonical_id": "DOI:10.1145/3828523.3857028",
+      "authors": [
+        "Chen-Peng Wu",
+        "Qi-Qi Gu",
+        "Heng Shi",
+        "Jian-Guo Yao",
+        "Hai-Bing Guan"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 25,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨冒頭「Long-context LLM inference is increasingly bottlenecked」を確認した結果、本論文は対角ストライプと疎テンソルコアで長コンテキストLLM推論の注意計算を高速化するSptcAttnを提案するもので、LLM推論システムへ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-629ca7e90eb2",
+    "round": "libimp-629ca7e90eb268de-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 2,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-629ca7e90eb268de-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-629ca7e90eb268de-pre01.json",
+    "receipt": "sha256:6135d292a4fc80da35288ecf9d46fb1d67b6fa1a6f0be6225d71bf7e790c3ac8"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-629ca7e90eb2",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

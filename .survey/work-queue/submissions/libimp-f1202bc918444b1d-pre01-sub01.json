@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Empowering Edge Devices With Processing-in-Memory for On-Device Language Inference",
+      "source_url": "https://doi.org/10.1109/LES.2025.3538827",
+      "year": 2025,
+      "published": "2025-08-01",
+      "venue": "IEEE Embedded Systems Letters",
+      "citation_count": 5,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The rapid advancement of deep learning (DL) models has led to a pressing need for efficient on-device DL solutions, particularly for edge devices with limited resources. processing-in-memory (PIM) technology is considered a promising technology to address the worsening memory wall problem by integrating processing capabilities directly into memory modules. This letter evaluates the potential of Samsung PIM technology in enhancing the performance of on-device language inference. We assess the impact of PIM on the inference stage of three transformer models, Gemma, Qwen2, and TinyBERT demonstrating an average 1.92x speed-up in end-to-end latency compared to CPU by offloading all linear layers to PIM. Notably, Qwen2, which has characteristics favorable to PIM, achieves a 1.25x speed-up in end-to-end latency compared to GPU. Our findings emphasize the importance of understanding model characteristics for effective PIM deployment. The results demonstrate the PIM solution’s efficiency in enabling on-device language models and its edge deployment potential.",
+      "identifiers": [
+        "SemanticScholar:dfc74c16c38a9c0e3374ba94c9571e53dbbdc3fd"
+      ],
+      "semantic_scholar_id": "dfc74c16c38a9c0e3374ba94c9571e53dbbdc3fd",
+      "doi": "10.1109/LES.2025.3538827",
+      "canonical_id": "DOI:10.1109/LES.2025.3538827",
+      "authors": [
+        "Ji-Min Lee",
+        "Soonhoi Ha"
+      ],
+      "priority": 5,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 5,
+        "citation_count": 5,
+        "total": 5,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 495,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文はオンデバイス言語推論のメモリウォールに対し、Samsung PIMで線形層をオフロードする効果をGemma・Qwen2・TinyBERTの推論段で実測し、CPU比で平均1.92倍のエンドツーエンド高速化を示しており、オンデバイスLLM推論のアクセラレーションへ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-f1202bc91844",
+    "round": "libimp-f1202bc918444b1d-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-f1202bc918444b1d-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-f1202bc918444b1d-pre01.json",
+    "receipt": "sha256:80229bca48ef477c4dfd79626a1812870f9ee5b6ea28cb60bf386d09222f54c0"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-f1202bc91844",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

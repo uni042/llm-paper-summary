@@ -1,0 +1,81 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261209-c2freshC-r02::provider-gap",
+  "reference_main_sha": "5b854bc1f9f2a429fe9ab00eb4f92ceeb88f5bd7",
+  "record_count": 4,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2505.20776",
+      "identity_tokens": [
+        "arXiv:2505.20776"
+      ],
+      "title": "SpecExtend: A Drop-in Enhancement for Speculative Decoding of Long Sequences",
+      "reason": "要旨を確認した結果、本論文は投機的デコードが長系列で劣化する問題に対し、FlashAttentionとHybrid Tree Attentionでプリフィルと検証を高速化し、ターゲットモデルの注意スコアでドラフトモデル向けKVキャッシュ追い出しを行うSpecExtendを学習なしで提案し高速化を示しており、投機的デコードへ直接貢献するためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2505.20776",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T17:30:00+09:00",
+      "last_checked_at": "2026-12-09T17:30:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 1
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1016/j.future.2026.108735",
+      "identity_tokens": [
+        "DOI:10.1016/j.future.2026.108735"
+      ],
+      "title": "Data-driven optimization of GPU efficiency for distributed LLM-adapter serving",
+      "reason": "要旨を確認した結果、本論文は多数のLoRAアダプタを同時提供する分散サービングでGPU台数最小化が未開拓な問題に対し、実サービング挙動から学習した性能予測とデジタルツインでアダプタ配置を計算するパイプラインを提案しており、LLMアダプタ・サービングの配置最適化へ直接貢献するためacceptとした。",
+      "source_url": "https://doi.org/10.1016/j.future.2026.108735",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T17:30:00+09:00",
+      "last_checked_at": "2026-12-09T17:30:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 3
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/LCA.2026.3679449",
+      "identity_tokens": [
+        "DOI:10.1109/LCA.2026.3679449"
+      ],
+      "title": "Xami: Expert-Aware Adaptive Compression for Mixture-of-Experts on Sparse Tensor Cores",
+      "reason": "要旨を確認した結果、本論文はMoEの全専門家保持によるメモリ負荷に対し、ルーティングの不均一性を利用して専門家ごとに構造化スパース度を変える適応圧縮Xamiを2:4スパース・テンソルコア互換で提案し圧縮率と推論スループットを両立しており、MoE推論圧縮へ直接貢献するためacceptとした。",
+      "source_url": "https://doi.org/10.1109/LCA.2026.3679449",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T17:30:00+09:00",
+      "last_checked_at": "2026-12-09T17:30:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 27
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2610.15159",
+      "identity_tokens": [
+        "arXiv:2610.15159"
+      ],
+      "title": "Beyond Adjacent Layers: Graph-Guided Layer Fusion for Compressing Large Language Models",
+      "reason": "要旨を確認した結果、本論文はLLMの深さ圧縮が隣接層の冗長性しか見ない問題に対し、全層ペアのCKA類似度グラフから機能的に等価な非隣接層クラスタを検出して層融合するFCMを提案しLoRAで回復しており、LLM深さ圧縮へ直接貢献するためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2610.15159",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T17:30:00+09:00",
+      "last_checked_at": "2026-12-09T17:30:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 36
+    }
+  ],
+  "parent_run_key": "muse-20261209-c2freshC-r02",
+  "chunk_index": 2,
+  "chunk_count": 3,
+  "source_record_count": 59,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261209-c2freshC-r02--chunk-0002-of-0003.json",
+  "provider_gap_ids": [
+    "DOI:10.1016/j.future.2026.108735",
+    "DOI:10.1109/lca.2026.3679449",
+    "arXiv:2505.20776",
+    "arXiv:2610.15159"
+  ]
+}
