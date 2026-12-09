@@ -2591,7 +2591,7 @@
 ### 3年前（2024-01〜2024-12）
 
 - **2024-07 · [DistServe: Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving](2024-2401.09670-distserve-disaggregating-prefill-decoding-goodput.md)**  
-  実装：[✓](https://github.com/LLMServe/DistServe) ・ リポジトリ内被引用：804  
+  実装：[✓](https://github.com/LLMServe/DistServe) ・ リポジトリ内被引用：805  
   DistServeは、二段階を異なるGPU群へ分離し、事前入力処理側と逐次復号側の装置配分、モデル並列化、要求の束ね方を独立に決める。OSDI 2024の論文は、四ノード・計32台のA100 80GBを用い、OPT-13B、OPT-66B、OPT-175Bと三種のアプリケーションを評価した。
 
 - **2024-03 · [Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve](2024-2403.02310-sarathi-serve-chunked-prefills-stall-free-scheduling.md)**  
@@ -2691,7 +2691,7 @@
   異種GPUとネットワークを容量付き有向グラフへ写像し、最大流を目的に層配置をMILPで決め、最大流比率に沿って要求ごとの経路を選ぶことで、固定パイプラインの遊休GPUと通信混雑を減らすLLMサービング方式。
 
 - **2024-10 · [GraphRouter: A Graph-based Router for LLM Selections](2024-2410.03834-graphrouter-a-graph-based-router-for-llm-selections.md)**  
-  実装：[✓](https://github.com/ulab-uiuc/GraphRouter) ・ リポジトリ内被引用：42  
+  実装：[✓](https://github.com/ulab-uiuc/GraphRouter) ・ リポジトリ内被引用：43  
   常に最大モデルを使うと費用が高く、常に最小モデルを使うと精度が不足する。従来の二択ルータやモデル名だけを埋め込む方式では、候補モデルが増えた場合や新しいモデルが登場した場合に適切な選択が難しい。原著の主表では、品質と費用を同等に重視した条件の報酬が0.209となり、比較対象の最高0.196を上回った。
 
 - **2024-04 · [Mélange: Cost Efficient Large Language Model Serving by Exploiting GPU Heterogeneity](2024-2404.14527-m-lange-cost-efficient-large-language-model-serving-by-exploiting-gpu-he.md)**  
@@ -2898,6 +2898,10 @@
   実装：[✓](https://github.com/mehransi/Themis) ・ リポジトリ内被引用：1  
   推論パイプラインの負荷急増時は100ms未満で追従するインプレース垂直スケーリングで吸収し、LSTMが負荷安定を検知すると高効率な1コア多数の水平スケーリングへ移行する二段階オートスケーリング基盤Themis。
 
+- **2024-06 · [PrivacyRestore: Privacy-Preserving Inference in Large Language Models via Privacy Removal and Restoration](2024-2406.01394-privacyrestore-privacy-preserving-inference-in-large-language-models-via.md)**  
+  実装：[✓](https://github.com/wjw136/PrivacyRestore) ・ リポジトリ内被引用：1  
+  クライアントで機微スパンを削除し単一ノイズ付きメタベクトル経由でサーバの共通上位K注意ヘッドをステアリング復元することで定数プライバシー予算2εと元速度の64〜78%を両立するPrivacyRestore。
+
 - **2024-11 · [Xinference: Making Large Model Serving Easy](2024-41bad074b1b0-xinference-making-large-model-serving-easy.md)**  
   実装：[✓](https://github.com/xorbitsai/inference) ・ リポジトリ内被引用：0  
   コード記述なしの起動と全ライフサイクル管理、複数推論エンジン統合、アクター方式の複製管理と自前の継続バッチングで、素のエンジン比3.64%以内の損失と16複製までのほぼ線形な拡張を両立する大規模モデルサービング基盤Xinference。
@@ -2929,10 +2933,6 @@
 - **2024-06 · [VELO: A Vector Database-Assisted Cloud-Edge Collaborative LLM QoS Optimization Framework](2024-2406.13399-velo-a-vector-database-assisted-cloud-edge-collaborative-llm-qos-optimiz.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   エッジにベクトルデータベースを置いて過去の質問応答を再利用し、多エージェント強化学習がリクエスト特徴と検索結果を見て即答・増強・直接依頼を使い分けることで、モデルを改変せずに報酬を最大14.59パーセント上げたクラウドとエッジの協調枠組み。
-
-- **2024-06 · [PrivacyRestore: Privacy-Preserving Inference in Large Language Models via Privacy Removal and Restoration](2024-2406.01394-privacyrestore-privacy-preserving-inference-in-large-language-models-via.md)**  
-  実装：[✓](https://github.com/wjw136/PrivacyRestore) ・ リポジトリ内被引用：0  
-  クライアントで機微スパンを削除し単一ノイズ付きメタベクトル経由でサーバの共通上位K注意ヘッドをステアリング復元することで定数プライバシー予算2εと元速度の64〜78%を両立するPrivacyRestore。
 
 - **2024-06 · [Fast Graph Vector Search via Hardware Acceleration and Delayed-Synchronization Traversal](2024-2406.12385-fast-graph-vector-search-via-hardware-acceleration-and-delayed-synchroni.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -2973,7 +2973,7 @@
 ### 4年前（2023-01〜2023-12）
 
 - **2023-09 · [Efficient Memory Management for Large Language Model Serving with PagedAttention](2023-2309.06180-vllm-pagedattention-efficient-memory-management.md)**  
-  実装：[✓](https://github.com/vllm-project/vllm) ・ リポジトリ内被引用：2216  
+  実装：[✓](https://github.com/vllm-project/vllm) ・ リポジトリ内被引用：2218  
   vLLMは、要求ごとに大きな連続領域を予約していたKVキャッシュを固定長ブロックへ分解し、論理的な並びとGPU上の物理配置を分離する。必要なブロックだけ動的に割り当て、同じ接頭辞のKVを共有することで、限られたGPUメモリへより多くの要求を同時に載せる。
 
 - **2023-12 · [SGLang: Efficient Execution of Structured Language Model Programs](2023-2312.07104-sglang-efficient-execution-structured-language-model-programs.md)**  
@@ -2989,7 +2989,7 @@
   プリフィル分割とデコード最大化混合バッチでデコードを重み読込みへ相乗りさせ、単一GPUとパイプライン並列の双方で推論スループットを改善する。
 
 - **2023-02 · [AlpaServe: Statistical Multiplexing with Model Parallelism for Deep Learning Serving](2023-2302.11665-alpaserve.md)**  
-  実装：[✓](https://github.com/alpa-projects/mms) ・ リポジトリ内被引用：207  
+  実装：[✓](https://github.com/alpa-projects/mms) ・ リポジトリ内被引用：208  
   複数モデルへ届くリクエスト数が時間ごとに偏る環境で、モデルを複数GPUへ分割して置き、空いているGPUをモデル間で共有しやすくすることで、特定モデルだけ待ち行列が伸びるのを抑えるサービング配置手法。
 
 - **2023-05 · [FastServe: Iteration-Level Preemptive Scheduling for Large Language Model Inference](2023-2305.05920-fastserve-iteration-level-preemptive-scheduling.md)**  
@@ -3067,7 +3067,7 @@
 ### 5年前（2022-01〜2022-12）
 
 - **2022-07 · [Orca: A Distributed Serving System for Transformer-Based Generative Models](2022-osdi22-orca-iteration-level-scheduling-selective-batching.md)**  
-  実装：✓ ・ リポジトリ内被引用：808  
+  実装：✓ ・ リポジトリ内被引用：809  
   出力トークンを1個生成するたびにスケジューラへ制御を戻し、終わった要求を外して新着要求を追加する。さらに、長さの違う要求を同じバッチで処理できるよう、注意機構だけを要求ごとに分け、それ以外の演算はトークン単位でまとめて実行する分散LLMサービングシステム。
 
 - **2022-11 · [Efficiently Scaling Transformer Inference](2022-2211.05102-efficiently-scaling-transformer-inference.md)**  
@@ -3079,7 +3079,7 @@
   本論文は、Transformerの自己注意における「どの単語対の関連度が小さいかは入力が来るまで分からない」という制約を、学習可能な層別閾値と専用演算器の共同設計で解く。
 
 - **2022-07 · [Serving Heterogeneous Machine Learning Models on Multi-GPU Servers with Spatio-Temporal Sharing](2022-86ae29947ea5-serving-heterogeneous-machine-learning-models-on-multi-gpu-servers-with-.md)**  
-  実装：[✓](https://github.com/casys-kaist/glet) ・ リポジトリ内被引用：1  
+  実装：[✓](https://github.com/casys-kaist/glet) ・ リポジトリ内被引用：2  
   GPUの空間分割（MPS）で仮想GPU「gpulet」を作り、バッチサイズ・時間共有・空間共有の3次元を、L2とDRAM帯域から予測する干渉モデル付きで探索するマルチモデル推論スケジューラ。SLOを守りながら従来の時間共有方式より平均61.7%高いスループットを実機で達成した。
 
 - **2022-02 · [PARIS and ELSA: An Elastic Scheduling Algorithm for Reconfigurable Multi-GPU Inference Servers](2022-2202.13481-paris-and-elsa-an-elastic-scheduling-algorithm-for-reconfigurable-multi-.md)**  
@@ -3119,7 +3119,7 @@
 ### 7年前（2020-01〜2020-12）
 
 - **2020-11 · [Serving DNNs like Clockwork: Performance Predictability from the Bottom Up](2020-2006.02464-serving-dnns-like-clockwork-performance-predictability-from-the-bottom-u.md)**  
-  実装：✓ ・ リポジトリ内被引用：52  
+  実装：✓ ・ リポジトリ内被引用：53  
   Clockworkは、深層ニューラルネットワーク（DNN）のオンライン推論で、平均速度ではなく要求ごとの締切と尾部遅延を中心に設計した分散モデル提供システムである。
 
 - **2020-08 · [Pollux: Co-adaptive Cluster Scheduling for Goodput-Optimized Deep Learning](2020-2008.12260-pollux-co-adaptive-cluster-scheduling-for-goodput-optimized-deep-learnin.md)**  
