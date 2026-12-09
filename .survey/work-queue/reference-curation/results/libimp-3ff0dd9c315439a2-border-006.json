@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3ff0dd9c315439a2-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2310.19624",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2310.19624",
+    "identity_tokens": [
+      "arXiv:2310.19624"
+    ],
+    "reason": "要旨を確認した結果、本論文はタンパク質言語モデルESMFoldの学習後量子化で非対称な活性化範囲に区分線形量子化を提案するものであり、量子化機構自体は転用可能だが対象がタンパク質モデルであるためborderlineとした。",
+    "first_checked_at": "2026-12-09T08:19:43+00:00",
+    "last_checked_at": "2026-12-09T08:19:43+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Exploring Post-Training Quantization of Protein Language Models"
+  },
+  "processed_at": "2026-12-09T08:19:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3ff0dd9c3154",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

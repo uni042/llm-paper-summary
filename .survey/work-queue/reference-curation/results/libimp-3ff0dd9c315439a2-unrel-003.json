@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3ff0dd9c315439a2-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2111.05694",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2111.05694",
+    "identity_tokens": [
+      "arXiv:2111.05694"
+    ],
+    "reason": "要旨を確認した結果、本論文はLocality-Sensitive Hashingでグラフを間引くGNN専用のLSPを提案するものであり、対象がグラフ学習でLLM推論と機構を共有しないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T08:19:43+00:00",
+    "last_checked_at": "2026-12-09T08:19:43+00:00",
+    "linked_from": [],
+    "title": "LSP : Acceleration and Regularization of Graph Neural Networks via Locality Sensitive Pruning of Graphs"
+  },
+  "processed_at": "2026-12-09T08:19:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3ff0dd9c3154",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

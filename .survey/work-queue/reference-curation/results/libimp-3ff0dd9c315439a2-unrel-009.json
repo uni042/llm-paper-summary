@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3ff0dd9c315439a2-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2412.15250",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2412.15250",
+    "identity_tokens": [
+      "arXiv:2412.15250"
+    ],
+    "reason": "要旨を確認した結果、本論文はTransformer言語モデルとLZW前処理でテキストデータ自体の可逆圧縮率12前後を競うRejuvenateFormeであり、モデルの推論高速化ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T08:19:43+00:00",
+    "last_checked_at": "2026-12-09T08:19:43+00:00",
+    "linked_from": [],
+    "title": "An Enhanced Text Compression Approach Using Transformer-based Language Models"
+  },
+  "processed_at": "2026-12-09T08:19:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3ff0dd9c3154",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

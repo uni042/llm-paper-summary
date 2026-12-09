@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-053b97621acbf1ca-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2511.04681",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2511.04681",
+    "identity_tokens": [
+      "arXiv:2511.04681"
+    ],
+    "reason": "タイトルを確認した結果、本論文はDark Energy Surveyの弱レンズと銀河クラスタリングマップからのシミュレーションベース宇宙論推論を対象としており、タイトル自体に天文学の異分野応用主題が明示されLLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T08:19:42+00:00",
+    "last_checked_at": "2026-12-09T08:19:42+00:00",
+    "linked_from": [],
+    "title": "Dark Energy Survey Year 3 results: Simulation-based wCDM inference from weak lensing and galaxy clustering maps with deep learning. I. Analysis design"
+  },
+  "processed_at": "2026-12-09T08:19:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-053b97621acb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

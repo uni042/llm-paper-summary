@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-053b97621acbf1ca-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/icpset66018.2025.11160212",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/icpset66018.2025.11160212",
+    "identity_tokens": [
+      "DOI:10.1109/icpset66018.2025.11160212"
+    ],
+    "reason": "タイトルを確認した結果、本論文は短期の分散型太陽光発電出力予測のためのハイブリッドResNet-Transformerを対象としており、タイトル自体にエネルギー分野の予測応用主題が明示されLLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T08:19:42+00:00",
+    "last_checked_at": "2026-12-09T08:19:42+00:00",
+    "linked_from": [],
+    "title": "Hybrid ResNet-Transformer for Short-Term Distributed PV Power Forecasting"
+  },
+  "processed_at": "2026-12-09T08:19:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-053b97621acb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

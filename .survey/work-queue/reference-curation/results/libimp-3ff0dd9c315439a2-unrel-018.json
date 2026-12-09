@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3ff0dd9c315439a2-unrel-018",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2512.06228",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2512.06228",
+    "identity_tokens": [
+      "arXiv:2512.06228"
+    ],
+    "reason": "要旨を確認した結果、本論文はLLM-as-a-Judgeで方針に沿った文簡約化の学習データを自動構築する手法であり、応用タスクの学習データ生成が主目的で推論機構ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T08:19:43+00:00",
+    "last_checked_at": "2026-12-09T08:19:43+00:00",
+    "linked_from": [],
+    "title": "Policy-based Sentence Simplification: Replacing Parallel Corpora with LLM-as-a-Judge"
+  },
+  "processed_at": "2026-12-09T08:19:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3ff0dd9c3154",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

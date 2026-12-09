@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-72a983fb58126cc1-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/access.2026.3714579",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/access.2026.3714579",
+    "identity_tokens": [
+      "DOI:10.1109/access.2026.3714579"
+    ],
+    "reason": "要旨を確認した結果、本論文はRGB-3D産業異常検出M3DMの拡張としてViTの構造化プルーニングと点群特徴の4ビット学習後量子化を適用するものであり、圧縮機構は関連するが主目的が異常検出応用であるためborderlineとした。",
+    "first_checked_at": "2026-12-09T08:19:43+00:00",
+    "last_checked_at": "2026-12-09T08:19:43+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "A Lightweight Multi-3D-Memory Extension for RGB-3D Industrial Anomaly Detection via Transformer Compression"
+  },
+  "processed_at": "2026-12-09T08:19:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-72a983fb5812",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
