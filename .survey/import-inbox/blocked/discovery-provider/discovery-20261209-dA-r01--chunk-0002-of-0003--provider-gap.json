@@ -1,0 +1,74 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261209-dA-r01::provider-gap",
+  "reference_main_sha": "1cf1d34362a3c9aca9cc0d854a147731f506d108",
+  "record_count": 3,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.24969",
+      "identity_tokens": [
+        "arXiv:2611.24969"
+      ],
+      "title": "Global Importance Estimation for KV Cache Eviction",
+      "reason": "要旨を確認した結果、本論文は「Memory consumption of the key-value (KV) cache remains a central bottleneck for long-context LLM inference. We」に示されるようにkv cacheに関する具体的な推論システム機構を提案し、LLM推論の効率化へ直接貢献するためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2611.24969",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2025-2505.10951-subgcache-accelerating-graph-based-rag-with-subgraph-level-kv-cache.md",
+        "papers/inference/99-other-inference-systems/2025-2506.07334-graph-kv-breaking-sequence-via-injecting-structural-biases-into-large-la.md"
+      ],
+      "worklist_rank": 36
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2506.09034",
+      "identity_tokens": [
+        "arXiv:2506.09034"
+      ],
+      "title": "FZOO: Fast Zeroth-Order Optimizer for Fine-Tuning Large Language Models towards Adam-Scale Speed",
+      "reason": "要旨を確認した結果、本論文は「Fine-tuning large language models (LLMs) often faces GPU memory bottlenecks: the backward pass of first-order 」に示されるようにinference.*gpuに関する具体的な推論システム機構を提案し、LLM推論の効率化へ直接貢献するためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2506.09034",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md",
+        "papers/inference/99-other-inference-systems/2021-2110.02861-8-bit-optimizers-via-block-wise-quantization.md"
+      ],
+      "worklist_rank": 38
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.02688",
+      "identity_tokens": [
+        "arXiv:2611.02688"
+      ],
+      "title": "Accelerating LLM Pretraining with Zeroth-Order Curvature on Idle Serving Compute",
+      "reason": "要旨を確認した結果、本論文は「LLM pretraining is increasingly compute-intensive, while substantial inference serving compute remains idle du」に示されるようにinference servingに関する具体的な推論システム機構を提案し、LLM推論の効率化へ直接貢献するためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2611.02688",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:30:00+09:00",
+      "last_checked_at": "2026-12-09T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md",
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md"
+      ],
+      "worklist_rank": 38
+    }
+  ],
+  "parent_run_key": "muse-20261209-dA-r01",
+  "chunk_index": 2,
+  "chunk_count": 3,
+  "source_record_count": 50,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261209-dA-r01--chunk-0002-of-0003.json",
+  "provider_gap_ids": [
+    "arXiv:2506.09034",
+    "arXiv:2611.02688",
+    "arXiv:2611.24969"
+  ]
+}
