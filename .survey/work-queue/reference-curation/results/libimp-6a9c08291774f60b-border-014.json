@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6a9c08291774f60b-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/icaice68195.2025.11382321",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/icaice68195.2025.11382321",
+    "identity_tokens": [
+      "DOI:10.1109/icaice68195.2025.11382321"
+    ],
+    "reason": "要旨を確認した結果、本論文は分布類似度・勾配流など多面的な層重要度評価でLLMを圧縮するMLIA-Compressを提案するが、圧縮手順の詳細と推論実行時の効果の切り分けが要旨では不明瞭であるもので、推論との関連はあるが機構の具体性・直接性が薄いためborderlineとした。",
+    "first_checked_at": "2026-12-09T04:06:59+00:00",
+    "last_checked_at": "2026-12-09T04:06:59+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Adaptive Compression Method for Large Language Models Based on Multi-Dimensional Layer Importance Evaluation"
+  },
+  "processed_at": "2026-12-09T04:06:59+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6a9c08291774",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

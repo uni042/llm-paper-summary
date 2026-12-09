@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0cd499b2391aa5fe-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2505.10222",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2505.10222",
+    "identity_tokens": [
+      "arXiv:2505.10222"
+    ],
+    "reason": "要旨を確認した結果、本論文はヘッドごとに複素平面で意味と位置の差を統合する複素多頭注意ComplexFormerでTransformerの推論（推論能力）を高めるとするが、対象はモデル表現力であり推論実行の機構ではないもので、推論との関連はあるが機構の具体性・直接性が薄いためborderlineとした。",
+    "first_checked_at": "2026-12-09T04:06:58+00:00",
+    "last_checked_at": "2026-12-09T04:06:58+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "ComplexFormer: Disruptively Advancing Transformer Inference Ability via Head-Specific Complex Vector Attention"
+  },
+  "processed_at": "2026-12-09T04:06:58+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0cd499b2391a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

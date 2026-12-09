@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6a9c08291774f60b-unrel-018",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/mssc.2026.3685557",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/mssc.2026.3685557",
+    "identity_tokens": [
+      "DOI:10.1109/mssc.2026.3685557"
+    ],
+    "reason": "要旨を確認した結果、本論文はIC物理設計の規模拡大に対しAI支援設計とLLM駆動最適化による電子設計自動化の展望を述べるレビューであるもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T04:07:00+00:00",
+    "last_checked_at": "2026-12-09T04:07:00+00:00",
+    "linked_from": [],
+    "title": "AI-Assisted IC Design With Accelerated Computing and LLM-Driven Optimization: Toward Faster, Smarter Electronic Design Automation"
+  },
+  "processed_at": "2026-12-09T04:07:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6a9c08291774",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

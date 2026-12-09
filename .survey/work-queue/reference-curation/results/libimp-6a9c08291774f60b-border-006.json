@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6a9c08291774f60b-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2510.20653",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2510.20653",
+    "identity_tokens": [
+      "arXiv:2510.20653"
+    ],
+    "reason": "要旨を確認した結果、本論文は推論時リフレクションと予算調整について精度・コスト・遅延のトレードオフを複数LLMと課題で系統比較するが、サービング機構の提案ではなく利用法の評価にとどまるもので、内容は分析・評価・計測にとどまり推論機構の提案はないためborderlineとした。",
+    "first_checked_at": "2026-12-09T04:06:59+00:00",
+    "last_checked_at": "2026-12-09T04:06:59+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Finding the Sweet Spot: Trading Quality, Cost, and Speed During Inference-Time LLM Reflection"
+  },
+  "processed_at": "2026-12-09T04:06:59+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6a9c08291774",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

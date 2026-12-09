@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-dd5320bbb76d1148-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2506.14645",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2506.14645",
+    "identity_tokens": [
+      "arXiv:2506.14645"
+    ],
+    "reason": "要旨を確認した結果、本論文は「The increasing sophistication of large language models (LLMs) has sparked growing concerns regarding their potential role in exacerbating ideological polarization through the automated generation of persuasive and biased」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+    "first_checked_at": "2026-12-09T04:07:01+00:00",
+    "last_checked_at": "2026-12-09T04:07:01+00:00",
+    "linked_from": [],
+    "title": "Passing the Turing Test in Political Discourse: Fine-Tuning LLMs to Mimic Polarized Social Media Comments"
+  },
+  "processed_at": "2026-12-09T04:07:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-dd5320bbb76d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

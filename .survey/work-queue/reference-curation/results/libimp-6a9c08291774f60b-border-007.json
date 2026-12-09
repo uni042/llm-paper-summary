@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6a9c08291774f60b-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2511.05085",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2511.05085",
+    "identity_tokens": [
+      "arXiv:2511.05085"
+    ],
+    "reason": "要旨を確認した結果、本論文は層重要度を反復評価して層を除くShortGPT系の反復層wise蒸留でLLMを圧縮するが、手法の本体は学習側の蒸留プロセスであり推論時の機構は示されないもので、学習側の手順が中心であり推論実行系への直接の貢献は薄いためborderlineとした。",
+    "first_checked_at": "2026-12-09T04:06:59+00:00",
+    "last_checked_at": "2026-12-09T04:06:59+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Iterative Layerwise Distillation for Efficient Compression of Large Language Models"
+  },
+  "processed_at": "2026-12-09T04:06:59+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6a9c08291774",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

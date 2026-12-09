@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0cd499b2391aa5fe-border-016",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2506.10463",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2506.10463",
+    "identity_tokens": [
+      "arXiv:2506.10463"
+    ],
+    "reason": "要旨を確認した結果、本論文は推論高速化のためのDNN量子化について、量子化を前提とした学習の初期重みの選び方を研究するが、焦点は学習初期条件であり量子化推論機構そのものではないもので、学習側の手順が中心であり推論実行系への直接の貢献は薄いためborderlineとした。",
+    "first_checked_at": "2026-12-09T04:06:58+00:00",
+    "last_checked_at": "2026-12-09T04:06:58+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Starting Positions Matter: A Study on Better Weight Initialization for Neural Network Quantization"
+  },
+  "processed_at": "2026-12-09T04:06:58+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0cd499b2391a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

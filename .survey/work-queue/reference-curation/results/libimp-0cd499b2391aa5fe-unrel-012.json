@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0cd499b2391aa5fe-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2411.00863",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2411.00863",
+    "identity_tokens": [
+      "arXiv:2411.00863"
+    ],
+    "reason": "要旨を確認した結果、本論文は証明生成用LLM学習において次トークン予測が証明データの最適な順序付けを前提とする問題を論じるもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T04:06:58+00:00",
+    "last_checked_at": "2026-12-09T04:06:58+00:00",
+    "linked_from": [],
+    "title": "Next-Token Prediction Task Assumes Optimal Data Ordering for LLM Training in Proof Generation"
+  },
+  "processed_at": "2026-12-09T04:06:58+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0cd499b2391a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
