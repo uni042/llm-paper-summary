@@ -1,0 +1,314 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261209-c1freshC-r05::chunk-0001-of-0003",
+  "reference_main_sha": "36970e41a7575f2190f10d0bd9f4e807b9c77718",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3795101.3805438",
+      "identity_tokens": [
+        "DOI:10.1145/3795101.3805438"
+      ],
+      "title": "Evolutionary Algorithms for Lightweight Post-Training of Language Models",
+      "reason": "要旨を確認した結果、本論文は言語モデルの事後学習をLoRAパラメータのみのゼロ次ブラックボックス最適化で進化アルゴリズムにより行う手法を算術タスクで比較する学習手法の研究であり、推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1145/3795101.3805438",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:20:00+09:00",
+      "last_checked_at": "2026-12-09T13:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 151
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3799682.3840047",
+      "identity_tokens": [
+        "DOI:10.1145/3799682.3840047"
+      ],
+      "title": "PyRAMIND: Auditable Deterministic Pyramid Memory for Long-Running LLM Agents",
+      "reason": "要旨を確認した結果、本論文は長期稼働LLMエージェントの記憶について、書込み統合・強化・忘却・階層昇格・検索スコアをキャッシュ済み埋め込み上の閉形式算術で決定的に行う監査可能な記憶アーキテクチャPyRAMINDを提案するもので、エージェントのメモリ基盤として関連するが推論実行系そのものへの貢献は薄いためborderlineとした。",
+      "source_url": "https://doi.org/10.1145/3799682.3840047",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:20:00+09:00",
+      "last_checked_at": "2026-12-09T13:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 152
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3799682.3840765",
+      "identity_tokens": [
+        "DOI:10.1145/3799682.3840765"
+      ],
+      "title": "DATP: Training-Free Depth-Aware Token Pruning for Vision-Language Models",
+      "reason": "要旨を確認した結果、本論文は視覚言語モデルの視覚トークン冗長性がLLMプリフィルの律速となる問題に対し、層方向の顕著性軌跡とプロンプト条件付き関連度でLLM投入前にトークンを早期剪定する学習不要のDATPを提案するもので、プリフィル計算削減として関連するが対象は視覚トークンの前処理であり汎用サービング機構への貢献は限定的なためborderlineとした。",
+      "source_url": "https://doi.org/10.1145/3799682.3840765",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:20:00+09:00",
+      "last_checked_at": "2026-12-09T13:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 153
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3810196",
+      "identity_tokens": [
+        "DOI:10.1145/3810196"
+      ],
+      "title": "MemAura: Structured Context Memory for Personalized LLM Reasoning in Smart Environments",
+      "reason": "要旨を確認した結果、本論文はスマート環境でのパーソナライズのためにデバイス・センサログの長期文脈記憶を記憶グラフで組織化し周期パターン予測と組み合わせるMemAuraを提案するもので、LLMの文脈メモリ管理として関連するが対象はスマート環境応用の文脈保持であり推論実行系への貢献は薄いためborderlineとした。",
+      "source_url": "https://doi.org/10.1145/3810196",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:20:00+09:00",
+      "last_checked_at": "2026-12-09T13:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 154
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3842432.3843783",
+      "identity_tokens": [
+        "DOI:10.1145/3842432.3843783"
+      ],
+      "title": "ElasticScale: Elastic Large Language Model Reinforcement Learning Training on Heterogeneous Mobile Edge Clusters",
+      "reason": "要旨を確認した結果、本論文は異種モバイルエッジクラスタ上でLLMの強化学習学習を行うために、ロールアウトと学習を分離配置する弾力的オーケストレーションElasticScaleを提案する学習基盤の研究であり、主目的はRL学習のスループットであって推論サービングへの貢献は確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1145/3842432.3843783",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:20:00+09:00",
+      "last_checked_at": "2026-12-09T13:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 155
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3858610.3859270",
+      "identity_tokens": [
+        "DOI:10.1145/3858610.3859270"
+      ],
+      "title": "High-Entropy String Hallucinations in LLM Inference: Quantization Sensitivity and Source-Constrained Decoding",
+      "reason": "要旨を確認した結果、本論文はLLM推論でURLやUUID等の高エントロピー文字列が量子化の低ビット化に伴い破損する現象HESHを測定し、入力由来の識別子で制約するソース制約デコードSCIDで防ぐ研究であり、量子化推論の出力特性と制約付きデコードに関わるが主眼は識別子の正確性であり推論機構の効率化への貢献は薄いためborderlineとした。",
+      "source_url": "https://doi.org/10.1145/3858610.3859270",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:20:00+09:00",
+      "last_checked_at": "2026-12-09T13:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 156
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1186/s13677-026-00909-2",
+      "identity_tokens": [
+        "DOI:10.1186/s13677-026-00909-2"
+      ],
+      "title": "Parallel and extremely fast learning neural network for healthcare big data applications",
+      "reason": "要旨を確認した結果、本論文は医療ビッグデータ応用に向けて逆行列の直接計算で出力重みを求める高速学習ネットワークXFLNを提案する医療データ学習の研究であり、LLM推論システムとは無関係なためunrelatedとした。",
+      "source_url": "https://doi.org/10.1186/s13677-026-00909-2",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:20:00+09:00",
+      "last_checked_at": "2026-12-09T13:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 157
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1609/aaai.v40i37.40438",
+      "identity_tokens": [
+        "DOI:10.1609/aaai.v40i37.40438"
+      ],
+      "title": "CoFact: Dynamic Coordination of Attention Heads for Improving Factual Consistency in LLMs",
+      "reason": "要旨を確認した結果、本論文は事実一貫性を高めるために注意ヘッドの協調を協力ゲームの観点で動的に調整する推論時機構CoFactを提案する研究であり、対象は生成内容の正確さであり推論システムの効率や基盤への貢献はないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1609/aaai.v40i37.40438",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:20:00+09:00",
+      "last_checked_at": "2026-12-09T13:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 158
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.18653/v1/2026.acl-long.1327",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2026.acl-long.1327"
+      ],
+      "title": "Latent Attention Denoising: A Training-Free Energy-Based Framework for Mitigating Hallucinations in Vision-Language Models",
+      "reason": "要旨を確認した結果、本論文は視覚言語モデルの視覚的幻覚を、注意ロジットをエネルギー関数のスコアで補正する学習不要の潜在注意デノイジングで抑える研究であり、対象は出力品質の改善であって推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://doi.org/10.18653/v1/2026.acl-long.1327",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:20:00+09:00",
+      "last_checked_at": "2026-12-09T13:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 159
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.20935/acadai8620",
+      "identity_tokens": [
+        "DOI:10.20935/acadai8620"
+      ],
+      "title": "Heat-kernel context compression for transformer representations using graph diffusion",
+      "reason": "要旨を確認した結果、本論文は長文脈の内部表現の幾何的冗長性に対し、類似度グラフ上の熱核拡散で代表表現へ統合する学習不要の文脈圧縮HKCCを提案するもので、文脈圧縮として関連するが検証は340本の単位ベクトルによる制御シミュレーションにとどまり実モデル推論での効果は示されていないためborderlineとした。",
+      "source_url": "https://doi.org/10.20935/acadai8620",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:20:00+09:00",
+      "last_checked_at": "2026-12-09T13:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 160
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.25881/18110193_2026_1_64",
+      "identity_tokens": [
+        "DOI:10.25881/18110193_2026_1_64"
+      ],
+      "title": "Fine-tuning the RuBERT language model to improve the accuracy of medical query analysis",
+      "reason": "要旨を確認した結果、本論文はロシア語医療情報の意味検索精度を上げるためにRuBERTをRuMedDaNetで微調整しMatryoshka表現学習で埋め込みをコンパクト化する医療検索の応用研究であり、LLM推論システムへの貢献は確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.25881/18110193_2026_1_64",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:20:00+09:00",
+      "last_checked_at": "2026-12-09T13:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 161
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.3389/frai.2026.1857934",
+      "identity_tokens": [
+        "DOI:10.3389/frai.2026.1857934"
+      ],
+      "title": "Confidence-aware pseudo-label selection and verifier training for semi-supervised LLM reasoning with minimal labels",
+      "reason": "要旨を確認した結果、本論文はラベルが最小限の半教師ありLLM推論能力向上のために検証器の学習と擬似ラベル選択のバランスを研究する学習手法の研究であり、対象は推論能力の学習であって推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://doi.org/10.3389/frai.2026.1857934",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:20:00+09:00",
+      "last_checked_at": "2026-12-09T13:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 162
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.3390/computers15100667",
+      "identity_tokens": [
+        "DOI:10.3390/computers15100667"
+      ],
+      "title": "QUINN: Quantized Inference and Dataflow Characterization for Neural Networks on RISC-V Near-Memory Architectures",
+      "reason": "要旨を確認した結果、本論文はRISC-Vニアメモリアーキテクチャ向けに量子化ONNX演算子意味論に従う整数推論カーネルライブラリQUINNとデータフロー特性付けを提供するもので、推論カーネル基盤として関連するが対象は汎用NNのエッジ推論でありLLMでの検証は示されていないためborderlineとした。",
+      "source_url": "https://doi.org/10.3390/computers15100667",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:20:00+09:00",
+      "last_checked_at": "2026-12-09T13:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 163
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.3390/ijgi15080372",
+      "identity_tokens": [
+        "DOI:10.3390/ijgi15080372"
+      ],
+      "title": "TARA: Task-Adaptive Rank Allocation for Efficient Large Language Model Fine-Tuning in Geo-Information Text Classification",
+      "reason": "要旨を確認した結果、本論文は地理情報テキスト分類のためのLoRA微調整においてランク配分を学習可能にするTARAを提案するドメイン適応研究であり、対象は微調整の効率化であって推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://doi.org/10.3390/ijgi15080372",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:20:00+09:00",
+      "last_checked_at": "2026-12-09T13:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 164
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.3724/2096-7004.di.2025.0021",
+      "identity_tokens": [
+        "DOI:10.3724/2096-7004.di.2025.0021"
+      ],
+      "title": "A Survey on Quality Evaluation of Instruction Fine-tuning Datasets for Large Language Models",
+      "reason": "要旨を確認した結果、本論文はLLMの指示微調整データセットの品質評価手法を人間評価・統計・モデル・LLMベースの4分類で整理するサーベイであり、推論システムへの貢献は確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.3724/2096-7004.di.2025.0021",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:20:00+09:00",
+      "last_checked_at": "2026-12-09T13:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 165
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2503.18712",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2503.18712"
+      ],
+      "title": "LLaVAction: evaluating and training multi-modal large language models for action recognition",
+      "reason": "要旨を確認した結果、本論文は一人称映像の行動認識におけるマルチモーダルLLMの能力をEPIC-KITCHENS-100を再構成したベンチマークで評価し微調整データも整備する能力評価の研究であり、推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://doi.org/10.48550/arXiv.2503.18712",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:20:00+09:00",
+      "last_checked_at": "2026-12-09T13:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 166
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.56553/popets-2026-0126",
+      "identity_tokens": [
+        "DOI:10.56553/popets-2026-0126"
+      ],
+      "title": "Training TFHE-Based Neural Networks with Approximated Floating-Point Arithmetic",
+      "reason": "要旨を確認した結果、本論文はTFHE暗号下でのニューラルネットワーク学習を近似浮動小数点演算の再設計で可能にする暗号計算の研究であり、対象は暗号化学習であってLLM推論システムへの貢献は確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.56553/popets-2026-0126",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:20:00+09:00",
+      "last_checked_at": "2026-12-09T13:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 167
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.67317/ijmsrt26sep093",
+      "identity_tokens": [
+        "DOI:10.67317/ijmsrt26sep093"
+      ],
+      "title": "Explainability and Reliability in Large Language Model Systems: A Survey of SHAP, LIME and Attention Frameworks",
+      "reason": "要旨を確認した結果、本論文はLLMシステムの説明可能性と信頼性についてSHAP・LIME・注意ベースの説明枠組みを整理するサーベイであり、推論システムへの技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.67317/ijmsrt26sep093",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:20:00+09:00",
+      "last_checked_at": "2026-12-09T13:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 169
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.71465/fair603",
+      "identity_tokens": [
+        "DOI:10.71465/fair603"
+      ],
+      "title": "Enhancing Domain-Specific Language Models with Knowledge Graph Injection and Graph Attention Networks",
+      "reason": "要旨を確認した結果、本論文はドメイン固有言語モデルへ知識グラフをグラフ注意ネットワークで注入する二流アーキテクチャを提案するドメインモデル研究であり、推論システムへの貢献は確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.71465/fair603",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:20:00+09:00",
+      "last_checked_at": "2026-12-09T13:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 170
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2204.03418",
+      "identity_tokens": [
+        "arXiv:2204.03418"
+      ],
+      "title": "Continual Inference: A Library for Efficient Online Inference with Deep Neural Networks in PyTorch",
+      "reason": "要旨を確認した結果、本論文はオンライン・バッチ両方の効率的推論のために設計されたContinual Inference NetworksをPyTorchで実装するライブラリを提示するもので、汎用DNNの推論ライブラリとして関連するが対象は逐次入力向けの汎用ネットワークでありLLM推論への適用は示されていないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2204.03418",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:20:00+09:00",
+      "last_checked_at": "2026-12-09T13:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 171
+    }
+  ],
+  "parent_run_key": "muse-20261209-c1freshC-r05",
+  "chunk_index": 1,
+  "chunk_count": 3,
+  "source_record_count": 53
+}
