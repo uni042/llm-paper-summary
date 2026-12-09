@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Echo: Decoupling Inference and Training for Large-Scale RL Alignment on Heterogeneous Swarms",
+      "source_url": "https://arxiv.org/abs/2508.05387",
+      "year": 2025,
+      "published": "2025-08-07",
+      "venue": "arXiv.org",
+      "citation_count": 3,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Modern RL-based post-training for large language models (LLMs) co-locate trajectory sampling and policy optimisation on the same GPU cluster, forcing the system to switch between inference and training workloads. This serial context switching violates the single-program-multiple-data (SPMD) assumption underlying today's distributed training systems. We present Echo, the RL system that cleanly decouples these two phases across heterogeneous\"inference\"and\"training\"swarms while preserving statistical efficiency. Echo introduces two lightweight synchronization protocols: a sequential pull mode that refreshes policy weights according to API call for minimal bias, and an asynchronous push-pull mode that streams version-tagged rollouts through a replay buffer to maximise hardware utilisation. Training four representative RL workloads with Qwen3-4B, Qwen2.5-7B, Qwen3-30B-A3B-Thinking-2507 and Qwen3-32B on a geographically distributed cluster, Echo matches a fully co-located Verl baseline in convergence speed and final reward while off-loading trajectory generation to commodity edge hardware. These promising results demonstrate that large-scale RL for LLMs could achieve datacentre-grade performance using decentralised, heterogeneous resources.",
+      "identifiers": [
+        "SemanticScholar:6cbd611a1ed36908b4a74dd747401229f01f67a7"
+      ],
+      "semantic_scholar_id": "6cbd611a1ed36908b4a74dd747401229f01f67a7",
+      "canonical_id": "arXiv:2508.05387",
+      "arxiv_id": "2508.05387",
+      "doi": "10.48550/arXiv.2508.05387",
+      "authors": [
+        "Jie Xiao",
+        "Changyuan Fan",
+        "Qing-Nan Ren",
+        "Alfred Long",
+        "Yu-Chen Zhang",
+        "Rymon Yu",
+        "Eric Yang",
+        "Lynn Ai",
+        "Shaoduo Gan"
+      ],
+      "priority": 3,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 3,
+        "citation_count": 3,
+        "total": 3,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 489,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨冒頭「Modern RL-based post-training for large language models」を確認した結果、本論文はRLアライメントで推論（軌跡サンプリング）と学習を分離し異種GPU群で大規模に実行するEchoを提案するもので、LLM推論システムへ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-30ee933c4f4e",
+    "round": "libimp-30ee933c4f4e1db7-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-30ee933c4f4e1db7-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-30ee933c4f4e1db7-pre01.json",
+    "receipt": "sha256:c97b4f2e06b92876b9be40d29f010aabf9998bdef235c2433455df13f044e378"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-30ee933c4f4e",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

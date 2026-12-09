@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Progressive Semantic Communication for Efficient Edge-Cloud Vision-Language Models",
+      "source_url": "https://arxiv.org/abs/2604.26508",
+      "year": 2026,
+      "published": "2026-04-29",
+      "venue": "arXiv.org",
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Deploying Vision-Language Models (VLMs) on edge devices remains challenging due to their substantial computational and memory demands, which exceed the capabilities of resource-constrained embedded platforms. Conversely, fully offloading inference to the cloud is often impractical in bandwidth-limited environments, where transmitting raw visual data introduces substantial latency overhead. While recent edge-cloud collaborative architectures attempt to partition VLM workloads across devices, they typically rely on transmitting fixed-size representations, lacking adaptability to dynamic network conditions and failing to fully exploit semantic redundancy. In this paper, we propose a progressive semantic communication framework for edge-cloud VLM inference, using a Meta AutoEncoder that compresses visual tokens into adaptive, progressively refinable representations, enabling plug-and-play deployment with off-the-shelf VLMs without additional fine-tuning. This design allows flexible transmission at different information levels, providing a controllable trade-off between communication cost and semantic fidelity. We implement a full end-to-end edge-cloud system comprising an embedded NXP i.MX95 platform and a GPU server, communicating over bandwidth-constrained networks. Experimental results show that, at 1 Mbps uplink, the proposed progressive scheme significantly reduces network latency compared to full-edge and full-cloud solutions, while maintaining high semantic consistency even under high compression. The implementation code will be released upon publication at https://github.com/open-ep/ProSemComVLM.",
+      "identifiers": [
+        "SemanticScholar:ca01a87540bdb50a8fc69c29b8578585f7599112"
+      ],
+      "semantic_scholar_id": "ca01a87540bdb50a8fc69c29b8578585f7599112",
+      "canonical_id": "arXiv:2604.26508",
+      "arxiv_id": "2604.26508",
+      "doi": "10.48550/arXiv.2604.26508",
+      "authors": [
+        "C. Hsu",
+        "Wig Yuan-Cheng Cheng",
+        "C. Papagianni"
+      ],
+      "priority": 104,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 104,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 224,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文は帯域制限下でVLM推論をエッジとクラウドへ分割する際の固定長表現の非効率に対し、視覚トークンを適応的・段階的に精緻化できる表現へ圧縮するMeta AutoEncoderによるプログレッシブ意味通信を提案し、エッジ・クラウド協調VLM推論を効率化しており、分散VLM推論へ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Balanced and efficient federated inference of large language models",
+      "source_url": "https://doi.org/10.1007/s11704-026-60010-4",
+      "year": 2026,
+      "published": "2026-10-24",
+      "venue": "Frontiers of Computer Science",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": null,
+      "identifiers": [
+        "SemanticScholar:cf4537c44026ab93370a3a968105d4ef2b4ce8ee"
+      ],
+      "semantic_scholar_id": "cf4537c44026ab93370a3a968105d4ef2b4ce8ee",
+      "doi": "10.1007/s11704-026-60010-4",
+      "canonical_id": "DOI:10.1007/s11704-026-60010-4",
+      "authors": [
+        "Lu-Lu Zhang",
+        "Qian Tao",
+        "Zi-Mu Zhou",
+        "Yuan-Yuan Zhang",
+        "Yu-Xiang Wang",
+        "Yong-Xin Tong"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 46,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文はサイロ間で生成文脈を保護しなければならない連合型LLM推論で通信オーバーヘッドの非効率と不均衡が生じる問題に対し、重要トークンについてはKVキャッシュを細粒度・固定サイズで直接共有し、重要でないトークンについては通信量一定の中間状態共有を行うBEFIを提案し、バランスの取れた効率的な連合LLM推論を実現しており、分散LLM推論とKVキャッシュ共有へ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-8b7ba7d99bd2",
+    "round": "libimp-8b7ba7d99bd27d29-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 2,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-8b7ba7d99bd27d29-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-8b7ba7d99bd27d29-pre01.json",
+    "receipt": "sha256:a362745fa6f64b93ea5ba2e9038f57e273f8043c5e6a70dfd26a54b8942aa511"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-8b7ba7d99bd2",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

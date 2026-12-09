@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "canonical_id": "DOI:10.18653/v1/2026.eacl-long.228",
+      "doi": "10.18653/v1/2026.eacl-long.228",
+      "identifiers": [
+        "DOI:10.18653/v1/2026.eacl-long.228"
+      ],
+      "title": "SEMIROUTER: Sparse-Data Enhanced Routing for Adaptive Multi-LLM System",
+      "source_url": "https://aclanthology.org/2026.eacl-long.228/",
+      "authors": [
+        "Zijie Wang",
+        "Xinyu Yan",
+        "Che Wang",
+        "Zeng Zihao",
+        "Lei Xiao",
+        "Wei Yang Bryan Lim"
+      ],
+      "published": "2026/3",
+      "year": 2026,
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 161,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨冒頭「Large Language Models (LLMs) exhibit remarkable capabil」を確認した結果、本論文は疎データ強化ルーティングでクエリを適切なLLMへ割り当てる適応型マルチLLMシステムSEMIROUTERを提案するもので、LLM推論システムへ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-bee706b64269",
+    "round": "libimp-bee706b642693181-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-bee706b642693181-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-bee706b642693181-pre01.json",
+    "receipt": "sha256:01f42cd07733a7162bbd046fbcb95ef612fcdc1095b5fd7b17df72d52a7e057f"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-bee706b64269",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

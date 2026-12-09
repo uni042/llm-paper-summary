@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "ComVLA: Communication-Aware Split Inference for VLA Models in 6G-Connected Robotics",
+      "source_url": "https://arxiv.org/abs/2609.07838",
+      "year": 2026,
+      "published": "2026-09-07",
+      "venue": "arXiv.org",
+      "citation_count": 5,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Connected robotics is an emerging 6G application where mobile robots follow natural-language instructions to manipulate physical objects. The Vision-Language-Action (VLA) models that enable this are too large to run on the robot; a common trend is to offload inference to the cloud. The wireless link, however, limits how much sensing data the edge can transmit per control step. Two recent lines address this constraint: semantic communication codecs compress sensor data but require channel-specific retraining, and VLA token pruners select tokens from image but ignore the channel. Our insight is that the dense semantic information contained in the language already indicates which visual tokens matter. We propose ComVLA, a framework that uses this language guidance to adapt the VLA token budget to the channel capacity. Transmitting 32 tokens instead of 512 on the LIBERO benchmark, ComVLA cuts inference compute by 74% and inference latency by 22% versus the original OpenVLA-OFT baseline, at a cost of 1.5 pp in average task success (95.4% vs. 96.9%), and it stays within the capacity budget under Rayleigh and Rician fading. These results demonstrate that co-designing VLA inference and wireless communication is a practical direction for 6G-connected robotics.",
+      "identifiers": [
+        "SemanticScholar:c32821bcff71a1b5e416c75331d5429aabd1f84c"
+      ],
+      "semantic_scholar_id": "c32821bcff71a1b5e416c75331d5429aabd1f84c",
+      "canonical_id": "arXiv:2609.07838",
+      "arxiv_id": "2609.07838",
+      "doi": "10.48550/arXiv.2609.07838",
+      "authors": [
+        "Bo-Liang Liu",
+        "Wint Yi Poe",
+        "Jing-Yun Di",
+        "R. Trivisonno",
+        "Giuseppe Caire"
+      ],
+      "priority": 105,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 5,
+        "citation_count": 5,
+        "total": 105,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 93,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文はVLAモデルをロボットからクラウドへオフロードする際に無線リンクが伝送可能なセンシングデータ量を制限する問題に対し、言語情報で重要な視覚トークンを見極めてチャネル容量に合わせてトークン予算を適応させるComVLAを提案し分割推論を効率化しており、VLAの分割推論へ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Roomie: Interference-Aware Colocation for Efficient Model Serving",
+      "source_url": "https://arxiv.org/abs/2607.16784",
+      "year": 2026,
+      "published": "2026-07-18",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "As demand for DNN inference grows, GPU capacity is increasingly oversubscribed, forcing operators to colocate multiple models on the same device in both cloud and edge deployments. Whether colocation succeeds or violates SLOs depends on the temporal overlap of kernels from concurrently executing models -- an effect that existing serving systems either ignore or approximate using aggregate resource profiles that fail to capture temporal dynamics. This paper presents Roomie, a model serving orchestration architecture that predicts and avoids kernel-level interference between colocated DNNs. Roomie decouples offline kernel profiling from online interference prediction. It uses profiling only to extract per-kernel resource configurations, and predicts interference with an occupancy-based analytical model immune to profiler-induced timing distortion. A pairwise greedy heuristic then approximates multi-model interference in polynomial rather than exponential time, and an online placement algorithm then uses these estimates to assign each incoming model to the GPU that minimizes predicted slowdown. Our experimental evaluation compares Roomie against state-of-the-art solutions across both cloud-grade server clusters and embedded edge devices, demonstrating that Roomie reduces SLO violations (i.e., inference latency) by up to 3x, while maintaining comparable, and in many cases superior, goodput relative to existing approaches.",
+      "identifiers": [
+        "SemanticScholar:95006e1532b98c022318c2651f506b6a022749b7"
+      ],
+      "semantic_scholar_id": "95006e1532b98c022318c2651f506b6a022749b7",
+      "canonical_id": "arXiv:2607.16784",
+      "arxiv_id": "2607.16784",
+      "doi": "10.48550/arXiv.2607.16784",
+      "authors": [
+        "Youssouph Faye",
+        "Francescomaria Faticanti",
+        "Shubham Jain",
+        "F. Bronzino"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 144,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文は複数モデルの同一GPUへのコロケーションがカーネル同士の時間的重なりに左右される問題に対し、カーネル単位の干渉を占有率ベースの解析モデルで予測し配置を決めるサービング編成Roomieを提案しており、モデルサービングのスケジューリングへ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "AutoCompress: Automated Hardware-Guided Model Compression",
+      "source_url": "https://arxiv.org/abs/2611.08290",
+      "year": 2026,
+      "published": "2026-11-05",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "LLM pruning must preserve quality while meeting hardware- and workload-specific constraints on latency, throughput, and memory. Existing pruning workflows often target parameter counts, requiring practitioners to manually select model sizes that meet latency, throughput, and GPU memory limits. However, parameter count alone does not predict these metrics, which depend on the model architecture, workload, hardware, and serving engine. We introduce AutoCompress, a hardware-guided compression framework that directly incorporates such constraints into differentiable architecture search. AutoCompress jointly optimizes global and per-layer structure to produce heterogeneous architectures, guided by serving-engine cost models validated against end-to-end latency, throughput, and memory measurements. We evaluate AutoCompress on long-context local coding, batched datacenter serving, and latency-sensitive in-game interaction. Compared to the state-of-the-art Minitron pruning framework, AutoCompress improves average accuracy across eight benchmarks by 6.57, 2.35, and 0.57 percentage points on RTX 5070, RTX 5080, and H100, respectively. AutoCompress also compresses Nemotron 3.5 Super from 120B to 74B parameters for single-B200 BF16 serving at 128K context, retaining 95% of its mean benchmark score.",
+      "identifiers": [
+        "SemanticScholar:c13781c56cd0925f429f0b077b00eaa3f8b809a9"
+      ],
+      "semantic_scholar_id": "c13781c56cd0925f429f0b077b00eaa3f8b809a9",
+      "canonical_id": "arXiv:2611.08290",
+      "arxiv_id": "2611.08290",
+      "authors": [
+        "Sheldon Liang",
+        "Ali Taghibakhshi",
+        "Saurav Muralidharan",
+        "Sharath Turuvekere Sreenivas",
+        "Ashwath Aithal",
+        "Pavlo Molchanov",
+        "Nima Tajbakhsh"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 34,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文はLLMの剪定がパラメータ数基準で実サービングの遅延・スループット・メモリを予測できない問題に対し、サービングエンジンのコストモデルを微分可能なアーキテクチャ探索へ組み込んでハードウェア・ワークロード制約を直接満たすAutoCompressを提案しており、LLM推論向け圧縮へ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Axon: Asynchronous Global KV-Aware Scheduling Across Distributed Instances for Agentic Workloads",
+      "source_url": "https://doi.org/10.1145/3828523.3857095",
+      "year": 2026,
+      "published": "2026-11-14",
+      "venue": "Proceedings of the 2026 ACM SIGOPS Annual Technical Conference",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language model (LLM) applications are increasingly moving toward agentic workflows, where models interact with users and tools over many turns, causing context lengths to dominate sequence composition and accumulate across dozens of turns. Existing serving systems fail to address this setting because they often overlook the reuse of KV caches across distributed instances within a cluster. We present Axon, an asynchronous global serving architecture that treats distributed GPU HBM as a unified KV cache resource pool for multi-turn agentic workloads. Axon introduces Asymmetric Query Context Parallelism to distribute attention over context shards across instances by communicating only query tensors, eliminating the synchronization bubbles and heavy KV traffic of conventional sequence-parallel designs. Its fully asynchronous scheduler decouples new-request allocation, KV cache restoration, and batch preparation from GPU execution, leveraging aggregated PCIe bandwidth to restore missing fragments in parallel, while a context-locality-aware scheduling policy jointly optimizes cache hit ratio and per-instance load. Evaluation on production agent traces shows that Axon reduces prefill latency by up to 4.14 × , decode latency by 1.87 × , and end-to-end latency by 2.27 × compared to existing systems.",
+      "identifiers": [
+        "SemanticScholar:57c539c10f48373919d62a21fac7e018bab9e480"
+      ],
+      "semantic_scholar_id": "57c539c10f48373919d62a21fac7e018bab9e480",
+      "doi": "10.1145/3828523.3857095",
+      "canonical_id": "DOI:10.1145/3828523.3857095",
+      "authors": [
+        "Yu-Qi Qiu",
+        "Jin-Ting Zou",
+        "Zi-Zhao Mo",
+        "Jun-Lin Chen",
+        "Liao Chen",
+        "Huan-Le Xu",
+        "Guo-Yao Xu",
+        "Guo-Dong Yang",
+        "Li-Ping Zhang",
+        "Cheng-Zhong Xu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 25,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文はマルチターンなエージェント型ワークロードでインスタンス間に分散したKVキャッシュ再利用が既存サービングで扱えない問題に対し、分散GPUのHBMを統一KVキャッシュ資源プールとみなしクエリだけを通信する非対称コンテキスト並列と完全非同期スケジューラを備えたAxonを提案しており、LLMサービングのKV管理・スケジューリングへ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-28b8adc04238",
+    "round": "libimp-28b8adc04238e1c2-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 4,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-28b8adc04238e1c2-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-28b8adc04238e1c2-pre01.json",
+    "receipt": "sha256:43ee9ff570e88343c5747541c9430bf447958c7f965aee9b89136e64d5139036"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-28b8adc04238",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
