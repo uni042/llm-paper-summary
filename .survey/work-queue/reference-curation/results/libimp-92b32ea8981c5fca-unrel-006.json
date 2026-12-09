@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-92b32ea8981c5fca-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:faf5c2e5952a2fb6e3950423792513cbb45f7069",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:faf5c2e5952a2fb6e3950423792513cbb45f7069",
+    "identity_tokens": [
+      "SemanticScholar:faf5c2e5952a2fb6e3950423792513cbb45f7069"
+    ],
+    "reason": "要旨を確認した結果、本論文は溶媒抽出文献から配位子特性をLLMで構造化抽出するプロンプトと微調整の比較研究であり、化学情報抽出の応用でLLM推論システムへの直接貢献がないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T12:14:32+00:00",
+    "last_checked_at": "2026-12-09T12:14:32+00:00",
+    "linked_from": [],
+    "title": "Extraction of Training Data from Fine-Tuned Large Language Models"
+  },
+  "processed_at": "2026-12-09T12:14:32+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-92b32ea8981c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

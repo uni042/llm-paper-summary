@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b086520e835b968c-border-009",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.3390/ai6050096",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.3390/ai6050096",
+    "identity_tokens": [
+      "DOI:10.3390/ai6050096"
+    ],
+    "reason": "要旨を確認した結果、本論文は粒子群最適化とクジラ最適化でLLMの枝刈り構成を自動探索しLlama-3.1-70Bを13.44%縮小する枠組みであり、対象はLLM圧縮だが機構がメタヒューリスティクス探索中心で推論実行系への貢献が間接的なためborderlineとした。",
+    "first_checked_at": "2026-12-09T12:14:32+00:00",
+    "last_checked_at": "2026-12-09T12:14:32+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Automated Pruning Framework for Large Language Models Using Combinatorial Optimization"
+  },
+  "processed_at": "2026-12-09T12:14:32+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b086520e835b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

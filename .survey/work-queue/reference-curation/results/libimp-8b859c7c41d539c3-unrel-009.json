@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8b859c7c41d539c3-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:b0e3daac5e94a7442d5e624714a05681b628594e",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:b0e3daac5e94a7442d5e624714a05681b628594e",
+    "identity_tokens": [
+      "SemanticScholar:b0e3daac5e94a7442d5e624714a05681b628594e"
+    ],
+    "reason": "タイトルを確認した結果、本レコードは状態空間モデルH3のin-context learning能力を検証する能力評価のみの主題であり、推論システムへの貢献がないことがタイトル自体に明示されているため、タイトル先行走査でunrelatedとした。",
+    "first_checked_at": "2026-12-09T12:14:31+00:00",
+    "last_checked_at": "2026-12-09T12:14:31+00:00",
+    "linked_from": [],
+    "title": "How well can Hippos learn? A Novel Foray into the In-Context Learning Capabilities of H3"
+  },
+  "processed_at": "2026-12-09T12:14:31+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8b859c7c41d5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

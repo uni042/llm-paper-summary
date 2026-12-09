@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b086520e835b968c-border-019",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2412.09687",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2412.09687",
+    "identity_tokens": [
+      "arXiv:2412.09687"
+    ],
+    "reason": "要旨を確認した結果、本論文はDNN活性化をシフト演算とHuffman符号化で6ビット未満へ量子化するDQAを画像分類・セグメンテーションで評価する手法であり、推論向け量子化だが対象が一般DNNでLLMではないためborderlineとした。",
+    "first_checked_at": "2026-12-09T12:14:32+00:00",
+    "last_checked_at": "2026-12-09T12:14:32+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "DQA: An Efficient Method for Deep Quantization of Deep Neural Network Activations"
+  },
+  "processed_at": "2026-12-09T12:14:32+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b086520e835b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

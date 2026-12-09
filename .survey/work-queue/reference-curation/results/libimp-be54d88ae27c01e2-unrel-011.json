@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-be54d88ae27c01e2-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:2e4515c42a5429380eaee5e035b2237a30f8b80d",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:2e4515c42a5429380eaee5e035b2237a30f8b80d",
+    "identity_tokens": [
+      "SemanticScholar:2e4515c42a5429380eaee5e035b2237a30f8b80d"
+    ],
+    "reason": "タイトルを確認した結果、本レコードは静的データ上の暗黙的学習を扱うハードウェア志向クックブックという学習理論の主題であり、LLM推論システムとは無関係なことがタイトル自体に明示されているため、タイトル先行走査でunrelatedとした。",
+    "first_checked_at": "2026-12-09T12:14:33+00:00",
+    "last_checked_at": "2026-12-09T12:14:33+00:00",
+    "linked_from": [],
+    "title": "A cookbook for hardware-friendly implicit learning on static data"
+  },
+  "processed_at": "2026-12-09T12:14:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-be54d88ae27c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

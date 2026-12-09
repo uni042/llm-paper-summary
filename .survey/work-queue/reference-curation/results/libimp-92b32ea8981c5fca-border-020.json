@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-92b32ea8981c5fca-border-020",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2508.05905",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2508.05905",
+    "identity_tokens": [
+      "arXiv:2508.05905"
+    ],
+    "reason": "要旨を確認した結果、本論文は符号付きゼロ三値の2ビット量子化SZTが固定資源予算下で情報密度を高めうると論じるLLM量子化の分析であり、対象はLLM量子化だが要旨では機構と推論効果の具体性が乏しいためborderlineとした。",
+    "first_checked_at": "2026-12-09T12:14:32+00:00",
+    "last_checked_at": "2026-12-09T12:14:32+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "The Fourth State: Signed-Zero Ternary for Stable LLM Quantization (and More)"
+  },
+  "processed_at": "2026-12-09T12:14:32+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-92b32ea8981c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

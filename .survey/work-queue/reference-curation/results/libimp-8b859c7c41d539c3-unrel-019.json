@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8b859c7c41d539c3-unrel-019",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:2f5abb6d33d79b4ff0146155e22923b6e1444126",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:2f5abb6d33d79b4ff0146155e22923b6e1444126",
+    "identity_tokens": [
+      "SemanticScholar:2f5abb6d33d79b4ff0146155e22923b6e1444126"
+    ],
+    "reason": "タイトルを確認した結果、本レコードはボローニャ大学の機関リポジトリ名称のみをタイトルとする非論文レコードであり、論文としての主題自体が存在しないことがタイトルから明白であるため、タイトル先行走査でunrelatedとした。",
+    "first_checked_at": "2026-12-09T12:14:32+00:00",
+    "last_checked_at": "2026-12-09T12:14:32+00:00",
+    "linked_from": [],
+    "title": "Alma Mater Studiorum Università di Bologna Archivio istituzionale della ricerca"
+  },
+  "processed_at": "2026-12-09T12:14:32+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8b859c7c41d5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

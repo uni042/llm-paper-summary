@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-be54d88ae27c01e2-unrel-019",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:f0dae46c82440079fe01f2c2db53d9a56d0a4e3c",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:f0dae46c82440079fe01f2c2db53d9a56d0a4e3c",
+    "identity_tokens": [
+      "SemanticScholar:f0dae46c82440079fe01f2c2db53d9a56d0a4e3c"
+    ],
+    "reason": "タイトルを確認した結果、本レコードはアムステルダム大学リポジトリUvA-DAREの接頭辞付きレコードで、主題は検索拡張生成の位置バイアスという評価分析のみであり、推論システムへの貢献がないことがタイトル自体に明示されているため、タイトル先行走査でunrelatedとした。",
+    "first_checked_at": "2026-12-09T12:14:33+00:00",
+    "last_checked_at": "2026-12-09T12:14:33+00:00",
+    "linked_from": [],
+    "title": "UvA-DARE (Digital Academic Repository) Lost but Not Only in the Middle Positional Bias in Retrieval Augmented Generation"
+  },
+  "processed_at": "2026-12-09T12:14:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-be54d88ae27c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
