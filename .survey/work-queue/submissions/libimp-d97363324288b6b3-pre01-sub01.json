@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Adaptive GPU Resource Allocation in Online Scenarios",
+      "source_url": "https://doi.org/10.1109/ICCEA65460.2025.11102455",
+      "year": 2025,
+      "published": "2025-04-25",
+      "venue": "International Conference Civil Engineering and Architecture",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "With the widespread adoption of GPUs in recommender systems and large-scale deep learning models, increasing model complexity has intensified challenges related to memory constraints and computational efficiency. Traditional static resource allocation strategies—especially those supporting mixed-model deployments on a single GPU—often lead to reduced GPU utilization, lower cache hit rates, and fluctuating inference throughput. To overcome these limitations and the tight supply of heterogeneous GPU cards, this paper proposes a dynamic GPU resource scheduling system based on a feedback-controlled vGASA algorithm. By continuously monitoring model traffic, per-GPU throughput, and load indicators, our system dynamically adjusts resource allocation and reclamation, ensuring that service level agreements (SLAs) are met while maximizing resource utilization. Moreover, the design isolates resources on a one-model-per-GPU basis, thereby eliminating the overhead associated with computational context switching in mixed deployments. The system supports heterogeneous environments with various GPU types (T4, L20, A10, L40) and diverse inference engines (tf-serving, PyTorch, TensorRT). Experimental deployments on more than 100,000 GPUs have demonstrated significant improvements in resource utilization, with cost savings exceeding 500 million RMB. An extension of the scheduling strategy to CPU-based inference clusters has further reduced process switching overhead, achieving additional savings of over 100 million RMB.",
+      "identifiers": [
+        "SemanticScholar:d00795b860eb2b2214f524a7c9a60aa7f63ea8ac"
+      ],
+      "semantic_scholar_id": "d00795b860eb2b2214f524a7c9a60aa7f63ea8ac",
+      "doi": "10.1109/ICCEA65460.2025.11102455",
+      "canonical_id": "DOI:10.1109/ICCEA65460.2025.11102455",
+      "authors": [
+        "Yang Zhou"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 593,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文は単一GPUへの混在モデル配置で生じる利用率低下や推論スループット変動に対し、モデルトラフィックとGPU別スループットを監視して資源割当・回収を動的に調整するフィードバック制御型GPU資源スケジューリングシステムを10万GPU超の推論基盤で実証しており、分散推論スケジューリングへの直接の技術的貢献が一次要旨で具体的に確認できるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "CacheMoE: Task-Aware Expert Model Caching for Multitask Inference in Distributed Edge IoT Networks",
+      "source_url": "https://doi.org/10.1109/JIOT.2025.3625275",
+      "year": 2025,
+      "published": "2025-12-15",
+      "venue": "IEEE Internet of Things Journal",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Multitask learning (MTL) has emerged as the preferred strategy for integrating artificial intelligence (AI) into the Internet of Things (IoT) environments by enabling a single model to perform multiple related tasks through shared representations. Yet, deploying large-scale MTL models such as vision transformers on resource-constrained devices remains challenging due to their high computational and memory demands. While edge–cloud collaboration offers partial relief via task offloading, it introduces latency and cloud reliance, which are incompatible with delay-sensitive applications. Edge model caching offers a promising alternative by storing frequently used models locally. However, traditional full-model caching is suboptimal for MTL scenarios where only task-specific model components are utilized, leading to unnecessary storage and computation overhead. To address this, we propose CacheMoE, a task-aware expert model caching framework for multitask inference in distributed edge environments. CacheMoE leverages a mixture-of-experts (MoEs) architecture to decompose MTL models into modular, task-specific expert components and selectively caches the most relevant experts across edge nodes (ENs). A dynamic weighted federated learning (DWFL) algorithm is employed to train personalized expert popularity models for each user equipment (UE) in a privacy-preserving and communication-efficient manner. Based on the predicted task demands, we further design a multiagent deep reinforcement learning (MADRL) algorithm to collaboratively determine expert caching decisions across ENs under storage and latency constraints. Experimental results demonstrate that CacheMoE significantly improves the cache hit ratio, reduces cost, latency, and supports scalable, low-latency multitask inference across heterogeneous edge environments.",
+      "identifiers": [
+        "SemanticScholar:a09949ebe6fac80238d75fd9fa9c68d5b5735052"
+      ],
+      "semantic_scholar_id": "a09949ebe6fac80238d75fd9fa9c68d5b5735052",
+      "doi": "10.1109/JIOT.2025.3625275",
+      "canonical_id": "DOI:10.1109/JIOT.2025.3625275",
+      "authors": [
+        "Afsana Kabir Sinthia",
+        "Nosin Ibna Mahbub",
+        "M. N. Sultan",
+        "E. Huh"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 359,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文はMoEアーキテクチャでマルチタスクモデルをタスク別エキスパートへ分解し、予測されたタスク需要に基づき分散エッジノードへエキスパートを selectively キャッシュするCacheMoEを提案しており、エッジ推論におけるエキスパートキャッシングという推論システムへの直接の技術的貢献が一次要旨で具体的に確認できるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-d97363324288",
+    "round": "libimp-d97363324288b6b3-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 2,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-d97363324288b6b3-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-d97363324288b6b3-pre01.json",
+    "receipt": "sha256:8801ef4787f70eb76b7d22723bbfb322ef36c8f0e8525409b904844e0adf9062"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-d97363324288",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "HASE: Hardware-Aware Scheduling for Inference Tasks in Heterogeneous GPU Clusters",
+      "source_url": "https://doi.org/10.1109/TCC.2026.3685862",
+      "year": 2026,
+      "published": "2026-04-01",
+      "venue": "IEEE Transactions on Cloud Computing",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "When processing large-scale co-located inference workloads in heterogeneous GPU clusters, existing cluster scheduling mechanisms often increase the job makespan due to neglecting the mutual performance interference and resource contention for co-located tasks. This deficiency is dramatically amplified in typical neural networks based deep learning workloads because these workloads are highly sensitive to hardware configurations like GPU memory capacity, bandwidth and GPU core frequency. Therefore, a hardware-performance-aware scheduler capable of adaptively and dynamically dispatching tasks according to GPU hardware characteristics is crucial for reducing the overall completion time of job queues. To address this issue, we propose Hardware-Aware Scheduling for Inference Tasks in Heterogeneous GPU Clusters (<italic>HASE</italic>), a novel scheduling framework that dynamically adapts to GPU hardware characteristics for real-time optimal task placement. <italic>HASE</italic> consists of two core components: a kernel-level latency prediction model and a hybrid scheduling strategy. Unlike conventional approaches that rely on coarse-grained model-level features, our predictor decomposes inference models into fine-grained computational kernels using ONNX Runtime graph optimization, and predicts individual kernel execution times under varying GPU load conditions. By integrating static hardware specifications, dynamic microbenchmarks, and real-time DCGM profiling metrics, the predictor captures both operator-level heterogeneity and background load interference. The hybrid scheduling strategy combines a two-stage greedy search for task placement with a resource reservation and backfilling mechanism to balance immediate optimization and long-term fairness. Experimental results on CNN-based inference workloads (YOLO, ResNet, VGG, DenseNet, and MobileNet series) demonstrate that <italic>HASE</italic> achieves a kernel-level prediction accuracy of 8.2% MAPE and model-level accuracy of <inline-formula><tex-math notation=\"LaTeX\">$R^{2}$</tex-math><alternatives><mml:math><mml:msup><mml:mi>R</mml:mi><mml:mn>2</mml:mn></mml:msup></mml:math><inline-graphic xlink:href=\"jiang-ieq1-3685862.gif\"/></alternatives></inline-formula> = 0.91. Moreover, <italic>HASE</italic> reduces 51% total job makespan compared to traditional round-robin scheduling, and maintains per-task scheduling decision time under one second in clusters with up to hundreds of GPUs.",
+      "identifiers": [
+        "SemanticScholar:8fc4a0ae1f98d02c9c4aba8d9cef7dfca1acb5bb"
+      ],
+      "semantic_scholar_id": "8fc4a0ae1f98d02c9c4aba8d9cef7dfca1acb5bb",
+      "doi": "10.1109/TCC.2026.3685862",
+      "canonical_id": "DOI:10.1109/TCC.2026.3685862",
+      "authors": [
+        "Yan-Qi Chen",
+        "Congfeng Jiang",
+        "Chunpeng Wu",
+        "Yue Wang",
+        "Qing-He Ye",
+        "Long-Chuan Yan",
+        "Jia-Ning Niu",
+        "Junming Liu",
+        "Lingjia Lao"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 252,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨冒頭『When processing large-scale co-located inference workloads in heterogeneous GPU clusters』。異種GPUクラスタ上の推論タスクについてカーネルレベルレイテンシ予測とハイブリッド配置戦略でスケジューリングする枠組みであり、推論スケジューリングへの直接の貢献が確認できるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Context-Driven Incremental Compression for Multi-Turn Dialogue Generation",
+      "source_url": "https://arxiv.org/abs/2606.12411",
+      "year": 2026,
+      "published": "2026-06-10",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Modern conversational agents condition on an ever-growing dialogue history at each turn, incurring redundant attention and encoding costs that grow with conversation length. Naive truncation or summarization degrades fidelity, while existing context compressors lack cross-turn memory sharing or revision, causing information loss and compounding errors in long dialogues. We revisit the context compression under conversational dynamics and empirically present its fragility. To improve both efficiency and robustness, we introduce Context-Driven Incremental Compression (C-DIC), which treats a conversation as interleaved contextual threads and stores revisable per-thread compression states in a single, compact dialogue memory. At each turn, a lightweight retrieve, revise, and write-back loop shares information across turns and updates stale memories, stabilizing long-horizon behavior. In addition, we adapt truncated backpropagation-through-time (TBPTT) to our multi-turn setting, learning cross-turn dependencies without full-history backpropagation. Extensive experiments on long-form dialogue benchmarks demonstrate superior performance and efficiency of C-DIC; notably, C-DIC shows stable inference latency and perplexity over hundreds of dialogue turns, supporting a scalable path to high-quality dialogue modeling.",
+      "identifiers": [
+        "SemanticScholar:0ca2e5665f16f86b9c065218327b90ce3aa266fc"
+      ],
+      "semantic_scholar_id": "0ca2e5665f16f86b9c065218327b90ce3aa266fc",
+      "canonical_id": "arXiv:2606.12411",
+      "arxiv_id": "2606.12411",
+      "doi": "10.48550/arXiv.2606.12411",
+      "authors": [
+        "Y. Jung",
+        "Jaehyeok Kim",
+        "Eunseo Jung",
+        "Jia-Chuan Wang",
+        "Yong-Qi Zhang",
+        "Ka-Chun Cheung",
+        "Simon See",
+        "Lei Chen"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 182,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨冒頭『Modern conversational agents condition on an ever-growing dialogue history at each turn, incurring redundant attention and encoding costs』。多ターン対話の文脈をスレッド単位の圧縮状態として増分管理し注意・符号化コストを削減する文脈圧縮手法であり、LLM推論効率への直接の貢献が確認できるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-01257cb2c8ea",
+    "round": "libimp-01257cb2c8eaa0fd-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 2,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-01257cb2c8eaa0fd-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-01257cb2c8eaa0fd-pre01.json",
+    "receipt": "sha256:5796e14454e07fec498db6358ae147979e30a39cf6ef559b014726c3ba2a071a"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-01257cb2c8ea",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

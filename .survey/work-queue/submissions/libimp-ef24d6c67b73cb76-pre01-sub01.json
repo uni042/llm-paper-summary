@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "DNN-Adapt: Reinforcement Learning-Based Hybrid Batching for Efficient DNN Serving",
+      "source_url": "https://doi.org/10.1109/CLOUD67622.2025.00054",
+      "year": 2025,
+      "published": "2025-07-07",
+      "venue": "IEEE International Conference on Cloud Computing",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Deep Neural Network (DNN) inference serving presents significant challenges due to variable workloads, heterogeneous models, and strict Service Level Objectives (SLOs). While GPU acceleration enables high-throughput inference, the cost-effectiveness of these specialized resources depends on maintaining high utilization. Current DNN serving systems employ static or heuristic-based batching strategies that cannot adapt effectively to dynamic cloud workloads. We present DNN-Adapt, a novel system that employs reinforcement learning (RL) to dynamically optimize batching decisions in DNN serving environments. DNN-Adapt introduces a hybrid batching framework that combines traditional batching techniques with RL-based decision making, a multi-timescale architecture that operates at different levels of granularity, and a hybrid decision system that integrates rule-based safety constraints with learned policies.",
+      "identifiers": [
+        "SemanticScholar:39fc5bab5d9cb13bdc9e3c75621b3a5a7dcbae93"
+      ],
+      "semantic_scholar_id": "39fc5bab5d9cb13bdc9e3c75621b3a5a7dcbae93",
+      "doi": "10.1109/CLOUD67622.2025.00054",
+      "canonical_id": "DOI:10.1109/CLOUD67622.2025.00054",
+      "authors": [
+        "M. Varma",
+        "Sai Venkat Malreddy",
+        "Li-Ting Hu"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 520,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨冒頭「Deep Neural Network (DNN) inference serving presents si」を確認した結果、本論文はDNNサービングで強化学習によりバッチングを動的化するハイブリッドバッチング方式DNN-Adaptを提案するもので、LLM推論システムへ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-ef24d6c67b73",
+    "round": "libimp-ef24d6c67b73cb76-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-ef24d6c67b73cb76-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-ef24d6c67b73cb76-pre01.json",
+    "receipt": "sha256:de21eee948a78fc94f3c9a1ac5e02a72299e40959caae4be0f656eca01a7d49f"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-ef24d6c67b73",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

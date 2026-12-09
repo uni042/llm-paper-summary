@@ -1,0 +1,49 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261209-c3freshD-r01::provider-gap",
+  "reference_main_sha": "a3aafda09da5c4fd092fa35de91649d2e67daff6",
+  "record_count": 2,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.01067",
+      "identity_tokens": [
+        "arXiv:2611.01067"
+      ],
+      "title": "Ripple: Deadline-Aware CPU-GPU Sharing for Embodied Inference",
+      "reason": "要旨冒頭『Unified-memory edge devices increasingly run LLM/VLM inference alongside time-critical CPU tasks』。SGLangへのフックで推論を層単位に分割しCPU締切に応じたGPUバイト予算で共スケジュールする手法であり、エッジでのLLM推論スケジューリングへの直接の貢献が確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2611.01067",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T21:15:00+09:00",
+      "last_checked_at": "2026-12-09T21:15:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 443
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2102.08220",
+      "identity_tokens": [
+        "arXiv:2102.08220"
+      ],
+      "title": "Non-Autoregressive Text Generation with Pre-trained Language Models",
+      "reason": "要旨冒頭『Non-autoregressive generation has recently attracted great attention due to its fast inference speed』。事前学習言語モデルを背骨とする非自己回帰生成と比率優先デコード戦略で生成速度を高める手法であり、デコード高速化への直接の貢献が確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2102.08220",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T21:15:00+09:00",
+      "last_checked_at": "2026-12-09T21:15:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 258
+    }
+  ],
+  "parent_run_key": "muse-20261209-c3freshD-r01",
+  "chunk_index": 3,
+  "chunk_count": 3,
+  "source_record_count": 60,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261209-c3freshD-r01--chunk-0003-of-0003.json",
+  "provider_gap_ids": [
+    "arXiv:2102.08220",
+    "arXiv:2611.01067"
+  ]
+}
