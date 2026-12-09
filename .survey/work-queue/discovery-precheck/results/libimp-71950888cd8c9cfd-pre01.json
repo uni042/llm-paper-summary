@@ -1,0 +1,236 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-71950888cd8c9cfd-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-71950888cd8c",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1109/icassp43922.2022.9746285",
+    "arXiv:2412.07114"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 2,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "102cc3e81fcf1a4bc5bc4dd4398ca850e95bc070",
+  "raw_search_result_count": 2,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 2,
+  "provider_progress": {
+    "requested_count": 2,
+    "status_counts": {
+      "allowed": 2,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-09T15:18:33.593579+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1109/icassp43922.2022.9746285",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2412.07114",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Quantized Winograd Acceleration for CONV1D Equipped ASR Models on Mobile Devices",
+      "source_url": "https://doi.org/10.1109/icassp43922.2022.9746285",
+      "year": 2022,
+      "published": "2022-05-23",
+      "venue": "IEEE International Conference on Acoustics, Speech, and Signal Processing",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The intensive computation of Automatic Speech Recognition (ASR) models obstructs them from being deployed on mobile devices. In this work, we present a novel quantized Wino-grad optimization framework, combining quantization and fast convolution to achieve efficient inference acceleration for ASR models on mobile devices. To avoid the information loss due to the combination of quantization and Winograd convolution, a Range-Scaled Quantization (RSQ) training method is proposed, integrating integer-range scaling and quantization noise minimization. Moreover, the Conv1D equipped DFSMN (ConvDFSMN) model is designed for mobile applications and experimental verification. We conduct extensive experiments on ConvDFSMN and Wav2letter models, demonstrating that the models can be effectively optimized with the proposed optimization framework. Especially, the optimized Wav2letter model achieves 1.48× speedup for end-to-end inference and 1.92× speedup for model backbone inference on ARMv7-based mobile devices, with only an approximate 0.07% decrease in WER on AIShell-1.",
+      "identifiers": [
+        "SemanticScholar:6ec6f9a3bd1923310d9a5d24d6ec4f36349bdb2a"
+      ],
+      "semantic_scholar_id": "6ec6f9a3bd1923310d9a5d24d6ec4f36349bdb2a",
+      "doi": "10.1109/icassp43922.2022.9746285",
+      "canonical_id": "DOI:10.1109/icassp43922.2022.9746285",
+      "authors": [
+        "Yiwu Yao",
+        "Cheng-Yu Wang",
+        "Jun Huang"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 1661,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "TT-MPD: Test Time Model Pruning and Distillation",
+      "source_url": "https://arxiv.org/abs/2412.07114",
+      "year": 2024,
+      "published": "2024-12-10",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Pruning can be an effective method of compressing large pre-trained models for inference speed acceleration. Previous pruning approaches rely on access to the original training dataset for both pruning and subsequent fine-tuning. However, access to the training data can be limited due to concerns such as data privacy and commercial confidentiality. Furthermore, with covariate shift (disparities between test and training data distributions), pruning and finetuning with training datasets can hinder the generalization of the pruned model to test data. To address these issues, pruning and finetuning the model with test time samples becomes essential. However, test-time model pruning and fine-tuning incur additional computation costs and slow down the model's prediction speed, thus posing efficiency issues. Existing pruning methods are not efficient enough for test time model pruning setting, since finetuning the pruned model is needed to evaluate the importance of removable components. To address this, we propose two variables to approximate the fine-tuned accuracy. We then introduce an efficient pruning method that considers the approximated finetuned accuracy and potential inference latency saving. To enhance fine-tuning efficiency, we propose an efficient knowledge distillation method that only needs to generate pseudo labels for a small set of finetuning samples one time, thereby reducing the expensive pseudo-label generation cost. Experimental results demonstrate that our method achieves a comparable or superior tradeoff between test accuracy and inference latency, with a 32% relative reduction in pruning and finetuning time compared to the best existing method.",
+      "identifiers": [
+        "SemanticScholar:165ed9948adfa16e4367a0f11575b2e2b517aec5"
+      ],
+      "semantic_scholar_id": "165ed9948adfa16e4367a0f11575b2e2b517aec5",
+      "canonical_id": "arXiv:2412.07114",
+      "arxiv_id": "2412.07114",
+      "doi": "10.48550/arXiv.2412.07114",
+      "authors": [
+        "Haihang Wu",
+        "Wei Wang",
+        "T. Malepathirana",
+        "Sachith Seneviratne",
+        "Denny Oetomo",
+        "S. Halgamuge"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 729,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:DOI:10.1109/icassp43922.2022.9746285",
+      "identity_tokens": [
+        "id:DOI:10.1109/icassp43922.2022.9746285",
+        "id:SemanticScholar:6ec6f9a3bd1923310d9a5d24d6ec4f36349bdb2a",
+        "title:quantized winograd acceleration for conv1d equipped asr models on mobile devices",
+        "url:https://doi.org/10.1109/icassp43922.2022.9746285"
+      ],
+      "record": {
+        "title": "Quantized Winograd Acceleration for CONV1D Equipped ASR Models on Mobile Devices",
+        "source_url": "https://doi.org/10.1109/icassp43922.2022.9746285",
+        "year": 2022,
+        "published": "2022-05-23",
+        "venue": "IEEE International Conference on Acoustics, Speech, and Signal Processing",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "The intensive computation of Automatic Speech Recognition (ASR) models obstructs them from being deployed on mobile devices. In this work, we present a novel quantized Wino-grad optimization framework, combining quantization and fast convolution to achieve efficient inference acceleration for ASR models on mobile devices. To avoid the information loss due to the combination of quantization and Winograd convolution, a Range-Scaled Quantization (RSQ) training method is proposed, integrating integer-range scaling and quantization noise minimization. Moreover, the Conv1D equipped DFSMN (ConvDFSMN) model is designed for mobile applications and experimental verification. We conduct extensive experiments on ConvDFSMN and Wav2letter models, demonstrating that the models can be effectively optimized with the proposed optimization framework. Especially, the optimized Wav2letter model achieves 1.48× speedup for end-to-end inference and 1.92× speedup for model backbone inference on ARMv7-based mobile devices, with only an approximate 0.07% decrease in WER on AIShell-1.",
+        "identifiers": [
+          "SemanticScholar:6ec6f9a3bd1923310d9a5d24d6ec4f36349bdb2a"
+        ],
+        "semantic_scholar_id": "6ec6f9a3bd1923310d9a5d24d6ec4f36349bdb2a",
+        "doi": "10.1109/icassp43922.2022.9746285",
+        "canonical_id": "DOI:10.1109/icassp43922.2022.9746285",
+        "authors": [
+          "Yiwu Yao",
+          "Cheng-Yu Wang",
+          "Jun Huang"
+        ],
+        "priority": 0,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 0,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 1661,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2412.07114",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2412.07114",
+        "id:SemanticScholar:165ed9948adfa16e4367a0f11575b2e2b517aec5",
+        "id:arXiv:2412.07114",
+        "title:ttmpd test time model pruning and distillation",
+        "url:https://arxiv.org/abs/2412.07114"
+      ],
+      "record": {
+        "title": "TT-MPD: Test Time Model Pruning and Distillation",
+        "source_url": "https://arxiv.org/abs/2412.07114",
+        "year": 2024,
+        "published": "2024-12-10",
+        "venue": "arXiv.org",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Pruning can be an effective method of compressing large pre-trained models for inference speed acceleration. Previous pruning approaches rely on access to the original training dataset for both pruning and subsequent fine-tuning. However, access to the training data can be limited due to concerns such as data privacy and commercial confidentiality. Furthermore, with covariate shift (disparities between test and training data distributions), pruning and finetuning with training datasets can hinder the generalization of the pruned model to test data. To address these issues, pruning and finetuning the model with test time samples becomes essential. However, test-time model pruning and fine-tuning incur additional computation costs and slow down the model's prediction speed, thus posing efficiency issues. Existing pruning methods are not efficient enough for test time model pruning setting, since finetuning the pruned model is needed to evaluate the importance of removable components. To address this, we propose two variables to approximate the fine-tuned accuracy. We then introduce an efficient pruning method that considers the approximated finetuned accuracy and potential inference latency saving. To enhance fine-tuning efficiency, we propose an efficient knowledge distillation method that only needs to generate pseudo labels for a small set of finetuning samples one time, thereby reducing the expensive pseudo-label generation cost. Experimental results demonstrate that our method achieves a comparable or superior tradeoff between test accuracy and inference latency, with a 32% relative reduction in pruning and finetuning time compared to the best existing method.",
+        "identifiers": [
+          "SemanticScholar:165ed9948adfa16e4367a0f11575b2e2b517aec5"
+        ],
+        "semantic_scholar_id": "165ed9948adfa16e4367a0f11575b2e2b517aec5",
+        "canonical_id": "arXiv:2412.07114",
+        "arxiv_id": "2412.07114",
+        "doi": "10.48550/arXiv.2412.07114",
+        "authors": [
+          "Haihang Wu",
+          "Wei Wang",
+          "T. Malepathirana",
+          "Sachith Seneviratne",
+          "Denny Oetomo",
+          "S. Halgamuge"
+        ],
+        "priority": 0,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 0,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 729,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:a58095c7445ffa8e3a510a26f6742999ad767ca6da78d7ebded257d5215b93b4",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
