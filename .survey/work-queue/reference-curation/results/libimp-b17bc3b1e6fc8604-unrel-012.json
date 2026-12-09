@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b17bc3b1e6fc8604-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/lsens.2026.3660889",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/lsens.2026.3660889",
+    "identity_tokens": [
+      "DOI:10.1109/lsens.2026.3660889"
+    ],
+    "reason": "タイトルを確認した結果、本論文はX線画像による骨粗鬆症検出という疾病判定応用であり、タイトル自体に対象外の主題が明示されているため、タイトル先行走査でunrelatedとした。",
+    "first_checked_at": "2026-12-09T14:50:23+00:00",
+    "last_checked_at": "2026-12-09T14:50:23+00:00",
+    "linked_from": [],
+    "title": "A Lightweight Fourier Block Transformer for Android-Based Edge-Enabled Detection of Osteopenia and Osteoporosis Using X-Ray Sensor Imaging Data"
+  },
+  "processed_at": "2026-12-09T14:50:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b17bc3b1e6fc",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

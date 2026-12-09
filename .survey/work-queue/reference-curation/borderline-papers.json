@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-09T14:45:51+00:00",
-  "record_count": 14591,
+  "updated_at": "2026-12-09T14:50:25+00:00",
+  "record_count": 14594,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -233413,6 +233413,45 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Accelerated Training-Free Character-Consistent Text-to-Image Generation Framework"
+    },
+    "arXiv:2603.13870": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.13870",
+      "identity_tokens": [
+        "arXiv:2603.13870"
+      ],
+      "reason": "要旨冒頭「Problem definition: Software teams are adopting languag」を確認した結果、本論文は資源制約下の人間・AIワークフローでLLM審査者を迂回すべき条件を分析するもので、内容は分析・評価・計測にとどまり推論機構の提案はないためborderlineとした。",
+      "first_checked_at": "2026-12-09T14:50:21+00:00",
+      "last_checked_at": "2026-12-09T14:50:21+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "When to Screen, When to Bypass: LLM-Judges in Resource-Scarce AI-Human Workflow"
+    },
+    "arXiv:2605.11128": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.11128",
+      "identity_tokens": [
+        "arXiv:2605.11128"
+      ],
+      "reason": "要旨冒頭「Diversity is essential for language-model applications 」を確認した結果、本論文は推論時の段階的確率分布がLLM出力の多様性崩壊を招く過程を較正の観点で分析するもので、内容は分析・評価・計測にとどまり推論機構の提案はないためborderlineとした。",
+      "first_checked_at": "2026-12-09T14:50:22+00:00",
+      "last_checked_at": "2026-12-09T14:50:22+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Sampling More, Getting Less: Calibration is the Diversity Bottleneck in LLMs"
+    },
+    "arXiv:2607.26828": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.26828",
+      "identity_tokens": [
+        "arXiv:2607.26828"
+      ],
+      "reason": "要旨冒頭「Large language models increasingly support scientific a」を確認した結果、本論文は推論時探索の frontier 開発をトークンコストで較正する予算配慮型発見制御を提案するもので、推論との関連はあるが機構の具体性・直接性が薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T14:50:22+00:00",
+      "last_checked_at": "2026-12-09T14:50:22+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Budget-Aware LLM Discovery via Cost-Calibrated Frontier Utility"
     }
   }
 }

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4b85fa41bf50c8fb-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.11128",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.11128",
+    "identity_tokens": [
+      "arXiv:2605.11128"
+    ],
+    "reason": "要旨冒頭「Diversity is essential for language-model applications 」を確認した結果、本論文は推論時の段階的確率分布がLLM出力の多様性崩壊を招く過程を較正の観点で分析するもので、内容は分析・評価・計測にとどまり推論機構の提案はないためborderlineとした。",
+    "first_checked_at": "2026-12-09T14:50:22+00:00",
+    "last_checked_at": "2026-12-09T14:50:22+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Sampling More, Getting Less: Calibration is the Diversity Bottleneck in LLMs"
+  },
+  "processed_at": "2026-12-09T14:50:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4b85fa41bf50",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

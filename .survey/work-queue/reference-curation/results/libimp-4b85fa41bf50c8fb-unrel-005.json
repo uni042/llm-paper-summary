@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4b85fa41bf50c8fb-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2604.02621",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2604.02621",
+    "identity_tokens": [
+      "arXiv:2604.02621"
+    ],
+    "reason": "要旨冒頭「Reinforcement Learning (RL) substantially improves the 」を確認した結果、本論文はLLM審査者の連続報酬で推論蒸留を行う強化学習型半教師あり蒸留の学習研究であるもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T14:50:22+00:00",
+    "last_checked_at": "2026-12-09T14:50:22+00:00",
+    "linked_from": [],
+    "title": "Reinforcement Learning-based Semi-supervised Knowledge Distillation with LLM-as-a-Judge"
+  },
+  "processed_at": "2026-12-09T14:50:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4b85fa41bf50",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

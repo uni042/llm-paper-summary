@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4b85fa41bf50c8fb-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2603.13870",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2603.13870",
+    "identity_tokens": [
+      "arXiv:2603.13870"
+    ],
+    "reason": "要旨冒頭「Problem definition: Software teams are adopting languag」を確認した結果、本論文は資源制約下の人間・AIワークフローでLLM審査者を迂回すべき条件を分析するもので、内容は分析・評価・計測にとどまり推論機構の提案はないためborderlineとした。",
+    "first_checked_at": "2026-12-09T14:50:21+00:00",
+    "last_checked_at": "2026-12-09T14:50:21+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "When to Screen, When to Bypass: LLM-Judges in Resource-Scarce AI-Human Workflow"
+  },
+  "processed_at": "2026-12-09T14:50:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4b85fa41bf50",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

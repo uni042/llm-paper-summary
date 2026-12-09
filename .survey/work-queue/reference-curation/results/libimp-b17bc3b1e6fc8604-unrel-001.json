@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b17bc3b1e6fc8604-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2310.06916",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2310.06916",
+    "identity_tokens": [
+      "arXiv:2310.06916"
+    ],
+    "reason": "タイトルを確認した結果、本論文は分散転移学習そのものを扱う学習側の研究であり、タイトル自体に学習単独の主題が明示されているため、タイトル先行走査でunrelatedとした。",
+    "first_checked_at": "2026-12-09T14:50:23+00:00",
+    "last_checked_at": "2026-12-09T14:50:23+00:00",
+    "linked_from": [],
+    "title": "Distributed Transfer Learning with 4th Gen Intel Xeon Processors"
+  },
+  "processed_at": "2026-12-09T14:50:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b17bc3b1e6fc",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

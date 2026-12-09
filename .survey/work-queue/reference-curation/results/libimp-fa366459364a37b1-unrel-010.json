@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-fa366459364a37b1-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2604.23166",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2604.23166",
+    "identity_tokens": [
+      "arXiv:2604.23166"
+    ],
+    "reason": "タイトルを確認した結果、本論文は富のモニタリング向け衛星基盤モデルという社会観測応用であり、タイトル自体に対象外の主題が明示されているため、タイトル先行走査でunrelatedとした。",
+    "first_checked_at": "2026-12-09T14:50:25+00:00",
+    "last_checked_at": "2026-12-09T14:50:25+00:00",
+    "linked_from": [],
+    "title": "A satellite foundation model for improved wealth monitoring"
+  },
+  "processed_at": "2026-12-09T14:50:25+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-fa366459364a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
