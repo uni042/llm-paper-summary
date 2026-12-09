@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-922f0780be28895b-border-019",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1145/3679240.3735101",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1145/3679240.3735101",
+    "identity_tokens": [
+      "DOI:10.1145/3679240.3735101"
+    ],
+    "reason": "要旨を確認した結果、本論文はRISC-V・ARM・x86等の低消費電力デバイス上で量子化したRNNとLLMの推論エネルギー効率と性能を実測評価する研究であり、LLM推論の計測・評価として関連するが新たな推論機構の提案ではなくハードウェア横断の評価にとどまるためborderlineとした。",
+    "first_checked_at": "2026-12-09T04:22:12+00:00",
+    "last_checked_at": "2026-12-09T04:22:12+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Energy-Efficient Inference on RNN and LLM networks: A Quantized Evaluation on RISC-V, ARM, and x86 Devices"
+  },
+  "processed_at": "2026-12-09T04:22:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-922f0780be28",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

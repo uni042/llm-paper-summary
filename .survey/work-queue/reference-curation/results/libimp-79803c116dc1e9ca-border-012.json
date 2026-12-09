@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-79803c116dc1e9ca-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2608.03071",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2608.03071",
+    "identity_tokens": [
+      "arXiv:2608.03071"
+    ],
+    "reason": "要旨を確認した結果、本論文はツール呼び出し引数の正誤を隠れ状態の線形プローブで予測し学習時フィルタと推論時リランキングに使う枠組みとParamBenchの提案であり、推論時機構は限定的なためborderlineとした。",
+    "first_checked_at": "2026-12-09T04:22:11+00:00",
+    "last_checked_at": "2026-12-09T04:22:11+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Getting the Parameters Right: A Difficulty-Graded Benchmark and Probe-Guided Training for LLM Tool Calls"
+  },
+  "processed_at": "2026-12-09T04:22:11+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-79803c116dc1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-922f0780be28895b-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2412.07672",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2412.07672",
+    "identity_tokens": [
+      "arXiv:2412.07672"
+    ],
+    "reason": "要旨を確認した結果、本論文はジェイルブレイク防御として推論時にデコードハイパーパラメータとシステムプロンプトを確率的に切り替える移動標的防御DYNASHIELDを提案するもので、推論時デコード設定の動的制御という点で関連するが主目的は安全性防御であり効率化機構への貢献はないためborderlineとした。",
+    "first_checked_at": "2026-12-09T04:22:11+00:00",
+    "last_checked_at": "2026-12-09T04:22:11+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "DYNASHIELD: A Black-Box Moving Target Defense for LLMs via Dynamic Decoding Customization"
+  },
+  "processed_at": "2026-12-09T04:22:11+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-922f0780be28",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

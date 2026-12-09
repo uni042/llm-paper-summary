@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-09d8f4d1043a5b46-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2608.23986",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2608.23986",
+    "identity_tokens": [
+      "arXiv:2608.23986"
+    ],
+    "reason": "要旨を確認した結果、本論文は混雑時に品質を下げるLLM推論提供をサプライチェーン型制御問題としてモデル化するが、内容は理論モデルでありサービング実装への貢献は薄いもので、内容は分析・評価・計測にとどまり推論機構の提案はないためborderlineとした。",
+    "first_checked_at": "2026-12-09T04:22:09+00:00",
+    "last_checked_at": "2026-12-09T04:22:09+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "The Shadow Price of Intelligence: Quality Degradation in LLM Inference as a Supply Chain Problem"
+  },
+  "processed_at": "2026-12-09T04:22:09+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-09d8f4d1043a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

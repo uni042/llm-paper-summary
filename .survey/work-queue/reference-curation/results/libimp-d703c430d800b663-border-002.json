@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d703c430d800b663-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.07558",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.07558",
+    "identity_tokens": [
+      "arXiv:2611.07558"
+    ],
+    "reason": "要旨を確認した結果、本論文は構造化生成下のLLMエージェントに選択的知識マスキングSKIMで枝刈りと蒸留を行うが、圧縮手法が本体でありサービング機構への貢献は限定的であるもので、推論との関連はあるが機構の具体性・直接性が薄いためborderlineとした。",
+    "first_checked_at": "2026-12-09T04:22:13+00:00",
+    "last_checked_at": "2026-12-09T04:22:13+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "SKIM: Pruning Large Language Model Agents via Selective Knowledge Informed Masking"
+  },
+  "processed_at": "2026-12-09T04:22:13+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d703c430d800",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

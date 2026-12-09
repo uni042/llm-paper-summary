@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-79803c116dc1e9ca-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2607.26554",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2607.26554",
+    "identity_tokens": [
+      "arXiv:2607.26554"
+    ],
+    "reason": "要旨を確認した結果、本論文は3D医療VLM向けに自己注意・テキスト類似度・局所特徴偏差の3信号で視覚トークンを適応的に圧縮する訓練不要手法であり、推論効率に関わるが医療応用が主目的のためborderlineとした。",
+    "first_checked_at": "2026-12-09T04:22:11+00:00",
+    "last_checked_at": "2026-12-09T04:22:11+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "MedARC: Training-Free Adaptive Redundancy Compression of Visual Tokens for 3D Medical Vision-Language Models"
+  },
+  "processed_at": "2026-12-09T04:22:11+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-79803c116dc1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

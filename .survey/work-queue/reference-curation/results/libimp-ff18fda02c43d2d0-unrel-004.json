@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ff18fda02c43d2d0-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2408.02044",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2408.02044",
+    "identity_tokens": [
+      "arXiv:2408.02044"
+    ],
+    "reason": "要旨を確認した結果、本論文はTwitter/Xデータにおける東欧V4言語のロシア・ウクライナ向け感情分類（ABSA）をBERTやLlama等の微調整で解く応用研究であり、推論システムへの技術的貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T04:22:13+00:00",
+    "last_checked_at": "2026-12-09T04:22:13+00:00",
+    "linked_from": [],
+    "title": "Fine-tuning multilingual language models in Twitter/X sentiment analysis: a study on Eastern-European V4 languages"
+  },
+  "processed_at": "2026-12-09T04:22:13+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ff18fda02c43",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

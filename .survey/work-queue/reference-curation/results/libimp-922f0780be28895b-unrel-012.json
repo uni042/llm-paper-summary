@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-922f0780be28895b-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1038/s41598-025-07260-7",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1038/s41598-025-07260-7",
+    "identity_tokens": [
+      "DOI:10.1038/s41598-025-07260-7"
+    ],
+    "reason": "要旨を確認した結果、本論文はロサンゼルスの犯罪データで事件分類を行うために焼きなましスパース性を多頭自己注意へ導入した軽量モデルLCRNetを提案する公共安全分野の応用研究であり、LLM推論システムとは無関係なためunrelatedとした。",
+    "first_checked_at": "2026-12-09T04:22:12+00:00",
+    "last_checked_at": "2026-12-09T04:22:12+00:00",
+    "linked_from": [],
+    "title": "Lightweight deep learning model for crime pattern recognition based on transformer with simulated annealing sparsity and CNN"
+  },
+  "processed_at": "2026-12-09T04:22:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-922f0780be28",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

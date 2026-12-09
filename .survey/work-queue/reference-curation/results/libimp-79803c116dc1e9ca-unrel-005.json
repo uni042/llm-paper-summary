@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-79803c116dc1e9ca-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2607.05408",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2607.05408",
+    "identity_tokens": [
+      "arXiv:2607.05408"
+    ],
+    "reason": "要旨を確認した結果、本論文はLucie 7Bの事前学習についてJean ZayのH100区画で417.5 tCO2eq等のライフサイクル環境評価を行うものであり、LLM推論システムへの技術的貢献がないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T04:22:11+00:00",
+    "last_checked_at": "2026-12-09T04:22:11+00:00",
+    "linked_from": [],
+    "title": "Life Cycle Assessment of Pre-training the Lucie 7B Open-Source Large Language Model on the Jean Zay Supercomputer"
+  },
+  "processed_at": "2026-12-09T04:22:11+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-79803c116dc1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

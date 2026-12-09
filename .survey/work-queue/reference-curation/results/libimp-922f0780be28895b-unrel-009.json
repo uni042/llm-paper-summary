@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-922f0780be28895b-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2509.24218",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2509.24218",
+    "identity_tokens": [
+      "arXiv:2509.24218"
+    ],
+    "reason": "要旨を確認した結果、本論文はLLM事前学習を高速化するためにAdamの更新を直交部分空間へ射影し列ごとに正規化する最適化手法Condaを提案する学習アルゴリズムの研究であり、学習単独の高速化であって推論への貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T04:22:12+00:00",
+    "last_checked_at": "2026-12-09T04:22:12+00:00",
+    "linked_from": [],
+    "title": "Conda: Column-Normalized Adam for Training Large Language Models Faster"
+  },
+  "processed_at": "2026-12-09T04:22:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-922f0780be28",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

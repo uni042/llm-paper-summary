@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6a660d3256a7e418-border-020",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.04797",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.04797",
+    "identity_tokens": [
+      "arXiv:2611.04797"
+    ],
+    "reason": "要旨を確認した結果、本論文は携帯電話上で前方パスのみで専門家LLMを学習するMobileSpecを提案するが、対象はオンデバイス学習システムであり推論実行系ではないもので、学習側の手順が中心であり推論実行系への直接の貢献は薄いためborderlineとした。",
+    "first_checked_at": "2026-12-09T04:22:11+00:00",
+    "last_checked_at": "2026-12-09T04:22:11+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Training Specialist LLMs on Your Phone: Forward-Only Optimization via Block-Spectral Coordinates"
+  },
+  "processed_at": "2026-12-09T04:22:11+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6a660d3256a7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

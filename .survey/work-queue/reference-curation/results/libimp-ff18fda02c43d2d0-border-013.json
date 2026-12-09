@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ff18fda02c43d2d0-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/iccsc62048.2024.10830393",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/iccsc62048.2024.10830393",
+    "identity_tokens": [
+      "DOI:10.1109/iccsc62048.2024.10830393"
+    ],
+    "reason": "要旨を確認した結果、本論文は資源制約デバイス向けに適応的精度でDNNを圧縮するQ-Net Compressorを提案する汎用モデル圧縮の研究であり、量子化圧縮として関連はあるが対象は汎用DNNの学習・配置でありLLM推論向け量子化ではないためborderlineとした。",
+    "first_checked_at": "2026-12-09T04:22:13+00:00",
+    "last_checked_at": "2026-12-09T04:22:13+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Q-Net Compressor: Adaptive Quantization for Deep Learning on Resource-Constrained Devices"
+  },
+  "processed_at": "2026-12-09T04:22:13+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ff18fda02c43",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
