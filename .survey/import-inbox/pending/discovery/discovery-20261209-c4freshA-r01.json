@@ -1,0 +1,910 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261209-c4freshA-r01",
+ "reference_main_sha": "5d48dce6ea6c2e2bbcee95b2b50eb663ad2d00df",
+ "record_count": 60,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/TMM.2026.3668696",
+   "identity_tokens": [
+    "DOI:10.1109/TMM.2026.3668696"
+   ],
+   "title": "Fast Diffusion-Based Camouflaged Object Detection via Asynchronous Denoising and Linear Attention",
+   "reason": "要旨を確認した結果、本論文は拡散モデルの反復サンプリングと自己注意の二次複雑性を非同期デノイジングと線形注意で削減しカモフラージュ物体検出の推論速度を2倍にするが、対象は画像検出タスクの拡散モデルでありLLM推論システムへの貢献ではないためborderlineとした。",
+   "source_url": "https://doi.org/10.1109/TMM.2026.3668696",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 234
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2504.01506",
+   "identity_tokens": [
+    "arXiv:2504.01506"
+   ],
+   "title": "MLKV: Efficiently Scaling up Large Embedding Model Training with Disk-based Key-Value Storage",
+   "reason": "要旨を確認した結果、本論文は「Many modern machine learning (ML) methods rely on embedding models to learn vector representations (embeddings) for a set of entit」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2504.01506",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 242
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1109/ICCEA65460.2025.11102455",
+   "identity_tokens": [
+    "DOI:10.1109/ICCEA65460.2025.11102455"
+   ],
+   "title": "Adaptive GPU Resource Allocation in Online Scenarios",
+   "reason": "要旨を確認した結果、本論文は単一GPUへの混在モデル配置で生じる利用率低下や推論スループット変動に対し、モデルトラフィックとGPU別スループットを監視して資源割当・回収を動的に調整するフィードバック制御型GPU資源スケジューリングシステムを10万GPU超の推論基盤で実証しており、分散推論スケジューリングへの直接の技術的貢献が一次要旨で具体的に確認できるためacceptとした。",
+   "source_url": "https://doi.org/10.1109/ICCEA65460.2025.11102455",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 250
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1109/JIOT.2025.3625275",
+   "identity_tokens": [
+    "DOI:10.1109/JIOT.2025.3625275"
+   ],
+   "title": "CacheMoE: Task-Aware Expert Model Caching for Multitask Inference in Distributed Edge IoT Networks",
+   "reason": "要旨を確認した結果、本論文はMoEアーキテクチャでマルチタスクモデルをタスク別エキスパートへ分解し、予測されたタスク需要に基づき分散エッジノードへエキスパートを selectively キャッシュするCacheMoEを提案しており、エッジ推論におけるエキスパートキャッシングという推論システムへの直接の技術的貢献が一次要旨で具体的に確認できるためacceptとした。",
+   "source_url": "https://doi.org/10.1109/JIOT.2025.3625275",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 254
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1117/12.3059564",
+   "identity_tokens": [
+    "DOI:10.1117/12.3059564"
+   ],
+   "title": "Radical quantitative acceleration and block-dimension quantization precision analysis for stable video diffusion",
+   "reason": "要旨を確認した結果、本論文は画像→動画生成のU-Netに対するINT8静的PTQとブロック行列乗算による推論高速化をTensorRT上で示すが、対象は拡散モデルのU-NetでありLLM推論ではなく、量子化手法も既存PTQの適用範囲であるためborderlineとした。",
+   "source_url": "https://doi.org/10.1117/12.3059564",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 258
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2110.08941",
+   "identity_tokens": [
+    "arXiv:2110.08941"
+   ],
+   "title": "Distributed Optimization using Heterogeneous Compute Systems",
+   "reason": "要旨を確認した結果、本論文は「Hardware compute power has been growing at an unprecedented rate in recent years.」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2110.08941",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 262
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2509.20744",
+   "identity_tokens": [
+    "arXiv:2509.20744"
+   ],
+   "title": "Parallel Thinking, Sequential Answering: Bridging NAR and AR for Efficient Reasoning",
+   "reason": "要旨を確認した結果、本論文は非自己回帰（拡散）モデルに中間推論トレースを並列生成させ自己回帰モデルの最終回答を導くことで推論コストを削減する枠組みであり、デコード方式に触れるものの主眼は推論軌跡の生成手法というモデル手法側にあり、サービング実行系への貢献は間接的ためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2509.20744",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 266
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2104.12099",
+   "identity_tokens": [
+    "arXiv:2104.12099"
+   ],
+   "title": "Visual Saliency Transformer",
+   "reason": "要旨を確認した結果、本論文は「Existing state-of-the-art saliency detection methods heavily rely on CNN-based architectures.」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2104.12099",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 274
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2202.03036",
+   "identity_tokens": [
+    "arXiv:2202.03036"
+   ],
+   "title": "Structure-Aware Transformer for Graph Representation Learning",
+   "reason": "要旨を確認した結果、本論文は「The Transformer architecture has gained growing attention in graph representation learning recently, as it naturally overcomes sev」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2202.03036",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 278
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2106.02320",
+   "identity_tokens": [
+    "arXiv:2106.02320"
+   ],
+   "title": "Few-Shot Segmentation via Cycle-Consistent Transformer",
+   "reason": "要旨を確認した結果、本論文は「Few-shot segmentation aims to train a segmentation model that can fast adapt to novel classes with few exemplars.」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2106.02320",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 286
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2202.03772",
+   "identity_tokens": [
+    "arXiv:2202.03772"
+   ],
+   "title": "Particle Transformer for Jet Tagging",
+   "reason": "要旨を確認した結果、本論文は「Jet tagging is a critical yet challenging classification task in particle physics.」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2202.03772",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 290
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2105.00827",
+   "identity_tokens": [
+    "arXiv:2105.00827"
+   ],
+   "title": "AMMU: A survey of transformer-based biomedical pretrained language models",
+   "reason": "要旨を確認した結果、本論文は「Transformer-based pretrained language models (PLMs) have started a new era in modern natural language processing (NLP).」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2105.00827",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 294
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2301.06568",
+   "identity_tokens": [
+    "arXiv:2301.06568"
+   ],
+   "title": "Ankh ☥: Optimized Protein Language Model Unlocks General-Purpose Modelling",
+   "reason": "要旨を確認した結果、本論文は「As opposed to scaling-up protein language models (PLMs), we seek improving performance via protein-specific optimization.」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2301.06568",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 298
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.06265",
+   "identity_tokens": [
+    "arXiv:2510.06265"
+   ],
+   "title": "Large Language Models Hallucination: A Comprehensive Survey",
+   "reason": "要旨を確認した結果、本論文は「Large language models (LLMs) have transformed natural language processing, achieving remarkable performance across diverse tasks.」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2510.06265",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 306
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1007/s41019-023-00235-6",
+   "identity_tokens": [
+    "DOI:10.1007/s41019-023-00235-6"
+   ],
+   "title": "DB-GPT: Large Language Model Meets Database",
+   "reason": "要旨を確認した結果、本論文は「Large language models (LLMs) have shown superior performance in various areas.」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://doi.org/10.1007/s41019-023-00235-6",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 310
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.22166",
+   "identity_tokens": [
+    "arXiv:2605.22166"
+   ],
+   "title": "Adapting the Interface, Not the Model: Runtime Harness Adaptation for Deterministic LLM Agents",
+   "reason": "要旨を確認した結果、本論文は「LLM agents are shaped not only by their language models, but also by the runtime harness that mediates observation, tool use, acti」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2605.22166",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 314
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2601.14133",
+   "identity_tokens": [
+    "arXiv:2601.14133"
+   ],
+   "title": "TwinBrainVLA: Unleashing the Potential of Generalist VLMs for Embodied Tasks via Asymmetric Mixture-of-Transformers",
+   "reason": "要旨を確認した結果、本論文は「The fundamental premise of Vision-Language-Action (VLA) models is to harness the extensive general capabilities of pre-trained Vis」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2601.14133",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 318
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.16856",
+   "identity_tokens": [
+    "arXiv:2603.16856"
+   ],
+   "title": "Online Experiential Learning for Language Models",
+   "reason": "要旨を確認した結果、本論文は「The prevailing paradigm for improving large language models relies on offline training with human annotations or simulated environ」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2603.16856",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 322
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2406.11176",
+   "identity_tokens": [
+    "arXiv:2406.11176"
+   ],
+   "title": "Watch Every Step! LLM Agent Learning via Iterative Step-level Process Refinement",
+   "reason": "要旨を確認した結果、本論文は「Large language model agents have exhibited exceptional performance across a range of complex interactive tasks.」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2406.11176",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 326
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1038/s41598-026-42705-7",
+   "identity_tokens": [
+    "DOI:10.1038/s41598-026-42705-7"
+   ],
+   "title": "When collaboration fails: persuasion driven adversarial influence in multi agent large language model debate",
+   "reason": "要旨を確認した結果、本論文は「Recent developments have made Large Language Model (LLM) multi-agent systems a promising paradigm for enhancing reasoning via coll」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://doi.org/10.1038/s41598-026-42705-7",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 330
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.26680",
+   "identity_tokens": [
+    "arXiv:2603.26680"
+   ],
+   "title": "AlpsBench: An LLM Personalization Benchmark for Real-Dialogue Memorization and Preference Alignment",
+   "reason": "要旨を確認した結果、本論文は「As Large Language Models (LLMs) evolve into lifelong AI assistants, LLM personalization has become a critical frontier.」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2603.26680",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 334
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.01311",
+   "identity_tokens": [
+    "arXiv:2606.01311"
+   ],
+   "title": "SkillAdaptor: Self-Adapting Skills for LLM Agents from Trajectories",
+   "reason": "要旨を確認した結果、本論文は「Large language model (LLM) agents increasingly rely on reusable external skills to solve long-horizon interactive tasks.」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2606.01311",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 338
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.12484",
+   "identity_tokens": [
+    "arXiv:2605.12484"
+   ],
+   "title": "Learning, Fast and Slow: Towards LLMs That Adapt Continually",
+   "reason": "要旨を確認した結果、本論文は「Large language models (LLMs) are trained for downstream tasks by updating their parameters (e.g., via RL).」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2605.12484",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 342
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2601.08734",
+   "identity_tokens": [
+    "arXiv:2601.08734"
+   ],
+   "title": "TerraFormer: Automated Infrastructure-as-Code with LLMs Fine-Tuned via Policy-Guided Verifier Feedback",
+   "reason": "要旨を確認した結果、本論文は「Automating Infrastructure-as-Code (IaC) is challenging, and large language models (LLMs) often produce incorrect configurations fr」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2601.08734",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 346
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2604.22193",
+   "identity_tokens": [
+    "arXiv:2604.22193"
+   ],
+   "title": "How Large Language Models Balance Internal Knowledge with User and Document Assertions",
+   "reason": "要旨を確認した結果、本論文は「Large language models (LLMs) often need to balance their internal parametric knowledge with external information, such as user bel」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2604.22193",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 350
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.48550/arXiv.2601.11004",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2601.11004"
+   ],
+   "title": "NAACL: Noise-AwAre Verbal Confidence Calibration for LLMs in RAG Systems",
+   "reason": "要旨を確認した結果、本論文は「Accurately assessing model confidence is essential for deploying large language models (LLMs) in mission-critical factual domains.」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://doi.org/10.48550/arXiv.2601.11004",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 354
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.11831",
+   "identity_tokens": [
+    "arXiv:2603.11831"
+   ],
+   "title": "Towards High-Fidelity CAD Generation via LLM-Driven Program Generation and Text-Based B-Rep Primitive Grounding",
+   "reason": "要旨を確認した結果、本論文は「The field of Computer-Aided Design (CAD) generation has made significant progress in recent years.」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2603.11831",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 358
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.08852",
+   "identity_tokens": [
+    "arXiv:2603.08852"
+   ],
+   "title": "LDP: An Identity-Aware Protocol for Multi-Agent LLM Systems",
+   "reason": "要旨を確認した結果、本論文は「As multi-agent AI systems grow in complexity, the protocols connecting them constrain their capabilities.」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2603.08852",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 362
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2105.03817",
+   "identity_tokens": [
+    "arXiv:2105.03817"
+   ],
+   "title": "TrTr: Visual Tracking with Transformer",
+   "reason": "要旨を確認した結果、本論文は「Template-based discriminative trackers are currently the dominant tracking methods due to their robustness and accuracy, and the S」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2105.03817",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 366
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.31513",
+   "identity_tokens": [
+    "arXiv:2605.31513"
+   ],
+   "title": "Personalize Your Large Vision-language Models With In-context Prompt Tuning",
+   "reason": "要旨を確認した結果、本論文は「Large vision-language models (LVLMs) have demonstrated strong general multimodal capability and are increasingly deployed in downs」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2605.31513",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 370
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.15255",
+   "identity_tokens": [
+    "arXiv:2603.15255"
+   ],
+   "title": "SAGE: Multi-Agent Self-Evolution for LLM Reasoning",
+   "reason": "要旨を確認した結果、本論文は「Reinforcement learning with verifiable rewards improves reasoning in large language models (LLMs), but many methods still rely on 」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2603.15255",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 374
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.25996",
+   "identity_tokens": [
+    "arXiv:2607.25996"
+   ],
+   "title": "RepoReasoner: Evaluating Repository-Level Code Reasoning Ability of Long-Context Language Models",
+   "reason": "要旨を確認した結果、本論文は「Recent large language models (LLMs) have shown strong performance on software engineering tasks, yet most existing benchmarks eval」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2607.25996",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 378
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2601.09039",
+   "identity_tokens": [
+    "arXiv:2601.09039"
+   ],
+   "title": "An Information-Theoretic Perspective on LLM Tokenizers",
+   "reason": "要旨を確認した結果、本論文は「Large language model (LLM) tokenizers act as structured compressors: by mapping text to discrete token sequences, they determine t」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2601.09039",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 382
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2602.18920",
+   "identity_tokens": [
+    "arXiv:2602.18920"
+   ],
+   "title": "DeepInnovator: Triggering the Innovative Capabilities of LLMs",
+   "reason": "要旨を確認した結果、本論文は「The application of Large Language Models (LLMs) in accelerating scientific discovery has garnered increasing attention, with a key」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2602.18920",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 386
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2604.22273",
+   "identity_tokens": [
+    "arXiv:2604.22273"
+   ],
+   "title": "Self-Correction as Feedback Control: Error Dynamics, Stability Thresholds, and Prompt Interventions in LLMs",
+   "reason": "要旨を確認した結果、本論文は「Iterative self-correction is increasingly deployed in agentic LLM systems, yet whether repeated refinement improves or degrades pe」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2604.22273",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 390
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.48550/arXiv.2603.04862",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2603.04862"
+   ],
+   "title": "Focus Then Listen: Exploring Plug-and-Play Audio Enhancer for Noise-Robust Large Audio Language Models",
+   "reason": "要旨を確認した結果、本論文は「Large audio language models (LALMs) are a class of foundation models for audio understanding.」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://doi.org/10.48550/arXiv.2603.04862",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 394
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2602.20426",
+   "identity_tokens": [
+    "arXiv:2602.20426"
+   ],
+   "title": "Learning to Rewrite Tool Descriptions for Reliable LLM-Agent Tool Use",
+   "reason": "要旨を確認した結果、本論文は「While most efforts to improve LLM-based tool-using agents focus on the agent itself - through larger models, better prompting, or 」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2602.20426",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 398
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.16787",
+   "identity_tokens": [
+    "arXiv:2605.16787"
+   ],
+   "title": "The Unlearnability Phenomenon in RLVR for Language Models",
+   "reason": "要旨を確認した結果、本論文は「Reinforcement Learning with Verifiable Reward (RLVR) has proven effective in improving Large Language Model's (LLM) reasoning abil」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2605.16787",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 402
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2608.04872",
+   "identity_tokens": [
+    "arXiv:2608.04872"
+   ],
+   "title": "A-SR: Self-Evolving Agentic LLMs for Symbolic Regression via Hierarchical Coordination",
+   "reason": "要旨を確認した結果、本論文は「Symbolic regression aims to discover closed-form equations from data, but existing LLM-guided methods often rely on a unified prop」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2608.04872",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 406
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2110.13094",
+   "identity_tokens": [
+    "arXiv:2110.13094"
+   ],
+   "title": "Gophormer: Ego-Graph Transformer for Node Classification",
+   "reason": "要旨を確認した結果、本論文は「Transformers have achieved remarkable performance in a myriad of fields including natural language processing and computer vision.」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2110.13094",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 410
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2601.16946",
+   "identity_tokens": [
+    "arXiv:2601.16946"
+   ],
+   "title": "Strategies for Span Labeling with Large Language Models",
+   "reason": "要旨を確認した結果、本論文は「Large language models (LLMs) are increasingly used for text analysis tasks, such as named entity recognition or error detection.」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2601.16946",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 414
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.01289",
+   "identity_tokens": [
+    "arXiv:2603.01289"
+   ],
+   "title": "Individual Turing Test: A Case Study of LLM-based Simulation Using Longitudinal Personal Data",
+   "reason": "要旨を確認した結果、本論文は「Large Language Models (LLMs) have demonstrated remarkable human-like capabilities, yet their ability to replicate a specific indiv」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2603.01289",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 418
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.20939",
+   "identity_tokens": [
+    "arXiv:2603.20939"
+   ],
+   "title": "User Preference Modeling for Conversational LLM Agents: Weak Rewards from Retrieval-Augmented Interaction",
+   "reason": "要旨を確認した結果、本論文は「Large language models are increasingly used as personal assistants, yet most lack a persistent user model, forcing users to repeat」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2603.20939",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 422
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.12374",
+   "identity_tokens": [
+    "arXiv:2605.12374"
+   ],
+   "title": "Fill the GAP: A Granular Alignment Paradigm for Visual Reasoning in Multimodal Large Language Models",
+   "reason": "要旨を確認した結果、本論文は「Visual latent reasoning lets a multimodal large language model (MLLM) create intermediate visual evidence as continuous tokens, av」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2605.12374",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 426
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.07441",
+   "identity_tokens": [
+    "arXiv:2606.07441"
+   ],
+   "title": "Sycophantic Praise: Evaluating Excessive Praise in Language Models",
+   "reason": "要旨を確認した結果、本論文は「Sycophancy in language models is typically studied as excessive agreement or validation, while explicit praise and flattery have r」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2606.07441",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 430
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.29054",
+   "identity_tokens": [
+    "arXiv:2606.29054"
+   ],
+   "title": "When Can Conformal Risk Control Certify LLM Outputs? Bounds, Impossibility, and Adaptation for Structured Generation",
+   "reason": "要旨を確認した結果、本論文は「Selective prediction lets a language model withhold outputs so that those it emits meet a risk target $α$, while the withheld shar」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2606.29054",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 434
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/TSC.2026.3671484",
+   "identity_tokens": [
+    "DOI:10.1109/TSC.2026.3671484"
+   ],
+   "title": "Adapting Large Language Models for Encrypted Traffic Analysis Services: An Efficient Realization With Mixture of LoRA Experts",
+   "reason": "要旨を確認した結果、本論文は「As encrypted traffic grows, traditional rule-based and deep learning methods struggle with engineering costs and encryption comple」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/TSC.2026.3671484",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 442
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.3390/electronics15071519",
+   "identity_tokens": [
+    "DOI:10.3390/electronics15071519"
+   ],
+   "title": "Trustworthy Intelligence: Split Learning–Embedded Large Language Models for Smart IoT Healthcare Systems",
+   "reason": "要旨を確認した結果、本論文は「The Internet of Things (IoT) plays an increasingly central role in healthcare by enabling continuous patient monitoring, remote di」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://doi.org/10.3390/electronics15071519",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 446
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2601.19839",
+   "identity_tokens": [
+    "arXiv:2601.19839"
+   ],
+   "title": "HARMONI: Multimodal Personalization of Multi-User Human-Robot Interactions with LLMs",
+   "reason": "要旨を確認した結果、本論文は「Existing human-robot interaction systems often lack mechanisms for sustained personalization and dynamic adaptation in multi-user 」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2601.19839",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 450
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2602.06623",
+   "identity_tokens": [
+    "arXiv:2602.06623"
+   ],
+   "title": "Do Prompts Guarantee Safety? Mitigating Toxicity from LLM Generations through Subspace Intervention",
+   "reason": "要旨を確認した結果、本論文は「Large Language Models (LLMs) are powerful text generators, yet they can produce toxic or harmful content even when given seemingly」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2602.06623",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 454
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.02925",
+   "identity_tokens": [
+    "arXiv:2603.02925"
+   ],
+   "title": "Fingerprint recognition of partial discharge signals in deep learning enhanced Rydberg atomic sensors.",
+   "reason": "要旨を確認した結果、本論文は「Partial discharge originates from microscopic insulation imperfections in high-voltage apparatus and is widely considered a critic」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2603.02925",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 458
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2604.08557",
+   "identity_tokens": [
+    "arXiv:2604.08557"
+   ],
+   "title": "Re-Mask and Redirect: Exploiting Denoising Irreversibility in Diffusion Language Models",
+   "reason": "要旨を確認した結果、本論文は「Safety alignment in diffusion language models (dLLMs) relies on a single load-bearing assumption: that committed tokens are perman」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2604.08557",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 466
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.02782",
+   "identity_tokens": [
+    "arXiv:2605.02782"
+   ],
+   "title": "When Audio-Language Models Fail to Leverage Multimodal Context for Dysarthric Speech Recognition",
+   "reason": "要旨を確認した結果、本論文は「Automatic speech recognition (ASR) systems remain brittle on dysarthric and other atypical speech.」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2605.02782",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 470
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.13974",
+   "identity_tokens": [
+    "arXiv:2605.13974"
+   ],
+   "title": "Few Channels Draw The Whole Picture: Revealing Massive Activations in Diffusion Transformers",
+   "reason": "要旨を確認した結果、本論文は「Diffusion Transformers (DiTs) and related flow-based architectures are now among the strongest text-to-image generators, yet the i」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2605.13974",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 474
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.04678",
+   "identity_tokens": [
+    "arXiv:2606.04678"
+   ],
+   "title": "Test-Time Compute Scaling for ASR with Depth-Conditioned Looped Transformers",
+   "reason": "要旨を確認した結果、本論文は「End-to-end ASR systems typically use fixed-depth acoustic encoders at inference, making it difficult to trade additional test-time」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2606.04678",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 478
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2607.02612",
+   "identity_tokens": [
+    "arXiv:2607.02612"
+   ],
+   "title": "Fusion: A Framework for Unified Sequential Token AdaptatIon in VisiOn TraNsformers",
+   "reason": "要旨を確認した結果、本論文はトークンマージ・早期終了・プルーニングを段階的に協調させるViT向け適応推論フレームワークで推論エネルギー削減を示すが、対象は画像分類のVision TransformerでありLLM推論への直接の貢献ではないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2607.02612",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 482
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2608.19893",
+   "identity_tokens": [
+    "arXiv:2608.19893"
+   ],
+   "title": "Interrupting the Loop: Periodic Subject Changes Raise Judged Surprise and Connection in Base Language Models",
+   "reason": "要旨を確認した結果、本論文は「Where does the novelty a base language model produces with no task come from, and what can an LLM judge of a long stream actually 」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2608.19893",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 486
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ICISESSC68634.2026.11542686",
+   "identity_tokens": [
+    "DOI:10.1109/ICISESSC68634.2026.11542686"
+   ],
+   "title": "Effective Lightweight Language Models for Edge Deployment in Low-Resource Settings",
+   "reason": "要旨を確認した結果、本論文はBERT系モデルの蒸留・プルーニング・INT8動的量子化・ONNX化を比較するエッジ配備の実証研究であり、推論向け圧縮とオンデバイス配備に触れるものの対象はBERT級の小規模モデルで、手法自体は既存圧縮技術の適用比較にとどまるためborderlineとした。",
+   "source_url": "https://doi.org/10.1109/ICISESSC68634.2026.11542686",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 494
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1145/3744916.3773209",
+   "identity_tokens": [
+    "DOI:10.1145/3744916.3773209"
+   ],
+   "title": "SpecGuru: Hierarchical LLM-Driven API Points-to Specification Generation with Self-Validation",
+   "reason": "要旨を確認した結果、本論文は「Static analysis is a fundamental technique for ensuring software safety and reliability.」という内容であり、対象はLLM推論システムの実行系ではなく、推論・サービング・デコード・KVキャッシュ等の機構への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+   "source_url": "https://doi.org/10.1145/3744916.3773209",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 498
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/TVCG.2025.3574194",
+   "identity_tokens": [
+    "DOI:10.1109/TVCG.2025.3574194"
+   ],
+   "title": "ASight: Fine-Tuning Auto-Scheduling Optimizations for Model Deployment via Visual Analytics",
+   "reason": "要旨を確認した結果、本論文はモデル配備時の自動スケジューリング最適化を可視分析で支援するASightを提案し推論レイテンシ最適化のボトルネック特定を扱うが、主眼は可視化ツールであり推論実行系そのものの機構提案ではないためborderlineとした。",
+   "source_url": "https://doi.org/10.1109/TVCG.2025.3574194",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:45:00+09:00",
+   "last_checked_at": "2026-12-09T23:45:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 234
+  }
+ ]
+}
