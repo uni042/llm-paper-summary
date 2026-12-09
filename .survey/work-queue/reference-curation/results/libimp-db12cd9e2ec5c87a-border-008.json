@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-db12cd9e2ec5c87a-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/tcsi.2026.3695668",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/tcsi.2026.3695668",
+    "identity_tokens": [
+      "DOI:10.1109/tcsi.2026.3695668"
+    ],
+    "reason": "要旨を確認した結果、本論文はVision Transformerの自己注意の処理負荷とオフチップデータ移動に対し、RRAMとSRAMを混載する全デジタル計算インメモリとピンポン計算データフローでTransformerを加速する回路研究であり、注意ハードウェアとして関連するが対象はViTでありLLM推論への適用は示されていないためborderlineとした。",
+    "first_checked_at": "2026-12-09T08:11:02+00:00",
+    "last_checked_at": "2026-12-09T08:11:02+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "A Full-Digital Heterogeneous Computing-in-Memory With Dual-Bit Serialized Weight Stream and Ping-Pong Computing for Efficient Transformer Acceleration"
+  },
+  "processed_at": "2026-12-09T08:11:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-db12cd9e2ec5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

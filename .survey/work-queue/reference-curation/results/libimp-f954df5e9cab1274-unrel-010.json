@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f954df5e9cab1274-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1007/s44230-023-00037-z",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1007/s44230-023-00037-z",
+    "identity_tokens": [
+      "DOI:10.1007/s44230-023-00037-z"
+    ],
+    "reason": "要旨を確認した結果、本論文は長期時系列予測向けに時間・変数の二分岐注意とクエリ独立注意をInformer等へ組み込むDBAFormerであり、LLM推論システムとは対象が異なるためunrelatedとした。",
+    "first_checked_at": "2026-12-09T08:11:03+00:00",
+    "last_checked_at": "2026-12-09T08:11:03+00:00",
+    "linked_from": [],
+    "title": "DBAFormer: A Double-Branch Attention Transformer for Long-Term Time Series Forecasting"
+  },
+  "processed_at": "2026-12-09T08:11:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f954df5e9cab",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

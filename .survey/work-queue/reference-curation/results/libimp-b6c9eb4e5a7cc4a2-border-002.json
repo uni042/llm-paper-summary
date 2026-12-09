@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b6c9eb4e5a7cc4a2-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2312.09411",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2312.09411",
+    "identity_tokens": [
+      "arXiv:2312.09411"
+    ],
+    "reason": "要旨を確認した結果、本論文は一般DNNを構造化枝刈りと演算子削除で自動的に学習・圧縮するOTOv3であり、推論小型化へ転用可能な汎用圧縮機構ではあるがLLM推論への直接適用が示されないためborderlineとした。",
+    "first_checked_at": "2026-12-09T08:11:02+00:00",
+    "last_checked_at": "2026-12-09T08:11:02+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "OTOv3: Automatic Architecture-Agnostic Neural Network Training and Compression from Structured Pruning to Erasing Operators"
+  },
+  "processed_at": "2026-12-09T08:11:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b6c9eb4e5a7c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

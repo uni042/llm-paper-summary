@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-84c8f112b0dbf544-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2609.13559",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2609.13559",
+    "identity_tokens": [
+      "arXiv:2609.13559"
+    ],
+    "reason": "要旨を確認した結果、本論文は関数呼び出しを行うLLMシステムについて、クエリごとの精度・遅延・消費電力を軽量なk-NN予測器で見積もり、系統の炭素強度と合わせて排出最小の層へ振り分ける炭素認識ルーティングを提案するもので、エッジ・クラウド間の推論ルーティングとして関連するが主眼は炭素排出の最適化であり推論実行機構への貢献は薄いためborderlineとした。",
+    "first_checked_at": "2026-12-09T08:11:01+00:00",
+    "last_checked_at": "2026-12-09T08:11:01+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Carbon-Aware Routing for Function Calling in Edge-Cloud LLM Systems"
+  },
+  "processed_at": "2026-12-09T08:11:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-84c8f112b0db",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

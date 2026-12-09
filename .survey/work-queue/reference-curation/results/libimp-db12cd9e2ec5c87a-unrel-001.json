@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-db12cd9e2ec5c87a-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2602.11737",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2602.11737",
+    "identity_tokens": [
+      "arXiv:2602.11737"
+    ],
+    "reason": "要旨を確認した結果、本論文はマルチモーダルLLMの物体幻覚を、顕著な視覚証拠を除いた補助ビューとの視覚対照デコードで抑える手法の研究であり、デコードの目的は出力品質であり推論効率やサービング機構への貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T08:11:03+00:00",
+    "last_checked_at": "2026-12-09T08:11:03+00:00",
+    "linked_from": [],
+    "title": "Mask What Matters: Mitigating Object Hallucinations in Multimodal Large Language Models with Object-Aligned Visual Contrastive Decoding"
+  },
+  "processed_at": "2026-12-09T08:11:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-db12cd9e2ec5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

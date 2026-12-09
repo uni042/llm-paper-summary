@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-db12cd9e2ec5c87a-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/sceecs68810.2026.11430151",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/sceecs68810.2026.11430151",
+    "identity_tokens": [
+      "DOI:10.1109/sceecs68810.2026.11430151"
+    ],
+    "reason": "要旨を確認した結果、本論文は入力ごとに注意ヘッドとフィードフォワードニューロンを動的に選ぶ微分可能なスパース性制御器を持つ適応型スパースTransformer（ASTr）を提案し推論FLOPsを最大45%削減するもので、動的推論として関連するが評価はテキスト分類・時系列予測・環境センサ予測でありLLMサービングでの検証は示されていないためborderlineとした。",
+    "first_checked_at": "2026-12-09T08:11:02+00:00",
+    "last_checked_at": "2026-12-09T08:11:02+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Adaptive Sparsity-Aware Transformers: A Differentiable Constrained Optimization Framework for Sustainable AI"
+  },
+  "processed_at": "2026-12-09T08:11:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-db12cd9e2ec5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

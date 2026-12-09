@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f49b746019dcbdd6-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2606.06337",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2606.06337",
+    "identity_tokens": [
+      "arXiv:2606.06337"
+    ],
+    "reason": "要旨を確認した結果、本論文は長期LLMセッションの文脈管理のために履歴を型付き知識グラフとして保持し、文脈境界でトークン予算に収まる直列化へ置き換える透過的プロキシTokenMizerを提案するもので、文脈管理ミドルウェアとして関連するが対象はセッション状態の保持であり推論実行系の高速化機構への貢献は薄いためborderlineとした。",
+    "first_checked_at": "2026-12-09T08:11:03+00:00",
+    "last_checked_at": "2026-12-09T08:11:03+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "TokenMizer: Graph-Structured Session Memory for Long-Horizon LLM Context Management"
+  },
+  "processed_at": "2026-12-09T08:11:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f49b746019dc",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

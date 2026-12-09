@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f49b746019dcbdd6-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2606.11854",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2606.11854",
+    "identity_tokens": [
+      "arXiv:2606.11854"
+    ],
+    "reason": "要旨を確認した結果、本論文は凍結したマルチモーダルLLMを補助入力画像の最適化だけでタスク特化させるArt-based Reinforcement Trainingを提案し、サービングエンジン無変更という利点を述べるが主貢献は適応学習手法であり推論システムの機構への貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T08:11:03+00:00",
+    "last_checked_at": "2026-12-09T08:11:03+00:00",
+    "linked_from": [],
+    "title": "Fine-tuning Multi-modal LLMs with ART: Art-based Reinforcement Training"
+  },
+  "processed_at": "2026-12-09T08:11:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f49b746019dc",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

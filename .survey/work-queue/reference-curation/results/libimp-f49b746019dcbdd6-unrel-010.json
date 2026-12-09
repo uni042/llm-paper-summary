@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f49b746019dcbdd6-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2606.05781",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2606.05781",
+    "identity_tokens": [
+      "arXiv:2606.05781"
+    ],
+    "reason": "要旨を確認した結果、本論文は会話記録のコンプライアンス評価にLoRA微調整した小規模言語モデルと規則ベース後処理を組み合わせ、単一A100で約2秒の推論と費用効率を示すドメイン応用の構築報告であり、主貢献は特定業務への適用であり推論システムの機構への貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T08:11:03+00:00",
+    "last_checked_at": "2026-12-09T08:11:03+00:00",
+    "linked_from": [],
+    "title": "Domain-Adapted Small Language Models with Hybrid Post-Processing: Achieving Cost-Efficient, Low-Latency Multi-Label Structured Prediction via LoRA Fine-Tuning on Scarce Data"
+  },
+  "processed_at": "2026-12-09T08:11:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f49b746019dc",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

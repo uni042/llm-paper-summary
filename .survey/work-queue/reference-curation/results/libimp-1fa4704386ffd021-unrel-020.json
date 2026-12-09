@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1fa4704386ffd021-unrel-020",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2412.00119",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2412.00119",
+    "identity_tokens": [
+      "arXiv:2412.00119"
+    ],
+    "reason": "要旨を確認した結果、本論文は局所的な二値誤差信号と二値重み更新だけで多層二値ニューラルネットワークを学習する勾配不要の学習アルゴリズムを提案する研究であり、対象はBNNの学習方式であってLLM推論システムへの貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T08:10:59+00:00",
+    "last_checked_at": "2026-12-09T08:10:59+00:00",
+    "linked_from": [],
+    "title": "Training multi-layer binary neural networks with random local binary error signals"
+  },
+  "processed_at": "2026-12-09T08:10:59+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1fa4704386ff",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

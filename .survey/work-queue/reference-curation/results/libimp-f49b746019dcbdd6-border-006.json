@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f49b746019dcbdd6-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.24541",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.24541",
+    "identity_tokens": [
+      "arXiv:2605.24541"
+    ],
+    "reason": "要旨を確認した結果、本論文はテキストをLLMが意味的に展開できるコンパクトなコードへ損失圧縮するSemanticZipの枠組みを形式化し6種の表現体制を診断ケースで評価するパイロット研究であり、文脈圧縮として関連するが実証は著者作成の診断ケースにとどまり推論システムでの効果は示されていないためborderlineとした。",
+    "first_checked_at": "2026-12-09T08:11:03+00:00",
+    "last_checked_at": "2026-12-09T08:11:03+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "SemanticZip: A Pilot Framework for Lossy Text Compression with LLMs as Semantic Decompressors"
+  },
+  "processed_at": "2026-12-09T08:11:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f49b746019dc",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

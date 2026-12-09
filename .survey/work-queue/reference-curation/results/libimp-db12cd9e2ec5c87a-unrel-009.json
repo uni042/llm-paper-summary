@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-db12cd9e2ec5c87a-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/tdsc.2026.3696814",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/tdsc.2026.3696814",
+    "identity_tokens": [
+      "DOI:10.1109/tdsc.2026.3696814"
+    ],
+    "reason": "要旨を確認した結果、本論文は秘密多者計算によるプライバシー保護ニューラルネットワーク学習へのバックドア攻撃に対する防御CipherBDを提案する学習セキュリティの研究であり、対象は学習過程の防御であって推論システムへの貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T08:11:03+00:00",
+    "last_checked_at": "2026-12-09T08:11:03+00:00",
+    "linked_from": [],
+    "title": "CipherBD: A Backdoor Defense Toward Privacy Preserving Neural Network Training"
+  },
+  "processed_at": "2026-12-09T08:11:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-db12cd9e2ec5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-03fe91a6f6835d24-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1186/s13677-026-00909-2",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1186/s13677-026-00909-2",
+    "identity_tokens": [
+      "DOI:10.1186/s13677-026-00909-2"
+    ],
+    "reason": "要旨を確認した結果、本論文は医療ビッグデータ応用に向けて逆行列の直接計算で出力重みを求める高速学習ネットワークXFLNを提案する医療データ学習の研究であり、LLM推論システムとは無関係なためunrelatedとした。",
+    "first_checked_at": "2026-12-09T08:10:58+00:00",
+    "last_checked_at": "2026-12-09T08:10:58+00:00",
+    "linked_from": [],
+    "title": "Parallel and extremely fast learning neural network for healthcare big data applications"
+  },
+  "processed_at": "2026-12-09T08:10:58+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-03fe91a6f683",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

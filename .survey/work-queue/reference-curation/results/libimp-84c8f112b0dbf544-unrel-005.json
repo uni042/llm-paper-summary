@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-84c8f112b0dbf544-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2501.17610",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2501.17610",
+    "identity_tokens": [
+      "arXiv:2501.17610"
+    ],
+    "reason": "要旨を確認した結果、本論文は連合微調整の通信量をゼロ次最適化と擬似乱数シード共有により集約1ステップあたり1ビットへ削減するFeedSignを提案する連合学習の研究であり、対象は微調整の通信であって推論への貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T08:11:01+00:00",
+    "last_checked_at": "2026-12-09T08:11:01+00:00",
+    "linked_from": [],
+    "title": "FeedSign: Robust Full-parameter Federated Fine-tuning of Large Models with Extremely Low Communication Overhead of One Bit"
+  },
+  "processed_at": "2026-12-09T08:11:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-84c8f112b0db",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

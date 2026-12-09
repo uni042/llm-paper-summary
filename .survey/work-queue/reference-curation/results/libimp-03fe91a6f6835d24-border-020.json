@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-03fe91a6f6835d24-border-020",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2204.03418",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2204.03418",
+    "identity_tokens": [
+      "arXiv:2204.03418"
+    ],
+    "reason": "要旨を確認した結果、本論文はオンライン・バッチ両方の効率的推論のために設計されたContinual Inference NetworksをPyTorchで実装するライブラリを提示するもので、汎用DNNの推論ライブラリとして関連するが対象は逐次入力向けの汎用ネットワークでありLLM推論への適用は示されていないためborderlineとした。",
+    "first_checked_at": "2026-12-09T08:10:58+00:00",
+    "last_checked_at": "2026-12-09T08:10:58+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Continual Inference: A Library for Efficient Online Inference with Deep Neural Networks in PyTorch"
+  },
+  "processed_at": "2026-12-09T08:10:58+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-03fe91a6f683",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

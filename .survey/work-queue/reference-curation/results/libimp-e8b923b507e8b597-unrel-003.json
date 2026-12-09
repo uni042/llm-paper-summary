@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e8b923b507e8b597-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2602.21239",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2602.21239",
+    "identity_tokens": [
+      "arXiv:2602.21239"
+    ],
+    "reason": "タイトルを確認した結果、本論文は核反応シミュレーションコードTALYS-2.0の計算をニューラルネットワークで加速する物理シミュレーション応用であり、異分野応用がタイトル自体に明示されているため、タイトル先行走査でunrelatedとした。",
+    "first_checked_at": "2026-12-09T08:11:03+00:00",
+    "last_checked_at": "2026-12-09T08:11:03+00:00",
+    "linked_from": [],
+    "title": "Using Neural Networks to Accelerate TALYS-2.0 Nuclear Reaction Simulations"
+  },
+  "processed_at": "2026-12-09T08:11:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e8b923b507e8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-356ce033682d508f-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/icwr49608.2020.9122317",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/icwr49608.2020.9122317",
+    "identity_tokens": [
+      "DOI:10.1109/icwr49608.2020.9122317"
+    ],
+    "reason": "要旨を確認した結果、本論文は機械翻訳向けに各層の入出力を重み付き結合するハイブリッド入力付き注意TransformerをWMT'14で評価する翻訳モデル研究であり、LLM推論システムへの貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T08:10:59+00:00",
+    "last_checked_at": "2026-12-09T08:10:59+00:00",
+    "linked_from": [],
+    "title": "Machine Translation Using Improved Attention-based Transformer with Hybrid Input"
+  },
+  "processed_at": "2026-12-09T08:10:59+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-356ce033682d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

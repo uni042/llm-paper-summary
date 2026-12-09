@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b6c9eb4e5a7cc4a2-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2410.20796",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2410.20796",
+    "identity_tokens": [
+      "arXiv:2410.20796"
+    ],
+    "reason": "要旨を確認した結果、本論文はLLM事前学習向けにC4やCulturaXの自然文を多言語で言い換えた合成データを用いるデータ構築研究であり、事前学習の改善が対象で推論システムへの貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T08:11:02+00:00",
+    "last_checked_at": "2026-12-09T08:11:02+00:00",
+    "linked_from": [],
+    "title": "Rephrasing natural text data with different languages and quality levels for Large Language Model pre-training"
+  },
+  "processed_at": "2026-12-09T08:11:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b6c9eb4e5a7c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

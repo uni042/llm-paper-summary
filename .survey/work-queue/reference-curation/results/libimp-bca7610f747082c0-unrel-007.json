@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bca7610f747082c0-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2609.35576",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2609.35576",
+    "identity_tokens": [
+      "arXiv:2609.35576"
+    ],
+    "reason": "要旨を確認した結果、本論文は共有成果物を介してLLMアシスタント間で自己増殖するメモリ経由攻撃が最大8ホップ・60-80%へ広がる様子を示す安全性研究であり、LLM推論システムへの直接貢献がないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T08:11:02+00:00",
+    "last_checked_at": "2026-12-09T08:11:02+00:00",
+    "linked_from": [],
+    "title": "Share-Borne AI Virus: Memory-Hopping Attacks Across LLM Agents"
+  },
+  "processed_at": "2026-12-09T08:11:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bca7610f7470",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

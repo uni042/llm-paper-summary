@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-03fe91a6f6835d24-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1145/3795101.3805438",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1145/3795101.3805438",
+    "identity_tokens": [
+      "DOI:10.1145/3795101.3805438"
+    ],
+    "reason": "要旨を確認した結果、本論文は言語モデルの事後学習をLoRAパラメータのみのゼロ次ブラックボックス最適化で進化アルゴリズムにより行う手法を算術タスクで比較する学習手法の研究であり、推論システムへの貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T08:10:58+00:00",
+    "last_checked_at": "2026-12-09T08:10:58+00:00",
+    "linked_from": [],
+    "title": "Evolutionary Algorithms for Lightweight Post-Training of Language Models"
+  },
+  "processed_at": "2026-12-09T08:10:58+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-03fe91a6f683",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

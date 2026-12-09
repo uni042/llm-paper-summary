@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3e1d5a1d5519c06a-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2506.08980",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2506.08980",
+    "identity_tokens": [
+      "arXiv:2506.08980"
+    ],
+    "reason": "要旨を確認した結果、本論文はLLMによるコード生成のデコードについて、不確実性が高いトークン位置で一時停止して先読み再順位付けを行う適応的デコード枠組みAdaDecを提案するもので、デコード手法として関連するが目的は生成品質の改善であり推論効率やサービングへの貢献は薄いためborderlineとした。",
+    "first_checked_at": "2026-12-09T08:10:59+00:00",
+    "last_checked_at": "2026-12-09T08:10:59+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "AdaDec: A Uncertainty-Guided Lookahead Decoding Framework for LLM-Based Code Generation"
+  },
+  "processed_at": "2026-12-09T08:10:59+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3e1d5a1d5519",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

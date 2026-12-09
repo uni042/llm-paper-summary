@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bca7610f747082c0-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2609.32203",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2609.32203",
+    "identity_tokens": [
+      "arXiv:2609.32203"
+    ],
+    "reason": "要旨を確認した結果、本論文はVLMのペア判断からカーネルを構築し低ランクアダプタでCLIPの埋め込みを誘導するASKにより検索mAPを53.8から75.0へ上げる適応手法であり、LLM推論への直接貢献がないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T08:11:02+00:00",
+    "last_checked_at": "2026-12-09T08:11:02+00:00",
+    "linked_from": [],
+    "title": "Kernel-Based Steering of CLIP with Vision-Language Model Preferences"
+  },
+  "processed_at": "2026-12-09T08:11:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bca7610f7470",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

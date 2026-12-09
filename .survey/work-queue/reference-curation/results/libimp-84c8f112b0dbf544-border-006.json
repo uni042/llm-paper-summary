@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-84c8f112b0dbf544-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1145/3788863",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1145/3788863",
+    "identity_tokens": [
+      "DOI:10.1145/3788863"
+    ],
+    "reason": "要旨を確認した結果、本論文は異種サーバーレス計算の資源利用を高めるために事前決定スケジューリング等を備えたオーケストレーションJiaguを提案するもので、GPU関数の編成やコールドスタートは推論サービングと関連するが対象は汎用サーバーレス基盤でありLLM推論への特化した貢献は薄いためborderlineとした。",
+    "first_checked_at": "2026-12-09T08:11:01+00:00",
+    "last_checked_at": "2026-12-09T08:11:01+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Resource-Efficient Orchestration for Heterogeneous Serverless Computing with Harmonized Effectiveness and Practicability"
+  },
+  "processed_at": "2026-12-09T08:11:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-84c8f112b0db",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

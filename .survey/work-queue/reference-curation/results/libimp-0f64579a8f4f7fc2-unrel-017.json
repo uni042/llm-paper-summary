@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0f64579a8f4f7fc2-unrel-017",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2604.06603",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2604.06603",
+    "identity_tokens": [
+      "arXiv:2604.06603"
+    ],
+    "reason": "要旨を確認した結果、本論文は科学知識を多層の標準化ルールへ変換してLLM生成を制約するSciDCにより産業配合設計や腫瘍診断等の信頼性を高める生成制約の研究であり、対象は出力の信頼性であり推論効率やサービング機構への貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T08:10:58+00:00",
+    "last_checked_at": "2026-12-09T08:10:58+00:00",
+    "linked_from": [],
+    "title": "Scientific Knowledge-driven Decoding Constraints Improving the Reliability of LLMs"
+  },
+  "processed_at": "2026-12-09T08:10:58+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0f64579a8f4f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
