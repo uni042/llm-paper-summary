@@ -1,0 +1,239 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-629ca7e90eb268de-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-629ca7e90eb2",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1109/fccm68464.2026.00050",
+    "DOI:10.1145/3828523.3857028",
+    "arXiv:2611.07552"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 3,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": false,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "21b8ddbdc7a008f05746c02a40a8e7c7b4f50176",
+  "raw_search_result_count": 3,
+  "retrieval_duplicate_filtered_count": 1,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 2,
+  "provider_progress": {
+    "requested_count": 3,
+    "status_counts": {
+      "allowed": 2,
+      "filtered_by_snapshot": 1,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-09T12:22:29.628779+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1109/fccm68464.2026.00050",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "title:steel sparsityaware fused attention for energyefficient longsequence inference on amds xdna npu"
+    },
+    {
+      "requested_id": "DOI:10.1145/3828523.3857028",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.07552",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "SPARE: State-Aware Recurrent Memory Compression for Efficient Hybrid Language Models",
+      "source_url": "https://arxiv.org/abs/2611.07552",
+      "year": 2026,
+      "published": "2026-11-05",
+      "venue": null,
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Modern hybrid language models increasingly incorporate recurrent architectures, including gated linear attention and selective state-space models, to improve inference efficiency. While these architectures summarize historical information in fixed-size states, recurrent memory often exhibits substantial low-rank redundancy, offering opportunities for further compression. To exploit this redundancy, we introduce SPARE (State Projection for Accelerated Recurrent Execution), a training-free framework that compresses recurrent memory into fixed low-dimensional subspaces. SPARE constructs these subspaces through principal component analysis of recurrent-state statistics and supports rank allocation across layers and heads. Crucially, SPARE maintains and updates recurrent states directly in the compact space, enabling efficient recurrent reads and writes without online decomposition or dense-state reconstruction. This design reduces both recurrent-state memory traffic and per-request storage, improving decoding efficiency and supporting higher inference concurrency. Across two hybrid language models, OLMo Hybrid 7B and Granite 4.0 H-Small, SPARE achieves 4-fold recurrent-state compression and up to 2.00x peak full-model decoding throughput, while preserving or improving six-task average retrieval accuracy with its quality-oriented configuration.",
+      "identifiers": [
+        "SemanticScholar:a49abc64c4850cd6d43b34a57b57949cfddf0727"
+      ],
+      "semantic_scholar_id": "a49abc64c4850cd6d43b34a57b57949cfddf0727",
+      "canonical_id": "arXiv:2611.07552",
+      "arxiv_id": "2611.07552",
+      "authors": [
+        "Ke Wan",
+        "Zai-Yi Zheng",
+        "Chen Chen"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 34,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "SptcAttn: Accelerating Long-Context Attention with Diagonal Stripes using Sparse Tensor Core",
+      "source_url": "https://doi.org/10.1145/3828523.3857028",
+      "year": 2026,
+      "published": "2026-11-14",
+      "venue": "Proceedings of the 2026 ACM SIGOPS Annual Technical Conference",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Long-context LLM inference is increasingly bottlenecked by attention, whose computational cost grows quadratically with sequence length. To alleviate this, recent research has proposed various sparse attention methods that compute only the important regions of the attention matrix. However, on GPUs, this selection operates at block granularity, where each block is either fully computed or entirely skipped. Blocks that partially overlap the selected regions still compute all entries inside them, introducing redundant work. We observe that this redundancy is not random but inherits the geometric structure of the selected pattern, creating an opportunity for hardware-accelerated sparse execution. We present SptcAttn, a system that exploits this band structure by losslessly mapping it to the 2:4 structured sparsity format of Sparse Tensor Cores (SpTCs), without discarding any score selected by the sparse attention pattern. SptcAttn combines three mechanisms: (1) a deterministic column permutation that converts band matrices into SpTC-compatible layout, (2) a block pair selection strategy that constructs well-formed band tiles from diagonal stripes without tile overlap, and (3) kernel integration that absorbs the permutation and metadata preparation into the fused FlashAttention pipeline without explicit data movement. SptcAttn achieves up to 1.55 × kernel speedup over the fastest existing sparse kernel. In end-to-end prefill, it preserves the accuracy of the underlying sparse-attention method and achieves an additional 1.06 × –1.08 × speedup over MInference for sequence lengths of 200K–500K, with a 6.58 × speedup over the dense-attention baseline at a sequence length of 500K.",
+      "identifiers": [
+        "SemanticScholar:8e4eac9c9e7c00dccd341621d95bc9f748a4832a"
+      ],
+      "semantic_scholar_id": "8e4eac9c9e7c00dccd341621d95bc9f748a4832a",
+      "doi": "10.1145/3828523.3857028",
+      "canonical_id": "DOI:10.1145/3828523.3857028",
+      "authors": [
+        "Chen-Peng Wu",
+        "Qi-Qi Gu",
+        "Heng Shi",
+        "Jian-Guo Yao",
+        "Hai-Bing Guan"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 25,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2611.07552",
+      "identity_tokens": [
+        "id:SemanticScholar:a49abc64c4850cd6d43b34a57b57949cfddf0727",
+        "id:arXiv:2611.07552",
+        "title:spare stateaware recurrent memory compression for efficient hybrid language models",
+        "url:https://arxiv.org/abs/2611.07552"
+      ],
+      "record": {
+        "title": "SPARE: State-Aware Recurrent Memory Compression for Efficient Hybrid Language Models",
+        "source_url": "https://arxiv.org/abs/2611.07552",
+        "year": 2026,
+        "published": "2026-11-05",
+        "venue": null,
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Modern hybrid language models increasingly incorporate recurrent architectures, including gated linear attention and selective state-space models, to improve inference efficiency. While these architectures summarize historical information in fixed-size states, recurrent memory often exhibits substantial low-rank redundancy, offering opportunities for further compression. To exploit this redundancy, we introduce SPARE (State Projection for Accelerated Recurrent Execution), a training-free framework that compresses recurrent memory into fixed low-dimensional subspaces. SPARE constructs these subspaces through principal component analysis of recurrent-state statistics and supports rank allocation across layers and heads. Crucially, SPARE maintains and updates recurrent states directly in the compact space, enabling efficient recurrent reads and writes without online decomposition or dense-state reconstruction. This design reduces both recurrent-state memory traffic and per-request storage, improving decoding efficiency and supporting higher inference concurrency. Across two hybrid language models, OLMo Hybrid 7B and Granite 4.0 H-Small, SPARE achieves 4-fold recurrent-state compression and up to 2.00x peak full-model decoding throughput, while preserving or improving six-task average retrieval accuracy with its quality-oriented configuration.",
+        "identifiers": [
+          "SemanticScholar:a49abc64c4850cd6d43b34a57b57949cfddf0727"
+        ],
+        "semantic_scholar_id": "a49abc64c4850cd6d43b34a57b57949cfddf0727",
+        "canonical_id": "arXiv:2611.07552",
+        "arxiv_id": "2611.07552",
+        "authors": [
+          "Ke Wan",
+          "Zai-Yi Zheng",
+          "Chen Chen"
+        ],
+        "priority": 101,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 101,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 34,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1145/3828523.3857028",
+      "identity_tokens": [
+        "id:DOI:10.1145/3828523.3857028",
+        "id:SemanticScholar:8e4eac9c9e7c00dccd341621d95bc9f748a4832a",
+        "title:sptcattn accelerating longcontext attention with diagonal stripes using sparse tensor core",
+        "url:https://doi.org/10.1145/3828523.3857028"
+      ],
+      "record": {
+        "title": "SptcAttn: Accelerating Long-Context Attention with Diagonal Stripes using Sparse Tensor Core",
+        "source_url": "https://doi.org/10.1145/3828523.3857028",
+        "year": 2026,
+        "published": "2026-11-14",
+        "venue": "Proceedings of the 2026 ACM SIGOPS Annual Technical Conference",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Long-context LLM inference is increasingly bottlenecked by attention, whose computational cost grows quadratically with sequence length. To alleviate this, recent research has proposed various sparse attention methods that compute only the important regions of the attention matrix. However, on GPUs, this selection operates at block granularity, where each block is either fully computed or entirely skipped. Blocks that partially overlap the selected regions still compute all entries inside them, introducing redundant work. We observe that this redundancy is not random but inherits the geometric structure of the selected pattern, creating an opportunity for hardware-accelerated sparse execution. We present SptcAttn, a system that exploits this band structure by losslessly mapping it to the 2:4 structured sparsity format of Sparse Tensor Cores (SpTCs), without discarding any score selected by the sparse attention pattern. SptcAttn combines three mechanisms: (1) a deterministic column permutation that converts band matrices into SpTC-compatible layout, (2) a block pair selection strategy that constructs well-formed band tiles from diagonal stripes without tile overlap, and (3) kernel integration that absorbs the permutation and metadata preparation into the fused FlashAttention pipeline without explicit data movement. SptcAttn achieves up to 1.55 × kernel speedup over the fastest existing sparse kernel. In end-to-end prefill, it preserves the accuracy of the underlying sparse-attention method and achieves an additional 1.06 × –1.08 × speedup over MInference for sequence lengths of 200K–500K, with a 6.58 × speedup over the dense-attention baseline at a sequence length of 500K.",
+        "identifiers": [
+          "SemanticScholar:8e4eac9c9e7c00dccd341621d95bc9f748a4832a"
+        ],
+        "semantic_scholar_id": "8e4eac9c9e7c00dccd341621d95bc9f748a4832a",
+        "doi": "10.1145/3828523.3857028",
+        "canonical_id": "DOI:10.1145/3828523.3857028",
+        "authors": [
+          "Chen-Peng Wu",
+          "Qi-Qi Gu",
+          "Heng Shi",
+          "Jian-Guo Yao",
+          "Hai-Bing Guan"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 25,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:6135d292a4fc80da35288ecf9d46fb1d67b6fa1a6f0be6225d71bf7e790c3ac8",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

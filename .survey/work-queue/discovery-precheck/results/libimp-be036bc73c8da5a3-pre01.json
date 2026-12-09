@@ -1,0 +1,160 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-be036bc73c8da5a3-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-be036bc73c8d",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1145/3770743.3804377"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 1,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "21b8ddbdc7a008f05746c02a40a8e7c7b4f50176",
+  "raw_search_result_count": 1,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 1,
+  "provider_progress": {
+    "requested_count": 1,
+    "status_counts": {
+      "allowed": 1,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-09T12:23:00.524362+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1145/3770743.3804377",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "An Energy-Efficient Dataflow Architecture for Efficient MoE Model Inference",
+      "source_url": "https://doi.org/10.1145/3770743.3804377",
+      "year": 2026,
+      "published": "2026-07-26",
+      "venue": "Design Automation Conference",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The emerging Mixture-of-Experts (MoE) model sparsely activates a subset of experts for each token, causing each expert to process a varying number of tokens during inference. However, existing GPU-based MoE inference frameworks adopt a fixed tensor size for the inputs to each expert, requiring padding when an expert receives fewer tokens, which leads to substantial redundant computation and energy waste. In response, we propose FineMoE, a fine-grained dataflow accelerator for efficient MoE inference. We first present a token-stationary dataflow that uniformly abstracts the multiplication between an expert's parameters and input tensors with varying token counts. Based on this dataflow, we design a reconfigurable systolic array and an adaptive memory subsystem to eliminate padding-incurred redundant computation. Evaluation demonstrates that our design outperforms two state-of-the-art GPU-based MoE inference frameworks, Hugging Face Transformers and vLLM, by 6.94× and 2.47× in terms of performance improvement, 14.37× and 7.74× in terms of energy savings, on average.",
+      "identifiers": [
+        "SemanticScholar:387be4542fca6276b1ef98a8e08a7a9e43632ad3"
+      ],
+      "semantic_scholar_id": "387be4542fca6276b1ef98a8e08a7a9e43632ad3",
+      "doi": "10.1145/3770743.3804377",
+      "canonical_id": "DOI:10.1145/3770743.3804377",
+      "authors": [
+        "Ke-Xin Li",
+        "Qing-Gang Wang",
+        "Chuan-Hui Qi",
+        "Shao-Xian Xu",
+        "Wen-Kan Huang",
+        "Xiang-Zheng Yang",
+        "Ruo-Shi Li",
+        "Bo Liu",
+        "Long Zheng",
+        "Xiao-Fei Liao",
+        "Hai Jin"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 136,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:DOI:10.1145/3770743.3804377",
+      "identity_tokens": [
+        "id:DOI:10.1145/3770743.3804377",
+        "id:SemanticScholar:387be4542fca6276b1ef98a8e08a7a9e43632ad3",
+        "title:an energyefficient dataflow architecture for efficient moe model inference",
+        "url:https://doi.org/10.1145/3770743.3804377"
+      ],
+      "record": {
+        "title": "An Energy-Efficient Dataflow Architecture for Efficient MoE Model Inference",
+        "source_url": "https://doi.org/10.1145/3770743.3804377",
+        "year": 2026,
+        "published": "2026-07-26",
+        "venue": "Design Automation Conference",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "The emerging Mixture-of-Experts (MoE) model sparsely activates a subset of experts for each token, causing each expert to process a varying number of tokens during inference. However, existing GPU-based MoE inference frameworks adopt a fixed tensor size for the inputs to each expert, requiring padding when an expert receives fewer tokens, which leads to substantial redundant computation and energy waste. In response, we propose FineMoE, a fine-grained dataflow accelerator for efficient MoE inference. We first present a token-stationary dataflow that uniformly abstracts the multiplication between an expert's parameters and input tensors with varying token counts. Based on this dataflow, we design a reconfigurable systolic array and an adaptive memory subsystem to eliminate padding-incurred redundant computation. Evaluation demonstrates that our design outperforms two state-of-the-art GPU-based MoE inference frameworks, Hugging Face Transformers and vLLM, by 6.94× and 2.47× in terms of performance improvement, 14.37× and 7.74× in terms of energy savings, on average.",
+        "identifiers": [
+          "SemanticScholar:387be4542fca6276b1ef98a8e08a7a9e43632ad3"
+        ],
+        "semantic_scholar_id": "387be4542fca6276b1ef98a8e08a7a9e43632ad3",
+        "doi": "10.1145/3770743.3804377",
+        "canonical_id": "DOI:10.1145/3770743.3804377",
+        "authors": [
+          "Ke-Xin Li",
+          "Qing-Gang Wang",
+          "Chuan-Hui Qi",
+          "Shao-Xian Xu",
+          "Wen-Kan Huang",
+          "Xiang-Zheng Yang",
+          "Ruo-Shi Li",
+          "Bo Liu",
+          "Long Zheng",
+          "Xiao-Fei Liao",
+          "Hai Jin"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 136,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:c7d74ec8e2cdf4daf812e551e414df9c382d2ca291e215578c91656152948855",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
