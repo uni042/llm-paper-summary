@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a53f76440edc7fb3-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2606.12801",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2606.12801",
+    "identity_tokens": [
+      "arXiv:2606.12801"
+    ],
+    "reason": "要旨冒頭「This study presents AiAWE, an open-source automated wri」を確認した結果、本論文はL2作文採点にLoRA適応LLMをローカル配備するAiAWEを評価する応用研究であるもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T14:45:50+00:00",
+    "last_checked_at": "2026-12-09T14:45:50+00:00",
+    "linked_from": [],
+    "title": "Evaluating open-weight LLMs for scoring L2 essays: Accuracy, prompt transfer, and deployment of AiAWE"
+  },
+  "processed_at": "2026-12-09T14:45:50+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a53f76440edc",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-58d3ba95705f9ec0-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2602.04288",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2602.04288",
+    "identity_tokens": [
+      "arXiv:2602.04288"
+    ],
+    "reason": "要旨冒頭「Central to many self-improvement pipelines for large la」を確認した結果、本論文は失敗試行が文脈にあることで後続生成が似た誤りへ引きずられる文脈ドラッグ現象を分析する研究であるもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T14:45:49+00:00",
+    "last_checked_at": "2026-12-09T14:45:49+00:00",
+    "linked_from": [],
+    "title": "Contextual Drag: How Errors in the Context Affect LLM Reasoning"
+  },
+  "processed_at": "2026-12-09T14:45:49+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-58d3ba95705f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

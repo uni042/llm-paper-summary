@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a53f76440edc7fb3-border-019",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/ictc66702.2025.11388363",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/ictc66702.2025.11388363",
+    "identity_tokens": [
+      "DOI:10.1109/ictc66702.2025.11388363"
+    ],
+    "reason": "要旨冒頭「We tackle character-consistent text-to-image (T2I) gene」を確認した結果、本論文はトークン枝刈りと適応的ガイダンスで文字一貫テキスト画像生成の推論コストを下げるもので、対象がLLM以外のモデルでありLLM推論システムへの貢献は限定的であるためborderlineとした。",
+    "first_checked_at": "2026-12-09T14:45:50+00:00",
+    "last_checked_at": "2026-12-09T14:45:50+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Accelerated Training-Free Character-Consistent Text-to-Image Generation Framework"
+  },
+  "processed_at": "2026-12-09T14:45:50+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a53f76440edc",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

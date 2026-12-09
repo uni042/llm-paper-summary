@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-58d3ba95705f9ec0-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2602.21728",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2602.21728",
+    "identity_tokens": [
+      "arXiv:2602.21728"
+    ],
+    "reason": "要旨冒頭「The reasoning process of Large Language Models (LLMs) i」を確認した結果、本論文は知識グラフ上の自律探索を経路精緻化報酬で促すLLM推論の研究であるもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T14:45:49+00:00",
+    "last_checked_at": "2026-12-09T14:45:49+00:00",
+    "linked_from": [],
+    "title": "Explore-on-Graph: Incentivizing Autonomous Exploration of Large Language Models on Knowledge Graphs with Path-refined Reward Modeling"
+  },
+  "processed_at": "2026-12-09T14:45:49+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-58d3ba95705f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
