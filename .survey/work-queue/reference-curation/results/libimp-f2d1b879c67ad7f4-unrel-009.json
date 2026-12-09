@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f2d1b879c67ad7f4-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/tce.2025.3644426",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/tce.2025.3644426",
+    "identity_tokens": [
+      "DOI:10.1109/tce.2025.3644426"
+    ],
+    "reason": "タイトルを確認した結果、本論文は潜在拡散モデルによる画像のぼけ除去の視覚タスクであり、タイトル自体に対象外の主題が明示されているため、タイトル先行走査でunrelatedとした。",
+    "first_checked_at": "2026-12-09T12:36:45+00:00",
+    "last_checked_at": "2026-12-09T12:36:45+00:00",
+    "linked_from": [],
+    "title": "Latent Diffusion Model Assisted Image Deblurring"
+  },
+  "processed_at": "2026-12-09T12:36:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f2d1b879c67a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

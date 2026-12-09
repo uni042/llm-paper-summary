@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-27fcc3bfe86cc518-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2303.01505",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2303.01505",
+    "identity_tokens": [
+      "arXiv:2303.01505"
+    ],
+    "reason": "要旨冒頭「Inference time, model size, and accuracy are critical f」を確認した結果、本論文は三値量子化の原理と推論時間・モデルサイズへの効果を概説するサーベイであるもので、推論との関連はあるが機構の具体性・直接性が薄いためborderlineとした。",
+    "first_checked_at": "2026-12-09T12:36:38+00:00",
+    "last_checked_at": "2026-12-09T12:36:38+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Ternary Quantization: A Survey"
+  },
+  "processed_at": "2026-12-09T12:36:38+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-27fcc3bfe86c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

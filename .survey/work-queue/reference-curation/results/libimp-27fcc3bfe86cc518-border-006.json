@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-27fcc3bfe86cc518-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2603.01490",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2603.01490",
+    "identity_tokens": [
+      "arXiv:2603.01490"
+    ],
+    "reason": "要旨冒頭「Vision-Language-Action (VLA) models rely on current obs」を確認した結果、本論文は注意誘導と行動誘導の推論で視覚・言語・行動モデルの暗黙推論を橋渡しするもので、主目的は応用・品質改善であり推論システムへの貢献は薄いためborderlineとした。",
+    "first_checked_at": "2026-12-09T12:36:38+00:00",
+    "last_checked_at": "2026-12-09T12:36:38+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "ATA: Bridging Implicit Reasoning with Attention-Guided and Action-Guided Inference for Vision-Language Action Models"
+  },
+  "processed_at": "2026-12-09T12:36:38+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-27fcc3bfe86c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

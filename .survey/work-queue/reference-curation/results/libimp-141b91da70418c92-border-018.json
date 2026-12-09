@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-141b91da70418c92-border-018",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2306.17266",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2306.17266",
+    "identity_tokens": [
+      "arXiv:2306.17266"
+    ],
+    "reason": "要旨冒頭「A growing number of applications depend on Machine Lear」を確認した結果、本論文はサブグラフ定常なハードウェア・ソフトウェア推論共同設計で遅延と精度の両立を図るもので、対象がLLM以外のモデルでありLLM推論システムへの貢献は限定的であるためborderlineとした。",
+    "first_checked_at": "2026-12-09T12:36:37+00:00",
+    "last_checked_at": "2026-12-09T12:36:37+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Subgraph Stationary Hardware-Software Inference Co-Design"
+  },
+  "processed_at": "2026-12-09T12:36:37+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-141b91da7041",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

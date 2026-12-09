@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-30ee933c4f4e1db7-border-017",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.31481",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.31481",
+    "identity_tokens": [
+      "arXiv:2611.31481"
+    ],
+    "reason": "要旨冒頭「Looped Transformers advance implicit chain-of-thought r」を確認した結果、本論文は位置ごとの凍結による選択的反復精緻化でループ型Transformerの推論時計算を適応させるもので、推論との関連はあるが機構の具体性・直接性が薄いためborderlineとした。",
+    "first_checked_at": "2026-12-09T12:36:39+00:00",
+    "last_checked_at": "2026-12-09T12:36:39+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "SwiftLoop: Selective Refinement for Adaptive Implicit Reasoning in Looped Transformers"
+  },
+  "processed_at": "2026-12-09T12:36:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-30ee933c4f4e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

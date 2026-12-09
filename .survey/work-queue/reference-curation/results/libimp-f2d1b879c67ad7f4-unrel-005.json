@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f2d1b879c67ad7f4-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:a3903b7bfbb0e845a06775c11d125296b78950ca",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:a3903b7bfbb0e845a06775c11d125296b78950ca",
+    "identity_tokens": [
+      "SemanticScholar:a3903b7bfbb0e845a06775c11d125296b78950ca"
+    ],
+    "reason": "タイトルを確認した結果、本論文はメキシコ手話への翻訳の微調整タスクであり、タイトル自体に対象外の主題が明示されているため、タイトル先行走査でunrelatedとした。",
+    "first_checked_at": "2026-12-09T12:36:45+00:00",
+    "last_checked_at": "2026-12-09T12:36:45+00:00",
+    "linked_from": [],
+    "title": "ReCore at SPA-MSLG 2026: Fine-Tuning Transformer Models for Mexican Spanish-to-MSL Gloss Translation"
+  },
+  "processed_at": "2026-12-09T12:36:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f2d1b879c67a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

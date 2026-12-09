@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-27fcc3bfe86cc518-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2311.05827",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2311.05827",
+    "identity_tokens": [
+      "arXiv:2311.05827"
+    ],
+    "reason": "要旨冒頭「It is usually infeasible to fit and train an entire lar」を確認した結果、本論文はエッジのパイプライン並列学習を高速化する加速方式を提案するもので、学習側の手順が中心であり推論実行系への直接の貢献は薄いためborderlineとした。",
+    "first_checked_at": "2026-12-09T12:36:38+00:00",
+    "last_checked_at": "2026-12-09T12:36:38+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "AccEPT: An Acceleration Scheme for Speeding up Edge Pipeline-Parallel Training"
+  },
+  "processed_at": "2026-12-09T12:36:38+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-27fcc3bfe86c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

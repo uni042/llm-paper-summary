@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-af52d907f888402b-unrel-018",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/ijcnn69854.2026.11728679",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/ijcnn69854.2026.11728679",
+    "identity_tokens": [
+      "DOI:10.1109/ijcnn69854.2026.11728679"
+    ],
+    "reason": "要旨冒頭「Image super-resolution (SR) has witnessed significant p」を確認した結果、本論文は分布配慮型量子化状態空間モデルで画像超解像を行う視覚タスク研究であるもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T12:36:43+00:00",
+    "last_checked_at": "2026-12-09T12:36:43+00:00",
+    "linked_from": [],
+    "title": "Q-MambaSR: Efficient Super-Resolution via Distribution-aware Quantized State Space Models"
+  },
+  "processed_at": "2026-12-09T12:36:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-af52d907f888",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

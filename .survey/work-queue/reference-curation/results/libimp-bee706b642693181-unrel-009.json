@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bee706b642693181-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2602.06370",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2602.06370",
+    "identity_tokens": [
+      "arXiv:2602.06370"
+    ],
+    "reason": "要旨冒頭「Large language models (LLMs) such as GPT-4o and Claude 」を確認した結果、本論文はテキスト分類で微調整済みエンコーダとLLMプロンプティングのコスト配慮型モデル選択を論じるもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T12:36:43+00:00",
+    "last_checked_at": "2026-12-09T12:36:43+00:00",
+    "linked_from": [],
+    "title": "Cost-Aware Model Selection for Text Classification: Multi-Objective Trade-offs Between Fine-Tuned Encoders and LLM Prompting in Production"
+  },
+  "processed_at": "2026-12-09T12:36:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bee706b64269",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

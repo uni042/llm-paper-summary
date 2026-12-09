@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-27fcc3bfe86cc518-border-017",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2509.15205",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2509.15205",
+    "identity_tokens": [
+      "arXiv:2509.15205"
+    ],
+    "reason": "要旨冒頭「While deep neural networks (DNNs) have achieved state-o」を確認した結果、本論文はDNNアクセラレータの設計空間探索と生成を自動化するフレームワークを提案するもので、対象がLLM以外のモデルでありLLM推論システムへの貢献は限定的であるためborderlineとした。",
+    "first_checked_at": "2026-12-09T12:36:38+00:00",
+    "last_checked_at": "2026-12-09T12:36:38+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Voyager: An End-to-End Framework for Design-Space Exploration and Generation of DNN Accelerators"
+  },
+  "processed_at": "2026-12-09T12:36:38+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-27fcc3bfe86c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

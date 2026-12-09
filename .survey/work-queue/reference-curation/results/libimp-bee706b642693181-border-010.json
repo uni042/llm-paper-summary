@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bee706b642693181-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.18653/v1/2025.acl-srw.90",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.18653/v1/2025.acl-srw.90",
+    "identity_tokens": [
+      "DOI:10.18653/v1/2025.acl-srw.90"
+    ],
+    "reason": "要旨冒頭「Time series modeling holds significant importance in ma」を確認した結果、本論文は動的低ランク適応で大規模言語モデルを時系列モデリングへ適応させる応用手法を提案するもので、主目的は応用・品質改善であり推論システムへの貢献は薄いためborderlineとした。",
+    "first_checked_at": "2026-12-09T12:36:43+00:00",
+    "last_checked_at": "2026-12-09T12:36:43+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Time-LlaMA: Adapting Large Language Models for Time Series Modeling via Dynamic Low-rank Adaptation"
+  },
+  "processed_at": "2026-12-09T12:36:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bee706b64269",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

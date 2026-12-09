@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-30ee933c4f4e1db7-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2204.13791",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2204.13791",
+    "identity_tokens": [
+      "arXiv:2204.13791"
+    ],
+    "reason": "要旨冒頭「Transformer and its variants have shown state-of-the-ar」を確認した結果、本論文は単眼深度推定向けに簡素化したTransformerの効率と配備性を高めるもので、対象がLLM以外のモデルでありLLM推論システムへの貢献は限定的であるためborderlineとした。",
+    "first_checked_at": "2026-12-09T12:36:39+00:00",
+    "last_checked_at": "2026-12-09T12:36:39+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Depth Estimation with Simplified Transformer"
+  },
+  "processed_at": "2026-12-09T12:36:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-30ee933c4f4e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

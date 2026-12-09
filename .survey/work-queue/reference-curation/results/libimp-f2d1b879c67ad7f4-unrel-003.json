@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f2d1b879c67ad7f4-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:34762f88cc4df2e83ecdb67ec04bf07e47ed68e4",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:34762f88cc4df2e83ecdb67ec04bf07e47ed68e4",
+    "identity_tokens": [
+      "SemanticScholar:34762f88cc4df2e83ecdb67ec04bf07e47ed68e4"
+    ],
+    "reason": "タイトルを確認した結果、本論文は読解における人間のような注意分布の進化を扱う認知的研究であり、タイトル自体に対象外の主題が明示されているため、タイトル先行走査でunrelatedとした。",
+    "first_checked_at": "2026-12-09T12:36:45+00:00",
+    "last_checked_at": "2026-12-09T12:36:45+00:00",
+    "linked_from": [],
+    "title": "Deep Neural Networks Evolve Human-like Attention Distribution during Reading Comprehension"
+  },
+  "processed_at": "2026-12-09T12:36:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f2d1b879c67a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-141b91da70418c92-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/tencon66050.2025.11375045",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/tencon66050.2025.11375045",
+    "identity_tokens": [
+      "DOI:10.1109/tencon66050.2025.11375045"
+    ],
+    "reason": "要旨冒頭「The growing demand for accessible and reliable health i」を確認した結果、本論文は医療テキスト生成のためにMistral-7Bを低ランク適応で微調整する応用研究であるもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T12:36:38+00:00",
+    "last_checked_at": "2026-12-09T12:36:38+00:00",
+    "linked_from": [],
+    "title": "Domain-Specific Health Text Generation Through Low-Rank Adaptation of a Transformer Architecture"
+  },
+  "processed_at": "2026-12-09T12:36:38+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-141b91da7041",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

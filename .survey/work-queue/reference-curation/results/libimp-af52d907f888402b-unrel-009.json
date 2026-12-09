@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-af52d907f888402b-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1088/1361-6501/ae4cab",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1088/1361-6501/ae4cab",
+    "identity_tokens": [
+      "DOI:10.1088/1361-6501/ae4cab"
+    ],
+    "reason": "要旨冒頭「Training lightweight traffic object detectors with know」を確認した結果、本論文は適応的特徴融合を持つ二重注意蒸留で交通物体認識を軽量化する応用研究であるもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T12:36:42+00:00",
+    "last_checked_at": "2026-12-09T12:36:42+00:00",
+    "linked_from": [],
+    "title": "DADF: dual-attention distillation framework using adaptive feature fusion for traffic object recognition"
+  },
+  "processed_at": "2026-12-09T12:36:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-af52d907f888",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
