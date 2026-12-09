@@ -1,0 +1,334 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "antigravity-local",
+  "run_key": "antigravity-20261210-0230-r01::chunk-0001-of-0004",
+  "reference_main_sha": "d1d4e82d1456770bf5bbb58fb7f8cacee3b5a121",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.13607",
+      "identity_tokens": [
+        "id:arXiv:2612.13607",
+        "url:https://arxiv.org/abs/2612.13607"
+      ],
+      "title": "TraCT: Disaggregated LLM Serving with CXL Shared Memory KV Cache at Rack Scale",
+      "reason": "TraCT introduces a rack-scale CXL shared-memory KV cache and vLLM plugin unifying KV handoff and prefix reuse for disaggregated LLM serving without cross-host cache coherence.",
+      "source_url": "https://arxiv.org/abs/2612.13607",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T17:32:43+00:00",
+      "last_checked_at": "2026-12-09T17:32:43+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.13541",
+      "identity_tokens": [
+        "id:arXiv:2612.13541",
+        "url:https://arxiv.org/abs/2612.13541"
+      ],
+      "title": "dLLMSlice: Elastic SM Partitioning and Layer-Preemptible Refresh for Diffusion LLM Serving",
+      "reason": "dLLMSlice enables elastic SM spatial partitioning and layer-preemptible KV refresh (LayerRefresh) for diffusion LLM serving, improving SLO-constrained capacity on A100/L40S.",
+      "source_url": "https://arxiv.org/abs/2612.13541",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T17:32:43+00:00",
+      "last_checked_at": "2026-12-09T17:32:43+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.13531",
+      "identity_tokens": [
+        "id:arXiv:2612.13531",
+        "url:https://arxiv.org/abs/2612.13531"
+      ],
+      "title": "The Block Boundary Curse: How Block Diffusion Language Models Bring Back the Reversal Curse",
+      "reason": "FoldBlock is a fine-tuning data-mixing method addressing the factual reversal curse across block boundaries in block diffusion LMs rather than inference or training system efficiency.",
+      "source_url": "https://arxiv.org/abs/2612.13531",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T17:32:43+00:00",
+      "last_checked_at": "2026-12-09T17:32:43+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.12722",
+      "identity_tokens": [
+        "id:arXiv:2612.12722",
+        "url:https://arxiv.org/abs/2612.12722"
+      ],
+      "title": "A Tile-Based Sparse Grouped-Query Attention Accelerator for Long-Context LLMs",
+      "reason": "THiS and THiS-Acc co-design a tile-major hierarchical sparse grouped-query attention algorithm and hardware accelerator with cross-head K reuse and progressive pruning.",
+      "source_url": "https://arxiv.org/abs/2612.12722",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T17:32:43+00:00",
+      "last_checked_at": "2026-12-09T17:32:43+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.12523",
+      "identity_tokens": [
+        "id:arXiv:2612.12523",
+        "url:https://arxiv.org/abs/2612.12523"
+      ],
+      "title": "Tool-Prune: Calibrated Schema Pruning, Sub-Millisecond Offline Quantized Retrieval, and Confidence-Gated Tool Routing for AI Agents",
+      "reason": "Tool-Prune combines 4-bit PolarQuant/QJL quantized tool retrieval with confidence-gated routing to shrink agent prompt lengths by up to 124k tokens and preserve prefix caching.",
+      "source_url": "https://arxiv.org/abs/2612.12523",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T17:32:43+00:00",
+      "last_checked_at": "2026-12-09T17:32:43+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.12433",
+      "identity_tokens": [
+        "id:arXiv:2612.12433",
+        "url:https://arxiv.org/abs/2612.12433"
+      ],
+      "title": "Expressivity Gains and Frozen-KV Bottlenecks in Looped Transformers",
+      "reason": "Analyzes theoretical expressivity and communication lower bounds of frozen-KV vs refreshed-KV looped Transformers without proposing a concrete serving or memory-management system.",
+      "source_url": "https://arxiv.org/abs/2612.12433",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T17:32:43+00:00",
+      "last_checked_at": "2026-12-09T17:32:43+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.12960",
+      "identity_tokens": [
+        "id:arXiv:2612.12960",
+        "url:https://arxiv.org/abs/2612.12960"
+      ],
+      "title": "Architecture-aware Kimi Delta Attention Inference on AMX CPUs",
+      "reason": "Redesigns Kimi Delta Attention prefill and decode kernels around private L2 whole-head locality for Intel AMX CPUs, yielding 2.66-3.21x prefill and 1.17-1.59x decode kernel speedups.",
+      "source_url": "https://arxiv.org/abs/2612.12960",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T17:32:43+00:00",
+      "last_checked_at": "2026-12-09T17:32:43+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.12957",
+      "identity_tokens": [
+        "id:arXiv:2612.12957",
+        "url:https://arxiv.org/abs/2612.12957"
+      ],
+      "title": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving",
+      "reason": "QScientist is an agentic framework that co-designs deployment-specific LLM quantization recipes and custom GPU kernels integrated into vLLM, outperforming NVFP4 and MACaQ.",
+      "source_url": "https://arxiv.org/abs/2612.12957",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T17:32:43+00:00",
+      "last_checked_at": "2026-12-09T17:32:43+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.12468",
+      "identity_tokens": [
+        "id:arXiv:2612.12468",
+        "url:https://arxiv.org/abs/2612.12468"
+      ],
+      "title": "Certunda: Certified Rounding for Bit-Identical LLM Inference Across Independent Implementations",
+      "reason": "Certunda enforces bit-identical deterministic BF16 LLM inference across independent kernels and hardware via certified FP32 rounding bounds for RL rollouts and verifiable serving.",
+      "source_url": "https://arxiv.org/abs/2612.12468",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T17:32:43+00:00",
+      "last_checked_at": "2026-12-09T17:32:43+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.13120",
+      "identity_tokens": [
+        "id:arXiv:2612.13120",
+        "url:https://arxiv.org/abs/2612.13120"
+      ],
+      "title": "vla-hip: Real-Time Vision-Language-Action Inference on an AMD APU with HIP Kernels and Reference-Gated Numerics",
+      "reason": "vla-hip implements fused HIP kernels and bit-reproducible numerics for real-time edge Vision-Language-Action inference on AMD Radeon 8060S APUs, outperforming PyTorch by 1.7-3.7x.",
+      "source_url": "https://arxiv.org/abs/2612.13120",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T17:32:43+00:00",
+      "last_checked_at": "2026-12-09T17:32:43+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.12029",
+      "identity_tokens": [
+        "id:arXiv:2612.12029",
+        "url:https://arxiv.org/abs/2612.12029"
+      ],
+      "title": "Rearchitecting the KV Cache for On-CPU LLM Serving",
+      "reason": "TileKV rearchitects prefix-cached KV storage for Intel AMX CPU serving in vLLM using shared prefix reads, direct INT8 matrix-engine multiply, and KV-read-aware step scheduling.",
+      "source_url": "https://arxiv.org/abs/2612.12029",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T17:32:43+00:00",
+      "last_checked_at": "2026-12-09T17:32:43+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.12010",
+      "identity_tokens": [
+        "id:arXiv:2612.12010",
+        "url:https://arxiv.org/abs/2612.12010"
+      ],
+      "title": "LAMP: Efficient Online Video Understanding via Read-While-Write KV Cache",
+      "reason": "LAMP groups video frames for a read-while-write KV cache in online streaming video VLMs; uses KV reuse mechanics but focuses primarily on computer-vision video understanding.",
+      "source_url": "https://arxiv.org/abs/2612.12010",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T17:32:43+00:00",
+      "last_checked_at": "2026-12-09T17:32:43+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.11674",
+      "identity_tokens": [
+        "id:arXiv:2612.11674",
+        "url:https://arxiv.org/abs/2612.11674"
+      ],
+      "title": "Sieve: Adaptive Late Materialization of FP8 KV for Sparse-Attention Prefill",
+      "reason": "Sieve is a persistent sparse-attention GPU kernel operator that adaptively selects per-request late FP8-to-BF16 KV materialization inside a dedicated warp group for long-context appends.",
+      "source_url": "https://arxiv.org/abs/2612.11674",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T17:32:43+00:00",
+      "last_checked_at": "2026-12-09T17:32:43+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.11620",
+      "identity_tokens": [
+        "id:arXiv:2612.11620",
+        "url:https://arxiv.org/abs/2612.11620"
+      ],
+      "title": "What Learned KV-Cache Compensation Actually Repairs",
+      "reason": "CalKV investigates what joint calibration repairs in KV-cache eviction compensation, demonstrating low-cost networks that correct systematic shifts in discarded key/value means.",
+      "source_url": "https://arxiv.org/abs/2612.11620",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T17:32:43+00:00",
+      "last_checked_at": "2026-12-09T17:32:43+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.11602",
+      "identity_tokens": [
+        "id:arXiv:2612.11602",
+        "url:https://arxiv.org/abs/2612.11602"
+      ],
+      "title": "MIRAGE: Unlocking Proactive Video Understanding from Image Streams",
+      "reason": "MIRAGE focuses on synthetic dialogue generation pipelines (MIRAPIX/MIRAVID) and proactive video-understanding pre-finetuning rather than LLM inference or training system optimization.",
+      "source_url": "https://arxiv.org/abs/2612.11602",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T17:32:43+00:00",
+      "last_checked_at": "2026-12-09T17:32:43+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.11533",
+      "identity_tokens": [
+        "id:arXiv:2612.11533",
+        "url:https://arxiv.org/abs/2612.11533"
+      ],
+      "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+      "reason": "LoopMax accelerates looped Transformer decoding via shallow-depth parallel drafting from the final-loop prefix KV cache and cross-depth speculative verification.",
+      "source_url": "https://arxiv.org/abs/2612.11533",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T17:32:43+00:00",
+      "last_checked_at": "2026-12-09T17:32:43+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.11484",
+      "identity_tokens": [
+        "id:arXiv:2612.11484",
+        "url:https://arxiv.org/abs/2612.11484"
+      ],
+      "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
+      "reason": "MiniMax-M4 co-designs a 2.74T MoE model with MiniMax Sparse Attention 2 and MFlashKV for direct SSD KV-cache offloading alongside multi-cluster RL post-training.",
+      "source_url": "https://arxiv.org/abs/2612.11484",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T17:32:43+00:00",
+      "last_checked_at": "2026-12-09T17:32:43+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.11575",
+      "identity_tokens": [
+        "id:arXiv:2612.11575",
+        "url:https://arxiv.org/abs/2612.11575"
+      ],
+      "title": "SamePath: Full-Stack Deterministic LLM Inference Across GPU Generations and Vendors",
+      "reason": "SamePath provides full-stack bit-identical deterministic BF16 LLM serving across scheduling, kernels, and NVIDIA/AMD GPU architectures via tiered execution invariants.",
+      "source_url": "https://arxiv.org/abs/2612.11575",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T17:32:43+00:00",
+      "last_checked_at": "2026-12-09T17:32:43+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.10981",
+      "identity_tokens": [
+        "id:arXiv:2612.10981",
+        "url:https://arxiv.org/abs/2612.10981"
+      ],
+      "title": "Auditing and Extending Constant-Memory Hybrid Reasoning Models: Theory, Intervention-Based Diagnostics, and Transactional Serving on EdgeRock-4B",
+      "reason": "Audits EdgeRock-4B constant-memory hybrid reasoning architecture with intervention probes and benchmark reanalysis while also reporting H100 serving throughput and speculative decode cost.",
+      "source_url": "https://arxiv.org/abs/2612.10981",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T17:32:43+00:00",
+      "last_checked_at": "2026-12-09T17:32:43+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.10513",
+      "identity_tokens": [
+        "id:arXiv:2612.10513",
+        "url:https://arxiv.org/abs/2612.10513"
+      ],
+      "title": "LoopSeer: Budgeted Forest Verification for Looped Mixture-of-Experts Language Models",
+      "reason": "LoopSeer delivers lossless, training-free speculative decoding for Looped MoE models using hardware-matched expert-loading budgets and global slot allocation across requests.",
+      "source_url": "https://arxiv.org/abs/2612.10513",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T17:32:43+00:00",
+      "last_checked_at": "2026-12-09T17:32:43+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "parent_run_key": "antigravity-20261210-0230-r01",
+  "chunk_index": 1,
+  "chunk_count": 4,
+  "source_record_count": 64
+}
