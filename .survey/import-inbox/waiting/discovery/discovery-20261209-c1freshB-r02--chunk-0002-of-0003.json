@@ -1,0 +1,314 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261209-c1freshB-r02::chunk-0002-of-0003",
+  "reference_main_sha": "36970e41a7575f2190f10d0bd9f4e807b9c77718",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICASSP48485.2024.10447812",
+      "identity_tokens": [
+        "DOI:10.1109/ICASSP48485.2024.10447812"
+      ],
+      "title": "Sensi-Bert: Towards Sensitivity Driven Fine-Tuning for Parameter-Efficient Language Model",
+      "reason": "要旨を確認した結果、本論文は感度駆動でパラメータ効率的にBERTをファインチューニングするSensi-BERTを提案する学習手法であるもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1109/ICASSP48485.2024.10447812",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 493
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICCC62609.2024.10942295",
+      "identity_tokens": [
+        "DOI:10.1109/ICCC62609.2024.10942295"
+      ],
+      "title": "Resource-Aware Heterogeneous Cluster Scheduling System for Deep Neural Network Training Tasks",
+      "reason": "要旨を確認した結果、本論文は異種アクセラレータクラスタでDNN学習タスクをCPU・メモリ等の補助資源まで考慮してスケジューリングするもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1109/ICCC62609.2024.10942295",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 494
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/ICCD65941.2025.00084",
+      "identity_tokens": [
+        "DOI:10.1109/ICCD65941.2025.00084"
+      ],
+      "title": "Flame: A Multiplier-Free LLM Accelerator with Dynamic Block Floating Point",
+      "reason": "要旨を確認した結果、本論文は動的ブロック浮動小数点を用いる乗算器フリーのLLMアクセラレータFlameをソフト・ハード協調設計し、層ごとの精度探索で推論の精度と速度を両立させるもので、LLM推論システムへ直接貢献するためacceptとした。",
+      "source_url": "https://doi.org/10.1109/ICCD65941.2025.00084",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 495
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICCIST67338.2025.11438696",
+      "identity_tokens": [
+        "DOI:10.1109/ICCIST67338.2025.11438696"
+      ],
+      "title": "Real-Time Data Integration in Training and FineTuning Large Language Models (LLMs)",
+      "reason": "要旨を確認した結果、本論文はLLMの学習とファインチューニングへリアルタイムデータ取り込みを統合する枠組みを提案する学習基盤であるもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1109/ICCIST67338.2025.11438696",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 496
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ICCVDM66874.2025.11290078",
+      "identity_tokens": [
+        "DOI:10.1109/ICCVDM66874.2025.11290078"
+      ],
+      "title": "Feature-Stationary Dataflow Enabled Diffusion Transformer Accelerator",
+      "reason": "要旨を確認した結果、本論文は拡散モデルの特徴キャッシュを支える特徴定常データフローの専用アクセラレータを設計するが、対象は拡散モデルでありLLM推論ではないもので、対象がLLM以外のモデルでありLLM推論システムへの貢献は限定的であるためborderlineとした。",
+      "source_url": "https://doi.org/10.1109/ICCVDM66874.2025.11290078",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 497
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICECE69114.2025.11272934",
+      "identity_tokens": [
+        "DOI:10.1109/ICECE69114.2025.11272934"
+      ],
+      "title": "Spot-Energy-Aware Check-pointing for Reliable and Cost-Efficient Cloud-Based LLM Fine-Tuning",
+      "reason": "要旨を確認した結果、本論文はスポットインスタンス上でのLLMファインチューニング向けにエネルギー認識型チェックポイントを提案する学習基盤であるもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1109/ICECE69114.2025.11272934",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 498
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ICIESTR60916.2024.10798342",
+      "identity_tokens": [
+        "DOI:10.1109/ICIESTR60916.2024.10798342"
+      ],
+      "title": "BISQ: A Bit-level Sparse Quantized Accelerator For Embedded Deep Neural Networks",
+      "reason": "要旨を確認した結果、本論文はビットレベル疎量子化とその組込みDNN向けアクセラレータBISQで推論負荷を下げるが、対象は汎用DNNでありLLMへの適用は示されないもので、対象がLLM以外のモデルでありLLM推論システムへの貢献は限定的であるためborderlineとした。",
+      "source_url": "https://doi.org/10.1109/ICIESTR60916.2024.10798342",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 499
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICPADS67057.2025.11323066",
+      "identity_tokens": [
+        "DOI:10.1109/ICPADS67057.2025.11323066"
+      ],
+      "title": "Efficiency Optimization Under Spatiotemporal Sharing Fairness for Deep Learning Workloads in Heterogeneous GPU Clusters",
+      "reason": "要旨を確認した結果、本論文は異種GPUクラスタで深層学習の学習ジョブに時空間共有の公平性を両立させるスケジューリングを提案するもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1109/ICPADS67057.2025.11323066",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 500
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2610.23086",
+      "identity_tokens": [
+        "arXiv:2610.23086"
+      ],
+      "title": "PairSight: Characterizing and Predicting Operator-Level Interference in GPU Sharing for DNN Inference",
+      "reason": "要旨を確認した結果、本論文はDNN推論サービングのGPU共有について、共配置演算子レベルの干渉を特徴づけ低速化を予測可能にし、推論基盤の共有運用へ直接貢献するPairSightを提案するもので、LLM推論システムへ直接貢献するためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2610.23086",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 14
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2310.04685",
+      "identity_tokens": [
+        "arXiv:2310.04685"
+      ],
+      "title": "Automatic and Efficient Customization of Neural Networks for ML Applications",
+      "reason": "要旨を確認した結果、本論文はML API利用アプリについて推論エラーがアプリ障害に結びつくかを77件の実アプリで調査しモデルをアプリ向けにカスタマイズするが、対象はAPI利用の適応であり推論実行系ではないもので、主目的は応用・品質改善であり推論システムへの貢献は薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2310.04685",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 16
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2405.00790",
+      "identity_tokens": [
+        "arXiv:2405.00790"
+      ],
+      "title": "SCAR: Scheduling Multi-Model AI Workloads on Heterogeneous Multi-Chiplet Module Accelerators",
+      "reason": "要旨を確認した結果、本論文はマルチチップレットモジュールアクセラレータ上でLLMを含む多モデルAIワークロードをスケジューリングするSCARを提案するが、ハードウェアアーキテクチャ側の検討が中心であるもので、推論との関連はあるが機構の具体性・直接性が薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2405.00790",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 17
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.06082",
+      "identity_tokens": [
+        "arXiv:2605.06082"
+      ],
+      "title": "PoTAcc: A Pipeline for End-to-End Acceleration of Power-of-Two Quantized DNNs",
+      "reason": "要旨を確認した結果、本論文は2の冪量子化DNNをビットシフト演算の専用処理要素で高速化するPoTAccパイプラインを提案するが、対象は画像分類等の汎用DNNであるもので、対象がLLM以外のモデルでありLLM推論システムへの貢献は限定的であるためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2605.06082",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 18
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:1909.11810",
+      "identity_tokens": [
+        "arXiv:1909.11810"
+      ],
+      "title": "Mixed Dimension Embeddings with Application to Memory-Efficient Recommendation Systems",
+      "reason": "要旨を確認した結果、本論文は推薦システム向けにクエリ頻度で次元を変える混合次元埋め込みでメモリを削減する推薦応用の研究であるもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/1909.11810",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 21
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2402.04466",
+      "identity_tokens": [
+        "arXiv:2402.04466"
+      ],
+      "title": "Towards Deterministic End-to-end Latency for Medical AI Systems in NVIDIA Holoscan",
+      "reason": "要旨を確認した結果、本論文はNVIDIA Holoscan上の医療AIで複数アプリ共存時のGPU競合による遅延非決定性を扱うが、対象は医療機器プラットフォームであり汎用LLMサービングへの貢献は薄いもので、主目的は応用・品質改善であり推論システムへの貢献は薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2402.04466",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 22
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.18906",
+      "identity_tokens": [
+        "arXiv:2511.18906"
+      ],
+      "title": "An Online Fragmentation-Aware GPU Scheduler for Multi-Tenant MIG-based Clouds",
+      "reason": "要旨を確認した結果、本論文はMIGベースのマルチテナントクラウドで断片化を意識したオンラインGPUスケジューラを提案するが、対象は汎用AIワークロードのGPU配分でありLLM推論固有の機構ではないもので、推論との関連はあるが機構の具体性・直接性が薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2511.18906",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 23
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.22938",
+      "identity_tokens": [
+        "arXiv:2606.22938"
+      ],
+      "title": "Provable Benefits of RLVR over SFT for Reasoning Models: Learning to Backtrack Efficiently",
+      "reason": "要旨を確認した結果、本論文は推論モデルの学習においてRLVRがSFTより裏付け可能な利点を持つことを経路探索モデルで理論的に分析する学習理論であるもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2606.22938",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 25
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.19622",
+      "identity_tokens": [
+        "arXiv:2503.19622"
+      ],
+      "title": "Exploring Hallucination of Large Multimodal Models in Video Understanding: Benchmark, Analysis and Mitigation",
+      "reason": "要旨を確認した結果、本論文はビデオ理解における大規模マルチモーダルモデルの幻覚を測るベンチマークHAVENを構築し緩和を論じる能力評価であるもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2503.19622",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 26
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.29262",
+      "identity_tokens": [
+        "arXiv:2605.29262"
+      ],
+      "title": "Harmonizing Real-Time Constraints and Long-Horizon Reasoning: An Asynchronous Agentic Framework for Dynamic Scheduling",
+      "reason": "要旨を確認した結果、本論文は動的フレキシブルジョブショップスケジューリングにLLM推論を組み込む非同期エージェント枠組みを提案する生産スケジューリング応用であるもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2605.29262",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 27
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2502.01015",
+      "identity_tokens": [
+        "arXiv:2502.01015"
+      ],
+      "title": "Task Vector Bases: A Unified and Scalable Framework for Compressed Task Arithmetic",
+      "reason": "要旨を確認した結果、本論文はタスクベクトルを少数の基底で圧縮するTask Vector Basesでモデル編集の保存・計算量を下げるが、推論実行ではなくモデルマージの運用手法であるもので、推論との関連はあるが機構の具体性・直接性が薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2502.01015",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 28
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2410.03040",
+      "identity_tokens": [
+        "arXiv:2410.03040"
+      ],
+      "title": "Geometry is All You Need: A Unified Taxonomy of Matrix and Tensor Factorization for Compression of Generative Language Models",
+      "reason": "要旨を確認した結果、本論文は生成言語モデルの圧縮のための行列・テンソル分解を統一分類するタクソノミー論文であり、新しい推論機構の提示はないもので、内容は分析・評価・計測にとどまり推論機構の提案はないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2410.03040",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 41
+    }
+  ],
+  "parent_run_key": "muse-20261209-c1freshB-r02",
+  "chunk_index": 2,
+  "chunk_count": 3,
+  "source_record_count": 60
+}

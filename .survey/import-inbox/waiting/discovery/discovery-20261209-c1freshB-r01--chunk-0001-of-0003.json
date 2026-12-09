@@ -1,0 +1,314 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261209-c1freshB-r01::chunk-0001-of-0003",
+  "reference_main_sha": "36970e41a7575f2190f10d0bd9f4e807b9c77718",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1145/3605573.3605585",
+      "identity_tokens": [
+        "DOI:10.1145/3605573.3605585"
+      ],
+      "title": "ITIF: Integrated Transformers Inference Framework for Multiple Tenants on GPU",
+      "reason": "要旨を確認した結果、本論文はGPU上のマルチテナントTransformer推論について、モデルごとに個別処理する既存枠組みのGPU利用率とスループットの低さに対し、複数テナントを統合管理する推論フレームワークITIFを提案するもので、LLM推論システムへ直接貢献するためacceptとした。",
+      "source_url": "https://doi.org/10.1145/3605573.3605585",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 404
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3677333.3678158",
+      "identity_tokens": [
+        "DOI:10.1145/3677333.3678158"
+      ],
+      "title": "A Distributed Particle Swarm Optimization Algorithm Based on Apache Spark for Asynchronous Parallel Training of Deep Neural Networks",
+      "reason": "要旨を確認した結果、本論文はApache Spark上で粒子群最適化を分散化し、深層ニューラルネットワークの非同期並列学習を高速化するもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1145/3677333.3678158",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 405
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3711896.3737008",
+      "identity_tokens": [
+        "DOI:10.1145/3711896.3737008"
+      ],
+      "title": "Reinvent the Operation not the Architecture: Quantum-inspired High-order Product for Compatible and Improved LLMs Training",
+      "reason": "要旨を確認した結果、本論文は量子着想の高階テンソル積で内積と行列積を置き換え、埋め込みや注意へ透過的に適用してLLM学習を改善する演算再設計を提案するが、検証の中心は学習時の表現力であり推論実行系への適用は示されていないもので、推論との関連はあるが機構の具体性・直接性が薄いためborderlineとした。",
+      "source_url": "https://doi.org/10.1145/3711896.3737008",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 406
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3731715.3733347",
+      "identity_tokens": [
+        "DOI:10.1145/3731715.3733347"
+      ],
+      "title": "From Skeleton to Flesh: Aggregated Relational Transformer Towards Controllable Video Captioning with Two-Step Decoding",
+      "reason": "要旨を確認した結果、本論文は骨格から詳細へ二段階デコードで制御可能なビデオキャプション生成を行う関係集約Transformerを提案するもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1145/3731715.3733347",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 407
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.18653/v1/2024.blackboxnlp-1.32",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2024.blackboxnlp-1.32"
+      ],
+      "title": "Accelerating Sparse Autoencoder Training via Layer-Wise Transfer Learning in Large Language Models",
+      "reason": "要旨を確認した結果、本論文はLLMの解釈可能性ツールであるスパースオートエンコーダの学習を、隣接層の事前学習済みSAEからの転移で高速化するもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.18653/v1/2024.blackboxnlp-1.32",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 408
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.23939/acps2025.01.034",
+      "identity_tokens": [
+        "DOI:10.23939/acps2025.01.034"
+      ],
+      "title": "Evaluating small quantized language models on apple silicon",
+      "reason": "要旨を確認した結果、本論文はApple Silicon上で4ビット量子化した小型言語モデル4種を推論時間・メモリ・トークンスループットでベンチマークし端末配置の実現可能性を評価するが、新しい推論機構の提案はないもので、内容は分析・評価・計測にとどまり推論機構の提案はないためborderlineとした。",
+      "source_url": "https://doi.org/10.23939/acps2025.01.034",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 409
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.48550/arXiv.2507.00418",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2507.00418"
+      ],
+      "title": "Serving LLMs in HPC Clusters: A Comparative Study of Qualcomm Cloud AI 100 Ultra and High-Performance GPUs",
+      "reason": "要旨を確認した結果、本論文はHPCクラスタでvLLMを用いQualcomm Cloud AI 100 UltraとA100 GPU構成をLLMサービングのエネルギー効率と性能で比較計測するが、内容はハードウェア比較のベンチマークにとどまるもので、内容は分析・評価・計測にとどまり推論機構の提案はないためborderlineとした。",
+      "source_url": "https://doi.org/10.48550/arXiv.2507.00418",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 411
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2004.14020",
+      "identity_tokens": [
+        "arXiv:2004.14020"
+      ],
+      "title": "Caramel: Accelerating Decentralized Distributed Deep Learning with Computation Scheduling",
+      "reason": "要旨を確認した結果、本論文は分散深層学習の脱中心型集約（AllReduce）について、通信と計算の依存をモデル認識型スケジューリングで最適化し学習を高速化するCaramelを提案するもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2004.14020",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 412
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2103.10043",
+      "identity_tokens": [
+        "arXiv:2103.10043"
+      ],
+      "title": "Enhancing Transformer for Video Understanding Using Gated Multi-Level Attention and Temporal Adversarial Training",
+      "reason": "要旨を確認した結果、本論文はゲート付き多段注意と時間的敵対的学習でビデオ理解用Transformerの精度を高めるもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2103.10043",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 413
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2211.09440",
+      "identity_tokens": [
+        "arXiv:2211.09440"
+      ],
+      "title": "Learning to Control Rapidly Changing Synaptic Connections: An Alternative Type of Memory in Sequence Processing Artificial Neural Networks",
+      "reason": "要旨を確認した結果、本論文は短期記憶をシナプス接続の高速変化として保持する系列処理ニューラルネットワークの代替的メモリ機構を理論的に論じるもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2211.09440",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 415
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2405.16241",
+      "identity_tokens": [
+        "arXiv:2405.16241"
+      ],
+      "title": "FastQuery: Communication-efficient Embedding Table Query for Private LLMs inference",
+      "reason": "要旨を確認した結果、本論文は準同型暗号によるプライベートLLM推論について、ワンホット性と量子化耐性を利用して埋め込みテーブル参照の計算・通信オーバーヘッドを削減するFastQueryを提案するもので、LLM推論システムへ直接貢献するためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2405.16241",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 416
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2407.02242",
+      "identity_tokens": [
+        "arXiv:2407.02242"
+      ],
+      "title": "Towards optimal hierarchical training of neural networks",
+      "reason": "要旨を確認した結果、本論文は停留点に達するたびにアーキテクチャを適応的に拡張する階層的なニューラルネットワーク学習アルゴリズムの収束率を理論的に示すもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2407.02242",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 417
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2410.09734",
+      "identity_tokens": [
+        "arXiv:2410.09734"
+      ],
+      "title": "Gradient-Free Training of Quantized Neural Networks",
+      "reason": "要旨を確認した結果、本論文は量子化ニューラルネットワークの勾配なし学習がNP困難であることを示し、勾配を排除した学習パラダイムを提案するもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2410.09734",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 418
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2411.00863",
+      "identity_tokens": [
+        "arXiv:2411.00863"
+      ],
+      "title": "Next-Token Prediction Task Assumes Optimal Data Ordering for LLM Training in Proof Generation",
+      "reason": "要旨を確認した結果、本論文は証明生成用LLM学習において次トークン予測が証明データの最適な順序付けを前提とする問題を論じるもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2411.00863",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 419
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2502.13953",
+      "identity_tokens": [
+        "arXiv:2502.13953"
+      ],
+      "title": "Benchmarking Graph Construction by Large Language Models for Coherence-Driven Inference",
+      "reason": "要旨を確認した結果、本論文は一貫性駆動推論のためのグラフをLLMが再構成できるかをベンチマークし、推論最適化モデルでの再構成精度を測る能力評価を行うもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2502.13953",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 421
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.14868",
+      "identity_tokens": [
+        "arXiv:2503.14868"
+      ],
+      "title": "Efficient Personalization of Quantized Diffusion Model without Backpropagation",
+      "reason": "要旨を確認した結果、本論文は逆伝播なしで量子化拡散モデルを個人化ファインチューニングするメモリ効率的手法を提案するもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2503.14868",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 422
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.10222",
+      "identity_tokens": [
+        "arXiv:2505.10222"
+      ],
+      "title": "ComplexFormer: Disruptively Advancing Transformer Inference Ability via Head-Specific Complex Vector Attention",
+      "reason": "要旨を確認した結果、本論文はヘッドごとに複素平面で意味と位置の差を統合する複素多頭注意ComplexFormerでTransformerの推論（推論能力）を高めるとするが、対象はモデル表現力であり推論実行の機構ではないもので、推論との関連はあるが機構の具体性・直接性が薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2505.10222",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 423
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2506.10463",
+      "identity_tokens": [
+        "arXiv:2506.10463"
+      ],
+      "title": "Starting Positions Matter: A Study on Better Weight Initialization for Neural Network Quantization",
+      "reason": "要旨を確認した結果、本論文は推論高速化のためのDNN量子化について、量子化を前提とした学習の初期重みの選び方を研究するが、焦点は学習初期条件であり量子化推論機構そのものではないもので、学習側の手順が中心であり推論実行系への直接の貢献は薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2506.10463",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 424
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2507.10613",
+      "identity_tokens": [
+        "arXiv:2507.10613"
+      ],
+      "title": "Sub-Scaling Laws: On the Role of Data Density and Training Strategies in LLMs",
+      "reason": "要旨を確認した結果、本論文は400超のモデル実験からデータ密度と資源配分の非最適性がLLMのサブスケーリングを招くと分析するスケーリング則の研究であるもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2507.10613",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 425
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2507.23633",
+      "identity_tokens": [
+        "arXiv:2507.23633"
+      ],
+      "title": "MemoCue: Empowering LLM-Based Agents for Human Memory Recall via Strategy-Guided Querying",
+      "reason": "要旨を確認した結果、本論文は人の記憶想起を支援するエージェントについて、戦略誘導クエリで本人の関連記憶を活性化するMemoCueを提案するHCI手法であるもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2507.23633",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 426
+    }
+  ],
+  "parent_run_key": "muse-20261209-c1freshB-r01",
+  "chunk_index": 1,
+  "chunk_count": 3,
+  "source_record_count": 60
+}

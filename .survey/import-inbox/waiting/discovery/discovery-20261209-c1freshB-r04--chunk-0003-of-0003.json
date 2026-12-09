@@ -1,0 +1,314 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261209-c1freshB-r04::chunk-0003-of-0003",
+  "reference_main_sha": "36970e41a7575f2190f10d0bd9f4e807b9c77718",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.05927",
+      "identity_tokens": [
+        "arXiv:2611.05927"
+      ],
+      "title": "Modality-Aware Expert Pruning for MoE-Based Multimodal Large Language Models",
+      "reason": "要旨を確認した結果、本論文はMoE型マルチモーダルLLMの専門家枝刈りをモダリティ認識型に行いメモリを削減するが、手法の本体はモデルの圧縮であり推論時の専門家実行機構は示されないもので、推論との関連はあるが機構の具体性・直接性が薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2611.05927",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 252
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.07558",
+      "identity_tokens": [
+        "arXiv:2611.07558"
+      ],
+      "title": "SKIM: Pruning Large Language Model Agents via Selective Knowledge Informed Masking",
+      "reason": "要旨を確認した結果、本論文は構造化生成下のLLMエージェントに選択的知識マスキングSKIMで枝刈りと蒸留を行うが、圧縮手法が本体でありサービング機構への貢献は限定的であるもので、推論との関連はあるが機構の具体性・直接性が薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2611.07558",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 253
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.09522",
+      "identity_tokens": [
+        "arXiv:2611.09522"
+      ],
+      "title": "Atik: A Shared-Mesh Transformer Accelerator for RISC-V",
+      "reason": "要旨を確認した結果、本論文はRISC-V向け共有メッシュTransformerアクセラレータAtikで、オンラインソフトマックスを備えた単一の固定小数点MACメッシュが行列積と密注意を実行しTransformer推論を高速化するもので、LLM推論システムへ直接貢献するためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2611.09522",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 254
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.11817",
+      "identity_tokens": [
+        "arXiv:2611.11817"
+      ],
+      "title": "VeilTune: Secure Fine-Tuning of Private LoRA Adapters on Public Pretrained Language Models",
+      "reason": "要旨を確認した結果、本論文は公開事前学習モデル上の私的LoRAアダプタを安全にファインチューニングするVeilTuneを提案する学習プロトコルであるもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2611.11817",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 255
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.16502",
+      "identity_tokens": [
+        "arXiv:2611.16502"
+      ],
+      "title": "SignRot: LLM Quantization with Massive Outlier-Aware Sign-Adjusted Rotation",
+      "reason": "要旨を確認した結果、本論文はLLM量子化について、巨大外れ値による分布断片化に対し符号調整回転SignRotで外れ値を抑え低ビット推論の精度を保つ推論向け量子化手法を提案するもので、LLM推論システムへ直接貢献するためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2611.16502",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 256
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.19349",
+      "identity_tokens": [
+        "arXiv:2611.19349"
+      ],
+      "title": "SMELL: Sparsity-aware Memory Efficient Federated Fine-tuning for Long-context LLMs",
+      "reason": "要旨を確認した結果、本論文は長文脈LLMのフェデレーテッドファインチューニングを疎性認識でメモリ効率化するSMELLを提案する学習研究であるもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2611.19349",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 257
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.26841",
+      "identity_tokens": [
+        "arXiv:2611.26841"
+      ],
+      "title": "Weight-Space Programming Writes In-Context Learning and Matches Fine-Tuning in Language Models",
+      "reason": "要旨を確認した結果、本論文は重み空間プログラミングで文脈内学習を重みへ書き込む現象を調査する能力研究であるもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2611.26841",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 258
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.30352",
+      "identity_tokens": [
+        "arXiv:2611.30352"
+      ],
+      "title": "AutoClip-DPZO: Practical Private Clipping Selection for Differentially Private Zeroth-Order LLM Fine-Tuning",
+      "reason": "要旨を確認した結果、本論文は差分プライベート零次LLMファインチューニングのクリッピング閾値選択を実用的にするAutoClip-DPZOを提案する学習研究であるもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2611.30352",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 259
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.39813",
+      "identity_tokens": [
+        "arXiv:2611.39813"
+      ],
+      "title": "PaSM: Parsimonious Certified Routing for Trustworthy Serving of Merged Language Models",
+      "reason": "要旨を確認した結果、本論文はマージ済み言語モデルの信頼できるサービングに節約的認証ルーティングPaSMを提案するが、対象はクエリごとのモデル選択層であり推論実行系への貢献は間接的であるもので、推論との関連はあるが機構の具体性・直接性が薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2611.39813",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 260
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/IPPR66507.2025.11198402",
+      "identity_tokens": [
+        "DOI:10.1109/IPPR66507.2025.11198402"
+      ],
+      "title": "GEFTNN-BA: A Gauge-Equivariant Fourier Transformer Neural Network with Bayesian Attention for Trustworthy Temporal Dynamics",
+      "reason": "要旨を確認した結果、本論文はゲージ同変フーリエTransformerとベイズ注意で時間動態の予測を行う信頼性指向の予測モデルの研究であるもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1109/IPPR66507.2025.11198402",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 261
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3679240.3734609",
+      "identity_tokens": [
+        "DOI:10.1145/3679240.3734609"
+      ],
+      "title": "Energy-efficient LLM Training in GPU datacenters with Immersion Cooling Systems",
+      "reason": "要旨を確認した結果、本論文はGPUデータセンタの液浸冷却がLLM学習ジョブの性能へ与える影響を調べるデータセンタ運用の研究であるもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1145/3679240.3734609",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 262
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.63317/4xsrdrntpk55",
+      "identity_tokens": [
+        "DOI:10.63317/4xsrdrntpk55"
+      ],
+      "title": "Code Defect Detection Using Pre-trained Language Models with Encoder-Decoder via Line-Level Defect Localization",
+      "reason": "要旨を確認した結果、本論文は行レベル欠陥局在化を統合した事前学習言語モデルでコード欠陥検出を行う応用研究であるもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.63317/4xsrdrntpk55",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 263
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2311.06622",
+      "identity_tokens": [
+        "arXiv:2311.06622"
+      ],
+      "title": "TrainerAgent: Customizable and Efficient Model Training through LLM-Powered Multi-Agent System",
+      "reason": "要旨を確認した結果、本論文はLLM駆動マルチエージェントでモデル学習をカスタマイズ可能に自動化するTrainerAgentを提案する学習支援システムであるもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2311.06622",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 264
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2405.00632",
+      "identity_tokens": [
+        "arXiv:2405.00632"
+      ],
+      "title": "When Quantization Affects Confidence of Large Language Models?",
+      "reason": "要旨を確認した結果、本論文はGPTQ 4ビット量子化がLLMの自信と較正へ与える影響を調査するが、内容は量子化の副作用の分析であり推論機構の提案はないもので、内容は分析・評価・計測にとどまり推論機構の提案はないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2405.00632",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 265
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.02597",
+      "identity_tokens": [
+        "arXiv:2503.02597"
+      ],
+      "title": "Seeing is Understanding: Unlocking Causal Attention into Modality-Mutual Attention for Multimodal LLMs",
+      "reason": "要旨を確認した結果、本論文は因果注意をモダリティ相互注意へ拡張してマルチモーダルLLMの視覚言語不整合に対処するモデルアーキテクチャ研究であるもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2503.02597",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 266
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2506.04695",
+      "identity_tokens": [
+        "arXiv:2506.04695"
+      ],
+      "title": "Reshaping Reasoning in LLMs: A Theoretical Analysis of RL Training Dynamics through Pattern Selection",
+      "reason": "要旨を確認した結果、本論文はLLMのRL学習ダイナミクスを推論パターン選択の観点で理論分析する学習理論であるもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2506.04695",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 267
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.26457",
+      "identity_tokens": [
+        "arXiv:2510.26457"
+      ],
+      "title": "SecureReviewer: Enhancing Large Language Models for Secure Code Review through Secure-Aware Fine-Tuning",
+      "reason": "要旨を確認した結果、本論文はセキュアコードレビュー向けにLLMをセキュリティ認識型ファインチューニングするSecureReviewerを提案する応用研究であるもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2510.26457",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 268
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ICBC59979.2024.10634448",
+      "identity_tokens": [
+        "DOI:10.1109/ICBC59979.2024.10634448"
+      ],
+      "title": "Trusted LLM Inference on the Edge with Smart Contracts",
+      "reason": "要旨を確認した結果、本論文はスマートコントラクトとCosmos SDKでエッジ上の分散LLM推論を信頼可能にする枠組みを提案するが、対象はブロックチェーン連携の検証層であり推論性能の機構は薄いもので、推論との関連はあるが機構の具体性・直接性が薄いためborderlineとした。",
+      "source_url": "https://doi.org/10.1109/ICBC59979.2024.10634448",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 271
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1145/3701034",
+      "identity_tokens": [
+        "DOI:10.1145/3701034"
+      ],
+      "title": "A Cascaded ReRAM-based Crossbar Architecture for Transformer Neural Network Acceleration",
+      "reason": "要旨を確認した結果、本論文はTransformerの行列積をReRAMクロスバーで実行するカスケード型処理インメモリアーキテクチャで、中間結果の書き戻し課題に対処しTransformer推論を高速化するもので、LLM推論システムへ直接貢献するためacceptとした。",
+      "source_url": "https://doi.org/10.1145/3701034",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 273
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2303.11251",
+      "identity_tokens": [
+        "arXiv:2303.11251"
+      ],
+      "title": "Towards End-to-End Generative Modeling of Long Videos with Memory-Efficient Bidirectional Transformers",
+      "reason": "要旨を確認した結果、本論文はメモリ効率の良い双方向Transformerで長編ビデオ生成を高速推論可能にするMeBTを提案するが、対象はビデオ生成モデルでありLLM推論への貢献は限定的であるもので、対象がLLM以外のモデルでありLLM推論システムへの貢献は限定的であるためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2303.11251",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:02:37+09:00",
+      "last_checked_at": "2026-12-09T13:02:37+09:00",
+      "linked_from": [],
+      "worklist_rank": 275
+    }
+  ],
+  "parent_run_key": "muse-20261209-c1freshB-r04",
+  "chunk_index": 3,
+  "chunk_count": 3,
+  "source_record_count": 60
+}

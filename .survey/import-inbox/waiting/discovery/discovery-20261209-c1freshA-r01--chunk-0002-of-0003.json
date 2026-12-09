@@ -1,0 +1,314 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261209-c1freshA-r01::chunk-0002-of-0003",
+  "reference_main_sha": "36970e41a7575f2190f10d0bd9f4e807b9c77718",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2405.14377",
+      "identity_tokens": [
+        "arXiv:2405.14377"
+      ],
+      "title": "CoMERA: Computing- and Memory-Efficient Training via Rank-Adaptive Tensor Optimization",
+      "reason": "要旨を確認した結果、本論文は「Training large AI models such as LLMs and DLRMs costs massive GPUs and computing time」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2405.14377",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:03:00+09:00",
+      "last_checked_at": "2026-12-09T13:03:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 96
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.63530/ijcsitr_2025_06_04_001",
+      "identity_tokens": [
+        "DOI:10.63530/ijcsitr_2025_06_04_001"
+      ],
+      "title": "Cost-Efficient and Scalable GPU Scheduling Strategies in Multi-Tenant Cloud Environments for AI Workloads",
+      "reason": "要旨を確認した結果、本論文は「A recent dramatic growth in the number of artificial intelligence (AI) workloads has led to a growth in contention and inefficiencies in the utilization of GPU resources in cloud computing environments that have subseque」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚モデル・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+      "source_url": "https://doi.org/10.63530/ijcsitr_2025_06_04_001",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:03:00+09:00",
+      "last_checked_at": "2026-12-09T13:03:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 97
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2309.00558",
+      "identity_tokens": [
+        "arXiv:2309.00558"
+      ],
+      "title": "FaST-GShare: Enabling Efficient Spatio-Temporal GPU Sharing in Serverless Computing for Deep Learning Inference",
+      "reason": "要旨を確認した結果、本論文は「Serverless computing (FaaS) has been extensively utilized for deep learning (DL) inference due to the ease of deployment and pay-per-use benefits」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚モデル・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2309.00558",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:03:00+09:00",
+      "last_checked_at": "2026-12-09T13:03:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 124
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/ISCC70364.2026.11740050",
+      "identity_tokens": [
+        "DOI:10.1109/ISCC70364.2026.11740050"
+      ],
+      "title": "TQA-PIM: Long-Context LLMs Acceleration with Adaptive-Threshold Selection and Partial Quantization on PIM",
+      "reason": "要旨を確認した結果、本論文は長文脈LLMの注意がメモリ律速になる問題に対し、PIM上で重要度に応じて注意ブロックを選ぶTABSと重要ブロックの精度を保つ部分量子化S1E5を組み合わせたTQA-PIMを提案し、96Kトークンで高速化と省電力を示しており、長文脈推論アクセラレーションへ直接貢献するためacceptとした。",
+      "source_url": "https://doi.org/10.1109/ISCC70364.2026.11740050",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:03:00+09:00",
+      "last_checked_at": "2026-12-09T13:03:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 134
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ISQED69900.2026.11534720",
+      "identity_tokens": [
+        "DOI:10.1109/ISQED69900.2026.11534720"
+      ],
+      "title": "Carbon Emission-Based Sustainability Model For Photonic Neural Network Accelerators",
+      "reason": "要旨を確認した結果、本論文は「As the energy consumed in manufacturing and operating information and computing technologies (ICT) accounts for an increasing percentage of worldwide carbon emissions, there is a growing urgency to address the carbon foo」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+      "source_url": "https://doi.org/10.1109/ISQED69900.2026.11534720",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:03:00+09:00",
+      "last_checked_at": "2026-12-09T13:03:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 135
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/JETCAS.2026.3678971",
+      "identity_tokens": [
+        "DOI:10.1109/JETCAS.2026.3678971"
+      ],
+      "title": "HyIMC: A 16 TOPS/W Hybrid Analog-Digital In-Memory Computing SoC With Model Compression and Recurrent Optimization for Deep Learning-Based Speech Enhancement",
+      "reason": "要旨を確認した結果、本論文は「In-memory computing (IMC) presents a promising avenue for deep learning-based speech enhancement (DL-SE)」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+      "source_url": "https://doi.org/10.1109/JETCAS.2026.3678971",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:03:00+09:00",
+      "last_checked_at": "2026-12-09T13:03:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 136
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/JLT.2026.3665271",
+      "identity_tokens": [
+        "DOI:10.1109/JLT.2026.3665271"
+      ],
+      "title": "Photonic Neuromorphic Accelerator Based on Multiplication-Free Convolutional Spiking Neural Network",
+      "reason": "要旨を確認した結果、本論文は「Spiking neural networks (SNNs), widely recognized as the third generation of neural networks, transmit information via binary spikes」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+      "source_url": "https://doi.org/10.1109/JLT.2026.3665271",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:03:00+09:00",
+      "last_checked_at": "2026-12-09T13:03:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 137
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/NorCAS71164.2026.11790549",
+      "identity_tokens": [
+        "DOI:10.1109/NorCAS71164.2026.11790549"
+      ],
+      "title": "ADSENNA: Automated Design Space Exploration for Neural Network Accelerators",
+      "reason": "要旨を確認した結果、本論文は「Hardware design for neural network accelerators is time-consuming, while the rapid emergence of new network architectures further stresses the gap to the much longer cycle times in IC development」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚モデル・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+      "source_url": "https://doi.org/10.1109/NorCAS71164.2026.11790549",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:03:00+09:00",
+      "last_checked_at": "2026-12-09T13:03:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 138
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/SERA69989.2026.11618645",
+      "identity_tokens": [
+        "DOI:10.1109/SERA69989.2026.11618645"
+      ],
+      "title": "Temporal Poisoning: a Non-Adversarial, Timing-Induced Instability in Long-Term Memory of LLM Agents",
+      "reason": "要旨を確認した結果、本論文は「Large language model (LLM) agents rely on longterm memory to support sustained conversation and reasoning across multiple sessions」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚モデル・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+      "source_url": "https://doi.org/10.1109/SERA69989.2026.11618645",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:03:00+09:00",
+      "last_checked_at": "2026-12-09T13:03:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 139
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/TC.2026.3701730",
+      "identity_tokens": [
+        "DOI:10.1109/TC.2026.3701730"
+      ],
+      "title": "SpinTran: A Spintronic Transformer Accelerator Using Full-Precision Computing in Memory With Approximate Softmax Functions",
+      "reason": "要旨を確認した結果、本論文は「Transformer models have made remarkable contributions to various artificial intelligence (AI) applications」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚モデル・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+      "source_url": "https://doi.org/10.1109/TC.2026.3701730",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:03:00+09:00",
+      "last_checked_at": "2026-12-09T13:03:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 140
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/TCSI.2026.3738032",
+      "identity_tokens": [
+        "DOI:10.1109/TCSI.2026.3738032"
+      ],
+      "title": "A Refresh-Free eDRAM-CIM Accelerator With UniPD Design-Space Exploration for Unified Prefill-Decoding LLM Inference",
+      "reason": "要旨を確認した結果、本論文はエッジLLM推論で計算律速のプリフィルとメモリ律速のデコードを単一加速器で両立させるため、リフレッシュ不要eDRAM-CIMとプリフィル・デコード両対応の設計空間探索UniPDを提案しA6W4量子化経路まで実装しており、プリフィル・デコード統合推論ハードウェアへ直接貢献するためacceptとした。",
+      "source_url": "https://doi.org/10.1109/TCSI.2026.3738032",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:03:00+09:00",
+      "last_checked_at": "2026-12-09T13:03:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 141
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/TDSC.2026.3698487",
+      "identity_tokens": [
+        "DOI:10.1109/TDSC.2026.3698487"
+      ],
+      "title": "PriRAG: Privacy-Preserving Inference for Retrieval-Augmented Large Language Models",
+      "reason": "要旨を確認した結果、本論文は「Retrieval-Augmented Generation (RAG) services enhances LLMs by dynamically retrieving relevant information from external knowledge sources, addressing their limitations in handling up-to-date or domain-specific knowledge」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚モデル・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+      "source_url": "https://doi.org/10.1109/TDSC.2026.3698487",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:03:00+09:00",
+      "last_checked_at": "2026-12-09T13:03:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 142
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/TON.2026.3695944",
+      "identity_tokens": [
+        "DOI:10.1109/TON.2026.3695944"
+      ],
+      "title": "Toward Communication-Efficient and Data-Free Collaborative Fine-Tuning Between Small and Large Language Models",
+      "reason": "要旨を確認した結果、本論文は「While large language models (LLMs) exhibit impressive general capabilities, their performance on domainspecific tasks often requires fine-tuning with private data that cannot be shared due to privacy constraints」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+      "source_url": "https://doi.org/10.1109/TON.2026.3695944",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:03:00+09:00",
+      "last_checked_at": "2026-12-09T13:03:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 143
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/UBMK71847.2026.11745287",
+      "identity_tokens": [
+        "DOI:10.1109/UBMK71847.2026.11745287"
+      ],
+      "title": "HaRP-ViT: Hadamard Rotation for Low-Bit Vision Transformer Post-Training Quantization",
+      "reason": "要旨を確認した結果、本論文は「Vision Transformers (ViTs) demonstrate state-of-the-art performance on computer vision tasks such as image classification, object detection and semantic segmentation」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚モデル・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+      "source_url": "https://doi.org/10.1109/UBMK71847.2026.11745287",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:03:00+09:00",
+      "last_checked_at": "2026-12-09T13:03:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 144
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ijcnn69854.2026.11729296",
+      "identity_tokens": [
+        "DOI:10.1109/ijcnn69854.2026.11729296"
+      ],
+      "title": "HAC: Hierarchical Attention Consensus for Visual Token Pruning in Large Vision-Language Models",
+      "reason": "要旨を確認した結果、本論文は「Visual token pruning has emerged as an effective strategy for reducing the computational cost of large vision-language model (LVLM) inference by decreasing the number of tokens processed in deep layers」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚モデル・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+      "source_url": "https://doi.org/10.1109/ijcnn69854.2026.11729296",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:03:00+09:00",
+      "last_checked_at": "2026-12-09T13:03:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 145
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1117/12.3134522",
+      "identity_tokens": [
+        "DOI:10.1117/12.3134522"
+      ],
+      "title": "Design and implementation of a mobile English immersion training system based on a lightweight deep learning architecture",
+      "reason": "要旨を確認した結果、本論文は「Advanced model compression and distributed inference have become essential for deploying deep learning-driven language learning applications on mobile platforms with constrained resources」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+      "source_url": "https://doi.org/10.1117/12.3134522",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:03:00+09:00",
+      "last_checked_at": "2026-12-09T13:03:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 146
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3662000",
+      "identity_tokens": [
+        "DOI:10.1145/3662000"
+      ],
+      "title": "End-to-end codesign of Hessian-aware quantized neural networks for FPGAs",
+      "reason": "要旨を確認した結果、本論文は「We develop an end-to-end workflow for the training and implementation of co-designed neural networks (NNs) for efficient field-programmable gate array (FPGA) hardware」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+      "source_url": "https://doi.org/10.1145/3662000",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:03:00+09:00",
+      "last_checked_at": "2026-12-09T13:03:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 147
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3746467.3801522",
+      "identity_tokens": [
+        "DOI:10.1145/3746467.3801522"
+      ],
+      "title": "GPU Starvation from the Control Plane: A Systems Study of Reinforcement Learning in Deep Learning Pipelines",
+      "reason": "要旨を確認した結果、本論文は「Reinforcement learning (RL) is increasingly deployed in the control plane of deep learning systems to automate decisions such as batch sizing, worker allocation, and resource scheduling」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚モデル・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+      "source_url": "https://doi.org/10.1145/3746467.3801522",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:03:00+09:00",
+      "last_checked_at": "2026-12-09T13:03:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 148
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1145/3770743.3804335",
+      "identity_tokens": [
+        "DOI:10.1145/3770743.3804335"
+      ],
+      "title": "CAPA: Convertibility-Aware Mixed-Precision Accelerator for Asymmetric GEMM in Weight-Only Quantized LLMs",
+      "reason": "要旨を確認した結果、本論文は重みのみ量子化LLMのFP-INT非対称GEMMについて、活性化をINTへ変換するHDBFP形式と低精度重みの並列性を高めるデータ分解で蓄積オーバーヘッドを抑える加速器CAPAを提案しており、量子化LLM推論ハードウェアへ直接貢献するためacceptとした。",
+      "source_url": "https://doi.org/10.1145/3770743.3804335",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:03:00+09:00",
+      "last_checked_at": "2026-12-09T13:03:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 149
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3789240.3828746",
+      "identity_tokens": [
+        "DOI:10.1145/3789240.3828746"
+      ],
+      "title": "TrainSketch: Collision-Protected Switch Telemetry for Distributed LLM Training Flows",
+      "reason": "要旨を確認した結果、本論文は「Distributed LLM training requires switch telemetry that can identify training-relevant flows and recover their per-flow period, burst statistics, and packet length, but conventional sketches allow hashcolliding non-targe」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+      "source_url": "https://doi.org/10.1145/3789240.3828746",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:03:00+09:00",
+      "last_checked_at": "2026-12-09T13:03:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 151
+    }
+  ],
+  "parent_run_key": "muse-20261209-c1freshA-r01",
+  "chunk_index": 2,
+  "chunk_count": 3,
+  "source_record_count": 60
+}
