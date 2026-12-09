@@ -1,17 +1,37 @@
 {
-  "generated_at": "2026-12-03T22:24:58.871275+00:00",
+  "generated_at": "2026-12-09T00:51:45.787136+00:00",
   "schema_version": 1,
   "queue_kind": "under_16kb_semantic_reaudit",
   "queue_version": "2026-10-07-v1",
   "threshold_bytes_exclusive": 16000,
   "minimum_japanese_ratio": 0.8,
-  "count": 8,
+  "count": 9,
   "worker_counts": {
     "scheduled-chat-00": 3,
     "scheduled-chat-30": 3,
-    "scheduled-chat-45": 2
+    "scheduled-chat-45": 3
   },
   "entries": [
+    {
+      "path": "papers/inference/08-edge-on-device-llm-systems/2025-2511.19986-on-demand-multi-task-sparsity-for-efficient-large-model-deployment-on-ed.md",
+      "canonical_id": "arXiv:2511.19986",
+      "title": "On-Demand Multi-Task Sparsity for Efficient Large-Model Deployment on Edge Devices",
+      "file_bytes": 15833,
+      "source_sha256": "b1ba83856f8ee44efb5b5d8672a2fd20fc5f65afe17ef40b4072d8dbf6190092",
+      "source_git_blob_sha": "0c4492c30045b84b30357b2c055dc9b84b10d1b5",
+      "assigned_worker": "scheduled-chat-45",
+      "semantic_status": "pending",
+      "mechanical_status": "PASS",
+      "japanese_ratio": 0.99477,
+      "quality_metrics": {
+        "body_chars": 2984,
+        "method_chars": 1078,
+        "evaluation_chars": 646,
+        "limitation_chars": 157
+      },
+      "mechanical_failures": [],
+      "warnings": []
+    },
     {
       "path": "papers/inference/04-conditional-computation/2026-2601.20168-efficient-token-pruning-for-llada-v.md",
       "canonical_id": "arXiv:2601.20168",
