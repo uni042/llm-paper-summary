@@ -1,0 +1,223 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-1f6ecbe33912e611-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-1f6ecbe33912",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2612.11982",
+    "arXiv:2612.12029",
+    "arXiv:2612.12468",
+    "arXiv:2612.12722",
+    "arXiv:2612.12957",
+    "arXiv:2612.12960",
+    "arXiv:2612.13120",
+    "arXiv:2612.13541",
+    "arXiv:2612.13607"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 9,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": false,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "ec23da4c4a100ba4cfd6e8ef8ba1d20749febae5",
+  "raw_search_result_count": 9,
+  "retrieval_duplicate_filtered_count": 8,
+  "represented_paper_match_filtered_count": 1,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 1,
+  "provider_progress": {
+    "requested_count": 9,
+    "status_counts": {
+      "allowed": 1,
+      "filtered_by_snapshot": 8,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-09T22:22:27.653184+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2612.11982",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.12029",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:85771bba512913b2b0fd35e67de7e234e4a165fe"
+    },
+    {
+      "requested_id": "arXiv:2612.12468",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:5e36a2c9bb9d0ff9259f4b26de402924c715333f"
+    },
+    {
+      "requested_id": "arXiv:2612.12722",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:71c4eb2b134e7dc6a28a578ceaa22451dcd447c0"
+    },
+    {
+      "requested_id": "arXiv:2612.12957",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:04d79fc3ca868d5d63651377d0af71bd56743a44"
+    },
+    {
+      "requested_id": "arXiv:2612.12960",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:aa7400cee1f558eaaf4fe9334b348839f539c711"
+    },
+    {
+      "requested_id": "arXiv:2612.13120",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:f4b04a090e7ddba71f78de9d2002b076f806c5bf"
+    },
+    {
+      "requested_id": "arXiv:2612.13541",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:2fd10a1a7d03bed23e3a95dee65cec4aec9fb980"
+    },
+    {
+      "requested_id": "arXiv:2612.13607",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "represented_paper_match",
+      "matched_paper_key": "paper:title:f450e740cb7b6bec67ba80f5b84672449e9b8235311b8ded17c7fbea02de59e4",
+      "match_type": "exact_title_hash"
+    }
+  ],
+  "results": [
+    {
+      "title": "FlashMEM: Bridging Agent Memory and Efficient LLM Inference",
+      "source_url": "https://arxiv.org/abs/2612.11982",
+      "year": 2026,
+      "published": "2026-12-07",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "LLM agents increasingly face long-horizon tasks requiring sustained reasoning over extended interaction histories. What agents need to remember depends on what they will be asked, yet memory must be constructed well in advance. To accommodate diverse future queries, existing systems tend to preserve increasingly rich memories, driving up both construction and inference costs. However, preserving access to historical information does not require retaining all of it in constructed memory. Building on this insight, we introduce FlashMem, a framework that co-designs agent memory and LLM serving. Its memory organization provides readily usable context while guiding on-demand access to original evidence. At the serving level, we observe that memory workloads repeatedly process the same text segments under varying prompt compositions, exposing substantial opportunities for computation reuse beyond shared prefixes. The serving engine exploits this property through efficient KV reuse, accelerating both the proposed and existing memory pipelines. Across LoCoMo, LME-S, and HaluMem, FlashMem achieves performance improvements of 10.9%, 33.1%, and 62.3%, respectively, while reducing inference costs by 93.4%, 91.1%, and 83.2%. Compared with state-of-the-art PIC methods, FlashMem reduces time to first token (TTFT) by 30.2%, while requiring 84.6% less persistent KV storage than RAG with PIC. Our full code and results will be released at https://github.com/kvcache-ai/FlashMEM.",
+      "identifiers": [
+        "SemanticScholar:8a29e32689764de184aa5ff5175852c2e5ed26fe"
+      ],
+      "semantic_scholar_id": "8a29e32689764de184aa5ff5175852c2e5ed26fe",
+      "canonical_id": "arXiv:2612.11982",
+      "arxiv_id": "2612.11982",
+      "authors": [
+        "Huan-Ming Shen",
+        "Meng-Yao Xu",
+        "Jia-Hao Wang",
+        "Yi-Fan Zhang",
+        "Hong-Tao Chen",
+        "Chen Lin",
+        "Pei-Lin Li",
+        "Zi-Wei Yuan",
+        "Yong-Wei Wu",
+        "Ming-Xing Zhang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2612.11982",
+      "identity_tokens": [
+        "id:SemanticScholar:8a29e32689764de184aa5ff5175852c2e5ed26fe",
+        "id:arXiv:2612.11982",
+        "title:flashmem bridging agent memory and efficient llm inference",
+        "url:https://arxiv.org/abs/2612.11982"
+      ],
+      "record": {
+        "title": "FlashMEM: Bridging Agent Memory and Efficient LLM Inference",
+        "source_url": "https://arxiv.org/abs/2612.11982",
+        "year": 2026,
+        "published": "2026-12-07",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "LLM agents increasingly face long-horizon tasks requiring sustained reasoning over extended interaction histories. What agents need to remember depends on what they will be asked, yet memory must be constructed well in advance. To accommodate diverse future queries, existing systems tend to preserve increasingly rich memories, driving up both construction and inference costs. However, preserving access to historical information does not require retaining all of it in constructed memory. Building on this insight, we introduce FlashMem, a framework that co-designs agent memory and LLM serving. Its memory organization provides readily usable context while guiding on-demand access to original evidence. At the serving level, we observe that memory workloads repeatedly process the same text segments under varying prompt compositions, exposing substantial opportunities for computation reuse beyond shared prefixes. The serving engine exploits this property through efficient KV reuse, accelerating both the proposed and existing memory pipelines. Across LoCoMo, LME-S, and HaluMem, FlashMem achieves performance improvements of 10.9%, 33.1%, and 62.3%, respectively, while reducing inference costs by 93.4%, 91.1%, and 83.2%. Compared with state-of-the-art PIC methods, FlashMem reduces time to first token (TTFT) by 30.2%, while requiring 84.6% less persistent KV storage than RAG with PIC. Our full code and results will be released at https://github.com/kvcache-ai/FlashMEM.",
+        "identifiers": [
+          "SemanticScholar:8a29e32689764de184aa5ff5175852c2e5ed26fe"
+        ],
+        "semantic_scholar_id": "8a29e32689764de184aa5ff5175852c2e5ed26fe",
+        "canonical_id": "arXiv:2612.11982",
+        "arxiv_id": "2612.11982",
+        "authors": [
+          "Huan-Ming Shen",
+          "Meng-Yao Xu",
+          "Jia-Hao Wang",
+          "Yi-Fan Zhang",
+          "Hong-Tao Chen",
+          "Chen Lin",
+          "Pei-Lin Li",
+          "Zi-Wei Yuan",
+          "Yong-Wei Wu",
+          "Ming-Xing Zhang"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 2,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:ccb567232d922af114c10ad563dca72530789498736719cadee71177d6e00964",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
