@@ -1,7 +1,7 @@
 # Scheduled worker :30 worklist
 
 Worker: `scheduled-chat-30`  
-Generated: `2026-12-09T18:28:55+00:00`
+Generated: `2026-12-09T21:52:06+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -100,7 +100,7 @@ ready総数: **194** / 未claim総数: **194** / このworker向け: **65**
 | 8 | 0 | 2 | 3 | DOI:10.1016/j.eswa.2026.134067 | Teacher-anchored, disagreement-weighted confidence learning: Suppressing overconfident bypasses in budgeted small-to-large language model cascades | 2027-01-01 | Expert systems with applications | 0 | 3 | LLM routing、hybrid inference、quality-aware model selection | [source](https://doi.org/10.1016/j.eswa.2026.134067) |
 | 9 | 4 | 2 | 3 | DOI:10.1016/j.future.2023.11.004 | APapo: An asynchronous parallel optimization method for DNN models | 2024-03-01 | Future generations computer systems | 4 | 3 | Training Offload / Memory Systems, 大規模モデル学習／分散学習メモリ最適化／DeepSpeed | [source](https://doi.org/10.1016/j.future.2023.11.004) |
 | 10 | 0 | 2 | 3 | SemanticScholar:d239b2451a3810dbde6e881687c4875d4189b630 | Alma Mater Studiorum Università di Bologna Archivio istituzionale della ricerca |  |  | 0 | 1 |  | [source](https://www.semanticscholar.org/paper/d239b2451a3810dbde6e881687c4875d4189b630) |
-| 11 | 0 | 2 | 2 | DOI:10.1016/j.ipm.2026.105083 | Learning beneficial noise distributions to enhance the inference ability of large language models |  | Information Processing &amp; Management | 0 | 2 |  | [source](https://doi.org/10.1016/j.ipm.2026.105083) |
+| 11 | 0 | 2 | 2 | DOI:10.1016/j.ipm.2026.105083 | Learning beneficial noise distributions to enhance the inference ability of large language models | 2027-01-01 | Information Processing &amp; Management | 0 | 2 |  | [source](https://doi.org/10.1016/j.ipm.2026.105083) |
 | 12 | 2 | 2 | 2 | arXiv:2511.16943 | RASTP: Representation-Aware Semantic Token Pruning for Generative Recommendation with Semantic Identifiers | 2025-11-21 | The Web Conference | 2 | 2 | 07-kv-cache-optimization-compression, KVキャッシュ削減とプロンプト圧縮とギストトークンの系譜を、生成推薦のプリフィル支配という条件に合わせて再構成した研究 | [source](https://arxiv.org/abs/2511.16943) |
 | 13 | 0 | 2 | 2 | SemanticScholar:5578cb258ac52f95074e980797ccd2c080910d49 | Mixture of Models: Towards Effective Domain Expert Ensemble of Large Language Models |  |  | 0 | 2 |  | [source](https://www.semanticscholar.org/paper/5578cb258ac52f95074e980797ccd2c080910d49) |
 | 14 | 0 | 2 | 2 | SemanticScholar:7bddfae1922e5821390c2ae998022f4476e7f496 | Hybrid Model Parallel and All-Reduce on Distributed GPU Clusters |  |  | 0 | 2 |  | [source](https://www.semanticscholar.org/paper/7bddfae1922e5821390c2ae998022f4476e7f496) |
@@ -130,7 +130,7 @@ ready総数: **194** / 未claim総数: **194** / このworker向け: **65**
 | 38 | 0 | 1 | 2 | SemanticScholar:dc5baa5dd069be3d40c416d433edc643a2d01dcf | Knowledge-Based Systems |  |  | 0 | 1 | 正確な注意計算 / 入出力指向注意 / GPUカーネル最適化 / FlashAttention | [source](https://www.semanticscholar.org/paper/dc5baa5dd069be3d40c416d433edc643a2d01dcf) |
 | 39 | 0 | 1 | 2 | SemanticScholar:dee658ee017e7a62b1c210ce7a4040c7365779ff | How RE-SFT enhances the performance of PoT |  |  | 0 | 2 |  | [source](https://www.semanticscholar.org/paper/dee658ee017e7a62b1c210ce7a4040c7365779ff) |
 | 40 | 10 | 1 | 1 | DOI:10.1016/j.comnet.2026.112588 | A logarithmic-approximation approach for bandwidth efficient MoE deployment in edge networks | 2026-09-01 | Comput. Networks | 0 | 1 |  | [source](https://doi.org/10.1016/j.comnet.2026.112588) |
-| 41 | 102 | 1 | 1 | DOI:10.1016/j.patcog.2026.114306 | Causal mixture-of-experts for robust multimodal fusion | 2026-12-01 | Pattern Recognition | 2 | 1 | Adaptive computation／cache-aware MoE | [source](https://doi.org/10.1016/j.patcog.2026.114306) |
+| 41 | 103 | 1 | 1 | DOI:10.1016/j.patcog.2026.114306 | Causal mixture-of-experts for robust multimodal fusion | 2026-12-01 | Pattern Recognition | 3 | 1 | Adaptive computation／cache-aware MoE | [source](https://doi.org/10.1016/j.patcog.2026.114306) |
 | 42 | 28 | 1 | 1 | DOI:10.1109/TPDS.2020.3047638 | E2bird: Enhanced Elastic Batch for Improving Responsiveness and Throughput of Deep Learning Services | 2021-06-01 | IEEE Transactions on Parallel and Distributed Systems | 28 | 1 |  | [source](https://doi.org/10.1109/TPDS.2020.3047638) |
 | 43 | 10 | 1 | 1 | DOI:10.1145/3795866.3848469 | Demo: Responsive On-Device LLM Inference under Multitasking | 2026-10-26 | Proceedings of the 32nd Annual International Conference on Mobile Computing and Networking | 0 | 1 | on-device LLM inference / mobile inference / Flash offload | [source](https://doi.org/10.1145/3795866.3848469) |
 | 44 | 4 | 1 | 1 | DOI:10.1109/ICWS60048.2023.00045 | ParaTra: A Parallel Transformer Inference Framework for Concurrent Service Provision in Edge Computing | 2023-07-01 | 2023 IEEE International Conference on Web Services (ICWS) | 4 | 1 |  | [source](https://doi.org/10.1109/ICWS60048.2023.00045) |
