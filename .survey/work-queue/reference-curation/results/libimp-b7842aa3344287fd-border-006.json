@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b7842aa3344287fd-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2410.09747",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2410.09747",
+    "identity_tokens": [
+      "arXiv:2410.09747"
+    ],
+    "reason": "要旨を確認した結果、本論文は自動運転向けマルチモーダル融合推論システムt-READiで、対象はセンサ融合という特定応用の推論であり汎用LLM推論基盤ではないため、LLM推論システムへの直接貢献としては弱くborderlineとした。",
+    "first_checked_at": "2026-12-09T00:51:39+00:00",
+    "last_checked_at": "2026-12-09T00:51:39+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2305.14152-memory-efficient-fine-tuning-of-compressed-large-language-models-via-sub.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "t-READi: Transformer-Powered Robust and Efficient Multimodal Inference for Autonomous Driving"
+  },
+  "processed_at": "2026-12-09T00:51:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b7842aa33442",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

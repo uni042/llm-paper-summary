@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6aa9336de600a070-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/jssc.2026.3722348",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/jssc.2026.3722348",
+    "identity_tokens": [
+      "DOI:10.1109/jssc.2026.3722348"
+    ],
+    "reason": "要旨を確認した結果、本論文は汎用GEMM向けのSRAM計算インメモリマクロであり、LLM推論への特化や推論システムとしての評価はないため、LLM推論システムへの直接貢献としては弱くborderlineとした。",
+    "first_checked_at": "2026-12-09T00:51:38+00:00",
+    "last_checked_at": "2026-12-09T00:51:38+00:00",
+    "linked_from": [
+      "papers/inference/09-kernel-runtime-compilation/2025-2502.04563-waferllm-large-language-model-inference-at-wafer-scale.md",
+      "papers/inference/15-inference-simulation-emulation/2025-2503.00461-leveraging-compute-in-memory-for-efficient-generative-model-inference-in.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "A Hybrid Inner--Outer-Product SRAM Compute-in-Memory GEMM Engine With Precision-Adaptive Systolic Dataflow"
+  },
+  "processed_at": "2026-12-09T00:51:38+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6aa9336de600",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

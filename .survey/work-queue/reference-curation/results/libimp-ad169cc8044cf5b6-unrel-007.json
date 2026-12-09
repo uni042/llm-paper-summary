@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ad169cc8044cf5b6-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2607.09590",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2607.09590",
+    "identity_tokens": [
+      "arXiv:2607.09590"
+    ],
+    "reason": "要旨を確認した結果、本論文は冒頭で「Precision industrial contact manipulation requires reliable robot policies under pose perturbations and contac」と述べる主題を扱っており、学習・能力評価・応用・理論分析のいずれかが中心で、LLM推論システムへの直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T00:51:39+00:00",
+    "last_checked_at": "2026-12-09T00:51:39+00:00",
+    "linked_from": [
+      "papers/inference/15-inference-simulation-emulation/2024-2411.02359-deer-vla-dynamic-inference-of-multimodal-large-language-models-for-effic.md"
+    ],
+    "title": "PAC-ACT: Post-training Actor-Critic for Action Chunking Transformers"
+  },
+  "processed_at": "2026-12-09T00:51:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ad169cc8044c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
