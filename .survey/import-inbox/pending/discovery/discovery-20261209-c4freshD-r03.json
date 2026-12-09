@@ -1,0 +1,775 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261209-c4freshD-r03",
+ "reference_main_sha": "5d48dce6ea6c2e2bbcee95b2b50eb663ad2d00df",
+ "record_count": 51,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1145/3461353.3461384",
+   "identity_tokens": [
+    "DOI:10.1145/3461353.3461384"
+   ],
+   "title": "HMA: An Efficient Training Method for NLP Models",
+   "reason": "要旨は埋め込み行列のスパース勾配集約が高コストなNLPモデルのデータ並列学習に対しモデル平均を組み合わせるHMAを提案する学習法であり、推論機構への貢献はないためunrelatedとした。",
+   "source_url": "https://doi.org/10.1145/3461353.3461384",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 258
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2511.00793",
+   "identity_tokens": [
+    "arXiv:2511.00793"
+   ],
+   "title": "Gesture2Music: A Low-Latency Real-Time Framework for Continuous Gesture-Driven Music Generation",
+   "reason": "要旨はウェブカメラの身体・手のランドマークから連続的に音楽を生成する低遅延ストリーミング枠組みGesture2Musicであり、音楽生成の対話応用でLLM推論システムへの貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2511.00793",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 266
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2105.13290",
+   "identity_tokens": [
+    "arXiv:2105.13290"
+   ],
+   "title": "CogView: Mastering Text-to-Image Generation via Transformers",
+   "reason": "要旨はVQ-VAEトークナイザを持つ40億パラメータTransformerによる本文画像生成CogViewのモデル研究であり、生成タスクのモデル提案で推論システムへの貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2105.13290",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 270
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2306.00989",
+   "identity_tokens": [
+    "arXiv:2306.00989"
+   ],
+   "title": "Hiera: A Hierarchical Vision Transformer without the Bells-and-Whistles",
+   "reason": "要旨はMAE事前学習により視覚固有部品を削いだ階層型視覚Transformer Hieraの精度とFLOPを論じる視覚モデル研究であり、推論システムへの貢献は確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2306.00989",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 274
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2405.04760",
+   "identity_tokens": [
+    "arXiv:2405.04760"
+   ],
+   "title": "Large Language Models for Cyber Security: A Systematic Literature Review",
+   "reason": "要旨は脆弱性検出やマルウェア分析等へのLLM応用を4万件超の文献で整理するサイバーセキュリティのサーベイであり、推論システムへの貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2405.04760",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 282
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:1701.00299",
+   "identity_tokens": [
+    "arXiv:1701.00299"
+   ],
+   "title": "Dynamic Deep Neural Networks: Optimizing Accuracy-Efficiency Trade-offs by Selective Execution",
+   "reason": "要旨は入力に応じて実行するニューロンの部分集合を制御モジュールが決める動的深層ネットワークD2NNにより不要な計算を省き精度と効率のトレードオフを最適化しており、動的推論実行の直接の貢献が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/1701.00299",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 294
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2410.13085",
+   "identity_tokens": [
+    "arXiv:2410.13085"
+   ],
+   "title": "MMed-RAG: Versatile Multimodal RAG System for Medical Vision Language Models",
+   "reason": "要旨は医療視覚言語モデルの事実幻覚へ検索拡張生成で対処するMMed-RAGの医療応用であり、推論システムの実行機構への貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2410.13085",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 302
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2402.01109",
+   "identity_tokens": [
+    "arXiv:2402.01109"
+   ],
+   "title": "Vaccine: Perturbation-aware Alignment for Large Language Model",
+   "reason": "要旨は微調整サービスにおける有害データによるアライメント崩壊に対し不変な隠れ埋め込みを作るVaccineの学習手法であり、推論機構への貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2402.01109",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 310
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2106.07631",
+   "identity_tokens": [
+    "arXiv:2106.07631"
+   ],
+   "title": "Improved Transformer for High-Resolution GANs",
+   "reason": "要旨は自己注意の二次計算量が高解像度GANを妨げる問題に多軸ブロック自己注意を導入するが、対象は画像生成モデルの注意機構でありLLM推論の注意最適化とは距離があるためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2106.07631",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 318
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2312.01823",
+   "identity_tokens": [
+    "arXiv:2312.01823"
+   ],
+   "title": "Exchange-of-Thought: Enhancing Large Language Model Capabilities through Cross-Model Communication",
+   "reason": "要旨は複数LLM間の通信形態（記憶・報告・中継・討論）で推論能力を高めるExchange-of-Thoughtの枠組みであり、対象は推論内容の協調で実行システムの機構ではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2312.01823",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 322
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.23523",
+   "identity_tokens": [
+    "arXiv:2603.23523"
+   ],
+   "title": "Do 3D Large Language Models Really Understand 3D Spatial Relationships?",
+   "reason": "要旨は本文のみのQA微調整が3D入力なしでSQA3Dに匹敵することを示し厳密なReal-3DQAベンチマークを提案する評価研究であり、推論システムへの貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2603.23523",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 326
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2205.12910",
+   "identity_tokens": [
+    "arXiv:2205.12910"
+   ],
+   "title": "NaturalProver: Grounded Mathematical Proof Generation with Language Models",
+   "reason": "要旨は定理等の背景参照に条件付けて数学的証明の次ステップと全文を生成するNaturalProverの研究であり、証明生成タスクが主題で推論システムへの貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2205.12910",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 330
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2311.09180",
+   "identity_tokens": [
+    "arXiv:2311.09180"
+   ],
+   "title": "Pearl: Personalizing Large Language Model Writing Assistants with Generation-Calibrated Retrievers",
+   "reason": "要旨は生成に較正された検索器で著者の文体や知識に個人化する文章作成支援Pearlの応用研究であり、推論システムの実行機構への貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2311.09180",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 334
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1007/s11227-026-08327-6",
+   "identity_tokens": [
+    "DOI:10.1007/s11227-026-08327-6"
+   ],
+   "title": "Enhancing transformer performance and portability through auto-tuning frameworks",
+   "reason": "要旨はBERTやGPT-2等のTransformer実行にJAXとTVMのJIT/AOTコンパイルと自動チューニングを適用し性能と移植性を評価するが、対象は汎用フレームワーク比較であり新規の推論機構は薄いためborderlineとした。",
+   "source_url": "https://doi.org/10.1007/s11227-026-08327-6",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 338
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.3390/app14125068",
+   "identity_tokens": [
+    "DOI:10.3390/app14125068"
+   ],
+   "title": "From Large Language Models to Large Multimodal Models: A Literature Review",
+   "reason": "要旨はLLMから大規模マルチモーダルモデルへの進展をアーキテクチャ・学習・微調整の観点で整理する文献レビューであり、推論システムへの具体的貢献はないためunrelatedとした。",
+   "source_url": "https://doi.org/10.3390/app14125068",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 342
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2601.12983",
+   "identity_tokens": [
+    "arXiv:2601.12983"
+   ],
+   "title": "ChartAttack: Testing the Vulnerability of LLMs to Malicious Prompting in Chart Generation",
+   "reason": "要旨はデザイン上の誤誘導を含む図表を生成させるChartAttackでMLLMの脆弱性とQAデータセットを評価する研究であり、推論システムへの貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2601.12983",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 346
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.05593",
+   "identity_tokens": [
+    "arXiv:2605.05593"
+   ],
+   "title": "Causal Probing for Internal Visual Representations in Multimodal Large Language Models",
+   "reason": "要旨は活性化操舵による因果的枠組みでMLLM内部の視覚概念表現を調べる解釈可能性の研究であり、推論システムの実行機構への貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2605.05593",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 350
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2108.01210",
+   "identity_tokens": [
+    "arXiv:2108.01210"
+   ],
+   "title": "Representation learning for neural population activity with Neural Data Transformers",
+   "reason": "要旨は脳コンピュータインタフェース等のリアルタイム応用に向け再帰なしで神経集団活動の動態を捉えるNeural Data Transformerの神経科学応用であり、推論システムへの貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2108.01210",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 354
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.03353",
+   "identity_tokens": [
+    "arXiv:2605.03353"
+   ],
+   "title": "SkCC: Portable and Secure Skill Compilation for Cross-Framework LLM Agents",
+   "reason": "要旨はフレームワーク間で形式依存に性能が変わるエージェントスキルの移植性と安全性へ古典的コンパイラ設計を導入するSkCCであり、対象はスキル成果物のコンパイルで推論機構ではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2605.03353",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 358
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2604.17031",
+   "identity_tokens": [
+    "arXiv:2604.17031"
+   ],
+   "title": "Where is the Mind? Persona Vectors and LLM Individuation",
+   "reason": "要旨はペルソナベクトル等の機構的解釈可能性の知見からLLMの個体化と心の帰属を論じる哲学的考察であり、推論システムへの技術的貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2604.17031",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 362
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2602.02219",
+   "identity_tokens": [
+    "arXiv:2602.02219"
+   ],
+   "title": "Am I More Pointwise or Pairwise? Revealing Position Bias in Rubric-Based LLM-as-a-Judge",
+   "reason": "要旨はルーブリック式LLM評価が選択式設定に似て位置バイアスを示すことを明らかにする評価手法の研究であり、推論システムの実行機構は扱っていないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2602.02219",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 366
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1038/s41598-026-38959-w",
+   "identity_tokens": [
+    "DOI:10.1038/s41598-026-38959-w"
+   ],
+   "title": "Fine-tuned large language models with structured prompts enable efficient construction of lung cancer knowledge graphs",
+   "reason": "要旨は構造化プロンプトと微調整で肺がん知識グラフの三つ組抽出を効率化するKGLMの医療知識構築の応用であり、推論システムへの貢献はないためunrelatedとした。",
+   "source_url": "https://doi.org/10.1038/s41598-026-38959-w",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 370
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2604.04395",
+   "identity_tokens": [
+    "arXiv:2604.04395"
+   ],
+   "title": "BiTDiff: Fine-Grained 3D Conducting Motion Generation via BiMamba-Transformer Diffusion",
+   "reason": "要旨は指揮動作データセットとBiMamba-Transformer拡散による3D指揮モーション生成の研究であり、モーション生成タスクの応用で推論システムへの貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2604.04395",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 374
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1038/s41598-025-34939-8",
+   "identity_tokens": [
+    "DOI:10.1038/s41598-025-34939-8"
+   ],
+   "title": "Performance of successive generative pretrained transformers (GPT) models in medical cases and board style questions",
+   "reason": "要旨はGPT-3.5からGPT-5までの6モデルを睡眠医学の症例と試験問題で比較評価する医療応用の研究であり、推論システムへの貢献はないためunrelatedとした。",
+   "source_url": "https://doi.org/10.1038/s41598-025-34939-8",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 378
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2601.16280",
+   "identity_tokens": [
+    "arXiv:2601.16280"
+   ],
+   "title": "When Agents Fail to Act: A Diagnostic Framework for Tool Invocation Reliability in Multi-Agent LLM Systems",
+   "reason": "要旨はツール初期化から結果解釈まで12分類のエラー分類でマルチエージェントLLMのツール呼出し信頼性を診断する評価枠組みであり、推論機構の提案ではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2601.16280",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 382
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.05900",
+   "identity_tokens": [
+    "arXiv:2603.05900"
+   ],
+   "title": "Reference-guided Policy Optimization for Molecular Optimization via LLM Reasoning",
+   "reason": "要旨は参照分子のみが与えられる指示ベース分子最適化で推論崩壊と疎な報酬に対処する方策最適化の研究であり、創薬応用の学習法で推論システムへの貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2603.05900",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 386
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2606.02646",
+   "identity_tokens": [
+    "arXiv:2606.02646"
+   ],
+   "title": "The Ringelmann Effect in Multi-Agent LLM Systems: A Scaling Law for Effective Team Size",
+   "reason": "要旨は名目エージェント数と独立した証拠量を分ける有効チームサイズのスケーリング則を推論時マルチエージェント拡大について導く分析であり、推論時計算の配分に関わるが機構提案ではないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2606.02646",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 390
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2006.12878",
+   "identity_tokens": [
+    "arXiv:2006.12878"
+   ],
+   "title": "Direct Feedback Alignment Scales to Modern Deep Learning Tasks and Architectures",
+   "reason": "要旨は誤差逆伝播の逐次更新を回避する直接フィードバックアライメントを大規模タスクへ拡張する学習アルゴリズムの研究であり、学習単独の効率化で推論機構への貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2006.12878",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 394
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.09678",
+   "identity_tokens": [
+    "arXiv:2603.09678"
+   ],
+   "title": "EsoLang-Bench: Evaluating Genuine Reasoning in Large Language Models via Esoteric Programming Languages",
+   "reason": "要旨は難解プログラミング言語5種のベンチマークEsoLang-Benchで分布外コード推論を評価する研究であり、推論システムの機構は扱っていないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2603.09678",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 398
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2605.28814",
+   "identity_tokens": [
+    "arXiv:2605.28814"
+   ],
+   "title": "Self-Improving Language Models with Bidirectional Evolutionary Search",
+   "reason": "要旨は最良Nサンプリングや木探索の疎な検証信号と自己回帰的拡大の限界に対し双方向進化探索BESを提案し推論時探索に直接関わるが、主眼は候補探索の品質であり実行効率の機構は薄いためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2605.28814",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 402
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2303.16513",
+   "identity_tokens": [
+    "arXiv:2303.16513"
+   ],
+   "title": "Cascaded Local Implicit Transformer for Arbitrary-Scale Super-Resolution",
+   "reason": "要旨は局所陰関数へ注意と周波数符号化を組み込む任意スケール超解像モデルCLITであり、画像処理タスクの応用で推論システムへの貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2303.16513",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 410
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2602.00428",
+   "identity_tokens": [
+    "arXiv:2602.00428"
+   ],
+   "title": "When Agents \"Misremember\" Collectively: Exploring the Mandela Effect in LLM-based Multi-Agent Systems",
+   "reason": "要旨は社会的影響で集団が誤記憶するマンデラ効果をLLMマルチエージェント系で探る研究であり、エージェントの認知バイアスが主題で推論システムへの貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2602.00428",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 414
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.03415",
+   "identity_tokens": [
+    "arXiv:2603.03415"
+   ],
+   "title": "Farther the Shift, Sparser the Representation: Analyzing OOD Mechanisms in LLMs",
+   "reason": "要旨は課題が難しくなるほどLLM最終隠れ状態が系統的にスパースになる表現の分析研究であり、観察された性質を推論機構へ活かす提案はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2603.03415",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 418
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.24080",
+   "identity_tokens": [
+    "arXiv:2603.24080"
+   ],
+   "title": "LLMpedia: A Transparent Framework to Materialize an LLM's Encyclopedic Knowledge at Scale",
+   "reason": "要旨は旗艦モデルのパラメトリック記憶から約130万件の百科事典記事を生成し事実性を監査するLLMpediaの評価研究であり、推論システムの機構は扱っていないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2603.24080",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 422
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.18528",
+   "identity_tokens": [
+    "arXiv:2605.18528"
+   ],
+   "title": "Scale-Invariant Neural Network Optimization: Norm Geometry and Heavy-Tailed Noise",
+   "reason": "要旨はMuonやScion等の最適化手法と裾の重い確率的勾配ノイズの次元依存を論じる学習最適化の理論研究であり、推論システムへの貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2605.18528",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 426
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.10431",
+   "identity_tokens": [
+    "arXiv:2606.10431"
+   ],
+   "title": "Vision-Assisted Foundation Model for Solving Multi-Task Vehicle Routing Problems",
+   "reason": "要旨は画像モダリティで多様な制約を符号化し多タスク車両配送問題を解く基盤モデルの研究であり、組合せ最適化の応用で推論システムへの貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2606.10431",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 430
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.11012",
+   "identity_tokens": [
+    "arXiv:2607.11012"
+   ],
+   "title": "EasyOPD: An Easy-to-use On-Policy Distillation Framework for Large Language Models",
+   "reason": "要旨は学生のロールアウトへ教師監督を与えるオンポリシー蒸留の実装差異を統一するEasyOPD枠組みであり、学習基盤の整備が主題で推論向け圧縮としての貢献は確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2607.11012",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 434
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.64898/2026.02.02.703197",
+   "identity_tokens": [
+    "DOI:10.64898/2026.02.02.703197"
+   ],
+   "title": "Ophiuchus-Ab: A Versatile Generative Foundation Model for Advanced Antibody-Based Immunotherapy",
+   "reason": "要旨は重鎖・軽鎖の対で抗体配列空間をモデル化する生成基盤モデルOphiuchus-Abの免疫療法応用であり、タンパク質設計が主題でLLM推論システムへの貢献はないためunrelatedとした。",
+   "source_url": "https://doi.org/10.64898/2026.02.02.703197",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 446
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2601.22230",
+   "identity_tokens": [
+    "arXiv:2601.22230"
+   ],
+   "title": "DAJ: Data-Reweighted LLM Judge for Test-Time Scaling in Code Generation",
+   "reason": "要旨はBest-of-N選択の判定器を配備近傍の小規模メタ集合で再重み付け学習するDAJによりコード生成のテスト時スケーリングを扱うが、主題は判定器の学習でありデコード機構は薄いためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2601.22230",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 450
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2602.10881",
+   "identity_tokens": [
+    "arXiv:2602.10881"
+   ],
+   "title": "Diagnosing Structural Failures in LLM-Based Evidence Extraction for Meta-Analysis",
+   "reason": "要旨はメタ分析向けエビデンス抽出の構造的失敗をスキーマ制約クエリの段階で診断する評価枠組みの研究であり、推論システムの機構は扱っていないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2602.10881",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 454
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.08068",
+   "identity_tokens": [
+    "arXiv:2603.08068"
+   ],
+   "title": "In-Context Reinforcement Learning for Tool Use in Large Language Models",
+   "reason": "要旨はツール使用をSFTなしで文脈内強化学習により獲得させる学習手法の研究であり、学習側の改善で推論システムの実行機構への貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2603.08068",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 458
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2603.18054",
+   "identity_tokens": [
+    "arXiv:2603.18054"
+   ],
+   "title": "An FPGA-Based SoC Architecture with a RISC-V Controller for Energy-Efficient Temporal-Coding Spiking Neural Networks",
+   "reason": "要旨は二値化重みとイベント駆動コアで乗算器を置換するRISC-V制御のFPGA上SNN向けSoCを提案するが、対象はスパイキングネットワークの組込みハードでありLLM推論との距離があるためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2603.18054",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 462
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2604.15136",
+   "identity_tokens": [
+    "arXiv:2604.15136"
+   ],
+   "title": "Feedback-Driven Execution for LLM-Based Binary Analysis",
+   "reason": "要旨は静的表現に固定された一括解析を、中間結果に応じて探索を適応させるフィードバック駆動実行FORGEとして再構成するバイナリ解析応用であり、推論基盤の機構ではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2604.15136",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 466
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.04024",
+   "identity_tokens": [
+    "arXiv:2605.04024"
+   ],
+   "title": "Can Transformers predict system collapse in dynamical systems?",
+   "reason": "要旨はTransformerが非線形力学系の崩壊をパラメータ外挿条件で予測できるかを貯水池計算と比較する科学応用の評価研究であり、推論システムへの貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2605.04024",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 470
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.16142",
+   "identity_tokens": [
+    "arXiv:2605.16142"
+   ],
+   "title": "Property-Guided LLM Program Synthesis for Planning",
+   "reason": "要旨は数値スコアの代わりに形式特性で候補プログラムを誘導しLLM推論と評価コストの増加に言及するプログラム合成の研究であり、主題は合成手法で推論基盤の機構ではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2605.16142",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 474
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.06614",
+   "identity_tokens": [
+    "arXiv:2606.06614"
+   ],
+   "title": "Re-Centering Humans in LLM Personalization",
+   "reason": "要旨は合成データと実ユーザ会話550件の差を三段階で測るLLMパーソナライゼーション評価の研究であり、推論システムの実行機構は扱っていないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2606.06614",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 478
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2607.05752",
+   "identity_tokens": [
+    "arXiv:2607.05752"
+   ],
+   "title": "When Should LLMs Search? Counterfactual Supervision for Search Routing",
+   "reason": "要旨は検索が助けになる事例だけを選ぶため無検索と強制検索の結果を比較した反実仮想監督で検索ルーティングを学習するが、対象は検索拡張の要否判断であり推論基盤の機構は薄いためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2607.05752",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 482
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2609.03342",
+   "identity_tokens": [
+    "arXiv:2609.03342"
+   ],
+   "title": "Gradients Know What Outcomes Don't: Unlocking Reinforcement Learning for LLM Reasoning with Gradient-Aligned Rewards",
+   "reason": "要旨は検証可能報酬RLの二値報酬が正解軌跡を区別できない問題に勾配整合報酬GARを提案する学習法であり、学習側の報酬設計で推論機構への貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2609.03342",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 486
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1049/csy2.70037",
+   "identity_tokens": [
+    "DOI:10.1049/csy2.70037"
+   ],
+   "title": "Research on a Dual‐Mode Human–Robot Interaction Method Based on a Large Language Model",
+   "reason": "要旨は能動・受動の二モードを協調させるLLMベース案内ロボットの対話手法であり、ロボット対話の応用で推論システムへの貢献はないためunrelatedとした。",
+   "source_url": "https://doi.org/10.1049/csy2.70037",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 490
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/JIOT.2026.3661184",
+   "identity_tokens": [
+    "DOI:10.1109/JIOT.2026.3661184"
+   ],
+   "title": "VDM-IoT: Context Enhanced Knowledge Graph-Prompted LLMs for Internet of Things Vulnerability Description Mappings",
+   "reason": "要旨は知識グラフでプロンプトを強化しIoT脆弱性の戦術・技術への対応付けを行うVDM-IoTのセキュリティ応用であり、推論システムへの貢献はないためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/JIOT.2026.3661184",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 494
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1145/3770743.3804098",
+   "identity_tokens": [
+    "DOI:10.1145/3770743.3804098"
+   ],
+   "title": "LLM-Based Automatic Architecture Optimization for AI Model HLS Implementation on FPGA",
+   "reason": "要旨はモジュール分割やデータフロー編成等のHLSアーキテクチャ最適化をLLMで自動化しAIアクセラレータ実装を扱うが、対象は設計自動化であり推論時の実行機構そのものではないためborderlineとした。",
+   "source_url": "https://doi.org/10.1145/3770743.3804098",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T23:40:00+09:00",
+   "last_checked_at": "2026-12-09T23:40:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 498
+  }
+ ]
+}
