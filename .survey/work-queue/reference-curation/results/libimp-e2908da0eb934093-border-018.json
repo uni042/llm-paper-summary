@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e2908da0eb934093-border-018",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2410.03040",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2410.03040",
+    "identity_tokens": [
+      "arXiv:2410.03040"
+    ],
+    "reason": "要旨を確認した結果、本論文は生成言語モデルの圧縮のための行列・テンソル分解を統一分類するタクソノミー論文であり、新しい推論機構の提示はないもので、内容は分析・評価・計測にとどまり推論機構の提案はないためborderlineとした。",
+    "first_checked_at": "2026-12-09T04:08:41+00:00",
+    "last_checked_at": "2026-12-09T04:08:41+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Geometry is All You Need: A Unified Taxonomy of Matrix and Tensor Factorization for Compression of Generative Language Models"
+  },
+  "processed_at": "2026-12-09T04:08:41+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e2908da0eb93",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

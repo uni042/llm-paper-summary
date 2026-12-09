@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-09T04:07:02+00:00",
-  "record_count": 13888,
+  "updated_at": "2026-12-09T04:08:41+00:00",
+  "record_count": 13901,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -224265,6 +224265,175 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Memory-Augmented Architecture for Long-Term Context Handling in Large Language Models"
+    },
+    "arXiv:2511.15397": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.15397",
+      "identity_tokens": [
+        "arXiv:2511.15397"
+      ],
+      "reason": "要旨を確認した結果、本論文はVision Transformer向けにグループレベル並列性を持つ異種コンピューティング・イン・メモリチップレットHemletを設計するが、対象は視覚モデルであるもので、対象がLLM以外のモデルでありLLM推論システムへの貢献は限定的であるためborderlineとした。",
+      "first_checked_at": "2026-12-09T04:08:38+00:00",
+      "last_checked_at": "2026-12-09T04:08:38+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Hemlet: A Heterogeneous Compute-in-Memory Chiplet Architecture for Vision Transformers with Group-Level Parallelism"
+    },
+    "arXiv:2512.17298": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.17298",
+      "identity_tokens": [
+        "arXiv:2512.17298"
+      ],
+      "reason": "要旨を確認した結果、本論文は拡散Transformerの特徴キャッシュについて非一様な時間動態に合わせた制約認識型キャッシュ間隔と選択的計算で高速化するProCacheを提案するが、適用先は画像生成モデルであるもので、対象がLLM以外のモデルでありLLM推論システムへの貢献は限定的であるためborderlineとした。",
+      "first_checked_at": "2026-12-09T04:08:39+00:00",
+      "last_checked_at": "2026-12-09T04:08:39+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "ProCache: Constraint-Aware Feature Caching with Selective Computation for Diffusion Transformer Acceleration"
+    },
+    "DOI:10.1109/aimlsystems67835.2025.11373945": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/aimlsystems67835.2025.11373945",
+      "identity_tokens": [
+        "DOI:10.1109/aimlsystems67835.2025.11373945"
+      ],
+      "reason": "要旨を確認した結果、本論文はエッジアクセラレータ上のLLM推論についてアーキテクチャや入出力長からエネルギーを予測するArchTuneを提案するが、内容は設計探索のための推定モデルであり実行系の機構ではないもので、内容は分析・評価・計測にとどまり推論機構の提案はないためborderlineとした。",
+      "first_checked_at": "2026-12-09T04:08:39+00:00",
+      "last_checked_at": "2026-12-09T04:08:39+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "ArchTune: A Predictive Energy Estimation Framework for LLM Inference on Edge Accelerators"
+    },
+    "DOI:10.1109/ic3it66137.2025.11340934": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ic3it66137.2025.11340934",
+      "identity_tokens": [
+        "DOI:10.1109/ic3it66137.2025.11340934"
+      ],
+      "reason": "要旨を確認した結果、本論文はOllamaとスリム化したAlpacaデータでCPUベースLLM推論とチャットボットのファインチューニングを再現可能にするパイプラインを示すが、推論側の新規機構はなく応用構築が中心であるもので、主目的は応用・品質改善であり推論システムへの貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T04:08:39+00:00",
+      "last_checked_at": "2026-12-09T04:08:39+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Optimizing Gen AI: CPU-Based LLM Inference and Custom Chatbot Fine-Tuning"
+    },
+    "DOI:10.1109/iccvdm66874.2025.11290078": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iccvdm66874.2025.11290078",
+      "identity_tokens": [
+        "DOI:10.1109/iccvdm66874.2025.11290078"
+      ],
+      "reason": "要旨を確認した結果、本論文は拡散モデルの特徴キャッシュを支える特徴定常データフローの専用アクセラレータを設計するが、対象は拡散モデルでありLLM推論ではないもので、対象がLLM以外のモデルでありLLM推論システムへの貢献は限定的であるためborderlineとした。",
+      "first_checked_at": "2026-12-09T04:08:41+00:00",
+      "last_checked_at": "2026-12-09T04:08:41+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Feature-Stationary Dataflow Enabled Diffusion Transformer Accelerator"
+    },
+    "DOI:10.1109/iciestr60916.2024.10798342": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iciestr60916.2024.10798342",
+      "identity_tokens": [
+        "DOI:10.1109/iciestr60916.2024.10798342"
+      ],
+      "reason": "要旨を確認した結果、本論文はビットレベル疎量子化とその組込みDNN向けアクセラレータBISQで推論負荷を下げるが、対象は汎用DNNでありLLMへの適用は示されないもので、対象がLLM以外のモデルでありLLM推論システムへの貢献は限定的であるためborderlineとした。",
+      "first_checked_at": "2026-12-09T04:08:41+00:00",
+      "last_checked_at": "2026-12-09T04:08:41+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "BISQ: A Bit-level Sparse Quantized Accelerator For Embedded Deep Neural Networks"
+    },
+    "arXiv:2310.04685": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2310.04685",
+      "identity_tokens": [
+        "arXiv:2310.04685"
+      ],
+      "reason": "要旨を確認した結果、本論文はML API利用アプリについて推論エラーがアプリ障害に結びつくかを77件の実アプリで調査しモデルをアプリ向けにカスタマイズするが、対象はAPI利用の適応であり推論実行系ではないもので、主目的は応用・品質改善であり推論システムへの貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T04:08:41+00:00",
+      "last_checked_at": "2026-12-09T04:08:41+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Automatic and Efficient Customization of Neural Networks for ML Applications"
+    },
+    "arXiv:2405.00790": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2405.00790",
+      "identity_tokens": [
+        "arXiv:2405.00790"
+      ],
+      "reason": "要旨を確認した結果、本論文はマルチチップレットモジュールアクセラレータ上でLLMを含む多モデルAIワークロードをスケジューリングするSCARを提案するが、ハードウェアアーキテクチャ側の検討が中心であるもので、推論との関連はあるが機構の具体性・直接性が薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T04:08:41+00:00",
+      "last_checked_at": "2026-12-09T04:08:41+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "SCAR: Scheduling Multi-Model AI Workloads on Heterogeneous Multi-Chiplet Module Accelerators"
+    },
+    "arXiv:2605.06082": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.06082",
+      "identity_tokens": [
+        "arXiv:2605.06082"
+      ],
+      "reason": "要旨を確認した結果、本論文は2の冪量子化DNNをビットシフト演算の専用処理要素で高速化するPoTAccパイプラインを提案するが、対象は画像分類等の汎用DNNであるもので、対象がLLM以外のモデルでありLLM推論システムへの貢献は限定的であるためborderlineとした。",
+      "first_checked_at": "2026-12-09T04:08:41+00:00",
+      "last_checked_at": "2026-12-09T04:08:41+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "PoTAcc: A Pipeline for End-to-End Acceleration of Power-of-Two Quantized DNNs"
+    },
+    "arXiv:2402.04466": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2402.04466",
+      "identity_tokens": [
+        "arXiv:2402.04466"
+      ],
+      "reason": "要旨を確認した結果、本論文はNVIDIA Holoscan上の医療AIで複数アプリ共存時のGPU競合による遅延非決定性を扱うが、対象は医療機器プラットフォームであり汎用LLMサービングへの貢献は薄いもので、主目的は応用・品質改善であり推論システムへの貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T04:08:41+00:00",
+      "last_checked_at": "2026-12-09T04:08:41+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Towards Deterministic End-to-end Latency for Medical AI Systems in NVIDIA Holoscan"
+    },
+    "arXiv:2511.18906": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.18906",
+      "identity_tokens": [
+        "arXiv:2511.18906"
+      ],
+      "reason": "要旨を確認した結果、本論文はMIGベースのマルチテナントクラウドで断片化を意識したオンラインGPUスケジューラを提案するが、対象は汎用AIワークロードのGPU配分でありLLM推論固有の機構ではないもので、推論との関連はあるが機構の具体性・直接性が薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T04:08:41+00:00",
+      "last_checked_at": "2026-12-09T04:08:41+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "An Online Fragmentation-Aware GPU Scheduler for Multi-Tenant MIG-based Clouds"
+    },
+    "arXiv:2502.01015": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2502.01015",
+      "identity_tokens": [
+        "arXiv:2502.01015"
+      ],
+      "reason": "要旨を確認した結果、本論文はタスクベクトルを少数の基底で圧縮するTask Vector Basesでモデル編集の保存・計算量を下げるが、推論実行ではなくモデルマージの運用手法であるもので、推論との関連はあるが機構の具体性・直接性が薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T04:08:41+00:00",
+      "last_checked_at": "2026-12-09T04:08:41+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Task Vector Bases: A Unified and Scalable Framework for Compressed Task Arithmetic"
+    },
+    "arXiv:2410.03040": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2410.03040",
+      "identity_tokens": [
+        "arXiv:2410.03040"
+      ],
+      "reason": "要旨を確認した結果、本論文は生成言語モデルの圧縮のための行列・テンソル分解を統一分類するタクソノミー論文であり、新しい推論機構の提示はないもので、内容は分析・評価・計測にとどまり推論機構の提案はないためborderlineとした。",
+      "first_checked_at": "2026-12-09T04:08:41+00:00",
+      "last_checked_at": "2026-12-09T04:08:41+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Geometry is All You Need: A Unified Taxonomy of Matrix and Tensor Factorization for Compression of Generative Language Models"
     }
   }
 }

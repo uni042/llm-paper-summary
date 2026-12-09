@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3f2a4d44160fabbf-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2511.07362",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2511.07362",
+    "identity_tokens": [
+      "arXiv:2511.07362"
+    ],
+    "reason": "要旨を確認した結果、本論文は赤外線データ生成のための拡散モデルの推論時スケーリングを研究する画像生成応用であるもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T04:08:39+00:00",
+    "last_checked_at": "2026-12-09T04:08:39+00:00",
+    "linked_from": [],
+    "title": "Inference-Time Scaling of Diffusion Models for Infrared Data Generation"
+  },
+  "processed_at": "2026-12-09T04:08:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3f2a4d44160f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e2908da0eb934093-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2310.04685",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2310.04685",
+    "identity_tokens": [
+      "arXiv:2310.04685"
+    ],
+    "reason": "要旨を確認した結果、本論文はML API利用アプリについて推論エラーがアプリ障害に結びつくかを77件の実アプリで調査しモデルをアプリ向けにカスタマイズするが、対象はAPI利用の適応であり推論実行系ではないもので、主目的は応用・品質改善であり推論システムへの貢献は薄いためborderlineとした。",
+    "first_checked_at": "2026-12-09T04:08:41+00:00",
+    "last_checked_at": "2026-12-09T04:08:41+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Automatic and Efficient Customization of Neural Networks for ML Applications"
+  },
+  "processed_at": "2026-12-09T04:08:41+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e2908da0eb93",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e2908da0eb934093-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2503.19622",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2503.19622",
+    "identity_tokens": [
+      "arXiv:2503.19622"
+    ],
+    "reason": "要旨を確認した結果、本論文はビデオ理解における大規模マルチモーダルモデルの幻覚を測るベンチマークHAVENを構築し緩和を論じる能力評価であるもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T04:08:41+00:00",
+    "last_checked_at": "2026-12-09T04:08:41+00:00",
+    "linked_from": [],
+    "title": "Exploring Hallucination of Large Multimodal Models in Video Understanding: Benchmark, Analysis and Mitigation"
+  },
+  "processed_at": "2026-12-09T04:08:41+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e2908da0eb93",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
