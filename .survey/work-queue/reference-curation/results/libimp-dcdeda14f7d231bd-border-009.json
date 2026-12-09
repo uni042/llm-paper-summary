@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-dcdeda14f7d231bd-border-009",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/tce.2024.3378706",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/tce.2024.3378706",
+    "identity_tokens": [
+      "DOI:10.1109/tce.2024.3378706"
+    ],
+    "reason": "要旨を確認した結果、本論文は「nowadays, the systolic-array based accelerator has been used widely for the neural-network applications」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚モデル・学習側・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+    "first_checked_at": "2026-12-09T08:42:14+00:00",
+    "last_checked_at": "2026-12-09T08:42:14+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Dynamic Precision-Scalable Thermal Mapping Algorithm for Three Dimensional Systolic-Array Based Neural Network Accelerator"
+  },
+  "processed_at": "2026-12-09T08:42:14+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-dcdeda14f7d2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
