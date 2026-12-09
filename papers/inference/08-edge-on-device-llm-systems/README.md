@@ -606,7 +606,7 @@
 
 - **2025-11 · [On-Demand Multi-Task Sparsity for Efficient Large-Model Deployment on Edge Devices](2025-2511.19986-on-demand-multi-task-sparsity-for-efficient-large-model-deployment-on-ed.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
-  重みをブロック単位に分け、タスク間でスパース構造を揃えて切替え時の差分読み込みだけにする枠組み。実車エッジ環境でタスク切替えを平均6.6倍超高速化し、精度を維持した。
+  重みをブロック単位に分割し、タスク間でスキップするブロックを揃えて切替え時の差分読み込みだけにし、遷移統計で次タスクのブロックをCPUメモリへ先読みする枠組み。実車のRTX 3090環境で切替え遅延96.1〜240.6ミリ秒とGPUメモリ最大46%削減を、精度を保ったまま達成した。
 
 - **2025-11 · [Joint Partitioning and Placement of Foundation Models for Real-Time Edge AI](2025-2512.01039-joint-partitioning-and-placement-of-foundation-models-for-real-time-edge.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
