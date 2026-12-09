@@ -100,6 +100,20 @@ b11888からb11912までの差分を追加。すべてpre-release開発ビルド
 
 一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b11901 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11905 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11909 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11910 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11912
 
+## 2026-12-09 — llama.cpp b13084〜b13129（開発ビルド）
+
+b13083の続き。開発ビルドは b13129（2026-12-09、確認時点〈2026-12-09 22:15 UTC〉で最新）まで進んだ（b13083→b13129の差分は46 commit。この帯でrelease tagが付いたのは b13084・b13085・b13086・b13088・b13089・b13090・b13091・b13093・b13095・b13097・b13098・b13099・b13101・b13104・b13105・b13107・b13111・b13115・b13120・b13121・b13122・b13129）。いずれもpre-releaseの開発ビルドであり正式版ではない（正式版はv1.1.1のまま）。番号の範囲であって全番号にreleaseがある意味ではない。重要変更だけを拾う。
+
+- **CUDA / GDN系fusion**: gated delta net向けに、conv stateと入力のCONCAT・conv state store・SSM_CONV・SILUを単一CUDA kernel（ssm_conv_state_f32）へ融合し、q/kのRMS_NORM・SCALEとgate chain・betaのSIGMOIDをGDN kernelのprologueへ畳み込んだ（b13088）。GDN prolog fusionはwarp32でない機器向けにCUDA / HIPでも有効化（b13115）。あわせてCUDA fusionの重なり検査に「書込み前に全て読み切るsource」を許すmay_alias指定を入れ、RMS_NORM + MUL + ROPE融合がnorm入力＝出力tensorの場合に却下されなくなった（b13098）。rms_norm_mul_rope融合はmrope / imropeへも拡大（b13104）。
+- **Vulkan backend**: topk_moeのargmax走査をregister常駐化し、expert数が160・288・384級でもexpert配列がlocal memoryへspillしないよう境界を experts_per_thread × WARP_SIZE へ変更（b13120）。mul_mat_vecのループ順序を変更し、ARM Mali G720ではMMVQ pathよりdequant pathを優先（b13107）。実験的（experimental）なPowerVR GPU対応も追加（b13097）。
+- **ROCm / Vulkan（GCN）**: RADV driver使用時のGCN向けi-quant / K-quant行列積で128x128 large tileを使うよう変更し、MAC当たりのshared memory trafficを半減、prefill batch sizeで最大16%高速化（release記載の測定はRADV / Vega 20のみ。AMDVLK・proprietary driverはmedium tileのまま、対象外の量子化型は従来tileへ残す）（b13121）。
+- **DeepSeek-V4系**: SIGMOID -> SCALE -> DSV4_HC_POST融合patternを追加し、qwen4expが生成する同chainがVulkanでも再び融合されるよう修正（b13122）。qwen4expはcontiguous QKV射影へ移行（b13111）。
+- **Inkling 2**: relative-position bias計算を単一CUDA kernelへ融合（b13129、PR #33726）。
+- **SYCL**: XMX enablement第2弾として型対応を完了（b13093。12-07の第1弾の続き）。
+- **server / memory**: router modeで、model instanceがload中にファイルをdownloadする際の進捗・結果を中継し、clientが /models/sse で表示できるようにした（b13084）。context checkpointの間引きを、slot内checkpoint数が n_ctx_checkpoints 未満でもmin-step spacingで適用するよう変更し、長い会話でprompt cache内のrecurrent state保持量を削減（b13101）。Apple platformではstate blobをmmap割当てとし、解放した大blockがprocess footprintに残って server が --cache-ram を約3 GB超過する問題を修正（b13105）。model load中のstop要求を保持する修正（b13091）、RPC clientのgraph uid cache修正（b13095）等も含む。
+
+一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b13129 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13084 ; https://github.com/ggml-org/llama.cpp/compare/b13083...b13129
+
 ## 2026-12-08 — llama.cpp b13057〜b13083（開発ビルド）
 
 b13056の続き。開発ビルドは b13083（2026-12-08 21:04 UTC）まで進んだ（b13056→b13083の差分は27 commit。この帯でrelease tagが付いたのは b13059・b13065・b13067・b13068・b13069・b13070・b13071・b13072・b13074・b13075・b13077・b13079・b13081・b13082・b13083）。いずれもpre-releaseの開発ビルドであり正式版ではない（正式版はv1.1.1のまま）。番号の範囲であって全番号にreleaseがある意味ではない。重要変更だけを拾う。

@@ -69,6 +69,11 @@
 
 ## 最新更新
 
+### 2026-12-10 — llama.cpp開発ビルド b13129まで
+
+- **llama.cpp開発ビルド b13084〜b13129（2026-12-09 UTC）**: gated delta net向けCUDA fusion（SSM_CONV等の単一kernel化とGDN prologue畳み込み）、Vulkanのtopk_moe register常駐化とPowerVR実験対応、GCN（RADV）向け128x128 tileでprefill最大16%高速化（Vega 20測定の条件付き値）、DeepSeek-V4系HC_POST融合、Inkling 2のrel-bias CUDA融合、serverのcontext checkpoint間引きとApple向けstate blobのmemory修正等。いずれもpre-releaseで、正式版はv1.1.1のまま。[llama.cpp](inference-engines/llama-cpp/)
+- **モデル新規公開は0件**。その他の監視対象フレームワーク（vLLM v0.35.0 / vLLM-Omni / SGLang v1.0.0 / TensorRT-LLM v1.3.0正式版（1.4系は公開候補版のみ） / TensorRT Edge-LLM / LightLLM / LMDeploy v0.18.0 / ExLlamaV3 v1.7.1 / MLX・MLX-LM / ROCm / DeepSpeed / Megatron系 / torchtitan）と、収録済みLLM系列（Qwen / DeepSeek / Gemma / Llama / Mistral / GLM / Kimi / MiniMax / Phi / Nemotron（nvidia） / GPT / Claude / Gemini / Grok / MiniCPM / StepFun / Liquid AI / Meta Muse / Recursive）に重要更新なし。Ollama v0.40.22正式版（2026-12-08 UTC）は変更が小規模（Inkling 2 MiniのMetal高速化、mlxrunnerのinactive conversation cache永続化、Qwen4のreasoning effort表示）なため記録対象外とした。
+
 ### 2026-12-09 — vLLM v0.35.0／llama.cpp開発ビルド b13083まで
 
 - **vLLM v0.35.0（2026-12-08 UTC、正式版）**: 新モデル対応（Kimi K3.1 Pro、Tencent HY4 / HY4 Flash、Inkling 2 Small / Mini、Nemotron Shortcut、Nemotron Labs Diffusion、LFM3-Omni、MiniCPM5、Granite Docling、ShieldGemma 2等）とDeepSeek-V4.1のA100 / H100対応を追加。既定はPython 3.14、CUDA 13.2.1（FlashInfer 0.7.6.post1）、ROCm 10.1へ移行。Mamba1・DBRX・TeleChat系等の削除を含む。性能値は著者報告・条件付き（GB300のGLM-5.3-FlashでE2E throughput +27.0%等）。[vLLM](inference-engines/vllm/)
