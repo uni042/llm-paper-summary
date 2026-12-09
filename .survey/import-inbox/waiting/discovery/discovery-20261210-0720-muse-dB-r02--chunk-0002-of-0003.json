@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261210-dB-r02::chunk-0002-of-0003",
+  "reference_main_sha": "ec23da4c4a100ba4cfd6e8ef8ba1d20749febae5",
+  "record_count": 20,
+  "origin": "discovery_worklist",
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2311.08505",
+      "identity_tokens": [
+        "arXiv:2311.08505"
+      ],
+      "title": "Semi-Structured Chain-of-Thought: Integrating Multiple Sources of Knowledge for Improved Language Model Reasoning",
+      "reason": "パラメータ記憶・構造化知識・非構造化知識を統合する半構造化プロンプティングによる多段QAの改善であり、プロンプト手法であって推論基盤の機構ではない。",
+      "source_url": "https://arxiv.org/abs/2311.08505",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T07:20:00+09:00",
+      "last_checked_at": "2026-12-10T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 498
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2402.03507",
+      "identity_tokens": [
+        "arXiv:2402.03507"
+      ],
+      "title": "Neural networks for abstraction and reasoning",
+      "reason": "ARC課題に対するニューロシンボリック解法PeARLやLLMの編成を検討する研究であり、抽象推論能力の研究であって推論システムとは無関係である。",
+      "source_url": "https://arxiv.org/abs/2402.03507",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T07:20:00+09:00",
+      "last_checked_at": "2026-12-10T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 499
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2404.15228",
+      "identity_tokens": [
+        "arXiv:2404.15228"
+      ],
+      "title": "Re-Thinking Inverse Graphics With Large Language Models",
+      "reason": "LLMが視覚埋め込みを構造化された3Dシーン表現へ自己回帰的にデコードする逆グラフィックス枠組みIG-LLMであり、3D理解の応用であって推論基盤の機構ではない。",
+      "source_url": "https://arxiv.org/abs/2404.15228",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T07:20:00+09:00",
+      "last_checked_at": "2026-12-10T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 500
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2610.29183",
+      "identity_tokens": [
+        "arXiv:2610.29183"
+      ],
+      "title": "Resuming Vision-Language Inference across Onboard Interruptions",
+      "reason": "中断によってKVキャッシュと活性化が失われる衛星搭載VLM推論に対し、視覚符号化・プリフィル・デコードの状態寿命に応じたフェーズ対応チェックポイントと、層・トークンチャンク両方向の依存関係対応の動的復旧で推論進捗を保持し、再開時の再計算とSSD書き込みを削減する推論実行システムであり、実衛星での72時間運用でも検証されている。",
+      "source_url": "https://arxiv.org/abs/2610.29183",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T07:20:00+09:00",
+      "last_checked_at": "2026-12-10T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 25
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/TCSI.2026.3738032",
+      "identity_tokens": [
+        "DOI:10.1109/TCSI.2026.3738032"
+      ],
+      "title": "A Refresh-Free eDRAM-CIM Accelerator With UniPD Design-Space Exploration for Unified Prefill-Decoding LLM Inference",
+      "reason": "プリフィル（計算律速）とデコード（メモリ律速）の要求の違いを踏まえた設計空間探索のもと、リフレッシュフリーeDRAM-CIMマクロとA6W4グループ量子化・整数域MACを備えた統一プリフィル-デコードLLM推論アクセラレータを22nmで実装し、TTFT・TPOTと推論エネルギーで評価している。",
+      "source_url": "https://doi.org/10.1109/TCSI.2026.3738032",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T07:20:00+09:00",
+      "last_checked_at": "2026-12-10T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 69
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2606.09879",
+      "identity_tokens": [
+        "arXiv:2606.09879"
+      ],
+      "title": "Operator Fusion for LLM Inference on the Tensix Architecture",
+      "reason": "Tenstorrent Tensix上でRMSNormを注意とFFNの行列積へ融合して中間結果のDRAM読み書きとスケジューリング負荷を削減し、NoCマルチキャストで入力と重みを配信するオペレータ融合を、Wormhole実機上のQwen系モデルで評価し、注意で最大37.44%の遅延削減を示している。",
+      "source_url": "https://arxiv.org/abs/2606.09879",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T07:20:00+09:00",
+      "last_checked_at": "2026-12-10T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 71
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.07217",
+      "identity_tokens": [
+        "arXiv:2611.07217"
+      ],
+      "title": "TileQuant: Tile as the Precision-Allocation Unit for LLM Mixed-Precision Post-Training Quantization",
+      "reason": "重みの感度が列の中でも一様でない点に着目し、ハードウェア整列した2Dタイルを精度割当の単位とする混合精度PTQを、活性化ベースと勾配ベースのスコアで構築し、専用カーネルで生成スループット2.66倍を達成する推論量子化手法である。",
+      "source_url": "https://arxiv.org/abs/2611.07217",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T07:20:00+09:00",
+      "last_checked_at": "2026-12-10T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 72
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.17857",
+      "identity_tokens": [
+        "arXiv:2611.17857"
+      ],
+      "title": "Fuse-All MoE Inference Kernel with Load Balancing on TPUs",
+      "reason": "TPU上でトークン収集・専門家射影・ゲート活性化・出力書き込みを融合し中間データをオンチップに保持するMoE推論カーネルであり、プリフィル-デコード分離サービングでの専門家再配置と対称EP8TP2による負荷分散を備え、サービングスループットを最大34.5%改善している。",
+      "source_url": "https://arxiv.org/abs/2611.17857",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T07:20:00+09:00",
+      "last_checked_at": "2026-12-10T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 73
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/AICAS59952.2024.10595874",
+      "identity_tokens": [
+        "DOI:10.1109/AICAS59952.2024.10595874"
+      ],
+      "title": "Real Post-Training Quantization Framework for Resource-Optimized Multiplier in LLMs",
+      "reason": "浮動小数点乗算の仮数ビットを資源律速と捉え、分布ベースの対象選択とMSE量子化でFP6形式を出力するPTQ枠組みと、資源利用を53.2倍削減する専用乗算器を提示しており、LLM推論の量子化とハードウェア資源の双方に直接関わる。",
+      "source_url": "https://doi.org/10.1109/AICAS59952.2024.10595874",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T07:20:00+09:00",
+      "last_checked_at": "2026-12-10T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 75
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/ICCD65941.2025.00022",
+      "identity_tokens": [
+        "DOI:10.1109/ICCD65941.2025.00022"
+      ],
+      "title": "PACE-Lite: Compact and Efficient Piecewise Polynomial Approximation for Transformer Nonlinearity Acceleration",
+      "reason": "Transformerの非線形関数が新たなボトルネックになる点に対し、区分多項式近似の次数と分割数を調整可能な軽量整数データパスPACE-liteを設計し、LLMを含むモデルで近似誤差を評価し、RISC-Vクラスタ統合でスループット44.1倍・エネルギー効率16.7倍を示す推論アクセラレーションである。",
+      "source_url": "https://doi.org/10.1109/ICCD65941.2025.00022",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T07:20:00+09:00",
+      "last_checked_at": "2026-12-10T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 76
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.14391",
+      "identity_tokens": [
+        "arXiv:2509.14391"
+      ],
+      "title": "Q-ROAR: Outlier-Aware Rescaling for RoPE Position Interpolation in Quantized Long-Context LLMs",
+      "reason": "RoPE位置補間とPTQの併用で生じる外れ値シフト等を診断し、周波数帯域ごとのスケールを重み側で調整して量子化された長文脈モデルの精度を回復する手法だが、得られるのは精度回復であり、推論の高速化やメモリ削減をもたらす新たな機構やその測定はない。",
+      "source_url": "https://arxiv.org/abs/2509.14391",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T07:20:00+09:00",
+      "last_checked_at": "2026-12-10T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 77
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1145/3680207.3765696",
+      "identity_tokens": [
+        "DOI:10.1145/3680207.3765696"
+      ],
+      "title": "Poster: MoE2: Optimizing Collaborative Inference for Edge Large Language Models",
+      "reason": "異種エッジデバイス上のLLM群を専門家とみなし、ゲーティングと専門家選択を遅延・エネルギー制約のもとで最適化する協調推論フレームワークMoE2であり、単調性を利用した選択アルゴリズムをJetson OrinとRTX 4090で実装し、予算ごとの最適な遅延-エネルギーのトレードオフを示している。",
+      "source_url": "https://doi.org/10.1145/3680207.3765696",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T07:20:00+09:00",
+      "last_checked_at": "2026-12-10T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 78
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/IWQoS61813.2024.10682929",
+      "identity_tokens": [
+        "DOI:10.1109/IWQoS61813.2024.10682929"
+      ],
+      "title": "Towards Efficient Compound Large Language Model System Serving in the Wild",
+      "reason": "複合LLMシステムのサービングにおける時間的・位相的な不確実性を指摘し、DAGで表した段階への優先度ベーススケジューリングを提案するが、ポスター発表で結果は予備的とされており、スケジューリング機構の詳細や本格的なサービング評価が要旨からは確認できない。",
+      "source_url": "https://doi.org/10.1109/IWQoS61813.2024.10682929",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T07:20:00+09:00",
+      "last_checked_at": "2026-12-10T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 79
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/APSIPAASC63619.2025.10849235",
+      "identity_tokens": [
+        "DOI:10.1109/APSIPAASC63619.2025.10849235"
+      ],
+      "title": "Transformer Attention Matrix Multiplication Design using 4 × 4 Systolic Arrays",
+      "reason": "BERTの自己注意の行列積を4×4シストリックアレイへ並列分割するFPGA設計で、シミュレーションとZybo 7020での合成により66.9%の高速化を示すが、小規模アレイでの設計検討にとどまり、LLM推論システムとしての評価規模が限定的である。",
+      "source_url": "https://doi.org/10.1109/APSIPAASC63619.2025.10849235",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T07:20:00+09:00",
+      "last_checked_at": "2026-12-10T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 80
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/ICCD65941.2025.00084",
+      "identity_tokens": [
+        "DOI:10.1109/ICCD65941.2025.00084"
+      ],
+      "title": "Flame: A Multiplier-Free LLM Accelerator with Dynamic Block Floating Point",
+      "reason": "層適応的な精度探索で動的ブロック浮動小数点の仮数ビット幅を決め、チャネル並べ替えで精度低下を抑え、乗算器フリーの処理ユニットを持つLLM推論アクセラレータFlameをソフトウェア・ハードウェア協調設計し、GPU比で最大6.32倍の高速化と4.04倍のエネルギー効率を示している。",
+      "source_url": "https://doi.org/10.1109/ICCD65941.2025.00084",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T07:20:00+09:00",
+      "last_checked_at": "2026-12-10T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 81
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/TNSE.2026.3747152",
+      "identity_tokens": [
+        "DOI:10.1109/TNSE.2026.3747152"
+      ],
+      "title": "LIVC: Layer-Adaptive Integrity Verification for Efficient and Secure Inter-GPU Network Communication in Distributed LLM Inference",
+      "reason": "分散LLM推論でGPU間を流れる中間活性化の完全性検証について、層ごとの脆弱性に基づく層適応の検証比率でハッシュ計算と再送のオーバーヘッドを下げ、完全検証と比べてエンドツーエンド時間オーバーヘッド率を最大57.88%削減する、分散推論基盤の機構である。",
+      "source_url": "https://doi.org/10.1109/TNSE.2026.3747152",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T07:20:00+09:00",
+      "last_checked_at": "2026-12-10T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 82
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2510.21844",
+      "identity_tokens": [
+        "arXiv:2510.21844"
+      ],
+      "title": "KARIPAP: Quantum-Inspired Tensor Network Compression of Large Language Models Using Infinite Projected Entangled Pair States and Tensor Renormalization Group",
+      "reason": "iPEPSとテンソル繰り込み群による量子着想のテンソルネットワーク圧縮でLLaMA-2 7Bのメモリを最大93%・パラメータを70%削減し、推論の25%高速化を2-3%の精度低下で示しており、層間相関を捉える点で既存の剪定・低ランク・量子化と異なるLLM圧縮手法である。",
+      "source_url": "https://arxiv.org/abs/2510.21844",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T07:20:00+09:00",
+      "last_checked_at": "2026-12-10T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 83
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1145/3770743.3804029",
+      "identity_tokens": [
+        "DOI:10.1145/3770743.3804029"
+      ],
+      "title": "sMoE: Elastic MoE-Based Inference with Serverless Computing via Fine-grained Expert Scaling",
+      "reason": "専門家の人気の偏りと時間変動に対し、MoE推論パイプラインを専門家のDAGとして捉え、DAGNNと層別ポインタネットワークによる深層強化学習で専門家ごとの垂直・水平スケーリングと同時実行数を決めるサーバレスMoE推論の弾性オートスケーラであり、P95レイテンシSLOを満たしつつ提供コストを21.4-39.2%削減している。",
+      "source_url": "https://doi.org/10.1145/3770743.3804029",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T07:20:00+09:00",
+      "last_checked_at": "2026-12-10T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 87
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1016/j.rineng.2026.112807",
+      "identity_tokens": [
+        "DOI:10.1016/j.rineng.2026.112807"
+      ],
+      "title": "An Energy-Efficient FPGA Accelerator for Transformer Inference Using Layer-Wise Precision Optimization",
+      "reason": "INT8のBERT系モデルの215線形層で部分和の蓄積軌跡を実測し、MACアキュムレータの必要ビット幅が理論上の最悪値より小さいことを示して、層ごとの精度最適化によりZCU104での合成でフリップフロップ39%・LUT17%を削減する、Transformer推論FPGAの設計知見と実装である。",
+      "source_url": "https://doi.org/10.1016/j.rineng.2026.112807",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T07:20:00+09:00",
+      "last_checked_at": "2026-12-10T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 101
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2102.08220",
+      "identity_tokens": [
+        "arXiv:2102.08220"
+      ],
+      "title": "Non-Autoregressive Text Generation with Pre-trained Language Models",
+      "reason": "BERTを骨格とする非自己回帰生成と、出力長の柔軟化やratio-firstデコーディングによって生成速度の優位を保ちつつ品質を上げる手法だが、対象は要約・文圧縮・機械翻訳の生成品質であり、現在のLLMサービングにおける推論効率の評価はない。",
+      "source_url": "https://arxiv.org/abs/2102.08220",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T07:20:00+09:00",
+      "last_checked_at": "2026-12-10T07:20:00+09:00",
+      "linked_from": [
+        "worker-worklist discovery_review"
+      ],
+      "worklist_rank": 142
+    }
+  ],
+  "parent_run_key": "muse-20261210-dB-r02",
+  "chunk_index": 2,
+  "chunk_count": 3,
+  "source_record_count": 60
+}
