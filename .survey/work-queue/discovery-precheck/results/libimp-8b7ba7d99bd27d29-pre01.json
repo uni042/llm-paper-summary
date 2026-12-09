@@ -1,0 +1,236 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-8b7ba7d99bd27d29-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-8b7ba7d99bd2",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1007/s11704-026-60010-4",
+    "arXiv:2604.26508"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 2,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "82d3fac0e5801457b53bb78e7366667fecb991bd",
+  "raw_search_result_count": 2,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 2,
+  "provider_progress": {
+    "requested_count": 2,
+    "status_counts": {
+      "allowed": 2,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-09T12:39:31.430710+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1007/s11704-026-60010-4",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2604.26508",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Progressive Semantic Communication for Efficient Edge-Cloud Vision-Language Models",
+      "source_url": "https://arxiv.org/abs/2604.26508",
+      "year": 2026,
+      "published": "2026-04-29",
+      "venue": "arXiv.org",
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Deploying Vision-Language Models (VLMs) on edge devices remains challenging due to their substantial computational and memory demands, which exceed the capabilities of resource-constrained embedded platforms. Conversely, fully offloading inference to the cloud is often impractical in bandwidth-limited environments, where transmitting raw visual data introduces substantial latency overhead. While recent edge-cloud collaborative architectures attempt to partition VLM workloads across devices, they typically rely on transmitting fixed-size representations, lacking adaptability to dynamic network conditions and failing to fully exploit semantic redundancy. In this paper, we propose a progressive semantic communication framework for edge-cloud VLM inference, using a Meta AutoEncoder that compresses visual tokens into adaptive, progressively refinable representations, enabling plug-and-play deployment with off-the-shelf VLMs without additional fine-tuning. This design allows flexible transmission at different information levels, providing a controllable trade-off between communication cost and semantic fidelity. We implement a full end-to-end edge-cloud system comprising an embedded NXP i.MX95 platform and a GPU server, communicating over bandwidth-constrained networks. Experimental results show that, at 1 Mbps uplink, the proposed progressive scheme significantly reduces network latency compared to full-edge and full-cloud solutions, while maintaining high semantic consistency even under high compression. The implementation code will be released upon publication at https://github.com/open-ep/ProSemComVLM.",
+      "identifiers": [
+        "SemanticScholar:ca01a87540bdb50a8fc69c29b8578585f7599112"
+      ],
+      "semantic_scholar_id": "ca01a87540bdb50a8fc69c29b8578585f7599112",
+      "canonical_id": "arXiv:2604.26508",
+      "arxiv_id": "2604.26508",
+      "doi": "10.48550/arXiv.2604.26508",
+      "authors": [
+        "C. Hsu",
+        "Wig Yuan-Cheng Cheng",
+        "C. Papagianni"
+      ],
+      "priority": 104,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 104,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 224,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Balanced and efficient federated inference of large language models",
+      "source_url": "https://doi.org/10.1007/s11704-026-60010-4",
+      "year": 2026,
+      "published": "2026-10-24",
+      "venue": "Frontiers of Computer Science",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": null,
+      "identifiers": [
+        "SemanticScholar:cf4537c44026ab93370a3a968105d4ef2b4ce8ee"
+      ],
+      "semantic_scholar_id": "cf4537c44026ab93370a3a968105d4ef2b4ce8ee",
+      "doi": "10.1007/s11704-026-60010-4",
+      "canonical_id": "DOI:10.1007/s11704-026-60010-4",
+      "authors": [
+        "Lu-Lu Zhang",
+        "Qian Tao",
+        "Zi-Mu Zhou",
+        "Yuan-Yuan Zhang",
+        "Yu-Xiang Wang",
+        "Yong-Xin Tong"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 46,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2604.26508",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2604.26508",
+        "id:SemanticScholar:ca01a87540bdb50a8fc69c29b8578585f7599112",
+        "id:arXiv:2604.26508",
+        "title:progressive semantic communication for efficient edgecloud visionlanguage models",
+        "url:https://arxiv.org/abs/2604.26508"
+      ],
+      "record": {
+        "title": "Progressive Semantic Communication for Efficient Edge-Cloud Vision-Language Models",
+        "source_url": "https://arxiv.org/abs/2604.26508",
+        "year": 2026,
+        "published": "2026-04-29",
+        "venue": "arXiv.org",
+        "citation_count": 4,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Deploying Vision-Language Models (VLMs) on edge devices remains challenging due to their substantial computational and memory demands, which exceed the capabilities of resource-constrained embedded platforms. Conversely, fully offloading inference to the cloud is often impractical in bandwidth-limited environments, where transmitting raw visual data introduces substantial latency overhead. While recent edge-cloud collaborative architectures attempt to partition VLM workloads across devices, they typically rely on transmitting fixed-size representations, lacking adaptability to dynamic network conditions and failing to fully exploit semantic redundancy. In this paper, we propose a progressive semantic communication framework for edge-cloud VLM inference, using a Meta AutoEncoder that compresses visual tokens into adaptive, progressively refinable representations, enabling plug-and-play deployment with off-the-shelf VLMs without additional fine-tuning. This design allows flexible transmission at different information levels, providing a controllable trade-off between communication cost and semantic fidelity. We implement a full end-to-end edge-cloud system comprising an embedded NXP i.MX95 platform and a GPU server, communicating over bandwidth-constrained networks. Experimental results show that, at 1 Mbps uplink, the proposed progressive scheme significantly reduces network latency compared to full-edge and full-cloud solutions, while maintaining high semantic consistency even under high compression. The implementation code will be released upon publication at https://github.com/open-ep/ProSemComVLM.",
+        "identifiers": [
+          "SemanticScholar:ca01a87540bdb50a8fc69c29b8578585f7599112"
+        ],
+        "semantic_scholar_id": "ca01a87540bdb50a8fc69c29b8578585f7599112",
+        "canonical_id": "arXiv:2604.26508",
+        "arxiv_id": "2604.26508",
+        "doi": "10.48550/arXiv.2604.26508",
+        "authors": [
+          "C. Hsu",
+          "Wig Yuan-Cheng Cheng",
+          "C. Papagianni"
+        ],
+        "priority": 104,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 4,
+          "citation_count": 4,
+          "total": 104,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 224,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1007/s11704-026-60010-4",
+      "identity_tokens": [
+        "id:DOI:10.1007/s11704-026-60010-4",
+        "id:SemanticScholar:cf4537c44026ab93370a3a968105d4ef2b4ce8ee",
+        "title:balanced and efficient federated inference of large language models",
+        "url:https://doi.org/10.1007/s11704-026-60010-4"
+      ],
+      "record": {
+        "title": "Balanced and efficient federated inference of large language models",
+        "source_url": "https://doi.org/10.1007/s11704-026-60010-4",
+        "year": 2026,
+        "published": "2026-10-24",
+        "venue": "Frontiers of Computer Science",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": null,
+        "identifiers": [
+          "SemanticScholar:cf4537c44026ab93370a3a968105d4ef2b4ce8ee"
+        ],
+        "semantic_scholar_id": "cf4537c44026ab93370a3a968105d4ef2b4ce8ee",
+        "doi": "10.1007/s11704-026-60010-4",
+        "canonical_id": "DOI:10.1007/s11704-026-60010-4",
+        "authors": [
+          "Lu-Lu Zhang",
+          "Qian Tao",
+          "Zi-Mu Zhou",
+          "Yuan-Yuan Zhang",
+          "Yu-Xiang Wang",
+          "Yong-Xin Tong"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 46,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:a362745fa6f64b93ea5ba2e9038f57e273f8043c5e6a70dfd26a54b8942aa511",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

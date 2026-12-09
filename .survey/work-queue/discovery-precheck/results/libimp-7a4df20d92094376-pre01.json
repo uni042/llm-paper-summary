@@ -1,0 +1,233 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-7a4df20d92094376-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-7a4df20d9209",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2611.08496",
+    "arXiv:2611.20524"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 2,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "82d3fac0e5801457b53bb78e7366667fecb991bd",
+  "raw_search_result_count": 2,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 2,
+  "provider_progress": {
+    "requested_count": 2,
+    "status_counts": {
+      "allowed": 2,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-09T12:39:02.841092+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2611.08496",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.20524",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "MobiInfer: Accelerating On-Device GUI Agents with Workload-Aware Inference",
+      "source_url": "https://arxiv.org/abs/2611.08496",
+      "year": 2026,
+      "published": "2026-08-11",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Mobile GUI agents assist users in executing phone tasks through iterative observe-reason-act loops. However, deploy ing multimodal GUI agents directly on smartphones is challenging due to strict end-to-end latency requirements and significant memory overhead. We observe that GUI-agent work loads exhibit recurring workflows and structured I/O: their prompts contain reusable context, while their outputs follow fixed schemas with phase-dependent predictability. Based on this observation, we present MobiInfer, a workload-aware inference engine for on-device multimodal GUI agents. MobiInfer combines trajectory-aware prefix reuse, phase-indexed vocabulary specialization, and schema-guided speculative decoding to eliminate redundant prefill computation and reduce structured-generation overhead. We implement MobiInfer on top of MNN and evaluate it on AndroidWorld and a real world dataset using three real Android devices. Across the four model-benchmark settings, MobiInfer achieves average speedups of 2.6x in prefill and 2.5x in decoding, reduces end-to-end task latency by 2.4x on average, and cuts total deployment storage by 30%, while limiting task-success degradation to less than one percentage point.",
+      "identifiers": [
+        "SemanticScholar:801a3ecc3388c10d50fda912cec5ed1db521fd80"
+      ],
+      "semantic_scholar_id": "801a3ecc3388c10d50fda912cec5ed1db521fd80",
+      "canonical_id": "arXiv:2611.08496",
+      "arxiv_id": "2611.08496",
+      "authors": [
+        "Si-Ming Chen",
+        "Er-Hu Feng",
+        "Da-Hu Feng",
+        "Yu-Bin Xia"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 120,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "GaugeRoPE: RoPE-Compatible Executable Latent Attention",
+      "source_url": "https://arxiv.org/abs/2611.20524",
+      "year": 2026,
+      "published": "2026-11-16",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Latent KV cache compression reduces memory footprint by mapping historical keys and values into compact representations. However, generic compressed key states require reconstruction to native dimension before applying RoPE and computing attention scores, adding sequence-scaling overhead to the decode path. We characterize when a latent KV representation can serve directly as the execution state of pretrained RoPE. For RoPE-based transformers, exact static linear execution of the rotary key path requires the latent-to-native map to preserve the pretrained RoPE action through an intertwining relation, restricting exact mixing to coordinates that share the same RoPE frequency. Guided by this characterization, we build GaugeRoPE, a training-free executable latent KV representation. It combines a RoPE-compatible carrier that preserves the rotary action with an approximate position-independent residual key--value (RKV) correction for complementary key and value information, both evaluated without per-token dense historical K/V reconstruction. On Mistral-7B, GaugeRoPE achieves $5.85\\times$ KV compression while maintaining quality close to the full-cache baseline. Additional MHA results validate the construction beyond GQA. GaugeRoPE achieves up to $2.48\\times$ the decode throughput of the vanilla uncompressed baseline through direct latent execution.",
+      "identifiers": [
+        "SemanticScholar:5ca5c9d896518c7d6b99d230b7d665956c3dc4f1"
+      ],
+      "semantic_scholar_id": "5ca5c9d896518c7d6b99d230b7d665956c3dc4f1",
+      "canonical_id": "arXiv:2611.20524",
+      "arxiv_id": "2611.20524",
+      "authors": [
+        "Yuan-Hang Gao",
+        "Xiang-Rui Yang",
+        "Ling-Yuan Meng",
+        "Yuan-Feng Chen",
+        "Dong-Sheng Li"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 23,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2611.08496",
+      "identity_tokens": [
+        "id:SemanticScholar:801a3ecc3388c10d50fda912cec5ed1db521fd80",
+        "id:arXiv:2611.08496",
+        "title:mobiinfer accelerating ondevice gui agents with workloadaware inference",
+        "url:https://arxiv.org/abs/2611.08496"
+      ],
+      "record": {
+        "title": "MobiInfer: Accelerating On-Device GUI Agents with Workload-Aware Inference",
+        "source_url": "https://arxiv.org/abs/2611.08496",
+        "year": 2026,
+        "published": "2026-08-11",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Mobile GUI agents assist users in executing phone tasks through iterative observe-reason-act loops. However, deploy ing multimodal GUI agents directly on smartphones is challenging due to strict end-to-end latency requirements and significant memory overhead. We observe that GUI-agent work loads exhibit recurring workflows and structured I/O: their prompts contain reusable context, while their outputs follow fixed schemas with phase-dependent predictability. Based on this observation, we present MobiInfer, a workload-aware inference engine for on-device multimodal GUI agents. MobiInfer combines trajectory-aware prefix reuse, phase-indexed vocabulary specialization, and schema-guided speculative decoding to eliminate redundant prefill computation and reduce structured-generation overhead. We implement MobiInfer on top of MNN and evaluate it on AndroidWorld and a real world dataset using three real Android devices. Across the four model-benchmark settings, MobiInfer achieves average speedups of 2.6x in prefill and 2.5x in decoding, reduces end-to-end task latency by 2.4x on average, and cuts total deployment storage by 30%, while limiting task-success degradation to less than one percentage point.",
+        "identifiers": [
+          "SemanticScholar:801a3ecc3388c10d50fda912cec5ed1db521fd80"
+        ],
+        "semantic_scholar_id": "801a3ecc3388c10d50fda912cec5ed1db521fd80",
+        "canonical_id": "arXiv:2611.08496",
+        "arxiv_id": "2611.08496",
+        "authors": [
+          "Si-Ming Chen",
+          "Er-Hu Feng",
+          "Da-Hu Feng",
+          "Yu-Bin Xia"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 120,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.20524",
+      "identity_tokens": [
+        "id:SemanticScholar:5ca5c9d896518c7d6b99d230b7d665956c3dc4f1",
+        "id:arXiv:2611.20524",
+        "title:gaugerope ropecompatible executable latent attention",
+        "url:https://arxiv.org/abs/2611.20524"
+      ],
+      "record": {
+        "title": "GaugeRoPE: RoPE-Compatible Executable Latent Attention",
+        "source_url": "https://arxiv.org/abs/2611.20524",
+        "year": 2026,
+        "published": "2026-11-16",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Latent KV cache compression reduces memory footprint by mapping historical keys and values into compact representations. However, generic compressed key states require reconstruction to native dimension before applying RoPE and computing attention scores, adding sequence-scaling overhead to the decode path. We characterize when a latent KV representation can serve directly as the execution state of pretrained RoPE. For RoPE-based transformers, exact static linear execution of the rotary key path requires the latent-to-native map to preserve the pretrained RoPE action through an intertwining relation, restricting exact mixing to coordinates that share the same RoPE frequency. Guided by this characterization, we build GaugeRoPE, a training-free executable latent KV representation. It combines a RoPE-compatible carrier that preserves the rotary action with an approximate position-independent residual key--value (RKV) correction for complementary key and value information, both evaluated without per-token dense historical K/V reconstruction. On Mistral-7B, GaugeRoPE achieves $5.85\\times$ KV compression while maintaining quality close to the full-cache baseline. Additional MHA results validate the construction beyond GQA. GaugeRoPE achieves up to $2.48\\times$ the decode throughput of the vanilla uncompressed baseline through direct latent execution.",
+        "identifiers": [
+          "SemanticScholar:5ca5c9d896518c7d6b99d230b7d665956c3dc4f1"
+        ],
+        "semantic_scholar_id": "5ca5c9d896518c7d6b99d230b7d665956c3dc4f1",
+        "canonical_id": "arXiv:2611.20524",
+        "arxiv_id": "2611.20524",
+        "authors": [
+          "Yuan-Hang Gao",
+          "Xiang-Rui Yang",
+          "Ling-Yuan Meng",
+          "Yuan-Feng Chen",
+          "Dong-Sheng Li"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 23,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:b1cf2862ec80783aef847eb51dcc367cba2acaa5a45ef12b4f9e78b06ce75e9e",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
