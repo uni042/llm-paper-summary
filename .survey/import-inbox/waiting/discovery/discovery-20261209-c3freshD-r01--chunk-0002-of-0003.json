@@ -1,0 +1,314 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261209-c3freshD-r01::chunk-0002-of-0003",
+  "reference_main_sha": "a3aafda09da5c4fd092fa35de91649d2e67daff6",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.10801",
+      "identity_tokens": [
+        "arXiv:2601.10801"
+      ],
+      "title": "Towards tensor network models for low-latency jet tagging on FPGAs",
+      "reason": "要旨冒頭『a systematic study of Tensor Network models for real-time jet tagging in high-energy physics』。高エネルギー物理のジェットタグ付けをFPGAへ実装する応用研究であり、LLM推論とは無関係のためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2601.10801",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T21:15:00+09:00",
+      "last_checked_at": "2026-12-09T21:15:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 355
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/TCC.2026.3685862",
+      "identity_tokens": [
+        "DOI:10.1109/TCC.2026.3685862"
+      ],
+      "title": "HASE: Hardware-Aware Scheduling for Inference Tasks in Heterogeneous GPU Clusters",
+      "reason": "要旨冒頭『When processing large-scale co-located inference workloads in heterogeneous GPU clusters』。異種GPUクラスタ上の推論タスクについてカーネルレベルレイテンシ予測とハイブリッド配置戦略でスケジューリングする枠組みであり、推論スケジューリングへの直接の貢献が確認できるためacceptとした。",
+      "source_url": "https://doi.org/10.1109/TCC.2026.3685862",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T21:15:00+09:00",
+      "last_checked_at": "2026-12-09T21:15:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 359
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.04434",
+      "identity_tokens": [
+        "arXiv:2606.04434"
+      ],
+      "title": "Hyper-ICL: Attention Calibration with Hyperbolic Anchor Distillation for Multimodal In-Context Learning",
+      "reason": "要旨冒頭『Multimodal In-Context Learning has emerged as a practical inference paradigm for Multimodal Large Language Models』。推論時にデモンストレーションを不要化する注意較正アダプタでICLのレイテンシと不安定性に対処するが、機構の中心は学習ベースの適応でありサービング機構は薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2606.04434",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T21:15:00+09:00",
+      "last_checked_at": "2026-12-09T21:15:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 363
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.3390/s22072665",
+      "identity_tokens": [
+        "DOI:10.3390/s22072665"
+      ],
+      "title": "A Systematic Literature Review on Distributed Machine Learning in Edge Computing",
+      "reason": "要旨冒頭『Distributed edge intelligence is a disruptive research area』。エッジでの分散機械学習についてキャッシュ・学習・推論・オフロードを横断する文献レビューであり、推論配置の論点を含むが総説にとどまるためborderlineとした。",
+      "source_url": "https://doi.org/10.3390/s22072665",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T21:15:00+09:00",
+      "last_checked_at": "2026-12-09T21:15:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 367
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2202.12429",
+      "identity_tokens": [
+        "arXiv:2202.12429"
+      ],
+      "title": "Bagpipe: Accelerating Deep Recommendation Model Training",
+      "reason": "要旨冒頭『Deep learning based recommendation models are widely used』。推薦モデルの学習における埋め込みアクセスをキャッシュと先読みで高速化する学習システムであり、推論ではないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2202.12429",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T21:15:00+09:00",
+      "last_checked_at": "2026-12-09T21:15:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 371
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2306.04451",
+      "identity_tokens": [
+        "arXiv:2306.04451"
+      ],
+      "title": "Referring Expression Comprehension Using Language Adaptive Inference",
+      "reason": "要旨冒頭『referring expression comprehension aims to locate specific objects referred to by natural language expressions』。参照表現理解モデルの動的サブネット化という視覚応用の効率化であり、LLM推論への貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2306.04451",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T21:15:00+09:00",
+      "last_checked_at": "2026-12-09T21:15:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 375
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2010.04116",
+      "identity_tokens": [
+        "arXiv:2010.04116"
+      ],
+      "title": "Interlocking Backpropagation: Improving depthwise model-parallelism",
+      "reason": "要旨冒頭『The number of parameters in state of the art neural networks has drastically increased』。モデル並列学習の資源利用率を改善する相互連動バックプロパゲーションという学習方式の提案であり、推論ではないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2010.04116",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T21:15:00+09:00",
+      "last_checked_at": "2026-12-09T21:15:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 379
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2008.08445",
+      "identity_tokens": [
+        "arXiv:2008.08445"
+      ],
+      "title": "Domain-specific Communication Optimization for Distributed DNN Training",
+      "reason": "要旨冒頭『Communication overhead poses an important obstacle to distributed DNN training』。分散DNN学習の通信をパケットレベル優先制御で最適化する学習側の研究であり、推論ではないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2008.08445",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T21:15:00+09:00",
+      "last_checked_at": "2026-12-09T21:15:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 383
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3607918",
+      "identity_tokens": [
+        "DOI:10.1145/3607918"
+      ],
+      "title": "Keep in Balance: Runtime-reconfigurable Intermittent Deep Inference",
+      "reason": "要旨冒頭『Intermittent deep neural network inference is a promising technique to enable intelligent applications on tiny devices』。環境発電で動く極小デバイス上の間欠的DNN推論をランタイム再構成する手法であり、オンデバイス推論に関連するがLLM対象ではないためborderlineとした。",
+      "source_url": "https://doi.org/10.1145/3607918",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T21:15:00+09:00",
+      "last_checked_at": "2026-12-09T21:15:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 387
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2111.11581",
+      "identity_tokens": [
+        "arXiv:2111.11581"
+      ],
+      "title": "Automatic Mapping of the Best-Suited DNN Pruning Schemes for Real-Time Mobile Acceleration",
+      "reason": "要旨冒頭『Weight pruning is an effective model compression technique to tackle real-time deep neural network inference on mobile devices』。モバイル実時間推論向け枝刈り方式の自動マッピングであり、推論圧縮に関連するが対象は汎用DNNのためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2111.11581",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T21:15:00+09:00",
+      "last_checked_at": "2026-12-09T21:15:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 391
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2308.11100",
+      "identity_tokens": [
+        "arXiv:2308.11100"
+      ],
+      "title": "Using Early Exits for Fast Inference in Automatic Modulation Classification",
+      "reason": "要旨冒頭『Automatic modulation classification plays a critical role in wireless communications』。無線信号の自動変調分類への早期終了適用という通信応用であり、LLM推論への貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2308.11100",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T21:15:00+09:00",
+      "last_checked_at": "2026-12-09T21:15:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 395
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICCECT68671.2026.11565094",
+      "identity_tokens": [
+        "DOI:10.1109/ICCECT68671.2026.11565094"
+      ],
+      "title": "Lightweight Malware Recognition via Linear Attention Reconstruction and Visual-Prior Guided Pruning",
+      "reason": "要旨冒頭『malware identification techniques based on deep learning visualization face significant challenges』。マルウェア認識という応用向けに線形注意と枝刈りを組み合わせた軽量化であり、応用主目的のためunrelatedとした。",
+      "source_url": "https://doi.org/10.1109/ICCECT68671.2026.11565094",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T21:15:00+09:00",
+      "last_checked_at": "2026-12-09T21:15:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 399
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/IWQoS70441.2026.11661083",
+      "identity_tokens": [
+        "DOI:10.1109/IWQoS70441.2026.11661083"
+      ],
+      "title": "CoInfer: Breaking the Resource Wall for Collaborative Edge Inference",
+      "reason": "要旨冒頭『Deploying large DNNs on edge devices is severely hindered by strict hardware constraints』。異種エッジ環境でモデル分割・デバイス割当・周波数スケーリングを共同最適化する協調推論枠組みであり、分散推論に関連するが対象は汎用DNNのためborderlineとした。",
+      "source_url": "https://doi.org/10.1109/IWQoS70441.2026.11661083",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T21:15:00+09:00",
+      "last_checked_at": "2026-12-09T21:15:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 403
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/TCSI.2025.3649659",
+      "identity_tokens": [
+        "DOI:10.1109/TCSI.2025.3649659"
+      ],
+      "title": "Design of an Aging-Aware Memory With BTI-Mitigated SA and System-Visible Lifetime Management",
+      "reason": "要旨冒頭『The deployment of large language models is critically dependent on the key-value cache』。KVキャッシュ用SRAMのBTI劣化を検出・管理する回路設計であり、KVキャッシュ基盤に直接関係するが主題は信頼性であり推論性能機構ではないためborderlineとした。",
+      "source_url": "https://doi.org/10.1109/TCSI.2025.3649659",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T21:15:00+09:00",
+      "last_checked_at": "2026-12-09T21:15:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 407
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3774934.3786422",
+      "identity_tokens": [
+        "DOI:10.1145/3774934.3786422"
+      ],
+      "title": "ASM-SpMM: Unleashing the Potential of Arm SME for Sparse Matrix Multiplication Acceleration",
+      "reason": "要旨冒頭『Sparse Matrix-Matrix Multiplication is a core kernel in scientific computing, data analytics, and artificial intelligence』。Arm SME向けSpMMカーネルの最適化でGNN推論の事例評価を含むが、LLM推論固有のカーネルではなく汎用行列演算のためborderlineとした。",
+      "source_url": "https://doi.org/10.1145/3774934.3786422",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T21:15:00+09:00",
+      "last_checked_at": "2026-12-09T21:15:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 411
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.14778/3819518.3819539",
+      "identity_tokens": [
+        "DOI:10.14778/3819518.3819539"
+      ],
+      "title": "HarborMaster: Rollback Detection for Trusted Distributed Computing",
+      "reason": "要旨冒頭『Trusted Execution Environments provide strong confidentiality and integrity guarantees to distributed data processing』。TEE分散計算のロールバック検出システムであり、推論とは無関係のためunrelatedとした。",
+      "source_url": "https://doi.org/10.14778/3819518.3819539",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T21:15:00+09:00",
+      "last_checked_at": "2026-12-09T21:15:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 415
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2212.05122",
+      "identity_tokens": [
+        "arXiv:2212.05122"
+      ],
+      "title": "All-in-One: A Highly Representative DNN Pruning Framework for Edge Devices with Dynamic Power Management",
+      "reason": "要旨冒頭『During the deployment of deep neural networks on edge devices』。DVFSによる周波数変動下で単一重みから複数枝刈り率のモデルを表すエッジ向け枝刈り枠組みであり、オンデバイス推論に関連するが汎用DNN対象のためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2212.05122",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T21:15:00+09:00",
+      "last_checked_at": "2026-12-09T21:15:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 419
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2606.12411",
+      "identity_tokens": [
+        "arXiv:2606.12411"
+      ],
+      "title": "Context-Driven Incremental Compression for Multi-Turn Dialogue Generation",
+      "reason": "要旨冒頭『Modern conversational agents condition on an ever-growing dialogue history at each turn, incurring redundant attention and encoding costs』。多ターン対話の文脈をスレッド単位の圧縮状態として増分管理し注意・符号化コストを削減する文脈圧縮手法であり、LLM推論効率への直接の貢献が確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2606.12411",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T21:15:00+09:00",
+      "last_checked_at": "2026-12-09T21:15:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 427
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.25650",
+      "identity_tokens": [
+        "arXiv:2607.25650"
+      ],
+      "title": "PowerScale: Energy-Efficient Geo-Distributed Model Training with Federated Datacenter Power",
+      "reason": "要旨冒頭『The power demands of large-scale AI training increasingly exceed the capacity of any single data center』。地理分散学習のエネルギー効率を階層集約で改善する学習システムであり、推論ではないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2607.25650",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T21:15:00+09:00",
+      "last_checked_at": "2026-12-09T21:15:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 431
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.02522",
+      "identity_tokens": [
+        "arXiv:2610.02522"
+      ],
+      "title": "Beaver: Elastic GPU Sharing between ML and Latency-Critical vRAN Workloads",
+      "reason": "要旨冒頭『AI-and-RAN seeks to co-locate virtualized radio access network workloads and AI services on shared GPUs』。vRANとAIサービスのGPU共有でLLMサービング吞吐を保つ資源管理システムであり、推論を含む共有機構だが主題は無線ワークロード保護のためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2610.02522",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T21:15:00+09:00",
+      "last_checked_at": "2026-12-09T21:15:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 435
+    }
+  ],
+  "parent_run_key": "muse-20261209-c3freshD-r01",
+  "chunk_index": 2,
+  "chunk_count": 3,
+  "source_record_count": 60
+}
