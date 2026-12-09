@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6d268a91aeb6b6ea-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:ac27d9bdf0ef7e8c25090d68e8e958f7e6c6c213",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:ac27d9bdf0ef7e8c25090d68e8e958f7e6c6c213",
+    "identity_tokens": [
+      "SemanticScholar:ac27d9bdf0ef7e8c25090d68e8e958f7e6c6c213"
+    ],
+    "reason": "再試行でarXiv経由の要旨を取得した結果、本レコードはベイジアンネットワークや影響図を用いた確率推論を知識ベースシステムで扱う古典的な内容であり、LLM推論システムへの技術的貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T08:21:11+00:00",
+    "last_checked_at": "2026-12-09T08:21:11+00:00",
+    "linked_from": [],
+    "title": "Knowledge-Based Systems"
+  },
+  "processed_at": "2026-12-09T08:21:11+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6d268a91aeb6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

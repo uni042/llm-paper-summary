@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-06d8f3cd4f177bb8-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:a84e36b5e5a018203c1d8d8f4c631c18b9c2430a",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:a84e36b5e5a018203c1d8d8f4c631c18b9c2430a",
+    "identity_tokens": [
+      "SemanticScholar:a84e36b5e5a018203c1d8d8f4c631c18b9c2430a"
+    ],
+    "reason": "タイトルを確認した結果、本レコードは大学リポジトリ名のみをタイトルとする非論文レコードであり、論文としての主題自体が存在しないことがタイトルから明白であるため、タイトル先行走査でunrelatedとした。",
+    "first_checked_at": "2026-12-09T08:21:10+00:00",
+    "last_checked_at": "2026-12-09T08:21:10+00:00",
+    "linked_from": [],
+    "title": "BYU ScholarsArchive BYU ScholarsArchive"
+  },
+  "processed_at": "2026-12-09T08:21:10+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-06d8f3cd4f17",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

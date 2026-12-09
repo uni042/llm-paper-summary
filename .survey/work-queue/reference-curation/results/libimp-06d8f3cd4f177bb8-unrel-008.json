@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-06d8f3cd4f177bb8-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:d3e6f03cd1217a897b3405b21c22b8dd001bbade",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:d3e6f03cd1217a897b3405b21c22b8dd001bbade",
+    "identity_tokens": [
+      "SemanticScholar:d3e6f03cd1217a897b3405b21c22b8dd001bbade"
+    ],
+    "reason": "タイトルを確認した結果、本レコードは意図発見という対話NLPの応用タスクが主題であり、LLM推論システムとは無関係なことがタイトル自体に明示されているため、タイトル先行走査でunrelatedとした。",
+    "first_checked_at": "2026-12-09T08:21:10+00:00",
+    "last_checked_at": "2026-12-09T08:21:10+00:00",
+    "linked_from": [],
+    "title": "I NTENT GPT: F EW - SHOT I NTENT D ISCOVERY WITH"
+  },
+  "processed_at": "2026-12-09T08:21:10+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-06d8f3cd4f17",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

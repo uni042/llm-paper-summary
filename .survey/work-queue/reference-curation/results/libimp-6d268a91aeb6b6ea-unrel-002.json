@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6d268a91aeb6b6ea-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:0300d2f5058e0258b0381797183ead39c284a543",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:0300d2f5058e0258b0381797183ead39c284a543",
+    "identity_tokens": [
+      "SemanticScholar:0300d2f5058e0258b0381797183ead39c284a543"
+    ],
+    "reason": "再試行でarXiv経由の要旨を取得した結果、本レコードは学術誌Future Generation Computer Systems自体の沿革と位置づけを紹介する記事であり、論文としての技術的貢献はなくLLM推論システムとは無関係なためunrelatedとした。",
+    "first_checked_at": "2026-12-09T08:21:11+00:00",
+    "last_checked_at": "2026-12-09T08:21:11+00:00",
+    "linked_from": [],
+    "title": "Future Generation Computer Systems"
+  },
+  "processed_at": "2026-12-09T08:21:11+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6d268a91aeb6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

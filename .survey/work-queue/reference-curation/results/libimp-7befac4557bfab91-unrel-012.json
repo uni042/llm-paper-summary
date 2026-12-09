@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7befac4557bfab91-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1007/s00521-024-10967-9",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1007/s00521-024-10967-9",
+    "identity_tokens": [
+      "DOI:10.1007/s00521-024-10967-9"
+    ],
+    "reason": "署名型・異常型侵入検知へのMoE統合が主題で、CPSセキュリティという異分野応用がタイトル自体に明示されているためタイトル除外とした。",
+    "first_checked_at": "2026-12-09T08:21:11+00:00",
+    "last_checked_at": "2026-12-09T08:21:11+00:00",
+    "linked_from": [],
+    "title": "Integrating contextual intelligence with mixture of experts for signature and anomaly-based intrusion detection in CPS security"
+  },
+  "processed_at": "2026-12-09T08:21:11+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7befac4557bf",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
