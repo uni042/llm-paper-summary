@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3ed7c7c4fb35671b-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2512.23258",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2512.23258",
+    "identity_tokens": [
+      "arXiv:2512.23258"
+    ],
+    "reason": "要旨を確認した結果、本論文は拡散Transformerのキャッシュ型高速化について、時間ステップとキャッシュ間隔で決まる累積誤差を事前に定義し忠実度を最適化するプラグインCEMを提案するもので、推論高速化として関連するが対象は画像・映像生成の拡散モデルでありLLM推論への貢献は転用可能性にとどまるためborderlineとした。",
+    "first_checked_at": "2026-12-09T04:26:59+00:00",
+    "last_checked_at": "2026-12-09T04:26:59+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Plug-and-Play Fidelity Optimization for Diffusion Transformer Acceleration via Cumulative Error Minimization"
+  },
+  "processed_at": "2026-12-09T04:26:59+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3ed7c7c4fb35",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

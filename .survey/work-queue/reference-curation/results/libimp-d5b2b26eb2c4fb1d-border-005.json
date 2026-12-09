@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d5b2b26eb2c4fb1d-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2310.02544",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2310.02544",
+    "identity_tokens": [
+      "arXiv:2310.02544"
+    ],
+    "reason": "要旨を確認した結果、本論文は適応的に計算量を変える推論効率化Vision Transformerに対し、計算量と消費電力を最大化させる普遍的敵対的パッチSlowFormerが成立することを示す攻撃研究であり、推論効率化機構の脆弱性という点で関連するが対象は視覚モデルで防御も限定的なためborderlineとした。",
+    "first_checked_at": "2026-12-09T04:27:01+00:00",
+    "last_checked_at": "2026-12-09T04:27:01+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "SlowFormer: Universal Adversarial Patch for Attack on Compute and Energy Efficiency of Inference Efficient Vision Transformers"
+  },
+  "processed_at": "2026-12-09T04:27:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d5b2b26eb2c4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

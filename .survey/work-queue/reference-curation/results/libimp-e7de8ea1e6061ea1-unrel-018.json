@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e7de8ea1e6061ea1-unrel-018",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2504.06738",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2504.06738",
+    "identity_tokens": [
+      "arXiv:2504.06738"
+    ],
+    "reason": "要旨を確認した結果、本論文はVision Transformerの注意シンク現象を層整合型符号器・復号器アーキテクチャEDITで緩和する視覚モデル研究であり、LLM推論システムへの貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T04:27:02+00:00",
+    "last_checked_at": "2026-12-09T04:27:02+00:00",
+    "linked_from": [],
+    "title": "EDIT: enhancing vision transformers by mitigating attention sink through an encoder-decoder architecture"
+  },
+  "processed_at": "2026-12-09T04:27:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e7de8ea1e606",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

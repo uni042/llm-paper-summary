@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e7de8ea1e6061ea1-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2411.00969",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2411.00969",
+    "identity_tokens": [
+      "arXiv:2411.00969"
+    ],
+    "reason": "要旨を確認した結果、本論文は大規模事前学習Transformerのデプロイ時のパラメータ数削減を目的に、混合ガウス事前分布で正則化するマグニチュード剪定MGPPを提案するもので、推論配置向け圧縮として関連するが評価はNLPタスクの精度中心であり推論速度やメモリの実測による貢献は薄いためborderlineとした。",
+    "first_checked_at": "2026-12-09T04:27:02+00:00",
+    "last_checked_at": "2026-12-09T04:27:02+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Magnitude Pruning of Large Pretrained Transformer Models with a Mixture Gaussian Prior"
+  },
+  "processed_at": "2026-12-09T04:27:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e7de8ea1e606",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9fda5cbc8b2d89d2-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2312.00843",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2312.00843",
+    "identity_tokens": [
+      "arXiv:2312.00843"
+    ],
+    "reason": "要旨を確認した結果、本論文はLLMの分散学習についてハードウェア・データ・モデルの観点から脆弱性を論じ頑健な分散学習基盤の構成要素を議論する研究であり、対象は学習基盤のセキュリティであって推論への貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T04:27:01+00:00",
+    "last_checked_at": "2026-12-09T04:27:01+00:00",
+    "linked_from": [],
+    "title": "Exploring the Robustness of Decentralized Training for Large Language Models"
+  },
+  "processed_at": "2026-12-09T04:27:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9fda5cbc8b2d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

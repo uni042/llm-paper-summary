@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3ed7c7c4fb35671b-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/access.2025.3630967",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/access.2025.3630967",
+    "identity_tokens": [
+      "DOI:10.1109/access.2025.3630967"
+    ],
+    "reason": "要旨を確認した結果、本論文はグラフ注意自己符号器でマルチエージェント対話の文脈管理を行うGraphMindを提案する対話システムの応用研究であり、推論実行系への技術的貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T04:26:59+00:00",
+    "last_checked_at": "2026-12-09T04:26:59+00:00",
+    "linked_from": [],
+    "title": "GraphMind: Context-Aware Multi-Agent Systems With Graph Attention Autoencoder and Large Language Model Integration"
+  },
+  "processed_at": "2026-12-09T04:26:59+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3ed7c7c4fb35",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7529a651f56c2f9d-border-009",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/access.2021.3065406",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/access.2021.3065406",
+    "identity_tokens": [
+      "DOI:10.1109/access.2021.3065406"
+    ],
+    "reason": "要旨を確認した結果、本論文は損失地形の曲率に基づく反復剪定で疎ネットワークを最初から学習するRouletteを提案するもので、動機はエッジ配置での空間と推論時間の制約であり推論効率と関連するが手法の中心は学習中の剪定でありLLM推論への適用は示されていないためborderlineとした。",
+    "first_checked_at": "2026-12-09T04:27:00+00:00",
+    "last_checked_at": "2026-12-09T04:27:00+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Roulette: A Pruning Framework to Train a Sparse Neural Network From Scratch"
+  },
+  "processed_at": "2026-12-09T04:27:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7529a651f56c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

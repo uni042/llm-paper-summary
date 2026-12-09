@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7529a651f56c2f9d-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/icbaie59714.2023.10281350",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/icbaie59714.2023.10281350",
+    "identity_tokens": [
+      "DOI:10.1109/icbaie59714.2023.10281350"
+    ],
+    "reason": "要旨を確認した結果、本論文は消化器疾患認識のために疎注意を持つ双方向Transformerを適用する医用画像診断の応用研究であり、LLM推論システムへの貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T04:27:00+00:00",
+    "last_checked_at": "2026-12-09T04:27:00+00:00",
+    "linked_from": [],
+    "title": "Bidirectional Transformer with Sparse Attention for Gastrointestinal Disease Recognition"
+  },
+  "processed_at": "2026-12-09T04:27:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7529a651f56c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

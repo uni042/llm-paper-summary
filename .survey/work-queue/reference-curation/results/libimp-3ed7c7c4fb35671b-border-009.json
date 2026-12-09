@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3ed7c7c4fb35671b-border-009",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2510.27206",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2510.27206",
+    "identity_tokens": [
+      "arXiv:2510.27206"
+    ],
+    "reason": "要旨を確認した結果、本論文はLLMのパーソナライゼーションのために利用者データからサンプル単位のステアリングベクトルを生成して順伝播へ注入する推論時パーソナライゼーション枠組みFintsを提案するもので、推論時の介入機構として関連するが対象は振る舞いの適応でありサービング効率への貢献は薄いためborderlineとした。",
+    "first_checked_at": "2026-12-09T04:26:59+00:00",
+    "last_checked_at": "2026-12-09T04:26:59+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Fints: Efficient Inference-Time Personalization for LLMs with Fine-Grained Instance-Tailored Steering"
+  },
+  "processed_at": "2026-12-09T04:26:59+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3ed7c7c4fb35",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

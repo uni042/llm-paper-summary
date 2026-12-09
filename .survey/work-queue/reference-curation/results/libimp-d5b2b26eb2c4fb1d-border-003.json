@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d5b2b26eb2c4fb1d-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2009.00278",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2009.00278",
+    "identity_tokens": [
+      "arXiv:2009.00278"
+    ],
+    "reason": "要旨を確認した結果、本論文はエッジ推論向けDNN設計最適化について、デバイス固有だった性能予測器をデバイス間で再利用して探索をスケールさせるポスター論文であり、エッジ推論の最適化と関連するが内容は設計探索の効率化でLLM推論への直接の貢献は薄いためborderlineとした。",
+    "first_checked_at": "2026-12-09T04:27:01+00:00",
+    "last_checked_at": "2026-12-09T04:27:01+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Poster: Scaling Up Deep Neural Network optimization for Edge Inference†"
+  },
+  "processed_at": "2026-12-09T04:27:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d5b2b26eb2c4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
