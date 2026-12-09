@@ -1,0 +1,314 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261209-c4freshD-r01::chunk-0003-of-0003",
+  "reference_main_sha": "5d48dce6ea6c2e2bbcee95b2b50eb663ad2d00df",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.08037",
+      "identity_tokens": [
+        "arXiv:2605.08037"
+      ],
+      "title": "Beyond Pairs: Your Language Model is Secretly Optimizing a Preference Graph",
+      "reason": "要旨は複数ロールアウトの選好構造を活かすため選好グラフ上のGraphDPOを提案するアライメント学習法であり、学習側の最適化で推論機構への貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2605.08037",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 425
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.01464",
+      "identity_tokens": [
+        "arXiv:2606.01464"
+      ],
+      "title": "Cross-lingual Self-Consistency for Multilingual Reasoning with Language Models",
+      "reason": "要旨は言語間で同一問題への回答一致を強制する教師なしRLで多言語推論を強化する学習手法であり、学習側の改善で推論実行機構への貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2606.01464",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 429
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.25561",
+      "identity_tokens": [
+        "arXiv:2606.25561"
+      ],
+      "title": "CrypFormBench: Benchmarking Formal Analysis Capability of Large Language Models for Cryptographic Schemes",
+      "reason": "要旨は暗号スキームの形式解析能力をScyther等のツール利用含め評価するCrypFormBenchベンチマークであり、推論システムとは対象領域が異なるためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2606.25561",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 433
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.00727",
+      "identity_tokens": [
+        "arXiv:2609.00727"
+      ],
+      "title": "Heard but Not Heeded: Paralinguistic Information Encoding and Loss in Audio-Language Models",
+      "reason": "要旨はWhisperやQwen系音声言語モデルで副言語情報が符号化され失われる過程を機構的に分析する研究であり、音声理解の分析で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2609.00727",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 437
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/TCE.2026.3663581",
+      "identity_tokens": [
+        "DOI:10.1109/TCE.2026.3663581"
+      ],
+      "title": "LLM-Enhanced Explanatory Signals for Improved API Recommendation in Consumer Electronics Software Development",
+      "reason": "要旨は家電ソフトウェア開発で候補API一覧に説明信号を付ける推薦枠組みであり、開発支援の応用でLLM推論システムの実行機構への貢献はないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1109/TCE.2026.3663581",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 441
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1609/aaai.v40i38.40456",
+      "identity_tokens": [
+        "DOI:10.1609/aaai.v40i38.40456"
+      ],
+      "title": "Query-Efficient Domain Knowledge Stealing Against Large Language Models",
+      "reason": "要旨は高コストでレート制限のあるLLMインタフェースから対象領域の知識を少ないクエリで抽出する知識窃取手法の研究であり、推論システムの機構は扱っていないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1609/aaai.v40i38.40456",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 445
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.10416",
+      "identity_tokens": [
+        "arXiv:2601.10416"
+      ],
+      "title": "LLMdoctor: Token-Level Flow-Guided Preference Optimization for Efficient Test-Time Alignment of Large Language Models",
+      "reason": "要旨は患者・医師パラダイムでトークンレベルの報酬取得と流れ誘導を統合し、微調整なしのテスト時アライメントLLMdoctorを提案するが、目的は整合性であり推論効率の機構は副次的なためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2601.10416",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 449
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.03454",
+      "identity_tokens": [
+        "arXiv:2602.03454"
+      ],
+      "title": "Contextualized Visual Personalization in Vision-Language Models",
+      "reason": "要旨はユーザの視覚的経験と結び付ける文脈化された視覚パーソナライゼーションを課題として定式化しCoViPを提案するVLM応用であり、推論機構への貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2602.03454",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 453
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.22727",
+      "identity_tokens": [
+        "arXiv:2602.22727"
+      ],
+      "title": "HulluEdit: Single-Pass Evidence-Consistent Subspace Editing for Mitigating Hallucinations in Large Vision-Language Models",
+      "reason": "要旨は参照モデルや複数フォワードを要する既存法に対し、隠れ状態を直交部分空間へ分解する単一パスの推論時編集HulluEditを提案するが、目的は幻覚緩和であり効率機構としての貢献は薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2602.22727",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 457
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.15045",
+      "identity_tokens": [
+        "arXiv:2603.15045"
+      ],
+      "title": "LLMs and Speech: Integration vs. Combination",
+      "reason": "要旨は音響モデルとLLMの緊密統合と浅い融合を標記単位やサイズで比較するASR研究であり、音声認識モデルの統合方式が主題でLLM推論システムへの貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2603.15045",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 461
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.06171",
+      "identity_tokens": [
+        "arXiv:2604.06171"
+      ],
+      "title": "LLM-Augmented Knowledge Base Construction for Root Cause Analysis",
+      "reason": "要旨は通信ネットワーク障害の根本原因分析に向け微調整・RAG・ハイブリッドの三方式で知識ベース構築を評価する応用研究であり、推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2604.06171",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 465
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.24477",
+      "identity_tokens": [
+        "arXiv:2604.24477"
+      ],
+      "title": "GAMMAF: A Common Framework for Graph-Based Anomaly Monitoring Benchmarking in LLM Multi-Agent Systems",
+      "reason": "要旨はプロンプト感染等の攻撃に晒されるLLMマルチエージェント系向けにグラフ異常監視の学習・評価環境GAMMAFを提供するベンチマークであり、推論機構への貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2604.24477",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 469
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.27379",
+      "identity_tokens": [
+        "arXiv:2605.27379"
+      ],
+      "title": "Soro: A Lightweight Foundation Model and Chatbot for Tajik",
+      "reason": "要旨はGemma 3へタジク語のみの継続事前学習と指示調整を行い低リソース環境向け会話モデルSoroを構築する研究であり、推論システムへの貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2605.27379",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 477
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.27359",
+      "identity_tokens": [
+        "arXiv:2606.27359"
+      ],
+      "title": "When are likely answers right? On Sequence Probability and Correctness in LLMs",
+      "reason": "要旨はトークンレベルと系列レベルの確率を寄せるデコーディング手法群の成否が系列確率と正しさの一致に依存することを多層に定量化する分析であり、デコード方針に関わるが機構の提案ではないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2606.27359",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 481
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.01556",
+      "identity_tokens": [
+        "arXiv:2608.01556"
+      ],
+      "title": "Rethinking Personalized Reward Modeling for LLMs under Preference Heterogeneity via Group-Debiased Federated Learning",
+      "reason": "要旨は選好の異質性下で連合学習により報酬モデルを個人化する手法を再考する学習研究であり、推論実行機構ではなくアライメント学習が主題のためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2608.01556",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 485
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/2575-8411.2026.00032",
+      "identity_tokens": [
+        "DOI:10.1109/2575-8411.2026.00032"
+      ],
+      "title": "EDAgent: A Concurrent Orchestration Method for Collaborative LLM Multi-Agent System",
+      "reason": "要旨はDAG等の既存オーケストレーションが実行順序を事前依存に硬く結合する問題に対し、同時実行を狙うEDAgentの協調方式を述べるが、LLM推論の実行基盤ではなくエージェント編成層の提案のためborderlineとした。",
+      "source_url": "https://doi.org/10.1109/2575-8411.2026.00032",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 493
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/TC.2022.3145164",
+      "identity_tokens": [
+        "DOI:10.1109/TC.2022.3145164"
+      ],
+      "title": "ParaX : Bandwidth-Efficient Instance Assignment for DL on Multi-NUMA Many-Core CPUs",
+      "reason": "要旨は多NUMA多コアCPU上で層ごとのバリアがDL計算のスケーラビリティを妨げる原因を分析し帯域効率のよいインスタンス割当てParaXを提案するが、対象は学習を含むDL全般でLLM推論特化ではないためborderlineとした。",
+      "source_url": "https://doi.org/10.1109/TC.2022.3145164",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 233
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:1910.05885",
+      "identity_tokens": [
+        "arXiv:1910.05885"
+      ],
+      "title": "Parallelized Training of Restricted Boltzmann Machines Using Markov-Chain Monte Carlo Methods",
+      "reason": "要旨はMCMCによるRBM学習をHorovodで分散並列化し学習時間とスケーリング効率を示す研究であり、学習単独の高速化で推論機構への貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/1910.05885",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 237
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2412.07971",
+      "identity_tokens": [
+        "arXiv:2412.07971"
+      ],
+      "title": "Effectiveness of Distributed Gradient Descent with Local Steps for Overparameterized Models",
+      "reason": "要旨は局所ステップ付き分散勾配降下（FedAvg）が補間領域でどう振る舞うかを論じる分散学習の理論研究であり、推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2412.07971",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 241
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/AIxSET65682.2025.00030",
+      "identity_tokens": [
+        "DOI:10.1109/AIxSET65682.2025.00030"
+      ],
+      "title": "Industrial Case Study: Cost-Efficient Use of Cloud Spot Instances for Distributed DNN Training",
+      "reason": "要旨は特許分野企業がRayによる分散DNN学習のコストをクラウドのスポットインスタンスで削減した産業事例であり、対象は学習基盤の運用で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1109/AIxSET65682.2025.00030",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 245
+    }
+  ],
+  "parent_run_key": "muse-20261209-c4freshD-r01",
+  "chunk_index": 3,
+  "chunk_count": 3,
+  "source_record_count": 60
+}

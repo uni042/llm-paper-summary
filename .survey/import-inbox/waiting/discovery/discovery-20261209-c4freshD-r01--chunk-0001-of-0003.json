@@ -1,0 +1,314 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261209-c4freshD-r01::chunk-0001-of-0003",
+  "reference_main_sha": "5d48dce6ea6c2e2bbcee95b2b50eb663ad2d00df",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/NER61569.2025.11588947",
+      "identity_tokens": [
+        "DOI:10.1109/NER61569.2025.11588947"
+      ],
+      "title": "Toward Lightweight and Fast Inference Neural Decoder Design Using Quantization-Aware Training: A Simulation Study",
+      "reason": "要旨はBCI向け神経デコーダLFADSを8bit整数へ量子化しQATで推論速度と軽量化を狙うが、対象は脳信号デコード応用でシミュレーション評価に留まりLLM推論への貢献は薄いためborderlineとした。",
+      "source_url": "https://doi.org/10.1109/NER61569.2025.11588947",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 233
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.48550/arXiv.2312.01581",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2312.01581"
+      ],
+      "title": "Signed Binarization: Unlocking Efficiency Through Repetition-Sparsity Trade-Off",
+      "reason": "要旨はエッジ向けDNN推論の効率を repetition-sparsity trade-off で説明し、推論システムと量子化を統合する共設計枠組みPLUMで推論効率を改善すると述べ、推論向け量子化の直接の貢献が確認できるためacceptとした。",
+      "source_url": "https://doi.org/10.48550/arXiv.2312.01581",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 237
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2410.04056",
+      "identity_tokens": [
+        "arXiv:2410.04056"
+      ],
+      "title": "RetCompletion:High-Speed Inference Image Completion with Retentive Network",
+      "reason": "要旨はRetNetを画像補完へ応用し双方向融合と単方向ピクセル更新で復元する二段階枠組みであり、主目的は画像補完タスクの品質と速度でLLM推論システムへの直接の貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2410.04056",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 241
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ACCESS.2026.3746630",
+      "identity_tokens": [
+        "DOI:10.1109/ACCESS.2026.3746630"
+      ],
+      "title": "Fully Homomorphic Encryption and Artificial Intelligence: A Review of Architectures, Optimizations, and Distributed Privacy",
+      "reason": "要旨は完全準同型暗号の遅延・暗号文膨張・帯域ボトルネックとGPU/FPGA/ASIC加速を概観するレビューで、暗号化推論に隣接するがLLM推論機構の具体的提案ではないためborderlineとした。",
+      "source_url": "https://doi.org/10.1109/ACCESS.2026.3746630",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 245
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/HiPCW66559.2025.00072",
+      "identity_tokens": [
+        "DOI:10.1109/HiPCW66559.2025.00072"
+      ],
+      "title": "Accelerating Triton convolutions by exposing Shared Memory to the Programmer",
+      "reason": "要旨はTritonのブロックAPIに共有メモリ露出を加え畳み込みカーネルを高速化する方向を示し、GPUカーネル実行そのものの性能改善を扱うため推論カーネルへの直接の貢献としてacceptとした。",
+      "source_url": "https://doi.org/10.1109/HiPCW66559.2025.00072",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 249
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/IJCNN54540.2023.10191729",
+      "identity_tokens": [
+        "DOI:10.1109/IJCNN54540.2023.10191729"
+      ],
+      "title": "DenseStream: A Novel Data Representation for Gradient Sparsification in Distributed Synchronous SGD Algorithms",
+      "reason": "要旨はデータ並列学習のAllGather通信量とスケーラビリティを勾配スパース化の表現DenseStreamで改善する学習側の提案であり、推論実行への直接の貢献はないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1109/IJCNN54540.2023.10191729",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 253
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/VLSI-SoC62099.2024.10767824",
+      "identity_tokens": [
+        "DOI:10.1109/VLSI-SoC62099.2024.10767824"
+      ],
+      "title": "APPAMM: Memory Management for IPsec Application on Heterogeneous SoCs",
+      "reason": "要旨はIPsecアプリケーションのメモリトレース特性化とヘテロジニアスSoC上のメモリ管理シミュレーション基盤であり、対象はネットワークセキュリティ処理で推論システムとは無関係なためunrelatedとした。",
+      "source_url": "https://doi.org/10.1109/VLSI-SoC62099.2024.10767824",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 257
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.4236/jamp.2024.124077",
+      "identity_tokens": [
+        "DOI:10.4236/jamp.2024.124077"
+      ],
+      "title": "Fully Distributed Learning for Deep Random Vector Functional-Link Networks",
+      "reason": "要旨はモバイル機器に分散したデータでの深層RVFLNの分散学習アルゴリズムを論じる学習側の研究であり、推論・サービング機構への直接の貢献は確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.4236/jamp.2024.124077",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 261
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2412.00408",
+      "identity_tokens": [
+        "arXiv:2412.00408"
+      ],
+      "title": "QuAKE: Speeding up Model Inference Using Quick and Approximate Kernels for Exponential Non-Linearities",
+      "reason": "要旨はTransformer推論計算で大きな割合を占めるSoftmax等の指数非線形をIEEE-754表現の性質で近似する演算子群QuAKEを提案し、専用ハードなしで推論を高速化するためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2412.00408",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 265
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:1712.05055",
+      "identity_tokens": [
+        "arXiv:1712.05055"
+      ],
+      "title": "MentorNet: Learning Data-Driven Curriculum for Very Deep Neural Networks on Corrupted Labels",
+      "reason": "要旨は破損ラベル下でStudentNetの学習を案内するデータ駆動カリキュラムをMentorNetに学ばせる学習手法であり、推論時の機構には触れていないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/1712.05055",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 269
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2209.11515",
+      "identity_tokens": [
+        "arXiv:2209.11515"
+      ],
+      "title": "Large Language Models are Few-shot Testers: Exploring LLM-based General Bug Reproduction",
+      "reason": "要旨はLLMを少数ショットテスタとしてバグレポート再現テスト生成に使うソフトウェア工学応用の実証研究であり、推論システムへの技術的貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2209.11515",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 281
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2102.02017",
+      "identity_tokens": [
+        "arXiv:2102.02017"
+      ],
+      "title": "Studying the Usage of Text-To-Text Transfer Transformer to Support Code-Related Tasks",
+      "reason": "要旨はT5をバグ修正やコメント生成等のコード関連タスクへ適用した利用実態の研究であり、モデルの推論実行機構そのものは対象外であるためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2102.02017",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 285
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:1908.06315",
+      "identity_tokens": [
+        "arXiv:1908.06315"
+      ],
+      "title": "Implicit Deep Learning",
+      "reason": "要旨は固定点方程式で隠れ特徴を陰に定義する予測規則として深層学習を一般化する理論枠組みで、推論の定式化には関わるが実行システムや効率機構の提案ではないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/1908.06315",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 293
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1038/s41586-026-10689-z",
+      "identity_tokens": [
+        "DOI:10.1038/s41586-026-10689-z"
+      ],
+      "title": "Universal cell embedding provides a foundation model for cell biology",
+      "reason": "要旨は単一細胞トランスクリプトームで自己教師あり学習したuniversal cell embedding基盤モデルUCEの細胞生物学応用であり、LLM推論システムとは対象領域が異なるためunrelatedとした。",
+      "source_url": "https://doi.org/10.1038/s41586-026-10689-z",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 301
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1007/s41019-025-00296-9",
+      "identity_tokens": [
+        "DOI:10.1007/s41019-025-00296-9"
+      ],
+      "title": "LLM-Based Agents for Tool Learning: A Survey",
+      "reason": "要旨はLLMとツールを統合するtool learningエージェントの分類と課題を整理するサーベイであり、推論・サービングの実行機構への貢献は確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1007/s41019-025-00296-9",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 309
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2310.10467",
+      "identity_tokens": [
+        "arXiv:2310.10467"
+      ],
+      "title": "Stance Detection with Collaborative Role-Infused LLM-Based Agents",
+      "reason": "要旨は役割を注入したLLMエージェント群の協調でスタンス検出を行うNLP応用であり、推論システムの効率や実行機構を扱っていないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2310.10467",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 313
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2407.12994",
+      "identity_tokens": [
+        "arXiv:2407.12994"
+      ],
+      "title": "A Survey of Prompt Engineering Methods in Large Language Models for Different NLP Tasks",
+      "reason": "要旨はNLPタスク別のプロンプトエンジニアリング手法を整理するサーベイで、再学習なしに能力を引き出す技法集であり推論実行機構への貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2407.12994",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 317
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2410.05643",
+      "identity_tokens": [
+        "arXiv:2410.05643"
+      ],
+      "title": "TRACE: Temporal Grounding Video LLM via Causal Event Modeling",
+      "reason": "要旨は因果イベントモデリングで動画LLMの時間的グラウンディングを行う動画理解手法であり、推論システムではなくタスク性能の改善が主目的のためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2410.05643",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 321
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.08169",
+      "identity_tokens": [
+        "arXiv:2602.08169"
+      ],
+      "title": "Spherical Steering: Geometry-Aware Activation Rotation for Language Models",
+      "reason": "要旨は推論時の活性化加算が隠れ状態の大きさを壊す問題に対し、目標方向への球面回転で大きさを保つSpherical Steeringを提案するが、対象は挙動制御であり推論効率の機構ではないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2602.08169",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 325
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2210.17236",
+      "identity_tokens": [
+        "arXiv:2210.17236"
+      ],
+      "title": "When Language Model Meets Private Library",
+      "reason": "要旨はAPI文書を用いて未学習のプライベートライブラリ向けコード生成を可能にする枠組みであり、コード生成タスクの応用で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2210.17236",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 329
+    }
+  ],
+  "parent_run_key": "muse-20261209-c4freshD-r01",
+  "chunk_index": 1,
+  "chunk_count": 3,
+  "source_record_count": 60
+}

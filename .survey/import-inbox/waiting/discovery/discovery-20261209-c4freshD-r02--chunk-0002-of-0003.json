@@ -1,0 +1,314 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261209-c4freshD-r02::chunk-0002-of-0003",
+  "reference_main_sha": "5d48dce6ea6c2e2bbcee95b2b50eb663ad2d00df",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2112.05112",
+      "identity_tokens": [
+        "arXiv:2112.05112"
+      ],
+      "title": "BLT: Bidirectional Layout Transformer for Controllable Layout Generation",
+      "reason": "要旨は非自己回帰Transformerで下書きを反復精緻化するレイアウト生成モデルBLTであり、グラフィックデザイン生成の応用で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2112.05112",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 345
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.23934",
+      "identity_tokens": [
+        "arXiv:2603.23934"
+      ],
+      "title": "Revealing Multi-View Hallucination in Large Vision-Language Models",
+      "reason": "要旨は多視点入力での視覚干渉による多視点幻覚MVHのベンチマーク4.8k件を構築し分析する研究であり、推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2603.23934",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 349
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.22874",
+      "identity_tokens": [
+        "arXiv:2610.22874"
+      ],
+      "title": "Identify, Classify, Act: Per-Instruction Controlled Compliance for LLMs over External Data",
+      "reason": "要旨は外部文書に混在する正当な指示と敵対的注入を指示単位で識別・分類する制御された遵守の枠組みであり、プロンプトセキュリティの応用で推論基盤の機構ではないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2610.22874",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 353
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.13993",
+      "identity_tokens": [
+        "arXiv:2602.13993"
+      ],
+      "title": "Elastic Diffusion Transformer",
+      "reason": "要旨は生成過程の計算需要の変動に応じ計算能力を適応させるElastic Diffusion Transformerで拡散推論を加速するが、対象は画像生成モデルでありLLM推論への直接の貢献は薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2602.13993",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 357
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.24195",
+      "identity_tokens": [
+        "arXiv:2602.24195"
+      ],
+      "title": "Uncertainty Quantification for Multimodal Large Language Models with Incoherence-adjusted Semantic Volume",
+      "reason": "要旨は外部ツール不要で効率的とされるMLLM向け不確実性定量化UMPIREを提案する評価手法であり、効率は副次的で推論システム機構の提案ではないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2602.24195",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 361
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.10508",
+      "identity_tokens": [
+        "arXiv:2604.10508"
+      ],
+      "title": "How Many Tries Does It Take? Iterative Self-Repair in LLM Code Generation Across Model Scales and Benchmarks",
+      "reason": "要旨は7モデルで実行エラーを返す反復自己修復を最大5回まで評価するコード生成の実証研究であり、推論システムの機構提案ではなく利用形態の測定のためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2604.10508",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 369
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.10384",
+      "identity_tokens": [
+        "arXiv:2603.10384"
+      ],
+      "title": "Beyond Scalars: Evaluating and Understanding LLM Reasoning via Geometric Progress and Stability",
+      "reason": "要旨は推論トレースを進展と安定性の幾何学的運動学で評価するTRACEDを提案する推論品質評価の研究であり、推論システムの実行機構は扱っていないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2603.10384",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 373
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.28864",
+      "identity_tokens": [
+        "arXiv:2606.28864"
+      ],
+      "title": "On Test-Time Scaling for Vision-Language Models",
+      "reason": "要旨はLLM向けテスト時スケーリング手法がLVLMへ転移するかを初めて包括的に調べる研究で、推論時計算の使い方に関わるが新規の実行機構ではなく分析に留まるためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2606.28864",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 377
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2501.18492",
+      "identity_tokens": [
+        "arXiv:2501.18492"
+      ],
+      "title": "GuardReasoner: Towards Reasoning-based LLM Safeguards",
+      "reason": "要旨は127K件の推論ステップ付きデータでガードモデルに推論を学習させるGuardReasonerであり、安全ガードモデルの学習法で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2501.18492",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 381
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.12414",
+      "identity_tokens": [
+        "arXiv:2602.12414"
+      ],
+      "title": "propella-1: Multi-Property Document Annotation for LLM Data Curation at Scale",
+      "reason": "要旨は単一スコアの品質分類に代わり18特性で文書を注釈する小型多言語モデルpropella-1による事前学習データキュレーションの研究であり、推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2602.12414",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 385
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.13997",
+      "identity_tokens": [
+        "arXiv:2604.13997"
+      ],
+      "title": "Quantifying Memorization Advantage in Code LLMs",
+      "reason": "要旨は摂動によりコードLLMの暗記優位を定量化しデータ漏洩を検出する評価手法の研究であり、推論システムの実行機構は扱っていないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2604.13997",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 389
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.3390/bioengineering13010125",
+      "identity_tokens": [
+        "DOI:10.3390/bioengineering13010125"
+      ],
+      "title": "PMR-Q&A: Development of a Bilingual Expert-Evaluated Question–Answer Dataset for Large Language Models in Physical Medicine and Rehabilitation",
+      "reason": "要旨は理学療法・リハビリ分野の書籍や論文から専門家評価付き二言語QAデータセットPMR-Q&Aを構築する研究であり、医療データ整備が主題で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://doi.org/10.3390/bioengineering13010125",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 393
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.09574",
+      "identity_tokens": [
+        "arXiv:2602.09574"
+      ],
+      "title": "Aligning Tree-Search Policies with Fixed Token Budgets in Test-Time Scaling of LLMs",
+      "reason": "要旨は固定トークン予算の下で探索方針を残予算に合わせる予算誘導MCTSデコーディングBG-MCTSを提案しデコード制御に直接関わるが、主眼は推論品質と予算配分であり実行効率の機構は薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2602.09574",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 397
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.02545",
+      "identity_tokens": [
+        "arXiv:2605.02545"
+      ],
+      "title": "Strategy-Aware Optimization Modeling with Reasoning LLMs",
+      "reason": "要旨は最適化モデリングの戦略を明示したデータと選好学習で推論LLMを訓練するSAGEであり、数理最適化応用の学習法で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2605.02545",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 401
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.04029",
+      "identity_tokens": [
+        "arXiv:2607.04029"
+      ],
+      "title": "CrossHallu: Do Hallucination Signals Generalize Across Languages and Domains in Large Language Model's Internals?",
+      "reason": "要旨は内部表現から学習した幻覚検出信号が言語や領域を跨いで一般化するかを評価するCrossHallu研究であり、推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2607.04029",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 405
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:1908.07062",
+      "identity_tokens": [
+        "arXiv:1908.07062"
+      ],
+      "title": "Recurrent Neural Networks: An Embedded Computing Perspective",
+      "reason": "要旨は時系列・系列データ向けRNNを組込み機器で実行する際の計算・メモリ制約と克服法をレビューするが、対象はRNNの組込み実装全般であり現代のLLM推論システムとの距離があるためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/1908.07062",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 409
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.14479",
+      "identity_tokens": [
+        "arXiv:2601.14479"
+      ],
+      "title": "Can LLM Reasoning Be Trusted? A Comparative Study: Using Human Benchmarking on Statistical Tasks",
+      "reason": "要旨は統計課題で微調整したオープンLLMの推論能力を人間の成績と比較する実証研究であり、推論システムの機構は扱っていないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2601.14479",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 413
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.23668",
+      "identity_tokens": [
+        "arXiv:2602.23668"
+      ],
+      "title": "PseudoAct: Leveraging Pseudocode Synthesis for Flexible Planning and Action Control in Large Language Model Agents",
+      "reason": "要旨は増え続ける実行履歴に条件付けるReActの冗長なツール使用と高いトークン消費に対し、疑似コード合成による計画と行動制御PseudoActを提案するが、対象はエージェントの振る舞い層で推論基盤ではないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2602.23668",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 417
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.19564",
+      "identity_tokens": [
+        "arXiv:2603.19564"
+      ],
+      "title": "Wearable Foundation Models Should Go Beyond Static Encoders",
+      "reason": "要旨は短い時間窓を静的エンコーダで写像する現行ウェアラブル基盤モデルの限界を論じるポジション論文であり、健康モニタリング応用で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2603.19564",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 421
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.02459",
+      "identity_tokens": [
+        "arXiv:2606.02459"
+      ],
+      "title": "Active Exploring like a Pigeon: Reinforcing Spatial Reasoning via Agentic Vision-Language Models",
+      "reason": "要旨は動的認知マップを永続メモリとして保持するエージェント型パイプラインでVLMの空間推論を強化学習する研究であり、推論内容の改善が主題で実行機構への貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2606.02459",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T23:40:00+09:00",
+      "last_checked_at": "2026-12-09T23:40:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 429
+    }
+  ],
+  "parent_run_key": "muse-20261209-c4freshD-r02",
+  "chunk_index": 2,
+  "chunk_count": 3,
+  "source_record_count": 60
+}
