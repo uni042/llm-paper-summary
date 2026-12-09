@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "F-PoT: An Algorithm-Hardware Co-Design Framework for Ultra-Low-Bit Power-of-Two Transformer Quantization on Edge Devices",
+      "source_url": "https://doi.org/10.1145/3841358.3841413",
+      "year": 2026,
+      "published": "2026-07-17",
+      "venue": "Proceedings of the 9th International Conference on Machine Learning and Machine Intelligence",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Ultra-low-bit Power-of-Two (PoT) quantization eliminates the need for hardware multipliers, making it a critical enabler for deploying Transformers on edge devices; however, it frequently suffers from severe accuracy degradation. This study first reveals the architectural dependencies inherent in PoT quantization: while Hessian-based error diffusion helps vision models maintain accuracy, Hadamard feature smoothing in Large Language Models (LLMs) ironically triggers global error pollution from outliers. This is due to the extreme sparsity of the PoT numerical space, which ultimately leads to an inevitable collapse in accuracy. Having clarified these theoretical limitations, this paper proposes the F-PoT co-design framework, specifically targeting computation-intensive linear layers, to fully unlock the hardware benefits of PoT. This framework features a unified 8/6/4-bit quantization strategy that completely replaces energy-intensive Multiply-Accumulate (MAC) units with \"dual continuous shift-add\" and lightweight \"single-shift\" architectures. Evaluations on a 40 nm ASIC demonstrate that, within a 32×32 processing array, the F-PoT-4 significantly reduces chip area by 27.9% and power consumption by 34.2% compared to a standard INT8 baseline.",
+      "identifiers": [
+        "SemanticScholar:8fb16104354d069aa83e6645ddf743bce4638327"
+      ],
+      "semantic_scholar_id": "8fb16104354d069aa83e6645ddf743bce4638327",
+      "doi": "10.1145/3841358.3841413",
+      "canonical_id": "DOI:10.1145/3841358.3841413",
+      "authors": [
+        "Yu-Chieh Huang",
+        "Jun-Xian Shen",
+        "Che-Chi Li",
+        "Chen-Pei Hsu",
+        "Yu-Ju Chen",
+        "Ming-Yi Lin"
+      ],
+      "priority": 20,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 10,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 20,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 145,
+        "matched_prestigious_venue": "International Conference on Machine Learning"
+      },
+      "reason": "要旨を確認した結果、本論文はエッジTransformer向けに超低ビットの2の冪（PoT）量子化とハードウェアを協調設計し、乗算器なし推論を可能にするF-PoTを提案・報告しており、LLM推論システムへの直接の技術的貢献が一次要旨で具体的に確認できるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-e2d875270440",
+    "round": "libimp-e2d875270440865f-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-e2d875270440865f-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-e2d875270440865f-pre01.json",
+    "receipt": "sha256:b0d79e4e6e90dd70c710653948cd475618c642929188ad6a422c05adee62cdb4"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-e2d875270440",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

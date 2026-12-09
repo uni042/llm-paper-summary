@@ -1,0 +1,89 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261209-dD-r05::provider-gap",
+  "reference_main_sha": "1cf1d34362a3c9aca9cc0d854a147731f506d108",
+  "record_count": 4,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2405.17485",
+      "identity_tokens": [
+        "arXiv:2405.17485"
+      ],
+      "title": "Comet: A Communication-efficient and Performant Approximation for Private Transformer Inference",
+      "reason": "要旨を確認した結果、本論文はクラウド上のTransformer推論を秘密計算で実行するため、通信効率と性能を両立させる私的推論の近似手法Cometを提案・報告しており、LLM推論システムへの直接の技術的貢献が一次要旨で具体的に確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2405.17485",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:35:00+09:00",
+      "last_checked_at": "2026-12-09T07:35:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-0ed2662d9eee-iron-private-inference-on-transformers.md"
+      ],
+      "worklist_rank": 477
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/AICAS69579.2026.11762144",
+      "identity_tokens": [
+        "DOI:10.1109/AICAS69579.2026.11762144"
+      ],
+      "title": "ELLME: A 280-Tokens/s Real-Time FPGA LLM Accelerator for End-to-End Qwen-2.5 Inference",
+      "reason": "要旨を確認した結果、本論文はQwen-2.5のエンドツーエンド推論を280トークン/秒で実行するFPGA製LLMアクセラレータELLMEを提案・報告しており、LLM推論システムへの直接の技術的貢献が一次要旨で具体的に確認できるためacceptとした。",
+      "source_url": "https://doi.org/10.1109/AICAS69579.2026.11762144",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:35:00+09:00",
+      "last_checked_at": "2026-12-09T07:35:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2022-37529f12d426-efa-trans-an-efficient-and-flexible-acceleration-architecture-for-transf.md"
+      ],
+      "worklist_rank": 487
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/FCCM68464.2026.00065",
+      "identity_tokens": [
+        "DOI:10.1109/FCCM68464.2026.00065"
+      ],
+      "title": "TileFuse: Fused Mixed-Precision Kernels for Quantized LLM Inference on AMD XDNA2 NPUs",
+      "reason": "要旨を確認した結果、本論文はAMD XDNA2 NPU向けにW4A16等の混合精度量子化LLM推論を直接実行する融合カーネルライブラリTileFuseを提案・報告しており、LLM推論システムへの直接の技術的貢献が一次要旨で具体的に確認できるためacceptとした。",
+      "source_url": "https://doi.org/10.1109/FCCM68464.2026.00065",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:35:00+09:00",
+      "last_checked_at": "2026-12-09T07:35:00+09:00",
+      "linked_from": [
+        "papers/inference/16-weight-quantization-compression/2023-2306.00978-awq.md"
+      ],
+      "worklist_rank": 491
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/ICCIDS69108.2026.11407680",
+      "identity_tokens": [
+        "DOI:10.1109/ICCIDS69108.2026.11407680"
+      ],
+      "title": "AHQ: Adaptive HyperNetwork Quantization for Edge Deployment of Large Language Models",
+      "reason": "要旨を確認した結果、本論文はハイパーネットワークで量子化を適応化し、資源制約デバイスへLLMを配置可能にするエッジ向け量子化手法AHQを提案・報告しており、LLM推論システムへの直接の技術的貢献が一次要旨で具体的に確認できるためacceptとした。",
+      "source_url": "https://doi.org/10.1109/ICCIDS69108.2026.11407680",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T07:35:00+09:00",
+      "last_checked_at": "2026-12-09T07:35:00+09:00",
+      "linked_from": [
+        "papers/inference/16-weight-quantization-compression/2022-2208.07339-llm-int8-8-bit-matrix-multiplication-for-transformers-at-scale.md"
+      ],
+      "worklist_rank": 493
+    }
+  ],
+  "parent_run_key": "muse-20261209-dD-r05",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 26,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261209-0735-muse-dD-r05--chunk-0001-of-0002.json",
+  "provider_gap_ids": [
+    "DOI:10.1109/aicas69579.2026.11762144",
+    "DOI:10.1109/fccm68464.2026.00065",
+    "DOI:10.1109/iccids69108.2026.11407680",
+    "arXiv:2405.17485"
+  ]
+}

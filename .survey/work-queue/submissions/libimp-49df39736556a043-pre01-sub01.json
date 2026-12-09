@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Differentially Private and Communication Efficient Large Language Model Split Inference via Stochastic Quantization and Soft Prompt",
+      "source_url": "https://arxiv.org/abs/2602.11513",
+      "year": 2026,
+      "published": "2026-02-12",
+      "venue": "arXiv.org",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large Language Models (LLMs) have achieved remarkable performance and received significant research interest. The enormous computational demands, however, hinder the local deployment on devices with limited resources. The current prevalent LLM inference paradigms require users to send queries to the service providers for processing, which raises critical privacy concerns. Existing approaches propose to allow the users to obfuscate the token embeddings before transmission and utilize local models for denoising. Nonetheless, transmitting the token embeddings and deploying local models may result in excessive communication and computation overhead, preventing practical implementation. In this work, we propose \\textbf{DEL}, a framework for \\textbf{D}ifferentially private and communication \\textbf{E}fficient \\textbf{L}LM split inference. More specifically, an embedding projection module and a differentially private stochastic quantization mechanism are proposed to reduce the communication overhead in a privacy-preserving manner. To eliminate the need for local models, we adapt soft prompt at the server side to compensate for the utility degradation caused by privacy. To the best of our knowledge, this is the first work that utilizes soft prompt to improve the trade-off between privacy and utility in LLM inference, and extensive experiments on text generation and natural language understanding benchmarks demonstrate the effectiveness of the proposed method.",
+      "identifiers": [
+        "SemanticScholar:7667f108dcf0b44f14cfac7400c0c3b0f73d1356"
+      ],
+      "semantic_scholar_id": "7667f108dcf0b44f14cfac7400c0c3b0f73d1356",
+      "canonical_id": "arXiv:2602.11513",
+      "arxiv_id": "2602.11513",
+      "doi": "10.48550/arXiv.2602.11513",
+      "authors": [
+        "Yu-Jie Gu",
+        "Richeng Jin",
+        "Xiao-Yu Ji",
+        "Yi-Er Jin",
+        "Wen-Yuan Xu"
+      ],
+      "priority": 102,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 102,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 300,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文は確率的量子化とソフトプロンプトにより、差分プライバシーを保ちながら通信量を抑えるLLM分割推論の枠組みを提案・報告しており、LLM推論システムへの直接の技術的貢献が一次要旨で具体的に確認できるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "VitaLLM: A Versatile and Tiny Accelerator for Mixed-Precision LLM Inference on Edge Devices",
+      "source_url": "https://arxiv.org/abs/2605.00320",
+      "year": 2026,
+      "published": "2026-05-01",
+      "venue": "International Symposium on Circuits and Systems",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "We present VitaLLM, a mixed-precision accelerator that enables ternary-weight large language models to run efficiently on edge devices. The design combines two compute cores—a multiplier-free TINT core for ternary–INT projections and a BoothFlex core that reuses a radix-4 Booth datapath for both INT8×INT8 attention and ternary–INT—sustaining utilization without duplicating arrays. A predictive sparse attention mechanism employs a leading-one (LO) surrogate with a comparison-free top-K selector to prune key/value (KV) fetches by roughly 1−K/M for M cached tokens, confining exact attention to K candidates. System-level integration uses head-level pipelining and an absmax-based quantization barrier to standardize cross-core interfaces and overlap nonlinear reductions with linear tiles. A 16nm silicon prototype at 1GHz/0.8V achieves 72.46 tokens/s in decode and 0.88 s prefill (64 tokens) within 0.214 mm2 and 120 KB on-chip memory, while reducing KV traffic and improving utilization in ablations. These results demonstrate practical BitNet b1.58 (3B) inference on edge-class platforms and provide a compact blueprint for future mixed-precision LLM accelerators.",
+      "identifiers": [
+        "SemanticScholar:54775edf6ce2c67f125c516c94f91d4ec310a200"
+      ],
+      "semantic_scholar_id": "54775edf6ce2c67f125c516c94f91d4ec310a200",
+      "canonical_id": "arXiv:2605.00320",
+      "arxiv_id": "2605.00320",
+      "doi": "10.1109/ISCAS66217.2026.11562762",
+      "authors": [
+        "Zi-Han Lin",
+        "T. Chang"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 222,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文は三値重みLLMをエッジで動かすため、三値-INT射影用の乗算器なしコアとINT8注意を兼用するBoothFlexコア、予測的スパース注意を組み合わせた混合精度アクセラレータVitaLLMを提案・報告しており、LLM推論システムへの直接の技術的貢献が一次要旨で具体的に確認できるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Model-as-a-Service in the Wild: Characterizing Production LLM Inference Clusters at Scale",
+      "source_url": "https://doi.org/10.1145/3828523.3857044",
+      "year": 2026,
+      "published": "2026-11-14",
+      "venue": "Proceedings of the 2026 ACM SIGOPS Annual Technical Conference",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language model (LLM) inference has been widely deployed in modern cloud platforms as Model-as-a-Service (MaaS), serving both online and offline applications on shared, heterogeneous GPU clusters. Recent characterization studies have examined request-level workload patterns, but cluster-wide resource patterns and system-level deployment behaviors remain largely unexplored. This missing view is critical for diagnosing production bottlenecks and for understanding whether and how existing inference techniques should be applied in real MaaS systems. In this paper, we analyze a six-month production LLM inference trace from xMaaS, a large-scale MaaS platform with over 100K GPUs. xMaaS provides a detailed system view of cluster resources and their allocation across 300K applications and 70K model variants, enabling a resource-centric analysis across cluster, application, and model levels. Our study characterizes how heterogeneous GPU resources are supplied and utilized, how application resource demand is distributed and evolves over time, and how model variants and serving modes affect resource allocation on heterogeneous hardware. Based on these observations, we further analyze deployment implications and identify open problems for production MaaS systems, which we hope will motivate future research on resource-efficient LLM inference.",
+      "identifiers": [
+        "SemanticScholar:ffe786e247f03ac93d725d2ddc5432ba4da674af"
+      ],
+      "semantic_scholar_id": "ffe786e247f03ac93d725d2ddc5432ba4da674af",
+      "doi": "10.1145/3828523.3857044",
+      "canonical_id": "DOI:10.1145/3828523.3857044",
+      "authors": [
+        "Yin Zheng",
+        "Ling-Yun Yang",
+        "Ying-Hao Yu",
+        "Guo-Dong Yang",
+        "Li-Ping Zhang",
+        "Min-Chen Yu"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 25,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文は共有異種GPUクラスタ上の本番LLM推論クラスタ（Model-as-a-Service）を大規模に実測し、リクエスト単位では見えない資源利用と配置挙動を明らかにする特性評価を提案・報告しており、LLM推論システムへの直接の技術的貢献が一次要旨で具体的に確認できるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-49df39736556",
+    "round": "libimp-49df39736556a043-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 3,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-49df39736556a043-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-49df39736556a043-pre01.json",
+    "receipt": "sha256:67d4b6af9a6815c66265b2fcc11ed0c5c285252e0afbaac9aca2a36cac8e8c5f"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-49df39736556",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
