@@ -1,0 +1,225 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-d97363324288b6b3-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-d97363324288",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1109/iccea65460.2025.11102455",
+    "DOI:10.1109/jiot.2025.3625275"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 2,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "6740b9898a74d3e02988d1e24619bb17d67a04fc",
+  "raw_search_result_count": 2,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 2,
+  "provider_progress": {
+    "requested_count": 2,
+    "status_counts": {
+      "allowed": 2,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-09T14:48:16.547533+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1109/iccea65460.2025.11102455",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1109/jiot.2025.3625275",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Adaptive GPU Resource Allocation in Online Scenarios",
+      "source_url": "https://doi.org/10.1109/ICCEA65460.2025.11102455",
+      "year": 2025,
+      "published": "2025-04-25",
+      "venue": "International Conference Civil Engineering and Architecture",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "With the widespread adoption of GPUs in recommender systems and large-scale deep learning models, increasing model complexity has intensified challenges related to memory constraints and computational efficiency. Traditional static resource allocation strategies—especially those supporting mixed-model deployments on a single GPU—often lead to reduced GPU utilization, lower cache hit rates, and fluctuating inference throughput. To overcome these limitations and the tight supply of heterogeneous GPU cards, this paper proposes a dynamic GPU resource scheduling system based on a feedback-controlled vGASA algorithm. By continuously monitoring model traffic, per-GPU throughput, and load indicators, our system dynamically adjusts resource allocation and reclamation, ensuring that service level agreements (SLAs) are met while maximizing resource utilization. Moreover, the design isolates resources on a one-model-per-GPU basis, thereby eliminating the overhead associated with computational context switching in mixed deployments. The system supports heterogeneous environments with various GPU types (T4, L20, A10, L40) and diverse inference engines (tf-serving, PyTorch, TensorRT). Experimental deployments on more than 100,000 GPUs have demonstrated significant improvements in resource utilization, with cost savings exceeding 500 million RMB. An extension of the scheduling strategy to CPU-based inference clusters has further reduced process switching overhead, achieving additional savings of over 100 million RMB.",
+      "identifiers": [
+        "SemanticScholar:d00795b860eb2b2214f524a7c9a60aa7f63ea8ac"
+      ],
+      "semantic_scholar_id": "d00795b860eb2b2214f524a7c9a60aa7f63ea8ac",
+      "doi": "10.1109/ICCEA65460.2025.11102455",
+      "canonical_id": "DOI:10.1109/ICCEA65460.2025.11102455",
+      "authors": [
+        "Yang Zhou"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 593,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "CacheMoE: Task-Aware Expert Model Caching for Multitask Inference in Distributed Edge IoT Networks",
+      "source_url": "https://doi.org/10.1109/JIOT.2025.3625275",
+      "year": 2025,
+      "published": "2025-12-15",
+      "venue": "IEEE Internet of Things Journal",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Multitask learning (MTL) has emerged as the preferred strategy for integrating artificial intelligence (AI) into the Internet of Things (IoT) environments by enabling a single model to perform multiple related tasks through shared representations. Yet, deploying large-scale MTL models such as vision transformers on resource-constrained devices remains challenging due to their high computational and memory demands. While edge–cloud collaboration offers partial relief via task offloading, it introduces latency and cloud reliance, which are incompatible with delay-sensitive applications. Edge model caching offers a promising alternative by storing frequently used models locally. However, traditional full-model caching is suboptimal for MTL scenarios where only task-specific model components are utilized, leading to unnecessary storage and computation overhead. To address this, we propose CacheMoE, a task-aware expert model caching framework for multitask inference in distributed edge environments. CacheMoE leverages a mixture-of-experts (MoEs) architecture to decompose MTL models into modular, task-specific expert components and selectively caches the most relevant experts across edge nodes (ENs). A dynamic weighted federated learning (DWFL) algorithm is employed to train personalized expert popularity models for each user equipment (UE) in a privacy-preserving and communication-efficient manner. Based on the predicted task demands, we further design a multiagent deep reinforcement learning (MADRL) algorithm to collaboratively determine expert caching decisions across ENs under storage and latency constraints. Experimental results demonstrate that CacheMoE significantly improves the cache hit ratio, reduces cost, latency, and supports scalable, low-latency multitask inference across heterogeneous edge environments.",
+      "identifiers": [
+        "SemanticScholar:a09949ebe6fac80238d75fd9fa9c68d5b5735052"
+      ],
+      "semantic_scholar_id": "a09949ebe6fac80238d75fd9fa9c68d5b5735052",
+      "doi": "10.1109/JIOT.2025.3625275",
+      "canonical_id": "DOI:10.1109/JIOT.2025.3625275",
+      "authors": [
+        "Afsana Kabir Sinthia",
+        "Nosin Ibna Mahbub",
+        "M. N. Sultan",
+        "E. Huh"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 359,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:DOI:10.1109/iccea65460.2025.11102455",
+      "identity_tokens": [
+        "id:DOI:10.1109/iccea65460.2025.11102455",
+        "id:SemanticScholar:d00795b860eb2b2214f524a7c9a60aa7f63ea8ac",
+        "title:adaptive gpu resource allocation in online scenarios",
+        "url:https://doi.org/10.1109/ICCEA65460.2025.11102455"
+      ],
+      "record": {
+        "title": "Adaptive GPU Resource Allocation in Online Scenarios",
+        "source_url": "https://doi.org/10.1109/ICCEA65460.2025.11102455",
+        "year": 2025,
+        "published": "2025-04-25",
+        "venue": "International Conference Civil Engineering and Architecture",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "With the widespread adoption of GPUs in recommender systems and large-scale deep learning models, increasing model complexity has intensified challenges related to memory constraints and computational efficiency. Traditional static resource allocation strategies—especially those supporting mixed-model deployments on a single GPU—often lead to reduced GPU utilization, lower cache hit rates, and fluctuating inference throughput. To overcome these limitations and the tight supply of heterogeneous GPU cards, this paper proposes a dynamic GPU resource scheduling system based on a feedback-controlled vGASA algorithm. By continuously monitoring model traffic, per-GPU throughput, and load indicators, our system dynamically adjusts resource allocation and reclamation, ensuring that service level agreements (SLAs) are met while maximizing resource utilization. Moreover, the design isolates resources on a one-model-per-GPU basis, thereby eliminating the overhead associated with computational context switching in mixed deployments. The system supports heterogeneous environments with various GPU types (T4, L20, A10, L40) and diverse inference engines (tf-serving, PyTorch, TensorRT). Experimental deployments on more than 100,000 GPUs have demonstrated significant improvements in resource utilization, with cost savings exceeding 500 million RMB. An extension of the scheduling strategy to CPU-based inference clusters has further reduced process switching overhead, achieving additional savings of over 100 million RMB.",
+        "identifiers": [
+          "SemanticScholar:d00795b860eb2b2214f524a7c9a60aa7f63ea8ac"
+        ],
+        "semantic_scholar_id": "d00795b860eb2b2214f524a7c9a60aa7f63ea8ac",
+        "doi": "10.1109/ICCEA65460.2025.11102455",
+        "canonical_id": "DOI:10.1109/ICCEA65460.2025.11102455",
+        "authors": [
+          "Yang Zhou"
+        ],
+        "priority": 0,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 0,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 593,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/jiot.2025.3625275",
+      "identity_tokens": [
+        "id:DOI:10.1109/jiot.2025.3625275",
+        "id:SemanticScholar:a09949ebe6fac80238d75fd9fa9c68d5b5735052",
+        "title:cachemoe taskaware expert model caching for multitask inference in distributed edge iot networks",
+        "url:https://doi.org/10.1109/JIOT.2025.3625275"
+      ],
+      "record": {
+        "title": "CacheMoE: Task-Aware Expert Model Caching for Multitask Inference in Distributed Edge IoT Networks",
+        "source_url": "https://doi.org/10.1109/JIOT.2025.3625275",
+        "year": 2025,
+        "published": "2025-12-15",
+        "venue": "IEEE Internet of Things Journal",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Multitask learning (MTL) has emerged as the preferred strategy for integrating artificial intelligence (AI) into the Internet of Things (IoT) environments by enabling a single model to perform multiple related tasks through shared representations. Yet, deploying large-scale MTL models such as vision transformers on resource-constrained devices remains challenging due to their high computational and memory demands. While edge–cloud collaboration offers partial relief via task offloading, it introduces latency and cloud reliance, which are incompatible with delay-sensitive applications. Edge model caching offers a promising alternative by storing frequently used models locally. However, traditional full-model caching is suboptimal for MTL scenarios where only task-specific model components are utilized, leading to unnecessary storage and computation overhead. To address this, we propose CacheMoE, a task-aware expert model caching framework for multitask inference in distributed edge environments. CacheMoE leverages a mixture-of-experts (MoEs) architecture to decompose MTL models into modular, task-specific expert components and selectively caches the most relevant experts across edge nodes (ENs). A dynamic weighted federated learning (DWFL) algorithm is employed to train personalized expert popularity models for each user equipment (UE) in a privacy-preserving and communication-efficient manner. Based on the predicted task demands, we further design a multiagent deep reinforcement learning (MADRL) algorithm to collaboratively determine expert caching decisions across ENs under storage and latency constraints. Experimental results demonstrate that CacheMoE significantly improves the cache hit ratio, reduces cost, latency, and supports scalable, low-latency multitask inference across heterogeneous edge environments.",
+        "identifiers": [
+          "SemanticScholar:a09949ebe6fac80238d75fd9fa9c68d5b5735052"
+        ],
+        "semantic_scholar_id": "a09949ebe6fac80238d75fd9fa9c68d5b5735052",
+        "doi": "10.1109/JIOT.2025.3625275",
+        "canonical_id": "DOI:10.1109/JIOT.2025.3625275",
+        "authors": [
+          "Afsana Kabir Sinthia",
+          "Nosin Ibna Mahbub",
+          "M. N. Sultan",
+          "E. Huh"
+        ],
+        "priority": 0,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 0,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 359,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:8801ef4787f70eb76b7d22723bbfb322ef36c8f0e8525409b904844e0adf9062",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

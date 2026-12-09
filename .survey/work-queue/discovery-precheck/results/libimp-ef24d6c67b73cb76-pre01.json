@@ -1,0 +1,144 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-ef24d6c67b73cb76-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-ef24d6c67b73",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1109/cloud67622.2025.00054"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 1,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "6740b9898a74d3e02988d1e24619bb17d67a04fc",
+  "raw_search_result_count": 1,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 1,
+  "provider_progress": {
+    "requested_count": 1,
+    "status_counts": {
+      "allowed": 1,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-09T14:48:18.692370+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1109/cloud67622.2025.00054",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "DNN-Adapt: Reinforcement Learning-Based Hybrid Batching for Efficient DNN Serving",
+      "source_url": "https://doi.org/10.1109/CLOUD67622.2025.00054",
+      "year": 2025,
+      "published": "2025-07-07",
+      "venue": "IEEE International Conference on Cloud Computing",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Deep Neural Network (DNN) inference serving presents significant challenges due to variable workloads, heterogeneous models, and strict Service Level Objectives (SLOs). While GPU acceleration enables high-throughput inference, the cost-effectiveness of these specialized resources depends on maintaining high utilization. Current DNN serving systems employ static or heuristic-based batching strategies that cannot adapt effectively to dynamic cloud workloads. We present DNN-Adapt, a novel system that employs reinforcement learning (RL) to dynamically optimize batching decisions in DNN serving environments. DNN-Adapt introduces a hybrid batching framework that combines traditional batching techniques with RL-based decision making, a multi-timescale architecture that operates at different levels of granularity, and a hybrid decision system that integrates rule-based safety constraints with learned policies.",
+      "identifiers": [
+        "SemanticScholar:39fc5bab5d9cb13bdc9e3c75621b3a5a7dcbae93"
+      ],
+      "semantic_scholar_id": "39fc5bab5d9cb13bdc9e3c75621b3a5a7dcbae93",
+      "doi": "10.1109/CLOUD67622.2025.00054",
+      "canonical_id": "DOI:10.1109/CLOUD67622.2025.00054",
+      "authors": [
+        "M. Varma",
+        "Sai Venkat Malreddy",
+        "Li-Ting Hu"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 520,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:DOI:10.1109/cloud67622.2025.00054",
+      "identity_tokens": [
+        "id:DOI:10.1109/cloud67622.2025.00054",
+        "id:SemanticScholar:39fc5bab5d9cb13bdc9e3c75621b3a5a7dcbae93",
+        "title:dnnadapt reinforcement learningbased hybrid batching for efficient dnn serving",
+        "url:https://doi.org/10.1109/CLOUD67622.2025.00054"
+      ],
+      "record": {
+        "title": "DNN-Adapt: Reinforcement Learning-Based Hybrid Batching for Efficient DNN Serving",
+        "source_url": "https://doi.org/10.1109/CLOUD67622.2025.00054",
+        "year": 2025,
+        "published": "2025-07-07",
+        "venue": "IEEE International Conference on Cloud Computing",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Deep Neural Network (DNN) inference serving presents significant challenges due to variable workloads, heterogeneous models, and strict Service Level Objectives (SLOs). While GPU acceleration enables high-throughput inference, the cost-effectiveness of these specialized resources depends on maintaining high utilization. Current DNN serving systems employ static or heuristic-based batching strategies that cannot adapt effectively to dynamic cloud workloads. We present DNN-Adapt, a novel system that employs reinforcement learning (RL) to dynamically optimize batching decisions in DNN serving environments. DNN-Adapt introduces a hybrid batching framework that combines traditional batching techniques with RL-based decision making, a multi-timescale architecture that operates at different levels of granularity, and a hybrid decision system that integrates rule-based safety constraints with learned policies.",
+        "identifiers": [
+          "SemanticScholar:39fc5bab5d9cb13bdc9e3c75621b3a5a7dcbae93"
+        ],
+        "semantic_scholar_id": "39fc5bab5d9cb13bdc9e3c75621b3a5a7dcbae93",
+        "doi": "10.1109/CLOUD67622.2025.00054",
+        "canonical_id": "DOI:10.1109/CLOUD67622.2025.00054",
+        "authors": [
+          "M. Varma",
+          "Sai Venkat Malreddy",
+          "Li-Ting Hu"
+        ],
+        "priority": 0,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 0,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 520,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:de21eee948a78fc94f3c9a1ac5e02a72299e40959caae4be0f656eca01a7d49f",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

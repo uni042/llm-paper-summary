@@ -1,0 +1,152 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-a53f76440edc7fb3-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-a53f76440edc",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1145/3771550"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 1,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "6740b9898a74d3e02988d1e24619bb17d67a04fc",
+  "raw_search_result_count": 1,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 1,
+  "provider_progress": {
+    "requested_count": 1,
+    "status_counts": {
+      "allowed": 1,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-09T14:48:28.439840+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1145/3771550",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "A Thread-Level Stream Scheduling Method for Accelerating LVMs’ Inference on a Resource-Constrained Platform",
+      "source_url": "https://doi.org/10.1145/3771550",
+      "year": 2025,
+      "published": "2025-10-09",
+      "venue": "ACM Transactions on Embedded Computing Systems",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "As a new generation of edge devices, the integrated CPU/GPU architecture has opened up new opportunities for deploying different scale vision models. In order to reduce models’ inference time on the integrated devices, this article first compresses deep learning models using model quantization. The quantization process greatly reduces the computation requirements of a model, which enables its deployment on embedded development boards. However, quantization also leads to lower GPU resource utilization during inference on integrated devices. This insufficient utilization results in slower inference speed. To address this problem, this article first depicts the data flow of model inference within an integrated device. Secondly, this article implements a unified memory management between the CPU and GPU based on managed memory strategy. Finally, this article designs a thread-level stream scheduling method to improve GPU utilization and throughput during model inference in a pipeline way. Experimental results show that the proposed method achieves a 2x-10x improvement in throughput compared with the TensorRT’s default scheduling method, which is crucial for realizing real-time inference tasks on edge devices.",
+      "identifiers": [
+        "SemanticScholar:38fc34290c88f166817adec8dc581a6a82867628"
+      ],
+      "semantic_scholar_id": "38fc34290c88f166817adec8dc581a6a82867628",
+      "doi": "10.1145/3771550",
+      "canonical_id": "DOI:10.1145/3771550",
+      "authors": [
+        "Yi-Jie Chen",
+        "Jiaqi Han",
+        "Bin Liu",
+        "Xinzhe Zhang",
+        "Zijian Hu",
+        "Rongyu Dou",
+        "Ke-Qin Li"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 426,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:DOI:10.1145/3771550",
+      "identity_tokens": [
+        "id:DOI:10.1145/3771550",
+        "id:SemanticScholar:38fc34290c88f166817adec8dc581a6a82867628",
+        "title:a threadlevel stream scheduling method for accelerating lvms inference on a resourceconstrained platform",
+        "url:https://doi.org/10.1145/3771550"
+      ],
+      "record": {
+        "title": "A Thread-Level Stream Scheduling Method for Accelerating LVMs’ Inference on a Resource-Constrained Platform",
+        "source_url": "https://doi.org/10.1145/3771550",
+        "year": 2025,
+        "published": "2025-10-09",
+        "venue": "ACM Transactions on Embedded Computing Systems",
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "As a new generation of edge devices, the integrated CPU/GPU architecture has opened up new opportunities for deploying different scale vision models. In order to reduce models’ inference time on the integrated devices, this article first compresses deep learning models using model quantization. The quantization process greatly reduces the computation requirements of a model, which enables its deployment on embedded development boards. However, quantization also leads to lower GPU resource utilization during inference on integrated devices. This insufficient utilization results in slower inference speed. To address this problem, this article first depicts the data flow of model inference within an integrated device. Secondly, this article implements a unified memory management between the CPU and GPU based on managed memory strategy. Finally, this article designs a thread-level stream scheduling method to improve GPU utilization and throughput during model inference in a pipeline way. Experimental results show that the proposed method achieves a 2x-10x improvement in throughput compared with the TensorRT’s default scheduling method, which is crucial for realizing real-time inference tasks on edge devices.",
+        "identifiers": [
+          "SemanticScholar:38fc34290c88f166817adec8dc581a6a82867628"
+        ],
+        "semantic_scholar_id": "38fc34290c88f166817adec8dc581a6a82867628",
+        "doi": "10.1145/3771550",
+        "canonical_id": "DOI:10.1145/3771550",
+        "authors": [
+          "Yi-Jie Chen",
+          "Jiaqi Han",
+          "Bin Liu",
+          "Xinzhe Zhang",
+          "Zijian Hu",
+          "Rongyu Dou",
+          "Ke-Qin Li"
+        ],
+        "priority": 1,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 1,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 426,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:1216649db22d345fae6bef4765204b57f3226759374fff84e2dff2b775503dbe",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
