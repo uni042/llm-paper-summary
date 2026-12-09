@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-375c7aa8e1152bc0-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1016/j.engappai.2025.111716",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1016/j.engappai.2025.111716",
+    "identity_tokens": [
+      "DOI:10.1016/j.engappai.2025.111716"
+    ],
+    "reason": "タイトルを確認した結果、本論文はトウモロコシ種子の品質画像認識のためのCNNと自己注意機構を統合した軽量モデルを主題としており、農産物品質検査という応用がタイトル自体に明示されているため、タイトル先行走査でunrelatedとした。",
+    "first_checked_at": "2026-12-09T14:35:01+00:00",
+    "last_checked_at": "2026-12-09T17:34:20+00:00",
+    "linked_from": [],
+    "title": "A novel lightweight model integrating convolutional neural network and self-attention mechanism for corn seeds quality image recognition"
+  },
+  "processed_at": "2026-12-09T17:34:20+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-375c7aa8e115",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

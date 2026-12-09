@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ffcf52e479826785-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2305.07001",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2305.07001",
+    "identity_tokens": [
+      "arXiv:2305.07001",
+      "id:arXiv:2305.07001",
+      "url:https://arxiv.org/abs/2305.07001"
+    ],
+    "reason": "Instruction-tunes an open-source LLM as a recommender system for user-item matching, which is an application study rather than a serving or training system.",
+    "first_checked_at": "2026-12-09T17:34:23+00:00",
+    "last_checked_at": "2026-12-09T17:34:26+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+    ],
+    "title": "Recommendation as Instruction Following: A Large Language Model Empowered Recommendation Approach"
+  },
+  "processed_at": "2026-12-09T17:34:26+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ffcf52e47982",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

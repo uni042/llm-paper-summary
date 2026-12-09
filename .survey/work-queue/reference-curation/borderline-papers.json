@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-09T15:20:50+00:00",
-  "record_count": 14644,
+  "updated_at": "2026-12-09T17:34:26+00:00",
+  "record_count": 14657,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -216741,11 +216741,13 @@
       "classification": "borderline",
       "canonical_id": "arXiv:2612.10981",
       "identity_tokens": [
-        "arXiv:2612.10981"
+        "arXiv:2612.10981",
+        "id:arXiv:2612.10981",
+        "url:https://arxiv.org/abs/2612.10981"
       ],
-      "reason": "要旨を確認した結果、本論文は定数メモリのハイブリッド推論モデルEdgeRock-4Bについて、パラメータと履歴サイズの監査、不変量の理論、介入ベース診断を行いエッジ向けトランザクション型サービングにも触れるが、中心は監査と診断でありサービング機構の具体的な貢献は薄いためborderlineとした。",
+      "reason": "Audits EdgeRock-4B constant-memory hybrid reasoning architecture with intervention probes and benchmark reanalysis while also reporting H100 serving throughput and speculative decode cost.",
       "first_checked_at": "2026-12-08T22:20:42+00:00",
-      "last_checked_at": "2026-12-08T22:20:42+00:00",
+      "last_checked_at": "2026-12-09T17:34:21+00:00",
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Auditing and Extending Constant-Memory Hybrid Reasoning Models: Theory, Intervention-Based Diagnostics, and Transactional Serving on EdgeRock-4B"
@@ -234103,6 +234105,205 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Enhancing transformer performance and portability through auto-tuning frameworks"
+    },
+    "arXiv:2612.12433": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.12433",
+      "identity_tokens": [
+        "arXiv:2612.12433",
+        "id:arXiv:2612.12433",
+        "url:https://arxiv.org/abs/2612.12433"
+      ],
+      "reason": "Analyzes theoretical expressivity and communication lower bounds of frozen-KV vs refreshed-KV looped Transformers without proposing a concrete serving or memory-management system.",
+      "first_checked_at": "2026-12-09T17:34:20+00:00",
+      "last_checked_at": "2026-12-09T17:34:20+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Expressivity Gains and Frozen-KV Bottlenecks in Looped Transformers"
+    },
+    "arXiv:2612.12010": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.12010",
+      "identity_tokens": [
+        "arXiv:2612.12010",
+        "id:arXiv:2612.12010",
+        "url:https://arxiv.org/abs/2612.12010"
+      ],
+      "reason": "LAMP groups video frames for a read-while-write KV cache in online streaming video VLMs; uses KV reuse mechanics but focuses primarily on computer-vision video understanding.",
+      "first_checked_at": "2026-12-09T17:34:21+00:00",
+      "last_checked_at": "2026-12-09T17:34:21+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "LAMP: Efficient Online Video Understanding via Read-While-Write KV Cache"
+    },
+    "DOI:10.1145/3789240.3829167": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3789240.3829167",
+      "identity_tokens": [
+        "DOI:10.1145/3789240.3829167"
+      ],
+      "reason": "要旨を確認した結果、本論文はネットワーク化されたアクセラレータクラスタ向けに、ファブリックのテレメトリを用いて契約境界内で配置をオンライン適応させるスケジューラAegisを提案する。推論パイプラインも対象に含むが主題は学習ジョブを含むクラスタ配置と輻輳制御であり、LLM推論サービング自体の機構への直接貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-09T17:34:22+00:00",
+      "last_checked_at": "2026-12-09T17:34:22+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Aegis: Contract-Bounded Online Adaptation for Networked Accelerator Clusters"
+    },
+    "SemanticScholar:6900f6539368dc8ed615b42db71734edee8e18b0": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:6900f6539368dc8ed615b42db71734edee8e18b0",
+      "identity_tokens": [
+        "SemanticScholar:6900f6539368dc8ed615b42db71734edee8e18b0"
+      ],
+      "reason": "要旨を確認した結果、本論文は大規模視覚言語モデル向けに因果自己注意を視覚間・テキストから視覚・テキスト間の3種へ分解する注意アーキテクチャD-Attnを提案し、視覚トークン処理の柔軟性と効率に言及する。注意機構の変更ではあるが主眼はマルチモーダルモデルのアーキテクチャ設計であり、推論高速化の機構・効果は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-09T17:34:22+00:00",
+      "last_checked_at": "2026-12-09T17:34:22+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "D-Attn: Decomposed Attention for Large Vision-and-Language Model"
+    },
+    "arXiv:2605.03379": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.03379",
+      "identity_tokens": [
+        "arXiv:2605.03379",
+        "id:arXiv:2605.03379",
+        "url:https://arxiv.org/abs/2605.03379"
+      ],
+      "reason": "Derives moment-based bounds on the vote-accuracy curve of repeated LLM sampling for binary tasks; relevant to test-time compute budgeting but purely statistical without system mechanisms.",
+      "first_checked_at": "2026-12-09T17:34:24+00:00",
+      "last_checked_at": "2026-12-09T17:34:24+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2305.11860-let-s-sample-step-by-step-adaptive-consistency-for-efficient-reasoning-a.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Two Calls, Two Moments, and the Vote-Accuracy Curve of Repeated LLM Inference"
+    },
+    "arXiv:2606.03967": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.03967",
+      "identity_tokens": [
+        "arXiv:2606.03967",
+        "id:arXiv:2606.03967",
+        "url:https://arxiv.org/abs/2606.03967"
+      ],
+      "reason": "Adapts AlignAtt to decoder-only LLMs (Gemma-4) with selective qk-fast replay and runtime Q/K capture for simultaneous speech translation; task-specific MT pipeline rather than general LLM serving.",
+      "first_checked_at": "2026-12-09T17:34:24+00:00",
+      "last_checked_at": "2026-12-09T17:34:24+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "AlignAtt4LLM: Fast AlignAtt for Decoder-Only LLMs at IWSLT 2026 Simultaneous Speech Translation Task"
+    },
+    "arXiv:2607.05752": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.05752",
+      "identity_tokens": [
+        "arXiv:2607.05752",
+        "id:arXiv:2607.05752",
+        "url:https://arxiv.org/abs/2607.05752"
+      ],
+      "reason": "要旨は検索が助けになる事例だけを選ぶため無検索と強制検索の結果を比較した反実仮想監督で検索ルーティングを学習するが、対象は検索拡張の要否判断であり推論基盤の機構は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T17:34:24+00:00",
+      "last_checked_at": "2026-12-09T17:34:25+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "When Should LLMs Search? Counterfactual Supervision for Search Routing"
+    },
+    "arXiv:2602.14759": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.14759",
+      "identity_tokens": [
+        "arXiv:2602.14759",
+        "id:arXiv:2602.14759",
+        "url:https://arxiv.org/abs/2602.14759"
+      ],
+      "reason": "Explores inference-time inner looping over selected pretrained Transformer block ranges without retraining; relates to recurrent-depth test-time compute trade-offs.",
+      "first_checked_at": "2026-12-09T17:34:24+00:00",
+      "last_checked_at": "2026-12-09T17:34:24+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2025-2502.05171-scaling-up-test-time-compute-with-latent-reasoning-a-recurrent-depth-app.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Inner Loop Inference for Pretrained Transformers: Unlocking Latent Capabilities Without Training"
+    },
+    "arXiv:2606.29158": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.29158",
+      "identity_tokens": [
+        "arXiv:2606.29158",
+        "id:arXiv:2606.29158",
+        "url:https://arxiv.org/abs/2606.29158"
+      ],
+      "reason": "Investigates curvature in optimal learning-rate scaling laws across 22M-707M LLM pretraining runs using normalized effective learning rates.",
+      "first_checked_at": "2026-12-09T17:34:24+00:00",
+      "last_checked_at": "2026-12-09T17:34:24+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2511.18890-nemotron-flash-towards-latency-optimal-hybrid-small-language-models.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "On the Nonlinearity of Learning Rate Scaling for LLM Training"
+    },
+    "arXiv:2603.18054": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.18054",
+      "identity_tokens": [
+        "arXiv:2603.18054"
+      ],
+      "reason": "要旨は二値化重みとイベント駆動コアで乗算器を置換するRISC-V制御のFPGA上SNN向けSoCを提案するが、対象はスパイキングネットワークの組込みハードでありLLM推論との距離があるためborderlineとした。",
+      "first_checked_at": "2026-12-09T17:34:25+00:00",
+      "last_checked_at": "2026-12-09T17:34:25+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "An FPGA-Based SoC Architecture with a RISC-V Controller for Energy-Efficient Temporal-Coding Spiking Neural Networks"
+    },
+    "DOI:10.1145/3770743.3804098": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3770743.3804098",
+      "identity_tokens": [
+        "DOI:10.1145/3770743.3804098"
+      ],
+      "reason": "要旨はモジュール分割やデータフロー編成等のHLSアーキテクチャ最適化をLLMで自動化しAIアクセラレータ実装を扱うが、対象は設計自動化であり推論時の実行機構そのものではないためborderlineとした。",
+      "first_checked_at": "2026-12-09T17:34:25+00:00",
+      "last_checked_at": "2026-12-09T17:34:25+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "LLM-Based Automatic Architecture Optimization for AI Model HLS Implementation on FPGA"
+    },
+    "arXiv:2612.10628": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.10628",
+      "identity_tokens": [
+        "arXiv:2612.10628",
+        "id:arXiv:2612.10628",
+        "url:https://arxiv.org/abs/2612.10628"
+      ],
+      "reason": "StudentProbe evaluates whether teacher-calibrated feature caching and sparse attention survive distillation in few-step video diffusion models; video-diffusion-centric acceleration diagnostics.",
+      "first_checked_at": "2026-12-09T17:34:26+00:00",
+      "last_checked_at": "2026-12-09T17:34:26+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "StudentProbe: What Survives Distillation in Training-Free Video Diffusion Acceleration"
+    },
+    "arXiv:1701.00299": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:1701.00299",
+      "identity_tokens": [
+        "arXiv:1701.00299",
+        "id:arXiv:1701.00299",
+        "url:https://arxiv.org/abs/1701.00299"
+      ],
+      "reason": "Introduces Dynamic Deep Neural Networks (D2NN) with RL-trained conditional execution controllers; foundational pre-LLM conditional computation work cited in MoE routing lineages.",
+      "first_checked_at": "2026-12-09T17:34:26+00:00",
+      "last_checked_at": "2026-12-09T17:34:26+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Dynamic Deep Neural Networks: Optimizing Accuracy-Efficiency Trade-offs by Selective Execution"
     }
   }
 }

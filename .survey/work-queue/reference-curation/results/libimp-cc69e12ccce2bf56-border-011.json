@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cc69e12ccce2bf56-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2606.03967",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2606.03967",
+    "identity_tokens": [
+      "arXiv:2606.03967",
+      "id:arXiv:2606.03967",
+      "url:https://arxiv.org/abs/2606.03967"
+    ],
+    "reason": "Adapts AlignAtt to decoder-only LLMs (Gemma-4) with selective qk-fast replay and runtime Q/K capture for simultaneous speech translation; task-specific MT pipeline rather than general LLM serving.",
+    "first_checked_at": "2026-12-09T17:34:24+00:00",
+    "last_checked_at": "2026-12-09T17:34:24+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "AlignAtt4LLM: Fast AlignAtt for Decoder-Only LLMs at IWSLT 2026 Simultaneous Speech Translation Task"
+  },
+  "processed_at": "2026-12-09T17:34:24+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cc69e12ccce2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

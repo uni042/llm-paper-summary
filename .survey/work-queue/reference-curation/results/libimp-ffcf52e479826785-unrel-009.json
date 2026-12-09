@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ffcf52e479826785-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2202.13517",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2202.13517",
+    "identity_tokens": [
+      "arXiv:2202.13517",
+      "id:arXiv:2202.13517",
+      "url:https://arxiv.org/abs/2202.13517"
+    ],
+    "reason": "Presents CTformer, a Token2Token dilated vision transformer for low-dose medical CT image denoising.",
+    "first_checked_at": "2026-12-09T17:34:20+00:00",
+    "last_checked_at": "2026-12-09T17:34:26+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2020-2009.14794-rethinking-attention-with-performers.md"
+    ],
+    "title": "CTformer: convolution-free Token2Token dilated vision transformer for low-dose CT denoising"
+  },
+  "processed_at": "2026-12-09T17:34:26+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ffcf52e47982",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

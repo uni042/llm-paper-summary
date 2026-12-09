@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-edf50c460c3b520d-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2603.18054",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2603.18054",
+    "identity_tokens": [
+      "arXiv:2603.18054"
+    ],
+    "reason": "要旨は二値化重みとイベント駆動コアで乗算器を置換するRISC-V制御のFPGA上SNN向けSoCを提案するが、対象はスパイキングネットワークの組込みハードでありLLM推論との距離があるためborderlineとした。",
+    "first_checked_at": "2026-12-09T17:34:25+00:00",
+    "last_checked_at": "2026-12-09T17:34:25+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "An FPGA-Based SoC Architecture with a RISC-V Controller for Energy-Efficient Temporal-Coding Spiking Neural Networks"
+  },
+  "processed_at": "2026-12-09T17:34:25+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-edf50c460c3b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

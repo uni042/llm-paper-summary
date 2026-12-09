@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-99fb4d60aeeea906-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2003.08111",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2003.08111",
+    "identity_tokens": [
+      "arXiv:2003.08111"
+    ],
+    "reason": "タイトルを確認した結果、本論文は軌跡予測という時系列予測応用を対象としており、タイトル自体に異分野応用主題が明示されLLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T17:34:23+00:00",
+    "last_checked_at": "2026-12-09T17:34:23+00:00",
+    "linked_from": [],
+    "title": "Transformer Networks for Trajectory Forecasting"
+  },
+  "processed_at": "2026-12-09T17:34:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-99fb4d60aeee",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-80e21809d3827354-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:f0536f9f1d1992a2849247a6f30741260a278101",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:f0536f9f1d1992a2849247a6f30741260a278101",
+    "identity_tokens": [
+      "SemanticScholar:f0536f9f1d1992a2849247a6f30741260a278101"
+    ],
+    "reason": "要旨を確認した結果、本論文はクラウドストレージのバケットに置かれた学習データを用いる分散深層学習の性能を定量化し、帯域制約下での学習データ供給を最適化する研究であり、主題は学習時のデータ読み込みであって推論サービングへの貢献は示されていないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T17:34:22+00:00",
+    "last_checked_at": "2026-12-09T17:34:22+00:00",
+    "linked_from": [],
+    "title": "Quantifying and Optimizing Performance of Distributed Deep Learning with Cloud Storage Buckets"
+  },
+  "processed_at": "2026-12-09T17:34:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-80e21809d382",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
