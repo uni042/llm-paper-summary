@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1f6ecbe33912e611-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.13387",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.13387",
+    "identity_tokens": [
+      "arXiv:2612.13387"
+    ],
+    "reason": "エッジ・サーバ間の分割推論で特徴表現を反復的に要求する閉ループ通信CLICを提案し通信コスト削減を示すが、評価は意味的セグメンテーションの汎用NNが対象でLLM推論への具体的な適用は確認できないためborderlineとした。",
+    "first_checked_at": "2026-12-09T22:19:34+00:00",
+    "last_checked_at": "2026-12-09T22:19:34+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "CLIC: Closed-Loop Iterative Communications for Split Inference"
+  },
+  "processed_at": "2026-12-09T22:19:34+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1f6ecbe33912",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

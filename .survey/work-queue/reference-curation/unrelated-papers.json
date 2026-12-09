@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-12-09T17:34:26+00:00",
-  "record_count": 30029,
+  "updated_at": "2026-12-09T22:19:38+00:00",
+  "record_count": 30030,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -454265,20 +454265,6 @@
       "linked_from": [],
       "title": "Cross-city Time Series Forecasting with Retrieval-Augmented Large Language Models"
     },
-    "arXiv:2612.13531": {
-      "classification": "unrelated",
-      "canonical_id": "arXiv:2612.13531",
-      "identity_tokens": [
-        "arXiv:2612.13531",
-        "id:arXiv:2612.13531",
-        "url:https://arxiv.org/abs/2612.13531"
-      ],
-      "reason": "FoldBlock is a fine-tuning data-mixing method addressing the factual reversal curse across block boundaries in block diffusion LMs rather than inference or training system efficiency.",
-      "first_checked_at": "2026-12-09T17:34:21+00:00",
-      "last_checked_at": "2026-12-09T17:34:21+00:00",
-      "linked_from": [],
-      "title": "The Block Boundary Curse: How Block Diffusion Language Models Bring Back the Reversal Curse"
-    },
     "SemanticScholar:f0536f9f1d1992a2849247a6f30741260a278101": {
       "classification": "unrelated",
       "canonical_id": "SemanticScholar:f0536f9f1d1992a2849247a6f30741260a278101",
@@ -454818,6 +454804,30 @@
       "last_checked_at": "2026-12-09T17:34:25+00:00",
       "linked_from": [],
       "title": "VDM-IoT: Context Enhanced Knowledge Graph-Prompted LLMs for Internet of Things Vulnerability Description Mappings"
+    },
+    "arXiv:2612.13253": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.13253",
+      "identity_tokens": [
+        "arXiv:2612.13253"
+      ],
+      "reason": "要旨を確認した結果、本論文は統一された視覚経験から行動を学習するエージェント／ロボティクス学習に関するもので、推論・サービング・KVキャッシュ等の推論システム技術への貢献は確認できないためunrelatedとした。",
+      "first_checked_at": "2026-12-09T22:19:35+00:00",
+      "last_checked_at": "2026-12-09T22:19:35+00:00",
+      "linked_from": [],
+      "title": "Learning to Act from Unified Visual Experience"
+    },
+    "arXiv:2612.12290": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.12290",
+      "identity_tokens": [
+        "arXiv:2612.12290"
+      ],
+      "reason": "要旨を確認した結果、本論文は言語モデル生成テキストへの電子透かしtextGrainの提案であり、投機的サンプリングとの統合は透かし埋め込みの計算コスト削減の範囲にとどまり、推論システムへの技術的貢献とは言えないためunrelatedとした。",
+      "first_checked_at": "2026-12-09T22:19:35+00:00",
+      "last_checked_at": "2026-12-09T22:19:35+00:00",
+      "linked_from": [],
+      "title": "textGrain: Entropy-Calibrated Watermarking for Language Model Text"
     }
   }
 }

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1f6ecbe33912e611-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.12433",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.12433",
+    "identity_tokens": [
+      "arXiv:2612.12433",
+      "id:arXiv:2612.12433",
+      "url:https://arxiv.org/abs/2612.12433"
+    ],
+    "reason": "ループTransformerでKVを凍結した場合の表現力とボトルネックを理論的に分析する論文で、KVキャッシュ再利用のトレードオフに関する知見は推論効率と関連するものの、具体的な推論システム機構の提案ではないためborderlineとした。",
+    "first_checked_at": "2026-12-09T17:34:20+00:00",
+    "last_checked_at": "2026-12-09T22:19:34+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Expressivity Gains and Frozen-KV Bottlenecks in Looped Transformers"
+  },
+  "processed_at": "2026-12-09T22:19:34+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1f6ecbe33912",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

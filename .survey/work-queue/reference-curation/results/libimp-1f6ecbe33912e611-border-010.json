@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1f6ecbe33912e611-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.12010",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.12010",
+    "identity_tokens": [
+      "arXiv:2612.12010",
+      "id:arXiv:2612.12010",
+      "url:https://arxiv.org/abs/2612.12010"
+    ],
+    "reason": "ストリーミング動画理解向けにRead-While-Write KVキャッシュLAMPを提案しフレーム群単位の再計算でキャッシュ再利用と即時読取を両立させるが、対象は動画理解モデル固有のメモリ機構であり汎用LLMサービングへの貢献は限定的なためborderlineとした。",
+    "first_checked_at": "2026-12-09T17:34:21+00:00",
+    "last_checked_at": "2026-12-09T22:19:34+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "LAMP: Efficient Online Video Understanding via Read-While-Write KV Cache"
+  },
+  "processed_at": "2026-12-09T22:19:34+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1f6ecbe33912",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
