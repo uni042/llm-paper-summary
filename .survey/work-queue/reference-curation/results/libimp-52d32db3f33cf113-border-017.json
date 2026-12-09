@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-52d32db3f33cf113-border-017",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.40388",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.40388",
+    "identity_tokens": [
+      "arXiv:2611.40388"
+    ],
+    "reason": "要旨を確認した結果、本論文は明示的な推論軌跡の自己回帰生成を軽量な推論ネットワークの1回の順伝播による潜在ベクトルへ置換し推論コストを下げるとするが、これは学習を伴う推論手法（Latent Reasoning Tuning）であり、デコードやサービングの実行機構そのものへの貢献ではないためborderlineとした。",
+    "first_checked_at": "2026-12-09T14:37:04+00:00",
+    "last_checked_at": "2026-12-09T14:37:04+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Rethinking LLM Reasoning: From Explicit Trajectories to Latent Representations"
+  },
+  "processed_at": "2026-12-09T14:37:04+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-52d32db3f33c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
