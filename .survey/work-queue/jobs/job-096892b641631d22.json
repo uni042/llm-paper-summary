@@ -1,0 +1,24 @@
+{
+  "job_id": "job-096892b641631d22",
+  "type": "discovery",
+  "lane": "discovery-ingest",
+  "priority": 50,
+  "status": "completed",
+  "ingest_only": true,
+  "ingest_for_submission": "work-queue/submissions/libimp-d97363324288b6b3-pre01-sub01.json",
+  "submitted_job_id": null,
+  "instructions": "Internal Discovery ingest job. Apply the already durable candidate payload; do not perform new research or discovery in this job.",
+  "completion": "Apply the durable Discovery round payload.",
+  "schema_version": 1,
+  "workflow_version": 10,
+  "created_at": "2026-12-09T14:55:45+00:00",
+  "completed_at": "2026-12-09T14:57:02+00:00",
+  "result_summary": {
+    "submitted_candidates": 2,
+    "final_duplicate_filtered_count": 0,
+    "research_jobs_added": 2,
+    "lineage_proposals": [],
+    "precheck_request_id": "libimp-d97363324288b6b3-pre01",
+    "precheck_snapshot_source_commit": "6740b9898a74d3e02988d1e24619bb17d67a04fc"
+  }
+}
