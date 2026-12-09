@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "canonical_id": "DOI:10.18653/v1/2025.emnlp-main.1056",
+      "doi": "10.18653/v1/2025.emnlp-main.1056",
+      "identifiers": [
+        "DOI:10.18653/v1/2025.emnlp-main.1056"
+      ],
+      "title": "GAP: a Global Adaptive Pruning Method for Large Language Models",
+      "source_url": "https://aclanthology.org/2025.emnlp-main.1056/",
+      "authors": [
+        "Zhihua Ban",
+        "Haotian Ma",
+        "Siheng Zhang",
+        "Shengyu Liu",
+        "Xichen Chen",
+        "Ming Yang"
+      ],
+      "published": "2025/11",
+      "year": 2025,
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 526,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文はLLMの構造化プルーニングで層一律の圧縮率が能力損失を招く問題に対し、全体能力損失を直接最小化する層適応プルーニング率を動的計画法で決めるGAPを提案しており、LLM圧縮・配備効率化へ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-aa1a9be6ed25",
+    "round": "libimp-aa1a9be6ed2518b6-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-aa1a9be6ed2518b6-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-aa1a9be6ed2518b6-pre01.json",
+    "receipt": "sha256:a760bd7f65502f210d20b3d75b8c189e5d3177b75b92bdd488e8169e8c88cd78"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-aa1a9be6ed25",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

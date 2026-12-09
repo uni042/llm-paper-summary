@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "HACK: Homomorphic Acceleration via Compression of the Key-Value Cache for Disaggregated LLM Inference",
+      "source_url": "https://arxiv.org/abs/2502.03589",
+      "year": 2025,
+      "published": "2025-02-05",
+      "venue": "Conference on Applications, Technologies, Architectures, and Protocols for Computer Communication",
+      "citation_count": 15,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Disaggregated Large Language Model (LLM) inference decouples the compute-intensive prefill stage from the memory-intensive decode stage, allowing low-end, compute-focused GPUs for prefill and high-end, memory-rich GPUs for decode, which reduces cost while maintaining high throughput. However, transmitting Key-Value (KV) data between the two stages can be a bottleneck, especially for long prompts. Additionally, the computational overhead in the two stages is key for optimizing Job Completion Time (JCT), and KV data size can become prohibitive for long prompts and sequences. Existing KV quantization methods can alleviate transmission and memory bottlenecks, but they introduce significant dequantization overhead, exacerbating the computation time. We propose Homomorphic Acceleration via Compression of the KV cache (HACK) for disaggregated LLM inference. HACK eliminates the heavy KV dequantization and directly computes on quantized KV data to approximate and reduce the cost of expensive matrix multiplication. Extensive trace-driven experiments show that HACK reduces JCT by up to 70.9% compared to disaggregated LLM inference baseline and by up to 52.3% compared to state-of-the-art KV quantization methods.",
+      "identifiers": [
+        "SemanticScholar:c481430eab1a7c8c59433283ae6223708a9d69de"
+      ],
+      "semantic_scholar_id": "c481430eab1a7c8c59433283ae6223708a9d69de",
+      "canonical_id": "arXiv:2502.03589",
+      "arxiv_id": "2502.03589",
+      "doi": "10.1145/3718958.3750481",
+      "authors": [
+        "Ze-Yu Zhang",
+        "Hai-Ying Shen",
+        "S. Vargaftik",
+        "Ran Ben Basat",
+        "M. Mitzenmacher",
+        "Min-Lan Yu"
+      ],
+      "priority": 15,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 15,
+        "citation_count": 15,
+        "total": 15,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 672,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文は分離型LLM推論でプリフィル・デコード間のKV転送がボトルネックになる問題に対し、KVキャッシュ圧縮を準同型に実行して重い逆量子化を排除するHACKを提案し、長プロンプトでの転送量と計算時間を同時に削減しており、分離型推論のKVキャッシュ圧縮へ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Turbo: Informativity-Driven Acceleration Plug-In for Vision-Language Models",
+      "source_url": "https://arxiv.org/abs/2312.07408",
+      "year": 2023,
+      "published": "2023-12-12",
+      "venue": "arXiv.org",
+      "citation_count": 11,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Vision-Language Large Models (VLMs) have become primary backbone of AI, due to the impressive performance. However, their expensive computation costs, i.e., throughput and delay, impede potentials in real-world scenarios. To achieve acceleration for VLMs, most existing methods focus on the model perspective: pruning, distillation, quantification, but completely overlook the data-perspective redundancy. To fill the overlook, this paper pioneers the severity of data redundancy, and designs one plug-and-play Turbo module guided by information degree to prune inefficient tokens from visual or textual data. In pursuit of efficiency-performance trade-offs, information degree takes two key factors into consideration: mutual redundancy and semantic value. Concretely, the former evaluates the data duplication between sequential tokens; while the latter evaluates each token by its contribution to the overall semantics. As a result, tokens with high information degree carry less redundancy and stronger semantics. For VLMs' calculation, Turbo works as a user-friendly plug-in that sorts data referring to information degree, utilizing only top-level ones to save costs. Its advantages are multifaceted, e.g., being generally compatible to various VLMs across understanding and generation, simple use without retraining and trivial engineering efforts. On multiple public VLMs benchmarks, we conduct extensive experiments to reveal the gratifying acceleration of Turbo, under negligible performance drop.",
+      "identifiers": [
+        "SemanticScholar:ffa7e52470437d61110b5498fcfa6d4d6e18b78c"
+      ],
+      "semantic_scholar_id": "ffa7e52470437d61110b5498fcfa6d4d6e18b78c",
+      "canonical_id": "arXiv:2312.07408",
+      "arxiv_id": "2312.07408",
+      "doi": "10.48550/arXiv.2312.07408",
+      "authors": [
+        "Chen Ju",
+        "Haicheng Wang",
+        "Zeqian Li",
+        "Xu Chen",
+        "Zhonghua Zhai",
+        "Weilin Huang",
+        "Shuai Xiao"
+      ],
+      "priority": 11,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 11,
+        "citation_count": 11,
+        "total": 11,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 1093,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文は視覚言語モデルの推論コストに対し、データ側の冗長性に着目し情報量で視覚・テキストトークンを剪定するプラグインTurboを提案してスループットと遅延を改善しており、VLM推論加速へ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-f7f7480fd700",
+    "round": "libimp-f7f7480fd700dcd2-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 2,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-f7f7480fd700dcd2-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-f7f7480fd700dcd2-pre01.json",
+    "receipt": "sha256:040e44a0fbffeee23141283fbc704f877e673970562702e9dffabd6d8d7d5838"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-f7f7480fd700",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

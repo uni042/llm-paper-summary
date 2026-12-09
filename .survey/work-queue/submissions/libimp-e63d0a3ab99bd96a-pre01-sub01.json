@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Green scheduling for LLM workloads with model and data reuse across geo-distributed data centers",
+      "source_url": "https://doi.org/10.1016/j.dcan.2025.11.006",
+      "year": 2025,
+      "published": "2025-12-01",
+      "venue": "Digit. Commun. Networks",
+      "citation_count": 6,
+      "citation_count_source": "semantic_scholar",
+      "abstract": null,
+      "identifiers": [
+        "SemanticScholar:1ca172774a1f10c5004826412d9c9f44486db81b"
+      ],
+      "semantic_scholar_id": "1ca172774a1f10c5004826412d9c9f44486db81b",
+      "doi": "10.1016/j.dcan.2025.11.006",
+      "canonical_id": "DOI:10.1016/j.dcan.2025.11.006",
+      "authors": [
+        "Hao Liu",
+        "Xiao-♀-Xu-Ya-Qin Hu",
+        "Ran Wang",
+        "J. Hao",
+        "Qiang Wu",
+        "Hong-Ke Zhang"
+      ],
+      "priority": 6,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 6,
+        "citation_count": 6,
+        "total": 6,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 373,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文は地理的に分散したデータセンター間でLLMワークロードを、モデルとデータの再利用を捉える二重キャッシュとキャッシュ移行を組み込んだグリーンスケジューリングGCOSで割り当てており、分散LLM推論のスケジューリングへ直接貢献するためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-e63d0a3ab99b",
+    "round": "libimp-e63d0a3ab99bd96a-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-e63d0a3ab99bd96a-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-e63d0a3ab99bd96a-pre01.json",
+    "receipt": "sha256:fee33b4eae1a030d77faddaa66c96efe35c0c0422e1f2ca1902bd3ed02fabc99"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-e63d0a3ab99b",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
