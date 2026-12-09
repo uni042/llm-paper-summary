@@ -1,0 +1,33 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261209-c1freshA-r04::provider-gap",
+  "reference_main_sha": "36970e41a7575f2190f10d0bd9f4e807b9c77718",
+  "record_count": 1,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/ICCE-Asia63397.2024.10773935",
+      "identity_tokens": [
+        "DOI:10.1109/ICCE-Asia63397.2024.10773935"
+      ],
+      "title": "A Low Power Attention and Softmax Accelerator for Large Language Models Inference",
+      "reason": "要旨を確認した結果、本論文はLLM推論の自己注意で系列長とともに支配的になるソフトマックスに対し、Cross-Road Softmaxアルゴリズムとその加速器を設計し既存Transformer加速器比でエネルギー効率約3.5倍を示しており、注意カーネルの推論ハードウェアへ直接貢献するためacceptとした。",
+      "source_url": "https://doi.org/10.1109/ICCE-Asia63397.2024.10773935",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T13:03:00+09:00",
+      "last_checked_at": "2026-12-09T13:03:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 316
+    }
+  ],
+  "parent_run_key": "muse-20261209-c1freshA-r04",
+  "chunk_index": 1,
+  "chunk_count": 3,
+  "source_record_count": 60,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261209-c1freshA-r04--chunk-0001-of-0003.json",
+  "provider_gap_ids": [
+    "DOI:10.1109/icce-asia63397.2024.10773935"
+  ]
+}
