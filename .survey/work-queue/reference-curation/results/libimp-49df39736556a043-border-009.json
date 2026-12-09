@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-49df39736556a043-border-009",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2604.13066",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2604.13066",
+    "identity_tokens": [
+      "arXiv:2604.13066"
+    ],
+    "reason": "要旨を確認した結果、本論文は辞書符号化でプロンプトを無損失圧縮し反復データ分析の入力コストを下げるが、効果は文脈内学習の挙動に依存する提示手法ため、LLM推論システムへの直接貢献としては弱くborderlineとした。",
+    "first_checked_at": "2026-12-09T00:41:44+00:00",
+    "last_checked_at": "2026-12-09T00:41:44+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2025-2506.00307-lossless-token-sequence-compression-via-meta-tokens.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Lossless Prompt Compression via Dictionary-Encoding and In-Context Learning: Enabling Cost-Effective LLM Analysis of Repetitive Data"
+  },
+  "processed_at": "2026-12-09T00:41:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-49df39736556",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

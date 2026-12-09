@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-969005730f719e03-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2105.14713",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2105.14713",
+    "identity_tokens": [
+      "arXiv:2105.14713"
+    ],
+    "reason": "要旨を確認した結果、本論文はCNN向け1xN枝刈りパターンで汎用CPU上の高速化を狙うが、対象はCNNでありLLM推論ではないため、LLM推論システムへの直接貢献としては弱くborderlineとした。",
+    "first_checked_at": "2026-12-09T00:41:46+00:00",
+    "last_checked_at": "2026-12-09T00:41:46+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2021-2102.08124-accelerated-sparse-neural-training-a-provable-and-efficient-method-to-fi.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "1xN Pattern for Pruning Convolutional Neural Networks"
+  },
+  "processed_at": "2026-12-09T00:41:46+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-969005730f71",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

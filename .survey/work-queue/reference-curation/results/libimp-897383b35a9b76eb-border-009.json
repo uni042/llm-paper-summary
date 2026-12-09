@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-897383b35a9b76eb-border-009",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2507.05158",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2507.05158",
+    "identity_tokens": [
+      "arXiv:2507.05158"
+    ],
+    "reason": "要旨を確認した結果、本論文は事後学習で事前学習知識の活用を誘導する研究で、題名のKey-Value Memoryは知識記憶を指しKVキャッシュ機構ではないため、LLM推論システムへの直接貢献としては弱くborderlineとした。",
+    "first_checked_at": "2026-12-09T00:41:46+00:00",
+    "last_checked_at": "2026-12-09T00:41:46+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Steering Information Utility in Key-Value Memory for Language Model Post-Training"
+  },
+  "processed_at": "2026-12-09T00:41:46+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-897383b35a9b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

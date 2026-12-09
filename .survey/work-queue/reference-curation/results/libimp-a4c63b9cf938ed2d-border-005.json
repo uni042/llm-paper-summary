@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a4c63b9cf938ed2d-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2306.15749",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2306.15749",
+    "identity_tokens": [
+      "arXiv:2306.15749"
+    ],
+    "reason": "要旨を確認した結果、本論文は深層学習加速におけるニューロモルフィック計算の位置づけを論じる展望論文で、具体的なLLM推論機構の提案ではないため、LLM推論システムへの直接貢献としては弱くborderlineとした。",
+    "first_checked_at": "2026-12-09T00:41:47+00:00",
+    "last_checked_at": "2026-12-09T00:41:47+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2302.13939-spikegpt-generative-pre-trained-language-model-with-spiking-neural-netwo.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "To Spike or Not to Spike: A Digital Hardware Perspective on Deep Learning Acceleration"
+  },
+  "processed_at": "2026-12-09T00:41:47+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a4c63b9cf938",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cd9d8e32c0375524-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.52202/085713-3711",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.52202/085713-3711",
+    "identity_tokens": [
+      "DOI:10.52202/085713-3711"
+    ],
+    "reason": "要旨を確認した結果、本論文は冒頭で「PaZOはLLM微調整のための前処理付き加速ゼロ次最適化であり、ZO-SGDの収束率改善を理論と実験で示す微調整最適化の研究である。」と述べる主題を扱っており、学習・能力評価・応用・理論分析のいずれかが中心で、LLM推論システムへの直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T00:41:48+00:00",
+    "last_checked_at": "2026-12-09T00:41:48+00:00",
+    "linked_from": [
+      "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md"
+    ],
+    "title": "PaZO: Preconditioned Accelerated Zeroth-Order Optimization for Fine-Tuning LLMs"
+  },
+  "processed_at": "2026-12-09T00:41:48+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cd9d8e32c037",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

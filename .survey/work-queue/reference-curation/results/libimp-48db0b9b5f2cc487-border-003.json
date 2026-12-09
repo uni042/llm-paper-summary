@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-48db0b9b5f2cc487-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2309.13575",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2309.13575",
+    "identity_tokens": [
+      "arXiv:2309.13575"
+    ],
+    "reason": "要旨を確認した結果、本論文は量子化に向けた重み不確実性の大規模学習で、推論時のエネルギー削減を狙うが手法は学習側の量子化訓練ため、LLM推論システムへの直接貢献としては弱くborderlineとした。",
+    "first_checked_at": "2026-12-09T00:41:44+00:00",
+    "last_checked_at": "2026-12-09T00:41:44+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2020-2004.07320-training-with-quantization-noise-for-extreme-model-compression.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Probabilistic Weight Fixing: Large-scale training of neural network weight uncertainties for quantization"
+  },
+  "processed_at": "2026-12-09T00:41:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-48db0b9b5f2c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

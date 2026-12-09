@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-37a872414b0617ae-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2409.16911",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2409.16911",
+    "identity_tokens": [
+      "arXiv:2409.16911"
+    ],
+    "reason": "要旨を確認した結果、本論文は多言語LLMの枝刈りで多言語推論を扱うが、主題は言語間性能差の是正であり推論効率の機構提案は従属的ため、LLM推論システムへの直接貢献としては弱くborderlineとした。",
+    "first_checked_at": "2026-12-09T00:41:43+00:00",
+    "last_checked_at": "2026-12-09T00:41:43+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2301.00774-sparsegpt-massive-language-models-can-be-accurately-pruned-in-one-shot.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Pruning Multilingual Large Language Models for Multilingual Inference"
+  },
+  "processed_at": "2026-12-09T00:41:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-37a872414b06",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
