@@ -1,0 +1,910 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261209-c1freshD-r03",
+ "reference_main_sha": "36970e41a7575f2190f10d0bd9f4e807b9c77718",
+ "record_count": 60,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2503.15815",
+   "identity_tokens": [
+    "arXiv:2503.15815"
+   ],
+   "title": "Attention Pruning: Automated Fairness Repair of Language Models via Surrogate Simulated Annealing",
+   "reason": "要旨を確認した結果、本論文はサロゲートモデルと模擬焼きなましで注意ヘッドを剪定しLLMの公平性を修復する後処理であり、目的がバイアス緩和で推論効率への貢献ではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2503.15815",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 330
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2507.03197",
+   "identity_tokens": [
+    "arXiv:2507.03197"
+   ],
+   "title": "Quantifying Cross-Attention Interaction in Transformers for Interpreting TCR-pMHC Binding",
+   "reason": "要旨を確認した結果、本論文はTCR-pMHC結合を解釈するためエンコーダ・デコーダ型Transformerのクロス注意相互作用を定量化するQCAIという説明可能性手法であり、推論システムへの貢献がないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2507.03197",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 331
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.06662",
+   "identity_tokens": [
+    "arXiv:2510.06662"
+   ],
+   "title": "The Effect of Attention Head Count on Transformer Approximation",
+   "reason": "要旨を確認した結果、本論文はD-retrieval課題を用いて注意ヘッド数がTransformerの近似能力へ与える影響に上下界を与える表現力の理論研究であり、推論機構の提案ではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2510.06662",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 332
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2511.22456",
+   "identity_tokens": [
+    "arXiv:2511.22456"
+   ],
+   "title": "ITS3D: Inference-Time Scaling for Text-Guided 3D Diffusion Models",
+   "reason": "要旨を確認した結果、本論文はテキスト誘導3D拡散モデルで検証器誘導探索とSVD圧縮により推論時スケーリングを行うITS3Dであり、推論時計算の機構は示すが対象が拡散モデルでLLM転用にとどまるためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2511.22456",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 333
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ACCESS.2023.3314573",
+   "identity_tokens": [
+    "DOI:10.1109/ACCESS.2023.3314573"
+   ],
+   "title": "HAT: A Visual Transformer Model for Image Recognition Based on Hierarchical Attention Transformation",
+   "reason": "要旨を確認した結果、本論文は閾値注意と階層的注意変換で層正規化を除いた視覚TransformerモデルHATによる画像認識・セグメンテーションの研究であり、LLM推論への貢献がないためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/ACCESS.2023.3314573",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 335
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1109/FCCM57271.2023.00034",
+   "identity_tokens": [
+    "DOI:10.1109/FCCM57271.2023.00034"
+   ],
+   "title": "An Efficient Piecewise Linear Approximation of Non-linear Operations for Transformer Inference",
+   "reason": "要旨を確認した結果、本論文はTransformer推論の非線形演算を非一様区分線形関数で近似し係数をLUT化するNPLAによりLUTを13.43倍、DSPを1.98倍削減するハードウェア手法であり、Transformer推論への直接貢献があるためacceptとした。",
+   "source_url": "https://doi.org/10.1109/FCCM57271.2023.00034",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 336
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ICDMW58026.2022.00095",
+   "identity_tokens": [
+    "DOI:10.1109/ICDMW58026.2022.00095"
+   ],
+   "title": "LSP: Acceleration of Graph Neural Networks via Locality Sensitive Pruning of Graphs",
+   "reason": "要旨を確認した結果、本論文は局所性鋭敏ハッシュに基づくグラフ剪定LSPでGNN推論時のグラフを疎化し効率化する手法だが、対象がGNNでありLLM推論への転用可能性にとどまるためborderlineとした。",
+   "source_url": "https://doi.org/10.1109/ICDMW58026.2022.00095",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 337
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ICTIS62692.2024.10894357",
+   "identity_tokens": [
+    "DOI:10.1109/ICTIS62692.2024.10894357"
+   ],
+   "title": "Transformer-Based Multi-Head Attention for Noisy Speech Recognition",
+   "reason": "要旨を確認した結果、本論文はAURORA 2の地下鉄や騒音環境等でGFCC特徴とマルチヘッド注意により雑音下音声認識の精度を検証するASR応用研究であり、LLM推論とは無関係であるためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/ICTIS62692.2024.10894357",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 338
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/TNNLS.2022.3201846",
+   "identity_tokens": [
+    "DOI:10.1109/TNNLS.2022.3201846"
+   ],
+   "title": "Compression of Convolutional Neural Networks With Divergent Representation of Filters",
+   "reason": "要旨を確認した結果、本論文はフィルタ間相関を適合度で測りクラスタ単位に動的比率で剪定するFiltDivNetによるCNN圧縮であり、汎用的な圧縮機構ではあるが対象がCNNでLLM適用がないためborderlineとした。",
+   "source_url": "https://doi.org/10.1109/TNNLS.2022.3201846",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 339
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/TPAMI.2024.3370716",
+   "identity_tokens": [
+    "DOI:10.1109/TPAMI.2024.3370716"
+   ],
+   "title": "Randomness Regularization With Simple Consistency Training for Neural Networks",
+   "reason": "要旨を確認した結果、本論文はドロップアウト由来の二つの出力分布間の双方向KLを最小化するR-Dropという学習時一貫性正則化であり、学習手法であって推論機構ではないためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/TPAMI.2024.3370716",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 340
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1145/3429882.3430105",
+   "identity_tokens": [
+    "DOI:10.1145/3429882.3430105"
+   ],
+   "title": "Tools and Techniques for Privacy-aware, Edge-centric Distributed Deep Learning",
+   "reason": "要旨を確認した結果、本論文はプライバシー配慮と異種エッジデバイス上の推論やCAPトレードオフ等、エッジ分散深層学習の課題へのツール群を論じるが、LLM向けの具体的な推論機構が不明瞭であるためborderlineとした。",
+   "source_url": "https://doi.org/10.1145/3429882.3430105",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 341
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1145/3543873.3587370",
+   "identity_tokens": [
+    "DOI:10.1145/3543873.3587370"
+   ],
+   "title": "Hierarchical Deep Neural Network Inference for Device-Edge-Cloud Systems",
+   "reason": "要旨を確認した結果、本論文は複数早期終了を持つ資源適応DNNと遅延考慮推論スケジューラでデバイス・エッジ・クラウドへ振り分けるHiDECであり、汎用DNN推論の枠組みでLLM特化ではないためborderlineとした。",
+   "source_url": "https://doi.org/10.1145/3543873.3587370",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 342
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1145/3722567.3727849",
+   "identity_tokens": [
+    "DOI:10.1145/3722567.3727849"
+   ],
+   "title": "Efficient Inference of parallel partitioned hybrid-Vision Transformers",
+   "reason": "要旨を確認した結果、本論文はハイブリッドViTをエッジデバイス群へ並列分割し学習可能量子化とJPEG圧縮で通信を抑えedgeViT-XXSを最大1.74倍高速化するが、対象がViT推論であるためborderlineとした。",
+   "source_url": "https://doi.org/10.1145/3722567.3727849",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 343
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.20944/preprints202603.0359.v1",
+   "identity_tokens": [
+    "DOI:10.20944/preprints202603.0359.v1"
+   ],
+   "title": "Llm agent memory: a survey from a unified representation–management perspective",
+   "reason": "要旨を確認した結果、本論文はLLMエージェント記憶を自然言語トークン・中間表現・パラメータの3範型と構築・更新・検索の段階で整理しKVキャッシュにも触れるサーベイであり、具体的な推論機構の新規提案ではないためborderlineとした。",
+   "source_url": "https://doi.org/10.20944/preprints202603.0359.v1",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 344
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.3390/electronics11101525",
+   "identity_tokens": [
+    "DOI:10.3390/electronics11101525"
+   ],
+   "title": "Distributed Deep Learning: From Single-Node to Multi-Node Architecture",
+   "reason": "要旨を確認した結果、本論文は単一ノードからマルチノードまでの並列戦略とCPU・GPU資源が分散深層学習の学習スピードアップへ与える影響を実測する研究であり、学習が対象であるためunrelatedとした。",
+   "source_url": "https://doi.org/10.3390/electronics11101525",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 345
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2207.11048",
+   "identity_tokens": [
+    "arXiv:2207.11048"
+   ],
+   "title": "Quantized Sparse Weight Decomposition for Neural Network Compression",
+   "reason": "要旨を確認した結果、本論文は重みテンソルを疎で量子化された行列因子として保持し推論時に積を復元する圧縮手法であり、量子化機構自体は推論に使えるがLLMでの検証や適用が示されないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2207.11048",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 346
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2304.06745",
+   "identity_tokens": [
+    "arXiv:2304.06745"
+   ],
+   "title": "End-to-end codesign of Hessian-aware quantized neural networks for FPGAs and ASICs",
+   "reason": "要旨を確認した結果、本論文はHessian配慮量子化HAWQとQONNX、hls4mlを繋ぐFPGA・ASIC実装ワークフローだが、実証がLHCの粒子ジェット分類器という科学応用でありLLM推論への適用がないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2304.06745",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 347
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2312.02125",
+   "identity_tokens": [
+    "arXiv:2312.02125"
+   ],
+   "title": "TPPoet: Transformer-Based Persian Poem Generation using Minimal Data and Advanced Decoding Techniques",
+   "reason": "要旨を確認した結果、本論文は少量データでペルシャ古典詩生成Transformerを学習し多様性と品質の両立を狙う新規デコード法を人手評価する生成応用であり、推論システムの効率機構ではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2312.02125",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 348
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2405.20450",
+   "identity_tokens": [
+    "arXiv:2405.20450"
+   ],
+   "title": "Decentralized AI: Permissionless LLM Inference on POKT Network",
+   "reason": "要旨を確認した結果、本論文は7400億件超のRPC実績を持つPOKT NetworkのRelay MiningとGatewayによる負荷分散を用い、許可不要な分散LLM推論サービスを設計する基盤提案であり、LLM推論基盤への直接貢献があるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2405.20450",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 349
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2410.05802",
+   "identity_tokens": [
+    "arXiv:2410.05802"
+   ],
+   "title": "Gradual Learning: Optimizing Fine-Tuning with Partially Mastered Knowledge in Large Language Models",
+   "reason": "要旨を確認した結果、本論文は部分的に習得済みの知識を中心に微調整データへ含めるGradual Learningで幻覚と忘却を抑える学習手法であり、ファインチューニングの研究で推論貢献がないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2410.05802",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 350
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2412.05232",
+   "identity_tokens": [
+    "arXiv:2412.05232"
+   ],
+   "title": "LIAR: Leveraging Inference Time Alignment (Best-of-N) to Jailbreak LLMs in Seconds",
+   "reason": "要旨を確認した結果、本論文はBest-of-Nサンプリングで脱獄攻撃を数秒化しperplexityを10倍低減するLIARを提案する安全性攻撃であり、推論サービング等の高速化機構ではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2412.05232",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 351
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2505.09361",
+   "identity_tokens": [
+    "arXiv:2505.09361"
+   ],
+   "title": "Efficient Mixed Precision Quantization in Graph Neural Networks",
+   "reason": "要旨を確認した結果、本論文はGNNのメッセージ伝播等全構成要素へ整数ビット幅を選ぶMixQ-GNN混合精度量子化であり、対象がGNN推論でLLMへの適用は転用可能性にとどまるためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2505.09361",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 352
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2505.20646",
+   "identity_tokens": [
+    "arXiv:2505.20646"
+   ],
+   "title": "Binarized neural networks converge toward algorithmic simplicity: empirical support for the learning-as-compression hypothesis",
+   "reason": "要旨を確認した結果、本論文は二値化ネットワークの学習過程をBlock Decomposition Methodで測り学習＝圧縮仮説を検証する理論・解析であり、推論機構の提案がないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2505.20646",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 353
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2506.07077",
+   "identity_tokens": [
+    "arXiv:2506.07077"
+   ],
+   "title": "Dual-Priv Pruning : Efficient Differential Private Fine-Tuning in Multimodal Large Language Models",
+   "reason": "要旨を確認した結果、本論文はマルチモーダルLLMの差分プライバシー微調整に対し視覚トークン剪定と勾配更新剪定を行うDual-Priv Pruningであり、学習側の手法で推論貢献がないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2506.07077",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 354
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2506.11103",
+   "identity_tokens": [
+    "arXiv:2506.11103"
+   ],
+   "title": "You Only Fine-tune Once: Many-Shot In-Context Fine-Tuning for Large Language Model",
+   "reason": "要旨を確認した結果、本論文は多数ショットの文脈内例全てを教師信号とするManyICLという微調整目的関数を提案し専用微調整との差を縮める学習手法であり、推論システムではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2506.11103",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 355
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2507.00239",
+   "identity_tokens": [
+    "arXiv:2507.00239"
+   ],
+   "title": "Linearly Decoding Refused Knowledge in Aligned Language Models",
+   "reason": "要旨を確認した結果、本論文は拒否された知識が線形プローブで相関0.8超まで復号可能かを調べる解釈性・安全性の解析であり、LLM推論の実行機構への貢献がないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2507.00239",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 356
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2509.07526",
+   "identity_tokens": [
+    "arXiv:2509.07526"
+   ],
+   "title": "Competitive Audio-Language Models with Data-Efficient Single-Stage Training on Public Data",
+   "reason": "要旨を確認した結果、本論文はWhisperと指示調整LLMを30K時間未満の公開音声で単一段階学習するFalcon3-Audioの学習とMMAU評価であり、推論システムの提案ではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2509.07526",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 357
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2512.01222",
+   "identity_tokens": [
+    "arXiv:2512.01222"
+   ],
+   "title": "Unsupervised decoding of encoded reasoning using language model interpretability",
+   "reason": "要旨を確認した結果、本論文はROT-13暗号化された推論過程をlogit lensで復号する解釈性検証であり、DeepSeek-R1蒸留モデルの内部表現解析が主目的で推論高速化等がないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2512.01222",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 358
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1051/epjconf/202125103057",
+   "identity_tokens": [
+    "DOI:10.1051/epjconf/202125103057"
+   ],
+   "title": "Accelerating End-to-End Deep Learning for Particle Reconstruction using CMS open data",
+   "reason": "要旨を確認した結果、本論文はCMS公開データを用いた素粒子再構成の深層学習を複数GPUやTPUへ実装する高エネルギー物理応用であり、LLM推論とは無関係なためunrelatedとした。",
+   "source_url": "https://doi.org/10.1051/epjconf/202125103057",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 359
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ACCESS.2026.3659054",
+   "identity_tokens": [
+    "DOI:10.1109/ACCESS.2026.3659054"
+   ],
+   "title": "LLM QLoRA Fine-Tuning of Llama, DeepSeek, and Qwen: A Skyrim Case Study",
+   "reason": "要旨を確認した結果、本論文はSkyrimの知識でLlama・DeepSeek・QwenをQLoRA微調整しデータ形式やランク16〜64の影響を評価する事例研究であり、推論機構の新規貢献がないためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/ACCESS.2026.3659054",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 360
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ICASSP49357.2023.10094646",
+   "identity_tokens": [
+    "DOI:10.1109/ICASSP49357.2023.10094646"
+   ],
+   "title": "Towards a Unified Training for Levenshtein Transformer",
+   "reason": "要旨を確認した結果、本論文はLevenshtein Transformerの削除・挿入モジュール間の学習不均衡を二重学習で直す学習手法であり、非自己回帰生成の推論高速化機構そのものではないためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/ICASSP49357.2023.10094646",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 361
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1109/ICCD65941.2025.00022",
+   "identity_tokens": [
+    "DOI:10.1109/ICCD65941.2025.00022"
+   ],
+   "title": "PACE-Lite: Compact and Efficient Piecewise Polynomial Approximation for Transformer Nonlinearity Acceleration",
+   "reason": "要旨を確認した結果、本論文はTransformerの非線形関数を区分多項式近似するPACE-LiteハードウェアでFP32 FMA比70〜81%の面積削減を達成しLLMでも評価しており、推論カーネル加速への直接貢献があるためacceptとした。",
+   "source_url": "https://doi.org/10.1109/ICCD65941.2025.00022",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 362
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ICEIC64972.2025.10879617",
+   "identity_tokens": [
+    "DOI:10.1109/ICEIC64972.2025.10879617"
+   ],
+   "title": "Enhancing Inference Performance of a Personalized Driver Assistance System through LLM Fine-Tuning and Quantization",
+   "reason": "要旨を確認した結果、本論文はQLoRA量子化LLMを車載の個別化運転支援へ適用しメモリ削減でリアルタイム応答を目指す応用システムであり、推論機構自体の新規性は薄いためborderlineとした。",
+   "source_url": "https://doi.org/10.1109/ICEIC64972.2025.10879617",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 363
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ICSICT62049.2024.10831534",
+   "identity_tokens": [
+    "DOI:10.1109/ICSICT62049.2024.10831534"
+   ],
+   "title": "Flexible Yet Efficient Transformer Acceleration with Unified Sparse Attention Support on FPGA",
+   "reason": "要旨を確認した結果、本論文は多様なウィンドウ注意パターンを再構成可能LineBufferで支えるFPGA Transformer加速器で1.9倍のGOPS/DSPを示すが、LLM特化でなく汎用Transformer対象のためborderlineとした。",
+   "source_url": "https://doi.org/10.1109/ICSICT62049.2024.10831534",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 364
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/IJCNN55064.2022.9892906",
+   "identity_tokens": [
+    "DOI:10.1109/IJCNN55064.2022.9892906"
+   ],
+   "title": "TBAC: Transformers Based Attention Consensus for Human Activity Recognition",
+   "reason": "要旨を確認した結果、本論文は動画の人間行動認識で時間特徴の合意をTransformer注意に置換するTBACモジュールの精度改善であり、LLM推論とは無関係な視覚応用のためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/IJCNN55064.2022.9892906",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 365
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ISVLSI61997.2024.00032",
+   "identity_tokens": [
+    "DOI:10.1109/ISVLSI61997.2024.00032"
+   ],
+   "title": "Accelerating Large Language Model Training with In-Package Optical Links for Scale-Out Systems",
+   "reason": "要旨を確認した結果、本論文はLLM学習のスケールアウト通信をパッケージ内光リンク4Tbps/mmで置換するSTCO検討であり、対象が学習用相互接続で推論には直接使われないためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/ISVLSI61997.2024.00032",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 366
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1109/LCA.2025.3535470",
+   "identity_tokens": [
+    "DOI:10.1109/LCA.2025.3535470"
+   ],
+   "title": "RoPIM: A Processing-in-Memory Architecture for Accelerating Rotary Positional Embedding in Transformer Models",
+   "reason": "要旨を確認した結果、本論文は推論時GPU実行時間の61%を占めるRoPEをバンクレベル処理インメモリで加速するRoPIMを提案しGPTやLLaMA等のTransformer推論のボトルネックを直接解消するためacceptとした。",
+   "source_url": "https://doi.org/10.1109/LCA.2025.3535470",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 367
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/SBAC-PAD63648.2024.00010",
+   "identity_tokens": [
+    "DOI:10.1109/SBAC-PAD63648.2024.00010"
+   ],
+   "title": "DYAD: Locality-aware Data Management for accelerating Deep Learning Training",
+   "reason": "要旨を確認した結果、本論文はHPCでの深層学習学習時に近傍ストレージへデータセットをキャッシュしRDMA等でI/Oを1.25倍化するDYADであり、学習側データ管理で推論貢献がないためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/SBAC-PAD63648.2024.00010",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 368
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/TGRS.2025.3628887",
+   "identity_tokens": [
+    "DOI:10.1109/TGRS.2025.3628887"
+   ],
+   "title": "Despeckling of Synthetic Aperture Radar Images Using Linear–Angular Attention Transformer",
+   "reason": "要旨を確認した結果、本論文は合成開口レーダ画像のスペックル除去に線形・角度注意Transformerを用いSSIM等を改善するリモートセンシング応用であり、LLM推論と無関係なためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/TGRS.2025.3628887",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 369
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1109/Trustcom66490.2025.00061",
+   "identity_tokens": [
+    "DOI:10.1109/Trustcom66490.2025.00061"
+   ],
+   "title": "SCodeGen: A Real-Time Trustworthy Constrained Decoding Framework for Secure Code Generation with LLMs",
+   "reason": "要旨を確認した結果、本論文はLLMコード生成の制約付きデコードを一致長考慮のロジット変調と制約オートマトンへの事前バイアス計算による二段階低遅延構造で実現するSCodeGenであり、デコード機構への直接貢献のためacceptとした。",
+   "source_url": "https://doi.org/10.1109/Trustcom66490.2025.00061",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 370
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1145/3708557.3716342",
+   "identity_tokens": [
+    "DOI:10.1145/3708557.3716342"
+   ],
+   "title": "CAIM: A Cognitive AI Memory Framework for Long-term Interaction with LLMs",
+   "reason": "要旨を確認した結果、本論文はLLMの長期対話向けにMemory Controller等3モジュールで認知記憶を模すCAIM枠組みを提示するが、具体的な推論機構や性能評価が不明瞭で概念提案にとどまるためborderlineとした。",
+   "source_url": "https://doi.org/10.1145/3708557.3716342",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 371
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1609/aaai.v37i6.25815",
+   "identity_tokens": [
+    "DOI:10.1609/aaai.v37i6.25815"
+   ],
+   "title": "Efficient Distributed Inference of Deep Neural Networks via Restructuring and Pruning",
+   "reason": "要旨を確認した結果、本論文は学習済み深層モデルをニューロン再配置と剪定で複数ワーカーへ分割するRePurpose分散推論手法であり、汎用DNN対象でLLMへの適用は示されていないためborderlineとした。",
+   "source_url": "https://doi.org/10.1609/aaai.v37i6.25815",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 372
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.3390/electronics14193872",
+   "identity_tokens": [
+    "DOI:10.3390/electronics14193872"
+   ],
+   "title": "You Got Phished! Analyzing How to Provide Useful Feedback in Anti-Phishing Training with LLM Teacher Models",
+   "reason": "要旨を確認した結果、本論文はフィッシング訓練でLLM教師との対話埋め込みを分析し教育フィードバック改善目標を示す応用研究であり、LLM推論システムへの技術貢献がないためunrelatedとした。",
+   "source_url": "https://doi.org/10.3390/electronics14193872",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 373
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.48550/arXiv.2403.09441",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2403.09441"
+   ],
+   "title": "Adversarial Fine-tuning of Compressed Neural Networks for Joint Improvement of Robustness and Efficiency",
+   "reason": "要旨を確認した結果、本論文は圧縮済みネットワークへの敵対的微調整が頑健性と効率のトレードオフをどう変えるかを検証する学習・頑健性の研究であり、LLM推論機構ではないためunrelatedとした。",
+   "source_url": "https://doi.org/10.48550/arXiv.2403.09441",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 374
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.63317/4pycrytqgnt5",
+   "identity_tokens": [
+    "DOI:10.63317/4pycrytqgnt5"
+   ],
+   "title": "IAD: In-Context Learning Ability Decoupler of Large Language Models in Meta-Training",
+   "reason": "要旨を確認した結果、本論文はメタ学習段階で文脈内学習能力を勾配重要度とmax-margin損失で分離するIADという学習手法であり、推論時の実行やサービングへの貢献がないためunrelatedとした。",
+   "source_url": "https://doi.org/10.63317/4pycrytqgnt5",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 375
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2110.07029",
+   "identity_tokens": [
+    "arXiv:2110.07029"
+   ],
+   "title": "Adaptive Elastic Training for Sparse Deep Learning on Heterogeneous Multi-GPU Servers",
+   "reason": "要旨を確認した結果、本論文は異種マルチGPUでのスパース深層学習学習を動的スケジューリングと適応バッチで高速化するAdaptive SGDであり、学習高速化単独で推論には使われないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2110.07029",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 376
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2211.07970",
+   "identity_tokens": [
+    "arXiv:2211.07970"
+   ],
+   "title": "Adaptive Multi-Neighborhood Attention based Transformer for Graph Representation Learning",
+   "reason": "要旨を確認した結果、本論文は多近傍注意カーネルでグラフ構造を適応的に捉えるMNA-GTというグラフ表現学習モデルであり、推論システムではなくモデル学習・精度の研究なためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2211.07970",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 377
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2311.13502",
+   "identity_tokens": [
+    "arXiv:2311.13502"
+   ],
+   "title": "Bitformer: An efficient Transformer with bitwise operation-based attention for Big Data Analytics at low-cost low-precision devices",
+   "reason": "要旨を確認した結果、本論文は注意の浮動小数点行列積をビット演算へ置換するBitformerで低精度エッジデバイス向けTransformerを効率化するが、LLM推論への具体的な適用評価が要旨にないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2311.13502",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 378
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2404.15043",
+   "identity_tokens": [
+    "arXiv:2404.15043"
+   ],
+   "title": "Mapping Parallel Matrix Multiplication in GotoBLAS2 to the AMD Versal ACAP for Deep Learning",
+   "reason": "要旨を確認した結果、本論文はVersal ACAPのAIエンジンへGEMMを写像し混合精度推論向けマイクロカーネルを32タイルまで拡張する汎用深層学習実装であり、LLM特化ではないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2404.15043",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 379
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2407.00604",
+   "identity_tokens": [
+    "arXiv:2407.00604"
+   ],
+   "title": "Fast-OverlaPIM: A Fast Overlap-Driven Mapping Framework for Processing In-Memory Neural Network Acceleration",
+   "reason": "要旨を確認した結果、本論文は処理インメモリ上で連続層の重なり実行を探索するFast-OverlaPIMという汎用ニューラルネット写像枠組みであり、対象が一般DNNでLLM推論への言及がないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2407.00604",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 380
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2410.03294",
+   "identity_tokens": [
+    "arXiv:2410.03294"
+   ],
+   "title": "Resource-aware Mixed-precision Quantization for Enhancing Deployability of Transformers for Time-series Forecasting on Embedded FPGAs",
+   "reason": "要旨を確認した結果、本論文は時系列予測TransformerをSpartan-7 FPGAへ載せる資源考慮型混合精度量子化で資源推定誤差3%を示すが、対象が時系列モデルでLLMではないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2410.03294",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 381
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2502.17910",
+   "identity_tokens": [
+    "arXiv:2502.17910"
+   ],
+   "title": "Scaling LLM Pre-training with Vocabulary Curriculum",
+   "reason": "要旨を確認した結果、本論文は語彙カリキュラムでエントロピー誘導の語彙拡張と最適化を交互に行い小規模GPTの事前学習効率を上げる手法であり、学習単独で推論貢献がないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2502.17910",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 383
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2504.00070",
+   "identity_tokens": [
+    "arXiv:2504.00070"
+   ],
+   "title": "Enhancing Time Series Forecasting with Fuzzy Attention-Integrated Transformers",
+   "reason": "要旨を確認した結果、本論文はType-2ファジィ集合に基づく不確実性付き注意を時系列予測・分類・異常検知用Transformerへ入れるFANTFであり、LLM推論とは無関係な応用モデルのためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2504.00070",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 384
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2506.14098",
+   "identity_tokens": [
+    "arXiv:2506.14098"
+   ],
+   "title": "Toward a Graph Foundation Model: Pre-Training Transformers With Random Walks",
+   "reason": "要旨を確認した結果、本論文はランダムウォーク列でノードを表しTransformerをグラフ基盤モデルとして事前学習する手法であり、LLM推論システムではなくグラフ学習の研究なためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2506.14098",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 385
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2507.07044",
+   "identity_tokens": [
+    "arXiv:2507.07044"
+   ],
+   "title": "Opto-ViT: Architecting a Near-Sensor Region of Interest-Aware Vision Transformer Accelerator with Silicon Photonics",
+   "reason": "要旨を確認した結果、本論文はシリコンフォトニクスでViTの行列積を近センサー処理し不要パッチを剪定するOpto-ViT加速器であり、対象がViT推論でLLMへの転用可能性にとどまるためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2507.07044",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 386
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2509.01728",
+   "identity_tokens": [
+    "arXiv:2509.01728"
+   ],
+   "title": "Constrained Decoding for Safe Robot Navigation Foundation Models",
+   "reason": "要旨を確認した結果、本論文はロボットナビゲーション基盤モデルの自己回帰生成へ信号時相論理制約を課すSafeDec制約付きデコードであり、機構は関連するが対象がLLMでなくロボット政策なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2509.01728",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 387
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2509.25736",
+   "identity_tokens": [
+    "arXiv:2509.25736"
+   ],
+   "title": "Think Less, Label Better: Multi-Stage Domain-Grounded Synthetic Data Generation for Fine-Tuning Large Language Models in Telecommunications",
+   "reason": "要旨を確認した結果、本論文は通信分野の知識グラフからRAGで合成QAを生成し強化学習微調整用データを用意するパイプラインであり、データ生成・学習側の話で推論貢献がないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2509.25736",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 388
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.06070",
+   "identity_tokens": [
+    "arXiv:2510.06070"
+   ],
+   "title": "There is More to Attention: Statistical Filtering Enhances Explanations in Vision Transformers",
+   "reason": "要旨を確認した結果、本論文はViTの注意マップへ統計的フィルタを掛けて説明可能性と人間視線との一致を高めるXAI手法であり、推論高速化等のシステム貢献がないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2510.06070",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 389
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2511.07372",
+   "identity_tokens": [
+    "arXiv:2511.07372"
+   ],
+   "title": "Provable Benefit of Curriculum in Transformer Tree-Reasoning Post-Training",
+   "reason": "要旨を確認した結果、本論文はカリキュラム型ポストトレーニングが木推論のサンプル複雑性を指数から多項式へ下げる条件を理論化した研究であり、学習理論で推論システムではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2511.07372",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 390
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1007/s00607-025-01427-w",
+   "identity_tokens": [
+    "DOI:10.1007/s00607-025-01427-w"
+   ],
+   "title": "Approximating vision transformers for edge: variational inference and mixed-precision for multi-modal data",
+   "reason": "要旨を確認した結果、本論文は変分推論と混合精度でViTを近似しnuScenes等でパラメータ37%とFLOPs31%削減するVI-ViTエッジ展開手法であり、対象がViT推論でLLMではないためborderlineとした。",
+   "source_url": "https://doi.org/10.1007/s00607-025-01427-w",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T13:05:00+09:00",
+   "last_checked_at": "2026-12-09T13:05:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 391
+  }
+ ]
+}
