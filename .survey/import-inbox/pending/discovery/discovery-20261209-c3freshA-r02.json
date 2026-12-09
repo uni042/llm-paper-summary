@@ -1,0 +1,910 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261209-c3freshA-r02",
+ "reference_main_sha": "a3aafda09da5c4fd092fa35de91649d2e67daff6",
+ "record_count": 60,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.3724/2096-7004.di.2024.0062",
+   "identity_tokens": [
+    "DOI:10.3724/2096-7004.di.2024.0062"
+   ],
+   "title": "RLFreeze: Accelerating Distributed Freezing Training with Reinforcement Learning",
+   "reason": "要旨を確認した結果、本論文は「To achieve better performance, researchers have recently focused on building larger deep learning models, substantially increasing the training costs and prompting the development of distributed training within GPU clust」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+   "source_url": "https://doi.org/10.3724/2096-7004.di.2024.0062",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 492
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2507.22349",
+   "identity_tokens": [
+    "arXiv:2507.22349"
+   ],
+   "title": "MSQ: Memory-Efficient Bit Sparsification Quantization",
+   "reason": "要旨を確認した結果、本論文は「As deep neural networks (DNNs) see increased deployment on mobile and edge devices, optimizing model efficiency has become crucial」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚／拡散モデル・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2507.22349",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 496
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ICIC64337.2024.10956262",
+   "identity_tokens": [
+    "DOI:10.1109/ICIC64337.2024.10956262"
+   ],
+   "title": "Towards Offline GenAI Fine Tuning Model with LoRA Derivatives for IoT Edge Server",
+   "reason": "要旨を確認した結果、本論文は「The Internet of Things (IoT) has become increasingly pervasive, connecting a vast network of devices to collect and analyze data」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚／拡散モデル・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+   "source_url": "https://doi.org/10.1109/ICIC64337.2024.10956262",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 500
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.3390/info17060605",
+   "identity_tokens": [
+    "DOI:10.3390/info17060605"
+   ],
+   "title": "An Improved Weighted Average Ensemble Method for Textual Sentiment Analysis with Transformer and FNet",
+   "reason": "要旨を確認した結果、本論文は「To address the limitations of existing sentiment analysis methods—specifically, the suboptimal performance of equal-weight ensemble averaging—this paper proposes an improved weighted average ensemble method for textual s」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+   "source_url": "https://doi.org/10.3390/info17060605",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 251
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2611.20417",
+   "identity_tokens": [
+    "arXiv:2611.20417"
+   ],
+   "title": "When the Cheapest Feasible Router Fails: Auditing Deployment Commitments in Cost-Aware LLM Routing",
+   "reason": "要旨を確認した結果、本論文は「Cost-aware LLM routing often selects the cheapest policy meeting empirical risk and coverage constraints」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚／拡散モデル・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2611.20417",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 255
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.48550/arXiv.2212.04246",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2212.04246"
+   ],
+   "title": "ViTPose+: Vision Transformer Foundation Model for Generic Body Pose Estimation",
+   "reason": "要旨を確認した結果、本論文は「In this paper, we show the surprisingly good properties of plain vision transformers for body pose estimation from various aspects, namely simplicity in model structure, scalability in model size, flexibility in training」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+   "source_url": "https://doi.org/10.48550/arXiv.2212.04246",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 259
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2403.06892",
+   "identity_tokens": [
+    "arXiv:2403.06892"
+   ],
+   "title": "Real-time Transformer-based Open-Vocabulary Detection with Efficient Fusion Head",
+   "reason": "要旨を確認した結果、本論文は「End-to-end transformer-based detectors (DETRs) have shown exceptional performance in both closed-set and open-vocabulary object detection (OVD) tasks through the integration of language modalities」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2403.06892",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 263
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2411.18553",
+   "identity_tokens": [
+    "arXiv:2411.18553"
+   ],
+   "title": "Retrofitting (Large) Language Models with Dynamic Tokenization",
+   "reason": "要旨を確認した結果、本論文は「Current language models (LMs) use a fixed, static subword tokenizer」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚／拡散モデル・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2411.18553",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 267
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2004.05740",
+   "identity_tokens": [
+    "arXiv:2004.05740"
+   ],
+   "title": "Deep-Edge: An Efficient Framework for Deep Learning Model Update on Heterogeneous Edge",
+   "reason": "要旨を確認した結果、本論文は「Deep Learning (DL) model-based AI services are increasingly offered in a variety of predictive analytics services such as computer vision, natural language processing, speech recognition」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2004.05740",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 271
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/CSCWD68734.2026.11582795",
+   "identity_tokens": [
+    "DOI:10.1109/CSCWD68734.2026.11582795"
+   ],
+   "title": "SRP: Staged-Reasoning Prompting for Controllable and Cost-Effective LLM-Based Recommendation",
+   "reason": "要旨を確認した結果、本論文は「Large language models (LLMs) have demonstrated remarkable potential in instruction-driven recommendation, where tasks and personalization are expressed through natural language prompts」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/CSCWD68734.2026.11582795",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 275
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ICSTW72326.2026.00035",
+   "identity_tokens": [
+    "DOI:10.1109/ICSTW72326.2026.00035"
+   ],
+   "title": "CodeQual-Agent: An Intelligent LLM-Agent Framework for Automated Software Quality Assessment with Explainable Predictions and Real-Time Analysis",
+   "reason": "要旨を確認した結果、本論文は「Software quality assurance requires scalable solutions combining the deterministic precision of static analysis with the contextual reasoning of semantic understanding」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/ICSTW72326.2026.00035",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 279
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.24425/ijet.2026.6346",
+   "identity_tokens": [
+    "DOI:10.24425/ijet.2026.6346"
+   ],
+   "title": "Hybrid vision-language models and on-device object detection for Mobile Augmented Reality Learning using the NARV algorithm",
+   "reason": "要旨を確認した結果、本論文は「Mobile Augmented Reality (MAR) is increasingly employed to deliver immersive instructional content in underserved classrooms, with object recognition typically offloaded to cloud-based vision-language models」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+   "source_url": "https://doi.org/10.24425/ijet.2026.6346",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 283
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.05507",
+   "identity_tokens": [
+    "arXiv:2603.05507"
+   ],
+   "title": "Transformer-Based Inpainting for Real-Time 3D Streaming in Sparse Multi-Camera Setups",
+   "reason": "要旨を確認した結果、本論文は「High-quality 3D streaming from multiple cameras is crucial for immersive experiences in many AR/VR applications」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2603.05507",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 287
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.19997",
+   "identity_tokens": [
+    "arXiv:2605.19997"
+   ],
+   "title": "CAT-MoEformer: Context-Aware Temporal MoE Transformer for Beam Prediction",
+   "reason": "要旨を確認した結果、本論文は「This paper proposes CAT-MoEformer, a context-aware transformer with scene-conditioned mixture-of-experts (MoE) feed-forward networks, for proactive mmWave beam prediction from compressed uplink pilot observations」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2605.19997",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 291
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.18806",
+   "identity_tokens": [
+    "arXiv:2607.18806"
+   ],
+   "title": "AI Tour Meeting: Group Travel Planning by LLM Agents",
+   "reason": "要旨を確認した結果、本論文は「This paper proposes AI Tour Meeting, a group travel planning framework powered by multiple Large Language Model (LLM)-based agents」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2607.18806",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 295
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.05982",
+   "identity_tokens": [
+    "arXiv:2610.05982"
+   ],
+   "title": "Breaking the Tie: A Cluster-Aware Routing Framework for Large Language Models",
+   "reason": "要旨を確認した結果、本論文は「With the rapid development of artificial intelligence, the emergence of various Large Language Models (LLMs) has created a rich model ecosystem」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚／拡散モデル・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2610.05982",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 299
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2106.14138",
+   "identity_tokens": [
+    "arXiv:2106.14138"
+   ],
+   "title": "Occam: Optimal Data Reuse for Convolutional Neural Networks",
+   "reason": "要旨を確認した結果、本論文は「Convolutional neural networks (CNNs) are emerging as powerful tools for image processing in important commercial applications」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚／拡散モデル・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2106.14138",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 303
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2508.01057",
+   "identity_tokens": [
+    "arXiv:2508.01057"
+   ],
+   "title": "Edge-Based Multimodal Sensor Data Fusion with Vision Language Models (VLMs) for Real-time Autonomous Vehicle Accident Avoidance",
+   "reason": "要旨を確認した結果、本論文は「Autonomous driving (AD) systems relying solely on onboard sensors may fail to detect distant or obstacle hazards, potentially causing preventable collisions; however, existing transformer-based Vehicle-to-Everything (V2X」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2508.01057",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 307
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2506.18341",
+   "identity_tokens": [
+    "arXiv:2506.18341"
+   ],
+   "title": "Less Data Less Tokens: Multilingual Unification Learning for Efficient Test-Time Reasoning in LLMs",
+   "reason": "要旨を確認した結果、本論文は「This paper explores the challenges of test-time scaling of large language models (LLMs), regarding both the data and inference efficiency」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚／拡散モデル・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2506.18341",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 311
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2506.05442",
+   "identity_tokens": [
+    "arXiv:2506.05442"
+   ],
+   "title": "Structured Labeling Enables Faster Vision-Language Models for End-to-End Autonomous Driving",
+   "reason": "要旨を確認した結果、本論文は「Vision-Language Models (VLMs) offer a promising approach to end-to-end autonomous driving due to their human-like reasoning capabilities」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2506.05442",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 315
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/LRA.2025.3568612",
+   "identity_tokens": [
+    "DOI:10.1109/LRA.2025.3568612"
+   ],
+   "title": "MambaSlip: A Novel Multimodal Large Language Model for Real-Time Robotic Slip Detection",
+   "reason": "要旨を確認した結果、本論文は「The current robotic sliding detection tasks lack an effective contextual reasoning mechanism, which leads to inaccurate decision-making in unknown environments」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/LRA.2025.3568612",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 319
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ICFEC57925.2023.00017",
+   "identity_tokens": [
+    "DOI:10.1109/ICFEC57925.2023.00017"
+   ],
+   "title": "Fog Computing for Deep Learning with Pipelines",
+   "reason": "要旨を確認した結果、本論文は「In this article, we introduce a fog system design for processing data collected from edge devices, such as mobile, sensor, and extended (mixed, augmented, virtual) reality equipment」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚／拡散モデル・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+   "source_url": "https://doi.org/10.1109/ICFEC57925.2023.00017",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 323
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1145/3443279.3443302",
+   "identity_tokens": [
+    "DOI:10.1145/3443279.3443302"
+   ],
+   "title": "Compressed-Transformer: Distilling Knowledge from Transformer for Neural Machine Translation",
+   "reason": "要旨を確認した結果、本論文は「Recently, Transformer has achieved state-of-the-art performance in neural machine translation」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚／拡散モデル・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+   "source_url": "https://doi.org/10.1145/3443279.3443302",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 327
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ACCESS.2025.3640410",
+   "identity_tokens": [
+    "DOI:10.1109/ACCESS.2025.3640410"
+   ],
+   "title": "DGPE: A Dual-Stream Geometric-Aware Positional Encoding for Transformer-Based Object Detection",
+   "reason": "要旨を確認した結果、本論文は「Accurately modeling complex spatial relationships is a pivotal challenge for Transformer-based object detectors, as existing models often rely on static positional encodings that fail to capture dynamic, real-world scene」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/ACCESS.2025.3640410",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 331
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/IJCNN64981.2025.11229104",
+   "identity_tokens": [
+    "DOI:10.1109/IJCNN64981.2025.11229104"
+   ],
+   "title": "Lightweight Transformer with Enhanced Inverted Residual Blocks for Bird Sound Recognition",
+   "reason": "要旨を確認した結果、本論文は「Bird sound recognition relies on capturing unique characteristics of avian vocalizations to achieve accurate species identification」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/IJCNN64981.2025.11229104",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 335
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.18653/v1/2025.findings-ijcnlp.68",
+   "identity_tokens": [
+    "DOI:10.18653/v1/2025.findings-ijcnlp.68"
+   ],
+   "title": "Learning from Hallucinations: Mitigating Hallucinations in LLMs via Internal Representation Intervention",
+   "reason": "要旨を確認した結果、本論文は「Large language models (LLMs) sometimes hallucinate facts」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚／拡散モデル・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+   "source_url": "https://doi.org/10.18653/v1/2025.findings-ijcnlp.68",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 339
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2509.18005",
+   "identity_tokens": [
+    "arXiv:2509.18005"
+   ],
+   "title": "M3ET: Efficient Vision-Language Learning for Robotics based on Multimodal Mamba-Enhanced Transformer",
+   "reason": "要旨を確認した結果、本論文は「In recent years, multimodal learning has become essential in robotic vision and information fusion, especially for understanding human behavior in complex environments」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2509.18005",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 343
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:1811.03619",
+   "identity_tokens": [
+    "arXiv:1811.03619"
+   ],
+   "title": "Pipe-SGD: A Decentralized Pipelined SGD Framework for Distributed Deep Net Training",
+   "reason": "要旨を確認した結果、本論文は「Distributed training of deep nets is an important technique to address some of the present day computing challenges like memory consumption and computational demands」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/1811.03619",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 347
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.11101",
+   "identity_tokens": [
+    "arXiv:2603.11101"
+   ],
+   "title": "Thousand-GPU Large-Scale Training and Optimization Recipe for AI-Native Cloud Embodied Intelligence Infrastructure",
+   "reason": "要旨を確認した結果、本論文は「Embodied intelligence is a key step towards Artificial General Intelligence (AGI), yet its development faces multiple challenges including data, frameworks, infrastructure, and evaluation systems」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2603.11101",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 351
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2602.20717",
+   "identity_tokens": [
+    "arXiv:2602.20717"
+   ],
+   "title": "PackMonitor: Towards Zero Package Hallucinations via Decoding-Time Monitoring",
+   "reason": "要旨を確認した結果、本論文は「As Large Language Models (LLMs) are increasingly integrated into software development workflows, their trustworthiness has become a critical concern」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚／拡散モデル・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2602.20717",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 355
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1145/3820371",
+   "identity_tokens": [
+    "DOI:10.1145/3820371"
+   ],
+   "title": "Personalized Federated Attention State Space Learning for Wearable Human Activity Recognition",
+   "reason": "要旨を確認した結果、本論文は「Wearable human activity recognition (HAR) focuses on classifying human activities from multi-sensor data collected by wearable devices and has become increasingly important in pervasive computing」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+   "source_url": "https://doi.org/10.1145/3820371",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 359
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2606.05245",
+   "identity_tokens": [
+    "arXiv:2606.05245"
+   ],
+   "title": "The Extremum Stack as Optimal Memory for Rate-Independent Sequence Models: Information-Theoretic Foundations and Online Complexity",
+   "reason": "要旨を確認した結果、本論文は「Rate-independent sequence models respond to the ordered structure of input extrema rather than to absolute timing or token position」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚／拡散モデル・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2606.05245",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 363
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2112.11594",
+   "identity_tokens": [
+    "arXiv:2112.11594"
+   ],
+   "title": "GCoD: Graph Convolutional Network Acceleration via Dedicated Algorithm and Accelerator Co-Design",
+   "reason": "要旨を確認した結果、本論文は「Graph Convolutional Networks (GCNs) have emerged as the state-of-the-art graph learning model」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2112.11594",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 367
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/INFOCOM42981.2021.9488810",
+   "identity_tokens": [
+    "DOI:10.1109/INFOCOM42981.2021.9488810"
+   ],
+   "title": "DC2: Delay-aware Compression Control for Distributed Machine Learning",
+   "reason": "要旨を確認した結果、本論文は「Distributed training performs data-parallel training of DNN models which is a necessity for increasingly complex models and large datasets」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/INFOCOM42981.2021.9488810",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 371
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2110.03313",
+   "identity_tokens": [
+    "arXiv:2110.03313"
+   ],
+   "title": "Distributed Methods with Compressed Communication for Solving Variational Inequalities, with Theoretical Guarantees",
+   "reason": "要旨を確認した結果、本論文は「Variational inequalities in general and saddle point problems in particular are increasingly relevant in machine learning applications, including adversarial learning, GANs, transport and robust optimization」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2110.03313",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 375
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2506.00736",
+   "identity_tokens": [
+    "arXiv:2506.00736"
+   ],
+   "title": "IMPACT: Iterative Mask-based Parallel Decoding for Text-to-Audio Generation with Diffusion Modeling",
+   "reason": "要旨を確認した結果、本論文は「Text-to-audio generation synthesizes realistic sounds or music given a natural language prompt」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚／拡散モデル・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2506.00736",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 379
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1145/3322795.3331461",
+   "identity_tokens": [
+    "DOI:10.1145/3322795.3331461"
+   ],
+   "title": "Horizontal or Vertical?: A Hybrid Approach to Large-Scale Distributed Machine Learning",
+   "reason": "要旨を確認した結果、本論文は「Data parallelism and model parallelism are two typical parallel modes for distributed machine learning (DML)」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+   "source_url": "https://doi.org/10.1145/3322795.3331461",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 383
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1145/3642968.3654820",
+   "identity_tokens": [
+    "DOI:10.1145/3642968.3654820"
+   ],
+   "title": "Toward GPU-centric Networking on Commodity Hardware",
+   "reason": "要旨を確認した結果、本論文は「GPUs are emerging as the most popular accelerator for many applications, powering the core of machine learning applications」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚／拡散モデル・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+   "source_url": "https://doi.org/10.1145/3642968.3654820",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 387
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2204.12950",
+   "identity_tokens": [
+    "arXiv:2204.12950"
+   ],
+   "title": "MAPLE-Edge: A Runtime Latency Predictor for Edge Devices",
+   "reason": "要旨を確認した結果、本論文は「Neural Architecture Search (NAS) has enabled automatic discovery of more efficient neural network architectures, especially for mobile and embedded vision applications」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚／拡散モデル・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2204.12950",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 391
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2512.01574",
+   "identity_tokens": [
+    "arXiv:2512.01574"
+   ],
+   "title": "IVE: An Accelerator for Single-Server Private Information Retrieval Using Versatile Processing Elements",
+   "reason": "要旨を確認した結果、本論文は「Private information retrieval (PIR) is an essential cryptographic protocol for privacy-preserving applications, enabling a client to retrieve a record from a server's database without revealing which record was requested」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2512.01574",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 395
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ICCWorkshops63917.2026.11586541",
+   "identity_tokens": [
+    "DOI:10.1109/ICCWorkshops63917.2026.11586541"
+   ],
+   "title": "Energy-Efficient Resource Management for Multimodal LAM Inference in Emergency-Response End-Edge-Cloud Systems",
+   "reason": "要旨を確認した結果、本論文は「With the explosive development of large AI models (LAMs), their potential applications in scenarios such as emergency response have attracted increasing attention」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚／拡散モデル・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+   "source_url": "https://doi.org/10.1109/ICCWorkshops63917.2026.11586541",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 399
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.1109/IWQoS70441.2026.11661239",
+   "identity_tokens": [
+    "DOI:10.1109/IWQoS70441.2026.11661239"
+   ],
+   "title": "Zephyr: Switch-Aided Weighted Congestion Control for Differentiated Inference Workloads",
+   "reason": "要旨を確認した結果、本論文は分散・分離型LLMサービングで集団通信・プリフィル/デコード間KVキャッシュ転送・背景トラフィックが少数のスイッチ優先度グループを奪い合う問題に対し、スイッチ支援型の重み付き輻輳制御Zephyrで推論ワークロード間の帯域配分を差別化しており、LLM推論のデータセンター通信へ直接貢献するためacceptとした。",
+   "source_url": "https://doi.org/10.1109/IWQoS70441.2026.11661239",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 403
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/TVT.2026.3701731",
+   "identity_tokens": [
+    "DOI:10.1109/TVT.2026.3701731"
+   ],
+   "title": "Efficient Attention-Mamba Trajectory Prediction for Intelligent Vehicles Based on Self-Supervised Learning",
+   "reason": "要旨を確認した結果、本論文は「Existing trajectory prediction models often fail to balance computational efficiency with the ability to capture complex interactions, typically hindered by the quadratic complexity of attention mechanisms and the limita」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/TVT.2026.3701731",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 407
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.14778/3827998.3828029",
+   "identity_tokens": [
+    "DOI:10.14778/3827998.3828029"
+   ],
+   "title": "SOS: A High-Performance Distributed Key-Value Store for Large-Scale Online Services",
+   "reason": "要旨を確認した結果、本論文は「Large-scale online services—including web search, recommendation, and LLM inference workloads such as Retrieval-Augmented Generation (RAG) and KV-cache offloading—demand storage that handles petabyte-scale data under mil」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚／拡散モデル・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+   "source_url": "https://doi.org/10.14778/3827998.3828029",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 415
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2302.10093",
+   "identity_tokens": [
+    "arXiv:2302.10093"
+   ],
+   "title": "Progressive Ensemble Distillation: Building Ensembles for Efficient Inference",
+   "reason": "要旨を確認した結果、本論文は「We study the problem of progressive ensemble distillation: Given a large, pretrained teacher model $g$, we seek to decompose the model into smaller, low-inference cost student models $f_i$, such that progressively evalua」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚／拡散モデル・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2302.10093",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 419
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.00475",
+   "identity_tokens": [
+    "arXiv:2605.00475"
+   ],
+   "title": "MSACT: Multistage Spatial Alignment for Stable Low-Latency Fine Manipulation",
+   "reason": "要旨を確認した結果、本論文は「Real-world fine manipulation, particularly in bimanual manipulation, typically requires low-latency control and stable visual localization, while collecting large-scale data is costly and limited demonstrations may lead 」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2605.00475",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 423
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2606.16158",
+   "identity_tokens": [
+    "arXiv:2606.16158"
+   ],
+   "title": "Focus When Necessary: Adaptive Routing and Collaborative Grounding for Training-Free Visual Grounding",
+   "reason": "要旨を確認した結果、本論文は「While Multimodal Large Language Models (MLLMs) excel in cross-modal reasoning, they often struggle to perceive fine-grained details in complex high-resolution images」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚／拡散モデル・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2606.16158",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 427
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2608.00358",
+   "identity_tokens": [
+    "arXiv:2608.00358"
+   ],
+   "title": "HCCL: Collective Communication for Meta Training and Inference Accelerators",
+   "reason": "要旨を確認した結果、本論文は「We present HCCL, a collective communication library co-designed with Meta's MTIA 300 accelerator, the first Meta chip to integrate backend networking directly on chip package」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚／拡散モデル・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2608.00358",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 431
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.02660",
+   "identity_tokens": [
+    "arXiv:2610.02660"
+   ],
+   "title": "SpectralCache: Accelerating Diffusion-Based World Models via Spectral Feature Caching",
+   "reason": "要旨を確認した結果、本論文は「Diffusion-based world models enable high-quality interactive environment generation but suffer from substantial inference overhead due to repeated Transformer evaluations during denoising」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚／拡散モデル・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2610.02660",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 435
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.14532",
+   "identity_tokens": [
+    "arXiv:2610.14532"
+   ],
+   "title": "GMM: Generalized OS Memory Management for Programmable XPUs",
+   "reason": "要旨を確認した結果、本論文は「Since the AI boom, the fast evolving programmable XPU devices utilize high-bandwidth local memory to accelerate domain-specific tasks offloaded from the host CPU, resulting in a proliferation of XPU memory management sys」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚／拡散モデル・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2610.14532",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 439
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2611.01438",
+   "identity_tokens": [
+    "arXiv:2611.01438"
+   ],
+   "title": "FOCUS: Closed-Loop Attention Feedback for Efficient Vision-Language Understanding",
+   "reason": "要旨を確認した結果、本論文は「Processing every video frame through Vision-Language Models (VLMs) adds significant inference cost and limits their ability to comprehend real-time video」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚／拡散モデル・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2611.01438",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 443
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2611.12296",
+   "identity_tokens": [
+    "arXiv:2611.12296"
+   ],
+   "title": "RecoGEM: A Serving System for Production-Scale Generative Recommendation",
+   "reason": "要旨を確認した結果、本論文は生成型推薦が自己回帰的なアイテムID生成を遅延クリティカルパスで実行し従来の推薦パイプラインやLLMサービングスタックの前提と合わない問題に対し、本番規模の生成型推薦サービングシステムRecoGEMを構築・運用しており、生成モデルのサービングシステムへ直接貢献するためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2611.12296",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 447
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/TCAD.2023.3290128",
+   "identity_tokens": [
+    "DOI:10.1109/TCAD.2023.3290128"
+   ],
+   "title": "Resource- and Workload-Aware Model Parallelism-Inspired Novel Malware Detection for IoT Devices",
+   "reason": "要旨を確認した結果、本論文は「The wide adoption of Internet of Things (IoT) devices has led to better connectivity along with seamless communication and smart computation capabilities across the network」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/TCAD.2023.3290128",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 451
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/TCC.2025.3586878",
+   "identity_tokens": [
+    "DOI:10.1109/TCC.2025.3586878"
+   ],
+   "title": "Accelerating AI-Generated Content Collaborative Inference Via Transfer Reinforcement Learning in Dynamic Edge Networks",
+   "reason": "要旨を確認した結果、本論文は「While diffusion models have demonstrated remarkable success in computer vision tasks, their deployment in Internet of Things environments remains challenging」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚／拡散モデル・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+   "source_url": "https://doi.org/10.1109/TCC.2025.3586878",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 455
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.3390/s25216614",
+   "identity_tokens": [
+    "DOI:10.3390/s25216614"
+   ],
+   "title": "DB-YOLO: A Dual-Branch Parallel Industrial Defect Detection Network",
+   "reason": "要旨を確認した結果、本論文は「Insulator defect detection in power inspection tasks faces significant challenges due to the large variations in defect sizes and complex backgrounds, which hinder the accurate identification of both small and large defe」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+   "source_url": "https://doi.org/10.3390/s25216614",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 459
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/JBHI.2025.3619549",
+   "identity_tokens": [
+    "DOI:10.1109/JBHI.2025.3619549"
+   ],
+   "title": "Optimizing Accuracy-Efficiency Trade-Offs of On-Device Activity Inference With Star Operation",
+   "reason": "要旨を確認した結果、本論文は「Lightweight convolution-based neural networks (CNNs) are well suited for sensor-based human activity recognition (HAR) applications on resource-constrained edge devices with faster inference speed」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/JBHI.2025.3619549",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 463
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/TC.2024.3485202",
+   "identity_tokens": [
+    "DOI:10.1109/TC.2024.3485202"
+   ],
+   "title": "FasDL: An Efficient Serverless-Based Training Architecture With Communication Optimization and Resource Configuration",
+   "reason": "要旨を確認した結果、本論文は「Deploying distributed training workloads of deep learning models atop serverless architecture alleviates the burden of managing servers from deep learning practitioners」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/TC.2024.3485202",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 467
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2509.23610",
+   "identity_tokens": [
+    "arXiv:2509.23610"
+   ],
+   "title": "Efficient Audio-Visual Speech Separation with Discrete Lip Semantics and Multi-Scale Global-Local Attention",
+   "reason": "要旨を確認した結果、本論文は「Audio-visual speech separation (AVSS) methods leverage visual cues to extract target speech and have demonstrated strong separation quality in noisy acoustic environments」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2509.23610",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 471
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2406.13936",
+   "identity_tokens": [
+    "arXiv:2406.13936"
+   ],
+   "title": "Communication-Efficient Adaptive Batch Size Strategies for Distributed Local Gradient Methods",
+   "reason": "要旨を確認した結果、本論文は「Modern deep neural networks often require distributed training with many workers due to their large size」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2406.13936",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 475
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/TPDS.2022.3193867",
+   "identity_tokens": [
+    "DOI:10.1109/TPDS.2022.3193867"
+   ],
+   "title": "Accelerating Tensor Swapping in GPUs With Self-Tuning Compression",
+   "reason": "要旨を確認した結果、本論文は「Data swapping between CPUs and GPUs is widely used to address the GPU memory shortage issue when training deep neural networks (DNNs) requiring a larger amount of memory than that a GPU may have」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/TPDS.2022.3193867",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:13:39+09:00",
+   "last_checked_at": "2026-12-09T21:13:39+09:00",
+   "linked_from": [],
+   "worklist_rank": 479
+  }
+ ]
+}
