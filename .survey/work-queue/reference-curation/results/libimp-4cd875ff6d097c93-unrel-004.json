@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4cd875ff6d097c93-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2602.18266",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2602.18266",
+    "identity_tokens": [
+      "arXiv:2602.18266"
+    ],
+    "reason": "要旨冒頭「Automated methods for discovering mechanistic simulator」を確認した結果、本論文はLLMによる機構シミュレータモデル発見を確率的推論として定式化する枠組みを提案するもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T14:42:30+00:00",
+    "last_checked_at": "2026-12-09T14:42:30+00:00",
+    "linked_from": [],
+    "title": "A Probabilistic Framework for LLM-Based Model Discovery"
+  },
+  "processed_at": "2026-12-09T14:42:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4cd875ff6d09",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

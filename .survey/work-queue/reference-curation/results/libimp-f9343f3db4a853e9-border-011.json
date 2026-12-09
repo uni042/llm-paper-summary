@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f9343f3db4a853e9-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2603.26211",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2603.26211",
+    "identity_tokens": [
+      "arXiv:2603.26211"
+    ],
+    "reason": "要旨冒頭「Autoregressive (AR) vision-language models (VLMs) have 」を確認した結果、本論文は離散拡散型視覚言語モデルの並列トークン生成をGUIグラウンディングへ適用するもので、主目的は応用・品質改善であり推論システムへの貢献は薄いためborderlineとした。",
+    "first_checked_at": "2026-12-09T14:42:34+00:00",
+    "last_checked_at": "2026-12-09T14:42:34+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Towards GUI Agents: Vision-Language Diffusion Models for GUI Grounding"
+  },
+  "processed_at": "2026-12-09T14:42:34+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f9343f3db4a8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f9343f3db4a853e9-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2605.30568",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2605.30568",
+    "identity_tokens": [
+      "arXiv:2605.30568"
+    ],
+    "reason": "要旨冒頭「LLM-as-a-Judge is a scalable alternative to human evalu」を確認した結果、本論文はLLM-as-a-Judge向けに動的評価ルーブリックを自動生成・改良する手法を提案する研究であるもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T14:42:34+00:00",
+    "last_checked_at": "2026-12-09T14:42:34+00:00",
+    "linked_from": [],
+    "title": "Generating and Refining Dynamic Evaluation Rubrics for LLM-as-a-Judge"
+  },
+  "processed_at": "2026-12-09T14:42:34+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f9343f3db4a8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

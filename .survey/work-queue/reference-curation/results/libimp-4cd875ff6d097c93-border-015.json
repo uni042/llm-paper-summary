@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4cd875ff6d097c93-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.29268",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.29268",
+    "identity_tokens": [
+      "arXiv:2605.29268"
+    ],
+    "reason": "要旨冒頭「LLM-guided evolutionary search (Evolve systems) has rea」を確認した結果、本論文は自己進化型LLM進化探索におけるLLM呼び出し予算の深さ・幅への配分を実測分析するもので、内容は分析・評価・計測にとどまり推論機構の提案はないためborderlineとした。",
+    "first_checked_at": "2026-12-09T14:42:30+00:00",
+    "last_checked_at": "2026-12-09T14:42:30+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Compute Allocation for Self-Evolving LLMs: From Depth-Breadth to Multi-Armed Bandits"
+  },
+  "processed_at": "2026-12-09T14:42:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4cd875ff6d09",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

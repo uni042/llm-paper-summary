@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b0421f95ec4ac3f6-unrel-020",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2606.02215",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2606.02215",
+    "identity_tokens": [
+      "arXiv:2606.02215"
+    ],
+    "reason": "要旨冒頭「Large Language Model (LLM)-augmented Community Notes of」を確認した結果、本論文は健康誤情報のコミュニティノート生成を経験記憶で自己進化させるEvoNoteを提案する応用研究であるもので、LLM推論システムへの直接の貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T14:42:32+00:00",
+    "last_checked_at": "2026-12-09T14:42:32+00:00",
+    "linked_from": [],
+    "title": "Better with Experience: Self-Evolving LLM Agents for Evidence-Grounded Health Community Notes"
+  },
+  "processed_at": "2026-12-09T14:42:32+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b0421f95ec4a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
