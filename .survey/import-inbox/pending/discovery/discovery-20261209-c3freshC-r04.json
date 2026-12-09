@@ -1,0 +1,235 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261209-c3freshC-r04",
+ "reference_main_sha": "a3aafda09da5c4fd092fa35de91649d2e67daff6",
+ "record_count": 15,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2611.00524",
+   "identity_tokens": [
+    "arXiv:2611.00524"
+   ],
+   "title": "Reflex: Fast Robot Policy Serving by Reusing and Correcting Past Actions",
+   "reason": "要旨を確認した結果、本論文は「Modern robot policies often perform expensive inference to generate action chunks, making serving a latency bottleneck for real-time control and a throughput bottleneck for multi-robot serving」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚モデル・学習側・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2611.00524",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 442
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2611.11371",
+   "identity_tokens": [
+    "arXiv:2611.11371"
+   ],
+   "title": "D3Tree: Learning to Prune Block-Diffusion Draft Trees for Efficient Verification",
+   "reason": "要旨を確認した結果、本論文はブロック拡散ドラフタのドラフト木で検証に値しないノードが同時サービング時の検証容量を奪う問題に対し、各候補の条件付き生存確率を学習して検証すべき部分木を切り取るD3Treeを提案しており、投機的デコードの検証効率化へ直接貢献するためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2611.11371",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 446
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2611.30873",
+   "identity_tokens": [
+    "arXiv:2611.30873"
+   ],
+   "title": "Semantic-aware Decoding for Diverse Text-to-SQL under Schema Ambiguity",
+   "reason": "要旨を確認した結果、本論文は「Real-world text-to-SQL systems often face schema ambiguity, where a question can map to multiple plausible schema elements」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚モデル・学習側・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2611.30873",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 450
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ACCESS.2025.3594287",
+   "identity_tokens": [
+    "DOI:10.1109/ACCESS.2025.3594287"
+   ],
+   "title": "Quantization-Based Jailbreaking Vulnerability Analysis: A Study on Performance and Safety of the Llama3-8B-Instruct Model",
+   "reason": "要旨を確認した結果、本論文は「This study systematically investigates how quantization affects the safety of large language models (LLMs), with a particular focus on jailbreaking vulnerabilities in multilingual and tense-shifted scenarios」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/ACCESS.2025.3594287",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 454
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/JIOT.2022.3223381",
+   "identity_tokens": [
+    "DOI:10.1109/JIOT.2022.3223381"
+   ],
+   "title": "AutoInfer: Self-Driving Management for Resource-Efficient, SLO-Aware Machine=Learning Inference in GPU Clusters",
+   "reason": "要旨を確認した結果、本論文は「As Internet of Things (IoT) keeps growing, IoT-side intelligence services, such as intelligent personal assistant, healthcare surveillance, and smart home service, offload more and more complex machine-learning (ML) infe」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚モデル・学習側・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+   "source_url": "https://doi.org/10.1109/JIOT.2022.3223381",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 458
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ACSOS52086.2021.00027",
+   "identity_tokens": [
+    "DOI:10.1109/ACSOS52086.2021.00027"
+   ],
+   "title": "Many Models at the Edge: Scaling Deep Inference via Model-Level Caching",
+   "reason": "要旨を確認した結果、本論文は「Deep learning (DL) models are rapidly expanding in popularity in large part due to rapid innovations in model accuracy, as well as companies' enthusiasm in integrating deep learning into the existing application logic」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚モデル・学習側・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+   "source_url": "https://doi.org/10.1109/ACSOS52086.2021.00027",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 462
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/JIOT.2024.3366531",
+   "identity_tokens": [
+    "DOI:10.1109/JIOT.2024.3366531"
+   ],
+   "title": "Giant Could Be Tiny: Efficient Inference of Giant Models on Resource-Constrained UAVs",
+   "reason": "要旨を確認した結果、本論文は「Giant models, characterized by their billions or even trillions of parameters, has demonstrated unprecedented capabilities in handling complex tasks on Artificial intelligence (AI)-driven UAVs, such as disaster relief, a」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚モデル・学習側・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+   "source_url": "https://doi.org/10.1109/JIOT.2024.3366531",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 466
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2504.00308",
+   "identity_tokens": [
+    "arXiv:2504.00308"
+   ],
+   "title": "FedPaI: Achieving Extreme Sparsity in Federated Learning via Pruning at Initialization",
+   "reason": "要旨を確認した結果、本論文は「Federated Learning (FL) enables distributed training on edge devices but faces significant challenges due to resource constraints in edge environments, impacting both communication and computational efficiency」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2504.00308",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 470
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2308.02557",
+   "identity_tokens": [
+    "arXiv:2308.02557"
+   ],
+   "title": "Attention-free Spikformer: Mixing Spike Sequences with Simple Linear Transforms",
+   "reason": "要旨を確認した結果、本論文は「By integrating the self-attention capability and the biological properties of Spiking Neural Networks (SNNs), Spikformer applies the flourishing Transformer architecture to SNNs design」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2308.02557",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 474
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ISPA-BDCloud-SocialCom-SustainCom59178.2023.00097",
+   "identity_tokens": [
+    "DOI:10.1109/ISPA-BDCloud-SocialCom-SustainCom59178.2023.00097"
+   ],
+   "title": "SCRA: Systolic-Friendly DNN Compression and Reconfigurable Accelerator Co-Design",
+   "reason": "要旨を確認した結果、本論文は「Pruning has become an extremely powerful and effective technique to compress and accelerate sophisticated deep neural networks on resource-constrained platforms」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚モデル・学習側・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+   "source_url": "https://doi.org/10.1109/ISPA-BDCloud-SocialCom-SustainCom59178.2023.00097",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 478
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.3390/math13142231",
+   "identity_tokens": [
+    "DOI:10.3390/math13142231"
+   ],
+   "title": "Accelerating Inference in Retrieval-Augmented Generation Models for Long-Form Question Answering via Dynamic Token Pruning",
+   "reason": "要旨を確認した結果、本論文は「Fusion-in-Decoder (FiD), a prominent retrieval-augmented generation model, has demonstrated outstanding performance in open-domain question answering by effectively leveraging multiple passages」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚モデル・学習側・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+   "source_url": "https://doi.org/10.3390/math13142231",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 482
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/AIIoT65859.2025.11105247",
+   "identity_tokens": [
+    "DOI:10.1109/AIIoT65859.2025.11105247"
+   ],
+   "title": "Low-Power GPU-Accelerated Neural Inference for Bitrate Prediction on Edge Devices",
+   "reason": "要旨を確認した結果、本論文は「Real-time bitrate prediction is critical for maintaining quality of service in modern network infrastructure, enabling systems to adapt to rapidly changing traffic demands」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/AIIoT65859.2025.11105247",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 486
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1145/3589335.3651486",
+   "identity_tokens": [
+    "DOI:10.1145/3589335.3651486"
+   ],
+   "title": "De-Anchor: Mitigating Attention Polarization for Lifelong User Behavior Modeling in Click-Through Rate Prediction",
+   "reason": "要旨を確認した結果、本論文は「User lifelong behavior sequences are essential for click-through rate (CTR) prediction tasks in industrial recommender systems」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+   "source_url": "https://doi.org/10.1145/3589335.3651486",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 490
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2412.16745",
+   "identity_tokens": [
+    "arXiv:2412.16745"
+   ],
+   "title": "ViM-Disparity: Bridging the Gap of Speed, Accuracy and Memory for Disparity Map Generation",
+   "reason": "要旨を確認した結果、本論文は「In this work we propose a Visual Mamba (ViM) based architecture, to dissolve the existing trade-off for real-time and accurate model with low computation overhead for disparity map generation (DMG)」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2412.16745",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 494
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/CLOUD62652.2024.00063",
+   "identity_tokens": [
+    "DOI:10.1109/CLOUD62652.2024.00063"
+   ],
+   "title": "MediatorDNN: Contention Mitigation for Co-Located DNN Inference Jobs",
+   "reason": "要旨を確認した結果、本論文は「With the increase in computing power of cutting-edge hardware platforms, it is a common practice to run multiple jobs on a single machine for improved resource utilization and throughput」という内容であり、推論・圧縮・スケジューリング等の推論システム要素と関連はあるものの、対象がLLM推論に限定されない汎用深層学習・視覚モデル・学習側・周辺領域であったり、機構そのものより分析・評価・応用寄りの位置づけで、LLM推論システムへの直接の技術的貢献は限定的なためborderlineとした。",
+   "source_url": "https://doi.org/10.1109/CLOUD62652.2024.00063",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-09T21:15:00+09:00",
+   "last_checked_at": "2026-12-09T21:15:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 498
+  }
+ ]
+}
