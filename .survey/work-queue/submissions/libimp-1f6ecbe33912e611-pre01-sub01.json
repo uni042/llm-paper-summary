@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "FlashMEM: Bridging Agent Memory and Efficient LLM Inference",
+      "source_url": "https://arxiv.org/abs/2612.11982",
+      "year": 2026,
+      "published": "2026-12-07",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "LLM agents increasingly face long-horizon tasks requiring sustained reasoning over extended interaction histories. What agents need to remember depends on what they will be asked, yet memory must be constructed well in advance. To accommodate diverse future queries, existing systems tend to preserve increasingly rich memories, driving up both construction and inference costs. However, preserving access to historical information does not require retaining all of it in constructed memory. Building on this insight, we introduce FlashMem, a framework that co-designs agent memory and LLM serving. Its memory organization provides readily usable context while guiding on-demand access to original evidence. At the serving level, we observe that memory workloads repeatedly process the same text segments under varying prompt compositions, exposing substantial opportunities for computation reuse beyond shared prefixes. The serving engine exploits this property through efficient KV reuse, accelerating both the proposed and existing memory pipelines. Across LoCoMo, LME-S, and HaluMem, FlashMem achieves performance improvements of 10.9%, 33.1%, and 62.3%, respectively, while reducing inference costs by 93.4%, 91.1%, and 83.2%. Compared with state-of-the-art PIC methods, FlashMem reduces time to first token (TTFT) by 30.2%, while requiring 84.6% less persistent KV storage than RAG with PIC. Our full code and results will be released at https://github.com/kvcache-ai/FlashMEM.",
+      "identifiers": [
+        "SemanticScholar:8a29e32689764de184aa5ff5175852c2e5ed26fe"
+      ],
+      "semantic_scholar_id": "8a29e32689764de184aa5ff5175852c2e5ed26fe",
+      "canonical_id": "arXiv:2612.11982",
+      "arxiv_id": "2612.11982",
+      "authors": [
+        "Huan-Ming Shen",
+        "Meng-Yao Xu",
+        "Jia-Hao Wang",
+        "Yi-Fan Zhang",
+        "Hong-Tao Chen",
+        "Chen Lin",
+        "Pei-Lin Li",
+        "Zi-Wei Yuan",
+        "Yong-Wei Wu",
+        "Ming-Xing Zhang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      },
+      "reason": "エージェントメモリとLLMサービングを共設計するFlashMemを提案し、メモリワークロードの同一テキスト再処理に着目したプレフィックス共有を超えるKV再利用をサービングエンジン側で実現して推論コスト削減を示しており、LLMサービングへの直接の技術的貢献が確認できるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-1f6ecbe33912",
+    "round": "libimp-1f6ecbe33912e611-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-1f6ecbe33912e611-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-1f6ecbe33912e611-pre01.json",
+    "receipt": "sha256:ccb567232d922af114c10ad563dca72530789498736719cadee71177d6e00964"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-1f6ecbe33912",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
