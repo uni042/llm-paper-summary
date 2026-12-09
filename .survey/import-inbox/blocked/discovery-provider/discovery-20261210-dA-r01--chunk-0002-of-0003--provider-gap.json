@@ -1,0 +1,89 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261210-dA-r01::provider-gap",
+  "reference_main_sha": "ec23da4c4a100ba4cfd6e8ef8ba1d20749febae5",
+  "record_count": 4,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.48550/arXiv.2605.28208",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2605.28208"
+      ],
+      "title": "Nonvolatile Charge-Domain Attention with HZO Ferroelectric Capacitors: A Simulation-Based Device-to-System Evaluation",
+      "reason": "KVキャッシュの常駐・再読を対象に強誘電体電荷ドメイン計算セルで注意を実装する方式をデバイスからシステムまで評価しており、KVキャッシュ向け計算基盤への直接貢献のためacceptとした。",
+      "source_url": "https://doi.org/10.48550/arXiv.2605.28208",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T07:30:00+09:00",
+      "last_checked_at": "2026-12-10T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2025-2504.07479-unicaim-a-unified-cam-cim-architecture-with-static-dynamic-kv-cache-prun.md"
+      ],
+      "worklist_rank": 147
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.01067",
+      "identity_tokens": [
+        "arXiv:2611.01067"
+      ],
+      "title": "Ripple: Deadline-Aware CPU-GPU Sharing for Embodied Inference",
+      "reason": "LLM/VLM推論と期限付きCPUタスクの干渉を層単位の一時停止可能な実行とバイト予算で制御するRippleを提案しており、エッジ推論スケジューリングへの直接貢献のためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2611.01067",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T07:30:00+09:00",
+      "last_checked_at": "2026-12-10T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2511.04791-duetserve-adaptive-gpu-multiplexing.md"
+      ],
+      "worklist_rank": 149
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.16248",
+      "identity_tokens": [
+        "arXiv:2611.16248"
+      ],
+      "title": "MegaOps: A Kernel Overlapping Framework with PyTorch-like Modularity and Megakernel Performance",
+      "reason": "演算子単位カーネルの障壁を排したメガカーネル実行をPyTorch的モジュール性で提供するMegaOpsを提案しており、推論カーネル実行フレームワークへの直接貢献のためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2611.16248",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T07:30:00+09:00",
+      "last_checked_at": "2026-12-10T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/09-kernel-runtime-compilation/2025-2504.19519-efficient-and-adaptable-overlapping-for-computation-and-communication-vi.md"
+      ],
+      "worklist_rank": 150
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/ACCESS.2026.3713075",
+      "identity_tokens": [
+        "DOI:10.1109/ACCESS.2026.3713075"
+      ],
+      "title": "Optimizing GPU Workloads on Kubernetes: An Integrated Approach Using NVIDIA Dynamo, run:ai (KAI), and Amazon EKS",
+      "reason": "NVIDIA Dynamoによる分離型推論サービングとKAIスケジューラをEKS上で統合しGPU推論ワークロードを最適化する実測研究で、サービング基盤への直接貢献のためacceptとした。",
+      "source_url": "https://doi.org/10.1109/ACCESS.2026.3713075",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T07:30:00+09:00",
+      "last_checked_at": "2026-12-10T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "worklist_rank": 152
+    }
+  ],
+  "parent_run_key": "muse-20261210-dA-r01",
+  "chunk_index": 2,
+  "chunk_count": 3,
+  "source_record_count": 60,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261210-dA-r01--chunk-0002-of-0003.json",
+  "provider_gap_ids": [
+    "DOI:10.1109/access.2026.3713075",
+    "arXiv:2605.28208",
+    "arXiv:2611.01067",
+    "arXiv:2611.16248"
+  ]
+}
