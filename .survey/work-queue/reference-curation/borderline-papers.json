@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-09T01:20:09+00:00",
-  "record_count": 13770,
+  "updated_at": "2026-12-09T01:29:49+00:00",
+  "record_count": 13781,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -222706,6 +222706,171 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Runtime Prediction for Local Deployment of Large Language Models: A Case Study on Qwen Models Covering LoRA Fine-Tuning, RAG, and Inference"
+    },
+    "DOI:10.5220/0007707605690577": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.5220/0007707605690577",
+      "identity_tokens": [
+        "DOI:10.5220/0007707605690577"
+      ],
+      "reason": "要旨を確認した結果、本論文はKubernetes上の分散深層学習ジョブのスケジューリングDRAGONであり、対象フェーズは推論ではなく学習ジョブの管理ため、LLM推論システムへの直接貢献としては弱くborderlineとした。",
+      "first_checked_at": "2026-12-09T01:29:47+00:00",
+      "last_checked_at": "2026-12-09T01:29:47+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "DRAGON: A Dynamic Scheduling and Scaling Controller for Managing Distributed Deep Learning Jobs in Kubernetes Cluster"
+    },
+    "DOI:10.1109/infocom59046.2026.11571669": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/infocom59046.2026.11571669",
+      "identity_tokens": [
+        "DOI:10.1109/infocom59046.2026.11571669"
+      ],
+      "reason": "要旨を確認した結果、本論文はモバイル・クラウド協調Transformer推論Mercuryであり、対象はViTでLLMサービングではないため、LLM推論システムへの直接貢献としては弱くborderlineとした。",
+      "first_checked_at": "2026-12-09T01:29:47+00:00",
+      "last_checked_at": "2026-12-09T01:29:47+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2401.05031-otas-an-elastic-transformer-serving-system-via-token-adaptation.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Mercury: Towards Optimal Accuracy-Latency Trade-off for Collaborative Transformer Inference"
+    },
+    "arXiv:1911.03604": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:1911.03604",
+      "identity_tokens": [
+        "arXiv:1911.03604"
+      ],
+      "reason": "要旨を確認した結果、本論文は音声認識向け完全量子化Transformerであり、対象はASRモデルでLLM推論ではないため、LLM推論システムへの直接貢献としては弱くborderlineとした。",
+      "first_checked_at": "2026-12-09T01:29:47+00:00",
+      "last_checked_at": "2026-12-09T01:29:47+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1910.06188-q8bert-quantized-8bit-bert.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Simplified Fully Quantized Transformer for End-to-end Speech Recognition"
+    },
+    "DOI:10.1109/tcc.2021.3062398": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tcc.2021.3062398",
+      "identity_tokens": [
+        "DOI:10.1109/tcc.2021.3062398"
+      ],
+      "reason": "要旨を確認した結果、本論文は異種クラスタの分散深層学習のストラグラー除去GSSPであり、対象フェーズは推論ではなく学習ため、LLM推論システムへの直接貢献としては弱くborderlineとした。",
+      "first_checked_at": "2026-12-09T01:29:47+00:00",
+      "last_checked_at": "2026-12-09T01:29:47+00:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2017-1712.05889-ray-a-distributed-framework-for-emerging-ai-applications.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "GSSP: Eliminating Stragglers Through Grouping Synchronous for Distributed Deep Learning in Heterogeneous Cluster"
+    },
+    "DOI:10.1109/led.2020.3048101": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/led.2020.3048101",
+      "identity_tokens": [
+        "DOI:10.1109/led.2020.3048101"
+      ],
+      "reason": "要旨を確認した結果、本論文はGB級DNN向け3D NANDコンピュートインメモリであり、対象は汎用DNNのハードウェアでLLM推論への特化度が低いため、LLM推論システムへの直接貢献としては弱くborderlineとした。",
+      "first_checked_at": "2026-12-09T01:29:47+00:00",
+      "last_checked_at": "2026-12-09T01:29:47+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Technological Design of 3D NAND-Based Compute-in-Memory Architecture for GB-Scale Deep Neural Network"
+    },
+    "arXiv:2605.17596": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.17596",
+      "identity_tokens": [
+        "arXiv:2605.17596"
+      ],
+      "reason": "要旨を確認した結果、本論文はLLMエージェントの神経記号ハイブリッドメモリNeuSymMSであり、対象はエージェント記憶層で推論実行系ではないため、LLM推論システムへの直接貢献としては弱くborderlineとした。",
+      "first_checked_at": "2026-12-09T01:29:47+00:00",
+      "last_checked_at": "2026-12-09T01:29:47+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2504.19413-mem0-building-production-ready-ai-agents-with-scalable-long-term-memory.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "NeuSymMS: A Hybrid Neuro-Symbolic Memory System for Persistent, Self-Curating LLM Agents"
+    },
+    "DOI:10.1109/tcyb.2026.3731615": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tcyb.2026.3731615",
+      "identity_tokens": [
+        "DOI:10.1109/tcyb.2026.3731615"
+      ],
+      "reason": "要旨を確認した結果、本論文は拡散Transformerを多目的進化計算で高速化するMEDAであり、対象は画像生成モデルでLLM推論ではないため、LLM推論システムへの直接貢献としては弱くborderlineとした。",
+      "first_checked_at": "2026-12-09T01:29:47+00:00",
+      "last_checked_at": "2026-12-09T01:29:47+00:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2024-2412.19442-a-survey-on-large-language-model-acceleration-based-on-kv-cache-manageme.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Multiobjective Evolutionary Diffusion Transformer Acceleration"
+    },
+    "DOI:10.15849/ijasca.171": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.15849/ijasca.171",
+      "identity_tokens": [
+        "DOI:10.15849/ijasca.171"
+      ],
+      "reason": "要旨を確認した結果、本論文はGQA対応の小規模言語モデル構造化枝刈りの実証研究であり、圧縮の実測中心で新規の推論機構の提案ではないため、LLM推論システムへの直接貢献としては弱くborderlineとした。",
+      "first_checked_at": "2026-12-09T01:29:48+00:00",
+      "last_checked_at": "2026-12-09T01:29:48+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2312.11983-fluctuation-based-adaptive-structured-pruning-for-large-language-models.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Structured Pruning of Small Language Models: An Empirical Study on GQA-Aware Attention and MLP Compression with LoRA Recovery"
+    },
+    "arXiv:2603.14588": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.14588",
+      "identity_tokens": [
+        "arXiv:2603.14588"
+      ],
+      "reason": "要旨を確認した結果、本論文は企業エージェントメモリの情報幾何学的基礎SuperLocalMemoryであり、対象はメモリ検索の理論で推論実行系ではないため、LLM推論システムへの直接貢献としては弱くborderlineとした。",
+      "first_checked_at": "2026-12-09T01:29:48+00:00",
+      "last_checked_at": "2026-12-09T01:29:48+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SuperLocalMemory V3: Information-Geometric Foundations for Zero-LLM Enterprise Agent Memory"
+    },
+    "arXiv:2405.19065": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2405.19065",
+      "identity_tokens": [
+        "arXiv:2405.19065"
+      ],
+      "reason": "要旨を確認した結果、本論文はRISC-V上の三値NN推論xTernであり、対象は汎用NNのエッジ推論でLLMへの特化度が低いため、LLM推論システムへの直接貢献としては弱くborderlineとした。",
+      "first_checked_at": "2026-12-09T01:29:48+00:00",
+      "last_checked_at": "2026-12-09T01:29:48+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2402.17764-the-era-of-1-bit-llms-all-large-language-models-are-in-1-58-bits.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "xTern: Energy-Efficient Ternary Neural Network Inference on RISC-V-Based Edge Systems"
+    },
+    "DOI:10.1109/smc63593.2026.11788520": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/smc63593.2026.11788520",
+      "identity_tokens": [
+        "DOI:10.1109/smc63593.2026.11788520"
+      ],
+      "reason": "要旨を確認した結果、本論文はビジョン言語モデルの視覚トークン枝刈りS3TPであり、対象は視覚入力側の削減で推論実行系への特化度が低いため、LLM推論システムへの直接貢献としては弱くborderlineとした。",
+      "first_checked_at": "2026-12-09T01:29:48+00:00",
+      "last_checked_at": "2026-12-09T01:29:48+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2405.16148-accelerating-transformers-with-spectrum-preserving-token-merging.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "S3TP: Spatial-Semantic Synergistic Token Pruning for Efficient Vision-Language Models"
     }
   }
 }

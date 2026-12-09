@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-715db50d236711b7-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2608.09200",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2608.09200",
+    "identity_tokens": [
+      "arXiv:2608.09200"
+    ],
+    "reason": "要旨を確認した結果、本論文は冒頭で「Live basketball commentary generation requires determining when an event is sufficiently observable and descri」と述べる主題を扱っており、学習・能力評価・応用・理論分析のいずれかが中心で、LLM推論システムへの直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T01:29:47+00:00",
+    "last_checked_at": "2026-12-09T01:29:47+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2406.11816-videollm-online-online-video-large-language-model-for-streaming-video.md",
+      "papers/inference/99-other-inference-systems/2025-2503.06220-streammind-unlocking-full-frame-rate-streaming-video-dialogue-through-ev.md"
+    ],
+    "title": "NBA_Streaming: A Large-Scale Benchmark for Fine-Grained Basketball Commentary Generation in Continuous Streams"
+  },
+  "processed_at": "2026-12-09T01:29:47+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-715db50d2367",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
