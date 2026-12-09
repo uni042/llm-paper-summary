@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（191本）
+## 自動生成の論文一覧（192本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -301,6 +301,10 @@
 - **2026-07 · [Automated Tensor Scheduling for Hybrid CPU-GPU LLM Inference on Consumer Devices](2026-2607.10183-atsinfer-automated-tensor-scheduling-hybrid-cpu-gpu.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   ATSInferはテンソルごとのGPU常駐価値を実測し、CPU計算・PCIe転送・GPU計算を重ねて、VRAM不足時の転送待ちとCPU律速を減らす方式。
+
+- **2026-07 · [Accelerating LLM Inference via Vector Index Based Output Embeddings](2026-2608.27460-accelerating-llm-inference-via-vector-index-based-output-embeddings.md)**  
+  実装：[✓](https://github.com/martinloretzzz/vector-index-embedding) ・ リポジトリ内被引用：0  
+  小型・多言語LLMのCPU単一バッチデコードで帯域律速となる語彙射影をHNSWによるMIPS近傍探索へ無学習置換し、Recall@2 99%超を保ちつつGemma 3 270M全体速度を最大82%向上させる手法。
 
 - **2026-06 · [The Brain That Goes Quiet: Serving a Large Model's Knowledge at 131 Tokens per Second on an 8 GB Laptop by Removing the Large Model from the Runtime Path](2026-2606.12154-the-brain-that-goes-quiet-serving-a-large-model-s-knowledge-at-131-token.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
