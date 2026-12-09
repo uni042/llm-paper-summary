@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5b17b3c35a631bac-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2201.05972",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2201.05972",
+    "identity_tokens": [
+      "arXiv:2201.05972"
+    ],
+    "reason": "要旨を確認した結果、本論文は「Two major challenges of 3D LiDAR Panoptic Segmentation (PS) are that point clouds of an object are surface-aggregated and thus hard to model the long-range dependency especially for large instances, and that objects are 」という内容であり、一次要旨の範囲ではLLM推論システム（サービング・デコード・KVキャッシュ・推論向け量子化・分散推論等）への直接の技術的貢献が確認できず、学習・応用・能力評価・他分野の課題が中心であるためunrelatedとした。",
+    "first_checked_at": "2026-12-09T12:16:06+00:00",
+    "last_checked_at": "2026-12-09T12:16:06+00:00",
+    "linked_from": [],
+    "title": "Sparse Cross-scale Attention Network for Efficient LiDAR Panoptic Segmentation"
+  },
+  "processed_at": "2026-12-09T12:16:06+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5b17b3c35a63",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
