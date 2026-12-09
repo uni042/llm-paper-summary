@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-777e6f87129f8512-border-016",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:1908.07062",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:1908.07062",
+    "identity_tokens": [
+      "arXiv:1908.07062"
+    ],
+    "reason": "要旨は時系列・系列データ向けRNNを組込み機器で実行する際の計算・メモリ制約と克服法をレビューするが、対象はRNNの組込み実装全般であり現代のLLM推論システムとの距離があるためborderlineとした。",
+    "first_checked_at": "2026-12-09T15:20:47+00:00",
+    "last_checked_at": "2026-12-09T15:20:47+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Recurrent Neural Networks: An Embedded Computing Perspective"
+  },
+  "processed_at": "2026-12-09T15:20:47+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-777e6f87129f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

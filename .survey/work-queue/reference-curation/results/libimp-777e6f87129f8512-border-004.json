@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-777e6f87129f8512-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2602.13993",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2602.13993",
+    "identity_tokens": [
+      "arXiv:2602.13993"
+    ],
+    "reason": "要旨は生成過程の計算需要の変動に応じ計算能力を適応させるElastic Diffusion Transformerで拡散推論を加速するが、対象は画像生成モデルでありLLM推論への直接の貢献は薄いためborderlineとした。",
+    "first_checked_at": "2026-12-09T15:20:47+00:00",
+    "last_checked_at": "2026-12-09T15:20:47+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Elastic Diffusion Transformer"
+  },
+  "processed_at": "2026-12-09T15:20:47+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-777e6f87129f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

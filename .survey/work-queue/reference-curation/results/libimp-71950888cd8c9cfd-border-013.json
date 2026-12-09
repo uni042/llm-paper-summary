@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-71950888cd8c9cfd-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2410.20724",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2410.20724",
+    "identity_tokens": [
+      "arXiv:2410.20724"
+    ],
+    "reason": "要旨は知識グラフ型RAGで検索効果と効率のトレードオフを最適化するSubgraphRAGを提案し検索側の効率に触れるが、LLM推論実行そのものの機構ではなく検索拡張生成の枠組みのためborderlineとした。",
+    "first_checked_at": "2026-12-09T15:20:46+00:00",
+    "last_checked_at": "2026-12-09T15:20:46+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Simple is Effective: The Roles of Graphs and Large Language Models in Knowledge-Graph-Based Retrieval-Augmented Generation"
+  },
+  "processed_at": "2026-12-09T15:20:46+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-71950888cd8c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

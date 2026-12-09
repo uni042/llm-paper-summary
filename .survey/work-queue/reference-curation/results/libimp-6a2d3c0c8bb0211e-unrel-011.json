@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6a2d3c0c8bb0211e-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2604.06171",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2604.06171",
+    "identity_tokens": [
+      "arXiv:2604.06171"
+    ],
+    "reason": "要旨は通信ネットワーク障害の根本原因分析に向け微調整・RAG・ハイブリッドの三方式で知識ベース構築を評価する応用研究であり、推論システムへの貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T15:20:46+00:00",
+    "last_checked_at": "2026-12-09T15:20:46+00:00",
+    "linked_from": [],
+    "title": "LLM-Augmented Knowledge Base Construction for Root Cause Analysis"
+  },
+  "processed_at": "2026-12-09T15:20:46+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6a2d3c0c8bb0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4d6efd8bebd1448a-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2603.16335",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2603.16335",
+    "identity_tokens": [
+      "arXiv:2603.16335"
+    ],
+    "reason": "要旨は35BのMoEモデルの残差ストリームに訓練したSAEプローブベクトルで推論時に挙動を操舵する手法であり、MoEモデルへの推論時介入ではあるが目的は行動特性の制御で効率機構ではないためborderlineとした。",
+    "first_checked_at": "2026-12-09T15:20:45+00:00",
+    "last_checked_at": "2026-12-09T15:20:45+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Behavioral Steering in a 35B MoE Language Model via SAE-Decoded Probe Vectors: One Agency Axis, Not Five Traits"
+  },
+  "processed_at": "2026-12-09T15:20:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4d6efd8bebd1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-09T15:15:59+00:00",
-  "record_count": 14615,
+  "updated_at": "2026-12-09T15:20:50+00:00",
+  "record_count": 14644,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -233725,6 +233725,384 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Spherical Steering: Geometry-Aware Activation Rotation for Language Models"
+    },
+    "arXiv:2602.11824": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.11824",
+      "identity_tokens": [
+        "arXiv:2602.11824"
+      ],
+      "reason": "要旨は深層で視覚特徴が埋没する問題に対し直交射影で視覚ベクトルを再活性化する学習不要の推論時介入REVISを提案するが、目的は物体幻覚の緩和であり推論効率の機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-09T15:20:43+00:00",
+      "last_checked_at": "2026-12-09T15:20:43+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Revis: Sparse Latent Steering to Mitigate Object Hallucination in Large Vision-Language Models"
+    },
+    "arXiv:2602.01240": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.01240",
+      "identity_tokens": [
+        "arXiv:2602.01240"
+      ],
+      "reason": "要旨は代替モデルと生成元との整合で検出性能が変わる問題を、入力ごとに代替モデルを選ぶルーティング問題として定式化するが、対象はLLM生成文検出であり推論基盤のルーティングではないためborderlineとした。",
+      "first_checked_at": "2026-12-09T15:20:44+00:00",
+      "last_checked_at": "2026-12-09T15:20:44+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Minimizing Mismatch Risk: A Prototype-Based Routing Framework for Zero-shot LLM-generated Text Detection"
+    },
+    "DOI:10.1109/tdsc.2026.3669543": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tdsc.2026.3669543",
+      "identity_tokens": [
+        "DOI:10.1109/tdsc.2026.3669543"
+      ],
+      "reason": "要旨は知識秘匿と検索効率のトレードオフに対しベクトル乗算型のプライバシー保護RAGを提案し検索の効率に触れるが、主題は秘匿検索の暗号的設計でありLLM推論実行機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-09T15:20:45+00:00",
+      "last_checked_at": "2026-12-09T15:20:45+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Efficient Vector-Multiplicative Privacy-Preserving Retrieval-Augmented Generation for Large Language Models"
+    },
+    "arXiv:2603.16335": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.16335",
+      "identity_tokens": [
+        "arXiv:2603.16335"
+      ],
+      "reason": "要旨は35BのMoEモデルの残差ストリームに訓練したSAEプローブベクトルで推論時に挙動を操舵する手法であり、MoEモデルへの推論時介入ではあるが目的は行動特性の制御で効率機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-09T15:20:45+00:00",
+      "last_checked_at": "2026-12-09T15:20:45+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Behavioral Steering in a 35B MoE Language Model via SAE-Decoded Probe Vectors: One Agency Axis, Not Five Traits"
+    },
+    "arXiv:2605.13043": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.13043",
+      "identity_tokens": [
+        "arXiv:2605.13043"
+      ],
+      "reason": "要旨は拡散言語モデルの反復生成で有害内容が任意位置に現れる問題に、適応的安全操舵と再マスキングを組み合わせた推論時防御を提案するが、対象は生成の安全性であり効率機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-09T15:20:45+00:00",
+      "last_checked_at": "2026-12-09T15:20:45+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Adaptive Steering and Remasking for Safe Generation in Diffusion Language Models"
+    },
+    "arXiv:2606.27492": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.27492",
+      "identity_tokens": [
+        "arXiv:2606.27492"
+      ],
+      "reason": "要旨は通信DAGを生成する実行可能プログラムとしてワークフローを表しトークン効率のよいマルチエージェント通信位相を進化させるQueenBeeを提案するが、対象はエージェント編成層であり推論基盤ではないためborderlineとした。",
+      "first_checked_at": "2026-12-09T15:20:45+00:00",
+      "last_checked_at": "2026-12-09T15:20:45+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "QueenBee Planner: Skill-Evolving Communication Topologies for Token-Efficient LLM Multi-Agent Systems"
+    },
+    "arXiv:2310.18181": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2310.18181",
+      "identity_tokens": [
+        "arXiv:2310.18181"
+      ],
+      "reason": "要旨はメモリ壁に対し計算をメモリ側へ寄せるニアデータ処理型DNNアクセラレータでデータアクセスを最適化するが、対象はDNN全般のハード設計でありLLM推論への具体化は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T15:20:45+00:00",
+      "last_checked_at": "2026-12-09T15:20:45+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "An Energy-Efficient Near-Data Processing Accelerator for DNNs that Optimizes Data Accesses"
+    },
+    "DOI:10.1109/cloud67622.2025.00022": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/cloud67622.2025.00022",
+      "identity_tokens": [
+        "DOI:10.1109/cloud67622.2025.00022"
+      ],
+      "reason": "要旨はCPU-GPU混在クラウドでの競合緩和と資源利用を狙う動的タスクスケジューリングHeteroSchedulerを論じるが、対象は汎用タスクでありLLM推論リクエストのスケジューリング機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-09T15:20:45+00:00",
+      "last_checked_at": "2026-12-09T15:20:45+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "HeteroScheduler: Dynamic Task Scheduling for CPU-GPU Optimization and Contention Mitigation in Cloud Data Centers"
+    },
+    "DOI:10.1109/rivf68649.2025.11365185": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/rivf68649.2025.11365185",
+      "identity_tokens": [
+        "DOI:10.1109/rivf68649.2025.11365185"
+      ],
+      "reason": "要旨はタイル構成やPTX特徴からTriton製GPUカーネルの遅延をXGBoostで予測しカーネル選択や自動チューニングに使う枠組みであり、カーネル実行そのものではなく性能予測側の貢献のためborderlineとした。",
+      "first_checked_at": "2026-12-09T15:20:45+00:00",
+      "last_checked_at": "2026-12-09T15:20:45+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Accurate Latency Predictor for Triton-Based GPU Kernels with PTX Features and XGBoost"
+    },
+    "arXiv:2606.02646": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.02646",
+      "identity_tokens": [
+        "arXiv:2606.02646"
+      ],
+      "reason": "要旨は名目エージェント数と独立した証拠量を分ける有効チームサイズのスケーリング則を推論時マルチエージェント拡大について導く分析であり、推論時計算の配分に関わるが機構提案ではないためborderlineとした。",
+      "first_checked_at": "2026-12-09T15:20:45+00:00",
+      "last_checked_at": "2026-12-09T15:20:45+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "The Ringelmann Effect in Multi-Agent LLM Systems: A Scaling Law for Effective Team Size"
+    },
+    "arXiv:2605.28814": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.28814",
+      "identity_tokens": [
+        "arXiv:2605.28814"
+      ],
+      "reason": "要旨は最良Nサンプリングや木探索の疎な検証信号と自己回帰的拡大の限界に対し双方向進化探索BESを提案し推論時探索に直接関わるが、主眼は候補探索の品質であり実行効率の機構は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T15:20:45+00:00",
+      "last_checked_at": "2026-12-09T15:20:45+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Self-Improving Language Models with Bidirectional Evolutionary Search"
+    },
+    "arXiv:2601.22230": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.22230",
+      "identity_tokens": [
+        "arXiv:2601.22230"
+      ],
+      "reason": "要旨はBest-of-N選択の判定器を配備近傍の小規模メタ集合で再重み付け学習するDAJによりコード生成のテスト時スケーリングを扱うが、主題は判定器の学習でありデコード機構は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T15:20:45+00:00",
+      "last_checked_at": "2026-12-09T15:20:45+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "DAJ: Data-Reweighted LLM Judge for Test-Time Scaling in Code Generation"
+    },
+    "arXiv:2601.10416": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.10416",
+      "identity_tokens": [
+        "arXiv:2601.10416"
+      ],
+      "reason": "要旨は患者・医師パラダイムでトークンレベルの報酬取得と流れ誘導を統合し、微調整なしのテスト時アライメントLLMdoctorを提案するが、目的は整合性であり推論効率の機構は副次的なためborderlineとした。",
+      "first_checked_at": "2026-12-09T15:20:46+00:00",
+      "last_checked_at": "2026-12-09T15:20:46+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "LLMdoctor: Token-Level Flow-Guided Preference Optimization for Efficient Test-Time Alignment of Large Language Models"
+    },
+    "arXiv:2602.22727": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.22727",
+      "identity_tokens": [
+        "arXiv:2602.22727"
+      ],
+      "reason": "要旨は参照モデルや複数フォワードを要する既存法に対し、隠れ状態を直交部分空間へ分解する単一パスの推論時編集HulluEditを提案するが、目的は幻覚緩和であり効率機構としての貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T15:20:46+00:00",
+      "last_checked_at": "2026-12-09T15:20:46+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "HulluEdit: Single-Pass Evidence-Consistent Subspace Editing for Mitigating Hallucinations in Large Vision-Language Models"
+    },
+    "arXiv:2606.27359": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.27359",
+      "identity_tokens": [
+        "arXiv:2606.27359"
+      ],
+      "reason": "要旨はトークンレベルと系列レベルの確率を寄せるデコーディング手法群の成否が系列確率と正しさの一致に依存することを多層に定量化する分析であり、デコード方針に関わるが機構の提案ではないためborderlineとした。",
+      "first_checked_at": "2026-12-09T15:20:46+00:00",
+      "last_checked_at": "2026-12-09T15:20:46+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "When are likely answers right? On Sequence Probability and Correctness in LLMs"
+    },
+    "DOI:10.1109/2575-8411.2026.00032": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/2575-8411.2026.00032",
+      "identity_tokens": [
+        "DOI:10.1109/2575-8411.2026.00032"
+      ],
+      "reason": "要旨はDAG等の既存オーケストレーションが実行順序を事前依存に硬く結合する問題に対し、同時実行を狙うEDAgentの協調方式を述べるが、LLM推論の実行基盤ではなくエージェント編成層の提案のためborderlineとした。",
+      "first_checked_at": "2026-12-09T15:20:46+00:00",
+      "last_checked_at": "2026-12-09T15:20:46+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "EDAgent: A Concurrent Orchestration Method for Collaborative LLM Multi-Agent System"
+    },
+    "DOI:10.1109/tc.2022.3145164": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tc.2022.3145164",
+      "identity_tokens": [
+        "DOI:10.1109/tc.2022.3145164"
+      ],
+      "reason": "要旨は多NUMA多コアCPU上で層ごとのバリアがDL計算のスケーラビリティを妨げる原因を分析し帯域効率のよいインスタンス割当てParaXを提案するが、対象は学習を含むDL全般でLLM推論特化ではないためborderlineとした。",
+      "first_checked_at": "2026-12-09T15:20:46+00:00",
+      "last_checked_at": "2026-12-09T15:20:46+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "ParaX : Bandwidth-Efficient Instance Assignment for DL on Multi-NUMA Many-Core CPUs"
+    },
+    "DOI:10.1109/iccad66269.2025.11240731": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iccad66269.2025.11240731",
+      "identity_tokens": [
+        "DOI:10.1109/iccad66269.2025.11240731"
+      ],
+      "reason": "要旨はモデル圧縮NASとアクセラレータ設計空間探索を接続する共探索枠組みCoXplorerを提案し圧縮に触れるが、主題はアルゴリズムとハードの設計自動化であり推論時の圧縮機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-09T15:20:46+00:00",
+      "last_checked_at": "2026-12-09T15:20:46+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "CoXplorer: Multi-Staged Co-Exploration Framework for AI Model Compression and Accelerator Design"
+    },
+    "DOI:10.1109/ipdps64566.2025.00013": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ipdps64566.2025.00013",
+      "identity_tokens": [
+        "DOI:10.1109/ipdps64566.2025.00013"
+      ],
+      "reason": "要旨はThings-Edge-Cloud連続体向けにRSEPモデルと分散ランタイムTideを設計・実装するが、対象はIoTワークロード全般の管理でありLLM推論の配置・実行機構とは距離があるためborderlineとした。",
+      "first_checked_at": "2026-12-09T15:20:46+00:00",
+      "last_checked_at": "2026-12-09T15:20:46+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Tide: A Distributed Runtime Management Framework for Things-Edge-Cloud Computing Continuum"
+    },
+    "DOI:10.48550/arxiv.2309.04011": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.48550/arxiv.2309.04011",
+      "identity_tokens": [
+        "DOI:10.48550/arxiv.2309.04011",
+        "arXiv:2309.04011"
+      ],
+      "reason": "要旨はCXL接続メモリの遅延を非同期で柔軟な並列アクセスのハード・ソフト共設計CXLMemUringで隠蔽するが、評価対象はグラフ処理でありLLM推論のメモリ機構としての具体化は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T15:20:46+00:00",
+      "last_checked_at": "2026-12-09T15:20:46+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "CXLMemUring: A Hardware Software Co-design Paradigm for Asynchronous and Flexible Parallel CXL Memory Pool Access"
+    },
+    "arXiv:2404.10774": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2404.10774",
+      "identity_tokens": [
+        "arXiv:2404.10774"
+      ],
+      "reason": "要旨はLLM呼び出しを繰り返す高コストな事実検証に対し、GPT-4水準でコスト400分の1の小型検証モデルを合成訓練で構築するMiniCheckを提案し推論コスト削減に触れるが、主目的は検証タスクのモデル化のためborderlineとした。",
+      "first_checked_at": "2026-12-09T15:20:46+00:00",
+      "last_checked_at": "2026-12-09T15:20:46+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "MiniCheck: Efficient Fact-Checking of LLMs on Grounding Documents"
+    },
+    "arXiv:2410.20724": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2410.20724",
+      "identity_tokens": [
+        "arXiv:2410.20724"
+      ],
+      "reason": "要旨は知識グラフ型RAGで検索効果と効率のトレードオフを最適化するSubgraphRAGを提案し検索側の効率に触れるが、LLM推論実行そのものの機構ではなく検索拡張生成の枠組みのためborderlineとした。",
+      "first_checked_at": "2026-12-09T15:20:46+00:00",
+      "last_checked_at": "2026-12-09T15:20:46+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Simple is Effective: The Roles of Graphs and Large Language Models in Knowledge-Graph-Based Retrieval-Augmented Generation"
+    },
+    "arXiv:2602.13993": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.13993",
+      "identity_tokens": [
+        "arXiv:2602.13993"
+      ],
+      "reason": "要旨は生成過程の計算需要の変動に応じ計算能力を適応させるElastic Diffusion Transformerで拡散推論を加速するが、対象は画像生成モデルでありLLM推論への直接の貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T15:20:47+00:00",
+      "last_checked_at": "2026-12-09T15:20:47+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Elastic Diffusion Transformer"
+    },
+    "arXiv:2606.28864": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.28864",
+      "identity_tokens": [
+        "arXiv:2606.28864"
+      ],
+      "reason": "要旨はLLM向けテスト時スケーリング手法がLVLMへ転移するかを初めて包括的に調べる研究で、推論時計算の使い方に関わるが新規の実行機構ではなく分析に留まるためborderlineとした。",
+      "first_checked_at": "2026-12-09T15:20:47+00:00",
+      "last_checked_at": "2026-12-09T15:20:47+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "On Test-Time Scaling for Vision-Language Models"
+    },
+    "arXiv:2602.09574": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.09574",
+      "identity_tokens": [
+        "arXiv:2602.09574"
+      ],
+      "reason": "要旨は固定トークン予算の下で探索方針を残予算に合わせる予算誘導MCTSデコーディングBG-MCTSを提案しデコード制御に直接関わるが、主眼は推論品質と予算配分であり実行効率の機構は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T15:20:47+00:00",
+      "last_checked_at": "2026-12-09T15:20:47+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Aligning Tree-Search Policies with Fixed Token Budgets in Test-Time Scaling of LLMs"
+    },
+    "arXiv:1908.07062": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:1908.07062",
+      "identity_tokens": [
+        "arXiv:1908.07062"
+      ],
+      "reason": "要旨は時系列・系列データ向けRNNを組込み機器で実行する際の計算・メモリ制約と克服法をレビューするが、対象はRNNの組込み実装全般であり現代のLLM推論システムとの距離があるためborderlineとした。",
+      "first_checked_at": "2026-12-09T15:20:47+00:00",
+      "last_checked_at": "2026-12-09T15:20:47+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Recurrent Neural Networks: An Embedded Computing Perspective"
+    },
+    "arXiv:2602.23668": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.23668",
+      "identity_tokens": [
+        "arXiv:2602.23668"
+      ],
+      "reason": "要旨は増え続ける実行履歴に条件付けるReActの冗長なツール使用と高いトークン消費に対し、疑似コード合成による計画と行動制御PseudoActを提案するが、対象はエージェントの振る舞い層で推論基盤ではないためborderlineとした。",
+      "first_checked_at": "2026-12-09T15:20:47+00:00",
+      "last_checked_at": "2026-12-09T15:20:47+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "PseudoAct: Leveraging Pseudocode Synthesis for Flexible Planning and Action Control in Large Language Model Agents"
+    },
+    "arXiv:2106.07631": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2106.07631",
+      "identity_tokens": [
+        "arXiv:2106.07631"
+      ],
+      "reason": "要旨は自己注意の二次計算量が高解像度GANを妨げる問題に多軸ブロック自己注意を導入するが、対象は画像生成モデルの注意機構でありLLM推論の注意最適化とは距離があるためborderlineとした。",
+      "first_checked_at": "2026-12-09T15:20:49+00:00",
+      "last_checked_at": "2026-12-09T15:20:49+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Improved Transformer for High-Resolution GANs"
+    },
+    "DOI:10.1007/s11227-026-08327-6": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1007/s11227-026-08327-6",
+      "identity_tokens": [
+        "DOI:10.1007/s11227-026-08327-6"
+      ],
+      "reason": "要旨はBERTやGPT-2等のTransformer実行にJAXとTVMのJIT/AOTコンパイルと自動チューニングを適用し性能と移植性を評価するが、対象は汎用フレームワーク比較であり新規の推論機構は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-09T15:20:49+00:00",
+      "last_checked_at": "2026-12-09T15:20:49+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Enhancing transformer performance and portability through auto-tuning frameworks"
     }
   }
 }

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-71950888cd8c9cfd-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2603.05863",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2603.05863",
+    "identity_tokens": [
+      "arXiv:2603.05863"
+    ],
+    "reason": "要旨は生成・自己反省・自己修正の軌跡を内部化するRL枠組みReflexiCoderであり、言及される推論時改良も外部フィードバック依存の学習法が主題で推論機構への貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T15:20:46+00:00",
+    "last_checked_at": "2026-12-09T15:20:46+00:00",
+    "linked_from": [],
+    "title": "ReflexiCoder: Teaching Large Language Models to Self-Reflect on Generated Code and Self-Correct It via Reinforcement Learning"
+  },
+  "processed_at": "2026-12-09T15:20:46+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-71950888cd8c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

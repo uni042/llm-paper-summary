@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4d6efd8bebd1448a-border-019",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/rivf68649.2025.11365185",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/rivf68649.2025.11365185",
+    "identity_tokens": [
+      "DOI:10.1109/rivf68649.2025.11365185"
+    ],
+    "reason": "要旨はタイル構成やPTX特徴からTriton製GPUカーネルの遅延をXGBoostで予測しカーネル選択や自動チューニングに使う枠組みであり、カーネル実行そのものではなく性能予測側の貢献のためborderlineとした。",
+    "first_checked_at": "2026-12-09T15:20:45+00:00",
+    "last_checked_at": "2026-12-09T15:20:45+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Accurate Latency Predictor for Triton-Based GPU Kernels with PTX Features and XGBoost"
+  },
+  "processed_at": "2026-12-09T15:20:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4d6efd8bebd1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

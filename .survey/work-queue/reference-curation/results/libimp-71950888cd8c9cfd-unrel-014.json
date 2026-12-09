@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-71950888cd8c9cfd-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2605.05204",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2605.05204",
+    "identity_tokens": [
+      "arXiv:2605.05204"
+    ],
+    "reason": "要旨は少数ステップ拡散モデルの数ステップ推論能力を損なわず継続微調整するD-OPSD学習パラダイムであり、主題は学習法で推論機構への貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T15:20:46+00:00",
+    "last_checked_at": "2026-12-09T15:20:46+00:00",
+    "linked_from": [],
+    "title": "D-OPSD: On-Policy Self-Distillation for Continuously Tuning Step-Distilled Diffusion Models"
+  },
+  "processed_at": "2026-12-09T15:20:46+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-71950888cd8c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

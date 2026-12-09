@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-777e6f87129f8512-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2606.28864",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2606.28864",
+    "identity_tokens": [
+      "arXiv:2606.28864"
+    ],
+    "reason": "要旨はLLM向けテスト時スケーリング手法がLVLMへ転移するかを初めて包括的に調べる研究で、推論時計算の使い方に関わるが新規の実行機構ではなく分析に留まるためborderlineとした。",
+    "first_checked_at": "2026-12-09T15:20:47+00:00",
+    "last_checked_at": "2026-12-09T15:20:47+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "On Test-Time Scaling for Vision-Language Models"
+  },
+  "processed_at": "2026-12-09T15:20:47+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-777e6f87129f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

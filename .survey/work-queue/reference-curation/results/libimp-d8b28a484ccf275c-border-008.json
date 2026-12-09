@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d8b28a484ccf275c-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2106.07631",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2106.07631",
+    "identity_tokens": [
+      "arXiv:2106.07631"
+    ],
+    "reason": "要旨は自己注意の二次計算量が高解像度GANを妨げる問題に多軸ブロック自己注意を導入するが、対象は画像生成モデルの注意機構でありLLM推論の注意最適化とは距離があるためborderlineとした。",
+    "first_checked_at": "2026-12-09T15:20:49+00:00",
+    "last_checked_at": "2026-12-09T15:20:49+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Improved Transformer for High-Resolution GANs"
+  },
+  "processed_at": "2026-12-09T15:20:49+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d8b28a484ccf",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

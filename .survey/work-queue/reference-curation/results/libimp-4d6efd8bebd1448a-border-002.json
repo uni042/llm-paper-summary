@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4d6efd8bebd1448a-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/tdsc.2026.3669543",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/tdsc.2026.3669543",
+    "identity_tokens": [
+      "DOI:10.1109/tdsc.2026.3669543"
+    ],
+    "reason": "要旨は知識秘匿と検索効率のトレードオフに対しベクトル乗算型のプライバシー保護RAGを提案し検索の効率に触れるが、主題は秘匿検索の暗号的設計でありLLM推論実行機構ではないためborderlineとした。",
+    "first_checked_at": "2026-12-09T15:20:45+00:00",
+    "last_checked_at": "2026-12-09T15:20:45+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Efficient Vector-Multiplicative Privacy-Preserving Retrieval-Augmented Generation for Large Language Models"
+  },
+  "processed_at": "2026-12-09T15:20:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4d6efd8bebd1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

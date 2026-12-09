@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-56a2cafb7211bc0d-unrel-018",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.64898/2026.02.02.703197",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.64898/2026.02.02.703197",
+    "identity_tokens": [
+      "DOI:10.64898/2026.02.02.703197"
+    ],
+    "reason": "要旨は重鎖・軽鎖の対で抗体配列空間をモデル化する生成基盤モデルOphiuchus-Abの免疫療法応用であり、タンパク質設計が主題でLLM推論システムへの貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T15:20:45+00:00",
+    "last_checked_at": "2026-12-09T15:20:45+00:00",
+    "linked_from": [],
+    "title": "Ophiuchus-Ab: A Versatile Generative Foundation Model for Advanced Antibody-Based Immunotherapy"
+  },
+  "processed_at": "2026-12-09T15:20:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-56a2cafb7211",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

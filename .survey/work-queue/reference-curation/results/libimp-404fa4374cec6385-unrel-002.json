@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-404fa4374cec6385-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2602.12370",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2602.12370",
+    "identity_tokens": [
+      "arXiv:2602.12370"
+    ],
+    "reason": "要旨は連続自己回帰トークンでモーション理解と生成を統一するLLaMoのモデル学習を論じ、破滅的忘却の回避が主題で推論システムへの貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T15:20:44+00:00",
+    "last_checked_at": "2026-12-09T15:20:44+00:00",
+    "linked_from": [],
+    "title": "LLaMo: Scaling Pretrained Language Models for Unified Motion Understanding and Generation with Continuous Autoregressive Tokens"
+  },
+  "processed_at": "2026-12-09T15:20:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-404fa4374cec",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

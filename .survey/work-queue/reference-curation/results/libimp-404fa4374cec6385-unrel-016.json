@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-404fa4374cec6385-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2605.01846",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2605.01846",
+    "identity_tokens": [
+      "arXiv:2605.01846"
+    ],
+    "reason": "要旨は10種のLLMと5種のVLMで選択式問題生成における正解位置バイアスと隠れ表現の探査を分析する実証研究であり、推論システムへの貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T15:20:44+00:00",
+    "last_checked_at": "2026-12-09T15:20:44+00:00",
+    "linked_from": [],
+    "title": "Do Large Language Models Plan Answer Positions? Position Bias in Multiple-Choice Question Generation"
+  },
+  "processed_at": "2026-12-09T15:20:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-404fa4374cec",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

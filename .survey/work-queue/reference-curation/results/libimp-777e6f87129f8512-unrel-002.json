@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-777e6f87129f8512-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2603.23934",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2603.23934",
+    "identity_tokens": [
+      "arXiv:2603.23934"
+    ],
+    "reason": "要旨は多視点入力での視覚干渉による多視点幻覚MVHのベンチマーク4.8k件を構築し分析する研究であり、推論システムへの貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T15:20:47+00:00",
+    "last_checked_at": "2026-12-09T15:20:47+00:00",
+    "linked_from": [],
+    "title": "Revealing Multi-View Hallucination in Large Vision-Language Models"
+  },
+  "processed_at": "2026-12-09T15:20:47+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-777e6f87129f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
