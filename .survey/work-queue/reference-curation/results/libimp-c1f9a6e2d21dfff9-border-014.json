@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c1f9a6e2d21dfff9-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2411.03742",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2411.03742",
+    "identity_tokens": [
+      "arXiv:2411.03742"
+    ],
+    "reason": "要旨を確認した結果、本論文は分散学習の勾配集約の最適性分析であり、対象フェーズは推論ではなく学習の最適化ため、LLM推論システムへの直接貢献としては弱くborderlineとした。",
+    "first_checked_at": "2026-12-09T01:20:07+00:00",
+    "last_checked_at": "2026-12-09T01:20:07+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Adaptive Consensus Gradients Aggregation for Scaled Distributed Training"
+  },
+  "processed_at": "2026-12-09T01:20:07+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c1f9a6e2d21d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

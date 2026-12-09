@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c3b763c58b80d93a-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2005.11619",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2005.11619",
+    "identity_tokens": [
+      "arXiv:2005.11619"
+    ],
+    "reason": "要旨を確認した結果、本論文はベイズNNの大規模学習の性能分析と枝刈り研究であり、対象は不確実性推定モデルの学習・推論一般でLLM推論への特化度が低いため、LLM推論システムへの直接貢献としては弱くborderlineとした。",
+    "first_checked_at": "2026-12-09T01:20:08+00:00",
+    "last_checked_at": "2026-12-09T01:20:08+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Bayesian neural networks at scale: a performance analysis and pruning study"
+  },
+  "processed_at": "2026-12-09T01:20:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c3b763c58b80",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

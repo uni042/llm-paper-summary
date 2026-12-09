@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-876dadf141c775ed-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2603.07659",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2603.07659",
+    "identity_tokens": [
+      "arXiv:2603.07659"
+    ],
+    "reason": "要旨を確認した結果、本論文はVLMのテスト時頑健性を高める自己批評推論フレームワークであり、対象は生成の頑健性で推論基盤の効率機構ではないため、LLM推論システムへの直接貢献としては弱くborderlineとした。",
+    "first_checked_at": "2026-12-09T01:20:06+00:00",
+    "last_checked_at": "2026-12-09T01:20:06+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2307.08691-flashattention-2.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Scaling Test-Time Robustness of Vision-Language Models via Self-Critical Inference Framework"
+  },
+  "processed_at": "2026-12-09T01:20:06+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-876dadf141c7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

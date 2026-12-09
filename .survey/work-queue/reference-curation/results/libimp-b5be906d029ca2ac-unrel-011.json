@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b5be906d029ca2ac-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2605.14291",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2605.14291",
+    "identity_tokens": [
+      "arXiv:2605.14291"
+    ],
+    "reason": "要旨を確認した結果、本論文は冒頭で「The rapid advancement of Large Vision-Language Models (LVLMs) is increasingly accompanied by unauthorized scra」と述べる主題を扱っており、学習・能力評価・応用・理論分析のいずれかが中心で、LLM推論システムへの直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T01:20:07+00:00",
+    "last_checked_at": "2026-12-09T01:20:07+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2508.18265-internvl3-5-advancing-open-source-multimodal-models-in-versatility-reaso.md"
+    ],
+    "title": "To See is Not to Learn: Protecting Multimodal Data from Unauthorized Fine-Tuning of Large Vision-Language Model"
+  },
+  "processed_at": "2026-12-09T01:20:07+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b5be906d029c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

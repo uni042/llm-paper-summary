@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8a38ecdb62ebdd40-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2409.17143",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2409.17143",
+    "identity_tokens": [
+      "arXiv:2409.17143"
+    ],
+    "reason": "要旨を確認した結果、本論文は冒頭で「Compared with Large Language Models (LLMs), Large Vision-Language Models (LVLMs) can also accept images as inp」と述べる主題を扱っており、学習・能力評価・応用・理論分析のいずれかが中心で、LLM推論システムへの直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T01:20:06+00:00",
+    "last_checked_at": "2026-12-09T01:20:06+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2305.11627-llm-pruner-on-the-structural-pruning-of-large-language-models.md"
+    ],
+    "title": "Attention Prompting on Image for Large Vision-Language Models"
+  },
+  "processed_at": "2026-12-09T01:20:06+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8a38ecdb62eb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

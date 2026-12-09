@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b5be906d029ca2ac-border-018",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1145/3767308.3836212",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1145/3767308.3836212",
+    "identity_tokens": [
+      "DOI:10.1145/3767308.3836212"
+    ],
+    "reason": "要旨を確認した結果、本論文はマルチモーダルLLMの視覚トークン圧縮MERITであり、対象は視覚入力側の圧縮で推論実行系への特化度が低いため、LLM推論システムへの直接貢献としては弱くborderlineとした。",
+    "first_checked_at": "2026-12-09T01:20:07+00:00",
+    "last_checked_at": "2026-12-09T01:20:07+00:00",
+    "linked_from": [
+      "papers/inference/04-conditional-computation/2025-2502.11494-stop-looking-for-important-tokens-in-multimodal-language-models-duplicat.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "MERIT: Dynamics-Aware Visual Token Compression for High-Resolution Document Understanding in Multimodal Large Language Models"
+  },
+  "processed_at": "2026-12-09T01:20:07+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b5be906d029c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

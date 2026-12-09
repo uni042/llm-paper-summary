@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c1f9a6e2d21dfff9-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2109.04205",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2109.04205",
+    "identity_tokens": [
+      "arXiv:2109.04205"
+    ],
+    "reason": "要旨を確認した結果、本論文は冒頭で「The multiple traveling salesman problem (mTSP) is a well-known NP-hard problem with numerous real-world applic」と述べる主題を扱っており、学習・能力評価・応用・理論分析のいずれかが中心で、LLM推論システムへの直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T01:20:07+00:00",
+    "last_checked_at": "2026-12-09T01:20:07+00:00",
+    "linked_from": [
+      "papers/inference/15-inference-simulation-emulation/2017-1712.05889-ray-a-distributed-framework-for-emerging-ai-applications.md"
+    ],
+    "title": "DAN: Decentralized Attention-Based Neural Network for the MinMax Multiple Traveling Salesman Problem"
+  },
+  "processed_at": "2026-12-09T01:20:07+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c1f9a6e2d21d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

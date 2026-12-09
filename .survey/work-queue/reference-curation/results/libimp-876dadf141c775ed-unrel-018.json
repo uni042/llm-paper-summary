@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-876dadf141c775ed-unrel-018",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2404.19441",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2404.19441",
+    "identity_tokens": [
+      "arXiv:2404.19441"
+    ],
+    "reason": "要旨を確認した結果、本論文は冒頭で「Neural speech codecs aim to compress input signals into minimal bits while maintaining content quality in a lo」と述べる主題を扱っており、学習・能力評価・応用・理論分析のいずれかが中心で、LLM推論システムへの直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T01:20:06+00:00",
+    "last_checked_at": "2026-12-09T01:20:06+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+    ],
+    "title": "ESC: Efficient Speech Coding with Cross-Scale Residual Vector Quantized Transformers"
+  },
+  "processed_at": "2026-12-09T01:20:06+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-876dadf141c7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
