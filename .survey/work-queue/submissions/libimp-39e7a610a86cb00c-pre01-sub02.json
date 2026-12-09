@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Rearchitecting the KV Cache for On-CPU LLM Serving",
+      "source_url": "https://arxiv.org/abs/2612.12029",
+      "year": 2026,
+      "published": "2026-12-07",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "We present TileKV, a new KV cache for prefix caching in LLM serving on CPUs with matrix engines. Unlike existing KV caches for GPUs, TileKV targets the time of reading cached KV, not only its size, because CPUs read cached KV at a far lower rate than GPUs. On such CPUs, 1) a hit request is expensive because existing attention kernels read its cached prefix many times, and 2) a quantized KV format is not always faster because of type conversion at every read. Specifically, TileKV first ensures that the attention computations of a hit request share each read of its cached prefix, so that the request reads the prefix only a few times. Second, to reduce the number of bytes to read, TileKV stores cached KV as INT8, a type that the matrix engine can multiply directly without type conversion. Lastly, TileKV forms each step based on the predicted time of reading cached KV, to keep decode requests within their TPOT SLO. We implement TileKV in vLLM on CPUs with Intel AMX. Experiments show that TileKV improves goodput over vLLM by up to 48.3x.",
+      "identifiers": [
+        "SemanticScholar:85771bba512913b2b0fd35e67de7e234e4a165fe"
+      ],
+      "semantic_scholar_id": "85771bba512913b2b0fd35e67de7e234e4a165fe",
+      "canonical_id": "arXiv:2612.12029",
+      "arxiv_id": "2612.12029",
+      "authors": [
+        "Gyuyeong Kim",
+        "Soobin Cho"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      },
+      "reason": "TileKV rearchitects prefix-cached KV storage for Intel AMX CPU serving in vLLM using shared prefix reads, direct INT8 matrix-engine multiply, and KV-read-aware step scheduling.",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "Certunda: Certified Rounding for Bit-Identical LLM Inference Across Independent Implementations",
+      "source_url": "https://arxiv.org/abs/2612.12468",
+      "year": 2026,
+      "published": "2026-12-08",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Components of large language model (LLM) systems that should compute the same function do not: a training engine that rescores reinforcement learning (RL) rollouts gets different log-probabilities than the inference engine that generated them, GPUs from different vendors and generations give different outputs, and auditors cannot tell tampering and bugs from numerical noise. Implementations add the same products in different orders, and rounding to BF16 occasionally turns a last-bit difference into a different stored value. Existing fixes, such as deterministic, batch-invariant kernels, make every component run the same kernels in the same order, which ties agreement to one implementation. We specify the result instead. Under correctly rounded inference, every stored value is the exact result of its operation, rounded once, so any two compliant implementations produce identical bits, whatever their kernels, batching, parallelism, or GPU. Exact computation is slow, but today's FP32 results almost always round correctly already. Certified rounding keeps fast tensor-core arithmetic, proves most outputs correctly rounded with a rigorous error bound from a validated hardware model, and recomputes the rest. For attention, an integer base-2 running maximum makes FlashAttention's BF16 probabilities independent of tiling. With Certunda, our implementation, the whole Llama-3.1-8B-Instruct model gives the same bits on NVIDIA H100 and AMD MI300X across batch sizes, tensor-parallel degrees, and decoding modes, and only 2-8% of linear-layer outputs are recomputed. Our RL rollouts generated on MI300X and rescored on H100 agree on every log-probability, while vLLM and Hugging Face differ on more than 90% of tokens. In small-batch decoding, certification costs 1.6-2.2x the same kernel without it, and with FP64 matrix units for larger batches, certified rounding is 6-144x faster than exact accumulation.",
+      "identifiers": [
+        "SemanticScholar:5e36a2c9bb9d0ff9259f4b26de402924c715333f"
+      ],
+      "semantic_scholar_id": "5e36a2c9bb9d0ff9259f4b26de402924c715333f",
+      "canonical_id": "arXiv:2612.12468",
+      "arxiv_id": "2612.12468",
+      "authors": [
+        "Yun-Qi Zhang",
+        "V. Dimitrov",
+        "S. Venkatakrishnan",
+        "Shayan Hamidi Dehshali"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Certunda enforces bit-identical deterministic BF16 LLM inference across independent kernels and hardware via certified FP32 rounding bounds for RL rollouts and verifiable serving.",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "Tool-Prune: Calibrated Schema Pruning, Sub-Millisecond Offline Quantized Retrieval, and Confidence-Gated Tool Routing for AI Agents",
+      "source_url": "https://arxiv.org/abs/2612.12523",
+      "year": 2026,
+      "published": "2026-12-08",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Attaching large Model Context Protocol (MCP) or SDK tool catalogs (60-443+ schemas) directly to LLM agents inflates prompt length by up to 124k tokens per request, collapses tool selection accuracy on compact local models, and can break provider prefix caching when mutated per turn. We present Tool-Prune (v0.4.0), an open-source JavaScript and Python library for calibrated tool selection and schema pruning unifying three execution tiers: (1) TurboQuant, a zero-dependency offline 1024-dimensional retriever combining schema-weighted feature extraction, corpus-IDF Count-Sketch, Fast Walsh-Hadamard rotation, 4-bit symmetric PolarQuant, and 1024-bit branchless SWAR Quantized Johnson-Lindenstrauss (QJL) residual correction (0.040 ms in Rust SIMD, 0.106 ms in pure JS, 0.93-1.45 ms in pure Python on 100 tools); (2) pluggable on-device WebGPU/WASM decision models (webml-kit); and (3) cloud TypeSafe System One (Jev) with calibrated choice probabilities and two-stage TurboQuant Top-200 shortlisting. An uncertainty-aware drop-off filter dynamically sizes the candidate set (returning empty on out-of-domain chat), while confidence-gated dispatch bypasses the LLM when confidence clears tau = 0.85. Across all 200 single-target queries and 443 unique tools of Gorilla BFCL_v3_multiple, offline TurboQuant achieves 99.0% local Top-1, 99.0% 100-tool Top-5, and 96.5-97.5% 443-tool Top-5 recall (outperforming identifier-split BM25), while two-stage Jev reaches 99.5% / 100.0% / 99.5%. On a 60-tool, 79-query benchmark across seven LLMs, TurboQuant cuts prompt tokens by 87% on Claude Haiku 5.5, Jev Top-3 preserves 97.5% accuracy at -71% tokens, direct dispatch routes 93.7% of queries at 105 ms P50 with zero LLM turns, and pruning lifts local Gemma 3 1B from 15.2% to 96.2%. Across 1,610 live Claude Code sessions, deferred Jev Top-5 pruning on 443 schemas halves warm-cache cost (USD 0.042 to USD 0.022/task).",
+      "identifiers": [
+        "SemanticScholar:0edadff72783eeb47bba2292d2ce30a9cdd8386e"
+      ],
+      "semantic_scholar_id": "0edadff72783eeb47bba2292d2ce30a9cdd8386e",
+      "canonical_id": "arXiv:2612.12523",
+      "arxiv_id": "2612.12523",
+      "authors": [
+        "HM Hemanth"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Tool-Prune combines 4-bit PolarQuant/QJL quantized tool retrieval with confidence-gated routing to shrink agent prompt lengths by up to 124k tokens and preserve prefix caching.",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "A Tile-Based Sparse Grouped-Query Attention Accelerator for Long-Context LLMs",
+      "source_url": "https://arxiv.org/abs/2612.12722",
+      "year": 2026,
+      "published": "2026-12-08",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Grouped-query attention (GQA) reduces LLM KV-cache overhead via KV-head sharing, but conventional head-centric sparse-attention accelerators underutilize cross-head data reuse. We propose THiS: a tile-based hierarchical sparse GQA algorithm and accelerator. Tile-major execution supports independent per-head pruning and on-demand cross-head K reuse. Online-updated attention-score maxima enable in-tile block-level filtering and progressive token pruning. High-bit QK partial sums guide token pruning and are reused for full-score computation, reducing memory traffic and computation. THiS-Acc shares cross-stage computation, memory-access, and pruning-control resources; per-head state management enables efficient tiled execution. THiS achieves 10.91$\\times$ speedup and 17.26$\\times$ higher energy efficiency over Sanger.",
+      "identifiers": [
+        "SemanticScholar:71c4eb2b134e7dc6a28a578ceaa22451dcd447c0"
+      ],
+      "semantic_scholar_id": "71c4eb2b134e7dc6a28a578ceaa22451dcd447c0",
+      "canonical_id": "arXiv:2612.12722",
+      "arxiv_id": "2612.12722",
+      "authors": [
+        "Guo-Wei Zhu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "THiS and THiS-Acc co-design a tile-major hierarchical sparse grouped-query attention algorithm and hardware accelerator with cross-head K reuse and progressive pruning.",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving",
+      "source_url": "https://arxiv.org/abs/2612.12957",
+      "year": 2026,
+      "published": "2026-12-08",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Quantization reduces the memory, bandwidth, and compute requirements of LLM inference, but its end-to-end benefits are highly deployment-dependent. Typically, human experts propose a single quantization method and attempt to demonstrate its superiority across all model-hardware combinations, overlooking opportunities for deployment-specific optimization. To this end, we introduce QScientist, the first fully automated agentic framework that discovers novel quantization schemes specialized to the deployment at hand and co-designs quantization with its underlying GPU kernels to fully leverage native hardware primitives. Without human intervention, QScientist surpasses the Pareto frontier of SoTA quantization methods on different downstream benchmarks, and consistently discovers genuinely novel quantization strategies across diverse GPU-model pairs. For instance, in a 4-hour exploration, QScientist discovers quantization schemes that, at matching downstream accuracy, outperform SoTA MACaQ by 1.26$\\times$ on the RTX PRO 6000 and NVIDIA's NVFP4 by 1.23$\\times$ on the H200 served with vLLM. QScientist enables practitioners to automatically obtain deployment-specific quantization schemes, without having to rely on generic solutions or costly manual co-design. More broadly, our results highlight the potential of autonomous agents to optimize critical infrastructure components, such as LLM serving quantization, showcasing the full RSI (Recursive Self-Intelligence) potential of these agents.",
+      "identifiers": [
+        "SemanticScholar:04d79fc3ca868d5d63651377d0af71bd56743a44"
+      ],
+      "semantic_scholar_id": "04d79fc3ca868d5d63651377d0af71bd56743a44",
+      "canonical_id": "arXiv:2612.12957",
+      "arxiv_id": "2612.12957",
+      "authors": [
+        "Jeffrey T. H. Wong",
+        "Cheng Zhang",
+        "W. Luk",
+        "Yi-Ren Zhao"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "QScientist is an agentic framework that co-designs deployment-specific LLM quantization recipes and custom GPU kernels integrated into vLLM, outperforming NVFP4 and MACaQ.",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-39e7a610a86c",
+    "round": "libimp-39e7a610a86cb00c-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 13,
+    "round_submission_count": 3,
+    "round_submission_index": 2,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-39e7a610a86cb00c-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-39e7a610a86cb00c-pre01.json",
+    "receipt": "sha256:54ab5ee6e7bb76ccbddbfeb0f081f420774c2109bc7eb8694cb89da732ca6ec0"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-39e7a610a86c",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

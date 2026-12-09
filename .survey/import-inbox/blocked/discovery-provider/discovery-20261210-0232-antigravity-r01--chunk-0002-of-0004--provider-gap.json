@@ -1,0 +1,136 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "antigravity-local",
+  "run_key": "antigravity-20261210-0230-r01::provider-gap",
+  "reference_main_sha": "d1d4e82d1456770bf5bbb58fb7f8cacee3b5a121",
+  "record_count": 7,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.11982",
+      "identity_tokens": [
+        "id:arXiv:2612.11982",
+        "url:https://arxiv.org/abs/2612.11982"
+      ],
+      "title": "FlashMEM: Bridging Agent Memory and Efficient LLM Inference",
+      "reason": "FlashMEM co-designs agent memory organization with serving-engine non-prefix KV reuse across repeated text segments under changing prompt compositions.",
+      "source_url": "https://arxiv.org/abs/2612.11982",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T17:32:43+00:00",
+      "last_checked_at": "2026-12-09T17:32:43+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.11374",
+      "identity_tokens": [
+        "id:arXiv:2612.11374",
+        "url:https://arxiv.org/abs/2612.11374"
+      ],
+      "title": "Estimating the Energy of LLM Inference Services on Unmeasured GPUs",
+      "reason": "WattGPU+ analytically models mean power draw, inter-token latency, serving capacity, and service-level energy consumption of LLM inference across unmeasured GPUs.",
+      "source_url": "https://arxiv.org/abs/2612.11374",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T17:32:43+00:00",
+      "last_checked_at": "2026-12-09T17:32:43+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.11230",
+      "identity_tokens": [
+        "id:arXiv:2612.11230",
+        "url:https://arxiv.org/abs/2612.11230"
+      ],
+      "title": "SandWeaver: A Workload-aware Sandbox Service for Post-training Coding Agents",
+      "reason": "SandWeaver decouples latency-sensitive interactive commands from deferred verification in CPU sandboxes for RLVR coding-agent post-training to prevent GPU rollout stalls.",
+      "source_url": "https://arxiv.org/abs/2612.11230",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T17:32:43+00:00",
+      "last_checked_at": "2026-12-09T17:32:43+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.11196",
+      "identity_tokens": [
+        "id:arXiv:2612.11196",
+        "url:https://arxiv.org/abs/2612.11196"
+      ],
+      "title": "SALT: Fail-Fast Session Admission for Prefix-Cached LLM Serving under Overload",
+      "reason": "SALT prevents metastable prefix-cache overload collapse in vLLM via fail-fast session-level admission control sized by online KV-footprint life tables.",
+      "source_url": "https://arxiv.org/abs/2612.11196",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T17:32:43+00:00",
+      "last_checked_at": "2026-12-09T17:32:43+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.10247",
+      "identity_tokens": [
+        "id:arXiv:2612.10247",
+        "url:https://arxiv.org/abs/2612.10247"
+      ],
+      "title": "GPU-Initiated CPU Expert Offload on Intel GPUs: Device-Side Hand-off Pitfalls and the Exposed CPU Step",
+      "reason": "Investigates GPU-initiated device-side CPU expert offload hand-off in SGLang/kt-kernel on Intel Arc Pro B60 + Xeon 6980P, uncovering mapped-memory atomic pitfalls and exposed CPU steps.",
+      "source_url": "https://arxiv.org/abs/2612.10247",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T17:32:43+00:00",
+      "last_checked_at": "2026-12-09T17:32:43+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.09298",
+      "identity_tokens": [
+        "id:arXiv:2612.09298",
+        "url:https://arxiv.org/abs/2612.09298"
+      ],
+      "title": "Once Generated, Many Times Served: Characterizing and Exploiting Content Recycling in Deep Research Agent Inference",
+      "reason": "Characterizes content recycling in deep research agents and uses a hidden-state copy-rate probe to drive selective KV recomputation and routed speculative decoding.",
+      "source_url": "https://arxiv.org/abs/2612.09298",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T17:32:43+00:00",
+      "last_checked_at": "2026-12-09T17:32:43+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.08874",
+      "identity_tokens": [
+        "id:arXiv:2612.08874",
+        "url:https://arxiv.org/abs/2612.08874"
+      ],
+      "title": "LoopTransX: Lossless Acceleration of Looped Transformer Decoding on Mobile NPUs",
+      "reason": "LoopTransX losslessly accelerates Looped Transformer decoding on mobile smartphone NPUs via historical/intermediate-loop token drafting and depth-aligned loop deferral.",
+      "source_url": "https://arxiv.org/abs/2612.08874",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-09T17:32:43+00:00",
+      "last_checked_at": "2026-12-09T17:32:43+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "parent_run_key": "antigravity-20261210-0230-r01",
+  "chunk_index": 2,
+  "chunk_count": 4,
+  "source_record_count": 64,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261210-0232-antigravity-r01--chunk-0002-of-0004.json",
+  "provider_gap_ids": [
+    "arXiv:2612.08874",
+    "arXiv:2612.09298",
+    "arXiv:2612.10247",
+    "arXiv:2612.11196",
+    "arXiv:2612.11230",
+    "arXiv:2612.11374",
+    "arXiv:2612.11982"
+  ]
+}
