@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e618bc499c6d8deb-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:73fea78754280f2e2bde0fc50584ed46081b7cbf",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:73fea78754280f2e2bde0fc50584ed46081b7cbf",
+    "identity_tokens": [
+      "SemanticScholar:73fea78754280f2e2bde0fc50584ed46081b7cbf"
+    ],
+    "reason": "タイトルを確認した結果、本レコードは機関リポジトリ名のみをタイトルとする非論文レコードであり、論文としての主題自体が存在しないことがタイトルから明白であるため、タイトル先行走査でunrelatedとした。",
+    "first_checked_at": "2026-12-09T08:25:48+00:00",
+    "last_checked_at": "2026-12-09T08:25:48+00:00",
+    "linked_from": [],
+    "title": "ScholarWorks ScholarWorks"
+  },
+  "processed_at": "2026-12-09T08:25:48+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e618bc499c6d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
