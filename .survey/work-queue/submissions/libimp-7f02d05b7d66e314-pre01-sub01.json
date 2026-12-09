@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "MTST: A Multi-Task Scheduling Transformer Accelerator for Edge Computing",
+      "source_url": "https://doi.org/10.1109/GCCE62371.2024.10760930",
+      "year": 2024,
+      "published": "2024-10-29",
+      "venue": "Global Conference on Consumer Electronics",
+      "citation_count": 5,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Transformer is pivotal in Large Language Models (LLMs), enabling superior performance in language tasks. However, the abundance of parameters poses a challenge for deploying Transformer on resource-constrained edge devices for edge computing, such as Field-Programmable Gate Arrays (FPGAs). To overcome this limitation, we present an FPGA-based architecture that enables high-performance deployment of Transformer for edge computing, incorporating a unique multitask ping-pong scheme. To strike a balance between computing efficiency and logic resource consumption, we adopt a systolic array as a reusable processing engine (PE), employing meticulous space exploration techniques to determine the optimal quantity and dimensions of PEs within a given resource budget for our architecture. We implement the architecture on ZCU 102 FPGA platform, the experimental results illustrate that the proposed accelerator achieves state-of-the-art performance while consuming fewer resources.",
+      "identifiers": [
+        "SemanticScholar:a15111acc37f87d1924f98b6bc2fb72116e9bb90"
+      ],
+      "semantic_scholar_id": "a15111acc37f87d1924f98b6bc2fb72116e9bb90",
+      "doi": "10.1109/GCCE62371.2024.10760930",
+      "canonical_id": "DOI:10.1109/GCCE62371.2024.10760930",
+      "authors": [
+        "Zongcheng Yue",
+        "Dongwei Yan",
+        "Ran Wu",
+        "Longyu Ma",
+        "Chiu-Wing Sham"
+      ],
+      "priority": 5,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 5,
+        "citation_count": 5,
+        "total": 5,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 771,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文はZCU102 FPGA上にシストリックアレイを再利用可能な処理エンジンとして実装しマルチタスクping-pongでTransformerをエッジ展開する加速器であり、LLM推論用ハードウェアへの直接貢献があるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-7f02d05b7d66",
+    "round": "libimp-7f02d05b7d66e314-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-7f02d05b7d66e314-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-7f02d05b7d66e314-pre01.json",
+    "receipt": "sha256:b55441c86720867f73f91253c2eee531b6919a2f4e96c8842b0a111ade612bcf"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-7f02d05b7d66",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

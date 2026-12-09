@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "LazyWeights: Decode-on-Demand Edge LLMs",
+      "source_url": "https://arxiv.org/abs/2611.17108",
+      "year": 2026,
+      "published": "2026-11-12",
+      "venue": null,
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Memory determines which large language models (LLMs) an edge device can run and how fast it runs them: capacity limits a 4 GB Jetson Nano, and bandwidth limits an 8 GB Jetson Orin Nano Super. Deployed weight formats (GPTQ, AWQ, and the GGUF K- and I-quants) spend the same number of bits on every integer code of a matrix, although the codes are far from uniform. We present LazyWeights, which keeps these formats, tunes GPTQ so the codes compress, Huffman-codes them losslessly in interleaved lanes, and decodes them on demand in a small unit between DRAM and L2, so GPU kernels run unchanged and DRAM moves only coded bytes. At 1% and 3.5% perplexity budgets, coded Phi-3-mini, Mistral-7B and SmolLM-1.7B are 5.7-31.4% smaller than the best GGUF format. A bit-exact 0.21 mm^2 ASIC decoder unit (1 GHz, 7 nm) cuts Orin latency and energy per token by up to 36% and 38% (54% and 44% with prompt-lookup speculation). On the Nano, LazyWeights needs 58-64% less time and 53-57% less energy per token than the GGUF runtime on the CPU, and runs a streamed Mistral-7B 6.6x faster at 3.89 bits per weight. A Huffman decoder beats an rANS decoder in rate and area at equal throughput, and the unit runs bit-exact on a Zynq UltraScale+ FPGA (AMD ZCU102).",
+      "identifiers": [
+        "SemanticScholar:6576388f8646a930d199048cdece8a41eceb7856"
+      ],
+      "semantic_scholar_id": "6576388f8646a930d199048cdece8a41eceb7856",
+      "canonical_id": "arXiv:2611.17108",
+      "arxiv_id": "2611.17108",
+      "authors": [
+        "Arnab Sanyal",
+        "G. Datta",
+        "Sandeep P. Chinchali"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 27,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文はGPTQコードをHuffman符号化しDRAM-L2間の0.21mm² ASICでオンデマンド復号するLazyWeightsによりJetson上でトークン当たり遅延を最大36%削減しており、LLM推論への直接貢献が具体的なためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Accelerating Long-Context Decoding in Large-Scale Hybrid LLMs Without Retraining",
+      "source_url": "https://arxiv.org/abs/2611.06133",
+      "year": 2026,
+      "published": "2026-11-04",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The full-attention layers of large language models (LLMs) make every generated token more expensive than the previous one, slowing models down on long-context tasks. Hybrid models reduce this cost by replacing most full-attention layers with linear-attention layers, but the first still dominate decoding at long contexts. We accelerate these remaining layers without any training or weight changes using combined sparse attention: each layer attends to a sliding window of recent tokens, a pinned prefix, and a fixed budget of most relevant tokens in the context. The window size and budget are found on a per-layer basis using a multi-objective search algorithm. Across six hybrid models from three families, from 4B to 397B parameters, the selected configurations preserve their baseline model's accuracy on 21 long-context datasets. Decoding 64k/256k tokens becomes up to 1.26x/2.22x faster on Qwen3.5-4B, 1.20x/2.23x on Qwen3.5-122B-A10B, and 1.16x/2.06x on Ornith-1.0-397B.",
+      "identifiers": [
+        "SemanticScholar:70827cf3deea1715e05575eb81aaf1c403f72e71"
+      ],
+      "semantic_scholar_id": "70827cf3deea1715e05575eb81aaf1c403f72e71",
+      "canonical_id": "arXiv:2611.06133",
+      "arxiv_id": "2611.06133",
+      "authors": [
+        "J. Batista",
+        "Emil Vatai",
+        "M. Wahib"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 35,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文はハイブリッドLLMの全注意層に対しスライディング窓・固定接頭辞・関連トークン予算を組み合わせたスパース注意を層別探索し、64k/256kデコードを最大1.26倍/2.22倍高速化するため、LLM推論の直接貢献としてacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "The Hidden Cost of MoE Diffusion Decoding: Profiling and Fixing the Sampler",
+      "source_url": "https://arxiv.org/abs/2611.21852",
+      "year": 2026,
+      "published": "2026-11-16",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Masked diffusion language models (dLLMs) decode by iteratively denoising a full canvas of tokens, so every forward pass runs a per-token sampling and stopping pipeline over the entire canvas-by-vocabulary logits tensor. We profile single-user decoding of a 26B-parameter diffusion Mixture-of-Experts model on a bandwidth-bound edge accelerator (NVIDIA GB10) and report a result that is easy to miss: after weight quantisation, this logits pipeline, not the expert GEMMs, is the single largest consumer of decode time. Unlike autoregressive decoding, where sampling touches one position's logits per committed token, diffusion decoding processes S times as many logit entries per output token, where S is the number of denoising steps. We show this pipeline is largely redundant or fusable and remove it in two lossless tiers: a bit-exact tier whose output is byte-identical to the reference decoder, and an accuracy-parity tier using a fused single-pass entropy kernel and Gumbel-max sampling. Combined with a W4A16 expert kernel, the full stack reaches 2.4-2.7 times end-to-end speedup over bf16 at unchanged benchmark accuracy on GSM8K, HumanEval, and MATH, on a single 273 GB/s device. We confirm the finding on a second, independently built diffusion MoE (LLaDA2.0-mini: pipeline 28.8% of decode, fused W4A16 3.3 times at accuracy parity) and show it disappears on a dense diffusion model (3.6%). The cost is specific to MoE diffusion, where quantisation makes the backbone cheap. Code and quantised weights are released.",
+      "identifiers": [
+        "SemanticScholar:eb195aa281fccf9dec8e960bd3cf0736967efe7d"
+      ],
+      "semantic_scholar_id": "eb195aa281fccf9dec8e960bd3cf0736967efe7d",
+      "canonical_id": "arXiv:2611.21852",
+      "arxiv_id": "2611.21852",
+      "authors": [
+        "Harshit Samrat",
+        "R. P. Kompella"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 23,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文は26B MoE拡散LLMのデコードでlogitsサンプリング処理がボトルネックであることをGB10上で示し、融合エントロピーカーネルとW4A16で2.4-2.7倍高速化しており、デコードへの直接貢献のためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Specialized Large Language Models for Markovian Reasoning: Structural Cache Compression, Transition Pretraining, and Dual-Loop Transformers",
+      "source_url": "https://arxiv.org/abs/2611.28285",
+      "year": 2026,
+      "published": "2026-11-20",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Standard autoregressive large language models attend to the growing history of generated tokens, making the key-value (KV) cache a central memory and throughput bottleneck in long-chain reasoning and multi-branch sampling. Yet an important class of reasoning problems is naturally first-order Markovian: the next step depends on a sufficient representation of the current state, rather than on the raw sequence of all earlier steps. We develop a unified design paradigm for Markovian-reasoning specialized large language models. At the cache level, the Markovian state interface transforms history-dependent KV storage into constant-size state transfer with respect to the number of reasoning steps. At the learning level, we reformulate long-chain prediction as independently trainable one-step transition objectives, with explicit state bottlenecks, distillation, invariance, and drift-consistency losses. At the architectural level, we introduce a dual-loop Transformer: an outer loop advances the reasoning state, while an inner recurrent-depth loop allocates adaptive computation to each transition through shared weights and explicit memory tokens or recurrent matrix states. We connect this architecture to a three-region cache, step-relative positions, truncated backpropagation, branch-aware checkpoints, and a transition-centric evaluation protocol. The organizing principle is simple: the optimal reasoning system need not remember everything; it must carry forward exactly what the future needs. This principle opens a path toward specialized reasoning engines whose memory footprint is decoupled from reasoning-chain length.",
+      "identifiers": [
+        "SemanticScholar:55a8d194215e0b369344a94901c419fd25df0933"
+      ],
+      "semantic_scholar_id": "55a8d194215e0b369344a94901c419fd25df0933",
+      "canonical_id": "arXiv:2611.28285",
+      "arxiv_id": "2611.28285",
+      "authors": [
+        "Hai-Bin Tong",
+        "Liang-Liang Xin",
+        "Ya-Mei Zhu",
+        "Jiang Yu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 19,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨を確認した結果、本論文はマルコフ的推論向けに履歴依存KVキャッシュを推論ステップ数に対して定数サイズの状態転送へ変換する構造的キャッシュ圧縮と二重ループTransformerを提案しており、KVキャッシュへの直接貢献のためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-f954df5e9cab",
+    "round": "libimp-f954df5e9cab1274-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 4,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-f954df5e9cab1274-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-f954df5e9cab1274-pre01.json",
+    "receipt": "sha256:c44721454c949f7114837b17e240654988023610beb3c12eb8530656882400f6"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-f954df5e9cab",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
