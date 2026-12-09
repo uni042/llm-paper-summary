@@ -1,0 +1,242 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-0fd95f2b1bf4c332-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-0fd95f2b1bf4",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.52202/075280-3350",
+    "arXiv:2406.01394"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 2,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "09043bead854f69be33643d11defe5f230752375",
+  "raw_search_result_count": 2,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 2,
+  "provider_progress": {
+    "requested_count": 2,
+    "status_counts": {
+      "allowed": 2,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-09T00:54:58.470073+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.52202/075280-3350",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2406.01394",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Q-DM: An Efficient Low-bit Quantized Diffusion Model",
+      "source_url": "https://doi.org/10.52202/075280-3350",
+      "year": 2023,
+      "published": null,
+      "venue": "Neural Information Processing Systems",
+      "citation_count": 75,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Denoising diffusion generative models are capable of generating high-quality data, but suffers from the computation-costly generation process, due to a iterative noise estimation using full-precision networks. As an intuitive solution, quantization can significantly reduce the computational and memory consumption by low-bit parameters and operations. However, low-bit noise estimation networks in diffusion models (DMs) remain unexplored yet and perform much worse than the full-precision counterparts as observed in our experimental studies. In this paper, we first identify that the bottlenecks of low-bit quantized DMs come from a large distribution oscillation on activations and accumulated quantization error caused by the multi-step denoising process. To address these issues, we first develop a Timestep-aware Quantization (TaQ) method and a Noise-estimating Mimicking (NeM) scheme for low-bit quantized DMs (Q-DM) to effectively eliminate such oscillation and accumulated error respectively, leading to well-performed low-bit DMs. In this way, we propose an efficient Q-DM to calculate low-bit DMs by considering both training and inference process in the same framework. We evaluate our methods on popular DDPM and DDIM models. Extensive experimental results show that our method achieves a much better performance than the prior arts. For example, the 4-bit Q-DM theoretically accelerates the 1000-step DDPM by 7.8 × and achieves a FID score of 5.17, on the unconditional CIFAR-10 dataset.",
+      "identifiers": [
+        "SemanticScholar:91364ee8fae50728b743398bd01d29907519568c"
+      ],
+      "semantic_scholar_id": "91364ee8fae50728b743398bd01d29907519568c",
+      "doi": "10.52202/075280-3350",
+      "canonical_id": "DOI:10.52202/075280-3350",
+      "authors": [
+        "Yanjing Li",
+        "Sheng Xu",
+        "Xian-Bin Cao",
+        "Xiao Sun",
+        "Bao-Chang Zhang"
+      ],
+      "priority": 85,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 10,
+        "citations": 75,
+        "citation_count": 75,
+        "total": 85,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 1257,
+        "matched_prestigious_venue": "Neural Information Processing Systems"
+      }
+    },
+    {
+      "title": "PrivacyRestore: Privacy-Preserving Inference in Large Language Models via Privacy Removal and Restoration",
+      "source_url": "https://arxiv.org/abs/2406.01394",
+      "year": 2024,
+      "published": "2024-06-03",
+      "venue": "Annual Meeting of the Association for Computational Linguistics",
+      "citation_count": 53,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The widespread usage of online Large Language Models (LLMs) inference services has raised significant privacy concerns about the potential exposure of private information in user inputs to malicious eavesdroppers. Existing privacy protection methods for LLMs suffer from either insufficient privacy protection, performance degradation, or large inference time overhead. To address these limitations, we propose PrivacyRestore, a plug-and-play method to protect the privacy of user inputs during LLM inference. The server first trains restoration vectors for each privacy span and then release to clients. Privacy span is defined as a contiguous sequence of tokens within a text that contain private information. The client then aggregate restoration vectors of all privacy spans in the input into a single meta restoration vector which is later sent to the server side along with the input without privacy spans.The private information is restored via activation steering during inference. Furthermore, we prove that PrivacyRestore inherently prevents the linear growth of the privacy budget.We create three datasets, covering medical and legal domains, to evaluate the effectiveness of privacy preserving methods. The experimental results show that PrivacyRestore effectively protects private information and maintain acceptable levels of performance and inference overhead.",
+      "identifiers": [
+        "SemanticScholar:ec58f2c02c73c15743cf1cccf07638bf23363bc7"
+      ],
+      "semantic_scholar_id": "ec58f2c02c73c15743cf1cccf07638bf23363bc7",
+      "canonical_id": "arXiv:2406.01394",
+      "arxiv_id": "2406.01394",
+      "doi": "10.48550/arXiv.2406.01394",
+      "authors": [
+        "Zi-Qian Zeng",
+        "Jian-Wei Wang",
+        "Jun-Yao Yang",
+        "Zheng-Dong Lu",
+        "Hao-Ran Li",
+        "Hui-Ping Zhuang",
+        "Cen Chen"
+      ],
+      "priority": 63,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 10,
+        "citations": 53,
+        "citation_count": 53,
+        "total": 63,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 919,
+        "matched_prestigious_venue": "Association for Computational Linguistics"
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:DOI:10.52202/075280-3350",
+      "identity_tokens": [
+        "id:DOI:10.52202/075280-3350",
+        "id:SemanticScholar:91364ee8fae50728b743398bd01d29907519568c",
+        "title:qdm an efficient lowbit quantized diffusion model",
+        "url:https://doi.org/10.52202/075280-3350"
+      ],
+      "record": {
+        "title": "Q-DM: An Efficient Low-bit Quantized Diffusion Model",
+        "source_url": "https://doi.org/10.52202/075280-3350",
+        "year": 2023,
+        "published": null,
+        "venue": "Neural Information Processing Systems",
+        "citation_count": 75,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Denoising diffusion generative models are capable of generating high-quality data, but suffers from the computation-costly generation process, due to a iterative noise estimation using full-precision networks. As an intuitive solution, quantization can significantly reduce the computational and memory consumption by low-bit parameters and operations. However, low-bit noise estimation networks in diffusion models (DMs) remain unexplored yet and perform much worse than the full-precision counterparts as observed in our experimental studies. In this paper, we first identify that the bottlenecks of low-bit quantized DMs come from a large distribution oscillation on activations and accumulated quantization error caused by the multi-step denoising process. To address these issues, we first develop a Timestep-aware Quantization (TaQ) method and a Noise-estimating Mimicking (NeM) scheme for low-bit quantized DMs (Q-DM) to effectively eliminate such oscillation and accumulated error respectively, leading to well-performed low-bit DMs. In this way, we propose an efficient Q-DM to calculate low-bit DMs by considering both training and inference process in the same framework. We evaluate our methods on popular DDPM and DDIM models. Extensive experimental results show that our method achieves a much better performance than the prior arts. For example, the 4-bit Q-DM theoretically accelerates the 1000-step DDPM by 7.8 × and achieves a FID score of 5.17, on the unconditional CIFAR-10 dataset.",
+        "identifiers": [
+          "SemanticScholar:91364ee8fae50728b743398bd01d29907519568c"
+        ],
+        "semantic_scholar_id": "91364ee8fae50728b743398bd01d29907519568c",
+        "doi": "10.52202/075280-3350",
+        "canonical_id": "DOI:10.52202/075280-3350",
+        "authors": [
+          "Yanjing Li",
+          "Sheng Xu",
+          "Xian-Bin Cao",
+          "Xiao Sun",
+          "Bao-Chang Zhang"
+        ],
+        "priority": 85,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 10,
+          "citations": 75,
+          "citation_count": 75,
+          "total": 85,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 1257,
+          "matched_prestigious_venue": "Neural Information Processing Systems"
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2406.01394",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2406.01394",
+        "id:SemanticScholar:ec58f2c02c73c15743cf1cccf07638bf23363bc7",
+        "id:arXiv:2406.01394",
+        "title:privacyrestore privacypreserving inference in large language models via privacy removal and restoration",
+        "url:https://arxiv.org/abs/2406.01394"
+      ],
+      "record": {
+        "title": "PrivacyRestore: Privacy-Preserving Inference in Large Language Models via Privacy Removal and Restoration",
+        "source_url": "https://arxiv.org/abs/2406.01394",
+        "year": 2024,
+        "published": "2024-06-03",
+        "venue": "Annual Meeting of the Association for Computational Linguistics",
+        "citation_count": 53,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "The widespread usage of online Large Language Models (LLMs) inference services has raised significant privacy concerns about the potential exposure of private information in user inputs to malicious eavesdroppers. Existing privacy protection methods for LLMs suffer from either insufficient privacy protection, performance degradation, or large inference time overhead. To address these limitations, we propose PrivacyRestore, a plug-and-play method to protect the privacy of user inputs during LLM inference. The server first trains restoration vectors for each privacy span and then release to clients. Privacy span is defined as a contiguous sequence of tokens within a text that contain private information. The client then aggregate restoration vectors of all privacy spans in the input into a single meta restoration vector which is later sent to the server side along with the input without privacy spans.The private information is restored via activation steering during inference. Furthermore, we prove that PrivacyRestore inherently prevents the linear growth of the privacy budget.We create three datasets, covering medical and legal domains, to evaluate the effectiveness of privacy preserving methods. The experimental results show that PrivacyRestore effectively protects private information and maintain acceptable levels of performance and inference overhead.",
+        "identifiers": [
+          "SemanticScholar:ec58f2c02c73c15743cf1cccf07638bf23363bc7"
+        ],
+        "semantic_scholar_id": "ec58f2c02c73c15743cf1cccf07638bf23363bc7",
+        "canonical_id": "arXiv:2406.01394",
+        "arxiv_id": "2406.01394",
+        "doi": "10.48550/arXiv.2406.01394",
+        "authors": [
+          "Zi-Qian Zeng",
+          "Jian-Wei Wang",
+          "Jun-Yao Yang",
+          "Zheng-Dong Lu",
+          "Hao-Ran Li",
+          "Hui-Ping Zhuang",
+          "Cen Chen"
+        ],
+        "priority": 63,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 10,
+          "citations": 53,
+          "citation_count": 53,
+          "total": 63,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 919,
+          "matched_prestigious_venue": "Association for Computational Linguistics"
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:cc0a2af39dee011f5fa61fbcd4dca1a237c111163683b1a8ec9b631c882b9cb8",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
