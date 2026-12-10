@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-568df66ae2ab2aae-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.64898/2026.09.27.754822",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.64898/2026.09.27.754822",
+    "identity_tokens": [
+      "DOI:10.64898/2026.09.27.754822"
+    ],
+    "reason": "構造・進化の証拠を凍結LLMへ渡してタンパク質変異予測を行うBioEvidenceの研究で、バイオ応用が主目的であり推論システムへの貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T12:39:40+00:00",
+    "last_checked_at": "2026-12-10T12:39:40+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+    ],
+    "title": "Evidence Scaling for Zero-Shot Protein Reasoning with Large Language Models"
+  },
+  "processed_at": "2026-12-10T12:39:40+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-568df66ae2ab",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

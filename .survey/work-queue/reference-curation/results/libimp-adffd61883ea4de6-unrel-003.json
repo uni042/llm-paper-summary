@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-adffd61883ea4de6-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2605.09498",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2605.09498",
+    "identity_tokens": [
+      "arXiv:2605.09498"
+    ],
+    "reason": "STNPはスペクトル集約で周期性を扱うニューラルプロセスの拡張であり、対象は時系列・空間データの回帰でLLM推論とは無関係なためunrelatedとした。",
+    "first_checked_at": "2026-12-10T12:39:42+00:00",
+    "last_checked_at": "2026-12-10T12:39:42+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2020-2001.04451-reformer-the-efficient-transformer.md"
+    ],
+    "title": "Spectral Transformer Neural Processes"
+  },
+  "processed_at": "2026-12-10T12:39:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-adffd61883ea",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

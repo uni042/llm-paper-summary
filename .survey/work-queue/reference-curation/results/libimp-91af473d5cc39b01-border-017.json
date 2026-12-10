@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-91af473d5cc39b01-border-017",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.18653/v1/2026.acl-short.51",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.18653/v1/2026.acl-short.51",
+    "identity_tokens": [
+      "DOI:10.18653/v1/2026.acl-short.51"
+    ],
+    "reason": "会話ストリームの注釈に文脈配慮型の動的バッチングを導入しスループットと費用効率を高めるCaBSALLMはバッチ処理の効率化に関わるが、対象はライブ配信チャットの注釈パイプラインに特化しており、サービング機構としての一般性は要旨で薄いためborderlineとした。",
+    "first_checked_at": "2026-12-10T12:39:41+00:00",
+    "last_checked_at": "2026-12-10T12:39:41+00:00",
+    "linked_from": [
+      "papers/inference/19-inference-evaluation-benchmarking/2025-2504.17674-energy-considerations-of-large-language-model-inference-and-efficiency-o.md",
+      "papers/inference/99-other-inference-systems/2025-2504.17674-energy-considerations-of-large-language-model-inference-and-efficiency-o.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "CaBSALLM: Efficient Context-Aware Batch Annotation of Conversational Streams with Large Language Models"
+  },
+  "processed_at": "2026-12-10T12:39:41+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-91af473d5cc3",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

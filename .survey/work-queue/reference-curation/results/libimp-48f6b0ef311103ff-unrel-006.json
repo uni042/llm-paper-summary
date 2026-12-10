@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-48f6b0ef311103ff-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2411.04476",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2411.04476",
+    "identity_tokens": [
+      "arXiv:2411.04476"
+    ],
+    "reason": "階層エージェントとRAGによる保守スキーム生成の枠組みで、電子技術マニュアルの保守支援応用が主目的であり、推論システムへの直接貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T12:39:39+00:00",
+    "last_checked_at": "2026-12-10T12:39:39+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2310.02170-a-dynamic-llm-powered-agent-network-for-task-oriented-agent-collaboratio.md"
+    ],
+    "title": "LLM-R: A Framework for Domain-Adaptive Maintenance Scheme Generation Combining Hierarchical Agents and RAG"
+  },
+  "processed_at": "2026-12-10T12:39:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-48f6b0ef3111",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

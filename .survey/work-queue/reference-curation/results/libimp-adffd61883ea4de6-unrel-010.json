@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-adffd61883ea4de6-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2605.19729",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2605.19729",
+    "identity_tokens": [
+      "arXiv:2605.19729"
+    ],
+    "reason": "LIFTとPLACEは拡散モデルの知識蒸留を粗密二段にする軽量化手法であり、対象は画像生成の拡散モデルでLLM推論は対象外のためunrelatedとした。",
+    "first_checked_at": "2026-12-10T12:39:42+00:00",
+    "last_checked_at": "2026-12-10T12:39:42+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2403.03853-shortgpt-layers-in-large-language-models-are-more-redundant-than-you-exp.md"
+    ],
+    "title": "LIFT and PLACE: A Simple, Stable, and Effective Knowledge Distillation Framework for Lightweight Diffusion Models"
+  },
+  "processed_at": "2026-12-10T12:39:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-adffd61883ea",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

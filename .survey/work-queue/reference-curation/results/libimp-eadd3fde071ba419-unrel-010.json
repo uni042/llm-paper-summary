@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-eadd3fde071ba419-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1108/ec-08-2024-0783",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1108/ec-08-2024-0783",
+    "identity_tokens": [
+      "DOI:10.1108/ec-08-2024-0783"
+    ],
+    "reason": "タイトル先行走査の対象で、タイトル自体が航空エンジンの残存耐用年数予測という設備保全応用であることを明示しており、LLM推論システムとは異分野の主題であることがタイトルだけで明白なためunrelated（タイトル除外）とした。",
+    "first_checked_at": "2026-12-10T12:39:43+00:00",
+    "last_checked_at": "2026-12-10T12:39:43+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2022-2202.10447-transformer-quality-in-linear-time.md"
+    ],
+    "title": "Bayesian temporal factorization and improved transformer architecture for the prediction of aero-engine remaining useful life"
+  },
+  "processed_at": "2026-12-10T12:39:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-eadd3fde071b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

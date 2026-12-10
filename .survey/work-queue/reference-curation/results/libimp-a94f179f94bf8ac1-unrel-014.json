@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a94f179f94bf8ac1-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1117/12.3108518",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1117/12.3108518",
+    "identity_tokens": [
+      "DOI:10.1117/12.3108518"
+    ],
+    "reason": "LLMと対話型定理証明器を生成・検証ループで組み合わせるプログラム生成の研究で、形式検証応用が主目的であり推論システムへの貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T12:39:42+00:00",
+    "last_checked_at": "2026-12-10T12:39:42+00:00",
+    "linked_from": [
+      "papers/survey/09-edge-llm/2025-2410.11845-edge-llm-review.md"
+    ],
+    "title": "Program generation and verification through the synergy of large language models and interactive theorem provers"
+  },
+  "processed_at": "2026-12-10T12:39:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a94f179f94bf",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

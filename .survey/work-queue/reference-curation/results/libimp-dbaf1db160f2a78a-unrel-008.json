@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-dbaf1db160f2a78a-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.3390/s26196187",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.3390/s26196187",
+    "identity_tokens": [
+      "DOI:10.3390/s26196187"
+    ],
+    "reason": "タイトル先行走査の対象で、タイトル自体が河川の小障害物検出という水文映像応用であることを明示しており、LLM推論システムとは異分野の主題であることがタイトルだけで明白なためunrelated（タイトル除外）とした。",
+    "first_checked_at": "2026-12-10T12:39:43+00:00",
+    "last_checked_at": "2026-12-10T12:39:43+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2405.21060-transformers-are-ssms-generalized-models-and-efficient-algorithms-throug.md"
+    ],
+    "title": "WaterMamba: A Hybrid Mamba-Enhanced Detection Transformer for Small River Obstacle Detection in Complex Hydrological Environments"
+  },
+  "processed_at": "2026-12-10T12:39:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-dbaf1db160f2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

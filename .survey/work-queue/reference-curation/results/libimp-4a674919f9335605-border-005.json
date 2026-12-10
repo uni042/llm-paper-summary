@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4a674919f9335605-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2603.13725",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2603.13725",
+    "identity_tokens": [
+      "arXiv:2603.13725"
+    ],
+    "reason": "メモリスタCIM基盤の非理想性がLLM推論に与える影響を評価し浅層冗長化等の訓練不要な対処指針を示すが、新規な推論機構の提案ではなく評価と指針の整理に留まるためborderlineとした。",
+    "first_checked_at": "2026-12-10T12:39:39+00:00",
+    "last_checked_at": "2026-12-10T12:39:39+00:00",
+    "linked_from": [
+      "papers/inference/01-offload-hierarchical-memory/2023-2312.11514-llm-in-a-flash-efficient-large-language-model-inference-with-limited-memory.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Can We Trust LLMs on Memristors? Diving into Reasoning Ability under Non-Ideality"
+  },
+  "processed_at": "2026-12-10T12:39:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4a674919f933",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9bcc60314641212f-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2606.07808",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2606.07808",
+    "identity_tokens": [
+      "arXiv:2606.07808"
+    ],
+    "reason": "指示階層の失敗を同定・競合解決・応答実現に分解して診断し低遅延の入力モニタ等で修復する枠組みはデプロイされた推論モデルの実行時監視に当たるが、貢献は規則遵守の安全性であり推論機構そのものではないためborderlineとした。",
+    "first_checked_at": "2026-12-10T12:39:41+00:00",
+    "last_checked_at": "2026-12-10T12:39:41+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Where Instruction Hierarchy Breaks: Diagnosing and Repairing Failures in Reasoning Language Models"
+  },
+  "processed_at": "2026-12-10T12:39:41+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9bcc60314641",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

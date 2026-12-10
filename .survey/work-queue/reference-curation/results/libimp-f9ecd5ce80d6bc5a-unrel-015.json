@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f9ecd5ce80d6bc5a-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/icipcn67432.2026.11438782",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/icipcn67432.2026.11438782",
+    "identity_tokens": [
+      "DOI:10.1109/icipcn67432.2026.11438782"
+    ],
+    "reason": "TransformerからGPT-5までのLLM設計の進展・限界を整理するレビューで、概観が主題であり推論システムへの具体的な技術提案は要旨にないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T12:39:44+00:00",
+    "last_checked_at": "2026-12-10T12:39:44+00:00",
+    "linked_from": [
+      "papers/inference/07-kv-cache-optimization-compression/2025-2510.14973-attention-is-all-you-need-for-kv-cache-in-diffusion-llms.md"
+    ],
+    "title": "Transformer to Generative Pretrained Transformer-5: Advancements, Limitations, and Future Directions in Large Language Model Design"
+  },
+  "processed_at": "2026-12-10T12:39:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f9ecd5ce80d6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

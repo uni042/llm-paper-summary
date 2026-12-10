@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f9ecd5ce80d6bc5a-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/i3ctcon68242.2026.11507131",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/i3ctcon68242.2026.11507131",
+    "identity_tokens": [
+      "DOI:10.1109/i3ctcon68242.2026.11507131"
+    ],
+    "reason": "文脈重要度推定と注意改良でLLMの汎化を高めるCATOの提案だが、要旨は機構の定量的な裏付けが乏しく、推論効率への具体的な効果も示されていないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T12:39:44+00:00",
+    "last_checked_at": "2026-12-10T12:39:44+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2305.16300-landmark-attention-random-access-infinite-context-length-for-transformer.md"
+    ],
+    "title": "Context-Aware Transformer Optimization for Improved Generalization in Large Language Models"
+  },
+  "processed_at": "2026-12-10T12:39:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f9ecd5ce80d6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

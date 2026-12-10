@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4a674919f9335605-border-016",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2604.24542",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2604.24542",
+    "identity_tokens": [
+      "arXiv:2604.24542"
+    ],
+    "reason": "LCFは層間隠れ状態の収束指紋でバックドアや脱獄を実行時に検出する監視層で推論オーバーヘッドも0.1%未満だが、貢献は安全性検出であり推論機構そのものではないためborderlineとした。",
+    "first_checked_at": "2026-12-10T12:39:39+00:00",
+    "last_checked_at": "2026-12-10T12:39:39+00:00",
+    "linked_from": [
+      "papers/inference/04-conditional-computation/2024-2403.02181-not-all-layers-of-llms-are-necessary-during-inference.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Layerwise Convergence Fingerprints for Runtime Misbehavior Detection in Large Language Models"
+  },
+  "processed_at": "2026-12-10T12:39:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4a674919f933",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

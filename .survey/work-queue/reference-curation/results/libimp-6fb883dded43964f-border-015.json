@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6fb883dded43964f-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2602.00505",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2602.00505",
+    "identity_tokens": [
+      "arXiv:2602.00505"
+    ],
+    "reason": "マルチモーダルLLMの融合を疎なショートカットで効率化するSparse Shortcutsはモデル内部の融合効率を扱うが、対象はMLLMの表現融合アーキテクチャであり、推論時の計算・メモリ削減の定量的な裏付けは要旨の範囲で薄いためborderlineとした。",
+    "first_checked_at": "2026-12-10T12:39:40+00:00",
+    "last_checked_at": "2026-12-10T12:39:40+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2311.17043-llama-vid-an-image-is-worth-2-tokens-in-large-language-models.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Sparse Shortcuts: Facilitating Efficient Fusion in Multimodal Large Language Models"
+  },
+  "processed_at": "2026-12-10T12:39:40+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6fb883dded43",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

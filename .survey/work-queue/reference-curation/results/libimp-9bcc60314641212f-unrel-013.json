@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9bcc60314641212f-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2509.02449",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2509.02449",
+    "identity_tokens": [
+      "arXiv:2509.02449"
+    ],
+    "reason": "KubeIntellectはKubernetes管理をモジュール型LLMエージェントで自動化するシステムであり、運用自動化の応用でLLM推論システム自体への貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T12:39:41+00:00",
+    "last_checked_at": "2026-12-10T12:39:41+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2405.19888-parrot-efficient-serving-llm-applications-semantic-variable.md"
+    ],
+    "title": "KubeIntellect: A Modular LLM-Orchestrated Agent Framework for End-to-End Kubernetes Management"
+  },
+  "processed_at": "2026-12-10T12:39:41+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9bcc60314641",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
