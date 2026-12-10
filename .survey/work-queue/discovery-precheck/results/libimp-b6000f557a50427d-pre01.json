@@ -1,0 +1,197 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-b6000f557a50427d-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-b6000f557a50",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2503.14708"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 1,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "599844cc1c0dd4bf2a1fa9315c7a7ba637b2369f",
+  "raw_search_result_count": 1,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 1,
+  "provider_progress": {
+    "requested_count": 1,
+    "status_counts": {
+      "allowed": 1,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-10T22:41:29.237913+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2503.14708",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "NeCTAr and RASoC: Tale of Two Class SoCs for Language Model Interference and Robotics in Intel 16",
+      "source_url": "https://arxiv.org/abs/2503.14708",
+      "year": 2024,
+      "published": "2024-08-25",
+      "venue": "IEEE Hot Chips Symposium",
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "This paper introduces NeCTAr (Near-Cache Transformer Accelerator), a 16nm heterogeneous multicore RISC-V SoC for sparse and dense machine learning kernels with both near-core and near-memory accelerators. A prototype chip runs at 400MHz at 0.85V and performs matrix-vector multiplications with 109 GOPs/W. The effectiveness of the design is demonstrated by running inference on a sparse language model, ReLU-Llama.",
+      "identifiers": [
+        "SemanticScholar:0b70236ecf901b6abb70ffba936865247bcf1a3e"
+      ],
+      "semantic_scholar_id": "0b70236ecf901b6abb70ffba936865247bcf1a3e",
+      "canonical_id": "arXiv:2503.14708",
+      "arxiv_id": "2503.14708",
+      "doi": "10.1109/HCS61935.2024.10665203",
+      "authors": [
+        "Viansa Schmulbach",
+        "J. Kim",
+        "Ethan Gao",
+        "Nikhil Jha",
+        "Ethan Wu",
+        "Oliver Yu",
+        "Ben Oliveau",
+        "Xiang-Wei Kong",
+        "Brendan Roberts",
+        "Connor McMahon",
+        "Lixiang Yin",
+        "Vamber Yang",
+        "Brendan Brenner",
+        "George Moujaes",
+        "Bo Hao",
+        "Lucy Revina",
+        "Kevin Anderson",
+        "B. Ngo",
+        "Yu-Feng Chi",
+        "Hong Huang",
+        "Reza Sajadiany",
+        "Raghav Gupta",
+        "Ella Schwarz",
+        "Jennifer Zhou",
+        "Ken T. Ho",
+        "Jerry Zhao",
+        "Anita Flynn",
+        "B. Nikolić"
+      ],
+      "priority": 4,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 4,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 837,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2503.14708",
+      "identity_tokens": [
+        "id:DOI:10.1109/hcs61935.2024.10665203",
+        "id:SemanticScholar:0b70236ecf901b6abb70ffba936865247bcf1a3e",
+        "id:arXiv:2503.14708",
+        "title:nectar and rasoc tale of two class socs for language model interference and robotics in intel 16",
+        "url:https://arxiv.org/abs/2503.14708"
+      ],
+      "record": {
+        "title": "NeCTAr and RASoC: Tale of Two Class SoCs for Language Model Interference and Robotics in Intel 16",
+        "source_url": "https://arxiv.org/abs/2503.14708",
+        "year": 2024,
+        "published": "2024-08-25",
+        "venue": "IEEE Hot Chips Symposium",
+        "citation_count": 4,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "This paper introduces NeCTAr (Near-Cache Transformer Accelerator), a 16nm heterogeneous multicore RISC-V SoC for sparse and dense machine learning kernels with both near-core and near-memory accelerators. A prototype chip runs at 400MHz at 0.85V and performs matrix-vector multiplications with 109 GOPs/W. The effectiveness of the design is demonstrated by running inference on a sparse language model, ReLU-Llama.",
+        "identifiers": [
+          "SemanticScholar:0b70236ecf901b6abb70ffba936865247bcf1a3e"
+        ],
+        "semantic_scholar_id": "0b70236ecf901b6abb70ffba936865247bcf1a3e",
+        "canonical_id": "arXiv:2503.14708",
+        "arxiv_id": "2503.14708",
+        "doi": "10.1109/HCS61935.2024.10665203",
+        "authors": [
+          "Viansa Schmulbach",
+          "J. Kim",
+          "Ethan Gao",
+          "Nikhil Jha",
+          "Ethan Wu",
+          "Oliver Yu",
+          "Ben Oliveau",
+          "Xiang-Wei Kong",
+          "Brendan Roberts",
+          "Connor McMahon",
+          "Lixiang Yin",
+          "Vamber Yang",
+          "Brendan Brenner",
+          "George Moujaes",
+          "Bo Hao",
+          "Lucy Revina",
+          "Kevin Anderson",
+          "B. Ngo",
+          "Yu-Feng Chi",
+          "Hong Huang",
+          "Reza Sajadiany",
+          "Raghav Gupta",
+          "Ella Schwarz",
+          "Jennifer Zhou",
+          "Ken T. Ho",
+          "Jerry Zhao",
+          "Anita Flynn",
+          "B. Nikolić"
+        ],
+        "priority": 4,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 4,
+          "citation_count": 4,
+          "total": 4,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 837,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:ba328fdc098fea38796b74535a9f25bd8ad44117f07eaac5721d6eb1da74a466",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

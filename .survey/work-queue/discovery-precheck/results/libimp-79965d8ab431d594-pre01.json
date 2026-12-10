@@ -1,0 +1,152 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-79965d8ab431d594-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-79965d8ab431",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1109/compsac65507.2025.00129"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 1,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "599844cc1c0dd4bf2a1fa9315c7a7ba637b2369f",
+  "raw_search_result_count": 1,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 1,
+  "provider_progress": {
+    "requested_count": 1,
+    "status_counts": {
+      "allowed": 1,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-10T22:41:21.093619+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1109/compsac65507.2025.00129",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Vulnerability to Stability: Scalable Large Language Model in Queue-Based Web Service",
+      "source_url": "https://doi.org/10.1109/COMPSAC65507.2025.00129",
+      "year": 2025,
+      "published": "2025-07-08",
+      "venue": "Annual International Computer Software and Applications Conference",
+      "citation_count": 7,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large Language Models (LLMs) have demonstrated exceptional capabilities in the field of Artificial Intelligence (AI) and are now widely used in various applications globally. However, one of their major challenges is handling high-concurrency workloads, especially under extreme conditions. When too many requests are sent simultaneously, LLMs often become unresponsive which leads to performance degradation and reduced reliability in real-world applications. To address this issue, this paper proposes a queue-based system that separates request handling from direct execution. By implementing a distributed queue, requests are processed in a structured and controlled manner, preventing system overload and ensuring stable performance. This approach also allows for dynamic scalability, meaning additional resources can be allocated as needed to maintain efficiency. Our experimental results show that this method significantly improves resilience under heavy workloads which prevents resource exhaustion and enables linear scalability. The findings highlight the effectiveness of a queue-based web service in ensuring LLMs remain responsive even under extreme workloads.",
+      "identifiers": [
+        "SemanticScholar:f5ab44f6dc19a5b880c2376116a5d098306cee40"
+      ],
+      "semantic_scholar_id": "f5ab44f6dc19a5b880c2376116a5d098306cee40",
+      "doi": "10.1109/COMPSAC65507.2025.00129",
+      "canonical_id": "DOI:10.1109/COMPSAC65507.2025.00129",
+      "authors": [
+        "Abdul Barek",
+        "Md Bajlur Rashid",
+        "Md Mostafizur Rahman",
+        "A. K. I. Riad",
+        "Guillermo A. Francia",
+        "Hossain Shahriar",
+        "S. Ahamed"
+      ],
+      "priority": 7,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 7,
+        "citation_count": 7,
+        "total": 7,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 520,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:DOI:10.1109/compsac65507.2025.00129",
+      "identity_tokens": [
+        "id:DOI:10.1109/compsac65507.2025.00129",
+        "id:SemanticScholar:f5ab44f6dc19a5b880c2376116a5d098306cee40",
+        "title:vulnerability to stability scalable large language model in queuebased web service",
+        "url:https://doi.org/10.1109/COMPSAC65507.2025.00129"
+      ],
+      "record": {
+        "title": "Vulnerability to Stability: Scalable Large Language Model in Queue-Based Web Service",
+        "source_url": "https://doi.org/10.1109/COMPSAC65507.2025.00129",
+        "year": 2025,
+        "published": "2025-07-08",
+        "venue": "Annual International Computer Software and Applications Conference",
+        "citation_count": 7,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Large Language Models (LLMs) have demonstrated exceptional capabilities in the field of Artificial Intelligence (AI) and are now widely used in various applications globally. However, one of their major challenges is handling high-concurrency workloads, especially under extreme conditions. When too many requests are sent simultaneously, LLMs often become unresponsive which leads to performance degradation and reduced reliability in real-world applications. To address this issue, this paper proposes a queue-based system that separates request handling from direct execution. By implementing a distributed queue, requests are processed in a structured and controlled manner, preventing system overload and ensuring stable performance. This approach also allows for dynamic scalability, meaning additional resources can be allocated as needed to maintain efficiency. Our experimental results show that this method significantly improves resilience under heavy workloads which prevents resource exhaustion and enables linear scalability. The findings highlight the effectiveness of a queue-based web service in ensuring LLMs remain responsive even under extreme workloads.",
+        "identifiers": [
+          "SemanticScholar:f5ab44f6dc19a5b880c2376116a5d098306cee40"
+        ],
+        "semantic_scholar_id": "f5ab44f6dc19a5b880c2376116a5d098306cee40",
+        "doi": "10.1109/COMPSAC65507.2025.00129",
+        "canonical_id": "DOI:10.1109/COMPSAC65507.2025.00129",
+        "authors": [
+          "Abdul Barek",
+          "Md Bajlur Rashid",
+          "Md Mostafizur Rahman",
+          "A. K. I. Riad",
+          "Guillermo A. Francia",
+          "Hossain Shahriar",
+          "S. Ahamed"
+        ],
+        "priority": 7,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 7,
+          "citation_count": 7,
+          "total": 7,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 520,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:2dd4cb0b58683ca74c08262cbbe4c85b468e6198640bfcc920ee2ac6bab057f4",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
