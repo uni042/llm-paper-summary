@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-42204474c4c49bb0-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2310.18861",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2310.18861",
+    "identity_tokens": [
+      "arXiv:2310.18861"
+    ],
+    "reason": "要旨冒頭が示す本論文固有の内容は「We present P2PL, a practical multi-device peer-to-peer deep learning algorithm that, unlike the federated learning paradigm, does not require coordination from edge servers or the 」であり、効率化・実装・資源管理の観点でLLM推論と関連する要素はあるものの、対象が汎用学習／特定応用／周辺機構に寄っており、LLM推論システムへの直接の貢献としては薄いためborderlineとする。",
+    "first_checked_at": "2026-12-10T22:42:44+00:00",
+    "last_checked_at": "2026-12-10T22:42:44+00:00",
+    "linked_from": [
+      "papers/inference/15-inference-simulation-emulation/2017-1712.05889-ray-a-distributed-framework-for-emerging-ai-applications.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Peer-to-Peer Deep Learning for Beyond-5G IoT"
+  },
+  "processed_at": "2026-12-10T22:42:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-42204474c4c4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

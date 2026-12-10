@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-95948a6654364998-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2409.01909",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2409.01909",
+    "identity_tokens": [
+      "arXiv:2409.01909"
+    ],
+    "reason": "ログ理解で高コストで非効率なLLM推論を避け、小型事前学習モデルへ専門知識を移すLUKの発想は推論コスト削減の動機を共有するが、対象はログ解析という特定応用であり、提案は知識移転による精度改善が中心であるためborderlineとした。",
+    "first_checked_at": "2026-12-10T22:42:45+00:00",
+    "last_checked_at": "2026-12-10T22:42:45+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-1685e89adb79-tabi-an-efficient-multi-level-inference-system-for-large-language-models.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "LUK: Empowering Log Understanding With Expert Knowledge From Large Language Models"
+  },
+  "processed_at": "2026-12-10T22:42:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-95948a665436",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

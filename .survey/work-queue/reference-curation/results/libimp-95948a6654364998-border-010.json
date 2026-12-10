@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-95948a6654364998-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2509.23782",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2509.23782",
+    "identity_tokens": [
+      "arXiv:2509.23782"
+    ],
+    "reason": "複数選択問題でLLM内部知識と出力がずれる問題に対し、残差ストリーム内の知識部分空間と予測部分空間を揃える軽量な推論時介入KAPPAを提案する点は推論時制御として関連するが、目的は回答忠実度の改善であり推論資源の効率化ではないためborderlineとした。",
+    "first_checked_at": "2026-12-10T22:42:45+00:00",
+    "last_checked_at": "2026-12-10T22:42:45+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2025-2504.09858-reasoning-models-can-be-effective-without-thinking.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Bridging the Knowledge-Prediction Gap in LLMs on Multiple-Choice Questions"
+  },
+  "processed_at": "2026-12-10T22:42:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-95948a665436",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
