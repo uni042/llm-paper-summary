@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9aef3836000b8f2e-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.14279",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.14279",
+    "identity_tokens": [
+      "arXiv:2612.14279",
+      "id:arXiv:2612.14279",
+      "url:https://arxiv.org/abs/2612.14279"
+    ],
+    "reason": "プリフィル前に低有用度コンテキストを除く注意不要の入力側セレクタAtFreeを提案し長文脈推論のプリフィルコスト削減を狙うが、機構の本体は学習済みランカによる証拠選択という入力圧縮であり、サービング側の実行機構への貢献は間接的なためborderlineとした。",
+    "first_checked_at": "2026-12-10T17:42:51+00:00",
+    "last_checked_at": "2026-12-10T22:25:47+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "AtFree: Evidence Selection Before Prefill for Long-Context LLM Inference"
+  },
+  "processed_at": "2026-12-10T22:25:47+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9aef3836000b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

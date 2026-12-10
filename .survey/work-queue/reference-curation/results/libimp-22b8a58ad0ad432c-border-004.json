@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-22b8a58ad0ad432c-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.03679",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.03679",
+    "identity_tokens": [
+      "arXiv:2612.03679"
+    ],
+    "reason": "RAG向けコンテキスト圧縮で証拠保存・圧縮率・圧縮レイテンシの三者を目標整合強化学習で両立させるLEANを提案するが、機構の本体は検索応用の前処理としての文書圧縮であり、サービングエンジンの実行機構への貢献は間接的なためborderlineとした。",
+    "first_checked_at": "2026-12-10T22:25:44+00:00",
+    "last_checked_at": "2026-12-10T22:25:44+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "LEAN: Lightweight Evidence Extraction for Advanced Context Compression through Goal-aligned Training"
+  },
+  "processed_at": "2026-12-10T22:25:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-22b8a58ad0ad",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

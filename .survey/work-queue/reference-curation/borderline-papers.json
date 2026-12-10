@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-10T17:45:04+00:00",
-  "record_count": 14960,
+  "updated_at": "2026-12-10T22:25:50+00:00",
+  "record_count": 14971,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -238641,21 +238641,6 @@
       "borderline_recheck_count": 0,
       "title": "When Do Tools and Planning Help Large Language Models Think? A Cost- and Latency-Aware Benchmark"
     },
-    "arXiv:2612.14712": {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2612.14712",
-      "identity_tokens": [
-        "arXiv:2612.14712",
-        "id:arXiv:2612.14712",
-        "url:https://arxiv.org/abs/2612.14712"
-      ],
-      "reason": "Direct Mixture Optimization: ループ型言語モデルの終了確率分布を有限混合モデルのNLLで直接最適化する学習論だが、非同期厳密KVキャッシュ補完による適応デコード高速化も含むため境界。",
-      "first_checked_at": "2026-12-10T17:42:51+00:00",
-      "last_checked_at": "2026-12-10T17:42:51+00:00",
-      "linked_from": [],
-      "borderline_recheck_count": 0,
-      "title": "Direct Mixture Optimization: Your Looped Language Model is Secretly a Finite Mixture Model"
-    },
     "arXiv:2612.14464": {
       "classification": "borderline",
       "canonical_id": "arXiv:2612.14464",
@@ -238664,9 +238649,9 @@
         "id:arXiv:2612.14464",
         "url:https://arxiv.org/abs/2612.14464"
       ],
-      "reason": "REFILL: マルチターンVLM向けにピクセル前枝刈りと中間層トークン選択後、隠れ状態から上層KVキャッシュを補完して次問で別トークンを再選択可能にする訓練不要手法（視覚トークン枝刈り系）。",
+      "reason": "マルチターンの視覚言語モデルで初回回答後に再利用可能な視覚KVキャッシュを補完するREFILLを提案し推論高速化を示すが、対象はVLMの視覚トークン剪定という応用固有の処理であり、汎用LLMサービング機構への貢献は間接的なためborderlineとした。",
       "first_checked_at": "2026-12-10T17:42:51+00:00",
-      "last_checked_at": "2026-12-10T17:42:51+00:00",
+      "last_checked_at": "2026-12-10T22:25:47+00:00",
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "REFILL: Post-Answer Cache Completion with Pixel Pre-Pruning for Efficient Multi-Turn Vision-Language Models"
@@ -238679,9 +238664,9 @@
         "id:arXiv:2612.14415",
         "url:https://arxiv.org/abs/2612.14415"
       ],
-      "reason": "ProofKV: 多段推論QA向けに文書を証拠索引へ事前コンパイルし、証拠連鎖スコア順にKVバイト予算内のみプリフィルしてKV再利用を高速化する手法で、RAG/QA寄りだがKVメモリ管理を含む。",
+      "reason": "多段質問の証拠チェーンを欠かさず保持するよう証拠索引からKVを構成するProofKVを提案し提供速度の改善も示すが、主眼は構造化証拠QAの回答品質であり、対象ワークロードがQA応用に限定されるためborderlineとした。",
       "first_checked_at": "2026-12-10T17:42:51+00:00",
-      "last_checked_at": "2026-12-10T17:42:51+00:00",
+      "last_checked_at": "2026-12-10T22:25:47+00:00",
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "ProofKV: Compiling Complete Evidence Chains into Reusable KV Memory for Structured-Evidence QA"
@@ -238694,27 +238679,12 @@
         "id:arXiv:2612.14376",
         "url:https://arxiv.org/abs/2612.14376"
       ],
-      "reason": "AuthorityKV: スコアベースのKVキャッシュ圧縮でシステム指示が下位権限テキストに上書きされる権限逆転を防ぐ保護・優先追い出しルールで、セキュリティ／圧縮の交差領域。",
+      "reason": "KVキャッシュ圧縮が指示の権限順序を反転させる問題を示し、保護スパン優先の規則を圧縮器へ差し込むAuthorityKVを提案するが、主眼は圧縮下での指示遵守という安全性の維持であり、圧縮率や速度といった推論システム効率への貢献は副次的なためborderlineとした。",
       "first_checked_at": "2026-12-10T17:42:51+00:00",
-      "last_checked_at": "2026-12-10T17:42:51+00:00",
+      "last_checked_at": "2026-12-10T22:25:47+00:00",
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "AuthorityKV: Preventing Authority Reversals in KV-Cache Compression"
-    },
-    "arXiv:2612.15274": {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2612.15274",
-      "identity_tokens": [
-        "arXiv:2612.15274",
-        "id:arXiv:2612.15274",
-        "url:https://arxiv.org/abs/2612.15274"
-      ],
-      "reason": "Escrow: 非信頼データ読込前のクリーンなモデル状態のフォークでツール呼出し対象を検証・認可するLLMサービング層参照モニタで、サービング実装を含むが主にセキュリティ機構。",
-      "first_checked_at": "2026-12-10T17:42:51+00:00",
-      "last_checked_at": "2026-12-10T17:42:51+00:00",
-      "linked_from": [],
-      "borderline_recheck_count": 0,
-      "title": "Authorizing Agent Tool Calls on Clean Model State"
     },
     "arXiv:2612.14279": {
       "classification": "borderline",
@@ -238724,9 +238694,9 @@
         "id:arXiv:2612.14279",
         "url:https://arxiv.org/abs/2612.14279"
       ],
-      "reason": "AtFree: ターゲットLLMの注意・KVに依存せずプリフィル前に重要チャンク群をCPUサーバー上のランク器で選別して入力長を削減する手法で、長文脈推論高速化だが入力選択寄り。",
+      "reason": "プリフィル前に低有用度コンテキストを除く注意不要の入力側セレクタAtFreeを提案し長文脈推論のプリフィルコスト削減を狙うが、機構の本体は学習済みランカによる証拠選択という入力圧縮であり、サービング側の実行機構への貢献は間接的なためborderlineとした。",
       "first_checked_at": "2026-12-10T17:42:51+00:00",
-      "last_checked_at": "2026-12-10T17:42:51+00:00",
+      "last_checked_at": "2026-12-10T22:25:47+00:00",
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "AtFree: Evidence Selection Before Prefill for Long-Context LLM Inference"
@@ -238798,6 +238768,175 @@
       ],
       "borderline_recheck_count": 0,
       "title": "NanoZK: Privacy-Preserving Verifiable Inference for Large Language Models via Layerwise Zero-Knowledge Proofs"
+    },
+    "arXiv:2612.13265": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.13265",
+      "identity_tokens": [
+        "arXiv:2612.13265"
+      ],
+      "reason": "MoEモデルの専門家ルーティングが過去の信号からどの程度予測可能かを16モデルで形式化・計測した研究であり、専門家ロードや投機への示唆はあるものの予測器やサービング機構そのものの提案ではなく分析が主目的のためborderlineとした。",
+      "first_checked_at": "2026-12-10T22:25:44+00:00",
+      "last_checked_at": "2026-12-10T22:25:44+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "How Predictable Is Expert Routing in MoE Models?"
+    },
+    "arXiv:2612.13385": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.13385",
+      "identity_tokens": [
+        "arXiv:2612.13385"
+      ],
+      "reason": "ループ型言語モデルを700B級MoEへ拡張し正則化と深度効率を検討した研究であり、パラメータ効率の主張はあるが主眼は大規模モデルの学習・微調整側のスケーリングであり、推論サービング機構への直接貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-10T22:25:44+00:00",
+      "last_checked_at": "2026-12-10T22:25:44+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Scaling Looped Language Models: Regularization and Efficiency in Depth"
+    },
+    "arXiv:2612.15336": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.15336",
+      "identity_tokens": [
+        "arXiv:2612.15336"
+      ],
+      "reason": "視覚言語モデルの重み剪定における較正データの出所とモジュール別感度を系統的に研究した論文であり、剪定はモデル圧縮として推論配備に関わるが、新しい圧縮機構ではなく較正設計の実証研究が主体のためborderlineとした。",
+      "first_checked_at": "2026-12-10T22:25:44+00:00",
+      "last_checked_at": "2026-12-10T22:25:44+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity"
+    },
+    "arXiv:2612.03679": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.03679",
+      "identity_tokens": [
+        "arXiv:2612.03679"
+      ],
+      "reason": "RAG向けコンテキスト圧縮で証拠保存・圧縮率・圧縮レイテンシの三者を目標整合強化学習で両立させるLEANを提案するが、機構の本体は検索応用の前処理としての文書圧縮であり、サービングエンジンの実行機構への貢献は間接的なためborderlineとした。",
+      "first_checked_at": "2026-12-10T22:25:44+00:00",
+      "last_checked_at": "2026-12-10T22:25:44+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "LEAN: Lightweight Evidence Extraction for Advanced Context Compression through Goal-aligned Training"
+    },
+    "arXiv:2612.13801": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.13801",
+      "identity_tokens": [
+        "arXiv:2612.13801"
+      ],
+      "reason": "コーディングエージェントのハーネス設計がトークン効率や注意効率に与える影響を論じるMiniMax Codeの報告であり、文脈再読み込みの削減など効率の論点は含むが、対象はエージェント製品のハーネス工学であってLLM推論システム機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-10T22:25:44+00:00",
+      "last_checked_at": "2026-12-10T22:25:44+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "MiniMax Code: Harness Engineering for Agent Efficiency"
+    },
+    "arXiv:2612.11463": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.11463",
+      "identity_tokens": [
+        "arXiv:2612.11463"
+      ],
+      "reason": "百万トークン級視覚入力を定数履歴メモリで扱う因果視覚エンコーダCausalViTを提案し下流LLMのプリフィル削減要素も含むが、主体は視覚バックボーンの学習済みモデルアーキテクチャであり、推論システム機構への貢献は一部に限られるためborderlineとした。",
+      "first_checked_at": "2026-12-10T22:25:44+00:00",
+      "last_checked_at": "2026-12-10T22:25:44+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale"
+    },
+    "arXiv:2612.12549": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.12549",
+      "identity_tokens": [
+        "arXiv:2612.12549"
+      ],
+      "reason": "拡散モデルの少数ステップ生成への蒸留で重み方向変化の低ランク構造を利用するLoRaDを提案し生成推論の高速化に関わるが、対象は画像・動画生成の蒸留という学習側手法であり、LLM推論システムへの直接貢献は確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-10T22:25:44+00:00",
+      "last_checked_at": "2026-12-10T22:25:44+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "WaDi: Weight Direction-aware Distillation for Few-step Visual Generation"
+    },
+    "arXiv:2612.14177": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.14177",
+      "identity_tokens": [
+        "arXiv:2612.14177"
+      ],
+      "reason": "Gated DeltaNet-2向けにスペクトル有界化の射影ソルバとBlackwell向けカーネル群Flash-GDN2を提案しプリフィルやデコードのカーネルも含むが、主眼は学習発散の抑止という学習安定性と学習時スループットにあり、推論専用カーネルとしての貢献は一部に限られるためborderlineとした。",
+      "first_checked_at": "2026-12-10T22:25:45+00:00",
+      "last_checked_at": "2026-12-10T22:25:45+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Flash-GDN2 (Part 1): Fast and Spectrally Bounded Gated DeltaNet-2 on Blackwell"
+    },
+    "arXiv:2612.14019": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.14019",
+      "identity_tokens": [
+        "arXiv:2612.14019"
+      ],
+      "reason": "マルチターンエージェントのプロンプトキャッシュヒット率を落とすバイトレベルの直列化変化を診断するSDK・CLIのKVBytePackを提案するが、対象はAPI利用側のプロンプト構築ツールであり、サービングエンジン内部のKVキャッシュ機構への貢献は間接的なためborderlineとした。",
+      "first_checked_at": "2026-12-10T22:25:45+00:00",
+      "last_checked_at": "2026-12-10T22:25:45+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "KVBytePack: Diagnosing Byte-Level Prompt-Cache Breaks and Modeling Byte-Exact KV-Cache Compression"
+    },
+    "arXiv:2612.14014": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.14014",
+      "identity_tokens": [
+        "arXiv:2612.14014"
+      ],
+      "reason": "ハードウェアやバッチ構成が変わってもビット同一のBF16推論を保証する実行・検証エンジンBitExact LLMを提案するが、主眼は再現性の契約と暗号的実行レシートによる検証であり、推論の速度・容量といったサービング効率への貢献は副次的なためborderlineとした。",
+      "first_checked_at": "2026-12-10T22:25:45+00:00",
+      "last_checked_at": "2026-12-10T22:25:45+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "BitExact LLM: Cross-Hardware Bit-Identical BF16 Inference with Cryptographic Execution Receipts"
+    },
+    "arXiv:2612.13943": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.13943",
+      "identity_tokens": [
+        "arXiv:2612.13943"
+      ],
+      "reason": "LLMサービングのルーティングに対する外部リソース圧力の影響をPressureCacheという実験枠組みで320回の制御実験により特性評価した研究であり、新しいサービング機構の提案ではなくルーティング方針の有効性と限界の計測・分析が主目的のためborderlineとした。",
+      "first_checked_at": "2026-12-10T22:25:45+00:00",
+      "last_checked_at": "2026-12-10T22:25:45+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Understanding the Effectiveness and Limitations of Resource-Aware Routing in LLM Serving"
+    },
+    "arXiv:2612.14823": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.14823",
+      "identity_tokens": [
+        "arXiv:2612.14823"
+      ],
+      "reason": "動画コーデックのキーフレームと差分構造を利用してエージェント型動画分析の視覚計算を共有するPylonを提案しVLM推論の冗長性削減を示すが、対象は動画分析という応用ドメイン固有の実行であり、汎用サービング機構への貢献は間接的なためborderlineとした。",
+      "first_checked_at": "2026-12-10T22:25:47+00:00",
+      "last_checked_at": "2026-12-10T22:25:47+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Pylon: Exploiting Video Codec Structure for Efficient Agentic Video Analytics"
+    },
+    "arXiv:2612.14237": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.14237",
+      "identity_tokens": [
+        "arXiv:2612.14237"
+      ],
+      "reason": "時系列基盤モデルのストリーミング推論へリングバッファ型のローリングKVキャッシュを導入し再計算を減らすが、対象は時系列予測モデルの窓スライドに固有の再利用であり、LLMサービング一般のKVキャッシュ機構への波及は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-10T22:25:47+00:00",
+      "last_checked_at": "2026-12-10T22:25:47+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Rolling KV Caches for Efficient Streaming Inference of Time-Series Foundation Models"
     }
   }
 }

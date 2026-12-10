@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9aef3836000b8f2e-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.14237",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.14237",
+    "identity_tokens": [
+      "arXiv:2612.14237"
+    ],
+    "reason": "時系列基盤モデルのストリーミング推論へリングバッファ型のローリングKVキャッシュを導入し再計算を減らすが、対象は時系列予測モデルの窓スライドに固有の再利用であり、LLMサービング一般のKVキャッシュ機構への波及は限定的なためborderlineとした。",
+    "first_checked_at": "2026-12-10T22:25:47+00:00",
+    "last_checked_at": "2026-12-10T22:25:47+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Rolling KV Caches for Efficient Streaming Inference of Time-Series Foundation Models"
+  },
+  "processed_at": "2026-12-10T22:25:47+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9aef3836000b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

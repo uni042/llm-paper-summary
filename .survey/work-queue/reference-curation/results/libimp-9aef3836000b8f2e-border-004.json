@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9aef3836000b8f2e-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.14376",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.14376",
+    "identity_tokens": [
+      "arXiv:2612.14376",
+      "id:arXiv:2612.14376",
+      "url:https://arxiv.org/abs/2612.14376"
+    ],
+    "reason": "KVキャッシュ圧縮が指示の権限順序を反転させる問題を示し、保護スパン優先の規則を圧縮器へ差し込むAuthorityKVを提案するが、主眼は圧縮下での指示遵守という安全性の維持であり、圧縮率や速度といった推論システム効率への貢献は副次的なためborderlineとした。",
+    "first_checked_at": "2026-12-10T17:42:51+00:00",
+    "last_checked_at": "2026-12-10T22:25:47+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "AuthorityKV: Preventing Authority Reversals in KV-Cache Compression"
+  },
+  "processed_at": "2026-12-10T22:25:47+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9aef3836000b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

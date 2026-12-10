@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9aef3836000b8f2e-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.14464",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.14464",
+    "identity_tokens": [
+      "arXiv:2612.14464",
+      "id:arXiv:2612.14464",
+      "url:https://arxiv.org/abs/2612.14464"
+    ],
+    "reason": "マルチターンの視覚言語モデルで初回回答後に再利用可能な視覚KVキャッシュを補完するREFILLを提案し推論高速化を示すが、対象はVLMの視覚トークン剪定という応用固有の処理であり、汎用LLMサービング機構への貢献は間接的なためborderlineとした。",
+    "first_checked_at": "2026-12-10T17:42:51+00:00",
+    "last_checked_at": "2026-12-10T22:25:47+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "REFILL: Post-Answer Cache Completion with Pixel Pre-Pruning for Efficient Multi-Turn Vision-Language Models"
+  },
+  "processed_at": "2026-12-10T22:25:47+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9aef3836000b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

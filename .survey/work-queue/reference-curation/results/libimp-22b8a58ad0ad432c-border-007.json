@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-22b8a58ad0ad432c-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.12549",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.12549",
+    "identity_tokens": [
+      "arXiv:2612.12549"
+    ],
+    "reason": "拡散モデルの少数ステップ生成への蒸留で重み方向変化の低ランク構造を利用するLoRaDを提案し生成推論の高速化に関わるが、対象は画像・動画生成の蒸留という学習側手法であり、LLM推論システムへの直接貢献は確認できないためborderlineとした。",
+    "first_checked_at": "2026-12-10T22:25:44+00:00",
+    "last_checked_at": "2026-12-10T22:25:44+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "WaDi: Weight Direction-aware Distillation for Few-step Visual Generation"
+  },
+  "processed_at": "2026-12-10T22:25:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-22b8a58ad0ad",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-22b8a58ad0ad432c-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.11463",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.11463",
+    "identity_tokens": [
+      "arXiv:2612.11463"
+    ],
+    "reason": "百万トークン級視覚入力を定数履歴メモリで扱う因果視覚エンコーダCausalViTを提案し下流LLMのプリフィル削減要素も含むが、主体は視覚バックボーンの学習済みモデルアーキテクチャであり、推論システム機構への貢献は一部に限られるためborderlineとした。",
+    "first_checked_at": "2026-12-10T22:25:44+00:00",
+    "last_checked_at": "2026-12-10T22:25:44+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale"
+  },
+  "processed_at": "2026-12-10T22:25:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-22b8a58ad0ad",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

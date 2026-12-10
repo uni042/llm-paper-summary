@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9aef3836000b8f2e-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.14823",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.14823",
+    "identity_tokens": [
+      "arXiv:2612.14823"
+    ],
+    "reason": "動画コーデックのキーフレームと差分構造を利用してエージェント型動画分析の視覚計算を共有するPylonを提案しVLM推論の冗長性削減を示すが、対象は動画分析という応用ドメイン固有の実行であり、汎用サービング機構への貢献は間接的なためborderlineとした。",
+    "first_checked_at": "2026-12-10T22:25:47+00:00",
+    "last_checked_at": "2026-12-10T22:25:47+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Pylon: Exploiting Video Codec Structure for Efficient Agentic Video Analytics"
+  },
+  "processed_at": "2026-12-10T22:25:47+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9aef3836000b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

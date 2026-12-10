@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-22b8a58ad0ad432c-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.15336",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.15336",
+    "identity_tokens": [
+      "arXiv:2612.15336"
+    ],
+    "reason": "視覚言語モデルの重み剪定における較正データの出所とモジュール別感度を系統的に研究した論文であり、剪定はモデル圧縮として推論配備に関わるが、新しい圧縮機構ではなく較正設計の実証研究が主体のためborderlineとした。",
+    "first_checked_at": "2026-12-10T22:25:44+00:00",
+    "last_checked_at": "2026-12-10T22:25:44+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity"
+  },
+  "processed_at": "2026-12-10T22:25:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-22b8a58ad0ad",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
