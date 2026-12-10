@@ -1,0 +1,99 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261210-c3C-r02::chunk-0002-of-0002",
+  "reference_main_sha": "1396d152aac01fb6ffb2a31bf909ba2679200542",
+  "record_count": 5,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.23121",
+      "identity_tokens": [
+        "arXiv:2607.23121"
+      ],
+      "title": "SMART: LLM-Augmented Hybrid Retrieval for Dynamic Product Ads",
+      "reason": "SMARTは大規模商品広告検索で、キーワード結果のカバレッジ不足を軽量品質ゲートで検出し約1割のユーザだけをLLM経路へ回すことでLLM推論コストを抑える実運用手法である。推論コスト管理の機構は具体的だが、主題は広告検索の検索分解という応用であり推論システム自体への貢献は限定的なためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2607.23121",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T21:10:00+09:00",
+      "last_checked_at": "2026-12-10T21:10:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2404.14618-hybrid-llm-cost-efficient-and-quality-aware-query-routing.md"
+      ],
+      "worklist_rank": 401
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.26981",
+      "identity_tokens": [
+        "arXiv:2607.26981"
+      ],
+      "title": "OptimismBench: Forecasting Bias and the Alignment Effect in Language Model Judgment",
+      "reason": "OptimismBenchは成功／失敗の反転ペアでLLMの確率判断の方向性バイアスを検出する評価研究であり、能力・判断特性の評価が主題で、推論システムへの貢献ではないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2607.26981",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T21:10:00+09:00",
+      "last_checked_at": "2026-12-10T21:10:00+09:00",
+      "linked_from": [
+        "papers/inference/13-sparse-attention/2026-2602.15763-glm-5-from-vibe-coding-to-agentic-engineering.md"
+      ],
+      "worklist_rank": 402
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.27421",
+      "identity_tokens": [
+        "arXiv:2607.27421"
+      ],
+      "title": "Selecting Open-Weight Language Models for Zero-Shot Intent Classification: A Systematic Evaluation of 41 Models",
+      "reason": "41のオープンウェイトモデルのゼロショット意図分類を配置効率の観点も含めて系統評価した研究だが、内容はタスク精度・較正・頑健性の能力評価であり、推論システムへの技術的貢献ではないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2607.27421",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T21:10:00+09:00",
+      "last_checked_at": "2026-12-10T21:10:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "worklist_rank": 403
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.28895",
+      "identity_tokens": [
+        "arXiv:2607.28895"
+      ],
+      "title": "LLM-Based Generative Retrieval for Snapchat Content Recommendation",
+      "reason": "SnapLGRはSnapchatの短尺動画推薦向けに意味IDと継続事前学習でLLMを生成検索器化した実運用システムであり、推薦という応用が主題で、レイテンシ制約は文脈に留まり推論機構への貢献は示されていないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2607.28895",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T21:10:00+09:00",
+      "last_checked_at": "2026-12-10T21:10:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2307.08691-flashattention-2.md"
+      ],
+      "worklist_rank": 404
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.00969",
+      "identity_tokens": [
+        "arXiv:2608.00969"
+      ],
+      "title": "PROGRESS: Coverage-guided RL to Train Search-augmented LLM Agent",
+      "reason": "PROGRESSは教師のクエリ分解をカバレッジ報酬として検索拡張LLMエージェントを強化学習で訓練する手法であり、学習手法が主題で、推論システムへの貢献ではないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2608.00969",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T21:10:00+09:00",
+      "last_checked_at": "2026-12-10T21:10:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "worklist_rank": 405
+    }
+  ],
+  "parent_run_key": "muse-20261210-c3C-r02",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 25
+}
