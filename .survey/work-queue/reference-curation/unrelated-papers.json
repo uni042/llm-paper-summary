@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-12-10T17:45:05+00:00",
-  "record_count": 32680,
+  "updated_at": "2026-12-10T19:38:21+00:00",
+  "record_count": 32683,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -491537,6 +491537,54 @@
         "papers/inference/14-agentic-inference-serving-runtime/2025-2504.19413-mem0-building-production-ready-ai-agents-with-scalable-long-term-memory.md"
       ],
       "title": "The Price of Safety: Benign-Case Utility and Token Overhead of Memory-Poisoning Defenses in LLM Agents"
+    },
+    "arXiv:2610.31272": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.31272",
+      "identity_tokens": [
+        "arXiv:2610.31272",
+        "id:arXiv:2610.31272",
+        "url:https://arxiv.org/abs/2610.31272"
+      ],
+      "reason": "ユーザがLLMメモリ活用応答を実際に好むかを1,000対比較で調査しメモリ考慮報酬モデルを学習するアライメント研究。",
+      "first_checked_at": "2026-12-10T19:38:17+00:00",
+      "last_checked_at": "2026-12-10T19:38:17+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "title": "Memory-Aware Reward Modeling: Learning Human Preferences for LLM Memory Use"
+    },
+    "arXiv:2310.01602": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2310.01602",
+      "identity_tokens": [
+        "arXiv:2310.01602",
+        "id:arXiv:2310.01602",
+        "url:https://arxiv.org/abs/2310.01602"
+      ],
+      "reason": "コードとテストファイルの対応付けと8K文脈長を用いてPython/Javaテスト生成を事前学習する2.7BコードLM（CAT-LM）研究。",
+      "first_checked_at": "2026-12-10T19:38:17+00:00",
+      "last_checked_at": "2026-12-10T19:38:17+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+      ],
+      "title": "CAT-LM Training Language Models on Aligned Code And Tests"
+    },
+    "arXiv:2509.10312": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.10312",
+      "identity_tokens": [
+        "arXiv:2509.10312",
+        "id:arXiv:2509.10312",
+        "url:https://arxiv.org/abs/2509.10312"
+      ],
+      "reason": "拡散Transformer（DiT/FLUX/HunyuanVideo）で空間クラスタリングにより1ステップあたり代表トークンのみ計算し4.96倍高速化するClusCaであり、画像・動画拡散ドメイン。",
+      "first_checked_at": "2026-12-10T19:38:17+00:00",
+      "last_checked_at": "2026-12-10T19:38:17+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+      ],
+      "title": "Compute Only 16 Tokens in One Timestep: Accelerating Diffusion Transformers with Cluster-Driven Feature Caching"
     }
   }
 }

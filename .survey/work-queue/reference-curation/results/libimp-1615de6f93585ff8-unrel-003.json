@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1615de6f93585ff8-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2509.10312",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2509.10312",
+    "identity_tokens": [
+      "arXiv:2509.10312",
+      "id:arXiv:2509.10312",
+      "url:https://arxiv.org/abs/2509.10312"
+    ],
+    "reason": "拡散Transformer（DiT/FLUX/HunyuanVideo）で空間クラスタリングにより1ステップあたり代表トークンのみ計算し4.96倍高速化するClusCaであり、画像・動画拡散ドメイン。",
+    "first_checked_at": "2026-12-10T19:38:17+00:00",
+    "last_checked_at": "2026-12-10T19:38:17+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+    ],
+    "title": "Compute Only 16 Tokens in One Timestep: Accelerating Diffusion Transformers with Cluster-Driven Feature Caching"
+  },
+  "processed_at": "2026-12-10T19:38:17+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1615de6f9358",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
