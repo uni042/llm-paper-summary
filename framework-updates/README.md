@@ -69,6 +69,12 @@
 
 ## 最新更新
 
+### 2026-12-11 — llama.cpp開発ビルド b13154まで／ExLlamaV3 v1.7.2／Gemini Transcribe 1
+
+- **llama.cpp開発ビルド b13130〜b13154（2026-12-10 UTC）**: DeepSeek-V4.1（deepseek41）のprompt processing最適化とDSpark対応、DSV4 hc_pre / hc_postのBF16対応、qwen4expのPLE conv直接経路、moe-cacheのgraph内lookup / fill、VulkanのRDNA3 + RADV向けMMQ magic bias無効化（gemma-4-26B-A4B Q4_0のpp4096で526→567 tok/s、Radeon 890Mでの条件付き値）等。いずれもpre-releaseで、正式版はv1.1.1のまま。[llama.cpp](inference-engines/llama-cpp/)
+- **ExLlamaV3 v1.7.2（2026-12-10 UTC、正式版）**: looped model（Inkling-2）向けDFlash2対応、autotuneの高速化・高精度化。[ExLlama](inference-engines/exllama/)
+- **モデル新規公開1件**: Gemini Transcribe 1 / Gemini Transcribe Live 1（2026-12-10、Google、Gemini Audio系の音声認識モデル）。詳細はLLMリリース一覧側（llm-releases/gemini.md）。あわせてGemini APIでは gemini-omni-1.1-flash がdeprecatedとなり、2026-12-10からrequestは gemini-omni-1.2-flash へ自動routingされる（1.2 Flashの料金適用）。その他の監視対象フレームワーク（vLLM v0.35.0 / SGLang v1.0.0 / TensorRT-LLM正式版v1.3.0（1.4系はrc6等の公開候補のみ） / TensorRT Edge-LLM / LightLLM / LMDeploy v0.18.0 / MLX・MLX-LM / ROCm / DeepSpeed / Megatron系 / torchtitan / HF Transformers）と、収録済みLLM系列（Qwen / DeepSeek / Gemma / Llama / Mistral / GLM / Kimi / MiniMax / Phi / Nemotron（nvidia） / GPT / Claude / Gemini（上記以外） / Grok / MiniCPM / StepFun / Liquid AI / Meta Muse / Recursive）に重要更新なし。
+
 ### 2026-12-10 — llama.cpp開発ビルド b13129まで
 
 - **llama.cpp開発ビルド b13084〜b13129（2026-12-09 UTC）**: gated delta net向けCUDA fusion（SSM_CONV等の単一kernel化とGDN prologue畳み込み）、Vulkanのtopk_moe register常駐化とPowerVR実験対応、GCN（RADV）向け128x128 tileでprefill最大16%高速化（Vega 20測定の条件付き値）、DeepSeek-V4系HC_POST融合、Inkling 2のrel-bias CUDA融合、serverのcontext checkpoint間引きとApple向けstate blobのmemory修正等。いずれもpre-releaseで、正式版はv1.1.1のまま。[llama.cpp](inference-engines/llama-cpp/)

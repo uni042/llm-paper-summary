@@ -100,6 +100,18 @@ b11888からb11912までの差分を追加。すべてpre-release開発ビルド
 
 一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b11901 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11905 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11909 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11910 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11912
 
+## 2026-12-10 — llama.cpp b13130〜b13154（開発ビルド）
+
+b13129の続き。開発ビルドは b13154（2026-12-10、確認時点〈2026-12-10 22:15 UTC〉で最新）まで進んだ（b13129→b13154の差分は25 commit。この帯でrelease tagが付いたのは b13132・b13137・b13138・b13141・b13144・b13145・b13146・b13150・b13151・b13152・b13154）。いずれもpre-releaseの開発ビルドであり正式版ではない（正式版はv1.1.1のまま）。番号の範囲であって全番号にreleaseがある意味ではない。重要変更だけを拾う。
+
+- **DeepSeek-V4.1（deepseek41）**: prompt processing最適化（b13145、PR #33578。PRに付随するA100での事前測定では2,048-token promptが22.80→73.21 tok/sと報告されるが、条件付きの参考値として扱い一般の倍率としては記録しない）。あわせてDSpark model対応とDSparkのstale KV修正、multi-ubatch SWA masking・rollback marginの修正、`llama_model_n_layer_swa`の追加を含む。DSV4のhc_pre / hc_post演算とCUDA REPEATへBF16対応も追加（b13144）。
+- **qwen4exp**: PLE convを `ggml_conv_2d_dw_direct` 経由の直接経路へ切り替え（b13152、MetalのBF16 conv_2d_dw対応を含む）。
+- **MoE / ggml基盤**: moe-cacheのlookupとfillをgraph内で行うよう変更（b13146）。ggml backendはsplitごとに独立したhost weight copyを使うよう変更（b13141）。ggml-hrxはkernelをruntimeではなくbuild時に .loomb bytecodeへtranspileするよう変更（b13132）。
+- **Vulkan / HIP / SYCL**: VulkanではRDNA3 + RADV driver時にcm1 MMQのmagic biasを無効化（b13137。release記載の測定ではRadeon 890M（RDNA3.5）でgemma-4-26B-A4B Q4_0のpp4096が526→567 tok/s）。HIPではRDNA2向けにQ4_K / Q5_KのMMVQ→MMQ切替点を7 token列へ調整（b13150）。SYCLではSCALEの非連続（non-contiguous）src0に対応（b13151）。
+- **CUDA**: loop_ctrl fusionが `cur` へ直接書けるよう変更（b13138）、width != 32のint warp_reduce_sum修正（b13154）。
+
+一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b13154 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13145 ; https://github.com/ggml-org/llama.cpp/compare/b13129...b13154
+
 ## 2026-12-09 — llama.cpp b13084〜b13129（開発ビルド）
 
 b13083の続き。開発ビルドは b13129（2026-12-09、確認時点〈2026-12-09 22:15 UTC〉で最新）まで進んだ（b13083→b13129の差分は46 commit。この帯でrelease tagが付いたのは b13084・b13085・b13086・b13088・b13089・b13090・b13091・b13093・b13095・b13097・b13098・b13099・b13101・b13104・b13105・b13107・b13111・b13115・b13120・b13121・b13122・b13129）。いずれもpre-releaseの開発ビルドであり正式版ではない（正式版はv1.1.1のまま）。番号の範囲であって全番号にreleaseがある意味ではない。重要変更だけを拾う。

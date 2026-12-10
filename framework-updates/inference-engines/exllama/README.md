@@ -26,6 +26,12 @@ ExLlamaV2には期間内の本質的更新がなく、後継のExLlamaV3を同�
 
 固定的に「このlayerは全部CPU」と決めるのではなく、GPU memory残量や利用状況に合わせて一部expert・cacheをCPUへ移すため、VRAM容量とPCIe / CPU RAM bandwidthのtrade-offを細かく調整できる。
 
+## 2026-12-10 — ExLlamaV3 v1.7.2（正式版）
+
+- **looped model（Inkling-2）向けDFlash2対応**: 投機的デコードのdraft方式DFlash2を、looped modelで使えるようにした。
+- autotuneが高速化・高精度化。その他多数の最適化とbugfixを含むが、release noteに条件付きの速度数値はなく、倍率は記録しない。
+- [公式release](https://github.com/turboderp-org/exllamav3/releases/tag/v1.7.2)
+
 ## 2026-12-07 — ExLlamaV3 v1.7.1（正式版）
 
 - **大きなchunk sizeでのVRAM overheadを大幅削減**（release note原文: Much reduced VRAM overhead for larger chunk sizes）。長contextや大きいchunkでprefillする際のVRAM圧迫を下げる変更だが、削減量の数値は公表されていないため記録しない。

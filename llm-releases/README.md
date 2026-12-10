@@ -28,6 +28,7 @@ modelを比較するときは「flagship」「frontier」のような宣伝上�
 
 | リリース日 | モデル | 系統 | 概要 | 詳細 |
 |---|---|---|---|---|
+| 2026-12-10 | Gemini Transcribe 1 / Transcribe Live 1 | Gemini | Gemini Audio命名系の音声認識モデル2種。batch版は最大8時間・最大8話者の分離・93言語、Live版は電話音声向けstreaming。batch版価格$1.25 / $7.50で前世代比37%低下。 | [Gemini系](gemini.md) |
 | 2026-11-18 | Gemini 4 Neon | Gemini | Gemini 4世代の新モデル。最大1M-token context、入力$3 / 出力$15。複雑なcoding・分析・科学workflow向けで、高速なtask完了を重視。 | [Gemini系](gemini.md) |
 | 2026-11-17 | Microsoft MAIモデル群 | Microsoft MAI | Ignite 2026で7モデルを発表。MAI Code 2 / Code 2 FlashとDecision 1.1が一般提供。数値はMicrosoft報告値。 | [Microsoft MAI系](microsoft-mai.md) |
 | 2026-11-17 | GPT-6.2 Astra / Sol | OpenAI GPT | GPT-6世代の更新。Astraは入力$8 / 出力$40へ20%値下げし、ChatGPT Work / CodexとAPIで提供（通常のChatには追加されない）。最大1,050,000-token context。 | [OpenAI GPT系](openai-gpt.md) |
