@@ -1,0 +1,416 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261211-latest-b01",
+ "origin": "discovery_latest_search",
+ "reference_main_sha": "1acae1754c2dba670509eaba5b3329456f9bfce6",
+ "record_count": 27,
+ "records": [
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.15197",
+   "identity_tokens": [
+    "arXiv:2612.15197"
+   ],
+   "title": "UnifiedKV: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving",
+   "reason": "プリフィル・デコード分離でデコード側HBMに集中していたKVキャッシュを、プリフィルGPUの空きHBMへNVLink経由でプールするUnifiedKVを提案し、疎注意の冷ページを相方GPUへ配置して容量ボトルネックを緩和する設計を示しており、分散サービングのKV管理機構への直接貢献が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.15197",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T07:20:00+09:00",
+   "last_checked_at": "2026-12-11T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.15109",
+   "identity_tokens": [
+    "arXiv:2612.15109"
+   ],
+   "title": "Poppins: Why Move So Many Bytes? Accelerating Serverless LLM Cold Starts with Lossless Compressio",
+   "reason": "サーバレスLLMサービングのコールドスタートを可逆圧縮で高速化するPoppinsを提案し、ページ整列分割プレーン形式と多段ロードパイプラインでチェックポイントを圧縮したまま運びHBM上で再構成してコールドスタート平均1.59倍改善を示しており、サービング基盤機構への直接貢献が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.15109",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T07:20:00+09:00",
+   "last_checked_at": "2026-12-11T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.15049",
+   "identity_tokens": [
+    "arXiv:2612.15049"
+   ],
+   "title": "KFC: A Language and Compiler for Overlapping Compute and I/O on Hybrid HBM-HBF GPUs",
+   "reason": "HBMと高帯域フラッシュを併せ持つGPU向けに演算とI/Oの重なりを記述する言語・コンパイラKFCを提案し、論理I/Oスケジュールとバッファ・フラッシュバンク配置を分離してKV書き込みによる重みスキャンの停滞を避けるスケジューリングを示しており、LLMサービング向けカーネル基盤への直接貢献が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.15049",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T07:20:00+09:00",
+   "last_checked_at": "2026-12-11T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.14893",
+   "identity_tokens": [
+    "arXiv:2612.14893"
+   ],
+   "title": "Two Birds, One Pass: Unified Prefill and Decode Routing for PD-Disaggregated LLM Serving",
+   "reason": "プリフィル・デコード分離サービングで単一のプリフィル専用フォワードパスから意味表現と出力長予測の2信号を導く統合ルーティングPrismを提案し、キャッシュ親和性と負荷を両立するプリフィルルータとメモリ認識デコードルータを示しており、分散サービングのルーティング機構への直接貢献が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.14893",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T07:20:00+09:00",
+   "last_checked_at": "2026-12-11T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.14823",
+   "identity_tokens": [
+    "arXiv:2612.14823"
+   ],
+   "title": "Pylon: Exploiting Video Codec Structure for Efficient Agentic Video Analytics",
+   "reason": "動画コーデックのキーフレームと差分構造を利用してエージェント型動画分析の視覚計算を共有するPylonを提案しVLM推論の冗長性削減を示すが、対象は動画分析という応用ドメイン固有の実行であり、汎用サービング機構への貢献は間接的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.14823",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T07:20:00+09:00",
+   "last_checked_at": "2026-12-11T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.14598",
+   "identity_tokens": [
+    "arXiv:2612.14598"
+   ],
+   "title": "VistaSpec: Preventing Speculative Decoding Degradation in Long-Horizon Multimodal Agents",
+   "reason": "長期間マルチモーダルエージェントで投機的デコードの高速化が劣化する原因を分析し、ターン認識コンテキスト圧縮でドラフトキャッシュを剪定し視覚ゲート付き特徴補正で特徴ずれを直すVistaSpecを提案して劣化の解消を示しており、投機的デコード機構への直接貢献が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.14598",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T07:20:00+09:00",
+   "last_checked_at": "2026-12-11T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.14543",
+   "identity_tokens": [
+    "arXiv:2612.14543"
+   ],
+   "title": "Jumpin' Jack Flash: Enabling Long-context Decoding at Scale with ASU",
+   "reason": "疎注意のKV読み出しをSSD階層で担うAI Storage Unitとそのランタイムを提案し、デバイス内複製と競合認識ルーティングで数百万IOPS級のKVアクセスを維持しデュアルマイクロバッチで取得とデコード計算を重ねてvLLMへ統合しており、KVキャッシュ階層メモリ機構への直接貢献が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.14543",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T07:20:00+09:00",
+   "last_checked_at": "2026-12-11T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.14464",
+   "identity_tokens": [
+    "arXiv:2612.14464"
+   ],
+   "title": "REFILL: Post-Answer Cache Completion with Pixel Pre-Pruning for Efficient Multi-Turn Vision-Language Models",
+   "reason": "マルチターンの視覚言語モデルで初回回答後に再利用可能な視覚KVキャッシュを補完するREFILLを提案し推論高速化を示すが、対象はVLMの視覚トークン剪定という応用固有の処理であり、汎用LLMサービング機構への貢献は間接的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.14464",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T07:20:00+09:00",
+   "last_checked_at": "2026-12-11T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.14422",
+   "identity_tokens": [
+    "arXiv:2612.14422"
+   ],
+   "title": "Rhapsody: Efficient LLM Decoding at Scale via GPU-CSD Orchestration",
+   "reason": "疎注意の演算子をGPUと計算型ストレージデバイスへ振り分けるGPU-CSD協調システムRhapsodyを提案し、Lightning IndexerをGPU、Sparse Flash AttentionをCSDで実行しKV配置とパイプラインを統合して百万トークン文脈でGPU単独比5.8倍のデコードスループットを示しており、分散デコード機構への直接貢献が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.14422",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T07:20:00+09:00",
+   "last_checked_at": "2026-12-11T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.14420",
+   "identity_tokens": [
+    "arXiv:2612.14420"
+   ],
+   "title": "HiDraft: Long Context Speculative Decoding with Hierarchical Drafter KV",
+   "reason": "スライディングウィンドウ型ドラフタへターゲット注意が選んだ遠方コンテキストページを与える階層ドラフタKV機構HiDraftを提案し、未選択ページをホストDRAMに保持して検証中に取得することで長文脈投機的デコードを最大2.6倍高速化しており、投機的デコード機構への直接貢献が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.14420",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T07:20:00+09:00",
+   "last_checked_at": "2026-12-11T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.14415",
+   "identity_tokens": [
+    "arXiv:2612.14415"
+   ],
+   "title": "ProofKV: Compiling Complete Evidence Chains into Reusable KV Memory for Structured-Evidence QA",
+   "reason": "多段質問の証拠チェーンを欠かさず保持するよう証拠索引からKVを構成するProofKVを提案し提供速度の改善も示すが、主眼は構造化証拠QAの回答品質であり、対象ワークロードがQA応用に限定されるためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.14415",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T07:20:00+09:00",
+   "last_checked_at": "2026-12-11T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.14413",
+   "identity_tokens": [
+    "arXiv:2612.14413"
+   ],
+   "title": "TimelyRT: Compiling LLM Serving Engines with Explicit Time",
+   "reason": "論理時刻を明示する言語でLLMサービングエンジン全体をコンパイルするTimelyRTを提案し、スケジューラとモデルランナーの分割を排して単一テーブルホストランタイムと融合カーネルを共生成し、バッファ寿命とストリームイベントを導出しており、サービングエンジン構築機構への直接貢献が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.14413",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T07:20:00+09:00",
+   "last_checked_at": "2026-12-11T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.14411",
+   "identity_tokens": [
+    "arXiv:2612.14411"
+   ],
+   "title": "StateCake: Compiling Versioned Recurrent State for Branched LLM Inference",
+   "reason": "再帰状態を持つモデルで分岐した推論の状態バージョンを木構造で共有するランタイム・コンパイラStateCakeを提案し、疎更新のコピーオンライトと密更新のログ共有チェックポイント、GPUカーネル自動生成で分岐状態メモリを最大152倍削減しており、推論ランタイム機構への直接貢献が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.14411",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T07:20:00+09:00",
+   "last_checked_at": "2026-12-11T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.14381",
+   "identity_tokens": [
+    "arXiv:2612.14381"
+   ],
+   "title": "CARTA: Coordinating Session Admission, Context Compaction, and Cache Eviction for Memory-Constrained LLM Agent Serving",
+   "reason": "メモリ制約下のエージェントセッションサービングで、コンテキスト圧縮計画を先行生成してセッション受理とキャッシュエビクションを協調させるCARTAを提案し、圧縮後のメモリフットプリント予測に基づく並行度調整でスループット崩壊を防ぐ設計を示しており、サービングのメモリ管理機構への直接貢献が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.14381",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T07:20:00+09:00",
+   "last_checked_at": "2026-12-11T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.14376",
+   "identity_tokens": [
+    "arXiv:2612.14376"
+   ],
+   "title": "AuthorityKV: Preventing Authority Reversals in KV-Cache Compression",
+   "reason": "KVキャッシュ圧縮が指示の権限順序を反転させる問題を示し、保護スパン優先の規則を圧縮器へ差し込むAuthorityKVを提案するが、主眼は圧縮下での指示遵守という安全性の維持であり、圧縮率や速度といった推論システム効率への貢献は副次的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.14376",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T07:20:00+09:00",
+   "last_checked_at": "2026-12-11T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.14344",
+   "identity_tokens": [
+    "arXiv:2612.14344"
+   ],
+   "title": "Tandem: Keeping Every Agent Program Fast with Program-Aware KV Reuse",
+   "reason": "エージェントプログラム単位でルーティング・スケジューリング・KV再利用を協調させるサービングシステムTandemを提案し、未キャッシュプロンプト長とサービスクラス重みに基づく順序規則と書き戻しCPU KVプールで最大プログラム完了時間を削減しており、LLMサービング機構への直接貢献が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.14344",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T07:20:00+09:00",
+   "last_checked_at": "2026-12-11T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.14279",
+   "identity_tokens": [
+    "arXiv:2612.14279"
+   ],
+   "title": "AtFree: Evidence Selection Before Prefill for Long-Context LLM Inference",
+   "reason": "プリフィル前に低有用度コンテキストを除く注意不要の入力側セレクタAtFreeを提案し長文脈推論のプリフィルコスト削減を狙うが、機構の本体は学習済みランカによる証拠選択という入力圧縮であり、サービング側の実行機構への貢献は間接的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.14279",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T07:20:00+09:00",
+   "last_checked_at": "2026-12-11T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.14237",
+   "identity_tokens": [
+    "arXiv:2612.14237"
+   ],
+   "title": "Rolling KV Caches for Efficient Streaming Inference of Time-Series Foundation Models",
+   "reason": "時系列基盤モデルのストリーミング推論へリングバッファ型のローリングKVキャッシュを導入し再計算を減らすが、対象は時系列予測モデルの窓スライドに固有の再利用であり、LLMサービング一般のKVキャッシュ機構への波及は限定的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.14237",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T07:20:00+09:00",
+   "last_checked_at": "2026-12-11T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.14213",
+   "identity_tokens": [
+    "arXiv:2612.14213"
+   ],
+   "title": "TESS: Template-Enhanced Speculative Sampling for High-Performance LLM Inference",
+   "reason": "テンプレートの固定部分をドラフトトークンとして使い追加学習・追加メモリなしで投機的サンプリングを行うTESSを提案し、vLLMへ実装してLlama-3.1等で1.1〜4.6倍の高速化を示しており、投機的デコード機構への直接貢献が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.14213",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T07:20:00+09:00",
+   "last_checked_at": "2026-12-11T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.14202",
+   "identity_tokens": [
+    "arXiv:2612.14202"
+   ],
+   "title": "Unifying Mixed-Precision KV Cache Policies for LLM Serving with Allotrope",
+   "reason": "混合精度KVキャッシュ方針を生産エンジン上で統一的に実行するAllotropeを提案し、4つの精度次元の組み合わせとして方針を表す形式抽象・仮想ページテーブルによるスラブ共有・FlashAttention/FlashInfer再利用の注意バックエンドで方針ごとの再実装を不要にしており、KVキャッシュ管理機構への直接貢献が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.14202",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T07:20:00+09:00",
+   "last_checked_at": "2026-12-11T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.14177",
+   "identity_tokens": [
+    "arXiv:2612.14177"
+   ],
+   "title": "Flash-GDN2 (Part 1): Fast and Spectrally Bounded Gated DeltaNet-2 on Blackwell",
+   "reason": "Gated DeltaNet-2向けにスペクトル有界化の射影ソルバとBlackwell向けカーネル群Flash-GDN2を提案しプリフィルやデコードのカーネルも含むが、主眼は学習発散の抑止という学習安定性と学習時スループットにあり、推論専用カーネルとしての貢献は一部に限られるためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.14177",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T07:20:00+09:00",
+   "last_checked_at": "2026-12-11T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.14019",
+   "identity_tokens": [
+    "arXiv:2612.14019"
+   ],
+   "title": "KVBytePack: Diagnosing Byte-Level Prompt-Cache Breaks and Modeling Byte-Exact KV-Cache Compression",
+   "reason": "マルチターンエージェントのプロンプトキャッシュヒット率を落とすバイトレベルの直列化変化を診断するSDK・CLIのKVBytePackを提案するが、対象はAPI利用側のプロンプト構築ツールであり、サービングエンジン内部のKVキャッシュ機構への貢献は間接的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.14019",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T07:20:00+09:00",
+   "last_checked_at": "2026-12-11T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.14014",
+   "identity_tokens": [
+    "arXiv:2612.14014"
+   ],
+   "title": "BitExact LLM: Cross-Hardware Bit-Identical BF16 Inference with Cryptographic Execution Receipts",
+   "reason": "ハードウェアやバッチ構成が変わってもビット同一のBF16推論を保証する実行・検証エンジンBitExact LLMを提案するが、主眼は再現性の契約と暗号的実行レシートによる検証であり、推論の速度・容量といったサービング効率への貢献は副次的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.14014",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T07:20:00+09:00",
+   "last_checked_at": "2026-12-11T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.13943",
+   "identity_tokens": [
+    "arXiv:2612.13943"
+   ],
+   "title": "Understanding the Effectiveness and Limitations of Resource-Aware Routing in LLM Serving",
+   "reason": "LLMサービングのルーティングに対する外部リソース圧力の影響をPressureCacheという実験枠組みで320回の制御実験により特性評価した研究であり、新しいサービング機構の提案ではなくルーティング方針の有効性と限界の計測・分析が主目的のためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.13943",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T07:20:00+09:00",
+   "last_checked_at": "2026-12-11T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.13901",
+   "identity_tokens": [
+    "arXiv:2612.13901"
+   ],
+   "title": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum",
+   "reason": "エッジのドラフトLLMとクラウドのターゲットLLMを組み合わせる適応的投機的デコードELIASを提案し、ユーザクエリパターンと投機的デコード挙動の学習に基づくドラフト配置判断でエッジ・クラウド協調推論を効率化しており、投機的デコードの配置機構への直接貢献が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.13901",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T07:20:00+09:00",
+   "last_checked_at": "2026-12-11T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.13878",
+   "identity_tokens": [
+    "arXiv:2612.13878"
+   ],
+   "title": "Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference",
+   "reason": "資源制約のあるCPU-GPUシステムでMoE推論を行うランタイムMylaを提案し、専門家粒度のGPU常駐と再利用認識プリフィル、デコード時の重み静止配置と解析モデルによる配置判断でllama.cpp比幾何平均1.35倍を示しており、MoE推論ランタイムへの直接貢献が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.13878",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T07:20:00+09:00",
+   "last_checked_at": "2026-12-11T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.13790",
+   "identity_tokens": [
+    "arXiv:2612.13790"
+   ],
+   "title": "BiTonic: Unlocking NVFP4 KV Cache for Long-Context LLM Decoding on FP8 Tensor Cores",
+   "reason": "NVFP4形式のKVキャッシュをHopperのFP8テンソルコアで実行するBiTonicを提案し、固定スケールの数値準備・オンラインページングパッキング・レジスタ直接K再構成で逆量子化コストを抑え、vLLM統合でBF16 KV比1.83〜2.07倍の出力スループットを示しており、KVキャッシュ量子化の実行機構への直接貢献が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.13790",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T07:20:00+09:00",
+   "last_checked_at": "2026-12-11T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  }
+ ]
+}

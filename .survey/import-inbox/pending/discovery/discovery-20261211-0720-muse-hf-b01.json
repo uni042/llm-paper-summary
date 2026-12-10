@@ -1,0 +1,161 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261211-hf-b01",
+ "origin": "discovery_hf_daily",
+ "reference_main_sha": "1acae1754c2dba670509eaba5b3329456f9bfce6",
+ "record_count": 10,
+ "records": [
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.15467",
+   "identity_tokens": [
+    "arXiv:2612.15467"
+   ],
+   "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
+   "reason": "再帰深度を要求ごとに変えられるループ型言語モデル向けに、深度固有のモデル品質改善と異種計算予算リクエストの混在サービングを両立させるモデル・システム協調設計のサービングシステムMixLoopを提案しており、LLMサービング機構への直接貢献が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.15467",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T07:20:00+09:00",
+   "last_checked_at": "2026-12-11T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_hf_daily"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.13265",
+   "identity_tokens": [
+    "arXiv:2612.13265"
+   ],
+   "title": "How Predictable Is Expert Routing in MoE Models?",
+   "reason": "MoEモデルの専門家ルーティングが過去の信号からどの程度予測可能かを16モデルで形式化・計測した研究であり、専門家ロードや投機への示唆はあるものの予測器やサービング機構そのものの提案ではなく分析が主目的のためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.13265",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T07:20:00+09:00",
+   "last_checked_at": "2026-12-11T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_hf_daily"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.13385",
+   "identity_tokens": [
+    "arXiv:2612.13385"
+   ],
+   "title": "Scaling Looped Language Models: Regularization and Efficiency in Depth",
+   "reason": "ループ型言語モデルを700B級MoEへ拡張し正則化と深度効率を検討した研究であり、パラメータ効率の主張はあるが主眼は大規模モデルの学習・微調整側のスケーリングであり、推論サービング機構への直接貢献は薄いためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.13385",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T07:20:00+09:00",
+   "last_checked_at": "2026-12-11T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_hf_daily"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.15336",
+   "identity_tokens": [
+    "arXiv:2612.15336"
+   ],
+   "title": "Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity",
+   "reason": "視覚言語モデルの重み剪定における較正データの出所とモジュール別感度を系統的に研究した論文であり、剪定はモデル圧縮として推論配備に関わるが、新しい圧縮機構ではなく較正設計の実証研究が主体のためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.15336",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T07:20:00+09:00",
+   "last_checked_at": "2026-12-11T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_hf_daily"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.03679",
+   "identity_tokens": [
+    "arXiv:2612.03679"
+   ],
+   "title": "LEAN: Lightweight Evidence Extraction for Advanced Context Compression through Goal-aligned Training",
+   "reason": "RAG向けコンテキスト圧縮で証拠保存・圧縮率・圧縮レイテンシの三者を目標整合強化学習で両立させるLEANを提案するが、機構の本体は検索応用の前処理としての文書圧縮であり、サービングエンジンの実行機構への貢献は間接的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.03679",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T07:20:00+09:00",
+   "last_checked_at": "2026-12-11T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_hf_daily"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.13801",
+   "identity_tokens": [
+    "arXiv:2612.13801"
+   ],
+   "title": "MiniMax Code: Harness Engineering for Agent Efficiency",
+   "reason": "コーディングエージェントのハーネス設計がトークン効率や注意効率に与える影響を論じるMiniMax Codeの報告であり、文脈再読み込みの削減など効率の論点は含むが、対象はエージェント製品のハーネス工学であってLLM推論システム機構ではないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.13801",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T07:20:00+09:00",
+   "last_checked_at": "2026-12-11T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_hf_daily"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.11463",
+   "identity_tokens": [
+    "arXiv:2612.11463"
+   ],
+   "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
+   "reason": "百万トークン級視覚入力を定数履歴メモリで扱う因果視覚エンコーダCausalViTを提案し下流LLMのプリフィル削減要素も含むが、主体は視覚バックボーンの学習済みモデルアーキテクチャであり、推論システム機構への貢献は一部に限られるためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.11463",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T07:20:00+09:00",
+   "last_checked_at": "2026-12-11T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_hf_daily"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.12549",
+   "identity_tokens": [
+    "arXiv:2612.12549"
+   ],
+   "title": "WaDi: Weight Direction-aware Distillation for Few-step Visual Generation",
+   "reason": "拡散モデルの少数ステップ生成への蒸留で重み方向変化の低ランク構造を利用するLoRaDを提案し生成推論の高速化に関わるが、対象は画像・動画生成の蒸留という学習側手法であり、LLM推論システムへの直接貢献は確認できないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.12549",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T07:20:00+09:00",
+   "last_checked_at": "2026-12-11T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_hf_daily"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2611.41556",
+   "identity_tokens": [
+    "arXiv:2611.41556"
+   ],
+   "title": "Spanner: a Weights-Only Lineage Distance for LLMs Across Architectures and Tokenizers",
+   "reason": "重みのみからLLMの系譜距離を測るSpannerを提案する研究であり、モデル系譜の測定・分析が目的で推論の実行効率やサービング機構への貢献は一次要旨で確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2611.41556",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T07:20:00+09:00",
+   "last_checked_at": "2026-12-11T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_hf_daily"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2612.09279",
+   "identity_tokens": [
+    "arXiv:2612.09279"
+   ],
+   "title": "Fisher-Weighted Riemannian Model Merging for Orthogonal Finetuning",
+   "reason": "直交微調整の適応子をリーマン多様体上で統合するモデルマージ手法の研究であり、微調整済みモデルの統合という学習側の話題で推論システムへの具体的適用は確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2612.09279",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T07:20:00+09:00",
+   "last_checked_at": "2026-12-11T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_hf_daily"
+  }
+ ]
+}
