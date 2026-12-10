@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-10T08:11:31+00:00",
-  "record_count": 14795,
+  "updated_at": "2026-12-10T08:13:13+00:00",
+  "record_count": 14799,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -236319,6 +236319,67 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Cache-Efficient Posterior Sampling for Reinforcement Learning with LLM-Derived Priors Across Discrete and Continuous Domains"
+    },
+    "arXiv:2505.13554": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.13554",
+      "identity_tokens": [
+        "arXiv:2505.13554"
+      ],
+      "reason": "NMTとLLMを使い分ける振り分けスケジューリングで翻訳の遅延とLLM使用量を抑える研究だが、機械翻訳という特定用途に閉じた方策であり汎用の推論サービング機構としての貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-10T08:13:11+00:00",
+      "last_checked_at": "2026-12-10T08:13:11+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-439132b7c6e4-lightseq-a-high-performance-inference-library-for-transformers.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Combining the Best of Both Worlds: A Method for Hybrid NMT and LLM Translation"
+    },
+    "arXiv:2602.14050": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.14050",
+      "identity_tokens": [
+        "arXiv:2602.14050"
+      ],
+      "reason": "位置符号化の訓練時ランダムサンプリングで長さ汎化を狙う提案であり、位置表現は推論時の長文脈処理にも関わるが、貢献の中心は訓練側の汎化性能で推論実行機構への直接の寄与は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-10T08:13:12+00:00",
+      "last_checked_at": "2026-12-10T08:13:12+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2501.18795-rope-to-nope-and-back-again-a-new-hybrid-attention-strategy.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Position Encoding with Random Float Sampling Enhances Length Generalization of Transformers"
+    },
+    "arXiv:2606.27705": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.27705",
+      "identity_tokens": [
+        "arXiv:2606.27705"
+      ],
+      "reason": "層別位置埋め込みスケーリングで推論遅延を増やさず長文脈の位置バイアスを緩和する手法だが、対象はモデル挙動の補正でありサービングやデコード機構そのものへの貢献ではないためborderlineとした。",
+      "first_checked_at": "2026-12-10T08:13:12+00:00",
+      "last_checked_at": "2026-12-10T08:13:12+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2307.08691-flashattention-2.md",
+        "papers/inference/99-other-inference-systems/2024-2312.04455-fortify-the-shortest-stave-in-attention-enhancing-context-awareness-of-l.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Mitigating Position Bias in Transformers via Layer-Specific Positional Embedding Scaling"
+    },
+    "DOI:10.3390/electronics13234643": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.3390/electronics13234643",
+      "identity_tokens": [
+        "DOI:10.3390/electronics13234643"
+      ],
+      "reason": "反射タグで検索を管理するRAG枠組みで生成品質の改善が主目的であり、検索の並列評価など効率面の言及はあるものの推論システムへの技術的貢献は副次的なためborderlineとした。",
+      "first_checked_at": "2026-12-10T08:13:12+00:00",
+      "last_checked_at": "2026-12-10T08:13:12+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Adaptive Control of Retrieval-Augmented Generation for Large Language Models Through Reflective Tags"
     }
   }
 }

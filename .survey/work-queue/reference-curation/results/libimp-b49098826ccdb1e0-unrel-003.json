@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b49098826ccdb1e0-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2509.15178",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2509.15178",
+    "identity_tokens": [
+      "arXiv:2509.15178"
+    ],
+    "reason": "一次要旨を確認した結果、本論文は要旨冒頭で「Spatio-temporal video grounding (STVG) aims at localizing the spatio-temporal tube of a video,…」と述べる主題を扱っており、対象は学習・能力評価・分野応用・理論分析のいずれかが中心で、LLM推論システム（サービング・デコード・KVキャッシュ・量子化・カーネル等）への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T08:13:12+00:00",
+    "last_checked_at": "2026-12-10T08:13:12+00:00",
+    "linked_from": [
+      "papers/inference/07-kv-cache-optimization-compression/2023-2309.17453-streamingllm.md"
+    ],
+    "title": "Unleashing the Potential of Multimodal LLMs for Zero-Shot Spatio-Temporal Video Grounding"
+  },
+  "processed_at": "2026-12-10T08:13:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b49098826ccd",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
