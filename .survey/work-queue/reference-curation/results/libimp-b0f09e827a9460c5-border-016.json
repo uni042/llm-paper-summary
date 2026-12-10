@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b0f09e827a9460c5-border-016",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2410.17127",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2410.17127",
+    "identity_tokens": [
+      "arXiv:2410.17127"
+    ],
+    "reason": "プロプライエタリAPIモデルとローカルモデルの連鎖でプライバシーを守るPrivacy-Conscious Delegationを提案し、モデル振り分けというサービング隣接の論点はあるが、主眼はプライバシー保護タスクのベンチマークと方策評価であるためborderlineとした。",
+    "first_checked_at": "2026-12-10T08:11:30+00:00",
+    "last_checked_at": "2026-12-10T08:11:30+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md",
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2406.01394-privacyrestore-privacy-preserving-inference-in-large-language-models-via.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "PAPILLON: PrivAcy Preservation from Internet-based and Local Language MOdel ENsembles"
+  },
+  "processed_at": "2026-12-10T08:11:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b0f09e827a94",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

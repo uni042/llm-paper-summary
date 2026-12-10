@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2cc3608097a21882-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2506.03541",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2506.03541",
+    "identity_tokens": [
+      "arXiv:2506.03541"
+    ],
+    "reason": "大規模教師モデルとの討論と内省で小型モデルへ蒸留するDebate, Reflect, and Distillを提案し効率的言語モデル構築を狙うが、中心は学習時の蒸留プロセスであり推論時機構への貢献は薄いためborderlineとした。",
+    "first_checked_at": "2026-12-10T08:11:27+00:00",
+    "last_checked_at": "2026-12-10T08:11:27+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2406.12018-citrus-chunked-instruction-aware-state-eviction-for-long-sequence-modeli.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Debate, Reflect, and Distill: Multi-Agent Feedback with Tree-Structured Preference Optimization for Efficient Language Model Enhancement"
+  },
+  "processed_at": "2026-12-10T08:11:27+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2cc3608097a2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

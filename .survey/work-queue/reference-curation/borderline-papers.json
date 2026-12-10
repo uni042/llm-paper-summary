@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-10T04:11:55+00:00",
-  "record_count": 14779,
+  "updated_at": "2026-12-10T08:11:31+00:00",
+  "record_count": 14795,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -236077,6 +236077,248 @@
       ],
       "borderline_recheck_count": 0,
       "title": "A Simple Yet Effective Method for Non-Refusing Context Relevant Fine-grained Safety Steering in LLMs"
+    },
+    "arXiv:2405.17337": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2405.17337",
+      "identity_tokens": [
+        "arXiv:2405.17337"
+      ],
+      "reason": "知識グラフ小モデルとLLMを組み合わせ推論精度とコスト削減を両立させるKBQA手法で、モデル選択によるコスト効率化という関連はあるが、対象はKBQA応用の精度・コスト最適化であるためborderlineとした。",
+      "first_checked_at": "2026-12-10T08:11:26+00:00",
+      "last_checked_at": "2026-12-10T08:11:26+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2305.05176-frugalgpt-how-to-use-large-language-models-while-reducing-cost-and-impro.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Cost-efficient Knowledge-based Question Answering with Large Language Models"
+    },
+    "arXiv:2409.17433": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2409.17433",
+      "identity_tokens": [
+        "arXiv:2409.17433"
+      ],
+      "reason": "高速・低速思考を適応的に組み合わせるHDFlowで複雑推論のワークフローを動的に設計する研究で、推論時計算の配分という関連はあるが、主眼は推論問題の解決性能であり実行基盤への貢献ではないためborderlineとした。",
+      "first_checked_at": "2026-12-10T08:11:27+00:00",
+      "last_checked_at": "2026-12-10T08:11:27+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2203.07814-competition-level-code-generation-with-alphacode.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "HDFlow: Enhancing LLM Complex Problem-Solving with Hybrid Thinking and Dynamic Workflows"
+    },
+    "arXiv:2506.03541": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2506.03541",
+      "identity_tokens": [
+        "arXiv:2506.03541"
+      ],
+      "reason": "大規模教師モデルとの討論と内省で小型モデルへ蒸留するDebate, Reflect, and Distillを提案し効率的言語モデル構築を狙うが、中心は学習時の蒸留プロセスであり推論時機構への貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-10T08:11:27+00:00",
+      "last_checked_at": "2026-12-10T08:11:27+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2406.12018-citrus-chunked-instruction-aware-state-eviction-for-long-sequence-modeli.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Debate, Reflect, and Distill: Multi-Agent Feedback with Tree-Structured Preference Optimization for Efficient Language Model Enhancement"
+    },
+    "arXiv:2407.21778": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2407.21778",
+      "identity_tokens": [
+        "arXiv:2407.21778"
+      ],
+      "reason": "大規模ツールライブラリを再帰検索し全ツール説明をプロンプトに載せないTulip Agentで推論コスト削減を主張するが、中心はエージェントのツール選択アーキテクチャであり推論システム機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-10T08:11:27+00:00",
+      "last_checked_at": "2026-12-10T08:11:27+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2305.17126-large-language-models-as-tool-makers.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Tulip Agent - Enabling LLM-Based Agents to Solve Tasks Using Large Tool Libraries"
+    },
+    "arXiv:2509.25835": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.25835",
+      "identity_tokens": [
+        "arXiv:2509.25835"
+      ],
+      "reason": "LLMの木探索推論で分岐必要度を軽量評価しトークン生成・モデル呼び出し・実行時間を75〜85%削減するChain-in-Treeを提案するが、対象は推論探索アルゴリズムでありサービング基盤への貢献は間接的なためborderlineとした。",
+      "first_checked_at": "2026-12-10T08:11:27+00:00",
+      "last_checked_at": "2026-12-10T08:11:27+00:00",
+      "linked_from": [
+        "papers/inference/09-kernel-runtime-compilation/2024-2404.00242-deft-decoding-with-flash-tree-attention-for-efficient-tree-structured-ll.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Chain-in-Tree: Back to Sequential Reasoning in LLM Tree Search"
+    },
+    "DOI:10.1145/3458473.3458823": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3458473.3458823",
+      "identity_tokens": [
+        "DOI:10.1145/3458473.3458823"
+      ],
+      "reason": "低消費電力IoTデバイス上でDNN推論フレームワーク（uTensor、TF-Lite-Micro等）をベンチマークし資源制約下のトレードオフを示す研究で、エッジ推論実行の関連はあるがLLM推論への特化はないためborderlineとした。",
+      "first_checked_at": "2026-12-10T08:11:28+00:00",
+      "last_checked_at": "2026-12-10T08:11:28+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2001.04451-reformer-the-efficient-transformer.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Performance of deep neural networks on low-power IoT devices"
+    },
+    "DOI:10.48550/arxiv.2205.14375": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.48550/arxiv.2205.14375",
+      "identity_tokens": [
+        "DOI:10.48550/arxiv.2205.14375",
+        "arXiv:2205.14375"
+      ],
+      "reason": "離散ウェーブレット変換ブロックでパラメータ・GPUメモリ・計算量を抑える資源効率的ビジョンアーキテクチャWaveMix-Liteを提案するが、対象は画像解析モデルでありLLM推論システムへの貢献ではないためborderlineとした。",
+      "first_checked_at": "2026-12-10T08:11:28+00:00",
+      "last_checked_at": "2026-12-10T08:11:28+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2105.03824-fnet-mixing-tokens-with-fourier-transforms.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "WaveMix-Lite: A Resource-efficient Neural Network for Image Analysis"
+    },
+    "arXiv:2207.09258": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2207.09258",
+      "identity_tokens": [
+        "arXiv:2207.09258"
+      ],
+      "reason": "エナジーハーベスティング環境の電力変動に適応する低消費電力ニューラルネット実行EVEを扱い、エッジ推論の省電力実行と関連するが、対象は汎用NNの環境適応でありLLM推論への適用は示されないためborderlineとした。",
+      "first_checked_at": "2026-12-10T08:11:28+00:00",
+      "last_checked_at": "2026-12-10T08:11:28+00:00",
+      "linked_from": [
+        "papers/inference/08-edge-on-device-llm-systems/2021-2102.06336-dancing-along-battery-enabling-transformer-with-run-time-reconfigurabili.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "EVE: Environmental Adaptive Neural Network Models for Low-power Energy Harvesting System"
+    },
+    "arXiv:2410.17127": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2410.17127",
+      "identity_tokens": [
+        "arXiv:2410.17127"
+      ],
+      "reason": "プロプライエタリAPIモデルとローカルモデルの連鎖でプライバシーを守るPrivacy-Conscious Delegationを提案し、モデル振り分けというサービング隣接の論点はあるが、主眼はプライバシー保護タスクのベンチマークと方策評価であるためborderlineとした。",
+      "first_checked_at": "2026-12-10T08:11:30+00:00",
+      "last_checked_at": "2026-12-10T08:11:30+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md",
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2406.01394-privacyrestore-privacy-preserving-inference-in-large-language-models-via.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "PAPILLON: PrivAcy Preservation from Internet-based and Local Language MOdel ENsembles"
+    },
+    "arXiv:2612.05711": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.05711",
+      "identity_tokens": [
+        "arXiv:2612.05711"
+      ],
+      "reason": "FFNニューロンプルーニング手法28種を同一条件でベンチマークし小型化した密LLMの性能を比較する研究で、プルーニングによる推論効率化と関連するが、新手法ではなく評価研究であるためborderlineとした。",
+      "first_checked_at": "2026-12-10T08:11:30+00:00",
+      "last_checked_at": "2026-12-10T08:11:30+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2508.05239-pruning-large-language-models-by-identifying-and-preserving-functional-n.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Remove, Compensate, Fold or Factorize? Benchmarking FFN Neuron Pruning in LLMs"
+    },
+    "DOI:10.18653/v1/2025.naacl-srw.43": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2025.naacl-srw.43",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2025.naacl-srw.43"
+      ],
+      "reason": "LLMからドメイン特化の小型言語モデルを適応的知識蒸留で作る研究で、デプロイ時の計算コスト削減を狙うが、中心はタスク特化モデルの学習であり推論システム機構への貢献は間接的なためborderlineとした。",
+      "first_checked_at": "2026-12-10T08:11:30+00:00",
+      "last_checked_at": "2026-12-10T08:11:30+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2004.07320-training-with-quantization-noise-for-extreme-model-compression.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Streamlining LLMs: Adaptive Knowledge Distillation for Tailored Language Models"
+    },
+    "arXiv:2405.17147": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2405.17147",
+      "identity_tokens": [
+        "arXiv:2405.17147"
+      ],
+      "reason": "LLMのデプロイメント戦略・トークノミクス・持続可能性を論じ学習と推論のxPU要求量も定量分析するが、提案は分析と議論が中心で新たな推論機構の提示ではないためborderlineとした。",
+      "first_checked_at": "2026-12-10T08:11:30+00:00",
+      "last_checked_at": "2026-12-10T08:11:30+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.14393-llmcarbon-modeling-the-end-to-end-carbon-footprint-of-large-language-mod.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Large Language Models (LLMs): Deployment, Tokenomics and Sustainability"
+    },
+    "arXiv:2410.11371": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2410.11371",
+      "identity_tokens": [
+        "arXiv:2410.11371"
+      ],
+      "reason": "Text-to-SQL向け自己回帰LMの知識蒸留を効率化の観点で分析する研究で、圧縮によるデプロイ容易化という関連はあるが、対象が特定タスクの蒸留手法の検証に限られるためborderlineとした。",
+      "first_checked_at": "2026-12-10T08:11:30+00:00",
+      "last_checked_at": "2026-12-10T08:11:30+00:00",
+      "linked_from": [
+        "papers/inference/05-speculative-decoding-moe/2022-2211.17192-speculative-decoding.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Learning from Imperfect Data: Towards Efficient Knowledge Distillation of Autoregressive Language Models for Text-to-SQL"
+    },
+    "arXiv:2510.21310": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.21310",
+      "identity_tokens": [
+        "arXiv:2510.21310"
+      ],
+      "reason": "意味的冗長性を抑える多様性誘導サンプラで不確実性推定に必要な生成回数を減らす研究で、デコード時サンプリングの効率化という関連はあるが主目的は不確実性定量化の精度であるためborderlineとした。",
+      "first_checked_at": "2026-12-10T08:11:31+00:00",
+      "last_checked_at": "2026-12-10T08:11:31+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2026-2406.03736-your-absorbing-discrete-diffusion-secretly-models-the-conditional-distri.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Efficient semantic uncertainty quantification in language models via diversity-steered sampling"
+    },
+    "arXiv:2402.01047": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2402.01047",
+      "identity_tokens": [
+        "arXiv:2402.01047"
+      ],
+      "reason": "hls4mlでTransformerの注意とsoftmaxをFPGA実装し2μs未満の遅延を測るが、評価対象は素粒子物理学のジェット分類トリガーという特定応用であり、LLM推論基盤への一般化は要旨では弱いためborderlineとした。",
+      "first_checked_at": "2026-12-10T08:11:31+00:00",
+      "last_checked_at": "2026-12-10T08:11:31+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2007.08563-ftrans-energy-efficient-acceleration-of-transformers-using-fpga.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Ultra Fast Transformers on FPGAs for Particle Physics Experiments"
+    },
+    "arXiv:2505.07274": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.07274",
+      "identity_tokens": [
+        "arXiv:2505.07274"
+      ],
+      "reason": "LLM由来の事前分布を使う強化学習の事後サンプリングで適応キャッシュによりLLMクエリを3.8〜4.7倍削減する枠組みだが、ここでのキャッシュはKVキャッシュではなくRL側の呼び出し削減であり推論システムへの貢献は間接的なためborderlineとした。",
+      "first_checked_at": "2026-12-10T08:11:31+00:00",
+      "last_checked_at": "2026-12-10T08:11:31+00:00",
+      "linked_from": [
+        "papers/inference/05-speculative-decoding-moe/2022-2211.17192-speculative-decoding.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Cache-Efficient Posterior Sampling for Reinforcement Learning with LLM-Derived Priors Across Discrete and Continuous Domains"
     }
   }
 }
