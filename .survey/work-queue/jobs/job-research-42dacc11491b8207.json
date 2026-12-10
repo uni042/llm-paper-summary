@@ -35,10 +35,15 @@
   "selection_reason": "要旨を確認した結果、本論文はTransformerの学習後量子化でLayerNormやGELUの誤差源を特定し、Taylor領域の整数のみの指数・対数プリミティブで非線形演算を整数演算化して劣化1.5%未満に抑えるため、推論向け量子化の直接貢献としてacceptとした。",
   "semantic_scholar_id": "acf045a17f9bfa86299b253124f56787831cc9e1",
   "source_url": "https://arxiv.org/abs/2610.09969",
-  "status": "ready",
+  "status": "superseded",
   "title": "TR-PTQ: High-Accuracy Integer-Only Transformer Post Training Quantization via Taylor Region Reformulation",
   "type": "research",
   "venue": "arXiv.org",
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-10T18:02:11+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/99-other-inference-systems/2026-2610.09969-tr-ptq-high-accuracy-integer-only-transformer-post-training-quantization.md",
+  "represented_canonical_id": "arXiv:2610.09969",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

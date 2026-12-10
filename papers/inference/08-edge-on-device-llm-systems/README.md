@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（192本）
+## 自動生成の論文一覧（194本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -36,13 +36,13 @@
   実装：✓ ・ リポジトリ内被引用：5  
   VLMCacheは、UIエージェントや視覚質問応答のように連続フレームを処理する視覚言語モデルで、毎フレームの視覚入力を最初から入力処理するため初回トークン時間が長くなる問題を扱う。提案法は安定した背景ブロックと変化した前景ブロックを意味的に分離し、背景を再利用可能なKVキャッシュ接頭辞として並べ、前景だけを再計算する。
 
+- **2026-01 · [Native LLM and MLLM Inference at Scale on Apple Silicon](2026-2601.19139-native-llm-and-mllm-inference-at-scale-on-apple-silicon.md)**  
+  実装：[✓](https://github.com/waybarrios/vllm-mlx) ・ リポジトリ内被引用：5  
+  Apple SiliconはCPUとGPUが同じ物理メモリを利用する統合メモリ構成を持つため、一般的な独立GPU環境とはモデル重みや中間状態の管理条件が異なる。
+
 - **2026-06 · [Achieving Cloud-Grade SLOs for Local Mixture-of-Experts Inference through CPU-GPU Hybrid Design](2026-2606.10493-achieving-cloud-grade-slos-for-local-mixture-of-experts-inference-through-cpu-gpu-hybrid-design.md)**  
   実装：✓ ・ リポジトリ内被引用：4  
   巨大MoEのCPU計算・DRAM帯域律速に対し、入力処理は必要重みをGPUへ細粒度転送し、生成はCPU専門家計算とGPU注意を重ねて元精度を保つ方式。
-
-- **2026-01 · [Native LLM and MLLM Inference at Scale on Apple Silicon](2026-2601.19139-native-llm-and-mllm-inference-at-scale-on-apple-silicon.md)**  
-  実装：[✓](https://github.com/waybarrios/vllm-mlx) ・ リポジトリ内被引用：4  
-  Apple SiliconはCPUとGPUが同じ物理メモリを利用する統合メモリ構成を持つため、一般的な独立GPU環境とはモデル重みや中間状態の管理条件が異なる。
 
 - **2026-09 · [mzCache: On-Device LLM Memory Management under Multitasking](2026-2609.01338-mzcache-on-device-llm-memory-management-under-multitasking.md)**  
   実装：✓ ・ リポジトリ内被引用：3  
@@ -96,6 +96,10 @@
   実装：✓ ・ リポジトリ内被引用：1  
   近年の端末向けシステムオンチップ（SoC）には、CPU、内蔵画像処理装置（integrated GPU、iGPU）、神経処理装置（NPU）が同居し、同じ主記憶を共有するものがある。原著はAMD Ryzen AIの3機種を用いて、事前充填（プリフィル）で内蔵GPU単独比の平均速度向上率をそれぞれ約2.30倍、1.50倍、1.17倍と報告する。
 
+- **2026-06 · [Multi-Objective Structured Pruning of LLMs for Latency and Model Size Optimization](2026-2607.22583-multi-objective-structured-pruning-of-llms-for-latency-and-model-size-op.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  層単位の除去を性能損失と実測遅延の多目的進化探索で決め、残りの刈り込み予算を並列ベイズ最適化で層ごとに配分する2段階の構造化枝刈りで、同率の既存手法より精度を保ちながらA100とJetson Nanoの両方で最速の遅延を出した研究。
+
 - **2026-06 · [EnerInfer: Energy-Aware On-Device LLM Inference](2026-2606.23001-enerinfer-energy-aware-on-device-llm-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   NPU・DDR周波数をモデル構造予測と熱制御で動的調整し、生成速度のQoEを守りながら端末内LLMの復号エネルギー効率を最大65%改善。
@@ -107,6 +111,10 @@
 - **2026-06 · [E2LLM: Towards Efficient LLM Serving in Heterogeneous Edge/Fog Environments](2026-2606.03770-e2llm-heterogeneous-edge-fog-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   E2LLMは異種端末を入力処理用・生成用の複製群に分け、各群の連続層を端末へ再配置し、層・帯域・負荷の最遅段を抑える分散サービング方式。
+
+- **2026-05 · [VitaLLM: A Versatile and Tiny Accelerator for Mixed-Precision LLM Inference on Edge Devices](2026-2605.00320-vitallm-a-versatile-and-tiny-accelerator-for-mixed-precision-llm-inferen.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  3値×INTとINT8注意を共有Booth演算器とヘッド単位パイプライン、比較器レス疎注意LOPで統合し、0.214 mm²・59 mWで3B BitNetを72.46 tok/sで動かすエッジアクセラレータ。
 
 - **2026-05 · [Quant.npu: Enabling Efficient Mobile NPU Inference for on-device LLMs via Fully Static Quantization](2026-2605.20295-quant-npu-enabling-efficient-mobile-npu-inference-for-on-device-llms-via.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -173,6 +181,10 @@
 - **2026-10 · [Seeing at the Edge: Energy Characterization of Vision-Language Model Inference on Edge Platforms](2026-2610.20136-seeing-at-the-edge-energy-characterization-of-vision-language-model-infe.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   PiとJetsonの4つの実行経路で視覚言語モデルのシステム全体エネルギーを測り、固定費と出力比例分へ分解して、NPUとGPUの有利さが出力長で逆転することを示した計測研究。
+
+- **2026-10 · [metalSPARSE: A 2:4 Semi-Structured Sparse GEMV Kernel for Apple Silicon GPUs](2026-2611.14545-metalsparse-a-2-4-semi-structured-sparse-gemv-kernel-for-apple-silicon-g.md)**  
+  実装：[✓](https://github.com/Tekraj15/metalSPARSE) ・ リポジトリ内被引用：0  
+  疎演算器非搭載のApple Silicon GPU向けに、パック済み2:4重みをレジスタ内展開してSTREAM帯域96%で流すMetal GEMVカーネル群と共同学習NF4低ランク補正レシピを構築し、M2でPyTorch-MPS比3.6倍、M4でMLX比1.52倍（バイト削減上限の98%）のデコード高速化を実証した。
 
 - **2026-10 · [Inference-Time Compute Allocation in LLMs: Dynamic Depth and Token Selection for Efficient Problem Solving](2026-4affd4cfa548-inference-time-compute-allocation-in-llms-dynamic-depth-and-token-select.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -314,9 +326,9 @@
   実装：✓ ・ リポジトリ内被引用：0  
   学習済みMamba-2 1.3Bへグループ単位の三値量子化対応学習と知識蒸留を適用し、わずか1億トークン規模の追加学習で重みを3.61倍圧縮してゼロからの二値学習にほぼ並ぶ精度へ届かせ、学習可能スケールによるゼロ比率崩壊と事後補正の不転移を明らかにした研究。
 
-- **2026-06 · [Multi-Objective Structured Pruning of LLMs for Latency and Model Size Optimization](2026-2607.22583-multi-objective-structured-pruning-of-llms-for-latency-and-model-size-op.md)**  
+- **2026-06 · [Spike-Aware INT8 Execution for Spiking Language Models on Commodity CPUs](2026-2606.03026-spike-aware-int8-execution-for-spiking-language-models-on-commodity-cpus.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
-  層単位の除去を性能損失と実測遅延の多目的進化探索で決め、残りの刈り込み予算を並列ベイズ最適化で層ごとに配分する2段階の構造化枝刈りで、同率の既存手法より精度を保ちながらA100とJetson Nanoの両方で最速の遅延を出した研究。
+  874Mスパイキング言語モデル向けに、二値スパイク射影は列優先INT8の乗算なし整数加算、連続射影は行優先内積へ分離するC++/AVX2ランタイムを実装し、汎用CPU（Ryzen 7 5800X）でFP32比2.37倍・4スレッド47.90 トークン/sを達成しINT4展開劣化やARM実測電力の限界も検証した。
 
 - **2026-06 · [MawForge: Memory-Bounded Expert Materialization for Local Mixture-of-Experts Inference](2026-2607.09686-mawforge-memory-bounded-expert-materialization.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -329,10 +341,6 @@
 - **2026-06 · [Fast Transformer Inference on ARM-Based HMPSoCs](2026-2606.02836-fast-transformer-inference-on-arm-based-hmpsocs.md)**  
   実装：[✓](https://github.com/dondavan/fast-transformer-on-acl) ・ リポジトリ内被引用：0  
   ARM Compute LibraryへNEON/OpenCL製Transformerカーネル群を追加してTVM比平均2.2〜2.3倍高速化し、さらに組込みSoCの共有メモリ上でメモリ律速層をCPU・計算律速層をGPUへコピーレスで割り振る層切替推論により最大15.72%遅延を削減した研究。
-
-- **2026-05 · [VitaLLM: A Versatile and Tiny Accelerator for Mixed-Precision LLM Inference on Edge Devices](2026-2605.00320-vitallm-a-versatile-and-tiny-accelerator-for-mixed-precision-llm-inferen.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  3値×INTとINT8注意を共有Booth演算器とヘッド単位パイプライン、比較器レス疎注意LOPで統合し、0.214 mm²・59 mWで3B BitNetを72.46 tok/sで動かすエッジアクセラレータ。
 
 - **2026-05 · [Keyword Matters: Unveiling the Energy Sensitivity of On-Device LLM Prompting](2026-2607.22568-keyword-matters-unveiling-the-energy-sensitivity-of-on-device-llm-prompt.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -683,7 +691,7 @@
 ### 3年前（2024-01〜2024-12）
 
 - **2024-06 · [PowerInfer-2: Fast Large Language Model Inference on a Smartphone](2024-2406.06282-powerinfer-2-fast-large-language-model-inference-on-a-smartphone.md)**  
-  実装：[✓](https://github.com/Tiiny-AI/PowerInfer) ・ リポジトリ内被引用：90  
+  実装：[✓](https://github.com/Tiiny-AI/PowerInfer) ・ リポジトリ内被引用：91  
   PowerInfer-2は、利用頻度を測った重みだけをスマホの高速メモリへ置き、残りをUFSから読みつつCPU・NPU計算と重ねて、容量不足と読出し待ちを減らす方式。
 
 - **2024-08 · [SwapMoE: Serving Off-the-shelf MoE-based Large Language Models with Tunable Memory Budget](2023-2308.15030-swapmoe-serving-off-the-shelf-moe-based-large-language-models-with-tunable-memor.md)**  

@@ -23,7 +23,7 @@
 - [11-llm-serving-scheduling-disaggregation](../11-llm-serving-scheduling-disaggregation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（277本）
+## 自動生成の論文一覧（278本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/13-sparse-attention/)
 
@@ -433,6 +433,10 @@
 - **2026-11 · [ANOR: Scaling Sparse Attention with a GPU-PNM Computing Hierarchy](2026-2611.30417-anor-scaling-sparse-attention-with-a-gpu-pnm-computing-hierarchy.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   疎注意の選択局所性を使い、注意の大半をGPU側キャッシュのヒットで、ミスだけをCXL-PNMで計算し、更新量の制限と読み取り再利用と負荷適応のキャッシュ配分で、デコードスループットを退避方式の2.3倍へ上げたGPUとPNMの階層型疎注意システム。
+
+- **2026-11 · [Accelerating Long-Context Decoding in Large-Scale Hybrid LLMs Without Retraining](2026-2611.06133-accelerating-long-context-decoding-in-large-scale-hybrid-llms-without-re.md)**  
+  実装：[✓](https://github.com/jespb/CombinedSparseAttention) ・ リポジトリ内被引用：0  
+  4B〜397B規模のハイブリッドLLMに残る全注意層を対象に、先頭256固定・直近窓W・32歩更新Quest予算Qの層別設定をNSGA-IIと代替遅延表で訓練不要探索するvLLMプラグインを提案し、21長期文脈タスクの精度を維持したまま256k文脈デコードをQwen3.5-122Bで2.23倍・Ornith-397Bで2.06倍高速化した。
 
 - **2026-10 · [Stratified Sparse Attention: Reducing the Sparse-to-Dense Gap at Extreme Sparsity](2026-2610.28441-stratified-sparse-attention-reducing-the-sparse-to-dense-gap-at-extreme-.md)**  
   実装：[✓](https://github.com/skylight-org/SSA-Paper-Code) ・ リポジトリ内被引用：0  

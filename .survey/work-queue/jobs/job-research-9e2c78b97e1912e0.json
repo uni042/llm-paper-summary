@@ -35,10 +35,15 @@
   "selection_reason": "高解像度VLMで数千に膨らむ視覚トークンが下流の言語モデル推論コストを押し上げる問題に対し、保持済み部分集合の張る空間への直交残差エネルギーでトークンを貪欲に選ぶ学習不要のGOTSを提案し、5つのVLMバックボーンで性能保持と選択オーバーヘッドを差し引いたTTFT削減を示しており、VLM推論のトークン削減という直接の貢献が確認できる。",
   "semantic_scholar_id": "fb64ca2f849800e5067b6084eab3112853c95004",
   "source_url": "https://arxiv.org/abs/2607.23913",
-  "status": "ready",
+  "status": "superseded",
   "title": "GOTS: Greedy Orthogonal Token Selection for High-Resolution Vision-Language Models",
   "type": "research",
   "venue": "arXiv.org",
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-10T18:02:11+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/99-other-inference-systems/2026-2607.23913-gots-greedy-orthogonal-token-selection-for-high-resolution-vision-langua.md",
+  "represented_canonical_id": "arXiv:2607.23913",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

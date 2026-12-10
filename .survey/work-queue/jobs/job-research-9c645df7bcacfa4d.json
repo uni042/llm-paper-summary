@@ -35,10 +35,15 @@
   "selection_reason": "BitNet b1.58の三値重みと整数活性化を、専用データパスではなくプログラマブルASICであるCGLAの再利用可能な符号付きint4乗算累積命令OP_SMA4へ写像し、int8活性化を2つのint4断片へ分割してシフト加算で再構成する実装とCGLAオフロードでの推論実行を評価しており、LLM推論のメモリ転送と演算への直接のハードウェア貢献が確認できるためacceptとする。",
   "semantic_scholar_id": "5937610d02c52d4932b20fd69caeb1badc4d2325",
   "source_url": "https://arxiv.org/abs/2609.27453",
-  "status": "ready",
+  "status": "superseded",
   "title": "Implementation and Evaluation of BitNet Inference on a CGLA by Signed-Int4 Instructions",
   "type": "research",
   "venue": "arXiv.org",
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-10T18:02:11+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/99-other-inference-systems/2026-2609.27453-implementation-and-evaluation-of-bitnet-inference-on-a-cgla-by-signed-in.md",
+  "represented_canonical_id": "arXiv:2609.27453",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

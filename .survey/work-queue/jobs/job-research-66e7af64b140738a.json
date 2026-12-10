@@ -35,10 +35,15 @@
   "selection_reason": "N-NJTCは、Transformerの初期層の隠れ表現を最終表現へ写すショートカットで早期終了（early exit）推論を安くする手法を、正規化と狭幅化でパラメータ効率化しショートカットパラメータを97%以上削減したもので、GPT-2-XL・Phi3-Mini・Llama2-7Bで早期推論の精度安定性を実証しており、LLM推論コスト削減への直接の技術的貢献が要旨で具体的に確認できるためacceptとした。",
   "semantic_scholar_id": "6c80800e5e2b00766f9b9838f63581e9eaf9929f",
   "source_url": "https://arxiv.org/abs/2409.14091",
-  "status": "ready",
+  "status": "superseded",
   "title": "Normalized Narrow Jump To Conclusions: Normalized Narrow Shortcuts for Parameter Efficient Early Exit Transformer Prediction",
   "type": "research",
   "venue": "Conference on Empirical Methods in Natural Language Processing",
   "workflow_version": 10,
-  "year": 2024
+  "year": 2024,
+  "superseded_at": "2026-12-10T18:02:11+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/04-conditional-computation/2024-2409.14091-normalized-narrow-jump-to-conclusions-normalized-narrow-shortcuts-for-pa.md",
+  "represented_canonical_id": "arXiv:2409.14091",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

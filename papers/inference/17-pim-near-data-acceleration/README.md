@@ -24,7 +24,7 @@
 - [08-edge-on-device-llm-systems](../08-edge-on-device-llm-systems/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（50本）
+## 自動生成の論文一覧（51本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/17-pim-near-data-acceleration/)
 
@@ -230,6 +230,10 @@
 - **2024-04 · [Efficient Sparse Processing-in-Memory Architecture (ESPIM) for Machine Learning Inference](2024-2404.04708-efficient-sparse-processing-in-memory-architecture-espim-for-machine-lea.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   疎な行列ベクトル積をメモリ内処理で実行するための配置・スケジューリング・プリフェッチ・スイッチ簡素化を提案し、密なメモリ内処理比で平均二倍の高速化と大幅な省エネルギーをシミュレーションで示した研究。
+
+- **2024-03 · [Table-Lookup MAC: Scalable Processing of Quantised Neural Networks in FPGA Soft Logic](2024-2403.11414-table-lookup-mac-scalable-processing-of-quantised-neural-networks-in-fpg.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  FPGAのLUT-6真理値表に量子化重みを直接埋め込むハイブリッド・ビットシリアルMAC機構とスペクトラルクラスタリング＋焼きなまし配置配線（TLMAC）を提案し、3ビットImageNet級ResNet-18全基本ブロックを単一XCVU13P FPGAへ実装してLogicShrinkage比6〜12倍のLUT削減と71.8%級精度を両立した。
 
 ### 4年前（2023-01〜2023-12）
 

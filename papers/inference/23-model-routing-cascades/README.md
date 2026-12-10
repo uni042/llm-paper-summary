@@ -33,7 +33,7 @@
 この系統は複数論文からなる明確な近傍クラスタとしてDiscoveryの昇格ゲートを通過した。単一論文だけを理由に細分化せず、上記の分類境界を維持する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（43本）
+## 自動生成の論文一覧（44本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/23-model-routing-cascades/)
 
@@ -79,6 +79,10 @@
 - **2026-09 · [Pretrain Once, Route Anywhere: Towards a Foundation Model for LLM Routing](2026-2609.37362-pretrain-once-route-anywhere-towards-a-foundation-model-for-llm-routing.md)**  
   実装：[✓](https://github.com/LAMDA-Model-Reuse/RouteFM) ・ リポジトリ内被引用：0  
   候補モデルを少数の行動観測から作る匿名の能力プロファイルで表し、異種環境をまたぐエピソード型事前学習で凍結まま適応できる基盤ルータを作り、未見のMMR-Benchで候補あたり8観測で最強比較対象を2.23ポイント上回る。
+
+- **2026-09 · [Calibration-Aware Uncertainty Cascades for Efficient Heterogeneous Model Collaboration](2026-2609.11446-calibration-aware-uncertainty-cascades-for-efficient-heterogeneous-model.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  異種モデルの確信度を独立温度スケーリングで共通正解率尺度へ較正し、相補性符号テスト付き信頼度融合および再帰蓄積（CAUC-RF）で制御するカスケードCAUCを提案し、言語6タスクで強モデル呼出約47%削減・+1.9%相対精度向上、画像で最大57% GFLOPs削減を12〜20秒設定で実現した。
 
 - **2026-07 · [Optimal Model Activation Policies for Inference Networks of Large Language Models](2026-2609.15992-optimal-model-activation-policies-for-inference-networks-of-large-langua.md)**  
   実装：[✓](https://github.com/anonym-conf/inf-nets) ・ リポジトリ内被引用：0  

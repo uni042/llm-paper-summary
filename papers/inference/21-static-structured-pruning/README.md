@@ -28,7 +28,7 @@
 この系統は複数論文からなる明確な近傍クラスタとしてDiscoveryの昇格ゲートを通過した。単一論文だけを理由に細分化せず、上記の分類境界を維持する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（88本）
+## 自動生成の論文一覧（90本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/21-static-structured-pruning/)
 
@@ -62,6 +62,14 @@
   本論文は大規模言語モデル（LLM）の構造化枝刈り（structured 枝刈り）で、削除すべきチャネルの選択をより正確にするため、多領域の較正データと反復的な重要度の再計算を組み合わせる。Qwen2.5-32Bを50%構造化枝刈りした6課題ゼロショット評価では、FLAPの平均36.59点に対して提案法は46.65点となる。
 
 ### 直近12か月・未被引用（2026-01〜2026-12）
+
+- **2026-11 · [AutoCompress: Automated Hardware-Guided Model Compression](2026-2611.08290-autocompress-automated-hardware-guided-model-compression.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  vLLM実測の層別遅延表・完全メモリ式を組み込んだGumbel-Softmax微分可能探索によりグローバル・層別不均一構造を自動圧縮するAutoCompressを提案し、RTX 5070/5080/H100でMinitron++比最大+6.57 pp・探索2〜3.3倍省資源…
+
+- **2026-10 · [LOOP: Recovery-Aligned Iterative Layer Pruning via On-Policy Distillation](2026-2610.25679-loop-recovery-aligned-iterative-layer-pruning-via-on-policy-distillation.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  1層削除と短いオンポリシー蒸留（OPD）を交互に回し、生徒の生成軌道上のBI（推論寄与）とゲート勾配二乗（回復感度）の結合指標で次層を選ぶ反復層プルーニングLOOPを提案し、同一更新予算の一括OPD比でQwen3-4B/8Bの数学推論精度を最大+11.46 pp向上させステップ時間も短縮した。
 
 - **2026-09 · [Output-aware Residual Stream Pruning for Large Language Models](2026-2609.35579-output-aware-residual-stream-pruning-for-large-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -181,6 +189,10 @@
   実装：[✓](https://github.com/ekwek1/COMPACT) ・ リポジトリ内被引用：1  
   COMPACTは、推論用の大規模言語モデルを圧縮するとき、Transformerの層数や隠れ次元を一律に削るのでなく、語彙表に結び付くパラメータとフィードフォワード網（FFN）の中間チャネルを別々に制御する手法である。
 
+- **2025-06 · [Accurate Sublayer Pruning for Large Language Models by Exploiting Latency and Tunability Information](2025-2506.03510-accurate-sublayer-pruning-for-large-language-models-by-exploiting-latenc.md)**  
+  実装：[✓](https://github.com/snudm-starlab/SPRINT) ・ リポジトリ内被引用：1  
+  しかし注意とMLPは遅延への寄与が違い、削除後に残った層を補正することで回復できる誤差も異なる。Llama-2/3系モデルで、同程度の推論高速化を達成する従来方式と比較し、ゼロショット常識推論の正答率を最大23.88パーセントポイント改善したと報告する。
+
 - **2025-05 · [Two-Stage Regularization-Based Structured Pruning for LLMs](2025-2505.18232-two-stage-regularization-based-structured-pruning-for-llms.md)**  
   実装：[✓](https://github.com/fmk345/TRSP) ・ リポジトリ内被引用：1  
   削除前に層重みを貪欲に学習して候補を決め、候補層の入出力差への正則化で知識を残存層へ移してから層を削除する再学習不要の枝刈りで、七十億級モデルの二十五パーセント削除時に困惑度を次点より約二十パーセント下げ平均正解率六十・五七パーセントを保った。
@@ -240,10 +252,6 @@
 - **2025-06 · [GPTailor: Large Language Model Pruning Through Layer Cutting and Stitching](2025-2506.20480-gptailor-large-language-model-pruning-through-layer-cutting-and-stitchin.md)**  
   実装：[✓](https://github.com/Guinan-Su/auto-merge-llm) ・ リポジトリ内被引用：0  
   単一モデルではなく同族の微調整モデルの層を除去・選択・統合する切り貼りを零次最適化で探索する枝刈りで、一百三十億級モデルの約二十五パーセント除去時に能力の九十七・三パーセント、七十億級で九十二・二パーセントを後訓練なしで保った。
-
-- **2025-06 · [Accurate Sublayer Pruning for Large Language Models by Exploiting Latency and Tunability Information](2025-2506.03510-accurate-sublayer-pruning-for-large-language-models-by-exploiting-latenc.md)**  
-  実装：[✓](https://github.com/snudm-starlab/SPRINT) ・ リポジトリ内被引用：0  
-  しかし注意とMLPは遅延への寄与が違い、削除後に残った層を補正することで回復できる誤差も異なる。Llama-2/3系モデルで、同程度の推論高速化を達成する従来方式と比較し、ゼロショット常識推論の正答率を最大23.88パーセントポイント改善したと報告する。
 
 - **2025-05 · [SPAP: Structured Pruning via Alternating Optimization and Penalty Methods](2025-2505.03373-spap-structured-pruning-via-alternating-optimization-and-penalty-methods.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -342,7 +350,7 @@
   枝刈り直後に失われた能力は継続事前学習で回復するが、その際にも学習データを元の比率で使い続けず、領域別の損失回復状況に応じて再配分する。A100 80GB上の単一生成で、13億パラメータの均一形状は毎秒58トークン、非均一形状は51トークン、27億では43対37トークンであった。
 
 - **2023-12 · [Fluctuation-based Adaptive Structured Pruning for Large Language Models](2023-2312.11983-fluctuation-based-adaptive-structured-pruning-for-large-language-models.md)**  
-  実装：[✓](https://github.com/CASIA-IVA-Lab/FLAP) ・ リポジトリ内被引用：72  
+  実装：[✓](https://github.com/CASIA-IVA-Lab/FLAP) ・ リポジトリ内被引用：73  
   FLAP（FLuctuation-based 適応的 Structured Pruning）は、大規模言語モデル（LLM）の重みを再学習せずに構造化枝刈りする手法である。
 
 - **2023-05 · [LoRAPrune: Structured Pruning Meets Low-Rank Parameter-Efficient Fine-Tuning](2023-2305.18403-loraprune-structured-pruning-meets-low-rank-parameter-efficient-fine-tun.md)**  

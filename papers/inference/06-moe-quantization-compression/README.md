@@ -5,7 +5,7 @@ MoEの大部分を占めるexpert重みを**低bit化、pruning、precision切�
 単にモデルを小さくするだけでなく、routing結果を崩さないこと、頻繁に使うexpertへ高い精度を残すこと、実際のGPU kernelで速くなるbit配置を選ぶことも重要な評価軸となる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（48本）
+## 自動生成の論文一覧（49本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/06-moe-quantization-compression/)
 
@@ -111,6 +111,10 @@ MoEの大部分を占めるexpert重みを**低bit化、pruning、precision切�
 - **2026-08 · [Router Sensitivity Under Lightweight Fine-Tuning Identifies Prunable Experts in Mixture-of-Experts Models](2026-2608.07890-router-sensitivity-under-lightweight-fine-tuning-identifies-prunable-exp.md)**  
   実装：[✓](https://github.com/ianKa1/MoE_pruning) ・ リポジトリ内被引用：0  
   混合専門家モデル（Mixture-of-Experts; MoE）は、各トークンで一部の専門家しか動かさないため演算量を抑えられるが、選択される可能性のある専門家の重み全体をメモリに保持する必要がある。専門家を丸ごと削除すればGPUメモリを減らせるものの、使用頻度や重みの大きさだけでは重要な専門家を誤って削除し、推論品質が急落することがある。
+
+- **2026-03 · [Practical FP4 Training for Large-Scale MoE Models on Hopper GPUs](2026-2603.02731-practical-fp4-training-for-large-scale-moe-models-on-hopper-gpus.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  FP4命令非搭載のHopper GPU向けMoE学習で、順伝播の活性値保持と全対全ディスパッチのみをMXFP4化し、BF16を経由しない直接FP4→FP8ビット変換・転置融合カーネルで演算はFP8のまま実行することで、671B学習のピーク活性値メモリを14.8%削減し再計算緩和によりスループットを12.5%向上させた。
 
 ### 2年前（2025-01〜2025-12）
 

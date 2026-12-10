@@ -24,7 +24,7 @@
 - [10-kv-cache-offload-recomputation](../10-kv-cache-offload-recomputation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（140本）
+## 自動生成の論文一覧（141本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/14-agentic-inference-serving-runtime/)
 
@@ -342,6 +342,10 @@
 - **2026-08 · [Ready Cohorts: Bounding GPU Opportunity and Avoiding Host Round Trips in LLM-Agent Control](2026-2608.12123-ready-cohorts-bounding-gpu-opportunity-and-avoiding-host-round-trips-in-.md)**  
   実装：[✓](https://github.com/josefchen/ready-cohorts) ・ リポジトリ内被引用：0  
   LLMエージェントの制御遷移をGPUでまとめる前提として、期限内に集まる仕事量の上限を厳密パッキングで測り、判断をホストへ戻さないデバイス常駐の効果を実測で切り分けた研究。
+
+- **2026-08 · [MobiInfer: Accelerating On-Device GUI Agents with Workload-Aware Inference](2026-2611.08496-mobiinfer-accelerating-on-device-gui-agents-with-workload-aware-inferenc.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  オンデバイスGUIエージェント向けに、寿命別プロンプト正規化KV再利用、オートマトン位相別語彙ヘッド縮退、および操作・座標を保護して構文・推論のみドラフトするスキーマ誘導投機的デコードをMNNへ統合し、Android実機3機種でE2E遅延2.4倍短縮とメモリ約32%削減を成功率劣化1%未満で達成した。
 
 - **2026-08 · [MERA: Model Evolution and Routing with Skill Adaptation for Agentic Systems at Scale](2026-2608.10333-mera-model-evolution-and-routing-with-skill-adaptation-for-agentic-syste.md)**  
   実装：[✓](https://github.com/yh-yao/MERA-Evolve) ・ リポジトリ内被引用：0  

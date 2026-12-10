@@ -35,10 +35,15 @@
   "selection_reason": "VLAモデルの視覚トークン過多による推論遅延に対し、深度を構造的な事前情報として領域ごとにマージ比率を変え、時間方向にもマージを分散させる学習不要の視覚トークン圧縮DepthCacheで、LIBEROで最大1.28倍の推論高速化を成功率低下1%未満で達成し、実機マニピュレータでも検証している。",
   "semantic_scholar_id": "349a9a94f5d47624a65a84e9125fd430f18f6fea",
   "source_url": "https://arxiv.org/abs/2603.10469",
-  "status": "ready",
+  "status": "superseded",
   "title": "DepthCache: Depth-Guided Training-Free Visual Token Merging for Vision-Language-Action Model Inference",
   "type": "research",
   "venue": "IEEE/RJS International Conference on Intelligent RObots and Systems",
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-10T18:02:11+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/99-other-inference-systems/2026-2603.10469-depthcache-depth-guided-training-free-visual-token-merging-for-vision-la.md",
+  "represented_canonical_id": "arXiv:2603.10469",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }
