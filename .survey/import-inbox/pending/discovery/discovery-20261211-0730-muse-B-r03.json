@@ -1,0 +1,622 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261211-0730-B-r03",
+ "reference_main_sha": "e1ab7da3adb8f87fe94fefe0f1c61c5b2ea93cef",
+ "record_count": 36,
+ "records": [
+  {
+   "canonical_id": "arXiv:2508.01174",
+   "identity_tokens": [
+    "arXiv:2508.01174"
+   ],
+   "title": "RSPO: Risk-Seeking Policy Optimization for Pass@k and Max@k Metrics in Large Language Models",
+   "source_url": "https://arxiv.org/abs/2508.01174",
+   "first_checked_at": "2026-12-11T07:30:00+09:00",
+   "last_checked_at": "2026-12-11T07:30:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md"
+   ],
+   "worklist_rank": 269,
+   "classification": "unrelated",
+   "reason": "要旨は「Current large language model post-training optimizes a risk-neutral objective that maximizes expected reward, 」という内容であり、扱う課題・手法は当該分野固有のもので、LLM推論システムの実行機構・配信・メモリ管理への直接的な技術貢献は要旨に確認できないためunrelatedとした。",
+   "body_check": "abstract_screen_only; body_not_read"
+  },
+  {
+   "canonical_id": "arXiv:2509.25001",
+   "identity_tokens": [
+    "arXiv:2509.25001"
+   ],
+   "title": "LVT: Large-Scale Scene Reconstruction via Local View Transformers",
+   "source_url": "https://arxiv.org/abs/2509.25001",
+   "first_checked_at": "2026-12-11T07:30:00+09:00",
+   "last_checked_at": "2026-12-11T07:30:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+   ],
+   "worklist_rank": 271,
+   "classification": "borderline",
+   "reason": "二次計算量の注意を避けるため近傍ビューだけを処理するLocal View Transformerは、局所注意によるスケーラビリティ確保という点で効率的注意機構と関連するが、対象は3Dシーン再構成であり言語モデルの推論への適用は示されていないためborderlineとした。",
+   "body_check": "abstract_screen_only; body_not_read"
+  },
+  {
+   "canonical_id": "arXiv:2510.23558",
+   "identity_tokens": [
+    "arXiv:2510.23558"
+   ],
+   "title": "ISA-Bench: Benchmarking Instruction Sensitivity for Large Audio Language Models",
+   "source_url": "https://arxiv.org/abs/2510.23558",
+   "first_checked_at": "2026-12-11T07:30:00+09:00",
+   "last_checked_at": "2026-12-11T07:30:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2025-2503.20215-qwen2-5-omni-technical-report.md"
+   ],
+   "worklist_rank": 273,
+   "classification": "unrelated",
+   "reason": "要旨は「Large Audio Language Models (LALMs), which couple acoustic perception with large language models (LLMs) to ext」という内容であり、扱う課題・手法は当該分野固有のもので、LLM推論システムの実行機構・配信・メモリ管理への直接的な技術貢献は要旨に確認できないためunrelatedとした。",
+   "body_check": "abstract_screen_only; body_not_read"
+  },
+  {
+   "canonical_id": "arXiv:2511.19265",
+   "identity_tokens": [
+    "arXiv:2511.19265"
+   ],
+   "title": "Unboxing the Black Box: Mechanistic Interpretability for Algorithmic Understanding of Neural Networks",
+   "source_url": "https://arxiv.org/abs/2511.19265",
+   "first_checked_at": "2026-12-11T07:30:00+09:00",
+   "last_checked_at": "2026-12-11T07:30:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2022-2203.14680-transformer-feed-forward-layers-build-predictions-by-promoting-concepts-.md"
+   ],
+   "worklist_rank": 275,
+   "classification": "unrelated",
+   "reason": "要旨は「The black box nature of deep neural networks poses a significant challenge for the deployment of transparent a」という内容であり、扱う課題・手法は当該分野固有のもので、LLM推論システムの実行機構・配信・メモリ管理への直接的な技術貢献は要旨に確認できないためunrelatedとした。",
+   "body_check": "abstract_screen_only; body_not_read"
+  },
+  {
+   "canonical_id": "arXiv:2512.20757",
+   "identity_tokens": [
+    "arXiv:2512.20757"
+   ],
+   "title": "TokSuite: Measuring the Impact of Tokenizer Choice on Language Model Behavior",
+   "source_url": "https://arxiv.org/abs/2512.20757",
+   "first_checked_at": "2026-12-11T07:30:00+09:00",
+   "last_checked_at": "2026-12-11T07:30:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2025-2512.15586-bolmo-byteifying-the-next-generation-of-language-models.md"
+   ],
+   "worklist_rank": 276,
+   "classification": "unrelated",
+   "reason": "要旨は「Tokenizers provide the fundamental basis through which text is represented and processed by language models (L」という内容であり、扱う課題・手法は当該分野固有のもので、LLM推論システムの実行機構・配信・メモリ管理への直接的な技術貢献は要旨に確認できないためunrelatedとした。",
+   "body_check": "abstract_screen_only; body_not_read"
+  },
+  {
+   "canonical_id": "DOI:10.1051/itmconf/20246503003",
+   "identity_tokens": [
+    "DOI:10.1051/itmconf/20246503003"
+   ],
+   "title": "Deep Learning in Automated Short Answer Grading: A Comprehensive Review",
+   "source_url": "https://doi.org/10.1051/itmconf/20246503003",
+   "first_checked_at": "2026-12-11T07:30:00+09:00",
+   "last_checked_at": "2026-12-11T07:30:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2020-2001.04451-reformer-the-efficient-transformer.md"
+   ],
+   "worklist_rank": 278,
+   "classification": "unrelated",
+   "reason": "要旨は「Automated Short Answer Grading (ASAG), more generally referred to as ASAG, is a method that evaluates the writ」という内容であり、扱う課題・手法は当該分野固有のもので、LLM推論システムの実行機構・配信・メモリ管理への直接的な技術貢献は要旨に確認できないためunrelatedとした。",
+   "body_check": "abstract_screen_only; body_not_read"
+  },
+  {
+   "canonical_id": "DOI:10.1109/ACCESS.2025.3563070",
+   "identity_tokens": [
+    "DOI:10.1109/ACCESS.2025.3563070"
+   ],
+   "title": "DiffTST: Diff Transformer for Multivariate Time Series Forecast",
+   "source_url": "https://doi.org/10.1109/ACCESS.2025.3563070",
+   "first_checked_at": "2026-12-11T07:30:00+09:00",
+   "last_checked_at": "2026-12-11T07:30:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2020-2001.04451-reformer-the-efficient-transformer.md"
+   ],
+   "worklist_rank": 280,
+   "classification": "unrelated",
+   "reason": "要旨は「Deep learning models employing the Transformer architecture have demonstrated exceptional performance in the f」という内容であり、扱う課題・手法は当該分野固有のもので、LLM推論システムの実行機構・配信・メモリ管理への直接的な技術貢献は要旨に確認できないためunrelatedとした。",
+   "body_check": "abstract_screen_only; body_not_read"
+  },
+  {
+   "canonical_id": "DOI:10.1109/ISSRE62328.2024.00039",
+   "identity_tokens": [
+    "DOI:10.1109/ISSRE62328.2024.00039"
+   ],
+   "title": "Enhancing Black-box Compiler Option Fuzzing with LLM through Command Feedback",
+   "source_url": "https://doi.org/10.1109/ISSRE62328.2024.00039",
+   "first_checked_at": "2026-12-11T07:30:00+09:00",
+   "last_checked_at": "2026-12-11T07:30:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2023-2305.13048-rwkv-reinventing-rnns-for-the-transformer-era.md"
+   ],
+   "worklist_rank": 281,
+   "classification": "unrelated",
+   "reason": "要旨は「Since the compiler acts as a core component in software building, it is essential to ensure its availability a」という内容であり、扱う課題・手法は当該分野固有のもので、LLM推論システムの実行機構・配信・メモリ管理への直接的な技術貢献は要旨に確認できないためunrelatedとした。",
+   "body_check": "abstract_screen_only; body_not_read"
+  },
+  {
+   "canonical_id": "DOI:10.1109/MCI.2025.3540742",
+   "identity_tokens": [
+    "DOI:10.1109/MCI.2025.3540742"
+   ],
+   "title": "Transformer-Assisted Genetic Programming for Symbolic Regression [Research Frontier]",
+   "source_url": "https://doi.org/10.1109/MCI.2025.3540742",
+   "first_checked_at": "2026-12-11T07:30:00+09:00",
+   "last_checked_at": "2026-12-11T07:30:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2024-2402.05964-a-survey-on-transformer-compression.md"
+   ],
+   "worklist_rank": 282,
+   "classification": "unrelated",
+   "reason": "要旨は「Symbolic Regression (SR) is a powerful technique for uncovering hidden mathematical expressions from observed 」という内容であり、扱う課題・手法は当該分野固有のもので、LLM推論システムの実行機構・配信・メモリ管理への直接的な技術貢献は要旨に確認できないためunrelatedとした。",
+   "body_check": "abstract_screen_only; body_not_read"
+  },
+  {
+   "canonical_id": "DOI:10.1109/TIE.2025.3569940",
+   "identity_tokens": [
+    "DOI:10.1109/TIE.2025.3569940"
+   ],
+   "title": "Improving Robotic Grasp Detection Under Sparse Annotations Via Grasp Transformer With Pixel-Wise Contrastive Learning",
+   "source_url": "https://doi.org/10.1109/TIE.2025.3569940",
+   "first_checked_at": "2026-12-11T07:30:00+09:00",
+   "last_checked_at": "2026-12-11T07:30:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2023-2305.13245-gqa.md"
+   ],
+   "worklist_rank": 283,
+   "classification": "unrelated",
+   "reason": "要旨は「Despite the tremendous success in robotic grasp detection, learning a robust grasping policy with limited anno」という内容であり、扱う課題・手法は当該分野固有のもので、LLM推論システムの実行機構・配信・メモリ管理への直接的な技術貢献は要旨に確認できないためunrelatedとした。",
+   "body_check": "abstract_screen_only; body_not_read"
+  },
+  {
+   "canonical_id": "DOI:10.1109/lcn65610.2025.11146359",
+   "identity_tokens": [
+    "DOI:10.1109/lcn65610.2025.11146359"
+   ],
+   "title": "Intent-Based Kubernetes Configuration via LLMs: Current Trends and Open Challenges",
+   "source_url": "https://doi.org/10.1109/lcn65610.2025.11146359",
+   "first_checked_at": "2026-12-11T07:30:00+09:00",
+   "last_checked_at": "2026-12-11T07:30:00+09:00",
+   "linked_from": [
+    "papers/inference/19-inference-evaluation-benchmarking/2025-2503.16419-stop-overthinking-a-survey-on-efficient-reasoning-for-large-language-mod.md"
+   ],
+   "worklist_rank": 284,
+   "classification": "unrelated",
+   "reason": "要旨は「The advent of Large Language Models (LLMs) is progressively transforming how complex tasks across various doma」という内容であり、扱う課題・手法は当該分野固有のもので、LLM推論システムの実行機構・配信・メモリ管理への直接的な技術貢献は要旨に確認できないためunrelatedとした。",
+   "body_check": "abstract_screen_only; body_not_read"
+  },
+  {
+   "canonical_id": "DOI:10.1145/3639477.3639720",
+   "identity_tokens": [
+    "DOI:10.1145/3639477.3639720"
+   ],
+   "title": "Assessing LLMs for High Stakes Applications",
+   "source_url": "https://doi.org/10.1145/3639477.3639720",
+   "first_checked_at": "2026-12-11T07:30:00+09:00",
+   "last_checked_at": "2026-12-11T07:30:00+09:00",
+   "linked_from": [
+    "papers/training/01-training-offload-memory-systems/2019-1910.02054-zero.md"
+   ],
+   "worklist_rank": 285,
+   "classification": "unrelated",
+   "reason": "要旨は「Large Language Models (LLMs) promise strategic benefit for numerous application domains.」という内容であり、扱う課題・手法は当該分野固有のもので、LLM推論システムの実行機構・配信・メモリ管理への直接的な技術貢献は要旨に確認できないためunrelatedとした。",
+   "body_check": "abstract_screen_only; body_not_read"
+  },
+  {
+   "canonical_id": "DOI:10.24963/ijcai.2024/622",
+   "identity_tokens": [
+    "DOI:10.24963/ijcai.2024/622"
+   ],
+   "title": "SCAT: A Time Series Forecasting with Spectral Central Alternating Transformers",
+   "source_url": "https://doi.org/10.24963/ijcai.2024/622",
+   "first_checked_at": "2026-12-11T07:30:00+09:00",
+   "last_checked_at": "2026-12-11T07:30:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2020-2001.04451-reformer-the-efficient-transformer.md"
+   ],
+   "worklist_rank": 287,
+   "classification": "unrelated",
+   "reason": "要旨は「Time series forecasting has essential applications across various domains.」という内容であり、扱う課題・手法は当該分野固有のもので、LLM推論システムの実行機構・配信・メモリ管理への直接的な技術貢献は要旨に確認できないためunrelatedとした。",
+   "body_check": "abstract_screen_only; body_not_read"
+  },
+  {
+   "canonical_id": "DOI:10.3390/s23115093",
+   "identity_tokens": [
+    "DOI:10.3390/s23115093"
+   ],
+   "title": "Metaformer: A Transformer That Tends to Mine Metaphorical-Level Information",
+   "source_url": "https://doi.org/10.3390/s23115093",
+   "first_checked_at": "2026-12-11T07:30:00+09:00",
+   "last_checked_at": "2026-12-11T07:30:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2020-2001.04451-reformer-the-efficient-transformer.md"
+   ],
+   "worklist_rank": 289,
+   "classification": "unrelated",
+   "reason": "要旨は「Since introducing the Transformer model, it has dramatically influenced various fields of machine learning.」という内容であり、扱う課題・手法は当該分野固有のもので、LLM推論システムの実行機構・配信・メモリ管理への直接的な技術貢献は要旨に確認できないためunrelatedとした。",
+   "body_check": "abstract_screen_only; body_not_read"
+  },
+  {
+   "canonical_id": "DOI:10.48550/arXiv.2410.02615",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2410.02615"
+   ],
+   "title": "LoGra-Med: Long Context Multi-Graph Alignment for Medical Vision-Language Model",
+   "source_url": "https://doi.org/10.48550/arXiv.2410.02615",
+   "first_checked_at": "2026-12-11T07:30:00+09:00",
+   "last_checked_at": "2026-12-11T07:30:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2024-2402.17463-training-free-long-context-scaling-of-large-language-models.md"
+   ],
+   "worklist_rank": 290,
+   "classification": "borderline",
+   "reason": "医療VLMの長文脈多グラフ整列ExGra-Medで、ブラックボックス勾配推定による効率的なエンドツーエンド訓練でLLaMA-7B規模まで拡張可能にする点は大規模モデルの訓練効率と関連するが、主目的は医療マルチモーダル整列であり推論システムへの貢献は薄いためborderlineとした。",
+   "body_check": "abstract_screen_only; body_not_read"
+  },
+  {
+   "canonical_id": "DOI:10.7717/peerj-cs.2293",
+   "identity_tokens": [
+    "DOI:10.7717/peerj-cs.2293"
+   ],
+   "title": "Advanced neural network-based model for predicting court decisions on child custody",
+   "source_url": "https://doi.org/10.7717/peerj-cs.2293",
+   "first_checked_at": "2026-12-11T07:30:00+09:00",
+   "last_checked_at": "2026-12-11T07:30:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2023-2307.07982-a-survey-of-techniques-for-optimizing-transformer-inference.md"
+   ],
+   "worklist_rank": 291,
+   "classification": "unrelated",
+   "reason": "要旨は「Predicting court rulings has gained attention over the past years.」という内容であり、扱う課題・手法は当該分野固有のもので、LLM推論システムの実行機構・配信・メモリ管理への直接的な技術貢献は要旨に確認できないためunrelatedとした。",
+   "body_check": "abstract_screen_only; body_not_read"
+  },
+  {
+   "canonical_id": "arXiv:2109.07859",
+   "identity_tokens": [
+    "arXiv:2109.07859"
+   ],
+   "title": "Solving an elastic inverse problem using Convolutional Neural Networks",
+   "source_url": "https://arxiv.org/abs/2109.07859",
+   "first_checked_at": "2026-12-11T07:30:00+09:00",
+   "last_checked_at": "2026-12-11T07:30:00+09:00",
+   "linked_from": [
+    "papers/inference/12-moe-parallelism-communication/2021-2101.03961-switch-transformers-scaling-to-trillion-parameter-models-with-simple-and.md"
+   ],
+   "worklist_rank": 293,
+   "classification": "unrelated",
+   "reason": "要旨は「We explore the application of a Convolutional Neural Network (CNN) to image the shear modulus field of an almo」という内容であり、扱う課題・手法は当該分野固有のもので、LLM推論システムの実行機構・配信・メモリ管理への直接的な技術貢献は要旨に確認できないためunrelatedとした。",
+   "body_check": "abstract_screen_only; body_not_read"
+  },
+  {
+   "canonical_id": "arXiv:2304.04991",
+   "identity_tokens": [
+    "arXiv:2304.04991"
+   ],
+   "title": "Sim-T: Simplify the Transformer Network by Multiplexing Technique for Speech Recognition",
+   "source_url": "https://arxiv.org/abs/2304.04991",
+   "first_checked_at": "2026-12-11T07:30:00+09:00",
+   "last_checked_at": "2026-12-11T07:30:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2019-1910.06188-q8bert-quantized-8bit-bert.md"
+   ],
+   "worklist_rank": 294,
+   "classification": "borderline",
+   "reason": "重み多重化と注意スコア多重化でTransformerを軽量化するSim-Tは、モデルの圧縮手法自体は推論効率化と関連するが、適用対象は音声認識モデルでありLLMへの転用や推論実測は示されていないためborderlineとした。",
+   "body_check": "abstract_screen_only; body_not_read"
+  },
+  {
+   "canonical_id": "arXiv:2309.11042",
+   "identity_tokens": [
+    "arXiv:2309.11042"
+   ],
+   "title": "Making Small Language Models Better Multi-task Learners with Mixture-of-Task-Adapters",
+   "source_url": "https://arxiv.org/abs/2309.11042",
+   "first_checked_at": "2026-12-11T07:30:00+09:00",
+   "last_checked_at": "2026-12-11T07:30:00+09:00",
+   "linked_from": [
+    "papers/inference/12-moe-parallelism-communication/2021-2101.03961-switch-transformers-scaling-to-trillion-parameter-models-with-simple-and.md"
+   ],
+   "worklist_rank": 295,
+   "classification": "borderline",
+   "reason": "小規模言語モデルにタスク別アダプタの混合Mixture-of-Task-Adaptersを組み込むALTERは、1B未満モデルで複数NLPタスクを同時処理する構成として条件付き計算と関連するが、主眼は多タスク学習の精度であり推論サービングの機構ではないためborderlineとした。",
+   "body_check": "abstract_screen_only; body_not_read"
+  },
+  {
+   "canonical_id": "arXiv:2405.13810",
+   "identity_tokens": [
+    "arXiv:2405.13810"
+   ],
+   "title": "Leveraging 2D Information for Long-term Time Series Forecasting with Vanilla Transformers",
+   "source_url": "https://arxiv.org/abs/2405.13810",
+   "first_checked_at": "2026-12-11T07:30:00+09:00",
+   "last_checked_at": "2026-12-11T07:30:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+   ],
+   "worklist_rank": 298,
+   "classification": "unrelated",
+   "reason": "要旨は「Time series prediction is crucial for understanding and forecasting complex dynamics in various domains, rangi」という内容であり、扱う課題・手法は当該分野固有のもので、LLM推論システムの実行機構・配信・メモリ管理への直接的な技術貢献は要旨に確認できないためunrelatedとした。",
+   "body_check": "abstract_screen_only; body_not_read"
+  },
+  {
+   "canonical_id": "arXiv:2406.19853",
+   "identity_tokens": [
+    "arXiv:2406.19853"
+   ],
+   "title": "YuLan: An Open-source Large Language Model",
+   "source_url": "https://arxiv.org/abs/2406.19853",
+   "first_checked_at": "2026-12-11T07:30:00+09:00",
+   "last_checked_at": "2026-12-11T07:30:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md"
+   ],
+   "worklist_rank": 299,
+   "classification": "unrelated",
+   "reason": "要旨は「Large language models (LLMs) have become the foundation of many applications, leveraging their extensive capab」という内容であり、扱う課題・手法は当該分野固有のもので、LLM推論システムの実行機構・配信・メモリ管理への直接的な技術貢献は要旨に確認できないためunrelatedとした。",
+   "body_check": "abstract_screen_only; body_not_read"
+  },
+  {
+   "canonical_id": "arXiv:2409.01909",
+   "identity_tokens": [
+    "arXiv:2409.01909"
+   ],
+   "title": "LUK: Empowering Log Understanding With Expert Knowledge From Large Language Models",
+   "source_url": "https://arxiv.org/abs/2409.01909",
+   "first_checked_at": "2026-12-11T07:30:00+09:00",
+   "last_checked_at": "2026-12-11T07:30:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2023-1685e89adb79-tabi-an-efficient-multi-level-inference-system-for-large-language-models.md"
+   ],
+   "worklist_rank": 300,
+   "classification": "borderline",
+   "reason": "ログ理解で高コストで非効率なLLM推論を避け、小型事前学習モデルへ専門知識を移すLUKの発想は推論コスト削減の動機を共有するが、対象はログ解析という特定応用であり、提案は知識移転による精度改善が中心であるためborderlineとした。",
+   "body_check": "abstract_screen_only; body_not_read"
+  },
+  {
+   "canonical_id": "arXiv:2410.18957",
+   "identity_tokens": [
+    "arXiv:2410.18957"
+   ],
+   "title": "Bridge-Coder: Unlocking LLMs' Potential to Overcome Language Gaps in Low-Resource Code",
+   "source_url": "https://arxiv.org/abs/2410.18957",
+   "first_checked_at": "2026-12-11T07:30:00+09:00",
+   "last_checked_at": "2026-12-11T07:30:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+   ],
+   "worklist_rank": 301,
+   "classification": "unrelated",
+   "reason": "要旨は「Large Language Models (LLMs) demonstrate strong proficiency in generating code for high-resource programming l」という内容であり、扱う課題・手法は当該分野固有のもので、LLM推論システムの実行機構・配信・メモリ管理への直接的な技術貢献は要旨に確認できないためunrelatedとした。",
+   "body_check": "abstract_screen_only; body_not_read"
+  },
+  {
+   "canonical_id": "arXiv:2412.15947",
+   "identity_tokens": [
+    "arXiv:2412.15947"
+   ],
+   "title": "Mamba-based deep learning approach for sleep staging on a wireless multimodal wearable system without electroencephalography",
+   "source_url": "https://arxiv.org/abs/2412.15947",
+   "first_checked_at": "2026-12-11T07:30:00+09:00",
+   "last_checked_at": "2026-12-11T07:30:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2023-2312.00752-mamba-selective-state-space-linear-time-inference.md"
+   ],
+   "worklist_rank": 302,
+   "classification": "unrelated",
+   "reason": "要旨は「Study Objectives: We investigate a Mamba-based deep learning approach for sleep staging on signals from ANNE O」という内容であり、扱う課題・手法は当該分野固有のもので、LLM推論システムの実行機構・配信・メモリ管理への直接的な技術貢献は要旨に確認できないためunrelatedとした。",
+   "body_check": "abstract_screen_only; body_not_read"
+  },
+  {
+   "canonical_id": "arXiv:2501.05000",
+   "identity_tokens": [
+    "arXiv:2501.05000"
+   ],
+   "title": "Load Forecasting for Households and Energy Communities: Are Deep Learning Models Worth the Effort?",
+   "source_url": "https://arxiv.org/abs/2501.05000",
+   "first_checked_at": "2026-12-11T07:30:00+09:00",
+   "last_checked_at": "2026-12-11T07:30:00+09:00",
+   "linked_from": [
+    "papers/inference/09-kernel-runtime-compilation/2024-d5ec11366816-pytorch-2-faster-machine-learning-through-dynamic-python-bytecode-transf.md"
+   ],
+   "worklist_rank": 303,
+   "classification": "unrelated",
+   "reason": "要旨は「Energy communities (ECs) play a key role in enabling local demand shifting and enhancing self-sufficiency, as 」という内容であり、扱う課題・手法は当該分野固有のもので、LLM推論システムの実行機構・配信・メモリ管理への直接的な技術貢献は要旨に確認できないためunrelatedとした。",
+   "body_check": "abstract_screen_only; body_not_read"
+  },
+  {
+   "canonical_id": "arXiv:2503.07493",
+   "identity_tokens": [
+    "arXiv:2503.07493"
+   ],
+   "title": "V2Flow: Unifying Visual Tokenization and Large Language Model Vocabularies for Autoregressive Image Generation",
+   "source_url": "https://arxiv.org/abs/2503.07493",
+   "first_checked_at": "2026-12-11T07:30:00+09:00",
+   "last_checked_at": "2026-12-11T07:30:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2023-2312.06742-honeybee-locality-enhanced-projector-for-multimodal-llm.md"
+   ],
+   "worklist_rank": 305,
+   "classification": "unrelated",
+   "reason": "要旨は「We propose V2Flow, a novel tokenizer that produces discrete visual tokens capable of high-fidelity reconstruct」という内容であり、扱う課題・手法は当該分野固有のもので、LLM推論システムの実行機構・配信・メモリ管理への直接的な技術貢献は要旨に確認できないためunrelatedとした。",
+   "body_check": "abstract_screen_only; body_not_read"
+  },
+  {
+   "canonical_id": "arXiv:2505.14222",
+   "identity_tokens": [
+    "arXiv:2505.14222"
+   ],
+   "title": "MATHDance: Mamba-Transformer Architecture with Uniform Tokenization for High-Quality 3D Dance Generation",
+   "source_url": "https://arxiv.org/abs/2505.14222",
+   "first_checked_at": "2026-12-11T07:30:00+09:00",
+   "last_checked_at": "2026-12-11T07:30:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2023-2312.00752-mamba-selective-state-space-linear-time-inference.md"
+   ],
+   "worklist_rank": 307,
+   "classification": "unrelated",
+   "reason": "要旨は「Music-to-dance generation represents a challenging yet pivotal task at the intersection of choreography, virtu」という内容であり、扱う課題・手法は当該分野固有のもので、LLM推論システムの実行機構・配信・メモリ管理への直接的な技術貢献は要旨に確認できないためunrelatedとした。",
+   "body_check": "abstract_screen_only; body_not_read"
+  },
+  {
+   "canonical_id": "arXiv:2505.24840",
+   "identity_tokens": [
+    "arXiv:2505.24840"
+   ],
+   "title": "The LLM Bottleneck: Why Open-Source Vision LLMs Struggle with Hierarchical Visual Recognition",
+   "source_url": "https://arxiv.org/abs/2505.24840",
+   "first_checked_at": "2026-12-11T07:30:00+09:00",
+   "last_checked_at": "2026-12-11T07:30:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2025-2509.17765-qwen3-omni-technical-report.md"
+   ],
+   "worklist_rank": 308,
+   "classification": "unrelated",
+   "reason": "要旨は「This paper reveals that many open-source large language models (LLMs) lack hierarchical knowledge about our vi」という内容であり、扱う課題・手法は当該分野固有のもので、LLM推論システムの実行機構・配信・メモリ管理への直接的な技術貢献は要旨に確認できないためunrelatedとした。",
+   "body_check": "abstract_screen_only; body_not_read"
+  },
+  {
+   "canonical_id": "arXiv:2509.18569",
+   "identity_tokens": [
+    "arXiv:2509.18569"
+   ],
+   "title": "Explore the Reinforcement Learning for the LLM based ASR and TTS system",
+   "source_url": "https://arxiv.org/abs/2509.18569",
+   "first_checked_at": "2026-12-11T07:30:00+09:00",
+   "last_checked_at": "2026-12-11T07:30:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md"
+   ],
+   "worklist_rank": 312,
+   "classification": "unrelated",
+   "reason": "要旨は「In recent years, large language models (LLMs) have played an important role in automatic speech recognition (A」という内容であり、扱う課題・手法は当該分野固有のもので、LLM推論システムの実行機構・配信・メモリ管理への直接的な技術貢献は要旨に確認できないためunrelatedとした。",
+   "body_check": "abstract_screen_only; body_not_read"
+  },
+  {
+   "canonical_id": "arXiv:2509.23782",
+   "identity_tokens": [
+    "arXiv:2509.23782"
+   ],
+   "title": "Bridging the Knowledge-Prediction Gap in LLMs on Multiple-Choice Questions",
+   "source_url": "https://arxiv.org/abs/2509.23782",
+   "first_checked_at": "2026-12-11T07:30:00+09:00",
+   "last_checked_at": "2026-12-11T07:30:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2025-2504.09858-reasoning-models-can-be-effective-without-thinking.md"
+   ],
+   "worklist_rank": 313,
+   "classification": "borderline",
+   "reason": "複数選択問題でLLM内部知識と出力がずれる問題に対し、残差ストリーム内の知識部分空間と予測部分空間を揃える軽量な推論時介入KAPPAを提案する点は推論時制御として関連するが、目的は回答忠実度の改善であり推論資源の効率化ではないためborderlineとした。",
+   "body_check": "abstract_screen_only; body_not_read"
+  },
+  {
+   "canonical_id": "arXiv:2510.04695",
+   "identity_tokens": [
+    "arXiv:2510.04695"
+   ],
+   "title": "Beyond Outcome Reward: Decoupling Search and Answering Improves LLM Agents",
+   "source_url": "https://arxiv.org/abs/2510.04695",
+   "first_checked_at": "2026-12-11T07:30:00+09:00",
+   "last_checked_at": "2026-12-11T07:30:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+   ],
+   "worklist_rank": 314,
+   "classification": "unrelated",
+   "reason": "要旨は「Enabling large language models (LLMs) to utilize search tools offers a promising path to overcoming fundamenta」という内容であり、扱う課題・手法は当該分野固有のもので、LLM推論システムの実行機構・配信・メモリ管理への直接的な技術貢献は要旨に確認できないためunrelatedとした。",
+   "body_check": "abstract_screen_only; body_not_read"
+  },
+  {
+   "canonical_id": "arXiv:2510.17715",
+   "identity_tokens": [
+    "arXiv:2510.17715"
+   ],
+   "title": "QueST: Incentivizing LLMs to Generate Difficult Problems",
+   "source_url": "https://arxiv.org/abs/2510.17715",
+   "first_checked_at": "2026-12-11T07:30:00+09:00",
+   "last_checked_at": "2026-12-11T07:30:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2022-2203.07814-competition-level-code-generation-with-alphacode.md"
+   ],
+   "worklist_rank": 315,
+   "classification": "unrelated",
+   "reason": "要旨は「Large Language Models have achieved strong performance on reasoning tasks, solving competition-level coding an」という内容であり、扱う課題・手法は当該分野固有のもので、LLM推論システムの実行機構・配信・メモリ管理への直接的な技術貢献は要旨に確認できないためunrelatedとした。",
+   "body_check": "abstract_screen_only; body_not_read"
+  },
+  {
+   "canonical_id": "arXiv:2512.16917",
+   "identity_tokens": [
+    "arXiv:2512.16917"
+   ],
+   "title": "Generative Adversarial Reasoner: Enhancing LLM Reasoning with Adversarial Reinforcement Learning",
+   "source_url": "https://arxiv.org/abs/2512.16917",
+   "first_checked_at": "2026-12-11T07:30:00+09:00",
+   "last_checked_at": "2026-12-11T07:30:00+09:00",
+   "linked_from": [
+    "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+   ],
+   "worklist_rank": 316,
+   "classification": "unrelated",
+   "reason": "要旨は「Large language models (LLMs) with explicit reasoning capabilities excel at mathematical reasoning yet still co」という内容であり、扱う課題・手法は当該分野固有のもので、LLM推論システムの実行機構・配信・メモリ管理への直接的な技術貢献は要旨に確認できないためunrelatedとした。",
+   "body_check": "abstract_screen_only; body_not_read"
+  },
+  {
+   "canonical_id": "DOI:10.1007/s40747-022-00708-7",
+   "identity_tokens": [
+    "DOI:10.1007/s40747-022-00708-7"
+   ],
+   "title": "Source code auto-completion using various deep learning models under limited computing resources",
+   "source_url": "https://doi.org/10.1007/s40747-022-00708-7",
+   "first_checked_at": "2026-12-11T07:30:00+09:00",
+   "last_checked_at": "2026-12-11T07:30:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2020-2005.08025-intellicode-compose-code-generation-using-transformer.md"
+   ],
+   "worklist_rank": 317,
+   "classification": "unrelated",
+   "reason": "要旨は「Deep learning models have become state of the art in many language modelling tasks.」という内容であり、扱う課題・手法は当該分野固有のもので、LLM推論システムの実行機構・配信・メモリ管理への直接的な技術貢献は要旨に確認できないためunrelatedとした。",
+   "body_check": "abstract_screen_only; body_not_read"
+  },
+  {
+   "canonical_id": "DOI:10.1109/ASIANCON62057.2024.10838047",
+   "identity_tokens": [
+    "DOI:10.1109/ASIANCON62057.2024.10838047"
+   ],
+   "title": "A Review on Transformer Models: Applications, Taxonomies, Open Issues and Challenges",
+   "source_url": "https://doi.org/10.1109/ASIANCON62057.2024.10838047",
+   "first_checked_at": "2026-12-11T07:30:00+09:00",
+   "last_checked_at": "2026-12-11T07:30:00+09:00",
+   "linked_from": [
+    "papers/inference/13-sparse-attention/2020-2007.14062-big-bird-transformers-for-longer-sequences.md"
+   ],
+   "worklist_rank": 320,
+   "classification": "unrelated",
+   "reason": "要旨は「With each passing generation, the human language is getting rich vocabulary usually effected by regional, doma」という内容であり、扱う課題・手法は当該分野固有のもので、LLM推論システムの実行機構・配信・メモリ管理への直接的な技術貢献は要旨に確認できないためunrelatedとした。",
+   "body_check": "abstract_screen_only; body_not_read"
+  },
+  {
+   "canonical_id": "DOI:10.1109/CAIT56099.2022.10072078",
+   "identity_tokens": [
+    "DOI:10.1109/CAIT56099.2022.10072078"
+   ],
+   "title": "Transformer Based on Deconstruction and Dot Product for Time Series Forecasting of Air Quality",
+   "source_url": "https://doi.org/10.1109/CAIT56099.2022.10072078",
+   "first_checked_at": "2026-12-11T07:30:00+09:00",
+   "last_checked_at": "2026-12-11T07:30:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2020-2001.04451-reformer-the-efficient-transformer.md"
+   ],
+   "worklist_rank": 321,
+   "classification": "unrelated",
+   "reason": "要旨は「Air quality prediction has been considered a key factor in air pollution warning and control management.」という内容であり、扱う課題・手法は当該分野固有のもので、LLM推論システムの実行機構・配信・メモリ管理への直接的な技術貢献は要旨に確認できないためunrelatedとした。",
+   "body_check": "abstract_screen_only; body_not_read"
+  }
+ ]
+}
