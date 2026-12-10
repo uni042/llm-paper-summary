@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e60f3b30a7081fbb-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2501.13318",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2501.13318",
+    "identity_tokens": [
+      "arXiv:2501.13318"
+    ],
+    "reason": "無線ネットワーク越しにLLMを階層的に分割学習するSplitLLMはモデルの分割配置を扱うが、対象は微調整のための分割学習であり、推論サービングの分割実行とは目的が異なるためborderlineとした。",
+    "first_checked_at": "2026-12-10T04:11:54+00:00",
+    "last_checked_at": "2026-12-10T04:11:54+00:00",
+    "linked_from": [
+      "papers/inference/09-kernel-runtime-compilation/2024-2311.03285-s-lora-serving-thousands-of-concurrent-lora-adapters.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "SplitLLM: Hierarchical Split Learning for Large Language Model over Wireless Network"
+  },
+  "processed_at": "2026-12-10T04:11:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e60f3b30a708",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

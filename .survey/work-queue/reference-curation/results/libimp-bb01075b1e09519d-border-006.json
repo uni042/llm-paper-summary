@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bb01075b1e09519d-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2510.03595",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2510.03595",
+    "identity_tokens": [
+      "arXiv:2510.03595"
+    ],
+    "reason": "課題解決と出力整形を分離し整形側に確率的先読みを持たせるデコード枠組みDeco-Gはデコード機構を扱うが、目的は書式遵守と推論性能の両立であり推論効率への貢献は要旨で示されていないためborderlineとした。",
+    "first_checked_at": "2026-12-10T04:11:53+00:00",
+    "last_checked_at": "2026-12-10T04:11:53+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2403.06988-guiding-llms-the-right-way-fast-non-invasive-constrained-generation.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Decoupling Task-Solving and Output Formatting in LLM Generation"
+  },
+  "processed_at": "2026-12-10T04:11:53+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bb01075b1e09",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

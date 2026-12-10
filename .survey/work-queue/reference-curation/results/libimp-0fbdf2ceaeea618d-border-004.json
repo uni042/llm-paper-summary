@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0fbdf2ceaeea618d-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/tpami.2023.3323496",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/tpami.2023.3323496",
+    "identity_tokens": [
+      "DOI:10.1109/tpami.2023.3323496"
+    ],
+    "reason": "ハイブリッドユニットを積み重ねてコンパクトなNNを直接構成するBUnit-Netはモデル圧縮と関わるが、対象は汎用ニューラルネットでありLLM推論への特化した評価は要旨にないためborderlineとした。",
+    "first_checked_at": "2026-12-10T04:11:48+00:00",
+    "last_checked_at": "2026-12-10T04:11:48+00:00",
+    "linked_from": [
+      "papers/training/02-distributed-heterogeneous-moe-training/2020-2006.16668-gshard.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Compact Neural Network via Stacking Hybrid Units"
+  },
+  "processed_at": "2026-12-10T04:11:49+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0fbdf2ceaeea",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

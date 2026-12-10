@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0fbdf2ceaeea618d-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2508.01638",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2508.01638",
+    "identity_tokens": [
+      "arXiv:2508.01638"
+    ],
+    "reason": "クラウドLLMとの対話を軽量なローカルモデルで意味変換しプライバシーを守るSemantic Encryptionはプライバシー保護推論の周辺技術だが、変換フレームワークが中心で推論実行機構への貢献は薄いためborderlineとした。",
+    "first_checked_at": "2026-12-10T04:11:49+00:00",
+    "last_checked_at": "2026-12-10T04:11:49+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2406.01394-privacyrestore-privacy-preserving-inference-in-large-language-models-via.md",
+      "papers/inference/99-other-inference-systems/2024-2406.15471-improving-large-models-with-small-models-lower-costs-and-better-performa.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Semantic Encryption: Secure and Effective Interaction with Cloud-based Large Language Models via Semantic Transformation"
+  },
+  "processed_at": "2026-12-10T04:11:49+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0fbdf2ceaeea",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

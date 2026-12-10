@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bb01075b1e09519d-border-018",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2506.21590",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2506.21590",
+    "identity_tokens": [
+      "arXiv:2506.21590"
+    ],
+    "reason": "複数候補応答の内部活性の一貫性で回答を集約する表現一貫性はテスト時スケーリングの推論時手法だが、主題は回答集約の精度であり推論システムの実行効率への貢献は間接的なためborderlineとした。",
+    "first_checked_at": "2026-12-10T04:11:53+00:00",
+    "last_checked_at": "2026-12-10T04:11:53+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2025-2502.21074-codi-compressing-chain-of-thought-into-continuous-space-via-self-distill.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Representation Consistency for Accurate and Coherent LLM Answer Aggregation"
+  },
+  "processed_at": "2026-12-10T04:11:53+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bb01075b1e09",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

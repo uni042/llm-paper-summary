@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6252ea333cba6c76-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2410.06055",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2410.06055",
+    "identity_tokens": [
+      "arXiv:2410.06055"
+    ],
+    "reason": "事前学習済み潜在拡散モデルを再プログラミングして高解像度生成の推論時間を短縮するRepLDMは推論効率を扱うが、対象は画像生成の拡散モデルでありLLM推論への貢献は間接的なためborderlineとした。",
+    "first_checked_at": "2026-12-10T04:11:51+00:00",
+    "last_checked_at": "2026-12-10T04:11:51+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "RepLDM: Reprogramming Pretrained Latent Diffusion Models for High-Quality, High-Efficiency, High-Resolution Image Generation"
+  },
+  "processed_at": "2026-12-10T04:11:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6252ea333cba",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

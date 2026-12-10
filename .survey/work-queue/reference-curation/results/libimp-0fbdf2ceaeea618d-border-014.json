@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0fbdf2ceaeea618d-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2507.21086",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2507.21086",
+    "identity_tokens": [
+      "arXiv:2507.21086"
+    ],
+    "reason": "複数の小規模モデルを敵対者として使う対照デコードMACDは推論時デコード戦略だが、目的は生成品質の改善であり推論効率やサービングへの貢献ではないためborderlineとした。",
+    "first_checked_at": "2026-12-10T04:11:49+00:00",
+    "last_checked_at": "2026-12-10T04:11:49+00:00",
+    "linked_from": [
+      "papers/inference/05-speculative-decoding-moe/2025-2508.03726-hierarchical-verification-of-speculative-beams-for-accelerating-llm-infe.md",
+      "papers/inference/99-other-inference-systems/2025-2506.05387-advancing-decoding-strategies-enhancements-in-locally-typical-sampling-f.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Multi-Amateur Contrastive Decoding for Text Generation"
+  },
+  "processed_at": "2026-12-10T04:11:49+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0fbdf2ceaeea",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6252ea333cba6c76-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2502.15134",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2502.15134",
+    "identity_tokens": [
+      "arXiv:2502.15134"
+    ],
+    "reason": "エッジデバイス向けドメイン特化RAGでランキング連鎖により推論ステップを抑えるChain-of-Rankはエッジ推論と関わるが、中心はRAGの推論品質・手順設計であり推論システムへの貢献は間接的なためborderlineとした。",
+    "first_checked_at": "2026-12-10T04:11:51+00:00",
+    "last_checked_at": "2026-12-10T04:11:51+00:00",
+    "linked_from": [
+      "papers/inference/08-edge-on-device-llm-systems/2024-2406.07007-crayon-customized-on-device-llm-via-instant-adapter-blending-and-edge-se.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Chain-of-Rank: Enhancing Large Language Models for Domain-Specific RAG in Edge Device"
+  },
+  "processed_at": "2026-12-10T04:11:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6252ea333cba",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

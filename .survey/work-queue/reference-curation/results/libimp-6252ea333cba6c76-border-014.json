@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6252ea333cba6c76-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2604.05158",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2604.05158",
+    "identity_tokens": [
+      "arXiv:2604.05158"
+    ],
+    "reason": "入力を二度通すことで因果LLMに双方向文脈のトークン分類を行わせ自己回帰デコードの遅さを回避するJPTはデコード方式の工夫だが、対象はNERという応用タスクの処理方式でありサービングへの貢献は限定的なためborderlineとした。",
+    "first_checked_at": "2026-12-10T04:11:51+00:00",
+    "last_checked_at": "2026-12-10T04:11:51+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2311.18677-splitwise-efficient-generative-llm-inference-phase-splitting.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Just Pass Twice: Efficient Token Classification with LLMs for Zero-Shot NER"
+  },
+  "processed_at": "2026-12-10T04:11:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6252ea333cba",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

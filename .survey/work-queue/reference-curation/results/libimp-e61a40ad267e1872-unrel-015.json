@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e61a40ad267e1872-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:1905.06010",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:1905.06010",
+    "identity_tokens": [
+      "arXiv:1905.06010"
+    ],
+    "reason": "一次要旨を確認した結果、本論文は要旨冒頭で「Neural networks and deep learning are changing the way that artificial intelligence is being do…」と述べる主題を扱っており、対象は学習・能力評価・分野応用・理論分析のいずれかが中心で、LLM推論システム（サービング・デコード・KVキャッシュ・量子化・カーネル等）への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T04:11:55+00:00",
+    "last_checked_at": "2026-12-10T04:11:55+00:00",
+    "linked_from": [
+      "papers/inference/15-inference-simulation-emulation/2017-1712.05889-ray-a-distributed-framework-for-emerging-ai-applications.md"
+    ],
+    "title": "Automatic Model Selection for Neural Networks"
+  },
+  "processed_at": "2026-12-10T04:11:55+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e61a40ad267e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

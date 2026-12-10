@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ba188e87c873fa32-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2509.17436",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2509.17436",
+    "identity_tokens": [
+      "arXiv:2509.17436"
+    ],
+    "reason": "タイトル先行走査の対象で、LLM応答の医療ファクトチェック用データセットという医療応用がタイトルで明示されており、異分野の主題であることがタイトルだけで明白なためunrelatedとした。",
+    "first_checked_at": "2026-12-10T04:11:53+00:00",
+    "last_checked_at": "2026-12-10T04:11:53+00:00",
+    "linked_from": [
+      "papers/inference/07-kv-cache-optimization-compression/2024-2405.04434-deepseek-v2-mla.md"
+    ],
+    "title": "MedFact: A Large-scale Chinese Dataset for Evidence-based Medical Fact-checking of LLM Responses"
+  },
+  "processed_at": "2026-12-10T04:11:53+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ba188e87c873",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
