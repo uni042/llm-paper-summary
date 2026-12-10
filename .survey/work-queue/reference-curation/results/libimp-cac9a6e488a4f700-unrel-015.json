@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cac9a6e488a4f700-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.02754",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.02754",
+    "identity_tokens": [
+      "arXiv:2610.02754"
+    ],
+    "reason": "離散順序データ向けに双方向摂動を備えたデノイザ型拡散モデルJUDを提案する研究であり、遺伝子カウント等を対象とする生成モデリングでLLM推論システムとは無関係のためunrelatedとした。",
+    "first_checked_at": "2026-12-10T17:40:26+00:00",
+    "last_checked_at": "2026-12-10T17:40:26+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2026-2605.11125-language-modeling-with-hyperspherical-flows.md"
+    ],
+    "title": "Jumping up and down: Denoiser diffusion models for discrete ordinal data"
+  },
+  "processed_at": "2026-12-10T17:40:26+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cac9a6e488a4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

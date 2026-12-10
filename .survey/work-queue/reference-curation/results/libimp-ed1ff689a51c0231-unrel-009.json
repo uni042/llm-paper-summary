@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ed1ff689a51c0231-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2608.13454",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2608.13454",
+    "identity_tokens": [
+      "arXiv:2608.13454"
+    ],
+    "reason": "スマートウォッチで収集した1000時間超の日常会話データからユーザーの言語行動を予測するLLMベースの行動モデリング研究であり、LLM推論システムとは無関係のためunrelatedとした。",
+    "first_checked_at": "2026-12-10T17:40:27+00:00",
+    "last_checked_at": "2026-12-10T17:40:27+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2402.13598-user-llm-efficient-llm-contextualization-with-user-embeddings.md"
+    ],
+    "title": "Before You Say It: Anticipating Verbal Behavior from Longitudinal Everyday Conversations with LLMs"
+  },
+  "processed_at": "2026-12-10T17:40:27+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ed1ff689a51c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

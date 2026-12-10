@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ed1ff689a51c0231-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2608.21927",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2608.21927",
+    "identity_tokens": [
+      "arXiv:2608.21927"
+    ],
+    "reason": "ニューラルアーキテクチャ探索のゼロコストプロキシのアンサンブル集約プログラムをLLMに進化的に生成させるBi-EZPであり、対象は一般ネットワークのNASであってLLM推論ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T17:40:27+00:00",
+    "last_checked_at": "2026-12-10T17:40:27+00:00",
+    "linked_from": [
+      "papers/inference/13-sparse-attention/2026-2606.19348-deepseek-v4-towards-highly-efficient-million-token-context-intelligence.md"
+    ],
+    "title": "Bi-EZP: LLM-Guided Bilevel Program Evolution for Ensemble Zero-Cost Proxy Discovery"
+  },
+  "processed_at": "2026-12-10T17:40:27+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ed1ff689a51c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6ec5a0c8244f02df-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.24481",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.24481",
+    "identity_tokens": [
+      "arXiv:2610.24481"
+    ],
+    "reason": "仮想トークンIDによる埋め込みアクセス、履歴計算の共有、CUDA Graph再生で推論を高速化するサービングランタイムを含むDuoLMだが、主目的はパーソナライズ推薦という応用であり推論基盤としての汎用貢献は限定的なためborderlineとした。",
+    "first_checked_at": "2026-12-10T17:40:24+00:00",
+    "last_checked_at": "2026-12-10T17:40:24+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2025-2511.18659-clara-bridging-retrieval-and-generation-with-continuous-latent-reasoning.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "DuoLM: Fast and Effective Personalized Recommendation with Language Models"
+  },
+  "processed_at": "2026-12-10T17:40:25+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6ec5a0c8244f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

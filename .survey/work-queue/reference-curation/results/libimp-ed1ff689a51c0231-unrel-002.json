@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ed1ff689a51c0231-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2608.04477",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2608.04477",
+    "identity_tokens": [
+      "arXiv:2608.04477"
+    ],
+    "reason": "難読化されたプロンプト埋め込みから元のトークンを復元する半教師あり埋め込み反転攻撃DeepInvertの提案であり、プライバシー防御の脆弱性分析が主題でLLM推論システムへの技術的貢献ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T17:40:27+00:00",
+    "last_checked_at": "2026-12-10T17:40:27+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2025-93b16acfd7b9-bumblebee-secure-two-party-inference-framework-for-large-transformers.md"
+    ],
+    "title": "DeepInvert: Semi-Supervised Embedding Inversion Against Obfuscated Language Models"
+  },
+  "processed_at": "2026-12-10T17:40:27+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ed1ff689a51c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

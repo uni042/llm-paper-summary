@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b658d71513a64c26-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2609.13445",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2609.13445",
+    "identity_tokens": [
+      "arXiv:2609.13445"
+    ],
+    "reason": "全二重音声LLMがユーザーの沈黙中に不適切に発話を開始する現象を自己条件付けによる確率スパイクとして原因分析し反実仮想で抑制する研究であり、音声対話モデルの挙動制御が主題で推論システム機構への貢献ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T17:40:26+00:00",
+    "last_checked_at": "2026-12-10T17:40:26+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2410.00037-moshi-a-speech-text-foundation-model-for-real-time-dialogue.md"
+    ],
+    "title": "Causal Analysis and Mitigation of Spurious Onsets in Full-Duplex Speech LLMs"
+  },
+  "processed_at": "2026-12-10T17:40:26+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b658d71513a6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

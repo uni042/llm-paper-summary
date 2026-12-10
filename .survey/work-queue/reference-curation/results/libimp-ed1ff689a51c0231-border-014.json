@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ed1ff689a51c0231-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2608.22854",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2608.22854",
+    "identity_tokens": [
+      "arXiv:2608.22854"
+    ],
+    "reason": "展開時のレイテンシ・メモリ予算に合わせた複数サイズ・複数バリアントのモデル族を単一の蒸留実行で作るADAPTはモデル圧縮に近いが、主貢献は蒸留という学習手順であり推論時の処理機構ではないためborderlineとした。",
+    "first_checked_at": "2026-12-10T17:40:27+00:00",
+    "last_checked_at": "2026-12-10T17:40:27+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2403.03853-shortgpt-layers-in-large-language-models-are-more-redundant-than-you-exp.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Thinking at the Right Size: Amortized Distillation Across Post-Trained LLMs"
+  },
+  "processed_at": "2026-12-10T17:40:27+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ed1ff689a51c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

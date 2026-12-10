@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b658d71513a64c26-unrel-017",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2609.20563",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2609.20563",
+    "identity_tokens": [
+      "arXiv:2609.20563"
+    ],
+    "reason": "推論崩壊を防ぎながらLLMの推論をクエリ・文書埋め込み最適化へ統合する二段階学習フレームワークCoFreeであり、検索向け埋め込みモデルの学習が主題のためunrelatedとした。",
+    "first_checked_at": "2026-12-10T17:40:26+00:00",
+    "last_checked_at": "2026-12-10T17:40:26+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2402.09906-generative-representational-instruction-tuning.md"
+    ],
+    "title": "Reasoning Quality Matters: Combating Reasoning Collapse in LLM-based Embedding Learning"
+  },
+  "processed_at": "2026-12-10T17:40:26+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b658d71513a6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

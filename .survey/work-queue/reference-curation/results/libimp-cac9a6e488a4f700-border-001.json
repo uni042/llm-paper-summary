@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cac9a6e488a4f700-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2609.26028",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2609.26028",
+    "identity_tokens": [
+      "arXiv:2609.26028"
+    ],
+    "reason": "対象モデルが既に計算したエンコーダ状態を再利用し、二度目の音響エンコード用フォワードパスを避けて幻覚的言及を検証するREVEは推論時の計算再利用に関わるが、主目的は音響イベント検証という応用処理のためborderlineとした。",
+    "first_checked_at": "2026-12-10T17:40:26+00:00",
+    "last_checked_at": "2026-12-10T17:40:26+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2025-2503.20215-qwen2-5-omni-technical-report.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "REVE: Efficient Hallucination Correction for Large Audio-Language Models via Reused Encoder States"
+  },
+  "processed_at": "2026-12-10T17:40:26+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cac9a6e488a4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

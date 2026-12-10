@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bf13600be5459c70-unrel-017",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.19247",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.19247",
+    "identity_tokens": [
+      "arXiv:2610.19247"
+    ],
+    "reason": "コピー＆ペーストヘッドを追加した言語モデルを135M〜1.7Bで事前学習し学習効率と下流性能の改善を示すCopy-Paste LMであり、モデルアーキテクチャと学習が主題で推論システム機構の提案ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T17:40:26+00:00",
+    "last_checked_at": "2026-12-10T17:40:26+00:00",
+    "linked_from": [
+      "papers/inference/20-linear-recurrent-language-models/2024-2412.06464-gated-delta-networks-improving-mamba2-with-delta-rule.md"
+    ],
+    "title": "Copy-Paste Language Models"
+  },
+  "processed_at": "2026-12-10T17:40:26+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bf13600be545",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

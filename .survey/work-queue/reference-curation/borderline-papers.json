@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-10T17:37:03+00:00",
-  "record_count": 14938,
+  "updated_at": "2026-12-10T17:40:27+00:00",
+  "record_count": 14949,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -238457,6 +238457,172 @@
       ],
       "borderline_recheck_count": 0,
       "title": "SRD-GUARD: A Defense Framework of LLMs via Semantic Rewriting and Joint Multi-Model Scoring for Latent Intent Exposure"
+    },
+    "arXiv:2610.24481": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.24481",
+      "identity_tokens": [
+        "arXiv:2610.24481"
+      ],
+      "reason": "仮想トークンIDによる埋め込みアクセス、履歴計算の共有、CUDA Graph再生で推論を高速化するサービングランタイムを含むDuoLMだが、主目的はパーソナライズ推薦という応用であり推論基盤としての汎用貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:40:24+00:00",
+      "last_checked_at": "2026-12-10T17:40:24+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2511.18659-clara-bridging-retrieval-and-generation-with-continuous-latent-reasoning.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "DuoLM: Fast and Effective Personalized Recommendation with Language Models"
+    },
+    "arXiv:2610.29136": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.29136",
+      "identity_tokens": [
+        "arXiv:2610.29136"
+      ],
+      "reason": "連続拡散言語モデルに離散的な語の選択を移植し希少語の崩壊を回復する学習不要の生成手法GRAFTはデコード過程への介入ではあるが、目的は語彙多様性という出力品質であり効率やシステム面の貢献は要旨に示されていないためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:40:25+00:00",
+      "last_checked_at": "2026-12-10T17:40:25+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2503.09573-block-diffusion-interpolating-between-autoregressive-and-diffusion-langu.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "GRAFT: Restoring the Missing Sampling Interface in Continuous Diffusion Language Models"
+    },
+    "arXiv:2609.02959": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.02959",
+      "identity_tokens": [
+        "arXiv:2609.02959"
+      ],
+      "reason": "アンエンベディング行列の一方向がユニグラム事前分布を符号化することを示し、その射影λを推論時に下げる制御も提示するが、主眼は内部表現の幾何学的分析であり推論システムへの技術的貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:40:26+00:00",
+      "last_checked_at": "2026-12-10T17:40:26+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2203.14680-transformer-feed-forward-layers-build-predictions-by-promoting-concepts-.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "The Geometry of Ignorance: LLMs Know When to Temper Bayesian Priors"
+    },
+    "arXiv:2609.15528": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.15528",
+      "identity_tokens": [
+        "arXiv:2609.15528"
+      ],
+      "reason": "言語部分集合向けのモジュール型サブトークナイザで埋め込み・出力行列を小さくしメモリ使用量と推論速度の改善を狙うが、主貢献はトークナイザ設計と事前学習戦略であり推論処理機構そのものではないためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:40:26+00:00",
+      "last_checked_at": "2026-12-10T17:40:26+00:00",
+      "linked_from": [
+        "papers/inference/01-offload-hierarchical-memory/2021-2101.06840-zero-offload-democratizing-billion-scale-model-training.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "To Each Language Its Tokenizer: Modular Tokenizers for Efficient Multilingual LLMs"
+    },
+    "arXiv:2609.19515": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.19515",
+      "identity_tokens": [
+        "arXiv:2609.19515"
+      ],
+      "reason": "検証フィードバックで勝者・次点候補を修復し再選択するVerify--Repair--Reselectは推論時の候補改善ループであり推論時計算の使い方には関わるが、サービングやデコード等のシステム機構ではなく生成戦略が対象のためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:40:26+00:00",
+      "last_checked_at": "2026-12-10T17:40:26+00:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2026-2607.02770-gemma-4-technical-report.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LLM-as-an-Improver: Turning Verification into Better Candidates"
+    },
+    "arXiv:2610.07816": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.07816",
+      "identity_tokens": [
+        "arXiv:2610.07816"
+      ],
+      "reason": "ローカルSLMの各行動ステップを不確実性で採点し難しいステップだけ強いモデルへ引き継ぐSTEPGATEは推論時のモデルルーティングに関わるが、主眼はエージェントのタスク成功率であり検証規模も小さいためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:40:26+00:00",
+      "last_checked_at": "2026-12-10T17:40:26+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2310.03094-large-language-model-cascades-with-mixture-of-thought-representations-fo.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Do I Need the Cloud? Uncertainty-Aware Step-Level Handoff for Small Language Model Agents"
+    },
+    "arXiv:2610.13653": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.13653",
+      "identity_tokens": [
+        "arXiv:2610.13653"
+      ],
+      "reason": "検出力分布π_αからのMCMC・SMCサンプラが現実的な計算予算では目標分布へ収束せず、得点はBest-of-Nで再現できると示す批判的分析であり、デコード手法の評価には関わるが新たな推論機構の提案ではないためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:40:26+00:00",
+      "last_checked_at": "2026-12-10T17:40:26+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2203.07814-competition-level-code-generation-with-alphacode.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Critical Look at Power Sampling when Test Time Sharpening LLMs"
+    },
+    "arXiv:2609.26028": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.26028",
+      "identity_tokens": [
+        "arXiv:2609.26028"
+      ],
+      "reason": "対象モデルが既に計算したエンコーダ状態を再利用し、二度目の音響エンコード用フォワードパスを避けて幻覚的言及を検証するREVEは推論時の計算再利用に関わるが、主目的は音響イベント検証という応用処理のためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:40:26+00:00",
+      "last_checked_at": "2026-12-10T17:40:26+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2503.20215-qwen2-5-omni-technical-report.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "REVE: Efficient Hallucination Correction for Large Audio-Language Models via Reused Encoder States"
+    },
+    "arXiv:2609.33920": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.33920",
+      "identity_tokens": [
+        "arXiv:2609.33920"
+      ],
+      "reason": "軌跡間で再帰する決定グループの成果をハイパーグラフに蓄積してMCTSのフィードバック再利用を高めるHyperMCTSは推論時探索コストの削減に関わるが、対象はLLMエージェントの探索アルゴリズムでありサービング機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:40:26+00:00",
+      "last_checked_at": "2026-12-10T17:40:26+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "HyperMCTS: Hypergraph-Augmented MCTS for Long-Horizon LLM Agents"
+    },
+    "arXiv:2610.04295": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.04295",
+      "identity_tokens": [
+        "arXiv:2610.04295"
+      ],
+      "reason": "入力言語と推論トレース言語を分離し言語条件によるトークン数・推論コストの差を測定する対照研究プロトコルであり、推論コスト計測には関わるが提示されるのは実施結果ではなく研究計画でありシステム貢献が薄いためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:40:26+00:00",
+      "last_checked_at": "2026-12-10T17:40:26+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2025-2504.17674-energy-considerations-of-large-language-model-inference-and-efficiency-o.md",
+        "papers/inference/99-other-inference-systems/2025-2504.17674-energy-considerations-of-large-language-model-inference-and-efficiency-o.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Language-Conditioned Token and Reasoning Efficiency in Large Language Models: A Paired Cross-Lingual Study Protocol"
+    },
+    "arXiv:2608.22854": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.22854",
+      "identity_tokens": [
+        "arXiv:2608.22854"
+      ],
+      "reason": "展開時のレイテンシ・メモリ予算に合わせた複数サイズ・複数バリアントのモデル族を単一の蒸留実行で作るADAPTはモデル圧縮に近いが、主貢献は蒸留という学習手順であり推論時の処理機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:40:27+00:00",
+      "last_checked_at": "2026-12-10T17:40:27+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2403.03853-shortgpt-layers-in-large-language-models-are-more-redundant-than-you-exp.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Thinking at the Right Size: Amortized Distillation Across Post-Trained LLMs"
     }
   }
 }

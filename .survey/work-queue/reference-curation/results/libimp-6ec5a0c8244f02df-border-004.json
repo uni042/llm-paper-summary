@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6ec5a0c8244f02df-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.29136",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.29136",
+    "identity_tokens": [
+      "arXiv:2610.29136"
+    ],
+    "reason": "連続拡散言語モデルに離散的な語の選択を移植し希少語の崩壊を回復する学習不要の生成手法GRAFTはデコード過程への介入ではあるが、目的は語彙多様性という出力品質であり効率やシステム面の貢献は要旨に示されていないためborderlineとした。",
+    "first_checked_at": "2026-12-10T17:40:25+00:00",
+    "last_checked_at": "2026-12-10T17:40:25+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2025-2503.09573-block-diffusion-interpolating-between-autoregressive-and-diffusion-langu.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "GRAFT: Restoring the Missing Sampling Interface in Continuous Diffusion Language Models"
+  },
+  "processed_at": "2026-12-10T17:40:25+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6ec5a0c8244f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b658d71513a64c26-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2609.15528",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2609.15528",
+    "identity_tokens": [
+      "arXiv:2609.15528"
+    ],
+    "reason": "言語部分集合向けのモジュール型サブトークナイザで埋め込み・出力行列を小さくしメモリ使用量と推論速度の改善を狙うが、主貢献はトークナイザ設計と事前学習戦略であり推論処理機構そのものではないためborderlineとした。",
+    "first_checked_at": "2026-12-10T17:40:26+00:00",
+    "last_checked_at": "2026-12-10T17:40:26+00:00",
+    "linked_from": [
+      "papers/inference/01-offload-hierarchical-memory/2021-2101.06840-zero-offload-democratizing-billion-scale-model-training.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "To Each Language Its Tokenizer: Modular Tokenizers for Efficient Multilingual LLMs"
+  },
+  "processed_at": "2026-12-10T17:40:26+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b658d71513a6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
