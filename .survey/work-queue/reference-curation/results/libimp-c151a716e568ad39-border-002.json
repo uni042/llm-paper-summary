@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c151a716e568ad39-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2608.30922",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2608.30922",
+    "identity_tokens": [
+      "arXiv:2608.30922"
+    ],
+    "reason": "拡散言語モデルの固定長キャンバスによる計算浪費に対し検証付き可変長生成を行うCARVEはデコード効率に関わるが、対象はマスク拡散LMの生成品質・長さ制御が主眼のためborderlineとした。",
+    "first_checked_at": "2026-12-10T04:05:32+00:00",
+    "last_checked_at": "2026-12-10T04:05:32+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "CARVE: Verified Expansion for Variable-Length Generation in Diffusion Language Models"
+  },
+  "processed_at": "2026-12-10T04:05:32+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c151a716e568",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

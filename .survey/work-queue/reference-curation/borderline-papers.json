@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-09T22:43:18+00:00",
-  "record_count": 14704,
+  "updated_at": "2026-12-10T04:05:33+00:00",
+  "record_count": 14728,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -234995,6 +234995,318 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Provably adaptive sampling with uniform and remasking discrete diffusion models"
+    },
+    "arXiv:2608.13987": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.13987",
+      "identity_tokens": [
+        "arXiv:2608.13987"
+      ],
+      "reason": "Apple Silicon上でLooped Transformerモデルの配備バグ修正とピーク注意メモリ増大の分析を行うが、要旨からはメモリ削減の具体的機構の提案が明確でないためborderlineとした。",
+      "first_checked_at": "2026-12-10T04:05:28+00:00",
+      "last_checked_at": "2026-12-10T04:05:28+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Nanbeige4.2-3B on Apple Silicon: Fixing Deployment Bugs and Decreasing Looped Transformer Memory Overhead"
+    },
+    "arXiv:2405.16089": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2405.16089",
+      "identity_tokens": [
+        "arXiv:2405.16089"
+      ],
+      "reason": "ツール拡張LLMで全ツールを入力できない長さ・遅延制約に対し完全性志向のツール検索を提案するが、推論実行ではなく検索選択の改善が主眼のためborderlineとした。",
+      "first_checked_at": "2026-12-10T04:05:28+00:00",
+      "last_checked_at": "2026-12-10T04:05:28+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Towards Completeness-Oriented Tool Retrieval for Large Language Models"
+    },
+    "arXiv:2403.16627": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2403.16627",
+      "identity_tokens": [
+        "arXiv:2403.16627"
+      ],
+      "reason": "モデル小型化とサンプリングステップ削減で拡散モデルの遅延を下げるSDXSは推論遅延削減を扱うが、対象は画像生成拡散モデルでありLLM推論ではないためborderlineとした。",
+      "first_checked_at": "2026-12-10T04:05:28+00:00",
+      "last_checked_at": "2026-12-10T04:05:28+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "SDXS: Real-Time One-Step Latent Diffusion Models with Image Conditions"
+    },
+    "DOI:10.1145/3609112": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3609112",
+      "identity_tokens": [
+        "DOI:10.1145/3609112"
+      ],
+      "reason": "エッジデバイス向け軽量ViTでマルウェア検出を行うViT4Malは資源制約下の推論設計を含むが、対象はマルウェア検出応用でありLLM推論への貢献は間接的なためborderlineとした。",
+      "first_checked_at": "2026-12-10T04:05:29+00:00",
+      "last_checked_at": "2026-12-10T04:05:29+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "ViT4Mal: Lightweight Vision Transformer for Malware Detection on Edge Devices"
+    },
+    "arXiv:2502.17019": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2502.17019",
+      "identity_tokens": [
+        "arXiv:2502.17019"
+      ],
+      "reason": "球木分割で注意の二次計算を抑える階層Transformer・Erwinは注意効率化の機構を含むが、対象は大規模物理システムのシミュレーション応用でありLLM推論ではないためborderlineとした。",
+      "first_checked_at": "2026-12-10T04:05:29+00:00",
+      "last_checked_at": "2026-12-10T04:05:29+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Erwin: A Tree-based Hierarchical Transformer for Large-scale Physical Systems"
+    },
+    "arXiv:2506.09996": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2506.09996",
+      "identity_tokens": [
+        "arXiv:2506.09996"
+      ],
+      "reason": "生成途中のストリーミング監視で有害出力を早期停止する手法はLLMサービスの遅延と生成制御に関わるが、主目的は安全性モデレーションであり推論効率機構は副次的なためborderlineとした。",
+      "first_checked_at": "2026-12-10T04:05:29+00:00",
+      "last_checked_at": "2026-12-10T04:05:29+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "From Judgment to Interference: Early Stopping LLM Harmful Outputs via Streaming Content Monitoring"
+    },
+    "DOI:10.1109/ipdps47924.2020.00032": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ipdps47924.2020.00032",
+      "identity_tokens": [
+        "DOI:10.1109/ipdps47924.2020.00032"
+      ],
+      "reason": "batch-reduce GEMMを深層学習ライブラリの単一構成要素とするカーネル研究は推論・学習双方のカーネル基盤に関わるが、LLM推論に特化した機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-10T04:05:29+00:00",
+      "last_checked_at": "2026-12-10T04:05:29+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Harnessing Deep Learning via a Single Building Block"
+    },
+    "arXiv:2411.11913": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2411.11913",
+      "identity_tokens": [
+        "arXiv:2411.11913"
+      ],
+      "reason": "車載VLMの低遅延な個人化運動制御フレームワークはオンボード推論のシステム設計を含むが、主目的は自動運転制御応用であり汎用推論機構への貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-10T04:05:30+00:00",
+      "last_checked_at": "2026-12-10T04:05:30+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "On-Board Vision-Language Models for Personalized Autonomous Vehicle Motion Control: System Design and Real-World Validation"
+    },
+    "DOI:10.1109/jiot.2023.3344120": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/jiot.2023.3344120",
+      "identity_tokens": [
+        "DOI:10.1109/jiot.2023.3344120"
+      ],
+      "reason": "クラス認識型早期終了ネットワークClassyNetはエッジデバイスでのDNN推論計算・メモリ削減機構だが、対象は汎用DNN分類でありLLM推論ではないためborderlineとした。",
+      "first_checked_at": "2026-12-10T04:05:30+00:00",
+      "last_checked_at": "2026-12-10T04:05:30+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "ClassyNet: Class-Aware Early-Exit Neural Networks for Edge Devices"
+    },
+    "arXiv:2101.07918": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2101.07918",
+      "identity_tokens": [
+        "arXiv:2101.07918"
+      ],
+      "reason": "グラフTransformerの注意を疎化して再ランキングの計算コストを下げるPGTは注意効率化を含むが、対象は情報検索の再ランキング応用でありLLM推論への貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-10T04:05:30+00:00",
+      "last_checked_at": "2026-12-10T04:05:30+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "PGT: Pseudo Relevance Feedback Using a Graph-Based Transformer"
+    },
+    "arXiv:2312.10730": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2312.10730",
+      "identity_tokens": [
+        "arXiv:2312.10730"
+      ],
+      "reason": "LLMからの混合蒸留で小規模モデルの推論能力を高める研究は配備可能な小型モデル化と関連するが、手法の実体は学習側の蒸留であり推論時機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-10T04:05:30+00:00",
+      "last_checked_at": "2026-12-10T04:05:30+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Mixed Distillation Helps Smaller Language Model Better Reasoning"
+    },
+    "arXiv:2508.17356": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2508.17356",
+      "identity_tokens": [
+        "arXiv:2508.17356"
+      ],
+      "reason": "拡散モデルのキャッシュ再利用タイミングをサンプル適応に決めるDiCacheは推論キャッシュ加速の機構だが、対象は画像拡散モデルでありLLM推論への適用は示されないためborderlineとした。",
+      "first_checked_at": "2026-12-10T04:05:31+00:00",
+      "last_checked_at": "2026-12-10T04:05:31+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "DiCache: Let Diffusion Model Determine Its Own Cache"
+    },
+    "arXiv:2405.11180": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2405.11180",
+      "identity_tokens": [
+        "arXiv:2405.11180"
+      ],
+      "reason": "二次注意をプーリングに置き換えた資源効率的Transformerを手ジェスチャ認識に使うGestFormerは計算削減を含むが、応用固有のモデル設計であり推論基盤への貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-10T04:05:31+00:00",
+      "last_checked_at": "2026-12-10T04:05:31+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "GestFormer: Multiscale Wavelet Pooling Transformer Network for Dynamic Hand Gesture Recognition"
+    },
+    "arXiv:2503.02394": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2503.02394",
+      "identity_tokens": [
+        "arXiv:2503.02394"
+      ],
+      "reason": "ViTをエッジ配備向けに二値化するBHViTは量子化・圧縮による推論効率化と関連するが、対象は視覚TransformerでありLLM推論システムへの貢献は間接的なためborderlineとした。",
+      "first_checked_at": "2026-12-10T04:05:31+00:00",
+      "last_checked_at": "2026-12-10T04:05:31+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "BHViT: Binarized Hybrid Vision Transformer"
+    },
+    "arXiv:2604.19780": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.19780",
+      "identity_tokens": [
+        "arXiv:2604.19780"
+      ],
+      "reason": "問題難度に応じて推論トークン予算を配分するカリキュラム認識型予算スケジューリングはテスト時計算の効率配分に関わるが、学習枠組みとしての側面が強く実行時機構は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-10T04:05:32+00:00",
+      "last_checked_at": "2026-12-10T04:05:32+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Avoiding Overthinking and Underthinking: Curriculum-Aware Budget Scheduling for LLMs"
+    },
+    "DOI:10.1109/icin69025.2026.11481832": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icin69025.2026.11481832",
+      "identity_tokens": [
+        "DOI:10.1109/icin69025.2026.11481832"
+      ],
+      "reason": "通信事業者エッジでのLLM推論ワークロード托管における電力・性能バランスを論じるが、要旨からは具体的なサービング機構や最適化手法が読み取れないためborderlineとした。",
+      "first_checked_at": "2026-12-10T04:05:32+00:00",
+      "last_checked_at": "2026-12-10T04:05:32+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Efficient LLM Workload Hosting at the Telco Edge"
+    },
+    "DOI:10.1145/3676536.3676790": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3676536.3676790",
+      "identity_tokens": [
+        "DOI:10.1145/3676536.3676790"
+      ],
+      "reason": "8ビット以下のNN推論向け新数値形式FlexIntは量子化推論の表現効率に関わるが、対象は汎用DNNでありLLM推論での検証や機構は示されないためborderlineとした。",
+      "first_checked_at": "2026-12-10T04:05:32+00:00",
+      "last_checked_at": "2026-12-10T04:05:32+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "FlexInt: A New Number Format for Robust Sub-8-Bit Neural Network Inference"
+    },
+    "arXiv:2608.30922": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.30922",
+      "identity_tokens": [
+        "arXiv:2608.30922"
+      ],
+      "reason": "拡散言語モデルの固定長キャンバスによる計算浪費に対し検証付き可変長生成を行うCARVEはデコード効率に関わるが、対象はマスク拡散LMの生成品質・長さ制御が主眼のためborderlineとした。",
+      "first_checked_at": "2026-12-10T04:05:32+00:00",
+      "last_checked_at": "2026-12-10T04:05:32+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "CARVE: Verified Expansion for Variable-Length Generation in Diffusion Language Models"
+    },
+    "arXiv:2609.34170": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.34170",
+      "identity_tokens": [
+        "arXiv:2609.34170"
+      ],
+      "reason": "VLAモデルのVLM符号化と多段階行動生成の遅延を非同期ローリング推論で下げるRAVELは推論フレームワークだが、対象はロボット制御応用でありLLMサービングへの貢献は間接的なためborderlineとした。",
+      "first_checked_at": "2026-12-10T04:05:32+00:00",
+      "last_checked_at": "2026-12-10T04:05:32+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "RAVEL: Asynchronous Rolling Inference for Flow-Based Vision-Language-Action Models"
+    },
+    "arXiv:2411.19114": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2411.19114",
+      "identity_tokens": [
+        "arXiv:2411.19114"
+      ],
+      "reason": "MIG利用AI推論サーバの前処理ボトルネックをFPGA加速で解くPREBAは推論サーバ基盤を扱うが、対象は汎用AI推論でありLLM特有の機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-10T04:05:32+00:00",
+      "last_checked_at": "2026-12-10T04:05:32+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "PREBA: A Hardware/Software Co-Design for Multi-Instance GPU based AI Inference Servers"
+    },
+    "arXiv:2510.17543": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.17543",
+      "identity_tokens": [
+        "arXiv:2510.17543"
+      ],
+      "reason": "エッジ-クラウド間のモデルカスケードで条件付きカバレッジを保つconformal alignmentは推論カスケード設計だが、対象は汎用予測でありLLM推論への適用は示されないためborderlineとした。",
+      "first_checked_at": "2026-12-10T04:05:32+00:00",
+      "last_checked_at": "2026-12-10T04:05:32+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Reliable Inference in Edge-Cloud Model Cascades via Conformal Alignment"
+    },
+    "arXiv:2606.03618": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.03618",
+      "identity_tokens": [
+        "arXiv:2606.03618"
+      ],
+      "reason": "ローカルLLM前処理でコードエージェントの入力トークンコストと文脈窓を最適化するToken Arbitrageはトークン削減の実務機構だが、サービング内部ではなく前段ミドルウェアのためborderlineとした。",
+      "first_checked_at": "2026-12-10T04:05:33+00:00",
+      "last_checked_at": "2026-12-10T04:05:33+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Cross-Lingual Token Arbitrage: Optimizing Code Agent Context Windows via Local LLM Preprocessing"
+    },
+    "arXiv:2607.04562": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.04562",
+      "identity_tokens": [
+        "arXiv:2607.04562"
+      ],
+      "reason": "推論を述語ゲート付き状態遷移として再構成し並列ワーカーで検証するHCRCは推論実行枠組みだが、主目的は誤り検出・正しさ検証であり効率化機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-10T04:05:33+00:00",
+      "last_checked_at": "2026-12-10T04:05:33+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Heaviside Continuity of Rolling Coefficients for Eliminating Epistemic Entropy in Large Language Models"
+    },
+    "arXiv:2607.13048": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.13048",
+      "identity_tokens": [
+        "arXiv:2607.13048"
+      ],
+      "reason": "軽量モデルとLLMを組むストリーミング推論でLLM起動時点をリスク基準の逐次決定として定式化するが、理論的方策の解析が中心で実装・実測に基づくサービング機構は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-10T04:05:33+00:00",
+      "last_checked_at": "2026-12-10T04:05:33+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Uncertainty-Aware Sequential Decision Rules for Event-Triggered LLM Invocation in Streaming Systems"
     }
   }
 }

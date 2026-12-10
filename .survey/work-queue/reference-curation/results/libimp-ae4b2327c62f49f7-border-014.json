@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ae4b2327c62f49f7-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2604.19780",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2604.19780",
+    "identity_tokens": [
+      "arXiv:2604.19780"
+    ],
+    "reason": "問題難度に応じて推論トークン予算を配分するカリキュラム認識型予算スケジューリングはテスト時計算の効率配分に関わるが、学習枠組みとしての側面が強く実行時機構は薄いためborderlineとした。",
+    "first_checked_at": "2026-12-10T04:05:32+00:00",
+    "last_checked_at": "2026-12-10T04:05:32+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Avoiding Overthinking and Underthinking: Curriculum-Aware Budget Scheduling for LLMs"
+  },
+  "processed_at": "2026-12-10T04:05:32+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ae4b2327c62f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

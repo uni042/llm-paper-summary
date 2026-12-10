@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5ce7059307269c71-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2502.17019",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2502.17019",
+    "identity_tokens": [
+      "arXiv:2502.17019"
+    ],
+    "reason": "球木分割で注意の二次計算を抑える階層Transformer・Erwinは注意効率化の機構を含むが、対象は大規模物理システムのシミュレーション応用でありLLM推論ではないためborderlineとした。",
+    "first_checked_at": "2026-12-10T04:05:29+00:00",
+    "last_checked_at": "2026-12-10T04:05:29+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Erwin: A Tree-based Hierarchical Transformer for Large-scale Physical Systems"
+  },
+  "processed_at": "2026-12-10T04:05:29+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5ce705930726",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

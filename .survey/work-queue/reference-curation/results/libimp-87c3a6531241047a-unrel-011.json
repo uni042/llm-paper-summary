@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-87c3a6531241047a-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2309.05248",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2309.05248",
+    "identity_tokens": [
+      "arXiv:2309.05248"
+    ],
+    "reason": "要旨を確認した結果、本論文「Enhancing Speaker Diarization with Large Language Models: A Contextual Beam Search Approach」は冒頭で「Large language models (LLMs) have shown great promise for capturing contextual information in natural language」と述べる内容が中心であり、LLM推論・サービング・デコード・KVキャッシュ等の推論システムへの直接の技術的貢献が確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T04:05:31+00:00",
+    "last_checked_at": "2026-12-10T04:05:31+00:00",
+    "linked_from": [],
+    "title": "Enhancing Speaker Diarization with Large Language Models: A Contextual Beam Search Approach"
+  },
+  "processed_at": "2026-12-10T04:05:31+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-87c3a6531241",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

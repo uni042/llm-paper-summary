@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5f2ed88bd9991015-border-009",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2506.09996",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2506.09996",
+    "identity_tokens": [
+      "arXiv:2506.09996"
+    ],
+    "reason": "生成途中のストリーミング監視で有害出力を早期停止する手法はLLMサービスの遅延と生成制御に関わるが、主目的は安全性モデレーションであり推論効率機構は副次的なためborderlineとした。",
+    "first_checked_at": "2026-12-10T04:05:29+00:00",
+    "last_checked_at": "2026-12-10T04:05:29+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "From Judgment to Interference: Early Stopping LLM Harmful Outputs via Streaming Content Monitoring"
+  },
+  "processed_at": "2026-12-10T04:05:29+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5f2ed88bd999",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
