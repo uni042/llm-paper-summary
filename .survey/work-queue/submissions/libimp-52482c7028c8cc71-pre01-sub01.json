@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "TRAWL: Tensor Reduced and Approximated Weights for Large Language Models",
+      "source_url": "https://arxiv.org/abs/2406.17261",
+      "year": 2024,
+      "published": "2024-06-25",
+      "venue": "Pacific-Asia Conference on Knowledge Discovery and Data Mining",
+      "citation_count": 8,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Recent research has shown that pruning large-scale language models for inference is an effective approach to improving model efficiency, significantly reducing model weights with minimal impact on performance. Interestingly, pruning can sometimes even enhance accuracy by removing noise that accumulates during training, particularly through matrix decompositions. However, recent work has primarily focused on single matrix decompositions or lower precision techniques, which may fail to fully capture structural patterns. To address these limitations, we introduce TRAWL (Tensor Reduced and Approximated Weights for Large Language Models), a technique that applies tensor decomposition across multiple weight matrices to effectively denoise LLMs by capturing global structural patterns. Our experiments show that TRAWL improves model performance by up to 16% over baseline models on benchmark datasets, without requiring additional data, training, or fine-tuning.",
+      "identifiers": [
+        "SemanticScholar:4d1938ba92a65e023c9adbb9f6e261d6d5a9ee29"
+      ],
+      "semantic_scholar_id": "4d1938ba92a65e023c9adbb9f6e261d6d5a9ee29",
+      "canonical_id": "arXiv:2406.17261",
+      "arxiv_id": "2406.17261",
+      "doi": "10.48550/arXiv.2406.17261",
+      "authors": [
+        "Yiran Luo",
+        "Het Patel",
+        "Yu Fu",
+        "Dawon Ahn",
+        "Jia Chen",
+        "Yue Dong",
+        "E. Papalexakis"
+      ],
+      "priority": 8,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 8,
+        "citation_count": 8,
+        "total": 8,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 898,
+        "matched_prestigious_venue": null
+      },
+      "reason": "推論のためのLLMプルーニングを前提に、単一の行列分解や低精度化を超えてテンソル縮約と近似で重みを大幅に削減し精度低下を抑えるTRAWLは、推論時のモデルサイズ削減という圧縮機構そのものへの貢献が要旨で具体的に確認できるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-52482c7028c8",
+    "round": "libimp-52482c7028c8cc71-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-52482c7028c8cc71-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-52482c7028c8cc71-pre01.json",
+    "receipt": "sha256:2b965d96ea4b9745c8033312133f4a86cae91dff3c6081ccecaaf91ffd234892"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-52482c7028c8",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
