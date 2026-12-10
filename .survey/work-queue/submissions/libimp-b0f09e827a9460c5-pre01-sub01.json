@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Table-Lookup MAC: Scalable Processing of Quantised Neural Networks in FPGA Soft Logic",
+      "source_url": "https://arxiv.org/abs/2403.11414",
+      "year": 2024,
+      "published": "2024-03-18",
+      "venue": "Symposium on Field Programmable Gate Arrays",
+      "citation_count": 12,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Recent advancements in neural network quantisation have yielded remarkable outcomes, with three-bit networks reaching state-of-the-art full-precision accuracy in complex tasks. These achievements present valuable opportunities for accelerating neural networks by computing in reduced precision. Implementing it on FPGAs can take advantage of bit-level reconfigurability, which is not available on conventional CPUs and GPUs. Simultaneously, the high data intensity of neural network processing has inspired computing-in-memory paradigms, including on FPGA platforms. By programming the effects of trained model weights as lookup operations in soft logic, the transfer of weight data from memory units can be avoided, alleviating the memory bottleneck. However, previous methods face poor scalability - the high logic utilisation limiting them to small networks/sub-networks of binary models with low accuracy. In this paper, we introduce Table Lookup Multiply-Accumulate (TLMAC) as a framework to compile and optimise quantised neural networks for scalable lookup-based processing. TLMAC clusters and maps unique groups of weights to lookup-based processing elements, enabling highly parallel computation while taking advantage of parameter redundancy. Further place and route algorithms are proposed to reduce LUT utilisation and routing congestion. We demonstrate that TLMAC significantly improves the scalability of previous related works. Our efficient logic mapping and high degree of reuse enables entire ImageNet-scale quantised models with full-precision accuracy to be implemented using lookup-based computing on one commercially available FPGA.",
+      "identifiers": [
+        "SemanticScholar:23e9f3eac8ff13cf65665583cf53211d930b9aca"
+      ],
+      "semantic_scholar_id": "23e9f3eac8ff13cf65665583cf53211d930b9aca",
+      "canonical_id": "arXiv:2403.11414",
+      "arxiv_id": "2403.11414",
+      "doi": "10.1145/3626202.3637576",
+      "authors": [
+        "Daniel Gerlinghoff",
+        "Benjamin Chen Ming Choong",
+        "R. S. Goh",
+        "Weng-Fai Wong",
+        "Tao Luo"
+      ],
+      "priority": 12,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 12,
+        "citation_count": 12,
+        "total": 12,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 997,
+        "matched_prestigious_venue": null
+      },
+      "reason": "量子化ニューラルネットの重みをFPGAソフトロジックのルックアップとして実装しメモリ転送を省くTable-Lookup MACを提案しており、量子化推論のハードウェア加速への直接貢献が確認できるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "EdgePD: A Disaggregated Prefill-Decode Pipeline for LLM Inference on Heterogeneous Edge Clusters",
+      "source_url": "https://doi.org/10.1109/SMC63593.2026.11788190",
+      "year": 2026,
+      "published": "2026-10-01",
+      "venue": "IEEE International Conference on Systems, Man and Cybernetics",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "With the rapid integration of large language models (LLMs) and edge intelligence, real-time decision-making through edge deployment has emerged as a critical research frontier. Edge devices are frequently constrained by limited memory capacity, which hinders the deployment of large-scale models on individual nodes. Although conventional pipeline parallelism alleviates memory pressure, it suffers from severe load imbalance in heterogeneous environments and fails to account for the divergent resource demands of the prefill and decode stages. To address these challenges, this paper proposes EdgePD, a resource-aware prefill-decode disaggregated inference system tailored for heterogeneous edge clusters. EdgePD leverages an automated hardware profiling module to characterize node capabilities and incorporates a grouping mechanism along with a stage-aware heuristic for layer allocation to ensure balanced workloads across heterogeneous resources. Furthermore, the system introduces a multi-threaded dynamic batching mechanism to overlap the network communication overhead through fine-grained concurrency. Experimental results on the ShareGPT dataset using OPT models demonstrate that, compared to conventional unified pipelines, EdgePD improves throughput by up to 3.4× in representative settings, while reducing end-to-end latency.",
+      "identifiers": [
+        "SemanticScholar:03240d2a0a867a43ffc87bab215ec845de54bbc0"
+      ],
+      "semantic_scholar_id": "03240d2a0a867a43ffc87bab215ec845de54bbc0",
+      "doi": "10.1109/SMC63593.2026.11788190",
+      "canonical_id": "DOI:10.1109/SMC63593.2026.11788190",
+      "authors": [
+        "Zhen-Yang Gao",
+        "Bao Li",
+        "Jie Wang",
+        "Jia-Wei Liao",
+        "Jian-Feng Zhang",
+        "Yi Ren"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 70,
+        "matched_prestigious_venue": null
+      },
+      "reason": "異種エッジデバイスでprefillとdecodeの資源要求の違いを踏まえ、負荷不均衡を避けるリソース適応型のprefill-decode分離推論パイプラインEdgePDを提案しており、エッジLLMサービングへの直接貢献のためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-b0f09e827a94",
+    "round": "libimp-b0f09e827a9460c5-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 2,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-b0f09e827a9460c5-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-b0f09e827a9460c5-pre01.json",
+    "receipt": "sha256:45ce123d71098074abfe2502bd7b48e2a7cbc145c69845404d28fc533d6c4e62"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-b0f09e827a94",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

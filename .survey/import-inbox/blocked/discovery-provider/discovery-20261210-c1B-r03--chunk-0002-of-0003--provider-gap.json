@@ -1,0 +1,35 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261210-c1B-r03::provider-gap",
+  "reference_main_sha": "b6c3a9e7153c8a42fa4785739ad8d4535d17af74",
+  "record_count": 1,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2203.03794",
+      "identity_tokens": [
+        "arXiv:2203.03794"
+      ],
+      "title": "YONO: Modeling Multiple Heterogeneous Neural Networks on Microcontrollers",
+      "reason": "マイクロコントローラ上で複数異種ニューラルネットを同時実行するため積量子化でモデル群を圧縮するYONOを提案しており、リソース制約デバイスへの推論デプロイ機構への直接貢献が確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2203.03794",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T13:15:00+09:00",
+      "last_checked_at": "2026-12-10T13:15:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2004.07320-training-with-quantization-noise-for-extreme-model-compression.md"
+      ],
+      "worklist_rank": 344
+    }
+  ],
+  "parent_run_key": "muse-20261210-c1B-r03",
+  "chunk_index": 2,
+  "chunk_count": 3,
+  "source_record_count": 41,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261210-c1B-r03--chunk-0002-of-0003.json",
+  "provider_gap_ids": [
+    "arXiv:2203.03794"
+  ]
+}

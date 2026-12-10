@@ -1,0 +1,54 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261210-c1B-r01::provider-gap",
+  "reference_main_sha": "b6c3a9e7153c8a42fa4785739ad8d4535d17af74",
+  "record_count": 2,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.11034",
+      "identity_tokens": [
+        "arXiv:2611.11034"
+      ],
+      "title": "Prune to Probe: Causal Decision-Stability Probes for Efficient Reasoning",
+      "reason": "推論時に内部活性へ因果的に介入して現在の回答の安定性を測り、推論モデルが回答後に生成を続ける無駄を止める推論時コントローラPrune-to-Probeを提案しており、推論計算量の削減機構への直接貢献が要旨で確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2611.11034",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T13:15:00+09:00",
+      "last_checked_at": "2026-12-10T13:15:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2508.05239-pruning-large-language-models-by-identifying-and-preserving-functional-n.md",
+        "papers/inference/99-other-inference-systems/2025-2507.04742-activation-steering-for-chain-of-thought-compression.md"
+      ],
+      "worklist_rank": 30
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1145/3830454.3846779",
+      "identity_tokens": [
+        "DOI:10.1145/3830454.3846779"
+      ],
+      "title": "TWIST: Private Tenant-Dedicated LLM Serving via Joint Model-Token Transformation",
+      "reason": "テナント専用のLLMサービングにおいてモデルとトークンの共同変換でプロンプトと出力をサービス事業者から秘匿するTWISTを提案しており、プライバシー保護LLMサービングシステムへの直接貢献が確認できるためacceptとした。",
+      "source_url": "https://doi.org/10.1145/3830454.3846779",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T13:15:00+09:00",
+      "last_checked_at": "2026-12-10T13:15:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2406.01394-privacyrestore-privacy-preserving-inference-in-large-language-models-via.md"
+      ],
+      "worklist_rank": 42
+    }
+  ],
+  "parent_run_key": "muse-20261210-c1B-r01",
+  "chunk_index": 3,
+  "chunk_count": 3,
+  "source_record_count": 60,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261210-c1B-r01--chunk-0003-of-0003.json",
+  "provider_gap_ids": [
+    "DOI:10.1145/3830454.3846779",
+    "arXiv:2611.11034"
+  ]
+}

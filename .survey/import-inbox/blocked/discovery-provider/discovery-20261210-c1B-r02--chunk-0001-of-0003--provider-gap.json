@@ -1,0 +1,35 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261210-c1B-r02::provider-gap",
+  "reference_main_sha": "b6c3a9e7153c8a42fa4785739ad8d4535d17af74",
+  "record_count": 1,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/CAI59869.2024.00075",
+      "identity_tokens": [
+        "DOI:10.1109/CAI59869.2024.00075"
+      ],
+      "title": "Context-based Semantic Caching for LLM Applications",
+      "reason": "LLMアプリケーション向けに文脈ベースの意味キャッシュを導入し、高コストな推論基盤と応答遅延の問題に対処する研究で、LLMサービングのキャッシュ機構への直接貢献が要旨で確認できるためacceptとした。",
+      "source_url": "https://doi.org/10.1109/CAI59869.2024.00075",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T13:15:00+09:00",
+      "last_checked_at": "2026-12-10T13:15:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2301.00774-sparsegpt-massive-language-models-can-be-accurately-pruned-in-one-shot.md"
+      ],
+      "worklist_rank": 233
+    }
+  ],
+  "parent_run_key": "muse-20261210-c1B-r02",
+  "chunk_index": 1,
+  "chunk_count": 3,
+  "source_record_count": 60,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261210-c1B-r02--chunk-0001-of-0003.json",
+  "provider_gap_ids": [
+    "DOI:10.1109/cai59869.2024.00075"
+  ]
+}
