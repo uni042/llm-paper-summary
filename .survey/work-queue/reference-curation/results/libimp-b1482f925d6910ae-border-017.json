@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b1482f925d6910ae-border-017",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2405.15684",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2405.15684",
+    "identity_tokens": [
+      "arXiv:2405.15684"
+    ],
+    "reason": "プロンプトで指定された対象に応じて視覚トークンを動的に埋め込むプロンプト対応アダプタは、無関係な視覚詳細によるLLMの負荷を減らす発想でトークン削減と関連するが、目的はマルチモーダル理解の精度であり推論コストの実測や削減機構の検証はないためborderlineとした。",
+    "first_checked_at": "2026-12-10T22:37:11+00:00",
+    "last_checked_at": "2026-12-10T22:37:11+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2312.06742-honeybee-locality-enhanced-projector-for-multimodal-llm.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Prompt-Aware Adapter: Towards Learning Adaptive Visual Tokens for Multimodal Large Language Models"
+  },
+  "processed_at": "2026-12-10T22:37:11+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b1482f925d69",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

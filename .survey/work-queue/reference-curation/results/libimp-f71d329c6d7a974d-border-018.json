@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f71d329c6d7a974d-border-018",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2311.04406",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2311.04406",
+    "identity_tokens": [
+      "arXiv:2311.04406"
+    ],
+    "reason": "セキュアMPCのMACタグ計算が畳み込み等の線形層で大きな実行時オーバーヘッドになる問題に対し、線形層専用の軽量タグ生成CompactTagを提案しており、プライベート推論の高速化と関連するが、対象は汎用DNNのMPCでありLLM推論での検証はないためborderlineとした。",
+    "first_checked_at": "2026-12-10T22:37:12+00:00",
+    "last_checked_at": "2026-12-10T22:37:12+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-c544a15b6867-sigma-secure-gpt-inference-with-function-secret-sharing.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "CompactTag: Minimizing Computation Overheads in Actively-Secure MPC for Deep Neural Networks"
+  },
+  "processed_at": "2026-12-10T22:37:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f71d329c6d7a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

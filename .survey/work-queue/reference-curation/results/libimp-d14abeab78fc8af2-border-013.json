@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d14abeab78fc8af2-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.01252",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.01252",
+    "identity_tokens": [
+      "arXiv:2611.01252"
+    ],
+    "reason": "視覚トークン圧縮が推論コスト削減のために広く使われる一方、冗長トークン除去が休眠バックドアを防御検査から隠し配備時に覚醒させる現象を示す研究であり、トークン圧縮の安全性含意は推論効率化と関連するが、主対象は攻撃・防御の分析であるためborderlineとした。",
+    "first_checked_at": "2026-12-10T22:37:12+00:00",
+    "last_checked_at": "2026-12-10T22:37:12+00:00",
+    "linked_from": [
+      "papers/inference/04-conditional-computation/2025-2503.02175-divprune-diversity-based-visual-token-pruning-for-large-multimodal-model.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Context-Shielded Backdoor Attack against Large Vision-Language Models"
+  },
+  "processed_at": "2026-12-10T22:37:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d14abeab78fc",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

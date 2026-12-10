@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d14abeab78fc8af2-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2510.18081",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2510.18081",
+    "identity_tokens": [
+      "arXiv:2510.18081"
+    ],
+    "reason": "浅い拒否整列をアシスタントヘッダトークンの再挿入で任意の生成深さに呼び戻すAny-Depth Alignmentは、無視できるオーバーヘッドの推論時防御であり生成過程への介入として関連するが、目的は安全性であり推論性能や資源効率の改善ではないためborderlineとした。",
+    "first_checked_at": "2026-12-10T22:37:12+00:00",
+    "last_checked_at": "2026-12-10T22:37:12+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2307.08691-flashattention-2.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Any-Depth Alignment: Unlocking Innate Safety Alignment of LLMs to Any-Depth"
+  },
+  "processed_at": "2026-12-10T22:37:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d14abeab78fc",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

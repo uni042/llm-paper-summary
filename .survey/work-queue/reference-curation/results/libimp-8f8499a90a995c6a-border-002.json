@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8f8499a90a995c6a-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2509.25001",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2509.25001",
+    "identity_tokens": [
+      "arXiv:2509.25001"
+    ],
+    "reason": "二次計算量の注意を避けるため近傍ビューだけを処理するLocal View Transformerは、局所注意によるスケーラビリティ確保という点で効率的注意機構と関連するが、対象は3Dシーン再構成であり言語モデルの推論への適用は示されていないためborderlineとした。",
+    "first_checked_at": "2026-12-10T22:37:10+00:00",
+    "last_checked_at": "2026-12-10T22:37:10+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "LVT: Large-Scale Scene Reconstruction via Local View Transformers"
+  },
+  "processed_at": "2026-12-10T22:37:10+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8f8499a90a99",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

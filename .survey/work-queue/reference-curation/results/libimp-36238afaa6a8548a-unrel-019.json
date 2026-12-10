@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-36238afaa6a8548a-unrel-019",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1186/s13321-024-00913-1",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1186/s13321-024-00913-1",
+    "identity_tokens": [
+      "DOI:10.1186/s13321-024-00913-1"
+    ],
+    "reason": "タイトルが化合物‐標的相互作用予測モデルの比較であり、創薬分野の予測応用が主目的として明示されているため。",
+    "first_checked_at": "2026-12-10T22:37:08+00:00",
+    "last_checked_at": "2026-12-10T22:37:08+00:00",
+    "linked_from": [
+      "papers/inference/13-sparse-attention/2020-2007.14062-big-bird-transformers-for-longer-sequences.md"
+    ],
+    "title": "A comprehensive comparison of deep learning-based compound-target interaction prediction models to unveil guiding design principles"
+  },
+  "processed_at": "2026-12-10T22:37:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-36238afaa6a8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

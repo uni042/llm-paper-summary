@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d14abeab78fc8af2-border-016",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.13509",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.13509",
+    "identity_tokens": [
+      "arXiv:2611.13509"
+    ],
+    "reason": "対象タスクと端末に合わせ微調整済み量子化SLMを自動構築するMobile AI Factoryは、推論エンジン・バックエンド別の実機測定で量子化構成を探索する点でオンデバイス推論と関連するが、主貢献はモデル構築パイプラインの自動化であり推論機構そのものではないためborderlineとした。",
+    "first_checked_at": "2026-12-10T22:37:12+00:00",
+    "last_checked_at": "2026-12-10T22:37:12+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2607.05475-is-your-npu-ready-for-llms-dissecting-the-hidden-efficiency-bottlenecks-.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Mobile AI Factory: Building Specialized Language Models for Your Mobile Device"
+  },
+  "processed_at": "2026-12-10T22:37:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d14abeab78fc",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

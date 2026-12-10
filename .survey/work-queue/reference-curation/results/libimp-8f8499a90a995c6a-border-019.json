@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8f8499a90a995c6a-border-019",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2309.11042",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2309.11042",
+    "identity_tokens": [
+      "arXiv:2309.11042"
+    ],
+    "reason": "小規模言語モデルにタスク別アダプタの混合Mixture-of-Task-Adaptersを組み込むALTERは、1B未満モデルで複数NLPタスクを同時処理する構成として条件付き計算と関連するが、主眼は多タスク学習の精度であり推論サービングの機構ではないためborderlineとした。",
+    "first_checked_at": "2026-12-10T22:37:10+00:00",
+    "last_checked_at": "2026-12-10T22:37:10+00:00",
+    "linked_from": [
+      "papers/inference/12-moe-parallelism-communication/2021-2101.03961-switch-transformers-scaling-to-trillion-parameter-models-with-simple-and.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Making Small Language Models Better Multi-task Learners with Mixture-of-Task-Adapters"
+  },
+  "processed_at": "2026-12-10T22:37:10+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8f8499a90a99",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
