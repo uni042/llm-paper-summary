@@ -2,9 +2,9 @@
   "schema_version": 2,
   "artifact_type": "discovery_run",
   "worker_id": "muse",
-  "run_key": "muse-20261210-dC-r04::chunk-0001-of-0003",
+  "run_key": "muse-20261210-dC-r04::provider-gap",
   "reference_main_sha": "ec23da4c4a100ba4cfd6e8ef8ba1d20749febae5",
-  "record_count": 20,
+  "record_count": 15,
   "records": [
     {
       "classification": "accept",
@@ -142,36 +142,6 @@
       "worklist_rank": 102
     },
     {
-      "classification": "borderline",
-      "canonical_id": "DOI:10.1145/3676536.3676790",
-      "identity_tokens": [
-        "DOI:10.1145/3676536.3676790"
-      ],
-      "title": "FlexInt: A New Number Format for Robust Sub-8-Bit Neural Network Inference",
-      "reason": "8ビット以下のNN推論向け新数値形式FlexIntは量子化推論の表現効率に関わるが、対象は汎用DNNでありLLM推論での検証や機構は示されないためborderlineとした。",
-      "source_url": "https://doi.org/10.1145/3676536.3676790",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-10T07:20:00+09:00",
-      "last_checked_at": "2026-12-10T07:20:00+09:00",
-      "linked_from": [],
-      "worklist_rank": 116
-    },
-    {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2608.30922",
-      "identity_tokens": [
-        "arXiv:2608.30922"
-      ],
-      "title": "CARVE: Verified Expansion for Variable-Length Generation in Diffusion Language Models",
-      "reason": "拡散言語モデルの固定長キャンバスによる計算浪費に対し検証付き可変長生成を行うCARVEはデコード効率に関わるが、対象はマスク拡散LMの生成品質・長さ制御が主眼のためborderlineとした。",
-      "source_url": "https://arxiv.org/abs/2608.30922",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-10T07:20:00+09:00",
-      "last_checked_at": "2026-12-10T07:20:00+09:00",
-      "linked_from": [],
-      "worklist_rank": 142
-    },
-    {
       "classification": "accept",
       "canonical_id": "DOI:10.1145/3719276.3727954",
       "identity_tokens": [
@@ -232,21 +202,6 @@
       "worklist_rank": 146
     },
     {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2609.34170",
-      "identity_tokens": [
-        "arXiv:2609.34170"
-      ],
-      "title": "RAVEL: Asynchronous Rolling Inference for Flow-Based Vision-Language-Action Models",
-      "reason": "VLAモデルのVLM符号化と多段階行動生成の遅延を非同期ローリング推論で下げるRAVELは推論フレームワークだが、対象はロボット制御応用でありLLMサービングへの貢献は間接的なためborderlineとした。",
-      "source_url": "https://arxiv.org/abs/2609.34170",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-10T07:20:00+09:00",
-      "last_checked_at": "2026-12-10T07:20:00+09:00",
-      "linked_from": [],
-      "worklist_rank": 147
-    },
-    {
       "classification": "accept",
       "canonical_id": "arXiv:2610.28385",
       "identity_tokens": [
@@ -275,40 +230,28 @@
       "last_checked_at": "2026-12-10T07:20:00+09:00",
       "linked_from": [],
       "worklist_rank": 149
-    },
-    {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2411.19114",
-      "identity_tokens": [
-        "arXiv:2411.19114"
-      ],
-      "title": "PREBA: A Hardware/Software Co-Design for Multi-Instance GPU based AI Inference Servers",
-      "reason": "MIG利用AI推論サーバの前処理ボトルネックをFPGA加速で解くPREBAは推論サーバ基盤を扱うが、対象は汎用AI推論でありLLM特有の機構ではないためborderlineとした。",
-      "source_url": "https://arxiv.org/abs/2411.19114",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-10T07:20:00+09:00",
-      "last_checked_at": "2026-12-10T07:20:00+09:00",
-      "linked_from": [],
-      "worklist_rank": 150
-    },
-    {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2510.17543",
-      "identity_tokens": [
-        "arXiv:2510.17543"
-      ],
-      "title": "Reliable Inference in Edge-Cloud Model Cascades via Conformal Alignment",
-      "reason": "エッジ-クラウド間のモデルカスケードで条件付きカバレッジを保つconformal alignmentは推論カスケード設計だが、対象は汎用予測でありLLM推論への適用は示されないためborderlineとした。",
-      "source_url": "https://arxiv.org/abs/2510.17543",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-10T07:20:00+09:00",
-      "last_checked_at": "2026-12-10T07:20:00+09:00",
-      "linked_from": [],
-      "worklist_rank": 151
     }
   ],
   "parent_run_key": "muse-20261210-dC-r04",
   "chunk_index": 1,
   "chunk_count": 3,
-  "source_record_count": 60
+  "source_record_count": 60,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261210-discC-r04--chunk-0001-of-0003.json",
+  "provider_gap_ids": [
+    "DOI:10.1109/cai64502.2025.00064",
+    "DOI:10.1109/cicc65509.2026.11509572",
+    "DOI:10.1109/isocc66390.2025.11329950",
+    "DOI:10.1109/iwqos70441.2026.11661239",
+    "DOI:10.1145/3676536.3697132",
+    "DOI:10.1145/3718958.3750481",
+    "DOI:10.1145/3719276.3727954",
+    "DOI:10.1145/3737902.3768360",
+    "DOI:10.1145/3770743.3804172",
+    "arXiv:2405.16241",
+    "arXiv:2506.01151",
+    "arXiv:2511.18504",
+    "arXiv:2610.28385",
+    "arXiv:2611.08133",
+    "arXiv:2611.12956"
+  ]
 }

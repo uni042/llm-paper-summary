@@ -1,0 +1,145 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261210-dC-r03::provider-gap",
+  "reference_main_sha": "ec23da4c4a100ba4cfd6e8ef8ba1d20749febae5",
+  "record_count": 8,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/ISCC70364.2026.11740050",
+      "identity_tokens": [
+        "DOI:10.1109/ISCC70364.2026.11740050"
+      ],
+      "title": "TQA-PIM: Long-Context LLMs Acceleration with Adaptive-Threshold Selection and Partial Quantization on PIM",
+      "reason": "長文脈LLMの注意がメモリ律速になる問題に、PIM上で適応閾値ブロック選択と部分量子化を組み合わせるTQA-PIMを提案し、長文脈推論高速化へ直接貢献するためacceptとした。",
+      "source_url": "https://doi.org/10.1109/ISCC70364.2026.11740050",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T07:20:00+09:00",
+      "last_checked_at": "2026-12-10T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 68
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1145/3770743.3804335",
+      "identity_tokens": [
+        "DOI:10.1145/3770743.3804335"
+      ],
+      "title": "CAPA: Convertibility-Aware Mixed-Precision Accelerator for Asymmetric GEMM in Weight-Only Quantized LLMs",
+      "reason": "重みのみ量子化LLMの非対称GEMM向けに変換可能性を考慮した混合精度アクセラレータCAPAを提案し、量子化LLM実行の蓄積オーバーヘッド削減を対象とするためacceptとした。",
+      "source_url": "https://doi.org/10.1145/3770743.3804335",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T07:20:00+09:00",
+      "last_checked_at": "2026-12-10T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 69
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2601.06959",
+      "identity_tokens": [
+        "arXiv:2601.06959"
+      ],
+      "title": "HAS-VQ: Hessian-Adaptive Sparse Vector Quantization for High-Fidelity LLM Compression",
+      "reason": "Hessian感度で外れ値を分離する疎ベクトル量子化HAS-VQで小規模LLMの高忠実圧縮を行い、資源制約デバイスへのLLM配備向け後訓練量子化として直接貢献するためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2601.06959",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T07:20:00+09:00",
+      "last_checked_at": "2026-12-10T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 70
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.09522",
+      "identity_tokens": [
+        "arXiv:2611.09522"
+      ],
+      "title": "Atik: A Shared-Mesh Transformer Accelerator for RISC-V",
+      "reason": "共有メッシュ型固定小数点MACアレイで行列積とdense attentionをオンラインsoftmax付きで実行するRISC-V向けTransformer推論アクセラレータAtikを提案し、推論カーネル実行を直接高速化するためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2611.09522",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T07:20:00+09:00",
+      "last_checked_at": "2026-12-10T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 72
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1145/3701034",
+      "identity_tokens": [
+        "DOI:10.1145/3701034"
+      ],
+      "title": "A Cascaded ReRAM-based Crossbar Architecture for Transformer Neural Network Acceleration",
+      "reason": "ReRAMクロスバーのカスケード構成でTransformerのMatMul依存関係と中間結果書き戻し問題を扱うPIMアクセラレータを提案し、Transformer推論のメモリ内演算を直接対象とするためacceptとした。",
+      "source_url": "https://doi.org/10.1145/3701034",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T07:20:00+09:00",
+      "last_checked_at": "2026-12-10T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 73
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1145/3649476.3658732",
+      "identity_tokens": [
+        "DOI:10.1145/3649476.3658732"
+      ],
+      "title": "A DRAM-based Near-Memory Architecture for Accelerated and Energy-Efficient Execution of Transformers",
+      "reason": "DRAMバンク近傍に演算ユニットを置くPACT-3DでTransformer実行のデータ移動を削減し、遅延1.7倍・エネルギー効率18.7倍の改善を報告する近メモリアーキテクチャのためacceptとした。",
+      "source_url": "https://doi.org/10.1145/3649476.3658732",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T07:20:00+09:00",
+      "last_checked_at": "2026-12-10T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 74
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2411.06251",
+      "identity_tokens": [
+        "arXiv:2411.06251"
+      ],
+      "title": "Quasi-random Multi-Sample Inference for Large Language Models",
+      "reason": "LLMの暗黙の算術符号帳を利用するarithmetic samplingで複数サンプル生成を並列化する多サンプル推論デコード手法を検討し、デコード方式そのものへの貢献が具体的なためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2411.06251",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T07:20:00+09:00",
+      "last_checked_at": "2026-12-10T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 75
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/LCA.2025.3535470",
+      "identity_tokens": [
+        "DOI:10.1109/LCA.2025.3535470"
+      ],
+      "title": "RoPIM: A Processing-in-Memory Architecture for Accelerating Rotary Positional Embedding in Transformer Models",
+      "reason": "長系列でオーバーヘッドが大きいRotary Positional EmbeddingをProcessing-in-Memoryで高速化するRoPIMを提案し、Transformer推論の位置埋め込み演算を直接対象とするためacceptとした。",
+      "source_url": "https://doi.org/10.1109/LCA.2025.3535470",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T07:20:00+09:00",
+      "last_checked_at": "2026-12-10T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 76
+    }
+  ],
+  "parent_run_key": "muse-20261210-dC-r03",
+  "chunk_index": 3,
+  "chunk_count": 3,
+  "source_record_count": 60,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261210-discC-r03--chunk-0003-of-0003.json",
+  "provider_gap_ids": [
+    "DOI:10.1109/iscc70364.2026.11740050",
+    "DOI:10.1109/lca.2025.3535470",
+    "DOI:10.1145/3649476.3658732",
+    "DOI:10.1145/3701034",
+    "DOI:10.1145/3770743.3804335",
+    "arXiv:2411.06251",
+    "arXiv:2601.06959",
+    "arXiv:2611.09522"
+  ]
+}
