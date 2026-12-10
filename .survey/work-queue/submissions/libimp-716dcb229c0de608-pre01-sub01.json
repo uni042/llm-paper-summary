@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Hero: Hybrid Edge Routing for In-Browser Small Language Models",
+      "source_url": "https://doi.org/10.1109/ACSOS69738.2026.00041",
+      "year": 2026,
+      "published": "2026-09-01",
+      "venue": "International Conference on Autonomic Computing and Self-Organizing Systems",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Recent advances in Small Language Models (SLMs) have enabled on-device inference directly within browser environments via the WebGPU API. While SLMs offer privacy and cost advantages, the latency-accuracy tradeoffs of in-browser execution compared to cloud-based Large Language Models (LLMs) remain underexplored. In this paper, we first empirically verify the hypothesis that in-browser SLM on high-end consumer hardware offers competitive cost-quality performance due to its linear scalability in prompt length. We design Hero, a Hybrid Edge ROuting system, which opportunistically routes the inference requests to both Cloud LLM and in-browser SLM, based on the estimated context queue through Thompson sampling. Evaluation via simulation and a prototype system demonstrates that Hero achieves an average response time of less than one second under workloads up to 100% higher than naive Round Robin baselines.",
+      "identifiers": [
+        "SemanticScholar:2eb9150c65058afce8460a1cbcc77f0961ed2a63"
+      ],
+      "semantic_scholar_id": "2eb9150c65058afce8460a1cbcc77f0961ed2a63",
+      "doi": "10.1109/ACSOS69738.2026.00041",
+      "canonical_id": "DOI:10.1109/ACSOS69738.2026.00041",
+      "authors": [
+        "Philip Kehl",
+        "Fabian Hüni",
+        "Basile Lewandowski",
+        "L. Chen"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 100,
+        "matched_prestigious_venue": null
+      },
+      "reason": "HeroはWebGPUによるブラウザ内オンデバイス推論（SLM）とクラウドLLMの間で、文脈キューの推定に基づくThompson samplingで推論リクエストを機会的にルーティングするハイブリッドエッジルーティングシステムであり、プロトタイプ評価で平均応答時間1秒未満を示しており、推論配置・ルーティングへの直接の技術的貢献が要旨で具体的に確認できるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-716dcb229c0d",
+    "round": "libimp-716dcb229c0de608-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-716dcb229c0de608-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-716dcb229c0de608-pre01.json",
+    "receipt": "sha256:752a293329ee0cedc33c1256acdfb62a96569b8fe869ff7e1dbbe3a584f0f6bc"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-716dcb229c0d",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

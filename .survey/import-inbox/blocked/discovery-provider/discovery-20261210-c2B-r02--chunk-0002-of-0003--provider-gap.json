@@ -1,0 +1,35 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261210-c2B-r02::provider-gap",
+  "reference_main_sha": "7d190ce5efa71d3bf80a9eee82bf19e2d88c4f85",
+  "record_count": 1,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1145/3770743.3803908",
+      "identity_tokens": [
+        "DOI:10.1145/3770743.3803908"
+      ],
+      "title": "Optimizing Dynamic-Shape Neural Networks: A Unified Approach to Adaptive Tuning",
+      "reason": "DyTunerは動的形状ニューラルネットワークの演算子を形状適応的にチューニングし、冗長なカーネルコンパイルを避けてBladeDISCやTorchInductor比で最大1.64倍の高速化を示す実行最適化基盤であり、変長入力を扱う推論実行への直接の貢献が確認できるためacceptとした。",
+      "source_url": "https://doi.org/10.1145/3770743.3803908",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:10:00+09:00",
+      "last_checked_at": "2026-12-10T17:10:00+09:00",
+      "linked_from": [
+        "papers/inference/09-kernel-runtime-compilation/2025-2506.22169-mcfuser-high-performance-and-rapid-fusion-of-memory-bound-compute-intens.md"
+      ],
+      "worklist_rank": 359
+    }
+  ],
+  "parent_run_key": "muse-20261210-c2B-r02",
+  "chunk_index": 2,
+  "chunk_count": 3,
+  "source_record_count": 49,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261210-c2B-r02--chunk-0002-of-0003.json",
+  "provider_gap_ids": [
+    "DOI:10.1145/3770743.3803908"
+  ]
+}
