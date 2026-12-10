@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0318416702a4cbd3-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.18015",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.18015",
+    "identity_tokens": [
+      "arXiv:2605.18015"
+    ],
+    "reason": "LogRouterは自己ホスト型・資源制約環境のログ質問応答で、クエリを大規模LLMへ無差別に流さず2段階ルーティングで処理する実運用システムであり、ルーティングによる推論コスト削減が主題の一つだが、対象はログ分析という特定応用への適用が中心のためborderlineとした。",
+    "first_checked_at": "2026-12-10T12:41:29+00:00",
+    "last_checked_at": "2026-12-10T12:41:29+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2305.05176-frugalgpt-how-to-use-large-language-models-while-reducing-cost-and-impro.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "LogRouter: Adaptive Two-Level LLM Routing for Log Question Answering in Big Data Systems"
+  },
+  "processed_at": "2026-12-10T12:41:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0318416702a4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

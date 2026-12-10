@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-10T12:39:44+00:00",
-  "record_count": 14844,
+  "updated_at": "2026-12-10T12:41:36+00:00",
+  "record_count": 14865,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -237056,6 +237056,321 @@
       ],
       "borderline_recheck_count": 0,
       "title": "SkaaS: A Skill-as-a-Service Architecture for Stateful Service Reasoning in Manual Procedures via FSM-Constrained Multimodal LLMs"
+    },
+    "arXiv:2605.18015": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.18015",
+      "identity_tokens": [
+        "arXiv:2605.18015"
+      ],
+      "reason": "LogRouterは自己ホスト型・資源制約環境のログ質問応答で、クエリを大規模LLMへ無差別に流さず2段階ルーティングで処理する実運用システムであり、ルーティングによる推論コスト削減が主題の一つだが、対象はログ分析という特定応用への適用が中心のためborderlineとした。",
+      "first_checked_at": "2026-12-10T12:41:29+00:00",
+      "last_checked_at": "2026-12-10T12:41:29+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2305.05176-frugalgpt-how-to-use-large-language-models-while-reducing-cost-and-impro.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LogRouter: Adaptive Two-Level LLM Routing for Log Question Answering in Big Data Systems"
+    },
+    "arXiv:2605.20170": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.20170",
+      "identity_tokens": [
+        "arXiv:2605.20170"
+      ],
+      "reason": "KoReは知識グラフの1ホップ部分グラフをコンパクトな離散知識トークンに符号化してLLMへ注入し、トークン使用量を最大10分の1に削減する手法であり、トークン削減は推論コストに関わるが、主題は知識表現とグラウンディングであって推論機構そのものではないためborderlineとした。",
+      "first_checked_at": "2026-12-10T12:41:30+00:00",
+      "last_checked_at": "2026-12-10T12:41:30+00:00",
+      "linked_from": [
+        "papers/training/01-training-offload-memory-systems/2019-1910.02054-zero.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "KoRe: Compact Knowledge Representations for Large Language Models"
+    },
+    "arXiv:2605.29612": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.29612",
+      "identity_tokens": [
+        "arXiv:2605.29612"
+      ],
+      "reason": "CONCATは学習不要のコンセンサス・信頼度駆動チーム編成でLLMマルチエージェント間の通信を間引き、平均レイテンシを50.1%削減するフレームワークであり、推論時の通信オーバーヘッド削減という効率化要素はあるが、対象はエージェント協調の編成手法でありサービング基盤への貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-10T12:41:30+00:00",
+      "last_checked_at": "2026-12-10T12:41:30+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "CONCAT: Consensus- and Confidence-Driven Ad Hoc Teaming for Efficient LLM-Based Multi-Agent Systems"
+    },
+    "arXiv:2605.31564": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.31564",
+      "identity_tokens": [
+        "arXiv:2605.31564"
+      ],
+      "reason": "マスク拡散言語モデル（MDLM）の生成軌跡、すなわち反復デコードでどのトークンからアンマスクされるかを体系的に分析した研究であり、拡散型デコード過程に直接関わる分析だが、貢献は生成順序の実証分析に留まり推論高速化等の機構提案ではないためborderlineとした。",
+      "first_checked_at": "2026-12-10T12:41:30+00:00",
+      "last_checked_at": "2026-12-10T12:41:30+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-0bc18ef37a7d-mask-predict-parallel-decoding-of-conditional-masked-language-models.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "What Gets Unmasked First? Trajectory Analysis of Diffusion Models for Graph-to-Text Generation"
+    },
+    "DOI:10.1109/aiiot68874.2026.11569542": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/aiiot68874.2026.11569542",
+      "identity_tokens": [
+        "DOI:10.1109/aiiot68874.2026.11569542"
+      ],
+      "reason": "分散IoTにおけるLLM統合とエッジ知能の収束を論じ量子化や構造化プルーニングにも触れるが、概念・展望中心の論考で具体的な推論機構の実装と評価は要旨で確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-10T12:41:31+00:00",
+      "last_checked_at": "2026-12-10T12:41:31+00:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2017-1712.05889-ray-a-distributed-framework-for-emerging-ai-applications.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Convergence of LLM Integration and Edge Intelligence in Decentralized IoT Ecosystems"
+    },
+    "DOI:10.1109/aiotc71250.2026.11688751": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/aiotc71250.2026.11688751",
+      "identity_tokens": [
+        "DOI:10.1109/aiotc71250.2026.11688751"
+      ],
+      "reason": "CECLはクラウドMLLMを教師としてエッジ側の小型MLLMを不確実性に基づく通信と重み圧縮で協調学習させる枠組みで、エッジ配置を前提とするものの貢献は推論ではなく学習過程にあるためborderlineとした。",
+      "first_checked_at": "2026-12-10T12:41:31+00:00",
+      "last_checked_at": "2026-12-10T12:41:31+00:00",
+      "linked_from": [
+        "papers/inference/08-edge-on-device-llm-systems/2025-d6d0a70f5bc4-edgeshard-efficient-llm-inference-via-collaborative-edge-computing.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Cloud-Edge Collaborative Learning for Edge Multimodal Large Language Models"
+    },
+    "DOI:10.1109/ccnc65079.2026.11366498": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ccnc65079.2026.11366498",
+      "identity_tokens": [
+        "DOI:10.1109/ccnc65079.2026.11366498"
+      ],
+      "reason": "SLAFは消費者ロボット向けに推論あたりエネルギー等の指標と評価プロトコルを備えた持続可能性の概念フレームワークであり、実装と実測による推論システムの貢献は確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-10T12:41:31+00:00",
+      "last_checked_at": "2026-12-10T12:41:31+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2301.00774-sparsegpt-massive-language-models-can-be-accurately-pruned-in-one-shot.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Language-Driven Autonomy for Sustainable Consumer Robotics: Toward Energy- and Data-Efficient LLM Reasoning"
+    },
+    "DOI:10.1109/i3ctcon68242.2026.11508042": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/i3ctcon68242.2026.11508042",
+      "identity_tokens": [
+        "DOI:10.1109/i3ctcon68242.2026.11508042"
+      ],
+      "reason": "HyPEは位置符号化を注意の幾何として統一し絶対・相対・距離バイアスを混合する枠組みでTransformerの構成要素に関するものだが、評価は小規模な分類等でLLM推論システムへの具体的な適用は確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-10T12:41:31+00:00",
+      "last_checked_at": "2026-12-10T12:41:31+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2001.04451-reformer-the-efficient-transformer.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "HyPE: A Unified Geometric Framework for Positional Encodings in Transformer Architectures"
+    },
+    "DOI:10.1109/icmla61862.2024.00110": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icmla61862.2024.00110",
+      "identity_tokens": [
+        "DOI:10.1109/icmla61862.2024.00110"
+      ],
+      "reason": "重みのビット破損に対する選択的保護を分散ストレージやモデル並列の配置へ拡張する研究はモデルの保存信頼性に関するものであり、推論実行の機構ではなく対象モデルもCLIP等に留まるためborderlineとした。",
+      "first_checked_at": "2026-12-10T12:41:31+00:00",
+      "last_checked_at": "2026-12-10T12:41:31+00:00",
+      "linked_from": [
+        "papers/inference/01-offload-hierarchical-memory/2021-2110.03888-m6-10t-a-sharing-delinking-paradigm-for-efficient-multi-trillion-paramet.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Generalizing Functional Error Correction for Language and Vision-Language Models"
+    },
+    "DOI:10.1109/icnc68183.2026.11416906": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icnc68183.2026.11416906",
+      "identity_tokens": [
+        "DOI:10.1109/icnc68183.2026.11416906"
+      ],
+      "reason": "E3-Guarded Generationは根拠付け・含意・実行可能検証と投機的検証デコーディングを束ねたハルシネーション低減の理論的枠組みで、生成過程の制御に触れるものの実験的検証やシステム実装は要旨で確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-10T12:41:31+00:00",
+      "last_checked_at": "2026-12-10T12:41:31+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "E³-Guarded Generation: Provably Mitigating Hallucinations in Large Language Models"
+    },
+    "DOI:10.1109/icrai70912.2026.11551964": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icrai70912.2026.11551964",
+      "identity_tokens": [
+        "DOI:10.1109/icrai70912.2026.11551964"
+      ],
+      "reason": "Jetson Orin Nano上で5種のローカルVLMの遅延・スループット・消費電力を実測する研究はオンデバイス推論の計測だが、新規な推論機構の提案はなく視覚支援応用の評価が中心のためborderlineとした。",
+      "first_checked_at": "2026-12-10T12:41:31+00:00",
+      "last_checked_at": "2026-12-10T12:41:31+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2026-2601.14277-which-quantization-should-i-use-a-unified-evaluation-of-llama-cpp-quanti.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Benchmarking Local Vision-Language Models on an Edge Device for the Visually Impaired"
+    },
+    "DOI:10.1109/icws72778.2026.11718616": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icws72778.2026.11718616",
+      "identity_tokens": [
+        "DOI:10.1109/icws72778.2026.11718616"
+      ],
+      "reason": "Surgical Debiasing Agentは推論時にトークン・スパン単位の帰属からバイアスへ介入し監査証跡を残す制御層だが、目的は公平性であり推論システムの効率や機構への貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-10T12:41:31+00:00",
+      "last_checked_at": "2026-12-10T12:41:31+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2405.21060-transformers-are-ssms-generalized-models-and-efficient-algorithms-throug.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Beyond Static Guardrails: Auditable Surgical Output Control for Agentic LLM Workflows"
+    },
+    "DOI:10.1109/tensymp68909.2026.11704070": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tensymp68909.2026.11704070",
+      "identity_tokens": [
+        "DOI:10.1109/tensymp68909.2026.11704070"
+      ],
+      "reason": "ATCEはトークン予算と位置バイアスを意識した階層的文脈組み立てで文脈管理の遅延を下げるが、個人化システム全体の提案の中の一要素であり推論機構としての具体性は限られるためborderlineとした。",
+      "first_checked_at": "2026-12-10T12:41:32+00:00",
+      "last_checked_at": "2026-12-10T12:41:32+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2504.19413-mem0-building-production-ready-ai-agents-with-scalable-long-term-memory.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Centralized Behavior Aware AI Context Management Framework: An MCP Inspired Cross-Platform LLM Personalization System"
+    },
+    "DOI:10.1117/12.3094391": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1117/12.3094391",
+      "identity_tokens": [
+        "DOI:10.1117/12.3094391"
+      ],
+      "reason": "木平均による8ビット量子化行列積の高速化は量子化推論のカーネル技術だが、検証はLeNetやResNet等のCNNに限られLLM推論への適用は要旨で確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-10T12:41:32+00:00",
+      "last_checked_at": "2026-12-10T12:41:32+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2211.10438-smoothquant-accurate-and-efficient-post-training-quantization-for-large-language-models.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Fast approximate matrix multiplication for 8-bit neural networks using tree averaging"
+    },
+    "DOI:10.1145/3774904.3792179": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3774904.3792179",
+      "identity_tokens": [
+        "DOI:10.1145/3774904.3792179"
+      ],
+      "reason": "LongRankerはtop-k注意プルーニングと文書内外の階層的位置符号化で長文脈リストワイズ再ランキングを1パス化し計算量とLLM呼び出しを減らすが、再ランキング専用の設計が中心で汎用の推論機構とは言い切れないためborderlineとした。",
+      "first_checked_at": "2026-12-10T12:41:32+00:00",
+      "last_checked_at": "2026-12-10T12:41:32+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2112.07916-longt5-efficient-text-to-text-transformer-for-long-sequences.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LongRanker: Efficient One-Pass Document Reranking with Long-Context Large Language Models"
+    },
+    "DOI:10.1145/3840382": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3840382",
+      "identity_tokens": [
+        "DOI:10.1145/3840382"
+      ],
+      "reason": "CMCSは実行フィードバックとモデル間の引き継ぎで複数LLMが協調してコード生成を行う推論時の連携枠組みだが、目的は生成精度でありコスト分析も副次的なためborderlineとした。",
+      "first_checked_at": "2026-12-10T12:41:32+00:00",
+      "last_checked_at": "2026-12-10T12:41:32+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2203.07814-competition-level-code-generation-with-alphacode.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Cross-Model Collaboration for Enhancing LLM-Based Code Generation"
+    },
+    "DOI:10.3390/electronics15081664": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.3390/electronics15081664",
+      "identity_tokens": [
+        "DOI:10.3390/electronics15081664"
+      ],
+      "reason": "Dockerコンテナ環境のログ相関分析にローカル配置のMoE LLMを用いる相関認識型脅威検出フレームワークであり、ローカルLLM運用に触れるものの、主目的はセキュリティ監視への応用で、推論機構そのものへの技術的貢献は要旨では薄いためborderlineとした。",
+      "first_checked_at": "2026-12-10T12:41:35+00:00",
+      "last_checked_at": "2026-12-10T12:41:35+00:00",
+      "linked_from": [
+        "papers/inference/12-moe-parallelism-communication/2021-2101.03961-switch-transformers-scaling-to-trillion-parameter-models-with-simple-and.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Framework for Semantic Threat Detection in Docker Container Environments with Local MoE LLMs"
+    },
+    "DOI:10.3390/en19225522": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.3390/en19225522",
+      "identity_tokens": [
+        "DOI:10.3390/en19225522"
+      ],
+      "reason": "スマート製造へのLLM導入の正味エネルギー収支を系統レビューした研究で、言語モデルの環境フットプリント（学習・利用時の消費）に関する497件の研究も対象に含むが、対象は製造応用の持続可能性評価が中心で、推論システムへの直接の技術的貢献は確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-10T12:41:35+00:00",
+      "last_checked_at": "2026-12-10T12:41:35+00:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2025-e7e57b78f540-a-deployment-aware-framework-for-carbon-and-water-efficient-llm-serving.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Net-Sustainable LLM Interfaces for Energy-Aware Smart Manufacturing: A Systematic Review and Research Agenda"
+    },
+    "arXiv:2603.15647": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.15647",
+      "identity_tokens": [
+        "arXiv:2603.15647"
+      ],
+      "reason": "凍結したLLMへのオンライン・プロンプトルーティングで社会的アライメントを適応させる手法であり、推論時のルーティング機構を用いるものの、目的は安全性アライメントの適応であって推論効率・サービングへの貢献は要旨では限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-10T12:41:35+00:00",
+      "last_checked_at": "2026-12-10T12:41:35+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2502.08773-universal-model-routing-for-efficient-llm-inference.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Steering Frozen LLMs: Adaptive Social Alignment via Online Prompt Routing"
+    },
+    "arXiv:2603.22784": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.22784",
+      "identity_tokens": [
+        "arXiv:2603.22784"
+      ],
+      "reason": "Caterpillar of Thoughtsはテスト時計算の最適構造を理論化し、生成回数を削減するテスト時アルゴリズムCaTを提案するが、主題は推論（reasoning）アルゴリズムの理論であり、デコード実行系への実装的貢献は要旨では限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-10T12:41:35+00:00",
+      "last_checked_at": "2026-12-10T12:41:35+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Caterpillar of Thoughts: The Optimal Test-Time Algorithm for Large Language Models"
+    },
+    "arXiv:2604.01235": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.01235",
+      "identity_tokens": [
+        "arXiv:2604.01235"
+      ],
+      "reason": "構造化LLMルーティングを生成スタック全体の負担配分問題として捉え、48構成・15,552リクエストの全因子ベンチマークでバックエンド依存性を示す研究であり、ルーティングは推論運用に近いが、貢献の中心は評価方法論と展開指針であってサービング機構そのものではないためborderlineとした。",
+      "first_checked_at": "2026-12-10T12:41:35+00:00",
+      "last_checked_at": "2026-12-10T12:41:35+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2310.03094-large-language-model-cascades-with-mixture-of-thought-representations-fo.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Runtime Burden Allocation for Structured LLM Routing in Agentic Expert Systems: A Full-Factorial Cross-Backend Methodology"
     }
   }
 }

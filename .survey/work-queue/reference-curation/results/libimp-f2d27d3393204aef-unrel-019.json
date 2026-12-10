@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f2d27d3393204aef-unrel-019",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2605.00435",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2605.00435",
+    "identity_tokens": [
+      "arXiv:2605.00435"
+    ],
+    "reason": "LLM生成のモード崩壊を幾何学的正則化の観点で捉え直す研究であり、対象は生成ダイナミクスの理論的分析で、推論システムへの技術的貢献は要旨から確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T12:41:36+00:00",
+    "last_checked_at": "2026-12-10T12:41:36+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2312.00752-mamba-selective-state-space-linear-time-inference.md"
+    ],
+    "title": "Escaping Mode Collapse in LLM Generation via Geometric Regulation"
+  },
+  "processed_at": "2026-12-10T12:41:36+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f2d27d339320",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

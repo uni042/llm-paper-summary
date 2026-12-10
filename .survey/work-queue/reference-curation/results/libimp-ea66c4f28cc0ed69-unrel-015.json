@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ea66c4f28cc0ed69-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2307.11316",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2307.11316",
+    "identity_tokens": [
+      "arXiv:2307.11316"
+    ],
+    "reason": "事前学習済み言語モデルにタスク解決と自己キャリブレーション（信頼度推定）を両立させる学習手法の研究であり、対象はモデルの較正であって推論システムへの技術的貢献は要旨から確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T12:41:35+00:00",
+    "last_checked_at": "2026-12-10T12:41:35+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2020-2012.14682-cascadebert-accelerating-inference-of-pre-trained-language-models-via-ca.md"
+    ],
+    "title": "Making Pre-trained Language Models both Task-solvers and Self-calibrators"
+  },
+  "processed_at": "2026-12-10T12:41:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ea66c4f28cc0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

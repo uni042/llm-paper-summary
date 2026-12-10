@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-08d0765f517c80ed-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2603.19268",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2603.19268",
+    "identity_tokens": [
+      "arXiv:2603.19268"
+    ],
+    "reason": "タイトル先行走査の対象で、燃焼分野専用LLMの構築・最適化という燃焼工学応用がタイトルで明示されており、LLM推論システムとは異分野の主題であることがタイトルだけで明白なためunrelatedとした。",
+    "first_checked_at": "2026-12-10T12:41:30+00:00",
+    "last_checked_at": "2026-12-10T12:41:30+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2025-2510.18234-deepseek-ocr-contexts-optical-compression.md"
+    ],
+    "title": "Full-Stack Domain Enhancement for Combustion LLMs: Construction and Optimization"
+  },
+  "processed_at": "2026-12-10T12:41:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-08d0765f517c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

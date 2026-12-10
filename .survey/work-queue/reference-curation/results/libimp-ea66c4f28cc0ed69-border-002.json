@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ea66c4f28cc0ed69-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.3390/en19225522",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.3390/en19225522",
+    "identity_tokens": [
+      "DOI:10.3390/en19225522"
+    ],
+    "reason": "スマート製造へのLLM導入の正味エネルギー収支を系統レビューした研究で、言語モデルの環境フットプリント（学習・利用時の消費）に関する497件の研究も対象に含むが、対象は製造応用の持続可能性評価が中心で、推論システムへの直接の技術的貢献は確認できないためborderlineとした。",
+    "first_checked_at": "2026-12-10T12:41:35+00:00",
+    "last_checked_at": "2026-12-10T12:41:35+00:00",
+    "linked_from": [
+      "papers/inference/15-inference-simulation-emulation/2025-e7e57b78f540-a-deployment-aware-framework-for-carbon-and-water-efficient-llm-serving.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Net-Sustainable LLM Interfaces for Energy-Aware Smart Manufacturing: A Systematic Review and Research Agenda"
+  },
+  "processed_at": "2026-12-10T12:41:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ea66c4f28cc0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

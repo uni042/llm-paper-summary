@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-dc674664e879a3b5-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.3340/jkns.2026.0029",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.3340/jkns.2026.0029",
+    "identity_tokens": [
+      "DOI:10.3340/jkns.2026.0029"
+    ],
+    "reason": "タイトル先行走査の対象で、小児脳神経外科におけるLLMという医療分野の論考がタイトルで明示されており、LLM推論システムとは異分野の主題であることがタイトルだけで明白なためunrelatedとした。",
+    "first_checked_at": "2026-12-10T12:41:35+00:00",
+    "last_checked_at": "2026-12-10T12:41:35+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+    ],
+    "title": "Large Language Model and Pediatric Neurosurgery - A Neurosurgeon’s Perspective on the Artificial Nervous System"
+  },
+  "processed_at": "2026-12-10T12:41:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-dc674664e879",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

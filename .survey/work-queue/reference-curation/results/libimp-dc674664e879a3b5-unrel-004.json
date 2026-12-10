@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-dc674664e879a3b5-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1145/3796315.3796333",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1145/3796315.3796333",
+    "identity_tokens": [
+      "DOI:10.1145/3796315.3796333"
+    ],
+    "reason": "タイトル先行走査の対象で、コールドスタート逐次推薦へのLLM由来意味グラフ利用という推薦応用がタイトルで明示されており、LLM推論システムとは異分野の主題であることがタイトルだけで明白なためunrelatedとした。",
+    "first_checked_at": "2026-12-10T12:41:35+00:00",
+    "last_checked_at": "2026-12-10T12:41:35+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2020-2001.04451-reformer-the-efficient-transformer.md"
+    ],
+    "title": "Enhancing Cold-Start Sequential Recommendation with Large Language Model-derived Semantic Graph and Semantic Distribution Alignment"
+  },
+  "processed_at": "2026-12-10T12:41:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-dc674664e879",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
