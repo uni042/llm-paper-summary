@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cef8c757260f7c52-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.14415",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.14415",
+    "identity_tokens": [
+      "arXiv:2612.14415",
+      "id:arXiv:2612.14415",
+      "url:https://arxiv.org/abs/2612.14415"
+    ],
+    "reason": "ProofKV: 多段推論QA向けに文書を証拠索引へ事前コンパイルし、証拠連鎖スコア順にKVバイト予算内のみプリフィルしてKV再利用を高速化する手法で、RAG/QA寄りだがKVメモリ管理を含む。",
+    "first_checked_at": "2026-12-10T17:42:51+00:00",
+    "last_checked_at": "2026-12-10T17:42:51+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "ProofKV: Compiling Complete Evidence Chains into Reusable KV Memory for Structured-Evidence QA"
+  },
+  "processed_at": "2026-12-10T17:42:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cef8c757260f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cef8c757260f7c52-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.14279",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.14279",
+    "identity_tokens": [
+      "arXiv:2612.14279",
+      "id:arXiv:2612.14279",
+      "url:https://arxiv.org/abs/2612.14279"
+    ],
+    "reason": "AtFree: ターゲットLLMの注意・KVに依存せずプリフィル前に重要チャンク群をCPUサーバー上のランク器で選別して入力長を削減する手法で、長文脈推論高速化だが入力選択寄り。",
+    "first_checked_at": "2026-12-10T17:42:51+00:00",
+    "last_checked_at": "2026-12-10T17:42:51+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "AtFree: Evidence Selection Before Prefill for Long-Context LLM Inference"
+  },
+  "processed_at": "2026-12-10T17:42:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cef8c757260f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

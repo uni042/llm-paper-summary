@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cef8c757260f7c52-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.14464",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.14464",
+    "identity_tokens": [
+      "arXiv:2612.14464",
+      "id:arXiv:2612.14464",
+      "url:https://arxiv.org/abs/2612.14464"
+    ],
+    "reason": "REFILL: マルチターンVLM向けにピクセル前枝刈りと中間層トークン選択後、隠れ状態から上層KVキャッシュを補完して次問で別トークンを再選択可能にする訓練不要手法（視覚トークン枝刈り系）。",
+    "first_checked_at": "2026-12-10T17:42:51+00:00",
+    "last_checked_at": "2026-12-10T17:42:51+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "REFILL: Post-Answer Cache Completion with Pixel Pre-Pruning for Efficient Multi-Turn Vision-Language Models"
+  },
+  "processed_at": "2026-12-10T17:42:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cef8c757260f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

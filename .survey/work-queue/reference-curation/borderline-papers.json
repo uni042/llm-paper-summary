@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-10T17:40:27+00:00",
-  "record_count": 14949,
+  "updated_at": "2026-12-10T17:42:52+00:00",
+  "record_count": 14956,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -216745,9 +216745,9 @@
         "id:arXiv:2612.10981",
         "url:https://arxiv.org/abs/2612.10981"
       ],
-      "reason": "Audits EdgeRock-4B constant-memory hybrid reasoning architecture with intervention probes and benchmark reanalysis while also reporting H100 serving throughput and speculative decode cost.",
+      "reason": "EdgeRock-4B: 固定メモリ型ハイブリッド推論モデルのRMA記憶監査とH100上でのバッチ1〜512・投機的デコード比較ベンチマークを含む診断・サービング評価研究。",
       "first_checked_at": "2026-12-08T22:20:42+00:00",
-      "last_checked_at": "2026-12-09T17:34:21+00:00",
+      "last_checked_at": "2026-12-10T17:42:51+00:00",
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Auditing and Extending Constant-Memory Hybrid Reasoning Models: Theory, Intervention-Based Diagnostics, and Transactional Serving on EdgeRock-4B"
@@ -234273,21 +234273,6 @@
       "borderline_recheck_count": 0,
       "title": "LLM-Based Automatic Architecture Optimization for AI Model HLS Implementation on FPGA"
     },
-    "arXiv:2612.10628": {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2612.10628",
-      "identity_tokens": [
-        "arXiv:2612.10628",
-        "id:arXiv:2612.10628",
-        "url:https://arxiv.org/abs/2612.10628"
-      ],
-      "reason": "StudentProbe evaluates whether teacher-calibrated feature caching and sparse attention survive distillation in few-step video diffusion models; video-diffusion-centric acceleration diagnostics.",
-      "first_checked_at": "2026-12-09T17:34:26+00:00",
-      "last_checked_at": "2026-12-09T17:34:26+00:00",
-      "linked_from": [],
-      "borderline_recheck_count": 0,
-      "title": "StudentProbe: What Survives Distillation in Training-Free Video Diffusion Acceleration"
-    },
     "arXiv:1701.00299": {
       "classification": "borderline",
       "canonical_id": "arXiv:1701.00299",
@@ -238623,6 +238608,128 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Thinking at the Right Size: Amortized Distillation Across Post-Trained LLMs"
+    },
+    "arXiv:2612.13120": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.13120",
+      "identity_tokens": [
+        "arXiv:2612.13120",
+        "id:arXiv:2612.13120",
+        "url:https://arxiv.org/abs/2612.13120"
+      ],
+      "reason": "vla-hip: AMD APU統合GPU (gfx1151) 向けに11種のVLA方策をHIPカーネルとビット一致参照ゲートで高速実行する推論エンジンだが、ロボティクスVLA特化のため境界。",
+      "first_checked_at": "2026-12-10T17:42:50+00:00",
+      "last_checked_at": "2026-12-10T17:42:50+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "vla-hip: Real-Time Vision-Language-Action Inference on an AMD APU with HIP Kernels and Reference-Gated Numerics"
+    },
+    "arXiv:2601.02663": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.02663",
+      "identity_tokens": [
+        "arXiv:2601.02663",
+        "id:arXiv:2601.02663",
+        "url:https://arxiv.org/abs/2601.02663"
+      ],
+      "reason": "Event-QAとCMVでワンショット対LangGraph計画エージェントの精度・エンドツーエンド遅延・トークン費用を実測比較したコスト/遅延ベンチマーク研究。",
+      "first_checked_at": "2026-12-10T17:42:51+00:00",
+      "last_checked_at": "2026-12-10T17:42:51+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "When Do Tools and Planning Help Large Language Models Think? A Cost- and Latency-Aware Benchmark"
+    },
+    "arXiv:2612.14712": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.14712",
+      "identity_tokens": [
+        "arXiv:2612.14712",
+        "id:arXiv:2612.14712",
+        "url:https://arxiv.org/abs/2612.14712"
+      ],
+      "reason": "Direct Mixture Optimization: ループ型言語モデルの終了確率分布を有限混合モデルのNLLで直接最適化する学習論だが、非同期厳密KVキャッシュ補完による適応デコード高速化も含むため境界。",
+      "first_checked_at": "2026-12-10T17:42:51+00:00",
+      "last_checked_at": "2026-12-10T17:42:51+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Direct Mixture Optimization: Your Looped Language Model is Secretly a Finite Mixture Model"
+    },
+    "arXiv:2612.14464": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.14464",
+      "identity_tokens": [
+        "arXiv:2612.14464",
+        "id:arXiv:2612.14464",
+        "url:https://arxiv.org/abs/2612.14464"
+      ],
+      "reason": "REFILL: マルチターンVLM向けにピクセル前枝刈りと中間層トークン選択後、隠れ状態から上層KVキャッシュを補完して次問で別トークンを再選択可能にする訓練不要手法（視覚トークン枝刈り系）。",
+      "first_checked_at": "2026-12-10T17:42:51+00:00",
+      "last_checked_at": "2026-12-10T17:42:51+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "REFILL: Post-Answer Cache Completion with Pixel Pre-Pruning for Efficient Multi-Turn Vision-Language Models"
+    },
+    "arXiv:2612.14415": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.14415",
+      "identity_tokens": [
+        "arXiv:2612.14415",
+        "id:arXiv:2612.14415",
+        "url:https://arxiv.org/abs/2612.14415"
+      ],
+      "reason": "ProofKV: 多段推論QA向けに文書を証拠索引へ事前コンパイルし、証拠連鎖スコア順にKVバイト予算内のみプリフィルしてKV再利用を高速化する手法で、RAG/QA寄りだがKVメモリ管理を含む。",
+      "first_checked_at": "2026-12-10T17:42:51+00:00",
+      "last_checked_at": "2026-12-10T17:42:51+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "ProofKV: Compiling Complete Evidence Chains into Reusable KV Memory for Structured-Evidence QA"
+    },
+    "arXiv:2612.14376": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.14376",
+      "identity_tokens": [
+        "arXiv:2612.14376",
+        "id:arXiv:2612.14376",
+        "url:https://arxiv.org/abs/2612.14376"
+      ],
+      "reason": "AuthorityKV: スコアベースのKVキャッシュ圧縮でシステム指示が下位権限テキストに上書きされる権限逆転を防ぐ保護・優先追い出しルールで、セキュリティ／圧縮の交差領域。",
+      "first_checked_at": "2026-12-10T17:42:51+00:00",
+      "last_checked_at": "2026-12-10T17:42:51+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "AuthorityKV: Preventing Authority Reversals in KV-Cache Compression"
+    },
+    "arXiv:2612.15274": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.15274",
+      "identity_tokens": [
+        "arXiv:2612.15274",
+        "id:arXiv:2612.15274",
+        "url:https://arxiv.org/abs/2612.15274"
+      ],
+      "reason": "Escrow: 非信頼データ読込前のクリーンなモデル状態のフォークでツール呼出し対象を検証・認可するLLMサービング層参照モニタで、サービング実装を含むが主にセキュリティ機構。",
+      "first_checked_at": "2026-12-10T17:42:51+00:00",
+      "last_checked_at": "2026-12-10T17:42:51+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Authorizing Agent Tool Calls on Clean Model State"
+    },
+    "arXiv:2612.14279": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.14279",
+      "identity_tokens": [
+        "arXiv:2612.14279",
+        "id:arXiv:2612.14279",
+        "url:https://arxiv.org/abs/2612.14279"
+      ],
+      "reason": "AtFree: ターゲットLLMの注意・KVに依存せずプリフィル前に重要チャンク群をCPUサーバー上のランク器で選別して入力長を削減する手法で、長文脈推論高速化だが入力選択寄り。",
+      "first_checked_at": "2026-12-10T17:42:51+00:00",
+      "last_checked_at": "2026-12-10T17:42:51+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "AtFree: Evidence Selection Before Prefill for Long-Context LLM Inference"
     }
   }
 }
