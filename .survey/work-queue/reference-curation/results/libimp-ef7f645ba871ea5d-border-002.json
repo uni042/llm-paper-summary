@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ef7f645ba871ea5d-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2608.29305",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2608.29305",
+    "identity_tokens": [
+      "arXiv:2608.29305"
+    ],
+    "reason": "Webエージェントがテスト時に単純な環境観測を学習して適応するTTEDは推論時（テスト時）適応の枠組みだが、貢献はエージェントの汎化能力の改善であり推論システムの機構ではないためborderlineとした。",
+    "first_checked_at": "2026-12-10T17:37:02+00:00",
+    "last_checked_at": "2026-12-10T17:37:02+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Learning Simple Test-Time Environments for LLM Web Agents"
+  },
+  "processed_at": "2026-12-10T17:37:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ef7f645ba871",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

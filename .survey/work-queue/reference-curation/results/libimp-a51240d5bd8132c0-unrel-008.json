@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a51240d5bd8132c0-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2606.25545",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2606.25545",
+    "identity_tokens": [
+      "arXiv:2606.25545"
+    ],
+    "reason": "タイトル先行走査の対象で、スパースなDWIからのDTI再構成という医用画像再構成応用がタイトルで明示されており、LLM推論システムとは異分野の主題であることがタイトルだけで明白なためunrelatedとした。",
+    "first_checked_at": "2026-12-10T17:37:01+00:00",
+    "last_checked_at": "2026-12-10T17:37:01+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+    ],
+    "title": "TensorLDM: A Component-Wise Latent Diffusion Model for Volumetric DTI Reconstruction from Sparse DWIs"
+  },
+  "processed_at": "2026-12-10T17:37:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a51240d5bd81",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

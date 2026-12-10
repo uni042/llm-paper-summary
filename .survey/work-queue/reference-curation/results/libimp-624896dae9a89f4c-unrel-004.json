@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-624896dae9a89f4c-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2606.24082",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2606.24082",
+    "identity_tokens": [
+      "arXiv:2606.24082"
+    ],
+    "reason": "2つの音声の感情次元を比較判断させる音声感情認識の枠組みであり、音声応用の精度改善が主題で、推論システムへの貢献ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T17:37:00+00:00",
+    "last_checked_at": "2026-12-10T17:37:00+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2025-2509.17765-qwen3-omni-technical-report.md"
+    ],
+    "title": "Comparative Reasoning: Making an Audio Language Model Better at Comparing Emotions"
+  },
+  "processed_at": "2026-12-10T17:37:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-624896dae9a8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

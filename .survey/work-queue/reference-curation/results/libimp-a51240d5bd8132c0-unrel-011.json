@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a51240d5bd8132c0-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2607.01908",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2607.01908",
+    "identity_tokens": [
+      "arXiv:2607.01908"
+    ],
+    "reason": "タイトル先行走査の対象で、多画像検査と長文レポートによる超音波理解という医用画像応用がタイトルで明示されており、LLM推論システムとは異分野の主題であることがタイトルだけで明白なためunrelatedとした。",
+    "first_checked_at": "2026-12-10T17:37:02+00:00",
+    "last_checked_at": "2026-12-10T17:37:02+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2508.18265-internvl3-5-advancing-open-source-multimodal-models-in-versatility-reaso.md"
+    ],
+    "title": "Towards Real-World Ultrasound Understanding: Large Vision-Language Models from Multi-Image Examinations with Long-Form Reports"
+  },
+  "processed_at": "2026-12-10T17:37:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a51240d5bd81",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

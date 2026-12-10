@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-767214ee694b288a-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2609.22478",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2609.22478",
+    "identity_tokens": [
+      "arXiv:2609.22478"
+    ],
+    "reason": "ホスト型LLMの信念評価について複製・測定感度・持続性を分離する測定研究であり、対象はチェス環境での行動評価の再現性で、推論基盤の計測（性能・コスト等）ではなく能力評価の方法論であるためunrelatedとした。",
+    "first_checked_at": "2026-12-10T17:37:01+00:00",
+    "last_checked_at": "2026-12-10T17:37:01+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2605.02821-when-is-the-same-model-not-the-same-service-a-measurement-study-of-hoste.md"
+    ],
+    "title": "Replication Without Persistence in Hosted LLMs: Measurement Sensitivity in Action-Time Belief Evaluation"
+  },
+  "processed_at": "2026-12-10T17:37:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-767214ee694b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

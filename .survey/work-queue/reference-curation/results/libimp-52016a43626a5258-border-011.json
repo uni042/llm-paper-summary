@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-52016a43626a5258-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2608.06795",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2608.06795",
+    "identity_tokens": [
+      "arXiv:2608.06795"
+    ],
+    "reason": "LoRAアダプタのバックドアトリガーを推論時に検出・拒否するLoRAScanは推論経路上で動作する防御だが、主題はアダプタ供給網のセキュリティであり推論システムの性能・機構への貢献は薄いためborderlineとした。",
+    "first_checked_at": "2026-12-10T17:37:00+00:00",
+    "last_checked_at": "2026-12-10T17:37:00+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2312.00752-mamba-selective-state-space-linear-time-inference.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "LoRAScan: Detecting Backdoor Prompts in Low-Rank Adapters for Large Language Models via Down-Projection Activation Spikes"
+  },
+  "processed_at": "2026-12-10T17:37:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-52016a43626a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

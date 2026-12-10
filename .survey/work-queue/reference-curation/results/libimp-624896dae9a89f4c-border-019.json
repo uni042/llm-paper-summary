@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-624896dae9a89f4c-border-019",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2607.22621",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2607.22621",
+    "identity_tokens": [
+      "arXiv:2607.22621"
+    ],
+    "reason": "Opti-QはLLM呼び出しを実行DAGの物理演算子としてモデル化し、統計カタログPERFDBの品質・コスト・レイテンシ・エネルギー推定で計画を事前に選ぶコストベース最適化器である。複数LLM編成のサービング計画という推論運用に直接関わるが、単一基盤の推論機構ではなく品質対資源の計画層の提案に留まるためborderlineとした。",
+    "first_checked_at": "2026-12-10T17:37:00+00:00",
+    "last_checked_at": "2026-12-10T17:37:00+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2305.05176-frugalgpt-how-to-use-large-language-models-while-reducing-cost-and-impro.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Opti-Q: A Constraint-Based Optimization Framework for Multi-LLM Question Planning"
+  },
+  "processed_at": "2026-12-10T17:37:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-624896dae9a8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

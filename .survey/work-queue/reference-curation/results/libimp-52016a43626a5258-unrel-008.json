@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-52016a43626a5258-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2608.03020",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2608.03020",
+    "identity_tokens": [
+      "arXiv:2608.03020"
+    ],
+    "reason": "1回のキャリブレーション後は前方パスのみでLLMを調整するLoCAはチューニング時のGPUメモリ削減を狙う学習側の効率化であり、推論への具体的適用は示されていないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T17:37:00+00:00",
+    "last_checked_at": "2026-12-10T17:37:00+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md"
+    ],
+    "title": "LoCA: Forward-Only LLM Tuning after One-Shot Calibration with Local Credit Assignment"
+  },
+  "processed_at": "2026-12-10T17:37:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-52016a43626a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

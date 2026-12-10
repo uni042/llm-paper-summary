@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-513bb1cbc27359fc-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.18566",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.18566",
+    "identity_tokens": [
+      "arXiv:2610.18566"
+    ],
+    "reason": "SCRouterはモデルとトークン予算の組ごとに実用性と安全性を別々に予測しコストと天秤にかけて選ぶLLMルータであり、サービング時の振り分けという推論基盤に隣接する機構を持つが、主題はセキュリティ条件付きの品質基準であり、スループットやレイテンシ等のシステム性能への貢献は薄いためborderlineとした。",
+    "first_checked_at": "2026-12-10T17:37:00+00:00",
+    "last_checked_at": "2026-12-10T17:37:00+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2502.08773-universal-model-routing-for-efficient-llm-inference.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Rethinking Quality in Large Language Model Routing: Security-Conditioned Model-and-Budget Selection"
+  },
+  "processed_at": "2026-12-10T17:37:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-513bb1cbc273",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a51240d5bd8132c0-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2606.14604",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2606.14604",
+    "identity_tokens": [
+      "arXiv:2606.14604"
+    ],
+    "reason": "タイトル先行走査の対象で、モバイルヘルスにおける行動予測のための深層学習アーキテクチャ比較という健康予測応用がタイトルで明示されており、LLM推論システムとは異分野の主題であることがタイトルだけで明白なためunrelatedとした。",
+    "first_checked_at": "2026-12-10T17:37:01+00:00",
+    "last_checked_at": "2026-12-10T17:37:01+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2312.00752-mamba-selective-state-space-linear-time-inference.md"
+    ],
+    "title": "A Comparative Study of Deep Learning Architectures for Multi-Horizon Behavioural Forecasting for Mobile Health"
+  },
+  "processed_at": "2026-12-10T17:37:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a51240d5bd81",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

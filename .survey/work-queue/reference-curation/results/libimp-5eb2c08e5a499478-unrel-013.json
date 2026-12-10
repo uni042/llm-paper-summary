@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5eb2c08e5a499478-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2606.30062",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2606.30062",
+    "identity_tokens": [
+      "arXiv:2606.30062"
+    ],
+    "reason": "RAGシステムの生成段に小規模言語モデルを用いるベンチマーク研究で、オンデバイス実行可能性の言及はあるが内容は精度評価が中心であり、推論システムへの技術的貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T17:37:00+00:00",
+    "last_checked_at": "2026-12-10T17:37:00+00:00",
+    "linked_from": [
+      "papers/inference/19-inference-evaluation-benchmarking/2024-2402.16775-a-comprehensive-evaluation-of-quantization-strategies-for-large-language.md"
+    ],
+    "title": "Little Brains, Big Feats: Exploring Compact Language Models"
+  },
+  "processed_at": "2026-12-10T17:37:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5eb2c08e5a49",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-09597f6e75ee2ea2-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.09145",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.09145",
+    "identity_tokens": [
+      "arXiv:2610.09145"
+    ],
+    "reason": "連続拡散言語モデルで条件付けプロンプトトークンにもノイズを加える学習目的の変更を提案する研究であり、学習側の設計が主題で、推論機構への貢献は示されていないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T17:36:59+00:00",
+    "last_checked_at": "2026-12-10T17:36:59+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2026-2605.11125-language-modeling-with-hyperspherical-flows.md"
+    ],
+    "title": "Noise Your Prompt: Noising Conditioning Tokens in Continuous Diffusion Language Models"
+  },
+  "processed_at": "2026-12-10T17:36:59+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-09597f6e75ee",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

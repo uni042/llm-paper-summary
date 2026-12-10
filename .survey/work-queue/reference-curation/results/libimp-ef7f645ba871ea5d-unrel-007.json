@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ef7f645ba871ea5d-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2609.04648",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2609.04648",
+    "identity_tokens": [
+      "arXiv:2609.04648"
+    ],
+    "reason": "正解軌跡の中間結論をクラスタリングして過程報酬を作るConsensusBenchは強化学習の報酬設計用データセットであり、学習側の資源であって推論システムへの貢献ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T17:37:02+00:00",
+    "last_checked_at": "2026-12-10T17:37:02+00:00",
+    "linked_from": [
+      "papers/inference/13-sparse-attention/2026-2606.19348-deepseek-v4-towards-highly-efficient-million-token-context-intelligence.md"
+    ],
+    "title": "ConsensusBench: Benchmark of Consensus Nodes for LLM Reasoning via Outcome Reward Densifying"
+  },
+  "processed_at": "2026-12-10T17:37:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ef7f645ba871",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

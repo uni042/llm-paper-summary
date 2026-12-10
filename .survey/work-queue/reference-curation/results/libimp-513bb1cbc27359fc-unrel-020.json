@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-513bb1cbc27359fc-unrel-020",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2606.15521",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2606.15521",
+    "identity_tokens": [
+      "arXiv:2606.15521"
+    ],
+    "reason": "同一バイト列の別トークン分割（再トークン化）に対するモデルの対称性の創発をプローブする研究であり、トークナイザとモデルの振る舞い解析が主題で、推論効率の機構への貢献は示されていないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T17:37:00+00:00",
+    "last_checked_at": "2026-12-10T17:37:00+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+    ],
+    "title": "Emergent retokenization symmetry in large language models: phenomenology and applications"
+  },
+  "processed_at": "2026-12-10T17:37:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-513bb1cbc273",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

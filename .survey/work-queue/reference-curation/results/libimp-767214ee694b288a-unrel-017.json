@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-767214ee694b288a-unrel-017",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2609.33895",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2609.33895",
+    "identity_tokens": [
+      "arXiv:2609.33895"
+    ],
+    "reason": "拡散Transformerで予測対象（クリーンデータ／ノイズ／速度）の違いが残差ストリームの負担を通じて表現学習を形作るという解析研究であり、画像生成モデルの学習理論が主題で、LLM推論とは無関係なためunrelatedとした。",
+    "first_checked_at": "2026-12-10T17:37:01+00:00",
+    "last_checked_at": "2026-12-10T17:37:01+00:00",
+    "linked_from": [
+      "papers/inference/13-sparse-attention/2026-2606.19348-deepseek-v4-towards-highly-efficient-million-token-context-intelligence.md"
+    ],
+    "title": "Residual-Stream Burden Shapes Representation Learning in Diffusion Transformers"
+  },
+  "processed_at": "2026-12-10T17:37:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-767214ee694b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

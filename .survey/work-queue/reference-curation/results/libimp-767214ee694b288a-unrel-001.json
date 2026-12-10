@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-767214ee694b288a-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2609.09957",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2609.09957",
+    "identity_tokens": [
+      "arXiv:2609.09957"
+    ],
+    "reason": "SOLIDはソルバ実行結果のフィードバックを用いるオンポリシー自己蒸留でオペレーションズリサーチ定式化LLMを訓練する枠組みであり、学習手法そのものが主題で、推論システムへの技術的貢献はabstractに示されていないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T17:37:01+00:00",
+    "last_checked_at": "2026-12-10T17:37:01+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md"
+    ],
+    "title": "Beyond Verified Answers: Solver-Informed Self-Distillation for Bootstrapping Operations Research Language Models"
+  },
+  "processed_at": "2026-12-10T17:37:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-767214ee694b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

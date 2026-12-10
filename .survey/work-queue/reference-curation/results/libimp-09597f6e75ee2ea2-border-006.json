@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-09597f6e75ee2ea2-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.03842",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.03842",
+    "identity_tokens": [
+      "arXiv:2610.03842"
+    ],
+    "reason": "KVE-KDはリソース制約デバイスへの視覚言語モデル配置を目的とした知識蒸留で、教師の注意に基づき重要視覚トークンを選んで集中的に特徴蒸留する。配置向け圧縮という推論関連の動機はあるが、abstractでは効率の実測ではなく学生の推論品質保持が中心で、推論機構への貢献は薄いためborderlineとした。",
+    "first_checked_at": "2026-12-10T17:36:59+00:00",
+    "last_checked_at": "2026-12-10T17:36:59+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2410.04417-sparsevlm-visual-token-sparsification-for-efficient-vision-language-mode.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "KVE-KD: Key Visual Evidence-Guided Knowledge Distillation for Vision-Language Models"
+  },
+  "processed_at": "2026-12-10T17:36:59+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-09597f6e75ee",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

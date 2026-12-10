@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-10T17:34:19+00:00",
-  "record_count": 14913,
+  "updated_at": "2026-12-10T17:37:03+00:00",
+  "record_count": 14938,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -238082,6 +238082,381 @@
       ],
       "borderline_recheck_count": 0,
       "title": "FlowCompile: An Optimizing Compiler for Structured LLM Workflows"
+    },
+    "arXiv:2610.01127": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.01127",
+      "identity_tokens": [
+        "arXiv:2610.01127"
+      ],
+      "reason": "CNF-MCEはトークン列長が推論時間に直結することに着目し、最小コスト符号化でBPEより高い圧縮率のトークナイザを構築する。推論効率への動機と効果（短い列長）は具体的だが、評価は圧縮率中心で推論システム側の機構や実測への貢献は間接的なためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:36:58+00:00",
+      "last_checked_at": "2026-12-10T17:36:58+00:00",
+      "linked_from": [
+        "papers/inference/13-sparse-attention/2026-2606.19348-deepseek-v4-towards-highly-efficient-million-token-context-intelligence.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Counting and Min-Cost Encoding for Tokenization in Large Language Models"
+    },
+    "arXiv:2610.03842": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.03842",
+      "identity_tokens": [
+        "arXiv:2610.03842"
+      ],
+      "reason": "KVE-KDはリソース制約デバイスへの視覚言語モデル配置を目的とした知識蒸留で、教師の注意に基づき重要視覚トークンを選んで集中的に特徴蒸留する。配置向け圧縮という推論関連の動機はあるが、abstractでは効率の実測ではなく学生の推論品質保持が中心で、推論機構への貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:36:59+00:00",
+      "last_checked_at": "2026-12-10T17:36:59+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2410.04417-sparsevlm-visual-token-sparsification-for-efficient-vision-language-mode.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "KVE-KD: Key Visual Evidence-Guided Knowledge Distillation for Vision-Language Models"
+    },
+    "arXiv:2610.05976": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.05976",
+      "identity_tokens": [
+        "arXiv:2610.05976"
+      ],
+      "reason": "SSRは凍結した生成器自身の回復可能性を学習した軽量LoRA受け入れゲートでデコード中に悪い推論ステップを棄却する検証器付きデコード手法である。デコード過程への介入という推論時機構を持つが、目的は推論精度であり速度やサービング効率への貢献は示されていないためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:36:59+00:00",
+      "last_checked_at": "2026-12-10T17:36:59+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Can Language Models Learn to Reject Their Own Bad Reasoning Steps?"
+    },
+    "arXiv:2610.18566": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.18566",
+      "identity_tokens": [
+        "arXiv:2610.18566"
+      ],
+      "reason": "SCRouterはモデルとトークン予算の組ごとに実用性と安全性を別々に予測しコストと天秤にかけて選ぶLLMルータであり、サービング時の振り分けという推論基盤に隣接する機構を持つが、主題はセキュリティ条件付きの品質基準であり、スループットやレイテンシ等のシステム性能への貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:37:00+00:00",
+      "last_checked_at": "2026-12-10T17:37:00+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2502.08773-universal-model-routing-for-efficient-llm-inference.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Rethinking Quality in Large Language Model Routing: Security-Conditioned Model-and-Budget Selection"
+    },
+    "arXiv:2610.26383": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.26383",
+      "identity_tokens": [
+        "arXiv:2610.26383"
+      ],
+      "reason": "BOSSはインスタンスごとのプロンプト＋補完トークン上限の下で、生成継続・追加候補生成・既存候補の審判への残予算配分をオンラインで決める学習不要ポリシーであり、推論時計算予算の配分という推論運用の機構を持つが、システム実装やスループットではなく精度対予算の配分方策が主題のためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:37:00+00:00",
+      "last_checked_at": "2026-12-10T17:37:00+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2026-2602.03845-parallel-probe-towards-efficient-parallel-thinking-via-2d-probing.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "BOSS: Token-Budgeted Online Sampling and Selection for LLM Reasoning"
+    },
+    "arXiv:2608.00215": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.00215",
+      "identity_tokens": [
+        "arXiv:2608.00215"
+      ],
+      "reason": "凍結したLLMエージェントのメモリ取得・ツール呼び出し等の実行判断を小規模ポリシーモデルで個人化するFABLEはエージェント実行時の意思決定層に関わるが、推論基盤の効率や機構ではなく個人化が目的であるためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:37:00+00:00",
+      "last_checked_at": "2026-12-10T17:37:00+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Personalizing Large Language Model Agents with Small Policy Models"
+    },
+    "arXiv:2608.06795": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.06795",
+      "identity_tokens": [
+        "arXiv:2608.06795"
+      ],
+      "reason": "LoRAアダプタのバックドアトリガーを推論時に検出・拒否するLoRAScanは推論経路上で動作する防御だが、主題はアダプタ供給網のセキュリティであり推論システムの性能・機構への貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:37:00+00:00",
+      "last_checked_at": "2026-12-10T17:37:00+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2312.00752-mamba-selective-state-space-linear-time-inference.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LoRAScan: Detecting Backdoor Prompts in Low-Rank Adapters for Large Language Models via Down-Projection Activation Spikes"
+    },
+    "arXiv:2608.10843": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.10843",
+      "identity_tokens": [
+        "arXiv:2608.10843"
+      ],
+      "reason": "検証器の誘導でLLM生成と記号探索を反復するHypothesis Frontierは推論時の探索オーケストレーションに触れるが、対象は一階述語概念合成という特定タスクであり推論システム一般の機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:37:00+00:00",
+      "last_checked_at": "2026-12-10T17:37:00+00:00",
+      "linked_from": [
+        "papers/inference/13-sparse-attention/2026-2606.19348-deepseek-v4-towards-highly-efficient-million-token-context-intelligence.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Hypothesis Frontier: Verifier Guided LLM and Symbolic Search for First-Order Induction"
+    },
+    "arXiv:2608.17515": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.17515",
+      "identity_tokens": [
+        "arXiv:2608.17515"
+      ],
+      "reason": "コードタスク向け知識蒸留でFLOPsがエネルギー指標として妥当かを検証する実証研究であり、リソース制約下のLLM効率と関わるが、貢献は蒸留手法ではなく指標の信頼性検証に留まるためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:37:00+00:00",
+      "last_checked_at": "2026-12-10T17:37:00+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2004.02178-fastbert-a-self-distilling-bert-with-adaptive-inference-time.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Beyond FLOPs: Energy-Aware Knowledge Distillation for Sustainable LLMs on Code-Related Task"
+    },
+    "arXiv:2608.21819": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.21819",
+      "identity_tokens": [
+        "arXiv:2608.21819"
+      ],
+      "reason": "凍結VLMから抽出した物体証拠でデコード時のロジットを校正するPatchGateは学習不要のデコード介入だが、目的はキャプションの完全性向上であり推論システムの効率・機構への貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:37:00+00:00",
+      "last_checked_at": "2026-12-10T17:37:00+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2203.14680-transformer-feed-forward-layers-build-predictions-by-promoting-concepts-.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "PatchGate: Narrowing the Verbalization Gap with Intrinsic Object Inventories in Frozen Vision-Language Models"
+    },
+    "arXiv:2610.24795": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.24795",
+      "identity_tokens": [
+        "arXiv:2610.24795"
+      ],
+      "reason": "拡散言語モデルのコミット規則がサンプラー誘導バイアスを生むことを示しFork-First Samplingを提案する研究で、並列デコードのサンプリング機構に触れるが主眼はバイアスの分析と緩和であり効率化ではないためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:37:00+00:00",
+      "last_checked_at": "2026-12-10T17:37:00+00:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2025-2505.22618-fast-dllm-kv-cache-parallel-decoding.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Who Gets Unmasked? Sampler-Induced Bias in Diffusion Language Models"
+    },
+    "arXiv:2610.27103": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.27103",
+      "identity_tokens": [
+        "arXiv:2610.27103"
+      ],
+      "reason": "オムニLLMの融合表現を直交分解してデコード前に再バランスする学習不要のハルシネーション緩和であり、推論時介入ではあるが目的は生成品質の改善で推論システムの効率・機構への貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:37:00+00:00",
+      "last_checked_at": "2026-12-10T17:37:00+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2503.20215-qwen2-5-omni-technical-report.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Omni-Woodpecker: Hallucination Correction via Evidence-Prior Rebalancing for Omni LLMs"
+    },
+    "arXiv:2610.29139": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.29139",
+      "identity_tokens": [
+        "arXiv:2610.29139"
+      ],
+      "reason": "落とし穴が予見される場面でのみワールドモデルを呼び出してエージェントを誘導するPAWMは、推論時の計算配分（先読みの選択的な呼び出し）に触れるが、主貢献はエージェントのタスク遂行支援であるためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:37:00+00:00",
+      "last_checked_at": "2026-12-10T17:37:00+00:00",
+      "linked_from": [
+        "papers/inference/13-sparse-attention/2026-2602.15763-glm-5-from-vibe-coding-to-agentic-engineering.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Steering Black-Box Large Language Model Agents with Pitfall Anticipation World Model"
+    },
+    "arXiv:2606.12287": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.12287",
+      "identity_tokens": [
+        "arXiv:2606.12287"
+      ],
+      "reason": "GPTデコーダブロックを完全スパイキング化したSpikeDecoderは省エネルギーな推論アーキテクチャを目指すが、abstractではブロック置換の影響分析が中心で推論時のエネルギー実測などシステム面の利得が具体的に示されていないためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:37:00+00:00",
+      "last_checked_at": "2026-12-10T17:37:00+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2302.13939-spikegpt-generative-pre-trained-language-model-with-spiking-neural-netwo.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SpikeDecoder: Realizing the GPT Architecture with Spiking Neural Networks"
+    },
+    "arXiv:2607.11258": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.11258",
+      "identity_tokens": [
+        "arXiv:2607.11258"
+      ],
+      "reason": "vLLMベースの推論パイプラインと非同期木探索を統合した定理証明用ライブラリTreeThinkは推論基盤の利用形態に関わるが、主題は定理証明タスクの探索ライブラリであり推論システム自体の新規機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:37:00+00:00",
+      "last_checked_at": "2026-12-10T17:37:00+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "TreeThink: A Modular Tree Search Library for Mathematical Reasoning with LLMs"
+    },
+    "arXiv:2607.11801": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.11801",
+      "identity_tokens": [
+        "arXiv:2607.11801"
+      ],
+      "reason": "音声エンコーダ内の音響ニューロンを推論時に増幅する学習不要のIAANは推論時介入手法だが、目的は音声属性の知覚精度向上であり推論システムの効率・機構への貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:37:00+00:00",
+      "last_checked_at": "2026-12-10T17:37:00+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2503.20215-qwen2-5-omni-technical-report.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Encoder-Side Neuron Identification and Amplification for Acoustic Perception in Large Audio-Language Models"
+    },
+    "arXiv:2606.17500": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.17500",
+      "identity_tokens": [
+        "arXiv:2606.17500"
+      ],
+      "reason": "量子化した整数のみTransformerをAMD Versal AI Engineへ写像し多頭注意等をAIEタイル向け構成ブロックとして再利用可能にするフレームワークだが、対象タスクはCERN LHCのジェットタギングという物理学トリガー応用であり、LLM推論への適用は示されていないためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:37:00+00:00",
+      "last_checked_at": "2026-12-10T17:37:00+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2101.01321-i-bert-integer-only-bert-quantization.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Reconfigurable Computing Challenge: Transformer for Jet Tagging on Versal AI Engines"
+    },
+    "arXiv:2606.30168": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.30168",
+      "identity_tokens": [
+        "arXiv:2606.30168"
+      ],
+      "reason": "Lensは質問条件付きのLens Evidence Tokenで視覚トークンの関連度を採点し、低関連トークンへ潜在ノイズを注入してデコード中の証拠を浄化する軽量手法である。視覚トークン処理という推論時の機構に触れオーバーヘッドの小ささも主張するが、トークン削減による効率化ではなくVQA精度の改善が主題のためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:37:00+00:00",
+      "last_checked_at": "2026-12-10T17:37:00+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2508.18265-internvl3-5-advancing-open-source-multimodal-models-in-versatility-reaso.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Latent Noise Mask for Reducing Visual Redundancy in Multimodal Large Language Models"
+    },
+    "arXiv:2607.03184": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.03184",
+      "identity_tokens": [
+        "arXiv:2607.03184"
+      ],
+      "reason": "BVSは超高解像度画像の細粒度知覚を、注意ロールアウトの事前分布とGP-UCBによる事後修正を組み合わせたベイズ視覚探索として定式化し効率も主張する。推論時の探索配分という機構はあるが、主題はMLLMの知覚精度であり推論システムとしての効率貢献は副次的なためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:37:00+00:00",
+      "last_checked_at": "2026-12-10T17:37:00+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2508.18265-internvl3-5-advancing-open-source-multimodal-models-in-versatility-reaso.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "BVS: Bayesian Visual Search with Multimodal Large Language Model for Fine-grained Perception"
+    },
+    "arXiv:2607.22621": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.22621",
+      "identity_tokens": [
+        "arXiv:2607.22621"
+      ],
+      "reason": "Opti-QはLLM呼び出しを実行DAGの物理演算子としてモデル化し、統計カタログPERFDBの品質・コスト・レイテンシ・エネルギー推定で計画を事前に選ぶコストベース最適化器である。複数LLM編成のサービング計画という推論運用に直接関わるが、単一基盤の推論機構ではなく品質対資源の計画層の提案に留まるためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:37:00+00:00",
+      "last_checked_at": "2026-12-10T17:37:00+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2305.05176-frugalgpt-how-to-use-large-language-models-while-reducing-cost-and-impro.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Opti-Q: A Constraint-Based Optimization Framework for Multi-LLM Question Planning"
+    },
+    "arXiv:2609.14168": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.14168",
+      "identity_tokens": [
+        "arXiv:2609.14168"
+      ],
+      "reason": "PLUMEは文脈を再利用可能なパラメータへ内在化するcontext parameterizationにより後続クエリでの再処理回避を狙い、MUSE-benchでの逐次メモリ更新を扱う。文脈再利用という推論効率の論点に触れるが、主題はパラメトリックメモリの更新タスクと精度であり、サービング機構としての貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:37:01+00:00",
+      "last_checked_at": "2026-12-10T17:37:01+00:00",
+      "linked_from": [
+        "papers/inference/13-sparse-attention/2024-2412.10319-scbench-a-kv-cache-centric-analysis-of-long-context-methods.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Towards Evolving Context Parameterization for Large Language Models"
+    },
+    "arXiv:2609.16795": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.16795",
+      "identity_tokens": [
+        "arXiv:2609.16795"
+      ],
+      "reason": "AREAは学習不要の推論時手法で、プローブトークンから視覚・テキスト証拠の関連度を読み、注意カバレッジとvisual sink汚染に応じて証拠提示量と更新時点を適応制御する。推論時の注意・証拠配分に直接触れるが、目的は視覚質問応答の精度であり計算効率やサービングへの貢献は示されていないためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:37:01+00:00",
+      "last_checked_at": "2026-12-10T17:37:01+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2508.18265-internvl3-5-advancing-open-source-multimodal-models-in-versatility-reaso.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Layers, Sinks, and Scaling: Adaptive Evidence Selection for Multimodal Large Language Models"
+    },
+    "arXiv:2607.23121": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.23121",
+      "identity_tokens": [
+        "arXiv:2607.23121"
+      ],
+      "reason": "SMARTは大規模商品広告検索で、キーワード結果のカバレッジ不足を軽量品質ゲートで検出し約1割のユーザだけをLLM経路へ回すことでLLM推論コストを抑える実運用手法である。推論コスト管理の機構は具体的だが、主題は広告検索の検索分解という応用であり推論システム自体への貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:37:02+00:00",
+      "last_checked_at": "2026-12-10T17:37:02+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2404.14618-hybrid-llm-cost-efficient-and-quality-aware-query-routing.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SMART: LLM-Augmented Hybrid Retrieval for Dynamic Product Ads"
+    },
+    "arXiv:2608.29305": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.29305",
+      "identity_tokens": [
+        "arXiv:2608.29305"
+      ],
+      "reason": "Webエージェントがテスト時に単純な環境観測を学習して適応するTTEDは推論時（テスト時）適応の枠組みだが、貢献はエージェントの汎化能力の改善であり推論システムの機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:37:02+00:00",
+      "last_checked_at": "2026-12-10T17:37:02+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Learning Simple Test-Time Environments for LLM Web Agents"
+    },
+    "arXiv:2609.06540": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.06540",
+      "identity_tokens": [
+        "arXiv:2609.06540"
+      ],
+      "reason": "意味書き換えと複数モデルの共同スコアリングで潜在意図を露出させるSRD-GUARDは推論時に動作する防御フレームワークだが、主題はジェイルブレイク防御であり推論システムの性能・機構への貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:37:02+00:00",
+      "last_checked_at": "2026-12-10T17:37:02+00:00",
+      "linked_from": [
+        "papers/inference/13-sparse-attention/2026-2606.19348-deepseek-v4-towards-highly-efficient-million-token-context-intelligence.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SRD-GUARD: A Defense Framework of LLMs via Semantic Rewriting and Joint Multi-Model Scoring for Latent Intent Exposure"
     }
   }
 }

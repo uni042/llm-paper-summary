@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5eb2c08e5a499478-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.24795",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.24795",
+    "identity_tokens": [
+      "arXiv:2610.24795"
+    ],
+    "reason": "拡散言語モデルのコミット規則がサンプラー誘導バイアスを生むことを示しFork-First Samplingを提案する研究で、並列デコードのサンプリング機構に触れるが主眼はバイアスの分析と緩和であり効率化ではないためborderlineとした。",
+    "first_checked_at": "2026-12-10T17:37:00+00:00",
+    "last_checked_at": "2026-12-10T17:37:00+00:00",
+    "linked_from": [
+      "papers/inference/07-kv-cache-optimization-compression/2025-2505.22618-fast-dllm-kv-cache-parallel-decoding.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Who Gets Unmasked? Sampler-Induced Bias in Diffusion Language Models"
+  },
+  "processed_at": "2026-12-10T17:37:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5eb2c08e5a49",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

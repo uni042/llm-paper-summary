@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-09597f6e75ee2ea2-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.01127",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.01127",
+    "identity_tokens": [
+      "arXiv:2610.01127"
+    ],
+    "reason": "CNF-MCEはトークン列長が推論時間に直結することに着目し、最小コスト符号化でBPEより高い圧縮率のトークナイザを構築する。推論効率への動機と効果（短い列長）は具体的だが、評価は圧縮率中心で推論システム側の機構や実測への貢献は間接的なためborderlineとした。",
+    "first_checked_at": "2026-12-10T17:36:58+00:00",
+    "last_checked_at": "2026-12-10T17:36:58+00:00",
+    "linked_from": [
+      "papers/inference/13-sparse-attention/2026-2606.19348-deepseek-v4-towards-highly-efficient-million-token-context-intelligence.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Counting and Min-Cost Encoding for Tokenization in Large Language Models"
+  },
+  "processed_at": "2026-12-10T17:36:59+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-09597f6e75ee",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-09597f6e75ee2ea2-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.09590",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.09590",
+    "identity_tokens": [
+      "arXiv:2610.09590"
+    ],
+    "reason": "長期エージェントの推論経験を状況条件付き思考ポリシーとして軽量に保持するメモリ枠組みであり、対象はエージェントの推論内容の再利用で、LLMの文脈処理や推論基盤の機構ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T17:36:59+00:00",
+    "last_checked_at": "2026-12-10T17:36:59+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2306.07174-augmenting-language-models-with-long-term-memory.md"
+    ],
+    "title": "Learning Situation-Conditioned Thinking Policies for Long-Term LLM Agents"
+  },
+  "processed_at": "2026-12-10T17:36:59+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-09597f6e75ee",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

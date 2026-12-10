@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-513bb1cbc27359fc-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.22330",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.22330",
+    "identity_tokens": [
+      "arXiv:2610.22330"
+    ],
+    "reason": "LangDiTは連続拡散言語モデル向けに正規化や自己条件付け等を設計したTransformer骨格の研究であり、生成パープレキシティの改善が主題で、LLM推論システムへの貢献ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T17:37:00+00:00",
+    "last_checked_at": "2026-12-10T17:37:00+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2026-2605.11125-language-modeling-with-hyperspherical-flows.md"
+    ],
+    "title": "Designing Transformers for Continuous Diffusion Language Models"
+  },
+  "processed_at": "2026-12-10T17:37:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-513bb1cbc273",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
