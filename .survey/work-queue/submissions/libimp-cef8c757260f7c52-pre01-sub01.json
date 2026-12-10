@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "TESS: Template-Enhanced Speculative Sampling for High-Performance LLM Inference",
+      "source_url": "https://arxiv.org/abs/2612.14213",
+      "year": 2026,
+      "published": "2026-12-09",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The autoregressive decoding process of large language models leads to high costs and slow inference speeds. Speculative sampling is a common way to speed up these models, but many current methods require training a separate draft model and using extra GPU memory. These requirements make it hard to quickly deploy models in many specific industries. In this paper, we propose TESS (Template-Enhanced Speculative Sampling), an approach that speeds up inference without any extra training or memory overhead. We observed that in many fields, such as finance and medicine, a large portion of the output is fixed and follows a specific template. TESS uses these fixed sections as draft tokens and verifies them in a single forward pass with the target model. Additionally, its matching-based design naturally provides users with the flexibility to define custom suggested tokens, extending acceleration to partially predictable outputs. We implemented TESS within the vLLM engine to provide a simple solution that works alongside existing tools. Experiments on Llama-3.1, DeepSeek R1, and Qwen3 show that TESS achieves a speedup of 1.1x to 4.6x. The acceleration improves as the template contains more fixed content. On general benchmarks like SOB, TESS provides a basic speed increase of about 50\\%. In cases with a low ratio of fixed content, TESS is not as fast as EAGLE-3, but it still maintains a close level of performance. However, as the number of fixed fields increases, TESS significantly outperforms EAGLE-3. This makes our approach a low-cost and useful tool for improving model speed in production environments.",
+      "identifiers": [
+        "SemanticScholar:23c7c9d9e402d554ab9f8b7641b74bf234ff0194"
+      ],
+      "semantic_scholar_id": "23c7c9d9e402d554ab9f8b7641b74bf234ff0194",
+      "canonical_id": "arXiv:2612.14213",
+      "arxiv_id": "2612.14213",
+      "authors": [
+        "Yong Wu",
+        "Guo-Zhi Zhao",
+        "Teng-Teng Zhang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "TESS: 金融・医療等の定型テンプレート出力部をドラフトトークンとして使い、追加学習・追加メモリなしでターゲットモデルの単一フォワード検証により1.1〜4.6倍高速化するvLLM実装の投機的サンプリング。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "CARTA: Coordinating Session Admission, Context Compaction, and Cache Eviction for Memory-Constrained LLM Agent Serving",
+      "source_url": "https://arxiv.org/abs/2612.14381",
+      "year": 2026,
+      "published": "2026-12-09",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Batch agent workloads run concurrent multi-step sessions on a shared serving engine, overlapping tool execution with model inference. The growing prefix caches limit concurrency under a fixed GPU memory budget: admitting too many sessions can trigger repeated cache eviction followed by context recomputation, leading to throughput collapse. Context compaction reduces per-session memory footprints to enable higher concurrency, but the modified contexts may no longer match cached prefixes, triggering KV state recomputation. We present CARTA, which leverages anticipated context reductions to guide session admission and cache eviction decisions ahead of actual context compaction. The harness generates a compaction plan for each idle session by selectively masking older tool results, weighing the cumulative token savings across future requests against the expected cost of recovering the masked results. Admission control dynamically adjusts the concurrency cap based on the projected post-compaction memory footprints of idle sessions. The eviction policy selects idle sessions by weighing the immediate memory reclaimed through eviction and the sustained memory savings from compaction against the expected re-prefill cost. The engine applies a compaction plan at prefix lookup only if it preserves all reusable cached tokens. We implement CARTA on vLLM. In memory-constrained SWE-bench replays, CARTA improves mean request throughput by 14-32% over Concur, an adaptive admission controller for agent serving. In a separate model-in-the-loop study of 106 continuations from 49 SWE-bench Verified tasks, CARTA reduces cumulative context tokens by 36% while incurring only a marginal decrease in the continuation resolution rate (71.7% versus 72.6% without compaction).",
+      "identifiers": [
+        "SemanticScholar:fe582ed09d20b4208fc8f46eb6ca4bcc5e61ca3b"
+      ],
+      "semantic_scholar_id": "fe582ed09d20b4208fc8f46eb6ca4bcc5e61ca3b",
+      "canonical_id": "arXiv:2612.14381",
+      "arxiv_id": "2612.14381",
+      "authors": [
+        "Yan-Hang Shi",
+        "Jian Li",
+        "Yong Liu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "CARTA: メモリ制約下のバッチ型LLMエージェントサービングで、将来のコンテキスト圧縮によるメモリ削減見込みを先読みしてセッション受入制御とKVキャッシュ追い出しを協調決定するシステム。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "StateCake: Compiling Versioned Recurrent State for Branched LLM Inference",
+      "source_url": "https://arxiv.org/abs/2612.14411",
+      "year": 2026,
+      "published": "2026-12-09",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Parallel sampling and beam search generate multiple sequences from a shared prefix. While Transformers can share append-only KV caches across branches, models with fixed-size recurrent state update it in place as they generate tokens. Copying the full state at each fork can exhaust GPU memory. We present StateCake, a runtime and compiler that organizes state versions in a tree so branches can share state and keep their updates separate. For sparse updates, branches share inherited rows and copy a shared row before writing to it. For dense updates, StateCake logs each update and builds shared checkpoints from common log prefixes. The compiler generates specialized GPU kernels from model update rules, and the planner picks the layout it predicts will run fastest within the GPU memory budget. In beam search with Sparse Delta Memory (SDM), StateCake achieves up to a $152\\times$ reduction in peak branch-state memory compared with full copying. In SDM parallel sampling, the reduction is up to $32.5\\times$ compared with single-level copy-on-write.",
+      "identifiers": [
+        "SemanticScholar:16ce17e544d0d7207d2c33dbe6fef2314ed5bd80"
+      ],
+      "semantic_scholar_id": "16ce17e544d0d7207d2c33dbe6fef2314ed5bd80",
+      "canonical_id": "arXiv:2612.14411",
+      "arxiv_id": "2612.14411",
+      "authors": [
+        "Fei-Yang Wu",
+        "Zhuo-Hang Bian",
+        "You-Wei Zhuo"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "StateCake: 分岐LLM推論（並列サンプリング・ビーム探索）で定サイズ回帰状態のin-place更新を木構造版管理（疎更新CoW・密更新チェックポイント）と生成カーネルで共有するコンパイラ／ランタイム。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "TimelyRT: Compiling LLM Serving Engines with Explicit Time",
+      "source_url": "https://arxiv.org/abs/2612.14413",
+      "year": 2026,
+      "published": "2026-12-09",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language model (LLM) serving performance depends jointly on model architecture, inference method, and hardware. General-purpose frameworks split a host scheduler from a model runner behind a fixed boundary, adding cross-layer porting effort, hybrid-state waste, and GPU resource conflicts. Stateless graph compilers and kernel languages optimize only within single steps or individual kernels, leaving state lifecycles and cross-stream timing in handwritten host code. We present TimelyRT, a compiler for programming bespoke LLM serving engines from modular model, method, and hardware specifications. Above individual operators, the Timely language pairs single-request math and per-axis state formats with explicit logical time ($t$), checked statically for well-formedness across readiness, slice safety, and deadlock freedom. Over a unified intermediate representation (TimelyRT IR), TimelyRT removes the scheduler-runner split by co-generating a single-table host runtime and fused kernels. From $t$ and hardware rules, the compiler derives buffer lifetimes and stream events while co-optimizing memory, compute partitions, and batch schedules. Across dense, mixture-of-experts (MoE), and hybrid models, TimelyRT compiles engines from 113-150 lines of Timely in 13-23 s (23-55x less porting code), achieving up to 1.85x higher throughput and 7.6x lower p95 latency than vLLM and SGLang.",
+      "identifiers": [
+        "SemanticScholar:5740016241aceaa471a092401c31c631efffc90e"
+      ],
+      "semantic_scholar_id": "5740016241aceaa471a092401c31c631efffc90e",
+      "canonical_id": "arXiv:2612.14413",
+      "arxiv_id": "2612.14413",
+      "authors": [
+        "Zhuo-Hang Bian",
+        "Xu-Xiao Yang",
+        "Zhuo-Ran Li",
+        "Rui-Yang Ma",
+        "Teng Ma",
+        "Zhe Zhou",
+        "You-Wei Zhuo"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "TimelyRT: スケジューラとランナーの分離を廃し、明示的論理時間tを持つ仕様から単一テーブルのホストランタイムと融合カーネルを共生成して状態寿命とストリーム同期を最適化するLLMサービングコンパイラ。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "HiDraft: Long Context Speculative Decoding with Hierarchical Drafter KV",
+      "source_url": "https://arxiv.org/abs/2612.14420",
+      "year": 2026,
+      "published": "2026-12-09",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Speculative decoding drafters have moved to sliding-window attention to bound their KV memory and drafting time at long context, but a window cannot read distant context, and acceptance length falls by up to 43% at 256K tokens. We present HiDraft, a training-free, lossless method that gives a sliding-window drafter distant context at the memory and drafting time of its window. In every verification pass, the target's attention selects the pages of distant context that the drafter reads, and a hierarchical drafter KV keeps unselected pages in host DRAM and fetches selected ones while verification runs. Across eleven drafter-target pairs, HiDraft decodes up to 2.6x faster than the sliding window, and it raises the mean speedup of DFlash2 over the target from 2.82x to 4.04x. It also enhances full-attention drafters at long context, making DSpark decode 45% faster at 256K tokens. In concurrent serving, HiDraft supports 2.2x more requests than GPU-resident selection at a step latency close to the window's. Our code is available at https://github.com/sharar-project/HiDraft.",
+      "identifiers": [
+        "SemanticScholar:40e3cecdf59b3871796d856ad137cc802c1fee40"
+      ],
+      "semantic_scholar_id": "40e3cecdf59b3871796d856ad137cc802c1fee40",
+      "canonical_id": "arXiv:2612.14420",
+      "arxiv_id": "2612.14420",
+      "authors": [
+        "Po-Shen Chen",
+        "Brian J. Chan",
+        "Chi-Chih Chang",
+        "Yahya Emara",
+        "Hen-Hsen Huang",
+        "Mohamed S. Abdelfattah",
+        "Kai-Chiang Wu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "HiDraft: 長文脈投機的デコードのスライディングウィンドウドラフタに対し、検証時のターゲット注意で遠隔KVページを選別しホストDRAMから先読みする階層ドラフタKV手法。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-cef8c757260f",
+    "round": "libimp-cef8c757260f7c52-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 12,
+    "round_submission_count": 3,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-cef8c757260f7c52-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-cef8c757260f7c52-pre01.json",
+    "receipt": "sha256:b49b43dd73cf3f0b2180082abc5ee26d36e3aba824abf6f53d17dd26d1e91803"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-cef8c757260f",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

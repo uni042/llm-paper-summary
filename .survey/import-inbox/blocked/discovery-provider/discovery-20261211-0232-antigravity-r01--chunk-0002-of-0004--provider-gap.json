@@ -2,9 +2,9 @@
   "schema_version": 2,
   "artifact_type": "discovery_run",
   "worker_id": "antigravity-local",
-  "run_key": "antigravity-20261211-0232-r01::chunk-0002-of-0004",
+  "run_key": "antigravity-20261211-0232-r01::provider-gap",
   "reference_main_sha": "547cd4d451fe8425882ab9187193c3ae581f07b3",
-  "record_count": 20,
+  "record_count": 14,
   "records": [
     {
       "classification": "accept",
@@ -32,22 +32,6 @@
       "title": "SmartNIC-Accelerated Object Access for Distributed NVMe Storage",
       "reason": "CONVA: MoE推論等の分散NVMeアクセスに対し、ネットワークオブジェクト変換・スケジューリング・NVMeコマンド発行をSmartNIC上へオフロードしホストCPU介入を排除する分散ストレージ機構。",
       "source_url": "https://arxiv.org/abs/2612.14951",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-10T17:32:17+00:00",
-      "last_checked_at": "2026-12-10T17:32:17+00:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
-    },
-    {
-      "classification": "unrelated",
-      "canonical_id": "arXiv:2612.13933",
-      "identity_tokens": [
-        "id:arXiv:2612.13933",
-        "url:https://arxiv.org/abs/2612.13933"
-      ],
-      "title": "Scalable Rollout Generation for Generative Driving Simulators",
-      "reason": "自動運転方策のGRPO後学習向け生成ドライビングシミュレータのロールアウト並列化（Speculative Rendering）であり、自動運転シミュレーション領域。",
-      "source_url": "https://arxiv.org/abs/2612.13933",
       "body_check": "abstract_screen_only; body_not_read",
       "first_checked_at": "2026-12-10T17:32:17+00:00",
       "last_checked_at": "2026-12-10T17:32:17+00:00",
@@ -119,22 +103,6 @@
       "origin": "discovery_latest_search"
     },
     {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2612.13120",
-      "identity_tokens": [
-        "id:arXiv:2612.13120",
-        "url:https://arxiv.org/abs/2612.13120"
-      ],
-      "title": "vla-hip: Real-Time Vision-Language-Action Inference on an AMD APU with HIP Kernels and Reference-Gated Numerics",
-      "reason": "vla-hip: AMD APU統合GPU (gfx1151) 向けに11種のVLA方策をHIPカーネルとビット一致参照ゲートで高速実行する推論エンジンだが、ロボティクスVLA特化のため境界。",
-      "source_url": "https://arxiv.org/abs/2612.13120",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-10T17:32:17+00:00",
-      "last_checked_at": "2026-12-10T17:32:17+00:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
-    },
-    {
       "classification": "accept",
       "canonical_id": "arXiv:2612.11575",
       "identity_tokens": [
@@ -160,22 +128,6 @@
       "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
       "reason": "LoopMax: ループ型Transformerに対しターゲット重みと最終ループprefix KVキャッシュを再利用して浅い深度で並列ドラフトし、再帰深度を跨ぐ投機的検証で平均9.9倍高速化する枠組み。",
       "source_url": "https://arxiv.org/abs/2612.11533",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-10T17:32:17+00:00",
-      "last_checked_at": "2026-12-10T17:32:17+00:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
-    },
-    {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2612.10981",
-      "identity_tokens": [
-        "id:arXiv:2612.10981",
-        "url:https://arxiv.org/abs/2612.10981"
-      ],
-      "title": "Auditing and Extending Constant-Memory Hybrid Reasoning Models: Theory, Intervention-Based Diagnostics, and Transactional Serving on EdgeRock-4B",
-      "reason": "EdgeRock-4B: 固定メモリ型ハイブリッド推論モデルのRMA記憶監査とH100上でのバッチ1〜512・投機的デコード比較ベンチマークを含む診断・サービング評価研究。",
-      "source_url": "https://arxiv.org/abs/2612.10981",
       "body_check": "abstract_screen_only; body_not_read",
       "first_checked_at": "2026-12-10T17:32:17+00:00",
       "last_checked_at": "2026-12-10T17:32:17+00:00",
@@ -247,22 +199,6 @@
       "origin": "discovery_latest_search"
     },
     {
-      "classification": "unrelated",
-      "canonical_id": "arXiv:2612.10628",
-      "identity_tokens": [
-        "id:arXiv:2612.10628",
-        "url:https://arxiv.org/abs/2612.10628"
-      ],
-      "title": "StudentProbe: What Survives Distillation in Training-Free Video Diffusion Acceleration",
-      "reason": "蒸留された少数ステップ動画生成モデルにおける訓練不要アクセラレータ（特徴キャッシュ・疎注意）の有効性検証（StudentProbe）であり、動画拡散領域。",
-      "source_url": "https://arxiv.org/abs/2612.10628",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-10T17:32:17+00:00",
-      "last_checked_at": "2026-12-10T17:32:17+00:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
-    },
-    {
       "classification": "accept",
       "canonical_id": "arXiv:2612.09298",
       "identity_tokens": [
@@ -277,42 +213,6 @@
       "last_checked_at": "2026-12-10T17:32:17+00:00",
       "linked_from": [],
       "origin": "discovery_latest_search"
-    },
-    {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2601.02663",
-      "identity_tokens": [
-        "id:arXiv:2601.02663",
-        "url:https://arxiv.org/abs/2601.02663"
-      ],
-      "title": "When Do Tools and Planning Help Large Language Models Think? A Cost- and Latency-Aware Benchmark",
-      "reason": "Event-QAとCMVでワンショット対LangGraph計画エージェントの精度・エンドツーエンド遅延・トークン費用を実測比較したコスト/遅延ベンチマーク研究。",
-      "source_url": "https://arxiv.org/abs/2601.02663",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-10T17:32:17+00:00",
-      "last_checked_at": "2026-12-10T17:32:17+00:00",
-      "linked_from": [
-        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
-      ],
-      "origin": "worklist_discovery_review"
-    },
-    {
-      "classification": "unrelated",
-      "canonical_id": "arXiv:2601.18129",
-      "identity_tokens": [
-        "id:arXiv:2601.18129",
-        "url:https://arxiv.org/abs/2601.18129"
-      ],
-      "title": "Typhoon-S: Minimal Open Post-Training for Sovereign Large Language Models",
-      "reason": "低資源言語・主権LLM向けにSFT・on-policy蒸留等を組み合わせた最小限のオープン後学習レシピ（Typhoon-S）であり、推論・学習システム基盤ではない。",
-      "source_url": "https://arxiv.org/abs/2601.18129",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-10T17:32:17+00:00",
-      "last_checked_at": "2026-12-10T17:32:17+00:00",
-      "linked_from": [
-        "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md"
-      ],
-      "origin": "worklist_discovery_review"
     },
     {
       "classification": "accept",
@@ -336,5 +236,22 @@
   "parent_run_key": "antigravity-20261211-0232-r01",
   "chunk_index": 2,
   "chunk_count": 4,
-  "source_record_count": 67
+  "source_record_count": 67,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261211-0232-antigravity-r01--chunk-0002-of-0004.json",
+  "provider_gap_ids": [
+    "arXiv:2602.13073",
+    "arXiv:2612.09298",
+    "arXiv:2612.10247",
+    "arXiv:2612.10513",
+    "arXiv:2612.11533",
+    "arXiv:2612.11575",
+    "arXiv:2612.11674",
+    "arXiv:2612.12029",
+    "arXiv:2612.13878",
+    "arXiv:2612.13901",
+    "arXiv:2612.13943",
+    "arXiv:2612.14014",
+    "arXiv:2612.14202",
+    "arXiv:2612.14951"
+  ]
 }

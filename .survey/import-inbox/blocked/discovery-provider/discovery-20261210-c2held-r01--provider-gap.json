@@ -1,0 +1,74 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261210-c2held-r01::provider-gap",
+  "reference_main_sha": "7d190ce5efa71d3bf80a9eee82bf19e2d88c4f85",
+  "record_count": 4,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "SemanticScholar:b83d6e4241374bbb08bb89c4ff9144a4af101fc7",
+      "identity_tokens": [
+        "SemanticScholar:b83d6e4241374bbb08bb89c4ff9144a4af101fc7"
+      ],
+      "title": "High-Throughput LLM-Based Compression and What It Takes",
+      "reason": "LLMベース圧縮の高スループット化を主題とし、マルチストリームのパイプライン化算術符号化やtarget-interval capture等のシステム最適化をTransformers・vLLM・TensorRT-LLMの3推論エンジンで評価し18.84倍の高速化を示す、推論システムへの直接貢献のためacceptとした。",
+      "source_url": "https://doi.org/10.48550/arXiv.2610.17586",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:20:00+09:00",
+      "last_checked_at": "2026-12-10T17:20:00+09:00",
+      "linked_from": []
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "SemanticScholar:7a1ad871ad53bf6dc201101f7d2f59e1ebc2f61c",
+      "identity_tokens": [
+        "SemanticScholar:7a1ad871ad53bf6dc201101f7d2f59e1ebc2f61c"
+      ],
+      "title": "TwinKV: A Composable Repair Pass for KV Cache Eviction via Pairwise Key Redundancy",
+      "reason": "KVキャッシュのエビクションにおいてvalue energyをpost-RoPEキーの非局所頻度で割り引くTwinKVを提案し、正確な保存予算の下でLongBench等で圧縮ベースラインを上回る、KVキャッシュ管理への直接貢献のためacceptとした。",
+      "source_url": "https://doi.org/10.48550/arXiv.2608.27128",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:20:00+09:00",
+      "last_checked_at": "2026-12-10T17:20:00+09:00",
+      "linked_from": []
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "SemanticScholar:ed0b674a1e31f8756bdb5a6d97a6c3282a4e3fb6",
+      "identity_tokens": [
+        "SemanticScholar:ed0b674a1e31f8756bdb5a6d97a6c3282a4e3fb6"
+      ],
+      "title": "MoEfication: Conditional Computation of Transformer Models for Efficient Inference",
+      "reason": "事前学習済みTransformerのFFNを機能分割して専門家化しルータを構築することで同一パラメータのままMoE化し効率的推論を狙うMoEficationを提案しており、推論効率化の機構そのものが主題のためacceptとした。",
+      "source_url": "https://doi.org/10.48550/arXiv.2110.01786",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:20:00+09:00",
+      "last_checked_at": "2026-12-10T17:20:00+09:00",
+      "linked_from": []
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "SemanticScholar:26737389fd1c3ab8d0a5c9157c64be732c4684bd",
+      "identity_tokens": [
+        "SemanticScholar:26737389fd1c3ab8d0a5c9157c64be732c4684bd"
+      ],
+      "title": "BALANCE: Hybrid Autoregressive-Speculative LLM Inference in Wireless Edge Networks",
+      "reason": "無線エッジ環境で自己回帰デコードと投機的デコードを遅延・メモリのトレードオフで使い分けるハイブリッドLLM推論フレームワークBALANCEを提案し、エッジサーバのアドミッションとモード割当まで扱う推論システムの研究のためacceptとした。",
+      "source_url": "https://doi.org/10.48550/arXiv.2608.05926",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:20:00+09:00",
+      "last_checked_at": "2026-12-10T17:20:00+09:00",
+      "linked_from": []
+    }
+  ],
+  "parent_run_key": "muse-20261210-c2held-r01",
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261210-c2held-r01.json",
+  "provider_gap_ids": [
+    "arXiv:2110.01786",
+    "arXiv:2608.05926",
+    "arXiv:2608.27128",
+    "arXiv:2610.17586"
+  ]
+}

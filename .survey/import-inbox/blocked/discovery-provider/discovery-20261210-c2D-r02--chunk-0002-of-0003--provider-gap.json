@@ -1,0 +1,35 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261210-c2D-r02::provider-gap",
+  "reference_main_sha": "7d190ce5efa71d3bf80a9eee82bf19e2d88c4f85",
+  "record_count": 1,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2603.27905",
+      "identity_tokens": [
+        "arXiv:2603.27905"
+      ],
+      "title": "ATLAS-RTC: Closing the Loop on LLM Agent Output with Token-Level Runtime Control",
+      "reason": "自己回帰LMの生成をステップごとに監視し、出力契約からの逸脱をバイアス付与・マスキング・ロールバックで閉ループ修正するランタイム制御系ATLAS-RTCの提案であり、構造化生成とツール呼び出しで初回成功率を20〜37.8ポイント改善し失敗支配条件ではレイテンシを最大88%削減するなど、デコード実行系への直接の技術的貢献が要旨で具体的に確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2603.27905",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:10:00+09:00",
+      "last_checked_at": "2026-12-10T17:10:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2403.06988-guiding-llms-the-right-way-fast-non-invasive-constrained-generation.md"
+      ],
+      "worklist_rank": 459
+    }
+  ],
+  "parent_run_key": "muse-20261210-c2D-r02",
+  "chunk_index": 2,
+  "chunk_count": 3,
+  "source_record_count": 60,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261210-c2D-r02--chunk-0002-of-0003.json",
+  "provider_gap_ids": [
+    "arXiv:2603.27905"
+  ]
+}

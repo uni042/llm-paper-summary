@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Rhapsody: Efficient LLM Decoding at Scale via GPU-CSD Orchestration",
+      "source_url": "https://arxiv.org/abs/2612.14422",
+      "year": 2026,
+      "published": "2026-12-09",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "LLM decoding at million-token scale faces complementary hardware limitations: GPUs provide sufficient compute but lack KV cache capacity, while computational storage devices (CSDs) can hold much larger KV caches but suffer from limited compute for attention. We observe that long-context LLMs often adopt sparse attention, whose two operators exhibit complementary resource demands: Lightning Indexer (IDX) is compute-intensive with a compact cache, and Sparse Flash Attention (SFA) is storage-intensive with bounded computation. This match between operator demands and device capabilities motivate us to propose Rhapsody, a GPU-CSD orchestration system that executes IDX on GPUs and SFA on CSDs for efficient LLM decoding at scale. Rhapsody further integrates KV caching, KV placement, and pipelining to improve throughput. At million-token context and near-trillion-parameter model scales, Rhapsody achieves 5.8$\\times$ and 23$\\times$ the decoding throughput of the GPU-only and CSD-only baselines, respectively.",
+      "identifiers": [
+        "SemanticScholar:5694166932fa0734cc3ac646820588244fe0fb67"
+      ],
+      "semantic_scholar_id": "5694166932fa0734cc3ac646820588244fe0fb67",
+      "canonical_id": "arXiv:2612.14422",
+      "arxiv_id": "2612.14422",
+      "authors": [
+        "Chen-Xuan Yao",
+        "Hua Cheng",
+        "Ming-Qi Li",
+        "Fei-Fan Liu",
+        "Lin Wang",
+        "Yu-Chong Hu",
+        "Chuang Gan",
+        "Dan Feng",
+        "S. Bergman",
+        "Ji Zhang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Rhapsody: 100万トークン規模の疎注意デコードで、計算集約なLightning IndexerをGPU、容量集約なSparse Flash AttentionをCSD（計算ストレージ）へ割り当てる協調システム。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "Jumpin'Jack Flash: Enabling Long-context Decoding at Scale with ASU",
+      "source_url": "https://arxiv.org/abs/2612.14543",
+      "year": 2026,
+      "published": "2026-12-09",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Long-context LLM serving requires substantial KV-cache capacity, making SSDs an attractive storage tier beyond HBM and DRAM. Sparse attention reduces decode-time KV-read bandwidth demand by accessing only a small subset of historical KV entries at each step, making SSD offloading feasible while storing the full attention KV cache. However, existing work falls short at datacenter scale because of insufficient SSD IOPS, high tail latency, and limited scale-out efficiency. In this paper, we present ASU (AI Storage Unit) and its companion runtime, co-designed for datacenter-scale sparse KV serving. On the hardware side, we build a storage unit that combines a high-throughput controller with a flash backend that uses intra-device replication and contention-aware routing to sustain multi-million-IOPS KV accesses while mitigating tail latency. On the software side, ASU Runtime includes a connector that directly submits batched KV requests to the device and a scheduler that uses dual micro-batch pipelining to overlap KV retrieval with decode-time computation. We build ASU as a custom storage device and integrate its runtime with vLLM. Microbenchmarks show that ASU sustains up to 8~MIOPS while keeping P99.99 read latency below 289~$\\mu$s. On end-to-end evaluation, ASU achieves up to $6.25\\times$ higher throughput than HBM-only serving under long-context workloads",
+      "identifiers": [
+        "SemanticScholar:3f71573840afe5084ae177a3e48da2e5dc5d8a54"
+      ],
+      "semantic_scholar_id": "3f71573840afe5084ae177a3e48da2e5dc5d8a54",
+      "canonical_id": "arXiv:2612.14543",
+      "arxiv_id": "2612.14543",
+      "authors": [
+        "Chen-Xuan Yao",
+        "Long-Fei Luo",
+        "Er-Ci Xu",
+        "Yu-Chong Hu",
+        "Yi-Xiao Gao",
+        "Jun Liu",
+        "Gong Zhang",
+        "S. Bergman",
+        "Ji Zhang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "ASU (Jumpin' Jack Flash): 長文脈疎注意デコードのSSDオフロード向けに、フラッシュ内複製・競合回避ルーティングを持つカスタムストレージとvLLM統合デュアルマイクロバッチパイプラインを協調設計。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "VistaSpec: Preventing Speculative Decoding Degradation in Long-Horizon Multimodal Agents",
+      "source_url": "https://arxiv.org/abs/2612.14598",
+      "year": 2026,
+      "published": "2026-12-09",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Recent works accelerate vision-language generation via speculative decoding with lightweight feature-level drafters. However, we find that directly applying existing drafters to long-horizon multimodal agents suffers from steady speedup erosion as interaction turns accumulate. We further analyze the causes of this degradation through controlled experiments, tracing it to unpruned drafter caches with rotary position gaps and past-image shifts in target hidden features. Based on these findings, we introduce VistaSpec, a lossless, retraining-free framework that manages agent history along two dimensions: drafter context and feature alignment. For drafter context, we propose Turn-Aware Context Compaction, which physically prunes distant turns from the draft cache into contiguous gap-free positions to bound latency and restore local attention. For feature alignment, we propose Visually Gated Feature Rectification, which gates a low-rank multi-depth residual on hidden-history target attention mass to realign shifted target features without environment labels. Experiments across three target architectures, seven drafters, and four long-horizon benchmarks show that VistaSpec eliminates trajectory erosion with exact greedy outputs, achieving up to 5.79x decode speedup over autoregressive decoding and 2.29x --2.86x over native drafters. Code is available at https://github.com/Senmo996/VistaSpec-official-code.",
+      "identifiers": [
+        "SemanticScholar:45d647bdd2bd7a76e2762fc35f1dc123e562038e"
+      ],
+      "semantic_scholar_id": "45d647bdd2bd7a76e2762fc35f1dc123e562038e",
+      "canonical_id": "arXiv:2612.14598",
+      "arxiv_id": "2612.14598",
+      "authors": [
+        "Heng-Jie Zhu",
+        "Bo Wang",
+        "Da-Yan Wu",
+        "Xin-Ze Liu",
+        "Peng Xu",
+        "Peng Fu",
+        "Zheng Lin",
+        "Wei-Ping Wang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "VistaSpec: 長期マルチモーダルエージェントでの投機的デコード速度劣化に対し、ターン考慮コンテキスト圧縮によるドラフトキャッシュ整理と特徴量再整合で無損失高速化するシステム。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "Two Birds, One Pass: Unified Prefill and Decode Routing for PD-Disaggregated LLM Serving",
+      "source_url": "https://arxiv.org/abs/2612.14893",
+      "year": 2026,
+      "published": "2026-12-09",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Distributed large language model (LLM) serving increasingly adopts prefill--decode (PD) disaggregation, where prefill and decode phases are provisioned on separate instances. However, efficient routing remains challenging: prefill routing must balance KV-cache reuse and load distribution, while decode routing must handle unpredictable generation demands under limited memory capacity. We present Prism, a unified routing framework for PD-disaggregated LLM serving that derives two complementary routing signals from a single lightweight prefill-only forward pass. The pass extracts semantic representations for prefill routing and predicts output lengths for decode scheduling. Prism introduces a semantic-aware prefill router that maintains compact instance representations to jointly optimize cache affinity and load balance. It further develops a length-aware decode router that leverages predicted generation demands for memory-aware request placement across heterogeneous decoder instances, mitigating decode congestion. We evaluate Prism with two LLMs, two workloads, and three routing baselines. Compared with prefix-aware baselines, Prism significantly reduces routing overhead while maintaining effective KV-cache reuse. Under high-load serving scenarios, Prism reduces E2E P99 latency by up to 95.7% compared with existing routing approaches.",
+      "identifiers": [
+        "SemanticScholar:ff90d3608eb6856d5929a5c86861dff39960d6d2"
+      ],
+      "semantic_scholar_id": "ff90d3608eb6856d5929a5c86861dff39960d6d2",
+      "canonical_id": "arXiv:2612.14893",
+      "arxiv_id": "2612.14893",
+      "authors": [
+        "Tian-Cheng Zhang",
+        "Yun-Feng Zhao",
+        "Cheng Zhang",
+        "Xiao-Fei Wang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Prism: PD分離LLMサービングで単一軽量prefillフォワードパスからセマンティック表現と出力長予測を同時抽出し、キャッシュ親和性・負荷分散と長さ考慮デコード配置を統合するルータ研究。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "KFC: A Language and Compiler for Overlapping Compute and I/O on Hybrid HBM-HBF GPUs",
+      "source_url": "https://arxiv.org/abs/2612.15049",
+      "year": 2026,
+      "published": "2026-12-09",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "High Bandwidth Flash (HBF) adds terabyte-scale 3D NAND to the GPU package at HBM-class peak read bandwidth, letting LLM serving keep weights and spilled KV caches on package beyond HBM capacity. When both share the same flash banks, one KV write can stall an entire weight scan for milliseconds. The serving runtime knows which bank a write will lock, while only the kernel knows which tiles it still needs from that bank and which it can read earlier. Meanwhile, GPU compilers keep HBF reads in HBM-tuned pipelines, where deep prefetching exhausts GPU miss tracking and independent consumers re-fetch the same page. We present KFC, a compiler and scheduler that decouples an operator's logical I/O schedule from GPU buffers and flash bank placement. Operators declare tile transfers and their consumers once in a Python-embedded DSL. The compiler lowers this schedule to bounded rings in shared memory or HBM, filled by GPU SMs or base-die DMA, and retains each tile until its last consumer finishes. At launch, the scheduler uses the runtime's page-to-bank map to interleave commutative reads across banks and releases each write once the last tile needed from its target banks reaches staging, so writes overlap the rest of the scan without extra base-die SRAM or FTL changes. Using physical A100 measurements with calibrated HBF and serving simulation, KFC retains 98.3% of write-free read throughput under erases, and in six-stack H100 serving of the 229 GB MiniMax-M2.5 it cuts p99 TPOT by up to $2.69\\times$ over sequential execution and p99 TTFT by up to $2.84\\times$ over SlipStream.",
+      "identifiers": [
+        "SemanticScholar:99dd30a82882a0009d09408760251078ea70f722"
+      ],
+      "semantic_scholar_id": "99dd30a82882a0009d09408760251078ea70f722",
+      "canonical_id": "arXiv:2612.15049",
+      "arxiv_id": "2612.15049",
+      "authors": [
+        "Zhuo-Ran Li",
+        "Wei Kong",
+        "Xu-Xiao Yang",
+        "Zhuo-Hang Bian",
+        "Yi-Bo Zhao",
+        "Ling Liang",
+        "Guang-Yu Sun",
+        "Teng Ma",
+        "You-Wei Zhuo"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "KFC: HBM-HBFハイブリッドGPUパッケージ上で重みとKVキャッシュのフラッシュバンク競合を防ぐため、タイル転送・消費者関係をDSLで記述し計算とI/Oを重ねるコンパイラ／スケジューラ研究。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-cef8c757260f",
+    "round": "libimp-cef8c757260f7c52-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 12,
+    "round_submission_count": 3,
+    "round_submission_index": 2,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-cef8c757260f7c52-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-cef8c757260f7c52-pre01.json",
+    "receipt": "sha256:b49b43dd73cf3f0b2180082abc5ee26d36e3aba824abf6f53d17dd26d1e91803"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-cef8c757260f",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
