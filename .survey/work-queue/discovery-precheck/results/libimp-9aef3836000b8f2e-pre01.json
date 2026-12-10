@@ -1,0 +1,341 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-9aef3836000b8f2e-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-9aef3836000b",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2612.14202",
+    "arXiv:2612.14213",
+    "arXiv:2612.14344",
+    "arXiv:2612.14381",
+    "arXiv:2612.14411",
+    "arXiv:2612.14413",
+    "arXiv:2612.14420",
+    "arXiv:2612.14422",
+    "arXiv:2612.14543",
+    "arXiv:2612.14598",
+    "arXiv:2612.14893",
+    "arXiv:2612.15049",
+    "arXiv:2612.15109",
+    "arXiv:2612.15197"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 14,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": false,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "a7f0f17b233d350fba3a75aba907abd6b59d41a7",
+  "raw_search_result_count": 14,
+  "retrieval_duplicate_filtered_count": 12,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 2,
+  "provider_progress": {
+    "requested_count": 14,
+    "status_counts": {
+      "allowed": 2,
+      "filtered_by_snapshot": 12,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-10T22:28:44.635234+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2612.14202",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.14213",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:23c7c9d9e402d554ab9f8b7641b74bf234ff0194"
+    },
+    {
+      "requested_id": "arXiv:2612.14344",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.14381",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:fe582ed09d20b4208fc8f46eb6ca4bcc5e61ca3b"
+    },
+    {
+      "requested_id": "arXiv:2612.14411",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:16ce17e544d0d7207d2c33dbe6fef2314ed5bd80"
+    },
+    {
+      "requested_id": "arXiv:2612.14413",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:5740016241aceaa471a092401c31c631efffc90e"
+    },
+    {
+      "requested_id": "arXiv:2612.14420",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:40e3cecdf59b3871796d856ad137cc802c1fee40"
+    },
+    {
+      "requested_id": "arXiv:2612.14422",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:5694166932fa0734cc3ac646820588244fe0fb67"
+    },
+    {
+      "requested_id": "arXiv:2612.14543",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:3f71573840afe5084ae177a3e48da2e5dc5d8a54"
+    },
+    {
+      "requested_id": "arXiv:2612.14598",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:45d647bdd2bd7a76e2762fc35f1dc123e562038e"
+    },
+    {
+      "requested_id": "arXiv:2612.14893",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:ff90d3608eb6856d5929a5c86861dff39960d6d2"
+    },
+    {
+      "requested_id": "arXiv:2612.15049",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:99dd30a82882a0009d09408760251078ea70f722"
+    },
+    {
+      "requested_id": "arXiv:2612.15109",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:dde57a7f0435da11c9723dc2a317bfccbf72f01f"
+    },
+    {
+      "requested_id": "arXiv:2612.15197",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:db9f625ef9f65b3d223038ec8acd7ea645e13a60"
+    }
+  ],
+  "results": [
+    {
+      "title": "Unifying Mixed-Precision KV Cache Policies for LLM Serving with Allotrope",
+      "source_url": "https://arxiv.org/abs/2612.14202",
+      "year": 2026,
+      "published": "2026-12-09",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Long-context workloads, e.g., multi-turn dialogue, RAG, and agentic tasks, inflate KV cache memory and limit serving performance. Mixed-precision KV cache quantization policies save memory by keeping sensitive regions in high precision and insensitive ones in low precision. However, existing implementations rarely turn memory savings into serving gains, often lagging behind production engines. This gap arises because dynamic, heterogeneous KV caches break homogeneous storage and compute designs, forcing each policy into a custom backend that loses engine optimizations. We present Allotrope, a unified layer that supports mixed-precision policies on production engines without per-policy re-engineering. A format abstraction represents policies uniformly and decouples them from a shared backend, based on the insight that they are combinations of four precision dimensions. Behind this abstraction, unified slab storage dynamically shares GPU memory across heterogeneous pages mapped by a virtual page table. A composable attention backend reuses FlashAttention and FlashInfer for native formats while switching non-native formats between fused decode and native prefill. We integrate Allotrope into vLLM and SGLang and evaluate nine policies across four models and two GPU platforms. Against FP8 production baselines, policies running on Allotrope deliver up to 3.81$\\times$ higher throughput, sustain up to 1.84$\\times$ higher request rates under 90% latency SLOs, and reduce P90 TTFT and TPOT by up to 53.2$\\times$ and 6.05$\\times$. Compared to their original open-source implementations, they achieve 7.2--46.4$\\times$ higher throughput while preserving accuracy.",
+      "identifiers": [
+        "SemanticScholar:7600ac978288cefc0c3361a649ba357b82a2d9f6"
+      ],
+      "semantic_scholar_id": "7600ac978288cefc0c3361a649ba357b82a2d9f6",
+      "canonical_id": "arXiv:2612.14202",
+      "arxiv_id": "2612.14202",
+      "authors": [
+        "Ming-Hao Gan",
+        "He Sun",
+        "Ya-Peng Jiang",
+        "Chuan Wu",
+        "Shi-Nan Liu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Tandem: Keeping Every Agent Program Fast with Program-Aware KV Reuse",
+      "source_url": "https://arxiv.org/abs/2612.14344",
+      "year": 2026,
+      "published": "2026-12-09",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Agents built on large language models (LLMs) complete tasks through sequences of LLM requests interleaved with tool calls, which we call programs. Since users wait for entire programs, service providers seek to keep program completion times low while offering differentiated service through service classes, such as Premium and Standard, with different latency objectives. However, at high concurrency, growing program contexts compete for GPU memory, and independent routing, scheduling, and caching decisions can repeatedly delay some programs, even when overall key-value (KV) cache reuse is high. We present Tandem, an agent-serving system that coordinates these decisions to reduce maximum program completion time while supporting differentiated service. Its router and instance schedulers share an ordering rule based on uncached prompt length divided by service-class weight. This rule lets the router anticipate scheduling decisions when placing programs while giving Premium requests precedence without strict priority. To limit memory contention and preserve reusable KV across instances, Tandem controls program admission and uses program state to manage a shared write-back CPU KV pool. Across two coding-agent traces and two LLMs, at high load, Tandem reduces maximum program completion time and the age of the oldest unfinished program by factors of 1.8-4.9 and 1.7-7.7, respectively, while completing 3-65% more programs than the best baseline for each metric.",
+      "identifiers": [
+        "SemanticScholar:e5ba5558fd64ec9e11f378dd23b60d5a8bc0cd18"
+      ],
+      "semantic_scholar_id": "e5ba5558fd64ec9e11f378dd23b60d5a8bc0cd18",
+      "canonical_id": "arXiv:2612.14344",
+      "arxiv_id": "2612.14344",
+      "authors": [
+        "Karthik Namboori",
+        "Agrim Bari",
+        "Dhruv Deshmukh",
+        "Anjaly Parayil",
+        "Ankur Mallick",
+        "S. Jacobs",
+        "S. Mastorakis",
+        "Renée St. Amant",
+        "Victor Rühle",
+        "S. Rajmohan"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2612.14202",
+      "identity_tokens": [
+        "id:SemanticScholar:7600ac978288cefc0c3361a649ba357b82a2d9f6",
+        "id:arXiv:2612.14202",
+        "title:unifying mixedprecision kv cache policies for llm serving with allotrope",
+        "url:https://arxiv.org/abs/2612.14202"
+      ],
+      "record": {
+        "title": "Unifying Mixed-Precision KV Cache Policies for LLM Serving with Allotrope",
+        "source_url": "https://arxiv.org/abs/2612.14202",
+        "year": 2026,
+        "published": "2026-12-09",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Long-context workloads, e.g., multi-turn dialogue, RAG, and agentic tasks, inflate KV cache memory and limit serving performance. Mixed-precision KV cache quantization policies save memory by keeping sensitive regions in high precision and insensitive ones in low precision. However, existing implementations rarely turn memory savings into serving gains, often lagging behind production engines. This gap arises because dynamic, heterogeneous KV caches break homogeneous storage and compute designs, forcing each policy into a custom backend that loses engine optimizations. We present Allotrope, a unified layer that supports mixed-precision policies on production engines without per-policy re-engineering. A format abstraction represents policies uniformly and decouples them from a shared backend, based on the insight that they are combinations of four precision dimensions. Behind this abstraction, unified slab storage dynamically shares GPU memory across heterogeneous pages mapped by a virtual page table. A composable attention backend reuses FlashAttention and FlashInfer for native formats while switching non-native formats between fused decode and native prefill. We integrate Allotrope into vLLM and SGLang and evaluate nine policies across four models and two GPU platforms. Against FP8 production baselines, policies running on Allotrope deliver up to 3.81$\\times$ higher throughput, sustain up to 1.84$\\times$ higher request rates under 90% latency SLOs, and reduce P90 TTFT and TPOT by up to 53.2$\\times$ and 6.05$\\times$. Compared to their original open-source implementations, they achieve 7.2--46.4$\\times$ higher throughput while preserving accuracy.",
+        "identifiers": [
+          "SemanticScholar:7600ac978288cefc0c3361a649ba357b82a2d9f6"
+        ],
+        "semantic_scholar_id": "7600ac978288cefc0c3361a649ba357b82a2d9f6",
+        "canonical_id": "arXiv:2612.14202",
+        "arxiv_id": "2612.14202",
+        "authors": [
+          "Ming-Hao Gan",
+          "He Sun",
+          "Ya-Peng Jiang",
+          "Chuan Wu",
+          "Shi-Nan Liu"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.14344",
+      "identity_tokens": [
+        "id:SemanticScholar:e5ba5558fd64ec9e11f378dd23b60d5a8bc0cd18",
+        "id:arXiv:2612.14344",
+        "title:tandem keeping every agent program fast with programaware kv reuse",
+        "url:https://arxiv.org/abs/2612.14344"
+      ],
+      "record": {
+        "title": "Tandem: Keeping Every Agent Program Fast with Program-Aware KV Reuse",
+        "source_url": "https://arxiv.org/abs/2612.14344",
+        "year": 2026,
+        "published": "2026-12-09",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Agents built on large language models (LLMs) complete tasks through sequences of LLM requests interleaved with tool calls, which we call programs. Since users wait for entire programs, service providers seek to keep program completion times low while offering differentiated service through service classes, such as Premium and Standard, with different latency objectives. However, at high concurrency, growing program contexts compete for GPU memory, and independent routing, scheduling, and caching decisions can repeatedly delay some programs, even when overall key-value (KV) cache reuse is high. We present Tandem, an agent-serving system that coordinates these decisions to reduce maximum program completion time while supporting differentiated service. Its router and instance schedulers share an ordering rule based on uncached prompt length divided by service-class weight. This rule lets the router anticipate scheduling decisions when placing programs while giving Premium requests precedence without strict priority. To limit memory contention and preserve reusable KV across instances, Tandem controls program admission and uses program state to manage a shared write-back CPU KV pool. Across two coding-agent traces and two LLMs, at high load, Tandem reduces maximum program completion time and the age of the oldest unfinished program by factors of 1.8-4.9 and 1.7-7.7, respectively, while completing 3-65% more programs than the best baseline for each metric.",
+        "identifiers": [
+          "SemanticScholar:e5ba5558fd64ec9e11f378dd23b60d5a8bc0cd18"
+        ],
+        "semantic_scholar_id": "e5ba5558fd64ec9e11f378dd23b60d5a8bc0cd18",
+        "canonical_id": "arXiv:2612.14344",
+        "arxiv_id": "2612.14344",
+        "authors": [
+          "Karthik Namboori",
+          "Agrim Bari",
+          "Dhruv Deshmukh",
+          "Anjaly Parayil",
+          "Ankur Mallick",
+          "S. Jacobs",
+          "S. Mastorakis",
+          "Renée St. Amant",
+          "Victor Rühle",
+          "S. Rajmohan"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:6dc84f1f798253c294b2a312a726530b719ccba40570683bd20b5592ebb53024",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
