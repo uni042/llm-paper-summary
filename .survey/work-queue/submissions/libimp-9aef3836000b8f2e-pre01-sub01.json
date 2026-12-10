@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Unifying Mixed-Precision KV Cache Policies for LLM Serving with Allotrope",
+      "source_url": "https://arxiv.org/abs/2612.14202",
+      "year": 2026,
+      "published": "2026-12-09",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Long-context workloads, e.g., multi-turn dialogue, RAG, and agentic tasks, inflate KV cache memory and limit serving performance. Mixed-precision KV cache quantization policies save memory by keeping sensitive regions in high precision and insensitive ones in low precision. However, existing implementations rarely turn memory savings into serving gains, often lagging behind production engines. This gap arises because dynamic, heterogeneous KV caches break homogeneous storage and compute designs, forcing each policy into a custom backend that loses engine optimizations. We present Allotrope, a unified layer that supports mixed-precision policies on production engines without per-policy re-engineering. A format abstraction represents policies uniformly and decouples them from a shared backend, based on the insight that they are combinations of four precision dimensions. Behind this abstraction, unified slab storage dynamically shares GPU memory across heterogeneous pages mapped by a virtual page table. A composable attention backend reuses FlashAttention and FlashInfer for native formats while switching non-native formats between fused decode and native prefill. We integrate Allotrope into vLLM and SGLang and evaluate nine policies across four models and two GPU platforms. Against FP8 production baselines, policies running on Allotrope deliver up to 3.81$\\times$ higher throughput, sustain up to 1.84$\\times$ higher request rates under 90% latency SLOs, and reduce P90 TTFT and TPOT by up to 53.2$\\times$ and 6.05$\\times$. Compared to their original open-source implementations, they achieve 7.2--46.4$\\times$ higher throughput while preserving accuracy.",
+      "identifiers": [
+        "SemanticScholar:7600ac978288cefc0c3361a649ba357b82a2d9f6"
+      ],
+      "semantic_scholar_id": "7600ac978288cefc0c3361a649ba357b82a2d9f6",
+      "canonical_id": "arXiv:2612.14202",
+      "arxiv_id": "2612.14202",
+      "authors": [
+        "Ming-Hao Gan",
+        "He Sun",
+        "Ya-Peng Jiang",
+        "Chuan Wu",
+        "Shi-Nan Liu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "混合精度KVキャッシュ方針を生産エンジン上で統一的に実行するAllotropeを提案し、4つの精度次元の組み合わせとして方針を表す形式抽象・仮想ページテーブルによるスラブ共有・FlashAttention/FlashInfer再利用の注意バックエンドで方針ごとの再実装を不要にしており、KVキャッシュ管理機構への直接貢献が確認できるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "Tandem: Keeping Every Agent Program Fast with Program-Aware KV Reuse",
+      "source_url": "https://arxiv.org/abs/2612.14344",
+      "year": 2026,
+      "published": "2026-12-09",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Agents built on large language models (LLMs) complete tasks through sequences of LLM requests interleaved with tool calls, which we call programs. Since users wait for entire programs, service providers seek to keep program completion times low while offering differentiated service through service classes, such as Premium and Standard, with different latency objectives. However, at high concurrency, growing program contexts compete for GPU memory, and independent routing, scheduling, and caching decisions can repeatedly delay some programs, even when overall key-value (KV) cache reuse is high. We present Tandem, an agent-serving system that coordinates these decisions to reduce maximum program completion time while supporting differentiated service. Its router and instance schedulers share an ordering rule based on uncached prompt length divided by service-class weight. This rule lets the router anticipate scheduling decisions when placing programs while giving Premium requests precedence without strict priority. To limit memory contention and preserve reusable KV across instances, Tandem controls program admission and uses program state to manage a shared write-back CPU KV pool. Across two coding-agent traces and two LLMs, at high load, Tandem reduces maximum program completion time and the age of the oldest unfinished program by factors of 1.8-4.9 and 1.7-7.7, respectively, while completing 3-65% more programs than the best baseline for each metric.",
+      "identifiers": [
+        "SemanticScholar:e5ba5558fd64ec9e11f378dd23b60d5a8bc0cd18"
+      ],
+      "semantic_scholar_id": "e5ba5558fd64ec9e11f378dd23b60d5a8bc0cd18",
+      "canonical_id": "arXiv:2612.14344",
+      "arxiv_id": "2612.14344",
+      "authors": [
+        "Karthik Namboori",
+        "Agrim Bari",
+        "Dhruv Deshmukh",
+        "Anjaly Parayil",
+        "Ankur Mallick",
+        "S. Jacobs",
+        "S. Mastorakis",
+        "Renée St. Amant",
+        "Victor Rühle",
+        "S. Rajmohan"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "エージェントプログラム単位でルーティング・スケジューリング・KV再利用を協調させるサービングシステムTandemを提案し、未キャッシュプロンプト長とサービスクラス重みに基づく順序規則と書き戻しCPU KVプールで最大プログラム完了時間を削減しており、LLMサービング機構への直接貢献が確認できるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-9aef3836000b",
+    "round": "libimp-9aef3836000b8f2e-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 2,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-9aef3836000b8f2e-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-9aef3836000b8f2e-pre01.json",
+    "receipt": "sha256:6dc84f1f798253c294b2a312a726530b719ccba40570683bd20b5592ebb53024"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-9aef3836000b",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

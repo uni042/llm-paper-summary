@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "BiTonic: Unlocking NVFP4 KV Cache for Long-Context LLM Decoding on FP8 Tensor Cores",
+      "source_url": "https://arxiv.org/abs/2612.13790",
+      "year": 2026,
+      "published": "2026-12-08",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Low-bit Key-Value (KV) caches alleviate storage pressure in long-context LLM serving. NVFP4 pairs 4-bit payloads with hierarchical scales, but costly dequantization on Hopper can offset its bandwidth savings. We present BiTonic, an FP8 execution pipeline for efficient NVFP4 KV cache decoding on Hopper. It co-designs fixed-scale numerical preparation, online paged packing, and register-direct K reconstruction. Smoothing addresses reconstruction-range constraints, while layout-matched updates produce operands for cooperative DQ and attention computation without repacking existing cache entries. On NVIDIA H100 across 2K--128K contexts, BiTonic achieves geometric mean decoding speedups of 2.60$\\times$, 2.01$\\times$, 2.29$\\times$, and 2.54$\\times$ over BF16, FP8, INT4, and NVFP4 KV baselines, respectively, while retaining average accuracy close to BF16 KV on the evaluated tasks. Integrated into vLLM, it delivers 1.83--2.07$\\times$ peak end-to-end output-token throughput relative to BF16 KV.",
+      "identifiers": [
+        "SemanticScholar:f4c77bf1860e5f7556803dec1a3e585ce7db54ed"
+      ],
+      "semantic_scholar_id": "f4c77bf1860e5f7556803dec1a3e585ce7db54ed",
+      "canonical_id": "arXiv:2612.13790",
+      "arxiv_id": "2612.13790",
+      "authors": [
+        "Liang Qiao",
+        "Yue Dai",
+        "Jia-Li Zeng",
+        "Sen Zhang",
+        "Yi Zhang",
+        "Jun Shi",
+        "Hong An",
+        "Fan-Dong Meng"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      },
+      "reason": "NVFP4形式のKVキャッシュをHopperのFP8テンソルコアで実行するBiTonicを提案し、固定スケールの数値準備・オンラインページングパッキング・レジスタ直接K再構成で逆量子化コストを抑え、vLLM統合でBF16 KV比1.83〜2.07倍の出力スループットを示しており、KVキャッシュ量子化の実行機構への直接貢献が確認できるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference",
+      "source_url": "https://arxiv.org/abs/2612.13878",
+      "year": 2026,
+      "published": "2026-12-08",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Older GPUs remain in workstations and compute clusters, yet modern inference software increasingly targets newer hardware, leaving these devices with limited support or poor performance on emerging workloads. We present Myla, a runtime that repurposes resource-constrained CPU-GPU systems for local Mixture-of-Experts (MoE) inference. Rather than treating the CPU as a passive offload device, Myla makes it a first-class compute engine, adapting to each platform's GPU memory, CPU throughput, arithmetic support, and PCIe bandwidth. Hardware measurements guide expert-granular GPU residency and phase-specific execution. Reuse-aware prefill decides when to execute experts on the CPU or stream their weights to the GPU, while decode keeps weights stationary to avoid repeated expert-weight transfers. Fused CPU kernels, generation-compatible GPU kernels, and lightweight layer-granular coordination overlap CPU and GPU work. An analytical model predicts unseen-model decode throughput with 4.8% mean error to guide deployment decisions. Across seven lean systems, Myla achieves a 1.35x geometric-mean speedup over tuned llama.cpp. With Myla on both platforms, lean GPUs deliver up to 3.2x the generated tokens/s per GPU acquisition dollar of a consumer-grade RTX3090.",
+      "identifiers": [
+        "SemanticScholar:54b27d369a72b3d4c74c53f68b62dd1406c0e721"
+      ],
+      "semantic_scholar_id": "54b27d369a72b3d4c74c53f68b62dd1406c0e721",
+      "canonical_id": "arXiv:2612.13878",
+      "arxiv_id": "2612.13878",
+      "authors": [
+        "Sanjali Yadav",
+        "Helya Hosseini",
+        "Ubaid Bakhtiar",
+        "Donghyeon Joo",
+        "Rishit Ghosh",
+        "Bahar Asgari"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      },
+      "reason": "資源制約のあるCPU-GPUシステムでMoE推論を行うランタイムMylaを提案し、専門家粒度のGPU常駐と再利用認識プリフィル、デコード時の重み静止配置と解析モデルによる配置判断でllama.cpp比幾何平均1.35倍を示しており、MoE推論ランタイムへの直接貢献が確認できるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum",
+      "source_url": "https://arxiv.org/abs/2612.13901",
+      "year": 2026,
+      "published": "2026-12-08",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Nowadays, LLMs are transforming smart mobile applications but demand high-quality, efficient responses. Edge computing is a solution, yet existing methods (model compression, distributed partitioned LLM inference) often compromise either response quality or efficiency. To this end, we reposition speculative decoding for robust and efficient LLM inference at the collaborative edge-cloud continuum. A lightweight edge-based draft LLM generates candidate tokens, which a powerful cloud-based target LLM batch-verifies to preserve cloud LLM-level output quality. However, naively deploying speculative decoding at edge-cloud falls short in: (1) suboptimal edge draft LLM configurations can waste local computations and slow candidate token generation, impairing end-to-end speculative decoding throughput; (2) it is non-trivial to sustain high-performance speculative decoding in dynamic edge-cloud environments. Therefore, we propose ELIAS (Efficient LLM Inference via Adaptive Speculative Decoding) in collaborative edge-cloud. ELIAS learns the user-query pattern and the speculative decoding behavior on heterogeneous edge devices, based on which edge draft LLM deployment decisions are made by solving a per-edge optimization problem. Furthermore, ELIAS includes a distributed, workload-aware mechanism to tune the edge speculative decoding length at runtime with theoretically-provable close-to-optimal performance guarantees. Experimental results demonstrate that ELIAS improves speculative edge-cloud decoding throughput, reaching 1.48x speedup in different situations over key baselines.",
+      "identifiers": [
+        "SemanticScholar:3f6dc03b2ca8933abb3377fef1e4e31883b23b0a"
+      ],
+      "semantic_scholar_id": "3f6dc03b2ca8933abb3377fef1e4e31883b23b0a",
+      "canonical_id": "arXiv:2612.13901",
+      "arxiv_id": "2612.13901",
+      "authors": [
+        "Song-Yuan Li",
+        "A. M. Abdelmoniem"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      },
+      "reason": "エッジのドラフトLLMとクラウドのターゲットLLMを組み合わせる適応的投機的デコードELIASを提案し、ユーザクエリパターンと投機的デコード挙動の学習に基づくドラフト配置判断でエッジ・クラウド協調推論を効率化しており、投機的デコードの配置機構への直接貢献が確認できるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-3f1abd251e20",
+    "round": "libimp-3f1abd251e206f0b-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 3,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-3f1abd251e206f0b-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-3f1abd251e206f0b-pre01.json",
+    "receipt": "sha256:92d47618cbef333f5de882d5a7b3e1dbbd48ba0b9f6f9ae97495d05ea8da9f5d"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-3f1abd251e20",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
