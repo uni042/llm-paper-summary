@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-105d6f420dcf8250-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.18653/2026.emnlp-main.2186",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.18653/2026.emnlp-main.2186",
+    "identity_tokens": [
+      "DOI:10.18653/2026.emnlp-main.2186"
+    ],
+    "reason": "マルチエージェントLLM間の潜在表現通信に情報量制約を課すICLCで、テキスト通信より効率的な潜在通信を扱うものの、主眼は潜在メッセージからの情報漏洩の抑制であり推論基盤の性能貢献は副次的なためborderlineとした。",
+    "first_checked_at": "2026-12-10T04:10:29+00:00",
+    "last_checked_at": "2026-12-10T04:10:29+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2406.01394-privacyrestore-privacy-preserving-inference-in-large-language-models-via.md",
+      "papers/inference/99-other-inference-systems/2025-2511.19097-decorl-decoupling-reasoning-chains-via-parallel-sub-step-generation-and-.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Opacity Is Not Privacy: Information-Constrained Latent Communication for Multi-Agent LLM Systems"
+  },
+  "processed_at": "2026-12-10T04:10:29+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-105d6f420dcf",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

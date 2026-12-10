@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-adcc7013937793e9-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2509.16629",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2509.16629",
+    "identity_tokens": [
+      "arXiv:2509.16629"
+    ],
+    "reason": "非逐次特徴向けに因果構造から位置符号化を構成するCAPEはTransformerの表現学習アーキテクチャ改変であり、効率化の主張もLLM推論実行への特化した貢献は要旨では薄いためborderlineとした。",
+    "first_checked_at": "2026-12-10T04:10:34+00:00",
+    "last_checked_at": "2026-12-10T04:10:34+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2020-2009.14794-rethinking-attention-with-performers.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Causality-Induced Positional Encoding for Transformer-Based Representation Learning of Non-Sequential Features"
+  },
+  "processed_at": "2026-12-10T04:10:34+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-adcc70139377",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

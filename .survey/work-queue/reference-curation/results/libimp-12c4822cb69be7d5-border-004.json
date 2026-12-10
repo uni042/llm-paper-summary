@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-12c4822cb69be7d5-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2401.06426",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2401.06426",
+    "identity_tokens": [
+      "arXiv:2401.06426"
+    ],
+    "reason": "CNNとViT向けの深さプルーニングUPDPで推論性能を保ちながらのモデル圧縮を狙うが、対象は汎用視覚モデルでありLLM推論への適用や推論システムとしての機構は要旨にないためborderlineとした。",
+    "first_checked_at": "2026-12-10T04:10:30+00:00",
+    "last_checked_at": "2026-12-10T04:10:30+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2019-1905.10650-are-sixteen-heads-really-better-than-one.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "UPDP: A Unified Progressive Depth Pruner for CNN and Vision Transformer"
+  },
+  "processed_at": "2026-12-10T04:10:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-12c4822cb69b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

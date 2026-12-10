@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ae134b34789c9d3e-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2208.11523",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2208.11523",
+    "identity_tokens": [
+      "arXiv:2208.11523"
+    ],
+    "reason": "タイトル先行走査の対象で、タイトル自体が脳MR画像の異常分割という医療画像応用であることを明示しており、LLM推論システムとは異分野の主題であることがタイトルだけで明白なためunrelated（タイトル除外）とした。",
+    "first_checked_at": "2026-12-10T04:10:34+00:00",
+    "last_checked_at": "2026-12-10T04:10:34+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2022-2203.07814-competition-level-code-generation-with-alphacode.md"
+    ],
+    "title": "Diverse Title Generation for Stack Overflow Posts with Multiple Sampling Enhanced Transformer"
+  },
+  "processed_at": "2026-12-10T04:10:34+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ae134b34789c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

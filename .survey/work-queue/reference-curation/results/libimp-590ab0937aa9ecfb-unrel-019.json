@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-590ab0937aa9ecfb-unrel-019",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2505.16078",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2505.16078",
+    "identity_tokens": [
+      "arXiv:2505.16078"
+    ],
+    "reason": "一次要旨を確認した結果、本論文は要旨冒頭で「With the emergence of ChatGPT, Transformer models have significantly advanced text classif…」と述べる主題を扱っており、対象は学習・能力評価・分野応用・理論分析のいずれかが中心で、LLM推論システム（サービング・デコード・KVキャッシュ・量子化・カーネル等）への直接の技術的貢献は一次要旨から確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T04:10:32+00:00",
+    "last_checked_at": "2026-12-10T04:10:32+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2025-2502.18600-chain-of-draft-thinking-faster-by-writing-less.md"
+    ],
+    "title": "Small Language Models in the Real World: Insights from Industrial Text Classification"
+  },
+  "processed_at": "2026-12-10T04:10:32+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-590ab0937aa9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

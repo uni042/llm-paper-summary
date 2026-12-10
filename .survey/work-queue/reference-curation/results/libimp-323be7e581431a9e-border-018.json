@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-323be7e581431a9e-border-018",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2502.12923",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2502.12923",
+    "identity_tokens": [
+      "arXiv:2502.12923"
+    ],
+    "reason": "スマートホーム助手向けオンデバイスLLMの量子化別評価で、エッジ推論の実測（1クエリ5〜6秒）を含むものの、主題は意図検出と応答生成という応用の二役遂行であり推論システムの新規機構ではないためborderlineとした。",
+    "first_checked_at": "2026-12-10T04:10:30+00:00",
+    "last_checked_at": "2026-12-10T04:10:30+00:00",
+    "linked_from": [
+      "papers/inference/08-edge-on-device-llm-systems/2025-d6d0a70f5bc4-edgeshard-efficient-llm-inference-via-collaborative-edge-computing.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "On-Device LLMs for Home Assistant: Dual Role in Intent Detection and Response Generation"
+  },
+  "processed_at": "2026-12-10T04:10:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-323be7e58143",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

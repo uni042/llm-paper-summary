@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0a35f72fb4db64ec-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2501.10069",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2501.10069",
+    "identity_tokens": [
+      "arXiv:2501.10069"
+    ],
+    "reason": "LLMテスト時計算を探索として扱うフレームワーク群のサーベイで、推論時探索の枠組み整理という関連はあるが、具体的な推論システム機構の提案ではなく効率実測も中心ではないためborderlineとした。",
+    "first_checked_at": "2026-12-10T04:10:28+00:00",
+    "last_checked_at": "2026-12-10T04:10:28+00:00",
+    "linked_from": [
+      "papers/inference/09-kernel-runtime-compilation/2024-2404.00242-deft-decoding-with-flash-tree-attention-for-efficient-tree-structured-ll.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "A Survey on LLM Test-Time Compute via Search: Tasks, LLM Profiling, Search Algorithms, and Relevant Frameworks"
+  },
+  "processed_at": "2026-12-10T04:10:29+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0a35f72fb4db",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

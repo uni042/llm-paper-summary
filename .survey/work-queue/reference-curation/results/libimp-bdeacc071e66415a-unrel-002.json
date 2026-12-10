@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bdeacc071e66415a-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1016/j.artmed.2024.102788",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1016/j.artmed.2024.102788",
+    "identity_tokens": [
+      "DOI:10.1016/j.artmed.2024.102788"
+    ],
+    "reason": "タイトルが、不完全なMRIモダリティからの脳腫瘍セグメンテーションという医用画像の疾病領域タスクを対象とすることを明示しており、LLM推論システムとは異分野の応用であることがタイトルだけで明白なためunrelatedとした。",
+    "first_checked_at": "2026-12-10T04:10:35+00:00",
+    "last_checked_at": "2026-12-10T04:10:35+00:00",
+    "linked_from": [],
+    "title": "Scalable Swin Transformer network for brain tumor segmentation from incomplete MRI modalities"
+  },
+  "processed_at": "2026-12-10T04:10:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bdeacc071e66",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
