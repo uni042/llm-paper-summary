@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7cb1d91d7d024f02-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2609.23193",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2609.23193",
+    "identity_tokens": [
+      "arXiv:2609.23193"
+    ],
+    "reason": "推論前に私的入力を別意味領域へ写像し推論後に復元するCROSS-MAPは推論時プライバシーの枠組みだが、機構は意味変換でありMPC等のセキュア推論基盤とは異なり、推論システムへの貢献は間接的なためborderlineとした。",
+    "first_checked_at": "2026-12-10T17:34:16+00:00",
+    "last_checked_at": "2026-12-10T17:34:16+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2405.05525-ditto-quantization-aware-secure-inference-of-transformers-upon-mpc.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "LLMs as Linguistic Chameleons: Decoupling Semantics and Structure for Privacy-Preserving Communication"
+  },
+  "processed_at": "2026-12-10T17:34:16+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7cb1d91d7d02",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

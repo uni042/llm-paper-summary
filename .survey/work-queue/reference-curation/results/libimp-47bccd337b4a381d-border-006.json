@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-47bccd337b4a381d-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:0d8be19e00af83388523baf86f8cdf682302a0d1",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:0d8be19e00af83388523baf86f8cdf682302a0d1",
+    "identity_tokens": [
+      "SemanticScholar:0d8be19e00af83388523baf86f8cdf682302a0d1"
+    ],
+    "reason": "Vision Transformerのソフトトークンプルーニングによる推論高速化SPViTは推論効率化技術だが、対象は画像認識モデルでありLLM推論システムではないためborderlineとした。",
+    "first_checked_at": "2026-12-10T17:34:15+00:00",
+    "last_checked_at": "2026-12-10T17:34:15+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "SPViT: Enabling Faster Vision Transformers via Soft Token Pruning"
+  },
+  "processed_at": "2026-12-10T17:34:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-47bccd337b4a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

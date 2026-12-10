@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7cb1d91d7d024f02-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2609.33874",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2609.33874",
+    "identity_tokens": [
+      "arXiv:2609.33874"
+    ],
+    "reason": "候補尤度評価で計算を共有し、プレフィックス再利用とキャッシュ管理で2.18〜2.23倍の高速化を実測したJETは推論最適化の具体例だが、有限選択肢の正解選択という狭いワークロード専用であり汎用性が限られるためborderlineとした。",
+    "first_checked_at": "2026-12-10T17:34:16+00:00",
+    "last_checked_at": "2026-12-10T17:34:16+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "JET: Justification Evaluation in Transformer"
+  },
+  "processed_at": "2026-12-10T17:34:16+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7cb1d91d7d02",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

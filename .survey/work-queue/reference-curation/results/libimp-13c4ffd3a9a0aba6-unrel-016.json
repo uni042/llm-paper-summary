@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-13c4ffd3a9a0aba6-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2602.01530",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2602.01530",
+    "identity_tokens": [
+      "arXiv:2602.01530"
+    ],
+    "reason": "視覚トークン埋め込みを語彙ヘッドへ射影したLogit Lensマップを補助損失で整えるVLM説明可能性手法の提案であり、解釈可能性の改善が主題で推論システムの効率・実行機構への貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T17:34:14+00:00",
+    "last_checked_at": "2026-12-10T17:34:14+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2403.06764-an-image-is-worth-1-2-tokens-after-layer-2-plug-and-play-inference-accel.md"
+    ],
+    "title": "Logit Lens Supervision for Patch-Level Explanations in Vision-Language Models"
+  },
+  "processed_at": "2026-12-10T17:34:14+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-13c4ffd3a9a0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

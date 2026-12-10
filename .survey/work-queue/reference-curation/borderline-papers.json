@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-10T12:53:40+00:00",
-  "record_count": 14880,
+  "updated_at": "2026-12-10T17:34:19+00:00",
+  "record_count": 14913,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -237597,6 +237597,491 @@
       ],
       "borderline_recheck_count": 0,
       "title": "LLM-IARE: An Input-Aware Resilience Estimation Methodology for LLMs under Hardware Transient Faults"
+    },
+    "arXiv:2607.22625": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.22625",
+      "identity_tokens": [
+        "arXiv:2607.22625"
+      ],
+      "reason": "凍結LLMへ専用クロスアテンション経路で知識を注入するTokenMemは推論時のメモリ機構に関わるが、目的は知識の忠実性であり推論効率への貢献は示されていないためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:34:13+00:00",
+      "last_checked_at": "2026-12-10T17:34:13+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1907.05242-large-memory-layers-with-product-keys.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "TokenMem: Faithful Knowledge Injection for Frozen LLMs"
+    },
+    "arXiv:2608.07427": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.07427",
+      "identity_tokens": [
+        "arXiv:2608.07427"
+      ],
+      "reason": "時系列を画像化して入力トークンを3.6〜10.4倍削減し推論エネルギーの実測削減を示した研究だが、通信ネットワーク解析という特定応用の枠組みであり、汎用的な推論システム手法としての一般性は限られるためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:34:14+00:00",
+      "last_checked_at": "2026-12-10T17:34:14+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2025-2511.05597-from-prompts-to-power-measuring-the-energy-footprint-of-llm-inference.md",
+        "papers/inference/99-other-inference-systems/2025-2511.05597-from-prompts-to-power-measuring-the-energy-footprint-of-llm-inference.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Picture is Worth a Thousand Tokens: How Vision Language Models Cut AI Energy Costs While Improving Accuracy"
+    },
+    "arXiv:2608.10525": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.10525",
+      "identity_tokens": [
+        "arXiv:2608.10525"
+      ],
+      "reason": "VLMの履歴文脈を固定サイズの圧縮メモリで保持し注意の二次的複雑性とメモリ消費を避けるDynamic Context Adapterは文脈メモリ効率に関わるが、逐次意思決定タスク向けのアダプタ学習が主体で推論システム評価は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:34:14+00:00",
+      "last_checked_at": "2026-12-10T17:34:14+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2311.17043-llama-vid-an-image-is-worth-2-tokens-in-large-language-models.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Dynamic Context Adapters: Efficiently Infusing History into Vision-and-Language Models"
+    },
+    "arXiv:2608.19075": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.19075",
+      "identity_tokens": [
+        "arXiv:2608.19075"
+      ],
+      "reason": "視覚トークンの順位証拠を較正してLVLMの幻覚を抑える学習なしデコード介入ReWEIGHはデコード手法ではあるが、目的は生成品質（忠実性）であり推論システムの効率・実行基盤への貢献ではないためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:34:14+00:00",
+      "last_checked_at": "2026-12-10T17:34:14+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2406.01920-code-contrasting-self-generated-description-to-combat-hallucination-in-l.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "ReWEIGH the Evidence: Calibrating Token-Level Ordinal Visual Evidence to Mitigate Hallucinations in Large Vision-Language Models"
+    },
+    "arXiv:2602.02828": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.02828",
+      "identity_tokens": [
+        "arXiv:2602.02828"
+      ],
+      "reason": "複数推論トレースの候補回答・信頼度・要約をconsensus packetにまとめ、各トレースに一度だけ改訂させる訓練不要の推論時枠組みPACERの提案であり、テスト時計算のトークン効率化という推論時機構には関わるが、貢献の中心は推論品質の改善アルゴリズムでサービング等のシステム機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:34:14+00:00",
+      "last_checked_at": "2026-12-10T17:34:14+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2401.10480-escape-sky-high-cost-early-stopping-self-consistency-for-multi-step-reas.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Single Revision Step Improves Token-Efficient LLM Reasoning"
+    },
+    "arXiv:2602.07070": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.07070",
+      "identity_tokens": [
+        "arXiv:2602.07070"
+      ],
+      "reason": "線形変換を疎なブロック対角成分と低ランクVAEボトルネックへ分解するHDPL演算子でTransformerのパラメータを6.8%削減する提案であり、Transformer計算の効率化を狙うアーキテクチャ変更ではあるが、新規学習が前提で評価も検証損失とパラメータ数が中心、推論時レイテンシ等の実測が要旨に確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:34:14+00:00",
+      "last_checked_at": "2026-12-10T17:34:14+00:00",
+      "linked_from": [
+        "papers/inference/16-weight-quantization-compression/2022-2208.07339-llm-int8-8-bit-matrix-multiplication-for-transformers-at-scale.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Hybrid Dual-Path Linear Transformations for Efficient Transformer Architectures"
+    },
+    "arXiv:2606.17524": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.17524",
+      "identity_tokens": [
+        "arXiv:2606.17524"
+      ],
+      "reason": "隠れ状態をデコード前に反復精緻化し深さを入力適応的に制御するReLARはテスト時計算の配分に関わるが、主目的は推論品質の向上であり、推論システムとしての効率改善の具体化は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:34:15+00:00",
+      "last_checked_at": "2026-12-10T17:34:15+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2025-2502.05171-scaling-up-test-time-compute-with-latent-reasoning-a-recurrent-depth-app.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Learning to Refine Hidden States for Reliable LLM Reasoning"
+    },
+    "arXiv:2606.27627": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.27627",
+      "identity_tokens": [
+        "arXiv:2606.27627"
+      ],
+      "reason": "時間圧縮した離散トークンと連続残差を組み合わせ音声言語モデルの自己回帰推論を効率化するコーデックだが、主題は音声表現の情報保持であり、LLM推論システムへの貢献は間接的なためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:34:15+00:00",
+      "last_checked_at": "2026-12-10T17:34:15+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2410.00037-moshi-a-speech-text-foundation-model-for-real-time-dialogue.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "HybridCodec: Modeling Discrete and Continuous Representations for Efficient Speech Language Models"
+    },
+    "arXiv:2606.31781": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.31781",
+      "identity_tokens": [
+        "arXiv:2606.31781"
+      ],
+      "reason": "スパイキングTransformerと知識蒸留でログ解析の計算・エネルギーコストを下げるSpikeLogBERTは省エネ推論アーキテクチャの側面を持つが、対象はログ解析専用モデルでLLM推論基盤への一般性が薄いためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:34:15+00:00",
+      "last_checked_at": "2026-12-10T17:34:15+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2302.13939-spikegpt-generative-pre-trained-language-model-with-spiking-neural-netwo.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SpikeLogBERT: Energy-Efficient Log Parsing Using Spiking Transformer Networks"
+    },
+    "arXiv:2607.08740": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.08740",
+      "identity_tokens": [
+        "arXiv:2607.08740"
+      ],
+      "reason": "LLMワークフローの推論記録やコンテキストスナップショットを永続知識として扱う概念モデルであり、エージェント実行基盤に関連するものの実装や効率の具体化がなく機構が不明瞭なためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:34:15+00:00",
+      "last_checked_at": "2026-12-10T17:34:15+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2512.24601-recursive-language-models.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Workflow as Knowledge: Semantic Persistence for LLM-Mediated Workflows"
+    },
+    "SemanticScholar:1cf1ec50e75f2c9f3064a411ea1428695a1df910": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:1cf1ec50e75f2c9f3064a411ea1428695a1df910",
+      "identity_tokens": [
+        "SemanticScholar:1cf1ec50e75f2c9f3064a411ea1428695a1df910"
+      ],
+      "reason": "Transformerの全構成要素を8ビット量子化するFullyQTで翻訳品質を維持するが、対象は機械翻訳モデルの量子化であり、推論システム機構というよりモデル圧縮と精度の検証が中心のためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:34:15+00:00",
+      "last_checked_at": "2026-12-10T17:34:15+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Fully Quantized Transformer for Improved Translation"
+    },
+    "SemanticScholar:79b86c7dfe023d2454cb1cb1d82a464d462b6ce3": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:79b86c7dfe023d2454cb1cb1d82a464d462b6ce3",
+      "identity_tokens": [
+        "SemanticScholar:79b86c7dfe023d2454cb1cb1d82a464d462b6ce3"
+      ],
+      "reason": "Diffusion Transformerの空間方向の推論高速化（潜在アップサンプリングによる混合解像度処理）を提案するが、対象は画像生成モデルの推論でありLLM推論システムへの直接貢献ではないためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:34:15+00:00",
+      "last_checked_at": "2026-12-10T17:34:15+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Training-free Mixed-Resolution Latent Upsampling for Spatially Accelerated Diffusion Transformers"
+    },
+    "SemanticScholar:2ff74d426e712522030057624510c03713fa77ba": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:2ff74d426e712522030057624510c03713fa77ba",
+      "identity_tokens": [
+        "SemanticScholar:2ff74d426e712522030057624510c03713fa77ba"
+      ],
+      "reason": "線形化self-attentionとfast weightプログラマの等価性を示しdelta rule型の更新を提案する理論的検討で、線形注意のメモリ効率には関係するが推論システムとしての機構・評価は示されないためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:34:15+00:00",
+      "last_checked_at": "2026-12-10T17:34:15+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Linear Transformers Are Secretly Fast Weight Memory Systems"
+    },
+    "SemanticScholar:a7b7e1d384a6fc03ccc96cf3d76a9c2866a201f9": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:a7b7e1d384a6fc03ccc96cf3d76a9c2866a201f9",
+      "identity_tokens": [
+        "SemanticScholar:a7b7e1d384a6fc03ccc96cf3d76a9c2866a201f9"
+      ],
+      "reason": "疎なGNN計算をGPU Tensor Coreへ写像するTC-GNNはカーネル高速化のシステム技術だが、対象ワークロードはGNNでありLLM推論ではないためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:34:15+00:00",
+      "last_checked_at": "2026-12-10T17:34:15+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "TC-GNN: Accelerating Sparse Graph Neural Network Computation Via Dense Tensor Core on GPUs"
+    },
+    "SemanticScholar:2030afa240ab2ae95f2a3356f6e6dacec2073f78": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:2030afa240ab2ae95f2a3356f6e6dacec2073f78",
+      "identity_tokens": [
+        "SemanticScholar:2030afa240ab2ae95f2a3356f6e6dacec2073f78"
+      ],
+      "reason": "プログラマブルな集合通信ライブラリGC3/MSCCLは分散推論の基盤にもなりうるが、本論文の主眼は大規模モデルの学習・サービング全般の集合通信最適化で、LLM推論システムへの具体化は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:34:15+00:00",
+      "last_checked_at": "2026-12-10T17:34:15+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "MSCCL: Microsoft Collective Communication Library"
+    },
+    "SemanticScholar:0d8be19e00af83388523baf86f8cdf682302a0d1": {
+      "classification": "borderline",
+      "canonical_id": "SemanticScholar:0d8be19e00af83388523baf86f8cdf682302a0d1",
+      "identity_tokens": [
+        "SemanticScholar:0d8be19e00af83388523baf86f8cdf682302a0d1"
+      ],
+      "reason": "Vision Transformerのソフトトークンプルーニングによる推論高速化SPViTは推論効率化技術だが、対象は画像認識モデルでありLLM推論システムではないためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:34:15+00:00",
+      "last_checked_at": "2026-12-10T17:34:15+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "SPViT: Enabling Faster Vision Transformers via Soft Token Pruning"
+    },
+    "arXiv:2610.05318": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.05318",
+      "identity_tokens": [
+        "arXiv:2610.05318"
+      ],
+      "reason": "アナログインメモリ計算上でのLLM実行を前提に、LoRA適応をハードウェア非理想性へ頑健化する手法であり、オンデバイス推論基盤と関わるが、貢献の中心はファインチューニング側の適応であるためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:34:15+00:00",
+      "last_checked_at": "2026-12-10T17:34:15+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2410.10254-lolcats-on-low-rank-linearizing-of-large-language-models.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Robust Parameter-Efficient LLM Adaptation on Analog Hardware"
+    },
+    "arXiv:2610.06216": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.06216",
+      "identity_tokens": [
+        "arXiv:2610.06216"
+      ],
+      "reason": "生成前に成功確率を推定するプローブの多言語キャリブレーションを検証し、コスト考慮ルーティングで費用13%削減を示すが、主貢献はプローブの信頼性評価でありルーティング機構そのものではないためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:34:15+00:00",
+      "last_checked_at": "2026-12-10T17:34:15+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2502.08773-universal-model-routing-for-efficient-llm-inference.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Cross-lingual Calibration of Pre-Generation Success Probes for Multilingual LLM Routing"
+    },
+    "arXiv:2610.11007": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.11007",
+      "identity_tokens": [
+        "arXiv:2610.11007"
+      ],
+      "reason": "エージェントが常時読み込む文脈ファイルを容量制約付き品揃え問題として定式化し最適ファイルサイズの上限を証明する理論研究で、文脈トークンコストの管理に関わるがサービング機構の提案ではないためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:34:15+00:00",
+      "last_checked_at": "2026-12-10T17:34:15+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2026-2609.14138-limbo-lifelong-inference-time-memory-and-budget-optimization-for-llm-agents.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Curating Always-Loaded Context for LLM Agents: A Capacitated Assortment Model with Censored Feedback"
+    },
+    "arXiv:2610.11317": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.11317",
+      "identity_tokens": [
+        "arXiv:2610.11317"
+      ],
+      "reason": "密モデルから細粒度MoEへアップサイクリングするDivMoEはMoEアーキテクチャ構築の学習手法であり、評価は精度ベンチマークのみで推論効率や推論時ルーティングへの貢献は示されていないためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:34:15+00:00",
+      "last_checked_at": "2026-12-10T17:34:15+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2202.08906-st-moe-designing-stable-and-transferable-sparse-expert-models.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "DivMoE: Fine-Grained MoE Upcycling via Cross-Domain Expert Composition"
+    },
+    "arXiv:2610.13672": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.13672",
+      "identity_tokens": [
+        "arXiv:2610.13672"
+      ],
+      "reason": "失敗した推論ロールアウトへ新しいユーザーターンとして指示を注入し接頭辞を保持して再生成するUPTURNは推論時の自己修正枠組みだが、機構はプロンプト介入が中心で推論システムとしての技術的厚みは薄いためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:34:15+00:00",
+      "last_checked_at": "2026-12-10T17:34:15+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2506.11274-learning-a-continue-thinking-token-for-enhanced-test-time-scaling.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Inject a Turn, Not a Token: Learning Where to Redirect LLM Reasoning for Self-Correction"
+    },
+    "arXiv:2610.18407": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.18407",
+      "identity_tokens": [
+        "arXiv:2610.18407"
+      ],
+      "reason": "拡散言語モデルに複数残差ストリームと適応ルーティングを持たせるアーキテクチャ研究で、並列デコードモデルの内部機構に関わるが、評価は事前学習パープレキシティのみで推論時の利得は示されていないためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:34:15+00:00",
+      "last_checked_at": "2026-12-10T17:34:15+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2508.15487-dream-7b-diffusion-large-language-models.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Multi-Stream Residual Computation in Diffusion Language Models"
+    },
+    "arXiv:2610.19581": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.19581",
+      "identity_tokens": [
+        "arXiv:2610.19581"
+      ],
+      "reason": "エージェント間で経験グラフを共有・統合して再利用するXferAgentはエージェントのメモリ運用枠組みであり、推論基盤の効率化ではなくタスク成功率の向上が目的であるためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:34:15+00:00",
+      "last_checked_at": "2026-12-10T17:34:15+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "XferAgent: Cross-Agent Experience Transfer for Self-Improving LLM Agents"
+    },
+    "arXiv:2609.23193": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.23193",
+      "identity_tokens": [
+        "arXiv:2609.23193"
+      ],
+      "reason": "推論前に私的入力を別意味領域へ写像し推論後に復元するCROSS-MAPは推論時プライバシーの枠組みだが、機構は意味変換でありMPC等のセキュア推論基盤とは異なり、推論システムへの貢献は間接的なためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:34:16+00:00",
+      "last_checked_at": "2026-12-10T17:34:16+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2405.05525-ditto-quantization-aware-secure-inference-of-transformers-upon-mpc.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LLMs as Linguistic Chameleons: Decoupling Semantics and Structure for Privacy-Preserving Communication"
+    },
+    "arXiv:2609.24979": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.24979",
+      "identity_tokens": [
+        "arXiv:2609.24979"
+      ],
+      "reason": "ユーザ文脈からLoRAを生成するハイパーネットワークを端末上で動かすオンデバイスLLMパーソナライゼーションであり、オンデバイス実行に関わるものの主題はパーソナライゼーション品質で推論効率の改善は示されていないためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:34:16+00:00",
+      "last_checked_at": "2026-12-10T17:34:16+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2402.13598-user-llm-efficient-llm-contextualization-with-user-embeddings.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LoRA-generating hypernetworks for efficient on-device LLM generative personalization"
+    },
+    "arXiv:2609.33874": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.33874",
+      "identity_tokens": [
+        "arXiv:2609.33874"
+      ],
+      "reason": "候補尤度評価で計算を共有し、プレフィックス再利用とキャッシュ管理で2.18〜2.23倍の高速化を実測したJETは推論最適化の具体例だが、有限選択肢の正解選択という狭いワークロード専用であり汎用性が限られるためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:34:16+00:00",
+      "last_checked_at": "2026-12-10T17:34:16+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "JET: Justification Evaluation in Transformer"
+    },
+    "arXiv:2610.00809": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.00809",
+      "identity_tokens": [
+        "arXiv:2610.00809"
+      ],
+      "reason": "動画アノテーションにおけるフレーム抽出等のヒューリスティクスがトークンコストと結論の妥当性に与える影響の系統評価であり、VLM推論コストの計測に関わるが、特定のアノテーション用途の実証評価にとどまるためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:34:16+00:00",
+      "last_checked_at": "2026-12-10T17:34:16+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Paying for Too Many Tokens? Valid and Cost-Efficient Multimodal LLM Annotation with Simple Heuristics"
+    },
+    "arXiv:2610.03326": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.03326",
+      "identity_tokens": [
+        "arXiv:2610.03326"
+      ],
+      "reason": "拡散言語モデルの推論軌跡上の状態で較正する軌跡認識型低ランク圧縮（Traj-MC）は推論を意識したモデル圧縮だが、焦点は圧縮下での数学的推論保持であり、圧縮率や推論高速化の実測はabstractで確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:34:16+00:00",
+      "last_checked_at": "2026-12-10T17:34:16+00:00",
+      "linked_from": [
+        "papers/inference/16-weight-quantization-compression/2025-2510.03274-quant-dllm-post-training-extreme-low-bit-quantization-for-diffusion-larg.md",
+        "papers/inference/99-other-inference-systems/2025-2510.03274-quant-dllm-post-training-extreme-low-bit-quantization-for-diffusion-larg.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Preserving Mathematical Reasoning in Compressed Diffusion Language Models via Trajectory-Aware Low-Rank Approximation"
+    },
+    "arXiv:2608.22048": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.22048",
+      "identity_tokens": [
+        "arXiv:2608.22048"
+      ],
+      "reason": "ローカル配置した小型オープンウェイトモデルの精度と実行時間・エネルギーを固定推論設定で測る評価手順であり、オンデバイス推論の計測に触れるものの主眼は数学推論の精度評価であるためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:34:16+00:00",
+      "last_checked_at": "2026-12-10T17:34:16+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2025-2506.17538-consumerbench-benchmarking-generative-ai-applications-on-end-user-device.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "More Accurate or More Efficient? Evaluating Locally Deployed Compact Open-Weight Language Models for Mathematical Reasoning"
+    },
+    "arXiv:2608.30224": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.30224",
+      "identity_tokens": [
+        "arXiv:2608.30224"
+      ],
+      "reason": "直接モデルと推論モデルへの振り分けと人間エスカレーションをコスト意識で最適化するDifferential Reasoning Routerはモデルルーティングに関わるが、ECアノテーションという特定業務向けの枠組みで汎用サービングへの一般化は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:34:16+00:00",
+      "last_checked_at": "2026-12-10T17:34:16+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2510.08731-when-to-reason-semantic-router-for-vllm.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "The Differential Reasoning Router: Operationalizing Cost-Aware LLM Annotation in E-commerce"
+    },
+    "arXiv:2609.05151": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.05151",
+      "identity_tokens": [
+        "arXiv:2609.05151"
+      ],
+      "reason": "ニューロン当たり最大1スパイクのTTFS符号化でLLMの全構成要素をスパイキング化する省エネアーキテクチャであり、推論のエネルギー効率に関わるものの、ハードウェアやシステム実装・実測効率の裏付けがabstractでは限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:34:16+00:00",
+      "last_checked_at": "2026-12-10T17:34:16+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2302.13939-spikegpt-generative-pre-trained-language-model-with-spiking-neural-netwo.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Large Language Models with At Most One Spike per Neuron"
+    },
+    "arXiv:2603.08443": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.08443",
+      "identity_tokens": [
+        "arXiv:2603.08443"
+      ],
+      "reason": "関係クエリ内のLLM意味処理を逐次的に構造化し、意味的層化サンプリングでオンライン集計を加速するOLLAの提案であり、LLM処理量の削減と応答時間短縮（1.6〜38倍）を狙うデータ処理システムではあるが、主題はデータ分析クエリの実行基盤で汎用LLMサービング機構とは位置づけが異なるためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:34:17+00:00",
+      "last_checked_at": "2026-12-10T17:34:17+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LLM-Driven Online Aggregation for Unstructured Text Analytics"
+    },
+    "arXiv:2605.13647": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.13647",
+      "identity_tokens": [
+        "arXiv:2605.13647"
+      ],
+      "reason": "サブエージェントのモデル選択・推論予算・ワークフロー構造をコンパイル時に大域探索し、精度・レイテンシのトレードオフ集合を再利用可能に構築するFlowCompileの提案であり、LLMワークフローのコスト最適化というシステム面の貢献はあるが、対象がワークフロー構成の選択でありサービング内部機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-10T17:34:17+00:00",
+      "last_checked_at": "2026-12-10T17:34:17+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "FlowCompile: An Optimizing Compiler for Structured LLM Workflows"
     }
   }
 }

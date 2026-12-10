@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5db596baca7cdeea-border-009",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.11007",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.11007",
+    "identity_tokens": [
+      "arXiv:2610.11007"
+    ],
+    "reason": "エージェントが常時読み込む文脈ファイルを容量制約付き品揃え問題として定式化し最適ファイルサイズの上限を証明する理論研究で、文脈トークンコストの管理に関わるがサービング機構の提案ではないためborderlineとした。",
+    "first_checked_at": "2026-12-10T17:34:15+00:00",
+    "last_checked_at": "2026-12-10T17:34:15+00:00",
+    "linked_from": [
+      "papers/inference/14-agentic-inference-serving-runtime/2026-2609.14138-limbo-lifelong-inference-time-memory-and-budget-optimization-for-llm-agents.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Curating Always-Loaded Context for LLM Agents: A Capacitated Assortment Model with Censored Feedback"
+  },
+  "processed_at": "2026-12-10T17:34:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5db596baca7c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

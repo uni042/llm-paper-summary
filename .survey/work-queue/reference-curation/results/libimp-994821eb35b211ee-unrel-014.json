@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-994821eb35b211ee-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2603.24224",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2603.24224",
+    "identity_tokens": [
+      "arXiv:2603.24224"
+    ],
+    "reason": "コード生成と視覚サブエージェントの反復実行ループと適応的深度制御を持つ医療VLM RVLMの提案であり、脳MRI・胸部X線の診断支援という医療応用が主題で、反復深度の制御も診断ワークフロー内の工夫にとどまるためunrelatedとした。",
+    "first_checked_at": "2026-12-10T17:34:17+00:00",
+    "last_checked_at": "2026-12-10T17:34:17+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2404.02258-mixture-of-depths-dynamically-allocating-compute-in-transformer-based-la.md"
+    ],
+    "title": "RVLM: Recursive Vision-Language Models with Adaptive Depth"
+  },
+  "processed_at": "2026-12-10T17:34:17+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-994821eb35b2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

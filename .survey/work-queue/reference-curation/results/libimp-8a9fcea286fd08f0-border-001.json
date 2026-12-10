@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8a9fcea286fd08f0-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.03326",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.03326",
+    "identity_tokens": [
+      "arXiv:2610.03326"
+    ],
+    "reason": "拡散言語モデルの推論軌跡上の状態で較正する軌跡認識型低ランク圧縮（Traj-MC）は推論を意識したモデル圧縮だが、焦点は圧縮下での数学的推論保持であり、圧縮率や推論高速化の実測はabstractで確認できないためborderlineとした。",
+    "first_checked_at": "2026-12-10T17:34:16+00:00",
+    "last_checked_at": "2026-12-10T17:34:16+00:00",
+    "linked_from": [
+      "papers/inference/16-weight-quantization-compression/2025-2510.03274-quant-dllm-post-training-extreme-low-bit-quantization-for-diffusion-larg.md",
+      "papers/inference/99-other-inference-systems/2025-2510.03274-quant-dllm-post-training-extreme-low-bit-quantization-for-diffusion-larg.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Preserving Mathematical Reasoning in Compressed Diffusion Language Models via Trajectory-Aware Low-Rank Approximation"
+  },
+  "processed_at": "2026-12-10T17:34:16+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8a9fcea286fd",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

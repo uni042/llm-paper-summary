@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-103e44dea8f625f7-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2608.10525",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2608.10525",
+    "identity_tokens": [
+      "arXiv:2608.10525"
+    ],
+    "reason": "VLMの履歴文脈を固定サイズの圧縮メモリで保持し注意の二次的複雑性とメモリ消費を避けるDynamic Context Adapterは文脈メモリ効率に関わるが、逐次意思決定タスク向けのアダプタ学習が主体で推論システム評価は限定的なためborderlineとした。",
+    "first_checked_at": "2026-12-10T17:34:14+00:00",
+    "last_checked_at": "2026-12-10T17:34:14+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2311.17043-llama-vid-an-image-is-worth-2-tokens-in-large-language-models.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Dynamic Context Adapters: Efficiently Infusing History into Vision-and-Language Models"
+  },
+  "processed_at": "2026-12-10T17:34:14+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-103e44dea8f6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

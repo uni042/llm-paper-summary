@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7cb1d91d7d024f02-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2609.37111",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2609.37111",
+    "identity_tokens": [
+      "arXiv:2609.37111"
+    ],
+    "reason": "長期LLMエージェントの強化学習で失敗ロールアウトの有望なプレフィックスから学ぶMVPOであり、学習アルゴリズムであって推論システムへの貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T17:34:16+00:00",
+    "last_checked_at": "2026-12-10T17:34:16+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+    ],
+    "title": "Learning from Viable Failure Prefixes: Milestone Viability Potential Policy Optimization for Long-Horizon LLM Agents"
+  },
+  "processed_at": "2026-12-10T17:34:16+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7cb1d91d7d02",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

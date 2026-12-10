@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-13c4ffd3a9a0aba6-border-018",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2602.07070",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2602.07070",
+    "identity_tokens": [
+      "arXiv:2602.07070"
+    ],
+    "reason": "線形変換を疎なブロック対角成分と低ランクVAEボトルネックへ分解するHDPL演算子でTransformerのパラメータを6.8%削減する提案であり、Transformer計算の効率化を狙うアーキテクチャ変更ではあるが、新規学習が前提で評価も検証損失とパラメータ数が中心、推論時レイテンシ等の実測が要旨に確認できないためborderlineとした。",
+    "first_checked_at": "2026-12-10T17:34:14+00:00",
+    "last_checked_at": "2026-12-10T17:34:14+00:00",
+    "linked_from": [
+      "papers/inference/16-weight-quantization-compression/2022-2208.07339-llm-int8-8-bit-matrix-multiplication-for-transformers-at-scale.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Hybrid Dual-Path Linear Transformations for Efficient Transformer Architectures"
+  },
+  "processed_at": "2026-12-10T17:34:14+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-13c4ffd3a9a0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-13c4ffd3a9a0aba6-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2505.12118",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2505.12118",
+    "identity_tokens": [
+      "arXiv:2505.12118"
+    ],
+    "reason": "コードLLMがコールグラフ・AST・データフロー生成等の静的解析を行えるかを検証した能力研究であり、コード知能の分析が主題で推論システムへの貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T17:34:14+00:00",
+    "last_checked_at": "2026-12-10T17:34:14+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2022-2203.07814-competition-level-code-generation-with-alphacode.md"
+    ],
+    "title": "Do code LLMs do static analysis?"
+  },
+  "processed_at": "2026-12-10T17:34:14+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-13c4ffd3a9a0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

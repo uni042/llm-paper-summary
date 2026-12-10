@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-103e44dea8f625f7-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2607.28942",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2607.28942",
+    "identity_tokens": [
+      "arXiv:2607.28942"
+    ],
+    "reason": "部分観測下のLLMエージェントにニューロシンボリックな速い・遅い思考を持たせるNeSyFSであり、エージェントの意思決定手法であって推論システムへの貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T17:34:14+00:00",
+    "last_checked_at": "2026-12-10T17:34:14+00:00",
+    "linked_from": [
+      "papers/inference/07-kv-cache-optimization-compression/2025-2510.00615-acon-optimizing-context-compression-for-long-horizon-llm-agents.md"
+    ],
+    "title": "NeSyFS: A Neuro-symbolic Fast-Slow Thinking Framework for LLM Agent under Partial Observability"
+  },
+  "processed_at": "2026-12-10T17:34:14+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-103e44dea8f6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e09be04300072de5-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2607.02632",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2607.02632",
+    "identity_tokens": [
+      "arXiv:2607.02632"
+    ],
+    "reason": "タイトル先行走査の対象で、タイトル自体が時系列予測のためのMamba系基盤モデルという需要・系列予測応用であることを明示しており、LLM推論システムとは異分野の主題であることがタイトルだけで明白なためunrelated（タイトル除外）とした。",
+    "first_checked_at": "2026-12-10T17:34:18+00:00",
+    "last_checked_at": "2026-12-10T17:34:18+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2312.00752-mamba-selective-state-space-linear-time-inference.md"
+    ],
+    "title": "QuantFlow: A Federated Mamba-Based Post-Transformer Foundation Model for Time-Series Forecasting"
+  },
+  "processed_at": "2026-12-10T17:34:18+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e09be0430007",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

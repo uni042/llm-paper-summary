@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7cb1d91d7d024f02-border-018",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.00809",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.00809",
+    "identity_tokens": [
+      "arXiv:2610.00809"
+    ],
+    "reason": "動画アノテーションにおけるフレーム抽出等のヒューリスティクスがトークンコストと結論の妥当性に与える影響の系統評価であり、VLM推論コストの計測に関わるが、特定のアノテーション用途の実証評価にとどまるためborderlineとした。",
+    "first_checked_at": "2026-12-10T17:34:16+00:00",
+    "last_checked_at": "2026-12-10T17:34:16+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Paying for Too Many Tokens? Valid and Cost-Efficient Multimodal LLM Annotation with Simple Heuristics"
+  },
+  "processed_at": "2026-12-10T17:34:16+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7cb1d91d7d02",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

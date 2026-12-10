@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7cb1d91d7d024f02-unrel-020",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.03052",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.03052",
+    "identity_tokens": [
+      "arXiv:2610.03052"
+    ],
+    "reason": "クエリ表現と中心との距離で知識アクセス可能性が決まるという幾何学的構造の発見であり、解釈可能性研究であって推論システムへの貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T17:34:16+00:00",
+    "last_checked_at": "2026-12-10T17:34:16+00:00",
+    "linked_from": [
+      "papers/inference/19-inference-evaluation-benchmarking/2026-84e681c2c88f-x-router-decoupling-knowledge-and-reasoning-for-cost-effective-llm-infer.md"
+    ],
+    "title": "The Geometry of Knowledge Accessibility in Large Language Models"
+  },
+  "processed_at": "2026-12-10T17:34:16+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7cb1d91d7d02",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

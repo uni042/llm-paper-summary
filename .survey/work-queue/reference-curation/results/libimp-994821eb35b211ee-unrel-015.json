@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-994821eb35b211ee-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2604.01993",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2604.01993",
+    "identity_tokens": [
+      "arXiv:2604.01993"
+    ],
+    "reason": "多段QAの推論過程を知識グラフ三つ組の原子単位に分解し、生成中に外部検証器が各ステップを証拠と照合して訂正するSAFEの提案であり、推論品質の検証が主題で推論システムの効率・実行機構への貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T17:34:17+00:00",
+    "last_checked_at": "2026-12-10T17:34:17+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+    ],
+    "title": "SAFE: An LLM-as-Verifier Framework for Evidence-Grounded Multi-Hop Reasoning"
+  },
+  "processed_at": "2026-12-10T17:34:17+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-994821eb35b2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

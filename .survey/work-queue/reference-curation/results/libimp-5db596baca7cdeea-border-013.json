@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5db596baca7cdeea-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.13672",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.13672",
+    "identity_tokens": [
+      "arXiv:2610.13672"
+    ],
+    "reason": "失敗した推論ロールアウトへ新しいユーザーターンとして指示を注入し接頭辞を保持して再生成するUPTURNは推論時の自己修正枠組みだが、機構はプロンプト介入が中心で推論システムとしての技術的厚みは薄いためborderlineとした。",
+    "first_checked_at": "2026-12-10T17:34:15+00:00",
+    "last_checked_at": "2026-12-10T17:34:15+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2025-2506.11274-learning-a-continue-thinking-token-for-enhanced-test-time-scaling.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Inject a Turn, Not a Token: Learning Where to Redirect LLM Reasoning for Self-Correction"
+  },
+  "processed_at": "2026-12-10T17:34:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5db596baca7c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

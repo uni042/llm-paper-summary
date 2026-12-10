@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9111bfcfe538885b-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2608.22048",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2608.22048",
+    "identity_tokens": [
+      "arXiv:2608.22048"
+    ],
+    "reason": "ローカル配置した小型オープンウェイトモデルの精度と実行時間・エネルギーを固定推論設定で測る評価手順であり、オンデバイス推論の計測に触れるものの主眼は数学推論の精度評価であるためborderlineとした。",
+    "first_checked_at": "2026-12-10T17:34:16+00:00",
+    "last_checked_at": "2026-12-10T17:34:16+00:00",
+    "linked_from": [
+      "papers/inference/19-inference-evaluation-benchmarking/2025-2506.17538-consumerbench-benchmarking-generative-ai-applications-on-end-user-device.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "More Accurate or More Efficient? Evaluating Locally Deployed Compact Open-Weight Language Models for Mathematical Reasoning"
+  },
+  "processed_at": "2026-12-10T17:34:16+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9111bfcfe538",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-45814d67971814cc-border-016",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2607.08740",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2607.08740",
+    "identity_tokens": [
+      "arXiv:2607.08740"
+    ],
+    "reason": "LLMワークフローの推論記録やコンテキストスナップショットを永続知識として扱う概念モデルであり、エージェント実行基盤に関連するものの実装や効率の具体化がなく機構が不明瞭なためborderlineとした。",
+    "first_checked_at": "2026-12-10T17:34:15+00:00",
+    "last_checked_at": "2026-12-10T17:34:15+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2025-2512.24601-recursive-language-models.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Workflow as Knowledge: Semantic Persistence for LLM-Mediated Workflows"
+  },
+  "processed_at": "2026-12-10T17:34:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-45814d679718",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

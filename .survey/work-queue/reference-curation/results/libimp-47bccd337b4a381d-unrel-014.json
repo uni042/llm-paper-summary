@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-47bccd337b4a381d-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:2e302fe69bdc313de04d364c90a570cedb22cc70",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:2e302fe69bdc313de04d364c90a570cedb22cc70",
+    "identity_tokens": [
+      "SemanticScholar:2e302fe69bdc313de04d364c90a570cedb22cc70"
+    ],
+    "reason": "LLMエージェントの多ターン計画を単一ターン推論へ変換してGRPOで学習する学習手法であり、推論システムへの貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-09T12:18:22+00:00",
+    "last_checked_at": "2026-12-10T17:34:15+00:00",
+    "linked_from": [],
+    "title": "Training Task Reasoning LLM Agents for Multi-turn Task Planning via Single-turn Reinforcement Learning"
+  },
+  "processed_at": "2026-12-10T17:34:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-47bccd337b4a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5db596baca7cdeea-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.09321",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.09321",
+    "identity_tokens": [
+      "arXiv:2610.09321"
+    ],
+    "reason": "実方言音声ゼロで疑似方言音声を合成して音声言語モデルの方言頑健性を高めるデータ拡張と学習手法であり、音声翻訳タスクの能力向上が目的で推論システムとは無関係なためunrelatedとした。",
+    "first_checked_at": "2026-12-10T17:34:15+00:00",
+    "last_checked_at": "2026-12-10T17:34:15+00:00",
+    "linked_from": [
+      "papers/inference/09-kernel-runtime-compilation/2024-2411.00774-freeze-omni-a-smart-and-low-latency-speech-to-speech-dialogue-model-with.md"
+    ],
+    "title": "Dialect-Robust Speech Language Models with Synthetic Pseudo-Dialect Augmentation"
+  },
+  "processed_at": "2026-12-10T17:34:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5db596baca7c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

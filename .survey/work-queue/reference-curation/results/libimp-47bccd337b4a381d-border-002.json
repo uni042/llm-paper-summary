@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-47bccd337b4a381d-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "SemanticScholar:79b86c7dfe023d2454cb1cb1d82a464d462b6ce3",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "SemanticScholar:79b86c7dfe023d2454cb1cb1d82a464d462b6ce3",
+    "identity_tokens": [
+      "SemanticScholar:79b86c7dfe023d2454cb1cb1d82a464d462b6ce3"
+    ],
+    "reason": "Diffusion Transformerの空間方向の推論高速化（潜在アップサンプリングによる混合解像度処理）を提案するが、対象は画像生成モデルの推論でありLLM推論システムへの直接貢献ではないためborderlineとした。",
+    "first_checked_at": "2026-12-10T17:34:15+00:00",
+    "last_checked_at": "2026-12-10T17:34:15+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Training-free Mixed-Resolution Latent Upsampling for Spatially Accelerated Diffusion Transformers"
+  },
+  "processed_at": "2026-12-10T17:34:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-47bccd337b4a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

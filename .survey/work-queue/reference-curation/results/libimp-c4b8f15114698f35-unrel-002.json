@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c4b8f15114698f35-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2604.18549",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2604.18549",
+    "identity_tokens": [
+      "arXiv:2604.18549"
+    ],
+    "reason": "ユークリッド距離減衰による空間事前分布と空間非依存グルーピングを導入した視覚TransformerバックボーンEVTの提案であり、画像認識用アーキテクチャでLLM推論システムへの適用は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T17:34:17+00:00",
+    "last_checked_at": "2026-12-10T17:34:17+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2307.08621-retentive-network-a-successor-to-transformer-for-large-language-models.md"
+    ],
+    "title": "Advancing Vision Transformer With Enhanced Spatial Priors"
+  },
+  "processed_at": "2026-12-10T17:34:17+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c4b8f1511469",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

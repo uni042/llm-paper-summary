@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e09be04300072de5-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2609.34004",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2609.34004",
+    "identity_tokens": [
+      "arXiv:2609.34004"
+    ],
+    "reason": "タイトル先行走査の対象で、タイトル自体がイベントグラフを用いるLLMエージェント株価予測という金融予測応用であることを明示しており、LLM推論システムとは異分野の主題であることがタイトルだけで明白なためunrelated（タイトル除外）とした。",
+    "first_checked_at": "2026-12-10T17:34:18+00:00",
+    "last_checked_at": "2026-12-10T17:34:18+00:00",
+    "linked_from": [
+      "papers/inference/13-sparse-attention/2026-2606.19348-deepseek-v4-towards-highly-efficient-million-token-context-intelligence.md"
+    ],
+    "title": "RICE-Alpha: Reliability-Informed Correction with Event Graphs for LLM-Agent Stock Forecasting"
+  },
+  "processed_at": "2026-12-10T17:34:18+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e09be0430007",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

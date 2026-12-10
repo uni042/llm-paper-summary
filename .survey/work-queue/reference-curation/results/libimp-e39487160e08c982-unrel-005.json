@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e39487160e08c982-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2606.01800",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2606.01800",
+    "identity_tokens": [
+      "arXiv:2606.01800"
+    ],
+    "reason": "LLMの多言語性を表現の構造的観点から分析し、低資源言語ほど英語と構造が異なることを示した研究であり、モデル分析が主題で推論システムへの貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T17:34:18+00:00",
+    "last_checked_at": "2026-12-10T17:34:18+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2406.11477-how-can-we-effectively-expand-the-vocabulary-of-llms-with-0-01gb-of-targ.md"
+    ],
+    "title": "Multilinguality of Large Language Models From a Structural Perspective"
+  },
+  "processed_at": "2026-12-10T17:34:18+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e39487160e08",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

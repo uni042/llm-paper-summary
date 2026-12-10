@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-13c4ffd3a9a0aba6-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.03511",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.03511",
+    "identity_tokens": [
+      "arXiv:2510.03511"
+    ],
+    "reason": "プラトニック立体の対称群に基づく参照フレームで注意を定義し等変性を得るPlatonic Transformerの提案であり、幾何対称性を持つ視覚・科学計算向けアーキテクチャでLLM推論システムへの適用は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T17:34:14+00:00",
+    "last_checked_at": "2026-12-10T17:34:14+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2020-2009.14794-rethinking-attention-with-performers.md"
+    ],
+    "title": "Platonic Transformers: A Solid Choice For Equivariance"
+  },
+  "processed_at": "2026-12-10T17:34:14+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-13c4ffd3a9a0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

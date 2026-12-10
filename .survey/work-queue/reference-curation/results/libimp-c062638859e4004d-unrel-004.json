@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c062638859e4004d-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/jsen.2026.3652608",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/jsen.2026.3652608",
+    "identity_tokens": [
+      "DOI:10.1109/jsen.2026.3652608"
+    ],
+    "reason": "タイトル自体がTransformerモデルの故障診断への応用を明示しており、設備診断という異分野応用が主題のためタイトル段階で除外した。",
+    "first_checked_at": "2026-12-10T17:34:17+00:00",
+    "last_checked_at": "2026-12-10T17:34:17+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2022-2105.03824-fnet-mixing-tokens-with-fourier-transforms.md"
+    ],
+    "title": "A Frequency-Enhanced Transformer Model and Its Application in the Fault Diagnosis"
+  },
+  "processed_at": "2026-12-10T17:34:17+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c062638859e4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

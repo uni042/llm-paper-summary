@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-994821eb35b211ee-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2604.04418",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2604.04418",
+    "identity_tokens": [
+      "arXiv:2604.04418"
+    ],
+    "reason": "LLMの正当化文が誤答の見分けに役立つ度合いを測るerror verifiabilityという品質次元と指標v_balを提案した研究であり、評価方法論が主題で推論システムへの貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T17:34:17+00:00",
+    "last_checked_at": "2026-12-10T17:34:17+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2307.15337-skeleton-of-thought-prompting-llms-for-efficient-parallel-generation.md"
+    ],
+    "title": "Justified or Just Convincing? Error Verifiability as a Dimension of LLM Quality"
+  },
+  "processed_at": "2026-12-10T17:34:17+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-994821eb35b2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

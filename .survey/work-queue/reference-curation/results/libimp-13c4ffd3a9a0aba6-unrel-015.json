@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-13c4ffd3a9a0aba6-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2602.00076",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2602.00076",
+    "identity_tokens": [
+      "arXiv:2602.00076"
+    ],
+    "reason": "実数値線形制約でニューラルネットの重みと計算の誤りを検出・訂正する誤り訂正符号の提案であり、対象は一般のニューラルネットの信頼性でLLM推論への具体的適用は要旨に確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T17:34:14+00:00",
+    "last_checked_at": "2026-12-10T17:34:14+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-075d73797107-gemini-fast-failure-recovery-in-distributed-training-with-in-memory-chec.md"
+    ],
+    "title": "Repair Brain Damage: Real-Numbered Error Correction Code for Neural Network"
+  },
+  "processed_at": "2026-12-10T17:34:14+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-13c4ffd3a9a0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

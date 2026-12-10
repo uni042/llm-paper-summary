@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-47bccd337b4a381d-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:629801eb8a8b94104ed7403dd6709a4b2f6f8cdf",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:629801eb8a8b94104ed7403dd6709a4b2f6f8cdf",
+    "identity_tokens": [
+      "SemanticScholar:629801eb8a8b94104ed7403dd6709a4b2f6f8cdf"
+    ],
+    "reason": "巨大モデルの分散学習フレームワークWhaleであり、学習効率・並列戦略が主題で推論への具体的適用は示されないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T17:34:15+00:00",
+    "last_checked_at": "2026-12-10T17:34:15+00:00",
+    "linked_from": [],
+    "title": "Whale: A Unified Distributed Training Framework"
+  },
+  "processed_at": "2026-12-10T17:34:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-47bccd337b4a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

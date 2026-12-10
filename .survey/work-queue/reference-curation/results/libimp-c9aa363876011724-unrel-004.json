@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c9aa363876011724-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2601.01378",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2601.01378",
+    "identity_tokens": [
+      "arXiv:2601.01378"
+    ],
+    "reason": "タイトル自体が金融分類のための事実性・幻覚配慮推論という金融分野の応用を明示しており、LLM推論システムとは異分野のためタイトル段階で除外した。",
+    "first_checked_at": "2026-12-10T17:34:18+00:00",
+    "last_checked_at": "2026-12-10T17:34:18+00:00",
+    "linked_from": [
+      "papers/inference/07-kv-cache-optimization-compression/2024-2405.04434-deepseek-v2-mla.md"
+    ],
+    "title": "Empowering Small Language Models with Factual Hallucination-Aware Reasoning for Financial Classification"
+  },
+  "processed_at": "2026-12-10T17:34:18+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c9aa36387601",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
