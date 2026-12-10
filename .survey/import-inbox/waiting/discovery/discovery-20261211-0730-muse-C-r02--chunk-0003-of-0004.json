@@ -1,0 +1,354 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "20261211-0730-muse-C-r02::chunk-0003-of-0004",
+  "reference_main_sha": "e1ab7da3adb8f87fe94fefe0f1c61c5b2ea93cef",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2309.05686",
+      "identity_tokens": [
+        "arXiv:2309.05686"
+      ],
+      "title": "Temporal Patience: Efficient Adaptive Deep Learning for Embedded Radar Data Processing",
+      "reason": "要旨冒頭が示す本論文固有の内容は「Radar sensors offer power-efficient solutions for always-on smart devices, but processing the data streams on resource-constrained embedded platforms remains challenging.」であり、効率化・実装・資源管理の観点でLLM推論と関連する要素はあるものの、対象が汎用学習／特定応用／周辺機構に寄っており、LLM推論システムへの直接の貢献としては薄いためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2309.05686",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T07:30:00+09:00",
+      "last_checked_at": "2026-12-11T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2006.04152-bert-loses-patience-fast-and-robust-inference-with-early-exit.md"
+      ],
+      "worklist_rank": 457
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2310.16897",
+      "identity_tokens": [
+        "arXiv:2310.16897"
+      ],
+      "title": "Divide et Impera: Multi-Transformer Architectures for Complex NLP-Tasks",
+      "reason": "要旨冒頭が示す本論文固有の内容は「The growing capabilities of transformer models pave the way for solving increasingly complex NLP tasks.」であり、扱うのは「Divide et Impera: Multi-Transformer Architectures for Complex NLP-Tasks」に関する応用・評価・学習手法等であって、LLM推論の実行機構・メモリ・スケジューリング等への直接の技術的貢献は要旨に確認できないためunrelatedとする。",
+      "source_url": "https://arxiv.org/abs/2310.16897",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T07:30:00+09:00",
+      "last_checked_at": "2026-12-11T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/12-moe-parallelism-communication/2021-2101.03961-switch-transformers-scaling-to-trillion-parameter-models-with-simple-and.md"
+      ],
+      "worklist_rank": 459
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2312.01629",
+      "identity_tokens": [
+        "arXiv:2312.01629"
+      ],
+      "title": "CLAMP: Contrastive LAnguage Model Prompt-tuning",
+      "reason": "要旨冒頭が示す本論文固有の内容は「Large language models (LLMs) have emerged as powerful general-purpose interfaces for many machine learning problems.」であり、扱うのは「CLAMP: Contrastive LAnguage Model Prompt-tuning」に関する応用・評価・学習手法等であって、LLM推論の実行機構・メモリ・スケジューリング等への直接の技術的貢献は要旨に確認できないためunrelatedとする。",
+      "source_url": "https://arxiv.org/abs/2312.01629",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T07:30:00+09:00",
+      "last_checked_at": "2026-12-11T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2023-2309.17453-streamingllm.md"
+      ],
+      "worklist_rank": 460
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2402.00474",
+      "identity_tokens": [
+        "arXiv:2402.00474"
+      ],
+      "title": "SA-MDKIF: A Scalable and Adaptable Medical Domain Knowledge Injection Framework for Large Language Models",
+      "reason": "要旨冒頭が示す本論文固有の内容は「Recent advances in large language models (LLMs) have demonstrated exceptional performance in various natural language processing (NLP) tasks.」であり、扱うのは「SA-MDKIF: A Scalable and Adaptable Medical Domain Knowledge Injection Framework for Large Language Models」に関する応用・評価・学習手法等であって、LLM推論の実行機構・メモリ・スケジューリング等への直接の技術的貢献は要旨に確認できないためunrelatedとする。",
+      "source_url": "https://arxiv.org/abs/2402.00474",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T07:30:00+09:00",
+      "last_checked_at": "2026-12-11T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2112.06905-glam-efficient-scaling-of-language-models-with-mixture-of-experts.md"
+      ],
+      "worklist_rank": 461
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2405.16177",
+      "identity_tokens": [
+        "arXiv:2405.16177"
+      ],
+      "title": "Transformer Meets Gated Residual Networks To Enhance Photoplethysmogram Artifact Detection Informed by Mutual Information Neural Estimation",
+      "reason": "要旨冒頭が示す本論文固有の内容は「This study delves into the effectiveness of various learning methods in improving Transformer models, focusing particularly on the Gated Residual Network Transformer (GRN-Transform」であり、扱うのは「Transformer Meets Gated Residual Networks To Enhance Photoplethysmogram Artifact Detection Informed by Mutual Information Neural Estimation」に関する応用・評価・学習手法等であって、LLM推論の実行機構・メモリ・スケジューリング等への直接の技術的貢献は要旨に確認できないためunrelatedとする。",
+      "source_url": "https://arxiv.org/abs/2405.16177",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T07:30:00+09:00",
+      "last_checked_at": "2026-12-11T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2202.10447-transformer-quality-in-linear-time.md"
+      ],
+      "worklist_rank": 462
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2406.17298",
+      "identity_tokens": [
+        "arXiv:2406.17298"
+      ],
+      "title": "Efficient and Scalable Implementation of Differentially Private Deep Learning without Shortcuts",
+      "reason": "要旨冒頭が示す本論文固有の内容は「Differentially private stochastic gradient descent (DP-SGD) is the standard algorithm for training machine learning models under differential privacy (DP).」であり、効率化・実装・資源管理の観点でLLM推論と関連する要素はあるものの、対象が汎用学習／特定応用／周辺機構に寄っており、LLM推論システムへの直接の貢献としては薄いためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2406.17298",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T07:30:00+09:00",
+      "last_checked_at": "2026-12-11T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/09-kernel-runtime-compilation/2024-d5ec11366816-pytorch-2-faster-machine-learning-through-dynamic-python-bytecode-transf.md"
+      ],
+      "worklist_rank": 463
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2408.07180",
+      "identity_tokens": [
+        "arXiv:2408.07180"
+      ],
+      "title": "Unlocking Efficiency: Adaptive Masking for Gene Transformer Models",
+      "reason": "要旨冒頭が示す本論文固有の内容は「Gene transformer models such as Nucleotide Transformer, DNABert, and LOGO are trained to learn optimal gene sequence representations by using the Masked Language Modeling (MLM) tra」であり、扱うのは「Unlocking Efficiency: Adaptive Masking for Gene Transformer Models」に関する応用・評価・学習手法等であって、LLM推論の実行機構・メモリ・スケジューリング等への直接の技術的貢献は要旨に確認できないためunrelatedとする。",
+      "source_url": "https://arxiv.org/abs/2408.07180",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T07:30:00+09:00",
+      "last_checked_at": "2026-12-11T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/13-sparse-attention/2020-2007.14062-big-bird-transformers-for-longer-sequences.md"
+      ],
+      "worklist_rank": 464
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2408.10729",
+      "identity_tokens": [
+        "arXiv:2408.10729"
+      ],
+      "title": "Towards Efficient Large Language Models for Scientific Text: A Review",
+      "reason": "要旨冒頭が示す本論文固有の内容は「Large language models (LLMs) have ushered in a new era for processing complex information in various fields, including science.」であり、効率化・実装・資源管理の観点でLLM推論と関連する要素はあるものの、対象が汎用学習／特定応用／周辺機構に寄っており、LLM推論システムへの直接の貢献としては薄いためborderlineとする。",
+      "source_url": "https://arxiv.org/abs/2408.10729",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T07:30:00+09:00",
+      "last_checked_at": "2026-12-11T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/16-weight-quantization-compression/2023-2308.09723-finequant-unlocking-efficiency-with-fine-grained-weight-only-quantizatio.md"
+      ],
+      "worklist_rank": 465
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2409.09378",
+      "identity_tokens": [
+        "arXiv:2409.09378"
+      ],
+      "title": "Prevailing Research Areas for Music AI in the Era of Foundation Models",
+      "reason": "要旨冒頭が示す本論文固有の内容は「Parallel to rapid advancements in foundation model research, the past few years have witnessed a surge in music AI applications.」であり、扱うのは「Prevailing Research Areas for Music AI in the Era of Foundation Models」に関する応用・評価・学習手法等であって、LLM推論の実行機構・メモリ・スケジューリング等への直接の技術的貢献は要旨に確認できないためunrelatedとする。",
+      "source_url": "https://arxiv.org/abs/2409.09378",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T07:30:00+09:00",
+      "last_checked_at": "2026-12-11T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2509.17765-qwen3-omni-technical-report.md"
+      ],
+      "worklist_rank": 466
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2410.10821",
+      "identity_tokens": [
+        "arXiv:2410.10821"
+      ],
+      "title": "Tex4D: Zero-shot 4D Scene Texturing with Video Diffusion Models",
+      "reason": "要旨冒頭が示す本論文固有の内容は「3D meshes are widely used in computer vision and graphics for their efficiency in animation and minimal memory use, playing a crucial role in movies, games, AR, and VR.」であり、扱うのは「Tex4D: Zero-shot 4D Scene Texturing with Video Diffusion Models」に関する応用・評価・学習手法等であって、LLM推論の実行機構・メモリ・スケジューリング等への直接の技術的貢献は要旨に確認できないためunrelatedとする。",
+      "source_url": "https://arxiv.org/abs/2410.10821",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T07:30:00+09:00",
+      "last_checked_at": "2026-12-11T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/09-kernel-runtime-compilation/2024-d5ec11366816-pytorch-2-faster-machine-learning-through-dynamic-python-bytecode-transf.md"
+      ],
+      "worklist_rank": 467
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2411.01539",
+      "identity_tokens": [
+        "arXiv:2411.01539"
+      ],
+      "title": "LLMs and the Madness of Crowds",
+      "reason": "要旨冒頭が示す本論文固有の内容は「We investigate the patterns of incorrect answers produced by large language models (LLMs) during evaluation.」であり、扱うのは「LLMs and the Madness of Crowds」に関する応用・評価・学習手法等であって、LLM推論の実行機構・メモリ・スケジューリング等への直接の技術的貢献は要旨に確認できないためunrelatedとする。",
+      "source_url": "https://arxiv.org/abs/2411.01539",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T07:30:00+09:00",
+      "last_checked_at": "2026-12-11T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2407.06204-a-survey-on-mixture-of-experts-in-large-language-models.md"
+      ],
+      "worklist_rank": 468
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2411.09689",
+      "identity_tokens": [
+        "arXiv:2411.09689"
+      ],
+      "title": "Probing LLM Hallucination from Within: Perturbation-Driven Approach via Internal Knowledge",
+      "reason": "要旨冒頭が示す本論文固有の内容は「LLM hallucination, where unfaithful text is generated, presents a critical challenge for LLMs' practical applications.」であり、扱うのは「Probing LLM Hallucination from Within: Perturbation-Driven Approach via Internal Knowledge」に関する応用・評価・学習手法等であって、LLM推論の実行機構・メモリ・スケジューリング等への直接の技術的貢献は要旨に確認できないためunrelatedとする。",
+      "source_url": "https://arxiv.org/abs/2411.09689",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T07:30:00+09:00",
+      "last_checked_at": "2026-12-11T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "worklist_rank": 469
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2412.18120",
+      "identity_tokens": [
+        "arXiv:2412.18120"
+      ],
+      "title": "Do Language Models Understand the Cognitive Tasks Given to Them? Investigations with the N-Back Paradigm",
+      "reason": "要旨冒頭が示す本論文固有の内容は「Cognitive tasks originally developed for humans are now increasingly used to study language models.」であり、扱うのは「Do Language Models Understand the Cognitive Tasks Given to Them? Investigations with the N-Back Paradigm」に関する応用・評価・学習手法等であって、LLM推論の実行機構・メモリ・スケジューリング等への直接の技術的貢献は要旨に確認できないためunrelatedとする。",
+      "source_url": "https://arxiv.org/abs/2412.18120",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T07:30:00+09:00",
+      "last_checked_at": "2026-12-11T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2305.13245-gqa.md"
+      ],
+      "worklist_rank": 470
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2501.07892",
+      "identity_tokens": [
+        "arXiv:2501.07892"
+      ],
+      "title": "Leveraging Metamemory Agent for Enhanced Data-Free Code Generation in Large Language Models",
+      "reason": "要旨冒頭が示す本論文固有の内容は「Large language models (LLMs) have shown strong performance in automated code generation, with few-shot prompting widely used for its simplicity and effectiveness.」であり、扱うのは「Leveraging Metamemory Agent for Enhanced Data-Free Code Generation in Large Language Models」に関する応用・評価・学習手法等であって、LLM推論の実行機構・メモリ・スケジューリング等への直接の技術的貢献は要旨に確認できないためunrelatedとする。",
+      "source_url": "https://arxiv.org/abs/2501.07892",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T07:30:00+09:00",
+      "last_checked_at": "2026-12-11T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2203.07814-competition-level-code-generation-with-alphacode.md"
+      ],
+      "worklist_rank": 471
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2502.02270",
+      "identity_tokens": [
+        "arXiv:2502.02270"
+      ],
+      "title": "Exact sequence interpolation with transformers",
+      "reason": "要旨冒頭が示す本論文固有の内容は「We prove that transformers can exactly interpolate datasets of finite input sequences in $\\mathbb{R}^d$, $d\\geq 2$, with corresponding output sequences of smaller or equal length.」であり、扱うのは「Exact sequence interpolation with transformers」に関する応用・評価・学習手法等であって、LLM推論の実行機構・メモリ・スケジューリング等への直接の技術的貢献は要旨に確認できないためunrelatedとする。",
+      "source_url": "https://arxiv.org/abs/2502.02270",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T07:30:00+09:00",
+      "last_checked_at": "2026-12-11T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1905.10650-are-sixteen-heads-really-better-than-one.md"
+      ],
+      "worklist_rank": 472
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2502.06846",
+      "identity_tokens": [
+        "arXiv:2502.06846"
+      ],
+      "title": "Prot2Chat: Protein LLM with Early Fusion of Sequence and Structure",
+      "reason": "要旨冒頭が示す本論文固有の内容は「Motivation: Proteins are of great significance in living organisms.」であり、扱うのは「Prot2Chat: Protein LLM with Early Fusion of Sequence and Structure」に関する応用・評価・学習手法等であって、LLM推論の実行機構・メモリ・スケジューリング等への直接の技術的貢献は要旨に確認できないためunrelatedとする。",
+      "source_url": "https://arxiv.org/abs/2502.06846",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T07:30:00+09:00",
+      "last_checked_at": "2026-12-11T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2407.00079-mooncake-kvcache-centric-disaggregated-architecture.md"
+      ],
+      "worklist_rank": 473
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2502.14275",
+      "identity_tokens": [
+        "arXiv:2502.14275"
+      ],
+      "title": "Fact or Guesswork? Evaluating Large Language Model's Medical Knowledge with Structured One-Hop Judgment",
+      "reason": "要旨冒頭が示す本論文固有の内容は「Large language models (LLMs) have been widely adopted in various downstream task domains.」であり、扱うのは「Fact or Guesswork? Evaluating Large Language Model's Medical Knowledge with Structured One-Hop Judgment」に関する応用・評価・学習手法等であって、LLM推論の実行機構・メモリ・スケジューリング等への直接の技術的貢献は要旨に確認できないためunrelatedとする。",
+      "source_url": "https://arxiv.org/abs/2502.14275",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T07:30:00+09:00",
+      "last_checked_at": "2026-12-11T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "worklist_rank": 474
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2502.18518",
+      "identity_tokens": [
+        "arXiv:2502.18518"
+      ],
+      "title": "Swallowing the Poison Pills: Insights from Vulnerability Disparity Among LLMs",
+      "reason": "要旨冒頭が示す本論文固有の内容は「Modern large language models (LLMs) exhibit critical vulnerabilities to poison pill attacks: localized data poisoning that alters specific factual knowledge while preserving overal」であり、扱うのは「Swallowing the Poison Pills: Insights from Vulnerability Disparity Among LLMs」に関する応用・評価・学習手法等であって、LLM推論の実行機構・メモリ・スケジューリング等への直接の技術的貢献は要旨に確認できないためunrelatedとする。",
+      "source_url": "https://arxiv.org/abs/2502.18518",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T07:30:00+09:00",
+      "last_checked_at": "2026-12-11T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2403.03853-shortgpt-layers-in-large-language-models-are-more-redundant-than-you-exp.md"
+      ],
+      "worklist_rank": 475
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.09663",
+      "identity_tokens": [
+        "arXiv:2503.09663"
+      ],
+      "title": "BYOS: Knowledge-driven Large Language Models Bring Your Own Operating System More Excellent",
+      "reason": "要旨冒頭が示す本論文固有の内容は「Operating system (OS) kernel tuning is a critical yet challenging problem for performance optimization, due to the large configuration space, complex interdependencies among config」であり、扱うのは「BYOS: Knowledge-driven Large Language Models Bring Your Own Operating System More Excellent」に関する応用・評価・学習手法等であって、LLM推論の実行機構・メモリ・スケジューリング等への直接の技術的貢献は要旨に確認できないためunrelatedとする。",
+      "source_url": "https://arxiv.org/abs/2503.09663",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T07:30:00+09:00",
+      "last_checked_at": "2026-12-11T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2203.07814-competition-level-code-generation-with-alphacode.md"
+      ],
+      "worklist_rank": 476
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.23395",
+      "identity_tokens": [
+        "arXiv:2503.23395"
+      ],
+      "title": "Scaling Auditory Cognition via Test-Time Compute in Audio Language Models",
+      "reason": "要旨冒頭が示す本論文固有の内容は「Large language models (LLMs) have shown exceptional versatility in natural language processing, prompting recent efforts to extend their multimodal capabilities to speech processin」であり、扱うのは「Scaling Auditory Cognition via Test-Time Compute in Audio Language Models」に関する応用・評価・学習手法等であって、LLM推論の実行機構・メモリ・スケジューリング等への直接の技術的貢献は要旨に確認できないためunrelatedとする。",
+      "source_url": "https://arxiv.org/abs/2503.23395",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T07:30:00+09:00",
+      "last_checked_at": "2026-12-11T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+      ],
+      "worklist_rank": 477
+    }
+  ],
+  "parent_run_key": "20261211-0730-muse-C-r02",
+  "chunk_index": 3,
+  "chunk_count": 4,
+  "source_record_count": 80
+}
