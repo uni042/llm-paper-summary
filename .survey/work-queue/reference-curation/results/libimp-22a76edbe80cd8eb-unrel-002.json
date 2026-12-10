@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-22a76edbe80cd8eb-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.3390/make8070185",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.3390/make8070185",
+    "identity_tokens": [
+      "DOI:10.3390/make8070185"
+    ],
+    "reason": "タイトル自体が「A Modular Knowledge-Extraction Framework for Deep Learning Forecasts of Multi-Tier Commodity Prices」という商品価格の深層学習予測という金融応用を明示しており、LLM推論システムへの技術的貢献を扱う論文ではないことがタイトルから明白なため、タイトルスクリーニングでunrelatedとした。",
+    "first_checked_at": "2026-12-10T12:53:32+00:00",
+    "last_checked_at": "2026-12-10T12:53:32+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+    ],
+    "title": "A Modular Knowledge-Extraction Framework for Deep Learning Forecasts of Multi-Tier Commodity Prices"
+  },
+  "processed_at": "2026-12-10T12:53:32+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-22a76edbe80c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

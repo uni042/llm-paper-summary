@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-64b0cfa1f645307f-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.37745/bjmas.0524",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.37745/bjmas.0524",
+    "identity_tokens": [
+      "DOI:10.37745/bjmas.0524"
+    ],
+    "reason": "医療分野における小規模言語モデルの発展と展開を、モデル圧縮やエッジ展開等の enabling technology を含めて概観したナラティブレビューであり、医療応用の概説が中心で推論システムへの具体的な技術的貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T12:53:35+00:00",
+    "last_checked_at": "2026-12-10T12:53:35+00:00",
+    "linked_from": [
+      "papers/inference/07-kv-cache-optimization-compression/2024-2409.15790-small-language-models-survey-measurements-and-insights.md"
+    ],
+    "title": "The Evolution of Small Language Models in Healthcare: A Narrative-Evolutionary Literature Review"
+  },
+  "processed_at": "2026-12-10T12:53:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-64b0cfa1f645",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

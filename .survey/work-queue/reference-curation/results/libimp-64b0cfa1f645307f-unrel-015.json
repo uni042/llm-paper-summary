@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-64b0cfa1f645307f-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2311.13878",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2311.13878",
+    "identity_tokens": [
+      "arXiv:2311.13878"
+    ],
+    "reason": "根拠生成→検証・修正→回答生成の多段フレームワークでLLMの事実不整合と幻覚を抑える研究であり、生成品質の改善が主題で推論システムの効率・実行機構への貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T12:53:35+00:00",
+    "last_checked_at": "2026-12-10T12:53:35+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+    ],
+    "title": "Minimizing Factual Inconsistency and Hallucination in Large Language Models"
+  },
+  "processed_at": "2026-12-10T12:53:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-64b0cfa1f645",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-64b0cfa1f645307f-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.48550/arxiv.2601.13824",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.48550/arxiv.2601.13824",
+    "identity_tokens": [
+      "DOI:10.48550/arxiv.2601.13824",
+      "arXiv:2601.13824"
+    ],
+    "reason": "分割学習と階層型連合学習を組み合わせ、クライアント・エッジ・クラウドでLLMの分散微調整を行うELSAの提案であり、対象は学習（ファインチューニング）の分割・集約であって推論処理ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T12:53:35+00:00",
+    "last_checked_at": "2026-12-10T12:53:35+00:00",
+    "linked_from": [
+      "papers/inference/08-edge-on-device-llm-systems/2025-d6d0a70f5bc4-edgeshard-efficient-llm-inference-via-collaborative-edge-computing.md"
+    ],
+    "title": "ELSA: Efficient LLM-Centric Split Aggregation for Privacy-Aware Hierarchical Federated Learning over Resource-Constrained Edge Networks"
+  },
+  "processed_at": "2026-12-10T12:53:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-64b0cfa1f645",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

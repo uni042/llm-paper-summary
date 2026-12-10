@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bb10a01fe43e9fd9-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2606.07978",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2606.07978",
+    "identity_tokens": [
+      "arXiv:2606.07978"
+    ],
+    "reason": "MechLensは事実知識が最終層で急激に結晶化するLate Crystallization現象を5モデルファミリで定量化する解釈可能性研究であり、対象は知識の局在分析で、推論システムへの技術的貢献は要旨から確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T12:53:38+00:00",
+    "last_checked_at": "2026-12-10T12:53:38+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2022-2203.14680-transformer-feed-forward-layers-build-predictions-by-promoting-concepts-.md"
+    ],
+    "title": "MechLens: Late Crystallization of Factual Knowledge Explains Intervention Effectiveness in Language Models"
+  },
+  "processed_at": "2026-12-10T12:53:38+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bb10a01fe43e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

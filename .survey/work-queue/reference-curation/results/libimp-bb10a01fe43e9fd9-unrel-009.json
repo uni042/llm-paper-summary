@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bb10a01fe43e9fd9-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2410.06520",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2410.06520",
+    "identity_tokens": [
+      "arXiv:2410.06520"
+    ],
+    "reason": "長対話要約を階層的セグメント化と抽象型要約モデルの微調整で処理する2段階手法の研究であり、対象は文書要約への応用で、推論システムへの技術的貢献は要旨から確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T12:53:38+00:00",
+    "last_checked_at": "2026-12-10T12:53:38+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2305.01625-unlimiformer-long-range-transformers-with-unlimited-length-input.md"
+    ],
+    "title": "A Novel LLM-based Two-stage Summarization Approach for Long Dialogues"
+  },
+  "processed_at": "2026-12-10T12:53:38+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bb10a01fe43e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

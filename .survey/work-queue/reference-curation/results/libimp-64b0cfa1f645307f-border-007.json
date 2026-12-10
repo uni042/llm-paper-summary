@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-64b0cfa1f645307f-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.48550/arxiv.2608.27783",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.48550/arxiv.2608.27783",
+    "identity_tokens": [
+      "DOI:10.48550/arxiv.2608.27783",
+      "arXiv:2608.27783"
+    ],
+    "reason": "エネルギーscreeningとWhisperのトークン信頼度で音声証拠の有無を生成前に判定し、根拠のない音声に対するSpeech-LLM呼び出し自体を減らす（480→287件）SURE-Voiceの提案であり、不要な生成を避ける推論前段ゲーティングには関わるが、対象が音声証拠判定という特定モダリティの前処理で汎用性が限られるためborderlineとした。",
+    "first_checked_at": "2026-12-10T12:53:35+00:00",
+    "last_checked_at": "2026-12-10T12:53:35+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2025-2503.20215-qwen2-5-omni-technical-report.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "SURE-Challenge: Evaluating Speech Evidence Before Speech-LLM Generation"
+  },
+  "processed_at": "2026-12-10T12:53:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-64b0cfa1f645",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

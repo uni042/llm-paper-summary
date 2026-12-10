@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3ac079fcfa095526-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2605.23754",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2605.23754",
+    "identity_tokens": [
+      "arXiv:2605.23754"
+    ],
+    "reason": "タイトル自体が「LLM-driven design of physics-constrained constitutive models: Two agents are better than one」という物理制約付き構成モデルの設計という材料科学応用を明示しており、LLM推論システムへの技術的貢献を扱う論文ではないことがタイトルから明白なため、タイトルスクリーニングでunrelatedとした。",
+    "first_checked_at": "2026-12-10T12:53:33+00:00",
+    "last_checked_at": "2026-12-10T12:53:33+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2310.02170-a-dynamic-llm-powered-agent-network-for-task-oriented-agent-collaboratio.md"
+    ],
+    "title": "LLM-driven design of physics-constrained constitutive models: Two agents are better than one"
+  },
+  "processed_at": "2026-12-10T12:53:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3ac079fcfa09",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
