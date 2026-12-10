@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ec9cb79e2ba569ee-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2311.07430",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2311.07430",
+    "identity_tokens": [
+      "arXiv:2311.07430"
+    ],
+    "reason": "スコアベース逐次編集によるブラックボックスLMの推論時テキスト生成制御を提案するが、目的は生成内容の制御であり推論効率やサービング機構への貢献ではないためborderlineとした。",
+    "first_checked_at": "2026-12-10T08:22:08+00:00",
+    "last_checked_at": "2026-12-10T08:22:08+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2022-2112.06749-step-unrolled-denoising-autoencoders-for-text-generation.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Controlled Text Generation for Black-box Language Models via Score-based Progressive Editor"
+  },
+  "processed_at": "2026-12-10T08:22:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ec9cb79e2ba5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4dbad5aaf0f72432-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2505.20444",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2505.20444",
+    "identity_tokens": [
+      "arXiv:2505.20444"
+    ],
+    "reason": "長文脈VLM向けにRoPEを拡張するHoPEは推論時の位置表現に関わるが、対象はマルチモーダルモデルのアーキテクチャ改変であり推論システム機構への貢献は間接的なためborderlineとした。",
+    "first_checked_at": "2026-12-10T08:22:05+00:00",
+    "last_checked_at": "2026-12-10T08:22:05+00:00",
+    "linked_from": [
+      "papers/inference/07-kv-cache-optimization-compression/2023-2309.17453-streamingllm.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "HoPE: Hybrid of Position Embedding for Long Context Vision-Language Models"
+  },
+  "processed_at": "2026-12-10T08:22:05+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4dbad5aaf0f7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

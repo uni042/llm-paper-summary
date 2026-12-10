@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-10T08:13:13+00:00",
-  "record_count": 14799,
+  "updated_at": "2026-12-10T08:22:09+00:00",
+  "record_count": 14807,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -236380,6 +236380,126 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Adaptive Control of Retrieval-Augmented Generation for Large Language Models Through Reflective Tags"
+    },
+    "arXiv:2509.17276": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.17276",
+      "identity_tokens": [
+        "arXiv:2509.17276"
+      ],
+      "reason": "最適輸送による確率的トークン整合で異アーキテクチャLLMの融合を行うPTA-LLMはデプロイ前のモデル統合に近いが、主目的は融合精度であり推論実行への貢献は間接的なためborderlineとした。",
+      "first_checked_at": "2026-12-10T08:22:03+00:00",
+      "last_checked_at": "2026-12-10T08:22:03+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Probabilistic Token Alignment for Large Language Model Fusion"
+    },
+    "DOI:10.1145/3731569.3764847": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3731569.3764847",
+      "identity_tokens": [
+        "DOI:10.1145/3731569.3764847"
+      ],
+      "reason": "動画深層学習の前処理パイプラインを抽象化・最適化しGPU利用率を上げるSANDはシステム面の貢献だが、対象は動画DLの学習・前処理でありLLM推論サービングではないためborderlineとした。",
+      "first_checked_at": "2026-12-10T08:22:04+00:00",
+      "last_checked_at": "2026-12-10T08:22:04+00:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2017-1712.05889-ray-a-distributed-framework-for-emerging-ai-applications.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SAND: A New Programming Abstraction for Video-based Deep Learning"
+    },
+    "DOI:10.3390/app142311014": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.3390/app142311014",
+      "identity_tokens": [
+        "DOI:10.3390/app142311014"
+      ],
+      "reason": "クエリ複雑度に応じて検索戦略を切り替える適応的RAG（LQR）は効率を謳うが、主眼は複雑質問応答の精度と検索方策であり推論システムへの貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-10T08:22:04+00:00",
+      "last_checked_at": "2026-12-10T08:22:04+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Layered Query Retrieval: An Adaptive Framework for Retrieval-Augmented Generation in Complex Question Answering for Large Language Models"
+    },
+    "arXiv:2509.16820": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.16820",
+      "identity_tokens": [
+        "arXiv:2509.16820"
+      ],
+      "reason": "推論時に注意ヘッドのクエリ・値表現へステアリングベクトルを注入するDISCOはデコード時介入の機構だが、目的は出力の概念制御であり推論効率や実行基盤への貢献ではないためborderlineとした。",
+      "first_checked_at": "2026-12-10T08:22:05+00:00",
+      "last_checked_at": "2026-12-10T08:22:05+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2305.13245-gqa.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "DISCO: Disentangled Communication Steering for Large Language Models"
+    },
+    "arXiv:2505.20444": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.20444",
+      "identity_tokens": [
+        "arXiv:2505.20444"
+      ],
+      "reason": "長文脈VLM向けにRoPEを拡張するHoPEは推論時の位置表現に関わるが、対象はマルチモーダルモデルのアーキテクチャ改変であり推論システム機構への貢献は間接的なためborderlineとした。",
+      "first_checked_at": "2026-12-10T08:22:05+00:00",
+      "last_checked_at": "2026-12-10T08:22:05+00:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2023-2309.17453-streamingllm.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "HoPE: Hybrid of Position Embedding for Long Context Vision-Language Models"
+    },
+    "DOI:10.1109/tai.2023.3326795": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tai.2023.3326795",
+      "identity_tokens": [
+        "DOI:10.1109/tai.2023.3326795"
+      ],
+      "reason": "安価な演算で特徴を増やしViTのパラメータとFLOPsを削減するGhostViTは推論効率化のアーキテクチャだが、対象は画像ViTでありLLM推論システムへの直接の貢献ではないためborderlineとした。",
+      "first_checked_at": "2026-12-10T08:22:07+00:00",
+      "last_checked_at": "2026-12-10T08:22:07+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1905.10650-are-sixteen-heads-really-better-than-one.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "GhostViT: Expediting Vision Transformers via Cheap Operations"
+    },
+    "arXiv:2307.10156": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2307.10156",
+      "identity_tokens": [
+        "arXiv:2307.10156"
+      ],
+      "reason": "相対位置符号化が長さ外挿を可能にする条件を理論と実証で分析する研究で、長文脈推論の前提には関わるが推論機構そのものへの直接の技術的貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-10T08:22:08+00:00",
+      "last_checked_at": "2026-12-10T08:22:08+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2202.08791-cosformer-rethinking-softmax-in-attention.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Exploring Transformer Extrapolation"
+    },
+    "arXiv:2311.07430": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2311.07430",
+      "identity_tokens": [
+        "arXiv:2311.07430"
+      ],
+      "reason": "スコアベース逐次編集によるブラックボックスLMの推論時テキスト生成制御を提案するが、目的は生成内容の制御であり推論効率やサービング機構への貢献ではないためborderlineとした。",
+      "first_checked_at": "2026-12-10T08:22:08+00:00",
+      "last_checked_at": "2026-12-10T08:22:08+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2112.06749-step-unrolled-denoising-autoencoders-for-text-generation.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Controlled Text Generation for Black-box Language Models via Score-based Progressive Editor"
     }
   }
 }
