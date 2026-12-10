@@ -1,8 +1,8 @@
 {
   "schema_version": 3,
-  "updated_at": "2026-12-10T18:21:53+00:00",
-  "last_run_key": "library-import-cef8c757260f",
-  "last_round": "libimp-cef8c757260f7c52-pre01",
+  "updated_at": "2026-12-10T19:46:03+00:00",
+  "last_run_key": "library-import-1615de6f9358",
+  "last_round": "libimp-1615de6f93585ff8-pre01",
   "paper_stock_zero_count": 3,
   "consecutive_empty_rounds": 0,
   "last_empty_round_reason": null,
@@ -10,44 +10,6 @@
   "next_action_when_round_empty": "change_axis_and_discover_again",
   "history_limit": 384,
   "history": [
-    {
-      "round_identity": "precheck:libimp-d3b71b482f721fd4-pre01",
-      "precheck_request_id": "libimp-d3b71b482f721fd4-pre01",
-      "run_key": "library-import-d3b71b482f72",
-      "round": "libimp-d3b71b482f721fd4-pre01",
-      "axis": "library-candidate-intake",
-      "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。",
-      "provider": "candidate_id_lookup",
-      "source_url": "identifier://approved-public-apis",
-      "citation_direction": null,
-      "seed_canonical_id": null,
-      "preload_id": null,
-      "candidate_count": 11,
-      "duplicate_filtered_count": 10,
-      "final_duplicate_filtered_count": 0,
-      "accepted_count": 1,
-      "accepted_canonical_ids": [],
-      "duplicate_canonical_ids": [],
-      "next_axis_hint": null,
-      "source_submission": "work-queue/submissions/libimp-d3b71b482f721fd4-pre01-sub01.json",
-      "source_submissions": [
-        "work-queue/submissions/libimp-d3b71b482f721fd4-pre01-sub01.json",
-        "work-queue/submissions/libimp-d3b71b482f721fd4-pre01-sub02.json",
-        "work-queue/submissions/libimp-d3b71b482f721fd4-pre01-sub03.json"
-      ],
-      "round_submission_indices": [
-        1,
-        2,
-        3
-      ],
-      "round_submission_count": 3,
-      "round_accounted": true,
-      "novel_candidate_count": 1,
-      "post_final_dedupe_count": 1,
-      "duplicate_ratio": 0.9090909090909091,
-      "final_duplicate_ratio": 0.0,
-      "round_complete": true
-    },
     {
       "round_identity": "precheck:libimp-df8cb715b7f6b34d-pre01",
       "precheck_request_id": "libimp-df8cb715b7f6b34d-pre01",
@@ -13161,6 +13123,40 @@
       "duplicate_ratio": 0.8333333333333334,
       "final_duplicate_ratio": 0.0,
       "round_complete": true
+    },
+    {
+      "round_identity": "precheck:libimp-1615de6f93585ff8-pre01",
+      "precheck_request_id": "libimp-1615de6f93585ff8-pre01",
+      "run_key": "library-import-1615de6f9358",
+      "round": "libimp-1615de6f93585ff8-pre01",
+      "axis": "library-candidate-intake",
+      "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。",
+      "provider": "candidate_id_lookup",
+      "source_url": "identifier://approved-public-apis",
+      "citation_direction": null,
+      "seed_canonical_id": null,
+      "preload_id": null,
+      "candidate_count": 2,
+      "duplicate_filtered_count": 0,
+      "final_duplicate_filtered_count": 0,
+      "accepted_count": 2,
+      "accepted_canonical_ids": [],
+      "duplicate_canonical_ids": [],
+      "next_axis_hint": null,
+      "source_submission": "work-queue/submissions/libimp-1615de6f93585ff8-pre01-sub01.json",
+      "source_submissions": [
+        "work-queue/submissions/libimp-1615de6f93585ff8-pre01-sub01.json"
+      ],
+      "round_submission_indices": [
+        1
+      ],
+      "round_submission_count": 1,
+      "round_accounted": true,
+      "novel_candidate_count": 2,
+      "post_final_dedupe_count": 2,
+      "duplicate_ratio": 0.0,
+      "final_duplicate_ratio": 0.0,
+      "round_complete": true
     }
   ],
   "axes": {
@@ -21532,16 +21528,16 @@
       "next_axis_hint": "今回runで新着、storage/hierarchical memory、MoE、network/runtime、scheduling/kernel、agent/multimodal、speculative/length predictionを横断済み。次回は新着差分とforward/backward citationから再開する"
     },
     "library-candidate-intake": {
-      "last_run_key": "library-import-cef8c757260f",
-      "rounds": 1800,
-      "candidate_count": 6905,
+      "last_run_key": "library-import-1615de6f9358",
+      "rounds": 1801,
+      "candidate_count": 6907,
       "duplicate_filtered_count": 2840,
-      "novel_candidate_count": 4065,
+      "novel_candidate_count": 4067,
       "final_duplicate_filtered_count": 124,
-      "post_final_dedupe_count": 3941,
-      "accepted_count": 3941,
-      "duplicate_ratio": 0.4112961622013034,
-      "final_duplicate_ratio": 0.03050430504305043,
+      "post_final_dedupe_count": 3943,
+      "accepted_count": 3943,
+      "duplicate_ratio": 0.411177066743883,
+      "final_duplicate_ratio": 0.0304893041553971,
       "next_axis_hint": null
     },
     "explicit-library-accept": {
