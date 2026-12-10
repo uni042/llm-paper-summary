@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-12-10T17:42:52+00:00",
-  "record_count": 32666,
+  "updated_at": "2026-12-10T17:45:05+00:00",
+  "record_count": 32680,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -491312,6 +491312,231 @@
       "last_checked_at": "2026-12-10T17:42:51+00:00",
       "linked_from": [],
       "title": "RePhase Forcing: Training-Free Long Video Generation via Temporal RoPE Rephasing"
+    },
+    "arXiv:2604.25166": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.25166",
+      "identity_tokens": [
+        "arXiv:2604.25166",
+        "id:arXiv:2604.25166",
+        "url:https://arxiv.org/abs/2604.25166"
+      ],
+      "reason": "MicroPyプログラムの小ステップ実行をPENCIL足場付き小型Transformerへ学習させる汎用計算機化の基礎実験であり、推論・学習システム対象外。",
+      "first_checked_at": "2026-12-10T17:45:00+00:00",
+      "last_checked_at": "2026-12-10T17:45:00+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2306.07174-augmenting-language-models-with-long-term-memory.md"
+      ],
+      "title": "Training Transformers as a Universal Computer"
+    },
+    "arXiv:2605.22717": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.22717",
+      "identity_tokens": [
+        "arXiv:2605.22717",
+        "id:arXiv:2605.22717",
+        "url:https://arxiv.org/abs/2605.22717"
+      ],
+      "reason": "双方向音声拡散モデルをブロック単位KVキャッシュとARC-Forcingでリアルタイム対話音楽生成へ転用する研究であり、音楽生成ドメイン。",
+      "first_checked_at": "2026-12-10T17:45:00+00:00",
+      "last_checked_at": "2026-12-10T17:45:00+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2211.05102-efficiently-scaling-transformer-inference.md"
+      ],
+      "title": "Live Music Diffusion Models: Efficient Fine-Tuning and Post-Training of Interactive Diffusion Music Generators"
+    },
+    "arXiv:2606.16137": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.16137",
+      "identity_tokens": [
+        "arXiv:2606.16137",
+        "id:arXiv:2606.16137",
+        "url:https://arxiv.org/abs/2606.16137"
+      ],
+      "reason": "音声ディープフェイク検出において勾配ベースXAI証拠とMLLMを組み合わせて説明文を生成する訓練不要枠組みであり、応用ドメイン研究。",
+      "first_checked_at": "2026-12-10T17:45:00+00:00",
+      "last_checked_at": "2026-12-10T17:45:00+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2509.17765-qwen3-omni-technical-report.md"
+      ],
+      "title": "XAI-Grounded Explanation Generation for Speech Deepfake Detection with Training-Free Multimodal Large Language Models"
+    },
+    "arXiv:2608.18132": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.18132",
+      "identity_tokens": [
+        "arXiv:2608.18132",
+        "id:arXiv:2608.18132",
+        "url:https://arxiv.org/abs/2608.18132"
+      ],
+      "reason": "音声エンコーダとLLMを凍結し軽量プロジェクタのみを自己生成データで学習する命令不要アライメント手法であり、音声MLLM学習レシピ。",
+      "first_checked_at": "2026-12-10T17:45:00+00:00",
+      "last_checked_at": "2026-12-10T17:45:00+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2509.17765-qwen3-omni-technical-report.md"
+      ],
+      "title": "Alignment Is All You Need: Instruction-Free Training for General Audio-Language Models"
+    },
+    "arXiv:2609.39767": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.39767",
+      "identity_tokens": [
+        "arXiv:2609.39767",
+        "id:arXiv:2609.39767",
+        "url:https://arxiv.org/abs/2609.39767"
+      ],
+      "reason": "LLM事前学習の局所損失地形の鋭さと勾配ノイズ尺度からウォームアップや動的バッチサイズを理論説明する学習動力学分析であり、システム実装ではない。",
+      "first_checked_at": "2026-12-10T17:45:00+00:00",
+      "last_checked_at": "2026-12-10T17:45:00+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md",
+        "papers/inference/99-other-inference-systems/2024-2406.16793-adam-mini-use-fewer-learning-rates-to-gain-more.md"
+      ],
+      "title": "How Does Local Landscape Geometry Evolve in Language Model Pre-Training?"
+    },
+    "arXiv:2602.01558": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.01558",
+      "identity_tokens": [
+        "arXiv:2602.01558",
+        "id:arXiv:2602.01558",
+        "url:https://arxiv.org/abs/2602.01558"
+      ],
+      "reason": "長期記憶付きLLMにおける暗黙的バイアスの蓄積・伝播を測定するDIBベンチマークと緩和策（DMT）であり、公平性・アライメント研究。",
+      "first_checked_at": "2026-12-10T17:45:00+00:00",
+      "last_checked_at": "2026-12-10T17:45:00+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2504.19413-mem0-building-production-ready-ai-agents-with-scalable-long-term-memory.md"
+      ],
+      "title": "How Implicit Bias Accumulates and Propagates in LLM Long-term Memory"
+    },
+    "arXiv:2606.05758": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.05758",
+      "identity_tokens": [
+        "arXiv:2606.05758",
+        "id:arXiv:2606.05758",
+        "url:https://arxiv.org/abs/2606.05758"
+      ],
+      "reason": "VLMの離散予測をフローマッチング残差アダプタで連続出力（ロボ制御・グラウンディング）へ適応するモデル構造研究。",
+      "first_checked_at": "2026-12-10T17:45:00+00:00",
+      "last_checked_at": "2026-12-10T17:45:00+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2508.18265-internvl3-5-advancing-open-source-multimodal-models-in-versatility-reaso.md"
+      ],
+      "title": "DRIFT: A Residual Flow Adapter for Decoding Continuous Outputs in Vision-Language Models"
+    },
+    "arXiv:2609.07286": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.07286",
+      "identity_tokens": [
+        "arXiv:2609.07286",
+        "id:arXiv:2609.07286",
+        "url:https://arxiv.org/abs/2609.07286"
+      ],
+      "reason": "音声言語モデルの幻覚抑制に向けた確信度ゲート付き対比デコード（TAD）であり、音声幻覚対策アルゴリズムで推論基盤ではない。",
+      "first_checked_at": "2026-12-10T17:45:00+00:00",
+      "last_checked_at": "2026-12-10T17:45:00+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2503.20215-qwen2-5-omni-technical-report.md"
+      ],
+      "title": "TAD: Token-Adaptive Contrastive Decoding with Confidence-Guided Gating for Hallucination Mitigation in Large Audio-Language Models"
+    },
+    "arXiv:2610.11345": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.11345",
+      "identity_tokens": [
+        "arXiv:2610.11345",
+        "id:arXiv:2610.11345",
+        "url:https://arxiv.org/abs/2610.11345"
+      ],
+      "reason": "SynthesizerとReasonerのマルチエージェント強化学習共訓練による自己進化LLMデータ合成（SynCo）であり、データ合成・RL手法。",
+      "first_checked_at": "2026-12-10T17:45:00+00:00",
+      "last_checked_at": "2026-12-10T17:45:00+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "title": "SynCo: Data Synthesis Co-Training for Self-Evolving LLMs via Multi-Agent Reinforcement Learning"
+    },
+    "arXiv:2601.05633": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.05633",
+      "identity_tokens": [
+        "arXiv:2601.05633",
+        "id:arXiv:2601.05633",
+        "url:https://arxiv.org/abs/2601.05633"
+      ],
+      "reason": "数学課題とゲーム環境を協調サブタスク訓練（CST）で混ぜてLLMの汎化性を高める強化学習訓練カリキュラム研究。",
+      "first_checked_at": "2026-12-10T17:45:00+00:00",
+      "last_checked_at": "2026-12-10T17:45:00+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md"
+      ],
+      "title": "GIFT: Games as Informal Training for Generalizable LLMs"
+    },
+    "arXiv:2605.12382": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.12382",
+      "identity_tokens": [
+        "arXiv:2605.12382",
+        "id:arXiv:2605.12382",
+        "url:https://arxiv.org/abs/2605.12382"
+      ],
+      "reason": "OLMoとDolma 7.4兆トークンのエンティティ露出統計からLLMの人気バイアスを分析する事前学習データ相関研究。",
+      "first_checked_at": "2026-12-10T17:45:00+00:00",
+      "last_checked_at": "2026-12-10T17:45:00+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "title": "Pretraining Exposure Explains Popularity Judgments in Large Language Models"
+    },
+    "arXiv:2606.08397": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.08397",
+      "identity_tokens": [
+        "arXiv:2606.08397",
+        "id:arXiv:2606.08397",
+        "url:https://arxiv.org/abs/2606.08397"
+      ],
+      "reason": "凍結LLMの直接回答とRAG回答の対立を自身の尤度マージンで事後調停するTrustMarginであり、RAG推論アルゴリズムでシステム基盤ではない。",
+      "first_checked_at": "2026-12-10T17:45:00+00:00",
+      "last_checked_at": "2026-12-10T17:45:00+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "title": "TrustMargin: Training-Free Arbitration between Parametric Memory and Retrieved Evidence in Large Language Models"
+    },
+    "arXiv:2607.19359": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.19359",
+      "identity_tokens": [
+        "arXiv:2607.19359",
+        "id:arXiv:2607.19359",
+        "url:https://arxiv.org/abs/2607.19359"
+      ],
+      "reason": "LLMエージェントの長期記憶向けにプロファイル文中のエンティティ名連鎖と圧縮残差を用いるProfile-Graph MemoryとMemHopベンチマークで、記憶表現研究。",
+      "first_checked_at": "2026-12-10T17:45:00+00:00",
+      "last_checked_at": "2026-12-10T17:45:00+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2026-2601.02553-simplemem-efficient-lifelong-memory-for-llm-agents.md"
+      ],
+      "title": "Profile-Graph Memory for LLM Agents: Implicit Cross-Entity Traversal through Narrative Profiles"
+    },
+    "arXiv:2609.22818": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.22818",
+      "identity_tokens": [
+        "arXiv:2609.22818",
+        "id:arXiv:2609.22818",
+        "url:https://arxiv.org/abs/2609.22818"
+      ],
+      "reason": "LLMエージェントのメモリ汚染防御4手法について無害トラフィック下での精度影響とトークンオーバーヘッドを測定したセキュリティ評価研究。",
+      "first_checked_at": "2026-12-10T17:45:00+00:00",
+      "last_checked_at": "2026-12-10T17:45:00+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2504.19413-mem0-building-production-ready-ai-agents-with-scalable-long-term-memory.md"
+      ],
+      "title": "The Price of Safety: Benign-Case Utility and Token Overhead of Memory-Poisoning Defenses in LLM Agents"
     }
   }
 }

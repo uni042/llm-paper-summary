@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-10T17:42:52+00:00",
-  "record_count": 14956,
+  "updated_at": "2026-12-10T17:45:04+00:00",
+  "record_count": 14960,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -238730,6 +238730,74 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "AtFree: Evidence Selection Before Prefill for Long-Context LLM Inference"
+    },
+    "arXiv:2603.02655": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.02655",
+      "identity_tokens": [
+        "arXiv:2603.02655",
+        "id:arXiv:2603.02655",
+        "url:https://arxiv.org/abs/2603.02655"
+      ],
+      "reason": "MLLMによるゲーム動画リアルタイム実況で発話長推定に基づく動的インターバルでポーズ考慮デコードを行う手法だが、応用マルチモーダル実況寄り。",
+      "first_checked_at": "2026-12-10T17:44:59+00:00",
+      "last_checked_at": "2026-12-10T17:44:59+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2406.11816-videollm-online-online-video-large-language-model-for-streaming-video.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Real-Time Generation of Game Video Commentary with Multimodal LLMs: Pause-Aware Decoding Approaches"
+    },
+    "arXiv:2605.06505": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.06505",
+      "identity_tokens": [
+        "arXiv:2605.06505",
+        "id:arXiv:2605.06505",
+        "url:https://arxiv.org/abs/2605.06505"
+      ],
+      "reason": "PACZero: ゼロ次ファインチューニングの更新符号を1bit量子化し相互情報量予算でノイズ校正するPACプライバシー保護学習手法で、暗号/プライバシーとZO最適化の境界。",
+      "first_checked_at": "2026-12-10T17:45:00+00:00",
+      "last_checked_at": "2026-12-10T17:45:00+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "PACZero: PAC-Private Fine-Tuning of Language Models via Sign Quantization"
+    },
+    "arXiv:2607.04969": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.04969",
+      "identity_tokens": [
+        "arXiv:2607.04969",
+        "id:arXiv:2607.04969",
+        "url:https://arxiv.org/abs/2607.04969"
+      ],
+      "reason": "Memorization Windowの損失保持動態からマルチエポック学習のデータ再利用時期を判断する研究で、大規模LLM学習効率化に関連するが初期分析段階。",
+      "first_checked_at": "2026-12-10T17:45:00+00:00",
+      "last_checked_at": "2026-12-10T17:45:00+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2312.00752-mamba-selective-state-space-linear-time-inference.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Train Smarter, Not Longer: Memorization-Guided Data Reuse for Efficient LLM Training"
+    },
+    "arXiv:2603.18046": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.18046",
+      "identity_tokens": [
+        "arXiv:2603.18046",
+        "id:arXiv:2603.18046",
+        "url:https://arxiv.org/abs/2603.18046"
+      ],
+      "reason": "NanoZK: 層単位SHA-256コミットメント連鎖と16bit LUT近似で検証可能LLM推論を行うゼロ知識証明システムだが、暗号プロトコル主体で推論システムとは境界。",
+      "first_checked_at": "2026-12-10T17:45:00+00:00",
+      "last_checked_at": "2026-12-10T17:45:00+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2009.14794-rethinking-attention-with-performers.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "NanoZK: Privacy-Preserving Verifiable Inference for Large Language Models via Layerwise Zero-Knowledge Proofs"
     }
   }
 }

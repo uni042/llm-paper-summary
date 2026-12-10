@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-047e7f6766c9003b-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2609.39767",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2609.39767",
+    "identity_tokens": [
+      "arXiv:2609.39767",
+      "id:arXiv:2609.39767",
+      "url:https://arxiv.org/abs/2609.39767"
+    ],
+    "reason": "LLM事前学習の局所損失地形の鋭さと勾配ノイズ尺度からウォームアップや動的バッチサイズを理論説明する学習動力学分析であり、システム実装ではない。",
+    "first_checked_at": "2026-12-10T17:45:00+00:00",
+    "last_checked_at": "2026-12-10T17:45:00+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md",
+      "papers/inference/99-other-inference-systems/2024-2406.16793-adam-mini-use-fewer-learning-rates-to-gain-more.md"
+    ],
+    "title": "How Does Local Landscape Geometry Evolve in Language Model Pre-Training?"
+  },
+  "processed_at": "2026-12-10T17:45:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-047e7f6766c9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
