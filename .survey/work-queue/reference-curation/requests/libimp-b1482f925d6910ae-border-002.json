@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-b1482f925d6910ae-border-002",
+  "operation": "mark_borderline",
+  "canonical_id": "arXiv:2611.41038",
+  "reason": "ViTのトークン削減をFLOPsではなく対象GPU・バッチサイズでの実測レイテンシに基づきスケジュール設計するCalToRは、実時間基準の推論最適化として関連するが、対象は凍結ViTの視覚推論でありLLMのトークン処理への適用は示されていないためborderlineとした。",
+  "title": "Calibrate to the Clock, Not to FLOPs: Token Reduction Schedules for Vision Transformers",
+  "identity_tokens": [
+    "arXiv:2611.41038"
+  ],
+  "linked_from": [
+    "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2405.16148-accelerating-transformers-with-spectrum-preserving-token-merging.md"
+  ],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b1482f925d69",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}
