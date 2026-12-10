@@ -1,0 +1,354 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261210-c2D-r01::chunk-0002-of-0003",
+  "reference_main_sha": "7d190ce5efa71d3bf80a9eee82bf19e2d88c4f85",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3827609",
+      "identity_tokens": [
+        "DOI:10.1145/3827609"
+      ],
+      "title": "Decomposition, Think, and Action: Alleviating Hallucinations of Large Language Models with Reasoning–Evidence Interactive Augmented Graph",
+      "reason": "推論と証拠をグラフ構造で対応付け、不確実性に応じた適応的分岐と選択的検索で幻覚を抑えるRE-IAGの提案であり、RAG推論の品質改善が主題で推論システムの効率・実行機構への貢献は確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1145/3827609",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:10:00+09:00",
+      "last_checked_at": "2026-12-10T17:10:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2405.13792-xrag-extreme-context-compression-for-retrieval-augmented-generation-with.md"
+      ],
+      "worklist_rank": 369
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3831640",
+      "identity_tokens": [
+        "DOI:10.1145/3831640"
+      ],
+      "title": "UniOVA: Universal On-demand Video Analytics with Edge-Cloud Collaborative Multimodal LLM",
+      "reason": "クエリに関連するViT特徴だけをエッジから送信する検索と、関心に応じた階層的トークン統合でエッジ負荷を下げるエッジ・クラウド協調型マルチモーダルLLM動画分析基盤UniOVAの提案であり、分割推論的な伝送・計算削減の機構はあるが動画分析という特定応用向けで汎用推論基盤への貢献が限定的なためborderlineとした。",
+      "source_url": "https://doi.org/10.1145/3831640",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:10:00+09:00",
+      "last_checked_at": "2026-12-10T17:10:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2503.06220-streammind-unlocking-full-frame-rate-streaming-video-dialogue-through-ev.md"
+      ],
+      "worklist_rank": 370
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3837062.3839369",
+      "identity_tokens": [
+        "DOI:10.1145/3837062.3839369"
+      ],
+      "title": "Reliable Generation of Feature Models in the Universal Variability Language using Constrained LLMs",
+      "reason": "ANTLR文法をデコードループに組み込み、自由サンプリングしたトークンを文法で検証し棄却時のみ再サンプリングするUnconstrained-First GCDの提案であり、文法制約デコードという推論時機構そのものが対象だが、評価はUVL特徴モデル生成という狭い応用のみで推論効率の定量評価が要旨に確認できないためborderlineとした。",
+      "source_url": "https://doi.org/10.1145/3837062.3839369",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:10:00+09:00",
+      "last_checked_at": "2026-12-10T17:10:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2403.01632-syncode-llm-generation-with-grammar-augmentation.md"
+      ],
+      "worklist_rank": 371
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3842668",
+      "identity_tokens": [
+        "DOI:10.1145/3842668"
+      ],
+      "title": "PALRec: Large Language Model-Based Sequential Recommendation with Parameter-Preserving Augmentation",
+      "reason": "レビューから証拠付き利用者・アイテムプロファイルを構築し、バックボーンのパラメータを固定したまま軽量埋め込みモジュールで逐次推薦を行うPALRecの提案であり、推薦応用が主題で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1145/3842668",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:10:00+09:00",
+      "last_checked_at": "2026-12-10T17:10:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2402.13598-user-llm-efficient-llm-contextualization-with-user-embeddings.md"
+      ],
+      "worklist_rank": 372
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.11591/csit.v7i3.p404-418",
+      "identity_tokens": [
+        "DOI:10.11591/csit.v7i3.p404-418"
+      ],
+      "title": "A comparative review of modern large language model paradigms: GPT-4, BERT, Gemini, and DeepSeek",
+      "reason": "GPT-4・BERT・Gemini・DeepSeekのアーキテクチャと学習手法を比較したレビューであり、モデル比較の概説が中心で推論システムへの技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.11591/csit.v7i3.p404-418",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:10:00+09:00",
+      "last_checked_at": "2026-12-10T17:10:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md"
+      ],
+      "worklist_rank": 373
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1177/00811750261421220",
+      "identity_tokens": [
+        "DOI:10.1177/00811750261421220"
+      ],
+      "title": "Computational Basis of Large Language Models’ Decision Making in Social Simulation",
+      "reason": "独裁者ゲームにおけるLLMの内部表現から性別等の変数ベクトルを抽出・操作して意思決定の変化を調べた社会シミュレーション研究であり、行動分析が主題で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1177/00811750261421220",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:10:00+09:00",
+      "last_checked_at": "2026-12-10T17:10:00+09:00",
+      "linked_from": [
+        "papers/training/02-distributed-heterogeneous-moe-training/2020-2006.16668-gshard.md"
+      ],
+      "worklist_rank": 374
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.14778/3836663.3836696",
+      "identity_tokens": [
+        "DOI:10.14778/3836663.3836696"
+      ],
+      "title": "Kafy : An Extensible and Scalable Transformers-Based System for Trajectory Data Analysis",
+      "reason": "軌跡データを「軌跡言語」としてTransformerで学習し複数の軌跡分析操作を提供するシステムKafyの提案であり、対象は地理空間データ分析であってLLM推論の実行系ではないためunrelatedとした。",
+      "source_url": "https://doi.org/10.14778/3836663.3836696",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:10:00+09:00",
+      "last_checked_at": "2026-12-10T17:10:00+09:00",
+      "linked_from": [
+        "papers/inference/13-sparse-attention/2021-2103.14636-a-practical-survey-on-faster-and-lighter-transformers.md"
+      ],
+      "worklist_rank": 377
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1609/aaai.v40i32.39941",
+      "identity_tokens": [
+        "DOI:10.1609/aaai.v40i32.39941"
+      ],
+      "title": "Optimizing LoRA Allocation of MoE with the Alignment of Topic Correlation",
+      "reason": "トピック相関に合わせてMoEの専門家へLoRAを配分する内部PEFT手法の提案であり、目的は微調整時のパラメータ効率化で、推論時の専門家実行・ルーティング機構への貢献は要旨に確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1609/aaai.v40i32.39941",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:10:00+09:00",
+      "last_checked_at": "2026-12-10T17:10:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2503.00634-efficiently-editing-mixture-of-experts-models-with-compressed-experts.md"
+      ],
+      "worklist_rank": 378
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1609/aaaiss.v9i1.42931",
+      "identity_tokens": [
+        "DOI:10.1609/aaaiss.v9i1.42931"
+      ],
+      "title": "Small Language Model Enhancement Strategies in Practice: A Signal-Oriented Taxonomy and Open Questions (Extended Abstract)",
+      "reason": "規制領域での小規模言語モデル強化戦略（微調整・カスケード・プロンプト増強）を、モデルへ渡る信号の種類で整理した分類と未解決課題の拡張要旨であり、展開時のコストや監査可能性への言及はあるものの推論システムの具体的な機構提案は確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1609/aaaiss.v9i1.42931",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:10:00+09:00",
+      "last_checked_at": "2026-12-10T17:10:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2502.19335-gatekeeper-improving-model-cascades-through-confidence-tuning.md"
+      ],
+      "worklist_rank": 379
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.18653/v1/2025.ijcnlp-srw.16",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2025.ijcnlp-srw.16"
+      ],
+      "title": "Enriching the Low-Resource Neural Machine Translation with Large Language Model",
+      "reason": "LLMを教師として事前分布に組み込み低資源ニューラル機械翻訳を改善する研究であり、翻訳精度の向上が主題で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://doi.org/10.18653/v1/2025.ijcnlp-srw.16",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:10:00+09:00",
+      "last_checked_at": "2026-12-10T17:10:00+09:00",
+      "linked_from": [
+        "papers/inference/02-adaptive-expert-computation-compression/2022-2212.09811-nllb-language-specific-expert-pruning.md"
+      ],
+      "worklist_rank": 380
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.18653/v1/2026.acl-long.873",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2026.acl-long.873"
+      ],
+      "title": "ODL-TempLLM: Ontology-Guided and Description Logic-Reasoned Temporal Reasoning with LLMs",
+      "reason": "オントロジー学習と記述論理推論器で時間関係を明示的にモデル化するODL-TempLLMの提案であり、時間推論という能力課題が主題で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://doi.org/10.18653/v1/2026.acl-long.873",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:10:00+09:00",
+      "last_checked_at": "2026-12-10T17:10:00+09:00",
+      "linked_from": [
+        "papers/inference/13-sparse-attention/2020-2007.14062-big-bird-transformers-for-longer-sequences.md"
+      ],
+      "worklist_rank": 381
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.18653/v1/2026.eacl-long.288",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2026.eacl-long.288"
+      ],
+      "title": "Nanda Family: Open-Weights Generative Large Language Models for Hindi",
+      "reason": "ヒンディー語向けオープンウェイト生成LLM群Nanda Familyの発表であり、モデル自体の公開が主題で推論システムの機構に関する記述は要旨（著者・収録情報）に確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.18653/v1/2026.eacl-long.288",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:10:00+09:00",
+      "last_checked_at": "2026-12-10T17:10:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2305.13245-gqa.md"
+      ],
+      "worklist_rank": 382
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.18653/v1/2026.findings-acl.731",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2026.findings-acl.731"
+      ],
+      "title": "Invocation Refiner: A Plug-and-Play Module for Rectifying LLM Tool Invocations",
+      "reason": "凍結した上流LLMのツール呼び出し出力を受け取りパラメータ誤りや形式不整合を訂正する後処理モジュールInvocation Refinerの提案であり、ツール利用の信頼性改善という応用層の工夫で推論システム機構への貢献は確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.18653/v1/2026.findings-acl.731",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:10:00+09:00",
+      "last_checked_at": "2026-12-10T17:10:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "worklist_rank": 383
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.2118/234917-ms",
+      "identity_tokens": [
+        "DOI:10.2118/234917-ms"
+      ],
+      "title": "SafetyBuddy: A Multimodal LLM-Based Safety Intelligence Platform for Regulatory Compliance in Process Industries",
+      "reason": "YOLO検出器とOSHA文書へのRAG、Gemma 4による推論を組み合わせた工程産業向け安全コンプライアンス監視プラットフォームSafetyBuddyの提案であり、産業安全という応用が主題で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://doi.org/10.2118/234917-ms",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:10:00+09:00",
+      "last_checked_at": "2026-12-10T17:10:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "worklist_rank": 384
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.23919/DATE69613.2026.11539185",
+      "identity_tokens": [
+        "DOI:10.23919/DATE69613.2026.11539185"
+      ],
+      "title": "Focus Session: Large Language Models in Physical Design: From Data Generation to Intelligent Agents",
+      "reason": "チップ物理設計におけるLLM利用の変遷をデータ生成からエージェント的ワークフローまで展望したフォーカスセッション論文であり、EDA応用の展望が中心で推論システムへの技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.23919/DATE69613.2026.11539185",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:10:00+09:00",
+      "last_checked_at": "2026-12-10T17:10:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2203.07814-competition-level-code-generation-with-alphacode.md"
+      ],
+      "worklist_rank": 385
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.24963/ijcai.2026/529",
+      "identity_tokens": [
+        "DOI:10.24963/ijcai.2026/529"
+      ],
+      "title": "ProCURE: Addressing the Programming Concept Understanding Gap for Code Generation in LLMs via Concept-Aware Consistency Learning",
+      "reason": "プログラミング概念の変動に対する一貫性損失でコード生成LLMの概念理解を高めるProCUREの提案であり、微調整による能力改善が主題で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://doi.org/10.24963/ijcai.2026/529",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:10:00+09:00",
+      "last_checked_at": "2026-12-10T17:10:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2203.07814-competition-level-code-generation-with-alphacode.md"
+      ],
+      "worklist_rank": 386
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.28991/esj-2024-08-02-019",
+      "identity_tokens": [
+        "DOI:10.28991/esj-2024-08-02-019"
+      ],
+      "title": "Multilingual Question Answering for Malaysia History with Transformer-based Language Model",
+      "reason": "マレーシア史を対象にTransformer型言語モデルで多言語質問応答システムを構築した研究であり、歴史QAという応用が主題で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://doi.org/10.28991/esj-2024-08-02-019",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:10:00+09:00",
+      "last_checked_at": "2026-12-10T17:10:00+09:00",
+      "linked_from": [
+        "papers/inference/13-sparse-attention/2020-2007.14062-big-bird-transformers-for-longer-sequences.md"
+      ],
+      "worklist_rank": 387
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.3389/frai.2026.1781692",
+      "identity_tokens": [
+        "DOI:10.3389/frai.2026.1781692"
+      ],
+      "title": "Limitations of current copyright frameworks for large language models trained on scientific literature",
+      "reason": "科学文献で学習したLLMに関する現行著作権枠組み（フェアユース等）の限界を論じた法政策論文であり、推論システムへの技術的貢献はないためunrelatedとした。",
+      "source_url": "https://doi.org/10.3389/frai.2026.1781692",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:10:00+09:00",
+      "last_checked_at": "2026-12-10T17:10:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2401.17377-infini-gram-scaling-unbounded-n-gram-language-models-to-a-trillion-token.md"
+      ],
+      "worklist_rank": 389
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.3390/aisens2020007",
+      "identity_tokens": [
+        "DOI:10.3390/aisens2020007"
+      ],
+      "title": "Making Sense of Sensors: Improving LLM Interpretation of Time-Series Data",
+      "reason": "家庭用水タンクの水消費時系列センサデータをRAG式プロンプトでLLMに解釈させる評価研究であり、センサデータ解釈という応用が主題で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://doi.org/10.3390/aisens2020007",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:10:00+09:00",
+      "last_checked_at": "2026-12-10T17:10:00+09:00",
+      "linked_from": [
+        "papers/survey/09-edge-llm/2025-2410.11845-edge-llm-review.md"
+      ],
+      "worklist_rank": 390
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.3390/app16199919",
+      "identity_tokens": [
+        "DOI:10.3390/app16199919"
+      ],
+      "title": "Assessing Graph Data Serialization and Context Selection for Knowledge-Augmented Question Answering with Large Language Models",
+      "reason": "知識グラフの直列化形式（XML・JSON・RDF等）と文脈選択が知識拡張QAの精度に与える影響を評価した研究であり、プロンプト表現の実証分析が主題で推論システム機構への貢献は確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.3390/app16199919",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:10:00+09:00",
+      "last_checked_at": "2026-12-10T17:10:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2505.10413-hierarchical-document-refinement-for-long-context-retrieval-augmented-ge.md"
+      ],
+      "worklist_rank": 391
+    }
+  ],
+  "parent_run_key": "muse-20261210-c2D-r01",
+  "chunk_index": 2,
+  "chunk_count": 3,
+  "source_record_count": 60
+}

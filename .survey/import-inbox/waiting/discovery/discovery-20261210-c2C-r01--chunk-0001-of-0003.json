@@ -1,0 +1,354 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261210-c2C-r01::chunk-0001-of-0003",
+  "reference_main_sha": "7d190ce5efa71d3bf80a9eee82bf19e2d88c4f85",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.3390/electronics15081664",
+      "identity_tokens": [
+        "DOI:10.3390/electronics15081664"
+      ],
+      "title": "Framework for Semantic Threat Detection in Docker Container Environments with Local MoE LLMs",
+      "reason": "Dockerコンテナ環境のログ相関分析にローカル配置のMoE LLMを用いる相関認識型脅威検出フレームワークであり、ローカルLLM運用に触れるものの、主目的はセキュリティ監視への応用で、推論機構そのものへの技術的貢献は要旨では薄いためborderlineとした。",
+      "source_url": "https://doi.org/10.3390/electronics15081664",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:20:00+09:00",
+      "last_checked_at": "2026-12-10T17:20:00+09:00",
+      "linked_from": [
+        "papers/inference/12-moe-parallelism-communication/2021-2101.03961-switch-transformers-scaling-to-trillion-parameter-models-with-simple-and.md"
+      ],
+      "worklist_rank": 394
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.3390/en19225522",
+      "identity_tokens": [
+        "DOI:10.3390/en19225522"
+      ],
+      "title": "Net-Sustainable LLM Interfaces for Energy-Aware Smart Manufacturing: A Systematic Review and Research Agenda",
+      "reason": "スマート製造へのLLM導入の正味エネルギー収支を系統レビューした研究で、言語モデルの環境フットプリント（学習・利用時の消費）に関する497件の研究も対象に含むが、対象は製造応用の持続可能性評価が中心で、推論システムへの直接の技術的貢献は確認できないためborderlineとした。",
+      "source_url": "https://doi.org/10.3390/en19225522",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:20:00+09:00",
+      "last_checked_at": "2026-12-10T17:20:00+09:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2025-e7e57b78f540-a-deployment-aware-framework-for-carbon-and-water-efficient-llm-serving.md"
+      ],
+      "worklist_rank": 395
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.3390/signals7040079",
+      "identity_tokens": [
+        "DOI:10.3390/signals7040079"
+      ],
+      "title": "Offline UAV Inspection with Audited LLM-Assisted Analytics: A Deployable Framework Integrating Computer Vision and Natural Language Querying",
+      "reason": "接続が断続的な現場インフラ点検向けに、コンピュータビジョンと自然言語クエリを統合したオフラインUAV点検フレームワークの提案であり、対象は点検業務への応用フレームワークであって、LLM推論システムへの直接の技術的貢献は要旨から確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.3390/signals7040079",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:20:00+09:00",
+      "last_checked_at": "2026-12-10T17:20:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-1685e89adb79-tabi-an-efficient-multi-level-inference-system-for-large-language-models.md"
+      ],
+      "worklist_rank": 398
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.37394/23205.2026.25.15",
+      "identity_tokens": [
+        "DOI:10.37394/23205.2026.25.15"
+      ],
+      "title": "Understanding Vision Transformers through Intuition and Simple Visual Examples",
+      "reason": "Vision Transformerの仕組みを直観と単純な視覚例で解説する教育的な論文であり、画像認識モデルの理解が目的で、LLM推論システムへの技術的貢献は要旨から確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.37394/23205.2026.25.15",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:20:00+09:00",
+      "last_checked_at": "2026-12-10T17:20:00+09:00",
+      "linked_from": [
+        "papers/inference/13-sparse-attention/2021-2103.14636-a-practical-survey-on-faster-and-lighter-transformers.md"
+      ],
+      "worklist_rank": 399
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2407.15018",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2407.15018"
+      ],
+      "title": "Answer, Assemble, Ace: Understanding How Transformers Answer Multiple Choice Questions",
+      "reason": "Transformerが多肢選択問題にどう答えるかを分析する研究で、モデルの内在的処理の理解が目的であり、推論の高速化・サービング等のシステム技術への貢献は要旨から確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.48550/arXiv.2407.15018",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:20:00+09:00",
+      "last_checked_at": "2026-12-10T17:20:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2203.14680-transformer-feed-forward-layers-build-predictions-by-promoting-concepts-.md"
+      ],
+      "worklist_rank": 400
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2605.15026",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2605.15026"
+      ],
+      "title": "SemaTune: Semantic-Aware Online OS Tuning with Large Language Models",
+      "reason": "SemaTuneはスケジューラ・電源・メモリ・I/OのOSノブをLLMの意味理解でオンライン調整するOSチューニング手法であり、LLMは調整主体として使われる側で、LLM推論システム自体への貢献は要旨から確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.48550/arXiv.2605.15026",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:20:00+09:00",
+      "last_checked_at": "2026-12-10T17:20:00+09:00",
+      "linked_from": [
+        "papers/inference/09-kernel-runtime-compilation/2024-2403.16971-aios-llm-agent-operating-system.md"
+      ],
+      "worklist_rank": 402
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.52972/hoaq.vol17no1.p182-186",
+      "identity_tokens": [
+        "DOI:10.52972/hoaq.vol17no1.p182-186"
+      ],
+      "title": "ANALISIS KINERJA GALAXY AI PADA SAMSUNG S24 UNTUK TUGAS PEMROSESAN BAHASA ALAMI HARIAN BERBASIS DEEP LEARNING",
+      "reason": "Samsung S24のGalaxy AIが日常のNLPタスク（テキスト分類・感情評価・情報検索）をどの程度処理できるかを評価した研究であり、能力評価が中心で、推論システムへの技術的貢献は要旨から確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.52972/hoaq.vol17no1.p182-186",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:20:00+09:00",
+      "last_checked_at": "2026-12-10T17:20:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2005.14187-hat-hardware-aware-transformers-for-efficient-natural-language-processin.md"
+      ],
+      "worklist_rank": 403
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.5753/jbcs.2026.8589",
+      "identity_tokens": [
+        "DOI:10.5753/jbcs.2026.8589"
+      ],
+      "title": "A Diagnostic Evaluation of Small Language Models for Offline Writing-Feedback Tutoring in Brazilian Portuguese: A Study on Structural and Pedagogical Adherence under Public-School Infrastructure Constraints",
+      "reason": "ブラジルポルトガル語の作文フィードバック指導向けに8つの小規模言語モデルをオフライン環境で診断評価した研究であり、教育応用における能力評価が中心で、推論システムへの技術的貢献は要旨から確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.5753/jbcs.2026.8589",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:20:00+09:00",
+      "last_checked_at": "2026-12-10T17:20:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2411.15100-xgrammar-flexible-and-efficient-structured-generation-engine-for-large-l.md"
+      ],
+      "worklist_rank": 405
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.64898/2026.04.29.721692",
+      "identity_tokens": [
+        "DOI:10.64898/2026.04.29.721692"
+      ],
+      "title": "DPLM: Dynamics-aware Protein Language Model via contrastive learning between sequence and molecular dynamics simulation trajectory",
+      "reason": "タンパク質言語モデルに分子動力学シミュレーション軌跡の情報を対照学習で整合させるDPLMの提案であり、対象はタンパク質モデリングという生命科学応用で、LLM推論システムへの貢献は要旨から確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.64898/2026.04.29.721692",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:20:00+09:00",
+      "last_checked_at": "2026-12-10T17:20:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2312.00752-mamba-selective-state-space-linear-time-inference.md"
+      ],
+      "worklist_rank": 407
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.64898/2026.07.20.739599",
+      "identity_tokens": [
+        "DOI:10.64898/2026.07.20.739599"
+      ],
+      "title": "High-resolution dissection of concept acquisition in different families of protein language models",
+      "reason": "ESM2・AMPLIFY等のタンパク質言語モデルが生物学的概念を内部表現のどこに獲得するかを層ごとに解釈分析した研究であり、生命科学モデルの解釈可能性が主題で、推論システムへの貢献は要旨から確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.64898/2026.07.20.739599",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:20:00+09:00",
+      "last_checked_at": "2026-12-10T17:20:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+      ],
+      "worklist_rank": 408
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.65109/XGHC3223",
+      "identity_tokens": [
+        "DOI:10.65109/XGHC3223"
+      ],
+      "title": "SocraticAgent: An Autonomous Agent for Unlocking Latent Knowledge in LLMs",
+      "reason": "SocraticAgentはLLM内の潜在知識を引き出す自律エージェント手法で、知識想起ギャップの実証が中心であり、対象は推論能力の引き出し手法であって推論システム（実行基盤）への技術的貢献は要旨から確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.65109/XGHC3223",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:20:00+09:00",
+      "last_checked_at": "2026-12-10T17:20:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2305.17126-large-language-models-as-tool-makers.md"
+      ],
+      "worklist_rank": 409
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.71146/kjmr1007",
+      "identity_tokens": [
+        "DOI:10.71146/kjmr1007"
+      ],
+      "title": "SAGE-IoT: A Lightweight LLM-Inspired Framework for Multimodal Fusion and Bayesian Decision-Making in IoT",
+      "reason": "SAGE-IoTはIoT向けにログ・画像・センサ時系列のマルチモーダル融合とベイズ意思決定を行うLLM着想の軽量フレームワークであり、対象はIoT意思決定への応用で、LLM推論システムへの貢献は要旨から確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.71146/kjmr1007",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:20:00+09:00",
+      "last_checked_at": "2026-12-10T17:20:00+09:00",
+      "linked_from": [
+        "papers/inference/08-edge-on-device-llm-systems/2024-2407.18921-mobile-edge-intelligence-for-large-language-models-a-contemporary-survey.md"
+      ],
+      "worklist_rank": 410
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2202.11558",
+      "identity_tokens": [
+        "arXiv:2202.11558"
+      ],
+      "title": "Short-answer scoring with ensembles of pretrained language models",
+      "reason": "短答式採点に事前学習済み言語モデルのアンサンブルを用いる教育評価の研究であり、応用タスクの精度検証が中心で、推論システムへの技術的貢献は要旨から確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2202.11558",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:20:00+09:00",
+      "last_checked_at": "2026-12-10T17:20:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2008.02496-convbert-improving-bert-with-span-based-dynamic-convolution.md"
+      ],
+      "worklist_rank": 411
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2305.05948",
+      "identity_tokens": [
+        "arXiv:2305.05948"
+      ],
+      "title": "Multi-Path Transformer is Better: A Case Study on Neural Machine Translation",
+      "reason": "Multi-Path Transformerはニューラル機械翻訳をケーススタディとしてパラメータ効率の観点からモデルの幅と深さを研究するアーキテクチャ論文であり、学習・モデル構造の研究で、推論システムへの具体的適用は要旨から確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2305.05948",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:20:00+09:00",
+      "last_checked_at": "2026-12-10T17:20:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+      ],
+      "worklist_rank": 412
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2307.11316",
+      "identity_tokens": [
+        "arXiv:2307.11316"
+      ],
+      "title": "Making Pre-trained Language Models both Task-solvers and Self-calibrators",
+      "reason": "事前学習済み言語モデルにタスク解決と自己キャリブレーション（信頼度推定）を両立させる学習手法の研究であり、対象はモデルの較正であって推論システムへの技術的貢献は要旨から確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2307.11316",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:20:00+09:00",
+      "last_checked_at": "2026-12-10T17:20:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2012.14682-cascadebert-accelerating-inference-of-pre-trained-language-models-via-ca.md"
+      ],
+      "worklist_rank": 413
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2310.09107",
+      "identity_tokens": [
+        "arXiv:2310.09107"
+      ],
+      "title": "GLoRE: Evaluating Logical Reasoning of Large Language Models",
+      "reason": "GLoREはLLMの論理的推論能力を測る評価プラットフォームの提案であり、能力評価のみが目的で、推論システムへの技術的貢献は要旨から確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2310.09107",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:20:00+09:00",
+      "last_checked_at": "2026-12-10T17:20:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2203.07814-competition-level-code-generation-with-alphacode.md"
+      ],
+      "worklist_rank": 414
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2401.15203",
+      "identity_tokens": [
+        "arXiv:2401.15203"
+      ],
+      "title": "FedGT: Federated Node Classification with Scalable Graph Transformer",
+      "reason": "FedGTはサブグラフ連合学習におけるGraph Transformerのノード分類手法であり、対象はグラフ学習の分散学習であって、LLM推論システムへの貢献は要旨から確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2401.15203",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:20:00+09:00",
+      "last_checked_at": "2026-12-10T17:20:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2009.14794-rethinking-attention-with-performers.md"
+      ],
+      "worklist_rank": 415
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2403.04200",
+      "identity_tokens": [
+        "arXiv:2403.04200"
+      ],
+      "title": "ACC-ViT : Atrous Convolution's Comeback in Vision Transformers",
+      "reason": "ACC-ViTはAtrous Convolutionを組み込んだVision Transformerの画像認識アーキテクチャであり、視覚モデルの構造研究で、LLM推論システムへの貢献は要旨から確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2403.04200",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:20:00+09:00",
+      "last_checked_at": "2026-12-10T17:20:00+09:00",
+      "linked_from": [
+        "papers/inference/12-moe-parallelism-communication/2021-2101.03961-switch-transformers-scaling-to-trillion-parameter-models-with-simple-and.md"
+      ],
+      "worklist_rank": 416
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2404.16164",
+      "identity_tokens": [
+        "arXiv:2404.16164"
+      ],
+      "title": "Towards a Holistic Evaluation of LLMs on Factual Knowledge Recall",
+      "reason": "LLMの事実知識の想起能力を包括的に評価する研究であり、能力・事実性の評価が中心で、推論システムへの技術的貢献は要旨から確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2404.16164",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:20:00+09:00",
+      "last_checked_at": "2026-12-10T17:20:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "worklist_rank": 417
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2406.02110",
+      "identity_tokens": [
+        "arXiv:2406.02110"
+      ],
+      "title": "UniOQA: A Unified Framework for Knowledge Graph Question Answering with Large Language Models",
+      "reason": "UniOQAは中国語オープンドメイン知識グラフOwnThinkに対する質問応答の統合フレームワークであり、知識グラフQAという応用タスクが目的で、推論システムへの技術的貢献は要旨から確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2406.02110",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:20:00+09:00",
+      "last_checked_at": "2026-12-10T17:20:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2310.04408-recomp-improving-retrieval-augmented-lms-with-compression-and-selective-.md"
+      ],
+      "worklist_rank": 418
+    }
+  ],
+  "parent_run_key": "muse-20261210-c2C-r01",
+  "chunk_index": 1,
+  "chunk_count": 3,
+  "source_record_count": 60
+}

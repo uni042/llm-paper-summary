@@ -1,0 +1,354 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261210-c2B-r01::chunk-0001-of-0003",
+  "reference_main_sha": "7d190ce5efa71d3bf80a9eee82bf19e2d88c4f85",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.23312",
+      "identity_tokens": [
+        "arXiv:2602.23312"
+      ],
+      "title": "Evaluating Zero-Shot and One-Shot Adaptation of Small Language Models in Leader-Follower Interaction",
+      "reason": "SLMの評価はリーダーフォロワー対話での役割分類ベンチマークであり、ゼロショット/ワンショット適応の精度と遅延の測定が主題で、推論システムへの技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2602.23312",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:10:00+09:00",
+      "last_checked_at": "2026-12-10T17:10:00+09:00",
+      "linked_from": [
+        "papers/inference/08-edge-on-device-llm-systems/2023-2308.14352-edgemoe.md"
+      ],
+      "worklist_rank": 448
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.04429",
+      "identity_tokens": [
+        "arXiv:2603.04429"
+      ],
+      "title": "What Is Missing: Interpretable Ratings for Large Language Model Outputs",
+      "reason": "WIMは不足情報を文章で書かせ埋め込み類似度から評価値を構成する選好学習のラベル生成手法であり、訓練側の工夫で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2603.04429",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:10:00+09:00",
+      "last_checked_at": "2026-12-10T17:10:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+      ],
+      "worklist_rank": 450
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.09771",
+      "identity_tokens": [
+        "arXiv:2603.09771"
+      ],
+      "title": "Ego: Embedding-Guided Personalization of Vision-Language Models",
+      "reason": "Egoは注意機構から抽出した視覚トークンを概念の記憶として使うVLMの個人化手法であり、個人化という能力面の改善で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2603.09771",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:10:00+09:00",
+      "last_checked_at": "2026-12-10T17:10:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2403.06764-an-image-is-worth-1-2-tokens-after-layer-2-plug-and-play-inference-accel.md"
+      ],
+      "worklist_rank": 451
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.11415",
+      "identity_tokens": [
+        "arXiv:2603.11415"
+      ],
+      "title": "BLooP: Zero-Shot Abstractive Summarization using Large Language Models with Bigram Lookahead Promotion",
+      "reason": "BLooPはソース文書のバイグラムを促進する学習不要のデコーディング介入だが、目的は推論効率ではなく要約の忠実性向上であり、推論システムへの貢献は間接的なためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2603.11415",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:10:00+09:00",
+      "last_checked_at": "2026-12-10T17:10:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "worklist_rank": 452
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.13725",
+      "identity_tokens": [
+        "arXiv:2603.13725"
+      ],
+      "title": "Can We Trust LLMs on Memristors? Diving into Reasoning Ability under Non-Ideality",
+      "reason": "メモリスタCIM基盤の非理想性がLLM推論に与える影響を評価し浅層冗長化等の訓練不要な対処指針を示すが、新規な推論機構の提案ではなく評価と指針の整理に留まるためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2603.13725",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:10:00+09:00",
+      "last_checked_at": "2026-12-10T17:10:00+09:00",
+      "linked_from": [
+        "papers/inference/01-offload-hierarchical-memory/2023-2312.11514-llm-in-a-flash-efficient-large-language-model-inference-with-limited-memory.md"
+      ],
+      "worklist_rank": 453
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.16581",
+      "identity_tokens": [
+        "arXiv:2603.16581"
+      ],
+      "title": "V-DyKnow: A Dynamic Benchmark for Time-Sensitive Knowledge in Vision Language Models",
+      "reason": "V-DyKnowは時間とともに変化する事実知識をVLMが保持できているかを測る動的ベンチマークであり、能力評価のみのためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2603.16581",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:10:00+09:00",
+      "last_checked_at": "2026-12-10T17:10:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2508.18265-internvl3-5-advancing-open-source-multimodal-models-in-versatility-reaso.md"
+      ],
+      "worklist_rank": 454
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.22735",
+      "identity_tokens": [
+        "arXiv:2603.22735"
+      ],
+      "title": "Explanation Generation for Contradiction Reconciliation with LLMs",
+      "reason": "矛盾する文を調停する説明の生成という推論能力タスクの提案と評価であり、推論システムへの技術的貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2603.22735",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:10:00+09:00",
+      "last_checked_at": "2026-12-10T17:10:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "worklist_rank": 458
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.25403",
+      "identity_tokens": [
+        "arXiv:2603.25403"
+      ],
+      "title": "Shape and Substance: Dual-Layer Side-Channel Attacks on Local Vision-Language Models",
+      "reason": "AnyRes型の動的高解像度前処理が生む実行時間変動とLLC競合のサイドチャネルを実証する研究はオンデバイスVLM推論の実行特性を扱うが、貢献は攻撃実証と緩和策のオーバーヘッド分析であり推論機構そのものではないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2603.25403",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:10:00+09:00",
+      "last_checked_at": "2026-12-10T17:10:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+      ],
+      "worklist_rank": 459
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.03110",
+      "identity_tokens": [
+        "arXiv:2604.03110"
+      ],
+      "title": "Multi-Aspect Knowledge Distillation for Language Model with Low-rank Factorization",
+      "reason": "MaKDは自己注意とFFNを多面的に模倣させる言語モデルの蒸留圧縮手法だが、圧縮後の推論実行に関する具体的な機構や効率の評価は要旨では薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2604.03110",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:10:00+09:00",
+      "last_checked_at": "2026-12-10T17:10:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2012.15828-minilmv2-multi-head-self-attention-relation-distillation-for-compressing.md"
+      ],
+      "worklist_rank": 461
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.05224",
+      "identity_tokens": [
+        "arXiv:2604.05224"
+      ],
+      "title": "Attribution Bias in Large Language Models",
+      "reason": "引用帰属の正確さと人口統計バイアスを測るAttriBenchの構築と11モデルの評価であり、能力・公平性評価のみのためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2604.05224",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:10:00+09:00",
+      "last_checked_at": "2026-12-10T17:10:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2401.17377-infini-gram-scaling-unbounded-n-gram-language-models-to-a-trillion-token.md"
+      ],
+      "worklist_rank": 462
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.10827",
+      "identity_tokens": [
+        "arXiv:2604.10827"
+      ],
+      "title": "Know Thy Reasoner: Not All Language Models Explore Alike",
+      "reason": "推論時の探索の幅と深さの最適配分がモデルの多様性プロファイルに依存することを形式化し検証した分析は、テスト時計算の配分指針を与えるが具体的な推論システム機構の提案ではないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2604.10827",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:10:00+09:00",
+      "last_checked_at": "2026-12-10T17:10:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+      ],
+      "worklist_rank": 464
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.13092",
+      "identity_tokens": [
+        "arXiv:2604.13092"
+      ],
+      "title": "PlanCompiler: A Deterministic Compilation Architecture for Structured Multi-Step LLM Pipelines",
+      "reason": "PlanCompilerは型付き計画を静的検証してから実行コードへ決定論的にコンパイルし計画コストを大きく下げるが、対象は構造化ワークフローの信頼性確保であり推論システムの機構としての位置づけは限定的なためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2604.13092",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:10:00+09:00",
+      "last_checked_at": "2026-12-10T17:10:00+09:00",
+      "linked_from": [
+        "papers/inference/09-kernel-runtime-compilation/2023-2312.04511-an-llm-compiler-for-parallel-function-calling.md"
+      ],
+      "worklist_rank": 465
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.15593",
+      "identity_tokens": [
+        "arXiv:2604.15593"
+      ],
+      "title": "DALM: A Domain-Algebraic Language Model via Three-Phase Structured Generation",
+      "reason": "DALMはドメイン格子上の代数的制約で生成を構造化するアーキテクチャ提案だが、推論効率や実行基盤への具体的な効果は要旨で確認できないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2604.15593",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:10:00+09:00",
+      "last_checked_at": "2026-12-10T17:10:00+09:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2025-2505.22618-fast-dllm-kv-cache-parallel-decoding.md"
+      ],
+      "worklist_rank": 466
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.18566",
+      "identity_tokens": [
+        "arXiv:2604.18566"
+      ],
+      "title": "Benchmarking System Dynamics AI Assistants: Cloud Versus Local LLMs on CLD Extraction and Discussion",
+      "reason": "因果ループ図抽出と議論タスクでクラウドLLMとローカルLLMを比較するベンチマーク研究であり、能力評価のみのためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2604.18566",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:10:00+09:00",
+      "last_checked_at": "2026-12-10T17:10:00+09:00",
+      "linked_from": [
+        "papers/inference/16-weight-quantization-compression/2022-2210.17323-gptq.md"
+      ],
+      "worklist_rank": 467
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.23027",
+      "identity_tokens": [
+        "arXiv:2604.23027"
+      ],
+      "title": "A Systematic Approach for Large Language Models Debugging",
+      "reason": "LLMのデバッグを観測可能なシステムとして体系化する方法論の提案であり、推論システムへの技術的貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2604.23027",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:10:00+09:00",
+      "last_checked_at": "2026-12-10T17:10:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2504.12397-activated-lora-fine-tuned-llms-for-intrinsics.md"
+      ],
+      "worklist_rank": 468
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.24542",
+      "identity_tokens": [
+        "arXiv:2604.24542"
+      ],
+      "title": "Layerwise Convergence Fingerprints for Runtime Misbehavior Detection in Large Language Models",
+      "reason": "LCFは層間隠れ状態の収束指紋でバックドアや脱獄を実行時に検出する監視層で推論オーバーヘッドも0.1%未満だが、貢献は安全性検出であり推論機構そのものではないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2604.24542",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:10:00+09:00",
+      "last_checked_at": "2026-12-10T17:10:00+09:00",
+      "linked_from": [
+        "papers/inference/04-conditional-computation/2024-2403.02181-not-all-layers-of-llms-are-necessary-during-inference.md"
+      ],
+      "worklist_rank": 469
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.27953",
+      "identity_tokens": [
+        "arXiv:2604.27953"
+      ],
+      "title": "The Effects of Visual Priming on Cooperative Behavior in Vision-Language Models",
+      "reason": "視覚プライミングがVLMの協力行動に与える影響を反復囚人のジレンマで測る行動研究であり、推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2604.27953",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:10:00+09:00",
+      "last_checked_at": "2026-12-10T17:10:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2403.15388-llava-prumerge-adaptive-token-reduction-for-efficient-large-multimodal-m.md"
+      ],
+      "worklist_rank": 470
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.01350",
+      "identity_tokens": [
+        "arXiv:2605.01350"
+      ],
+      "title": "LLM Output Detectability and Task Performance Can be Jointly Optimized",
+      "reason": "PUPPETは検出可能性とタスク性能を同時に高めるようLLMをDPOで微調整する透かし・検出の手法であり、推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2605.01350",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:10:00+09:00",
+      "last_checked_at": "2026-12-10T17:10:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "worklist_rank": 471
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.01870",
+      "identity_tokens": [
+        "arXiv:2605.01870"
+      ],
+      "title": "Maistros: A Greek Large Language Model Adapted Through Knowledge Distillation From Large Reasoning Models",
+      "reason": "ギリシャ語QAデータセットCulturaQAの構築と大規模推論モデルからの蒸留によるギリシャ語LLM Maistrosの整備が主題であり、推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2605.01870",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:10:00+09:00",
+      "last_checked_at": "2026-12-10T17:10:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2110.02861-8-bit-optimizers-via-block-wise-quantization.md"
+      ],
+      "worklist_rank": 472
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.04236",
+      "identity_tokens": [
+        "arXiv:2605.04236"
+      ],
+      "title": "Adaptive Consensus in LLM Ensembles via Sequential Evidence Accumulation: Automatic Budget Identification and Calibrated Commit Signals",
+      "reason": "DASEはLLMアンサンブルの反復審議を逐次証拠蓄積で適応的に打ち切り推論コストを抑えるが、対象はアンサンブル推論の停止ヒューリスティクスに限られ汎用のサービング機構ではないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2605.04236",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:10:00+09:00",
+      "last_checked_at": "2026-12-10T17:10:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+      ],
+      "worklist_rank": 473
+    }
+  ],
+  "parent_run_key": "muse-20261210-c2B-r01",
+  "chunk_index": 1,
+  "chunk_count": 3,
+  "source_record_count": 60
+}
