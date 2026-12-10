@@ -1,0 +1,334 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "antigravity-local",
+  "run_key": "antigravity-20261211-0232-r01::chunk-0001-of-0004",
+  "reference_main_sha": "547cd4d451fe8425882ab9187193c3ae581f07b3",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.15307",
+      "identity_tokens": [
+        "id:arXiv:2612.15307",
+        "url:https://arxiv.org/abs/2612.15307"
+      ],
+      "title": "WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction",
+      "reason": "3D物理世界構築とリアルタイム神経レンダリングのためのエージェント型ワールドモデル（WorldScape 3.0）であり、LLM推論・学習基盤の研究ではない。",
+      "source_url": "https://arxiv.org/abs/2612.15307",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:32:17+00:00",
+      "last_checked_at": "2026-12-10T17:32:17+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.15197",
+      "identity_tokens": [
+        "id:arXiv:2612.15197",
+        "url:https://arxiv.org/abs/2612.15197"
+      ],
+      "title": "UnifiedKV: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving",
+      "reason": "UnifiedKV: PD分離型疎注意LLMサービングにおいて、同一NVLinkドメイン内のprefill GPUの余剰HBMへコールドな疎KVページをプーリングしPCIe退避を回避するシステム研究。",
+      "source_url": "https://arxiv.org/abs/2612.15197",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:32:17+00:00",
+      "last_checked_at": "2026-12-10T17:32:17+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.15158",
+      "identity_tokens": [
+        "id:arXiv:2612.15158",
+        "url:https://arxiv.org/abs/2612.15158"
+      ],
+      "title": "RePhase Forcing: Training-Free Long Video Generation via Temporal RoPE Rephasing",
+      "reason": "自己回帰動画拡散モデルにおける長期生成の一貫性維持（Temporal RoPE Rephasing）であり、動画拡散領域の生成品質手法でLLM推論システム対象外。",
+      "source_url": "https://arxiv.org/abs/2612.15158",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:32:17+00:00",
+      "last_checked_at": "2026-12-10T17:32:17+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.15049",
+      "identity_tokens": [
+        "id:arXiv:2612.15049",
+        "url:https://arxiv.org/abs/2612.15049"
+      ],
+      "title": "KFC: A Language and Compiler for Overlapping Compute and I/O on Hybrid HBM-HBF GPUs",
+      "reason": "KFC: HBM-HBFハイブリッドGPUパッケージ上で重みとKVキャッシュのフラッシュバンク競合を防ぐため、タイル転送・消費者関係をDSLで記述し計算とI/Oを重ねるコンパイラ／スケジューラ研究。",
+      "source_url": "https://arxiv.org/abs/2612.15049",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:32:17+00:00",
+      "last_checked_at": "2026-12-10T17:32:17+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.14893",
+      "identity_tokens": [
+        "id:arXiv:2612.14893",
+        "url:https://arxiv.org/abs/2612.14893"
+      ],
+      "title": "Two Birds, One Pass: Unified Prefill and Decode Routing for PD-Disaggregated LLM Serving",
+      "reason": "Prism: PD分離LLMサービングで単一軽量prefillフォワードパスからセマンティック表現と出力長予測を同時抽出し、キャッシュ親和性・負荷分散と長さ考慮デコード配置を統合するルータ研究。",
+      "source_url": "https://arxiv.org/abs/2612.14893",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:32:17+00:00",
+      "last_checked_at": "2026-12-10T17:32:17+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.14712",
+      "identity_tokens": [
+        "id:arXiv:2612.14712",
+        "url:https://arxiv.org/abs/2612.14712"
+      ],
+      "title": "Direct Mixture Optimization: Your Looped Language Model is Secretly a Finite Mixture Model",
+      "reason": "Direct Mixture Optimization: ループ型言語モデルの終了確率分布を有限混合モデルのNLLで直接最適化する学習論だが、非同期厳密KVキャッシュ補完による適応デコード高速化も含むため境界。",
+      "source_url": "https://arxiv.org/abs/2612.14712",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:32:17+00:00",
+      "last_checked_at": "2026-12-10T17:32:17+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.14543",
+      "identity_tokens": [
+        "id:arXiv:2612.14543",
+        "url:https://arxiv.org/abs/2612.14543"
+      ],
+      "title": "Jumpin' Jack Flash: Enabling Long-context Decoding at Scale with ASU",
+      "reason": "ASU (Jumpin' Jack Flash): 長文脈疎注意デコードのSSDオフロード向けに、フラッシュ内複製・競合回避ルーティングを持つカスタムストレージとvLLM統合デュアルマイクロバッチパイプラインを協調設計。",
+      "source_url": "https://arxiv.org/abs/2612.14543",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:32:17+00:00",
+      "last_checked_at": "2026-12-10T17:32:17+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.14464",
+      "identity_tokens": [
+        "id:arXiv:2612.14464",
+        "url:https://arxiv.org/abs/2612.14464"
+      ],
+      "title": "REFILL: Post-Answer Cache Completion with Pixel Pre-Pruning for Efficient Multi-Turn Vision-Language Models",
+      "reason": "REFILL: マルチターンVLM向けにピクセル前枝刈りと中間層トークン選択後、隠れ状態から上層KVキャッシュを補完して次問で別トークンを再選択可能にする訓練不要手法（視覚トークン枝刈り系）。",
+      "source_url": "https://arxiv.org/abs/2612.14464",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:32:17+00:00",
+      "last_checked_at": "2026-12-10T17:32:17+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.14422",
+      "identity_tokens": [
+        "id:arXiv:2612.14422",
+        "url:https://arxiv.org/abs/2612.14422"
+      ],
+      "title": "Rhapsody: Efficient LLM Decoding at Scale via GPU-CSD Orchestration",
+      "reason": "Rhapsody: 100万トークン規模の疎注意デコードで、計算集約なLightning IndexerをGPU、容量集約なSparse Flash AttentionをCSD（計算ストレージ）へ割り当てる協調システム。",
+      "source_url": "https://arxiv.org/abs/2612.14422",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:32:17+00:00",
+      "last_checked_at": "2026-12-10T17:32:17+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.14415",
+      "identity_tokens": [
+        "id:arXiv:2612.14415",
+        "url:https://arxiv.org/abs/2612.14415"
+      ],
+      "title": "ProofKV: Compiling Complete Evidence Chains into Reusable KV Memory for Structured-Evidence QA",
+      "reason": "ProofKV: 多段推論QA向けに文書を証拠索引へ事前コンパイルし、証拠連鎖スコア順にKVバイト予算内のみプリフィルしてKV再利用を高速化する手法で、RAG/QA寄りだがKVメモリ管理を含む。",
+      "source_url": "https://arxiv.org/abs/2612.14415",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:32:17+00:00",
+      "last_checked_at": "2026-12-10T17:32:17+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.14411",
+      "identity_tokens": [
+        "id:arXiv:2612.14411",
+        "url:https://arxiv.org/abs/2612.14411"
+      ],
+      "title": "StateCake: Compiling Versioned Recurrent State for Branched LLM Inference",
+      "reason": "StateCake: 分岐LLM推論（並列サンプリング・ビーム探索）で定サイズ回帰状態のin-place更新を木構造版管理（疎更新CoW・密更新チェックポイント）と生成カーネルで共有するコンパイラ／ランタイム。",
+      "source_url": "https://arxiv.org/abs/2612.14411",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:32:17+00:00",
+      "last_checked_at": "2026-12-10T17:32:17+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.14381",
+      "identity_tokens": [
+        "id:arXiv:2612.14381",
+        "url:https://arxiv.org/abs/2612.14381"
+      ],
+      "title": "CARTA: Coordinating Session Admission, Context Compaction, and Cache Eviction for Memory-Constrained LLM Agent Serving",
+      "reason": "CARTA: メモリ制約下のバッチ型LLMエージェントサービングで、将来のコンテキスト圧縮によるメモリ削減見込みを先読みしてセッション受入制御とKVキャッシュ追い出しを協調決定するシステム。",
+      "source_url": "https://arxiv.org/abs/2612.14381",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:32:17+00:00",
+      "last_checked_at": "2026-12-10T17:32:17+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.14376",
+      "identity_tokens": [
+        "id:arXiv:2612.14376",
+        "url:https://arxiv.org/abs/2612.14376"
+      ],
+      "title": "AuthorityKV: Preventing Authority Reversals in KV-Cache Compression",
+      "reason": "AuthorityKV: スコアベースのKVキャッシュ圧縮でシステム指示が下位権限テキストに上書きされる権限逆転を防ぐ保護・優先追い出しルールで、セキュリティ／圧縮の交差領域。",
+      "source_url": "https://arxiv.org/abs/2612.14376",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:32:17+00:00",
+      "last_checked_at": "2026-12-10T17:32:17+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.14598",
+      "identity_tokens": [
+        "id:arXiv:2612.14598",
+        "url:https://arxiv.org/abs/2612.14598"
+      ],
+      "title": "VistaSpec: Preventing Speculative Decoding Degradation in Long-Horizon Multimodal Agents",
+      "reason": "VistaSpec: 長期マルチモーダルエージェントでの投機的デコード速度劣化に対し、ターン考慮コンテキスト圧縮によるドラフトキャッシュ整理と特徴量再整合で無損失高速化するシステム。",
+      "source_url": "https://arxiv.org/abs/2612.14598",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:32:17+00:00",
+      "last_checked_at": "2026-12-10T17:32:17+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.14420",
+      "identity_tokens": [
+        "id:arXiv:2612.14420",
+        "url:https://arxiv.org/abs/2612.14420"
+      ],
+      "title": "HiDraft: Long Context Speculative Decoding with Hierarchical Drafter KV",
+      "reason": "HiDraft: 長文脈投機的デコードのスライディングウィンドウドラフタに対し、検証時のターゲット注意で遠隔KVページを選別しホストDRAMから先読みする階層ドラフタKV手法。",
+      "source_url": "https://arxiv.org/abs/2612.14420",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:32:17+00:00",
+      "last_checked_at": "2026-12-10T17:32:17+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.15274",
+      "identity_tokens": [
+        "id:arXiv:2612.15274",
+        "url:https://arxiv.org/abs/2612.15274"
+      ],
+      "title": "Authorizing Agent Tool Calls on Clean Model State",
+      "reason": "Escrow: 非信頼データ読込前のクリーンなモデル状態のフォークでツール呼出し対象を検証・認可するLLMサービング層参照モニタで、サービング実装を含むが主にセキュリティ機構。",
+      "source_url": "https://arxiv.org/abs/2612.15274",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:32:17+00:00",
+      "last_checked_at": "2026-12-10T17:32:17+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.15109",
+      "identity_tokens": [
+        "id:arXiv:2612.15109",
+        "url:https://arxiv.org/abs/2612.15109"
+      ],
+      "title": "Poppins: Why Move So Many Bytes? Accelerating Serverless LLM Cold Starts with Lossless Compressio",
+      "reason": "Poppins: サーバレスLLMのコールドスタート短縮のため、重みを無損失圧縮形式のままストレージ・ホストメモリ・RDMAで転送しGPU上で高速展開するマルチティアロード機構と配置スケジューラ。",
+      "source_url": "https://arxiv.org/abs/2612.15109",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:32:17+00:00",
+      "last_checked_at": "2026-12-10T17:32:17+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.14413",
+      "identity_tokens": [
+        "id:arXiv:2612.14413",
+        "url:https://arxiv.org/abs/2612.14413"
+      ],
+      "title": "TimelyRT: Compiling LLM Serving Engines with Explicit Time",
+      "reason": "TimelyRT: スケジューラとランナーの分離を廃し、明示的論理時間tを持つ仕様から単一テーブルのホストランタイムと融合カーネルを共生成して状態寿命とストリーム同期を最適化するLLMサービングコンパイラ。",
+      "source_url": "https://arxiv.org/abs/2612.14413",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:32:17+00:00",
+      "last_checked_at": "2026-12-10T17:32:17+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.14279",
+      "identity_tokens": [
+        "id:arXiv:2612.14279",
+        "url:https://arxiv.org/abs/2612.14279"
+      ],
+      "title": "AtFree: Evidence Selection Before Prefill for Long-Context LLM Inference",
+      "reason": "AtFree: ターゲットLLMの注意・KVに依存せずプリフィル前に重要チャンク群をCPUサーバー上のランク器で選別して入力長を削減する手法で、長文脈推論高速化だが入力選択寄り。",
+      "source_url": "https://arxiv.org/abs/2612.14279",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:32:17+00:00",
+      "last_checked_at": "2026-12-10T17:32:17+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.14213",
+      "identity_tokens": [
+        "id:arXiv:2612.14213",
+        "url:https://arxiv.org/abs/2612.14213"
+      ],
+      "title": "TESS: Template-Enhanced Speculative Sampling for High-Performance LLM Inference",
+      "reason": "TESS: 金融・医療等の定型テンプレート出力部をドラフトトークンとして使い、追加学習・追加メモリなしでターゲットモデルの単一フォワード検証により1.1〜4.6倍高速化するvLLM実装の投機的サンプリング。",
+      "source_url": "https://arxiv.org/abs/2612.14213",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-10T17:32:17+00:00",
+      "last_checked_at": "2026-12-10T17:32:17+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "parent_run_key": "antigravity-20261211-0232-r01",
+  "chunk_index": 1,
+  "chunk_count": 4,
+  "source_record_count": 67
+}
