@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-06f6c2290b337fe8-unrel-019",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2406.04638",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2406.04638",
+    "identity_tokens": [
+      "arXiv:2406.04638"
+    ],
+    "reason": "LLMをゼロショットラベラーとして事前学習用文書選択を行い計算予算を削減する研究であり、対象は学習データ選択であって推論時の実行機構への貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T22:35:32+00:00",
+    "last_checked_at": "2026-12-10T22:35:32+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2021-2112.06905-glam-efficient-scaling-of-language-models-with-mixture-of-experts.md"
+    ],
+    "title": "Large Language Model-guided Document Selection"
+  },
+  "processed_at": "2026-12-10T22:35:32+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-06f6c2290b33",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

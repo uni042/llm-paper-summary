@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1f42740545f411b6-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2505.03238",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2505.03238",
+    "identity_tokens": [
+      "arXiv:2505.03238"
+    ],
+    "reason": "低パラメータLLMへR1-zero型の閉ループ強化学習を拡張してロボット知能を持たせるRobotxR1は身体化ロボティクス応用であり、オンボード制約への言及はあっても推論システム機構の提案ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T22:35:33+00:00",
+    "last_checked_at": "2026-12-10T22:35:33+00:00",
+    "linked_from": [
+      "papers/inference/07-kv-cache-optimization-compression/2024-2409.15790-small-language-models-survey-measurements-and-insights.md"
+    ],
+    "title": "RobotxR1: Enabling Embodied Robotic Intelligence on Large Language Models through Closed-Loop Reinforcement Learning"
+  },
+  "processed_at": "2026-12-10T22:35:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1f42740545f4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

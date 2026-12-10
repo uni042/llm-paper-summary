@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e7cce1bf47ca34a0-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2502.15233",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2502.15233",
+    "identity_tokens": [
+      "arXiv:2502.15233"
+    ],
+    "reason": "クラウドLLM利用時にプロンプト中のプライバシー情報を置換する汎用仮名化フレームワークであり、プライバシー保護の前処理が目的で推論の実行効率やメモリ機構への貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T22:35:39+00:00",
+    "last_checked_at": "2026-12-10T22:35:39+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2025-93b16acfd7b9-bumblebee-secure-two-party-inference-framework-for-large-transformers.md"
+    ],
+    "title": "A General Pseudonymization Framework for Cloud-Based LLMs: Replacing Privacy Information in Controlled Text Generation"
+  },
+  "processed_at": "2026-12-10T22:35:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e7cce1bf47ca",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

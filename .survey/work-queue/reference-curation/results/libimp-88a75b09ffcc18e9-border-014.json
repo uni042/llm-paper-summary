@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-88a75b09ffcc18e9-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.13107",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.13107",
+    "identity_tokens": [
+      "arXiv:2611.13107"
+    ],
+    "reason": "推論ステップをコードでリアルタイム検証し誤り時に即座に訂正させることで無駄な推論トークンと検証用LLMのGPU競合を避ける生成時機構だが、主目的は推論の正確性でありシステムとしての効率評価は要旨で副次的なためborderlineとした。",
+    "first_checked_at": "2026-12-10T22:35:36+00:00",
+    "last_checked_at": "2026-12-10T22:35:36+00:00",
+    "linked_from": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2607.02770-gemma-4-technical-report.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Catch It Where It Happens: Real Time Error Correction During LLM Reasoning"
+  },
+  "processed_at": "2026-12-10T22:35:36+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-88a75b09ffcc",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

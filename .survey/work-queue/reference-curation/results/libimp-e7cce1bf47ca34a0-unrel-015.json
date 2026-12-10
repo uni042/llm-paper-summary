@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e7cce1bf47ca34a0-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.01069",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.01069",
+    "identity_tokens": [
+      "arXiv:2510.01069"
+    ],
+    "reason": "Curry-Howard対応に基づきCoTの忠実性を型付きプログラムとして捉えるTyped CoTの理論的枠組みであり、推論過程の検証理論であって推論システムの実行機構ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T22:35:39+00:00",
+    "last_checked_at": "2026-12-10T22:35:39+00:00",
+    "linked_from": [
+      "papers/inference/19-inference-evaluation-benchmarking/2025-2502.05171-scaling-up-test-time-compute-with-latent-reasoning-a-recurrent-depth-app.md"
+    ],
+    "title": "Typed Chain-of-Thought: A Curry-Howard Framework for Verifying LLM Reasoning"
+  },
+  "processed_at": "2026-12-10T22:35:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e7cce1bf47ca",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

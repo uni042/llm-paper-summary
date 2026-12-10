@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b8568b06a5a06e4f-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2505.07903",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2505.07903",
+    "identity_tokens": [
+      "arXiv:2505.07903"
+    ],
+    "reason": "検索エンジン呼び出しの要否を強化学習で学ばせ冗長な検索と過剰コストを減らすSEMは推論時のツール呼び出し効率に関わるが、貢献は後学習のRL枠組みであり推論システムの実行機構そのものではないためborderlineとした。",
+    "first_checked_at": "2026-12-10T22:35:37+00:00",
+    "last_checked_at": "2026-12-10T22:35:37+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "SEM: Reinforcement Learning for Search-Efficient Large Language Models"
+  },
+  "processed_at": "2026-12-10T22:35:37+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b8568b06a5a0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

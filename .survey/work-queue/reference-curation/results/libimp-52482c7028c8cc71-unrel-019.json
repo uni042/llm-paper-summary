@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-52482c7028c8cc71-unrel-019",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2405.13036",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2405.13036",
+    "identity_tokens": [
+      "arXiv:2405.13036"
+    ],
+    "reason": "計算的議論論を再学習なしのLLM性能向上に使えるかを検討する研究であり、議論形式による回答改善の検討であって推論システムの実行機構への貢献は要旨で確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T22:35:35+00:00",
+    "last_checked_at": "2026-12-10T22:35:35+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2305.13245-gqa.md"
+    ],
+    "title": "Can formal argumentative reasoning enhance LLMs performances?"
+  },
+  "processed_at": "2026-12-10T22:35:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-52482c7028c8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

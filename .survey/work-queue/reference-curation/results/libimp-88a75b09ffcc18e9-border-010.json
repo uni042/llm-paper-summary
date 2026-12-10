@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-88a75b09ffcc18e9-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.03434",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.03434",
+    "identity_tokens": [
+      "arXiv:2611.03434"
+    ],
+    "reason": "自己ホスト可能な固定LLMに最小のエージェントハーネス（ツール・ガードレール・メモリ方針）を適合させるCLEOで運用面の関連はあるが、貢献は調査分析エージェントの精度と監査可能性の適合であり推論システム機構ではないためborderlineとした。",
+    "first_checked_at": "2026-12-10T22:35:36+00:00",
+    "last_checked_at": "2026-12-10T22:35:36+00:00",
+    "linked_from": [
+      "papers/inference/13-sparse-attention/2026-2602.15763-glm-5-from-vibe-coding-to-agentic-engineering.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Optimize the Harness, Not the Model: Fitting a Minimal Agent to a Self-Hostable LLM for Investigative Analysis"
+  },
+  "processed_at": "2026-12-10T22:35:36+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-88a75b09ffcc",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

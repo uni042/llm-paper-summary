@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8b112bcd8bdef26b-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2505.15858",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2505.15858",
+    "identity_tokens": [
+      "arXiv:2505.15858"
+    ],
+    "reason": "探索ベースの多軌跡洗練でLLMによるCからRustへの安全な翻訳を行う研究であり、コード変換という応用の品質手法であって推論システム機構ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T22:35:36+00:00",
+    "last_checked_at": "2026-12-10T22:35:36+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2412.18547-token-budget-aware-llm-reasoning.md"
+    ],
+    "title": "Search-Based Multi-Trajectory Refinement for Safe C-to-Rust Translation with Large Language Models"
+  },
+  "processed_at": "2026-12-10T22:35:36+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8b112bcd8bde",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

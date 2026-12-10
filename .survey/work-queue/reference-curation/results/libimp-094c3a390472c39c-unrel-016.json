@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-094c3a390472c39c-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2505.21547",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2505.21547",
+    "identity_tokens": [
+      "arXiv:2505.21547"
+    ],
+    "reason": "離散トークナイザ型LVLMの幻覚が画像トークンの共起事前分布に由来するとして潜在編集で緩和する研究であり、生成内容の忠実性が対象で推論システムの効率機構への貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T22:35:32+00:00",
+    "last_checked_at": "2026-12-10T22:35:32+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2406.01920-code-contrasting-self-generated-description-to-combat-hallucination-in-l.md"
+    ],
+    "title": "Image Tokens Matter: Mitigating Hallucination in Discrete Tokenizer-based Large Vision-Language Models via Latent Editing"
+  },
+  "processed_at": "2026-12-10T22:35:32+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-094c3a390472",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-094c3a390472c39c-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2402.16696",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2402.16696",
+    "identity_tokens": [
+      "arXiv:2402.16696"
+    ],
+    "reason": "オープンソースLLMのツール使用を意思決定認識型に一般化する学習・プロンプト手法の研究であり、ツール操作能力の改善が対象で推論システムの実行機構ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T22:35:32+00:00",
+    "last_checked_at": "2026-12-10T22:35:32+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+    ],
+    "title": "Look Before You Leap: Towards Decision-Aware and Generalizable Tool-Usage for Large Language Models"
+  },
+  "processed_at": "2026-12-10T22:35:32+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-094c3a390472",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

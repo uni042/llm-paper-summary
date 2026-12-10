@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b8568b06a5a06e4f-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/tkde.2024.3443888",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/tkde.2024.3443888",
+    "identity_tokens": [
+      "DOI:10.1109/tkde.2024.3443888"
+    ],
+    "reason": "最終層マスクの粗密二段階でTransformerの説明マップを改善するC2F-Explainerは解釈可能性の手法であり、推論の実行効率やメモリ機構を扱わないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T22:35:37+00:00",
+    "last_checked_at": "2026-12-10T22:35:37+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2019-1905.09418-analyzing-multi-head-self-attention-specialized-heads-do-the-heavy-lifti.md"
+    ],
+    "title": "C2F-Explainer: Explaining Transformers Better Through a Coarse-to-Fine Strategy"
+  },
+  "processed_at": "2026-12-10T22:35:37+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b8568b06a5a0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

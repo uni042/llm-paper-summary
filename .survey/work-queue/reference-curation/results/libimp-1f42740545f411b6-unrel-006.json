@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1f42740545f411b6-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2412.11513",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2412.11513",
+    "identity_tokens": [
+      "arXiv:2412.11513"
+    ],
+    "reason": "人物画像から標準的な衣服を復元する拡散モデルの改良IGRは画像生成の応用タスクであり、LLM推論システムへの貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T22:35:33+00:00",
+    "last_checked_at": "2026-12-10T22:35:33+00:00",
+    "linked_from": [
+      "papers/training/01-training-offload-memory-systems/2019-1910.02054-zero.md"
+    ],
+    "title": "IGR: Improving Diffusion Model for Garment Restoration from Person Image"
+  },
+  "processed_at": "2026-12-10T22:35:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1f42740545f4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

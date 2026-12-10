@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d4dd8a0dffa96aa1-unrel-018",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1057/s41599-025-04491-x",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1057/s41599-025-04491-x",
+    "identity_tokens": [
+      "DOI:10.1057/s41599-025-04491-x"
+    ],
+    "reason": "研究データリポジトリの持続可能な再利用とオンデマンドのTransformerモデル構築を論じる情報システムの論文であり、研究データ管理が主題でLLM推論システムの機構は扱われないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T22:35:38+00:00",
+    "last_checked_at": "2026-12-10T22:35:38+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2019-1904.10509-generating-long-sequences-with-sparse-transformers.md"
+    ],
+    "title": "Building sustainable information systems and transformer models on demand"
+  },
+  "processed_at": "2026-12-10T22:35:38+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d4dd8a0dffa9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

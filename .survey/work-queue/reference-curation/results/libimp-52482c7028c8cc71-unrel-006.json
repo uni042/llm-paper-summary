@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-52482c7028c8cc71-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/igetblockchain56591.2022.10087146",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/igetblockchain56591.2022.10087146",
+    "identity_tokens": [
+      "DOI:10.1109/igetblockchain56591.2022.10087146"
+    ],
+    "reason": "分散・機密な深層学習のための信頼不要な連合学習フレームワークであり、対象は学習時のデータ機密性であって推論システムの実行機構ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T22:35:35+00:00",
+    "last_checked_at": "2026-12-10T22:35:35+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md"
+    ],
+    "title": "A Trustless Federated Framework for Decentralized and Confidential Deep Learning"
+  },
+  "processed_at": "2026-12-10T22:35:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-52482c7028c8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

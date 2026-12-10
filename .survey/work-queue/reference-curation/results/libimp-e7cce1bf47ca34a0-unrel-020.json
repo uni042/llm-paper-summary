@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e7cce1bf47ca34a0-unrel-020",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1007/s00521-025-11591-x",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1007/s00521-025-11591-x",
+    "identity_tokens": [
+      "DOI:10.1007/s00521-025-11591-x"
+    ],
+    "reason": "多重ネットワーク表現でViTの推論理由を説明するMUTEXは視覚説明可能性の手法であり、推論の実行効率やメモリ機構を扱わないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T22:35:39+00:00",
+    "last_checked_at": "2026-12-10T22:35:39+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2019-1905.09418-analyzing-multi-head-self-attention-specialized-heads-do-the-heavy-lifti.md"
+    ],
+    "title": "Multiplex network-based representation of vision transformers for visual explainability"
+  },
+  "processed_at": "2026-12-10T22:35:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e7cce1bf47ca",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

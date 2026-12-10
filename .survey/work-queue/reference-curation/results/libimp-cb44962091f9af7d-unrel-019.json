@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cb44962091f9af7d-unrel-019",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2303.17557",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2303.17557",
+    "identity_tokens": [
+      "arXiv:2303.17557"
+    ],
+    "reason": "LLMが数回見た学習例をどれだけ認識・想起・保持するかを調べる記憶の実証研究であり、学習データの記憶現象が対象で推論システムの機構への貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T22:35:38+00:00",
+    "last_checked_at": "2026-12-10T22:35:38+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+    ],
+    "title": "Recognition, recall, and retention of few-shot memories in large language models"
+  },
+  "processed_at": "2026-12-10T22:35:38+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cb44962091f9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

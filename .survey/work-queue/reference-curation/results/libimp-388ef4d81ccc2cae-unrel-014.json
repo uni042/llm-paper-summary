@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-388ef4d81ccc2cae-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2311.12449",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2311.12449",
+    "identity_tokens": [
+      "arXiv:2311.12449"
+    ],
+    "reason": "スパイキングニューラルネットワークとTransformer注意を融合するニューロモルフィック音声処理HPCNeuroNetのアーキテクチャ応用であり、音声信号処理が主目的でLLM推論への貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T22:35:34+00:00",
+    "last_checked_at": "2026-12-10T22:35:34+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2302.13939-spikegpt-generative-pre-trained-language-model-with-spiking-neural-netwo.md"
+    ],
+    "title": "HPCNeuroNet: Advancing Neuromorphic Audio Signal Processing with Transformer-Enhanced Spiking Neural Networks"
+  },
+  "processed_at": "2026-12-10T22:35:34+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-388ef4d81ccc",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

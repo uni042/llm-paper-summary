@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8b112bcd8bdef26b-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2505.08736",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2505.08736",
+    "identity_tokens": [
+      "arXiv:2505.08736"
+    ],
+    "reason": "電子イオン衝突型加速器のチェレンコフ検出器入力を扱う核物理向け基盤モデルの試作であり、離散・連続データのトークン化も物理計測応用に特化したものでLLM推論システムへの貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T22:35:36+00:00",
+    "last_checked_at": "2026-12-10T22:35:36+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+    ],
+    "title": "Towards foundation models for experimental readout systems combining discrete and continuous data"
+  },
+  "processed_at": "2026-12-10T22:35:36+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8b112bcd8bde",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

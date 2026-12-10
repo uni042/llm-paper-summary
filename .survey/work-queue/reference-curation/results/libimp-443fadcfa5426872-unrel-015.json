@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-443fadcfa5426872-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2311.12065",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2311.12065",
+    "identity_tokens": [
+      "arXiv:2311.12065"
+    ],
+    "reason": "LLMをタスクプランナー、既製視覚モデルをツールとして少数ショット画像分類・セグメンテーションを行うエージェント応用であり、視覚タスクの解法であって推論システムへの貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T22:35:34+00:00",
+    "last_checked_at": "2026-12-10T22:35:34+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2020-2002.11985-compressing-large-scale-transformer-based-models-a-case-study-on-bert.md"
+    ],
+    "title": "Few-Shot Classification & Segmentation Using Large Language Models Agent"
+  },
+  "processed_at": "2026-12-10T22:35:34+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-443fadcfa542",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-388ef4d81ccc2cae-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:1810.05788",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:1810.05788",
+    "identity_tokens": [
+      "arXiv:1810.05788"
+    ],
+    "reason": "ラベルなしデータを用いるテキスト分類の半教師あり学習枠組みとして専門家/模倣者ネットワークの混合を提案する学習手法であり、推論時のMoEルーティングやLLM推論効率の研究ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T22:35:34+00:00",
+    "last_checked_at": "2026-12-10T22:35:34+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+    ],
+    "title": "Mixture of Expert/Imitator Networks: Scalable Semi-supervised Learning Framework"
+  },
+  "processed_at": "2026-12-10T22:35:34+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-388ef4d81ccc",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

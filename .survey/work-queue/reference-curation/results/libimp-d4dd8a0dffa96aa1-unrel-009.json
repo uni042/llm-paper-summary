@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d4dd8a0dffa96aa1-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2508.01245",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2508.01245",
+    "identity_tokens": [
+      "arXiv:2508.01245"
+    ],
+    "reason": "LLMの失敗様式に合わせた欠陥認識型の合成数学問題で数学能力を高めるWarriorMathは学習データ生成の枠組みであり、推論システムの実行機構ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T22:35:38+00:00",
+    "last_checked_at": "2026-12-10T22:35:38+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+    ],
+    "title": "WarriorMath: Enhancing the Mathematical Ability of Large Language Models with a Defect-aware Framework"
+  },
+  "processed_at": "2026-12-10T22:35:38+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d4dd8a0dffa9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

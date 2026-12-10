@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d4dd8a0dffa96aa1-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.10009",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.10009",
+    "identity_tokens": [
+      "arXiv:2510.10009"
+    ],
+    "reason": "複合クエリに対して複数クエリ展開をネイティブに行う探索エージェントをRLで訓練する研究であり、検索エージェントの学習が対象で推論システムの実行機構ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-10T22:35:38+00:00",
+    "last_checked_at": "2026-12-10T22:35:38+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+    ],
+    "title": "Beyond the limitation of a single query: Train your LLM for query expansion with Reinforcement Learning"
+  },
+  "processed_at": "2026-12-10T22:35:38+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d4dd8a0dffa9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

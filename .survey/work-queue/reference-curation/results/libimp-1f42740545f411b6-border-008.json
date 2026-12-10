@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1f42740545f411b6-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2502.06921",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2502.06921",
+    "identity_tokens": [
+      "arXiv:2502.06921"
+    ],
+    "reason": "不規則メモリアクセスと疎性で遅くなるGNNを資源制約NPU上で高性能実行するGraNNiteは推論実行システムの貢献を含むが、対象はGNNでありLLM推論への直接の適用は示されていないためborderlineとした。",
+    "first_checked_at": "2026-12-10T22:35:33+00:00",
+    "last_checked_at": "2026-12-10T22:35:33+00:00",
+    "linked_from": [
+      "papers/inference/19-inference-evaluation-benchmarking/2021-2111.00396-efficiently-modeling-long-sequences-with-structured-state-spaces.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "GraNNite: Enabling High-Performance Execution of Graph Neural Networks on Resource-Constrained Neural Processing Units"
+  },
+  "processed_at": "2026-12-10T22:35:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1f42740545f4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

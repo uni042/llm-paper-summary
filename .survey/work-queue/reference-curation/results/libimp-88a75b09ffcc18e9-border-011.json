@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-88a75b09ffcc18e9-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.07226",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.07226",
+    "identity_tokens": [
+      "arXiv:2611.07226"
+    ],
+    "reason": "残差ループTransformerでブロック出力全体でなく個別更新を読むLoopback構造を深さメモリ観点から解析するアーキテクチャ研究であり、パラメータ共有による効率と関わるが推論時のコスト・スループットへの具体化が要旨で弱いためborderlineとした。",
+    "first_checked_at": "2026-12-10T22:35:36+00:00",
+    "last_checked_at": "2026-12-10T22:35:36+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2405.21060-transformers-are-ssms-generalized-models-and-efficient-algorithms-throug.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Loopback Transformer: Towards a Unified View of Residual Looped Transformers"
+  },
+  "processed_at": "2026-12-10T22:35:36+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-88a75b09ffcc",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

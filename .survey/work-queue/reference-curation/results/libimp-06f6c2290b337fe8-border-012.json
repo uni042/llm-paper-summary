@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-06f6c2290b337fe8-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2111.13156",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2111.13156",
+    "identity_tokens": [
+      "arXiv:2111.13156"
+    ],
+    "reason": "スーパートークンで大域相互作用をモデル化しウィンドウ注意の計算効率を高める視覚Transformerの効率設計だが、対象は画像ViTでありLLM推論の注意機構への直接の適用・測定は要旨にないためborderlineとした。",
+    "first_checked_at": "2026-12-10T22:35:32+00:00",
+    "last_checked_at": "2026-12-10T22:35:32+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2020-2001.04451-reformer-the-efficient-transformer.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Global Interaction Modelling in Vision Transformer via Super Tokens"
+  },
+  "processed_at": "2026-12-10T22:35:32+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-06f6c2290b33",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

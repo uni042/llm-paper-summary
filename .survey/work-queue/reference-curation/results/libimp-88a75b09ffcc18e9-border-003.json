@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-88a75b09ffcc18e9-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.33517",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.33517",
+    "identity_tokens": [
+      "arXiv:2610.33517"
+    ],
+    "reason": "事前学習モデルを単一パスとループ推論の両対応にする重み共有の共同学習を扱い推論時の計算再利用に関わるが、貢献の中心はループ側学習による単一パス品質低下を抑える学習戦略であり推論システム機構としては薄いためborderlineとした。",
+    "first_checked_at": "2026-12-10T22:35:35+00:00",
+    "last_checked_at": "2026-12-10T22:35:35+00:00",
+    "linked_from": [
+      "papers/inference/19-inference-evaluation-benchmarking/2025-2502.05171-scaling-up-test-time-compute-with-latent-reasoning-a-recurrent-depth-app.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "One Model, Two Paths: Balancing Single-Pass and Looped Performance in Language Models"
+  },
+  "processed_at": "2026-12-10T22:35:36+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-88a75b09ffcc",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

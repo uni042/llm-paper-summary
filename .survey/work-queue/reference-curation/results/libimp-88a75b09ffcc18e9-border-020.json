@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-88a75b09ffcc18e9-border-020",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.40377",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.40377",
+    "identity_tokens": [
+      "arXiv:2611.40377"
+    ],
+    "reason": "推論ステップ単位の潜在状態をJEPA目的で予測するStepJEPAはCoTの逐語生成を潜在推論へ置き換え追加パラメータ1%未満をうたうが、要旨では推論トークン削減の実測より潜在推論パラダイムの提示が中心のためborderlineとした。",
+    "first_checked_at": "2026-12-10T22:35:36+00:00",
+    "last_checked_at": "2026-12-10T22:35:36+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2025-2506.18582-parallel-continuous-chain-of-thought-with-jacobi-iteration.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "StepJEPA: Step-Level Joint-Embedding Prediction as a Paradigm for Latent Reasoning in Language Models"
+  },
+  "processed_at": "2026-12-10T22:35:36+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-88a75b09ffcc",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
