@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "FZOO: Fast Zeroth-Order Optimizer for Fine-Tuning Large Language Models towards Adam-Scale Speed",
+      "source_url": "https://arxiv.org/abs/2506.09034",
+      "year": 2025,
+      "published": "2025-06-10",
+      "venue": "arXiv.org",
+      "citation_count": 25,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Fine-tuning large language models (LLMs) often faces GPU memory bottlenecks: the backward pass of first-order optimizers like Adam increases memory usage to more than 10 times the inference level (e.g., 633 GB for OPT-30B). Zeroth-order (ZO) optimizers avoid this cost by estimating gradients only from forward passes, yet existing methods like MeZO usually require many more steps to converge. Can this trade-off between speed and memory in ZO be fundamentally improved? Normalized-SGD demonstrates strong empirical performance with greater memory efficiency than Adam. In light of this, we introduce FZOO, a Fast Zeroth-Order Optimizer toward Adam-Scale Speed. FZOO reduces the total forward passes needed for convergence by employing batched one-sided estimates that adapt step sizes based on the standard deviation of batch losses. It also accelerates per-batch computation through the use of Rademacher random vector perturbations coupled with CUDA's parallel processing. Extensive experiments on diverse models, including RoBERTa-large, OPT (350M-66B), Phi-2, and Llama3, across 11 tasks validate FZOO's effectiveness. On average, FZOO outperforms MeZO by 3 percent in accuracy while requiring 3 times fewer forward passes. For RoBERTa-large, FZOO achieves average improvements of 5.6 percent in accuracy and an 18 times reduction in forward passes compared to MeZO, achieving convergence speeds comparable to Adam. We also provide theoretical analysis proving FZOO's formal equivalence to a normalized-SGD update rule and its convergence guarantees. FZOO integrates smoothly into PEFT techniques, enabling even larger memory savings. Overall, our results make single-GPU, high-speed, full-parameter fine-tuning practical and point toward future work on memory-efficient pre-training.",
+      "identifiers": [
+        "SemanticScholar:26ac49b49e54ed4fe609149210ca8ac4292eb641"
+      ],
+      "semantic_scholar_id": "26ac49b49e54ed4fe609149210ca8ac4292eb641",
+      "canonical_id": "arXiv:2506.09034",
+      "arxiv_id": "2506.09034",
+      "doi": "10.48550/arXiv.2506.09034",
+      "authors": [
+        "Si-Zhe Dang",
+        "Yang-Yang Guo",
+        "Yan-Jun Zhao",
+        "Hai-Shan Ye",
+        "Xiao-Dong Zheng",
+        "Guang Dai",
+        "I. Tsang"
+      ],
+      "priority": 25,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 25,
+        "citation_count": 25,
+        "total": 25,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 548,
+        "matched_prestigious_venue": null
+      },
+      "reason": "FZOO: 大規模LLMファインチューニングのメモリ壁に対し、バッチ損失標準偏差適応ステップとRademacher摂動＋CUDA並列化でMeZO比大幅少ステップ・高速収束を実現するゼロ次最適化器。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "title": "Peek2: Regex-free Byte-level Byte-Pair Encoding Pretokenizer for LLM Inference on Edge Devices",
+      "source_url": "https://arxiv.org/abs/2601.05833",
+      "year": 2026,
+      "published": "2026-01-09",
+      "venue": "Annual Meeting of the Association for Computational Linguistics",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Pretokenization is a crucial, sequential pass in Byte-level BPE tokenizers, yet little work has been done to optimize it for edge-side inference. Our proposed new implementation, Peek2, serves as a drop-in replacement for cl100k-like pretokenizers used in GPT-3, LLaMa-3, and Qwen-2.5. After breaking down and analyzing the logic of the original cl100k pretokenizer, we introduced a new pretokenization algorithm with linear time complexity and constant, trivial memory usage, suited for edge scenarios. Test results show that it increases microbenchmarking throughput by up to $ 2.48\\times $ and delivers a $ 1.14\\times $ improvement in overall throughput across the entire Byte-level BPE encoding process, depending on the dataset, while providing identical results as the baseline Regex-based tokenizer.",
+      "identifiers": [
+        "SemanticScholar:2aa53b428b9f860109818c128aa455074c62ba43"
+      ],
+      "semantic_scholar_id": "2aa53b428b9f860109818c128aa455074c62ba43",
+      "canonical_id": "arXiv:2601.05833",
+      "arxiv_id": "2601.05833",
+      "doi": "10.18653/v1/2026.acl-srw.10",
+      "authors": [
+        "Zai Liu",
+        "I. Klampanos"
+      ],
+      "priority": 20,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 10,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 20,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 335,
+        "matched_prestigious_venue": "Association for Computational Linguistics"
+      },
+      "reason": "Peek2: エッジデバイス上のLLM推論前処理でボトルネックとなるcl100k系正規表現プリトークナイザを線形時間・定数メモリの無正規表現アルゴリズムで置換し全体BPE符号化を1.14倍高速化。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "worklist_discovery_review"
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-1615de6f9358",
+    "round": "libimp-1615de6f93585ff8-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 2,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-1615de6f93585ff8-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-1615de6f93585ff8-pre01.json",
+    "receipt": "sha256:8aefd650b59293d2387c2f2729ef1b749852ad528f97fa1c2b8f40bcd9909af9"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-1615de6f9358",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
