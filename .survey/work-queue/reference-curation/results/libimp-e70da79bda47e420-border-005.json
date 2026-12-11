@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e70da79bda47e420-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2405.20654",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2405.20654",
+    "identity_tokens": [
+      "arXiv:2405.20654"
+    ],
+    "reason": "要旨は「Passage-specific Prompt Tuning for Passage Reranking in Question Answering with Large Language Models」について、Effective passage retrieval and reranking methods have been widely utilized to identify suitable candidates in open-domain question answering tasks, recent studies have resorted to LLMs for reranking the retrieved passag という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+    "first_checked_at": "2026-12-11T04:18:05+00:00",
+    "last_checked_at": "2026-12-11T04:18:05+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2304.08467-learning-to-compress-prompts-with-gist-tokens.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Passage-specific Prompt Tuning for Passage Reranking in Question Answering with Large Language Models"
+  },
+  "processed_at": "2026-12-11T04:18:05+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e70da79bda47",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

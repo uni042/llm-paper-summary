@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b6d10602b81e7f64-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2511.16940",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2511.16940",
+    "identity_tokens": [
+      "arXiv:2511.16940"
+    ],
+    "reason": "要旨は「MultiPriv: Benchmarking Individual-Level Privacy Reasoning in Vision-Language Models」について、Modern Vision-Language Models (VLMs) pose significant individual-level privacy risks by linking fragmented multimodal data to identifiable individuals through hierarchical chain-of-thought reasoning. という内容で、主眼は応用・評価・学習・能力そのものであり、LLM推論の実行機構・メモリ・スケジューリング等への直接貢献は要旨に確認できない。",
+    "first_checked_at": "2026-12-11T04:18:04+00:00",
+    "last_checked_at": "2026-12-11T04:18:04+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2508.18265-internvl3-5-advancing-open-source-multimodal-models-in-versatility-reaso.md"
+    ],
+    "title": "MultiPriv: Benchmarking Individual-Level Privacy Reasoning in Vision-Language Models"
+  },
+  "processed_at": "2026-12-11T04:18:04+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b6d10602b81e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

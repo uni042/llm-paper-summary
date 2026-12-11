@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-64c99e92b6c2989b-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:1909.05182",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:1909.05182",
+    "identity_tokens": [
+      "arXiv:1909.05182"
+    ],
+    "reason": "要旨は「Sentinel: Runtime Data Management on Heterogeneous Main MemorySystems for Deep Learning」について、Software-managed heterogeneous memory (HM) provides a promising solution to increase memory capacity and cost efficiency. という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+    "first_checked_at": "2026-12-11T04:18:01+00:00",
+    "last_checked_at": "2026-12-11T04:18:01+00:00",
+    "linked_from": [
+      "papers/inference/15-inference-simulation-emulation/2017-1712.05889-ray-a-distributed-framework-for-emerging-ai-applications.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Sentinel: Runtime Data Management on Heterogeneous Main MemorySystems for Deep Learning"
+  },
+  "processed_at": "2026-12-11T04:18:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-64c99e92b6c2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

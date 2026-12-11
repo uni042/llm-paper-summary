@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-64db3ba56bdd4742-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2504.01789",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2504.01789",
+    "identity_tokens": [
+      "arXiv:2504.01789"
+    ],
+    "reason": "要旨は「OpenThaiGPT 1.6 and R1: Thai-Centric Open Source and Reasoning Large Language Models」について、We present OpenThaiGPT 1.6 and R1 (OTG-1.6 and OTG-R1), Thai-centric Large Language Models (LLMs) developed through distinct methodologies to enhance generalization and reasoning capabilities. という内容で、主眼は応用・評価・学習・能力そのものであり、LLM推論の実行機構・メモリ・スケジューリング等への直接貢献は要旨に確認できない。",
+    "first_checked_at": "2026-12-11T04:18:01+00:00",
+    "last_checked_at": "2026-12-11T04:18:01+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2022-2207.00032-deepspeed-inference-enabling-efficient-inference-of-transformer-models-at-unprecedented-scale.md"
+    ],
+    "title": "OpenThaiGPT 1.6 and R1: Thai-Centric Open Source and Reasoning Large Language Models"
+  },
+  "processed_at": "2026-12-11T04:18:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-64db3ba56bdd",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

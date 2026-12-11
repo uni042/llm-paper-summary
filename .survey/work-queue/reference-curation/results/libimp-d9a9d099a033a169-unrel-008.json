@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d9a9d099a033a169-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2505.15024",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2505.15024",
+    "identity_tokens": [
+      "arXiv:2505.15024"
+    ],
+    "reason": "要旨は「Diagnosing our datasets: How does my language model learn clinical information?」について、Large language models (LLMs) have performed well across various clinical natural language processing tasks, despite not being directly trained on electronic health record (EHR) data. という内容で、主眼は応用・評価・学習・能力そのものであり、LLM推論の実行機構・メモリ・スケジューリング等への直接貢献は要旨に確認できない。",
+    "first_checked_at": "2026-12-11T04:18:04+00:00",
+    "last_checked_at": "2026-12-11T04:18:04+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2401.17377-infini-gram-scaling-unbounded-n-gram-language-models-to-a-trillion-token.md"
+    ],
+    "title": "Diagnosing our datasets: How does my language model learn clinical information?"
+  },
+  "processed_at": "2026-12-11T04:18:04+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d9a9d099a033",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

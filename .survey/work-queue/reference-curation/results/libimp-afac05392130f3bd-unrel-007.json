@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-afac05392130f3bd-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2511.09865",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2511.09865",
+    "identity_tokens": [
+      "arXiv:2511.09865"
+    ],
+    "reason": "要旨は「In-Token Rationality Optimization: Towards Accurate and Concise LLM Reasoning via Self-Feedback」について、Training Large Language Models (LLMs) for chain-of-thought reasoning presents a significant challenge: supervised fine-tuning on a single \"golden\" rationale hurts generalization as it penalizes equally valid alternatives という内容で、主眼は応用・評価・学習・能力そのものであり、LLM推論の実行機構・メモリ・スケジューリング等への直接貢献は要旨に確認できない。",
+    "first_checked_at": "2026-12-11T04:18:03+00:00",
+    "last_checked_at": "2026-12-11T04:18:03+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2412.13171-compressed-chain-of-thought-efficient-reasoning-through-dense-representa.md"
+    ],
+    "title": "In-Token Rationality Optimization: Towards Accurate and Concise LLM Reasoning via Self-Feedback"
+  },
+  "processed_at": "2026-12-11T04:18:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-afac05392130",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

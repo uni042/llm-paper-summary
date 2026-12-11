@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f5a1ddd4b232af21-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2506.17125",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2506.17125",
+    "identity_tokens": [
+      "arXiv:2506.17125"
+    ],
+    "reason": "要旨は「Large Language Model Unlearning for Source Code」について、While Large Language Models (LLMs) excel at code generation, their inherent tendency toward verbatim memorization of training data introduces critical risks like copyright infringement, insecure emission, and deprecated  という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+    "first_checked_at": "2026-12-11T04:18:05+00:00",
+    "last_checked_at": "2026-12-11T04:18:05+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2022-2203.07814-competition-level-code-generation-with-alphacode.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Large Language Model Unlearning for Source Code"
+  },
+  "processed_at": "2026-12-11T04:18:05+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f5a1ddd4b232",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
