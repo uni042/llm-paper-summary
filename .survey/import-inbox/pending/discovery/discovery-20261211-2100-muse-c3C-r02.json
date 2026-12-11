@@ -1,0 +1,1372 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261211-2100-c3C-r02",
+ "reference_main_sha": "f61063135cddcc8cefe23370a1ba52a958097409",
+ "record_count": 80,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2505.20154",
+   "identity_tokens": [
+    "arXiv:2505.20154"
+   ],
+   "title": "UORA: Uniform Orthogonal Reinitialization Adaptation in Parameter-Efficient Fine-Tuning of Large Models",
+   "reason": "UORAは直交再初期化を補間するLLM向けPEFT手法であり、対象は学習側の適応で推論システムへの貢献は確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2505.20154",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2023-2306.02379-modular-transformers-compressing-transformers-into-modularized-layers-fo.md"
+   ],
+   "worklist_rank": 364
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1186/s13073-023-01204-4",
+   "identity_tokens": [
+    "DOI:10.1186/s13073-023-01204-4"
+   ],
+   "title": "Mutation-Attention (MuAt): deep representation learning of somatic mutations for tumour typing and subtyping",
+   "reason": "Mutation-Attentionは体細胞変異の表現学習で腫瘍型・亜型を分類する医療応用であり、LLM推論システムへの貢献は確認できないためunrelatedとした。",
+   "source_url": "https://doi.org/10.1186/s13073-023-01204-4",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2020-2001.04451-reformer-the-efficient-transformer.md"
+   ],
+   "worklist_rank": 365
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2401.09135",
+   "identity_tokens": [
+    "arXiv:2401.09135"
+   ],
+   "title": "Asynchronous Local-SGD Training for Language Modeling",
+   "reason": "非同期Local-SGDによる言語モデル学習の実証研究であり、対象は分散学習の挙動で推論システムへの貢献は確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2401.09135",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/01-offload-hierarchical-memory/2022-2209.01188-petals-collaborative-inference-and-fine-tuning-of-large-models.md"
+   ],
+   "worklist_rank": 366
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2104.06865",
+   "identity_tokens": [
+    "arXiv:2104.06865"
+   ],
+   "title": "Efficient conformer-based speech recognition with linear attention",
+   "reason": "線形自己注意でConformer音声認識の注意計算量を二乗から線形へ下げる効率化モデルだが、対象は音声認識モデルでありLLM推論システムへの直接貢献は限定的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2104.06865",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2020-2009.14794-rethinking-attention-with-performers.md"
+   ],
+   "worklist_rank": 367
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2402.18766",
+   "identity_tokens": [
+    "arXiv:2402.18766"
+   ],
+   "title": "Advancing Generative AI for Portuguese with Open Decoder Gervásio PT*",
+   "reason": "Gervásio PT*はポルトガル語向けにLLaMA 2を追加学習したオープンデコーダモデルの報告であり、対象はモデル構築・学習で推論システムへの貢献は確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2402.18766",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+   ],
+   "worklist_rank": 368
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1145/3696410.3714608",
+   "identity_tokens": [
+    "DOI:10.1145/3696410.3714608"
+   ],
+   "title": "Decoupling Knowledge and Context: An Efficient and Effective Retrieval Augmented Generation Framework via Cross Attention",
+   "reason": "知識と文脈を分離するRAG枠組みは知識注入による長文脈化が自己注意の二乗計算量で推論時間を増やす問題を扱うが、主目的はRAGの回答性能であり推論システム機構としての具体性は要旨上限定的なためborderlineとした。",
+   "source_url": "https://doi.org/10.1145/3696410.3714608",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2023-2305.13245-gqa.md"
+   ],
+   "worklist_rank": 369
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.3390/aerospace9090516",
+   "identity_tokens": [
+    "DOI:10.3390/aerospace9090516"
+   ],
+   "title": "Clustering Federated Learning for Bearing Fault Diagnosis in Aerospace Applications with a Self-Attention Mechanism",
+   "reason": "自己注意付きクラスタリング連合学習による航空宇宙軸受の故障診断であり、対象は産業診断応用でLLM推論システムへの貢献は確認できないためunrelatedとした。",
+   "source_url": "https://doi.org/10.3390/aerospace9090516",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2020-2001.04451-reformer-the-efficient-transformer.md"
+   ],
+   "worklist_rank": 370
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2406.14833",
+   "identity_tokens": [
+    "arXiv:2406.14833"
+   ],
+   "title": "Efficient Continual Pre-training by Mitigating the Stability Gap",
+   "reason": "安定性ギャップを緩和する効率的継続事前学習の研究であり、対象は学習側のドメイン適応で推論システムへの貢献は確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2406.14833",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2023-2307.08691-flashattention-2.md"
+   ],
+   "worklist_rank": 371
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2502.06217",
+   "identity_tokens": [
+    "arXiv:2502.06217"
+   ],
+   "title": "Examining False Positives under Inference Scaling for Mathematical Reasoning",
+   "reason": "推論スケーリング下の数学推論における偽陽性を検証する評価研究であり、対象は評価の信頼性で推論システムの機構への貢献は確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2502.06217",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+   ],
+   "worklist_rank": 372
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/TC.2024.3441860",
+   "identity_tokens": [
+    "DOI:10.1109/TC.2024.3441860"
+   ],
+   "title": "Edge-MPQ: Layer-Wise Mixed-Precision Quantization With Tightly Integrated Versatile Inference Units for Edge Computing",
+   "reason": "Edge-MPQは層別混合精度量子化と多用途推論ユニットを密結合したエッジ向け量子化手法だが、対象はDNN一般のエッジ推論でありLLM推論への直接適用は要旨上確認できないためborderlineとした。",
+   "source_url": "https://doi.org/10.1109/TC.2024.3441860",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2022-2211.10438-smoothquant-accurate-and-efficient-post-training-quantization-for-large-language-models.md"
+   ],
+   "worklist_rank": 374
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.3390/electronics13101922",
+   "identity_tokens": [
+    "DOI:10.3390/electronics13101922"
+   ],
+   "title": "A Multimodal Sentiment Analysis Approach Based on a Joint Chained Interactive Attention Mechanism",
+   "reason": "結合連鎖型対話注意によるマルチモーダル感情分析であり、対象は感情認識タスクでLLM推論システムへの貢献は確認できないためunrelatedとした。",
+   "source_url": "https://doi.org/10.3390/electronics13101922",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2020-2006.03236-funnel-transformer-filtering-out-sequential-redundancy-for-efficient-lan.md"
+   ],
+   "worklist_rank": 375
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2210.02849",
+   "identity_tokens": [
+    "arXiv:2210.02849"
+   ],
+   "title": "XDoc: Unified Pre-training for Cross-Format Document Understanding",
+   "reason": "XDocは複数形式文書の理解を単一モデルで行う統一事前学習であり、対象はモデル事前学習で推論システムへの貢献は確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2210.02849",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2020-2008.02496-convbert-improving-bert-with-span-based-dynamic-convolution.md"
+   ],
+   "worklist_rank": 376
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2503.05318",
+   "identity_tokens": [
+    "arXiv:2503.05318"
+   ],
+   "title": "Uncertainty-Aware Decoding with Minimum Bayes Risk",
+   "reason": "不確実性を考慮したMinimum Bayes Riskデコーディングはモデル不確実性を生成選択へ組み込むデコーディング手法だが、目的は生成品質であり推論システムの効率・配信への貢献は薄いためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2503.05318",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2024-2402.04251-linear-time-minimum-bayes-risk-decoding-with-reference-aggregation.md"
+   ],
+   "worklist_rank": 377
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2407.03779",
+   "identity_tokens": [
+    "arXiv:2407.03779"
+   ],
+   "title": "Sheaf Discovery with Joint Computation Graph Pruning and Flexible Granularity",
+   "reason": "DiscoGPは計算グラフ枝刈りで言語モデル内の機能回路（sheaf）を抽出する解釈可能性フレームワークであり、枝刈りは解析手段で推論効率化が目的ではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2407.03779",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2022-2203.14680-transformer-feed-forward-layers-build-predictions-by-promoting-concepts-.md"
+   ],
+   "worklist_rank": 379
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2506.20332",
+   "identity_tokens": [
+    "arXiv:2506.20332"
+   ],
+   "title": "Mobile-R1: Towards Interactive Capability for VLM-Based Mobile Agent via Systematic Training",
+   "reason": "Mobile-R1はGRPO等の体系的学習でVLMモバイルエージェントの対話能力を高める学習研究であり、対象はエージェントの学習で推論システムへの貢献は確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2506.20332",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/04-conditional-computation/2024-2411.17465-showui-one-vision-language-action-model-for-gui-visual-agent.md",
+    "papers/inference/99-other-inference-systems/2024-2411.17465-showui-one-vision-language-action-model-for-gui-visual-agent.md"
+   ],
+   "worklist_rank": 380
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2010.04950",
+   "identity_tokens": [
+    "arXiv:2010.04950"
+   ],
+   "title": "A Model Compression Method With Matrix Product Operators for Speech Enhancement",
+   "reason": "行列積演算子による音声強調DNNのモデル圧縮はオンデバイス配置を目的とする圧縮だが、対象は音声強調という特定応用でありLLM推論への直接貢献は限定的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2010.04950",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2019-1901.10787-tensorized-embedding-layers-for-efficient-model-compression.md"
+   ],
+   "worklist_rank": 381
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2307.02053",
+   "identity_tokens": [
+    "arXiv:2307.02053"
+   ],
+   "title": "Flacuna: Unleashing the Problem Solving Power of Vicuna using FLAN Fine-Tuning",
+   "reason": "FlacunaはFLAN微調整でVicunaの問題解決力を引き出す技術報告であり、対象は学習側の検討で推論システムへの貢献は確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2307.02053",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2022-2203.07814-competition-level-code-generation-with-alphacode.md"
+   ],
+   "worklist_rank": 383
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/TCSI.2023.3277247",
+   "identity_tokens": [
+    "DOI:10.1109/TCSI.2023.3277247"
+   ],
+   "title": "High-Precision Method and Architecture for Base-2 Softmax Function in DNN Training",
+   "reason": "base-2 softmaxの高精度計算手法とアーキテクチャはDNN学習ハードウェア向けであり、対象は学習側の演算回路で推論システムへの貢献は確認できないためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/TCSI.2023.3277247",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/08-edge-on-device-llm-systems/2021-2103.02800-hardware-acceleration-of-fully-quantized-bert-for-efficient-natural-lang.md"
+   ],
+   "worklist_rank": 384
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:1905.06596",
+   "identity_tokens": [
+    "arXiv:1905.06596"
+   ],
+   "title": "Joint Source-Target Self Attention with Locality Constraints",
+   "reason": "局所性制約付きソース・ターゲット自己注意はニューラル機械翻訳のモデルアーキテクチャ研究であり、対象は翻訳モデル設計で推論システムへの貢献は確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/1905.06596",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/11-llm-serving-scheduling-disaggregation/2019-1901.10430-pay-less-attention-with-lightweight-and-dynamic-convolutions.md"
+   ],
+   "worklist_rank": 385
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2503.10183",
+   "identity_tokens": [
+    "arXiv:2503.10183"
+   ],
+   "title": "Through the Magnifying Glass: Adaptive Perception Magnification for Hallucination-Free VLM Decoding",
+   "reason": "Perception Magnifierは関連視覚トークンを反復的に分離・拡大するVLMデコーディング手法だが、目的は幻覚のない生成品質であり推論システムの効率・配信への貢献は薄いためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2503.10183",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/07-kv-cache-optimization-compression/2023-2309.17453-streamingllm.md"
+   ],
+   "worklist_rank": 386
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.02630",
+   "identity_tokens": [
+    "arXiv:2510.02630"
+   ],
+   "title": "HyperAdaLoRA: Accelerating LoRA Rank Allocation During Training via Hypernetworks without Sacrificing Performance",
+   "reason": "HyperAdaLoRAはハイパーネットワークでLoRAランク配分を学習中に加速するPEFT手法であり、対象は学習側で推論システムへの貢献は確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2510.02630",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/07-kv-cache-optimization-compression/2026-2508.09001-retrospective-sparse-attention-for-efficient-long-context-generation.md"
+   ],
+   "worklist_rank": 387
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2306.16133",
+   "identity_tokens": [
+    "arXiv:2306.16133"
+   ],
+   "title": "Training Deep Surrogate Models with Large Scale Online Learning",
+   "reason": "大規模オンライン学習による深層サロゲートモデルの訓練はPDEソルバ代替モデルの学習工程の研究であり、LLM推論システムへの貢献は確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2306.16133",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+   ],
+   "worklist_rank": 389
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2505.14824",
+   "identity_tokens": [
+    "arXiv:2505.14824"
+   ],
+   "title": "Tracing Multilingual Factual Knowledge Acquisition in Pretraining",
+   "reason": "事前学習中の多言語事実知識獲得をOLMo-7Bで追跡する分析研究であり、対象は学習過程の理解で推論システムへの貢献は確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2505.14824",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2024-2401.17377-infini-gram-scaling-unbounded-n-gram-language-models-to-a-trillion-token.md"
+   ],
+   "worklist_rank": 390
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1145/3673038.3673108",
+   "identity_tokens": [
+    "DOI:10.1145/3673038.3673108"
+   ],
+   "title": "Jigsaw: Accelerating SpMM with Vector Sparsity on Sparse Tensor Core",
+   "reason": "Jigsawはベクトルスパース性を持つSpMMをGPUスパーステンソルコアで高速化する手法で、枝刈りモデルの推論カーネルに使えるが対象は汎用深層学習の演算でありLLM推論への直接適用は要旨上限定的なためborderlineとした。",
+   "source_url": "https://doi.org/10.1145/3673038.3673108",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/13-sparse-attention/2022-2203.00091-dynamic-n-m-fine-grained-structured-sparse-attention-mechanism.md"
+   ],
+   "worklist_rank": 391
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2011.10036",
+   "identity_tokens": [
+    "arXiv:2011.10036"
+   ],
+   "title": "On the Dynamics of Training Attention Models",
+   "reason": "注意モデルの学習ダイナミクスを単純な分類課題で理論解析する研究であり、機構の提案ではなく推論システムへの貢献は確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2011.10036",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2019-1905.09418-analyzing-multi-head-self-attention-specialized-heads-do-the-heavy-lifti.md"
+   ],
+   "worklist_rank": 392
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2306.16922",
+   "identity_tokens": [
+    "arXiv:2306.16922"
+   ],
+   "title": "The Expressive Leaky Memory Neuron: an Efficient and Expressive Phenomenological Neuron Model Can Solve Long-Horizon Tasks",
+   "reason": "Expressive Leaky Memory Neuronは皮質ニューロンの入出力を再現する現象論的ニューロンモデルであり、対象は神経科学モデリングでLLM推論システムへの貢献は確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2306.16922",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/19-inference-evaluation-benchmarking/2021-2111.00396-efficiently-modeling-long-sequences-with-structured-state-spaces.md"
+   ],
+   "worklist_rank": 393
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2507.15807",
+   "identity_tokens": [
+    "arXiv:2507.15807"
+   ],
+   "title": "True Multimodal In-Context Learning Needs Attention to the Visual Context",
+   "reason": "マルチモーダル文脈内学習が視覚文脈を無視する傾向を分析する研究であり、対象はMLLMの能力分析で推論システムの機構への貢献は確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2507.15807",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2024-2406.07588-aim-let-any-multimodal-large-language-models-embrace-efficient-in-contex.md"
+   ],
+   "worklist_rank": 395
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ICCVW60793.2023.00155",
+   "identity_tokens": [
+    "DOI:10.1109/ICCVW60793.2023.00155"
+   ],
+   "title": "Single-Shot Pruning for Pre-trained Models: Rethinking the Importance of Magnitude Pruning",
+   "reason": "Single-Shot Pruningは微調整前に大規模事前学習モデルを圧縮する単発枝刈りだが、対象は視覚Transformer中心の汎用圧縮でありLLM推論への直接適用は要旨上確認できないためborderlineとした。",
+   "source_url": "https://doi.org/10.1109/ICCVW60793.2023.00155",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2019-1905.09418-analyzing-multi-head-self-attention-specialized-heads-do-the-heavy-lifti.md"
+   ],
+   "worklist_rank": 396
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.52202/075280-2850",
+   "identity_tokens": [
+    "DOI:10.52202/075280-2850"
+   ],
+   "title": "BayesTune: Bayesian Sparse Deep Model Fine-tuning",
+   "reason": "BayesTuneはベイズ的にスパースな微調整パラメータ選択を行う基盤モデル適応手法であり、対象は学習側で推論システムへの貢献は確認できないためunrelatedとした。",
+   "source_url": "https://doi.org/10.52202/075280-2850",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2021-2109.04838-block-pruning-for-faster-transformers.md"
+   ],
+   "worklist_rank": 397
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2405.13300",
+   "identity_tokens": [
+    "arXiv:2405.13300"
+   ],
+   "title": "FAITH: Frequency-domain Attention In Two Horizons for Time Series Forecasting",
+   "reason": "FAITHは周波数領域注意による時系列予測モデルであり、対象は予測タスクでLLM推論システムへの貢献は確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2405.13300",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2020-2001.04451-reformer-the-efficient-transformer.md"
+   ],
+   "worklist_rank": 398
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2409.10277",
+   "identity_tokens": [
+    "arXiv:2409.10277"
+   ],
+   "title": "Cognitive Kernel: An Open-source Agent System towards Generalist Autopilots",
+   "reason": "Cognitive Kernelは汎用オートパイロットを目指すオープンソースエージェントシステムであり、主目的はエージェントのタスク遂行能力で推論システムの効率・配信機構への貢献は要旨に確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2409.10277",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+   ],
+   "worklist_rank": 399
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2412.15712",
+   "identity_tokens": [
+    "arXiv:2412.15712"
+   ],
+   "title": "Contrastive Learning for Task-Independent SpeechLLM-Pretraining",
+   "reason": "タスク非依存SpeechLLM事前学習の対照学習手法であり、対象は音声モデルの事前学習で推論システムへの貢献は確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2412.15712",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/09-kernel-runtime-compilation/2024-2411.00774-freeze-omni-a-smart-and-low-latency-speech-to-speech-dialogue-model-with.md"
+   ],
+   "worklist_rank": 400
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2506.12446",
+   "identity_tokens": [
+    "arXiv:2506.12446"
+   ],
+   "title": "From Outcomes to Processes: Guiding PRM Learning from ORM for Inference-Time Alignment",
+   "reason": "推論時アライメントにおける過程報酬モデルの導入は報酬誘導探索の粒度不一致を扱い推論時計算の使い方に関係するが、主目的はアライメント品質であり推論システム機構への貢献は限定的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2506.12446",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2024-2410.20290-fast-best-of-n-decoding-via-speculative-rejection.md"
+   ],
+   "worklist_rank": 401
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2604.08046",
+   "identity_tokens": [
+    "arXiv:2604.08046"
+   ],
+   "title": "Guaranteeing Knowledge Integration with Joint Decoding for Retrieval-Augmented Generation",
+   "reason": "GuarantRAGは推論と証拠統合を分離する共同デコーディングでRAGの知識統合を保証する枠組みであり、デコーディングには関係するが主目的は回答の正確性で推論効率への貢献は薄いためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2604.08046",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2024-2403.05676-piperag-fast-retrieval-augmented-generation-via-algorithm-system-co-desi.md"
+   ],
+   "worklist_rank": 402
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2608.27924",
+   "identity_tokens": [
+    "arXiv:2608.27924"
+   ],
+   "title": "What Makes Agent Memory Useful for Reliable Unanswerable Question Handling?",
+   "reason": "エージェントメモリが回答不能質問の扱いに与える影響の系統的研究であり、対象はメモリ手法の評価で機構の提案ではなく推論システムへの貢献は確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2608.27924",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/09-kernel-runtime-compilation/2025-2512.18746-memevolve-meta-evolution-of-agent-memory-systems.md"
+   ],
+   "worklist_rank": 404
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2610.23892",
+   "identity_tokens": [
+    "arXiv:2610.23892"
+   ],
+   "title": "EMMA: Event-Driven Multimodal Memory System with Multi-Agent Retrieval",
+   "reason": "EMMAは意味イベント単位でマルチモーダルメモリを組織化し長尺動画理解でMLLMの文脈窓制約を回避するメモリシステムだが、対象は動画理解応用でありLLM推論基盤への直接貢献は限定的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2610.23892",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/04-conditional-computation/2025-2503.12559-adaretake-adaptive-redundancy-reduction-to-perceive-longer-for-video-lan.md"
+   ],
+   "worklist_rank": 405
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.3390/sym15051019",
+   "identity_tokens": [
+    "DOI:10.3390/sym15051019"
+   ],
+   "title": "Efficient Multi-Source Self-Attention Data Fusion for FDIA Detection in Smart Grid",
+   "reason": "スマートグリッドの偽データ注入攻撃検出のための多源自己注意データ融合であり、対象は電力セキュリティ応用でLLM推論システムへの貢献は確認できないためunrelatedとした。",
+   "source_url": "https://doi.org/10.3390/sym15051019",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2019-1911.02972-blockwise-self-attention-for-long-document-understanding.md"
+   ],
+   "worklist_rank": 406
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2205.09735",
+   "identity_tokens": [
+    "arXiv:2205.09735"
+   ],
+   "title": "Foundation Posteriors for Approximate Probabilistic Inference",
+   "reason": "Foundation Posteriorsは確率プログラムの事後推論をマスク言語モデリングとして定式化する研究であり、ここでの推論は統計的推論でLLM推論システムへの貢献は確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2205.09735",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2019-1905.09418-analyzing-multi-head-self-attention-specialized-heads-do-the-heavy-lifti.md"
+   ],
+   "worklist_rank": 407
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2304.14082",
+   "identity_tokens": [
+    "arXiv:2304.14082"
+   ],
+   "title": "JaxPruner: A concise library for sparsity research",
+   "reason": "JaxPrunerは枝刈りとスパース学習の研究用ライブラリであり、モデル圧縮研究の基盤ではあるが対象は研究支援ツールでLLM推論への直接の技術的貢献は限定的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2304.14082",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2021-2102.08124-accelerated-sparse-neural-training-a-provable-and-efficient-method-to-fi.md"
+   ],
+   "worklist_rank": 408
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/CVPRW56347.2022.00311",
+   "identity_tokens": [
+    "DOI:10.1109/CVPRW56347.2022.00311"
+   ],
+   "title": "Simulated Quantization, Real Power Savings",
+   "reason": "シミュレーション量子化による実電力削減は低ビット量子化を高ビットハードウェア上で模倣してNN推論の消費電力を下げる手法だが、対象は汎用NNアクセラレータでありLLM推論への直接適用は確認できないためborderlineとした。",
+   "source_url": "https://doi.org/10.1109/CVPRW56347.2022.00311",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/08-edge-on-device-llm-systems/2022-2203.11086-overcoming-oscillations-in-quantization-aware-training.md"
+   ],
+   "worklist_rank": 410
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/TED.2022.3233292",
+   "identity_tokens": [
+    "DOI:10.1109/TED.2022.3233292"
+   ],
+   "title": "A Multilayer Neural Accelerator With Binary Activations Based on Phase-Change Memory",
+   "reason": "相変化メモリに基づく二値活性化の多層ニューラルアクセラレータはインメモリ計算による推論ハードウェアだが、対象は汎用NNチップでありLLM推論への直接貢献は限定的なためborderlineとした。",
+   "source_url": "https://doi.org/10.1109/TED.2022.3233292",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2021-2101.01321-i-bert-integer-only-bert-quantization.md"
+   ],
+   "worklist_rank": 411
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.21437/interspeech.2022-164",
+   "identity_tokens": [
+    "DOI:10.21437/interspeech.2022-164"
+   ],
+   "title": "Local Context-aware Self-attention for Continuous Sign Language Recognition",
+   "reason": "連続手話認識のための局所文脈配慮型自己注意であり、対象は手話認識タスクでLLM推論システムへの貢献は確認できないためunrelatedとした。",
+   "source_url": "https://doi.org/10.21437/interspeech.2022-164",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2019-1905.07799-adaptive-attention-span-in-transformers.md"
+   ],
+   "worklist_rank": 412
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2302.03965",
+   "identity_tokens": [
+    "arXiv:2302.03965"
+   ],
+   "title": "Dual-interest Factorization-heads Attention for Sequential Recommendation",
+   "reason": "二重関心因子化ヘッド注意による逐次推薦であり、対象は推薦応用でLLM推論システムへの貢献は確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2302.03965",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2019-1905.09418-analyzing-multi-head-self-attention-specialized-heads-do-the-heavy-lifti.md"
+   ],
+   "worklist_rank": 413
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2505.16322",
+   "identity_tokens": [
+    "arXiv:2505.16322"
+   ],
+   "title": "AdaSTaR: Adaptive Data Sampling for Training Self-Taught Reasoners",
+   "reason": "AdaSTaRは自己教示推論器の学習データサンプリングを適応化する学習手法であり、対象は学習側で推論システムへの貢献は確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2505.16322",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/19-inference-evaluation-benchmarking/2025-2503.16419-stop-overthinking-a-survey-on-efficient-reasoning-for-large-language-mod.md"
+   ],
+   "worklist_rank": 414
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2509.10439",
+   "identity_tokens": [
+    "arXiv:2509.10439"
+   ],
+   "title": "Understanding Outer Optimizers in Local SGD: Learning Rates, Momentum, and Acceleration",
+   "reason": "Local SGDの外部オプティマイザに関する学習率・運動量の理論研究であり、対象は分散学習で推論システムへの貢献は確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2509.10439",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/01-offload-hierarchical-memory/2022-2209.01188-petals-collaborative-inference-and-fine-tuning-of-large-models.md"
+   ],
+   "worklist_rank": 415
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ic-ETITE47903.2020.142",
+   "identity_tokens": [
+    "DOI:10.1109/ic-ETITE47903.2020.142"
+   ],
+   "title": "Comparison of Performance of Parallel Computation of CPU Cores on CNN model",
+   "reason": "CNNモデルのCPUコア並列計算性能の比較プロジェクトであり、対象は画像分類の並列実行の初等的比較でLLM推論システムへの技術的貢献は要旨に確認できないためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/ic-ETITE47903.2020.142",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/15-inference-simulation-emulation/2017-1712.05889-ray-a-distributed-framework-for-emerging-ai-applications.md"
+   ],
+   "worklist_rank": 417
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.48550/arXiv.2405.16847",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2405.16847"
+   ],
+   "title": "TokenUnify: Scalable Autoregressive Visual Pre-training with Mixture Token Prediction",
+   "reason": "TokenUnifyは電子顕微鏡ボリュームのニューロン分割に向けた階層的予測符号化の事前学習であり、対象は医用画像分割応用でLLM推論システムへの貢献は確認できないためunrelatedとした。",
+   "source_url": "https://doi.org/10.48550/arXiv.2405.16847",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2023-2312.00752-mamba-selective-state-space-linear-time-inference.md"
+   ],
+   "worklist_rank": 418
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2204.10962",
+   "identity_tokens": [
+    "arXiv:2204.10962"
+   ],
+   "title": "Visual Attention Emerges from Recurrent Sparse Reconstruction",
+   "reason": "VARSは再帰的スパース再構成から視覚注意を構成する知覚モデルであり、対象は視覚認知のモデリングでLLM推論システムへの貢献は確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2204.10962",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2020-2009.14794-rethinking-attention-with-performers.md"
+   ],
+   "worklist_rank": 419
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2308.12585",
+   "identity_tokens": [
+    "arXiv:2308.12585"
+   ],
+   "title": "Persistent learning signals and working memory without continuous attractors",
+   "reason": "連続アトラクタなしの作業記憶と学習信号を論じる神経力学系の理論研究であり、対象は神経科学でLLM推論システムへの貢献は確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2308.12585",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2023-2303.06349-resurrecting-recurrent-neural-networks-for-long-sequences.md"
+   ],
+   "worklist_rank": 420
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2406.03051",
+   "identity_tokens": [
+    "arXiv:2406.03051"
+   ],
+   "title": "Adapter-X: A Novel General Parameter-Efficient Fine-Tuning Framework for Vision",
+   "reason": "Adapter-Xは視覚向けの汎用パラメータ効率微調整フレームワークであり、対象は学習側の適応で推論システムへの貢献は確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2406.03051",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/12-moe-parallelism-communication/2021-2101.03961-switch-transformers-scaling-to-trillion-parameter-models-with-simple-and.md"
+   ],
+   "worklist_rank": 421
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2503.13992",
+   "identity_tokens": [
+    "arXiv:2503.13992"
+   ],
+   "title": "The KoLMogorov Test: Compression by Code Generation",
+   "reason": "KoLMogorov Testはコード生成による圧縮でLLMの知能を測るベンチマークであり、対象は能力評価で推論システムの機構への貢献は確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2503.13992",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2022-2203.07814-competition-level-code-generation-with-alphacode.md"
+   ],
+   "worklist_rank": 422
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/TICPS.2023.3320630",
+   "identity_tokens": [
+    "DOI:10.1109/TICPS.2023.3320630"
+   ],
+   "title": "Contrastive Distillation With Regularized Knowledge for Deep Model Compression on Sensor-Based Human Activity Recognition",
+   "reason": "正則化知識付き対照蒸留によるセンサ人間活動認識向け深層モデル圧縮は資源制約環境への配置を目的とするが、対象はHARという特定応用でありLLM推論への直接貢献は限定的なためborderlineとした。",
+   "source_url": "https://doi.org/10.1109/TICPS.2023.3320630",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/19-inference-evaluation-benchmarking/2022-2202.07105-a-survey-on-model-compression-and-acceleration-for-pretrained-language-m.md"
+   ],
+   "worklist_rank": 425
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.18653/v1/2025.naacl-industry.5",
+   "identity_tokens": [
+    "DOI:10.18653/v1/2025.naacl-industry.5"
+   ],
+   "title": "Text2Sql: Pure Fine-Tuning and Pure Knowledge Distillation",
+   "reason": "Text2SQLにおける純微調整と純知識蒸留の比較はプロンプト冗長性の削減が主題だが、対象はSQL生成の学習戦略で推論システムの機構への貢献は確認できないためunrelatedとした。",
+   "source_url": "https://doi.org/10.18653/v1/2025.naacl-industry.5",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2020-2012.15828-minilmv2-multi-head-self-attention-relation-distillation-for-compressing.md"
+   ],
+   "worklist_rank": 426
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2307.00493",
+   "identity_tokens": [
+    "arXiv:2307.00493"
+   ],
+   "title": "Fourier-Mixed Window Attention: Accelerating Informer for Long Sequence Time-Series Forecasting",
+   "reason": "FWinはInformerを高速化する窓注意手法だが、対象は長期時系列予測モデルの応用内高速化でありLLM推論システムへの直接貢献は確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2307.00493",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2022-2105.03824-fnet-mixing-tokens-with-fourier-transforms.md"
+   ],
+   "worklist_rank": 427
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2401.14110",
+   "identity_tokens": [
+    "arXiv:2401.14110"
+   ],
+   "title": "Towards Cheaper Inference in Deep Networks with Lower Bit-Width Accumulators",
+   "reason": "低ビット幅アキュムレータによる深層ネットワーク推論の低コスト化は量子化DNNの累積演算ボトルネックを扱う推論数値手法だが、対象はDNN一般のハードウェア演算でありLLM推論への直接適用は限定的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2401.14110",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/08-edge-on-device-llm-systems/2022-2203.11086-overcoming-oscillations-in-quantization-aware-training.md"
+   ],
+   "worklist_rank": 428
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2407.10795",
+   "identity_tokens": [
+    "arXiv:2407.10795"
+   ],
+   "title": "Multilingual Contrastive Decoding via Language-Agnostic Layers Skipping",
+   "reason": "言語非依存層スキップによる多言語対照デコーディングは層対照デコーディングの改良だが、目的は多言語生成品質であり推論システムの効率・配信への貢献は薄いためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2407.10795",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2023-2310.06694-sheared-llama-accelerating-language-model-pre-training-via-structured-pr.md"
+   ],
+   "worklist_rank": 429
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2506.19733",
+   "identity_tokens": [
+    "arXiv:2506.19733"
+   ],
+   "title": "Breaking Barriers: Do Reinforcement Post Training Gains Transfer To Unseen Domains?",
+   "reason": "強化学習事後訓練の gains が未見ドメインへ転移するかを調べる実証研究であり、対象は学習効果の評価で推論システムへの貢献は確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2506.19733",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2025-2504.09858-reasoning-models-can-be-effective-without-thinking.md"
+   ],
+   "worklist_rank": 431
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1017/S0269888921000151",
+   "identity_tokens": [
+    "DOI:10.1017/S0269888921000151"
+   ],
+   "title": "Merging pruning and neuroevolution: towards robust and efficient controllers for modular soft robots",
+   "reason": "枝刈りと神経進化の統合はモジュール型ソフトロボットの制御器を対象とする研究であり、対象はロボット制御応用でLLM推論システムへの貢献は確認できないためunrelatedとした。",
+   "source_url": "https://doi.org/10.1017/S0269888921000151",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/12-moe-parallelism-communication/2021-2101.03961-switch-transformers-scaling-to-trillion-parameter-models-with-simple-and.md"
+   ],
+   "worklist_rank": 432
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ICCVW60793.2023.00093",
+   "identity_tokens": [
+    "DOI:10.1109/ICCVW60793.2023.00093"
+   ],
+   "title": "Spatio-Temporal Convolution-Attention Video Network",
+   "reason": "時空間畳み込み注意ビデオネットワークは短長距離の動画推論のためのモデルアーキテクチャであり、対象は動画理解タスクでLLM推論システムへの貢献は確認できないためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/ICCVW60793.2023.00093",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/19-inference-evaluation-benchmarking/2021-2111.00396-efficiently-modeling-long-sequences-with-structured-state-spaces.md"
+   ],
+   "worklist_rank": 433
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1145/3477495.3531800",
+   "identity_tokens": [
+    "DOI:10.1145/3477495.3531800"
+   ],
+   "title": "Progressive Self-Attention Network with Unsymmetrical Positional Encoding for Sequential Recommendation",
+   "reason": "非対称位置符号化を持つ漸進的自己注意ネットワークは逐次推薦のためのモデルであり、対象は推薦応用でLLM推論システムへの貢献は確認できないためunrelatedとした。",
+   "source_url": "https://doi.org/10.1145/3477495.3531800",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2020-2009.14794-rethinking-attention-with-performers.md"
+   ],
+   "worklist_rank": 434
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:1912.00200",
+   "identity_tokens": [
+    "arXiv:1912.00200"
+   ],
+   "title": "Pruning at a Glance: Global Neural Pruning for Model Compression",
+   "reason": "Pruning at a Glanceは全層一律閾値でフィルタとニューロンを除去する汎用モデル圧縮手法だが、対象はDNN一般でありLLM推論への直接適用は要旨上確認できないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/1912.00200",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2016-1606.09274-compression-of-neural-machine-translation-models-via-pruning.md"
+   ],
+   "worklist_rank": 436
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2111.15106",
+   "identity_tokens": [
+    "arXiv:2111.15106"
+   ],
+   "title": "MAPLE: Microprocessor A Priori for Latency Estimation",
+   "reason": "MAPLEはNAS向けにマイクロプロセッサ上の遅延を事前推定する手法で、配置時の遅延見積もりには関係するが対象はアーキテクチャ探索の支援でありLLM推論システムへの直接貢献は限定的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2111.15106",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2020-2005.14187-hat-hardware-aware-transformers-for-efficient-natural-language-processin.md"
+   ],
+   "worklist_rank": 437
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2406.09958",
+   "identity_tokens": [
+    "arXiv:2406.09958"
+   ],
+   "title": "H-Fac: Memory-Efficient Optimization with Factorized Hamiltonian Descent",
+   "reason": "H-Facは因子化ハミルトニアン降下でオプティマイザ状態のメモリを減らす学習手法であり、対象は学習側のメモリ効率で推論システムへの貢献は確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2406.09958",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2021-2110.02861-8-bit-optimizers-via-block-wise-quantization.md"
+   ],
+   "worklist_rank": 438
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2502.16529",
+   "identity_tokens": [
+    "arXiv:2502.16529"
+   ],
+   "title": "Retrieval-Augmented Fine-Tuning With Preference Optimization For Visual Program Generation",
+   "reason": "嗜好最適化付き検索拡張微調整による視覚プログラム生成であり、対象は産業用ラダー図生成の学習で推論システムへの貢献は確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2502.16529",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/16-weight-quantization-compression/2023-2306.00978-awq.md"
+   ],
+   "worklist_rank": 439
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2503.08963",
+   "identity_tokens": [
+    "arXiv:2503.08963"
+   ],
+   "title": "Gradient-guided Attention Map Editing: Towards Efficient Contextual Hallucination Mitigation",
+   "reason": "GAMEは推論時に注意マップを編集してLLMの文脈幻覚を抑える手法であり、推論時介入ではあるが目的は生成品質であり推論システムの効率・配信への貢献は薄いためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2503.08963",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2019-1905.10650-are-sixteen-heads-really-better-than-one.md"
+   ],
+   "worklist_rank": 440
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2505.16975",
+   "identity_tokens": [
+    "arXiv:2505.16975"
+   ],
+   "title": "SWE-Dev: Evaluating and Training Autonomous Feature-Driven Software Development",
+   "reason": "SWE-Devは機能駆動ソフトウェア開発を評価・学習するためのデータセット構築であり、対象はコーディング能力の評価基盤で推論システムへの貢献は確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2505.16975",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2022-2203.07814-competition-level-code-generation-with-alphacode.md"
+   ],
+   "worklist_rank": 441
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2511.21398",
+   "identity_tokens": [
+    "arXiv:2511.21398"
+   ],
+   "title": "Prune4Web: DOM Tree Pruning Programming for Web Agent",
+   "reason": "Prune4Webは巨大なDOMツリーを枝刈りしてWebエージェントの文脈トークン量を抑える手法で、LLMエージェントの推論コストには関係するが主目的はWeb自動化の精度・効率の両立でありサービング機構ではないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2511.21398",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/04-conditional-computation/2024-2411.17465-showui-one-vision-language-action-model-for-gui-visual-agent.md",
+    "papers/inference/99-other-inference-systems/2024-2411.17465-showui-one-vision-language-action-model-for-gui-visual-agent.md"
+   ],
+   "worklist_rank": 442
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/TGRS.2024.3436066",
+   "identity_tokens": [
+    "DOI:10.1109/TGRS.2024.3436066"
+   ],
+   "title": "Fast Global Self-Attention for Seismic Image Fault Identification",
+   "reason": "地震画像の断層識別のための高速グローバル自己注意であり、対象は地球科学画像応用でLLM推論システムへの貢献は確認できないためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/TGRS.2024.3436066",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+   ],
+   "worklist_rank": 443
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/dsn53405.2022.00031",
+   "identity_tokens": [
+    "DOI:10.1109/dsn53405.2022.00031"
+   ],
+   "title": "GoldenEye: A Platform for Evaluating Emerging Numerical Data Formats in DNN Accelerators",
+   "reason": "GoldenEyeは新興数値形式をDNNアクセラレータ上で評価する機能シミュレータで、推論ハードウェアの数値形式評価には関係するが対象は評価基盤でありLLM推論への直接貢献は限定的なためborderlineとした。",
+   "source_url": "https://doi.org/10.1109/dsn53405.2022.00031",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2020-2011.14203-edgebert-sentence-level-energy-optimizations-for-latency-aware-multi-tas.md"
+   ],
+   "worklist_rank": 444
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.18653/v1/2022.aacl-short.14",
+   "identity_tokens": [
+    "DOI:10.18653/v1/2022.aacl-short.14"
+   ],
+   "title": "An Effective Post-training Embedding Binarization Approach for Fast Online Top-K Passage Matching",
+   "reason": "学習後埋め込み二値化による高速オンラインTop-K文章マッチングは埋め込み圧縮で検索のメモリと計算を減らすが、対象は文章検索の表現圧縮でありLLM推論システムへの直接貢献は限定的なためborderlineとした。",
+   "source_url": "https://doi.org/10.18653/v1/2022.aacl-short.14",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2019-1910.06188-q8bert-quantized-8bit-bert.md"
+   ],
+   "worklist_rank": 445
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2212.10818",
+   "identity_tokens": [
+    "arXiv:2212.10818"
+   ],
+   "title": "4D ASR: Joint modeling of CTC, Attention, Transducer, and Mask-Predict decoders",
+   "reason": "4D ASRはCTC・注意・トランスデューサ・マスク予測の4種デコーダを統合する音声認識アーキテクチャであり、対象はASRモデル設計でLLM推論システムへの貢献は確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2212.10818",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2019-0bc18ef37a7d-mask-predict-parallel-decoding-of-conditional-masked-language-models.md"
+   ],
+   "worklist_rank": 447
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2401.09859",
+   "identity_tokens": [
+    "arXiv:2401.09859"
+   ],
+   "title": "Improving the Accuracy of Analog-Based In-Memory Computing Accelerators Post-Training",
+   "reason": "アナログインメモリ計算推論アクセラレータの学習後精度改善はクロスバ列の伝導度範囲とDAC範囲を最適化する手法で推論ハードウェアに関係するが、対象はDNN一般のAIMCでありLLM推論への直接貢献は限定的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2401.09859",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2022-2211.10438-smoothquant-accurate-and-efficient-post-training-quantization-for-large-language-models.md"
+   ],
+   "worklist_rank": 448
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2504.00927",
+   "identity_tokens": [
+    "arXiv:2504.00927"
+   ],
+   "title": "Multi-Token Attention",
+   "reason": "Multi-Token Attentionは複数のクエリ・キーに畳み込みで条件付けするLLM向け新注意機構だが、要旨の主眼は単一トークン注意の情報ボトルネック解消による表現力であり、推論効率への効果は確認できないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2504.00927",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/11-llm-serving-scheduling-disaggregation/2019-1901.10430-pay-less-attention-with-lightweight-and-dynamic-convolutions.md"
+   ],
+   "worklist_rank": 450
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.01353",
+   "identity_tokens": [
+    "arXiv:2510.01353"
+   ],
+   "title": "MEMTRACK: Evaluating Long-Term Memory and State Tracking in Multi-Platform Dynamic Agent Environments",
+   "reason": "MEMTRACKは多プラットフォーム動的エージェント環境で長期メモリと状態追跡を測るベンチマークであり、機構の提案ではなく評価専用であるためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2510.01353",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/14-agentic-inference-serving-runtime/2025-2504.19413-mem0-building-production-ready-ai-agents-with-scalable-long-term-memory.md"
+   ],
+   "worklist_rank": 451
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2511.23386",
+   "identity_tokens": [
+    "arXiv:2511.23386"
+   ],
+   "title": "VQRAE: Representation Quantization Autoencoders for Multimodal Understanding, Generation and Reconstruction",
+   "reason": "VQRAEは表現量子化オートエンコーダでマルチモーダル理解・生成・再構成の表現を統一するトークナイザ研究であり、対象は表現学習で推論圧縮とは別物であるためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2511.23386",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2508.18265-internvl3-5-advancing-open-source-multimodal-models-in-versatility-reaso.md"
+   ],
+   "worklist_rank": 452
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/Cluster48925.2021.00019",
+   "identity_tokens": [
+    "DOI:10.1109/Cluster48925.2021.00019"
+   ],
+   "title": "CSWAP: A Self-Tuning Compression Framework for Accelerating Tensor Swapping in GPUs",
+   "reason": "CSWAPはGPU上のテンソルスワッピングを自己調整圧縮で高速化しGPUメモリ制約を緩和するが、対象はDNN学習時のメモリスワップであり推論時の階層メモリへの直接適用は限定的なためborderlineとした。",
+   "source_url": "https://doi.org/10.1109/Cluster48925.2021.00019",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+   ],
+   "worklist_rank": 453
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/TAFFC.2023.3286838",
+   "identity_tokens": [
+    "DOI:10.1109/TAFFC.2023.3286838"
+   ],
+   "title": "Disagreement Matters: Exploring Internal Diversification for Redundant Attention in Generic Facial Action Analysis",
+   "reason": "冗長注意の内部多様化による顔面動作解析であり、対象は表情認識応用でLLM推論システムへの貢献は確認できないためunrelatedとした。",
+   "source_url": "https://doi.org/10.1109/TAFFC.2023.3286838",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2020-2006.16362-multi-head-attention-collaborate-instead-of-concatenate.md"
+   ],
+   "worklist_rank": 454
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1145/3631937",
+   "identity_tokens": [
+    "DOI:10.1145/3631937"
+   ],
+   "title": "Improving First-stage Retrieval of Point-of-interest Search by Pre-training Models",
+   "reason": "事前学習モデルによるPOI検索の第一段階検索の改善であり、対象は位置情報検索応用でLLM推論システムへの貢献は確認できないためunrelatedとした。",
+   "source_url": "https://doi.org/10.1145/3631937",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/12-moe-parallelism-communication/2021-2101.03961-switch-transformers-scaling-to-trillion-parameter-models-with-simple-and.md"
+   ],
+   "worklist_rank": 455
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2210.09188",
+   "identity_tokens": [
+    "arXiv:2210.09188"
+   ],
+   "title": "Sub-8-Bit Quantization for On-Device Speech Recognition: A Regularization-Free Approach",
+   "reason": "オンデバイス音声認識向けサブ8ビット量子化は自己調整セントロイドを持つ量子化方式で配置効率を狙うが、対象はASRモデルでありLLM推論への直接適用は確認できないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2210.09188",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/99-other-inference-systems/2019-1910.06188-q8bert-quantized-8bit-bert.md"
+   ],
+   "worklist_rank": 456
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2407.05649",
+   "identity_tokens": [
+    "arXiv:2407.05649"
+   ],
+   "title": "Greener GRASS: Enhancing GNNs with Encoding, Rewiring, and Attention",
+   "reason": "GRASSは符号化・リワイヤリング・注意を組み合わせたGNNアーキテクチャであり、対象はグラフ表現学習でLLM推論システムへの貢献は確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2407.05649",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-11T21:00:00+09:00",
+   "last_checked_at": "2026-12-11T21:00:00+09:00",
+   "linked_from": [
+    "papers/inference/13-sparse-attention/2020-2007.14062-big-bird-transformers-for-longer-sequences.md"
+   ],
+   "worklist_rank": 457
+  }
+ ]
+}
