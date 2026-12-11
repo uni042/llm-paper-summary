@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1e17085ce41ac1e6-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2508.07484",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2508.07484",
+    "identity_tokens": [
+      "arXiv:2508.07484"
+    ],
+    "reason": "『ALOPE: Adaptive Layer Optimization for Translation Quality Estimation using Large Language Models』の要旨は「Large Language Models (LLMs) have shown remarkable performance across a wide range of natural language processing tasks.」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T10:10:32+00:00",
+    "last_checked_at": "2026-12-11T10:10:32+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+    ],
+    "title": "ALOPE: Adaptive Layer Optimization for Translation Quality Estimation using Large Language Models"
+  },
+  "processed_at": "2026-12-11T10:10:32+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1e17085ce41a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

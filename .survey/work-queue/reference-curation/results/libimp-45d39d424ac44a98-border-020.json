@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-45d39d424ac44a98-border-020",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2601.21969",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2601.21969",
+    "identity_tokens": [
+      "arXiv:2601.21969"
+    ],
+    "reason": "Token-Guardは自己チェック型デコーディングでトークン単位の幻覚を制御するが、目的は生成の信頼性であり推論効率への貢献は確認できないためborderlineとした。",
+    "first_checked_at": "2026-12-11T10:10:33+00:00",
+    "last_checked_at": "2026-12-11T10:10:33+00:00",
+    "linked_from": [
+      "papers/inference/15-inference-simulation-emulation/2023-2310.09044-kcts-knowledge-constrained-tree-search-decoding-with-token-level-halluci.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Token-Guard: Towards Token-Level Hallucination Control via Self-Checking Decoding"
+  },
+  "processed_at": "2026-12-11T10:10:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-45d39d424ac4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d448207aa24ad9f6-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2509.24488",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2509.24488",
+    "identity_tokens": [
+      "arXiv:2509.24488"
+    ],
+    "reason": "『Sanitize Your Responses: Mitigating Privacy Leakage in Large Language Models』はストリーミング生成と両立しない後処理フィルタの遅延問題に触れる応答サニタイズだが、主目的は安全性であり推論機構の改善ではないためborderlineとした。要旨冒頭: As Large Language Models (LLMs) achieve remarkable success across a wide range of applications, such as chatbots and code copilots, concerns surrounding the generation of harmful c",
+    "first_checked_at": "2026-12-11T10:10:39+00:00",
+    "last_checked_at": "2026-12-11T10:10:39+00:00",
+    "linked_from": [
+      "papers/inference/07-kv-cache-optimization-compression/2023-2309.17453-streamingllm.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Sanitize Your Responses: Mitigating Privacy Leakage in Large Language Models"
+  },
+  "processed_at": "2026-12-11T10:10:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d448207aa24a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

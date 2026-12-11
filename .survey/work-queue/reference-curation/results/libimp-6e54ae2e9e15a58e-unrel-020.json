@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6e54ae2e9e15a58e-unrel-020",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.26978",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.26978",
+    "identity_tokens": [
+      "arXiv:2510.26978"
+    ],
+    "reason": "タイトルがライブ動画コメント生成という応用を明示しており、LLM推論システムへの貢献は確認できないため。",
+    "first_checked_at": "2026-12-11T10:10:35+00:00",
+    "last_checked_at": "2026-12-11T10:10:35+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2311.17043-llama-vid-an-image-is-worth-2-tokens-in-large-language-models.md"
+    ],
+    "title": "Semantic Frame Aggregation-Based Transformer for Live Video Comment Generation"
+  },
+  "processed_at": "2026-12-11T10:10:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6e54ae2e9e15",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

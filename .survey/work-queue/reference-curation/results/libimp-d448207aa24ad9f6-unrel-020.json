@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d448207aa24ad9f6-unrel-020",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2603.15594",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2603.15594",
+    "identity_tokens": [
+      "arXiv:2603.15594"
+    ],
+    "reason": "『OpenSeeker: Democratizing Frontier Search Agents by Fully Open-Sourcing Training Data』の要旨は「Deep search capabilities have become an indispensable competency for frontier Large Language Model (LLM) agents, yet the development of high-performance search agents remains domin」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T10:10:39+00:00",
+    "last_checked_at": "2026-12-11T10:10:39+00:00",
+    "linked_from": [
+      "papers/inference/13-sparse-attention/2026-2602.15763-glm-5-from-vibe-coding-to-agentic-engineering.md"
+    ],
+    "title": "OpenSeeker: Democratizing Frontier Search Agents by Fully Open-Sourcing Training Data"
+  },
+  "processed_at": "2026-12-11T10:10:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d448207aa24a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

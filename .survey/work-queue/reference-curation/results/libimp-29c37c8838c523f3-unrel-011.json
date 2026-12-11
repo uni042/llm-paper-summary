@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-29c37c8838c523f3-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/iaecst68792.2025.11415163",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/iaecst68792.2025.11415163",
+    "identity_tokens": [
+      "DOI:10.1109/iaecst68792.2025.11415163"
+    ],
+    "reason": "タイトルがMamba深層学習によるコミュニティ環境アートの対話システム設計という応用を明示しており、LLM推論システムへの貢献は確認できないため。",
+    "first_checked_at": "2026-12-11T10:10:32+00:00",
+    "last_checked_at": "2026-12-11T10:10:32+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2312.00752-mamba-selective-state-space-linear-time-inference.md"
+    ],
+    "title": "Design of an Intelligent Interactive System for Community Environmental Art Based on Mamba Deep Learning"
+  },
+  "processed_at": "2026-12-11T10:10:32+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-29c37c8838c5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

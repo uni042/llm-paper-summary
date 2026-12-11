@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-029a8fcb68e2c515-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.5121/ijnlc.2024.13101",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.5121/ijnlc.2024.13101",
+    "identity_tokens": [
+      "DOI:10.5121/ijnlc.2024.13101"
+    ],
+    "reason": "タイトルがドイツ語・英語における中規模言語モデルの評価という能力評価のみを明示しており、LLM推論システムへの貢献は確認できないため。",
+    "first_checked_at": "2026-12-11T10:10:31+00:00",
+    "last_checked_at": "2026-12-11T10:10:31+00:00",
+    "linked_from": [
+      "papers/inference/16-weight-quantization-compression/2022-2210.17323-gptq.md"
+    ],
+    "title": "Evaluation of Medium-Sized Language Models in German and English Language"
+  },
+  "processed_at": "2026-12-11T10:10:31+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-029a8fcb68e2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

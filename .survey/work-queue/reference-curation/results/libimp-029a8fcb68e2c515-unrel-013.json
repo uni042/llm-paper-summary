@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-029a8fcb68e2c515-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2512.20162",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2512.20162",
+    "identity_tokens": [
+      "arXiv:2512.20162"
+    ],
+    "reason": "タイトルがNumber Gameによる人間とLLMの概念汎化という認知科学研究を明示しており、LLM推論システムへの貢献は確認できないため。",
+    "first_checked_at": "2026-12-11T10:10:31+00:00",
+    "last_checked_at": "2026-12-11T10:10:31+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2404.19737-better-faster-large-language-models-via-multi-token-prediction.md"
+    ],
+    "title": "Concept Generalization in Humans and Large Language Models: Insights from the Number Game"
+  },
+  "processed_at": "2026-12-11T10:10:31+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-029a8fcb68e2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

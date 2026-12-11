@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1e17085ce41ac1e6-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.07968",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.07968",
+    "identity_tokens": [
+      "arXiv:2510.07968"
+    ],
+    "reason": "『One Risk Down, Another Up: Cross-Risk Interactions Induced by LLM Defenses』の要旨は「Large Language Models (LLMs) are increasingly deployed in high-stakes settings, where they face diverse risks.」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T10:10:32+00:00",
+    "last_checked_at": "2026-12-11T10:10:32+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2022-2203.14680-transformer-feed-forward-layers-build-predictions-by-promoting-concepts-.md"
+    ],
+    "title": "One Risk Down, Another Up: Cross-Risk Interactions Induced by LLM Defenses"
+  },
+  "processed_at": "2026-12-11T10:10:32+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1e17085ce41a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

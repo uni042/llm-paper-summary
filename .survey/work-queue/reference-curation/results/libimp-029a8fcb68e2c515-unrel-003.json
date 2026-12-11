@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-029a8fcb68e2c515-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2511.20623",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2511.20623",
+    "identity_tokens": [
+      "arXiv:2511.20623"
+    ],
+    "reason": "タイトルがLLMにおける著作権検出という法的・倫理的検討を明示しており、LLM推論システムへの貢献は確認できないため。",
+    "first_checked_at": "2026-12-11T10:10:31+00:00",
+    "last_checked_at": "2026-12-11T10:10:31+00:00",
+    "linked_from": [
+      "papers/inference/19-inference-evaluation-benchmarking/2023-2310.03003-from-words-to-watts-benchmarking-the-energy-costs-of-large-language-mode.md"
+    ],
+    "title": "Copyright Detection in Large Language Models: An Ethical Approach to Generative AI Development"
+  },
+  "processed_at": "2026-12-11T10:10:31+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-029a8fcb68e2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

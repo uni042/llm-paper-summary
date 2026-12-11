@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c67b73da23700d13-border-017",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2601.22305",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2601.22305",
+    "identity_tokens": [
+      "arXiv:2601.22305"
+    ],
+    "reason": "BayesFlowはLLM呼び出し列からなるワークフロー生成をベイズ推論として定式化するが、貢献は生成されるワークフローの精度であり推論基盤の機構ではないためborderlineとした。",
+    "first_checked_at": "2026-12-11T10:10:38+00:00",
+    "last_checked_at": "2026-12-11T10:10:38+00:00",
+    "linked_from": [
+      "papers/inference/19-inference-evaluation-benchmarking/2024-2409.15254-archon-an-architecture-search-framework-for-inference-time-techniques.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "BayesFlow: A Probability Inference Framework for Meta-Agent Assisted Workflow Generation"
+  },
+  "processed_at": "2026-12-11T10:10:38+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c67b73da2370",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

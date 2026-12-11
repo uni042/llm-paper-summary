@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c67b73da23700d13-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2108.04556",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2108.04556",
+    "identity_tokens": [
+      "arXiv:2108.04556"
+    ],
+    "reason": "SynCoBERTは構文誘導の対照事前学習によるコード表現学習手法であり、下流のコード理解タスク向け学習であって推論システムへの貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T10:10:39+00:00",
+    "last_checked_at": "2026-12-11T10:10:39+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2020-2005.08025-intellicode-compose-code-generation-using-transformer.md"
+    ],
+    "title": "SynCoBERT: Syntax-Guided Multi-Modal Contrastive Pre-Training for Code Representation"
+  },
+  "processed_at": "2026-12-11T10:10:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c67b73da2370",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

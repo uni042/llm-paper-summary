@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e2b228e2b4ea139c-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2603.10291",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2603.10291",
+    "identity_tokens": [
+      "arXiv:2603.10291"
+    ],
+    "reason": "『Hybrid Self-evolving Structured Memory for GUI Agents』の要旨は「The remarkable progress of vision-language models (VLMs) has enabled GUI agents to interact with computers in a human-like manner.」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T10:10:40+00:00",
+    "last_checked_at": "2026-12-11T10:10:40+00:00",
+    "linked_from": [
+      "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+    ],
+    "title": "Hybrid Self-evolving Structured Memory for GUI Agents"
+  },
+  "processed_at": "2026-12-11T10:10:40+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e2b228e2b4ea",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
