@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-69209cda144f0db0-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2410.22793",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2410.22793",
+    "identity_tokens": [
+      "arXiv:2410.22793"
+    ],
+    "reason": "要旨は「Less is More: DocString Compression in Code Generation」について、The widespread use of Large Language Models (LLMs) in software engineering has intensified the need for improved model and resource efficiency. と述べる。本件はコード生成におけるDocString（プロンプト）圧縮の実証研究で入力トークン削減＝LLM推論コスト削減に触れるが、達成した削減は約10％の評価研究であり推論機構の提案ではないためborderlineとした。",
+    "first_checked_at": "2026-12-11T22:22:32+00:00",
+    "last_checked_at": "2026-12-11T22:22:32+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Less is More: DocString Compression in Code Generation"
+  },
+  "processed_at": "2026-12-11T22:22:32+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-69209cda144f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

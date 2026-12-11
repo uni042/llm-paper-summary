@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3746f6e6cefc1c7f-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2309.01032",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2309.01032",
+    "identity_tokens": [
+      "arXiv:2309.01032"
+    ],
+    "reason": "要旨は「Hessian-aware Quantized Node Embeddings for Recommendation」について、Graph Neural Networks (GNNs) have achieved state-of-the-art performance in recommender systems. と述べる。本件は推薦システム向けGNN埋め込みのHessian-aware量子化であり、主眼は推薦の検索・ランキング高速化という応用側で、LLM推論システムの主題ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T22:22:31+00:00",
+    "last_checked_at": "2026-12-11T22:22:31+00:00",
+    "linked_from": [],
+    "title": "Hessian-aware Quantized Node Embeddings for Recommendation"
+  },
+  "processed_at": "2026-12-11T22:22:31+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3746f6e6cefc",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

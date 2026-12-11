@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3746f6e6cefc1c7f-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2408.02970",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2408.02970",
+    "identity_tokens": [
+      "arXiv:2408.02970"
+    ],
+    "reason": "要旨は「EC-Guide: A Comprehensive E-Commerce Guide for Instruction Tuning and Quantization」について、Large language models (LLMs) have attracted considerable attention in various fields for their cost-effective solutions to diverse challenges, especially with advancements in instruction tuning and qu と述べる。本件はEコマース向けガイドの指示チューニングと量子化の応用研究であり、主眼は商用応用で推論システムへの新規機構はないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T22:22:31+00:00",
+    "last_checked_at": "2026-12-11T22:22:31+00:00",
+    "linked_from": [],
+    "title": "EC-Guide: A Comprehensive E-Commerce Guide for Instruction Tuning and Quantization"
+  },
+  "processed_at": "2026-12-11T22:22:31+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3746f6e6cefc",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

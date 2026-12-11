@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6072fc4c9a5a0bbc-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2509.22321",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2509.22321",
+    "identity_tokens": [
+      "arXiv:2509.22321"
+    ],
+    "reason": "要旨は「Distributed Associative Memory via Online Convex Optimization」について、An associative memory (AM) enables cue-response recall, and associative memorization has recently been noted to underlie the operation of modern neural architectures such as Transformers. という内容で、主眼は応用・評価・学習・能力そのものであり、LLM推論の実行機構・メモリ・スケジューリング等への直接貢献は要旨に確認できない。",
+    "first_checked_at": "2026-12-11T22:22:32+00:00",
+    "last_checked_at": "2026-12-11T22:22:32+00:00",
+    "linked_from": [],
+    "title": "Distributed Associative Memory via Online Convex Optimization"
+  },
+  "processed_at": "2026-12-11T22:22:32+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6072fc4c9a5a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

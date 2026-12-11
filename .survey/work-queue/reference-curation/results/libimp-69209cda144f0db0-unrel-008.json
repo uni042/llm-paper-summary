@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-69209cda144f0db0-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2107.01759",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2107.01759",
+    "identity_tokens": [
+      "arXiv:2107.01759"
+    ],
+    "reason": "要旨は「Learning Geometric Combinatorial Optimization Problems using Self-attention and Domain Knowledge」について、Combinatorial optimization problems (COPs) are an important research topic in various fields. と述べる。本件は自己注意を用いた幾何的組合せ最適化問題の学習であり、組合せ最適化応用で推論システムへの貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T22:22:32+00:00",
+    "last_checked_at": "2026-12-11T22:22:32+00:00",
+    "linked_from": [],
+    "title": "Learning Geometric Combinatorial Optimization Problems using Self-attention and Domain Knowledge"
+  },
+  "processed_at": "2026-12-11T22:22:32+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-69209cda144f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

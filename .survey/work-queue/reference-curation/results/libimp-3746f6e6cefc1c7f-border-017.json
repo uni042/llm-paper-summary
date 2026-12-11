@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3746f6e6cefc1c7f-border-017",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2505.01110",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2505.01110",
+    "identity_tokens": [
+      "arXiv:2505.01110"
+    ],
+    "reason": "要旨は「MateICL: Mitigating Attention Dispersion in Large-Scale In-Context Learning」について、Large Language Models (LLMs) have demonstrated remarkable capabilities in In-Context Learning (ICL). と述べる。本件は大規模In-Context Learningで注意の分散を抑えるMateICLは推論時の注意再較正機構だが、目的はICL性能の維持であり推論効率・スループットへの効果は示されていないためborderlineとした。",
+    "first_checked_at": "2026-12-11T22:22:31+00:00",
+    "last_checked_at": "2026-12-11T22:22:31+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "MateICL: Mitigating Attention Dispersion in Large-Scale In-Context Learning"
+  },
+  "processed_at": "2026-12-11T22:22:31+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3746f6e6cefc",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

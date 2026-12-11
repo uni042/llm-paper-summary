@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-69209cda144f0db0-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2402.07200",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2402.07200",
+    "identity_tokens": [
+      "arXiv:2402.07200"
+    ],
+    "reason": "要旨は「Outlier-Aware Training for Low-Bit Quantization of Structural Re-Parameterized Networks」について、Lightweight design of Convolutional Neural Networks (CNNs) requires co-design efforts in the model architectures and compression techniques. と述べる。本件は構造的再パラメータ化CNNの低ビット量子化に向けた外れ値配慮訓練であり、量子化推論に資するが対象はCNNでLLM推論への適用はないためborderlineとした。",
+    "first_checked_at": "2026-12-11T22:22:32+00:00",
+    "last_checked_at": "2026-12-11T22:22:32+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Outlier-Aware Training for Low-Bit Quantization of Structural Re-Parameterized Networks"
+  },
+  "processed_at": "2026-12-11T22:22:32+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-69209cda144f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

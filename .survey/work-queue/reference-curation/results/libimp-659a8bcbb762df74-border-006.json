@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-659a8bcbb762df74-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2307.04535",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2307.04535",
+    "identity_tokens": [
+      "arXiv:2307.04535"
+    ],
+    "reason": "要旨は「QBitOpt: Fast and Accurate Bitwidth Reallocation during Training」について、Quantizing neural networks is one of the most effective methods for achieving efficient inference on mobile and embedded devices. と述べる。本件は混合精度量子化のビット幅配分をQAT中に更新するQBitOptであり推論効率化に資するが、対象はモバイル／組込み向け汎用NNでLLM推論への適用は示されていないためborderlineとした。",
+    "first_checked_at": "2026-12-11T22:22:32+00:00",
+    "last_checked_at": "2026-12-11T22:22:32+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "QBitOpt: Fast and Accurate Bitwidth Reallocation during Training"
+  },
+  "processed_at": "2026-12-11T22:22:32+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-659a8bcbb762",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

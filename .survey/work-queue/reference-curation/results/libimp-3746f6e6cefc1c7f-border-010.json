@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3746f6e6cefc1c7f-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2305.05274",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2305.05274",
+    "identity_tokens": [
+      "arXiv:2305.05274"
+    ],
+    "reason": "要旨は「DietCNN: Multiplication-free Inference for Quantized CNNs」について、The rising demand for networked embedded systems with machine intelligence has been a catalyst for sustained attempts by the research community to implement Convolutional Neural Networks (CNN) based i と述べる。本件は量子化CNNの乗算をテーブル参照へ置換するDietCNNで推論エネルギ削減を狙うが、対象は組込み向けCNNでありLLM推論への適用はないためborderlineとした。",
+    "first_checked_at": "2026-12-11T22:22:31+00:00",
+    "last_checked_at": "2026-12-11T22:22:31+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "DietCNN: Multiplication-free Inference for Quantized CNNs"
+  },
+  "processed_at": "2026-12-11T22:22:31+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3746f6e6cefc",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

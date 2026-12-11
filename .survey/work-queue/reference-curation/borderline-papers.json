@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-11T22:18:44+00:00",
-  "record_count": 15778,
+  "updated_at": "2026-12-11T22:22:34+00:00",
+  "record_count": 15814,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -251067,6 +251067,476 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices"
+    },
+    "arXiv:2509.00605": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.00605",
+      "identity_tokens": [
+        "arXiv:2509.00605"
+      ],
+      "reason": "要旨は「Gated Associative Memory: A Parallel O(N) Architecture for Efficient Sequence Modeling」について、The Transformer architecture, underpinned by the self-attention mechanism, has become the de facto standard for sequence modeling tasks. という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+      "first_checked_at": "2026-12-11T22:22:30+00:00",
+      "last_checked_at": "2026-12-11T22:22:30+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Gated Associative Memory: A Parallel O(N) Architecture for Efficient Sequence Modeling"
+    },
+    "arXiv:2510.01528": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.01528",
+      "identity_tokens": [
+        "arXiv:2510.01528"
+      ],
+      "reason": "要旨は「Towards Interpretable and Inference-Optimal COT Reasoning with Sparse Autoencoder-Guided Generation」について、We propose a novel method that leverages sparse autoencoders (SAEs) and clustering techniques to analyze the internal token representations of large language models (LLMs) and guide generations in mathematical reasoning  という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+      "first_checked_at": "2026-12-11T22:22:30+00:00",
+      "last_checked_at": "2026-12-11T22:22:30+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Towards Interpretable and Inference-Optimal COT Reasoning with Sparse Autoencoder-Guided Generation"
+    },
+    "arXiv:2511.16061": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.16061",
+      "identity_tokens": [
+        "arXiv:2511.16061"
+      ],
+      "reason": "要旨は「Change-of-Basis Pruning via Rotational Invariance」について、Structured pruning removes entire neurons or channels, but its effectiveness depends on how importance is distributed across the representation space. という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+      "first_checked_at": "2026-12-11T22:22:30+00:00",
+      "last_checked_at": "2026-12-11T22:22:30+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Change-of-Basis Pruning via Rotational Invariance"
+    },
+    "arXiv:2512.13033": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.13033",
+      "identity_tokens": [
+        "arXiv:2512.13033"
+      ],
+      "reason": "要旨は「Scaling Bidirectional Spans and Span Violations in Attention Mechanism」について、The canonical $O(N^2)$ Transformer remains the empirical performance frontier in sequence modeling, and its training can be further optimized by addressing geometric inefficiency. という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+      "first_checked_at": "2026-12-11T22:22:30+00:00",
+      "last_checked_at": "2026-12-11T22:22:30+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Scaling Bidirectional Spans and Span Violations in Attention Mechanism"
+    },
+    "arXiv:2511.14776": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.14776",
+      "identity_tokens": [
+        "arXiv:2511.14776"
+      ],
+      "reason": "要旨は「COMPASS: Context-Modulated PID Attention Steering System for Hallucination Mitigation」について、Large language models (LLMs) often generate fluent but factually incorrect statements despite having access to relevant evidence, a failure mode rooted in how they allocate attention between contextua と述べる。本件はデコード内部に注意配分を制御するフィードバックループを埋め込むCOMPASSで、推論時デコードへの介入ではあるが目的は幻覚抑制という生成品質であり、推論効率・実行系への効果は示されていないためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:22:31+00:00",
+      "last_checked_at": "2026-12-11T22:22:31+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "COMPASS: Context-Modulated PID Attention Steering System for Hallucination Mitigation"
+    },
+    "DOI:10.48550/arxiv.2410.15021": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.48550/arxiv.2410.15021",
+      "identity_tokens": [
+        "DOI:10.48550/arxiv.2410.15021",
+        "arXiv:2410.15021"
+      ],
+      "reason": "要旨は「Theoretical Aspects of Bias and Diversity in Minimum Bayes Risk Decoding」について、Inference methods play an important role in eliciting the performance of large language models (LLMs). と述べる。本件はMinimum Bayes Risk Decodingのバイアス・多様性分解による理論解析であり、デコード手法に直接関係するが、システム機構や効率改善の提案ではないためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:22:31+00:00",
+      "last_checked_at": "2026-12-11T22:22:31+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Theoretical Aspects of Bias and Diversity in Minimum Bayes Risk Decoding"
+    },
+    "arXiv:2004.04710": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2004.04710",
+      "identity_tokens": [
+        "arXiv:2004.04710"
+      ],
+      "reason": "要旨は「Prune2Edge: A Multi-Phase Pruning Pipelines to Deep Ensemble Learning in IIoT」について、Most recently, with the proliferation of IoT devices, computational nodes in manufacturing systems IIoT(Industrial-Internet-of-things) and the lunch of 5G networks, there will be millions of connected devices generating  という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+      "first_checked_at": "2026-12-11T22:22:31+00:00",
+      "last_checked_at": "2026-12-11T22:22:31+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Prune2Edge: A Multi-Phase Pruning Pipelines to Deep Ensemble Learning in IIoT"
+    },
+    "arXiv:2004.08708": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2004.08708",
+      "identity_tokens": [
+        "arXiv:2004.08708"
+      ],
+      "reason": "要旨は「Adaptive Attention Span in Computer Vision」について、Recent developments in Transformers for language modeling have opened new areas of research in computer vision. という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+      "first_checked_at": "2026-12-11T22:22:31+00:00",
+      "last_checked_at": "2026-12-11T22:22:31+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Adaptive Attention Span in Computer Vision"
+    },
+    "arXiv:2305.05274": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2305.05274",
+      "identity_tokens": [
+        "arXiv:2305.05274"
+      ],
+      "reason": "要旨は「DietCNN: Multiplication-free Inference for Quantized CNNs」について、The rising demand for networked embedded systems with machine intelligence has been a catalyst for sustained attempts by the research community to implement Convolutional Neural Networks (CNN) based i と述べる。本件は量子化CNNの乗算をテーブル参照へ置換するDietCNNで推論エネルギ削減を狙うが、対象は組込み向けCNNでありLLM推論への適用はないためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:22:31+00:00",
+      "last_checked_at": "2026-12-11T22:22:31+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "DietCNN: Multiplication-free Inference for Quantized CNNs"
+    },
+    "arXiv:2407.14320": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2407.14320",
+      "identity_tokens": [
+        "arXiv:2407.14320"
+      ],
+      "reason": "要旨は「Joint or Disjoint: Mixing Training Regimes for Early-Exit Models」について、Early exits enable the network's forward pass to terminate early by attaching trainable internal classifiers to the backbone network. という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+      "first_checked_at": "2026-12-11T22:22:31+00:00",
+      "last_checked_at": "2026-12-11T22:22:31+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Joint or Disjoint: Mixing Training Regimes for Early-Exit Models"
+    },
+    "arXiv:2503.11159": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2503.11159",
+      "identity_tokens": [
+        "arXiv:2503.11159"
+      ],
+      "reason": "要旨は「Stabilizing Quantization-Aware Training by Implicit-Regularization on Hessian Matrix」について、Quantization-Aware Training (QAT) is one of the prevailing neural network compression solutions. という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+      "first_checked_at": "2026-12-11T22:22:31+00:00",
+      "last_checked_at": "2026-12-11T22:22:31+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Stabilizing Quantization-Aware Training by Implicit-Regularization on Hessian Matrix"
+    },
+    "arXiv:2505.01110": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.01110",
+      "identity_tokens": [
+        "arXiv:2505.01110"
+      ],
+      "reason": "要旨は「MateICL: Mitigating Attention Dispersion in Large-Scale In-Context Learning」について、Large Language Models (LLMs) have demonstrated remarkable capabilities in In-Context Learning (ICL). と述べる。本件は大規模In-Context Learningで注意の分散を抑えるMateICLは推論時の注意再較正機構だが、目的はICL性能の維持であり推論効率・スループットへの効果は示されていないためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:22:31+00:00",
+      "last_checked_at": "2026-12-11T22:22:31+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "MateICL: Mitigating Attention Dispersion in Large-Scale In-Context Learning"
+    },
+    "arXiv:2507.05649": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2507.05649",
+      "identity_tokens": [
+        "arXiv:2507.05649"
+      ],
+      "reason": "要旨は「DESIGN: Encrypted GNN Inference via Server-Side Input Graph Pruning」について、Graph Neural Networks (GNNs) have achieved state-of-the-art performance in various graph-based learning tasks. という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+      "first_checked_at": "2026-12-11T22:22:31+00:00",
+      "last_checked_at": "2026-12-11T22:22:31+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "DESIGN: Encrypted GNN Inference via Server-Side Input Graph Pruning"
+    },
+    "arXiv:2507.16624": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2507.16624",
+      "identity_tokens": [
+        "arXiv:2507.16624"
+      ],
+      "reason": "要旨は「A2Mamba: Attention-augmented State Space Models for Visual Recognition」について、Transformers and Mamba, initially invented for natural language processing, have inspired backbone architectures for visual recognition. という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+      "first_checked_at": "2026-12-11T22:22:31+00:00",
+      "last_checked_at": "2026-12-11T22:22:31+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "A2Mamba: Attention-augmented State Space Models for Visual Recognition"
+    },
+    "arXiv:2512.06288": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.06288",
+      "identity_tokens": [
+        "arXiv:2512.06288"
+      ],
+      "reason": "要旨は「Theoretical Compression Bounds for Wide Multilayer Perceptrons」について、Pruning and quantization techniques have been broadly successful in reducing the number of parameters needed for large neural networks, yet theoretical justification for their empirical success falls short. という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+      "first_checked_at": "2026-12-11T22:22:32+00:00",
+      "last_checked_at": "2026-12-11T22:22:32+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Theoretical Compression Bounds for Wide Multilayer Perceptrons"
+    },
+    "arXiv:2601.19900": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.19900",
+      "identity_tokens": [
+        "arXiv:2601.19900"
+      ],
+      "reason": "要旨は「Flexible Bit-Truncation Memory for Approximate Applications on the Edge」について、Bit truncation has demonstrated great potential to enable run-time quality-power adaptive data storage, thereby optimizing the power/energy efficiency of approximate applications and supporting their  と述べる。本件はエッジ向け近似アプリ用のビット切捨てメモリで実行時メモリ効率に触れるが、対象は汎用近似計算のメモリハードウェアでありLLM推論との接続は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:22:32+00:00",
+      "last_checked_at": "2026-12-11T22:22:32+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Flexible Bit-Truncation Memory for Approximate Applications on the Edge"
+    },
+    "DOI:10.48550/arxiv.2309.01945": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.48550/arxiv.2309.01945",
+      "identity_tokens": [
+        "DOI:10.48550/arxiv.2309.01945",
+        "arXiv:2309.01945"
+      ],
+      "reason": "要旨は「OHQ: On-chip Hardware-aware Quantization」について、Low-bit quantization emerges as one of the most promising compression approaches for deploying deep neural networks on edge devices. と述べる。本件はオンチップハードウェアを意識した混合精度量子化OHQでエッジDNNの圧縮に資するが、対象は汎用DNNでありLLM推論への適用は示されていないためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:22:32+00:00",
+      "last_checked_at": "2026-12-11T22:22:32+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "OHQ: On-chip Hardware-aware Quantization"
+    },
+    "arXiv:2112.04905": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2112.04905",
+      "identity_tokens": [
+        "arXiv:2112.04905"
+      ],
+      "reason": "要旨は「i-SpaSP: Structured Neural Pruning via Sparse Signal Recovery」について、We propose a novel, structured pruning algorithm for neural networks -- the iterative, Sparse Structured Pruning algorithm, dubbed as i-SpaSP. という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+      "first_checked_at": "2026-12-11T22:22:32+00:00",
+      "last_checked_at": "2026-12-11T22:22:32+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "i-SpaSP: Structured Neural Pruning via Sparse Signal Recovery"
+    },
+    "arXiv:2308.07662": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2308.07662",
+      "identity_tokens": [
+        "arXiv:2308.07662"
+      ],
+      "reason": "要旨は「Gradient-Based Post-Training Quantization: Challenging the Status Quo」について、Quantization has become a crucial step for the efficient deployment of deep neural networks, where floating point operations are converted to simpler fixed point operations. という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+      "first_checked_at": "2026-12-11T22:22:32+00:00",
+      "last_checked_at": "2026-12-11T22:22:32+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Gradient-Based Post-Training Quantization: Challenging the Status Quo"
+    },
+    "arXiv:2407.12217": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2407.12217",
+      "identity_tokens": [
+        "arXiv:2407.12217"
+      ],
+      "reason": "要旨は「AFIDAF: Alternating Fourier and Image Domain Adaptive Filters as an Efficient Alternative to Attention in ViTs」について、We propose and demonstrate an alternating Fourier and image domain filtering approach for feature extraction as an efficient alternative to build a vision backbone without using the computationally intensive attention. という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+      "first_checked_at": "2026-12-11T22:22:32+00:00",
+      "last_checked_at": "2026-12-11T22:22:32+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "AFIDAF: Alternating Fourier and Image Domain Adaptive Filters as an Efficient Alternative to Attention in ViTs"
+    },
+    "arXiv:2411.18055": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2411.18055",
+      "identity_tokens": [
+        "arXiv:2411.18055"
+      ],
+      "reason": "要旨は「FAMES: Fast Approximate Multiplier Substitution for Mixed-Precision Quantized DNNs-Down to 2 Bits!」について、A widely-used technique in designing energy-efficient deep neural network (DNN) accelerators is quantization. という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+      "first_checked_at": "2026-12-11T22:22:32+00:00",
+      "last_checked_at": "2026-12-11T22:22:32+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "FAMES: Fast Approximate Multiplier Substitution for Mixed-Precision Quantized DNNs-Down to 2 Bits!"
+    },
+    "arXiv:2504.04874": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2504.04874",
+      "identity_tokens": [
+        "arXiv:2504.04874"
+      ],
+      "reason": "要旨は「Futureproof Static Memory Planning」について、The NP-complete combinatorial optimization task of assigning offsets to a set of buffers with known sizes and lifetimes so as to minimize total memory usage is called dynamic storage allocation (DSA). と述べる。本件はDNNの静的アーキテクチャを前提にしたバッファ割当（動的ストレージ割当）のメモリ計画法であり、実行時メモリ削減に資するがLLM推論系への具体適用は示されていないためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:22:32+00:00",
+      "last_checked_at": "2026-12-11T22:22:32+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Futureproof Static Memory Planning"
+    },
+    "arXiv:2512.06362": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.06362",
+      "identity_tokens": [
+        "arXiv:2512.06362"
+      ],
+      "reason": "要旨は「A 33.6--136.2-TOPS/W Nonlinear Analog Computing-in-Memory Macro for Multi-Bit LSTM Accelerator in 65-nm CMOS」について、The energy efficiency of analog computing-in-memory (ACIM) accelerator for recurrent neural networks, particularly long short-term memory (LSTM) network, is limited by the high proportion of nonlinear (NL) operations typ という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+      "first_checked_at": "2026-12-11T22:22:32+00:00",
+      "last_checked_at": "2026-12-11T22:22:32+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "A 33.6--136.2-TOPS/W Nonlinear Analog Computing-in-Memory Macro for Multi-Bit LSTM Accelerator in 65-nm CMOS"
+    },
+    "arXiv:2307.04535": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2307.04535",
+      "identity_tokens": [
+        "arXiv:2307.04535"
+      ],
+      "reason": "要旨は「QBitOpt: Fast and Accurate Bitwidth Reallocation during Training」について、Quantizing neural networks is one of the most effective methods for achieving efficient inference on mobile and embedded devices. と述べる。本件は混合精度量子化のビット幅配分をQAT中に更新するQBitOptであり推論効率化に資するが、対象はモバイル／組込み向け汎用NNでLLM推論への適用は示されていないためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:22:32+00:00",
+      "last_checked_at": "2026-12-11T22:22:32+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "QBitOpt: Fast and Accurate Bitwidth Reallocation during Training"
+    },
+    "arXiv:2408.03663": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2408.03663",
+      "identity_tokens": [
+        "arXiv:2408.03663"
+      ],
+      "reason": "要旨は「Designing Extremely Memory-Efficient CNNs for On-device Vision Tasks」について、In this paper, we introduce a memory-efficient CNN (convolutional neural network), which enables resource-constrained low-end embedded and IoT devices to perform on-device vision tasks, such as image classification and o という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+      "first_checked_at": "2026-12-11T22:22:32+00:00",
+      "last_checked_at": "2026-12-11T22:22:32+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Designing Extremely Memory-Efficient CNNs for On-device Vision Tasks"
+    },
+    "arXiv:2501.08547": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2501.08547",
+      "identity_tokens": [
+        "arXiv:2501.08547"
+      ],
+      "reason": "要旨は「Reforge: Low-Latency Distributed GNN Serving with Selective Embedding Recomputation」について、Graph Neural Networks (GNNs) have been widely adopted for their ability to compute expressive node representations in graph datasets. と述べる。本件は大規模グラフ向け低レイテンシ分散GNNサービング（Reforge）で、サービング系の機構ではあるが対象はGNNでありLLM推論への直接適用はないためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:22:32+00:00",
+      "last_checked_at": "2026-12-11T22:22:32+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Reforge: Low-Latency Distributed GNN Serving with Selective Embedding Recomputation"
+    },
+    "arXiv:2505.19847": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.19847",
+      "identity_tokens": [
+        "arXiv:2505.19847"
+      ],
+      "reason": "要旨は「DGRAG: Distributed Graph-based Retrieval-Augmented Generation in Edge-Cloud Systems」について、Retrieval-Augmented Generation (RAG) improves factuality by grounding LLMs in external knowledge, yet conventional centralized RAG requires aggregating distributed data, raising privacy risks and incu と述べる。本件はエッジ・クラウド協調の分散グラフRAG（DGRAG）で推論時の検索レイテンシ削減を狙うが、主眼はRAGのプライバシと検索構成であり、LLM推論実行系への直接貢献は限定的であるためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:22:32+00:00",
+      "last_checked_at": "2026-12-11T22:22:32+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "DGRAG: Distributed Graph-based Retrieval-Augmented Generation in Edge-Cloud Systems"
+    },
+    "arXiv:2601.00894": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.00894",
+      "identity_tokens": [
+        "arXiv:2601.00894"
+      ],
+      "reason": "要旨は「When to Ponder: Adaptive Compute Allocation for Code Generation via Test-Time Training」について、Large language models apply uniform computation to all inputs, regardless of difficulty. という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+      "first_checked_at": "2026-12-11T22:22:32+00:00",
+      "last_checked_at": "2026-12-11T22:22:32+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "When to Ponder: Adaptive Compute Allocation for Code Generation via Test-Time Training"
+    },
+    "arXiv:2601.08025": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.08025",
+      "identity_tokens": [
+        "arXiv:2601.08025"
+      ],
+      "reason": "要旨は「Where to Split? A Pareto-Front Analysis of DNN Partitioning for Edge Inference」について、The deployment of deep neural networks (DNNs) on resource-constrained edge devices is frequently hindered by their significant computational and memory requirements. という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+      "first_checked_at": "2026-12-11T22:22:32+00:00",
+      "last_checked_at": "2026-12-11T22:22:32+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Where to Split? A Pareto-Front Analysis of DNN Partitioning for Edge Inference"
+    },
+    "arXiv:2306.14031": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2306.14031",
+      "identity_tokens": [
+        "arXiv:2306.14031"
+      ],
+      "reason": "要旨は「Partitioning-Guided K-Means: Extreme Empty Cluster Resolution for Extreme Model Compression」について、Compactness in deep learning can be critical to a model's viability in low-resource applications, and a common approach to extreme model compression is quantization. という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+      "first_checked_at": "2026-12-11T22:22:32+00:00",
+      "last_checked_at": "2026-12-11T22:22:32+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Partitioning-Guided K-Means: Extreme Empty Cluster Resolution for Extreme Model Compression"
+    },
+    "arXiv:2402.07200": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2402.07200",
+      "identity_tokens": [
+        "arXiv:2402.07200"
+      ],
+      "reason": "要旨は「Outlier-Aware Training for Low-Bit Quantization of Structural Re-Parameterized Networks」について、Lightweight design of Convolutional Neural Networks (CNNs) requires co-design efforts in the model architectures and compression techniques. と述べる。本件は構造的再パラメータ化CNNの低ビット量子化に向けた外れ値配慮訓練であり、量子化推論に資するが対象はCNNでLLM推論への適用はないためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:22:32+00:00",
+      "last_checked_at": "2026-12-11T22:22:32+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Outlier-Aware Training for Low-Bit Quantization of Structural Re-Parameterized Networks"
+    },
+    "arXiv:2407.19965": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2407.19965",
+      "identity_tokens": [
+        "arXiv:2407.19965"
+      ],
+      "reason": "要旨は「Simply Trainable Nearest Neighbour Machine Translation with GPU Inference」について、Nearest neighbor machine translation is a successful approach for fast domain adaption, which interpolates the pre-trained transformers with domain-specific token-level k-nearest-neighbor (kNN) retrieval without retraini という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+      "first_checked_at": "2026-12-11T22:22:32+00:00",
+      "last_checked_at": "2026-12-11T22:22:32+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Simply Trainable Nearest Neighbour Machine Translation with GPU Inference"
+    },
+    "arXiv:2410.22793": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2410.22793",
+      "identity_tokens": [
+        "arXiv:2410.22793"
+      ],
+      "reason": "要旨は「Less is More: DocString Compression in Code Generation」について、The widespread use of Large Language Models (LLMs) in software engineering has intensified the need for improved model and resource efficiency. と述べる。本件はコード生成におけるDocString（プロンプト）圧縮の実証研究で入力トークン削減＝LLM推論コスト削減に触れるが、達成した削減は約10％の評価研究であり推論機構の提案ではないためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:22:32+00:00",
+      "last_checked_at": "2026-12-11T22:22:32+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Less is More: DocString Compression in Code Generation"
+    },
+    "arXiv:2110.07809": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2110.07809",
+      "identity_tokens": [
+        "arXiv:2110.07809"
+      ],
+      "reason": "要旨は「PTQ-SL: Exploring the Sub-layerwise Post-training Quantization」について、Network quantization is a powerful technique to compress convolutional neural networks. という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+      "first_checked_at": "2026-12-11T22:22:33+00:00",
+      "last_checked_at": "2026-12-11T22:22:33+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "PTQ-SL: Exploring the Sub-layerwise Post-training Quantization"
+    },
+    "arXiv:2203.08080": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2203.08080",
+      "identity_tokens": [
+        "arXiv:2203.08080"
+      ],
+      "reason": "要旨は「Implicit Feature Decoupling with Depthwise Quantization」について、Quantization has been applied to multiple domains in Deep Neural Networks (DNNs). という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+      "first_checked_at": "2026-12-11T22:22:33+00:00",
+      "last_checked_at": "2026-12-11T22:22:33+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Implicit Feature Decoupling with Depthwise Quantization"
+    },
+    "arXiv:2403.18228": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2403.18228",
+      "identity_tokens": [
+        "arXiv:2403.18228"
+      ],
+      "reason": "要旨は「Fourier or Wavelet bases as counterpart self-attention in spikformer for efficient visual classification」について、Energy-efficient spikformer has been proposed by integrating the biologically plausible spiking neural network (SNN) and artificial Transformer, whereby the Spiking Self-Attention (SSA) is used to ach と述べる。本件はSpikformerの自己注意をフーリエ／ウェーブレット基底へ置換する効率化だが、対象は画像分類向けSNNでありLLM推論への適用は示されていないためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:22:33+00:00",
+      "last_checked_at": "2026-12-11T22:22:33+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Fourier or Wavelet bases as counterpart self-attention in spikformer for efficient visual classification"
     }
   }
 }

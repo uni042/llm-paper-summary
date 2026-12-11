@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6072fc4c9a5a0bbc-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2601.19900",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2601.19900",
+    "identity_tokens": [
+      "arXiv:2601.19900"
+    ],
+    "reason": "要旨は「Flexible Bit-Truncation Memory for Approximate Applications on the Edge」について、Bit truncation has demonstrated great potential to enable run-time quality-power adaptive data storage, thereby optimizing the power/energy efficiency of approximate applications and supporting their  と述べる。本件はエッジ向け近似アプリ用のビット切捨てメモリで実行時メモリ効率に触れるが、対象は汎用近似計算のメモリハードウェアでありLLM推論との接続は薄いためborderlineとした。",
+    "first_checked_at": "2026-12-11T22:22:32+00:00",
+    "last_checked_at": "2026-12-11T22:22:32+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Flexible Bit-Truncation Memory for Approximate Applications on the Edge"
+  },
+  "processed_at": "2026-12-11T22:22:32+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6072fc4c9a5a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

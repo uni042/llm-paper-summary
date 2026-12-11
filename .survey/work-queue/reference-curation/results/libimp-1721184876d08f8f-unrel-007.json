@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1721184876d08f8f-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.12369",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.12369",
+    "identity_tokens": [
+      "arXiv:2510.12369"
+    ],
+    "reason": "要旨は「A Hierarchical Quantized Tokenization Framework for Task-Adaptive Graph Representation Learning」について、Foundation models in language and vision benefit from a unified discrete token interface that converts raw inputs into sequences for scalable pre-training and inference. と述べる。本件はグラフ表現学習向け量子化トークン化フレームワークであり、グラフ応用でLLM推論への接続はないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T22:22:30+00:00",
+    "last_checked_at": "2026-12-11T22:22:30+00:00",
+    "linked_from": [],
+    "title": "A Hierarchical Quantized Tokenization Framework for Task-Adaptive Graph Representation Learning"
+  },
+  "processed_at": "2026-12-11T22:22:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1721184876d0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-69209cda144f0db0-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2306.14031",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2306.14031",
+    "identity_tokens": [
+      "arXiv:2306.14031"
+    ],
+    "reason": "要旨は「Partitioning-Guided K-Means: Extreme Empty Cluster Resolution for Extreme Model Compression」について、Compactness in deep learning can be critical to a model's viability in low-resource applications, and a common approach to extreme model compression is quantization. という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+    "first_checked_at": "2026-12-11T22:22:32+00:00",
+    "last_checked_at": "2026-12-11T22:22:32+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Partitioning-Guided K-Means: Extreme Empty Cluster Resolution for Extreme Model Compression"
+  },
+  "processed_at": "2026-12-11T22:22:32+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-69209cda144f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

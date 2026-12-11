@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-717cc12bdbad7f67-border-016",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2403.18228",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2403.18228",
+    "identity_tokens": [
+      "arXiv:2403.18228"
+    ],
+    "reason": "要旨は「Fourier or Wavelet bases as counterpart self-attention in spikformer for efficient visual classification」について、Energy-efficient spikformer has been proposed by integrating the biologically plausible spiking neural network (SNN) and artificial Transformer, whereby the Spiking Self-Attention (SSA) is used to ach と述べる。本件はSpikformerの自己注意をフーリエ／ウェーブレット基底へ置換する効率化だが、対象は画像分類向けSNNでありLLM推論への適用は示されていないためborderlineとした。",
+    "first_checked_at": "2026-12-11T22:22:33+00:00",
+    "last_checked_at": "2026-12-11T22:22:33+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Fourier or Wavelet bases as counterpart self-attention in spikformer for efficient visual classification"
+  },
+  "processed_at": "2026-12-11T22:22:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-717cc12bdbad",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
