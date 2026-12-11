@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-11T17:55:10+00:00",
-  "record_count": 15760,
+  "updated_at": "2026-12-11T22:18:44+00:00",
+  "record_count": 15778,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -216745,9 +216745,9 @@
         "id:arXiv:2612.10981",
         "url:https://arxiv.org/abs/2612.10981"
       ],
-      "reason": "EdgeRock-4B: 固定メモリ型ハイブリッド推論モデルのRMA記憶監査とH100上でのバッチ1〜512・投機的デコード比較ベンチマークを含む診断・サービング評価研究。",
+      "reason": "Audits EdgeRock-4B constant-memory hybrid reasoning architecture with theoretical binding probes and H100 transactional serving throughput measurements.",
       "first_checked_at": "2026-12-08T22:20:42+00:00",
-      "last_checked_at": "2026-12-10T17:42:51+00:00",
+      "last_checked_at": "2026-12-11T22:18:40+00:00",
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Auditing and Extending Constant-Memory Hybrid Reasoning Models: Theory, Intervention-Based Diagnostics, and Transactional Serving on EdgeRock-4B"
@@ -238617,9 +238617,9 @@
         "id:arXiv:2612.13120",
         "url:https://arxiv.org/abs/2612.13120"
       ],
-      "reason": "vla-hip: AMD APU統合GPU (gfx1151) 向けに11種のVLA方策をHIPカーネルとビット一致参照ゲートで高速実行する推論エンジンだが、ロボティクスVLA特化のため境界。",
+      "reason": "vla-hip builds a HIP inference engine for 11 robotics VLA policies on an AMD integrated GPU; strong kernel numerics engineering but robotics-policy specific.",
       "first_checked_at": "2026-12-10T17:42:50+00:00",
-      "last_checked_at": "2026-12-10T17:42:50+00:00",
+      "last_checked_at": "2026-12-11T22:18:40+00:00",
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "vla-hip: Real-Time Vision-Language-Action Inference on an AMD APU with HIP Kernels and Reference-Gated Numerics"
@@ -250813,6 +250813,260 @@
       ],
       "borderline_recheck_count": 0,
       "title": "BasisNet: Two-stage Model Synthesis for Efficient Inference"
+    },
+    "arXiv:2612.16402": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.16402",
+      "identity_tokens": [
+        "arXiv:2612.16402"
+      ],
+      "reason": "無線エッジネットワーク上で基地局LLMのKVキャッシュを共有する協調推論の資源配分最適化を定式化した研究であり、KV共有の発想は推論系だが主眼は通信・計算資源の最適化問題であり、サービング機構の実装貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:18:39+00:00",
+      "last_checked_at": "2026-12-11T22:18:39+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Joint KV Cache Scheduling and Resource Allocation for Collaborative LLM Inference in Wireless Edge Networks"
+    },
+    "arXiv:2612.16393": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.16393",
+      "identity_tokens": [
+        "arXiv:2612.16393"
+      ],
+      "reason": "非同期RLポストトレーニングで版の異なる軌跡のロールアウトを混在させるCoRollは、サービングエンジンのKV再構築回避など推論系技術を含むが、主目的は学習パイプラインの効率化であり推論システムへの貢献は従属的なためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:18:39+00:00",
+      "last_checked_at": "2026-12-11T22:18:39+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "CoRoll: Fast and Memory-Efficient Mixed-Version Rollout for Asynchronous RL Post-Training"
+    },
+    "arXiv:2612.16326": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.16326",
+      "identity_tokens": [
+        "arXiv:2612.16326"
+      ],
+      "reason": "視覚トークン削減・量子化・ランタイム最適化をエージェントが品質制約付きで共最適化するAgent4FastVLMはVLM推論高速化を扱うが、主眼は最適化スキルの探索エージェントであり、推論機構自体の新規貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:18:39+00:00",
+      "last_checked_at": "2026-12-11T22:18:39+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Beyond Isolated Speedups: Agentic Co-Optimization for VLM Inference"
+    },
+    "arXiv:2612.15798": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.15798",
+      "identity_tokens": [
+        "arXiv:2612.15798"
+      ],
+      "reason": "新興アクセラレータ混在のエージェントサービングクラスタを対象とするシミュレーションフレームワークQuettaSimの展望的論文であり、推論基盤の計測には関わるが新規のサービング機構の提案ではないためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:18:39+00:00",
+      "last_checked_at": "2026-12-11T22:18:39+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Beyond the Homogeneity Wall: A System-Level Perspective on Emerging Accelerators for Heterogeneous Agent Serving Clusters"
+    },
+    "arXiv:2612.15740": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.15740",
+      "identity_tokens": [
+        "arXiv:2612.15740"
+      ],
+      "reason": "自己回帰ビデオ生成向けのサブビットKVキャッシュ圧縮SuBitKVの提案であり、KV圧縮機構自体は推論系技術だが対象はビデオ生成モデルであり、LLM推論システムへの適用は要旨上確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:18:39+00:00",
+      "last_checked_at": "2026-12-11T22:18:39+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "SuBitKV: Sub-Bit KV Cache Compression for Autoregressive Video Generation"
+    },
+    "arXiv:2612.16914": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.16914",
+      "identity_tokens": [
+        "arXiv:2612.16914"
+      ],
+      "reason": "コーディングエージェントによる分散AIシステムの自律最適化フレームワークStackEvolveの提案であり、対象は汎用のシステム最適化エージェントで、LLM推論機構そのものへの直接貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:18:39+00:00",
+      "last_checked_at": "2026-12-11T22:18:39+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "StackEvolve: Autonomous Optimization of AI Systems with Coding Agents"
+    },
+    "arXiv:2612.16102": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.16102",
+      "identity_tokens": [
+        "arXiv:2612.16102",
+        "id:arXiv:2612.16102",
+        "url:https://arxiv.org/abs/2612.16102"
+      ],
+      "reason": "RRSD relaxes speculative resampling using visual codebook similarity for autoregressive image generation (LlamaGen-XL/Lumina-mGPT) rather than text LLMs.",
+      "first_checked_at": "2026-12-11T22:18:39+00:00",
+      "last_checked_at": "2026-12-11T22:18:39+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Don't Waste Tokens: Relaxed Resampling Speculative Decoding (RRSD) for Autoregressive Image Generation"
+    },
+    "arXiv:2612.17007": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.17007",
+      "identity_tokens": [
+        "arXiv:2612.17007",
+        "id:arXiv:2612.17007",
+        "url:https://arxiv.org/abs/2612.17007"
+      ],
+      "reason": "Applies an LLM with deadline fallback as a Multi-access Edge Computing task-offloading controller rather than optimizing LLM inference infrastructure.",
+      "first_checked_at": "2026-12-11T22:18:39+00:00",
+      "last_checked_at": "2026-12-11T22:18:39+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Deadline-Aware LLM-Assisted Task Offloading for Multi-access Edge Computing"
+    },
+    "arXiv:2612.16993": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.16993",
+      "identity_tokens": [
+        "arXiv:2612.16993",
+        "id:arXiv:2612.16993",
+        "url:https://arxiv.org/abs/2612.16993"
+      ],
+      "reason": "Formal Verus verification case study of MoE inference components in nano-vLLM; software-verification methodology rather than inference performance optimization.",
+      "first_checked_at": "2026-12-11T22:18:40+00:00",
+      "last_checked_at": "2026-12-11T22:18:40+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM"
+    },
+    "arXiv:2612.16864": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.16864",
+      "identity_tokens": [
+        "arXiv:2612.16864"
+      ],
+      "reason": "エージェントRLの学習時に共有プリフィックスの再計算を木構造で排除するTree-MSAは、プリフィックス共有という推論系技術を使うものの主目的が学習スループット改善であり、推論システムへの貢献は間接的なためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:18:40+00:00",
+      "last_checked_at": "2026-12-11T22:18:40+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Tree-MSA: Eliminating Prefix Recomputation in Production-Scale Agent RL with MiniMax Sparse Attention"
+    },
+    "arXiv:2612.16349": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.16349",
+      "identity_tokens": [
+        "arXiv:2612.16349"
+      ],
+      "reason": "ビデオ拡散Transformer向けのフレーム認識型スパース注意Frame Attentionの提案であり、注意機構の効率化ではあるが対象はビデオ拡散モデルの生成であり、LLM推論システムへの適用は要旨上確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:18:40+00:00",
+      "last_checked_at": "2026-12-11T22:18:40+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Frame Attention: Frame-Aware Sparse Attention for Efficient Video Diffusion"
+    },
+    "arXiv:2612.16276": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.16276",
+      "identity_tokens": [
+        "arXiv:2612.16276"
+      ],
+      "reason": "全二重オムニモデルのリアルタイム通信スタックCadenceはモデルサービングとネットワーク転送の協調を含むが、主眼はリアルタイム通信であり、LLMサービング機構への貢献は部分的なためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:18:40+00:00",
+      "last_checked_at": "2026-12-11T22:18:40+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Cadence: Rethinking Real-Time Communication for Full-Duplex Omni-Model Interaction"
+    },
+    "arXiv:2605.15177": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.15177",
+      "identity_tokens": [
+        "arXiv:2605.15177",
+        "id:arXiv:2605.15177",
+        "url:https://arxiv.org/abs/2605.15177"
+      ],
+      "reason": "OpenDeepThink scales parallel test-time reasoning breadth via pairwise Bradley-Terry LLM judging over sequential rounds without system-level serving optimizations.",
+      "first_checked_at": "2026-12-11T22:18:40+00:00",
+      "last_checked_at": "2026-12-11T22:18:40+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "OpenDeepThink: Parallel Reasoning via Bradley-Terry Aggregation"
+    },
+    "arXiv:2602.04926": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.04926",
+      "identity_tokens": [
+        "arXiv:2602.04926",
+        "id:arXiv:2602.04926",
+        "url:https://arxiv.org/abs/2602.04926"
+      ],
+      "reason": "AutoPrunedRetriever stores compressed reasoning graphs in a symbolic codebook for RAG prompt reuse, targeting retrieval compactness rather than LLM runtime/KV.",
+      "first_checked_at": "2026-12-11T22:18:40+00:00",
+      "last_checked_at": "2026-12-11T22:18:40+00:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2023-2309.17453-streamingllm.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Pruning Minimal Reasoning Graphs for Efficient Retrieval-Augmented Generation"
+    },
+    "arXiv:2310.16898": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2310.16898",
+      "identity_tokens": [
+        "arXiv:2310.16898",
+        "id:arXiv:2310.16898",
+        "url:https://arxiv.org/abs/2310.16898"
+      ],
+      "reason": "MCUFormer co-designs NAS, low-rank decomposition, and an inference operator library for Vision Transformers on memory-limited microcontrollers.",
+      "first_checked_at": "2026-12-11T22:18:40+00:00",
+      "last_checked_at": "2026-12-11T22:18:40+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2101.01321-i-bert-integer-only-bert-quantization.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MCUFormer: Deploying Vision Tranformers on Microcontrollers with Limited Memory"
+    },
+    "arXiv:2612.16421": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.16421",
+      "identity_tokens": [
+        "arXiv:2612.16421",
+        "id:arXiv:2612.16421",
+        "url:https://arxiv.org/abs/2612.16421"
+      ],
+      "reason": "Hardware Awareness Benchmark and Alloy execution-tested primitive catalog help coding agents write kernels for emerging accelerators, focusing on agent tooling.",
+      "first_checked_at": "2026-12-11T22:18:40+00:00",
+      "last_checked_at": "2026-12-11T22:18:40+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Beyond the Headers: Execution-Tested Hardware Documentation for Coding Agents"
+    },
+    "arXiv:2612.16694": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.16694",
+      "identity_tokens": [
+        "arXiv:2612.16694"
+      ],
+      "reason": "画像編集モデルで編集対象トークンだけを疎に推論するSLICEの提案であり、推論計算の削減機構ではあるが対象は画像編集の拡散モデルで、LLM推論システムへの適用は要旨上確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:18:41+00:00",
+      "last_checked_at": "2026-12-11T22:18:41+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Edit What Matters: Context-Aware Sparse Inference for Visual Editing"
+    },
+    "arXiv:2612.17232": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.17232",
+      "identity_tokens": [
+        "arXiv:2612.17232"
+      ],
+      "reason": "ストリーミングビデオLLMで文脈の再構築を避けチャンクを一度だけ保存し注意層から古いチャンクを退避させるEfficientStreamの提案であり、推論効率機構を含むが対象はモバイル向けビデオ理解モデルに限られるためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:18:41+00:00",
+      "last_checked_at": "2026-12-11T22:18:41+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices"
     }
   }
 }

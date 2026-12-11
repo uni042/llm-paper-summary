@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5b124d5960d5fbc6-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.17232",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.17232",
+    "identity_tokens": [
+      "arXiv:2612.17232"
+    ],
+    "reason": "ストリーミングビデオLLMで文脈の再構築を避けチャンクを一度だけ保存し注意層から古いチャンクを退避させるEfficientStreamの提案であり、推論効率機構を含むが対象はモバイル向けビデオ理解モデルに限られるためborderlineとした。",
+    "first_checked_at": "2026-12-11T22:18:41+00:00",
+    "last_checked_at": "2026-12-11T22:18:41+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices"
+  },
+  "processed_at": "2026-12-11T22:18:41+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5b124d5960d5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-114fbefd1ef7cc5f-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.16402",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.16402",
+    "identity_tokens": [
+      "arXiv:2612.16402"
+    ],
+    "reason": "無線エッジネットワーク上で基地局LLMのKVキャッシュを共有する協調推論の資源配分最適化を定式化した研究であり、KV共有の発想は推論系だが主眼は通信・計算資源の最適化問題であり、サービング機構の実装貢献は薄いためborderlineとした。",
+    "first_checked_at": "2026-12-11T22:18:39+00:00",
+    "last_checked_at": "2026-12-11T22:18:39+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Joint KV Cache Scheduling and Resource Allocation for Collaborative LLM Inference in Wireless Edge Networks"
+  },
+  "processed_at": "2026-12-11T22:18:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-114fbefd1ef7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

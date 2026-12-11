@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5b124d5960d5fbc6-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.16694",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.16694",
+    "identity_tokens": [
+      "arXiv:2612.16694"
+    ],
+    "reason": "画像編集モデルで編集対象トークンだけを疎に推論するSLICEの提案であり、推論計算の削減機構ではあるが対象は画像編集の拡散モデルで、LLM推論システムへの適用は要旨上確認できないためborderlineとした。",
+    "first_checked_at": "2026-12-11T22:18:41+00:00",
+    "last_checked_at": "2026-12-11T22:18:41+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Edit What Matters: Context-Aware Sparse Inference for Visual Editing"
+  },
+  "processed_at": "2026-12-11T22:18:41+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5b124d5960d5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

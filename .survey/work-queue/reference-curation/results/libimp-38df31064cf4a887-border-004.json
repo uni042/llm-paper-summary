@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-38df31064cf4a887-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.16349",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.16349",
+    "identity_tokens": [
+      "arXiv:2612.16349"
+    ],
+    "reason": "ビデオ拡散Transformer向けのフレーム認識型スパース注意Frame Attentionの提案であり、注意機構の効率化ではあるが対象はビデオ拡散モデルの生成であり、LLM推論システムへの適用は要旨上確認できないためborderlineとした。",
+    "first_checked_at": "2026-12-11T22:18:40+00:00",
+    "last_checked_at": "2026-12-11T22:18:40+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Frame Attention: Frame-Aware Sparse Attention for Efficient Video Diffusion"
+  },
+  "processed_at": "2026-12-11T22:18:40+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-38df31064cf4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

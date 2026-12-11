@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-38df31064cf4a887-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.16864",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.16864",
+    "identity_tokens": [
+      "arXiv:2612.16864"
+    ],
+    "reason": "エージェントRLの学習時に共有プリフィックスの再計算を木構造で排除するTree-MSAは、プリフィックス共有という推論系技術を使うものの主目的が学習スループット改善であり、推論システムへの貢献は間接的なためborderlineとした。",
+    "first_checked_at": "2026-12-11T22:18:40+00:00",
+    "last_checked_at": "2026-12-11T22:18:40+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Tree-MSA: Eliminating Prefix Recomputation in Production-Scale Agent RL with MiniMax Sparse Attention"
+  },
+  "processed_at": "2026-12-11T22:18:40+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-38df31064cf4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
