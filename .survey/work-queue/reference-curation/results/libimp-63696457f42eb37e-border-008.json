@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-63696457f42eb37e-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.3390/s25175387",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.3390/s25175387",
+    "identity_tokens": [
+      "DOI:10.3390/s25175387"
+    ],
+    "reason": "要旨は「MECO: Mixture-of-Expert Codebooks for Multiple Dense Prediction Tasks」について、Autonomous systems operating in embedded environments require robust scene understanding under computational constraints. という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+    "first_checked_at": "2026-12-11T08:13:51+00:00",
+    "last_checked_at": "2026-12-11T08:13:51+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "MECO: Mixture-of-Expert Codebooks for Multiple Dense Prediction Tasks"
+  },
+  "processed_at": "2026-12-11T08:13:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-63696457f42e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

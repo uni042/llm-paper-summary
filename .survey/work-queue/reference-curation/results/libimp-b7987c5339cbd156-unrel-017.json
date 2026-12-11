@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b7987c5339cbd156-unrel-017",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1145/3649409.3691086",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1145/3649409.3691086",
+    "identity_tokens": [
+      "DOI:10.1145/3649409.3691086"
+    ],
+    "reason": "要旨は「Understanding Algorithmic Problem Solving using LLMs」について、With the rapid advancement of Large Language Models (LLMs) many instructors for Computer Science courses have begun to opt to allow students to use them as an additional educational resource but often warn that the outpu という内容で、主眼は応用・評価・学習・能力そのものであり、LLM推論の実行機構・メモリ・スケジューリング等への直接貢献は要旨に確認できない。",
+    "first_checked_at": "2026-12-11T08:13:54+00:00",
+    "last_checked_at": "2026-12-11T08:13:54+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2022-2203.07814-competition-level-code-generation-with-alphacode.md"
+    ],
+    "title": "Understanding Algorithmic Problem Solving using LLMs"
+  },
+  "processed_at": "2026-12-11T08:13:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b7987c5339cb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

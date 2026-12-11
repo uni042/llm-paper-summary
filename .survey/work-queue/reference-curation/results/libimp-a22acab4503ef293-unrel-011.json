@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a22acab4503ef293-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/iros60139.2025.11246372",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/iros60139.2025.11246372",
+    "identity_tokens": [
+      "DOI:10.1109/iros60139.2025.11246372"
+    ],
+    "reason": "要旨は「Deep Learning-Based Pig Behavior Captioning for Smart Livestock Farming」について、Precise monitoring of pig behavior has become pivotal for enhancing animal welfare and breeding efficiency. という内容で、主眼は応用・評価・学習・能力そのものであり、LLM推論の実行機構・メモリ・スケジューリング等への直接貢献は要旨に確認できない。",
+    "first_checked_at": "2026-12-11T08:13:53+00:00",
+    "last_checked_at": "2026-12-11T08:13:53+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2021-2107.02192-long-short-transformer-efficient-transformers-for-language-and-vision.md"
+    ],
+    "title": "Deep Learning-Based Pig Behavior Captioning for Smart Livestock Farming"
+  },
+  "processed_at": "2026-12-11T08:13:53+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a22acab4503e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

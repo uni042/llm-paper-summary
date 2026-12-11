@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6711360b9979d8d9-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2302.10570",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2302.10570",
+    "identity_tokens": [
+      "arXiv:2302.10570"
+    ],
+    "reason": "要旨は「Co-Driven Recognition of Semantic Consistency via the Fusion of Transformer and HowNet Sememes Knowledge」について、Semantic consistency recognition aims to detect and judge whether the semantics of two text sentences are consistent with each other. という内容で、主眼は応用・評価・学習・能力そのものであり、LLM推論の実行機構・メモリ・スケジューリング等への直接貢献は要旨に確認できない。",
+    "first_checked_at": "2026-12-11T08:13:51+00:00",
+    "last_checked_at": "2026-12-11T08:13:51+00:00",
+    "linked_from": [
+      "papers/inference/16-weight-quantization-compression/2022-2208.07339-llm-int8-8-bit-matrix-multiplication-for-transformers-at-scale.md"
+    ],
+    "title": "Co-Driven Recognition of Semantic Consistency via the Fusion of Transformer and HowNet Sememes Knowledge"
+  },
+  "processed_at": "2026-12-11T08:13:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6711360b9979",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

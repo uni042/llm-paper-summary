@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-084c3fd5a8d8a64e-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2509.25973",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2509.25973",
+    "identity_tokens": [
+      "arXiv:2509.25973"
+    ],
+    "reason": "要旨は「Scalable and Robust LLM Unlearning by Correcting Responses with Retrieved Exclusions」について、Language models trained on web-scale corpora risk memorizing and exposing sensitive information, prompting the need for effective machine unlearning. という内容で、主眼は応用・評価・学習・能力そのものであり、LLM推論の実行機構・メモリ・スケジューリング等への直接貢献は要旨に確認できない。",
+    "first_checked_at": "2026-12-11T08:13:49+00:00",
+    "last_checked_at": "2026-12-11T08:13:49+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2310.04408-recomp-improving-retrieval-augmented-lms-with-compression-and-selective-.md"
+    ],
+    "title": "Scalable and Robust LLM Unlearning by Correcting Responses with Retrieved Exclusions"
+  },
+  "processed_at": "2026-12-11T08:13:49+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-084c3fd5a8d8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
