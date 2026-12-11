@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3815a56e3116c03c-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2304.02654",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2304.02654",
+    "identity_tokens": [
+      "arXiv:2304.02654"
+    ],
+    "reason": "大規模な遠隔DNNを2人のスーパーバイザで効率的に使う枠組みは、分散配置の発想として関連するが、要旨からは実行機構の具体性が読み取れずLLM推論への適用も不明なためborderlineとした。",
+    "first_checked_at": "2026-12-11T08:12:06+00:00",
+    "last_checked_at": "2026-12-11T08:12:06+00:00",
+    "linked_from": [
+      "papers/inference/12-moe-parallelism-communication/2021-2101.03961-switch-transformers-scaling-to-trillion-parameter-models-with-simple-and.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Adopting Two Supervisors for Efficient Use of Large-Scale Remote Deep Neural Networks"
+  },
+  "processed_at": "2026-12-11T08:12:06+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3815a56e3116",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

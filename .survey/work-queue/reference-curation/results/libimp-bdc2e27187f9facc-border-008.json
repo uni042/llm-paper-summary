@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bdc2e27187f9facc-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2411.14343",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2411.14343",
+    "identity_tokens": [
+      "arXiv:2411.14343"
+    ],
+    "reason": "低資源言語向けにCommon Crawlから適応用データを集めるUnifiedCrawlは、LLM適応のデータ基盤として関連するが、対象は学習データ収集であり推論システムへの貢献はないためborderlineとした。",
+    "first_checked_at": "2026-12-11T08:12:09+00:00",
+    "last_checked_at": "2026-12-11T08:12:09+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2022-2211.10438-smoothquant-accurate-and-efficient-post-training-quantization-for-large-language-models.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "UnifiedCrawl: Aggregated Common Crawl for Affordable Adaptation of LLMs on Low-Resource Languages"
+  },
+  "processed_at": "2026-12-11T08:12:09+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bdc2e27187f9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

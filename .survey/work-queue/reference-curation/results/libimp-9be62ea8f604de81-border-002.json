@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9be62ea8f604de81-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.13615",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.13615",
+    "identity_tokens": [
+      "arXiv:2611.13615"
+    ],
+    "reason": "要旨冒頭が示す本論文固有の内容は「Large language model agents reuse execution experience to improve reliability on complex tool-based tasks.」であり、効率化・実装・資源管理の観点でLLM推論と関連する要素はあるものの、対象が周辺機構・特定応用・理論的分析に寄っており、LLM推論システムへの直接の貢献としては薄いためborderlineとする。",
+    "first_checked_at": "2026-12-11T08:12:08+00:00",
+    "last_checked_at": "2026-12-11T08:12:08+00:00",
+    "linked_from": [
+      "papers/inference/14-agentic-inference-serving-runtime/2025-2509.25140-reasoningbank-scaling-agent-self-evolving-with-reasoning-memory.md",
+      "papers/inference/99-other-inference-systems/2025-2509.17360-cortex-achieving-low-latency-cost-efficient-remote-data-access-for-llm-v.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Synapse-Control: Making Agent Experience Actionable with Lightweight Runtime Control"
+  },
+  "processed_at": "2026-12-11T08:12:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9be62ea8f604",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

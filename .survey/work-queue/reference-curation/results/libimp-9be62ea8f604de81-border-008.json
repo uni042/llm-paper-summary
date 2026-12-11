@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9be62ea8f604de81-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.26258",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.26258",
+    "identity_tokens": [
+      "arXiv:2610.26258"
+    ],
+    "reason": "要旨冒頭が示す本論文固有の内容は「Large Audio Language Models (LALMs) reason over speech, environmental sounds, music, and other acoustic information.」であり、効率化・実装・資源管理の観点でLLM推論と関連する要素はあるものの、対象が周辺機構・特定応用・理論的分析に寄っており、LLM推論システムへの直接の貢献としては薄いためborderlineとする。",
+    "first_checked_at": "2026-12-11T08:12:08+00:00",
+    "last_checked_at": "2026-12-11T08:12:08+00:00",
+    "linked_from": [
+      "papers/inference/04-conditional-computation/2025-2502.11494-stop-looking-for-important-tokens-in-multimodal-language-models-duplicat.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "AudioScorer: Learning Question-Aware Token Relevance for Large Audio Language Models"
+  },
+  "processed_at": "2026-12-11T08:12:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9be62ea8f604",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

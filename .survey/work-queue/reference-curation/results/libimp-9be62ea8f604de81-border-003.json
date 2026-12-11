@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9be62ea8f604de81-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.24943",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.24943",
+    "identity_tokens": [
+      "arXiv:2611.24943"
+    ],
+    "reason": "要旨冒頭が示す本論文固有の内容は「Computational complexity theory offers a principled framework for characterizing the efficiency of computational problems, and Large Language Models (LLMs) can similarly be viewed 」であり、効率化・実装・資源管理の観点でLLM推論と関連する要素はあるものの、対象が周辺機構・特定応用・理論的分析に寄っており、LLM推論システムへの直接の貢献としては薄いためborderlineとする。",
+    "first_checked_at": "2026-12-11T08:12:08+00:00",
+    "last_checked_at": "2026-12-11T08:12:08+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2025-2509.12886-the-llm-already-knows-estimating-llm-perceived-question-difficulty-via-h.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "LLM Complexity: Towards a Computational Complexity View of Large Language Model Inference"
+  },
+  "processed_at": "2026-12-11T08:12:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9be62ea8f604",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

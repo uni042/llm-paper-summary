@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-eb1c7a6a5d936399-border-017",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.48550/arxiv.2508.04660",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.48550/arxiv.2508.04660",
+    "identity_tokens": [
+      "DOI:10.48550/arxiv.2508.04660",
+      "arXiv:2508.04660"
+    ],
+    "reason": "言語モデルプログラム向けにモジュール単位でGRPOとプロンプト最適化を合成する枠組みは、複数LLM呼び出しの構成を含むが、対象は学習・最適化手法であり推論実行機構ではないためborderlineとした。",
+    "first_checked_at": "2026-12-11T08:12:10+00:00",
+    "last_checked_at": "2026-12-11T08:12:10+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Multi-module GRPO: Composing Policy Gradients and Prompt Optimization for Language Model Programs"
+  },
+  "processed_at": "2026-12-11T08:12:10+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-eb1c7a6a5d93",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

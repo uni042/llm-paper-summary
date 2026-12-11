@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ab35c5381e596c30-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2502.11573",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2502.11573",
+    "identity_tokens": [
+      "arXiv:2502.11573"
+    ],
+    "reason": "要旨冒頭が示す本論文固有の内容は「Large Language Models (LLMs) and Multimodal Large Language Models (MLLMs) have made significant advancements in reasoning capabilities.」であり、扱うのは「InfiR : Crafting Effective Small Language Models and Multimodal Small Language Models in Reasoning」に関する応用・評価・学習手法等であって、LLM推論の実行機構・メモリ・スケジューリング等への直接の技術的貢献は要旨に確認できないためunrelatedとする。",
+    "first_checked_at": "2026-12-11T08:12:08+00:00",
+    "last_checked_at": "2026-12-11T08:12:08+00:00",
+    "linked_from": [
+      "papers/inference/07-kv-cache-optimization-compression/2024-2405.04434-deepseek-v2-mla.md"
+    ],
+    "title": "InfiR : Crafting Effective Small Language Models and Multimodal Small Language Models in Reasoning"
+  },
+  "processed_at": "2026-12-11T08:12:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ab35c5381e59",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ca2ceb2acb16405f-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/access.2026.3653692",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/access.2026.3653692",
+    "identity_tokens": [
+      "DOI:10.1109/access.2026.3653692"
+    ],
+    "reason": "タイトル『Lightweight and Interpretable Transformer-Based Models for Predicting Driving Comfort in Autonomous Vehicles』自体が特定分野の応用課題を明示しており、LLM推論システムの実行・配信・メモリ管理への技術的貢献はタイトル上確認できないため、タイトル段階でunrelatedとした。",
+    "first_checked_at": "2026-12-11T08:12:09+00:00",
+    "last_checked_at": "2026-12-11T08:12:09+00:00",
+    "linked_from": [
+      "papers/inference/13-sparse-attention/2021-2103.14636-a-practical-survey-on-faster-and-lighter-transformers.md"
+    ],
+    "title": "Lightweight and Interpretable Transformer-Based Models for Predicting Driving Comfort in Autonomous Vehicles"
+  },
+  "processed_at": "2026-12-11T08:12:09+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ca2ceb2acb16",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

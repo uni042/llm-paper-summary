@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bdc2e27187f9facc-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2402.12061",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2402.12061",
+    "identity_tokens": [
+      "arXiv:2402.12061"
+    ],
+    "reason": "大小の言語モデルの資源コストを下げ配備と実行を速くする手法の提案は、推論コスト削減の動機を共有するが、要旨からは機構の具体性が読み取れず新規性の確認も弱いためborderlineとした。",
+    "first_checked_at": "2026-12-11T08:12:09+00:00",
+    "last_checked_at": "2026-12-11T08:12:09+00:00",
+    "linked_from": [
+      "papers/inference/08-edge-on-device-llm-systems/2023-2308.14352-edgemoe.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "All Language Models Large and Small"
+  },
+  "processed_at": "2026-12-11T08:12:09+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bdc2e27187f9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

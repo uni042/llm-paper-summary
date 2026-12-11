@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6908161fee1c250c-border-017",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2511.19648",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2511.19648",
+    "identity_tokens": [
+      "arXiv:2511.19648"
+    ],
+    "reason": "要旨冒頭が示す本論文固有の内容は「Multi-hop question answering over knowledge graphs remains computationally challenging due to the combinatorial explosion of possible reasoning paths.」であり、効率化・実装・資源管理の観点でLLM推論と関連する要素はあるものの、対象が周辺機構・特定応用・理論的分析に寄っており、LLM推論システムへの直接の貢献としては薄いためborderlineとする。",
+    "first_checked_at": "2026-12-11T08:12:07+00:00",
+    "last_checked_at": "2026-12-11T08:12:07+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Efficient Multi-Hop Question Answering Over Knowledge Graphs via LLM Planning and Embedding-Guided Search"
+  },
+  "processed_at": "2026-12-11T08:12:07+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6908161fee1c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

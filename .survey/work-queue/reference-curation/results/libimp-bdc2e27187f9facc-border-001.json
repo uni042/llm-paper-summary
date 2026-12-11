@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bdc2e27187f9facc-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2312.04071",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2312.04071",
+    "identity_tokens": [
+      "arXiv:2312.04071"
+    ],
+    "reason": "共エンゲージメントと意味リンクを使うGNNの推薦手法は、対象が推薦システムの実体類似度であり、LLM推論システムへの技術的含意は要旨に確認できないためborderlineとした。",
+    "first_checked_at": "2026-12-11T08:12:09+00:00",
+    "last_checked_at": "2026-12-11T08:12:09+00:00",
+    "linked_from": [
+      "papers/inference/15-inference-simulation-emulation/2017-1712.05889-ray-a-distributed-framework-for-emerging-ai-applications.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Synergistic Signals: Exploiting Co-Engagement and Semantic Links via Graph Neural Networks"
+  },
+  "processed_at": "2026-12-11T08:12:09+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bdc2e27187f9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
