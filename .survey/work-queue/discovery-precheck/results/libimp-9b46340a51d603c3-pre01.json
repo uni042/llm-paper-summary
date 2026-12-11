@@ -1,0 +1,692 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-9b46340a51d603c3-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-9b46340a51d6",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1109/access.2026.3713075",
+    "DOI:10.1109/cluster68337.2026.00050",
+    "DOI:10.1109/iwqos70441.2026.11661239",
+    "DOI:10.1109/lca.2026.3679449",
+    "DOI:10.1109/tcsi.2026.3738032",
+    "DOI:10.1145/3605573.3605585",
+    "DOI:10.1145/3718958.3750481",
+    "DOI:10.1145/3737902.3768360",
+    "DOI:10.1145/3795866.3848469",
+    "DOI:10.1145/3801489.3806912"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 10,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": false,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "1b4ad92fdc8e969558a46db26f204077e2fe3f69",
+  "raw_search_result_count": 10,
+  "retrieval_duplicate_filtered_count": 3,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 7,
+  "provider_progress": {
+    "requested_count": 10,
+    "status_counts": {
+      "allowed": 7,
+      "filtered_by_snapshot": 3,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-11T17:58:16.408474+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1109/access.2026.3713075",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1109/cluster68337.2026.00050",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1109/iwqos70441.2026.11661239",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1109/lca.2026.3679449",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "title:xami expertaware adaptive compression for mixtureofexperts on sparse tensor cores"
+    },
+    {
+      "requested_id": "DOI:10.1109/tcsi.2026.3738032",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1145/3605573.3605585",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1145/3718958.3750481",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:DOI:10.1145/3718958.3750481"
+    },
+    {
+      "requested_id": "DOI:10.1145/3737902.3768360",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1145/3795866.3848469",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1145/3801489.3806912",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "title:wisp waste and interferencesuppressed distributed speculative llm serving at the edge via dynamic drafting and sloaware batching"
+    }
+  ],
+  "results": [
+    {
+      "title": "Zephyr: Switch-Aided Weighted Congestion Control for Differentiated Inference Workloads",
+      "source_url": "https://doi.org/10.1109/IWQoS70441.2026.11661239",
+      "year": 2026,
+      "published": "2026-06-01",
+      "venue": "International Workshop on Quality of Service",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language model (LLM) inference is moving toward distributed and disaggregated serving architectures, generating heterogeneous datacenter traffic with diverse quality-of-service (QoS) requirements. However, commodity switches provide only a limited number of hardware priority groups, forcing performance-critical collective communication, prefilldecode (PD) KV cache transfers, and background traffic to share the same physical FIFO queue. Under this constraint, endpoint weighted congestion control offers a practical mechanism for differentiated bandwidth allocation, but endpoint-only recovery lacks direct visibility into bottleneck queue state and can converge slowly under bursty inference traffic.This paper presents Zephyr, a switch-aided weighted congestion control mechanism for differentiated inference transport. Zephyr uses endpoint weighted congestion control to provide fine-grained bandwidth differentiation among traffic classes sharing one physical queue. To accelerate recovery beyond endpointonly control, Zephyr leverages lightweight switch-side queue-state hints to guide sender-side rate adjustment. These hints are reflected by receivers through ACK feedback, enabling senders to modulate the additive-increase step of their AIMD controllers without replacing the underlying transport state machine. NS-3 simulations on a 400 Gbps fat-tree topology show that Zephyr reduces the average and P99 flow completion time (FCT) of all-to-all traffic by 45.21% and 12.22%, respectively. Across mixed workloads, Zephyr reduces overall P99 FCT by 61.76% while keeping latency-sensitive PD KV traffic nearly unaffected.",
+      "identifiers": [
+        "SemanticScholar:cbcd6763dd9d93afd8e4cd1dfaa068fd3e464206"
+      ],
+      "semantic_scholar_id": "cbcd6763dd9d93afd8e4cd1dfaa068fd3e464206",
+      "doi": "10.1109/IWQoS70441.2026.11661239",
+      "canonical_id": "DOI:10.1109/IWQoS70441.2026.11661239",
+      "authors": [
+        "Zijia Xu",
+        "Tian Pan",
+        "Junkai Huang",
+        "Wen-Xuan Zhao",
+        "Chen-Lin Ge",
+        "Hao Ouyang",
+        "Guo-Hao Ruan",
+        "Tao Huang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 193,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "GF-TopoRL: A Lightweight Topology-Aware Reinforcement Learning Scheduler for Distributed LLM Inference Workflows in Edge-Cloud Clusters",
+      "source_url": "https://doi.org/10.1109/CLUSTER68337.2026.00050",
+      "year": 2026,
+      "published": "2026-09-01",
+      "venue": "IEEE International Conference on Cluster Computing",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "As Large Language Model (LLM) serving moves toward distributed edge-cloud clusters, inference requests are increasingly executed as multi-stage workflows over heterogeneous and time-varying topologies, posing a cross-node orchestration challenge that complements intra-node engines such as vLLM and TGI. Topology-aware schedulers often rely on expressive graph or attention encoders to capture structural dependencies. However, explicit structure encoding increases system complexity and can hinder achieving a favorable performance-overhead trade-off for practical orchestration at cluster scale. To address these challenges, we propose GF-TopoRL, a lightweight runtime topology-state-aware reinforcement learning approach that extracts bottleneck indicators from queue, congestion, and neighborhood-link telemetry with feature recalibration. Specifically, GF-TopoRL adopts a preference-gated Squeeze-and-Excitation (SE) mechanism to emphasize congestion-related and bandwidth-related channels conditioned on optimization preferences, avoiding explicit graph encoding in the online scheduling path. To cope with non-stationary traffic and shifting trade-offs during training, we further introduce a Dynamic Weight Adaptation (DWA) mechanism that updates reward preferences at epoch boundaries based on observed metric drift, with explicit clipping, blending and freezing safeguards to ensure training stability. Extensive experiments on large-scale trace-driven benchmarks show that GF-TopoRL achieves the best overall results across all reported cluster-level scheduling metrics, outperforming strong PPO-based variants and Transformer-based schedulers evaluated in our benchmarks; relative to the baseline algorithm, it delivers the largest overall improvement in the scalarized objective by +24.4%, while reducing per-step decision latency by up to $8.9 \\times$ compared with Transformer-based schedulers, and sustains strong zero-shot transfer to unseen hyperscale clusters of up to 4× the training scale. Code and data are available at https://anonymous.4open.science/r/GF-TopoRL-7F8B/.",
+      "identifiers": [
+        "SemanticScholar:bcc1fa0763179693efefdeeaab4cc4336c2b479e"
+      ],
+      "semantic_scholar_id": "bcc1fa0763179693efefdeeaab4cc4336c2b479e",
+      "doi": "10.1109/CLUSTER68337.2026.00050",
+      "canonical_id": "DOI:10.1109/CLUSTER68337.2026.00050",
+      "authors": [
+        "Yan Gao",
+        "Yong-Hui Ye",
+        "Shaoyuan Huang",
+        "Ming-Lai Shao"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 101,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Demo: Responsive On-Device LLM Inference under Multitasking",
+      "source_url": "https://doi.org/10.1145/3795866.3848469",
+      "year": 2026,
+      "published": "2026-10-26",
+      "venue": "Proceedings of the 32nd Annual International Conference on Mobile Computing and Networking",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "On-device Large Language Model (LLM) inference must operate in the highly dynamic multitasking environments of mobile devices, where users frequently switch between applications. The resulting memory pressure forces LLM memory, both model weights and KV cache, to be evicted by the operating system, and the inference system must restore the evicted memory through slow storage reads or recompute the entire KV cache before it can answer, severely degrading responsiveness. This paper demonstrates mzCache, an on-device LLM inference system with specialized memory management for multitasking environments. Under unpredictable memory pressure, mzCache elastically evicts LLM memory and leverages the unified memory of mobile SoCs to start inference on the GPU immediately with concurrent CPU-side restoration. We demonstrate mzCache as an Android application on a commercial smartphone, showing its memory footprint being evicted and restored in real time while using everyday applications.",
+      "identifiers": [
+        "SemanticScholar:580876522214e747ba001b08af99dce204119c35"
+      ],
+      "semantic_scholar_id": "580876522214e747ba001b08af99dce204119c35",
+      "doi": "10.1145/3795866.3848469",
+      "canonical_id": "DOI:10.1145/3795866.3848469",
+      "authors": [
+        "Hong Yu",
+        "Minsung Kim",
+        "Jongseok Park",
+        "Kyunghan Lee"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 46,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "A Refresh-Free eDRAM-CIM Accelerator With UniPD Design-Space Exploration for Unified Prefill-Decoding LLM Inference",
+      "source_url": "https://doi.org/10.1109/TCSI.2026.3738032",
+      "year": 2026,
+      "published": "2026-12-01",
+      "venue": "IEEE Transactions on Circuits and Systems Part 1: Regular Papers",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Edge-side large language model (LLM) inference requires unified acceleration of both Prefill and Decoding under stringent bandwidth, area, energy, and latency constraints. However, Prefill is compute-bound while Decoding is memory-bound, making it difficult for a single accelerator to maintain high utilization across both stages. This paper presents UniPD-CIM, a refresh-free eDRAM-CIM accelerator with design-space exploration for unified Prefill-Decoding LLM inference. UniPD-CIM introduces a P&D-aware design-space exploration framework. By jointly considering the distinct compute and memory demands of Prefill and Decoding, the framework identifies balanced accelerator configurations under edge-deployment constraints. Guided by this framework, we design an eDRAM-CIM accelerator based on a 3T1C eDRAM-CIM macro with a two-stage CSA-latch readout circuit to reduce data movement. The macro supports a read-once-compute-many operation and enables refresh-free inference. To fully exploit the integer-friendly CIM substrate, UniPD-CIM further adopts an all-fixed-point computation path with S-BFP A6W4 grouped quantization, integer-domain CIM MAC, shift-based dequantization, and segmented-LUT nonlinear approximation. On LLaMA2-7B, group-64 S-BFP A6W4 incurs at most a 1.82 percentage-point task-accuracy loss and a 7.58% WikiText perplexity increase relative to FP16. Implemented in 22-nm CMOS, the accelerator occupies 14.08 mm2 and delivers 9.83 TOPS at 400 MHz, corresponding to a throughput density of 0.70TOPS/mm2. For LLaMA2-7B with 512 input tokens and 512 output tokens, UniPD-CIM achieves a TTFT of 0.35 s, and a TPOT of 18.08 ms/token, delivering a 1.08– $6.85\\times $ end-to-end speedup for target-model inference over SoTA CIM-based edge LLM accelerators while consuming less estimated end-to-end inference energy.",
+      "identifiers": [
+        "SemanticScholar:d6666a5e07118dbdfd4701589b963459e18f9e13"
+      ],
+      "semantic_scholar_id": "d6666a5e07118dbdfd4701589b963459e18f9e13",
+      "doi": "10.1109/TCSI.2026.3738032",
+      "canonical_id": "DOI:10.1109/TCSI.2026.3738032",
+      "authors": [
+        "Su-Yu Wang",
+        "Hai-Kang Diao",
+        "Rong-Jia Bao",
+        "Qing-Yu Guo",
+        "Hao-Yang Luo",
+        "Yao-Yu Tao",
+        "Mei-Yin Yang",
+        "Qiang Li",
+        "Shu-Shan Qiao",
+        "Yuan Wang",
+        "Xi-Yuan Tang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 10,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "ITIF: Integrated Transformers Inference Framework for Multiple Tenants on GPU",
+      "source_url": "https://doi.org/10.1145/3605573.3605585",
+      "year": 2023,
+      "published": "2023-08-07",
+      "venue": "International Conference on Parallel Processing",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Transformer models, which have gained prominence in recent years, serve as the backbone for a wide range of deep learning applications, from natural language processing to computer vision. These models have become indispensable for various inference tasks, but their implementation often faces challenges related to GPU utilization and system throughput. Current GPU-based inference frameworks typically treat each model individually, leading to suboptimal resource management and reduced performance. In response to these limitations, we introduce ITIF: Integrated Transformers Inference Framework for multi-tenants with a shared backbone. By allowing multiple tenants to share a single backbone Transformer model on a single GPU, ITIF consolidates operators from diverse multi-tenant inference models, which in turn optimizes GPU utilization and system throughput. Our proposed framework, ITIF, represents a significant step towards improving the efficiency of deep learning, particularly for large-scale cloud providers hosting numerous models with a shared backbone. In our experiments, ITIF improved performance by up to 2.40 × compared with the baselines.",
+      "identifiers": [
+        "SemanticScholar:6150cace5911905fa8e1da9a6cfe439956751201"
+      ],
+      "semantic_scholar_id": "6150cace5911905fa8e1da9a6cfe439956751201",
+      "doi": "10.1145/3605573.3605585",
+      "canonical_id": "DOI:10.1145/3605573.3605585",
+      "authors": [
+        "Yu-Ning Zhang",
+        "Zao Zhang",
+        "Wei Bao",
+        "Dong Yuan"
+      ],
+      "priority": 2,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 2,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 1222,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Optimizing GPU Workloads on Kubernetes: An Integrated Approach Using NVIDIA Dynamo, run:ai (KAI), and Amazon EKS",
+      "source_url": "https://doi.org/10.1109/ACCESS.2026.3713075",
+      "year": 2026,
+      "published": null,
+      "venue": "IEEE Access",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The exponential growth of artificial intelligence and machine learning (ML) inference workloads has created unprecedented demand for graphics processing unit (GPU) computing resources, yet GPU utilization in cloud environments frequently remains below 40%. This paper presents an integrated architecture for optimizing GPU inference serving on Kubernetes that combines NVIDIA Dynamo (a disaggregated inference-serving framework), the KAI Scheduler (the open-source GPU scheduling engine of the NVIDIA run:ai platform), and Amazon Elastic Kubernetes Service (EKS). I provide original controlled experiments on a four-GPU Amazon EKS cluster across three configurations: vanilla vLLM (baseline), NVIDIA Dynamo, and Dynamo integrated with the KAI Scheduler under multi-tenant contention. Across three independent runs (720 total requests), NVIDIA Dynamo delivered an 80–102% throughput improvement and a 46–51% P50 latency reduction over vLLM ( $p \\lt 0.01$ , coefficient of variation < 3%). Under simultaneous multi-tenant GPU contention, the Dynamo + KAI integration sustained approximately 100% of its uncontended throughput while maintaining a 1.8– $2.0\\times $ throughput advantage over vLLM under identical conditions, demonstrating an emergent benefit of the integrated stack beyond its individual components. All results are independently reproducible via the open-source AWS AI on EKS framework.",
+      "identifiers": [
+        "SemanticScholar:fda9e39e46b81dda56dd257f924acdb0e9e5d51d"
+      ],
+      "semantic_scholar_id": "fda9e39e46b81dda56dd257f924acdb0e9e5d51d",
+      "doi": "10.1109/ACCESS.2026.3713075",
+      "canonical_id": "DOI:10.1109/ACCESS.2026.3713075",
+      "authors": [
+        "Cornell Anthony"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 163,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "PipeMLLM: Accelerating on-device Multimodal LLM Inference via Speculative Sensing and Encoding",
+      "source_url": "https://doi.org/10.1145/3737902.3768360",
+      "year": 2025,
+      "published": "2025-11-04",
+      "venue": "Proceedings of the 2nd International Workshop on Edge and Mobile Foundation Models",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Real-time inference of multimodal LLMs on edge devices has promising applications in autonomous driving, fall detection, and wearable interaction. However, such systems face challenges due to high resource demands and variable decoding latency. We propose PipeMLLM, an efficient on-device inference framework for multimodal LLMs through decoding-aware sensing and encoding. By decomposing the complete inference task into fine-grained units, PipeMLLM enables parallel and adaptive processing across modalities, while mitigating accuracy drop with an efficient temporal aggregation module. To adapt to runtime constraints, it incorporates a lightweight optimizer that dynamically selects sensing and model configurations based on input complexity and LLM decoding overhead. We evaluate PipeMLLM on the NuScenes-Mini-QA dataset and Nvidia Jetson Xavier. The results show that it achieves efficient and accurate inference, effectively balancing encoding and decoding.",
+      "identifiers": [
+        "SemanticScholar:e50482ccaadb8a8dd39e739dc56fc8d4efd0b8b8"
+      ],
+      "semantic_scholar_id": "e50482ccaadb8a8dd39e739dc56fc8d4efd0b8b8",
+      "doi": "10.1145/3737902.3768360",
+      "canonical_id": "DOI:10.1145/3737902.3768360",
+      "authors": [
+        "Run-Xi Huang",
+        "Xiao-Min Ouyang"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 402,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:DOI:10.1109/iwqos70441.2026.11661239",
+      "identity_tokens": [
+        "id:DOI:10.1109/iwqos70441.2026.11661239",
+        "id:SemanticScholar:cbcd6763dd9d93afd8e4cd1dfaa068fd3e464206",
+        "title:zephyr switchaided weighted congestion control for differentiated inference workloads",
+        "url:https://doi.org/10.1109/IWQoS70441.2026.11661239"
+      ],
+      "record": {
+        "title": "Zephyr: Switch-Aided Weighted Congestion Control for Differentiated Inference Workloads",
+        "source_url": "https://doi.org/10.1109/IWQoS70441.2026.11661239",
+        "year": 2026,
+        "published": "2026-06-01",
+        "venue": "International Workshop on Quality of Service",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Large language model (LLM) inference is moving toward distributed and disaggregated serving architectures, generating heterogeneous datacenter traffic with diverse quality-of-service (QoS) requirements. However, commodity switches provide only a limited number of hardware priority groups, forcing performance-critical collective communication, prefilldecode (PD) KV cache transfers, and background traffic to share the same physical FIFO queue. Under this constraint, endpoint weighted congestion control offers a practical mechanism for differentiated bandwidth allocation, but endpoint-only recovery lacks direct visibility into bottleneck queue state and can converge slowly under bursty inference traffic.This paper presents Zephyr, a switch-aided weighted congestion control mechanism for differentiated inference transport. Zephyr uses endpoint weighted congestion control to provide fine-grained bandwidth differentiation among traffic classes sharing one physical queue. To accelerate recovery beyond endpointonly control, Zephyr leverages lightweight switch-side queue-state hints to guide sender-side rate adjustment. These hints are reflected by receivers through ACK feedback, enabling senders to modulate the additive-increase step of their AIMD controllers without replacing the underlying transport state machine. NS-3 simulations on a 400 Gbps fat-tree topology show that Zephyr reduces the average and P99 flow completion time (FCT) of all-to-all traffic by 45.21% and 12.22%, respectively. Across mixed workloads, Zephyr reduces overall P99 FCT by 61.76% while keeping latency-sensitive PD KV traffic nearly unaffected.",
+        "identifiers": [
+          "SemanticScholar:cbcd6763dd9d93afd8e4cd1dfaa068fd3e464206"
+        ],
+        "semantic_scholar_id": "cbcd6763dd9d93afd8e4cd1dfaa068fd3e464206",
+        "doi": "10.1109/IWQoS70441.2026.11661239",
+        "canonical_id": "DOI:10.1109/IWQoS70441.2026.11661239",
+        "authors": [
+          "Zijia Xu",
+          "Tian Pan",
+          "Junkai Huang",
+          "Wen-Xuan Zhao",
+          "Chen-Lin Ge",
+          "Hao Ouyang",
+          "Guo-Hao Ruan",
+          "Tao Huang"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 193,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/cluster68337.2026.00050",
+      "identity_tokens": [
+        "id:DOI:10.1109/cluster68337.2026.00050",
+        "id:SemanticScholar:bcc1fa0763179693efefdeeaab4cc4336c2b479e",
+        "title:gftoporl a lightweight topologyaware reinforcement learning scheduler for distributed llm inference workflows in edgecloud clusters",
+        "url:https://doi.org/10.1109/CLUSTER68337.2026.00050"
+      ],
+      "record": {
+        "title": "GF-TopoRL: A Lightweight Topology-Aware Reinforcement Learning Scheduler for Distributed LLM Inference Workflows in Edge-Cloud Clusters",
+        "source_url": "https://doi.org/10.1109/CLUSTER68337.2026.00050",
+        "year": 2026,
+        "published": "2026-09-01",
+        "venue": "IEEE International Conference on Cluster Computing",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "As Large Language Model (LLM) serving moves toward distributed edge-cloud clusters, inference requests are increasingly executed as multi-stage workflows over heterogeneous and time-varying topologies, posing a cross-node orchestration challenge that complements intra-node engines such as vLLM and TGI. Topology-aware schedulers often rely on expressive graph or attention encoders to capture structural dependencies. However, explicit structure encoding increases system complexity and can hinder achieving a favorable performance-overhead trade-off for practical orchestration at cluster scale. To address these challenges, we propose GF-TopoRL, a lightweight runtime topology-state-aware reinforcement learning approach that extracts bottleneck indicators from queue, congestion, and neighborhood-link telemetry with feature recalibration. Specifically, GF-TopoRL adopts a preference-gated Squeeze-and-Excitation (SE) mechanism to emphasize congestion-related and bandwidth-related channels conditioned on optimization preferences, avoiding explicit graph encoding in the online scheduling path. To cope with non-stationary traffic and shifting trade-offs during training, we further introduce a Dynamic Weight Adaptation (DWA) mechanism that updates reward preferences at epoch boundaries based on observed metric drift, with explicit clipping, blending and freezing safeguards to ensure training stability. Extensive experiments on large-scale trace-driven benchmarks show that GF-TopoRL achieves the best overall results across all reported cluster-level scheduling metrics, outperforming strong PPO-based variants and Transformer-based schedulers evaluated in our benchmarks; relative to the baseline algorithm, it delivers the largest overall improvement in the scalarized objective by +24.4%, while reducing per-step decision latency by up to $8.9 \\times$ compared with Transformer-based schedulers, and sustains strong zero-shot transfer to unseen hyperscale clusters of up to 4× the training scale. Code and data are available at https://anonymous.4open.science/r/GF-TopoRL-7F8B/.",
+        "identifiers": [
+          "SemanticScholar:bcc1fa0763179693efefdeeaab4cc4336c2b479e"
+        ],
+        "semantic_scholar_id": "bcc1fa0763179693efefdeeaab4cc4336c2b479e",
+        "doi": "10.1109/CLUSTER68337.2026.00050",
+        "canonical_id": "DOI:10.1109/CLUSTER68337.2026.00050",
+        "authors": [
+          "Yan Gao",
+          "Yong-Hui Ye",
+          "Shaoyuan Huang",
+          "Ming-Lai Shao"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 101,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1145/3795866.3848469",
+      "identity_tokens": [
+        "id:DOI:10.1145/3795866.3848469",
+        "id:SemanticScholar:580876522214e747ba001b08af99dce204119c35",
+        "title:demo responsive ondevice llm inference under multitasking",
+        "url:https://doi.org/10.1145/3795866.3848469"
+      ],
+      "record": {
+        "title": "Demo: Responsive On-Device LLM Inference under Multitasking",
+        "source_url": "https://doi.org/10.1145/3795866.3848469",
+        "year": 2026,
+        "published": "2026-10-26",
+        "venue": "Proceedings of the 32nd Annual International Conference on Mobile Computing and Networking",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "On-device Large Language Model (LLM) inference must operate in the highly dynamic multitasking environments of mobile devices, where users frequently switch between applications. The resulting memory pressure forces LLM memory, both model weights and KV cache, to be evicted by the operating system, and the inference system must restore the evicted memory through slow storage reads or recompute the entire KV cache before it can answer, severely degrading responsiveness. This paper demonstrates mzCache, an on-device LLM inference system with specialized memory management for multitasking environments. Under unpredictable memory pressure, mzCache elastically evicts LLM memory and leverages the unified memory of mobile SoCs to start inference on the GPU immediately with concurrent CPU-side restoration. We demonstrate mzCache as an Android application on a commercial smartphone, showing its memory footprint being evicted and restored in real time while using everyday applications.",
+        "identifiers": [
+          "SemanticScholar:580876522214e747ba001b08af99dce204119c35"
+        ],
+        "semantic_scholar_id": "580876522214e747ba001b08af99dce204119c35",
+        "doi": "10.1145/3795866.3848469",
+        "canonical_id": "DOI:10.1145/3795866.3848469",
+        "authors": [
+          "Hong Yu",
+          "Minsung Kim",
+          "Jongseok Park",
+          "Kyunghan Lee"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 46,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/tcsi.2026.3738032",
+      "identity_tokens": [
+        "id:DOI:10.1109/tcsi.2026.3738032",
+        "id:SemanticScholar:d6666a5e07118dbdfd4701589b963459e18f9e13",
+        "title:a refreshfree edramcim accelerator with unipd designspace exploration for unified prefilldecoding llm inference",
+        "url:https://doi.org/10.1109/TCSI.2026.3738032"
+      ],
+      "record": {
+        "title": "A Refresh-Free eDRAM-CIM Accelerator With UniPD Design-Space Exploration for Unified Prefill-Decoding LLM Inference",
+        "source_url": "https://doi.org/10.1109/TCSI.2026.3738032",
+        "year": 2026,
+        "published": "2026-12-01",
+        "venue": "IEEE Transactions on Circuits and Systems Part 1: Regular Papers",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Edge-side large language model (LLM) inference requires unified acceleration of both Prefill and Decoding under stringent bandwidth, area, energy, and latency constraints. However, Prefill is compute-bound while Decoding is memory-bound, making it difficult for a single accelerator to maintain high utilization across both stages. This paper presents UniPD-CIM, a refresh-free eDRAM-CIM accelerator with design-space exploration for unified Prefill-Decoding LLM inference. UniPD-CIM introduces a P&D-aware design-space exploration framework. By jointly considering the distinct compute and memory demands of Prefill and Decoding, the framework identifies balanced accelerator configurations under edge-deployment constraints. Guided by this framework, we design an eDRAM-CIM accelerator based on a 3T1C eDRAM-CIM macro with a two-stage CSA-latch readout circuit to reduce data movement. The macro supports a read-once-compute-many operation and enables refresh-free inference. To fully exploit the integer-friendly CIM substrate, UniPD-CIM further adopts an all-fixed-point computation path with S-BFP A6W4 grouped quantization, integer-domain CIM MAC, shift-based dequantization, and segmented-LUT nonlinear approximation. On LLaMA2-7B, group-64 S-BFP A6W4 incurs at most a 1.82 percentage-point task-accuracy loss and a 7.58% WikiText perplexity increase relative to FP16. Implemented in 22-nm CMOS, the accelerator occupies 14.08 mm2 and delivers 9.83 TOPS at 400 MHz, corresponding to a throughput density of 0.70TOPS/mm2. For LLaMA2-7B with 512 input tokens and 512 output tokens, UniPD-CIM achieves a TTFT of 0.35 s, and a TPOT of 18.08 ms/token, delivering a 1.08– $6.85\\times $ end-to-end speedup for target-model inference over SoTA CIM-based edge LLM accelerators while consuming less estimated end-to-end inference energy.",
+        "identifiers": [
+          "SemanticScholar:d6666a5e07118dbdfd4701589b963459e18f9e13"
+        ],
+        "semantic_scholar_id": "d6666a5e07118dbdfd4701589b963459e18f9e13",
+        "doi": "10.1109/TCSI.2026.3738032",
+        "canonical_id": "DOI:10.1109/TCSI.2026.3738032",
+        "authors": [
+          "Su-Yu Wang",
+          "Hai-Kang Diao",
+          "Rong-Jia Bao",
+          "Qing-Yu Guo",
+          "Hao-Yang Luo",
+          "Yao-Yu Tao",
+          "Mei-Yin Yang",
+          "Qiang Li",
+          "Shu-Shan Qiao",
+          "Yuan Wang",
+          "Xi-Yuan Tang"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 10,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1145/3605573.3605585",
+      "identity_tokens": [
+        "id:DOI:10.1145/3605573.3605585",
+        "id:SemanticScholar:6150cace5911905fa8e1da9a6cfe439956751201",
+        "title:itif integrated transformers inference framework for multiple tenants on gpu",
+        "url:https://doi.org/10.1145/3605573.3605585"
+      ],
+      "record": {
+        "title": "ITIF: Integrated Transformers Inference Framework for Multiple Tenants on GPU",
+        "source_url": "https://doi.org/10.1145/3605573.3605585",
+        "year": 2023,
+        "published": "2023-08-07",
+        "venue": "International Conference on Parallel Processing",
+        "citation_count": 2,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Transformer models, which have gained prominence in recent years, serve as the backbone for a wide range of deep learning applications, from natural language processing to computer vision. These models have become indispensable for various inference tasks, but their implementation often faces challenges related to GPU utilization and system throughput. Current GPU-based inference frameworks typically treat each model individually, leading to suboptimal resource management and reduced performance. In response to these limitations, we introduce ITIF: Integrated Transformers Inference Framework for multi-tenants with a shared backbone. By allowing multiple tenants to share a single backbone Transformer model on a single GPU, ITIF consolidates operators from diverse multi-tenant inference models, which in turn optimizes GPU utilization and system throughput. Our proposed framework, ITIF, represents a significant step towards improving the efficiency of deep learning, particularly for large-scale cloud providers hosting numerous models with a shared backbone. In our experiments, ITIF improved performance by up to 2.40 × compared with the baselines.",
+        "identifiers": [
+          "SemanticScholar:6150cace5911905fa8e1da9a6cfe439956751201"
+        ],
+        "semantic_scholar_id": "6150cace5911905fa8e1da9a6cfe439956751201",
+        "doi": "10.1145/3605573.3605585",
+        "canonical_id": "DOI:10.1145/3605573.3605585",
+        "authors": [
+          "Yu-Ning Zhang",
+          "Zao Zhang",
+          "Wei Bao",
+          "Dong Yuan"
+        ],
+        "priority": 2,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 2,
+          "citation_count": 2,
+          "total": 2,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 1222,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/access.2026.3713075",
+      "identity_tokens": [
+        "id:DOI:10.1109/access.2026.3713075",
+        "id:SemanticScholar:fda9e39e46b81dda56dd257f924acdb0e9e5d51d",
+        "title:optimizing gpu workloads on kubernetes an integrated approach using nvidia dynamo runai kai and amazon eks",
+        "url:https://doi.org/10.1109/ACCESS.2026.3713075"
+      ],
+      "record": {
+        "title": "Optimizing GPU Workloads on Kubernetes: An Integrated Approach Using NVIDIA Dynamo, run:ai (KAI), and Amazon EKS",
+        "source_url": "https://doi.org/10.1109/ACCESS.2026.3713075",
+        "year": 2026,
+        "published": null,
+        "venue": "IEEE Access",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "The exponential growth of artificial intelligence and machine learning (ML) inference workloads has created unprecedented demand for graphics processing unit (GPU) computing resources, yet GPU utilization in cloud environments frequently remains below 40%. This paper presents an integrated architecture for optimizing GPU inference serving on Kubernetes that combines NVIDIA Dynamo (a disaggregated inference-serving framework), the KAI Scheduler (the open-source GPU scheduling engine of the NVIDIA run:ai platform), and Amazon Elastic Kubernetes Service (EKS). I provide original controlled experiments on a four-GPU Amazon EKS cluster across three configurations: vanilla vLLM (baseline), NVIDIA Dynamo, and Dynamo integrated with the KAI Scheduler under multi-tenant contention. Across three independent runs (720 total requests), NVIDIA Dynamo delivered an 80–102% throughput improvement and a 46–51% P50 latency reduction over vLLM ( $p \\lt 0.01$ , coefficient of variation < 3%). Under simultaneous multi-tenant GPU contention, the Dynamo + KAI integration sustained approximately 100% of its uncontended throughput while maintaining a 1.8– $2.0\\times $ throughput advantage over vLLM under identical conditions, demonstrating an emergent benefit of the integrated stack beyond its individual components. All results are independently reproducible via the open-source AWS AI on EKS framework.",
+        "identifiers": [
+          "SemanticScholar:fda9e39e46b81dda56dd257f924acdb0e9e5d51d"
+        ],
+        "semantic_scholar_id": "fda9e39e46b81dda56dd257f924acdb0e9e5d51d",
+        "doi": "10.1109/ACCESS.2026.3713075",
+        "canonical_id": "DOI:10.1109/ACCESS.2026.3713075",
+        "authors": [
+          "Cornell Anthony"
+        ],
+        "priority": 0,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 0,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 163,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1145/3737902.3768360",
+      "identity_tokens": [
+        "id:DOI:10.1145/3737902.3768360",
+        "id:SemanticScholar:e50482ccaadb8a8dd39e739dc56fc8d4efd0b8b8",
+        "title:pipemllm accelerating ondevice multimodal llm inference via speculative sensing and encoding",
+        "url:https://doi.org/10.1145/3737902.3768360"
+      ],
+      "record": {
+        "title": "PipeMLLM: Accelerating on-device Multimodal LLM Inference via Speculative Sensing and Encoding",
+        "source_url": "https://doi.org/10.1145/3737902.3768360",
+        "year": 2025,
+        "published": "2025-11-04",
+        "venue": "Proceedings of the 2nd International Workshop on Edge and Mobile Foundation Models",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Real-time inference of multimodal LLMs on edge devices has promising applications in autonomous driving, fall detection, and wearable interaction. However, such systems face challenges due to high resource demands and variable decoding latency. We propose PipeMLLM, an efficient on-device inference framework for multimodal LLMs through decoding-aware sensing and encoding. By decomposing the complete inference task into fine-grained units, PipeMLLM enables parallel and adaptive processing across modalities, while mitigating accuracy drop with an efficient temporal aggregation module. To adapt to runtime constraints, it incorporates a lightweight optimizer that dynamically selects sensing and model configurations based on input complexity and LLM decoding overhead. We evaluate PipeMLLM on the NuScenes-Mini-QA dataset and Nvidia Jetson Xavier. The results show that it achieves efficient and accurate inference, effectively balancing encoding and decoding.",
+        "identifiers": [
+          "SemanticScholar:e50482ccaadb8a8dd39e739dc56fc8d4efd0b8b8"
+        ],
+        "semantic_scholar_id": "e50482ccaadb8a8dd39e739dc56fc8d4efd0b8b8",
+        "doi": "10.1145/3737902.3768360",
+        "canonical_id": "DOI:10.1145/3737902.3768360",
+        "authors": [
+          "Run-Xi Huang",
+          "Xiao-Min Ouyang"
+        ],
+        "priority": 0,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 0,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 402,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:4f04fb1a7341f3383111a49c71a99861d91cccb244e80703c0145ffc8230cde3",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

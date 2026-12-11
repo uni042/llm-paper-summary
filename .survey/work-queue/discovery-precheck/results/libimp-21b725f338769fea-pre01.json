@@ -1,0 +1,148 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-21b725f338769fea-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-21b725f33876",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1109/ichci71425.2026.11739792"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 1,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "1b4ad92fdc8e969558a46db26f204077e2fe3f69",
+  "raw_search_result_count": 1,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 1,
+  "provider_progress": {
+    "requested_count": 1,
+    "status_counts": {
+      "allowed": 1,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-11T17:58:01.920033+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1109/ichci71425.2026.11739792",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Semantic-Aware Graceful Degradation in Multi-Tenant AI Inference Backends",
+      "source_url": "https://doi.org/10.1109/ICHCI71425.2026.11739792",
+      "year": 2026,
+      "published": "2026-09-01",
+      "venue": "2026 7th International Conference on Intelligent Computing and Human-Computer Interaction (ICHCI)",
+      "citation_count": 3,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Modern large language model (LLM) serving backends increasingly encounter heterogeneous multi-tenant workloads where requests carry widely varying semantic importance. Under overload conditions, existing approaches—FIFO queuing, token-pool rate limiting, and parameter autotuning—treat all requests uniformly, resorting to either rejection or unbounded latency growth and failing to preserve quality for high-priority users. This paper presents GraceInfer, a semantic-aware graceful degradation framework for multi-tenant LLM inference backends. GraceInfer introduces a lightweight classifier that maps two groups of request features—request-level attributes and contextual signals—to a semantic importance score s ∈ [0,1], which is then combined with real-time system metrics (queue depth, GPU utilization) in an online adaptive degradation policy engine. The engine orchestrates three-tier quality execution: full-model inference for critical requests, smaller-model or context-compressed inference for moderate requests, and retrieval-only or draft responses for low-priority requests. We formalize a semantic-weighted goodput objective that jointly captures latency compliance, throughput, and response quality. Experiments on the ShareGPT and BurstGPT workloads with Llama-3-8B and Llama-3-70B show that GraceInfer improves SLO attainment by up to 21 percentage points compared with the Token-Pool rate-limiting baseline at high request rates, and delivers substantial semantic-weighted goodput gains under moderate-to-high load, while incurring a classification overhead of only 3–6 ms per request.",
+      "identifiers": [
+        "SemanticScholar:b36b62ea1d6420d027ede62d7f2b07ad7b7abccb"
+      ],
+      "semantic_scholar_id": "b36b62ea1d6420d027ede62d7f2b07ad7b7abccb",
+      "doi": "10.1109/ICHCI71425.2026.11739792",
+      "canonical_id": "DOI:10.1109/ICHCI71425.2026.11739792",
+      "authors": [
+        "Xiao Tan",
+        "Xiang-Fu Li",
+        "Chen-Chen Wang",
+        "Fang-Yi Chen",
+        "Meng-Yuan Ren"
+      ],
+      "priority": 103,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 3,
+        "citation_count": 3,
+        "total": 103,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 101,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:DOI:10.1109/ichci71425.2026.11739792",
+      "identity_tokens": [
+        "id:DOI:10.1109/ichci71425.2026.11739792",
+        "id:SemanticScholar:b36b62ea1d6420d027ede62d7f2b07ad7b7abccb",
+        "title:semanticaware graceful degradation in multitenant ai inference backends",
+        "url:https://doi.org/10.1109/ICHCI71425.2026.11739792"
+      ],
+      "record": {
+        "title": "Semantic-Aware Graceful Degradation in Multi-Tenant AI Inference Backends",
+        "source_url": "https://doi.org/10.1109/ICHCI71425.2026.11739792",
+        "year": 2026,
+        "published": "2026-09-01",
+        "venue": "2026 7th International Conference on Intelligent Computing and Human-Computer Interaction (ICHCI)",
+        "citation_count": 3,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Modern large language model (LLM) serving backends increasingly encounter heterogeneous multi-tenant workloads where requests carry widely varying semantic importance. Under overload conditions, existing approaches—FIFO queuing, token-pool rate limiting, and parameter autotuning—treat all requests uniformly, resorting to either rejection or unbounded latency growth and failing to preserve quality for high-priority users. This paper presents GraceInfer, a semantic-aware graceful degradation framework for multi-tenant LLM inference backends. GraceInfer introduces a lightweight classifier that maps two groups of request features—request-level attributes and contextual signals—to a semantic importance score s ∈ [0,1], which is then combined with real-time system metrics (queue depth, GPU utilization) in an online adaptive degradation policy engine. The engine orchestrates three-tier quality execution: full-model inference for critical requests, smaller-model or context-compressed inference for moderate requests, and retrieval-only or draft responses for low-priority requests. We formalize a semantic-weighted goodput objective that jointly captures latency compliance, throughput, and response quality. Experiments on the ShareGPT and BurstGPT workloads with Llama-3-8B and Llama-3-70B show that GraceInfer improves SLO attainment by up to 21 percentage points compared with the Token-Pool rate-limiting baseline at high request rates, and delivers substantial semantic-weighted goodput gains under moderate-to-high load, while incurring a classification overhead of only 3–6 ms per request.",
+        "identifiers": [
+          "SemanticScholar:b36b62ea1d6420d027ede62d7f2b07ad7b7abccb"
+        ],
+        "semantic_scholar_id": "b36b62ea1d6420d027ede62d7f2b07ad7b7abccb",
+        "doi": "10.1109/ICHCI71425.2026.11739792",
+        "canonical_id": "DOI:10.1109/ICHCI71425.2026.11739792",
+        "authors": [
+          "Xiao Tan",
+          "Xiang-Fu Li",
+          "Chen-Chen Wang",
+          "Fang-Yi Chen",
+          "Meng-Yuan Ren"
+        ],
+        "priority": 103,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 3,
+          "citation_count": 3,
+          "total": 103,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 101,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:9515986e97c8cb1269058f5c710e1c297a0141c79aeade68c918b15655877214",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
