@@ -1,0 +1,314 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261212-discA-r01::chunk-0002-of-0004",
+  "reference_main_sha": "914d9c40fc16e5698ce1700de3f1ed93601f254c",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2105.09837",
+      "identity_tokens": [
+        "arXiv:2105.09837"
+      ],
+      "title": "Towards Quantized Model Parallelism for Graph-Augmented MLPs Based on Gradient-Free ADMM framework",
+      "reason": "グラフ拡張MLPの量子化モデル並列を勾配不要ADMMの並列枠組みpdADMM-Gで実現する研究で量子化と並列実行に関わるが、対象はGNN系モデルの学習効率でありLLM推論への適用は示されないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2105.09837",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 187
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2206.09029",
+      "identity_tokens": [
+        "arXiv:2206.09029"
+      ],
+      "title": "Binary Early-Exit Network for Adaptive Inference on Low-Resource Devices",
+      "reason": "低資源デバイス向けに二値網へ早期終了を組み合わせ入力適応的に推論するBinary Early-Exit Networkは適応推論として関連するが、対象は一般の二値分類網でありLLM推論への適用は示されないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2206.09029",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 188
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2303.13957",
+      "identity_tokens": [
+        "arXiv:2303.13957"
+      ],
+      "title": "Factorizers for distributed sparse block codes",
+      "reason": "分散スパースブロックコードの表現を構成要素へ分解するGSBC因数分解器の提案であり、記号データ構造の符号化手法であってLLM推論の実行・メモリ機構ではないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2303.13957",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 189
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2312.16486",
+      "identity_tokens": [
+        "arXiv:2312.16486"
+      ],
+      "title": "PanGu-Draw: Advancing Resource-Efficient Text-to-Image Synthesis with Time-Decoupled Training and Reusable Coop-Diffusion",
+      "reason": "構造とテクスチャの学習を分離し複数制御の拡散モデルを再利用するPanGu-Drawは資源効率な画像生成を掲げるが、効率化の中心は学習戦略と潜在空間の統合であり推論サービングの機構ではないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2312.16486",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 191
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2409.02675",
+      "identity_tokens": [
+        "arXiv:2409.02675"
+      ],
+      "title": "Multi-Head Attention Residual Unfolded Network for Model-Based Pansharpening",
+      "reason": "パンシャープニングのために多ヘッド注意残差を展開したネットワークで高解像度画像融合を行う研究であり、リモートセンシング画像処理の応用であってLLM推論への貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2409.02675",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 192
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2409.17932",
+      "identity_tokens": [
+        "arXiv:2409.17932"
+      ],
+      "title": "Sample Compression Unleashed: New Generalization Bounds for Real Valued Losses",
+      "reason": "実数値損失に対するサンプル圧縮の汎化境界をPick-To-Learnで導く理論研究であり、推論システムの効率や実行機構への技術的貢献は要旨にないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2409.17932",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 193
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.05177",
+      "identity_tokens": [
+        "arXiv:2505.05177"
+      ],
+      "title": "MARK: Memory Augmented Refinement of Knowledge",
+      "reason": "構造化された精製メモリを専門エージェント群で蓄積・検索し再学習なしにLLMへ領域知識を反映するMARKは推論時のメモリ利用と関わるが、主目的は知識の鮮度維持であり推論コストやメモリ機構の評価は薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2505.05177",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 195
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.22906",
+      "identity_tokens": [
+        "arXiv:2505.22906"
+      ],
+      "title": "HiLDE: Intentional Code Generation via Human-in-the-Loop Decoding",
+      "reason": "コード生成の意思決定へ人間を関与させる意図的生成HiLDEの研究であり、人間とAIの協働インターフェースが主題でデコードの効率機構ではないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2505.22906",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 196
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2506.01562",
+      "identity_tokens": [
+        "arXiv:2506.01562"
+      ],
+      "title": "Unpacking Softmax: How Temperature Drives Representation Collapse, Compression, and Generalization",
+      "reason": "softmax温度がランク不足バイアスを通じて表現崩壊と圧縮に与える影響を解析する学習ダイナミクスの研究であり、推論時の計算削減機構ではないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2506.01562",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 197
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.08721",
+      "identity_tokens": [
+        "arXiv:2509.08721"
+      ],
+      "title": "Sharing is Caring: Efficient LM Post-Training with Collective RL Experience Sharing",
+      "reason": "分散した異種ノードがロールアウトを共有する完全分散のRL事後学習SAPOであり、推論並列化の課題に触れるものの対象は事後学習のスループットで推論サービングではないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2509.08721",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 199
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2511.09803",
+      "identity_tokens": [
+        "arXiv:2511.09803"
+      ],
+      "title": "Retrieval as a Decision: Training-Free Adaptive Gating for Efficient RAG",
+      "reason": "全クエリへの検索がトークンと遅延を膨らませる問題に対し検索要否を単発方策で判定する学習不要の適応検索ゲーティングTARGであり、LLMのRAG推論におけるトークン消費と遅延を直接削減する推論時機構のためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2511.09803",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 200
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2511.10492",
+      "identity_tokens": [
+        "arXiv:2511.10492"
+      ],
+      "title": "Guiding Generative Recommender Systems with Structured Human Priors via Multi-head Decoding",
+      "reason": "生成型推薦基盤モデルへ分類体系等の人手の事前知識をマルチヘッドデコードで組み込む研究であり、目的は多様性等の推薦目的の達成で推論効率ではないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2511.10492",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 201
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2009.10893",
+      "identity_tokens": [
+        "arXiv:2009.10893"
+      ],
+      "title": "Pruning Convolutional Filters Using Batch Bridgeout",
+      "reason": "推論時のメモリと計算を減らすため畳み込みフィルタを刈れるようBatch Bridgeoutで疎性を誘導する学習法であり、推論コスト削減が目的だが機構は学習側の正則化で対象も視覚モデルに限るためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2009.10893",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 215
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2211.15544",
+      "identity_tokens": [
+        "arXiv:2211.15544"
+      ],
+      "title": "Automatically Extracting Information in Medical Dialogue: Expert System And Attention for Labelling",
+      "reason": "医療対話と電子カルテから重要情報を抽出するために専門家システムと注意を組み合わせる研究であり、医療情報抽出の応用であってLLM推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2211.15544",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 216
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2305.13232",
+      "identity_tokens": [
+        "arXiv:2305.13232"
+      ],
+      "title": "Revisiting Data Augmentation in Model Compression: An Empirical and Comprehensive Study",
+      "reason": "枝刈り・量子化・蒸留によるモデル圧縮で最適なデータ拡張の強さがモデルサイズで変わることを示す実証研究で、圧縮と関わるが新規の推論機構ではなく拡張方針の知見が中心のためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2305.13232",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 217
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2402.03548",
+      "identity_tokens": [
+        "arXiv:2402.03548"
+      ],
+      "title": "Single-GPU GNN Systems: Traps and Pitfalls",
+      "reason": "単一GPUのGNNシステム群が小規模データと学習精度の省略で陥る評価の落とし穴を分析し参照システムを作る研究であり、対象はGNN学習システムの評価方法論でLLM推論ではないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2402.03548",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 219
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2405.19652",
+      "identity_tokens": [
+        "arXiv:2405.19652"
+      ],
+      "title": "Dual sparse training framework: inducing activation map sparsity via Transformed ℓ1 regularization",
+      "reason": "低電力デバイスへの展開を見据え変換L1正則化で活性化マップの疎性を学習時に誘導する二重スパース学習枠組みであり、推論の計算削減と関わるが機構は学習側であり対象も畳み込み網のためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2405.19652",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 220
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2407.10545",
+      "identity_tokens": [
+        "arXiv:2407.10545"
+      ],
+      "title": "LightCL: Compact Continual Learning with Low Memory Footprint For Edge Device",
+      "reason": "継続学習の汎化済み成分の冗長性を評価して圧縮しエッジ向けにメモリフットプリントを下げるLightCLであり、対象は継続学習の訓練過程で推論配備は周辺的なためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2407.10545",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 221
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.12332",
+      "identity_tokens": [
+        "arXiv:2503.12332"
+      ],
+      "title": "VideoMAP: Toward Scalable Mamba-based Video Autoregressive Pretraining",
+      "reason": "MambaとTransformerを4対1で混ぜフレーム単位マスク自己回帰事前学習を行うVideoMAPであり、動画理解の事前学習効率が主題で推論システムへの貢献は薄いためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2503.12332",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 223
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2504.00695",
+      "identity_tokens": [
+        "arXiv:2504.00695"
+      ],
+      "title": "ToReMi: Topic-Aware Data Reweighting for Dynamic Pre-Training Data Selection",
+      "reason": "話題を考慮したデータ再重み付けで事前学習データ選択を動的に行うToReMiであり、対象はLLM事前学習のデータ配分であって推論システムではないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2504.00695",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 224
+    }
+  ],
+  "parent_run_key": "muse-20261212-discA-r01",
+  "chunk_index": 2,
+  "chunk_count": 4,
+  "source_record_count": 80
+}

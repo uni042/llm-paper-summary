@@ -1,0 +1,314 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261212-discA-r02::chunk-0002-of-0004",
+  "reference_main_sha": "914d9c40fc16e5698ce1700de3f1ed93601f254c",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2508.02291",
+      "identity_tokens": [
+        "arXiv:2508.02291"
+      ],
+      "title": "FAIR-Pruner: A Flexible Framework for Automatic Layer-Wise Pruning via Tolerance of Difference",
+      "reason": "除去候補と保護対象の重なりTolerance of Differenceで層ごとの枝刈り深さを自動配分するFAIR-Prunerは構造化プルーニングとして推論圧縮に関わるが、既定の実証は視覚モデルでありLLM推論への適用は示されないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2508.02291",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 413
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.15514",
+      "identity_tokens": [
+        "arXiv:2509.15514"
+      ],
+      "title": "MEC-Quant: Maximum Entropy Coding for Extremely Low Bit Quantization-Aware Training",
+      "reason": "極低ビット量子化で生じる表現バイアスを最大エントロピー符号化の目的で抑えるMEC-Quantは量子化と関わるが、機構は量子化認識学習の学習目的であり推論時の実行方式ではないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2509.15514",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 415
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.21835",
+      "identity_tokens": [
+        "arXiv:2509.21835"
+      ],
+      "title": "On the $\\epsilon$-Free Inference Complexity of Absorbing Discrete Diffusion",
+      "reason": "吸収型離散拡散の推論複雑性にイプシロンを含まない理論的解析を与える研究で生成の推論複雑性と関わるが、理論解析にとどまり推論システムの実装や効率化機構ではないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2509.21835",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 416
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.22261",
+      "identity_tokens": [
+        "arXiv:2509.22261"
+      ],
+      "title": "InfiMed-Foundation: Pioneering Advanced Multimodal Medical Models with Compute-Efficient Pre-Training and Multi-Stage Fine-Tuning",
+      "reason": "放射線学等の医療知識を持つ医療特化MLLMのInfiMed-Foundationを効率的継続事前学習で構築する研究であり、主目的は医療応用の性能で推論システムへの貢献は副次的のためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2509.22261",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 417
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.08341",
+      "identity_tokens": [
+        "arXiv:2510.08341"
+      ],
+      "title": "Post-Norm can Resharpen Attention",
+      "reason": "注意の分散による長さ汎化の劣化をPost-Normで再鋭化する機構を集合補完タスクで示す研究で注意機構の解析として関連するが、対象はアルゴリズム課題での汎化であり推論システムの効率評価はないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2510.08341",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 419
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.27364",
+      "identity_tokens": [
+        "arXiv:2510.27364"
+      ],
+      "title": "Fine-Tuning Open Video Generators for Cinematic Scene Synthesis: A Small-Data Pipeline with LoRA and Wan2.1 I2V",
+      "reason": "テレビ・映画制作向けにオープンな動画拡散Transformerを小データとLoRAでファインチューニングするパイプラインであり、映像制作の応用であって推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2510.27364",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 420
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.06679",
+      "identity_tokens": [
+        "arXiv:2511.06679"
+      ],
+      "title": "EONSim: An NPU Simulator for On-Chip Memory and Embedding Vector Operations",
+      "reason": "行列演算の性能モデルと埋め込みベクトル演算の詳細メモリ模擬を統合したNPUシミュレータEONSimは推論基盤の計測・設計探索に関わるが、対象は一般DNNの埋め込み演算でありLLM推論に特化した検証は薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2511.06679",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 421
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2511.20151",
+      "identity_tokens": [
+        "arXiv:2511.20151"
+      ],
+      "title": "A Compact Hybrid Convolution--Frequency State Space Network for Learned Image Compression",
+      "reason": "学習型画像圧縮のために畳み込みと周波数状態空間ブロックを組み合わせたHCFSSNetであり、画像符号化タスクのモデル構築であってLLM推論の圧縮ではないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2511.20151",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 423
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.05318",
+      "identity_tokens": [
+        "arXiv:2512.05318"
+      ],
+      "title": "To Think or Not to Think: The Hidden Cost of Meta-Training with Excessive CoT Examples",
+      "reason": "過剰なCoT例によるメタ学習が新規タスクの文脈内学習を損なう隠れコストを調べる研究であり、学習データの影響分析であって推論システムの機構ではないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2512.05318",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 424
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.06990",
+      "identity_tokens": [
+        "arXiv:2512.06990"
+      ],
+      "title": "Utilizing Multi-Agent Reinforcement Learning with Encoder-Decoder Architecture Agents to Identify Optimal Resection Location in Glioblastoma Multiforme Patients",
+      "reason": "膠芽腫患者の診断と切除位置計画をCNN群と拡散モデル等のRL系で支援する医療AIであり、疾病治療の応用システムであってLLM推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2512.06990",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 425
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.12182",
+      "identity_tokens": [
+        "arXiv:2512.12182"
+      ],
+      "title": "TA-KAND: Two-stage Attention Triple Enhancement and U-KAN based Diffusion For Few-shot Knowledge Graph Completion",
+      "reason": "二段階注意で三つ組を強調しU-KAN拡散で少数ショットの知識グラフ補完を行うTA-KANDであり、知識グラフのリンク予測タスクが目的で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2512.12182",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 427
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.22568",
+      "identity_tokens": [
+        "arXiv:2512.22568"
+      ],
+      "title": "Lessons from Neuroscience for AI: How integrating Actions, Compositional Structure and Episodic Memory could enable Safe, Interpretable and Human-Like AI",
+      "reason": "行動・構成構造・エピソード記憶の統合が安全で解釈可能なAIへつながると論じる神経科学からの教訓の論考であり、具体的な推論システム機構の提案はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2512.22568",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 428
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.22804",
+      "identity_tokens": [
+        "arXiv:2512.22804"
+      ],
+      "title": "MoR: Mixture Of Representations For Mixed-Precision Training",
+      "reason": "テンソル単位でFP8とBF16等の表現を動的に選ぶMoRは混合精度学習の枠組みであり、対象は学習の数値表現選択で推論時の量子化実行ではないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2512.22804",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 429
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2204.03883",
+      "identity_tokens": [
+        "arXiv:2204.03883"
+      ],
+      "title": "Vision Transformers for Single Image Dehazing",
+      "reason": "単一画像の霞除去にVision Transformerを適用するDehazeFormer系の低水準視覚タスク研究であり、画像復元の応用であってLLM推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2204.03883",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 432
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2101.05783",
+      "identity_tokens": [
+        "arXiv:2101.05783"
+      ],
+      "title": "Persistent Anti-Muslim Bias in Large Language Models",
+      "reason": "GPT-3がムスリムと暴力を結び付ける等の宗教バイアスをプロンプト補完や類推で定量化した研究であり、モデルのバイアス評価であって推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2101.05783",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 435
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2206.11861",
+      "identity_tokens": [
+        "arXiv:2206.11861"
+      ],
+      "title": "Automatic Generation of Programming Exercises and Code Explanations Using Large Language Models",
+      "reason": "Codexでプログラミング演習とコード説明という学習教材を自動生成する可能性を探る研究であり、教育教材生成の応用であって推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2206.11861",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 436
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2103.10689",
+      "identity_tokens": [
+        "arXiv:2103.10689"
+      ],
+      "title": "Interpretable deep learning: interpretation, interpretability, trustworthiness, and beyond",
+      "reason": "深層モデルの解釈アルゴリズムとその評価指標を分類して概観する解釈可能性のサーベイであり、推論の実行効率やメモリ機構を扱うものではないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2103.10689",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 437
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2201.05337",
+      "identity_tokens": [
+        "arXiv:2201.05337"
+      ],
+      "title": "A Survey of Controllable Text Generation Using Transformer-based Pre-trained Language Models",
+      "reason": "Transformer事前学習モデルによる制御可能テキスト生成の課題・手法・評価を整理するサーベイであり、生成の制御性が主題で推論システムへの技術的貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2201.05337",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 441
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2310.10844",
+      "identity_tokens": [
+        "arXiv:2310.10844"
+      ],
+      "title": "Survey of Vulnerabilities in Large Language Models Revealed by Adversarial Attacks",
+      "reason": "ジェイルブレイク等の敵対的攻撃に対するLLMの脆弱性と安全アライメントを概観するサーベイであり、安全性の整理であって推論実行の機構ではないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2310.10844",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 443
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2302.11552",
+      "identity_tokens": [
+        "arXiv:2302.11552"
+      ],
+      "title": "Reduce, Reuse, Recycle: Compositional Generation with Energy-Based Diffusion Models and MCMC",
+      "reason": "エネルギーベース拡散モデルとMCMCで構成的生成を行うReduce, Reuse, Recycleの研究であり、生成モデリングの手法であって推論システムの効率機構ではないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2302.11552",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 444
+    }
+  ],
+  "parent_run_key": "muse-20261212-discA-r02",
+  "chunk_index": 2,
+  "chunk_count": 4,
+  "source_record_count": 69
+}
