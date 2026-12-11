@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-8cafbcbb0e0337cf-border-015",
+  "operation": "mark_borderline",
+  "canonical_id": "DOI:10.1145/3605573.3605627",
+  "reason": "共有GPU上のDNN推論にモデル分割とプリエンプションでQoSを担保するSPLITであり、推論サービングに該当するが対象はエッジの汎用DNNモデルでLLM推論への適用はないため境界とする。",
+  "title": "SPLIT: QoS-Aware DNN Inference on Shared GPU via Evenly-Sized Model Splitting",
+  "identity_tokens": [
+    "DOI:10.1145/3605573.3605627"
+  ],
+  "linked_from": [
+    "papers/inference/11-llm-serving-scheduling-disaggregation/2020-2006.02464-serving-dnns-like-clockwork-performance-predictability-from-the-bottom-u.md"
+  ],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8cafbcbb0e03",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}
