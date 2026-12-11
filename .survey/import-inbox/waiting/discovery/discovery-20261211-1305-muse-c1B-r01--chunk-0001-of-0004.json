@@ -1,0 +1,369 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261211-1305-c1B-r01::chunk-0001-of-0004",
+  "reference_main_sha": "b57fc0197c95e744d18615a10236a0ae4c387e39",
+  "record_count": 20,
+  "records": [
+    {
+      "canonical_id": "arXiv:2505.16162",
+      "identity_tokens": [
+        "arXiv:2505.16162"
+      ],
+      "title": "KNN-SSD: Enabling Dynamic Self-Speculative Decoding via Nearest Neighbor Layer Set Optimization",
+      "source_url": "https://arxiv.org/abs/2505.16162",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/04-conditional-computation/2024-layerskip-enabling-early-exit-inference-and-self-speculative-decoding.md",
+        "papers/inference/05-speculative-decoding-moe/2022-2203.16487-speculative-decoding-exploiting-speculative-execution-for-accelerating-s.md",
+        "papers/inference/05-speculative-decoding-moe/2022-2211.17192-speculative-decoding.md",
+        "papers/inference/05-speculative-decoding-moe/2023-2302.01318-speculative-sampling.md"
+      ],
+      "worklist_rank": 1,
+      "classification": "accept",
+      "reason": "自己投機的デコードについて、最近傍で選んだ層集合を動的に最適化するKNN-SSDを提案し、ドラフトモデルの固定構成に頼らず推論高速化を図る機構が要旨で具体的に確認できるため、投機的デコードへの直接貢献としてacceptとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.1145/3832783.3834419",
+      "identity_tokens": [
+        "DOI:10.1145/3832783.3834419"
+      ],
+      "title": "SwiftGram: Dynamic Lexical Forking for Precise and Efficient Grammar-Constrained Decoding",
+      "source_url": "https://doi.org/10.1145/3832783.3834419",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2403.01632-syncode-llm-generation-with-grammar-augmentation.md",
+        "papers/inference/99-other-inference-systems/2024-2403.06988-guiding-llms-the-right-way-fast-non-invasive-constrained-generation.md",
+        "papers/inference/99-other-inference-systems/2025-2504.13139-syntactic-and-semantic-control-of-large-language-models-via-sequential-m.md"
+      ],
+      "worklist_rank": 8,
+      "classification": "accept",
+      "reason": "文法制約デコードについて、語彙的フォーキングを動的に行うSwiftGramで制約マスキングの精度と効率を両立させる機構が要旨で確認できるため、LLMの制約付きデコード実行への直接貢献としてacceptとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "arXiv:2601.22519",
+      "identity_tokens": [
+        "arXiv:2601.22519"
+      ],
+      "title": "Corrected Samplers for Discrete Flow Models",
+      "source_url": "https://arxiv.org/abs/2601.22519",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2509.20624-fs-dfm-fast-and-accurate-long-text-generation-with-few-step-diffusion-la.md",
+        "papers/inference/99-other-inference-systems/2026-2406.03736-your-absorbing-discrete-diffusion-secretly-models-the-conditional-distri.md"
+      ],
+      "worklist_rank": 14,
+      "classification": "borderline",
+      "reason": "離散フローモデルの補正サンプラは生成モデルのサンプリング効率と関わるが、対象は有限状態空間の離散拡散系の理論的サンプラであり、LLM推論システムの実行機構への適用は要旨で示されていないためborderlineとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "arXiv:2310.09385",
+      "identity_tokens": [
+        "arXiv:2310.09385"
+      ],
+      "title": "PIM-GPT: A Hybrid Process-in-Memory Accelerator for Autoregressive Transformers",
+      "source_url": "https://arxiv.org/abs/2310.09385",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/13-sparse-attention/2020-2012.09852-spatten-efficient-sparse-attention-architecture-with-cascade-token-and-head-pruning.md",
+        "papers/inference/15-inference-simulation-emulation/2020-2002.10941-a3-accelerating-attention-mechanisms-in-neural-networks-with-approximati.md",
+        "papers/inference/17-pim-near-data-acceleration/2022-392657209cc9-transpim-a-memory-based-acceleration-via-software-hardware-co-design-for.md",
+        "papers/inference/99-other-inference-systems/2020-2005.03842-gobo-quantizing-attention-based-nlp-models-for-low-latency-and-energy-ef.md"
+      ],
+      "worklist_rank": 17,
+      "classification": "accept",
+      "reason": "自己回帰Transformer向けにプロセス・イン・メモリと通常計算を組み合わせたハイブリッド加速器PIM-GPTを提案し、低演算対メモリ比というGPT推論のボトルネックへハードウェアで対処しているため、推論加速ハードウェアへの直接貢献としてacceptとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "arXiv:2611.24969",
+      "identity_tokens": [
+        "arXiv:2611.24969"
+      ],
+      "title": "Global Importance Estimation for KV Cache Eviction",
+      "source_url": "https://arxiv.org/abs/2611.24969",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2025-2505.10951-subgcache-accelerating-graph-based-rag-with-subgraph-level-kv-cache.md",
+        "papers/inference/99-other-inference-systems/2025-2506.07334-graph-kv-breaking-sequence-via-injecting-structural-biases-into-large-la.md"
+      ],
+      "worklist_rank": 22,
+      "classification": "accept",
+      "reason": "長文脈LLM推論のKVキャッシュ消費に対し、注意グラフ上のPersonalized PageRankで多ホップの全体的トークン重要度を推定する学習不要のエビクション手法PRKVを提案しているため、KVキャッシュ最適化への直接貢献としてacceptとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "arXiv:2610.15159",
+      "identity_tokens": [
+        "arXiv:2610.15159"
+      ],
+      "title": "Beyond Adjacent Layers: Graph-Guided Layer Fusion for Compressing Large Language Models",
+      "source_url": "https://arxiv.org/abs/2610.15159",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2501.18596-deltallm-compress-llms-with-low-rank-deltas-between-shared-weights.md",
+        "papers/inference/99-other-inference-systems/2026-2602.08858-flattengpt-depth-compression-for-transformer-with-layer-flattening.md"
+      ],
+      "worklist_rank": 25,
+      "classification": "accept",
+      "reason": "LLMの深さ圧縮について、隣接層だけを対象とする従来法に対し全層ペアの冗長性をグラフで捉えて非隣接層も融合する層融合手法を提案し、パラメータ削減の機構が要旨で確認できるため、LLM圧縮への直接貢献としてacceptとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.23919/DATE64628.2025.10993065",
+      "identity_tokens": [
+        "DOI:10.23919/DATE64628.2025.10993065"
+      ],
+      "title": "ATE-GCN: An FPGA-Based Graph Convolutional Network Accelerator with Asymmetrical Ternary Quantization",
+      "source_url": "https://doi.org/10.23919/DATE64628.2025.10993065",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/16-weight-quantization-compression/2024-2402.04291-billm-pushing-the-limit-of-post-training-quantization-for-llms.md",
+        "papers/inference/17-pim-near-data-acceleration/2024-2403.11414-table-lookup-mac-scalable-processing-of-quantised-neural-networks-in-fpg.md"
+      ],
+      "worklist_rank": 26,
+      "classification": "borderline",
+      "reason": "非対称三値量子化を使うFPGA上のGCN加速器ATE-GCNは、量子化による行列演算簡略化という点で推論加速と関連するが、対象はグラフ畳み込みネットワークでありLLM推論での検証はないためborderlineとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "arXiv:2611.11034",
+      "identity_tokens": [
+        "arXiv:2611.11034"
+      ],
+      "title": "Prune to Probe: Causal Decision-Stability Probes for Efficient Reasoning",
+      "source_url": "https://arxiv.org/abs/2611.11034",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2508.05239-pruning-large-language-models-by-identifying-and-preserving-functional-n.md",
+        "papers/inference/99-other-inference-systems/2025-2507.04742-activation-steering-for-chain-of-thought-compression.md"
+      ],
+      "worklist_rank": 30,
+      "classification": "borderline",
+      "reason": "推論モデルが回答後も生成を続ける問題に対し、内部計算への介入で決断安定性を探るPrune to Probeは早期停止という推論制御と関連するが、貢献の中心は推論過程の診断であり生成コスト削減の機構ではないためborderlineとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.1109/DCNA72004.2026.11733394",
+      "identity_tokens": [
+        "DOI:10.1109/DCNA72004.2026.11733394"
+      ],
+      "title": "Surpassing Static N:M Regime for Weight Sparsification of Large Models",
+      "source_url": "https://doi.org/10.1109/DCNA72004.2026.11733394",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/16-weight-quantization-compression/2025-2505.23049-denoiserotator-enhance-pruning-robustness-for-llms-via-importance-concen.md",
+        "papers/inference/19-inference-evaluation-benchmarking/2025-2509.22166-motivating-next-gen-accelerators-with-flexible-n-m-activation-sparsity-v.md"
+      ],
+      "worklist_rank": 33,
+      "classification": "accept",
+      "reason": "大規模モデルの重み疎化について、静的なN:M比率の枠組みを超える疎化方式を提案し、量子化が標準となる配備条件での計算資源削減を狙う機構が確認できるため、推論向け重み疎化への直接貢献としてacceptとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "arXiv:2611.12311",
+      "identity_tokens": [
+        "arXiv:2611.12311"
+      ],
+      "title": "MNN-Pocket-0.3B Technical Report",
+      "source_url": "https://arxiv.org/abs/2611.12311",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/05-speculative-decoding-moe/2026-2607.05147-dspark-confidence-scheduled-speculative-decoding.md",
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2607.24653-kimi-k3-open-frontier-intelligence.md"
+      ],
+      "worklist_rank": 34,
+      "classification": "borderline",
+      "reason": "オンデバイス配備向け0.3BモデルMNN-Pocketの技術報告で、INT4で173MBのフットプリントとデコードスループットを示す点はオンデバイス推論と関連するが、貢献はモデル自体の設計であり推論システムの機構ではないためborderlineとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.1145/3830454.3846779",
+      "identity_tokens": [
+        "DOI:10.1145/3830454.3846779"
+      ],
+      "title": "TWIST: Private Tenant-Dedicated LLM Serving via Joint Model-Token Transformation",
+      "source_url": "https://doi.org/10.1145/3830454.3846779",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2406.01394-privacyrestore-privacy-preserving-inference-in-large-language-models-via.md"
+      ],
+      "worklist_rank": 42,
+      "classification": "accept",
+      "reason": "専用クラウド上のLLMサービングについて、モデルとトークンの共同変換でテナント専用のプライベート配信を実現するTWISTを提案し、配信形態そのものが対象であるため、LLMサービング機構への直接貢献としてacceptとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.1109/TPDS.2020.3047638",
+      "identity_tokens": [
+        "DOI:10.1109/TPDS.2020.3047638"
+      ],
+      "title": "E2bird: Enhanced Elastic Batch for Improving Responsiveness and Throughput of Deep Learning Services",
+      "source_url": "https://doi.org/10.1109/TPDS.2020.3047638",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "worklist_rank": 45,
+      "classification": "accept",
+      "reason": "GPU上の深層学習サービングについて、応答性とスループットを両立させる弾性バッチ処理E2birdをシステム視点で提案し、QoS制約下のオンライン配信を扱っているため、推論サービングのバッチ制御への直接貢献としてacceptとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.1145/3813822.3813896",
+      "identity_tokens": [
+        "DOI:10.1145/3813822.3813896"
+      ],
+      "title": "Research on Quantization Adaptive Prediction and Collaborative Inference Mechanism of Transformer Models for Heterogeneous Edge Devices",
+      "source_url": "https://doi.org/10.1145/3813822.3813896",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/16-weight-quantization-compression/2022-2210.17323-gptq.md"
+      ],
+      "worklist_rank": 46,
+      "classification": "accept",
+      "reason": "異種エッジデバイスへのTransformer配備について、量子化の適応的予測と協調推論機構を組み合わせ、断片化したエッジ環境の計算・メモリ制約へ対処する方式が要旨で確認できるため、エッジ協調推論への直接貢献としてacceptとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "arXiv:2512.21730",
+      "identity_tokens": [
+        "arXiv:2512.21730"
+      ],
+      "title": "Hyperion: Low-Latency Ultra-HD Video Analytics via Collaborative Vision Transformer Inference",
+      "source_url": "https://arxiv.org/abs/2512.21730",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-1685e89adb79-tabi-an-efficient-multi-level-inference-system-for-large-language-models.md"
+      ],
+      "worklist_rank": 48,
+      "classification": "borderline",
+      "reason": "超高精細動画解析を協調Vision Transformer推論で低遅延化するHyperionは、分散推論の構成として関連するが、対象は動画解析という応用でありLLMサービングへの一般性は限られるためborderlineとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.1109/TPDS.2026.3668647",
+      "identity_tokens": [
+        "DOI:10.1109/TPDS.2026.3668647"
+      ],
+      "title": "UniOrch: A Unified Mixed Framework for High-Efficiency LLM Training on Heterogeneous AI Chips",
+      "source_url": "https://doi.org/10.1109/TPDS.2026.3668647",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/09-kernel-runtime-compilation/2019-triton-an-intermediate-language-and-compiler-for-tiled-neural-network-computations.md"
+      ],
+      "worklist_rank": 53,
+      "classification": "borderline",
+      "reason": "異種AIチップ上のLLM学習を統合するUniOrchは、データセンタ内の協調実行という点で基盤技術と関連するが、対象は学習フェーズであり推論実行への直接貢献は要旨にないためborderlineとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "arXiv:2602.13073",
+      "identity_tokens": [
+        "arXiv:2602.13073"
+      ],
+      "title": "LCSB: Layer-Cyclic Selective Backpropagation for Memory-Efficient On-Device LLM Fine-Tuning",
+      "source_url": "https://arxiv.org/abs/2602.13073",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md"
+      ],
+      "worklist_rank": 56,
+      "classification": "borderline",
+      "reason": "オンデバイスLLM微調整のメモリ効率的逆伝播LCSBは、1GB未満での微調整を可能にする点でエッジ実行と関連するが、対象は学習側のメモリ削減であり推論機構ではないためborderlineとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.1145/3453688.3461740",
+      "identity_tokens": [
+        "DOI:10.1145/3453688.3461740"
+      ],
+      "title": "HMC-TRAN: A Tensor-core Inspired Hierarchical Model Compression for Transformer-based DNNs on GPU",
+      "source_url": "https://doi.org/10.1145/3453688.3461740",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2001.04451-reformer-the-efficient-transformer.md"
+      ],
+      "worklist_rank": 57,
+      "classification": "borderline",
+      "reason": "Transformer系DNNのモデル圧縮HMC-TRANは、剪定による計算量と遅延の削減を扱い推論効率化と関連するが、対象はNLP・視覚全般のTransformerでありLLM推論固有の評価は示されていないためborderlineとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.1145/3649329.3655896",
+      "identity_tokens": [
+        "DOI:10.1145/3649329.3655896"
+      ],
+      "title": "INSPIRE: Accelerating Deep Neural Networks via Hardware-friendly Index-Pair Encoding",
+      "source_url": "https://doi.org/10.1145/3649329.3655896",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2005.03842-gobo-quantizing-attention-based-nlp-models-for-low-latency-and-energy-ef.md"
+      ],
+      "worklist_rank": 58,
+      "classification": "borderline",
+      "reason": "ハードウェアに優しいインデックスペア符号化でDNN推論を加速するINSPIREは、量子化による計算・メモリ削減と関連するが、対象は汎用DNNでありLLMでの検証はないためborderlineとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.1109/AIoTC71250.2026.11688782",
+      "identity_tokens": [
+        "DOI:10.1109/AIoTC71250.2026.11688782"
+      ],
+      "title": "LLM-Prior-Guided Bayesian Optimization for Efficient Fused Kernel Scheduling",
+      "source_url": "https://doi.org/10.1109/AIoTC71250.2026.11688782",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+      ],
+      "worklist_rank": 61,
+      "classification": "borderline",
+      "reason": "融合カーネルのスケジューリング探索にLLM事前知識で導くベイズ最適化を適用する研究は、カーネル調整の効率化として関連するが、LLMは探索の道具であり推論実行機構そのものの提案ではないためborderlineとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.1109/FCCM68464.2026.00065",
+      "identity_tokens": [
+        "DOI:10.1109/FCCM68464.2026.00065"
+      ],
+      "title": "TileFuse: Fused Mixed-Precision Kernels for Quantized LLM Inference on AMD XDNA2 NPUs",
+      "source_url": "https://doi.org/10.1109/FCCM68464.2026.00065",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/16-weight-quantization-compression/2023-2306.00978-awq.md"
+      ],
+      "worklist_rank": 62,
+      "classification": "accept",
+      "reason": "AMD XDNA2 NPU上の量子化LLM推論について、W4A16形式が既存ソフトスタックへ載らない問題に対し融合型混合精度カーネルライブラリTileFuseを実装しているため、オンデバイスLLM推論カーネルへの直接貢献としてacceptとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    }
+  ],
+  "parent_run_key": "muse-20261211-1305-c1B-r01",
+  "chunk_index": 1,
+  "chunk_count": 4,
+  "source_record_count": 80
+}

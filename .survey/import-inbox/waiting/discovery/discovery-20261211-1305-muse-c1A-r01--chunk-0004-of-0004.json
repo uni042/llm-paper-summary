@@ -1,0 +1,286 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261211-1305-c1A-r01::chunk-0004-of-0004",
+  "reference_main_sha": "b57fc0197c95e744d18615a10236a0ae4c387e39",
+  "record_count": 16,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2311.17963",
+      "identity_tokens": [
+        "arXiv:2311.17963"
+      ],
+      "title": "M$^{2}$Chat: Empowering VLM for Multimodal LLM Interleaved Text-Image Generation",
+      "reason": "視覚特徴と意味特徴をゲーティングで融合するM3Adapterでテキスト画像混在生成を行うM2Chatはマルチモーダル生成の応用枠組みであり、推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2311.17963",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2307.16449-moviechat-from-dense-token-to-sparse-memory-for-long-video-understanding.md"
+      ],
+      "worklist_rank": 469
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2401.16736",
+      "identity_tokens": [
+        "arXiv:2401.16736"
+      ],
+      "title": "Engineering A Large Language Model From Scratch",
+      "reason": "Transformerベースの言語モデルAtinukeを一から構築した報告であり、モデルの構成と学習が対象で推論の実行・サービング機構への技術的貢献は要旨に確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2401.16736",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1905.10650-are-sixteen-heads-really-better-than-one.md"
+      ],
+      "worklist_rank": 470
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2406.02577",
+      "identity_tokens": [
+        "arXiv:2406.02577"
+      ],
+      "title": "Are PPO-ed Language Models Hackable?",
+      "reason": "PPOで肯定的感情生成へ調整したGPT-2を機構解釈で調べ報酬ハッキング的に否定文を出せるかを検証する研究であり、アライメントの分析が対象で推論システム機構ではないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2406.02577",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2203.14680-transformer-feed-forward-layers-build-predictions-by-promoting-concepts-.md"
+      ],
+      "worklist_rank": 472
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2406.11534",
+      "identity_tokens": [
+        "arXiv:2406.11534"
+      ],
+      "title": "Inpainting the Gaps: A Novel Framework for Evaluating Explanation Methods in Vision Transformers",
+      "reason": "物体部分のインペインティングで説明手法の摂動テストの分布シフトを抑えるInGはVision Transformerの説明手法の評価枠組みであり、推論実行の効率機構ではないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2406.11534",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1905.09418-analyzing-multi-head-self-attention-specialized-heads-do-the-heavy-lifti.md"
+      ],
+      "worklist_rank": 473
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2407.03941",
+      "identity_tokens": [
+        "arXiv:2407.03941"
+      ],
+      "title": "Narrow Transformer: Starcoder-Based Java-LM For Desktop",
+      "reason": "StarCoderBase-1.1BをJava特化させ量子化版も用意して開発者デスクトップで動かすNT-Javaは小型コードモデルの配備と関わるが、主目的はJavaコード生成の精度であり推論システム機構の提案ではないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2407.03941",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2019-1911.02150-multi-query-attention.md"
+      ],
+      "worklist_rank": 474
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2410.00528",
+      "identity_tokens": [
+        "arXiv:2410.00528"
+      ],
+      "title": "End-to-End Speech Recognition with Pre-trained Masked Language Model",
+      "reason": "事前学習マスク言語モデルBERTをCTC・トランスデューサへ統合するBERT-CTC／BECTRAは音声認識のモデル統合手法であり、LLM推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2410.00528",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-0bc18ef37a7d-mask-predict-parallel-decoding-of-conditional-masked-language-models.md"
+      ],
+      "worklist_rank": 476
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2411.13082",
+      "identity_tokens": [
+        "arXiv:2411.13082"
+      ],
+      "title": "Patience Is The Key to Large Language Model Reasoning",
+      "reason": "詳細な推論過程を選好最適化の正例として学習させ忍耐強い推論様式を獲得させる研究であり、対象は学習による推論様式の獲得であって推論システムの実行機構ではないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2411.13082",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+      ],
+      "worklist_rank": 478
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2412.11449",
+      "identity_tokens": [
+        "arXiv:2412.11449"
+      ],
+      "title": "Whisper-GPT -- Continuous Discrete Hybrid Representation Language Models For Speech And Music",
+      "reason": "連続音響表現と離散トークンを単一トークンへ統合し文脈長の爆発を避けるWhisper-GPTは音声・音楽生成モデルの表現設計であり、トークン効率と関わるがテキストLLM推論への効果は間接的なためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2412.11449",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2306.11695-a-simple-and-effective-pruning-approach-for-large-language-models.md"
+      ],
+      "worklist_rank": 481
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2502.03325",
+      "identity_tokens": [
+        "arXiv:2502.03325"
+      ],
+      "title": "Electronic Circuit Principles of Large Language Models",
+      "reason": "推論時学習と推論時推論を電気回路の起電力と抵抗網へ写像するElectronic Circuit PrinciplesはLLMの振る舞いの理論的モデル化であり、推論システムの実行機構の提案ではないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2502.03325",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2203.07814-competition-level-code-generation-with-alphacode.md"
+      ],
+      "worklist_rank": 484
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2502.21208",
+      "identity_tokens": [
+        "arXiv:2502.21208"
+      ],
+      "title": "ARIES: Autonomous Reasoning with LLMs on Interactive Thought Graph Environments",
+      "reason": "思考グラフ上の変換をMDPの行動として方策LLMエージェントが駆動するARIESはテスト時計算の配分と関わるが、主目的は推論課題の精度であり推論コストの削減機構としては要旨で薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2502.21208",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+      ],
+      "worklist_rank": 485
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2503.10881",
+      "identity_tokens": [
+        "arXiv:2503.10881"
+      ],
+      "title": "SCE: Scalable Consistency Ensembles Make Blackbox Large Language Model Generation More Reliable",
+      "reason": "複数LLMの応答の意味的一貫性を測って融合するSCEはアンサンブルの計算オーバーヘッド削減を掲げるが、貢献の中心は生成の信頼性向上であり単一モデル推論の実行機構ではないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2503.10881",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2112.06905-glam-efficient-scaling-of-language-models-with-mixture-of-experts.md"
+      ],
+      "worklist_rank": 486
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2506.01266",
+      "identity_tokens": [
+        "arXiv:2506.01266"
+      ],
+      "title": "Detoxification of Large Language Models through Output-layer Fusion with a Calibration Model",
+      "reason": "小型キャリブレーションモデルの埋め込みで生成パイプラインへ軽く介入しLLMを無毒化する手法は安全性の生成制御であり、推論効率やサービング機構への貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2506.01266",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2203.14680-transformer-feed-forward-layers-build-predictions-by-promoting-concepts-.md"
+      ],
+      "worklist_rank": 492
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2506.05260",
+      "identity_tokens": [
+        "arXiv:2506.05260"
+      ],
+      "title": "LeanPO: Lean Preference Optimization for Likelihood Alignment in Video-LLMs",
+      "reason": "DPOの尤度変位を平均尤度で再定式化して抑えるLeanPOはVideo-LLMの選好最適化という学習手法であり、推論時の実行機構ではなく学習の安定化が対象のためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2506.05260",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2307.16449-moviechat-from-dense-token-to-sparse-memory-for-long-video-understanding.md"
+      ],
+      "worklist_rank": 493
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2506.13494",
+      "identity_tokens": [
+        "arXiv:2506.13494"
+      ],
+      "title": "Watermarking LLM-Generated Datasets in Downstream Tasks",
+      "reason": "LLM生成データセットへ透かしを注入し下流タスクでの利用を追跡する方法であり、データの出所追跡が目的で推論システムの技術機構への貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2506.13494",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "worklist_rank": 494
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2506.17828",
+      "identity_tokens": [
+        "arXiv:2506.17828"
+      ],
+      "title": "Aligning Frozen LLMs by Reinforcement Learning: An Iterative Reweight-then-Optimize Approach",
+      "reason": "凍結したLLMを再重み付けと最適化の反復でテスト時に整列させるIROは推論時介入の枠組みだが、目的は選好への整列であり推論コストはむしろ増える方向で効率機構への貢献ではないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2506.17828",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+      ],
+      "worklist_rank": 497
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2507.00092",
+      "identity_tokens": [
+        "arXiv:2507.00092"
+      ],
+      "title": "Thinking About Thinking: SAGE-nano's Inverse Reasoning for Self-Aware Language Models",
+      "reason": "推論チェーンを事後的に分解・説明する逆推論を備えたSAGE-nanoの自己認識的推論は解釈可能性と推論様式の研究であり、推論システムの実行機構への貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2507.00092",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "worklist_rank": 498
+    }
+  ],
+  "parent_run_key": "muse-20261211-1305-c1A-r01",
+  "chunk_index": 4,
+  "chunk_count": 4,
+  "source_record_count": 76
+}

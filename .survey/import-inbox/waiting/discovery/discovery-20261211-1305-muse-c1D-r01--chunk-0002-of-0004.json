@@ -1,0 +1,354 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "20261211-1305-muse-c1D-r01::chunk-0002-of-0004",
+  "reference_main_sha": "b57fc0197c95e744d18615a10236a0ae4c387e39",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.10942",
+      "identity_tokens": [
+        "arXiv:2607.10942"
+      ],
+      "title": "Edge Physical AI Deployment of Vision Transformers on Heterogeneous Edge GPU Targeting Autonomous Vehicles",
+      "reason": "要旨は「Edge Physical AI Deployment of Vision Transformers on Heterogeneous Edge GPU Targeting Autonomous Vehicles」について、Physical AI systems, such as autonomous vehicles and intelligent machines, require transformer-based perception models that satisfy stringent edge latency and energy constraints. という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+      "source_url": "https://arxiv.org/abs/2607.10942",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2025-2509.04162-real-time-fpga-based-transformers-vlms-for-vision-tasks-sota-designs-and.md"
+      ],
+      "worklist_rank": 67
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.09522",
+      "identity_tokens": [
+        "arXiv:2611.09522"
+      ],
+      "title": "Atik: A Shared-Mesh Transformer Accelerator for RISC-V",
+      "reason": "要旨は「Atik: A Shared-Mesh Transformer Accelerator for RISC-V」について、Transformer inference repeatedly invokes dense matrix multiplication and attention, including its data-dependent softmax normalization. という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+      "source_url": "https://arxiv.org/abs/2611.09522",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/08-edge-on-device-llm-systems/2023-2304.03986-swifttron-an-efficient-hardware-accelerator-for-quantized-transformers.md"
+      ],
+      "worklist_rank": 68
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.25537",
+      "identity_tokens": [
+        "arXiv:2611.25537"
+      ],
+      "title": "Query-Aware vs. Query-Agnostic Training-Free Video Token Pruning in Multimodal LLMs",
+      "reason": "要旨は「Query-Aware vs. Query-Agnostic Training-Free Video Token Pruning in Multimodal LLMs」について、Video Large Language Models process large numbers of visual tokens, making token pruning important for efficient inference. と述べ、LLM推論のレイテンシ／メモリ／スループットに直結する具体機構を示すため、推論システムへの直接貢献が確認できる。",
+      "source_url": "https://arxiv.org/abs/2611.25537",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2025-2509.14199-dense-video-understanding-with-gated-residual-tokenization.md"
+      ],
+      "worklist_rank": 70
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2411.06251",
+      "identity_tokens": [
+        "arXiv:2411.06251"
+      ],
+      "title": "Quasi-random Multi-Sample Inference for Large Language Models",
+      "reason": "要旨は「Quasi-random Multi-Sample Inference for Large Language Models」について、Large language models (LLMs) are often equipped with multi-sample decoding strategies. と述べ、LLM推論のレイテンシ／メモリ／スループットに直結する具体機構を示すため、推論システムへの直接貢献が確認できる。",
+      "source_url": "https://arxiv.org/abs/2411.06251",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2404.14294-a-survey-on-efficient-inference-for-large-language-models.md"
+      ],
+      "worklist_rank": 72
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1145/3676536.3697132",
+      "identity_tokens": [
+        "DOI:10.1145/3676536.3697132"
+      ],
+      "title": "Co-designing 2.5D Silicon Photonic Accelerators for Distributed Transformer at the Edge",
+      "reason": "要旨は「Co-designing 2.5D Silicon Photonic Accelerators for Distributed Transformer at the Edge」について、The efficient execution of attention-based transformers and large language models on traditional CPUs and GPUs presents significant challenges related to performance and energy efficiency. と述べ、LLM推論のレイテンシ／メモリ／スループットに直結する具体機構を示すため、推論システムへの直接貢献が確認できる。",
+      "source_url": "https://doi.org/10.1145/3676536.3697132",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2023-2305.19533-lightening-transformer-a-dynamically-operated-optically-interconnected-p.md"
+      ],
+      "worklist_rank": 75
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/CIR65373.2025.11257416",
+      "identity_tokens": [
+        "DOI:10.1109/CIR65373.2025.11257416"
+      ],
+      "title": "HE-BFP: Huffman-Encoded Block Floating Point for Efficient Compression of LLMs",
+      "reason": "要旨は「HE-BFP: Huffman-Encoded Block Floating Point for Efficient Compression of LLMs」について、Large language models have achieved remarkable progress across a wide range of tasks, but this progress comes at the cost of substantial storage and computational resources. と述べ、LLM推論のレイテンシ／メモリ／スループットに直結する具体機構を示すため、推論システムへの直接貢献が確認できる。",
+      "source_url": "https://doi.org/10.1109/CIR65373.2025.11257416",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/16-weight-quantization-compression/2022-2210.17323-gptq.md"
+      ],
+      "worklist_rank": 76
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/TNSE.2026.3747152",
+      "identity_tokens": [
+        "DOI:10.1109/TNSE.2026.3747152"
+      ],
+      "title": "LIVC: Layer-Adaptive Integrity Verification for Efficient and Secure Inter-GPU Network Communication in Distributed LLM Inference",
+      "reason": "要旨は「LIVC: Layer-Adaptive Integrity Verification for Efficient and Secure Inter-GPU Network Communication in Distributed LLM Inference」について、With the rapid advancement of large language models (LLMs), distributed inference architectures have become the mainstream paradigm for their deployment. と述べ、LLM推論のレイテンシ／メモリ／スループットに直結する具体機構を示すため、推論システムへの直接貢献が確認できる。",
+      "source_url": "https://doi.org/10.1109/TNSE.2026.3747152",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/survey/llm-serving-systems/2026-2604.22906-network-edge-inference-for-large-language-models-principles-techniques-and-opportunities.md"
+      ],
+      "worklist_rank": 78
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.18504",
+      "identity_tokens": [
+        "arXiv:2511.18504"
+      ],
+      "title": "Extreme Model Compression for Edge Vision-Language Models: Sparse Temporal Token Fusion and Adaptive Neural Compression",
+      "reason": "要旨は「Extreme Model Compression for Edge Vision-Language Models: Sparse Temporal Token Fusion and Adaptive Neural Compression」について、The demand for edge AI in vision-language tasks requires models that achieve real-time performance on resource-constrained devices with limited power and memory. という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+      "source_url": "https://arxiv.org/abs/2511.18504",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2107.00910-learned-token-pruning-for-transformers.md"
+      ],
+      "worklist_rank": 79
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.48550/arXiv.2602.07400",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2602.07400"
+      ],
+      "title": "BitLogic: Training Framework for Gradient-Based FPGA-Native Neural Networks",
+      "reason": "要旨は「BitLogic: Training Framework for Gradient-Based FPGA-Native Neural Networks」について、Gradient-based LUT- and logic-gate-based neural networks (LUTNet, LogicNets, DiffLogic, PolyLUT, NeuraLUT, WARP-LUT, DWN, LILogicNet, LightLUT) replace multiply-accumulate arithmetic with Boolean lookups. という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+      "source_url": "https://doi.org/10.48550/arXiv.2602.07400",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/17-pim-near-data-acceleration/2024-2403.11414-table-lookup-mac-scalable-processing-of-quantised-neural-networks-in-fpg.md"
+      ],
+      "worklist_rank": 104
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/CICC65509.2026.11509572",
+      "identity_tokens": [
+        "DOI:10.1109/CICC65509.2026.11509572"
+      ],
+      "title": "An 11.16μJ/token Edge SLM Decoder Accelerator with Scalable Ring-based Configuration for Token-level Pipelining in 16nm FinFET",
+      "reason": "要旨は「An 11.16μJ/token Edge SLM Decoder Accelerator with Scalable Ring-based Configuration for Token-level Pipelining in 16nm FinFET」について、Sub-billion-parameter language models (SLMs) enable practical on-device intelligence. と述べ、LLM推論のレイテンシ／メモリ／スループットに直結する具体機構を示すため、推論システムへの直接貢献が確認できる。",
+      "source_url": "https://doi.org/10.1109/CICC65509.2026.11509572",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2305.13245-gqa.md"
+      ],
+      "worklist_rank": 135
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/FCCM68464.2026.00050",
+      "identity_tokens": [
+        "DOI:10.1109/FCCM68464.2026.00050"
+      ],
+      "title": "STEEL: Sparsity-Aware Fused Attention for Energy-Efficient Long-Sequence Inference on AMD’s XDNA™ NPU",
+      "reason": "要旨は「STEEL: Sparsity-Aware Fused Attention for Energy-Efficient Long-Sequence Inference on AMD’s XDNA™ NPU」について、THE growing integration of Transformer-based artificial intelligence (AI) agents into core operating system functions is a key driver in modern laptop systems-on-chip (SoCs) design. と述べ、LLM推論のレイテンシ／メモリ／スループットに直結する具体機構を示すため、推論システムへの直接貢献が確認できる。",
+      "source_url": "https://doi.org/10.1109/FCCM68464.2026.00050",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2307.08691-flashattention-2.md"
+      ],
+      "worklist_rank": 136
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.01067",
+      "identity_tokens": [
+        "arXiv:2611.01067"
+      ],
+      "title": "Ripple: Deadline-Aware CPU-GPU Sharing for Embodied Inference",
+      "reason": "要旨は「Ripple: Deadline-Aware CPU-GPU Sharing for Embodied Inference」について、Unified-memory edge devices increasingly run LLM/VLM inference alongside time-critical CPU tasks for perception and control. と述べ、LLM推論のレイテンシ／メモリ／スループットに直結する具体機構を示すため、推論システムへの直接貢献が確認できる。",
+      "source_url": "https://arxiv.org/abs/2611.01067",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2511.04791-duetserve-adaptive-gpu-multiplexing.md"
+      ],
+      "worklist_rank": 138
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2511.22749",
+      "identity_tokens": [
+        "arXiv:2511.22749"
+      ],
+      "title": "VeriDispatcher: Multi-Model Dispatching through Pre-Inference Difficulty Prediction for RTL Generation Optimization",
+      "reason": "要旨は「VeriDispatcher: Multi-Model Dispatching through Pre-Inference Difficulty Prediction for RTL Generation Optimization」について、Large Language Models (LLMs) show strong performance in RTL generation, but different models excel on different tasks because of architecture and training differences. と述べ、LLM推論のレイテンシ／メモリ／スループットに直結する具体機構を示すため、推論システムへの直接貢献が確認できる。",
+      "source_url": "https://arxiv.org/abs/2511.22749",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2509.12886-the-llm-already-knows-estimating-llm-perceived-question-difficulty-via-h.md"
+      ],
+      "worklist_rank": 139
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2203.03794",
+      "identity_tokens": [
+        "arXiv:2203.03794"
+      ],
+      "title": "YONO: Modeling Multiple Heterogeneous Neural Networks on Microcontrollers",
+      "reason": "要旨は「YONO: Modeling Multiple Heterogeneous Neural Networks on Microcontrollers」について、With the advancement of Deep Neural Networks (DNN) and large amounts of sensor data from Internet of Things (IoT) systems, the research community has worked to reduce the computational and resource demands of DNN to comp という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+      "source_url": "https://arxiv.org/abs/2203.03794",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2004.07320-training-with-quantization-noise-for-extreme-model-compression.md"
+      ],
+      "worklist_rank": 144
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3770743.3803908",
+      "identity_tokens": [
+        "DOI:10.1145/3770743.3803908"
+      ],
+      "title": "Optimizing Dynamic-Shape Neural Networks: A Unified Approach to Adaptive Tuning",
+      "reason": "要旨は「Optimizing Dynamic-Shape Neural Networks: A Unified Approach to Adaptive Tuning」について、Dynamic-shape neural networks are increasingly adopted in fields such as natural language processing and computer vision, where they effectively handle inputs with variable-length texts and dynamic-resolution images. という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+      "source_url": "https://doi.org/10.1145/3770743.3803908",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/09-kernel-runtime-compilation/2025-2506.22169-mcfuser-high-performance-and-rapid-fusion-of-memory-bound-compute-intens.md"
+      ],
+      "worklist_rank": 150
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2606.05682",
+      "identity_tokens": [
+        "arXiv:2606.05682"
+      ],
+      "title": "Beyond Output Matching: Preserving Internal Geometry in NVFP4 LLM Distillation",
+      "reason": "要旨は「Beyond Output Matching: Preserving Internal Geometry in NVFP4 LLM Distillation」について、Demand for low-precision inference, including NVFP4-based approaches, has grown as large language models are increasingly deployed in latency and cost constrained production environments. と述べ、LLM推論のレイテンシ／メモリ／スループットに直結する具体機構を示すため、推論システムへの直接貢献が確認できる。",
+      "source_url": "https://arxiv.org/abs/2606.05682",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2405.21060-transformers-are-ssms-generalized-models-and-efficient-algorithms-throug.md"
+      ],
+      "worklist_rank": 151
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.05124",
+      "identity_tokens": [
+        "arXiv:2608.05124"
+      ],
+      "title": "Chained Recursive Language Models for Multi-Iteration Reasoning",
+      "reason": "要旨は「Chained Recursive Language Models for Multi-Iteration Reasoning」について、Long context reasoning in large language models (LLMs) is usually constrained by the fact that a single inference trajectory has to simultaneously explore the context, store intermediate state, verify evidence, and produ という内容で、主眼は応用・評価・学習・能力そのものであり、LLM推論の実行機構・メモリ・スケジューリング等への直接貢献は要旨に確認できない。",
+      "source_url": "https://arxiv.org/abs/2608.05124",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2512.24601-recursive-language-models.md"
+      ],
+      "worklist_rank": 152
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2512.16083",
+      "identity_tokens": [
+        "arXiv:2512.16083"
+      ],
+      "title": "Scaling Text2SQL via LLM-efficient Schema Filtering with Functional Dependency Graph Rerankers",
+      "reason": "要旨は「Scaling Text2SQL via LLM-efficient Schema Filtering with Functional Dependency Graph Rerankers」について、Most modern Text2SQL systems prompt large language models (LLMs) with entire schemas -- mostly column information -- alongside the user's question. と述べ、LLM推論のレイテンシ／メモリ／スループットに直結する具体機構を示すため、推論システムへの直接貢献が確認できる。",
+      "source_url": "https://arxiv.org/abs/2512.16083",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "worklist_rank": 307
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1007/s00466-025-02671-9",
+      "identity_tokens": [
+        "DOI:10.1007/s00466-025-02671-9"
+      ],
+      "title": "Temporal hierarchical modal neural network for structural strain prediction",
+      "reason": "要旨は「Temporal hierarchical modal neural network for structural strain prediction」について、Accurate in-flight structural strain prediction is critical for aircraft design, certification, and structural health monitoring. という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+      "source_url": "https://doi.org/10.1007/s00466-025-02671-9",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/09-kernel-runtime-compilation/2024-d5ec11366816-pytorch-2-faster-machine-learning-through-dynamic-python-bytecode-transf.md"
+      ],
+      "worklist_rank": 309
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1088/1361-6501/ae2287",
+      "identity_tokens": [
+        "DOI:10.1088/1361-6501/ae2287"
+      ],
+      "title": "Damage identification of wind turbine blade based on large language model and a novel interpretable Mamba model",
+      "reason": "要旨は「Damage identification of wind turbine blade based on large language model and a novel interpretable Mamba model」について、Accurate detection of wind turbine blade (WTB) health structure is critical for preventing equipment failures and ensuring operational safety. という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+      "source_url": "https://doi.org/10.1088/1361-6501/ae2287",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2312.00752-mamba-selective-state-space-linear-time-inference.md"
+      ],
+      "worklist_rank": 310
+    }
+  ],
+  "parent_run_key": "20261211-1305-muse-c1D-r01",
+  "chunk_index": 2,
+  "chunk_count": 4,
+  "source_record_count": 80
+}

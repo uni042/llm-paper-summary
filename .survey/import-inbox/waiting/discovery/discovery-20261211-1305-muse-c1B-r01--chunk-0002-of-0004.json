@@ -1,0 +1,354 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261211-1305-c1B-r01::chunk-0002-of-0004",
+  "reference_main_sha": "b57fc0197c95e744d18615a10236a0ae4c387e39",
+  "record_count": 20,
+  "records": [
+    {
+      "canonical_id": "DOI:10.1109/ISCAS66217.2026.11562526",
+      "identity_tokens": [
+        "DOI:10.1109/ISCAS66217.2026.11562526"
+      ],
+      "title": "Topology-Mapping Co-Design for Scalable LLM Accelerators with Hierarchical Mesh-of-Trees NoC",
+      "source_url": "https://doi.org/10.1109/ISCAS66217.2026.11562526",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/08-edge-on-device-llm-systems/2021-2107.06419-flat-an-optimized-dataflow-for-mitigating-attention-performance-bottlene.md"
+      ],
+      "worklist_rank": 64,
+      "classification": "accept",
+      "reason": "LLM向け加速器について、階層型メッシュ・オブ・ツリーNoCとそのシミュレーション枠組みを提案し、高帯域・低遅延のオンチップ通信という推論ハードウェアの要所を扱っているため、LLM加速器設計への直接貢献としてacceptとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.1145/3770743.3804335",
+      "identity_tokens": [
+        "DOI:10.1145/3770743.3804335"
+      ],
+      "title": "CAPA: Convertibility-Aware Mixed-Precision Accelerator for Asymmetric GEMM in Weight-Only Quantized LLMs",
+      "source_url": "https://doi.org/10.1145/3770743.3804335",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/16-weight-quantization-compression/2025-2502.18627-pacq-a-simt-microarchitecture-for-efficient-dataflow-in-hyper-asymmetric.md"
+      ],
+      "worklist_rank": 65,
+      "classification": "accept",
+      "reason": "重みのみ量子化LLM向けに、非対称GEMMの変換可能性を考慮した混合精度加速器CAPAを提案し、FP活性とINT量子化重みの演算データフローを扱っているため、量子化推論ハードウェアへの直接貢献としてacceptとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "arXiv:2605.25682",
+      "identity_tokens": [
+        "arXiv:2605.25682"
+      ],
+      "title": "Profiling-Driven Adaptive Distributed Transformer Inference on Embedded Edge Deployment",
+      "source_url": "https://arxiv.org/abs/2605.25682",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md"
+      ],
+      "worklist_rank": 66,
+      "classification": "accept",
+      "reason": "組込みエッジデバイス群へTransformer推論を分散させる方式を実機プロファイリングに基づいて適応的に決める手法を検証し、シミュレーション前提の従来研究との差を示しているため、分散推論の実機実行への直接貢献としてacceptとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "arXiv:2610.00656",
+      "identity_tokens": [
+        "arXiv:2610.00656"
+      ],
+      "title": "Lingtai: What Concept Geometry Reveals-and Does Not Reveal-About LLM Inference",
+      "source_url": "https://arxiv.org/abs/2610.00656",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2509.12886-the-llm-already-knows-estimating-llm-perceived-question-difficulty-via-h.md"
+      ],
+      "worklist_rank": 68,
+      "classification": "borderline",
+      "reason": "生成の各ステップで残差状態を概念部分空間へ射影して観測するLingtaiは、推論過程のテレメトリとして関連するが、目的は解釈可能性の観測であり推論の速度や資源効率の改善ではないためborderlineとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "arXiv:2611.17857",
+      "identity_tokens": [
+        "arXiv:2611.17857"
+      ],
+      "title": "Fuse-All MoE Inference Kernel with Load Balancing on TPUs",
+      "source_url": "https://arxiv.org/abs/2611.17857",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/09-kernel-runtime-compilation/2026-2604.15464-ragged-paged-attention-a-high-performance-and-flexible-llm-inference-ker.md"
+      ],
+      "worklist_rank": 69,
+      "classification": "accept",
+      "reason": "TPU上のMoE推論について、全エキスパート融合カーネルに負荷分散を組み込み、中間データ移動と負荷偏りを抑えるFuse-Allカーネルを提案しているため、MoE推論カーネルへの直接貢献としてacceptとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.1145/3701034",
+      "identity_tokens": [
+        "DOI:10.1145/3701034"
+      ],
+      "title": "A Cascaded ReRAM-based Crossbar Architecture for Transformer Neural Network Acceleration",
+      "source_url": "https://doi.org/10.1145/3701034",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2020-2002.10941-a3-accelerating-attention-mechanisms-in-neural-networks-with-approximati.md"
+      ],
+      "worklist_rank": 70,
+      "classification": "borderline",
+      "reason": "ReRAMクロスバーでTransformerの行列ベクトル積をインプレース実行する加速器は、処理インメモリ推論ハードウェアとして関連するが、対象は汎用TransformerネットワークでありLLM規模での評価は示されていないためborderlineとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.1109/ICCE-Asia63397.2024.10773935",
+      "identity_tokens": [
+        "DOI:10.1109/ICCE-Asia63397.2024.10773935"
+      ],
+      "title": "A Low Power Attention and Softmax Accelerator for Large Language Models Inference",
+      "source_url": "https://doi.org/10.1109/ICCE-Asia63397.2024.10773935",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/13-sparse-attention/2020-2012.09852-spatten-efficient-sparse-attention-architecture-with-cascade-token-and-head-pruning.md"
+      ],
+      "worklist_rank": 72,
+      "classification": "accept",
+      "reason": "LLM推論向けに注意とソフトマックスを対象とする低消費電力加速器を提案し、Transformerの主要演算の電力効率を扱っているため、LLM推論ハードウェアへの直接貢献としてacceptとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.1109/ICCD65941.2025.00022",
+      "identity_tokens": [
+        "DOI:10.1109/ICCD65941.2025.00022"
+      ],
+      "title": "PACE-Lite: Compact and Efficient Piecewise Polynomial Approximation for Transformer Nonlinearity Acceleration",
+      "source_url": "https://doi.org/10.1109/ICCD65941.2025.00022",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2103.09301-softermax-hardware-software-co-design-of-an-efficient-softmax-for-transf.md"
+      ],
+      "worklist_rank": 73,
+      "classification": "borderline",
+      "reason": "Transformerの非線形関数を区分多項式で近似するPACE-Liteは、推論ハードウェアの演算近似として関連するが、対象は汎用DNNの非線形部でありLLM推論での実測は要旨にないためborderlineとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.1145/3680207.3765696",
+      "identity_tokens": [
+        "DOI:10.1145/3680207.3765696"
+      ],
+      "title": "Poster: MoE2: Optimizing Collaborative Inference for Edge Large Language Models",
+      "source_url": "https://doi.org/10.1145/3680207.3765696",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/12-moe-parallelism-communication/2021-2101.03961-switch-transformers-scaling-to-trillion-parameter-models-with-simple-and.md"
+      ],
+      "worklist_rank": 74,
+      "classification": "accept",
+      "reason": "エッジLLMの協調推論について、異種のエッジモデル能力を活かして費用対効果と遅延を改善するMoE2の最適化を扱うポスターであり、対象がエッジ協調推論の構成そのものであるためacceptとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "arXiv:2407.02362",
+      "identity_tokens": [
+        "arXiv:2407.02362"
+      ],
+      "title": "Mitigating Scalability Challenges in LUT-Based Neural Networks via Pruning Optimisations",
+      "source_url": "https://arxiv.org/abs/2407.02362",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/17-pim-near-data-acceleration/2024-2403.11414-table-lookup-mac-scalable-processing-of-quantised-neural-networks-in-fpg.md"
+      ],
+      "worklist_rank": 76,
+      "classification": "borderline",
+      "reason": "LUTベースの行列演算を使うニューラルネットの剪定最適化は、乗算累積の削減という点で推論効率化と関連するが、対象は汎用NNでありLLMへの適用は示されていないためborderlineとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.1109/ISOCC66390.2025.11329950",
+      "identity_tokens": [
+        "DOI:10.1109/ISOCC66390.2025.11329950"
+      ],
+      "title": "AE-Guide: Attention and Entropy Guided Visual Token Dropping for Accelerating High-Resolution Vision-Language Models",
+      "source_url": "https://doi.org/10.1109/ISOCC66390.2025.11329950",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2403.15388-llava-prumerge-adaptive-token-reduction-for-efficient-large-multimodal-m.md"
+      ],
+      "worklist_rank": 77,
+      "classification": "accept",
+      "reason": "高解像度VLMの視覚トークン数が計算ボトルネックになる問題に対し、注意とエントロピーで視覚トークンを落とすAE-Guideを提案し推論加速を図っているため、マルチモーダル推論のトークン削減への直接貢献としてacceptとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.31224/5468",
+      "identity_tokens": [
+        "DOI:10.31224/5468"
+      ],
+      "title": "EDEN: Efficient Decoding Methods for Language Models on Encrypted Data",
+      "source_url": "https://doi.org/10.31224/5468",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2501.01672-practical-secure-inference-algorithm-for-a-fine-tuned-large-language-mod.md"
+      ],
+      "worklist_rank": 78,
+      "classification": "accept",
+      "reason": "暗号化データ上の言語モデル推論について、デコードループが実用上のボトルネックである点に絞った効率的デコード手法EDENを提案しているため、秘匿推論のデコード効率化への直接貢献としてacceptとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.1145/3770743.3804172",
+      "identity_tokens": [
+        "DOI:10.1145/3770743.3804172"
+      ],
+      "title": "Maple: Efficient Data-Transfer-Aware Mapping Exploration for NDP-enabled Edge LLM Inference",
+      "source_url": "https://doi.org/10.1145/3770743.3804172",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/survey/09-edge-llm/2025-2410.11845-edge-llm-review.md"
+      ],
+      "worklist_rank": 94,
+      "classification": "accept",
+      "reason": "ニアDRAM処理を使うエッジLLM推論について、データ転送を意識したマッピング探索Mapleでメモリ律速演算の実行配置を最適化する方式を提案しているため、エッジLLM推論の実行最適化への直接貢献としてacceptとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.1145/3719276.3727954",
+      "identity_tokens": [
+        "DOI:10.1145/3719276.3727954"
+      ],
+      "title": "POSTER: V-Seek: Optimizing LLM Reasoning on A Server-Class General-Purpose RISC-V Platform",
+      "source_url": "https://doi.org/10.1145/3719276.3727954",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/survey/03-inference-engines/2024-2402.16363-llm-inference-unveiled.md"
+      ],
+      "worklist_rank": 134,
+      "classification": "borderline",
+      "reason": "サーバ級RISC-V CPU上で推論向けLLMの実行を最適化するV-Seekは、代替プラットフォームでの推論性能評価として関連するが、ポスター発表で機構の新規性や詳細は要旨からは限られるためborderlineとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.1109/TC.2026.3699819",
+      "identity_tokens": [
+        "DOI:10.1109/TC.2026.3699819"
+      ],
+      "title": "D3NN: Adaptive Partitioning and Cross-Tier Resource Orchestration for Cloud–Edge Collaborative Inference",
+      "source_url": "https://doi.org/10.1109/TC.2026.3699819",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2025-2509.04162-real-time-fpga-based-transformers-vlms-for-vision-tasks-sota-designs-and.md"
+      ],
+      "worklist_rank": 136,
+      "classification": "borderline",
+      "reason": "クラウド・エッジ協調推論の適応的分割と資源編成D3NNは、遅延・資源・プライバシー制約下の配置最適化として関連するが、対象は汎用DNNでありLLM固有の機構ではないためborderlineとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.48550/arXiv.2605.28208",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2605.28208"
+      ],
+      "title": "Nonvolatile Charge-Domain Attention with HZO Ferroelectric Capacitors: A Simulation-Based Device-to-System Evaluation",
+      "source_url": "https://doi.org/10.48550/arXiv.2605.28208",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2025-2504.07479-unicaim-a-unified-cam-cim-architecture-with-static-dynamic-kv-cache-prun.md"
+      ],
+      "worklist_rank": 137,
+      "classification": "accept",
+      "reason": "TransformerデコードがKVキャッシュの常駐と再読み出しに律速される問題に対し、HZO強誘電体キャパシタでアナログにKVを保持する電荷ドメイン注意セルFCDCをデバイスからシステムまで評価しているため、KVキャッシュ向けハードウェアへの直接貢献としてacceptとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "arXiv:2611.16248",
+      "identity_tokens": [
+        "arXiv:2611.16248"
+      ],
+      "title": "MegaOps: A Kernel Overlapping Framework with PyTorch-like Modularity and Megakernel Performance",
+      "source_url": "https://arxiv.org/abs/2611.16248",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/09-kernel-runtime-compilation/2025-2504.19519-efficient-and-adaptable-overlapping-for-computation-and-communication-vi.md"
+      ],
+      "worklist_rank": 138,
+      "classification": "accept",
+      "reason": "演算子ごとのカーネル実行という現行枠組みに対し、カーネルを重ね合わせてメガカーネル並みの性能をPyTorch的なモジュール性で得るMegaOpsを提案しているため、推論実行カーネルの枠組みへの直接貢献としてacceptとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.1109/CAI59869.2024.00075",
+      "identity_tokens": [
+        "DOI:10.1109/CAI59869.2024.00075"
+      ],
+      "title": "Context-based Semantic Caching for LLM Applications",
+      "source_url": "https://doi.org/10.1109/CAI59869.2024.00075",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2301.00774-sparsegpt-massive-language-models-can-be-accurately-pruned-in-one-shot.md"
+      ],
+      "worklist_rank": 142,
+      "classification": "borderline",
+      "reason": "LLM応用の文脈ベース意味キャッシュは、応答再利用による推論コスト削減の発想として関連するが、対象はチャットボット応用のキャッシュでありサービング基盤としての機構検証は薄いためborderlineとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.1109/COINS69995.2026.11715647",
+      "identity_tokens": [
+        "DOI:10.1109/COINS69995.2026.11715647"
+      ],
+      "title": "CREST-LLM: Carbon–Reliability–Performance Evaluation Framework for Sustainable LLM Systems",
+      "source_url": "https://doi.org/10.1109/COINS69995.2026.11715647",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2025-2509.10372-mcbp-a-memory-compute-efficient-llm-inference-accelerator-leveraging-bit.md"
+      ],
+      "worklist_rank": 148,
+      "classification": "borderline",
+      "reason": "LLM推論システムの炭素・信頼性・性能を統合評価するCREST-LLMは、推論システムの計測枠組みとして関連するが、実行機構の提案ではなく評価方法論が中心であるためborderlineとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "arXiv:2603.27905",
+      "identity_tokens": [
+        "arXiv:2603.27905"
+      ],
+      "title": "ATLAS-RTC: Closing the Loop on LLM Agent Output with Token-Level Runtime Control",
+      "source_url": "https://arxiv.org/abs/2603.27905",
+      "first_checked_at": "2026-12-11T13:05:00+09:00",
+      "last_checked_at": "2026-12-11T13:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2403.06988-guiding-llms-the-right-way-fast-non-invasive-constrained-generation.md"
+      ],
+      "worklist_rank": 150,
+      "classification": "borderline",
+      "reason": "デコード中に構造化出力からの逸脱をトークン単位で検出して介入するATLAS-RTCは、生成過程の実行時制御として関連するが、目的は出力契約の遵守であり推論効率の改善ではないためborderlineとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    }
+  ],
+  "parent_run_key": "muse-20261211-1305-c1B-r01",
+  "chunk_index": 2,
+  "chunk_count": 4,
+  "source_record_count": 80
+}
