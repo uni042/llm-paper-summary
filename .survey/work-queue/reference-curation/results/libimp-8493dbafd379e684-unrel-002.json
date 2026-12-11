@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8493dbafd379e684-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2305.16370",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2305.16370",
+    "identity_tokens": [
+      "arXiv:2305.16370"
+    ],
+    "reason": "タイトル「Stecformer: Spatio-temporal Encoding Cascaded Transformer for Multivariate Long-term Time Series Forecasting」自体が疾病・生体・予測・産業応用等の異分野タスクを明示し、LLM推論システムの主題ではないためタイトル段階で除外する。",
+    "first_checked_at": "2026-12-11T08:22:58+00:00",
+    "last_checked_at": "2026-12-11T08:22:58+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2020-2001.04451-reformer-the-efficient-transformer.md"
+    ],
+    "title": "Stecformer: Spatio-temporal Encoding Cascaded Transformer for Multivariate Long-term Time Series Forecasting"
+  },
+  "processed_at": "2026-12-11T08:22:58+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8493dbafd379",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

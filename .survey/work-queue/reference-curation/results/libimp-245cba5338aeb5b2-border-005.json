@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-245cba5338aeb5b2-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2412.11068",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2412.11068",
+    "identity_tokens": [
+      "arXiv:2412.11068"
+    ],
+    "reason": "要旨は「RecSys Arena: Pair-wise Recommender System Evaluation with Large Language Models」について、Evaluating the quality of recommender systems is critical for algorithm design and optimization. という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+    "first_checked_at": "2026-12-11T08:22:57+00:00",
+    "last_checked_at": "2026-12-11T08:22:57+00:00",
+    "linked_from": [
+      "papers/inference/07-kv-cache-optimization-compression/2024-2405.04434-deepseek-v2-mla.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "RecSys Arena: Pair-wise Recommender System Evaluation with Large Language Models"
+  },
+  "processed_at": "2026-12-11T08:22:57+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-245cba5338ae",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
