@@ -1,0 +1,241 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-7283effeb09d32d3-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-7283effeb09d",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2101.08940",
+    "arXiv:2608.30263"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 2,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "7bf464e87d0cc89d7aa30cccc8449540d67492d5",
+  "raw_search_result_count": 2,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 2,
+  "provider_progress": {
+    "requested_count": 2,
+    "status_counts": {
+      "allowed": 2,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-11T12:18:54.221019+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2101.08940",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2608.30263",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Centering before Pruning: Lightweight Geometry Correction for Diversity-Based Visual Token Pruning in LVLMs",
+      "source_url": "https://arxiv.org/abs/2608.30263",
+      "year": 2026,
+      "published": "2026-08-31",
+      "venue": "arXiv.org",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large vision-language models (LVLMs) incur substantial inference costs due to their long and highly redundant visual-token sequences. Diversity-based pruning mitigates this cost by selecting token subsets based on pairwise cosine similarity. We find, however, that similarities between raw visual tokens are strongly concentrated in the positive range, limiting their ability to distinguish non-redundant tokens. A natural way to improve this resolution is to center token features before computing cosine similarity. Centering indeed reveals a substantially richer pairwise structure, yet unexpectedly degrades pruning performance when used alone. We show that this apparent contradiction arises because the raw geometry does more than represent pairwise diversity: it also implicitly favors globally distinctive tokens, which tend to contain semantically informative content. Centering better resolves subset diversity but loses this useful token-wise preference, revealing that diversity and distinctiveness are entangled in the raw geometry. Based on this analysis, we propose the \\textbf{Cen}tered Geometry \\textbf{Prune}r (Cen-Prune), which measures subset diversity using centered cosine similarity while retaining raw-space distinctiveness as a complementary token-wise preference. This lightweight, plug-and-play correction leaves the underlying selection mechanism unchanged and incurs negligible computational overhead. Extensive experiments across multiple image- and video-understanding benchmarks and LVLM architectures demonstrate that Cen-Prune provides robust improvements in overall performance across existing diversity-based pruners.",
+      "identifiers": [
+        "SemanticScholar:3529e1ac0c4c8b94eb4a9afb21cdf1412c0c0f29"
+      ],
+      "semantic_scholar_id": "3529e1ac0c4c8b94eb4a9afb21cdf1412c0c0f29",
+      "canonical_id": "arXiv:2608.30263",
+      "arxiv_id": "2608.30263",
+      "doi": "10.48550/arXiv.2608.30263",
+      "authors": [
+        "Shun-Jie Wen",
+        "Jaeyeon Lee",
+        "Dong-Wan Choi"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 102,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Hessian-Aware Pruning and Optimal Neural Implant",
+      "source_url": "https://arxiv.org/abs/2101.08940",
+      "year": 2021,
+      "published": "2021-01-22",
+      "venue": "IEEE Workshop/Winter Conference on Applications of Computer Vision",
+      "citation_count": 89,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Pruning is an effective method to reduce the memory footprint and FLOPs associated with neural network models. However, existing structured-pruning methods often result in significant accuracy degradation for moderate pruning levels. To address this problem, we introduce a new Hessian Aware Pruning (HAP) method coupled with a Neural Implant approach that uses second-order sensitivity as a metric for structured pruning. The basic idea is to prune insensitive components and to use a Neural Implant for moderately sensitive components, instead of completely pruning them. For the latter approach, the moderately sensitive components are replaced with a low rank implant that is smaller and less computationally expensive than the original component. We use the relative Hessian trace to measure sensitivity, as opposed to the magnitude based sensitivity metric commonly used in the literature. We test HAP for both computer vision tasks and natural language tasks, and we achieve new state-of-the-art results. Specifically, HAP achieves less than 0.1%/0.5% degradation on PreResNet29/ResNet50 (CIFAR-10/ImageNet) with more than 70%/50% of parameters pruned. Meanwhile, HAP also achieves significantly better performance (up to 0.8% with 60% of parameters pruned) as compared to gradient based method for head pruning on transformer-based models. The framework has been open sourced and available online: https://github.com/yaozhewei/HAP.",
+      "identifiers": [
+        "SemanticScholar:f8b9b887fc607e5b0479fb17765448050a546ce0"
+      ],
+      "semantic_scholar_id": "f8b9b887fc607e5b0479fb17765448050a546ce0",
+      "canonical_id": "arXiv:2101.08940",
+      "arxiv_id": "2101.08940",
+      "doi": "10.48550/arXiv.2101.08940",
+      "authors": [
+        "Shi-Xing Yu",
+        "Zhe-Wei Yao",
+        "Amir Gholami",
+        "Zhen Dong",
+        "Sehoon Kim",
+        "Michael W. Mahoney",
+        "K. Keutzer"
+      ],
+      "priority": 89,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 89,
+        "citation_count": 89,
+        "total": 89,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 2149,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2608.30263",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2608.30263",
+        "id:SemanticScholar:3529e1ac0c4c8b94eb4a9afb21cdf1412c0c0f29",
+        "id:arXiv:2608.30263",
+        "title:centering before pruning lightweight geometry correction for diversitybased visual token pruning in lvlms",
+        "url:https://arxiv.org/abs/2608.30263"
+      ],
+      "record": {
+        "title": "Centering before Pruning: Lightweight Geometry Correction for Diversity-Based Visual Token Pruning in LVLMs",
+        "source_url": "https://arxiv.org/abs/2608.30263",
+        "year": 2026,
+        "published": "2026-08-31",
+        "venue": "arXiv.org",
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Large vision-language models (LVLMs) incur substantial inference costs due to their long and highly redundant visual-token sequences. Diversity-based pruning mitigates this cost by selecting token subsets based on pairwise cosine similarity. We find, however, that similarities between raw visual tokens are strongly concentrated in the positive range, limiting their ability to distinguish non-redundant tokens. A natural way to improve this resolution is to center token features before computing cosine similarity. Centering indeed reveals a substantially richer pairwise structure, yet unexpectedly degrades pruning performance when used alone. We show that this apparent contradiction arises because the raw geometry does more than represent pairwise diversity: it also implicitly favors globally distinctive tokens, which tend to contain semantically informative content. Centering better resolves subset diversity but loses this useful token-wise preference, revealing that diversity and distinctiveness are entangled in the raw geometry. Based on this analysis, we propose the \\textbf{Cen}tered Geometry \\textbf{Prune}r (Cen-Prune), which measures subset diversity using centered cosine similarity while retaining raw-space distinctiveness as a complementary token-wise preference. This lightweight, plug-and-play correction leaves the underlying selection mechanism unchanged and incurs negligible computational overhead. Extensive experiments across multiple image- and video-understanding benchmarks and LVLM architectures demonstrate that Cen-Prune provides robust improvements in overall performance across existing diversity-based pruners.",
+        "identifiers": [
+          "SemanticScholar:3529e1ac0c4c8b94eb4a9afb21cdf1412c0c0f29"
+        ],
+        "semantic_scholar_id": "3529e1ac0c4c8b94eb4a9afb21cdf1412c0c0f29",
+        "canonical_id": "arXiv:2608.30263",
+        "arxiv_id": "2608.30263",
+        "doi": "10.48550/arXiv.2608.30263",
+        "authors": [
+          "Shun-Jie Wen",
+          "Jaeyeon Lee",
+          "Dong-Wan Choi"
+        ],
+        "priority": 101,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 101,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 102,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2101.08940",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2101.08940",
+        "id:SemanticScholar:f8b9b887fc607e5b0479fb17765448050a546ce0",
+        "id:arXiv:2101.08940",
+        "title:hessianaware pruning and optimal neural implant",
+        "url:https://arxiv.org/abs/2101.08940"
+      ],
+      "record": {
+        "title": "Hessian-Aware Pruning and Optimal Neural Implant",
+        "source_url": "https://arxiv.org/abs/2101.08940",
+        "year": 2021,
+        "published": "2021-01-22",
+        "venue": "IEEE Workshop/Winter Conference on Applications of Computer Vision",
+        "citation_count": 89,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Pruning is an effective method to reduce the memory footprint and FLOPs associated with neural network models. However, existing structured-pruning methods often result in significant accuracy degradation for moderate pruning levels. To address this problem, we introduce a new Hessian Aware Pruning (HAP) method coupled with a Neural Implant approach that uses second-order sensitivity as a metric for structured pruning. The basic idea is to prune insensitive components and to use a Neural Implant for moderately sensitive components, instead of completely pruning them. For the latter approach, the moderately sensitive components are replaced with a low rank implant that is smaller and less computationally expensive than the original component. We use the relative Hessian trace to measure sensitivity, as opposed to the magnitude based sensitivity metric commonly used in the literature. We test HAP for both computer vision tasks and natural language tasks, and we achieve new state-of-the-art results. Specifically, HAP achieves less than 0.1%/0.5% degradation on PreResNet29/ResNet50 (CIFAR-10/ImageNet) with more than 70%/50% of parameters pruned. Meanwhile, HAP also achieves significantly better performance (up to 0.8% with 60% of parameters pruned) as compared to gradient based method for head pruning on transformer-based models. The framework has been open sourced and available online: https://github.com/yaozhewei/HAP.",
+        "identifiers": [
+          "SemanticScholar:f8b9b887fc607e5b0479fb17765448050a546ce0"
+        ],
+        "semantic_scholar_id": "f8b9b887fc607e5b0479fb17765448050a546ce0",
+        "canonical_id": "arXiv:2101.08940",
+        "arxiv_id": "2101.08940",
+        "doi": "10.48550/arXiv.2101.08940",
+        "authors": [
+          "Shi-Xing Yu",
+          "Zhe-Wei Yao",
+          "Amir Gholami",
+          "Zhen Dong",
+          "Sehoon Kim",
+          "Michael W. Mahoney",
+          "K. Keutzer"
+        ],
+        "priority": 89,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 89,
+          "citation_count": 89,
+          "total": 89,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 2149,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:7a9c83e2fcdf19a18e9b2fc6f3656faabd54689537a0d5b511eb5f8677a80997",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
