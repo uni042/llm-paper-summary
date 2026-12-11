@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Aspect-Based Sentiment Analysis in Indonesian Hotel Reviews: Machine Learning versus Large Language Models",
+      "source_url": "https://doi.org/10.1109/ISemantic67418.2025.11292470",
+      "year": 2025,
+      "published": "2025-09-18",
+      "venue": "2025 International Seminar on Application for Technology of Information and Communication (iSemantic)",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Hotel reviews are a valuable resource for hospitality businesses to understand service quality and customer satisfaction at a more detailed level. In this research, we explored how Aspect-Based Sentiment Analysis (ABSA) can be applied to Indonesian hotel reviews by comparing traditional machine learning methods like SVM and IndoBERT with a more recent approach using GPT-based Large Language Models (LLMs) and prompt engineering. While the traditional approach requires extensive preprocessing and supervised training, the LLM-based method streamlines the workflow by directly analyzing review texts using zero-shot and few-shot learning techniques. The experimental results demonstrate that the GPT-4o with the Few-Shot configuration achieves an accuracy of 96.12%, outperforming both conventional models, yet its performance could be further increased with additional prompt refinement to better address label ambiguity among closely related aspects. These findings highlight the potential of LLMs to improve the speed, scalability, and adaptability of sentiment analysis in complex multilingual contexts, particularly in low-resource environments, while also serving as a practical proof of concept for rapid deployment without extensive training or technical expertise, but this comes with trade-offs in dependency on LLM providers, data privacy, and ongoing cost.",
+      "identifiers": [
+        "SemanticScholar:97642fe6d9ca92bddb597c2ac202b5692242abbf"
+      ],
+      "semantic_scholar_id": "97642fe6d9ca92bddb597c2ac202b5692242abbf",
+      "doi": "10.1109/ISemantic67418.2025.11292470",
+      "canonical_id": "DOI:10.1109/ISemantic67418.2025.11292470",
+      "authors": [
+        "Marchel Christhoper Wuisang",
+        "Gusti Pangestu"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 449,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨は「Aspect-Based Sentiment Analysis in Indonesian Hotel Reviews: Machine Learning versus Large Language Models」について、Hotel reviews are a valuable resource for hospitality businesses to understand service quality and customer satisfaction at a more detailed level. と述べ、LLM推論のレイテンシ／メモリ／スループットに直結する具体機構を示すため、推論システムへの直接貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-a22acab4503e",
+    "round": "libimp-a22acab4503ef293-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-a22acab4503ef293-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-a22acab4503ef293-pre01.json",
+    "receipt": "sha256:7bb18beba5a5fd5c6bee4a9e8e011be50a70a75cfa8692e954be2bb6807e1418"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-a22acab4503e",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

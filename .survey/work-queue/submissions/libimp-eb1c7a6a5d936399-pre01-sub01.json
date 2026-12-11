@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Efficient Scheduling of Transformer Neural Network Computation for Edge-AI Deployment",
+      "source_url": "https://doi.org/10.1145/3712255.3734345",
+      "year": 2025,
+      "published": "2025-07-14",
+      "venue": "GECCO Companion",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Transformer neural networks have gained popularity in recent years, demonstrating remarkable performance across many application domains. However, inference on resource-constrained embedded hardware remains challenging due to Transformers' substantial computational demands. We aim to address this problem by focusing on exploiting the inherent parallelism opportunities presented by the multi-head self attention operations of Transformers, to achieve a speedup in processing on embedded hardware. In this paper, we present an evolutionary-based scheduling approach for distribution and allocation of Transformer operations across systolic array-based hardware accelerators used for execution. Our methodology takes as input specifications of the Transformer workload and the target systolic array architecture and explores the large mapping space to identify an efficient plan of operation-to-array assignments. The plans are evaluated against a hardware-aware cost model, capturing the cost of computational cycles for a given operation and systolic array, with the objective to minimize the total sum across all operations. Through extensive experimental evaluations across diverse systolic array dimensions, we demonstrate that our evolutionary-based scheduler surpasses conventional heuristics and is able to find plans offering up to 33.8% average reduction in overall cycle count.",
+      "identifiers": [
+        "SemanticScholar:f31fba05e1d1b5a61476e78f0575cf82b19a5603"
+      ],
+      "semantic_scholar_id": "f31fba05e1d1b5a61476e78f0575cf82b19a5603",
+      "doi": "10.1145/3712255.3734345",
+      "canonical_id": "DOI:10.1145/3712255.3734345",
+      "authors": [
+        "David Sedlak",
+        "Jan Klhufek",
+        "V. Mrázek",
+        "Zdeněk Vašíček"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 515,
+        "matched_prestigious_venue": null
+      },
+      "reason": "資源制約のある組込みハードウェアでのTransformer推論について、計算のスケジューリングを効率化する方式を扱い、大きな計算量とメモリ要求への対処が要旨で確認できるため、エッジ推論スケジューリングへの直接貢献としてacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-eb1c7a6a5d93",
+    "round": "libimp-eb1c7a6a5d936399-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-eb1c7a6a5d936399-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-eb1c7a6a5d936399-pre01.json",
+    "receipt": "sha256:f0447c086a3566fb695bdde684a9857d5a80a6d294f355bca851cb3b4030b3a5"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-eb1c7a6a5d93",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

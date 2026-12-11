@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "PairSight: Characterizing and Predicting Operator-Level Interference in GPU Sharing for DNN Inference",
+      "source_url": "https://arxiv.org/abs/2610.23086",
+      "year": 2026,
+      "published": "2026-10-16",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Serving DNN inference is costly, yet a single task seldom saturates both the compute units and the memory bandwidth of a GPU. GPU sharing raises utilization by co-locating several tasks on one GPU, at the cost of interference among them. Existing systems estimate this interference with binary compute-memory rules, standalone scaling curves, or model-level predictors. However, these estimates rest on a limited understanding of interference. They leave the software and hardware properties of co-located operators largely unexplored and give no slowdown prediction that is both interpretable and accurate. We conduct an operator-level study of interference under SM partitioning and use hardware counters to trace it to contention on the shared memory path, where the slowdown depends jointly on both co-located operators. Based on these findings, we propose PairSight, a hardware-aware interference predictor that learns how the hardware behaviors of co-located tasks interact and predicts the latency of each task before co-location. On six DNN models including LLMs, PairSight predicts latency under sharing with 4.3% mean error, against 19.0% for a compute-memory intensity rule, and adapts to unseen models and inputs with a few samples.",
+      "identifiers": [
+        "SemanticScholar:8fe6a4c9457b96b13d0f6ce8ee0cdc2576130935"
+      ],
+      "semantic_scholar_id": "8fe6a4c9457b96b13d0f6ce8ee0cdc2576130935",
+      "canonical_id": "arXiv:2610.23086",
+      "arxiv_id": "2610.23086",
+      "doi": "10.48550/arXiv.2610.23086",
+      "authors": [
+        "Xiao Liu",
+        "Yu-Jia Fu",
+        "Yue Yu",
+        "Dan Huang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 56,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨は「PairSight: Characterizing and Predicting Operator-Level Interference in GPU Sharing for DNN Inference」について、Serving DNN inference is costly, yet a single task seldom saturates both the compute units and the memory bandwidth of a GPU. と述べ、LLM推論のレイテンシ／メモリ／スループットに直結する具体機構を示すため、推論システムへの直接貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Accelerating LLM Pretraining with Zeroth-Order Curvature on Idle Serving Compute",
+      "source_url": "https://arxiv.org/abs/2611.02688",
+      "year": 2026,
+      "published": "2026-11-02",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "LLM pretraining is increasingly compute-intensive, while substantial inference serving compute remains idle during off-peak periods. However, such serving hardware is difficult to use for conventional first-order training due to its memory, networking and other system requirements. Zeroth-order (ZO) optimization offers a natural interface to this forward-only compute resource, but its gradient estimates break down in pretraining. Unlike fine-tuning, which can confine updates to a small parameter subspace, pretraining must update every parameter, and the alignment of a ZO gradient estimate with the true gradient shrinks as the number of updated parameters grows. We make a different observation: noisy ZO estimates can still provide useful curvature information, even when they are too inaccurate to serve as gradients. Based on this insight, we propose ZO-Curv, which leverages idle forward-only devices to estimate curvature and uses it to adapt and refine the update used during first-order training, thereby accelerating the process. We provide convergence guarantees that characterize the effect of finite-query curvature estimation. Experiments on LLMs from 125M to 1.5B parameters show that ZO-Curv consistently accelerates pretraining. At 770M parameters, ZO-Curv reaches AdamW's 20K-step validation loss in 3.9 hours instead of 7.5 hours, while achieving a lower final loss of 2.70 versus 2.84 under the same step budget. These results show that idle model serving compute can accelerate LLM pretraining when zeroth-order queries are used to estimate curvature rather than gradients directly.",
+      "identifiers": [
+        "SemanticScholar:107d5f105634c6f9ed303d9e444c6b9d535c8f07"
+      ],
+      "semantic_scholar_id": "107d5f105634c6f9ed303d9e444c6b9d535c8f07",
+      "canonical_id": "arXiv:2611.02688",
+      "arxiv_id": "2611.02688",
+      "authors": [
+        "Ming-Chuan Ma",
+        "Dong-Qi Cai",
+        "Da-Qian Yang",
+        "Zhen-Yan Lu",
+        "Chen Chen",
+        "Teresa Lv",
+        "Yan Gao",
+        "Shang-Guang Wang",
+        "Meng-Wei Xu",
+        "N. Lane",
+        "Yu Huang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 39,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨は「Accelerating LLM Pretraining with Zeroth-Order Curvature on Idle Serving Compute」について、LLM pretraining is increasingly compute-intensive, while substantial inference serving compute remains idle during off-peak periods. と述べ、LLM推論のレイテンシ／メモリ／スループットに直結する具体機構を示すため、推論システムへの直接貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-ba3e30423d20",
+    "round": "libimp-ba3e30423d20b6a5-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 7,
+    "round_submission_count": 2,
+    "round_submission_index": 2,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-ba3e30423d20b6a5-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-ba3e30423d20b6a5-pre01.json",
+    "receipt": "sha256:576ce144ea4813aabfbeb8cab6eef19a20571e9d7fb7ff03a827ffaa2b404b2e"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-ba3e30423d20",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

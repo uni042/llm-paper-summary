@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "One Jump Is All You Need: Short-Cutting Transformers for Early Exit Prediction with One Jump to Fit All Exit Levels",
+      "source_url": "https://arxiv.org/abs/2504.13984",
+      "year": 2025,
+      "published": "2025-04-18",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "To reduce the time and computational costs of inference of large language models, there has been interest in parameter-efficient low-rank early-exit casting of transformer hidden-representations to final-representations. Such low-rank short-cutting has been shown to outperform identity shortcuts at early model stages while offering parameter-efficiency in shortcut jumps. However, current low-rank methods maintain a separate early-exit shortcut jump to final-representations for each transformer intermediate block-level during inference. In this work, we propose selection of a single One-Jump-Fits-All (OJFA) low-rank shortcut that offers over a 30x reduction in shortcut parameter costs during inference. We show that despite this extreme reduction, our OJFA choice largely matches the performance of maintaining multiple shortcut jumps during inference and offers stable precision from all transformer block-levels for GPT2-XL, Phi3-Mini and Llama2-7B transformer models.",
+      "identifiers": [
+        "SemanticScholar:5336f5d695c2fe9470584078cc95b301d4987421"
+      ],
+      "semantic_scholar_id": "5336f5d695c2fe9470584078cc95b301d4987421",
+      "canonical_id": "arXiv:2504.13984",
+      "arxiv_id": "2504.13984",
+      "doi": "10.48550/arXiv.2504.13984",
+      "authors": [
+        "Amrit Diggavi Seshadri"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 602,
+        "matched_prestigious_venue": null
+      },
+      "reason": "One JumpはTransformerの隠れ表現から最終表現へ低ランクに近道するearly-exit予測で推論時間と計算コストを削減する方式であり、条件付き計算によるLLM推論高速化への直接の貢献が要旨で確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-9be62ea8f604",
+    "round": "libimp-9be62ea8f604de81-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 6,
+    "round_submission_count": 2,
+    "round_submission_index": 2,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-9be62ea8f604de81-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-9be62ea8f604de81-pre01.json",
+    "receipt": "sha256:40e4cacd238758f49d139f67e40d1c61b4b7eb28730c6d1f749bbc1cfb82f632"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-9be62ea8f604",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
