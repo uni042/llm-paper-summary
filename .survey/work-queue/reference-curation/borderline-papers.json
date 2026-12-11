@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-11T12:10:24+00:00",
-  "record_count": 15427,
+  "updated_at": "2026-12-11T12:11:55+00:00",
+  "record_count": 15452,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -245811,6 +245811,382 @@
       ],
       "borderline_recheck_count": 0,
       "title": "No-Worse Context-Aware Decoding: Preventing Neutral Regression in Context-Conditioned Generation"
+    },
+    "DOI:10.18653/v1/2026.acl-long.1065": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2026.acl-long.1065",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2026.acl-long.1065"
+      ],
+      "reason": "『PAR: Training-Free Positional Perturbation and Attention Recycling for Faithful OCR』は位置摂動と注意リサイクリングでVLMのOCR忠実度を上げる学習不要の推論時手法だが、主目的は幻覚抑制であり推論効率の改善ではないためborderlineとした。要旨冒頭: In high-precision scenarios, vision language models suffer from Linguistic Priors Hallucination.",
+      "first_checked_at": "2026-12-11T12:11:50+00:00",
+      "last_checked_at": "2026-12-11T12:11:50+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2508.18265-internvl3-5-advancing-open-source-multimodal-models-in-versatility-reaso.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "PAR: Training-Free Positional Perturbation and Attention Recycling for Faithful OCR"
+    },
+    "arXiv:2508.17826": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2508.17826",
+      "identity_tokens": [
+        "arXiv:2508.17826"
+      ],
+      "reason": "『LLMulator: Generalizable Cost Modeling for Dataflow Accelerators with Input-Adaptive Control Flow』はデータフローアクセラレータの性能予測にLLMの意味知識を使うコストモデルでハードウェア設計探索に近いが、LLM推論システム自体の機構ではないためborderlineとした。要旨冒頭: Accurate and fast performance prediction for dataflow-based accelerators is vital for efficient hardware design and design space exploration, yet existing methods struggle to gener",
+      "first_checked_at": "2026-12-11T12:11:50+00:00",
+      "last_checked_at": "2026-12-11T12:11:50+00:00",
+      "linked_from": [
+        "papers/inference/08-edge-on-device-llm-systems/2021-2107.06419-flat-an-optimized-dataflow-for-mitigating-attention-performance-bottlene.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LLMulator: Generalizable Cost Modeling for Dataflow Accelerators with Input-Adaptive Control Flow"
+    },
+    "DOI:10.1109/i5cps67958.2026.11452348": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/i5cps67958.2026.11452348",
+      "identity_tokens": [
+        "DOI:10.1109/i5cps67958.2026.11452348"
+      ],
+      "reason": "『Quantum Entanglement-Enhanced Attention Mechanism for Legal Document Reasoning in the Indian Justice System』は自己注意の二次計算量を線形に抑えると主張する量子古典ハイブリッド注意機構だが、対象は法律文書推論の応用であり、量子ハードウェア前提でLLMサービングへの適用は確認できないためborderlineとした。要旨冒頭: Indian Supreme Court judgments frequently run to 15,000-50,000 tokens—well beyond the context windows of conventional transformers—and any attempt to truncate them risks discarding",
+      "first_checked_at": "2026-12-11T12:11:50+00:00",
+      "last_checked_at": "2026-12-11T12:11:50+00:00",
+      "linked_from": [
+        "papers/inference/13-sparse-attention/2020-2007.14062-big-bird-transformers-for-longer-sequences.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Quantum Entanglement-Enhanced Attention Mechanism for Legal Document Reasoning in the Indian Justice System"
+    },
+    "arXiv:2604.22293": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.22293",
+      "identity_tokens": [
+        "arXiv:2604.22293"
+      ],
+      "reason": "『HGQ-LUT: Fast LUT-Aware Training and Efficient Architectures for DNN Inference』はFPGA上のLUTベースニューラルネットワークの学習高速化と推論アーキテクチャでDNN推論のハードウェア効率に触れるが、対象は汎用DNNでありLLM推論ではないためborderlineとした。要旨冒頭: Lookup-table (LUT) based neural networks can deliver ultra-low latency and excellent hardware efficiency on FPGAs by mapping arithmetic operations directly onto the logic primitive",
+      "first_checked_at": "2026-12-11T12:11:50+00:00",
+      "last_checked_at": "2026-12-11T12:11:50+00:00",
+      "linked_from": [
+        "papers/inference/17-pim-near-data-acceleration/2025-2511.06174-lut-llm-efficient-large-language-model-inference-with-memory-based-computations-on-fpgas.md",
+        "papers/inference/99-other-inference-systems/2025-2511.06174-lut-llm-efficient-large-language-model-inference-with-memory-based-computations-on-fpgas.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "HGQ-LUT: Fast LUT-Aware Training and Efficient Architectures for DNN Inference"
+    },
+    "arXiv:2602.03297": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.03297",
+      "identity_tokens": [
+        "arXiv:2602.03297"
+      ],
+      "reason": "『Lipschitz Multiscale Deep Equilibrium Models: A Theoretically Guaranteed and Accelerated Approach』は深層平衡モデルの学習・推論時間の課題に対する加速手法で推論計算に触れるが、対象は汎用ニューラルアーキテクチャでありLLM推論システムではないためborderlineとした。要旨冒頭: Deep equilibrium models (DEQs) achieve infinitely deep network representations without stacking layers by exploring fixed points of layer transformations in neural networks.",
+      "first_checked_at": "2026-12-11T12:11:50+00:00",
+      "last_checked_at": "2026-12-11T12:11:50+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2312.00752-mamba-selective-state-space-linear-time-inference.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Lipschitz Multiscale Deep Equilibrium Models: A Theoretically Guaranteed and Accelerated Approach"
+    },
+    "DOI:10.1145/3721145.3725774": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3721145.3725774",
+      "identity_tokens": [
+        "DOI:10.1145/3721145.3725774"
+      ],
+      "reason": "『TMModel: Modeling Texture Memory and Mobile GPU Performance to Accelerate DNN Computations』はモバイルGPUのテクスチャメモリ特性をモデル化してDNN計算を高速化する性能モデルであり推論実行の計測に近いが、対象はモバイルSoC上の汎用DNNでありLLMサービング機構ではないためborderlineとした。要旨冒頭: The demand for Deep Neural Network (DNN) execution (including both inference and training) on mobile system-on-a-chip (SoCs) has surged, driven by factors like the need for real-ti",
+      "first_checked_at": "2026-12-11T12:11:53+00:00",
+      "last_checked_at": "2026-12-11T12:11:53+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.13499-benchmarking-and-dissecting-the-nvidia-hopper-gpu-architecture.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "TMModel: Modeling Texture Memory and Mobile GPU Performance to Accelerate DNN Computations"
+    },
+    "DOI:10.18653/v1/2025.findings-acl.1352": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2025.findings-acl.1352",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2025.findings-acl.1352"
+      ],
+      "reason": "『Uncertainty-Aware Contrastive Decoding』は専門家モデルと基礎モデルの差分を用いる対照デコーディングの重み付けを不確実性で適応させる推論時手法だが、目的は生成の事実性であり推論効率・スループット改善ではないためborderlineとした。要旨冒頭: Large language models excel in a wide range of natural language processing tasks, but generating factually accurate and consistent outputs remains a challenge.",
+      "first_checked_at": "2026-12-11T12:11:53+00:00",
+      "last_checked_at": "2026-12-11T12:11:53+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2307.08691-flashattention-2.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Uncertainty-Aware Contrastive Decoding"
+    },
+    "arXiv:2206.02987": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2206.02987",
+      "identity_tokens": [
+        "arXiv:2206.02987"
+      ],
+      "reason": "『A Formalism of DNN Accelerator Flexibility』はDNNアクセラレータの柔軟性を形式化する枠組みで推論ハードウェア設計に触れるが、LLM推論システム自体の機構や評価ではないためborderlineとした。要旨冒頭: The high efficiency of domain-specific hardware accelerators for machine learning (ML) has come from specialization, with the trade-off of less configurability/ flexibility.",
+      "first_checked_at": "2026-12-11T12:11:53+00:00",
+      "last_checked_at": "2026-12-11T12:11:53+00:00",
+      "linked_from": [
+        "papers/inference/12-moe-parallelism-communication/2021-2101.03961-switch-transformers-scaling-to-trillion-parameter-models-with-simple-and.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Formalism of DNN Accelerator Flexibility"
+    },
+    "arXiv:2409.14838": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2409.14838",
+      "identity_tokens": [
+        "arXiv:2409.14838"
+      ],
+      "reason": "『MICSim: A Modular Simulator for Mixed-signal Compute-in-Memory based AI Accelerator』は混合信号Compute-in-Memoryアクセラレータのチップレベル性能・ overheadを評価するシミュレータであり推論基盤のシミュレーションに近いが、対象は汎用AIアクセラレータでありLLM推論ではないためborderlineとした。要旨冒頭: This work introduces MICSim, an open-source, pre-circuit simulator designed for early-stage evaluation of chip-level software performance and hardware overhead of mixed-signal comp",
+      "first_checked_at": "2026-12-11T12:11:53+00:00",
+      "last_checked_at": "2026-12-11T12:11:53+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2101.01321-i-bert-integer-only-bert-quantization.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MICSim: A Modular Simulator for Mixed-signal Compute-in-Memory based AI Accelerator"
+    },
+    "DOI:10.1109/access.2024.3488093": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/access.2024.3488093",
+      "identity_tokens": [
+        "DOI:10.1109/access.2024.3488093"
+      ],
+      "reason": "『HLQ: Hardware-Friendly Logarithmic Quantization Aware Training for Power-Efficient Low-Precision CNN Models』は低精度CNN向けのハードウェアフレンドリーな対数量子化認識学習で推論向け量子化に触れるが、対象はCNNでありLLM推論への直接適用は示されていないためborderlineとした。要旨冒頭: With the development of deep learning and graphics processing units (GPUs), various convolutional neural network (CNN)-based computer vision studies have been conducted.",
+      "first_checked_at": "2026-12-11T12:11:53+00:00",
+      "last_checked_at": "2026-12-11T12:11:53+00:00",
+      "linked_from": [
+        "papers/inference/08-edge-on-device-llm-systems/2022-2203.11086-overcoming-oscillations-in-quantization-aware-training.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "HLQ: Hardware-Friendly Logarithmic Quantization Aware Training for Power-Efficient Low-Precision CNN Models"
+    },
+    "arXiv:2403.16020": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2403.16020",
+      "identity_tokens": [
+        "arXiv:2403.16020"
+      ],
+      "reason": "『PaPr: Training-Free One-Step Patch Pruning with Lightweight ConvNets for Faster Inference』は軽量ConvNetの性質を利用して学習不要でパッチをプルーニングし推論を高速化するが、対象は画像分類のViT/ConvNetでありLLM推論ではないためborderlineとした。要旨冒頭: As deep neural networks evolve from convolutional neural networks (ConvNets) to advanced vision transformers (ViTs), there is an increased need to eliminate redundant data for fast",
+      "first_checked_at": "2026-12-11T12:11:53+00:00",
+      "last_checked_at": "2026-12-11T12:11:53+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2107.00910-learned-token-pruning-for-transformers.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "PaPr: Training-Free One-Step Patch Pruning with Lightweight ConvNets for Faster Inference"
+    },
+    "arXiv:2506.06982": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2506.06982",
+      "identity_tokens": [
+        "arXiv:2506.06982"
+      ],
+      "reason": "『Chain of Methodologies: Scaling Test Time Computation without Training』は方法論チェーンをプロンプトとして与えテスト時計算を伸ばす枠組みで推論時処理を含むが、機構はプロンプティングであり推論実行系への直接貢献は薄いためborderlineとした。要旨冒頭: Large Language Models (LLMs) often struggle with complex reasoning tasks due to insufficient in-depth insights in their training data, which are typically absent in publicly availa",
+      "first_checked_at": "2026-12-11T12:11:53+00:00",
+      "last_checked_at": "2026-12-11T12:11:53+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Chain of Methodologies: Scaling Test Time Computation without Training"
+    },
+    "DOI:10.1109/hpca57654.2024.00070": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/hpca57654.2024.00070",
+      "identity_tokens": [
+        "DOI:10.1109/hpca57654.2024.00070"
+      ],
+      "reason": "『TinyTS: Memory-Efficient TinyML Model Compiler Framework on Microcontrollers』はマイコン向けTinyMLコンパイラのテンソルメモリ管理でDNN推論のピークSRAMを抑える内容であり推論実行系に近いが、対象は小型DNNでありLLM推論への直接適用は示されていないためborderlineとした。要旨冒頭: Deploying deep neural network (DNN) models on Microcontroller Units (MCUs) is typically limited by the tightness of the SRAM memory budget.",
+      "first_checked_at": "2026-12-11T12:11:54+00:00",
+      "last_checked_at": "2026-12-11T12:11:54+00:00",
+      "linked_from": [
+        "papers/inference/08-edge-on-device-llm-systems/2021-2107.06419-flat-an-optimized-dataflow-for-mitigating-attention-performance-bottlene.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "TinyTS: Memory-Efficient TinyML Model Compiler Framework on Microcontrollers"
+    },
+    "DOI:10.1145/3485447.3511982": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3485447.3511982",
+      "identity_tokens": [
+        "DOI:10.1145/3485447.3511982"
+      ],
+      "reason": "『Fograph: Enabling Real-Time Deep Graph Inference with Fog Computing』はフォグコンピューティングでGNN推論をリアルタイム配信するサービング方式であり推論配信に触れるが、対象はグラフニューラルネットワークでありLLM推論ではないためborderlineとした。要旨冒頭: Graph Neural Networks (GNNs) have gained growing interest in miscellaneous applications owing to their outstanding ability in extracting latent representation on graph structures.",
+      "first_checked_at": "2026-12-11T12:11:54+00:00",
+      "last_checked_at": "2026-12-11T12:11:54+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2020-2006.02464-serving-dnns-like-clockwork-performance-predictability-from-the-bottom-u.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Fograph: Enabling Real-Time Deep Graph Inference with Fog Computing"
+    },
+    "DOI:10.1109/jssc.2025.3631087": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/jssc.2025.3631087",
+      "identity_tokens": [
+        "DOI:10.1109/jssc.2025.3631087"
+      ],
+      "reason": "HuMoniXは拡散モデルによる3Dモーション生成向けに反復間出力スパース性でFFN演算を省くSW-HW協調プロセッサであり推論ハードウェアには関係するが、対象はモーション生成という特定応用でLLM推論への直接貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:11:54+00:00",
+      "last_checked_at": "2026-12-11T12:11:54+00:00",
+      "linked_from": [
+        "papers/inference/13-sparse-attention/2021-0aaecf5ce8bb-sanger-a-co-design-framework-for-enabling-sparse-attention-using-reconfi.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A 57.3-fps 12.8 TFLOPS/W Text-to-Motion Processor With Inter-Iteration Output Sparsity and Inter-Frame Joint Similarity"
+    },
+    "DOI:10.1109/qcnc69040.2026.00124": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/qcnc69040.2026.00124",
+      "identity_tokens": [
+        "DOI:10.1109/qcnc69040.2026.00124"
+      ],
+      "reason": "TNO-QAはテンソルネットワークと量子回路で注意機構のパラメータ量を57-65%削減するが、評価は拡散モデルU-Net上の画像再構成であり、LLM推論システムへの適用は要旨上確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:11:54+00:00",
+      "last_checked_at": "2026-12-11T12:11:54+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2402.05964-a-survey-on-transformer-compression.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "TNO-QA: Tensor-Network Optimized Quantum Attention"
+    },
+    "DOI:10.1145/3802583": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3802583",
+      "identity_tokens": [
+        "DOI:10.1145/3802583"
+      ],
+      "reason": "PhotoHDCは超次元コンピューティングの学習・推論を高速化する電光フォトニックアクセラレータであり推論ハードウェアではあるが、対象パラダイムがHDCでありLLM推論への直接適用は確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:11:54+00:00",
+      "last_checked_at": "2026-12-11T12:11:54+00:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2023-2305.19533-lightening-transformer-a-dynamically-operated-optically-interconnected-p.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "PhotoHDC: An Electro-Photonic Accelerator for Hyperdimensional Computing"
+    },
+    "arXiv:2601.07359": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.07359",
+      "identity_tokens": [
+        "arXiv:2601.07359"
+      ],
+      "reason": "DualPDはMLLMの層間・層内注意の不整合を訓練なしで直すデコーディング精緻化戦略だが、目的は視覚理解の正確さであり推論効率・配信・メモリ管理への機構的貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:11:54+00:00",
+      "last_checked_at": "2026-12-11T12:11:54+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1905.09418-analyzing-multi-head-self-attention-specialized-heads-do-the-heavy-lifti.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Seeing Right but Saying Wrong: Inter- and Intra-Layer Refinement in MLLMs without Training"
+    },
+    "arXiv:2603.26595": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.26595",
+      "identity_tokens": [
+        "arXiv:2603.26595"
+      ],
+      "reason": "PQuantMLは枝刈りと固定小数点量子化を統合するハードウェア配慮型モデル圧縮ライブラリで推論配置を目的に含むが、評価対象はジェット分類等のHEP応用が中心でLLM推論への直接適用は確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:11:54+00:00",
+      "last_checked_at": "2026-12-11T12:11:54+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2306.11695-a-simple-and-effective-pruning-approach-for-large-language-models.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "PQuantML: a tool for end-to-end hardware-aware model compression"
+    },
+    "arXiv:2604.00827": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.00827",
+      "identity_tokens": [
+        "arXiv:2604.00827"
+      ],
+      "reason": "Video Patch Pruningは時間的事前知識でViT早期層からトークン削減を行う映像インスタンス分割の効率化であり、トークン削減による推論効率には関係するが対象は視覚分割タスクに限られるためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:11:54+00:00",
+      "last_checked_at": "2026-12-11T12:11:54+00:00",
+      "linked_from": [
+        "papers/inference/13-sparse-attention/2021-2103.14636-a-practical-survey-on-faster-and-lighter-transformers.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Video Patch Pruning: Efficient Video Instance Segmentation via Early Token Reduction"
+    },
+    "arXiv:2604.21290": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.21290",
+      "identity_tokens": [
+        "arXiv:2604.21290"
+      ],
+      "reason": "GraphLeapは視覚GNNのグラフ構築と畳み込みを分離してFPGAで高速化し、グラフ構築が全体の50-95%を占めるボトルネックを扱うが、対象はViGという視覚モデルでありLLM推論への直接適用は確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:11:54+00:00",
+      "last_checked_at": "2026-12-11T12:11:54+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2312.00752-mamba-selective-state-space-linear-time-inference.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "GraphLeap: Decoupling Graph Construction and Convolution for Vision GNN Acceleration on FPGA"
+    },
+    "arXiv:2605.08057": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.08057",
+      "identity_tokens": [
+        "arXiv:2605.08057"
+      ],
+      "reason": "CA-SQLは課題難度に応じて探索幅と計算予算を割り当てるText-to-SQLの推論時推論パイプラインで、推論時計算の配分には関係するが主目的はSQL生成精度でありサービング等の推論システム機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:11:54+00:00",
+      "last_checked_at": "2026-12-11T12:11:54+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "CA-SQL: Complexity-Aware Inference Time Reasoning for Text-to-SQL via Exploration and Compute Budget Allocation"
+    },
+    "arXiv:2605.22677": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.22677",
+      "identity_tokens": [
+        "arXiv:2605.22677"
+      ],
+      "reason": "Slimmable ConvNeXtは幅可変の入れ子サブネットワークで多デバイス配置に適応する推論方式だが、対象は視覚CNNでありLLM推論への直接貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:11:54+00:00",
+      "last_checked_at": "2026-12-11T12:11:54+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2310.07707-matformer-nested-transformer-for-elastic-inference.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Slimmable ConvNeXt: Width-Adaptive Inference for Efficient Multi-Device Deployment"
+    },
+    "arXiv:2602.06022": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.06022",
+      "identity_tokens": [
+        "arXiv:2602.06022"
+      ],
+      "reason": "『Correctness-Optimized Residual Activation Lens (CORAL): Transferrable and Calibration-Aware Inference-Time Steering』は残差活性化への推論時ステアリングでLLMの較正を改善する手法だが、主目的は正確性・較正であり推論効率やサービング機構の改善ではないためborderlineとした。要旨冒頭: Large language models (LLMs) exhibit persistent miscalibration, especially after instruction tuning and preference alignment.",
+      "first_checked_at": "2026-12-11T12:11:55+00:00",
+      "last_checked_at": "2026-12-11T12:11:55+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2203.14680-transformer-feed-forward-layers-build-predictions-by-promoting-concepts-.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Correctness-Optimized Residual Activation Lens (CORAL): Transferrable and Calibration-Aware Inference-Time Steering"
+    },
+    "arXiv:2603.10369": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.10369",
+      "identity_tokens": [
+        "arXiv:2603.10369"
+      ],
+      "reason": "『Beyond Interleaving: Causal Attention Reformulations for Generative Recommender Systems』は生成推薦システムのインターリーブ形式を因果注意の再定式化で効率化し系列長と二次オーバーヘッドの削減に触れるが、対象は推薦システムでありLLMサービングではないためborderlineとした。要旨冒頭: Generative Recommender Systems (GR) increasingly model user behavior as a sequence generation task by interleaving item and action tokens.",
+      "first_checked_at": "2026-12-11T12:11:55+00:00",
+      "last_checked_at": "2026-12-11T12:11:55+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Beyond Interleaving: Causal Attention Reformulations for Generative Recommender Systems"
     }
   }
 }

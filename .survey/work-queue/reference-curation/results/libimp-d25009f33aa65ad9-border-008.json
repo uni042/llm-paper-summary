@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d25009f33aa65ad9-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.18653/v1/2025.findings-acl.1352",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.18653/v1/2025.findings-acl.1352",
+    "identity_tokens": [
+      "DOI:10.18653/v1/2025.findings-acl.1352"
+    ],
+    "reason": "『Uncertainty-Aware Contrastive Decoding』は専門家モデルと基礎モデルの差分を用いる対照デコーディングの重み付けを不確実性で適応させる推論時手法だが、目的は生成の事実性であり推論効率・スループット改善ではないためborderlineとした。要旨冒頭: Large language models excel in a wide range of natural language processing tasks, but generating factually accurate and consistent outputs remains a challenge.",
+    "first_checked_at": "2026-12-11T12:11:53+00:00",
+    "last_checked_at": "2026-12-11T12:11:53+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2307.08691-flashattention-2.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Uncertainty-Aware Contrastive Decoding"
+  },
+  "processed_at": "2026-12-11T12:11:53+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d25009f33aa6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

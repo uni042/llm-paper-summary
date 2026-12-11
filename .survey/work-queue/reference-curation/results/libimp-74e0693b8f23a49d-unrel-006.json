@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-74e0693b8f23a49d-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2601.03543",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2601.03543",
+    "identity_tokens": [
+      "arXiv:2601.03543"
+    ],
+    "reason": "タイトルが多セッション対話メモリの認知駆動ベンチマークを明示しており、能力評価用ベンチマークが主体でLLM推論システムへの貢献は確認できないため。",
+    "first_checked_at": "2026-12-11T12:11:51+00:00",
+    "last_checked_at": "2026-12-11T12:11:51+00:00",
+    "linked_from": [
+      "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+    ],
+    "title": "EvolMem: A Cognitive-Driven Benchmark for Multi-Session Dialogue Memory"
+  },
+  "processed_at": "2026-12-11T12:11:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-74e0693b8f23",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

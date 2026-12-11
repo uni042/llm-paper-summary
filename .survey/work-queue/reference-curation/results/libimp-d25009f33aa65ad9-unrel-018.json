@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d25009f33aa65ad9-unrel-018",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2301.07966",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2301.07966",
+    "identity_tokens": [
+      "arXiv:2301.07966"
+    ],
+    "reason": "『Getting Away with More Network Pruning: From Sparsity to Geometry and Linear Regions』の要旨は「One surprising trait of neural networks is the extent to which their connections can be pruned with little to no effect on accuracy.」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T12:11:54+00:00",
+    "last_checked_at": "2026-12-11T12:11:54+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2020-2002.08307-compressing-bert-studying-the-effects-of-weight-pruning-on-transfer-lear.md"
+    ],
+    "title": "Getting Away with More Network Pruning: From Sparsity to Geometry and Linear Regions"
+  },
+  "processed_at": "2026-12-11T12:11:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d25009f33aa6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

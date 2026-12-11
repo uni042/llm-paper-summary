@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e2894f1b58d92043-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2603.26595",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2603.26595",
+    "identity_tokens": [
+      "arXiv:2603.26595"
+    ],
+    "reason": "PQuantMLは枝刈りと固定小数点量子化を統合するハードウェア配慮型モデル圧縮ライブラリで推論配置を目的に含むが、評価対象はジェット分類等のHEP応用が中心でLLM推論への直接適用は確認できないためborderlineとした。",
+    "first_checked_at": "2026-12-11T12:11:54+00:00",
+    "last_checked_at": "2026-12-11T12:11:54+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2306.11695-a-simple-and-effective-pruning-approach-for-large-language-models.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "PQuantML: a tool for end-to-end hardware-aware model compression"
+  },
+  "processed_at": "2026-12-11T12:11:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e2894f1b58d9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

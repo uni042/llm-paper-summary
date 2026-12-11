@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-31fde18d7b8a9438-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2601.06423",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2601.06423",
+    "identity_tokens": [
+      "arXiv:2601.06423"
+    ],
+    "reason": "『Does Inference Scaling Improve Reasoning Faithfulness? A Multi-Model Analysis of Self-Consistency Tradeoffs』の要旨は「Self-consistency has emerged as a popular technique for improving large language model accuracy on reasoning tasks.」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T12:11:50+00:00",
+    "last_checked_at": "2026-12-11T12:11:50+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+    ],
+    "title": "Does Inference Scaling Improve Reasoning Faithfulness? A Multi-Model Analysis of Self-Consistency Tradeoffs"
+  },
+  "processed_at": "2026-12-11T12:11:50+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-31fde18d7b8a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-de4eef342c215846-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2604.03476",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2604.03476",
+    "identity_tokens": [
+      "arXiv:2604.03476"
+    ],
+    "reason": "タイトル『Fine-tuning DeepSeek-OCR-2 for Molecular Structure Recognition』自体が特定分野の応用課題を明示しており、LLM推論システムの実行・配信・メモリ管理への技術的貢献はタイトル上確認できないため、タイトル段階でunrelatedとした。",
+    "first_checked_at": "2026-12-11T12:11:54+00:00",
+    "last_checked_at": "2026-12-11T12:11:54+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2025-2510.18234-deepseek-ocr-contexts-optical-compression.md"
+    ],
+    "title": "Fine-tuning DeepSeek-OCR-2 for Molecular Structure Recognition"
+  },
+  "processed_at": "2026-12-11T12:11:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-de4eef342c21",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

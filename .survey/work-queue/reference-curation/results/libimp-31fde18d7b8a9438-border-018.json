@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-31fde18d7b8a9438-border-018",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2602.03297",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2602.03297",
+    "identity_tokens": [
+      "arXiv:2602.03297"
+    ],
+    "reason": "『Lipschitz Multiscale Deep Equilibrium Models: A Theoretically Guaranteed and Accelerated Approach』は深層平衡モデルの学習・推論時間の課題に対する加速手法で推論計算に触れるが、対象は汎用ニューラルアーキテクチャでありLLM推論システムではないためborderlineとした。要旨冒頭: Deep equilibrium models (DEQs) achieve infinitely deep network representations without stacking layers by exploring fixed points of layer transformations in neural networks.",
+    "first_checked_at": "2026-12-11T12:11:50+00:00",
+    "last_checked_at": "2026-12-11T12:11:50+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2312.00752-mamba-selective-state-space-linear-time-inference.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Lipschitz Multiscale Deep Equilibrium Models: A Theoretically Guaranteed and Accelerated Approach"
+  },
+  "processed_at": "2026-12-11T12:11:50+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-31fde18d7b8a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

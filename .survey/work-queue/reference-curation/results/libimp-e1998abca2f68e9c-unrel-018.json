@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e1998abca2f68e9c-unrel-018",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2502.15975",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2502.15975",
+    "identity_tokens": [
+      "arXiv:2502.15975"
+    ],
+    "reason": "『Sparsity May Be All You Need: Sparse Random Parameter Adaptation』の要旨は「Full fine-tuning of large language models for alignment and task adaptation has become prohibitively expensive as models have grown in size.」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T12:11:54+00:00",
+    "last_checked_at": "2026-12-11T12:11:54+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2410.09344-dare-the-extreme-revisiting-delta-parameter-pruning-for-fine-tuned-model.md"
+    ],
+    "title": "Sparsity May Be All You Need: Sparse Random Parameter Adaptation"
+  },
+  "processed_at": "2026-12-11T12:11:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e1998abca2f6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

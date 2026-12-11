@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ef35df6372926324-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2603.10369",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2603.10369",
+    "identity_tokens": [
+      "arXiv:2603.10369"
+    ],
+    "reason": "『Beyond Interleaving: Causal Attention Reformulations for Generative Recommender Systems』は生成推薦システムのインターリーブ形式を因果注意の再定式化で効率化し系列長と二次オーバーヘッドの削減に触れるが、対象は推薦システムでありLLMサービングではないためborderlineとした。要旨冒頭: Generative Recommender Systems (GR) increasingly model user behavior as a sequence generation task by interleaving item and action tokens.",
+    "first_checked_at": "2026-12-11T12:11:55+00:00",
+    "last_checked_at": "2026-12-11T12:11:55+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Beyond Interleaving: Causal Attention Reformulations for Generative Recommender Systems"
+  },
+  "processed_at": "2026-12-11T12:11:55+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ef35df637292",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

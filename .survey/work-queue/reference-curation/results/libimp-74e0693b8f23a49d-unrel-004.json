@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-74e0693b8f23a49d-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1088/1361-6501/ae3b5e",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1088/1361-6501/ae3b5e",
+    "identity_tokens": [
+      "DOI:10.1088/1361-6501/ae3b5e"
+    ],
+    "reason": "タイトルが意味認識とクロスアテンション強化によるマルチモーダル軸受故障診断を明示しており、産業診断応用でLLM推論システムへの貢献は確認できないため。",
+    "first_checked_at": "2026-12-11T12:11:51+00:00",
+    "last_checked_at": "2026-12-11T12:11:51+00:00",
+    "linked_from": [
+      "papers/inference/08-edge-on-device-llm-systems/2024-2407.18921-mobile-edge-intelligence-for-large-language-models-a-contemporary-survey.md"
+    ],
+    "title": "Multimodal bearing fault diagnosis based on semantic-aware and enhanced cross-attention"
+  },
+  "processed_at": "2026-12-11T12:11:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-74e0693b8f23",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

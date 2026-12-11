@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e2894f1b58d92043-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/jssc.2025.3631087",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/jssc.2025.3631087",
+    "identity_tokens": [
+      "DOI:10.1109/jssc.2025.3631087"
+    ],
+    "reason": "HuMoniXは拡散モデルによる3Dモーション生成向けに反復間出力スパース性でFFN演算を省くSW-HW協調プロセッサであり推論ハードウェアには関係するが、対象はモーション生成という特定応用でLLM推論への直接貢献は限定的なためborderlineとした。",
+    "first_checked_at": "2026-12-11T12:11:54+00:00",
+    "last_checked_at": "2026-12-11T12:11:54+00:00",
+    "linked_from": [
+      "papers/inference/13-sparse-attention/2021-0aaecf5ce8bb-sanger-a-co-design-framework-for-enabling-sparse-attention-using-reconfi.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "A 57.3-fps 12.8 TFLOPS/W Text-to-Motion Processor With Inter-Iteration Output Sparsity and Inter-Frame Joint Similarity"
+  },
+  "processed_at": "2026-12-11T12:11:54+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e2894f1b58d9",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

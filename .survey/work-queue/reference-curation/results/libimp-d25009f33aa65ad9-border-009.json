@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d25009f33aa65ad9-border-009",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2206.02987",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2206.02987",
+    "identity_tokens": [
+      "arXiv:2206.02987"
+    ],
+    "reason": "『A Formalism of DNN Accelerator Flexibility』はDNNアクセラレータの柔軟性を形式化する枠組みで推論ハードウェア設計に触れるが、LLM推論システム自体の機構や評価ではないためborderlineとした。要旨冒頭: The high efficiency of domain-specific hardware accelerators for machine learning (ML) has come from specialization, with the trade-off of less configurability/ flexibility.",
+    "first_checked_at": "2026-12-11T12:11:53+00:00",
+    "last_checked_at": "2026-12-11T12:11:53+00:00",
+    "linked_from": [
+      "papers/inference/12-moe-parallelism-communication/2021-2101.03961-switch-transformers-scaling-to-trillion-parameter-models-with-simple-and.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "A Formalism of DNN Accelerator Flexibility"
+  },
+  "processed_at": "2026-12-11T12:11:53+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d25009f33aa6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

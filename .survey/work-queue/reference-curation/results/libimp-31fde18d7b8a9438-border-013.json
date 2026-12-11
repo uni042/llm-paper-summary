@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-31fde18d7b8a9438-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/i5cps67958.2026.11452348",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/i5cps67958.2026.11452348",
+    "identity_tokens": [
+      "DOI:10.1109/i5cps67958.2026.11452348"
+    ],
+    "reason": "『Quantum Entanglement-Enhanced Attention Mechanism for Legal Document Reasoning in the Indian Justice System』は自己注意の二次計算量を線形に抑えると主張する量子古典ハイブリッド注意機構だが、対象は法律文書推論の応用であり、量子ハードウェア前提でLLMサービングへの適用は確認できないためborderlineとした。要旨冒頭: Indian Supreme Court judgments frequently run to 15,000-50,000 tokens—well beyond the context windows of conventional transformers—and any attempt to truncate them risks discarding",
+    "first_checked_at": "2026-12-11T12:11:50+00:00",
+    "last_checked_at": "2026-12-11T12:11:50+00:00",
+    "linked_from": [
+      "papers/inference/13-sparse-attention/2020-2007.14062-big-bird-transformers-for-longer-sequences.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Quantum Entanglement-Enhanced Attention Mechanism for Legal Document Reasoning in the Indian Justice System"
+  },
+  "processed_at": "2026-12-11T12:11:50+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-31fde18d7b8a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

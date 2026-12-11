@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-74e0693b8f23a49d-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2605.12431",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2605.12431",
+    "identity_tokens": [
+      "arXiv:2605.12431"
+    ],
+    "reason": "タイトルが学習不要の拡散潜在最適化による歩容の匿名化を明示しており、生体情報保護応用でLLM推論システムへの貢献は確認できないため。",
+    "first_checked_at": "2026-12-11T12:11:51+00:00",
+    "last_checked_at": "2026-12-11T12:11:51+00:00",
+    "linked_from": [
+      "papers/inference/07-kv-cache-optimization-compression/2025-2508.08438-selective-kv-cache-sharing-to-mitigate-timing-side-channels-in-llm-infer.md"
+    ],
+    "title": "GaitProtector: Impersonation-Driven Gait De-Identification via Training-Free Diffusion Latent Optimization"
+  },
+  "processed_at": "2026-12-11T12:11:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-74e0693b8f23",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

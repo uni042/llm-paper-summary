@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-74e0693b8f23a49d-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2604.03040",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2604.03040",
+    "identity_tokens": [
+      "arXiv:2604.03040"
+    ],
+    "reason": "タイトルが効率的で学習不要な動画異常検出のための質問中心エージェントフレームワークを明示しており、動画監視応用が主体でLLM推論システムへの貢献は確認できないため。",
+    "first_checked_at": "2026-12-11T12:11:51+00:00",
+    "last_checked_at": "2026-12-11T12:11:51+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+    ],
+    "title": "QVAD: A Question-Centric Agentic Framework for Efficient and Training-Free Video Anomaly Detection"
+  },
+  "processed_at": "2026-12-11T12:11:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-74e0693b8f23",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
