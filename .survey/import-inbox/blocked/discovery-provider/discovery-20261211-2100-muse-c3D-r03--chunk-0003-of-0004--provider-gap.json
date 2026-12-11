@@ -1,0 +1,53 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261211-2100-c3D-r03::provider-gap",
+  "reference_main_sha": "f61063135cddcc8cefe23370a1ba52a958097409",
+  "record_count": 2,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2410.11786",
+      "identity_tokens": [
+        "arXiv:2410.11786"
+      ],
+      "title": "Selection-p: Self-Supervised Task-Agnostic Prompt Compression for Faithfulness and Transferability",
+      "reason": "in-context学習プロンプトの不要トークンを自己教師ありに離散化して最大10倍の圧縮率を0.8%の性能低下で達成し、モデル間転移も示すSelection-pというプロンプト圧縮であり、LLM推論の入力トークンと計算・金銭コストを直接削減する機構が確認できる。",
+      "source_url": "https://arxiv.org/abs/2410.11786",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2304.08467-learning-to-compress-prompts-with-gist-tokens.md"
+      ],
+      "worklist_rank": 399
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/DAC56929.2023.10247908",
+      "identity_tokens": [
+        "DOI:10.1109/DAC56929.2023.10247908"
+      ],
+      "title": "Accelerating Sparse Attention with a Reconfigurable Non-volatile Processing-In-Memory Architecture",
+      "reason": "動的で非構造化な疎注意を、不揮発性プロセッシング・インメモリの再構成可能バンクと2つのベクトルプリミティブで高速化し、従来NVPIM加速器比で最大12.36倍の性能と3.4倍のエネルギー効率を示す疎注意加速アーキテクチャであり、注意カーネルの直接の推論ハードウェア貢献が確認できる。",
+      "source_url": "https://doi.org/10.1109/DAC56929.2023.10247908",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/13-sparse-attention/2021-0aaecf5ce8bb-sanger-a-co-design-framework-for-enabling-sparse-attention-using-reconfi.md"
+      ],
+      "worklist_rank": 410
+    }
+  ],
+  "parent_run_key": "muse-20261211-2100-c3D-r03",
+  "chunk_index": 3,
+  "chunk_count": 4,
+  "source_record_count": 80,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261211-2100-muse-c3D-r03--chunk-0003-of-0004.json",
+  "provider_gap_ids": [
+    "DOI:10.1109/dac56929.2023.10247908",
+    "arXiv:2410.11786"
+  ]
+}

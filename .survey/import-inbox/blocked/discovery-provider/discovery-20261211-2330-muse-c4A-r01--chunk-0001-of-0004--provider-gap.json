@@ -2,10 +2,10 @@
   "schema_version": 2,
   "artifact_type": "discovery_run",
   "worker_id": "muse",
-  "run_key": "muse-20261211-2330-c4A-r01::chunk-0001-of-0004",
+  "run_key": "muse-20261211-2330-c4A-r01::provider-gap",
   "origin": "discovery_worklist",
   "reference_main_sha": "e1ee0e2c7cb930180cad063d5703b921f73a57a8",
-  "record_count": 20,
+  "record_count": 10,
   "records": [
     {
       "classification": "accept",
@@ -41,23 +41,6 @@
         "papers/inference/99-other-inference-systems/2019-0bc18ef37a7d-mask-predict-parallel-decoding-of-conditional-masked-language-models.md"
       ],
       "worklist_rank": 36
-    },
-    {
-      "classification": "borderline",
-      "canonical_id": "DOI:10.1109/ICCC68994.2026.11511584",
-      "identity_tokens": [
-        "DOI:10.1109/ICCC68994.2026.11511584"
-      ],
-      "title": "Metapac: Adaptive Mixed Compression of Transformer Models With Meta-Learned Importance",
-      "reason": "Metapacは重要度予測に基づく量子化とプルーニングの混合圧縮だが、実証がDistilBERTのSST-2感情分類のみの概念実証段階であり、LLM推論への貢献は限定的なため。",
-      "source_url": "https://doi.org/10.1109/ICCC68994.2026.11511584",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-11T23:30:00+09:00",
-      "last_checked_at": "2026-12-11T23:30:00+09:00",
-      "linked_from": [
-        "papers/inference/99-other-inference-systems/2019-1905.09418-analyzing-multi-head-self-attention-specialized-heads-do-the-heavy-lifti.md"
-      ],
-      "worklist_rank": 41
     },
     {
       "classification": "accept",
@@ -179,40 +162,6 @@
       "worklist_rank": 107
     },
     {
-      "classification": "borderline",
-      "canonical_id": "DOI:10.1109/ICASSP49660.2025.10888265",
-      "identity_tokens": [
-        "DOI:10.1109/ICASSP49660.2025.10888265"
-      ],
-      "title": "Semi-Supervised Knowledge Distillation Framework towards Lightweight Large Language Model for Spoken Language Translation",
-      "reason": "音声翻訳向けに自己・半教師あり蒸留でLLMを50%軽量化するが、主目的は音声翻訳タスクへの適用であり、推論システムとしての汎用貢献は蒸留による小型化に留まるため。",
-      "source_url": "https://doi.org/10.1109/ICASSP49660.2025.10888265",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-11T23:30:00+09:00",
-      "last_checked_at": "2026-12-11T23:30:00+09:00",
-      "linked_from": [
-        "papers/inference/07-kv-cache-optimization-compression/2024-2406.07056-effectively-compress-kv-heads-for-llm.md"
-      ],
-      "worklist_rank": 121
-    },
-    {
-      "classification": "borderline",
-      "canonical_id": "DOI:10.1109/VTC2024-Spring62846.2024.10683262",
-      "identity_tokens": [
-        "DOI:10.1109/VTC2024-Spring62846.2024.10683262"
-      ],
-      "title": "Orchestration of Emulator Assisted 6G Mobile Edge Tuning for AI Foundation Models: A Multi-Agent Deep Reinforcement Learning Approach",
-      "reason": "6Gモバイルエッジで基盤モデルをエミュレータとアダプタに分割し資源配分する枠組みだが、主眼はネットワーク側の微調整運用でありLLM推論基盤への貢献は間接的なため。",
-      "source_url": "https://doi.org/10.1109/VTC2024-Spring62846.2024.10683262",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-11T23:30:00+09:00",
-      "last_checked_at": "2026-12-11T23:30:00+09:00",
-      "linked_from": [
-        "papers/inference/19-inference-evaluation-benchmarking/2022-2202.07105-a-survey-on-model-compression-and-acceleration-for-pretrained-language-m.md"
-      ],
-      "worklist_rank": 124
-    },
-    {
       "classification": "accept",
       "canonical_id": "DOI:10.1109/ICFPT67023.2025.00048",
       "identity_tokens": [
@@ -228,129 +177,23 @@
         "papers/inference/09-kernel-runtime-compilation/2024-2411.03697-tataa-programmable-mixed-precision-transformer-acceleration-with-a-trans.md"
       ],
       "worklist_rank": 129
-    },
-    {
-      "classification": "borderline",
-      "canonical_id": "DOI:10.1109/IISWC59245.2023.00033",
-      "identity_tokens": [
-        "DOI:10.1109/IISWC59245.2023.00033"
-      ],
-      "title": "CompressionGPT: Evaluating Fault Tolerance of a Compressed Large Language Model",
-      "reason": "CompressionGPTは量子化・プルーニング済みLLMを不揮発メモリに載せる際のビットエラー耐性を評価する研究であり、圧縮推論の前提条件の検証であって高速化手法自体ではないため。",
-      "source_url": "https://doi.org/10.1109/IISWC59245.2023.00033",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-11T23:30:00+09:00",
-      "last_checked_at": "2026-12-11T23:30:00+09:00",
-      "linked_from": [
-        "papers/inference/99-other-inference-systems/2023-2301.00774-sparsegpt-massive-language-models-can-be-accurately-pruned-in-one-shot.md"
-      ],
-      "worklist_rank": 130
-    },
-    {
-      "classification": "unrelated",
-      "canonical_id": "DOI:10.1145/3757325",
-      "identity_tokens": [
-        "DOI:10.1145/3757325"
-      ],
-      "title": "MM-MoE: A Disease-oriented Multi-Task and Multi-View Framework for Generalized Cardiac Segmentation",
-      "reason": "MM-MoEは心臓画像セグメンテーションのドメイン汎化のためのマルチタスク・マルチビュー枠組みであり、MoEは医療画像解析の手段でLLM推論システムへの貢献は確認できないため。",
-      "source_url": "https://doi.org/10.1145/3757325",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-11T23:30:00+09:00",
-      "last_checked_at": "2026-12-11T23:30:00+09:00",
-      "linked_from": [
-        "papers/inference/99-other-inference-systems/2024-2407.06204-a-survey-on-mixture-of-experts-in-large-language-models.md"
-      ],
-      "worklist_rank": 133
-    },
-    {
-      "classification": "borderline",
-      "canonical_id": "DOI:10.1109/ACCESS.2026.3722613",
-      "identity_tokens": [
-        "DOI:10.1109/ACCESS.2026.3722613"
-      ],
-      "title": "New Possibilities: Integrating an SBC With an eGPU for Small- to Medium-Scale LLMs",
-      "reason": "SBCとeGPUの統合で中小規模LLMを低消費電力に配備する構成の実測研究であり、ハードウェア構成の検証として有用だが新たな推論機構の提案は薄いため。",
-      "source_url": "https://doi.org/10.1109/ACCESS.2026.3722613",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-11T23:30:00+09:00",
-      "last_checked_at": "2026-12-11T23:30:00+09:00",
-      "linked_from": [
-        "papers/training/01-training-offload-memory-systems/2019-1910.02054-zero.md"
-      ],
-      "worklist_rank": 140
-    },
-    {
-      "classification": "unrelated",
-      "canonical_id": "DOI:10.1109/DLCV65218.2025.11088834",
-      "identity_tokens": [
-        "DOI:10.1109/DLCV65218.2025.11088834"
-      ],
-      "title": "A Multimodal Adaptive Guided System Based on Large Language Models",
-      "reason": "マルチモーダル適応誘導システムは観光案内フレームワークであり、YOLOやChatGLMを組み合わせた応用システムであってLLM推論システムへの技術的貢献は確認できないため。",
-      "source_url": "https://doi.org/10.1109/DLCV65218.2025.11088834",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-11T23:30:00+09:00",
-      "last_checked_at": "2026-12-11T23:30:00+09:00",
-      "linked_from": [
-        "papers/training/01-training-offload-memory-systems/2019-1910.02054-zero.md"
-      ],
-      "worklist_rank": 143
-    },
-    {
-      "classification": "unrelated",
-      "canonical_id": "DOI:10.1109/FLLM67465.2025.11390896",
-      "identity_tokens": [
-        "DOI:10.1109/FLLM67465.2025.11390896"
-      ],
-      "title": "Do LLMs Benefit from Self-Ensembles? A Study of Self-Mixture-of-Agents",
-      "reason": "Self-MoAは単一LLMの複数出力を集約する自己アンサンブルの有効性を問う研究であり、出力品質の手法であって推論システムへの技術的貢献は確認できないため。",
-      "source_url": "https://doi.org/10.1109/FLLM67465.2025.11390896",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-11T23:30:00+09:00",
-      "last_checked_at": "2026-12-11T23:30:00+09:00",
-      "linked_from": [
-        "papers/training/01-training-offload-memory-systems/2019-1910.02054-zero.md"
-      ],
-      "worklist_rank": 144
-    },
-    {
-      "classification": "borderline",
-      "canonical_id": "DOI:10.1109/NETCRYPT65877.2025.11102417",
-      "identity_tokens": [
-        "DOI:10.1109/NETCRYPT65877.2025.11102417"
-      ],
-      "title": "Mitigating Hallucinations in Small Language Models: A Performance Analysis of DoLa Optimization for Mobile Devices",
-      "reason": "モバイル向け小規模言語モデルでDoLaの幻覚軽減効果を体系的に性能分析する研究であり、デコード手法の評価ではあるが新たな推論機構の提案ではないため。",
-      "source_url": "https://doi.org/10.1109/NETCRYPT65877.2025.11102417",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-11T23:30:00+09:00",
-      "last_checked_at": "2026-12-11T23:30:00+09:00",
-      "linked_from": [
-        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
-      ],
-      "worklist_rank": 157
-    },
-    {
-      "classification": "borderline",
-      "canonical_id": "DOI:10.32604/cmc.2026.077259",
-      "identity_tokens": [
-        "DOI:10.32604/cmc.2026.077259"
-      ],
-      "title": "In-Mig: Geographically Dispersed Agentic LLMs for Privacy-Preserving Artificial Intelligence",
-      "reason": "In-Migは量子化Mistral-7Bを組織間で移動するエージェントに載せ現地推論するプライバシーアーキテクチャだが、主眼はプライバシーとエージェント移行であり推論基盤への貢献は間接的なため。",
-      "source_url": "https://doi.org/10.32604/cmc.2026.077259",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-11T23:30:00+09:00",
-      "last_checked_at": "2026-12-11T23:30:00+09:00",
-      "linked_from": [
-        "papers/inference/04-conditional-computation/2024-d-llm-a-token-adaptive-computing-resource-allocation-strategy-for-large-language.md"
-      ],
-      "worklist_rank": 169
     }
   ],
   "parent_run_key": "muse-20261211-2330-c4A-r01",
   "chunk_index": 1,
   "chunk_count": 4,
-  "source_record_count": 80
+  "source_record_count": 80,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261211-2330-muse-c4A-r01--chunk-0001-of-0004.json",
+  "provider_gap_ids": [
+    "DOI:10.1109/a-sscc67472.2025.11349429",
+    "DOI:10.1109/cec69861.2026.11727298",
+    "DOI:10.1109/iccd65941.2025.00084",
+    "DOI:10.1109/icfpt67023.2025.00048",
+    "DOI:10.1109/iscc70364.2026.11740050",
+    "DOI:10.1109/isscc42615.2023.10067360",
+    "DOI:10.1109/tpds.2026.3734339",
+    "DOI:10.1145/3649476.3658732",
+    "DOI:10.1145/3770743.3804029",
+    "DOI:10.1609/aaai.v40i32.39922"
+  ]
 }

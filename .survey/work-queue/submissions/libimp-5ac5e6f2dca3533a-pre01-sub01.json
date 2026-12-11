@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "zFLoRA: Zero-Latency Fused Low-Rank Adapters",
+      "source_url": "https://arxiv.org/abs/2510.25784",
+      "year": 2025,
+      "published": "2025-10-28",
+      "venue": "Conference on Empirical Methods in Natural Language Processing",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language models (LLMs) are increasingly deployed with task-specific adapters catering to multiple downstream applications. In such a scenario, the additional compute associated with these apparently insignificant number of adapter parameters (typically less than 1% of the base model) turns out to be disproportionately significant during inference time (upto 2.5x times that of the base model). In this paper, we propose a new zero-latency fused low-rank adapter (zFLoRA) that introduces zero or negligible latency overhead on top of the base model. Experimental results on LLMs of size 1B, 3B and 7B show that zFLoRA compares favorably against the popular supervised fine-tuning benchmarks including low-rank adapters (LoRA) as well as full fine-tuning (FFT). Experiments are conducted on 18 different tasks across three different categories namely commonsense reasoning, math reasoning and summary-dialogue. Latency measurements made on NPU (Samsung Galaxy S25+) as well as GPU (NVIDIA H100) platforms show that the proposed zFLoRA adapters introduce zero to negligible latency overhead.",
+      "identifiers": [
+        "SemanticScholar:93e3816c49207465ac3a73adc589727246873c40"
+      ],
+      "semantic_scholar_id": "93e3816c49207465ac3a73adc589727246873c40",
+      "canonical_id": "arXiv:2510.25784",
+      "arxiv_id": "2510.25784",
+      "doi": "10.18653/v1/2025.emnlp-main.1086",
+      "authors": [
+        "Dhananjaya Gowda",
+        "Seoha Song",
+        "Harshith Goka",
+        "Junhyung Lee"
+      ],
+      "priority": 12,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 10,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 12,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 409,
+        "matched_prestigious_venue": "Empirical Methods in Natural Language Processing"
+      },
+      "reason": "zFLoRAは推論時に最大2.5倍のオーバーヘッドとなるLoRAアダプタ計算を融合し遅延をほぼゼロにする手法で、複数アダプタ配備のLLM推論への直接貢献が確認できるため。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "MPE: A Power-Efficient Edge-Device Mamba Processor with Multi-Dimensional Calculation-Compression Scheme",
+      "source_url": "https://doi.org/10.1109/ISCAS66217.2026.11562702",
+      "year": 2026,
+      "published": "2026-05-24",
+      "venue": "International Symposium on Circuits and Systems",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The Mamba architecture has recently emerged as a prominent neural network design, enabling the development of highly competitive large language models (LLMs) with enhanced training efficiency. However, the growing computational and energy demands of Mamba-based models during inference present significant challenges. To address this, this paper proposes an energy-efficient inference processor for Mamba models, which we term the Mamba Processing Element (MPE) containing three architectural features. Firstly, MPE uses the recurrent framework and multi-head attention mechanism to find Low-correlation Assignment Pruning Optimization (LAPO) schemes in spatial models, and further reduces the computation through in-situ computation; Secondly, MPE uses the mechanism of Spatial Multi-head Attention Similarity (SMAS) to further reduce the redundancy and repeated computation in Mamba operations by searching for alternative computations and approximation mechanisms; Thirdly, MPE designs a Dynamic Parallel Compression Quantization (DPCQ) mechanism across spatial dimensions to further improve the computation speed and hardware utilization under high-dimensional weakly correlated tokens. Using 28nm CMOS synthesis tools, the proposed processor has an area of 9.14 mm2 and a peak energy efficiency of 93.51TOPS/W, which is estimated to be 16.3 times that of the H100 graphics processing unit (GPU).",
+      "identifiers": [
+        "SemanticScholar:78a92050dbff0065b53c00468fc93d2edd0f49d0"
+      ],
+      "semantic_scholar_id": "78a92050dbff0065b53c00468fc93d2edd0f49d0",
+      "doi": "10.1109/ISCAS66217.2026.11562702",
+      "canonical_id": "DOI:10.1109/ISCAS66217.2026.11562702",
+      "authors": [
+        "Zhou Wang",
+        "Haochen Du",
+        "Zhou Shu",
+        "Jiu-Ren Zhou",
+        "Xi-Guang Wu",
+        "Qian-Kun Li",
+        "Yan-Qing Xu",
+        "Hanqi Feng",
+        "Xiao-Nan Tang",
+        "Shu-Shan Qiao",
+        "Yong-Ke Wang",
+        "A. Bharath",
+        "Emm Mic Drakakis"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 201,
+        "matched_prestigious_venue": null
+      },
+      "reason": "MPEはMambaモデルの推論向けに相関の低い割当てプルーニングと多次元計算圧縮を備えた低消費電力エッジプロセッサであり、LLM系モデルのオンデバイス推論への具体的貢献が確認できるため。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "FlexNM: A Fully Flexible SpMM Accelerator for N:M Structured Sparsity",
+      "source_url": "https://doi.org/10.1109/LCA.2026.3735038",
+      "year": 2026,
+      "published": "2026-07-01",
+      "venue": "IEEE computer architecture letters",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "N:M structured pruning is widely adopted in modern transformer-based deep learning workloads to reduce model size and enable efficient Sparse-Dense Matrix Multiplication (SpMM). However, existing accelerators either support limited N:M configurations or require hardware regeneration for different sparsity patterns. This limitation prevents efficient acceleration under optimal sparsity patterns, forcing suboptimal N:M configurations or hardware redesign, and resulting in degraded model accuracy. To address this issue, we propose FlexNM, a fully flexible N:M structured SpMM accelerator. FlexNM employs a unified hardware architecture that supports a diverse range of N:M values, enabling direct acceleration of workloads at their optimal N:M sparsity configurations. To achieve this flexibility, FlexNM employs a novel asymmetric adder-tree (AAT) mapping scheme that efficiently supports diverse values of N. It also incorporates a bitmap-based compression scheme to reduce memory overhead and enhance N:M flexibility. FPGA experimental results show that FlexNM achieves up to a 15.94× speedup over the dense systolic-array baseline while requiring 1.47× LUT and 1.54× FF usage relative to the same baseline.",
+      "identifiers": [
+        "SemanticScholar:69b950f4ccd62219090f92f3df32fcfe2e40807d"
+      ],
+      "semantic_scholar_id": "69b950f4ccd62219090f92f3df32fcfe2e40807d",
+      "doi": "10.1109/LCA.2026.3735038",
+      "canonical_id": "DOI:10.1109/LCA.2026.3735038",
+      "authors": [
+        "Jaehun Han",
+        "W. Choi"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 163,
+        "matched_prestigious_venue": null
+      },
+      "reason": "FlexNMはN:M構造疎性に完全柔軟対応するSpMMアクセラレータで、Transformerワークロードの最適な疎性パターンをハード再設計なしに加速でき、具体的貢献が確認できるため。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Foundry-SRAM-Compatible Compute-Near-Memory Macro for Microscaled Block-FP in 12-nm CMOS",
+      "source_url": "https://doi.org/10.1145/3770743.3804195",
+      "year": 2026,
+      "published": "2026-07-26",
+      "venue": "Design Automation Conference",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Trillion-parameter Transformers across vision, language, and action increasingly rely on reduced-precision floating-point (e.g., FP8) for dynamic range and efficiency. While their compute-intensive operations might make in-memory solutions attractive, the incompatibility of FP operations with analog computing renders many optimizations untenable for emerging compute-in/near-memory (CIM/CNM) platforms. To address this incompatibility, we present MANTIS, a foundry-SRAM-compatible, mixed-signal, CNM/CIM macro that performs vector integer multiply-accumulate operations in the analog charge domain, while applying per-vector FP8 scaling factors digitally via microscaling (MXFP). The proposed design, in a commercially available 12 nm node, reuses the digital-to-analog converter (DAC) in a successive approximation register (SAR) analog-to-digital converter (ADC) as both a bit-plane charge-domain accumulator and as part of the ADC. The design is implemented as a 4kb macro, operating at 0.8V. Our 8b ADC delivers 7.62 effective number of bits (ENOB), resulting in a precision-scalable efficiency of 22.5 TOPS/W (for MXINT3×MXINT3) to 6.43 TOPS/W (MXINT8×MXINT3). In end-to-end evaluations on MMLU (5-shot) and HellaSwag (0-shot), our design only incurs a 0.15 percentage point accuracy degradation across multiple open-weight LLMs (vs. the MXINT8 activation × MXINT3 weight, quantized baseline). For reduced-precision activations (MXINT6 / MXINT3 + FP8 scalar), our results track within ±0.3% of the quantized models, with minimal impact from analog computation. The benchmark codes are available at https://github.com/Intelligent-Microsystems-Lab/Microscaled-CNM-MANTIS.",
+      "identifiers": [
+        "SemanticScholar:af51b2bef95351f1b965b352a5a9e3d5d5035512"
+      ],
+      "semantic_scholar_id": "af51b2bef95351f1b965b352a5a9e3d5d5035512",
+      "doi": "10.1145/3770743.3804195",
+      "canonical_id": "DOI:10.1145/3770743.3804195",
+      "authors": [
+        "Samir Rahman",
+        "Arun M. George",
+        "Shehab Bahaa Naga",
+        "Thomas Summe",
+        "Yi-Pin Guo",
+        "Siddharth Joshi"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 138,
+        "matched_prestigious_venue": null
+      },
+      "reason": "MANTISはFP8スケーリングをデジタル側で適用しつつ整数積和をアナログ電荷領域で行うSRAM互換計算ニアメモリマクロで、大規模Transformerの低精度推論への具体的貢献が確認できるため。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Efficient VLM Inference System With LoRA Adapters at the Edge",
+      "source_url": "https://doi.org/10.1109/TMC.2026.3723365",
+      "year": 2026,
+      "published": "2026-11-01",
+      "venue": "IEEE Transactions on Mobile Computing",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Vision Language Models (VLMs) extend large language models with visual perception, enabling complex vision tasks at the edge. Low-rank adaptation (LoRA) adapters offer a lightweight method to inject domain-specific knowledge into a shared base VLM, making them attractive for edge serving where concurrent mobile clients require diverse specialized capabilities. However, existing LoRA serving systems, designed primarily for text workloads, fail to meet the efficiency and accuracy demands of vision applications: heterogeneous adapter batching incurs excessive padding waste, mode-switch mechanisms clash with modern serving techniques causing request starvation, and no principled method exists for generating accuracy-guaranteed adapters. We present VaLoRA, an end-to-end LoRA VLM serving system that addresses these challenges with three techniques. First, an accuracy-aware adapter generator formulates adapter creation as constrained bin packing and pairs it with a hierarchical runtime router for automatic request dispatch. Second, an Adaptive-Tiling Matrix Multiplication (ATMM) operator eliminates padding waste by selecting optimal tiling configurations for concurrent heterogeneous adapters. Third, a flexible orchestrator enables swift mode switching and mixture inference to satisfy diverse latency and throughput requirements without request starvation. Evaluation on five vision tasks across three VLMs shows that VaLoRA improves accuracy by 24–62% over original VLMs and reduces latency by 20–89% compared to S-LoRA, Punica, and dLoRA.",
+      "identifiers": [
+        "SemanticScholar:eb602c34d167fa53d9df2344b92cb107a5255605"
+      ],
+      "semantic_scholar_id": "eb602c34d167fa53d9df2344b92cb107a5255605",
+      "doi": "10.1109/TMC.2026.3723365",
+      "canonical_id": "DOI:10.1109/TMC.2026.3723365",
+      "authors": [
+        "Wei-Jun Wang",
+        "Liang Mi",
+        "Jing-Han Chen",
+        "Tian-Ze Yu",
+        "Ting Cao",
+        "Yuan-Chun Li",
+        "Meng Li",
+        "Hai-Peng Dai",
+        "Gui-Hai Chen",
+        "Yun-Xin Liu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 40,
+        "matched_prestigious_venue": null
+      },
+      "reason": "エッジ向けVLM推論システムがLoRAアダプタの異種バッチングのパディング浪費とモード切替の競合を解消し、多様な専門能力を同時提供するサービングへの直接貢献が確認できるため。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-5ac5e6f2dca3",
+    "round": "libimp-5ac5e6f2dca3533a-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 5,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-5ac5e6f2dca3533a-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-5ac5e6f2dca3533a-pre01.json",
+    "receipt": "sha256:0d134a402a079eac97c764b8ac455aa65a63967853cf59f9c6a899a4f6b78b8a"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-5ac5e6f2dca3",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
