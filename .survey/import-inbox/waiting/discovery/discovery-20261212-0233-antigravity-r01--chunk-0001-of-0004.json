@@ -1,0 +1,334 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "antigravity-local",
+  "run_key": "antigravity-20261212-0233-r01::chunk-0001-of-0004",
+  "reference_main_sha": "e13e29e030fbc1bf4d367eefa1281f5f219c5674",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.17084",
+      "identity_tokens": [
+        "id:arXiv:2612.17084",
+        "url:https://arxiv.org/abs/2612.17084"
+      ],
+      "title": "Fixed Memory, Long Context: Semantic Gravity Fields for Unmodified Language Models",
+      "reason": "SGF introduces a training-free fixed-19MB KV cache replacement with disk-backed orbital recall scaling unmodified LLMs to 4M tokens.",
+      "source_url": "https://arxiv.org/abs/2612.17084",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.17080",
+      "identity_tokens": [
+        "id:arXiv:2612.17080",
+        "url:https://arxiv.org/abs/2612.17080"
+      ],
+      "title": "LoopExit: Prefill Early Exit with Cache Sharing for Looped Transformers",
+      "reason": "LoopExit exits looped-Transformer prefill midway and shares midpoint KV caches with reverse-paired Coda layers to cut prefill compute and persistent KV nearly in half.",
+      "source_url": "https://arxiv.org/abs/2612.17080",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16402",
+      "identity_tokens": [
+        "id:arXiv:2612.16402",
+        "url:https://arxiv.org/abs/2612.16402"
+      ],
+      "title": "Joint KV Cache Scheduling and Resource Allocation for Collaborative LLM Inference in Wireless Edge Networks",
+      "reason": "Formulates multi-client KV-cache collaborative LLM inference over wireless edge networks with QoS-aware greedy alternating scheduling and resource allocation.",
+      "source_url": "https://arxiv.org/abs/2612.16402",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16393",
+      "identity_tokens": [
+        "id:arXiv:2612.16393",
+        "url:https://arxiv.org/abs/2612.16393"
+      ],
+      "title": "CoRoll: Fast and Memory-Efficient Mixed-Version Rollout for Asynchronous RL Post-Training",
+      "reason": "CoRoll batches mixed-policy-version trajectories during asynchronous RL rollout using a dense anchor plus sparse BF16 weight-delta reconstruction kernels.",
+      "source_url": "https://arxiv.org/abs/2612.16393",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16389",
+      "identity_tokens": [
+        "id:arXiv:2612.16389",
+        "url:https://arxiv.org/abs/2612.16389"
+      ],
+      "title": "Trans-KV: Geometry-Decoupled Dual-Regime Streaming Quantization for Heterogeneous Long-Context KV Caches",
+      "reason": "Trans-KV proposes geometry-decoupled streaming KV-cache quantization with blockwise KV alignment and query-guided bit allocation across dense and MoE models.",
+      "source_url": "https://arxiv.org/abs/2612.16389",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16326",
+      "identity_tokens": [
+        "id:arXiv:2612.16326",
+        "url:https://arxiv.org/abs/2612.16326"
+      ],
+      "title": "Beyond Isolated Speedups: Agentic Co-Optimization for VLM Inference",
+      "reason": "Agent4FastVLM co-optimizes visual-token reduction, pruning, quantization, and KV/runtime settings for end-to-end quality-constrained VLM inference.",
+      "source_url": "https://arxiv.org/abs/2612.16326",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.16323",
+      "identity_tokens": [
+        "id:arXiv:2612.16323",
+        "url:https://arxiv.org/abs/2612.16323"
+      ],
+      "title": "ForceEdit: Scaling Multi-Turn Image Editing to 1,000 Turns",
+      "reason": "ForceEdit targets multi-turn pixel-space diffusion image editing stability via LoRA bias subtraction and anchor blending rather than LLM inference systems.",
+      "source_url": "https://arxiv.org/abs/2612.16323",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16243",
+      "identity_tokens": [
+        "id:arXiv:2612.16243",
+        "url:https://arxiv.org/abs/2612.16243"
+      ],
+      "title": "KVCC: Compiling KV Cache Optimizations into Production Inference Engines",
+      "reason": "KVCC provides a DSL, compiler, and plugin runtime that compiles PyTorch-like KV-cache optimizations into unmodified vLLM and SGLang engines.",
+      "source_url": "https://arxiv.org/abs/2612.16243",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16206",
+      "identity_tokens": [
+        "id:arXiv:2612.16206",
+        "url:https://arxiv.org/abs/2612.16206"
+      ],
+      "title": "Coordinated KV Cache Residency and Adaptive Prefix Eviction for Agentic LLM Serving",
+      "reason": "CoRE and APP manage globally shared multi-instance KV blocks, duplicate reclamation, and adaptive prefix eviction for agentic LLM serving.",
+      "source_url": "https://arxiv.org/abs/2612.16206",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16196",
+      "identity_tokens": [
+        "id:arXiv:2612.16196",
+        "url:https://arxiv.org/abs/2612.16196"
+      ],
+      "title": "BraidKV: Bandwidth-Demand-Aware KV Cache Placement for Agentic LLM Serving",
+      "reason": "BraidKV splits KV blocks across HBM, DRAM, and SSD by per-request loading-time budgets under layerwise overlap to eliminate GPU stalls in agentic serving.",
+      "source_url": "https://arxiv.org/abs/2612.16196",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16914",
+      "identity_tokens": [
+        "id:arXiv:2612.16914",
+        "url:https://arxiv.org/abs/2612.16914"
+      ],
+      "title": "StackEvolve: Autonomous Optimization of AI Systems with Coding Agents",
+      "reason": "StackEvolve coordinates coding agents with four verification gates to autonomously optimize distributed AI serving (vLLM) and RL (verl/Slime) stacks.",
+      "source_url": "https://arxiv.org/abs/2612.16914",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16478",
+      "identity_tokens": [
+        "id:arXiv:2612.16478",
+        "url:https://arxiv.org/abs/2612.16478"
+      ],
+      "title": "Outlier-Preserved Quantization for Speculative Decoding",
+      "reason": "OPQSpec performs acceptance-oriented mixed-precision draft quantization and overlapped pre-verification for speculative decoding.",
+      "source_url": "https://arxiv.org/abs/2612.16478",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.16102",
+      "identity_tokens": [
+        "id:arXiv:2612.16102",
+        "url:https://arxiv.org/abs/2612.16102"
+      ],
+      "title": "Don't Waste Tokens: Relaxed Resampling Speculative Decoding (RRSD) for Autoregressive Image Generation",
+      "reason": "RRSD relaxes speculative resampling using visual codebook similarity for autoregressive image generation (LlamaGen-XL/Lumina-mGPT) rather than text LLMs.",
+      "source_url": "https://arxiv.org/abs/2612.16102",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.17137",
+      "identity_tokens": [
+        "id:arXiv:2612.17137",
+        "url:https://arxiv.org/abs/2612.17137"
+      ],
+      "title": "Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU",
+      "reason": "HBFetch stores MoE experts in High-Bandwidth Flash and migrates active experts to HBM via GPU-triggered copy lists overlapped with layer execution.",
+      "source_url": "https://arxiv.org/abs/2612.17137",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.17007",
+      "identity_tokens": [
+        "id:arXiv:2612.17007",
+        "url:https://arxiv.org/abs/2612.17007"
+      ],
+      "title": "Deadline-Aware LLM-Assisted Task Offloading for Multi-access Edge Computing",
+      "reason": "Applies an LLM with deadline fallback as a Multi-access Edge Computing task-offloading controller rather than optimizing LLM inference infrastructure.",
+      "source_url": "https://arxiv.org/abs/2612.17007",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16928",
+      "identity_tokens": [
+        "id:arXiv:2612.16928",
+        "url:https://arxiv.org/abs/2612.16928"
+      ],
+      "title": "Dual-Column Tensor Parallelism for MoE Inference",
+      "reason": "DualCol TP partitions MoE up- and down-projections column-wise to preserve GEMM contraction dimensions and overlap communication across batch sizes.",
+      "source_url": "https://arxiv.org/abs/2612.16928",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16457",
+      "identity_tokens": [
+        "id:arXiv:2612.16457",
+        "url:https://arxiv.org/abs/2612.16457"
+      ],
+      "title": "Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving",
+      "reason": "Unison dynamically schedules compute-network bandwidth between active inference traffic and replica weight transfers to maximize joint TTFT/TPOT SLO attainment.",
+      "source_url": "https://arxiv.org/abs/2612.16457",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16214",
+      "identity_tokens": [
+        "id:arXiv:2612.16214",
+        "url:https://arxiv.org/abs/2612.16214"
+      ],
+      "title": "FleetRSI: Scaling Recursive Self-Improvement for LLM Serving via Agent-GPU Disaggregation",
+      "reason": "FleetRSI disaggregates coding-agent exploration from GPU execution and speculatively validates candidates to scale recursive self-improvement of LLM serving engines.",
+      "source_url": "https://arxiv.org/abs/2612.16214",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16000",
+      "identity_tokens": [
+        "id:arXiv:2612.16000",
+        "url:https://arxiv.org/abs/2612.16000"
+      ],
+      "title": "SwiftReboot: Fast LLM Inference Engine Restart through Fine-Grained Resource Reuse",
+      "reason": "SwiftReboot externalizes SGLang engine resource ownership for attribute-level reuse and standby processes, accelerating serving engine restarts by 7.1-8.3x.",
+      "source_url": "https://arxiv.org/abs/2612.16000",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.15982",
+      "identity_tokens": [
+        "id:arXiv:2612.15982",
+        "url:https://arxiv.org/abs/2612.15982"
+      ],
+      "title": "Refit: Model- and Workload-Driven Reconfiguration of Cross-Vendor Clusters for Cost-Efficient LLM Serving",
+      "reason": "Refit jointly optimizes accelerator chip counts and interconnect upgrades/downgrades on cross-vendor clusters for cost-efficient LLM serving.",
+      "source_url": "https://arxiv.org/abs/2612.15982",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "parent_run_key": "antigravity-20261212-0233-r01",
+  "chunk_index": 1,
+  "chunk_count": 4,
+  "source_record_count": 71
+}
