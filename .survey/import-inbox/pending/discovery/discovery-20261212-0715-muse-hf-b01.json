@@ -1,0 +1,101 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261212-hf-b01",
+ "origin": "discovery_hf_daily",
+ "reference_main_sha": "914d9c40fc16e5698ce1700de3f1ed93601f254c",
+ "record_count": 6,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.16694",
+   "identity_tokens": [
+    "arXiv:2612.16694"
+   ],
+   "title": "Edit What Matters: Context-Aware Sparse Inference for Visual Editing",
+   "reason": "画像編集モデルで編集対象トークンだけを疎に推論するSLICEの提案であり、推論計算の削減機構ではあるが対象は画像編集の拡散モデルで、LLM推論システムへの適用は要旨上確認できないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.16694",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_hf_daily"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.17232",
+   "identity_tokens": [
+    "arXiv:2612.17232"
+   ],
+   "title": "EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices",
+   "reason": "ストリーミングビデオLLMで文脈の再構築を避けチャンクを一度だけ保存し注意層から古いチャンクを退避させるEfficientStreamの提案であり、推論効率機構を含むが対象はモバイル向けビデオ理解モデルに限られるためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.17232",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_hf_daily"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2612.13730",
+   "identity_tokens": [
+    "arXiv:2612.13730"
+   ],
+   "title": "KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning",
+   "reason": "兆パラメータMoEのローカル微調整をGPU-CPU協調計算で高速化するKTransformers-FineTuneの提案であり、学習単独の高速化で推論への具体的適用は要旨上確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2612.13730",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_hf_daily"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2612.05288",
+   "identity_tokens": [
+    "arXiv:2612.05288"
+   ],
+   "title": "Perdura: The Model Decides, the Runtime Keeps State",
+   "reason": "言語モデルエージェントのハーネスがタスク状態を保持する分業を論じるPerduraの研究であり、エージェント実行基盤の設計論であってLLM推論システムの機構への技術的貢献は確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2612.05288",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_hf_daily"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2612.16310",
+   "identity_tokens": [
+    "arXiv:2612.16310"
+   ],
+   "title": "Into the Continuum: Efficient Semi-Continuous Diffusion LLMs",
+   "reason": "事前学習済み自己回帰LLMを連続状態の拡散言語モデルへ低データで変換するSC-dLLMの提案であり、モデル変換・学習手法が主眼で推論システム機構への貢献は要旨上確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2612.16310",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_hf_daily"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2612.11580",
+   "identity_tokens": [
+    "arXiv:2612.11580"
+   ],
+   "title": "Inference-Time Self-Aligned Drift for Few-Step Flow Matching",
+   "reason": "フローマッチングの少数ステップ生成でサンプリングドリフトを自己整合させるSADriftの提案であり、対象は生成モデルのサンプリング品質でLLM推論システムへの技術的貢献は確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2612.11580",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_hf_daily"
+  }
+ ]
+}
