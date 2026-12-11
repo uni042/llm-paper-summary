@@ -3,7 +3,7 @@
 複数requestを複数GPU / nodeで処理するLLM servingについて、request順、batch、prefill / decodeのGPU配分、KV再利用・転送、request移動などを調整し、latencyとresource効率を改善する研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（778本）
+## 自動生成の論文一覧（779本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/11-llm-serving-scheduling-disaggregation/)
 
@@ -825,6 +825,10 @@
 - **2026-12 · [xInfer: Elastic Parallelism and Load Balancing for Long-Tail Offline LLM Inference](2026-2612.05145-xinfer-elastic-parallelism-and-load-balancing-for-long-tail-offline-llm-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   長尾のオフライン推論で、性能モデルの予測に基づき実行中に並列配置を組み替えてデコードの算術強度を回復し、溢れたリクエストをノード内外へ再配分して、バッチ全体の完了時間を最大で既存エンジン比1.46倍まで縮める。
+
+- **2026-12 · [UnifiedKV: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving](2026-2612.15197-unifiedkv-cross-phase-kv-pooling-for-disaggregated-sparse-llm-serving.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  PD分離を維持したまま同一NVLink内のプリフィルGPUの遊休HBMへ疎注意の冷たいKVをプールし、層別ブロック管理とNVLinkマルチキャスト重畳取得でvLLM比最大1.77倍・HiSparse比最大5.30倍の有効スループットを実現するシステム。
 
 - **2026-12 · [Run Exact, Rest Compressed: Slot-Efficient Recurrent State Caching for Hybrid LLM Serving](2026-2612.07603-run-exact-rest-compressed-slot-efficient-recurrent-state-caching-for-hyb.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1789,7 +1793,7 @@
   ツール呼出しを挟む多ターンLLMエージェントで、ツール待ち時間・KV再構築費用・残りターンを見てKVキャッシュの保持期限を動的に決め、短い待ちではGPUに固定し長い待ちでは解放してターン間待ちを減らすスケジューラ。
 
 - **2025-02 · [Autellix: An Efficient Serving Engine for LLM Agents as General Programs](2025-2502.13965-autellix-agent-program-serving.md)**  
-  実装：✓ ・ リポジトリ内被引用：72  
+  実装：✓ ・ リポジトリ内被引用：73  
   エージェントのLLM呼び出しをプログラム単位で追跡し、累積サービス時間と動的DAGの重要経路近似で優先順位を付け、KV局所性を保つ複数GPUルーティングまで組み合わせてプログラム全体の待ち時間を削減する。
 
 - **2025-04 · [MegaScale-Infer: Serving Mixture-of-Experts at Scale with Disaggregated Expert Parallelism](2025-2504.02263-megascale-infer-disaggregated-expert-parallelism.md)**  
@@ -2981,7 +2985,7 @@
 ### 4年前（2023-01〜2023-12）
 
 - **2023-09 · [Efficient Memory Management for Large Language Model Serving with PagedAttention](2023-2309.06180-vllm-pagedattention-efficient-memory-management.md)**  
-  実装：[✓](https://github.com/vllm-project/vllm) ・ リポジトリ内被引用：2223  
+  実装：[✓](https://github.com/vllm-project/vllm) ・ リポジトリ内被引用：2224  
   vLLMは、要求ごとに大きな連続領域を予約していたKVキャッシュを固定長ブロックへ分解し、論理的な並びとGPU上の物理配置を分離する。必要なブロックだけ動的に割り当て、同じ接頭辞のKVを共有することで、限られたGPUメモリへより多くの要求を同時に載せる。
 
 - **2023-12 · [SGLang: Efficient Execution of Structured Language Model Programs](2023-2312.07104-sglang-efficient-execution-structured-language-model-programs.md)**  

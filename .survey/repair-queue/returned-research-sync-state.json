@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "641d1e9cff9558b98e2e56af28310afd094e8579",
+  "base_commit": "1a048d17867c288a33164f0e97fe38274e798373",
   "last_full_scan_at": "2026-12-11T04:16:13+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -2442,6 +2442,7 @@
     "2026-2611.14246-sinkstate-on-the-fly-svd-of-recurrent-states-for-efficient-hybrid-llm-serving.json",
     "2026-2611.14399-real-loss-optimizing-real-expected-acceptance-length-for-speculative-decoding.json",
     "2026-2611.14545-metalsparse-a-2-4-semi-structured-sparse-gemv-kernel-for-apple-silicon-g.json",
+    "2026-2611.14848-tideway-phase-aware-tiered-memory-management-for-moe-inference-on-consum.json",
     "2026-2611.15069-difit-distribution-fidelity-guided-visual-token-pruning-for-multimodal-large-language-models.json",
     "2026-2611.15569-tracekv-policy-preserving-low-rank-kv-cache-compression-for-reasoning-vision-language-models.json",
     "2026-2611.15842-fewer-expert-transfers-without-changing-routing-expert-eviction-for-moe.json",
@@ -2675,6 +2676,13 @@
     "2026-2612.07778-what-a-kv-cache-trace-must-preserve-for-replay.json",
     "2026-2612.07902-cent-cost-efficient-token-serving-at-scale.json",
     "2026-2612.09566-eaar-reliability-controlled-verification-for-visual-autoregressive-specu.json",
+    "2026-2612.09588-mflashkv-llm-model-and-storage-infrastructure-co-design-for-high-perform.json",
+    "2026-2612.09817-cmoe-coarse-grained-structured-sparsity-in-llms-for-efficient-compute-an.json",
+    "2026-2612.13878-myla-maximizing-yield-on-lean-hardware-for-resource-constrained-moe-infe.json",
+    "2026-2612.14202-unifying-mixed-precision-kv-cache-policies-for-llm-serving-with-allotrop.json",
+    "2026-2612.14213-tess-template-enhanced-speculative-sampling-for-high-performance-llm-inf.json",
+    "2026-2612.14420-hidraft-long-context-speculative-decoding-with-hierarchical-drafter-kv.json",
+    "2026-2612.15197-unifiedkv-cross-phase-kv-pooling-for-disaggregated-sparse-llm-serving.json",
     "2026-2b611e85a822-layer-wise-heterogeneity-guided-heterogeneous-pruning-an-llm-compression-method.json",
     "2026-2bee00e318cb-lodar-layered-optimization-for-distributed-adaptive-llm-routing.json",
     "2026-2f321a2441b0-streamlining-long-chain-reasoning-via-differentiable-hierarchical-fusion.json",
@@ -64689,6 +64697,78 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2611.14848": {
+      "order": [
+        "2026-12-11T17:45:08+00:00",
+        "2026-2611.14848-tideway-phase-aware-tiered-memory-management-for-moe-inference-on-consum.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.09588": {
+      "order": [
+        "2026-12-11T17:45:09+00:00",
+        "2026-2612.09588-mflashkv-llm-model-and-storage-infrastructure-co-design-for-high-perform.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.09817": {
+      "order": [
+        "2026-12-11T17:45:11+00:00",
+        "2026-2612.09817-cmoe-coarse-grained-structured-sparsity-in-llms-for-efficient-compute-an.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.13878": {
+      "order": [
+        "2026-12-11T17:45:13+00:00",
+        "2026-2612.13878-myla-maximizing-yield-on-lean-hardware-for-resource-constrained-moe-infe.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.14202": {
+      "order": [
+        "2026-12-11T17:45:15+00:00",
+        "2026-2612.14202-unifying-mixed-precision-kv-cache-policies-for-llm-serving-with-allotrop.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.14213": {
+      "order": [
+        "2026-12-11T17:45:16+00:00",
+        "2026-2612.14213-tess-template-enhanced-speculative-sampling-for-high-performance-llm-inf.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.14420": {
+      "order": [
+        "2026-12-11T17:45:18+00:00",
+        "2026-2612.14420-hidraft-long-context-speculative-decoding-with-hierarchical-drafter-kv.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.15197": {
+      "order": [
+        "2026-12-11T17:45:20+00:00",
+        "2026-2612.15197-unifiedkv-cross-phase-kv-pooling-for-disaggregated-sparse-llm-serving.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -80998,6 +81078,30 @@
     ],
     "arxiv:2511.02647": [
       "papers/inference/99-other-inference-systems/2025-2511.02647-federated-attention-a-distributed-paradigm-for-collaborative-llm-inferen.md"
+    ],
+    "arxiv:2611.14848": [
+      "papers/inference/01-offload-hierarchical-memory/2026-2611.14848-tideway-phase-aware-tiered-memory-management-for-moe-inference-on-consum.md"
+    ],
+    "arxiv:2612.09588": [
+      "papers/inference/10-kv-cache-offload-recomputation/2026-2612.09588-mflashkv-llm-model-and-storage-infrastructure-co-design-for-high-perform.md"
+    ],
+    "arxiv:2612.09817": [
+      "papers/inference/02-adaptive-expert-computation-compression/2026-2612.09817-cmoe-coarse-grained-structured-sparsity-in-llms-for-efficient-compute-an.md"
+    ],
+    "arxiv:2612.13878": [
+      "papers/inference/01-offload-hierarchical-memory/2026-2612.13878-myla-maximizing-yield-on-lean-hardware-for-resource-constrained-moe-infe.md"
+    ],
+    "arxiv:2612.14202": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2612.14202-unifying-mixed-precision-kv-cache-policies-for-llm-serving-with-allotrop.md"
+    ],
+    "arxiv:2612.14213": [
+      "papers/inference/05-speculative-decoding-moe/2026-2612.14213-tess-template-enhanced-speculative-sampling-for-high-performance-llm-inf.md"
+    ],
+    "arxiv:2612.14420": [
+      "papers/inference/05-speculative-decoding-moe/2026-2612.14420-hidraft-long-context-speculative-decoding-with-hierarchical-drafter-kv.md"
+    ],
+    "arxiv:2612.15197": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.15197-unifiedkv-cross-phase-kv-pooling-for-disaggregated-sparse-llm-serving.md"
     ]
   }
 }

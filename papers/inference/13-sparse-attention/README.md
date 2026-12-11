@@ -33,19 +33,19 @@
 ### 注目：直近12か月・リポジトリ内で被引用（2026-01〜2026-12）
 
 - **2026-04 · [DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence](2026-2606.19348-deepseek-v4-towards-highly-efficient-million-token-context-intelligence.md)**  
-  実装：[✓](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro/tree/main/inference) ・ リポジトリ内被引用：125  
+  実装：[✓](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro/tree/main/inference) ・ リポジトリ内被引用：127  
   長いコンテキストのデコードでは、各生成トークンが過去の大量のKey/Valueを参照するため、KVのメモリ占有量と注意演算が制約になる。DeepSeek-V4は一様な密注意を用いず、圧縮疎注意（Compressed Sparse 注意機構、CSA）と高圧縮注意（Heavily Compressed 注意機構、HCA）を交互に配置する。
 
 - **2026-02 · [GLM-5: from Vibe Coding to Agentic Engineering](2026-2602.15763-glm-5-from-vibe-coding-to-agentic-engineering.md)**  
-  実装：[✓](https://github.com/zai-org/GLM-5) ・ リポジトリ内被引用：92  
+  実装：[✓](https://github.com/zai-org/GLM-5) ・ リポジトリ内被引用：95  
   前世代GLM-4.5の3550億/320億活性と比較すると、総容量を増やしながら毎トークンの計算増加を限定する設計である。論文は長系列の注意計算で約1.5〜2倍の削減効果を述べるが、これは全システムの要求処理率が一律2倍になるという意味ではない。
 
 - **2026-03 · [IndexCache: Accelerating Sparse Attention via Cross-Layer Index Reuse](2026-2603.12201-indexcache-cross-layer-index-reuse.md)**  
-  実装：✓ ・ リポジトリ内被引用：40  
+  実装：✓ ・ リポジトリ内被引用：41  
   各層で繰り返す疎注意のトークン選択を一部の層だけで計算し、後続層に再利用する。30B DSAモデルの200K文脈でインデクサ計算を75%削減し、プリフィルを1.82倍、デコードを1.48倍高速化した。
 
 - **2026-08 · [On the Design of Qwen3.8-Next Architecture: Evaluation, Efficiency, and Training Stability](2026-2608.30320-on-the-design-of-qwen3-8-next-architecture-evaluation-efficiency-and-tra.md)**  
-  実装：[✓](https://github.com/QwenLM/FlashQLA) ・ リポジトリ内被引用：27  
+  実装：[✓](https://github.com/QwenLM/FlashQLA) ・ リポジトリ内被引用：29  
   Qwen3.8-Flash-Nextは履歴を再帰状態へ要約し、圧縮した疎注意機構で長文脈を検索する。論文は1M文脈で注意機構の計算時間を短縮し、検索品質も比較する。
 
 - **2026-03 · [HISA: Efficient Hierarchical Indexing for Fine-Grained Sparse Attention](2026-2603.28458-hisa-efficient-hierarchical-indexing-for-fine-grained-sparse-attention.md)**  
@@ -53,7 +53,7 @@
   HISA（階層型索引付き疎注意、Hierarchical Indexed Sparse 注意機構）は、長文脈大規模言語モデルの疎注意（sparse 注意機構）において、注意本体を計算する前に「どの過去トークンを参照するか」を探す索引器が律速になるという問題を扱う。
 
 - **2026-06 · [MiniMax Sparse Attention](2026-2606.13392-minimax-sparse-attention.md)**  
-  実装：[✓](https://github.com/MiniMax-AI/MSA) ・ リポジトリ内被引用：18  
+  実装：[✓](https://github.com/MiniMax-AI/MSA) ・ リポジトリ内被引用：19  
   対象：100万トークン級の長文脈推論・学習における、GQA対応の学習可能なブロック疎注意。一次論文は2026年6月12日改訂の第2版。速度の値は「モデル全体の推論速度」ではなく、論文の注意演算実装をH800で測った値として読む。
 
 - **2026-07 · [Hierarchical Sparse Attention Done Right: Toward Infinite Context Modeling](2026-2607.0298-hierarchical-sparse-attention-done-right-toward-infinite-context-modelin.md)**  
@@ -84,6 +84,10 @@
   実装：✓ ・ リポジトリ内被引用：8  
   固定トークン数だけを選ぶ上位k方式は単純だが、必要な注意質量が層・ヘッド・入力・復号時点ごとに変わるため、同じ予算でも精度が安定しない。RetroInfer比の注意演算単体は最大1.78倍、出力1トークン当たりの復号は最大1.26倍の高速化であり、両者は異なる測定単位である。
 
+- **2026-08 · [LongCat Sparse Attention: Taming the Lightning via Streaming-aware Hierarchical Cross-Layer Indexing](2026-2608.01662-longcat-sparse-attention-taming-the-lightning-via-streaming-aware-hierar.md)**  
+  実装：✓ ・ リポジトリ内被引用：7  
+  LongCat Sparse 注意機構（LSA）は、長文脈モデルにおける疎注意の「選ぶための計算」と「選んだ鍵・値をGPUが読むための計算」の両方を減らす研究である。
+
 - **2026-06 · [SparDA: Sparse Decoupled Attention for Efficient Long-Context LLM Inference](2026-2606.04511-sparda.md)**  
   実装：[✓](https://github.com/NVlabs/SparDA) ・ リポジトリ内被引用：7  
   長文脈の大規模言語モデルでは、事前入力処理の注意計算、復号時のKVキャッシュ読出し帯域、KVキャッシュのGPU容量という三つの資源が制約になる。疎注意（Sparse 注意機構）は実際に参照するトークンやブロックを減らし、注意計算と読出し帯域を削減する。
@@ -91,10 +95,6 @@
 - **2026-02 · [FASA: Frequency-aware Sparse Attention](2026-2602.03152-fasa-frequency-aware-sparse-attention.md)**  
   実装：[✓](https://github.com/wangyifei0047/FASA-ICLR2026) ・ リポジトリ内被引用：7  
   そこで過去トークンを間引く方式が使われるが、固定位置の保存や事前段階での一度限りの選別では、生成途中に変わる重要性を追跡できない。
-
-- **2026-08 · [LongCat Sparse Attention: Taming the Lightning via Streaming-aware Hierarchical Cross-Layer Indexing](2026-2608.01662-longcat-sparse-attention-taming-the-lightning-via-streaming-aware-hierar.md)**  
-  実装：✓ ・ リポジトリ内被引用：6  
-  LongCat Sparse 注意機構（LSA）は、長文脈モデルにおける疎注意の「選ぶための計算」と「選んだ鍵・値をGPUが読むための計算」の両方を減らす研究である。
 
 - **2026-06 · [SpotAttention: Plug-In Block-Sparse Routing for Pretrained Long-Context Transformers](2026-2606.22874-spotattention-plug-in-block-sparse-routing-for-pretrained-long-context-t.md)**  
   実装：✓ ・ リポジトリ内被引用：6  
@@ -148,9 +148,17 @@
   実装：✓ ・ リポジトリ内被引用：3  
   CPU常駐KV向けに出力寄与ベース予算配分とCPU・GPU協調疎注意を統合し、長文復号を最大3.7倍高速化する。
 
+- **2026-11 · [DFly2: Turbocharging Long-Context Speculative Decoding by Sharing the Target's Sparsity](2026-2611.34776-dfly2-turbocharging-long-context-speculative-decoding-by-sharing-the-tar.md)**  
+  実装：[✓](https://github.com/Tencent/AngelSpec) ・ リポジトリ内被引用：2  
+  ネイティブスパースなターゲットのKVキャッシュと位置選択をブロック並列ドラフタが共有し、独自キャッシュと選択計算をなくすことで、長文脈とエージェント系で受理長の優位が10.0〜31.5%へ広がり、高同時実行でも62〜81%多いスループットを出した。
+
 - **2026-09 · [SparseEngine: Sparse-First Inference Engine](2026-2609.39068-sparseengine-sparse-first-inference-engine.md)**  
   実装：[✓](https://github.com/CURRENTF/SparseEngine) ・ リポジトリ内被引用：2  
   SparseEngineの貢献は、新しい疎注意スコアそのものではなく、疎方式が持つ異なる物理KV表現と状態更新の規則を共通サービング基盤へ接続する抽象化である。
+
+- **2026-09 · [Efficient Agentic LLM Serving over SSD-based Sparse KV Storage](2026-2609.36938-efficient-agentic-llm-serving-over-ssd-based-sparse-kv-storage.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  過去の履歴を再計算しないためには鍵・値キャッシュを保持する必要があるが、全履歴を計算装置の高帯域メモリに置くと容量が不足する。後で正確な選択結果が得られた時点で予測漏れを補正するため、予測を外したトークンを黙って捨てる近似手法ではない。
 
 - **2026-09 · [DoSA: Dots Sparse Attention](2026-2610.13990-dosa-dots-sparse-attention.md)**  
   実装：[✓](https://github.com/llm-sys/flash-indexer) ・ リポジトリ内被引用：2  
@@ -192,9 +200,17 @@
   実装：[✓](https://github.com/HanzhiZhang-Ulrica/TriAttention) ・ リポジトリ内被引用：1  
   注意タイルをスキップ・4ビット・8ビットへヘッドごとに割り当て、その境界を校正誤差と実行コストでモデル全体最適化し、プリフィルと圧縮KVキャッシュの両方へ適用することで、64K入力でBF16比1.62倍の生成スループットと品質維持を両立した研究。
 
-- **2026-11 · [DFly2: Turbocharging Long-Context Speculative Decoding by Sharing the Target's Sparsity](2026-2611.34776-dfly2-turbocharging-long-context-speculative-decoding-by-sharing-the-tar.md)**  
-  実装：[✓](https://github.com/Tencent/AngelSpec) ・ リポジトリ内被引用：1  
-  ネイティブスパースなターゲットのKVキャッシュと位置選択をブロック並列ドラフタが共有し、独自キャッシュと選択計算をなくすことで、長文脈とエージェント系で受理長の優位が10.0〜31.5%へ広がり、高同時実行でも62〜81%多いスループットを出した。
+- **2026-11 · [Multi-layer Indexer: Overlapping Selection and Attention in DeepSeek Sparse Attention](2026-2611.03768-multi-layer-indexer-overlapping-selection-and-attention-in-deepseek-spar.md)**  
+  実装：[✓](https://github.com/ArjunKrishnak/dsa-multi-layer-indexer) ・ リポジトリ内被引用：1  
+  疎な注意の索引走査を注意の前から外し、前の層の選択で注意しながら自層の走査を裏で走らせる方式で、層間再利用と合成すると保持率二分の一で最大十四・五パーセント速くデコードでき、保持率を半分にしてもなお速いと報告した。
+
+- **2026-11 · [LeanSparse: Memory-Efficient Serving for Native Sparse-Attention LLMs](2026-2611.04671-leansparse-memory-efficient-serving-for-native-sparse-attention-llms.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  プリフィルの層単位ストリーミングと、積量子化コードによる粗密二段のインデクス探索で、インデクサキーのGPU常駐とプリフィルの一時メモリを削り、長文脈の同時実行数と応答開始を改善する疎注意サービング方式。
+
+- **2026-11 · [FlashOffloading: Low-Latency KV Cache Offloading for Long-Context LLM Serving](2026-2611.07542-flashoffloading-low-latency-kv-cache-offloading-for-long-context-llm-ser.md)**  
+  実装：[✓](https://github.com/vllm-project/vllm-ascend/tree/releases/v0.30.0) ・ リポジトリ内被引用：1  
+  KVの正本をホストDRAMに置き、プリフィルは層単位の回転バッファ、デコードは逆引き疎索引と融合カーネルでオフロード遅延を削ることで、TPOT 30ミリ秒制約の下でプリフィル最大1.38倍・デコード最大1.91倍のスループットと512K〜1Mトークン系列の処理可能性を実現した、長文脈向けKV全面オフロード基盤。
 
 - **2026-10 · [UlaCache: Unified Logical Addressing for Sparse LLM Serving](2026-2610.29820-ulacache-unified-logical-addressing-for-sparse-llm-serving.md)**  
   実装：[✓](https://github.com/scitix/UlaCache) ・ リポジトリ内被引用：1  
@@ -362,10 +378,6 @@
   実装：[✓](https://github.com/Ashkan13776/oval-kv) ・ リポジトリ内被引用：0  
   ページ要約を保存形式そのものにするKVキャッシュ圧縮。キーとバリューの広がりから作る出力感応型の低ランク基底だけでページを保持し、基底がスコア付けと再構築を兼ねることで、正確ページを捨てても検索型注意の精度をほぼ保つ。
 
-- **2026-11 · [Multi-layer Indexer: Overlapping Selection and Attention in DeepSeek Sparse Attention](2026-2611.03768-multi-layer-indexer-overlapping-selection-and-attention-in-deepseek-spar.md)**  
-  実装：[✓](https://github.com/ArjunKrishnak/dsa-multi-layer-indexer) ・ リポジトリ内被引用：0  
-  疎な注意の索引走査を注意の前から外し、前の層の選択で注意しながら自層の走査を裏で走らせる方式で、層間再利用と合成すると保持率二分の一で最大十四・五パーセント速くデコードでき、保持率を半分にしてもなお速いと報告した。
-
 - **2026-11 · [MemOnce: A Scalable Memory Architecture for Large Language Models](2026-2611.27973-memonce-a-scalable-memory-architecture-for-large-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   長期記憶を持つ言語モデルで、KVキャッシュの線形増大と固定状態の細部喪失の両方を避けるため、最終層の隠れ状態だけを記憶として保持し必要時に層ごとのKVへ復号し、検索の索引計算を全層で一度だけ行うことで、文脈100万で記憶キャッシュを1313倍削減しながら全コンテキスト方式を性能で上回る記憶アーキテクチャ。
@@ -373,10 +385,6 @@
 - **2026-11 · [Lost in a Few Heads: Diagnosing and Repairing Block Selection in Sparse Attention](2026-2611.21917-lost-in-a-few-heads-diagnosing-and-repairing-block-selection-in-sparse-a.md)**  
   実装：[✓](https://github.com/zhangwenhe1007/blind-attention-heads) ・ リポジトリ内被引用：0  
   スパース注意の検索損失が出荷予算内でのブロック順位付け失敗であり、平均プーリングに薄められる3つのブラインドヘッドに集中することを較正プローブで特定し、そのヘッドだけの全注意化または4ビットスコアラで多キー検索を54.1%から97.5%へ回復させた診断と修復。
-
-- **2026-11 · [LeanSparse: Memory-Efficient Serving for Native Sparse-Attention LLMs](2026-2611.04671-leansparse-memory-efficient-serving-for-native-sparse-attention-llms.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  プリフィルの層単位ストリーミングと、積量子化コードによる粗密二段のインデクス探索で、インデクサキーのGPU常駐とプリフィルの一時メモリを削り、長文脈の同時実行数と応答開始を改善する疎注意サービング方式。
 
 - **2026-11 · [Latent Sparse Attention: Towards Subquadratic Ultra-Long Context Attention](2026-2610.42147-latent-sparse-attention-towards-subquadratic-ultra-long-context-attentio.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -397,10 +405,6 @@
 - **2026-11 · [IndexerStage: Staging Indexer-K across Memory Tiers for Sparse-Attention LLM Serving](2026-2611.28625-indexerstage-staging-indexer-k-across-memory-tiers-for-sparse-attention-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   スパース注意のインデクサ状態を層の一部について裏付け階層へ退避し、2バッファの流し込みと転送量まで見る受入判定でHBMを空け、同時バッチを最大23.08%増やしてデコードスループットを静的1.14倍・動的1.31倍へ上げた、DeepSeek系サービングのメモリ階層方式。
-
-- **2026-11 · [FlashOffloading: Low-Latency KV Cache Offloading for Long-Context LLM Serving](2026-2611.07542-flashoffloading-low-latency-kv-cache-offloading-for-long-context-llm-ser.md)**  
-  実装：[✓](https://github.com/vllm-project/vllm-ascend/tree/releases/v0.30.0) ・ リポジトリ内被引用：0  
-  KVの正本をホストDRAMに置き、プリフィルは層単位の回転バッファ、デコードは逆引き疎索引と融合カーネルでオフロード遅延を削ることで、TPOT 30ミリ秒制約の下でプリフィル最大1.38倍・デコード最大1.91倍のスループットと512K〜1Mトークン系列の処理可能性を実現した、長文脈向けKV全面オフロード基盤。
 
 - **2026-11 · [Factorized Context Attention: From Emulated to Native Grid Probing](2026-2611.32423-factorized-context-attention-from-emulated-to-native-grid-probing.md)**  
   実装：[✓](https://github.com/mohammad2012191/FCA) ・ リポジトリ内被引用：0  
@@ -537,10 +541,6 @@
 - **2026-09 · [HySparse2: Hybrid Sparse Attention with Two-Level KV Sharing](2026-2609.26368-hysparse2-hybrid-sparse-attention-with-two-level-kv-sharing.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   この負荷は、長い入力を一度だけ読んで長い回答を生成する通常のチャットとは異なる。HySparse2は、先行HySparseの「全注意層が後続の疎注意層へKVと選択索引を供給する」設計を拡張し、YOCO型のself-decoderとcross-decoderの間にもKVを橋渡しする。
-
-- **2026-09 · [Efficient Agentic LLM Serving over SSD-based Sparse KV Storage](2026-2609.36938-efficient-agentic-llm-serving-over-ssd-based-sparse-kv-storage.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  過去の履歴を再計算しないためには鍵・値キャッシュを保持する必要があるが、全履歴を計算装置の高帯域メモリに置くと容量が不足する。後で正確な選択結果が得られた時点で予測漏れを補正するため、予測を外したトークンを黙って捨てる近似手法ではない。
 
 - **2026-09 · [CRISP: Cliff-awaRe Input-adaptive Sparse Prefilling with Structural-Mass-Motivated Routing](2026-2609.01925-crisp-cliff-aware-input-adaptive-sparse-prefilling-with-structural-mass-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -733,7 +733,7 @@
   Native Sparse 注意機構（NSA）は、長文脈Transformerの注意演算を、圧縮した長距離文脈、入力依存で選んだ重要ブロック、直近の局所窓という三つの枝に分ける疎注意方式である。注意カーネルは64K文脈で順伝播最大9.0倍、逆伝播最大6.0倍の実測高速化を報告する。
 
 - **2025-02 · [MoBA: Mixture of Block Attention for Long-Context LLMs](2025-2502.13189-moba.md)**  
-  実装：[✓](https://github.com/MoonshotAI/MoBA) ・ リポジトリ内被引用：141  
+  実装：[✓](https://github.com/MoonshotAI/MoBA) ・ リポジトリ内被引用：142  
   MoBAは各問い合わせが関連KVブロックを動的選択するMoE型疎注意で、1M文脈の品質を完全注意に近く保ちつつ注意層前処理を最大6.5倍高速化する。
 
 - **2025-02 · [FlexPrefill: A Context-Aware Sparse Attention Mechanism for Efficient Long-Sequence Inference](2025-2502.20766-flexprefill-a-context-aware-sparse-attention-mechanism-for-efficient-long-context-inference.md)**  
@@ -947,7 +947,7 @@
 ### 3年前（2024-01〜2024-12）
 
 - **2024-06 · [Quest: Query-Aware Sparsity for Efficient Long-Context LLM Inference](2024-2406.10774-quest.md)**  
-  実装：[✓](https://github.com/mit-han-lab/Quest) ・ リポジトリ内被引用：398  
+  実装：[✓](https://github.com/mit-han-lab/Quest) ・ リポジトリ内被引用：399  
   KVページのキー最小・最大値と現在クエリから重要度上界を推定し、上位ページだけを読むことで全KVを保持したまま長文脈注意の帯域を削減し最大7.03倍高速化。
 
 - **2024-07 · [MInference 1.0: Accelerating Pre-filling for Long-Context LLMs via Dynamic Sparse Attention](2024-2407.02490-minference.md)**  
