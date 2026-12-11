@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-632a94a9e637da3a-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1145/3787109.3816377",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1145/3787109.3816377",
+    "identity_tokens": [
+      "DOI:10.1145/3787109.3816377"
+    ],
+    "reason": "abstractを確認したところ、『PRISM: Pruning via Rectified-gradient Importance and Saliency Mapping — making models sparse for execution on edge』の主題は学習・応用・他分野の課題が中心で、LLM推論システムへの直接の技術的貢献は確認できなかったため対象外とした。",
+    "first_checked_at": "2026-12-11T17:42:53+00:00",
+    "last_checked_at": "2026-12-11T17:42:53+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2301.00774-sparsegpt-massive-language-models-can-be-accurately-pruned-in-one-shot.md"
+    ],
+    "title": "PRISM: Pruning via Rectified-gradient Importance and Saliency Mapping — making models sparse for execution on edge"
+  },
+  "processed_at": "2026-12-11T17:42:53+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-632a94a9e637",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
