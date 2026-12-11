@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2aa6d27c5a0d17ff-unrel-019",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2604.00867",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2604.00867",
+    "identity_tokens": [
+      "arXiv:2604.00867"
+    ],
+    "reason": "abstractを確認したところ、『A 4D Representation for Training-Free Agentic Reasoning from Monocular Laparoscopic Video』の主題は学習・応用・他分野の課題が中心で、LLM推論システムへの直接の技術的貢献は確認できなかったため対象外とした。",
+    "first_checked_at": "2026-12-11T17:44:49+00:00",
+    "last_checked_at": "2026-12-11T17:44:49+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+    ],
+    "title": "A 4D Representation for Training-Free Agentic Reasoning from Monocular Laparoscopic Video"
+  },
+  "processed_at": "2026-12-11T17:44:49+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2aa6d27c5a0d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

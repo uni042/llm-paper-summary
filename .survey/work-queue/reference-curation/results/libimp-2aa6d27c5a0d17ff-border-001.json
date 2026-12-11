@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2aa6d27c5a0d17ff-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2407.03331",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2407.03331",
+    "identity_tokens": [
+      "arXiv:2407.03331"
+    ],
+    "reason": "abstractを確認したところ、『A Scene-Aware Model Adaptation Scheme for Cross-Scene Online Inference on Mobile Devices』はLLM推論・効率化と関連する要素を含むものの、貢献の中心が周辺領域や汎用手法にあり、LLM推論システムへの直接性が弱いため保留とした。",
+    "first_checked_at": "2026-12-11T17:44:48+00:00",
+    "last_checked_at": "2026-12-11T17:44:48+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "A Scene-Aware Model Adaptation Scheme for Cross-Scene Online Inference on Mobile Devices"
+  },
+  "processed_at": "2026-12-11T17:44:49+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2aa6d27c5a0d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

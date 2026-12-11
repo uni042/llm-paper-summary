@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2ac2f4f8df402ce6-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2607.05814",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2607.05814",
+    "identity_tokens": [
+      "arXiv:2607.05814"
+    ],
+    "reason": "abstractを確認したところ、『Latency-Constrained Hardware-Aware Quantum Error Correction Co-Design with Adaptive Confidence-Gated Neural Decoding for the Rotated Surface Code』の主題は学習・応用・他分野の課題が中心で、LLM推論システムへの直接の技術的貢献は確認できなかったため対象外とした。",
+    "first_checked_at": "2026-12-11T17:44:49+00:00",
+    "last_checked_at": "2026-12-11T17:44:49+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+    ],
+    "title": "Latency-Constrained Hardware-Aware Quantum Error Correction Co-Design with Adaptive Confidence-Gated Neural Decoding for the Rotated Surface Code"
+  },
+  "processed_at": "2026-12-11T17:44:49+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2ac2f4f8df40",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
