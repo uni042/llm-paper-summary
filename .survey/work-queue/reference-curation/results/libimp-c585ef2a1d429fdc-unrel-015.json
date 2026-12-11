@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c585ef2a1d429fdc-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2501.09368",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2501.09368",
+    "identity_tokens": [
+      "arXiv:2501.09368"
+    ],
+    "reason": "abstractを確認したところ、『Aligning Instruction Tuning with Pre-training』の主題は学習・応用・他分野の課題が中心で、LLM推論システムへの直接の技術的貢献は確認できなかったため対象外とした。",
+    "first_checked_at": "2026-12-11T17:55:09+00:00",
+    "last_checked_at": "2026-12-11T17:55:09+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+    ],
+    "title": "Aligning Instruction Tuning with Pre-training"
+  },
+  "processed_at": "2026-12-11T17:55:09+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c585ef2a1d42",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-11T17:52:16+00:00",
-  "record_count": 15757,
+  "updated_at": "2026-12-11T17:55:10+00:00",
+  "record_count": 15760,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -250768,6 +250768,51 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Splice-Core: Low-Order-Bit-Splicing GEMM for Highly Energy-Efficient AI Inference Accelerators"
+    },
+    "arXiv:2401.17582": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2401.17582",
+      "identity_tokens": [
+        "arXiv:2401.17582"
+      ],
+      "reason": "abstractを確認したところ、『STAR: An Efficient Softmax Engine for Attention Model with RRAM Crossbar』はLLM推論・効率化と関連する要素を含むものの、貢献の中心が周辺領域や汎用手法にあり、LLM推論システムへの直接性が弱いため保留とした。",
+      "first_checked_at": "2026-12-11T17:55:08+00:00",
+      "last_checked_at": "2026-12-11T17:55:08+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2103.09301-softermax-hardware-software-co-design-of-an-efficient-softmax-for-transf.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "STAR: An Efficient Softmax Engine for Attention Model with RRAM Crossbar"
+    },
+    "DOI:10.1145/3634703": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3634703",
+      "identity_tokens": [
+        "DOI:10.1145/3634703"
+      ],
+      "reason": "abstractを確認したところ、『SparGD: A Sparse GEMM Accelerator with Dynamic Dataflow』はLLM推論・効率化と関連する要素を含むものの、貢献の中心が周辺領域や汎用手法にあり、LLM推論システムへの直接性が弱いため保留とした。",
+      "first_checked_at": "2026-12-11T17:55:09+00:00",
+      "last_checked_at": "2026-12-11T17:55:09+00:00",
+      "linked_from": [
+        "papers/inference/13-sparse-attention/2020-2012.09852-spatten-efficient-sparse-attention-architecture-with-cascade-token-and-head-pruning.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SparGD: A Sparse GEMM Accelerator with Dynamic Dataflow"
+    },
+    "arXiv:2105.03014": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2105.03014",
+      "identity_tokens": [
+        "arXiv:2105.03014"
+      ],
+      "reason": "abstractを確認したところ、『BasisNet: Two-stage Model Synthesis for Efficient Inference』はLLM推論・効率化と関連する要素を含むものの、貢献の中心が周辺領域や汎用手法にあり、LLM推論システムへの直接性が弱いため保留とした。",
+      "first_checked_at": "2026-12-11T17:55:09+00:00",
+      "last_checked_at": "2026-12-11T17:55:09+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "BasisNet: Two-stage Model Synthesis for Efficient Inference"
     }
   }
 }

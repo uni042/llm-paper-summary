@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c585ef2a1d429fdc-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2401.17582",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2401.17582",
+    "identity_tokens": [
+      "arXiv:2401.17582"
+    ],
+    "reason": "abstractを確認したところ、『STAR: An Efficient Softmax Engine for Attention Model with RRAM Crossbar』はLLM推論・効率化と関連する要素を含むものの、貢献の中心が周辺領域や汎用手法にあり、LLM推論システムへの直接性が弱いため保留とした。",
+    "first_checked_at": "2026-12-11T17:55:08+00:00",
+    "last_checked_at": "2026-12-11T17:55:08+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2021-2103.09301-softermax-hardware-software-co-design-of-an-efficient-softmax-for-transf.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "STAR: An Efficient Softmax Engine for Attention Model with RRAM Crossbar"
+  },
+  "processed_at": "2026-12-11T17:55:09+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c585ef2a1d42",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
