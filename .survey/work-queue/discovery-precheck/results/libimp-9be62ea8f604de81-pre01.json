@@ -1,0 +1,622 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-9be62ea8f604de81-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-9be62ea8f604",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1109/mm.2025.3575361",
+    "DOI:10.1145/3801489.3806878",
+    "arXiv:2504.09135",
+    "arXiv:2504.13984",
+    "arXiv:2505.20776",
+    "arXiv:2506.01151",
+    "arXiv:2606.09879",
+    "arXiv:2610.28385",
+    "arXiv:2611.07217"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 9,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": false,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "b668d006b7f8f0de5ee795723e49102fd57994ea",
+  "raw_search_result_count": 9,
+  "retrieval_duplicate_filtered_count": 3,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 6,
+  "provider_progress": {
+    "requested_count": 9,
+    "status_counts": {
+      "allowed": 6,
+      "filtered_by_snapshot": 3,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-11T08:20:58.891032+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1109/mm.2025.3575361",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "title:splitwise efficient generative llm inference using phase splitting"
+    },
+    {
+      "requested_id": "DOI:10.1145/3801489.3806878",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "title:optimal scheduling algorithms for llm inference theory and practice"
+    },
+    {
+      "requested_id": "arXiv:2504.09135",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2504.13984",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2505.20776",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "title:specextend a dropin enhancement for speculative decoding of long sequences"
+    },
+    {
+      "requested_id": "arXiv:2506.01151",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2606.09879",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2610.28385",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.07217",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Earley-Driven Dynamic Pruning for Efficient Structured Decoding",
+      "source_url": "https://arxiv.org/abs/2506.01151",
+      "year": 2025,
+      "published": "2025-06-01",
+      "venue": "International Conference on Machine Learning",
+      "citation_count": 7,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large Language Models (LLMs) have shown remarkable capabilities, yet ensuring their outputs conform to strict structural or grammatical constraints remains challenging, which is critical in function calls and domain-specific language (DSL) generation. Constrained decoding with context-free grammar is a flexible approach to guarantee LLMs' adherence to a specific format by dynamically building a token logits mask. However, creating this mask requires checking the validity of all tokens in the LLM vocabulary at every decoding step, which often incurs significant overheads in existing constrained decoding engines. To address this challenge, we propose $\\textbf{ZapFormat}$, a novel $\\textbf{dynamic pruning}$ strategy based on the Earley algorithm that identifies and eliminates invalid or redundant Earley states in real-time, significantly reducing memory occupation of the Earley algorithm's states. This further enables us to use a state cache to speed up structured generations on a large number of queries. We implemented ZapFormat in a new constrained decoding engine called Formatron which also incorporates existing optimizations. Through comprehensive experiments on structured generation tasks, including JSON generation, JSON Schema validation, and semantic parsing, we demonstrate that Formatron not only $\\textbf{consistently maintains}$ high-precision compliant outputs but also achieves $\\textbf{significant improvements}$ in inference speed up to 2x compared to state-of-the-art implementations. More importantly, Formatron is generally applicable across various LLM architectures. We release Formatron as open source at https://github.com/Dan-wanna-M/formatron.",
+      "identifiers": [
+        "SemanticScholar:d471824f973a9c79cbdbd57960646b4875ed1c99"
+      ],
+      "semantic_scholar_id": "d471824f973a9c79cbdbd57960646b4875ed1c99",
+      "canonical_id": "arXiv:2506.01151",
+      "arxiv_id": "2506.01151",
+      "doi": "10.48550/arXiv.2506.01151",
+      "authors": [
+        "Xintong Sun",
+        "Chi Wei",
+        "Ming-Hao Tian",
+        "Shi-Wen Ni"
+      ],
+      "priority": 17,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 10,
+        "citations": 7,
+        "citation_count": 7,
+        "total": 17,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 558,
+        "matched_prestigious_venue": "International Conference on Machine Learning"
+      }
+    },
+    {
+      "title": "Operator Fusion for LLM Inference on the Tensix Architecture",
+      "source_url": "https://arxiv.org/abs/2606.09879",
+      "year": 2026,
+      "published": "2026-06-03",
+      "venue": "International Conference on Intelligent Computing",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "This study addresses on-device inference bottlenecks of Transformer models on Tenstorrent's Tensix architecture and proposes an operator fusion strategy that enhances data locality. RMSNorm is fused with matrix multiplication in self-attention and in the FFN, enabling back-to-back execution of memory-bound and compute-bound operators in on-chip SRAM to significantly reduce DRAM reads/writes of intermediate results and scheduling overhead. To support multi-core parallelism, a NoC-based multicast mechanism is leveraged in which row/column master nodes efficiently distribute inputs and weights across the core mesh, alleviating DRAM bandwidth contention. Experiments on the Wormhole platform with Qwen2.5-0.5B, Qwen3-0.6B, and Qwen3-4B show up to 37.44% latency reduction for attention and 15.89% for MLP, with up to 7.91% reduction per decoder layer, while Pearson Correlation Coefficient (PCC) remains above 98.75%, confirming significant end-to-end efficiency gains under numerical consistency.",
+      "identifiers": [
+        "SemanticScholar:cb01c57bbd67a8f1bc67d1b605801e2211ab8486"
+      ],
+      "semantic_scholar_id": "cb01c57bbd67a8f1bc67d1b605801e2211ab8486",
+      "canonical_id": "arXiv:2606.09879",
+      "arxiv_id": "2606.09879",
+      "doi": "10.48550/arXiv.2606.09879",
+      "authors": [
+        "Qingbo Wu",
+        "Kevin Y. Li",
+        "Wenzhu Wang",
+        "Jie Yu",
+        "Rui-An Zhang",
+        "Lili Liu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 191,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "RACE: RoPE-Aligned Attention Compression Based on Query-Key Activation Energies",
+      "source_url": "https://arxiv.org/abs/2610.28385",
+      "year": 2026,
+      "published": "2026-10-20",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Head-dimension compression can reduce the memory required by the key-value (KV) cache, but existing methods often reconstruct full-dimensional representations during inference, adding significant decoding FLOPs overhead. We formalize the design considerations for converting pretrained attention into a natively reduced-dimensional form that reduces both KV-cache storage and attention computation using a calibration set. Specifically, we consider reductions that (1) apply a shared projection to queries and keys so that they remain in a common reduced feature space, (2) derive this projection jointly from query and key activations to better preserve their interaction, and (3) are compatible with the pretrained RoPE transformation. To obtain a reconstruction-free realization of this reduction, we restrict it to coordinate selection and theoretically show that RoPE compatibility then holds if and only if complete rotary pairs are retained. Building on this characterization, we introduce RACE, a post-training method that selects rotary pairs using their joint query-key activation energy. We theoretically show that this criterion minimizes a separable, calibration-dependent upper bound on post-RoPE query-key product approximation error. The resulting reductions are folded into the model weights and require neither runtime reconstruction nor specialized kernels. Across three model families and different compression levels, RACE outperforms structured pruning and remains competitive with reconstruction-based methods on language-modeling, zero-shot, and long-context tasks. At 50% KV-cache retention and 256K context, RACE reduces total inference FLOPs by 47.8%, yielding 1.79x higher throughput, 43.2% lower time-to-first-token (TTFT), and 28.1% lower allocated GPU memory in comparison to an uncompressed model.",
+      "identifiers": [
+        "SemanticScholar:c52c63466868b1385d999fc35857ee6ad883c4f8"
+      ],
+      "semantic_scholar_id": "c52c63466868b1385d999fc35857ee6ad883c4f8",
+      "canonical_id": "arXiv:2610.28385",
+      "arxiv_id": "2610.28385",
+      "doi": "10.48550/arXiv.2610.28385",
+      "authors": [
+        "Irene Tenison",
+        "Abdulrahman Alabdulkareem",
+        "D. Weidele",
+        "Nima Dehmamy",
+        "D. Gutfreund"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 52,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "TileQuant: Tile as the Precision-Allocation Unit for LLM Mixed-Precision Post-Training Quantization",
+      "source_url": "https://arxiv.org/abs/2611.07217",
+      "year": 2026,
+      "published": "2026-11-04",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Post-training quantization (PTQ) reduces large language model (LLM) deployment costs, but preserving quality requires accounting for uneven weight sensitivity. Uniform PTQ uses one weight bit-width, importance-aware PTQ adjusts scales or reconstructs weights within that width, and column-wise mixed precision retains selected columns at higher precision. However, sensitivity varies within columns, so whole-column retention also protects less sensitive weights, while runtime outlier detection adds decoding overhead. We therefore introduce TileQuant, a training-free framework that assigns precision to hardware-aligned 2D weight tiles. Offline calibration provides input-activation-aware scoring from forward statistics for lower calibration cost and gradient-informed scoring from loss sensitivity for stronger quality preservation. Within each projection's retention budget, the highest-scoring tiles remain at 16-bit and the rest use 8-bit. The resulting map guides reconstruction into compact weight buffers, which the kernel reuses for native integer and 16-bit computation with local accumulation to reduce memory traffic. Experiments show that TileQuant reaches 2.66x the original model's generation throughput. Across language modeling, reasoning, long-context retrieval, and question answering, it preserves quality and surpasses quantized and original models on multiple tasks. These results support selecting precision units that capture local sensitivity while enabling efficient hardware execution. The implementation is: https://github.com/HanzhiZhang-Ulrica/TileQuant",
+      "identifiers": [
+        "SemanticScholar:fc14b234ce610f1f39ab14291658d4419f03d443"
+      ],
+      "semantic_scholar_id": "fc14b234ce610f1f39ab14291658d4419f03d443",
+      "canonical_id": "arXiv:2611.07217",
+      "arxiv_id": "2611.07217",
+      "authors": [
+        "Han-Zhi Zhang",
+        "Qiao Zhang",
+        "Qing-Lei Cao",
+        "Heng Fan",
+        "Yan Huang",
+        "Ke-Wei Sha",
+        "Yun-He Feng"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 37,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Efficient and Asymptotically Unbiased Constrained Decoding for Large Language Models",
+      "source_url": "https://arxiv.org/abs/2504.09135",
+      "year": 2025,
+      "published": "2025-04-12",
+      "venue": "International Conference on Artificial Intelligence and Statistics",
+      "citation_count": 8,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "In real-world applications of large language models, outputs are often required to be confined: selecting items from predefined product or document sets, generating phrases that comply with safety standards, or conforming to specialized formatting styles. To control the generation, constrained decoding has been widely adopted. However, existing prefix-tree-based constrained decoding is inefficient under GPU-based model inference paradigms, and it introduces unintended biases into the output distribution. This paper introduces Dynamic Importance Sampling for Constrained Decoding (DISC) with GPU-based Parallel Prefix-Verification (PPV), a novel algorithm that leverages dynamic importance sampling to achieve theoretically guaranteed asymptotic unbiasedness and overcomes the inefficiency of prefix-tree. Extensive experiments demonstrate the superiority of our method over existing methods in both efficiency and output quality. These results highlight the potential of our methods to improve constrained generation in applications where adherence to specific constraints is essential.",
+      "identifiers": [
+        "SemanticScholar:7ef4386438c2056368f5f91f8be4ecf315cf8740"
+      ],
+      "semantic_scholar_id": "7ef4386438c2056368f5f91f8be4ecf315cf8740",
+      "canonical_id": "arXiv:2504.09135",
+      "arxiv_id": "2504.09135",
+      "doi": "10.48550/arXiv.2504.09135",
+      "authors": [
+        "Hao-Tian Ye",
+        "Himanshu Jain",
+        "Chong You",
+        "A. Suresh",
+        "Hao-Wei Lin",
+        "James Y. Zou",
+        "Felix X. Yu"
+      ],
+      "priority": 8,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 8,
+        "citation_count": 8,
+        "total": 8,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 608,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "One Jump Is All You Need: Short-Cutting Transformers for Early Exit Prediction with One Jump to Fit All Exit Levels",
+      "source_url": "https://arxiv.org/abs/2504.13984",
+      "year": 2025,
+      "published": "2025-04-18",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "To reduce the time and computational costs of inference of large language models, there has been interest in parameter-efficient low-rank early-exit casting of transformer hidden-representations to final-representations. Such low-rank short-cutting has been shown to outperform identity shortcuts at early model stages while offering parameter-efficiency in shortcut jumps. However, current low-rank methods maintain a separate early-exit shortcut jump to final-representations for each transformer intermediate block-level during inference. In this work, we propose selection of a single One-Jump-Fits-All (OJFA) low-rank shortcut that offers over a 30x reduction in shortcut parameter costs during inference. We show that despite this extreme reduction, our OJFA choice largely matches the performance of maintaining multiple shortcut jumps during inference and offers stable precision from all transformer block-levels for GPT2-XL, Phi3-Mini and Llama2-7B transformer models.",
+      "identifiers": [
+        "SemanticScholar:5336f5d695c2fe9470584078cc95b301d4987421"
+      ],
+      "semantic_scholar_id": "5336f5d695c2fe9470584078cc95b301d4987421",
+      "canonical_id": "arXiv:2504.13984",
+      "arxiv_id": "2504.13984",
+      "doi": "10.48550/arXiv.2504.13984",
+      "authors": [
+        "Amrit Diggavi Seshadri"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 602,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2506.01151",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2506.01151",
+        "id:SemanticScholar:d471824f973a9c79cbdbd57960646b4875ed1c99",
+        "id:arXiv:2506.01151",
+        "title:earleydriven dynamic pruning for efficient structured decoding",
+        "url:https://arxiv.org/abs/2506.01151"
+      ],
+      "record": {
+        "title": "Earley-Driven Dynamic Pruning for Efficient Structured Decoding",
+        "source_url": "https://arxiv.org/abs/2506.01151",
+        "year": 2025,
+        "published": "2025-06-01",
+        "venue": "International Conference on Machine Learning",
+        "citation_count": 7,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Large Language Models (LLMs) have shown remarkable capabilities, yet ensuring their outputs conform to strict structural or grammatical constraints remains challenging, which is critical in function calls and domain-specific language (DSL) generation. Constrained decoding with context-free grammar is a flexible approach to guarantee LLMs' adherence to a specific format by dynamically building a token logits mask. However, creating this mask requires checking the validity of all tokens in the LLM vocabulary at every decoding step, which often incurs significant overheads in existing constrained decoding engines. To address this challenge, we propose $\\textbf{ZapFormat}$, a novel $\\textbf{dynamic pruning}$ strategy based on the Earley algorithm that identifies and eliminates invalid or redundant Earley states in real-time, significantly reducing memory occupation of the Earley algorithm's states. This further enables us to use a state cache to speed up structured generations on a large number of queries. We implemented ZapFormat in a new constrained decoding engine called Formatron which also incorporates existing optimizations. Through comprehensive experiments on structured generation tasks, including JSON generation, JSON Schema validation, and semantic parsing, we demonstrate that Formatron not only $\\textbf{consistently maintains}$ high-precision compliant outputs but also achieves $\\textbf{significant improvements}$ in inference speed up to 2x compared to state-of-the-art implementations. More importantly, Formatron is generally applicable across various LLM architectures. We release Formatron as open source at https://github.com/Dan-wanna-M/formatron.",
+        "identifiers": [
+          "SemanticScholar:d471824f973a9c79cbdbd57960646b4875ed1c99"
+        ],
+        "semantic_scholar_id": "d471824f973a9c79cbdbd57960646b4875ed1c99",
+        "canonical_id": "arXiv:2506.01151",
+        "arxiv_id": "2506.01151",
+        "doi": "10.48550/arXiv.2506.01151",
+        "authors": [
+          "Xintong Sun",
+          "Chi Wei",
+          "Ming-Hao Tian",
+          "Shi-Wen Ni"
+        ],
+        "priority": 17,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 10,
+          "citations": 7,
+          "citation_count": 7,
+          "total": 17,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 558,
+          "matched_prestigious_venue": "International Conference on Machine Learning"
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2606.09879",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2606.09879",
+        "id:SemanticScholar:cb01c57bbd67a8f1bc67d1b605801e2211ab8486",
+        "id:arXiv:2606.09879",
+        "title:operator fusion for llm inference on the tensix architecture",
+        "url:https://arxiv.org/abs/2606.09879"
+      ],
+      "record": {
+        "title": "Operator Fusion for LLM Inference on the Tensix Architecture",
+        "source_url": "https://arxiv.org/abs/2606.09879",
+        "year": 2026,
+        "published": "2026-06-03",
+        "venue": "International Conference on Intelligent Computing",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "This study addresses on-device inference bottlenecks of Transformer models on Tenstorrent's Tensix architecture and proposes an operator fusion strategy that enhances data locality. RMSNorm is fused with matrix multiplication in self-attention and in the FFN, enabling back-to-back execution of memory-bound and compute-bound operators in on-chip SRAM to significantly reduce DRAM reads/writes of intermediate results and scheduling overhead. To support multi-core parallelism, a NoC-based multicast mechanism is leveraged in which row/column master nodes efficiently distribute inputs and weights across the core mesh, alleviating DRAM bandwidth contention. Experiments on the Wormhole platform with Qwen2.5-0.5B, Qwen3-0.6B, and Qwen3-4B show up to 37.44% latency reduction for attention and 15.89% for MLP, with up to 7.91% reduction per decoder layer, while Pearson Correlation Coefficient (PCC) remains above 98.75%, confirming significant end-to-end efficiency gains under numerical consistency.",
+        "identifiers": [
+          "SemanticScholar:cb01c57bbd67a8f1bc67d1b605801e2211ab8486"
+        ],
+        "semantic_scholar_id": "cb01c57bbd67a8f1bc67d1b605801e2211ab8486",
+        "canonical_id": "arXiv:2606.09879",
+        "arxiv_id": "2606.09879",
+        "doi": "10.48550/arXiv.2606.09879",
+        "authors": [
+          "Qingbo Wu",
+          "Kevin Y. Li",
+          "Wenzhu Wang",
+          "Jie Yu",
+          "Rui-An Zhang",
+          "Lili Liu"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 191,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2610.28385",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2610.28385",
+        "id:SemanticScholar:c52c63466868b1385d999fc35857ee6ad883c4f8",
+        "id:arXiv:2610.28385",
+        "title:race ropealigned attention compression based on querykey activation energies",
+        "url:https://arxiv.org/abs/2610.28385"
+      ],
+      "record": {
+        "title": "RACE: RoPE-Aligned Attention Compression Based on Query-Key Activation Energies",
+        "source_url": "https://arxiv.org/abs/2610.28385",
+        "year": 2026,
+        "published": "2026-10-20",
+        "venue": "arXiv.org",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Head-dimension compression can reduce the memory required by the key-value (KV) cache, but existing methods often reconstruct full-dimensional representations during inference, adding significant decoding FLOPs overhead. We formalize the design considerations for converting pretrained attention into a natively reduced-dimensional form that reduces both KV-cache storage and attention computation using a calibration set. Specifically, we consider reductions that (1) apply a shared projection to queries and keys so that they remain in a common reduced feature space, (2) derive this projection jointly from query and key activations to better preserve their interaction, and (3) are compatible with the pretrained RoPE transformation. To obtain a reconstruction-free realization of this reduction, we restrict it to coordinate selection and theoretically show that RoPE compatibility then holds if and only if complete rotary pairs are retained. Building on this characterization, we introduce RACE, a post-training method that selects rotary pairs using their joint query-key activation energy. We theoretically show that this criterion minimizes a separable, calibration-dependent upper bound on post-RoPE query-key product approximation error. The resulting reductions are folded into the model weights and require neither runtime reconstruction nor specialized kernels. Across three model families and different compression levels, RACE outperforms structured pruning and remains competitive with reconstruction-based methods on language-modeling, zero-shot, and long-context tasks. At 50% KV-cache retention and 256K context, RACE reduces total inference FLOPs by 47.8%, yielding 1.79x higher throughput, 43.2% lower time-to-first-token (TTFT), and 28.1% lower allocated GPU memory in comparison to an uncompressed model.",
+        "identifiers": [
+          "SemanticScholar:c52c63466868b1385d999fc35857ee6ad883c4f8"
+        ],
+        "semantic_scholar_id": "c52c63466868b1385d999fc35857ee6ad883c4f8",
+        "canonical_id": "arXiv:2610.28385",
+        "arxiv_id": "2610.28385",
+        "doi": "10.48550/arXiv.2610.28385",
+        "authors": [
+          "Irene Tenison",
+          "Abdulrahman Alabdulkareem",
+          "D. Weidele",
+          "Nima Dehmamy",
+          "D. Gutfreund"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 52,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.07217",
+      "identity_tokens": [
+        "id:SemanticScholar:fc14b234ce610f1f39ab14291658d4419f03d443",
+        "id:arXiv:2611.07217",
+        "title:tilequant tile as the precisionallocation unit for llm mixedprecision posttraining quantization",
+        "url:https://arxiv.org/abs/2611.07217"
+      ],
+      "record": {
+        "title": "TileQuant: Tile as the Precision-Allocation Unit for LLM Mixed-Precision Post-Training Quantization",
+        "source_url": "https://arxiv.org/abs/2611.07217",
+        "year": 2026,
+        "published": "2026-11-04",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Post-training quantization (PTQ) reduces large language model (LLM) deployment costs, but preserving quality requires accounting for uneven weight sensitivity. Uniform PTQ uses one weight bit-width, importance-aware PTQ adjusts scales or reconstructs weights within that width, and column-wise mixed precision retains selected columns at higher precision. However, sensitivity varies within columns, so whole-column retention also protects less sensitive weights, while runtime outlier detection adds decoding overhead. We therefore introduce TileQuant, a training-free framework that assigns precision to hardware-aligned 2D weight tiles. Offline calibration provides input-activation-aware scoring from forward statistics for lower calibration cost and gradient-informed scoring from loss sensitivity for stronger quality preservation. Within each projection's retention budget, the highest-scoring tiles remain at 16-bit and the rest use 8-bit. The resulting map guides reconstruction into compact weight buffers, which the kernel reuses for native integer and 16-bit computation with local accumulation to reduce memory traffic. Experiments show that TileQuant reaches 2.66x the original model's generation throughput. Across language modeling, reasoning, long-context retrieval, and question answering, it preserves quality and surpasses quantized and original models on multiple tasks. These results support selecting precision units that capture local sensitivity while enabling efficient hardware execution. The implementation is: https://github.com/HanzhiZhang-Ulrica/TileQuant",
+        "identifiers": [
+          "SemanticScholar:fc14b234ce610f1f39ab14291658d4419f03d443"
+        ],
+        "semantic_scholar_id": "fc14b234ce610f1f39ab14291658d4419f03d443",
+        "canonical_id": "arXiv:2611.07217",
+        "arxiv_id": "2611.07217",
+        "authors": [
+          "Han-Zhi Zhang",
+          "Qiao Zhang",
+          "Qing-Lei Cao",
+          "Heng Fan",
+          "Yan Huang",
+          "Ke-Wei Sha",
+          "Yun-He Feng"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 37,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2504.09135",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2504.09135",
+        "id:SemanticScholar:7ef4386438c2056368f5f91f8be4ecf315cf8740",
+        "id:arXiv:2504.09135",
+        "title:efficient and asymptotically unbiased constrained decoding for large language models",
+        "url:https://arxiv.org/abs/2504.09135"
+      ],
+      "record": {
+        "title": "Efficient and Asymptotically Unbiased Constrained Decoding for Large Language Models",
+        "source_url": "https://arxiv.org/abs/2504.09135",
+        "year": 2025,
+        "published": "2025-04-12",
+        "venue": "International Conference on Artificial Intelligence and Statistics",
+        "citation_count": 8,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "In real-world applications of large language models, outputs are often required to be confined: selecting items from predefined product or document sets, generating phrases that comply with safety standards, or conforming to specialized formatting styles. To control the generation, constrained decoding has been widely adopted. However, existing prefix-tree-based constrained decoding is inefficient under GPU-based model inference paradigms, and it introduces unintended biases into the output distribution. This paper introduces Dynamic Importance Sampling for Constrained Decoding (DISC) with GPU-based Parallel Prefix-Verification (PPV), a novel algorithm that leverages dynamic importance sampling to achieve theoretically guaranteed asymptotic unbiasedness and overcomes the inefficiency of prefix-tree. Extensive experiments demonstrate the superiority of our method over existing methods in both efficiency and output quality. These results highlight the potential of our methods to improve constrained generation in applications where adherence to specific constraints is essential.",
+        "identifiers": [
+          "SemanticScholar:7ef4386438c2056368f5f91f8be4ecf315cf8740"
+        ],
+        "semantic_scholar_id": "7ef4386438c2056368f5f91f8be4ecf315cf8740",
+        "canonical_id": "arXiv:2504.09135",
+        "arxiv_id": "2504.09135",
+        "doi": "10.48550/arXiv.2504.09135",
+        "authors": [
+          "Hao-Tian Ye",
+          "Himanshu Jain",
+          "Chong You",
+          "A. Suresh",
+          "Hao-Wei Lin",
+          "James Y. Zou",
+          "Felix X. Yu"
+        ],
+        "priority": 8,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 8,
+          "citation_count": 8,
+          "total": 8,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 608,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2504.13984",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2504.13984",
+        "id:SemanticScholar:5336f5d695c2fe9470584078cc95b301d4987421",
+        "id:arXiv:2504.13984",
+        "title:one jump is all you need shortcutting transformers for early exit prediction with one jump to fit all exit levels",
+        "url:https://arxiv.org/abs/2504.13984"
+      ],
+      "record": {
+        "title": "One Jump Is All You Need: Short-Cutting Transformers for Early Exit Prediction with One Jump to Fit All Exit Levels",
+        "source_url": "https://arxiv.org/abs/2504.13984",
+        "year": 2025,
+        "published": "2025-04-18",
+        "venue": "arXiv.org",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "To reduce the time and computational costs of inference of large language models, there has been interest in parameter-efficient low-rank early-exit casting of transformer hidden-representations to final-representations. Such low-rank short-cutting has been shown to outperform identity shortcuts at early model stages while offering parameter-efficiency in shortcut jumps. However, current low-rank methods maintain a separate early-exit shortcut jump to final-representations for each transformer intermediate block-level during inference. In this work, we propose selection of a single One-Jump-Fits-All (OJFA) low-rank shortcut that offers over a 30x reduction in shortcut parameter costs during inference. We show that despite this extreme reduction, our OJFA choice largely matches the performance of maintaining multiple shortcut jumps during inference and offers stable precision from all transformer block-levels for GPT2-XL, Phi3-Mini and Llama2-7B transformer models.",
+        "identifiers": [
+          "SemanticScholar:5336f5d695c2fe9470584078cc95b301d4987421"
+        ],
+        "semantic_scholar_id": "5336f5d695c2fe9470584078cc95b301d4987421",
+        "canonical_id": "arXiv:2504.13984",
+        "arxiv_id": "2504.13984",
+        "doi": "10.48550/arXiv.2504.13984",
+        "authors": [
+          "Amrit Diggavi Seshadri"
+        ],
+        "priority": 0,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 0,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 602,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:40e4cacd238758f49d139f67e40d1c61b4b7eb28730c6d1f749bbc1cfb82f632",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

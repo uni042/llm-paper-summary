@@ -1,0 +1,80 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-63696457f42eb37e-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-63696457f42e",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1145/3726302.3730338",
+    "DOI:10.23919/splitech65624.2025.11091727",
+    "arXiv:2506.02649"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 3,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": false,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "b668d006b7f8f0de5ee795723e49102fd57994ea",
+  "raw_search_result_count": 0,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 0,
+  "provider_progress": {
+    "requested_count": 3,
+    "status_counts": {
+      "allowed": 0,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 3,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-11T08:21:26.987635+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1145/3726302.3730338",
+      "status": "provider_error",
+      "lookup_route": "semantic_scholar_batch",
+      "error": "explicit identifier lookup failed: HTTP Error 429: "
+    },
+    {
+      "requested_id": "DOI:10.23919/splitech65624.2025.11091727",
+      "status": "provider_error",
+      "lookup_route": "semantic_scholar_batch",
+      "error": "explicit identifier lookup failed: HTTP Error 429: "
+    },
+    {
+      "requested_id": "arXiv:2506.02649",
+      "status": "provider_error",
+      "lookup_route": "semantic_scholar_batch",
+      "error": "explicit identifier lookup failed: HTTP Error 429: "
+    }
+  ],
+  "results": [],
+  "allowed_records": [],
+  "receipt": "sha256:98c7c5a35ba5f565f82b5132e55005c01fd2ef090acf3e2490ad8a7dd57f341e",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
