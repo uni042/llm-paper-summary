@@ -1,0 +1,225 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261212-latest-b01::chunk-0002-of-0002",
+  "origin": "discovery_latest_search",
+  "reference_main_sha": "914d9c40fc16e5698ce1700de3f1ed93601f254c",
+  "record_count": 14,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16928",
+      "identity_tokens": [
+        "arXiv:2612.16928"
+      ],
+      "title": "Dual-Column Tensor Parallelism for MoE Inference",
+      "reason": "MoE推論向けにアップ／ダウンプロジェクション双方を列方向に分割するDualColテンソル並列レイアウトを提案し、GEMM効率と通信オーバーラップを両立させる分散推論機構を示しているためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.16928",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16457",
+      "identity_tokens": [
+        "arXiv:2612.16457"
+      ],
+      "title": "Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving",
+      "reason": "ストレージへの重み転送トラフィックと推論トラフィックの競合をSLO駆動で調整する帯域スケジューリングUnisonを提案し、弾力的LLMサービングの容量拡張を扱うサービング機構への直接貢献が確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.16457",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16214",
+      "identity_tokens": [
+        "arXiv:2612.16214"
+      ],
+      "title": "FleetRSI: Scaling Recursive Self-Improvement for LLM Serving via Agent-GPU Disaggregation",
+      "reason": "再帰的自己改善エージェントによるLLMサービングエンジン最適化を、エージェントとGPUの分離で並列化するFleetRSIを提案し、サービング最適化基盤への直接的なシステム貢献が確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.16214",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16000",
+      "identity_tokens": [
+        "arXiv:2612.16000"
+      ],
+      "title": "SwiftReboot: Fast LLM Inference Engine Restart through Fine-Grained Resource Reuse",
+      "reason": "LLMサービングエンジンの再起動を資源所有権の外部化と細粒度再利用で高速化するSwiftRebootを提案し、推論エンジンの運用機構への直接貢献が確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.16000",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.15982",
+      "identity_tokens": [
+        "arXiv:2612.15982"
+      ],
+      "title": "Refit: Model- and Workload-Driven Reconfiguration of Cross-Vendor Clusters for Cost-Efficient LLM Serving",
+      "reason": "異ベンダークラスタ上でモデルとワークロードに応じたハードウェア再構成（チップ増減・相互接続の等級変更）をコスト効率の観点で扱うRefitを提案し、LLMサービング基盤の構成最適化への直接貢献が確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.15982",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.15731",
+      "identity_tokens": [
+        "arXiv:2612.15731"
+      ],
+      "title": "HeteroLLM: Efficient Deployment Framework for Fine-grained Disaggregated LLM Inference",
+      "reason": "プリフィル・デコード分離を超えた細粒度分離推論をGPUとFPGA等の異種ハードウェアへ展開するフレームワークHeteroLLMを提案し、分離型LLM推論の配置機構への直接貢献が確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.15731",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.16993",
+      "identity_tokens": [
+        "arXiv:2612.16993"
+      ],
+      "title": "From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM",
+      "reason": "nano-vLLMへMoE推論対応を追加する過程を形式検証のケーススタディとして扱う研究で、推論実装そのものより検証ワークフローの division of labor が主眼であり、推論システムへの直接貢献は薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2612.16993",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16088",
+      "identity_tokens": [
+        "arXiv:2612.16088"
+      ],
+      "title": "Alcor: CPU-Assisted Hot-Expert Load Balancing for Distributed MoE Inference",
+      "reason": "専門家並列MoEデコードでホット専門家の過負荷をCPU側へ退避させるAlcorを提案し、HBMに追加重みを置かずに負荷分散する分散MoE推論機構への直接貢献が確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.16088",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16084",
+      "identity_tokens": [
+        "arXiv:2612.16084"
+      ],
+      "title": "APRO-MoE: Adaptive Precision Offloading for Efficient SSD-backed MoE Serving",
+      "reason": "SSD退避型MoEサービング向けに低精度ベースを常駐させ精密化データだけをSSDから読む適応精度オフロードAPRO-MoEを提案し、ローカルMoE推論のメモリ階層機構への直接貢献が確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.16084",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.16864",
+      "identity_tokens": [
+        "arXiv:2612.16864"
+      ],
+      "title": "Tree-MSA: Eliminating Prefix Recomputation in Production-Scale Agent RL with MiniMax Sparse Attention",
+      "reason": "エージェントRLの学習時に共有プリフィックスの再計算を木構造で排除するTree-MSAは、プリフィックス共有という推論系技術を使うものの主目的が学習スループット改善であり、推論システムへの貢献は間接的なためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2612.16864",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.16421",
+      "identity_tokens": [
+        "arXiv:2612.16421"
+      ],
+      "title": "Beyond the Headers: Execution-Tested Hardware Documentation for Coding Agents",
+      "reason": "新興アクセラレータ向けにコーディングエージェントへハードウェア知識を供給するベンチマークとカタログの研究であり、LLM推論システムの機構への技術的貢献は要旨上確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2612.16421",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.16349",
+      "identity_tokens": [
+        "arXiv:2612.16349"
+      ],
+      "title": "Frame Attention: Frame-Aware Sparse Attention for Efficient Video Diffusion",
+      "reason": "ビデオ拡散Transformer向けのフレーム認識型スパース注意Frame Attentionの提案であり、注意機構の効率化ではあるが対象はビデオ拡散モデルの生成であり、LLM推論システムへの適用は要旨上確認できないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2612.16349",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16414",
+      "identity_tokens": [
+        "arXiv:2612.16414"
+      ],
+      "title": "FuseFlow: Mega Kernel system for General and Efficient Computation and Communication Overlapping",
+      "reason": "テンソル並列の分散LLM推論で通信とGEMMのオーバーラップ範囲を広げるメガカーネルシステムFuseFlowを提案し、AllReduceへの正規化融合など推論カーネル／通信機構への直接貢献が確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.16414",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.16276",
+      "identity_tokens": [
+        "arXiv:2612.16276"
+      ],
+      "title": "Cadence: Rethinking Real-Time Communication for Full-Duplex Omni-Model Interaction",
+      "reason": "全二重オムニモデルのリアルタイム通信スタックCadenceはモデルサービングとネットワーク転送の協調を含むが、主眼はリアルタイム通信であり、LLMサービング機構への貢献は部分的なためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2612.16276",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:20:00+09:00",
+      "last_checked_at": "2026-12-12T07:20:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "parent_run_key": "muse-20261212-latest-b01",
+  "chunk_index": 2,
+  "chunk_count": 2,
+  "source_record_count": 34
+}
