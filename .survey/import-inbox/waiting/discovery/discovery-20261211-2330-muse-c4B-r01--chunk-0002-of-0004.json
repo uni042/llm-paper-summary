@@ -1,0 +1,354 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261211-2330-c4B-r01::chunk-0002-of-0004",
+  "reference_main_sha": "e1ee0e2c7cb930180cad063d5703b921f73a57a8",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.11115",
+      "identity_tokens": [
+        "arXiv:2610.11115"
+      ],
+      "title": "Dynamics as Code: On Model Compression via Dynamic System",
+      "reason": "『Dynamics as Code: On Model Compression via Dynamic System』の要旨は「The escalating size of pretrained neural networks has rendered model compression a prerequisite for deployment…」という内容で、LLM推論との関連は認められるものの、貢献の中心が応用・学習過程・周辺機構に寄っており推論システムへの直接性が弱いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2610.11115",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T23:30:00+09:00",
+      "last_checked_at": "2026-12-11T23:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2409.00592-hyper-compression-model-compression-via-hyperfunction.md"
+      ],
+      "worklist_rank": 451
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.12002",
+      "identity_tokens": [
+        "arXiv:2610.12002"
+      ],
+      "title": "Agentic-TTT: Training test-time policy for test-time training",
+      "reason": "『Agentic-TTT: Training test-time policy for test-time training』の要旨は「Test-time training (TTT) adapts an LLM's parameters using signals derived from test inputs, and can make strik…」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2610.12002",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T23:30:00+09:00",
+      "last_checked_at": "2026-12-11T23:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2404.15159-mixlora-enhancing-large-language-models-fine-tuning-with-lora-based-mixt.md"
+      ],
+      "worklist_rank": 452
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2610.13605",
+      "identity_tokens": [
+        "arXiv:2610.13605"
+      ],
+      "title": "zip2zip++: Towards Inference-Time Token Compression with Minimal Quality Loss",
+      "reason": "『zip2zip++: Towards Inference-Time Token Compression with Minimal Quality Loss』の要旨は「Dynamic vocabularies built on-the-fly via Lempel-Ziv-Welch (LZW) compression let a language model represent th…」という内容で、LLM推論システムへの直接の技術的貢献が具体的に確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2610.13605",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T23:30:00+09:00",
+      "last_checked_at": "2026-12-11T23:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2506.01084-zip2zip-inference-time-adaptive-tokenization-via-online-compression.md"
+      ],
+      "worklist_rank": 453
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.15058",
+      "identity_tokens": [
+        "arXiv:2610.15058"
+      ],
+      "title": "The Optimal Decoder is Tilted Temperature",
+      "reason": "『The Optimal Decoder is Tilted Temperature』の要旨は「Larger sample budgets benefit from higher sampling temperatures in LLMs, but what temperature tuning optimizes…」という内容で、LLM推論との関連は認められるものの、貢献の中心が応用・学習過程・周辺機構に寄っており推論システムへの直接性が弱いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2610.15058",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T23:30:00+09:00",
+      "last_checked_at": "2026-12-11T23:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+      ],
+      "worklist_rank": 454
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.16709",
+      "identity_tokens": [
+        "arXiv:2610.16709"
+      ],
+      "title": "Attention-Graph Curvature for the Verification of Mathematical Reasoning",
+      "reason": "『Attention-Graph Curvature for the Verification of Mathematical Reasoning』の要旨は「Language models have recently solved open Erdős problems and achieved gold-medal level performance on Internat…」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2610.16709",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T23:30:00+09:00",
+      "last_checked_at": "2026-12-11T23:30:00+09:00",
+      "linked_from": [
+        "papers/inference/04-conditional-computation/2025-2504.05419-reasoning-models-know-when-they-re-right-probing-hidden-states-for-self-.md"
+      ],
+      "worklist_rank": 455
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.17429",
+      "identity_tokens": [
+        "arXiv:2610.17429"
+      ],
+      "title": "Monarch-Muon: Structure-Aware Muon for Fast and Memory-Efficient Pretraining",
+      "reason": "『Monarch-Muon: Structure-Aware Muon for Fast and Memory-Efficient Pretraining』の要旨は「Training large language models is constrained by both wall-clock time and memory footprint, and recent matrix-…」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2610.17429",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T23:30:00+09:00",
+      "last_checked_at": "2026-12-11T23:30:00+09:00",
+      "linked_from": [
+        "papers/inference/16-weight-quantization-compression/2025-2506.02818-procrustesgpt-compressing-llms-with-structured-matrices-and-orthogonal-t.md"
+      ],
+      "worklist_rank": 456
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.18809",
+      "identity_tokens": [
+        "arXiv:2610.18809"
+      ],
+      "title": "Depth Memory",
+      "reason": "『Depth Memory』の要旨は「Residual connections propagate information through a network by additively accumulating layer outputs. Recentl…」という内容で、LLM推論との関連は認められるものの、貢献の中心が応用・学習過程・周辺機構に寄っており推論システムへの直接性が弱いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2610.18809",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T23:30:00+09:00",
+      "last_checked_at": "2026-12-11T23:30:00+09:00",
+      "linked_from": [
+        "papers/inference/20-linear-recurrent-language-models/2024-2412.06464-gated-delta-networks-improving-mamba2-with-delta-rule.md"
+      ],
+      "worklist_rank": 457
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.20359",
+      "identity_tokens": [
+        "arXiv:2610.20359"
+      ],
+      "title": "Closed-Form Optimal Weight Splitting for Matrix-Vector Multiply on Noisy In-Memory Accelerators",
+      "reason": "『Closed-Form Optimal Weight Splitting for Matrix-Vector Multiply on Noisy In-Memory Accelerators』の要旨は「Analog in-memory computing performs the matrix-vector multiplications of neural networks directly inside the m…」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2610.20359",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T23:30:00+09:00",
+      "last_checked_at": "2026-12-11T23:30:00+09:00",
+      "linked_from": [
+        "papers/inference/16-weight-quantization-compression/2025-2405.16406-spinquant-llm-quantization-with-learned-rotations.md"
+      ],
+      "worklist_rank": 458
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.21470",
+      "identity_tokens": [
+        "arXiv:2610.21470"
+      ],
+      "title": "Cross-Prompt Inference Mitigates Rare-Class Suppression in Imbalanced VLM Finetuning",
+      "reason": "『Cross-Prompt Inference Mitigates Rare-Class Suppression in Imbalanced VLM Finetuning』の要旨は「When a vision-language model is finetuned on class-imbalanced data, rare-class recall can fall well below the …」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2610.21470",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T23:30:00+09:00",
+      "last_checked_at": "2026-12-11T23:30:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2508.18265-internvl3-5-advancing-open-source-multimodal-models-in-versatility-reaso.md"
+      ],
+      "worklist_rank": 459
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.22924",
+      "identity_tokens": [
+        "arXiv:2610.22924"
+      ],
+      "title": "Sep-Latent: Separator Tokens as Natural Compression Anchors for Implicit Reasoning",
+      "reason": "『Sep-Latent: Separator Tokens as Natural Compression Anchors for Implicit Reasoning』の要旨は「Large Language Models (LLMs) have demonstrated remarkable success in complex reasoning through explicit Chain-…」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2610.22924",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T23:30:00+09:00",
+      "last_checked_at": "2026-12-11T23:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2502.21074-codi-compressing-chain-of-thought-into-continuous-space-via-self-distill.md"
+      ],
+      "worklist_rank": 460
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.25836",
+      "identity_tokens": [
+        "arXiv:2610.25836"
+      ],
+      "title": "Where RL Breaks: Localizing and Repairing Failures via Targeted Continued Pretraining",
+      "reason": "『Where RL Breaks: Localizing and Repairing Failures via Targeted Continued Pretraining』の要旨は「Reinforcement learning with verifiable rewards (RLVR) is widely used to improve reasoning in language models, …」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2610.25836",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T23:30:00+09:00",
+      "last_checked_at": "2026-12-11T23:30:00+09:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2025-2503.16419-stop-overthinking-a-survey-on-efficient-reasoning-for-large-language-mod.md"
+      ],
+      "worklist_rank": 462
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.29727",
+      "identity_tokens": [
+        "arXiv:2610.29727"
+      ],
+      "title": "Accept or Repair: Preserving Passage-Supported Answers in Contrastive Decoding",
+      "reason": "『Accept or Repair: Preserving Passage-Supported Answers in Contrastive Decoding』の要旨は「Large language models often answer from knowledge learned during training, even when a provided passage contra…」という内容で、LLM推論との関連は認められるものの、貢献の中心が応用・学習過程・周辺機構に寄っており推論システムへの直接性が弱いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2610.29727",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T23:30:00+09:00",
+      "last_checked_at": "2026-12-11T23:30:00+09:00",
+      "linked_from": [
+        "papers/inference/16-weight-quantization-compression/2026-2609.33887-faster-block-diffusion-serving-with-distribution-free-risk-guarantees.md"
+      ],
+      "worklist_rank": 465
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2610.32127",
+      "identity_tokens": [
+        "arXiv:2610.32127"
+      ],
+      "title": "MPQ: A Message-Passing View of Post-Training Quantization",
+      "reason": "『MPQ: A Message-Passing View of Post-Training Quantization』の要旨は「Post-training quantization (PTQ) is a key technique for efficiently deploying large language models, as it com…」という内容で、LLM推論システムへの直接の技術的貢献が具体的に確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2610.32127",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T23:30:00+09:00",
+      "last_checked_at": "2026-12-11T23:30:00+09:00",
+      "linked_from": [
+        "papers/inference/16-weight-quantization-compression/2025-2405.16406-spinquant-llm-quantization-with-learned-rotations.md"
+      ],
+      "worklist_rank": 466
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.34500",
+      "identity_tokens": [
+        "arXiv:2610.34500"
+      ],
+      "title": "CaliMem: Search-Efficient Data Agent via Calibrated Memory",
+      "reason": "『CaliMem: Search-Efficient Data Agent via Calibrated Memory』の要旨は「Data curation is a first-order design choice in machine learning, yet tailoring training data to a downstream …」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2610.34500",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T23:30:00+09:00",
+      "last_checked_at": "2026-12-11T23:30:00+09:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "worklist_rank": 467
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.37741",
+      "identity_tokens": [
+        "arXiv:2610.37741"
+      ],
+      "title": "Agentic Backdoors via Pretraining Poisoning",
+      "reason": "『Agentic Backdoors via Pretraining Poisoning』の要旨は「Large language models are pretrained on vast, uncurated corpora scraped from the public web. This creates a se…」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2610.37741",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T23:30:00+09:00",
+      "last_checked_at": "2026-12-11T23:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2505.00949-llama-nemotron-efficient-reasoning-models.md"
+      ],
+      "worklist_rank": 468
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.01940",
+      "identity_tokens": [
+        "arXiv:2611.01940"
+      ],
+      "title": "ReWY: Faster Backpropagation for Delta-Rule Attention - From 7 to 3 Matrix Multiplications",
+      "reason": "『ReWY: Faster Backpropagation for Delta-Rule Attention - From 7 to 3 Matrix Multiplications』の要旨は「Delta-rule linear attention underlies language models such as Kimi Linear and Qwen3-Next. Chunkwise implementa…」という内容で、LLM推論との関連は認められるものの、貢献の中心が応用・学習過程・周辺機構に寄っており推論システムへの直接性が弱いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2611.01940",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T23:30:00+09:00",
+      "last_checked_at": "2026-12-11T23:30:00+09:00",
+      "linked_from": [
+        "papers/inference/20-linear-recurrent-language-models/2024-2412.06464-gated-delta-networks-improving-mamba2-with-delta-rule.md"
+      ],
+      "worklist_rank": 470
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.02284",
+      "identity_tokens": [
+        "arXiv:2611.02284"
+      ],
+      "title": "SVD-Prune: Spectral Vision Token Pruning under Extreme Compression",
+      "reason": "『SVD-Prune: Spectral Vision Token Pruning under Extreme Compression』の要旨は「Vision-Language Models (VLMs) and Vision-Language-Action (VLA) models process hundreds of visual tokens, makin…」という内容で、LLM推論との関連は認められるものの、貢献の中心が応用・学習過程・周辺機構に寄っており推論システムへの直接性が弱いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2611.02284",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T23:30:00+09:00",
+      "last_checked_at": "2026-12-11T23:30:00+09:00",
+      "linked_from": [
+        "papers/inference/04-conditional-computation/2025-2503.02175-divprune-diversity-based-visual-token-pruning-for-large-multimodal-model.md"
+      ],
+      "worklist_rank": 471
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.04169",
+      "identity_tokens": [
+        "arXiv:2611.04169"
+      ],
+      "title": "Length Is Cheap, Competition Is Not: Attention Predicts Context Rot in Retrieval",
+      "reason": "『Length Is Cheap, Competition Is Not: Attention Predicts Context Rot in Retrieval』の要旨は「Why do language models fail on long inputs? The common answer is length. We show that, for retrieval, length i…」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2611.04169",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T23:30:00+09:00",
+      "last_checked_at": "2026-12-11T23:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2501.18795-rope-to-nope-and-back-again-a-new-hybrid-attention-strategy.md"
+      ],
+      "worklist_rank": 472
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.07453",
+      "identity_tokens": [
+        "arXiv:2611.07453"
+      ],
+      "title": "Latency-Aware Adaptive Best-of-$N$",
+      "reason": "『Latency-Aware Adaptive Best-of-$N$』の要旨は「Test-time compute (TTC) improves language model responses by spending additional computation at inference time…」という内容で、LLM推論との関連は認められるものの、貢献の中心が応用・学習過程・周辺機構に寄っており推論システムへの直接性が弱いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2611.07453",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T23:30:00+09:00",
+      "last_checked_at": "2026-12-11T23:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2410.20290-fast-best-of-n-decoding-via-speculative-rejection.md"
+      ],
+      "worklist_rank": 473
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.08433",
+      "identity_tokens": [
+        "arXiv:2611.08433"
+      ],
+      "title": "MedGraph: Maintaining Patient State with Graph Memory for Long-Term Medical Dialogue",
+      "reason": "『MedGraph: Maintaining Patient State with Graph Memory for Long-Term Medical Dialogue』の要旨は「LLM-based medical assistants that follow a patient across visits need a memory that keeps the patient's clinic…」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2611.08433",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T23:30:00+09:00",
+      "last_checked_at": "2026-12-11T23:30:00+09:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "worklist_rank": 474
+    }
+  ],
+  "parent_run_key": "muse-20261211-2330-c4B-r01",
+  "chunk_index": 2,
+  "chunk_count": 4,
+  "source_record_count": 80
+}

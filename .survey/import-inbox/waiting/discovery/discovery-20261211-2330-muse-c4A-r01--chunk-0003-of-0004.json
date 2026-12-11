@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261211-2330-c4A-r01::chunk-0003-of-0004",
+  "origin": "discovery_worklist",
+  "reference_main_sha": "e1ee0e2c7cb930180cad063d5703b921f73a57a8",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2403.18955",
+      "identity_tokens": [
+        "arXiv:2403.18955"
+      ],
+      "title": "Structurally Prune Anything: Any Architecture, Any Framework, Any Time",
+      "reason": "Structurally Prune Anythingは結合パラメータのパターンやフレームワークを越えて構造プルーニングを適用する汎用基盤だが、LLM推論に特化した機構は確認できないため。",
+      "source_url": "https://arxiv.org/abs/2403.18955",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T23:30:00+09:00",
+      "last_checked_at": "2026-12-11T23:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2301.00774-sparsegpt-massive-language-models-can-be-accurately-pruned-in-one-shot.md"
+      ],
+      "worklist_rank": 304
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2510.25784",
+      "identity_tokens": [
+        "arXiv:2510.25784"
+      ],
+      "title": "zFLoRA: Zero-Latency Fused Low-Rank Adapters",
+      "reason": "zFLoRAは推論時に最大2.5倍のオーバーヘッドとなるLoRAアダプタ計算を融合し遅延をほぼゼロにする手法で、複数アダプタ配備のLLM推論への直接貢献が確認できるため。",
+      "source_url": "https://arxiv.org/abs/2510.25784",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T23:30:00+09:00",
+      "last_checked_at": "2026-12-11T23:30:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "worklist_rank": 308
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2210.17540",
+      "identity_tokens": [
+        "arXiv:2210.17540"
+      ],
+      "title": "Agent-Time Attention for Sparse Rewards Multi-Agent Reinforcement Learning",
+      "reason": "Agent-Time Attentionはマルチエージェント強化学習の疎な報酬を再配分する補助損失モデルであり、学習手法であってLLM推論システムへの貢献は確認できないため。",
+      "source_url": "https://arxiv.org/abs/2210.17540",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T23:30:00+09:00",
+      "last_checked_at": "2026-12-11T23:30:00+09:00",
+      "linked_from": [
+        "papers/inference/13-sparse-attention/2021-2103.14636-a-practical-survey-on-faster-and-lighter-transformers.md"
+      ],
+      "worklist_rank": 312
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICGSP70553.2026.11682742",
+      "identity_tokens": [
+        "DOI:10.1109/ICGSP70553.2026.11682742"
+      ],
+      "title": "Underwater Formation Model-Guided Spectral Channel Attention Network for Underwater Image Enhancement",
+      "reason": "UFM-SCANetは水中画像の色ずれとぼけを物理モデル誘導のスペクトルチャネル注意で補正するモデルであり、画像強調応用であってLLM推論への貢献は確認できないため。",
+      "source_url": "https://doi.org/10.1109/ICGSP70553.2026.11682742",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T23:30:00+09:00",
+      "last_checked_at": "2026-12-11T23:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2405.21060-transformers-are-ssms-generalized-models-and-efficient-algorithms-throug.md"
+      ],
+      "worklist_rank": 330
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ICME66108.2026.11791344",
+      "identity_tokens": [
+        "DOI:10.1109/ICME66108.2026.11791344"
+      ],
+      "title": "HieraCompress: Token-Efficient Document Compression for Hierarchical Retrieval",
+      "reason": "HieraCompressは階層意味木で文書をトークン効率良く圧縮しRAG検索に使う手法だが、主対象は検索側の文書表現でありLLM推論機構への貢献は間接的なため。",
+      "source_url": "https://doi.org/10.1109/ICME66108.2026.11791344",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T23:30:00+09:00",
+      "last_checked_at": "2026-12-11T23:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2506.05167-ecorag-evidentiality-guided-compression-for-long-context-rag.md"
+      ],
+      "worklist_rank": 331
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICUFN69619.2026.11628731",
+      "identity_tokens": [
+        "DOI:10.1109/ICUFN69619.2026.11628731"
+      ],
+      "title": "RF-LiTE: An Ultra-Lightweight Linear-Attention Network for RSSI-Based Indoor Localization",
+      "reason": "RF-LiTEはRSSI指紋による屋内測位のための超軽量線形注意ネットワークであり、測位応用であってLLM推論システムへの貢献は確認できないため。",
+      "source_url": "https://doi.org/10.1109/ICUFN69619.2026.11628731",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T23:30:00+09:00",
+      "last_checked_at": "2026-12-11T23:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2202.08791-cosformer-rethinking-softmax-in-attention.md"
+      ],
+      "worklist_rank": 333
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/IPDPSW71298.2026.00026",
+      "identity_tokens": [
+        "DOI:10.1109/IPDPSW71298.2026.00026"
+      ],
+      "title": "Quantitative Characterization of Host-Initiated CUDA Memory Allocators: Performance, Fragmentation, and Concurrency Trade-offs",
+      "reason": "ホスト主導CUDAメモリアロケータの遅延・断片化・並行性をマイクロベンチで定量評価した研究で、GPU基盤の計測知見ではあるがLLM推論に特化した機構は確認できないため。",
+      "source_url": "https://doi.org/10.1109/IPDPSW71298.2026.00026",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T23:30:00+09:00",
+      "last_checked_at": "2026-12-11T23:30:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "worklist_rank": 334
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ISBI61048.2026.11515705",
+      "identity_tokens": [
+        "DOI:10.1109/ISBI61048.2026.11515705"
+      ],
+      "title": "3D DoseGLA: Gated Linear Attention with Wavelet-Domain Constraint for Efficient 3D Radiotherapy Dose Prediction",
+      "reason": "DoseGLAは放射線治療の3次元線量予測のためのゲート付き線形注意UNetであり、医療応用であってLLM推論システムへの貢献は確認できないため。",
+      "source_url": "https://doi.org/10.1109/ISBI61048.2026.11515705",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T23:30:00+09:00",
+      "last_checked_at": "2026-12-11T23:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2312.00752-mamba-selective-state-space-linear-time-inference.md"
+      ],
+      "worklist_rank": 335
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/ISCAS66217.2026.11562702",
+      "identity_tokens": [
+        "DOI:10.1109/ISCAS66217.2026.11562702"
+      ],
+      "title": "MPE: A Power-Efficient Edge-Device Mamba Processor with Multi-Dimensional Calculation-Compression Scheme",
+      "reason": "MPEはMambaモデルの推論向けに相関の低い割当てプルーニングと多次元計算圧縮を備えた低消費電力エッジプロセッサであり、LLM系モデルのオンデバイス推論への具体的貢献が確認できるため。",
+      "source_url": "https://doi.org/10.1109/ISCAS66217.2026.11562702",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T23:30:00+09:00",
+      "last_checked_at": "2026-12-11T23:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2312.00752-mamba-selective-state-space-linear-time-inference.md"
+      ],
+      "worklist_rank": 336
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/JSEN.2026.3662196",
+      "identity_tokens": [
+        "DOI:10.1109/JSEN.2026.3662196"
+      ],
+      "title": "SL0-Net: Fractal Dimension-Guided Adaptive Compressed Sensing via Deep Unfolding With Measurement-Injection Cross Attention",
+      "reason": "SL0-Netは圧縮センシングの画像再構成のための深層展開ネットワークであり、画像再構成応用であってLLM推論システムへの貢献は確認できないため。",
+      "source_url": "https://doi.org/10.1109/JSEN.2026.3662196",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T23:30:00+09:00",
+      "last_checked_at": "2026-12-11T23:30:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2401.09670-distserve-disaggregating-prefill-decoding-goodput.md"
+      ],
+      "worklist_rank": 339
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/LCA.2026.3735038",
+      "identity_tokens": [
+        "DOI:10.1109/LCA.2026.3735038"
+      ],
+      "title": "FlexNM: A Fully Flexible SpMM Accelerator for N:M Structured Sparsity",
+      "reason": "FlexNMはN:M構造疎性に完全柔軟対応するSpMMアクセラレータで、Transformerワークロードの最適な疎性パターンをハード再設計なしに加速でき、具体的貢献が確認できるため。",
+      "source_url": "https://doi.org/10.1109/LCA.2026.3735038",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T23:30:00+09:00",
+      "last_checked_at": "2026-12-11T23:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2301.00774-sparsegpt-massive-language-models-can-be-accurately-pruned-in-one-shot.md"
+      ],
+      "worklist_rank": 340
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/PRMVAI70103.2026.11605883",
+      "identity_tokens": [
+        "DOI:10.1109/PRMVAI70103.2026.11605883"
+      ],
+      "title": "PolarMamba: A Multi-Directional Polar-Aware Mamba Network with Coordinate Attention and Hybrid Gradient Loss for Arctic Sea Ice Concentration Forecasting",
+      "reason": "PolarMambaは北極海氷濃度予測のための極座標配慮Mambaネットワークであり、気象応用であってLLM推論システムへの貢献は確認できないため。",
+      "source_url": "https://doi.org/10.1109/PRMVAI70103.2026.11605883",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T23:30:00+09:00",
+      "last_checked_at": "2026-12-11T23:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2312.00752-mamba-selective-state-space-linear-time-inference.md"
+      ],
+      "worklist_rank": 341
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/TCSI.2025.3624065",
+      "identity_tokens": [
+        "DOI:10.1109/TCSI.2025.3624065"
+      ],
+      "title": "An Energy Efficient 4-bit SRAM Compute-in-Memory Macro With Tunable Reference Charge Injection SAR ADC",
+      "reason": "4ビットSRAM計算メモリマクロはCNN推論向けに符号大きさ形式の積和を電荷共有セルで実行する回路であり、推論ハードの要素技術だが対象がCNNでLLMへの直接性は薄いため。",
+      "source_url": "https://doi.org/10.1109/TCSI.2025.3624065",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T23:30:00+09:00",
+      "last_checked_at": "2026-12-11T23:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2403.14123-ai-and-memory-wall.md"
+      ],
+      "worklist_rank": 343
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/TMC.2026.3723365",
+      "identity_tokens": [
+        "DOI:10.1109/TMC.2026.3723365"
+      ],
+      "title": "Efficient VLM Inference System With LoRA Adapters at the Edge",
+      "reason": "エッジ向けVLM推論システムがLoRAアダプタの異種バッチングのパディング浪費とモード切替の競合を解消し、多様な専門能力を同時提供するサービングへの直接貢献が確認できるため。",
+      "source_url": "https://doi.org/10.1109/TMC.2026.3723365",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T23:30:00+09:00",
+      "last_checked_at": "2026-12-11T23:30:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2407.00079-mooncake-kvcache-centric-disaggregated-architecture.md"
+      ],
+      "worklist_rank": 345
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ijcnn69854.2026.11728438",
+      "identity_tokens": [
+        "DOI:10.1109/ijcnn69854.2026.11728438"
+      ],
+      "title": "Agentic Memory Tagging: Scalable Yet Stable Indexing for Long-Term Memory",
+      "reason": "エージェント記憶タグ付けはLLMエージェントの長期メモリに安定した索引構造を持たせる学習不要枠組みだが、対象はエージェントの外部メモリ管理であり推論基盤への貢献は間接的なため。",
+      "source_url": "https://doi.org/10.1109/ijcnn69854.2026.11728438",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T23:30:00+09:00",
+      "last_checked_at": "2026-12-11T23:30:00+09:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "worklist_rank": 348
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1145/3770743.3804195",
+      "identity_tokens": [
+        "DOI:10.1145/3770743.3804195"
+      ],
+      "title": "Foundry-SRAM-Compatible Compute-Near-Memory Macro for Microscaled Block-FP in 12-nm CMOS",
+      "reason": "MANTISはFP8スケーリングをデジタル側で適用しつつ整数積和をアナログ電荷領域で行うSRAM互換計算ニアメモリマクロで、大規模Transformerの低精度推論への具体的貢献が確認できるため。",
+      "source_url": "https://doi.org/10.1145/3770743.3804195",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T23:30:00+09:00",
+      "last_checked_at": "2026-12-11T23:30:00+09:00",
+      "linked_from": [
+        "papers/inference/12-moe-parallelism-communication/2025-2502.19811-comet-fine-grained-computation-communication-overlapping-for-mixture-of-experts.md"
+      ],
+      "worklist_rank": 353
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3803803",
+      "identity_tokens": [
+        "DOI:10.1145/3803803"
+      ],
+      "title": "Reliable Batch-Sequential Model Editing via Enhanced Editing Anchor Compression",
+      "reason": "バッチ逐次モデル編集の信頼性を編集アンカー圧縮で高める研究であり、圧縮は編集の保持機構の一部で主目的は知識編集であって推論システムへの貢献は確認できないため。",
+      "source_url": "https://doi.org/10.1145/3803803",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T23:30:00+09:00",
+      "last_checked_at": "2026-12-11T23:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2203.14680-transformer-feed-forward-layers-build-predictions-by-promoting-concepts-.md"
+      ],
+      "worklist_rank": 357
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3838806",
+      "identity_tokens": [
+        "DOI:10.1145/3838806"
+      ],
+      "title": "A Cache Modeling Framework for Accelerator Systems",
+      "reason": "アクセラレータ向けキャッシュモデリング枠組みはノンブロッキングキャッシュの構成探索を高速化するが、対象は汎用アクセラレータ設計でありLLM推論への直接性は薄いため。",
+      "source_url": "https://doi.org/10.1145/3838806",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T23:30:00+09:00",
+      "last_checked_at": "2026-12-11T23:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2301.00774-sparsegpt-massive-language-models-can-be-accurately-pruned-in-one-shot.md"
+      ],
+      "worklist_rank": 360
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3849815",
+      "identity_tokens": [
+        "DOI:10.1145/3849815"
+      ],
+      "title": "The GPU Resilience Lottery: Understanding and Taming Real-World Hardware Errors in Heterogeneous AI Infrastructure",
+      "reason": "GPUレジリエンス宝くじは異種AI基盤の実ハードウェアエラーを分析し resilientなGPU選択へつなげる研究で、基盤運用の知見ではあるが推論機構自体への貢献は間接的なため。",
+      "source_url": "https://doi.org/10.1145/3849815",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T23:30:00+09:00",
+      "last_checked_at": "2026-12-11T23:30:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2401.00134-unicron-economizing-self-healing-llm-training-at-scale.md"
+      ],
+      "worklist_rank": 361
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2026.findings-acl.576",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2026.findings-acl.576"
+      ],
+      "title": "CoDA: Restoring Contextual Dominance via Copy-Encouraged Attention Intervention for Mitigating RAG Hallucinations",
+      "reason": "CoDAはRAG幻覚を残差ストリーム内の情報ルーティング不均衡として分析しコピー奨励注意介入で直すが、主目的は生成品質であり推論システムの効率への貢献は薄いため。",
+      "source_url": "https://doi.org/10.18653/v1/2026.findings-acl.576",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T23:30:00+09:00",
+      "last_checked_at": "2026-12-11T23:30:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2203.14680-transformer-feed-forward-layers-build-predictions-by-promoting-concepts-.md"
+      ],
+      "worklist_rank": 363
+    }
+  ],
+  "parent_run_key": "muse-20261211-2330-c4A-r01",
+  "chunk_index": 3,
+  "chunk_count": 4,
+  "source_record_count": 80
+}
