@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-08911c6102b61747-border-011",
+  "operation": "mark_borderline",
+  "canonical_id": "arXiv:2510.06949",
+  "reason": "要旨冒頭が示す本論文固有の内容は「The self-attention mechanism, while foundational to modern Transformer architectures, suffers from a critical inefficiency: it frequently allocates substantial attention to redundant or noisy context.」であり、推論の実行効率・メモリ・スケジューリング・圧縮等の観点でLLM推論システムと関連する要素を含むものの、対象が汎用DNN／特定応用モデル／周辺機構に寄るか、LLM推論への直接の適用が要旨だけでは確認できず、即Researchの根拠としては弱いためborderlineとする。",
+  "title": "Grouped Differential Attention",
+  "identity_tokens": [
+    "arXiv:2510.06949"
+  ],
+  "linked_from": [],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-08911c6102b6",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}
