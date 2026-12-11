@@ -69,6 +69,11 @@
 
 ## 最新更新
 
+### 2026-12-12 — llama.cpp開発ビルド b13190まで／GPT-6.3 Astra
+
+- **llama.cpp開発ビルド b13155〜b13190（2026-12-11 UTC）**: VulkanのLIGHTNING_INDEXERをFP16非対応deviceへ対応させ1次元k_tile化でRADV比2〜3倍（条件付き値）、RPC serverでcustom opを実行しないsecurity / crash修正、ggml-cpuのRVVによるF16 / F8_E4M3 dot product、DSpark Spark 2.5 model対応、macOS x64 release build廃止等。いずれもpre-releaseで、正式版はv1.1.1のまま。[llama.cpp](inference-engines/llama-cpp/)
+- **モデル新規公開1件**: GPT-6.3 Astra（2026-12-11、OpenAI、GPT-6世代の新flagship。音声・動画の直接知覚、persistent mode、API価格据え置き）。詳細はLLMリリース一覧側（llm-releases/openai-gpt.md）。あわせてOpenAI APIではGPT-5系（gpt-5 / mini / nano / pro）とo3系（o3 / o3-pro）が2026-12-11にshutdownした（推奨移行先はgpt-6.2-sol等）。その他の監視対象フレームワーク（vLLM v0.35.0 / SGLang v1.0.0 / TensorRT-LLM正式版v1.3.0（1.4系はrcのみ） / TensorRT Edge-LLM / Ollama v0.40.22 / ExLlamaV3 v1.7.2 / LightLLM / LMDeploy v0.18.0 / MLX・MLX-LM / ROCm / DeepSpeed / Megatron系 / torchtitan / HF Transformers）と、収録済みLLM系列（Qwen / DeepSeek / Gemma / Llama / Mistral / GLM / Kimi / MiniMax / Phi / Nemotron（nvidia） / Claude / Gemini / Grok / MiniCPM / StepFun / Liquid AI / Meta Muse / Recursive）に重要更新なし。Gemini APIのGemini 4向けcache書込み課金（2027-01-12開始予定の予告）は実施前の料金予告のため記録対象外とした。
+
 ### 2026-12-11 — llama.cpp開発ビルド b13154まで／ExLlamaV3 v1.7.2／Gemini Transcribe 1
 
 - **llama.cpp開発ビルド b13130〜b13154（2026-12-10 UTC）**: DeepSeek-V4.1（deepseek41）のprompt processing最適化とDSpark対応、DSV4 hc_pre / hc_postのBF16対応、qwen4expのPLE conv直接経路、moe-cacheのgraph内lookup / fill、VulkanのRDNA3 + RADV向けMMQ magic bias無効化（gemma-4-26B-A4B Q4_0のpp4096で526→567 tok/s、Radeon 890Mでの条件付き値）等。いずれもpre-releaseで、正式版はv1.1.1のまま。[llama.cpp](inference-engines/llama-cpp/)

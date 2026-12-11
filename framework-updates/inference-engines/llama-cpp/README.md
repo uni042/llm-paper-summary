@@ -100,6 +100,19 @@ b11888からb11912までの差分を追加。すべてpre-release開発ビルド
 
 一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b11901 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11905 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11909 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11910 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11912
 
+## 2026-12-11 — llama.cpp b13155〜b13190（開発ビルド）
+
+b13154の続き。開発ビルドは b13190（2026-12-11）まで進んだ（この帯でrelease tagの存在を確認したのは b13159・b13170・b13171・b13173・b13176・b13178・b13186・b13190）。いずれもpre-releaseの開発ビルドであり正式版ではない（正式版はv1.1.1のまま）。番号の範囲であって全番号にreleaseがある意味ではない。重要変更だけを拾う。
+
+- **Vulkan / Lightning Indexer**: FP16非対応deviceでもLIGHTNING_INDEXERを実行可能にし（b13171）、shaderはFLOAT16 / FLOAT_TYPEV4型を使い、k_tileを1次元配列化（RADVでは2次元layoutが2〜3倍遅かった。Radeon 890M / RX 580、f16 / f32・全K型でのrelease記載の条件付き値）。共有メモリ量も正確に計算するよう修正。あわせてAMD Vulkanのallreduce低速化（imported host memory起因）を修正し未使用のsync_fd経路を削除、ROPE / FILLへのBF16対応と一部fusionを追加。
+- **RPC（security / 安定性）**: custom opをRPC server上で実行しないよう変更（b13170）。client pointerをserverが解釈してcrashする経路を塞ぎ、custom opはunsupportedとして他backendで実行させる。
+- **CPU**: ggml-cpuにRISC-V Vector（RVV）によるF16 / F8_E4M3のdot productを追加（b13159。性能値は未公表）。
+- **model対応**: DSparkのSpark 2.5 model対応を追加（b13178、PR #34316）。
+- **その他backend**: ggml-zdnnでFlash AttentionのKVをタイル化（b13173）、Vulkan scalar Flash Attentionの狭いKV tile時の不具合修正（b13176）、OpenCLでq4_Kのgate/up GLU fusionが出力overflow時に融合しないよう修正（b13186）、qwen4expのSIGMOID→SCALE→DSV4_HC_POST chainのVulkan fusionを再有効化。
+- **配布変更**: macOS x64（Intel Mac）向けrelease buildを廃止し、release workflowとdownload linkから削除（b13190、PR #34402。sourceからのbuildは引き続き可能）。
+
+一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b13190 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13171 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13170 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13159 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13178
+
 ## 2026-12-10 — llama.cpp b13130〜b13154（開発ビルド）
 
 b13129の続き。開発ビルドは b13154（2026-12-10、確認時点〈2026-12-10 22:15 UTC〉で最新）まで進んだ（b13129→b13154の差分は25 commit。この帯でrelease tagが付いたのは b13132・b13137・b13138・b13141・b13144・b13145・b13146・b13150・b13151・b13152・b13154）。いずれもpre-releaseの開発ビルドであり正式版ではない（正式版はv1.1.1のまま）。番号の範囲であって全番号にreleaseがある意味ではない。重要変更だけを拾う。
