@@ -1,0 +1,1045 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261212-discA-r02",
+ "reference_main_sha": "914d9c40fc16e5698ce1700de3f1ed93601f254c",
+ "record_count": 69,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2508.16011",
+   "identity_tokens": [
+    "arXiv:2508.16011"
+   ],
+   "title": "HePGA: A Heterogeneous Processing-in-Memory based GNN Training Accelerator",
+   "reason": "ReRAMやFeFET等の異種PIMデバイスを3D統合しGNN層を適したデバイスへ写像するHePGAは推論も対象に含むが、主眼はGNN学習の加速でありLLM推論への適用は要旨で示されないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2508.16011",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 325
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2509.17317",
+   "identity_tokens": [
+    "arXiv:2509.17317"
+   ],
+   "title": "Scaling, Simplification, and Adaptation: Lessons from Pretraining on Machine-Translated Text",
+   "reason": "低資源言語のデータを機械翻訳で作りGPT-2を事前学習する際のスケーリングと適応をインドネシア語等で調べる研究であり、事前学習データの研究であって推論システムではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2509.17317",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 327
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.09295",
+   "identity_tokens": [
+    "arXiv:2510.09295"
+   ],
+   "title": "MaP: A Unified Framework for Reliable Evaluation of Pre-training Dynamics",
+   "reason": "事前学習中の評価不安定性を診断し学習ダイナミクスを信頼性高く測るMaPという評価枠組みであり、学習過程の測定が目的で推論システムへの貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2510.09295",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 328
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2511.10618",
+   "identity_tokens": [
+    "arXiv:2511.10618"
+   ],
+   "title": "Know Your Limits: Entropy Estimation Modeling for Compression and Generalization",
+   "reason": "言語のエントロピー下限に迫る圧縮としてエンコーダ拡張因果デコーダを提案し汎化を論じる研究であり、圧縮は言語モデリングの理論的尺度であって推論コストの削減機構ではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2511.10618",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 329
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.48550/arXiv.2506.09522",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2506.09522"
+   ],
+   "title": "Revisit What You See: Disclose Language Prior in Vision Tokens for Efficient Guided Decoding of LVLMs",
+   "reason": "大規模視覚言語モデルの視覚トークンに含まれる言語事前分布を明らかにし効率的な誘導デコードへつなげる研究でデコード効率と関わるが、要旨では解析が中心で推論システムとしての削減効果の具体化は薄いためborderlineとした。",
+   "source_url": "https://doi.org/10.48550/arXiv.2506.09522",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 392
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.48550/arXiv.2510.02561",
+   "identity_tokens": [
+    "DOI:10.48550/arXiv.2510.02561"
+   ],
+   "title": "Oracle-RLAIF: An Improved Fine-Tuning Framework for Multi-modal Video Models through Reinforcement Learning from Ranking Feedback",
+   "reason": "訓練済み報酬モデルの代わりにOracleランカーを使う動画VLMのRLAIFファインチューニング枠組みOracle-RLAIFであり、貢献は学習のフィードバック生成であって推論ではないためunrelatedとした。",
+   "source_url": "https://doi.org/10.48550/arXiv.2510.02561",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 393
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2105.00812",
+   "identity_tokens": [
+    "arXiv:2105.00812"
+   ],
+   "title": "Layer Reduction: Accelerating Conformer-Based Self-Supervised Model via Layer Consistency",
+   "reason": "パラメータ共有で生じる層一貫性を利用してConformer自己教師モデルの層を削減し加速するLayer Reductionは推論コストにも触れるが、対象は音声の特徴抽出モデルであり効果の中心はパラメータ削減のためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2105.00812",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 395
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2201.09676",
+   "identity_tokens": [
+    "arXiv:2201.09676"
+   ],
+   "title": "Accelerate Model Parallel Training by Using Efficient Graph Traversal Order in Device Placement",
+   "reason": "モデル並列学習のデバイス配置でグラフ走査順序を工夫して学習を加速する研究であり、対象は学習の配置最適化で推論の並列実行ではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2201.09676",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 396
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2204.08400",
+   "identity_tokens": [
+    "arXiv:2204.08400"
+   ],
+   "title": "Dynamic Network Adaptation at Inference",
+   "reason": "推論サービングのSLOに合わせ入力ごとの活性化スパース性を利用してノードをクエリ単位で動的に脱落させるSLO-Aware Neural Networksであり、遅延と精度の目標下で1.3〜56.7倍の高速化を示す推論実行機構のためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2204.08400",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 397
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2312.08538",
+   "identity_tokens": [
+    "arXiv:2312.08538"
+   ],
+   "title": "Contractive error feedback for gradient compression",
+   "reason": "分散学習や連合学習の通信効率化のため収縮型誤差フィードバックで勾配圧縮のメモリを抑えるConEFであり、対象は学習の勾配通信で推論ではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2312.08538",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 399
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2402.16470",
+   "identity_tokens": [
+    "arXiv:2402.16470"
+   ],
+   "title": "Unveiling Vulnerability of Self-Attention",
+   "reason": "事前学習言語モデルの自己注意が敵対的単語置換に脆弱であることを示す研究であり、モデルの頑健性分析であって推論システムの機構ではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2402.16470",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 400
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2405.16498",
+   "identity_tokens": [
+    "arXiv:2405.16498"
+   ],
+   "title": "On Sequential Maximum a Posteriori Inference for Continual Learning",
+   "reason": "逐次MAP推論として定式化した継続学習で過去損失の二次近似や神経近似による定着を行う研究であり、ここでの推論は統計的推論でLLMの推論実行とは無関係のためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2405.16498",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 401
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2410.15176",
+   "identity_tokens": [
+    "arXiv:2410.15176"
+   ],
+   "title": "Adaptive Pruning with Module Robustness Sensitivity: Balancing Compression and Robustness",
+   "reason": "敵対的摂動への層別感度MRSで枝刈り判断を駆動し圧縮と頑健性を両立させるMRPFはプルーニングとして推論圧縮に関わるが、主眼は敵対的頑健性の維持であり実証も画像分類に限るためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2410.15176",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 403
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2411.18092",
+   "identity_tokens": [
+    "arXiv:2411.18092"
+   ],
+   "title": "Training Noise Token Pruning",
+   "reason": "離散的なトークン脱落を連続ノイズで緩和して学習し推論時は離散に落とすTraining Noise Token PruningはViTのトークン削減として推論効率と関わるが、対象は視覚TransformerでありLLM推論への適用は示されないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2411.18092",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 404
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2412.08896",
+   "identity_tokens": [
+    "arXiv:2412.08896"
+   ],
+   "title": "LV-CadeNet: A Long-View Feature Convolution-Attention Fusion Encoder-Decoder Network for EEG/MEG Spike Analysis",
+   "reason": "EEG/MEGのてんかんスパイク解析のために長視野特徴と双極子パターンを捉えるLV-CadeNetであり、医療信号の診断支援モデルであってLLM推論システムへの貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2412.08896",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 405
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2504.14260",
+   "identity_tokens": [
+    "arXiv:2504.14260"
+   ],
+   "title": "Cross-attention for State-based model RWKV-7",
+   "reason": "線形複雑度のRWKV-7へ低ランク適応付きクロス注意CrossWKVを導入しテキスト画像生成の表現力を上げる研究で注意機構の改良ではあるが、目的は生成品質であり推論効率の実測は要旨で薄いためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2504.14260",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 407
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2505.14052",
+   "identity_tokens": [
+    "arXiv:2505.14052"
+   ],
+   "title": "Improved Methods for Model Pruning and Knowledge Distillation",
+   "reason": "R1等の大規模言語モデルを対象にプルーニングと知識蒸留の改良法を提案すると述べるが、要旨では機構の具体性や推論時の速度・メモリ効果の測定が乏しく即Researchの根拠が弱いためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2505.14052",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 408
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2505.17909",
+   "identity_tokens": [
+    "arXiv:2505.17909"
+   ],
+   "title": "NeuroTrails: Training with Dynamic Sparse Heads as the Key to Effective Ensembling",
+   "reason": "動的スパースな多ヘッド構造NeuroTrailsで単一網のままアンサンブル性能を得て推論資源も減らすと主張するが、対象は一般の深層学習のアンサンブルでありLLM推論での効果測定は要旨にないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2505.17909",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 409
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2507.00789",
+   "identity_tokens": [
+    "arXiv:2507.00789"
+   ],
+   "title": "OptiPrune: Boosting Prompt-Image Consistency with Attention-Guided Noise and Dynamic Token Selection",
+   "reason": "注意誘導の初期ノイズ最適化と類似度ベースのトークン枝刈りを組み合わせ資源制約下のテキスト画像拡散に備えるOptiPruneは推論トークン削減に関わるが、主目的はプロンプト整合の維持であり対象も画像生成に限るためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2507.00789",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 411
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2508.00604",
+   "identity_tokens": [
+    "arXiv:2508.00604"
+   ],
+   "title": "Composable OS Kernel Architectures for Autonomous Intelligence",
+   "reason": "自律知能のためにOSカーネルを適応的なAI統合アーキテクチャへ変える提案であり、概念的なカーネル設計であってLLM推論システムの具体的な実行機構は示されないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2508.00604",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 412
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2508.02291",
+   "identity_tokens": [
+    "arXiv:2508.02291"
+   ],
+   "title": "FAIR-Pruner: A Flexible Framework for Automatic Layer-Wise Pruning via Tolerance of Difference",
+   "reason": "除去候補と保護対象の重なりTolerance of Differenceで層ごとの枝刈り深さを自動配分するFAIR-Prunerは構造化プルーニングとして推論圧縮に関わるが、既定の実証は視覚モデルでありLLM推論への適用は示されないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2508.02291",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 413
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2509.15514",
+   "identity_tokens": [
+    "arXiv:2509.15514"
+   ],
+   "title": "MEC-Quant: Maximum Entropy Coding for Extremely Low Bit Quantization-Aware Training",
+   "reason": "極低ビット量子化で生じる表現バイアスを最大エントロピー符号化の目的で抑えるMEC-Quantは量子化と関わるが、機構は量子化認識学習の学習目的であり推論時の実行方式ではないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2509.15514",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 415
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2509.21835",
+   "identity_tokens": [
+    "arXiv:2509.21835"
+   ],
+   "title": "On the $\\epsilon$-Free Inference Complexity of Absorbing Discrete Diffusion",
+   "reason": "吸収型離散拡散の推論複雑性にイプシロンを含まない理論的解析を与える研究で生成の推論複雑性と関わるが、理論解析にとどまり推論システムの実装や効率化機構ではないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2509.21835",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 416
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2509.22261",
+   "identity_tokens": [
+    "arXiv:2509.22261"
+   ],
+   "title": "InfiMed-Foundation: Pioneering Advanced Multimodal Medical Models with Compute-Efficient Pre-Training and Multi-Stage Fine-Tuning",
+   "reason": "放射線学等の医療知識を持つ医療特化MLLMのInfiMed-Foundationを効率的継続事前学習で構築する研究であり、主目的は医療応用の性能で推論システムへの貢献は副次的のためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2509.22261",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 417
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2510.08341",
+   "identity_tokens": [
+    "arXiv:2510.08341"
+   ],
+   "title": "Post-Norm can Resharpen Attention",
+   "reason": "注意の分散による長さ汎化の劣化をPost-Normで再鋭化する機構を集合補完タスクで示す研究で注意機構の解析として関連するが、対象はアルゴリズム課題での汎化であり推論システムの効率評価はないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2510.08341",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 419
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.27364",
+   "identity_tokens": [
+    "arXiv:2510.27364"
+   ],
+   "title": "Fine-Tuning Open Video Generators for Cinematic Scene Synthesis: A Small-Data Pipeline with LoRA and Wan2.1 I2V",
+   "reason": "テレビ・映画制作向けにオープンな動画拡散Transformerを小データとLoRAでファインチューニングするパイプラインであり、映像制作の応用であって推論システムへの貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2510.27364",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 420
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2511.06679",
+   "identity_tokens": [
+    "arXiv:2511.06679"
+   ],
+   "title": "EONSim: An NPU Simulator for On-Chip Memory and Embedding Vector Operations",
+   "reason": "行列演算の性能モデルと埋め込みベクトル演算の詳細メモリ模擬を統合したNPUシミュレータEONSimは推論基盤の計測・設計探索に関わるが、対象は一般DNNの埋め込み演算でありLLM推論に特化した検証は薄いためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2511.06679",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 421
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2511.20151",
+   "identity_tokens": [
+    "arXiv:2511.20151"
+   ],
+   "title": "A Compact Hybrid Convolution--Frequency State Space Network for Learned Image Compression",
+   "reason": "学習型画像圧縮のために畳み込みと周波数状態空間ブロックを組み合わせたHCFSSNetであり、画像符号化タスクのモデル構築であってLLM推論の圧縮ではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2511.20151",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 423
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2512.05318",
+   "identity_tokens": [
+    "arXiv:2512.05318"
+   ],
+   "title": "To Think or Not to Think: The Hidden Cost of Meta-Training with Excessive CoT Examples",
+   "reason": "過剰なCoT例によるメタ学習が新規タスクの文脈内学習を損なう隠れコストを調べる研究であり、学習データの影響分析であって推論システムの機構ではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2512.05318",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 424
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2512.06990",
+   "identity_tokens": [
+    "arXiv:2512.06990"
+   ],
+   "title": "Utilizing Multi-Agent Reinforcement Learning with Encoder-Decoder Architecture Agents to Identify Optimal Resection Location in Glioblastoma Multiforme Patients",
+   "reason": "膠芽腫患者の診断と切除位置計画をCNN群と拡散モデル等のRL系で支援する医療AIであり、疾病治療の応用システムであってLLM推論システムへの貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2512.06990",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 425
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2512.12182",
+   "identity_tokens": [
+    "arXiv:2512.12182"
+   ],
+   "title": "TA-KAND: Two-stage Attention Triple Enhancement and U-KAN based Diffusion For Few-shot Knowledge Graph Completion",
+   "reason": "二段階注意で三つ組を強調しU-KAN拡散で少数ショットの知識グラフ補完を行うTA-KANDであり、知識グラフのリンク予測タスクが目的で推論システムへの貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2512.12182",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 427
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2512.22568",
+   "identity_tokens": [
+    "arXiv:2512.22568"
+   ],
+   "title": "Lessons from Neuroscience for AI: How integrating Actions, Compositional Structure and Episodic Memory could enable Safe, Interpretable and Human-Like AI",
+   "reason": "行動・構成構造・エピソード記憶の統合が安全で解釈可能なAIへつながると論じる神経科学からの教訓の論考であり、具体的な推論システム機構の提案はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2512.22568",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 428
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2512.22804",
+   "identity_tokens": [
+    "arXiv:2512.22804"
+   ],
+   "title": "MoR: Mixture Of Representations For Mixed-Precision Training",
+   "reason": "テンソル単位でFP8とBF16等の表現を動的に選ぶMoRは混合精度学習の枠組みであり、対象は学習の数値表現選択で推論時の量子化実行ではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2512.22804",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 429
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2204.03883",
+   "identity_tokens": [
+    "arXiv:2204.03883"
+   ],
+   "title": "Vision Transformers for Single Image Dehazing",
+   "reason": "単一画像の霞除去にVision Transformerを適用するDehazeFormer系の低水準視覚タスク研究であり、画像復元の応用であってLLM推論システムへの貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2204.03883",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 432
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2101.05783",
+   "identity_tokens": [
+    "arXiv:2101.05783"
+   ],
+   "title": "Persistent Anti-Muslim Bias in Large Language Models",
+   "reason": "GPT-3がムスリムと暴力を結び付ける等の宗教バイアスをプロンプト補完や類推で定量化した研究であり、モデルのバイアス評価であって推論システムへの貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2101.05783",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 435
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2206.11861",
+   "identity_tokens": [
+    "arXiv:2206.11861"
+   ],
+   "title": "Automatic Generation of Programming Exercises and Code Explanations Using Large Language Models",
+   "reason": "Codexでプログラミング演習とコード説明という学習教材を自動生成する可能性を探る研究であり、教育教材生成の応用であって推論システムへの貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2206.11861",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 436
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2103.10689",
+   "identity_tokens": [
+    "arXiv:2103.10689"
+   ],
+   "title": "Interpretable deep learning: interpretation, interpretability, trustworthiness, and beyond",
+   "reason": "深層モデルの解釈アルゴリズムとその評価指標を分類して概観する解釈可能性のサーベイであり、推論の実行効率やメモリ機構を扱うものではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2103.10689",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 437
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2201.05337",
+   "identity_tokens": [
+    "arXiv:2201.05337"
+   ],
+   "title": "A Survey of Controllable Text Generation Using Transformer-based Pre-trained Language Models",
+   "reason": "Transformer事前学習モデルによる制御可能テキスト生成の課題・手法・評価を整理するサーベイであり、生成の制御性が主題で推論システムへの技術的貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2201.05337",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 441
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2310.10844",
+   "identity_tokens": [
+    "arXiv:2310.10844"
+   ],
+   "title": "Survey of Vulnerabilities in Large Language Models Revealed by Adversarial Attacks",
+   "reason": "ジェイルブレイク等の敵対的攻撃に対するLLMの脆弱性と安全アライメントを概観するサーベイであり、安全性の整理であって推論実行の機構ではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2310.10844",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 443
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2302.11552",
+   "identity_tokens": [
+    "arXiv:2302.11552"
+   ],
+   "title": "Reduce, Reuse, Recycle: Compositional Generation with Energy-Based Diffusion Models and MCMC",
+   "reason": "エネルギーベース拡散モデルとMCMCで構成的生成を行うReduce, Reuse, Recycleの研究であり、生成モデリングの手法であって推論システムの効率機構ではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2302.11552",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 444
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2310.03026",
+   "identity_tokens": [
+    "arXiv:2310.03026"
+   ],
+   "title": "LanguageMPC: Large Language Models as Decision Makers for Autonomous Driving",
+   "reason": "LLMを自動運転の高レベル意思決定器として使いモデル予測制御と接続するLanguageMPCであり、運転判断の応用研究であって推論システムの機構ではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2310.03026",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 445
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:1911.07470",
+   "identity_tokens": [
+    "arXiv:1911.07470"
+   ],
+   "title": "Graph Transformer for Graph-to-Sequence Learning",
+   "reason": "関係符号化で遠距離ノード間の直接通信を可能にするGraph TransformerをAMRからのテキスト生成と統語ベース翻訳で評価する研究であり、グラフ変換タスクのモデル提案で推論効率が主題ではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/1911.07470",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 447
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:1702.07800",
+   "identity_tokens": [
+    "arXiv:1702.07800"
+   ],
+   "title": "On the Origin of Deep Learning",
+   "reason": "連合主義から現代の深層学習モデルまでの進化史を概観するレビューOn the Origin of Deep Learningであり、歴史的総説であって推論システムへの技術的貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/1702.07800",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 448
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2404.11457",
+   "identity_tokens": [
+    "arXiv:2404.11457"
+   ],
+   "title": "Bias and Unfairness in Information Retrieval Systems: New Challenges in the LLM Era",
+   "reason": "LLM統合後の情報検索システムに生じるバイアスと不公平を分布ミスマッチとして整理するサーベイであり、公平性の議論であって推論実行への貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2404.11457",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 449
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2402.16837",
+   "identity_tokens": [
+    "arXiv:2402.16837"
+   ],
+   "title": "Do Large Language Models Latently Perform Multi-Hop Reasoning?",
+   "reason": "LLMが橋渡しエンティティを潜在的に想起して多ホップ推論を行うかを内部活性で検証する分析研究であり、能力の機構解釈であって推論システムの実行を変えるものではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2402.16837",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 451
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2403.06634",
+   "identity_tokens": [
+    "arXiv:2403.06634"
+   ],
+   "title": "Stealing Part of a Production Language Model",
+   "reason": "ブラックボックスの本番言語モデルから埋め込み射影層を抽出するモデル窃取攻撃の研究であり、APIの安全性が主題であって推論システムの改善ではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2403.06634",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 452
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:1912.02801",
+   "identity_tokens": [
+    "arXiv:1912.02801"
+   ],
+   "title": "PolyTransform: Deep Polygon Transformer for Instance Segmentation",
+   "reason": "セグメンテーションのマスクを多角形へ変換し変形ネットワークで境界へ合わせるPolyTransformであり、Cityscapesのインスタンス分割が目的でLLM推論への貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/1912.02801",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 455
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2305.15852",
+   "identity_tokens": [
+    "arXiv:2305.15852"
+   ],
+   "title": "Self-contradictory Hallucinations of Large Language Models: Evaluation, Detection and Mitigation",
+   "reason": "LLMが自己矛盾する文を生成するハルシネーションを評価・検出・緩和する研究であり、出力の信頼性が目的で推論システムの実行機構ではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2305.15852",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 456
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2309.14049",
+   "identity_tokens": [
+    "arXiv:2309.14049"
+   ],
+   "title": "How Novices Use LLM-based Code Generators to Solve CS1 Coding Tasks in a Self-Paced Learning Environment",
+   "reason": "10〜17歳の学習者がCodexでPython課題を解く際のプロンプトや生成コードの使い方を主題分析した教育研究であり、推論システムではなく利用実態の観察のためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2309.14049",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 457
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2601.10156",
+   "identity_tokens": [
+    "arXiv:2601.10156"
+   ],
+   "title": "ToolSafe: Enhancing Tool Invocation Safety of LLM-based agents via Proactive Step-level Guardrail and Feedback",
+   "reason": "ツール呼び出しの安全性をステップ単位で事前に検出するガードレールTS-GuardとベンチマークTS-Benchの研究であり、エージェントの安全性が目的で推論システムの効率機構ではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2601.10156",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 459
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2406.02622",
+   "identity_tokens": [
+    "arXiv:2406.02622"
+   ],
+   "title": "Safeguarding large language models: a survey",
+   "reason": "LLMの安全機構やガードレールの研究動向を体系化するサーベイであり、安全性の整理であって推論サービングやデコードの技術的貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2406.02622",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 463
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.08754",
+   "identity_tokens": [
+    "arXiv:2603.08754"
+   ],
+   "title": "Hindsight Credit Assignment for Long-Horizon LLM Agents",
+   "reason": "長期ホライズンのLLMエージェントで疎な報酬の信用割当てを事後的視点で改善する学習研究であり、エージェントの学習法が主題で推論システムへの貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2603.08754",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 464
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2406.18181",
+   "identity_tokens": [
+    "arXiv:2406.18181"
+   ],
+   "title": "On the Evaluation of Large Language Models in Unit Test Generation",
+   "reason": "17のJavaプロジェクトで5種のオープンLLMの単体テスト生成能力をプロンプト設定別に測る実証研究であり、能力評価であって推論システムへの貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2406.18181",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 465
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2604.11790",
+   "identity_tokens": [
+    "arXiv:2604.11790"
+   ],
+   "title": "ClawGuard: A Runtime Security Framework for Tool-Augmented LLM Agents Against Indirect Prompt Injection",
+   "reason": "間接プロンプト注入からツール拡張LLMエージェントを守る実行時セキュリティ枠組みClawGuardであり、安全性が目的で推論システムの効率機構ではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2604.11790",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 468
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2407.20371",
+   "identity_tokens": [
+    "arXiv:2407.20371"
+   ],
+   "title": "Gender, Race, and Intersectional Bias in Resume Screening via Language Model Retrieval",
+   "reason": "大規模テキスト埋め込みモデルによる履歴書スクリーニングで白人関連名や女性が優遇されるバイアスを監査した研究であり、公平性の評価であって推論機構ではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2407.20371",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 469
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2401.07128",
+   "identity_tokens": [
+    "arXiv:2401.07128"
+   ],
+   "title": "EHRAgent: Code Empowers Large Language Models for Few-shot Complex Tabular Reasoning on Electronic Health Records",
+   "reason": "コードインターフェースを持つLLMエージェントEHRAgentで電子カルテの表形式推論を解く医療応用であり、医療問題解決が目的で推論システムへの貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2401.07128",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 471
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2409.16235",
+   "identity_tokens": [
+    "arXiv:2409.16235"
+   ],
+   "title": "EuroLLM: Multilingual Language Models for Europe",
+   "reason": "ヨーロッパの多言語向けオープンウェイトLLM群EuroLLMを構築するプロジェクトの報告であり、多言語モデルの整備が目的で推論システムへの貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2409.16235",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 472
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2412.13178",
+   "identity_tokens": [
+    "arXiv:2412.13178"
+   ],
+   "title": "SafeAgentBench: A Benchmark for Safe Task Planning of Embodied LLM Agents",
+   "reason": "具身LLMエージェントの危険タスク計画を測る750タスクのSafeAgentBenchという安全性ベンチマークであり、能力・安全性の評価データセットであって推論システムへの貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2412.13178",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 473
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2308.10916",
+   "identity_tokens": [
+    "arXiv:2308.10916"
+   ],
+   "title": "Diffusion Model as Representation Learner",
+   "reason": "事前学習済み拡散モデルの表現力を調べ知識転移RepFusionで認識タスクへ使う研究であり、拡散モデルの表現学習が主題で推論効率の機構ではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2308.10916",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 477
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.29668",
+   "identity_tokens": [
+    "arXiv:2605.29668"
+   ],
+   "title": "GRASP: Gated Regression-Aware Skill Proposer for Self-Improving LLM Agents",
+   "reason": "検証済みの手続き知識をスキルとして提案しLLMエージェントを自己改善するGRASPであり、エージェントの信頼性向上が目的で推論実行の機構ではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2605.29668",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 479
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2601.02427",
+   "identity_tokens": [
+    "arXiv:2601.02427"
+   ],
+   "title": "NitroGen: An Open Foundation Model for Generalist Gaming Agents",
+   "reason": "4万時間のゲームプレイ動画で学習した視覚行動基盤モデルNitroGenと多ゲームベンチマークの公開であり、ゲームエージェントの能力構築が目的で推論システムへの貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2601.02427",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 481
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2108.01585",
+   "identity_tokens": [
+    "arXiv:2108.01585"
+   ],
+   "title": "An Empirical Study on the Usage of Transformer Models for Code Completion",
+   "reason": "コード補完におけるTransformerモデルの利用実態と予測精度の進展を調べる実証研究であり、コード補完タスクの分析であって推論システムへの貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2108.01585",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 484
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2207.14502",
+   "identity_tokens": [
+    "arXiv:2207.14502"
+   ],
+   "title": "Language Models Can Teach Themselves to Program Better",
+   "reason": "言語モデルがプログラミングパズルを自己生成し解をインタプリタで検証して自己学習する研究であり、学習データの自己生成が主題で推論実行の機構ではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2207.14502",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 485
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.29604",
+   "identity_tokens": [
+    "arXiv:2606.29604"
+   ],
+   "title": "Mechanistically Eliciting Latent Behaviors in Language Models",
+   "reason": "LLM内部への因果的摂動で潜在的な行動モードを表面化させるCausal Perturbative Elicitationの研究であり、モデルの行動評価手法であって推論システムへの貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2606.29604",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 487
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.07725",
+   "identity_tokens": [
+    "arXiv:2605.07725"
+   ],
+   "title": "SOD: Step-wise On-policy Distillation for Small Language Model Agents",
+   "reason": "小規模言語モデルエージェントのツール統合推論で誤ったツール呼び出しが連鎖する問題へ段階的なオンポリシー蒸留SODで対処する学習研究であり、学習法が主題で推論システムではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2605.07725",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 488
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2602.12424",
+   "identity_tokens": [
+    "arXiv:2602.12424"
+   ],
+   "title": "EIP: Weighted Ranking of LLMs by Quantifying Question Difficulty",
+   "reason": "質問の難易度とモデルの力量を双方向スコア伝播で同時に推定するRankLLMというベンチマーク評価枠組みであり、能力評価であって推論システムへの貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2602.12424",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 492
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2604.22861",
+   "identity_tokens": [
+    "arXiv:2604.22861"
+   ],
+   "title": "IntrAgent: An LLM Agent for Content-Grounded Information Retrieval through Literature Review",
+   "reason": "文献レビューを通じた根拠付き情報検索タスクIntraViewと段階的抽出を行うLLMエージェントIntrAgentの提案であり、検索タスクの精度が目的で推論システムへの貢献は薄いためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2604.22861",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 493
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2604.16543",
+   "identity_tokens": [
+    "arXiv:2604.16543"
+   ],
+   "title": "Conjunctive Prompt Attacks in Multi-Agent LLM Systems",
+   "reason": "複数エージェント間で分割されたプロンプトが結合して初めて有害になる conjunctive prompt attack を研究するものであり、多エージェントLLMの安全性評価であって推論機構ではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2604.16543",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 495
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.22676",
+   "identity_tokens": [
+    "arXiv:2606.22676"
+   ],
+   "title": "Skin-Deep: A Geometric Diagnostic for Alignment Fragility in Large Language Model Representations",
+   "reason": "良性ファインチューニングで拒否行動が崩れる整合の脆弱性を表現幾何で診断するSKIN-DEEPであり、安全性の診断手法であって推論システムへの貢献はないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2606.22676",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T07:20:00+09:00",
+   "last_checked_at": "2026-12-12T07:20:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 499
+  }
+ ]
+}
