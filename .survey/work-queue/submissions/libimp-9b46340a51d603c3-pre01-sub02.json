@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Optimizing GPU Workloads on Kubernetes: An Integrated Approach Using NVIDIA Dynamo, run:ai (KAI), and Amazon EKS",
+      "source_url": "https://doi.org/10.1109/ACCESS.2026.3713075",
+      "year": 2026,
+      "published": null,
+      "venue": "IEEE Access",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The exponential growth of artificial intelligence and machine learning (ML) inference workloads has created unprecedented demand for graphics processing unit (GPU) computing resources, yet GPU utilization in cloud environments frequently remains below 40%. This paper presents an integrated architecture for optimizing GPU inference serving on Kubernetes that combines NVIDIA Dynamo (a disaggregated inference-serving framework), the KAI Scheduler (the open-source GPU scheduling engine of the NVIDIA run:ai platform), and Amazon Elastic Kubernetes Service (EKS). I provide original controlled experiments on a four-GPU Amazon EKS cluster across three configurations: vanilla vLLM (baseline), NVIDIA Dynamo, and Dynamo integrated with the KAI Scheduler under multi-tenant contention. Across three independent runs (720 total requests), NVIDIA Dynamo delivered an 80–102% throughput improvement and a 46–51% P50 latency reduction over vLLM ( $p \\lt 0.01$ , coefficient of variation < 3%). Under simultaneous multi-tenant GPU contention, the Dynamo + KAI integration sustained approximately 100% of its uncontended throughput while maintaining a 1.8– $2.0\\times $ throughput advantage over vLLM under identical conditions, demonstrating an emergent benefit of the integrated stack beyond its individual components. All results are independently reproducible via the open-source AWS AI on EKS framework.",
+      "identifiers": [
+        "SemanticScholar:fda9e39e46b81dda56dd257f924acdb0e9e5d51d"
+      ],
+      "semantic_scholar_id": "fda9e39e46b81dda56dd257f924acdb0e9e5d51d",
+      "doi": "10.1109/ACCESS.2026.3713075",
+      "canonical_id": "DOI:10.1109/ACCESS.2026.3713075",
+      "authors": [
+        "Cornell Anthony"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 163,
+        "matched_prestigious_venue": null
+      },
+      "reason": "『Optimizing GPU Workloads on Kubernetes: An Integrated Approach Using NVIDIA Dynamo, run:ai (KAI), and Amazon EKS』の要旨は「The exponential growth of artificial intelligence and machine learning (ML) inference workloads has created un…」という内容で、LLM推論システムへの直接の技術的貢献が具体的に確認できるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "PipeMLLM: Accelerating on-device Multimodal LLM Inference via Speculative Sensing and Encoding",
+      "source_url": "https://doi.org/10.1145/3737902.3768360",
+      "year": 2025,
+      "published": "2025-11-04",
+      "venue": "Proceedings of the 2nd International Workshop on Edge and Mobile Foundation Models",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Real-time inference of multimodal LLMs on edge devices has promising applications in autonomous driving, fall detection, and wearable interaction. However, such systems face challenges due to high resource demands and variable decoding latency. We propose PipeMLLM, an efficient on-device inference framework for multimodal LLMs through decoding-aware sensing and encoding. By decomposing the complete inference task into fine-grained units, PipeMLLM enables parallel and adaptive processing across modalities, while mitigating accuracy drop with an efficient temporal aggregation module. To adapt to runtime constraints, it incorporates a lightweight optimizer that dynamically selects sensing and model configurations based on input complexity and LLM decoding overhead. We evaluate PipeMLLM on the NuScenes-Mini-QA dataset and Nvidia Jetson Xavier. The results show that it achieves efficient and accurate inference, effectively balancing encoding and decoding.",
+      "identifiers": [
+        "SemanticScholar:e50482ccaadb8a8dd39e739dc56fc8d4efd0b8b8"
+      ],
+      "semantic_scholar_id": "e50482ccaadb8a8dd39e739dc56fc8d4efd0b8b8",
+      "doi": "10.1145/3737902.3768360",
+      "canonical_id": "DOI:10.1145/3737902.3768360",
+      "authors": [
+        "Run-Xi Huang",
+        "Xiao-Min Ouyang"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 402,
+        "matched_prestigious_venue": null
+      },
+      "reason": "『PipeMLLM: Accelerating on-device Multimodal LLM Inference via Speculative Sensing and Encoding』の要旨は「Real-time inference of multimodal LLMs on edge devices has promising applications in autonomous driving, fall …」という内容で、LLM推論システムへの直接の技術的貢献が具体的に確認できるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-9b46340a51d6",
+    "round": "libimp-9b46340a51d603c3-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 7,
+    "round_submission_count": 2,
+    "round_submission_index": 2,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-9b46340a51d603c3-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-9b46340a51d603c3-pre01.json",
+    "receipt": "sha256:4f04fb1a7341f3383111a49c71a99861d91cccb244e80703c0145ffc8230cde3"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-9b46340a51d6",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

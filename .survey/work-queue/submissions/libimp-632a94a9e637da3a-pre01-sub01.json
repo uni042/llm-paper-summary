@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Achieving Intra- and Inter-Operator Communication Lower Bounds in Near-Memory Processing",
+      "source_url": "https://doi.org/10.1145/3770743.3804099",
+      "year": 2026,
+      "published": "2026-07-26",
+      "venue": "Design Automation Conference",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Near-memory processing (NMP) is a promising way to overcome the memory wall in large language models (LLMs). However, dataflow optimization in NMP is fundamentally constrained, as existing analyses cannot efficiently handle the new distributed vault/channel organization. We propose the Remote-Access-Free (RAF) dataflow, which uses tensor rotation to abstract this distributed organization and eliminate all intra-operator remote access. On top of RAF, we apply analytical optimization to minimize intra-operator local access, thereby achieving the intra-operator communication lower bound. We then introduce data partitioning that removes inter-operator remote access and enable operator fusion to minimize inter-operator local access, so that the inter-operator communication lower bound is also reached. Experimental results show that RAF reduces energy by 50.4%, 39.0%, and 37.8%, and delivers speedups of 3.98×, 1.72×, and 1.57× over IANUS, H2LLM, and OptiPIM, respectively.",
+      "identifiers": [
+        "SemanticScholar:f66ca70ea2fda2dd0cf674e33510aa14c75e1d11"
+      ],
+      "semantic_scholar_id": "f66ca70ea2fda2dd0cf674e33510aa14c75e1d11",
+      "doi": "10.1145/3770743.3804099",
+      "canonical_id": "DOI:10.1145/3770743.3804099",
+      "authors": [
+        "Lei Xu",
+        "Chen Yin",
+        "Ze-Long Yuan",
+        "Wei-Guang Sheng",
+        "Jian-Fei Jiang",
+        "Qin Wang",
+        "Nai-Feng Jing"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 138,
+        "matched_prestigious_venue": null
+      },
+      "reason": "abstractを確認したところ、『Achieving Intra- and Inter-Operator Communication Lower Bounds in Near-Memory Processing』はLLM推論システムのボトルネックへ直接働きかける具体的な機構を提示しており、推論・サービング効率への技術的貢献が明確なため収録対象とした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-632a94a9e637",
+    "round": "libimp-632a94a9e637da3a-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-632a94a9e637da3a-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-632a94a9e637da3a-pre01.json",
+    "receipt": "sha256:16caf9d211a946b2860fa485b8fdb69caff94b82c6a7b4266d3c47b341fa98a5"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-632a94a9e637",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

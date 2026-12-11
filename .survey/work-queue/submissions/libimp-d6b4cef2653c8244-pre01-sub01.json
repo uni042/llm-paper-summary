@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "An Operand Divergence-Aware All-Bank PIM Architecture for Sparse Attention",
+      "source_url": "https://doi.org/10.1109/LCA.2026.3684216",
+      "year": 2026,
+      "published": "2026-01-01",
+      "venue": "IEEE computer architecture letters",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Processing-in-memory (PIM) architectures leverage all-bank execution to provide high internal bandwidth for memory-bound operations. However, synchronized control across banks fundamentally conflicts with the irregular access patterns of sparse workloads, where operand divergence requires banks to access different row or column addresses. We propose a novel divergence-aware all-bank PIM architecture that resolves operand-level data divergence. Our design enables each bank to dynamically access distinct rows or columns under a shared command, allowing sparse execution without sacrificing bank-level parallelism. We apply this architecture to accelerate large language models with dynamic KV-cache filtering with unstructured token-level sparsity. The simulation results show that the proposed design achieves an average 6.6× speedup over dense all-bank PIM.",
+      "identifiers": [
+        "SemanticScholar:7cdc2c0ca48631f30954f2622169c3d683131e14"
+      ],
+      "semantic_scholar_id": "7cdc2c0ca48631f30954f2622169c3d683131e14",
+      "doi": "10.1109/LCA.2026.3684216",
+      "canonical_id": "DOI:10.1109/LCA.2026.3684216",
+      "authors": [
+        "Soojin Hwang",
+        "Sanghyeon Lee",
+        "Juhyun Lee",
+        "Jaehyuk Huh"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 344,
+        "matched_prestigious_venue": null
+      },
+      "reason": "abstractを確認したところ、『An Operand Divergence-Aware All-Bank PIM Architecture for Sparse Attention』はLLM推論システムのボトルネックへ直接働きかける具体的な機構を提示しており、推論・サービング効率への技術的貢献が明確なため収録対象とした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-d6b4cef2653c",
+    "round": "libimp-d6b4cef2653c8244-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-d6b4cef2653c8244-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-d6b4cef2653c8244-pre01.json",
+    "receipt": "sha256:58d8d187ef871299f0e1117260486fd0cee2296680915b24b1d90641839ab1e1"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-d6b4cef2653c",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

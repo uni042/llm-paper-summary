@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Disagree to Prune: Reallocating Visual Tokens Where a Small VLM Dissents",
+      "source_url": "https://arxiv.org/abs/2611.22472",
+      "year": 2026,
+      "published": "2026-11-17",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Visual token pruning speeds up large vision-language models (VLMs) by keeping only a part of their visual tokens. Most existing methods improve the ranking of the tokens and then answer every question once with the same budget. With strong rankings, pruning hurts only a few questions, and signals computed on the kept tokens see little of what it removed. We find that, on most of these questions, a small VLM given the full image disagrees with the pruned answer, since it still sees the missing evidence. We propose PRUDENT, which first answers with about half the budget and spends the saved tokens on re-answering the disagreeing questions at twice the budget. We show when such re-answering pays and why the small VLM should read the full image. On 18 benchmarks, PRUDENT outperforms eight existing pruning methods at the same average budget of visual tokens. Its lead widens as the budget tightens, and holds across five InternVL sizes. PRUDENT also has the highest average in two more model families. The disagreement of the small VLM flags most pruning failures of all eight methods, and re-answering on it also improves the two strongest with their own rankings. Other checkers give similar gains, and the extra tokens go where the first pass hurts the answer. These results suggest that identifying which pruned answers are trustworthy provides an additional lever for visual token pruning beyond the ranking of tokens. Code and data are available at https://github.com/LiZaiyuan0619/PRUDENT.",
+      "identifiers": [
+        "SemanticScholar:6e91fa0025d31759a4c4f5fef8c662c011fb3c77"
+      ],
+      "semantic_scholar_id": "6e91fa0025d31759a4c4f5fef8c662c011fb3c77",
+      "canonical_id": "arXiv:2611.22472",
+      "arxiv_id": "2611.22472",
+      "authors": [
+        "Yan-Chao Li",
+        "Jia-Qing Xie",
+        "Ben Gao",
+        "Yu-Su Zhang",
+        "Bei-Lun Wang",
+        "Yan-Bo Wang",
+        "Xiao-Hua Xu",
+        "Zhong-Yu Huang",
+        "Tian-Fan Fu",
+        "Nan-Qing Dong"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 24,
+        "matched_prestigious_venue": null
+      },
+      "reason": "『Disagree to Prune: Reallocating Visual Tokens Where a Small VLM Dissents』の要旨は「Visual token pruning speeds up large vision-language models (VLMs) by keeping only a part of their visual toke…」という内容で、LLM推論システムへの直接の技術的貢献が具体的に確認できるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "From Grammar Deltas to Token Masks: Incremental Constrained Decoding under Runtime Grammar Evolution",
+      "source_url": "https://arxiv.org/abs/2611.32807",
+      "year": 2026,
+      "published": "2026-11-24",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Grammar-constrained decoding enables large language models to generate outputs that satisfy formal constraints, but in code and domain-specific language generation, the relevant constraints are not always fully available before decoding and may emerge progressively from new declarations, inferred type information, or runtime analysis feedback. Existing structured-decoding engines efficiently handle fixed, predeclared, or previously seen constraint structures; however, when a first-seen grammar update changes the parser state induced by an already committed prefix, the straightforward solution reconstructs the constraint state under the updated grammar, repeating parsing work already performed over the prefix. We introduce GramDelta, an incremental framework for constrained decoding with append-only runtime grammar updates. GramDelta maintains parse state over the committed prefix and propagates only changes induced by newly added grammar rules through historical dependencies, avoiding prefix replay. It then maps the updated parse state to exact next-token masks via compilation-free factorized projection over shared historical charts, avoiding per-update mask-cache recompilation. GramDelta therefore preserves the result of full reconstruction while making update cost sensitive to the actual impact of a grammar change. Experiments across four model configurations show that GramDelta adds negligible overhead without updates; under sustained runtime grammar evolution, it reduces median first-seen grammar-update latency by 10.7--11.5x and reduces the additional TPOT overhead over unconstrained decoding by 53.1--81.9% relative to the strongest reconstruction baseline. These results enable efficient constrained decoding when constraints progressively emerge and evolve with the generated prefix.",
+      "identifiers": [
+        "SemanticScholar:db12c3b91260424acfec31ad7a7061bb71af7ead"
+      ],
+      "semantic_scholar_id": "db12c3b91260424acfec31ad7a7061bb71af7ead",
+      "canonical_id": "arXiv:2611.32807",
+      "arxiv_id": "2611.32807",
+      "authors": [
+        "Han-Tao Hua",
+        "Ji-Ming Su",
+        "Yong-Gang Che",
+        "Feng Zhu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 17,
+        "matched_prestigious_venue": null
+      },
+      "reason": "『From Grammar Deltas to Token Masks: Incremental Constrained Decoding under Runtime Grammar Evolution』の要旨は「Grammar-constrained decoding enables large language models to generate outputs that satisfy formal constraints…」という内容で、LLM推論システムへの直接の技術的貢献が具体的に確認できるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Sparse Attention with Entropy-Triggered KV Refresh",
+      "source_url": "https://arxiv.org/abs/2611.38285",
+      "year": 2026,
+      "published": "2026-11-27",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Sparse attention reduces the per-step decoding cost of language models trained with full attention. However, it can lengthen generations and lower accuracy, offsetting the per-step savings with additional tokens. We find that sparse-attention errors are most detrimental at steps where the full-attention next-token entropy is high: applying sparse attention only at these steps degrades accuracy far more than applying it at an equal number of random steps. We further find that at these high-entropy steps, most of the degradation stems from errors accumulated into the key-value (KV) cache during earlier sparse decoding, so even attending to the entire cache at such steps results in performance degradation. Motivated by these findings, we propose SparseRepairer, a method which uses sparse next-token entropy to trigger a KV refresh: a full-attention pass that recomputes and replaces the cached KV states to yield the dense next-token distribution for sampling. Across three reasoning models and four benchmarks, SparseRepairer improves accuracy by up to 18.0 percentage points and reduces generation length by up to 49.1% over Quest, while achieving better accuracy-efficiency trade-offs than periodic refresh with both Quest and TidalDecode. With an optimized GPU implementation, SparseRepairer matches dense decoding accuracy with 23.6% lower wall-clock time and runs 7.9% faster than periodic refresh on 87 long-generation MATH-500 problems.",
+      "identifiers": [
+        "SemanticScholar:e62c02358edb681a5360bdcb4cd461c4a2a6f9e6"
+      ],
+      "semantic_scholar_id": "e62c02358edb681a5360bdcb4cd461c4a2a6f9e6",
+      "canonical_id": "arXiv:2611.38285",
+      "arxiv_id": "2611.38285",
+      "authors": [
+        "Yi-Lin Guan",
+        "Sungwon Kim",
+        "Tian-Jian Li",
+        "Daniel Khashabi"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 14,
+        "matched_prestigious_venue": null
+      },
+      "reason": "『Sparse Attention with Entropy-Triggered KV Refresh』の要旨は「Sparse attention reduces the per-step decoding cost of language models trained with full attention. However, i…」という内容で、LLM推論システムへの直接の技術的貢献が具体的に確認できるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-178bcc916ba1",
+    "round": "libimp-178bcc916ba18d2d-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 3,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-178bcc916ba18d2d-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-178bcc916ba18d2d-pre01.json",
+    "receipt": "sha256:3446dbddd63448638d0b1e88814d4aaf4f1f4781443823ac9ab718ae95ff2880"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-178bcc916ba1",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

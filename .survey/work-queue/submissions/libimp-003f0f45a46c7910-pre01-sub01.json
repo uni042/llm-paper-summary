@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "PEACE: Algorithm-Hardware Co-Design for PE-Granular Energy-Aware Compressed GEMM Acceleration",
+      "source_url": "https://doi.org/10.1145/3770743.3804236",
+      "year": 2026,
+      "published": "2026-07-26",
+      "venue": "Design Automation Conference",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "General matrix-matrix multiplication (GEMM) remains the dominant computational kernel in transformer-based large language model (LLM) inference. However, large-scale matrices with irregular sparsity limit energy efficiency by hindering regular data access and efficient processing element (PE)-array execution. To address this challenge, we present PEACE, an algorithm-hardware co-design for energy-aware compressed GEMM at the PE-array granularity. PEACE-Alg exploits column-wise energy distribution to restructure large matrices into compressed formats aligned with hardware execution. To support PEACE-Alg, we design PEACE-Hw, which integrates RISC-V ISA extensions, metadata-guided operand scheduling, a reconfigurable systolic PE array, and dedicated partial-sum accumulation support. Experimental results show that PEACE occupies 2.705 mm2 in a 14 nm ASIC, achieves 1.60×-1.67× speedup over a RISC-V core baseline across 14 transformer-based LLMs. Compared with state-of-the-art designs, PEACE achieves 4.4× PE density, 1.79× average speedup, and 2.53× energy efficiency.",
+      "identifiers": [
+        "SemanticScholar:0fd81ac9775afbb2aa68c55e522d656181bd019e"
+      ],
+      "semantic_scholar_id": "0fd81ac9775afbb2aa68c55e522d656181bd019e",
+      "doi": "10.1145/3770743.3804236",
+      "canonical_id": "DOI:10.1145/3770743.3804236",
+      "authors": [
+        "Yue-Ting Li",
+        "Terry Tao Ye",
+        "He Xiao",
+        "Zheng-Wu Liu",
+        "Ngai Wong",
+        "Wei-Sheng S. Zhao"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 138,
+        "matched_prestigious_venue": null
+      },
+      "reason": "abstractを確認し、「General matrix-matrix multiplication (GEMM) remains the dominant computational kernel in transformer-based lar」という内容から、LLM推論システムへの直接の技術的貢献が具体的に確認できるためacceptとした（対象: PEACE: Algorithm-Hardware Co-Design for PE-Granular Energy-A）。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-003f0f45a46c",
+    "round": "libimp-003f0f45a46c7910-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-003f0f45a46c7910-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-003f0f45a46c7910-pre01.json",
+    "receipt": "sha256:2236303b52da33d8704a8598e40adb4db1c3f39761776509328bf1de6e6c5bec"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-003f0f45a46c",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

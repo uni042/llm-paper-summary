@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Semantic-Aware Graceful Degradation in Multi-Tenant AI Inference Backends",
+      "source_url": "https://doi.org/10.1109/ICHCI71425.2026.11739792",
+      "year": 2026,
+      "published": "2026-09-01",
+      "venue": "2026 7th International Conference on Intelligent Computing and Human-Computer Interaction (ICHCI)",
+      "citation_count": 3,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Modern large language model (LLM) serving backends increasingly encounter heterogeneous multi-tenant workloads where requests carry widely varying semantic importance. Under overload conditions, existing approaches—FIFO queuing, token-pool rate limiting, and parameter autotuning—treat all requests uniformly, resorting to either rejection or unbounded latency growth and failing to preserve quality for high-priority users. This paper presents GraceInfer, a semantic-aware graceful degradation framework for multi-tenant LLM inference backends. GraceInfer introduces a lightweight classifier that maps two groups of request features—request-level attributes and contextual signals—to a semantic importance score s ∈ [0,1], which is then combined with real-time system metrics (queue depth, GPU utilization) in an online adaptive degradation policy engine. The engine orchestrates three-tier quality execution: full-model inference for critical requests, smaller-model or context-compressed inference for moderate requests, and retrieval-only or draft responses for low-priority requests. We formalize a semantic-weighted goodput objective that jointly captures latency compliance, throughput, and response quality. Experiments on the ShareGPT and BurstGPT workloads with Llama-3-8B and Llama-3-70B show that GraceInfer improves SLO attainment by up to 21 percentage points compared with the Token-Pool rate-limiting baseline at high request rates, and delivers substantial semantic-weighted goodput gains under moderate-to-high load, while incurring a classification overhead of only 3–6 ms per request.",
+      "identifiers": [
+        "SemanticScholar:b36b62ea1d6420d027ede62d7f2b07ad7b7abccb"
+      ],
+      "semantic_scholar_id": "b36b62ea1d6420d027ede62d7f2b07ad7b7abccb",
+      "doi": "10.1109/ICHCI71425.2026.11739792",
+      "canonical_id": "DOI:10.1109/ICHCI71425.2026.11739792",
+      "authors": [
+        "Xiao Tan",
+        "Xiang-Fu Li",
+        "Chen-Chen Wang",
+        "Fang-Yi Chen",
+        "Meng-Yuan Ren"
+      ],
+      "priority": 103,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 3,
+        "citation_count": 3,
+        "total": 103,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 101,
+        "matched_prestigious_venue": null
+      },
+      "reason": "abstractを確認し、「Modern large language model (LLM) serving backends increasingly encounter heterogeneous multi-tenant workloads」という内容から、LLM推論システムへの直接の技術的貢献が具体的に確認できるためacceptとした（対象: Semantic-Aware Graceful Degradation in Multi-Tenant AI Infer）。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-21b725f33876",
+    "round": "libimp-21b725f338769fea-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-21b725f338769fea-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-21b725f338769fea-pre01.json",
+    "receipt": "sha256:9515986e97c8cb1269058f5c710e1c297a0141c79aeade68c918b15655877214"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-21b725f33876",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

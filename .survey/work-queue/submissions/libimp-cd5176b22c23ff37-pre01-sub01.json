@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "MPQ: A Message-Passing View of Post-Training Quantization",
+      "source_url": "https://arxiv.org/abs/2610.32127",
+      "year": 2026,
+      "published": "2026-10-23",
+      "venue": "arXiv.org",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Post-training quantization (PTQ) is a key technique for efficiently deploying large language models, as it compresses weights into low-bit representations without retraining. Existing PTQ solvers, including GPTQ, LDLQ, and block coordinate descent, commit each weight block to a single codeword before its neighbors are considered, leaving near-optimal alternatives unexplored. In this work, we cast row-wise PTQ as posterior inference over discrete codebooks, in which existing solvers correspond to a zero-temperature, hard-decision limit retaining only the top codeword per block. We propose Message-Passing Quantization (MPQ), which preserves soft posterior information across blocks during inference and commits to hard codewords only at the output stage. MPQ first uses vector approximate message passing to compute approximate blockwise posteriors, then refines a hard-decision initialization by exact block coordinate descent. Across 2-bit lattice and 3- and 4-bit scalar quantization on dense language models from Llama, Qwen, and Mistral families, MPQ improves perplexity and zero-shot accuracy over strong hard-decision baselines, and composes favorably with preprocessing techniques such as activation-aware scaling and incoherence processing. Our implementation is available at https://github.com/poseidonchan/MPQ.",
+      "identifiers": [
+        "SemanticScholar:03a269f77eb6b1716491fca1a39857520c9def81"
+      ],
+      "semantic_scholar_id": "03a269f77eb6b1716491fca1a39857520c9def81",
+      "canonical_id": "arXiv:2610.32127",
+      "arxiv_id": "2610.32127",
+      "doi": "10.48550/arXiv.2610.32127",
+      "authors": [
+        "Yan-Shuo Chen",
+        "Chen-Xi Liu",
+        "Reza Shirkavand",
+        "Heng Huang"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 49,
+        "matched_prestigious_venue": null
+      },
+      "reason": "『MPQ: A Message-Passing View of Post-Training Quantization』の要旨は「Post-training quantization (PTQ) is a key technique for efficiently deploying large language models, as it com…」という内容で、LLM推論システムへの直接の技術的貢献が具体的に確認できるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "zip2zip++: Towards Inference-Time Token Compression with Minimal Quality Loss",
+      "source_url": "https://arxiv.org/abs/2610.13605",
+      "year": 2026,
+      "published": "2026-10-09",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Dynamic vocabularies built on-the-fly via Lempel-Ziv-Welch (LZW) compression let a language model represent the same text in fewer tokens, but prior work shows that this efficiency comes at a cost to reasoning and perplexity. We show that this quality gap is not a fundamental price of compression but can be substantially closed through targeted improvements to the compression layer and LZW codec, without modifying the underlying pretrained language model. Our analysis reveals four key issues: (1) LZW's compression algorithm creates an implicit conflict between the input embedding and the output embedding, a tension that a single shared embedding cannot resolve; (2) naively applying RoPE to LZW-compressed sequences ignores that merged tokens can span multiple tokens; (3) merging certain tokens (notably digits) disproportionately hurts downstream accuracy; and (4) dynamic vocabularies introduce an inherent segmentation ambiguity that confounds standard evaluation. We address these through decoupled input/output dynamic embedding layer, size-aware RoPE positioning, and a modified LZW codec supporting selective merges and multi-view segmentations. Across four models, our recipe improves perplexity on every corpus we evaluated as well as mathematical reasoning accuracy, closing roughly half the quality gap between zip2zip and the uncompressed baseline at a similar compression ratio on general text. This represents a significant step toward lossless adaptive-vocabulary compression for language models.",
+      "identifiers": [
+        "SemanticScholar:d0dbd3dad75dabdadf832d90ba4372fdc9854d4f"
+      ],
+      "semantic_scholar_id": "d0dbd3dad75dabdadf832d90ba4372fdc9854d4f",
+      "canonical_id": "arXiv:2610.13605",
+      "arxiv_id": "2610.13605",
+      "doi": "10.48550/arXiv.2610.13605",
+      "authors": [
+        "Sai-Bo Geng",
+        "Andrea Gentilini",
+        "Xin Ma",
+        "Nathan Ranchin",
+        "Yunzhen Yao",
+        "Robert West"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 63,
+        "matched_prestigious_venue": null
+      },
+      "reason": "『zip2zip++: Towards Inference-Time Token Compression with Minimal Quality Loss』の要旨は「Dynamic vocabularies built on-the-fly via Lempel-Ziv-Welch (LZW) compression let a language model represent th…」という内容で、LLM推論システムへの直接の技術的貢献が具体的に確認できるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-cd5176b22c23",
+    "round": "libimp-cd5176b22c23ff37-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 2,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-cd5176b22c23ff37-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-cd5176b22c23ff37-pre01.json",
+    "receipt": "sha256:d788fd9ab87fdc114ea65c9b7475b453666612536f2f418e6aa5ae8756e27bd6"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-cd5176b22c23",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
