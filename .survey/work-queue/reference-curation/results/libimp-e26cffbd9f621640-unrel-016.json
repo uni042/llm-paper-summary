@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e26cffbd9f621640-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:cf3d7beb1aec19544353cb59321bcf617f7c6dbb",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:cf3d7beb1aec19544353cb59321bcf617f7c6dbb",
+    "identity_tokens": [
+      "SemanticScholar:cf3d7beb1aec19544353cb59321bcf617f7c6dbb"
+    ],
+    "reason": "タイトルが利用者メモリ注入によるパーソナライズ応答生成を明示しており、応答生成応用であってLLM推論システムへの貢献は確認できないため。",
+    "first_checked_at": "2026-12-11T14:56:29+00:00",
+    "last_checked_at": "2026-12-11T14:56:29+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2402.13598-user-llm-efficient-llm-contextualization-with-user-embeddings.md"
+    ],
+    "title": "Personalized LLM Response Generation with Parameterized User Memory Injection"
+  },
+  "processed_at": "2026-12-11T14:56:29+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e26cffbd9f62",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-afceda4fc9ed7f15-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/icumt67815.2025.11268643",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/icumt67815.2025.11268643",
+    "identity_tokens": [
+      "DOI:10.1109/icumt67815.2025.11268643"
+    ],
+    "reason": "タイトルが小規模言語モデルの数学的推論向け強化学習を明示しており、学習・推論能力の研究であって推論システムへの貢献は確認できないため。",
+    "first_checked_at": "2026-12-11T14:56:27+00:00",
+    "last_checked_at": "2026-12-11T14:56:27+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+    ],
+    "title": "Reinforcement Learning for Mathematical Reasoning in Small-Scale Language Models with Structured Policy Optimization"
+  },
+  "processed_at": "2026-12-11T14:56:27+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-afceda4fc9ed",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

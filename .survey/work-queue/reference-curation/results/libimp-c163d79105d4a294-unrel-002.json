@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c163d79105d4a294-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2606.02737",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2606.02737",
+    "identity_tokens": [
+      "arXiv:2606.02737"
+    ],
+    "reason": "注意較正による位置公平な稠密検索は埋め込み検索の位置偏りを推論時に直す手法だが、対象は情報検索モデルでありLLM推論システムへの貢献は確認できないため。",
+    "first_checked_at": "2026-12-11T14:56:28+00:00",
+    "last_checked_at": "2026-12-11T14:56:28+00:00",
+    "linked_from": [
+      "papers/inference/07-kv-cache-optimization-compression/2023-2309.17453-streamingllm.md"
+    ],
+    "title": "Attention Calibration for Position-Fair Dense Retrieval"
+  },
+  "processed_at": "2026-12-11T14:56:28+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c163d79105d4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e26cffbd9f621640-unrel-019",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:45b5b9cc8b77337e8c6b3d4b155b4c5db0df14dc",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:45b5b9cc8b77337e8c6b3d4b155b4c5db0df14dc",
+    "identity_tokens": [
+      "SemanticScholar:45b5b9cc8b77337e8c6b3d4b155b4c5db0df14dc"
+    ],
+    "reason": "タイトルが深層ニューラルネットワーク学習のための分散システムのサーベイを明示しており、学習側の概観であって推論への貢献は確認できないため。",
+    "first_checked_at": "2026-12-11T14:56:29+00:00",
+    "last_checked_at": "2026-12-11T14:56:29+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+    ],
+    "title": "Distributed System for Deep Neural Network Training: A Survey"
+  },
+  "processed_at": "2026-12-11T14:56:29+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e26cffbd9f62",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

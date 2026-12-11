@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e26cffbd9f621640-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1007/978-3-030-20912-4_19",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1007/978-3-030-20912-4_19",
+    "identity_tokens": [
+      "DOI:10.1007/978-3-030-20912-4_19"
+    ],
+    "reason": "タイトルが深層CNNの転移学習向けフィルタプルーニングを明示しており、対象がCNNと転移学習でLLM推論への直接貢献は確認できないため。",
+    "first_checked_at": "2026-12-11T14:56:29+00:00",
+    "last_checked_at": "2026-12-11T14:56:29+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+    ],
+    "title": "Filter Pruning for Efficient Transfer Learning in Deep Convolutional Neural Networks"
+  },
+  "processed_at": "2026-12-11T14:56:29+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e26cffbd9f62",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

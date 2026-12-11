@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e26cffbd9f621640-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:9a51dce39542d3448138f1eae2f9cf153a207a9f",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:9a51dce39542d3448138f1eae2f9cf153a207a9f",
+    "identity_tokens": [
+      "SemanticScholar:9a51dce39542d3448138f1eae2f9cf153a207a9f"
+    ],
+    "reason": "タイトルがOSDIプロシーディングスの表紙文のみで論文自体の主題を示しておらず、LLM推論システムへの貢献をタイトルから確認できないため。",
+    "first_checked_at": "2026-12-11T14:56:28+00:00",
+    "last_checked_at": "2026-12-11T14:56:28+00:00",
+    "linked_from": [
+      "papers/inference/02-adaptive-expert-computation-compression/2022-2201.05596-deepspeed-moe-inference-compression.md",
+      "papers/inference/09-kernel-runtime-compilation/2021-2010.05680-turbotransformers-an-efficient-gpu-serving-system-for-transformer-models.md",
+      "papers/inference/99-other-inference-systems/2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md",
+      "papers/inference/99-other-inference-systems/2021-2112.06905-glam-efficient-scaling-of-language-models-with-mixture-of-experts.md"
+    ],
+    "title": "This paper is included in the Proceedings of the 16th USENIX Symposium on Operating Systems Design and Implementation."
+  },
+  "processed_at": "2026-12-11T14:56:29+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e26cffbd9f62",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

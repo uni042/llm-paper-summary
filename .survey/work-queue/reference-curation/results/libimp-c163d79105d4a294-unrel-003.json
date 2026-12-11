@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c163d79105d4a294-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2606.08947",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2606.08947",
+    "identity_tokens": [
+      "arXiv:2606.08947"
+    ],
+    "reason": "NeuDW-CIMはSNN向けのニューロモルフィック計算メモリマクロであり、対象がスパイキングネットワークでLLM推論システムへの直接貢献は確認できないため。",
+    "first_checked_at": "2026-12-11T14:56:28+00:00",
+    "last_checked_at": "2026-12-11T14:56:28+00:00",
+    "linked_from": [
+      "papers/inference/17-pim-near-data-acceleration/2024-2411.13050-topkima-former-low-energy-low-latency-inference-for-transformers-using-t.md"
+    ],
+    "title": "NeuDW-CIM: a 65-nm 0.8-pJ/Sop Reconfigurable Neuromorphic Compute-in-Memory Macro with Nonlinear Dendrites and K-Winners"
+  },
+  "processed_at": "2026-12-11T14:56:28+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c163d79105d4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

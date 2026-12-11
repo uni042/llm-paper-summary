@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-11T14:50:42+00:00",
-  "record_count": 15593,
+  "updated_at": "2026-12-11T14:56:30+00:00",
+  "record_count": 15615,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -248305,6 +248305,336 @@
       ],
       "borderline_recheck_count": 0,
       "title": "CuAsmRL: Optimizing GPU SASS Schedules via Deep Reinforcement Learning"
+    },
+    "DOI:10.3390/electronics15112255": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.3390/electronics15112255",
+      "identity_tokens": [
+        "DOI:10.3390/electronics15112255"
+      ],
+      "reason": "SaE-FPGAはハッシュ検証と疎性スキップを備えたエッジFPGA向けDNNアクセラレータだが、対象は汎用DNNでありLLM推論に特化した機構は確認できないため。",
+      "first_checked_at": "2026-12-11T14:56:23+00:00",
+      "last_checked_at": "2026-12-11T14:56:23+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2403.14123-ai-and-memory-wall.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SaE-FPGA: A Secure and Efficient DNN Accelerator on FPGA with Integrated Hash-Bypass and BRAM-LUT Mixed-Precision Booth Multiply"
+    },
+    "arXiv:2508.02419": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2508.02419",
+      "identity_tokens": [
+        "arXiv:2508.02419"
+      ],
+      "reason": "注意レンズでLVLMのモダリティバイアスと物体幻覚の機序を分析し軽減する研究だが、主眼は幻覚の理解と品質改善であり推論システムの効率への貢献は確認できないため。",
+      "first_checked_at": "2026-12-11T14:56:23+00:00",
+      "last_checked_at": "2026-12-11T14:56:23+00:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2023-2309.17453-streamingllm.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Modality Bias in LVLMs: Analyzing and Mitigating Object Hallucination via Attention Lens"
+    },
+    "arXiv:2510.06790": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.06790",
+      "identity_tokens": [
+        "arXiv:2510.06790"
+      ],
+      "reason": "Get RICHはテスト時推論計算を敵対的分布外ロバスト性と引き換えるトレードオフを検証する研究であり、推論時計算の知見ではあるがシステム機構の提案ではないため。",
+      "first_checked_at": "2026-12-11T14:56:23+00:00",
+      "last_checked_at": "2026-12-11T14:56:23+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2508.18265-internvl3-5-advancing-open-source-multimodal-models-in-versatility-reaso.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Get RICH or Die Scaling: Profitably Trading Inference Compute for Robustness"
+    },
+    "arXiv:2602.09521": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.09521",
+      "identity_tokens": [
+        "arXiv:2602.09521"
+      ],
+      "reason": "課題関連トークンの視覚注意を強める学習不要の注意介入でLVLMの幻覚を抑える手法だが、主目的は生成品質であり推論システムの効率への貢献は副次的なため。",
+      "first_checked_at": "2026-12-11T14:56:23+00:00",
+      "last_checked_at": "2026-12-11T14:56:23+00:00",
+      "linked_from": [
+        "papers/inference/05-speculative-decoding-moe/2023-2302.01318-speculative-sampling.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Attention to details, logits to truth: visual-aware attention and logits enhancement to mitigate hallucinations in LVLMs"
+    },
+    "arXiv:2603.07159": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.07159",
+      "identity_tokens": [
+        "arXiv:2603.07159"
+      ],
+      "reason": "不確実性最小化による推論時推論改善は自己確実性の高い継続を少数サンプルで選ぶ推論時スケーリング手法だが、主目的は推論品質でありシステム効率への貢献は薄いため。",
+      "first_checked_at": "2026-12-11T14:56:23+00:00",
+      "last_checked_at": "2026-12-11T14:56:23+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Improving reasoning at inference time via uncertainty minimisation"
+    },
+    "arXiv:2603.18428": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.18428",
+      "identity_tokens": [
+        "arXiv:2603.18428"
+      ],
+      "reason": "適応デコードはサンプリングパラメータをテスト時に方策学習で調整するデコーダだが、主目的は要約等の生成品質であり推論システムの効率への貢献は薄いため。",
+      "first_checked_at": "2026-12-11T14:56:23+00:00",
+      "last_checked_at": "2026-12-11T14:56:23+00:00",
+      "linked_from": [
+        "papers/inference/05-speculative-decoding-moe/2025-2502.19732-speculative-decoding-and-beyond-an-in-depth-survey-of-techniques.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Adaptive Decoding via Test-Time Policy Learning for Self-Improving Generation"
+    },
+    "arXiv:2604.03279": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.03279",
+      "identity_tokens": [
+        "arXiv:2604.03279"
+      ],
+      "reason": "Lightning V2はTenstorrent向けに精度配慮設計した本番TTSでL40S比4倍低コストをうたうが、対象は音声合成モデルでありLLM推論への直接の技術移転は確認できないため。",
+      "first_checked_at": "2026-12-11T14:56:23+00:00",
+      "last_checked_at": "2026-12-11T14:56:23+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2023-2310.03003-from-words-to-watts-benchmarking-the-energy-costs-of-large-language-mode.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Rewriting TTS Inference Economics: Lightning V2 on Tenstorrent Achieves 4x Lower Cost Than NVIDIA L40S"
+    },
+    "arXiv:2604.09988": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.09988",
+      "identity_tokens": [
+        "arXiv:2604.09988"
+      ],
+      "reason": "概念ベースプルーニングは解釈可能な概念でDNNの間引きを誘導する汎用圧縮手法だが、対象は一般的なDNN部品でありLLM推論に特化した機構は確認できないため。",
+      "first_checked_at": "2026-12-11T14:56:23+00:00",
+      "last_checked_at": "2026-12-11T14:56:23+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2301.00774-sparsegpt-massive-language-models-can-be-accurately-pruned-in-one-shot.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Engineering Resource-constrained Software Systems with DNN Components: a Concept-based Pruning Approach"
+    },
+    "arXiv:2604.15529": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.15529",
+      "identity_tokens": [
+        "arXiv:2604.15529"
+      ],
+      "reason": "LACEは並列推論経路同士が推論中に注意を介して知見を共有する枠組みだが、主目的は推論の協調による品質向上であり推論システムの効率機構とは異なるため。",
+      "first_checked_at": "2026-12-11T14:56:23+00:00",
+      "last_checked_at": "2026-12-11T14:56:23+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LACE: Lattice Attention for Cross-thread Exploration"
+    },
+    "arXiv:2605.02106": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.02106",
+      "identity_tokens": [
+        "arXiv:2605.02106"
+      ],
+      "reason": "DGMMは経験を明示的に保持・再解釈できるメモリ中心AIアーキテクチャを提唱するが、概念的な基盤提案の段階でLLM推論への具体的な機構は確認できないため。",
+      "first_checked_at": "2026-12-11T14:56:23+00:00",
+      "last_checked_at": "2026-12-11T14:56:23+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2501.13956-zep-a-temporal-knowledge-graph-architecture-for-agent-memory.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "The Dynamic Gist-Based Memory Model (DGMM): A Memory-Centric Architecture for Artificial Intelligence"
+    },
+    "arXiv:2605.13534": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.13534",
+      "identity_tokens": [
+        "arXiv:2605.13534"
+      ],
+      "reason": "MultiSearchは推論段階ごとに複数クエリ検索と明示的マージを行う深層検索エージェントの枠組みだが、主対象は検索付き推論の品質でありLLM推論基盤への貢献は間接的なため。",
+      "first_checked_at": "2026-12-11T14:56:23+00:00",
+      "last_checked_at": "2026-12-11T14:56:23+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Scaling Retrieval-Augmented Reasoning with Parallel Search and Explicit Merging"
+    },
+    "arXiv:2608.11865": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.11865",
+      "identity_tokens": [
+        "arXiv:2608.11865"
+      ],
+      "reason": "『Lapis: Laplacian Spiking Attention via First-Spike Timing and Membrane Leakage』の要旨は「Self-attention has become central to spiking vision transformers, yet its query-key scoring is still largely i…」という内容で、LLM推論との関連は認められるものの、貢献の中心が応用・学習過程・周辺機構に寄っており推論システムへの直接性が弱いためborderlineとした。",
+      "first_checked_at": "2026-12-11T14:56:24+00:00",
+      "last_checked_at": "2026-12-11T14:56:24+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2409.15298-sorbet-a-neuromorphic-hardware-compatible-transformer-based-spiking-lang.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Lapis: Laplacian Spiking Attention via First-Spike Timing and Membrane Leakage"
+    },
+    "arXiv:2608.16515": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.16515",
+      "identity_tokens": [
+        "arXiv:2608.16515"
+      ],
+      "reason": "『When Context Misleads: Intent-Guided Decoding for Robust Retrieval-Augmented Generation』の要旨は「Retrieval-augmented generation (RAG) improves large language models by grounding generation in external eviden…」という内容で、LLM推論との関連は認められるものの、貢献の中心が応用・学習過程・周辺機構に寄っており推論システムへの直接性が弱いためborderlineとした。",
+      "first_checked_at": "2026-12-11T14:56:24+00:00",
+      "last_checked_at": "2026-12-11T14:56:24+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "When Context Misleads: Intent-Guided Decoding for Robust Retrieval-Augmented Generation"
+    },
+    "arXiv:2608.18704": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.18704",
+      "identity_tokens": [
+        "arXiv:2608.18704"
+      ],
+      "reason": "『MemFuse: Multi-Source Memory Fusion from Fragmented Observations』の要旨は「Long-term memory is essential for agents that operate across extended interactions, yet existing memory system…」という内容で、LLM推論との関連は認められるものの、貢献の中心が応用・学習過程・周辺機構に寄っており推論システムへの直接性が弱いためborderlineとした。",
+      "first_checked_at": "2026-12-11T14:56:24+00:00",
+      "last_checked_at": "2026-12-11T14:56:24+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MemFuse: Multi-Source Memory Fusion from Fragmented Observations"
+    },
+    "arXiv:2608.21393": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.21393",
+      "identity_tokens": [
+        "arXiv:2608.21393"
+      ],
+      "reason": "『Spyre-Accelerated Retrieval-Augmented Generation on IBM LinuxONE: A Cloud-Native Architecture for Secure, High-Throughput Enterprise AI Inference』の要旨は「Running large language models inside enterprise environments has always bumped up against a practical wall: th…」という内容で、LLM推論との関連は認められるものの、貢献の中心が応用・学習過程・周辺機構に寄っており推論システムへの直接性が弱いためborderlineとした。",
+      "first_checked_at": "2026-12-11T14:56:24+00:00",
+      "last_checked_at": "2026-12-11T14:56:24+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Spyre-Accelerated Retrieval-Augmented Generation on IBM LinuxONE: A Cloud-Native Architecture for Secure, High-Throughput Enterprise AI Inference"
+    },
+    "arXiv:2609.10861": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.10861",
+      "identity_tokens": [
+        "arXiv:2609.10861"
+      ],
+      "reason": "『REACH: Controller-Managed Long-Span ECC for HBM AI Inference』の要旨は「High-Bandwidth Memory (HBM) cost motivates stronger controller protection that can support a wider range of de…」という内容で、LLM推論との関連は認められるものの、貢献の中心が応用・学習過程・周辺機構に寄っており推論システムへの直接性が弱いためborderlineとした。",
+      "first_checked_at": "2026-12-11T14:56:24+00:00",
+      "last_checked_at": "2026-12-11T14:56:24+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "REACH: Controller-Managed Long-Span ECC for HBM AI Inference"
+    },
+    "arXiv:2610.02046": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.02046",
+      "identity_tokens": [
+        "arXiv:2610.02046"
+      ],
+      "reason": "『Prune First, Decide Fast: Scalable Semantic Query Processing with JEVDB』の要旨は「Semantic database systems extend SQL with foundation-model inference over unstructured data, but current engin…」という内容で、LLM推論との関連は認められるものの、貢献の中心が応用・学習過程・周辺機構に寄っており推論システムへの直接性が弱いためborderlineとした。",
+      "first_checked_at": "2026-12-11T14:56:24+00:00",
+      "last_checked_at": "2026-12-11T14:56:24+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Prune First, Decide Fast: Scalable Semantic Query Processing with JEVDB"
+    },
+    "arXiv:2610.09757": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.09757",
+      "identity_tokens": [
+        "arXiv:2610.09757"
+      ],
+      "reason": "『EntroPrefill: Renyi-Guided Context Pruning with Conditional Stability Guarantees for Retrieval-Augmented Generation』の要旨は「Mid-prefill pruning can reduce the sequence processed by deeper transformer layers, but attention concentratio…」という内容で、LLM推論との関連は認められるものの、貢献の中心が応用・学習過程・周辺機構に寄っており推論システムへの直接性が弱いためborderlineとした。",
+      "first_checked_at": "2026-12-11T14:56:24+00:00",
+      "last_checked_at": "2026-12-11T14:56:24+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2026-2601.07667-adaptive-layer-selection-for-layer-wise-token-pruning-in-llm-inference.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "EntroPrefill: Renyi-Guided Context Pruning with Conditional Stability Guarantees for Retrieval-Augmented Generation"
+    },
+    "arXiv:2605.24657": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.24657",
+      "identity_tokens": [
+        "arXiv:2605.24657"
+      ],
+      "reason": "推論専用配備と重み統合型配備をかさね圧縮と比較する評価研究で、配備形態の知見はあるが新たな推論機構の提案ではなく小規模評価に留まるため。",
+      "first_checked_at": "2026-12-11T14:56:28+00:00",
+      "last_checked_at": "2026-12-11T14:56:28+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2504.19413-mem0-building-production-ready-ai-agents-with-scalable-long-term-memory.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Beyond Inference-Only Deployment: Comparing Weight-Based Consolidation Against Cascading Compaction"
+    },
+    "arXiv:2606.14875": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.14875",
+      "identity_tokens": [
+        "arXiv:2606.14875"
+      ],
+      "reason": "Telegraph Englishは検索節を記号形式に書き換えて文脈圧縮する手法でトークン削減効果はあるが、主対象は小規模モデルの多段QA応用であり推論基盤への貢献は間接的なため。",
+      "first_checked_at": "2026-12-11T14:56:28+00:00",
+      "last_checked_at": "2026-12-11T14:56:28+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2304.08467-learning-to-compress-prompts-with-gist-tokens.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Context Compression Is Not One Thing: Readable Symbolic Re-expression vs. Coherent Summary at Matched Budget"
+    },
+    "arXiv:2607.23204": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.23204",
+      "identity_tokens": [
+        "arXiv:2607.23204"
+      ],
+      "reason": "文脈配慮型前置き生成で対話ロボットの応答遅延を隠す二段の逐次フレームワークは低レイテンシ応答の工夫だが、主目的は対話応用であり汎用推論機構への貢献は薄いため。",
+      "first_checked_at": "2026-12-11T14:56:28+00:00",
+      "last_checked_at": "2026-12-11T14:56:28+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2410.00037-moshi-a-speech-text-foundation-model-for-real-time-dialogue.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Low-Latency Turn-Taking via Context-Aware Preface Generation in a Real-World Dialogue Robot"
+    },
+    "arXiv:2607.26335": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.26335",
+      "identity_tokens": [
+        "arXiv:2607.26335"
+      ],
+      "reason": "fabric_extはGPU-CXLファブリック上で同一ポリシーを各層に展開するeBPFミドルウェアで、データ移動ポリシーの基盤ではあるがLLM推論への直接の機構は確認できないため。",
+      "first_checked_at": "2026-12-11T14:56:28+00:00",
+      "last_checked_at": "2026-12-11T14:56:28+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "The Fabric Is the Cluster Driver: Cross-Layer eBPF Policies for GPU-CXL Fabrics"
     }
   }
 }

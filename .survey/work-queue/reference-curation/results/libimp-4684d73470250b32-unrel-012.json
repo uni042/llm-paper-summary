@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4684d73470250b32-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2603.16044",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2603.16044",
+    "identity_tokens": [
+      "arXiv:2603.16044"
+    ],
+    "reason": "タイトルが合成指示増強によるOpenVLAのファインチューニングを明示しており、ロボット応用と学習であって推論システムへの貢献は確認できないため。",
+    "first_checked_at": "2026-12-11T14:56:23+00:00",
+    "last_checked_at": "2026-12-11T14:56:23+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2307.08691-flashattention-2.md"
+    ],
+    "title": "Enhancing Linguistic Generalization of VLA: Fine-Tuning OpenVLA via Synthetic Instruction Augmentation"
+  },
+  "processed_at": "2026-12-11T14:56:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4684d7347025",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

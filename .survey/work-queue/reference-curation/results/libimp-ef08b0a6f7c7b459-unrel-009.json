@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ef08b0a6f7c7b459-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1145/3767308.3835466",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1145/3767308.3835466",
+    "identity_tokens": [
+      "DOI:10.1145/3767308.3835466"
+    ],
+    "reason": "タイトルがストリーミング映像理解向け意味境界メモリを明示しており、映像理解応用であってLLM推論システムへの貢献は確認できないため。",
+    "first_checked_at": "2026-12-11T14:56:29+00:00",
+    "last_checked_at": "2026-12-11T14:56:29+00:00",
+    "linked_from": [
+      "papers/inference/01-offload-hierarchical-memory/2026-2603.02096-fluxmem-adaptive-hierarchical-memory-for-streaming-video-understanding.md"
+    ],
+    "title": "SemStream: Semantic Boundary-Aware Memory for Streaming Video Understanding"
+  },
+  "processed_at": "2026-12-11T14:56:29+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ef08b0a6f7c7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

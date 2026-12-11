@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-53ee9395a05c2fec-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2508.02419",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2508.02419",
+    "identity_tokens": [
+      "arXiv:2508.02419"
+    ],
+    "reason": "注意レンズでLVLMのモダリティバイアスと物体幻覚の機序を分析し軽減する研究だが、主眼は幻覚の理解と品質改善であり推論システムの効率への貢献は確認できないため。",
+    "first_checked_at": "2026-12-11T14:56:23+00:00",
+    "last_checked_at": "2026-12-11T14:56:23+00:00",
+    "linked_from": [
+      "papers/inference/07-kv-cache-optimization-compression/2023-2309.17453-streamingllm.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Modality Bias in LVLMs: Analyzing and Mitigating Object Hallucination via Attention Lens"
+  },
+  "processed_at": "2026-12-11T14:56:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-53ee9395a05c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

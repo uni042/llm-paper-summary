@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-53ee9395a05c2fec-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2604.03279",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2604.03279",
+    "identity_tokens": [
+      "arXiv:2604.03279"
+    ],
+    "reason": "Lightning V2はTenstorrent向けに精度配慮設計した本番TTSでL40S比4倍低コストをうたうが、対象は音声合成モデルでありLLM推論への直接の技術移転は確認できないため。",
+    "first_checked_at": "2026-12-11T14:56:23+00:00",
+    "last_checked_at": "2026-12-11T14:56:23+00:00",
+    "linked_from": [
+      "papers/inference/19-inference-evaluation-benchmarking/2023-2310.03003-from-words-to-watts-benchmarking-the-energy-costs-of-large-language-mode.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Rewriting TTS Inference Economics: Lightning V2 on Tenstorrent Achieves 4x Lower Cost Than NVIDIA L40S"
+  },
+  "processed_at": "2026-12-11T14:56:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-53ee9395a05c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

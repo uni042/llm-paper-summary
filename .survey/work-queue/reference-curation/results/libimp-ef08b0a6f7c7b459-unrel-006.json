@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ef08b0a6f7c7b459-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1117/12.3100284",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1117/12.3100284",
+    "identity_tokens": [
+      "DOI:10.1117/12.3100284"
+    ],
+    "reason": "タイトルが状態空間モデルによる低照度画像強調のエンコーダ・デコーダを明示しており、画像処理応用であってLLM推論への貢献は確認できないため。",
+    "first_checked_at": "2026-12-11T14:56:29+00:00",
+    "last_checked_at": "2026-12-11T14:56:29+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2312.00752-mamba-selective-state-space-linear-time-inference.md"
+    ],
+    "title": "MambaLE: a simple encoder-decoder architecture for low-light image enhancement with state space model"
+  },
+  "processed_at": "2026-12-11T14:56:29+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ef08b0a6f7c7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
