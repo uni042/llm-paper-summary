@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2831ecb229c27c3e-unrel-020",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2603.10243",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2603.10243",
+    "identity_tokens": [
+      "arXiv:2603.10243"
+    ],
+    "reason": "GR-SAPは生成リプレイでファインチューニング時の安全性アライメント劣化を防ぐ学習手法であり、推論システムへの貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T12:10:18+00:00",
+    "last_checked_at": "2026-12-11T12:10:18+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+    ],
+    "title": "GR-SAP: Generative Replay for Safety Alignment Preservation during Fine-Tuning"
+  },
+  "processed_at": "2026-12-11T12:10:18+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2831ecb229c2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

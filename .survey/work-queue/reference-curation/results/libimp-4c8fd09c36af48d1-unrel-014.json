@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4c8fd09c36af48d1-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.18653/v1/2026.dravidianlangtech-1.54",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.18653/v1/2026.dravidianlangtech-1.54",
+    "identity_tokens": [
+      "DOI:10.18653/v1/2026.dravidianlangtech-1.54"
+    ],
+    "reason": "タミル語・マラヤーラム語の政治ミーム分類という応用タスクがタイトルで明示されており、LLM推論システムの主題ではないため除外する。",
+    "first_checked_at": "2026-12-11T12:10:19+00:00",
+    "last_checked_at": "2026-12-11T12:10:19+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2021-2110.02861-8-bit-optimizers-via-block-wise-quantization.md"
+    ],
+    "title": "Semantica@DravidianLangTech 2026: Vision-Language Models for Hierarchical Political Meme Classification in Tamil and Malayalam"
+  },
+  "processed_at": "2026-12-11T12:10:19+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4c8fd09c36af",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

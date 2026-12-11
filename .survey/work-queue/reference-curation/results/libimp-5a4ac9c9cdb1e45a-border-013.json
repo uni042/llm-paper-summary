@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5a4ac9c9cdb1e45a-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2503.17353",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2503.17353",
+    "identity_tokens": [
+      "arXiv:2503.17353"
+    ],
+    "reason": "要旨は、テンソルを平坦化せず次元ごとに変換する線形層の代替NdLinearでパラメータを桁単位で削減する提案であり、推論メモリ削減に応用しうるが対象は画像・時系列等の汎用ネットワークでLLM推論への適用・効果は確認できないため境界とする。",
+    "first_checked_at": "2026-12-11T12:10:20+00:00",
+    "last_checked_at": "2026-12-11T12:10:20+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2022-2105.03824-fnet-mixing-tokens-with-fourier-transforms.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "NdLinear: Preserving Multi-Dimensional Structure for Parameter-Efficient Neural Networks"
+  },
+  "processed_at": "2026-12-11T12:10:20+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5a4ac9c9cdb1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

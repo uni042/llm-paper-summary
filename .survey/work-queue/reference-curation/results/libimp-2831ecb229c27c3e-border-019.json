@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2831ecb229c27c3e-border-019",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2602.15156",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2602.15156",
+    "identity_tokens": [
+      "arXiv:2602.15156"
+    ],
+    "reason": "Paniniは生成意味ワークスペースで経験を構造化し回答時文脈トークンを2〜30倍削減するが、対象はQAエージェントの継続学習メモリでありサービング機構ではないためborderlineとした。",
+    "first_checked_at": "2026-12-11T12:10:18+00:00",
+    "last_checked_at": "2026-12-11T12:10:18+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Panini: Continual Learning in Token Space via Structured Memory"
+  },
+  "processed_at": "2026-12-11T12:10:18+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2831ecb229c2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

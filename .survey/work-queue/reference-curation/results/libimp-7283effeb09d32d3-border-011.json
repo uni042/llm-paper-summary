@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7283effeb09d32d3-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2005.04908",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2005.04908",
+    "identity_tokens": [
+      "arXiv:2005.04908"
+    ],
+    "reason": "局所自己注意は移動ウィンドウで長文文書検索の注意計算とメモリを削減する効率的注意機構だが、対象は文書ランキング用小規模モデルでありLLM推論への直接性は弱いためborderlineとした。",
+    "first_checked_at": "2026-12-11T12:10:21+00:00",
+    "last_checked_at": "2026-12-11T12:10:21+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2020-2001.04451-reformer-the-efficient-transformer.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Local Self-Attention over Long Text for Efficient Document Retrieval"
+  },
+  "processed_at": "2026-12-11T12:10:21+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7283effeb09d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

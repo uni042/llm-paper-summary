@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-11T10:16:45+00:00",
-  "record_count": 15388,
+  "updated_at": "2026-12-11T12:10:24+00:00",
+  "record_count": 15427,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -245225,6 +245225,592 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Image Complexity-Aware Adaptive Retrieval for Efficient Vision-Language Models"
+    },
+    "arXiv:2601.01684": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.01684",
+      "identity_tokens": [
+        "arXiv:2601.01684"
+      ],
+      "reason": "LACONICは学習型スパース検索を反転索引で効率化し索引メモリを74%削減するが、対象は情報検索モデルの配備効率でありLLM推論システム中核への貢献は間接的なためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:10:18+00:00",
+      "last_checked_at": "2026-12-11T12:10:18+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2307.08691-flashattention-2.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LACONIC: Dense-Level Effectiveness for Scalable Sparse Retrieval via a Two-Phase Training Curriculum"
+    },
+    "arXiv:2602.07885": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.07885",
+      "identity_tokens": [
+        "arXiv:2602.07885"
+      ],
+      "reason": "MemCoReはエージェントメモリを圧縮階層で組織化し証拠検索を両立させるが、対象はエージェントの知識管理でありLLMサービング機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:10:18+00:00",
+      "last_checked_at": "2026-12-11T12:10:18+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2026-2601.02553-simplemem-efficient-lifelong-memory-for-llm-agents.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MemCoRe: Recovering Evidence from Progressively Compressed Factual Knowledge for Agent Memory"
+    },
+    "arXiv:2603.22492": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.22492",
+      "identity_tokens": [
+        "arXiv:2603.22492"
+      ],
+      "reason": "潜在検証器VHSは拡散Transformerの隠れ状態上で候補検証を行い検証コストを63%削減するが、対象は画像生成拡散モデルの推論時スケーリングでありLLM推論への直接性が弱いためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:10:18+00:00",
+      "last_checked_at": "2026-12-11T12:10:18+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Tiny Inference-Time Scaling with Latent Verifiers"
+    },
+    "DOI:10.48550/arxiv.2606.08105": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.48550/arxiv.2606.08105",
+      "identity_tokens": [
+        "DOI:10.48550/arxiv.2606.08105",
+        "arXiv:2606.08105"
+      ],
+      "reason": "attention sinkの二つの機構（適応的nopとbroadcast）を診断しゲーティング等の構造介入を示すが、対象は視覚Transformerの注意解析でありLLM推論システムへの直接貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:10:18+00:00",
+      "last_checked_at": "2026-12-11T12:10:18+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2402.17762-massive-activations-in-large-language-models.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Unifying View of Attention Sinks: Two Algorithms, Two Solutions"
+    },
+    "arXiv:2601.06352": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.06352",
+      "identity_tokens": [
+        "arXiv:2601.06352"
+      ],
+      "reason": "CARDはクラスタ別LoRAと推論時デコーディングへの嗜好ベクトル注入で個人化生成を行うが、主目的は個人化の品質と拡張性であり推論効率の機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:10:18+00:00",
+      "last_checked_at": "2026-12-11T12:10:18+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "CARD: Cluster-level Adaptation with Reward-guided Decoding for Personalized Text Generation"
+    },
+    "arXiv:2603.17729": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.17729",
+      "identity_tokens": [
+        "arXiv:2603.17729"
+      ],
+      "reason": "SAREは検索と推論のカスケードで細粒度視覚認識の計算オーバーヘッドを抑えるが、視覚認識応用が主体でありLLM推論システムへの貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:10:18+00:00",
+      "last_checked_at": "2026-12-11T12:10:18+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2305.05176-frugalgpt-how-to-use-large-language-models-while-reducing-cost-and-impro.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SARE: Sample-wise Adaptive Reasoning for Training-free Fine-grained Visual Recognition"
+    },
+    "arXiv:2605.21954": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.21954",
+      "identity_tokens": [
+        "arXiv:2605.21954"
+      ],
+      "reason": "prefill時の注意手がかりで動画区間を特定し文脈を切り取って再生成する推論時枠組みだが、目的は動画時刻グラウンディングの精度であり対象も特定応用のためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:10:18+00:00",
+      "last_checked_at": "2026-12-11T12:10:18+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2025-2512.06866-less-is-more-but-where-dynamic-token-compression-via-llm-guided-keyframe.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MLLMs Know When Before Speaking: Revealing and Recovering Temporal Grounding via Attention Cues"
+    },
+    "arXiv:2608.26983": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.26983",
+      "identity_tokens": [
+        "arXiv:2608.26983"
+      ],
+      "reason": "GraphMemixはエージェント長期メモリをクエリ認識型の証拠フォレストとして最適化しライフサイクルコストと精度の両立を図るが、対象はエージェントメモリ管理でありサービング機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:10:18+00:00",
+      "last_checked_at": "2026-12-11T12:10:18+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "GraphMemix: Query-Aware Evidence Forests for Long-Term Multimodal Agent Memory"
+    },
+    "arXiv:2601.06152": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.06152",
+      "identity_tokens": [
+        "arXiv:2601.06152"
+      ],
+      "reason": "HiMeSは短期・長期メモリを融合したパーソナルアシスタント向けRAGアーキテクチャだが、応用QAの品質改善が主体であり推論システム中核への貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:10:18+00:00",
+      "last_checked_at": "2026-12-11T12:10:18+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2306.07174-augmenting-language-models-with-long-term-memory.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "HiMeS: Hippocampus-inspired Memory System for Personalized AI Assistants"
+    },
+    "arXiv:2602.02498": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.02498",
+      "identity_tokens": [
+        "arXiv:2602.02498"
+      ],
+      "reason": "テスト時デトキシフィケーションは埋め込みへの零次最適化で生成を安全側へ誘導する推論時手続きだが、目的は安全性であり推論効率への貢献は確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:10:18+00:00",
+      "last_checked_at": "2026-12-11T12:10:18+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Test-Time Detoxification without Training or Learning Anything"
+    },
+    "arXiv:2602.15156": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.15156",
+      "identity_tokens": [
+        "arXiv:2602.15156"
+      ],
+      "reason": "Paniniは生成意味ワークスペースで経験を構造化し回答時文脈トークンを2〜30倍削減するが、対象はQAエージェントの継続学習メモリでありサービング機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:10:18+00:00",
+      "last_checked_at": "2026-12-11T12:10:18+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Panini: Continual Learning in Token Space via Structured Memory"
+    },
+    "arXiv:2604.12007": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.12007",
+      "identity_tokens": [
+        "arXiv:2604.12007"
+      ],
+      "reason": "Memory Worthはエージェントメモリの陳腐化検出・検索抑制のための軽量な2カウンタ信号だが、対象はエージェントメモリの品質統治でありLLM推論システムへの貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:10:19+00:00",
+      "last_checked_at": "2026-12-11T12:10:19+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "When to Forget: A Memory Governance Primitive"
+    },
+    "arXiv:2605.04213": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.04213",
+      "identity_tokens": [
+        "arXiv:2605.04213"
+      ],
+      "reason": "GPUのサイレントデータ破損パターンの大規模故障注入研究はLLM学習クラスタの信頼性モデリングに資するが、対象は学習基盤の計測であり推論システムへの直接貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:10:19+00:00",
+      "last_checked_at": "2026-12-11T12:10:19+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2104.04473-efficient-large-scale-language-model-training-on-gpu-clusters-using-mega.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "The Anatomy of Silent Data Corruption: GPU Error Pattern Study and Modeling Guidance"
+    },
+    "arXiv:2609.12354": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.12354",
+      "identity_tokens": [
+        "arXiv:2609.12354"
+      ],
+      "reason": "CueMemは記憶キューから元対話を再構成してコンパクトな証拠文脈を作り入力トークンと遅延を削減するが、対象は対話エージェントのメモリ検索でありサービング機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:10:19+00:00",
+      "last_checked_at": "2026-12-11T12:10:19+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "CueMem: Cue-Guided Context Reconstruction for Long-Term Conversational Memory"
+    },
+    "arXiv:2601.00267": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.00267",
+      "identity_tokens": [
+        "arXiv:2601.00267"
+      ],
+      "reason": "ActEraseは順伝播中の活性を差し替える学習不要の概念消去手法で推論時介入として動作するが、目的は拡散モデルの安全性操作であり推論効率への貢献は確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:10:19+00:00",
+      "last_checked_at": "2026-12-11T12:10:19+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2306.11695-a-simple-and-effective-pruning-approach-for-large-language-models.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "ActErase: A Training-Free Paradigm for Precise Concept Erasure via Activation Redirection"
+    },
+    "arXiv:2603.03583": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.03583",
+      "identity_tokens": [
+        "arXiv:2603.03583"
+      ],
+      "reason": "ByteFlowはトークナイザを排し符号化率に基づく適応バイト圧縮で分割を学習する言語モデルアーキテクチャだが、新規モデルの学習研究であり既存LLM推論システムへの直接適用は確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:10:19+00:00",
+      "last_checked_at": "2026-12-11T12:10:19+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2312.06635-gated-linear-attention-transformers-with-hardware-efficient-training.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "ByteFlow: Language Modeling through Adaptive Byte Compression without a Tokenizer"
+    },
+    "arXiv:2604.04736": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.04736",
+      "identity_tokens": [
+        "arXiv:2604.04736"
+      ],
+      "reason": "サンプリング並列はベイズ学習のサンプル評価を複数GPUへ分散しメモリ圧と時間を削減する並列化戦略だが、対象は汎用のベイズ学習でありLLM推論への直接性は弱いためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:10:19+00:00",
+      "last_checked_at": "2026-12-11T12:10:19+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Sampling Parallelism for Fast and Efficient Bayesian Learning"
+    },
+    "arXiv:2604.20117": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.20117",
+      "identity_tokens": [
+        "arXiv:2604.20117"
+      ],
+      "reason": "SCG-MEMはスキーマ制約付き生成でエージェントメモリのキー生成を制約する記憶アーキテクチャだが、対象はエージェントの記憶アクセスであり推論システム中核への貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:10:19+00:00",
+      "last_checked_at": "2026-12-11T12:10:19+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "To Know is to Construct: Schema-Constrained Generation for Agent Memory"
+    },
+    "arXiv:2606.05332": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.05332",
+      "identity_tokens": [
+        "arXiv:2606.05332"
+      ],
+      "reason": "GITCOは時系列基盤モデルの有害パッチを推論時にゲートで抑制する文脈最適化枠組みだが、対象は時系列予測の精度でありLLM推論への直接性は弱いためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:10:19+00:00",
+      "last_checked_at": "2026-12-11T12:10:19+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "GITCO: Gated Inference-Time Context Optimization in TSFMs"
+    },
+    "arXiv:2406.06890": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2406.06890",
+      "identity_tokens": [
+        "arXiv:2406.06890"
+      ],
+      "reason": "Motion Consistency Modelは動画拡散の蒸留で少数ステップサンプリングを高速化するが、対象は動画生成モデルの蒸留学習でありLLM推論システムへの直接性は弱いためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:10:20+00:00",
+      "last_checked_at": "2026-12-11T12:10:20+00:00",
+      "linked_from": [
+        "papers/inference/09-kernel-runtime-compilation/2024-d5ec11366816-pytorch-2-faster-machine-learning-through-dynamic-python-bytecode-transf.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Motion Consistency Model: Accelerating Video Diffusion with Disentangled Motion-Appearance Distillation"
+    },
+    "arXiv:2402.11893": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2402.11893",
+      "identity_tokens": [
+        "arXiv:2402.11893"
+      ],
+      "reason": "文脈情報エントロピー制約による適応デコーディングは知識衝突時の文脈忠実性を高めるデコーディング手法だが、目的は生成の忠実性であり推論効率への貢献は確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:10:20+00:00",
+      "last_checked_at": "2026-12-11T12:10:20+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Discerning and Resolving Knowledge Conflicts through Adaptive Decoding with Contextual Information-Entropy Constraint"
+    },
+    "arXiv:2102.08329": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2102.08329",
+      "identity_tokens": [
+        "arXiv:2102.08329"
+      ],
+      "reason": "モデル剪定の情報理論的正当化とレート歪み理論から導いた剪定戦略は圧縮の基礎理論として関連するが、検証はCIFAR-10とImageNetの小規模分類でありLLM推論への直接性は弱いためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:10:20+00:00",
+      "last_checked_at": "2026-12-11T12:10:20+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2004.07320-training-with-quantization-noise-for-extreme-model-compression.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "An Information-Theoretic Justification for Model Pruning"
+    },
+    "arXiv:2509.21212": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.21212",
+      "identity_tokens": [
+        "arXiv:2509.21212"
+      ],
+      "reason": "SGMemは文レベルグラフで対話履歴を組織化し文脈ウィンドウを超える長期対話の文脈供給を行うが、対象は対話エージェントのメモリ管理でありサービング機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:10:20+00:00",
+      "last_checked_at": "2026-12-11T12:10:20+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "SGMem: Sentence Graph Memory for Long-Term Conversational Agents"
+    },
+    "arXiv:2606.26511": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.26511",
+      "identity_tokens": [
+        "arXiv:2606.26511"
+      ],
+      "reason": "要旨は、事実の矛盾検出時に決定論的なsupersessionルールで古い値を退役させる双時間台帳型の検索メモリMemStrataであり、エージェントのメモリ管理としては推論基盤に隣接するが、LLM推論実行そのもの（デコード・キャッシュ・サービング）への機構貢献は示されていないため境界とする。",
+      "first_checked_at": "2026-12-11T12:10:20+00:00",
+      "last_checked_at": "2026-12-11T12:10:20+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2504.19413-mem0-building-production-ready-ai-agents-with-scalable-long-term-memory.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Temporal Validity in Retrieval Memory: Eliminating Stale-Fact Errors for AI Agents over Evolving Knowledge"
+    },
+    "arXiv:2503.17353": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2503.17353",
+      "identity_tokens": [
+        "arXiv:2503.17353"
+      ],
+      "reason": "要旨は、テンソルを平坦化せず次元ごとに変換する線形層の代替NdLinearでパラメータを桁単位で削減する提案であり、推論メモリ削減に応用しうるが対象は画像・時系列等の汎用ネットワークでLLM推論への適用・効果は確認できないため境界とする。",
+      "first_checked_at": "2026-12-11T12:10:20+00:00",
+      "last_checked_at": "2026-12-11T12:10:20+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2105.03824-fnet-mixing-tokens-with-fourier-transforms.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "NdLinear: Preserving Multi-Dimensional Structure for Parameter-Efficient Neural Networks"
+    },
+    "arXiv:2509.05385": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.05385",
+      "identity_tokens": [
+        "arXiv:2509.05385"
+      ],
+      "reason": "要旨は、推論時の推論失敗をトリガーにクラスタ化した異常サンプルでLoRAを動的に更新するSAGEというテスト時自己適応フレームワークであり、推論時機構ではあるものの目的は能力適応で推論システムの効率・実行基盤への貢献は薄いため境界とする。",
+      "first_checked_at": "2026-12-11T12:10:20+00:00",
+      "last_checked_at": "2026-12-11T12:10:20+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Lightweight Framework for Trigger-Guided LoRA-Based Self-Adaptation in LLMs"
+    },
+    "arXiv:2606.13115": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.13115",
+      "identity_tokens": [
+        "arXiv:2606.13115"
+      ],
+      "reason": "G-Longは小型LMによる三つ組抽出と注意認識型重要度スコアで対話エージェントの長期メモリを管理し計算オーバーヘッドを削減するが、対象は対話メモリ管理でありサービング機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:10:21+00:00",
+      "last_checked_at": "2026-12-11T12:10:21+00:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2023-2309.17453-streamingllm.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "G-Long: Graph-Enhanced Memory Management for Efficient Long-Term Dialogue Agents"
+    },
+    "arXiv:2607.27529": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.27529",
+      "identity_tokens": [
+        "arXiv:2607.27529"
+      ],
+      "reason": "潜在カーネル離散フローマップは相関のあるステップをネイティブに表現し少数ステップ生成を可能にするが、新規生成モデルの学習研究でありLLM推論システムへの直接適用は確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:10:21+00:00",
+      "last_checked_at": "2026-12-11T12:10:21+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Latent-Kernel Discrete Flow Maps for Few-Step Generation"
+    },
+    "arXiv:2608.22215": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.22215",
+      "identity_tokens": [
+        "arXiv:2608.22215"
+      ],
+      "reason": "二層エージェントメモリはコスト認識型の書き込みルーティング（小型→大型カスケード）で冗長メモリを最大68%剪定するが、対象はエージェント知識ライフサイクル管理でありサービング機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:10:21+00:00",
+      "last_checked_at": "2026-12-11T12:10:21+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Dual-Layer Agentic Memory with Fast Write Routing and Slow Consolidation"
+    },
+    "arXiv:2005.04908": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2005.04908",
+      "identity_tokens": [
+        "arXiv:2005.04908"
+      ],
+      "reason": "局所自己注意は移動ウィンドウで長文文書検索の注意計算とメモリを削減する効率的注意機構だが、対象は文書ランキング用小規模モデルでありLLM推論への直接性は弱いためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:10:21+00:00",
+      "last_checked_at": "2026-12-11T12:10:21+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2001.04451-reformer-the-efficient-transformer.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Local Self-Attention over Long Text for Efficient Document Retrieval"
+    },
+    "arXiv:1811.00641": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:1811.00641",
+      "identity_tokens": [
+        "arXiv:1811.00641"
+      ],
+      "reason": "オンライン埋め込み圧縮は低ランク因子分解で埋め込み層を90%圧縮し推論時間と保存量を分析するが、対象は文分類モデルの埋め込み層でありLLM推論への直接性は弱いためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:10:21+00:00",
+      "last_checked_at": "2026-12-11T12:10:21+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2016-1606.09274-compression-of-neural-machine-translation-models-via-pruning.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Online Embedding Compression for Text Classification using Low Rank Matrix Factorization"
+    },
+    "arXiv:2511.17633": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.17633",
+      "identity_tokens": [
+        "arXiv:2511.17633"
+      ],
+      "reason": "要旨は、深さ方向畳み込みを持つ軽量CNNの二値化を1.58ビット畳み込みとpre-BN残差で安定化するBD-Netであり、モデル圧縮の機構ではあるが対象はビジョンCNNでLLM推論への適用は確認できないため境界とする。",
+      "first_checked_at": "2026-12-11T12:10:21+00:00",
+      "last_checked_at": "2026-12-11T12:10:21+00:00",
+      "linked_from": [
+        "papers/inference/08-edge-on-device-llm-systems/2022-2203.11086-overcoming-oscillations-in-quantization-aware-training.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "BD-Net: Has Depth-Wise Convolution Ever Been Applied in Binary Neural Networks?"
+    },
+    "arXiv:2512.11260": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.11260",
+      "identity_tokens": [
+        "arXiv:2512.11260"
+      ],
+      "reason": "要旨は、LSH注意で大域自己注意を近似するReformerをビジョンバックボーンとしてViTと比較する実験研究であり、効率的注意の機構は推論に隣接するが評価は画像タスクのみでLLM推論への適用は示されていないため境界とする。",
+      "first_checked_at": "2026-12-11T12:10:21+00:00",
+      "last_checked_at": "2026-12-11T12:10:21+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2001.04451-reformer-the-efficient-transformer.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Do We Need Reformer for Vision? An Experimental Comparison with Vision Transformers"
+    },
+    "arXiv:2608.10502": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.10502",
+      "identity_tokens": [
+        "arXiv:2608.10502"
+      ],
+      "reason": "要旨は、誤ったメモリに依存した主張・行動・派生メモリを依存関係に基づいて巻き戻し修復するエージェントメモリ回復の定式化であり、エージェント実行基盤に隣接するがLLM推論システムの効率・実行機構への貢献は示されていないため境界とする。",
+      "first_checked_at": "2026-12-11T12:10:21+00:00",
+      "last_checked_at": "2026-12-11T12:10:21+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "From Faulty Memories to Corrected Actions: Dependency-Guided Rollback Repair for Memory-Augmented Agents"
+    },
+    "arXiv:2606.21144": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.21144",
+      "identity_tokens": [
+        "arXiv:2606.21144"
+      ],
+      "reason": "要旨は、ユーザーの嗜好条件付きの自然言語メモリポリシーで長期メモリへの書き込み対象を制御するAdaMemであり、エージェントのメモリ管理としては隣接領域だがLLM推論実行そのものへの機構貢献は薄いため境界とする。",
+      "first_checked_at": "2026-12-11T12:10:21+00:00",
+      "last_checked_at": "2026-12-11T12:10:21+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2504.19413-mem0-building-production-ready-ai-agents-with-scalable-long-term-memory.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "AdaMem: Learning What to Remember with Adaptive Memory Policies for Personalized Agents"
+    },
+    "arXiv:2505.02266": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.02266",
+      "identity_tokens": [
+        "arXiv:2505.02266"
+      ],
+      "reason": "要旨は、トークンIDからFourier展開で決定論的に埋め込みを生成し軽量MLPを後段に置くことで語彙規模に比例する埋め込み層のパラメータを削減する提案であり、推論メモリ削減に隣接するが評価は小規模モデルの自然言語推論タスクのみでLLM推論での効果は未確認のため境界とする。",
+      "first_checked_at": "2026-12-11T12:10:21+00:00",
+      "last_checked_at": "2026-12-11T12:10:21+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1909.05840-q-bert-hessian-based-ultra-low-precision-quantization-of-bert.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Parameter-Efficient Transformer Embeddings"
+    },
+    "arXiv:2511.04087": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.04087",
+      "identity_tokens": [
+        "arXiv:2511.04087"
+      ],
+      "reason": "要旨は、常識知識のマイニングをオフライン化してリアルタイムLLMデコードの推論コストを下げるEコマース推薦フレームワークE-CAREであり、推論コスト削減の工夫はあるものの主目的は推薦精度の応用であり推論システムとしての機構の一般性は薄いため境界とする。",
+      "first_checked_at": "2026-12-11T12:10:22+00:00",
+      "last_checked_at": "2026-12-11T12:10:22+00:00",
+      "linked_from": [
+        "papers/inference/13-sparse-attention/2020-2007.14062-big-bird-transformers-for-longer-sequences.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "E-CARE: An Efficient LLM-based Commonsense-Augmented Framework for E-Commerce"
+    },
+    "arXiv:2601.18642": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.18642",
+      "identity_tokens": [
+        "arXiv:2601.18642"
+      ],
+      "reason": "要旨は、生物学に着想を得た能動的忘却でエージェントメモリの保持・減衰を制御するFadeMemであり、メモリ効率の機構は推論基盤に隣接するが対象はエージェントの長期記憶管理でLLM推論実行への直接貢献は示されていないため境界とする。",
+      "first_checked_at": "2026-12-11T12:10:22+00:00",
+      "last_checked_at": "2026-12-11T12:10:22+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2504.19413-mem0-building-production-ready-ai-agents-with-scalable-long-term-memory.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "FadeMem: Biologically-Inspired Forgetting for Efficient Agent Memory"
+    },
+    "arXiv:2604.16686": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.16686",
+      "identity_tokens": [
+        "arXiv:2604.16686"
+      ],
+      "reason": "要旨は、文脈が無情報な場合に文脈なしデコードへ退避する二段ゲート付きデコード時アダプタNWCADであり、デコード機構そのものの提案ではあるが目的は信頼性（中立回帰の防止）で推論システムの効率・スループットへの貢献は示されていないため境界とする。",
+      "first_checked_at": "2026-12-11T12:10:22+00:00",
+      "last_checked_at": "2026-12-11T12:10:22+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "No-Worse Context-Aware Decoding: Preventing Neutral Regression in Context-Conditioned Generation"
     }
   }
 }

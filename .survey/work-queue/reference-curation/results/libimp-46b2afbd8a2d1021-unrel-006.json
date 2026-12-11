@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-46b2afbd8a2d1021-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.05023",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.05023",
+    "identity_tokens": [
+      "arXiv:2610.05023"
+    ],
+    "reason": "Self-Saliencyは視覚注意と推論文の整合を学習させるVLMの訓練手法であり、視覚推論の精度向上が目的で推論システムへの貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T12:10:19+00:00",
+    "last_checked_at": "2026-12-11T12:10:19+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2508.18265-internvl3-5-advancing-open-source-multimodal-models-in-versatility-reaso.md"
+    ],
+    "title": "Look Where You Say You're Looking: Self-Grounded Attention for Visual Reasoning"
+  },
+  "processed_at": "2026-12-11T12:10:19+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-46b2afbd8a2d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

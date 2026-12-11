@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1e76b7b9c8130851-unrel-020",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/eeiss65394.2025.11085607",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/eeiss65394.2025.11085607",
+    "identity_tokens": [
+      "DOI:10.1109/eeiss65394.2025.11085607"
+    ],
+    "reason": "タイトルが状態空間モデルに基づく関係抽出ニューラルネットワークを明示しており、情報抽出応用でLLM推論システムへの貢献は確認できないため。",
+    "first_checked_at": "2026-12-11T12:10:18+00:00",
+    "last_checked_at": "2026-12-11T12:10:18+00:00",
+    "linked_from": [
+      "papers/inference/19-inference-evaluation-benchmarking/2021-2111.00396-efficiently-modeling-long-sequences-with-structured-state-spaces.md"
+    ],
+    "title": "A Feature-Enhanced Joint Relation Extraction Neural Network Based on State Space Models"
+  },
+  "processed_at": "2026-12-11T12:10:18+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1e76b7b9c813",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

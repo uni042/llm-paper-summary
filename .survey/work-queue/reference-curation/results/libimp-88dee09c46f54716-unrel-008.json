@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-88dee09c46f54716-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2203.06717",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2203.06717",
+    "identity_tokens": [
+      "arXiv:2203.06717"
+    ],
+    "reason": "要旨は、31×31の大カーネル畳み込み設計を見直したCNNアーキテクチャRepLKNetであり、ビジョンCNNの話であってLLM推論システムへの貢献はないため対象外とする。",
+    "first_checked_at": "2026-12-11T12:10:22+00:00",
+    "last_checked_at": "2026-12-11T12:10:22+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2019-1901.10430-pay-less-attention-with-lightweight-and-dynamic-convolutions.md"
+    ],
+    "title": "Scaling Up Your Kernels to 31×31: Revisiting Large Kernel Design in CNNs"
+  },
+  "processed_at": "2026-12-11T12:10:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-88dee09c46f5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

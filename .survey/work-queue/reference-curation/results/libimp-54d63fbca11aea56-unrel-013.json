@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-54d63fbca11aea56-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2505.19702",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2505.19702",
+    "identity_tokens": [
+      "arXiv:2505.19702"
+    ],
+    "reason": "Point-RFTは視覚的に接地したCoTのための形式微調整と強化学習微調整の二段階学習であり、視覚文書理解の学習手法で推論システムへの貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T12:10:20+00:00",
+    "last_checked_at": "2026-12-11T12:10:20+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+    ],
+    "title": "Point-RFT: Improving Multimodal Reasoning with Visually Grounded Reinforcement Finetuning"
+  },
+  "processed_at": "2026-12-11T12:10:20+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-54d63fbca11a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

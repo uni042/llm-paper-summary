@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7283effeb09d32d3-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2406.15968",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2406.15968",
+    "identity_tokens": [
+      "arXiv:2406.15968"
+    ],
+    "reason": "ReCaLLは相対条件付き対数尤度によるメンバーシップ推論攻撃であり、事前学習データ検出のプライバシー研究で推論システムへの貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T12:10:21+00:00",
+    "last_checked_at": "2026-12-11T12:10:21+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2312.00752-mamba-selective-state-space-linear-time-inference.md"
+    ],
+    "title": "ReCaLL: Membership Inference via Relative Conditional Log-Likelihoods"
+  },
+  "processed_at": "2026-12-11T12:10:21+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7283effeb09d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

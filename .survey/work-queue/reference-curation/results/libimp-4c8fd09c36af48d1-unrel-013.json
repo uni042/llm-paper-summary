@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4c8fd09c36af48d1-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/iv55156.2024.10588746",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/iv55156.2024.10588746",
+    "identity_tokens": [
+      "DOI:10.1109/iv55156.2024.10588746"
+    ],
+    "reason": "車両時系列信号予測という自動車応用がタイトルで明示されており、LLM推論システムの主題ではないためタイトル段階で除外する。",
+    "first_checked_at": "2026-12-11T12:10:19+00:00",
+    "last_checked_at": "2026-12-11T12:10:19+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2020-2001.04451-reformer-the-efficient-transformer.md"
+    ],
+    "title": "RGANFormer: Relativistic Generative Adversarial Transformer for Time-Series Signal Forecasting on Intelligent Vehicles"
+  },
+  "processed_at": "2026-12-11T12:10:19+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4c8fd09c36af",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
