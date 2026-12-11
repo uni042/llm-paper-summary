@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-341044de47fa26e9-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2512.24733",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2512.24733",
+    "identity_tokens": [
+      "arXiv:2512.24733"
+    ],
+    "reason": "タイトルが生体分子相互作用推論とマルチオミクス経路機構解明のためのベンチマークBIOME-Benchであり、生物学分野の評価応用が主目的として明示されているため。",
+    "first_checked_at": "2026-12-11T22:27:35+00:00",
+    "last_checked_at": "2026-12-11T22:27:35+00:00",
+    "linked_from": [],
+    "title": "BIOME-Bench: A Benchmark for Biomolecular Interaction Inference and Multi-Omics Pathway Mechanism Elucidation from Scientific Literature"
+  },
+  "processed_at": "2026-12-11T22:27:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-341044de47fa",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

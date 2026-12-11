@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-341044de47fa26e9-unrel-018",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1038/s41586-026-10884-y",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1038/s41586-026-10884-y",
+    "identity_tokens": [
+      "DOI:10.1038/s41586-026-10884-y"
+    ],
+    "reason": "タイトルが空間プロテオミクスを解像するVirtual Tissues基盤モデルであり、生物学のプロテオミクス応用が主目的として明示されているため。",
+    "first_checked_at": "2026-12-11T22:27:35+00:00",
+    "last_checked_at": "2026-12-11T22:27:35+00:00",
+    "linked_from": [],
+    "title": "The Virtual Tissues foundation model resolves spatial proteomics across scales"
+  },
+  "processed_at": "2026-12-11T22:27:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-341044de47fa",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

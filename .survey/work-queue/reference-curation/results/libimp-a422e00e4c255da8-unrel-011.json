@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a422e00e4c255da8-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2406.02622",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2406.02622",
+    "identity_tokens": [
+      "arXiv:2406.02622"
+    ],
+    "reason": "LLMの安全機構やガードレールの研究動向を体系化するサーベイであり、安全性の整理であって推論サービングやデコードの技術的貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T22:27:36+00:00",
+    "last_checked_at": "2026-12-11T22:27:36+00:00",
+    "linked_from": [],
+    "title": "Safeguarding large language models: a survey"
+  },
+  "processed_at": "2026-12-11T22:27:36+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a422e00e4c25",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

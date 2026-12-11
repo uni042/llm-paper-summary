@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-95255598f9cd5317-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2604.22861",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2604.22861",
+    "identity_tokens": [
+      "arXiv:2604.22861"
+    ],
+    "reason": "文献レビューを通じた根拠付き情報検索タスクIntraViewと段階的抽出を行うLLMエージェントIntrAgentの提案であり、検索タスクの精度が目的で推論システムへの貢献は薄いためunrelatedとした。",
+    "first_checked_at": "2026-12-11T22:27:36+00:00",
+    "last_checked_at": "2026-12-11T22:27:36+00:00",
+    "linked_from": [],
+    "title": "IntrAgent: An LLM Agent for Content-Grounded Information Retrieval through Literature Review"
+  },
+  "processed_at": "2026-12-11T22:27:36+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-95255598f9cd",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

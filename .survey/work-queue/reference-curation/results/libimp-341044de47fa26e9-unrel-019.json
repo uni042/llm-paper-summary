@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-341044de47fa26e9-unrel-019",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1016/j.esd.2026.102104",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1016/j.esd.2026.102104",
+    "identity_tokens": [
+      "DOI:10.1016/j.esd.2026.102104"
+    ],
+    "reason": "タイトルが持続可能な建築性能に対するLLMの可能性のレビューであり、建築分野への応用レビューが主目的として明示されているため。",
+    "first_checked_at": "2026-12-11T22:27:35+00:00",
+    "last_checked_at": "2026-12-11T22:27:35+00:00",
+    "linked_from": [],
+    "title": "The potential of large language models for sustainable building performance: A review of applications, evaluation practices, and reliability"
+  },
+  "processed_at": "2026-12-11T22:27:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-341044de47fa",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
