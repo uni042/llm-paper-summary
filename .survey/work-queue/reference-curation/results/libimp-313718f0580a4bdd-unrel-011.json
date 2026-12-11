@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-313718f0580a4bdd-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/mipro65660.2025.11131729",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/mipro65660.2025.11131729",
+    "identity_tokens": [
+      "DOI:10.1109/mipro65660.2025.11131729"
+    ],
+    "reason": "テキストスタイル変換のためのデータ拡張にLLMを使う事例研究であり、学習データ側の応用であって推論システムではないため対象外とする。",
+    "first_checked_at": "2026-12-11T14:48:30+00:00",
+    "last_checked_at": "2026-12-11T14:48:30+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2020-2004.03844-on-the-effect-of-dropping-layers-of-pre-trained-transformer-models.md"
+    ],
+    "title": "Exploring Large Language Models for Data Augmentation: A Case Study for Text Style Transfer"
+  },
+  "processed_at": "2026-12-11T14:48:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-313718f0580a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

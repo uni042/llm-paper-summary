@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0c1fd6f151bf8047-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/ictai66417.2025.00086",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/ictai66417.2025.00086",
+    "identity_tokens": [
+      "DOI:10.1109/ictai66417.2025.00086"
+    ],
+    "reason": "多変量時系列の異常検知に疎な注意（Dozer self-attention）を組み込んだ検知モデルの精度研究であり、LLM推論への適用はないため対象外とする。",
+    "first_checked_at": "2026-12-11T14:48:28+00:00",
+    "last_checked_at": "2026-12-11T14:48:28+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2019-1904.10509-generating-long-sequences-with-sparse-transformers.md"
+    ],
+    "title": "Sparse Transformer for Anomaly Detection with Association Discrepancy"
+  },
+  "processed_at": "2026-12-11T14:48:28+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0c1fd6f151bf",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

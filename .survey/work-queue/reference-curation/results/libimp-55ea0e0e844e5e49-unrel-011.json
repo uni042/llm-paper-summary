@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-55ea0e0e844e5e49-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2606.09012",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2606.09012",
+    "identity_tokens": [
+      "arXiv:2606.09012"
+    ],
+    "reason": "量子化認識学習の勾配が低損失盆地へ偏る理由の分析であり、学習理論側の研究で推論時の量子化機構の提案ではないため対象外とする。",
+    "first_checked_at": "2026-12-11T14:48:31+00:00",
+    "last_checked_at": "2026-12-11T14:48:31+00:00",
+    "linked_from": [
+      "papers/inference/16-weight-quantization-compression/2022-2210.17323-gptq.md"
+    ],
+    "title": "Understanding Quantization-Aware Training: Gradients at Quantized Weights Bias to the Low-Loss Basin"
+  },
+  "processed_at": "2026-12-11T14:48:31+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-55ea0e0e844e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-dad0ca9707316636-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/tai.2024.3353164",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/tai.2024.3353164",
+    "identity_tokens": [
+      "DOI:10.1109/tai.2024.3353164"
+    ],
+    "reason": "注意フリーモデルによる電子健康記録の自己教師あり予測であり、対象は医療需要予測の応用でLLM推論システムへの貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T14:48:35+00:00",
+    "last_checked_at": "2026-12-11T14:48:35+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2022-2105.03824-fnet-mixing-tokens-with-fourier-transforms.md"
+    ],
+    "title": "Self-Supervised Forecasting in Electronic Health Records With Attention-Free Models"
+  },
+  "processed_at": "2026-12-11T14:48:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-dad0ca970731",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

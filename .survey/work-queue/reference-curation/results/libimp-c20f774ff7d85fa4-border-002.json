@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c20f774ff7d85fa4-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.16901",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.16901",
+    "identity_tokens": [
+      "arXiv:2605.16901"
+    ],
+    "reason": "Segment Anything Modelの学習後量子化に交差注意再構成を用いるCAR-SAMであり、量子化技術ではあるが対象は画像セグメンテーションのビジョンモデルでLLM推論への適用は示されていないため境界とする。",
+    "first_checked_at": "2026-12-11T14:48:34+00:00",
+    "last_checked_at": "2026-12-11T14:48:34+00:00",
+    "linked_from": [
+      "papers/inference/16-weight-quantization-compression/2022-2210.17323-gptq.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "CAR-SAM: Cross-Attention Reconstruction for Post-Training Quantization of the Segment Anything Model"
+  },
+  "processed_at": "2026-12-11T14:48:34+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c20f774ff7d8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

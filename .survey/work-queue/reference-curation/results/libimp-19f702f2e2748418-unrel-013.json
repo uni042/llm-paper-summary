@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-19f702f2e2748418-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2010.01376",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2010.01376",
+    "identity_tokens": [
+      "arXiv:2010.01376"
+    ],
+    "reason": "疎化・量子化したスペクトルクラスタリングの数値線形代数の研究であり、LLM推論の量子化機構とは無関係であるため対象外とする。",
+    "first_checked_at": "2026-12-11T14:48:29+00:00",
+    "last_checked_at": "2026-12-11T14:48:29+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2019-1909.05840-q-bert-hessian-based-ultra-low-precision-quantization-of-bert.md"
+    ],
+    "title": "Sparse Quantized Spectral Clustering"
+  },
+  "processed_at": "2026-12-11T14:48:29+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-19f702f2e274",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

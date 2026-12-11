@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-19f702f2e2748418-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2310.14034",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2310.14034",
+    "identity_tokens": [
+      "arXiv:2310.14034"
+    ],
+    "reason": "微調整なしのタスク適応として決定木状プロンプティングを行うTree Promptingであり、適応の正確性手法であって推論システムの機構ではないため対象外とする。",
+    "first_checked_at": "2026-12-11T14:48:29+00:00",
+    "last_checked_at": "2026-12-11T14:48:29+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2305.05176-frugalgpt-how-to-use-large-language-models-while-reducing-cost-and-impro.md"
+    ],
+    "title": "Tree Prompting: Efficient Task Adaptation without Fine-Tuning"
+  },
+  "processed_at": "2026-12-11T14:48:29+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-19f702f2e274",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

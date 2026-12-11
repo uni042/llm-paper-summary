@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ecca04e6767eb9f0-unrel-017",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2202.13110",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2202.13110",
+    "identity_tokens": [
+      "arXiv:2202.13110"
+    ],
+    "reason": "注意機構で収益最大化オークションを設計するRegretNet系の研究であり、経済応用であってLLM推論システムとは無関係であるため対象外とする。",
+    "first_checked_at": "2026-12-11T14:48:35+00:00",
+    "last_checked_at": "2026-12-11T14:48:35+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2020-2001.04451-reformer-the-efficient-transformer.md"
+    ],
+    "title": "Optimal-er Auctions through Attention"
+  },
+  "processed_at": "2026-12-11T14:48:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ecca04e6767e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

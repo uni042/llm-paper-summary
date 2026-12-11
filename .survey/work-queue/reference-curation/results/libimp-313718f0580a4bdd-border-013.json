@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-313718f0580a4bdd-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/smc58881.2025.11343692",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/smc58881.2025.11343692",
+    "identity_tokens": [
+      "DOI:10.1109/smc58881.2025.11343692"
+    ],
+    "reason": "Vision Transformerのマルチタスク応用向けエッジ・クラウド協調フレームワークであり、実行配置の工夫はあるが対象はビジョン汎用でLLM推論への適用は示されていないため境界とする。",
+    "first_checked_at": "2026-12-11T14:48:30+00:00",
+    "last_checked_at": "2026-12-11T14:48:30+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2020-2001.04451-reformer-the-efficient-transformer.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Edge-Cloud Collaborative Framework with Vision Transformer for Efficient Multi-Task Applications"
+  },
+  "processed_at": "2026-12-11T14:48:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-313718f0580a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

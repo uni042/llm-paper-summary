@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-204de34a0329678a-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2507.02860",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2507.02860",
+    "identity_tokens": [
+      "arXiv:2507.02860"
+    ],
+    "reason": "動画拡散モデルの推論をランタイム適応キャッシュで2〜3倍高速化するEasyCacheであり、推論時キャッシュ機構は直接的だが対象は動画拡散モデルでLLM推論システムの範囲外であるため境界とする。",
+    "first_checked_at": "2026-12-11T14:48:29+00:00",
+    "last_checked_at": "2026-12-11T14:48:29+00:00",
+    "linked_from": [
+      "papers/inference/09-kernel-runtime-compilation/2024-2410.02367-sageattention-accurate-8-bit-attention-for-plug-and-play-inference-accel.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Less is Enough: Training-Free Video Diffusion Acceleration via Runtime-Adaptive Caching"
+  },
+  "processed_at": "2026-12-11T14:48:29+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-204de34a0329",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

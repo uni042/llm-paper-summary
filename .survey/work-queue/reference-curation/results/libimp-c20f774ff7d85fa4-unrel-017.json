@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c20f774ff7d85fa4-unrel-017",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2603.29038",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2603.29038",
+    "identity_tokens": [
+      "arXiv:2603.29038"
+    ],
+    "reason": "敵対的微調整で憲法分類器を回避するTrojan-Speakという攻撃手法であり、推論システムの主題ではないため対象外とする。",
+    "first_checked_at": "2026-12-11T14:48:34+00:00",
+    "last_checked_at": "2026-12-11T14:48:34+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2025-2505.00949-llama-nemotron-efficient-reasoning-models.md"
+    ],
+    "title": "Trojan-Speak: Bypassing Constitutional Classifiers with No Jailbreak Tax via Adversarial Finetuning"
+  },
+  "processed_at": "2026-12-11T14:48:34+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c20f774ff7d8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

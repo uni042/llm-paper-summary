@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ecca04e6767eb9f0-unrel-020",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.17771",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.17771",
+    "identity_tokens": [
+      "arXiv:2510.17771"
+    ],
+    "reason": "VLMが視覚的証拠を見ても答えを誤る現象を注意との乖離から調べる分析であり、推論システムの技術提案ではないため対象外とする。",
+    "first_checked_at": "2026-12-11T14:48:35+00:00",
+    "last_checked_at": "2026-12-11T14:48:35+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2508.18265-internvl3-5-advancing-open-source-multimodal-models-in-versatility-reaso.md"
+    ],
+    "title": "Seeing but Not Believing: Probing the Disconnect Between Visual Attention and Answer Correctness in VLMs"
+  },
+  "processed_at": "2026-12-11T14:48:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ecca04e6767e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

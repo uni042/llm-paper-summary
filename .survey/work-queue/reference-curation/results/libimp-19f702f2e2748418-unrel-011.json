@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-19f702f2e2748418-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2409.17401",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2409.17401",
+    "identity_tokens": [
+      "arXiv:2409.17401"
+    ],
+    "reason": "報酬推論なしのRLHF向けゼロ次方策勾配であり、学習手法であって推論システムではないため対象外とする。",
+    "first_checked_at": "2026-12-11T14:48:29+00:00",
+    "last_checked_at": "2026-12-11T14:48:29+00:00",
+    "linked_from": [
+      "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md"
+    ],
+    "title": "Zeroth-Order Policy Gradient for Reinforcement Learning from Human Feedback without Reward Inference"
+  },
+  "processed_at": "2026-12-11T14:48:29+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-19f702f2e274",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

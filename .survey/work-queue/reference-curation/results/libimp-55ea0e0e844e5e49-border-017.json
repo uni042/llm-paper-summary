@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-55ea0e0e844e5e49-border-017",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2602.04803",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2602.04803",
+    "identity_tokens": [
+      "arXiv:2602.04803"
+    ],
+    "reason": "衛星搭載AI向けに冗長モードと性能モードを持つDNN加速器Safe-NEurekaであり、推論加速器ではあるが対象は宇宙機の汎用DNN処理でLLM推論とは離れているため境界とする。",
+    "first_checked_at": "2026-12-11T14:48:31+00:00",
+    "last_checked_at": "2026-12-11T14:48:31+00:00",
+    "linked_from": [
+      "papers/inference/09-kernel-runtime-compilation/2024-2408.04413-deeploy-enabling-energy-efficient-deployment-of-small-language-models-on.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Safe-NEureka: a Hybrid Modular Redundant DNN Accelerator for On-board Satellite AI Processing"
+  },
+  "processed_at": "2026-12-11T14:48:31+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-55ea0e0e844e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

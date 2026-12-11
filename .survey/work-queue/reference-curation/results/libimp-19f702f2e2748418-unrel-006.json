@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-19f702f2e2748418-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1145/3583780.3614876",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1145/3583780.3614876",
+    "identity_tokens": [
+      "DOI:10.1145/3583780.3614876"
+    ],
+    "reason": "時系列予測向けの周波数領域注意と多スケール畳み込みのネットワークであり、予測応用であってLLM推論システムとは無関係であるため対象外とする。",
+    "first_checked_at": "2026-12-11T14:48:29+00:00",
+    "last_checked_at": "2026-12-11T14:48:29+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2020-2001.04451-reformer-the-efficient-transformer.md"
+    ],
+    "title": "FAMC-Net: Frequency Domain Parity Correction Attention and Multi-Scale Dilated Convolution for Time Series Forecasting"
+  },
+  "processed_at": "2026-12-11T14:48:29+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-19f702f2e274",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

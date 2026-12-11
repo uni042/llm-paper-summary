@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ecca04e6767eb9f0-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:1901.09335",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:1901.09335",
+    "identity_tokens": [
+      "arXiv:1901.09335"
+    ],
+    "reason": "バッチ拡張で大バッチSGDの汎化を改善する学習手法であり、推論システムの主題ではないため対象外とする。",
+    "first_checked_at": "2026-12-11T14:48:35+00:00",
+    "last_checked_at": "2026-12-11T14:48:35+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+    ],
+    "title": "Augment your batch: better training with larger batches"
+  },
+  "processed_at": "2026-12-11T14:48:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ecca04e6767e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

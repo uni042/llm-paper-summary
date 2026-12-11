@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-38280238675986f1-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2605.20628",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2605.20628",
+    "identity_tokens": [
+      "arXiv:2605.20628"
+    ],
+    "reason": "タイトル『Divide-Prompt-Refine: a Training-Free, Structure-Aware Framework for Biomedical Abstract Generation』自体が特定分野の応用・評価課題を明示しており、LLM推論システムの実行・配信・メモリ管理への技術的貢献はタイトル上確認できないため、タイトル段階でunrelatedとした。",
+    "first_checked_at": "2026-12-11T14:48:30+00:00",
+    "last_checked_at": "2026-12-11T14:48:30+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2021-2112.07916-longt5-efficient-text-to-text-transformer-for-long-sequences.md"
+    ],
+    "title": "Divide-Prompt-Refine: a Training-Free, Structure-Aware Framework for Biomedical Abstract Generation"
+  },
+  "processed_at": "2026-12-11T14:48:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-382802386759",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
