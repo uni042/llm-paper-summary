@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-76e399938b545714-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2508.04073",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2508.04073",
+    "identity_tokens": [
+      "arXiv:2508.04073"
+    ],
+    "reason": "要旨は、データ処理・選択・訓練戦略・アーキテクチャ調整を組み合わせたLLM能力改善の修士論文ベースの総括であり、推論システムへの具体的な機構提案が確認できないため対象外とする。",
+    "first_checked_at": "2026-12-11T10:16:42+00:00",
+    "last_checked_at": "2026-12-11T10:16:42+00:00",
+    "linked_from": [
+      "papers/inference/16-weight-quantization-compression/2024-2402.04291-billm-pushing-the-limit-of-post-training-quantization-for-llms.md"
+    ],
+    "title": "Efficient Strategy for Improving Large Language Model (LLM) Capabilities"
+  },
+  "processed_at": "2026-12-11T10:16:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-76e399938b54",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

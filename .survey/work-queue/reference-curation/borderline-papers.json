@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-11T10:10:40+00:00",
-  "record_count": 15374,
+  "updated_at": "2026-12-11T10:16:45+00:00",
+  "record_count": 15388,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -245015,6 +245015,216 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Self-signals Driven Multi-LLM Debate for Efficient and Accurate Reasoning"
+    },
+    "arXiv:2507.07695": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2507.07695",
+      "identity_tokens": [
+        "arXiv:2507.07695"
+      ],
+      "reason": "K2RAGは密・疎ベクトル検索と知識グラフと要約を組み合わせるRAGフレームワークで検索品質と処理効率の改善を狙うが、主目的は質問応答の精度であり、LLM推論の実行・配信・メモリ管理への直接の技術的貢献は要旨上薄いためborderlineとした。",
+      "first_checked_at": "2026-12-11T10:16:40+00:00",
+      "last_checked_at": "2026-12-11T10:16:40+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2112.07916-longt5-efficient-text-to-text-transformer-for-long-sequences.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "KeyKnowledgeRAG (K^2RAG): An Enhanced RAG method for improved LLM question-answering capabilities"
+    },
+    "arXiv:2410.01289": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2410.01289",
+      "identity_tokens": [
+        "arXiv:2410.01289"
+      ],
+      "reason": "フォトニックアナログNNアクセラレータの非理想性を敵対的重み攻撃への防御に転用する枠組みで、推論ハードウェアには関係するが主目的は推論効率ではなくハードウェアの頑健性・防御であり、推論システムへの貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-11T10:16:40+00:00",
+      "last_checked_at": "2026-12-11T10:16:40+00:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2023-2305.19533-lightening-transformer-a-dynamically-operated-optically-interconnected-p.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "The Unlikely Hero: Nonideality in Analog Photonic Neural Networks as Built-in Defender Against Adversarial Attacks"
+    },
+    "arXiv:2509.26335": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.26335",
+      "identity_tokens": [
+        "arXiv:2509.26335"
+      ],
+      "reason": "TrackCore-FはTransformerをFPGAへ配置するモデル分割等の方法論とツールを開発するが、適用対象は素粒子トラッキングという特定応用であり、LLM推論への直接適用は要旨上確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-11T10:16:40+00:00",
+      "last_checked_at": "2026-12-11T10:16:40+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2411.18148-a-runtime-adaptive-transformer-neural-network-accelerator-on-fpgas.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "TrackCore-F: Deploying Transformer-Based Subatomic Particle Tracking on FPGAs"
+    },
+    "arXiv:2305.02437": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2305.02437",
+      "identity_tokens": [
+        "arXiv:2305.02437"
+      ],
+      "reason": "SelfMemは生成結果自体をメモリとして反復的に蓄積・選択する検索拡張生成フレームワークで、生成システムの構成には関わるが主目的はテキスト生成の品質であり、LLM推論の実行効率への貢献は要旨上薄いためborderlineとした。",
+      "first_checked_at": "2026-12-11T10:16:40+00:00",
+      "last_checked_at": "2026-12-11T10:16:40+00:00",
+      "linked_from": [
+        "papers/inference/13-sparse-attention/2020-2007.14062-big-bird-transformers-for-longer-sequences.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Lift Yourself Up: Retrieval-augmented Text Generation with Self Memory"
+    },
+    "arXiv:2503.01773": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2503.01773",
+      "identity_tokens": [
+        "arXiv:2503.01773"
+      ],
+      "reason": "ADAPTVISは推論時の信頼度でVLMの注意を鋭くする推論時手法だが、目的は空間推論能力の改善であり、推論システムの効率・配信・メモリ管理への貢献ではなく解釈可能性に根ざす能力改善のためborderlineとした。",
+      "first_checked_at": "2026-12-11T10:16:40+00:00",
+      "last_checked_at": "2026-12-11T10:16:40+00:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2023-2309.17453-streamingllm.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Why Is Spatial Reasoning Hard for VLMs? An Attention Mechanism Perspective on Focus Areas"
+    },
+    "arXiv:2603.16496": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.16496",
+      "identity_tokens": [
+        "arXiv:2603.16496"
+      ],
+      "reason": "AdaMemは作業・エピソード・ペルソナ・グラフの4種メモリと適応的粒度を持つ対話エージェント用メモリ枠組みで、エージェント実行時の文脈管理には関係するが主目的は長期対話の理解品質であり推論効率への貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-11T10:16:40+00:00",
+      "last_checked_at": "2026-12-11T10:16:40+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2501.13956-zep-a-temporal-knowledge-graph-architecture-for-agent-memory.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "AdaMem: Adaptive User-Centric Memory for Long-Horizon Dialogue Agents"
+    },
+    "arXiv:2508.05672": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2508.05672",
+      "identity_tokens": [
+        "arXiv:2508.05672"
+      ],
+      "reason": "LMARはLLM誘導のデータ合成と対照学習でドメイン特化検索器を適応させ索引コストの低減を狙うRAG構成要素だが、対象は埋め込み検索器の適応でありLLM推論の実行・配信への直接貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-11T10:16:40+00:00",
+      "last_checked_at": "2026-12-11T10:16:40+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LMAR: Language Model Augmented Retriever for Domain-specific Knowledge Indexing"
+    },
+    "arXiv:2503.04346": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2503.04346",
+      "identity_tokens": [
+        "arXiv:2503.04346"
+      ],
+      "reason": "要旨は、入力埋め込み前段のidentity層だけを嗜好学習し、推論時にaligned/unaligned埋め込みを補間係数で混ぜてアライメント強度を制御するCLMであり、推論時機構ではあるものの目的は振る舞い制御で推論システムの効率・実行への貢献は示されていないため境界とする。",
+      "first_checked_at": "2026-12-11T10:16:42+00:00",
+      "last_checked_at": "2026-12-11T10:16:42+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Adding Alignment Control to Language Models"
+    },
+    "arXiv:2510.02669": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.02669",
+      "identity_tokens": [
+        "arXiv:2510.02669"
+      ],
+      "reason": "要旨は、演算子の生成・融合・削除とコスト意識的最適化でマルチエージェント構成を自動探索するAutoMaASであり、推論コスト3〜5%削減をうたうものの主貢献はエージェント構成探索であってLLM推論システムの実行機構ではないため境界とする。",
+      "first_checked_at": "2026-12-11T10:16:42+00:00",
+      "last_checked_at": "2026-12-11T10:16:42+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2203.07814-competition-level-code-generation-with-alphacode.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "AutoMaAS: Self-Evolving Multi-Agent Architecture Search for Large Language Models"
+    },
+    "arXiv:2601.05890": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.05890",
+      "identity_tokens": [
+        "arXiv:2601.05890"
+      ],
+      "reason": "StackPlannerは文脈肥大と誤り蓄積に対しタスクレベルメモリ制御と調整経験メモリを持つ階層型マルチエージェント基盤で、エージェント実行時の文脈管理には関係するが主目的は協調の安定性であり推論効率への貢献は間接的なためborderlineとした。",
+      "first_checked_at": "2026-12-11T10:16:43+00:00",
+      "last_checked_at": "2026-12-11T10:16:43+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "StackPlanner: A Centralized Hierarchical Multi-Agent System with Task-Experience Memory Management"
+    },
+    "arXiv:2509.01957": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.01957",
+      "identity_tokens": [
+        "arXiv:2509.01957"
+      ],
+      "reason": "連合基盤モデルの過酷な無線環境への展開を通信配慮型連合学習で論じる展望・課題整理のサーベイであり、分散配置には関係するが具体的な推論システム機構の提案ではなく貢献が間接的なためborderlineとした。",
+      "first_checked_at": "2026-12-11T10:16:44+00:00",
+      "last_checked_at": "2026-12-11T10:16:44+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2025-f103beecee83-resource-efficient-algorithms-and-systems-of-foundation-models-a-survey.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Federated Foundation Models in Harsh Wireless Environments: Prospects, Challenges, and Future Directions"
+    },
+    "arXiv:2510.24811": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.24811",
+      "identity_tokens": [
+        "arXiv:2510.24811"
+      ],
+      "reason": "ProofSketchは記号的閉包計算と検証誘導のスケッチ生成で推論チェーンのトークン消費・計算コスト・遅延を削減するが、対象は推論アルゴリズム側の生成効率でありサービング等の推論システム機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-11T10:16:44+00:00",
+      "last_checked_at": "2026-12-11T10:16:44+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2412.18547-token-budget-aware-llm-reasoning.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "ProofSketch: Efficient Verified Reasoning for Large Language Models"
+    },
+    "arXiv:2601.15709": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.15709",
+      "identity_tokens": [
+        "arXiv:2601.15709"
+      ],
+      "reason": "AgentSMは実行トレースを構造化プログラムとして意味メモリに蓄積し再利用するText-to-SQLエージェント枠組みで、エージェント実行の反復削減には関わるが主目的はSQL生成の正確性・安定性であり推論システムへの貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-11T10:16:44+00:00",
+      "last_checked_at": "2026-12-11T10:16:44+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2504.19413-mem0-building-production-ready-ai-agents-with-scalable-long-term-memory.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "AgentSM: Semantic Memory for Agentic Text-to-SQL"
+    },
+    "arXiv:2512.15372": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.15372",
+      "identity_tokens": [
+        "arXiv:2512.15372"
+      ],
+      "reason": "ICARは画像の複雑さに応じてVLM視覚エンコーダの早期終了パスを使い分ける適応計算で推論計算量の削減を狙うが、対象は視覚エンコーダ側の画像検索マッチングでありLLMデコードやサービングへの直接貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-11T10:16:44+00:00",
+      "last_checked_at": "2026-12-11T10:16:44+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2506.06884-free-fast-and-robust-vision-language-models-with-early-exits.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Image Complexity-Aware Adaptive Retrieval for Efficient Vision-Language Models"
     }
   }
 }

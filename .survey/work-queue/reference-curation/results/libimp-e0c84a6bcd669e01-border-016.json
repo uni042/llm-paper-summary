@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e0c84a6bcd669e01-border-016",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2512.15372",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2512.15372",
+    "identity_tokens": [
+      "arXiv:2512.15372"
+    ],
+    "reason": "ICARは画像の複雑さに応じてVLM視覚エンコーダの早期終了パスを使い分ける適応計算で推論計算量の削減を狙うが、対象は視覚エンコーダ側の画像検索マッチングでありLLMデコードやサービングへの直接貢献は限定的なためborderlineとした。",
+    "first_checked_at": "2026-12-11T10:16:44+00:00",
+    "last_checked_at": "2026-12-11T10:16:44+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2025-2506.06884-free-fast-and-robust-vision-language-models-with-early-exits.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Image Complexity-Aware Adaptive Retrieval for Efficient Vision-Language Models"
+  },
+  "processed_at": "2026-12-11T10:16:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e0c84a6bcd66",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-05d2f42a562906bc-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2512.08743",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2512.08743",
+    "identity_tokens": [
+      "arXiv:2512.08743"
+    ],
+    "reason": "単一エージェント性能のスケーリングではマルチエージェント知能が自動的には得られないことを41モデルで実証し研究方向を提示する立場・評価研究であり、推論システムの機構への貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T10:16:40+00:00",
+    "last_checked_at": "2026-12-11T10:16:40+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md"
+    ],
+    "title": "Single-Agent Scaling Fails Multi-Agent Intelligence: Towards Foundation Models with Native Multi-Agent Intelligence"
+  },
+  "processed_at": "2026-12-11T10:16:40+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-05d2f42a5629",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

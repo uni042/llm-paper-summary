@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e0c84a6bcd669e01-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2511.11572",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2511.11572",
+    "identity_tokens": [
+      "arXiv:2511.11572"
+    ],
+    "reason": "LLMアーキテクチャとスケーリング則・コスト見積もりの要約であり、要旨自身が新規性はないと明記する概説で、推論システムへの具体的な技術的貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T10:16:45+00:00",
+    "last_checked_at": "2026-12-11T10:16:45+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+    ],
+    "title": "LLM Architecture, Scaling Laws, and Economics: A Quick Summary"
+  },
+  "processed_at": "2026-12-11T10:16:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e0c84a6bcd66",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

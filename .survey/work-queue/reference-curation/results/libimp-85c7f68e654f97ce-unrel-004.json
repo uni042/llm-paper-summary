@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-85c7f68e654f97ce-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2601.10678",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2601.10678",
+    "identity_tokens": [
+      "arXiv:2601.10678"
+    ],
+    "reason": "PMATICは学習モデル駆動の可逆データ圧縮で圧縮側と伸長側の予測不一致に耐える区間符号化アルゴリズムであり、対象はデータ圧縮の符号化でモデル推論システムの圧縮・配信とは別物であるためunrelatedとした。",
+    "first_checked_at": "2026-12-11T10:16:43+00:00",
+    "last_checked_at": "2026-12-11T10:16:43+00:00",
+    "linked_from": [
+      "papers/inference/19-inference-evaluation-benchmarking/2025-2506.09501-understanding-and-mitigating-numerical-sources-of-nondeterminism-in-llm-inference.md"
+    ],
+    "title": "Synchronizing Probabilities in Model-Driven Lossless Compression"
+  },
+  "processed_at": "2026-12-11T10:16:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-85c7f68e654f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

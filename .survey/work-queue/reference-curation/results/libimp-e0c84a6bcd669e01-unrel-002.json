@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e0c84a6bcd669e01-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2410.04193",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2410.04193",
+    "identity_tokens": [
+      "arXiv:2410.04193"
+    ],
+    "reason": "P-TLDINetsはテイラー級数展開に基づく潜在ダイナミクス同定NNでパラメータ化PDEの縮約モデルを学習する手法であり、科学計算の代理モデルが対象でLLM推論システムへの貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T10:16:44+00:00",
+    "last_checked_at": "2026-12-11T10:16:44+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2303.06349-resurrecting-recurrent-neural-networks-for-long-sequences.md"
+    ],
+    "title": "Parametric Taylor series based latent dynamics identification neural networks"
+  },
+  "processed_at": "2026-12-11T10:16:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e0c84a6bcd66",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

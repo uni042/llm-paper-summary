@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-70a03d40f0a4c943-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1117/12.3088253",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1117/12.3088253",
+    "identity_tokens": [
+      "DOI:10.1117/12.3088253"
+    ],
+    "reason": "タイトル『A lightweight framework for collaborative optimization of algorithms and neural networks in e-commerce image-text retrieval』自体が特定分野の応用・評価課題を明示しており、LLM推論システムの実行・配信・メモリ管理への技術的貢献はタイトル上確認できないため、タイトル段階でunrelatedとした。",
+    "first_checked_at": "2026-12-11T10:16:42+00:00",
+    "last_checked_at": "2026-12-11T10:16:42+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+    ],
+    "title": "A lightweight framework for collaborative optimization of algorithms and neural networks in e-commerce image-text retrieval"
+  },
+  "processed_at": "2026-12-11T10:16:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-70a03d40f0a4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
