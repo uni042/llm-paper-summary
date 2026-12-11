@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cd5176b22c23ff37-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.01940",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.01940",
+    "identity_tokens": [
+      "arXiv:2611.01940"
+    ],
+    "reason": "『ReWY: Faster Backpropagation for Delta-Rule Attention - From 7 to 3 Matrix Multiplications』の要旨は「Delta-rule linear attention underlies language models such as Kimi Linear and Qwen3-Next. Chunkwise implementa…」という内容で、LLM推論との関連は認められるものの、貢献の中心が応用・学習過程・周辺機構に寄っており推論システムへの直接性が弱いためborderlineとした。",
+    "first_checked_at": "2026-12-11T17:35:10+00:00",
+    "last_checked_at": "2026-12-11T17:35:10+00:00",
+    "linked_from": [
+      "papers/inference/20-linear-recurrent-language-models/2024-2412.06464-gated-delta-networks-improving-mamba2-with-delta-rule.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "ReWY: Faster Backpropagation for Delta-Rule Attention - From 7 to 3 Matrix Multiplications"
+  },
+  "processed_at": "2026-12-11T17:35:10+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cd5176b22c23",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

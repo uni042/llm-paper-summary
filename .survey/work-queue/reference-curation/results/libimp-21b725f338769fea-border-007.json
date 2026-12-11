@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-21b725f338769fea-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/iscas66217.2026.11562676",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/iscas66217.2026.11562676",
+    "identity_tokens": [
+      "DOI:10.1109/iscas66217.2026.11562676"
+    ],
+    "reason": "abstractを確認し、「As the demand for high-precision training and inference of deep neural networks (DNNs) continues to grow, floa」という内容から、推論効率化との関連は認められるものの、貢献が汎用・応用寄り又はLLM推論への直接性が限定的なためborderlineとした（対象: InFP: A 17.97 TFLOPS/W Reconfigurable SRAM Based Computing-i）。",
+    "first_checked_at": "2026-12-11T17:35:05+00:00",
+    "last_checked_at": "2026-12-11T17:35:05+00:00",
+    "linked_from": [
+      "papers/inference/16-weight-quantization-compression/2022-2210.17323-gptq.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "InFP: A 17.97 TFLOPS/W Reconfigurable SRAM Based Computing-in-Memory Macro for BF16 MAC Operations"
+  },
+  "processed_at": "2026-12-11T17:35:05+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-21b725f33876",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

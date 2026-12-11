@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cd5176b22c23ff37-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.11115",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.11115",
+    "identity_tokens": [
+      "arXiv:2610.11115"
+    ],
+    "reason": "『Dynamics as Code: On Model Compression via Dynamic System』の要旨は「The escalating size of pretrained neural networks has rendered model compression a prerequisite for deployment…」という内容で、LLM推論との関連は認められるものの、貢献の中心が応用・学習過程・周辺機構に寄っており推論システムへの直接性が弱いためborderlineとした。",
+    "first_checked_at": "2026-12-11T17:35:09+00:00",
+    "last_checked_at": "2026-12-11T17:35:09+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2409.00592-hyper-compression-model-compression-via-hyperfunction.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Dynamics as Code: On Model Compression via Dynamic System"
+  },
+  "processed_at": "2026-12-11T17:35:10+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cd5176b22c23",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

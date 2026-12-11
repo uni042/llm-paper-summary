@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-003f0f45a46c7910-unrel-018",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2305.12201",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2305.12201",
+    "identity_tokens": [
+      "arXiv:2305.12201"
+    ],
+    "reason": "abstractを確認し、「Distributed data-parallel (DDP) training improves overall application throughput as multiple devices train on 」という内容から、本論文の主目的はLLM推論システム以外にあり、推論基盤への直接の技術的貢献は確認できないためunrelatedとした（対象: GraVAC: Adaptive Compression for Communication-Efficient Dis）。",
+    "first_checked_at": "2026-12-11T17:35:04+00:00",
+    "last_checked_at": "2026-12-11T17:35:04+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2020-2008.12260-pollux-co-adaptive-cluster-scheduling-for-goodput-optimized-deep-learnin.md"
+    ],
+    "title": "GraVAC: Adaptive Compression for Communication-Efficient Distributed DL Training"
+  },
+  "processed_at": "2026-12-11T17:35:04+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-003f0f45a46c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

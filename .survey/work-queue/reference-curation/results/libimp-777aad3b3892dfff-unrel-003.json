@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-777aad3b3892dfff-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.18653/v1/2025.findings-ijcnlp.7",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.18653/v1/2025.findings-ijcnlp.7",
+    "identity_tokens": [
+      "DOI:10.18653/v1/2025.findings-ijcnlp.7"
+    ],
+    "reason": "『Building Helpful-Only Large Language Models: A Complete Approach from Motivation to Evaluation』の要旨は「Reinforcement learning from AI feedback (RLAIF) is widely used for customizing the safety policies of large la…」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T17:35:07+00:00",
+    "last_checked_at": "2026-12-11T17:35:07+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2312.07104-sglang-efficient-execution-structured-language-model-programs.md"
+    ],
+    "title": "Building Helpful-Only Large Language Models: A Complete Approach from Motivation to Evaluation"
+  },
+  "processed_at": "2026-12-11T17:35:07+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-777aad3b3892",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

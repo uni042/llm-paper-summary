@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-cc03dfd89c329528-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2603.05172",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2603.05172",
+    "identity_tokens": [
+      "arXiv:2603.05172"
+    ],
+    "reason": "abstractを確認し、「The growing demand for machine learning applications in the context of the Internet of Things calls for new ap」という内容から、推論効率化との関連は認められるものの、貢献が汎用・応用寄り又はLLM推論への直接性が限定的なためborderlineとした（対象: Trainable Bitwise Soft Quantization for Input Feature Compre）。",
+    "first_checked_at": "2026-12-11T17:35:09+00:00",
+    "last_checked_at": "2026-12-11T17:35:09+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2021-2110.02861-8-bit-optimizers-via-block-wise-quantization.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Trainable Bitwise Soft Quantization for Input Feature Compression"
+  },
+  "processed_at": "2026-12-11T17:35:09+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-cc03dfd89c32",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

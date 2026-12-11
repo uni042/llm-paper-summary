@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-178bcc916ba18d2d-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.26413",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.26413",
+    "identity_tokens": [
+      "arXiv:2611.26413"
+    ],
+    "reason": "『Sequential Anytime Valid Tests for Efficient Inference-Time Alignment』の要旨は「Inference-time alignment methods, such as Best-of-N (BoN), improve language model outputs by generating multip…」という内容で、LLM推論との関連は認められるものの、貢献の中心が応用・学習過程・周辺機構に寄っており推論システムへの直接性が弱いためborderlineとした。",
+    "first_checked_at": "2026-12-11T17:35:04+00:00",
+    "last_checked_at": "2026-12-11T17:35:04+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2410.20290-fast-best-of-n-decoding-via-speculative-rejection.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Sequential Anytime Valid Tests for Efficient Inference-Time Alignment"
+  },
+  "processed_at": "2026-12-11T17:35:04+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-178bcc916ba1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

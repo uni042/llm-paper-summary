@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1794cd507bdaec0b-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.39416",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.39416",
+    "identity_tokens": [
+      "arXiv:2610.39416"
+    ],
+    "reason": "タイトル『Decoding Geometry, Not Tokens: Efficient VLMs for Robot Affordance and Trajectory Prediction』自体がLLM推論システムとは異なる分野・応用課題を明示しており、推論・サービング・KVキャッシュ等の技術的貢献はタイトル上確認できないため、タイトル段階でunrelatedとした。",
+    "first_checked_at": "2026-12-11T17:35:04+00:00",
+    "last_checked_at": "2026-12-11T17:35:04+00:00",
+    "linked_from": [
+      "papers/inference/21-static-structured-pruning/2025-2506.01844-smolvla-a-vision-language-action-model-for-affordable-and-efficient-robo.md"
+    ],
+    "title": "Decoding Geometry, Not Tokens: Efficient VLMs for Robot Affordance and Trajectory Prediction"
+  },
+  "processed_at": "2026-12-11T17:35:04+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1794cd507bda",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
