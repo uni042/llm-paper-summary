@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2562d97491cf0285-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2512.22804",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2512.22804",
+    "identity_tokens": [
+      "arXiv:2512.22804"
+    ],
+    "reason": "テンソル単位でFP8とBF16等の表現を動的に選ぶMoRは混合精度学習の枠組みであり、対象は学習の数値表現選択で推論時の量子化実行ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T22:25:58+00:00",
+    "last_checked_at": "2026-12-11T22:25:58+00:00",
+    "linked_from": [],
+    "title": "MoR: Mixture Of Representations For Mixed-Precision Training"
+  },
+  "processed_at": "2026-12-11T22:25:58+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2562d97491cf",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

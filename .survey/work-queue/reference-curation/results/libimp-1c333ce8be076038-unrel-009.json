@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1c333ce8be076038-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2211.03237",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2211.03237",
+    "identity_tokens": [
+      "arXiv:2211.03237"
+    ],
+    "reason": "注意ベース自己回帰モデルの学習を安定させるため生成と並行に注意を強制するParallel Attention Forcingであり、対象は機械翻訳等の学習法で推論デコードの効率化ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T22:25:57+00:00",
+    "last_checked_at": "2026-12-11T22:25:57+00:00",
+    "linked_from": [],
+    "title": "Parallel Attention Forcing for Machine Translation"
+  },
+  "processed_at": "2026-12-11T22:25:58+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1c333ce8be07",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

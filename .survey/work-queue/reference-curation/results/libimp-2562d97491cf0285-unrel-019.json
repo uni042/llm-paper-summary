@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2562d97491cf0285-unrel-019",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2310.10844",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2310.10844",
+    "identity_tokens": [
+      "arXiv:2310.10844"
+    ],
+    "reason": "ジェイルブレイク等の敵対的攻撃に対するLLMの脆弱性と安全アライメントを概観するサーベイであり、安全性の整理であって推論実行の機構ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T22:25:58+00:00",
+    "last_checked_at": "2026-12-11T22:25:58+00:00",
+    "linked_from": [],
+    "title": "Survey of Vulnerabilities in Large Language Models Revealed by Adversarial Attacks"
+  },
+  "processed_at": "2026-12-11T22:25:58+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2562d97491cf",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-092df34ec9f587bf-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.21437/interspeech.2024-1102",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.21437/interspeech.2024-1102",
+    "identity_tokens": [
+      "DOI:10.21437/interspeech.2024-1102"
+    ],
+    "reason": "タイトル「Introduction To Partial Fine-tuning: A Comprehensive Evaluation Of End-to-end Children's Automatic Speech Recognition Adaptation」自体が児童向け自動音声認識の適応という音響応用を明示し、LLM推論システムの主題ではないためタイトル段階で除外する。",
+    "first_checked_at": "2026-12-11T22:25:56+00:00",
+    "last_checked_at": "2026-12-11T22:25:56+00:00",
+    "linked_from": [],
+    "title": "Introduction To Partial Fine-tuning: A Comprehensive Evaluation Of End-to-end Children's Automatic Speech Recognition Adaptation"
+  },
+  "processed_at": "2026-12-11T22:25:57+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-092df34ec9f5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

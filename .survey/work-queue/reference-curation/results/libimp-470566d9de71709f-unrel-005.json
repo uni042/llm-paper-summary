@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-470566d9de71709f-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2512.14333",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2512.14333",
+    "identity_tokens": [
+      "arXiv:2512.14333"
+    ],
+    "reason": "テキスト画像拡散モデルの悪意ある編集を妨げるため二重注意で誘導する不可視摂動DANPの防御研究であり、推論効率ではなく生成の安全性が目的のためunrelatedとした。",
+    "first_checked_at": "2026-12-11T22:25:59+00:00",
+    "last_checked_at": "2026-12-11T22:25:59+00:00",
+    "linked_from": [],
+    "title": "Dual Attention Guided Defense Against Malicious Edits"
+  },
+  "processed_at": "2026-12-11T22:25:59+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-470566d9de71",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

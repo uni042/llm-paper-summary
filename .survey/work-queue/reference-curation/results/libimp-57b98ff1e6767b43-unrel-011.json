@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-57b98ff1e6767b43-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2511.10492",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2511.10492",
+    "identity_tokens": [
+      "arXiv:2511.10492"
+    ],
+    "reason": "生成型推薦基盤モデルへ分類体系等の人手の事前知識をマルチヘッドデコードで組み込む研究であり、目的は多様性等の推薦目的の達成で推論効率ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T22:26:01+00:00",
+    "last_checked_at": "2026-12-11T22:26:01+00:00",
+    "linked_from": [],
+    "title": "Guiding Generative Recommender Systems with Structured Human Priors via Multi-head Decoding"
+  },
+  "processed_at": "2026-12-11T22:26:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-57b98ff1e676",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

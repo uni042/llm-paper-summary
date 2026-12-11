@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1c333ce8be076038-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2508.13397",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2508.13397",
+    "identity_tokens": [
+      "arXiv:2508.13397"
+    ],
+    "reason": "異種ノードで複数CPUコアを使いGPU対応AllReduceを高速化する最適化であり、対象は深層学習の学習時集合通信で推論サービングの通信ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T22:25:57+00:00",
+    "last_checked_at": "2026-12-11T22:25:57+00:00",
+    "linked_from": [],
+    "title": "Optimizing Allreduce Operations for Modern Heterogeneous Architectures with Multiple Processes per GPU"
+  },
+  "processed_at": "2026-12-11T22:25:57+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1c333ce8be07",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

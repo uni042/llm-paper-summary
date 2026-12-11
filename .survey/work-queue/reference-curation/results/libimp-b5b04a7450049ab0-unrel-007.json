@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b5b04a7450049ab0-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2603.09652",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2603.09652",
+    "identity_tokens": [
+      "arXiv:2603.09652"
+    ],
+    "reason": "要旨は「MiniAppBench: Evaluating the Shift from Text to Interactive HTML Responses in LLM-Powered Assistants」について、With the rapid advancement of Large Language Models (LLMs) in code generation, human-AI interaction is evolving from static text responses to dynamic, interactive HTML-based applications, which we ter と述べる。本件はLLMアシスタントの対話型HTML応答への移行を測るベンチマーク（評価）であり、推論システムへの貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T22:26:04+00:00",
+    "last_checked_at": "2026-12-11T22:26:04+00:00",
+    "linked_from": [],
+    "title": "MiniAppBench: Evaluating the Shift from Text to Interactive HTML Responses in LLM-Powered Assistants"
+  },
+  "processed_at": "2026-12-11T22:26:04+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b5b04a745004",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

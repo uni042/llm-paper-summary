@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-11T22:22:34+00:00",
-  "record_count": 15814,
+  "updated_at": "2026-12-11T22:26:06+00:00",
+  "record_count": 15852,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -251537,6 +251537,502 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Fourier or Wavelet bases as counterpart self-attention in spikformer for efficient visual classification"
+    },
+    "arXiv:2512.12543": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.12543",
+      "identity_tokens": [
+        "arXiv:2512.12543"
+      ],
+      "reason": "固有ベクトル中心性に基づくプルーニングでファインチューニングを効率化する研究で枝刈りと関わるが、対象は学習の効率化であり推論時の圧縮実行としての効果は要旨で示されないためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:25:57+00:00",
+      "last_checked_at": "2026-12-11T22:25:57+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Effective Fine-Tuning with Eigenvector Centrality Based Pruning"
+    },
+    "DOI:10.48550/arxiv.2410.14729": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.48550/arxiv.2410.14729",
+      "identity_tokens": [
+        "DOI:10.48550/arxiv.2410.14729",
+        "arXiv:2410.14729"
+      ],
+      "reason": "CLIPのテスト時適応をトークン凝縮として行うTokens on Demandは推論時の適応として関連するが、目的は下流データセットでのゼロショット精度の回復であり推論コスト削減の機構は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:25:57+00:00",
+      "last_checked_at": "2026-12-11T22:25:57+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Tokens on Demand: Token Condensation as Training-free Test-time Adaptation"
+    },
+    "arXiv:2403.13082": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2403.13082",
+      "identity_tokens": [
+        "arXiv:2403.13082"
+      ],
+      "reason": "クロスバー型アナログインメモリ加速器でADC効率を上げるための枝刈りを提案する研究で推論加速器と関わるが、対象は一般DNNのハードウェアでありLLM推論への適用は示されないためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:25:57+00:00",
+      "last_checked_at": "2026-12-11T22:25:57+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Pruning for Improved ADC Efficiency in Crossbar-based Analog In-memory Accelerators"
+    },
+    "arXiv:2508.02291": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2508.02291",
+      "identity_tokens": [
+        "arXiv:2508.02291"
+      ],
+      "reason": "除去候補と保護対象の重なりTolerance of Differenceで層ごとの枝刈り深さを自動配分するFAIR-Prunerは構造化プルーニングとして推論圧縮に関わるが、既定の実証は視覚モデルでありLLM推論への適用は示されないためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:25:58+00:00",
+      "last_checked_at": "2026-12-11T22:25:58+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "FAIR-Pruner: A Flexible Framework for Automatic Layer-Wise Pruning via Tolerance of Difference"
+    },
+    "arXiv:2509.15514": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.15514",
+      "identity_tokens": [
+        "arXiv:2509.15514"
+      ],
+      "reason": "極低ビット量子化で生じる表現バイアスを最大エントロピー符号化の目的で抑えるMEC-Quantは量子化と関わるが、機構は量子化認識学習の学習目的であり推論時の実行方式ではないためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:25:58+00:00",
+      "last_checked_at": "2026-12-11T22:25:58+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "MEC-Quant: Maximum Entropy Coding for Extremely Low Bit Quantization-Aware Training"
+    },
+    "arXiv:2509.21835": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.21835",
+      "identity_tokens": [
+        "arXiv:2509.21835"
+      ],
+      "reason": "吸収型離散拡散の推論複雑性にイプシロンを含まない理論的解析を与える研究で生成の推論複雑性と関わるが、理論解析にとどまり推論システムの実装や効率化機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:25:58+00:00",
+      "last_checked_at": "2026-12-11T22:25:58+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "On the $\\epsilon$-Free Inference Complexity of Absorbing Discrete Diffusion"
+    },
+    "arXiv:2510.08341": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.08341",
+      "identity_tokens": [
+        "arXiv:2510.08341"
+      ],
+      "reason": "注意の分散による長さ汎化の劣化をPost-Normで再鋭化する機構を集合補完タスクで示す研究で注意機構の解析として関連するが、対象はアルゴリズム課題での汎化であり推論システムの効率評価はないためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:25:58+00:00",
+      "last_checked_at": "2026-12-11T22:25:58+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Post-Norm can Resharpen Attention"
+    },
+    "arXiv:2511.06679": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.06679",
+      "identity_tokens": [
+        "arXiv:2511.06679"
+      ],
+      "reason": "行列演算の性能モデルと埋め込みベクトル演算の詳細メモリ模擬を統合したNPUシミュレータEONSimは推論基盤の計測・設計探索に関わるが、対象は一般DNNの埋め込み演算でありLLM推論に特化した検証は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:25:58+00:00",
+      "last_checked_at": "2026-12-11T22:25:58+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "EONSim: An NPU Simulator for On-Chip Memory and Embedding Vector Operations"
+    },
+    "arXiv:2504.03154": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2504.03154",
+      "identity_tokens": [
+        "arXiv:2504.03154"
+      ],
+      "reason": "画像を可変個の視覚トークンへ符号化し単純なタスクでの過剰トークンを避けるTokenFLEXはVLM推論の計算削減に関わるが、中心は可変トークンに適応させる学習範型と射影器であり推論システムとしての評価は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:25:59+00:00",
+      "last_checked_at": "2026-12-11T22:25:59+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "TokenFLEX: Unified VLM Training for Flexible Visual Tokens Inference"
+    },
+    "arXiv:2508.05521": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2508.05521",
+      "identity_tokens": [
+        "arXiv:2508.05521"
+      ],
+      "reason": "パラメータ間の相互接続を考慮して構造化プルーニングを行うOptimal Brain Connectionは推論圧縮の手法として関連するが、要旨では対象モデルの特定やLLM推論での効果測定が示されないためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:25:59+00:00",
+      "last_checked_at": "2026-12-11T22:25:59+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Optimal Brain Connection: Towards Efficient Structural Pruning"
+    },
+    "arXiv:2402.08971": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2402.08971",
+      "identity_tokens": [
+        "arXiv:2402.08971"
+      ],
+      "reason": "構造化予測を生成として解く際に形式準拠デコードで出力を制約するSLGMはデコード機構を含むが、目的はNER等の構造予測の精度であり推論効率やサービングへの効果は示されないためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:25:59+00:00",
+      "last_checked_at": "2026-12-11T22:25:59+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Structured Language Generation Model: Loss Calibration and Formatted Decoding for Robust Structure Prediction and Knowledge Retrieval"
+    },
+    "arXiv:2505.08599": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.08599",
+      "identity_tokens": [
+        "arXiv:2505.08599"
+      ],
+      "reason": "スイッチトキャパシタ回路でゲート付き回帰ユニットのインメモリ計算を効率化するMINIMALISTは推論ハードウェアと関わるが、対象は組込み向けRNNの回路実装でありLLM推論への適用は示されないためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:25:59+00:00",
+      "last_checked_at": "2026-12-11T22:25:59+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "MINIMALIST: switched-capacitor circuits for efficient in-memory computation of gated recurrent units"
+    },
+    "arXiv:2507.09132": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2507.09132",
+      "identity_tokens": [
+        "arXiv:2507.09132"
+      ],
+      "reason": "グラフプロンプト学習へ適応的重みプルーニングを組み合わせGNNの学習・推論時間や特徴抽出の問題に対処するGPAWPでプルーニングと関わるが、対象はグラフタスクの適応でありLLM推論への適用は示されないためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:25:59+00:00",
+      "last_checked_at": "2026-12-11T22:25:59+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Heterogeneous Graph Prompt Learning via Adaptive Weight Pruning"
+    },
+    "arXiv:2503.02841": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2503.02841",
+      "identity_tokens": [
+        "arXiv:2503.02841"
+      ],
+      "reason": "小物体の画像解析向けにBoltzmann分布とアニーリングで動的スパース注意を作るBoltzFormerで注意計算を1桁削減すると主張するが、対象は肺結節等の画像セグメンテーションでありLLM推論への適用は要旨で示されないためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:26:00+00:00",
+      "last_checked_at": "2026-12-11T22:26:00+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Boltzmann Attention Sampling for Image Analysis with Small Objects"
+    },
+    "arXiv:2501.06736": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2501.06736",
+      "identity_tokens": [
+        "arXiv:2501.06736"
+      ],
+      "reason": "量子化したパラメータと演算のまま零次近似で学習するZOQOは低資源でのLLMファインチューニングを扱い量子化と関わるが、機構の対象は学習過程であり推論時の量子化実行ではないためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:26:00+00:00",
+      "last_checked_at": "2026-12-11T22:26:00+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "ZOQO: Zero-Order Quantized Optimization"
+    },
+    "arXiv:2511.14712": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.14712",
+      "identity_tokens": [
+        "arXiv:2511.14712"
+      ],
+      "reason": "超高解像度動画生成の二次複雑度を学習不要のスライディングウィンドウ注意FreeSwimで避ける手法は注意の推論時効率化に関わるが、対象は動画拡散モデルの生成でありLLM推論への適用は示されないためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:26:00+00:00",
+      "last_checked_at": "2026-12-11T22:26:00+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "FreeSwim: Revisiting Sliding-Window Attention Mechanisms for Training-Free Ultra-High-Resolution Video Generation"
+    },
+    "arXiv:2406.09742": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2406.09742",
+      "identity_tokens": [
+        "arXiv:2406.09742"
+      ],
+      "reason": "生涯ユーザー行動列を線形Transformerで全列モデリングしオンライン推薦の遅延要件に応えるIFAはサービング遅延と関わるが、対象は推薦モデルの列モデリングでありLLM推論システムとしての一般性は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:26:00+00:00",
+      "last_checked_at": "2026-12-11T22:26:00+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "IFA: Interaction Fidelity Attention for Entire Lifelong Behaviour Sequence Modeling"
+    },
+    "arXiv:2505.22842": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.22842",
+      "identity_tokens": [
+        "arXiv:2505.22842"
+      ],
+      "reason": "位置符号化と文脈長外挿を確率的に定式化するベイズ注意機構はTransformerの注意改良として関連するが、主眼は理論的明瞭さと外挿の評価であり推論コスト削減の裏付けは薄いためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:26:00+00:00",
+      "last_checked_at": "2026-12-11T22:26:00+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Bayesian Attention Mechanism: A Probabilistic Framework for Positional Encoding and Context Length Extrapolation"
+    },
+    "arXiv:2110.04252": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2110.04252",
+      "identity_tokens": [
+        "arXiv:2110.04252"
+      ],
+      "reason": "再学習なしに推論時へ精度と効率の連続スペクトルからモデルを選べる圧縮可能部分空間LCSは推論時適応圧縮として関連するが、対象は一般の深層モデルのオンデバイス配備でLLM推論機構としての具体化は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:26:00+00:00",
+      "last_checked_at": "2026-12-11T22:26:00+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "LCS: Learning Compressible Subspaces for Adaptive Network Compression at Inference Time"
+    },
+    "arXiv:2308.15609": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2308.15609",
+      "identity_tokens": [
+        "arXiv:2308.15609"
+      ],
+      "reason": "事前学習済み重みからファインチューニング中にスーパーネットワークを生成しハードウェア別に子網を切り出すInstaTuneは配備適応と関わるが、中心はNASと微調整であり推論実行機構としての具体化は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:26:00+00:00",
+      "last_checked_at": "2026-12-11T22:26:00+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "InstaTune: Instantaneous Neural Architecture Search During Fine-Tuning"
+    },
+    "arXiv:2508.02391": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2508.02391",
+      "identity_tokens": [
+        "arXiv:2508.02391"
+      ],
+      "reason": "拡散ベース音声超解像で推論時計算をスケールさせる効果を調べる研究で推論時スケーリングと関わるが、対象は音声生成の品質向上でありLLM推論システムの機構としては具体化が薄いためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:26:00+00:00",
+      "last_checked_at": "2026-12-11T22:26:00+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Inference-time Scaling for Diffusion-based Audio Super-resolution"
+    },
+    "arXiv:2105.09837": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2105.09837",
+      "identity_tokens": [
+        "arXiv:2105.09837"
+      ],
+      "reason": "グラフ拡張MLPの量子化モデル並列を勾配不要ADMMの並列枠組みpdADMM-Gで実現する研究で量子化と並列実行に関わるが、対象はGNN系モデルの学習効率でありLLM推論への適用は示されないためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:26:01+00:00",
+      "last_checked_at": "2026-12-11T22:26:01+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Towards Quantized Model Parallelism for Graph-Augmented MLPs Based on Gradient-Free ADMM framework"
+    },
+    "arXiv:2206.09029": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2206.09029",
+      "identity_tokens": [
+        "arXiv:2206.09029"
+      ],
+      "reason": "低資源デバイス向けに二値網へ早期終了を組み合わせ入力適応的に推論するBinary Early-Exit Networkは適応推論として関連するが、対象は一般の二値分類網でありLLM推論への適用は示されないためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:26:01+00:00",
+      "last_checked_at": "2026-12-11T22:26:01+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Binary Early-Exit Network for Adaptive Inference on Low-Resource Devices"
+    },
+    "arXiv:2312.16486": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2312.16486",
+      "identity_tokens": [
+        "arXiv:2312.16486"
+      ],
+      "reason": "構造とテクスチャの学習を分離し複数制御の拡散モデルを再利用するPanGu-Drawは資源効率な画像生成を掲げるが、効率化の中心は学習戦略と潜在空間の統合であり推論サービングの機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:26:01+00:00",
+      "last_checked_at": "2026-12-11T22:26:01+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "PanGu-Draw: Advancing Resource-Efficient Text-to-Image Synthesis with Time-Decoupled Training and Reusable Coop-Diffusion"
+    },
+    "arXiv:2505.05177": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.05177",
+      "identity_tokens": [
+        "arXiv:2505.05177"
+      ],
+      "reason": "構造化された精製メモリを専門エージェント群で蓄積・検索し再学習なしにLLMへ領域知識を反映するMARKは推論時のメモリ利用と関わるが、主目的は知識の鮮度維持であり推論コストやメモリ機構の評価は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:26:01+00:00",
+      "last_checked_at": "2026-12-11T22:26:01+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "MARK: Memory Augmented Refinement of Knowledge"
+    },
+    "arXiv:2009.10893": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2009.10893",
+      "identity_tokens": [
+        "arXiv:2009.10893"
+      ],
+      "reason": "推論時のメモリと計算を減らすため畳み込みフィルタを刈れるようBatch Bridgeoutで疎性を誘導する学習法であり、推論コスト削減が目的だが機構は学習側の正則化で対象も視覚モデルに限るためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:26:01+00:00",
+      "last_checked_at": "2026-12-11T22:26:01+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Pruning Convolutional Filters Using Batch Bridgeout"
+    },
+    "arXiv:2305.13232": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2305.13232",
+      "identity_tokens": [
+        "arXiv:2305.13232"
+      ],
+      "reason": "枝刈り・量子化・蒸留によるモデル圧縮で最適なデータ拡張の強さがモデルサイズで変わることを示す実証研究で、圧縮と関わるが新規の推論機構ではなく拡張方針の知見が中心のためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:26:01+00:00",
+      "last_checked_at": "2026-12-11T22:26:01+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Revisiting Data Augmentation in Model Compression: An Empirical and Comprehensive Study"
+    },
+    "arXiv:2405.19652": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2405.19652",
+      "identity_tokens": [
+        "arXiv:2405.19652"
+      ],
+      "reason": "低電力デバイスへの展開を見据え変換L1正則化で活性化マップの疎性を学習時に誘導する二重スパース学習枠組みであり、推論の計算削減と関わるが機構は学習側であり対象も畳み込み網のためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:26:01+00:00",
+      "last_checked_at": "2026-12-11T22:26:01+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Dual sparse training framework: inducing activation map sparsity via Transformed ℓ1 regularization"
+    },
+    "arXiv:2407.10545": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2407.10545",
+      "identity_tokens": [
+        "arXiv:2407.10545"
+      ],
+      "reason": "継続学習の汎化済み成分の冗長性を評価して圧縮しエッジ向けにメモリフットプリントを下げるLightCLであり、対象は継続学習の訓練過程で推論配備は周辺的なためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:26:01+00:00",
+      "last_checked_at": "2026-12-11T22:26:01+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "LightCL: Compact Continual Learning with Low Memory Footprint For Edge Device"
+    },
+    "arXiv:2508.16011": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2508.16011",
+      "identity_tokens": [
+        "arXiv:2508.16011"
+      ],
+      "reason": "ReRAMやFeFET等の異種PIMデバイスを3D統合しGNN層を適したデバイスへ写像するHePGAは推論も対象に含むが、主眼はGNN学習の加速でありLLM推論への適用は要旨で示されないためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:26:02+00:00",
+      "last_checked_at": "2026-12-11T22:26:02+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "HePGA: A Heterogeneous Processing-in-Memory based GNN Training Accelerator"
+    },
+    "DOI:10.48550/arxiv.2506.09522": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.48550/arxiv.2506.09522",
+      "identity_tokens": [
+        "DOI:10.48550/arxiv.2506.09522",
+        "arXiv:2506.09522"
+      ],
+      "reason": "大規模視覚言語モデルの視覚トークンに含まれる言語事前分布を明らかにし効率的な誘導デコードへつなげる研究でデコード効率と関わるが、要旨では解析が中心で推論システムとしての削減効果の具体化は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:26:02+00:00",
+      "last_checked_at": "2026-12-11T22:26:02+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Revisit What You See: Disclose Language Prior in Vision Tokens for Efficient Guided Decoding of LVLMs"
+    },
+    "arXiv:2105.00812": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2105.00812",
+      "identity_tokens": [
+        "arXiv:2105.00812"
+      ],
+      "reason": "パラメータ共有で生じる層一貫性を利用してConformer自己教師モデルの層を削減し加速するLayer Reductionは推論コストにも触れるが、対象は音声の特徴抽出モデルであり効果の中心はパラメータ削減のためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:26:02+00:00",
+      "last_checked_at": "2026-12-11T22:26:02+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Layer Reduction: Accelerating Conformer-Based Self-Supervised Model via Layer Consistency"
+    },
+    "arXiv:2410.15176": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2410.15176",
+      "identity_tokens": [
+        "arXiv:2410.15176"
+      ],
+      "reason": "敵対的摂動への層別感度MRSで枝刈り判断を駆動し圧縮と頑健性を両立させるMRPFはプルーニングとして推論圧縮に関わるが、主眼は敵対的頑健性の維持であり実証も画像分類に限るためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:26:02+00:00",
+      "last_checked_at": "2026-12-11T22:26:02+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Adaptive Pruning with Module Robustness Sensitivity: Balancing Compression and Robustness"
+    },
+    "arXiv:2411.18092": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2411.18092",
+      "identity_tokens": [
+        "arXiv:2411.18092"
+      ],
+      "reason": "離散的なトークン脱落を連続ノイズで緩和して学習し推論時は離散に落とすTraining Noise Token PruningはViTのトークン削減として推論効率と関わるが、対象は視覚TransformerでありLLM推論への適用は示されないためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:26:02+00:00",
+      "last_checked_at": "2026-12-11T22:26:02+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Training Noise Token Pruning"
+    },
+    "arXiv:2504.14260": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2504.14260",
+      "identity_tokens": [
+        "arXiv:2504.14260"
+      ],
+      "reason": "線形複雑度のRWKV-7へ低ランク適応付きクロス注意CrossWKVを導入しテキスト画像生成の表現力を上げる研究で注意機構の改良ではあるが、目的は生成品質であり推論効率の実測は要旨で薄いためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:26:02+00:00",
+      "last_checked_at": "2026-12-11T22:26:02+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Cross-attention for State-based model RWKV-7"
+    },
+    "arXiv:2505.14052": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.14052",
+      "identity_tokens": [
+        "arXiv:2505.14052"
+      ],
+      "reason": "R1等の大規模言語モデルを対象にプルーニングと知識蒸留の改良法を提案すると述べるが、要旨では機構の具体性や推論時の速度・メモリ効果の測定が乏しく即Researchの根拠が弱いためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:26:02+00:00",
+      "last_checked_at": "2026-12-11T22:26:02+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Improved Methods for Model Pruning and Knowledge Distillation"
+    },
+    "arXiv:2505.17909": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.17909",
+      "identity_tokens": [
+        "arXiv:2505.17909"
+      ],
+      "reason": "動的スパースな多ヘッド構造NeuroTrailsで単一網のままアンサンブル性能を得て推論資源も減らすと主張するが、対象は一般の深層学習のアンサンブルでありLLM推論での効果測定は要旨にないためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:26:02+00:00",
+      "last_checked_at": "2026-12-11T22:26:02+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "NeuroTrails: Training with Dynamic Sparse Heads as the Key to Effective Ensembling"
+    },
+    "arXiv:2507.00789": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2507.00789",
+      "identity_tokens": [
+        "arXiv:2507.00789"
+      ],
+      "reason": "注意誘導の初期ノイズ最適化と類似度ベースのトークン枝刈りを組み合わせ資源制約下のテキスト画像拡散に備えるOptiPruneは推論トークン削減に関わるが、主目的はプロンプト整合の維持であり対象も画像生成に限るためborderlineとした。",
+      "first_checked_at": "2026-12-11T22:26:02+00:00",
+      "last_checked_at": "2026-12-11T22:26:02+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "OptiPrune: Boosting Prompt-Image Consistency with Attention-Guided Noise and Dynamic Token Selection"
     }
   }
 }

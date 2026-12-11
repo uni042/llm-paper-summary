@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-73d3fde64eba8801-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2405.16498",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2405.16498",
+    "identity_tokens": [
+      "arXiv:2405.16498"
+    ],
+    "reason": "逐次MAP推論として定式化した継続学習で過去損失の二次近似や神経近似による定着を行う研究であり、ここでの推論は統計的推論でLLMの推論実行とは無関係のためunrelatedとした。",
+    "first_checked_at": "2026-12-11T22:26:02+00:00",
+    "last_checked_at": "2026-12-11T22:26:02+00:00",
+    "linked_from": [],
+    "title": "On Sequential Maximum a Posteriori Inference for Continual Learning"
+  },
+  "processed_at": "2026-12-11T22:26:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-73d3fde64eba",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

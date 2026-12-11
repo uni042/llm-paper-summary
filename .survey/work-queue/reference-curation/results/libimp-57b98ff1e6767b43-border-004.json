@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-57b98ff1e6767b43-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2312.16486",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2312.16486",
+    "identity_tokens": [
+      "arXiv:2312.16486"
+    ],
+    "reason": "構造とテクスチャの学習を分離し複数制御の拡散モデルを再利用するPanGu-Drawは資源効率な画像生成を掲げるが、効率化の中心は学習戦略と潜在空間の統合であり推論サービングの機構ではないためborderlineとした。",
+    "first_checked_at": "2026-12-11T22:26:01+00:00",
+    "last_checked_at": "2026-12-11T22:26:01+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "PanGu-Draw: Advancing Resource-Efficient Text-to-Image Synthesis with Time-Decoupled Training and Reusable Coop-Diffusion"
+  },
+  "processed_at": "2026-12-11T22:26:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-57b98ff1e676",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

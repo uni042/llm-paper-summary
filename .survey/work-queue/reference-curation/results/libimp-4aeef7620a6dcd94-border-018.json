@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4aeef7620a6dcd94-border-018",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2508.02391",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2508.02391",
+    "identity_tokens": [
+      "arXiv:2508.02391"
+    ],
+    "reason": "拡散ベース音声超解像で推論時計算をスケールさせる効果を調べる研究で推論時スケーリングと関わるが、対象は音声生成の品質向上でありLLM推論システムの機構としては具体化が薄いためborderlineとした。",
+    "first_checked_at": "2026-12-11T22:26:00+00:00",
+    "last_checked_at": "2026-12-11T22:26:00+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Inference-time Scaling for Diffusion-based Audio Super-resolution"
+  },
+  "processed_at": "2026-12-11T22:26:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4aeef7620a6d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

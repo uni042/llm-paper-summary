@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-73d3fde64eba8801-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2410.15176",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2410.15176",
+    "identity_tokens": [
+      "arXiv:2410.15176"
+    ],
+    "reason": "敵対的摂動への層別感度MRSで枝刈り判断を駆動し圧縮と頑健性を両立させるMRPFはプルーニングとして推論圧縮に関わるが、主眼は敵対的頑健性の維持であり実証も画像分類に限るためborderlineとした。",
+    "first_checked_at": "2026-12-11T22:26:02+00:00",
+    "last_checked_at": "2026-12-11T22:26:02+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Adaptive Pruning with Module Robustness Sensitivity: Balancing Compression and Robustness"
+  },
+  "processed_at": "2026-12-11T22:26:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-73d3fde64eba",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

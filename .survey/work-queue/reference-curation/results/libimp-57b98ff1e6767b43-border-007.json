@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-57b98ff1e6767b43-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2505.05177",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2505.05177",
+    "identity_tokens": [
+      "arXiv:2505.05177"
+    ],
+    "reason": "構造化された精製メモリを専門エージェント群で蓄積・検索し再学習なしにLLMへ領域知識を反映するMARKは推論時のメモリ利用と関わるが、主目的は知識の鮮度維持であり推論コストやメモリ機構の評価は薄いためborderlineとした。",
+    "first_checked_at": "2026-12-11T22:26:01+00:00",
+    "last_checked_at": "2026-12-11T22:26:01+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "MARK: Memory Augmented Refinement of Knowledge"
+  },
+  "processed_at": "2026-12-11T22:26:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-57b98ff1e676",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

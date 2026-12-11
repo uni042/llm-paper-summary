@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4df5318bf996957e-unrel-017",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2410.16107",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2410.16107",
+    "identity_tokens": [
+      "arXiv:2410.16107"
+    ],
+    "reason": "要旨は「Do LLMs write like humans? Variation in grammatical and rhetorical styles」について、Large language models (LLMs) are capable of writing grammatical text that follows instructions, answers questions, and solves problems. という内容で、主眼は応用・評価・学習・能力そのものであり、LLM推論の実行機構・メモリ・スケジューリング等への直接貢献は要旨に確認できない。",
+    "first_checked_at": "2026-12-11T22:26:00+00:00",
+    "last_checked_at": "2026-12-11T22:26:00+00:00",
+    "linked_from": [],
+    "title": "Do LLMs write like humans? Variation in grammatical and rhetorical styles"
+  },
+  "processed_at": "2026-12-11T22:26:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4df5318bf996",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
