@@ -1,0 +1,235 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261211-1705-c2D-r01::chunk-0004-of-0004",
+  "reference_main_sha": "f400e1c80cb127989df0f00c7a5e1afd55caaa53",
+  "record_count": 13,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.09801",
+      "identity_tokens": [
+        "arXiv:2509.09801"
+      ],
+      "title": "HEFT: A Coarse-to-Fine Hierarchy for Enhancing the Efficiency and Accuracy of Language Model Reasoning",
+      "reason": "要旨は、重み空間と表現空間のPEFTを階層的に組み合わせるHEFTという微調整手法であり、効率の対象は適応学習であって推論システムではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2509.09801",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2025-2503.16419-stop-overthinking-a-survey-on-efficient-reasoning-for-large-language-mod.md"
+      ],
+      "worklist_rank": 450
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.23773",
+      "identity_tokens": [
+        "arXiv:2509.23773"
+      ],
+      "title": "Knowledge Homophily in Large Language Models",
+      "reason": "要旨は、LLMの知識をグラフ化して知識ホモフィリーのパターンを分析する研究であり、推論システムの技術提案ではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2509.23773",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "worklist_rank": 454
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.04966",
+      "identity_tokens": [
+        "arXiv:2510.04966"
+      ],
+      "title": "ActiveMark: on watermarking of visual foundation models via massive activations",
+      "reason": "要旨は、大規模活性を利用した視覚基盤モデルの電子透かしActiveMarkという所有権検証手法であり、推論システムの主題ではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2510.04966",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2402.17762-massive-activations-in-large-language-models.md"
+      ],
+      "worklist_rank": 458
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.17469",
+      "identity_tokens": [
+        "arXiv:2510.17469"
+      ],
+      "title": "Layer Specialization Underlying Compositional Reasoning in Transformers",
+      "reason": "要旨は、ランダム階層モデルでTransformerの構成的推論における層専門化を分析する研究であり、推論システムの技術提案ではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2510.17469",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2203.14680-transformer-feed-forward-layers-build-predictions-by-promoting-concepts-.md"
+      ],
+      "worklist_rank": 462
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.04087",
+      "identity_tokens": [
+        "arXiv:2511.04087"
+      ],
+      "title": "E-CARE: An Efficient LLM-based Commonsense-Augmented Framework for E-Commerce",
+      "reason": "要旨は、常識知識のマイニングをオフライン化してリアルタイムLLMデコードの推論コストを下げるEコマース推薦フレームワークE-CAREであり、推論コスト削減の工夫はあるものの主目的は推薦精度の応用であり推論システムとしての機構の一般性は薄いため境界とする。",
+      "source_url": "https://arxiv.org/abs/2511.04087",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/13-sparse-attention/2020-2007.14062-big-bird-transformers-for-longer-sequences.md"
+      ],
+      "worklist_rank": 466
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2511.22362",
+      "identity_tokens": [
+        "arXiv:2511.22362"
+      ],
+      "title": "Efficient-Husformer: Efficient Multimodal Transformer Hyperparameter Optimization for Stress and Cognitive Loads",
+      "reason": "要旨は、生理信号によるストレス・認知負荷検出向けにハイパーパラメータ最適化したEfficient-Husformerという応用モデルであり、LLM推論システムへの貢献はないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2511.22362",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1905.09418-analyzing-multi-head-self-attention-specialized-heads-do-the-heavy-lifti.md"
+      ],
+      "worklist_rank": 470
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.13298",
+      "identity_tokens": [
+        "arXiv:2512.13298"
+      ],
+      "title": "MiniLingua: A Small Open-Source LLM for European Languages",
+      "reason": "要旨は、欧州13言語向け10億パラメータの小規模LLM MiniLinguaをゼロから学習したモデル構築の報告であり、推論システムの機構への貢献はないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2512.13298",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2019-1911.02150-multi-query-attention.md"
+      ],
+      "worklist_rank": 474
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2203.06717",
+      "identity_tokens": [
+        "arXiv:2203.06717"
+      ],
+      "title": "Scaling Up Your Kernels to 31×31: Revisiting Large Kernel Design in CNNs",
+      "reason": "要旨は、31×31の大カーネル畳み込み設計を見直したCNNアーキテクチャRepLKNetであり、ビジョンCNNの話であってLLM推論システムへの貢献はないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2203.06717",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2019-1901.10430-pay-less-attention-with-lightweight-and-dynamic-convolutions.md"
+      ],
+      "worklist_rank": 478
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2403.20035",
+      "identity_tokens": [
+        "arXiv:2403.20035"
+      ],
+      "title": "UltraLight VM-UNet: Parallel Vision Mamba significantly reduces parameters for skin lesion segmentation",
+      "reason": "要旨は、並列Vision Mambaでパラメータを削減した皮膚病変セグメンテーション用VM-UNetという医用画像応用であり、LLM推論システムへの貢献はないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2403.20035",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2312.00752-mamba-selective-state-space-linear-time-inference.md"
+      ],
+      "worklist_rank": 482
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2403.01432",
+      "identity_tokens": [
+        "arXiv:2403.01432"
+      ],
+      "title": "Fine Tuning vs. Retrieval Augmented Generation for Less Popular Knowledge",
+      "reason": "要旨は、不人気知識に対する微調整とRAGの効果を比較する評価研究であり、推論システムの技術提案ではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2403.01432",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "worklist_rank": 486
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.18642",
+      "identity_tokens": [
+        "arXiv:2601.18642"
+      ],
+      "title": "FadeMem: Biologically-Inspired Forgetting for Efficient Agent Memory",
+      "reason": "要旨は、生物学に着想を得た能動的忘却でエージェントメモリの保持・減衰を制御するFadeMemであり、メモリ効率の機構は推論基盤に隣接するが対象はエージェントの長期記憶管理でLLM推論実行への直接貢献は示されていないため境界とする。",
+      "source_url": "https://arxiv.org/abs/2601.18642",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2504.19413-mem0-building-production-ready-ai-agents-with-scalable-long-term-memory.md"
+      ],
+      "worklist_rank": 490
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.16686",
+      "identity_tokens": [
+        "arXiv:2604.16686"
+      ],
+      "title": "No-Worse Context-Aware Decoding: Preventing Neutral Regression in Context-Conditioned Generation",
+      "reason": "要旨は、文脈が無情報な場合に文脈なしデコードへ退避する二段ゲート付きデコード時アダプタNWCADであり、デコード機構そのものの提案ではあるが目的は信頼性（中立回帰の防止）で推論システムの効率・スループットへの貢献は示されていないため境界とする。",
+      "source_url": "https://arxiv.org/abs/2604.16686",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "worklist_rank": 494
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.15647",
+      "identity_tokens": [
+        "arXiv:2604.15647"
+      ],
+      "title": "CIG: Measuring Conversational Information Gain in Deliberative Dialogues with Semantic Memory Dynamics",
+      "reason": "要旨は、発話ごとの新規性・関連性・含意範囲で審議対話の情報利得を測るCIGという対話品質評価フレームワークであり、推論システムの技術提案ではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2604.15647",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "worklist_rank": 498
+    }
+  ],
+  "parent_run_key": "muse-20261211-1705-c2D-r01",
+  "chunk_index": 4,
+  "chunk_count": 4,
+  "source_record_count": 73
+}

@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261211-1705-c2B-r01::chunk-0003-of-0004",
+  "reference_main_sha": "f400e1c80cb127989df0f00c7a5e1afd55caaa53",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:1811.08737",
+      "identity_tokens": [
+        "arXiv:1811.08737"
+      ],
+      "title": "SpotTune: Transfer Learning Through Adaptive Fine-Tuning",
+      "reason": "『SpotTune: Transfer Learning Through Adaptive Fine-Tuning』は入力ごとに微調整経路を選ぶ適応的転移学習で計算経路の選択を含むが、目的は転移学習精度であり推論システムではないためborderlineとした。要旨冒頭: Transfer learning, which allows a source task to affect the inductive bias of the target task, is widely used in computer vision.",
+      "source_url": "https://arxiv.org/abs/1811.08737",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+      ],
+      "worklist_rank": 479
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2107.07983",
+      "identity_tokens": [
+        "arXiv:2107.07983"
+      ],
+      "title": "S2TA: Exploiting Structured Sparsity for Energy-Efficient Mobile CNN Acceleration",
+      "reason": "『S2TA: Exploiting Structured Sparsity for Energy-Efficient Mobile CNN Acceleration』は構造化スパース性を利用するモバイルCNNアクセラレーションで推論高速化に近いが、対象はCNNでありLLM推論への直接適用は示されていないためborderlineとした。要旨冒頭: Exploiting sparsity is a key technique in accelerating quantized convolutional neural network (CNN) inference on mobile devices.",
+      "source_url": "https://arxiv.org/abs/2107.07983",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2101.01321-i-bert-integer-only-bert-quantization.md"
+      ],
+      "worklist_rank": 487
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.12497",
+      "identity_tokens": [
+        "arXiv:2606.12497"
+      ],
+      "title": "μVLA: On Recurrent Memory for Partially Observable Manipulation in VLA Models",
+      "reason": "『μVLA: On Recurrent Memory for Partially Observable Manipulation in VLA Models』の要旨は「Vision-language-action (VLA) models predict chunks of future actions from the current observation, an assumption that fails under partial observability, where decisions depend on i」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2606.12497",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/21-static-structured-pruning/2025-2506.01844-smolvla-a-vision-language-action-model-for-affordable-and-efficient-robo.md",
+        "papers/inference/99-other-inference-systems/2025-2506.01844-smolvla-a-vision-language-action-model-for-affordable-and-efficient-robo.md"
+      ],
+      "worklist_rank": 491
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.01332",
+      "identity_tokens": [
+        "arXiv:2601.01332"
+      ],
+      "title": "FLOP-Efficient Training: Early Stopping Based on Test-Time Compute Awareness",
+      "reason": "『FLOP-Efficient Training: Early Stopping Based on Test-Time Compute Awareness』はテスト時計算を意識した早期停止で学習FLOPsを削減するが、主対象は学習側であり推論システムへの貢献は間接的であるためborderlineとした。要旨冒頭: Scaling training compute, measured in FLOPs, has long been shown to improve the accuracy of large language models, yet training remains resource-intensive.",
+      "source_url": "https://arxiv.org/abs/2601.01332",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+      ],
+      "worklist_rank": 495
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.22934",
+      "identity_tokens": [
+        "arXiv:2604.22934"
+      ],
+      "title": "PExA: Parallel Exploration Agent for Complex Text-to-SQL",
+      "reason": "『PExA: Parallel Exploration Agent for Complex Text-to-SQL』の要旨は「LLM-based agents for text-to-SQL often struggle with latency-performance trade-off, where performance improvements come at the cost of latency or vice versa.」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2604.22934",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+      ],
+      "worklist_rank": 499
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2508.07484",
+      "identity_tokens": [
+        "arXiv:2508.07484"
+      ],
+      "title": "ALOPE: Adaptive Layer Optimization for Translation Quality Estimation using Large Language Models",
+      "reason": "『ALOPE: Adaptive Layer Optimization for Translation Quality Estimation using Large Language Models』の要旨は「Large Language Models (LLMs) have shown remarkable performance across a wide range of natural language processing tasks.」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2508.07484",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "worklist_rank": 300
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.17641",
+      "identity_tokens": [
+        "arXiv:2509.17641"
+      ],
+      "title": "AuditoryBench++: Can Language Models Understand Auditory Knowledge without Hearing?",
+      "reason": "『AuditoryBench++: Can Language Models Understand Auditory Knowledge without Hearing?』の要旨は「Even without directly hearing sounds, humans can effortlessly reason about auditory properties, such as pitch, loudness, or sound-source associations, drawing on auditory commonsen」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2509.17641",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2509.17765-qwen3-omni-technical-report.md"
+      ],
+      "worklist_rank": 304
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.07968",
+      "identity_tokens": [
+        "arXiv:2510.07968"
+      ],
+      "title": "One Risk Down, Another Up: Cross-Risk Interactions Induced by LLM Defenses",
+      "reason": "『One Risk Down, Another Up: Cross-Risk Interactions Induced by LLM Defenses』の要旨は「Large Language Models (LLMs) are increasingly deployed in high-stakes settings, where they face diverse risks.」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2510.07968",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2203.14680-transformer-feed-forward-layers-build-predictions-by-promoting-concepts-.md"
+      ],
+      "worklist_rank": 308
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.03827",
+      "identity_tokens": [
+        "arXiv:2511.03827"
+      ],
+      "title": "STARS: Synchronous Token Alignment for Robust Supervision in Large Language Models",
+      "reason": "『STARS: Synchronous Token Alignment for Robust Supervision in Large Language Models』は推論時アライメントでragged batchによるハードウェア利用率低下を指摘するが、主貢献は監督信号の頑健性であり実行系の改善ではないためborderlineとした。要旨冒頭: Aligning large language models (LLMs) with human values is crucial for safe deployment.",
+      "source_url": "https://arxiv.org/abs/2511.03827",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2410.20290-fast-best-of-n-decoding-via-speculative-rejection.md"
+      ],
+      "worklist_rank": 312
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2402.16367",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2402.16367"
+      ],
+      "title": "Unraveling Babel: Exploring Multilingual Activation Patterns within Large Language Models",
+      "reason": "『Unraveling Babel: Exploring Multilingual Activation Patterns within Large Language Models』の要旨は「Recently, large language models (LLMs) have achieved tremendous breakthroughs in the field of NLP, but still lack understanding of their internal neuron activities when processing 」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.48550/arXiv.2402.16367",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/02-adaptive-expert-computation-compression/2021-2110.01786-moefication.md"
+      ],
+      "worklist_rank": 404
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2507.19361",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2507.19361"
+      ],
+      "title": "SpeechIQ: Speech Intelligence Quotient Across Cognitive Levels in Voice Understanding Large Language Models",
+      "reason": "『SpeechIQ: Speech Intelligence Quotient Across Cognitive Levels in Voice Understanding Large Language Models』の要旨は「We introduce Speech-based Intelligence Quotient (SIQ) as a new form of human cognition-inspired evaluation pipeline for voice understanding large language models, LLM Voice, design」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.48550/arXiv.2507.19361",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2410.00037-moshi-a-speech-text-foundation-model-for-real-time-dialogue.md"
+      ],
+      "worklist_rank": 408
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2410.06973",
+      "identity_tokens": [
+        "arXiv:2410.06973"
+      ],
+      "title": "Personal Intelligence System UniLM: Hybrid On-Device Small Language Model and Server-Based Large Language Model for Malay Nusantara",
+      "reason": "『Personal Intelligence System UniLM: Hybrid On-Device Small Language Model and Server-Based Large Language Model for Malay Nusantara』はオンデバイス小型モデルとサーバ大型モデルのハイブリッド構成という配置形態は推論配置に触れるが、主内容はマレー語向け個人知能システムの応用であるためborderlineとした。要旨冒頭: In contexts with limited computational and data resources, high-resource language models often prove inadequate, particularly when addressing the specific needs of Malay languages.",
+      "source_url": "https://arxiv.org/abs/2410.06973",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2402.11295-onebit-towards-extremely-low-bit-large-language-models.md"
+      ],
+      "worklist_rank": 428
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.03128",
+      "identity_tokens": [
+        "arXiv:2503.03128"
+      ],
+      "title": "Towards Understanding Multi-Round Large Language Model Reasoning: Approximability, Learnability and Generalizability",
+      "reason": "『Towards Understanding Multi-Round Large Language Model Reasoning: Approximability, Learnability and Generalizability』の要旨は「Recent advancements in cognitive science and multi-round reasoning techniques for Large Language Models (LLMs) suggest that iterative thinking processes improve problem-solving per」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2503.03128",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2023-2310.01801-fastgen.md"
+      ],
+      "worklist_rank": 432
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2506.22359",
+      "identity_tokens": [
+        "arXiv:2506.22359"
+      ],
+      "title": "Concept-Level AI for Telecom: Moving Beyond Large Language Models",
+      "reason": "『Concept-Level AI for Telecom: Moving Beyond Large Language Models』の要旨は「The telecommunications and networking domain stands at the precipice of a transformative era, driven by the necessity to manage increasingly complex, hierarchical, multi administra」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2506.22359",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2308.16137-lm-infinite-zero-shot-extreme-length-generalization-for-large-language-m.md"
+      ],
+      "worklist_rank": 440
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2508.03487",
+      "identity_tokens": [
+        "arXiv:2508.03487"
+      ],
+      "title": "BitsAI-Fix: LLM-Driven Approach for Automated Lint Error Resolution in Practice",
+      "reason": "『BitsAI-Fix: LLM-Driven Approach for Automated Lint Error Resolution in Practice』の要旨は「As enterprise codebases continue to grow in scale and complexity, the volume of lint errors far exceeds engineers' manual remediation capacity, leading to continuous accumulation o」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2508.03487",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md"
+      ],
+      "worklist_rank": 444
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.03379",
+      "identity_tokens": [
+        "arXiv:2509.03379"
+      ],
+      "title": "TinyDrop: Tiny Model Guided Token Dropping for Vision Transformers",
+      "reason": "『TinyDrop: Tiny Model Guided Token Dropping for Vision Transformers』は小型モデルの誘導でVision Transformerのトークンを落とし推論コストを下げるが、対象は画像分類ViTでありLLM推論ではないためborderlineとした。要旨冒頭: Vision Transformers (ViTs) achieve strong performance in image classification but incur high computational costs from processing all image tokens.",
+      "source_url": "https://arxiv.org/abs/2509.03379",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/13-sparse-attention/2024-8be7c3fc01e1-low-rank-approximation-for-sparse-attention-in-multi-modal-llms.md"
+      ],
+      "worklist_rank": 448
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.19569",
+      "identity_tokens": [
+        "arXiv:2509.19569"
+      ],
+      "title": "ExPe: Exact Positional Encodings for Generative Transformer Models with Extrapolating Capabilities",
+      "reason": "『ExPe: Exact Positional Encodings for Generative Transformer Models with Extrapolating Capabilities』の要旨は「This paper introduces a novel approach to position embeddings in transformer models, named \"Exact Positional Embeddings\" (ExPE).」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2509.19569",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2312.00752-mamba-selective-state-space-linear-time-inference.md"
+      ],
+      "worklist_rank": 452
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.01251",
+      "identity_tokens": [
+        "arXiv:2510.01251"
+      ],
+      "title": "Efficient Uncertainty Estimation for LLM-based Entity Linking in Tabular Data",
+      "reason": "『Efficient Uncertainty Estimation for LLM-based Entity Linking in Tabular Data』の要旨は「Linking textual values in tabular data to their corresponding entities in a Knowledge Base is a core task across a variety of data integration and enrichment applications.」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2510.01251",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2024-2407.18003-keep-the-cost-down-a-review-on-methods-to-optimize-llm-s-kv-cache-consum.md"
+      ],
+      "worklist_rank": 456
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.13586",
+      "identity_tokens": [
+        "arXiv:2510.13586"
+      ],
+      "title": "Deflanderization for Game Dialogue: Balancing Character Authenticity with Task Execution in LLM-based NPCs",
+      "reason": "『Deflanderization for Game Dialogue: Balancing Character Authenticity with Task Execution in LLM-based NPCs』の要旨は「The emergence of large language models (LLMs) has opened new opportunities for creating dynamic non-player characters (NPCs) in gaming environments, enabling both functional task e」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2510.13586",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "worklist_rank": 460
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.25791",
+      "identity_tokens": [
+        "arXiv:2510.25791"
+      ],
+      "title": "The Kinetics of Reasoning: How Chain-of-Thought Shapes Learning in Transformers?",
+      "reason": "『The Kinetics of Reasoning: How Chain-of-Thought Shapes Learning in Transformers?』の要旨は「Chain-of-thought (CoT) supervision can substantially improve transformer performance, yet the mechanisms by which models learn to follow and benefit from CoT remain poorly understo」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2510.25791",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2312.00752-mamba-selective-state-space-linear-time-inference.md"
+      ],
+      "worklist_rank": 464
+    }
+  ],
+  "parent_run_key": "muse-20261211-1705-c2B-r01",
+  "chunk_index": 3,
+  "chunk_count": 4,
+  "source_record_count": 69
+}

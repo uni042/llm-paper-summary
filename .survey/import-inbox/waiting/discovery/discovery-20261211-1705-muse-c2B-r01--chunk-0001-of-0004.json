@@ -1,0 +1,354 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261211-1705-c2B-r01::chunk-0001-of-0004",
+  "reference_main_sha": "f400e1c80cb127989df0f00c7a5e1afd55caaa53",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2508.02917",
+      "identity_tokens": [
+        "arXiv:2508.02917"
+      ],
+      "title": "Following Route Instructions using Large Vision-Language Models: A Comparison between Low-level and Panoramic Action Spaces",
+      "reason": "『Following Route Instructions using Large Vision-Language Models: A Comparison between Low-level and Panoramic Action Spaces』の要旨は「Vision-and-Language Navigation (VLN) refers to the task of enabling autonomous robots to navigate unfamiliar environments by following natural language instructions.」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2508.02917",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+      ],
+      "worklist_rank": 299
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.04479",
+      "identity_tokens": [
+        "arXiv:2509.04479"
+      ],
+      "title": "No Clustering, No Routing: How Transformers Actually Process Rare Tokens",
+      "reason": "『No Clustering, No Routing: How Transformers Actually Process Rare Tokens』の要旨は「Large language models struggle with rare token prediction, yet the mechanisms driving their specialization remain unclear.」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2509.04479",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+      ],
+      "worklist_rank": 303
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.24488",
+      "identity_tokens": [
+        "arXiv:2509.24488"
+      ],
+      "title": "Sanitize Your Responses: Mitigating Privacy Leakage in Large Language Models",
+      "reason": "『Sanitize Your Responses: Mitigating Privacy Leakage in Large Language Models』はストリーミング生成と両立しない後処理フィルタの遅延問題に触れる応答サニタイズだが、主目的は安全性であり推論機構の改善ではないためborderlineとした。要旨冒頭: As Large Language Models (LLMs) achieve remarkable success across a wide range of applications, such as chatbots and code copilots, concerns surrounding the generation of harmful c",
+      "source_url": "https://arxiv.org/abs/2509.24488",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2023-2309.17453-streamingllm.md"
+      ],
+      "worklist_rank": 307
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.24408",
+      "identity_tokens": [
+        "arXiv:2510.24408"
+      ],
+      "title": "Uncovering Gaps Between RFC Updates and TCP/IP Implementations: LLM-Facilitated Differential Checks on Intermediate Representations",
+      "reason": "『Uncovering Gaps Between RFC Updates and TCP/IP Implementations: LLM-Facilitated Differential Checks on Intermediate Representations』の要旨は「As the core of the Internet infrastructure, the TCP/IP protocol stack undertakes the task of network data transmission.」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2510.24408",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2203.07814-competition-level-code-generation-with-alphacode.md"
+      ],
+      "worklist_rank": 311
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.20721",
+      "identity_tokens": [
+        "arXiv:2511.20721"
+      ],
+      "title": "Foundry: Distilling 3D Foundation Models for the Edge",
+      "reason": "『Foundry: Distilling 3D Foundation Models for the Edge』は3D基盤モデルのエッジ向け蒸留による圧縮で、対象は視覚基盤モデルでありLLM推論への直接適用は示されていないためborderlineとした。要旨冒頭: Foundation models pre-trained with self-supervised learning (SSL) on large-scale datasets have become powerful general-purpose feature extractors.",
+      "source_url": "https://arxiv.org/abs/2511.20721",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2405.16148-accelerating-transformers-with-spectrum-preserving-token-merging.md"
+      ],
+      "worklist_rank": 315
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.24102",
+      "identity_tokens": [
+        "arXiv:2512.24102"
+      ],
+      "title": "Autoregressivity in the Latent Space of a GP-VAE Language Model: An Empirical Ablation Study",
+      "reason": "『Autoregressivity in the Latent Space of a GP-VAE Language Model: An Empirical Ablation Study』の要旨は「This paper provides an ablation-based analysis of latent autoregression in GP-VAE models, building upon our previous work introducing the architecture.」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2512.24102",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-0bc18ef37a7d-mask-predict-parallel-decoding-of-conditional-masked-language-models.md"
+      ],
+      "worklist_rank": 319
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.48550/arXiv.2410.17714",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2410.17714"
+      ],
+      "title": "CogSteer: Cognition-Inspired Selective Layer Intervention for Efficient Semantic Steering in Large Language Models",
+      "reason": "『CogSteer: Cognition-Inspired Selective Layer Intervention for Efficient Semantic Steering in Large Language Models』は層選択的介入で意味steeringを効率化するが、対象は生成制御でありサービングや実行時メモリ管理ではないためborderlineとした。要旨冒頭: Large Language Models (LLMs) achieve remarkable performance through pretraining on extensive data.",
+      "source_url": "https://doi.org/10.48550/arXiv.2410.17714",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2203.14680-transformer-feed-forward-layers-build-predictions-by-promoting-concepts-.md"
+      ],
+      "worklist_rank": 407
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2211.14705",
+      "identity_tokens": [
+        "arXiv:2211.14705"
+      ],
+      "title": "Semantic-Aware Local-Global Vision Transformer",
+      "reason": "『Semantic-Aware Local-Global Vision Transformer』の要旨は「Vision Transformers have achieved remarkable progresses, among which Swin Transformer has demonstrated the tremendous potential of Transformer for vision tasks.」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2211.14705",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1904.10509-generating-long-sequences-with-sparse-transformers.md"
+      ],
+      "worklist_rank": 419
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2401.16438",
+      "identity_tokens": [
+        "arXiv:2401.16438"
+      ],
+      "title": "Do deep neural networks utilize the weight space efficiently?",
+      "reason": "『Do deep neural networks utilize the weight space efficiently?』は重み行列の列・行空間利用でパラメータを半減させる提案でモデル圧縮に触れるが、推論実行系での評価や適用は要旨で確認できないためborderlineとした。要旨冒頭: Deep learning models like Transformers and Convolutional Neural Networks (CNNs) have revolutionized various domains, but their parameter-intensive nature hampers deployment in reso",
+      "source_url": "https://arxiv.org/abs/2401.16438",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1909.11556-reducing-transformer-depth-on-demand-with-structured-dropout.md"
+      ],
+      "worklist_rank": 423
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2507.16249",
+      "identity_tokens": [
+        "arXiv:2507.16249"
+      ],
+      "title": "Multi-Agent Reinforcement Learning for Sample-Efficient Deep Neural Network Mapping",
+      "reason": "『Multi-Agent Reinforcement Learning for Sample-Efficient Deep Neural Network Mapping』はDNNのハードウェアマッピング探索を多エージェント強化学習で効率化しアクセラレータ設計に近いが、LLM推論システム自体の機構ではないためborderlineとした。要旨冒頭: Mapping deep neural networks (DNNs) to hardware is critical for optimizing latency, energy consumption, and resource utilization, making it a cornerstone of high-performance accele",
+      "source_url": "https://arxiv.org/abs/2507.16249",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md"
+      ],
+      "worklist_rank": 443
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2508.21153",
+      "identity_tokens": [
+        "arXiv:2508.21153"
+      ],
+      "title": "WaveLLDM: Design and Development of a Lightweight Latent Diffusion Model for Speech Enhancement and Restoration",
+      "reason": "『WaveLLDM: Design and Development of a Lightweight Latent Diffusion Model for Speech Enhancement and Restoration』の要旨は「High-quality audio is essential in a wide range of applications, including online communication, virtual assistants, and the multimedia industry.」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2508.21153",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/16-weight-quantization-compression/2022-2210.17323-gptq.md"
+      ],
+      "worklist_rank": 447
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.13702",
+      "identity_tokens": [
+        "arXiv:2509.13702"
+      ],
+      "title": "DSCC-HS: A Dynamic Self-Reinforcing Framework for Hallucination Suppression in Large Language Models",
+      "reason": "『DSCC-HS: A Dynamic Self-Reinforcing Framework for Hallucination Suppression in Large Language Models』はデコード中に小型proxyモデルで介入する幻覚抑制で推論時処理を含むが、主目的は事実性であり推論効率・スループット改善ではないためborderlineとした。要旨冒頭: Large Language Model (LLM) hallucination is a significant barrier to their reliable deployment.",
+      "source_url": "https://arxiv.org/abs/2509.13702",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "worklist_rank": 451
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.24085",
+      "identity_tokens": [
+        "arXiv:2509.24085"
+      ],
+      "title": "PEARL: Peer-Enhanced Adaptive Radio via On-Device LLM",
+      "reason": "『PEARL: Peer-Enhanced Adaptive Radio via On-Device LLM』の要旨は「We present PEARL (Peer-Enhanced Adaptive Radio via On-Device LLM), a framework for cooperative cross-layer optimization in device-to-device (D2D) communication.」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2509.24085",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/08-edge-on-device-llm-systems/2024-2407.18921-mobile-edge-intelligence-for-large-language-models-a-contemporary-survey.md"
+      ],
+      "worklist_rank": 455
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.06843",
+      "identity_tokens": [
+        "arXiv:2510.06843"
+      ],
+      "title": "Self-signals Driven Multi-LLM Debate for Efficient and Accurate Reasoning",
+      "reason": "『Self-signals Driven Multi-LLM Debate for Efficient and Accurate Reasoning』は自己信号を用いて多LLM討論の冗長な計算を減らす効率化に触れるが、対象は推論時推論手法でありサービング基盤ではないためborderlineとした。要旨冒頭: Large Language Models (LLMs) have exhibited impressive capabilities across diverse application domains.",
+      "source_url": "https://arxiv.org/abs/2510.06843",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2023-2309.17453-streamingllm.md"
+      ],
+      "worklist_rank": 459
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.17604",
+      "identity_tokens": [
+        "arXiv:2510.17604"
+      ],
+      "title": "MoE-Based Learned Inertial Odometry for Bicycle Localization",
+      "reason": "『MoE-Based Learned Inertial Odometry for Bicycle Localization』の要旨は「GNSS suffers from multipath errors in urban canyons, making reliable bicycle localization difficult.」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2510.17604",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+      ],
+      "worklist_rank": 463
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2511.06776",
+      "identity_tokens": [
+        "arXiv:2511.06776"
+      ],
+      "title": "Data Trajectory Alignment for LLM Domain Adaptation: A Two-Phase Synthesis Framework for Telecommunications Mathematics",
+      "reason": "『Data Trajectory Alignment for LLM Domain Adaptation: A Two-Phase Synthesis Framework for Telecommunications Mathematics』の要旨は「General-purpose large language models (LLMs) are increasingly deployed in verticals such as telecommunications, where adaptation is hindered by scarce, low-information-density corp」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2511.06776",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "worklist_rank": 467
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2511.23220",
+      "identity_tokens": [
+        "arXiv:2511.23220"
+      ],
+      "title": "Instruction Tuning of Large Language Models for Tabular Data Generation-in One Day",
+      "reason": "『Instruction Tuning of Large Language Models for Tabular Data Generation-in One Day』の要旨は「Tabular instruction tuning has emerged as a promising research direction for improving LLMs understanding of tabular data.」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2511.23220",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/training/01-training-offload-memory-systems/2019-1910.02054-zero.md"
+      ],
+      "worklist_rank": 471
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:1904.05873",
+      "identity_tokens": [
+        "arXiv:1904.05873"
+      ],
+      "title": "An Empirical Study of Spatial Attention Mechanisms in Deep Networks",
+      "reason": "『An Empirical Study of Spatial Attention Mechanisms in Deep Networks』の要旨は「Attention mechanisms have become a popular component in deep neural networks, yet there has been little examination of how different influencing factors and methods for computing a」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/1904.05873",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2019-1901.10430-pay-less-attention-with-lightweight-and-dynamic-convolutions.md"
+      ],
+      "worklist_rank": 479
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2407.21771",
+      "identity_tokens": [
+        "arXiv:2407.21771"
+      ],
+      "title": "Paying More Attention to Image: A Training-Free Method for Alleviating Hallucination in LVLMs",
+      "reason": "『Paying More Attention to Image: A Training-Free Method for Alleviating Hallucination in LVLMs』の要旨は「Existing Large Vision-Language Models (LVLMs) primarily align image features of vision encoder with Large Language Models (LLMs) to leverage their superior text generation capabili」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2407.21771",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2023-2309.17453-streamingllm.md"
+      ],
+      "worklist_rank": 483
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.15594",
+      "identity_tokens": [
+        "arXiv:2603.15594"
+      ],
+      "title": "OpenSeeker: Democratizing Frontier Search Agents by Fully Open-Sourcing Training Data",
+      "reason": "『OpenSeeker: Democratizing Frontier Search Agents by Fully Open-Sourcing Training Data』の要旨は「Deep search capabilities have become an indispensable competency for frontier Large Language Model (LLM) agents, yet the development of high-performance search agents remains domin」という内容で、対象は当該論文固有の課題そのものであり、LLM推論の実行・サービング・KVキャッシュ・メモリ管理への直接の技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2603.15594",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:05:00+09:00",
+      "last_checked_at": "2026-12-11T17:05:00+09:00",
+      "linked_from": [
+        "papers/inference/13-sparse-attention/2026-2602.15763-glm-5-from-vibe-coding-to-agentic-engineering.md"
+      ],
+      "worklist_rank": 487
+    }
+  ],
+  "parent_run_key": "muse-20261211-1705-c2B-r01",
+  "chunk_index": 1,
+  "chunk_count": 4,
+  "source_record_count": 69
+}
