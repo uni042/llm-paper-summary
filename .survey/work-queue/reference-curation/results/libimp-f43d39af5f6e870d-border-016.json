@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f43d39af5f6e870d-border-016",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.25617",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.25617",
+    "identity_tokens": [
+      "arXiv:2611.25617"
+    ],
+    "reason": "abstractを確認したところ、『Splice-Core: Low-Order-Bit-Splicing GEMM for Highly Energy-Efficient AI Inference Accelerators』はLLM推論・効率化と関連する要素を含むものの、貢献の中心が周辺領域や汎用手法にあり、LLM推論システムへの直接性が弱いため保留とした。",
+    "first_checked_at": "2026-12-11T17:52:15+00:00",
+    "last_checked_at": "2026-12-11T17:52:15+00:00",
+    "linked_from": [
+      "papers/inference/09-kernel-runtime-compilation/2025-2502.04563-waferllm-large-language-model-inference-at-wafer-scale.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Splice-Core: Low-Order-Bit-Splicing GEMM for Highly Energy-Efficient AI Inference Accelerators"
+  },
+  "processed_at": "2026-12-11T17:52:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f43d39af5f6e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

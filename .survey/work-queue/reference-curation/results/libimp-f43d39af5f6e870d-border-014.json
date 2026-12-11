@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f43d39af5f6e870d-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.17162",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.17162",
+    "identity_tokens": [
+      "arXiv:2611.17162"
+    ],
+    "reason": "abstractを確認したところ、『Symmetry in Time: A Representation Theory of Linear Recurrent Memory』はLLM推論・効率化と関連する要素を含むものの、貢献の中心が周辺領域や汎用手法にあり、LLM推論システムへの直接性が弱いため保留とした。",
+    "first_checked_at": "2026-12-11T17:52:15+00:00",
+    "last_checked_at": "2026-12-11T17:52:15+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2405.21060-transformers-are-ssms-generalized-models-and-efficient-algorithms-throug.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Symmetry in Time: A Representation Theory of Linear Recurrent Memory"
+  },
+  "processed_at": "2026-12-11T17:52:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f43d39af5f6e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
