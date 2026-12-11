@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261211-2100-c3C-r01::chunk-0002-of-0004",
+  "reference_main_sha": "f61063135cddcc8cefe23370a1ba52a958097409",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.28132",
+      "identity_tokens": [
+        "arXiv:2605.28132"
+      ],
+      "title": "Which Pretraining Paradigm Better Serves Spatial Intelligence? An Empirical Comparison of Vision-Language and Video Generation Models",
+      "reason": "視覚言語モデルと動画生成モデルの事前学習パラダイムを空間知能の観点で凍結特徴プロービングにより比較する実証研究であり、推論システムへの技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2605.28132",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2508.18265-internvl3-5-advancing-open-source-multimodal-models-in-versatility-reaso.md"
+      ],
+      "worklist_rank": 296
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.00135",
+      "identity_tokens": [
+        "arXiv:2606.00135"
+      ],
+      "title": "On Effectiveness and Efficiency of Agentic Tool-calling and RL Training",
+      "reason": "エージェントのツール呼び出し評価の感度分析とRL学習の効率を論じる研究であり、対象は評価手法と学習側でLLM推論の実行・配信機構への貢献は要旨に確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2606.00135",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md"
+      ],
+      "worklist_rank": 297
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.05644",
+      "identity_tokens": [
+        "arXiv:2606.05644"
+      ],
+      "title": "FIDES: Faithful Inference via Deep Evidence Signals for Retrieval-Memory Conflict in RAG",
+      "reason": "FIDESは検索証拠とパラメトリックメモリの競合をトークン単位の対照デコーディングで抑えるRAG忠実性手法であり、デコーディングには関係するが目的は生成の忠実性で推論システムの効率・配信への貢献は薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2606.05644",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "worklist_rank": 298
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.13680",
+      "identity_tokens": [
+        "arXiv:2606.13680"
+      ],
+      "title": "Learning to Reason by Analogy via Retrieval-Augmented Reinforcement Fine-Tuning",
+      "reason": "RA-RFTは類推による推論を教えるために検索器を関連度蒸留で学習させる事後学習フレームワークであり、対象は推論能力の学習側で推論システムへの貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2606.13680",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md"
+      ],
+      "worklist_rank": 300
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.28932",
+      "identity_tokens": [
+        "arXiv:2606.28932"
+      ],
+      "title": "DLR: Zero-Inference-Cost Latent Residuals for Low-Rank Pre-Training",
+      "reason": "DLRは低ランク事前学習へ折り畳み可能な潜在残差を加える訓練専用の仕組みであり、対象は事前学習コストの削減で推論システムへの貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2606.28932",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/21-static-structured-pruning/2025-2502.10216-forget-the-data-and-fine-tuning-just-fold-the-network-to-compress.md"
+      ],
+      "worklist_rank": 301
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.02494",
+      "identity_tokens": [
+        "arXiv:2607.02494"
+      ],
+      "title": "Towards Robustness against Typographic Attack with Training-free Concept Localization",
+      "reason": "タイポグラフィック攻撃への頑健性を訓練不要の概念局在化で高めるCLIP堅牢化研究であり、対象は視覚エンコーダの安全性でLLM推論システムへの貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2607.02494",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2508.18265-internvl3-5-advancing-open-source-multimodal-models-in-versatility-reaso.md"
+      ],
+      "worklist_rank": 302
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.24439",
+      "identity_tokens": [
+        "arXiv:2607.24439"
+      ],
+      "title": "Unifying Generative Recall and Multi-Objective Ranking in a Single Decoder-Only Sequence",
+      "reason": "生成型リコールと多目的ランキングを単一デコーダ系列へ統合する推薦システムのモデル設計であり、対象は推薦応用でLLM推論システムへの貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2607.24439",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/05-speculative-decoding-moe/2025-2511.18793-nezha-a-zero-sacrifice-and-hyperspeed-decoding-architecture-for-generati.md",
+        "papers/inference/99-other-inference-systems/2025-2511.18793-nezha-a-zero-sacrifice-and-hyperspeed-decoding-architecture-for-generati.md"
+      ],
+      "worklist_rank": 303
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.00009",
+      "identity_tokens": [
+        "arXiv:2608.00009"
+      ],
+      "title": "AgentMemBench: A Systematic Benchmark for Evaluating Long-Term Memory Management Strategies in Conversational AI Agents",
+      "reason": "AgentMemBenchは対話エージェントの長期メモリ管理戦略5種を統一条件で測るベンチマーク提案であり、メモリ機構そのものの提案ではなく評価専用であるためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2608.00009",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "worklist_rank": 304
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.02786",
+      "identity_tokens": [
+        "arXiv:2608.02786"
+      ],
+      "title": "Evaluation Blindness: How Silent Measurement Failures Corrupt AI Systems from Training to Deployment",
+      "reason": "学習・評価・本番監視における測定失敗の不可視性を形式化する評価健全性の研究であり、対象は測定論で推論システムの機構への貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2608.02786",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "worklist_rank": 305
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.22996",
+      "identity_tokens": [
+        "arXiv:2608.22996"
+      ],
+      "title": "ENCORE: Entropy-Guided Cropping and Attention Regularization for Robust Vision-Language Understanding",
+      "reason": "ENCOREはエントロピー誘導クロッピングと注意正則化でVLMの視覚理解を改善する手法であり、目的はVQA精度で推論システムの効率・配信への貢献は要旨に確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2608.22996",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2025-2501.03895-llava-mini-efficient-image-and-video-large-multimodal-models-with-one-vi.md"
+      ],
+      "worklist_rank": 306
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.00920",
+      "identity_tokens": [
+        "arXiv:2609.00920"
+      ],
+      "title": "VerNav: Verifier-First Low-Latency Vision-and-Language Navigation",
+      "reason": "VerNavは逐次生成をバッチ化された動作検証へ置換してLLMベースVLNの決定段階遅延を下げる枠組みで、デコード遅延の削減には関係するが対象はナビゲーション応用に限られるためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2609.00920",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/13-sparse-attention/2026-2606.19348-deepseek-v4-towards-highly-efficient-million-token-context-intelligence.md"
+      ],
+      "worklist_rank": 307
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.17088",
+      "identity_tokens": [
+        "arXiv:2609.17088"
+      ],
+      "title": "Interactive Memory Learning for Long-Term Conversations",
+      "reason": "ICMLは長期対話エージェントのメモリを受動的アーカイブから学習可能なメモリ方策へ変える枠組みで、エージェント実行時の文脈管理には関係するが主目的は対話品質であり推論効率への貢献は薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2609.17088",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2511.13593-o-mem-omni-memory-system-for-personalized-long-horizon-self-evolving-age.md"
+      ],
+      "worklist_rank": 308
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.18478",
+      "identity_tokens": [
+        "arXiv:2610.18478"
+      ],
+      "title": "MemoryVLN: From Ego-Aware Memory Representation to Cross-Context Memory Reuse in Vision-Language Navigation",
+      "reason": "MemoryVLNは忘却曲線に基づく長系列圧縮と空間記憶再利用でLVLMナビゲーションの文脈長制約を扱うが、対象はVLN応用でありLLMサービング等への直接貢献は限定的なためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2610.18478",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2507.05240-streamvln-streaming-vision-and-language-navigation-via-slowfast-context-.md"
+      ],
+      "worklist_rank": 309
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2610.36386",
+      "identity_tokens": [
+        "arXiv:2610.36386"
+      ],
+      "title": "LoRA on a Budget: Function-Aware Post-Hoc Compression for Adapter Fleets",
+      "reason": "LoRA on a Budgetは多数のLoRAアダプタを共有資源予算の下でサービングする前提で、層内とフリート全体の二水準でランク配分を決める事後圧縮を定式化しており、アダプタ配信に直結する圧縮機構が要旨で具体的に確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2610.36386",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2402.09997-loraretriever-input-aware-lora-retrieval-and-composition-for-mixed-tasks.md"
+      ],
+      "worklist_rank": 310
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2303.16749",
+      "identity_tokens": [
+        "arXiv:2303.16749"
+      ],
+      "title": "Improving Code Generation by Training with Natural Language Feedback",
+      "reason": "ILFは自然言語フィードバックを学習時に模倣学習するコード生成の学習手法であり、対象は学習側のデータ利用で推論システムへの貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2303.16749",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2203.07814-competition-level-code-generation-with-alphacode.md"
+      ],
+      "worklist_rank": 311
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1609/AAAI.V34I05.6480",
+      "identity_tokens": [
+        "DOI:10.1609/AAAI.V34I05.6480"
+      ],
+      "title": "Alternating Language Modeling for Cross-Lingual Pre-Training",
+      "reason": "ALMはコードスイッチ文で多言語事前学習を行う言語モデルの学習手法であり、対象は事前学習でLLM推論システムへの貢献は確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1609/AAAI.V34I05.6480",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2019-1901.10430-pay-less-attention-with-lightweight-and-dynamic-convolutions.md"
+      ],
+      "worklist_rank": 312
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2110.11331",
+      "identity_tokens": [
+        "arXiv:2110.11331"
+      ],
+      "title": "QuantumNAT: Quantum Noise-Aware Training with Noise Injection, Quantization and Normalization",
+      "reason": "QuantumNATは量子ノイズを注入してパラメータ化量子回路の実機劣化を抑える学習フレームワークであり、対象は量子NNの学習でLLM推論システムへの貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2110.11331",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/13-sparse-attention/2020-2012.09852-spatten-efficient-sparse-attention-architecture-with-cascade-token-and-head-pruning.md"
+      ],
+      "worklist_rank": 313
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2104.13997",
+      "identity_tokens": [
+        "arXiv:2104.13997"
+      ],
+      "title": "MAGMA: An Optimization Framework for Mapping Multiple DNNs on Multiple Accelerator Cores",
+      "reason": "MAGMAは複数DNNを複数アクセラレータコアへ同時配置するマルチテナンシー向けマッピング最適化であり、アクセラレータ上の実行配置には関係するが対象はDNN一般の学習・推論混在配置でLLMサービングへの直接貢献は限定的なためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2104.13997",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2001.04451-reformer-the-efficient-transformer.md"
+      ],
+      "worklist_rank": 315
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.10696",
+      "identity_tokens": [
+        "arXiv:2512.10696"
+      ],
+      "title": "Remember Me, Refine Me: A Dynamic Procedural Memory Framework for Experience-Driven Agent Evolution",
+      "reason": "ReMeは手続きメモリの蒸留・精緻化でLLMエージェントの経験再利用を進める枠組みであり、エージェント実行時の文脈管理には関係するが主目的はタスク遂行能力であり推論効率への貢献は薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2512.10696",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "worklist_rank": 316
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2407.08268",
+      "identity_tokens": [
+        "arXiv:2407.08268"
+      ],
+      "title": "Explore the Potential of CLIP for Training-Free Open Vocabulary Semantic Segmentation",
+      "reason": "CLIPtraseはCLIPの[CLS]トークン影響を再校正する訓練不要の開放語彙セグメンテーション手法であり、目的は分割精度で推論システムへの貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2407.08268",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2023-2309.17453-streamingllm.md"
+      ],
+      "worklist_rank": 317
+    }
+  ],
+  "parent_run_key": "muse-20261211-2100-c3C-r01",
+  "chunk_index": 2,
+  "chunk_count": 4,
+  "source_record_count": 80
+}

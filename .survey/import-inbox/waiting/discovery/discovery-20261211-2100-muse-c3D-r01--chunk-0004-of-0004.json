@@ -1,0 +1,354 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261211-2100-c3D-r01::chunk-0004-of-0004",
+  "reference_main_sha": "f61063135cddcc8cefe23370a1ba52a958097409",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.09747",
+      "identity_tokens": [
+        "arXiv:2604.09747"
+      ],
+      "title": "ADAM: A Systematic Data Extraction Attack on Agent Memory via Adaptive Querying",
+      "reason": "適応的クエリでエージェントメモリからデータを抽出する攻撃ADAMの体系化であり、セキュリティ攻撃の研究であって推論システムではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2604.09747",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2504.19413-mem0-building-production-ready-ai-agents-with-scalable-long-term-memory.md"
+      ],
+      "worklist_rank": 238
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.17328",
+      "identity_tokens": [
+        "arXiv:2606.17328"
+      ],
+      "title": "MemTrace: Probing What Final Accuracy Misses in Long-Term Memory",
+      "reason": "長期メモリの最終精度では見えない失敗をプローブするMemTraceという評価研究であり、推論システムの技術提案ではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2606.17328",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2026-2601.02553-simplemem-efficient-lifelong-memory-for-llm-agents.md"
+      ],
+      "worklist_rank": 239
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1609/aaai.v40i19.38692",
+      "identity_tokens": [
+        "DOI:10.1609/aaai.v40i19.38692"
+      ],
+      "title": "Inference Scaling Law for Retrieval Augmented Generation",
+      "reason": "RAGにおける推論時スケーリング則を扱う研究であり、推論時計算の配分には関係するが要旨からは実行機構やシステム最適化の具体策が確認できないため境界とする。",
+      "source_url": "https://doi.org/10.1609/aaai.v40i19.38692",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2408.00008-scalellm-a-resource-frugal-llm-serving-framework-by-optimizing-end-to-en.md"
+      ],
+      "worklist_rank": 241
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.13345",
+      "identity_tokens": [
+        "arXiv:2601.13345"
+      ],
+      "title": "FlipFlop: A Static Analysis-based Energy Optimization Framework for GPU Kernels",
+      "reason": "PTX静的解析でGPUカーネルのエネルギー最適なスレッドブロック構成を推奨するFlipFlopであり、カーネル最適化には関係するが対象は汎用GPUカーネルでLLM推論への特化は限定的なため境界とする。",
+      "source_url": "https://arxiv.org/abs/2601.13345",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+      ],
+      "worklist_rank": 243
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.16075",
+      "identity_tokens": [
+        "arXiv:2602.16075"
+      ],
+      "title": "DARTH-PUM: A Hybrid Processing-Using-Memory Architecture",
+      "reason": "アナログ/デジタル両方式を統合した汎用プロセッシング・イン・メモリ・アーキテクチャDARTH-PUMであり、ML推論加速に使える基盤ではあるがLLM推論への適用実証は要旨で確認できないため境界とする。",
+      "source_url": "https://arxiv.org/abs/2602.16075",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2101.01321-i-bert-integer-only-bert-quantization.md"
+      ],
+      "worklist_rank": 244
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.11193",
+      "identity_tokens": [
+        "arXiv:2603.11193"
+      ],
+      "title": "DeReason: A Difficulty-Aware Curriculum Improves Decoupled SFT-then-RL Training for General Reasoning",
+      "reason": "SFTとRLを分離した難易度認識カリキュラムで汎用推論能力を上げるDeReasonであり、事後学習の手法であって推論システムではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2603.11193",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md"
+      ],
+      "worklist_rank": 246
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.26486",
+      "identity_tokens": [
+        "arXiv:2603.26486"
+      ],
+      "title": "ClipTTT: CLIP-Guided Test-Time Training Helps LVLMs See Better",
+      "reason": "テスト時学習でLVLMの幻覚を抑えるClipTTTであり、能力・信頼性の改善手法であって推論システムの効率機構ではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2603.26486",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2025-2501.03895-llava-mini-efficient-image-and-video-large-multimodal-models-with-one-vi.md"
+      ],
+      "worklist_rank": 247
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.08519",
+      "identity_tokens": [
+        "arXiv:2604.08519"
+      ],
+      "title": "Cram Less to Fit More: Training Data Pruning Improves Memorization of Facts",
+      "reason": "事実記憶を高める学習データ剪定の情報理論的定式化であり、学習データ側の話であって推論システムではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2604.08519",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "worklist_rank": 248
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.22823",
+      "identity_tokens": [
+        "arXiv:2604.22823"
+      ],
+      "title": "PivotMerge: Bridging Heterogeneous Multimodal Pre-training via Post-Alignment Model Merging",
+      "reason": "異種マルチモーダル事前学習をモデルマージで橋渡しするPivotMergeであり、学習・マージの手法であって推論システムではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2604.22823",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2508.18265-internvl3-5-advancing-open-source-multimodal-models-in-versatility-reaso.md"
+      ],
+      "worklist_rank": 249
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.21516",
+      "identity_tokens": [
+        "arXiv:2605.21516"
+      ],
+      "title": "Harnesses for Inference-Time Alignment over Execution Trajectories",
+      "reason": "実行軌跡に対する推論時アライメントのハーネス工学を扱うが、目的はエージェントの長期性能（振る舞い）であり推論システムの効率・実行機構への貢献は示されていないため境界とする。",
+      "source_url": "https://arxiv.org/abs/2605.21516",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/13-sparse-attention/2026-2602.15763-glm-5-from-vibe-coding-to-agentic-engineering.md"
+      ],
+      "worklist_rank": 250
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.09012",
+      "identity_tokens": [
+        "arXiv:2606.09012"
+      ],
+      "title": "Understanding Quantization-Aware Training: Gradients at Quantized Weights Bias to the Low-Loss Basin",
+      "reason": "量子化認識学習の勾配が低損失盆地へ偏る理由の分析であり、学習理論側の研究で推論時の量子化機構の提案ではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2606.09012",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/16-weight-quantization-compression/2022-2210.17323-gptq.md"
+      ],
+      "worklist_rank": 251
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.20685",
+      "identity_tokens": [
+        "arXiv:2608.20685"
+      ],
+      "title": "Temporal Validity on Real Software Histories: Eliminating Stale-Fact Errors in Code-Assistant Memory over GitHub Fixes",
+      "reason": "コード支援メモリで古い事実のエラーを時間的有効性で除く手法であり、RAGの正確性改善であって推論システムの効率機構ではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2608.20685",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2504.19413-mem0-building-production-ready-ai-agents-with-scalable-long-term-memory.md"
+      ],
+      "worklist_rank": 252
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/TCAD.2025.3639392",
+      "identity_tokens": [
+        "DOI:10.1109/TCAD.2025.3639392"
+      ],
+      "title": "VersaAccel: A Versatile Configurable Accelerator for Diverse Sparse-Dense Matrix Operators",
+      "reason": "疎・密行列演算子に構成を適応させるVersaAccelという加速器であり、行列演算の推論基盤に隣接するが対象は汎用DNN演算子でLLM推論への特化は確認できないため境界とする。",
+      "source_url": "https://doi.org/10.1109/TCAD.2025.3639392",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/13-sparse-attention/2021-0aaecf5ce8bb-sanger-a-co-design-framework-for-enabling-sparse-attention-using-reconfi.md"
+      ],
+      "worklist_rank": 253
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/TIA.2026.3654489",
+      "identity_tokens": [
+        "DOI:10.1109/TIA.2026.3654489"
+      ],
+      "title": "Long-Term Energy Management for Large Model Training",
+      "reason": "大規模モデル学習の長期エネルギー管理（学習ジョブのスケジューリング）であり、対象は学習側であって推論システムではないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/TIA.2026.3654489",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.14393-llmcarbon-modeling-the-end-to-end-carbon-footprint-of-large-language-mod.md"
+      ],
+      "worklist_rank": 254
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1609/aaai.v40i36.40320",
+      "identity_tokens": [
+        "DOI:10.1609/aaai.v40i36.40320"
+      ],
+      "title": "SegMem-RAG: Adaptive Memory for Retrieval-Augmented Generation in Open-Ended Knowledge Environments",
+      "reason": "開放的知識環境向けに適応メモリを持つRAG（SegMem-RAG）であり、検索生成の能力側の枠組みであって推論システムの効率機構ではないため対象外とする。",
+      "source_url": "https://doi.org/10.1609/aaai.v40i36.40320",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "worklist_rank": 255
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:1805.11063",
+      "identity_tokens": [
+        "arXiv:1805.11063"
+      ],
+      "title": "Theory and Experiments on Vector Quantized Autoencoders",
+      "reason": "ベクトル量子化オートエンコーダの理論と実験であり、表現学習モデルの研究であって推論向け量子化の機構ではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/1805.11063",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.06901-deterministic-non-autoregressive-neural-sequence-modeling-by-iterative-r.md"
+      ],
+      "worklist_rank": 256
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.04803",
+      "identity_tokens": [
+        "arXiv:2602.04803"
+      ],
+      "title": "Safe-NEureka: a Hybrid Modular Redundant DNN Accelerator for On-board Satellite AI Processing",
+      "reason": "衛星搭載AI向けに冗長モードと性能モードを持つDNN加速器Safe-NEurekaであり、推論加速器ではあるが対象は宇宙機の汎用DNN処理でLLM推論とは離れているため境界とする。",
+      "source_url": "https://arxiv.org/abs/2602.04803",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/09-kernel-runtime-compilation/2024-2408.04413-deeploy-enabling-energy-efficient-deployment-of-small-language-models-on.md"
+      ],
+      "worklist_rank": 259
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.13600",
+      "identity_tokens": [
+        "arXiv:2602.13600"
+      ],
+      "title": "SAVAA: Mitigating Hallucinations in LVLMs via Step-wise Adaptive Visual Attention Amplification",
+      "reason": "段階的な視覚注意増幅でLVLMの幻覚を抑えるSAVAAであり、生成の信頼性改善であって推論システムの効率機構ではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2602.13600",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2508.18265-internvl3-5-advancing-open-source-multimodal-models-in-versatility-reaso.md"
+      ],
+      "worklist_rank": 260
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.08706",
+      "identity_tokens": [
+        "arXiv:2603.08706"
+      ],
+      "title": "Agentic Critical Training",
+      "reason": "模倣と自己反省を組み合わせたエージェントの批判的学習（Agentic Critical Training）であり、学習手法であって推論システムではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2603.08706",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/training/01-training-offload-memory-systems/2019-1910.02054-zero.md"
+      ],
+      "worklist_rank": 261
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.11680",
+      "identity_tokens": [
+        "arXiv:2603.11680"
+      ],
+      "title": "UCAN: Unified Convolutional Attention Network for Expansive Receptive Fields in Lightweight Super-Resolution",
+      "reason": "画像超解像向けの軽量な畳み込み注意ネットワークUCANであり、ビジョン応用のアーキテクチャであってLLM推論とは無関係であるため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2603.11680",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+      ],
+      "worklist_rank": 262
+    }
+  ],
+  "parent_run_key": "muse-20261211-2100-c3D-r01",
+  "chunk_index": 4,
+  "chunk_count": 4,
+  "source_record_count": 80
+}

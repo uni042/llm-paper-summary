@@ -1,0 +1,354 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261211-2100-c3C-r02::chunk-0002-of-0004",
+  "reference_main_sha": "f61063135cddcc8cefe23370a1ba52a958097409",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.02630",
+      "identity_tokens": [
+        "arXiv:2510.02630"
+      ],
+      "title": "HyperAdaLoRA: Accelerating LoRA Rank Allocation During Training via Hypernetworks without Sacrificing Performance",
+      "reason": "HyperAdaLoRAはハイパーネットワークでLoRAランク配分を学習中に加速するPEFT手法であり、対象は学習側で推論システムへの貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2510.02630",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2026-2508.09001-retrospective-sparse-attention-for-efficient-long-context-generation.md"
+      ],
+      "worklist_rank": 387
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2306.16133",
+      "identity_tokens": [
+        "arXiv:2306.16133"
+      ],
+      "title": "Training Deep Surrogate Models with Large Scale Online Learning",
+      "reason": "大規模オンライン学習による深層サロゲートモデルの訓練はPDEソルバ代替モデルの学習工程の研究であり、LLM推論システムへの貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2306.16133",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "worklist_rank": 389
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.14824",
+      "identity_tokens": [
+        "arXiv:2505.14824"
+      ],
+      "title": "Tracing Multilingual Factual Knowledge Acquisition in Pretraining",
+      "reason": "事前学習中の多言語事実知識獲得をOLMo-7Bで追跡する分析研究であり、対象は学習過程の理解で推論システムへの貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2505.14824",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2401.17377-infini-gram-scaling-unbounded-n-gram-language-models-to-a-trillion-token.md"
+      ],
+      "worklist_rank": 390
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3673038.3673108",
+      "identity_tokens": [
+        "DOI:10.1145/3673038.3673108"
+      ],
+      "title": "Jigsaw: Accelerating SpMM with Vector Sparsity on Sparse Tensor Core",
+      "reason": "Jigsawはベクトルスパース性を持つSpMMをGPUスパーステンソルコアで高速化する手法で、枝刈りモデルの推論カーネルに使えるが対象は汎用深層学習の演算でありLLM推論への直接適用は要旨上限定的なためborderlineとした。",
+      "source_url": "https://doi.org/10.1145/3673038.3673108",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/13-sparse-attention/2022-2203.00091-dynamic-n-m-fine-grained-structured-sparse-attention-mechanism.md"
+      ],
+      "worklist_rank": 391
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2011.10036",
+      "identity_tokens": [
+        "arXiv:2011.10036"
+      ],
+      "title": "On the Dynamics of Training Attention Models",
+      "reason": "注意モデルの学習ダイナミクスを単純な分類課題で理論解析する研究であり、機構の提案ではなく推論システムへの貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2011.10036",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1905.09418-analyzing-multi-head-self-attention-specialized-heads-do-the-heavy-lifti.md"
+      ],
+      "worklist_rank": 392
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2306.16922",
+      "identity_tokens": [
+        "arXiv:2306.16922"
+      ],
+      "title": "The Expressive Leaky Memory Neuron: an Efficient and Expressive Phenomenological Neuron Model Can Solve Long-Horizon Tasks",
+      "reason": "Expressive Leaky Memory Neuronは皮質ニューロンの入出力を再現する現象論的ニューロンモデルであり、対象は神経科学モデリングでLLM推論システムへの貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2306.16922",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2021-2111.00396-efficiently-modeling-long-sequences-with-structured-state-spaces.md"
+      ],
+      "worklist_rank": 393
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2507.15807",
+      "identity_tokens": [
+        "arXiv:2507.15807"
+      ],
+      "title": "True Multimodal In-Context Learning Needs Attention to the Visual Context",
+      "reason": "マルチモーダル文脈内学習が視覚文脈を無視する傾向を分析する研究であり、対象はMLLMの能力分析で推論システムの機構への貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2507.15807",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2406.07588-aim-let-any-multimodal-large-language-models-embrace-efficient-in-contex.md"
+      ],
+      "worklist_rank": 395
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ICCVW60793.2023.00155",
+      "identity_tokens": [
+        "DOI:10.1109/ICCVW60793.2023.00155"
+      ],
+      "title": "Single-Shot Pruning for Pre-trained Models: Rethinking the Importance of Magnitude Pruning",
+      "reason": "Single-Shot Pruningは微調整前に大規模事前学習モデルを圧縮する単発枝刈りだが、対象は視覚Transformer中心の汎用圧縮でありLLM推論への直接適用は要旨上確認できないためborderlineとした。",
+      "source_url": "https://doi.org/10.1109/ICCVW60793.2023.00155",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1905.09418-analyzing-multi-head-self-attention-specialized-heads-do-the-heavy-lifti.md"
+      ],
+      "worklist_rank": 396
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.52202/075280-2850",
+      "identity_tokens": [
+        "DOI:10.52202/075280-2850"
+      ],
+      "title": "BayesTune: Bayesian Sparse Deep Model Fine-tuning",
+      "reason": "BayesTuneはベイズ的にスパースな微調整パラメータ選択を行う基盤モデル適応手法であり、対象は学習側で推論システムへの貢献は確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.52202/075280-2850",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2109.04838-block-pruning-for-faster-transformers.md"
+      ],
+      "worklist_rank": 397
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2405.13300",
+      "identity_tokens": [
+        "arXiv:2405.13300"
+      ],
+      "title": "FAITH: Frequency-domain Attention In Two Horizons for Time Series Forecasting",
+      "reason": "FAITHは周波数領域注意による時系列予測モデルであり、対象は予測タスクでLLM推論システムへの貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2405.13300",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2001.04451-reformer-the-efficient-transformer.md"
+      ],
+      "worklist_rank": 398
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2409.10277",
+      "identity_tokens": [
+        "arXiv:2409.10277"
+      ],
+      "title": "Cognitive Kernel: An Open-source Agent System towards Generalist Autopilots",
+      "reason": "Cognitive Kernelは汎用オートパイロットを目指すオープンソースエージェントシステムであり、主目的はエージェントのタスク遂行能力で推論システムの効率・配信機構への貢献は要旨に確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2409.10277",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "worklist_rank": 399
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2412.15712",
+      "identity_tokens": [
+        "arXiv:2412.15712"
+      ],
+      "title": "Contrastive Learning for Task-Independent SpeechLLM-Pretraining",
+      "reason": "タスク非依存SpeechLLM事前学習の対照学習手法であり、対象は音声モデルの事前学習で推論システムへの貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2412.15712",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/09-kernel-runtime-compilation/2024-2411.00774-freeze-omni-a-smart-and-low-latency-speech-to-speech-dialogue-model-with.md"
+      ],
+      "worklist_rank": 400
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2506.12446",
+      "identity_tokens": [
+        "arXiv:2506.12446"
+      ],
+      "title": "From Outcomes to Processes: Guiding PRM Learning from ORM for Inference-Time Alignment",
+      "reason": "推論時アライメントにおける過程報酬モデルの導入は報酬誘導探索の粒度不一致を扱い推論時計算の使い方に関係するが、主目的はアライメント品質であり推論システム機構への貢献は限定的なためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2506.12446",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2410.20290-fast-best-of-n-decoding-via-speculative-rejection.md"
+      ],
+      "worklist_rank": 401
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.08046",
+      "identity_tokens": [
+        "arXiv:2604.08046"
+      ],
+      "title": "Guaranteeing Knowledge Integration with Joint Decoding for Retrieval-Augmented Generation",
+      "reason": "GuarantRAGは推論と証拠統合を分離する共同デコーディングでRAGの知識統合を保証する枠組みであり、デコーディングには関係するが主目的は回答の正確性で推論効率への貢献は薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2604.08046",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2403.05676-piperag-fast-retrieval-augmented-generation-via-algorithm-system-co-desi.md"
+      ],
+      "worklist_rank": 402
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.27924",
+      "identity_tokens": [
+        "arXiv:2608.27924"
+      ],
+      "title": "What Makes Agent Memory Useful for Reliable Unanswerable Question Handling?",
+      "reason": "エージェントメモリが回答不能質問の扱いに与える影響の系統的研究であり、対象はメモリ手法の評価で機構の提案ではなく推論システムへの貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2608.27924",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/09-kernel-runtime-compilation/2025-2512.18746-memevolve-meta-evolution-of-agent-memory-systems.md"
+      ],
+      "worklist_rank": 404
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.23892",
+      "identity_tokens": [
+        "arXiv:2610.23892"
+      ],
+      "title": "EMMA: Event-Driven Multimodal Memory System with Multi-Agent Retrieval",
+      "reason": "EMMAは意味イベント単位でマルチモーダルメモリを組織化し長尺動画理解でMLLMの文脈窓制約を回避するメモリシステムだが、対象は動画理解応用でありLLM推論基盤への直接貢献は限定的なためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2610.23892",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/04-conditional-computation/2025-2503.12559-adaretake-adaptive-redundancy-reduction-to-perceive-longer-for-video-lan.md"
+      ],
+      "worklist_rank": 405
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.3390/sym15051019",
+      "identity_tokens": [
+        "DOI:10.3390/sym15051019"
+      ],
+      "title": "Efficient Multi-Source Self-Attention Data Fusion for FDIA Detection in Smart Grid",
+      "reason": "スマートグリッドの偽データ注入攻撃検出のための多源自己注意データ融合であり、対象は電力セキュリティ応用でLLM推論システムへの貢献は確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.3390/sym15051019",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1911.02972-blockwise-self-attention-for-long-document-understanding.md"
+      ],
+      "worklist_rank": 406
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2205.09735",
+      "identity_tokens": [
+        "arXiv:2205.09735"
+      ],
+      "title": "Foundation Posteriors for Approximate Probabilistic Inference",
+      "reason": "Foundation Posteriorsは確率プログラムの事後推論をマスク言語モデリングとして定式化する研究であり、ここでの推論は統計的推論でLLM推論システムへの貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2205.09735",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1905.09418-analyzing-multi-head-self-attention-specialized-heads-do-the-heavy-lifti.md"
+      ],
+      "worklist_rank": 407
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2304.14082",
+      "identity_tokens": [
+        "arXiv:2304.14082"
+      ],
+      "title": "JaxPruner: A concise library for sparsity research",
+      "reason": "JaxPrunerは枝刈りとスパース学習の研究用ライブラリであり、モデル圧縮研究の基盤ではあるが対象は研究支援ツールでLLM推論への直接の技術的貢献は限定的なためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2304.14082",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2102.08124-accelerated-sparse-neural-training-a-provable-and-efficient-method-to-fi.md"
+      ],
+      "worklist_rank": 408
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/CVPRW56347.2022.00311",
+      "identity_tokens": [
+        "DOI:10.1109/CVPRW56347.2022.00311"
+      ],
+      "title": "Simulated Quantization, Real Power Savings",
+      "reason": "シミュレーション量子化による実電力削減は低ビット量子化を高ビットハードウェア上で模倣してNN推論の消費電力を下げる手法だが、対象は汎用NNアクセラレータでありLLM推論への直接適用は確認できないためborderlineとした。",
+      "source_url": "https://doi.org/10.1109/CVPRW56347.2022.00311",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/08-edge-on-device-llm-systems/2022-2203.11086-overcoming-oscillations-in-quantization-aware-training.md"
+      ],
+      "worklist_rank": 410
+    }
+  ],
+  "parent_run_key": "muse-20261211-2100-c3C-r02",
+  "chunk_index": 2,
+  "chunk_count": 4,
+  "source_record_count": 80
+}

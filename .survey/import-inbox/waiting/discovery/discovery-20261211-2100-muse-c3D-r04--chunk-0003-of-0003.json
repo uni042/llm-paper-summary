@@ -1,0 +1,303 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261211-2100-c3D-r04::chunk-0003-of-0003",
+  "reference_main_sha": "f61063135cddcc8cefe23370a1ba52a958097409",
+  "record_count": 17,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2504.05571",
+      "identity_tokens": [
+        "arXiv:2504.05571"
+      ],
+      "title": "Knowledge-Instruct: Effective Continual Pre-training from Limited Data using Instructions",
+      "reason": "指示を使った限られたデータからの継続事前学習Knowledge-Instructであり、学習の話であって推論システムではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2504.05571",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "worklist_rank": 482
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.24455",
+      "identity_tokens": [
+        "arXiv:2505.24455"
+      ],
+      "title": "Domain Pre-training Impact on Representations",
+      "reason": "事前学習コーパスがTransformer表現に与える影響の実証研究であり、学習の分析であって推論システムではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2505.24455",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/09-kernel-runtime-compilation/2024-d5ec11366816-pytorch-2-faster-machine-learning-through-dynamic-python-bytecode-transf.md"
+      ],
+      "worklist_rank": 483
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2506.21555",
+      "identity_tokens": [
+        "arXiv:2506.21555"
+      ],
+      "title": "Efficient Multilingual ASR Finetuning via LoRA Language Experts",
+      "reason": "LoRA言語専門家による多言語音声認識の効率的微調整であり、音声応用の学習であって推論システムではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2506.21555",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+      ],
+      "worklist_rank": 484
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.06534",
+      "identity_tokens": [
+        "arXiv:2510.06534"
+      ],
+      "title": "Beneficial Reasoning Behaviors in Agentic Search and Effective Post-training to Obtain Them",
+      "reason": "エージェント探索で有益な推論振る舞いとその事後学習による獲得であり、学習の話であって推論システムではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2510.06534",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "worklist_rank": 485
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1007/s11263-025-02688-w",
+      "identity_tokens": [
+        "DOI:10.1007/s11263-025-02688-w"
+      ],
+      "title": "Designing Extremely Memory-Efficient CNNs for On-device Vision and Audio Tasks",
+      "reason": "オンデバイスのビジョン・音声タスク向けに極めてメモリ効率的なCNNを設計する研究であり、エッジ推論に隣接するが対象は低性能組込み向けCNNでLLM推論とは離れているため境界とする。",
+      "source_url": "https://doi.org/10.1007/s11263-025-02688-w",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/16-weight-quantization-compression/2023-2306.00978-awq.md"
+      ],
+      "worklist_rank": 487
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1016/j.isci.2026.114897",
+      "identity_tokens": [
+        "DOI:10.1016/j.isci.2026.114897"
+      ],
+      "title": "PM-MCD: A network combining pyramid feature extraction and multi-scale attention fusion for multiclass change detection",
+      "reason": "リモートセンシング画像の多クラス変化検出ネットワークPM-MCDであり、画像応用であってLLM推論システムとは無関係であるため対象外とする。",
+      "source_url": "https://doi.org/10.1016/j.isci.2026.114897",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2312.00752-mamba-selective-state-space-linear-time-inference.md"
+      ],
+      "worklist_rank": 488
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1088/1361-6501/ae612c",
+      "identity_tokens": [
+        "DOI:10.1088/1361-6501/ae612c"
+      ],
+      "title": "SIFT-LightTransformer: a computationally efficient framework for battery remaining useful life prediction via frequency-domain self-attention",
+      "reason": "電池の残存寿命予測のための軽量Transformer枠組みであり、電池管理応用であってLLM推論システムの主題ではないため対象外とする。",
+      "source_url": "https://doi.org/10.1088/1361-6501/ae612c",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2001.04451-reformer-the-efficient-transformer.md"
+      ],
+      "worklist_rank": 490
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/AIEA70743.2026.11632325",
+      "identity_tokens": [
+        "DOI:10.1109/AIEA70743.2026.11632325"
+      ],
+      "title": "An Intelligent Code Generation Approach with Graph-Based Retrieval Augmentation and Multi-Level Fine-Tuning for Industrial Device Communication and Control",
+      "reason": "産業機器通信向けにグラフRAGと多段微調整でコード生成する応用であり、産業応用であって推論システムの機構ではないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/AIEA70743.2026.11632325",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2203.07814-competition-level-code-generation-with-alphacode.md"
+      ],
+      "worklist_rank": 491
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/CACML68972.2026.11507112",
+      "identity_tokens": [
+        "DOI:10.1109/CACML68972.2026.11507112"
+      ],
+      "title": "A Tibetan Speech Enhancement Method Based on the Mamba-GPFCA Parallel Dual-Branch Network",
+      "reason": "チベット語音声強調のためのMamba並列二重分岐ネットワークであり、音声応用であってLLM推論システムではないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/CACML68972.2026.11507112",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2312.00752-mamba-selective-state-space-linear-time-inference.md"
+      ],
+      "worklist_rank": 492
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/CCSB71176.2026.11716399",
+      "identity_tokens": [
+        "DOI:10.1109/CCSB71176.2026.11716399"
+      ],
+      "title": "Prediction of inference time for large models based on AMF-PKAN",
+      "reason": "企業展開サンプルから大規模モデルの推論時間を予測するAMF-PKANという回帰手法であり、推論基盤の計測・スケジューリングには隣接するが貢献は予測モデルの精度であり実行システムの機構ではないため境界とする。",
+      "source_url": "https://doi.org/10.1109/CCSB71176.2026.11716399",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-1685e89adb79-tabi-an-efficient-multi-level-inference-system-for-large-language-models.md"
+      ],
+      "worklist_rank": 493
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/CLUSTER68337.2026.00062",
+      "identity_tokens": [
+        "DOI:10.1109/CLUSTER68337.2026.00062"
+      ],
+      "title": "Enabling In-Browser RAG Through Progressive Ingestion and CPU-GPU Co-Processing",
+      "reason": "ブラウザ内RAGを段階的取り込みとCPU-GPU協調処理で実現するシステムだが、取得できた要旨は背景説明の範囲で、取り込み・協調処理の機構詳細と効果が確認できないため境界とする。",
+      "source_url": "https://doi.org/10.1109/CLUSTER68337.2026.00062",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2412.15803-webllm-a-high-performance-in-browser-llm-inference-engine.md"
+      ],
+      "worklist_rank": 494
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/CSCWD68734.2026.11582436",
+      "identity_tokens": [
+        "DOI:10.1109/CSCWD68734.2026.11582436"
+      ],
+      "title": "Wavelet-Enhanced Expert Attention Network for Sequential Recommendation",
+      "reason": "逐次推薦向けのウェーブレット強化専門家注意ネットワークであり、推薦応用であってLLM推論システムとは無関係であるため対象外とする。",
+      "source_url": "https://doi.org/10.1109/CSCWD68734.2026.11582436",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+      ],
+      "worklist_rank": 495
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/DDCLS71227.2026.11610284",
+      "identity_tokens": [
+        "DOI:10.1109/DDCLS71227.2026.11610284"
+      ],
+      "title": "A Unified Lightweight Attention Module for Road Classification and Crack Segmentation",
+      "reason": "道路分類とひび割れセグメンテーションのための軽量注意モジュールであり、交通インフラ応用であってLLM推論システムではないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/DDCLS71227.2026.11610284",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2202.10447-transformer-quality-in-linear-time.md"
+      ],
+      "worklist_rank": 496
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/GTSS68743.2026.11679625",
+      "identity_tokens": [
+        "DOI:10.1109/GTSS68743.2026.11679625"
+      ],
+      "title": "Cognitively-Inspired Dual Memory for Long-Term Contextual Reasoning in Language Agents",
+      "reason": "言語エージェントの長期文脈推論のための認知着想二重メモリであり、エージェントメモリの設計であって推論システムの効率機構ではないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/GTSS68743.2026.11679625",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "worklist_rank": 497
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICASSP39728.2021.9414859",
+      "identity_tokens": [
+        "DOI:10.1109/ICASSP39728.2021.9414859"
+      ],
+      "title": "Memory Layers with Multi-Head Attention Mechanisms for Text-Dependent Speaker Verification",
+      "reason": "テキスト依存話者照合のための多頭注意付きメモリ層であり、音声応用であってLLM推論システムとは無関係であるため対象外とする。",
+      "source_url": "https://doi.org/10.1109/ICASSP39728.2021.9414859",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1907.05242-large-memory-layers-with-product-keys.md"
+      ],
+      "worklist_rank": 498
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICCCS69761.2026.11613379",
+      "identity_tokens": [
+        "DOI:10.1109/ICCCS69761.2026.11613379"
+      ],
+      "title": "MAFPN-DNM: A Multi-Scale Attention Feature Pyramid Network with Dynamic Neural Model for Fine-Grained White Blood Cell Classification",
+      "reason": "白血球分類のための多スケール注意特徴ピラミッドネットワークであり、医用画像応用であってLLM推論システムではないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/ICCCS69761.2026.11613379",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+      ],
+      "worklist_rank": 499
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICEAAI68945.2026.11442566",
+      "identity_tokens": [
+        "DOI:10.1109/ICEAAI68945.2026.11442566"
+      ],
+      "title": "BMG-Net: Gated Speech Enhancement Network Integrating Bi-Directional Mamba and Masked Separable Attention",
+      "reason": "双方向Mambaとマスク分離注意を統合した音声強調ネットワークBMG-Netであり、音声応用であってLLM推論システムではないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/ICEAAI68945.2026.11442566",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2312.00752-mamba-selective-state-space-linear-time-inference.md"
+      ],
+      "worklist_rank": 500
+    }
+  ],
+  "parent_run_key": "muse-20261211-2100-c3D-r04",
+  "chunk_index": 3,
+  "chunk_count": 3,
+  "source_record_count": 57
+}

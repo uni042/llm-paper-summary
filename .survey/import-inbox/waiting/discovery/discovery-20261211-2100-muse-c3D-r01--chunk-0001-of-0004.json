@@ -1,0 +1,354 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261211-2100-c3D-r01::chunk-0001-of-0004",
+  "reference_main_sha": "f61063135cddcc8cefe23370a1ba52a958097409",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ACCESS.2025.3629334",
+      "identity_tokens": [
+        "DOI:10.1109/ACCESS.2025.3629334"
+      ],
+      "title": "A Conceptual Map for Exploring the Landscape of Large Language Models",
+      "reason": "LLM選定を助ける概念マップとメタデータ透明性の提言であり、推論システムの機構提案はないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/ACCESS.2025.3629334",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.14393-llmcarbon-modeling-the-end-to-end-carbon-footprint-of-large-language-mod.md"
+      ],
+      "worklist_rank": 133
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/BigData66926.2025.11402288",
+      "identity_tokens": [
+        "DOI:10.1109/BigData66926.2025.11402288"
+      ],
+      "title": "Probing LLM Hallucination from Within: Perturbation-Driven Method via Internal Knowledge",
+      "reason": "プロンプト内の実体摂動への反応差で幻覚テキストを3分類するSHINEという検出手法であり、推論実行の効率化機構ではないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/BigData66926.2025.11402288",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "worklist_rank": 134
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/CyberSciTech68397.2025.00129",
+      "identity_tokens": [
+        "DOI:10.1109/CyberSciTech68397.2025.00129"
+      ],
+      "title": "Federated Learning with Large Language Models",
+      "reason": "LLMへの連合学習適用の枠組み・課題・展望を整理した論考であり、対象は分散学習であって推論システムではないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/CyberSciTech68397.2025.00129",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2302.11665-alpaserve.md"
+      ],
+      "worklist_rank": 135
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICTAI66417.2025.00086",
+      "identity_tokens": [
+        "DOI:10.1109/ICTAI66417.2025.00086"
+      ],
+      "title": "Sparse Transformer for Anomaly Detection with Association Discrepancy",
+      "reason": "多変量時系列の異常検知に疎な注意（Dozer self-attention）を組み込んだ検知モデルの精度研究であり、LLM推論への適用はないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/ICTAI66417.2025.00086",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1904.10509-generating-long-sequences-with-sparse-transformers.md"
+      ],
+      "worklist_rank": 137
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/IPAS63548.2025.10924503",
+      "identity_tokens": [
+        "DOI:10.1109/IPAS63548.2025.10924503"
+      ],
+      "title": "A Review On Fusion Of Spiking Neural Networks And Transformersc",
+      "reason": "スパイキングニューラルネットとTransformerの融合を概観するレビューであり、推論システムの具体的な機構提案はないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/IPAS63548.2025.10924503",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2202.08791-cosformer-rethinking-softmax-in-attention.md"
+      ],
+      "worklist_rank": 138
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/TNNLS.2025.3646848",
+      "identity_tokens": [
+        "DOI:10.1109/TNNLS.2025.3646848"
+      ],
+      "title": "Multiphase and Multitask Prompt Tuning for LLM-Based Context-Aware Machine Translation",
+      "reason": "文脈を意識した機械翻訳への多相・マルチタスクのプロンプトチューニングであり、翻訳タスクの適応手法であって推論システムではないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/TNNLS.2025.3646848",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/training/01-training-offload-memory-systems/2019-1910.02054-zero.md"
+      ],
+      "worklist_rank": 139
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3728725.3728733",
+      "identity_tokens": [
+        "DOI:10.1145/3728725.3728733"
+      ],
+      "title": "Privacy distillation: Collaborative privacy protection for Transformer",
+      "reason": "Transformerの蒸留によるモデル圧縮と配備効率を扱うが、主眼は差分プライバシーと秘密計算による蒸留過程の情報漏えい防止であり、推論システムへの貢献は副次的であるため境界とする。",
+      "source_url": "https://doi.org/10.1145/3728725.3728733",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2307.12533-puma-secure-inference-of-llama-7b-in-five-minutes.md"
+      ],
+      "worklist_rank": 141
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1371/journal.pone.0334443",
+      "identity_tokens": [
+        "DOI:10.1371/journal.pone.0334443"
+      ],
+      "title": "Orthogonal position representations for transformer in neural machine translation",
+      "reason": "ニューラル機械翻訳向けに直交位置表現を提案するアーキテクチャ研究であり、推論実行の効率化ではなく翻訳モデルの表現改変であるため対象外とする。",
+      "source_url": "https://doi.org/10.1371/journal.pone.0334443",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2001.04451-reformer-the-efficient-transformer.md"
+      ],
+      "worklist_rank": 142
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.24963/ijcai.2025/348",
+      "identity_tokens": [
+        "DOI:10.24963/ijcai.2025/348"
+      ],
+      "title": "Sharpness-aware Zeroth-order Optimization for Graph Transformers",
+      "reason": "グラフTransformer向けのシャープネス認識ゼロ次最適化であり、学習時の最適化手法であって推論システムではないため対象外とする。",
+      "source_url": "https://doi.org/10.24963/ijcai.2025/348",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md"
+      ],
+      "worklist_rank": 143
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1002/cpe.7499",
+      "identity_tokens": [
+        "DOI:10.1002/cpe.7499"
+      ],
+      "title": "NEEBS: Nonexpert large‐scale environment building system for deep neural network",
+      "reason": "非専門家向けにDNN学習環境を大規模に構築するNEEBSという環境構築システムであり、対象は学習基盤の構築支援であって推論ではないため対象外とする。",
+      "source_url": "https://doi.org/10.1002/cpe.7499",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md"
+      ],
+      "worklist_rank": 151
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ACCESS.2026.3729141",
+      "identity_tokens": [
+        "DOI:10.1109/ACCESS.2026.3729141"
+      ],
+      "title": "RIPPLE: Differential Testing of Exact-Value Restoration Boundaries in Privacy-Preserving LLM Pipelines",
+      "reason": "プライバシー保護LLMパイプラインの値復元境界を差分テストするRIPPLEであり、推論パイプラインに隣接するが貢献はテスト手法であって推論機構そのものではないため境界とする。",
+      "source_url": "https://doi.org/10.1109/ACCESS.2026.3729141",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2406.01394-privacyrestore-privacy-preserving-inference-in-large-language-models-via.md"
+      ],
+      "worklist_rank": 155
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/AsianHOST68425.2025.11370374",
+      "identity_tokens": [
+        "DOI:10.1109/AsianHOST68425.2025.11370374"
+      ],
+      "title": "Rethinking LLM Safety on Edge Devices: Unearthing Hidden Vulnerabilities through Power Stress",
+      "reason": "電力ストレス（電圧変動）下でのエッジ上LLMの安全性・信頼性を掘り起こす評価研究であり、推論システムの技術提案ではないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/AsianHOST68425.2025.11370374",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/survey/08-low-bit-llm/2025-2409.16694-low-bit-llm-survey.md"
+      ],
+      "worklist_rank": 157
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/CBD69312.2025.00021",
+      "identity_tokens": [
+        "DOI:10.1109/CBD69312.2025.00021"
+      ],
+      "title": "HiLPC: Hierarchical Log Parsing and Correction with LLMs",
+      "reason": "階層的ログ解析・訂正へのLLM適用（HiLPC）という運用ログ処理の応用であり、推論システムへの貢献はないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/CBD69312.2025.00021",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-1685e89adb79-tabi-an-efficient-multi-level-inference-system-for-large-language-models.md"
+      ],
+      "worklist_rank": 159
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/DSC67331.2025.00089",
+      "identity_tokens": [
+        "DOI:10.1109/DSC67331.2025.00089"
+      ],
+      "title": "Enhancing Test Case Generation for Fuzzing Deep Learning Libraries Using Few-Shot Learning",
+      "reason": "少数ショット学習で深層学習ライブラリのファジング用テストケース生成を高める応用研究であり、推論システムの主題ではないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/DSC67331.2025.00089",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2021-2110.15032-oneflow-redesign-the-distributed-deep-learning-framework-from-scratch.md"
+      ],
+      "worklist_rank": 160
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ECNCT66493.2025.11172453",
+      "identity_tokens": [
+        "DOI:10.1109/ECNCT66493.2025.11172453"
+      ],
+      "title": "Research on Reconfigurable-Granularity MAC Computing Unit for Transformer Models",
+      "reason": "疎性に応じて精度と並列度を再構成するTransformer向けMAC演算ユニットの提案だが、要旨自体が概念設計中心と述べ、対象も汎用TransformerでLLM推論での実証が弱いため境界とする。",
+      "source_url": "https://doi.org/10.1109/ECNCT66493.2025.11172453",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1904.10509-generating-long-sequences-with-sparse-transformers.md"
+      ],
+      "worklist_rank": 161
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICC42927.2021.9500450",
+      "identity_tokens": [
+        "DOI:10.1109/ICC42927.2021.9500450"
+      ],
+      "title": "Enhancing Transformer with Horizontal and Vertical Guiding Mechanisms for Neural Language Modeling",
+      "reason": "多頭注意の欠陥を水平・垂直ガイディング機構で補う言語モデルリングのアーキテクチャ改変であり、推論効率ではなくモデル精度側の提案であるため対象外とする。",
+      "source_url": "https://doi.org/10.1109/ICC42927.2021.9500450",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2001.04451-reformer-the-efficient-transformer.md"
+      ],
+      "worklist_rank": 163
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ICCV51070.2023.02143",
+      "identity_tokens": [
+        "DOI:10.1109/ICCV51070.2023.02143"
+      ],
+      "title": "Tiny Updater: Towards Efficient Neural Network-Driven Software Updating",
+      "reason": "エッジ機器上のニューラルネット駆動ソフトウェアの更新を効率化するTiny Updaterであり、配備ライフサイクルには隣接するが推論実行そのものの機構ではないため境界とする。",
+      "source_url": "https://doi.org/10.1109/ICCV51070.2023.02143",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1904.10509-generating-long-sequences-with-sparse-transformers.md"
+      ],
+      "worklist_rank": 165
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICEIC61013.2024.10457210",
+      "identity_tokens": [
+        "DOI:10.1109/ICEIC61013.2024.10457210"
+      ],
+      "title": "Analyzing the Scaling Characteristics of Transformer Feed-Forward Networks for the Trillion-Parameter Era and Beyond",
+      "reason": "兆パラメータ時代に向けたTransformerフィードフォワード層のスケーリング特性の分析であり、推論システムの機構提案はないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/ICEIC61013.2024.10457210",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2001.04451-reformer-the-efficient-transformer.md"
+      ],
+      "worklist_rank": 166
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICICNIS66685.2025.11315709",
+      "identity_tokens": [
+        "DOI:10.1109/ICICNIS66685.2025.11315709"
+      ],
+      "title": "barfLM: A Small Language Model",
+      "reason": "186Mパラメータの中規模言語モデルbarfLMを再現可能に構築した報告であり、モデル学習の話であって推論システムへの貢献はないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/ICICNIS66685.2025.11315709",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2502.07864-transmla-migrating-gqa-models-to-mla-with-full-deepseek-compatibility-an.md"
+      ],
+      "worklist_rank": 167
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICIDML69845.2025.00010",
+      "identity_tokens": [
+        "DOI:10.1109/ICIDML69845.2025.00010"
+      ],
+      "title": "Large Language Models: Technical Pathways and Application Challenges",
+      "reason": "LLMの技術経路と応用課題を体系的にレビューした総説であり、推論システムへの具体的な技術貢献は確認できないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/ICIDML69845.2025.00010",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/12-moe-parallelism-communication/2021-2101.03961-switch-transformers-scaling-to-trillion-parameter-models-with-simple-and.md"
+      ],
+      "worklist_rank": 168
+    }
+  ],
+  "parent_run_key": "muse-20261211-2100-c3D-r01",
+  "chunk_index": 1,
+  "chunk_count": 4,
+  "source_record_count": 80
+}

@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261211-2100-c3D-r01::chunk-0002-of-0004",
+  "reference_main_sha": "f61063135cddcc8cefe23370a1ba52a958097409",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICIST66592.2025.11306878",
+      "identity_tokens": [
+        "DOI:10.1109/ICIST66592.2025.11306878"
+      ],
+      "title": "MambaAR-GNN: A Mamba-Enhanced Graph Neural Network with Adaptive Receptive Fields",
+      "reason": "過平滑化に対処するMamba強化グラフニューラルネット（MambaAR-GNN）であり、グラフ学習モデルの改変であってLLM推論とは無関係であるため対象外とする。",
+      "source_url": "https://doi.org/10.1109/ICIST66592.2025.11306878",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2312.00752-mamba-selective-state-space-linear-time-inference.md"
+      ],
+      "worklist_rank": 169
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ICME59968.2025.11210209",
+      "identity_tokens": [
+        "DOI:10.1109/ICME59968.2025.11210209"
+      ],
+      "title": "Efficient Binarized Neural Network Intellectual Property Protection",
+      "reason": "二値化ニューラルネットの知的財産保護手法であり、二値化によるメモリ削減自体は圧縮に隣接するが主貢献は保護機構で、LLM推論への適用も示されていないため境界とする。",
+      "source_url": "https://doi.org/10.1109/ICME59968.2025.11210209",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2016-1606.09274-compression-of-neural-machine-translation-models-via-pruning.md"
+      ],
+      "worklist_rank": 170
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICPADS67057.2025.11323200",
+      "identity_tokens": [
+        "DOI:10.1109/ICPADS67057.2025.11323200"
+      ],
+      "title": "GRACE: Graph-Adapted Case-Augmented Execution for Tool Use in Large Language Models",
+      "reason": "グラフ適応した事例拡張実行でLLMのツール利用を改善するGRACEであり、エージェントの能力拡張フレームワークであって推論システムではないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/ICPADS67057.2025.11323200",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md",
+        "papers/inference/99-other-inference-systems/2024-2312.04455-fortify-the-shortest-stave-in-attention-enhancing-context-awareness-of-l.md"
+      ],
+      "worklist_rank": 171
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ICTAI66417.2025.00156",
+      "identity_tokens": [
+        "DOI:10.1109/ICTAI66417.2025.00156"
+      ],
+      "title": "Exploiting Low-Rank Structures in Neural Networks with Iterative CUR Approximations",
+      "reason": "反復CUR近似で低ランク構造を活用するニューラルネット圧縮手法だが、対象は汎用ネットワークでLLM推論への適用・効果は確認できないため境界とする。",
+      "source_url": "https://doi.org/10.1109/ICTAI66417.2025.00156",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2022-2202.07105-a-survey-on-model-compression-and-acceleration-for-pretrained-language-m.md"
+      ],
+      "worklist_rank": 172
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/IESES66335.2025.11359915",
+      "identity_tokens": [
+        "DOI:10.1109/IESES66335.2025.11359915"
+      ],
+      "title": "A Survey of Lifecycle Carbon Emissions of LLMs",
+      "reason": "LLMのライフサイクル全体の炭素排出を扱うサーベイであり、推論実行の計測・最適化機構の提案ではないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/IESES66335.2025.11359915",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2502.05043-ecoserve-carbon-aware-ai-inference.md"
+      ],
+      "worklist_rank": 173
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/IJCNN64981.2025.11228096",
+      "identity_tokens": [
+        "DOI:10.1109/IJCNN64981.2025.11228096"
+      ],
+      "title": "M-SAT: Multi-State-Action Tokenisation in Decision Transformers for Multi-Discrete Actions",
+      "reason": "多離散行動空間向けにDecision Transformerの状態・行動トークン化を拡張するM-SATであり、強化学習エージェントの研究であって推論システムではないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/IJCNN64981.2025.11228096",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2105.03824-fnet-mixing-tokens-with-fourier-transforms.md"
+      ],
+      "worklist_rank": 174
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/IJCNN64981.2025.11228856",
+      "identity_tokens": [
+        "DOI:10.1109/IJCNN64981.2025.11228856"
+      ],
+      "title": "Localizing and Exploiting Concept Areas in LLMs for Downstream Classification Tasks",
+      "reason": "下流分類タスクのためにLLM内部の概念領域を特定・利用する解釈可能性の研究であり、推論システムの技術提案ではないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/IJCNN64981.2025.11228856",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/12-moe-parallelism-communication/2021-2101.03961-switch-transformers-scaling-to-trillion-parameter-models-with-simple-and.md"
+      ],
+      "worklist_rank": 175
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/IJCNN64981.2025.11229129",
+      "identity_tokens": [
+        "DOI:10.1109/IJCNN64981.2025.11229129"
+      ],
+      "title": "Explaining Vision Transformers Through Similarity-based Graphs",
+      "reason": "類似度グラフでVision Transformerの出力を説明する説明可能性手法であり、推論システムへの貢献はないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/IJCNN64981.2025.11229129",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1905.09418-analyzing-multi-head-self-attention-specialized-heads-do-the-heavy-lifti.md"
+      ],
+      "worklist_rank": 176
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ITSC60802.2025.11423301",
+      "identity_tokens": [
+        "DOI:10.1109/ITSC60802.2025.11423301"
+      ],
+      "title": "SCOPE-MoE: Supply Chain Forecasting with a Pretrained MoE-Based Large Time Series Model in E-Commerce",
+      "reason": "eコマースのサプライチェーン需要・物流予測にMoEベース時系列モデルを使うSCOPE-MoEという予測応用であり、MoE推論の機構ではないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/ITSC60802.2025.11423301",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2407.06204-a-survey-on-mixture-of-experts-in-large-language-models.md"
+      ],
+      "worklist_rank": 177
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/JSAS.2026.3663337",
+      "identity_tokens": [
+        "DOI:10.1109/JSAS.2026.3663337"
+      ],
+      "title": "Edge-Assisted Federated Learning for Large Language Models in IoT Sensor Systems",
+      "reason": "IoTセンサーシステム向けのエッジ支援連合学習であり、対象はプライバシー保護付きの分散学習・微調整であって推論ではないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/JSAS.2026.3663337",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2305.14152-memory-efficient-fine-tuning-of-compressed-large-language-models-via-sub.md"
+      ],
+      "worklist_rank": 178
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/MIPRO65660.2025.11131729",
+      "identity_tokens": [
+        "DOI:10.1109/MIPRO65660.2025.11131729"
+      ],
+      "title": "Exploring Large Language Models for Data Augmentation: A Case Study for Text Style Transfer",
+      "reason": "テキストスタイル変換のためのデータ拡張にLLMを使う事例研究であり、学習データ側の応用であって推論システムではないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/MIPRO65660.2025.11131729",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2004.03844-on-the-effect-of-dropping-layers-of-pre-trained-transformer-models.md"
+      ],
+      "worklist_rank": 179
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/SMC54092.2024.10831031",
+      "identity_tokens": [
+        "DOI:10.1109/SMC54092.2024.10831031"
+      ],
+      "title": "MUPO: Unlocking the Potential of Unpaired Data for Single Stage Preference Alignment in Language Models",
+      "reason": "未ペアデータを使う単段階の嗜好アライメントMUPOという事後学習手法であり、推論システムへの貢献はないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/SMC54092.2024.10831031",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2307.08691-flashattention-2.md"
+      ],
+      "worklist_rank": 181
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/SMC58881.2025.11343692",
+      "identity_tokens": [
+        "DOI:10.1109/SMC58881.2025.11343692"
+      ],
+      "title": "Edge-Cloud Collaborative Framework with Vision Transformer for Efficient Multi-Task Applications",
+      "reason": "Vision Transformerのマルチタスク応用向けエッジ・クラウド協調フレームワークであり、実行配置の工夫はあるが対象はビジョン汎用でLLM推論への適用は示されていないため境界とする。",
+      "source_url": "https://doi.org/10.1109/SMC58881.2025.11343692",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2001.04451-reformer-the-efficient-transformer.md"
+      ],
+      "worklist_rank": 182
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/TASE.2026.3728795",
+      "identity_tokens": [
+        "DOI:10.1109/TASE.2026.3728795"
+      ],
+      "title": "CHORD: Closed-Loop Hierarchical Motion Planning for Multi-Robot Systems via Diffusion Transformers and Density-Informed DMPC",
+      "reason": "拡散Transformerと密度情報を用いたDMPCによるマルチロボットの階層的動作計画CHORDであり、ロボティクス応用であって推論システムではないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/TASE.2026.3728795",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+      ],
+      "worklist_rank": 183
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/TNSM.2026.3717489",
+      "identity_tokens": [
+        "DOI:10.1109/TNSM.2026.3717489"
+      ],
+      "title": "A Collaborative Edge Intelligence Framework for SFC Provisioning via Language Models",
+      "reason": "SDN/NFVのサービスファンクションチェーン provision に言語モデルを使うエッジインテリジェンス応用であり、ネットワーク管理が主目的で推論システムの機構ではないため対象外とする。",
+      "source_url": "https://doi.org/10.1109/TNSM.2026.3717489",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/08-edge-on-device-llm-systems/2024-2407.18921-mobile-edge-intelligence-for-large-language-models-a-contemporary-survey.md"
+      ],
+      "worklist_rank": 184
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/eScience65000.2025.00060",
+      "identity_tokens": [
+        "DOI:10.1109/eScience65000.2025.00060"
+      ],
+      "title": "Finding the Sweet Spot: Speed vs. Fidelity in Encrypted LLMs via Proxy Simulation",
+      "reason": "CKKS暗号化LLMの多項式次数に対する精度・遅延トレードオフをノイズ注入プロキシ模擬で測る手法であり、暗号化推論に隣接するが貢献は設計探索の近似評価に留まるため境界とする。",
+      "source_url": "https://doi.org/10.1109/eScience65000.2025.00060",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/01-offload-hierarchical-memory/2022-2209.01188-petals-collaborative-inference-and-fine-tuning-of-large-models.md"
+      ],
+      "worklist_rank": 186
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3573942.3574104",
+      "identity_tokens": [
+        "DOI:10.1145/3573942.3574104"
+      ],
+      "title": "Multi-instance learning anomaly event detection based on Transformer",
+      "reason": "監視ビデオの弱教師あり異常イベント検出へのTransformer適用であり、映像応用であってLLM推論システムへの貢献はないため対象外とする。",
+      "source_url": "https://doi.org/10.1145/3573942.3574104",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1905.10650-are-sixteen-heads-really-better-than-one.md"
+      ],
+      "worklist_rank": 187
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3688863.3689573",
+      "identity_tokens": [
+        "DOI:10.1145/3688863.3689573"
+      ],
+      "title": "Design and Implementation of IP Operator Library as Backend of Neural Network on ZYNQ FPGA",
+      "reason": "ZYNQ FPGA上にニューラルネット演算子ライブラリを生成するバックエンド実装であり、推論加速に隣接するが対象は組込み汎用NNでLLM/Transformer推論への特化は確認できないため境界とする。",
+      "source_url": "https://doi.org/10.1145/3688863.3689573",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2007.08563-ftrans-energy-efficient-acceleration-of-transformers-using-fpga.md"
+      ],
+      "worklist_rank": 188
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3759425.3763398",
+      "identity_tokens": [
+        "DOI:10.1145/3759425.3763398"
+      ],
+      "title": "W2GPU: Toward WebAssembly-to-WebGPU Program Translation via Small Language Models",
+      "reason": "WebAssemblyからWebGPU（WGSL）への変換を小規模言語モデルの微調整課題として解くW2GPUであり、プログラム変換の応用であって推論システムではないため対象外とする。",
+      "source_url": "https://doi.org/10.1145/3759425.3763398",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2110.02861-8-bit-optimizers-via-block-wise-quantization.md"
+      ],
+      "worklist_rank": 190
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3775030.3775040",
+      "identity_tokens": [
+        "DOI:10.1145/3775030.3775040"
+      ],
+      "title": "Assessing the Effects of Corrupted Parameters in a Large Language Model: A Case Study of LLAMA 3.2 1B",
+      "reason": "Llama-3.2-1Bの重みを層・行列種別ごとに破損させ性能劣化を測るケーススタディであり、推論システムの技術提案ではないため対象外とする。",
+      "source_url": "https://doi.org/10.1145/3775030.3775040",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/02-adaptive-expert-computation-compression/2022-2202.09368-expert-choice-routing.md"
+      ],
+      "worklist_rank": 191
+    }
+  ],
+  "parent_run_key": "muse-20261211-2100-c3D-r01",
+  "chunk_index": 2,
+  "chunk_count": 4,
+  "source_record_count": 80
+}

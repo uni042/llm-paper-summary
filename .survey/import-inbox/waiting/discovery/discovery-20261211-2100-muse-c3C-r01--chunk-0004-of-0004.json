@@ -1,0 +1,354 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261211-2100-c3C-r01::chunk-0004-of-0004",
+  "reference_main_sha": "f61063135cddcc8cefe23370a1ba52a958097409",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/DAC18072.2020.9218687",
+      "identity_tokens": [
+        "DOI:10.1109/DAC18072.2020.9218687"
+      ],
+      "title": "Stannis: Low-Power Acceleration of DNN Training Using Computational Storage Devices",
+      "reason": "Stannisは計算型ストレージデバイス群で分散DNN学習をインストレージ実行するフレームワークであり、対象は学習側のデータ移動削減で推論システムへの貢献は確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1109/DAC18072.2020.9218687",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "worklist_rank": 343
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:1911.09659",
+      "identity_tokens": [
+        "arXiv:1911.09659"
+      ],
+      "title": "AdaFilter: Adaptive Filter Fine-tuning for Deep Transfer Learning",
+      "reason": "AdaFilterは適応的フィルタ微調整による深層転移学習の手法であり、対象は学習・適応側で推論システムへの貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/1911.09659",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+      ],
+      "worklist_rank": 344
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:1909.09595",
+      "identity_tokens": [
+        "arXiv:1909.09595"
+      ],
+      "title": "SANVis: Visual Analytics for Understanding Self-Attention Networks",
+      "reason": "SANVisは自己注意ネットワーク理解のための視覚分析システムであり、対象は可視化・解釈でLLM推論システムへの技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/1909.09595",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1905.09418-analyzing-multi-head-self-attention-specialized-heads-do-the-heavy-lifti.md"
+      ],
+      "worklist_rank": 345
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2405.13952",
+      "identity_tokens": [
+        "arXiv:2405.13952"
+      ],
+      "title": "Spectral Adapter: Fine-Tuning in Spectral Space",
+      "reason": "Spectral Adapterは事前学習重みの特異値空間で微調整するPEFT手法であり、対象は学習側の適応で推論システムへの貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2405.13952",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2023-2309.17453-streamingllm.md"
+      ],
+      "worklist_rank": 346
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2212.10503",
+      "identity_tokens": [
+        "arXiv:2212.10503"
+      ],
+      "title": "Mini-Model Adaptation: Efficiently Extending Pretrained Models to New Languages via Aligned Shallow Training",
+      "reason": "Mini-Model Adaptationは浅いミニモデル上で新言語埋め込みを効率的に学習させる手法であり、対象は学習計算の削減で推論システムへの貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2212.10503",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2104.04473-efficient-large-scale-language-model-training-on-gpu-clusters-using-mega.md"
+      ],
+      "worklist_rank": 347
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/JSSC.2022.3179303",
+      "identity_tokens": [
+        "DOI:10.1109/JSSC.2022.3179303"
+      ],
+      "title": "A 16-nm SoC for Noise-Robust Speech and NLP Edge AI Inference With Bayesian Sound Source Separation and Attention-Based DNNs",
+      "reason": "音声・NLP向けエッジAI推論SoCは注意ベースDNNとベイズ音源分離を16nmチップへ集積した推論ハードウェアだが、対象は音声アシスタント応用でLLM推論への直接貢献は限定的なためborderlineとした。",
+      "source_url": "https://doi.org/10.1109/JSSC.2022.3179303",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2011.14203-edgebert-sentence-level-energy-optimizations-for-latency-aware-multi-tas.md"
+      ],
+      "worklist_rank": 348
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3470496.3527419",
+      "identity_tokens": [
+        "DOI:10.1145/3470496.3527419"
+      ],
+      "title": "Cascading structured pruning: enabling high data reuse for sparse DNN accelerators",
+      "reason": "Cascading Structured PruningはスパースDNNアクセラレータのデータ再利用を高める構造化枝刈りであり、推論アクセラレータ向け圧縮ではあるが対象はDNN一般でLLM推論への直接適用は確認できないためborderlineとした。",
+      "source_url": "https://doi.org/10.1145/3470496.3527419",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/13-sparse-attention/2021-0aaecf5ce8bb-sanger-a-co-design-framework-for-enabling-sparse-attention-using-reconfi.md"
+      ],
+      "worklist_rank": 349
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2309.15848",
+      "identity_tokens": [
+        "arXiv:2309.15848"
+      ],
+      "title": "SHACIRA: Scalable HAsh-grid Compression for Implicit Neural Representations",
+      "reason": "SHACIRAは陰的ニューラル表現の特徴グリッドを圧縮する手法であり、対象は画像・放射場の表現圧縮でモデル推論システムの圧縮とは別物であるためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2309.15848",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2004.07320-training-with-quantization-noise-for-extreme-model-compression.md"
+      ],
+      "worklist_rank": 350
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2506.08007",
+      "identity_tokens": [
+        "arXiv:2506.08007"
+      ],
+      "title": "Reinforcement Pre-Training",
+      "reason": "Reinforcement Pre-Trainingは次トークン予測を検証可能報酬のRL課題として再定義する事前学習パラダイムであり、対象は学習側で推論システムへの貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2506.08007",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md"
+      ],
+      "worklist_rank": 351
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICMLA51294.2020.00111",
+      "identity_tokens": [
+        "DOI:10.1109/ICMLA51294.2020.00111"
+      ],
+      "title": "On Analyzing COVID-19-related Hate Speech Using BERT Attention",
+      "reason": "BERT注意を用いたCOVID-19関連ヘイトスピーチのキーワード分析であり、対象は有害投稿の分析応用でLLM推論システムへの貢献は確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1109/ICMLA51294.2020.00111",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1905.10650-are-sixteen-heads-really-better-than-one.md"
+      ],
+      "worklist_rank": 352
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2301.09858",
+      "identity_tokens": [
+        "arXiv:2301.09858"
+      ],
+      "title": "PowerQuant: Automorphism Search for Non-Uniform Quantization",
+      "reason": "PowerQuantは自己同型探索によるデータフリー非一様量子化でDNNの遅延・配置課題に応える圧縮手法だが、対象はDNN一般（主に視覚）でLLM推論への直接適用は要旨上確認できないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2301.09858",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2101.01321-i-bert-integer-only-bert-quantization.md"
+      ],
+      "worklist_rank": 354
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.19900",
+      "identity_tokens": [
+        "arXiv:2503.19900"
+      ],
+      "title": "CAFE: Unifying Representation and Generation with Contrastive-Autoregressive Finetuning",
+      "reason": "CAFEは対照・自己回帰微調整でLVLMの表現学習と生成を両立させる学習手法であり、対象は学習側で推論システムへの貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2503.19900",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2311.17043-llama-vid-an-image-is-worth-2-tokens-in-large-language-models.md"
+      ],
+      "worklist_rank": 355
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.19678",
+      "identity_tokens": [
+        "arXiv:2505.19678"
+      ],
+      "title": "Grounding Language with Vision: A Conditional Mutual Information Calibrated Decoding Strategy for Reducing Hallucinations in LVLMs",
+      "reason": "C-PMI較正デコーディングは生成テキストと入力画像の条件付き相互情報量でLVLMの幻覚を抑えるデコーディング戦略だが、目的は生成品質であり推論システムの効率・配信への貢献は薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2505.19678",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2403.06764-an-image-is-worth-1-2-tokens-after-layer-2-plug-and-play-inference-accel.md"
+      ],
+      "worklist_rank": 356
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/WACV56688.2023.00286",
+      "identity_tokens": [
+        "DOI:10.1109/WACV56688.2023.00286"
+      ],
+      "title": "TransVLAD: Multi-Scale Attention-Based Global Descriptors for Visual Geo-Localization",
+      "reason": "TransVLADは注意ベース特徴マップを集約して視覚的地理位置推定のグローバル記述子を作る手法であり、対象は画像検索応用でLLM推論システムへの貢献は確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1109/WACV56688.2023.00286",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1904.10509-generating-long-sequences-with-sparse-transformers.md"
+      ],
+      "worklist_rank": 357
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:1908.03883",
+      "identity_tokens": [
+        "arXiv:1908.03883"
+      ],
+      "title": "Unsupervised Neural Quantization for Compressed-Domain Similarity Search",
+      "reason": "Unsupervised Neural Quantizationは画像検索の視覚記述子を複数コードブックで圧縮する手法であり、対象は記述子圧縮でモデル推論の量子化とは別物であるためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/1908.03883",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+      ],
+      "worklist_rank": 358
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2402.06247",
+      "identity_tokens": [
+        "arXiv:2402.06247"
+      ],
+      "title": "Delving into Parameter-Efficient Fine-Tuning in Code Change Learning: An Empirical Study",
+      "reason": "コード変更学習におけるPEFTの実証研究であり、対象は学習手法の経験的比較で推論システムへの貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2402.06247",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2005.08025-intellicode-compose-code-generation-using-transformer.md"
+      ],
+      "worklist_rank": 359
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2306.12230",
+      "identity_tokens": [
+        "arXiv:2306.12230"
+      ],
+      "title": "Fantastic Weights and How to Find Them: Where to Prune in Dynamic Sparse Training",
+      "reason": "動的スパース学習における枝刈り基準の影響を調べる研究であり、対象は学習中のトポロジ適応で推論システムへの貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2306.12230",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2306.11695-a-simple-and-effective-pruning-approach-for-large-language-models.md"
+      ],
+      "worklist_rank": 360
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1063/5.0160441",
+      "identity_tokens": [
+        "DOI:10.1063/5.0160441"
+      ],
+      "title": "High-bandwidth density silicon photonic resonators for energy-efficient optical interconnects",
+      "reason": "高帯域密度シリコンフォトニック共振器はWDM光相互接続の素子研究であり、対象はデバイス部品で推論システムの機構への貢献は要旨に確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1063/5.0160441",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2104.04473-efficient-large-scale-language-model-training-on-gpu-clusters-using-mega.md"
+      ],
+      "worklist_rank": 361
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2302.03764",
+      "identity_tokens": [
+        "arXiv:2302.03764"
+      ],
+      "title": "Sketchy: Memory-efficient Adaptive Regularization with Frequent Directions",
+      "reason": "SketchyはFrequent Directionsで前処理行列のメモリと計算を減らす適応正則化の学習手法であり、対象は学習側の最適化で推論システムへの貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2302.03764",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+      ],
+      "worklist_rank": 362
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2408.14471",
+      "identity_tokens": [
+        "arXiv:2408.14471"
+      ],
+      "title": "A Practitioner's Guide to Continual Multimodal Pretraining",
+      "reason": "継続マルチモーダル事前学習の実践ガイドであり、対象は事前学習の運用知見で推論システムへの技術的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2408.14471",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/02-adaptive-expert-computation-compression/2022-2202.09368-expert-choice-routing.md"
+      ],
+      "worklist_rank": 363
+    }
+  ],
+  "parent_run_key": "muse-20261211-2100-c3C-r01",
+  "chunk_index": 4,
+  "chunk_count": 4,
+  "source_record_count": 80
+}

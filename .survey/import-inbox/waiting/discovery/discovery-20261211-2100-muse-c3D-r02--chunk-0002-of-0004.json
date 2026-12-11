@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261211-2100-c3D-r02::chunk-0002-of-0004",
+  "reference_main_sha": "f61063135cddcc8cefe23370a1ba52a958097409",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.02431",
+      "identity_tokens": [
+        "arXiv:2604.02431"
+      ],
+      "title": "SelRoute: Query-Type-Aware Routing for Long-Term Conversational Memory Retrieval",
+      "reason": "長期会話メモリ検索をクエリ種別で経路分けするSelRouteであり、メモリ検索の効率には関係するが対象はエージェントの会話メモリ検索でLLM推論実行そのものへの機構貢献は薄いため境界とする。",
+      "source_url": "https://arxiv.org/abs/2604.02431",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "worklist_rank": 288
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.06485",
+      "identity_tokens": [
+        "arXiv:2604.06485"
+      ],
+      "title": "Inference-Time Code Selection via Symbolic Equivalence Partitioning",
+      "reason": "推論時にサンプルした複数プログラムを記号的等価分割で選ぶコード選択手法であり、推論時計算の使い方ではあるが目的は正解率で推論システムの効率・実行機構ではないため境界とする。",
+      "source_url": "https://arxiv.org/abs/2604.06485",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2203.07814-competition-level-code-generation-with-alphacode.md"
+      ],
+      "worklist_rank": 289
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.09952",
+      "identity_tokens": [
+        "arXiv:2604.09952"
+      ],
+      "title": "SLM Finetuning for Natural Language to Domain Specific Code Generation in Production",
+      "reason": "本番の遅延要件下で小規模言語モデルを微調整してドメイン特化コード生成に使う事例であり、応用配備の報告であって推論システムの機構提案ではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2604.09952",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "worklist_rank": 290
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.19795",
+      "identity_tokens": [
+        "arXiv:2604.19795"
+      ],
+      "title": "Prism: An Evolutionary Memory Substrate for Multi-Agent Open-Ended Discovery",
+      "reason": "マルチエージェントの開放的発見向け進化型メモリ基盤Prismであり、エージェントメモリの能力側の枠組みであって推論システムではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2604.19795",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2504.19413-mem0-building-production-ready-ai-agents-with-scalable-long-term-memory.md"
+      ],
+      "worklist_rank": 291
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.03862",
+      "identity_tokens": [
+        "arXiv:2605.03862"
+      ],
+      "title": "Correct Is Not Enough: Training Reasoning Planners with Executor-Grounded Rewards",
+      "reason": "実行器に基づく報酬で推論プランナーを訓練する手法であり、事後学習の話であって推論システムではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2605.03862",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2203.07814-competition-level-code-generation-with-alphacode.md"
+      ],
+      "worklist_rank": 292
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.15573",
+      "identity_tokens": [
+        "arXiv:2605.15573"
+      ],
+      "title": "Response-Conditioned Parallel-to-Sequential Orchestration for Multi-Agent Systems",
+      "reason": "マルチエージェントの並列応答を逐次協調へ変換するオーケストレーションの振る舞い研究であり、推論システムの効率機構ではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2605.15573",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2310.02170-a-dynamic-llm-powered-agent-network-for-task-oriented-agent-collaboratio.md"
+      ],
+      "worklist_rank": 293
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.20271",
+      "identity_tokens": [
+        "arXiv:2605.20271"
+      ],
+      "title": "Multi-Head Attention as Ensemble Nadaraya-Watson Estimation: Variance Reduction, Decorrelation, and Optimal Head Diversity",
+      "reason": "多頭注意をNadaraya-Watson推定量のアンサンブルとして捉える統計理論であり、推論システムの技術提案ではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2605.20271",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1905.09418-analyzing-multi-head-self-attention-specialized-heads-do-the-heavy-lifti.md"
+      ],
+      "worklist_rank": 294
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.24920",
+      "identity_tokens": [
+        "arXiv:2605.24920"
+      ],
+      "title": "Quaternion Self-Attention with Shared Scores",
+      "reason": "スコア共有型の四元数自己注意というアーキテクチャ提案であり、対象は汎用ニューラルネットの表現効率でLLM推論システムへの適用は示されていないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2605.24920",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+      ],
+      "worklist_rank": 295
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.28741",
+      "identity_tokens": [
+        "arXiv:2605.28741"
+      ],
+      "title": "Self-Prophetic Decoding to Unlock Visual Search in LVLMs",
+      "reason": "LVLMの視覚探索を可能にする自己予言的デコード（Self-Prophetic Decoding）であり、デコード機構ではあるが目的は視覚探索能力の解放で推論システムの効率への貢献は示されていないため境界とする。",
+      "source_url": "https://arxiv.org/abs/2605.28741",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/05-speculative-decoding-moe/2022-2211.17192-speculative-decoding.md"
+      ],
+      "worklist_rank": 296
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.03374",
+      "identity_tokens": [
+        "arXiv:2606.03374"
+      ],
+      "title": "eMEM: A Hybrid Spatio-Temporal Memory System For Embodied Agents",
+      "reason": "身体性エージェント向けの時空間ハイブリッドメモリeMEMであり、ロボット/エージェントのメモリ設計であってLLM推論システムではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2606.03374",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "worklist_rank": 297
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.05677",
+      "identity_tokens": [
+        "arXiv:2606.05677"
+      ],
+      "title": "LongSpace: Exploring Long-Horizon Spatial Memory from Perception to Recall in Video",
+      "reason": "ビデオからの長期空間メモリをMLLMで探るLongSpaceという理解タスクの研究であり、推論システムの技術提案ではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2606.05677",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/12-moe-parallelism-communication/2024-2408.10188-longvila-scaling-long-context-visual-language-models-for-long-videos.md"
+      ],
+      "worklist_rank": 298
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.11127",
+      "identity_tokens": [
+        "arXiv:2606.11127"
+      ],
+      "title": "Provenance-Grounded Gating and Adaptive Recovery in Synthetic Post-Training Data Curation",
+      "reason": "合成事後学習データの根拠に基づくゲーティングと適応的回復であり、データキュレーションの話であって推論システムではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2606.11127",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "worklist_rank": 299
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.18694",
+      "identity_tokens": [
+        "arXiv:2606.18694"
+      ],
+      "title": "Attention as Frustrated Synchronization",
+      "reason": "注意をフラストレートした同期として捉えるFrustrated Synchronization Networkという理論的アーキテクチャ研究であり、推論システムへの具体的な効率貢献は確認できないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2606.18694",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2312.04927-zoology-measuring-and-improving-recall-in-efficient-language-models.md"
+      ],
+      "worklist_rank": 300
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.29961",
+      "identity_tokens": [
+        "arXiv:2606.29961"
+      ],
+      "title": "DuoMem: Towards Capable On-Device Memory Agents via Dual-Space Distillation",
+      "reason": "二重空間蒸留でオンデバイスのメモリエージェントを実現するDuoMemであり、オンデバイス実行に隣接するが主対象はエージェントのメモリ能力の蒸留で推論システムの機構は薄いため境界とする。",
+      "source_url": "https://arxiv.org/abs/2606.29961",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/survey/09-edge-llm/2025-2410.11845-edge-llm-review.md"
+      ],
+      "worklist_rank": 301
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.02781",
+      "identity_tokens": [
+        "arXiv:2607.02781"
+      ],
+      "title": "Safe Inference-Time Alignment via Lagrangian Reward Augmentation",
+      "reason": "凍結モデルのデコード時にラグランジュ報酬増強で安全な推論時アライメントを行う手法であり、デコード機構ではあるが目的は安全性で推論システムの効率・スループットへの貢献はないため境界とする。",
+      "source_url": "https://arxiv.org/abs/2607.02781",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "worklist_rank": 302
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.24717",
+      "identity_tokens": [
+        "arXiv:2607.24717"
+      ],
+      "title": "DataOrchestra: Learning to Orchestrate Per-Example Curation of Pretraining Data",
+      "reason": "事前学習データの事例ごとキュレーションを学習するDataOrchestraであり、学習データ側の話であって推論システムではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2607.24717",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md"
+      ],
+      "worklist_rank": 303
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.00426",
+      "identity_tokens": [
+        "arXiv:2608.00426"
+      ],
+      "title": "MAPLE-Guard: Memory-Aware Link Enforcement Against Memory-Link Poisoning in Multi-Agent Systems",
+      "reason": "マルチエージェントのメモリリンク汚染への防御MAPLE-Guardであり、セキュリティ機構であって推論システムの主題ではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2608.00426",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "worklist_rank": 304
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.05999",
+      "identity_tokens": [
+        "arXiv:2608.05999"
+      ],
+      "title": "Beyond Flat Policies: Hierarchical Post-Training for Embodied Agents in Robotic Manipulation",
+      "reason": "ロボット操作向けVLAモデルの階層的事後学習であり、学習手法であって推論システムではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2608.05999",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/21-static-structured-pruning/2025-2506.01844-smolvla-a-vision-language-action-model-for-affordable-and-efficient-robo.md",
+        "papers/inference/99-other-inference-systems/2025-2506.01844-smolvla-a-vision-language-action-model-for-affordable-and-efficient-robo.md"
+      ],
+      "worklist_rank": 305
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.24988",
+      "identity_tokens": [
+        "arXiv:2608.24988"
+      ],
+      "title": "Does Fine-Tuning Undo Activation Steering? Behavioural Recovery Without Weight-Edit Reversal",
+      "reason": "重みに埋めた活性化操舵が微調整後も振る舞いとして回復するかを調べる研究であり、推論システムの技術提案ではないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2608.24988",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md"
+      ],
+      "worklist_rank": 306
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.03586",
+      "identity_tokens": [
+        "arXiv:2609.03586"
+      ],
+      "title": "The Attention Triangle in Audio-Video Models",
+      "reason": "音声・ビデオ拡散モデルの注意三角形における意味漏えいの分析であり、推論システムへの貢献はないため対象外とする。",
+      "source_url": "https://arxiv.org/abs/2609.03586",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2509.17765-qwen3-omni-technical-report.md"
+      ],
+      "worklist_rank": 307
+    }
+  ],
+  "parent_run_key": "muse-20261211-2100-c3D-r02",
+  "chunk_index": 2,
+  "chunk_count": 4,
+  "source_record_count": 80
+}
