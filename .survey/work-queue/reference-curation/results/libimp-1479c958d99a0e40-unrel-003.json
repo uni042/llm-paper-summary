@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1479c958d99a0e40-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2401.09135",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2401.09135",
+    "identity_tokens": [
+      "arXiv:2401.09135"
+    ],
+    "reason": "非同期Local-SGDによる言語モデル学習の実証研究であり、対象は分散学習の挙動で推論システムへの貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T12:20:59+00:00",
+    "last_checked_at": "2026-12-11T12:20:59+00:00",
+    "linked_from": [
+      "papers/inference/01-offload-hierarchical-memory/2022-2209.01188-petals-collaborative-inference-and-fine-tuning-of-large-models.md"
+    ],
+    "title": "Asynchronous Local-SGD Training for Language Modeling"
+  },
+  "processed_at": "2026-12-11T12:20:59+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1479c958d99a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

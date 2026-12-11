@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-45ae9f50003a5d35-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2511.23386",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2511.23386",
+    "identity_tokens": [
+      "arXiv:2511.23386"
+    ],
+    "reason": "VQRAEは表現量子化オートエンコーダでマルチモーダル理解・生成・再構成の表現を統一するトークナイザ研究であり、対象は表現学習で推論圧縮とは別物であるためunrelatedとした。",
+    "first_checked_at": "2026-12-11T12:21:01+00:00",
+    "last_checked_at": "2026-12-11T12:21:01+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2508.18265-internvl3-5-advancing-open-source-multimodal-models-in-versatility-reaso.md"
+    ],
+    "title": "VQRAE: Representation Quantization Autoencoders for Multimodal Understanding, Generation and Reconstruction"
+  },
+  "processed_at": "2026-12-11T12:21:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-45ae9f50003a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

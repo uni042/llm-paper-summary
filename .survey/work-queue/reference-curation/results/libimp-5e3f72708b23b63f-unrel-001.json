@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5e3f72708b23b63f-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.02630",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.02630",
+    "identity_tokens": [
+      "arXiv:2510.02630"
+    ],
+    "reason": "HyperAdaLoRAはハイパーネットワークでLoRAランク配分を学習中に加速するPEFT手法であり、対象は学習側で推論システムへの貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T12:21:01+00:00",
+    "last_checked_at": "2026-12-11T12:21:01+00:00",
+    "linked_from": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2508.09001-retrospective-sparse-attention-for-efficient-long-context-generation.md"
+    ],
+    "title": "HyperAdaLoRA: Accelerating LoRA Rank Allocation During Training via Hypernetworks without Sacrificing Performance"
+  },
+  "processed_at": "2026-12-11T12:21:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5e3f72708b23",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

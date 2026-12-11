@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a07b5374931f22db-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:1705.07860",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:1705.07860",
+    "identity_tokens": [
+      "arXiv:1705.07860"
+    ],
+    "reason": "動的計算グラフにおけるオンザフライ演算バッチングは可変構造入力の演算を自動でバッチ化して実行効率を上げる仕組みだが、対象は汎用動的NNツールキットでありLLM推論への直接適用は時代・対象の面で限定的なためborderlineとした。",
+    "first_checked_at": "2026-12-11T12:21:03+00:00",
+    "last_checked_at": "2026-12-11T12:21:03+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "On-the-fly Operation Batching in Dynamic Computation Graphs"
+  },
+  "processed_at": "2026-12-11T12:21:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a07b5374931f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a07b5374931f22db-unrel-018",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2406.17759",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2406.17759",
+    "identity_tokens": [
+      "arXiv:2406.17759"
+    ],
+    "reason": "注意層出力へのスパースオートエンコーダ適用はTransformer内部表現を解釈する解釈可能性研究であり、機構の提案ではなく推論システムへの貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T12:21:03+00:00",
+    "last_checked_at": "2026-12-11T12:21:03+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2019-1905.09418-analyzing-multi-head-self-attention-specialized-heads-do-the-heavy-lifti.md"
+    ],
+    "title": "Interpreting Attention Layer Outputs with Sparse Autoencoders"
+  },
+  "processed_at": "2026-12-11T12:21:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a07b5374931f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

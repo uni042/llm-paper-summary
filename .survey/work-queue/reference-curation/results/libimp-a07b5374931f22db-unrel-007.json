@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a07b5374931f22db-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2112.15283",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2112.15283",
+    "identity_tokens": [
+      "arXiv:2112.15283"
+    ],
+    "reason": "ERNIE-ViLGは双方向画像テキスト生成のための統一生成事前学習モデルであり、対象はモデル能力と事前学習で推論システムへの貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T12:21:03+00:00",
+    "last_checked_at": "2026-12-11T12:21:03+00:00",
+    "linked_from": [
+      "papers/inference/01-offload-hierarchical-memory/2021-2101.06840-zero-offload-democratizing-billion-scale-model-training.md"
+    ],
+    "title": "ERNIE-ViLG: Unified Generative Pre-training for Bidirectional Vision-Language Generation"
+  },
+  "processed_at": "2026-12-11T12:21:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a07b5374931f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

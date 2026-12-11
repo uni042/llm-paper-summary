@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5e3f72708b23b63f-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2604.08046",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2604.08046",
+    "identity_tokens": [
+      "arXiv:2604.08046"
+    ],
+    "reason": "GuarantRAGは推論と証拠統合を分離する共同デコーディングでRAGの知識統合を保証する枠組みであり、デコーディングには関係するが主目的は回答の正確性で推論効率への貢献は薄いためborderlineとした。",
+    "first_checked_at": "2026-12-11T12:21:01+00:00",
+    "last_checked_at": "2026-12-11T12:21:01+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2403.05676-piperag-fast-retrieval-augmented-generation-via-algorithm-system-co-desi.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Guaranteeing Knowledge Integration with Joint Decoding for Retrieval-Augmented Generation"
+  },
+  "processed_at": "2026-12-11T12:21:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5e3f72708b23",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

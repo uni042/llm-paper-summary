@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c67f38ca26c49813-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2609.00920",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2609.00920",
+    "identity_tokens": [
+      "arXiv:2609.00920"
+    ],
+    "reason": "VerNavは逐次生成をバッチ化された動作検証へ置換してLLMベースVLNの決定段階遅延を下げる枠組みで、デコード遅延の削減には関係するが対象はナビゲーション応用に限られるためborderlineとした。",
+    "first_checked_at": "2026-12-11T12:21:04+00:00",
+    "last_checked_at": "2026-12-11T12:21:04+00:00",
+    "linked_from": [
+      "papers/inference/13-sparse-attention/2026-2606.19348-deepseek-v4-towards-highly-efficient-million-token-context-intelligence.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "VerNav: Verifier-First Low-Latency Vision-and-Language Navigation"
+  },
+  "processed_at": "2026-12-11T12:21:04+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c67f38ca26c4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

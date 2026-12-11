@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2d8b8c777df5a125-unrel-017",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2506.19733",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2506.19733",
+    "identity_tokens": [
+      "arXiv:2506.19733"
+    ],
+    "reason": "強化学習事後訓練の gains が未見ドメインへ転移するかを調べる実証研究であり、対象は学習効果の評価で推論システムへの貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T12:21:00+00:00",
+    "last_checked_at": "2026-12-11T12:21:00+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2025-2504.09858-reasoning-models-can-be-effective-without-thinking.md"
+    ],
+    "title": "Breaking Barriers: Do Reinforcement Post Training Gains Transfer To Unseen Domains?"
+  },
+  "processed_at": "2026-12-11T12:21:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2d8b8c777df5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

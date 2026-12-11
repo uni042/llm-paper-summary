@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1479c958d99a0e40-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2104.06865",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2104.06865",
+    "identity_tokens": [
+      "arXiv:2104.06865"
+    ],
+    "reason": "線形自己注意でConformer音声認識の注意計算量を二乗から線形へ下げる効率化モデルだが、対象は音声認識モデルでありLLM推論システムへの直接貢献は限定的なためborderlineとした。",
+    "first_checked_at": "2026-12-11T12:20:58+00:00",
+    "last_checked_at": "2026-12-11T12:20:58+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2020-2009.14794-rethinking-attention-with-performers.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Efficient conformer-based speech recognition with linear attention"
+  },
+  "processed_at": "2026-12-11T12:20:59+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1479c958d99a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

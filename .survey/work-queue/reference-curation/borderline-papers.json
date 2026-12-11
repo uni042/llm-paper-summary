@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-11T12:11:55+00:00",
-  "record_count": 15452,
+  "updated_at": "2026-12-11T12:21:05+00:00",
+  "record_count": 15493,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -246187,6 +246187,622 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Beyond Interleaving: Causal Attention Reformulations for Generative Recommender Systems"
+    },
+    "arXiv:2104.06865": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2104.06865",
+      "identity_tokens": [
+        "arXiv:2104.06865"
+      ],
+      "reason": "線形自己注意でConformer音声認識の注意計算量を二乗から線形へ下げる効率化モデルだが、対象は音声認識モデルでありLLM推論システムへの直接貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:20:58+00:00",
+      "last_checked_at": "2026-12-11T12:20:58+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2009.14794-rethinking-attention-with-performers.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Efficient conformer-based speech recognition with linear attention"
+    },
+    "DOI:10.1145/3696410.3714608": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3696410.3714608",
+      "identity_tokens": [
+        "DOI:10.1145/3696410.3714608"
+      ],
+      "reason": "知識と文脈を分離するRAG枠組みは知識注入による長文脈化が自己注意の二乗計算量で推論時間を増やす問題を扱うが、主目的はRAGの回答性能であり推論システム機構としての具体性は要旨上限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:20:59+00:00",
+      "last_checked_at": "2026-12-11T12:20:59+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2305.13245-gqa.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Decoupling Knowledge and Context: An Efficient and Effective Retrieval Augmented Generation Framework via Cross Attention"
+    },
+    "DOI:10.1109/tc.2024.3441860": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tc.2024.3441860",
+      "identity_tokens": [
+        "DOI:10.1109/tc.2024.3441860"
+      ],
+      "reason": "Edge-MPQは層別混合精度量子化と多用途推論ユニットを密結合したエッジ向け量子化手法だが、対象はDNN一般のエッジ推論でありLLM推論への直接適用は要旨上確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:20:59+00:00",
+      "last_checked_at": "2026-12-11T12:20:59+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2211.10438-smoothquant-accurate-and-efficient-post-training-quantization-for-large-language-models.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Edge-MPQ: Layer-Wise Mixed-Precision Quantization With Tightly Integrated Versatile Inference Units for Edge Computing"
+    },
+    "arXiv:2503.05318": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2503.05318",
+      "identity_tokens": [
+        "arXiv:2503.05318"
+      ],
+      "reason": "不確実性を考慮したMinimum Bayes Riskデコーディングはモデル不確実性を生成選択へ組み込むデコーディング手法だが、目的は生成品質であり推論システムの効率・配信への貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:20:59+00:00",
+      "last_checked_at": "2026-12-11T12:20:59+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2402.04251-linear-time-minimum-bayes-risk-decoding-with-reference-aggregation.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Uncertainty-Aware Decoding with Minimum Bayes Risk"
+    },
+    "arXiv:2010.04950": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2010.04950",
+      "identity_tokens": [
+        "arXiv:2010.04950"
+      ],
+      "reason": "行列積演算子による音声強調DNNのモデル圧縮はオンデバイス配置を目的とする圧縮だが、対象は音声強調という特定応用でありLLM推論への直接貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:20:59+00:00",
+      "last_checked_at": "2026-12-11T12:20:59+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1901.10787-tensorized-embedding-layers-for-efficient-model-compression.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Model Compression Method With Matrix Product Operators for Speech Enhancement"
+    },
+    "arXiv:2503.10183": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2503.10183",
+      "identity_tokens": [
+        "arXiv:2503.10183"
+      ],
+      "reason": "Perception Magnifierは関連視覚トークンを反復的に分離・拡大するVLMデコーディング手法だが、目的は幻覚のない生成品質であり推論システムの効率・配信への貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:20:59+00:00",
+      "last_checked_at": "2026-12-11T12:20:59+00:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2023-2309.17453-streamingllm.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Through the Magnifying Glass: Adaptive Perception Magnification for Hallucination-Free VLM Decoding"
+    },
+    "DOI:10.1109/jssc.2022.3179303": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/jssc.2022.3179303",
+      "identity_tokens": [
+        "DOI:10.1109/jssc.2022.3179303"
+      ],
+      "reason": "音声・NLP向けエッジAI推論SoCは注意ベースDNNとベイズ音源分離を16nmチップへ集積した推論ハードウェアだが、対象は音声アシスタント応用でLLM推論への直接貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:20:59+00:00",
+      "last_checked_at": "2026-12-11T12:20:59+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2011.14203-edgebert-sentence-level-energy-optimizations-for-latency-aware-multi-tas.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A 16-nm SoC for Noise-Robust Speech and NLP Edge AI Inference With Bayesian Sound Source Separation and Attention-Based DNNs"
+    },
+    "DOI:10.1145/3470496.3527419": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3470496.3527419",
+      "identity_tokens": [
+        "DOI:10.1145/3470496.3527419"
+      ],
+      "reason": "Cascading Structured PruningはスパースDNNアクセラレータのデータ再利用を高める構造化枝刈りであり、推論アクセラレータ向け圧縮ではあるが対象はDNN一般でLLM推論への直接適用は確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:20:59+00:00",
+      "last_checked_at": "2026-12-11T12:20:59+00:00",
+      "linked_from": [
+        "papers/inference/13-sparse-attention/2021-0aaecf5ce8bb-sanger-a-co-design-framework-for-enabling-sparse-attention-using-reconfi.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Cascading structured pruning: enabling high data reuse for sparse DNN accelerators"
+    },
+    "arXiv:2301.09858": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2301.09858",
+      "identity_tokens": [
+        "arXiv:2301.09858"
+      ],
+      "reason": "PowerQuantは自己同型探索によるデータフリー非一様量子化でDNNの遅延・配置課題に応える圧縮手法だが、対象はDNN一般（主に視覚）でLLM推論への直接適用は要旨上確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:20:59+00:00",
+      "last_checked_at": "2026-12-11T12:20:59+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2101.01321-i-bert-integer-only-bert-quantization.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "PowerQuant: Automorphism Search for Non-Uniform Quantization"
+    },
+    "arXiv:2505.19678": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.19678",
+      "identity_tokens": [
+        "arXiv:2505.19678"
+      ],
+      "reason": "C-PMI較正デコーディングは生成テキストと入力画像の条件付き相互情報量でLVLMの幻覚を抑えるデコーディング戦略だが、目的は生成品質であり推論システムの効率・配信への貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:20:59+00:00",
+      "last_checked_at": "2026-12-11T12:20:59+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2403.06764-an-image-is-worth-1-2-tokens-after-layer-2-plug-and-play-inference-accel.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Grounding Language with Vision: A Conditional Mutual Information Calibrated Decoding Strategy for Reducing Hallucinations in LVLMs"
+    },
+    "DOI:10.1109/ted.2022.3233292": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ted.2022.3233292",
+      "identity_tokens": [
+        "DOI:10.1109/ted.2022.3233292"
+      ],
+      "reason": "相変化メモリに基づく二値活性化の多層ニューラルアクセラレータはインメモリ計算による推論ハードウェアだが、対象は汎用NNチップでありLLM推論への直接貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:21:00+00:00",
+      "last_checked_at": "2026-12-11T12:21:00+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2101.01321-i-bert-integer-only-bert-quantization.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Multilayer Neural Accelerator With Binary Activations Based on Phase-Change Memory"
+    },
+    "DOI:10.1109/ticps.2023.3320630": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ticps.2023.3320630",
+      "identity_tokens": [
+        "DOI:10.1109/ticps.2023.3320630"
+      ],
+      "reason": "正則化知識付き対照蒸留によるセンサ人間活動認識向け深層モデル圧縮は資源制約環境への配置を目的とするが、対象はHARという特定応用でありLLM推論への直接貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:21:00+00:00",
+      "last_checked_at": "2026-12-11T12:21:00+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2022-2202.07105-a-survey-on-model-compression-and-acceleration-for-pretrained-language-m.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Contrastive Distillation With Regularized Knowledge for Deep Model Compression on Sensor-Based Human Activity Recognition"
+    },
+    "arXiv:2401.14110": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2401.14110",
+      "identity_tokens": [
+        "arXiv:2401.14110"
+      ],
+      "reason": "低ビット幅アキュムレータによる深層ネットワーク推論の低コスト化は量子化DNNの累積演算ボトルネックを扱う推論数値手法だが、対象はDNN一般のハードウェア演算でありLLM推論への直接適用は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:21:00+00:00",
+      "last_checked_at": "2026-12-11T12:21:00+00:00",
+      "linked_from": [
+        "papers/inference/08-edge-on-device-llm-systems/2022-2203.11086-overcoming-oscillations-in-quantization-aware-training.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Towards Cheaper Inference in Deep Networks with Lower Bit-Width Accumulators"
+    },
+    "arXiv:2407.10795": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2407.10795",
+      "identity_tokens": [
+        "arXiv:2407.10795"
+      ],
+      "reason": "言語非依存層スキップによる多言語対照デコーディングは層対照デコーディングの改良だが、目的は多言語生成品質であり推論システムの効率・配信への貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:21:00+00:00",
+      "last_checked_at": "2026-12-11T12:21:00+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2310.06694-sheared-llama-accelerating-language-model-pre-training-via-structured-pr.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Multilingual Contrastive Decoding via Language-Agnostic Layers Skipping"
+    },
+    "arXiv:1912.00200": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:1912.00200",
+      "identity_tokens": [
+        "arXiv:1912.00200"
+      ],
+      "reason": "Pruning at a Glanceは全層一律閾値でフィルタとニューロンを除去する汎用モデル圧縮手法だが、対象はDNN一般でありLLM推論への直接適用は要旨上確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:21:00+00:00",
+      "last_checked_at": "2026-12-11T12:21:00+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2016-1606.09274-compression-of-neural-machine-translation-models-via-pruning.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Pruning at a Glance: Global Neural Pruning for Model Compression"
+    },
+    "arXiv:2111.15106": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2111.15106",
+      "identity_tokens": [
+        "arXiv:2111.15106"
+      ],
+      "reason": "MAPLEはNAS向けにマイクロプロセッサ上の遅延を事前推定する手法で、配置時の遅延見積もりには関係するが対象はアーキテクチャ探索の支援でありLLM推論システムへの直接貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:21:00+00:00",
+      "last_checked_at": "2026-12-11T12:21:00+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2005.14187-hat-hardware-aware-transformers-for-efficient-natural-language-processin.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MAPLE: Microprocessor A Priori for Latency Estimation"
+    },
+    "arXiv:2503.08963": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2503.08963",
+      "identity_tokens": [
+        "arXiv:2503.08963"
+      ],
+      "reason": "GAMEは推論時に注意マップを編集してLLMの文脈幻覚を抑える手法であり、推論時介入ではあるが目的は生成品質であり推論システムの効率・配信への貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:21:00+00:00",
+      "last_checked_at": "2026-12-11T12:21:00+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1905.10650-are-sixteen-heads-really-better-than-one.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Gradient-guided Attention Map Editing: Towards Efficient Contextual Hallucination Mitigation"
+    },
+    "arXiv:2511.21398": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.21398",
+      "identity_tokens": [
+        "arXiv:2511.21398"
+      ],
+      "reason": "Prune4Webは巨大なDOMツリーを枝刈りしてWebエージェントの文脈トークン量を抑える手法で、LLMエージェントの推論コストには関係するが主目的はWeb自動化の精度・効率の両立でありサービング機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:21:00+00:00",
+      "last_checked_at": "2026-12-11T12:21:00+00:00",
+      "linked_from": [
+        "papers/inference/04-conditional-computation/2024-2411.17465-showui-one-vision-language-action-model-for-gui-visual-agent.md",
+        "papers/inference/99-other-inference-systems/2024-2411.17465-showui-one-vision-language-action-model-for-gui-visual-agent.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Prune4Web: DOM Tree Pruning Programming for Web Agent"
+    },
+    "DOI:10.1109/dsn53405.2022.00031": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/dsn53405.2022.00031",
+      "identity_tokens": [
+        "DOI:10.1109/dsn53405.2022.00031"
+      ],
+      "reason": "GoldenEyeは新興数値形式をDNNアクセラレータ上で評価する機能シミュレータで、推論ハードウェアの数値形式評価には関係するが対象は評価基盤でありLLM推論への直接貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:21:00+00:00",
+      "last_checked_at": "2026-12-11T12:21:00+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2011.14203-edgebert-sentence-level-energy-optimizations-for-latency-aware-multi-tas.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "GoldenEye: A Platform for Evaluating Emerging Numerical Data Formats in DNN Accelerators"
+    },
+    "DOI:10.18653/v1/2022.aacl-short.14": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2022.aacl-short.14",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2022.aacl-short.14"
+      ],
+      "reason": "学習後埋め込み二値化による高速オンラインTop-K文章マッチングは埋め込み圧縮で検索のメモリと計算を減らすが、対象は文章検索の表現圧縮でありLLM推論システムへの直接貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:21:00+00:00",
+      "last_checked_at": "2026-12-11T12:21:00+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1910.06188-q8bert-quantized-8bit-bert.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "An Effective Post-training Embedding Binarization Approach for Fast Online Top-K Passage Matching"
+    },
+    "arXiv:2401.09859": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2401.09859",
+      "identity_tokens": [
+        "arXiv:2401.09859"
+      ],
+      "reason": "アナログインメモリ計算推論アクセラレータの学習後精度改善はクロスバ列の伝導度範囲とDAC範囲を最適化する手法で推論ハードウェアに関係するが、対象はDNN一般のAIMCでありLLM推論への直接貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:21:00+00:00",
+      "last_checked_at": "2026-12-11T12:21:00+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2211.10438-smoothquant-accurate-and-efficient-post-training-quantization-for-large-language-models.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Improving the Accuracy of Analog-Based In-Memory Computing Accelerators Post-Training"
+    },
+    "arXiv:2504.00927": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2504.00927",
+      "identity_tokens": [
+        "arXiv:2504.00927"
+      ],
+      "reason": "Multi-Token Attentionは複数のクエリ・キーに畳み込みで条件付けするLLM向け新注意機構だが、要旨の主眼は単一トークン注意の情報ボトルネック解消による表現力であり、推論効率への効果は確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:21:00+00:00",
+      "last_checked_at": "2026-12-11T12:21:00+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2019-1901.10430-pay-less-attention-with-lightweight-and-dynamic-convolutions.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Multi-Token Attention"
+    },
+    "DOI:10.1109/cluster48925.2021.00019": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/cluster48925.2021.00019",
+      "identity_tokens": [
+        "DOI:10.1109/cluster48925.2021.00019"
+      ],
+      "reason": "CSWAPはGPU上のテンソルスワッピングを自己調整圧縮で高速化しGPUメモリ制約を緩和するが、対象はDNN学習時のメモリスワップであり推論時の階層メモリへの直接適用は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:21:00+00:00",
+      "last_checked_at": "2026-12-11T12:21:00+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "CSWAP: A Self-Tuning Compression Framework for Accelerating Tensor Swapping in GPUs"
+    },
+    "arXiv:2210.09188": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2210.09188",
+      "identity_tokens": [
+        "arXiv:2210.09188"
+      ],
+      "reason": "オンデバイス音声認識向けサブ8ビット量子化は自己調整セントロイドを持つ量子化方式で配置効率を狙うが、対象はASRモデルでありLLM推論への直接適用は確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:21:00+00:00",
+      "last_checked_at": "2026-12-11T12:21:00+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1910.06188-q8bert-quantized-8bit-bert.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Sub-8-Bit Quantization for On-Device Speech Recognition: A Regularization-Free Approach"
+    },
+    "DOI:10.1145/3673038.3673108": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3673038.3673108",
+      "identity_tokens": [
+        "DOI:10.1145/3673038.3673108"
+      ],
+      "reason": "Jigsawはベクトルスパース性を持つSpMMをGPUスパーステンソルコアで高速化する手法で、枝刈りモデルの推論カーネルに使えるが対象は汎用深層学習の演算でありLLM推論への直接適用は要旨上限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:21:01+00:00",
+      "last_checked_at": "2026-12-11T12:21:01+00:00",
+      "linked_from": [
+        "papers/inference/13-sparse-attention/2022-2203.00091-dynamic-n-m-fine-grained-structured-sparse-attention-mechanism.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Jigsaw: Accelerating SpMM with Vector Sparsity on Sparse Tensor Core"
+    },
+    "DOI:10.1109/iccvw60793.2023.00155": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iccvw60793.2023.00155",
+      "identity_tokens": [
+        "DOI:10.1109/iccvw60793.2023.00155"
+      ],
+      "reason": "Single-Shot Pruningは微調整前に大規模事前学習モデルを圧縮する単発枝刈りだが、対象は視覚Transformer中心の汎用圧縮でありLLM推論への直接適用は要旨上確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:21:01+00:00",
+      "last_checked_at": "2026-12-11T12:21:01+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1905.09418-analyzing-multi-head-self-attention-specialized-heads-do-the-heavy-lifti.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Single-Shot Pruning for Pre-trained Models: Rethinking the Importance of Magnitude Pruning"
+    },
+    "arXiv:2506.12446": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2506.12446",
+      "identity_tokens": [
+        "arXiv:2506.12446"
+      ],
+      "reason": "推論時アライメントにおける過程報酬モデルの導入は報酬誘導探索の粒度不一致を扱い推論時計算の使い方に関係するが、主目的はアライメント品質であり推論システム機構への貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:21:01+00:00",
+      "last_checked_at": "2026-12-11T12:21:01+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2410.20290-fast-best-of-n-decoding-via-speculative-rejection.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "From Outcomes to Processes: Guiding PRM Learning from ORM for Inference-Time Alignment"
+    },
+    "arXiv:2604.08046": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.08046",
+      "identity_tokens": [
+        "arXiv:2604.08046"
+      ],
+      "reason": "GuarantRAGは推論と証拠統合を分離する共同デコーディングでRAGの知識統合を保証する枠組みであり、デコーディングには関係するが主目的は回答の正確性で推論効率への貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:21:01+00:00",
+      "last_checked_at": "2026-12-11T12:21:01+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2403.05676-piperag-fast-retrieval-augmented-generation-via-algorithm-system-co-desi.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Guaranteeing Knowledge Integration with Joint Decoding for Retrieval-Augmented Generation"
+    },
+    "arXiv:2610.23892": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.23892",
+      "identity_tokens": [
+        "arXiv:2610.23892"
+      ],
+      "reason": "EMMAは意味イベント単位でマルチモーダルメモリを組織化し長尺動画理解でMLLMの文脈窓制約を回避するメモリシステムだが、対象は動画理解応用でありLLM推論基盤への直接貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:21:01+00:00",
+      "last_checked_at": "2026-12-11T12:21:01+00:00",
+      "linked_from": [
+        "papers/inference/04-conditional-computation/2025-2503.12559-adaretake-adaptive-redundancy-reduction-to-perceive-longer-for-video-lan.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "EMMA: Event-Driven Multimodal Memory System with Multi-Agent Retrieval"
+    },
+    "arXiv:2304.14082": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2304.14082",
+      "identity_tokens": [
+        "arXiv:2304.14082"
+      ],
+      "reason": "JaxPrunerは枝刈りとスパース学習の研究用ライブラリであり、モデル圧縮研究の基盤ではあるが対象は研究支援ツールでLLM推論への直接の技術的貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:21:01+00:00",
+      "last_checked_at": "2026-12-11T12:21:01+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2102.08124-accelerated-sparse-neural-training-a-provable-and-efficient-method-to-fi.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "JaxPruner: A concise library for sparsity research"
+    },
+    "DOI:10.1109/cvprw56347.2022.00311": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/cvprw56347.2022.00311",
+      "identity_tokens": [
+        "DOI:10.1109/cvprw56347.2022.00311"
+      ],
+      "reason": "シミュレーション量子化による実電力削減は低ビット量子化を高ビットハードウェア上で模倣してNN推論の消費電力を下げる手法だが、対象は汎用NNアクセラレータでありLLM推論への直接適用は確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:21:01+00:00",
+      "last_checked_at": "2026-12-11T12:21:01+00:00",
+      "linked_from": [
+        "papers/inference/08-edge-on-device-llm-systems/2022-2203.11086-overcoming-oscillations-in-quantization-aware-training.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Simulated Quantization, Real Power Savings"
+    },
+    "arXiv:2010.04804": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2010.04804",
+      "identity_tokens": [
+        "arXiv:2010.04804"
+      ],
+      "reason": "HUMMINGBIRDは特徴量化演算子と従来型MLモデルをテンソル演算へコンパイルして予測サービングを統一するコンパイラであり、サービング基盤ではあるが対象は決定木等の従来MLでLLM推論への直接貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:21:03+00:00",
+      "last_checked_at": "2026-12-11T12:21:03+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Tensor Compiler for Unified Machine Learning Prediction Serving"
+    },
+    "DOI:10.24963/ijcai.2018/330": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.24963/ijcai.2018/330",
+      "identity_tokens": [
+        "DOI:10.24963/ijcai.2018/330"
+      ],
+      "reason": "OLMPは層別マグニチュード枝刈りの閾値調整を制約付き最適化として自動化するDNN圧縮手法であり、モデル圧縮には関係するが対象はDNN一般でLLM推論への直接適用は要旨上確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:21:03+00:00",
+      "last_checked_at": "2026-12-11T12:21:03+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2016-1606.09274-compression-of-neural-machine-translation-models-via-pruning.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Optimization based Layer-wise Magnitude-based Pruning for DNN Compression"
+    },
+    "arXiv:1705.07860": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:1705.07860",
+      "identity_tokens": [
+        "arXiv:1705.07860"
+      ],
+      "reason": "動的計算グラフにおけるオンザフライ演算バッチングは可変構造入力の演算を自動でバッチ化して実行効率を上げる仕組みだが、対象は汎用動的NNツールキットでありLLM推論への直接適用は時代・対象の面で限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:21:03+00:00",
+      "last_checked_at": "2026-12-11T12:21:03+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "On-the-fly Operation Batching in Dynamic Computation Graphs"
+    },
+    "DOI:10.1109/jiot.2022.3162581": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/jiot.2022.3162581",
+      "identity_tokens": [
+        "DOI:10.1109/jiot.2022.3162581"
+      ],
+      "reason": "エッジコンピューティングにおける遅延感受性AI向けのエネルギー効率的サービス配置はDNNモデルの保存・転送と配置最適化を扱いエッジ推論配置に関係するが、対象は汎用エッジ基盤でLLM推論への直接貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:21:03+00:00",
+      "last_checked_at": "2026-12-11T12:21:03+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2020-2006.02464-serving-dnns-like-clockwork-performance-predictability-from-the-bottom-u.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Energy-Efficient Service Placement for Latency-Sensitive Applications in Edge Computing"
+    },
+    "arXiv:2606.05644": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.05644",
+      "identity_tokens": [
+        "arXiv:2606.05644"
+      ],
+      "reason": "FIDESは検索証拠とパラメトリックメモリの競合をトークン単位の対照デコーディングで抑えるRAG忠実性手法であり、デコーディングには関係するが目的は生成の忠実性で推論システムの効率・配信への貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:21:04+00:00",
+      "last_checked_at": "2026-12-11T12:21:04+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "FIDES: Faithful Inference via Deep Evidence Signals for Retrieval-Memory Conflict in RAG"
+    },
+    "arXiv:2609.00920": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.00920",
+      "identity_tokens": [
+        "arXiv:2609.00920"
+      ],
+      "reason": "VerNavは逐次生成をバッチ化された動作検証へ置換してLLMベースVLNの決定段階遅延を下げる枠組みで、デコード遅延の削減には関係するが対象はナビゲーション応用に限られるためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:21:04+00:00",
+      "last_checked_at": "2026-12-11T12:21:04+00:00",
+      "linked_from": [
+        "papers/inference/13-sparse-attention/2026-2606.19348-deepseek-v4-towards-highly-efficient-million-token-context-intelligence.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "VerNav: Verifier-First Low-Latency Vision-and-Language Navigation"
+    },
+    "arXiv:2609.17088": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.17088",
+      "identity_tokens": [
+        "arXiv:2609.17088"
+      ],
+      "reason": "ICMLは長期対話エージェントのメモリを受動的アーカイブから学習可能なメモリ方策へ変える枠組みで、エージェント実行時の文脈管理には関係するが主目的は対話品質であり推論効率への貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:21:04+00:00",
+      "last_checked_at": "2026-12-11T12:21:04+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2511.13593-o-mem-omni-memory-system-for-personalized-long-horizon-self-evolving-age.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Interactive Memory Learning for Long-Term Conversations"
+    },
+    "arXiv:2610.18478": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.18478",
+      "identity_tokens": [
+        "arXiv:2610.18478"
+      ],
+      "reason": "MemoryVLNは忘却曲線に基づく長系列圧縮と空間記憶再利用でLVLMナビゲーションの文脈長制約を扱うが、対象はVLN応用でありLLMサービング等への直接貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:21:04+00:00",
+      "last_checked_at": "2026-12-11T12:21:04+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2507.05240-streamvln-streaming-vision-and-language-navigation-via-slowfast-context-.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MemoryVLN: From Ego-Aware Memory Representation to Cross-Context Memory Reuse in Vision-Language Navigation"
+    },
+    "arXiv:2104.13997": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2104.13997",
+      "identity_tokens": [
+        "arXiv:2104.13997"
+      ],
+      "reason": "MAGMAは複数DNNを複数アクセラレータコアへ同時配置するマルチテナンシー向けマッピング最適化であり、アクセラレータ上の実行配置には関係するが対象はDNN一般の学習・推論混在配置でLLMサービングへの直接貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:21:04+00:00",
+      "last_checked_at": "2026-12-11T12:21:04+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2001.04451-reformer-the-efficient-transformer.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "MAGMA: An Optimization Framework for Mapping Multiple DNNs on Multiple Accelerator Cores"
+    },
+    "arXiv:2512.10696": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.10696",
+      "identity_tokens": [
+        "arXiv:2512.10696"
+      ],
+      "reason": "ReMeは手続きメモリの蒸留・精緻化でLLMエージェントの経験再利用を進める枠組みであり、エージェント実行時の文脈管理には関係するが主目的はタスク遂行能力であり推論効率への貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-11T12:21:04+00:00",
+      "last_checked_at": "2026-12-11T12:21:04+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Remember Me, Refine Me: A Dynamic Procedural Memory Framework for Experience-Driven Agent Evolution"
     }
   }
 }

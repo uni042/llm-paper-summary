@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-45ae9f50003a5d35-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.01353",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.01353",
+    "identity_tokens": [
+      "arXiv:2510.01353"
+    ],
+    "reason": "MEMTRACKは多プラットフォーム動的エージェント環境で長期メモリと状態追跡を測るベンチマークであり、機構の提案ではなく評価専用であるためunrelatedとした。",
+    "first_checked_at": "2026-12-11T12:21:01+00:00",
+    "last_checked_at": "2026-12-11T12:21:01+00:00",
+    "linked_from": [
+      "papers/inference/14-agentic-inference-serving-runtime/2025-2504.19413-mem0-building-production-ready-ai-agents-with-scalable-long-term-memory.md"
+    ],
+    "title": "MEMTRACK: Evaluating Long-Term Memory and State Tracking in Multi-Platform Dynamic Agent Environments"
+  },
+  "processed_at": "2026-12-11T12:21:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-45ae9f50003a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

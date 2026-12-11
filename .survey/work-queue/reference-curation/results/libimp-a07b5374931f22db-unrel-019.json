@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a07b5374931f22db-unrel-019",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1145/3478513.3480565",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1145/3478513.3480565",
+    "identity_tokens": [
+      "DOI:10.1145/3478513.3480565"
+    ],
+    "reason": "補助特徴誘導自己注意によるモンテカルロ画像デノイジングであり、対象はレンダリング画像のノイズ除去応用でLLM推論システムへの貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T12:21:03+00:00",
+    "last_checked_at": "2026-12-11T12:21:03+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2019-1904.10509-generating-long-sequences-with-sparse-transformers.md"
+    ],
+    "title": "Monte Carlo denoising via auxiliary feature guided self-attention"
+  },
+  "processed_at": "2026-12-11T12:21:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a07b5374931f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

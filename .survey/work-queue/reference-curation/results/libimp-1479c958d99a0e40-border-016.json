@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1479c958d99a0e40-border-016",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2010.04950",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2010.04950",
+    "identity_tokens": [
+      "arXiv:2010.04950"
+    ],
+    "reason": "行列積演算子による音声強調DNNのモデル圧縮はオンデバイス配置を目的とする圧縮だが、対象は音声強調という特定応用でありLLM推論への直接貢献は限定的なためborderlineとした。",
+    "first_checked_at": "2026-12-11T12:20:59+00:00",
+    "last_checked_at": "2026-12-11T12:20:59+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2019-1901.10787-tensorized-embedding-layers-for-efficient-model-compression.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "A Model Compression Method With Matrix Product Operators for Speech Enhancement"
+  },
+  "processed_at": "2026-12-11T12:20:59+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1479c958d99a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

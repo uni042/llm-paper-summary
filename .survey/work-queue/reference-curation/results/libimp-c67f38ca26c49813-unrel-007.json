@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c67f38ca26c49813-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2607.24439",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2607.24439",
+    "identity_tokens": [
+      "arXiv:2607.24439"
+    ],
+    "reason": "生成型リコールと多目的ランキングを単一デコーダ系列へ統合する推薦システムのモデル設計であり、対象は推薦応用でLLM推論システムへの貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T12:21:04+00:00",
+    "last_checked_at": "2026-12-11T12:21:04+00:00",
+    "linked_from": [
+      "papers/inference/05-speculative-decoding-moe/2025-2511.18793-nezha-a-zero-sacrifice-and-hyperspeed-decoding-architecture-for-generati.md",
+      "papers/inference/99-other-inference-systems/2025-2511.18793-nezha-a-zero-sacrifice-and-hyperspeed-decoding-architecture-for-generati.md"
+    ],
+    "title": "Unifying Generative Recall and Multi-Objective Ranking in a Single Decoder-Only Sequence"
+  },
+  "processed_at": "2026-12-11T12:21:04+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c67f38ca26c4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

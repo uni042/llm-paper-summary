@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a07b5374931f22db-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2507.04632",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2507.04632",
+    "identity_tokens": [
+      "arXiv:2507.04632"
+    ],
+    "reason": "プロンプト難度のオンライン予測で推論モデルのRL微調整を加速する研究であり、対象は学習工程の効率化で推論システムの実行機構への貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T12:21:03+00:00",
+    "last_checked_at": "2026-12-11T12:21:03+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md"
+    ],
+    "title": "Can Prompt Difficulty be Online Predicted for Accelerating RL Finetuning of Reasoning Models?"
+  },
+  "processed_at": "2026-12-11T12:21:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a07b5374931f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2d8b8c777df5a125-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2307.00493",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2307.00493",
+    "identity_tokens": [
+      "arXiv:2307.00493"
+    ],
+    "reason": "FWinはInformerを高速化する窓注意手法だが、対象は長期時系列予測モデルの応用内高速化でありLLM推論システムへの直接貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T12:21:00+00:00",
+    "last_checked_at": "2026-12-11T12:21:00+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2022-2105.03824-fnet-mixing-tokens-with-fourier-transforms.md"
+    ],
+    "title": "Fourier-Mixed Window Attention: Accelerating Informer for Long Sequence Time-Series Forecasting"
+  },
+  "processed_at": "2026-12-11T12:21:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2d8b8c777df5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

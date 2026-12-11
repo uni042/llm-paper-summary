@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c67f38ca26c49813-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2608.00009",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2608.00009",
+    "identity_tokens": [
+      "arXiv:2608.00009"
+    ],
+    "reason": "AgentMemBenchは対話エージェントの長期メモリ管理戦略5種を統一条件で測るベンチマーク提案であり、メモリ機構そのものの提案ではなく評価専用であるためunrelatedとした。",
+    "first_checked_at": "2026-12-11T12:21:04+00:00",
+    "last_checked_at": "2026-12-11T12:21:04+00:00",
+    "linked_from": [
+      "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+    ],
+    "title": "AgentMemBench: A Systematic Benchmark for Evaluating Long-Term Memory Management Strategies in Conversational AI Agents"
+  },
+  "processed_at": "2026-12-11T12:21:04+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c67f38ca26c4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-45ae9f50003a5d35-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2401.09859",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2401.09859",
+    "identity_tokens": [
+      "arXiv:2401.09859"
+    ],
+    "reason": "アナログインメモリ計算推論アクセラレータの学習後精度改善はクロスバ列の伝導度範囲とDAC範囲を最適化する手法で推論ハードウェアに関係するが、対象はDNN一般のAIMCでありLLM推論への直接貢献は限定的なためborderlineとした。",
+    "first_checked_at": "2026-12-11T12:21:00+00:00",
+    "last_checked_at": "2026-12-11T12:21:00+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2022-2211.10438-smoothquant-accurate-and-efficient-post-training-quantization-for-large-language-models.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Improving the Accuracy of Analog-Based In-Memory Computing Accelerators Post-Training"
+  },
+  "processed_at": "2026-12-11T12:21:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-45ae9f50003a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

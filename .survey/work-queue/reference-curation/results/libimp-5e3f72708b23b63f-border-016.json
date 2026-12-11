@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5e3f72708b23b63f-border-016",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.23892",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.23892",
+    "identity_tokens": [
+      "arXiv:2610.23892"
+    ],
+    "reason": "EMMAは意味イベント単位でマルチモーダルメモリを組織化し長尺動画理解でMLLMの文脈窓制約を回避するメモリシステムだが、対象は動画理解応用でありLLM推論基盤への直接貢献は限定的なためborderlineとした。",
+    "first_checked_at": "2026-12-11T12:21:01+00:00",
+    "last_checked_at": "2026-12-11T12:21:01+00:00",
+    "linked_from": [
+      "papers/inference/04-conditional-computation/2025-2503.12559-adaretake-adaptive-redundancy-reduction-to-perceive-longer-for-video-lan.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "EMMA: Event-Driven Multimodal Memory System with Multi-Agent Retrieval"
+  },
+  "processed_at": "2026-12-11T12:21:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5e3f72708b23",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

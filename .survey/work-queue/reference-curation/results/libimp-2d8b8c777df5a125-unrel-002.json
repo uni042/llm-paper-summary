@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2d8b8c777df5a125-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.21437/interspeech.2022-164",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.21437/interspeech.2022-164",
+    "identity_tokens": [
+      "DOI:10.21437/interspeech.2022-164"
+    ],
+    "reason": "連続手話認識のための局所文脈配慮型自己注意であり、対象は手話認識タスクでLLM推論システムへの貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T12:21:00+00:00",
+    "last_checked_at": "2026-12-11T12:21:00+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2019-1905.07799-adaptive-attention-span-in-transformers.md"
+    ],
+    "title": "Local Context-aware Self-attention for Continuous Sign Language Recognition"
+  },
+  "processed_at": "2026-12-11T12:21:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2d8b8c777df5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

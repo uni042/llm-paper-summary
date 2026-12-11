@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1479c958d99a0e40-unrel-017",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2307.02053",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2307.02053",
+    "identity_tokens": [
+      "arXiv:2307.02053"
+    ],
+    "reason": "FlacunaはFLAN微調整でVicunaの問題解決力を引き出す技術報告であり、対象は学習側の検討で推論システムへの貢献は確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T12:20:59+00:00",
+    "last_checked_at": "2026-12-11T12:20:59+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2022-2203.07814-competition-level-code-generation-with-alphacode.md"
+    ],
+    "title": "Flacuna: Unleashing the Problem Solving Power of Vicuna using FLAN Fine-Tuning"
+  },
+  "processed_at": "2026-12-11T12:20:59+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1479c958d99a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2d8b8c777df5a125-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2401.14110",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2401.14110",
+    "identity_tokens": [
+      "arXiv:2401.14110"
+    ],
+    "reason": "低ビット幅アキュムレータによる深層ネットワーク推論の低コスト化は量子化DNNの累積演算ボトルネックを扱う推論数値手法だが、対象はDNN一般のハードウェア演算でありLLM推論への直接適用は限定的なためborderlineとした。",
+    "first_checked_at": "2026-12-11T12:21:00+00:00",
+    "last_checked_at": "2026-12-11T12:21:00+00:00",
+    "linked_from": [
+      "papers/inference/08-edge-on-device-llm-systems/2022-2203.11086-overcoming-oscillations-in-quantization-aware-training.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Towards Cheaper Inference in Deep Networks with Lower Bit-Width Accumulators"
+  },
+  "processed_at": "2026-12-11T12:21:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2d8b8c777df5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
