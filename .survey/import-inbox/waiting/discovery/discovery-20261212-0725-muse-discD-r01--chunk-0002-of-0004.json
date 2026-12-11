@@ -1,0 +1,314 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261212-discD-r01::chunk-0002-of-0004",
+  "reference_main_sha": "914d9c40fc16e5698ce1700de3f1ed93601f254c",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.10023",
+      "identity_tokens": [
+        "arXiv:2510.10023"
+      ],
+      "title": "Skill-Targeted Adaptive Training",
+      "reason": "要旨は「Skill-Targeted Adaptive Training」について、Language models often show little to no improvement (i.e., \"saturation\") when trained via vanilla supervised fine-tuning (SFT) on data similar to what they saw in their training set (e.g., MATH). という内容で、主眼は応用・評価・学習・能力そのものであり、LLM推論の実行機構・メモリ・スケジューリング等への直接貢献は要旨に確認できない。",
+      "source_url": "https://arxiv.org/abs/2510.10023",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 170
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2110.07809",
+      "identity_tokens": [
+        "arXiv:2110.07809"
+      ],
+      "title": "PTQ-SL: Exploring the Sub-layerwise Post-training Quantization",
+      "reason": "要旨は「PTQ-SL: Exploring the Sub-layerwise Post-training Quantization」について、Network quantization is a powerful technique to compress convolutional neural networks. という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+      "source_url": "https://arxiv.org/abs/2110.07809",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 187
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2203.08080",
+      "identity_tokens": [
+        "arXiv:2203.08080"
+      ],
+      "title": "Implicit Feature Decoupling with Depthwise Quantization",
+      "reason": "要旨は「Implicit Feature Decoupling with Depthwise Quantization」について、Quantization has been applied to multiple domains in Deep Neural Networks (DNNs). という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+      "source_url": "https://arxiv.org/abs/2203.08080",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 188
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2404.13390",
+      "identity_tokens": [
+        "arXiv:2404.13390"
+      ],
+      "title": "Explanation based Bias Decoupling Regularization for Natural Language Inference",
+      "reason": "要旨は「Explanation based Bias Decoupling Regularization for Natural Language Inference」について、The robustness of Transformer-based Natural Language Inference encoders is frequently compromised as they tend to rely more on dataset biases than on the intended task-relevant features. という内容で、主眼は応用・評価・学習・能力そのものであり、LLM推論の実行機構・メモリ・スケジューリング等への直接貢献は要旨に確認できない。",
+      "source_url": "https://arxiv.org/abs/2404.13390",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 191
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2405.07045",
+      "identity_tokens": [
+        "arXiv:2405.07045"
+      ],
+      "title": "Predictive Modeling in the Reservoir Kernel Motif Space",
+      "reason": "要旨は「Predictive Modeling in the Reservoir Kernel Motif Space」について、This work proposes a time series prediction method based on the kernel view of linear reservoirs. と述べる。本件はリザバーカーネル空間での予測モデリングという一般機械学習の研究であり、LLM推論システムとは無関係であるためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2405.07045",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 192
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2502.17460",
+      "identity_tokens": [
+        "arXiv:2502.17460"
+      ],
+      "title": "Finetuning and Quantization of EEG-Based Foundational BioSignal Models on ECG and PPG Data for Blood Pressure Estimation",
+      "reason": "要旨は「Finetuning and Quantization of EEG-Based Foundational BioSignal Models on ECG and PPG Data for Blood Pressure Estimation」について、Blood pressure (BP) is a key indicator of cardiovascular health. と述べる。本件はEEG基盤モデルをECG／PPGへ微調整・量子化する生体信号応用であり、主眼は医療信号解析でLLM推論への接続はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2502.17460",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 194
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.09521",
+      "identity_tokens": [
+        "arXiv:2505.09521"
+      ],
+      "title": "Spec2VolCAMU-Net: a spectrogram-to-volume model for EEG-to-fMRI reconstruction based on Multi-directional Time–Frequency Convolutional Attention Encoder and Vision-Mamba U-Net",
+      "reason": "要旨は「Spec2VolCAMU-Net: a spectrogram-to-volume model for EEG-to-fMRI reconstruction based on Multi-directional Time–Frequency Convolutional Attention Encoder and Vision-Mamba U-Net」について、High-resolution functional magnetic resonance imaging (fMRI) is essential for mapping human brain activity; however, it remains costly and logistically challenging. と述べる。本件はEEGからfMRIを再構成する医用画像モデル（Spec2VolCAMU-Net）であり、推論システムとは無関係であるためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2505.09521",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 195
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.16151",
+      "identity_tokens": [
+        "arXiv:2505.16151"
+      ],
+      "title": "Training-Free Reasoning and Reflection in MLLMs",
+      "reason": "要旨は「Training-Free Reasoning and Reflection in MLLMs」について、Recent advances in Reasoning LLMs (e.g., DeepSeek-R1 and OpenAI-o1) have showcased impressive reasoning capabilities via reinforcement learning. という内容で、主眼は応用・評価・学習・能力そのものであり、LLM推論の実行機構・メモリ・スケジューリング等への直接貢献は要旨に確認できない。",
+      "source_url": "https://arxiv.org/abs/2505.16151",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 196
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2507.19543",
+      "identity_tokens": [
+        "arXiv:2507.19543"
+      ],
+      "title": "Agent WARPP: Workflow Adherence via Runtime Parallel Personalization",
+      "reason": "要旨は「Agent WARPP: Workflow Adherence via Runtime Parallel Personalization」について、Large language models (LLMs) are increasingly applied in task-oriented dialogue (TOD) systems but often struggle with long, conditional workflows that involve external tool calls and depend on user-sp と述べる。本件はエージェントのワークフロー遵守を運行時に個人化する応用研究であり、推論実行系の機構ではないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2507.19543",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 198
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.09700",
+      "identity_tokens": [
+        "arXiv:2509.09700"
+      ],
+      "title": "Cross-Layer Attention Probing for Fine-Grained Hallucination Detection",
+      "reason": "要旨は「Cross-Layer Attention Probing for Fine-Grained Hallucination Detection」について、With the large-scale adoption of Large Language Models (LLMs) in various applications, there is a growing reliability concern due to their tendency to generate inaccurate text, i.e. という内容で、主眼は応用・評価・学習・能力そのものであり、LLM推論の実行機構・メモリ・スケジューリング等への直接貢献は要旨に確認できない。",
+      "source_url": "https://arxiv.org/abs/2509.09700",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 199
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.02516",
+      "identity_tokens": [
+        "arXiv:2510.02516"
+      ],
+      "title": "In-memory Training on Analog Devices with Limited Conductance States via Multi-tile Residual Learning",
+      "reason": "要旨は「In-memory Training on Analog Devices with Limited Conductance States via Multi-tile Residual Learning」について、Analog in-memory computing (AIMC) accelerators enable efficient deep neural network computation directly within memory using resistive crossbar arrays, where model parameters are represented by the conductance states of  という内容で、主眼は応用・評価・学習・能力そのものであり、LLM推論の実行機構・メモリ・スケジューリング等への直接貢献は要旨に確認できない。",
+      "source_url": "https://arxiv.org/abs/2510.02516",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 200
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:1810.08648",
+      "identity_tokens": [
+        "arXiv:1810.08648"
+      ],
+      "title": "Towards automated neural design: an open source, distributed neural architecture research framework",
+      "reason": "要旨は「Towards automated neural design: an open source, distributed neural architecture research framework」について、NORD (Neural Operations Research & Development) is an open source distributed deep learning architectural research framework, based on PyTorch, MPI and Horovod. という内容で、主眼は応用・評価・学習・能力そのものであり、LLM推論の実行機構・メモリ・スケジューリング等への直接貢献は要旨に確認できない。",
+      "source_url": "https://arxiv.org/abs/1810.08648",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 214
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2109.06474",
+      "identity_tokens": [
+        "arXiv:2109.06474"
+      ],
+      "title": "Space Time Recurrent Memory Network",
+      "reason": "要旨は「Space Time Recurrent Memory Network」について、Transformers have recently been popular for learning and inference in the spatial-temporal domain. と述べる。本件はビデオ物体セグメンテーション向けの時空間メモリネットワークアーキテクチャであり、LLM推論システムとは無関係であるためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2109.06474",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 215
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2111.01969",
+      "identity_tokens": [
+        "arXiv:2111.01969"
+      ],
+      "title": "PhyloTransformer: A Discriminative Model for Mutation Prediction Based on a Multi-head Self-attention Mechanism",
+      "reason": "要旨は「PhyloTransformer: A Discriminative Model for Mutation Prediction Based on a Multi-head Self-attention Mechanism」について、Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) has caused an ongoing pandemic infecting 219 million people as of 10/19/21, with a 3.6% mortality rate. という内容で、主眼は応用・評価・学習・能力そのものであり、LLM推論の実行機構・メモリ・スケジューリング等への直接貢献は要旨に確認できない。",
+      "source_url": "https://arxiv.org/abs/2111.01969",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 216
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2311.16883",
+      "identity_tokens": [
+        "arXiv:2311.16883"
+      ],
+      "title": "Compressing the Backward Pass of Large-Scale Neural Architectures by Structured Activation Pruning",
+      "reason": "要旨は「Compressing the Backward Pass of Large-Scale Neural Architectures by Structured Activation Pruning」について、The rise of Deep Neural Networks (DNNs) has led to an increase in model size and complexity, straining the memory capacity of GPUs. と述べる。本件は構造化活性化プルーニングによる逆伝播（学習）の圧縮であり、学習側の効率化で推論への適用はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2311.16883",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 218
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2403.18228",
+      "identity_tokens": [
+        "arXiv:2403.18228"
+      ],
+      "title": "Fourier or Wavelet bases as counterpart self-attention in spikformer for efficient visual classification",
+      "reason": "要旨は「Fourier or Wavelet bases as counterpart self-attention in spikformer for efficient visual classification」について、Energy-efficient spikformer has been proposed by integrating the biologically plausible spiking neural network (SNN) and artificial Transformer, whereby the Spiking Self-Attention (SSA) is used to ach と述べる。本件はSpikformerの自己注意をフーリエ／ウェーブレット基底へ置換する効率化だが、対象は画像分類向けSNNでありLLM推論への適用は示されていないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2403.18228",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 219
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2405.15079",
+      "identity_tokens": [
+        "arXiv:2405.15079"
+      ],
+      "title": "A Survey of Distributed Learning in Cloud, Mobile, and Edge Settings",
+      "reason": "要旨は「A Survey of Distributed Learning in Cloud, Mobile, and Edge Settings」について、In the era of deep learning (DL), convolutional neural networks (CNNs), and large language models (LLMs), machine learning (ML) models are becoming increasingly complex, demanding significant computat と述べる。本件はクラウド／モバイル／エッジにおける分散学習（訓練）のサーベイであり、推論サービングの具体機構を提案するものではないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2405.15079",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 220
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2501.06326",
+      "identity_tokens": [
+        "arXiv:2501.06326"
+      ],
+      "title": "On Creating A Brain-To-Text Decoder",
+      "reason": "要旨は「On Creating A Brain-To-Text Decoder」について、Brain decoding has emerged as a rapidly advancing and extensively utilized technique within neuroscience. という内容で、主眼は応用・評価・学習・能力そのものであり、LLM推論の実行機構・メモリ・スケジューリング等への直接貢献は要旨に確認できない。",
+      "source_url": "https://arxiv.org/abs/2501.06326",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 222
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.14960",
+      "identity_tokens": [
+        "arXiv:2503.14960"
+      ],
+      "title": "Body-Hand Modality Expertized Networks with Cross-attention for Fine-grained Skeleton Action Recognition",
+      "reason": "要旨は「Body-Hand Modality Expertized Networks with Cross-attention for Fine-grained Skeleton Action Recognition」について、Skeleton-based Human Action Recognition (HAR) is a vital technology in robotics and human-robot interaction. という内容で、主眼は応用・評価・学習・能力そのものであり、LLM推論の実行機構・メモリ・スケジューリング等への直接貢献は要旨に確認できない。",
+      "source_url": "https://arxiv.org/abs/2503.14960",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 223
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.19597",
+      "identity_tokens": [
+        "arXiv:2503.19597"
+      ],
+      "title": "QinCodec: Neural Audio Compression with Implicit Neural Codebooks",
+      "reason": "要旨は「QinCodec: Neural Audio Compression with Implicit Neural Codebooks」について、Neural audio codecs, neural networks which compress a waveform into discrete tokens, play a crucial role in the recent development of audio generative models. と述べる。本件は暗黙ニューラルコードブックによるニューラル音声圧縮（QinCodec）であり、音声コーデックでLLM推論とは無関係であるためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2503.19597",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 224
+    }
+  ],
+  "parent_run_key": "muse-20261212-discD-r01",
+  "chunk_index": 2,
+  "chunk_count": 4,
+  "source_record_count": 80
+}

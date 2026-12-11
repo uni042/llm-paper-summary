@@ -1,0 +1,314 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261212-discD-r02::chunk-0001-of-0004",
+  "reference_main_sha": "914d9c40fc16e5698ce1700de3f1ed93601f254c",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.18118",
+      "identity_tokens": [
+        "arXiv:2509.18118"
+      ],
+      "title": "Decentor-V: Lightweight ML Training on Low-Power RISC-V Edge Devices",
+      "reason": "要旨は「Decentor-V: Lightweight ML Training on Low-Power RISC-V Edge Devices」について、Modern IoT devices increasingly rely on machine learning solutions to process data locally. と述べる。本件は低消費RISC-Vエッジデバイス上の軽量ML訓練であり、学習側の研究で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2509.18118",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 327
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.24356",
+      "identity_tokens": [
+        "arXiv:2509.24356"
+      ],
+      "title": "Beyond Repetition: Text Simplification and Curriculum Learning for Data-Constrained Pretraining",
+      "reason": "要旨は「Beyond Repetition: Text Simplification and Curriculum Learning for Data-Constrained Pretraining」について、Most studies on language model pretraining focus on large datasets, leaving open questions about optimization in data-constrained settings. という内容で、主眼は応用・評価・学習・能力そのものであり、LLM推論の実行機構・メモリ・スケジューリング等への直接貢献は要旨に確認できない。",
+      "source_url": "https://arxiv.org/abs/2509.24356",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 328
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.07203",
+      "identity_tokens": [
+        "arXiv:2512.07203"
+      ],
+      "title": "MMRPT: MultiModal Reinforcement Pre-Training via Masked Vision-Dependent Reasoning",
+      "reason": "要旨は「MMRPT: MultiModal Reinforcement Pre-Training via Masked Vision-Dependent Reasoning」について、Multimodal pre-training remains constrained by the descriptive bias of image-caption pairs, leading models to favor surface linguistic cues over grounded visual understanding. という内容で、主眼は応用・評価・学習・能力そのものであり、LLM推論の実行機構・メモリ・スケジューリング等への直接貢献は要旨に確認できない。",
+      "source_url": "https://arxiv.org/abs/2512.07203",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 330
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.00894",
+      "identity_tokens": [
+        "arXiv:2601.00894"
+      ],
+      "title": "When to Ponder: Adaptive Compute Allocation for Code Generation via Test-Time Training",
+      "reason": "要旨は「When to Ponder: Adaptive Compute Allocation for Code Generation via Test-Time Training」について、Large language models apply uniform computation to all inputs, regardless of difficulty. という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+      "source_url": "https://arxiv.org/abs/2601.00894",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 331
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.08025",
+      "identity_tokens": [
+        "arXiv:2601.08025"
+      ],
+      "title": "Where to Split? A Pareto-Front Analysis of DNN Partitioning for Edge Inference",
+      "reason": "要旨は「Where to Split? A Pareto-Front Analysis of DNN Partitioning for Edge Inference」について、The deployment of deep neural networks (DNNs) on resource-constrained edge devices is frequently hindered by their significant computational and memory requirements. という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+      "source_url": "https://arxiv.org/abs/2601.08025",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 332
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2305.13236",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2305.13236"
+      ],
+      "title": "Adaptive Gradient Prediction for DNN Training",
+      "reason": "要旨は「Adaptive Gradient Prediction for DNN Training」について、Neural network training is inherently sequential where the layers finish the forward propagation in succession, followed by the calculation and back-propagation of gradients (based on a loss function) starting from the l という内容で、主眼は応用・評価・学習・能力そのものであり、LLM推論の実行機構・メモリ・スケジューリング等への直接貢献は要旨に確認できない。",
+      "source_url": "https://doi.org/10.48550/arXiv.2305.13236",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 392
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:1907.06607",
+      "identity_tokens": [
+        "arXiv:1907.06607"
+      ],
+      "title": "Agglomerative Attention",
+      "reason": "要旨は「Agglomerative Attention」について、Neural networks using transformer-based architectures have recently demonstrated great power and flexibility in modeling sequences of many types. という内容で、主眼は応用・評価・学習・能力そのものであり、LLM推論の実行機構・メモリ・スケジューリング等への直接貢献は要旨に確認できない。",
+      "source_url": "https://arxiv.org/abs/1907.06607",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 394
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2107.01759",
+      "identity_tokens": [
+        "arXiv:2107.01759"
+      ],
+      "title": "Learning Geometric Combinatorial Optimization Problems using Self-attention and Domain Knowledge",
+      "reason": "要旨は「Learning Geometric Combinatorial Optimization Problems using Self-attention and Domain Knowledge」について、Combinatorial optimization problems (COPs) are an important research topic in various fields. と述べる。本件は自己注意を用いた幾何的組合せ最適化問題の学習であり、組合せ最適化応用で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2107.01759",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 395
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2111.14031",
+      "identity_tokens": [
+        "arXiv:2111.14031"
+      ],
+      "title": "FastTrees: Parallel Latent Tree-Induction for Faster Sequence Encoding",
+      "reason": "要旨は「FastTrees: Parallel Latent Tree-Induction for Faster Sequence Encoding」について、Inducing latent tree structures from sequential data is an emerging trend in the NLP research landscape today, largely popularized by recent methods such as Gumbel LSTM and Ordered Neurons (ON-LSTM). という内容で、主眼は応用・評価・学習・能力そのものであり、LLM推論の実行機構・メモリ・スケジューリング等への直接貢献は要旨に確認できない。",
+      "source_url": "https://arxiv.org/abs/2111.14031",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 396
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2306.14031",
+      "identity_tokens": [
+        "arXiv:2306.14031"
+      ],
+      "title": "Partitioning-Guided K-Means: Extreme Empty Cluster Resolution for Extreme Model Compression",
+      "reason": "要旨は「Partitioning-Guided K-Means: Extreme Empty Cluster Resolution for Extreme Model Compression」について、Compactness in deep learning can be critical to a model's viability in low-resource applications, and a common approach to extreme model compression is quantization. という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+      "source_url": "https://arxiv.org/abs/2306.14031",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 398
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2402.07200",
+      "identity_tokens": [
+        "arXiv:2402.07200"
+      ],
+      "title": "Outlier-Aware Training for Low-Bit Quantization of Structural Re-Parameterized Networks",
+      "reason": "要旨は「Outlier-Aware Training for Low-Bit Quantization of Structural Re-Parameterized Networks」について、Lightweight design of Convolutional Neural Networks (CNNs) requires co-design efforts in the model architectures and compression techniques. と述べる。本件は構造的再パラメータ化CNNの低ビット量子化に向けた外れ値配慮訓練であり、量子化推論に資するが対象はCNNでLLM推論への適用はないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2402.07200",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 399
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2402.12189",
+      "identity_tokens": [
+        "arXiv:2402.12189"
+      ],
+      "title": "Amplifying Training Data Exposure Through Fine-Tuning With Pseudo-Labeled Memberships",
+      "reason": "要旨は「Amplifying Training Data Exposure Through Fine-Tuning With Pseudo-Labeled Memberships」について、Neural language models (LMs) are vulnerable to training data extraction attacks due to data memorization. という内容で、主眼は応用・評価・学習・能力そのものであり、LLM推論の実行機構・メモリ・スケジューリング等への直接貢献は要旨に確認できない。",
+      "source_url": "https://arxiv.org/abs/2402.12189",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 400
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2407.19965",
+      "identity_tokens": [
+        "arXiv:2407.19965"
+      ],
+      "title": "Simply Trainable Nearest Neighbour Machine Translation with GPU Inference",
+      "reason": "要旨は「Simply Trainable Nearest Neighbour Machine Translation with GPU Inference」について、Nearest neighbor machine translation is a successful approach for fast domain adaption, which interpolates the pre-trained transformers with domain-specific token-level k-nearest-neighbor (kNN) retrieval without retraini という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+      "source_url": "https://arxiv.org/abs/2407.19965",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 402
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2410.17078",
+      "identity_tokens": [
+        "arXiv:2410.17078"
+      ],
+      "title": "FlowTracer: A Tool for Uncovering Network Path Usage Imbalance in AI Training Clusters",
+      "reason": "要旨は「FlowTracer: A Tool for Uncovering Network Path Usage Imbalance in AI Training Clusters」について、The increasing complexity of AI workloads, especially distributed Large Language Model (LLM) training, places significant strain on the networking infrastructure of parallel data centers and supercomputing systems. という内容で、主眼は応用・評価・学習・能力そのものであり、LLM推論の実行機構・メモリ・スケジューリング等への直接貢献は要旨に確認できない。",
+      "source_url": "https://arxiv.org/abs/2410.17078",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 403
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2410.22793",
+      "identity_tokens": [
+        "arXiv:2410.22793"
+      ],
+      "title": "Less is More: DocString Compression in Code Generation",
+      "reason": "要旨は「Less is More: DocString Compression in Code Generation」について、The widespread use of Large Language Models (LLMs) in software engineering has intensified the need for improved model and resource efficiency. と述べる。本件はコード生成におけるDocString（プロンプト）圧縮の実証研究で入力トークン削減＝LLM推論コスト削減に触れるが、達成した削減は約10％の評価研究であり推論機構の提案ではないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2410.22793",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 404
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.07114",
+      "identity_tokens": [
+        "arXiv:2503.07114"
+      ],
+      "title": "Sequential Function-Space Variational Inference via Gaussian Mixture Approximation",
+      "reason": "要旨は「Sequential Function-Space Variational Inference via Gaussian Mixture Approximation」について、Continual learning in neural networks aims to learn new tasks without forgetting old tasks. という内容で、主眼は応用・評価・学習・能力そのものであり、LLM推論の実行機構・メモリ・スケジューリング等への直接貢献は要旨に確認できない。",
+      "source_url": "https://arxiv.org/abs/2503.07114",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 406
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.00162",
+      "identity_tokens": [
+        "arXiv:2505.00162"
+      ],
+      "title": "Stochastic Subspace Descent Accelerated via Bi-fidelity Line Search",
+      "reason": "要旨は「Stochastic Subspace Descent Accelerated via Bi-fidelity Line Search」について、Efficient optimization remains a fundamental challenge across numerous scientific and engineering domains, especially when objective function and gradient evaluations are computationally expensive. と述べる。本件は確率的部分空間降下法という訓練用最適化手法であり、推論への適用はない（学習単独の高速化）ためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2505.00162",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 407
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.04658",
+      "identity_tokens": [
+        "arXiv:2505.04658"
+      ],
+      "title": "Cross-organ all-in-one parallel compressed sensing magnetic resonance imaging",
+      "reason": "要旨は「Cross-organ all-in-one parallel compressed sensing magnetic resonance imaging」について、Recent advances in deep learning-based parallel compressed sensing magnetic resonance imaging (p-CSMRI) have significantly improved reconstruction quality. という内容で、主眼は応用・評価・学習・能力そのものであり、LLM推論の実行機構・メモリ・スケジューリング等への直接貢献は要旨に確認できない。",
+      "source_url": "https://arxiv.org/abs/2505.04658",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 408
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2506.20333",
+      "identity_tokens": [
+        "arXiv:2506.20333"
+      ],
+      "title": "EAGLE: An Efficient Global Attention Lesion Segmentation Model for Hepatic Echinococcosis",
+      "reason": "要旨は「EAGLE: An Efficient Global Attention Lesion Segmentation Model for Hepatic Echinococcosis」について、Hepatic echinococcosis (HE) is a widespread parasitic disease in underdeveloped pastoral areas with limited medical resources. と述べる。本件は肝エキノコックス症の病変セグメンテーション向け効率的注意モデルであり、医療画像応用で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2506.20333",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 410
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2507.02264",
+      "identity_tokens": [
+        "arXiv:2507.02264"
+      ],
+      "title": "NLP4Neuro: Sequence-to-sequence learning for neural population decoding",
+      "reason": "要旨は「NLP4Neuro: Sequence-to-sequence learning for neural population decoding」について、Delineating how animal behavior arises from neural activity is a foundational goal of neuroscience. と述べる。本件は動物の神経活動から行動を復号する神経科学向けseq2seq学習（NLP4Neuro）であり、LLM推論システムとは無関係であるためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2507.02264",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 411
+    }
+  ],
+  "parent_run_key": "muse-20261212-discD-r02",
+  "chunk_index": 1,
+  "chunk_count": 4,
+  "source_record_count": 72
+}

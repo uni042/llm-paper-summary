@@ -1,0 +1,314 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261212-discD-r02::chunk-0002-of-0004",
+  "reference_main_sha": "914d9c40fc16e5698ce1700de3f1ed93601f254c",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2507.16478",
+      "identity_tokens": [
+        "arXiv:2507.16478"
+      ],
+      "title": "ACT: Bridging the Gap in Code Translation through Synthetic Data Generation & Adaptive Training",
+      "reason": "要旨は「ACT: Bridging the Gap in Code Translation through Synthetic Data Generation & Adaptive Training」について、Code translation is a crucial process in software development and migration projects, enabling interoperability between different programming languages and enhancing software adaptability and thus longevity. という内容で、主眼は応用・評価・学習・能力そのものであり、LLM推論の実行機構・メモリ・スケジューリング等への直接貢献は要旨に確認できない。",
+      "source_url": "https://arxiv.org/abs/2507.16478",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 412
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.00605",
+      "identity_tokens": [
+        "arXiv:2509.00605"
+      ],
+      "title": "Gated Associative Memory: A Parallel O(N) Architecture for Efficient Sequence Modeling",
+      "reason": "要旨は「Gated Associative Memory: A Parallel O(N) Architecture for Efficient Sequence Modeling」について、The Transformer architecture, underpinned by the self-attention mechanism, has become the de facto standard for sequence modeling tasks. という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+      "source_url": "https://arxiv.org/abs/2509.00605",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 414
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.17932",
+      "identity_tokens": [
+        "arXiv:2509.17932"
+      ],
+      "title": "Training-free Truthfulness Detection via Sparse MLP Value Vectors",
+      "reason": "要旨は「Training-free Truthfulness Detection via Sparse MLP Value Vectors」について、Large language models (LLMs) are prone to generating factually incorrect content, motivating methods for assessing truthfulness from internal model signals. と述べる。本件は疎なMLP値ベクトルによる真実性検出という解釈・検出手法であり、推論実行系への貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2509.17932",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 415
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.19943",
+      "identity_tokens": [
+        "arXiv:2509.19943"
+      ],
+      "title": "Interpreting ResNet-based CLIP via Neuron-Attention Decomposition",
+      "reason": "要旨は「Interpreting ResNet-based CLIP via Neuron-Attention Decomposition」について、We present a novel technique for interpreting the neurons in CLIP-ResNet by decomposing their contributions to the output into individual computation paths. と述べる。本件はResNetベースCLIPのニューロン注意分解という解釈可能性の研究であり、推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2509.19943",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 416
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.01528",
+      "identity_tokens": [
+        "arXiv:2510.01528"
+      ],
+      "title": "Towards Interpretable and Inference-Optimal COT Reasoning with Sparse Autoencoder-Guided Generation",
+      "reason": "要旨は「Towards Interpretable and Inference-Optimal COT Reasoning with Sparse Autoencoder-Guided Generation」について、We propose a novel method that leverages sparse autoencoders (SAEs) and clustering techniques to analyze the internal token representations of large language models (LLMs) and guide generations in mathematical reasoning  という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+      "source_url": "https://arxiv.org/abs/2510.01528",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 418
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.10969",
+      "identity_tokens": [
+        "arXiv:2510.10969"
+      ],
+      "title": "Bringing The Consistency Gap: Explicit Structured Memory for Interleaved Image-Text Generation",
+      "reason": "要旨は「Bringing The Consistency Gap: Explicit Structured Memory for Interleaved Image-Text Generation」について、Existing Vision Language Models (VLMs) often struggle to preserve logic, entity identity, and artistic style during extended, interleaved image-text interactions. という内容で、主眼は応用・評価・学習・能力そのものであり、LLM推論の実行機構・メモリ・スケジューリング等への直接貢献は要旨に確認できない。",
+      "source_url": "https://arxiv.org/abs/2510.10969",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 419
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.12369",
+      "identity_tokens": [
+        "arXiv:2510.12369"
+      ],
+      "title": "A Hierarchical Quantized Tokenization Framework for Task-Adaptive Graph Representation Learning",
+      "reason": "要旨は「A Hierarchical Quantized Tokenization Framework for Task-Adaptive Graph Representation Learning」について、Foundation models in language and vision benefit from a unified discrete token interface that converts raw inputs into sequences for scalable pre-training and inference. と述べる。本件はグラフ表現学習向け量子化トークン化フレームワークであり、グラフ応用でLLM推論への接続はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2510.12369",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 420
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.16061",
+      "identity_tokens": [
+        "arXiv:2511.16061"
+      ],
+      "title": "Change-of-Basis Pruning via Rotational Invariance",
+      "reason": "要旨は「Change-of-Basis Pruning via Rotational Invariance」について、Structured pruning removes entire neurons or channels, but its effectiveness depends on how importance is distributed across the representation space. という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+      "source_url": "https://arxiv.org/abs/2511.16061",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 422
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.00204",
+      "identity_tokens": [
+        "arXiv:2512.00204"
+      ],
+      "title": "Tree Matching Networks for Natural Language Inference: Parameter-Efficient Semantic Understanding via Dependency Parse Trees",
+      "reason": "要旨は「Tree Matching Networks for Natural Language Inference: Parameter-Efficient Semantic Understanding via Dependency Parse Trees」について、In creating sentence embeddings for Natural Language Inference (NLI) tasks, using transformer-based models like BERT leads to high accuracy, but require hundreds of millions of parameters. と述べる。本件は自然言語推論（NLI）向けツリーマッチングネットワークというNLPタスク用アーキテクチャであり、推論システムとは無関係であるためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2512.00204",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 423
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2512.00670",
+      "identity_tokens": [
+        "arXiv:2512.00670"
+      ],
+      "title": "EDIT: Early Diffusion Inference Termination for dLLMs Based on Dynamics of Training Gradients",
+      "reason": "要旨は「EDIT: Early Diffusion Inference Termination for dLLMs Based on Dynamics of Training Gradients」について、Diffusion-based large language models (dLLMs) refine token generations through iterative denoising, but answers often stabilize before all steps complete. と述べる。本件は拡散型LLM（dLLM）の反復デノイジングを、推論時に推論安定度を検出して早期終了させるEDITを提案し、生成品質を保ちながらデノイジングステップ＝推論計算量を削減する、推論実行そのものへの直接機構であるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2512.00670",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 424
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.09685",
+      "identity_tokens": [
+        "arXiv:2512.09685"
+      ],
+      "title": "Straggler Tolerant and Resilient DL Training on Homogeneous GPUs",
+      "reason": "要旨は「Straggler Tolerant and Resilient DL Training on Homogeneous GPUs」について、Despite the popularity of homogeneous GPU-based deep learning (DL) training, the prevalence, causes and impact of stragglers and the effectiveness of existing straggler mitigation approaches are still not well understood という内容で、主眼は応用・評価・学習・能力そのものであり、LLM推論の実行機構・メモリ・スケジューリング等への直接貢献は要旨に確認できない。",
+      "source_url": "https://arxiv.org/abs/2512.09685",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 426
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.13033",
+      "identity_tokens": [
+        "arXiv:2512.13033"
+      ],
+      "title": "Scaling Bidirectional Spans and Span Violations in Attention Mechanism",
+      "reason": "要旨は「Scaling Bidirectional Spans and Span Violations in Attention Mechanism」について、The canonical $O(N^2)$ Transformer remains the empirical performance frontier in sequence modeling, and its training can be further optimized by addressing geometric inefficiency. という内容だが、対象は汎用DNN／エッジ／一般的な効率化寄りで、LLM推論システムへの直接適用と効果の具体性が限られるため境界とする。",
+      "source_url": "https://arxiv.org/abs/2512.13033",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 427
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2512.19455",
+      "identity_tokens": [
+        "arXiv:2512.19455"
+      ],
+      "title": "SiamGPT: Quality-First Fine-Tuning for Stable Thai Text Generation",
+      "reason": "要旨は「SiamGPT: Quality-First Fine-Tuning for Stable Thai Text Generation」について、Open-weights large language models remain difficult to deploy for Thai due to unstable generation under complex instructions, despite strong English performance. という内容で、主眼は応用・評価・学習・能力そのものであり、LLM推論の実行機構・メモリ・スケジューリング等への直接貢献は要旨に確認できない。",
+      "source_url": "https://arxiv.org/abs/2512.19455",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 428
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:1803.04311",
+      "identity_tokens": [
+        "arXiv:1803.04311"
+      ],
+      "title": "Deep Learning in Mobile and Wireless Networking: A Survey",
+      "reason": "要旨は「Deep Learning in Mobile and Wireless Networking: A Survey」について、The rapid uptake of mobile devices and the rising popularity of mobile applications and services pose unprecedented demands on mobile and wireless networking infrastructure. という内容で、主眼は応用・評価・学習・能力そのものであり、LLM推論の実行機構・メモリ・スケジューリング等への直接貢献は要旨に確認できない。",
+      "source_url": "https://arxiv.org/abs/1803.04311",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 432
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2404.01318",
+      "identity_tokens": [
+        "arXiv:2404.01318"
+      ],
+      "title": "JailbreakBench: An Open Robustness Benchmark for Jailbreaking Large Language Models",
+      "reason": "要旨は「JailbreakBench: An Open Robustness Benchmark for Jailbreaking Large Language Models」について、Jailbreak attacks cause large language models (LLMs) to generate harmful, unethical, or otherwise objectionable content. という内容で、主眼は応用・評価・学習・能力そのものであり、LLM推論の実行機構・メモリ・スケジューリング等への直接貢献は要旨に確認できない。",
+      "source_url": "https://arxiv.org/abs/2404.01318",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 436
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2306.08385",
+      "identity_tokens": [
+        "arXiv:2306.08385"
+      ],
+      "title": "NodeFormer: A Scalable Graph Structure Learning Transformer for Node Classification",
+      "reason": "要旨は「NodeFormer: A Scalable Graph Structure Learning Transformer for Node Classification」について、Graph neural networks have been extensively studied for learning with inter-connected data. と述べる。本件はノード分類向けグラフTransformer（NodeFormer）というグラフ応用アーキテクチャであり、推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2306.08385",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 438
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2210.14179",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2210.14179"
+      ],
+      "title": "Practical Program Repair in the Era of Large Pre-trained Language Models",
+      "reason": "要旨は「Practical Program Repair in the Era of Large Pre-trained Language Models」について、Automated Program Repair (APR) aims to help developers automatically patch software bugs. という内容で、主眼は応用・評価・学習・能力そのものであり、LLM推論の実行機構・メモリ・スケジューリング等への直接貢献は要旨に確認できない。",
+      "source_url": "https://doi.org/10.48550/arXiv.2210.14179",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 439
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2105.04387",
+      "identity_tokens": [
+        "arXiv:2105.04387"
+      ],
+      "title": "Recent advances in deep learning based dialogue systems: a systematic survey",
+      "reason": "要旨は「Recent advances in deep learning based dialogue systems: a systematic survey」について、Dialogue systems are a popular natural language processing (NLP) task as it is promising in real-life applications. と述べる。本件は深層学習ベース対話システムの体系的サーベイであり、推論システムの機構への貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2105.04387",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 442
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2311.04892",
+      "identity_tokens": [
+        "arXiv:2311.04892"
+      ],
+      "title": "Bias Runs Deep: Implicit Reasoning Biases in Persona-Assigned LLMs",
+      "reason": "要旨は「Bias Runs Deep: Implicit Reasoning Biases in Persona-Assigned LLMs」について、Recent works have showcased the ability of LLMs to embody diverse personas in their responses, exemplified by prompts like 'You are Yoda. と述べる。本件はペルソナ付与LLMの暗黙的推論バイアスの分析であり、モデル能力・振る舞いの研究で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2311.04892",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 443
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:1706.03662",
+      "identity_tokens": [
+        "arXiv:1706.03662"
+      ],
+      "title": "Practical Gauss-Newton Optimisation for Deep Learning",
+      "reason": "要旨は「Practical Gauss-Newton Optimisation for Deep Learning」について、We present an efficient block-diagonal ap- proximation to the Gauss-Newton matrix for feedforward neural networks. という内容で、主眼は応用・評価・学習・能力そのものであり、LLM推論の実行機構・メモリ・スケジューリング等への直接貢献は要旨に確認できない。",
+      "source_url": "https://arxiv.org/abs/1706.03662",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T07:25:00+09:00",
+      "last_checked_at": "2026-12-12T07:25:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 444
+    }
+  ],
+  "parent_run_key": "muse-20261212-discD-r02",
+  "chunk_index": 2,
+  "chunk_count": 4,
+  "source_record_count": 72
+}
