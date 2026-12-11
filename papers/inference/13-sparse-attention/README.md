@@ -23,7 +23,7 @@
 - [11-llm-serving-scheduling-disaggregation](../11-llm-serving-scheduling-disaggregation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（278本）
+## 自動生成の論文一覧（279本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/13-sparse-attention/)
 
@@ -41,7 +41,7 @@
   前世代GLM-4.5の3550億/320億活性と比較すると、総容量を増やしながら毎トークンの計算増加を限定する設計である。論文は長系列の注意計算で約1.5〜2倍の削減効果を述べるが、これは全システムの要求処理率が一律2倍になるという意味ではない。
 
 - **2026-03 · [IndexCache: Accelerating Sparse Attention via Cross-Layer Index Reuse](2026-2603.12201-indexcache-cross-layer-index-reuse.md)**  
-  実装：✓ ・ リポジトリ内被引用：41  
+  実装：✓ ・ リポジトリ内被引用：42  
   各層で繰り返す疎注意のトークン選択を一部の層だけで計算し、後続層に再利用する。30B DSAモデルの200K文脈でインデクサ計算を75%削減し、プリフィルを1.82倍、デコードを1.48倍高速化した。
 
 - **2026-08 · [On the Design of Qwen3.8-Next Architecture: Evaluation, Efficiency, and Training Stability](2026-2608.30320-on-the-design-of-qwen3-8-next-architecture-evaluation-efficiency-and-tra.md)**  
@@ -60,13 +60,13 @@
   実装：[✓](https://github.com/Tencent-Hunyuan/HiLS-Attention) ・ リポジトリ内被引用：11  
   本論文の階層ランドマーク疎注意（Hierarchical Landmark Sparse 注意機構、HiLS-注意機構）は、全注意であるチャンクが受ける指数化注意重みの合計を近似するため、各チャンク末尾のランドマークトークンから「圧縮鍵」と「エントロピーバイアス」を作る。
 
+- **2026-09 · [FlashLoop: Fast and Memory-Efficient Looped Transformers via Lazy Updates](2026-2609.29812-flashloop-fast-and-memory-efficient-looped-transformers-via-lazy-updates.md)**  
+  実装：[✓](https://github.com/Superone77/FlashLoop) ・ リポジトリ内被引用：10  
+  ループ型Transformerで、変化の大きいトークンと注意列だけを再計算し、ループ間のKV残差を量子化する学習不要の推論基盤で、精度をほぼ保ち高速化1.64倍とメモリ6分の1を達成した。
+
 - **2026-01 · [From Prefix Cache to Fusion RAG Cache: Accelerating LLM Inference in Retrieval-Augmented Generation](2026-2601.12904-from-prefix-cache-to-fusion-rag-cache-accelerating-llm-inference-in-retr.md)**  
   実装：✓ ・ リポジトリ内被引用：10  
   検索拡張生成（Retrieval-Augmented Generation; RAG）では、質問に関連する文書片を多数連結して言語モデルへ渡す。通常の全文注意では文書片を一度に事前入力処理するため、互いの文脈を利用できる反面、検索片が増えると初回トークン待ち時間（Time to First Token; TTFT）が長くなる。
-
-- **2026-09 · [FlashLoop: Fast and Memory-Efficient Looped Transformers via Lazy Updates](2026-2609.29812-flashloop-fast-and-memory-efficient-looped-transformers-via-lazy-updates.md)**  
-  実装：[✓](https://github.com/Superone77/FlashLoop) ・ リポジトリ内被引用：9  
-  ループ型Transformerで、変化の大きいトークンと注意列だけを再計算し、ループ間のKV残差を量子化する学習不要の推論基盤で、精度をほぼ保ち高速化1.64倍とメモリ6分の1を達成した。
 
 - **2026-03 · [FlashPrefill: Instantaneous Pattern Discovery and Thresholding for Ultra-Fast Long-Context Prefilling](2026-2603.06199-flashprefill-instantaneous-pattern-discovery-and-thresholding-for-ultra-.md)**  
   実装：[✓](https://github.com/qhfan/FlashPrefill) ・ リポジトリ内被引用：9  
@@ -220,6 +220,14 @@
   実装：✓ ・ リポジトリ内被引用：1  
   過去のインデクサスコアの指数移動平均で重要ブロックを予測し、探索と層別予算で鮮度と配分を保ちながら、スパース注意のインデクサ入力自体を疎にする学習不要の方式。
 
+- **2026-10 · [QUILT: Rethinking Sparse-Attention Prefill through Shared Query Execution](2026-2610.11134-quilt-rethinking-sparse-attention-prefill-through-shared-query-execution.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  隣接クエリが重なって選ぶKVを、集合分解SCSDとパイプライン実行、カスケード共有、タイル対応処理によって一度だけ読み込んで共有し、疎注意プリフィルの重複したデータ移動と逆量子化を取り除くカーネル実行方式。
+
+- **2026-10 · [PageWeaver: KV-Guided Query Unions for Sparse Attention](2026-2610.11201-pageweaver-kv-guided-query-unions-for-sparse-attention.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  疎注意の選択集合を変えず、選んだページの重なりでクエリの実行グループを組み替える実行設計で、H200では基礎実行が幾何平均1.70倍、オンライン組み替えが対象呼出しを3.26から7.66パーセント速め、モデル全体でも7.88から14.36パーセントの向上を得た。
+
 - **2026-10 · [Jet-QSparse: Accelerating Agentic LLM Inference with 4-Bit Sparse Attention](2026-2611.01022-jet-qsparse-accelerating-agentic-llm-inference-with-4-bit-sparse-attenti.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   全履歴を四ビットで保持し毎ステップ全キーを四ビット演算で走査して重い塊だけを高精度で集約する学習なしの注意で、六十四ブロック時に文脈十二万八千・同時要求十六で生成一・九四倍高速化と収容量二・五八倍以上を、百二十八ブロック時には四モデル五課題で検出可能な精度低下なしを報告した。
@@ -354,6 +362,10 @@
 
 ### 直近12か月・未被引用（2026-01〜2026-12）
 
+- **2026-12 · [Sieve: Adaptive Late Materialization of FP8 KV for Sparse-Attention Prefill](2026-2612.11674-sieve-adaptive-late-materialization-of-fp8-kv-for-sparse-attention-prefi.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  エージェント型追記プリフィルの重複参照に着目し、GPU上の適応的Union/Extent選択と持続カーネル内でのFP8→BF16遅延実体化隠蔽により、ビット完全一致のまま平均1.32倍・追記ステップ1.43倍高速化を実現。
+
 - **2026-12 · [PickPack: Scaling Context Extension To Millions Of Tokens With Sparse Attention](2026-2612.01902-pickpack-scaling-context-extension-to-millions-of-tokens-with-sparse-att.md)**  
   実装：[✓](https://github.com/skylight-org/PickPack) ・ リポジトリ内被引用：0  
   相対位置を学習窓へ写すPackと、写像下のスコアで遠方キーブロックをその場で飛ばすPickを1回の注意パスで合成する、学習不要の文脈拡張。疎化が注意のエントロピー上昇を抑えて拡張精度自体を上げることを示し、400万トークン（学習窓の16倍）でも公開レシピを11.6ポイント上回る精度と最大1.2倍の高速化を両立した。
@@ -454,10 +466,6 @@
   実装：✓ ・ リポジトリ内被引用：0  
   連続拡散の言語モデルの長さ外挿へ、局所の窓と遠方の要約と内容検索を一つの注意に統合し、位置の再配置と条件付け注意の補正と段階に応じた窓を組み合わせる学習不要の方式で、中規模基盤の生成長八千でパープレキシティを百六十五・九三から三十二・一三へ、繰り返し率を七・七パーセントから一・二パーセントへ下げたと報告した。
 
-- **2026-10 · [QUILT: Rethinking Sparse-Attention Prefill through Shared Query Execution](2026-2610.11134-quilt-rethinking-sparse-attention-prefill-through-shared-query-execution.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  隣接クエリが重なって選ぶKVを、集合分解SCSDとパイプライン実行、カスケード共有、タイル対応処理によって一度だけ読み込んで共有し、疎注意プリフィルの重複したデータ移動と逆量子化を取り除くカーネル実行方式。
-
 - **2026-10 · [Prism Attention: Proposal-Refined Index Sharing Mechanism for Efficient LLMs Inference](2026-2610.22985-prism-attention-proposal-refined-index-sharing-mechanism-for-efficient-l.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   層間でずれる重要トークンは元の選択範囲の境界付近に集中するという観測を使い、提案層が広げた候補プールの中で後段層が自分の上位トークンを安く選び直すスパース注意で、静的なインデックス共有の精度劣化を抑える手法。
@@ -465,10 +473,6 @@
 - **2026-10 · [Prefilling-dLLM v2: Learned Chunk Routing for Long-Context Diffusion Language Models](2026-2610.17868-prefilling-dllm-v2-learned-chunk-routing-for-long-context-diffusion-lang.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   拡散言語モデルの各チャンク末尾に本来のマスクトークンを置いて要約を作らせ、継続学習で遠隔チャンクの選択を学ばせるスパース注意を提案した研究。
-
-- **2026-10 · [PageWeaver: KV-Guided Query Unions for Sparse Attention](2026-2610.11201-pageweaver-kv-guided-query-unions-for-sparse-attention.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  疎注意の選択集合を変えず、選んだページの重なりでクエリの実行グループを組み替える実行設計で、H200では基礎実行が幾何平均1.70倍、オンライン組み替えが対象呼出しを3.26から7.66パーセント速め、モデル全体でも7.88から14.36パーセントの向上を得た。
 
 - **2026-10 · [OpenAttention: One Percent Is Enough with Tail Proxies](2026-2610.30951-openattention-one-percent-is-enough-with-tail-proxies.md)**  
   実装：[✓](https://github.com/hyunwoo137/OpenAttention) ・ リポジトリ内被引用：0  

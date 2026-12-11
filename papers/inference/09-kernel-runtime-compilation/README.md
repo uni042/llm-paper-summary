@@ -204,6 +204,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：[✓](https://wang-qitong.github.io/SparseDecoding) ・ リポジトリ内被引用：1  
   枝刈りの較正を固定文からモデル自身の生成トークン（生成段階のみ）へ替えることで長文生成の品質劣化を抑え、ビットマスク走査の生成向け疎カーネルで最大1.48倍の復号高速化を得た。
 
+- **2026-10 · [Causal Attention on CPU: A Cache-Aware and Load-Balanced Scheduling Kernel for Prefill](2026-2610.38809-causal-attention-on-cpu-a-cache-aware-and-load-balanced-scheduling-kerne.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  CPUのL3とL2キャッシュへ注意のループ構造を合わせ、因果マスクで生じるスレッド間の負荷不均衡を費用優先の共有キューで均すことで、長文脈プリフィルのCPU注意カーネルを最大2.01倍速くしTTFTを最大1.74倍改善する方式。
+
 - **2026-09 · [Routing Should Pay for Itself: Sparse Supervision for Economical LLM Routing](2026-2609.37402-routing-should-pay-for-itself-sparse-supervision-for-economical-llm-rout.md)**  
   実装：[✓](https://github.com/LAMDA-Model-Reuse/SaveRouter) ・ リポジトリ内被引用：1  
   LLMの品質と推論単価はモデルごとに異なるため、容易な問い合わせを小型・安価なモデルへ送り、難しい問い合わせを高性能モデルへ送れば総費用を下げられる。しかし、どの問い合わせにどのモデルが適するかを学習するには、通常は大量の過去問い合わせに複数モデルを実行し、品質の教師信号を取得する必要がある。従来方式で最も早い損益分岐は11,500件である。
@@ -581,10 +585,6 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-10 · [Cleave: Scaling Tensor Program Optimization via Decoupled Algebraic Search and Operator Scheduling](2026-2610.07742-cleave-scaling-tensor-program-optimization-via-decoupled-algebraic-searc.md)**  
   実装：[✓](https://github.com/nyu-systems/cleave) ・ リポジトリ内被引用：0  
   形状を記号化して代数変換の探索をスケジューリングから分離し、反復タイリングと水平融合で複数リダクションを含むグラフを自動で融合カーネル化するコンパイラ。手書き注意カーネル級の最適化を自動生成する。
-
-- **2026-10 · [Causal Attention on CPU: A Cache-Aware and Load-Balanced Scheduling Kernel for Prefill](2026-2610.38809-causal-attention-on-cpu-a-cache-aware-and-load-balanced-scheduling-kerne.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  CPUのL3とL2キャッシュへ注意のループ構造を合わせ、因果マスクで生じるスレッド間の負荷不均衡を費用優先の共有キューで均すことで、長文脈プリフィルのCPU注意カーネルを最大2.01倍速くしTTFTを最大1.74倍改善する方式。
 
 - **2026-10 · [Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement](2026-2612.02459-born-attention-is-linear-exact-sub-quadratic-attention-and-constant-stat.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

@@ -35,10 +35,15 @@
   "selection_reason": "NVFP4形式のKVキャッシュをHopperのFP8テンソルコアで実行するBiTonicを提案し、固定スケールの数値準備・オンラインページングパッキング・レジスタ直接K再構成で逆量子化コストを抑え、vLLM統合でBF16 KV比1.83〜2.07倍の出力スループットを示しており、KVキャッシュ量子化の実行機構への直接貢献が確認できるためacceptとした。",
   "semantic_scholar_id": "f4c77bf1860e5f7556803dec1a3e585ce7db54ed",
   "source_url": "https://arxiv.org/abs/2612.13790",
-  "status": "ready",
+  "status": "superseded",
   "title": "BiTonic: Unlocking NVFP4 KV Cache for Long-Context LLM Decoding on FP8 Tensor Cores",
   "type": "research",
   "venue": null,
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-11T17:59:37+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/07-kv-cache-optimization-compression/2026-2612.13790-bitonic-unlocking-nvfp4-kv-cache-for-long-context-llm-decoding-on-fp8-te.md",
+  "represented_canonical_id": "arXiv:2612.13790",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

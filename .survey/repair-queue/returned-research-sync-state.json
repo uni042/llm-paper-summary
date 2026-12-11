@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "cbe8085ebb912a1677bb26f76870cb79fbb814b7",
+  "base_commit": "1b4ad92fdc8e969558a46db26f204077e2fe3f69",
   "last_full_scan_at": "2026-12-11T04:16:13+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -2678,6 +2678,11 @@
     "2026-2612.09566-eaar-reliability-controlled-verification-for-visual-autoregressive-specu.json",
     "2026-2612.09588-mflashkv-llm-model-and-storage-infrastructure-co-design-for-high-perform.json",
     "2026-2612.09817-cmoe-coarse-grained-structured-sparsity-in-llms-for-efficient-compute-an.json",
+    "2026-2612.10105-gala-global-amortized-latent-attention-for-kv-cache-compression.json",
+    "2026-2612.10360-a-memory-you-can-t-recall-is-no-memory-at-all-memento-for-query-agnostic.json",
+    "2026-2612.11674-sieve-adaptive-late-materialization-of-fp8-kv-for-sparse-attention-prefi.json",
+    "2026-2612.12029-rearchitecting-the-kv-cache-for-on-cpu-llm-serving.json",
+    "2026-2612.13790-bitonic-unlocking-nvfp4-kv-cache-for-long-context-llm-decoding-on-fp8-te.json",
     "2026-2612.13878-myla-maximizing-yield-on-lean-hardware-for-resource-constrained-moe-infe.json",
     "2026-2612.14202-unifying-mixed-precision-kv-cache-policies-for-llm-serving-with-allotrop.json",
     "2026-2612.14213-tess-template-enhanced-speculative-sampling-for-high-performance-llm-inf.json",
@@ -64769,6 +64774,51 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2612.10105": {
+      "order": [
+        "2026-12-11T17:56:42+00:00",
+        "2026-2612.10105-gala-global-amortized-latent-attention-for-kv-cache-compression.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.10360": {
+      "order": [
+        "2026-12-11T17:56:45+00:00",
+        "2026-2612.10360-a-memory-you-can-t-recall-is-no-memory-at-all-memento-for-query-agnostic.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.11674": {
+      "order": [
+        "2026-12-11T17:56:48+00:00",
+        "2026-2612.11674-sieve-adaptive-late-materialization-of-fp8-kv-for-sparse-attention-prefi.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.12029": {
+      "order": [
+        "2026-12-11T17:56:52+00:00",
+        "2026-2612.12029-rearchitecting-the-kv-cache-for-on-cpu-llm-serving.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.13790": {
+      "order": [
+        "2026-12-11T17:56:55+00:00",
+        "2026-2612.13790-bitonic-unlocking-nvfp4-kv-cache-for-long-context-llm-decoding-on-fp8-te.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -81110,6 +81160,21 @@
     "arxiv:2612.15197": [
       "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.15197-unifiedkv-cross-phase-kv-pooling-for-disaggregated-sparse-llm-serving.md",
       "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.15197-unifiedkv-cross-phase-kv-pooling-for-disaggregated-sparse-llm-serving.md"
+    ],
+    "arxiv:2612.10105": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2612.10105-gala-global-amortized-latent-attention-for-kv-cache-compression.md"
+    ],
+    "arxiv:2612.10360": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2612.10360-a-memory-you-can-t-recall-is-no-memory-at-all-memento-for-query-agnostic.md"
+    ],
+    "arxiv:2612.11674": [
+      "papers/inference/13-sparse-attention/2026-2612.11674-sieve-adaptive-late-materialization-of-fp8-kv-for-sparse-attention-prefi.md"
+    ],
+    "arxiv:2612.12029": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2612.12029-rearchitecting-the-kv-cache-for-on-cpu-llm-serving.md"
+    ],
+    "arxiv:2612.13790": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2612.13790-bitonic-unlocking-nvfp4-kv-cache-for-long-context-llm-decoding-on-fp8-te.md"
     ]
   }
 }
