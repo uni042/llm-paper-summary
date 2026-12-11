@@ -1,0 +1,1233 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "antigravity-local",
+  "run_key": "antigravity-20261212-0233-r01",
+  "reference_main_sha": "e13e29e030fbc1bf4d367eefa1281f5f219c5674",
+  "record_count": 71,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.17084",
+      "identity_tokens": [
+        "id:arXiv:2612.17084",
+        "url:https://arxiv.org/abs/2612.17084"
+      ],
+      "title": "Fixed Memory, Long Context: Semantic Gravity Fields for Unmodified Language Models",
+      "reason": "SGF introduces a training-free fixed-19MB KV cache replacement with disk-backed orbital recall scaling unmodified LLMs to 4M tokens.",
+      "source_url": "https://arxiv.org/abs/2612.17084",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.17080",
+      "identity_tokens": [
+        "id:arXiv:2612.17080",
+        "url:https://arxiv.org/abs/2612.17080"
+      ],
+      "title": "LoopExit: Prefill Early Exit with Cache Sharing for Looped Transformers",
+      "reason": "LoopExit exits looped-Transformer prefill midway and shares midpoint KV caches with reverse-paired Coda layers to cut prefill compute and persistent KV nearly in half.",
+      "source_url": "https://arxiv.org/abs/2612.17080",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16402",
+      "identity_tokens": [
+        "id:arXiv:2612.16402",
+        "url:https://arxiv.org/abs/2612.16402"
+      ],
+      "title": "Joint KV Cache Scheduling and Resource Allocation for Collaborative LLM Inference in Wireless Edge Networks",
+      "reason": "Formulates multi-client KV-cache collaborative LLM inference over wireless edge networks with QoS-aware greedy alternating scheduling and resource allocation.",
+      "source_url": "https://arxiv.org/abs/2612.16402",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16393",
+      "identity_tokens": [
+        "id:arXiv:2612.16393",
+        "url:https://arxiv.org/abs/2612.16393"
+      ],
+      "title": "CoRoll: Fast and Memory-Efficient Mixed-Version Rollout for Asynchronous RL Post-Training",
+      "reason": "CoRoll batches mixed-policy-version trajectories during asynchronous RL rollout using a dense anchor plus sparse BF16 weight-delta reconstruction kernels.",
+      "source_url": "https://arxiv.org/abs/2612.16393",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16389",
+      "identity_tokens": [
+        "id:arXiv:2612.16389",
+        "url:https://arxiv.org/abs/2612.16389"
+      ],
+      "title": "Trans-KV: Geometry-Decoupled Dual-Regime Streaming Quantization for Heterogeneous Long-Context KV Caches",
+      "reason": "Trans-KV proposes geometry-decoupled streaming KV-cache quantization with blockwise KV alignment and query-guided bit allocation across dense and MoE models.",
+      "source_url": "https://arxiv.org/abs/2612.16389",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16326",
+      "identity_tokens": [
+        "id:arXiv:2612.16326",
+        "url:https://arxiv.org/abs/2612.16326"
+      ],
+      "title": "Beyond Isolated Speedups: Agentic Co-Optimization for VLM Inference",
+      "reason": "Agent4FastVLM co-optimizes visual-token reduction, pruning, quantization, and KV/runtime settings for end-to-end quality-constrained VLM inference.",
+      "source_url": "https://arxiv.org/abs/2612.16326",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.16323",
+      "identity_tokens": [
+        "id:arXiv:2612.16323",
+        "url:https://arxiv.org/abs/2612.16323"
+      ],
+      "title": "ForceEdit: Scaling Multi-Turn Image Editing to 1,000 Turns",
+      "reason": "ForceEdit targets multi-turn pixel-space diffusion image editing stability via LoRA bias subtraction and anchor blending rather than LLM inference systems.",
+      "source_url": "https://arxiv.org/abs/2612.16323",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16243",
+      "identity_tokens": [
+        "id:arXiv:2612.16243",
+        "url:https://arxiv.org/abs/2612.16243"
+      ],
+      "title": "KVCC: Compiling KV Cache Optimizations into Production Inference Engines",
+      "reason": "KVCC provides a DSL, compiler, and plugin runtime that compiles PyTorch-like KV-cache optimizations into unmodified vLLM and SGLang engines.",
+      "source_url": "https://arxiv.org/abs/2612.16243",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16206",
+      "identity_tokens": [
+        "id:arXiv:2612.16206",
+        "url:https://arxiv.org/abs/2612.16206"
+      ],
+      "title": "Coordinated KV Cache Residency and Adaptive Prefix Eviction for Agentic LLM Serving",
+      "reason": "CoRE and APP manage globally shared multi-instance KV blocks, duplicate reclamation, and adaptive prefix eviction for agentic LLM serving.",
+      "source_url": "https://arxiv.org/abs/2612.16206",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16196",
+      "identity_tokens": [
+        "id:arXiv:2612.16196",
+        "url:https://arxiv.org/abs/2612.16196"
+      ],
+      "title": "BraidKV: Bandwidth-Demand-Aware KV Cache Placement for Agentic LLM Serving",
+      "reason": "BraidKV splits KV blocks across HBM, DRAM, and SSD by per-request loading-time budgets under layerwise overlap to eliminate GPU stalls in agentic serving.",
+      "source_url": "https://arxiv.org/abs/2612.16196",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16914",
+      "identity_tokens": [
+        "id:arXiv:2612.16914",
+        "url:https://arxiv.org/abs/2612.16914"
+      ],
+      "title": "StackEvolve: Autonomous Optimization of AI Systems with Coding Agents",
+      "reason": "StackEvolve coordinates coding agents with four verification gates to autonomously optimize distributed AI serving (vLLM) and RL (verl/Slime) stacks.",
+      "source_url": "https://arxiv.org/abs/2612.16914",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16478",
+      "identity_tokens": [
+        "id:arXiv:2612.16478",
+        "url:https://arxiv.org/abs/2612.16478"
+      ],
+      "title": "Outlier-Preserved Quantization for Speculative Decoding",
+      "reason": "OPQSpec performs acceptance-oriented mixed-precision draft quantization and overlapped pre-verification for speculative decoding.",
+      "source_url": "https://arxiv.org/abs/2612.16478",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.16102",
+      "identity_tokens": [
+        "id:arXiv:2612.16102",
+        "url:https://arxiv.org/abs/2612.16102"
+      ],
+      "title": "Don't Waste Tokens: Relaxed Resampling Speculative Decoding (RRSD) for Autoregressive Image Generation",
+      "reason": "RRSD relaxes speculative resampling using visual codebook similarity for autoregressive image generation (LlamaGen-XL/Lumina-mGPT) rather than text LLMs.",
+      "source_url": "https://arxiv.org/abs/2612.16102",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.17137",
+      "identity_tokens": [
+        "id:arXiv:2612.17137",
+        "url:https://arxiv.org/abs/2612.17137"
+      ],
+      "title": "Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU",
+      "reason": "HBFetch stores MoE experts in High-Bandwidth Flash and migrates active experts to HBM via GPU-triggered copy lists overlapped with layer execution.",
+      "source_url": "https://arxiv.org/abs/2612.17137",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.17007",
+      "identity_tokens": [
+        "id:arXiv:2612.17007",
+        "url:https://arxiv.org/abs/2612.17007"
+      ],
+      "title": "Deadline-Aware LLM-Assisted Task Offloading for Multi-access Edge Computing",
+      "reason": "Applies an LLM with deadline fallback as a Multi-access Edge Computing task-offloading controller rather than optimizing LLM inference infrastructure.",
+      "source_url": "https://arxiv.org/abs/2612.17007",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16928",
+      "identity_tokens": [
+        "id:arXiv:2612.16928",
+        "url:https://arxiv.org/abs/2612.16928"
+      ],
+      "title": "Dual-Column Tensor Parallelism for MoE Inference",
+      "reason": "DualCol TP partitions MoE up- and down-projections column-wise to preserve GEMM contraction dimensions and overlap communication across batch sizes.",
+      "source_url": "https://arxiv.org/abs/2612.16928",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16457",
+      "identity_tokens": [
+        "id:arXiv:2612.16457",
+        "url:https://arxiv.org/abs/2612.16457"
+      ],
+      "title": "Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving",
+      "reason": "Unison dynamically schedules compute-network bandwidth between active inference traffic and replica weight transfers to maximize joint TTFT/TPOT SLO attainment.",
+      "source_url": "https://arxiv.org/abs/2612.16457",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16214",
+      "identity_tokens": [
+        "id:arXiv:2612.16214",
+        "url:https://arxiv.org/abs/2612.16214"
+      ],
+      "title": "FleetRSI: Scaling Recursive Self-Improvement for LLM Serving via Agent-GPU Disaggregation",
+      "reason": "FleetRSI disaggregates coding-agent exploration from GPU execution and speculatively validates candidates to scale recursive self-improvement of LLM serving engines.",
+      "source_url": "https://arxiv.org/abs/2612.16214",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16000",
+      "identity_tokens": [
+        "id:arXiv:2612.16000",
+        "url:https://arxiv.org/abs/2612.16000"
+      ],
+      "title": "SwiftReboot: Fast LLM Inference Engine Restart through Fine-Grained Resource Reuse",
+      "reason": "SwiftReboot externalizes SGLang engine resource ownership for attribute-level reuse and standby processes, accelerating serving engine restarts by 7.1-8.3x.",
+      "source_url": "https://arxiv.org/abs/2612.16000",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.15982",
+      "identity_tokens": [
+        "id:arXiv:2612.15982",
+        "url:https://arxiv.org/abs/2612.15982"
+      ],
+      "title": "Refit: Model- and Workload-Driven Reconfiguration of Cross-Vendor Clusters for Cost-Efficient LLM Serving",
+      "reason": "Refit jointly optimizes accelerator chip counts and interconnect upgrades/downgrades on cross-vendor clusters for cost-efficient LLM serving.",
+      "source_url": "https://arxiv.org/abs/2612.15982",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.16993",
+      "identity_tokens": [
+        "id:arXiv:2612.16993",
+        "url:https://arxiv.org/abs/2612.16993"
+      ],
+      "title": "From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM",
+      "reason": "Formal Verus verification case study of MoE inference components in nano-vLLM; software-verification methodology rather than inference performance optimization.",
+      "source_url": "https://arxiv.org/abs/2612.16993",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16088",
+      "identity_tokens": [
+        "id:arXiv:2612.16088",
+        "url:https://arxiv.org/abs/2612.16088"
+      ],
+      "title": "Alcor: CPU-Assisted Hot-Expert Load Balancing for Distributed MoE Inference",
+      "reason": "Alcor offloads skewed hot-expert branches in expert-parallel MoE decoding to node-local CPUs via shared-memory handoff and overlapped CPU-cache warmup.",
+      "source_url": "https://arxiv.org/abs/2612.16088",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16084",
+      "identity_tokens": [
+        "id:arXiv:2612.16084",
+        "url:https://arxiv.org/abs/2612.16084"
+      ],
+      "title": "APRO-MoE: Adaptive Precision Offloading for Efficient SSD-backed MoE Serving",
+      "reason": "APRO-MoE stores nested low-precision expert bases in memory and fetches only precision-upgrade refinements from SSD using gating-weight priority caching.",
+      "source_url": "https://arxiv.org/abs/2612.16084",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16864",
+      "identity_tokens": [
+        "id:arXiv:2612.16864",
+        "url:https://arxiv.org/abs/2612.16864"
+      ],
+      "title": "Tree-MSA: Eliminating Prefix Recomputation in Production-Scale Agent RL with MiniMax Sparse Attention",
+      "reason": "Tree-MSA packs branching agent-RL prefix trees for MiniMax Sparse Attention with balanced indexer scans and overlapped sparse block selection.",
+      "source_url": "https://arxiv.org/abs/2612.16864",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.16421",
+      "identity_tokens": [
+        "id:arXiv:2612.16421",
+        "url:https://arxiv.org/abs/2612.16421"
+      ],
+      "title": "Beyond the Headers: Execution-Tested Hardware Documentation for Coding Agents",
+      "reason": "Hardware Awareness Benchmark and Alloy execution-tested primitive catalog help coding agents write kernels for emerging accelerators, focusing on agent tooling.",
+      "source_url": "https://arxiv.org/abs/2612.16421",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.15818",
+      "identity_tokens": [
+        "id:arXiv:2612.15818",
+        "url:https://arxiv.org/abs/2612.15818"
+      ],
+      "title": "Healing Unlocks Deep Cross-Layer KV Cache Compression",
+      "reason": "Uses frozen-weight output/hidden distillation (healing) to train linear encoders/decoders compressing 16-layer KV-cache blocks up to 47x.",
+      "source_url": "https://arxiv.org/abs/2612.15818",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.15798",
+      "identity_tokens": [
+        "id:arXiv:2612.15798",
+        "url:https://arxiv.org/abs/2612.15798"
+      ],
+      "title": "Beyond the Homogeneity Wall: A System-Level Perspective on Emerging Accelerators for Heterogeneous Agent Serving Clusters",
+      "reason": "QuettaSim provides a cluster-scale LLM/agent serving simulator calibrated across 16 device types to evaluate PD/AF/PDAF disaggregation and 100+ accelerators.",
+      "source_url": "https://arxiv.org/abs/2612.15798",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.14951",
+      "identity_tokens": [
+        "id:arXiv:2612.14951",
+        "url:https://arxiv.org/abs/2612.14951"
+      ],
+      "title": "SmartNIC-Accelerated Object Access for Distributed NVMe Storage",
+      "reason": "CONVA offloads network-to-NVMe object translation and scheduling onto a SmartNIC to eliminate host CPU overhead for distributed MoE inference and storage.",
+      "source_url": "https://arxiv.org/abs/2612.14951",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.13933",
+      "identity_tokens": [
+        "id:arXiv:2612.13933",
+        "url:https://arxiv.org/abs/2612.13933"
+      ],
+      "title": "Scalable Rollout Generation for Generative Driving Simulators",
+      "reason": "Speculative Rendering speculates autonomous-driving sensor simulation frames during GRPO post-training, specific to generative driving simulators.",
+      "source_url": "https://arxiv.org/abs/2612.13933",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.13120",
+      "identity_tokens": [
+        "id:arXiv:2612.13120",
+        "url:https://arxiv.org/abs/2612.13120"
+      ],
+      "title": "vla-hip: Real-Time Vision-Language-Action Inference on an AMD APU with HIP Kernels and Reference-Gated Numerics",
+      "reason": "vla-hip builds a HIP inference engine for 11 robotics VLA policies on an AMD integrated GPU; strong kernel numerics engineering but robotics-policy specific.",
+      "source_url": "https://arxiv.org/abs/2612.13120",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.10981",
+      "identity_tokens": [
+        "id:arXiv:2612.10981",
+        "url:https://arxiv.org/abs/2612.10981"
+      ],
+      "title": "Auditing and Extending Constant-Memory Hybrid Reasoning Models: Theory, Intervention-Based Diagnostics, and Transactional Serving on EdgeRock-4B",
+      "reason": "Audits EdgeRock-4B constant-memory hybrid reasoning architecture with theoretical binding probes and H100 transactional serving throughput measurements.",
+      "source_url": "https://arxiv.org/abs/2612.10981",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.27080",
+      "identity_tokens": [
+        "id:arXiv:2607.27080",
+        "url:https://arxiv.org/abs/2607.27080"
+      ],
+      "title": "MemSecBench: Tracking Agent Memory Poisoning from Persistence to Consequence and Repair",
+      "reason": "MemSecBench benchmarks long-term agent memory poisoning security and repair rather than LLM inference or serving system efficiency.",
+      "source_url": "https://arxiv.org/abs/2607.27080",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.24595",
+      "identity_tokens": [
+        "id:arXiv:2606.24595",
+        "url:https://arxiv.org/abs/2606.24595"
+      ],
+      "title": "MemAudit: Auditing Long-Term Agent Memory via Hidden User-State Recovery",
+      "reason": "MemAudit/MEMPROBE evaluates post-interaction hidden user-state leakage from agent memory artifacts rather than runtime or serving performance.",
+      "source_url": "https://arxiv.org/abs/2606.24595",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2504.19413-mem0-building-production-ready-ai-agents-with-scalable-long-term-memory.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.01287",
+      "identity_tokens": [
+        "id:arXiv:2606.01287",
+        "url:https://arxiv.org/abs/2606.01287"
+      ],
+      "title": "Beyond Visual Memory: Mechanistic Diagnostics of Latent Visual Reasoning",
+      "reason": "Mechanistic diagnostic study probing continuous latent visual reasoning tokens rather than inference acceleration or memory management.",
+      "source_url": "https://arxiv.org/abs/2606.01287",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2512.05665-interleaved-latent-visual-reasoning-with-selective-perceptual-modeling.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.21515",
+      "identity_tokens": [
+        "id:arXiv:2602.21515",
+        "url:https://arxiv.org/abs/2602.21515"
+      ],
+      "title": "Training Generalizable Collaborative Agents via Strategic Risk Aversion",
+      "reason": "Multi-agent RL game-theoretic strategic risk aversion training for partner generalization without LLM systems or serving contributions.",
+      "source_url": "https://arxiv.org/abs/2602.21515",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.04868",
+      "identity_tokens": [
+        "id:arXiv:2604.04868",
+        "url:https://arxiv.org/abs/2604.04868"
+      ],
+      "title": "Noise Immunity in In-Context Tabular Learning: An Empirical Robustness Analysis of TabPFN's Attention Mechanisms",
+      "reason": "Empirical robustness study of TabPFN's attention mechanisms on noisy synthetic tabular classification datasets.",
+      "source_url": "https://arxiv.org/abs/2604.04868",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.03645",
+      "identity_tokens": [
+        "id:arXiv:2602.03645",
+        "url:https://arxiv.org/abs/2602.03645"
+      ],
+      "title": "Reinforcement Fine-Tuning for History-Aware Dense Retriever in RAG",
+      "reason": "Formulates multi-hop RAG dense retriever optimization as an MDP with stochastic sampling to improve retrieval accuracy rather than LLM serving.",
+      "source_url": "https://arxiv.org/abs/2602.03645",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2607.04395",
+      "identity_tokens": [
+        "id:arXiv:2607.04395",
+        "url:https://arxiv.org/abs/2607.04395"
+      ],
+      "title": "NKI-Agent: Domain-Specific Fine-Tuning and Agentic Tool Use for Neuron Kernel Generation",
+      "reason": "NKI-Agent combines domain SFT with a compile-verify-fix agent loop to generate hardware kernels for AWS Trainium and Inferentia accelerators.",
+      "source_url": "https://arxiv.org/abs/2607.04395",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2511.15915-accelopt-a-self-improving-llm-agentic-system-for-ai-accelerator-kernel-o.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.08328",
+      "identity_tokens": [
+        "id:arXiv:2603.08328",
+        "url:https://arxiv.org/abs/2603.08328"
+      ],
+      "title": "Beyond Attention Heatmaps: How to Get Better Explanations for Multiple Instance Learning Models in Histopathology",
+      "reason": "Evaluates heatmap explanation methods for multiple-instance learning in computational histopathology.",
+      "source_url": "https://arxiv.org/abs/2603.08328",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2312.00752-mamba-selective-state-space-linear-time-inference.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.01708",
+      "identity_tokens": [
+        "id:arXiv:2601.01708",
+        "url:https://arxiv.org/abs/2601.01708"
+      ],
+      "title": "A Training-Free Large Reasoning Model-based Knowledge Tracing Framework for Unified Prediction and Prescription",
+      "reason": "Thinking-KT applies test-time scaling to educational knowledge tracing prediction and feedback generation.",
+      "source_url": "https://arxiv.org/abs/2601.01708",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.15177",
+      "identity_tokens": [
+        "id:arXiv:2605.15177",
+        "url:https://arxiv.org/abs/2605.15177"
+      ],
+      "title": "OpenDeepThink: Parallel Reasoning via Bradley-Terry Aggregation",
+      "reason": "OpenDeepThink scales parallel test-time reasoning breadth via pairwise Bradley-Terry LLM judging over sequential rounds without system-level serving optimizations.",
+      "source_url": "https://arxiv.org/abs/2605.15177",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.02613",
+      "identity_tokens": [
+        "id:arXiv:2601.02613",
+        "url:https://arxiv.org/abs/2601.02613"
+      ],
+      "title": "Sparsity-Aware Streaming SNN Accelerator With Output-Channel Dataflow for Automatic Modulation Classification",
+      "reason": "Hardware accelerator for spiking neural networks performing wireless automatic modulation classification.",
+      "source_url": "https://arxiv.org/abs/2601.02613",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [
+        "papers/inference/13-sparse-attention/2021-2103.14636-a-practical-survey-on-faster-and-lighter-transformers.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.02958",
+      "identity_tokens": [
+        "id:arXiv:2608.02958",
+        "url:https://arxiv.org/abs/2608.02958"
+      ],
+      "title": "ValueFormer: Stage-Aware Value Labels for Online Failure Detection and VLA Post-Training",
+      "reason": "ValueFormer predicts per-frame progress values over DINOv3 for robotic VLA rollout failure detection and post-training.",
+      "source_url": "https://arxiv.org/abs/2608.02958",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2026-2607.02770-gemma-4-technical-report.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.14955",
+      "identity_tokens": [
+        "id:arXiv:2601.14955",
+        "url:https://arxiv.org/abs/2601.14955"
+      ],
+      "title": "Multi-Behavior Sequential Modeling with Transition-Aware Graph Attention Network for E-Commerce Recommendation",
+      "reason": "Transition-Aware Graph Attention Network for linear-complexity sequential modeling in e-commerce recommendation.",
+      "source_url": "https://arxiv.org/abs/2601.14955",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2001.04451-reformer-the-efficient-transformer.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2608.09176",
+      "identity_tokens": [
+        "id:arXiv:2608.09176",
+        "url:https://arxiv.org/abs/2608.09176"
+      ],
+      "title": "Not All Visual Tokens Are Equally Safe to Remove:Consequence-Sensitive Visual Token Compression",
+      "reason": "Allocates VLM visual token compression budgets dynamically online per request using calibrated downstream error-cost curves.",
+      "source_url": "https://arxiv.org/abs/2608.09176",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2410.17247-pyramiddrop-accelerating-your-large-vision-language-models-via-pyramid-v.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2607.04079",
+      "identity_tokens": [
+        "id:arXiv:2607.04079",
+        "url:https://arxiv.org/abs/2607.04079"
+      ],
+      "title": "Seeing Once is Enough? Online Geometry-Aware Token Pruning for 3D Question Answering",
+      "reason": "Online voxel-projection visual token pruning removes spatially redundant multi-view tokens before the MLLM language backbone, cutting token usage up to 50%.",
+      "source_url": "https://arxiv.org/abs/2607.04079",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2508.18265-internvl3-5-advancing-open-source-multimodal-models-in-versatility-reaso.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.04926",
+      "identity_tokens": [
+        "id:arXiv:2602.04926",
+        "url:https://arxiv.org/abs/2602.04926"
+      ],
+      "title": "Pruning Minimal Reasoning Graphs for Efficient Retrieval-Augmented Generation",
+      "reason": "AutoPrunedRetriever stores compressed reasoning graphs in a symbolic codebook for RAG prompt reuse, targeting retrieval compactness rather than LLM runtime/KV.",
+      "source_url": "https://arxiv.org/abs/2602.04926",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2023-2309.17453-streamingllm.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2603.24861",
+      "identity_tokens": [
+        "id:arXiv:2603.24861",
+        "url:https://arxiv.org/abs/2603.24861"
+      ],
+      "title": "TAMI-MPC: Trusted Acceleration of Minimal-Interaction MPC for Efficient Nonlinear Inference",
+      "reason": "TAMI-MPC cuts secure nonlinear inference communication rounds from log(n) to 1 using TEE-synchronized seeds and a streaming hardware accelerator.",
+      "source_url": "https://arxiv.org/abs/2603.24861",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-93b16acfd7b9-bumblebee-secure-two-party-inference-framework-for-large-transformers.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2610.29183",
+      "identity_tokens": [
+        "id:arXiv:2610.29183",
+        "url:https://arxiv.org/abs/2610.29183"
+      ],
+      "title": "Resuming Vision-Language Inference across Onboard Interruptions",
+      "reason": "OrbitWeaver preserves VLM inference across onboard satellite interruptions via phase-aware KV/activation checkpointing and overlapped dynamic recovery.",
+      "source_url": "https://arxiv.org/abs/2610.29183",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [
+        "papers/inference/01-offload-hierarchical-memory/2025-2507.05731-a-satellite-ground-synergistic-large-vision-language-model-system-for-ea.md",
+        "papers/inference/07-kv-cache-optimization-compression/2025-2504.19874-turboquant-online-vector-quantization-with-near-optimal-distortion-rate.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2601.10378",
+      "identity_tokens": [
+        "id:arXiv:2601.10378",
+        "url:https://arxiv.org/abs/2601.10378"
+      ],
+      "title": "Global Context Compression with Interleaved Vision-Text Transformation",
+      "reason": "VIST2 interleaves text chunks with sketch-image visual encodings to achieve 4x global context compression across both prefill and decode stages.",
+      "source_url": "https://arxiv.org/abs/2601.10378",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2512.04550-admtree-compressing-lengthy-context-with-adaptive-semantic-trees.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2008.03997",
+      "identity_tokens": [
+        "id:arXiv:2008.03997",
+        "url:https://arxiv.org/abs/2008.03997"
+      ],
+      "title": "HAPI: Hardware-Aware Progressive Inference",
+      "reason": "HAPI co-optimizes CNN early-exit placement and strategies on edge platforms rather than Transformer/LLM inference.",
+      "source_url": "https://arxiv.org/abs/2008.03997",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2004.12993-deebert-dynamic-early-exiting-for-accelerating-bert-inference.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2310.16898",
+      "identity_tokens": [
+        "id:arXiv:2310.16898",
+        "url:https://arxiv.org/abs/2310.16898"
+      ],
+      "title": "MCUFormer: Deploying Vision Tranformers on Microcontrollers with Limited Memory",
+      "reason": "MCUFormer co-designs NAS, low-rank decomposition, and an inference operator library for Vision Transformers on memory-limited microcontrollers.",
+      "source_url": "https://arxiv.org/abs/2310.16898",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2101.01321-i-bert-integer-only-bert-quantization.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2402.05738",
+      "identity_tokens": [
+        "id:arXiv:2402.05738",
+        "url:https://arxiv.org/abs/2402.05738"
+      ],
+      "title": "Implicit Bias and Fast Convergence Rates for Self-attention",
+      "reason": "Theoretical optimization analysis of gradient-descent implicit bias and finite-time convergence for a single self-attention layer.",
+      "source_url": "https://arxiv.org/abs/2402.05738",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2006.04862-o-n-connections-are-expressive-enough-universal-approximability-of-spars.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2305.08702",
+      "identity_tokens": [
+        "id:arXiv:2305.08702",
+        "url:https://arxiv.org/abs/2305.08702"
+      ],
+      "title": "Recyclable Tuning for Continual Pre-training",
+      "reason": "Studies recycling adapted weights across continually pre-trained language models via mode connectivity and distillation.",
+      "source_url": "https://arxiv.org/abs/2305.08702",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2105.03824-fnet-mixing-tokens-with-fourier-transforms.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2104.10441",
+      "identity_tokens": [
+        "id:arXiv:2104.10441",
+        "url:https://arxiv.org/abs/2104.10441"
+      ],
+      "title": "Should we Stop Training More Monolingual Models, and Simply Use Machine Translation Instead?",
+      "reason": "Empirical NLP comparison between training monolingual models and translating low-resource text for English LLMs.",
+      "source_url": "https://arxiv.org/abs/2104.10441",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [
+        "papers/inference/12-moe-parallelism-communication/2021-2101.03961-switch-transformers-scaling-to-trillion-parameter-models-with-simple-and.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2311.11600",
+      "identity_tokens": [
+        "id:arXiv:2311.11600",
+        "url:https://arxiv.org/abs/2311.11600"
+      ],
+      "title": "Deep Equilibrium Diffusion Restoration with Parallel Sampling",
+      "reason": "DeqIR models diffusion-based image restoration sampling chains as deep-equilibrium fixed-point systems for parallel sampling.",
+      "source_url": "https://arxiv.org/abs/2311.11600",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2021-2111.00396-efficiently-modeling-long-sequences-with-structured-state-spaces.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2305.13865",
+      "identity_tokens": [
+        "id:arXiv:2305.13865",
+        "url:https://arxiv.org/abs/2305.13865"
+      ],
+      "title": "Selective Pre-training for Private Fine-tuning",
+      "reason": "Studies public-subset selective pre-training for differentially private fine-tuning of small text-prediction models.",
+      "source_url": "https://arxiv.org/abs/2305.13865",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2204.00408-structured-pruning-learns-compact-and-accurate-models.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2502.02807",
+      "identity_tokens": [
+        "id:arXiv:2502.02807",
+        "url:https://arxiv.org/abs/2502.02807"
+      ],
+      "title": "CAMI: A Counselor Agent Supporting Motivational Interviewing through State Inference and Topic Exploration",
+      "reason": "CAMI is an LLM-based motivational-interviewing mental-health counselor agent application.",
+      "source_url": "https://arxiv.org/abs/2502.02807",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2401.05054",
+      "identity_tokens": [
+        "id:arXiv:2401.05054",
+        "url:https://arxiv.org/abs/2401.05054"
+      ],
+      "title": "Generating Diverse and High-Quality Texts by Minimum Bayes Risk Decoding",
+      "reason": "Proposes diversity-promoting Minimum Bayes-Risk decoding variants (DMBR/KMBR) targeting text quality-diversity tradeoffs rather than inference efficiency.",
+      "source_url": "https://arxiv.org/abs/2401.05054",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2402.04251-linear-time-minimum-bayes-risk-decoding-with-reference-aggregation.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2208.08464",
+      "identity_tokens": [
+        "id:arXiv:2208.08464",
+        "url:https://arxiv.org/abs/2208.08464"
+      ],
+      "title": "CTRL: Clustering Training Losses for Label Error Detection",
+      "reason": "CTRL clusters sample training loss curves to detect label errors in supervised image and tabular classification datasets.",
+      "source_url": "https://arxiv.org/abs/2208.08464",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2017-1712.05889-ray-a-distributed-framework-for-emerging-ai-applications.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2311.17082",
+      "identity_tokens": [
+        "id:arXiv:2311.17082",
+        "url:https://arxiv.org/abs/2311.17082"
+      ],
+      "title": "DreamPropeller: Supercharge Text-to-3D Generation with Parallel Sampling",
+      "reason": "DreamPropeller parallelizes Picard iterations for Score Distillation Sampling in text-to-3D generation.",
+      "source_url": "https://arxiv.org/abs/2311.17082",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1811.03115-blockwise-parallel-decoding-for-deep-autoregressive-models.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2505.16162",
+      "identity_tokens": [
+        "id:arXiv:2505.16162",
+        "url:https://arxiv.org/abs/2505.16162"
+      ],
+      "title": "KNN-SSD: Enabling Dynamic Self-Speculative Decoding via Nearest Neighbor Layer Set Optimization",
+      "reason": "KNN-SSD uses K-nearest-neighbor matching to dynamically select skipped draft layers per domain for self-speculative LLM decoding (1.3x-1.6x speedup).",
+      "source_url": "https://arxiv.org/abs/2505.16162",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [
+        "papers/inference/04-conditional-computation/2024-layerskip-enabling-early-exit-inference-and-self-speculative-decoding.md",
+        "papers/inference/05-speculative-decoding-moe/2022-2203.16487-speculative-decoding-exploiting-speculative-execution-for-accelerating-s.md",
+        "papers/inference/05-speculative-decoding-moe/2022-2211.17192-speculative-decoding.md",
+        "papers/inference/05-speculative-decoding-moe/2023-2302.01318-speculative-sampling.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2404.06430",
+      "identity_tokens": [
+        "id:arXiv:2404.06430",
+        "url:https://arxiv.org/abs/2404.06430"
+      ],
+      "title": "pfl-research: simulation framework for accelerating research in Private Federated Learning",
+      "reason": "pfl-research is a Python simulation framework for private federated learning experiments.",
+      "source_url": "https://arxiv.org/abs/2404.06430",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.17529",
+      "identity_tokens": [
+        "id:arXiv:2505.17529",
+        "url:https://arxiv.org/abs/2505.17529"
+      ],
+      "title": "Do You Keep an Eye on What I Ask? Mitigating Multimodal Hallucination via Attention-Guided Ensemble Decoding",
+      "reason": "Attention-guided ensemble decoding splits images into sub-images to reduce object hallucination in LVLMs without inference-system acceleration focus.",
+      "source_url": "https://arxiv.org/abs/2505.17529",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2312.06742-honeybee-locality-enhanced-projector-for-multimodal-llm.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2107.02779",
+      "identity_tokens": [
+        "id:arXiv:2107.02779",
+        "url:https://arxiv.org/abs/2107.02779"
+      ],
+      "title": "Pile-up mitigation using attention",
+      "reason": "PUMA applies sparse transformers to particle-physics pile-up mitigation in LHC detector simulations.",
+      "source_url": "https://arxiv.org/abs/2107.02779",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1904.10509-generating-long-sequences-with-sparse-transformers.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2410.14208",
+      "identity_tokens": [
+        "id:arXiv:2410.14208",
+        "url:https://arxiv.org/abs/2410.14208"
+      ],
+      "title": "Montessori-Instruct: Generate Influential Training Data Tailored for Student Learning",
+      "reason": "Montessori-Instruct uses local data influence with DPO to synthesize student-tailored training data.",
+      "source_url": "https://arxiv.org/abs/2410.14208",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2310.09385",
+      "identity_tokens": [
+        "id:arXiv:2310.09385",
+        "url:https://arxiv.org/abs/2310.09385"
+      ],
+      "title": "PIM-GPT: A Hybrid Process-in-Memory Accelerator for Autoregressive Transformers",
+      "reason": "PIM-GPT combines DRAM-based in-memory MAC execution with an ASIC and channel/bank matrix partitioning to accelerate autoregressive GPT inference.",
+      "source_url": "https://arxiv.org/abs/2310.09385",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [
+        "papers/inference/13-sparse-attention/2020-2012.09852-spatten-efficient-sparse-attention-architecture-with-cascade-token-and-head-pruning.md",
+        "papers/inference/15-inference-simulation-emulation/2020-2002.10941-a3-accelerating-attention-mechanisms-in-neural-networks-with-approximati.md",
+        "papers/inference/17-pim-near-data-acceleration/2022-392657209cc9-transpim-a-memory-based-acceleration-via-software-hardware-co-design-for.md",
+        "papers/inference/99-other-inference-systems/2020-2005.03842-gobo-quantizing-attention-based-nlp-models-for-low-latency-and-energy-ef.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2202.01258",
+      "identity_tokens": [
+        "id:arXiv:2202.01258",
+        "url:https://arxiv.org/abs/2202.01258"
+      ],
+      "title": "Accelerated Quality-Diversity through Massive Parallelism",
+      "reason": "QDax accelerates evolutionary Quality-Diversity (MAP-Elites) optimization via massive GPU/TPU parallelism.",
+      "source_url": "https://arxiv.org/abs/2202.01258",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.19796",
+      "identity_tokens": [
+        "id:arXiv:2510.19796",
+        "url:https://arxiv.org/abs/2510.19796"
+      ],
+      "title": "Blackbox Model Provenance via Palimpsestic Membership Inference",
+      "reason": "Statistical blackbox model provenance detection using palimpsestic memorization order tests.",
+      "source_url": "https://arxiv.org/abs/2510.19796",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2401.17377-infini-gram-scaling-unbounded-n-gram-language-models-to-a-trillion-token.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2507.13328",
+      "identity_tokens": [
+        "id:arXiv:2507.13328",
+        "url:https://arxiv.org/abs/2507.13328"
+      ],
+      "title": "Vision-and-Language Training Helps Deploy Taxonomic Knowledge but Does Not Fundamentally Alter It",
+      "reason": "Behavioral and representational study of how vision-and-language training affects lexical taxonomic knowledge.",
+      "source_url": "https://arxiv.org/abs/2507.13328",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2302.07778",
+      "identity_tokens": [
+        "id:arXiv:2302.07778",
+        "url:https://arxiv.org/abs/2302.07778"
+      ],
+      "title": "Measuring the Instability of Fine-Tuning",
+      "reason": "Systematic evaluation of metrics quantifying seed instability during language-model fine-tuning.",
+      "source_url": "https://arxiv.org/abs/2302.07778",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T17:33:26+00:00",
+      "last_checked_at": "2026-12-11T17:33:26+00:00",
+      "linked_from": [
+        "papers/inference/12-moe-parallelism-communication/2021-2101.03961-switch-transformers-scaling-to-trillion-parameter-models-with-simple-and.md"
+      ],
+      "origin": "worklist_discovery_review"
+    }
+  ]
+}
