@@ -1,0 +1,147 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-c67b73da23700d13-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-c67b73da2370",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:1810.07751"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 1,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "6ee47f4859addb9fb5208a373f7ce4848827c8c6",
+  "raw_search_result_count": 1,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 1,
+  "provider_progress": {
+    "requested_count": 1,
+    "status_counts": {
+      "allowed": 1,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-11T10:13:39.486496+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:1810.07751",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Intelligence Beyond the Edge: Inference on Intermittent Embedded Systems",
+      "source_url": "https://arxiv.org/abs/1810.07751",
+      "year": 2018,
+      "published": "2018-09-28",
+      "venue": "International Conference on Architectural Support for Programming Languages and Operating Systems",
+      "citation_count": 250,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Energy-harvesting technology provides a promising platform for future IoT applications. However, since communication is very expensive in these devices, applications will require inference \"beyond the edge\" to avoid wasting precious energy on pointless communication. We show that application performance is highly sensitive to inference accuracy. Unfortunately, accurate inference requires large amounts of computation and memory, and energy-harvesting systems are severely resource-constrained. Moreover, energy-harvesting systems operate intermittently, suffering frequent power failures that corrupt results and impede forward progress. This paper overcomes these challenges to present the first full-scale demonstration of DNN inference on an energy-harvesting system. We design and implement SONIC, an intermittence-aware software system with specialized support for DNN inference. SONIC introduces loop continuation, a new technique that dramatically reduces the cost of guaranteeing correct intermittent execution for loop-heavy code like DNN inference. To build a complete system, we further present GENESIS, a tool that automatically compresses networks to optimally balance inference accuracy and energy, and TAILS, which exploits SIMD hardware available in some microcontrollers to improve energy efficiency. Both SONIC & TAILS guarantee correct intermittent execution without any hand-tuning or performance loss across different power systems. Across three neural networks on a commercially available microcontroller, SONIC & TAILS reduce inference energy by 6.9× and 12.2×, respectively, over the state-of-the-art.",
+      "identifiers": [
+        "SemanticScholar:8877a00d3a48840829f5f16bdb1d43d9ac98d599"
+      ],
+      "semantic_scholar_id": "8877a00d3a48840829f5f16bdb1d43d9ac98d599",
+      "canonical_id": "arXiv:1810.07751",
+      "arxiv_id": "1810.07751",
+      "doi": "10.1145/3297858.3304011",
+      "authors": [
+        "Graham Gobieski",
+        "Brandon Lucia",
+        "Nathan Beckmann"
+      ],
+      "priority": 250,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 250,
+        "citation_count": 250,
+        "total": 250,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 2996,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:1810.07751",
+      "identity_tokens": [
+        "id:DOI:10.1145/3297858.3304011",
+        "id:SemanticScholar:8877a00d3a48840829f5f16bdb1d43d9ac98d599",
+        "id:arXiv:1810.07751",
+        "title:intelligence beyond the edge inference on intermittent embedded systems",
+        "url:https://arxiv.org/abs/1810.07751"
+      ],
+      "record": {
+        "title": "Intelligence Beyond the Edge: Inference on Intermittent Embedded Systems",
+        "source_url": "https://arxiv.org/abs/1810.07751",
+        "year": 2018,
+        "published": "2018-09-28",
+        "venue": "International Conference on Architectural Support for Programming Languages and Operating Systems",
+        "citation_count": 250,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Energy-harvesting technology provides a promising platform for future IoT applications. However, since communication is very expensive in these devices, applications will require inference \"beyond the edge\" to avoid wasting precious energy on pointless communication. We show that application performance is highly sensitive to inference accuracy. Unfortunately, accurate inference requires large amounts of computation and memory, and energy-harvesting systems are severely resource-constrained. Moreover, energy-harvesting systems operate intermittently, suffering frequent power failures that corrupt results and impede forward progress. This paper overcomes these challenges to present the first full-scale demonstration of DNN inference on an energy-harvesting system. We design and implement SONIC, an intermittence-aware software system with specialized support for DNN inference. SONIC introduces loop continuation, a new technique that dramatically reduces the cost of guaranteeing correct intermittent execution for loop-heavy code like DNN inference. To build a complete system, we further present GENESIS, a tool that automatically compresses networks to optimally balance inference accuracy and energy, and TAILS, which exploits SIMD hardware available in some microcontrollers to improve energy efficiency. Both SONIC & TAILS guarantee correct intermittent execution without any hand-tuning or performance loss across different power systems. Across three neural networks on a commercially available microcontroller, SONIC & TAILS reduce inference energy by 6.9× and 12.2×, respectively, over the state-of-the-art.",
+        "identifiers": [
+          "SemanticScholar:8877a00d3a48840829f5f16bdb1d43d9ac98d599"
+        ],
+        "semantic_scholar_id": "8877a00d3a48840829f5f16bdb1d43d9ac98d599",
+        "canonical_id": "arXiv:1810.07751",
+        "arxiv_id": "1810.07751",
+        "doi": "10.1145/3297858.3304011",
+        "authors": [
+          "Graham Gobieski",
+          "Brandon Lucia",
+          "Nathan Beckmann"
+        ],
+        "priority": 250,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 250,
+          "citation_count": 250,
+          "total": 250,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 2996,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:75ac3484c1657d50aeac9569d2e3ca15b6253f94c29d5eb8a02458d852722a4f",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
