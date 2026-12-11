@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-90cd9bc22e1e3bd7-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2408.10729",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2408.10729",
+    "identity_tokens": [
+      "arXiv:2408.10729"
+    ],
+    "reason": "要旨冒頭が示す本論文固有の内容は「Large language models (LLMs) have ushered in a new era for processing complex information in various fields, including science.」であり、効率化・実装・資源管理の観点でLLM推論と関連する要素はあるものの、対象が汎用学習／特定応用／周辺機構に寄っており、LLM推論システムへの直接の貢献としては薄いためborderlineとする。",
+    "first_checked_at": "2026-12-11T04:16:10+00:00",
+    "last_checked_at": "2026-12-11T04:16:10+00:00",
+    "linked_from": [
+      "papers/inference/16-weight-quantization-compression/2023-2308.09723-finequant-unlocking-efficiency-with-fine-grained-weight-only-quantizatio.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Towards Efficient Large Language Models for Scientific Text: A Review"
+  },
+  "processed_at": "2026-12-11T04:16:10+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-90cd9bc22e1e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

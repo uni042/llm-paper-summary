@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-57e4b91a69ac0003-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2309.15294",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2309.15294",
+    "identity_tokens": [
+      "arXiv:2309.15294"
+    ],
+    "reason": "タイトル自体が「Multiple Case Physics-Informed Neural Network for Biomedical Tube Flows」というLLM推論システムとは異なる応用領域の課題を主目的として明示しており、推論機構への技術的貢献はタイトルからは確認できないためタイトル段階で除外する。",
+    "first_checked_at": "2026-12-11T04:16:07+00:00",
+    "last_checked_at": "2026-12-11T04:16:07+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+    ],
+    "title": "Multiple Case Physics-Informed Neural Network for Biomedical Tube Flows"
+  },
+  "processed_at": "2026-12-11T04:16:07+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-57e4b91a69ac",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

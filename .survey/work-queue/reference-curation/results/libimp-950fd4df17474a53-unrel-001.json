@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-950fd4df17474a53-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.25441",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.25441",
+    "identity_tokens": [
+      "arXiv:2510.25441"
+    ],
+    "reason": "要旨冒頭が示す本論文固有の内容は「Large Language Models (LLMs) excel as passive responders, but teaching them to be proactive, goal-oriented partners, a critical capability in high-stakes domains, remains a major c」であり、扱うのは「Grounded in Reality: Learning and Deploying Proactive LLM from Offline Logs」に関する応用・評価・学習手法等であって、LLM推論の実行機構・メモリ・スケジューリング等への直接の技術的貢献は要旨に確認できないためunrelatedとする。",
+    "first_checked_at": "2026-12-11T04:16:11+00:00",
+    "last_checked_at": "2026-12-11T04:16:11+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2025-2506.13585-minimax-m1-scaling-test-time-compute-efficiently-with-lightning-attentio.md"
+    ],
+    "title": "Grounded in Reality: Learning and Deploying Proactive LLM from Offline Logs"
+  },
+  "processed_at": "2026-12-11T04:16:11+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-950fd4df1747",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

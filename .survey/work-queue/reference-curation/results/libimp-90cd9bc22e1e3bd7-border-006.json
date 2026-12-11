@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-90cd9bc22e1e3bd7-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2406.17298",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2406.17298",
+    "identity_tokens": [
+      "arXiv:2406.17298"
+    ],
+    "reason": "要旨冒頭が示す本論文固有の内容は「Differentially private stochastic gradient descent (DP-SGD) is the standard algorithm for training machine learning models under differential privacy (DP).」であり、効率化・実装・資源管理の観点でLLM推論と関連する要素はあるものの、対象が汎用学習／特定応用／周辺機構に寄っており、LLM推論システムへの直接の貢献としては薄いためborderlineとする。",
+    "first_checked_at": "2026-12-11T04:16:10+00:00",
+    "last_checked_at": "2026-12-11T04:16:10+00:00",
+    "linked_from": [
+      "papers/inference/09-kernel-runtime-compilation/2024-d5ec11366816-pytorch-2-faster-machine-learning-through-dynamic-python-bytecode-transf.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Efficient and Scalable Implementation of Differentially Private Deep Learning without Shortcuts"
+  },
+  "processed_at": "2026-12-11T04:16:10+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-90cd9bc22e1e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-32056e4ce1e137a0-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.06931",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.06931",
+    "identity_tokens": [
+      "arXiv:2510.06931"
+    ],
+    "reason": "要旨は「Textual interpretation of transient image classifications from large language models」について、Modern astronomical surveys deliver immense volumes of transient detections, yet distinguishing real astrophysical signals (for example, explosive events) from bogus imaging artefacts remains a challenge. という内容で、主眼は応用・評価・学習・能力そのものであり、LLM推論の実行機構・メモリ・スケジューリング等への直接貢献は要旨に確認できない。",
+    "first_checked_at": "2026-12-11T04:16:06+00:00",
+    "last_checked_at": "2026-12-11T04:16:06+00:00",
+    "linked_from": [
+      "papers/inference/16-weight-quantization-compression/2022-2210.17323-gptq.md"
+    ],
+    "title": "Textual interpretation of transient image classifications from large language models"
+  },
+  "processed_at": "2026-12-11T04:16:06+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-32056e4ce1e1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b9b7d8b4d8d3ed92-border-017",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2509.26524",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2509.26524",
+    "identity_tokens": [
+      "arXiv:2509.26524"
+    ],
+    "reason": "要旨冒頭が示す本論文固有の内容は「In federated learning (FL), local personalization of models has received significant attention, yet personalized fine-tuning of foundation models remains underexplored.」であり、効率化・実装・資源管理の観点でLLM推論と関連する要素はあるものの、対象が汎用学習／特定応用／周辺機構に寄っており、LLM推論システムへの直接の貢献としては薄いためborderlineとする。",
+    "first_checked_at": "2026-12-11T04:16:12+00:00",
+    "last_checked_at": "2026-12-11T04:16:12+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2020-2004.03844-on-the-effect-of-dropping-layers-of-pre-trained-transformer-models.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "TAP: Two-Stage Adaptive Personalization of Multi-task and Multi-Modal Foundation Models in Federated Learning"
+  },
+  "processed_at": "2026-12-11T04:16:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b9b7d8b4d8d3",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
