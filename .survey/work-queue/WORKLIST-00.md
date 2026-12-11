@@ -1,7 +1,7 @@
 # Scheduled worker :00 worklist
 
 Worker: `scheduled-chat-00`  
-Generated: `2026-12-10T22:57:01+00:00`
+Generated: `2026-12-11T04:03:50+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -91,8 +91,8 @@ ready総数: **213** / 未claim総数: **213** / このworker向け: **71**
 
 ## リスト入り判定待ち Discovery候補
 
-未判定総数: **105443** / このworker向け: **500**
-事前選別: **quarantine** / 暫定隔離 **29127** / 監査再投入 **0** / 機械規則適用後 **101754** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
+未判定総数: **105444** / このworker向け: **500**
+事前選別: **quarantine** / 暫定隔離 **29127** / 監査再投入 **0** / 機械規則適用後 **101755** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
 
 | # | priority | 系統内引用最多 | 系統内引用合計 | identity | title | published | venue | 全被引用 | 参照関係 | 系統候補 | source |
 |---:|---:|---:|---:|---|---|---|---|---:|---:|---|---|
@@ -121,7 +121,7 @@ ready総数: **213** / 未claim総数: **213** / このworker向け: **71**
 | 23 | 105 | 1 | 2 | DOI:10.1016/j.future.2026.108415 | AWTO: A latency-optimized task offloading scheme for LLM-driven agentic workflows on heterogeneous edge | 2026-02-01 | Future generations computer systems | 5 | 2 | LLM serving / energy management / cluster scheduling / dynamic reconfiguration, survey-edge-llm | [source](https://doi.org/10.1016/j.future.2026.108415) |
 | 24 | 102 | 1 | 2 | DOI:10.1016/j.eswa.2026.131637 | MGIE-SVD: multidimensional Gaussian information entropy-driven SVD compression method for transformer architectures | 2026-02-01 | Expert systems with applications | 2 | 2 |  | [source](https://doi.org/10.1016/j.eswa.2026.131637) |
 | 25 | 0 | 1 | 2 | SemanticScholar:1cf6d04037a1298e39b8a6f9c35cde84ae4eb059 | Scalable Distributed Deep Learning With Model Parallelism | 2021 |  | 0 | 2 | 分散学習 / 混合専門家モデル / 自動シャーディング / SPMD | [source](https://www.semanticscholar.org/paper/1cf6d04037a1298e39b8a6f9c35cde84ae4eb059) |
-| 26 | 105 | 1 | 2 | arXiv:2606.19911 | Multi-Agent Transactive Memory | 2026-06-18 | arXiv.org | 5 | 2 |  | [source](https://arxiv.org/abs/2606.19911) |
+| 26 | 107 | 1 | 2 | arXiv:2606.19911 | Multi-Agent Transactive Memory | 2026-06-18 | arXiv.org | 7 | 2 |  | [source](https://arxiv.org/abs/2606.19911) |
 | 27 | 10 | 1 | 2 | DOI:10.1145/3803797 | Leveraging Adversarial Attacks to Generate Multiple-Choice Quizzes Robust Against Large Language Models | 2026-03-25 | ACM Transactions on Intelligent Systems and Technology | 0 | 2 |  | [source](https://doi.org/10.1145/3803797) |
 | 28 | 0 | 1 | 2 | DOI:10.1145/3800227.3800266 | Multi-Agent Orchestration of Local LLMs for Contract Review under Resource Constraints | 2025-12-12 |  | 0 | 2 | Weight Quantization / Compression, survey-edge-llm | [source](https://doi.org/10.1145/3800227.3800266) |
 | 29 | 0 | 1 | 2 | SemanticScholar:2dbfe7b8a89358cf6f1ce3c01dec97eb07fe1022 | RLM EDUSA : R EINFORCEMENT L EARNING FOR M UL - TIPLE D ECODING H EADS TO A CCELERATE LLM I N - FERENCE |  |  | 0 | 2 | Training Offload / Memory Systems | [source](https://www.semanticscholar.org/paper/2dbfe7b8a89358cf6f1ce3c01dec97eb07fe1022) |
@@ -132,7 +132,7 @@ ready総数: **213** / 未claim総数: **213** / このworker向け: **71**
 | 34 | 10 | 1 | 2 | DOI:10.48550/arXiv.2603.20508 | Measuring Reasoning Trace Legibility: Can Those Who Understand Teach? | 2026-03-20 | arXiv.org | 0 | 2 |  | [source](https://doi.org/10.48550/arXiv.2603.20508) |
 | 35 | 10 | 1 | 2 | arXiv:2611.13615 | Synapse-Control: Making Agent Experience Actionable with Lightweight Runtime Control | 2026-11-10 |  | 0 | 2 |  | [source](https://arxiv.org/abs/2611.13615) |
 | 36 | 4 | 1 | 2 | SemanticScholar:c81d62646806b3f198c88153252f8f9e8f906667 | When the Student Becomes the Master: Learning Better and Smaller Monolingual Models from mBERT | 2022 | International Conference on Computational Linguistics | 4 | 2 |  | [source](https://www.semanticscholar.org/paper/c81d62646806b3f198c88153252f8f9e8f906667) |
-| 37 | 2 | 1 | 2 | arXiv:2509.15219 | Out-of-Sight Embodied Agents: Multimodal Tracking, Sensor Fusion, and Trajectory Forecasting | 2025-09-18 | IEEE Transactions on Pattern Analysis and Machine Intelligence | 2 | 2 |  | [source](https://arxiv.org/abs/2509.15219) |
+| 37 | 2 | 1 | 2 | SemanticScholar:8c2b7c643d38fe359edeb23c91a49ee714f1c7d0 | CloudButton Prototype of Abstractions , Fault-tolerance and Porting Tools | 2020 |  | 2 | 2 |  | [source](https://www.semanticscholar.org/paper/8c2b7c643d38fe359edeb23c91a49ee714f1c7d0) |
 | 38 | 0 | 1 | 2 | DOI:10.1016/j.ipm.2026.105200 | CAST-DRO: Cognition-aware service triage with configurable risk adjustment for resource-constrained AI information services | 2027 | Information Processing &amp; Management | 0 | 2 | LLM Serving / Scheduling / Disaggregation | [source](https://doi.org/10.1016/j.ipm.2026.105200) |
 | 39 | 0 | 1 | 2 | DOI:10.3788/aos251195 | 光电融合计算系统研究进展与展望（特邀） | 2025 | Acta Optica Sinica | 0 | 2 |  | [source](https://doi.org/10.3788/aos251195) |
 | 40 | 0 | 1 | 2 | SemanticScholar:5e7fdaa332e82a0ce0c88d59fda4880658150ab6 | MetaSight: See, Streamline, Meta-Evolve — A Super Efficient Multimodal Agent that Evolves at the Edge |  |  | 0 | 2 |  | [source](https://www.semanticscholar.org/paper/5e7fdaa332e82a0ce0c88d59fda4880658150ab6) |

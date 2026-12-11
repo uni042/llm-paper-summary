@@ -1,7 +1,7 @@
 # Scheduled worker :45 worklist
 
 Worker: `scheduled-chat-45`  
-Generated: `2026-12-10T22:57:01+00:00`
+Generated: `2026-12-11T04:03:50+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -91,8 +91,8 @@ ready総数: **213** / 未claim総数: **213** / このworker向け: **71**
 
 ## リスト入り判定待ち Discovery候補
 
-未判定総数: **105443** / このworker向け: **500**
-事前選別: **quarantine** / 暫定隔離 **29127** / 監査再投入 **0** / 機械規則適用後 **101754** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
+未判定総数: **105444** / このworker向け: **500**
+事前選別: **quarantine** / 暫定隔離 **29127** / 監査再投入 **0** / 機械規則適用後 **101755** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
 
 | # | priority | 系統内引用最多 | 系統内引用合計 | identity | title | published | venue | 全被引用 | 参照関係 | 系統候補 | source |
 |---:|---:|---:|---:|---|---|---|---|---:|---:|---|---|
@@ -107,9 +107,9 @@ ready総数: **213** / 未claim総数: **213** / このworker向け: **71**
 | 9 | 0 | 2 | 3 | SemanticScholar:c4370c3637e29ca6cd1035116544802ed12fe896 | Near-Infinite Sub-Quadratic Convolutional Attention |  |  | 0 | 3 | sparse attention / long-context Transformer | [source](https://www.semanticscholar.org/paper/c4370c3637e29ca6cd1035116544802ed12fe896) |
 | 10 | 0 | 2 | 2 | DOI:10.1016/j.ipm.2026.105083 | Learning beneficial noise distributions to enhance the inference ability of large language models | 2027-01-01 | Information Processing &amp; Management | 0 | 2 |  | [source](https://doi.org/10.1016/j.ipm.2026.105083) |
 | 11 | 2 | 2 | 2 | arXiv:2511.16943 | RASTP: Representation-Aware Semantic Token Pruning for Generative Recommendation with Semantic Identifiers | 2025-11-21 | The Web Conference | 2 | 2 | 07-kv-cache-optimization-compression, KVキャッシュ削減とプロンプト圧縮とギストトークンの系譜を、生成推薦のプリフィル支配という条件に合わせて再構成した研究 | [source](https://arxiv.org/abs/2511.16943) |
-| 12 | 105 | 2 | 2 | arXiv:2603.03308 | Old Habits Die Hard: How Conversational History Geometrically Traps LLMs | 2026-02-08 | arXiv.org | 5 | 2 | 99-other-inference-systems | [source](https://arxiv.org/abs/2603.03308) |
+| 12 | 107 | 2 | 2 | arXiv:2603.03308 | Old Habits Die Hard: How Conversational History Geometrically Traps LLMs | 2026-02-08 | arXiv.org | 7 | 2 | 99-other-inference-systems | [source](https://arxiv.org/abs/2603.03308) |
 | 13 | 0 | 2 | 2 | SemanticScholar:ef3bc0ee35824f3b536c5214abb5d968b34c0b8f | DAG-Aware Request Scheduling for LLM Agent Workloads Under External Rate Limits |  |  | 0 | 2 | LLM Serving / Scheduling / Disaggregation | [source](https://www.semanticscholar.org/paper/ef3bc0ee35824f3b536c5214abb5d968b34c0b8f) |
-| 14 | 103 | 2 | 2 | arXiv:2601.22519 | Corrected Samplers for Discrete Flow Models | 2026-01-30 | arXiv.org | 3 | 2 | 離散拡散言語モデルと離散フローマッチングの系譜で、生成の高速化をサンプラの工夫ではなくステップ予算を条件にした学習問題として扱った研究 | [source](https://arxiv.org/abs/2601.22519) |
+| 14 | 104 | 2 | 2 | arXiv:2601.22519 | Corrected Samplers for Discrete Flow Models | 2026-01-30 | arXiv.org | 4 | 2 | 離散拡散言語モデルと離散フローマッチングの系譜で、生成の高速化をサンプラの工夫ではなくステップ予算を条件にした学習問題として扱った研究 | [source](https://arxiv.org/abs/2601.22519) |
 | 15 | 1 | 2 | 2 | DOI:10.1016/j.ipm.2026.105056 | Optimizing multi-agent workflows via heterogeneous graph learning |  | Information Processing & Management | 1 | 2 |  | [source](https://doi.org/10.1016/j.ipm.2026.105056) |
 | 16 | 0 | 2 | 2 | SemanticScholar:e8cb31d548453865b8220dd93efaff74357b764b | Towards Understanding Challenges Surrounding Agentic System Design |  |  | 0 | 2 | llm-serving-scheduling-disaggregation | [source](https://www.semanticscholar.org/paper/e8cb31d548453865b8220dd93efaff74357b764b) |
 | 17 | 101 | 1 | 4 | DOI:10.1145/3801489.3806912 | WISP: Waste- and Interference-Suppressed Distributed Speculative LLM Serving at the Edge via Dynamic Drafting and SLO-Aware Batching | 2026-06-08 | Measurement and Modeling of Computer Systems | 1 | 1 |  | [source](https://doi.org/10.1145/3801489.3806912) |
@@ -121,7 +121,7 @@ ready総数: **213** / 未claim総数: **213** / このworker向け: **71**
 | 23 | 10 | 1 | 2 | arXiv:2610.10085 | Activation-Aware Weight Tensorization: A Calibration-Time Preconditioner for Tensor-Network LLM Compression | 2026-10-07 | arXiv.org | 0 | 2 | 16-weight-quantization-compression, 99-other-inference-systems | [source](https://arxiv.org/abs/2610.10085) |
 | 24 | 0 | 1 | 2 | DOI:10.1016/j.sysarc.2025.103650 | DeSpa: Heterogeneous multi-core accelerators for energy-efficient dense and sparse computation at the tile level in Deep Neural Networks | 2025-12-01 | Journal of systems architecture | 0 | 2 |  | [source](https://doi.org/10.1016/j.sysarc.2025.103650) |
 | 25 | 0 | 1 | 2 | DOI:10.1145/3724504.3724601 | Research on the Design Method of YOLOv3 Convolutional Neural Network Virtualization Based on FPGA | 2024-12-20 | Proceedings of the 2024 2nd International Conference on Information Education and Artificial Intelligence | 0 | 2 | 17-pim-near-data-acceleration | [source](https://doi.org/10.1145/3724504.3724601) |
-| 26 | 4 | 1 | 2 | DOI:10.23919/DATE64628.2025.10993065 | ATE-GCN: An FPGA-Based Graph Convolutional Network Accelerator with Asymmetrical Ternary Quantization | 2025-03-31 | Design, Automation and Test in Europe | 4 | 2 | 17-pim-near-data-acceleration, Weight Quantization / Compression | [source](https://doi.org/10.23919/DATE64628.2025.10993065) |
+| 26 | 5 | 1 | 2 | DOI:10.23919/DATE64628.2025.10993065 | ATE-GCN: An FPGA-Based Graph Convolutional Network Accelerator with Asymmetrical Ternary Quantization | 2025-03-31 | Design, Automation and Test in Europe | 5 | 2 | 17-pim-near-data-acceleration, Weight Quantization / Compression | [source](https://doi.org/10.23919/DATE64628.2025.10993065) |
 | 27 | 0 | 1 | 2 | DOI:10.1016/j.eswa.2025.129675 | MECA: Modular editing via customized expert networks and adaptors in large language models | 2025-09-01 | Expert systems with applications | 0 | 2 |  | [source](https://doi.org/10.1016/j.eswa.2025.129675) |
 | 28 | 0 | 1 | 2 | SemanticScholar:15ec3448e743fb059d561d90fa87b9988214f1d7 | LVP: L ANGUAGE - GUIDE V ISUAL P ROJECTOR FOR E F - FICIENT M ULTIMODAL LLM |  |  | 0 | 2 | 12-multimodal-inference | [source](https://www.semanticscholar.org/paper/15ec3448e743fb059d561d90fa87b9988214f1d7) |
 | 29 | 0 | 1 | 2 | SemanticScholar:87e9dcf0f567fb41663be59ab85ef0f76b25c121 | On the Design of Novel XOR-based A ! ention Mechanism for Enhanced E " iciency of Transformers |  |  | 0 | 2 |  | [source](https://www.semanticscholar.org/paper/87e9dcf0f567fb41663be59ab85ef0f76b25c121) |
@@ -131,7 +131,7 @@ ready総数: **213** / 未claim総数: **213** / このworker向け: **71**
 | 33 | 10 | 1 | 2 | DOI:10.1609/aaai.v40i32.39922 | Efficient Plug-and-Play Weight Refinement for Sparse Large Models | 2026-03-14 | AAAI Conference on Artificial Intelligence | 0 | 2 |  | [source](https://doi.org/10.1609/aaai.v40i32.39922) |
 | 34 | 10 | 1 | 2 | arXiv:2611.12311 | MNN-Pocket-0.3B Technical Report | 2026-11-09 |  | 0 | 2 | 11-llm-serving-scheduling-disaggregation, speculative-decoding | [source](https://arxiv.org/abs/2611.12311) |
 | 35 | 4 | 1 | 2 | SemanticScholar:0f36f59d3abf07ab98ff8d95dfd2ecbec0dfa62e | Bulk Bitwise Accumulation in Commercial DRAM |  |  | 4 | 2 |  | [source](https://www.semanticscholar.org/paper/0f36f59d3abf07ab98ff8d95dfd2ecbec0dfa62e) |
-| 36 | 2 | 1 | 2 | SemanticScholar:8c2b7c643d38fe359edeb23c91a49ee714f1c7d0 | CloudButton Prototype of Abstractions , Fault-tolerance and Porting Tools | 2020 |  | 2 | 2 |  | [source](https://www.semanticscholar.org/paper/8c2b7c643d38fe359edeb23c91a49ee714f1c7d0) |
+| 36 | 2 | 1 | 2 | SemanticScholar:0655f48f541cf416382af0fb65e1a4bcd9c01331 | Calibration Enhanced Decision Maker: Towards Trustworthy Sequential Decision-Making with Large Sequence Models | 2026 | Trans. Mach. Learn. Res. | 2 | 2 | state space models / selective SSM / recurrent inference / hardware-aware sequence modeling | [source](https://www.semanticscholar.org/paper/0655f48f541cf416382af0fb65e1a4bcd9c01331) |
 | 37 | 1 | 1 | 2 | SemanticScholar:0d28cdf6dcff2ff224f6e80b874d9c39ef99a899 | Optimizing Large-Scale Machine Learning over Groups | 2021 |  | 1 | 2 |  | [source](https://www.semanticscholar.org/paper/0d28cdf6dcff2ff224f6e80b874d9c39ef99a899) |
 | 38 | 0 | 1 | 2 | DOI:10.1016/j.neucom.2025.131514 | RAG-LER: Ranking adapted generation with language-model enabled regulation | 2025-09-01 | Neurocomputing | 0 | 2 | 大規模モデル学習／分散学習メモリ最適化／DeepSpeed | [source](https://doi.org/10.1016/j.neucom.2025.131514) |
 | 39 | 0 | 1 | 2 | SemanticScholar:4865b295544ff94d3b979e88cfd572bfa1ca36d8 | P I M O E: T OKEN -L EVEL R OUTING FOR I NTEGRATING H IGH -P RECISION C OMPUTATION AND R EASONING | 2025-09-17 | arXiv.org | 0 | 2 | LLM Serving / Scheduling / Disaggregation | [source](https://www.semanticscholar.org/paper/4865b295544ff94d3b979e88cfd572bfa1ca36d8) |

@@ -1,7 +1,7 @@
 # Scheduled worker :30 worklist
 
 Worker: `scheduled-chat-30`  
-Generated: `2026-12-10T22:57:01+00:00`
+Generated: `2026-12-11T04:03:50+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -91,8 +91,8 @@ ready総数: **213** / 未claim総数: **213** / このworker向け: **71**
 
 ## リスト入り判定待ち Discovery候補
 
-未判定総数: **105443** / このworker向け: **500**
-事前選別: **quarantine** / 暫定隔離 **29127** / 監査再投入 **0** / 機械規則適用後 **101754** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
+未判定総数: **105444** / このworker向け: **500**
+事前選別: **quarantine** / 暫定隔離 **29127** / 監査再投入 **0** / 機械規則適用後 **101755** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
 
 | # | priority | 系統内引用最多 | 系統内引用合計 | identity | title | published | venue | 全被引用 | 参照関係 | 系統候補 | source |
 |---:|---:|---:|---:|---|---|---|---|---:|---:|---|---|
@@ -110,7 +110,7 @@ ready総数: **213** / 未claim総数: **213** / このworker向け: **71**
 | 12 | 0 | 2 | 2 | arXiv:2504.13984 | One Jump Is All You Need: Short-Cutting Transformers for Early Exit Prediction with One Jump to Fit All Exit Levels | 2025-04-18 | arXiv.org | 0 | 2 | 04-conditional-computation, 15-inference-early-exit | [source](https://arxiv.org/abs/2504.13984) |
 | 13 | 0 | 2 | 2 | SemanticScholar:5578cb258ac52f95074e980797ccd2c080910d49 | Mixture of Models: Towards Effective Domain Expert Ensemble of Large Language Models |  |  | 0 | 2 |  | [source](https://www.semanticscholar.org/paper/5578cb258ac52f95074e980797ccd2c080910d49) |
 | 14 | 0 | 2 | 2 | SemanticScholar:7bddfae1922e5821390c2ae998022f4476e7f496 | Hybrid Model Parallel and All-Reduce on Distributed GPU Clusters |  |  | 0 | 2 |  | [source](https://www.semanticscholar.org/paper/7bddfae1922e5821390c2ae998022f4476e7f496) |
-| 15 | 10 | 2 | 2 | arXiv:2610.29927 | Your Benchmark Is an Empirical Measure Over Difficulty | 2026-10-21 | arXiv.org | 0 | 2 |  | [source](https://arxiv.org/abs/2610.29927) |
+| 15 | 102 | 2 | 2 | arXiv:2610.29927 | Your Benchmark Is an Empirical Measure Over Difficulty | 2026-10-21 | arXiv.org | 2 | 2 |  | [source](https://arxiv.org/abs/2610.29927) |
 | 16 | 0 | 2 | 2 | SemanticScholar:db25ffd7326808c718a1813a941808de4c78ee76 | Efﬁﬁcent Language Modeling of Long-Term Dependencies | 2020 |  | 0 | 2 | sparse attention / long-context Transformer | [source](https://www.semanticscholar.org/paper/db25ffd7326808c718a1813a941808de4c78ee76) |
 | 17 | 22 | 1 | 5 | arXiv:2310.09385 | PIM-GPT: A Hybrid Process-in-Memory Accelerator for Autoregressive Transformers | 2023-10-13 | arXiv.org | 22 | 5 | Sparse Attention | [source](https://arxiv.org/abs/2310.09385) |
 | 18 | 101 | 1 | 4 | DOI:10.1016/j.parco.2026.103196 | A survey of parallel computing frameworks and optimizations for AI and deep learning | 2026-04-01 | Parallel Computing | 1 | 4 | 大規模モデル学習／分散学習メモリ最適化／DeepSpeed, 注意カーネル最適化 / 入出力認識アルゴリズム / 長文脈 / GPUメモリ階層 | [source](https://doi.org/10.1016/j.parco.2026.103196) |
@@ -131,8 +131,8 @@ ready総数: **213** / 未claim総数: **213** / このworker向け: **71**
 | 33 | 10 | 1 | 2 | DOI:10.1109/DCNA72004.2026.11733394 | Surpassing Static N:M Regime for Weight Sparsification of Large Models | 2026-09-01 | 2026 10th Scientific School Dynamics of Complex Networks and their Applications (DCNA) | 0 | 2 |  | [source](https://doi.org/10.1109/DCNA72004.2026.11733394) |
 | 34 | 10 | 1 | 2 | arXiv:2606.04743 | TIDE: Proactive Multi-Problem Discovery via Template-Guided Iteration | 2026-06-03 | arXiv.org | 0 | 2 |  | [source](https://arxiv.org/abs/2606.04743) |
 | 35 | 4 | 1 | 2 | DOI:10.1117/12.3066474 | Integrated PCM-based DAC/ADC design for energy-efficient photonic computing | 2025-09-17 | NanoScience + Engineering | 4 | 2 |  | [source](https://doi.org/10.1117/12.3066474) |
-| 36 | 2 | 1 | 2 | SemanticScholar:0655f48f541cf416382af0fb65e1a4bcd9c01331 | Calibration Enhanced Decision Maker: Towards Trustworthy Sequential Decision-Making with Large Sequence Models | 2026 | Trans. Mach. Learn. Res. | 2 | 2 | state space models / selective SSM / recurrent inference / hardware-aware sequence modeling | [source](https://www.semanticscholar.org/paper/0655f48f541cf416382af0fb65e1a4bcd9c01331) |
-| 37 | 2 | 1 | 2 | arXiv:2512.19107 | FC-MIR: A Mobile Screen Awareness Framework for Intent-Aware Recommendation based on Frame-Compressed Multimodal Trajectory Reasoning | 2025-12-22 | arXiv.org | 2 | 2 |  | [source](https://arxiv.org/abs/2512.19107) |
+| 36 | 4 | 1 | 2 | arXiv:2512.19107 | FC-MIR: A Mobile Screen Awareness Framework for Intent-Aware Recommendation based on Frame-Compressed Multimodal Trajectory Reasoning | 2025-12-22 | arXiv.org | 4 | 2 |  | [source](https://arxiv.org/abs/2512.19107) |
+| 37 | 2 | 1 | 2 | arXiv:2509.15219 | Out-of-Sight Embodied Agents: Multimodal Tracking, Sensor Fusion, and Trajectory Forecasting | 2025-09-18 | IEEE Transactions on Pattern Analysis and Machine Intelligence | 2 | 2 |  | [source](https://arxiv.org/abs/2509.15219) |
 | 38 | 0 | 1 | 2 | DOI:10.1016/j.neucom.2025.130841 | Understanding beyond outputs: A novel knowledge distillation method using Schur decomposition | 2025-07-01 | Neurocomputing | 0 | 2 |  | [source](https://doi.org/10.1016/j.neucom.2025.130841) |
 | 39 | 0 | 1 | 2 | SemanticScholar:1d034e37460b1fa8ff4e901d794f514892bbb56f | This paper is included in the Proceedings of the 14th USENIX Symposium on Operating Systems Design and Implementation |  |  | 0 | 1 |  | [source](https://www.semanticscholar.org/paper/1d034e37460b1fa8ff4e901d794f514892bbb56f) |
 | 40 | 0 | 1 | 2 | SemanticScholar:994a3aa36895a3e885a09aefb50c43e682b1808f | E MERGENT R EASONING VIA R ECURSIVE L ATENT R E - INFORCEMENT |  |  | 0 | 2 |  | [source](https://www.semanticscholar.org/paper/994a3aa36895a3e885a09aefb50c43e682b1808f) |
