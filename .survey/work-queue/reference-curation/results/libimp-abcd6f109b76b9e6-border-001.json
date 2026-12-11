@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-abcd6f109b76b9e6-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.00656",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.00656",
+    "identity_tokens": [
+      "arXiv:2610.00656"
+    ],
+    "reason": "生成の各ステップで残差状態を概念部分空間へ射影して観測するLingtaiは、推論過程のテレメトリとして関連するが、目的は解釈可能性の観測であり推論の速度や資源効率の改善ではないためborderlineとした。",
+    "first_checked_at": "2026-12-11T04:23:46+00:00",
+    "last_checked_at": "2026-12-11T04:23:46+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2025-2509.12886-the-llm-already-knows-estimating-llm-perceived-question-difficulty-via-h.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Lingtai: What Concept Geometry Reveals-and Does Not Reveal-About LLM Inference"
+  },
+  "processed_at": "2026-12-11T04:23:46+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-abcd6f109b76",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

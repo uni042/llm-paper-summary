@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-211713e5152d29cb-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2503.10881",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2503.10881",
+    "identity_tokens": [
+      "arXiv:2503.10881"
+    ],
+    "reason": "複数LLMの応答の意味的一貫性を測って融合するSCEはアンサンブルの計算オーバーヘッド削減を掲げるが、貢献の中心は生成の信頼性向上であり単一モデル推論の実行機構ではないためborderlineとした。",
+    "first_checked_at": "2026-12-11T04:23:42+00:00",
+    "last_checked_at": "2026-12-11T04:23:42+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2021-2112.06905-glam-efficient-scaling-of-language-models-with-mixture-of-experts.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "SCE: Scalable Consistency Ensembles Make Blackbox Large Language Model Generation More Reliable"
+  },
+  "processed_at": "2026-12-11T04:23:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-211713e5152d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

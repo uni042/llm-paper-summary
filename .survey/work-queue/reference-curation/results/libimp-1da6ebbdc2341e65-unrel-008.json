@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1da6ebbdc2341e65-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2609.24813",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2609.24813",
+    "identity_tokens": [
+      "arXiv:2609.24813"
+    ],
+    "reason": "入力の幾何変換とクエリ反転で複数の推論ビューを作り関係トークンの信頼度で予測を集約するINTCORTはVLMの空間推論精度を上げる枠組みであり、複数回推論を増やす方向で推論効率への貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T04:23:42+00:00",
+    "last_checked_at": "2026-12-11T04:23:42+00:00",
+    "linked_from": [
+      "papers/inference/19-inference-evaluation-benchmarking/2025-2509.23663-hivtp-a-training-free-method-to-improve-vlms-efficiency-via-hierarchical.md"
+    ],
+    "title": "INTCORT: Training-Free Spatial Reasoning Enhancement for Vision-Language Models via Input Transformations and Confidence Routing"
+  },
+  "processed_at": "2026-12-11T04:23:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1da6ebbdc234",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

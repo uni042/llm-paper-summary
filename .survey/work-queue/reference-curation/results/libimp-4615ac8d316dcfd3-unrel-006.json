@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4615ac8d316dcfd3-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2008.12878",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2008.12878",
+    "identity_tokens": [
+      "arXiv:2008.12878"
+    ],
+    "reason": "注釈データ量を減らす知識効率的深層学習をNLP向けに論じる学位論文であり、対象は学習データ効率であって推論時の実行・メモリ機構への貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T04:23:44+00:00",
+    "last_checked_at": "2026-12-11T04:23:44+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2019-1907.05242-large-memory-layers-with-product-keys.md"
+    ],
+    "title": "Knowledge Efficient Deep Learning for Natural Language Processing"
+  },
+  "processed_at": "2026-12-11T04:23:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4615ac8d316d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

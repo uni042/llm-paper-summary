@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1da6ebbdc2341e65-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2106.00127",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2106.00127",
+    "identity_tokens": [
+      "arXiv:2106.00127"
+    ],
+    "reason": "シフト型バッチ正規化と一様量子化を一体化し大きな整数乗算なしで4ビット整数のみ推論を実現する量子化方式だが、対象は汎用ニューラルネットワークの組込み実行でありLLM推論への適用は要旨にないためborderlineとした。",
+    "first_checked_at": "2026-12-11T04:23:42+00:00",
+    "last_checked_at": "2026-12-11T04:23:42+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2021-2101.01321-i-bert-integer-only-bert-quantization.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Integer-Only Neural Network Quantization Scheme Based on Shift-Batch-Normalization"
+  },
+  "processed_at": "2026-12-11T04:23:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1da6ebbdc234",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

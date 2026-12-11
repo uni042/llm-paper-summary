@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-211713e5152d29cb-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2406.02577",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2406.02577",
+    "identity_tokens": [
+      "arXiv:2406.02577"
+    ],
+    "reason": "PPOで肯定的感情生成へ調整したGPT-2を機構解釈で調べ報酬ハッキング的に否定文を出せるかを検証する研究であり、アライメントの分析が対象で推論システム機構ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T04:23:42+00:00",
+    "last_checked_at": "2026-12-11T04:23:42+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2022-2203.14680-transformer-feed-forward-layers-build-predictions-by-promoting-concepts-.md"
+    ],
+    "title": "Are PPO-ed Language Models Hackable?"
+  },
+  "processed_at": "2026-12-11T04:23:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-211713e5152d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

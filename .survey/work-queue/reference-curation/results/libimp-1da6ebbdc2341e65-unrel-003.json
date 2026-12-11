@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1da6ebbdc2341e65-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2606.04743",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2606.04743",
+    "identity_tokens": [
+      "arXiv:2606.04743"
+    ],
+    "reason": "文書・ツール・コードの文脈からユーザーが気づいていない複数の隠れた問題をテンプレート誘導の反復で発見するエージェント枠組みTIDEであり、課題発見という応用が目的で推論システムへの貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T04:23:42+00:00",
+    "last_checked_at": "2026-12-11T04:23:42+00:00",
+    "linked_from": [
+      "papers/inference/13-sparse-attention/2026-2606.19348-deepseek-v4-towards-highly-efficient-million-token-context-intelligence.md",
+      "papers/inference/19-inference-evaluation-benchmarking/2025-2509.21743-retrieval-of-thought-efficient-reasoning-via-reusing-thoughts.md"
+    ],
+    "title": "TIDE: Proactive Multi-Problem Discovery via Template-Guided Iteration"
+  },
+  "processed_at": "2026-12-11T04:23:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1da6ebbdc234",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

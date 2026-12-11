@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2e57fa2b175c29d9-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2601.22519",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2601.22519",
+    "identity_tokens": [
+      "arXiv:2601.22519"
+    ],
+    "reason": "離散フローモデルの補正サンプラは生成モデルのサンプリング効率と関わるが、対象は有限状態空間の離散拡散系の理論的サンプラであり、LLM推論システムの実行機構への適用は要旨で示されていないためborderlineとした。",
+    "first_checked_at": "2026-12-11T04:23:43+00:00",
+    "last_checked_at": "2026-12-11T04:23:43+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2025-2509.20624-fs-dfm-fast-and-accurate-long-text-generation-with-few-step-diffusion-la.md",
+      "papers/inference/99-other-inference-systems/2026-2406.03736-your-absorbing-discrete-diffusion-secretly-models-the-conditional-distri.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Corrected Samplers for Discrete Flow Models"
+  },
+  "processed_at": "2026-12-11T04:23:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2e57fa2b175c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

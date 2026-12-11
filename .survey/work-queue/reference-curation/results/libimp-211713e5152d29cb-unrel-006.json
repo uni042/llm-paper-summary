@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-211713e5152d29cb-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2410.00528",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2410.00528",
+    "identity_tokens": [
+      "arXiv:2410.00528"
+    ],
+    "reason": "事前学習マスク言語モデルBERTをCTC・トランスデューサへ統合するBERT-CTC／BECTRAは音声認識のモデル統合手法であり、LLM推論システムへの貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T04:23:42+00:00",
+    "last_checked_at": "2026-12-11T04:23:42+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2019-0bc18ef37a7d-mask-predict-parallel-decoding-of-conditional-masked-language-models.md"
+    ],
+    "title": "End-to-End Speech Recognition with Pre-trained Masked Language Model"
+  },
+  "processed_at": "2026-12-11T04:23:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-211713e5152d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1da6ebbdc2341e65-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2311.08756",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2311.08756",
+    "identity_tokens": [
+      "arXiv:2311.08756"
+    ],
+    "reason": "Toeplitz Neural Networkを推論時に状態空間モデルへ変換し定数時間の推論複雑度を得る閉形式変換だが、対象は汎用系列モデルのアーキテクチャ変換でありLLM推論システムでの実測は要旨にないためborderlineとした。",
+    "first_checked_at": "2026-12-11T04:23:42+00:00",
+    "last_checked_at": "2026-12-11T04:23:42+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2020-2009.14794-rethinking-attention-with-performers.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Accelerating Toeplitz Neural Network with Constant-time Inference Complexity"
+  },
+  "processed_at": "2026-12-11T04:23:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1da6ebbdc234",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

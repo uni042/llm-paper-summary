@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4615ac8d316dcfd3-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2606.17489",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2606.17489",
+    "identity_tokens": [
+      "arXiv:2606.17489"
+    ],
+    "reason": "エッジクラウド推論で精度・遅延・コストの異なるLLMを硬い予算と遅延要件の下でオンライン選択する制約付きバンディット定式化だが、貢献は選択ポリシーの学習でありサービング実行機構としての具体化が薄いためborderlineとした。",
+    "first_checked_at": "2026-12-11T04:23:43+00:00",
+    "last_checked_at": "2026-12-11T04:23:43+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2305.05176-frugalgpt-how-to-use-large-language-models-while-reducing-cost-and-impro.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Online LLM Selection via Constrained Bandits with Time-Varying Demand"
+  },
+  "processed_at": "2026-12-11T04:23:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4615ac8d316d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

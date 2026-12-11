@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1da6ebbdc2341e65-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2602.08387",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2602.08387",
+    "identity_tokens": [
+      "arXiv:2602.08387"
+    ],
+    "reason": "大規模LLM事前学習とアブレーション研究のためのPyTorchネイティブ枠組みModalitiesであり、対象は学習ワークフローの並列化と再現性であって推論高速化への具体的適用は要旨にないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T04:23:42+00:00",
+    "last_checked_at": "2026-12-11T04:23:42+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md"
+    ],
+    "title": "Modalities, a PyTorch-native Framework For Large-scale LLM Training and Research"
+  },
+  "processed_at": "2026-12-11T04:23:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1da6ebbdc234",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

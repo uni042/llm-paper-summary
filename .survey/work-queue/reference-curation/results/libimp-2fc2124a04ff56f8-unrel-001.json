@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2fc2124a04ff56f8-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.3390/app152312848",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.3390/app152312848",
+    "identity_tokens": [
+      "DOI:10.3390/app152312848"
+    ],
+    "reason": "タイトルが動画キャプションのためのハイブリッド言語モデルによる産業モニタリングであり、産業監視応用が主目的であるため。",
+    "first_checked_at": "2026-12-11T04:23:43+00:00",
+    "last_checked_at": "2026-12-11T04:23:43+00:00",
+    "linked_from": [
+      "papers/inference/12-moe-parallelism-communication/2021-2101.03961-switch-transformers-scaling-to-trillion-parameter-models-with-simple-and.md"
+    ],
+    "title": "Toward Energy-Safe Industrial Monitoring: A Hybrid Language Model Framework for Video Captioning"
+  },
+  "processed_at": "2026-12-11T04:23:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2fc2124a04ff",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

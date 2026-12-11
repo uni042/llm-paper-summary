@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-68adabe525073746-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2508.05613",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2508.05613",
+    "identity_tokens": [
+      "arXiv:2508.05613"
+    ],
+    "reason": "方策モデルと報酬モデルを強化学習で共最適化するCooperはLLMの学習過程の研究であり、推論時の実行・サービング機構ではなく学習の安定化が対象のためunrelatedとした。",
+    "first_checked_at": "2026-12-11T04:23:45+00:00",
+    "last_checked_at": "2026-12-11T04:23:45+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md"
+    ],
+    "title": "Cooper: Co-Optimizing Policy and Reward Models in Reinforcement Learning for Large Language Models"
+  },
+  "processed_at": "2026-12-11T04:23:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-68adabe52507",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

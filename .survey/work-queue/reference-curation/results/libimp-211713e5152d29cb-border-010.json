@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-211713e5152d29cb-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2502.21208",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2502.21208",
+    "identity_tokens": [
+      "arXiv:2502.21208"
+    ],
+    "reason": "思考グラフ上の変換をMDPの行動として方策LLMエージェントが駆動するARIESはテスト時計算の配分と関わるが、主目的は推論課題の精度であり推論コストの削減機構としては要旨で薄いためborderlineとした。",
+    "first_checked_at": "2026-12-11T04:23:42+00:00",
+    "last_checked_at": "2026-12-11T04:23:42+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "ARIES: Autonomous Reasoning with LLMs on Interactive Thought Graph Environments"
+  },
+  "processed_at": "2026-12-11T04:23:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-211713e5152d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

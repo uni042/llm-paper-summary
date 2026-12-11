@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-68adabe525073746-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.22961",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.22961",
+    "identity_tokens": [
+      "arXiv:2510.22961"
+    ],
+    "reason": "凍結した音声基盤モデルへ視覚注入モジュールを挿しLLMデコーダで統合音声認識を行うUASR-LLMは音声認識タスクの適応枠組みであり、推論システム機構の提案ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-11T04:23:45+00:00",
+    "last_checked_at": "2026-12-11T04:23:45+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2025-2503.20215-qwen2-5-omni-technical-report.md"
+    ],
+    "title": "Adapting Speech Foundation Models for Unified Multimodal Speech Recognition with Large Language Models"
+  },
+  "processed_at": "2026-12-11T04:23:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-68adabe52507",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

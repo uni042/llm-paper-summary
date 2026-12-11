@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-68adabe525073746-border-018",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2202.00770",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2202.00770",
+    "identity_tokens": [
+      "arXiv:2202.00770"
+    ],
+    "reason": "LoFTRの粗マッチング部のみを残し知識蒸留で大幅に小型化して低性能デバイスで動かす最適化だが、対象は画像の局所特徴マッチングでありLLM推論への直接貢献はないためborderlineとした。",
+    "first_checked_at": "2026-12-11T04:23:45+00:00",
+    "last_checked_at": "2026-12-11T04:23:45+00:00",
+    "linked_from": [
+      "papers/inference/13-sparse-attention/2021-2103.14636-a-practical-survey-on-faster-and-lighter-transformers.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Local Feature Matching with Transformers for low-end devices"
+  },
+  "processed_at": "2026-12-11T04:23:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-68adabe52507",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
