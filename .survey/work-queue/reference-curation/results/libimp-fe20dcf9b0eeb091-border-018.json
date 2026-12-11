@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-fe20dcf9b0eeb091-border-018",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2501.08071",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2501.08071",
+    "identity_tokens": [
+      "arXiv:2501.08071"
+    ],
+    "reason": "GPUのSASSスケジュールを深層強化学習で最適化するCuAsmRLであり、LLM向けCUDAカーネルのコンパイラ最適化に隣接するが対象は汎用アセンブリスケジューリングで推論システムとしての実証範囲が限られるため境界とする。",
+    "first_checked_at": "2026-12-11T14:50:42+00:00",
+    "last_checked_at": "2026-12-11T14:50:42+00:00",
+    "linked_from": [
+      "papers/inference/09-kernel-runtime-compilation/2019-triton-an-intermediate-language-and-compiler-for-tiled-neural-network-computations.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "CuAsmRL: Optimizing GPU SASS Schedules via Deep Reinforcement Learning"
+  },
+  "processed_at": "2026-12-11T14:50:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-fe20dcf9b0ee",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

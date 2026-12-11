@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c3d2b87ebf73cab7-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2601.01915",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2601.01915",
+    "identity_tokens": [
+      "arXiv:2601.01915"
+    ],
+    "reason": "知的な画像編集のための学習不要の対話アシスタントという画像編集応用がタイトルで明示されており、LLM推論システムの主題ではないため除外する。",
+    "first_checked_at": "2026-12-11T14:50:40+00:00",
+    "last_checked_at": "2026-12-11T14:50:40+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+    ],
+    "title": "TalkPhoto: A Versatile Training-Free Conversational Assistant for Intelligent Image Editing"
+  },
+  "processed_at": "2026-12-11T14:50:40+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c3d2b87ebf73",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

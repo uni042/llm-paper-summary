@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1d1c69cd903dc23a-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1093/jamia/ocad228",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1093/jamia/ocad228",
+    "identity_tokens": [
+      "DOI:10.1093/jamia/ocad228"
+    ],
+    "reason": "2型糖尿病患者のうつ・不安リスク予測への対照事前学習の適用という医療応用がタイトルで明示されており、LLM推論システムの主題ではないため除外する。",
+    "first_checked_at": "2026-12-11T14:50:34+00:00",
+    "last_checked_at": "2026-12-11T14:50:34+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2022-2202.10447-transformer-quality-in-linear-time.md"
+    ],
+    "title": "Applying contrastive pre-training for depression and anxiety risk prediction in type 2 diabetes patients based on heterogeneous electronic health records: a primary healthcare case study"
+  },
+  "processed_at": "2026-12-11T14:50:34+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1d1c69cd903d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

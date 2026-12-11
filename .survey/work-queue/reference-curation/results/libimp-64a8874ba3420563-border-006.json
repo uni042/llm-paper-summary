@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-64a8874ba3420563-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/access.2026.3722613",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/access.2026.3722613",
+    "identity_tokens": [
+      "DOI:10.1109/access.2026.3722613"
+    ],
+    "reason": "SBCとeGPUの統合で中小規模LLMを低消費電力に配備する構成の実測研究であり、ハードウェア構成の検証として有用だが新たな推論機構の提案は薄いため。",
+    "first_checked_at": "2026-12-11T14:50:36+00:00",
+    "last_checked_at": "2026-12-11T14:50:36+00:00",
+    "linked_from": [
+      "papers/training/01-training-offload-memory-systems/2019-1910.02054-zero.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "New Possibilities: Integrating an SBC With an eGPU for Small- to Medium-Scale LLMs"
+  },
+  "processed_at": "2026-12-11T14:50:36+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-64a8874ba342",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

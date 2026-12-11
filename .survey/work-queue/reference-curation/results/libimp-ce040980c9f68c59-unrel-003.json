@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ce040980c9f68c59-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2606.23416",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2606.23416",
+    "identity_tokens": [
+      "arXiv:2606.23416"
+    ],
+    "reason": "注意を用いて悪性エージェントスキルを検出するLocate-and-Judgeはセキュリティ検出手法であり、LLM推論システムへの技術的貢献は確認できないため。",
+    "first_checked_at": "2026-12-11T14:50:41+00:00",
+    "last_checked_at": "2026-12-11T14:50:41+00:00",
+    "linked_from": [
+      "papers/inference/13-sparse-attention/2026-2606.19348-deepseek-v4-towards-highly-efficient-million-token-context-intelligence.md"
+    ],
+    "title": "Detecting Malicious Agent Skills in the Wild using Attention"
+  },
+  "processed_at": "2026-12-11T14:50:41+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ce040980c9f6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

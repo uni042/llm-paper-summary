@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8cafbcbb0e0337cf-unrel-020",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2411.05873",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2411.05873",
+    "identity_tokens": [
+      "arXiv:2411.05873"
+    ],
+    "reason": "MCU上のメモリ効率的な量子化・逆伝播なし学習（Poor Man's Training）であり、学習側の話であって推論システムではないため対象外とする。",
+    "first_checked_at": "2026-12-11T14:50:38+00:00",
+    "last_checked_at": "2026-12-11T14:50:38+00:00",
+    "linked_from": [
+      "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md"
+    ],
+    "title": "Poor Man’s Training on MCUs: A Memory-Efficient Quantized Back-Propagation-Free Approach"
+  },
+  "processed_at": "2026-12-11T14:50:38+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8cafbcbb0e03",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

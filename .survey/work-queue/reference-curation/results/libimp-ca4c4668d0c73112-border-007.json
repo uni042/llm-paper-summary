@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ca4c4668d0c73112-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/tmc.2024.3465434",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/tmc.2024.3465434",
+    "identity_tokens": [
+      "DOI:10.1109/tmc.2024.3465434"
+    ],
+    "reason": "資源制約エッジでの多テナント・リアルタイム動画分析向けにモデル分割とGPU割当を共同最適化するシステムであり、推論基盤に隣接するが対象は動画分析のDNNでLLM推論への適用はないため境界とする。",
+    "first_checked_at": "2026-12-11T14:50:40+00:00",
+    "last_checked_at": "2026-12-11T14:50:40+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2022-86ae29947ea5-serving-heterogeneous-machine-learning-models-on-multi-gpu-servers-with-.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Joint Configuration Optimization and GPU Allocation for Multi-Tenant Real-Time Video Analytics on Resource-Constrained Edge"
+  },
+  "processed_at": "2026-12-11T14:50:40+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ca4c4668d0c7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

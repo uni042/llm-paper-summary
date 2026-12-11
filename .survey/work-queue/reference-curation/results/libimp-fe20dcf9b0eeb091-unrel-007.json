@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-fe20dcf9b0eeb091-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2104.03420",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2104.03420",
+    "identity_tokens": [
+      "arXiv:2104.03420"
+    ],
+    "reason": "低精度テンソル法でFPGA上の学習メモリを削減する研究であり、学習側の話であって推論システムではないため対象外とする。",
+    "first_checked_at": "2026-12-11T14:50:42+00:00",
+    "last_checked_at": "2026-12-11T14:50:42+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2019-1901.10787-tensorized-embedding-layers-for-efficient-model-compression.md"
+    ],
+    "title": "On-FPGA Training with Ultra Memory Reduction: A Low-Precision Tensor Method"
+  },
+  "processed_at": "2026-12-11T14:50:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-fe20dcf9b0ee",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-09aa70b1d412d7b0-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2210.00882",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2210.00882",
+    "identity_tokens": [
+      "arXiv:2210.00882"
+    ],
+    "reason": "データフローフラグメントによる分散強化学習MSRLであり、学習基盤の話であって推論システムではないため対象外とする。",
+    "first_checked_at": "2026-12-11T14:50:33+00:00",
+    "last_checked_at": "2026-12-11T14:50:33+00:00",
+    "linked_from": [
+      "papers/inference/15-inference-simulation-emulation/2017-1712.05889-ray-a-distributed-framework-for-emerging-ai-applications.md"
+    ],
+    "title": "MSRL: Distributed Reinforcement Learning with Dataflow Fragments"
+  },
+  "processed_at": "2026-12-11T14:50:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-09aa70b1d412",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

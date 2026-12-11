@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-64a8874ba3420563-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/iiswc59245.2023.00033",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/iiswc59245.2023.00033",
+    "identity_tokens": [
+      "DOI:10.1109/iiswc59245.2023.00033"
+    ],
+    "reason": "CompressionGPTは量子化・プルーニング済みLLMを不揮発メモリに載せる際のビットエラー耐性を評価する研究であり、圧縮推論の前提条件の検証であって高速化手法自体ではないため。",
+    "first_checked_at": "2026-12-11T14:50:36+00:00",
+    "last_checked_at": "2026-12-11T14:50:36+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2301.00774-sparsegpt-massive-language-models-can-be-accurately-pruned-in-one-shot.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "CompressionGPT: Evaluating Fault Tolerance of a Compressed Large Language Model"
+  },
+  "processed_at": "2026-12-11T14:50:36+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-64a8874ba342",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

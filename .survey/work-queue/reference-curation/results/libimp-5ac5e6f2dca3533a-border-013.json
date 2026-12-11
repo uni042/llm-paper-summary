@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5ac5e6f2dca3533a-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1145/3838806",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1145/3838806",
+    "identity_tokens": [
+      "DOI:10.1145/3838806"
+    ],
+    "reason": "アクセラレータ向けキャッシュモデリング枠組みはノンブロッキングキャッシュの構成探索を高速化するが、対象は汎用アクセラレータ設計でありLLM推論への直接性は薄いため。",
+    "first_checked_at": "2026-12-11T14:50:36+00:00",
+    "last_checked_at": "2026-12-11T14:50:36+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2301.00774-sparsegpt-massive-language-models-can-be-accurately-pruned-in-one-shot.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "A Cache Modeling Framework for Accelerator Systems"
+  },
+  "processed_at": "2026-12-11T14:50:36+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5ac5e6f2dca3",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

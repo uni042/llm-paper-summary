@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1d1c69cd903dc23a-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:1912.11040",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:1912.11040",
+    "identity_tokens": [
+      "arXiv:1912.11040"
+    ],
+    "reason": "大語彙の端から端までの音声認識システムの学習という音声応用がタイトルで明示されており、LLM推論システムの主題ではないため除外する。",
+    "first_checked_at": "2026-12-11T14:50:34+00:00",
+    "last_checked_at": "2026-12-11T14:50:34+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+    ],
+    "title": "End-to-End Training of a Large Vocabulary End-to-End Speech Recognition System"
+  },
+  "processed_at": "2026-12-11T14:50:34+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1d1c69cd903d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

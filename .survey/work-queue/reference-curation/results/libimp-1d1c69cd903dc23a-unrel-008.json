@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1d1c69cd903dc23a-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2107.05223",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2107.05223",
+    "identity_tokens": [
+      "arXiv:2107.05223"
+    ],
+    "reason": "記号的ピアノ音楽分類タスクのためのBERT風事前学習という音楽応用がタイトルで明示されており、LLM推論システムの主題ではないため除外する。",
+    "first_checked_at": "2026-12-11T14:50:34+00:00",
+    "last_checked_at": "2026-12-11T14:50:34+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2020-2009.14794-rethinking-attention-with-performers.md"
+    ],
+    "title": "BERT-like Pre-training for Symbolic Piano Music Classification Tasks"
+  },
+  "processed_at": "2026-12-11T14:50:34+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1d1c69cd903d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
