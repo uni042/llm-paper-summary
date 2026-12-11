@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ffff1deada11f3a3-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2611.17068",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2611.17068",
+    "identity_tokens": [
+      "arXiv:2611.17068"
+    ],
+    "reason": "abstractを確認し、「Program evolution provides a promising approach to discover agent memory designs and study the choices underly」という内容から、本論文の主目的はLLM推論システム以外にあり、推論基盤への直接の技術的貢献は確認できないためunrelatedとした（対象: Discovering Effective Agent Memory Designs through Program E）。",
+    "first_checked_at": "2026-12-11T17:39:06+00:00",
+    "last_checked_at": "2026-12-11T17:39:06+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2026-2605.22411-defermem-query-time-evidence-distillation-via-reinforcement-learning-for.md"
+    ],
+    "title": "Discovering Effective Agent Memory Designs through Program Evolution"
+  },
+  "processed_at": "2026-12-11T17:39:06+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ffff1deada11",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

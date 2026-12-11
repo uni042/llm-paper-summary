@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ffb22fd7262ca82b-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2509.24621",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2509.24621",
+    "identity_tokens": [
+      "arXiv:2509.24621"
+    ],
+    "reason": "abstractを確認し、「Multimodal large language models (MLLMs) are emerging as versatile foundations for mixed-modality retrieval. Y」という内容から、本論文の主目的はLLM推論システム以外にあり、推論基盤への直接の技術的貢献は確認できないためunrelatedとした（対象: FreeRet: MLLMs as Training-Free Retrievers）。",
+    "first_checked_at": "2026-12-11T17:39:06+00:00",
+    "last_checked_at": "2026-12-11T17:39:06+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2025-2503.20215-qwen2-5-omni-technical-report.md"
+    ],
+    "title": "FreeRet: MLLMs as Training-Free Retrievers"
+  },
+  "processed_at": "2026-12-11T17:39:06+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ffb22fd7262c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

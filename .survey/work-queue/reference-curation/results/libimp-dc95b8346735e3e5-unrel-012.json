@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-dc95b8346735e3e5-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.11132",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.11132",
+    "identity_tokens": [
+      "arXiv:2610.11132"
+    ],
+    "reason": "タイトルが示すとおり教師ありファインチューニングにおける忘却緩和の学習研究であり、推論システムの対象外のためtitle-screenでunrelatedとした。",
+    "first_checked_at": "2026-12-11T17:39:05+00:00",
+    "last_checked_at": "2026-12-11T17:39:05+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2505.24298-areal-a-large-scale-asynchronous-reinforcement-learning-system-for-langu.md"
+    ],
+    "title": "SFT-as-Context Mitigates Forgetting in Supervised Fine-Tuning"
+  },
+  "processed_at": "2026-12-11T17:39:05+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-dc95b8346735",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

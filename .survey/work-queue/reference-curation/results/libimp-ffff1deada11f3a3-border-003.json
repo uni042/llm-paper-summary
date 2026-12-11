@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ffff1deada11f3a3-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.29378",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.29378",
+    "identity_tokens": [
+      "arXiv:2610.29378"
+    ],
+    "reason": "abstractを確認し、「Quantization-aware training (QAT) aims to recover reasoning capabilities in low-bit large language models (LLM」という内容から、推論効率化との関連は認められるものの、貢献が汎用・応用寄り又はLLM推論への直接性が限定的なためborderlineとした（対象: Right On Q: Recovering Reasoning under Quantization via Self）。",
+    "first_checked_at": "2026-12-11T17:39:06+00:00",
+    "last_checked_at": "2026-12-11T17:39:06+00:00",
+    "linked_from": [
+      "papers/inference/16-weight-quantization-compression/2026-2601.14888-what-makes-low-bit-quantization-aware-training-work-for-reasoning-llms-a.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Right On Q: Recovering Reasoning under Quantization via Self-Generated Trajectories"
+  },
+  "processed_at": "2026-12-11T17:39:06+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ffff1deada11",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

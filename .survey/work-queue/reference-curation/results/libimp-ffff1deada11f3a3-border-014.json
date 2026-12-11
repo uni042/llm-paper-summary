@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ffff1deada11f3a3-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.33135",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.33135",
+    "identity_tokens": [
+      "arXiv:2611.33135"
+    ],
+    "reason": "abstractを確認し、「Language models can generate LEGO$^\\circledR$ assemblies from text, but their builds often contain parts that 」という内容から、推論効率化との関連は認められるものの、貢献が汎用・応用寄り又はLLM推論への直接性が限定的なためborderlineとした（対象: BriConstrain: Geometrically Constrained Decoding for Autoreg）。",
+    "first_checked_at": "2026-12-11T17:39:06+00:00",
+    "last_checked_at": "2026-12-11T17:39:06+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2411.15100-xgrammar-flexible-and-efficient-structured-generation-engine-for-large-l.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "BriConstrain: Geometrically Constrained Decoding for Autoregressive Brick Assembly Generation"
+  },
+  "processed_at": "2026-12-11T17:39:06+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ffff1deada11",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

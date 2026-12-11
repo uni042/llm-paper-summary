@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ffff1deada11f3a3-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.28072",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.28072",
+    "identity_tokens": [
+      "arXiv:2610.28072"
+    ],
+    "reason": "abstractを確認し、「Learning rate schedules are typically fixed before training begins, yet when fine-tuning large language models」という内容から、本論文の主目的はLLM推論システム以外にあり、推論基盤への直接の技術的貢献は確認できないためunrelatedとした（対象: MuPACE: Learning to Pace Muon for LoRA Fine-Tuning）。",
+    "first_checked_at": "2026-12-11T17:39:06+00:00",
+    "last_checked_at": "2026-12-11T17:39:06+00:00",
+    "linked_from": [
+      "papers/inference/13-sparse-attention/2026-2606.19348-deepseek-v4-towards-highly-efficient-million-token-context-intelligence.md"
+    ],
+    "title": "MuPACE: Learning to Pace Muon for LoRA Fine-Tuning"
+  },
+  "processed_at": "2026-12-11T17:39:06+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ffff1deada11",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

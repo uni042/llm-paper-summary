@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8ebc942852f2c6d1-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.10033",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.10033",
+    "identity_tokens": [
+      "arXiv:2610.10033"
+    ],
+    "reason": "abstractを確認し、「A theoretical understanding of multi-head self-attention is fundamental to the study of modern neural networks」という内容から、推論効率化との関連は認められるものの、貢献が汎用・応用寄り又はLLM推論への直接性が限定的なためborderlineとした（対象: Gaussian Equivalence for Multi-Head Self-Attention）。",
+    "first_checked_at": "2026-12-11T17:39:04+00:00",
+    "last_checked_at": "2026-12-11T17:39:04+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2026-2606.04032-do-transformers-need-three-projections-systematic-study-of-qkv-variants.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Gaussian Equivalence for Multi-Head Self-Attention"
+  },
+  "processed_at": "2026-12-11T17:39:04+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8ebc942852f2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

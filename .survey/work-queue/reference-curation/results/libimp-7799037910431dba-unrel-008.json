@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7799037910431dba-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2605.18719",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2605.18719",
+    "identity_tokens": [
+      "arXiv:2605.18719"
+    ],
+    "reason": "abstractを確認し、「Diffusion models have been widely studied for removing unsafe content learned during pre-training. Existing me」という内容から、本論文の主目的はLLM推論システム以外にあり、推論基盤への直接の技術的貢献は確認できないためunrelatedとした（対象: SafeDiffusion-R1: Online Reward Steering for Safe Diffusion ）。",
+    "first_checked_at": "2026-12-11T17:39:04+00:00",
+    "last_checked_at": "2026-12-11T17:39:04+00:00",
+    "linked_from": [
+      "papers/inference/07-kv-cache-optimization-compression/2023-2305.17118-scissorhands.md"
+    ],
+    "title": "SafeDiffusion-R1: Online Reward Steering for Safe Diffusion Post-Training"
+  },
+  "processed_at": "2026-12-11T17:39:04+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-779903791043",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

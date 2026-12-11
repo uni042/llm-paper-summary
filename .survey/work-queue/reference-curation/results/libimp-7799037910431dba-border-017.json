@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7799037910431dba-border-017",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2606.21101",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2606.21101",
+    "identity_tokens": [
+      "arXiv:2606.21101"
+    ],
+    "reason": "abstractを確認し、「Deep learning technology has enhanced the ability of Click-through rate (CTR) prediction models to learn featu」という内容から、推論効率化との関連は認められるものの、貢献が汎用・応用寄り又はLLM推論への直接性が限定的なためborderlineとした（対象: DPIFrame: A Dual-Level Parallelism Acceleration Framework fo）。",
+    "first_checked_at": "2026-12-11T17:39:04+00:00",
+    "last_checked_at": "2026-12-11T17:39:04+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2021-2110.15032-oneflow-redesign-the-distributed-deep-learning-framework-from-scratch.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "DPIFrame: A Dual-Level Parallelism Acceleration Framework for CTR Model Inference"
+  },
+  "processed_at": "2026-12-11T17:39:04+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-779903791043",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

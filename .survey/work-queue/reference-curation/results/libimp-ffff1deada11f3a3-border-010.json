@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ffff1deada11f3a3-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.13762",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.13762",
+    "identity_tokens": [
+      "arXiv:2611.13762"
+    ],
+    "reason": "abstractを確認し、「GPUs have become essential to many fields, including AI and scientific computing. As GPUs grow more complex, t」という内容から、推論効率化との関連は認められるものの、貢献が汎用・応用寄り又はLLM推論への直接性が限定的なためborderlineとした（対象: Exploiting What NVIDIA Profilers Hide: Fast and Accurate Ana）。",
+    "first_checked_at": "2026-12-11T17:39:06+00:00",
+    "last_checked_at": "2026-12-11T17:39:06+00:00",
+    "linked_from": [
+      "papers/inference/15-inference-simulation-emulation/2026-2601.14910-synperf-a-hybrid-analytical-ml-framework-for-gpu-performance-prediction.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Exploiting What NVIDIA Profilers Hide: Fast and Accurate Analytical GPU Performance Modeling"
+  },
+  "processed_at": "2026-12-11T17:39:06+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ffff1deada11",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

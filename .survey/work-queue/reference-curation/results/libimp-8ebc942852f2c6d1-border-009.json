@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8ebc942852f2c6d1-border-009",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.08716",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.08716",
+    "identity_tokens": [
+      "arXiv:2610.08716"
+    ],
+    "reason": "abstractを確認し、「Generative retrieval trains a language model to generate the identifier of a relevant document. Recent work re」という内容から、推論効率化との関連は認められるものの、貢献が汎用・応用寄り又はLLM推論への直接性が限定的なためborderlineとした（対象: Disentangling Paradigm, Identifier, and Decoding in Generati）。",
+    "first_checked_at": "2026-12-11T17:39:04+00:00",
+    "last_checked_at": "2026-12-11T17:39:04+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2025-2503.09573-block-diffusion-interpolating-between-autoregressive-and-diffusion-langu.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Disentangling Paradigm, Identifier, and Decoding in Generative Retrieval"
+  },
+  "processed_at": "2026-12-11T17:39:04+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8ebc942852f2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
