@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Fixed Memory, Long Context: Semantic Gravity Fields for Unmodified Language Models",
+      "source_url": "https://arxiv.org/abs/2612.17084",
+      "year": 2026,
+      "published": "2026-12-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "A transformer's key-value (KV) cache grows with every token it reads, so long context is usually paid for with memory, with retraining, or with a retrieval pipeline outside the model. We evaluate Semantic Gravity Fields (SGF), a training-free replacement for the KV cache of an unmodified model. SGF keeps a fixed-size field that represents the whole history the model has read, not a window of recent tokens. Beside the field it writes the exact details it may need later to an orbital memory on disk, and brings them back into the model's context when a later turn needs them (orbital recall). On Gemma 4 E2B, a model of about 2B effective parameters trained to 128K tokens, SGF's resident state, what it holds in RAM and GPU memory, is about 19 MB at every length from 4K to 4M tokens. On the 13 RULER tasks SGF matches or beats full KV at five of six lengths up to the trained context, finishing at 87.1 against 72.5 at 128K, and keeps going: 86.3 at 1M, 80.7 at 2M and 82.4 at 4M, where a full-KV cache would need 25.8 GB. The decline from 128K to 4M is not distinguishable from zero. A streaming cache of the same size falls to 10.6 by 128K. At 2M the curve is within a point of the strongest published result, from a 9B model retrained on about 2T tokens. These are the highest scores we found at 1M and 2M for a method that does not train the model. At 4M it is the only full RULER result we found for a method that does not train the model. Two 20,000-turn conversations (8.4M and 9.2M tokens, two model families) run with flat memory, speed and hand-checked failure rate. In a four-year, 2M-token conversation with 424 questions about facts mentioned in passing, E2B answers 71% correctly with thinking on. Most of the remaining misses come from how the model uses what orbital recall gives it, so these scores should rise with larger models.",
+      "identifiers": [
+        "SemanticScholar:6652f9c3dd7ccbacf7ee3dfb3884f33960c74098"
+      ],
+      "semantic_scholar_id": "6652f9c3dd7ccbacf7ee3dfb3884f33960c74098",
+      "canonical_id": "arXiv:2612.17084",
+      "arxiv_id": "2612.17084",
+      "authors": [
+        "Curtis Siemens"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "SGF introduces a training-free fixed-19MB KV cache replacement with disk-backed orbital recall scaling unmodified LLMs to 4M tokens.",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU",
+      "source_url": "https://arxiv.org/abs/2612.17137",
+      "year": 2026,
+      "published": "2026-12-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large Language Models (LLMs) have outgrown the memory of the GPUs that serve them, with recent Mixture-of-Experts (MoE) models requiring up to 5.8x the memory capacity of state-of-the-art GPUs. While High-Bandwidth Flash (HBF) closes this gap through 16x the density of High-Bandwidth Memory (HBM), it does so at 100-1000x higher read latency and lower bandwidth. Prior work hides this latency through prefetching, but the GPU's cores remain exposed to HBF and thus are bound by its reduced bandwidth. To this end, we propose HBFetch, a heterogeneous memory architecture that stores the experts of an MoE model in HBF, keeps write-heavy data (e.g., the key-value cache) in HBM and migrates the experts selected by each layer to HBM shortly before their use. As a result, the GPU's cores read exclusively from HBM, providing the capacity of HBF at the bandwidth and latency of HBM. HBFetch relies on the insight that MoE decoder layers leave sufficient HBM bandwidth idle to migrate the experts of the next layer while the current layer executes. To leverage this idle bandwidth, HBFetch introduces two key mechanisms: copy lists, which allow data-dependent migrations to be triggered by the GPU (i.e., without involving the host) while sustaining the full bandwidth of HBF, and interference-aware memory scheduling, which minimizes the interference of migration writes with the memory requests of the GPU's cores. HBFetch therefore enables a single GPU to serve up to 5.8x larger models at 15 to 52 tokens per second, improving decode throughput by a geometric mean of 1.21x over back-end prefetching, 1.17x over a naive copy engine and 7.96x over expert offloading over PCIe.",
+      "identifiers": [
+        "SemanticScholar:c4544163b821122b3fc17c43d00b62b0cd1e97b6"
+      ],
+      "semantic_scholar_id": "c4544163b821122b3fc17c43d00b62b0cd1e97b6",
+      "canonical_id": "arXiv:2612.17137",
+      "arxiv_id": "2612.17137",
+      "authors": [
+        "Hakam Atassi",
+        "Noa Zilberman",
+        "Amro Awad"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "HBFetch stores MoE experts in High-Bandwidth Flash and migrates active experts to HBM via GPU-triggered copy lists overlapped with layer execution.",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-2a0791fcf35a",
+    "round": "libimp-2a0791fcf35acdf3-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 17,
+    "round_submission_count": 4,
+    "round_submission_index": 4,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-2a0791fcf35acdf3-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-2a0791fcf35acdf3-pre01.json",
+    "receipt": "sha256:77d64cfbfcf1d99b4ea0d36747956f7771ba06f9b410f549aa0ef2d2e5a4efba"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-2a0791fcf35a",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

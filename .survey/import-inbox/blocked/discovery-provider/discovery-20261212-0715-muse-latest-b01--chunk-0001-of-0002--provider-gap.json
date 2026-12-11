@@ -2,10 +2,10 @@
   "schema_version": 2,
   "artifact_type": "discovery_run",
   "worker_id": "muse",
-  "run_key": "muse-20261212-latest-b01::chunk-0001-of-0002",
+  "run_key": "muse-20261212-latest-b01::provider-gap",
   "origin": "discovery_latest_search",
   "reference_main_sha": "914d9c40fc16e5698ce1700de3f1ed93601f254c",
-  "record_count": 20,
+  "record_count": 11,
   "records": [
     {
       "classification": "accept",
@@ -38,36 +38,6 @@
       "origin": "discovery_latest_search"
     },
     {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2612.16402",
-      "identity_tokens": [
-        "arXiv:2612.16402"
-      ],
-      "title": "Joint KV Cache Scheduling and Resource Allocation for Collaborative LLM Inference in Wireless Edge Networks",
-      "reason": "無線エッジネットワーク上で基地局LLMのKVキャッシュを共有する協調推論の資源配分最適化を定式化した研究であり、KV共有の発想は推論系だが主眼は通信・計算資源の最適化問題であり、サービング機構の実装貢献は薄いためborderlineとした。",
-      "source_url": "https://arxiv.org/abs/2612.16402",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-12T07:20:00+09:00",
-      "last_checked_at": "2026-12-12T07:20:00+09:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
-    },
-    {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2612.16393",
-      "identity_tokens": [
-        "arXiv:2612.16393"
-      ],
-      "title": "CoRoll: Fast and Memory-Efficient Mixed-Version Rollout for Asynchronous RL Post-Training",
-      "reason": "非同期RLポストトレーニングで版の異なる軌跡のロールアウトを混在させるCoRollは、サービングエンジンのKV再構築回避など推論系技術を含むが、主目的は学習パイプラインの効率化であり推論システムへの貢献は従属的なためborderlineとした。",
-      "source_url": "https://arxiv.org/abs/2612.16393",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-12T07:20:00+09:00",
-      "last_checked_at": "2026-12-12T07:20:00+09:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
-    },
-    {
       "classification": "accept",
       "canonical_id": "arXiv:2612.16389",
       "identity_tokens": [
@@ -76,36 +46,6 @@
       "title": "Trans-KV: Geometry-Decoupled Dual-Regime Streaming Quantization for Heterogeneous Long-Context KV Caches",
       "reason": "長文脈KVキャッシュ向けに幾何を分離した二体制ストリーミング量子化Trans-KVを提案し、ビット割当てを接頭辞クエリで導くKV圧縮機構を示しており、KVキャッシュ量子化への直接貢献が確認できるためacceptとした。",
       "source_url": "https://arxiv.org/abs/2612.16389",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-12T07:20:00+09:00",
-      "last_checked_at": "2026-12-12T07:20:00+09:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
-    },
-    {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2612.16326",
-      "identity_tokens": [
-        "arXiv:2612.16326"
-      ],
-      "title": "Beyond Isolated Speedups: Agentic Co-Optimization for VLM Inference",
-      "reason": "視覚トークン削減・量子化・ランタイム最適化をエージェントが品質制約付きで共最適化するAgent4FastVLMはVLM推論高速化を扱うが、主眼は最適化スキルの探索エージェントであり、推論機構自体の新規貢献は薄いためborderlineとした。",
-      "source_url": "https://arxiv.org/abs/2612.16326",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-12T07:20:00+09:00",
-      "last_checked_at": "2026-12-12T07:20:00+09:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
-    },
-    {
-      "classification": "unrelated",
-      "canonical_id": "arXiv:2612.16323",
-      "identity_tokens": [
-        "arXiv:2612.16323"
-      ],
-      "title": "ForceEdit: Scaling Multi-Turn Image Editing to 1,000 Turns",
-      "reason": "複数ターン画像編集の安定化を扱うForceEditの研究であり、対象は画像編集モデルの学習手法で、LLM推論システムへの技術的貢献は要旨上確認できないためunrelatedとした。",
-      "source_url": "https://arxiv.org/abs/2612.16323",
       "body_check": "abstract_screen_only; body_not_read",
       "first_checked_at": "2026-12-12T07:20:00+09:00",
       "last_checked_at": "2026-12-12T07:20:00+09:00",
@@ -173,36 +113,6 @@
       "origin": "discovery_latest_search"
     },
     {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2612.15798",
-      "identity_tokens": [
-        "arXiv:2612.15798"
-      ],
-      "title": "Beyond the Homogeneity Wall: A System-Level Perspective on Emerging Accelerators for Heterogeneous Agent Serving Clusters",
-      "reason": "新興アクセラレータ混在のエージェントサービングクラスタを対象とするシミュレーションフレームワークQuettaSimの展望的論文であり、推論基盤の計測には関わるが新規のサービング機構の提案ではないためborderlineとした。",
-      "source_url": "https://arxiv.org/abs/2612.15798",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-12T07:20:00+09:00",
-      "last_checked_at": "2026-12-12T07:20:00+09:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
-    },
-    {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2612.15740",
-      "identity_tokens": [
-        "arXiv:2612.15740"
-      ],
-      "title": "SuBitKV: Sub-Bit KV Cache Compression for Autoregressive Video Generation",
-      "reason": "自己回帰ビデオ生成向けのサブビットKVキャッシュ圧縮SuBitKVの提案であり、KV圧縮機構自体は推論系技術だが対象はビデオ生成モデルであり、LLM推論システムへの適用は要旨上確認できないためborderlineとした。",
-      "source_url": "https://arxiv.org/abs/2612.15740",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-12T07:20:00+09:00",
-      "last_checked_at": "2026-12-12T07:20:00+09:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
-    },
-    {
       "classification": "accept",
       "canonical_id": "arXiv:2612.15728",
       "identity_tokens": [
@@ -233,21 +143,6 @@
       "origin": "discovery_latest_search"
     },
     {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2612.16914",
-      "identity_tokens": [
-        "arXiv:2612.16914"
-      ],
-      "title": "StackEvolve: Autonomous Optimization of AI Systems with Coding Agents",
-      "reason": "コーディングエージェントによる分散AIシステムの自律最適化フレームワークStackEvolveの提案であり、対象は汎用のシステム最適化エージェントで、LLM推論機構そのものへの直接貢献は限定的なためborderlineとした。",
-      "source_url": "https://arxiv.org/abs/2612.16914",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-12T07:20:00+09:00",
-      "last_checked_at": "2026-12-12T07:20:00+09:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
-    },
-    {
       "classification": "accept",
       "canonical_id": "arXiv:2612.16478",
       "identity_tokens": [
@@ -256,21 +151,6 @@
       "title": "Outlier-Preserved Quantization for Speculative Decoding",
       "reason": "投機的デコードのドラフトモデル量子化で受理率低下を防ぐため、外れ値保存型の混合精度割当てを行うOPQSpecを提案し、量子化と投機的デコードの相互作用を直接扱っているためacceptとした。",
       "source_url": "https://arxiv.org/abs/2612.16478",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-12T07:20:00+09:00",
-      "last_checked_at": "2026-12-12T07:20:00+09:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
-    },
-    {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2612.16102",
-      "identity_tokens": [
-        "arXiv:2612.16102"
-      ],
-      "title": "Don't Waste Tokens: Relaxed Resampling Speculative Decoding (RRSD) for Autoregressive Image Generation",
-      "reason": "自己回帰画像生成向けに視覚トークン類似度で検証継続を判断する緩和型再サンプリング投機的デコードRRSDの提案であり、投機的デコード機構ではあるが対象は画像生成でLLM推論への適用は確認できないためborderlineとした。",
-      "source_url": "https://arxiv.org/abs/2612.16102",
       "body_check": "abstract_screen_only; body_not_read",
       "first_checked_at": "2026-12-12T07:20:00+09:00",
       "last_checked_at": "2026-12-12T07:20:00+09:00",
@@ -291,25 +171,24 @@
       "last_checked_at": "2026-12-12T07:20:00+09:00",
       "linked_from": [],
       "origin": "discovery_latest_search"
-    },
-    {
-      "classification": "unrelated",
-      "canonical_id": "arXiv:2612.17007",
-      "identity_tokens": [
-        "arXiv:2612.17007"
-      ],
-      "title": "Deadline-Aware LLM-Assisted Task Offloading for Multi-access Edge Computing",
-      "reason": "LLMをマルチアクセスエッジコンピューティングのタスクオフloading制御器として使う応用研究であり、LLM推論システム自体の機構への技術的貢献は要旨上確認できないためunrelatedとした。",
-      "source_url": "https://arxiv.org/abs/2612.17007",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-12T07:20:00+09:00",
-      "last_checked_at": "2026-12-12T07:20:00+09:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
     }
   ],
   "parent_run_key": "muse-20261212-latest-b01",
   "chunk_index": 1,
   "chunk_count": 2,
-  "source_record_count": 34
+  "source_record_count": 34,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261212-0715-muse-latest-b01--chunk-0001-of-0002.json",
+  "provider_gap_ids": [
+    "arXiv:2612.15709",
+    "arXiv:2612.15728",
+    "arXiv:2612.15818",
+    "arXiv:2612.16196",
+    "arXiv:2612.16206",
+    "arXiv:2612.16243",
+    "arXiv:2612.16389",
+    "arXiv:2612.16478",
+    "arXiv:2612.17080",
+    "arXiv:2612.17084",
+    "arXiv:2612.17137"
+  ]
 }

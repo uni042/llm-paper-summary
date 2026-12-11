@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Not All Visual Tokens Are Equally Safe to Remove:Consequence-Sensitive Visual Token Compression",
+      "source_url": "https://arxiv.org/abs/2608.09176",
+      "year": 2026,
+      "published": "2026-08-10",
+      "venue": "arXiv.org",
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Visual token compression for vision--language models (VLMs) has largely relied on criteria such as attention, redundancy, and uncertainty to maximize average accuracy under a fixed compute budget, implicitly assuming that all errors carry equal cost. However, the consequence of an incorrect prediction on downstream tasks is rarely symmetric: misreading an invoice amount can be far more costly than misclassifying a background color. Motivated by this, we introduce consequence-sensitive visual token compression, which allocates visual computation across requests according to their potential error costs. Our method follows a calibrate-then-allocate procedure, estimating consequence-specific error-budget curves offline and applying the calibrated token budgets online using consequence signals available from question or task information. On a controlled within-task benchmark, high- and low-consequence questions are drawn from the same document images, so content alone cannot reveal which questions are costly to get wrong. In this setting, our method reduces high-stakes errors from 0.300 to 0.133 under the same total token budget, whereas a content-driven allocator performs no better than uniform allocation. Measuring how error rates change with token budget across different cost ratios, we derive an allocation frontier: uniform allocation is optimal when errors are equally costly, and token transfer toward high-consequence questions becomes increasingly beneficial as the cost gap grows. This allocation principle generalizes well across three dense vision-language benchmarks, two budget realization mechanisms (token deletion and resolution reallocation), two VLM architectures, and multiple token selection strategies. On a realistic mixed workload, consequence-sensitive allocation reduces cost-weighted error by 38% while achieving approximately 21% lower latency than full-resolution inference.",
+      "identifiers": [
+        "SemanticScholar:a7732fa26a91c9bcb12b7ffe122146100392ef30"
+      ],
+      "semantic_scholar_id": "a7732fa26a91c9bcb12b7ffe122146100392ef30",
+      "canonical_id": "arXiv:2608.09176",
+      "arxiv_id": "2608.09176",
+      "doi": "10.48550/arXiv.2608.09176",
+      "authors": [
+        "Jing Wen",
+        "Liang He",
+        "Ming-Yu Cao",
+        "Hao-Yue Wang",
+        "Min-Xuan Hu",
+        "Kang-Ning Cui",
+        "Xi-Lu Wang"
+      ],
+      "priority": 104,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 104,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 123,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Allocates VLM visual token compression budgets dynamically online per request using calibrated downstream error-cost curves.",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "title": "Seeing Once is Enough? Online Geometry-Aware Token Pruning for 3D Question Answering",
+      "source_url": "https://arxiv.org/abs/2607.04079",
+      "year": 2026,
+      "published": "2026-07-05",
+      "venue": "arXiv.org",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Recent Multi-modal Large Language Models (MLLMs) have demonstrated remarkable performance on 2D question answering tasks. However, extending these models to the 3D question answering remains challenging, as they typically require multiple views of the scene, which incurs substantial computational cost at inference. To mitigate this issue, existing solutions rely on strategic frame selection or token-merging algorithms that require preprocessing in advance all frames of the scene, i.e., an offline fashion. In contrast, we propose the first online token-pruning method that can be integrated seamlessly with current MLLM models for 3D question answering tasks, without additional training and with lower memory usage.Our key insight is to project each input frame into a shared voxel space using depth information and camera pose, identifying spatially-overlapped regions across frames and selectively pruning redundant image tokens before they enter the language model. Our method enables efficient online processing while reducing up to 50% of token usage. We apply this approach to Qwen2.5-VL-7B and Qwen3-VL-8B, demonstrating improved performance on the ScanQA, SQA3D, and OpenEQA-HM3D benchmarks.",
+      "identifiers": [
+        "SemanticScholar:67fc9407c5d94c2098ac393700071f037c4f6b86"
+      ],
+      "semantic_scholar_id": "67fc9407c5d94c2098ac393700071f037c4f6b86",
+      "canonical_id": "arXiv:2607.04079",
+      "arxiv_id": "2607.04079",
+      "doi": "10.48550/arXiv.2607.04079",
+      "authors": [
+        "Ruei-Chi Lai",
+        "Bolivar Solarte",
+        "Chin-Hsuan Wu",
+        "Yi-Hsuan Tsai",
+        "Min Sun"
+      ],
+      "priority": 102,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 102,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 159,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Online voxel-projection visual token pruning removes spatially redundant multi-view tokens before the MLLM language backbone, cutting token usage up to 50%.",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "title": "Global Context Compression with Interleaved Vision-Text Transformation",
+      "source_url": "https://arxiv.org/abs/2601.10378",
+      "year": 2026,
+      "published": "2026-01-15",
+      "venue": "arXiv.org",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Recent achievements of vision-language models in end-to-end OCR point to a new avenue for low-loss compression of textual information. This motivates earlier works that render the Transformer's input into images for prefilling, which effectively reduces the number of tokens through visual encoding, thereby alleviating the quadratically increased Attention computations. However, this partial compression fails to save computational or memory costs at token-by-token inference. In this paper, we investigate global context compression, which saves tokens at both prefilling and inference stages. Consequently, we propose VIST2, a novel Transformer that interleaves input text chunks alongside their visual encoding, while depending exclusively on visual tokens in the pre-context to predict the next text token distribution. Around this idea, we render text chunks into sketch images and train VIST2 in multiple stages, starting from curriculum-scheduled pretraining for optical language modeling, followed by modal-interleaved instruction tuning. We conduct extensive experiments using VIST2 families scaled from 0.6B to 8B to explore the training recipe and hyperparameters. With a 4$\\times$ compression ratio, the resulting models demonstrate significant superiority over baselines on long writing tasks, achieving, on average, a 3$\\times$ speedup in first-token generation, 77% reduction in memory usage, and 74% reduction in FLOPS. Our codes and datasets will be public to support further studies.",
+      "identifiers": [
+        "SemanticScholar:084bb98dc77e7d4ce9d590c75a197257b04155cf"
+      ],
+      "semantic_scholar_id": "084bb98dc77e7d4ce9d590c75a197257b04155cf",
+      "canonical_id": "arXiv:2601.10378",
+      "arxiv_id": "2601.10378",
+      "doi": "10.48550/arXiv.2601.10378",
+      "authors": [
+        "Di-Fan Jiao",
+        "Jia-Xin Duan",
+        "Shuai Zhao",
+        "Jia-Bing Leng",
+        "Yiran Zhang",
+        "Feng Huang"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 330,
+        "matched_prestigious_venue": null
+      },
+      "reason": "VIST2 interleaves text chunks with sketch-image visual encodings to achieve 4x global context compression across both prefill and decode stages.",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "title": "TAMI-MPC: Trusted Acceleration of Minimal-Interaction MPC for Efficient Nonlinear Inference",
+      "source_url": "https://arxiv.org/abs/2603.24861",
+      "year": 2026,
+      "published": "2026-03-25",
+      "venue": "Design Automation Conference",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Secure multi-party computation (MPC) offers a practical foundation for privacy-preserving machine learning at the edge. However, current MPC systems rely heavily on communication and computation-intensive primitives—such as secure comparison-for nonlinear inference, which are often impractical on resource-constrained platforms. To enable real-time inference under resource-constrained platform, we introduce a Trusted Acceleration of Minimal-Interaction MPC framework, TAMI-MPC, for nonlinear evaluation. Specifically, we reduce communication cost by redesigning the core primitives, leaf comparison and tree merge, reducing the interactive round from log2 n to just 1 per operation. Furthermore, unlike prior work that heavily relies on oblivious transfer (OT), a well-known computational bottleneck, we leverage synchronized seeds inside the TEE to eliminate OT for the vast majority of our designs, along with a correlated-randomness reuse technique that keeps new designs computationally lightweight. To fully realize the potential, we design a specialized accelerator that restructures the dataflow across stages to enable continuous, fine-grained streaming and high parallelism, reducing memory overhead. Our design achieves up to 4.86× speedup on ResNet-50 inference, compared with state-of-the-art CNN frameworks, and achieves up to 7.44× speedup on BERT-base inference, compared with state-of-the-art LLM frameworks.",
+      "identifiers": [
+        "SemanticScholar:ae255916637a5b2e8c85c2d19c9eccd9f7f42029"
+      ],
+      "semantic_scholar_id": "ae255916637a5b2e8c85c2d19c9eccd9f7f42029",
+      "canonical_id": "arXiv:2603.24861",
+      "arxiv_id": "2603.24861",
+      "doi": "10.1145/3770743.3804077",
+      "authors": [
+        "Zhuo-Ran Li",
+        "Hanieh Totonchi Asl",
+        "Yi-Fei Cai",
+        "Ebrahim Nouri",
+        "Dan Zhao"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 261,
+        "matched_prestigious_venue": null
+      },
+      "reason": "TAMI-MPC cuts secure nonlinear inference communication rounds from log(n) to 1 using TEE-synchronized seeds and a streaming hardware accelerator.",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "title": "Resuming Vision-Language Inference across Onboard Interruptions",
+      "source_url": "https://arxiv.org/abs/2610.29183",
+      "year": 2026,
+      "published": "2026-10-21",
+      "venue": "arXiv.org",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Executing vision-language models (VLMs) aboard low-Earth orbit satellites enables flexible processing of observation data without first downlinking it to the ground. On commercial off-the-shelf payloads, however, a request may span multiple execution windows: power and thermal constraints, fault-triggered reboots, and competing payload demands can interrupt inference before it completes. Each shutdown discards volatile activations and KV caches, forcing an unprotected request to repeat work after restart. We present OrbitWeaver, a framework that preserves VLM inference progress across onboard interruptions through coordinated checkpointing and recovery. Its phase-aware checkpointing selects recovery boundaries according to the state lifetimes and computational characteristics of vision encoding, language-model prefill, and decoding, balancing storage traffic against recomputation. Its dependency-aware dynamic recovery schedules restoration from partially completed states across the layer and token-chunk dimensions. By overlapping checkpoint and weight reads with recomputation, it reduces restart latency; the recovery planner computes an optimal execution order under its scheduling model within 100 ms. Experiments on satellite payload hardware using on-orbit telemetry traces show up to a 4.07-fold end-to-end speedup and a 3.56-fold reduction in SSD write volume over the evaluated baselines. A 72-hour deployment on two low-Earth orbit satellites demonstrates that OrbitWeaver retains inference progress and resumes execution across repeated bus-enforced shutdowns.",
+      "identifiers": [
+        "SemanticScholar:e3a50461e536c49e125398e31eaf01b51eabb605"
+      ],
+      "semantic_scholar_id": "e3a50461e536c49e125398e31eaf01b51eabb605",
+      "canonical_id": "arXiv:2610.29183",
+      "arxiv_id": "2610.29183",
+      "doi": "10.48550/arXiv.2610.29183",
+      "authors": [
+        "Xiao-Long Huang",
+        "Yin-Yuan Zhang",
+        "Da-Liang Xu",
+        "Yun Ma",
+        "Qing Li",
+        "Meng-Wei Xu",
+        "Shang-Guang Wang",
+        "Gang Huang",
+        "Xuazhe Liu"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 51,
+        "matched_prestigious_venue": null
+      },
+      "reason": "OrbitWeaver preserves VLM inference across onboard satellite interruptions via phase-aware KV/activation checkpointing and overlapped dynamic recovery.",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "worklist_discovery_review"
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-481d18ce21c3",
+    "round": "libimp-481d18ce21c3dd79-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 5,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-481d18ce21c3dd79-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-481d18ce21c3dd79-pre01.json",
+    "receipt": "sha256:c66878ac4b2d101a272bfbcebf1a81971a2b2c977719c3dba0f8f2cf00b507cd"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-481d18ce21c3",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

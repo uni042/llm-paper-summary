@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Refit: Model- and Workload-Driven Reconfiguration of Cross-Vendor Clusters for Cost-Efficient LLM Serving",
+      "source_url": "https://arxiv.org/abs/2612.15982",
+      "year": 2026,
+      "published": "2026-12-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language model (LLM) serving increasingly runs on cross-vendor clusters. Existing work focuses on optimizing the model deployment on these clusters to maximize LLM serving performance. However, existing clusters are rarely configured for the model and workload they serve, which makes it hard to maximize serving cost-efficiency even with an optimized model deployment. There are two investment paths to reconfigure an existing cross-vendor cluster: (i) adding or removing accelerator chips and (ii) upgrading or downgrading the interconnect links connecting existing accelerator chips. We characterize both paths on cross-vendor clusters, demonstrating how the benefit of each path varies across models and workloads and how the two paths interact. This motivates model- and workload-driven reconfiguration of existing cross-vendor clusters, jointly adjusting accelerator chips and interconnect links to maximize serving cost-efficiency, and informs the configuration of future cross-vendor clusters. We therefore introduce Refit, a cluster reconfiguration framework that takes a target model, its workload, an existing cross-vendor cluster, and an investment budget, and returns the reconfiguration that maximizes serving cost-efficiency. Refit prices both investment paths in one currency with a cost model, simulates each candidate reconfiguration, and selects the reconfiguration and its model deployment with a two-level scheduling algorithm. Across two models and three workloads on two cross-vendor clusters of NVIDIA and AMD GPUs, Refit improves serving cost-efficiency by 45% on average (up to 70%) over the optimized model deployment on the existing cross-vendor cluster, by 12% on average (up to 38%) over adjusting accelerator chips alone, and by 34% on average (up to 64%) over adjusting interconnect links alone.",
+      "identifiers": [
+        "SemanticScholar:2f724323fd6d3bbfdc5e3dd47746ac4342cb23eb"
+      ],
+      "semantic_scholar_id": "2f724323fd6d3bbfdc5e3dd47746ac4342cb23eb",
+      "canonical_id": "arXiv:2612.15982",
+      "arxiv_id": "2612.15982",
+      "authors": [
+        "You-He Jiang",
+        "Zi-Ming Mao",
+        "Jia-Yi Nie",
+        "Ze-Yu Cao",
+        "Tai-Yi Wang",
+        "Hao-Ran Wu",
+        "Han Shen",
+        "Rika Antonova",
+        "Robert Mullins",
+        "Yi Xu",
+        "Bin-Hang Yuan",
+        "Fang-Cheng Fu",
+        "Aakanksha Chowdhery",
+        "Adnan Aziz",
+        "I. Stoica",
+        "Eiko Yoneki"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Refit jointly optimizes accelerator chip counts and interconnect upgrades/downgrades on cross-vendor clusters for cost-efficient LLM serving.",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "SwiftReboot: Fast LLM Inference Engine Restart through Fine-Grained Resource Reuse",
+      "source_url": "https://arxiv.org/abs/2612.16000",
+      "year": 2026,
+      "published": "2026-12-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Emerging workflows such as recursive self-improvement are driving increasingly frequent restarts of large language model (LLM) serving engines, making initialization a recurring performance bottleneck. Existing techniques accelerate initialization or offer reuse confined to specific configurations or resources. At the root of these limitations is an architectural mismatch: resources are tied to the lifetime of the engine, even though reconfiguration affect only a subset of them. We present SwiftReboot, a system for fast and flexible LLM serving engine restarts through fine-grained resource reuse. By virtualizing resource interfaces, SwiftReboot externalizes resource ownership, allowing resources to outlive individual engine processes. SwiftReboot manages resources independently according to their attribute-level dependencies, selectively reusing, repairing, and rebuilding them under reconfiguration. Through layered residency, SwiftReboot preserves data and live execution resources and reuses compilation and tuning results. A pre-initialized standby process further reduces host-side overhead during restart. Integrated with SGLang, SwiftReboot achieves up to 7.1-8.3$\\times$ restart speedup, and 6.8-8.3$\\times$ sooner first token response under reconfiguration compared with the best baseline, without compromising serving performance and correctness.",
+      "identifiers": [
+        "SemanticScholar:9fb1e6c46998b3af04e231339c49566a03cdb837"
+      ],
+      "semantic_scholar_id": "9fb1e6c46998b3af04e231339c49566a03cdb837",
+      "canonical_id": "arXiv:2612.16000",
+      "arxiv_id": "2612.16000",
+      "authors": [
+        "Rocky Wang",
+        "Yue-Tao Jiang",
+        "Bin Liang",
+        "Zi-Jie Zhou",
+        "Hao Yin",
+        "Jun-Ping Zhao"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "SwiftReboot externalizes SGLang engine resource ownership for attribute-level reuse and standby processes, accelerating serving engine restarts by 7.1-8.3x.",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "BraidKV: Bandwidth-Demand-Aware KV Cache Placement for Agentic LLM Serving",
+      "source_url": "https://arxiv.org/abs/2612.16196",
+      "year": 2026,
+      "published": "2026-12-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Agentic LLM workloads reuse long, growing contexts across many turns. Serving systems therefore cache KV tensors in a storage hierarchy of HBM, DRAM, and SSD, and overlap KV loading with prefill computation layer by layer. To decide which tier holds each KV, existing systems rely on reuse probability, keeping the KV most likely to be reused in the fastest tiers. We observe that under layerwise overlap, this criterion misses what causes GPU stalls: a lower-tier hit stalls the GPU only when loading falls behind computation, so the KV reused soonest may not need to reside in the fastest tier. We present BraidKV, which places KV by how fast each request must load it rather than how soon the KV will be reused. BraidKV splits each request's KV blocks across tiers so that their concurrent loading keeps pace with prefill. It predicts each request's loading-time budget from its tool call, chooses splits with minimal fast-tier occupancy, evicts the blocks that add the least stall under contention, and overlaps eviction with loading so that KV can be stored without replicas. Across two agentic workloads and three models, BraidKV reduces GPU stall time by up to 90.7% and improves mean TTFT by 1.1-5.9$\\times$ compared with state-of-the-art systems.",
+      "identifiers": [
+        "SemanticScholar:969ff64d096ae701122a2fcc60eae060b957525c"
+      ],
+      "semantic_scholar_id": "969ff64d096ae701122a2fcc60eae060b957525c",
+      "canonical_id": "arXiv:2612.16196",
+      "arxiv_id": "2612.16196",
+      "authors": [
+        "Qi-Jing Li",
+        "Chiheng Lou",
+        "Wen-Cong Lin",
+        "Hao Wang",
+        "Ying Zhang",
+        "Kai-Qiang Xu",
+        "Kai Chen"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "BraidKV splits KV blocks across HBM, DRAM, and SSD by per-request loading-time budgets under layerwise overlap to eliminate GPU stalls in agentic serving.",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "Coordinated KV Cache Residency and Adaptive Prefix Eviction for Agentic LLM Serving",
+      "source_url": "https://arxiv.org/abs/2612.16206",
+      "year": 2026,
+      "published": "2026-12-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Agentic LLM workloads send long multi-turn prompts with short outputs, so reusing the key-value (KV) cache of repeated prefixes is the main lever for reducing time-to-first-token (TTFT). Serving systems spread this cache over the accelerator memory of multiple data-parallel instances and a shared host-memory pool, yet use the aggregate capacity poorly: tiers keep duplicate copies, instances cannot see each other's caches, and eviction policies model prefix reuse only coarsely. We formulate multi-instance KV caching as maximizing reachable prefix reuse under a global memory budget. CoRE (Coordinated Residency Engine) manages each KV block as one globally shared logical object that every instance can reach, and reclaims duplicate copies first. APP (Adaptive Prefix Portfolio) evicts first the suffixes that context rewriting has made unusable, measures revisit gaps in interleaved requests rather than elapsed time alone, and switches online among three return-time models. On four agentic coding workloads served by vLLM with Mooncake, CoRE reduces mean TTFT by up to 38% with a host tier and 52% without one, and APP alone reduces it by up to 34%. In simulation, APP raises the contiguous-prefix hit rate by 6.4 points over LRU.",
+      "identifiers": [
+        "SemanticScholar:f30e43f2a8935fe676b4e94e2cc5c955fa31c185"
+      ],
+      "semantic_scholar_id": "f30e43f2a8935fe676b4e94e2cc5c955fa31c185",
+      "canonical_id": "arXiv:2612.16206",
+      "arxiv_id": "2612.16206",
+      "authors": [
+        "Chao-Fan Ling",
+        "Xue-Bing Yu",
+        "Ying-Quan Wang",
+        "En-Tong Li",
+        "Shi-Hao Zhang",
+        "Lina Lu",
+        "Rong-Zhao Zhang",
+        "Shi-Liang Fan",
+        "Cong Pan",
+        "Xiang-Gen Cheng",
+        "Li Zeng"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "CoRE and APP manage globally shared multi-instance KV blocks, duplicate reclamation, and adaptive prefix eviction for agentic LLM serving.",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "FleetRSI: Scaling Recursive Self-Improvement for LLM Serving via Agent-GPU Disaggregation",
+      "source_url": "https://arxiv.org/abs/2612.16214",
+      "year": 2026,
+      "published": "2026-12-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Recursive self-improvement (RSI) enables LLM agents to automatically optimize LLM serving engines across kernels, schedulers, and parallel topologies, unlocking substantial throughput and latency gains. However, existing RSI frameworks fail to scale this optimization: serial loops advance one round at a time, statically bound parallel agents leave GPUs idle during LLM decision bubbles, and stateless accelerator pools trigger frequent engine restarts across heterogeneous serving configurations. Consequently, tuning a single deployment stretches into multi-day cycles with severely underutilized GPUs, failing to keep pace with rapid model and workload releases. We present FleetRSI, the first disaggregated RSI system that separates agent exploration from GPU execution to achieve two-sided scaling across both agent concurrency and GPU capacity. To scale orthogonal exploration without centralized dispatch bottlenecks, FleetRSI decouples trunk-level macro planning from snapshot-pinned local optimization, steering concurrent agents along distinct directions without disruptive mid-flight resynchronization. To overcome serial trunk verification, FleetRSI speculatively validates queued candidates along a gain-ranked, load-adaptive prefix chain, accelerating verified, monotonic trunk evolution without stalling the GPU pool. To prevent frequent engine restarts across mixed requests, FleetRSI models GPU groups as stateful entities -- bare GPUs or resident engines -- with affinity batching, maximizing warm engine reuse as cluster capacity scales. Evaluated on production LLM serving workloads scaling up to 128 agents and 64 GPUs, FleetRSI sustains up to 86% GPU pool occupancy, scales verified evaluation throughput by up to 55x, and reaches target serving throughput 1.58x faster than statically bound multi-agent RSI while outperforming stock SGLang by 35.9% within one hour.",
+      "identifiers": [
+        "SemanticScholar:be7410f0792a505fc55de87864e6eb845123b852"
+      ],
+      "semantic_scholar_id": "be7410f0792a505fc55de87864e6eb845123b852",
+      "canonical_id": "arXiv:2612.16214",
+      "arxiv_id": "2612.16214",
+      "authors": [
+        "Yi-Fei Liu",
+        "Jun-Bin Pan",
+        "Jun-Tong Wu",
+        "Jun-Yi Chen",
+        "Hai-Yuan Zhao",
+        "Xiao-Xu Chen",
+        "Wei-Hang Chen"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "FleetRSI disaggregates coding-agent exploration from GPU execution and speculatively validates candidates to scale recursive self-improvement of LLM serving engines.",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-2a0791fcf35a",
+    "round": "libimp-2a0791fcf35acdf3-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 17,
+    "round_submission_count": 4,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-2a0791fcf35acdf3-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-2a0791fcf35acdf3-pre01.json",
+    "receipt": "sha256:77d64cfbfcf1d99b4ea0d36747956f7771ba06f9b410f549aa0ef2d2e5a4efba"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-2a0791fcf35a",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

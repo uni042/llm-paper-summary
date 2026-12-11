@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Alcor: CPU-Assisted Hot-Expert Load Balancing for Distributed MoE Inference",
+      "source_url": "https://arxiv.org/abs/2612.16088",
+      "year": 2026,
+      "published": "2026-12-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Mixture-of-Experts (MoE) inference under expert parallelism (EP) suffers from skewed routing: a few hot experts overload their hosting GPU ranks, causing them to become stragglers that delay each decoding step. Existing expert-parallel load balancing (EPLB) mitigates this imbalance by replicating hot experts, but replication can increase active expert groups and associated weight reads while consuming scarce HBM. We present Alcor, a CPU-assisted hot-expert offloading system for EP MoE decoding. Alcor exploits underutilized CPU compute and host memory to absorb excess hot-expert work without changing GPU expert placement or adding HBM-resident expert weights. Before EP dispatch, it diverts selected token-expert branches to node-local CPUs, where they execute concurrently with the remaining GPU workload and bypass both EP all-to-all exchanges. Alcor combines a capacity-constrained fast-path scheduler with slow GPU-side EPLB, a shared-memory asynchronous handoff that preserves a single replayable GPU execution graph, and overlapped CPU-cache warmup that hides expert-weight loading from the critical path. We evaluate Alcor on up to 32 GPUs. With 1K-token inputs and outputs, it improves per-GPU throughput by 4.2-13.7% across 8-32 GPUs. CPU offloading handles 5.77-8.89% of routed branches while reducing the busiest rank's routed-branch load by 12.4-20.3%.",
+      "identifiers": [
+        "SemanticScholar:069f7ea52cada53d5ed7310cfa7555ca73bc9590"
+      ],
+      "semantic_scholar_id": "069f7ea52cada53d5ed7310cfa7555ca73bc9590",
+      "canonical_id": "arXiv:2612.16088",
+      "arxiv_id": "2612.16088",
+      "authors": [
+        "Tian Pan",
+        "Xing-Xing Liu",
+        "Zi-Yang Yang",
+        "Jing-Liang Liu",
+        "Yi Xie",
+        "Bin Guo",
+        "Zhong-Liang Zhou",
+        "Mao Miao",
+        "Hao Wang",
+        "Yi Liu",
+        "Ming-Fei Ma",
+        "Yong-Zhan He",
+        "Pei-Long Wang",
+        "Zhen-Yu Hou",
+        "Dou Shen"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Alcor offloads skewed hot-expert branches in expert-parallel MoE decoding to node-local CPUs via shared-memory handoff and overlapped CPU-cache warmup.",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "Tree-MSA: Eliminating Prefix Recomputation in Production-Scale Agent RL with MiniMax Sparse Attention",
+      "source_url": "https://arxiv.org/abs/2612.16864",
+      "year": 2026,
+      "published": "2026-12-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "In agentic reinforcement learning (agent RL), multi-turn trajectories frequently branch from shared interaction histories rather than strictly extending prior turns, forcing training updates to recompute common prefixes. Organizing shared prefixes into a tree avoids this redundancy, but flattening trees into training batches breaks the contiguous causal structure assumed by context parallelism (CP) and block-sparse attention kernels. We introduce Tree-MSA, a prefix-sharing training system for long-context models with MiniMax Sparse Attention (MSA), where an indexer scans each query's visible history to select TopK KV blocks for main attention. Tree-MSA packs block-aligned prefix trees into self-contained, fixed-capacity inputs with low prefix replication, recovering per-call losses and mathematically equivalent gradients from a single forward and backward pass. Because branch-visibility masks are derived ahead of execution, Tree-MSA balances the indexer scan across GPUs, exchanges shared history hierarchically across nodes, and overlaps communication with sparse block selection. It also precompiles reusable tile masks for the indexer kernel and passes the selected blocks directly to existing sparse-attention kernels. Across representative agent RL workloads, prefix sharing reduces training tokens by 25--83\\%. Tree-MSA accelerates the training phase of 192K-context agent RL on MiniMax-M3.1 by $1.31\\times$ (up to $1.77\\times$ per step) while matching baseline reward curves, and delivers \\mbox{$1.4\\times$--$2.5\\times$} per-step speedups in large-scale post-training of MiniMax-M4 at up to 1M context length.",
+      "identifiers": [
+        "SemanticScholar:54eed3d2071dc7e7d69ed6e5965c96e99b1c0f34"
+      ],
+      "semantic_scholar_id": "54eed3d2071dc7e7d69ed6e5965c96e99b1c0f34",
+      "canonical_id": "arXiv:2612.16864",
+      "arxiv_id": "2612.16864",
+      "authors": [
+        "Zi-Hang Ma",
+        "Yu-Dong Pan",
+        "Da Chen",
+        "Yu-Feng Yang",
+        "Zhi Zhang",
+        "Qing-Liang Zhang",
+        "Xun-Hao Lai",
+        "Yu-Nan Huang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Tree-MSA packs branching agent-RL prefix trees for MiniMax Sparse Attention with balanced indexer scans and overlapped sparse block selection.",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-494a54579901",
+    "round": "libimp-494a54579901d40e-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 7,
+    "round_submission_count": 2,
+    "round_submission_index": 2,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-494a54579901d40e-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-494a54579901d40e-pre01.json",
+    "receipt": "sha256:e6c94aa558fa2953a08a5587271de8fc3f8c3ebd6ac0077ae513c17863952e3f"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-494a54579901",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

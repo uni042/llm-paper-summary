@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "KVCC: Compiling KV Cache Optimizations into Production Inference Engines",
+      "source_url": "https://arxiv.org/abs/2612.16243",
+      "year": 2026,
+      "published": "2026-12-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "KV cache optimizations, i.e., methods that modify the shape, data type, or content of the KV cache of LLMs, show large throughput gains and latency reductions in their research prototypes, yet they rarely make their way into production serving engines (e.g., vLLM, SGLang). The reason is twofold. First, researchers face a steep learning curve to rewrite the methods with the engine internals. Second, each optimization injects additional logic into the serving engines; accepting careless designs for it causes maintenance overhead and slowdown. To close this gap, our key insight is that, despite their diversity, KV cache optimizations can be composed from one small set of fundamental operations, each of which can be implemented once for each serving engine as a plugin, without changes to its source code. We build KVCC, the first complete system (DSL, compiler, and runtime) that compiles PyTorch-like code written for KV cache optimizations into programs that run in unmodified serving engines. KVCC separates the development complexity of KV cache optimizations from that of the serving engines: engines focus on extreme system performance on each model and hardware, while KV cache optimizations keep exploring optimization algorithms. We implement KVCC on vLLM and SGLang, and evaluate it with 14 methods on a wide range of workloads and model architectures. Compared with the methods'hand-written integrations in these engines, KVCC matches or exceeds their throughput with 22-631x fewer lines of code. KVCC also helps KV cache optimizations with no prior hand-written integration achieve up to 3.3x higher output throughput.",
+      "identifiers": [
+        "SemanticScholar:37a0f82e10300f4118ef331fc2621625077bfb69"
+      ],
+      "semantic_scholar_id": "37a0f82e10300f4118ef331fc2621625077bfb69",
+      "canonical_id": "arXiv:2612.16243",
+      "arxiv_id": "2612.16243",
+      "authors": [
+        "Yu-Yang Huang",
+        "Yu-Han Liu",
+        "Rui Zhang",
+        "Jun-Chen Jiang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "KVCC provides a DSL, compiler, and plugin runtime that compiles PyTorch-like KV-cache optimizations into unmodified vLLM and SGLang engines.",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "Beyond Isolated Speedups: Agentic Co-Optimization for VLM Inference",
+      "source_url": "https://arxiv.org/abs/2612.16326",
+      "year": 2026,
+      "published": "2026-12-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Vision-language model (VLM) inference can be accelerated through visual-token reduction, structured pruning, quantization, and runtime optimization. However, optimizations effective in isolation may violate quality constraints or fail to deliver end-to-end (E2E) speedups when combined. Architectural heterogeneity, dependencies, and costly evaluation complicate joint optimization. We introduce Agent4FastVLM, a skill-centric agentic framework for quality-constrained VLM compression and deployment. The agent inspects model interfaces, adapts and repairs optimization skills, and accumulates validated adaptations and execution evidence across architectures. Evidence-Guided Stagewise Search (ESS) screens candidates using quality, compatibility, and hardware evidence, reducing search costs through task-level early rejection and verified artifact reuse. When independently qualified optimizations violate quality constraints after composition, Composition-Aware Paired Recovery (CPR) jointly restores FFN capacity and visual tokens using composition-level quality feedback. Closed-Loop Deployment Refinement (CDR) then refines runtime and key-value (KV) cache settings through hardware measurements and full-suite quality validation. Ablations demonstrate improved search efficiency and quality recovery, while standalone and naive-composition comparisons expose the limits of isolated speedups. Across seven VLM families and three GPU architectures, Agent4FastVLM achieves up to $7.82\\times$ E2E speedup while satisfying a 95% mean quality-retention constraint across five benchmarks. The code will be released.",
+      "identifiers": [
+        "SemanticScholar:6c3f92276744d5cddd8ee01ede3f7a03b7246882"
+      ],
+      "semantic_scholar_id": "6c3f92276744d5cddd8ee01ede3f7a03b7246882",
+      "canonical_id": "arXiv:2612.16326",
+      "arxiv_id": "2612.16326",
+      "authors": [
+        "Xin-Qing Li",
+        "Xu Zhang",
+        "Xindong Zhang",
+        "Yu-Huan Wu",
+        "Ming-Ming Cheng",
+        "Lei Zhang",
+        "Yun Liu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Agent4FastVLM co-optimizes visual-token reduction, pruning, quantization, and KV/runtime settings for end-to-end quality-constrained VLM inference.",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "Trans-KV: Geometry-Decoupled Dual-Regime Streaming Quantization for Heterogeneous Long-Context KV Caches",
+      "source_url": "https://arxiv.org/abs/2612.16389",
+      "year": 2026,
+      "published": "2026-12-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "A model that compresses a document's key-value (KV) cache before users ask questions must preserve passages whose relevance is still unknown. In a fixed-width comparison on Gemma-4, rotating keys and values raises attention error on a dense model with separate projections and lowers it on a sparse mixture-of-experts (MoE) model with shared projections. We introduce Trans-KV, a streaming quantizer that retains every global cache position. Blockwise key-value alignment selects the candidate representations, and observed prefix queries guide bit allocation across key channels and value positions without external calibration. At a nominal 384 bytes per token per KV head, Trans-KV reduces geometric-mean full-context attention-output normalized mean-squared error (NMSE) by 64.8% on the dense model and 81.2% on the sparse model relative to a two-bit KIVI-style baseline. For inputs up to 16,384 tokens, the 448-byte configuration meets a prespecified 0.02 non-inferiority margin against bfloat16 (BF16) on scores pooled across six task groups, using the mean paired difference on the dense model and the 10% trimmed mean on the sparse model. At 128K tokens, the two configurations use 19.6%-27.6% of BF16 logical KV storage; the unfused decoder is slower than BF16 on single requests.",
+      "identifiers": [
+        "SemanticScholar:cc183f803bc207e0ece95d4946c819a393a0fb2d"
+      ],
+      "semantic_scholar_id": "cc183f803bc207e0ece95d4946c819a393a0fb2d",
+      "canonical_id": "arXiv:2612.16389",
+      "arxiv_id": "2612.16389",
+      "authors": [
+        "Qi-Fei Wu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Trans-KV proposes geometry-decoupled streaming KV-cache quantization with blockwise KV alignment and query-guided bit allocation across dense and MoE models.",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "CoRoll: Fast and Memory-Efficient Mixed-Version Rollout for Asynchronous RL Post-Training",
+      "source_url": "https://arxiv.org/abs/2612.16393",
+      "year": 2026,
+      "published": "2026-12-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Reinforcement learning (RL) post-training alternates between generating response trajectories during rollout and updating policy weights from completed trajectories. In asynchronous RL, new policy versions arrive while long-tailed trajectories from older versions are still decoding in shrinking batches. Because LLM serving engines bind each rollout instance to one policy version at a time, new-version requests cannot fill these idle batch slots, forcing existing systems either to interrupt unfinished trajectories and rebuild their KV caches or to isolate versions on separate instances. Yet policy consistency is required per trajectory, not per rollout instance. We present CoRoll, an asynchronous RL system that batches trajectories from multiple policy versions while keeping each on its bound policy. CoRoll builds on the observation that consecutive RL policies in our workloads differ in less than 1% of their BF16 weight bytes. Each instance stores its oldest active policy as a dense anchor and chains sparse BF16 updates across newer versions for exact reconstruction. Stage-aware kernels patch weights in place during prefill and fuse sparse reconstruction into shared-memory decode GEMMs to share anchor-tile reads across versions, while a version-aware scheduler consolidates stragglers and live-migrates KV caches. Across math and coding workloads on 2B--8B models and 8--64 GPUs, CoRoll achieves up to 2.90x and 2.53x higher throughput than Laminar and PSRL, respectively, and reaches partial rollout's peak reward in 24% less wall-clock time without mid-trajectory policy switches.",
+      "identifiers": [
+        "SemanticScholar:a5ad6420b4f7654d9bdc2c6c171bc00da86fe7da"
+      ],
+      "semantic_scholar_id": "a5ad6420b4f7654d9bdc2c6c171bc00da86fe7da",
+      "canonical_id": "arXiv:2612.16393",
+      "arxiv_id": "2612.16393",
+      "authors": [
+        "Zhi-Qiang Tan",
+        "Si-Jie Wang",
+        "Wen-Jing Lin",
+        "Shao-Huai Shi"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "CoRoll batches mixed-policy-version trajectories during asynchronous RL rollout using a dense anchor plus sparse BF16 weight-delta reconstruction kernels.",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "Joint KV Cache Scheduling and Resource Allocation for Collaborative LLM Inference in Wireless Edge Networks",
+      "source_url": "https://arxiv.org/abs/2612.16402",
+      "year": 2026,
+      "published": "2026-12-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Key-value (KV) cache sharing enables on-device large language models (LLMs) to improve inference accuracy by reusing latent representations from a more capable LLM at a base station. However, serving diverse request from multiple clients incurs heterogeneous communication and computation costs with different accuracy gains, while purely efficiency-oriented scheduling may repeatedly overlook disadvantaged clients. This paper investigates multi-client KV-cache-based collaborative inference over wireless edge networks. We formulate a QoS-aware optimization problem that jointly determines collaboration decisions, transmission powers, bandwidths, and computing rates, balancing accuracy improvement, service-age coverage, latency, and energy consumption. We then develop a QoS-aware greedy alternating optimization (QGAO) algorithm that greedily admits clients according to their estimated net utilities and alternately optimizes the continuous resources. Experimental results show that QGAO enables efficient and QoS-aware KV-cache-based collaborative inference, consistently outperforming low-complexity baselines and matching exhaustive enumeration with substantially lower computational cost.",
+      "identifiers": [
+        "SemanticScholar:854613754de59bc72902eace898159650b92bf06"
+      ],
+      "semantic_scholar_id": "854613754de59bc72902eace898159650b92bf06",
+      "canonical_id": "arXiv:2612.16402",
+      "arxiv_id": "2612.16402",
+      "authors": [
+        "Ze-Shen Li",
+        "Fang-Ming Zhao",
+        "Zi-Han Chen",
+        "Yan-Li Yuan",
+        "Chao Xu",
+        "Jihong Park",
+        "T. Quek",
+        "Howard H. Yang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Formulates multi-client KV-cache collaborative LLM inference over wireless edge networks with QoS-aware greedy alternating scheduling and resource allocation.",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-2a0791fcf35a",
+    "round": "libimp-2a0791fcf35acdf3-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 17,
+    "round_submission_count": 4,
+    "round_submission_index": 2,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-2a0791fcf35acdf3-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-2a0791fcf35acdf3-pre01.json",
+    "receipt": "sha256:77d64cfbfcf1d99b4ea0d36747956f7771ba06f9b410f549aa0ef2d2e5a4efba"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-2a0791fcf35a",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

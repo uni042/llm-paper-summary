@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving",
+      "source_url": "https://arxiv.org/abs/2612.16457",
+      "year": 2026,
+      "published": "2026-12-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Model-as-a-Service (MaaS) platforms serve large language models (LLMs) on shared GPU clusters under two service-level objectives (SLOs): time to first token (TTFT) and time per output token (TPOT). Production clusters link GPUs with a fast compute network but reach storage over a much slower one. Since inference leaves much of the compute network idle, recent systems also use it to transfer model weights. This traffic competes with inference for the same links. Inference traffic sustains the service rate of existing instances, while weight transfers expand serving capacity. Yet existing systems give inference strict priority, delaying capacity expansion and degrading overall SLO attainment. We present Unison, an SLO-aware network scheduler for scaling that dynamically reallocates bandwidth to maximize joint TTFT and TPOT attainment. Based on real-time system state, Unison estimates how each candidate bandwidth share affects ongoing service and when the new replica can become ready to accept requests. It updates the scaling bandwidth share online according to the predicted net increase in requests that meet both SLOs, and it reclaims bandwidth within milliseconds by bounding the number of in-flight RDMA bytes. We implement Unison on ModelExpress and evaluate it on four real-world burst traces. Compared with strict inference priority, Unison achieves up to $1.58\\times$ the joint SLO attainment in colocated serving and up to $1.59\\times$ in prefill-decode disaggregated serving. Unison also outperforms state-of-the-art baselines, improving joint SLO attainment by $1.33\\times$ and $1.17\\times$ in the two deployments, respectively.",
+      "identifiers": [
+        "SemanticScholar:31ccdff0c69345f17aacc5be1f7e66d3a72ea37f"
+      ],
+      "semantic_scholar_id": "31ccdff0c69345f17aacc5be1f7e66d3a72ea37f",
+      "canonical_id": "arXiv:2612.16457",
+      "arxiv_id": "2612.16457",
+      "authors": [
+        "Jun-Jie Chen",
+        "Yang Li",
+        "Hui-Jun Shen",
+        "Hong-Yu Wang",
+        "Xiao-Qian Liu",
+        "An-Qi Shen",
+        "Bang Li",
+        "Jian-Feng Tan",
+        "Guo Chen"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Unison dynamically schedules compute-network bandwidth between active inference traffic and replica weight transfers to maximize joint TTFT/TPOT SLO attainment.",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "Outlier-Preserved Quantization for Speculative Decoding",
+      "source_url": "https://arxiv.org/abs/2612.16478",
+      "year": 2026,
+      "published": "2026-12-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Quantizing a draft model reduces its execution cost but can lower speculative acceptance, offsetting the benefit of faster drafting. We propose OPQSpec, an acceptance-oriented quantization framework for speculative decoding. OPQSpec combines activation-weighted reconstruction, cosine similarity, and a feature-distribution KL proxy to score mixed-precision candidates against the full-precision draft. The resulting allocation protects sensitive weight sublayers while compressing the draft. An empirical pre-verification window overlaps low-bit drafting with target verification and reduces work discarded after rejection. Experiments across Llama-2, CodeLlama, and Vicuna achieve end-to-end speedups of up to $6.06\\times$ over autoregressive target decoding. With the PEARL pipeline fixed, OPQSpec improves mean accepted tokens from 5.76 to 6.48 for the 7B$\\rightarrow$70B pair. These results demonstrate the value of evaluating draft quantization through both acceptance and execution cost. Code: https://github.com/whucs21Mzy/OPQSpec",
+      "identifiers": [
+        "SemanticScholar:abbfb4234265814fa0905d2feffa2d3de9c51124"
+      ],
+      "semantic_scholar_id": "abbfb4234265814fa0905d2feffa2d3de9c51124",
+      "canonical_id": "arXiv:2612.16478",
+      "arxiv_id": "2612.16478",
+      "authors": [
+        "Zi-Yang Ma",
+        "Zi-Hong Zhang",
+        "Zu-Chao Li",
+        "Bao-Yuan Qi"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "OPQSpec performs acceptance-oriented mixed-precision draft quantization and overlapped pre-verification for speculative decoding.",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "StackEvolve: Autonomous Optimization of AI Systems with Coding Agents",
+      "source_url": "https://arxiv.org/abs/2612.16914",
+      "year": 2026,
+      "published": "2026-12-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Optimizing live distributed AI systems end to end is substantially harder than synthesizing standalone kernels: shared infrastructure drifts, single-run benchmarks are noisy, and faster patches can silently violate numerical or service contracts. We present StackEvolve, a target-agnostic, verification-first framework for autonomous optimization of AI systems with coding agents. Parallel agents coordinate asynchronously across isolated worktrees via file-scoped claim leases, subsystem maps, bounded microprobes, and profile-guided steering, while a frozen four-gate core controls acceptance through static checks, same-node interleaved AB/BA benchmarking with small-sample sequential gating, evidence-only review, and whole-step rollback--returning sealed verdicts and failures solely as read-only context to compound subsequent search. Deployed unchanged across three 8-GPU stacks--verl and Slime for 262k coding-agent RL, and vLLM for multi-GPU serving--StackEvolve blocks timing false positives and benchmark-winning invalid patches before merge. On verl coding-agent RL, the evolved stack achieves 2.32x whole-step speedup (2.18x token-normalized; 2.47x non-environment) in paired runs and 3.81x non-environment (3.09x step) across snapshots--combining kernel/scheduling patches with agent-engineered speculative decoding and selective routed-expert FP8--while preserving coding accuracy and BF16 rollout-to-actor alignment. The same verification core transfers directly to serving and Slime, while reusing evolved verl unchanged accelerates 200-step math RL by 1.65x at matched accuracy, showing that once strict contracts anchor the loop, coding agents uncover transferable systems optimizations beyond known recipes.",
+      "identifiers": [
+        "SemanticScholar:bc1b3a95bcbb6b68e836c2f92e9a26aa8a428f75"
+      ],
+      "semantic_scholar_id": "bc1b3a95bcbb6b68e836c2f92e9a26aa8a428f75",
+      "canonical_id": "arXiv:2612.16914",
+      "arxiv_id": "2612.16914",
+      "authors": [
+        "Hao-Yu Zheng",
+        "Zheng-Yu Chen",
+        "Huai-Sheng Zhu",
+        "Teng Xiao",
+        "Jin-Gang Wang",
+        "Wen-Qiao Zhang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "StackEvolve coordinates coding agents with four verification gates to autonomously optimize distributed AI serving (vLLM) and RL (verl/Slime) stacks.",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "Dual-Column Tensor Parallelism for MoE Inference",
+      "source_url": "https://arxiv.org/abs/2612.16928",
+      "year": 2026,
+      "published": "2026-12-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Mixture-of-experts (MoE) layers account for a substantial fraction of large language model (LLM) inference latency and are distributed across multiple GPUs. Existing deployments typically partition MoE weights using either tensor parallelism (TP) for small batches or expert parallelism (EP) for larger batches, each trading off GEMM efficiency, load balance, or communication overlap. We present DualCol TP, a tensor-parallel layout that partitions both the up- and down-projections along their output (column) dimensions. It preserves the full contraction dimension of both projections to sustain high GEMM efficiency, places communication where it can overlap with computation, and is inherently load-balanced. Under the HY4 inference configuration with FP4 weights and activations, DualCol TP performs strongly across batch sizes in decode, running the MoE layer up to 1.4x faster than a reference EP implementation and up to 2.0x faster than classic TP, yielding up to 1.11x higher end-to-end decode throughput than the EP baseline. Together, these results make DualCol TP a strong alternative to both EP and classic TP for MoE inference.",
+      "identifiers": [
+        "SemanticScholar:7d4818bcdba74988be4dc9a7acdd752f01dcb685"
+      ],
+      "semantic_scholar_id": "7d4818bcdba74988be4dc9a7acdd752f01dcb685",
+      "canonical_id": "arXiv:2612.16928",
+      "arxiv_id": "2612.16928",
+      "authors": [
+        "Guan-Cheng Du",
+        "Qi-Ze Yang",
+        "Yuqing Yang",
+        "Fang-Cheng Tang",
+        "Jie Hu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "DualCol TP partitions MoE up- and down-projections column-wise to preserve GEMM contraction dimensions and overlap communication across batch sizes.",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "LoopExit: Prefill Early Exit with Cache Sharing for Looped Transformers",
+      "source_url": "https://arxiv.org/abs/2612.17080",
+      "year": 2026,
+      "published": "2026-12-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Looped Transformers deepen computation without adding parameters by iterating a shared block of layers across $R$ rounds, yet running every prompt token through all $R$ rounds inflates time to first token while per-round KV caches limit multi-turn concurrency. Existing remedies either share KV without accelerating prefill or rely on two-stage causal encoder-decoder rewrites rather than the standard Prelude-Core-Coda structure of looped models. We introduce LoopExit, which cuts prefill compute and persistent KV nearly in half without rewriting the three-stage backbone or adding parameters, exiting prefill midway while keeping all $R$ rounds during decoding. During prefill, only the final $w$ prompt tokens enter the remaining Core rounds, attending jointly to each layer's shared midpoint KV and a local window of width $w$, while Coda pairs with Prelude layers in reverse order and processes only the final prompt position without storing a KV cache. Across 144M-770M eight-round dense models, LoopExit lowers decode perplexity by 1.1%-1.4% over standard loops and retrofits pretrained checkpoints within 2%-10% extra tokens. Under matched budgets, it occupies a balanced, lossless operating point relative to same-backbone KV-sharing and heterogeneous looped encoder-decoder baselines. On from-scratch 51B KDA and 69B MLA looped MoEs, LoopExit improves four-benchmark averages by +2.78 and +1.33 points over non-loop baselines while closely matching standard loops. Further analyses confirm that midpoint exit holds across recurrence depths and requires only a fixed-width local window at long contexts, while end-to-end GPU benchmarks deliver 1.92x-1.98x 128K TTFT speedups with near-parity decode and higher fixed-memory throughput.",
+      "identifiers": [
+        "SemanticScholar:b8c9dd7f86fbcda8c10637f46ef304a1c0a9b483"
+      ],
+      "semantic_scholar_id": "b8c9dd7f86fbcda8c10637f46ef304a1c0a9b483",
+      "canonical_id": "arXiv:2612.17080",
+      "arxiv_id": "2612.17080",
+      "authors": [
+        "Jia-Yu Qin",
+        "Shi-Peng Bai",
+        "You Wu",
+        "Hong Liu",
+        "Xi-Li Wang",
+        "Ping-Wei Sun",
+        "Jian-Chao Tan",
+        "Jia-Cheng Li",
+        "He Zhang",
+        "Yi-Fan Lu",
+        "Jia-Qi Zhang",
+        "Ke-Feng Zhang",
+        "Yu-Chen Xie",
+        "Xun-Liang Cai"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "LoopExit exits looped-Transformer prefill midway and shares midpoint KV caches with reverse-paired Coda layers to cut prefill compute and persistent KV nearly in half.",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-2a0791fcf35a",
+    "round": "libimp-2a0791fcf35acdf3-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 17,
+    "round_submission_count": 4,
+    "round_submission_index": 3,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-2a0791fcf35acdf3-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-2a0791fcf35acdf3-pre01.json",
+    "receipt": "sha256:77d64cfbfcf1d99b4ea0d36747956f7771ba06f9b410f549aa0ef2d2e5a4efba"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-2a0791fcf35a",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
