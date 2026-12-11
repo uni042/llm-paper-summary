@@ -1,7 +1,7 @@
 {
   "counts": {
     "discovery": {
-      "completed": 191,
+      "completed": 192,
       "processing": 7,
       "ready": 1
     },
@@ -9,7 +9,7 @@
       "ready": 2
     },
     "research": {
-      "ready": 2262,
+      "ready": 2263,
       "superseded": 386,
       "deferred": 8,
       "completed": 22,
@@ -17,9 +17,9 @@
     }
   },
   "claiming": {
-    "ready_research_audit": 2264,
+    "ready_research_audit": 2265,
     "actively_claimed": 0,
-    "claimable": 2264
+    "claimable": 2265
   },
   "next_jobs": [
     {
@@ -93,6 +93,20 @@
       "completion": "Submit the complete workflow-v10 five-slot structured research record and source evidence. Return blocked with retrieval evidence only after the ordered official full-text routes have been exhausted without enough primary evidence; do not stop merely because the first successful fetch is incomplete."
     },
     {
+      "job_id": "job-research-04ebe2ea69804717",
+      "type": "research",
+      "lane": null,
+      "priority": 250,
+      "canonical_id": "arXiv:1810.07751",
+      "title": "Intelligence Beyond the Edge: Inference on Intermittent Embedded Systems",
+      "source_url": "https://arxiv.org/abs/1810.07751",
+      "paper_path": "papers/inference/99-other-inference-systems/2018-1810.07751-intelligence-beyond-the-edge-inference-on-intermittent-embedded-systems.md",
+      "workflow_version": 10,
+      "artifact_transport": "structured_record_v10",
+      "instructions": "Read the primary source in full. Produce a repository-quality structured research record covering problem, novelty, method, evaluation conditions, key quantitative results, limitations, implementation status, and relation to existing repository lineages. Preserve publication date/status, implementation and source URLs; for an arXiv paper, record its primary and cross-list categories from arXiv. Do not infer missing text from abstracts/search snippets. A technically successful full-text fetch is not sufficient when tables, appendices, or other evidence needed for the five slots are missing; continue through the ordered official full-text routes and use the next route only to fill the missing primary evidence. Follow workflow v10 fixed-slot transport; do not send completed Markdown from Scheduled Chat.",
+      "completion": "Submit the complete workflow-v10 five-slot structured research record and source evidence. Return blocked with retrieval evidence only after the ordered official full-text routes have been exhausted without enough primary evidence; do not stop merely because the first successful fetch is incomplete."
+    },
+    {
       "job_id": "job-research-870b10d23da8d735",
       "type": "research",
       "lane": null,
@@ -121,20 +135,6 @@
       "completion": "Submit the complete workflow-v10 five-slot structured research record and source evidence. Return blocked with retrieval evidence only after the ordered official full-text routes have been exhausted without enough primary evidence; do not stop merely because the first successful fetch is incomplete."
     },
     {
-      "job_id": "job-research-c9de087f8f35b35c",
-      "type": "research",
-      "lane": null,
-      "priority": 202,
-      "canonical_id": "arXiv:2008.05000",
-      "title": "Degree-Quant: Quantization-Aware Training for Graph Neural Networks",
-      "source_url": "https://arxiv.org/abs/2008.05000",
-      "paper_path": "papers/inference/99-other-inference-systems/2020-2008.05000-degree-quant-quantization-aware-training-for-graph-neural-networks.md",
-      "workflow_version": 10,
-      "artifact_transport": "structured_record_v10",
-      "instructions": "Read the primary source in full. Produce a repository-quality structured research record covering problem, novelty, method, evaluation conditions, key quantitative results, limitations, implementation status, and relation to existing repository lineages. Preserve publication date/status, implementation and source URLs; for an arXiv paper, record its primary and cross-list categories from arXiv. Do not infer missing text from abstracts/search snippets. A technically successful full-text fetch is not sufficient when tables, appendices, or other evidence needed for the five slots are missing; continue through the ordered official full-text routes and use the next route only to fill the missing primary evidence. Follow workflow v10 fixed-slot transport; do not send completed Markdown from Scheduled Chat.",
-      "completion": "Submit the complete workflow-v10 five-slot structured research record and source evidence. Return blocked with retrieval evidence only after the ordered official full-text routes have been exhausted without enough primary evidence; do not stop merely because the first successful fetch is incomplete."
-    },
-    {
       "job_id": "job-ec0fd38638abd5c5",
       "type": "discovery",
       "lane": "discovery",
@@ -149,5 +149,5 @@
       "completion": "Submit 0-5 strong candidates. Empty is valid."
     }
   ],
-  "generated_at": "2026-12-11T08:31:44+00:00"
+  "generated_at": "2026-12-11T10:17:58+00:00"
 }
