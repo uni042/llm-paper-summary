@@ -1,0 +1,35 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "20261211-0730-muse-C-r03::provider-gap",
+  "reference_main_sha": "e1ab7da3adb8f87fe94fefe0f1c61c5b2ea93cef",
+  "record_count": 1,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.16180",
+      "identity_tokens": [
+        "arXiv:2611.16180"
+      ],
+      "title": "Fast Serverless LLM Cold Starts by Sharing and Prewarming Startup Work",
+      "reason": "サーバーレスLLM基盤Cairnは重みとエンジン成果物をCXLメモリプールで共有し、ServerlessLLM＋vLLMでコールドスタートを4.1〜5.2倍高速化しており、LLMサービング基盤への直接の技術的貢献が要旨で具体的に確認できる。",
+      "source_url": "https://arxiv.org/abs/2611.16180",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T07:30:00+09:00",
+      "last_checked_at": "2026-12-11T07:30:00+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2412.17246-blitzscale-fast-and-live-large-model-autoscaling-with-o-1-host-caching.md"
+      ],
+      "worklist_rank": 158
+    }
+  ],
+  "parent_run_key": "20261211-0730-muse-C-r03",
+  "chunk_index": 1,
+  "chunk_count": 4,
+  "source_record_count": 80,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261211-0730-muse-C-r03--chunk-0001-of-0004.json",
+  "provider_gap_ids": [
+    "arXiv:2611.16180"
+  ]
+}
