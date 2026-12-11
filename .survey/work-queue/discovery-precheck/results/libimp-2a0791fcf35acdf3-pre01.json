@@ -1,0 +1,1596 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-2a0791fcf35acdf3-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-2a0791fcf35a",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2612.15982",
+    "arXiv:2612.16000",
+    "arXiv:2612.16196",
+    "arXiv:2612.16206",
+    "arXiv:2612.16214",
+    "arXiv:2612.16243",
+    "arXiv:2612.16326",
+    "arXiv:2612.16389",
+    "arXiv:2612.16393",
+    "arXiv:2612.16402",
+    "arXiv:2612.16457",
+    "arXiv:2612.16478",
+    "arXiv:2612.16914",
+    "arXiv:2612.16928",
+    "arXiv:2612.17080",
+    "arXiv:2612.17084",
+    "arXiv:2612.17137"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 17,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "ef476e2cffc1bea8b9e62db590de91aa05ce59c2",
+  "raw_search_result_count": 17,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 17,
+  "provider_progress": {
+    "requested_count": 17,
+    "status_counts": {
+      "allowed": 17,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-11T22:31:55.978041+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2612.15982",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.16000",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.16196",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.16206",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.16214",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.16243",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.16326",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.16389",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.16393",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.16402",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.16457",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.16478",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.16914",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.16928",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.17080",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.17084",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.17137",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Refit: Model- and Workload-Driven Reconfiguration of Cross-Vendor Clusters for Cost-Efficient LLM Serving",
+      "source_url": "https://arxiv.org/abs/2612.15982",
+      "year": 2026,
+      "published": "2026-12-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language model (LLM) serving increasingly runs on cross-vendor clusters. Existing work focuses on optimizing the model deployment on these clusters to maximize LLM serving performance. However, existing clusters are rarely configured for the model and workload they serve, which makes it hard to maximize serving cost-efficiency even with an optimized model deployment. There are two investment paths to reconfigure an existing cross-vendor cluster: (i) adding or removing accelerator chips and (ii) upgrading or downgrading the interconnect links connecting existing accelerator chips. We characterize both paths on cross-vendor clusters, demonstrating how the benefit of each path varies across models and workloads and how the two paths interact. This motivates model- and workload-driven reconfiguration of existing cross-vendor clusters, jointly adjusting accelerator chips and interconnect links to maximize serving cost-efficiency, and informs the configuration of future cross-vendor clusters. We therefore introduce Refit, a cluster reconfiguration framework that takes a target model, its workload, an existing cross-vendor cluster, and an investment budget, and returns the reconfiguration that maximizes serving cost-efficiency. Refit prices both investment paths in one currency with a cost model, simulates each candidate reconfiguration, and selects the reconfiguration and its model deployment with a two-level scheduling algorithm. Across two models and three workloads on two cross-vendor clusters of NVIDIA and AMD GPUs, Refit improves serving cost-efficiency by 45% on average (up to 70%) over the optimized model deployment on the existing cross-vendor cluster, by 12% on average (up to 38%) over adjusting accelerator chips alone, and by 34% on average (up to 64%) over adjusting interconnect links alone.",
+      "identifiers": [
+        "SemanticScholar:2f724323fd6d3bbfdc5e3dd47746ac4342cb23eb"
+      ],
+      "semantic_scholar_id": "2f724323fd6d3bbfdc5e3dd47746ac4342cb23eb",
+      "canonical_id": "arXiv:2612.15982",
+      "arxiv_id": "2612.15982",
+      "authors": [
+        "You-He Jiang",
+        "Zi-Ming Mao",
+        "Jia-Yi Nie",
+        "Ze-Yu Cao",
+        "Tai-Yi Wang",
+        "Hao-Ran Wu",
+        "Han Shen",
+        "Rika Antonova",
+        "Robert Mullins",
+        "Yi Xu",
+        "Bin-Hang Yuan",
+        "Fang-Cheng Fu",
+        "Aakanksha Chowdhery",
+        "Adnan Aziz",
+        "I. Stoica",
+        "Eiko Yoneki"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "SwiftReboot: Fast LLM Inference Engine Restart through Fine-Grained Resource Reuse",
+      "source_url": "https://arxiv.org/abs/2612.16000",
+      "year": 2026,
+      "published": "2026-12-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Emerging workflows such as recursive self-improvement are driving increasingly frequent restarts of large language model (LLM) serving engines, making initialization a recurring performance bottleneck. Existing techniques accelerate initialization or offer reuse confined to specific configurations or resources. At the root of these limitations is an architectural mismatch: resources are tied to the lifetime of the engine, even though reconfiguration affect only a subset of them. We present SwiftReboot, a system for fast and flexible LLM serving engine restarts through fine-grained resource reuse. By virtualizing resource interfaces, SwiftReboot externalizes resource ownership, allowing resources to outlive individual engine processes. SwiftReboot manages resources independently according to their attribute-level dependencies, selectively reusing, repairing, and rebuilding them under reconfiguration. Through layered residency, SwiftReboot preserves data and live execution resources and reuses compilation and tuning results. A pre-initialized standby process further reduces host-side overhead during restart. Integrated with SGLang, SwiftReboot achieves up to 7.1-8.3$\\times$ restart speedup, and 6.8-8.3$\\times$ sooner first token response under reconfiguration compared with the best baseline, without compromising serving performance and correctness.",
+      "identifiers": [
+        "SemanticScholar:9fb1e6c46998b3af04e231339c49566a03cdb837"
+      ],
+      "semantic_scholar_id": "9fb1e6c46998b3af04e231339c49566a03cdb837",
+      "canonical_id": "arXiv:2612.16000",
+      "arxiv_id": "2612.16000",
+      "authors": [
+        "Rocky Wang",
+        "Yue-Tao Jiang",
+        "Bin Liang",
+        "Zi-Jie Zhou",
+        "Hao Yin",
+        "Jun-Ping Zhao"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "BraidKV: Bandwidth-Demand-Aware KV Cache Placement for Agentic LLM Serving",
+      "source_url": "https://arxiv.org/abs/2612.16196",
+      "year": 2026,
+      "published": "2026-12-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Agentic LLM workloads reuse long, growing contexts across many turns. Serving systems therefore cache KV tensors in a storage hierarchy of HBM, DRAM, and SSD, and overlap KV loading with prefill computation layer by layer. To decide which tier holds each KV, existing systems rely on reuse probability, keeping the KV most likely to be reused in the fastest tiers. We observe that under layerwise overlap, this criterion misses what causes GPU stalls: a lower-tier hit stalls the GPU only when loading falls behind computation, so the KV reused soonest may not need to reside in the fastest tier. We present BraidKV, which places KV by how fast each request must load it rather than how soon the KV will be reused. BraidKV splits each request's KV blocks across tiers so that their concurrent loading keeps pace with prefill. It predicts each request's loading-time budget from its tool call, chooses splits with minimal fast-tier occupancy, evicts the blocks that add the least stall under contention, and overlaps eviction with loading so that KV can be stored without replicas. Across two agentic workloads and three models, BraidKV reduces GPU stall time by up to 90.7% and improves mean TTFT by 1.1-5.9$\\times$ compared with state-of-the-art systems.",
+      "identifiers": [
+        "SemanticScholar:969ff64d096ae701122a2fcc60eae060b957525c"
+      ],
+      "semantic_scholar_id": "969ff64d096ae701122a2fcc60eae060b957525c",
+      "canonical_id": "arXiv:2612.16196",
+      "arxiv_id": "2612.16196",
+      "authors": [
+        "Qi-Jing Li",
+        "Chiheng Lou",
+        "Wen-Cong Lin",
+        "Hao Wang",
+        "Ying Zhang",
+        "Kai-Qiang Xu",
+        "Kai Chen"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Coordinated KV Cache Residency and Adaptive Prefix Eviction for Agentic LLM Serving",
+      "source_url": "https://arxiv.org/abs/2612.16206",
+      "year": 2026,
+      "published": "2026-12-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Agentic LLM workloads send long multi-turn prompts with short outputs, so reusing the key-value (KV) cache of repeated prefixes is the main lever for reducing time-to-first-token (TTFT). Serving systems spread this cache over the accelerator memory of multiple data-parallel instances and a shared host-memory pool, yet use the aggregate capacity poorly: tiers keep duplicate copies, instances cannot see each other's caches, and eviction policies model prefix reuse only coarsely. We formulate multi-instance KV caching as maximizing reachable prefix reuse under a global memory budget. CoRE (Coordinated Residency Engine) manages each KV block as one globally shared logical object that every instance can reach, and reclaims duplicate copies first. APP (Adaptive Prefix Portfolio) evicts first the suffixes that context rewriting has made unusable, measures revisit gaps in interleaved requests rather than elapsed time alone, and switches online among three return-time models. On four agentic coding workloads served by vLLM with Mooncake, CoRE reduces mean TTFT by up to 38% with a host tier and 52% without one, and APP alone reduces it by up to 34%. In simulation, APP raises the contiguous-prefix hit rate by 6.4 points over LRU.",
+      "identifiers": [
+        "SemanticScholar:f30e43f2a8935fe676b4e94e2cc5c955fa31c185"
+      ],
+      "semantic_scholar_id": "f30e43f2a8935fe676b4e94e2cc5c955fa31c185",
+      "canonical_id": "arXiv:2612.16206",
+      "arxiv_id": "2612.16206",
+      "authors": [
+        "Chao-Fan Ling",
+        "Xue-Bing Yu",
+        "Ying-Quan Wang",
+        "En-Tong Li",
+        "Shi-Hao Zhang",
+        "Lina Lu",
+        "Rong-Zhao Zhang",
+        "Shi-Liang Fan",
+        "Cong Pan",
+        "Xiang-Gen Cheng",
+        "Li Zeng"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "FleetRSI: Scaling Recursive Self-Improvement for LLM Serving via Agent-GPU Disaggregation",
+      "source_url": "https://arxiv.org/abs/2612.16214",
+      "year": 2026,
+      "published": "2026-12-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Recursive self-improvement (RSI) enables LLM agents to automatically optimize LLM serving engines across kernels, schedulers, and parallel topologies, unlocking substantial throughput and latency gains. However, existing RSI frameworks fail to scale this optimization: serial loops advance one round at a time, statically bound parallel agents leave GPUs idle during LLM decision bubbles, and stateless accelerator pools trigger frequent engine restarts across heterogeneous serving configurations. Consequently, tuning a single deployment stretches into multi-day cycles with severely underutilized GPUs, failing to keep pace with rapid model and workload releases. We present FleetRSI, the first disaggregated RSI system that separates agent exploration from GPU execution to achieve two-sided scaling across both agent concurrency and GPU capacity. To scale orthogonal exploration without centralized dispatch bottlenecks, FleetRSI decouples trunk-level macro planning from snapshot-pinned local optimization, steering concurrent agents along distinct directions without disruptive mid-flight resynchronization. To overcome serial trunk verification, FleetRSI speculatively validates queued candidates along a gain-ranked, load-adaptive prefix chain, accelerating verified, monotonic trunk evolution without stalling the GPU pool. To prevent frequent engine restarts across mixed requests, FleetRSI models GPU groups as stateful entities -- bare GPUs or resident engines -- with affinity batching, maximizing warm engine reuse as cluster capacity scales. Evaluated on production LLM serving workloads scaling up to 128 agents and 64 GPUs, FleetRSI sustains up to 86% GPU pool occupancy, scales verified evaluation throughput by up to 55x, and reaches target serving throughput 1.58x faster than statically bound multi-agent RSI while outperforming stock SGLang by 35.9% within one hour.",
+      "identifiers": [
+        "SemanticScholar:be7410f0792a505fc55de87864e6eb845123b852"
+      ],
+      "semantic_scholar_id": "be7410f0792a505fc55de87864e6eb845123b852",
+      "canonical_id": "arXiv:2612.16214",
+      "arxiv_id": "2612.16214",
+      "authors": [
+        "Yi-Fei Liu",
+        "Jun-Bin Pan",
+        "Jun-Tong Wu",
+        "Jun-Yi Chen",
+        "Hai-Yuan Zhao",
+        "Xiao-Xu Chen",
+        "Wei-Hang Chen"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "KVCC: Compiling KV Cache Optimizations into Production Inference Engines",
+      "source_url": "https://arxiv.org/abs/2612.16243",
+      "year": 2026,
+      "published": "2026-12-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "KV cache optimizations, i.e., methods that modify the shape, data type, or content of the KV cache of LLMs, show large throughput gains and latency reductions in their research prototypes, yet they rarely make their way into production serving engines (e.g., vLLM, SGLang). The reason is twofold. First, researchers face a steep learning curve to rewrite the methods with the engine internals. Second, each optimization injects additional logic into the serving engines; accepting careless designs for it causes maintenance overhead and slowdown. To close this gap, our key insight is that, despite their diversity, KV cache optimizations can be composed from one small set of fundamental operations, each of which can be implemented once for each serving engine as a plugin, without changes to its source code. We build KVCC, the first complete system (DSL, compiler, and runtime) that compiles PyTorch-like code written for KV cache optimizations into programs that run in unmodified serving engines. KVCC separates the development complexity of KV cache optimizations from that of the serving engines: engines focus on extreme system performance on each model and hardware, while KV cache optimizations keep exploring optimization algorithms. We implement KVCC on vLLM and SGLang, and evaluate it with 14 methods on a wide range of workloads and model architectures. Compared with the methods'hand-written integrations in these engines, KVCC matches or exceeds their throughput with 22-631x fewer lines of code. KVCC also helps KV cache optimizations with no prior hand-written integration achieve up to 3.3x higher output throughput.",
+      "identifiers": [
+        "SemanticScholar:37a0f82e10300f4118ef331fc2621625077bfb69"
+      ],
+      "semantic_scholar_id": "37a0f82e10300f4118ef331fc2621625077bfb69",
+      "canonical_id": "arXiv:2612.16243",
+      "arxiv_id": "2612.16243",
+      "authors": [
+        "Yu-Yang Huang",
+        "Yu-Han Liu",
+        "Rui Zhang",
+        "Jun-Chen Jiang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Beyond Isolated Speedups: Agentic Co-Optimization for VLM Inference",
+      "source_url": "https://arxiv.org/abs/2612.16326",
+      "year": 2026,
+      "published": "2026-12-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Vision-language model (VLM) inference can be accelerated through visual-token reduction, structured pruning, quantization, and runtime optimization. However, optimizations effective in isolation may violate quality constraints or fail to deliver end-to-end (E2E) speedups when combined. Architectural heterogeneity, dependencies, and costly evaluation complicate joint optimization. We introduce Agent4FastVLM, a skill-centric agentic framework for quality-constrained VLM compression and deployment. The agent inspects model interfaces, adapts and repairs optimization skills, and accumulates validated adaptations and execution evidence across architectures. Evidence-Guided Stagewise Search (ESS) screens candidates using quality, compatibility, and hardware evidence, reducing search costs through task-level early rejection and verified artifact reuse. When independently qualified optimizations violate quality constraints after composition, Composition-Aware Paired Recovery (CPR) jointly restores FFN capacity and visual tokens using composition-level quality feedback. Closed-Loop Deployment Refinement (CDR) then refines runtime and key-value (KV) cache settings through hardware measurements and full-suite quality validation. Ablations demonstrate improved search efficiency and quality recovery, while standalone and naive-composition comparisons expose the limits of isolated speedups. Across seven VLM families and three GPU architectures, Agent4FastVLM achieves up to $7.82\\times$ E2E speedup while satisfying a 95% mean quality-retention constraint across five benchmarks. The code will be released.",
+      "identifiers": [
+        "SemanticScholar:6c3f92276744d5cddd8ee01ede3f7a03b7246882"
+      ],
+      "semantic_scholar_id": "6c3f92276744d5cddd8ee01ede3f7a03b7246882",
+      "canonical_id": "arXiv:2612.16326",
+      "arxiv_id": "2612.16326",
+      "authors": [
+        "Xin-Qing Li",
+        "Xu Zhang",
+        "Xindong Zhang",
+        "Yu-Huan Wu",
+        "Ming-Ming Cheng",
+        "Lei Zhang",
+        "Yun Liu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Trans-KV: Geometry-Decoupled Dual-Regime Streaming Quantization for Heterogeneous Long-Context KV Caches",
+      "source_url": "https://arxiv.org/abs/2612.16389",
+      "year": 2026,
+      "published": "2026-12-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "A model that compresses a document's key-value (KV) cache before users ask questions must preserve passages whose relevance is still unknown. In a fixed-width comparison on Gemma-4, rotating keys and values raises attention error on a dense model with separate projections and lowers it on a sparse mixture-of-experts (MoE) model with shared projections. We introduce Trans-KV, a streaming quantizer that retains every global cache position. Blockwise key-value alignment selects the candidate representations, and observed prefix queries guide bit allocation across key channels and value positions without external calibration. At a nominal 384 bytes per token per KV head, Trans-KV reduces geometric-mean full-context attention-output normalized mean-squared error (NMSE) by 64.8% on the dense model and 81.2% on the sparse model relative to a two-bit KIVI-style baseline. For inputs up to 16,384 tokens, the 448-byte configuration meets a prespecified 0.02 non-inferiority margin against bfloat16 (BF16) on scores pooled across six task groups, using the mean paired difference on the dense model and the 10% trimmed mean on the sparse model. At 128K tokens, the two configurations use 19.6%-27.6% of BF16 logical KV storage; the unfused decoder is slower than BF16 on single requests.",
+      "identifiers": [
+        "SemanticScholar:cc183f803bc207e0ece95d4946c819a393a0fb2d"
+      ],
+      "semantic_scholar_id": "cc183f803bc207e0ece95d4946c819a393a0fb2d",
+      "canonical_id": "arXiv:2612.16389",
+      "arxiv_id": "2612.16389",
+      "authors": [
+        "Qi-Fei Wu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "CoRoll: Fast and Memory-Efficient Mixed-Version Rollout for Asynchronous RL Post-Training",
+      "source_url": "https://arxiv.org/abs/2612.16393",
+      "year": 2026,
+      "published": "2026-12-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Reinforcement learning (RL) post-training alternates between generating response trajectories during rollout and updating policy weights from completed trajectories. In asynchronous RL, new policy versions arrive while long-tailed trajectories from older versions are still decoding in shrinking batches. Because LLM serving engines bind each rollout instance to one policy version at a time, new-version requests cannot fill these idle batch slots, forcing existing systems either to interrupt unfinished trajectories and rebuild their KV caches or to isolate versions on separate instances. Yet policy consistency is required per trajectory, not per rollout instance. We present CoRoll, an asynchronous RL system that batches trajectories from multiple policy versions while keeping each on its bound policy. CoRoll builds on the observation that consecutive RL policies in our workloads differ in less than 1% of their BF16 weight bytes. Each instance stores its oldest active policy as a dense anchor and chains sparse BF16 updates across newer versions for exact reconstruction. Stage-aware kernels patch weights in place during prefill and fuse sparse reconstruction into shared-memory decode GEMMs to share anchor-tile reads across versions, while a version-aware scheduler consolidates stragglers and live-migrates KV caches. Across math and coding workloads on 2B--8B models and 8--64 GPUs, CoRoll achieves up to 2.90x and 2.53x higher throughput than Laminar and PSRL, respectively, and reaches partial rollout's peak reward in 24% less wall-clock time without mid-trajectory policy switches.",
+      "identifiers": [
+        "SemanticScholar:a5ad6420b4f7654d9bdc2c6c171bc00da86fe7da"
+      ],
+      "semantic_scholar_id": "a5ad6420b4f7654d9bdc2c6c171bc00da86fe7da",
+      "canonical_id": "arXiv:2612.16393",
+      "arxiv_id": "2612.16393",
+      "authors": [
+        "Zhi-Qiang Tan",
+        "Si-Jie Wang",
+        "Wen-Jing Lin",
+        "Shao-Huai Shi"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Joint KV Cache Scheduling and Resource Allocation for Collaborative LLM Inference in Wireless Edge Networks",
+      "source_url": "https://arxiv.org/abs/2612.16402",
+      "year": 2026,
+      "published": "2026-12-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Key-value (KV) cache sharing enables on-device large language models (LLMs) to improve inference accuracy by reusing latent representations from a more capable LLM at a base station. However, serving diverse request from multiple clients incurs heterogeneous communication and computation costs with different accuracy gains, while purely efficiency-oriented scheduling may repeatedly overlook disadvantaged clients. This paper investigates multi-client KV-cache-based collaborative inference over wireless edge networks. We formulate a QoS-aware optimization problem that jointly determines collaboration decisions, transmission powers, bandwidths, and computing rates, balancing accuracy improvement, service-age coverage, latency, and energy consumption. We then develop a QoS-aware greedy alternating optimization (QGAO) algorithm that greedily admits clients according to their estimated net utilities and alternately optimizes the continuous resources. Experimental results show that QGAO enables efficient and QoS-aware KV-cache-based collaborative inference, consistently outperforming low-complexity baselines and matching exhaustive enumeration with substantially lower computational cost.",
+      "identifiers": [
+        "SemanticScholar:854613754de59bc72902eace898159650b92bf06"
+      ],
+      "semantic_scholar_id": "854613754de59bc72902eace898159650b92bf06",
+      "canonical_id": "arXiv:2612.16402",
+      "arxiv_id": "2612.16402",
+      "authors": [
+        "Ze-Shen Li",
+        "Fang-Ming Zhao",
+        "Zi-Han Chen",
+        "Yan-Li Yuan",
+        "Chao Xu",
+        "Jihong Park",
+        "T. Quek",
+        "Howard H. Yang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving",
+      "source_url": "https://arxiv.org/abs/2612.16457",
+      "year": 2026,
+      "published": "2026-12-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Model-as-a-Service (MaaS) platforms serve large language models (LLMs) on shared GPU clusters under two service-level objectives (SLOs): time to first token (TTFT) and time per output token (TPOT). Production clusters link GPUs with a fast compute network but reach storage over a much slower one. Since inference leaves much of the compute network idle, recent systems also use it to transfer model weights. This traffic competes with inference for the same links. Inference traffic sustains the service rate of existing instances, while weight transfers expand serving capacity. Yet existing systems give inference strict priority, delaying capacity expansion and degrading overall SLO attainment. We present Unison, an SLO-aware network scheduler for scaling that dynamically reallocates bandwidth to maximize joint TTFT and TPOT attainment. Based on real-time system state, Unison estimates how each candidate bandwidth share affects ongoing service and when the new replica can become ready to accept requests. It updates the scaling bandwidth share online according to the predicted net increase in requests that meet both SLOs, and it reclaims bandwidth within milliseconds by bounding the number of in-flight RDMA bytes. We implement Unison on ModelExpress and evaluate it on four real-world burst traces. Compared with strict inference priority, Unison achieves up to $1.58\\times$ the joint SLO attainment in colocated serving and up to $1.59\\times$ in prefill-decode disaggregated serving. Unison also outperforms state-of-the-art baselines, improving joint SLO attainment by $1.33\\times$ and $1.17\\times$ in the two deployments, respectively.",
+      "identifiers": [
+        "SemanticScholar:31ccdff0c69345f17aacc5be1f7e66d3a72ea37f"
+      ],
+      "semantic_scholar_id": "31ccdff0c69345f17aacc5be1f7e66d3a72ea37f",
+      "canonical_id": "arXiv:2612.16457",
+      "arxiv_id": "2612.16457",
+      "authors": [
+        "Jun-Jie Chen",
+        "Yang Li",
+        "Hui-Jun Shen",
+        "Hong-Yu Wang",
+        "Xiao-Qian Liu",
+        "An-Qi Shen",
+        "Bang Li",
+        "Jian-Feng Tan",
+        "Guo Chen"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Outlier-Preserved Quantization for Speculative Decoding",
+      "source_url": "https://arxiv.org/abs/2612.16478",
+      "year": 2026,
+      "published": "2026-12-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Quantizing a draft model reduces its execution cost but can lower speculative acceptance, offsetting the benefit of faster drafting. We propose OPQSpec, an acceptance-oriented quantization framework for speculative decoding. OPQSpec combines activation-weighted reconstruction, cosine similarity, and a feature-distribution KL proxy to score mixed-precision candidates against the full-precision draft. The resulting allocation protects sensitive weight sublayers while compressing the draft. An empirical pre-verification window overlaps low-bit drafting with target verification and reduces work discarded after rejection. Experiments across Llama-2, CodeLlama, and Vicuna achieve end-to-end speedups of up to $6.06\\times$ over autoregressive target decoding. With the PEARL pipeline fixed, OPQSpec improves mean accepted tokens from 5.76 to 6.48 for the 7B$\\rightarrow$70B pair. These results demonstrate the value of evaluating draft quantization through both acceptance and execution cost. Code: https://github.com/whucs21Mzy/OPQSpec",
+      "identifiers": [
+        "SemanticScholar:abbfb4234265814fa0905d2feffa2d3de9c51124"
+      ],
+      "semantic_scholar_id": "abbfb4234265814fa0905d2feffa2d3de9c51124",
+      "canonical_id": "arXiv:2612.16478",
+      "arxiv_id": "2612.16478",
+      "authors": [
+        "Zi-Yang Ma",
+        "Zi-Hong Zhang",
+        "Zu-Chao Li",
+        "Bao-Yuan Qi"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "StackEvolve: Autonomous Optimization of AI Systems with Coding Agents",
+      "source_url": "https://arxiv.org/abs/2612.16914",
+      "year": 2026,
+      "published": "2026-12-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Optimizing live distributed AI systems end to end is substantially harder than synthesizing standalone kernels: shared infrastructure drifts, single-run benchmarks are noisy, and faster patches can silently violate numerical or service contracts. We present StackEvolve, a target-agnostic, verification-first framework for autonomous optimization of AI systems with coding agents. Parallel agents coordinate asynchronously across isolated worktrees via file-scoped claim leases, subsystem maps, bounded microprobes, and profile-guided steering, while a frozen four-gate core controls acceptance through static checks, same-node interleaved AB/BA benchmarking with small-sample sequential gating, evidence-only review, and whole-step rollback--returning sealed verdicts and failures solely as read-only context to compound subsequent search. Deployed unchanged across three 8-GPU stacks--verl and Slime for 262k coding-agent RL, and vLLM for multi-GPU serving--StackEvolve blocks timing false positives and benchmark-winning invalid patches before merge. On verl coding-agent RL, the evolved stack achieves 2.32x whole-step speedup (2.18x token-normalized; 2.47x non-environment) in paired runs and 3.81x non-environment (3.09x step) across snapshots--combining kernel/scheduling patches with agent-engineered speculative decoding and selective routed-expert FP8--while preserving coding accuracy and BF16 rollout-to-actor alignment. The same verification core transfers directly to serving and Slime, while reusing evolved verl unchanged accelerates 200-step math RL by 1.65x at matched accuracy, showing that once strict contracts anchor the loop, coding agents uncover transferable systems optimizations beyond known recipes.",
+      "identifiers": [
+        "SemanticScholar:bc1b3a95bcbb6b68e836c2f92e9a26aa8a428f75"
+      ],
+      "semantic_scholar_id": "bc1b3a95bcbb6b68e836c2f92e9a26aa8a428f75",
+      "canonical_id": "arXiv:2612.16914",
+      "arxiv_id": "2612.16914",
+      "authors": [
+        "Hao-Yu Zheng",
+        "Zheng-Yu Chen",
+        "Huai-Sheng Zhu",
+        "Teng Xiao",
+        "Jin-Gang Wang",
+        "Wen-Qiao Zhang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Dual-Column Tensor Parallelism for MoE Inference",
+      "source_url": "https://arxiv.org/abs/2612.16928",
+      "year": 2026,
+      "published": "2026-12-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Mixture-of-experts (MoE) layers account for a substantial fraction of large language model (LLM) inference latency and are distributed across multiple GPUs. Existing deployments typically partition MoE weights using either tensor parallelism (TP) for small batches or expert parallelism (EP) for larger batches, each trading off GEMM efficiency, load balance, or communication overlap. We present DualCol TP, a tensor-parallel layout that partitions both the up- and down-projections along their output (column) dimensions. It preserves the full contraction dimension of both projections to sustain high GEMM efficiency, places communication where it can overlap with computation, and is inherently load-balanced. Under the HY4 inference configuration with FP4 weights and activations, DualCol TP performs strongly across batch sizes in decode, running the MoE layer up to 1.4x faster than a reference EP implementation and up to 2.0x faster than classic TP, yielding up to 1.11x higher end-to-end decode throughput than the EP baseline. Together, these results make DualCol TP a strong alternative to both EP and classic TP for MoE inference.",
+      "identifiers": [
+        "SemanticScholar:7d4818bcdba74988be4dc9a7acdd752f01dcb685"
+      ],
+      "semantic_scholar_id": "7d4818bcdba74988be4dc9a7acdd752f01dcb685",
+      "canonical_id": "arXiv:2612.16928",
+      "arxiv_id": "2612.16928",
+      "authors": [
+        "Guan-Cheng Du",
+        "Qi-Ze Yang",
+        "Yuqing Yang",
+        "Fang-Cheng Tang",
+        "Jie Hu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "LoopExit: Prefill Early Exit with Cache Sharing for Looped Transformers",
+      "source_url": "https://arxiv.org/abs/2612.17080",
+      "year": 2026,
+      "published": "2026-12-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Looped Transformers deepen computation without adding parameters by iterating a shared block of layers across $R$ rounds, yet running every prompt token through all $R$ rounds inflates time to first token while per-round KV caches limit multi-turn concurrency. Existing remedies either share KV without accelerating prefill or rely on two-stage causal encoder-decoder rewrites rather than the standard Prelude-Core-Coda structure of looped models. We introduce LoopExit, which cuts prefill compute and persistent KV nearly in half without rewriting the three-stage backbone or adding parameters, exiting prefill midway while keeping all $R$ rounds during decoding. During prefill, only the final $w$ prompt tokens enter the remaining Core rounds, attending jointly to each layer's shared midpoint KV and a local window of width $w$, while Coda pairs with Prelude layers in reverse order and processes only the final prompt position without storing a KV cache. Across 144M-770M eight-round dense models, LoopExit lowers decode perplexity by 1.1%-1.4% over standard loops and retrofits pretrained checkpoints within 2%-10% extra tokens. Under matched budgets, it occupies a balanced, lossless operating point relative to same-backbone KV-sharing and heterogeneous looped encoder-decoder baselines. On from-scratch 51B KDA and 69B MLA looped MoEs, LoopExit improves four-benchmark averages by +2.78 and +1.33 points over non-loop baselines while closely matching standard loops. Further analyses confirm that midpoint exit holds across recurrence depths and requires only a fixed-width local window at long contexts, while end-to-end GPU benchmarks deliver 1.92x-1.98x 128K TTFT speedups with near-parity decode and higher fixed-memory throughput.",
+      "identifiers": [
+        "SemanticScholar:b8c9dd7f86fbcda8c10637f46ef304a1c0a9b483"
+      ],
+      "semantic_scholar_id": "b8c9dd7f86fbcda8c10637f46ef304a1c0a9b483",
+      "canonical_id": "arXiv:2612.17080",
+      "arxiv_id": "2612.17080",
+      "authors": [
+        "Jia-Yu Qin",
+        "Shi-Peng Bai",
+        "You Wu",
+        "Hong Liu",
+        "Xi-Li Wang",
+        "Ping-Wei Sun",
+        "Jian-Chao Tan",
+        "Jia-Cheng Li",
+        "He Zhang",
+        "Yi-Fan Lu",
+        "Jia-Qi Zhang",
+        "Ke-Feng Zhang",
+        "Yu-Chen Xie",
+        "Xun-Liang Cai"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Fixed Memory, Long Context: Semantic Gravity Fields for Unmodified Language Models",
+      "source_url": "https://arxiv.org/abs/2612.17084",
+      "year": 2026,
+      "published": "2026-12-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "A transformer's key-value (KV) cache grows with every token it reads, so long context is usually paid for with memory, with retraining, or with a retrieval pipeline outside the model. We evaluate Semantic Gravity Fields (SGF), a training-free replacement for the KV cache of an unmodified model. SGF keeps a fixed-size field that represents the whole history the model has read, not a window of recent tokens. Beside the field it writes the exact details it may need later to an orbital memory on disk, and brings them back into the model's context when a later turn needs them (orbital recall). On Gemma 4 E2B, a model of about 2B effective parameters trained to 128K tokens, SGF's resident state, what it holds in RAM and GPU memory, is about 19 MB at every length from 4K to 4M tokens. On the 13 RULER tasks SGF matches or beats full KV at five of six lengths up to the trained context, finishing at 87.1 against 72.5 at 128K, and keeps going: 86.3 at 1M, 80.7 at 2M and 82.4 at 4M, where a full-KV cache would need 25.8 GB. The decline from 128K to 4M is not distinguishable from zero. A streaming cache of the same size falls to 10.6 by 128K. At 2M the curve is within a point of the strongest published result, from a 9B model retrained on about 2T tokens. These are the highest scores we found at 1M and 2M for a method that does not train the model. At 4M it is the only full RULER result we found for a method that does not train the model. Two 20,000-turn conversations (8.4M and 9.2M tokens, two model families) run with flat memory, speed and hand-checked failure rate. In a four-year, 2M-token conversation with 424 questions about facts mentioned in passing, E2B answers 71% correctly with thinking on. Most of the remaining misses come from how the model uses what orbital recall gives it, so these scores should rise with larger models.",
+      "identifiers": [
+        "SemanticScholar:6652f9c3dd7ccbacf7ee3dfb3884f33960c74098"
+      ],
+      "semantic_scholar_id": "6652f9c3dd7ccbacf7ee3dfb3884f33960c74098",
+      "canonical_id": "arXiv:2612.17084",
+      "arxiv_id": "2612.17084",
+      "authors": [
+        "Curtis Siemens"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU",
+      "source_url": "https://arxiv.org/abs/2612.17137",
+      "year": 2026,
+      "published": "2026-12-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large Language Models (LLMs) have outgrown the memory of the GPUs that serve them, with recent Mixture-of-Experts (MoE) models requiring up to 5.8x the memory capacity of state-of-the-art GPUs. While High-Bandwidth Flash (HBF) closes this gap through 16x the density of High-Bandwidth Memory (HBM), it does so at 100-1000x higher read latency and lower bandwidth. Prior work hides this latency through prefetching, but the GPU's cores remain exposed to HBF and thus are bound by its reduced bandwidth. To this end, we propose HBFetch, a heterogeneous memory architecture that stores the experts of an MoE model in HBF, keeps write-heavy data (e.g., the key-value cache) in HBM and migrates the experts selected by each layer to HBM shortly before their use. As a result, the GPU's cores read exclusively from HBM, providing the capacity of HBF at the bandwidth and latency of HBM. HBFetch relies on the insight that MoE decoder layers leave sufficient HBM bandwidth idle to migrate the experts of the next layer while the current layer executes. To leverage this idle bandwidth, HBFetch introduces two key mechanisms: copy lists, which allow data-dependent migrations to be triggered by the GPU (i.e., without involving the host) while sustaining the full bandwidth of HBF, and interference-aware memory scheduling, which minimizes the interference of migration writes with the memory requests of the GPU's cores. HBFetch therefore enables a single GPU to serve up to 5.8x larger models at 15 to 52 tokens per second, improving decode throughput by a geometric mean of 1.21x over back-end prefetching, 1.17x over a naive copy engine and 7.96x over expert offloading over PCIe.",
+      "identifiers": [
+        "SemanticScholar:c4544163b821122b3fc17c43d00b62b0cd1e97b6"
+      ],
+      "semantic_scholar_id": "c4544163b821122b3fc17c43d00b62b0cd1e97b6",
+      "canonical_id": "arXiv:2612.17137",
+      "arxiv_id": "2612.17137",
+      "authors": [
+        "Hakam Atassi",
+        "Noa Zilberman",
+        "Amro Awad"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2612.15982",
+      "identity_tokens": [
+        "id:SemanticScholar:2f724323fd6d3bbfdc5e3dd47746ac4342cb23eb",
+        "id:arXiv:2612.15982",
+        "title:refit model and workloaddriven reconfiguration of crossvendor clusters for costefficient llm serving",
+        "url:https://arxiv.org/abs/2612.15982"
+      ],
+      "record": {
+        "title": "Refit: Model- and Workload-Driven Reconfiguration of Cross-Vendor Clusters for Cost-Efficient LLM Serving",
+        "source_url": "https://arxiv.org/abs/2612.15982",
+        "year": 2026,
+        "published": "2026-12-10",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Large language model (LLM) serving increasingly runs on cross-vendor clusters. Existing work focuses on optimizing the model deployment on these clusters to maximize LLM serving performance. However, existing clusters are rarely configured for the model and workload they serve, which makes it hard to maximize serving cost-efficiency even with an optimized model deployment. There are two investment paths to reconfigure an existing cross-vendor cluster: (i) adding or removing accelerator chips and (ii) upgrading or downgrading the interconnect links connecting existing accelerator chips. We characterize both paths on cross-vendor clusters, demonstrating how the benefit of each path varies across models and workloads and how the two paths interact. This motivates model- and workload-driven reconfiguration of existing cross-vendor clusters, jointly adjusting accelerator chips and interconnect links to maximize serving cost-efficiency, and informs the configuration of future cross-vendor clusters. We therefore introduce Refit, a cluster reconfiguration framework that takes a target model, its workload, an existing cross-vendor cluster, and an investment budget, and returns the reconfiguration that maximizes serving cost-efficiency. Refit prices both investment paths in one currency with a cost model, simulates each candidate reconfiguration, and selects the reconfiguration and its model deployment with a two-level scheduling algorithm. Across two models and three workloads on two cross-vendor clusters of NVIDIA and AMD GPUs, Refit improves serving cost-efficiency by 45% on average (up to 70%) over the optimized model deployment on the existing cross-vendor cluster, by 12% on average (up to 38%) over adjusting accelerator chips alone, and by 34% on average (up to 64%) over adjusting interconnect links alone.",
+        "identifiers": [
+          "SemanticScholar:2f724323fd6d3bbfdc5e3dd47746ac4342cb23eb"
+        ],
+        "semantic_scholar_id": "2f724323fd6d3bbfdc5e3dd47746ac4342cb23eb",
+        "canonical_id": "arXiv:2612.15982",
+        "arxiv_id": "2612.15982",
+        "authors": [
+          "You-He Jiang",
+          "Zi-Ming Mao",
+          "Jia-Yi Nie",
+          "Ze-Yu Cao",
+          "Tai-Yi Wang",
+          "Hao-Ran Wu",
+          "Han Shen",
+          "Rika Antonova",
+          "Robert Mullins",
+          "Yi Xu",
+          "Bin-Hang Yuan",
+          "Fang-Cheng Fu",
+          "Aakanksha Chowdhery",
+          "Adnan Aziz",
+          "I. Stoica",
+          "Eiko Yoneki"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.16000",
+      "identity_tokens": [
+        "id:SemanticScholar:9fb1e6c46998b3af04e231339c49566a03cdb837",
+        "id:arXiv:2612.16000",
+        "title:swiftreboot fast llm inference engine restart through finegrained resource reuse",
+        "url:https://arxiv.org/abs/2612.16000"
+      ],
+      "record": {
+        "title": "SwiftReboot: Fast LLM Inference Engine Restart through Fine-Grained Resource Reuse",
+        "source_url": "https://arxiv.org/abs/2612.16000",
+        "year": 2026,
+        "published": "2026-12-10",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Emerging workflows such as recursive self-improvement are driving increasingly frequent restarts of large language model (LLM) serving engines, making initialization a recurring performance bottleneck. Existing techniques accelerate initialization or offer reuse confined to specific configurations or resources. At the root of these limitations is an architectural mismatch: resources are tied to the lifetime of the engine, even though reconfiguration affect only a subset of them. We present SwiftReboot, a system for fast and flexible LLM serving engine restarts through fine-grained resource reuse. By virtualizing resource interfaces, SwiftReboot externalizes resource ownership, allowing resources to outlive individual engine processes. SwiftReboot manages resources independently according to their attribute-level dependencies, selectively reusing, repairing, and rebuilding them under reconfiguration. Through layered residency, SwiftReboot preserves data and live execution resources and reuses compilation and tuning results. A pre-initialized standby process further reduces host-side overhead during restart. Integrated with SGLang, SwiftReboot achieves up to 7.1-8.3$\\times$ restart speedup, and 6.8-8.3$\\times$ sooner first token response under reconfiguration compared with the best baseline, without compromising serving performance and correctness.",
+        "identifiers": [
+          "SemanticScholar:9fb1e6c46998b3af04e231339c49566a03cdb837"
+        ],
+        "semantic_scholar_id": "9fb1e6c46998b3af04e231339c49566a03cdb837",
+        "canonical_id": "arXiv:2612.16000",
+        "arxiv_id": "2612.16000",
+        "authors": [
+          "Rocky Wang",
+          "Yue-Tao Jiang",
+          "Bin Liang",
+          "Zi-Jie Zhou",
+          "Hao Yin",
+          "Jun-Ping Zhao"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.16196",
+      "identity_tokens": [
+        "id:SemanticScholar:969ff64d096ae701122a2fcc60eae060b957525c",
+        "id:arXiv:2612.16196",
+        "title:braidkv bandwidthdemandaware kv cache placement for agentic llm serving",
+        "url:https://arxiv.org/abs/2612.16196"
+      ],
+      "record": {
+        "title": "BraidKV: Bandwidth-Demand-Aware KV Cache Placement for Agentic LLM Serving",
+        "source_url": "https://arxiv.org/abs/2612.16196",
+        "year": 2026,
+        "published": "2026-12-10",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Agentic LLM workloads reuse long, growing contexts across many turns. Serving systems therefore cache KV tensors in a storage hierarchy of HBM, DRAM, and SSD, and overlap KV loading with prefill computation layer by layer. To decide which tier holds each KV, existing systems rely on reuse probability, keeping the KV most likely to be reused in the fastest tiers. We observe that under layerwise overlap, this criterion misses what causes GPU stalls: a lower-tier hit stalls the GPU only when loading falls behind computation, so the KV reused soonest may not need to reside in the fastest tier. We present BraidKV, which places KV by how fast each request must load it rather than how soon the KV will be reused. BraidKV splits each request's KV blocks across tiers so that their concurrent loading keeps pace with prefill. It predicts each request's loading-time budget from its tool call, chooses splits with minimal fast-tier occupancy, evicts the blocks that add the least stall under contention, and overlaps eviction with loading so that KV can be stored without replicas. Across two agentic workloads and three models, BraidKV reduces GPU stall time by up to 90.7% and improves mean TTFT by 1.1-5.9$\\times$ compared with state-of-the-art systems.",
+        "identifiers": [
+          "SemanticScholar:969ff64d096ae701122a2fcc60eae060b957525c"
+        ],
+        "semantic_scholar_id": "969ff64d096ae701122a2fcc60eae060b957525c",
+        "canonical_id": "arXiv:2612.16196",
+        "arxiv_id": "2612.16196",
+        "authors": [
+          "Qi-Jing Li",
+          "Chiheng Lou",
+          "Wen-Cong Lin",
+          "Hao Wang",
+          "Ying Zhang",
+          "Kai-Qiang Xu",
+          "Kai Chen"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.16206",
+      "identity_tokens": [
+        "id:SemanticScholar:f30e43f2a8935fe676b4e94e2cc5c955fa31c185",
+        "id:arXiv:2612.16206",
+        "title:coordinated kv cache residency and adaptive prefix eviction for agentic llm serving",
+        "url:https://arxiv.org/abs/2612.16206"
+      ],
+      "record": {
+        "title": "Coordinated KV Cache Residency and Adaptive Prefix Eviction for Agentic LLM Serving",
+        "source_url": "https://arxiv.org/abs/2612.16206",
+        "year": 2026,
+        "published": "2026-12-10",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Agentic LLM workloads send long multi-turn prompts with short outputs, so reusing the key-value (KV) cache of repeated prefixes is the main lever for reducing time-to-first-token (TTFT). Serving systems spread this cache over the accelerator memory of multiple data-parallel instances and a shared host-memory pool, yet use the aggregate capacity poorly: tiers keep duplicate copies, instances cannot see each other's caches, and eviction policies model prefix reuse only coarsely. We formulate multi-instance KV caching as maximizing reachable prefix reuse under a global memory budget. CoRE (Coordinated Residency Engine) manages each KV block as one globally shared logical object that every instance can reach, and reclaims duplicate copies first. APP (Adaptive Prefix Portfolio) evicts first the suffixes that context rewriting has made unusable, measures revisit gaps in interleaved requests rather than elapsed time alone, and switches online among three return-time models. On four agentic coding workloads served by vLLM with Mooncake, CoRE reduces mean TTFT by up to 38% with a host tier and 52% without one, and APP alone reduces it by up to 34%. In simulation, APP raises the contiguous-prefix hit rate by 6.4 points over LRU.",
+        "identifiers": [
+          "SemanticScholar:f30e43f2a8935fe676b4e94e2cc5c955fa31c185"
+        ],
+        "semantic_scholar_id": "f30e43f2a8935fe676b4e94e2cc5c955fa31c185",
+        "canonical_id": "arXiv:2612.16206",
+        "arxiv_id": "2612.16206",
+        "authors": [
+          "Chao-Fan Ling",
+          "Xue-Bing Yu",
+          "Ying-Quan Wang",
+          "En-Tong Li",
+          "Shi-Hao Zhang",
+          "Lina Lu",
+          "Rong-Zhao Zhang",
+          "Shi-Liang Fan",
+          "Cong Pan",
+          "Xiang-Gen Cheng",
+          "Li Zeng"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.16214",
+      "identity_tokens": [
+        "id:SemanticScholar:be7410f0792a505fc55de87864e6eb845123b852",
+        "id:arXiv:2612.16214",
+        "title:fleetrsi scaling recursive selfimprovement for llm serving via agentgpu disaggregation",
+        "url:https://arxiv.org/abs/2612.16214"
+      ],
+      "record": {
+        "title": "FleetRSI: Scaling Recursive Self-Improvement for LLM Serving via Agent-GPU Disaggregation",
+        "source_url": "https://arxiv.org/abs/2612.16214",
+        "year": 2026,
+        "published": "2026-12-10",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Recursive self-improvement (RSI) enables LLM agents to automatically optimize LLM serving engines across kernels, schedulers, and parallel topologies, unlocking substantial throughput and latency gains. However, existing RSI frameworks fail to scale this optimization: serial loops advance one round at a time, statically bound parallel agents leave GPUs idle during LLM decision bubbles, and stateless accelerator pools trigger frequent engine restarts across heterogeneous serving configurations. Consequently, tuning a single deployment stretches into multi-day cycles with severely underutilized GPUs, failing to keep pace with rapid model and workload releases. We present FleetRSI, the first disaggregated RSI system that separates agent exploration from GPU execution to achieve two-sided scaling across both agent concurrency and GPU capacity. To scale orthogonal exploration without centralized dispatch bottlenecks, FleetRSI decouples trunk-level macro planning from snapshot-pinned local optimization, steering concurrent agents along distinct directions without disruptive mid-flight resynchronization. To overcome serial trunk verification, FleetRSI speculatively validates queued candidates along a gain-ranked, load-adaptive prefix chain, accelerating verified, monotonic trunk evolution without stalling the GPU pool. To prevent frequent engine restarts across mixed requests, FleetRSI models GPU groups as stateful entities -- bare GPUs or resident engines -- with affinity batching, maximizing warm engine reuse as cluster capacity scales. Evaluated on production LLM serving workloads scaling up to 128 agents and 64 GPUs, FleetRSI sustains up to 86% GPU pool occupancy, scales verified evaluation throughput by up to 55x, and reaches target serving throughput 1.58x faster than statically bound multi-agent RSI while outperforming stock SGLang by 35.9% within one hour.",
+        "identifiers": [
+          "SemanticScholar:be7410f0792a505fc55de87864e6eb845123b852"
+        ],
+        "semantic_scholar_id": "be7410f0792a505fc55de87864e6eb845123b852",
+        "canonical_id": "arXiv:2612.16214",
+        "arxiv_id": "2612.16214",
+        "authors": [
+          "Yi-Fei Liu",
+          "Jun-Bin Pan",
+          "Jun-Tong Wu",
+          "Jun-Yi Chen",
+          "Hai-Yuan Zhao",
+          "Xiao-Xu Chen",
+          "Wei-Hang Chen"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.16243",
+      "identity_tokens": [
+        "id:SemanticScholar:37a0f82e10300f4118ef331fc2621625077bfb69",
+        "id:arXiv:2612.16243",
+        "title:kvcc compiling kv cache optimizations into production inference engines",
+        "url:https://arxiv.org/abs/2612.16243"
+      ],
+      "record": {
+        "title": "KVCC: Compiling KV Cache Optimizations into Production Inference Engines",
+        "source_url": "https://arxiv.org/abs/2612.16243",
+        "year": 2026,
+        "published": "2026-12-10",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "KV cache optimizations, i.e., methods that modify the shape, data type, or content of the KV cache of LLMs, show large throughput gains and latency reductions in their research prototypes, yet they rarely make their way into production serving engines (e.g., vLLM, SGLang). The reason is twofold. First, researchers face a steep learning curve to rewrite the methods with the engine internals. Second, each optimization injects additional logic into the serving engines; accepting careless designs for it causes maintenance overhead and slowdown. To close this gap, our key insight is that, despite their diversity, KV cache optimizations can be composed from one small set of fundamental operations, each of which can be implemented once for each serving engine as a plugin, without changes to its source code. We build KVCC, the first complete system (DSL, compiler, and runtime) that compiles PyTorch-like code written for KV cache optimizations into programs that run in unmodified serving engines. KVCC separates the development complexity of KV cache optimizations from that of the serving engines: engines focus on extreme system performance on each model and hardware, while KV cache optimizations keep exploring optimization algorithms. We implement KVCC on vLLM and SGLang, and evaluate it with 14 methods on a wide range of workloads and model architectures. Compared with the methods'hand-written integrations in these engines, KVCC matches or exceeds their throughput with 22-631x fewer lines of code. KVCC also helps KV cache optimizations with no prior hand-written integration achieve up to 3.3x higher output throughput.",
+        "identifiers": [
+          "SemanticScholar:37a0f82e10300f4118ef331fc2621625077bfb69"
+        ],
+        "semantic_scholar_id": "37a0f82e10300f4118ef331fc2621625077bfb69",
+        "canonical_id": "arXiv:2612.16243",
+        "arxiv_id": "2612.16243",
+        "authors": [
+          "Yu-Yang Huang",
+          "Yu-Han Liu",
+          "Rui Zhang",
+          "Jun-Chen Jiang"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.16326",
+      "identity_tokens": [
+        "id:SemanticScholar:6c3f92276744d5cddd8ee01ede3f7a03b7246882",
+        "id:arXiv:2612.16326",
+        "title:beyond isolated speedups agentic cooptimization for vlm inference",
+        "url:https://arxiv.org/abs/2612.16326"
+      ],
+      "record": {
+        "title": "Beyond Isolated Speedups: Agentic Co-Optimization for VLM Inference",
+        "source_url": "https://arxiv.org/abs/2612.16326",
+        "year": 2026,
+        "published": "2026-12-10",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Vision-language model (VLM) inference can be accelerated through visual-token reduction, structured pruning, quantization, and runtime optimization. However, optimizations effective in isolation may violate quality constraints or fail to deliver end-to-end (E2E) speedups when combined. Architectural heterogeneity, dependencies, and costly evaluation complicate joint optimization. We introduce Agent4FastVLM, a skill-centric agentic framework for quality-constrained VLM compression and deployment. The agent inspects model interfaces, adapts and repairs optimization skills, and accumulates validated adaptations and execution evidence across architectures. Evidence-Guided Stagewise Search (ESS) screens candidates using quality, compatibility, and hardware evidence, reducing search costs through task-level early rejection and verified artifact reuse. When independently qualified optimizations violate quality constraints after composition, Composition-Aware Paired Recovery (CPR) jointly restores FFN capacity and visual tokens using composition-level quality feedback. Closed-Loop Deployment Refinement (CDR) then refines runtime and key-value (KV) cache settings through hardware measurements and full-suite quality validation. Ablations demonstrate improved search efficiency and quality recovery, while standalone and naive-composition comparisons expose the limits of isolated speedups. Across seven VLM families and three GPU architectures, Agent4FastVLM achieves up to $7.82\\times$ E2E speedup while satisfying a 95% mean quality-retention constraint across five benchmarks. The code will be released.",
+        "identifiers": [
+          "SemanticScholar:6c3f92276744d5cddd8ee01ede3f7a03b7246882"
+        ],
+        "semantic_scholar_id": "6c3f92276744d5cddd8ee01ede3f7a03b7246882",
+        "canonical_id": "arXiv:2612.16326",
+        "arxiv_id": "2612.16326",
+        "authors": [
+          "Xin-Qing Li",
+          "Xu Zhang",
+          "Xindong Zhang",
+          "Yu-Huan Wu",
+          "Ming-Ming Cheng",
+          "Lei Zhang",
+          "Yun Liu"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.16389",
+      "identity_tokens": [
+        "id:SemanticScholar:cc183f803bc207e0ece95d4946c819a393a0fb2d",
+        "id:arXiv:2612.16389",
+        "title:transkv geometrydecoupled dualregime streaming quantization for heterogeneous longcontext kv caches",
+        "url:https://arxiv.org/abs/2612.16389"
+      ],
+      "record": {
+        "title": "Trans-KV: Geometry-Decoupled Dual-Regime Streaming Quantization for Heterogeneous Long-Context KV Caches",
+        "source_url": "https://arxiv.org/abs/2612.16389",
+        "year": 2026,
+        "published": "2026-12-10",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "A model that compresses a document's key-value (KV) cache before users ask questions must preserve passages whose relevance is still unknown. In a fixed-width comparison on Gemma-4, rotating keys and values raises attention error on a dense model with separate projections and lowers it on a sparse mixture-of-experts (MoE) model with shared projections. We introduce Trans-KV, a streaming quantizer that retains every global cache position. Blockwise key-value alignment selects the candidate representations, and observed prefix queries guide bit allocation across key channels and value positions without external calibration. At a nominal 384 bytes per token per KV head, Trans-KV reduces geometric-mean full-context attention-output normalized mean-squared error (NMSE) by 64.8% on the dense model and 81.2% on the sparse model relative to a two-bit KIVI-style baseline. For inputs up to 16,384 tokens, the 448-byte configuration meets a prespecified 0.02 non-inferiority margin against bfloat16 (BF16) on scores pooled across six task groups, using the mean paired difference on the dense model and the 10% trimmed mean on the sparse model. At 128K tokens, the two configurations use 19.6%-27.6% of BF16 logical KV storage; the unfused decoder is slower than BF16 on single requests.",
+        "identifiers": [
+          "SemanticScholar:cc183f803bc207e0ece95d4946c819a393a0fb2d"
+        ],
+        "semantic_scholar_id": "cc183f803bc207e0ece95d4946c819a393a0fb2d",
+        "canonical_id": "arXiv:2612.16389",
+        "arxiv_id": "2612.16389",
+        "authors": [
+          "Qi-Fei Wu"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.16393",
+      "identity_tokens": [
+        "id:SemanticScholar:a5ad6420b4f7654d9bdc2c6c171bc00da86fe7da",
+        "id:arXiv:2612.16393",
+        "title:coroll fast and memoryefficient mixedversion rollout for asynchronous rl posttraining",
+        "url:https://arxiv.org/abs/2612.16393"
+      ],
+      "record": {
+        "title": "CoRoll: Fast and Memory-Efficient Mixed-Version Rollout for Asynchronous RL Post-Training",
+        "source_url": "https://arxiv.org/abs/2612.16393",
+        "year": 2026,
+        "published": "2026-12-10",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Reinforcement learning (RL) post-training alternates between generating response trajectories during rollout and updating policy weights from completed trajectories. In asynchronous RL, new policy versions arrive while long-tailed trajectories from older versions are still decoding in shrinking batches. Because LLM serving engines bind each rollout instance to one policy version at a time, new-version requests cannot fill these idle batch slots, forcing existing systems either to interrupt unfinished trajectories and rebuild their KV caches or to isolate versions on separate instances. Yet policy consistency is required per trajectory, not per rollout instance. We present CoRoll, an asynchronous RL system that batches trajectories from multiple policy versions while keeping each on its bound policy. CoRoll builds on the observation that consecutive RL policies in our workloads differ in less than 1% of their BF16 weight bytes. Each instance stores its oldest active policy as a dense anchor and chains sparse BF16 updates across newer versions for exact reconstruction. Stage-aware kernels patch weights in place during prefill and fuse sparse reconstruction into shared-memory decode GEMMs to share anchor-tile reads across versions, while a version-aware scheduler consolidates stragglers and live-migrates KV caches. Across math and coding workloads on 2B--8B models and 8--64 GPUs, CoRoll achieves up to 2.90x and 2.53x higher throughput than Laminar and PSRL, respectively, and reaches partial rollout's peak reward in 24% less wall-clock time without mid-trajectory policy switches.",
+        "identifiers": [
+          "SemanticScholar:a5ad6420b4f7654d9bdc2c6c171bc00da86fe7da"
+        ],
+        "semantic_scholar_id": "a5ad6420b4f7654d9bdc2c6c171bc00da86fe7da",
+        "canonical_id": "arXiv:2612.16393",
+        "arxiv_id": "2612.16393",
+        "authors": [
+          "Zhi-Qiang Tan",
+          "Si-Jie Wang",
+          "Wen-Jing Lin",
+          "Shao-Huai Shi"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.16402",
+      "identity_tokens": [
+        "id:SemanticScholar:854613754de59bc72902eace898159650b92bf06",
+        "id:arXiv:2612.16402",
+        "title:joint kv cache scheduling and resource allocation for collaborative llm inference in wireless edge networks",
+        "url:https://arxiv.org/abs/2612.16402"
+      ],
+      "record": {
+        "title": "Joint KV Cache Scheduling and Resource Allocation for Collaborative LLM Inference in Wireless Edge Networks",
+        "source_url": "https://arxiv.org/abs/2612.16402",
+        "year": 2026,
+        "published": "2026-12-10",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Key-value (KV) cache sharing enables on-device large language models (LLMs) to improve inference accuracy by reusing latent representations from a more capable LLM at a base station. However, serving diverse request from multiple clients incurs heterogeneous communication and computation costs with different accuracy gains, while purely efficiency-oriented scheduling may repeatedly overlook disadvantaged clients. This paper investigates multi-client KV-cache-based collaborative inference over wireless edge networks. We formulate a QoS-aware optimization problem that jointly determines collaboration decisions, transmission powers, bandwidths, and computing rates, balancing accuracy improvement, service-age coverage, latency, and energy consumption. We then develop a QoS-aware greedy alternating optimization (QGAO) algorithm that greedily admits clients according to their estimated net utilities and alternately optimizes the continuous resources. Experimental results show that QGAO enables efficient and QoS-aware KV-cache-based collaborative inference, consistently outperforming low-complexity baselines and matching exhaustive enumeration with substantially lower computational cost.",
+        "identifiers": [
+          "SemanticScholar:854613754de59bc72902eace898159650b92bf06"
+        ],
+        "semantic_scholar_id": "854613754de59bc72902eace898159650b92bf06",
+        "canonical_id": "arXiv:2612.16402",
+        "arxiv_id": "2612.16402",
+        "authors": [
+          "Ze-Shen Li",
+          "Fang-Ming Zhao",
+          "Zi-Han Chen",
+          "Yan-Li Yuan",
+          "Chao Xu",
+          "Jihong Park",
+          "T. Quek",
+          "Howard H. Yang"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.16457",
+      "identity_tokens": [
+        "id:SemanticScholar:31ccdff0c69345f17aacc5be1f7e66d3a72ea37f",
+        "id:arXiv:2612.16457",
+        "title:unison slodriven bandwidth scheduling for elastic llm serving",
+        "url:https://arxiv.org/abs/2612.16457"
+      ],
+      "record": {
+        "title": "Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving",
+        "source_url": "https://arxiv.org/abs/2612.16457",
+        "year": 2026,
+        "published": "2026-12-10",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Model-as-a-Service (MaaS) platforms serve large language models (LLMs) on shared GPU clusters under two service-level objectives (SLOs): time to first token (TTFT) and time per output token (TPOT). Production clusters link GPUs with a fast compute network but reach storage over a much slower one. Since inference leaves much of the compute network idle, recent systems also use it to transfer model weights. This traffic competes with inference for the same links. Inference traffic sustains the service rate of existing instances, while weight transfers expand serving capacity. Yet existing systems give inference strict priority, delaying capacity expansion and degrading overall SLO attainment. We present Unison, an SLO-aware network scheduler for scaling that dynamically reallocates bandwidth to maximize joint TTFT and TPOT attainment. Based on real-time system state, Unison estimates how each candidate bandwidth share affects ongoing service and when the new replica can become ready to accept requests. It updates the scaling bandwidth share online according to the predicted net increase in requests that meet both SLOs, and it reclaims bandwidth within milliseconds by bounding the number of in-flight RDMA bytes. We implement Unison on ModelExpress and evaluate it on four real-world burst traces. Compared with strict inference priority, Unison achieves up to $1.58\\times$ the joint SLO attainment in colocated serving and up to $1.59\\times$ in prefill-decode disaggregated serving. Unison also outperforms state-of-the-art baselines, improving joint SLO attainment by $1.33\\times$ and $1.17\\times$ in the two deployments, respectively.",
+        "identifiers": [
+          "SemanticScholar:31ccdff0c69345f17aacc5be1f7e66d3a72ea37f"
+        ],
+        "semantic_scholar_id": "31ccdff0c69345f17aacc5be1f7e66d3a72ea37f",
+        "canonical_id": "arXiv:2612.16457",
+        "arxiv_id": "2612.16457",
+        "authors": [
+          "Jun-Jie Chen",
+          "Yang Li",
+          "Hui-Jun Shen",
+          "Hong-Yu Wang",
+          "Xiao-Qian Liu",
+          "An-Qi Shen",
+          "Bang Li",
+          "Jian-Feng Tan",
+          "Guo Chen"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.16478",
+      "identity_tokens": [
+        "id:SemanticScholar:abbfb4234265814fa0905d2feffa2d3de9c51124",
+        "id:arXiv:2612.16478",
+        "title:outlierpreserved quantization for speculative decoding",
+        "url:https://arxiv.org/abs/2612.16478"
+      ],
+      "record": {
+        "title": "Outlier-Preserved Quantization for Speculative Decoding",
+        "source_url": "https://arxiv.org/abs/2612.16478",
+        "year": 2026,
+        "published": "2026-12-10",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Quantizing a draft model reduces its execution cost but can lower speculative acceptance, offsetting the benefit of faster drafting. We propose OPQSpec, an acceptance-oriented quantization framework for speculative decoding. OPQSpec combines activation-weighted reconstruction, cosine similarity, and a feature-distribution KL proxy to score mixed-precision candidates against the full-precision draft. The resulting allocation protects sensitive weight sublayers while compressing the draft. An empirical pre-verification window overlaps low-bit drafting with target verification and reduces work discarded after rejection. Experiments across Llama-2, CodeLlama, and Vicuna achieve end-to-end speedups of up to $6.06\\times$ over autoregressive target decoding. With the PEARL pipeline fixed, OPQSpec improves mean accepted tokens from 5.76 to 6.48 for the 7B$\\rightarrow$70B pair. These results demonstrate the value of evaluating draft quantization through both acceptance and execution cost. Code: https://github.com/whucs21Mzy/OPQSpec",
+        "identifiers": [
+          "SemanticScholar:abbfb4234265814fa0905d2feffa2d3de9c51124"
+        ],
+        "semantic_scholar_id": "abbfb4234265814fa0905d2feffa2d3de9c51124",
+        "canonical_id": "arXiv:2612.16478",
+        "arxiv_id": "2612.16478",
+        "authors": [
+          "Zi-Yang Ma",
+          "Zi-Hong Zhang",
+          "Zu-Chao Li",
+          "Bao-Yuan Qi"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.16914",
+      "identity_tokens": [
+        "id:SemanticScholar:bc1b3a95bcbb6b68e836c2f92e9a26aa8a428f75",
+        "id:arXiv:2612.16914",
+        "title:stackevolve autonomous optimization of ai systems with coding agents",
+        "url:https://arxiv.org/abs/2612.16914"
+      ],
+      "record": {
+        "title": "StackEvolve: Autonomous Optimization of AI Systems with Coding Agents",
+        "source_url": "https://arxiv.org/abs/2612.16914",
+        "year": 2026,
+        "published": "2026-12-10",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Optimizing live distributed AI systems end to end is substantially harder than synthesizing standalone kernels: shared infrastructure drifts, single-run benchmarks are noisy, and faster patches can silently violate numerical or service contracts. We present StackEvolve, a target-agnostic, verification-first framework for autonomous optimization of AI systems with coding agents. Parallel agents coordinate asynchronously across isolated worktrees via file-scoped claim leases, subsystem maps, bounded microprobes, and profile-guided steering, while a frozen four-gate core controls acceptance through static checks, same-node interleaved AB/BA benchmarking with small-sample sequential gating, evidence-only review, and whole-step rollback--returning sealed verdicts and failures solely as read-only context to compound subsequent search. Deployed unchanged across three 8-GPU stacks--verl and Slime for 262k coding-agent RL, and vLLM for multi-GPU serving--StackEvolve blocks timing false positives and benchmark-winning invalid patches before merge. On verl coding-agent RL, the evolved stack achieves 2.32x whole-step speedup (2.18x token-normalized; 2.47x non-environment) in paired runs and 3.81x non-environment (3.09x step) across snapshots--combining kernel/scheduling patches with agent-engineered speculative decoding and selective routed-expert FP8--while preserving coding accuracy and BF16 rollout-to-actor alignment. The same verification core transfers directly to serving and Slime, while reusing evolved verl unchanged accelerates 200-step math RL by 1.65x at matched accuracy, showing that once strict contracts anchor the loop, coding agents uncover transferable systems optimizations beyond known recipes.",
+        "identifiers": [
+          "SemanticScholar:bc1b3a95bcbb6b68e836c2f92e9a26aa8a428f75"
+        ],
+        "semantic_scholar_id": "bc1b3a95bcbb6b68e836c2f92e9a26aa8a428f75",
+        "canonical_id": "arXiv:2612.16914",
+        "arxiv_id": "2612.16914",
+        "authors": [
+          "Hao-Yu Zheng",
+          "Zheng-Yu Chen",
+          "Huai-Sheng Zhu",
+          "Teng Xiao",
+          "Jin-Gang Wang",
+          "Wen-Qiao Zhang"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.16928",
+      "identity_tokens": [
+        "id:SemanticScholar:7d4818bcdba74988be4dc9a7acdd752f01dcb685",
+        "id:arXiv:2612.16928",
+        "title:dualcolumn tensor parallelism for moe inference",
+        "url:https://arxiv.org/abs/2612.16928"
+      ],
+      "record": {
+        "title": "Dual-Column Tensor Parallelism for MoE Inference",
+        "source_url": "https://arxiv.org/abs/2612.16928",
+        "year": 2026,
+        "published": "2026-12-10",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Mixture-of-experts (MoE) layers account for a substantial fraction of large language model (LLM) inference latency and are distributed across multiple GPUs. Existing deployments typically partition MoE weights using either tensor parallelism (TP) for small batches or expert parallelism (EP) for larger batches, each trading off GEMM efficiency, load balance, or communication overlap. We present DualCol TP, a tensor-parallel layout that partitions both the up- and down-projections along their output (column) dimensions. It preserves the full contraction dimension of both projections to sustain high GEMM efficiency, places communication where it can overlap with computation, and is inherently load-balanced. Under the HY4 inference configuration with FP4 weights and activations, DualCol TP performs strongly across batch sizes in decode, running the MoE layer up to 1.4x faster than a reference EP implementation and up to 2.0x faster than classic TP, yielding up to 1.11x higher end-to-end decode throughput than the EP baseline. Together, these results make DualCol TP a strong alternative to both EP and classic TP for MoE inference.",
+        "identifiers": [
+          "SemanticScholar:7d4818bcdba74988be4dc9a7acdd752f01dcb685"
+        ],
+        "semantic_scholar_id": "7d4818bcdba74988be4dc9a7acdd752f01dcb685",
+        "canonical_id": "arXiv:2612.16928",
+        "arxiv_id": "2612.16928",
+        "authors": [
+          "Guan-Cheng Du",
+          "Qi-Ze Yang",
+          "Yuqing Yang",
+          "Fang-Cheng Tang",
+          "Jie Hu"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.17080",
+      "identity_tokens": [
+        "id:SemanticScholar:b8c9dd7f86fbcda8c10637f46ef304a1c0a9b483",
+        "id:arXiv:2612.17080",
+        "title:loopexit prefill early exit with cache sharing for looped transformers",
+        "url:https://arxiv.org/abs/2612.17080"
+      ],
+      "record": {
+        "title": "LoopExit: Prefill Early Exit with Cache Sharing for Looped Transformers",
+        "source_url": "https://arxiv.org/abs/2612.17080",
+        "year": 2026,
+        "published": "2026-12-10",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Looped Transformers deepen computation without adding parameters by iterating a shared block of layers across $R$ rounds, yet running every prompt token through all $R$ rounds inflates time to first token while per-round KV caches limit multi-turn concurrency. Existing remedies either share KV without accelerating prefill or rely on two-stage causal encoder-decoder rewrites rather than the standard Prelude-Core-Coda structure of looped models. We introduce LoopExit, which cuts prefill compute and persistent KV nearly in half without rewriting the three-stage backbone or adding parameters, exiting prefill midway while keeping all $R$ rounds during decoding. During prefill, only the final $w$ prompt tokens enter the remaining Core rounds, attending jointly to each layer's shared midpoint KV and a local window of width $w$, while Coda pairs with Prelude layers in reverse order and processes only the final prompt position without storing a KV cache. Across 144M-770M eight-round dense models, LoopExit lowers decode perplexity by 1.1%-1.4% over standard loops and retrofits pretrained checkpoints within 2%-10% extra tokens. Under matched budgets, it occupies a balanced, lossless operating point relative to same-backbone KV-sharing and heterogeneous looped encoder-decoder baselines. On from-scratch 51B KDA and 69B MLA looped MoEs, LoopExit improves four-benchmark averages by +2.78 and +1.33 points over non-loop baselines while closely matching standard loops. Further analyses confirm that midpoint exit holds across recurrence depths and requires only a fixed-width local window at long contexts, while end-to-end GPU benchmarks deliver 1.92x-1.98x 128K TTFT speedups with near-parity decode and higher fixed-memory throughput.",
+        "identifiers": [
+          "SemanticScholar:b8c9dd7f86fbcda8c10637f46ef304a1c0a9b483"
+        ],
+        "semantic_scholar_id": "b8c9dd7f86fbcda8c10637f46ef304a1c0a9b483",
+        "canonical_id": "arXiv:2612.17080",
+        "arxiv_id": "2612.17080",
+        "authors": [
+          "Jia-Yu Qin",
+          "Shi-Peng Bai",
+          "You Wu",
+          "Hong Liu",
+          "Xi-Li Wang",
+          "Ping-Wei Sun",
+          "Jian-Chao Tan",
+          "Jia-Cheng Li",
+          "He Zhang",
+          "Yi-Fan Lu",
+          "Jia-Qi Zhang",
+          "Ke-Feng Zhang",
+          "Yu-Chen Xie",
+          "Xun-Liang Cai"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.17084",
+      "identity_tokens": [
+        "id:SemanticScholar:6652f9c3dd7ccbacf7ee3dfb3884f33960c74098",
+        "id:arXiv:2612.17084",
+        "title:fixed memory long context semantic gravity fields for unmodified language models",
+        "url:https://arxiv.org/abs/2612.17084"
+      ],
+      "record": {
+        "title": "Fixed Memory, Long Context: Semantic Gravity Fields for Unmodified Language Models",
+        "source_url": "https://arxiv.org/abs/2612.17084",
+        "year": 2026,
+        "published": "2026-12-10",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "A transformer's key-value (KV) cache grows with every token it reads, so long context is usually paid for with memory, with retraining, or with a retrieval pipeline outside the model. We evaluate Semantic Gravity Fields (SGF), a training-free replacement for the KV cache of an unmodified model. SGF keeps a fixed-size field that represents the whole history the model has read, not a window of recent tokens. Beside the field it writes the exact details it may need later to an orbital memory on disk, and brings them back into the model's context when a later turn needs them (orbital recall). On Gemma 4 E2B, a model of about 2B effective parameters trained to 128K tokens, SGF's resident state, what it holds in RAM and GPU memory, is about 19 MB at every length from 4K to 4M tokens. On the 13 RULER tasks SGF matches or beats full KV at five of six lengths up to the trained context, finishing at 87.1 against 72.5 at 128K, and keeps going: 86.3 at 1M, 80.7 at 2M and 82.4 at 4M, where a full-KV cache would need 25.8 GB. The decline from 128K to 4M is not distinguishable from zero. A streaming cache of the same size falls to 10.6 by 128K. At 2M the curve is within a point of the strongest published result, from a 9B model retrained on about 2T tokens. These are the highest scores we found at 1M and 2M for a method that does not train the model. At 4M it is the only full RULER result we found for a method that does not train the model. Two 20,000-turn conversations (8.4M and 9.2M tokens, two model families) run with flat memory, speed and hand-checked failure rate. In a four-year, 2M-token conversation with 424 questions about facts mentioned in passing, E2B answers 71% correctly with thinking on. Most of the remaining misses come from how the model uses what orbital recall gives it, so these scores should rise with larger models.",
+        "identifiers": [
+          "SemanticScholar:6652f9c3dd7ccbacf7ee3dfb3884f33960c74098"
+        ],
+        "semantic_scholar_id": "6652f9c3dd7ccbacf7ee3dfb3884f33960c74098",
+        "canonical_id": "arXiv:2612.17084",
+        "arxiv_id": "2612.17084",
+        "authors": [
+          "Curtis Siemens"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.17137",
+      "identity_tokens": [
+        "id:SemanticScholar:c4544163b821122b3fc17c43d00b62b0cd1e97b6",
+        "id:arXiv:2612.17137",
+        "title:latency tolerant integration of highbandwidth flash for capacityintensive llm inference on a single gpu",
+        "url:https://arxiv.org/abs/2612.17137"
+      ],
+      "record": {
+        "title": "Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU",
+        "source_url": "https://arxiv.org/abs/2612.17137",
+        "year": 2026,
+        "published": "2026-12-10",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Large Language Models (LLMs) have outgrown the memory of the GPUs that serve them, with recent Mixture-of-Experts (MoE) models requiring up to 5.8x the memory capacity of state-of-the-art GPUs. While High-Bandwidth Flash (HBF) closes this gap through 16x the density of High-Bandwidth Memory (HBM), it does so at 100-1000x higher read latency and lower bandwidth. Prior work hides this latency through prefetching, but the GPU's cores remain exposed to HBF and thus are bound by its reduced bandwidth. To this end, we propose HBFetch, a heterogeneous memory architecture that stores the experts of an MoE model in HBF, keeps write-heavy data (e.g., the key-value cache) in HBM and migrates the experts selected by each layer to HBM shortly before their use. As a result, the GPU's cores read exclusively from HBM, providing the capacity of HBF at the bandwidth and latency of HBM. HBFetch relies on the insight that MoE decoder layers leave sufficient HBM bandwidth idle to migrate the experts of the next layer while the current layer executes. To leverage this idle bandwidth, HBFetch introduces two key mechanisms: copy lists, which allow data-dependent migrations to be triggered by the GPU (i.e., without involving the host) while sustaining the full bandwidth of HBF, and interference-aware memory scheduling, which minimizes the interference of migration writes with the memory requests of the GPU's cores. HBFetch therefore enables a single GPU to serve up to 5.8x larger models at 15 to 52 tokens per second, improving decode throughput by a geometric mean of 1.21x over back-end prefetching, 1.17x over a naive copy engine and 7.96x over expert offloading over PCIe.",
+        "identifiers": [
+          "SemanticScholar:c4544163b821122b3fc17c43d00b62b0cd1e97b6"
+        ],
+        "semantic_scholar_id": "c4544163b821122b3fc17c43d00b62b0cd1e97b6",
+        "canonical_id": "arXiv:2612.17137",
+        "arxiv_id": "2612.17137",
+        "authors": [
+          "Hakam Atassi",
+          "Noa Zilberman",
+          "Amro Awad"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:77d64cfbfcf1d99b4ea0d36747956f7771ba06f9b410f549aa0ef2d2e5a4efba",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
