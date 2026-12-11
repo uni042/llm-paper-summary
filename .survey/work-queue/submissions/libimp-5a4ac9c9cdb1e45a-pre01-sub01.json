@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "ScaleFormer: Span Representation Cumulation for Long-Context Transformer",
+      "source_url": "https://arxiv.org/abs/2511.10029",
+      "year": 2025,
+      "published": "2025-11-13",
+      "venue": "SIGIR-AP",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The quadratic complexity of standard self-attention severely limits the application of Transformer-based models to long-context tasks. While efficient Transformer variants exist, they often require architectural changes and costly pre-training from scratch. To circumvent this, we propose ScaleFormer (Span Representation Cumulation for Long-Context Transformer)—a simple and effective plug-and-play framework that adapts off-the-shelf pre-trained encoder-decoder models to process long sequences without requiring architectural modifications. Our approach segments long inputs into overlapping chunks and generates a compressed, context-aware representation for the decoder. The core of our method is a novel, parameter-free fusion mechanism that endows each chunk's representation with structural awareness of its position within the document. It achieves this by enriching each chunk's boundary representations with cumulative context vectors from all preceding and succeeding chunks. This strategy provides the model with a strong signal of the document's narrative flow, achieves linear complexity, and enables pre-trained models to reason effectively over long-form text. Experiments on long-document summarization show that our method is highly competitive with and often outperforms state-of-the-art approaches without requiring architectural modifications or external retrieval mechanisms.",
+      "identifiers": [
+        "SemanticScholar:0e09b61d7241e0a5a2e903c8040a818956ec141e"
+      ],
+      "semantic_scholar_id": "0e09b61d7241e0a5a2e903c8040a818956ec141e",
+      "canonical_id": "arXiv:2511.10029",
+      "arxiv_id": "2511.10029",
+      "doi": "10.1145/3767695.3769513",
+      "authors": [
+        "Jiang-Shu Du",
+        "Wenpeng Yin",
+        "Philip S. Yu"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 393,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨は、事前学習済みencoder-decoderを改変なしに長文脈へ適応させるScaleFormerであり、重なりチャンクの境界表現へ累積文脈ベクトルを融合するパラメータフリー機構で二次計算量の注意を線形に抑える具体策を示しており、長文脈推論の効率化への直接貢献が確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-5a4ac9c9cdb1",
+    "round": "libimp-5a4ac9c9cdb1e45a-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-5a4ac9c9cdb1e45a-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-5a4ac9c9cdb1e45a-pre01.json",
+    "receipt": "sha256:3be8b6d707a9938d817d33df303a8104e5796542bf9adf74e5721df1c6585f96"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-5a4ac9c9cdb1",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

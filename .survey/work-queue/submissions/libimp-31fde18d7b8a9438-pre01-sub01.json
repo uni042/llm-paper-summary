@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Low‐Latency English Writing Assistance via End‐Edge‐Cloud Collaborative Inference",
+      "source_url": "https://doi.org/10.1002/itl2.70254",
+      "year": 2026,
+      "published": "2026-03-01",
+      "venue": "Internet Technology Letters",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The deployment of Large Language Models (LLMs) in real‐time English Writing Assistance (EWA) is often hindered by the conflicting requirements of high linguistic precision and low interaction latency. Traditional cloud‐centric or end‐side deployment paradigms suffer from either significant network delays or degraded generation quality due to hardware constraints. In this paper, we propose a low‐latency collaborative inference framework that integrates end, edge, and cloud resources. We introduce a semantic‐complexity aware gating mechanism that dynamically routes queries based on linguistic difficulty, alongside an asynchronous speculative parallelism architecture to mask transmission overhead. Experimental results on WikiText‐103, CNN/DailyMail, SQuAD 2.0, and the CoNLL‐2014 Grammatical Error Correction benchmarks demonstrate that our framework reduces end‐to‐end latency by up to 75% and energy consumption by 39% compared to cloud‐only baselines, while maintaining over 98% of the original model's accuracy. By effectively balancing computational loads and network jitter, the proposed system provides a scalable solution for responsive and high‐quality LLM‐driven intelligent writing services.",
+      "identifiers": [
+        "SemanticScholar:2c5d53d239d63789e994d37ac065f9524b850d9e"
+      ],
+      "semantic_scholar_id": "2c5d53d239d63789e994d37ac065f9524b850d9e",
+      "doi": "10.1002/itl2.70254",
+      "canonical_id": "DOI:10.1002/itl2.70254",
+      "authors": [
+        "Wanyi Chen"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 285,
+        "matched_prestigious_venue": null
+      },
+      "reason": "『Low‐Latency English Writing Assistance via End‐Edge‐Cloud Collaborative Inference』は端末・エッジ・クラウドにLLM推論を分散させる協調推論フレームワークを提案し、低遅延なLLM配信の配置・実行方式そのものを扱うため、LLM推論システムへの直接の技術的貢献が要旨で確認できるためacceptとした。要旨冒頭: The deployment of Large Language Models (LLMs) in real‐time English Writing Assistance (EWA) is often hindered by the conflicting requirements of high linguistic precision and low ",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "TokenSense: Budget-Aware Context Pruning and Tier Routing for Cost-Optimized Retrieval-Augmented Generation",
+      "source_url": "https://doi.org/10.1109/ICCSCE69880.2026.11750871",
+      "year": 2026,
+      "published": "2026-06-01",
+      "venue": "IEEE International Conference on Control System, Computing and Engineering",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "RAG pipelines in the cloud are charged by the token; the retriever gets sections of text, the LLM looks through them and produces a reply, and you're billed for every token used on either side. Nearly all setups handle every request in the same way: complete context, the finest model, and without any limits. A straightforward, factual request receives the same costly handling as a complex, step-by-step legal assessment. Costs build up rapidly, but much of what you pay for gets you nothing. Pieces of text the answer doesn't use still use input tokens, and a top-end model runs even when a less powerful one would be just as good. We've built TokenSense, a four-part addition to RAG systems which operates during inference. First, a budget-predictor works out how many output tokens a request is likely to require, using only details from the request itself: the length of the query, the size of the context, and how much information is in it. Second, a context-trimmer works out the usefulness of each section of text by the token, and removes the ones which cost more than they add. Third, a tier-selector reads a difficulty score that has been learned, and chooses the least expensive LLM that can deal with the query. Finally, a cost-controller checks the expected cost against a dollar limit, and if the limit would be exceeded, lowers the tier, but doesn't reject the query. We tried TokenSense out on RAGBench, a test-set of 100,000 items covering five business areas. It lowered the average cost per request by 57.5% when compared to a standard RAG system, and still got 0.867 Adherence and 0.831 Completeness on TRACe tests. Both of these results were better than all the baseline tests we did, including Self-RAG, Adaptive-RAG, SmartRAG and Sparse RAG. The legal area showed the biggest reduction, at 59.9%, where the text-trimmer removed parts of contracts that the answers didn't reference.",
+      "identifiers": [
+        "SemanticScholar:34358d93643517c1a98f9f03ca52308a5d5b5d81"
+      ],
+      "semantic_scholar_id": "34358d93643517c1a98f9f03ca52308a5d5b5d81",
+      "doi": "10.1109/ICCSCE69880.2026.11750871",
+      "canonical_id": "DOI:10.1109/ICCSCE69880.2026.11750871",
+      "authors": [
+        "Sai Venkata Ganesh Penumarthi"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 193,
+        "matched_prestigious_venue": null
+      },
+      "reason": "『TokenSense: Budget-Aware Context Pruning and Tier Routing for Cost-Optimized Retrieval-Augmented Generation』はTokenSenseはRAGにおいて予算に応じて取得文脈をプルーニングし、要求をモデル階層へルーティングすることでLLM推論コストを削減する仕組みであり、推論時のトークン消費とモデル選択というサービング機構への直接の貢献が要旨で確認できるためacceptとした。要旨冒頭: RAG pipelines in the cloud are charged by the token; the retriever gets sections of text, the LLM looks through them and produces a reply, and you're billed for every token used on",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-31fde18d7b8a",
+    "round": "libimp-31fde18d7b8a9438-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 2,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-31fde18d7b8a9438-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-31fde18d7b8a9438-pre01.json",
+    "receipt": "sha256:81d706834f8b559637173662fbdc68f0f97a68d10c19e568e6b1db38d8391bbe"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-31fde18d7b8a",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

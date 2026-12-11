@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Centering before Pruning: Lightweight Geometry Correction for Diversity-Based Visual Token Pruning in LVLMs",
+      "source_url": "https://arxiv.org/abs/2608.30263",
+      "year": 2026,
+      "published": "2026-08-31",
+      "venue": "arXiv.org",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large vision-language models (LVLMs) incur substantial inference costs due to their long and highly redundant visual-token sequences. Diversity-based pruning mitigates this cost by selecting token subsets based on pairwise cosine similarity. We find, however, that similarities between raw visual tokens are strongly concentrated in the positive range, limiting their ability to distinguish non-redundant tokens. A natural way to improve this resolution is to center token features before computing cosine similarity. Centering indeed reveals a substantially richer pairwise structure, yet unexpectedly degrades pruning performance when used alone. We show that this apparent contradiction arises because the raw geometry does more than represent pairwise diversity: it also implicitly favors globally distinctive tokens, which tend to contain semantically informative content. Centering better resolves subset diversity but loses this useful token-wise preference, revealing that diversity and distinctiveness are entangled in the raw geometry. Based on this analysis, we propose the \\textbf{Cen}tered Geometry \\textbf{Prune}r (Cen-Prune), which measures subset diversity using centered cosine similarity while retaining raw-space distinctiveness as a complementary token-wise preference. This lightweight, plug-and-play correction leaves the underlying selection mechanism unchanged and incurs negligible computational overhead. Extensive experiments across multiple image- and video-understanding benchmarks and LVLM architectures demonstrate that Cen-Prune provides robust improvements in overall performance across existing diversity-based pruners.",
+      "identifiers": [
+        "SemanticScholar:3529e1ac0c4c8b94eb4a9afb21cdf1412c0c0f29"
+      ],
+      "semantic_scholar_id": "3529e1ac0c4c8b94eb4a9afb21cdf1412c0c0f29",
+      "canonical_id": "arXiv:2608.30263",
+      "arxiv_id": "2608.30263",
+      "doi": "10.48550/arXiv.2608.30263",
+      "authors": [
+        "Shun-Jie Wen",
+        "Jaeyeon Lee",
+        "Dong-Wan Choi"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 102,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Cen-PruneはLVLMの視覚トークン剪定において中心化した余弦類似度で多様性を測りつつ原空間の識別性を保持する軽量・プラグアンドプレイな幾何補正であり、長い視覚トークン列による推論コストを下げる直接の効率化貢献が確認できるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "Hessian-Aware Pruning and Optimal Neural Implant",
+      "source_url": "https://arxiv.org/abs/2101.08940",
+      "year": 2021,
+      "published": "2021-01-22",
+      "venue": "IEEE Workshop/Winter Conference on Applications of Computer Vision",
+      "citation_count": 89,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Pruning is an effective method to reduce the memory footprint and FLOPs associated with neural network models. However, existing structured-pruning methods often result in significant accuracy degradation for moderate pruning levels. To address this problem, we introduce a new Hessian Aware Pruning (HAP) method coupled with a Neural Implant approach that uses second-order sensitivity as a metric for structured pruning. The basic idea is to prune insensitive components and to use a Neural Implant for moderately sensitive components, instead of completely pruning them. For the latter approach, the moderately sensitive components are replaced with a low rank implant that is smaller and less computationally expensive than the original component. We use the relative Hessian trace to measure sensitivity, as opposed to the magnitude based sensitivity metric commonly used in the literature. We test HAP for both computer vision tasks and natural language tasks, and we achieve new state-of-the-art results. Specifically, HAP achieves less than 0.1%/0.5% degradation on PreResNet29/ResNet50 (CIFAR-10/ImageNet) with more than 70%/50% of parameters pruned. Meanwhile, HAP also achieves significantly better performance (up to 0.8% with 60% of parameters pruned) as compared to gradient based method for head pruning on transformer-based models. The framework has been open sourced and available online: https://github.com/yaozhewei/HAP.",
+      "identifiers": [
+        "SemanticScholar:f8b9b887fc607e5b0479fb17765448050a546ce0"
+      ],
+      "semantic_scholar_id": "f8b9b887fc607e5b0479fb17765448050a546ce0",
+      "canonical_id": "arXiv:2101.08940",
+      "arxiv_id": "2101.08940",
+      "doi": "10.48550/arXiv.2101.08940",
+      "authors": [
+        "Shi-Xing Yu",
+        "Zhe-Wei Yao",
+        "Amir Gholami",
+        "Zhen Dong",
+        "Sehoon Kim",
+        "Michael W. Mahoney",
+        "K. Keutzer"
+      ],
+      "priority": 89,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 89,
+        "citation_count": 89,
+        "total": 89,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 2149,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Hessian-Aware Pruningは二次感度に基づく構造化剪定と低ランクNeural ImplantでメモリフットプリントとFLOPsを削減し、Transformerのヘッド剪定でも60%剪定時に性能を改善するなど、モデル圧縮による推論効率化への直接貢献が確認できるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-7283effeb09d",
+    "round": "libimp-7283effeb09d32d3-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 2,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-7283effeb09d32d3-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-7283effeb09d32d3-pre01.json",
+    "receipt": "sha256:7a9c83e2fcdf19a18e9b2fc6f3656faabd54689537a0d5b511eb5f8677a80997"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-7283effeb09d",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261211-2100-c3A-r01::provider-gap",
+  "reference_main_sha": "f61063135cddcc8cefe23370a1ba52a958097409",
+  "record_count": 2,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2008.03997",
+      "identity_tokens": [
+        "arXiv:2008.03997"
+      ],
+      "title": "HAPI: Hardware-Aware Progressive Inference",
+      "reason": "HAPIは早期終了ネットワークの出口配置と推論時終了戦略を対象ハードウェアと遅延SLAに合わせて共同最適化し、組み込みデバイスで最大5.11倍の高速化を達成するハードウェア認識型プログレッシブ推論であり、条件付き計算による推論効率化への直接貢献が確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2008.03997",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2004.12993-deebert-dynamic-early-exiting-for-accelerating-bert-inference.md"
+      ],
+      "worklist_rank": 336
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2310.16898",
+      "identity_tokens": [
+        "arXiv:2310.16898"
+      ],
+      "title": "MCUFormer: Deploying Vision Tranformers on Microcontrollers with Limited Memory",
+      "reason": "MCUFormerはマイクロコントローラの極小メモリに収めるためTransformerアーキテクチャ探索と推論演算子ライブラリを共同設計し、推論中のメモリバッファスケジューリングやトークン上書きで320KB動作を実現しており、オンデバイス推論システムへの直接貢献が確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2310.16898",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-11T21:00:00+09:00",
+      "last_checked_at": "2026-12-11T21:00:00+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2101.01321-i-bert-integer-only-bert-quantization.md"
+      ],
+      "worklist_rank": 355
+    }
+  ],
+  "parent_run_key": "muse-20261211-2100-c3A-r01",
+  "chunk_index": 4,
+  "chunk_count": 4,
+  "source_record_count": 80,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261211-2100-muse-c3A-r01--chunk-0004-of-0004.json",
+  "provider_gap_ids": [
+    "arXiv:2008.03997",
+    "arXiv:2310.16898"
+  ]
+}

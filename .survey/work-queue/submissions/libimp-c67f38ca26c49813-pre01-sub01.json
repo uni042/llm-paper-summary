@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "LoRA on a Budget: Function-Aware Post-Hoc Compression for Adapter Fleets",
+      "source_url": "https://arxiv.org/abs/2610.36386",
+      "year": 2026,
+      "published": "2026-10-26",
+      "venue": "arXiv.org",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Low-Rank Adaptation (LoRA) has become a key mechanism for efficiently specializing foundation models into many task- and user-specific variants. Serving many LoRA adapters under a shared resource budget turns post-hoc compression into a two-level allocation problem: rank must be distributed across layers within each adapter and across adapters within the fleet. Although trained LoRAs contain substantial spectral redundancy, spectral reconstruction alone does not determine how much compression an adapter can functionally tolerate. We formulate fleet compression through a functional rank-distortion frontier for each adapter, followed by fleet-level minimax allocation under a shared rank budget. Given exact frontiers, this decomposition is equivalent to joint optimization over all layer ranks. We introduce Functional Rank Allocation (FRA), an unlabeled method for constructing practical frontiers. FRA measures isolated module truncations end to end, uses these measurements as an additive search surrogate solved by dynamic programming, remeasures every complete candidate, and takes the lower-risk envelope with a complementary spectral proposal before exact minimax allocation over the constructed frontiers. Across 78 adapters from three public fleets, FRA improves worst-case and tail utility over uniform spectral compression in constrained-budget regimes. Fixed-budget probes show that isolated costs rank candidates well, but their calibration shifts across proposal shapes; end-to-end verification and the spectral proposal therefore limit functional-search error.",
+      "identifiers": [
+        "SemanticScholar:4857a50669c64ee40b4f46bf3462f2c2872ae656"
+      ],
+      "semantic_scholar_id": "4857a50669c64ee40b4f46bf3462f2c2872ae656",
+      "canonical_id": "arXiv:2610.36386",
+      "arxiv_id": "2610.36386",
+      "doi": "10.48550/arXiv.2610.36386",
+      "authors": [
+        "Sheng-Hui Li",
+        "T. Voigt"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 46,
+        "matched_prestigious_venue": null
+      },
+      "reason": "LoRA on a Budgetは多数のLoRAアダプタを共有資源予算の下でサービングする前提で、層内とフリート全体の二水準でランク配分を決める事後圧縮を定式化しており、アダプタ配信に直結する圧縮機構が要旨で具体的に確認できるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-c67f38ca26c4",
+    "round": "libimp-c67f38ca26c49813-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-c67f38ca26c49813-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-c67f38ca26c49813-pre01.json",
+    "receipt": "sha256:94dec81bffb62cdd3c3ba8d7f6bdb4a7110759557758dfb73ce29045566c03f9"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-c67f38ca26c4",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
