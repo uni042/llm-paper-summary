@@ -1,0 +1,140 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-68adabe525073746-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-68adabe52507",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2506.18831"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 1,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "724eb4bbef242f90701a17db7323476e3cbeb03d",
+  "raw_search_result_count": 1,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 1,
+  "provider_progress": {
+    "requested_count": 1,
+    "status_counts": {
+      "allowed": 1,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-11T04:21:50.340207+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2506.18831",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Adaptive Activation Steering for Efficient LLM Reasoning via Closed-Loop PID Control",
+      "source_url": "https://arxiv.org/abs/2506.18831",
+      "year": 2025,
+      "published": "2025-06-23",
+      "venue": null,
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Reasoning LLMs trained with long chain-of-thought often overthink: they spend tokens on redundant reflection and transitions that inflate cost without improving accuracy. Static activation steering (e.g.\\ SEAL) suppresses such content with a fixed vector, but applies the same strength regardless of how redundant the current chunk actually is. We describe PID-steering, a training-free, decoding-time method that modulates the steering strength with a PID controller driven by a lightweight chunk-level redundancy classifier. On a subset of GSM8K with DeepSeek-R1-Distill-Qwen-1.5B, the method improves accuracy from 85.7\\% to 89.6\\% (+3.9 pp) while cutting average output length from 1026 to 790 tokens ($-$23\\%). We report it as a small-scale proof of concept rather than a benchmark result.",
+      "identifiers": [
+        "SemanticScholar:e0660ea409e4e8a19645f83b2d6e8d56054c00e2"
+      ],
+      "semantic_scholar_id": "e0660ea409e4e8a19645f83b2d6e8d56054c00e2",
+      "canonical_id": "arXiv:2506.18831",
+      "arxiv_id": "2506.18831",
+      "authors": [
+        "Aryasomayajula Ram Bharadwaj"
+      ],
+      "priority": 1,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 1,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 536,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2506.18831",
+      "identity_tokens": [
+        "id:SemanticScholar:e0660ea409e4e8a19645f83b2d6e8d56054c00e2",
+        "id:arXiv:2506.18831",
+        "title:adaptive activation steering for efficient llm reasoning via closedloop pid control",
+        "url:https://arxiv.org/abs/2506.18831"
+      ],
+      "record": {
+        "title": "Adaptive Activation Steering for Efficient LLM Reasoning via Closed-Loop PID Control",
+        "source_url": "https://arxiv.org/abs/2506.18831",
+        "year": 2025,
+        "published": "2025-06-23",
+        "venue": null,
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Reasoning LLMs trained with long chain-of-thought often overthink: they spend tokens on redundant reflection and transitions that inflate cost without improving accuracy. Static activation steering (e.g.\\ SEAL) suppresses such content with a fixed vector, but applies the same strength regardless of how redundant the current chunk actually is. We describe PID-steering, a training-free, decoding-time method that modulates the steering strength with a PID controller driven by a lightweight chunk-level redundancy classifier. On a subset of GSM8K with DeepSeek-R1-Distill-Qwen-1.5B, the method improves accuracy from 85.7\\% to 89.6\\% (+3.9 pp) while cutting average output length from 1026 to 790 tokens ($-$23\\%). We report it as a small-scale proof of concept rather than a benchmark result.",
+        "identifiers": [
+          "SemanticScholar:e0660ea409e4e8a19645f83b2d6e8d56054c00e2"
+        ],
+        "semantic_scholar_id": "e0660ea409e4e8a19645f83b2d6e8d56054c00e2",
+        "canonical_id": "arXiv:2506.18831",
+        "arxiv_id": "2506.18831",
+        "authors": [
+          "Aryasomayajula Ram Bharadwaj"
+        ],
+        "priority": 1,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 1,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 536,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:db4bb160b5524c3abed63e0912be0ccedde4630d2b51a5f432e6c9a1c498210f",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
