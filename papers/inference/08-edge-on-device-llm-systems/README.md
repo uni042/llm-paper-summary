@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（194本）
+## 自動生成の論文一覧（195本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -801,4 +801,10 @@
 - **2020-07 · [HAT: Hardware-Aware Transformers for Efficient Natural Language Processing](2020-2005.14187-hat-hardware-aware-transformers-for-efficient-natural-language-processin.md)**  
   実装：[✓](https://github.com/mit-han-lab/hardware-aware-transformers) ・ リポジトリ内被引用：19  
   Transformerの推論速度を改善するため、パラメータ数や浮動小数点演算回数（FLOPs）を減らすことは一般的だが、演算量が同じモデルでも機器によって実測遅延は大きく異なる。HAT（Hardware-Aware Transformers）はこの差を設計時に扱う。
+
+### 9年前（2018-01〜2018-12）
+
+- **2018-09 · [Intelligence Beyond the Edge: Inference on Intermittent Embedded Systems](2018-1810.07751-intelligence-beyond-the-edge-inference-on-intermittent-embedded-systems.md)**  
+  実装：[✓](https://github.com/CMUAbstract/SONIC) ・ リポジトリ内被引用：0  
+  環境発電マイコンの間欠電源下でのDNN推論に対し、ループ順序付き二重バッファと疎なアンドゥログでループ単位の冪等性を保証するSONIC、ベクタ加速器の自己較正を行うTAILS、および通信対推論エネルギー比から圧縮構成を選ぶGENESISを実装し、実機TI MSP430で従来間欠実行系比最大12.2倍の効率化を示した。
 <!-- survey:auto:end -->

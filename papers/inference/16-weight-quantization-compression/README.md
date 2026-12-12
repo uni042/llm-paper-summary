@@ -25,7 +25,7 @@
 - [08-edge-on-device-llm-systems](../08-edge-on-device-llm-systems/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（429本）
+## 自動生成の論文一覧（430本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/16-weight-quantization-compression/)
 
@@ -335,6 +335,10 @@
 - **2026-11 · [SHq: Learnable Grids for LLM Weight Quantization](2026-2611.02966-shq-learnable-grids-for-llm-weight-quantization.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   量子化グリッドを圧縮強さとオフセットの2パラメータで表し、モデルの出力KLで選ぶSHqを提案し、5モデル・2〜6ビットの45/50設定で保持KL最良、3〜4ビットでは固定グリッド最良より4.0〜34.4%低いことを示した、ルックアップテーブルの中身だけを変える重み量子化の研究。
+
+- **2026-11 · [PENSA: A Spatial Accelerator for BitNet b1.58 Inference on an HBM-equipped AMD Alveo FPGA](2026-2611.10648-pensa-a-spatial-accelerator-for-bitnet-b1-58-inference-on-an-hbm-equippe.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  BitNet b1.58 2B4Tを無改変でHBM搭載FPGA（Alveo U50）上で常駐実行するPENSAを構築し、TQ10圧縮重みの符号選択・リダクション木と2ストリーム交互実行により、文脈長128で58.09 tok/s・2048で24.60 tok/s（Xeon CPU比2.14〜3.14倍）を達成しつつ…
 
 - **2026-11 · [Orthogonally Mixed Sign Coding with Progressive Residual Refinement for Transformer Weight Compression](2026-2611.31089-orthogonally-mixed-sign-coding-with-progressive-residual-refinement-for-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1329,7 +1333,7 @@
   加算量子化による言語モデル圧縮（AQLM）は、重みの極低ビット量子化における「小さいモデルを高精度で保持した方が、巨大モデルを2ビットにするより良い」という従来の精度対容量の関係を改善する研究である。Llama 2 7B・13B・70B、Mixtral 8×7B、Mistral 7Bを評価する。
 
 - **2024-02 · [The Era of 1-bit LLMs: All Large Language Models are in 1.58 Bits](2024-2402.17764-the-era-of-1-bit-llms-all-large-language-models-are-in-1-58-bits.md)**  
-  実装：✓ ・ リポジトリ内被引用：105  
+  実装：✓ ・ リポジトリ内被引用：106  
   狙いは、学習済みFP16/BF16モデルを後から近似する事後学習量子化ではなく、モデル自体を極低bit表現へ適応させ、品質を維持したまま重み転送・行列積・メモリ容量の支配項を小さくすることにある。
 
 - **2024-06 · [DuQuant: Distributing Outliers via Dual Transformation Makes Stronger Quantized LLMs](2024-2406.01721-duquant-distributing-outliers-via-dual-transformation-makes-stronger-quantized-llms.md)**  

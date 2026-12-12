@@ -5,7 +5,7 @@
 MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり、この系統では主にTransformer本体の実行深度や処理対象tokenを動的に変える。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（280本）
+## 自動生成の論文一覧（282本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/04-conditional-computation/)
 
@@ -396,6 +396,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
   実装：[✓](https://github.com/AK-DREAM/EcoFrame) ・ リポジトリ内被引用：0  
   VLM自身の出力エントロピーでフレーム予算の早期終了・拡大を判定し、RoPE前深層アテンションの時間セル伝播で追加候補探索先を誘導することで、エージェント反復なしに長尺動画推論を適応化する学習不要スケジューラ。
 
+- **2026-08 · [Not All Visual Tokens Are Equally Safe to Remove: Consequence-Sensitive Visual Token Compression](2026-2608.09176-not-all-visual-tokens-are-equally-safe-to-remove-consequence-sensitive-v.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  VLM推論で誤答コストが非対称である点に着目し、オフラインで誤差-予算曲線を較正してオンラインで質問やタスク種別からトークン予算を割り当てる重大度感応型圧縮を提案し、A100上のQwen2.5-VL-7B等で同一トークン総予算のまま高重大度誤答を2.25倍削減、混合負荷でコスト重み付き誤差38%減・遅延21%減を達成した。
+
 - **2026-08 · [HAP: Head-Adaptive Visual Token Pruning via Cross-Modal Alignment](2026-2608.23921-hap-head-adaptive-visual-token-pruning-via-cross-modal-alignment.md)**  
   実装：[✓](https://github.com/baokou-fw2/HAP) ・ リポジトリ内被引用：0  
   視覚トークン枝刈りで全ヘッド一様平均が抱える雑音混入を、ヘッドごとのプロンプト整合度PAQで重み付けする二段集約へ置き換え、LLaVA-1.5-7Bでトークン5.6パーセント保持でも相対性能99.1パーセントと2.82倍の高速化を両立させる学習不要の枝刈り。
@@ -443,6 +447,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
 - **2026-07 · [SelectInfer: Selective Neuron Loading and Computation for On-Device LLMs](2026-2607.18081-selectinfer-selective-neuron-loading-and-computation-for-on-device-llms.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   オフラインで重要FFNニューロンを選別して必要分だけロードし、入力ごとの活性で計算対象も絞ることで、端末LLMのメモリ量と計算量を独立に調整する方式。
+
+- **2026-07 · [Seeing Once is Enough? Online Geometry-Aware Token Pruning for 3D Question Answering](2026-2607.04079-seeing-once-is-enough-online-geometry-aware-token-pruning-for-3d-questio.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  3D質問応答の逐次フレーム入力に対し、深度とカメラ姿勢で各フレームを共有3Dボクセル集合へ投影し、既訪問ボクセルとの重複率からパッチ単位の冗長トークンをVLMのLLM入力前でオンライン枝刈りする無学習手法を提案し、Qwen2.5-VL-7B/Qwen3-VL-8Bでトークン数を最大53%削減しつつ精度向上を実証した。
 
 - **2026-07 · [Reduce Tokens, Refine Semantics: Training-Free Acceleration of Vision-Language Models](2026-2607.27700-reduce-tokens-refine-semantics-training-free-acceleration-of-vision-lang.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

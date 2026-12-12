@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（1062本）
+## 自動生成の論文一覧（1063本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -351,6 +351,10 @@
 - **2026-07 · [CoMem: Reusing Transformer Depth across Queries with Persistent Intermediate Residuals](2026-2607.28263-comem-reusing-transformer-depth-across-queries-with-persistent-intermedi.md)**  
   実装：[✓](https://github.com/liuhanzuo/Mixture-of-Memory) ・ リポジトリ内被引用：1  
   CoMemはTransformerのどこまでを文書単独で先払い計算するかを新たな制御変数とし、文書の中間残差（residual state）を永続保存して、問い合わせ時は上位層のみ再実行する方式である。
+
+- **2026-06 · [Not All Errors Are Equal: Consequence-Aware Reasoning Compute Allocation](2026-2606.04402-not-all-errors-are-equal-consequence-aware-reasoning-compute-allocation.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  失敗の損害の大きさを課題文から予測して計算量を配る結果重大さ基準の配分で、難易度基準より費用重み付き損失を最大30.7パーセント減らし、難易度基準が無作為より悪い理由まで示す配分研究。
 
 - **2026-06 · [LoopMoE: Unifying Iterative Computation with Mixture-of-Experts for Language Modeling](2026-2606.04438-loopmoe-unifying-iterative-computation-with-mixture-of-experts-for-langu.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -1318,6 +1322,10 @@
   実装：[✓](https://github.com/PaddlePaddle/PaddleOCR) ・ リポジトリ内被引用：0  
   文書のレイアウト協調とブロック内容の局所性を使い、主分岐が内容分岐を動的に起こして共有プリフィックスKVを再利用する階層並列デコードと分岐内の複数トークン予測で、自己回帰の土台比3.06倍のスループットと統合型最高の解析精度を両立する文書解析モデル。
 
+- **2026-07 · [Hollow-LLM Attack: Computationally Trivial Weights in Zero-Knowledge Verification of LLM Inference](2026-2607.28884-hollow-llm-attack-computationally-trivial-weights-in-zero-knowledge-veri.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  ゼロ知識LLM推論検証が「計算努力量」を拘束しない隙を突き、公開モデル構造・パラメータ数とZK証明を完全に維持したまま内部で小型モデルのみを実行できる2種類の無学習ゴースト重み構成（深さ方向Attack A・幅方向Attack B）を提示し、zkGPT上で推論と証明コストの非対称性を実証した。
+
 - **2026-07 · [GOTS: Greedy Orthogonal Token Selection for High-Resolution Vision-Language Models](2026-2607.23913-gots-greedy-orthogonal-token-selection-for-high-resolution-vision-langua.md)**  
   実装：[✓](https://github.com/newLLing/GOTS) ・ リポジトリ内被引用：0  
   高解像度VLMの数千視覚トークンに対し、既選択集合が張る部分空間への直交残差エネルギー最大のトークンをQRCPで貪欲選抜する訓練不要・クエリ非依存手法GOTSを提案し、5%保持でMMTok比最大+11.7 ppの精度維持とプリフィル6.87倍・TTFT 31.9%短縮を実現した。
@@ -1437,10 +1445,6 @@
 - **2026-06 · [Omni-Flow: A Unified Workflow Orchestration and Distributed KV Cache Sharing Framework for Multimodal Inference](2026-2606.31093-omni-flow-a-unified-workflow-orchestration-and-distributed-kv-cache-sharing-framework-for-multimodal-inference.md)**  
   実装：[✓](https://github.com/meituan-longcat/omni-flow) ・ リポジトリ内被引用：0  
   マルチモーダル推論を制御・データ・計算の3層へ分離し、Python DSL、GPU/CPU/SSD分散KV、SGLang互換実行を統合する。LongCat-NextやHunyuanImage-3を同じ配信抽象へ載せる基盤。
-
-- **2026-06 · [Not All Errors Are Equal: Consequence-Aware Reasoning Compute Allocation](2026-2606.04402-not-all-errors-are-equal-consequence-aware-reasoning-compute-allocation.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  失敗の損害の大きさを課題文から予測して計算量を配る結果重大さ基準の配分で、難易度基準より費用重み付き損失を最大30.7パーセント減らし、難易度基準が無作為より悪い理由まで示す配分研究。
 
 - **2026-06 · [MS-Resampler: Multi-Scope Visual Resampling for Efficient Multimodal LLMs](2026-2606.31383-ms-resampler-multi-scope-visual-resampling-for-efficient-multimodal-llms.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -2636,6 +2640,10 @@
   実装：[✓](https://github.com/ModalityDance/IVT-LR) ・ リポジトリ内被引用：1  
   視覚言語モデル（vision-language モデル; VLM）が図表や画像に基づいて多段階の推論をするとき、従来の思考の連鎖（chain of thought; CoT）方式は中間推論を自然言語トークンとして逐次生成する。
 
+- **2025-10 · [PPE: Positional Preservation Embedding for Token Compression in Multimodal Large Language Models](2025-2510.22936-ppe-positional-preservation-embedding-for-token-compression-in-multimoda.md)**  
+  実装：[✓](https://github.com/MouxiaoHuang/PPE) ・ リポジトリ内被引用：1  
+  回転位置埋め込みの次元を分割して1つの圧縮視覚トークンへ複数の元の位置を持たせるパラメータなしの演算子により、視覚トークンを55%から94%減らしても配置や時間順序を保ち、文字読み取りなどで従来のトークンマージを大きく上回る精度を維持した。
+
 - **2025-10 · [Key and Value Weights Are Probably All You Need: On the Necessity of the Query, Key, Value weight Triplet in Self-Attention Transformers](2025-2510.23912-key-and-value-weights-are-probably-all-you-need-on-the-necessity-of-the-.md)**  
   実装：[✓](https://github.com/MarkoKarbevski/Wqkv_necessity) ・ リポジトリ内被引用：1  
   各射影が表現力に独立して必要なのかは、モデルのパラメータ数・学習時の最適化・推論時のメモリ使用量を考えるうえで重要である。理論の出発点は、注意機構が元の入力Xを直接見るのではなく、XWQ、XWK、XWVという射影後の値に依存する点である。これは非埋込パラメータ約8.3%削減であり、総モデルパラメータが25%減るわけではない。
@@ -2651,6 +2659,10 @@
 - **2025-10 · [Activation Quantization of Vision Encoders Needs Prefixing Registers](2025-2510.04547-activation-quantization-of-vision-encoders-needs-prefixing-registers.md)**  
   実装：[✓](https://github.com/spbob0418/RegCache) ・ リポジトリ内被引用：1  
   しかし、CLIPやSigLIPなどの視覚Transformerでは、一部トークンの活性値が他より極端に大きくなり、活性値の量子化範囲を押し広げて精度を損なう。
+
+- **2025-09 · [VeriLLM: A Lightweight Framework for Publicly Verifiable Decentralized Inference](2025-2509.24257-verillm-a-lightweight-framework-for-publicly-verifiable-decentralized-in.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  分散推論の出力を誰でも検証できるよう、隠れ状態のMerkleコミットとVRFサンプリング再計算を組み合わせ、検証費用を推論の約1パーセントへ抑えつつ、正直な検証がナッシュ均衡になる報酬設計まで与えた検証プロトコル。
 
 - **2025-09 · [Toward Robust and Efficient ML-Based GPU Caching for Modern Inference](2025-2509.20979-toward-robust-and-efficient-ml-based-gpu-caching-for-modern-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -2984,10 +2996,6 @@
   実装：✓ ・ リポジトリ内被引用：0  
   単一ブロックの再帰＋階層メモリ、スパース注意と専門家ルーティング、位置符号化なしの構造誘導を組み合わせたトランスフォーマーで、同等計算量のまま長文脈精度と構造汎化を上げるアーキテクチャ提案。
 
-- **2025-10 · [PPE: Positional Preservation Embedding for Token Compression in Multimodal Large Language Models](2025-2510.22936-ppe-positional-preservation-embedding-for-token-compression-in-multimoda.md)**  
-  実装：[✓](https://github.com/MouxiaoHuang/PPE) ・ リポジトリ内被引用：0  
-  回転位置埋め込みの次元を分割して1つの圧縮視覚トークンへ複数の元の位置を持たせるパラメータなしの演算子により、視覚トークンを55%から94%減らしても配置や時間順序を保ち、文字読み取りなどで従来のトークンマージを大きく上回る精度を維持した。
-
 - **2025-10 · [MossNet: Mixture of State-Space Experts is a Multi-Head Attention](2025-2510.26182-mossnet-mixture-of-state-space-experts-is-a-multi-head-attention.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   複数の状態空間専門家の混合が線形化したmulti-head 注意機構の形に展開できることを示し、従来の単一状態のSSMより表現力を高める。8x200M+モデルは2.8兆トークン学習後、top-2（活性477M）で7課題平均53.5%、Qwen2.5-0.5Bの47.7%を上回るが、学習トークン数・モデル構造が異なる。
@@ -3051,10 +3059,6 @@
 - **2025-09 · [Vocabulary Customization for Efficient Domain-Specific LLM Deployment](2025-2509.26124-vocabulary-customization-for-efficient-domain-specific-llm-deployment.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   ドメイン固有トークンを語彙へ追加し、マージ操作の末尾追加によりトークン数が決して増えないことを保証しながら、入力系列を最大20パーセント短縮しスループットを20〜30パーセント高める語彙カスタマイズを、電子商取引の実務タスクで検証した研究。
-
-- **2025-09 · [VeriLLM: A Lightweight Framework for Publicly Verifiable Decentralized Inference](2025-2509.24257-verillm-a-lightweight-framework-for-publicly-verifiable-decentralized-in.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  分散推論の出力を誰でも検証できるよう、隠れ状態のMerkleコミットとVRFサンプリング再計算を組み合わせ、検証費用を推論の約1パーセントへ抑えつつ、正直な検証がナッシュ均衡になる報酬設計まで与えた検証プロトコル。
 
 - **2025-09 · [UniPruning: Unifying Local Metric and Global Feedback for Scalable Sparse LLM Inference](2025-2510.03291-unipruning-unifying-local-metric-and-global-feedback-for-scalable-sparse.md)**  
   実装：[✓](https://github.com/RainbowQTT/UniPruning) ・ リポジトリ内被引用：0  

@@ -35,10 +35,15 @@
   "selection_reason": "PENSAはBitNet b1.58 2B4Tの三値LLM推論をAMD Alveo U50 FPGA上で完結させる空間アクセラレータで、パック済みTQ1_0重みを8つのHBM擬似チャネルから供給し符号選択と整数リダクションで線形層を実行し、注意と語彙射影もオンチップに常駐させる。58.09 tok/s等の実測スループットを示す推論ハードウェアそのものの貢献であり、LLM推論システムに直接該当する。",
   "semantic_scholar_id": "d23f210ad3b367a5ddae81a152e13bf190ef30a0",
   "source_url": "https://arxiv.org/abs/2611.10648",
-  "status": "ready",
+  "status": "superseded",
   "title": "PENSA: A Spatial Accelerator for BitNet b1.58 Inference on an HBM-equipped AMD Alveo FPGA",
   "type": "research",
   "venue": null,
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-12T17:41:02+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/16-weight-quantization-compression/2026-2611.10648-pensa-a-spatial-accelerator-for-bitnet-b1-58-inference-on-an-hbm-equippe.md",
+  "represented_canonical_id": "arXiv:2611.10648",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }
