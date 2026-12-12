@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d682e79eb0526cfe-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1016/j.egyr.2024.11.057",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1016/j.egyr.2024.11.057",
+    "identity_tokens": [
+      "DOI:10.1016/j.egyr.2024.11.057"
+    ],
+    "reason": "タイトルが統合エネルギーシステムの確率的負荷予測に分位回帰パッチ時系列Transformerを用いるエネルギー予測応用を明示しており、LLM推論システムの対象範囲外であるため。",
+    "first_checked_at": "2026-12-12T12:10:11+00:00",
+    "last_checked_at": "2026-12-12T12:10:11+00:00",
+    "linked_from": [],
+    "title": "Probabilistic load forecasting for integrated energy systems based on quantile regression patch time series Transformer"
+  },
+  "processed_at": "2026-12-12T12:10:11+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d682e79eb052",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

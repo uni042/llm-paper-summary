@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a75208d91375d85f-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.02880",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.02880",
+    "identity_tokens": [
+      "arXiv:2510.02880"
+    ],
+    "reason": "要旨は離散拡散モデルの報酬最適化に重要度サンプリングを可能にするMaskGRPOを提案し数学・コード・視覚生成で安定した更新を示すが、扱うのは拡散モデルの強化学習による学習手法でありLLM推論システムの実行機構ではないため。",
+    "first_checked_at": "2026-12-12T12:10:09+00:00",
+    "last_checked_at": "2026-12-12T12:10:09+00:00",
+    "linked_from": [],
+    "title": "Consolidating Reinforcement Learning for Multimodal Discrete Diffusion Models"
+  },
+  "processed_at": "2026-12-12T12:10:09+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a75208d91375",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

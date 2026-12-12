@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-dffd3fb226a5c43a-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2410.17194",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2410.17194",
+    "identity_tokens": [
+      "arXiv:2410.17194"
+    ],
+    "reason": "要旨は構造化知識グラフを内在化したTransformerを一から学習する合成タスクで知識編集の表現粉砕（representation shattering）を調べる研究であり、対象は編集アルゴリズムの副作用分析であって推論システムではないため。",
+    "first_checked_at": "2026-12-12T12:10:12+00:00",
+    "last_checked_at": "2026-12-12T12:10:12+00:00",
+    "linked_from": [],
+    "title": "Representation Shattering in Transformers: A Synthetic Study with Knowledge Editing"
+  },
+  "processed_at": "2026-12-12T12:10:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-dffd3fb226a5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

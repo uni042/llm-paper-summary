@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a75208d91375d85f-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2410.00982",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2410.00982",
+    "identity_tokens": [
+      "arXiv:2410.00982"
+    ],
+    "reason": "要旨は交通安全重要イベント（衝突・ニアミス等）の重大度分類と物語生成を行うVLM『ScVLM』を8,600件超のイベントで学習・評価するが、主目的は運転安全の映像理解でありLLM推論システムへの貢献は確認できないため。",
+    "first_checked_at": "2026-12-12T12:10:09+00:00",
+    "last_checked_at": "2026-12-12T12:10:09+00:00",
+    "linked_from": [],
+    "title": "ScVLM: Enhancing Vision-Language Model for Safety-Critical Event Understanding"
+  },
+  "processed_at": "2026-12-12T12:10:09+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a75208d91375",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

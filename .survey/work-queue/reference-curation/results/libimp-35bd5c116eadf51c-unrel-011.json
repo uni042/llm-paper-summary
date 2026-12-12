@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-35bd5c116eadf51c-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.3390/s23052655",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.3390/s23052655",
+    "identity_tokens": [
+      "DOI:10.3390/s23052655"
+    ],
+    "reason": "タイトルがUAV飛行安定化向けRGBカメラによるTransformer IMU自己校正という無人機測位応用を明示しており、LLM推論システムとは異なる課題であるため。",
+    "first_checked_at": "2026-12-12T12:10:05+00:00",
+    "last_checked_at": "2026-12-12T12:10:05+00:00",
+    "linked_from": [],
+    "title": "A Novel Transformer-Based IMU Self-Calibration Approach through On-Board RGB Camera for UAV Flight Stabilization"
+  },
+  "processed_at": "2026-12-12T12:10:05+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-35bd5c116ead",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

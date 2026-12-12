@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-dffd3fb226a5c43a-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2410.08860",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2410.08860",
+    "identity_tokens": [
+      "arXiv:2410.08860"
+    ],
+    "reason": "要旨は視覚障害者向け音声解説（AD）の自動生成にNLP・CV・LLM/VLM技術をどう適用できるかをレビューする応用総説であり、対象はアクセシビリティサービスの生成技術であってLLM推論システムの実行機構ではないため。",
+    "first_checked_at": "2026-12-12T12:10:12+00:00",
+    "last_checked_at": "2026-12-12T12:10:12+00:00",
+    "linked_from": [],
+    "title": "Audio Description Generation in the Era of LLMs and VLMs: A Review of Transferable Generative AI Technologies"
+  },
+  "processed_at": "2026-12-12T12:10:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-dffd3fb226a5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

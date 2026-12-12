@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-dffd3fb226a5c43a-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2506.21521",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2506.21521",
+    "identity_tokens": [
+      "arXiv:2506.21521"
+    ],
+    "reason": "要旨はベンチマーク成功が人間の誤解と整合しない『ポチョムキン的理解』に過ぎない可能性を形式化し定量手順を提案する評価論の研究であり、LLM推論システムへの技術的貢献は確認できないため。",
+    "first_checked_at": "2026-12-12T12:10:12+00:00",
+    "last_checked_at": "2026-12-12T12:10:12+00:00",
+    "linked_from": [],
+    "title": "Potemkin Understanding in Large Language Models"
+  },
+  "processed_at": "2026-12-12T12:10:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-dffd3fb226a5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d4fe7c901f8265c5-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2404.01535",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2404.01535",
+    "identity_tokens": [
+      "arXiv:2404.01535"
+    ],
+    "reason": "要旨はLLMベースコード生成の構文的頑健性の失敗を評価・悪用・緩和する研究であり、対象はコード生成の信頼性であって推論システムの効率や配信機構ではないため。",
+    "first_checked_at": "2026-12-12T12:10:11+00:00",
+    "last_checked_at": "2026-12-12T12:10:11+00:00",
+    "linked_from": [],
+    "title": "Assessing, Exploiting, and Mitigating Syntactic Robustness Failures in LLM-Based Code Generation"
+  },
+  "processed_at": "2026-12-12T12:10:11+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d4fe7c901f82",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

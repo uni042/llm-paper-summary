@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-12T12:08:16+00:00",
-  "record_count": 16006,
+  "updated_at": "2026-12-12T12:10:13+00:00",
+  "record_count": 16013,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -254038,6 +254038,97 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Mitigating Tail Narrowing in LLM Self-Improvement via Socratic-Guided Sampling"
+    },
+    "arXiv:2104.03006": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2104.03006",
+      "identity_tokens": [
+        "arXiv:2104.03006"
+      ],
+      "reason": "要旨は音声認識トランスデューサで外部LMとの浅い融合から内部LM事前分布を差し引く事前補正で相対14%超の改善を示し、推論時デコーディングのLM融合に関する手法ではあるが、対象は音声認識モデルのデコードでありLLM推論システムへの直接の貢献は薄いため。",
+      "first_checked_at": "2026-12-12T12:10:04+00:00",
+      "last_checked_at": "2026-12-12T12:10:04+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Librispeech Transducer Model with Internal Language Model Prior Correction"
+    },
+    "arXiv:2305.04159": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2305.04159",
+      "identity_tokens": [
+        "arXiv:2305.04159"
+      ],
+      "reason": "要旨はストリーミング音声認識トランスデューサで未来文脈の利用度を動的に選び低レイテンシ実行するANCATを提案し実運用規模データで精度とレイテンシを測るが、対象はASRトランスデューサの注意機構であり、LLMデコードやサービング実行系への直接の適用は要旨上確認できないため。",
+      "first_checked_at": "2026-12-12T12:10:06+00:00",
+      "last_checked_at": "2026-12-12T12:10:06+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Lookahead When It Matters: Adaptive Non-causal Transformers for Streaming Neural Transducers"
+    },
+    "arXiv:2407.12797": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2407.12797",
+      "identity_tokens": [
+        "arXiv:2407.12797"
+      ],
+      "reason": "要旨はローカルLLMアプリの費用対効果を多目的にベンチマークするCEBenchを提案し、効果と経済性のトレードオフを測る点でLLM運用コストの計測に近いが、対象はパイプライン選定のためのベンチマークツールキットであり、サービング実行系や推論高速化の機構提案ではないため。",
+      "first_checked_at": "2026-12-12T12:10:09+00:00",
+      "last_checked_at": "2026-12-12T12:10:09+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "CEBench: A Benchmarking Toolkit for the Cost-Effectiveness of LLM Pipelines"
+    },
+    "arXiv:2412.21080": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2412.21080",
+      "identity_tokens": [
+        "arXiv:2412.21080"
+      ],
+      "reason": "要旨は一人称視点VLMによる常時稼働のリアルタイム身体化アシスタントVinciをポータブル機器向けに構築し、長いビデオストリームのリアルタイム処理や履歴文脈への応答を述べるが、主目的はアシスタント応用であり、推論遅延やスループットを改善する具体的な実行機構の提案は要旨上確認できないため。",
+      "first_checked_at": "2026-12-12T12:10:09+00:00",
+      "last_checked_at": "2026-12-12T12:10:09+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Vinci: A Real-time Embodied Smart Assistant based on Egocentric Vision-Language Model"
+    },
+    "arXiv:2405.06691": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2405.06691",
+      "identity_tokens": [
+        "arXiv:2405.06691"
+      ],
+      "reason": "要旨は粒子フィルタ型の動的木探索Fleet of Agentsで先行手法の約40%のコストで同等以上の解品質を得ると述べ、テスト時探索の計算配分には関わるが、サービング実行系やデコード機構そのものの提案ではなくエージェント探索戦略に留まるため。",
+      "first_checked_at": "2026-12-12T12:10:11+00:00",
+      "last_checked_at": "2026-12-12T12:10:11+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Fleet of Agents: Coordinated Problem Solving with Large Language Models"
+    },
+    "arXiv:2405.20348": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2405.20348",
+      "identity_tokens": [
+        "arXiv:2405.20348"
+      ],
+      "reason": "要旨は事前学習言語モデルに軽量な個人化アダプタを入れ低ランク伝送で端末側気象モデリングを行うLM-Weatherを提案し、オンデバイス実行と通信効率に触れるが、主目的は気象変数の予測モデル構築であり、LLM推論システムの実行機構そのものの提案ではないため。",
+      "first_checked_at": "2026-12-12T12:10:12+00:00",
+      "last_checked_at": "2026-12-12T12:10:12+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Personalized Adapter for Large Meteorology Model on Devices: Towards Weather Foundation Models"
+    },
+    "arXiv:2511.16660": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.16660",
+      "identity_tokens": [
+        "arXiv:2511.16660"
+      ],
+      "reason": "要旨は認知科学の28要素でLLMの推論過程を分析し、成功した推論トポロジーを足場掛けするテスト時推論ガイダンスを開発したと述べるが、主眼は推論能力の認知分析と品質改善であり、推論時の計算効率やサービング機構の具体的提案は確認できないため。",
+      "first_checked_at": "2026-12-12T12:10:12+00:00",
+      "last_checked_at": "2026-12-12T12:10:12+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Cognitive Foundations for Reasoning and Their Manifestation in LLMs"
     }
   }
 }

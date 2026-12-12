@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f9bd86e1a7358665-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2506.17335",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2506.17335",
+    "identity_tokens": [
+      "arXiv:2506.17335"
+    ],
+    "reason": "タイトルが言語モデリング研究の再現におけるLLMエージェントの能力を評価する『LMR-BENCH』というベンチマークを明示しており、推論実行系の機構はタイトル上確認できないため。",
+    "first_checked_at": "2026-12-12T12:10:13+00:00",
+    "last_checked_at": "2026-12-12T12:10:13+00:00",
+    "linked_from": [],
+    "title": "LMR-BENCH: Evaluating LLM Agent's Ability on Reproducing Language Modeling Research"
+  },
+  "processed_at": "2026-12-12T12:10:13+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f9bd86e1a735",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

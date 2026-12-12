@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9814b43fcb7ad98b-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2506.03408",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2506.03408",
+    "identity_tokens": [
+      "arXiv:2506.03408"
+    ],
+    "reason": "要旨は軌跡予測にLLMの意味・推論能力を統合する研究を5方向に分類するサーベイであり、対象は自動運転等の軌跡予測タスクであってLLM推論システムの機構ではないため。",
+    "first_checked_at": "2026-12-12T12:10:08+00:00",
+    "last_checked_at": "2026-12-12T12:10:08+00:00",
+    "linked_from": [],
+    "title": "Trajectory Prediction Meets Large Language Models: A Survey"
+  },
+  "processed_at": "2026-12-12T12:10:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9814b43fcb7a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

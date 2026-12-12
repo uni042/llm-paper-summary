@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f9bd86e1a7358665-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2312.03771",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2312.03771",
+    "identity_tokens": [
+      "arXiv:2312.03771"
+    ],
+    "reason": "タイトルが拡散モデルによるテキスト誘導の被写体駆動画像インペインティング『DreamInpainter』という画像生成応用を明示しており、LLM推論システムとは異なる課題であるため。",
+    "first_checked_at": "2026-12-12T12:10:13+00:00",
+    "last_checked_at": "2026-12-12T12:10:13+00:00",
+    "linked_from": [],
+    "title": "DreamInpainter: Text-Guided Subject-Driven Image Inpainting with Diffusion Models"
+  },
+  "processed_at": "2026-12-12T12:10:13+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f9bd86e1a735",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

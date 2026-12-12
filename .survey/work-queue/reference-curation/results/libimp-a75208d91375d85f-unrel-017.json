@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a75208d91375d85f-unrel-017",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2305.18239",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2305.18239",
+    "identity_tokens": [
+      "arXiv:2305.18239"
+    ],
+    "reason": "要旨は弱い教師からの知識蒸留（DWT）をNLP事前学習で最適化する条件（教師品質・損失重み等）を調べる研究であり、扱うのは事前学習時の蒸留設計であって推論システムへの具体的適用は確認できないため。",
+    "first_checked_at": "2026-12-12T12:10:09+00:00",
+    "last_checked_at": "2026-12-12T12:10:09+00:00",
+    "linked_from": [],
+    "title": "A Study on Knowledge Distillation from Weak Teacher for Scaling Up Pre-trained Language Models"
+  },
+  "processed_at": "2026-12-12T12:10:09+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a75208d91375",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

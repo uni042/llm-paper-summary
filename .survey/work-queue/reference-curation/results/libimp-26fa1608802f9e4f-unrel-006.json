@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-26fa1608802f9e4f-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2502.13031",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2502.13031",
+    "identity_tokens": [
+      "arXiv:2502.13031"
+    ],
+    "reason": "要旨はLLM評価器のプロンプトの8要因を遺伝的探索で最適化するHPSSを提案するが、対象は評価用プロンプトの調整でありLLM推論システムの実行・配信機構ではないため。",
+    "first_checked_at": "2026-12-12T12:10:03+00:00",
+    "last_checked_at": "2026-12-12T12:10:03+00:00",
+    "linked_from": [],
+    "title": "HPSS: Heuristic Prompting Strategy Search for LLM Evaluators"
+  },
+  "processed_at": "2026-12-12T12:10:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-26fa1608802f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

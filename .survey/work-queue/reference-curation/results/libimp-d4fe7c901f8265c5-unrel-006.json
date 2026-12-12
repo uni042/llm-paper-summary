@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d4fe7c901f8265c5-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2406.10868",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2406.10868",
+    "identity_tokens": [
+      "arXiv:2406.10868"
+    ],
+    "reason": "要旨は長文生成向けにクエリ関連ニューロンを同定するQRNCAで知識の局在を多肢選択QAで検証する解釈研究であり、ニューロン剪定等による推論高速化の具体的機構は要旨上確認できないため。",
+    "first_checked_at": "2026-12-12T12:10:11+00:00",
+    "last_checked_at": "2026-12-12T12:10:11+00:00",
+    "linked_from": [],
+    "title": "Identifying Query-Relevant Neurons in Large Language Models for Long-Form Texts"
+  },
+  "processed_at": "2026-12-12T12:10:11+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d4fe7c901f82",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

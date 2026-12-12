@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-26fa1608802f9e4f-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2503.00124",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2503.00124",
+    "identity_tokens": [
+      "arXiv:2503.00124"
+    ],
+    "reason": "要旨は心理的人間中心NLPタスクでLLM隠れ状態の著者表現としての有効性を体系評価する研究であり、対象は利用者属性予測の表現選択であってLLM推論システムではないため。",
+    "first_checked_at": "2026-12-12T12:10:03+00:00",
+    "last_checked_at": "2026-12-12T12:10:03+00:00",
+    "linked_from": [],
+    "title": "Evaluation of LLMs-based Hidden States as Author Representations for Psychological Human-Centered NLP Tasks"
+  },
+  "processed_at": "2026-12-12T12:10:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-26fa1608802f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

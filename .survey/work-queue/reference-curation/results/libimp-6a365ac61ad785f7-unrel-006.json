@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6a365ac61ad785f7-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1145/3699759",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1145/3699759",
+    "identity_tokens": [
+      "DOI:10.1145/3699759"
+    ],
+    "reason": "要旨はスマートウォッチの行動認識で手順段階を推定しLLMへ文脈を与えるステップ認識型音声助手PrISM-Q&Aを述べるが、主目的はウェアラブル助手の対話応用でありLLM推論システムの機構ではないため。",
+    "first_checked_at": "2026-12-12T12:10:06+00:00",
+    "last_checked_at": "2026-12-12T12:10:06+00:00",
+    "linked_from": [],
+    "title": "PrISM-Q&A: Step-Aware Voice Assistant on a Smartwatch Enabled by Multimodal Procedure Tracking and Large Language Models"
+  },
+  "processed_at": "2026-12-12T12:10:06+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6a365ac61ad7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

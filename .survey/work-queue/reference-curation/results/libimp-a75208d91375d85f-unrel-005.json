@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a75208d91375d85f-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2308.00189",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2308.00189",
+    "identity_tokens": [
+      "arXiv:2308.00189"
+    ],
+    "reason": "要旨は事前学習モデルの振る舞いを複雑系科学として捉え、タスク横断の性能を説明する行動カテゴリへの分解と機構的説明の必要性を論じる立場・分析の論文であり、LLM推論システムへの技術的貢献は確認できないため。",
+    "first_checked_at": "2026-12-12T12:10:09+00:00",
+    "last_checked_at": "2026-12-12T12:10:09+00:00",
+    "linked_from": [],
+    "title": "Generative Models as a Complex Systems Science: How can we make sense of large language model behavior?"
+  },
+  "processed_at": "2026-12-12T12:10:09+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a75208d91375",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
