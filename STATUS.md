@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-12-12 20:40:11 JST**
+> 自動生成: **2026-12-12 21:10:15 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -15,7 +15,7 @@
 | 未claim Research job | **2314** |
 | 直近24hのResearch処理完了 | **13** |
 | 最終Research処理完了 | **12-12 03:06:00 JST** |
-| 最終Discovery探索完了 | **12-12 17:23:17 JST** |
+| 最終Discovery探索完了 | **12-12 21:08:24 JST** |
 | 整合性異常 | **0** |
 
 ## 16KB未満論文サマリーの再監査
@@ -52,29 +52,29 @@
 | 指標 | 件数 |
 |---|---:|
 | 探索候補総数 | **159398** |
-| 処理済み | **59245** |
-| 未処理Discovery候補 | **100153** |
+| 処理済み | **59465** |
+| 未処理Discovery候補 | **99933** |
 | 収録済み | **6426** |
 | Research / Audit候補へ昇格済み | **290** |
-| 無関係として除外 | **36864** |
-| 微妙として除外 | **15665** |
+| 無関係として除外 | **37078** |
+| 微妙として除外 | **15671** |
 
 ### 探索候補の事前フィルタリング（可逆）
 
 | 判定段階 | 件数 |
 |---|---:|
-| 未処理候補（フィルタ前） | **100153** |
+| 未処理候補（フィルタ前） | **99933** |
 | 機械規則による暫定隔離 | **2236** |
 | 拡張機械規則による追加隔離 | **1446** |
-| 機械規則通過後 | **96471** |
-| 系統内前方引用スコアによる選抜保留 | **24117** |
-| 暫定隔離合計 | **27799** |
-| **読解可能候補（隔離後）** | **72354** |
+| 機械規則通過後 | **96251** |
+| 系統内前方引用スコアによる選抜保留 | **24062** |
+| 暫定隔離合計 | **27744** |
+| **読解可能候補（隔離後）** | **72189** |
 | 前方引用が同一系統で2本以上の候補 | **400** |
 | 前方引用が同一系統で3本以上の候補 | **78** |
 
 - 選抜順: **同一系統の前方引用本数（最多系統）→系統内引用合計→技術的関連語→従来の優先度**。
-- 可逆選抜: **quarantine** / 機械規則通過候補から **75.0%** / 目標 **72354件**（監査復活枠なし）。
+- 可逆選抜: **quarantine** / 機械規則通過候補から **75.0%** / 目標 **72189件**（監査復活枠なし）。
 
 ### 拡張規則の判定と適用状況
 
@@ -87,9 +87,9 @@
 - モード: 規則 **quarantine** / 教師あり分類器は撤去済み。
 - 全数との差は暫定隔離数。元候補・引用プール・relevance判定台帳は削除せず、現在の候補identityから再計算する。
 
-- 消化率: **37.2%**
+- 消化率: **37.3%**
 - 現在の生在庫: 後方references **66207件** / 前方引用 **37114件**。後方候補を優先し、前方プールは後方プールに存在する同一identityを保持しません。
-- 前方・後方を統合してidentity重複を除いた未処理面は **100969件**。そこから既にResearch / Audit候補へ昇格したidentityを除いた値が上表の未処理Discovery候補です。
+- 前方・後方を統合してidentity重複を除いた未処理面は **100748件**。そこから既にResearch / Audit候補へ昇格したidentityを除いた値が上表の未処理Discovery候補です。
 - 処理済み = 収録済み + Research / Audit候補へ昇格済み + 無関係 + 微妙。前方引用・後方referencesの出自は区別せず、DOI/arXiv/title aliasを統合して数えます。
 - STATUS生成時にpaper実体、Research/Audit job、relevance台帳、現在の前方/後方候補からゼロベースで再計算します。
 
@@ -116,7 +116,7 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **12-12 13:16:41 JST（7時間23分前）** |
+| 最終maintenance完了 | **12-12 13:16:41 JST（7時間53分前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |
@@ -137,18 +137,18 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 | 指標 | 現在値 |
 |---|---:|
 | 直近6hのResearch完了 | **0** |
-| 直近6hのDiscovery run | **41** |
-| 直近6hのDiscovery本文確認・分類 | **739** |
+| 直近6hのDiscovery run | **76** |
+| 直近6hのDiscovery本文確認・分類 | **1378** |
 | 最終Research完了 | **12-12 03:06:00 JST** |
-| 最終Discovery完了 | **12-12 17:23:17 JST** |
+| 最終Discovery完了 | **12-12 21:08:24 JST** |
 
 ### 最新Library-first run
 
 - Research: **12-12 03:06:00 JST** / worker — / run antigravity-20261212-0233-r01 / 成果 **13件**
   - evidence: .survey/import-inbox/results/research/2026-2612.10360-a-memory-you-can-t-recall-is-no-memory-at-all-memento-for-query-agnostic.json
-- Discovery: **12-12 17:23:17 JST** / worker muse / run muse-20261212-discB-r03::chunk-0001-of-0003
+- Discovery: **12-12 21:08:24 JST** / worker muse / run muse-20261212-c3A-r01::chunk-0001-of-0005
   - 本文確認・分類 **20件** / accept **0件** / unrelated+borderline **20件**
-  - evidence: .survey/import-inbox/results/discovery/discovery-20261212-muse-discB-r03--chunk-0001-of-0003.json
+  - evidence: .survey/import-inbox/results/discovery/discovery-20261212-2100-muse-c3A-r01--chunk-0001-of-0005.json
 
 ### Codex探索成果の反映状況
 
