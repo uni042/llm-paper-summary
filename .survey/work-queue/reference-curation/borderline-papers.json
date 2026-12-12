@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-12T08:17:40+00:00",
-  "record_count": 15983,
+  "updated_at": "2026-12-12T08:23:10+00:00",
+  "record_count": 16000,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -253739,6 +253739,227 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Pruning Pretrained Encoders with a Multitask Objective"
+    },
+    "arXiv:2602.00838": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.00838",
+      "identity_tokens": [
+        "arXiv:2602.00838"
+      ],
+      "reason": "低精度GEMM向けに一進数演算ベースの行列積ユニット3種を二進数方式と合成後評価で比較し、重みスパース性をCNNとLLaMA2で分析した研究であり、推論アクセラレータの設計知見として関連するが、主対象は汎用DL推論ハードウェアでありLLM特化の実測は限られるためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:23:05+00:00",
+      "last_checked_at": "2026-12-12T08:23:05+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Exploration of Unary Arithmetic-Based Matrix Multiply Units for Low Precision DL Accelerators"
+    },
+    "DOI:10.1145/3772052.3772266": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3772052.3772266",
+      "identity_tokens": [
+        "DOI:10.1145/3772052.3772266"
+      ],
+      "reason": "異種GPUクラスタで学習ジョブを詰め込む際の干渉と締切を、段階粒度の実行時間推定でモデル化して多目的最適化を解くCuckooはGPUクラスタスケジューリングと関連するが、対象は学習ジョブであり推論サービングの要求は扱われていないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:23:06+00:00",
+      "last_checked_at": "2026-12-12T08:23:06+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Cuckoo: Deadline-Aware Job Packing on Heterogeneous GPUs for DL Model Training"
+    },
+    "arXiv:2404.12406": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2404.12406",
+      "identity_tokens": [
+        "arXiv:2404.12406"
+      ],
+      "reason": "選択的微分で計算グラフがメモリを消費する問題に対し、パラメータの微分可能性を見て線形層の入力保存を省くPyTorch互換実装でメモリ削減を示す研究であり、実行時メモリ管理と関連するが対象は学習・微調整時の自動微分であり推論実行ではないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:23:06+00:00",
+      "last_checked_at": "2026-12-12T08:23:06+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Lowering PyTorch's Memory Consumption for Selective Differentiation"
+    },
+    "arXiv:2501.08180": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2501.08180",
+      "identity_tokens": [
+        "arXiv:2501.08180"
+      ],
+      "reason": "拡散モデルの学習後量子化が導入する量子化ノイズを、平均ずれと分散ずれへの分解に基づく二重デノイズで各ステップ補正するD2-DPMは量子化推論の誤差対策として関連するが、対象は画像生成の拡散過程でありLLM推論への適用はないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:23:06+00:00",
+      "last_checked_at": "2026-12-12T08:23:06+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "D2-DPM: Dual Denoising for Quantized Diffusion Probabilistic Models"
+    },
+    "arXiv:2506.16235": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2506.16235",
+      "identity_tokens": [
+        "arXiv:2506.16235"
+      ],
+      "reason": "分散学習の勾配圧縮が精度を犠牲にする問題に対し、ネットワーク輻輳を監視して量子化・剪定・圧縮を動的に切り替えるNetSenseMLは分散実行の通信効率と関連するが、対象は学習時の勾配転送であり推論時の通信ではないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:23:06+00:00",
+      "last_checked_at": "2026-12-12T08:23:06+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "NetSenseML: Network-Adaptive Compression for Efficient Distributed Machine Learning"
+    },
+    "arXiv:2509.03472": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.03472",
+      "identity_tokens": [
+        "arXiv:2509.03472"
+      ],
+      "reason": "差分プライベート学習では量子化の精度劣化が増幅される問題に対し、量子化する層をエポックごとに確率的に回し損失感度で優先付けするDPQuantは動的量子化スケジューリングとして関連するが、対象はプライバシー保護学習であり推論量子化ではないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:23:06+00:00",
+      "last_checked_at": "2026-12-12T08:23:06+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "DPQuant: Efficient and Differentially-Private Model Training via Dynamic Quantization Scheduling"
+    },
+    "arXiv:2512.18459": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.18459",
+      "identity_tokens": [
+        "arXiv:2512.18459"
+      ],
+      "reason": "ビットスライス型クロスバーCiMのスタック故障で重みが壊れる問題に対し、再学習なしの符号反転・ビット反転の重み変換で故障耐性を高める手法はメモリ内推論の信頼性として関連するが、主貢献は故障対策であり推論性能の改善ではないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:23:06+00:00",
+      "last_checked_at": "2026-12-12T08:23:06+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Weight Transformations in Bit-Sliced Crossbar Arrays for Fault Tolerant Computing-in-Memory: Design Techniques and Evaluation Framework"
+    },
+    "DOI:10.23919/date64628.2025.10993197": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.23919/date64628.2025.10993197",
+      "identity_tokens": [
+        "DOI:10.23919/date64628.2025.10993197"
+      ],
+      "reason": "GPU間電気相互接続の消費電力と信号劣化に対し、GPUパッケージ近傍へ多チャネル光インタフェースを置くBEAMを提案しLLM学習カーネル等で1.14〜1.9倍高速化を示す研究であり、分散推論の相互接続と関連するが評価の中心は学習・HPCベンチマークであるためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:23:06+00:00",
+      "last_checked_at": "2026-12-12T08:23:06+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "BEAM: A Multi-Channel Optical Interconnect for Multi-GPU Systems"
+    },
+    "arXiv:2212.13392": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2212.13392",
+      "identity_tokens": [
+        "arXiv:2212.13392"
+      ],
+      "reason": "BERT等の大きな言語モデルを単一GPUで学習・推論しにくい問題に対し、解釈可能性指標で重要パラメータを測るDeepCutsの単発剪定で高い圧縮率でも標準手法を上回る研究であり、モデル圧縮による推論コスト削減と関連するが対象はBERT級モデルであり現在のLLMサービングでの検証はないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:23:06+00:00",
+      "last_checked_at": "2026-12-12T08:23:06+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "DeepCuts: Single-Shot Interpretability based Pruning for BERT"
+    },
+    "arXiv:2406.12478": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2406.12478",
+      "identity_tokens": [
+        "arXiv:2406.12478"
+      ],
+      "reason": "深さ方向分離畳み込みのデータ再利用の低さに対し、深さ・点wiseカーネルの融合とデータレイアウトで超低消費電力SoC上のメモリ転送を最大53%削減する研究であり、推論カーネルのメモリ最適化と関連するが対象は組込みCNNでありLLMの演算への適用はないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:23:06+00:00",
+      "last_checked_at": "2026-12-12T08:23:06+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Accelerating Depthwise Separable Convolutions on Ultra-Low-Power Devices"
+    },
+    "DOI:10.1109/dlcv65218.2025.11088880": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/dlcv65218.2025.11088880",
+      "identity_tokens": [
+        "DOI:10.1109/dlcv65218.2025.11088880"
+      ],
+      "reason": "単一ビットRRAM上で動的量子化と剪定を組み合わせ多精度CNN計算を行うソフトウェア・ハードウェア協調フレームワークは、メモリ内推論の省エネルギー化と関連するが対象はCNN向けRRAMアーキテクチャでありLLM推論への適用は示されていないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:23:08+00:00",
+      "last_checked_at": "2026-12-12T08:23:08+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Energy-Efficient Multi-Precision CNN Acceleration Using Single-Bit RRAM Architecture with Dynamic Quantization"
+    },
+    "DOI:10.1109/isocc66390.2025.11330033": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/isocc66390.2025.11330033",
+      "identity_tokens": [
+        "DOI:10.1109/isocc66390.2025.11330033"
+      ],
+      "reason": "ViTの混合精度量子化で精度配分を線形演算出力の二乗誤差で決め、内部資源を共有する処理要素で1.83倍高速化するアクセラレータは量子化推論ハードウェアと関連するが、対象は画像認識ViTでありLLMでの検証はないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:23:08+00:00",
+      "last_checked_at": "2026-12-12T08:23:08+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "An Area-Efficient Mixed-Precision Accelerator with Output-Error-Based Quantization for ViT"
+    },
+    "DOI:10.1109/spct68223.2025.11406790": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/spct68223.2025.11406790",
+      "identity_tokens": [
+        "DOI:10.1109/spct68223.2025.11406790"
+      ],
+      "reason": "Tritonのリダクション演算子の非効率なメモリアクセスに対し、リダクション次元の位置で連続アクセスとグリッド再構成を切り替え最大4.5倍高速化する最適化は、学習・推論双方の演算子カーネルと関連するが、対象は汎用演算子ライブラリでありLLMワークロード固有の評価はないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:23:08+00:00",
+      "last_checked_at": "2026-12-12T08:23:08+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Research on Memory Access Mode Optimization of Reduction Class Operators Based on Triton"
+    },
+    "DOI:10.1145/3631295.3631400": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3631295.3631400",
+      "identity_tokens": [
+        "DOI:10.1145/3631295.3631400"
+      ],
+      "reason": "DNN推論向けサーバレス環境のカスタマイズ度が性能へ与える影響を、汎用FaaS・専用FaaS・サーバレスコンテナで実験比較した研究であり、推論サービングの実行環境選択と関連するが、対象は対話型DNNアプリでありLLMサービングの機構提案ではないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:23:08+00:00",
+      "last_checked_at": "2026-12-12T08:23:08+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "When Serverless Computing Meets Different Degrees of Customization for DNN Inference"
+    },
+    "DOI:10.1145/3754598.3754634": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3754598.3754634",
+      "identity_tokens": [
+        "DOI:10.1145/3754598.3754634"
+      ],
+      "reason": "学習クラスタでCPU資源の不適切な配分が浪費を生む問題に対し、CPU影響モデルと多方式の所要時間予測でCPU・GPU同時配分をスケジューリングするCoreTunerはクラスタ資源管理と関連するが、対象は学習タスクであり推論サービングではないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:23:08+00:00",
+      "last_checked_at": "2026-12-12T08:23:08+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "CoreTuner: Predicting and Scheduling Framework for Optimizing the Joint Allocation of CPU and GPU in Training Cluster"
+    },
+    "arXiv:2502.18020": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2502.18020",
+      "identity_tokens": [
+        "arXiv:2502.18020"
+      ],
+      "reason": "多言語モデルの蒸留で低資源言語の性能が落ちる問題に対し、出力分布と注意パターンの一致を組み合わせ85%小型化したAfroXLMR-Cometはモデル圧縮による推論コスト削減と関連するが、対象は多言語エンコーダの知識蒸留でありLLM推論システムの機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:23:08+00:00",
+      "last_checked_at": "2026-12-12T08:23:08+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "AfroXLMR-Comet: Multilingual Knowledge Distillation with Attention Matching for Low-Resource languages"
+    },
+    "arXiv:2601.06065": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.06065",
+      "identity_tokens": [
+        "arXiv:2601.06065"
+      ],
+      "reason": "長文脈向けHyena等の長いFFT畳み込みがFPGAのブロックRAM容量を超える問題に対し、チャンク分割とoverlap-add再構成で450K長畳み込みを2.8MB BRAMで実行可能にする研究であり、長文脈モデルのメモリ管理と関連するが対象はエッジFPGA上の畳み込みプリミティブでありLLMサービングの実測はないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:23:08+00:00",
+      "last_checked_at": "2026-12-12T08:23:08+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Enabling Long FFT Convolutions on Memory-Constrained FPGAs via Chunking"
     }
   }
 }

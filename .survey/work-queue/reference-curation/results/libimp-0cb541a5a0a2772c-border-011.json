@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0cb541a5a0a2772c-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2512.18459",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2512.18459",
+    "identity_tokens": [
+      "arXiv:2512.18459"
+    ],
+    "reason": "ビットスライス型クロスバーCiMのスタック故障で重みが壊れる問題に対し、再学習なしの符号反転・ビット反転の重み変換で故障耐性を高める手法はメモリ内推論の信頼性として関連するが、主貢献は故障対策であり推論性能の改善ではないためborderlineとした。",
+    "first_checked_at": "2026-12-12T08:23:06+00:00",
+    "last_checked_at": "2026-12-12T08:23:06+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Weight Transformations in Bit-Sliced Crossbar Arrays for Fault Tolerant Computing-in-Memory: Design Techniques and Evaluation Framework"
+  },
+  "processed_at": "2026-12-12T08:23:06+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0cb541a5a0a2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

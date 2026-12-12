@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-883ae7a1e6393c1d-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2502.18020",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2502.18020",
+    "identity_tokens": [
+      "arXiv:2502.18020"
+    ],
+    "reason": "多言語モデルの蒸留で低資源言語の性能が落ちる問題に対し、出力分布と注意パターンの一致を組み合わせ85%小型化したAfroXLMR-Cometはモデル圧縮による推論コスト削減と関連するが、対象は多言語エンコーダの知識蒸留でありLLM推論システムの機構ではないためborderlineとした。",
+    "first_checked_at": "2026-12-12T08:23:08+00:00",
+    "last_checked_at": "2026-12-12T08:23:08+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "AfroXLMR-Comet: Multilingual Knowledge Distillation with Attention Matching for Low-Resource languages"
+  },
+  "processed_at": "2026-12-12T08:23:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-883ae7a1e639",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

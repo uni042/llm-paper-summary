@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-883ae7a1e6393c1d-border-019",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2601.06065",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2601.06065",
+    "identity_tokens": [
+      "arXiv:2601.06065"
+    ],
+    "reason": "長文脈向けHyena等の長いFFT畳み込みがFPGAのブロックRAM容量を超える問題に対し、チャンク分割とoverlap-add再構成で450K長畳み込みを2.8MB BRAMで実行可能にする研究であり、長文脈モデルのメモリ管理と関連するが対象はエッジFPGA上の畳み込みプリミティブでありLLMサービングの実測はないためborderlineとした。",
+    "first_checked_at": "2026-12-12T08:23:08+00:00",
+    "last_checked_at": "2026-12-12T08:23:08+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Enabling Long FFT Convolutions on Memory-Constrained FPGAs via Chunking"
+  },
+  "processed_at": "2026-12-12T08:23:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-883ae7a1e639",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

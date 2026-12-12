@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0cb541a5a0a2772c-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2602.00838",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2602.00838",
+    "identity_tokens": [
+      "arXiv:2602.00838"
+    ],
+    "reason": "低精度GEMM向けに一進数演算ベースの行列積ユニット3種を二進数方式と合成後評価で比較し、重みスパース性をCNNとLLaMA2で分析した研究であり、推論アクセラレータの設計知見として関連するが、主対象は汎用DL推論ハードウェアでありLLM特化の実測は限られるためborderlineとした。",
+    "first_checked_at": "2026-12-12T08:23:05+00:00",
+    "last_checked_at": "2026-12-12T08:23:05+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Exploration of Unary Arithmetic-Based Matrix Multiply Units for Low Precision DL Accelerators"
+  },
+  "processed_at": "2026-12-12T08:23:06+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0cb541a5a0a2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

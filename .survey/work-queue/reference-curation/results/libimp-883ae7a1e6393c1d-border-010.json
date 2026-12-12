@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-883ae7a1e6393c1d-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1145/3754598.3754634",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1145/3754598.3754634",
+    "identity_tokens": [
+      "DOI:10.1145/3754598.3754634"
+    ],
+    "reason": "学習クラスタでCPU資源の不適切な配分が浪費を生む問題に対し、CPU影響モデルと多方式の所要時間予測でCPU・GPU同時配分をスケジューリングするCoreTunerはクラスタ資源管理と関連するが、対象は学習タスクであり推論サービングではないためborderlineとした。",
+    "first_checked_at": "2026-12-12T08:23:08+00:00",
+    "last_checked_at": "2026-12-12T08:23:08+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "CoreTuner: Predicting and Scheduling Framework for Optimizing the Joint Allocation of CPU and GPU in Training Cluster"
+  },
+  "processed_at": "2026-12-12T08:23:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-883ae7a1e639",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

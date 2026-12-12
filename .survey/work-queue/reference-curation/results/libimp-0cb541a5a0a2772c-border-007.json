@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0cb541a5a0a2772c-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2404.12406",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2404.12406",
+    "identity_tokens": [
+      "arXiv:2404.12406"
+    ],
+    "reason": "選択的微分で計算グラフがメモリを消費する問題に対し、パラメータの微分可能性を見て線形層の入力保存を省くPyTorch互換実装でメモリ削減を示す研究であり、実行時メモリ管理と関連するが対象は学習・微調整時の自動微分であり推論実行ではないためborderlineとした。",
+    "first_checked_at": "2026-12-12T08:23:06+00:00",
+    "last_checked_at": "2026-12-12T08:23:06+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Lowering PyTorch's Memory Consumption for Selective Differentiation"
+  },
+  "processed_at": "2026-12-12T08:23:06+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0cb541a5a0a2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

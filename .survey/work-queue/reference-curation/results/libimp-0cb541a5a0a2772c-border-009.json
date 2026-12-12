@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0cb541a5a0a2772c-border-009",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2506.16235",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2506.16235",
+    "identity_tokens": [
+      "arXiv:2506.16235"
+    ],
+    "reason": "分散学習の勾配圧縮が精度を犠牲にする問題に対し、ネットワーク輻輳を監視して量子化・剪定・圧縮を動的に切り替えるNetSenseMLは分散実行の通信効率と関連するが、対象は学習時の勾配転送であり推論時の通信ではないためborderlineとした。",
+    "first_checked_at": "2026-12-12T08:23:06+00:00",
+    "last_checked_at": "2026-12-12T08:23:06+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "NetSenseML: Network-Adaptive Compression for Efficient Distributed Machine Learning"
+  },
+  "processed_at": "2026-12-12T08:23:06+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0cb541a5a0a2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

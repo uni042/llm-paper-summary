@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5be1420d90b17bec-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/iecon58223.2025.11221241",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/iecon58223.2025.11221241",
+    "identity_tokens": [
+      "DOI:10.1109/iecon58223.2025.11221241"
+    ],
+    "reason": "タイトル『Multivariate Time Series Anomaly Detection in Cyber-Physical Systems Using Sparse Attention』自体が特定分野の応用課題を明示しており、LLM推論システムの実行・配信・メモリ管理への技術的貢献はタイトル上確認できないため、タイトル段階でunrelatedとした。",
+    "first_checked_at": "2026-12-12T08:23:08+00:00",
+    "last_checked_at": "2026-12-12T08:23:08+00:00",
+    "linked_from": [],
+    "title": "Multivariate Time Series Anomaly Detection in Cyber-Physical Systems Using Sparse Attention"
+  },
+  "processed_at": "2026-12-12T08:23:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5be1420d90b1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

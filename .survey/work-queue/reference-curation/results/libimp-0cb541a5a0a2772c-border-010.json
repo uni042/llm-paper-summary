@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0cb541a5a0a2772c-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2509.03472",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2509.03472",
+    "identity_tokens": [
+      "arXiv:2509.03472"
+    ],
+    "reason": "差分プライベート学習では量子化の精度劣化が増幅される問題に対し、量子化する層をエポックごとに確率的に回し損失感度で優先付けするDPQuantは動的量子化スケジューリングとして関連するが、対象はプライバシー保護学習であり推論量子化ではないためborderlineとした。",
+    "first_checked_at": "2026-12-12T08:23:06+00:00",
+    "last_checked_at": "2026-12-12T08:23:06+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "DPQuant: Efficient and Differentially-Private Model Training via Dynamic Quantization Scheduling"
+  },
+  "processed_at": "2026-12-12T08:23:06+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0cb541a5a0a2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

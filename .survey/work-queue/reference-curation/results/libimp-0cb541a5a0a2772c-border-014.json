@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0cb541a5a0a2772c-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.23919/date64628.2025.10993197",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.23919/date64628.2025.10993197",
+    "identity_tokens": [
+      "DOI:10.23919/date64628.2025.10993197"
+    ],
+    "reason": "GPU間電気相互接続の消費電力と信号劣化に対し、GPUパッケージ近傍へ多チャネル光インタフェースを置くBEAMを提案しLLM学習カーネル等で1.14〜1.9倍高速化を示す研究であり、分散推論の相互接続と関連するが評価の中心は学習・HPCベンチマークであるためborderlineとした。",
+    "first_checked_at": "2026-12-12T08:23:06+00:00",
+    "last_checked_at": "2026-12-12T08:23:06+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "BEAM: A Multi-Channel Optical Interconnect for Multi-GPU Systems"
+  },
+  "processed_at": "2026-12-12T08:23:06+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0cb541a5a0a2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
