@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-933ff23971f53f2c-unrel-018",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2601.16450",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2601.16450",
+    "identity_tokens": [
+      "arXiv:2601.16450"
+    ],
+    "reason": "浮動小数点パラメータと演算の下でのTransformerの表現力を理論的に調べた研究であり、数値表現の理論解析で推論実行の機構は提案されないため。",
+    "first_checked_at": "2026-12-12T04:10:25+00:00",
+    "last_checked_at": "2026-12-12T04:10:25+00:00",
+    "linked_from": [],
+    "title": "On the Expressive Power of Floating-Point Transformers"
+  },
+  "processed_at": "2026-12-12T04:10:25+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-933ff23971f5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

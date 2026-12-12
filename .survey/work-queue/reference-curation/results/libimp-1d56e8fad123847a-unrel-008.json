@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1d56e8fad123847a-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2606.07462",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2606.07462",
+    "identity_tokens": [
+      "arXiv:2606.07462"
+    ],
+    "reason": "Title itself announces a suite of benchmarks evaluating frontier LLMs and agentic harnesses in the research lifecycle; this is capability evaluation only, not inference-system engineering.",
+    "first_checked_at": "2026-12-12T04:10:22+00:00",
+    "last_checked_at": "2026-12-12T04:10:22+00:00",
+    "linked_from": [],
+    "title": "Act As a Real Researcher: A Suite of Benchmarks Evaluating Frontier LLMs and Agentic Harnesses in Research Lifecycle"
+  },
+  "processed_at": "2026-12-12T04:10:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1d56e8fad123",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

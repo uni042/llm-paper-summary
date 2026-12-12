@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1c47a64ee084a5b5-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2604.08362",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2604.08362",
+    "identity_tokens": [
+      "arXiv:2604.08362"
+    ],
+    "reason": "Title itself announces benchmarking LLMs on long-horizon human behavior simulation traces; this is a user-simulation capability benchmark, not LLM inference-system engineering.",
+    "first_checked_at": "2026-12-12T04:10:21+00:00",
+    "last_checked_at": "2026-12-12T04:10:21+00:00",
+    "linked_from": [],
+    "title": "Towards Real-world Human Behavior Simulation: Benchmarking Large Language Models on Long-horizon, Cross-scenario, Heterogeneous Behavior Traces"
+  },
+  "processed_at": "2026-12-12T04:10:21+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1c47a64ee084",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

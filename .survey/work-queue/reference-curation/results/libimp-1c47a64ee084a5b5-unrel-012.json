@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1c47a64ee084a5b5-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/icicc71012.2026.11637910",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/icicc71012.2026.11637910",
+    "identity_tokens": [
+      "DOI:10.1109/icicc71012.2026.11637910"
+    ],
+    "reason": "Title itself announces CauSAL-Rec, a causally-consistent LLM agent for explainable recommendation; recommender-system application work, not an LLM inference-system contribution.",
+    "first_checked_at": "2026-12-12T04:10:22+00:00",
+    "last_checked_at": "2026-12-12T04:10:22+00:00",
+    "linked_from": [],
+    "title": "CauSAL-Rec: Causally-Consistent LLM Agent for Faithful and Controllable Explainable Recommendation"
+  },
+  "processed_at": "2026-12-12T04:10:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1c47a64ee084",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

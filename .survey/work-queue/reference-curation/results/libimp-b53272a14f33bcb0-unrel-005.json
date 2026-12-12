@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b53272a14f33bcb0-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2605.06584",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2605.06584",
+    "identity_tokens": [
+      "arXiv:2605.06584"
+    ],
+    "reason": "NeuroAgent is an LLM-driven agentic framework automating multimodal neuroimaging preprocessing, quality control, and downstream disease classification workflows; a neuroscience tooling application, not LLM inference systems.",
+    "first_checked_at": "2026-12-12T04:10:26+00:00",
+    "last_checked_at": "2026-12-12T04:10:26+00:00",
+    "linked_from": [],
+    "title": "NeuroAgent: LLM Agents for Multimodal Neuroimaging Analysis and Research"
+  },
+  "processed_at": "2026-12-12T04:10:26+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b53272a14f33",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

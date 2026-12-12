@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-12T04:08:40+00:00",
-  "record_count": 15906,
+  "updated_at": "2026-12-12T04:10:28+00:00",
+  "record_count": 15916,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -252736,6 +252736,136 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Coarse-to-Fine Output Predictions for Efficient Decoding in Neural Machine Translation"
+    },
+    "arXiv:2603.22528": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.22528",
+      "identity_tokens": [
+        "arXiv:2603.22528"
+      ],
+      "reason": "P&ID図面との対話で生画像やファイルをLLMへ渡すコストと幻覚の問題に対し、DEXPI標準を知識グラフ化するGraphRAG（ChatP&ID）で費用対効果を狙うが、工学図面応用が主目的で推論機構の新規性はabstractでは限定的なため。",
+      "first_checked_at": "2026-12-12T04:10:23+00:00",
+      "last_checked_at": "2026-12-12T04:10:23+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "GraphRAG for Engineering Diagrams: ChatP&ID Enables LLM Interaction with P&IDs"
+    },
+    "arXiv:2605.01920": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.01920",
+      "identity_tokens": [
+        "arXiv:2605.01920"
+      ],
+      "reason": "エージェントのLLM呼び出しごとに渡される指示・観測・履歴の構成を記述する言語を提案し文脈工学の伝達を扱うが、文脈の記述形式そのものが対象で、推論実行やメモリ管理の機構は提示されないため。",
+      "first_checked_at": "2026-12-12T04:10:23+00:00",
+      "last_checked_at": "2026-12-12T04:10:23+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "A Language for Describing Agentic LLM Contexts"
+    },
+    "arXiv:2607.13918": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.13918",
+      "identity_tokens": [
+        "arXiv:2607.13918"
+      ],
+      "reason": "LLMハーネスの直列検証ゲート（verifier cascade）について相関のある検証者の下での信頼性理論を与えるが、理論解析のみで検証呼び出しの実行効率やサービング機構への具体的適用はないため。",
+      "first_checked_at": "2026-12-12T04:10:23+00:00",
+      "last_checked_at": "2026-12-12T04:10:23+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Partially Correlated Verifier Cascades in LLM Harnesses: Concave Log-Odds, Polynomial Reliability, and Blind-Spot Ceilings"
+    },
+    "arXiv:2601.03889": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.03889",
+      "identity_tokens": [
+        "arXiv:2601.03889"
+      ],
+      "reason": "MoEのエキスパート崩壊に対しスペクトルノルム制約とstable rank罰則でルーティング多様体を正則化するSR-MoEを提案するが、abstractで示される効果は学習時のルーティング安定性とモジュール性であり、推論時の実行効率への機構は確認できないため。",
+      "first_checked_at": "2026-12-12T04:10:25+00:00",
+      "last_checked_at": "2026-12-12T04:10:25+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Spectral Manifold Regularization for Stable and Modular Routing in Deep MoE Architectures"
+    },
+    "arXiv:2605.21082": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.21082",
+      "identity_tokens": [
+        "arXiv:2605.21082"
+      ],
+      "reason": "反復的なGUIタスクでReAct型エージェントのLLM推論を毎回呼ぶ非効率に対し、判断ロジックをRPA関数へ蒸留するAutoRPAを提案するが、主目的はGUI自動化応用であり推論システム一般への機構とは言い難いため。",
+      "first_checked_at": "2026-12-12T04:10:25+00:00",
+      "last_checked_at": "2026-12-12T04:10:25+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "AutoRPA: Efficient GUI Automation through LLM-Driven Code Synthesis from Interactions"
+    },
+    "arXiv:2603.20161": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.20161",
+      "identity_tokens": [
+        "arXiv:2603.20161"
+      ],
+      "reason": "反復サンプリングの計算負荷が大きい不確実性定量化に対し、意味的に一貫したトークンクラスタを用いるSemantic Token Clusteringで効率化を狙うが、対象はUQ手法自体の計算量でありLLMサービング機構への適用は確認できないため。",
+      "first_checked_at": "2026-12-12T04:10:25+00:00",
+      "last_checked_at": "2026-12-12T04:10:25+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Semantic Token Clustering for Efficient Uncertainty Quantification in Large Language Models"
+    },
+    "arXiv:2602.08003": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.08003",
+      "identity_tokens": [
+        "arXiv:2602.08003"
+      ],
+      "reason": "予算制約下のLLMアンサンブル選択を相互情報量最大化として定式化し貪欲選択法を提案するが、推論コストはモデル選択の動機付けに留まり、実行時システムの機構やスループット改善は示されないため。",
+      "first_checked_at": "2026-12-12T04:10:25+00:00",
+      "last_checked_at": "2026-12-12T04:10:25+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Don't Always Pick the Highest-Performing Model: An Information Theoretic View of LLM Ensemble Selection"
+    },
+    "arXiv:2604.20244": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.20244",
+      "identity_tokens": [
+        "arXiv:2604.20244"
+      ],
+      "reason": "forward/reverse KLを統合し軽量なon-policyサンプリングを併用するHybrid Policy DistillationでLLM圧縮を図るが、評価は長文数学推論の蒸留品質が中心で、圧縮後モデルの推論システム上の効果はabstractでは示されないため。",
+      "first_checked_at": "2026-12-12T04:10:25+00:00",
+      "last_checked_at": "2026-12-12T04:10:25+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Hybrid Policy Distillation for LLMs"
+    },
+    "arXiv:2606.16591": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.16591",
+      "identity_tokens": [
+        "arXiv:2606.16591"
+      ],
+      "reason": "SING builds an intention-tool graph for active tool discovery in LLM agents and reports reducing full-corpus tool-schema exposure by 99.8%, which would cut prompt/context cost at inference; however the measured contribution is retrieval recall and downstream task success, not an inference-serving or execution mechanism, so the systems contribution is thin.",
+      "first_checked_at": "2026-12-12T04:10:27+00:00",
+      "last_checked_at": "2026-12-12T04:10:27+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "SING: Synthetic Intention Graph for Scalable Active Tool Discovery in LLM Agents"
+    },
+    "arXiv:2604.14629": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.14629",
+      "identity_tokens": [
+        "arXiv:2604.14629"
+      ],
+      "reason": "Switch-KD distils a 3B teacher into a 0.5B TinyLLaVA student via visual-switch distillation in a shared text-probability space, motivated by VLM deployment in resource-constrained settings; the link to inference is only through the smaller student model, and the method itself is a training-time distillation loss with no inference mechanism.",
+      "first_checked_at": "2026-12-12T04:10:27+00:00",
+      "last_checked_at": "2026-12-12T04:10:27+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Switch-KD: Visual-Switch Knowledge Distillation for Vision-Language Models"
     }
   }
 }

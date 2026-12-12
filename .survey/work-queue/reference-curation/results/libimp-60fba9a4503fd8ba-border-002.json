@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-60fba9a4503fd8ba-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2603.22528",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2603.22528",
+    "identity_tokens": [
+      "arXiv:2603.22528"
+    ],
+    "reason": "P&ID図面との対話で生画像やファイルをLLMへ渡すコストと幻覚の問題に対し、DEXPI標準を知識グラフ化するGraphRAG（ChatP&ID）で費用対効果を狙うが、工学図面応用が主目的で推論機構の新規性はabstractでは限定的なため。",
+    "first_checked_at": "2026-12-12T04:10:23+00:00",
+    "last_checked_at": "2026-12-12T04:10:23+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "GraphRAG for Engineering Diagrams: ChatP&ID Enables LLM Interaction with P&IDs"
+  },
+  "processed_at": "2026-12-12T04:10:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-60fba9a4503f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c1f235caf449bf33-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2608.29028",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2608.29028",
+    "identity_tokens": [
+      "arXiv:2608.29028"
+    ],
+    "reason": "The study shows handoff summaries in multi-agent LLM systems preserve operational facts while boundary metadata collapses, causing privacy leakage; it analyses agent communication artefacts and proposes no inference serving, memory, or decoding technique.",
+    "first_checked_at": "2026-12-12T04:10:26+00:00",
+    "last_checked_at": "2026-12-12T04:10:26+00:00",
+    "linked_from": [],
+    "title": "Facts Without Rules: Boundary Metadata Collapse in Multi-Agent LLM Handoffs"
+  },
+  "processed_at": "2026-12-12T04:10:26+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c1f235caf449",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

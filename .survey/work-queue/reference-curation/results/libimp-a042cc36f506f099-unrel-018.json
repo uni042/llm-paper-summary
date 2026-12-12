@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a042cc36f506f099-unrel-018",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2406.19146",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2406.19146",
+    "identity_tokens": [
+      "arXiv:2406.19146"
+    ],
+    "reason": "KaplanとHoffmannの計算最適スケーリング則の不一致を最終層コストやウォームアップ等の要因で説明する研究であり、学習スケーリングの解析で推論への適用は示されないため。",
+    "first_checked_at": "2026-12-12T04:10:25+00:00",
+    "last_checked_at": "2026-12-12T04:10:25+00:00",
+    "linked_from": [],
+    "title": "Resolving Discrepancies in Compute-Optimal Scaling of Language Models"
+  },
+  "processed_at": "2026-12-12T04:10:25+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a042cc36f506",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

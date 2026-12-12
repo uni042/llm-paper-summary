@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d1c3bd3c8cca2eb0-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2602.02416",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2602.02416",
+    "identity_tokens": [
+      "arXiv:2602.02416"
+    ],
+    "reason": "The paper structures reasoning into discrete thought steps so LLMs can localise their own errors, and adds Iterative Correction Sampling of Thoughts; a prompting/self-correction study of reasoning behaviour, not inference systems.",
+    "first_checked_at": "2026-12-12T04:10:27+00:00",
+    "last_checked_at": "2026-12-12T04:10:27+00:00",
+    "linked_from": [],
+    "title": "Structure Enables Effective Self-Localization of Errors in LLMs"
+  },
+  "processed_at": "2026-12-12T04:10:27+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d1c3bd3c8cca",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

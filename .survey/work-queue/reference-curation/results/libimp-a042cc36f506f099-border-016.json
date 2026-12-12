@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a042cc36f506f099-border-016",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2604.20244",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2604.20244",
+    "identity_tokens": [
+      "arXiv:2604.20244"
+    ],
+    "reason": "forward/reverse KLを統合し軽量なon-policyサンプリングを併用するHybrid Policy DistillationでLLM圧縮を図るが、評価は長文数学推論の蒸留品質が中心で、圧縮後モデルの推論システム上の効果はabstractでは示されないため。",
+    "first_checked_at": "2026-12-12T04:10:25+00:00",
+    "last_checked_at": "2026-12-12T04:10:25+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Hybrid Policy Distillation for LLMs"
+  },
+  "processed_at": "2026-12-12T04:10:25+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a042cc36f506",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

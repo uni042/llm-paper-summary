@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e26145e77d6d4517-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.3389/fbioe.2025.1737916",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.3389/fbioe.2025.1737916",
+    "identity_tokens": [
+      "DOI:10.3389/fbioe.2025.1737916"
+    ],
+    "reason": "タイトルがIMUデータからの関節運動学推定を行う物理情報付き軽量ニューラルネット（OrientationNN）を明示し、生体力学応用でLLM推論とも無関係なため。",
+    "first_checked_at": "2026-12-12T04:10:27+00:00",
+    "last_checked_at": "2026-12-12T04:10:27+00:00",
+    "linked_from": [],
+    "title": "OrientationNN: a physics-informed lightweight neural network for real-time joint kinematics estimation from IMU data"
+  },
+  "processed_at": "2026-12-12T04:10:27+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e26145e77d6d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
