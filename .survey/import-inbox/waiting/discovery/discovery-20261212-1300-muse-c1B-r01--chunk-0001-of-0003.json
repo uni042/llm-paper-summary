@@ -1,0 +1,314 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261212-c1B-r01::chunk-0001-of-0003",
+  "reference_main_sha": "00696e376f6a826511e9c9573d652e12be611eff",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.18422",
+      "identity_tokens": [
+        "arXiv:2611.18422"
+      ],
+      "title": "The State Is Not the Bottleneck: A Paged-State Gated-DeltaNet Tile on a Tri-Mode Multicast Mesh, Bit-Exact from RTL to Silicon",
+      "reason": "The abstract reports a silicon-measured FPGA decode tile for a 369M hybrid Gated DeltaNet model: the fixed recurrent state is paged to LPDDR4 every token, paging is measured at 5.4-8.0% of per-token time across burst lengths, and outputs are bit-exact over 7,613 layer-tokens; this is a direct on-device LLM inference and state-memory contribution.",
+      "source_url": "https://arxiv.org/abs/2611.18422",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T13:00:00+09:00",
+      "last_checked_at": "2026-12-12T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 12
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.36227/techrxiv.176157881.11572886/v1",
+      "identity_tokens": [
+        "DOI:10.36227/techrxiv.176157881.11572886/v1"
+      ],
+      "title": "APEX-Q: Arbitrary-dimension Product-EXtension Quantization for Accelerated LLM Deployment (Student Abstract)",
+      "reason": "APEX-Q presents a product-quantization framework for LLM compression with arbitrary-dimensional subvector partitions instead of fixed PQ partitions, matching 4-bit and 8-bit baselines as post-training quantization without retraining and analysing codebook-size versus hardware-efficiency trade-offs; this is a direct quantization-for-LLM-deployment contribution.",
+      "source_url": "https://doi.org/10.36227/techrxiv.176157881.11572886/v1",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T13:00:00+09:00",
+      "last_checked_at": "2026-12-12T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 34
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.05075",
+      "identity_tokens": [
+        "arXiv:2601.05075"
+      ],
+      "title": "SemPA: Improving Sentence Embeddings of Large Language Models through Semantic Preference Alignment",
+      "reason": "SemPA applies sentence-level DPO on a paraphrase-generation task to improve LLM sentence embeddings while preserving generation; it is a representation-learning training method with no inference serving, memory, or decoding contribution.",
+      "source_url": "https://arxiv.org/abs/2601.05075",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T13:00:00+09:00",
+      "last_checked_at": "2026-12-12T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 378
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.18823",
+      "identity_tokens": [
+        "arXiv:2602.18823"
+      ],
+      "title": "EvalSense: A Framework for Domain-Specific LLM (Meta-)Evaluation",
+      "reason": "EvalSense is a framework for constructing domain-specific LLM evaluation suites, with an interactive guide and meta-evaluation on perturbed data demonstrated on clinical-note generation; evaluation tooling only, with no inference-system mechanism.",
+      "source_url": "https://arxiv.org/abs/2602.18823",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T13:00:00+09:00",
+      "last_checked_at": "2026-12-12T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 380
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.25750",
+      "identity_tokens": [
+        "arXiv:2603.25750"
+      ],
+      "title": "Sommelier: Scalable Open Multi-turn Audio Pre-processing for Full-duplex Speech Language Models",
+      "reason": "Sommelier is an open data pre-processing pipeline producing multi-speaker conversational audio for training full-duplex speech language models; it addresses training-data scarcity and diarization errors, not inference execution.",
+      "source_url": "https://arxiv.org/abs/2603.25750",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T13:00:00+09:00",
+      "last_checked_at": "2026-12-12T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 381
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.19742",
+      "identity_tokens": [
+        "arXiv:2604.19742"
+      ],
+      "title": "PlayCoder: Making LLM-Generated GUI Code Playable",
+      "reason": "PlayCoder and PlayEval assess and improve whether LLM-generated GUI code is playable end-to-end across 43 applications; this is code-generation quality evaluation and agent scaffolding, with no inference-system contribution.",
+      "source_url": "https://arxiv.org/abs/2604.19742",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T13:00:00+09:00",
+      "last_checked_at": "2026-12-12T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 382
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.19358",
+      "identity_tokens": [
+        "arXiv:2605.19358"
+      ],
+      "title": "Taming the Thinker: Conditional Entropy Shaping for Adaptive LLM Reasoning",
+      "reason": "Conditional Entropy Shaping is an RL training policy on DeepSeek-R1-Distill-7B that penalises or rewards high-entropy forking tokens to shorten responses on math benchmarks; a training method for reasoning quality and length, not an inference-system mechanism.",
+      "source_url": "https://arxiv.org/abs/2605.19358",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T13:00:00+09:00",
+      "last_checked_at": "2026-12-12T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 384
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.10296",
+      "identity_tokens": [
+        "arXiv:2606.10296"
+      ],
+      "title": "The Confident Liar: Diagnosing Multi-Agent Debate with Log-Probabilities and LLM-as-Judge",
+      "reason": "This paper diagnoses two-agent debate using log-probabilities and an LLM judge, finding confidence aligns with judged quality twice as strongly for the Constructor as for the Auditor; it is an analysis of multi-agent reasoning behaviour, not inference systems.",
+      "source_url": "https://arxiv.org/abs/2606.10296",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T13:00:00+09:00",
+      "last_checked_at": "2026-12-12T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 385
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.29028",
+      "identity_tokens": [
+        "arXiv:2608.29028"
+      ],
+      "title": "Facts Without Rules: Boundary Metadata Collapse in Multi-Agent LLM Handoffs",
+      "reason": "The study shows handoff summaries in multi-agent LLM systems preserve operational facts while boundary metadata collapses, causing privacy leakage; it analyses agent communication artefacts and proposes no inference serving, memory, or decoding technique.",
+      "source_url": "https://arxiv.org/abs/2608.29028",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T13:00:00+09:00",
+      "last_checked_at": "2026-12-12T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 386
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.22764",
+      "identity_tokens": [
+        "arXiv:2602.22764"
+      ],
+      "title": "Evaluating and Improving Automated Repository-Level Rust Issue Resolution with LLM-based Agents",
+      "reason": "The work benchmarks LLM agents on repository-level Rust issue resolution and proposes RUSTFORGER with test-environment setup and metaprogramming-based tracing, resolving 28% versus 21.2% baselines; a software-engineering agent study, not inference systems.",
+      "source_url": "https://arxiv.org/abs/2602.22764",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T13:00:00+09:00",
+      "last_checked_at": "2026-12-12T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 389
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.15983",
+      "identity_tokens": [
+        "arXiv:2602.15983"
+      ],
+      "title": "ReLoop: Structured Modeling and Behavioral Verification for Reliable LLM-Based Optimization",
+      "reason": "ReLoop structures LLM-based optimisation-problem formulation and verifies it by solver-based parameter perturbation, reaching 100% executable code on Claude Opus 4.6; the contribution is formulation reliability for optimisation modelling, not inference execution.",
+      "source_url": "https://arxiv.org/abs/2602.15983",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T13:00:00+09:00",
+      "last_checked_at": "2026-12-12T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 393
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.14943",
+      "identity_tokens": [
+        "arXiv:2601.14943"
+      ],
+      "title": "State of the Art of LLM-Enabled Interaction with Visualization",
+      "reason": "This is a PRISMA-guided survey of 48 papers on LLM-enabled interaction with data visualisation, classified by domain, task, representation, and modality; a visualisation-interaction survey with no inference-system content.",
+      "source_url": "https://arxiv.org/abs/2601.14943",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T13:00:00+09:00",
+      "last_checked_at": "2026-12-12T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 400
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.08476",
+      "identity_tokens": [
+        "arXiv:2604.08476"
+      ],
+      "title": "Faithful GRPO: Improving Visual Spatial Reasoning in Multimodal Language Models via Constrained Policy Optimization",
+      "reason": "Faithful GRPO is a constrained policy-optimisation training method fixing CoT traces that are inconsistent with final answers in multimodal reasoning models; RL training for reasoning faithfulness, not an inference-system contribution.",
+      "source_url": "https://arxiv.org/abs/2604.08476",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T13:00:00+09:00",
+      "last_checked_at": "2026-12-12T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 402
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.14460",
+      "identity_tokens": [
+        "arXiv:2605.14460"
+      ],
+      "title": "Exploiting LLM Agent Supply Chains via Payload-less Skills",
+      "reason": "The paper shows payload-less third-party skills can induce malicious behaviour in LLM agents through dynamically synthesised content, bypassing code scanners; an agent supply-chain security study, not inference systems.",
+      "source_url": "https://arxiv.org/abs/2605.14460",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T13:00:00+09:00",
+      "last_checked_at": "2026-12-12T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 404
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.07935",
+      "identity_tokens": [
+        "arXiv:2601.07935"
+      ],
+      "title": "Towards Specialized Generalists: A Multi-Task MoE-LoRA Framework for Domain-Specific LLM Adaptation",
+      "reason": "Med-MoE-LoRA routes medical sub-tasks through a multi-task MoE-LoRA adapter to address stability-plasticity and task interference in clinical LLM adaptation; despite the MoE name, it is domain fine-tuning for medicine with no inference-system mechanism.",
+      "source_url": "https://arxiv.org/abs/2601.07935",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T13:00:00+09:00",
+      "last_checked_at": "2026-12-12T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 406
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.06874",
+      "identity_tokens": [
+        "arXiv:2603.06874"
+      ],
+      "title": "LieCraft: A Multi-Agent Framework for Evaluating Deceptive Capabilities in Language Models",
+      "reason": "LieCraft is a multiplayer hidden-role game sandbox for measuring deceptive capabilities of language models over long horizons; a safety evaluation environment only, with no inference-system contribution.",
+      "source_url": "https://arxiv.org/abs/2603.06874",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T13:00:00+09:00",
+      "last_checked_at": "2026-12-12T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 408
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.06231",
+      "identity_tokens": [
+        "arXiv:2604.06231"
+      ],
+      "title": "Automating Database-Native Function Code Synthesis with LLMs",
+      "reason": "The work automates synthesis of database-native function code with LLMs, handling function-unit registration and internal references in database kernels; LLM code generation for database development, not LLM inference systems.",
+      "source_url": "https://arxiv.org/abs/2604.06231",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T13:00:00+09:00",
+      "last_checked_at": "2026-12-12T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 409
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2209.12892",
+      "identity_tokens": [
+        "arXiv:2209.12892"
+      ],
+      "title": "Learning to Learn with Generative Models of Neural Network Checkpoints",
+      "reason": "A conditional diffusion transformer is trained on neural-network checkpoints to generate parameter updates achieving a prompted loss in one step; this is learned optimisation over model weights, unrelated to LLM inference execution.",
+      "source_url": "https://arxiv.org/abs/2209.12892",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T13:00:00+09:00",
+      "last_checked_at": "2026-12-12T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 414
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.15823",
+      "identity_tokens": [
+        "arXiv:2602.15823"
+      ],
+      "title": "CrispEdit: Low-Curvature Projections for Scalable Non-Destructive LLM Editing",
+      "reason": "CrispEdit projects LLM weight edits onto the low-curvature subspace of a capability-loss landscape to avoid corrupting general abilities during model editing; a model-editing algorithm, not an inference-system contribution.",
+      "source_url": "https://arxiv.org/abs/2602.15823",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T13:00:00+09:00",
+      "last_checked_at": "2026-12-12T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 416
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.14643",
+      "identity_tokens": [
+        "arXiv:2603.14643"
+      ],
+      "title": "Argumentation for Explainable and Globally Contestable Decision Support with LLMs",
+      "reason": "ArgEval augments LLMs with computational argumentation so decisions can be explained and globally contested beyond pre-defined binary choices; decision-support explainability work, not inference systems.",
+      "source_url": "https://arxiv.org/abs/2603.14643",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T13:00:00+09:00",
+      "last_checked_at": "2026-12-12T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 417
+    }
+  ],
+  "parent_run_key": "muse-20261212-c1B-r01",
+  "chunk_index": 1,
+  "chunk_count": 3,
+  "source_record_count": 50
+}
