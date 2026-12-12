@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a3500f8b5b554643-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1145/3754598.3754623",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1145/3754598.3754623",
+    "identity_tokens": [
+      "DOI:10.1145/3754598.3754623"
+    ],
+    "reason": "未見のDNNモデルを含むGPU上の並行推論について、ブロック特徴に基づく実行時間予測とスケジューリングを提案しており推論サービングのスケジューリングに直接関わるが、対象は汎用DNNモデルであり、LLMサービングへの適用や評価は要旨で確認できないためborderlineとする。",
+    "first_checked_at": "2026-12-12T22:43:17+00:00",
+    "last_checked_at": "2026-12-12T22:43:17+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Scheduling based on Block Features for Concurrent Inference with Unseen DNN Models on GPU"
+  },
+  "processed_at": "2026-12-12T22:43:17+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a3500f8b5b55",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

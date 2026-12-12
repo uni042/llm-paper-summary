@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a3500f8b5b554643-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/bigdata66926.2025.11401495",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/bigdata66926.2025.11401495",
+    "identity_tokens": [
+      "DOI:10.1109/bigdata66926.2025.11401495"
+    ],
+    "reason": "知識グラフを用いるGraph RAGと小規模言語モデルの組み合わせで不要トリプルを除くfine-tuning手法であり、検索拡張推論のパイプラインには関わるが、手法の中心は学習側の適応であって推論システムの機構ではないためborderlineとする。",
+    "first_checked_at": "2026-12-12T22:43:17+00:00",
+    "last_checked_at": "2026-12-12T22:43:17+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "GRAFT - Graph Retrieval Augmented Generation Fine-Tuning Approach"
+  },
+  "processed_at": "2026-12-12T22:43:17+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a3500f8b5b55",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

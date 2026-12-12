@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d44e09183f28467a-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1061/jccee5.cpeng-6388",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1061/jccee5.cpeng-6388",
+    "identity_tokens": [
+      "DOI:10.1061/jccee5.cpeng-6388"
+    ],
+    "reason": "要旨冒頭が示す本論文固有の内容は「This research introduces a novel method for generating large-scale structural systems from text-based user prompts.」であり、扱うのは「Transformer Hypernetworks for Complex Structural Representation」に関する応用・評価・学習手法・他分野の課題であって、LLM推論の実行機構・メモリ／KVキャッシュ・スケジューリング・デコード等への直接の技術的貢献は要旨に確認できないためunrelatedとする。",
+    "first_checked_at": "2026-12-12T22:43:20+00:00",
+    "last_checked_at": "2026-12-12T22:43:20+00:00",
+    "linked_from": [],
+    "title": "Transformer Hypernetworks for Complex Structural Representation"
+  },
+  "processed_at": "2026-12-12T22:43:20+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d44e09183f28",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a993c47ff464723f-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2609.30734",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2609.30734",
+    "identity_tokens": [
+      "arXiv:2609.30734"
+    ],
+    "reason": "要旨は「Learning What to Skip: Counterfactual Credit Assignment for Efficient Multi-Agent LLM Workflows」について、マルチエージェントLLMワークフローの不要な構成要素の実行を省略して計算を節約する推論時方策だが、対象はエージェントワークフローの制御でありLLM推論実行系への直接貢献は限定的であるため境界とする。",
+    "first_checked_at": "2026-12-12T22:43:18+00:00",
+    "last_checked_at": "2026-12-12T22:43:18+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Learning What to Skip: Counterfactual Credit Assignment for Efficient Multi-Agent LLM Workflows"
+  },
+  "processed_at": "2026-12-12T22:43:18+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a993c47ff464",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

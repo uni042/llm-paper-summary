@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-12T22:33:03+00:00",
-  "record_count": 16080,
+  "updated_at": "2026-12-12T22:43:21+00:00",
+  "record_count": 16101,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -255013,6 +255013,280 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "QCA-RAG: Efficient Retrieval for LLMs via Query Complexity Awareness"
+    },
+    "DOI:10.1145/3705391.3705415": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3705391.3705415",
+      "identity_tokens": [
+        "DOI:10.1145/3705391.3705415"
+      ],
+      "reason": "NVDLAアクセラレータ上での重み圧縮の研究開発であり推論ハードウェアのメモリ削減に関わるが、対象は汎用DNNとNVDLA固有の実装であり、LLM推論への適用は要旨で確認できないためborderlineとする。",
+      "first_checked_at": "2026-12-12T22:43:14+00:00",
+      "last_checked_at": "2026-12-12T22:43:14+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Research and Development of Weight Compression Based on NVDLA"
+    },
+    "DOI:10.52202/085713-3897": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.52202/085713-3897",
+      "identity_tokens": [
+        "DOI:10.52202/085713-3897"
+      ],
+      "reason": "層化によりLM生成の多様性を高める推論時のサンプリング手法SimpleStratを提案しておりデコード過程には関わるが、目的は生成の多様性であり、推論システムの効率・メモリ・スケジューリングへの貢献は要旨で確認できないためborderlineとする。",
+      "first_checked_at": "2026-12-12T22:43:15+00:00",
+      "last_checked_at": "2026-12-12T22:43:15+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "SimpleStrat: Diversifying Language Model Generation with Stratification"
+    },
+    "DOI:10.48550/arxiv.2402.10612": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.48550/arxiv.2402.10612",
+      "identity_tokens": [
+        "DOI:10.48550/arxiv.2402.10612",
+        "arXiv:2402.10612"
+      ],
+      "reason": "幻覚低減のため推論時に検索の要否を適応的に判断するRowenを提案しており検索拡張推論の実行制御には関わるが、目的は事実性であり推論システムの効率化への貢献は要旨で不明瞭なためborderlineとする。",
+      "first_checked_at": "2026-12-12T22:43:15+00:00",
+      "last_checked_at": "2026-12-12T22:43:15+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Retrieve Only When It Needs: Adaptive Retrieval Augmentation for Hallucination Mitigation in Large Language Models"
+    },
+    "arXiv:2606.01782": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.01782",
+      "identity_tokens": [
+        "arXiv:2606.01782"
+      ],
+      "reason": "要旨は「More Efficient LLM Reranking with Whole-Pool, Setwise, Long-Context Language Models」について、長文脈LLMで候補プール全体を一括比較し、再ランキングの逐次LLM呼び出し（推論計算）を大幅に減らす手法だが、対象は再ランキングという特定ワークロードのアルゴリズムであり汎用推論システム機構ではないため境界とする。",
+      "first_checked_at": "2026-12-12T22:43:17+00:00",
+      "last_checked_at": "2026-12-12T22:43:17+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "More Efficient LLM Reranking with Whole-Pool, Setwise, Long-Context Language Models"
+    },
+    "DOI:10.1109/ijcnn60899.2024.10651338": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ijcnn60899.2024.10651338",
+      "identity_tokens": [
+        "DOI:10.1109/ijcnn60899.2024.10651338"
+      ],
+      "reason": "資源制約下での進化的多目的モデル圧縮を扱い推論展開時のメモリ削減に関わるが、対象は汎用機械学習モデルの性能・効率・ロバスト性のバランスであり、LLM推論システムへの具体的な機構は要旨で確認できないためborderlineとする。",
+      "first_checked_at": "2026-12-12T22:43:17+00:00",
+      "last_checked_at": "2026-12-12T22:43:17+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Balancing Performance, Efficiency and Robustness in Open-World Machine Learning via Evolutionary Multi-objective Model Compression"
+    },
+    "DOI:10.1145/3729536": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3729536",
+      "identity_tokens": [
+        "DOI:10.1145/3729536"
+      ],
+      "reason": "encoder-decoderモデルの各層表現を使うlayer-wise multi-view decodingを提案しておりデコード機構には関わるが、目的はNLGの品質向上であり、推論効率・サービングへの貢献は要旨で不明瞭なためborderlineとする。",
+      "first_checked_at": "2026-12-12T22:43:17+00:00",
+      "last_checked_at": "2026-12-12T22:43:17+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Rethinking Natural Language Generation with Layer-Wise Multi-View Decoding"
+    },
+    "DOI:10.1145/3746027.3754503": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3746027.3754503",
+      "identity_tokens": [
+        "DOI:10.1145/3746027.3754503"
+      ],
+      "reason": "学習不要の適応的トークンマージTF-ATMによりViTのトークン削減を行う推論時圧縮手法だが、対象は画像モデルでありLLM推論への適用は要旨で確認できないためborderlineとする。",
+      "first_checked_at": "2026-12-12T22:43:17+00:00",
+      "last_checked_at": "2026-12-12T22:43:17+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "TF-ATM: Training-Free Adaptive Token Merging"
+    },
+    "DOI:10.1109/bigdata66926.2025.11401495": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/bigdata66926.2025.11401495",
+      "identity_tokens": [
+        "DOI:10.1109/bigdata66926.2025.11401495"
+      ],
+      "reason": "知識グラフを用いるGraph RAGと小規模言語モデルの組み合わせで不要トリプルを除くfine-tuning手法であり、検索拡張推論のパイプラインには関わるが、手法の中心は学習側の適応であって推論システムの機構ではないためborderlineとする。",
+      "first_checked_at": "2026-12-12T22:43:17+00:00",
+      "last_checked_at": "2026-12-12T22:43:17+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "GRAFT - Graph Retrieval Augmented Generation Fine-Tuning Approach"
+    },
+    "DOI:10.1109/tcsi.2025.3582278": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tcsi.2025.3582278",
+      "identity_tokens": [
+        "DOI:10.1109/tcsi.2025.3582278"
+      ],
+      "reason": "ReRAMベースのデジタルComputing-in-Memoryエンジンで混合精度の再構成を備えておりエッジAI推論用ハードウェアではあるが、対象は汎用DNNでありLLM推論への直接の適用は要旨で確認できないためborderlineとする。",
+      "first_checked_at": "2026-12-12T22:43:17+00:00",
+      "last_checked_at": "2026-12-12T22:43:17+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Booth-Assisted Mixed-Precision Reconfigurable Digital Computing-in-Memory Engine With Ternary-Input 1T2R ReRAM for Edge AI"
+    },
+    "DOI:10.1145/3748496.3748995": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3748496.3748995",
+      "identity_tokens": [
+        "DOI:10.1145/3748496.3748995"
+      ],
+      "reason": "モバイルネットワーク越しのAI推論についてモデル側とネットワーク側のエネルギー消費を実測・分析する研究で、推論基盤の計測には近いものの、提示されるのは計測手法と分析であり推論機構への技術的貢献は薄いためborderlineとする。",
+      "first_checked_at": "2026-12-12T22:43:17+00:00",
+      "last_checked_at": "2026-12-12T22:43:17+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "E2E energy monitoring for AI inference in mobile networks"
+    },
+    "DOI:10.1145/3754598.3754623": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3754598.3754623",
+      "identity_tokens": [
+        "DOI:10.1145/3754598.3754623"
+      ],
+      "reason": "未見のDNNモデルを含むGPU上の並行推論について、ブロック特徴に基づく実行時間予測とスケジューリングを提案しており推論サービングのスケジューリングに直接関わるが、対象は汎用DNNモデルであり、LLMサービングへの適用や評価は要旨で確認できないためborderlineとする。",
+      "first_checked_at": "2026-12-12T22:43:17+00:00",
+      "last_checked_at": "2026-12-12T22:43:17+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Scheduling based on Block Features for Concurrent Inference with Unseen DNN Models on GPU"
+    },
+    "DOI:10.1109/icise-ie68873.2025.11378874": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icise-ie68873.2025.11378874",
+      "identity_tokens": [
+        "DOI:10.1109/icise-ie68873.2025.11378874"
+      ],
+      "reason": "知識蒸留と類似度プルーニングを組み合わせたモデル圧縮KDSPを提案しており推論の効率化に関わるが、対象は汎用DNNでありLLM推論への適用は要旨で確認できないためborderlineとする。",
+      "first_checked_at": "2026-12-12T22:43:17+00:00",
+      "last_checked_at": "2026-12-12T22:43:17+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Mixed Compression Method of Feature-Based Assistant Knowledge Distillation and Similarity Pruning"
+    },
+    "arXiv:2609.30734": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.30734",
+      "identity_tokens": [
+        "arXiv:2609.30734"
+      ],
+      "reason": "要旨は「Learning What to Skip: Counterfactual Credit Assignment for Efficient Multi-Agent LLM Workflows」について、マルチエージェントLLMワークフローの不要な構成要素の実行を省略して計算を節約する推論時方策だが、対象はエージェントワークフローの制御でありLLM推論実行系への直接貢献は限定的であるため境界とする。",
+      "first_checked_at": "2026-12-12T22:43:18+00:00",
+      "last_checked_at": "2026-12-12T22:43:18+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Learning What to Skip: Counterfactual Credit Assignment for Efficient Multi-Agent LLM Workflows"
+    },
+    "DOI:10.1109/iccad66269.2025.11240809": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iccad66269.2025.11240809",
+      "identity_tokens": [
+        "DOI:10.1109/iccad66269.2025.11240809"
+      ],
+      "reason": "電光子アクセラレータによるDNN推論を対象とするカーボン排出のモデリングツールであり、推論基盤の計測・シミュレーションには近いものの、扱うのは製造・運用カーボンの会計であって推論実行効率そのものへの技術的貢献は間接的で、即Researchの根拠としては弱いためborderlineとする。",
+      "first_checked_at": "2026-12-12T22:43:19+00:00",
+      "last_checked_at": "2026-12-12T22:43:19+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "EPiCarbon: A Carbon Modeling Tool for Electro-Photonic Accelerators"
+    },
+    "DOI:10.1109/isvlsi65124.2025.11130209": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/isvlsi65124.2025.11130209",
+      "identity_tokens": [
+        "DOI:10.1109/isvlsi65124.2025.11130209"
+      ],
+      "reason": "衛星搭載向けに混成モジュール冗長を備えたDNN推論アクセラレータを提案しており推論加速ハードウェアではあるが、対象は汎用DNNと放射線耐性であり、LLM推論への直接の適用は要旨で確認できないためborderlineとする。",
+      "first_checked_at": "2026-12-12T22:43:19+00:00",
+      "last_checked_at": "2026-12-12T22:43:19+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "HMR-NEureka: Hybrid Modular Redundancy DNN Acceleration in Heterogeneous RISC-V SoCs"
+    },
+    "DOI:10.1109/jiot.2024.3507114": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/jiot.2024.3507114",
+      "identity_tokens": [
+        "DOI:10.1109/jiot.2024.3507114"
+      ],
+      "reason": "実データなしで低ビット量子化を行うzero-shot quantizationをIoTデバイス向けに提案しており推論向け量子化ではあるが、対象はIoT向け汎用DNNであり、LLM推論への適用は要旨で確認できないためborderlineとする。",
+      "first_checked_at": "2026-12-12T22:43:19+00:00",
+      "last_checked_at": "2026-12-12T22:43:19+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Low-Bit-Width Zero-Shot Quantization With Soft Feature-Infused Hints for IoT Systems"
+    },
+    "DOI:10.1109/aicas54282.2022.9869896": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/aicas54282.2022.9869896",
+      "identity_tokens": [
+        "DOI:10.1109/aicas54282.2022.9869896"
+      ],
+      "reason": "Metaの推薦モデルDLRMの埋め込み処理を対象とするAxDIMM上のニアメモリ加速器であり、推論処理のメモリ近傍加速ではあるが、対象は推薦モデルのスパース長和演算であってLLM推論ではないためborderlineとする。",
+      "first_checked_at": "2026-12-12T22:43:19+00:00",
+      "last_checked_at": "2026-12-12T22:43:19+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "An Architecture of Sparse Length Sum Accelerator in AxDIMM"
+    },
+    "DOI:10.1145/3658617.3697674": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3658617.3697674",
+      "identity_tokens": [
+        "DOI:10.1145/3658617.3697674"
+      ],
+      "reason": "層ごとのN:Mスパース性を備えたエッジ向けDNN推論加速アーキテクチャSUArchを提案しており推論圧縮・加速に関わるが、対象は汎用DNNのエッジ展開でありLLM推論への直接の適用は要旨で確認できないためborderlineとする。",
+      "first_checked_at": "2026-12-12T22:43:19+00:00",
+      "last_checked_at": "2026-12-12T22:43:19+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "SUArch: Accelerating Layer-wise N:M Sparse Pattern with a Unified Architecture for Deep-learning Edge Device"
+    },
+    "DOI:10.1109/aicas57966.2023.10168649": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/aicas57966.2023.10168649",
+      "identity_tokens": [
+        "DOI:10.1109/aicas57966.2023.10168649"
+      ],
+      "reason": "学習可能な勾配を持つ対称量子化LG-LSQと整数のみハードウェアを提案しており推論向け量子化ではあるが、対象はエッジ向け汎用DNNでありLLM推論への適用は要旨で確認できないためborderlineとする。",
+      "first_checked_at": "2026-12-12T22:43:19+00:00",
+      "last_checked_at": "2026-12-12T22:43:19+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "LG-LSQ: Learned Gradient Linear Symmetric Quantization for Low-Precision Integer Hardware"
+    },
+    "DOI:10.1109/tc.2025.3566863": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tc.2025.3566863",
+      "identity_tokens": [
+        "DOI:10.1109/tc.2025.3566863"
+      ],
+      "reason": "DNN搭載の安全重要システムに対する統計的フォールトインジェクション方法論であり、推論基盤の信頼性評価には近いものの、扱うのは評価方法論であって推論実行機構そのものではないためborderlineとする。",
+      "first_checked_at": "2026-12-12T22:43:19+00:00",
+      "last_checked_at": "2026-12-12T22:43:19+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "An Effective Iterative Statistical Fault Injection Methodology for Deep Neural Networks"
+    },
+    "DOI:10.1109/dsn-s70715.2026.00052": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/dsn-s70715.2026.00052",
+      "identity_tokens": [
+        "DOI:10.1109/dsn-s70715.2026.00052"
+      ],
+      "reason": "LLMプログラムの実行を決定的処理と生成的推論に分離するオーケストレーション基盤ROを提案しており、LLMシステムの実行基盤には関わるが、貢献の中心はマルチエージェント実行の信頼性であり、推論サービング機構への直接の適用は要旨で不明瞭なためborderlineとする。",
+      "first_checked_at": "2026-12-12T22:43:19+00:00",
+      "last_checked_at": "2026-12-12T22:43:19+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "RO: Reliable Orchestration of LLM Programs via Deterministic-Generative Separation"
     }
   }
 }
