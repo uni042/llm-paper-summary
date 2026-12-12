@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（196本）
+## 自動生成の論文一覧（199本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -95,6 +95,10 @@
 - **2026-07 · [HeteroMosaic: Exposing and Exploiting Heterogeneous Execution Opportunities for Energy-Efficient Edge LLM Inference](2026-2607.12839-heteromosaic-exposing-and-exploiting-heterogeneous-execution-opportuniti.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   近年の端末向けシステムオンチップ（SoC）には、CPU、内蔵画像処理装置（integrated GPU、iGPU）、神経処理装置（NPU）が同居し、同じ主記憶を共有するものがある。原著はAMD Ryzen AIの3機種を用いて、事前充填（プリフィル）で内蔵GPU単独比の平均速度向上率をそれぞれ約2.30倍、1.50倍、1.17倍と報告する。
+
+- **2026-06 · [Spike-Aware INT8 Execution for Spiking Language Models on Commodity CPUs](2026-2606.03026-spike-aware-int8-execution-for-spiking-language-models-on-commodity-cpus.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  874Mスパイキング言語モデル向けに、二値スパイク射影は列優先INT8の乗算なし整数加算、連続射影は行優先内積へ分離するC++/AVX2ランタイムを実装し、汎用CPU（Ryzen 7 5800X）でFP32比2.37倍・4スレッド47.90 トークン/sを達成しINT4展開劣化やARM実測電力の限界も検証した。
 
 - **2026-06 · [Multi-Objective Structured Pruning of LLMs for Latency and Model Size Optimization](2026-2607.22583-multi-objective-structured-pruning-of-llms-for-latency-and-model-size-op.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -222,6 +226,10 @@
   実装：[✓](https://anonymous.4open.science/r/ThermE-codebase-D37B/) ・ リポジトリ内被引用：0  
   候補操作の発熱を事前に見積もり、熱余裕を予測して周波数設定とトークン上限を不確実さ込みで選ぶことで、共有冷却のエッジSoC上でvLLM比で最初のトークンまでの時間を40.55パーセント減らし、品質目標違反率を5.70パーセントまで下げた実行系の研究。
 
+- **2026-09 · [SymbolicLight V2: Hybrid Neuromorphic Architecture and Sparse Execution for Low-Energy Language Inference](2026-2609.09772-symboliclight-v2-hybrid-neuromorphic-architecture-and-sparse-execution-f.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  事象スパース化と連続状態を融合した194M言語モデル SymbolicLight V2 をAlveo U50C FPGAとROCK 5T ARM上で実行し、アクティブ重み行ギャザーと有効KV状態のみの転送によりU50Cで643.2 トークン/s・27.6%省電力化（RTX 5090 FP32比89.1%省電力）を達成…
+
 - **2026-09 · [Shallow to Deep: Aligning Token Pruning with Stage-wise Roles in LVLMs](2026-2609.25635-shallow-to-deep-aligning-token-pruning-with-stage-wise-roles-in-lvlms.md)**  
   実装：[✓](https://github.com/Twilight03/STD) ・ リポジトリ内被引用：0  
   ビジョンエンコーダの浅層はエッジ検出、中層は対象認識、深層は意味集約という役割の違いに合わせ、浅層は高周波スペクトル、中層は平滑化した注意、深層は安定局面でのみ発火する条件で視覚トークンを段階的に捨てることで、トークン94.4%削減でも精度を保ちプリフィルを3.9倍速くする学習不要の枝刈り枠組み。
@@ -333,10 +341,6 @@
 - **2026-06 · [Ternary Mamba: Grouped Quantization-Aware Training of W1.58A16 State Space Models](2026-2606.18114-ternary-mamba-grouped-quantization-aware-training-of-w1-58a16-state-spac.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   学習済みMamba-2 1.3Bへグループ単位の三値量子化対応学習と知識蒸留を適用し、わずか1億トークン規模の追加学習で重みを3.61倍圧縮してゼロからの二値学習にほぼ並ぶ精度へ届かせ、学習可能スケールによるゼロ比率崩壊と事後補正の不転移を明らかにした研究。
-
-- **2026-06 · [Spike-Aware INT8 Execution for Spiking Language Models on Commodity CPUs](2026-2606.03026-spike-aware-int8-execution-for-spiking-language-models-on-commodity-cpus.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  874Mスパイキング言語モデル向けに、二値スパイク射影は列優先INT8の乗算なし整数加算、連続射影は行優先内積へ分離するC++/AVX2ランタイムを実装し、汎用CPU（Ryzen 7 5800X）でFP32比2.37倍・4スレッド47.90 トークン/sを達成しINT4展開劣化やARM実測電力の限界も検証した。
 
 - **2026-06 · [MawForge: Memory-Bounded Expert Materialization for Local Mixture-of-Experts Inference](2026-2607.09686-mawforge-memory-bounded-expert-materialization.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -469,6 +473,10 @@
 - **2026-01 · [Performance Modeling & Mapping of LLM Inference on Heterogeneous Vectorized CGRAs](2026-c2dfdc370fc8-performance-modeling-mapping-of-llm-inference-on-heterogeneous-vectorize.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   CGRAへLLM推論を載せるための、誤差0.9%の解析的性能モデルとマッピング基盤。処理要素数やベクトルサイズの設計空間を高速に探索でき、ワットあたり性能で関連研究の1.8倍から2.8倍を示した。
+
+- **2026-01 · [Peek2: Regex-free Byte-level Byte-Pair Encoding Pretokenizer for LLM Inference on Edge Devices](2026-2601.05833-peek2-regex-free-byte-level-byte-pair-encoding-pretokenizer-for-llm-infe.md)**  
+  実装：[✓](https://github.com/omegacoleman/tokenizers_peek2) ・ リポジトリ内被引用：0  
+  cl100k系BPEプリトークナイザを7カテゴリの2文字先読み（7×7テーブル索引）と専用分岐関数に置換して正規表現を排除し、線形時間 O(n)・定数メモリ O(1) で100%のバグ互換出力を保ったまま、単体スループットを最大2.48倍、BPE全体スループットを最大1.14倍向上させた。
 
 - **2026-01 · [Advancing Model Refinement: Muon-Optimized Distillation and Quantization for LLM Deployment](2026-2601.09865-advancing-model-refinement-muon-optimized-distillation-and-quantization-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -635,6 +643,10 @@
 - **2025-11 · [DisCEdge: Distributed Context Management for Large Language Models at the Edge](2025-2511.22599-discedge-distributed-context-management-for-large-language-models-at-the.md)**  
   実装：[✓](https://github.com/ChaosRez/llm-context-management) ・ リポジトリ内被引用：0  
   会話文脈をトークン列としてエッジノード間に複製し、ターンカウンタで版を照合して整合性を保つ分散文脈管理 DisCEdge を実装し、生テキスト方式より応答の中央値を最大14.46パーセント短縮し、クライアント保持方式より要求サイズの中央値を90パーセント減らした実機研究。
+
+- **2025-10 · [zFLoRA: Zero-Latency Fused Low-Rank Adapters](2025-2510.25784-zflora-zero-latency-fused-low-rank-adapters.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  Transformerブロック内で後方・前方低ランクアダプタの順序を反転配置してMHA-FFN跨ぎ融合を行い、毎層の入力拡張・出力加算マージやRoPE破壊を排した単一GEMM実行により、18タスクでLoRA同等精度を保ちつつH100（vLLM）とS25+ NPU上で実質ゼロ遅延を実現した。
 
 - **2025-10 · [ShishuLM: Achieving Optimal and Efficient Parameterization with Low Attention Transformer Models](2025-2510.13860-shishulm-achieving-optimal-and-efficient-parameterization-with-low-atten.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

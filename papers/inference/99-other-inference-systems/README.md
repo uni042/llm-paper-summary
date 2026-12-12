@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（1063本）
+## 自動生成の論文一覧（1066本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -737,6 +737,10 @@
 - **2026-11 · [AdaAlloc: Adaptive Visual Token Allocation for Long-Video Question Answering](2026-2611.09092-adaalloc-adaptive-visual-token-allocation-for-long-video-question-answer.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   長尺動画QAをフレーム選択ではなく固定視覚トークン予算の配分問題として解くAdaAlloc。全体概要から配分ポリシーを計画し、時間的グラウンディングと時間メモリの精緻化で局所証拠の置き場所を決め、同一予算の一様サンプリングを最大10.5ポイント上回った。学習不要で既存モデルへ後付けできる一方、実行時間は2.3〜2.5倍になる。
+
+- **2026-10 · [zip2zip++: Towards Inference-Time Token Compression with Minimal Quality Loss](2026-2610.13605-zip2zip-towards-inference-time-token-compression-with-minimal-quality-lo.md)**  
+  実装：[✓](https://github.com/epfl-dlab/zip2zip-plus-plus) ・ リポジトリ内被引用：0  
+  推論時LZW動的トークン圧縮 zip2zip の品質劣化要因を解剖し、入出力分離・恒等初期化ハイパーエンコーダ、サイズ認識RoPE、数字保護・脱同期回復機能付きフォールトトレラントLZW、およびマルチビューPPL評価からなる zip2zip++ を提案して、圧縮率を維持したまま全評価コーパスのPPL改善とGSM8K等の推論精度の大幅回復を実現した。
 
 - **2026-10 · [YANchor-4B: Effective Long-Horizon Reasoning in O(N) Time with O(1) Memory](2026-2610.10118-yanchor-4b-effective-long-horizon-reasoning-in-o-n-time-with-o-1-memory.md)**  
   実装：[✓](https://github.com/RocoreMatrix/YANchor) ・ リポジトリ内被引用：0  
@@ -1866,6 +1870,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   文脈窓が2倍になるとワットあたりトークンが半分になる1/W則を解析的に導き、文脈長ルーティングがGPU世代交代より大きな省エネ手段であり、両者の利得が乗算で重なることを示す分析研究。
 
+- **2026-03 · [TAMI-MPC:Trusted Acceleration of Minimal-Interaction MPC for Efficient Nonlinear Inference](2026-2603.24861-tami-mpc-trusted-acceleration-of-minimal-interaction-mpc-for-efficient-n.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  オフライン乱数生成のみをTEE同期シードへ隔離し、リーフ比較と多項式ツリーマージを各1オンラインラウンド・通信量8分の1へ削減した上、FPGAパイプラインCRHとパック多項式実行を組み合わせることで、モバイル網上のMPC推論をResNet-50で最大4.86倍、BERT-baseで最大7.44倍高速化した。
+
 - **2026-03 · [Suffix-Constrained Greedy Search Algorithms for Causal Language Models](2026-2603.01243-suffix-constrained-greedy-search-algorithms-for-causal-language-models.md)**  
   実装：[✓](https://github.com/ayoubhammal/suffix-constrained-generation) ・ リポジトリ内被引用：0  
   出力の末尾だけを文法で縛る接尾辞制約生成を定式化し、最大2本の仮説で済む貪欲探索により、自由な推論を保ったまま最終回答の書式を保証できることを示した。
@@ -2712,6 +2720,10 @@
   実装：✓ ・ リポジトリ内被引用：1  
   活性値の次元ごとの重要度を勾配で測り、重要度で重み付けした活性値共分散行列の固有ベクトルを再構成基底とする低ランク圧縮で、従来法より最大48.6パーセント大きなサイズ削減を同精度で達成し、同精度ではスループット最大35パーセント増とメモリ最大41パーセント減を示した研究。
 
+- **2025-06 · [zip2zip: Inference-Time Adaptive Tokenization via Online Compression](2025-2506.01084-zip2zip-inference-time-adaptive-tokenization-via-online-compression.md)**  
+  実装：[✓](https://github.com/epfl-dlab/zip2zip) ・ リポジトリ内被引用：1  
+  推論中にLZW圧縮で繰り返し現れるトークン列を新しいハイパートークンへまとめ、その埋め込みをその場で計算して入出力の両方で使うことで、固定語彙を文脈へ適応させ、トークン数を15%から40%減らして生成を高速化した。
+
 - **2025-06 · [SparseSSM: Efficient Selective Structured State Space Models Can Be Pruned in One-Shot](2025-2506.09613-sparsessm-efficient-selective-structured-state-space-models-can-be-prune.md)**  
   実装：[✓](https://github.com/CFinTech/SparseSSM) ・ リポジトリ内被引用：1  
   入力依存の離散化係数と、系列の全時刻で使い回す状態遷移パラメータが組み合わさるため、通常の線形層向け剪定手法を状態遷移重みにそのまま適用すると、削除してよい状態を見誤りやすい。正式版の要旨は、SSM重み50%を微調整なしで削除した際の品質低下が「限定的」であると説明する。
@@ -3208,10 +3220,6 @@
   実装：✓ ・ リポジトリ内被引用：0  
   LLMの量子化方式は、重み・活性値の精度だけでなく、外れ値をならす前処理、量子化後の誤差補償、対称・非対称、チャネル・グループ粒度、スケールの表現形式などを組み合わせている。さらにRTX 4090のINT4はプリフィルを約2倍高速化するが、バッチ1のデコードはBF16より遅い。
 
-- **2025-06 · [zip2zip: Inference-Time Adaptive Tokenization via Online Compression](2025-2506.01084-zip2zip-inference-time-adaptive-tokenization-via-online-compression.md)**  
-  実装：[✓](https://github.com/epfl-dlab/zip2zip) ・ リポジトリ内被引用：0  
-  推論中にLZW圧縮で繰り返し現れるトークン列を新しいハイパートークンへまとめ、その埋め込みをその場で計算して入出力の両方で使うことで、固定語彙を文脈へ適応させ、トークン数を15%から40%減らして生成を高速化した。
-
 - **2025-06 · [Routing Mamba: Scaling State Space Models with Mixture-of-Experts Projection](2025-2506.18145-routing-mamba-scaling-state-space-models-with-mixture-of-experts-project.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   著者らは115Mから10B総パラメータまでの構成、Mamba、Mamba2、Gated DeltaNet、注意機構とのハイブリッドであるSambaを評価する。
@@ -3235,6 +3243,10 @@
 - **2025-06 · [Hardware Accelerator for Approximation-Based Softmax and Layer Normalization in Transformers](2025-02de92d76b9a-hardware-accelerator-for-approximation-based-softmax-and-layer-normaliza.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   Softmaxの指数を区分線形近似、LayerNormの平方根をニュートン・ラフソン反復で近似し、逐次実行に着目してデータパスを共有する統合FPGAアクセラレータは、分類精度の低下1%以内でSoftmaxを最大7.6倍、LayerNormを最大2.0倍高速化する。
+
+- **2025-06 · [FZOO: Fast Zeroth-Order Optimizer for Fine-Tuning Large Language Models towards Adam-Scale Speed](2025-2506.09034-fzoo-fast-zeroth-order-optimizer-for-fine-tuning-large-language-models-t.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  バッチ内片側損失の標準偏差でステップサイズを適応正規化する更新規則（Normalized-SGD等価）とラデマッハー（±1）並列バッチ順伝播を組み合わせることで、推論と同等の省メモリ予算（1×M）のままMeZO比最大18倍の順伝播回数削減と精度向上を同時達成した。
 
 - **2025-06 · [Fast on the Easy, Deep on the Hard: Efficient Reasoning via Powered Length Penalty](2025-2506.10446-fast-on-the-easy-deep-on-the-hard-efficient-reasoning-via-powered-length.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -3467,7 +3479,7 @@
   Moshiは、音声認識、テキストLLM、音声合成を順番に実行する音声対話システムを、入力音声を聞きながら出力音声を生成する全二重の音声言語モデルへ置き換える研究である。音声質問応答の零例評価では、MoshiがWeb Questions 26.6%、LLaMA Questions 62.3%、音声版TriviaQA 22.8%の正答率を示した。
 
 - **2024-11 · [XGrammar: Flexible and Efficient Structured Generation Engine for Large Language Models](2024-2411.15100-xgrammar-flexible-and-efficient-structured-generation-engine-for-large-l.md)**  
-  実装：[✓](https://github.com/mlc-ai/xgrammar) ・ リポジトリ内被引用：20  
+  実装：[✓](https://github.com/mlc-ai/xgrammar) ・ リポジトリ内被引用：21  
   構造化生成の文法チェックを高速化するため、語彙を事前検査できるトークンと実行時検査が必要なトークンに分け、前者はマスクをキャッシュし、後者は永続スタックで処理し、文法計算をGPU推論と重ねるエンジン。既存ライブラリより最大で100倍以上速く、サービング全体ではほぼゼロの追加コストになった。
 
 - **2024-04 · [LongVLM: Efficient Long Video Understanding via Large Language Models](2024-2404.03384-longvlm-efficient-long-video-understanding-via-large-language-models.md)**  
@@ -3925,7 +3937,7 @@
   Skeleton-of-Thought（SoT）はモデル内部の注意カーネルを変えず、回答を「骨格作成」と「各項目の独立展開」に分解して、後半を並列実行する。高速化の源泉は総トークン数を必ず減らすことではなく、長い1本の逐次デコードを複数の短いデコードへ分け、クリティカルパスを短くする点にある。
 
 - **2023-07 · [Efficient Guided Generation for Large Language Models](2023-2307.09702-efficient-guided-generation-for-large-language-models.md)**  
-  実装：[✓](https://github.com/dottxt-ai/outlines) ・ リポジトリ内被引用：35  
+  実装：[✓](https://github.com/dottxt-ai/outlines) ・ リポジトリ内被引用：36  
   従来方式は、各生成ステップで語彙中のN個のトークン文字列を照合し、現在の部分出力に続けてよいかを調べるため、制約判定が少なくとも語彙数に比例する。
 
 - **2023-12 · [Honeybee: Locality-enhanced Projector for Multimodal LLM](2023-2312.06742-honeybee-locality-enhanced-projector-for-multimodal-llm.md)**  

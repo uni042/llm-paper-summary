@@ -5,7 +5,7 @@
 MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり、この系統では主にTransformer本体の実行深度や処理対象tokenを動的に変える。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（283本）
+## 自動生成の論文一覧（285本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/04-conditional-computation/)
 
@@ -448,6 +448,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
   実装：✓ ・ リポジトリ内被引用：0  
   SepPruneはVLMの画像トークン直後に置かれるmodality separatorを単一queryとして用い、視覚トークンのkeyとの内積から重要度を線形時間で推定してLLM プリフィル前に削減する学習不要手法。
 
+- **2026-07 · [Sensitivity-Aware Thresholding and Token Routing for Activation Sparsification in Large Language Models](2026-2607.08991-sensitivity-aware-thresholding-and-token-routing-for-activation-sparsifi.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  Gated-MLPの活性化閾値をパーセンタイルではなく層別MLP出力歪み予算で決める SATS と、トークンIDのルックアップテーブルだけで密パス/スパースパスを動的に切り替える軽量トークンルーティングを提案し、Llama 3.1 8BおよびQwen 3 8Bで静的スパースを上回る品質・速度トレードオフを実現した。
+
 - **2026-07 · [SelectInfer: Selective Neuron Loading and Computation for On-Device LLMs](2026-2607.18081-selectinfer-selective-neuron-loading-and-computation-for-on-device-llms.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   オフラインで重要FFNニューロンを選別して必要分だけロードし、入力ごとの活性で計算対象も絞ることで、端末LLMのメモリ量と計算量を独立に調整する方式。
@@ -463,6 +467,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
 - **2026-07 · [Per-Token Fixed-Point Convergence in Depth-Recurrent Transformers](2026-2607.14427-per-token-fixed-point-convergence-in-depth-recurrent-transformers.md)**  
   実装：[✓](https://github.com/jlognn/depth-recurrent-convergence) ・ リポジトリ内被引用：0  
   深さ再帰型トランスフォーマーの再帰状態がトークンごとに異なる深さで不動点へ収束することを直接測定し、収束を読み取る学習不要の終了規則が一様深さの品質を平均深さ38パーセント減で達成した研究。
+
+- **2026-07 · [Penelope: Localized Latent Recurrence for Efficient Structured Reasoning](2026-2607.25915-penelope-localized-latent-recurrence-for-efficient-structured-reasoning.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  下位デコーダ接頭辞を1回のみ実行してプロンプトKVキャッシュを固定し、選択した出力側5層区間だけで時間変調GRU記憶と読出し状態を反復精緻化する局所潜在推論 Penelope を提案し、Coconutと同等精度のままDeep ListOpsやPrOntoQA等の実測レイテンシを33.3〜55.8%削減した。
 
 - **2026-07 · [PCA: Persistence-Aware Compression and Aggregation for Fast Video Large Language Models](2026-2607.22726-pca-persistence-aware-compression-and-aggregation-for-fast-video-large-l.md)**  
   実装：[✓](https://github.com/Heisenberg10110/PCA) ・ リポジトリ内被引用：0  

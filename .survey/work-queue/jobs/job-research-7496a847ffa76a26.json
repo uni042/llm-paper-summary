@@ -35,10 +35,15 @@
   "selection_reason": "MLIRベースのLLMコンパイル手法で、高水準グラフ方言TopOpから量子化・層グループ・メモリレイアウトを持つハードウェア方言TpuOpへ段階的に下げ、各Transformer層をprefill／prefill_kv（履歴KVキャッシュ付き）等の静的コンパイル段階に分割して自己回帰推論ループをオンチップメモリ制約下でスケジューリングする。推論コンパイラとKVキャッシュ処理への直接の技術的貢献がabstractで具体的に確認できるためacceptとした。",
   "semantic_scholar_id": "53774513e6ee8e95b3cdc0b18c0a0df67cdc2533",
   "source_url": "https://arxiv.org/abs/2607.15865",
-  "status": "ready",
+  "status": "superseded",
   "title": "An MLIR-Based Compilation Method for Large Language Models",
   "type": "research",
   "venue": "arXiv.org",
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-12T17:59:18+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/09-kernel-runtime-compilation/2026-2607.15865-an-mlir-based-compilation-method-for-large-language-models.md",
+  "represented_canonical_id": "arXiv:2607.15865",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }
