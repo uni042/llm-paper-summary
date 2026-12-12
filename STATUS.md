@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-12-13 03:06:20 JST**
+> 自動生成: **2026-12-13 05:55:17 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -13,8 +13,8 @@
 |---|---:|
 | 収録候補論文数 | **2299** |
 | 未claim Research job | **2299** |
-| 直近24hのResearch処理完了 | **19** |
-| 最終Research処理完了 | **12-13 03:05:00 JST** |
+| 直近24hのResearch処理完了 | **21** |
+| 最終Research処理完了 | **12-13 03:15:00 JST** |
 | 最終Discovery探索完了 | **12-13 02:58:41 JST** |
 | 整合性異常 | **0** |
 
@@ -116,7 +116,7 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **12-12 21:33:08 JST（5時間33分前）** |
+| 最終maintenance完了 | **12-12 21:33:08 JST（8時間22分前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |
@@ -136,16 +136,16 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | 指標 | 現在値 |
 |---|---:|
-| 直近6hのResearch完了 | **19** |
-| 直近6hのDiscovery run | **68** |
-| 直近6hのDiscovery本文確認・分類 | **1185** |
-| 最終Research完了 | **12-13 03:05:00 JST** |
+| 直近6hのResearch完了 | **21** |
+| 直近6hのDiscovery run | **4** |
+| 直近6hのDiscovery本文確認・分類 | **69** |
+| 最終Research完了 | **12-13 03:15:00 JST** |
 | 最終Discovery完了 | **12-13 02:58:41 JST** |
 
 ### 最新Library-first run
 
-- Research: **12-13 03:05:00 JST** / worker — / run antigravity-20261213-0235-r01 / 成果 **19件**
-  - evidence: .survey/import-inbox/results/research/2026-2606.09879-operator-fusion-for-llm-inference-on-the-tensix-architecture.json
+- Research: **12-13 03:15:00 JST** / worker — / run antigravity-20261213-0235-r01 / 成果 **21件**
+  - evidence: .survey/import-inbox/results/research/2026-2607.25915-penelope-localized-latent-recurrence-for-efficient-structured-reasoning.json
 - Discovery: **12-13 02:58:41 JST** / worker antigravity-local / run antigravity-20261213-0235-r01::chunk-0001-of-0004
   - 本文確認・分類 **20件** / accept **18件** / unrelated+borderline **2件**
   - evidence: .survey/import-inbox/results/discovery/discovery-20261213-0235-antigravity-r01--chunk-0001-of-0004.json
