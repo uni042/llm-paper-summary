@@ -1,0 +1,314 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261213-discB-r01::chunk-0002-of-0003",
+  "reference_main_sha": "e2340e0b714f39bbcca565e60a769c89798a6344",
+  "record_count": 20,
+  "records": [
+    {
+      "canonical_id": "DOI:10.1109/ICC51166.2024.10622688",
+      "identity_tokens": [
+        "DOI:10.1109/ICC51166.2024.10622688"
+      ],
+      "title": "Latency-minimizing Semantic Communication with Dynamic Model Partitioning",
+      "source_url": "https://doi.org/10.1109/ICC51166.2024.10622688",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 136,
+      "classification": "borderline",
+      "reason": "配備後に固定された意味通信のエンコーダ／デコーダが計算資源と帯域の変動に適応できない問題に対し、モデル分割点を動的に変える分割学習型の意味通信で端末間レイテンシを最小化する研究は、分割推論・オフロードの機構と関連するが、対象は意味通信システムでありLLM推論への適用はないためborderlineとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.1145/3630047.3630189",
+      "identity_tokens": [
+        "DOI:10.1145/3630047.3630189"
+      ],
+      "title": "Poster: Adaptive In-Network Inference using Early-Exits",
+      "source_url": "https://doi.org/10.1145/3630047.3630189",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 140,
+      "classification": "borderline",
+      "reason": "プログラマブルデータプレーン上のネットワーク内推論で精度と処理コストのバランスを取るため、各層末の信頼度で早期終了を発動する方式をBMv2スイッチへ実装したポスターは推論実行の早期終了機構と関連するが、対象は汎用DNNのネットワーク内推論でありLLM推論の検証はないためborderlineとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.1109/ACCESS.2026.3700058",
+      "identity_tokens": [
+        "DOI:10.1109/ACCESS.2026.3700058"
+      ],
+      "title": "Computation and Complexity-Aware DNN Accelerators: Architectures, Dataflows, and Design Trade-Offs",
+      "source_url": "https://doi.org/10.1109/ACCESS.2026.3700058",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 145,
+      "classification": "borderline",
+      "reason": "計算量と複雑度を意識したDNNアクセラレータのアーキテクチャ・データフロー・メモリ階層を体系化したサーベイは推論ハードウェア設計の知見として関連するが、対象は汎用DNNアクセラレータ全般でありLLM推論固有の機構や実測を扱うものではないためborderlineとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.1145/3573834.3574482",
+      "identity_tokens": [
+        "DOI:10.1145/3573834.3574482"
+      ],
+      "title": "BERT Model Compression With Decoupled Knowledge Distillation And Representation Learning",
+      "source_url": "https://doi.org/10.1145/3573834.3574482",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 153,
+      "classification": "borderline",
+      "reason": "BERTのパラメータ数と学習コストが配備を妨げる問題に対し、分離知識蒸留と表現学習で軽量学生モデルへ圧縮し大規模モデルの98.9%の性能を保持する手法はモデル圧縮による推論コスト削減と関連するが、対象はBERT級モデルであり現在のLLMサービングでの検証はないためborderlineとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.1109/FPL68686.2025.00026",
+      "identity_tokens": [
+        "DOI:10.1109/FPL68686.2025.00026"
+      ],
+      "title": "F2Opt: Novel Fine-Tuning and Folding Algorithms for FPGA-Based DNN Accelerators",
+      "source_url": "https://doi.org/10.1109/FPL68686.2025.00026",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 162,
+      "classification": "borderline",
+      "reason": "FPGA上の量子化DNN推論で再合成なしの微調整ができず折り畳みでパディングが無駄になる問題に対し、ハードウェア内ループの進化最適化EvoHILと折り畳み最適化Aoptでスループット33.2%改善等を示す研究は推論アクセラレータ最適化と関連するが、対象は汎用DNN／BCNNでありLLM推論での検証はないためborderlineとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.1109/ICFPT67023.2025.00054",
+      "identity_tokens": [
+        "DOI:10.1109/ICFPT67023.2025.00054"
+      ],
+      "title": "An Efficient SRAM Architecture for Transposed and Non-Transposed Memory Access",
+      "source_url": "https://doi.org/10.1109/ICFPT67023.2025.00054",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 166,
+      "classification": "accept",
+      "reason": "LLM推論の行列積では転置・非転置の両アクセスが必要でオンチップ転置が高コストな問題に対し、追加レイテンシなしに両アクセスを支えるMatrix SRAMアーキテクチャを提案し、LLaMA-3 8Bの推論過程でレイテンシ33.7%・LUT／BRAM使用量約1/3を実測しているため、LLM推論のメモリアクセス機構への直接貢献としてacceptとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.1109/IMCEC55388.2022.10019820",
+      "identity_tokens": [
+        "DOI:10.1109/IMCEC55388.2022.10019820"
+      ],
+      "title": "Analysis of Resources Scheduling for DL Workloads on Multi-tenant GPU Clusters",
+      "source_url": "https://doi.org/10.1109/IMCEC55388.2022.10019820",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 170,
+      "classification": "borderline",
+      "reason": "マルチテナントGPUクラスタのDLジョブスケジューラとスケジューリング枠組みの発展を整理し、局所性制約と共有資源競合を今後の焦点とするレビューはGPUクラスタ資源管理と関連するが、対象は学習ジョブのスケジューリングであり推論サービングの要求は扱われていないためborderlineとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.1145/3649153.3649196",
+      "identity_tokens": [
+        "DOI:10.1145/3649153.3649196"
+      ],
+      "title": "DNNOPT: A Framework for Efficiently Selecting On-chip Memory Loop Optimizations of DNN Accelerators",
+      "source_url": "https://doi.org/10.1145/3649153.3649196",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 179,
+      "classification": "borderline",
+      "reason": "DNNアクセラレータのオンチップメモリ利用率が低い問題に対し、ループ順序とブロッキングの選択を解析モデルと探索剪定で最適化しCNNとTransformerで性能1.8倍・エネルギー50%改善を示すDNNOPTは推論カーネルのコンパイラ最適化と関連するが、対象は汎用アクセラレータでありLLMワークロード固有の評価は中心ではないためborderlineとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.22161/ijaems.116.2",
+      "identity_tokens": [
+        "DOI:10.22161/ijaems.116.2"
+      ],
+      "title": "Research on Recovery under Pruning Degeneration Using LoRA Technology",
+      "source_url": "https://doi.org/10.22161/ijaems.116.2",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 183,
+      "classification": "borderline",
+      "reason": "剪定で失われた性能の回復にLoRAを使う枠組みで、3種の剪定基準をCIFAR-10で統制比較した研究はモデル圧縮と推論コスト削減と関連するが、対象はCNN画像分類でありLLM推論への適用は示されていないためborderlineとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.1109/TKDE.2022.3220683",
+      "identity_tokens": [
+        "DOI:10.1109/TKDE.2022.3220683"
+      ],
+      "title": "Deep Learning for Approximate Nearest Neighbour Search: A Survey and Future Directions",
+      "source_url": "https://doi.org/10.1109/TKDE.2022.3220683",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 278,
+      "classification": "borderline",
+      "reason": "深層学習による近似最近傍探索（学習型インデックスと学習型探索）を体系化したサーベイは、LLMのRAGを支えるベクトル検索基盤と関連するが、対象は検索インデックスのアルゴリズムでありLLM推論実行機構そのものではないためborderlineとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.18653/v1/2026.eacl-srw.49",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2026.eacl-srw.49"
+      ],
+      "title": "Efficient Low-Resource Language Models Using Tokenizer Transfer",
+      "source_url": "https://doi.org/10.18653/v1/2026.eacl-srw.49",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 306,
+      "classification": "borderline",
+      "reason": "低資源言語の言語モデル学習でデータ不足と計算コストが課題になる問題に対し、事前学習モデルへトークナイザを再学習なしで移すtokenizer transferを統制評価した研究はモデル適応の計算効率と関連するが、対象は学習・適応フェーズであり推論実行の効率化ではないためborderlineとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.18653/v1/2026.acl-srw.126",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2026.acl-srw.126"
+      ],
+      "title": "Continuous Context Sampling Allows Extending Diversity Boundaries of Large Language Models",
+      "source_url": "https://doi.org/10.18653/v1/2026.acl-srw.126",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 358,
+      "classification": "unrelated",
+      "reason": "要旨は「Starting from the observation that conditioning a poetry-writing prompt with a pancake recipe leads an LLM to 」という内容であり、扱う課題・手法は当該分野固有のもので、LLM推論システムの実行機構・配信・メモリ管理への直接的な技術貢献は要旨に確認できないためunrelatedとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.1145/3417313.3429381",
+      "identity_tokens": [
+        "DOI:10.1145/3417313.3429381"
+      ],
+      "title": "Understanding the Impact of Dynamic Channel Pruning on Conditionally Parameterized Convolutions",
+      "source_url": "https://doi.org/10.1145/3417313.3429381",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 124,
+      "classification": "borderline",
+      "reason": "条件付き実行FBSの積極的剪定で精度が落ちる問題を、入力依存の専門フィルタを生成するCondConvの置換で補い計算コスト47.2%削減を示した研究は動的推論の機構と関連するが、対象はCIFAR-10の小型CNNでありLLM推論への適用はないためborderlineとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.23919/DATE64628.2025.10992756",
+      "identity_tokens": [
+        "DOI:10.23919/DATE64628.2025.10992756"
+      ],
+      "title": "SparSynergy: Unlocking Flexible and Efficient DNN Acceleration Through Multi-Level Sparsity",
+      "source_url": "https://doi.org/10.23919/DATE64628.2025.10992756",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 132,
+      "classification": "borderline",
+      "reason": "値レベルとビットレベルの二重スパース性を統一形式と協調設計ハードウェアで活かし、テンソルコア比でエネルギ遅延積を幾何平均5.38倍改善するSparSynergyは推論アクセラレータと関連するが、対象は汎用DNNでありLLM推論固有の検証はないためborderlineとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.1109/ICDSAAI65575.2025.11011627",
+      "identity_tokens": [
+        "DOI:10.1109/ICDSAAI65575.2025.11011627"
+      ],
+      "title": "A Comprehensive Review of Low-Rank Decomposition Techniques for Parameter Efficient Fine-Tuning",
+      "source_url": "https://doi.org/10.1109/ICDSAAI65575.2025.11011627",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 136,
+      "classification": "borderline",
+      "reason": "LoRAをはじめとする低ランク分解によるパラメータ効率微調整の手法群を長所・限界とともに整理したレビューは、微調整済みモデルの配備と関連するが、対象は学習時のパラメータ削減であり推論実行の効率化機構ではないためborderlineとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.1145/3725783.3764394",
+      "identity_tokens": [
+        "DOI:10.1145/3725783.3764394"
+      ],
+      "title": "Indispensable CPU-centric Checkpointing for GPUs",
+      "source_url": "https://doi.org/10.1145/3725783.3764394",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 153,
+      "classification": "borderline",
+      "reason": "GPU学習のチェックポイント保存が学習を止める問題でGPUDirect Storageの実運用制約を分析し、CPU中心チェックポイントの単一コピー最適化を提案する研究は学習基盤のI/O効率と関連するが、対象は学習工程であり推論システムの対象外のためborderlineとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.1109/GLOBECOM59602.2025.11431780",
+      "identity_tokens": [
+        "DOI:10.1109/GLOBECOM59602.2025.11431780"
+      ],
+      "title": "ChAMP: Optimizing Collaborative Inference with Chunking Adaptive Mixed Parallelism",
+      "source_url": "https://doi.org/10.1109/GLOBECOM59602.2025.11431780",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 162,
+      "classification": "accept",
+      "reason": "エッジでの協調推論は資源制約と異種性で並列機構の精度と決定効率が課題になる問題に対し、入力系列チャンキングと負荷分散を適応させるChunking Adaptive Mixed Parallelism（ChAMP）と階層強化学習による推論調整を提案し、既存並列手法比で時間効率約23.8%／18.0%改善を異種エッジ環境で示しているため、Transformer分散推論の並列機構への直接貢献としてacceptとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.1109/ICFTIC57696.2022.10075185",
+      "identity_tokens": [
+        "DOI:10.1109/ICFTIC57696.2022.10075185"
+      ],
+      "title": "Memory-efficient Combination of Tensor Decomposition and Recomputation for Training CNNs",
+      "source_url": "https://doi.org/10.1109/ICFTIC57696.2022.10075185",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 166,
+      "classification": "borderline",
+      "reason": "テンソル分解と再計算を組み合わせてCNN学習のメモリ消費を約41%削減する手法は実行時メモリ管理の技法と関連するが、対象は学習フェーズのメモリ削減であり推論実行への適用は示されていないためborderlineとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.1109/INDICON59947.2023.10440826",
+      "identity_tokens": [
+        "DOI:10.1109/INDICON59947.2023.10440826"
+      ],
+      "title": "Performance Impact of Architectural Parameters on Chiplet-Based IMC Accelerators",
+      "source_url": "https://doi.org/10.1109/INDICON59947.2023.10440826",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 170,
+      "classification": "borderline",
+      "reason": "チップレット型インメモリ計算アクセラレータのアーキテクチャパラメータが面積・エネルギー・実行時間へ与える影響をシミュレータで調べた研究は近メモリ推論ハードウェアと関連するが、対象は汎用DNN向けPIMでありLLM推論での検証はないためborderlineとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.1109/SBAC-PAD66369.2025.00023",
+      "identity_tokens": [
+        "DOI:10.1109/SBAC-PAD66369.2025.00023"
+      ],
+      "title": "SPINN: a Tool for Distributed Patch Inference on Massive Data Samples",
+      "source_url": "https://doi.org/10.1109/SBAC-PAD66369.2025.00023",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 174,
+      "classification": "borderline",
+      "reason": "固定形状モデルで巨大入力を処理するパッチ推論をDask／Rayで分散実行し、272GB規模の地震データでTritonを上回る拡張性を示すSPINNは推論実行基盤のツールと関連するが、対象は地震解釈・医用画像等のドメイン応用でありLLM推論の機構ではないためborderlineとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    }
+  ],
+  "parent_run_key": "muse-20261213-discB-r01",
+  "chunk_index": 2,
+  "chunk_count": 3,
+  "source_record_count": 50
+}

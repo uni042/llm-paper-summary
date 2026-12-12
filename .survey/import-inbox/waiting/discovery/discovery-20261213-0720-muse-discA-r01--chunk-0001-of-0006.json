@@ -1,0 +1,314 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261213-discA-r01::chunk-0001-of-0006",
+  "reference_main_sha": "e2340e0b714f39bbcca565e60a769c89798a6344",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.52202/079017-0914",
+      "identity_tokens": [
+        "DOI:10.52202/079017-0914"
+      ],
+      "title": "Not All Tokens Are What You Need for Pretraining",
+      "reason": "事前学習で有用なトークンだけを選択的に学習するSelective Language Modeling（Rho-1）の提案であり、貢献は学習データ効率と事前学習性能にあって推論実行を変える機構はないためunrelatedとした。",
+      "source_url": "https://doi.org/10.52202/079017-0914",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 104
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/INFOCOM53939.2023.10228871",
+      "identity_tokens": [
+        "DOI:10.1109/INFOCOM53939.2023.10228871"
+      ],
+      "title": "Accelerating Distributed K-FAC with Efficient Collective Communication and Scheduling",
+      "reason": "分散K-FAC学習の集合通信とスケジューリングを最適化するPAD-KFACであり、対象は二次最適化による学習イテレーション短縮で、推論への具体的適用は要旨で示されないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1109/INFOCOM53939.2023.10228871",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 111
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1145/3649329.3654810",
+      "identity_tokens": [
+        "DOI:10.1145/3649329.3654810"
+      ],
+      "title": "Garrison: A High-Performance GPU-Accelerated Inference System for Adversarial Ensemble Defense",
+      "reason": "敵対的アンサンブル防御のためのGPU推論システムGarrisonであり、Multi-Instance GPUの多粒度パーティショニングと強化学習ベースのスケジューリングでアンサンブル推論を最大6.6倍高速化し有界レイテンシを保つ、推論システムへの直接の技術的貢献が要旨で具体的に確認できるためacceptとした。",
+      "source_url": "https://doi.org/10.1145/3649329.3654810",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 111
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3676151.3719366",
+      "identity_tokens": [
+        "DOI:10.1145/3676151.3719366"
+      ],
+      "title": "HeteroBench: Multi-kernel Benchmarks for Heterogeneous Systems",
+      "reason": "CPU/GPU/FPGA横断でマルチカーネルアプリを比較するベンチマークスイートHeteroBenchであり、異種アクセラレータの選定には関わるがLLM推論システム自体への機構的貢献は要旨では薄いためborderlineとした。",
+      "source_url": "https://doi.org/10.1145/3676151.3719366",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 115
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.4018/ijswis.322769",
+      "identity_tokens": [
+        "DOI:10.4018/ijswis.322769"
+      ],
+      "title": "HBert: A Long Text Processing Method Based on BERT and Hierarchical Attention Mechanisms",
+      "reason": "BERTと階層的注意で長文を処理しテキスト分類とQAに適用するHBertであり、課題遂行のためのモデル構造の提案で推論システムへの貢献は確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.4018/ijswis.322769",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 115
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/TCSVT.2024.3521454",
+      "identity_tokens": [
+        "DOI:10.1109/TCSVT.2024.3521454"
+      ],
+      "title": "STPM: Spatial-Temporal Token Pruning and Merging for Complex Activity Recognition",
+      "reason": "複雑行動認識のビデオトランスフォーマ向けに時空間トークンのプルーニングとマージで計算量を40%削減するSTPMであり、トークン削減機構自体は推論効率化だが対象が映像行動認識に限定されるためborderlineとした。",
+      "source_url": "https://doi.org/10.1109/TCSVT.2024.3521454",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 119
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3269206.3271807",
+      "identity_tokens": [
+        "DOI:10.1145/3269206.3271807"
+      ],
+      "title": "Communication-Efficient Distributed Deep Metric Learning with Hybrid Synchronization",
+      "reason": "深層距離学習の分散学習をサンプリングとハイブリッド同期で高速化する枠組みであり、学習過程の高速化が目的で推論への適用は示されないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1145/3269206.3271807",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 119
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1155/2021/5594895",
+      "identity_tokens": [
+        "DOI:10.1155/2021/5594895"
+      ],
+      "title": "Hierarchical Self-Attention Hybrid Sparse Networks for Document Classification",
+      "reason": "スパースRNNと自己注意による文書分類モデルであり、分類課題の精度向上が目的で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1155/2021/5594895",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 119
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ISCSLP49672.2021.9362115",
+      "identity_tokens": [
+        "DOI:10.1109/ISCSLP49672.2021.9362115"
+      ],
+      "title": "Non-autoregressive Deliberation-Attention based End-to-End ASR",
+      "reason": "自己回帰デコーダを非自己回帰のフレームレベルデコーダへ置き換えGPU並列デコードでASRを10倍高速化するD-Attであり、デコード高速化の機構は推論に関わるが音声認識モデル専用であるためborderlineとした。",
+      "source_url": "https://doi.org/10.1109/ISCSLP49672.2021.9362115",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 123
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.3390/electronics11040505",
+      "identity_tokens": [
+        "DOI:10.3390/electronics11040505"
+      ],
+      "title": "Nebula: A Scalable and Flexible Accelerator for DNN Multi-Branch Blocks on Embedded Systems",
+      "reason": "組込み向けにマルチブランチDNNの幅特性を活かす推論アクセラレータNebulaであり、DNN推論ハードウェアではあるがLLMではなく汎用DNN向けでブランチ構造に特化するためborderlineとした。",
+      "source_url": "https://doi.org/10.3390/electronics11040505",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 127
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.7717/peerj-cs.1003",
+      "identity_tokens": [
+        "DOI:10.7717/peerj-cs.1003"
+      ],
+      "title": "Paragraph-level attention based deep model for chapter segmentation",
+      "reason": "段落レベル注意で書籍の章境界を検出するモデルであり、文書セグメンテーション課題への応用で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://doi.org/10.7717/peerj-cs.1003",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 127
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/TCSII.2023.3339622",
+      "identity_tokens": [
+        "DOI:10.1109/TCSII.2023.3339622"
+      ],
+      "title": "OASIS: A 28-nm 32-kb SRAM-Based Computing-in-Memory Design With Output Activation Sparsity Support",
+      "reason": "出力活性化スパース性をADC側で支えるSRAMコンピューティング・イン・メモリOASISであり、エッジNN推論ハードウェアではあるが対象はMNIST/CIFAR規模の量子化NNでLLM推論との接続は薄いためborderlineとした。",
+      "source_url": "https://doi.org/10.1109/TCSII.2023.3339622",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 131
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ASE63991.2025.00311",
+      "identity_tokens": [
+        "DOI:10.1109/ASE63991.2025.00311"
+      ],
+      "title": "Kair: A Statistical and Causal Approach to Pinpointing Stragglers in Distributed Model Training",
+      "reason": "分散深層学習学習におけるストラグラーを統計・因果分析で特定する観測ツールKairであり、対象は学習クラスタの運用で推論ではないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1109/ASE63991.2025.00311",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 135
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/CSCI49370.2019.00179",
+      "identity_tokens": [
+        "DOI:10.1109/CSCI49370.2019.00179"
+      ],
+      "title": "Automating CNN Parallelism with Components",
+      "reason": "CNN学習の並列化作業をコンポーネント化で自動化するAuto-CNNpであり、学習並列化の開発支援が目的で推論への適用は示されないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1109/CSCI49370.2019.00179",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 135
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/CSR61664.2024.10679345",
+      "identity_tokens": [
+        "DOI:10.1109/CSR61664.2024.10679345"
+      ],
+      "title": "Ineffectiveness of Digital Transformations for Detecting Adversarial Attacks Against Quantized and Approximate CNNs",
+      "reason": "量子化・近似CNNに対する敵対的攻撃を画像変換で検出する手法の有効性を検証した研究であり、量子化モデルを扱うものの貢献は攻撃検出の否定的結果で推論機構への貢献はないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1109/CSR61664.2024.10679345",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 136
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/TNNLS.2025.3606750",
+      "identity_tokens": [
+        "DOI:10.1109/TNNLS.2025.3606750"
+      ],
+      "title": "AMAP: Automatic Multihead Attention Pruning by Similarity-Based Pruning Indicator",
+      "reason": "チャネル類似度に基づく指標でマルチヘッド注意を自動プルーニングしFLOPsを最大37%削減するAMAPであり、注意プルーニングは推論効率化機構だが評価対象がビジョントランスフォーマに限られるためborderlineとした。",
+      "source_url": "https://doi.org/10.1109/TNNLS.2025.3606750",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 139
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1007/s40747-022-00897-1",
+      "identity_tokens": [
+        "DOI:10.1007/s40747-022-00897-1"
+      ],
+      "title": "DynK-hydra: improved dynamic architecture ensembling for efficient inference",
+      "reason": "推論時に必要なブランチだけを実行する動的アンサンブルDynK-hydraで推論FLOPsを2〜5.5倍削減するが、対象は画像分類のエッジ配備でありLLM推論への機構的接続は薄いためborderlineとした。",
+      "source_url": "https://doi.org/10.1007/s40747-022-00897-1",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 144
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1007/s40747-023-01133-0",
+      "identity_tokens": [
+        "DOI:10.1007/s40747-023-01133-0"
+      ],
+      "title": "Concentration or distraction? A synergetic-based attention weights optimization method",
+      "reason": "シナジー神経ネットワークに基づき注意重みの集中・拡散を最適化するSyn層の提案であり、複数インスタンス学習の精度が目的で推論効率への貢献は確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1007/s40747-023-01133-0",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 144
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ICCD65941.2025.00023",
+      "identity_tokens": [
+        "DOI:10.1109/ICCD65941.2025.00023"
+      ],
+      "title": "QuFi: Adaptive Tiled Gustavson Output Reuse for Edge Sparse DNN Accelerators",
+      "reason": "Gustavson型スパースDNNアクセラレータの部分和メモリを適応化するQuFiで1.64倍高速化するが、対象はエッジ向け汎用スパースDNNハードウェアでありLLM推論との接続は薄いためborderlineとした。",
+      "source_url": "https://doi.org/10.1109/ICCD65941.2025.00023",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 148
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICDCSW63273.2025.00065",
+      "identity_tokens": [
+        "DOI:10.1109/ICDCSW63273.2025.00065"
+      ],
+      "title": "WaterLLMarks: In-data User Tracing for Distributed LLMaaS Environments",
+      "reason": "分散LLMaaS環境で生成テキストへ透かしを埋め込み利用者追跡するWaterLLMarksであり、目的はテレメトリと追跡であって推論効率や実行機構への貢献はないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1109/ICDCSW63273.2025.00065",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 148
+    }
+  ],
+  "parent_run_key": "muse-20261213-discA-r01",
+  "chunk_index": 1,
+  "chunk_count": 6,
+  "source_record_count": 102
+}

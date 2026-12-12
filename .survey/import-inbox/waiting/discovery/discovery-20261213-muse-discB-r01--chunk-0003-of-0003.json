@@ -1,0 +1,164 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261213-discB-r01::chunk-0003-of-0003",
+  "reference_main_sha": "e2340e0b714f39bbcca565e60a769c89798a6344",
+  "record_count": 10,
+  "records": [
+    {
+      "canonical_id": "DOI:10.1145/3788882.3788889",
+      "identity_tokens": [
+        "DOI:10.1145/3788882.3788889"
+      ],
+      "title": "Neural Bandit Based Optimal LLM Selection for Pipeline of Tasks",
+      "source_url": "https://doi.org/10.1145/3788882.3788889",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 205,
+      "classification": "borderline",
+      "reason": "単一LLMでは難しいタスクをサブタスクのパイプラインに分ける前提で、コスト性能トレードオフを最適化するニューラルバンディットによるLLM選択はLLMのルーティング・選択と関連するが、要旨の適用先は医療レポート要約と診断支援のパイプラインであり推論サービング機構の実測はないためborderlineとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.1109/ICCA69280.2026.11485794",
+      "identity_tokens": [
+        "DOI:10.1109/ICCA69280.2026.11485794"
+      ],
+      "title": "LSTM-Based Large Language Model for Text-to-Text Generation",
+      "source_url": "https://doi.org/10.1109/ICCA69280.2026.11485794",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 324,
+      "classification": "unrelated",
+      "reason": "要旨は「Text generation is the process of automatically producing coherent and meaningful text, which plays a vital ro」という内容であり、扱う課題・手法は当該分野固有のもので、LLM推論システムの実行機構・配信・メモリ管理への直接的な技術貢献は要旨に確認できないためunrelatedとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "DOI:10.48550/arXiv.2605.25893",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2605.25893"
+      ],
+      "title": "D2-Monitor: Dynamic Safety Monitoring for Diffusion LLMs via Hesitation-Aware Routing",
+      "source_url": "https://doi.org/10.48550/arXiv.2605.25893",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 380,
+      "classification": "borderline",
+      "reason": "拡散LLMの安全性監視で軽量プローブが苦手なサンプルを、軌跡中の安全hesitation信号で検出して高表現プローブへエスカレーションするD2-Monitorは推論時のルーティングと効率のトレードオフと関連するが、主貢献は安全性監視であり推論性能の改善ではないためborderlineとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "arXiv:2601.00543",
+      "identity_tokens": [
+        "arXiv:2601.00543"
+      ],
+      "title": "ECR: Manifold-Guided Semantic Cues for Compact Language Models",
+      "source_url": "https://arxiv.org/abs/2601.00543",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 398,
+      "classification": "unrelated",
+      "reason": "要旨は「Language models are increasingly deployed under tight memory and compute constraints, where semantic routes (e」という内容であり、扱う課題・手法は当該分野固有のもので、LLM推論システムの実行機構・配信・メモリ管理への直接的な技術貢献は要旨に確認できないためunrelatedとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "arXiv:2606.23026",
+      "identity_tokens": [
+        "arXiv:2606.23026"
+      ],
+      "title": "A Stackelberg Framework for Resource-Aware LLM Agents: Learning, Repair, and Conditional Guarantees",
+      "source_url": "https://arxiv.org/abs/2606.23026",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 450,
+      "classification": "borderline",
+      "reason": "LLMエージェントが有限の計算予算で文脈・プロンプト・ツール使用を配分する問題をStackelbergゲームとして定式化し、実API校正でトークンコスト17.4%削減を示した研究は推論コストの資源ガバナンスと関連するが、対象はエージェントの振る舞い制御でありサービング基盤の機構ではないためborderlineとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "arXiv:2606.06564",
+      "identity_tokens": [
+        "arXiv:2606.06564"
+      ],
+      "title": "HAARES Half-Split Residual Basis Routing for Deep Transformers",
+      "source_url": "https://arxiv.org/abs/2606.06564",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 442,
+      "classification": "borderline",
+      "reason": "ブロック単位の残差ルーティングがサブレイヤ更新の順序情報を潰す問題に対し、前半・後半の残差差分を詳細基底として追加するHAARESはTransformerの内部ルーティング機構と関連するが、評価は言語モデルの学習性能が中心であり推論時の速度・メモリ改善の実測はないためborderlineとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "arXiv:2609.18052",
+      "identity_tokens": [
+        "arXiv:2609.18052"
+      ],
+      "title": "An Empirical Evaluation of Cost-Efficient Large Language Models on Algorithmic Programming Tasks",
+      "source_url": "https://arxiv.org/abs/2609.18052",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 494,
+      "classification": "unrelated",
+      "reason": "要旨は「This study empirically evaluates whether cost-efficient Large Language Models (LLMs) can be trusted to generat」という内容であり、扱う課題・手法は当該分野固有のもので、LLM推論システムの実行機構・配信・メモリ管理への直接的な技術貢献は要旨に確認できないためunrelatedとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "arXiv:2609.26513",
+      "identity_tokens": [
+        "arXiv:2609.26513"
+      ],
+      "title": "Virtual Encoders in Multimodal Transformers",
+      "source_url": "https://arxiv.org/abs/2609.26513",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 498,
+      "classification": "unrelated",
+      "reason": "要旨は「Multimodal language models traditionally rely on dedicated perceptual encoders to construct task-usable repres」という内容であり、扱う課題・手法は当該分野固有のもので、LLM推論システムの実行機構・配信・メモリ管理への直接的な技術貢献は要旨に確認できないためunrelatedとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "arXiv:2605.27810",
+      "identity_tokens": [
+        "arXiv:2605.27810"
+      ],
+      "title": "LRanker: LLM Ranker for Massive Candidates",
+      "source_url": "https://arxiv.org/abs/2605.27810",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 437,
+      "classification": "borderline",
+      "reason": "候補が数百万件規模ではLLMによる候補ごとの比較が高コストな問題に対し、候補埋め込みのクラスタ要約とキャッシュ済み埋め込みの内積スコア、グラフ型テスト時スケーリングを組み合わせるLRankerは大規模候補に対するLLM推論コストの扱いと関連するが、対象はランキング応用であり汎用推論サービング機構ではないためborderlineとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    },
+    {
+      "canonical_id": "arXiv:2609.17081",
+      "identity_tokens": [
+        "arXiv:2609.17081"
+      ],
+      "title": "EviScope: Paired Counterfactual Evidence Diagnostics for Faithful and Efficient Grounded Language Models",
+      "source_url": "https://arxiv.org/abs/2609.17081",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 493,
+      "classification": "unrelated",
+      "reason": "要旨は「Grounded language-model systems are often evaluated by final answer accuracy, yet a correct answer can be unsu」という内容であり、扱う課題・手法は当該分野固有のもので、LLM推論システムの実行機構・配信・メモリ管理への直接的な技術貢献は要旨に確認できないためunrelatedとした。",
+      "body_check": "abstract_screen_only; body_not_read"
+    }
+  ],
+  "parent_run_key": "muse-20261213-discB-r01",
+  "chunk_index": 3,
+  "chunk_count": 3,
+  "source_record_count": 50
+}

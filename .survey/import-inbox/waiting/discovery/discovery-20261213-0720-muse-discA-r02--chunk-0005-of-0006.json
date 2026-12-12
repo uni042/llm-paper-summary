@@ -1,0 +1,314 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261213-discA-r02::chunk-0005-of-0006",
+  "reference_main_sha": "e2340e0b714f39bbcca565e60a769c89798a6344",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.09690",
+      "identity_tokens": [
+        "arXiv:2608.09690"
+      ],
+      "title": "Recurrent Neural Networks Beyond Time: Learning from Multiple Ordered Projections",
+      "reason": "複数の順序射影ごとにRNN専門家を学習し融合するSE-RNNであり、系列学習の構造手法で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2608.09690",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 472
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.10315",
+      "identity_tokens": [
+        "arXiv:2608.10315"
+      ],
+      "title": "Is This Your Final Answer? Cross-Contextual Consistency as a Measure of LLM Credibility",
+      "reason": "文脈摂動に対する回答一貫性をLLMの信頼性指標とするC3の提案であり、評価指標の研究で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2608.10315",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 473
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.11220",
+      "identity_tokens": [
+        "arXiv:2608.11220"
+      ],
+      "title": "LLMs in Process Diagram Engineering: From Optimal PFDs to Validated P&IDs",
+      "reason": "遺伝的アルゴリズムとLLMでPFDからP&IDを生成するプロセス設計パイプラインであり、化学工学の設計自動化応用で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2608.11220",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 473
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.16349",
+      "identity_tokens": [
+        "arXiv:2608.16349"
+      ],
+      "title": "AeroCopilotBench: Safety-Gated Evaluation of LLM Agents on Aircraft Emergency Procedures in an Executable Cockpit",
+      "reason": "航空機緊急手順におけるLLMエージェントを安全ゲート付きで評価するAeroCopilotBenchであり、能力・安全評価のみで推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2608.16349",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 476
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.16394",
+      "identity_tokens": [
+        "arXiv:2608.16394"
+      ],
+      "title": "Think Inside the Chunk: RegulaRAG for Regulation-Compliant Scenario Generation Using LLMs: A Case Study of UN Regulation No. 152",
+      "reason": "規制文書のチャンク化と検索・再ランクでシナリオ生成を行うRegulaRAGであり、クエリあたり14k〜25kトークンと基線比で大幅なトークン削減を示すが主目的は自動車規制への適合生成という応用であり検索機構の新規性は限定的なためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2608.16394",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 477
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.16416",
+      "identity_tokens": [
+        "arXiv:2608.16416"
+      ],
+      "title": "Evolving Executable Pipeline Programs for AutoML with Language Models",
+      "reason": "実行可能なパイプラインプログラムをLLMの進化探索で生成するAutoML枠組みLACEであり、AutoMLの応用で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2608.16416",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 477
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.23918",
+      "identity_tokens": [
+        "arXiv:2608.23918"
+      ],
+      "title": "MARS: Multi-Specialist LLM Relay System for Competitive Programming",
+      "reason": "専門特化した複数LLMのリレーで競技プログラミングを解くMARSであり、CodeSIM比で壁時計コストを3.3分の1にしトークン支出のばらつきも減らすが主貢献は課題精度であり推論編成の効率は副次的なためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2608.23918",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 480
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.25327",
+      "identity_tokens": [
+        "arXiv:2608.25327"
+      ],
+      "title": "Neither Precision Nor Architecture Alone: Controlled Tests of Failure Remedies for Physics-Informed Neural Networks",
+      "reason": "物理情報NNの失敗対策として精度切替とSSM骨格・整列を対照実験する研究であり、科学計算の学習手法が主題で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2608.25327",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 481
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.26188",
+      "identity_tokens": [
+        "arXiv:2608.26188"
+      ],
+      "title": "Is Your Neighborhood Safe? Place-based Stigma in Large Language Models'Urban Safety Judgments",
+      "reason": "近隣名がLLMの都市安全性判断へ与えるスティグマ効果を測る研究であり、バイアス評価が主題で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2608.26188",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 481
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.31035",
+      "identity_tokens": [
+        "arXiv:2608.31035"
+      ],
+      "title": "When Does Predictor-Based RL Align with Human Perception? A Study of Subjective Rewards in Codec-Based Speech Language Models",
+      "reason": "コーデック型音声LMで知覚予測器を報酬とする強化学習とBest-of-Nを比較する研究であり、音声生成の事後学習が主題で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2608.31035",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 484
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.00362",
+      "identity_tokens": [
+        "arXiv:2609.00362"
+      ],
+      "title": "Revisiting Feedback-Driven LLM Code Repair: A Replication and Exploratory Java Extension",
+      "reason": "フィードバック駆動LLMコード修復の再現とJava拡張を行う研究であり、再現研究が主題で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2609.00362",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 485
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.00621",
+      "identity_tokens": [
+        "arXiv:2609.00621"
+      ],
+      "title": "Control-Data Flow Separation: Stable Prompt Optimization in Multi-Agent LLMs",
+      "reason": "マルチエージェントLLMのプロンプト最適化で制御フローとデータフローを分離する枠組みであり、プロトコル正しさが目的で推論効率や実行機構への貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2609.00621",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 485
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.07596",
+      "identity_tokens": [
+        "arXiv:2609.07596"
+      ],
+      "title": "I Don't Miss You, but I Do: Self-Explanation Faithfulness of Modality Missingness in Vision-Language Models",
+      "reason": "モダリティ欠落に対するVLMの自己説明の忠実性を介入で測る研究であり、自己説明の評価が主題で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2609.07596",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 488
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.07791",
+      "identity_tokens": [
+        "arXiv:2609.07791"
+      ],
+      "title": "LLM Agents as Computational Typologists",
+      "reason": "参照文法から言語類型論の特徴符号化を行うLLMエージェントの評価であり、言語学応用で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2609.07791",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 489
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.07823",
+      "identity_tokens": [
+        "arXiv:2609.07823"
+      ],
+      "title": "SAFIRE: Safety-Critical Benchmark for Fine-grained Fire and Smoke Understanding in Multimodal LLMs",
+      "reason": "火災・煙理解のマルチモーダルベンチマークSAFIREであり、安全応用の能力評価で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2609.07823",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 489
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.13773",
+      "identity_tokens": [
+        "arXiv:2609.13773"
+      ],
+      "title": "Does Reasoning Improve Psychological Depth in Large Language Models? It Depends on Who's Judging",
+      "reason": "物語の心理的深さ評価でLLM審査員が人間と乖離することを示す研究であり、評価の妥当性が主題で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2609.13773",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 492
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.15215",
+      "identity_tokens": [
+        "arXiv:2609.15215"
+      ],
+      "title": "Augmenting Large Audio-Language Models with Frame-Level Grounding for Fine-Grained Temporal Perception",
+      "reason": "大規模音声言語モデルへフレームレベル接地モデルを付加して事象局所化を高める研究であり、音響理解のタスク手法で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2609.15215",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 493
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.15727",
+      "identity_tokens": [
+        "arXiv:2609.15727"
+      ],
+      "title": "Are LLMs Good Financial User Simulators? Multi-view Investor Logic Alignment (MILA)",
+      "reason": "LLMが個人投資家の行動を模倣できるかを縦断的に評価する研究であり、利用者シミュレーションの評価で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2609.15727",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 493
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.23766",
+      "identity_tokens": [
+        "arXiv:2609.23766"
+      ],
+      "title": "TriFleetRCA: On-Premise LLM Root Cause Analysis for Kubernetes",
+      "reason": "単一GPUのオンプレミスで証拠収集範囲と文脈予算を制御しKubernetes障害の根本原因分析を行うTriFleetRCAであり、オンプレミスLLM推論の運用とトークンコスト・レイテンシの実測を含むが主対象はSRE応用パイプラインであるためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2609.23766",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 496
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.23925",
+      "identity_tokens": [
+        "arXiv:2609.23925"
+      ],
+      "title": "MCPGen: Benchmarking LLMs on Executable MCPWorkflow Development",
+      "reason": "実行可能なMCPワークフロー成果物をLLMが生成できるかを測るMCPGenベンチマークであり、能力評価のみで推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2609.23925",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T07:20:00+09:00",
+      "last_checked_at": "2026-12-13T07:20:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 497
+    }
+  ],
+  "parent_run_key": "muse-20261213-discA-r02",
+  "chunk_index": 5,
+  "chunk_count": 6,
+  "source_record_count": 102
+}
