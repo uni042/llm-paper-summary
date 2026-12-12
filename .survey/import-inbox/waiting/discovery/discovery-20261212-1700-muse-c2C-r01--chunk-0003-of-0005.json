@@ -1,0 +1,314 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261212-c2C-r01::chunk-0003-of-0005",
+  "reference_main_sha": "823f7f45b8235cea7c2bae5674bca24f3e36cea3",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.25992",
+      "identity_tokens": [
+        "arXiv:2608.25992"
+      ],
+      "title": "ProgRouter: Online Progress-Guided Orchestration for Multi-Agent LLM Workflows under Quality-Cost Tradeoffs",
+      "reason": "要旨は多段マルチエージェントLLMワークフローで課題進捗を多視点スコア化し時間・コスト予算の下で各ステップの担当LLMをオンラインに選択するProgRouterを提案するが、対象はワークフローの編成層でありサービング実行系でのスループットやメモリの計測は確認できないため。",
+      "source_url": "https://arxiv.org/abs/2608.25992",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:00:00+09:00",
+      "last_checked_at": "2026-12-12T17:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 395
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.28389",
+      "identity_tokens": [
+        "arXiv:2608.28389"
+      ],
+      "title": "CamoDocs: A Poisoning Attack Against Retrieval-Augmented Language Models Using Camouflaged Documents",
+      "reason": "要旨は対象クエリを含めず良性文書に毒性文書をカモフラージュしてRAGを汚染するCamoDocs攻撃と7種の防御での評価を述べるが、対象は検索拡張生成へのデータ汚染セキュリティであり推論システムの効率化ではないため。",
+      "source_url": "https://arxiv.org/abs/2608.28389",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:00:00+09:00",
+      "last_checked_at": "2026-12-12T17:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 397
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.14062",
+      "identity_tokens": [
+        "arXiv:2609.14062"
+      ],
+      "title": "When Single-User-Oriented LLM-based Assistants Involve Others: A Scoping Review of Pathways, Risks, and Responses",
+      "reason": "要旨は単一ユーザー向けLLMアシスタントが他者を巻き込む経路・リスク・対応を58研究のスコーピングレビューで整理する論考であり、推論システムの実行機構への技術的貢献は確認できないため。",
+      "source_url": "https://arxiv.org/abs/2609.14062",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:00:00+09:00",
+      "last_checked_at": "2026-12-12T17:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 398
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.23490",
+      "identity_tokens": [
+        "arXiv:2609.23490"
+      ],
+      "title": "BabelArena: A Large-Scale Multilingual Benchmark for LLM Agents",
+      "reason": "要旨は既存エージェントベンチマークを23言語へ構造保持翻訳して構築した多言語ベンチマークBabelArenaによる能力評価であり、推論システムの実行・配信機構は扱っていないため。",
+      "source_url": "https://arxiv.org/abs/2609.23490",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:00:00+09:00",
+      "last_checked_at": "2026-12-12T17:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 399
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.30967",
+      "identity_tokens": [
+        "arXiv:2609.30967"
+      ],
+      "title": "MoMHa: Multi-Objective Optimization of LLM Harnesses over Accuracy, Safety, and Tokens",
+      "reason": "要旨はプロンプト構築や呼出ルーティングを行うハーネスコード自体を精度・安全性・トークンコストの多目的で探索するMoMHaを述べトークン消費を設計目的に含むが、対象は課題別ハーネスの自動設計であり推論サービングの実行機構そのものではないため。",
+      "source_url": "https://arxiv.org/abs/2609.30967",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:00:00+09:00",
+      "last_checked_at": "2026-12-12T17:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 401
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.02425",
+      "identity_tokens": [
+        "arXiv:2610.02425"
+      ],
+      "title": "Finding the Move Is Not Winning the Game: XiangqiBench for Closed-Loop Evaluation of LLM Agents",
+      "reason": "要旨は中国象棋の詰み局面でLLMエージェントがエンジン相手に実際に勝ち切れるかを測るXiangqiBenchの閉ループ評価であり、対象はゲームエージェントの能力評価であって推論システムではないため。",
+      "source_url": "https://arxiv.org/abs/2610.02425",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:00:00+09:00",
+      "last_checked_at": "2026-12-12T17:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 402
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.16713",
+      "identity_tokens": [
+        "arXiv:2610.16713"
+      ],
+      "title": "Audit Before You Distill: A Controlled Workflow for Reasoning Transfer into Compact Medical Language Models",
+      "reason": "要旨は教師の根拠文が正しい場合のみ蒸留学習に使う監査ワークフローで小型医療言語モデルの試験問題性能を高める研究であり、主目的は医療QA能力の学習時移転であって推論効率の計測や圧縮機構ではないため。",
+      "source_url": "https://arxiv.org/abs/2610.16713",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:00:00+09:00",
+      "last_checked_at": "2026-12-12T17:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 403
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.27648",
+      "identity_tokens": [
+        "arXiv:2610.27648"
+      ],
+      "title": "Speak vs. Know: Balancing Behavior and Knowledge Distributions of Large Language Models",
+      "reason": "要旨はLLMが口頭で述べる意見分布と次トークン対数確率に基づく行動分布の不一致をWorld Values Surveyで示す分析であり、対象はモデルの知識と出力挙動の関係であって推論実行系ではないため。",
+      "source_url": "https://arxiv.org/abs/2610.27648",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:00:00+09:00",
+      "last_checked_at": "2026-12-12T17:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 405
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2405.02213",
+      "identity_tokens": [
+        "arXiv:2405.02213"
+      ],
+      "title": "Automatic Programming: Large Language Models and Beyond",
+      "reason": "要旨はGitHub Copilot等のLLM自動プログラミングにおけるコード品質・セキュリティ・責任の問題とプログラム解析による対処を論じる展望記事であり、推論システムの実行機構は扱っていないため。",
+      "source_url": "https://arxiv.org/abs/2405.02213",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:00:00+09:00",
+      "last_checked_at": "2026-12-12T17:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 406
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2403.16437",
+      "identity_tokens": [
+        "arXiv:2403.16437"
+      ],
+      "title": "Reasoning Runtime Behavior of a Program with LLM: How Far are We?",
+      "reason": "要旨はプログラムの入力・出力だけでなく実行経路等の中間挙動までコードLLMが推論できるかを測るREval評価フレームワークであり、ここでのランタイムは対象プログラムの挙動であってLLM推論基盤ではないため。",
+      "source_url": "https://arxiv.org/abs/2403.16437",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:00:00+09:00",
+      "last_checked_at": "2026-12-12T17:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 407
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2402.13521",
+      "identity_tokens": [
+        "arXiv:2402.13521"
+      ],
+      "title": "Test-Driven Development and LLM-based Code Generation",
+      "reason": "要旨はテスト駆動開発の原則を取り入れてテストを先に与えた場合のLLMコード生成の正しさをGPT-4等で実験評価する研究であり、対象はコード生成の開発手法であって推論システムではないため。",
+      "source_url": "https://arxiv.org/abs/2402.13521",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:00:00+09:00",
+      "last_checked_at": "2026-12-12T17:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 411
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2402.08785",
+      "identity_tokens": [
+        "arXiv:2402.08785"
+      ],
+      "title": "InstructGraph: Boosting Large Language Models via Graph-centric Instruction Tuning and Preference Alignment",
+      "reason": "要旨はグラフデータをコード形式へ統一し指示チューニングと選好整合でLLMのグラフ推論・生成能力を高めるInstructGraphを述べるが、扱うのは学習による能力付与であり推論システムの効率化ではないため。",
+      "source_url": "https://arxiv.org/abs/2402.08785",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:00:00+09:00",
+      "last_checked_at": "2026-12-12T17:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 413
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2410.05340",
+      "identity_tokens": [
+        "arXiv:2410.05340"
+      ],
+      "title": "Generating CAD Code with Vision-Language Models for 3D Designs",
+      "reason": "要旨はVLMが生成する検証質問でLLM生成CADコードの3D形状を反復検証・改善するCADCodeVerifyを述べるが、対象はCAD設計生成という応用でありLLM推論システムではないため。",
+      "source_url": "https://arxiv.org/abs/2410.05340",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:00:00+09:00",
+      "last_checked_at": "2026-12-12T17:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 414
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2412.13147",
+      "identity_tokens": [
+        "arXiv:2412.13147"
+      ],
+      "title": "Are Your LLMs Capable of Stable Reasoning?",
+      "reason": "要旨は複数回サンプリングでの性能と安定性を連続的に測るG-Pass@kという推論能力の評価指標を提案するが、対象はLLMの推論（reasoning）能力測定であり推論システムの実行効率の機構ではないため。",
+      "source_url": "https://arxiv.org/abs/2412.13147",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:00:00+09:00",
+      "last_checked_at": "2026-12-12T17:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 419
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:1712.09783",
+      "identity_tokens": [
+        "arXiv:1712.09783"
+      ],
+      "title": "Topic Compositional Neural Language Model",
+      "reason": "要旨はニューラルトピックモデルとトピック別RNN専門家からなるMixture-of-Experts言語モデルTCNLMと行列分解による学習効率化を述べるが、対象は2017年時点の言語モデル構造と学習であり現代のLLM推論サービングではないため。",
+      "source_url": "https://arxiv.org/abs/1712.09783",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:00:00+09:00",
+      "last_checked_at": "2026-12-12T17:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 422
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:1809.01330",
+      "identity_tokens": [
+        "arXiv:1809.01330"
+      ],
+      "title": "ChannelNets: Compact and Efficient Convolutional Neural Networks via Channel-Wise Convolutions",
+      "reason": "要旨はチャネル単位畳み込みで特徴マップ間の密結合を疎化しパラメータと計算量を削減した軽量CNNであるChannelNetsを画像タスクで評価するが、対象はCNNのモデル圧縮でありLLM推論システムではないため。",
+      "source_url": "https://arxiv.org/abs/1809.01330",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:00:00+09:00",
+      "last_checked_at": "2026-12-12T17:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 423
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.3390/app14198868",
+      "identity_tokens": [
+        "DOI:10.3390/app14198868"
+      ],
+      "title": "A Survey of Robot Intelligence with Large Language Models",
+      "reason": "要旨はロボットの行動計画や実行にLLM・VLMを活用するロボット知能の研究動向を概観するサーベイであり、対象はロボティクス応用であってLLM推論の実行・メモリ・配信機構ではないため。",
+      "source_url": "https://doi.org/10.3390/app14198868",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:00:00+09:00",
+      "last_checked_at": "2026-12-12T17:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 425
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2407.01599",
+      "identity_tokens": [
+        "arXiv:2407.01599"
+      ],
+      "title": "JailbreakZoo: Survey, Landscapes, and Horizons in Jailbreaking Large Language and Vision-Language Models",
+      "reason": "要旨はLLM・VLMの脱獄攻撃を7類型に分類し防御策と研究課題を整理するJailbreakZooサーベイであり、対象は安全性への攻撃と防御であって推論システムの効率化ではないため。",
+      "source_url": "https://arxiv.org/abs/2407.01599",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:00:00+09:00",
+      "last_checked_at": "2026-12-12T17:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 426
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2309.17272",
+      "identity_tokens": [
+        "arXiv:2309.17272"
+      ],
+      "title": "Enhancing Large Language Models in Coding Through Multi-Perspective Self-Consistency",
+      "reason": "要旨は解法・仕様・テストケースの3視点の出力をグラフで相互整合させる自己整合性枠組みMPSCでコード生成の正解率を高めるが、対象は生成精度のための複数サンプリング統合であり推論効率の機構ではないため。",
+      "source_url": "https://arxiv.org/abs/2309.17272",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:00:00+09:00",
+      "last_checked_at": "2026-12-12T17:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 427
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2310.10996",
+      "identity_tokens": [
+        "arXiv:2310.10996"
+      ],
+      "title": "ClarifyGPT: Empowering LLM-based Code Generation with Intention Clarification",
+      "reason": "要旨は要求の曖昧さをコード整合性チェックで検出し明確化質問を生成してから最終コードを得るClarifyGPTを述べるが、対象はコード生成の対話的品質改善であり推論システムではないため。",
+      "source_url": "https://arxiv.org/abs/2310.10996",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:00:00+09:00",
+      "last_checked_at": "2026-12-12T17:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 429
+    }
+  ],
+  "parent_run_key": "muse-20261212-c2C-r01",
+  "chunk_index": 3,
+  "chunk_count": 5,
+  "source_record_count": 97
+}
