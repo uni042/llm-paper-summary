@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Dual-channel-shared OFA-p-SOT-MRAM CIM Macro for High-throughput Binary Similarity Search in LLM KV-Cache Compression",
+      "source_url": "https://doi.org/10.1109/AICAS69579.2026.11761794",
+      "year": 2026,
+      "published": "2026-09-01",
+      "venue": "International Conference on Artificial Intelligence Circuits and Systems",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Long-context large language model (LLM) inference is bottlenecked by the linearly growing key-value (KV) cache. Recent algorithms compress the cache by projecting query and key vectors into binary hash codes and evicting dissimilar tokens via Hamming-distance search, yet the massive bitwise comparisons stress von Neumann hardware. This work proposes a dual-channel-shared p-SOT-MRAM Computing-in-Memory (CIM) macro exploiting an Oersted-field-assisted (OFA) switching mechanism for parallel XNOR computation. The OFA scheme reuses the read bit line to generate a local in-plane field for deterministic polarity control, and a shared-channel array architecture achieves one-shot row–column parallel writes. On a standardized 256-bit transaction, the macro completes 4,096 XNOR operations in a single 1-ns pulse, achieving 20.2 ns latency and 202.8 GOPS throughput. Benchmarked against eight baselines spanning SRAM-, MRAM-, RRAM-, FeRAM-, DRAM-, and PCM-based CIM as well as CPU+DRAM, the design achieves the lowest latency and best EDP among all non-volatile CIM technologies, offering a promising hardware option for ultra-low-latency KV-cache similarity search in edge LLM inference.",
+      "identifiers": [
+        "SemanticScholar:914adda1884bcb336fbeeee4616a9838087fbc19"
+      ],
+      "semantic_scholar_id": "914adda1884bcb336fbeeee4616a9838087fbc19",
+      "doi": "10.1109/AICAS69579.2026.11761794",
+      "canonical_id": "DOI:10.1109/AICAS69579.2026.11761794",
+      "authors": [
+        "Fan-Tao Gao",
+        "Can-Cheng Xiao",
+        "Ding-Song Jiang",
+        "Xun Tang",
+        "Jia-Hao Zhao",
+        "Tao Yang",
+        "Jian-Shi Tang",
+        "T. Nan"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 102,
+        "matched_prestigious_venue": null
+      },
+      "reason": "長文脈LLM推論で線形に増大するKVキャッシュを対象に、クエリ／キーをバイナリハッシュ符号へ射影してハミング距離探索で不要トークンを除去する圧縮アルゴリズムを、p-SOT-MRAMのComputing-in-Memoryマクロ上でXNOR演算として並列実行するハードウェアを提案しており、LLMのKVキャッシュ圧縮という推論機構への直接の技術的貢献が要旨で具体的に確認できる。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-c934042e4340",
+    "round": "libimp-c934042e4340e6de-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-c934042e4340e6de-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-c934042e4340e6de-pre01.json",
+    "receipt": "sha256:6a61e6799054d5fe2fa86fe1e10d7f28bf3baa0e5a2a37bd76d85f8d4d0a3502"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-c934042e4340",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

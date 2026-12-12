@@ -1,0 +1,31 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261213-latest-b01::provider-gap",
+  "origin": "discovery_latest_search",
+  "reference_main_sha": "e2340e0b714f39bbcca565e60a769c89798a6344",
+  "record_count": 1,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.14428",
+      "identity_tokens": [
+        "arXiv:2612.14428"
+      ],
+      "title": "ShadowSched: Optimizing LLM Scheduling Continually with In-Production Shadow Simulation",
+      "reason": "Alibaba Bailianの実運用クラスタにおけるLLMリクエストスケジューリング方策を大規模に特性評価し、実トラフィックを複製するin-production shadow simulationで方策を継続的に自動調整するShadowSchedを提案し、平均・P90レイテンシの改善を示しており、LLMサービングのスケジューリングへの直接貢献が確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.14428",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T07:15:00+09:00",
+      "last_checked_at": "2026-12-13T07:15:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "parent_run_key": "muse-20261213-latest-b01",
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261213-0715-muse-latest-b01.json",
+  "provider_gap_ids": [
+    "arXiv:2612.14428"
+  ]
+}
