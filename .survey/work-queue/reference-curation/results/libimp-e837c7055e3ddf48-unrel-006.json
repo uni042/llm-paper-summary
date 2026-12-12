@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e837c7055e3ddf48-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1016/j.engappai.2025.113572",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1016/j.engappai.2025.113572",
+    "identity_tokens": [
+      "DOI:10.1016/j.engappai.2025.113572"
+    ],
+    "reason": "タイトルが残存耐用年数（RUL）予測という設備予後診断の産業応用に向けたTemporal Adjacent Transformerを明示しており、LLM推論システムとは異なる応用課題が主目的であるため。",
+    "first_checked_at": "2026-12-12T04:15:27+00:00",
+    "last_checked_at": "2026-12-12T04:15:27+00:00",
+    "linked_from": [],
+    "title": "Efficient Temporal Adjacent Transformer for remaining useful life prognostics"
+  },
+  "processed_at": "2026-12-12T04:15:27+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e837c7055e3d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

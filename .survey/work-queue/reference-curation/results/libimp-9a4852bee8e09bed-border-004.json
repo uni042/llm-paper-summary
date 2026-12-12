@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9a4852bee8e09bed-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.20403",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.20403",
+    "identity_tokens": [
+      "arXiv:2611.20403"
+    ],
+    "reason": "要旨はアテンションシンクをトークン空間共分散の低ランクモードとして定式化し、post-SDPAゲーティングがシンク由来のスペクトルエネルギーを前方・後方で減衰させる機構を分析するが、推論時の注意計算の高速化やメモリ削減の具体的機構提案ではなく機構分析に留まるため。",
+    "first_checked_at": "2026-12-12T04:15:25+00:00",
+    "last_checked_at": "2026-12-12T04:15:25+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Attention Sinks as Spectral Spikes: A Mechanism Analysis of Gated Attention"
+  },
+  "processed_at": "2026-12-12T04:15:25+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9a4852bee8e0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

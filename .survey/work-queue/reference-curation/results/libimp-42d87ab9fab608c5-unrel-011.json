@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-42d87ab9fab608c5-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2009.08328",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2009.08328",
+    "identity_tokens": [
+      "arXiv:2009.08328"
+    ],
+    "reason": "タイトルが電子顕微鏡における深層学習という顕微鏡画像解析の応用分野レビューを明示しており、LLM推論システムとは異なる応用領域が主主題であるため。",
+    "first_checked_at": "2026-12-12T04:15:23+00:00",
+    "last_checked_at": "2026-12-12T04:15:23+00:00",
+    "linked_from": [],
+    "title": "Deep learning in electron microscopy"
+  },
+  "processed_at": "2026-12-12T04:15:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-42d87ab9fab6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

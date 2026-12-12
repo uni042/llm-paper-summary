@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0a99d5178655caf8-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2603.04918",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2603.04918",
+    "identity_tokens": [
+      "arXiv:2603.04918"
+    ],
+    "reason": "BandPOはLLM強化学習のクリッピングを確率認識型バンドへ置き換える訓練アルゴリズムであり、学習の安定化が主題で、推論への具体的適用は確認できない。",
+    "first_checked_at": "2026-12-12T04:15:21+00:00",
+    "last_checked_at": "2026-12-12T04:15:21+00:00",
+    "linked_from": [],
+    "title": "BandPO: Bridging Trust Regions and Ratio Clipping via Probability-Aware Bounds for LLM Reinforcement Learning"
+  },
+  "processed_at": "2026-12-12T04:15:21+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0a99d5178655",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

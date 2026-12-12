@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9a4852bee8e09bed-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.12529",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.12529",
+    "identity_tokens": [
+      "arXiv:2612.12529"
+    ],
+    "reason": "要旨はルータ量子化や専門家プルーニングで生じるMoE誤ルーティングの損傷が最終層までに自己修復されるかを100万回超の介入で検証し、共有専門家が損傷を26-61%減らすと報告するが、新しい推論機構の提案ではなくMoEルーティングの頑健性分析に留まるため。",
+    "first_checked_at": "2026-12-12T04:15:25+00:00",
+    "last_checked_at": "2026-12-12T04:15:25+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Do Mixture-of-Experts Transformers Repair Routing Errors?"
+  },
+  "processed_at": "2026-12-12T04:15:25+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9a4852bee8e0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

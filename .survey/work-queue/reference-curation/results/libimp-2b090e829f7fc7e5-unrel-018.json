@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2b090e829f7fc7e5-unrel-018",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2605.08563",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2605.08563",
+    "identity_tokens": [
+      "arXiv:2605.08563"
+    ],
+    "reason": "失敗した試行が文脈を汚染する再試行失敗をCCRMとして理論化したエージェントパイプラインの解析であり、確率モデルと予算配分の理論で、推論実行システムの機構ではない。",
+    "first_checked_at": "2026-12-12T04:15:22+00:00",
+    "last_checked_at": "2026-12-12T04:15:22+00:00",
+    "linked_from": [],
+    "title": "Why Retrying Fails: Context Contamination in LLM Agent Pipelines"
+  },
+  "processed_at": "2026-12-12T04:15:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2b090e829f7f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2b090e829f7fc7e5-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2607.01233",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2607.01233",
+    "identity_tokens": [
+      "arXiv:2607.01233"
+    ],
+    "reason": "人間とLLMの研究アイデアの分布的ギャップを二軸タクソノミで測る評価研究であり、LLMの能力・傾向の分析で、推論機構への貢献はない。",
+    "first_checked_at": "2026-12-12T04:15:22+00:00",
+    "last_checked_at": "2026-12-12T04:15:22+00:00",
+    "linked_from": [],
+    "title": "Measuring the Gap Between Human and LLM Research Ideas"
+  },
+  "processed_at": "2026-12-12T04:15:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2b090e829f7f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-42d87ab9fab608c5-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1016/j.landig.2025.100943",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1016/j.landig.2025.100943",
+    "identity_tokens": [
+      "DOI:10.1016/j.landig.2025.100943"
+    ],
+    "reason": "タイトルが生物医学研究におけるLLM性能ベンチマーク『CARDBiomedBench』という医療・生物医学評価を明示しており、推論システム技術はタイトル上確認できないため。",
+    "first_checked_at": "2026-12-12T04:15:23+00:00",
+    "last_checked_at": "2026-12-12T04:15:23+00:00",
+    "linked_from": [],
+    "title": "CARDBiomedBench: A Benchmark for Evaluating Large Language Model Performance in Biomedical Research"
+  },
+  "processed_at": "2026-12-12T04:15:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-42d87ab9fab6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

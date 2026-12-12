@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9a4852bee8e09bed-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2602.24287",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2602.24287",
+    "identity_tokens": [
+      "arXiv:2602.24287"
+    ],
+    "reason": "要旨は多ターン会話で過去のアシスタント応答を要約や直近交換への置換で約8倍の文脈削減でも品質が保たれることを示しアシスタント側履歴を選択的に省く文脈フィルタリングを設計するが、KVキャッシュやサービング実行系での実装・計測はなく文脈管理の知見提示に留まるため。",
+    "first_checked_at": "2026-12-12T04:15:25+00:00",
+    "last_checked_at": "2026-12-12T04:15:25+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Do LLMs Benefit From Their Own Words?"
+  },
+  "processed_at": "2026-12-12T04:15:25+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9a4852bee8e0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

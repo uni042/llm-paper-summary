@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a4023153f74a262b-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2605.28104",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2605.28104",
+    "identity_tokens": [
+      "arXiv:2605.28104"
+    ],
+    "reason": "要旨はLLMマルチエージェントシステムで悪性エージェントが協調して誤情報を注入する攻撃と文レベルの修正による防御を提案するが、対象はエージェントシステムのセキュリティであり推論システムの効率・実行機構ではないため。",
+    "first_checked_at": "2026-12-12T04:15:25+00:00",
+    "last_checked_at": "2026-12-12T04:15:25+00:00",
+    "linked_from": [],
+    "title": "Defending LLM-based Multi-Agent Systems Against Cooperative Attacks with Sentence-Level Rectification"
+  },
+  "processed_at": "2026-12-12T04:15:25+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a4023153f74a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

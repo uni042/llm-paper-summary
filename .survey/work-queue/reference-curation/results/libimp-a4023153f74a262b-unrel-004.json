@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a4023153f74a262b-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2605.30219",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2605.30219",
+    "identity_tokens": [
+      "arXiv:2605.30219"
+    ],
+    "reason": "要旨は長文脈対話で信念状態を維持するContextual Belief ManagementをBeliefTrackベンチマークで測定し信念報酬付き強化学習で失敗率を70.9%減らす研究であり、対象はエージェントの状態管理能力であってLLM推論システムの実行機構ではないため。",
+    "first_checked_at": "2026-12-12T04:15:25+00:00",
+    "last_checked_at": "2026-12-12T04:15:25+00:00",
+    "linked_from": [],
+    "title": "When Should Models Change Their Minds? Contextual Belief Management in Large Language Models"
+  },
+  "processed_at": "2026-12-12T04:15:25+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a4023153f74a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

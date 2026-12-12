@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0a99d5178655caf8-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2603.11513",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2603.11513",
+    "identity_tokens": [
+      "arXiv:2603.11513"
+    ],
+    "reason": "小規模言語モデルが検索結果を利用できるかをモデル規模別に測るRAG利用の実証研究であり、能力評価が主題で、推論システムの機構提案ではない。",
+    "first_checked_at": "2026-12-12T04:15:21+00:00",
+    "last_checked_at": "2026-12-12T04:15:21+00:00",
+    "linked_from": [],
+    "title": "Can Small Language Models Use What They Retrieve? An Empirical Study of Retrieval Utilization Across Model Scale"
+  },
+  "processed_at": "2026-12-12T04:15:21+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0a99d5178655",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

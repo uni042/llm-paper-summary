@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2b090e829f7fc7e5-border-017",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2603.17312",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2603.17312",
+    "identity_tokens": [
+      "arXiv:2603.17312"
+    ],
+    "reason": "R2VLMは長い動画軌跡を局所スニペット単位で再帰処理しCoTで全域文脈を保持することで、VLMの長尺動画処理の計算コスト回避を設計動機に含む。しかし主貢献は身体化タスク進捗推定の推論枠組みであり、推論システムとしての効率機構や計測は中心でないため境界とする。",
+    "first_checked_at": "2026-12-12T04:15:22+00:00",
+    "last_checked_at": "2026-12-12T04:15:22+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Recurrent Reasoning with Vision-Language Models for Estimating Long-Horizon Embodied Task Progress"
+  },
+  "processed_at": "2026-12-12T04:15:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2b090e829f7f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

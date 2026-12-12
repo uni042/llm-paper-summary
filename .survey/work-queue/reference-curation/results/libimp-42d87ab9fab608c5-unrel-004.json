@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-42d87ab9fab608c5-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1007/s11390-025-5518-5",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1007/s11390-025-5518-5",
+    "identity_tokens": [
+      "DOI:10.1007/s11390-025-5518-5"
+    ],
+    "reason": "タイトルがLLM生成コードの時間計算量遵守を測るベンチマーク『Complexity-Constraint Code Evaluation』という能力評価を明示しており、推論システム技術はタイトル上確認できないため。",
+    "first_checked_at": "2026-12-12T04:15:23+00:00",
+    "last_checked_at": "2026-12-12T04:15:23+00:00",
+    "linked_from": [],
+    "title": "Complexity-Constraint Code Evaluation: A Benchmark for Time Complexity Compliance in LLM-Generated Code"
+  },
+  "processed_at": "2026-12-12T04:15:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-42d87ab9fab6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

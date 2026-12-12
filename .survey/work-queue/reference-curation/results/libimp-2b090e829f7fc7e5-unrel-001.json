@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2b090e829f7fc7e5-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.13272",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.13272",
+    "identity_tokens": [
+      "arXiv:2510.13272"
+    ],
+    "reason": "RAGエージェント探索における推論の忠実性を評価する枠組みと報酬設計の提案であり、対象は訓練時の報酬と推論品質で、推論サービングやデコード実行の効率機構ではない。",
+    "first_checked_at": "2026-12-12T04:15:22+00:00",
+    "last_checked_at": "2026-12-12T04:15:22+00:00",
+    "linked_from": [],
+    "title": "Beyond Correctness: Rewarding Faithful Reasoning in Retrieval-Augmented Generation"
+  },
+  "processed_at": "2026-12-12T04:15:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2b090e829f7f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
