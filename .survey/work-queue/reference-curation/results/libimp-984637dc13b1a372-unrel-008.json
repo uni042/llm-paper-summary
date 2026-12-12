@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-984637dc13b1a372-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2206.05323",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2206.05323",
+    "identity_tokens": [
+      "arXiv:2206.05323"
+    ],
+    "reason": "要旨は「The performance of machine learning models can significantly degrade under distribution shifts of the data.」という内容であり、扱う課題・手法は当該分野固有のもので、LLM推論システムの実行機構・配信・メモリ管理への直接的な技術貢献は要旨に確認できないためunrelatedとした。",
+    "first_checked_at": "2026-12-12T08:10:44+00:00",
+    "last_checked_at": "2026-12-12T08:10:44+00:00",
+    "linked_from": [],
+    "title": "Memory Classifiers: Two-stage Classification for Robustness in Machine Learning"
+  },
+  "processed_at": "2026-12-12T08:10:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-984637dc13b1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

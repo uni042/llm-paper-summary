@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-df1a4ef168d7f127-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2608.10471",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2608.10471",
+    "identity_tokens": [
+      "arXiv:2608.10471"
+    ],
+    "reason": "要旨は再帰言語モデルにプロンプト最適化の探索方針自体を担わせるRLMOptを臨床情報抽出や多ホップQAで評価するが、扱うのは課題性能のためのプロンプト探索であり推論システムの効率化ではないため。",
+    "first_checked_at": "2026-12-12T08:10:46+00:00",
+    "last_checked_at": "2026-12-12T08:10:46+00:00",
+    "linked_from": [],
+    "title": "RLMOpt: Adaptive Prompt Optimization via Recursive Language Models"
+  },
+  "processed_at": "2026-12-12T08:10:46+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-df1a4ef168d7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

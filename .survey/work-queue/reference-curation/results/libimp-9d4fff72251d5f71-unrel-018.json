@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9d4fff72251d5f71-unrel-018",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2608.03239",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2608.03239",
+    "identity_tokens": [
+      "arXiv:2608.03239"
+    ],
+    "reason": "要旨はLLMマルチエージェント系でエージェント間関係を符号付き事前分布としてプロンプトに与えると合意や協調が変わる収束圧力を分析する挙動研究であり、推論実行系の機構提案ではないため。",
+    "first_checked_at": "2026-12-12T08:10:45+00:00",
+    "last_checked_at": "2026-12-12T08:10:45+00:00",
+    "linked_from": [],
+    "title": "Relational Priors as Convergence Pressure in LLM-Based Multi-Agent Systems"
+  },
+  "processed_at": "2026-12-12T08:10:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9d4fff72251d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

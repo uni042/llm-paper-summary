@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-85e4bff4a815983b-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.26836",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.26836",
+    "identity_tokens": [
+      "arXiv:2610.26836"
+    ],
+    "reason": "This paper measures where keeping long PHREEQC tool outputs out of the context window and retrieving them on demand costs LLM agents accuracy through evidence substitution; it is an agent-harness accuracy study with no inference serving, memory or efficiency mechanism.",
+    "first_checked_at": "2026-12-12T08:10:44+00:00",
+    "last_checked_at": "2026-12-12T08:10:44+00:00",
+    "linked_from": [],
+    "title": "Same Simulation, Different Evidence: Where Retrieved Tool Output Costs LLM Agents Accuracy"
+  },
+  "processed_at": "2026-12-12T08:10:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-85e4bff4a815",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

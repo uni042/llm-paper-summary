@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7d11ad1fe073fa26-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2608.13567",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2608.13567",
+    "identity_tokens": [
+      "arXiv:2608.13567"
+    ],
+    "reason": "LLM内部に脳と類似したモジュール型認知アーキテクチャが創発するかを回路分析で検証する解釈可能性・神経科学寄りの研究であり、推論の高速化やメモリ管理への貢献ではないため。",
+    "first_checked_at": "2026-12-12T08:10:43+00:00",
+    "last_checked_at": "2026-12-12T08:10:43+00:00",
+    "linked_from": [],
+    "title": "Modular Cognitive Architecture Emerges in Large Language Models"
+  },
+  "processed_at": "2026-12-12T08:10:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7d11ad1fe073",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

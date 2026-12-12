@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9a158b9b64e05606-unrel-018",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2311.05876",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2311.05876",
+    "identity_tokens": [
+      "arXiv:2311.05876"
+    ],
+    "reason": "知識編集や検索拡張による知識とLLMの統合に関する手法・ベンチマーク・応用のサーベイであり、知識統合という領域の総説であって推論システム技術ではないため。",
+    "first_checked_at": "2026-12-12T08:10:44+00:00",
+    "last_checked_at": "2026-12-12T08:10:44+00:00",
+    "linked_from": [],
+    "title": "Trends in Integration of Knowledge and Large Language Models: A Survey and Taxonomy of Methods, Benchmarks, and Applications"
+  },
+  "processed_at": "2026-12-12T08:10:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9a158b9b64e0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

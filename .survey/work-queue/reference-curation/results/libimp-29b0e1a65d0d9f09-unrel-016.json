@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-29b0e1a65d0d9f09-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2401.00690",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2401.00690",
+    "identity_tokens": [
+      "arXiv:2401.00690"
+    ],
+    "reason": "要旨は多様な制約付き指示へのLLMの追従を測るCoDI-Evalベンチマークを構築し汎化と網羅性を評価する能力ベンチマークであり、推論システムの実行機構は扱っていないため。",
+    "first_checked_at": "2026-12-12T08:10:42+00:00",
+    "last_checked_at": "2026-12-12T08:10:42+00:00",
+    "linked_from": [],
+    "title": "Benchmarking Large Language Models on Controllable Generation under Diversified Instructions"
+  },
+  "processed_at": "2026-12-12T08:10:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-29b0e1a65d0d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-29b0e1a65d0d9f09-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2506.07642",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2506.07642",
+    "identity_tokens": [
+      "arXiv:2506.07642"
+    ],
+    "reason": "要旨は査読質問を木構造に分解・集約して深い査読文を生成するTreeReviewをICLR/NeurIPS由来ベンチマークで評価するが、ここでの効率は査読プロセスの深さと手間の話でありLLM推論基盤の効率化ではないため。",
+    "first_checked_at": "2026-12-12T08:10:42+00:00",
+    "last_checked_at": "2026-12-12T08:10:42+00:00",
+    "linked_from": [],
+    "title": "TreeReview: A Dynamic Tree of Questions Framework for Deep and Efficient LLM-based Scientific Peer Review"
+  },
+  "processed_at": "2026-12-12T08:10:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-29b0e1a65d0d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

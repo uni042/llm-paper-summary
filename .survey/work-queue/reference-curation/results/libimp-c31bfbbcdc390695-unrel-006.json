@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c31bfbbcdc390695-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2605.21405",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2605.21405",
+    "identity_tokens": [
+      "arXiv:2605.21405"
+    ],
+    "reason": "This is an empirical performance and correctness study of LLM-assisted zero-dependency Python libraries versus third-party references; it evaluates generated library code, not LLM inference systems.",
+    "first_checked_at": "2026-12-12T08:10:45+00:00",
+    "last_checked_at": "2026-12-12T08:10:45+00:00",
+    "linked_from": [],
+    "title": "Stdlib or Third-Party? Empirical Performance and Correctness of LLM-Assisted Zero-Dependency Python Libraries"
+  },
+  "processed_at": "2026-12-12T08:10:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c31bfbbcdc39",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

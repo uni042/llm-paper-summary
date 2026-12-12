@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-12T08:09:03+00:00",
-  "record_count": 15948,
+  "updated_at": "2026-12-12T08:10:46+00:00",
+  "record_count": 15968,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -253282,6 +253282,267 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Beyond Retrieval: Learning Compact User Representations for Scalable LLM Personalization"
+    },
+    "DOI:10.1609/aaai.v35i15.17584": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1609/aaai.v35i15.17584",
+      "identity_tokens": [
+        "DOI:10.1609/aaai.v35i15.17584"
+      ],
+      "reason": "要旨は入力語の難しさを相互情報量等で事前推定し単語ごとに必要な層数を決めて高速化する深さ適応Transformerを提案し推論時の計算削減を直接狙うが、対象は文モデリング用の小規模TransformerでありLLMサービング基盤での検証は確認できないため。",
+      "first_checked_at": "2026-12-12T08:10:41+00:00",
+      "last_checked_at": "2026-12-12T08:10:41+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Faster Depth-Adaptive Transformers"
+    },
+    "arXiv:2608.25992": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.25992",
+      "identity_tokens": [
+        "arXiv:2608.25992"
+      ],
+      "reason": "要旨は多段マルチエージェントLLMワークフローで課題進捗を多視点スコア化し時間・コスト予算の下で各ステップの担当LLMをオンラインに選択するProgRouterを提案するが、対象はワークフローの編成層でありサービング実行系でのスループットやメモリの計測は確認できないため。",
+      "first_checked_at": "2026-12-12T08:10:42+00:00",
+      "last_checked_at": "2026-12-12T08:10:42+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "ProgRouter: Online Progress-Guided Orchestration for Multi-Agent LLM Workflows under Quality-Cost Tradeoffs"
+    },
+    "arXiv:2609.30967": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.30967",
+      "identity_tokens": [
+        "arXiv:2609.30967"
+      ],
+      "reason": "要旨はプロンプト構築や呼出ルーティングを行うハーネスコード自体を精度・安全性・トークンコストの多目的で探索するMoMHaを述べトークン消費を設計目的に含むが、対象は課題別ハーネスの自動設計であり推論サービングの実行機構そのものではないため。",
+      "first_checked_at": "2026-12-12T08:10:42+00:00",
+      "last_checked_at": "2026-12-12T08:10:42+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "MoMHa: Multi-Objective Optimization of LLM Harnesses over Accuracy, Safety, and Tokens"
+    },
+    "arXiv:2510.05445": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.05445",
+      "identity_tokens": [
+        "arXiv:2510.05445"
+      ],
+      "reason": "AgentRouter trains a knowledge-graph-guided heterogeneous GNN to route questions across LLM agents and backbones and aggregate their outputs, motivated in part by cost-efficient model selection; that overlaps inference-time model routing, but the contribution is multi-agent QA collaboration accuracy, with no serving system, latency, throughput or memory mechanism.",
+      "first_checked_at": "2026-12-12T08:10:43+00:00",
+      "last_checked_at": "2026-12-12T08:10:43+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "AgentRouter: A Knowledge-Graph-Guided LLM Router for Collaborative Multi-Agent Question Answering"
+    },
+    "arXiv:2504.02168": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2504.02168",
+      "identity_tokens": [
+        "arXiv:2504.02168"
+      ],
+      "reason": "ビジョンモデルの構造剪定がチャネル等の細粒度に限られレイテンシ予測も線形モデル頼みな問題に対し、注意ヘッド・埋め込み等を含む多粒度剪定をレイテンシ制約付き混合整数計画で解くMDPは、レイテンシ考慮のモデル圧縮として関連するが対象はCNN・ViTでありLLM推論での検証はないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:10:44+00:00",
+      "last_checked_at": "2026-12-12T08:10:44+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "MDP: Multidimensional Vision Model Pruning with Latency Constraint"
+    },
+    "DOI:10.1109/tcsvt.2025.3570707": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tcsvt.2025.3570707",
+      "identity_tokens": [
+        "DOI:10.1109/tcsvt.2025.3570707"
+      ],
+      "reason": "8ビット未満の整数学習で量子化誤差と前処理の非効率が残る問題に対し、群量子化の理論上限に迫るShiftQuantとL1正規化で完全に量子化された正規化層を実現する研究であり、低精度計算の知見は推論量子化と隣接するが対象は学習であるためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:10:44+00:00",
+      "last_checked_at": "2026-12-12T08:10:44+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "ShiftQuant: Toward Accurate and Efficient Sub-8-bit Integer Training"
+    },
+    "arXiv:2412.06661": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2412.06661",
+      "identity_tokens": [
+        "arXiv:2412.06661"
+      ],
+      "reason": "Stable Diffusionの量子化で浮動小数点出力との一貫性が崩れる問題に対し、学習・推論一貫性を保つ直列・並列パイプラインと多タイムステップ活性化量子化を提案する研究であり、生成モデル量子化の知見は関連するが対象は拡散モデルでありLLM推論への適用はないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:10:44+00:00",
+      "last_checked_at": "2026-12-12T08:10:44+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Efficiency Meets Fidelity: A Novel Quantization Framework for Stable Diffusion"
+    },
+    "arXiv:2509.11134": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.11134",
+      "identity_tokens": [
+        "arXiv:2509.11134"
+      ],
+      "reason": "LLMで変わったGPU利用パターンとスポットインスタンスの高い追い出し率に対し、需要予測・スポット枠の動的配分・優先度付きプリエンプションを組み合わせたGFSは、LLMワークロードのGPUクラスタスケジューリングとして関連するが、対象はクラウド資源管理であり推論サービング機構そのものではないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:10:44+00:00",
+      "last_checked_at": "2026-12-12T08:10:44+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "GFS: A Preemption-aware Scheduling Framework for GPU Clusters with Predictive Spot Instance Management"
+    },
+    "DOI:10.1109/qomex61742.2024.10598251": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/qomex61742.2024.10598251",
+      "identity_tokens": [
+        "DOI:10.1109/qomex61742.2024.10598251"
+      ],
+      "reason": "LLM搭載NPCとの対話で初回トークン時間とトークン間時間が体験品質へ与える影響を20名のユーザ研究で測った研究であり、推論レイテンシの計測という点で関連するが、機構提案ではなくゲーム応用での主観評価が中心であるためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:10:44+00:00",
+      "last_checked_at": "2026-12-12T08:10:44+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Exploring Conversations with AI NPCs: The Impact of Token Latency on QoE and Player Experience in a Text-Based Game"
+    },
+    "DOI:10.1145/3768985": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3768985",
+      "identity_tokens": [
+        "DOI:10.1145/3768985"
+      ],
+      "reason": "マルチテナントGPUクラスタで分散学習ジョブ間の通信競合が利用率を下げる問題に対し、ラック単位のエポック最適化と全体調整を組み合わせたHarmonicsで学習時間最大33%削減を示す研究であり、集合通信スケジューリングと関連するが対象は学習ジョブであるためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:10:44+00:00",
+      "last_checked_at": "2026-12-12T08:10:44+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Harmonics: Scalable Collective Scheduling in Multi-Tenant GPU Clusters"
+    },
+    "arXiv:2511.22533": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.22533",
+      "identity_tokens": [
+        "arXiv:2511.22533"
+      ],
+      "reason": "3D拡散モデルの反復デノイズ推論を、ボクセル安定化パターンに基づく予測的キャッシュ配分と速度基準の特徴再利用で高速化するFast3Dcacheは、特徴キャッシュによる推論高速化という機構面で関連するが、対象は3D形状生成でありLLM推論への適用は示されていないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:10:44+00:00",
+      "last_checked_at": "2026-12-12T08:10:44+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Fast3Dcache: Training-free 3D Geometry Synthesis Acceleration"
+    },
+    "DOI:10.1109/iccd63220.2024.00083": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iccd63220.2024.00083",
+      "identity_tokens": [
+        "DOI:10.1109/iccd63220.2024.00083"
+      ],
+      "reason": "疎テンソル演算子の高性能化に大きな調整工数が要る問題に対し、形式とスケジュールをDSLと強化学習・ヒューリスティクスで自動調整するAutoSparseは推論カーネルのコンパイラ最適化と関連するが、対象は汎用疎テンソル計算でありLLMワークロード固有の検証はないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:10:44+00:00",
+      "last_checked_at": "2026-12-12T08:10:44+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "AutoSparse: A Source-to-Source Format and Schedule Auto- Tuning Framework for Sparse Tensor Program"
+    },
+    "arXiv:2410.04587": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2410.04587",
+      "identity_tokens": [
+        "arXiv:2410.04587"
+      ],
+      "reason": "オンデバイス言語モデルの関数呼び出しに特化したモデル群Hammerを、無関係関数への感度を高めるデータ拡張と関数マスキングで学習させる研究であり、オンデバイス推論の対象領域に接するものの、貢献の中心は推論ランタイムや効率化機構ではなく関数呼び出しの堅牢性学習にあるため。",
+      "first_checked_at": "2026-12-12T08:10:44+00:00",
+      "last_checked_at": "2026-12-12T08:10:44+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Hammer: Robust Function-Calling for On-Device Language Models via Function Masking"
+    },
+    "arXiv:2606.20713": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.20713",
+      "identity_tokens": [
+        "arXiv:2606.20713"
+      ],
+      "reason": "要旨は予算制約下のAI家庭教師で低コストモデルの生成と評価器による改訂、プレミアムモデルへの選択的エスカレーションを組み合わせるFairTutorのモデルルーティングを提案するが、主目的は教育の公平性でありサービング基盤でのルーティング計測や実装は確認できないため。",
+      "first_checked_at": "2026-12-12T08:10:45+00:00",
+      "last_checked_at": "2026-12-12T08:10:45+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "FairTutor: Equity-Aware Pedagogical LLM Routing for Budget-Constrained AI Tutoring"
+    },
+    "arXiv:2608.24319": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.24319",
+      "identity_tokens": [
+        "arXiv:2608.24319"
+      ],
+      "reason": "This paper proposes a dynamic internal field as a certifiable homeostatic compute governor for an adaptive-depth reasoner, deciding how much to compute and when to stop with a runtime stability check; that overlaps runtime compute control for inference, but it is framed as cognition governance and certifiability, with no serving, latency, memory or throughput system or evaluation.",
+      "first_checked_at": "2026-12-12T08:10:45+00:00",
+      "last_checked_at": "2026-12-12T08:10:45+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Can a Dynamic Internal Field Govern a Transformer's Cognition? Certifiability, not Superiority, in Homeostatic Compute Control"
+    },
+    "DOI:10.1109/edssc64492.2025.11183017": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/edssc64492.2025.11183017",
+      "identity_tokens": [
+        "DOI:10.1109/edssc64492.2025.11183017"
+      ],
+      "reason": "拡散モデルの大きなパラメータと計算コストに対し、パターン剪定・注意層のTop4選択的スパース化・量子化を組み合わせたハードウェア協調設計アクセラレータは、生成モデル推論の高速化機構と関連するが、対象は拡散モデル専用ハードウェアでありLLM推論への適用は示されていないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:10:46+00:00",
+      "last_checked_at": "2026-12-12T08:10:46+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Sparse Diffusion Accelerator with Pattern Pruning, Dynamic Detection and Quantization"
+    },
+    "DOI:10.1109/icnp65844.2025.11192446": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icnp65844.2025.11192446",
+      "identity_tokens": [
+        "DOI:10.1109/icnp65844.2025.11192446"
+      ],
+      "reason": "NCCL等の集合通信ログをNLP解析と異常検出で処理し、分散推論ジョブのprefill/decode別・集合演算別の通信ボトルネックまで可視化するログ解析フレームワークは分散推論の運用計測と関連するが、デモ提案であり対象は主に学習ジョブの障害定位で推論機構そのものではないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:10:46+00:00",
+      "last_checked_at": "2026-12-12T08:10:46+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Demo: Real-Time Collective Communication Log Analyzer for Distributed AI/ML Workloads"
+    },
+    "DOI:10.1109/ispa67752.2025.00019": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ispa67752.2025.00019",
+      "identity_tokens": [
+        "DOI:10.1109/ispa67752.2025.00019"
+      ],
+      "reason": "膨張・転置畳み込みが導入する規則的スパース性を、テンソルへゼロを事前配置せずアドレスレベルの最適化で排除するシストリックアレイCRSPUは推論アクセラレータと関連するが、対象はCNN・GANの畳み込みでありLLMの行列演算への適用は示されていないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:10:46+00:00",
+      "last_checked_at": "2026-12-12T08:10:46+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "CRSPU: Exploit Commonality of Regular Sparsity to Support Various Convolutions on Systolic Arrays"
+    },
+    "DOI:10.1109/mcsoc67473.2025.00065": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/mcsoc67473.2025.00065",
+      "identity_tokens": [
+        "DOI:10.1109/mcsoc67473.2025.00065"
+      ],
+      "reason": "スパイクの疎性がレジスタ・キャッシュ・メモリ間のデータ移動をどう減らすかを推定するSNNメモリ階層プロファイラは、データ移動支配型のエネルギー評価という観点で推論計測と関連するが、対象はSNNハードウェア設計支援でありLLM推論システムの議論はないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:10:46+00:00",
+      "last_checked_at": "2026-12-12T08:10:46+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Profiling Data Movement in SNN Memory Hierarchies"
+    },
+    "DOI:10.48550/arxiv.2603.19896": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.48550/arxiv.2603.19896",
+      "identity_tokens": [
+        "DOI:10.48550/arxiv.2603.19896",
+        "arXiv:2603.19896"
+      ],
+      "reason": "要旨はツール使用LLMエージェントの応答・検索・ツール呼出・検証・停止の選択を利得とコストで制御するutility-guided orchestrationを提案しトークン消費とレイテンシの削減を狙うが、対象はエージェントの行動方策でありサービング実行系での実装・計測ではないため。",
+      "first_checked_at": "2026-12-12T08:10:46+00:00",
+      "last_checked_at": "2026-12-12T08:10:46+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Utility-Guided Agent Orchestration for Efficient LLM Tool Use"
     }
   }
 }

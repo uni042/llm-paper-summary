@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-984637dc13b1a372-border-018",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/iccd63220.2024.00083",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/iccd63220.2024.00083",
+    "identity_tokens": [
+      "DOI:10.1109/iccd63220.2024.00083"
+    ],
+    "reason": "疎テンソル演算子の高性能化に大きな調整工数が要る問題に対し、形式とスケジュールをDSLと強化学習・ヒューリスティクスで自動調整するAutoSparseは推論カーネルのコンパイラ最適化と関連するが、対象は汎用疎テンソル計算でありLLMワークロード固有の検証はないためborderlineとした。",
+    "first_checked_at": "2026-12-12T08:10:44+00:00",
+    "last_checked_at": "2026-12-12T08:10:44+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "AutoSparse: A Source-to-Source Format and Schedule Auto- Tuning Framework for Sparse Tensor Program"
+  },
+  "processed_at": "2026-12-12T08:10:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-984637dc13b1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

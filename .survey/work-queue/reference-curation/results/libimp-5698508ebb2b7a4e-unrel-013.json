@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5698508ebb2b7a4e-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2410.05340",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2410.05340",
+    "identity_tokens": [
+      "arXiv:2410.05340"
+    ],
+    "reason": "要旨はVLMが生成する検証質問でLLM生成CADコードの3D形状を反復検証・改善するCADCodeVerifyを述べるが、対象はCAD設計生成という応用でありLLM推論システムではないため。",
+    "first_checked_at": "2026-12-12T08:10:42+00:00",
+    "last_checked_at": "2026-12-12T08:10:42+00:00",
+    "linked_from": [],
+    "title": "Generating CAD Code with Vision-Language Models for 3D Designs"
+  },
+  "processed_at": "2026-12-12T08:10:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5698508ebb2b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

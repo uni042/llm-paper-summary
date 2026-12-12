@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-763030709ea01461-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2409.11242",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2409.11242",
+    "identity_tokens": [
+      "arXiv:2409.11242"
+    ],
+    "reason": "RAGにおけるLLMの信頼性を根拠帰属と拒否学習で測り高めるTrust-Score/Trust-Alignの研究であり、RAGの信頼性という応用品質の課題であって推論システム技術ではないため。",
+    "first_checked_at": "2026-12-12T08:10:43+00:00",
+    "last_checked_at": "2026-12-12T08:10:43+00:00",
+    "linked_from": [],
+    "title": "Measuring and Enhancing Trustworthiness of LLMs in RAG through Grounded Attributions and Learning to Refuse"
+  },
+  "processed_at": "2026-12-12T08:10:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-763030709ea0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

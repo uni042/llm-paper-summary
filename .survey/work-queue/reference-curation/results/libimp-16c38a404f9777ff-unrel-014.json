@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-16c38a404f9777ff-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2407.13934",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2407.13934",
+    "identity_tokens": [
+      "arXiv:2407.13934"
+    ],
+    "reason": "要旨はバイアス・透明性・攻撃脆弱性・環境影響などLLMの信頼性課題と倫理的監督や規制による対処を総説する論文であり、推論システムの実行機構への技術的貢献は確認できないため。",
+    "first_checked_at": "2026-12-12T08:10:41+00:00",
+    "last_checked_at": "2026-12-12T08:10:41+00:00",
+    "linked_from": [],
+    "title": "Towards Trustworthy AI: A Review of Ethical and Robust Large Language Models"
+  },
+  "processed_at": "2026-12-12T08:10:41+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-16c38a404f97",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

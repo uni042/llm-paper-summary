@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-583c18d21ddd9e2c-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2402.11129",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2402.11129",
+    "identity_tokens": [
+      "arXiv:2402.11129"
+    ],
+    "reason": "BlendFilter improves retrieval-augmented LLMs by blending generated queries and filtering noisy retrieved knowledge; it is a RAG accuracy method, not an inference serving or efficiency system.",
+    "first_checked_at": "2026-12-12T08:10:43+00:00",
+    "last_checked_at": "2026-12-12T08:10:43+00:00",
+    "linked_from": [],
+    "title": "BlendFilter: Advancing Retrieval-Augmented Large Language Models via Query Generation Blending and Knowledge Filtering"
+  },
+  "processed_at": "2026-12-12T08:10:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-583c18d21ddd",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

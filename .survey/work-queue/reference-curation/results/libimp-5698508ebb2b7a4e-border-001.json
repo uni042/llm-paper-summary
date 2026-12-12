@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5698508ebb2b7a4e-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2608.25992",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2608.25992",
+    "identity_tokens": [
+      "arXiv:2608.25992"
+    ],
+    "reason": "要旨は多段マルチエージェントLLMワークフローで課題進捗を多視点スコア化し時間・コスト予算の下で各ステップの担当LLMをオンラインに選択するProgRouterを提案するが、対象はワークフローの編成層でありサービング実行系でのスループットやメモリの計測は確認できないため。",
+    "first_checked_at": "2026-12-12T08:10:42+00:00",
+    "last_checked_at": "2026-12-12T08:10:42+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "ProgRouter: Online Progress-Guided Orchestration for Multi-Agent LLM Workflows under Quality-Cost Tradeoffs"
+  },
+  "processed_at": "2026-12-12T08:10:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5698508ebb2b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

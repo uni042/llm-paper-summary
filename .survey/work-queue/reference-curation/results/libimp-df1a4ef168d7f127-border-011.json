@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-df1a4ef168d7f127-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.48550/arxiv.2603.19896",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.48550/arxiv.2603.19896",
+    "identity_tokens": [
+      "DOI:10.48550/arxiv.2603.19896",
+      "arXiv:2603.19896"
+    ],
+    "reason": "要旨はツール使用LLMエージェントの応答・検索・ツール呼出・検証・停止の選択を利得とコストで制御するutility-guided orchestrationを提案しトークン消費とレイテンシの削減を狙うが、対象はエージェントの行動方策でありサービング実行系での実装・計測ではないため。",
+    "first_checked_at": "2026-12-12T08:10:46+00:00",
+    "last_checked_at": "2026-12-12T08:10:46+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Utility-Guided Agent Orchestration for Efficient LLM Tool Use"
+  },
+  "processed_at": "2026-12-12T08:10:46+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-df1a4ef168d7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

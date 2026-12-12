@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7d11ad1fe073fa26-unrel-018",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2602.00123",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2602.00123",
+    "identity_tokens": [
+      "arXiv:2602.00123"
+    ],
+    "reason": "Vision-Language Modelが画像観察者の感情をどれだけ予測できるかを感情画像データセットでベンチマークする研究であり、感情認識の能力評価であって推論システム技術ではないため。",
+    "first_checked_at": "2026-12-12T08:10:43+00:00",
+    "last_checked_at": "2026-12-12T08:10:43+00:00",
+    "linked_from": [],
+    "title": "Visual Affect Analysis: Predicting Emotions of Image Viewers with Vision-Language Models"
+  },
+  "processed_at": "2026-12-12T08:10:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7d11ad1fe073",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

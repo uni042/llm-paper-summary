@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9a158b9b64e05606-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2410.04587",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2410.04587",
+    "identity_tokens": [
+      "arXiv:2410.04587"
+    ],
+    "reason": "オンデバイス言語モデルの関数呼び出しに特化したモデル群Hammerを、無関係関数への感度を高めるデータ拡張と関数マスキングで学習させる研究であり、オンデバイス推論の対象領域に接するものの、貢献の中心は推論ランタイムや効率化機構ではなく関数呼び出しの堅牢性学習にあるため。",
+    "first_checked_at": "2026-12-12T08:10:44+00:00",
+    "last_checked_at": "2026-12-12T08:10:44+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Hammer: Robust Function-Calling for On-Device Language Models via Function Masking"
+  },
+  "processed_at": "2026-12-12T08:10:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9a158b9b64e0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

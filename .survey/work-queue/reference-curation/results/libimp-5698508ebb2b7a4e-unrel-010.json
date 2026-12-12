@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5698508ebb2b7a4e-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2403.16437",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2403.16437",
+    "identity_tokens": [
+      "arXiv:2403.16437"
+    ],
+    "reason": "要旨はプログラムの入力・出力だけでなく実行経路等の中間挙動までコードLLMが推論できるかを測るREval評価フレームワークであり、ここでのランタイムは対象プログラムの挙動であってLLM推論基盤ではないため。",
+    "first_checked_at": "2026-12-12T08:10:42+00:00",
+    "last_checked_at": "2026-12-12T08:10:42+00:00",
+    "linked_from": [],
+    "title": "Reasoning Runtime Behavior of a Program with LLM: How Far are We?"
+  },
+  "processed_at": "2026-12-12T08:10:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5698508ebb2b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
