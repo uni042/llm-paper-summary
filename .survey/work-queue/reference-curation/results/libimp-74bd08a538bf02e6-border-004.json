@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-74bd08a538bf02e6-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2410.11786",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2410.11786",
+    "identity_tokens": [
+      "arXiv:2410.11786",
+      "id:arXiv:2410.11786",
+      "url:https://arxiv.org/abs/2410.11786"
+    ],
+    "reason": "継続事前学習で各入力トークンの保持確率を学習しタスク非依存に最大10倍のプロンプト圧縮を行うSelection-pを提案しているが、主にICLプロンプト短縮であり推論システム機構との接続が間接的なため保留とする。",
+    "first_checked_at": "2026-12-12T17:34:18+00:00",
+    "last_checked_at": "2026-12-12T17:34:18+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2304.08467-learning-to-compress-prompts-with-gist-tokens.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Selection-p: Self-Supervised Task-Agnostic Prompt Compression for Faithfulness and Transferability"
+  },
+  "processed_at": "2026-12-12T17:34:18+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-74bd08a538bf",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

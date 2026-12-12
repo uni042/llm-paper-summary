@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c86f0e1f9e7ebe32-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2505.18934",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2505.18934",
+    "identity_tokens": [
+      "arXiv:2505.18934",
+      "id:arXiv:2505.18934",
+      "url:https://arxiv.org/abs/2505.18934"
+    ],
+    "reason": "異種グラフ異常検知向けのカイ二乗ウェーブレットGNN（ChiGAD）の研究であり、LLM推論・学習とは無関係である。",
+    "first_checked_at": "2026-12-12T17:34:21+00:00",
+    "last_checked_at": "2026-12-12T17:34:21+00:00",
+    "linked_from": [
+      "papers/inference/19-inference-evaluation-benchmarking/2026-2607.14557-seeing-the-end-at-step-zero-accelerating-diffusion-mllms-via-mlp-sparsit.md"
+    ],
+    "title": "Chi-Square Wavelet Graph Neural Networks for Heterogeneous Graph Anomaly Detection"
+  },
+  "processed_at": "2026-12-12T17:34:21+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c86f0e1f9e7e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

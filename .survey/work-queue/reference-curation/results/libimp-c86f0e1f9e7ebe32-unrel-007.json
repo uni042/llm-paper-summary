@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c86f0e1f9e7ebe32-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2410.18921",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2410.18921",
+    "identity_tokens": [
+      "arXiv:2410.18921",
+      "id:arXiv:2410.18921",
+      "url:https://arxiv.org/abs/2410.18921"
+    ],
+    "reason": "前提矛盾を含む算数問題ベンチマーク（FaultyMath）によるLLMの論理整合性評価であり、推論システム研究ではない。",
+    "first_checked_at": "2026-12-12T17:34:21+00:00",
+    "last_checked_at": "2026-12-12T17:34:21+00:00",
+    "linked_from": [
+      "papers/inference/07-kv-cache-optimization-compression/2024-2405.04434-deepseek-v2-mla.md"
+    ],
+    "title": "From Blind Solvers to Logical Thinkers: Benchmarking LLMs' Logical Integrity on Faulty Mathematical Problems"
+  },
+  "processed_at": "2026-12-12T17:34:21+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c86f0e1f9e7e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

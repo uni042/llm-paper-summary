@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-12T14:36:04+00:00",
-  "record_count": 16024,
+  "updated_at": "2026-12-12T17:34:23+00:00",
+  "record_count": 16027,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -250907,21 +250907,6 @@
       "borderline_recheck_count": 0,
       "title": "Don't Waste Tokens: Relaxed Resampling Speculative Decoding (RRSD) for Autoregressive Image Generation"
     },
-    "arXiv:2612.17007": {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2612.17007",
-      "identity_tokens": [
-        "arXiv:2612.17007",
-        "id:arXiv:2612.17007",
-        "url:https://arxiv.org/abs/2612.17007"
-      ],
-      "reason": "Applies an LLM with deadline fallback as a Multi-access Edge Computing task-offloading controller rather than optimizing LLM inference infrastructure.",
-      "first_checked_at": "2026-12-11T22:18:39+00:00",
-      "last_checked_at": "2026-12-11T22:18:39+00:00",
-      "linked_from": [],
-      "borderline_recheck_count": 0,
-      "title": "Deadline-Aware LLM-Assisted Task Offloading for Multi-access Edge Computing"
-    },
     "arXiv:2612.16993": {
       "classification": "borderline",
       "canonical_id": "arXiv:2612.16993",
@@ -250930,9 +250915,9 @@
         "id:arXiv:2612.16993",
         "url:https://arxiv.org/abs/2612.16993"
       ],
-      "reason": "Formal Verus verification case study of MoE inference components in nano-vLLM; software-verification methodology rather than inference performance optimization.",
+      "reason": "nano-vLLMへのMoE（GQA/TP/EP/DP・Tritonカーネル）実装をVerusで形式検証する人間・AI協調ワークフローの事例研究であり、推論性能最適化よりも形式検証手法が主題のため保留とする。",
       "first_checked_at": "2026-12-11T22:18:40+00:00",
-      "last_checked_at": "2026-12-11T22:18:40+00:00",
+      "last_checked_at": "2026-12-12T17:34:17+00:00",
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM"
@@ -251035,9 +251020,9 @@
         "id:arXiv:2612.16421",
         "url:https://arxiv.org/abs/2612.16421"
       ],
-      "reason": "Hardware Awareness Benchmark and Alloy execution-tested primitive catalog help coding agents write kernels for emerging accelerators, focusing on agent tooling.",
+      "reason": "新規アクセラレータ向けカーネル合成を支援する実行テスト済みプリミティブ辞書（Alloy）と知識ベンチマーク（HAB）を提案しており、カーネル生成支援として推論基盤と関連するが間接的である。",
       "first_checked_at": "2026-12-11T22:18:40+00:00",
-      "last_checked_at": "2026-12-11T22:18:40+00:00",
+      "last_checked_at": "2026-12-12T17:34:18+00:00",
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Beyond the Headers: Execution-Tested Hardware Documentation for Coding Agents"
@@ -254272,6 +254257,73 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "QiMeng-GEMM: Automatically Generating High-Performance Matrix Multiplication Code by Exploiting Large Language Models"
+    },
+    "arXiv:2612.13933": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.13933",
+      "identity_tokens": [
+        "arXiv:2612.13933",
+        "id:arXiv:2612.13933",
+        "url:https://arxiv.org/abs/2612.13933"
+      ],
+      "reason": "自動運転生成シミュレータのロールアウトでプランナー実行と観測レンダリングを投機的実行・検証で並列化する枠組みであり、投機的実行の発想を応用するが自動運転シミュレータ特化のため保留とする。",
+      "first_checked_at": "2026-12-12T17:34:18+00:00",
+      "last_checked_at": "2026-12-12T17:34:18+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Scalable Rollout Generation for Generative Driving Simulators"
+    },
+    "arXiv:2410.11786": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2410.11786",
+      "identity_tokens": [
+        "arXiv:2410.11786",
+        "id:arXiv:2410.11786",
+        "url:https://arxiv.org/abs/2410.11786"
+      ],
+      "reason": "継続事前学習で各入力トークンの保持確率を学習しタスク非依存に最大10倍のプロンプト圧縮を行うSelection-pを提案しているが、主にICLプロンプト短縮であり推論システム機構との接続が間接的なため保留とする。",
+      "first_checked_at": "2026-12-12T17:34:18+00:00",
+      "last_checked_at": "2026-12-12T17:34:18+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2304.08467-learning-to-compress-prompts-with-gist-tokens.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Selection-p: Self-Supervised Task-Agnostic Prompt Compression for Faithfulness and Transferability"
+    },
+    "arXiv:2407.04923": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2407.04923",
+      "identity_tokens": [
+        "arXiv:2407.04923",
+        "id:arXiv:2407.04923",
+        "url:https://arxiv.org/abs/2407.04923"
+      ],
+      "reason": "最大512K文脈を扱うマルチモーダルLLM（OmChat）の段階的事前学習レシピと動的視覚符号化・動画ベンチマークを提案しているが、モデル学習レシピが主でシステム最適化ではないため保留とする。",
+      "first_checked_at": "2026-12-12T17:34:21+00:00",
+      "last_checked_at": "2026-12-12T17:34:21+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2310.01889-ring-attention-blockwise-transformers.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "OmChat: A Recipe to Train Multimodal Language Models with Strong Long Context and Video Understanding"
+    },
+    "arXiv:2508.04037": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2508.04037",
+      "identity_tokens": [
+        "arXiv:2508.04037",
+        "id:arXiv:2508.04037",
+        "url:https://arxiv.org/abs/2508.04037"
+      ],
+      "reason": "GUI操作MLLMエージェント（SEA）の長期軌道学習負荷を下げるEfficient Step-wise RLを提案しているが、主眼はGUIエージェント学習・能力向上にあり推論/学習システム論文としては周辺的なため保留とする。",
+      "first_checked_at": "2026-12-12T17:34:21+00:00",
+      "last_checked_at": "2026-12-12T17:34:21+00:00",
+      "linked_from": [
+        "papers/inference/04-conditional-computation/2024-2411.17465-showui-one-vision-language-action-model-for-gui-visual-agent.md",
+        "papers/inference/99-other-inference-systems/2024-2411.17465-showui-one-vision-language-action-model-for-gui-visual-agent.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Evolving in Tasks: Empowering the Multi-modality Large Language Model as the Computer Use Agent"
     }
   }
 }
