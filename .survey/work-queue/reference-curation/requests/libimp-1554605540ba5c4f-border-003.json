@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-1554605540ba5c4f-border-003",
+  "operation": "mark_borderline",
+  "canonical_id": "DOI:10.1145/3620665.3640364",
+  "reason": "FP8等の低精度・バッチ化GEMMで値の再利用余地が大きい点に着目し、固有積だけを計算して時間符号化で選択する値レベル並列性で乗算器なしGEMMを行うCaratアーキテクチャは推論計算ハードウェアと関連するが、対象は汎用DNNのGEMMでありLLM推論固有の検証はないためborderlineとした。",
+  "title": "Carat: Unlocking Value-Level Parallelism for Multiplier-Free GEMMs",
+  "identity_tokens": [
+    "DOI:10.1145/3620665.3640364"
+  ],
+  "linked_from": [],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1554605540ba",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}
