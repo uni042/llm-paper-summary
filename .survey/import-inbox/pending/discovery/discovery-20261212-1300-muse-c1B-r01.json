@@ -1,0 +1,760 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261212-c1B-r01",
+ "reference_main_sha": "00696e376f6a826511e9c9573d652e12be611eff",
+ "record_count": 50,
+ "records": [
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2611.18422",
+   "identity_tokens": [
+    "arXiv:2611.18422"
+   ],
+   "title": "The State Is Not the Bottleneck: A Paged-State Gated-DeltaNet Tile on a Tri-Mode Multicast Mesh, Bit-Exact from RTL to Silicon",
+   "reason": "The abstract reports a silicon-measured FPGA decode tile for a 369M hybrid Gated DeltaNet model: the fixed recurrent state is paged to LPDDR4 every token, paging is measured at 5.4-8.0% of per-token time across burst lengths, and outputs are bit-exact over 7,613 layer-tokens; this is a direct on-device LLM inference and state-memory contribution.",
+   "source_url": "https://arxiv.org/abs/2611.18422",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 12
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "DOI:10.36227/techrxiv.176157881.11572886/v1",
+   "identity_tokens": [
+    "DOI:10.36227/techrxiv.176157881.11572886/v1"
+   ],
+   "title": "APEX-Q: Arbitrary-dimension Product-EXtension Quantization for Accelerated LLM Deployment (Student Abstract)",
+   "reason": "APEX-Q presents a product-quantization framework for LLM compression with arbitrary-dimensional subvector partitions instead of fixed PQ partitions, matching 4-bit and 8-bit baselines as post-training quantization without retraining and analysing codebook-size versus hardware-efficiency trade-offs; this is a direct quantization-for-LLM-deployment contribution.",
+   "source_url": "https://doi.org/10.36227/techrxiv.176157881.11572886/v1",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 34
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2601.05075",
+   "identity_tokens": [
+    "arXiv:2601.05075"
+   ],
+   "title": "SemPA: Improving Sentence Embeddings of Large Language Models through Semantic Preference Alignment",
+   "reason": "SemPA applies sentence-level DPO on a paraphrase-generation task to improve LLM sentence embeddings while preserving generation; it is a representation-learning training method with no inference serving, memory, or decoding contribution.",
+   "source_url": "https://arxiv.org/abs/2601.05075",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 378
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2602.18823",
+   "identity_tokens": [
+    "arXiv:2602.18823"
+   ],
+   "title": "EvalSense: A Framework for Domain-Specific LLM (Meta-)Evaluation",
+   "reason": "EvalSense is a framework for constructing domain-specific LLM evaluation suites, with an interactive guide and meta-evaluation on perturbed data demonstrated on clinical-note generation; evaluation tooling only, with no inference-system mechanism.",
+   "source_url": "https://arxiv.org/abs/2602.18823",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 380
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.25750",
+   "identity_tokens": [
+    "arXiv:2603.25750"
+   ],
+   "title": "Sommelier: Scalable Open Multi-turn Audio Pre-processing for Full-duplex Speech Language Models",
+   "reason": "Sommelier is an open data pre-processing pipeline producing multi-speaker conversational audio for training full-duplex speech language models; it addresses training-data scarcity and diarization errors, not inference execution.",
+   "source_url": "https://arxiv.org/abs/2603.25750",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 381
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2604.19742",
+   "identity_tokens": [
+    "arXiv:2604.19742"
+   ],
+   "title": "PlayCoder: Making LLM-Generated GUI Code Playable",
+   "reason": "PlayCoder and PlayEval assess and improve whether LLM-generated GUI code is playable end-to-end across 43 applications; this is code-generation quality evaluation and agent scaffolding, with no inference-system contribution.",
+   "source_url": "https://arxiv.org/abs/2604.19742",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 382
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.19358",
+   "identity_tokens": [
+    "arXiv:2605.19358"
+   ],
+   "title": "Taming the Thinker: Conditional Entropy Shaping for Adaptive LLM Reasoning",
+   "reason": "Conditional Entropy Shaping is an RL training policy on DeepSeek-R1-Distill-7B that penalises or rewards high-entropy forking tokens to shorten responses on math benchmarks; a training method for reasoning quality and length, not an inference-system mechanism.",
+   "source_url": "https://arxiv.org/abs/2605.19358",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 384
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.10296",
+   "identity_tokens": [
+    "arXiv:2606.10296"
+   ],
+   "title": "The Confident Liar: Diagnosing Multi-Agent Debate with Log-Probabilities and LLM-as-Judge",
+   "reason": "This paper diagnoses two-agent debate using log-probabilities and an LLM judge, finding confidence aligns with judged quality twice as strongly for the Constructor as for the Auditor; it is an analysis of multi-agent reasoning behaviour, not inference systems.",
+   "source_url": "https://arxiv.org/abs/2606.10296",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 385
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2608.29028",
+   "identity_tokens": [
+    "arXiv:2608.29028"
+   ],
+   "title": "Facts Without Rules: Boundary Metadata Collapse in Multi-Agent LLM Handoffs",
+   "reason": "The study shows handoff summaries in multi-agent LLM systems preserve operational facts while boundary metadata collapses, causing privacy leakage; it analyses agent communication artefacts and proposes no inference serving, memory, or decoding technique.",
+   "source_url": "https://arxiv.org/abs/2608.29028",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 386
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2602.22764",
+   "identity_tokens": [
+    "arXiv:2602.22764"
+   ],
+   "title": "Evaluating and Improving Automated Repository-Level Rust Issue Resolution with LLM-based Agents",
+   "reason": "The work benchmarks LLM agents on repository-level Rust issue resolution and proposes RUSTFORGER with test-environment setup and metaprogramming-based tracing, resolving 28% versus 21.2% baselines; a software-engineering agent study, not inference systems.",
+   "source_url": "https://arxiv.org/abs/2602.22764",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 389
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2602.15983",
+   "identity_tokens": [
+    "arXiv:2602.15983"
+   ],
+   "title": "ReLoop: Structured Modeling and Behavioral Verification for Reliable LLM-Based Optimization",
+   "reason": "ReLoop structures LLM-based optimisation-problem formulation and verifies it by solver-based parameter perturbation, reaching 100% executable code on Claude Opus 4.6; the contribution is formulation reliability for optimisation modelling, not inference execution.",
+   "source_url": "https://arxiv.org/abs/2602.15983",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 393
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2601.14943",
+   "identity_tokens": [
+    "arXiv:2601.14943"
+   ],
+   "title": "State of the Art of LLM-Enabled Interaction with Visualization",
+   "reason": "This is a PRISMA-guided survey of 48 papers on LLM-enabled interaction with data visualisation, classified by domain, task, representation, and modality; a visualisation-interaction survey with no inference-system content.",
+   "source_url": "https://arxiv.org/abs/2601.14943",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 400
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2604.08476",
+   "identity_tokens": [
+    "arXiv:2604.08476"
+   ],
+   "title": "Faithful GRPO: Improving Visual Spatial Reasoning in Multimodal Language Models via Constrained Policy Optimization",
+   "reason": "Faithful GRPO is a constrained policy-optimisation training method fixing CoT traces that are inconsistent with final answers in multimodal reasoning models; RL training for reasoning faithfulness, not an inference-system contribution.",
+   "source_url": "https://arxiv.org/abs/2604.08476",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 402
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.14460",
+   "identity_tokens": [
+    "arXiv:2605.14460"
+   ],
+   "title": "Exploiting LLM Agent Supply Chains via Payload-less Skills",
+   "reason": "The paper shows payload-less third-party skills can induce malicious behaviour in LLM agents through dynamically synthesised content, bypassing code scanners; an agent supply-chain security study, not inference systems.",
+   "source_url": "https://arxiv.org/abs/2605.14460",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 404
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2601.07935",
+   "identity_tokens": [
+    "arXiv:2601.07935"
+   ],
+   "title": "Towards Specialized Generalists: A Multi-Task MoE-LoRA Framework for Domain-Specific LLM Adaptation",
+   "reason": "Med-MoE-LoRA routes medical sub-tasks through a multi-task MoE-LoRA adapter to address stability-plasticity and task interference in clinical LLM adaptation; despite the MoE name, it is domain fine-tuning for medicine with no inference-system mechanism.",
+   "source_url": "https://arxiv.org/abs/2601.07935",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 406
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.06874",
+   "identity_tokens": [
+    "arXiv:2603.06874"
+   ],
+   "title": "LieCraft: A Multi-Agent Framework for Evaluating Deceptive Capabilities in Language Models",
+   "reason": "LieCraft is a multiplayer hidden-role game sandbox for measuring deceptive capabilities of language models over long horizons; a safety evaluation environment only, with no inference-system contribution.",
+   "source_url": "https://arxiv.org/abs/2603.06874",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 408
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2604.06231",
+   "identity_tokens": [
+    "arXiv:2604.06231"
+   ],
+   "title": "Automating Database-Native Function Code Synthesis with LLMs",
+   "reason": "The work automates synthesis of database-native function code with LLMs, handling function-unit registration and internal references in database kernels; LLM code generation for database development, not LLM inference systems.",
+   "source_url": "https://arxiv.org/abs/2604.06231",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 409
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2209.12892",
+   "identity_tokens": [
+    "arXiv:2209.12892"
+   ],
+   "title": "Learning to Learn with Generative Models of Neural Network Checkpoints",
+   "reason": "A conditional diffusion transformer is trained on neural-network checkpoints to generate parameter updates achieving a prompted loss in one step; this is learned optimisation over model weights, unrelated to LLM inference execution.",
+   "source_url": "https://arxiv.org/abs/2209.12892",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 414
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2602.15823",
+   "identity_tokens": [
+    "arXiv:2602.15823"
+   ],
+   "title": "CrispEdit: Low-Curvature Projections for Scalable Non-Destructive LLM Editing",
+   "reason": "CrispEdit projects LLM weight edits onto the low-curvature subspace of a capability-loss landscape to avoid corrupting general abilities during model editing; a model-editing algorithm, not an inference-system contribution.",
+   "source_url": "https://arxiv.org/abs/2602.15823",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 416
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.14643",
+   "identity_tokens": [
+    "arXiv:2603.14643"
+   ],
+   "title": "Argumentation for Explainable and Globally Contestable Decision Support with LLMs",
+   "reason": "ArgEval augments LLMs with computational argumentation so decisions can be explained and globally contested beyond pre-defined binary choices; decision-support explainability work, not inference systems.",
+   "source_url": "https://arxiv.org/abs/2603.14643",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 417
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2604.24703",
+   "identity_tokens": [
+    "arXiv:2604.24703"
+   ],
+   "title": "Defective Task Descriptions in LLM-Based Code Generation: Detection and Analysis",
+   "reason": "SpecValidator is a small fine-tuned classifier detecting lexical vagueness, under-specification, and formatting defects in task descriptions for LLM code generation; an input-quality analysis tool, not an inference-system mechanism.",
+   "source_url": "https://arxiv.org/abs/2604.24703",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 418
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2606.16591",
+   "identity_tokens": [
+    "arXiv:2606.16591"
+   ],
+   "title": "SING: Synthetic Intention Graph for Scalable Active Tool Discovery in LLM Agents",
+   "reason": "SING builds an intention-tool graph for active tool discovery in LLM agents and reports reducing full-corpus tool-schema exposure by 99.8%, which would cut prompt/context cost at inference; however the measured contribution is retrieval recall and downstream task success, not an inference-serving or execution mechanism, so the systems contribution is thin.",
+   "source_url": "https://arxiv.org/abs/2606.16591",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 420
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2502.03438",
+   "identity_tokens": [
+    "arXiv:2502.03438"
+   ],
+   "title": "BFS-Prover: Scalable Best-First Tree Search for LLM-based Automatic Theorem Proving",
+   "reason": "BFS-Prover scales best-first tree search with expert iteration for LLM-based Lean4 theorem proving; the search targets proof discovery in a mathematics application, with no inference serving or execution contribution.",
+   "source_url": "https://arxiv.org/abs/2502.03438",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 428
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2602.02416",
+   "identity_tokens": [
+    "arXiv:2602.02416"
+   ],
+   "title": "Structure Enables Effective Self-Localization of Errors in LLMs",
+   "reason": "The paper structures reasoning into discrete thought steps so LLMs can localise their own errors, and adds Iterative Correction Sampling of Thoughts; a prompting/self-correction study of reasoning behaviour, not inference systems.",
+   "source_url": "https://arxiv.org/abs/2602.02416",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 430
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2602.21585",
+   "identity_tokens": [
+    "arXiv:2602.21585"
+   ],
+   "title": "Duel-Evolve: Reward-Free Test-Time Scaling via LLM Self-Preferences",
+   "reason": "Duel-Evolve optimises discrete LLM outputs at test time using pairwise self-preferences aggregated by a Bayesian Bradley-Terry model, gaining 20 points on MathBench; test-time search for output quality, with no inference-efficiency or systems mechanism.",
+   "source_url": "https://arxiv.org/abs/2602.21585",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 432
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.10753",
+   "identity_tokens": [
+    "arXiv:2603.10753"
+   ],
+   "title": "A PUF-Based Approach for Copy Protection of Intellectual Property in Neural Network Models",
+   "reason": "The approach binds neural-network weights to PUF-derived hardware identity so models cannot be copied onto cloned production machines; IP copy protection for generic NN models, not an LLM inference-system contribution.",
+   "source_url": "https://arxiv.org/abs/2603.10753",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 433
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2604.14629",
+   "identity_tokens": [
+    "arXiv:2604.14629"
+   ],
+   "title": "Switch-KD: Visual-Switch Knowledge Distillation for Vision-Language Models",
+   "reason": "Switch-KD distils a 3B teacher into a 0.5B TinyLLaVA student via visual-switch distillation in a shared text-probability space, motivated by VLM deployment in resource-constrained settings; the link to inference is only through the smaller student model, and the method itself is a training-time distillation loss with no inference mechanism.",
+   "source_url": "https://arxiv.org/abs/2604.14629",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 434
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.12729",
+   "identity_tokens": [
+    "arXiv:2605.12729"
+   ],
+   "title": "Large Language Models for Agentic NetOps and AIOps: Architectures, Evaluation, and Safety",
+   "reason": "This survey reviews agentic LLM use in network operations and AIOps, stratifying evidence on telemetry retrieval, incident diagnosis, and bounded remediation; an operations-domain survey with no inference-system mechanism.",
+   "source_url": "https://arxiv.org/abs/2605.12729",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 436
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2608.27505",
+   "identity_tokens": [
+    "arXiv:2608.27505"
+   ],
+   "title": "A Survey on Rubric-Guided Reinforcement Learning for Language Models",
+   "reason": "The survey organises rubric-guided reinforcement learning for language models, framing constitutions in a Bayesian view of reward design; an RLHF training survey, not LLM inference-system engineering.",
+   "source_url": "https://arxiv.org/abs/2608.27505",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 438
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.3390/fi18060282",
+   "identity_tokens": [
+    "DOI:10.3390/fi18060282"
+   ],
+   "title": "A Transformer-Based Intrusion Detection System for Zero-Day Attack Detection in IoT Networks",
+   "reason": "The abstract describes a dual-stage transformer IDS operating on raw packet payloads to detect zero-day attacks in IoT and battlefield networks, improving F1 by 44% on MQTT-IoT; a network-security classification application, not LLM inference systems.",
+   "source_url": "https://doi.org/10.3390/fi18060282",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 449
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2602.16977",
+   "identity_tokens": [
+    "arXiv:2602.16977"
+   ],
+   "title": "Fail-Closed Alignment for Large Language Models",
+   "reason": "Fail-closed alignment redesigns refusal so suppressing a single latent feature cannot collapse safety behaviour, using redundant causal pathways; an alignment/safety method, not an inference-system contribution.",
+   "source_url": "https://arxiv.org/abs/2602.16977",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 452
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.22709",
+   "identity_tokens": [
+    "arXiv:2603.22709"
+   ],
+   "title": "Who Spoke What When? Evaluating Spoken Language Models for Conversational ASR with Semantic and Overlap-Aware Metrics",
+   "reason": "The study compares LLM-based and modular pipelines for multi-speaker conversational ASR and introduces tcpSemER to capture meaning-altering errors; speech-recognition evaluation, not LLM inference systems.",
+   "source_url": "https://arxiv.org/abs/2603.22709",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 453
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2604.13717",
+   "identity_tokens": [
+    "arXiv:2604.13717"
+   ],
+   "title": "On Cost-Effective LLM-as-a-Judge Improvement Techniques",
+   "reason": "Four drop-in techniques (ensemble scoring, criteria injection, calibration context, adaptive escalation) are tested for improving LLM-as-a-judge accuracy on RewardBench 2; despite the cost-effective framing, the subject is judge reliability in evaluation pipelines, not inference systems.",
+   "source_url": "https://arxiv.org/abs/2604.13717",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 454
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.25310",
+   "identity_tokens": [
+    "arXiv:2605.25310"
+   ],
+   "title": "Tool-Call Dependency Structure is Linearly Decodable in LLM Agent Residual Streams",
+   "reason": "A low-capacity probe on Qwen3-32B residual streams decodes the tool-call dependency graph of agent trajectories above control baselines; an interpretability probing result about internal representations, with no inference mechanism proposed.",
+   "source_url": "https://arxiv.org/abs/2605.25310",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 457
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.01855",
+   "identity_tokens": [
+    "arXiv:2607.01855"
+   ],
+   "title": "Regression Accumulation in Multi-Turn LLM Programming Conversations",
+   "reason": "The study constructs 8-turn requirement-evolution chains from HumanEval+ and MBPP+ and measures how later LLM code suggestions break earlier requirements across 26,016 turn instances; a reliability evaluation of coding assistants, not inference systems.",
+   "source_url": "https://arxiv.org/abs/2607.01855",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 461
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2608.09988",
+   "identity_tokens": [
+    "arXiv:2608.09988"
+   ],
+   "title": "OpenPM: Auditable Point-in-Time Evaluation for LLM Portfolio-Management Agents",
+   "reason": "OpenPM is an auditable point-in-time evaluation framework where an LLM agent manages a $1M long-only S&P 500 book under enforced risk mandates; a finance-agent evaluation harness, not an inference-system contribution.",
+   "source_url": "https://arxiv.org/abs/2608.09988",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 462
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2609.36580",
+   "identity_tokens": [
+    "arXiv:2609.36580"
+   ],
+   "title": "SafeCoEvo: Co-Evolving Safety Harnesses and Guards for LLM Agents at Test-Time",
+   "reason": "SafeCoEvo co-evolves safety harnesses and guards for LLM agents at test time using only past-task experience; an agent safety-adaptation method, with no inference serving, memory, or decoding mechanism.",
+   "source_url": "https://arxiv.org/abs/2609.36580",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 464
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2601.14446",
+   "identity_tokens": [
+    "arXiv:2601.14446"
+   ],
+   "title": "Diffusion Large Language Models for Black-Box Optimization",
+   "reason": "Diffusion LLMs are adapted to offline black-box optimisation, generating designs for tasks such as DNA sequence design and robotics from small labelled datasets; a design-optimisation application, not inference systems.",
+   "source_url": "https://arxiv.org/abs/2601.14446",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 478
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2601.17593",
+   "identity_tokens": [
+    "arXiv:2601.17593"
+   ],
+   "title": "From Chains to DAGs: Probing the Graph Structure of Reasoning in LLMs",
+   "reason": "Reasoning DAG Probing trains lightweight probes on hidden states to predict node depth, distance, and adjacency of reasoning graphs; an interpretability analysis of reasoning structure, proposing no inference mechanism.",
+   "source_url": "https://arxiv.org/abs/2601.17593",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 480
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2602.04225",
+   "identity_tokens": [
+    "arXiv:2602.04225"
+   ],
+   "title": "Following the TRAIL: Predicting and Explaining Tomorrow's Hits with a Fine-Tuned LLM",
+   "reason": "TRAIL fine-tunes an LLM to predict and explain tomorrow's hit items from sparse user-item logs for recommendation; despite noting real-time ranking cost as motivation, the contribution is recommender accuracy and explanation, not inference systems.",
+   "source_url": "https://arxiv.org/abs/2602.04225",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 481
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2602.19190",
+   "identity_tokens": [
+    "arXiv:2602.19190"
+   ],
+   "title": "FUSAR-GPT : A Spatiotemporal Feature-Embedded and Two-Stage Decoupled Visual Language Model for SAR Imagery",
+   "reason": "FUSAR-GPT is a two-stage decoupled vision-language model with a SAR image-text-AlphaEarth corpus for synthetic-aperture-radar interpretation; a remote-sensing model and dataset, unrelated to LLM inference systems.",
+   "source_url": "https://arxiv.org/abs/2602.19190",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 482
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.03668",
+   "identity_tokens": [
+    "arXiv:2603.03668"
+   ],
+   "title": "Can LLM Aid in Solving Constraints with Inductive Definitions?",
+   "reason": "The work uses structured prompts for LLMs to generate auxiliary lemmas for SMT/CHC solvers handling inductive definitions, in a neuro-symbolic loop; a formal-reasoning application, not an inference-system contribution.",
+   "source_url": "https://arxiv.org/abs/2603.03668",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 484
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.13847",
+   "identity_tokens": [
+    "arXiv:2603.13847"
+   ],
+   "title": "Sirens' Whisper: Inaudible Near-Ultrasonic Jailbreaks of Speech-Driven LLMs",
+   "reason": "Sirens' Whisper encodes prompts into near-ultrasonic waveforms that demodulate through commodity microphones to jailbreak speech-driven LLMs; an acoustic attack study on speech interfaces, not inference systems.",
+   "source_url": "https://arxiv.org/abs/2603.13847",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 485
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2604.20878",
+   "identity_tokens": [
+    "arXiv:2604.20878"
+   ],
+   "title": "AITP: Traffic Accident Responsibility Allocation via Multimodal Large Language Models",
+   "reason": "AITP is a multimodal LLM performing traffic accident responsibility allocation grounded in traffic regulations, extending accident detection and understanding; a legal/traffic application model, not inference-system engineering.",
+   "source_url": "https://arxiv.org/abs/2604.20878",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 488
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.06584",
+   "identity_tokens": [
+    "arXiv:2605.06584"
+   ],
+   "title": "NeuroAgent: LLM Agents for Multimodal Neuroimaging Analysis and Research",
+   "reason": "NeuroAgent is an LLM-driven agentic framework automating multimodal neuroimaging preprocessing, quality control, and downstream disease classification workflows; a neuroscience tooling application, not LLM inference systems.",
+   "source_url": "https://arxiv.org/abs/2605.06584",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 489
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.13711",
+   "identity_tokens": [
+    "arXiv:2605.13711"
+   ],
+   "title": "MILM: Large Language Models for Multimodal Irregular Time Series with Informative Sampling",
+   "reason": "MILM models multimodal irregular time series from asynchronous numerical and textual channels such as EHR labs and clinical notes; a time-series modelling method for healthcare data, not an inference-system contribution.",
+   "source_url": "https://arxiv.org/abs/2605.13711",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 490
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.27716",
+   "identity_tokens": [
+    "arXiv:2605.27716"
+   ],
+   "title": "LLM Based Web Accessibility Repair: An Empirical Study of Detection, Remediation, and Cost",
+   "reason": "The empirical study evaluates Kimi K2.5 agents for web accessibility detection and repair against rule-based tools, reporting detection F1 around 0.65; an application evaluation of accessibility tooling, not inference systems.",
+   "source_url": "https://arxiv.org/abs/2605.27716",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 492
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.01042",
+   "identity_tokens": [
+    "arXiv:2606.01042"
+   ],
+   "title": "Plausibility Is Not Prediction: Contrastive Evidence for LLM-Based Cellular Perturbation Reasoning",
+   "reason": "The paper shows LLM-based virtual-cell simulators produce biologically plausible but non-predictive explanations for cellular perturbation responses; a genomics application critique, unrelated to LLM inference systems.",
+   "source_url": "https://arxiv.org/abs/2606.01042",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 493
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.06285",
+   "identity_tokens": [
+    "arXiv:2606.06285"
+   ],
+   "title": "TRACE: A Temporal Conditional Estimation for Multimodal Time Series Foundation Models",
+   "reason": "TRACE performs temporal conditional estimation for multimodal time series foundation models under temporal misalignment and missing modalities; a time-series representation method, not an LLM inference-system contribution.",
+   "source_url": "https://arxiv.org/abs/2606.06285",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 494
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.00174",
+   "identity_tokens": [
+    "arXiv:2607.00174"
+   ],
+   "title": "Steal the Patch Size: Adversarially Manipulate Vision-Language Models",
+   "reason": "The black-box attack recovers a deployed VLM's hidden patch size and preprocessing pipeline from periodic accuracy drops on synthetic grid images; a model-stealing security study, proposing no inference-system mechanism.",
+   "source_url": "https://arxiv.org/abs/2607.00174",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 497
+  }
+ ]
+}
