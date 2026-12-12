@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-12T12:10:13+00:00",
-  "record_count": 16013,
+  "updated_at": "2026-12-12T12:14:51+00:00",
+  "record_count": 16018,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -254129,6 +254129,71 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Cognitive Foundations for Reasoning and Their Manifestation in LLMs"
+    },
+    "arXiv:2307.04963": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2307.04963",
+      "identity_tokens": [
+        "arXiv:2307.04963"
+      ],
+      "reason": "要旨は入力で計算グラフが変わる動的ニューラルネットワークを既存DLコンパイラでコンパイル可能にするDyCLを提案しコンパイル基盤として推論実行に近いが、対象は汎用DNNプログラムでありLLM推論への具体的な適用や性能計測は要旨上確認できないため。",
+      "first_checked_at": "2026-12-12T12:14:42+00:00",
+      "last_checked_at": "2026-12-12T12:14:42+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "DyCL: Dynamic Neural Network Compilation Via Program Rewriting and Graph Optimization"
+    },
+    "arXiv:2104.05755": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2104.05755",
+      "identity_tokens": [
+        "arXiv:2104.05755"
+      ],
+      "reason": "要旨は2次元テンソル演算子の仮想Tensor ISAで深層学習ワークロードを効率的かつ移植可能に実装するTensor Processing Primitivesを提案しカーネル実装の抽象化として推論基盤に近いが、対象は汎用DLワークロードでありLLM推論・サービングへの具体的な適用や計測は要旨上確認できないため。",
+      "first_checked_at": "2026-12-12T12:14:44+00:00",
+      "last_checked_at": "2026-12-12T12:14:44+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Tensor Processing Primitives: A Programming Abstraction for Efficiency and Portability in Deep Learning Workloads"
+    },
+    "arXiv:2502.07803": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2502.07803",
+      "identity_tokens": [
+        "arXiv:2502.07803"
+      ],
+      "reason": "要旨はプログラムを論理ユニットへ分解しLLMとの反復対話で検証・修正するテスト時スケーリング枠組みRaLUを提案し推論時の計算手順に介入するが、目的は推論の正しさ向上であり、スループットやメモリ等の推論効率の改善は要旨上確認できないため。",
+      "first_checked_at": "2026-12-12T12:14:44+00:00",
+      "last_checked_at": "2026-12-12T12:14:44+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Reasoning-as-Logic-Units: Scaling Test-Time Reasoning in Large Language Models Through Logic Unit Alignment"
+    },
+    "arXiv:2505.04253": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.04253",
+      "identity_tokens": [
+        "arXiv:2505.04253"
+      ],
+      "reason": "要旨は外部情報に基づく軽量な適応的検索でRAGの計算コストを抑えつつLLMベース手法と同等のQA性能を示すが、対象は検索要否の判定であり、LLM推論・サービング実行系自体の機構提案ではないため。",
+      "first_checked_at": "2026-12-12T12:14:50+00:00",
+      "last_checked_at": "2026-12-12T12:14:50+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "LLM-Independent Adaptive RAG: Let the Question Speak for Itself"
+    },
+    "arXiv:2403.04908": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2403.04908",
+      "identity_tokens": [
+        "arXiv:2403.04908"
+      ],
+      "reason": "要旨は知識蒸留と量子化配慮の対照学習でCLIP等の視覚言語モデルをエッジデバイス向けに小型化し最大93倍のサイズ削減を示すが、対象は視覚言語モデルの圧縮・適応であり、LLMサービングやデコード実行系の機構提案ではないため。",
+      "first_checked_at": "2026-12-12T12:14:51+00:00",
+      "last_checked_at": "2026-12-12T12:14:51+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Self-Adapting Large Visual-Language Models to Edge Devices across Visual Modalities"
     }
   }
 }

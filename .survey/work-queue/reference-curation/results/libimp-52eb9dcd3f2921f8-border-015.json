@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-52eb9dcd3f2921f8-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2502.07803",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2502.07803",
+    "identity_tokens": [
+      "arXiv:2502.07803"
+    ],
+    "reason": "要旨はプログラムを論理ユニットへ分解しLLMとの反復対話で検証・修正するテスト時スケーリング枠組みRaLUを提案し推論時の計算手順に介入するが、目的は推論の正しさ向上であり、スループットやメモリ等の推論効率の改善は要旨上確認できないため。",
+    "first_checked_at": "2026-12-12T12:14:44+00:00",
+    "last_checked_at": "2026-12-12T12:14:44+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Reasoning-as-Logic-Units: Scaling Test-Time Reasoning in Large Language Models Through Logic Unit Alignment"
+  },
+  "processed_at": "2026-12-12T12:14:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-52eb9dcd3f29",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

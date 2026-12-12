@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-28475c9192c5460c-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2410.12600",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2410.12600",
+    "identity_tokens": [
+      "arXiv:2410.12600"
+    ],
+    "reason": "要旨はLLM時代の悪性社会テキスト検出における証拠汚染のリスクを論じる研究であり、対象はテキスト検出の信頼性であってLLM推論システムの実行機構ではないため。",
+    "first_checked_at": "2026-12-12T12:14:42+00:00",
+    "last_checked_at": "2026-12-12T12:14:42+00:00",
+    "linked_from": [],
+    "title": "On the Risk of Evidence Pollution for Malicious Social Text Detection in the Era of LLMs"
+  },
+  "processed_at": "2026-12-12T12:14:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-28475c9192c5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

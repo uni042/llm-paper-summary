@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b1af3449e9df336b-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2505.11581",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2505.11581",
+    "identity_tokens": [
+      "arXiv:2505.11581"
+    ],
+    "reason": "要旨は深層学習の表現が fractured entangled であるとする表現楽観主義への批判的仮説を論じる理論的立場の論文であり、LLM推論システムへの具体的適用は確認できないため。",
+    "first_checked_at": "2026-12-12T12:14:48+00:00",
+    "last_checked_at": "2026-12-12T12:14:48+00:00",
+    "linked_from": [],
+    "title": "Questioning Representational Optimism in Deep Learning: The Fractured Entangled Representation Hypothesis"
+  },
+  "processed_at": "2026-12-12T12:14:48+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b1af3449e9df",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b1af3449e9df336b-unrel-017",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2410.23152",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2410.23152",
+    "identity_tokens": [
+      "arXiv:2410.23152"
+    ],
+    "reason": "要旨は量子状態を古典ニューラルネットワークで表現できる条件を測定分布の条件付き相関で理論・数値的に示す研究であり、LLM推論システムとは異なる基礎理論の課題であるため。",
+    "first_checked_at": "2026-12-12T12:14:48+00:00",
+    "last_checked_at": "2026-12-12T12:14:48+00:00",
+    "linked_from": [],
+    "title": "When can classical neural networks represent quantum states?"
+  },
+  "processed_at": "2026-12-12T12:14:48+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b1af3449e9df",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

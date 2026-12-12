@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-12ea4047c7763b03-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2410.01769",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2410.01769",
+    "identity_tokens": [
+      "arXiv:2410.01769"
+    ],
+    "reason": "要旨はLLMの汎化複雑性を定量化する理論・測定の研究であり、推論システムの実行機構への技術的貢献は確認できないため。",
+    "first_checked_at": "2026-12-12T12:14:42+00:00",
+    "last_checked_at": "2026-12-12T12:14:42+00:00",
+    "linked_from": [],
+    "title": "Quantifying Generalization Complexity for Large Language Models"
+  },
+  "processed_at": "2026-12-12T12:14:42+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-12ea4047c776",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

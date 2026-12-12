@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-61b5dddbdb5b1e53-unrel-020",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2603.28387",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2603.28387",
+    "identity_tokens": [
+      "arXiv:2603.28387"
+    ],
+    "reason": "タイトルが神経画像への言及が臨床視覚言語モデルの予測をどう変えるかという医療評価を明示しており、LLM推論システムへの貢献はタイトル上確認できないため。",
+    "first_checked_at": "2026-12-12T12:14:45+00:00",
+    "last_checked_at": "2026-12-12T12:14:45+00:00",
+    "linked_from": [],
+    "title": "Prompts Without Evidence: How Neuroimaging Mentions Shift Clinical Vision-Language Model Predictions"
+  },
+  "processed_at": "2026-12-12T12:14:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-61b5dddbdb5b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
