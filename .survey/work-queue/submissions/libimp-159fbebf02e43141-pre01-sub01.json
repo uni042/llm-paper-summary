@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "InfiniSST: Simultaneous Translation of Unbounded Speech with Large Language Model",
+      "source_url": "https://arxiv.org/abs/2503.02969",
+      "year": 2025,
+      "published": "2025-03-04",
+      "venue": "Annual Meeting of the Association for Computational Linguistics",
+      "citation_count": 14,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Simultaneous translation of unbounded streaming speech remains a challenging problem due to the need for effectively processing the history speech context and past translations so that quality and latency, including computation overhead, can be balanced. Most prior works assume pre-segmented speech, limiting their real-world applicability. In this paper, we propose InfiniSST, a novel approach that formulates SST as a multi-turn dialogue task, enabling seamless translation of unbounded speech. We construct translation trajectories and robust segments from MuST-C with multi-latency augmentation during training and develop a key-value (KV) cache management strategy to facilitate efficient inference. Experiments on MuST-C En-Es, En-De, and En-Zh demonstrate that InfiniSST reduces computation-aware latency by 0.5 to 1 second while maintaining the same translation quality compared to baselines. Ablation studies further validate the contributions of our data construction and cache management strategy. We release the code and demo at https://github.com/LeiLiLab/InfiniSST",
+      "identifiers": [
+        "SemanticScholar:c970555ef29b703addc4d95035a7cb657c351d2d"
+      ],
+      "semantic_scholar_id": "c970555ef29b703addc4d95035a7cb657c351d2d",
+      "canonical_id": "arXiv:2503.02969",
+      "arxiv_id": "2503.02969",
+      "doi": "10.48550/arXiv.2503.02969",
+      "authors": [
+        "Siqi Ouyang",
+        "Xi Xu",
+        "Lei Li"
+      ],
+      "priority": 24,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 10,
+        "citations": 14,
+        "citation_count": 14,
+        "total": 24,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 648,
+        "matched_prestigious_venue": "Association for Computational Linguistics"
+      },
+      "reason": "要旨は無制限ストリーミング音声の同時翻訳InfiniSSTにおいて、履歴音声と過去訳文を多ターン対話として処理しつつ、効率的な推論のためのKVキャッシュ管理戦略を開発し、翻訳品質を保ったまま計算量を考慮した遅延を0.5〜1秒削減したと述べており、KVキャッシュ管理と推論遅延削減への直接の技術的貢献が具体的に確認できるため。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-159fbebf02e4",
+    "round": "libimp-159fbebf02e43141-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-159fbebf02e43141-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-159fbebf02e43141-pre01.json",
+    "receipt": "sha256:c69a3ab40b67e1cf3ec35f4187e9530d9a28d1f2f036ce4951fe46cbc1d832a6"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-159fbebf02e4",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
