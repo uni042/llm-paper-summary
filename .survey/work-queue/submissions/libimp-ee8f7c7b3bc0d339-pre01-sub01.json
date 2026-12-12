@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Masked Matrix Multiplication for Emergent Sparsity",
+      "source_url": "https://arxiv.org/abs/2402.14118",
+      "year": 2024,
+      "published": "2024-02-21",
+      "venue": "arXiv.org",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Artificial intelligence workloads, especially transformer models, exhibit emergent sparsity in which computations perform selective sparse access to dense data. The workloads are inefficient on hardware designed for dense computations and do not map well onto sparse data representations. We build a vectorized and parallel matrix-multiplication system A X B = C that eliminates unnecessary computations and avoids branches based on a runtime evaluation of sparsity. We use a combination of dynamic code lookup to adapt to the specific sparsity encoded in the B matrix and preprocessing of sparsity maps of the A and B matrices to compute conditional branches once for the whole computation. For a wide range of sparsity, from 60% to 95% zeros, our implementation performs fewer instructions and increases performance when compared with Intel MKL's dense or sparse matrix multiply routines. Benefits can be as large as 2 times speedup and 4 times fewer instructions.",
+      "identifiers": [
+        "SemanticScholar:b566b56d2f9365abd2b9b66331a70434b5e1409b"
+      ],
+      "semantic_scholar_id": "b566b56d2f9365abd2b9b66331a70434b5e1409b",
+      "canonical_id": "arXiv:2402.14118",
+      "arxiv_id": "2402.14118",
+      "doi": "10.48550/arXiv.2402.14118",
+      "authors": [
+        "Brian Wheatman",
+        "Meghana Madhyastha",
+        "Randal C. Burns"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 1025,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Transformerワークロードに現れる創発的スパース性に対し、密行列演算向けハードウェアでは無駄になる計算を、スパース性マップの事前処理と動的コード参照で排除するベクトル化・並列化されたマスク付き行列積システムを構築し、ゼロ率60〜95%でIntel MKLの密・疎行列積より最大2倍高速・命令数1/4を実測しているため、推論計算カーネルへの直接貢献としてacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-ee8f7c7b3bc0",
+    "round": "libimp-ee8f7c7b3bc0d339-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-ee8f7c7b3bc0d339-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-ee8f7c7b3bc0d339-pre01.json",
+    "receipt": "sha256:4d6b1795eb864db4539d065ff9629ed78092e00a90ebdbe2952ad0789d9acd7d"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-ee8f7c7b3bc0",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

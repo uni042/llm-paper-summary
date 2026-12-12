@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Memory-Efficient GenAI Inference on Edge Devices Using Structured Weight sharing",
+      "source_url": "https://doi.org/10.1109/Wintechcon66724.2025.11429886",
+      "year": 2025,
+      "published": "2025-11-12",
+      "venue": "2025 IEEE 6th International Women in Technology Conference (WINTECHCON)",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Generative AI models, such as large language models (LLMs), require significant memory and compute resources, making them difficult to deploy on edge and mobile devices. A major contributor to this challenge is the large size of model weights, which dominate the memory footprint during inference. To address this, we propose a novel weight sharing approach to reduce the memory footprint and DRAM load during LLM inference. The method enables reuse of common weight blocks across model stages, enabling a compact representation that works with both compressed and un compressed weight formats. To address practical deployment challenges, we introduce an algorithm that reconciles differing tiling schemes and access patterns across prefill and decode phases ensuring correct alignment. Our approach includes reuse of weights not only between prefill and decode stages but across multiple use cases. Experiments show that our approach of weight sharing can reduce memory requirement up to 50% based on the use case, while fully preserving model accuracy and maintaining inference performance. These results suggest the proposed weight sharing enables efficient, real time deployment of high capacity LLMs on edge devices without compromising model effectiveness.",
+      "identifiers": [
+        "SemanticScholar:7b1e1b880f31e18eccafc0b4e6aefbfcc730765f"
+      ],
+      "semantic_scholar_id": "7b1e1b880f31e18eccafc0b4e6aefbfcc730765f",
+      "doi": "10.1109/Wintechcon66724.2025.11429886",
+      "canonical_id": "DOI:10.1109/Wintechcon66724.2025.11429886",
+      "authors": [
+        "Madhavi Pokuri",
+        "H. Prabhakar"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 395,
+        "matched_prestigious_venue": null
+      },
+      "reason": "LLM推論で重みがメモリの大半を占める問題に対し、モデル段階間で共通する重みブロックを共有する構造化重み共有と、prefill/decode間で異なるタイリング・アクセスパターンを整合させるアルゴリズムを提案し、精度と推論性能を保ったままメモリ要件を最大50%削減しているため、エッジLLM推論のメモリ機構への直接貢献としてacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-c5340710f085",
+    "round": "libimp-c5340710f085e9e2-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-c5340710f085e9e2-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-c5340710f085e9e2-pre01.json",
+    "receipt": "sha256:d49a9ef35c889a019757a615858314b74f8cafb39c7867a76d02aa6ec02b495f"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-c5340710f085",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
