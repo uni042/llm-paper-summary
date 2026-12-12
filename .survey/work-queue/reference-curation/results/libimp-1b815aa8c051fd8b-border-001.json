@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1b815aa8c051fd8b-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2210.08159",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2210.08159",
+    "identity_tokens": [
+      "arXiv:2210.08159"
+    ],
+    "reason": "実行ユニットを入力適応的に無効化する適応型NNへの勾配遅れを扱う敵対的攻撃LGMであり、動的推論ネットワークの性質を扱う点は関連するが貢献は攻撃手法であり推論機構そのものではないためborderlineとした。",
+    "first_checked_at": "2026-12-12T22:30:59+00:00",
+    "last_checked_at": "2026-12-12T22:30:59+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Dynamics-Aware Adversarial Attack of Adaptive Neural Networks"
+  },
+  "processed_at": "2026-12-12T22:31:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1b815aa8c051",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

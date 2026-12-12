@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1656d10679ba83d1-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1049/syb2.70030",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1049/syb2.70030",
+    "identity_tokens": [
+      "DOI:10.1049/syb2.70030"
+    ],
+    "reason": "タイトルが直腸がんの予後評価のためのResNet拡張であり、医療診断・予後評価応用が主目的として明示されているため。",
+    "first_checked_at": "2026-12-12T22:30:59+00:00",
+    "last_checked_at": "2026-12-12T22:30:59+00:00",
+    "linked_from": [],
+    "title": "CAAFE‐ResNet: A ResNet With Channel Attention‐Augmented Feature Extraction for Prognostic Assessment in Rectal Cancer"
+  },
+  "processed_at": "2026-12-12T22:30:59+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1656d10679ba",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

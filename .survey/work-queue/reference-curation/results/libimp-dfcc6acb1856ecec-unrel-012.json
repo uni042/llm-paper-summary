@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-dfcc6acb1856ecec-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.18653/v1/2026.semeval-1.236",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.18653/v1/2026.semeval-1.236",
+    "identity_tokens": [
+      "DOI:10.18653/v1/2026.semeval-1.236"
+    ],
+    "reason": "政治インタビューの曖昧・回避検出にBERTとLLMを組み合わせる共有タスク参加報告であり、分類応用で推論システムへの貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-12T22:31:07+00:00",
+    "last_checked_at": "2026-12-12T22:31:07+00:00",
+    "linked_from": [],
+    "title": "ChulaNLP at SemEval-2026 Task 6: A Hybrid BERT-LLM Framework for Political Response Clarity and Evasion Detection"
+  },
+  "processed_at": "2026-12-12T22:31:07+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-dfcc6acb1856",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

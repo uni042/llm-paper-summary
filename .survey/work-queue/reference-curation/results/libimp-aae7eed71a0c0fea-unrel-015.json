@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-aae7eed71a0c0fea-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2607.14250",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2607.14250",
+    "identity_tokens": [
+      "arXiv:2607.14250"
+    ],
+    "reason": "利用者について未知であることを明示するSeverance Schemaで迎合や幻覚を減らす提案であり、プロンプト設計による挙動改善で推論システムへの貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-12T22:31:05+00:00",
+    "last_checked_at": "2026-12-12T22:31:05+00:00",
+    "linked_from": [],
+    "title": "The Severance Problem: LLMs are Unaware of the Person Beyond the Prompt"
+  },
+  "processed_at": "2026-12-12T22:31:05+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-aae7eed71a0c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

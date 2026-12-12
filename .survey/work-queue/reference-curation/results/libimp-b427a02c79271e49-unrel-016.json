@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b427a02c79271e49-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/icassp55912.2026.11462267",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/icassp55912.2026.11462267",
+    "identity_tokens": [
+      "DOI:10.1109/icassp55912.2026.11462267"
+    ],
+    "reason": "2つの推論ドラフトを比較させる動的マスキングでLLM強化学習を行うMCPOであり、学習アルゴリズムが主題で推論システムへの貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-12T22:31:06+00:00",
+    "last_checked_at": "2026-12-12T22:31:06+00:00",
+    "linked_from": [],
+    "title": "MCPO: Dynamic Masking and Multi-Comparison Policy Optimization Algorithm for LLM Reinforcement Learning"
+  },
+  "processed_at": "2026-12-12T22:31:06+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b427a02c7927",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e66d0b3f0f6f5ce4-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/iscslp49672.2021.9362115",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/iscslp49672.2021.9362115",
+    "identity_tokens": [
+      "DOI:10.1109/iscslp49672.2021.9362115"
+    ],
+    "reason": "自己回帰デコーダを非自己回帰のフレームレベルデコーダへ置き換えGPU並列デコードでASRを10倍高速化するD-Attであり、デコード高速化の機構は推論に関わるが音声認識モデル専用であるためborderlineとした。",
+    "first_checked_at": "2026-12-12T22:31:08+00:00",
+    "last_checked_at": "2026-12-12T22:31:08+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Non-autoregressive Deliberation-Attention based End-to-End ASR"
+  },
+  "processed_at": "2026-12-12T22:31:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e66d0b3f0f6f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

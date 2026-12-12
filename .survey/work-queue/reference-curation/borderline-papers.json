@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-12T17:34:23+00:00",
-  "record_count": 16027,
+  "updated_at": "2026-12-12T22:31:09+00:00",
+  "record_count": 16059,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -254324,6 +254324,422 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Evolving in Tasks: Empowering the Multi-modality Large Language Model as the Computer Use Agent"
+    },
+    "DOI:10.1007/s10115-025-02471-w": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1007/s10115-025-02471-w",
+      "identity_tokens": [
+        "DOI:10.1007/s10115-025-02471-w"
+      ],
+      "reason": "テンソルの損失圧縮ELiCiTで保存・転送量を削減しNN圧縮への拡張も示すが、主対象は一般データテンソルの圧縮でありLLM推論の重み・KV圧縮としての具体化は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-12T22:30:57+00:00",
+      "last_checked_at": "2026-12-12T22:30:57+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Effective and lightweight lossy compression of tensors: techniques and applications"
+    },
+    "DOI:10.1109/dac56929.2023.10247689": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/dac56929.2023.10247689",
+      "identity_tokens": [
+        "DOI:10.1109/dac56929.2023.10247689"
+      ],
+      "reason": "DNNアクセラレータとGPUの効率・プログラマビリティを論じるライトニングトークであり、推論ハードウェアの論点整理に留まり具体的な技術機構の提案が要旨で確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-12T22:30:58+00:00",
+      "last_checked_at": "2026-12-12T22:30:58+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Lightning Talk: Efficiency and Programmability of DNN Accelerators and GPUs"
+    },
+    "DOI:10.1109/icsp62129.2024.10846195": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icsp62129.2024.10846195",
+      "identity_tokens": [
+        "DOI:10.1109/icsp62129.2024.10846195"
+      ],
+      "reason": "多チャネル音声分離モデルへ8ビット学習後量子化を適用し複雑さを下げる研究であり、量子化による推論圧縮の機構はあるが対象が音声分離モデル専用であるためborderlineとした。",
+      "first_checked_at": "2026-12-12T22:30:58+00:00",
+      "last_checked_at": "2026-12-12T22:30:58+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "A Simplified Post-Training Quantization Method for Multi-Channel Speech Separation Model"
+    },
+    "DOI:10.1109/jiot.2025.3624053": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/jiot.2025.3624053",
+      "identity_tokens": [
+        "DOI:10.1109/jiot.2025.3624053"
+      ],
+      "reason": "GPU-CPU異種デバイス間でDNN層を分割配置しエネルギーと時間制約を満たす模倣学習ベースのパーティショニングであり、推論配置の最適化ではあるが対象は汎用DNNでLLMサービングとの接続は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-12T22:30:58+00:00",
+      "last_checked_at": "2026-12-12T22:30:58+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "DNN Partitioning for GPU–CPU Heterogeneous Devices Based on Imitation Learning"
+    },
+    "DOI:10.1038/s41467-026-71411-1": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1038/s41467-026-71411-1",
+      "identity_tokens": [
+        "DOI:10.1038/s41467-026-71411-1"
+      ],
+      "reason": "ハイパーグラフ駆動RAGのHyper-RAGで幻覚を抑え軽量版では検索速度も2倍にするが、主貢献は検索精度と信頼性であり推論システムの実行機構への貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-12T22:30:58+00:00",
+      "last_checked_at": "2026-12-12T22:30:58+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Hyper-RAG: combating LLM hallucinations using hypergraph-driven retrieval-augmented generation"
+    },
+    "arXiv:2210.08159": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2210.08159",
+      "identity_tokens": [
+        "arXiv:2210.08159"
+      ],
+      "reason": "実行ユニットを入力適応的に無効化する適応型NNへの勾配遅れを扱う敵対的攻撃LGMであり、動的推論ネットワークの性質を扱う点は関連するが貢献は攻撃手法であり推論機構そのものではないためborderlineとした。",
+      "first_checked_at": "2026-12-12T22:30:59+00:00",
+      "last_checked_at": "2026-12-12T22:30:59+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Dynamics-Aware Adversarial Attack of Adaptive Neural Networks"
+    },
+    "arXiv:2603.15166": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.15166",
+      "identity_tokens": [
+        "arXiv:2603.15166"
+      ],
+      "reason": "VLMから軽量分類器へ中間教師を介して蒸留し資源制約環境へ配備可能にするDAITであり、モデル圧縮としての蒸留は推論効率化に関わるが対象は画像細粒度分類でLLM推論との接続は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-12T22:31:00+00:00",
+      "last_checked_at": "2026-12-12T22:31:00+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "DAIT: Distillation from Vision-Language Models to Lightweight Classifiers with Adaptive Intermediate Teacher Transfer"
+    },
+    "arXiv:2604.26955": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.26955",
+      "identity_tokens": [
+        "arXiv:2604.26955"
+      ],
+      "reason": "複数LLMバックエンドを束ねるOpenAI互換ゲートウェイRoutiiumと予算・方針ベースのルーティングEduRouterでトークンコストを66%削減するシステムであり、LLMルーティング基盤として関連するが評価の主眼は教育実験室の指導方針でありドメイン応用の色が強いためborderlineとした。",
+      "first_checked_at": "2026-12-12T22:31:00+00:00",
+      "last_checked_at": "2026-12-12T22:31:00+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Policy-Governed LLM Routing with Intent Matching for Instrument Laboratories"
+    },
+    "arXiv:2605.00032": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.00032",
+      "identity_tokens": [
+        "arXiv:2605.00032"
+      ],
+      "reason": "マイクロリング光NNのマッピングと光シフト加算でエネルギー遅延積を削減するROSAであり、推論ハードウェアの効率化ではあるが対象はCNN向け光アクセラレータでLLM推論との接続は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-12T22:31:00+00:00",
+      "last_checked_at": "2026-12-12T22:31:00+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "ROSA: Robust and Energy-Efficient Microring-Based Optical Neural Networks via Optical Shift-and-Add and Layer-Wise Hybrid Mapping"
+    },
+    "arXiv:2605.15041": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.15041",
+      "identity_tokens": [
+        "arXiv:2605.15041"
+      ],
+      "reason": "過去の実行軌跡から複雑性プロファイルを推定しツール使用時の推論長を26%削減しつつ実行精度を上げるCASTであり、適応的推論量の制御は推論効率に関わるが強化学習によるエージェント調整が中心でサービング機構への貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-12T22:31:00+00:00",
+      "last_checked_at": "2026-12-12T22:31:00+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Case-Based Calibration of Adaptive Reasoning and Execution for LLM Tool Use"
+    },
+    "DOI:10.1109/icassp55912.2026.11463505": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icassp55912.2026.11463505",
+      "identity_tokens": [
+        "DOI:10.1109/icassp55912.2026.11463505"
+      ],
+      "reason": "2エージェントの討論と外部ツール検証でLVLMの幻覚を推論時に抑える学習不要枠組みSEDであり、推論時の実行編成を変える点は関連するが目的は精度・信頼性で効率や実行機構への貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-12T22:31:01+00:00",
+      "last_checked_at": "2026-12-12T22:31:01+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Mitigating Object and Relationship Hallucination in Large Vision Language Model with Multi-Agent Guidance"
+    },
+    "DOI:10.1145/3311790.3396649": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3311790.3396649",
+      "identity_tokens": [
+        "DOI:10.1145/3311790.3396649"
+      ],
+      "reason": "深層学習フレームワークを効率実行するために構築した16台POWER9+GPUの計算機システムHALの設計・運用報告であり、実行基盤ではあるが主眼は学習ワークロードと企業スタック運用でLLM推論との接続は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-12T22:31:01+00:00",
+      "last_checked_at": "2026-12-12T22:31:01+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "HAL: Computer System for Scalable Deep Learning"
+    },
+    "arXiv:2608.16394": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.16394",
+      "identity_tokens": [
+        "arXiv:2608.16394"
+      ],
+      "reason": "規制文書のチャンク化と検索・再ランクでシナリオ生成を行うRegulaRAGであり、クエリあたり14k〜25kトークンと基線比で大幅なトークン削減を示すが主目的は自動車規制への適合生成という応用であり検索機構の新規性は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-12T22:31:04+00:00",
+      "last_checked_at": "2026-12-12T22:31:04+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Think Inside the Chunk: RegulaRAG for Regulation-Compliant Scenario Generation Using LLMs: A Case Study of UN Regulation No. 152"
+    },
+    "arXiv:2608.23918": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.23918",
+      "identity_tokens": [
+        "arXiv:2608.23918"
+      ],
+      "reason": "専門特化した複数LLMのリレーで競技プログラミングを解くMARSであり、CodeSIM比で壁時計コストを3.3分の1にしトークン支出のばらつきも減らすが主貢献は課題精度であり推論編成の効率は副次的なためborderlineとした。",
+      "first_checked_at": "2026-12-12T22:31:04+00:00",
+      "last_checked_at": "2026-12-12T22:31:04+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "MARS: Multi-Specialist LLM Relay System for Competitive Programming"
+    },
+    "arXiv:2609.23766": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.23766",
+      "identity_tokens": [
+        "arXiv:2609.23766"
+      ],
+      "reason": "単一GPUのオンプレミスで証拠収集範囲と文脈予算を制御しKubernetes障害の根本原因分析を行うTriFleetRCAであり、オンプレミスLLM推論の運用とトークンコスト・レイテンシの実測を含むが主対象はSRE応用パイプラインであるためborderlineとした。",
+      "first_checked_at": "2026-12-12T22:31:04+00:00",
+      "last_checked_at": "2026-12-12T22:31:04+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "TriFleetRCA: On-Premise LLM Root Cause Analysis for Kubernetes"
+    },
+    "arXiv:2607.05483": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.05483",
+      "identity_tokens": [
+        "arXiv:2607.05483"
+      ],
+      "reason": "共有状態への射影読み取りと検証付きパッチでLLMワークフローの文脈提示を制御し漏洩とトークンコストを下げるPatchOpticであり、文脈管理として推論コストに関わるが主貢献はワークフローの正しさの契約であり効率機構は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-12T22:31:05+00:00",
+      "last_checked_at": "2026-12-12T22:31:05+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "PatchOptic for Shared-State LLM Workflows with Projected Views and Verified Structured Updates"
+    },
+    "DOI:10.1109/icmlas67792.2026.11483931": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icmlas67792.2026.11483931",
+      "identity_tokens": [
+        "DOI:10.1109/icmlas67792.2026.11483931"
+      ],
+      "reason": "LLMの学習・推論・配備の炭素排出を推定するLLMCarbon等の枠組みと持続可能性ガバナンスを統合するサーベイであり、推論の計測に関わるがシステム技術の提案ではなく概観に留まるためborderlineとした。",
+      "first_checked_at": "2026-12-12T22:31:05+00:00",
+      "last_checked_at": "2026-12-12T22:31:05+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "LLM Powered Sustainable AI for Carbon Analysis"
+    },
+    "DOI:10.1109/ipccc59868.2024.10850044": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ipccc59868.2024.10850044",
+      "identity_tokens": [
+        "DOI:10.1109/ipccc59868.2024.10850044"
+      ],
+      "reason": "Raspberry PiやJetson Orin等のエッジデバイス上で小規模言語モデルの性能と資源消費を実測・特性評価する研究であり、オンデバイス推論の計測として関連するが新規の実行機構の提案はないためborderlineとした。",
+      "first_checked_at": "2026-12-12T22:31:05+00:00",
+      "last_checked_at": "2026-12-12T22:31:05+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Characterizing and Understanding the Performance of Small Language Models on Edge Devices"
+    },
+    "DOI:10.1016/j.dcan.2022.09.006": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1016/j.dcan.2022.09.006",
+      "identity_tokens": [
+        "DOI:10.1016/j.dcan.2022.09.006"
+      ],
+      "reason": "NN構造をグラフとしてGNNでエネルギー消費を予測するNeurstrucEnergyであり、推論エネルギーの計測・最適化指針には関わるが対象はIoT向けCNNの予測モデルで実行機構の提案ではないためborderlineとした。",
+      "first_checked_at": "2026-12-12T22:31:05+00:00",
+      "last_checked_at": "2026-12-12T22:31:05+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "NeurstrucEnergy: A bi-directional GNN model for energy prediction of neural networks in IoT"
+    },
+    "DOI:10.18653/v1/2025.findings-emnlp.1149": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2025.findings-emnlp.1149",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2025.findings-emnlp.1149"
+      ],
+      "reason": "RoPEの高次元成分を周期的に複製して長文脈拡張を行うPEPEであり、推論時の文脈長拡張に関わるが手法の中心は位置符号化と微調整でありサービング機構への貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-12T22:31:05+00:00",
+      "last_checked_at": "2026-12-12T22:31:05+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "PEPE: Long-context Extension for Large Language Models via Periodic Extrapolation Positional Encodings"
+    },
+    "DOI:10.1016/j.fraope.2026.100808": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1016/j.fraope.2026.100808",
+      "identity_tokens": [
+        "DOI:10.1016/j.fraope.2026.100808"
+      ],
+      "reason": "HPCでLLMを学習・サービングする際の並列化やメモリ節約を文献計量で整理し運用プレイブック化するレビューであり、推論基盤の知見整理に留まり新規機構の提案はないためborderlineとした。",
+      "first_checked_at": "2026-12-12T22:31:06+00:00",
+      "last_checked_at": "2026-12-12T22:31:06+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Scaling Large Language Models with High-Performance Computing: A Bibliometric-Systematic Review and Management Playbook"
+    },
+    "DOI:10.1109/ibi68858.2026.11604072": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ibi68858.2026.11604072",
+      "identity_tokens": [
+        "DOI:10.1109/ibi68858.2026.11604072"
+      ],
+      "reason": "10B未満のオープンウェイトLLMでセキュリティバックポートを行う際、生成とdiff整形を分離するDeterministic Patch Synthesisで多ターンエージェント処理を避ける評価研究であり、推論コスト削減の工夫はあるが主貢献は能力ベンチマークの拡張であるためborderlineとした。",
+      "first_checked_at": "2026-12-12T22:31:06+00:00",
+      "last_checked_at": "2026-12-12T22:31:06+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Benchmarking Open-Weight LLMs for Security Backporting"
+    },
+    "DOI:10.1109/nano58406.2023.10231204": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/nano58406.2023.10231204",
+      "identity_tokens": [
+        "DOI:10.1109/nano58406.2023.10231204"
+      ],
+      "reason": "BERTの重みへのソフトエラー注入で推論の誤り感度を層・ヘッド単位に分析する信頼性研究であり、推論実行のハードウェア信頼性には関わるが対策機構の提案はなく分析に留まるためborderlineとした。",
+      "first_checked_at": "2026-12-12T22:31:06+00:00",
+      "last_checked_at": "2026-12-12T22:31:06+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "On the Dependable Operation of Bidirectional Encoder Representations from Transformers (BERT) in the Presence of Soft Errors"
+    },
+    "DOI:10.1109/icassp55912.2026.11463641": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icassp55912.2026.11463641",
+      "identity_tokens": [
+        "DOI:10.1109/icassp55912.2026.11463641"
+      ],
+      "reason": "LLMエージェントの思考深度を適応的に制御し計算コストと性能のバランスを取るBIFROSTであり、テスト時計算量の管理として関連するが対象はMinecraft等のエージェント計画でサービング機構への貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-12T22:31:06+00:00",
+      "last_checked_at": "2026-12-12T22:31:06+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "BIFROST: An Adaptive Decision Framework for Regulating Depth of Thought in LLM Agents"
+    },
+    "DOI:10.1145/3676151.3719366": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3676151.3719366",
+      "identity_tokens": [
+        "DOI:10.1145/3676151.3719366"
+      ],
+      "reason": "CPU/GPU/FPGA横断でマルチカーネルアプリを比較するベンチマークスイートHeteroBenchであり、異種アクセラレータの選定には関わるがLLM推論システム自体への機構的貢献は要旨では薄いためborderlineとした。",
+      "first_checked_at": "2026-12-12T22:31:08+00:00",
+      "last_checked_at": "2026-12-12T22:31:08+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "HeteroBench: Multi-kernel Benchmarks for Heterogeneous Systems"
+    },
+    "DOI:10.1109/tcsvt.2024.3521454": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tcsvt.2024.3521454",
+      "identity_tokens": [
+        "DOI:10.1109/tcsvt.2024.3521454"
+      ],
+      "reason": "複雑行動認識のビデオトランスフォーマ向けに時空間トークンのプルーニングとマージで計算量を40%削減するSTPMであり、トークン削減機構自体は推論効率化だが対象が映像行動認識に限定されるためborderlineとした。",
+      "first_checked_at": "2026-12-12T22:31:08+00:00",
+      "last_checked_at": "2026-12-12T22:31:08+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "STPM: Spatial-Temporal Token Pruning and Merging for Complex Activity Recognition"
+    },
+    "DOI:10.1109/iscslp49672.2021.9362115": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iscslp49672.2021.9362115",
+      "identity_tokens": [
+        "DOI:10.1109/iscslp49672.2021.9362115"
+      ],
+      "reason": "自己回帰デコーダを非自己回帰のフレームレベルデコーダへ置き換えGPU並列デコードでASRを10倍高速化するD-Attであり、デコード高速化の機構は推論に関わるが音声認識モデル専用であるためborderlineとした。",
+      "first_checked_at": "2026-12-12T22:31:08+00:00",
+      "last_checked_at": "2026-12-12T22:31:08+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Non-autoregressive Deliberation-Attention based End-to-End ASR"
+    },
+    "DOI:10.3390/electronics11040505": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.3390/electronics11040505",
+      "identity_tokens": [
+        "DOI:10.3390/electronics11040505"
+      ],
+      "reason": "組込み向けにマルチブランチDNNの幅特性を活かす推論アクセラレータNebulaであり、DNN推論ハードウェアではあるがLLMではなく汎用DNN向けでブランチ構造に特化するためborderlineとした。",
+      "first_checked_at": "2026-12-12T22:31:08+00:00",
+      "last_checked_at": "2026-12-12T22:31:08+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Nebula: A Scalable and Flexible Accelerator for DNN Multi-Branch Blocks on Embedded Systems"
+    },
+    "DOI:10.1109/tcsii.2023.3339622": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tcsii.2023.3339622",
+      "identity_tokens": [
+        "DOI:10.1109/tcsii.2023.3339622"
+      ],
+      "reason": "出力活性化スパース性をADC側で支えるSRAMコンピューティング・イン・メモリOASISであり、エッジNN推論ハードウェアではあるが対象はMNIST/CIFAR規模の量子化NNでLLM推論との接続は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-12T22:31:08+00:00",
+      "last_checked_at": "2026-12-12T22:31:08+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "OASIS: A 28-nm 32-kb SRAM-Based Computing-in-Memory Design With Output Activation Sparsity Support"
+    },
+    "DOI:10.1109/tnnls.2025.3606750": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tnnls.2025.3606750",
+      "identity_tokens": [
+        "DOI:10.1109/tnnls.2025.3606750"
+      ],
+      "reason": "チャネル類似度に基づく指標でマルチヘッド注意を自動プルーニングしFLOPsを最大37%削減するAMAPであり、注意プルーニングは推論効率化機構だが評価対象がビジョントランスフォーマに限られるためborderlineとした。",
+      "first_checked_at": "2026-12-12T22:31:08+00:00",
+      "last_checked_at": "2026-12-12T22:31:08+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "AMAP: Automatic Multihead Attention Pruning by Similarity-Based Pruning Indicator"
+    },
+    "DOI:10.1007/s40747-022-00897-1": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1007/s40747-022-00897-1",
+      "identity_tokens": [
+        "DOI:10.1007/s40747-022-00897-1"
+      ],
+      "reason": "推論時に必要なブランチだけを実行する動的アンサンブルDynK-hydraで推論FLOPsを2〜5.5倍削減するが、対象は画像分類のエッジ配備でありLLM推論への機構的接続は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-12T22:31:08+00:00",
+      "last_checked_at": "2026-12-12T22:31:08+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "DynK-hydra: improved dynamic architecture ensembling for efficient inference"
+    },
+    "DOI:10.1109/iccd65941.2025.00023": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iccd65941.2025.00023",
+      "identity_tokens": [
+        "DOI:10.1109/iccd65941.2025.00023"
+      ],
+      "reason": "Gustavson型スパースDNNアクセラレータの部分和メモリを適応化するQuFiで1.64倍高速化するが、対象はエッジ向け汎用スパースDNNハードウェアでありLLM推論との接続は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-12T22:31:08+00:00",
+      "last_checked_at": "2026-12-12T22:31:08+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "QuFi: Adaptive Tiled Gustavson Output Reuse for Edge Sparse DNN Accelerators"
     }
   }
 }

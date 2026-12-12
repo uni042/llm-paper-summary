@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-04864f4e8f289cd0-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1145/3788865",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1145/3788865",
+    "identity_tokens": [
+      "DOI:10.1145/3788865"
+    ],
+    "reason": "LLM生成テキストが検索システムへ与える長期的影響（沈黙の螺旋）をシミュレーションし検索重み最適化で緩和する研究であり、対象は情報検索エコシステムでLLM推論の実行機構ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-12T22:30:58+00:00",
+    "last_checked_at": "2026-12-12T22:30:58+00:00",
+    "linked_from": [],
+    "title": "Breaking the Spiral: A Utility-Driven Optimization Framework for Balanced Information Retrieval in the LLM Era"
+  },
+  "processed_at": "2026-12-12T22:30:58+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-04864f4e8f28",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

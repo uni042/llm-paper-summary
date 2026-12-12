@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-04864f4e8f289cd0-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/icsp62129.2024.10846195",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/icsp62129.2024.10846195",
+    "identity_tokens": [
+      "DOI:10.1109/icsp62129.2024.10846195"
+    ],
+    "reason": "多チャネル音声分離モデルへ8ビット学習後量子化を適用し複雑さを下げる研究であり、量子化による推論圧縮の機構はあるが対象が音声分離モデル専用であるためborderlineとした。",
+    "first_checked_at": "2026-12-12T22:30:58+00:00",
+    "last_checked_at": "2026-12-12T22:30:58+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "A Simplified Post-Training Quantization Method for Multi-Channel Speech Separation Model"
+  },
+  "processed_at": "2026-12-12T22:30:58+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-04864f4e8f28",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

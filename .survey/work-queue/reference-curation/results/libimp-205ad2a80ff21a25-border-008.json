@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-205ad2a80ff21a25-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.00032",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.00032",
+    "identity_tokens": [
+      "arXiv:2605.00032"
+    ],
+    "reason": "マイクロリング光NNのマッピングと光シフト加算でエネルギー遅延積を削減するROSAであり、推論ハードウェアの効率化ではあるが対象はCNN向け光アクセラレータでLLM推論との接続は薄いためborderlineとした。",
+    "first_checked_at": "2026-12-12T22:31:00+00:00",
+    "last_checked_at": "2026-12-12T22:31:00+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "ROSA: Robust and Energy-Efficient Microring-Based Optical Neural Networks via Optical Shift-and-Add and Layer-Wise Hybrid Mapping"
+  },
+  "processed_at": "2026-12-12T22:31:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-205ad2a80ff2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

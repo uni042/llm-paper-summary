@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d09312a07e6da564-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2609.23992",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2609.23992",
+    "identity_tokens": [
+      "arXiv:2609.23992"
+    ],
+    "reason": "セルフリー大規模MIMOのUAV配置をLLM強化マルチエージェント強化学習で最適化する研究であり、無線通信の最適化応用で推論システムへの貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-12T22:31:07+00:00",
+    "last_checked_at": "2026-12-12T22:31:07+00:00",
+    "linked_from": [],
+    "title": "From Ideal Motion to Flight-Executable Communications: LLM-Evolved Multi-UAV Deployment for Cell-Free Massive MIMO"
+  },
+  "processed_at": "2026-12-12T22:31:07+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d09312a07e6d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
