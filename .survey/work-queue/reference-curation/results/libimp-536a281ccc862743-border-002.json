@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-536a281ccc862743-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1145/3656019.3676946",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1145/3656019.3676946",
+    "identity_tokens": [
+      "DOI:10.1145/3656019.3676946"
+    ],
+    "reason": "要旨冒頭が示す本論文固有の内容は「Analog computing-in-memory (ACiM) technology has shown strong potential for neural network accelerators, addressing von-Neumann performance bottlenecks with in-memory data processing and computation.」であり、推論の実行効率・メモリ・スケジューリング・圧縮等の観点でLLM推論システムと関連する要素を含むものの、対象が汎用DNN／特定応用モデル／周辺機構に寄るか、LLM推論への直接の適用が要旨だけでは確認できず、即Researchの根拠としては弱いためborderlineとする。",
+    "first_checked_at": "2026-12-12T04:08:36+00:00",
+    "last_checked_at": "2026-12-12T04:08:36+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "NavCim: Comprehensive Design Space Exploration for Analog Computing-in-Memory Architectures"
+  },
+  "processed_at": "2026-12-12T04:08:36+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-536a281ccc86",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8f4b0496ea3441ea-border-018",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2504.08795",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2504.08795",
+    "identity_tokens": [
+      "arXiv:2504.08795"
+    ],
+    "reason": "要旨冒頭が示す本論文固有の内容は「The widespread use of Deep Neural Networks (DNNs) is limited by high computational demands, especially in constrained environments.」であり、推論の実行効率・メモリ・スケジューリング・圧縮等の観点でLLM推論システムと関連する要素を含むものの、対象が汎用DNN／特定応用モデル／周辺機構に寄るか、LLM推論への直接の適用が要旨だけでは確認できず、即Researchの根拠としては弱いためborderlineとする。",
+    "first_checked_at": "2026-12-12T04:08:38+00:00",
+    "last_checked_at": "2026-12-12T04:08:38+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "DARIS: An Oversubscribed Spatio-Temporal Scheduler for Real-Time DNN Inference on GPUs"
+  },
+  "processed_at": "2026-12-12T04:08:38+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8f4b0496ea34",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

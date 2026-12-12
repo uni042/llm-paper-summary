@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-56c5ae79744ed67f-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/icairc68035.2025.11384889",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/icairc68035.2025.11384889",
+    "identity_tokens": [
+      "DOI:10.1109/icairc68035.2025.11384889"
+    ],
+    "reason": "タイトル自体が「Dominant Period Multi-Kernel Decomposition Linear for Long Sequence Time-Series Forecasting」という、LLM推論システムとは異なる応用領域・主題を主目的として明示しており、推論機構への技術的貢献はタイトルからは確認できないためタイトル段階で除外する。",
+    "first_checked_at": "2026-12-12T04:08:37+00:00",
+    "last_checked_at": "2026-12-12T04:08:37+00:00",
+    "linked_from": [],
+    "title": "Dominant Period Multi-Kernel Decomposition Linear for Long Sequence Time-Series Forecasting"
+  },
+  "processed_at": "2026-12-12T04:08:37+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-56c5ae79744e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
