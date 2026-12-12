@@ -1,0 +1,227 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-c1f235caf449bf33-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-c1f235caf449",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.36227/techrxiv.176157881.11572886/v1",
+    "arXiv:2611.18422"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 2,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "a9d563a667d3665c0aebab043c0c2ca9cfa0eb7a",
+  "raw_search_result_count": 2,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 2,
+  "provider_progress": {
+    "requested_count": 2,
+    "status_counts": {
+      "allowed": 2,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-12T04:13:24.685725+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.36227/techrxiv.176157881.11572886/v1",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2611.18422",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "APEX-Q: Arbitrary-dimension Product-EXtension Quantization for Accelerated LLM Deployment (Student Abstract)",
+      "source_url": "https://doi.org/10.36227/techrxiv.176157881.11572886/v1",
+      "year": 2026,
+      "published": "2026-03-14",
+      "venue": "AAAI Conference on Artificial Intelligence",
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "We present APEX-Q, a flexible product quantization framework for compressing large language models. Unlike prior multi-codebook quantization methods with fixed partitions, APEX-Q supports arbitrary-dimensional tensor quantization, better capturing weight redundancy. It achieves performance on par with 4-bit and 8-bit baselines, enables post-training quantization without retraining, and reveals key trade-offs across subvector dimensions, codebook sizes, and hardware efficiency. APEX-Q thus provides a unified, hardware-friendly approach to scalable LLM deployment.",
+      "identifiers": [
+        "SemanticScholar:9103ee0dd78c4f304e951268b744024d23d64b85"
+      ],
+      "semantic_scholar_id": "9103ee0dd78c4f304e951268b744024d23d64b85",
+      "doi": "10.36227/techrxiv.176157881.11572886/v1",
+      "canonical_id": "DOI:10.36227/techrxiv.176157881.11572886/v1",
+      "authors": [
+        "Yian Wang",
+        "Ye Qiao",
+        "Si-Tao Huang",
+        "Hyoukjun Kwon"
+      ],
+      "priority": 104,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 104,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 273,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "The State Is Not the Bottleneck: A Paged-State Gated-DeltaNet Tile on a Tri-Mode Multicast Mesh, Bit-Exact from RTL to Silicon",
+      "source_url": "https://arxiv.org/abs/2611.18422",
+      "year": 2026,
+      "published": "2026-11-13",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Linear-attention language models replace a growing key-value cache with a fixed-size recurrent state. On an edge field-programmable gate array (FPGA), this state can exceed the on-chip memory and must be paged every token. Our decode tile computes one recurrent layer of a 369-million-parameter hybrid Gated DeltaNet model on an Agilex 5 FPGA. Paging is 7.7% of the model's calculated memory traffic with a bfloat16 vocabulary projection. We measured the tile at 75 MHz with trained weights and protocol-compliant LPDDR4 bursts. With 8-beat bursts, the layer takes 11.32 ms per token, excluding input and output transfers. The state phase (state update and paging) takes 13% of this time. Paging alone takes 6.1% to 8.0%. With 64-beat bursts, the layer takes 7.28 ms, and paging alone takes at most 5.4%. On this memory path, the matrix-vector products and the remaining arithmetic each take longer than the state phase. On the board, each of the 18 recurrent layers runs separately. The outputs and 16-bit state pages equal a bit-accurate fixed-point reference for 7,613 layer-tokens with distinct inputs. In software, with this arithmetic in all recurrent layers, the model answers 289 of 360 three-option questions correctly, as with fp32. Its final hidden vector deviates from fp32 by a median relative error of 12.6% at positions 1,025 to 1,344 (ten prompts). Most of it comes from state pages rounding ties upward. Attention layers and the vocabulary projection are not built. The tile is a node of a tri-mode multicast mesh, tested only with synthetic stimuli.",
+      "identifiers": [
+        "SemanticScholar:b1365a65bef19a730a81c9afaff331f4fe3bd25f"
+      ],
+      "semantic_scholar_id": "b1365a65bef19a730a81c9afaff331f4fe3bd25f",
+      "canonical_id": "arXiv:2611.18422",
+      "arxiv_id": "2611.18422",
+      "authors": [
+        "Cong Xu",
+        "Ravi Sankar"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 29,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:DOI:10.36227/techrxiv.176157881.11572886/v1",
+      "identity_tokens": [
+        "id:DOI:10.36227/techrxiv.176157881.11572886/v1",
+        "id:SemanticScholar:9103ee0dd78c4f304e951268b744024d23d64b85",
+        "title:apexq arbitrarydimension productextension quantization for accelerated llm deployment student abstract",
+        "url:https://doi.org/10.36227/techrxiv.176157881.11572886/v1"
+      ],
+      "record": {
+        "title": "APEX-Q: Arbitrary-dimension Product-EXtension Quantization for Accelerated LLM Deployment (Student Abstract)",
+        "source_url": "https://doi.org/10.36227/techrxiv.176157881.11572886/v1",
+        "year": 2026,
+        "published": "2026-03-14",
+        "venue": "AAAI Conference on Artificial Intelligence",
+        "citation_count": 4,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "We present APEX-Q, a flexible product quantization framework for compressing large language models. Unlike prior multi-codebook quantization methods with fixed partitions, APEX-Q supports arbitrary-dimensional tensor quantization, better capturing weight redundancy. It achieves performance on par with 4-bit and 8-bit baselines, enables post-training quantization without retraining, and reveals key trade-offs across subvector dimensions, codebook sizes, and hardware efficiency. APEX-Q thus provides a unified, hardware-friendly approach to scalable LLM deployment.",
+        "identifiers": [
+          "SemanticScholar:9103ee0dd78c4f304e951268b744024d23d64b85"
+        ],
+        "semantic_scholar_id": "9103ee0dd78c4f304e951268b744024d23d64b85",
+        "doi": "10.36227/techrxiv.176157881.11572886/v1",
+        "canonical_id": "DOI:10.36227/techrxiv.176157881.11572886/v1",
+        "authors": [
+          "Yian Wang",
+          "Ye Qiao",
+          "Si-Tao Huang",
+          "Hyoukjun Kwon"
+        ],
+        "priority": 104,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 4,
+          "citation_count": 4,
+          "total": 104,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 273,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2611.18422",
+      "identity_tokens": [
+        "id:SemanticScholar:b1365a65bef19a730a81c9afaff331f4fe3bd25f",
+        "id:arXiv:2611.18422",
+        "title:the state is not the bottleneck a pagedstate gateddeltanet tile on a trimode multicast mesh bitexact from rtl to silicon",
+        "url:https://arxiv.org/abs/2611.18422"
+      ],
+      "record": {
+        "title": "The State Is Not the Bottleneck: A Paged-State Gated-DeltaNet Tile on a Tri-Mode Multicast Mesh, Bit-Exact from RTL to Silicon",
+        "source_url": "https://arxiv.org/abs/2611.18422",
+        "year": 2026,
+        "published": "2026-11-13",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Linear-attention language models replace a growing key-value cache with a fixed-size recurrent state. On an edge field-programmable gate array (FPGA), this state can exceed the on-chip memory and must be paged every token. Our decode tile computes one recurrent layer of a 369-million-parameter hybrid Gated DeltaNet model on an Agilex 5 FPGA. Paging is 7.7% of the model's calculated memory traffic with a bfloat16 vocabulary projection. We measured the tile at 75 MHz with trained weights and protocol-compliant LPDDR4 bursts. With 8-beat bursts, the layer takes 11.32 ms per token, excluding input and output transfers. The state phase (state update and paging) takes 13% of this time. Paging alone takes 6.1% to 8.0%. With 64-beat bursts, the layer takes 7.28 ms, and paging alone takes at most 5.4%. On this memory path, the matrix-vector products and the remaining arithmetic each take longer than the state phase. On the board, each of the 18 recurrent layers runs separately. The outputs and 16-bit state pages equal a bit-accurate fixed-point reference for 7,613 layer-tokens with distinct inputs. In software, with this arithmetic in all recurrent layers, the model answers 289 of 360 three-option questions correctly, as with fp32. Its final hidden vector deviates from fp32 by a median relative error of 12.6% at positions 1,025 to 1,344 (ten prompts). Most of it comes from state pages rounding ties upward. Attention layers and the vocabulary projection are not built. The tile is a node of a tri-mode multicast mesh, tested only with synthetic stimuli.",
+        "identifiers": [
+          "SemanticScholar:b1365a65bef19a730a81c9afaff331f4fe3bd25f"
+        ],
+        "semantic_scholar_id": "b1365a65bef19a730a81c9afaff331f4fe3bd25f",
+        "canonical_id": "arXiv:2611.18422",
+        "arxiv_id": "2611.18422",
+        "authors": [
+          "Cong Xu",
+          "Ravi Sankar"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 29,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:06bcba6d7d02d204d5381ae93798aa112540b8ee36e5afc1ce13e9db7145e27d",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
