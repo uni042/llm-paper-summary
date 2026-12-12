@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b8eacfd2c17792f5-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2406.11131",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2406.11131",
+    "identity_tokens": [
+      "arXiv:2406.11131"
+    ],
+    "reason": "要旨は知識グラフのタクソノミーをLLMで置き換えられるかを階層構造発見ベンチマークで検証する研究を述べており、対象は知識表現の能力評価であってLLM推論システムへの貢献は確認できないため。",
+    "first_checked_at": "2026-12-12T12:08:14+00:00",
+    "last_checked_at": "2026-12-12T12:08:14+00:00",
+    "linked_from": [],
+    "title": "Are Large Language Models a Good Replacement of Taxonomies?"
+  },
+  "processed_at": "2026-12-12T12:08:14+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b8eacfd2c177",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

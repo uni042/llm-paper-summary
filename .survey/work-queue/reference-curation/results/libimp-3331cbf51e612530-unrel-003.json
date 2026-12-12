@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3331cbf51e612530-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2311.14906",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2311.14906",
+    "identity_tokens": [
+      "arXiv:2311.14906"
+    ],
+    "reason": "タイトルが大規模視覚言語モデルの動画質問応答能力を測る自動ベンチマーク『AutoEval-Video』という能力評価を明示しており、推論実行系への貢献はタイトル上確認できないため。",
+    "first_checked_at": "2026-12-12T12:08:10+00:00",
+    "last_checked_at": "2026-12-12T12:08:10+00:00",
+    "linked_from": [],
+    "title": "AutoEval-Video: An Automatic Benchmark for Assessing Large Vision Language Models in Open-Ended Video Question Answering"
+  },
+  "processed_at": "2026-12-12T12:08:10+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3331cbf51e61",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

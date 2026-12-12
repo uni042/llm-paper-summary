@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-44041f315238a14c-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2503.06063",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2503.06063",
+    "identity_tokens": [
+      "arXiv:2503.06063"
+    ],
+    "reason": "要旨はマルチモーダルLLMの多層視覚特徴融合の手法・分析・ベストプラクティスを述べるが、対象は視覚特徴の融合設計であり推論サービングの効率化機構は確認できないため。",
+    "first_checked_at": "2026-12-12T12:08:11+00:00",
+    "last_checked_at": "2026-12-12T12:08:11+00:00",
+    "linked_from": [],
+    "title": "Multi-Layer Visual Feature Fusion in Multimodal LLMs: Methods, Analysis, and Best Practices"
+  },
+  "processed_at": "2026-12-12T12:08:11+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-44041f315238",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

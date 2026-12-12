@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4bdffbd5657f9f59-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2403.04307",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2403.04307",
+    "identity_tokens": [
+      "arXiv:2403.04307"
+    ],
+    "reason": "要旨は実世界設定で言語モデルの幻覚を評価するHaluEval-Wildを述べるが、能力評価が主目的でありLLM推論システムへの技術的貢献は確認できないため。",
+    "first_checked_at": "2026-12-12T12:08:11+00:00",
+    "last_checked_at": "2026-12-12T12:08:11+00:00",
+    "linked_from": [],
+    "title": "HaluEval-Wild: Evaluating Hallucinations of Language Models in the Wild"
+  },
+  "processed_at": "2026-12-12T12:08:11+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4bdffbd5657f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

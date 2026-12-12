@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-44041f315238a14c-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2402.02872",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2402.02872",
+    "identity_tokens": [
+      "arXiv:2402.02872"
+    ],
+    "reason": "要旨は文脈内学習におけるクエリ・キー行列が計量学習の二塔として働くという注意ヘッドの分析であり、注意計算の高速化やメモリ削減の具体的機構提案は要旨上確認できないため。",
+    "first_checked_at": "2026-12-12T12:08:11+00:00",
+    "last_checked_at": "2026-12-12T12:08:11+00:00",
+    "linked_from": [],
+    "title": "How do Large Language Models Learn In-Context? Query and Key Matrices of In-Context Heads are Two Towers for Metric Learning"
+  },
+  "processed_at": "2026-12-12T12:08:11+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-44041f315238",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

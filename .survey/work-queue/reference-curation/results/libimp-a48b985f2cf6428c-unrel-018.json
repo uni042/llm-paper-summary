@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a48b985f2cf6428c-unrel-018",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2409.04168",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2409.04168",
+    "identity_tokens": [
+      "arXiv:2409.04168"
+    ],
+    "reason": "要旨は数学推論タスクでLLM審査員の判定性能が候補モデルの課題性能と相関するバイアスを分析する研究を述べており、対象はLLM-as-judgeの評価分析であって推論実行系の機構ではないため。",
+    "first_checked_at": "2026-12-12T12:08:14+00:00",
+    "last_checked_at": "2026-12-12T12:08:14+00:00",
+    "linked_from": [],
+    "title": "From Calculation to Adjudication: Examining LLM judges on Mathematical Reasoning Tasks"
+  },
+  "processed_at": "2026-12-12T12:08:14+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a48b985f2cf6",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

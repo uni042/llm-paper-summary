@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b8eacfd2c17792f5-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2506.07597",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2506.07597",
+    "identity_tokens": [
+      "arXiv:2506.07597"
+    ],
+    "reason": "要旨は低資源言語バスク語向けに目標言語コーパスと合成指示で指示適応を行う系統的研究を述べており、対象は多言語モデルの学習構築であってLLM推論システムの実行機構ではないため。",
+    "first_checked_at": "2026-12-12T12:08:15+00:00",
+    "last_checked_at": "2026-12-12T12:08:15+00:00",
+    "linked_from": [],
+    "title": "Instructing Large Language Models for Low-Resource Languages: A Systematic Study for Basque"
+  },
+  "processed_at": "2026-12-12T12:08:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b8eacfd2c177",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

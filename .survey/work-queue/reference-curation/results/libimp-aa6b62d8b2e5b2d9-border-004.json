@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-aa6b62d8b2e5b2d9-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2503.11315",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2503.11315",
+    "identity_tokens": [
+      "arXiv:2503.11315"
+    ],
+    "reason": "要旨は音声視覚音声認識向けにQ-Formerのトークン割当を発話速度で調整しマルチモーダル音声トークンを最小化して計算コストを下げると述べるが、対象はAVSRという特定応用のモデル効率化であり、汎用LLMサービングや推論実行系の機構提案ではないため。",
+    "first_checked_at": "2026-12-12T12:08:14+00:00",
+    "last_checked_at": "2026-12-12T12:08:14+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "MMS-LLaMA: Efficient LLM-based Audio-Visual Speech Recognition with Minimal Multimodal Speech Tokens"
+  },
+  "processed_at": "2026-12-12T12:08:14+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-aa6b62d8b2e5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

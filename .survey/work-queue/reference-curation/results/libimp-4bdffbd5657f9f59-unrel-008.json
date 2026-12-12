@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4bdffbd5657f9f59-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2402.09552",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2402.09552",
+    "identity_tokens": [
+      "arXiv:2402.09552"
+    ],
+    "reason": "要旨はLLMの経済合理性を評価するSTEERベンチマークの研究であり、能力評価が主目的で推論システムの実行・配信機構への貢献はタイトル・要旨上確認できないため。",
+    "first_checked_at": "2026-12-12T12:08:11+00:00",
+    "last_checked_at": "2026-12-12T12:08:11+00:00",
+    "linked_from": [],
+    "title": "STEER: Assessing the Economic Rationality of Large Language Models"
+  },
+  "processed_at": "2026-12-12T12:08:11+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4bdffbd5657f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b8eacfd2c17792f5-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2407.08394",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2407.08394",
+    "identity_tokens": [
+      "arXiv:2407.08394"
+    ],
+    "reason": "要旨は事前学習済みテキスト画像拡散モデルの知識を教師なし視覚追跡へ転用するDiff-Trackerを述べており、対象は物体追跡タスクであってLLM推論システムの機構ではないため。",
+    "first_checked_at": "2026-12-12T12:08:15+00:00",
+    "last_checked_at": "2026-12-12T12:08:15+00:00",
+    "linked_from": [],
+    "title": "Diff-Tracker: Text-to-Image Diffusion Models are Unsupervised Trackers"
+  },
+  "processed_at": "2026-12-12T12:08:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b8eacfd2c177",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

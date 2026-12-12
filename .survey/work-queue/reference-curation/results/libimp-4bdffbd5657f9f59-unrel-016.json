@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4bdffbd5657f9f59-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2504.10478",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2504.10478",
+    "identity_tokens": [
+      "arXiv:2504.10478"
+    ],
+    "reason": "要旨はSFTチェックポイントの重み補間WiSE-FTで推論モデルの生成多様性崩壊を回復しPass@kを改善するが、扱うのは学習チェックポイントの重み平均であり、推論時のデコードやサービング機構の提案ではないため。",
+    "first_checked_at": "2026-12-12T12:08:11+00:00",
+    "last_checked_at": "2026-12-12T12:08:11+00:00",
+    "linked_from": [],
+    "title": "Weight Ensembling Improves Reasoning in Language Models"
+  },
+  "processed_at": "2026-12-12T12:08:11+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4bdffbd5657f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

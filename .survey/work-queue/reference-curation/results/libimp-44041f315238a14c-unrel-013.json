@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-44041f315238a14c-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2506.15569",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2506.15569",
+    "identity_tokens": [
+      "arXiv:2506.15569"
+    ],
+    "reason": "要旨は基盤モデルのマルチモーダル科学的主張検証を評価するSciVerを述べるが、能力評価が主目的でありLLM推論システムへの技術的貢献は確認できないため。",
+    "first_checked_at": "2026-12-12T12:08:11+00:00",
+    "last_checked_at": "2026-12-12T12:08:11+00:00",
+    "linked_from": [],
+    "title": "SciVer: Evaluating Foundation Models for Multimodal Scientific Claim Verification"
+  },
+  "processed_at": "2026-12-12T12:08:11+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-44041f315238",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-aa6b62d8b2e5b2d9-unrel-017",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2401.03506",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2401.03506",
+    "identity_tokens": [
+      "arXiv:2401.03506"
+    ],
+    "reason": "要旨はASRと話者ダイアライゼーションの出力をLLMで後処理して単語ダイアライゼーション誤りを55.5%減らすDiarizationLMを述べており、対象は音声書き起こしの後処理応用であってLLM推論システムではないため。",
+    "first_checked_at": "2026-12-12T12:08:14+00:00",
+    "last_checked_at": "2026-12-12T12:08:14+00:00",
+    "linked_from": [],
+    "title": "DiarizationLM: Speaker Diarization Post-Processing with Large Language Models"
+  },
+  "processed_at": "2026-12-12T12:08:14+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-aa6b62d8b2e5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

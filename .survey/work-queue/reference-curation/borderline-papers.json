@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-12T08:23:10+00:00",
-  "record_count": 16000,
+  "updated_at": "2026-12-12T12:08:16+00:00",
+  "record_count": 16006,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -253960,6 +253960,84 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Enabling Long FFT Convolutions on Memory-Constrained FPGAs via Chunking"
+    },
+    "arXiv:2510.11615": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.11615",
+      "identity_tokens": [
+        "arXiv:2510.11615"
+      ],
+      "reason": "要旨はトークン難易度に応じて蒸留の焦点と温度を適応させるAdaKDでLLM圧縮のための知識蒸留を改善すると述べるが、対象は学生モデルの学習過程の最適化であり、圧縮後モデルの推論実行系での計測やサービング機構の提案ではないため。",
+      "first_checked_at": "2026-12-12T12:08:09+00:00",
+      "last_checked_at": "2026-12-12T12:08:09+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "LLM-Oriented Token-Adaptive Knowledge Distillation"
+    },
+    "arXiv:2310.01446": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2310.01446",
+      "identity_tokens": [
+        "arXiv:2310.01446"
+      ],
+      "reason": "要旨は解の信頼性評価に応じてモデル・サンプル数・分解粒度を動的適応するAdaptive-SolverでAPIコストを最大85%削減しつつ精度を保つと述べ、テスト時計算資源の配分には直接関わるが、サービング実行系やデコード機構そのものではなく推論戦略の選択枠組みに留まるため。",
+      "first_checked_at": "2026-12-12T12:08:13+00:00",
+      "last_checked_at": "2026-12-12T12:08:13+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Adaptive-Solver Framework for Dynamic Strategy Selection in Large Language Model Reasoning"
+    },
+    "arXiv:2406.14854": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2406.14854",
+      "identity_tokens": [
+        "arXiv:2406.14854"
+      ],
+      "reason": "要旨はFPGA上のVision TransformerのLayerNorm・softmax・GELUを除算フリー近似等で省電力化するPEANO-ViTを述べるが、対象はViTのハードウェア実装であり、LLM推論の注意計算やサービングへの直接の適用は要旨上確認できないため。",
+      "first_checked_at": "2026-12-12T12:08:14+00:00",
+      "last_checked_at": "2026-12-12T12:08:14+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "PEANO-ViT: Power-Efficient Approximations of Non-Linearities in Vision Transformers"
+    },
+    "arXiv:2501.19216": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2501.19216",
+      "identity_tokens": [
+        "arXiv:2501.19216"
+      ],
+      "reason": "要旨はWigner 6j畳み込みで辺からノードへ計算を移し等変Transformerを7〜30倍高速化するE2Formerを述べるが、対象は化学・材料系の等変グラフモデルの計算効率であり、LLM推論への直接の適用は要旨上確認できないため。",
+      "first_checked_at": "2026-12-12T12:08:14+00:00",
+      "last_checked_at": "2026-12-12T12:08:14+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "E2Former: An Efficient and Equivariant Transformer with Linear-Scaling Tensor Products"
+    },
+    "arXiv:2503.11315": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2503.11315",
+      "identity_tokens": [
+        "arXiv:2503.11315"
+      ],
+      "reason": "要旨は音声視覚音声認識向けにQ-Formerのトークン割当を発話速度で調整しマルチモーダル音声トークンを最小化して計算コストを下げると述べるが、対象はAVSRという特定応用のモデル効率化であり、汎用LLMサービングや推論実行系の機構提案ではないため。",
+      "first_checked_at": "2026-12-12T12:08:14+00:00",
+      "last_checked_at": "2026-12-12T12:08:14+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "MMS-LLaMA: Efficient LLM-based Audio-Visual Speech Recognition with Minimal Multimodal Speech Tokens"
+    },
+    "arXiv:2411.00750": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2411.00750",
+      "identity_tokens": [
+        "arXiv:2411.00750"
+      ],
+      "reason": "要旨はLLM自己改善で難問のサンプリングが枯渇するtail narrowingに対しSocratic誘導で困難クエリのサンプリング効率を上げるGSIを述べるが、対象は学習用データ生成のサンプリング配分であり、推論サービングやデコード機構そのものの提案ではないため。",
+      "first_checked_at": "2026-12-12T12:08:14+00:00",
+      "last_checked_at": "2026-12-12T12:08:14+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Mitigating Tail Narrowing in LLM Self-Improvement via Socratic-Guided Sampling"
     }
   }
 }

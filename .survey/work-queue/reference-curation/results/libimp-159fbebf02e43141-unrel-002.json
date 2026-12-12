@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-159fbebf02e43141-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2505.16252",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2505.16252",
+    "identity_tokens": [
+      "arXiv:2505.16252"
+    ],
+    "reason": "要旨は局所パラメータ帰属に基づく知識アンラーニングの前提を対照実験で検証し局所性が有効性を決めないことを示す研究であり、対象は学習後の知識除去手法の分析であって推論システムではないため。",
+    "first_checked_at": "2026-12-12T12:08:09+00:00",
+    "last_checked_at": "2026-12-12T12:08:09+00:00",
+    "linked_from": [],
+    "title": "Does Localization Inform Unlearning? A Rigorous Examination of Local Parameter Attribution for Knowledge Unlearning in Language Models"
+  },
+  "processed_at": "2026-12-12T12:08:09+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-159fbebf02e4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

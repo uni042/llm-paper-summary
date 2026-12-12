@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b8eacfd2c17792f5-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2303.07576",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2303.07576",
+    "identity_tokens": [
+      "arXiv:2303.07576"
+    ],
+    "reason": "要旨は拡散モデルの理論とNLP応用（テキスト生成・テキスト駆動画像生成等）を総説する論文であり、対象は拡散モデル分野の概観であってLLM推論システムの実行効率化ではないため。",
+    "first_checked_at": "2026-12-12T12:08:14+00:00",
+    "last_checked_at": "2026-12-12T12:08:14+00:00",
+    "linked_from": [],
+    "title": "Diffusion Models in NLP: A Survey"
+  },
+  "processed_at": "2026-12-12T12:08:14+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b8eacfd2c177",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

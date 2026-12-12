@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b8eacfd2c17792f5-unrel-019",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2409.03271",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2409.03271",
+    "identity_tokens": [
+      "arXiv:2409.03271"
+    ],
+    "reason": "要旨は問題解決戦略を先に引き出してからCoTを生成させるStrategic Chain-of-Thoughtで推論精度を高める手法を述べており、対象はプロンプティングによる推論能力改善であって推論実行系の効率化は確認できないため。",
+    "first_checked_at": "2026-12-12T12:08:15+00:00",
+    "last_checked_at": "2026-12-12T12:08:15+00:00",
+    "linked_from": [],
+    "title": "Strategic Chain-of-Thought: Guiding Accurate Reasoning in LLMs through Strategy Elicitation"
+  },
+  "processed_at": "2026-12-12T12:08:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b8eacfd2c177",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
