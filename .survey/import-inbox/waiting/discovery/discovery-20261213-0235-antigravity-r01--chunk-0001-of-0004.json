@@ -1,0 +1,334 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "antigravity-local",
+  "run_key": "antigravity-20261213-0235-r01::chunk-0001-of-0004",
+  "reference_main_sha": "e3ce308c040295e2be38bc8a9fa1bfbe42518706",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.17084",
+      "identity_tokens": [
+        "id:arXiv:2612.17084",
+        "url:https://arxiv.org/abs/2612.17084"
+      ],
+      "title": "Fixed Memory, Long Context: Semantic Gravity Fields for Unmodified Language Models",
+      "reason": "KVキャッシュ置換として固定サイズ場(約19MB)とディスク上のorbital memoryを併用し、無改変LLMで4Mトークンまで長文脈推論を実現する手法であり、KV階層化・オフロード領域に直結する。",
+      "source_url": "https://arxiv.org/abs/2612.17084",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:32:49+00:00",
+      "last_checked_at": "2026-12-12T17:32:49+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.17080",
+      "identity_tokens": [
+        "id:arXiv:2612.17080",
+        "url:https://arxiv.org/abs/2612.17080"
+      ],
+      "title": "LoopExit: Prefill Early Exit with Cache Sharing for Looped Transformers",
+      "reason": "Looped Transformerのprefillを中間ラウンドで早期終了し、共有midpoint KVキャッシュで計算量と永続KVを約半減させる推論高速化手法であり、条件付き計算・KV最適化に該当する。",
+      "source_url": "https://arxiv.org/abs/2612.17080",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:32:49+00:00",
+      "last_checked_at": "2026-12-12T17:32:49+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16402",
+      "identity_tokens": [
+        "id:arXiv:2612.16402",
+        "url:https://arxiv.org/abs/2612.16402"
+      ],
+      "title": "Joint KV Cache Scheduling and Resource Allocation for Collaborative LLM Inference in Wireless Edge Networks",
+      "reason": "無線エッジネットワーク上の複数クライアントによる協調LLM推論において、KVキャッシュ共有・通信電力・帯域・計算レートをQoS考慮で共同スケジューリングする推論システム研究である。",
+      "source_url": "https://arxiv.org/abs/2612.16402",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:32:49+00:00",
+      "last_checked_at": "2026-12-12T17:32:49+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16393",
+      "identity_tokens": [
+        "id:arXiv:2612.16393",
+        "url:https://arxiv.org/abs/2612.16393"
+      ],
+      "title": "CoRoll: Fast and Memory-Efficient Mixed-Version Rollout for Asynchronous RL Post-Training",
+      "reason": "非同期RL事後学習のロールアウト推論で、旧版と新版のポリシー軌道を混載バッチ化し、密アンカー＋疎BF16差分と融合デコードカーネルでKV再構築を防ぐシステム研究である。",
+      "source_url": "https://arxiv.org/abs/2612.16393",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:32:49+00:00",
+      "last_checked_at": "2026-12-12T17:32:49+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16389",
+      "identity_tokens": [
+        "id:arXiv:2612.16389",
+        "url:https://arxiv.org/abs/2612.16389"
+      ],
+      "title": "Trans-KV: Geometry-Decoupled Dual-Regime Streaming Quantization for Heterogeneous Long-Context KV Caches",
+      "reason": "長文脈KVキャッシュのストリーミング量子化において、密モデルとスパースMoEモデルの投影幾何差を分離し、クエリ観測に基づきチャネル・位置のビット配分を行うKV圧縮手法である。",
+      "source_url": "https://arxiv.org/abs/2612.16389",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:32:49+00:00",
+      "last_checked_at": "2026-12-12T17:32:49+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16326",
+      "identity_tokens": [
+        "id:arXiv:2612.16326",
+        "url:https://arxiv.org/abs/2612.16326"
+      ],
+      "title": "Beyond Isolated Speedups: Agentic Co-Optimization for VLM Inference",
+      "reason": "VLM推論における視覚トークン削減・構造化枝刈り・量子化・KV/ランタイム設定を段階的探索と品質回復で協調最適化するエージェント型デプロイ基盤（Agent4FastVLM）である。",
+      "source_url": "https://arxiv.org/abs/2612.16326",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:32:49+00:00",
+      "last_checked_at": "2026-12-12T17:32:49+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.16323",
+      "identity_tokens": [
+        "id:arXiv:2612.16323",
+        "url:https://arxiv.org/abs/2612.16323"
+      ],
+      "title": "ForceEdit: Scaling Multi-Turn Image Editing to 1,000 Turns",
+      "reason": "rectified-flow画像編集モデルの1,000ターン連続編集における画質劣化・ドリフト抑制（DSF/PAB）を扱う画像生成研究であり、LLM推論・学習システムではない。",
+      "source_url": "https://arxiv.org/abs/2612.16323",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:32:49+00:00",
+      "last_checked_at": "2026-12-12T17:32:49+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16243",
+      "identity_tokens": [
+        "id:arXiv:2612.16243",
+        "url:https://arxiv.org/abs/2612.16243"
+      ],
+      "title": "KVCC: Compiling KV Cache Optimizations into Production Inference Engines",
+      "reason": "多様なKVキャッシュ最適化を基本演算セットへ分解し、vLLMやSGLangの本体コード改変なしにプラグインとしてコンパイル・実行するDSL/コンパイラ（KVCC）であり、ランタイム最適化に直結する。",
+      "source_url": "https://arxiv.org/abs/2612.16243",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:32:49+00:00",
+      "last_checked_at": "2026-12-12T17:32:49+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16206",
+      "identity_tokens": [
+        "id:arXiv:2612.16206",
+        "url:https://arxiv.org/abs/2612.16206"
+      ],
+      "title": "Coordinated KV Cache Residency and Adaptive Prefix Eviction for Agentic LLM Serving",
+      "reason": "エージェント型LLMサービングにおける複数DPインスタンス間のKVキャッシュ重複排除（CoRE）とコンテキスト書き換えを考慮したプレフィックス退避（APP）を行う分散KV管理システムである。",
+      "source_url": "https://arxiv.org/abs/2612.16206",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:32:49+00:00",
+      "last_checked_at": "2026-12-12T17:32:49+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16196",
+      "identity_tokens": [
+        "id:arXiv:2612.16196",
+        "url:https://arxiv.org/abs/2612.16196"
+      ],
+      "title": "BraidKV: Bandwidth-Demand-Aware KV Cache Placement for Agentic LLM Serving",
+      "reason": "HBM/DRAM/SSD階層での層単位ロード重畳を前提に、ツール呼び出しから読み込み時間予算を予測して帯域需要ベースでKVブロックを配置・退避するエージェント推論向けシステム（BraidKV）である。",
+      "source_url": "https://arxiv.org/abs/2612.16196",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:32:49+00:00",
+      "last_checked_at": "2026-12-12T17:32:49+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16914",
+      "identity_tokens": [
+        "id:arXiv:2612.16914",
+        "url:https://arxiv.org/abs/2612.16914"
+      ],
+      "title": "StackEvolve: Autonomous Optimization of AI Systems with Coding Agents",
+      "reason": "コーディングエージェントによる分散AIシステム（262k RLおよびマルチGPU vLLMサービング）のエンドツーエンド自動最適化を、分離worktreeとAB/BA逐次ゲートで検証するシステム最適化基盤である。",
+      "source_url": "https://arxiv.org/abs/2612.16914",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:32:49+00:00",
+      "last_checked_at": "2026-12-12T17:32:49+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16478",
+      "identity_tokens": [
+        "id:arXiv:2612.16478",
+        "url:https://arxiv.org/abs/2612.16478"
+      ],
+      "title": "Outlier-Preserved Quantization for Speculative Decoding",
+      "reason": "投機的デコードのドラフトモデル量子化において、受理率を損なわない混合精度配分と事前検証ウィンドウによる重畳実行を行うOPQSpecを提案しており、投機的復号×量子化に該当する。",
+      "source_url": "https://arxiv.org/abs/2612.16478",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:32:49+00:00",
+      "last_checked_at": "2026-12-12T17:32:49+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16102",
+      "identity_tokens": [
+        "id:arXiv:2612.16102",
+        "url:https://arxiv.org/abs/2612.16102"
+      ],
+      "title": "Don't Waste Tokens: Relaxed Resampling Speculative Decoding (RRSD) for Autoregressive Image Generation",
+      "reason": "自己回帰画像生成の投機的デコードで、棄却トークンを視覚コードブック類似度で緩和再サンプリングして検証を継続するRRSDにより最大6.25倍高速化する投機的復号研究である。",
+      "source_url": "https://arxiv.org/abs/2612.16102",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:32:49+00:00",
+      "last_checked_at": "2026-12-12T17:32:49+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.17137",
+      "identity_tokens": [
+        "id:arXiv:2612.17137",
+        "url:https://arxiv.org/abs/2612.17137"
+      ],
+      "title": "Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU",
+      "reason": "MoEモデル重みを高密度High-Bandwidth Flash（HBF）に配置し、次層で使用するエキスパートだけをGPUがアイドルHBM帯域とcopy listを用いて事前移行する単一GPU向けHBF+HBM階層メモリ設計（HBFetch）である。",
+      "source_url": "https://arxiv.org/abs/2612.17137",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:32:49+00:00",
+      "last_checked_at": "2026-12-12T17:32:49+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.17007",
+      "identity_tokens": [
+        "id:arXiv:2612.17007",
+        "url:https://arxiv.org/abs/2612.17007"
+      ],
+      "title": "Deadline-Aware LLM-Assisted Task Offloading for Multi-access Edge Computing",
+      "reason": "マルチアクセスエッジ計算（MEC）のタスクオフロード制御器としてLLMを使う際の締切監視・フォールバック枠組みであり、LLM推論・学習システム自体の最適化ではない。",
+      "source_url": "https://arxiv.org/abs/2612.17007",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:32:49+00:00",
+      "last_checked_at": "2026-12-12T17:32:49+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16928",
+      "identity_tokens": [
+        "id:arXiv:2612.16928",
+        "url:https://arxiv.org/abs/2612.16928"
+      ],
+      "title": "Dual-Column Tensor Parallelism for MoE Inference",
+      "reason": "MoE層のup/down射影双方を出力次元で分割してGEMM収縮次元を保ち、計算と通信を重ねる負荷均衡型テンソル並列レイアウト（DualCol TP）であり、MoE並列化・通信系統に該当する。",
+      "source_url": "https://arxiv.org/abs/2612.16928",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:32:49+00:00",
+      "last_checked_at": "2026-12-12T17:32:49+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16457",
+      "identity_tokens": [
+        "id:arXiv:2612.16457",
+        "url:https://arxiv.org/abs/2612.16457"
+      ],
+      "title": "Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving",
+      "reason": "弾性LLMサービングのスケールアウト時における重み転送と進行中推論の計算ネットワーク帯域競合を、TTFT/TPOTのSLO達成率予測に基づき動的制御するスケジューラ（Unison）である。",
+      "source_url": "https://arxiv.org/abs/2612.16457",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:32:49+00:00",
+      "last_checked_at": "2026-12-12T17:32:49+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16214",
+      "identity_tokens": [
+        "id:arXiv:2612.16214",
+        "url:https://arxiv.org/abs/2612.16214"
+      ],
+      "title": "FleetRSI: Scaling Recursive Self-Improvement for LLM Serving via Agent-GPU Disaggregation",
+      "reason": "LLMサービングエンジンのカーネル・スケジューラ・並列トポロジ自動最適化において、エージェント探索とGPU実機検証を分離して両側スケールを実現する分散RSI基盤（FleetRSI）である。",
+      "source_url": "https://arxiv.org/abs/2612.16214",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:32:49+00:00",
+      "last_checked_at": "2026-12-12T17:32:49+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16000",
+      "identity_tokens": [
+        "id:arXiv:2612.16000",
+        "url:https://arxiv.org/abs/2612.16000"
+      ],
+      "title": "SwiftReboot: Fast LLM Inference Engine Restart through Fine-Grained Resource Reuse",
+      "reason": "推論エンジンの再設定・再起動時に計算リソースとデータをプロセス寿命から切り離して細粒度再利用し、SGLangの再起動を7.1〜8.3倍高速化するサービング基盤（SwiftReboot）である。",
+      "source_url": "https://arxiv.org/abs/2612.16000",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:32:49+00:00",
+      "last_checked_at": "2026-12-12T17:32:49+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.15982",
+      "identity_tokens": [
+        "id:arXiv:2612.15982",
+        "url:https://arxiv.org/abs/2612.15982"
+      ],
+      "title": "Refit: Model- and Workload-Driven Reconfiguration of Cross-Vendor Clusters for Cost-Efficient LLM Serving",
+      "reason": "異種ベンダー混在GPUクラスタ上でのLLMサービング費用対効果を最大化するため、アクセラレータ増減とインターコネクト帯域更新を共同設計するクラスタ再構成基盤（Refit）である。",
+      "source_url": "https://arxiv.org/abs/2612.15982",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:32:49+00:00",
+      "last_checked_at": "2026-12-12T17:32:49+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "parent_run_key": "antigravity-20261213-0235-r01",
+  "chunk_index": 1,
+  "chunk_count": 4,
+  "source_record_count": 69
+}

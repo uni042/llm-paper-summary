@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "antigravity-local",
+  "run_key": "antigravity-20261213-0235-r01::chunk-0002-of-0004",
+  "reference_main_sha": "e3ce308c040295e2be38bc8a9fa1bfbe42518706",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.16993",
+      "identity_tokens": [
+        "id:arXiv:2612.16993",
+        "url:https://arxiv.org/abs/2612.16993"
+      ],
+      "title": "From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM",
+      "reason": "nano-vLLMへのMoE（GQA/TP/EP/DP・Tritonカーネル）実装をVerusで形式検証する人間・AI協調ワークフローの事例研究であり、推論性能最適化よりも形式検証手法が主題のため保留とする。",
+      "source_url": "https://arxiv.org/abs/2612.16993",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:32:49+00:00",
+      "last_checked_at": "2026-12-12T17:32:49+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16088",
+      "identity_tokens": [
+        "id:arXiv:2612.16088",
+        "url:https://arxiv.org/abs/2612.16088"
+      ],
+      "title": "Alcor: CPU-Assisted Hot-Expert Load Balancing for Distributed MoE Inference",
+      "reason": "EP分散MoEデコードでルーティング偏りによるストラグラーを解消するため、過剰なホットエキスパート計算を共有メモリ非同期ハンドオフでノード内CPUへ退避・並列実行するシステム（Alcor）である。",
+      "source_url": "https://arxiv.org/abs/2612.16088",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:32:49+00:00",
+      "last_checked_at": "2026-12-12T17:32:49+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16084",
+      "identity_tokens": [
+        "id:arXiv:2612.16084",
+        "url:https://arxiv.org/abs/2612.16084"
+      ],
+      "title": "APRO-MoE: Adaptive Precision Offloading for Efficient SSD-backed MoE Serving",
+      "reason": "SSD併用MoE推論で全エキスパートの低精度基底をメモリ常駐させ、高精度化が必要なエキスパートだけ差分データをSSDから先読み取得する適応精度オフロード（APRO-MoE）であり、最重要仮説にも極めて近い。",
+      "source_url": "https://arxiv.org/abs/2612.16084",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:32:49+00:00",
+      "last_checked_at": "2026-12-12T17:32:49+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.16864",
+      "identity_tokens": [
+        "id:arXiv:2612.16864",
+        "url:https://arxiv.org/abs/2612.16864"
+      ],
+      "title": "Tree-MSA: Eliminating Prefix Recomputation in Production-Scale Agent RL with MiniMax Sparse Attention",
+      "reason": "エージェントRL学習における分岐型共有プレフィックスの再計算をなくすため、木構造をブロック整列パッキングしコンテキスト並列とMiniMax Sparse Attention（MSA）へ統合する学習システム（Tree-MSA）である。",
+      "source_url": "https://arxiv.org/abs/2612.16864",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:32:49+00:00",
+      "last_checked_at": "2026-12-12T17:32:49+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.16421",
+      "identity_tokens": [
+        "id:arXiv:2612.16421",
+        "url:https://arxiv.org/abs/2612.16421"
+      ],
+      "title": "Beyond the Headers: Execution-Tested Hardware Documentation for Coding Agents",
+      "reason": "新規アクセラレータ向けカーネル合成を支援する実行テスト済みプリミティブ辞書（Alloy）と知識ベンチマーク（HAB）を提案しており、カーネル生成支援として推論基盤と関連するが間接的である。",
+      "source_url": "https://arxiv.org/abs/2612.16421",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:32:49+00:00",
+      "last_checked_at": "2026-12-12T17:32:49+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.15818",
+      "identity_tokens": [
+        "id:arXiv:2612.15818",
+        "url:https://arxiv.org/abs/2612.15818"
+      ],
+      "title": "Healing Unlocks Deep Cross-Layer KV Cache Compression",
+      "reason": "連続16層ブロックごとに単一潜在ベクトルへKVキャッシュを集約し、フリーズ重み下のオフライン蒸留（healing）で最大47倍圧縮を達成する層間KVキャッシュ圧縮手法である。",
+      "source_url": "https://arxiv.org/abs/2612.15818",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:32:49+00:00",
+      "last_checked_at": "2026-12-12T17:32:49+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.15798",
+      "identity_tokens": [
+        "id:arXiv:2612.15798",
+        "url:https://arxiv.org/abs/2612.15798"
+      ],
+      "title": "Beyond the Homogeneity Wall: A System-Level Perspective on Emerging Accelerators for Heterogeneous Agent Serving Clusters",
+      "reason": "100種以上の新興アクセラレータを対象に、階層KVキャッシュやPD/AF/PDAF分離、投機的復号を含むクラスタ規模LLMサービングをカーネル計測から予測するシミュレータ（QuettaSim）である。",
+      "source_url": "https://arxiv.org/abs/2612.15798",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:32:49+00:00",
+      "last_checked_at": "2026-12-12T17:32:49+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.15740",
+      "identity_tokens": [
+        "id:arXiv:2612.15740",
+        "url:https://arxiv.org/abs/2612.15740"
+      ],
+      "title": "SuBitKV: Sub-Bit KV Cache Compression for Autoregressive Video Generation",
+      "reason": "自己回帰動画生成のKVキャッシュを、残差ベクトル量子化（RVQ）による永続ベースと予算内追加ビット配分で1bit未満へ学習不要圧縮する手法（SuBitKV）であり、KVキャッシュ圧縮系統に該当する。",
+      "source_url": "https://arxiv.org/abs/2612.15740",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:32:49+00:00",
+      "last_checked_at": "2026-12-12T17:32:49+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.14598",
+      "identity_tokens": [
+        "id:arXiv:2612.14598",
+        "url:https://arxiv.org/abs/2612.14598"
+      ],
+      "title": "VistaSpec: Preventing Speculative Decoding Degradation in Long-Horizon Multimodal Agents",
+      "reason": "長期間マルチモーダルエージェントの投機的デコードで発生するドラフトキャッシュ回転位置ずれと隠れ特徴シフトを、ターン単位コンパクションと視覚ゲート特徴補正で解消するVistaSpecである。",
+      "source_url": "https://arxiv.org/abs/2612.14598",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:32:49+00:00",
+      "last_checked_at": "2026-12-12T17:32:49+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.15731",
+      "identity_tokens": [
+        "id:arXiv:2612.15731",
+        "url:https://arxiv.org/abs/2612.15731"
+      ],
+      "title": "HeteroLLM: Efficient Deployment Framework for Fine-grained Disaggregated LLM Inference",
+      "reason": "GPUとFPGA等の異種ハードウェア間で細粒度分離推論を行うため、Memory Processing Pipeline抽象・探索器・統合ランタイムで自動配置するフレームワーク（HeteroLLM）である。",
+      "source_url": "https://arxiv.org/abs/2612.15731",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:32:49+00:00",
+      "last_checked_at": "2026-12-12T17:32:49+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.14951",
+      "identity_tokens": [
+        "id:arXiv:2612.14951",
+        "url:https://arxiv.org/abs/2612.14951"
+      ],
+      "title": "SmartNIC-Accelerated Object Access for Distributed NVMe Storage",
+      "reason": "分散NVMe SSD上の細粒度オブジェクト取得においてホストCPUを経由せずSmartNIC上でネットワーク要求を直接SSDコマンドへ変換・実行するCONVAであり、MoE推論等でのリモート重みアクセス高速化を対象とする。",
+      "source_url": "https://arxiv.org/abs/2612.14951",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:32:49+00:00",
+      "last_checked_at": "2026-12-12T17:32:49+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.13933",
+      "identity_tokens": [
+        "id:arXiv:2612.13933",
+        "url:https://arxiv.org/abs/2612.13933"
+      ],
+      "title": "Scalable Rollout Generation for Generative Driving Simulators",
+      "reason": "自動運転生成シミュレータのロールアウトでプランナー実行と観測レンダリングを投機的実行・検証で並列化する枠組みであり、投機的実行の発想を応用するが自動運転シミュレータ特化のため保留とする。",
+      "source_url": "https://arxiv.org/abs/2612.13933",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:32:49+00:00",
+      "last_checked_at": "2026-12-12T17:32:49+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.13901",
+      "identity_tokens": [
+        "id:arXiv:2612.13901",
+        "url:https://arxiv.org/abs/2612.13901"
+      ],
+      "title": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum",
+      "reason": "エッジ側軽量ドラフトLLMとクラウド側ターゲットLLMの協調による投機的デコードにおいて、クエリ傾向とエッジ環境変動に応じてドラフト配置を適応決定するELIASを提案している。",
+      "source_url": "https://arxiv.org/abs/2612.13901",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:32:49+00:00",
+      "last_checked_at": "2026-12-12T17:32:49+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.13120",
+      "identity_tokens": [
+        "id:arXiv:2612.13120",
+        "url:https://arxiv.org/abs/2612.13120"
+      ],
+      "title": "vla-hip: Real-Time Vision-Language-Action Inference on an AMD APU with HIP Kernels and Reference-Gated Numerics",
+      "reason": "AMD Ryzen AI Max+ 395統合GPU（gfx1151）向けに融合HIPカーネルと数値参照ゲートを実装し、11種のVLAモデルでPyTorch比1.7〜3.7倍・省電力推論を達成するエンジン（vla-hip）である。",
+      "source_url": "https://arxiv.org/abs/2612.13120",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:32:49+00:00",
+      "last_checked_at": "2026-12-12T17:32:49+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2603.06123",
+      "identity_tokens": [
+        "id:arXiv:2603.06123",
+        "url:https://arxiv.org/abs/2603.06123"
+      ],
+      "title": "Diffusion Language Models Are Natively Length-Aware",
+      "reason": "拡散言語モデル（DLM）の潜在表現から必要出力長をゼロショット推定して生成前にコンテキスト窓を動的クロップし、デノイズステップ数とFLOPsを削減する推論効率化手法であり、拡散LMデコード効率化系統に該当する。",
+      "source_url": "https://arxiv.org/abs/2603.06123",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:32:49+00:00",
+      "last_checked_at": "2026-12-12T17:32:49+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2503.09573-block-diffusion-interpolating-between-autoregressive-and-diffusion-langu.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2505.16162",
+      "identity_tokens": [
+        "id:arXiv:2505.16162",
+        "url:https://arxiv.org/abs/2505.16162"
+      ],
+      "title": "KNN-SSD: Enabling Dynamic Self-Speculative Decoding via Nearest Neighbor Layer Set Optimization",
+      "reason": "層スキップ型自己投機的デコードがドメイン変化で劣化する問題に対し、KNN検索で入力に応じたスキップ層集合を動的選択し1.3〜1.6倍の推論高速化を得るKNN-SSDを提案している。",
+      "source_url": "https://arxiv.org/abs/2505.16162",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:32:49+00:00",
+      "last_checked_at": "2026-12-12T17:32:49+00:00",
+      "linked_from": [
+        "papers/inference/04-conditional-computation/2024-layerskip-enabling-early-exit-inference-and-self-speculative-decoding.md",
+        "papers/inference/05-speculative-decoding-moe/2022-2203.16487-speculative-decoding-exploiting-speculative-execution-for-accelerating-s.md",
+        "papers/inference/05-speculative-decoding-moe/2022-2211.17192-speculative-decoding.md",
+        "papers/inference/05-speculative-decoding-moe/2023-2302.01318-speculative-sampling.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2310.09385",
+      "identity_tokens": [
+        "id:arXiv:2310.09385",
+        "url:https://arxiv.org/abs/2310.09385"
+      ],
+      "title": "PIM-GPT: A Hybrid Process-in-Memory Accelerator for Autoregressive Transformers",
+      "reason": "自己回帰Transformer推論のメモリ帯域ボトルネックに対し、DRAM内MAC演算用PIMと非線形処理用ASIC、チャネル/バンク分割マッピングを協調設計するPIM-GPTであり、PIM近接データ加速系統に直結する。",
+      "source_url": "https://arxiv.org/abs/2310.09385",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:32:49+00:00",
+      "last_checked_at": "2026-12-12T17:32:49+00:00",
+      "linked_from": [
+        "papers/inference/13-sparse-attention/2020-2012.09852-spatten-efficient-sparse-attention-architecture-with-cascade-token-and-head-pruning.md",
+        "papers/inference/15-inference-simulation-emulation/2020-2002.10941-a3-accelerating-attention-mechanisms-in-neural-networks-with-approximati.md",
+        "papers/inference/17-pim-near-data-acceleration/2022-392657209cc9-transpim-a-memory-based-acceleration-via-software-hardware-co-design-for.md",
+        "papers/inference/99-other-inference-systems/2020-2005.03842-gobo-quantizing-attention-based-nlp-models-for-low-latency-and-energy-ef.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2410.11786",
+      "identity_tokens": [
+        "id:arXiv:2410.11786",
+        "url:https://arxiv.org/abs/2410.11786"
+      ],
+      "title": "Selection-p: Self-Supervised Task-Agnostic Prompt Compression for Faithfulness and Transferability",
+      "reason": "継続事前学習で各入力トークンの保持確率を学習しタスク非依存に最大10倍のプロンプト圧縮を行うSelection-pを提案しているが、主にICLプロンプト短縮であり推論システム機構との接続が間接的なため保留とする。",
+      "source_url": "https://arxiv.org/abs/2410.11786",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:32:49+00:00",
+      "last_checked_at": "2026-12-12T17:32:49+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2304.08467-learning-to-compress-prompts-with-gist-tokens.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2505.20776",
+      "identity_tokens": [
+        "id:arXiv:2505.20776",
+        "url:https://arxiv.org/abs/2505.20776"
+      ],
+      "title": "SpecExtend: A Drop-in Enhancement for Speculative Decoding of Long Sequences",
+      "reason": "長文脈入力での投機的デコード性能低下に対し、FlashAttention/Hybrid Tree Attention統合とターゲットAttentionスコア連動のCross-model Retrieval KV退避を導入し最大3.86倍高速化するSpecExtendである。",
+      "source_url": "https://arxiv.org/abs/2505.20776",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:32:49+00:00",
+      "last_checked_at": "2026-12-12T17:32:49+00:00",
+      "linked_from": [
+        "papers/inference/05-speculative-decoding-moe/2022-2203.16487-speculative-decoding-exploiting-speculative-execution-for-accelerating-s.md",
+        "papers/inference/05-speculative-decoding-moe/2022-2211.17192-speculative-decoding.md",
+        "papers/inference/05-speculative-decoding-moe/2023-2302.01318-speculative-sampling.md",
+        "papers/inference/05-speculative-decoding-moe/2023-2305.09781-specinfer-tree-speculative-inference.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2207.04285",
+      "identity_tokens": [
+        "id:arXiv:2207.04285",
+        "url:https://arxiv.org/abs/2207.04285"
+      ],
+      "title": "Understanding the Robustness of Transformer-Based Code Intelligence via Code Transformation: Challenges and Opportunities",
+      "reason": "Java/Pythonの意味保存コード変換に対するTransformerコード知能モデルの頑健性評価であり、LLM推論・学習システムではない。",
+      "source_url": "https://arxiv.org/abs/2207.04285",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T17:32:49+00:00",
+      "last_checked_at": "2026-12-12T17:32:49+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2005.08025-intellicode-compose-code-generation-using-transformer.md"
+      ],
+      "origin": "worklist_discovery_review"
+    }
+  ],
+  "parent_run_key": "antigravity-20261213-0235-r01",
+  "chunk_index": 2,
+  "chunk_count": 4,
+  "source_record_count": 69
+}
