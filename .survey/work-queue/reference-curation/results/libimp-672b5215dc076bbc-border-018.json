@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-672b5215dc076bbc-border-018",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2606.04547",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2606.04547",
+    "identity_tokens": [
+      "arXiv:2606.04547"
+    ],
+    "reason": "TAP-PERはユーザー履歴のプロンプト直列化やユーザー別アダプタを、軽量なユーザー状態プレフィックス埋め込みへ置き換える個人化手法で、推論時のプレフィックス条件付けとデプロイ規模の効率に触れる。しかし主題は個人化の表現学習であり、サービングやメモリ等の推論システム機構の具体化はないため境界とする。",
+    "first_checked_at": "2026-12-12T08:09:02+00:00",
+    "last_checked_at": "2026-12-12T08:09:02+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Beyond Retrieval: Learning Compact User Representations for Scalable LLM Personalization"
+  },
+  "processed_at": "2026-12-12T08:09:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-672b5215dc07",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

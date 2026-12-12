@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-30b113536dfbc80f-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1145/3676536.3697138",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1145/3676536.3697138",
+    "identity_tokens": [
+      "DOI:10.1145/3676536.3697138"
+    ],
+    "reason": "ReRAM等の不揮発メモリによるインメモリ計算と汎用浮動小数点デバイスを組み合わせ、正規化層のような除算も処理できる異種混成アーキテクチャを概観する招待論文であり、推論ハードウェアと関連するが対象は汎用DNNの学習・推論全般でLLM固有の機構はないためborderlineとした。",
+    "first_checked_at": "2026-12-12T08:09:00+00:00",
+    "last_checked_at": "2026-12-12T08:09:00+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Heterogeneous Manycore In-Memory Computing Architectures: (Invited Paper)"
+  },
+  "processed_at": "2026-12-12T08:09:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-30b113536dfb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

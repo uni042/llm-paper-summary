@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-12T04:15:27+00:00",
-  "record_count": 15925,
+  "updated_at": "2026-12-12T08:09:03+00:00",
+  "record_count": 15948,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -252983,6 +252983,305 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Monitoring latent reasoning in looped language models"
+    },
+    "arXiv:2512.02278": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.02278",
+      "identity_tokens": [
+        "arXiv:2512.02278"
+      ],
+      "reason": "大規模ベクトル探索のグラフが単一GPUメモリを超える問題に対し、GPUDirect Asyncで転送と計算をパイプライン化してGPUクラスタで処理するFantasyは、LLMのRAGを支える検索基盤として関連するが、対象はベクトル検索システムでありLLM推論実行機構そのものではないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:08:56+00:00",
+      "last_checked_at": "2026-12-12T08:08:56+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Fantasy: Efficient Large-scale Vector Search on GPU Clusters with GPUDirect Async"
+    },
+    "DOI:10.1145/3620665.3640364": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3620665.3640364",
+      "identity_tokens": [
+        "DOI:10.1145/3620665.3640364"
+      ],
+      "reason": "FP8等の低精度・バッチ化GEMMで値の再利用余地が大きい点に着目し、固有積だけを計算して時間符号化で選択する値レベル並列性で乗算器なしGEMMを行うCaratアーキテクチャは推論計算ハードウェアと関連するが、対象は汎用DNNのGEMMでありLLM推論固有の検証はないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:08:57+00:00",
+      "last_checked_at": "2026-12-12T08:08:57+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Carat: Unlocking Value-Level Parallelism for Multiplier-Free GEMMs"
+    },
+    "DOI:10.1109/tvlsi.2023.3330648": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tvlsi.2023.3330648",
+      "identity_tokens": [
+        "DOI:10.1109/tvlsi.2023.3330648"
+      ],
+      "reason": "CIMマクロの容量不足による重み再ロード待ちと畳み込みカーネルサイズ不一致による利用率低下に対し、ピンポン計算でデータ更新を隠蔽するCIMエンジンと設計空間探索を行うIPOCIMはメモリ内計算による推論高速化と関連するが、対象は汎用AIプロセッサでありLLM推論での評価はないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:08:57+00:00",
+      "last_checked_at": "2026-12-12T08:08:57+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "IPOCIM: Artificial Intelligent Architecture Design Space Exploration With Scalable Ping-Pong Computing-in-Memory Macro"
+    },
+    "arXiv:2501.04287": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2501.04287",
+      "identity_tokens": [
+        "arXiv:2501.04287"
+      ],
+      "reason": "ゼロ次最適化は前向きパスのみで推論時と同等のメモリで学習できる点に着目し、最終層のみ逆伝播と組み合わせるElasticZOと8ビット整数専用版でオンデバイス学習のメモリ効率を示しているが、対象は学習フェーズであり推論実行機構への直接適用ではないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:08:57+00:00",
+      "last_checked_at": "2026-12-12T08:08:57+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "ElasticZO: A Memory-Efficient On-Device Learning with Combined Zeroth- and First-Order Optimization"
+    },
+    "arXiv:2509.17791": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.17791",
+      "identity_tokens": [
+        "arXiv:2509.17791"
+      ],
+      "reason": "FP4学習の安定化手法をマイクロスケーリング量子化の勾配ベース枠組みで統一し、シミュレータで数千通りの組合せの計算オーバーヘッドと性能のトレードオフを実測した研究であり、低精度計算の知見は推論量子化と隣接するが対象は学習であり推論適用は示されていないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:08:57+00:00",
+      "last_checked_at": "2026-12-12T08:08:57+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Elucidating the Design Space of FP4 training"
+    },
+    "DOI:10.1109/scw63240.2024.00127": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/scw63240.2024.00127",
+      "identity_tokens": [
+        "DOI:10.1109/scw63240.2024.00127"
+      ],
+      "reason": "大規模モデルのチェックポイントがストレージと時間を圧迫する問題をGPT系モデルで特性評価し、古いチェックポイントの定期削除とローカル／共有ファイルシステム間のステージング最適化を提案する研究であり、学習基盤のI/O効率と関連するが推論システムの対象外である学習工程のためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:08:57+00:00",
+      "last_checked_at": "2026-12-12T08:08:57+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "An Efficient Checkpointing System for Large Machine Learning Model Training"
+    },
+    "arXiv:2505.08261": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.08261",
+      "identity_tokens": [
+        "arXiv:2505.08261"
+      ],
+      "reason": "知識を文脈へ事前投入するCache-Augmented Generationの拡張性に対し、文脈を動的に圧縮・管理するAdaptive Contextual Compressionと選択的検索を組み合わせるハイブリッドCAG-RAG枠組みは、LLMの文脈メモリ利用効率と関連するが、主貢献は知識統合の品質・多ホップ推論性能でありサービング機構の実測はないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:08:57+00:00",
+      "last_checked_at": "2026-12-12T08:08:57+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Enhancing Cache-Augmented Generation (CAG) with Adaptive Contextual Compression for Scalable Knowledge Integration"
+    },
+    "DOI:10.1109/ic2e55432.2022.00020": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ic2e55432.2022.00020",
+      "identity_tokens": [
+        "DOI:10.1109/ic2e55432.2022.00020"
+      ],
+      "reason": "サーバレス計算とサーバレスデータ管理の時間・オブジェクトサイズ制約を回避して大規模深層学習モデルを学習するpay-as-you-train方式と通信チャネルの費用・性能分析は、分散実行基盤と関連するが対象は学習であり推論サービングへの適用ではないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:08:58+00:00",
+      "last_checked_at": "2026-12-12T08:08:58+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Pay-as-you-Train: Efficient ways of Serverless Training"
+    },
+    "DOI:10.52202/068431-1247": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.52202/068431-1247",
+      "identity_tokens": [
+        "DOI:10.52202/068431-1247"
+      ],
+      "reason": "同一データセットで並行実行される学習ジョブ群がデータ準備を重複させる問題に対し、依存サンプリングと専用キャッシュ方策で準備作業を共有するJoaderは、I/Oと計算の冗長削減という点で基盤効率と関連するが、対象は学習データローダであり推論パイプラインではないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:08:58+00:00",
+      "last_checked_at": "2026-12-12T08:08:58+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "A Deep Learning Dataloader with Shared Data Preparation"
+    },
+    "DOI:10.52202/075280-1401": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.52202/075280-1401",
+      "identity_tokens": [
+        "DOI:10.52202/075280-1401"
+      ],
+      "reason": "リポジトリ全体の型・API文脈を知らないコードLMが幻覚を起こす問題に対し、静的解析モニタで型整合な参照だけを通すmonitor-guided decodingはデコード過程への介入として関連するが、目的は生成コードのコンパイル可能性であり推論の速度・メモリ効率の改善ではないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:08:58+00:00",
+      "last_checked_at": "2026-12-12T08:08:58+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Monitor-Guided Decoding of Code LMs with Static Analysis of Repository Context"
+    },
+    "arXiv:2509.12086": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.12086",
+      "identity_tokens": [
+        "arXiv:2509.12086"
+      ],
+      "reason": "近似最近傍探索向けベクトル量子化SAQは、PCA射影後の次元分割とビット配分の動的計画法最適化、座標降下的な符号調整で符号化を高速化し、LLMのRAGでも使われるベクトル検索の基盤と関連するが、対象は検索インデックスでありLLM推論実行機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:08:58+00:00",
+      "last_checked_at": "2026-12-12T08:08:58+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "SAQ: Pushing the Limits of Vector Quantization through Code Adjustment and Dimension Segmentation"
+    },
+    "DOI:10.1109/tcsi.2025.3552902": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tcsi.2025.3552902",
+      "identity_tokens": [
+        "DOI:10.1109/tcsi.2025.3552902"
+      ],
+      "reason": "インメモリ計算アクセラレータに載せたNN重みの機密性を守るため、FeFETベースPUFとシフトレジスタで重みビット順序の難読化を軽量に解く手法は、セキュアな推論ハードウェアと関連するが、主貢献はセキュリティ対策であり推論性能の改善ではないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:08:58+00:00",
+      "last_checked_at": "2026-12-12T08:08:58+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "A Lightweight PUF-Based Weights Obfuscation Technique for Secure In-Memory AI Inference"
+    },
+    "DOI:10.1109/tcad.2023.3297968": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tcad.2023.3297968",
+      "identity_tokens": [
+        "DOI:10.1109/tcad.2023.3297968"
+      ],
+      "reason": "ReRAMクロスバーの固定的構造がCNN特徴マップのランダムなスパース性を活かせない問題に対し、蓄積結果を並列予測してゼロ・微小値を適応的に処理する3A-ReRAMはメモリ内推論高速化と関連するが、対象はCNNアクセラレータでありLLM推論への適用はないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:08:58+00:00",
+      "last_checked_at": "2026-12-12T08:08:58+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "3A-ReRAM: Adaptive Activation Accumulation in ReRAM-Based CNN Accelerator"
+    },
+    "DOI:10.1109/ijcnn52387.2021.9533729": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ijcnn52387.2021.9533729",
+      "identity_tokens": [
+        "DOI:10.1109/ijcnn52387.2021.9533729"
+      ],
+      "reason": "エッジデバイス向けにアルゴリズムレベルの圧縮とコンパイラ加速を強化学習で同時自動調整し、圧縮率2〜8倍と最適化30倍速を示す枠組みは推論デプロイ効率と関連するが、対象は汎用DNNとマイコン級デバイスでありLLM推論コンパイラの議論は中心ではないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:08:58+00:00",
+      "last_checked_at": "2026-12-12T08:08:58+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Automatic Joint Optimization of Algorithm-Level Compression and Compiler-Based Acceleration with Reinforcement Learning for DNN in Edge Devices"
+    },
+    "arXiv:2505.18954": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.18954",
+      "identity_tokens": [
+        "arXiv:2505.18954"
+      ],
+      "reason": "SRAM-PIMの固定的クロスバーが値レベル・ビットレベルの二重のスパース性を活かせない問題に対し、ハイブリッド粒度剪定と専用マクロによるDyadic Block PIM協調設計はメモリ内推論と関連するが、対象は汎用NNでありLLM推論での検証はないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:08:58+00:00",
+      "last_checked_at": "2026-12-12T08:08:58+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Efficient SRAM-PIM Co-Design by Joint Exploration of Value-Level and Bit-Level Sparsity"
+    },
+    "DOI:10.1109/biocas58349.2023.10388692": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/biocas58349.2023.10388692",
+      "identity_tokens": [
+        "DOI:10.1109/biocas58349.2023.10388692"
+      ],
+      "reason": "高帯域幅メモリからシナプス接続を引く階層的アドレスイベントルーティングで大規模スパイキングネットワークを実時間実行する再構成可能プラットフォームHiAER-Spikeは、近メモリ計算と関連するが対象はバイオインスパイアードなSNNでありLLM推論とは別系統のためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:08:58+00:00",
+      "last_checked_at": "2026-12-12T08:08:58+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Reconfigurable Event-Driven Spiking Neuromorphic Computing near High-Bandwidth Memory"
+    },
+    "DOI:10.1109/codes-isss55005.2022.00014": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/codes-isss55005.2022.00014",
+      "identity_tokens": [
+        "DOI:10.1109/codes-isss55005.2022.00014"
+      ],
+      "reason": "BERT系モデルをJetson TX2へ載せる際のデバイス上フィードバック収集が高コストな問題に対し、精度とレイテンシの予測器で探索ループからハードウェア遅延を取り除き57倍高速化するレイテンシ考慮NASは、推論向けモデル探索と関連するが対象はBERTのエッジ配置でありLLMサービング機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:08:59+00:00",
+      "last_checked_at": "2026-12-12T08:08:59+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Work-in-Progress: Utilizing latency and accuracy predictors for efficient hardware-aware NAS"
+    },
+    "arXiv:2410.10318": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2410.10318",
+      "identity_tokens": [
+        "arXiv:2410.10318"
+      ],
+      "reason": "量子着想の剪定・テンソル分解・焼きなまし型行列分解でGoogLeNet等のCNNを再設計し推論時間を削減するQIANetsは推論高速化と関連するが、対象はCNN画像認識であり実験的制約も大きくLLM推論への適用は示されていないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:08:59+00:00",
+      "last_checked_at": "2026-12-12T08:08:59+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "QIANets: Quantum-Integrated Adaptive Networks for Reduced Latency and Improved Inference Times in CNN Models"
+    },
+    "DOI:10.1109/cai64502.2025.00125": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/cai64502.2025.00125",
+      "identity_tokens": [
+        "DOI:10.1109/cai64502.2025.00125"
+      ],
+      "reason": "多ターン対話でLLMに頑健な記憶管理がない問題に対し、短期・長期記憶とベクトル検索・階層グルーピングを組み合わせるREMINDは、LLMの文脈・記憶管理と関連するが、主眼は想起精度であり推論資源効率の機構や実測はないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:08:59+00:00",
+      "last_checked_at": "2026-12-12T08:08:59+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Remind: Recall Enhanced Memory Integration for Natural Language Dialogue Systems"
+    },
+    "arXiv:2512.20651": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.20651",
+      "identity_tokens": [
+        "arXiv:2512.20651"
+      ],
+      "reason": "文脈窓制限・長期忘却・冗長蓄積に対し認知科学に基づく階層的長期記憶でトークン効率と応答レイテンシの改善をうたうMemory Bearは、LLMのメモリ管理と関連するが、AGI志向の応用システム提案であり推論機構の具体的な設計・再現可能な実測が要旨で確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:09:00+00:00",
+      "last_checked_at": "2026-12-12T08:09:00+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Memory Bear AI A Breakthrough from Memory to Cognition Toward Artificial General Intelligence"
+    },
+    "DOI:10.1145/3676536.3697138": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3676536.3697138",
+      "identity_tokens": [
+        "DOI:10.1145/3676536.3697138"
+      ],
+      "reason": "ReRAM等の不揮発メモリによるインメモリ計算と汎用浮動小数点デバイスを組み合わせ、正規化層のような除算も処理できる異種混成アーキテクチャを概観する招待論文であり、推論ハードウェアと関連するが対象は汎用DNNの学習・推論全般でLLM固有の機構はないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:09:00+00:00",
+      "last_checked_at": "2026-12-12T08:09:00+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Heterogeneous Manycore In-Memory Computing Architectures: (Invited Paper)"
+    },
+    "arXiv:2303.03106": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2303.03106",
+      "identity_tokens": [
+        "arXiv:2303.03106"
+      ],
+      "reason": "回転不変性を利用して単一パラメータで全層を量子化し層ごとに異なるビット幅を与えるRotation-Invariant Quantizationは、学習後量子化によるモデル圧縮として推論の省メモリ化と関連するが、検証はVGG等の汎用NNでありLLM推論での評価はないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:09:00+00:00",
+      "last_checked_at": "2026-12-12T08:09:00+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Rotation Invariant Quantization for Model Compression"
+    },
+    "arXiv:2606.04547": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.04547",
+      "identity_tokens": [
+        "arXiv:2606.04547"
+      ],
+      "reason": "TAP-PERはユーザー履歴のプロンプト直列化やユーザー別アダプタを、軽量なユーザー状態プレフィックス埋め込みへ置き換える個人化手法で、推論時のプレフィックス条件付けとデプロイ規模の効率に触れる。しかし主題は個人化の表現学習であり、サービングやメモリ等の推論システム機構の具体化はないため境界とする。",
+      "first_checked_at": "2026-12-12T08:09:02+00:00",
+      "last_checked_at": "2026-12-12T08:09:02+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Beyond Retrieval: Learning Compact User Representations for Scalable LLM Personalization"
     }
   }
 }

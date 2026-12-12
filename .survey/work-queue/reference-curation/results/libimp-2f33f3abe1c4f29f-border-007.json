@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2f33f3abe1c4f29f-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/codes-isss55005.2022.00014",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/codes-isss55005.2022.00014",
+    "identity_tokens": [
+      "DOI:10.1109/codes-isss55005.2022.00014"
+    ],
+    "reason": "BERT系モデルをJetson TX2へ載せる際のデバイス上フィードバック収集が高コストな問題に対し、精度とレイテンシの予測器で探索ループからハードウェア遅延を取り除き57倍高速化するレイテンシ考慮NASは、推論向けモデル探索と関連するが対象はBERTのエッジ配置でありLLMサービング機構ではないためborderlineとした。",
+    "first_checked_at": "2026-12-12T08:08:59+00:00",
+    "last_checked_at": "2026-12-12T08:08:59+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Work-in-Progress: Utilizing latency and accuracy predictors for efficient hardware-aware NAS"
+  },
+  "processed_at": "2026-12-12T08:08:59+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2f33f3abe1c4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

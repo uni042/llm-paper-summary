@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-30b113536dfbc80f-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2303.03106",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2303.03106",
+    "identity_tokens": [
+      "arXiv:2303.03106"
+    ],
+    "reason": "回転不変性を利用して単一パラメータで全層を量子化し層ごとに異なるビット幅を与えるRotation-Invariant Quantizationは、学習後量子化によるモデル圧縮として推論の省メモリ化と関連するが、検証はVGG等の汎用NNでありLLM推論での評価はないためborderlineとした。",
+    "first_checked_at": "2026-12-12T08:09:00+00:00",
+    "last_checked_at": "2026-12-12T08:09:00+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Rotation Invariant Quantization for Model Compression"
+  },
+  "processed_at": "2026-12-12T08:09:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-30b113536dfb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

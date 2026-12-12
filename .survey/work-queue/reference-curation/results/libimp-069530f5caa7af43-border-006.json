@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-069530f5caa7af43-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2512.02278",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2512.02278",
+    "identity_tokens": [
+      "arXiv:2512.02278"
+    ],
+    "reason": "大規模ベクトル探索のグラフが単一GPUメモリを超える問題に対し、GPUDirect Asyncで転送と計算をパイプライン化してGPUクラスタで処理するFantasyは、LLMのRAGを支える検索基盤として関連するが、対象はベクトル検索システムでありLLM推論実行機構そのものではないためborderlineとした。",
+    "first_checked_at": "2026-12-12T08:08:56+00:00",
+    "last_checked_at": "2026-12-12T08:08:56+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Fantasy: Efficient Large-scale Vector Search on GPU Clusters with GPUDirect Async"
+  },
+  "processed_at": "2026-12-12T08:08:56+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-069530f5caa7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

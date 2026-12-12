@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-672b5215dc076bbc-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2602.22918",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2602.22918",
+    "identity_tokens": [
+      "arXiv:2602.22918"
+    ],
+    "reason": "VLM内部のOCR情報の経路ボトルネックを因果介入で特定する解釈可能性研究であり、内部表現の分析で、推論効率化の機構ではない。",
+    "first_checked_at": "2026-12-12T08:09:02+00:00",
+    "last_checked_at": "2026-12-12T08:09:02+00:00",
+    "linked_from": [],
+    "title": "Where Vision Becomes Text: Locating the OCR Routing Bottleneck in Vision-Language Models"
+  },
+  "processed_at": "2026-12-12T08:09:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-672b5215dc07",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4c913aba72be2a22-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2406.06647",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2406.06647",
+    "identity_tokens": [
+      "arXiv:2406.06647"
+    ],
+    "reason": "LLMが生成したコードの効率を測るベンチマークENAMELと指標eff@kの提案であり、生成コードの品質評価であってLLM推論システム自体の効率化ではないため。",
+    "first_checked_at": "2026-12-12T08:09:01+00:00",
+    "last_checked_at": "2026-12-12T08:09:01+00:00",
+    "linked_from": [],
+    "title": "How Efficient is LLM-Generated Code? A Rigorous & High-Standard Benchmark"
+  },
+  "processed_at": "2026-12-12T08:09:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4c913aba72be",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

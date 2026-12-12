@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-12c87d6f5622bae8-unrel-018",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2602.22098",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2602.22098",
+    "identity_tokens": [
+      "arXiv:2602.22098"
+    ],
+    "reason": "Brain3D inflates a 2D medical encoder into a 3D vision-language framework to automate brain tumor MRI report generation; it is a clinical radiology application, not LLM inference systems.",
+    "first_checked_at": "2026-12-12T08:08:57+00:00",
+    "last_checked_at": "2026-12-12T08:08:57+00:00",
+    "linked_from": [],
+    "title": "Brain3D: Brain Report Automation via Inflated Vision Transformers in 3D"
+  },
+  "processed_at": "2026-12-12T08:08:57+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-12c87d6f5622",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
