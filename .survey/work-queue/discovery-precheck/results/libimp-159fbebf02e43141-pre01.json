@@ -1,0 +1,147 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-159fbebf02e43141-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-159fbebf02e4",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2503.02969"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 1,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "891f23d024fedb3c939dd10be9596c3686f67116",
+  "raw_search_result_count": 1,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 1,
+  "provider_progress": {
+    "requested_count": 1,
+    "status_counts": {
+      "allowed": 1,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-12T12:13:06.768748+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2503.02969",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "InfiniSST: Simultaneous Translation of Unbounded Speech with Large Language Model",
+      "source_url": "https://arxiv.org/abs/2503.02969",
+      "year": 2025,
+      "published": "2025-03-04",
+      "venue": "Annual Meeting of the Association for Computational Linguistics",
+      "citation_count": 14,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Simultaneous translation of unbounded streaming speech remains a challenging problem due to the need for effectively processing the history speech context and past translations so that quality and latency, including computation overhead, can be balanced. Most prior works assume pre-segmented speech, limiting their real-world applicability. In this paper, we propose InfiniSST, a novel approach that formulates SST as a multi-turn dialogue task, enabling seamless translation of unbounded speech. We construct translation trajectories and robust segments from MuST-C with multi-latency augmentation during training and develop a key-value (KV) cache management strategy to facilitate efficient inference. Experiments on MuST-C En-Es, En-De, and En-Zh demonstrate that InfiniSST reduces computation-aware latency by 0.5 to 1 second while maintaining the same translation quality compared to baselines. Ablation studies further validate the contributions of our data construction and cache management strategy. We release the code and demo at https://github.com/LeiLiLab/InfiniSST",
+      "identifiers": [
+        "SemanticScholar:c970555ef29b703addc4d95035a7cb657c351d2d"
+      ],
+      "semantic_scholar_id": "c970555ef29b703addc4d95035a7cb657c351d2d",
+      "canonical_id": "arXiv:2503.02969",
+      "arxiv_id": "2503.02969",
+      "doi": "10.48550/arXiv.2503.02969",
+      "authors": [
+        "Siqi Ouyang",
+        "Xi Xu",
+        "Lei Li"
+      ],
+      "priority": 24,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 10,
+        "citations": 14,
+        "citation_count": 14,
+        "total": 24,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 648,
+        "matched_prestigious_venue": "Association for Computational Linguistics"
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2503.02969",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2503.02969",
+        "id:SemanticScholar:c970555ef29b703addc4d95035a7cb657c351d2d",
+        "id:arXiv:2503.02969",
+        "title:infinisst simultaneous translation of unbounded speech with large language model",
+        "url:https://arxiv.org/abs/2503.02969"
+      ],
+      "record": {
+        "title": "InfiniSST: Simultaneous Translation of Unbounded Speech with Large Language Model",
+        "source_url": "https://arxiv.org/abs/2503.02969",
+        "year": 2025,
+        "published": "2025-03-04",
+        "venue": "Annual Meeting of the Association for Computational Linguistics",
+        "citation_count": 14,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Simultaneous translation of unbounded streaming speech remains a challenging problem due to the need for effectively processing the history speech context and past translations so that quality and latency, including computation overhead, can be balanced. Most prior works assume pre-segmented speech, limiting their real-world applicability. In this paper, we propose InfiniSST, a novel approach that formulates SST as a multi-turn dialogue task, enabling seamless translation of unbounded speech. We construct translation trajectories and robust segments from MuST-C with multi-latency augmentation during training and develop a key-value (KV) cache management strategy to facilitate efficient inference. Experiments on MuST-C En-Es, En-De, and En-Zh demonstrate that InfiniSST reduces computation-aware latency by 0.5 to 1 second while maintaining the same translation quality compared to baselines. Ablation studies further validate the contributions of our data construction and cache management strategy. We release the code and demo at https://github.com/LeiLiLab/InfiniSST",
+        "identifiers": [
+          "SemanticScholar:c970555ef29b703addc4d95035a7cb657c351d2d"
+        ],
+        "semantic_scholar_id": "c970555ef29b703addc4d95035a7cb657c351d2d",
+        "canonical_id": "arXiv:2503.02969",
+        "arxiv_id": "2503.02969",
+        "doi": "10.48550/arXiv.2503.02969",
+        "authors": [
+          "Siqi Ouyang",
+          "Xi Xu",
+          "Lei Li"
+        ],
+        "priority": 24,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 10,
+          "citations": 14,
+          "citation_count": 14,
+          "total": 24,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 648,
+          "matched_prestigious_venue": "Association for Computational Linguistics"
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:c69a3ab40b67e1cf3ec35f4187e9530d9a28d1f2f036ce4951fe46cbc1d832a6",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
