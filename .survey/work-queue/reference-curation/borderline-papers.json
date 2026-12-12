@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-12T12:14:51+00:00",
-  "record_count": 16018,
+  "updated_at": "2026-12-12T14:34:07+00:00",
+  "record_count": 16022,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -254194,6 +254194,58 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Self-Adapting Large Visual-Language Models to Edge Devices across Visual Modalities"
+    },
+    "arXiv:2411.07820": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2411.07820",
+      "identity_tokens": [
+        "arXiv:2411.07820"
+      ],
+      "reason": "要旨はERRR（Extract-Refine-Retrieve-Read）としてLLMのパラメトリック知識からクエリを最適化するRAG枠組みを提案し、クエリ最適化器には大規模教師から蒸留した小規模な調整可能モデルを用いて計算コストを下げるとするもので、RAGパイプラインの効率化に触れる一方、主眼は検索の適合性と回答精度であり推論サービングの機構ではないためボーダーラインとする。",
+      "first_checked_at": "2026-12-12T14:34:02+00:00",
+      "last_checked_at": "2026-12-12T14:34:02+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Query Optimization for Parametric Knowledge Refinement in Retrieval-Augmented Large Language Models"
+    },
+    "arXiv:2509.21710": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.21710",
+      "identity_tokens": [
+        "arXiv:2509.21710"
+      ],
+      "reason": "要旨はThink-on-Graph 3.0（ToG-3）としてチャンク・トリプレット・コミュニティの異種グラフ索引をクエリと検索サブグラフの双方向進化で動的に構築するMACER機構を提案し、小規模なローカル配備LLMでも精密な証拠検索と推論を可能にするGraphRAG枠組みであり、軽量モデルでの推論運用に触れる一方、主眼は知識グラフ索引の動的構築と検索品質でサービング機構そのものではないためボーダーラインとする。",
+      "first_checked_at": "2026-12-12T14:34:02+00:00",
+      "last_checked_at": "2026-12-12T14:34:02+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Think-on-Graph 3.0: Efficient and Adaptive LLM Reasoning on Heterogeneous Graphs via Multi-Agent Dual-Evolving Context Retrieval"
+    },
+    "arXiv:2508.18763": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2508.18763",
+      "identity_tokens": [
+        "arXiv:2508.18763"
+      ],
+      "reason": "abstractによれば、複数言語モデルの次トークン分布から最適トークンを選び自己回帰生成するトークンレベルの複数モデル協調を、分布距離による動的選択（DDS）と語彙不整合を解く最小完全意味単位（MCSU）で実現する研究であり、生成時のデコード過程そのものを対象とする点でデコード研究に隣接するが、目的は推論能力の向上でサービング効率・スループット・コストの評価はabstract上確認できないため。",
+      "first_checked_at": "2026-12-12T14:34:03+00:00",
+      "last_checked_at": "2026-12-12T14:34:03+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Dynamic Collaboration of Multi-Language Models based on Minimal Complete Semantic Units"
+    },
+    "arXiv:2410.23511": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2410.23511",
+      "identity_tokens": [
+        "arXiv:2410.23511"
+      ],
+      "reason": "要旨はDyPlanとして質問ごとにCoT・SelfAsk・RAG等の戦略を動的に選択し、多ホップQAで性能を7-13%上げつつ生成トークンと検索回数で測るコストを11-32%削減する手法であり、推論コスト削減が中核にある一方、対象はQA戦略選択という応用層の制御でサービングやデコードの実行機構そのものではないためボーダーラインとする。",
+      "first_checked_at": "2026-12-12T14:34:06+00:00",
+      "last_checked_at": "2026-12-12T14:34:06+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Dynamic Strategy Planning for Efficient Question Answering with Large Language Models"
     }
   }
 }

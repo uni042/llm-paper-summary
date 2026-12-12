@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-abdb7ef08f451161-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2503.13772",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2503.13772",
+    "identity_tokens": [
+      "arXiv:2503.13772"
+    ],
+    "reason": "abstractによれば、HPC計算モチーフのベンチマークスイートで o1・Claude-3.5・Llama-3.2 が最適化したコードの実行時間・正確性・HPC概念理解を従来の最適化ツールと比較評価した研究であり、LLMのコード最適化能力の評価そのものが主題で、推論システムへの貢献はないため。",
+    "first_checked_at": "2026-12-12T14:34:03+00:00",
+    "last_checked_at": "2026-12-12T14:34:03+00:00",
+    "linked_from": [],
+    "title": "Do Large Language Models Understand Performance Optimization?"
+  },
+  "processed_at": "2026-12-12T14:34:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-abdb7ef08f45",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

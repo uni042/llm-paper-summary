@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-abdb7ef08f451161-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2508.18763",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2508.18763",
+    "identity_tokens": [
+      "arXiv:2508.18763"
+    ],
+    "reason": "abstractによれば、複数言語モデルの次トークン分布から最適トークンを選び自己回帰生成するトークンレベルの複数モデル協調を、分布距離による動的選択（DDS）と語彙不整合を解く最小完全意味単位（MCSU）で実現する研究であり、生成時のデコード過程そのものを対象とする点でデコード研究に隣接するが、目的は推論能力の向上でサービング効率・スループット・コストの評価はabstract上確認できないため。",
+    "first_checked_at": "2026-12-12T14:34:03+00:00",
+    "last_checked_at": "2026-12-12T14:34:03+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Dynamic Collaboration of Multi-Language Models based on Minimal Complete Semantic Units"
+  },
+  "processed_at": "2026-12-12T14:34:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-abdb7ef08f45",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

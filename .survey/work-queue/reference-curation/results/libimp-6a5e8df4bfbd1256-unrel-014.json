@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6a5e8df4bfbd1256-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.3389/frai.2025.1538165",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.3389/frai.2025.1538165",
+    "identity_tokens": [
+      "DOI:10.3389/frai.2025.1538165"
+    ],
+    "reason": "要旨はウクライナ語における現行基盤LLMのトークン化効率をfertility測定で比較し、翻字による効率化も実験する研究であり、トークン化が生成コストへ影響する背景は述べられるものの、提案は言語別の測定と分析であって推論システムの実行機構ではないため。",
+    "first_checked_at": "2026-12-12T14:34:00+00:00",
+    "last_checked_at": "2026-12-12T14:34:00+00:00",
+    "linked_from": [],
+    "title": "Tokenization efficiency of current foundational large language models for the Ukrainian language"
+  },
+  "processed_at": "2026-12-12T14:34:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6a5e8df4bfbd",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

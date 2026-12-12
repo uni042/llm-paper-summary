@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6a5e8df4bfbd1256-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.11098",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.11098",
+    "identity_tokens": [
+      "arXiv:2510.11098"
+    ],
+    "reason": "要旨はVCB Benchとして実人音声のみで構築した中国語の大規模音声言語モデル向けベンチマークを、指示追従・知識理解・頑健性の3観点で評価する枠組みであり、対象は音声対話モデルの能力評価であってLLM推論システムへの貢献は確認できないため。",
+    "first_checked_at": "2026-12-12T14:34:00+00:00",
+    "last_checked_at": "2026-12-12T14:34:00+00:00",
+    "linked_from": [],
+    "title": "VCB Bench: An Evaluation Benchmark for Audio-Grounded Large Language Model Conversational Agents"
+  },
+  "processed_at": "2026-12-12T14:34:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6a5e8df4bfbd",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

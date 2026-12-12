@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c6be8a10be176172-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2408.07321",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2408.07321",
+    "identity_tokens": [
+      "arXiv:2408.07321"
+    ],
+    "reason": "タイトルが静的解析とLLMによる脆弱なOSSバージョン特定『Vercation』というセキュリティ応用を明示しており、LLM推論システム（推論・サービング・KVキャッシュ・量子化・投機的デコード等）の対象範囲外の主題であるため。",
+    "first_checked_at": "2026-12-12T14:34:04+00:00",
+    "last_checked_at": "2026-12-12T14:34:04+00:00",
+    "linked_from": [],
+    "title": "Vercation: Precise Vulnerable Open-Source Software Version Identification Based on Static Analysis and LLM"
+  },
+  "processed_at": "2026-12-12T14:34:04+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c6be8a10be17",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

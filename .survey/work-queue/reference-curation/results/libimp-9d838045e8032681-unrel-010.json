@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9d838045e8032681-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2505.14216",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2505.14216",
+    "identity_tokens": [
+      "arXiv:2505.14216"
+    ],
+    "reason": "要旨は検証可能報酬による強化学習（RLVR）がpass@1を上げてもpass@kで測る能力を上げにくい理由と、教師応答の蒸留が能力を上げる条件を小規模モデルで分析する研究であり、対象は推論能力の学習機序であって推論実行系の高速化ではないため。",
+    "first_checked_at": "2026-12-12T14:34:02+00:00",
+    "last_checked_at": "2026-12-12T14:34:02+00:00",
+    "linked_from": [],
+    "title": "Reinforcement Learning vs. Distillation: Understanding Accuracy and Capability in LLM Reasoning"
+  },
+  "processed_at": "2026-12-12T14:34:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9d838045e803",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

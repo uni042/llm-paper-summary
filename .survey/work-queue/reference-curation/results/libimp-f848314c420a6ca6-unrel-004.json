@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f848314c420a6ca6-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:1906.02777",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:1906.02777",
+    "identity_tokens": [
+      "arXiv:1906.02777"
+    ],
+    "reason": "要旨はLSTMやスパースゲート型MoE層を含むゲート付きニューラルネットワークについて、専門家パラメータとゲーティングパラメータを分けた2つの損失関数で勾配降下によるパラメータ回復を理論解析する学習理論の研究であり、MoE推論の実行・高速化への適用は確認できないため。",
+    "first_checked_at": "2026-12-12T14:34:06+00:00",
+    "last_checked_at": "2026-12-12T14:34:06+00:00",
+    "linked_from": [],
+    "title": "Learning in Gated Neural Networks"
+  },
+  "processed_at": "2026-12-12T14:34:06+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f848314c420a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

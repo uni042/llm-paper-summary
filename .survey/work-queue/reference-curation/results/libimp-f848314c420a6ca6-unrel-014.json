@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f848314c420a6ca6-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2406.15881",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2406.15881",
+    "identity_tokens": [
+      "arXiv:2406.15881"
+    ],
+    "reason": "要旨は低変位ランク等の構造化行列理論に基づく高速な木・場積分器（FTFI）を提案し、グラフ分類やメッシュモデリング、Topological Transformerへ応用して数千ノードで5.7-13倍の高速化を示す数値計算の研究であり、高速化の対象はグラフ算法であってLLM推論ではないため。",
+    "first_checked_at": "2026-12-12T14:34:07+00:00",
+    "last_checked_at": "2026-12-12T14:34:07+00:00",
+    "linked_from": [],
+    "title": "Fast Tree-Field Integrators: From Low Displacement Rank to Topological Transformers"
+  },
+  "processed_at": "2026-12-12T14:34:07+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f848314c420a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

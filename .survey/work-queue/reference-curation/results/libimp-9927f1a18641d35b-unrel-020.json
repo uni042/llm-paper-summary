@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9927f1a18641d35b-unrel-020",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.18560",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.18560",
+    "identity_tokens": [
+      "arXiv:2510.18560"
+    ],
+    "reason": "要旨はWebDevJudgeとして静的観察と動的対話の両方式でWeb開発成果物へのLLM-as-a-judgeの信頼性を人間の選好ラベルと比較するベンチマーク研究であり、対象は評価者の信頼性であってLLM推論システムの機構ではないため。",
+    "first_checked_at": "2026-12-12T14:34:02+00:00",
+    "last_checked_at": "2026-12-12T14:34:02+00:00",
+    "linked_from": [],
+    "title": "WebDevJudge: Evaluating (M)LLMs as Critiques for Web Development Quality"
+  },
+  "processed_at": "2026-12-12T14:34:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9927f1a18641",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

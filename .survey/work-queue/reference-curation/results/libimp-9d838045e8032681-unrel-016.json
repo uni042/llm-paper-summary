@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9d838045e8032681-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2509.18575",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2509.18575",
+    "identity_tokens": [
+      "arXiv:2509.18575"
+    ],
+    "reason": "要旨はLLMベースのテキストランキングにおけるRanking Blind Spotを特定し、評価目的や関連性基準を書き換えるDecision Hijacking攻撃が複数モデルとランキング方式で有効であることを示す研究であり、対象はランキングの頑健性であって推論システムの機構ではないため。",
+    "first_checked_at": "2026-12-12T14:34:02+00:00",
+    "last_checked_at": "2026-12-12T14:34:02+00:00",
+    "linked_from": [],
+    "title": "The Ranking Blind Spot: Decision Hijacking in LLM-based Text Ranking"
+  },
+  "processed_at": "2026-12-12T14:34:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9d838045e803",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

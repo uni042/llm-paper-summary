@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9927f1a18641d35b-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2505.16978",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2505.16978",
+    "identity_tokens": [
+      "arXiv:2505.16978"
+    ],
+    "reason": "要旨はHyGenarとして540件の文法生成課題データセットと6指標で8つのLLMのfew-shot文法生成能力を測り、LLM駆動のハイブリッド遺伝的アルゴリズムで文法の構文・意味的正確さを改善する研究であり、対象は文法生成応用であってLLM推論システムではないため。",
+    "first_checked_at": "2026-12-12T14:34:02+00:00",
+    "last_checked_at": "2026-12-12T14:34:02+00:00",
+    "linked_from": [],
+    "title": "HyGenar: An LLM-Driven Hybrid Genetic Algorithm for Few-Shot Grammar Generation"
+  },
+  "processed_at": "2026-12-12T14:34:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9927f1a18641",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

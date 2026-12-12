@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-abdb7ef08f451161-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2303.06856",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2303.06856",
+    "identity_tokens": [
+      "arXiv:2303.06856"
+    ],
+    "reason": "abstractによれば、多様なグラフトポロジを持つ複数タスク向けに構造を探索し特徴を共有するマルチタスク学習フレームワークで、制限付きDAG中心ネットワークとフロー型削減アルゴリズムで単一の最適化ネットワークをサブネットワーク群として使う研究であり、対象はMTLモデル設計であってLLM推論システムではないため。",
+    "first_checked_at": "2026-12-12T14:34:03+00:00",
+    "last_checked_at": "2026-12-12T14:34:03+00:00",
+    "linked_from": [],
+    "title": "Dynamic Neural Network for Multi-Task Learning Searching across Diverse Network Topologies"
+  },
+  "processed_at": "2026-12-12T14:34:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-abdb7ef08f45",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

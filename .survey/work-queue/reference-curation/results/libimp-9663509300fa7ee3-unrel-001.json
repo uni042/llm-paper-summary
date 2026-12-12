@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9663509300fa7ee3-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.27269",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.27269",
+    "identity_tokens": [
+      "arXiv:2510.27269"
+    ],
+    "reason": "要旨は推論言語モデルの多言語推論ギャップが言語理解の失敗に主に起因することを示し、理解失敗を検出したときだけ英語翻訳を推論トレースへ挿入するSelective Translationで入力の約20%の翻訳でギャップを縮める研究であり、対象は多言語推論の品質であって推論システムの実行機構ではないため。",
+    "first_checked_at": "2026-12-12T14:34:02+00:00",
+    "last_checked_at": "2026-12-12T14:34:02+00:00",
+    "linked_from": [],
+    "title": "Why Do Multilingual Reasoning Gaps Emerge in Reasoning Language Models?"
+  },
+  "processed_at": "2026-12-12T14:34:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9663509300fa",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

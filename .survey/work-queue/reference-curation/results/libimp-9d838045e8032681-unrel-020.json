@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9d838045e8032681-unrel-020",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1101/2024.01.26.24301810",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1101/2024.01.26.24301810",
+    "identity_tokens": [
+      "DOI:10.1101/2024.01.26.24301810"
+    ],
+    "reason": "要旨はMIMIC-IV由来の2,400件の実患者症例と4つの腹部病理で臨床意思決定におけるLLMの限界を評価し、情報収集やガイドライン遵守の不足と緩和策を検討する医療応用の研究であり、LLM推論システムの対象範囲外であるため。",
+    "first_checked_at": "2026-12-12T14:34:03+00:00",
+    "last_checked_at": "2026-12-12T14:34:03+00:00",
+    "linked_from": [],
+    "title": "Evaluating and Mitigating Limitations of Large Language Models in Clinical Decision Making"
+  },
+  "processed_at": "2026-12-12T14:34:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9d838045e803",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

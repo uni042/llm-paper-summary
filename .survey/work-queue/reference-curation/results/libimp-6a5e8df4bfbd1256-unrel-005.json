@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6a5e8df4bfbd1256-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2507.09709",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2507.09709",
+    "identity_tokens": [
+      "arXiv:2507.09709"
+    ],
+    "reason": "要旨は11の自己回帰モデルと6つの科学トピックで隠れ表現を大規模に調べ、高水準の意味情報が低次元で線形分離可能な部分空間に宿ることを示し、最終層隠れ状態へのMLPプローブを軽量ガードレールとして試す表現幾何の研究であり、対象は解釈と安全性であって推論実行の効率化ではないため。",
+    "first_checked_at": "2026-12-12T14:34:00+00:00",
+    "last_checked_at": "2026-12-12T14:34:00+00:00",
+    "linked_from": [],
+    "title": "Large Language Models Encode Semantics and Alignment in Linearly Separable Representations"
+  },
+  "processed_at": "2026-12-12T14:34:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6a5e8df4bfbd",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
