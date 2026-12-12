@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d36c5ec0c218edeb-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2605.16303",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2605.16303",
+    "identity_tokens": [
+      "arXiv:2605.16303"
+    ],
+    "reason": "退職態度調査への回答予測において人口統計のみのLLMエージェントと調査回答で定義したエージェントを比較する社会調査モデリングの評価であり、推論システムではない。",
+    "first_checked_at": "2026-12-12T08:17:38+00:00",
+    "last_checked_at": "2026-12-12T08:17:38+00:00",
+    "linked_from": [],
+    "title": "From Demographics to Survey Anchors: Evaluating LLM Agents for Modeling Retirement Attitudes"
+  },
+  "processed_at": "2026-12-12T08:17:38+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d36c5ec0c218",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

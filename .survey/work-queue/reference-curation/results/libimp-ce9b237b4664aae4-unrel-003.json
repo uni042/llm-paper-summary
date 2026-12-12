@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ce9b237b4664aae4-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2609.32498",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2609.32498",
+    "identity_tokens": [
+      "arXiv:2609.32498"
+    ],
+    "reason": "DAAFはLLMエージェントの失敗を、ルーティング規則やプロンプト等の編集可能なシステム資産の属性へ帰属させる診断研究であり、資産修復の意思決定が主題で推論実行機構ではない。",
+    "first_checked_at": "2026-12-12T08:17:37+00:00",
+    "last_checked_at": "2026-12-12T08:17:37+00:00",
+    "linked_from": [],
+    "title": "DAAF: From Failure Localization to Editable System Assets in LLM Agents"
+  },
+  "processed_at": "2026-12-12T08:17:37+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ce9b237b4664",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

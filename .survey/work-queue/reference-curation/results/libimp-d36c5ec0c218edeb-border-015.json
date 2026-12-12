@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d36c5ec0c218edeb-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2607.26448",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2607.26448",
+    "identity_tokens": [
+      "arXiv:2607.26448"
+    ],
+    "reason": "長文脈言語モデルが苦手な集合型集計のために、HyperLogLogスケッチによるコンパクトな集計状態をモデル側で維持・マージ可能にするインターフェースを提案する。長文脈処理の状態保持機構に触れるが、主目的は集計タスクの能力拡張であり推論高速化ではないため境界とする。",
+    "first_checked_at": "2026-12-12T08:17:38+00:00",
+    "last_checked_at": "2026-12-12T08:17:38+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Mergeable Model-Side Aggregation States for Long-Context Language Models"
+  },
+  "processed_at": "2026-12-12T08:17:38+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d36c5ec0c218",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

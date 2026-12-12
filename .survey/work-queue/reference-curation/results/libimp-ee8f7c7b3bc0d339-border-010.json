@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ee8f7c7b3bc0d339-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/hpcc-dss-smartcity-dependsys60770.2023.00105",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/hpcc-dss-smartcity-dependsys60770.2023.00105",
+    "identity_tokens": [
+      "DOI:10.1109/hpcc-dss-smartcity-dependsys60770.2023.00105"
+    ],
+    "reason": "分散学習クラスタの構成選好がデータセンター前提で費用制約を無視する問題に対し、スループット対費用の指標と3090+NVLink構成で費用対効果を示す研究であり、分散実行基盤と関連するが対象は学習クラスタ設計であり推論基盤ではないためborderlineとした。",
+    "first_checked_at": "2026-12-12T08:17:39+00:00",
+    "last_checked_at": "2026-12-12T08:17:39+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Rethinking the Distributed DNN Training Cluster Design from the Cost-effectiveness View"
+  },
+  "processed_at": "2026-12-12T08:17:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ee8f7c7b3bc0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

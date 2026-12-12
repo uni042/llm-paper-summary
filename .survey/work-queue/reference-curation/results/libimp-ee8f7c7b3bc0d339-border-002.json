@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ee8f7c7b3bc0d339-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2401.05772",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2401.05772",
+    "identity_tokens": [
+      "arXiv:2401.05772"
+    ],
+    "reason": "大きなモデルのパラメータを受け取り圧縮パラメータを生成する翻訳モデルを学習するKnowledge Translationは、再学習なしのモデル圧縮という発想で推論の省メモリ化と関連するが、実証はMNIST規模でありLLMへの適用可能性は要旨で示されていないためborderlineとした。",
+    "first_checked_at": "2026-12-12T08:17:39+00:00",
+    "last_checked_at": "2026-12-12T08:17:39+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Knowledge Translation: A New Pathway for Model Compression"
+  },
+  "processed_at": "2026-12-12T08:17:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ee8f7c7b3bc0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

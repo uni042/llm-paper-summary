@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d36c5ec0c218edeb-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2607.21143",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2607.21143",
+    "identity_tokens": [
+      "arXiv:2607.21143"
+    ],
+    "reason": "RegretBenchは曖昧な依頼に対するLLMの明確化方策を後悔（regret）で測る多ターン・ベンチマークであり、対話方策の能力評価で推論システムではない。",
+    "first_checked_at": "2026-12-12T08:17:38+00:00",
+    "last_checked_at": "2026-12-12T08:17:38+00:00",
+    "linked_from": [],
+    "title": "One More Turn, Less Regret: A Regret-Based Multi-Turn Benchmark for LLMs' Clarification Policies"
+  },
+  "processed_at": "2026-12-12T08:17:38+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d36c5ec0c218",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

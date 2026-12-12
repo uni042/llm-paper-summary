@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ee8f7c7b3bc0d339-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2604.28028",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2604.28028",
+    "identity_tokens": [
+      "arXiv:2604.28028"
+    ],
+    "reason": "繰り返し現れるText-to-SQLクエリに対し履歴からテンプレートを構築し、文法制約デコードを分割戦略で効率化して実行精度とレイテンシ2.2倍改善を示すTeCoDは制約付きデコードと関連するが、主目的はSQL生成の正確性であり汎用推論機構ではないためborderlineとした。",
+    "first_checked_at": "2026-12-12T08:17:39+00:00",
+    "last_checked_at": "2026-12-12T08:17:39+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Reliable Answers for Recurring Questions: Boosting Text-to-SQL Accuracy with Template Constrained Decoding"
+  },
+  "processed_at": "2026-12-12T08:17:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ee8f7c7b3bc0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

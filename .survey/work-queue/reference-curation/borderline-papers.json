@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-12T08:10:46+00:00",
-  "record_count": 15968,
+  "updated_at": "2026-12-12T08:17:40+00:00",
+  "record_count": 15983,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -253543,6 +253543,202 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Utility-Guided Agent Orchestration for Efficient LLM Tool Use"
+    },
+    "DOI:10.48550/arxiv.2503.18891": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.48550/arxiv.2503.18891",
+      "identity_tokens": [
+        "DOI:10.48550/arxiv.2503.18891",
+        "arXiv:2503.18891"
+      ],
+      "reason": "AgentDropoutはLLM多エージェント協働の通信トポロジから冗長なエージェント／接続を動的に除去し、通信トークン消費を抑えつつ性能を保つ手法である。トークン効率は推論時コストに直結するが、対象は多エージェント通信グラフの設計でありサービング機構ではないため境界とする。",
+      "first_checked_at": "2026-12-12T08:17:34+00:00",
+      "last_checked_at": "2026-12-12T08:17:34+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "AgentDropout: Dynamic Agent Elimination for Token-Efficient and High-Performance LLM-Based Multi-Agent Collaboration"
+    },
+    "arXiv:2608.19802": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.19802",
+      "identity_tokens": [
+        "arXiv:2608.19802"
+      ],
+      "reason": "LLMジャッジパネルについて、監査セットとジャッジコストからコピー／補完／専門家という役割を推定し、どのジャッジをどの事例に呼びいつ構築を止めるかを決める配分政策を提案する。評価パイプライン向けの呼び出しコスト最適化であり、汎用サービング機構ではないため境界とする。",
+      "first_checked_at": "2026-12-12T08:17:36+00:00",
+      "last_checked_at": "2026-12-12T08:17:36+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Stopping and Routing LLM Judge Panels"
+    },
+    "arXiv:2607.26448": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.26448",
+      "identity_tokens": [
+        "arXiv:2607.26448"
+      ],
+      "reason": "長文脈言語モデルが苦手な集合型集計のために、HyperLogLogスケッチによるコンパクトな集計状態をモデル側で維持・マージ可能にするインターフェースを提案する。長文脈処理の状態保持機構に触れるが、主目的は集計タスクの能力拡張であり推論高速化ではないため境界とする。",
+      "first_checked_at": "2026-12-12T08:17:38+00:00",
+      "last_checked_at": "2026-12-12T08:17:38+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Mergeable Model-Side Aggregation States for Long-Context Language Models"
+    },
+    "arXiv:2608.27911": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.27911",
+      "identity_tokens": [
+        "arXiv:2608.27911"
+      ],
+      "reason": "TACIT-Switchは低コストな言語モデルエージェントから強力なモデルへの引き継ぎ時点を、区間打ち切り観測として学習するコスト配慮型モデルエスカレーション手法である。モデルカスケード／ルーティングによる推論コスト最適化に近いが、エージェント課題の引き継ぎ学習が主題のため境界とする。",
+      "first_checked_at": "2026-12-12T08:17:38+00:00",
+      "last_checked_at": "2026-12-12T08:17:38+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "TACIT-Switch: Cost-Aware Model Escalation for LLM Agents from Censored Supervision"
+    },
+    "arXiv:2401.05772": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2401.05772",
+      "identity_tokens": [
+        "arXiv:2401.05772"
+      ],
+      "reason": "大きなモデルのパラメータを受け取り圧縮パラメータを生成する翻訳モデルを学習するKnowledge Translationは、再学習なしのモデル圧縮という発想で推論の省メモリ化と関連するが、実証はMNIST規模でありLLMへの適用可能性は要旨で示されていないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:17:39+00:00",
+      "last_checked_at": "2026-12-12T08:17:39+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Knowledge Translation: A New Pathway for Model Compression"
+    },
+    "arXiv:2508.04485": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2508.04485",
+      "identity_tokens": [
+        "arXiv:2508.04485"
+      ],
+      "reason": "実世界ビデオ超解像の拡散モデルへ、空間・時間複雑度で層別ランクを割り当てる低ビット学習後量子化QuantVSRを提案する研究であり、量子化手法の知見は関連するが対象はビデオ超解像モデルでありLLM推論での検証はないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:17:39+00:00",
+      "last_checked_at": "2026-12-12T08:17:39+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "QuantVSR: Low-Bit Post-Training Quantization for Real-World Video Super-Resolution"
+    },
+    "arXiv:2604.28028": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.28028",
+      "identity_tokens": [
+        "arXiv:2604.28028"
+      ],
+      "reason": "繰り返し現れるText-to-SQLクエリに対し履歴からテンプレートを構築し、文法制約デコードを分割戦略で効率化して実行精度とレイテンシ2.2倍改善を示すTeCoDは制約付きデコードと関連するが、主目的はSQL生成の正確性であり汎用推論機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:17:39+00:00",
+      "last_checked_at": "2026-12-12T08:17:39+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Reliable Answers for Recurring Questions: Boosting Text-to-SQL Accuracy with Template Constrained Decoding"
+    },
+    "DOI:10.1109/cscwd64889.2025.11033511": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/cscwd64889.2025.11033511",
+      "identity_tokens": [
+        "DOI:10.1109/cscwd64889.2025.11033511"
+      ],
+      "reason": "DNNアプリがGPU資源を使い切れない問題に対し、演算子単位の資源需要推定と優先度別戦略で細粒度スケジューリングを行うFgGRはGPU共有基盤と関連するが、対象は汎用DNNアプリでありLLM推論サービング固有の要求（prefill/decode等）は扱われていないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:17:39+00:00",
+      "last_checked_at": "2026-12-12T08:17:39+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "A Fine-Grained GPU Resource Scheduling System for DNN Applications"
+    },
+    "DOI:10.1109/hpcc-dss-smartcity-dependsys60770.2023.00105": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/hpcc-dss-smartcity-dependsys60770.2023.00105",
+      "identity_tokens": [
+        "DOI:10.1109/hpcc-dss-smartcity-dependsys60770.2023.00105"
+      ],
+      "reason": "分散学習クラスタの構成選好がデータセンター前提で費用制約を無視する問題に対し、スループット対費用の指標と3090+NVLink構成で費用対効果を示す研究であり、分散実行基盤と関連するが対象は学習クラスタ設計であり推論基盤ではないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:17:39+00:00",
+      "last_checked_at": "2026-12-12T08:17:39+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Rethinking the Distributed DNN Training Cluster Design from the Cost-effectiveness View"
+    },
+    "DOI:10.1109/icicn67355.2025.11430496": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icicn67355.2025.11430496",
+      "identity_tokens": [
+        "DOI:10.1109/icicn67355.2025.11430496"
+      ],
+      "reason": "異種GPUクラスタで帯域配分が計算能力差を無視する問題に対し、遅いワーカーへ帯域を多く配る計算能力考慮型の不公平輻輳制御CPU-CCでLLM学習の反復速度1.2倍を示す研究であり、分散通信制御と関連するが対象は学習フェーズであり推論通信への適用ではないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:17:39+00:00",
+      "last_checked_at": "2026-12-12T08:17:39+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Computing-Power-aware Unfair Congestion Control for Heterogeneous GPU Clusters"
+    },
+    "DOI:10.1109/jetcas.2025.3591812": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/jetcas.2025.3591812",
+      "identity_tokens": [
+        "DOI:10.1109/jetcas.2025.3591812"
+      ],
+      "reason": "フォトニックPCMの3次元積層で大規模DNN向けにデータマルチキャストと蓄積を最適化する3D Large-Scale Photonic Acceleratorは、学習と推論の両方を対象とする計算基盤として関連するが、対象は汎用DNN向け光アクセラレータでありLLM推論固有の検証はないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:17:39+00:00",
+      "last_checked_at": "2026-12-12T08:17:39+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Extending Energy-Efficient and Scalable DNN Training and Inference With 3-D Photonic Accelerator"
+    },
+    "DOI:10.1109/sbac-pad66369.2025.00028": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/sbac-pad66369.2025.00028",
+      "identity_tokens": [
+        "DOI:10.1109/sbac-pad66369.2025.00028"
+      ],
+      "reason": "GPU上の深層学習学習ワークロードについてFLOPs・メモリアクセス・カーネル活動から時間とエネルギーを解析的に予測する枠組みは、推論基盤の計測・シミュレーションと隣接するが、対象は学習ワークロードの予測でありLLMもTinyLlamaの学習構成に限られるためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:17:39+00:00",
+      "last_checked_at": "2026-12-12T08:17:39+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "A Framework for Analytical Performance and Energy Prediction of DL Training on GPUs"
+    },
+    "DOI:10.1109/tr.2026.3742264": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tr.2026.3742264",
+      "identity_tokens": [
+        "DOI:10.1109/tr.2026.3742264"
+      ],
+      "reason": "デジタルPIMの演算ユニット故障が推論結果を壊す問題に対し、テスト・診断・回復をパイプライン境界のMUX網で統一するFTPIMは、メモリ内推論ハードウェアの信頼性として関連するが、主貢献は故障耐性であり推論性能の改善ではないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:17:39+00:00",
+      "last_checked_at": "2026-12-12T08:17:39+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "FTPIM: Fault-Tolerant Architecture for Processing-in-Memory"
+    },
+    "DOI:10.23919/date64628.2025.10992707": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.23919/date64628.2025.10992707",
+      "identity_tokens": [
+        "DOI:10.23919/date64628.2025.10992707"
+      ],
+      "reason": "組込みAI推論で早期終了ネットワークとDVFSを別々に最適化する限界に対し、強化学習で終了点と電圧・周波数を同時最適化しエネルギー22%削減を示すDe2rは推論時の資源制御と関連するが、対象は汎用NNの組込み推論でありLLMへの適用は示されていないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:17:39+00:00",
+      "last_checked_at": "2026-12-12T08:17:39+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "De2r: Unifying DVFS and Early-Exit for Embedded AI Inference via Reinforcement Learning"
+    },
+    "arXiv:2112.05705": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2112.05705",
+      "identity_tokens": [
+        "arXiv:2112.05705"
+      ],
+      "reason": "複数下流タスクで事前学習エンコーダを共有するため、多タスク目的で単一エンコーダを剪定しパラメータ予算内で個別モデル群に匹敵させる研究であり、モデル圧縮による推論コスト削減と関連するが、対象はBERT級エンコーダの微調整時剪定でありLLM推論での評価はないためborderlineとした。",
+      "first_checked_at": "2026-12-12T08:17:39+00:00",
+      "last_checked_at": "2026-12-12T08:17:39+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Pruning Pretrained Encoders with a Multitask Objective"
     }
   }
 }

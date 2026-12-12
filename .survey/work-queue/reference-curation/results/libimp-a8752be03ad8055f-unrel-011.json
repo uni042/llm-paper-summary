@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a8752be03ad8055f-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2601.03846",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2601.03846",
+    "identity_tokens": [
+      "arXiv:2601.03846"
+    ],
+    "reason": "LLMエージェント同士が数値的シグナルを通じて暗黙に協調する現象をゲーム設定で調べる研究であり、エージェント間相互作用の分析で推論システムとは無関係である。",
+    "first_checked_at": "2026-12-12T08:17:36+00:00",
+    "last_checked_at": "2026-12-12T08:17:36+00:00",
+    "linked_from": [],
+    "title": "When Numbers Start Talking: Implicit Numerical Coordination Among LLM-Based Agents"
+  },
+  "processed_at": "2026-12-12T08:17:36+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a8752be03ad8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

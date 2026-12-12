@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a8752be03ad8055f-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2212.09736",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2212.09736",
+    "identity_tokens": [
+      "arXiv:2212.09736"
+    ],
+    "reason": "Panguは言語モデルに計画を直接生成させるのではなく識別能力を使って実世界環境へ接地させる枠組みであり、接地型言語理解の提案で推論効率化の機構ではない。",
+    "first_checked_at": "2026-12-12T08:17:36+00:00",
+    "last_checked_at": "2026-12-12T08:17:36+00:00",
+    "linked_from": [],
+    "title": "Don’t Generate, Discriminate: A Proposal for Grounding Language Models to Real-World Environments"
+  },
+  "processed_at": "2026-12-12T08:17:36+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a8752be03ad8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

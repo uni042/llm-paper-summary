@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a8752be03ad8055f-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2608.19802",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2608.19802",
+    "identity_tokens": [
+      "arXiv:2608.19802"
+    ],
+    "reason": "LLMジャッジパネルについて、監査セットとジャッジコストからコピー／補完／専門家という役割を推定し、どのジャッジをどの事例に呼びいつ構築を止めるかを決める配分政策を提案する。評価パイプライン向けの呼び出しコスト最適化であり、汎用サービング機構ではないため境界とする。",
+    "first_checked_at": "2026-12-12T08:17:36+00:00",
+    "last_checked_at": "2026-12-12T08:17:36+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Stopping and Routing LLM Judge Panels"
+  },
+  "processed_at": "2026-12-12T08:17:36+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a8752be03ad8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ee8f7c7b3bc0d339-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2508.04485",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2508.04485",
+    "identity_tokens": [
+      "arXiv:2508.04485"
+    ],
+    "reason": "実世界ビデオ超解像の拡散モデルへ、空間・時間複雑度で層別ランクを割り当てる低ビット学習後量子化QuantVSRを提案する研究であり、量子化手法の知見は関連するが対象はビデオ超解像モデルでありLLM推論での検証はないためborderlineとした。",
+    "first_checked_at": "2026-12-12T08:17:39+00:00",
+    "last_checked_at": "2026-12-12T08:17:39+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "QuantVSR: Low-Bit Post-Training Quantization for Real-World Video Super-Resolution"
+  },
+  "processed_at": "2026-12-12T08:17:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ee8f7c7b3bc0",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

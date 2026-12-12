@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ce9b237b4664aae4-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2410.18927",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2410.18927",
+    "identity_tokens": [
+      "arXiv:2410.18927"
+    ],
+    "reason": "SafeBenchはマルチモーダルLLMの安全性評価におけるクエリ品質と評価信頼性の限界に対処する評価フレームワークであり、安全性ベンチマークが主題で推論システムではない。",
+    "first_checked_at": "2026-12-12T08:17:38+00:00",
+    "last_checked_at": "2026-12-12T08:17:38+00:00",
+    "linked_from": [],
+    "title": "SafeBench: A Safety Evaluation Framework for Multimodal Large Language Models"
+  },
+  "processed_at": "2026-12-12T08:17:38+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ce9b237b4664",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

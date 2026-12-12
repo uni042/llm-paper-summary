@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5edb390bf31d5faf-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2311.07470",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2311.07470",
+    "identity_tokens": [
+      "arXiv:2311.07470"
+    ],
+    "reason": "マルチモーダルLLMが視覚とテキスト概念を橋渡しする主要ニューロンを同定・編集する解釈手法であり、キャプション生成の内部機構分析で推論実行技術ではない。",
+    "first_checked_at": "2026-12-12T08:17:34+00:00",
+    "last_checked_at": "2026-12-12T08:17:34+00:00",
+    "linked_from": [],
+    "title": "Finding and Editing Multi-Modal Neurons in Pre-Trained Transformer"
+  },
+  "processed_at": "2026-12-12T08:17:34+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5edb390bf31d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

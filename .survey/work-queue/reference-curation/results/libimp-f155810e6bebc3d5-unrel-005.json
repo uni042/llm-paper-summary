@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f155810e6bebc3d5-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2112.02625",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2112.02625",
+    "identity_tokens": [
+      "arXiv:2112.02625"
+    ],
+    "reason": "Title itself announces a methodological survey of explainable deep learning in healthcare from an attribution view; this is a healthcare explainability survey, not LLM inference systems.",
+    "first_checked_at": "2026-12-12T08:17:39+00:00",
+    "last_checked_at": "2026-12-12T08:17:39+00:00",
+    "linked_from": [],
+    "title": "Explainable Deep Learning in Healthcare: A Methodological Survey from an Attribution View"
+  },
+  "processed_at": "2026-12-12T08:17:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f155810e6beb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

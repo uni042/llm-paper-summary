@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a8752be03ad8055f-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2601.18119",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2601.18119",
+    "identity_tokens": [
+      "arXiv:2601.18119"
+    ],
+    "reason": "OurBenchは企業向けETL SQLのデバッグ能力を測るため実在的バグを注入して構築したベンチマークであり、SQL推論能力の評価で推論システムではない。",
+    "first_checked_at": "2026-12-12T08:17:36+00:00",
+    "last_checked_at": "2026-12-12T08:17:36+00:00",
+    "linked_from": [],
+    "title": "Beyond Text-to-SQL: Can LLMs Really Debug Enterprise ETL SQL?"
+  },
+  "processed_at": "2026-12-12T08:17:36+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a8752be03ad8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

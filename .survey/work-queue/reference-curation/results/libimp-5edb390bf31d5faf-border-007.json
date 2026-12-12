@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5edb390bf31d5faf-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.48550/arxiv.2503.18891",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.48550/arxiv.2503.18891",
+    "identity_tokens": [
+      "DOI:10.48550/arxiv.2503.18891",
+      "arXiv:2503.18891"
+    ],
+    "reason": "AgentDropoutはLLM多エージェント協働の通信トポロジから冗長なエージェント／接続を動的に除去し、通信トークン消費を抑えつつ性能を保つ手法である。トークン効率は推論時コストに直結するが、対象は多エージェント通信グラフの設計でありサービング機構ではないため境界とする。",
+    "first_checked_at": "2026-12-12T08:17:34+00:00",
+    "last_checked_at": "2026-12-12T08:17:34+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "AgentDropout: Dynamic Agent Elimination for Token-Efficient and High-Performance LLM-Based Multi-Agent Collaboration"
+  },
+  "processed_at": "2026-12-12T08:17:34+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5edb390bf31d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
