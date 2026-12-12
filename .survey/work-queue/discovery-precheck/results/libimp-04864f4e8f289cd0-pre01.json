@@ -1,0 +1,237 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-04864f4e8f289cd0-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-04864f4e8f28",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1109/cgo68049.2026.11395226",
+    "DOI:10.1109/ictc66702.2025.11388778"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 2,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "b3437b1e5e089a964b1e80f89faff91f522c13a6",
+  "raw_search_result_count": 2,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 2,
+  "provider_progress": {
+    "requested_count": 2,
+    "status_counts": {
+      "allowed": 2,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-12T22:41:09.702561+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1109/cgo68049.2026.11395226",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "DOI:10.1109/ictc66702.2025.11388778",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Enabling Automatic Compiler-Driven Vectorization of Transformers",
+      "source_url": "https://doi.org/10.1109/CGO68049.2026.11395226",
+      "year": 2026,
+      "published": "2026-01-31",
+      "venue": "IEEE/ACM International Symposium on Code Generation and Optimization",
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Compiling neural networks and Transformers for edge devices faces significant challenges due to resource constraints and the reliance on manually optimized operations for performance among others. These limitations hinder the scalability and portability of neural networks on resource-constrained platforms, such as edge devices utilizing the RISC-V ecosystem. Addressing these issues, this paper introduces innovative techniques to overcome the inefficiencies of current compilation methods and reduce dependence on manual optimizations.This work proposes a novel compilation flow, ONNX- MLIR-LLVM (OML), which leverages MLIR and LLVM IR to enable automatic optimizations and generate stand-alone RISC-V binaries. Through comprehensive analysis, we identify key barriers preventing the auto-vectorizer from handling vectorization-friendly operators, particularly reduction operations and vectorization-unfriendly data layouts. We address these through a versatile MLIR reduction detection pass and a compile-time transpose pass, respectively.Our automatic transformations (OML-vect) unlock the capabilities of the MLIR affine super-vectorizer, reducing reliance on manual vectorization. Evaluations on both x86 and RISC-V across eight neural networks and Transformer models demonstrate that automatic vectorization via OML-vect achieves, on average, 5% and 59% on x86 and RISC-V, respectively, compared to baseline (manually vectorized libraries), offering an efficient and portable solution for edge device deployments.",
+      "identifiers": [
+        "SemanticScholar:9bacf1a3e1034988becaf6a1b487c079a10ffb5a"
+      ],
+      "semantic_scholar_id": "9bacf1a3e1034988becaf6a1b487c079a10ffb5a",
+      "doi": "10.1109/CGO68049.2026.11395226",
+      "canonical_id": "DOI:10.1109/CGO68049.2026.11395226",
+      "authors": [
+        "Shreya Alladi",
+        "Alberto Ros",
+        "Alexandra Jimborean"
+      ],
+      "priority": 104,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 104,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 315,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "CARGO: Context-Aware Retrieval-Augmented Generation Compression Optimizer over 6G Links",
+      "source_url": "https://doi.org/10.1109/ICTC66702.2025.11388778",
+      "year": 2025,
+      "published": "2025-10-14",
+      "venue": "Information and Communication Technology Convergence",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Retrieval-augmented generation (RAG) at the edge must decide how many chunks to retrieve and how aggressively to compress them before prompting a cloud LLM. Fetching more context improves answer fidelity but increases payload and delay. We present CARGO, a model-agnostic optimizer that jointly selects the number of chunks and the compression ratio to minimize a weighted sum of latency, bytes, and quality loss. Closed-form KKT analysis for the vanilla setting yields an explicit skip-retrieval condition and near-instant updates. We further introduce CARGO+, a practical extension that incorporates (i) chunk bundling (paying RTT per M chunks), (ii) a promptlength budget, and (iii) a compression \"knee-point\" penalty. These additions expose regime switches and step changes in the optimal policy.",
+      "identifiers": [
+        "SemanticScholar:ba58e1ebbcaff3833086360cd582fd19fe54cd0e"
+      ],
+      "semantic_scholar_id": "ba58e1ebbcaff3833086360cd582fd19fe54cd0e",
+      "doi": "10.1109/ICTC66702.2025.11388778",
+      "canonical_id": "DOI:10.1109/ICTC66702.2025.11388778",
+      "authors": [
+        "Younghwan Shin",
+        "Byunghyun Yoo",
+        "Jeongmin Yang",
+        "Cheol Ho Kim",
+        "Jung-Hoon Lee",
+        "Euisok Chung",
+        "H. Kim",
+        "H. Song"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 424,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:DOI:10.1109/cgo68049.2026.11395226",
+      "identity_tokens": [
+        "id:DOI:10.1109/cgo68049.2026.11395226",
+        "id:SemanticScholar:9bacf1a3e1034988becaf6a1b487c079a10ffb5a",
+        "title:enabling automatic compilerdriven vectorization of transformers",
+        "url:https://doi.org/10.1109/CGO68049.2026.11395226"
+      ],
+      "record": {
+        "title": "Enabling Automatic Compiler-Driven Vectorization of Transformers",
+        "source_url": "https://doi.org/10.1109/CGO68049.2026.11395226",
+        "year": 2026,
+        "published": "2026-01-31",
+        "venue": "IEEE/ACM International Symposium on Code Generation and Optimization",
+        "citation_count": 4,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Compiling neural networks and Transformers for edge devices faces significant challenges due to resource constraints and the reliance on manually optimized operations for performance among others. These limitations hinder the scalability and portability of neural networks on resource-constrained platforms, such as edge devices utilizing the RISC-V ecosystem. Addressing these issues, this paper introduces innovative techniques to overcome the inefficiencies of current compilation methods and reduce dependence on manual optimizations.This work proposes a novel compilation flow, ONNX- MLIR-LLVM (OML), which leverages MLIR and LLVM IR to enable automatic optimizations and generate stand-alone RISC-V binaries. Through comprehensive analysis, we identify key barriers preventing the auto-vectorizer from handling vectorization-friendly operators, particularly reduction operations and vectorization-unfriendly data layouts. We address these through a versatile MLIR reduction detection pass and a compile-time transpose pass, respectively.Our automatic transformations (OML-vect) unlock the capabilities of the MLIR affine super-vectorizer, reducing reliance on manual vectorization. Evaluations on both x86 and RISC-V across eight neural networks and Transformer models demonstrate that automatic vectorization via OML-vect achieves, on average, 5% and 59% on x86 and RISC-V, respectively, compared to baseline (manually vectorized libraries), offering an efficient and portable solution for edge device deployments.",
+        "identifiers": [
+          "SemanticScholar:9bacf1a3e1034988becaf6a1b487c079a10ffb5a"
+        ],
+        "semantic_scholar_id": "9bacf1a3e1034988becaf6a1b487c079a10ffb5a",
+        "doi": "10.1109/CGO68049.2026.11395226",
+        "canonical_id": "DOI:10.1109/CGO68049.2026.11395226",
+        "authors": [
+          "Shreya Alladi",
+          "Alberto Ros",
+          "Alexandra Jimborean"
+        ],
+        "priority": 104,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 4,
+          "citation_count": 4,
+          "total": 104,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 315,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:DOI:10.1109/ictc66702.2025.11388778",
+      "identity_tokens": [
+        "id:DOI:10.1109/ictc66702.2025.11388778",
+        "id:SemanticScholar:ba58e1ebbcaff3833086360cd582fd19fe54cd0e",
+        "title:cargo contextaware retrievalaugmented generation compression optimizer over 6g links",
+        "url:https://doi.org/10.1109/ICTC66702.2025.11388778"
+      ],
+      "record": {
+        "title": "CARGO: Context-Aware Retrieval-Augmented Generation Compression Optimizer over 6G Links",
+        "source_url": "https://doi.org/10.1109/ICTC66702.2025.11388778",
+        "year": 2025,
+        "published": "2025-10-14",
+        "venue": "Information and Communication Technology Convergence",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Retrieval-augmented generation (RAG) at the edge must decide how many chunks to retrieve and how aggressively to compress them before prompting a cloud LLM. Fetching more context improves answer fidelity but increases payload and delay. We present CARGO, a model-agnostic optimizer that jointly selects the number of chunks and the compression ratio to minimize a weighted sum of latency, bytes, and quality loss. Closed-form KKT analysis for the vanilla setting yields an explicit skip-retrieval condition and near-instant updates. We further introduce CARGO+, a practical extension that incorporates (i) chunk bundling (paying RTT per M chunks), (ii) a promptlength budget, and (iii) a compression \"knee-point\" penalty. These additions expose regime switches and step changes in the optimal policy.",
+        "identifiers": [
+          "SemanticScholar:ba58e1ebbcaff3833086360cd582fd19fe54cd0e"
+        ],
+        "semantic_scholar_id": "ba58e1ebbcaff3833086360cd582fd19fe54cd0e",
+        "doi": "10.1109/ICTC66702.2025.11388778",
+        "canonical_id": "DOI:10.1109/ICTC66702.2025.11388778",
+        "authors": [
+          "Younghwan Shin",
+          "Byunghyun Yoo",
+          "Jeongmin Yang",
+          "Cheol Ho Kim",
+          "Jung-Hoon Lee",
+          "Euisok Chung",
+          "H. Kim",
+          "H. Song"
+        ],
+        "priority": 0,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 0,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 424,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:e0e32b33712817f4f60ceb4a3f9cd13330b3d7835bdb710d142c95886913296f",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

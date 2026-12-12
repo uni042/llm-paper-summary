@@ -1,0 +1,154 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-c934042e4340e6de-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-c934042e4340",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "DOI:10.1109/aicas69579.2026.11761794"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 1,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "b3437b1e5e089a964b1e80f89faff91f522c13a6",
+  "raw_search_result_count": 1,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 1,
+  "provider_progress": {
+    "requested_count": 1,
+    "status_counts": {
+      "allowed": 1,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-12T22:41:07.656730+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "DOI:10.1109/aicas69579.2026.11761794",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Dual-channel-shared OFA-p-SOT-MRAM CIM Macro for High-throughput Binary Similarity Search in LLM KV-Cache Compression",
+      "source_url": "https://doi.org/10.1109/AICAS69579.2026.11761794",
+      "year": 2026,
+      "published": "2026-09-01",
+      "venue": "International Conference on Artificial Intelligence Circuits and Systems",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Long-context large language model (LLM) inference is bottlenecked by the linearly growing key-value (KV) cache. Recent algorithms compress the cache by projecting query and key vectors into binary hash codes and evicting dissimilar tokens via Hamming-distance search, yet the massive bitwise comparisons stress von Neumann hardware. This work proposes a dual-channel-shared p-SOT-MRAM Computing-in-Memory (CIM) macro exploiting an Oersted-field-assisted (OFA) switching mechanism for parallel XNOR computation. The OFA scheme reuses the read bit line to generate a local in-plane field for deterministic polarity control, and a shared-channel array architecture achieves one-shot row–column parallel writes. On a standardized 256-bit transaction, the macro completes 4,096 XNOR operations in a single 1-ns pulse, achieving 20.2 ns latency and 202.8 GOPS throughput. Benchmarked against eight baselines spanning SRAM-, MRAM-, RRAM-, FeRAM-, DRAM-, and PCM-based CIM as well as CPU+DRAM, the design achieves the lowest latency and best EDP among all non-volatile CIM technologies, offering a promising hardware option for ultra-low-latency KV-cache similarity search in edge LLM inference.",
+      "identifiers": [
+        "SemanticScholar:914adda1884bcb336fbeeee4616a9838087fbc19"
+      ],
+      "semantic_scholar_id": "914adda1884bcb336fbeeee4616a9838087fbc19",
+      "doi": "10.1109/AICAS69579.2026.11761794",
+      "canonical_id": "DOI:10.1109/AICAS69579.2026.11761794",
+      "authors": [
+        "Fan-Tao Gao",
+        "Can-Cheng Xiao",
+        "Ding-Song Jiang",
+        "Xun Tang",
+        "Jia-Hao Zhao",
+        "Tao Yang",
+        "Jian-Shi Tang",
+        "T. Nan"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 102,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:DOI:10.1109/aicas69579.2026.11761794",
+      "identity_tokens": [
+        "id:DOI:10.1109/aicas69579.2026.11761794",
+        "id:SemanticScholar:914adda1884bcb336fbeeee4616a9838087fbc19",
+        "title:dualchannelshared ofapsotmram cim macro for highthroughput binary similarity search in llm kvcache compression",
+        "url:https://doi.org/10.1109/AICAS69579.2026.11761794"
+      ],
+      "record": {
+        "title": "Dual-channel-shared OFA-p-SOT-MRAM CIM Macro for High-throughput Binary Similarity Search in LLM KV-Cache Compression",
+        "source_url": "https://doi.org/10.1109/AICAS69579.2026.11761794",
+        "year": 2026,
+        "published": "2026-09-01",
+        "venue": "International Conference on Artificial Intelligence Circuits and Systems",
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Long-context large language model (LLM) inference is bottlenecked by the linearly growing key-value (KV) cache. Recent algorithms compress the cache by projecting query and key vectors into binary hash codes and evicting dissimilar tokens via Hamming-distance search, yet the massive bitwise comparisons stress von Neumann hardware. This work proposes a dual-channel-shared p-SOT-MRAM Computing-in-Memory (CIM) macro exploiting an Oersted-field-assisted (OFA) switching mechanism for parallel XNOR computation. The OFA scheme reuses the read bit line to generate a local in-plane field for deterministic polarity control, and a shared-channel array architecture achieves one-shot row–column parallel writes. On a standardized 256-bit transaction, the macro completes 4,096 XNOR operations in a single 1-ns pulse, achieving 20.2 ns latency and 202.8 GOPS throughput. Benchmarked against eight baselines spanning SRAM-, MRAM-, RRAM-, FeRAM-, DRAM-, and PCM-based CIM as well as CPU+DRAM, the design achieves the lowest latency and best EDP among all non-volatile CIM technologies, offering a promising hardware option for ultra-low-latency KV-cache similarity search in edge LLM inference.",
+        "identifiers": [
+          "SemanticScholar:914adda1884bcb336fbeeee4616a9838087fbc19"
+        ],
+        "semantic_scholar_id": "914adda1884bcb336fbeeee4616a9838087fbc19",
+        "doi": "10.1109/AICAS69579.2026.11761794",
+        "canonical_id": "DOI:10.1109/AICAS69579.2026.11761794",
+        "authors": [
+          "Fan-Tao Gao",
+          "Can-Cheng Xiao",
+          "Ding-Song Jiang",
+          "Xun Tang",
+          "Jia-Hao Zhao",
+          "Tao Yang",
+          "Jian-Shi Tang",
+          "T. Nan"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 102,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:6a61e6799054d5fe2fa86fe1e10d7f28bf3baa0e5a2a37bd76d85f8d4d0a3502",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
