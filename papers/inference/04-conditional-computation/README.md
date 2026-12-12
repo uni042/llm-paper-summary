@@ -5,7 +5,7 @@
 MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり、この系統では主にTransformer本体の実行深度や処理対象tokenを動的に変える。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（282本）
+## 自動生成の論文一覧（283本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/04-conditional-computation/)
 
@@ -415,6 +415,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
 - **2026-08 · [CoverPrune: Coverage-Driven Token Pruning for 3D VLMs via Optimal Transport](2026-2608.13226-coverprune-coverage-driven-token-pruning-for-3d-vlms-via-optimal-transpo.md)**  
   実装：[✓](https://github.com/Brucess/CoverPrune) ・ リポジトリ内被引用：0  
   3次元視覚言語モデルの視覚トークン枝刈りを多様性最大化から視覚的証拠の被覆保存へ転換し、特徴・空間・時間のコストと情報量容量を持つ最適輸送と貪欲近似で、保持率5%でも崩れにくい学習不要の枝刈りを実現する研究。
+
+- **2026-08 · [Centering before Pruning: Lightweight Geometry Correction for Diversity-Based Visual Token Pruning in LVLMs](2026-2608.30263-centering-before-pruning-lightweight-geometry-correction-for-diversity-b.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  多様性ベース視覚トークン枝刈りで生特徴の正側集中と単純中心化による顕著性喪失という幾何学的ジレンマを発見し、中心化コサイン類似度で部分集合多様性を測りつつ生空間の他トークン非類似度（弁別性）を重みとして残す無学習プラガブル補正Cen-Pruneを提案し、LLaVA・Qwen2.5-VLの画像・動画評価を一貫改善した。
 
 - **2026-08 · [AutoCRAT: Within-trajectory Joint Control of Stochasticity and Compute for LLM Reasoning](2026-2608.29988-autocrat-within-trajectory-joint-control-of-stochasticity-and-compute-fo.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

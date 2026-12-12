@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（195本）
+## 自動生成の論文一覧（196本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -185,6 +185,10 @@
 - **2026-10 · [Seeing at the Edge: Energy Characterization of Vision-Language Model Inference on Edge Platforms](2026-2610.20136-seeing-at-the-edge-energy-characterization-of-vision-language-model-infe.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   PiとJetsonの4つの実行経路で視覚言語モデルのシステム全体エネルギーを測り、固定費と出力比例分へ分解して、NPUとGPUの有利さが出力長で逆転することを示した計測研究。
+
+- **2026-10 · [Resuming Vision-Language Inference across Onboard Interruptions](2026-2610.29183-resuming-vision-language-inference-across-onboard-interruptions.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  衛星軌道上の電源・熱遮断で中断されるVLM推論に対し、ViT層境界・プリフィル2Dブロック境界・デコード多トークン境界のフェーズ適応チェックポイントと、階段状未完了フロンティアから動的計画法で最適復元順を決めるOrbitWeaverを構築し、最大4.07倍の高速化と実衛星2機での72時間連続稼働を実証した。
 
 - **2026-10 · [metalSPARSE: A 2:4 Semi-Structured Sparse GEMV Kernel for Apple Silicon GPUs](2026-2611.14545-metalsparse-a-2-4-semi-structured-sparse-gemv-kernel-for-apple-silicon-g.md)**  
   実装：[✓](https://github.com/Tekraj15/metalSPARSE) ・ リポジトリ内被引用：0  
@@ -805,6 +809,6 @@
 ### 9年前（2018-01〜2018-12）
 
 - **2018-09 · [Intelligence Beyond the Edge: Inference on Intermittent Embedded Systems](2018-1810.07751-intelligence-beyond-the-edge-inference-on-intermittent-embedded-systems.md)**  
-  実装：[✓](https://github.com/CMUAbstract/SONIC) ・ リポジトリ内被引用：0  
+  実装：[✓](https://github.com/CMUAbstract/SONIC) ・ リポジトリ内被引用：1  
   環境発電マイコンの間欠電源下でのDNN推論に対し、ループ順序付き二重バッファと疎なアンドゥログでループ単位の冪等性を保証するSONIC、ベクタ加速器の自己較正を行うTAILS、および通信対推論エネルギー比から圧縮構成を選ぶGENESISを実装し、実機TI MSP430で従来間欠実行系比最大12.2倍の効率化を示した。
 <!-- survey:auto:end -->

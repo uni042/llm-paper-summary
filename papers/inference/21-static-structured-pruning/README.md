@@ -28,7 +28,7 @@
 この系統は複数論文からなる明確な近傍クラスタとしてDiscoveryの昇格ゲートを通過した。単一論文だけを理由に細分化せず、上記の分類境界を維持する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（90本）
+## 自動生成の論文一覧（91本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/21-static-structured-pruning/)
 
@@ -392,6 +392,10 @@
 - **2021-12 · [DAP-BERT: Differentiable Architecture Pruning of BERT](2021-0028045aea9f-dap-bert-differentiable-architecture-pruning-of-bert.md)**  
   実装：[✓](https://github.com/OscarYau525/DAP-BERT) ・ リポジトリ内被引用：0  
   DAP-BERTは、既存のBERTモデルから、実行装置の演算制約に応じて不要な注意ヘッドとFeed-順伝播 Network（FFN）の中間次元を選択的に除去する、微分可能な構造化枝刈り方式である。
+
+- **2021-01 · [Hessian-Aware Pruning and Optimal Neural Implant](2021-2101.08940-hessian-aware-pruning-and-optimal-neural-implant.md)**  
+  実装：[✓](https://github.com/neuripssubmission5022/hessianawarepruning) ・ リポジトリ内被引用：0  
+  平均ヘッセ行列トレースでパラメータ群の2次感度を高速推定して一括構造化枝刈りを行うHAPと、中感度ブロックを完全削除する代わりに低ランクモジュールへ置換するNeural Implantを提案し、CNN（CIFAR-10/ImageNet）およびRoBERTa-base注意ヘッド枝刈りの双方で従来2次法や勾配法を上回る精度・FLOPsトレードオフを示した。
 
 ### 7年前（2020-01〜2020-12）
 

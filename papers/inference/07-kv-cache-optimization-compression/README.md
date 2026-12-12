@@ -16,7 +16,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 方向は異なるが、いずれも**KV cacheがdecode時のmemory容量やmemory bandwidthのボトルネックになることを直接緩和する**研究として扱う。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（790本）
+## 自動生成の論文一覧（791本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/07-kv-cache-optimization-compression/)
 
@@ -2270,6 +2270,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2026-01 · [GPU-Accelerated INT8 Quantization for KV Cache Compression in Large Language Models](2026-2601.04719-gpu-accelerated-int8-quantization-for-kv-cache-compression-in-large-lang.md)**  
   実装：[✓](https://github.com/MaanasTaneja/cuda-kv-cache-compression) ・ リポジトリ内被引用：0  
   再計算を避けるため、各層・各注意ヘッドの過去の鍵と値を保持するKVキャッシュ（KV キャッシュ）が必要になる。そこで本論文は、FP32の鍵・値行列をINT8へ変換する列別量子化と、その変換処理を高速化するCUDAカーネルを実装・比較する。
+
+- **2026-01 · [Global Context Compression with Interleaved Vision-Text Transformation](2026-2601.10378-global-context-compression-with-interleaved-vision-text-transformation.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  テキストを画像化して圧縮する従来手法が入力プリフィルのみに留まる問題に対し、生成中のテキストチャンクも視覚トークンへ逐次変換して先行視覚表現のみを参照させる大域コンテキスト圧縮モデルVIST2（0.6B〜8B）を提案し、4倍圧縮下でLongBench・LooGLEの長文生成性能を維持しつつ初回トークン3倍高速化・メモリ77%減・FLOPs 74%減を示した。
 
 - **2026-01 · [DesireKV: Decoupling Sensitivity and Importance for Reasoning-Aware KV Cache Compression](2026-de8da6453461-desirekv-decoupling-sensitivity-and-importance-for-reasoning-aware-kv-ca.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

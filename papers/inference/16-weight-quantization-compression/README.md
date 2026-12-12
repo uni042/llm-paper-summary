@@ -25,7 +25,7 @@
 - [08-edge-on-device-llm-systems](../08-edge-on-device-llm-systems/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（430本）
+## 自動生成の論文一覧（431本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/16-weight-quantization-compression/)
 
@@ -403,6 +403,10 @@
 - **2026-10 · [MXCode: Vector Quantization for MX-Native Inference at Scale](2026-2611.00403-mxcode-vector-quantization-for-mx-native-inference-at-scale.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   ベクトル量子化の約2ビット保存とMX形式FP4のネイティブ計算を両立させる重み圧縮。コードブックとスケールの扱いが違う3方式（PostScale、PreScale、PreScale+）を備え、235B〜753Bのモデルで品質を保ち、提供時の読み込みメモリをFP4比で約半分にした。
+
+- **2026-10 · [LoRA on a Budget: Function-Aware Post-Hoc Compression for Adapter Fleets](2026-2610.36386-lora-on-a-budget-function-aware-post-hoc-compression-for-adapter-fleets.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  マルチLoRAサービングの共有予算制約下で層間・アダプタ間の2段ランク圧縮を行う機能的ランク割り当て（FRA）を提案し、単層切り詰め実測のDP探索候補とスペクトル候補をエンドツーエンド再計測で選別してアダプタ間ミニマックス配分することで、計78公開アダプタ上の厳格予算下で最悪ケース維持率を大幅に向上させた。
 
 - **2026-10 · [Loopy: Low-Bit Quantization Framework for Looped Language Models](2026-2610.05265-loopy-low-bit-quantization-framework-for-looped-language-models.md)**  
   実装：[✓](https://github.com/Shameless0817/Loopy-review.git) ・ リポジトリ内被引用：0  
