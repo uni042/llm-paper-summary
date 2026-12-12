@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-ee8f7c7b3bc0d339-border-019",
+  "operation": "mark_borderline",
+  "canonical_id": "arXiv:2112.05705",
+  "reason": "複数下流タスクで事前学習エンコーダを共有するため、多タスク目的で単一エンコーダを剪定しパラメータ予算内で個別モデル群に匹敵させる研究であり、モデル圧縮による推論コスト削減と関連するが、対象はBERT級エンコーダの微調整時剪定でありLLM推論での評価はないためborderlineとした。",
+  "title": "Pruning Pretrained Encoders with a Multitask Objective",
+  "identity_tokens": [
+    "arXiv:2112.05705"
+  ],
+  "linked_from": [],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ee8f7c7b3bc0",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}
