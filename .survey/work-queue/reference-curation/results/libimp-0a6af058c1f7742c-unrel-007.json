@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0a6af058c1f7742c-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1101/2024.06.03.24308405",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1101/2024.06.03.24308405",
+    "identity_tokens": [
+      "DOI:10.1101/2024.06.03.24308405"
+    ],
+    "reason": "タイトルが系統的レビューとメタ解析のスクリーニングにおけるLLMの有効性評価という文献審査応用を明示しており、推論実行系の機構はタイトル上確認できないため。",
+    "first_checked_at": "2026-12-12T14:35:53+00:00",
+    "last_checked_at": "2026-12-12T14:35:53+00:00",
+    "linked_from": [],
+    "title": "Evaluating the Efficacy of Large Language Models for Systematic Review and Meta-Analysis Screening"
+  },
+  "processed_at": "2026-12-12T14:35:53+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0a6af058c1f7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

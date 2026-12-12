@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0a6af058c1f7742c-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1088/1361-6501/ae8bc6",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1088/1361-6501/ae8bc6",
+    "identity_tokens": [
+      "DOI:10.1088/1361-6501/ae8bc6"
+    ],
+    "reason": "タイトルがストラップダウン慣性航法の振動信号ノイズ除去向け拡散モデル『DiffSINS』という航法信号処理応用を明示しており、LLM推論システムとは異なる課題であるため。",
+    "first_checked_at": "2026-12-12T14:35:53+00:00",
+    "last_checked_at": "2026-12-12T14:35:53+00:00",
+    "linked_from": [],
+    "title": "DiffSINS: Strapdown inertial navigation system intelligent vibration signal denoising method based on self-guidance diffusion model"
+  },
+  "processed_at": "2026-12-12T14:35:53+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0a6af058c1f7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

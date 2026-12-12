@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e3a118edebad7064-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2409.06998",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2409.06998",
+    "identity_tokens": [
+      "arXiv:2409.06998"
+    ],
+    "reason": "要旨は深いグラフニューラルネットワークの汎化のずれを分析しテスト時にスコープ専門家を混合するMoscatで異種混交グラフの精度を上げると述べており、対象はGNNの汎化手法であってLLMのMoE推論やサービング機構ではないため。",
+    "first_checked_at": "2026-12-12T14:36:03+00:00",
+    "last_checked_at": "2026-12-12T14:36:03+00:00",
+    "linked_from": [],
+    "title": "Mixture of Scope Experts at Test: Generalizing Deeper Graph Neural Networks with Shallow Variants"
+  },
+  "processed_at": "2026-12-12T14:36:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e3a118edebad",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

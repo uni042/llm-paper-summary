@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e3a118edebad7064-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2411.11223",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2411.11223",
+    "identity_tokens": [
+      "arXiv:2411.11223"
+    ],
+    "reason": "要旨は動画行動認識向けにパラメータ効率的なマルチモーダル時空間アダプタMSTAと記述誘導一貫性制約で視覚言語モデルの転移学習を改善すると述べており、対象は下流タスク適応の精度であってLLM推論システムではないため。",
+    "first_checked_at": "2026-12-12T14:36:03+00:00",
+    "last_checked_at": "2026-12-12T14:36:03+00:00",
+    "linked_from": [],
+    "title": "Efficient Transfer Learning for Video-language Foundation Models"
+  },
+  "processed_at": "2026-12-12T14:36:03+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e3a118edebad",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

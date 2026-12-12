@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b21eda98b0bab9e8-unrel-019",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/access.2025.3580488",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/access.2025.3580488",
+    "identity_tokens": [
+      "DOI:10.1109/access.2025.3580488"
+    ],
+    "reason": "タイトルがエクアドル法の法律支援LLMチャットボット『LegalBot-EC』という法務応用を明示しており、LLM推論システム（推論・サービング・KVキャッシュ・量子化・投機的デコード等）の対象範囲外の主題であるため。",
+    "first_checked_at": "2026-12-12T14:36:01+00:00",
+    "last_checked_at": "2026-12-12T14:36:01+00:00",
+    "linked_from": [],
+    "title": "LegalBot-EC: An LLM-Based Chatbot for Legal Assistance in Ecuadorian Law"
+  },
+  "processed_at": "2026-12-12T14:36:01+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b21eda98b0ba",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

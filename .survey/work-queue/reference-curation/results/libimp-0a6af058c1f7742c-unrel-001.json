@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0a6af058c1f7742c-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1080/10589759.2026.2665290",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1080/10589759.2026.2665290",
+    "identity_tokens": [
+      "DOI:10.1080/10589759.2026.2665290"
+    ],
+    "reason": "タイトルが表面欠陥セグメンテーション向けCNN-Transformer効率ネットワーク『MDRNet』という外観検査応用を明示しており、LLM推論システムの対象範囲外であるため。",
+    "first_checked_at": "2026-12-12T14:35:53+00:00",
+    "last_checked_at": "2026-12-12T14:35:53+00:00",
+    "linked_from": [],
+    "title": "MDRNet: efficient surface defect segmentation network based on CNN and Transformer"
+  },
+  "processed_at": "2026-12-12T14:35:53+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0a6af058c1f7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
