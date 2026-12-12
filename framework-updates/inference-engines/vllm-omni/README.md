@@ -14,6 +14,12 @@ vLLM-Omniの主要な機能・性能更新を継続的に記録する集約ペ�
 
 ## 主要更新
 
+### 2026-12-12 — vLLM-Omni v0.35.0rc1（公開候補版）
+
+- v0.35.0の最初のrelease candidate。upstreamのvLLM 0.35.0へ整合する（#11874）。pre-releaseであり、公式にproduction useは推奨されていない。PyPIで `vllm-omni==0.35.0rc1` として公開済み。
+- **Vidu S3**: refiner向けのopt-in CUDA graph対応、refinerのaudio token複製、SM90 INT8 GEMMとopt-in W8A8 FP8 linear経路を追加（#11975、#11973）。release noteに条件付きの速度数値はなく、倍率は記録しない。
+- [公式release](https://github.com/vllm-project/vllm-omni/releases/tag/v0.35.0rc1)
+
 ### 2026-11-22 — vLLM-Omni v0.34.0（正式版）
 
 - v0.34.0rc1からの正式版。vLLM 0.34.0へrebaseし、autoregressive / generation stageはModel Runner V2へ移行。776件のPR（185名、うち初回61名）。

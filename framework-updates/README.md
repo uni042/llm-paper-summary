@@ -69,9 +69,15 @@
 
 ## 最新更新
 
-### 2026-12-12 — llama.cpp開発ビルド b13190まで／GPT-6.3 Astra
+### 2026-12-13 — ExLlamaV3 v1.7.3／vLLM-Omni v0.35.0rc1
 
-- **llama.cpp開発ビルド b13155〜b13190（2026-12-11 UTC）**: VulkanのLIGHTNING_INDEXERをFP16非対応deviceへ対応させ1次元k_tile化でRADV比2〜3倍（条件付き値）、RPC serverでcustom opを実行しないsecurity / crash修正、ggml-cpuのRVVによるF16 / F8_E4M3 dot product、DSpark Spark 2.5 model対応、macOS x64 release build廃止等。いずれもpre-releaseで、正式版はv1.1.1のまま。[llama.cpp](inference-engines/llama-cpp/)
+- **ExLlamaV3 v1.7.3（正式版、2026-12-12 UTC）**: 新モデル対応（Nanbeige、SenseNova Loop）、n-gram embedding向けsysmem cacheとQSA / DSA cacheのsysmem offloading、MLA model cache（GLM-5.3等）のVRAM使用量削減、dynamic draft sizing改善、RTX 3090のprefill regression修正。条件付きの速度数値は公表されていない。[ExLlama](inference-engines/exllama/)
+- **vLLM-Omni v0.35.0rc1（公開候補版、2026-12-12 UTC）**: vLLM 0.35.0へ整合する最初のRC（pre-release、production useは公式に非推奨）。Vidu S3でrefiner向けopt-in CUDA graph、SM90 INT8 GEMM、opt-in W8A8 FP8 linear経路を追加。[vLLM-Omni](inference-engines/vllm-omni/)
+- その他の監視対象フレームワーク（vLLM v0.35.0 / SGLang v1.0.0 / TensorRT-LLM正式版v1.3.0（1.4系はrc6まででrcのみ） / TensorRT Edge-LLM v0.12.1 / llama.cpp（GitHub releases APIで確認できる最新のpre-releaseはb13171（2026-12-11 UTC）で、本期間に新規releaseなし。詳細はresult.jsonのsummary参照） / Ollama v0.40.22 / LightLLM v1.2.0 / LMDeploy v0.18.0 / MLX v0.32.5・MLX-LM v0.32.2 / ROCm / DeepSpeed v0.20.3 / Megatron系 / torchtitan / HF Transformers）と、収録済みLLM系列（Qwen / DeepSeek / Gemma / Llama / Mistral / GLM / Kimi / MiniMax / Phi / Nemotron（nvidia） / Claude / Gemini / Grok / MiniCPM / StepFun / Liquid AI / Meta Muse / Recursive / OpenAI GPT）に重要更新なし。新規系列候補としてThinking MachinesのInkling 2 Mini Base（base checkpointの新規公開）があったが、llm-releases/ に同系列ページがないため今回は記録せず、判断事項として親runへ上げた。
+
+### 2026-12-12 — llama.cpp開発ビルド b13171まで／GPT-6.3 Astra
+
+- **llama.cpp開発ビルド b13155〜b13171（2026-12-11 UTC）**: VulkanのLIGHTNING_INDEXERをFP16非対応deviceへ対応させ1次元k_tile化でRADV比2〜3倍（条件付き値）、RPC serverでcustom opを実行しないsecurity / crash修正、ggml-cpuのRVVによるF16 / F8_E4M3 dot product。いずれもpre-releaseで、正式版はv1.1.1のまま。（2026-12-13訂正: 初版の b13190 までの範囲と b13173以降帰属の変更は一次情報で確認できず取り消した。詳細は llama.cpp ページの訂正注記。）[llama.cpp](inference-engines/llama-cpp/)
 - **モデル新規公開1件**: GPT-6.3 Astra（2026-12-11、OpenAI、GPT-6世代の新flagship。音声・動画の直接知覚、persistent mode、API価格据え置き）。詳細はLLMリリース一覧側（llm-releases/openai-gpt.md）。あわせてOpenAI APIではGPT-5系（gpt-5 / mini / nano / pro）とo3系（o3 / o3-pro）が2026-12-11にshutdownした（推奨移行先はgpt-6.2-sol等）。その他の監視対象フレームワーク（vLLM v0.35.0 / SGLang v1.0.0 / TensorRT-LLM正式版v1.3.0（1.4系はrcのみ） / TensorRT Edge-LLM / Ollama v0.40.22 / ExLlamaV3 v1.7.2 / LightLLM / LMDeploy v0.18.0 / MLX・MLX-LM / ROCm / DeepSpeed / Megatron系 / torchtitan / HF Transformers）と、収録済みLLM系列（Qwen / DeepSeek / Gemma / Llama / Mistral / GLM / Kimi / MiniMax / Phi / Nemotron（nvidia） / Claude / Gemini / Grok / MiniCPM / StepFun / Liquid AI / Meta Muse / Recursive）に重要更新なし。Gemini APIのGemini 4向けcache書込み課金（2027-01-12開始予定の予告）は実施前の料金予告のため記録対象外とした。
 
 ### 2026-12-11 — llama.cpp開発ビルド b13154まで／ExLlamaV3 v1.7.2／Gemini Transcribe 1

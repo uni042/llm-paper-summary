@@ -26,6 +26,13 @@ ExLlamaV2には期間内の本質的更新がなく、後継のExLlamaV3を同�
 
 固定的に「このlayerは全部CPU」と決めるのではなく、GPU memory残量や利用状況に合わせて一部expert・cacheをCPUへ移すため、VRAM容量とPCIe / CPU RAM bandwidthのtrade-offを細かく調整できる。
 
+## 2026-12-13 — ExLlamaV3 v1.7.3（正式版）
+
+- **新モデル対応**: Nanbeige（NanbeigeForCausalLM）とSenseNova Loop（SenseNovaLoopForConditionalGeneration）。
+- **cacheのsysmem（CPU RAM）退避を拡張**: n-gram embedding向けのsysmem cache（Windowsでは既定で有効）と、QSA / DSA cache（Qwen4、DeepSeek-V4.1等）のsysmem offloadingを追加。あわせてMLA model cache（GLM-5.3等）のVRAM使用量を削減した。
+- **投機的デコード**: dynamic draft sizing（draft量の動的調整）を改善。RTX 3090のprefill regression修正、その他最適化・bugfix・QoL改善を含む。release noteに条件付きの速度数値はなく、倍率は記録しない。breaking changeの明記なし。
+- [公式release](https://github.com/turboderp-org/exllamav3/releases/tag/v1.7.3)
+
 ## 2026-12-10 — ExLlamaV3 v1.7.2（正式版）
 
 - **looped model（Inkling-2）向けDFlash2対応**: 投機的デコードのdraft方式DFlash2を、looped modelで使えるようにした。
