@@ -508,6 +508,10 @@ GPUメモリに収まらないLLMを動かすため、主に**model weightやMoE
   実装：✓ ・ リポジトリ内被引用：2  
   プリフィル計算中の余剰HBM帯域で次層KVを先読みし、512MB〜1GB級M3Dオンチップメモリへ保持して、長文デコードのKV転送待ちを隠すハードウェア・スケジューラ協調方式。
 
+- **2025-07 · [A Satellite-Ground Synergistic Large Vision-Language Model System for Earth Observation](2025-2507.05731-a-satellite-ground-synergistic-large-vision-language-model-system-for-ea.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  衛星の小型モデルと地上の大型モデルを、信頼度による振り分けと注意に基づく送信前圧縮で協調させるSpaceVerseを提案し、精度を平均31.2%上げながら遅延を51.2%削減した。
+
 - **2025-04 · [RAGDoll: Efficient Offloading-based Online RAG System on a Single GPU](2025-2504.15302-ragdoll-efficient-offloading-based-online-rag-system-on-a-single-gpu.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   RAGDollは、検索拡張生成（retrieval-augmented generation; RAG）を単一GPUと限られたメモリで運用するとき、検索側とLLM生成側を個別に最適化するだけでは全体の待ち時間が短くならない問題を扱う。さらに、先読み転送を計算と重ね、事前の性能測定と実行時の待ち行列長からバッチサイズを切り替える。
@@ -523,10 +527,6 @@ GPUメモリに収まらないLLMを動かすため、主に**model weightやMoE
 - **2025-07 · [SLIM: A Heterogeneous Accelerator for Edge Inference of Sparse Large Language Model via Adaptive Thresholding](2025-2507.09201-slim-near-storage-pim-sparse-edge-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   適応しきい値で活性FFNニューロンだけを読み、3D NAND近傍処理とDRAM内処理を統合してエッジLLMのPCIe重量転送を回避する。
-
-- **2025-07 · [A Satellite-Ground Synergistic Large Vision-Language Model System for Earth Observation](2025-2507.05731-a-satellite-ground-synergistic-large-vision-language-model-system-for-ea.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  衛星の小型モデルと地上の大型モデルを、信頼度による振り分けと注意に基づく送信前圧縮で協調させるSpaceVerseを提案し、精度を平均31.2%上げながら遅延を51.2%削減した。
 
 - **2025-04 · [MOM: Memory-Efficient Offloaded Mini-Sequence Inference for Long Context Language Models](2025-2504.12526-mom-memory-efficient-offloaded-mini-sequence-inference-for-long-context-.md)**  
   実装：[✓](https://github.com/TianyiZhu877/MOM) ・ リポジトリ内被引用：1  
@@ -629,7 +629,7 @@ GPUメモリに収まらないLLMを動かすため、主に**model weightやMoE
 ### 4年前（2023-01〜2023-12）
 
 - **2023-03 · [FlexGen: High-Throughput Generative Inference of Large Language Models with a Single GPU](2023-2303.06865-flexgen-high-throughput-generative-inference-of-large-language-models-with-a-single-gpu.md)**  
-  実装：[✓](https://github.com/FMInference/FlexGen) ・ リポジトリ内被引用：590  
+  実装：[✓](https://github.com/FMInference/FlexGen) ・ リポジトリ内被引用：591  
   FlexGenは巨大LLMの重み・中間活性・KVキャッシュをGPU・CPU・SSDへ分け、計算順序とバッチでI/Oを使い回して単一GPUの生成スループットを高める。
 
 - **2023-12 · [PowerInfer: Fast Large Language Model Serving with a Consumer-grade GPU](2023-2312.12456-powerinfer.md)**  

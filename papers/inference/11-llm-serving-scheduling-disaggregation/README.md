@@ -2603,11 +2603,11 @@
 ### 3年前（2024-01〜2024-12）
 
 - **2024-07 · [DistServe: Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving](2024-2401.09670-distserve-disaggregating-prefill-decoding-goodput.md)**  
-  実装：[✓](https://github.com/LLMServe/DistServe) ・ リポジトリ内被引用：810  
+  実装：[✓](https://github.com/LLMServe/DistServe) ・ リポジトリ内被引用：811  
   DistServeは、二段階を異なるGPU群へ分離し、事前入力処理側と逐次復号側の装置配分、モデル並列化、要求の束ね方を独立に決める。OSDI 2024の論文は、四ノード・計32台のA100 80GBを用い、OPT-13B、OPT-66B、OPT-175Bと三種のアプリケーションを評価した。
 
 - **2024-03 · [Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve](2024-2403.02310-sarathi-serve-chunked-prefills-stall-free-scheduling.md)**  
-  実装：[✓](https://github.com/microsoft/sarathi-serve) ・ リポジトリ内被引用：638  
+  実装：[✓](https://github.com/microsoft/sarathi-serve) ・ リポジトリ内被引用：639  
   本論文の重要な点は、単純に事前入力を分割するだけでなく、デコードと事前入力を同じ反復へ混ぜるスケジューリング規則、反復あたりの総トークン予算、パイプライン並列化での仕事量の均等化を一体で設計したことである。
 
 - **2024-03 · [Cost-Efficient Large Language Model Serving for Multi-turn Conversations with CachedAttention](2024-2403.19708-cachedattention-multi-turn-conversation-serving.md)**  
@@ -2914,6 +2914,10 @@
   実装：[✓](https://github.com/wjw136/PrivacyRestore) ・ リポジトリ内被引用：1  
   クライアントで機微スパンを削除し単一ノイズ付きメタベクトル経由でサーバの共通上位K注意ヘッドをステアリング復元することで定数プライバシー予算2εと元速度の64〜78%を両立するPrivacyRestore。
 
+- **2024-02 · [LoraRetriever: Input-Aware LoRA Retrieval and Composition for Mixed Tasks in the Wild](2024-2402.09997-loraretriever-input-aware-lora-retrieval-and-composition-for-mixed-tasks.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  動的に増減するLoRAプールから入力プロンプトに応じて上位k個のLoRAを指示付き埋め込み検索器で動的に選択し、Mixture/融合統合とLoRAマッピング行列による異種バッチ一括推論で混在タスクの精度とスループットを両立するLoraRetriever。
+
 - **2024-11 · [Xinference: Making Large Model Serving Easy](2024-41bad074b1b0-xinference-making-large-model-serving-easy.md)**  
   実装：[✓](https://github.com/xorbitsai/inference) ・ リポジトリ内被引用：0  
   コード記述なしの起動と全ライフサイクル管理、複数推論エンジン統合、アクター方式の複製管理と自前の継続バッチングで、素のエンジン比3.64%以内の損失と16複製までのほぼ線形な拡張を両立する大規模モデルサービング基盤Xinference。
@@ -2974,10 +2978,6 @@
   実装：✓ ・ リポジトリ内被引用：0  
   1兆パラメータ級モデルを科学研究へ提供する基盤について、答えだけではない埋め込みや中間表現へのアクセスを含む三つの推論形態と八つの課題群を整理し、柔軟さと効率を両立する基盤への投資を提言する調査と将来像。
 
-- **2024-02 · [LoraRetriever: Input-Aware LoRA Retrieval and Composition for Mixed Tasks in the Wild](2024-2402.09997-loraretriever-input-aware-lora-retrieval-and-composition-for-mixed-tasks.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  動的に増減するLoRAプールから入力プロンプトに応じて上位k個のLoRAを指示付き埋め込み検索器で動的に選択し、Mixture/融合統合とLoRAマッピング行列による異種バッチ一括推論で混在タスクの精度とスループットを両立するLoraRetriever。
-
 - **2024-01 · [OTAS: An Elastic Transformer Serving System via Token Adaptation](2024-2401.05031-otas-an-elastic-transformer-serving-system-via-token-adaptation.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   モデル版を増やさず、プロンプトトークンの追加と冗長トークンの統合で精度と速度を1モデルのまま調整するトークン適応と、SLOが似たクエリの選択的バッチング、効用最大化の動的計画法を組み合わせた弾力的トランスフォーマーサービング方式。
@@ -2985,15 +2985,15 @@
 ### 4年前（2023-01〜2023-12）
 
 - **2023-09 · [Efficient Memory Management for Large Language Model Serving with PagedAttention](2023-2309.06180-vllm-pagedattention-efficient-memory-management.md)**  
-  実装：[✓](https://github.com/vllm-project/vllm) ・ リポジトリ内被引用：2233  
+  実装：[✓](https://github.com/vllm-project/vllm) ・ リポジトリ内被引用：2235  
   vLLMは、要求ごとに大きな連続領域を予約していたKVキャッシュを固定長ブロックへ分解し、論理的な並びとGPU上の物理配置を分離する。必要なブロックだけ動的に割り当て、同じ接頭辞のKVを共有することで、限られたGPUメモリへより多くの要求を同時に載せる。
 
 - **2023-12 · [SGLang: Efficient Execution of Structured Language Model Programs](2023-2312.07104-sglang-efficient-execution-structured-language-model-programs.md)**  
-  実装：[✓](https://github.com/sgl-project/sglang) ・ リポジトリ内被引用：1009  
+  実装：[✓](https://github.com/sgl-project/sglang) ・ リポジトリ内被引用：1010  
   複数のLLM呼び出しや条件分岐をランタイムが1つのプログラムとして理解し、共有接頭辞のKV再利用・並列実行・構造化出力生成をまとめて効率化する推論システム。
 
 - **2023-11 · [Splitwise: Efficient Generative LLM Inference Using Phase Splitting](2023-2311.18677-splitwise-efficient-generative-llm-inference-phase-splitting.md)**  
-  実装：[✓](https://github.com/Mutinifni/splitwise-sim) ・ リポジトリ内被引用：678  
+  実装：[✓](https://github.com/Mutinifni/splitwise-sim) ・ リポジトリ内被引用：679  
   プリフィルとデコードを別の計算機群へ分け、それぞれに向くGPU世代・電力設定・台数を使い分けて、クラスタ全体のスループット・コスト・消費電力を改善するサービング設計。
 
 - **2023-08 · [SARATHI: Efficient LLM Inference by Piggybacking Decodes with Chunked Prefills](2023-2308.16369-sarathi.md)**  
@@ -3021,7 +3021,7 @@
   Pensieveは、会話型の大規模言語モデルを複数往復にわたって提供するとき、前回までの履歴を毎回最初から入力処理する重複計算を減らす状態保持型の推論提供システムである。
 
 - **2023-10 · [Punica: Multi-Tenant LoRA Serving](2023-2310.18547-punica-multitenant-lora-serving.md)**  
-  実装：[✓](https://github.com/punica-ai/punica) ・ リポジトリ内被引用：74  
+  実装：[✓](https://github.com/punica-ai/punica) ・ リポジトリ内被引用：75  
   異なるLoRAアダプタの要求をSGMVカーネルで同一バッチ処理し、基盤LLMを共有したまま多テナント推論を集約するサービング基盤。固定GPU資源で最大12倍のスループットを報告。
 
 - **2023-12 · [Towards Efficient Generative Large Language Model Serving: A Survey from Algorithms to Systems](2023-2312.15234-towards-efficient-generative-large-language-model-serving-a-survey-from-.md)**  
@@ -3079,7 +3079,7 @@
 ### 5年前（2022-01〜2022-12）
 
 - **2022-07 · [Orca: A Distributed Serving System for Transformer-Based Generative Models](2022-osdi22-orca-iteration-level-scheduling-selective-batching.md)**  
-  実装：✓ ・ リポジトリ内被引用：814  
+  実装：✓ ・ リポジトリ内被引用：815  
   出力トークンを1個生成するたびにスケジューラへ制御を戻し、終わった要求を外して新着要求を追加する。さらに、長さの違う要求を同じバッチで処理できるよう、注意機構だけを要求ごとに分け、それ以外の演算はトークン単位でまとめて実行する分散LLMサービングシステム。
 
 - **2022-11 · [Efficiently Scaling Transformer Inference](2022-2211.05102-efficiently-scaling-transformer-inference.md)**  
