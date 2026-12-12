@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "APEX-Q: Arbitrary-dimension Product-EXtension Quantization for Accelerated LLM Deployment (Student Abstract)",
+      "source_url": "https://doi.org/10.36227/techrxiv.176157881.11572886/v1",
+      "year": 2026,
+      "published": "2026-03-14",
+      "venue": "AAAI Conference on Artificial Intelligence",
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "We present APEX-Q, a flexible product quantization framework for compressing large language models. Unlike prior multi-codebook quantization methods with fixed partitions, APEX-Q supports arbitrary-dimensional tensor quantization, better capturing weight redundancy. It achieves performance on par with 4-bit and 8-bit baselines, enables post-training quantization without retraining, and reveals key trade-offs across subvector dimensions, codebook sizes, and hardware efficiency. APEX-Q thus provides a unified, hardware-friendly approach to scalable LLM deployment.",
+      "identifiers": [
+        "SemanticScholar:9103ee0dd78c4f304e951268b744024d23d64b85"
+      ],
+      "semantic_scholar_id": "9103ee0dd78c4f304e951268b744024d23d64b85",
+      "doi": "10.36227/techrxiv.176157881.11572886/v1",
+      "canonical_id": "DOI:10.36227/techrxiv.176157881.11572886/v1",
+      "authors": [
+        "Yian Wang",
+        "Ye Qiao",
+        "Si-Tao Huang",
+        "Hyoukjun Kwon"
+      ],
+      "priority": 104,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 104,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 273,
+        "matched_prestigious_venue": null
+      },
+      "reason": "APEX-Q presents a product-quantization framework for LLM compression with arbitrary-dimensional subvector partitions instead of fixed PQ partitions, matching 4-bit and 8-bit baselines as post-training quantization without retraining and analysing codebook-size versus hardware-efficiency trade-offs; this is a direct quantization-for-LLM-deployment contribution.",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    },
+    {
+      "title": "The State Is Not the Bottleneck: A Paged-State Gated-DeltaNet Tile on a Tri-Mode Multicast Mesh, Bit-Exact from RTL to Silicon",
+      "source_url": "https://arxiv.org/abs/2611.18422",
+      "year": 2026,
+      "published": "2026-11-13",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Linear-attention language models replace a growing key-value cache with a fixed-size recurrent state. On an edge field-programmable gate array (FPGA), this state can exceed the on-chip memory and must be paged every token. Our decode tile computes one recurrent layer of a 369-million-parameter hybrid Gated DeltaNet model on an Agilex 5 FPGA. Paging is 7.7% of the model's calculated memory traffic with a bfloat16 vocabulary projection. We measured the tile at 75 MHz with trained weights and protocol-compliant LPDDR4 bursts. With 8-beat bursts, the layer takes 11.32 ms per token, excluding input and output transfers. The state phase (state update and paging) takes 13% of this time. Paging alone takes 6.1% to 8.0%. With 64-beat bursts, the layer takes 7.28 ms, and paging alone takes at most 5.4%. On this memory path, the matrix-vector products and the remaining arithmetic each take longer than the state phase. On the board, each of the 18 recurrent layers runs separately. The outputs and 16-bit state pages equal a bit-accurate fixed-point reference for 7,613 layer-tokens with distinct inputs. In software, with this arithmetic in all recurrent layers, the model answers 289 of 360 three-option questions correctly, as with fp32. Its final hidden vector deviates from fp32 by a median relative error of 12.6% at positions 1,025 to 1,344 (ten prompts). Most of it comes from state pages rounding ties upward. Attention layers and the vocabulary projection are not built. The tile is a node of a tri-mode multicast mesh, tested only with synthetic stimuli.",
+      "identifiers": [
+        "SemanticScholar:b1365a65bef19a730a81c9afaff331f4fe3bd25f"
+      ],
+      "semantic_scholar_id": "b1365a65bef19a730a81c9afaff331f4fe3bd25f",
+      "canonical_id": "arXiv:2611.18422",
+      "arxiv_id": "2611.18422",
+      "authors": [
+        "Cong Xu",
+        "Ravi Sankar"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 29,
+        "matched_prestigious_venue": null
+      },
+      "reason": "The abstract reports a silicon-measured FPGA decode tile for a 369M hybrid Gated DeltaNet model: the fixed recurrent state is paged to LPDDR4 every token, paging is measured at 5.4-8.0% of per-token time across burst lengths, and outputs are bit-exact over 7,613 layer-tokens; this is a direct on-device LLM inference and state-memory contribution.",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-c1f235caf449",
+    "round": "libimp-c1f235caf449bf33-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 2,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-c1f235caf449bf33-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-c1f235caf449bf33-pre01.json",
+    "receipt": "sha256:06bcba6d7d02d204d5381ae93798aa112540b8ee36e5afc1ce13e9db7145e27d"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-c1f235caf449",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "PENSA: A Spatial Accelerator for BitNet b1.58 Inference on an HBM-equipped AMD Alveo FPGA",
+      "source_url": "https://arxiv.org/abs/2611.10648",
+      "year": 2026,
+      "published": "2026-11-07",
+      "venue": null,
+      "citation_count": 3,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Ternary large language models (tLLMs) replace general multiplication in dominant linear layers with sign-controlled accumulation, shifting hardware bottlenecks toward packed-weight delivery, reduction, and operator occupancy. PENSA is an end-to-end FPGA accelerator for the BitNet b1.58 2B4T model on an AMD Alveo U50. Two row-partitioned ternary matrix engines consume packed TQ1_0 weights from eight independent high-bandwidth memory (HBM) pseudo-channels, each processing 1,280 ternary weights per cycle through sign selection and integer reduction. The sequencer, attention, and vocabulary-projection units remain resident on the FPGA, while two-stream interleaved scheduling overlaps sequences across the persistent pipeline to form the Penta-Unit. At 104.1~MHz, PENSA achieves 58.09 tok/s at context 128 and 24.60 tok/s at context 2048, corresponding to 2.14-3.14$\\times$ the throughput of a same-model Xeon E-2356G baseline. The resulting system demonstrates end-to-end FPGA execution of 2B-scale BitNet topology without modifying its model structure.",
+      "identifiers": [
+        "SemanticScholar:d23f210ad3b367a5ddae81a152e13bf190ef30a0"
+      ],
+      "semantic_scholar_id": "d23f210ad3b367a5ddae81a152e13bf190ef30a0",
+      "canonical_id": "arXiv:2611.10648",
+      "arxiv_id": "2611.10648",
+      "authors": [
+        "Karthikeyan B. Kalyanasundaram",
+        "I. Maksymov",
+        "Philip H. W. Leong"
+      ],
+      "priority": 103,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 3,
+        "citation_count": 3,
+        "total": 103,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 35,
+        "matched_prestigious_venue": null
+      },
+      "reason": "PENSAはBitNet b1.58 2B4Tの三値LLM推論をAMD Alveo U50 FPGA上で完結させる空間アクセラレータで、パック済みTQ1_0重みを8つのHBM擬似チャネルから供給し符号選択と整数リダクションで線形層を実行し、注意と語彙射影もオンチップに常駐させる。58.09 tok/s等の実測スループットを示す推論ハードウェアそのものの貢献であり、LLM推論システムに直接該当する。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-2b090e829f7f",
+    "round": "libimp-2b090e829f7fc7e5-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-2b090e829f7fc7e5-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-2b090e829f7fc7e5-pre01.json",
+    "receipt": "sha256:5c65da782e8636866c5c958f4da8b3bcfe1458e2d3cd119eb6483bc42446b52d"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-2b090e829f7f",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261212-c1A-r01::provider-gap",
+  "reference_main_sha": "00696e376f6a826511e9c9573d652e12be611eff",
+  "record_count": 1,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2603.06123",
+      "identity_tokens": [
+        "arXiv:2603.06123"
+      ],
+      "title": "Diffusion Language Models Are Natively Length-Aware",
+      "reason": "拡散言語モデルが固定長窓で不要なdenoising計算を浪費する問題に対し、潜在プロンプト表現から必要出力長を推定して文脈を動的に切り取るzero-shot機構を提案し、生成推論の計算浪費削減へ直接寄与するため。",
+      "source_url": "https://arxiv.org/abs/2603.06123",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-12T13:00:00+09:00",
+      "last_checked_at": "2026-12-12T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 433
+    }
+  ],
+  "parent_run_key": "muse-20261212-c1A-r01",
+  "chunk_index": 2,
+  "chunk_count": 3,
+  "source_record_count": 50,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261212-1300-muse-c1A-r01--chunk-0002-of-0003.json",
+  "provider_gap_ids": [
+    "arXiv:2603.06123"
+  ]
+}
