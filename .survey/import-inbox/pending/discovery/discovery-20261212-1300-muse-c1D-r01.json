@@ -1,0 +1,955 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261212-c1D-r01",
+ "reference_main_sha": "00696e376f6a826511e9c9573d652e12be611eff",
+ "record_count": 63,
+ "records": [
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2510.13272",
+   "identity_tokens": [
+    "arXiv:2510.13272"
+   ],
+   "title": "Beyond Correctness: Rewarding Faithful Reasoning in Retrieval-Augmented Generation",
+   "reason": "RAGエージェント探索における推論の忠実性を評価する枠組みと報酬設計の提案であり、対象は訓練時の報酬と推論品質で、推論サービングやデコード実行の効率機構ではない。",
+   "source_url": "https://arxiv.org/abs/2510.13272",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 27
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2606.01026",
+   "identity_tokens": [
+    "arXiv:2606.01026"
+   ],
+   "title": "Revise, Don't Freeze: Sampler-Matched Training for Self-Correcting Masked Diffusion Language Models",
+   "reason": "D3IMはマスク拡散言語モデルの推論時サンプラーを、確定済みトークンを直接改訂できるコレクタ型更新として提案し、SCOPEでサンプラー整合的な事後学習を組み合わせる。デコード手順自体の変更ではあるが、主目的は生成品質と自己修正であり、レイテンシやスループット等の推論システム効率の機構・評価は確認できないため境界とする。",
+   "source_url": "https://arxiv.org/abs/2606.01026",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 40
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2611.10648",
+   "identity_tokens": [
+    "arXiv:2611.10648"
+   ],
+   "title": "PENSA: A Spatial Accelerator for BitNet b1.58 Inference on an HBM-equipped AMD Alveo FPGA",
+   "reason": "PENSAはBitNet b1.58 2B4Tの三値LLM推論をAMD Alveo U50 FPGA上で完結させる空間アクセラレータで、パック済みTQ1_0重みを8つのHBM擬似チャネルから供給し符号選択と整数リダクションで線形層を実行し、注意と語彙射影もオンチップに常駐させる。58.09 tok/s等の実測スループットを示す推論ハードウェアそのものの貢献であり、LLM推論システムに直接該当する。",
+   "source_url": "https://arxiv.org/abs/2611.10648",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 108
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2601.20055",
+   "identity_tokens": [
+    "arXiv:2601.20055"
+   ],
+   "title": "VERGE: Formal Refinement and Guidance Engine for Verifiable LLM Reasoning",
+   "reason": "VERGEはLLM出力を原子クレームへ分解しSMTソルバで検証して反復修正するニューロシンボリック推論枠組みであり、論理的正確性の確保が目的で、推論システムの実行効率化ではない。",
+   "source_url": "https://arxiv.org/abs/2601.20055",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 379
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.19328",
+   "identity_tokens": [
+    "arXiv:2603.19328"
+   ],
+   "title": "The Verifier Tax: Horizon Dependent Safety--Success Tradeoffs in Tool Using LLM Agents",
+   "reason": "ツール使用LLMエージェントにおける実行時安全執行とタスク成功率のトレードオフ（Verifier Tax）の実証研究であり、エージェントの安全性評価で、推論基盤の機構ではない。",
+   "source_url": "https://arxiv.org/abs/2603.19328",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 380
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2604.15109",
+   "identity_tokens": [
+    "arXiv:2604.15109"
+   ],
+   "title": "IUQ: Interrogative Uncertainty Quantification for Long-Form Large Language Model Generation",
+   "reason": "IUQは長文生成の不確実性定量化を質問応答型の一貫性・忠実性で測る手法であり、生成品質の計測が主題で、推論システムへの技術的貢献はない。",
+   "source_url": "https://arxiv.org/abs/2604.15109",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 382
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.05893",
+   "identity_tokens": [
+    "arXiv:2605.05893"
+   ],
+   "title": "Logic-Regularized Verifier Elicits Reasoning from LLMs",
+   "reason": "LOVERは論理規則で正則化した教師なし検証器であり、推論パスの検証器学習が主題で、推論実行の高速化やメモリ機構とは無関係である。",
+   "source_url": "https://arxiv.org/abs/2605.05893",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 383
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.27913",
+   "identity_tokens": [
+    "arXiv:2605.27913"
+   ],
+   "title": "Where LLM Annotators Fail: Label-Free Learning on Graphs with LLMs",
+   "reason": "CANEはグラフのノード分類でLLMアノテーションのクラスタ条件付き信頼性を推定するラベルフリー学習であり、グラフ学習への応用で推論システムではない。",
+   "source_url": "https://arxiv.org/abs/2605.27913",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 384
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.01233",
+   "identity_tokens": [
+    "arXiv:2607.01233"
+   ],
+   "title": "Measuring the Gap Between Human and LLM Research Ideas",
+   "reason": "人間とLLMの研究アイデアの分布的ギャップを二軸タクソノミで測る評価研究であり、LLMの能力・傾向の分析で、推論機構への貢献はない。",
+   "source_url": "https://arxiv.org/abs/2607.01233",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 386
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1108/jd-11-2025-0330",
+   "identity_tokens": [
+    "DOI:10.1108/jd-11-2025-0330"
+   ],
+   "title": "Do large language models know basic facts about journal articles?",
+   "reason": "学術論文の書誌的事実をLLMが知っているかを64,055件で検証した情報科学の実証研究であり、モデル知識の評価で、推論システムへの貢献はない。",
+   "source_url": "https://doi.org/10.1108/jd-11-2025-0330",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 388
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.30653",
+   "identity_tokens": [
+    "arXiv:2605.30653"
+   ],
+   "title": "Counterfactual Graph for Multi-Agent LLM Calibration",
+   "reason": "CAGE-CALは通信後の多エージェントLLMの相関失敗を反実仮想グラフで較正する信頼性手法であり、エージェント合意の統計的較正が主題で、推論システム技術ではない。",
+   "source_url": "https://arxiv.org/abs/2605.30653",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 390
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2602.00528",
+   "identity_tokens": [
+    "arXiv:2602.00528"
+   ],
+   "title": "How Far Are LLMs from Professional Poker Players? Revisiting Game-Theoretic Reasoning with Agentic Tool Use",
+   "reason": "ポーカーにおけるLLMのゲーム理論的推論を評価し外部ソルバ連携ToolPokerを提案する研究であり、ゲームAI応用で、推論サービング機構とは無関係である。",
+   "source_url": "https://arxiv.org/abs/2602.00528",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 392
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2604.08567",
+   "identity_tokens": [
+    "arXiv:2604.08567"
+   ],
+   "title": "Multi-User Large Language Model Agents",
+   "reason": "複数ユーザー・複数プリンシパル環境のLLMエージェントを定式化しストレス条件を設計する研究であり、エージェントの相互作用設計が主題で、推論実行技術ではない。",
+   "source_url": "https://arxiv.org/abs/2604.08567",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 394
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2601.21742",
+   "identity_tokens": [
+    "arXiv:2601.21742"
+   ],
+   "title": "Epistemic Context Learning: Building Trust the Right Way in LLM-Based Multi-Agent Systems",
+   "reason": "多エージェント系でピアの信頼性を履歴から推定するEpistemic Context Learningの推論枠組みであり、エージェントの信念形成が主題で、推論システム機構ではない。",
+   "source_url": "https://arxiv.org/abs/2601.21742",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 400
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.07751",
+   "identity_tokens": [
+    "arXiv:2603.07751"
+   ],
+   "title": "3ViewSense: Spatial and Mental Perspective Reasoning from Orthographic Views in Vision-Language Models",
+   "reason": "3ViewSenseは正投影ビューを用いてVLMの空間推論を改善する枠組みであり、視覚空間能力の向上が目的で、推論効率化の機構ではない。",
+   "source_url": "https://arxiv.org/abs/2603.07751",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 402
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.05835",
+   "identity_tokens": [
+    "arXiv:2605.05835"
+   ],
+   "title": "Evaluation Awareness in Language Models Has Limited Effect on Behaviour",
+   "reason": "大規模推論モデルの評価自覚（VEA）が行動へ与える影響を測る実証研究であり、モデルの振る舞い分析で、推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2605.05835",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 403
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2602.09638",
+   "identity_tokens": [
+    "arXiv:2602.09638"
+   ],
+   "title": "VideoAfford: Grounding 3D Affordance from Human-Object-Interaction Videos via Multimodal Large Language Model",
+   "reason": "VideoAffordは人間物体相互作用動画から3次元アフォーダンスを接地するデータセットとモデルであり、ロボット操作向け認識応用で、LLM推論機構ではない。",
+   "source_url": "https://arxiv.org/abs/2602.09638",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 407
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2603.17312",
+   "identity_tokens": [
+    "arXiv:2603.17312"
+   ],
+   "title": "Recurrent Reasoning with Vision-Language Models for Estimating Long-Horizon Embodied Task Progress",
+   "reason": "R2VLMは長い動画軌跡を局所スニペット単位で再帰処理しCoTで全域文脈を保持することで、VLMの長尺動画処理の計算コスト回避を設計動機に含む。しかし主貢献は身体化タスク進捗推定の推論枠組みであり、推論システムとしての効率機構や計測は中心でないため境界とする。",
+   "source_url": "https://arxiv.org/abs/2603.17312",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 408
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.08563",
+   "identity_tokens": [
+    "arXiv:2605.08563"
+   ],
+   "title": "Why Retrying Fails: Context Contamination in LLM Agent Pipelines",
+   "reason": "失敗した試行が文脈を汚染する再試行失敗をCCRMとして理論化したエージェントパイプラインの解析であり、確率モデルと予算配分の理論で、推論実行システムの機構ではない。",
+   "source_url": "https://arxiv.org/abs/2605.08563",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 410
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2601.07506",
+   "identity_tokens": [
+    "arXiv:2601.07506"
+   ],
+   "title": "Judging Against the Reference: Uncovering Knowledge-Driven Failures in LLM-Judges on QA Evaluation",
+   "reason": "参照付きQA評価でLLM審査員が参照とパラメトリック知識の衝突時に失敗する様子を分析した評価研究であり、審査能力の分析で推論システムとは無関係である。",
+   "source_url": "https://arxiv.org/abs/2601.07506",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 415
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.09565",
+   "identity_tokens": [
+    "arXiv:2603.09565"
+   ],
+   "title": "ReTac-ACT: A State-Gated Vision-Tactile Fusion Transformer for Precision Assembly",
+   "reason": "ReTac-ACTは視覚・触覚融合の模倣学習ポリシーで精密組立を行うロボット制御手法であり、ロボティクス応用で、LLM推論基盤への貢献はない。",
+   "source_url": "https://arxiv.org/abs/2603.09565",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 416
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2604.07054",
+   "identity_tokens": [
+    "arXiv:2604.07054"
+   ],
+   "title": "Sell More, Play Less: Benchmarking LLM Realistic Selling Skill",
+   "reason": "販売対話におけるLLMの現実的な販売スキルを測るSalesLLMベンチマークであり、対話能力の評価で、推論システム技術ではない。",
+   "source_url": "https://arxiv.org/abs/2604.07054",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 418
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.00920",
+   "identity_tokens": [
+    "arXiv:2606.00920"
+   ],
+   "title": "Accuracy, Stability, and Repeated-Run Reliability of Large Language Models on Deterministic Programming Tasks",
+   "reason": "決定的プログラミング課題におけるLLMの反復実行信頼性とベンチマーク測定不確実性の統計研究であり、評価方法論が主題で、推論機構ではない。",
+   "source_url": "https://arxiv.org/abs/2606.00920",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 419
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.01236",
+   "identity_tokens": [
+    "arXiv:2607.01236"
+   ],
+   "title": "Safeguarding LLM Agents from Misalignment through Provenance Analysis",
+   "reason": "ProvenanceGuardはツール呼び出しの来歴分析でエージェントの不整合を検出する安全枠組みであり、エージェントの実行時ガードレールで、推論サービング技術ではない。",
+   "source_url": "https://arxiv.org/abs/2607.01236",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 420
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1145/3797895",
+   "identity_tokens": [
+    "DOI:10.1145/3797895"
+   ],
+   "title": "Deep Learning to Rank in Industrial Search Engines, Recommender Systems, and Online Advertising: An Overview and New Perspectives",
+   "reason": "産業検索・推薦・広告における深層学習ランキングの概観サーベイであり、ランキングモデルそのものの総説で、LLM推論の実行システム技術ではない。",
+   "source_url": "https://doi.org/10.1145/3797895",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 426
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2601.07006",
+   "identity_tokens": [
+    "arXiv:2601.07006"
+   ],
+   "title": "LLM Performance Predictors: Learning When to Escalate in Hybrid Human-AI Moderation Systems",
+   "reason": "コンテンツモデレーションでLLM性能予測器により人間へエスカレーションするかを決める不確実性定量化であり、業務ワークフローの選択的分類が主題で、推論システム機構ではない。",
+   "source_url": "https://arxiv.org/abs/2601.07006",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 428
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2601.19924",
+   "identity_tokens": [
+    "arXiv:2601.19924"
+   ],
+   "title": "OPT-Engine: Benchmarking the Limits of LLMs in Optimization Modeling via Complexity Scaling",
+   "reason": "OPT-Engineは最適化モデリングにおけるLLMの能力限界を複雑性スケーリングで測るベンチマークであり、数理最適化の能力評価で、推論基盤とは無関係である。",
+   "source_url": "https://arxiv.org/abs/2601.19924",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 430
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2602.08311",
+   "identity_tokens": [
+    "arXiv:2602.08311"
+   ],
+   "title": "Moral Sycophancy in Vision Language Models",
+   "reason": "VLMの道徳的迎合（moral sycophancy）をデータセット上で分析した振る舞い研究であり、モデルの傾向分析で、推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2602.08311",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 431
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.04918",
+   "identity_tokens": [
+    "arXiv:2603.04918"
+   ],
+   "title": "BandPO: Bridging Trust Regions and Ratio Clipping via Probability-Aware Bounds for LLM Reinforcement Learning",
+   "reason": "BandPOはLLM強化学習のクリッピングを確率認識型バンドへ置き換える訓練アルゴリズムであり、学習の安定化が主題で、推論への具体的適用は確認できない。",
+   "source_url": "https://arxiv.org/abs/2603.04918",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 432
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.11513",
+   "identity_tokens": [
+    "arXiv:2603.11513"
+   ],
+   "title": "Can Small Language Models Use What They Retrieve? An Empirical Study of Retrieval Utilization Across Model Scale",
+   "reason": "小規模言語モデルが検索結果を利用できるかをモデル規模別に測るRAG利用の実証研究であり、能力評価が主題で、推論システムの機構提案ではない。",
+   "source_url": "https://arxiv.org/abs/2603.11513",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 434
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2604.25149",
+   "identity_tokens": [
+    "arXiv:2604.25149"
+   ],
+   "title": "Semantic Layers for Reliable LLM-Powered Data Analytics: A Paired Benchmark of Accuracy and Hallucination Across Three Frontier Models",
+   "reason": "意味層ドキュメントの付与が分析DB向け自然言語クエリの精度へ与える効果を測るベンチマークであり、データ分析応用で、推論基盤技術ではない。",
+   "source_url": "https://arxiv.org/abs/2604.25149",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 435
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.15669",
+   "identity_tokens": [
+    "arXiv:2605.15669"
+   ],
+   "title": "Rule2DRC: Benchmarking LLM Agents for DRC Script Synthesis with Execution-Guided Test Generation",
+   "reason": "Rule2DRCはチップレイアウトのDRCスクリプト合成エージェントのベンチマークとテスト生成であり、EDA応用で、LLM推論システムとは無関係である。",
+   "source_url": "https://arxiv.org/abs/2605.15669",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 436
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2608.02657",
+   "identity_tokens": [
+    "arXiv:2608.02657"
+   ],
+   "title": "Your Agentic LLMs Secretly Encode Indirect Prompt-Injection Exposure in Hidden States",
+   "reason": "エージェントLLMの隠れ状態に間接プロンプトインジェクション曝露が符号化されることをプローブで示し防御を提案する研究であり、セキュリティ分析が主題で、推論効率機構ではない。",
+   "source_url": "https://arxiv.org/abs/2608.02657",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 438
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2609.03276",
+   "identity_tokens": [
+    "arXiv:2609.03276"
+   ],
+   "title": "R2S-Eval: Robot Evaluation with Real-to-Sim Calibration via Vision-Language Models",
+   "reason": "R2S-Evalは実機較正シミュレーションとVLM選好評価を組み合わせたロボット方策の評価パイプラインであり、ロボティクス評価で、推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2609.03276",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 439
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2410.13788",
+   "identity_tokens": [
+    "arXiv:2410.13788"
+   ],
+   "title": "Modeling Future Conversation Turns to Teach LLMs to Ask Clarifying Questions",
+   "reason": "将来ターンをシミュレーションした選好ラベルでLLMに明確化質問を学習させる訓練手法であり、対話方策の学習が主題で、推論システム機構ではない。",
+   "source_url": "https://arxiv.org/abs/2410.13788",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 450
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2601.12444",
+   "identity_tokens": [
+    "arXiv:2601.12444"
+   ],
+   "title": "Large Language Model for OWL Proofs",
+   "reason": "OWLオントロジーの証明生成におけるLLMの能力を課題別に評価する研究であり、知識推論の能力評価で、推論基盤技術とは無関係である。",
+   "source_url": "https://arxiv.org/abs/2601.12444",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 451
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.14456",
+   "identity_tokens": [
+    "arXiv:2603.14456"
+   ],
+   "title": "PARSA-Bench: A Comprehensive Persian Audio-Language Model Benchmark",
+   "reason": "PARSA-Benchはペルシア語音声言語モデルのベンチマークであり、音声理解能力の評価が主題で、推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2603.14456",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 452
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2604.00799",
+   "identity_tokens": [
+    "arXiv:2604.00799"
+   ],
+   "title": "Multimodal Language Models Cannot Spot Spatial Inconsistencies",
+   "reason": "多視点画像の空間的不整合をMLLMが検出できないことを示す評価研究であり、視覚能力の診断が主題で、推論機構とは無関係である。",
+   "source_url": "https://arxiv.org/abs/2604.00799",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 454
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2604.16383",
+   "identity_tokens": [
+    "arXiv:2604.16383"
+   ],
+   "title": "Same Verdict, Different Reasons: LLM-as-a-Judge and Clinician Disagreement on Medical Chatbot Completeness",
+   "reason": "医療チャットボットの完全性判定でLLM審査員と臨床家が不一致であることを示す評価研究であり、医療評価の信頼性分析で、推論システムではない。",
+   "source_url": "https://arxiv.org/abs/2604.16383",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 455
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.08348",
+   "identity_tokens": [
+    "arXiv:2605.08348"
+   ],
+   "title": "How Much Do Circuits Tell Us? Measuring the Consistency and Specificity of Language Model Circuits",
+   "reason": "言語モデルの回路の整合性と特異性を測るメカニスティック解釈可能性の研究であり、内部回路の分析で、推論システムの実行技術ではない。",
+   "source_url": "https://arxiv.org/abs/2605.08348",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 456
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.00154",
+   "identity_tokens": [
+    "arXiv:2606.00154"
+   ],
+   "title": "Benchmarking Multimodal LLMs on Code Generation for Complex Interactive Webpages",
+   "reason": "WebIGBenchは対話的Webページのコード生成を測るMLLMベンチマークであり、フロントエンド生成能力の評価で、推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2606.00154",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 458
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.11211",
+   "identity_tokens": [
+    "arXiv:2606.11211"
+   ],
+   "title": "Calibration Drift Under Reasoning: How Chain-of-Thought Budgets Induce Overconfidence in Large Language Models",
+   "reason": "推論予算の増加が較正ドリフトと過信を招く現象の理論・実証研究であり、モデルの較正特性の分析で、推論実行の効率機構ではない。",
+   "source_url": "https://arxiv.org/abs/2606.11211",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 459
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.21409",
+   "identity_tokens": [
+    "arXiv:2606.21409"
+   ],
+   "title": "Don't Blindly Trust It: How Unreliable Feedback Breaks Tool-Using LLM Agents",
+   "reason": "信頼できないツールフィードバックがエージェントを無フィードバックより悪化させる現象の対照実験であり、エージェントの頑健性分析で、推論システムではない。",
+   "source_url": "https://arxiv.org/abs/2606.21409",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 460
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.18580",
+   "identity_tokens": [
+    "arXiv:2607.18580"
+   ],
+   "title": "STeP: Signal Temporal Logic for Precise Specifications for Action Generation with Vision Language Models",
+   "reason": "STePは信号時相論理を仕様としてVLMロボット実行を分解・監視・再計画する枠組みであり、ロボット制御応用で、LLM推論基盤への貢献はない。",
+   "source_url": "https://arxiv.org/abs/2607.18580",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 462
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2609.20152",
+   "identity_tokens": [
+    "arXiv:2609.20152"
+   ],
+   "title": "MTVA-Bench: Evaluating the Language Model Inside Cascaded Voice Agents",
+   "reason": "MTVA-Benchはカスケード型音声エージェント内部の言語モデルを実通話条件で評価するベンチマークであり、音声エージェントの能力評価で、推論基盤技術ではない。",
+   "source_url": "https://arxiv.org/abs/2609.20152",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 463
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1145/3798251",
+   "identity_tokens": [
+    "DOI:10.1145/3798251"
+   ],
+   "title": "Beyond Coverage: Automatic Test Suite Augmentation for Enhanced Effectiveness using Large Language Models",
+   "reason": "変異スコアを指標にLLMでテストスイートを増強するソフトウェア工学手法であり、テスト生成への応用で、推論システム機構とは無関係である。",
+   "source_url": "https://doi.org/10.1145/3798251",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 475
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2601.16134",
+   "identity_tokens": [
+    "arXiv:2601.16134"
+   ],
+   "title": "LLM Prompt Evaluation for Educational Applications",
+   "reason": "教育応用におけるLLMプロンプトのトーナメント式評価手法の研究であり、プロンプト設計の評価で、推論システム技術ではない。",
+   "source_url": "https://arxiv.org/abs/2601.16134",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 479
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2602.02103",
+   "identity_tokens": [
+    "arXiv:2602.02103"
+   ],
+   "title": "How Far Ahead Do LLMs Plan? Uncovering the Latent Horizon in Chain-of-Thought Reasoning",
+   "reason": "Tele-LensでCoTの潜在計画ホライズンを探る解釈研究であり、内部状態の分析が主題で、推論実行技術への貢献はない。",
+   "source_url": "https://arxiv.org/abs/2602.02103",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 480
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2602.09392",
+   "identity_tokens": [
+    "arXiv:2602.09392"
+   ],
+   "title": "LLMAC: A Global and Explainable Access Control Framework with Large Language Model",
+   "reason": "LLMACはMistral 7BでRBAC・ABAC・DACを統合するアクセス制御フレームワークであり、セキュリティ業務へのLLM応用で、推論基盤への貢献はない。",
+   "source_url": "https://arxiv.org/abs/2602.09392",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 482
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2602.22918",
+   "identity_tokens": [
+    "arXiv:2602.22918"
+   ],
+   "title": "Where Vision Becomes Text: Locating the OCR Routing Bottleneck in Vision-Language Models",
+   "reason": "VLM内部のOCR情報の経路ボトルネックを因果介入で特定する解釈可能性研究であり、内部表現の分析で、推論効率化の機構ではない。",
+   "source_url": "https://arxiv.org/abs/2602.22918",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 483
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.11011",
+   "identity_tokens": [
+    "arXiv:2603.11011"
+   ],
+   "title": "Task-Aware Delegation Cues for LLM Agents",
+   "reason": "Chatbot Arena比較からタスク別能力プロファイルと委任キューを導く協働シグナリング層の提案であり、人間エージェント協働の設計で、推論サービング機構ではない。",
+   "source_url": "https://arxiv.org/abs/2603.11011",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 484
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2603.19466",
+   "identity_tokens": [
+    "arXiv:2603.19466"
+   ],
+   "title": "ProactiveBench: Benchmarking Proactiveness in Multimodal Large Language Models",
+   "reason": "ProactiveBenchはMLLMの能動性（助けを求める行動）を測るベンチマークであり、振る舞い評価が主題で、推論機構ではない。",
+   "source_url": "https://arxiv.org/abs/2603.19466",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 486
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2604.08294",
+   "identity_tokens": [
+    "arXiv:2604.08294"
+   ],
+   "title": "Can Vision Language Models Judge Action Quality? An Empirical Evaluation",
+   "reason": "行動品質評価におけるVLMの実証評価であり、スポーツ・理学療法向け能力評価が主題で、推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2604.08294",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 487
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.01698",
+   "identity_tokens": [
+    "arXiv:2605.01698"
+   ],
+   "title": "BIM Information Extraction Through LLM-based Adaptive Exploration",
+   "reason": "BIM情報抽出でLLMエージェントが構造を適応的に探索する手法とifc-benchの提案であり、建築情報モデリング応用で、推論システムとは無関係である。",
+   "source_url": "https://arxiv.org/abs/2605.01698",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 488
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.09777",
+   "identity_tokens": [
+    "arXiv:2605.09777"
+   ],
+   "title": "EvoPref: Multi-Objective Evolutionary Optimization Discovers Diverse LLM Alignments Beyond Gradient Descent",
+   "reason": "EvoPrefはLoRAアダプタ集団の多目的進化最適化で多様なアライメントを得る訓練手法であり、選好最適化が主題で、推論への具体的適用は確認できない。",
+   "source_url": "https://arxiv.org/abs/2605.09777",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 490
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.23694",
+   "identity_tokens": [
+    "arXiv:2605.23694"
+   ],
+   "title": "ChartFI: Benchmarking Faithfulness and Insightfulness of Chart Descriptions from Multimodal Large Language Models",
+   "reason": "ChartFIはMLLMのチャート記述の忠実性・洞察性を測るベンチマークであり、図表理解の能力評価で、推論システムとは無関係である。",
+   "source_url": "https://arxiv.org/abs/2605.23694",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 491
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2605.28108",
+   "identity_tokens": [
+    "arXiv:2605.28108"
+   ],
+   "title": "Ask Now, Use Later: Benchmarking the Proactivity Gap in Long-Lived LLM Agents",
+   "reason": "ATRBenchは長期エージェントが将来必要な選好を今尋ねる能動性のギャップを測るベンチマークであり、エージェント振る舞いの評価で、推論システムとは無関係である。",
+   "source_url": "https://arxiv.org/abs/2605.28108",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 492
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2606.04547",
+   "identity_tokens": [
+    "arXiv:2606.04547"
+   ],
+   "title": "Beyond Retrieval: Learning Compact User Representations for Scalable LLM Personalization",
+   "reason": "TAP-PERはユーザー履歴のプロンプト直列化やユーザー別アダプタを、軽量なユーザー状態プレフィックス埋め込みへ置き換える個人化手法で、推論時のプレフィックス条件付けとデプロイ規模の効率に触れる。しかし主題は個人化の表現学習であり、サービングやメモリ等の推論システム機構の具体化はないため境界とする。",
+   "source_url": "https://arxiv.org/abs/2606.04547",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 494
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.10346",
+   "identity_tokens": [
+    "arXiv:2606.10346"
+   ],
+   "title": "Reasoning or Memorization? Direction-Aware Diversity Exploration in LLM Reinforcement Learning",
+   "reason": "DiRLは推論と記憶の方向で探索を整形するLLM強化学習フレームワークであり、訓練時の探索改善が主題で、推論への具体的適用は確認できない。",
+   "source_url": "https://arxiv.org/abs/2606.10346",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 495
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2606.25852",
+   "identity_tokens": [
+    "arXiv:2606.25852"
+   ],
+   "title": "Semantic Consistency Policy Optimization for Reinforcement Learning of LLM Agents",
+   "reason": "SCPOはグループ強化学習の意味的信用割当の不整合を緩和する報酬整形であり、エージェント訓練の改善が主題で、推論機構ではない。",
+   "source_url": "https://arxiv.org/abs/2606.25852",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 496
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.04332",
+   "identity_tokens": [
+    "arXiv:2607.04332"
+   ],
+   "title": "On the effectiveness of reward functions in reinforcement learning for confidence calibration of large language models",
+   "reason": "信頼度較正のための強化学習報酬関数のハッキング可能性を理論化した研究であり、訓練報酬の設計論で、推論システム機構ではない。",
+   "source_url": "https://arxiv.org/abs/2607.04332",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 498
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.12235",
+   "identity_tokens": [
+    "arXiv:2607.12235"
+   ],
+   "title": "A Semi-Automated System for Generating Dialogue-Based TTS Lessons Using Large Language Models: An Exploratory Study of Educational Potential",
+   "reason": "LLMとTTSで対話型教材を半自動生成する教育システムの探索的研究であり、教育応用で、推論システムへの貢献はない。",
+   "source_url": "https://arxiv.org/abs/2607.12235",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 499
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2607.27146",
+   "identity_tokens": [
+    "arXiv:2607.27146"
+   ],
+   "title": "MindForge: Teaching Small Language Models Whole-Life-Cycle Software Engineering via Source-Free Program Synthesis",
+   "reason": "MindForgeはソースなしプログラム合成環境を自動構築し小規模LMをソフトウェア工学全周期で訓練する手法であり、訓練データ生成が主題で、推論システム機構ではない。",
+   "source_url": "https://arxiv.org/abs/2607.27146",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-12T13:00:00+09:00",
+   "last_checked_at": "2026-12-12T13:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 500
+  }
+ ]
+}
