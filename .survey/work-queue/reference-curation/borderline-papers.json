@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-12T22:31:09+00:00",
-  "record_count": 16059,
+  "updated_at": "2026-12-12T22:33:03+00:00",
+  "record_count": 16080,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -254740,6 +254740,279 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "QuFi: Adaptive Tiled Gustavson Output Reuse for Edge Sparse DNN Accelerators"
+    },
+    "DOI:10.1109/iccvw69036.2025.00419": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iccvw69036.2025.00419",
+      "identity_tokens": [
+        "DOI:10.1109/iccvw69036.2025.00419"
+      ],
+      "reason": "要旨は「Probabilistic Dynamic Quantization for Memory Constrained Devices」について、メモリ制約デバイス向けの確率的動的量子化でNN推論のワーキングメモリを削減するが、評価は画像タスク汎用でありLLM推論への適用はないため境界とする。",
+      "first_checked_at": "2026-12-12T22:32:54+00:00",
+      "last_checked_at": "2026-12-12T22:32:54+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Probabilistic Dynamic Quantization for Memory Constrained Devices"
+    },
+    "DOI:10.1109/tcsi.2024.3452954": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tcsi.2024.3452954",
+      "identity_tokens": [
+        "DOI:10.1109/tcsi.2024.3452954"
+      ],
+      "reason": "要旨は「CASCADE: A Framework for CNN Accelerator Synthesis With Concatenation and Refreshing Dataflow」について、CNNアクセラレータの合成フレームワーク（データフローと設計空間探索）で推論アクセラレータ設計に資するが、対象はCNN専用アクセラレータでLLM推論系ではないため境界とする。",
+      "first_checked_at": "2026-12-12T22:32:55+00:00",
+      "last_checked_at": "2026-12-12T22:32:55+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "CASCADE: A Framework for CNN Accelerator Synthesis With Concatenation and Refreshing Dataflow"
+    },
+    "DOI:10.1145/3710848.3710857": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3710848.3710857",
+      "identity_tokens": [
+        "DOI:10.1145/3710848.3710857"
+      ],
+      "reason": "要旨は「Magneto: Accelerating Parallel Structures in DNNs via Co-Optimization of Operators」について、MLコンパイラによるDNN並列構造の演算子融合最適化で推論実行にも使える基盤技術だが、LLMサービング等の推論システムへの具体適用は要旨に示されていないため境界とする。",
+      "first_checked_at": "2026-12-12T22:32:55+00:00",
+      "last_checked_at": "2026-12-12T22:32:55+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Magneto: Accelerating Parallel Structures in DNNs via Co-Optimization of Operators"
+    },
+    "DOI:10.23919/date64628.2025.10992840": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.23919/date64628.2025.10992840",
+      "identity_tokens": [
+        "DOI:10.23919/date64628.2025.10992840"
+      ],
+      "reason": "要旨は「SegTransformer: Enhancing Softmax Performance Through Segmentation with a ReRAM-Based PIM Accelerator」について、ReRAM PIM上でTransformerのsoftmax計算を高速化するアクセラレータだが、汎用Transformer向けハードウェアでLLM推論系への具体適用は示されていないため境界とする。",
+      "first_checked_at": "2026-12-12T22:32:55+00:00",
+      "last_checked_at": "2026-12-12T22:32:55+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "SegTransformer: Enhancing Softmax Performance Through Segmentation with a ReRAM-Based PIM Accelerator"
+    },
+    "DOI:10.1109/tcad.2024.3357597": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tcad.2024.3357597",
+      "identity_tokens": [
+        "DOI:10.1109/tcad.2024.3357597"
+      ],
+      "reason": "要旨は「An ASIC Accelerator for QNN With Variable Precision and Tunable Energy Efficiency」について、可変精度の量子化NN推論ASIC（TULIP）という量子化推論ハードウェアだが、対象は汎用量子化NNでLLM推論への適用は示されていないため境界とする。",
+      "first_checked_at": "2026-12-12T22:32:56+00:00",
+      "last_checked_at": "2026-12-12T22:32:56+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "An ASIC Accelerator for QNN With Variable Precision and Tunable Energy Efficiency"
+    },
+    "DOI:10.3390/jlpea16010002": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.3390/jlpea16010002",
+      "identity_tokens": [
+        "DOI:10.3390/jlpea16010002"
+      ],
+      "reason": "要旨は「SparseDroop: Hardware–Software Co-Design for Mitigating Voltage Droop in DNN Accelerators」について、DNNアクセラレータの電圧ドループをスパース性で抑えるHW/SW協調設計で推論実行の効率・信頼性に触れるが、対象は汎用ASICアクセラレータでLLM推論との接続は薄いため境界とする。",
+      "first_checked_at": "2026-12-12T22:32:56+00:00",
+      "last_checked_at": "2026-12-12T22:32:56+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "SparseDroop: Hardware–Software Co-Design for Mitigating Voltage Droop in DNN Accelerators"
+    },
+    "DOI:10.1109/tifs.2025.3637701": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tifs.2025.3637701",
+      "identity_tokens": [
+        "DOI:10.1109/tifs.2025.3637701"
+      ],
+      "reason": "要旨は「Auditing MLaaS Inference Service Quality Without Ground Truth via Mutual Information」について、MLaaS推論サービスの品質を真値なしに相互情報量で監査する手法で、推論サービスの信頼性に関わるが、推論実行機構そのものの提案ではないため境界とする。",
+      "first_checked_at": "2026-12-12T22:32:56+00:00",
+      "last_checked_at": "2026-12-12T22:32:56+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Auditing MLaaS Inference Service Quality Without Ground Truth via Mutual Information"
+    },
+    "DOI:10.1609/aaai.v38i11.29107": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1609/aaai.v38i11.29107",
+      "identity_tokens": [
+        "DOI:10.1609/aaai.v38i11.29107"
+      ],
+      "reason": "要旨は「Layer Compression of Deep Networks with Straight Flows」について、深いネットワークを連続時間フロー経由で浅いネットワークへ蒸留し推論を高速化・省メモリ化する層圧縮だが、対象は汎用深層ネットワークでLLM推論への適用は示されていないため境界とする。",
+      "first_checked_at": "2026-12-12T22:32:56+00:00",
+      "last_checked_at": "2026-12-12T22:32:56+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Layer Compression of Deep Networks with Straight Flows"
+    },
+    "DOI:10.21437/interspeech.2025-1084": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.21437/interspeech.2025-1084",
+      "identity_tokens": [
+        "DOI:10.21437/interspeech.2025-1084"
+      ],
+      "reason": "要旨は「Efficient Streaming TTS Acoustic Model with Depthwise RVQ Decoding Strategies in a Mamba Framework」について、RVQコーデックのデコード戦略によりCPUオンデバイスTTSのストリーミング推論を効率化するが、対象は音声合成という特定応用でLLM推論系への一般性は限られるため境界とする。",
+      "first_checked_at": "2026-12-12T22:32:56+00:00",
+      "last_checked_at": "2026-12-12T22:32:56+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Efficient Streaming TTS Acoustic Model with Depthwise RVQ Decoding Strategies in a Mamba Framework"
+    },
+    "DOI:10.1109/cisat66811.2025.11181928": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/cisat66811.2025.11181928",
+      "identity_tokens": [
+        "DOI:10.1109/cisat66811.2025.11181928"
+      ],
+      "reason": "要旨は「Fast Post-Training Pruning Framework for CNNs Based on Fisher Information」について、Fisher情報に基づく学習後プルーニングでCNNのFLOPsを削減する汎用圧縮枠組みだが、対象はCNNでLLM推論への適用はないため境界とする。",
+      "first_checked_at": "2026-12-12T22:32:56+00:00",
+      "last_checked_at": "2026-12-12T22:32:56+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Fast Post-Training Pruning Framework for CNNs Based on Fisher Information"
+    },
+    "DOI:10.1109/icce-taiwan66881.2025.11208124": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icce-taiwan66881.2025.11208124",
+      "identity_tokens": [
+        "DOI:10.1109/icce-taiwan66881.2025.11208124"
+      ],
+      "reason": "要旨は「CORDIC Based Lightweight Self-Attention Circuit Design」について、CORDICによる乗算器・除算器不要の自己注意回路という注意機構ハードウェアだが、対象はSwin Transformer（画像）でLLM推論への適用は示されていないため境界とする。",
+      "first_checked_at": "2026-12-12T22:32:56+00:00",
+      "last_checked_at": "2026-12-12T22:32:56+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "CORDIC Based Lightweight Self-Attention Circuit Design"
+    },
+    "DOI:10.1109/tai.2025.3596925": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tai.2025.3596925",
+      "identity_tokens": [
+        "DOI:10.1109/tai.2025.3596925"
+      ],
+      "reason": "要旨は「Prompt-Aware Adapter: Learning Adaptive Visual Tokens for Multimodal Large Language Models」について、プロンプトに応じて視覚トークンを適応させるMLLMアダプタで、視覚トークン量の制御は推論効率に関わりうるが、主眼はマルチモーダル整合の質であり推論効率の効果は示されていないため境界とする。",
+      "first_checked_at": "2026-12-12T22:32:56+00:00",
+      "last_checked_at": "2026-12-12T22:32:56+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Prompt-Aware Adapter: Learning Adaptive Visual Tokens for Multimodal Large Language Models"
+    },
+    "DOI:10.18653/v1/2024.findings-emnlp.226": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2024.findings-emnlp.226",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2024.findings-emnlp.226"
+      ],
+      "reason": "要旨は「QUEST: Efficient Extreme Multi-Label Text Classification with Large Language Models on Commodity Hardware」について、コモディティハードウェア上でLLMを使う極端マルチラベル分類（QUEST）の効率化でLLM実行コストへの配慮はあるが、主眼は分類タスクの手法であり推論システム機構の提案ではないため境界とする。",
+      "first_checked_at": "2026-12-12T22:32:57+00:00",
+      "last_checked_at": "2026-12-12T22:32:57+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "QUEST: Efficient Extreme Multi-Label Text Classification with Large Language Models on Commodity Hardware"
+    },
+    "DOI:10.1364/ofc.2026.m4f.5": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1364/ofc.2026.m4f.5",
+      "identity_tokens": [
+        "DOI:10.1364/ofc.2026.m4f.5"
+      ],
+      "reason": "要旨は「Single Microcomb Source for Ultra-Scalable Datacenters for Dense Deep Neural Network Workloads」について、単一マイクロコム光源によるAIデータセンタ向け光ネットワークで大規模GPU相互接続を狙うが、対象はデータセンタネットワークハードウェアで推論サービング機構ではないため境界とする。",
+      "first_checked_at": "2026-12-12T22:32:59+00:00",
+      "last_checked_at": "2026-12-12T22:32:59+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Single Microcomb Source for Ultra-Scalable Datacenters for Dense Deep Neural Network Workloads"
+    },
+    "DOI:10.15575/join.v11i1.1733": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.15575/join.v11i1.1733",
+      "identity_tokens": [
+        "DOI:10.15575/join.v11i1.1733"
+      ],
+      "reason": "要旨は「Evaluating RAG Performance on Small Language Models for Low-Resource Devices through Chunking and Retrieval Methods」について、Android等の低資源デバイス上で小型言語モデルのRAGを動かす際のチャンク・検索方式の評価で、オンデバイス配置に関わるが新規の推論機構ではなく評価研究であるため境界とする。",
+      "first_checked_at": "2026-12-12T22:32:59+00:00",
+      "last_checked_at": "2026-12-12T22:32:59+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Evaluating RAG Performance on Small Language Models for Low-Resource Devices through Chunking and Retrieval Methods"
+    },
+    "DOI:10.1109/tnnls.2022.3217301": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tnnls.2022.3217301",
+      "identity_tokens": [
+        "DOI:10.1109/tnnls.2022.3217301"
+      ],
+      "reason": "要旨は「Learning Lightweight Dynamic Kernels With Attention Inside via Local–Global Context Fusion」について、動的畳み込みカーネル内部の注意で軽量化を図るCNN手法であり推論効率に資するが、対象は汎用CNNでLLM推論への適用は示されていないため境界とする。",
+      "first_checked_at": "2026-12-12T22:33:00+00:00",
+      "last_checked_at": "2026-12-12T22:33:00+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Learning Lightweight Dynamic Kernels With Attention Inside via Local–Global Context Fusion"
+    },
+    "DOI:10.1109/tcasai.2024.3520011": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tcasai.2024.3520011",
+      "identity_tokens": [
+        "DOI:10.1109/tcasai.2024.3520011"
+      ],
+      "reason": "要旨は「Analog Spike-Based Multihead Attention With Memristor Crossbar Arrays for Text Classification」について、メモリスタクロスバー上のスパイク型マルチヘッド注意という推論ハードウェアの提案だが、対象はテキスト分類向けスパイキングNNでLLM推論への適用はないため境界とする。",
+      "first_checked_at": "2026-12-12T22:33:00+00:00",
+      "last_checked_at": "2026-12-12T22:33:00+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Analog Spike-Based Multihead Attention With Memristor Crossbar Arrays for Text Classification"
+    },
+    "DOI:10.1109/tcad.2025.3550403": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tcad.2025.3550403",
+      "identity_tokens": [
+        "DOI:10.1109/tcad.2025.3550403"
+      ],
+      "reason": "要旨は「Efficient Model Switching in RRAM-Based DNN Accelerators」について、RRAMベースDNNアクセラレータでモデル切替時の再プログラミングを減らす配置・再学習の枠組みであり推論配置に関わるが、対象は汎用DNNアクセラレータでLLM推論系への具体適用はないため境界とする。",
+      "first_checked_at": "2026-12-12T22:33:00+00:00",
+      "last_checked_at": "2026-12-12T22:33:00+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Efficient Model Switching in RRAM-Based DNN Accelerators"
+    },
+    "DOI:10.1109/mm.2025.3547363": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/mm.2025.3547363",
+      "identity_tokens": [
+        "DOI:10.1109/mm.2025.3547363"
+      ],
+      "reason": "要旨は「Toward a Standardized Representation for Deep Learning Collective Algorithms」について、深層学習の集合通信アルゴリズムの標準表現という分散実行基盤の話題だが、対象は主に学習側の集合通信で推論サービングへの直接適用は示されていないため境界とする。",
+      "first_checked_at": "2026-12-12T22:33:02+00:00",
+      "last_checked_at": "2026-12-12T22:33:02+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Toward a Standardized Representation for Deep Learning Collective Algorithms"
+    },
+    "DOI:10.1109/icassp55912.2026.11461352": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icassp55912.2026.11461352",
+      "identity_tokens": [
+        "DOI:10.1109/icassp55912.2026.11461352"
+      ],
+      "reason": "要旨は「Model Equality Testing of Black-Box LLM APIs Via Prefix Tree Statistics」について、ブラックボックスLLM APIのモデル同一性を接頭辞木統計で検証する手法で、サービングされるモデルの検証に関わるが推論実行機構の提案ではないため境界とする。",
+      "first_checked_at": "2026-12-12T22:33:02+00:00",
+      "last_checked_at": "2026-12-12T22:33:02+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Model Equality Testing of Black-Box LLM APIs Via Prefix Tree Statistics"
+    },
+    "DOI:10.1109/icassp55912.2026.11465003": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icassp55912.2026.11465003",
+      "identity_tokens": [
+        "DOI:10.1109/icassp55912.2026.11465003"
+      ],
+      "reason": "要旨は「QCA-RAG: Efficient Retrieval for LLMs via Query Complexity Awareness」について、クエリ複雑度に応じて検索を調整しRAGの検索コストを削減する推論時方策だが、主眼は検索パイプラインの質とコストの調整でLLM推論実行系への直接貢献は限定的であるため境界とする。",
+      "first_checked_at": "2026-12-12T22:33:02+00:00",
+      "last_checked_at": "2026-12-12T22:33:02+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "QCA-RAG: Efficient Retrieval for LLMs via Query Complexity Awareness"
     }
   }
 }

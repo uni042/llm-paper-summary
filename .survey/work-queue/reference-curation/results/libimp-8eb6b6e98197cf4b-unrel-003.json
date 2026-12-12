@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8eb6b6e98197cf4b-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/tc.2020.2990321",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/tc.2020.2990321",
+    "identity_tokens": [
+      "DOI:10.1109/tc.2020.2990321"
+    ],
+    "reason": "要旨は「TurboDL: Improving the CNN Training on GPU With Fine-Grained Multi-Streaming Scheduling」について、CNN学習のGPUスケジューリング（マルチストリーミング）を最適化する研究であり学習単独の高速化で、推論への適用はないため対象外とする。",
+    "first_checked_at": "2026-12-12T22:33:00+00:00",
+    "last_checked_at": "2026-12-12T22:33:00+00:00",
+    "linked_from": [],
+    "title": "TurboDL: Improving the CNN Training on GPU With Fine-Grained Multi-Streaming Scheduling"
+  },
+  "processed_at": "2026-12-12T22:33:00+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8eb6b6e98197",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

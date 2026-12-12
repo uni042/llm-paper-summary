@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1cd2ae1faed33d6e-border-019",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/icce-taiwan66881.2025.11208124",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/icce-taiwan66881.2025.11208124",
+    "identity_tokens": [
+      "DOI:10.1109/icce-taiwan66881.2025.11208124"
+    ],
+    "reason": "要旨は「CORDIC Based Lightweight Self-Attention Circuit Design」について、CORDICによる乗算器・除算器不要の自己注意回路という注意機構ハードウェアだが、対象はSwin Transformer（画像）でLLM推論への適用は示されていないため境界とする。",
+    "first_checked_at": "2026-12-12T22:32:56+00:00",
+    "last_checked_at": "2026-12-12T22:32:56+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "CORDIC Based Lightweight Self-Attention Circuit Design"
+  },
+  "processed_at": "2026-12-12T22:32:56+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1cd2ae1faed3",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

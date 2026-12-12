@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1cd2ae1faed33d6e-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/ddcls66240.2025.11065508",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/ddcls66240.2025.11065508",
+    "identity_tokens": [
+      "DOI:10.1109/ddcls66240.2025.11065508"
+    ],
+    "reason": "要旨は「AttenStateNet: Depression Classification Method for EEG Signals Based on State Space and Attention Mechanisms」について、Electroencephalography (EEG) is a powerful tool for capturing neural signals within the brain, and has been increasingly applied in the detection of neurological disorders such as depression and so on. という内容で、主眼は応用・評価・学習・モデル能力そのものであり、LLM推論の実行機構・メモリ・スケジューリング等への直接貢献は要旨に確認できない。",
+    "first_checked_at": "2026-12-12T22:32:56+00:00",
+    "last_checked_at": "2026-12-12T22:32:56+00:00",
+    "linked_from": [],
+    "title": "AttenStateNet: Depression Classification Method for EEG Signals Based on State Space and Attention Mechanisms"
+  },
+  "processed_at": "2026-12-12T22:32:56+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1cd2ae1faed3",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
