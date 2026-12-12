@@ -1397,6 +1397,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/01-offload-hierarchical-memory/2026-2611.14848-tideway-phase-aware-tiered-memory-management-for-moe-inference-on-consum.md",
+      "status": "PASS",
+      "summary": "VRAMとホストRAMを統合プール化し、プリフィル固定ウィンドウ配置・選択的D2H書き戻し・3分割Piecewise CUDA GraphでSSD退避下でもMoE推論を平均1.97倍高速化する消費者PC向けランタイム。",
+      "char_count": 109,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/01-offload-hierarchical-memory/2026-2611.15842-fewer-expert-transfers-without-changing-routing-expert-eviction-for-moe-.md",
       "status": "PASS",
       "summary": "OLMoE-1B-7Bの実CPU-GPU転送ハーネスでMoEオフロードの品質・速度・転送量を直接計測し、集合固定型ルーティングが必ずNLLを悪化させる一方、ルーティング無変更の最遠将来エビクションが無損失で転送を2.1分の1（42.5 tok/s）へ減らせることを実証した。",
@@ -1411,6 +1420,15 @@
       "summary": "融合CPU MoE呼び出しの屋根線コストモデルでCPUとGPU+PCIeのクリティカルパスを毎呼び出し均等化するHeteroMoEを提案し、DeepSeek-R1・Kimi-K2のオフライン推論スループットをH100で1.45〜4.40倍・A6000で1.16〜3.86倍へ高めた。",
       "char_count": 141,
       "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/01-offload-hierarchical-memory/2026-2612.13878-myla-maximizing-yield-on-lean-hardware-for-resource-constrained-moe-infe.md",
+      "status": "PASS",
+      "summary": "旧世代GPU・PCIe環境の実測性能からエキスパート粒度配置とCPU-GPU重畳実行を最適化し、llama.cpp比1.35倍高速化と取得単価あたり最大3.2倍のMoE推論効率を引き出すランタイム。",
+      "char_count": 99,
+      "japanese_ratio": 0.8888888888888888,
       "failures": [],
       "warnings": []
     },
@@ -2704,6 +2722,15 @@
       "summary": "凍結MoEルーターでエキスパートを間引く際に残存重みを再正規化せず元の混合係数を保ち、先頭累積比スコアと単一較正閾値だけでvLLM上でバッチ単位に可逆な計算ティア切替（GSM8K呼出60.8%減で96.7%精度維持、プリフィル最大1.44倍）を実現した。",
       "char_count": 127,
       "japanese_ratio": 0.9523809523809523,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/02-adaptive-expert-computation-compression/2026-2612.09817-cmoe-coarse-grained-structured-sparsity-in-llms-for-efficient-compute-an.md",
+      "status": "PASS",
+      "summary": "総パラメータ数を増やさずFFN列ブロックとAttentionヘッドを粗粒度MoE化し、前トークン選択へのロジットバイアスで重み再読込を抑えて計算・DMAデータ移動を同時削減する手法。",
+      "char_count": 91,
+      "japanese_ratio": 0.8875,
       "failures": [],
       "warnings": []
     },
@@ -10255,6 +10282,24 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/05-speculative-decoding-moe/2026-2612.14213-tess-template-enhanced-speculative-sampling-for-high-performance-llm-inf.md",
+      "status": "PASS",
+      "summary": "構造化出力テンプレートの静的区間を事前トークン化し、生成末尾との接尾辞一致でドラフト提案・並列検証することで追加学習・VRAMゼロで最大4.6倍高速化するvLLM統合型投機的サンプリング。",
+      "char_count": 94,
+      "japanese_ratio": 0.9529411764705882,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/05-speculative-decoding-moe/2026-2612.14420-hidraft-long-context-speculative-decoding-with-hierarchical-drafter-kv.md",
+      "status": "PASS",
+      "summary": "ターゲット検証の中間層注意スコアで遠距離KVページを選択し、未選択ドラフタKVをホストDRAMへ退避・検証後半と重畳取得することで、2K窓コストのまま長文脈投機的復号を最大2.6倍高速化する無損失手法。",
+      "char_count": 101,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/05-speculative-decoding-moe/2026-2ad70212cfe6-training-free-adaptive-speculative-decoding-via-linguistic-priors.md",
       "status": "PASS",
       "summary": "品詞別の予想驚き度で草稿木の追加展開を選び、内容語と機能語で検証窓を切り替えることで、EAGLE-3を超える実測復号速度を狙う学習不要の投機的復号方式。",
@@ -17620,6 +17665,51 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/07-kv-cache-optimization-compression/2026-2612.10105-gala-global-amortized-latent-attention-for-kv-cache-compression.md",
+      "status": "PASS",
+      "summary": "ループ型MoEモデルの全Full-Attention訪問を単一FP8グローバル基底＋量子化条件付き段階残差へ償却分解し、量子化エキスパート完全凍結のままFP8 KVを8.0倍圧縮（2.25 KiB/tok）して99.1%精度を保つ「GALA」。",
+      "char_count": 122,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/07-kv-cache-optimization-compression/2026-2612.10360-a-memory-you-can-t-recall-is-no-memory-at-all-memento-for-query-agnostic.md",
+      "status": "PASS",
+      "summary": "完了チャンクの再読出し（reread）をメモリ律速なデコードバッチへ相乗りさせて「将来想起され得るKVエントリ」を 1+eps コストで選別し、KV 12–23%でフルキャッシュ級精度と4.2倍スループットを達成する学習不要圧縮法「MEMENTO」。",
+      "char_count": 125,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/07-kv-cache-optimization-compression/2026-2612.12029-rearchitecting-the-kv-cache-for-on-cpu-llm-serving.md",
+      "status": "PASS",
+      "summary": "Intel AMX搭載CPUでのLLMサービング向けに、タイル共有読出しヒットアテンション・AMX直接乗算INT8 KV・文脈読出し時間予測スケジューリングを統合し、vLLM比最大48.3倍のグッドプットを達成したCPU用KVキャッシュ基盤「TileKV」。",
+      "char_count": 129,
+      "japanese_ratio": 0.9523809523809523,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/07-kv-cache-optimization-compression/2026-2612.13790-bitonic-unlocking-nvfp4-kv-cache-for-long-context-llm-decoding-on-fp8-te.md",
+      "status": "PASS",
+      "summary": "ネイティブFP4非搭載のHopper FP8 Tensor Core上で、平滑化SimDQ・オンラインパッキング・転置計算によるレジスタ直接K供給を組み合わせ、NVFP4 KVキャッシュの高速デコード（BF16比幾何平均2.60倍）を実現。",
+      "char_count": 120,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/07-kv-cache-optimization-compression/2026-2612.14202-unifying-mixed-precision-kv-cache-policies-for-llm-serving-with-allotrop.md",
+      "status": "PASS",
+      "summary": "混合精度KV量子化方針をスラブプール＋仮想ページテーブルとクエリ数適応の合成注意バックエンドでvLLM/SGLangへ統合し、FP8比最大3.81倍・元実装比最大46.4倍のスループットを引き出す統合レイヤ。",
+      "char_count": 104,
+      "japanese_ratio": 0.9506172839506173,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/07-kv-cache-optimization-compression/2026-28d0e3a1162b-octopus-gated-selective-attention-for-memory-bounded-long-context-infere.md",
       "status": "PASS",
       "summary": "事前学習済みモデルの各層へ学習可能なゲートを付け、トークンごとの効用をKVヘッド単位で予測して高効用のKV状態だけを固定予算へ残すことで、履歴を一つの状態へ圧縮せずにメモリ有界な長文脈推論を実現する方式。",
@@ -24722,6 +24812,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/10-kv-cache-offload-recomputation/2026-2612.09588-mflashkv-llm-model-and-storage-infrastructure-co-design-for-high-perform.md",
+      "status": "PASS",
+      "summary": "2層先読みインデクサの継続学習・Softmax Pool FP4索引・4 KiBページ整合KV・GPU直接RDMA-NVMeエンジンを協調設計し、DRAM階層なしで3T級疎注意LLMをSSDからHBM並み速度で稼働させるシステム。",
+      "char_count": 115,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/10-kv-cache-offload-recomputation/2026-4820586f504d-polarkv-tier-locally-serve-globally-a-kv-cache-over-cloud-memory-and-storage.md",
       "status": "PASS",
       "summary": "分散メモリを帯域層、クラウドブロックストレージを容量層とし、対応シャードを同一VMへ共置してKVの階層移動をローカル化することで、クラウドのネットワーク帯域と費用の制約を抑えるKVキャッシュ基盤。",
@@ -31539,6 +31638,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.15197-unifiedkv-cross-phase-kv-pooling-for-disaggregated-sparse-llm-serving.md",
+      "status": "PASS",
+      "summary": "PD分離を維持したまま同一NVLink内のプリフィルGPUの遊休HBMへ疎注意の冷たいKVをプールし、層別ブロック管理とNVLinkマルチキャスト重畳取得でvLLM比最大1.77倍・HiSparse比最大5.30倍の有効スループットを実現するシステム。",
+      "char_count": 126,
+      "japanese_ratio": 0.9534883720930233,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/11-llm-serving-scheduling-disaggregation/2026-3d4df1e5f969-leaf-a-low-latency-evaluation-architecture-for-feedforward-block-in-priv.md",
       "status": "PASS",
       "summary": "秘匿Transformer推論のフィードフォワードブロックを、係数符号化の行列積と刷新込みの非多項式評価で再構成し、BERT-baseで5378秒から53.4秒へ約100倍高速化する完全準同型暗号の評価アーキテクチャ。",
@@ -35076,6 +35184,15 @@
       "status": "PASS",
       "summary": "相対位置を学習窓へ写すPackと、写像下のスコアで遠方キーブロックをその場で飛ばすPickを1回の注意パスで合成する、学習不要の文脈拡張。疎化が注意のエントロピー上昇を抑えて拡張精度自体を上げることを示し、400万トークン（学習窓の16倍）でも公開レシピを11.6ポイント上回る精度と最大1.2倍の高速化を両立した。",
       "char_count": 158,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/13-sparse-attention/2026-2612.11674-sieve-adaptive-late-materialization-of-fp8-kv-for-sparse-attention-prefi.md",
+      "status": "PASS",
+      "summary": "エージェント型追記プリフィルの重複参照に着目し、GPU上の適応的Union/Extent選択と持続カーネル内でのFP8→BF16遅延実体化隠蔽により、ビット完全一致のまま平均1.32倍・追記ステップ1.43倍高速化を実現。",
+      "char_count": 111,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -57987,8 +58104,8 @@
   ],
   "coverage": {
     "mode": "changed_plus_rotation_merged",
-    "audited_today": 874,
-    "carried_forward": 5547,
-    "total": 6421
+    "audited_today": 888,
+    "carried_forward": 5546,
+    "total": 6434
   }
 }
