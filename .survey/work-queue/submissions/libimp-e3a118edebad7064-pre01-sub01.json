@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "WhisperKit: On-device Real-time ASR with Billion-Scale Transformers",
+      "source_url": "https://arxiv.org/abs/2507.10860",
+      "year": 2025,
+      "published": "2025-07-14",
+      "venue": "arXiv.org",
+      "citation_count": 12,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Real-time Automatic Speech Recognition (ASR) is a fundamental building block for many commercial applications of ML, including live captioning, dictation, meeting transcriptions, and medical scribes. Accuracy and latency are the most important factors when companies select a system to deploy. We present WhisperKit, an optimized on-device inference system for real-time ASR that significantly outperforms leading cloud-based systems. We benchmark against server-side systems that deploy a diverse set of models, including a frontier model (OpenAI gpt-4o-transcribe), a proprietary model (Deepgram nova-3), and an open-source model (Fireworks large-v3-turbo).Our results show that WhisperKit matches the lowest latency at 0.46s while achieving the highest accuracy 2.2% WER. The optimizations behind the WhisperKit system are described in detail in this paper.",
+      "identifiers": [
+        "SemanticScholar:8ff9d940fe4c0b578dacc62b670c69cfc56b6057"
+      ],
+      "semantic_scholar_id": "8ff9d940fe4c0b578dacc62b670c69cfc56b6057",
+      "canonical_id": "arXiv:2507.10860",
+      "arxiv_id": "2507.10860",
+      "doi": "10.48550/arXiv.2507.10860",
+      "authors": [
+        "Atila Orhon",
+        "Arda Okan",
+        "Berkin Durmus",
+        "Zach Nagengast",
+        "Eduardo Pacheco"
+      ],
+      "priority": 12,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 12,
+        "citation_count": 12,
+        "total": 12,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 516,
+        "matched_prestigious_venue": null
+      },
+      "reason": "要旨はWhisperKitが10億規模TransformerによるリアルタイムASRをクラウドではなく端末上で実行する最適化済みオンデバイス推論システムであり、フロンティアモデルのサーバ側システム等と比較して0.46秒の最低レイテンシと2.2% WERを両立したと述べており、オンデバイス推論システムそのものが対象であるため。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-e3a118edebad",
+    "round": "libimp-e3a118edebad7064-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-e3a118edebad7064-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-e3a118edebad7064-pre01.json",
+    "receipt": "sha256:da1e25b70e4b673df19f020c77129e244629f99b82e09ea6db46bff6f15f3423"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-e3a118edebad",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
