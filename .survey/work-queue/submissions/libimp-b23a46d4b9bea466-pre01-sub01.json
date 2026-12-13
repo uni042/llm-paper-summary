@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "DRL-Enabled SLO-Aware Task Scheduling for Large Language Models in 6G Networks",
+      "source_url": "https://doi.org/10.1109/ICC52391.2025.11161709",
+      "year": 2025,
+      "published": "2025-06-08",
+      "venue": "ICC 2025 - IEEE International Conference on Communications",
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "With the rapid advancement of telecommunications, 6G networks are expected to become more intelligent and capable of making autonomous decisions. Artificial Intelligence (AI) will play a crucial role in achieving this, particularly through the use of Large Language Models (LLMs). These models are increasingly being adopted for networking tasks due to their advanced capabilities in coding, reasoning, and language processing. LLMs have significant potential to support the development of autonomous networks by reducing or even eliminating the need for human intervention. However, LLMs are computationally expensive, which necessitates their shared use across different 6 G applications, i.e., a single LLM might be required to perform multiple tasks within a 6 G network. To this end, routing tasks to the appropriate LLMs presents several challenges: (i) the arrival time of tasks is unpredictable, (ii) tasks must meet specific deadlines, which are part of the ServiceLevel Objectives (SLOs), and (iii) each LLM may perform better on different types of tasks, leading to varying task scores. In this paper, we propose a Deep Reinforcement Learning (DRL) approach for routing tasks to a set of LLMs (task scheduling). Our goal is to maximize task scores while ensuring their deadlines are met. Evaluations conducted under real-world conditions show that our DRL-based approach outperforms traditional methods like Round-Robin (RR) and random scheduling.",
+      "identifiers": [
+        "SemanticScholar:a76dd92285527795dba3e6188690f4a80674ea0c"
+      ],
+      "semantic_scholar_id": "a76dd92285527795dba3e6188690f4a80674ea0c",
+      "doi": "10.1109/ICC52391.2025.11161709",
+      "canonical_id": "DOI:10.1109/ICC52391.2025.11161709",
+      "authors": [
+        "Abdelkader Mekrache",
+        "A. Ksentini",
+        "C. Verikoukis"
+      ],
+      "priority": 4,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 4,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 553,
+        "matched_prestigious_venue": null
+      },
+      "reason": "共有される複数のLLMへ到着時刻が予測できないタスクをSLOの締切内に割り当てる問題を深層強化学習によるルーティング（タスクスケジューリング）で解き、ラウンドロビンやランダム割当より実条件評価で優れることを示しており、LLMサービングのスケジューリングへの直接の技術的貢献が要旨で確認できるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-b23a46d4b9be",
+    "round": "libimp-b23a46d4b9bea466-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-b23a46d4b9bea466-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-b23a46d4b9bea466-pre01.json",
+    "receipt": "sha256:cb2fc6a783d5b963eab24238917620cf1a379006c8892f82836fdce29c3b515e"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-b23a46d4b9be",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
