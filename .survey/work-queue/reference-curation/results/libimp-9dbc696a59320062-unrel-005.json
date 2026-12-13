@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9dbc696a59320062-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2112.06736",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2112.06736",
+    "identity_tokens": [
+      "arXiv:2112.06736"
+    ],
+    "reason": "知識グラフ三つ組みを入力へ統合しBERTの系列長制約下で知識を捨てずに使うRoof-Transformerであり、知識強化した言語理解が主題で推論サービングの機構ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-13T14:34:48+00:00",
+    "last_checked_at": "2026-12-13T14:34:48+00:00",
+    "linked_from": [],
+    "title": "Roof-Transformer: Divided and Joined Understanding with Knowledge Enhancement"
+  },
+  "processed_at": "2026-12-13T14:34:48+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9dbc696a5932",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

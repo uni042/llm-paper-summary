@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-852569deccccb27b-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.23919/splitech65624.2025.11091755",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.23919/splitech65624.2025.11091755",
+    "identity_tokens": [
+      "DOI:10.23919/splitech65624.2025.11091755"
+    ],
+    "reason": "CPU/GPU/FPGA混在のスマートIoT向けにLLM駆動の協調コンパイルと最適化を行うAI-COMPILERの構想を提示する論文であり、異種基盤向けコンパイル最適化という推論コンパイル周辺に関わるが、ビジョン提示が中心で具体的な推論実行機構や実測は要旨で確認できないためborderlineとした。",
+    "first_checked_at": "2026-12-13T14:34:47+00:00",
+    "last_checked_at": "2026-12-13T14:34:47+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Towards AI-Augmented Co-Compilation for Smart IoT Systems Through Domain-Specific LLMs"
+  },
+  "processed_at": "2026-12-13T14:34:47+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-852569decccc",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

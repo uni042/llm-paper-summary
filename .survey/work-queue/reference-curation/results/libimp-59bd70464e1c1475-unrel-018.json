@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-59bd70464e1c1475-unrel-018",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1145/3847307",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1145/3847307",
+    "identity_tokens": [
+      "DOI:10.1145/3847307"
+    ],
+    "reason": "複数LLMエージェントの自己信頼度とピア評価の乖離や独立事例間の誤り相関を実測するマルチエージェント信頼性の分析であり、推論実行ではなくエージェント間検証の前提検証が主題なためunrelatedとした。",
+    "first_checked_at": "2026-12-13T14:34:46+00:00",
+    "last_checked_at": "2026-12-13T14:34:46+00:00",
+    "linked_from": [],
+    "title": "When Too Many Cooks Spoil the Broth: Three Failure Modes of Multi-Agent LLM Reliability"
+  },
+  "processed_at": "2026-12-13T14:34:46+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-59bd70464e1c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

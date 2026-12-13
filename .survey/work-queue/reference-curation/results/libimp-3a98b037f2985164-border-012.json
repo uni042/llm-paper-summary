@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3a98b037f2985164-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2603.06331",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2603.06331",
+    "identity_tokens": [
+      "arXiv:2603.06331"
+    ],
+    "reason": "WorldCacheは拡散世界モデルの反復デノイズを、曲率スコアでトークン予測可能性を見積もる異種トークンキャッシュで学習なしに高速化する枠組みであり、特徴キャッシュによる推論高速化は推論機構と通じるが、対象は世界モデルのシミュレーション生成であってLLM推論ではないため。",
+    "first_checked_at": "2026-12-13T14:34:45+00:00",
+    "last_checked_at": "2026-12-13T14:34:45+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "WorldCache: Accelerating World Models for Free via Heterogeneous Token Caching"
+  },
+  "processed_at": "2026-12-13T14:34:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3a98b037f298",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-13T12:24:42+00:00",
-  "record_count": 16284,
+  "updated_at": "2026-12-13T14:34:50+00:00",
+  "record_count": 16299,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -257670,6 +257670,202 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Secformer: Privacy-preserving atomic-level componentized transformer-like model with MPC"
+    },
+    "DOI:10.1145/3680256.3721312": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3680256.3721312",
+      "identity_tokens": [
+        "DOI:10.1145/3680256.3721312"
+      ],
+      "reason": "EMU-LLMはサードパーティLLM APIをエミュレータで置き換え、LLMベースWebアプリの速度・安定性・資源使用を低コストに性能評価する枠組みであり、アプリ層の負荷試験が主眼でLLMサービング基盤自体の計測・シミュレーションとは対象がずれるため。",
+      "first_checked_at": "2026-12-13T14:34:43+00:00",
+      "last_checked_at": "2026-12-13T14:34:43+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "EMU-LLM: Emulators for Performance Evaluation of LLM-based Applications"
+    },
+    "arXiv:2511.18670": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.18670",
+      "identity_tokens": [
+        "arXiv:2511.18670"
+      ],
+      "reason": "DCRは二次自己注意を効率的注意代替へ差し替える際の不安定化を、決定的に減衰する混合重みで抑えるモジュール置換手法であり、効率的注意の導入技術とは接するが、検証は単一シードの制御研究で推論時の速度・メモリ評価は要旨に示されていないため。",
+      "first_checked_at": "2026-12-13T14:34:44+00:00",
+      "last_checked_at": "2026-12-13T14:34:44+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Deterministic Continuous Replacement: Fast and Stable Module Replacement in Pretrained Transformers"
+    },
+    "arXiv:1910.04940": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:1910.04940",
+      "identity_tokens": [
+        "arXiv:1910.04940"
+      ],
+      "reason": "Blinkは異種ネットワーク環境でも帯域を使い切る高速で汎用的な集合通信を提案しGPU間のパラメータ同期オーバーヘッドを下げるが、要旨の主対象はデータ並列訓練の同期であり、分散推論への適用や推論ワークロードでの評価は示されていないため。",
+      "first_checked_at": "2026-12-13T14:34:44+00:00",
+      "last_checked_at": "2026-12-13T14:34:44+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Blink: Fast and Generic Collectives for Distributed ML"
+    },
+    "arXiv:1812.09664": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:1812.09664",
+      "identity_tokens": [
+        "arXiv:1812.09664"
+      ],
+      "reason": "デコーダ入力を句表や単語埋め込み変換で強化し非自己回帰翻訳の精度を上げる研究で、非自己回帰デコードによる推論高速化が前提にあるものの、提案の主眼は翻訳精度の回復であり推論速度の新たな機構や定量評価は要旨に示されていないため。",
+      "first_checked_at": "2026-12-13T14:34:44+00:00",
+      "last_checked_at": "2026-12-13T14:34:44+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Non-Autoregressive Neural Machine Translation with Enhanced Decoder Input"
+    },
+    "arXiv:2602.22948": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.22948",
+      "identity_tokens": [
+        "arXiv:2602.22948"
+      ],
+      "reason": "ToProVARは注意エントロピー分析からトークン・層・スケールの3次元で疎性を特定し視覚自己回帰（VAR）生成を加速する最適化枠組みであり、生成推論の高速化という機構はLLM推論と通じるが、対象は画像生成モデルでありLLMへの適用は要旨に示されていないため。",
+      "first_checked_at": "2026-12-13T14:34:45+00:00",
+      "last_checked_at": "2026-12-13T14:34:45+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "ToProVAR: Efficient Visual Autoregressive Modeling via Tri-Dimensional Entropy-Aware Semantic Analysis and Sparsity Optimization"
+    },
+    "arXiv:2602.21103": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.21103",
+      "identity_tokens": [
+        "arXiv:2602.21103"
+      ],
+      "reason": "プロンプトレベル蒸留は教師の推論パターンを生徒のシステムプロンプトへ移し、微調整なしに小モデルの推論性能を前線級へ近づける手法で、テスト時推論コストとレイテンシを動機に挙げるものの、評価は分類タスクのF1等であり推論システムとしての速度・コストの定量評価は要旨に示されていないため。",
+      "first_checked_at": "2026-12-13T14:34:45+00:00",
+      "last_checked_at": "2026-12-13T14:34:45+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Prompt-Level Distillation: A Non-Parametric Alternative to Model Fine-Tuning for Efficient Reasoning"
+    },
+    "arXiv:2601.14304": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.14304",
+      "identity_tokens": [
+        "arXiv:2601.14304"
+      ],
+      "reason": "Plan-Criticは自己回帰音声生成の接頭辞から最終品質を予測し、低忠実な軌跡を早期に剪定して計算を有望な種へ再配分する推論時ガイド付きデコードであり、デコード時計算配分の機構は含むが対象はテキスト音声生成であってLLM推論への適用は要旨に示されていないため。",
+      "first_checked_at": "2026-12-13T14:34:45+00:00",
+      "last_checked_at": "2026-12-13T14:34:45+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Guided by the Plan: Enhancing Faithful Autoregressive Text-to-Audio Generation with Guided Decoding"
+    },
+    "arXiv:2603.06331": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.06331",
+      "identity_tokens": [
+        "arXiv:2603.06331"
+      ],
+      "reason": "WorldCacheは拡散世界モデルの反復デノイズを、曲率スコアでトークン予測可能性を見積もる異種トークンキャッシュで学習なしに高速化する枠組みであり、特徴キャッシュによる推論高速化は推論機構と通じるが、対象は世界モデルのシミュレーション生成であってLLM推論ではないため。",
+      "first_checked_at": "2026-12-13T14:34:45+00:00",
+      "last_checked_at": "2026-12-13T14:34:45+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "WorldCache: Accelerating World Models for Free via Heterogeneous Token Caching"
+    },
+    "DOI:10.1109/isitia66279.2025.11137427": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/isitia66279.2025.11137427",
+      "identity_tokens": [
+        "DOI:10.1109/isitia66279.2025.11137427"
+      ],
+      "reason": "資源制約ハードウェア上にローカル配置したQwen2.5等の小型言語モデルとスライディングウィンドウで長文インタビューのオープンコーディングを行う手法であり、オンデバイス配置と文脈ウィンドウ処理に関わるが、主題は質的研究支援で推論スループットや遅延の実測機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-13T14:34:46+00:00",
+      "last_checked_at": "2026-12-13T14:34:46+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Enabling Qualitative Research with Small Language Models: A Sliding Window Method for Open Coding on Resource-Constrained Hardware"
+    },
+    "DOI:10.1109/tnsm.2026.3695074": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tnsm.2026.3695074",
+      "identity_tokens": [
+        "DOI:10.1109/tnsm.2026.3695074"
+      ],
+      "reason": "LLM本体の代わりに領域特化した小型プロキシモデル群へツール利用を委譲し蒸留と強化学習で育てるProxyLLMであり、小型モデルへの委譲という推論構成に関わるが、主題はツール利用能力の向上で推論コストや遅延の実測・機構提案は要旨で確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-13T14:34:46+00:00",
+      "last_checked_at": "2026-12-13T14:34:46+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "ProxyLLM: Augmenting LLMs With Proxy Models for Tool Utilization in Network Service Generation"
+    },
+    "DOI:10.23919/splitech65624.2025.11091755": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.23919/splitech65624.2025.11091755",
+      "identity_tokens": [
+        "DOI:10.23919/splitech65624.2025.11091755"
+      ],
+      "reason": "CPU/GPU/FPGA混在のスマートIoT向けにLLM駆動の協調コンパイルと最適化を行うAI-COMPILERの構想を提示する論文であり、異種基盤向けコンパイル最適化という推論コンパイル周辺に関わるが、ビジョン提示が中心で具体的な推論実行機構や実測は要旨で確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-13T14:34:47+00:00",
+      "last_checked_at": "2026-12-13T14:34:47+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Towards AI-Augmented Co-Compilation for Smart IoT Systems Through Domain-Specific LLMs"
+    },
+    "DOI:10.3103/s0005105525701328": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.3103/s0005105525701328",
+      "identity_tokens": [
+        "DOI:10.3103/s0005105525701328"
+      ],
+      "reason": "19世紀新聞OCRの後処理正規化にINT4へ4ビット量子化した7〜8B級軽量LLMを消費者級RTX 4060 Ti上で1ページ約35秒で動かすパイプラインであり、量子化モデルのオンデバイス的実運用と処理時間の報告を含むが、提案の中心はOCR正規化応用で新たな量子化・推論機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-13T14:34:47+00:00",
+      "last_checked_at": "2026-12-13T14:34:47+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Normalization of Text Recognized by Optical Character Recognition Using Lightweight LLMs"
+    },
+    "DOI:10.48550/arxiv.2211.09945": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.48550/arxiv.2211.09945",
+      "identity_tokens": [
+        "DOI:10.48550/arxiv.2211.09945",
+        "arXiv:2211.09945"
+      ],
+      "reason": "頑健性保証付きで圧縮モデルを自動探索・訓練し資源制約プラットフォームへ配置可能にするVeriCompressを扱う研究であり、モデル圧縮によるエッジ推論配置に関わるが、対象は一般のニューラルネットワークの安全性重視圧縮でLLM推論向けの実測や機構は確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-13T14:34:47+00:00",
+      "last_checked_at": "2026-12-13T14:34:47+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "SparseVLR: A Novel Framework for Verified Locally Robust Sparse Neural Networks Search"
+    },
+    "DOI:10.1145/3793926": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3793926",
+      "identity_tokens": [
+        "DOI:10.1145/3793926"
+      ],
+      "reason": "SSD特性にbest-first探索を整合させオンディスクでもインメモリ比1.14〜2.02倍の探索遅延に抑えるグラフ型ベクトル探索システムPipeANNであり、RAG等の検索基盤の低遅延化に関わるシステム成果だが、対象は近似最近傍探索自体でLLMのデコードやサービング機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-13T14:34:47+00:00",
+      "last_checked_at": "2026-12-13T14:34:47+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Achieving Low-Latency Graph-Based Vector Search via Aligning Best-First Search Algorithm with SSD"
+    },
+    "arXiv:2507.22921": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2507.22921",
+      "identity_tokens": [
+        "arXiv:2507.22921"
+      ],
+      "reason": "候補回答に含まれる場合のみ正答とみなし誤答テキストをより予測力が高く遅い言語モデルへ段階的に渡すカスケード型言語モデルチェーンLMCであり、安価な前段と高性能な後段を繋ぐ推論カスケード構成に関わるが、主題は知識抽出の正確性で推論コスト削減の定量評価は要旨の中心ではないためborderlineとした。",
+      "first_checked_at": "2026-12-13T14:34:48+00:00",
+      "last_checked_at": "2026-12-13T14:34:48+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Fast and Accurate Contextual Knowledge Extraction Using Cascading Language Model Chains and Candidate Answers"
     }
   }
 }

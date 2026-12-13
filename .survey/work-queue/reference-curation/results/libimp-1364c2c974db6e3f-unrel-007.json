@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1364c2c974db6e3f-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2512.05700",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2512.05700",
+    "identity_tokens": [
+      "arXiv:2512.05700"
+    ],
+    "reason": "要素的な忠実性指標を木ベースモデルで融合し人間判断との相関を高めるfaithfulness評価手法であり、対象はLLM出力の信頼性評価の精度であって推論の実行・サービング機構への貢献は要旨に示されていないため。",
+    "first_checked_at": "2026-12-13T14:34:44+00:00",
+    "last_checked_at": "2026-12-13T14:34:44+00:00",
+    "linked_from": [],
+    "title": "Faithfulness metric fusion: Improving the evaluation of LLM trustworthiness across domains"
+  },
+  "processed_at": "2026-12-13T14:34:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1364c2c974db",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

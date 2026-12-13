@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8e32e99a3f6ff866-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.09355",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.09355",
+    "identity_tokens": [
+      "arXiv:2510.09355"
+    ],
+    "reason": "自然言語からSOAR認知アーキテクチャの生成型記号規則をLLMで自動生成するNL2GenSymであり、規則コーディング支援の応用で推論基盤を扱わないためunrelatedとした。",
+    "first_checked_at": "2026-12-13T14:34:47+00:00",
+    "last_checked_at": "2026-12-13T14:34:47+00:00",
+    "linked_from": [],
+    "title": "NL2GenSym: Natural Language to Generative Symbolic Rules for SOAR Cognitive Architecture via Large Language Models"
+  },
+  "processed_at": "2026-12-13T14:34:47+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8e32e99a3f6f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

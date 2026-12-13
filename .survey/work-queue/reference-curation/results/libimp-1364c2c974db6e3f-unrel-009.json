@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1364c2c974db6e3f-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2512.20328",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2512.20328",
+    "identity_tokens": [
+      "arXiv:2512.20328"
+    ],
+    "reason": "FeatureSHAPはShapley値に基づきソフトウェア工学タスクにおけるLLM出力への入力特徴の寄与を自動帰属する説明可能性枠組みであり、対象はコード生成等の説明であって推論システムの機構ではないため。",
+    "first_checked_at": "2026-12-13T14:34:44+00:00",
+    "last_checked_at": "2026-12-13T14:34:44+00:00",
+    "linked_from": [],
+    "title": "Toward Explaining Large Language Models in Software Engineering Tasks"
+  },
+  "processed_at": "2026-12-13T14:34:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1364c2c974db",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0f4935899fbd61d5-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/mmul.2025.3530004",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/mmul.2025.3530004",
+    "identity_tokens": [
+      "DOI:10.1109/mmul.2025.3530004"
+    ],
+    "reason": "Pro-MAは事前学習VLM内部の事実知識の所在を進行的マージン帰属で同定する知識帰属手法であり、対象はモデルの解釈可能性分析であってLLM推論システムの効率や実行機構ではないため。",
+    "first_checked_at": "2026-12-13T14:34:44+00:00",
+    "last_checked_at": "2026-12-13T14:34:44+00:00",
+    "linked_from": [],
+    "title": "Pro-MA: Progressively Margin-Based Attribution in Pretrained Vision–Language Models"
+  },
+  "processed_at": "2026-12-13T14:34:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0f4935899fbd",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

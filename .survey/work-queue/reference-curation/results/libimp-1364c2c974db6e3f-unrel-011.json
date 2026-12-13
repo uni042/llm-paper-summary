@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1364c2c974db6e3f-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/iccv51070.2023.01587",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/iccv51070.2023.01587",
+    "identity_tokens": [
+      "DOI:10.1109/iccv51070.2023.01587"
+    ],
+    "reason": "EfficientViTは軽量なマルチスケール注意で高解像度密予測を行うビジョンモデル族であり、ハードウェア効率的な演算は画像密予測の文脈のものであってLLM推論システムへの適用は要旨に示されていないため。",
+    "first_checked_at": "2026-12-13T14:34:44+00:00",
+    "last_checked_at": "2026-12-13T14:34:44+00:00",
+    "linked_from": [],
+    "title": "EfficientViT: Lightweight Multi-Scale Attention for High-Resolution Dense Prediction"
+  },
+  "processed_at": "2026-12-13T14:34:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1364c2c974db",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1364c2c974db6e3f-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2304.09184",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2304.09184",
+    "identity_tokens": [
+      "arXiv:2304.09184"
+    ],
+    "reason": "FEARecは自己注意を周波数領域で拡張し高周波情報と周期性を捉える逐次推薦モデルであり、対象は推薦タスクの精度であってLLM推論システムの実行機構ではないため。",
+    "first_checked_at": "2026-12-13T14:34:44+00:00",
+    "last_checked_at": "2026-12-13T14:34:44+00:00",
+    "linked_from": [],
+    "title": "Frequency Enhanced Hybrid Attention Network for Sequential Recommendation"
+  },
+  "processed_at": "2026-12-13T14:34:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1364c2c974db",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3a98b037f2985164-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2601.14304",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2601.14304",
+    "identity_tokens": [
+      "arXiv:2601.14304"
+    ],
+    "reason": "Plan-Criticは自己回帰音声生成の接頭辞から最終品質を予測し、低忠実な軌跡を早期に剪定して計算を有望な種へ再配分する推論時ガイド付きデコードであり、デコード時計算配分の機構は含むが対象はテキスト音声生成であってLLM推論への適用は要旨に示されていないため。",
+    "first_checked_at": "2026-12-13T14:34:45+00:00",
+    "last_checked_at": "2026-12-13T14:34:45+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Guided by the Plan: Enhancing Faithful Autoregressive Text-to-Audio Generation with Guided Decoding"
+  },
+  "processed_at": "2026-12-13T14:34:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3a98b037f298",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

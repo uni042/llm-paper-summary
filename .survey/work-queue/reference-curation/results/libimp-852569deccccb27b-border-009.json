@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-852569deccccb27b-border-009",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.3103/s0005105525701328",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.3103/s0005105525701328",
+    "identity_tokens": [
+      "DOI:10.3103/s0005105525701328"
+    ],
+    "reason": "19世紀新聞OCRの後処理正規化にINT4へ4ビット量子化した7〜8B級軽量LLMを消費者級RTX 4060 Ti上で1ページ約35秒で動かすパイプラインであり、量子化モデルのオンデバイス的実運用と処理時間の報告を含むが、提案の中心はOCR正規化応用で新たな量子化・推論機構ではないためborderlineとした。",
+    "first_checked_at": "2026-12-13T14:34:47+00:00",
+    "last_checked_at": "2026-12-13T14:34:47+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Normalization of Text Recognized by Optical Character Recognition Using Lightweight LLMs"
+  },
+  "processed_at": "2026-12-13T14:34:47+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-852569decccc",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

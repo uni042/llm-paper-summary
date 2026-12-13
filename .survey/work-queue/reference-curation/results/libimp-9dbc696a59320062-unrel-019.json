@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9dbc696a59320062-unrel-019",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.01461",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.01461",
+    "identity_tokens": [
+      "arXiv:2510.01461"
+    ],
+    "reason": "訓練済みニューラルネットを含む最適化問題へ方向性攻撃を転用して上昇方向を効率的に求める手法であり、最適化のサブルーチンが主題で推論サービングの機構ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-13T14:34:48+00:00",
+    "last_checked_at": "2026-12-13T14:34:48+00:00",
+    "linked_from": [],
+    "title": "Optimization by Directional Attacks: Solving Problems with Neural Network Surrogates"
+  },
+  "processed_at": "2026-12-13T14:34:48+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9dbc696a5932",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

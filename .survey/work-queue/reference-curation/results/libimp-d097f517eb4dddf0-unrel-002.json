@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d097f517eb4dddf0-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2503.20752",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2503.20752",
+    "identity_tokens": [
+      "arXiv:2503.20752"
+    ],
+    "reason": "CoT教師あり微調整と強化学習微調整の2段階で視覚言語モデルの視覚推論を上げるReason-RFTであり、視覚推論能力の訓練が主題で推論サービングではないためunrelatedとした。",
+    "first_checked_at": "2026-12-13T14:34:49+00:00",
+    "last_checked_at": "2026-12-13T14:34:49+00:00",
+    "linked_from": [],
+    "title": "Reason-RFT: Reinforcement Fine-Tuning for Visual Reasoning"
+  },
+  "processed_at": "2026-12-13T14:34:49+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d097f517eb4d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1364c2c974db6e3f-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2511.18670",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2511.18670",
+    "identity_tokens": [
+      "arXiv:2511.18670"
+    ],
+    "reason": "DCRは二次自己注意を効率的注意代替へ差し替える際の不安定化を、決定的に減衰する混合重みで抑えるモジュール置換手法であり、効率的注意の導入技術とは接するが、検証は単一シードの制御研究で推論時の速度・メモリ評価は要旨に示されていないため。",
+    "first_checked_at": "2026-12-13T14:34:44+00:00",
+    "last_checked_at": "2026-12-13T14:34:44+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Deterministic Continuous Replacement: Fast and Stable Module Replacement in Pretrained Transformers"
+  },
+  "processed_at": "2026-12-13T14:34:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1364c2c974db",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

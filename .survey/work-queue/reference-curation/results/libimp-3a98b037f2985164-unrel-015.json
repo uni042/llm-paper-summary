@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3a98b037f2985164-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2605.07931",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2605.07931",
+    "identity_tokens": [
+      "arXiv:2605.07931"
+    ],
+    "reason": "OneWM-VLAは保持するカメラ視点ごとに将来ステップあたり1トークンの予測表現へ視覚特徴を圧縮しロボット行動と共同生成する世界モデルであり、対象はVLAポリシーの制御性能であってLLM推論システムの実行機構ではないため。",
+    "first_checked_at": "2026-12-13T14:34:46+00:00",
+    "last_checked_at": "2026-12-13T14:34:46+00:00",
+    "linked_from": [],
+    "title": "One Token Per Frame: Reconsidering Visual Bandwidth in World Models for VLA Policy"
+  },
+  "processed_at": "2026-12-13T14:34:46+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3a98b037f298",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

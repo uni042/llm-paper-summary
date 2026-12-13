@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9f759053820c4e14-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:d390dc8fa82d61266978e5fea23b51e898a542a3",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:d390dc8fa82d61266978e5fea23b51e898a542a3",
+    "identity_tokens": [
+      "SemanticScholar:d390dc8fa82d61266978e5fea23b51e898a542a3"
+    ],
+    "reason": "タイトルはTransformerによる移転可能な時間別オゾン予測を明示しており、対象は大気環境の時系列予測であってLLM推論システムの実行機構ではないため。",
+    "first_checked_at": "2026-12-13T14:34:48+00:00",
+    "last_checked_at": "2026-12-13T14:34:48+00:00",
+    "linked_from": [],
+    "title": "Transferable Hourly Ozone Forecasting with Transformers"
+  },
+  "processed_at": "2026-12-13T14:34:48+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9f759053820c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

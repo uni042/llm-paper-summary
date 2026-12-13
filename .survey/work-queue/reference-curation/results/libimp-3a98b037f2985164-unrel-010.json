@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3a98b037f2985164-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2602.20751",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2602.20751",
+    "identity_tokens": [
+      "arXiv:2602.20751"
+    ],
+    "reason": "SibylSenseは検証器報酬で調整するメモリバンクにより凍結したルーブリック生成器を推論時学習させ、RL後訓練の報酬設計を頑健化する手法であり、対象はアライメントの報酬構築であって推論システムの実行機構ではないため。",
+    "first_checked_at": "2026-12-13T14:34:46+00:00",
+    "last_checked_at": "2026-12-13T14:34:46+00:00",
+    "linked_from": [],
+    "title": "SibylSense: Adaptive Rubric Learning via Memory Tuning and Adversarial Probing"
+  },
+  "processed_at": "2026-12-13T14:34:46+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3a98b037f298",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8e32e99a3f6ff866-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2511.01091",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2511.01091",
+    "identity_tokens": [
+      "arXiv:2511.01091"
+    ],
+    "reason": "大規模音声言語モデルで生成音声の欠落事象を解析し検索で補うフィードバック駆動RAG音声生成AudioRAG+であり、音声生成応用でLLM推論基盤を扱わないためunrelatedとした。",
+    "first_checked_at": "2026-12-13T14:34:47+00:00",
+    "last_checked_at": "2026-12-13T14:34:47+00:00",
+    "linked_from": [],
+    "title": "AudioRAG+: Feedback-driven Retrieval-augmented Audio Generation with Large Audio Language Models"
+  },
+  "processed_at": "2026-12-13T14:34:47+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8e32e99a3f6f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
