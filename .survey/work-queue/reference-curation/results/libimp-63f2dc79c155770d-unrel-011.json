@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-63f2dc79c155770d-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1016/j.csl.2025.101905",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1016/j.csl.2025.101905",
+    "identity_tokens": [
+      "DOI:10.1016/j.csl.2025.101905"
+    ],
+    "reason": "バスク語・スペイン語の二言語議会録音に対する音声LLMと再スコアリングのASR性能評価であり、対象は音声認識タスクの精度評価であって推論システムへの貢献はないため対象外とする。",
+    "first_checked_at": "2026-12-13T08:24:14+00:00",
+    "last_checked_at": "2026-12-13T08:24:14+00:00",
+    "linked_from": [],
+    "title": "Do modern speech LLMs and re-scoring techniques improve bilingual ASR performance for Basque and Spanish in domain-specific contexts?"
+  },
+  "processed_at": "2026-12-13T08:24:14+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-63f2dc79c155",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

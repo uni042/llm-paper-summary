@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-29c290b2cfc1c559-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2308.08709",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2308.08709",
+    "identity_tokens": [
+      "arXiv:2308.08709"
+    ],
+    "reason": "入力複雑度に応じて計算量を変える動的ニューラルネットワークの頑健性トレードオフを評価した研究であり、対象は動的機構の敵対的頑健性の実証分析であって新たな推論効率機構の提案ではないため対象外とする。",
+    "first_checked_at": "2026-12-13T08:24:12+00:00",
+    "last_checked_at": "2026-12-13T08:24:12+00:00",
+    "linked_from": [],
+    "title": "Dynamic Neural Network is All You Need: Understanding the Robustness of Dynamic Mechanisms in Neural Networks"
+  },
+  "processed_at": "2026-12-13T08:24:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-29c290b2cfc1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

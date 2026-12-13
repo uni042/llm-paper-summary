@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f228f6f9ae46aa17-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:e0477de7a44abc7d8232c034ebf31cd9d75e56e3",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:e0477de7a44abc7d8232c034ebf31cd9d75e56e3",
+    "identity_tokens": [
+      "SemanticScholar:e0477de7a44abc7d8232c034ebf31cd9d75e56e3"
+    ],
+    "reason": "タイトル自体が深層学習による魚類認識という水産・画像認識応用であることを明示しており、LLM推論システムの主題ではないためタイトル段階で除外する。",
+    "first_checked_at": "2026-12-13T08:24:17+00:00",
+    "last_checked_at": "2026-12-13T08:24:17+00:00",
+    "linked_from": [],
+    "title": "Employing Deep Learning for Fish Recognition"
+  },
+  "processed_at": "2026-12-13T08:24:17+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f228f6f9ae46",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

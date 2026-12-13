@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-63f2dc79c155770d-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2511.21106",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2511.21106",
+    "identity_tokens": [
+      "arXiv:2511.21106"
+    ],
+    "reason": "視覚トークンを圧縮した効率的MLLMについて、教師と生徒の不均衡な視覚トークンをハンガリアンマッチングで整列させ親和性・意味の知識蒸留で精度を回復するEM-KDであり、MLLM推論の資源消費削減という目的には直接関係するが、貢献の実体は効率モデルを作る蒸留学習手法でありサービング機構ではないためborderlineとする。",
+    "first_checked_at": "2026-12-13T08:24:14+00:00",
+    "last_checked_at": "2026-12-13T08:24:14+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "EM-KD: Distilling Efficient Multimodal Large Language Model with Unbalanced Vision Tokens"
+  },
+  "processed_at": "2026-12-13T08:24:14+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-63f2dc79c155",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

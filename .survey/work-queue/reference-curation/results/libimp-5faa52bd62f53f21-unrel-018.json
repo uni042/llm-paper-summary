@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5faa52bd62f53f21-unrel-018",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2505.13376",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2505.13376",
+    "identity_tokens": [
+      "arXiv:2505.13376"
+    ],
+    "reason": "VLMで競合を検出し信号時相論理へ変換してMILPで解くことで異種ロボットチームの相互扶助を仲介するフレームワークであり、対象は倉庫ロボットの協調制御であってLLM推論の実行機構ではないため対象外とする。",
+    "first_checked_at": "2026-12-13T08:24:14+00:00",
+    "last_checked_at": "2026-12-13T08:24:14+00:00",
+    "linked_from": [],
+    "title": "Seeing, Saying, Solving: An LLM-to-TL Framework for Cooperative Robots"
+  },
+  "processed_at": "2026-12-13T08:24:14+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5faa52bd62f5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

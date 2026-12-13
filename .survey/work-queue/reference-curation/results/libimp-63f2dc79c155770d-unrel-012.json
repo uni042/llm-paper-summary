@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-63f2dc79c155770d-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1080/10400419.2024.2361217",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1080/10400419.2024.2361217",
+    "identity_tokens": [
+      "DOI:10.1080/10400419.2024.2361217"
+    ],
+    "reason": "未証明の選択肢を人間が選びLLMが避けるという創造性における『異常の増幅』を論じた心理学・認知の論考であり、対象は人間とLLMの選択行動の分析であって推論システムとは無関係のため対象外とする。",
+    "first_checked_at": "2026-12-13T08:24:14+00:00",
+    "last_checked_at": "2026-12-13T08:24:14+00:00",
+    "linked_from": [],
+    "title": "Amplifying the Anomaly: How Humans Choose Unproven Options and Large Language Models Avoid Them"
+  },
+  "processed_at": "2026-12-13T08:24:14+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-63f2dc79c155",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
