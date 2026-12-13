@@ -1,0 +1,314 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261213-freshA-r01::chunk-0001-of-0003",
+  "reference_main_sha": "9911697a317f23dda7a32b84acea8cf1350209bc",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "DOI:10.1109/ICTC66702.2025.11388621",
+      "identity_tokens": [
+        "DOI:10.1109/ICTC66702.2025.11388621"
+      ],
+      "title": "A Survey on Lightweight Simulation Frameworks for Large-scale LLM Workloads",
+      "reason": "大規模LLMワークロードの性能を所与のデバイス上で高速に見積もる軽量シミュレータ群を、プロファイリングやハードウェア特性解析に基づく推定手法の観点から総覧・分析したサーベイであり、推論基盤の性能シミュレーションそのものを対象とするため。",
+      "source_url": "https://doi.org/10.1109/ICTC66702.2025.11388621",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T23:30:00+09:00",
+      "last_checked_at": "2026-12-13T23:30:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 285
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/IJCNN64981.2025.11228267",
+      "identity_tokens": [
+        "DOI:10.1109/IJCNN64981.2025.11228267"
+      ],
+      "title": "Balanced and Efficient Spiking Neural Networks",
+      "reason": "興奮性・抑制性入力のタイトバランスをスパイキングNNへ導入し複雑な分類問題で効率的で頑健なスパイク符号を示す研究であり、対象はニューロモルフィックな分類モデルであってLLM推論の実行機構ではないため。",
+      "source_url": "https://doi.org/10.1109/IJCNN64981.2025.11228267",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T23:30:00+09:00",
+      "last_checked_at": "2026-12-13T23:30:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 286
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/MMUL.2025.3530004",
+      "identity_tokens": [
+        "DOI:10.1109/MMUL.2025.3530004"
+      ],
+      "title": "Pro-MA: Progressively Margin-Based Attribution in Pretrained Vision–Language Models",
+      "reason": "Pro-MAは事前学習VLM内部の事実知識の所在を進行的マージン帰属で同定する知識帰属手法であり、対象はモデルの解釈可能性分析であってLLM推論システムの効率や実行機構ではないため。",
+      "source_url": "https://doi.org/10.1109/MMUL.2025.3530004",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T23:30:00+09:00",
+      "last_checked_at": "2026-12-13T23:30:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 291
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/Trustcom66490.2025.00169",
+      "identity_tokens": [
+        "DOI:10.1109/Trustcom66490.2025.00169"
+      ],
+      "title": "SafeMLLM: Extending Safety Alignment from Single-Modal LLMs to Multimodal LLMs",
+      "reason": "SafeMLLMは画像・音声・動画入力で破られるマルチモーダルLLMの安全アライメントをVAdvBench構築等で論じる研究であり、対象は出力の安全性であって推論の実行・サービング機構ではないため。",
+      "source_url": "https://doi.org/10.1109/Trustcom66490.2025.00169",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T23:30:00+09:00",
+      "last_checked_at": "2026-12-13T23:30:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 300
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/UBMK67458.2025.11206775",
+      "identity_tokens": [
+        "DOI:10.1109/UBMK67458.2025.11206775"
+      ],
+      "title": "Design and Performance Analysis for Tabular Data by Using LLM’s with Limited VRAM",
+      "reason": "VRAM制約下でLlama 3の70B/7Bを用い表形式データへの自然言語問い合わせチャットボットを構築し、データ直列化等の工夫を比較した研究であり、狙いは構造化データ理解の精度であって推論システムの性能機構の提案ではないため。",
+      "source_url": "https://doi.org/10.1109/UBMK67458.2025.11206775",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T23:30:00+09:00",
+      "last_checked_at": "2026-12-13T23:30:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 301
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/WCCEST66994.2025.11389961",
+      "identity_tokens": [
+        "DOI:10.1109/WCCEST66994.2025.11389961"
+      ],
+      "title": "LLM-Augmented Reinforcement Learning for Adaptive and Intelligent Decision-Making",
+      "reason": "LLMの意味推論を強化学習の探索・報酬整形へ組み込み自動運転タスクで適応的意思決定を目指すLLM-RL枠組みであり、対象は意思決定ポリシーの学習であってLLM推論システムの実行機構ではないため。",
+      "source_url": "https://doi.org/10.1109/WCCEST66994.2025.11389961",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T23:30:00+09:00",
+      "last_checked_at": "2026-12-13T23:30:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 301
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3680256.3721312",
+      "identity_tokens": [
+        "DOI:10.1145/3680256.3721312"
+      ],
+      "title": "EMU-LLM: Emulators for Performance Evaluation of LLM-based Applications",
+      "reason": "EMU-LLMはサードパーティLLM APIをエミュレータで置き換え、LLMベースWebアプリの速度・安定性・資源使用を低コストに性能評価する枠組みであり、アプリ層の負荷試験が主眼でLLMサービング基盤自体の計測・シミュレーションとは対象がずれるため。",
+      "source_url": "https://doi.org/10.1145/3680256.3721312",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T23:30:00+09:00",
+      "last_checked_at": "2026-12-13T23:30:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 306
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3748777.3748812",
+      "identity_tokens": [
+        "DOI:10.1145/3748777.3748812"
+      ],
+      "title": "Learning from Spatio-Temporal Data in the LLM Era: Foundations, Models, and Emerging Trends",
+      "reason": "LLM時代の時空間データ学習について、軌跡の予測・生成・再構成やモビリティデータ管理を概観するチュートリアルであり、対象は時空間データ分析の方法論であってLLM推論システムの実行機構ではないため。",
+      "source_url": "https://doi.org/10.1145/3748777.3748812",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T23:30:00+09:00",
+      "last_checked_at": "2026-12-13T23:30:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 308
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3800227.3800276",
+      "identity_tokens": [
+        "DOI:10.1145/3800227.3800276"
+      ],
+      "title": "Research on NL2SQL in the logistics field based on large language models under resource constraints",
+      "reason": "資源制約下の物流分野で政策照会向けNL2SQLの精度と性能の両立を図る応用研究であり、低資源化はドメイン適応の文脈のものであって汎用LLM推論システムの機構提案は要旨に示されていないため。",
+      "source_url": "https://doi.org/10.1145/3800227.3800276",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T23:30:00+09:00",
+      "last_checked_at": "2026-12-13T23:30:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 311
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.18653/2026.uncertainlp-main.7",
+      "identity_tokens": [
+        "DOI:10.18653/2026.uncertainlp-main.7"
+      ],
+      "title": "Idiomatic Blind Spots in Discrete Diffusion Models",
+      "reason": "離散拡散言語モデルの慣用句処理能力をクローズテスト等で評価し双方向注意による語彙理解の盲点を探る研究であり、対象は拡散モデルの言語能力評価であって推論の実行・サービング機構ではないため。",
+      "source_url": "https://doi.org/10.18653/2026.uncertainlp-main.7",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T23:30:00+09:00",
+      "last_checked_at": "2026-12-13T23:30:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 319
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.18653/v1/2026.knowfm-1.13",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2026.knowfm-1.13"
+      ],
+      "title": "Knowledge Localization and Editability in Small Language Models: A Multi-Stage Experimental Study",
+      "reason": "2〜3B級SLMにおける事実知識の局在・圧縮効果・編集可能性を因果トレーシングで多段階に調べた実証研究であり、ここでの圧縮は知識格納の構造分析を指し、推論向けモデル圧縮や実行機構の提案ではないため。",
+      "source_url": "https://doi.org/10.18653/v1/2026.knowfm-1.13",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T23:30:00+09:00",
+      "last_checked_at": "2026-12-13T23:30:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 320
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2509.23235",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2509.23235"
+      ],
+      "title": "Patch Rebirth: Toward Fast and Transferable Model Inversion of Vision Transformers",
+      "reason": "Patch Rebirthはデータフリー学習のためのVision Transformerモデル反転で、破棄されたパッチも継続反転により転移可能な知識を獲得しうることを示す研究であり、対象はViTの反転生成であってLLM推論システムではないため。",
+      "source_url": "https://doi.org/10.48550/arXiv.2509.23235",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T23:30:00+09:00",
+      "last_checked_at": "2026-12-13T23:30:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 333
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2603.16689",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2603.16689"
+      ],
+      "title": "Grid-World Representations in Transformers Reflect Predictive Geometry",
+      "reason": "格子上の制約付きランダムウォークで訓練したdecoder-only Transformerの内部表現が予測幾何を反映することを検証する研究であり、対象は創発的世界表現の解釈可能性であって推論の実行機構への貢献は要旨に示されていないため。",
+      "source_url": "https://doi.org/10.48550/arXiv.2603.16689",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T23:30:00+09:00",
+      "last_checked_at": "2026-12-13T23:30:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 334
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.5220/0014652900004052",
+      "identity_tokens": [
+        "DOI:10.5220/0014652900004052"
+      ],
+      "title": "Toward Relationship-Aware Architectures for Large Language Models",
+      "reason": "感情軸と関係軸を分離しGraphRAGに絆の履歴を保持する関係認識型LLMアーキテクチャを提案するポジションペーパーであり、対象は対話エージェントの関係モデリングであって推論システムの性能機構ではないため。",
+      "source_url": "https://doi.org/10.5220/0014652900004052",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T23:30:00+09:00",
+      "last_checked_at": "2026-12-13T23:30:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 336
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.62036/isd.2025.58",
+      "identity_tokens": [
+        "DOI:10.62036/isd.2025.58"
+      ],
+      "title": "How to moderate LLM based chats from hallucinations?",
+      "reason": "監督エージェントと文書検索・レビューを組み合わせたマルチエージェント構成でLLMチャットのハルシネーション緩和と文脈保持を図る研究であり、対象はチャット品質の改善であって推論コストや実行機構の評価は要旨に示されていないため。",
+      "source_url": "https://doi.org/10.62036/isd.2025.58",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T23:30:00+09:00",
+      "last_checked_at": "2026-12-13T23:30:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 339
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.63317/39ec72wwr6ux",
+      "identity_tokens": [
+        "DOI:10.63317/39ec72wwr6ux"
+      ],
+      "title": "Investigating Memorization in Language Models Trained via Knowledge Distillation",
+      "reason": "知識蒸留が生徒モデルの記憶（memorization）と忘却に与える影響を、教師と異なるデータで訓練した場合等で分析した研究であり、対象はプライバシーと記憶の振る舞いであって推論システムの実行機構ではないため。",
+      "source_url": "https://doi.org/10.63317/39ec72wwr6ux",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T23:30:00+09:00",
+      "last_checked_at": "2026-12-13T23:30:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 340
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2409.17173",
+      "identity_tokens": [
+        "arXiv:2409.17173"
+      ],
+      "title": "A Multiple-Fill-in-the-Blank Exam Approach for Enhancing Zero-Resource Hallucination Detection in Large Language Models",
+      "reason": "原文の複数箇所をマスクした穴埋め試験をLLMに繰り返し解かせ物語の一貫性を保ったままハルシネーションを検出する手法であり、対象は生成テキストの事実性検出であってLLM推論の実行・サービング機構ではないため。",
+      "source_url": "https://arxiv.org/abs/2409.17173",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T23:30:00+09:00",
+      "last_checked_at": "2026-12-13T23:30:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 432
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2411.10083",
+      "identity_tokens": [
+        "arXiv:2411.10083"
+      ],
+      "title": "Xmodel-1.5: An 1B-scale Multilingual LLM",
+      "reason": "2兆トークンで事前学習した10億パラメータ級多言語LLMであるXmodel-1.5とタイ語評価データXdata_Thaiの報告であり、対象はモデル自体の学習と能力評価であって推論システムの機構提案ではないため。",
+      "source_url": "https://arxiv.org/abs/2411.10083",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T23:30:00+09:00",
+      "last_checked_at": "2026-12-13T23:30:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 434
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.18320",
+      "identity_tokens": [
+        "arXiv:2503.18320"
+      ],
+      "title": "Bridging Writing Manner Gap in Visual Instruction Tuning by Creating LLM-aligned Instructions",
+      "reason": "視覚指示チューニングにおける指示文の文体ギャップを、ベースLLM自身に文体を寄せさせることで埋める研究であり、対象はマルチモーダル学習のデータ品質であって推論の実行機構ではないため。",
+      "source_url": "https://arxiv.org/abs/2503.18320",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T23:30:00+09:00",
+      "last_checked_at": "2026-12-13T23:30:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 436
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.22809",
+      "identity_tokens": [
+        "arXiv:2505.22809"
+      ],
+      "title": "First Steps Towards Overhearing LLM Agents: A Case Study With Dungeons & Dragons Gameplay",
+      "reason": "人同士の会話を聞き取り背景タスクを支援するoverhearingエージェントをD&Dゲームプレイで探索した事例研究であり、対象はエージェントの対話パラダイムであってLLM推論システムの機構ではないため。",
+      "source_url": "https://arxiv.org/abs/2505.22809",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T23:30:00+09:00",
+      "last_checked_at": "2026-12-13T23:30:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 439
+    }
+  ],
+  "parent_run_key": "muse-20261213-freshA-r01",
+  "chunk_index": 1,
+  "chunk_count": 3,
+  "source_record_count": 56
+}
