@@ -23,7 +23,7 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - [09-kernel-runtime-compilation](../09-kernel-runtime-compilation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（172本）
+## 自動生成の論文一覧（173本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/15-inference-simulation-emulation/)
 
@@ -185,6 +185,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2026-11 · [TokenSimV3: Full-Stack Simulation for Agentic LLM Serving and Hardware-Software Co-Design](2026-2611.35704-tokensimv3-full-stack-simulation-for-agentic-llm-serving-and-hardware-so.md)**  
   実装：[✓](https://github.com/pku-lemonade/TokenSim) ・ リポジトリ内被引用：0  
   状態を持つエージェント再生、層グループ単位のKVキャッシュ予算、プログラム可能な3階層キャッシュと、疎な実測と物理則を組み合わせた遅延エンジンを統合したマルチノードLLMサービングシミュレータで、本番GB200/GB300のスループットを誤差7.1%〜9.9%で再現し既存シミュレータ比最大57倍高速に動作する。
+
+- **2026-11 · [The State Is Not the Bottleneck: A Paged-State Gated-DeltaNet Tile on a Tri-Mode Multicast Mesh, Bit-Exact from RTL to Silicon](2026-2611.18422-the-state-is-not-the-bottleneck-a-paged-state-gated-deltanet-tile-on-a-t.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  Gated DeltaNetの再帰状態を外部メモリへページングしてもデコードの支配項にはならないことを、Agilex 5実機の位相別計測（状態位相13%、ページング単体6.1〜8.0%）と固定小数点参照とのビット一致検証で示した。
 
 - **2026-11 · [TAMER: Taming Write Amplification and Wear to Extend High-Bandwidth Flash Lifetime for LLM Serving](2026-2611.40457-tamer-taming-write-amplification-and-wear-to-extend-high-bandwidth-flash.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

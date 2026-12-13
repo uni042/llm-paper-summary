@@ -156,6 +156,10 @@
   実装：[✓](https://github.com/Tencent/AngelSpec) ・ リポジトリ内被引用：2  
   ネイティブスパースなターゲットのKVキャッシュと位置選択をブロック並列ドラフタが共有し、独自キャッシュと選択計算をなくすことで、長文脈とエージェント系で受理長の優位が10.0〜31.5%へ広がり、高同時実行でも62〜81%多いスループットを出した。
 
+- **2026-10 · [Accelerating Cross-Model LLM Inference via Attention Map Reuse](2026-2610.14688-accelerating-cross-model-llm-inference-via-attention-map-reuse.md)**  
+  実装：[✓](https://github.com/PKU-DAIR/MapFlow) ・ リポジトリ内被引用：2  
+  異種モデル間でKV状態ではなく注意マップを再利用する提供基盤で、線形変換と部分再計算、疎圧縮と融合カーネルにより、品質を保ちながら初回トークン遅延を15から20パーセント減らしスループットを最大25パーセント高めた。
+
 - **2026-09 · [SparseEngine: Sparse-First Inference Engine](2026-2609.39068-sparseengine-sparse-first-inference-engine.md)**  
   実装：[✓](https://github.com/CURRENTF/SparseEngine) ・ リポジトリ内被引用：2  
   SparseEngineの貢献は、新しい疎注意スコアそのものではなく、疎方式が持つ異なる物理KV表現と状態更新の規則を共通サービング基盤へ接続する抽象化である。
@@ -235,10 +239,6 @@
 - **2026-10 · [Adaptive DHiSparse: Speculative Decoding over a Load-Adaptive KV Hierarchy](2026-2610.13708-adaptive-dhisparse-speculative-decoding-over-a-load-adaptive-kv-hierarch.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   固定予算の階層型疎KVに対し、余剰HBMへの任意履歴の保持と負荷に応じた回収・再充填、検証クエリ間での欠落行の共有取得、窓有界のドラフトKVと再利用可能な検証用一時領域を加え、投機的デコードを階層型KVの上で正確に動かす方式。
-
-- **2026-10 · [Accelerating Cross-Model LLM Inference via Attention Map Reuse](2026-2610.14688-accelerating-cross-model-llm-inference-via-attention-map-reuse.md)**  
-  実装：[✓](https://github.com/PKU-DAIR/MapFlow) ・ リポジトリ内被引用：1  
-  異種モデル間でKV状態ではなく注意マップを再利用する提供基盤で、線形変換と部分再計算、疎圧縮と融合カーネルにより、品質を保ちながら初回トークン遅延を15から20パーセント減らしスループットを最大25パーセント高めた。
 
 - **2026-09 · [SAS: Simple Attention Sparsification via End-to-End Optimization of Context Ranking](2026-2609.13141-sas-simple-attention-sparsification-via-end-to-end-optimization-of-context-ranking.md)**  
   実装：[✓](https://github.com/Tencent-Hunyuan/Simple-Attention-Sparsification) ・ リポジトリ内被引用：1  

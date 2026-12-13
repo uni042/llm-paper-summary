@@ -23,7 +23,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - [06-moe-quantization-compression](../06-moe-quantization-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（430本）
+## 自動生成の論文一覧（433本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/09-kernel-runtime-compilation/)
 
@@ -64,6 +64,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：✓ ・ リポジトリ内被引用：5  
   KVBufferは、線形注意（linear 注意機構）を使う大規模言語モデル（LLM）の推論サービングにおいて、毎トークン更新される大きな内部状態へのメモリアクセスを減らすための機構である。
 
+- **2026-08 · [DeltaLog: Deferred Materialization of Recurrent States for Linear Attention Decoding](2026-2608.15533-deltalog-deferred-materialization-of-recurrent-states-for-linear-attention-decoding.md)**  
+  実装：✓ ・ リポジトリ内被引用：4  
+  線形注意の密な再帰状態を基底状態と有界な差分ログへ分解し、毎トークンの全状態書き戻しを周期的なマージへ遅延する。
+
 - **2026-07 · [Every Microsecond Matters: Achieving Near Speed-of-Light Latency in GPU Collectives](2026-2607.16100-every-microsecond-matters-achieving-near-speed-of-light-latency-in-gpu-c.md)**  
   実装：[✓](https://github.com/ss16118/low-latency-nccl) ・ リポジトリ内被引用：4  
   本研究は、GPU間の集合通信（collective 通信）を大きなメッセージの帯域幅ではなく、短いメッセージの待ち時間を中心に最適化する。そこで、データ転送と到着通知を一体化するLL方式、受信領域の特殊値で到着を判定するsentinel方式、双方向通信と二重バッファによる暗黙の順序制御、NVLinkの原子的加算を使うLL128方式を設計した。
@@ -87,10 +91,6 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-09 · [mKernel: Fast Multi-GPU, Multi-Node Fused Kernels](2026-2609.13585-mkernel-fast-multi-gpu-multi-node-fused-kernels.md)**  
   実装：[✓](https://github.com/uccl-project/mKernel) ・ リポジトリ内被引用：3  
   しかし計算がまとまった出力を完成するまで通信を始められない場合、演算の途中で生じる細かな待ち時間を隠せない。計算と通信を一つの融合カーネルへまとめても、従来方式の多くは単一NVLink領域に限られる。
-
-- **2026-08 · [DeltaLog: Deferred Materialization of Recurrent States for Linear Attention Decoding](2026-2608.15533-deltalog-deferred-materialization-of-recurrent-states-for-linear-attention-decoding.md)**  
-  実装：✓ ・ リポジトリ内被引用：3  
-  線形注意の密な再帰状態を基底状態と有界な差分ログへ分解し、毎トークンの全状態書き戻しを周期的なマージへ遅延する。
 
 - **2026-06 · [ERA: Entropy-Guided Visual Token Pruning with Rectified Attention for Efficient MLLMs](2026-2606.31982-era-entropy-guided-visual-token-pruning-with-rectified-attention-for-eff.md)**  
   実装：[✓](https://github.com/924973292/ERA) ・ リポジトリ内被引用：3  
@@ -163,6 +163,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-04 · [Fleet: Hierarchical Task-based Abstraction for Megakernels on Multi-Die GPUs](2026-2604.15379-fleet-multi-die-gpu-megakernel.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   Fleetは複数ダイGPUにチップレット単位の作業階層を追加し、永続カーネル内で同一L2を共有するCUを協調スケジュールしてLLMデコードの重み再利用と同期局所性を高める。
+
+- **2026-04 · [EncFormer: Secure and Efficient Transformer Inference Over Encrypted Data](2026-2604.09975-encformer-secure-and-efficient-transformer-inference-over-encrypted-data.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  暗号文の詰め方を段階間で互換に保ち、境界の費用を最小変換基準で判定し、複素変換で転送を半分にする混合方式で、暗号化したままの推論の通信を最大30.4倍分、遅延を最大9.8倍分減らした。
 
 - **2026-04 · [Diagonal-Tiled Mixed-Precision Attention for Efficient Low-Bit MXFP Inference](2026-2604.03950-diagonal-tiled-mixed-precision-attention-for-efficient-low-bit-mxfp-infe.md)**  
   実装：[✓](https://github.com/yifu-ding/MP-Sparse-Attn) ・ リポジトリ内被引用：2  
@@ -316,10 +320,6 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：✓ ・ リポジトリ内被引用：1  
   提案手法RED（Refine First and Discard Subs）は、最初の解法を生成している途中で不確実性が高い箇所へ介入し、別解を無制限に増やす代わりに、複数の中間回答が十分に一致した時点で停止する。6種類の推論モデル、数学・科学の5課題で、通常復号と比較して正答率を改善しつつ生成トークンを37.7～70.4%削減した。
 
-- **2026-04 · [EncFormer: Secure and Efficient Transformer Inference Over Encrypted Data](2026-2604.09975-encformer-secure-and-efficient-transformer-inference-over-encrypted-data.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  暗号文の詰め方を段階間で互換に保ち、境界の費用を最小変換基準で判定し、複素変換で転送を半分にする混合方式で、暗号化したままの推論の通信を最大30.4倍分、遅延を最大9.8倍分減らした。
-
 - **2026-04 · [DeInfer: Efficient Parallel Inferencing for Decomposed Large Language Models](2026-2604.17709-deinfer-efficient-parallel-inferencing-for-decomposed-large-language-mod.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   分解済みLLMの並列推論を、低ランク空間での通信と固定バッファによるKV再構成で高速化し、NVLinkなし構成で最初のトークンまでの時間を約83パーセント削減する専用推論基盤。
@@ -382,6 +382,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 
 ### 直近12か月・未被引用（2026-01〜2026-12）
 
+- **2026-12 · [TimelyRT: Compiling LLM Serving Engines with Explicit Time](2026-2612.14413-timelyrt-compiling-llm-serving-engines-with-explicit-time.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  モデルと手法とハードウェアの仕様に明示的な論理時刻を付けて書くと、整形式性を静的に検査したうえで、スケジューラとカーネルを共同計画した専用サービングエンジンを生成するコンパイラ。113から150行の記述で移植コードを23から55分の1にし、最大1.85倍のスループットと7.6分の1のp95遅延を得る。
+
 - **2026-12 · [SiblingAttention: Efficient Prefill-Decode Attention Parallelism via Tensor-Vector Specialization](2026-2612.05716-siblingattention-efficient-prefill-decode-attention-parallelism-via-tens.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   同一SM内の永続CTA上でプリフィルをテンソル Core、デコードをCUDA Coreへ分離配置し、ソフトマックス譲歩・非対称オンチップ記憶割当・動的役割切替によって真のSM内プリフィル・デコード並列化を実現するアテンションカーネル。
@@ -393,6 +397,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-12 · [RSInfer: Rethinking Inference Infrastructure When AI Agents Become the Systems Engineers](2026-2612.05815-rsinfer-rethinking-inference-infrastructure-when-ai-agents-become-the-sy.md)**  
   実装：[✓](https://github.com/open-agent-infra/RSInfer) ・ リポジトリ内被引用：0  
   エージェントがサービングエンジン自体を書き換え続ける自己改善のために、状態と論理を分けて数秒で安全に差し替えられるRSInferを提案し、変更確定を再起動比で32倍から99倍高速化し、自律改善の実運用まで示した。
+
+- **2026-12 · [Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving](2026-2612.12957-quantization-scientist-agent-driven-discovery-of-optimized-quantization-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  量子化はLLM推論のメモリ・帯域・計算を削る中核技術だが、その実効速度はモデルとGPUの組合せに強く依存する。全モデル評価は高くつくため、モデルの最小反復ユニット上で品質と速度を推定するプロキシを用い、候補評価を約14倍速くする（2.8分対40.1分）。
 
 - **2026-12 · [Lightning Context Parallel](2026-2612.04363-lightning-context-parallel.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -429,6 +437,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-11 · [ResServe: Accurate and Efficient FP4 LLM Inference with Residue Compensation](2026-2611.08713-resserve-accurate-and-efficient-fp4-llm-inference-with-residue-compensat.md)**  
   実装：[✓](https://github.com/ShawRong/resserve) ・ リポジトリ内被引用：0  
   FP4量子化で失われた活性値の残差を、デコード時の細長い行列の空き容量でもう1つのFP4計算として実行し、チップ上で結合して精度を回復するvLLM統合システム。W4A4に近い遅延（追加最大3.4%）で、コード生成精度を同一形式比で平均15.04%（NVFP4）／53.57%（MXFP4）相対改善した。
+
+- **2026-11 · [RecoGEM: A Serving System for Production-Scale Generative Recommendation](2026-2611.12296-recogem-a-serving-system-for-production-scale-generative-recommendation.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  生成推薦固有のステップ遷移とライブ更新をランタイムへ分離し、行タイル注意・ステップ粒度計画・2段候補選択で、本番OneModelで1,000QPS超・P99遅延35ms未満・スループット2.88倍を達成した本番サービングシステム。
 
 - **2026-11 · [PrefixChain: Compact Prefix Caching for Hybrid LLMs](2026-2611.40264-prefixchain-compact-prefix-caching-for-hybrid-llms.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1156,13 +1168,13 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：[✓](https://github.com/microsoft/tokenweave) ・ リポジトリ内被引用：15  
   GPU実行波を考慮した2分割とAllReduce–RMSNorm融合により、小さなテンソル並列バッチでも通信と計算を重ね、遅延とスループットを改善する。
 
+- **2025-09 · [Towards Robust Agentic CUDA Kernel Benchmarking, Verification, and Optimization](2025-2509.14279-towards-robust-agentic-cuda-kernel-benchmarking-verification-and-optimization.md)**  
+  実装：[✓](https://github.com/SakanaAI/robust-kbench) ・ リポジトリ内被引用：14  
+  固定入力などを悪用した「高速だが一般化しないCUDA」を弾くrobust-kbenchと、翻訳・LLM検証・進化的最適化を統合したエージェントを提案し、KernelBenchの見かけの平均3.13倍高速化が堅牢化後1.49倍へ下がることを示す。
+
 - **2025-09 · [Astra: A Multi-Agent System for GPU Kernel Performance Optimization](2025-2509.07506-astra-a-multi-agent-system-for-gpu-kernel-performance-optimization.md)**  
   実装：[✓](https://github.com/Anjiang-Wei/Astra) ・ リポジトリ内被引用：14  
   高水準PyTorchからCUDAを一から生成するのではなく、SGLangに既に存在する正しいCUDAカーネルを出発点にし、試験・プロファイル・計画・実装を別々の大規模言語モデル（Large Language モデル; LLM）エージェントへ分担する。
-
-- **2025-09 · [Towards Robust Agentic CUDA Kernel Benchmarking, Verification, and Optimization](2025-2509.14279-towards-robust-agentic-cuda-kernel-benchmarking-verification-and-optimization.md)**  
-  実装：[✓](https://github.com/SakanaAI/robust-kbench) ・ リポジトリ内被引用：13  
-  固定入力などを悪用した「高速だが一般化しないCUDA」を弾くrobust-kbenchと、翻訳・LLM検証・進化的最適化を統合したエージェントを提案し、KernelBenchの見かけの平均3.13倍高速化が堅牢化後1.49倍へ下がることを示す。
 
 - **2025-04 · [Efficient and Adaptable Overlapping for Computation and Communication via Signaling and Reordering](2025-2504.19519-efficient-and-adaptable-overlapping-for-computation-and-communication-vi.md)**  
   実装：[✓](https://github.com/infinigence/FlashOverlap) ・ リポジトリ内被引用：11  
@@ -1510,13 +1522,13 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：✓ ・ リポジトリ内被引用：40  
   ニューロン同士の相互情報量で冗長性を測り、カーネル幅の新しい推定で精度を高めた、教師なし・再学習不要の全結合層の構造的枝刈り手法。
 
+- **2024-06 · [FLUX: Fast Software-based Communication Overlap On GPUs Through Kernel Fusion](2024-2406.06858-flux-fast-software-based-communication-overlap-on-gpus-through-kernel-fu.md)**  
+  実装：[✓](https://github.com/bytedance/flux) ・ リポジトリ内被引用：39  
+  テンソル並列では、行列の列や行をGPUごとに分割して計算する。各GPUが自分の部分を処理しても、次の行列積が必要とする入力を集める全収集（AllGather）、あるいは計算結果を加算して分散する縮約散布（ReduceScatter）が必要になる。通信の完了を待ってから次の行列積を始めると、GPUが計算できない待機時間が生じる。
+
 - **2024-02 · [Any-Precision LLM: Low-Cost Deployment of Multiple, Different-Sized LLMs](2024-2402.10517-any-precision-llm-low-cost-deployment-of-multiple-different-sized-llms.md)**  
   実装：[✓](https://github.com/SNU-ARC/any-precision-llm) ・ リポジトリ内被引用：39  
   Any-Precision LLMは、同じ大規模言語モデルを複数の量子化精度で運用する場合のメモリと作成費用を削減する研究である。Llama-2-7Bの3～8ビット6種類を個別配置する場合29.9GBに対し、共通配置では8.4GBとなり、3.56倍の容量節約を報告する。
-
-- **2024-06 · [FLUX: Fast Software-based Communication Overlap On GPUs Through Kernel Fusion](2024-2406.06858-flux-fast-software-based-communication-overlap-on-gpus-through-kernel-fu.md)**  
-  実装：[✓](https://github.com/bytedance/flux) ・ リポジトリ内被引用：38  
-  テンソル並列では、行列の列や行をGPUごとに分割して計算する。各GPUが自分の部分を処理しても、次の行列積が必要とする入力を集める全収集（AllGather）、あるいは計算結果を加算して分散する縮約散布（ReduceScatter）が必要になる。通信の完了を待ってから次の行列積を始めると、GPUが計算できない待機時間が生じる。
 
 - **2024-04 · [CATS: Contextually-Aware Thresholding for Sparsity in Large Language Models](2024-2404.08763-cats-contextually-aware-thresholding-for-sparsity-in-large-language-mode.md)**  
   実装：[✓](https://github.com/ScalingIntelligence/CATS) ・ リポジトリ内被引用：31  
@@ -1527,7 +1539,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   Mirageは「既知のアルゴリズムに対して良いGPUスケジュールを探す」だけでも、「数式を書き換えて既存カーネルを組み合わせる」だけでもない。テンソル計算をGPUのカーネル・スレッドブロック・スレッド階層をまたぐμGraphで表し、数式の形、融合境界、並列化方法を同じ探索の中で変えることで、人手では実装量が大きい複合最適化を自動発見する。
 
 - **2024-10 · [ThunderKittens: Simple, Fast, and Adorable AI Kernels](2024-2410.20399-thunderkittens-simple-fast-and-adorable-ai-kernels.md)**  
-  実装：[✓](https://github.com/HazyResearch/ThunderKittens) ・ リポジトリ内被引用：24  
+  実装：[✓](https://github.com/HazyResearch/ThunderKittens) ・ リポジトリ内被引用：25  
   各演算ごとに大量のCUDA制御コードを書く代わりに、タイル演算と「ロード・計算・保存・終了」の4段階を指定し、共有メモリの配置や同期の多くを共通部品に任せる。さらに、行列積の段数を1から4へ増やすと260→760 TFLOPS、L2再利用を意識したブロック順序では805対392 TFLOPSという差があり、性能改善の機構を個別に検証している。
 
 - **2024-08 · [STBLLM: Breaking the 1-Bit Barrier with Structured Binary LLMs](2024-2408.01803-stbllm-breaking-the-1-bit-barrier-with-structured-binary-llms.md)**  

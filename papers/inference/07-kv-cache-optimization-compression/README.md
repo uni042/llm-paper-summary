@@ -16,7 +16,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 方向は異なるが、いずれも**KV cacheがdecode時のmemory容量やmemory bandwidthのボトルネックになることを直接緩和する**研究として扱う。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（795本）
+## 自動生成の論文一覧（800本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/07-kv-cache-optimization-compression/)
 
@@ -30,7 +30,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
   密モデルと混合専門家モデルを含むGemma 4の技術報告。局所・大域注意の配置、キー・値キャッシュ共有、キーの値への再利用、部分回転位置符号化、量子化対応学習、複数トークン予測ドラフタ、12Bの符号化器不要構成を組み合わせ、推論時の重み容量・KV容量・復号費用をそれぞれ減らす。数値はモデル系列・量子化形式・文脈長ごとに区別して読む必要がある。
 
 - **2026-09 · [DeepSeek-V4.1-Flash: Pushing the Limits of KV Cache Compression](2026-2609.19969-deepseek-v4.1-flash-kv-cache-compression.md)**  
-  実装：✓ ・ リポジトリ内被引用：40  
+  実装：✓ ・ リポジトリ内被引用：41  
   CED・CSA2の層間KV再利用・FP4 KV・SWA限定再実行を統合し、100万トークン対応552B MoEのグローバルKVを890 bytes/トークン、永続KVを前世代比約1/8へ圧縮する。
 
 - **2026-03 · [Sparse-dLLM: Accelerating Diffusion LLMs with Dynamic Cache Eviction](2025-2508.02558-sparse-dllm-dynamic-cache-eviction.md)**  
@@ -169,6 +169,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
   実装：[✓](https://github.com/jn12-29/SemPIC) ・ リポジトリ内被引用：6  
   SemPICは、検索拡張生成（Retrieval-Augmented Generation、RAG）やエージェントの長い文書文脈を、問い合わせや文書順序が変わっても再利用するための位置非依存キャッシュ（Position-Independent Caching、PIC）方式である。
 
+- **2026-07 · [KV Cache Translation across Heterogeneous Large Language Models](2026-2607.28979-kv-cache-translation-across-heterogeneous-large-language-models.md)**  
+  実装：✓ ・ リポジトリ内被引用：6  
+  従来の単一射影や共有潜在空間を介す方式と異なり、MoTは複数の変換器を用意し、トークンごとに適切な変換器を上位K個選択して出力を混合する。Llama-3.2 3B、Gemma-3 4B、Qwen-3 4B間の異種変換を評価し、閉集合質問応答の平均正解率57.6%、抽出型質問応答の平均F1 0.42を報告する。
+
 - **2026-06 · [Value-Aware Stochastic KV Cache Eviction for Reasoning Models](2026-2606.03928-value-aware-stochastic-kv-cache-eviction-for-reasoning-models.md)**  
   実装：[✓](https://github.com/terarachang/VaSE) ・ リポジトリ内被引用：6  
   疎注意（Sparse 注意機構）には、キャッシュ全体を保持して計算対象だけを選ぶ方式と、重要度が低い過去トークンの鍵・値を実際に破棄する方式がある。Qwen3-4BとQwen3-14Bの数学・科学課題では約4倍のKV容量圧縮でも、既存の削除方式より高い平均正答率を得た。
@@ -216,10 +220,6 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2026-08 · [Faster Than Flash: Exploiting Attention Sparsity for Efficient Long-Context Decoding](2026-2609.00097-faster-than-flash-attention-sparsity-long-context-decoding.md)**  
   実装：[✓](https://github.com/qluoluo/faster-flash-decoding) ・ リポジトリ内被引用：5  
   2ビット鍵でKV全体を低帯域走査し、局所・シンク由来の近似最大値からtop-δで必要ブロックだけを選ぶ選別・計算融合カーネルにより、長文デコードを最大11.63倍のカーネル高速化、最大2.37倍の生成スループットへ高める。
-
-- **2026-07 · [KV Cache Translation across Heterogeneous Large Language Models](2026-2607.28979-kv-cache-translation-across-heterogeneous-large-language-models.md)**  
-  実装：✓ ・ リポジトリ内被引用：5  
-  従来の単一射影や共有潜在空間を介す方式と異なり、MoTは複数の変換器を用意し、トークンごとに適切な変換器を上位K個選択して出力を混合する。Llama-3.2 3B、Gemma-3 4B、Qwen-3 4B間の異種変換を評価し、閉集合質問応答の平均正解率57.6%、抽出型質問応答の平均F1 0.42を報告する。
 
 - **2026-06 · [Multi-Segment Attention: Enabling Efficient KV-Cache Management for Faster Large Language Model Serving](2026-2606.02964-multi-segment-attention-enabling-efficient-kv-cache-management-for-faster-large-language-model-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：5  
@@ -421,6 +421,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
   実装：✓ ・ リポジトリ内被引用：3  
   過去の鍵・値（KV）をキャッシュすれば再計算を避けられるものの、フレーム数が増えるほど保存トークンが累積し、自己注意の計算時間とGPUメモリ消費が増える。この外挿比較を「完走した二方式の実測倍率」と同一視してはならない。
 
+- **2026-10 · [ZipFusion: Fusing Lossless KV Decompression with Attention for Efficient LLM Decoding](2026-2610.33719-zipfusion-fusing-lossless-kv-decompression-with-attention-for-efficient-.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  無損失圧縮したKVキャッシュを注意カーネルが直接読み、レジスタ内の簡単なビット演算で値を再構成することで、復元の受け渡しを消してデコードの帯域を下げ、空いたメモリを同時実行数の増加へ回す仕組み。
+
 - **2026-10 · [Understanding KV Residency in Production-Scale Agentic LLM Workloads](2026-2610.22863-understanding-kv-residency-in-production-scale-agentic-llm-workloads.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   1億2100万回超の本番呼出しを分析し、エージェントのKV保持がセッション規模と配置の両面で律速すること、休止上限と低精度複製の保持が再計算を大きく減らすことを示した。
@@ -452,6 +456,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2026-09 · [Multi-Turn LLM Conversations under the Least-Recently-Used Policy: Mean-Field Asymptotics and Hit Ratio Approximation](2026-2609.02027-multi-turn-lru-hit-ratio-mean-field.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   多ターン会話の最終使用時刻型鍵値キャッシュを確率モデル化し、メモリ容量と会話到着率からヒット率を推定する平均場式を導出。Qwen3-8B実機評価で到着率0.5〜2.0毎秒の条件において絶対誤差0.015未満・相対誤差7%未満を確認する。
+
+- **2026-09 · [KV-Lingo: Learning KV-Cache Translators with Distillation](2026-2609.32610-kv-lingo-learning-kv-cache-translators-with-distillation.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  モデル間で互換性のないKVキャッシュを、層ごとの線形写像と自己蒸留で学んだ変換器で翻訳し、モデル切替時の再プリフィルを不要にして最初のトークンまでの時間を最大29倍短縮した。
 
 - **2026-09 · [EchoPress: Query-Agnostic KV Cache Pruning via Virtual Context Reconstruction](2026-2610.00412-echopress-query-agnostic-kv-cache-pruning-via-virtual-context-reconstruc.md)**  
   実装：[✓](https://github.com/ljwljwljwljw/kvpress/tree/echo-press) ・ リポジトリ内被引用：2  
@@ -605,10 +613,6 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
   実装：[✓](https://github.com/KunmingSHAO/FlagRot_releaser) ・ リポジトリ内被引用：1  
   回転が平らな部分をかえって悪化させる観測から、部分ごとに回すか否かを注意誤差で選んで旗を符号の符号ビットへ隠す方式で、二・五ビットでの発散度を一八・七から一二・四へ下げ、長文脈課題を二・九ポイント回復したと報告した。
 
-- **2026-10 · [ZipFusion: Fusing Lossless KV Decompression with Attention for Efficient LLM Decoding](2026-2610.33719-zipfusion-fusing-lossless-kv-decompression-with-attention-for-efficient-.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  無損失圧縮したKVキャッシュを注意カーネルが直接読み、レジスタ内の簡単なビット演算で値を再構成することで、復元の受け渡しを消してデコードの帯域を下げ、空いたメモリを同時実行数の増加へ回す仕組み。
-
 - **2026-10 · [Where KV-Cache Error Lives in Looped Language Models: A Diagnostic Study of Ouro and Huginn](2026-2610.41825-where-kv-cache-error-lives-in-looped-language-models-a-diagnostic-study-.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   ループ型モデルのキー・値キャッシュで、感度は値が九十四パーセントを担うのに実測の分布のずれはキーが八十九パーセントを担う逆転と、二次の予測が典型列では当たるが少数の自信の強い行で集計が崩れることを同一行の測定で示し、共有重みの増幅が三十二回繰り返しで誤差の向きにより一・六五倍から四・〇九倍まで変わると報告した診断研究である。
@@ -636,6 +640,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2026-10 · [Spend Bytes on Breadth: Precision–Count Trade-offs for Decode-Time KV Compression in Long Chain-of-Thought Reasoning](2026-2610.05685-spend-bytes-on-breadth-precision-count-trade-offs-for-decode-time-kv-com.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   古いデコード KVをKIVI形式で2、3、4ビット量子化し、直近128トークンはfp16に残す。3モデル、複数の数学・科学ベンチマーク、2予算の計18条件では、BreadthKVがfp16のSnapKV-D 追い出しより17条件で正答率が高く、16条件で95%信頼区間が0を除く。
+
+- **2026-10 · [Selective and Hybrid-State Communication for Latent Multi-Agent Systems](2026-2610.37779-selective-and-hybrid-state-communication-for-latent-multi-agent-systems.md)**  
+  実装：[✓](https://github.com/mliao2710/SelectKV) ・ リポジトリ内被引用：1  
+  潜在マルチエージェントの引き継ぎで、継承した文脈を保護しつつ新しいKVだけを選んで送る選択的通信と、全注意のKVと線形注意の再帰状態を併せて渡すハイブリッド状態通信の二方式。
 
 - **2026-10 · [SARIA: Persistence-Aware KV Caching with Coordinated DRAM--SSD Reload for LLM Agents](2026-2610.31169-saria-persistence-aware-kv-caching-with-coordinated-dram-ssd-reload-for-.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -753,6 +761,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
   実装：✓ ・ リポジトリ内被引用：1  
   キャッシュ再利用下の視覚枝刈りを不可逆な受入れと捉え、レイアウト事前分布・指示関連度・特徴新規性を入れ子順序へ統合し、被覆修復と単調なKV縮約を組み合わせて、厳しい予算でもGUIエージェントの精度と初回応答を両立した。
 
+- **2026-09 · [Quality Recovery for Quantized KV Caches via Low-Rank Attention Adaptation](2026-2609.04263-quality-recovery-for-quantized-kv-caches-via-low-rank-attention-adaptati.md)**  
+  実装：[✓](https://github.com/saifmb0/kvlora) ・ リポジトリ内被引用：1  
+  キャッシュを4ビットや2ビットに量子化すれば保存量を減らせるが、量子化誤差が注意出力を変え、パープレキシティや長文脈検索の品質を落とす。
+
 - **2026-09 · [Preserving Provenance in Shared KV Caches for LLM Serving](2026-2609.38706-preserving-provenance-in-shared-kv-caches-for-llm-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   テナント分離用のソルトを共有鍵に含めない条件では、応答時間から被害者のプロンプトを93%の正確さで識別できた。
@@ -780,10 +792,6 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2026-09 · [KVCMAS: Efficient KV cache Correction for Shared Context in Multi-Agent Systems](2026-2609.34060-kvcmas-efficient-kv-cache-correction-for-shared-context-in-multi-agent-s.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   完全に再計算すると入力処理が何度も必要になる。一方、先行エージェントのキャッシュを無修正で使うと、注意機構が本来と異なる内部状態を参照して回答品質が大きく落ちる。著者のvLLM実装によるA100 80GBの同時要求試験では、共有文脈32Kトークン、毎秒8要求、キャッシュ再利用率約0.8で、初回トークン待ち時間（TTFT）の中央値が61.95秒であった。
-
-- **2026-09 · [KV-Lingo: Learning KV-Cache Translators with Distillation](2026-2609.32610-kv-lingo-learning-kv-cache-translators-with-distillation.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  モデル間で互換性のないKVキャッシュを、層ごとの線形写像と自己蒸留で学んだ変換器で翻訳し、モデル切替時の再プリフィルを不要にして最初のトークンまでの時間を最大29倍短縮した。
 
 - **2026-09 · [KV-COBRA: KV Cache Compression via Co-Optimized Bit-Rank Allocation](2026-2609.24298-kv-cobra-kv-cache-compression-via-co-optimized-bit-rank-allocation.md)**  
   実装：[✓](https://github.com/seonha01/KV-COBRA) ・ リポジトリ内被引用：1  
@@ -1075,6 +1083,14 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 
 ### 直近12か月・未被引用（2026-01〜2026-12）
 
+- **2026-12 · [What Learned KV-Cache Compensation Actually Repairs](2026-2612.11620-what-learned-kv-cache-compensation-actually-repairs.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  そこで事前学習済みモデルを再学習せずにキャッシュを縮めるエビクション手法が多数提案され、多くは捨てたトークンへの補償（平均キー・バリューを持つ補償トークン、重心、モーメント統計、学習したメモリ等）を併用する。
+
+- **2026-12 · [VistaSpec: Preventing Speculative Decoding Degradation in Long-Horizon Multimodal Agents](2026-2612.14598-vistaspec-preventing-speculative-decoding-degradation-in-long-horizon-mu.md)**  
+  実装：[✓](https://github.com/Senmo996/VistaSpec-official-code) ・ リポジトリ内被引用：0  
+  長いマルチモーダルエージェントで投機的デコードが劣化する原因を、ドラフトキャッシュの肥大と過去画像による特徴のずれに特定し、ターン単位の物理的な剪定と位置の振り直し、注意質量でゲートする低ランク残差の特徴補正で対処する無損失の枠組み。自己回帰比で最大5.79倍を保ち、目減りを消す。
+
 - **2026-12 · [Unwrite: Deleting Records from Linear Attention Memory without Replay](2026-2612.04321-unwrite-deleting-records-from-linear-attention-memory-without-replay.md)**  
   実装：[✓](https://github.com/yihao-qiao/Unwrite) ・ リポジトリ内被引用：0  
   線形注意の再帰状態から記録を消すため、記録なしの反実仮想状態を読み込みと並行して維持し差分を低ランクで持つUnwriteを提案し、削除を約1.4ミリ秒、再処理比で最大739倍高速に行えることを示した。
@@ -1082,6 +1098,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2026-12 · [Unifying Mixed-Precision KV Cache Policies for LLM Serving with Allotrope](2026-2612.14202-unifying-mixed-precision-kv-cache-policies-for-llm-serving-with-allotrop.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   混合精度KV量子化方針をスラブプール＋仮想ページテーブルとクエリ数適応の合成注意バックエンドでvLLM/SGLangへ統合し、FP8比最大3.81倍・元実装比最大46.4倍のスループットを引き出す統合レイヤ。
+
+- **2026-12 · [Tandem: Keeping Every Agent Program Fast with Program-Aware KV Reuse](2026-2612.14344-tandem-keeping-every-agent-program-fast-with-program-aware-kv-reuse.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  ルーティングとスケジューリングとKV管理を、未キャッシュ長を階級の重みで割る共通の順序規則と、プログラム状態を使う共有書き戻しCPUプールで協調させ、エージェントプログラムの最遅完了時間を抑えるサービング基盤。高負荷で最大完了時間を1.8から4.9分の1にし、完了数も増やす。
 
 - **2026-12 · [Rearchitecting the KV Cache for On-CPU LLM Serving](2026-2612.12029-rearchitecting-the-kv-cache-for-on-cpu-llm-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1103,6 +1123,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
   実装：✓ ・ リポジトリ内被引用：0  
   ループ型MoEモデルの全Full-注意機構訪問を単一FP8グローバル基底＋量子化条件付き段階残差へ償却分解し、量子化エキスパート完全凍結のままFP8 KVを8.0倍圧縮（2.25 KiB/tok）して99.1%精度を保つ「GALA」。
 
+- **2026-12 · [EdgeVisor: Breaking the Optimization Deadlock in Collaborative LLM Inference across Mobile Devices](2026-2612.08632-edgevisor-breaking-the-optimization-deadlock-in-collaborative-llm-infere.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  物理端末を仮想グループへ束ねて変動を吸収し、3粒度の階層型オーケストレータが実行計画を組み替え、影のキー・バリューキャッシュとポインタ付け替えで状態移行なしに再配置する分散推論ランタイム。携帯端末クラスタの実機実験でスループット1.65倍、尾部遅延46〜60%減を示した。
+
 - **2026-12 · [DLA: Decomposed Latent Attention for Looped Language Models](2026-2612.02990-dla-decomposed-latent-attention-for-looped-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   ループ型言語モデルのKVキャッシュを、全次元の跨ループ平均と低次元のコントラストコードへ分解して保存し、必要なループの状態を読み取り時に再構成することで、同等の総コード幅のLLAより平均常駐メモリを23.5%減らし、直近窓を持つ型では学習と推論のキャッシュ依存関係を一致させながらHLAより15.2%減らした。
@@ -1114,6 +1138,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2026-12 · [BiTonic: Unlocking NVFP4 KV Cache for Long-Context LLM Decoding on FP8 Tensor Cores](2026-2612.13790-bitonic-unlocking-nvfp4-kv-cache-for-long-context-llm-decoding-on-fp8-te.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   ネイティブFP4非搭載のHopper FP8 テンソル Core上で、平滑化SimDQ・オンラインパッキング・転置計算によるレジスタ直接K供給を組み合わせ、NVFP4 KVキャッシュの高速デコード（BF16比幾何平均2.60倍）を実現。
+
+- **2026-12 · [BitAcc: An End-to-End High-Performance Processing-Near-Memory BitNet Decoding Accelerator](2026-2612.09494-bitacc-an-end-to-end-high-performance-processing-near-memory-bitnet-deco.md)**  
+  実装：[✓](https://github.com/Jihochau/bitacc_release) ・ リポジトリ内被引用：0  
+  3値言語モデルの射影を活性値依存部分と重み依存部分へ分け、重み依存部分と注意計算をバンク脇の処理エンジンへ、活性値依存部分をモジュール共有の処理エンジンへ置く階層型ニアメモリ・アーキテクチャ。チップ外データ移動の待ち時間を平均103倍減らし、既存3値推論エンジン比で幾何平均3.14〜10.87倍のデコードスループットをシミュレーションで示した。
 
 - **2026-12 · [AttnEx: Sparse-Attention Indexing with Per-Layer Head Allocation and Streaming Top-k](2026-2612.01233-attnex-sparse-attention-indexing-with-per-layer-head-allocation-and-stre.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1406,10 +1434,6 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2026-10 · [ServeTwin: A Benchmark-Validated Simulator for Distributed LLM Architecture Exploration](2026-2610.02732-servetwin-a-benchmark-validated-simulator-for-distributed-llm-architectu.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   仕様駆動の解析時刻計算を、KVライフサイクルと多ターンセッションを追う閉ループのサービング状態へ組み込み、実測プロファイルなしで未改変ベンチマークを回して実機と照合できる分散推論シミュレータ。
-
-- **2026-10 · [Selective and Hybrid-State Communication for Latent Multi-Agent Systems](2026-2610.37779-selective-and-hybrid-state-communication-for-latent-multi-agent-systems.md)**  
-  実装：[✓](https://github.com/mliao2710/SelectKV) ・ リポジトリ内被引用：0  
-  潜在マルチエージェントの引き継ぎで、継承した文脈を保護しつつ新しいKVだけを選んで送る選択的通信と、全注意のKVと線形注意の再帰状態を併せて渡すハイブリッド状態通信の二方式。
 
 - **2026-10 · [SARP: An On-SSD Index for KVCache with Fast Prefix Matching and Recovery](2026-2610.26849-sarp-an-on-ssd-index-for-kvcache-with-fast-prefix-matching-and-recovery.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1706,10 +1730,6 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2026-09 · [Residual Vector-based Reconstruction as Long-Context Recall Regardless of Context Window Size](2026-2609.12686-residual-vector-long-context-recall.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   長文書を事実単位の外部残差ベクトルへ変換し、質問時にFFN活性で選択注入して元トークン/KVなしに事実を再構成することで、文書長にほぼ依存しないGPU記憶量で長文脈recallを実現する。
-
-- **2026-09 · [Quality Recovery for Quantized KV Caches via Low-Rank Attention Adaptation](2026-2609.04263-quality-recovery-for-quantized-kv-caches-via-low-rank-attention-adaptati.md)**  
-  実装：[✓](https://github.com/saifmb0/kvlora) ・ リポジトリ内被引用：0  
-  キャッシュを4ビットや2ビットに量子化すれば保存量を減らせるが、量子化誤差が注意出力を変え、パープレキシティや長文脈検索の品質を落とす。
 
 - **2026-09 · [Prefix Sharing Is a Sorting Problem](2026-2609.13692-prefix-sharing-sorting-problem.md)**  
   実装：[✓](https://github.com/Darrenus/prefix-sharing-is-sorting) ・ リポジトリ内被引用：0  
@@ -2298,7 +2318,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
   ブロック単位の近似鍵・値キャッシュと確信度に基づく並列復号を組み合わせ、拡散型LLMを再学習なしで最大27.6倍高速化する。
 
 - **2025-03 · [vAttention: Dynamic Memory Management for Serving LLMs without PagedAttention](2024-2405.04437-vattention-virtual-memory-kv-management.md)**  
-  実装：[✓](https://github.com/microsoft/vattention) ・ リポジトリ内被引用：103  
+  実装：[✓](https://github.com/microsoft/vattention) ・ リポジトリ内被引用：104  
   KVキャッシュの仮想アドレスを連続に保ったままCUDA仮想メモリで物理ページだけを需要時割当し、PagedAttention固有のブロック表と専用注意カーネルを不要にする方式。長文脈サービングで最大1.23倍のスループット改善を報告する。
 
 - **2025-04 · [TurboQuant: Online Vector Quantization with Near-optimal Distortion Rate](2025-2504.19874-turboquant-online-vector-quantization-with-near-optimal-distortion-rate.md)**  
@@ -2318,7 +2338,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
   DLMの復号済みトークンK/Vを1ステップ遅延して再利用し、未確定位置だけを再計算することで、学習なしに2〜10倍級の推論高速化を実現する。
 
 - **2025-10 · [Expected Attention: KV Cache Compression by Estimating Attention from Future Queries Distribution](2025-2510.00636-expected-attention-kv-cache-compression-by-estimating-attention-from-fut.md)**  
-  実装：[✓](https://github.com/NVIDIA/kvpress) ・ リポジトリ内被引用：67  
+  実装：[✓](https://github.com/NVIDIA/kvpress) ・ リポジトリ内被引用：68  
   Expected 注意機構は、大規模言語モデルの推論で増大する鍵・値キャッシュ（KV キャッシュ）を、追加学習なしに選択削除する方法である。Qwen3-8BのRULER 16Kでは、キャッシュ50%削除でも無圧縮92.9に対し92.7を維持する。
 
 - **2025-05 · [R-KV: Redundancy-aware KV Cache Compression for Reasoning Models](2025-2505.24133-r-kv-redundancy-aware-kv-cache-compression-for-reasoning-models.md)**  
@@ -2341,13 +2361,13 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
   実装：[✓](https://github.com/ZunhaiSu/RotateKV) ・ リポジトリ内被引用：45  
   RotateKVは、言語モデルの鍵・値キャッシュ（KVキャッシュ）を2ビットまで量子化するとき、少数の極端に大きい活性値が量子化範囲を広げてしまう問題を、特徴空間の回転と選択的な高精度保持によって抑える方式である。
 
+- **2025-10 · [Cache-to-Cache: Direct Semantic Communication Between Large Language Models](2025-2510.03215-cache-to-cache-direct-semantic-communication-between-large-language-mode.md)**  
+  実装：[✓](https://github.com/thu-nics/C2C) ・ リポジトリ内被引用：43  
+  複数の大規模言語モデル（LLM）が協調するシステムでは、あるモデルが推論や分析の結果を文章として生成し、別のモデルがその文章を読み込んで次の応答を作ることが多い。
+
 - **2025-02 · [KVTuner: Sensitivity-Aware Layer-Wise Mixed-Precision KV Cache Quantization for Efficient and Nearly Lossless LLM Inference](2025-2502.04420-kvtuner-sensitivity-aware-layer-wise-mixed-precision-kv-cache-quantizati.md)**  
   実装：[✓](https://github.com/cmd2001/KVTuner) ・ リポジトリ内被引用：43  
   KVTunerは、大規模言語モデル（LLM）の鍵・値キャッシュ（key-value キャッシュ; KVキャッシュ）を、層ごとに異なるビット幅で量子化するための自動設定方式である。またKIVI-KV8を基準に、文脈長を変えた実験で最大21.25%の推論処理量改善を報告する。
-
-- **2025-10 · [Cache-to-Cache: Direct Semantic Communication Between Large Language Models](2025-2510.03215-cache-to-cache-direct-semantic-communication-between-large-language-mode.md)**  
-  実装：[✓](https://github.com/thu-nics/C2C) ・ リポジトリ内被引用：42  
-  複数の大規模言語モデル（LLM）が協調するシステムでは、あるモデルが推論や分析の結果を文章として生成し、別のモデルがその文章を読み込んで次の応答を作ることが多い。
 
 - **2025-03 · [xKV: Cross-Layer KV-Cache Compression via Aligned Singular Vector Extraction](2025-2503.18893-xkv-cross-layer-kv-cache-compression-via-aligned-singular-value-decomposition.md)**  
   実装：[✓](https://github.com/abdelfattah-lab/xKV) ・ リポジトリ内被引用：42  
@@ -2848,7 +2868,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
   通常の多頭注意（Multi-Head 注意機構; MHA）では、系列長が伸びるほどKVキャッシュが線形に増え、GPU高帯域メモリ（High Bandwidth メモリ; HBM）に置ける同時要求数や最大文脈長を圧迫する。
 
 - **2024-06 · [PyramidKV: Dynamic KV Cache Compression based on Pyramidal Information Funneling](2024-2406.02069-pyramidkv.md)**  
-  実装：[✓](https://github.com/Zefan-Cai/PyramidKV) ・ リポジトリ内被引用：358  
+  実装：[✓](https://github.com/Zefan-Cai/PyramidKV) ・ リポジトリ内被引用：359  
   注意の層間集約パターンに合わせてKV予算を下層から上層へ逓減させ、同じ総メモリで固定予算型より長文脈性能を保つKVキャッシュ圧縮法。
 
 - **2024-06 · [InfiniGen: Efficient Generative Inference of Large Language Models with Dynamic KV Cache Management](2024-2406.19707-infinigen-dynamic-kv-cache-management.md)**  
@@ -2872,7 +2892,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
   MiniCacheは層内のトークン選別や低ビット化だけでなく、隣り合う層のあいだにも冗長性があると観察し、中層以降で同じ位置のKV状態を共有表現へ統合する。
 
 - **2024-03 · [Jamba: A Hybrid Transformer-Mamba Language Model](2024-2403.19887-jamba-a-hybrid-transformer-mamba-language-model.md)**  
-  実装：✓ ・ リポジトリ内被引用：111  
+  実装：✓ ・ リポジトリ内被引用：112  
   系列が長くなると鍵値キャッシュ（KVキャッシュ）の容量と読出し量が増え、GPUのメモリ容量・帯域を圧迫する。さらに混合専門家モデル（Mixture-of-Experts、MoE）を一部の前向き全結合層へ導入し、総パラメータ容量とトークン当たりの有効計算量を分離する。
 
 - **2024-10 · [MagicPIG: LSH Sampling for Efficient LLM Generation](2024-2410.16179-magicpig-lsh-sampling-efficient-llm-generation.md)**  
@@ -2952,7 +2972,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
   本論文は、大規模言語モデルの生成時に生じる逐次計算の待ち時間を、投機的復号（投機的復号）の二つの構成要素から短縮する研究である。投機的復号では軽量な下書きモデルが数トークンを先に提案し、大型の対象モデルが一度の前向き計算で提案を検証する。
 
 - **2024-02 · [Get More with LESS: Synthesizing Recurrence with KV Cache Compression for Efficient LLM Inference](2024-2402.09398-get-more-with-less-synthesizing-recurrence-with-kv-cache-compression-for-efficient-llm-inference.md)**  
-  実装：[✓](https://github.com/hdong920/LESS) ・ リポジトリ内被引用：54  
+  実装：[✓](https://github.com/hdong920/LESS) ・ リポジトリ内被引用：55  
   LESSは、キー・値キャッシュ（Key-Value Cache; KVキャッシュ）の追い出しを「残すか捨てるか」の二択にしない。重要なトークンは従来どおり疎KVキャッシュへ明示的に残し、追い出すトークンは固定サイズの低ランク状態へ順次圧縮する。次の注意計算では両方を合成するため、疎キャッシュから消えたトークンにも低解像度ながら参照経路が残る。
 
 - **2024-02 · [ChunkAttention: Efficient Self-Attention with Prefix-Aware KV Cache and Two-Phase Partition](2024-2402.15220-chunkattention-efficient-self-attention-with-prefix-aware-kv-cache-and-t.md)**  
@@ -2991,13 +3011,13 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
   実装：✓ ・ リポジトリ内被引用：40  
   注意スコアに値ベクトルのL1ノルムを組み込み、実際の注意出力寄与に近い重要度でKVトークンを削減する後付け型キャッシュ枝刈り。
 
+- **2024-11 · [DroidSpeak: KV Cache Sharing for Cross-LLM Communication and Multi-LLM Serving](2024-2411.02820-droidspeak-kv-cache-sharing-for-cross-llm-communication-and-multi-llm-se.md)**  
+  実装：✓ ・ リポジトリ内被引用：39  
+  DroidSpeakは、同じ基盤モデルを微調整して得た異なるLLMが、同じ会話履歴や文書を別々に処理する際の重複プリフィルを減らす分散推論システムである。著者らは8種類のモデル対で層別の感度を測定し、KV差異に敏感な層は平均約11%と報告した。
+
 - **2024-10 · [LoRC: Low-Rank Compression for LLMs KV Cache with a Progressive Compression Strategy](2024-2410.03111-lorc-low-rank-compression-for-llms-kv-cache-with-a-progressive-compression-strategy.md)**  
   実装：✓ ・ リポジトリ内被引用：39  
   自己回帰型の大規模言語モデル（LLM）は、過去トークンの鍵（K）と値（V）をKVキャッシュへ保存することで、次のトークン生成時に過去の注意計算をやり直さない。原著のメモリ表では、バッチ64、文脈長2048でLLaMA-2 13BのKVキャッシュが50GBから27.5GB、LLaMA-3 8Bが8GBから4.8GB、70Bが20GBから11GBになる。
-
-- **2024-11 · [DroidSpeak: KV Cache Sharing for Cross-LLM Communication and Multi-LLM Serving](2024-2411.02820-droidspeak-kv-cache-sharing-for-cross-llm-communication-and-multi-llm-se.md)**  
-  実装：✓ ・ リポジトリ内被引用：38  
-  DroidSpeakは、同じ基盤モデルを微調整して得た異なるLLMが、同じ会話履歴や文書を別々に処理する際の重複プリフィルを減らす分散推論システムである。著者らは8種類のモデル対で層別の感度を測定し、KV差異に敏感な層は平均約11%と報告した。
 
 - **2024-12 · [DynamicKV: Task-Aware Adaptive KV Cache Compression for Long Context LLMs](2024-2412.14838-dynamickv-task-aware-adaptive-kv-cache-compression-for-long-context-llms.md)**  
   実装：✓ ・ リポジトリ内被引用：32  
@@ -3178,7 +3198,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 ### 4年前（2023-01〜2023-12）
 
 - **2023-09 · [Efficient Streaming Language Models with Attention Sinks](2023-2309.17453-streamingllm.md)**  
-  実装：[✓](https://github.com/mit-han-lab/streaming-llm) ・ リポジトリ内被引用：967  
+  実装：[✓](https://github.com/mit-han-lab/streaming-llm) ・ リポジトリ内被引用：968  
   先頭数トークンを注意シンクとして固定保持し、直近トークンだけをローリングKVキャッシュに残すことで、再学習なしに一定メモリで400万トークン超のストリーミング生成を安定化する。
 
 - **2023-06 · [H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models](2023-2306.14048-h2o.md)**  

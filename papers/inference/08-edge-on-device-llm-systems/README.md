@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（201本）
+## 自動生成の論文一覧（202本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -466,6 +466,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   文脈枠の小さい小規模モデル向けに、対話履歴を外部に置いてクエリごとに必要分だけ取り出すパイプラインを作り、鍵事実の回復率を切り捨ての6倍にしながらトークンと遅延も減らした。
 
+- **2026-01 · [ViTrail: Transmission-Inference Co-Design for Vision Transformer-Based Mobile Video Analytics](2026-2601.21362-vitrail-transmission-inference-co-design-for-vision-transformer-based-mo.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  領域ごとの混合解像度を伝送とViT推論で共有し、設置精度で実行時設定を選ぶ共同設計により、300ペアで最高の平均描画精度0.640と、最も正確な比較対象比で遅延38%減を達成した。
+
 - **2026-01 · [SwiftKV: An Edge-Oriented Attention Algorithm and Multi-Head Accelerator for Fast, Efficient LLM Decoding](2026-2601.10953-swiftkv-an-edge-oriented-attention-algorithm-and-multi-head-accelerator-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   KVキャッシュを一度だけ走査する単一パス注意と、注意と行列ベクトル積を同じ演算器で担う多ヘッドFPGA加速器で、エッジデコードの注意遅延を43パーセントから3.19パーセントへ下げる。
@@ -552,6 +556,10 @@
   実装：✓ ・ リポジトリ内被引用：3  
   提案方式の中核は、品質制約の下で消費エネルギーが小さい専門家集合を探す動的専門家選択（動的 専門家 Selection; DES）と、無線資源割当まで結合した共同専門家・副搬送波割当（Joint 専門家 and Subcarrier Allocation; JESA）である。
 
+- **2025-10 · [TeLLMe v2: An Efficient End-to-End Ternary LLM Prefill and Decode Accelerator with Table-Lookup Matmul on Edge FPGAs](2025-2510.15926-tellme-v2-an-efficient-end-to-end-ternary-llm-prefill-and-decode-acceler.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  三値LLMの行列積を、活性値グループから作る参照表の引き換えで実行し、URAMに合わせた重み配置と逆順プリフィル注意でプリフィルまで含めて加速するエッジFPGAアクセラレータで、KV260上で4.8Wのままデコード25トークン毎秒とTTFT 0.45〜0.96秒を実機で示した。
+
 - **2025-10 · [MoBiLE: Efficient Mixture-of-Experts Inference on Consumer GPU with Mixture of Big Little Experts](2025-2510.12357-mobile-efficient-mixture-of-experts-inference-on-consumer-gpu-with-mixtu.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   MoBiLEは、総パラメータがGPUメモリに収まらないMixture-of-Experts（MoE）言語モデルを、消費者向けGPUとCPU DRAMの組合せで実行するときの転送ボトルネックを削減する推論方式である。
@@ -576,9 +584,9 @@
   実装：✓ ・ リポジトリ内被引用：1  
   連続制御の現在フレームのプリフィルと過去フレームのデコードを1バッチへ詰めるリクエスト間パイプライン化で、再学習なしにエッジ上の視覚言語行動モデルを2.55倍高速化する推論基盤。
 
-- **2025-10 · [TeLLMe v2: An Efficient End-to-End Ternary LLM Prefill and Decode Accelerator with Table-Lookup Matmul on Edge FPGAs](2025-2510.15926-tellme-v2-an-efficient-end-to-end-ternary-llm-prefill-and-decode-acceler.md)**  
+- **2025-11 · [Federated Attention: A Distributed Paradigm for Collaborative LLM Inference over Edge Networks](2025-2511.02647-federated-attention-a-distributed-paradigm-for-collaborative-llm-inferen.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
-  三値LLMの行列積を、活性値グループから作る参照表の引き換えで実行し、URAMに合わせた重み配置と逆順プリフィル注意でプリフィルまで含めて加速するエッジFPGAアクセラレータで、KV260上で4.8Wのままデコード25トークン毎秒とTTFT 0.45〜0.96秒を実機で示した。
+  Federated 注意機構（FedAttn）は、この協調推論を注意機構の段階で分散する方式として提案された。
 
 - **2025-08 · [Camel: Energy-Aware LLM Inference on Resource-Constrained Devices](2025-2508.09173-camel-energy-aware-llm-inference-on-resource-constrained-devices.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -639,10 +647,6 @@
 - **2025-11 · [Joint Partitioning and Placement of Foundation Models for Real-Time Edge AI](2025-2512.01039-joint-partitioning-and-placement-of-foundation-models-for-real-time-edge.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   基盤モデルの層分割とエッジノードへの配置を実行時に決め直す適応型分割推論の枠組みを定式化し、想定シナリオの期待値として帯域20Mb/sで遅延を500ミリ秒から200ミリ秒へ下げる見積もりを示したオーケストレーション研究。
-
-- **2025-11 · [Federated Attention: A Distributed Paradigm for Collaborative LLM Inference over Edge Networks](2025-2511.02647-federated-attention-a-distributed-paradigm-for-collaborative-llm-inferen.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  Federated 注意機構（FedAttn）は、この協調推論を注意機構の段階で分散する方式として提案された。
 
 - **2025-11 · [DisCEdge: Distributed Context Management for Large Language Models at the Edge](2025-2511.22599-discedge-distributed-context-management-for-large-language-models-at-the.md)**  
   実装：[✓](https://github.com/ChaosRez/llm-context-management) ・ リポジトリ内被引用：0  

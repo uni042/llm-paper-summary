@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（379本）
+## 自動生成の論文一覧（382本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -254,6 +254,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   Loop Transformerにおける追加訓練不要の浅層自己投機デコーディングについて、ループ深さと窓幅の結合コスト解析・状態再利用条件・vLLM実測およびEAGLE比較を行った実証研究。
 
+- **2026-12 · [MAB-Sparse: Accelerating MLLM Prefill via Modality-Aware Balanced N:M Activation Sparsity](2026-2612.03406-mab-sparse-accelerating-mllm-prefill-via-modality-aware-balanced-n-m-act.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  視覚とテキストで重要なチャネルが異なることと、重要なチャネル同士が局所保持枠を取り合うことに着目し、モダリティを意識した重要度でチャネルを並べ替えて分散させ、注意出力はヘッド跨ぎにグループ化する活性値スパース化。4モデル9ベンチマークで保持率が既存方式を上回り、プリフィルは最大1.62倍高速になった。
+
 - **2026-12 · [AlignKV: Exact Evidence Recovery via Future-Use Distillation and Block-Aligned KV Selection](2026-2612.01782-alignkv-exact-evidence-recovery-via-future-use-distillation-and-block-al.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   冗長性の低い証拠が一部欠けるだけで壊れる問題を、将来の注意を蒸留したブロック単位の選択で防ぎ、固定予算でも識別子のような文字列を丸ごと残して正確に復元できるようにする。
@@ -345,6 +349,10 @@
 - **2026-11 · [DRAMA: Dissecting Attention Redundancy for Accelerating Multimodal Diffusion Large Language Models](2026-2611.16345-drama-dissecting-attention-redundancy-for-accelerating-multimodal-diffus.md)**  
   実装：[✓](https://github.com/CindyHung20/DRAMA) ・ リポジトリ内被引用：0  
   マルチモーダル拡散LLMの注意冗長性を空間軸（視覚トークンへの集中）と時間軸（ステップ間の安定化）で測定し、視覚トークン剪定SVTPと適応停止SGASに変換した学習なしの加速枠組み。LLaDA-Vで最大平均18.67倍、精度低下は構成により1.9〜3.4ポイント。
+
+- **2026-11 · [Disagree to Prune: Reallocating Visual Tokens Where a Small VLM Dissents](2026-2611.22472-disagree-to-prune-reallocating-visual-tokens-where-a-small-vlm-dissents.md)**  
+  実装：[✓](https://github.com/LiZaiyuan0619/PRUDENT) ・ リポジトリ内被引用：0  
+  画像全体を読む小型モデルの回答との食い違いで枝刈りの失敗を検出し、平均予算の半分で一度答えてから食い違った質問だけを2倍の予算で答え直す視覚トークン予算の再配分方式。18ベンチマークで既存枝刈り8方式を同じ平均予算で上回り、予算が厳しいほど差が広がった。
 
 - **2026-11 · [Direct GPU Energy Measurements of Batch-Level Sharing in Mixture-of-Experts and Recurrent Models](2026-2611.11696-direct-gpu-energy-measurements-of-batch-level-sharing-in-mixture-of-expe.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -601,6 +609,10 @@
 - **2026-09 · [Efficient FlashAttention on Blackwell via Fixed-Shift Softmax and Persistent Scheduling](2026-2610.02229-efficient-flashattention-on-blackwell-via-fixed-shift-softmax-and-persis.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   行最大値の逐次補正を固定シフトで消し、逆方向の正規化を逆数分母の保存で前処理へ移し、持続型スケジューリングと重ねることで、新世代GPU向け注意カーネルのスループットを24条件の幾何平均で7.3パーセント高めた実装研究。
+
+- **2026-09 · [ComVLA: Communication-Aware Split Inference for VLA Models in 6G-Connected Robotics](2026-2609.07838-comvla-communication-aware-split-inference-for-vla-models-in-6g-connecte.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  言語指示で視覚トークンの重要度を測り、無線容量から決まる予算で選んで送る分割推論により、送信量を16分の1、クラウド計算を3.8倍分減らし、成功率の低下を1.5ポイントに抑えた。
 
 - **2026-09 · [Accuracy is Not Enough: A Divergence-Based Approach to Evaluate Fidelity Loss in Quantized LLMs](2026-2609.07664-accuracy-is-not-enough-a-divergence-based-approach-to-evaluate-fidelity-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1073,7 +1085,7 @@
   4か月・12モデル・35.4億要求の本番記録から、到着率、バースト、入力・出力長、画像・音声・動画、推論過程の分布を分析する。顧客ごとの比較的安定した特性と時間変動する到着率を合成し、現実的な推論ベンチマークを作る。
 
 - **2025-02 · [KernelBench: Can LLMs Write Efficient GPU Kernels?](2025-2502.10517-kernelbench-can-llms-write-efficient-gpu-kernels.md)**  
-  実装：[✓](https://github.com/ScalingIntelligence/KernelBench) ・ リポジトリ内被引用：34  
+  実装：[✓](https://github.com/ScalingIntelligence/KernelBench) ・ リポジトリ内被引用：35  
   一般的なプログラム合成では単体試験に通ることを重視するが、GPUカーネルの実用性は入力形状、メモリ階層、並列実行、命令セットに左右される。正しくても遅い実装を成功とみなさないことが設計の中心にある。例えばDeepSeek-R1の fast1 は単一演算12%、複合演算36%、モデル全体2%である。
 
 - **2025-04 · [Energy Considerations of Large Language Model Inference and Efficiency Optimizations](2025-2504.17674-energy-considerations-of-large-language-model-inference-and-efficiency-o.md)**  

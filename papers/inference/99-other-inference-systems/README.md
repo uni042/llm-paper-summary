@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（1068本）
+## 自動生成の論文一覧（1071本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -111,6 +111,10 @@
 - **2026-09 · [Online Draft Co-Training for Speculative Decoding in Large-Scale, Long-Context RL Post-Training](2026-2609.07108-online-draft-co-training-for-speculative-decoding-in-large-scale-long-context-rl-post-training.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   長文脈RLで投機的復号のドラフトを方策と同時更新するため、分岐注意を文脈並列リングへ統合し、中間特徴をパイプライン外のTapChannelで輸送して、最大122B規模で学習品質を保ちつつ最大1.88倍の全体高速化を得る。
+
+- **2026-08 · [Structured Memory for Edge Language Models: Persistent Context and Corpus Retrieval via O(1) SSM State Injection](2026-2608.02560-structured-memory-for-edge-language-models-persistent-context-and-corpus.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  文書を隠れ状態として事前に保存し質問時に初期状態へ注入することで、検索付き生成の入力処理を約27秒から6ミリ秒未満へ短縮し、質問応答の品質が文脈内検索とほぼ一致することを示した。
 
 - **2026-08 · [OpRAG: A Resource-Deterministic Runtime for GPU-Backed Multi-Stage RAG Workflows](2026-2608.08340-oprag-resource-deterministic-rag-runtime.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
@@ -264,6 +268,10 @@
   実装：[✓](https://github.com/JaydenTeoh/Soft-MTP) ・ リポジトリ内被引用：1  
   複数トークン予測の交差エントロピー勾配を自己蒸留成分と低品質な残差へ厳密に分解し、勾配回収の工夫で残差だけを消す一行変更のSoft-MTPにより、全規模でパープレキシティ、投機的デコーディング、ゼロショット精度を無料で改善する学習法。
 
+- **2026-10 · [LowRank-SSM: Hardware-Software Co-Design for Rank-Reduced Mamba Acceleration on FPGA](2026-2608.02954-lowrank-ssm-hardware-software-co-design-for-rank-reduced-mamba-accelerat.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  Mamba-2の射影重みの転送がデコードを支配することに着目し、パープレキシティ上限の下で射影別にランクを割り当て、2段積を既存GEMVエンジンで実行し、重み供給をポート均等化する協調設計により、FPGA上で転送削減の93%を遅延削減へ変換して16.79トークン毎秒を達成した低ランク化アクセラレータ。
+
 - **2026-10 · [How to Loop Your Transformer: Loop Scaling, Specialization, and Parallel Inference](2026-2610.40325-how-to-loop-your-transformer-loop-scaling-specialization-and-parallel-in.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   ループする範囲、ループごとの低ランク特化、トークン間へ接続をずらす並列化を統一条件で比較し、制約ごとに最適なループ設計が異なることと、並列ループの品質を正規化で回復できることを示した研究。
@@ -307,10 +315,6 @@
 - **2026-08 · [TailSieve: Partial-Rollout-Guided Tail Routing for LLM Rollouts](2026-2608.22788-tailsieve-partial-rollout-guided-tail-routing-for-llm-rollouts.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   TailSieveは、以前の部分生成で時間切れとなったプロンプト群を、追加の長さ予測モデルなしで長尾候補として選び、長尾専用プールと通常プールへ割り当てる。
-
-- **2026-08 · [Structured Memory for Edge Language Models: Persistent Context and Corpus Retrieval via O(1) SSM State Injection](2026-2608.02560-structured-memory-for-edge-language-models-persistent-context-and-corpus.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  文書を隠れ状態として事前に保存し質問時に初期状態へ注入することで、検索付き生成の入力処理を約27秒から6ミリ秒未満へ短縮し、質問応答の品質が文脈内検索とほぼ一致することを示した。
 
 - **2026-08 · [Multi-Image Visual Token Pruning in Large Visual Language Models](2026-2608.26806-multi-image-visual-token-pruning-in-large-visual-language-models.md)**  
   実装：[✓](https://github.com/zry13/AVTP) ・ リポジトリ内被引用：1  
@@ -582,6 +586,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   凍結したMLPの繰り返し現れる入力領域を小さな局所予測器として事後に保存する近似キャッシュを提案し、グラフスペクトル座標による領域階層と木の動的計画法による予算配分で、Qwen3.5-9BのMLP呼び出しの24から28パーセントを置換してバッチ1デコードで最大1.38倍を実測し、利得が成り立つ条件をヒット率と固定費の損益規則として定量化した。
 
+- **2026-12 · [CrossReplay: Prefix Caching Across Hybrid Language Models](2026-2612.10955-crossreplay-prefix-caching-across-hybrid-language-models.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  マルチエージェントのワークフローでは、あるモデルが処理した文脈を別のモデルが引き継ぐ場面が増えている。テキストで渡すと受信側は同じ文脈を再びプリフィルしなければならず、送信側が既に払った計算を繰り返す。内部状態を直接渡せばこの無駄は消えるが、ハイブリッドモデルでは事情が違う。
+
 - **2026-12 · [CED-Loop: Depth Looping for Memory-Bound Decoder Inference](2026-2612.07005-ced-loop-depth-looping-for-memory-bound-decoder-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   因果エンコーダ・デコーダ（CED）のデコーダ層を物理ブロックのインプレース反復（r回）へ統合して重みと待機メモリを削減しつつ、境界での単一グローバルKV射影共有と反復別正規化・ループ埋め込みによりKV容量増を防いで帯域律速デコードを改善するモデル構造。
@@ -694,6 +702,10 @@
   実装：[✓](https://github.com/JiaqiLi404/TEC.git) ・ リポジトリ内被引用：0  
   捨てる視覚トークンの証拠を、保持トークンへの折り畳み（CoverFold）とタイムスタンプへの注意経由の転送（TEC）で残す、学習不要のストリーミング動画トークン圧縮。保持率12.5%で未圧縮精度の94.7%を回復し、1時間のストリームを14.44GiBで処理する。
 
+- **2026-11 · [From Grammar Deltas to Token Masks: Incremental Constrained Decoding under Runtime Grammar Evolution](2026-2611.32807-from-grammar-deltas-to-token-masks-incremental-constrained-decoding-unde.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  追加のみの実行時文法更新に対し、確定接頭辞の解析状態を保持して新しい規則の影響だけを伝播させ、再コンパイルなしの因数分解射影で正確なトークンマスクを作る増分制約付きデコード方式。全再構成と等価な結果を保ち、更新遅延の中央値を10.7〜11.5倍、追加の生成時間上乗せを53.1〜81.9%削減した。
+
 - **2026-11 · [flash-comm: Self-Synchronizing Collective Communication for LLM Decoding](2026-2611.06634-flash-comm-self-synchronizing-collective-communication-for-llm-decoding.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   データブロック自体に準備完了の証拠を持たせてGPU間バリアを定常状態から外す自己同期型の集合通信で、8台のB300でオールリデュース遅延の中央値を28.8パーセント減らし、デコードのTPOTを最大6.8パーセント下げた。
@@ -701,6 +713,10 @@
 - **2026-11 · [Faster and Better Query (FBQ): Learning Future-Position Probes from the First Generated Token](2026-2611.33679-faster-and-better-query-fbq-learning-future-position-probes-from-the-fir.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   最初の生成トークンの埋め込みへ位置ごとの学習オフセットを加えたプローブで将来クエリを近似し、1回の順伝播でKVキャッシュの保持位置を決めることで、8ステップ先読み方式と同等のLongBench平均45.73を予算128で達成した研究。
+
+- **2026-11 · [Exploiting Biases in Attention for Transformers](2026-2611.04657-exploiting-biases-in-attention-for-transformers.md)**  
+  実装：[✓](https://github.com/EIDOSLAB/AttentionWithBias) ・ リポジトリ内被引用：0  
+  注意マップの列の偏りを、学習される入力依存バイアスとして明示し、キーと値を作る前に低重要度の列を枝刈りすることで、DeiT-Sの遅延を92.05msから63.08msへ減らし精度低下を1.28ポイントに抑えた。
 
 - **2026-11 · [Efficient and Robust Drafting with Multi-Token Prediction](2026-2611.25813-efficient-and-robust-drafting-with-multi-token-prediction.md)**  
   実装：[✓](https://github.com/google-research/gemma4-mtp-drafter-domain-adaptation) ・ リポジトリ内被引用：0  
@@ -841,10 +857,6 @@
 - **2026-10 · [MX-Like Tensor Core for LLM Inference with NPU Integration via Hardware-Software Co-Design Exploration](2026-2610.26083-mx-like-tensor-core-for-llm-inference-with-npu-integration-via-hardware-.md)**  
   実装：[✓](https://github.com/KULeuven-MICAS/MX-Like-for-LLM-Inference) ・ リポジトリ内被引用：0  
   ブロック量子化のスケール形式と重み活性値の非対称精度からなる設計空間を、形式特化のデータパスとエヌピー統合で精度とシリコン両面から探索し、エフピー4域ではユーイー5エム3スケールが劣化を25.3パーセント減らしほぼ無償で得られること、高精度域ではスケールは無関係なことを示した研究。
-
-- **2026-10 · [LowRank-SSM: Hardware-Software Co-Design for Rank-Reduced Mamba Acceleration on FPGA](2026-2608.02954-lowrank-ssm-hardware-software-co-design-for-rank-reduced-mamba-accelerat.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  Mamba-2の射影重みの転送がデコードを支配することに着目し、パープレキシティ上限の下で射影別にランクを割り当て、2段積を既存GEMVエンジンで実行し、重み供給をポート均等化する協調設計により、FPGA上で転送削減の93%を遅延削減へ変換して16.79トークン毎秒を達成した低ランク化アクセラレータ。
 
 - **2026-10 · [LatComm: Reusable Context Compression for Latent Communication between Large Language Models](2026-2610.26840-latcomm-reusable-context-compression-for-latent-communication-between-la.md)**  
   実装：[✓](https://github.com/huawei-lin/LatComm) ・ リポジトリ内被引用：0  
