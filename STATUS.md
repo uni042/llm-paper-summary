@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-12-13 13:17:47 JST**
+> 自動生成: **2026-12-13 13:28:00 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -24,14 +24,14 @@
 
 | 指標 | 件数 |
 |---|---:|
-| **再監査残件数** | **9** |
+| **再監査残件数** | **17** |
 | 機械検査未達（FAIL） | **0** |
-| 機械検査適合・警告のみ（PASS/WARN） | **9** |
-| :00ワーカー担当残 | **3** |
-| :30ワーカー担当残 | **3** |
-| :45ワーカー担当残 | **3** |
+| 機械検査適合・警告のみ（PASS/WARN） | **17** |
+| :00ワーカー担当残 | **5** |
+| :30ワーカー担当残 | **6** |
+| :45ワーカー担当残 | **6** |
 
-- キュー最終生成: **2026-12-10 13:13:25 JST** / 再監査版: `2026-10-07-v1`。
+- キュー最終生成: **2026-12-13 13:23:05 JST** / 再監査版: `2026-10-07-v1`。
 - 機械検査PASS/WARNでも意味内容の再監査に合格したとは限りません。合格した論文はキュー再生成時に除外されます。
 - 残件数と担当別・機械検査別件数は `entries` から再計算し、`count`・`worker_counts` の保存値は使いません。累計完了件数・完了率は現在の待機リスト単独では算出できません。
 
@@ -116,14 +116,14 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **12-12 21:33:08 JST（15時間44分前）** |
+| 最終maintenance完了 | **12-13 13:22:59 JST（5分前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |
 | health errors / warnings | **0 / 0** |
 | metadata | **passed** |
 | metadata incomplete | **0** |
-| GC削除件数 | **45** |
+| GC削除件数 | **77** |
 | queue snapshot repaired | **true** |
 | index repairs | **0** |
 | quality regressions | **0** |
@@ -137,8 +137,8 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 | 指標 | 現在値 |
 |---|---:|
 | 直近6hのResearch完了 | **0** |
-| 直近6hのDiscovery run | **82** |
-| 直近6hのDiscovery本文確認・分類 | **1450** |
+| 直近6hのDiscovery run | **68** |
+| 直近6hのDiscovery本文確認・分類 | **1186** |
 | 最終Research完了 | **12-13 03:15:00 JST** |
 | 最終Discovery完了 | **12-13 13:15:20 JST** |
 
@@ -316,11 +316,11 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | 指標 | 件数 |
 |---|---:|
-| 成功result未照合のimmutable submission | **248** |
+| 成功result未照合のimmutable submission | **227** |
 | └ Research | **71** |
 | └ Audit | **2** |
 | └ Discovery | **143** |
-| └ Other/Unknown | **32** |
+| └ Other/Unknown | **11** |
 
 ### 厳格検証が未成立のcompleted job
 
