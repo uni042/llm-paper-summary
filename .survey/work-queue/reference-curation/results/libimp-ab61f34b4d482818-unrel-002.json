@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ab61f34b4d482818-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2606.15577",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2606.15577",
+    "identity_tokens": [
+      "arXiv:2606.15577"
+    ],
+    "reason": "タイトル『Large Language Models as Optimizers: A Survey of Direct vs. Tool-Augmented Approaches and Their Performance Frontiers』自体が特定分野の応用課題・能力評価・ベンチマーク等を明示しており、LLM推論システムの実行・配信・メモリ管理への技術的貢献はタイトル上確認できないため、タイトル段階でunrelatedとした。",
+    "first_checked_at": "2026-12-13T08:26:02+00:00",
+    "last_checked_at": "2026-12-13T08:26:02+00:00",
+    "linked_from": [],
+    "title": "Large Language Models as Optimizers: A Survey of Direct vs. Tool-Augmented Approaches and Their Performance Frontiers"
+  },
+  "processed_at": "2026-12-13T08:26:02+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ab61f34b4d48",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
