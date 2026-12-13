@@ -24,7 +24,7 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
 - [02-adaptive-expert-computation-compression](../02-adaptive-expert-computation-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（95本）
+## 自動生成の論文一覧（96本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/12-moe-parallelism-communication/)
 
@@ -73,6 +73,10 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
   実装：✓ ・ リポジトリ内被引用：2  
   DWDPは注意重みを各GPUへ複製し、MoE専門家重みだけをNVLinkドメイン内で分散する。必要重みを非同期先読みして全対全通信とGPU間同期を減らす。
 
+- **2026-09 · [MegaFlux: Skew-Resilient MoE Megakernels via Pipelined Expert Replication](2026-2610.00671-megaflux-skew-resilient-moe-megakernels-via-pipelined-expert-replication.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  ルーティングの偏りで生じるGPUの足引っ張りを、専門家の複製配置とトークンブロック割当てを実行時に計画し、複製の重み転送と勾配集約をメガカーネル内部で計算と重ねることで解消し、固定配置比で順方向1.45倍、逆方向1.28倍の幾何平均高速化を得た。
+
 - **2026-08 · [TEMPO: Makespan-Aware Expert-Parallel Load Balancing Across Memory- and Compute-Bound Regimes](2026-2608.13057-tempo-makespan-aware-expert-parallel-load-balancing-across-memory-and-co.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   エキスパートの時間が平坦領域と線形領域の最大値で決まることを実測し、トークン数でも起動数でもなく最遅装置の時間そのものを最小化する配送で、混合領域の無駄な分割と偏りを同時に避けた負荷分散方式。
@@ -105,7 +109,15 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
   実装：✓ ・ リポジトリ内被引用：1  
   エキスパートストリーミングは専門家重みをチップレット間の細粒度マイクロスライスへ分け、高負荷・低負荷専門家を組み合わせてDDR読込、チップレット転送、計算を重ね、オンチップ容量不足を緩和する。
 
+- **2026-01 · [MixServe: An Automatic Distributed Serving System for MoE Models with Hybrid Parallelism Based on Fused Communication Algorithm](2026-2601.08800-mixserve-hybrid-tp-ep-fused-communication.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  モデル形状と階層ネットワーク帯域からTP・DP・EP・PP構成を自動選択し、ノード内の全削減通信とノード間の全対全通信を融合・重畳して、MoE配信のTTFTを最大3.80倍、スループットを最大50.3%改善する。
+
 ### 直近12か月・未被引用（2026-01〜2026-12）
+
+- **2026-12 · [Dual-Column Tensor Parallelism for MoE Inference](2026-2612.16928-dual-column-tensor-parallelism-for-moe-inference.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  MoE層の2つの射影（FC1とFC2）の双方を出力（列）次元に沿って分割し、ダウン射影の縮約次元 $I$ を削らず高効率GEMMを保ちつつ主要な全集約通信をFC1・FC2計算の狭間へ逃がして完全重複させる「二重列テンソル並列（DualCol TP）」を提案し、8基のNVIDIA Blackwell上でMoE層をEP比1.4倍・従来TP比2.0倍…
 
 - **2026-12 · [Alcor: CPU-Assisted Hot-Expert Load Balancing for Distributed MoE Inference](2026-2612.16088-alcor-cpu-assisted-hot-expert-load-balancing-for-distributed-moe-inferen.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -178,10 +190,6 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
 - **2026-09 · [Scaling Inference Prefill with High-Radix Photonic Interconnects](2026-2609.01821-scaling-inference-prefill-high-radix-photonic-interconnects.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   GPU間通信が律速になるMoEプリフィルで、4倍帯域・最大1,152 GPUの光スケールアップ網をモデル化し、長文・高バッチ時のプリフィルを2〜5倍級に短縮する一方、デコード飽和へのボトルネック移動も示す。
-
-- **2026-09 · [MegaFlux: Skew-Resilient MoE Megakernels via Pipelined Expert Replication](2026-2610.00671-megaflux-skew-resilient-moe-megakernels-via-pipelined-expert-replication.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  ルーティングの偏りで生じるGPUの足引っ張りを、専門家の複製配置とトークンブロック割当てを実行時に計画し、複製の重み転送と勾配集約をメガカーネル内部で計算と重ねることで解消し、固定配置比で順方向1.45倍、逆方向1.28倍の幾何平均高速化を得た。
 
 - **2026-09 · [Joint Effects of GPU Server Topology, Parallelism, and Congestion Control on MoE Inference: A Controlled Simulation Study](2026-2609.37828-joint-effects-of-gpu-server-topology-parallelism-and-congestion-control-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -258,10 +266,6 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
 - **2026-02 · [The Rise of Sparse Mixture-of-Experts: A Survey from Algorithmic Foundations to Decentralized Architectures and Vertical Domain Applications](2026-2602.08019-the-rise-of-sparse-mixture-of-experts-a-survey-from-algorithmic-foundati.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   疎な専門家混合（Sparse Mixture-of-Experts、Sparse MoE）は、各トークンについて多数の専門家ネットワークのうち少数だけを実行し、モデルの総パラメータ数と1トークン当たりの演算量を分離する構造である。
-
-- **2026-01 · [MixServe: An Automatic Distributed Serving System for MoE Models with Hybrid Parallelism Based on Fused Communication Algorithm](2026-2601.08800-mixserve-hybrid-tp-ep-fused-communication.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  モデル形状と階層ネットワーク帯域からTP・DP・EP・PP構成を自動選択し、ノード内の全削減通信とノード間の全対全通信を融合・重畳して、MoE配信のTTFTを最大3.80倍、スループットを最大50.3%改善する。
 
 - **2026-01 · [A Scheduling Framework for Efficient MoE Inference on Edge GPU-NDP Systems](2026-2601.03992-edge-gpu-ndp-moe-scheduling.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

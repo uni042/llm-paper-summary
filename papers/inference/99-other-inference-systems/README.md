@@ -356,6 +356,10 @@
   実装：✓ ・ リポジトリ内被引用：1  
   失敗の損害の大きさを課題文から予測して計算量を配る結果重大さ基準の配分で、難易度基準より費用重み付き損失を最大30.7パーセント減らし、難易度基準が無作為より悪い理由まで示す配分研究。
 
+- **2026-06 · [Massive Spikes in LLMs are Bias Vectors: Mechanistic Uncovering and Spike-Free Quantization](2026-2606.02288-massive-spikes-in-llms-are-bias-vectors-mechanistic-uncovering-and-spike.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  巨大スパイクの担い手が正規化後に定数ベクトルへ収束し注意シンクを駆動するという機構解明に基づき、スパイクを抑えて事前計算テンプレートで機能を戻すことで、4ビット量子化でも先行最良方式と同等の精度を保ち、視覚モデルへも一般化した学習後量子化の研究。
+
 - **2026-06 · [LoopMoE: Unifying Iterative Computation with Mixture-of-Experts for Language Modeling](2026-2606.04438-loopmoe-unifying-iterative-computation-with-mixture-of-experts-for-langu.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   通常のMoEは、多数の専門家パラメータを保持しながら各トークンでは少数だけを選ぶことで、総容量と一回の計算量を分離する。しかし、反復による精度向上を単純な非反復モデルと比較すると、層数、総パラメータ、演算回数、専門家活性化数などが同時に変化し、何が改善を生んだのか分からなくなる。
@@ -1457,10 +1461,6 @@
 - **2026-06 · [MorphoQuant: Modality-Aware Quantization for Omni-modal Large Language Models](2026-2606.04349-morphoquant-modality-aware-quantization-for-omni-modal-large-language-mo.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   MorphoQuantは、画像・動画・音声を同時に扱う大規模言語モデルの活性値を4ビットに圧縮するとき、モダリティごとに異なる分布の形状が原因で精度が低下する問題を扱う。
-
-- **2026-06 · [Massive Spikes in LLMs are Bias Vectors: Mechanistic Uncovering and Spike-Free Quantization](2026-2606.02288-massive-spikes-in-llms-are-bias-vectors-mechanistic-uncovering-and-spike.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  巨大スパイクの担い手が正規化後に定数ベクトルへ収束し注意シンクを駆動するという機構解明に基づき、スパイクを抑えて事前計算テンプレートで機能を戻すことで、4ビット量子化でも先行最良方式と同等の精度を保ち、視覚モデルへも一般化した学習後量子化の研究。
 
 - **2026-06 · [LatentSkill: From In-Context Textual Skills to In-Weight Latent Skills for LLM Agents](2026-2606.06087-latentskill-from-in-context-textual-skills-to-in-weight-latent-skills-fo.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -2768,6 +2768,10 @@
   実装：✓ ・ リポジトリ内被引用：1  
   正規表現のオートマトン上で動的計画法を回し、ブロック並列予測でも分布を歪めずに確率最大の制約適合出力を厳密に求める、拡散言語モデル向けの制約付きデコード。
 
+- **2025-05 · [Analog Foundation Models](2025-2505.09663-analog-foundation-models.md)**  
+  実装：[✓](https://github.com/IBM/analog-foundation-models) ・ リポジトリ内被引用：1  
+  アナログインメモリ計算のノイズと低精度の入力量子化へ大規模言語モデルを頑健化する訓練法で、知識蒸留の後にノイズ注入と重みの切り捨てと静的量子化を組み合わせ、ハードウェア現実的なノイズ下でも16ビット精度との平均差をPhi-3-miniで3.7ポイントまで縮める方式。
+
 - **2025-04 · [Window Token Concatenation for Efficient Visual Large Language Models](2025-2504.04024-window-token-concatenation-for-efficient-visual-large-language-models.md)**  
   実装：[✓](https://github.com/JackYFL/WiCo) ・ リポジトリ内被引用：1  
   視覚エンコーダーの末尾層を微調整してウィンドウ内特徴を平滑化し、2次元ウィンドウ内の隣接視覚トークンを連結して4分の1へ減らすプロジェクターWiCoと、LLM後段層でトークンを補間復元して細粒度タスクの劣化を抑えるWiCo+を提案した研究。
@@ -3335,10 +3339,6 @@
 - **2025-05 · [Dynamic Base model Shift for Delta Compression](2025-2505.11344-dynamic-base-model-shift-for-delta-compression.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   デルタ圧縮の基準であるベースモデルを事前学習済みモデルに固定せず、全タスク共通の圧縮ベースベクトルとタスクごとの2つのスカラー係数で動かす方法。極端な圧縮率での性能崩壊を、係数だけの低コスト学習で大きく回復させる。
-
-- **2025-05 · [Analog Foundation Models](2025-2505.09663-analog-foundation-models.md)**  
-  実装：[✓](https://github.com/IBM/analog-foundation-models) ・ リポジトリ内被引用：0  
-  アナログインメモリ計算のノイズと低精度の入力量子化へ大規模言語モデルを頑健化する訓練法で、知識蒸留の後にノイズ注入と重みの切り捨てと静的量子化を組み合わせ、ハードウェア現実的なノイズ下でも16ビット精度との平均差をPhi-3-miniで3.7ポイントまで縮める方式。
 
 - **2025-04 · [TAMP: Token-Adaptive Layerwise Pruning in Multimodal Large Language Models](2025-2504.09897-tamp-token-adaptive-layerwise-pruning-in-multimodal-large-language-model.md)**  
   実装：[✓](https://github.com/G-JWLee/TAMP) ・ リポジトリ内被引用：0  
@@ -3913,7 +3913,7 @@
   大規模言語モデルの回転位置埋め込み（Rotary Position Embedding、RoPE）は、クエリとキーを位置に応じた角度だけ回転し、両者の内積が相対位置を反映するように設計される。128Kまでのパスキー検索では7B・13Bとも平均正答率99.4%を報告する。
 
 - **2023-10 · [Ring Attention with Blockwise Transformers for Near-Infinite Context](2023-2310.01889-ring-attention-blockwise-transformers.md)**  
-  実装：[✓](https://github.com/lhao499/llm_large_context) ・ リポジトリ内被引用：137  
+  実装：[✓](https://github.com/lhao499/llm_large_context) ・ リポジトリ内被引用：138  
   キー・値ブロックをリング転送しながらブロック注意計算を重畳し、系列長に依存しない活性化メモリで最大文脈長をデバイス数に比例して拡張する分散注意方式。
 
 - **2023-04 · [Learning to Compress Prompts with Gist Tokens](2023-2304.08467-learning-to-compress-prompts-with-gist-tokens.md)**  
@@ -4257,7 +4257,7 @@
 ### 8年前（2019-01〜2019-12）
 
 - **2019-09 · [Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism](2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md)**  
-  実装：[✓](https://github.com/NVIDIA/Megatron-LM) ・ リポジトリ内被引用：433  
+  実装：[✓](https://github.com/NVIDIA/Megatron-LM) ・ リポジトリ内被引用：434  
   この論文の対象は、巨大な言語モデルの学習時に、モデル重み・勾配・最適化器状態が単一GPUのメモリに収まらない問題である。従来のモデル全体を別の言語や専用コンパイラで書き直す方法とは異なり、PyTorchの既存Transformer実装へ少数の集約通信を挿入する設計である。
 
 - **2019-04 · [Mask-Predict: Parallel Decoding of Conditional Masked Language Models](2019-1904.09324-mask-predict-parallel-decoding-of-conditional-masked-language-models.md)**  
@@ -4301,6 +4301,6 @@
 ### 10年前（2017-01〜2017-12）
 
 - **2017-01 · [Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer](2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md)**  
-  実装：✓ ・ リポジトリ内被引用：424  
+  実装：✓ ・ リポジトリ内被引用：425  
   本論文は、ニューラルネットワークの総パラメータ数を増やすと各入力での計算量も増えるという密なモデルの制約を、入力ごとに一部の専門家だけを実行する条件付き計算によって緩和した基礎研究である。モデルの総容量を大きくしても、活性化する専門家数を固定すれば入力一件あたりの専門家演算量はほぼ一定にできる。ただし専門家を増やすだけでは高速にならない。
 <!-- survey:auto:end -->

@@ -29,7 +29,7 @@ Include inference-time methods whose primary mechanism schedules, selects, branc
 この系統は複数論文からなる明確な近傍クラスタとしてDiscoveryの昇格ゲートを通過した。単一論文だけを理由に細分化せず、上記の分類境界を維持する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（51本）
+## 自動生成の論文一覧（52本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/22-diffusion-decoding-efficiency/)
 
@@ -115,6 +115,10 @@ Include inference-time methods whose primary mechanism schedules, selects, branc
   本論文は、マスク拡散型大規模言語モデル（dLLM）の生成時に、どの位置のマスクを先に確定するかを注意行列から決める学習不要の復号法Attn-Samplerを提案する。
 
 ### 直近12か月・未被引用（2026-01〜2026-12）
+
+- **2026-11 · [The Hidden Cost of MoE Diffusion Decoding: Profiling and Fixing the Sampler](2026-2611.21852-the-hidden-cost-of-moe-diffusion-decoding-profiling-and-fixing-the-sampl.md)**  
+  実装：[✓](https://huggingface.co/GoedelMachines/diffusiongemma-26B-A4B-w4a16) ・ リポジトリ内被引用：0  
+  エッジ向け273 GB/s機器（NVIDIA GB10）上で26B規模のMoE型拡散言語モデルをW4A16量子化して詳細計測したところ、エキスパート行列演算ではなく「全キャンバス×全語彙ロジットに対するサンプラ・停止判定パイプライン」がデコード時間の37%を占めて最大コストになる構造的要因（ステップ数倍 $O(S)$ 増幅）を突き止め…
 
 - **2026-10 · [TIPS: A Tiny Inference-time Policy for Scaling in Diffusion Language Models](2026-2610.22099-tips-a-tiny-inference-time-policy-for-scaling-in-diffusion-language-mode.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
