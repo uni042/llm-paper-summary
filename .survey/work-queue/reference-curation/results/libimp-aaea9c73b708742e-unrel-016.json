@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-aaea9c73b708742e-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2506.11141",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2506.11141",
+    "identity_tokens": [
+      "arXiv:2506.11141"
+    ],
+    "reason": "モデリング＆シミュレーションの専門ツール間でLLMを翻訳者・ミドルウェアとして統合し過度な依存を避ける方針を論じた論文であり、対象はM&Sワークフローの設計論であって推論システムの実行機構ではないため。",
+    "first_checked_at": "2026-12-13T04:09:35+00:00",
+    "last_checked_at": "2026-12-13T04:09:35+00:00",
+    "linked_from": [],
+    "title": "From Over-Reliance to Smart Integration: Using Large-Language Models as Translators Between Specialized Modeling and Simulation Tools"
+  },
+  "processed_at": "2026-12-13T04:09:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-aaea9c73b708",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

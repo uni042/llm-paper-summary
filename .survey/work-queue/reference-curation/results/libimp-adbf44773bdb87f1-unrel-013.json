@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-adbf44773bdb87f1-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1016/j.ecolind.2025.114475",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1016/j.ecolind.2025.114475",
+    "identity_tokens": [
+      "DOI:10.1016/j.ecolind.2025.114475"
+    ],
+    "reason": "タイトルが深層学習による夜行性鳥類の音響検出という生態モニタリング応用を明示しており、推論システムへの貢献はタイトル上確認できないため。",
+    "first_checked_at": "2026-12-13T04:09:35+00:00",
+    "last_checked_at": "2026-12-13T04:09:35+00:00",
+    "linked_from": [],
+    "title": "Acoustic detection of a nocturnal bird with deep learning: the challenge of low signal-to-noise ratio"
+  },
+  "processed_at": "2026-12-13T04:09:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-adbf44773bdb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

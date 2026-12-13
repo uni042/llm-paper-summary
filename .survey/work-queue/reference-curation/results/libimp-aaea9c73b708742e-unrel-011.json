@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-aaea9c73b708742e-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2406.04712",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2406.04712",
+    "identity_tokens": [
+      "arXiv:2406.04712"
+    ],
+    "reason": "AICoderEvalはAI領域の実タスク向けコード生成を測るデータセットと評価であり、対象はLLMのコード生成能力の評価基盤であって推論システムの機構提案ではないため。",
+    "first_checked_at": "2026-12-13T04:09:35+00:00",
+    "last_checked_at": "2026-12-13T04:09:35+00:00",
+    "linked_from": [],
+    "title": "AICoderEval: Improving AI Domain Code Generation of Large Language Models"
+  },
+  "processed_at": "2026-12-13T04:09:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-aaea9c73b708",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

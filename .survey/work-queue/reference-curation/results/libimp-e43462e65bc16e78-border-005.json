@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e43462e65bc16e78-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2509.03103",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2509.03103",
+    "identity_tokens": [
+      "arXiv:2509.03103"
+    ],
+    "reason": "カプセルネットワークの動的ルーティング構造をFPGA上で加速する設計方法論FastCapsは推論アクセラレータ設計ではあるが、対象はCapsNetという特定の画像モデルでありLLM推論との接続はないためborderlineとした。",
+    "first_checked_at": "2026-12-13T04:09:38+00:00",
+    "last_checked_at": "2026-12-13T04:09:38+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "FastCaps: A Design Methodology for Accelerating Capsule Network on Field Programmable Gate Arrays"
+  },
+  "processed_at": "2026-12-13T04:09:38+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e43462e65bc1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

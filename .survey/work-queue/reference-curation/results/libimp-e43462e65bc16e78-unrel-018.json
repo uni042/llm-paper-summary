@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e43462e65bc16e78-unrel-018",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.13015",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.13015",
+    "identity_tokens": [
+      "arXiv:2610.13015"
+    ],
+    "reason": "PPO系のLLM強化学習アルゴリズムを発散の観点で統一するGPPOは推論能力向上のための学習手法であり、学習側の最適化であって推論実行への適用は示されないためunrelatedとした。",
+    "first_checked_at": "2026-12-13T04:09:38+00:00",
+    "last_checked_at": "2026-12-13T04:09:38+00:00",
+    "linked_from": [],
+    "title": "Generalized Proximal Policy Optimization: Unifying LLM RL Algorithms from the Perspective of Divergence"
+  },
+  "processed_at": "2026-12-13T04:09:38+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e43462e65bc1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e43462e65bc16e78-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.03356",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.03356",
+    "identity_tokens": [
+      "arXiv:2610.03356"
+    ],
+    "reason": "テキスト世界モデルで言語モデルエージェントの視点認識を測るReFractはベンチマークによる能力評価であり、推論システムへの技術的貢献は要旨に示されないためunrelatedとした。",
+    "first_checked_at": "2026-12-13T04:09:38+00:00",
+    "last_checked_at": "2026-12-13T04:09:38+00:00",
+    "linked_from": [],
+    "title": "ReFract: Benchmarking Perspective Awareness in Language Model Agents with Text World Models"
+  },
+  "processed_at": "2026-12-13T04:09:38+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e43462e65bc1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

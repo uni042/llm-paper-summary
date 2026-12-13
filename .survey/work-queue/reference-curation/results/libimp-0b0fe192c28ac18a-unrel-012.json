@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0b0fe192c28ac18a-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.33767",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.33767",
+    "identity_tokens": [
+      "arXiv:2610.33767"
+    ],
+    "reason": "局所エントロピー変動でブラックボックス条件下のLLM生成テキストを検出する手法は、機械生成文の検出が目的であり推論システムの実行機構とは関係しないためunrelatedとした。",
+    "first_checked_at": "2026-12-13T04:09:29+00:00",
+    "last_checked_at": "2026-12-13T04:09:29+00:00",
+    "linked_from": [],
+    "title": "Local Entropy Fluctuations for Black-Box LLM-Generated Text Detection"
+  },
+  "processed_at": "2026-12-13T04:09:29+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0b0fe192c28a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

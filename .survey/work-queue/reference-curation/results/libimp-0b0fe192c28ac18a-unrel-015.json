@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0b0fe192c28ac18a-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.41254",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.41254",
+    "identity_tokens": [
+      "arXiv:2610.41254"
+    ],
+    "reason": "劣化したシーンテキストを視覚言語モデルで読むためのBSTRBベンチマークとHawkeyeは、文字認識の能力評価と改善であり推論システムとは無関係なためunrelatedとした。",
+    "first_checked_at": "2026-12-13T04:09:29+00:00",
+    "last_checked_at": "2026-12-13T04:09:29+00:00",
+    "linked_from": [],
+    "title": "Hawkeye: Reading Illegible Text with Vision Language Models"
+  },
+  "processed_at": "2026-12-13T04:09:29+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0b0fe192c28a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
