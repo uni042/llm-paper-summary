@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d62e6850ef328492-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1145/3737286",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1145/3737286",
+    "identity_tokens": [
+      "DOI:10.1145/3737286"
+    ],
+    "reason": "AutoSiliconはLLMによるRTL設計生成の能力を大規模化するチップ設計自動化の研究であり、対象はHDLコード生成という設計応用であって、生成されたハードウェアやLLM推論基盤の効率化ではないため。",
+    "first_checked_at": "2026-12-13T04:07:47+00:00",
+    "last_checked_at": "2026-12-13T04:07:47+00:00",
+    "linked_from": [],
+    "title": "AutoSilicon: Scaling Up RTL Design Generation Capability of Large Language Models"
+  },
+  "processed_at": "2026-12-13T04:07:47+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d62e6850ef32",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-75d33812f8892a05-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2512.19445",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2512.19445",
+    "identity_tokens": [
+      "arXiv:2512.19445"
+    ],
+    "reason": "ReRAMベースComputing-in-Memory向けに感度解析と混合精度を組み合わせた構造化量子化で重み保存とクロスバー利用率を改善し消費電力40%削減を示しているが、対象はReRAM CIM上のNN一般でありLLM推論システムへの固有の適用は要旨に示されていないため。",
+    "first_checked_at": "2026-12-13T04:07:44+00:00",
+    "last_checked_at": "2026-12-13T04:07:44+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Sensitivity-Aware Mixed-Precision Quantization for ReRAM-based Computing-in-Memory"
+  },
+  "processed_at": "2026-12-13T04:07:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-75d33812f889",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

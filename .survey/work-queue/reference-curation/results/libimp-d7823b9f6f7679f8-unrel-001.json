@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d7823b9f6f7679f8-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2602.01627",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2602.01627",
+    "identity_tokens": [
+      "arXiv:2602.01627"
+    ],
+    "reason": "適応的ゼロ次最適化がLLMファインチューニングで効く理由を、関数値の経験標準偏差と勾配ノルムの比例関係から収束率とクエリ複雑性で理論解析した学習理論の論文であり、推論実行の機構や効率化への具体的適用は要旨に示されていないため。",
+    "first_checked_at": "2026-12-13T04:07:47+00:00",
+    "last_checked_at": "2026-12-13T04:07:47+00:00",
+    "linked_from": [],
+    "title": "Why Does Adaptive Zeroth-Order Optimization Work?"
+  },
+  "processed_at": "2026-12-13T04:07:47+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d7823b9f6f76",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

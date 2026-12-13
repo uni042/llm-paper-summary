@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d62e6850ef328492-unrel-018",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2408.13372",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2408.13372",
+    "identity_tokens": [
+      "arXiv:2408.13372"
+    ],
+    "reason": "言語モデルの生成コードに含まれる欠陥を構造化した分類法で同定・分析する信頼性の研究であり、対象はコード生成の欠陥理解であって推論システムの実行効率や機構への貢献は要旨に示されていないため。",
+    "first_checked_at": "2026-12-13T04:07:47+00:00",
+    "last_checked_at": "2026-12-13T04:07:47+00:00",
+    "linked_from": [],
+    "title": "Understanding Defects in Generated Codes by Language Models"
+  },
+  "processed_at": "2026-12-13T04:07:47+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d62e6850ef32",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-75d33812f8892a05-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2609.36414",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2609.36414",
+    "identity_tokens": [
+      "arXiv:2609.36414"
+    ],
+    "reason": "外部ストレージに過去の対話メモリを蓄積する永続LLMが、共有された情報を忘却できるかを問うメモリ消去の研究であり、対象はプライバシー上の忘却可能性であって、メモリ階層やKVキャッシュ等の推論システム機構の効率化ではないため。",
+    "first_checked_at": "2026-12-13T04:07:44+00:00",
+    "last_checked_at": "2026-12-13T04:07:44+00:00",
+    "linked_from": [],
+    "title": "Eternal Sunshine of the Spotless Mind: Systematically Erasing LLM's Memories"
+  },
+  "processed_at": "2026-12-13T04:07:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-75d33812f889",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

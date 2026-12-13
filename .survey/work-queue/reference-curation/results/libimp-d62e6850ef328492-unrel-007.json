@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d62e6850ef328492-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2503.01469",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2503.01469",
+    "identity_tokens": [
+      "arXiv:2503.01469"
+    ],
+    "reason": "HeterRecはアイテム特徴の異種性を扱うTransformerベース逐次推薦モデルであり、対象は推薦システムの表現学習と精度であって、スケーラブルさも推薦モデル自体の文脈でありLLM推論システムへの貢献は要旨に示されていないため。",
+    "first_checked_at": "2026-12-13T04:07:47+00:00",
+    "last_checked_at": "2026-12-13T04:07:47+00:00",
+    "linked_from": [],
+    "title": "HeterRec: Heterogeneous Information Transformer for Scalable Sequential Recommendation"
+  },
+  "processed_at": "2026-12-13T04:07:47+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d62e6850ef32",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

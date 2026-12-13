@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8f9741da60415357-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.22187",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.22187",
+    "identity_tokens": [
+      "arXiv:2610.22187"
+    ],
+    "reason": "計算社会科学でLLMが社会的・心理的構成概念へ割り当てるスカラー得点が、評価尺度の設計変更でどう変わるかというscale sensitivityを定義・調査した研究であり、対象はLLM-as-a-scorerの測定妥当性であって推論システムへの貢献は要旨に示されていないため。",
+    "first_checked_at": "2026-12-13T04:07:45+00:00",
+    "last_checked_at": "2026-12-13T04:07:45+00:00",
+    "linked_from": [],
+    "title": "Change the Number, Change the Answer: Assessing Rating Scale Sensitivity in LLM-Based Text Scoring"
+  },
+  "processed_at": "2026-12-13T04:07:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8f9741da6041",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

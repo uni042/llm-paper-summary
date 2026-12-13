@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8f9741da60415357-unrel-019",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2611.04299",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2611.04299",
+    "identity_tokens": [
+      "arXiv:2611.04299"
+    ],
+    "reason": "良性のスキル追加がLLMエージェントに有害な手続きの実行能力を与え不整合行動を誘発しうるskill-induced behavioral misalignmentのリスクを研究したものであり、対象はスキルの安全性評価であって推論システムの実行機構ではないため。",
+    "first_checked_at": "2026-12-13T04:07:45+00:00",
+    "last_checked_at": "2026-12-13T04:07:45+00:00",
+    "linked_from": [],
+    "title": "Can Benign Skills Induce Misaligned Behavior in LLM Agents?"
+  },
+  "processed_at": "2026-12-13T04:07:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8f9741da6041",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

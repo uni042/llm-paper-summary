@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d62e6850ef328492-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2405.12939",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2405.12939",
+    "identity_tokens": [
+      "arXiv:2405.12939"
+    ],
+    "reason": "複数推論チェーンのサンプリングと回答頻度によるアンサンブルで正答が少数派の場合に失敗する問題への階層的推論集約フレームワークであり、狙いは推論精度の向上であって、サンプリング回数や推論コストの削減など推論システムへの効率的貢献は要旨に示されていないため。",
+    "first_checked_at": "2026-12-13T04:07:47+00:00",
+    "last_checked_at": "2026-12-13T04:07:47+00:00",
+    "linked_from": [],
+    "title": "Aggregation of Reasoning: A Hierarchical Framework for Enhancing Answer Selection in Large Language Models"
+  },
+  "processed_at": "2026-12-13T04:07:47+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d62e6850ef32",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

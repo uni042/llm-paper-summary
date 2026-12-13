@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-75d33812f8892a05-border-017",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.11602",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.11602",
+    "identity_tokens": [
+      "arXiv:2610.11602"
+    ],
+    "reason": "LLMエージェントの脆弱性発見で消費されるトークンの内訳を200件のCyberGymトレースで診断し、双方向証拠トレースを保持・再利用するAVRIで総コストを18〜23.7%削減しているが、対象は特定のセキュリティ応用のエージェント作業界面であり、汎用的な推論システム機構としての貢献は限定的なため。",
+    "first_checked_at": "2026-12-13T04:07:44+00:00",
+    "last_checked_at": "2026-12-13T04:07:44+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Where Do the Tokens Go? Understanding and Reducing Costs in LLM Agents for Vulnerability Discovery"
+  },
+  "processed_at": "2026-12-13T04:07:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-75d33812f889",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

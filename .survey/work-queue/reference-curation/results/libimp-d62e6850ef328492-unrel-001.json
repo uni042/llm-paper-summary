@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d62e6850ef328492-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2611.16803",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2611.16803",
+    "identity_tokens": [
+      "arXiv:2611.16803"
+    ],
+    "reason": "PREWARNは生成中の失敗開始点（onset）に対してモニタのアラーム発火時点を採点する評価プロトコルと反復退化のケーススタディであり、対象は生成モニタリングの評価方法であって、早期警告で生成を止める実行機構の効率化を提案するものではないため。",
+    "first_checked_at": "2026-12-13T04:07:47+00:00",
+    "last_checked_at": "2026-12-13T04:07:47+00:00",
+    "linked_from": [],
+    "title": "Detection Is Not Early Warning: Evaluating Token-Level Alarms on Language Model Failures"
+  },
+  "processed_at": "2026-12-13T04:07:47+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d62e6850ef32",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

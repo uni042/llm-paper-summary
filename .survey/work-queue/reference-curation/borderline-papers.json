@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-12T22:43:21+00:00",
-  "record_count": 16101,
+  "updated_at": "2026-12-13T04:07:49+00:00",
+  "record_count": 16142,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -255287,6 +255287,540 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "RO: Reliable Orchestration of LLM Programs via Deterministic-Generative Separation"
+    },
+    "DOI:10.1109/vtc2024-spring62846.2024.10682995": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/vtc2024-spring62846.2024.10682995",
+      "identity_tokens": [
+        "DOI:10.1109/vtc2024-spring62846.2024.10682995"
+      ],
+      "reason": "締切付き推論タスクがランダムに到着するエッジ推論サーバに対し、動的バッチングと早期終了DNNの構成を貪欲割当と深層強化学習で決める推論スケジューラは推論サービングのスケジューリング機構と関連するが、対象は汎用DNNのエッジ推論でありLLM推論での検証はないためborderlineとした。",
+      "first_checked_at": "2026-12-13T04:07:42+00:00",
+      "last_checked_at": "2026-12-13T04:07:42+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Dynamic Batching and Early-Exiting for Accurate and Timely Edge Inference"
+    },
+    "DOI:10.3233/jifs-191257": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.3233/jifs-191257",
+      "identity_tokens": [
+        "DOI:10.3233/jifs-191257"
+      ],
+      "reason": "事前知識で注意値を誘導してNLPネットワークの学習時間を5〜9%短縮し分類精度も上げるGuided Attention Mechanismは注意機構の効率化と関連するが、対象は学習フェーズの高速化であり推論実行への適用は示されていないためborderlineとした。",
+      "first_checked_at": "2026-12-13T04:07:43+00:00",
+      "last_checked_at": "2026-12-13T04:07:43+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Guided attention mechanism: Training network more efficiently"
+    },
+    "DOI:10.1145/3665314.3670813": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3665314.3670813",
+      "identity_tokens": [
+        "DOI:10.1145/3665314.3670813"
+      ],
+      "reason": "層ごとに一様なN:Mスパース率がDNNの疎性と合わない問題に対し、重みと入力活性化の双方へ適応的N:M剪定と構造化剪定を組み合わせるJointNFは推論向けモデル圧縮と関連するが、対象は汎用DNNでありLLM推論での評価はないためborderlineとした。",
+      "first_checked_at": "2026-12-13T04:07:43+00:00",
+      "last_checked_at": "2026-12-13T04:07:43+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "JointNF: Enhancing DNN Performance through Adaptive N:M Pruning across both Weight and Activation"
+    },
+    "DOI:10.1109/fllm67465.2025.11391050": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/fllm67465.2025.11391050",
+      "identity_tokens": [
+        "DOI:10.1109/fllm67465.2025.11391050"
+      ],
+      "reason": "会話をまたいで記憶を保持できないLLMの制約に対し、PostgreSQLとQdrantのハイブリッド保存と非同期処理を持つMCPサーバMemCPで長期記憶を提供する枠組みは、LLMの文脈・記憶管理と関連するが、主貢献はプロトコル経由の応用システムであり推論資源効率の機構や実測はないためborderlineとした。",
+      "first_checked_at": "2026-12-13T04:07:43+00:00",
+      "last_checked_at": "2026-12-13T04:07:43+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "A Model Context Protocol Application for Long-Term Memory Management"
+    },
+    "DOI:10.1109/icee67165.2025.11409756": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icee67165.2025.11409756",
+      "identity_tokens": [
+        "DOI:10.1109/icee67165.2025.11409756"
+      ],
+      "reason": "資源制約エッジで推論データを守るため、XOR暗号マスク付き入力と復号するセキュアメモリコントローラをMATLAB／Cadence協調設計しPIM構成を示す研究はセキュアな推論ハードウェアと関連するが、対象は数字分類用の軽量NNでありLLM推論への適用はないためborderlineとした。",
+      "first_checked_at": "2026-12-13T04:07:43+00:00",
+      "last_checked_at": "2026-12-13T04:07:43+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Efficient Encrypted Memory for Edge AI Using Co-Design"
+    },
+    "DOI:10.1145/3419111.3421307": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3419111.3421307",
+      "identity_tokens": [
+        "DOI:10.1145/3419111.3421307"
+      ],
+      "reason": "分散学習でパラメータサーバのストラグラが学習を遅くする問題に対し、パラメータ再配置と弾力的スケーリングで最大2.86倍高速化するPSLDは分散実行基盤の負荷分散と関連するが、対象は学習フェーズであり推論サービングへの適用ではないためborderlineとした。",
+      "first_checked_at": "2026-12-13T04:07:43+00:00",
+      "last_checked_at": "2026-12-13T04:07:43+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Elastic parameter server load distribution in deep learning clusters"
+    },
+    "DOI:10.14722/ndss.2024.23380": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.14722/ndss.2024.23380",
+      "identity_tokens": [
+        "DOI:10.14722/ndss.2024.23380"
+      ],
+      "reason": "MPCで保護した深層学習モデルと平文版の出力乖離を差分テストで検出し、誤差原因ユニットの定位と自動修復を行うMPCDiffはプライバシー保護推論フレームワークの正しさと関連するが、主貢献はテスト・修復手法であり推論性能の改善ではないためborderlineとした。",
+      "first_checked_at": "2026-12-13T04:07:43+00:00",
+      "last_checked_at": "2026-12-13T04:07:43+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "MPCDiff: Testing and Repairing MPC-Hardened Deep Learning Models"
+    },
+    "DOI:10.18653/v1/2026.findings-acl.1349": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2026.findings-acl.1349",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2026.findings-acl.1349"
+      ],
+      "reason": "教師エージェントの軌跡から小規模言語モデルへツール使用能力を移す際、学生が学びにくい軌跡が混ざる問題に対し、尤度で軌跡を選び区間重み付き損失で学習するSmartADは推論コストの高いLLMの能力を小型モデルへ移す圧縮的側面と関連するが、手法はエージェント学習そのものであり推論機構の提案ではないためborderlineとした。",
+      "first_checked_at": "2026-12-13T04:07:43+00:00",
+      "last_checked_at": "2026-12-13T04:07:43+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "SmartAD: Capacity-Aligned Agent Distillation for Small Language Models"
+    },
+    "DOI:10.18653/v1/2025.findings-naacl.200": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2025.findings-naacl.200",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2025.findings-naacl.200"
+      ],
+      "reason": "知識集約型の長尾質問で増強生成がレイテンシを増やす問題に対し、質問ルータが増強経路を適応的に選んで精度と効率のバランスを取る枠組みは推論時の経路選択と関連するが、対象は質問応答システムの応用であり汎用推論サービング機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-13T04:07:43+00:00",
+      "last_checked_at": "2026-12-13T04:07:43+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "When and How to Augment Your Input: Question Routing Helps Balance the Accuracy and Efficiency of Large Language Models"
+    },
+    "DOI:10.1109/cicse70286.2026.11620946": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/cicse70286.2026.11620946",
+      "identity_tokens": [
+        "DOI:10.1109/cicse70286.2026.11620946"
+      ],
+      "reason": "テスト時計算を問題難度によらず一様に配る非効率に対し、ステップ単位の不確実性で計算配分・検証・後退を適応させるATRUVがトークン消費38.7%削減を示した研究は推論時計算配分の機構と関連するが、主目的は推論能力の向上でありサービング基盤の機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-13T04:07:43+00:00",
+      "last_checked_at": "2026-12-13T04:07:43+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Adaptive Test-Time Reasoning with Uncertainty-Guided Verification: Enhancing Intrinsic Reasoning Capabilities of Large Language Models"
+    },
+    "DOI:10.1109/tmc.2025.3635720": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tmc.2025.3635720",
+      "identity_tokens": [
+        "DOI:10.1109/tmc.2025.3635720"
+      ],
+      "reason": "逐次連合学習がnon-IIDデータで不安定になる問題に対し、パラメータを共有部と個別部へ要素単位で分離して通信効率と学習を加速するSeqFedEDTは分散実行の通信効率と関連するが、対象は連合学習の学習フェーズであり推論実行ではないためborderlineとした。",
+      "first_checked_at": "2026-12-13T04:07:43+00:00",
+      "last_checked_at": "2026-12-13T04:07:43+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "SeqFedEDT: Accelerating Sequential Federated Learning on non-IID Data via Element-Wise Decoupled Training"
+    },
+    "DOI:10.1109/iccd50377.2020.00055": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iccd50377.2020.00055",
+      "identity_tokens": [
+        "DOI:10.1109/iccd50377.2020.00055"
+      ],
+      "reason": "単一IoTデバイスの資源不足に対し複数ローカルデバイスへCNN推論を分散するin-situ推論システムであり、分散推論の配置として関連はあるが、対象はIoT用途のCNN推論でありLLMの分散サービングへの機構や評価は要旨に示されていないため。",
+      "first_checked_at": "2026-12-13T04:07:44+00:00",
+      "last_checked_at": "2026-12-13T04:07:44+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "A Distributed In-Situ CNN Inference System for IoT Applications"
+    },
+    "DOI:10.1038/s41598-026-59565-w": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1038/s41598-026-59565-w",
+      "identity_tokens": [
+        "DOI:10.1038/s41598-026-59565-w"
+      ],
+      "reason": "深層強化学習の計算コストに対し構造化枝刈りとマージで標準ハードウェア互換の実時間加速を狙う圧縮手法であり、推論加速を実測する方向ではあるが、対象はDRLポリシーネットワークの学習・実行でありLLM推論システムへの適用は示されていないため。",
+      "first_checked_at": "2026-12-13T04:07:44+00:00",
+      "last_checked_at": "2026-12-13T04:07:44+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Dynamic structured pruning and merging for real-time acceleration of reinforcement learning"
+    },
+    "arXiv:2405.10426": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2405.10426",
+      "identity_tokens": [
+        "arXiv:2405.10426"
+      ],
+      "reason": "FreeMLはバッテリーレス組み込みで電源喪失と極小メモリの下、事前学習DNNのエネルギー適応推論を最適化するフレームワークであり、推論の進捗保持とエネルギー動態への適応という実行時機構を含むが、対象は超小型DNNの組み込み用途でLLM推論への適用は確認できないため。",
+      "first_checked_at": "2026-12-13T04:07:44+00:00",
+      "last_checked_at": "2026-12-13T04:07:44+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Memory-efficient Energy-adaptive Inference of Pre-Trained Models on Batteryless Embedded Systems"
+    },
+    "DOI:10.1145/3652593": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3652593",
+      "identity_tokens": [
+        "DOI:10.1145/3652593"
+      ],
+      "reason": "RECはエネルギー収穫IoT向けReRAM CNN加速器で収穫エネルギーを活かすよう畳み込み層を再時間化する設計であり、推論ハードウェアのエネルギー適応として関連するが、対象はReRAM上のCNN加速でありLLM推論への適用は要旨に示されていないため。",
+      "first_checked_at": "2026-12-13T04:07:44+00:00",
+      "last_checked_at": "2026-12-13T04:07:44+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "REC: REtime Convolutional Layers to Fully Exploit Harvested Energy for ReRAM-based CNN Accelerators"
+    },
+    "arXiv:2512.19445": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.19445",
+      "identity_tokens": [
+        "arXiv:2512.19445"
+      ],
+      "reason": "ReRAMベースComputing-in-Memory向けに感度解析と混合精度を組み合わせた構造化量子化で重み保存とクロスバー利用率を改善し消費電力40%削減を示しているが、対象はReRAM CIM上のNN一般でありLLM推論システムへの固有の適用は要旨に示されていないため。",
+      "first_checked_at": "2026-12-13T04:07:44+00:00",
+      "last_checked_at": "2026-12-13T04:07:44+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Sensitivity-Aware Mixed-Precision Quantization for ReRAM-based Computing-in-Memory"
+    },
+    "arXiv:2610.08319": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.08319",
+      "identity_tokens": [
+        "arXiv:2610.08319"
+      ],
+      "reason": "SCOPEはLeanの証明生成で各整数の正しさが合格率を冪乗に制限する問題に対し、状態条件付きポリシー計画で証明生成を行う枠組みであり、生成過程の制御としてデコードと接点はあるが、主目的は定理証明の正しさであり推論効率やサービングへの貢献は要旨に示されていないため。",
+      "first_checked_at": "2026-12-13T04:07:44+00:00",
+      "last_checked_at": "2026-12-13T04:07:44+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "SCOPE: Certified Theorem Proving with a Language Model as the Policy Planner"
+    },
+    "arXiv:2610.11602": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.11602",
+      "identity_tokens": [
+        "arXiv:2610.11602"
+      ],
+      "reason": "LLMエージェントの脆弱性発見で消費されるトークンの内訳を200件のCyberGymトレースで診断し、双方向証拠トレースを保持・再利用するAVRIで総コストを18〜23.7%削減しているが、対象は特定のセキュリティ応用のエージェント作業界面であり、汎用的な推論システム機構としての貢献は限定的なため。",
+      "first_checked_at": "2026-12-13T04:07:44+00:00",
+      "last_checked_at": "2026-12-13T04:07:44+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Where Do the Tokens Go? Understanding and Reducing Costs in LLM Agents for Vulnerability Discovery"
+    },
+    "arXiv:2609.29828": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.29828",
+      "identity_tokens": [
+        "arXiv:2609.29828"
+      ],
+      "reason": "対象モデルのトークナイザと文脈窓からチャンク境界を決めるLLMパイプライン向けライブラリChunkRankであり、推論前処理には関わるが、ツール提供が中心で推論システム機構の新規性は要旨で弱いためborderlineとする。",
+      "first_checked_at": "2026-12-13T04:07:44+00:00",
+      "last_checked_at": "2026-12-13T04:07:44+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "ChunkRank: Model-Aware Text Chunking and Abstention-Aware Answer Selection for LLM Pipelines"
+    },
+    "arXiv:2610.19198": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.19198",
+      "identity_tokens": [
+        "arXiv:2610.19198"
+      ],
+      "reason": "プロンプトに対するLLMルーティングで意味埋め込みの近傍が未見タスクで選択の代理指標にならない問題に対し、Qwen2.5-7Bの部分フォワードパスで得た深層隠れ状態を表現に使うkNNルータがコストペナルティ込みで汎化を改善しており、サービング時のモデル選択と接点はあるが部分フォワード自体の追加コストや推論基盤への統合は要旨で示されていないため。",
+      "first_checked_at": "2026-12-13T04:07:45+00:00",
+      "last_checked_at": "2026-12-13T04:07:45+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Embedding Geometry Shapes LLM Routing: Tracing Failure Modes and Improving Generalization"
+    },
+    "arXiv:2610.33044": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.33044",
+      "identity_tokens": [
+        "arXiv:2610.33044"
+      ],
+      "reason": "EKT-Routerは身体化VLMで能力エキスパート・知識・知覚ツールを呼び出し予算の下で共同選択するルーティング枠組みであり、実行時の計算配分と接点はあるが、対象は身体化QAの精度向上であり推論コスト削減やサービング機構の評価は要旨に示されていないため。",
+      "first_checked_at": "2026-12-13T04:07:45+00:00",
+      "last_checked_at": "2026-12-13T04:07:45+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "EKT-Router: Expert-Evidence Alignment for Embodied Vision-Language Models"
+    },
+    "DOI:10.1109/vrw70859.2026.00020": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/vrw70859.2026.00020",
+      "identity_tokens": [
+        "DOI:10.1109/vrw70859.2026.00020"
+      ],
+      "reason": "スタンドアロンXRデバイス上の持続的LLMを、テザー接続したスマートフォンをPersonal Edge Nodeとして使う配置フレームワークXrbitで実現しようとするもので、エッジでのLLM配置には関わるが、XR固有の熱制約への対処が中心で汎用的な推論システム機構としての具体化は要旨で弱いためborderlineとする。",
+      "first_checked_at": "2026-12-13T04:07:46+00:00",
+      "last_checked_at": "2026-12-13T04:07:46+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Xrbit: Toward Breaking the Thermodynamic Wall of Persistent LLMs in Mobile XR"
+    },
+    "DOI:10.1109/southeastcon63549.2026.11475970": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/southeastcon63549.2026.11475970",
+      "identity_tokens": [
+        "DOI:10.1109/southeastcon63549.2026.11475970"
+      ],
+      "reason": "小規模言語モデルのエージェント的オーケストレーションがBoolQで大規模モデルに匹敵することを示す研究で、推論時のモデル組み合わせによるコスト削減には関わるが、実証研究の性格が強く推論システムの機構提案としては弱いためborderlineとする。",
+      "first_checked_at": "2026-12-13T04:07:46+00:00",
+      "last_checked_at": "2026-12-13T04:07:46+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Agentic Orchestration of Small Language Models Match Large Language Models on Boolean Question Answering"
+    },
+    "DOI:10.1145/3767308.3835110": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3767308.3835110",
+      "identity_tokens": [
+        "DOI:10.1145/3767308.3835110"
+      ],
+      "reason": "プライバシー保護を保ちながら拡散モデルのサンプリングを高速化するPrismDMであり、秘匿推論の効率化には関わるが、対象は拡散モデルであってLLM推論ではないためborderlineとする。",
+      "first_checked_at": "2026-12-13T04:07:46+00:00",
+      "last_checked_at": "2026-12-13T04:07:46+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "PrismDM: An Accurate and Efficient Framework for Privacy-Preserving Diffusion Model Sampling"
+    },
+    "arXiv:2205.14550": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2205.14550",
+      "identity_tokens": [
+        "arXiv:2205.14550"
+      ],
+      "reason": "マイクロコントローラ級ハードウェアへのML搭載を、メモリ・計算フットプリントとレイテンシ予算の制約下でのモデル開発ワークフローとして整理したレビューで、オンデバイス推論の制約整理として関連はあるが、LLM推論システムへの直接の技術的貢献は薄いため。",
+      "first_checked_at": "2026-12-13T04:07:47+00:00",
+      "last_checked_at": "2026-12-13T04:07:47+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Machine Learning for Microcontroller-Class Hardware: A Review"
+    },
+    "DOI:10.48550/arxiv.2205.07877": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.48550/arxiv.2205.07877",
+      "identity_tokens": [
+        "DOI:10.48550/arxiv.2205.07877",
+        "arXiv:2205.07877"
+      ],
+      "reason": "DNNモデル量子化の包括的サーベイで、低ビット幅化によるメモリ削減と演算置換がリソース制約デバイスへのデプロイを可能にする点は推論向け量子化と重なるが、対象はDNN一般の総説でありLLM推論への固有の機構や評価は要旨に示されていないため。",
+      "first_checked_at": "2026-12-13T04:07:47+00:00",
+      "last_checked_at": "2026-12-13T04:07:47+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "A Comprehensive Survey on Model Quantization for Deep Neural Networks"
+    },
+    "arXiv:2306.07030": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2306.07030",
+      "identity_tokens": [
+        "arXiv:2306.07030"
+      ],
+      "reason": "Hessianトレースによるチャネル感度で学習済みモデルを枝刈りしモデルサイズとFLOPsを減らす手法をFP16推定で高速化しているが、評価はCIFARのCNN分類であり、枝刈り自体が学習側処理でLLM推論実行への適用は確認できないため。",
+      "first_checked_at": "2026-12-13T04:07:47+00:00",
+      "last_checked_at": "2026-12-13T04:07:47+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Resource Efficient Neural Networks Using Hessian Based Pruning"
+    },
+    "arXiv:2004.11293": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2004.11293",
+      "identity_tokens": [
+        "arXiv:2004.11293"
+      ],
+      "reason": "エネルギーハーベスティング駆動デバイス向けに、電力トレースを意識した圧縮でマルチExitネットワークをMCUへ配置し実行時にエネルギーに応じてExitを選ぶ間欠推論の仕組みであり、オンデバイス推論として関連するが対象は軽量DNNのセンシング用途でLLM推論ではないため。",
+      "first_checked_at": "2026-12-13T04:07:47+00:00",
+      "last_checked_at": "2026-12-13T04:07:47+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Intermittent Inference with Nonuniformly Compressed Multi-Exit Neural Network for Energy Harvesting Powered Devices"
+    },
+    "arXiv:2408.08437": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2408.08437",
+      "identity_tokens": [
+        "arXiv:2408.08437"
+      ],
+      "reason": "PQV-Mobileは構造化枝刈り（magnitude／Taylor／Hessian重要度）とFP16・int8量子化を組み合わせVision Transformerをモバイル向け形式へ最適化するツールキットで、デプロイ時のレイテンシ・メモリ改善を示すが、対象はViTのモバイル応用でありLLM推論システムへの貢献は間接的なため。",
+      "first_checked_at": "2026-12-13T04:07:47+00:00",
+      "last_checked_at": "2026-12-13T04:07:47+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "PQV-Mobile: A Combined Pruning and Quantization Toolkit to Optimize Vision Transformers for Mobile Applications"
+    },
+    "DOI:10.1109/tcad.2020.3012217": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tcad.2020.3012217",
+      "identity_tokens": [
+        "DOI:10.1109/tcad.2020.3012217"
+      ],
+      "reason": "間欠電源システムでハードウェア加速された深層推論の前進を、内部ハードウェア状態への全面アクセスやアプリ側エネルギー推定に頼らず可能にする周辺実行アプローチであり、エネルギー収穫Edge IoTでの推論実行機構として関連するが、対象はDNN加速器の間欠実行でありLLM推論への適用は示されていないため。",
+      "first_checked_at": "2026-12-13T04:07:47+00:00",
+      "last_checked_at": "2026-12-13T04:07:47+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Everything Leaves Footprints: Hardware Accelerated Intermittent Deep Inference"
+    },
+    "arXiv:2609.14274": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.14274",
+      "identity_tokens": [
+        "arXiv:2609.14274"
+      ],
+      "reason": "SA-SAMは高スパース率での枝刈りパイプラインの汚損頑健性低下に対し、スパース率依存のSAM摂動半径で頑健性を保つ学習・枝刈り手法であり、デプロイ時のモデル圧縮と関わるが主眼は学習時の頑健性で推論実行機構への貢献は薄いため。",
+      "first_checked_at": "2026-12-13T04:07:47+00:00",
+      "last_checked_at": "2026-12-13T04:07:47+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Sparsity-Adaptive Sharpness-Aware Minimization"
+    },
+    "arXiv:2403.07036": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2403.07036",
+      "identity_tokens": [
+        "arXiv:2403.07036"
+      ],
+      "reason": "CBNetは変換オートエンコーダと軽量DNNでエッジDNN推論の低レイテンシ・省エネルギーを狙い、early-exitやクラウド・エッジ分割の欠点を避ける枠組みであるが、対象は画像系DNNのエッジ推論でありLLM推論への適用や機構は要旨に示されていないため。",
+      "first_checked_at": "2026-12-13T04:07:47+00:00",
+      "last_checked_at": "2026-12-13T04:07:47+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "A Converting Autoencoder Toward Low-latency and Energy-efficient DNN Inference at the Edge"
+    },
+    "arXiv:2409.08369": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2409.08369",
+      "identity_tokens": [
+        "arXiv:2409.08369"
+      ],
+      "reason": "E-QUARTICはCNNアンサンブルを組み込み向けにエネルギー効率よく構成しエネルギー条件へ適応させるエッジAIフレームワークで、メモリ要件を抑えたオンデバイス推論と関連するが、対象はCNNアンサンブルの組み込み応用でありLLM推論システムへの貢献は薄いため。",
+      "first_checked_at": "2026-12-13T04:07:47+00:00",
+      "last_checked_at": "2026-12-13T04:07:47+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "E-QUARTIC: Energy Efficient Edge Ensemble of Convolutional Neural Networks for Resource-Optimized Learning"
+    },
+    "DOI:10.1109/ipccc59868.2024.10850328": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ipccc59868.2024.10850328",
+      "identity_tokens": [
+        "DOI:10.1109/ipccc59868.2024.10850328"
+      ],
+      "reason": "HANNAはバッテリーレスエネルギー収穫IoT向けに収穫条件を意識したニューラルアーキテクチャ探索でローカルDNN配置を設計する手法であり、極小デバイスでの推論配置と関連するが、対象はIoTセンシング用途のDNN設計探索でありLLM推論システムへの貢献は薄いため。",
+      "first_checked_at": "2026-12-13T04:07:47+00:00",
+      "last_checked_at": "2026-12-13T04:07:47+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "HANNA: Harvesting-Aware Neural Network Architecture Search for Batteryless Intermittent Devices"
+    },
+    "arXiv:2601.22536": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.22536",
+      "identity_tokens": [
+        "arXiv:2601.22536"
+      ],
+      "reason": "CraEGは埋め込み空間で次トークン分布が幾何学的に近いトークンへ集中するcrowding現象に対し、幾何誘導の再重み付けでサンプリングを補正するプラグアンドプレイなデコード手法であるが、狙いは推論品質と多様性の改善であり推論コストや実行効率の改善は要旨に示されていないため。",
+      "first_checked_at": "2026-12-13T04:07:47+00:00",
+      "last_checked_at": "2026-12-13T04:07:47+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Decoding in Geometry: Alleviating Embedding-Space Crowding for Complex Reasoning"
+    },
+    "arXiv:2202.08174": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2202.08174",
+      "identity_tokens": [
+        "arXiv:2202.08174"
+      ],
+      "reason": "水中音響からエネルギーを収穫し超低消費電力MCU上で軽量DNNのローカル推論と無線送信を行うバッテリーフリー推論デバイスの実現可能性を示した研究で、極端な電力制約下のオンデバイス推論として関連はあるが、対象は水中センシング用途のDNNでありLLM推論システムへの貢献は薄いため。",
+      "first_checked_at": "2026-12-13T04:07:47+00:00",
+      "last_checked_at": "2026-12-13T04:07:47+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Towards battery-free machine learning and inference in underwater environments"
+    },
+    "arXiv:2606.26807": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.26807",
+      "identity_tokens": [
+        "arXiv:2606.26807"
+      ],
+      "reason": "トークン生成中に特殊トークンで知識ベース検索を起動するKARLAを提案しており生成過程への検索統合には関わるが、実現はモデルの学習を伴う改変が中心で、推論システムの機構としての切り分けは要旨で不明瞭なためborderlineとする。",
+      "first_checked_at": "2026-12-13T04:07:47+00:00",
+      "last_checked_at": "2026-12-13T04:07:47+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "KARLA: Knowledge-base Augmented Retrieval for Language Models"
+    },
+    "arXiv:2607.10491": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.10491",
+      "identity_tokens": [
+        "arXiv:2607.10491"
+      ],
+      "reason": "複数ソース間の情報競合を確率的証拠として扱う不確実性対応RAGフレームワークであり、検索拡張推論のパイプラインには関わるが、目的は証拠の競合への対処であって推論システムの効率・機構への貢献は薄いためborderlineとする。",
+      "first_checked_at": "2026-12-13T04:07:47+00:00",
+      "last_checked_at": "2026-12-13T04:07:47+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "EvidentialRAG: Quantifying and Mitigating Information Conflict in Multi-Source Retrieval-Augmented Generation via Evidential Deep Learning"
+    },
+    "arXiv:2608.29560": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.29560",
+      "identity_tokens": [
+        "arXiv:2608.29560"
+      ],
+      "reason": "固定予算の下でワークロードごとにLLMを選ぶモデル割り当てを、品質テーブルの推定問題として扱う意思決定フレームワークであり、モデルルーティングには関わるが、サービング機構ではなく推定と割り当てポリシーが中心のためborderlineとする。",
+      "first_checked_at": "2026-12-13T04:07:47+00:00",
+      "last_checked_at": "2026-12-13T04:07:47+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Which LLM for Which Work? Budgeted Model Allocation under Uncertain Evaluation"
+    },
+    "DOI:10.5121/csit.2026.160508": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.5121/csit.2026.160508",
+      "identity_tokens": [
+        "DOI:10.5121/csit.2026.160508"
+      ],
+      "reason": "科学QA向けRAGで単一LLMのモノリシック配置が非効率だと論じるデプロイメント分析であり、推論システムの構成には関わるが、評価と論証が中心で具体的なサービング機構の提案は要旨で確認できないためborderlineとする。",
+      "first_checked_at": "2026-12-13T04:07:48+00:00",
+      "last_checked_at": "2026-12-13T04:07:48+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "SPLIT-BRAIN RAG: WHY LARGE LANGUAGE MODELS ARE NOT ENOUGH FOR SCIENTIFIC QUESTION ANSWERING"
+    },
+    "arXiv:2605.22011": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.22011",
+      "identity_tokens": [
+        "arXiv:2605.22011"
+      ],
+      "reason": "出力トークン類似度を意識した拡散Transformer向けトークン削減を提案しており推論コスト削減の手法ではあるが、対象は画像生成のDiTであり、LLM推論への適用は要旨で確認できないためborderlineとする。",
+      "first_checked_at": "2026-12-13T04:07:49+00:00",
+      "last_checked_at": "2026-12-13T04:07:49+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Rethinking Token Reduction for Diffusion Models via Output-Similarity-Awareness"
     }
   }
 }

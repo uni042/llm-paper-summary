@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d62e6850ef328492-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1016/j.engappai.2024.109238",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1016/j.engappai.2024.109238",
+    "identity_tokens": [
+      "DOI:10.1016/j.engappai.2024.109238"
+    ],
+    "reason": "閉ループ制御系のニューラルネットワーク部品の信頼性を区間演算と定理証明で検証する手法であり、対象はサイバーフィジカル制御の安全性検証であって推論システムの実行効率や機構ではないため。",
+    "first_checked_at": "2026-12-13T04:07:47+00:00",
+    "last_checked_at": "2026-12-13T04:07:47+00:00",
+    "linked_from": [],
+    "title": "Neural networks in closed-loop systems: Verification using interval arithmetic and formal prover"
+  },
+  "processed_at": "2026-12-13T04:07:47+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d62e6850ef32",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

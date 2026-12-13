@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e281018bfd6d62f3-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2607.10491",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2607.10491",
+    "identity_tokens": [
+      "arXiv:2607.10491"
+    ],
+    "reason": "複数ソース間の情報競合を確率的証拠として扱う不確実性対応RAGフレームワークであり、検索拡張推論のパイプラインには関わるが、目的は証拠の競合への対処であって推論システムの効率・機構への貢献は薄いためborderlineとする。",
+    "first_checked_at": "2026-12-13T04:07:47+00:00",
+    "last_checked_at": "2026-12-13T04:07:47+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "EvidentialRAG: Quantifying and Mitigating Information Conflict in Multi-Source Retrieval-Augmented Generation via Evidential Deep Learning"
+  },
+  "processed_at": "2026-12-13T04:07:47+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e281018bfd6d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

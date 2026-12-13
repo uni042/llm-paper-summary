@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8f9741da60415357-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.35773",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.35773",
+    "identity_tokens": [
+      "arXiv:2610.35773"
+    ],
+    "reason": "DECEはユーロゲーム等の競争的対戦環境でLLMエージェントの競争優位が設定を越えて持続するかを測る統合評価アリーナであり、対象はエージェント能力の評価であって推論システムへの貢献は要旨に示されていないため。",
+    "first_checked_at": "2026-12-13T04:07:45+00:00",
+    "last_checked_at": "2026-12-13T04:07:45+00:00",
+    "linked_from": [],
+    "title": "A Unified Arena for LLM Agents across Diverse Eurogame"
+  },
+  "processed_at": "2026-12-13T04:07:45+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8f9741da6041",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

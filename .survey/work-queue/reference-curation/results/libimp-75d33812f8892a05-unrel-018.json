@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-75d33812f8892a05-unrel-018",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.12756",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.12756",
+    "identity_tokens": [
+      "arXiv:2610.12756"
+    ],
+    "reason": "ランダムなハードウェア故障がLLMエージェントのツール対話ループでどう顕在化するかを初めて系統的に評価した耐障害性の研究であり、対象は故障時の振る舞いの観測であって推論システムの効率化機構の提案ではないため。",
+    "first_checked_at": "2026-12-13T04:07:44+00:00",
+    "last_checked_at": "2026-12-13T04:07:44+00:00",
+    "linked_from": [],
+    "title": "How Do Hardware Faults Manifest Differently in LLM Agents?"
+  },
+  "processed_at": "2026-12-13T04:07:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-75d33812f889",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
