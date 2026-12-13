@@ -1,0 +1,33 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261213-freshA-r01::provider-gap",
+  "reference_main_sha": "46c7f7370812e15da3543e500ff0eb2c8b174c3d",
+  "record_count": 1,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.11201",
+      "identity_tokens": [
+        "arXiv:2611.11201"
+      ],
+      "title": "When Self-Consistency Hurts: The Hidden Cost of Majority Voting in Small Language Models",
+      "reason": "小型言語モデルでのself-consistencyが固定サンプル予算で計算を浪費する問題に対し、greedyパスの信号でSC呼び出しを判定するゲート（SiftSC）がSC呼び出しの45〜99%をスキップしalways-SC比で計算量を36〜79%削減しつつ精度の98%台を維持することを示した、デコード時の計算配分機構を直接提案しているため。",
+      "source_url": "https://arxiv.org/abs/2611.11201",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 391
+    }
+  ],
+  "parent_run_key": "muse-20261213-freshA-r01",
+  "chunk_index": 4,
+  "chunk_count": 5,
+  "source_record_count": 99,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261213-1300-muse-freshA-r01--chunk-0004-of-0005.json",
+  "provider_gap_ids": [
+    "arXiv:2611.11201"
+  ]
+}
