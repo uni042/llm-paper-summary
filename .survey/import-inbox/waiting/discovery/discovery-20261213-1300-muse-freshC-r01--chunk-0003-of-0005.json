@@ -1,0 +1,314 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261213-1300-freshC-r01::chunk-0003-of-0005",
+  "reference_main_sha": "46c7f7370812e15da3543e500ff0eb2c8b174c3d",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.32555",
+      "identity_tokens": [
+        "arXiv:2610.32555"
+      ],
+      "title": "Tool-Calling LLM Agents Under Realistic MCP Faults: Scale Does Not Purchase Fault Tolerance",
+      "reason": "MCPツール呼び出し経路に現実的な障害を注入するMCP-Injectorでエージェントの耐障害性を測る評価研究であり、規模が耐障害性を買わないという能力・堅牢性評価に留まるためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2610.32555",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 381
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.33929",
+      "identity_tokens": [
+        "arXiv:2610.33929"
+      ],
+      "title": "WebViSE: Scaling Visual Design Intelligence from the Open Web for LLM Website Generation",
+      "reason": "オープンWebの実装から視覚スキルを抽出してLLMのWebサイト生成に注入するWebViSEはWebデザイン生成という応用フレームワークであり、検索コストの削減も生成支援の範囲に留まるためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2610.33929",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 383
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.37415",
+      "identity_tokens": [
+        "arXiv:2610.37415"
+      ],
+      "title": "The Envelope Layer: An Underestimated Surface of LLM Agent Defense",
+      "reason": "LLMエージェント防御におけるエンベロープ層のラベル強度や真正性が意味的突破率へ与える影響を測るセキュリティ実験であり、防御境界の特性分析であって推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2610.37415",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 385
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.39570",
+      "identity_tokens": [
+        "arXiv:2610.39570"
+      ],
+      "title": "LLM Agent-Based Design of RISC-V CPUs with FPGA-in-the-Loop Evaluation",
+      "reason": "LLMエージェントがRISC-V CPU候補をFPGA実装しオンボード計測で設計判断する開発環境の報告であり、高速化されるのはCPU設計の評価過程であってLLM推論ではないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2610.39570",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 387
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2611.02950",
+      "identity_tokens": [
+        "arXiv:2611.02950"
+      ],
+      "title": "Action Verification through Conjecture and Refutation for Language Model Agents",
+      "reason": "状態変更アクションの意図効果への反証仮説を立てて実行前に検証するBlackSwanはエージェント行動の整合性検証手法であり、推論の実行効率や基盤への技術的貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2611.02950",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 389
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.10022",
+      "identity_tokens": [
+        "arXiv:2611.10022"
+      ],
+      "title": "How Much Skill Orchestration Can LLM Agents Compile Away? Execution-Grounded Specialization for Token-Efficient Skill Use",
+      "reason": "完了したスキル呼び出しをパラメータ化されたカプセルへコンパイルし再実行時に再生するSkillCacheがウォーム実行のトークンを74〜81%削減するが、対象はエージェントのスキル編成層でありモデル推論・サービング機構ではないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2611.10022",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 391
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.18113",
+      "identity_tokens": [
+        "arXiv:2611.18113"
+      ],
+      "title": "Folding Language Models into Themselves",
+      "reason": "教師の隣接N層を共有ブロックへ折り畳み低ランク補正とトークン毎ゲートで再現するConcertinaにより4Bモデルを2.27Bへ圧縮する手法であり、LLMのモデル圧縮として推論時のパラメータ・実行量削減に直接関わるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2611.18113",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 393
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.07555",
+      "identity_tokens": [
+        "arXiv:2612.07555"
+      ],
+      "title": "Private in Isolation, Revealing in Sequence: Privacy Games for Multi-Turn LLM Prompts",
+      "reason": "複数ターンのプロンプト列全体からの秘密漏洩をプライバシーゲームとして定式化し逐次難読化機構を論じる理論研究であり、プライバシー保護が主題で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2612.07555",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 395
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1017/rsm.2025.10044",
+      "identity_tokens": [
+        "DOI:10.1017/rsm.2025.10044"
+      ],
+      "title": "Compact large language models for title and abstract screening in systematic reviews: An assessment of feasibility, accuracy, and workload reduction",
+      "reason": "システマティックレビューのタイトル・抄録スクリーニングに小型LLMを使う実現可能性と作業削減を評価する研究であり、文献審査という応用の能力評価であって推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1017/rsm.2025.10044",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 400
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ACCESS.2025.3614553",
+      "identity_tokens": [
+        "DOI:10.1109/ACCESS.2025.3614553"
+      ],
+      "title": "Context-Aware Retrieval Augmented Generation Using Similarity Validation to Handle Context Inconsistencies in Large Language Models",
+      "reason": "文書チャンクと質問を直接LLMへ渡し類似度検証で回答を後処理するCA-RAGはRAGの回答品質改善手法であり、全チャンク投入という方式も推論効率の機構ではなく品質面の提案のためunrelatedとした。",
+      "source_url": "https://doi.org/10.1109/ACCESS.2025.3614553",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 404
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3486001.3486243",
+      "identity_tokens": [
+        "DOI:10.1145/3486001.3486243"
+      ],
+      "title": "A Deep Learning framework for Interoperable Machine Learning",
+      "reason": "古典的統計・機械学習モデルを深層学習モデル経由でONNX形式へ変換する相互運用フレームワークであり、モデル配置・移植性には関わるが推論の高速化や資源効率の機構は示されていないためborderlineとした。",
+      "source_url": "https://doi.org/10.1145/3486001.3486243",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 405
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2407.18418",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2407.18418"
+      ],
+      "title": "The Art of Refusal: A Survey of Abstention in Large Language Models",
+      "reason": "LLMの回答拒否（abstention）をクエリ・モデル・人間価値の3観点で整理するサーベイであり、安全性・ハルシネーション緩和が主題で推論システムへの技術的貢献はないためunrelatedとした。",
+      "source_url": "https://doi.org/10.48550/arXiv.2407.18418",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 408
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2007.15813",
+      "identity_tokens": [
+        "arXiv:2007.15813"
+      ],
+      "title": "Language Modelling for Source Code with Transformer-XL",
+      "reason": "ソースコードの自然さを捉える言語モデルとしてTransformer-XLとRNN系を大規模Pythonコーパスで比較する実験的評価であり、コード言語モデリングの性能比較であって推論システムではないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2007.15813",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 411
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2307.14012",
+      "identity_tokens": [
+        "arXiv:2307.14012"
+      ],
+      "title": "MCMC Correction of Score-Based Diffusion Models for Model Composition",
+      "reason": "スコアベース拡散モデルの合成に線積分によるMH風受理規則を導入するサンプリング手法であり、対象は拡散モデルの生成サンプリングでLLM推論システムへの適用は確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2307.14012",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 412
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2403.17983",
+      "identity_tokens": [
+        "arXiv:2403.17983"
+      ],
+      "title": "Is The Watermarking Of LLM-Generated Code Robust?",
+      "reason": "LLM生成コードへの透かしが変数名変更等の意味保存変換で容易に消えることを示す堅牢性研究であり、透かし検出という安全性分野の分析で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2403.17983",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 413
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2406.12307",
+      "identity_tokens": [
+        "arXiv:2406.12307"
+      ],
+      "title": "Can Tool-augmented Large Language Models be Aware of Incomplete Conditions?",
+      "reason": "ツール拡張LLMが不完全な条件を認識してツール使用を控えられるかを新規ベンチマークで測る能力評価であり、エージェントの信頼性評価に留まり推論機構への貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2406.12307",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 415
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2409.16689",
+      "identity_tokens": [
+        "arXiv:2409.16689"
+      ],
+      "title": "Layout-Corrector: Alleviating Layout Sticking Phenomenon in Discrete Diffusion Model",
+      "reason": "離散拡散モデルのレイアウト生成で不調和な要素を再初期化するLayout-Correctorはレイアウト合成という生成タスクの品質改善であり、LLM推論システムとは無関係なためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2409.16689",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 416
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.09066",
+      "identity_tokens": [
+        "arXiv:2503.09066"
+      ],
+      "title": "Probing Latent Subspaces in LLM for AI Security: Identifying and Manipulating Adversarial States",
+      "reason": "安全状態と脱獄状態の潜在部分空間を活性から同定し摂動で状態遷移を誘発するAIセキュリティの解釈可能性研究であり、攻撃・防御の分析であって推論実行機構への貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2503.09066",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 420
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.01713",
+      "identity_tokens": [
+        "arXiv:2505.01713"
+      ],
+      "title": "Vision and Intention Boost Large Language Model in Long-Term Action Anticipation",
+      "reason": "視覚言語モデルで推定した意図を視覚特徴へ融合して長期行動予測を行うICVLは動画からの行動予測という応用モデルの提案であり、推論システムへの技術的貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2505.01713",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 421
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.03518",
+      "identity_tokens": [
+        "arXiv:2509.03518"
+      ],
+      "title": "Can LLMs Lie? Investigation beyond Hallucination",
+      "reason": "LLMの嘘つき行動をハルシネーションと区別して機構的解釈可能性で分析しステアリングベクトルで操作する信頼性の研究であり、推論の実行機構とは無関係なためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2509.03518",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 424
+    }
+  ],
+  "parent_run_key": "muse-20261213-1300-freshC-r01",
+  "chunk_index": 3,
+  "chunk_count": 5,
+  "source_record_count": 86
+}

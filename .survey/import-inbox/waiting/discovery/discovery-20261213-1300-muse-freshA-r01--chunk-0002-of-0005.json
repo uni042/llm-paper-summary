@@ -1,0 +1,314 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261213-freshA-r01::chunk-0002-of-0005",
+  "reference_main_sha": "46c7f7370812e15da3543e500ff0eb2c8b174c3d",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ICCD50377.2020.00055",
+      "identity_tokens": [
+        "DOI:10.1109/ICCD50377.2020.00055"
+      ],
+      "title": "A Distributed In-Situ CNN Inference System for IoT Applications",
+      "reason": "単一IoTデバイスの資源不足に対し複数ローカルデバイスへCNN推論を分散するin-situ推論システムであり、分散推論の配置として関連はあるが、対象はIoT用途のCNN推論でありLLMの分散サービングへの機構や評価は要旨に示されていないため。",
+      "source_url": "https://doi.org/10.1109/ICCD50377.2020.00055",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 134
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1038/s41598-026-59565-w",
+      "identity_tokens": [
+        "DOI:10.1038/s41598-026-59565-w"
+      ],
+      "title": "Dynamic structured pruning and merging for real-time acceleration of reinforcement learning",
+      "reason": "深層強化学習の計算コストに対し構造化枝刈りとマージで標準ハードウェア互換の実時間加速を狙う圧縮手法であり、推論加速を実測する方向ではあるが、対象はDRLポリシーネットワークの学習・実行でありLLM推論システムへの適用は示されていないため。",
+      "source_url": "https://doi.org/10.1038/s41598-026-59565-w",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 136
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.29280",
+      "identity_tokens": [
+        "arXiv:2611.29280"
+      ],
+      "title": "QASparse: Query-Adaptive Sparse Attention with Tailored Budgets and Tokens",
+      "reason": "QASparseは長文LLM推論のprefillで密な注意が文長に対して二次に膨らむ問題に対し、ヘッド間で共有する重要度推定を保ちながらクエリ領域ごとに計算予算と保持トークンを適応させ、長さ特化の選択カーネルで動的スパースパターンを実行するquery-adaptive sparse attention機構を提案し、prefill注意計算の高速化を実測しているため。",
+      "source_url": "https://arxiv.org/abs/2611.29280",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 141
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2405.10426",
+      "identity_tokens": [
+        "arXiv:2405.10426"
+      ],
+      "title": "Memory-efficient Energy-adaptive Inference of Pre-Trained Models on Batteryless Embedded Systems",
+      "reason": "FreeMLはバッテリーレス組み込みで電源喪失と極小メモリの下、事前学習DNNのエネルギー適応推論を最適化するフレームワークであり、推論の進捗保持とエネルギー動態への適応という実行時機構を含むが、対象は超小型DNNの組み込み用途でLLM推論への適用は確認できないため。",
+      "source_url": "https://arxiv.org/abs/2405.10426",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 146
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3652593",
+      "identity_tokens": [
+        "DOI:10.1145/3652593"
+      ],
+      "title": "REC: REtime Convolutional Layers to Fully Exploit Harvested Energy for ReRAM-based CNN Accelerators",
+      "reason": "RECはエネルギー収穫IoT向けReRAM CNN加速器で収穫エネルギーを活かすよう畳み込み層を再時間化する設計であり、推論ハードウェアのエネルギー適応として関連するが、対象はReRAM上のCNN加速でありLLM推論への適用は要旨に示されていないため。",
+      "source_url": "https://doi.org/10.1145/3652593",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 151
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ACCESS.2026.3654095",
+      "identity_tokens": [
+        "DOI:10.1109/ACCESS.2026.3654095"
+      ],
+      "title": "Federated Learning With Dynamic Pruning for Efficient Model Aggregation in Heterogeneous Environments",
+      "reason": "連合学習で異種クライアント間のモデル集約を動的枝刈りで効率化する研究であり、枝刈りの目的はNon-IID下の収束と集約コストの改善という学習側の課題であって、推論実行の効率化ではないため。",
+      "source_url": "https://doi.org/10.1109/ACCESS.2026.3654095",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 161
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.19445",
+      "identity_tokens": [
+        "arXiv:2512.19445"
+      ],
+      "title": "Sensitivity-Aware Mixed-Precision Quantization for ReRAM-based Computing-in-Memory",
+      "reason": "ReRAMベースComputing-in-Memory向けに感度解析と混合精度を組み合わせた構造化量子化で重み保存とクロスバー利用率を改善し消費電力40%削減を示しているが、対象はReRAM CIM上のNN一般でありLLM推論システムへの固有の適用は要旨に示されていないため。",
+      "source_url": "https://arxiv.org/abs/2512.19445",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 172
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1038/s41467-024-51641-x",
+      "identity_tokens": [
+        "DOI:10.1038/s41467-024-51641-x"
+      ],
+      "title": "Adaptive spatiotemporal neural networks through complementary hybridization",
+      "reason": "RNNの外的ダイナミクスとスパイキングNNの内的ダイナミクスを相補的に融合した時空間ニューラルネットワークというモデルアーキテクチャ自体の研究であり、対象は時空間データ処理モデルの表現能力であって推論システムの実行機構ではないため。",
+      "source_url": "https://doi.org/10.1038/s41467-024-51641-x",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 224
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.32886",
+      "identity_tokens": [
+        "arXiv:2609.32886"
+      ],
+      "title": "StraTune: Adaptive Selection of Revision Operators for Self-Evolving LLM Skills",
+      "reason": "StraTuneはパラメータを更新せず実行フィードバックからテキストスキルを改訂する自己進化スキル学習で、改訂演算子を凍結した最適化LLMに毎ラウンド選ばせる手法であり、対象はエージェントのスキル改善プロセスであって推論実行の効率や機構ではないため。",
+      "source_url": "https://arxiv.org/abs/2609.32886",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 342
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.33458",
+      "identity_tokens": [
+        "arXiv:2609.33458"
+      ],
+      "title": "When Does the Concept of \"Dog\" Emerge in an Audio LLM?",
+      "reason": "Qwen2.5-Omni-7Bにおける犬の鳴き声概念の方向ベクトルをJacobian lensで読み出し介入する解釈可能性の研究であり、音声LLM内部の意味表現がいつ現れるかの分析が目的で、推論システムへの技術的貢献は要旨に示されていないため。",
+      "source_url": "https://arxiv.org/abs/2609.33458",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 343
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.35308",
+      "identity_tokens": [
+        "arXiv:2609.35308"
+      ],
+      "title": "Epistemic Policy Divergence in Multi-Turn LLM Contamination: A Protocol-Gradient Investigation",
+      "reason": "複数ターン会話で前ターンに注入された虚偽の前提が事実として採用されるsession-level contaminationを、出典権威の勾配を持つ5つの汚染プロトコルで調べる失敗モード分析であり、推論実行機構や効率化の提案は要旨に示されていないため。",
+      "source_url": "https://arxiv.org/abs/2609.35308",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 345
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.36414",
+      "identity_tokens": [
+        "arXiv:2609.36414"
+      ],
+      "title": "Eternal Sunshine of the Spotless Mind: Systematically Erasing LLM's Memories",
+      "reason": "外部ストレージに過去の対話メモリを蓄積する永続LLMが、共有された情報を忘却できるかを問うメモリ消去の研究であり、対象はプライバシー上の忘却可能性であって、メモリ階層やKVキャッシュ等の推論システム機構の効率化ではないため。",
+      "source_url": "https://arxiv.org/abs/2609.36414",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 346
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.38256",
+      "identity_tokens": [
+        "arXiv:2609.38256"
+      ],
+      "title": "Framing the Narrative: Ideological Mimicry in Large Language Models",
+      "reason": "ユーザーの用語や前提に含まれる政治的シグナルでLLMの表明する政治的スタンスが系統的にずれるideological mimicryを調べる行動分析であり、政治的に論争的な質問への応答傾向が対象で推論システムへの貢献は要旨に示されていないため。",
+      "source_url": "https://arxiv.org/abs/2609.38256",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 349
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.03033",
+      "identity_tokens": [
+        "arXiv:2610.03033"
+      ],
+      "title": "When Numbers Start Talking: Numerical Signalling and Strategic Behaviour Among LLMs",
+      "reason": "LLMベースエージェント同士の戦略ゲームで、自然言語や数値等のメッセージ種別が協調均衡の結果へ与える影響を調べるマルチエージェント行動研究であり、推論実行の機構やコストへの技術的貢献は要旨に示されていないため。",
+      "source_url": "https://arxiv.org/abs/2610.03033",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 350
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.04169",
+      "identity_tokens": [
+        "arXiv:2610.04169"
+      ],
+      "title": "Language Model Fingerprinting Requires Rethinking Watermark Teachers",
+      "reason": "透かし蒸留によるLLMフィンガープリンティングで、透かし教師を弱めるとテキスト品質は上がるが検出可能性が下がるという評価プロトコルの見直しであり、対象はモデル所有者識別のための透かし埋め込みであって推論システムの機構ではないため。",
+      "source_url": "https://arxiv.org/abs/2610.04169",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 351
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.08319",
+      "identity_tokens": [
+        "arXiv:2610.08319"
+      ],
+      "title": "SCOPE: Certified Theorem Proving with a Language Model as the Policy Planner",
+      "reason": "SCOPEはLeanの証明生成で各整数の正しさが合格率を冪乗に制限する問題に対し、状態条件付きポリシー計画で証明生成を行う枠組みであり、生成過程の制御としてデコードと接点はあるが、主目的は定理証明の正しさであり推論効率やサービングへの貢献は要旨に示されていないため。",
+      "source_url": "https://arxiv.org/abs/2610.08319",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 354
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.09408",
+      "identity_tokens": [
+        "arXiv:2610.09408"
+      ],
+      "title": "TiTok: Audio-Visual LLM for Multi-Segment Temporal Grounding",
+      "reason": "TiTokは未編集動画の音声・映像マルチセグメント・グラウンディングでイベント数の較正ずれを扱う音視覚LLMのモデル提案であり、対象は動画理解タスクの精度であって推論システムの実行効率や機構ではないため。",
+      "source_url": "https://arxiv.org/abs/2610.09408",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 355
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.11602",
+      "identity_tokens": [
+        "arXiv:2610.11602"
+      ],
+      "title": "Where Do the Tokens Go? Understanding and Reducing Costs in LLM Agents for Vulnerability Discovery",
+      "reason": "LLMエージェントの脆弱性発見で消費されるトークンの内訳を200件のCyberGymトレースで診断し、双方向証拠トレースを保持・再利用するAVRIで総コストを18〜23.7%削減しているが、対象は特定のセキュリティ応用のエージェント作業界面であり、汎用的な推論システム機構としての貢献は限定的なため。",
+      "source_url": "https://arxiv.org/abs/2610.11602",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 358
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.12756",
+      "identity_tokens": [
+        "arXiv:2610.12756"
+      ],
+      "title": "How Do Hardware Faults Manifest Differently in LLM Agents?",
+      "reason": "ランダムなハードウェア故障がLLMエージェントのツール対話ループでどう顕在化するかを初めて系統的に評価した耐障害性の研究であり、対象は故障時の振る舞いの観測であって推論システムの効率化機構の提案ではないため。",
+      "source_url": "https://arxiv.org/abs/2610.12756",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 359
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.14334",
+      "identity_tokens": [
+        "arXiv:2610.14334"
+      ],
+      "title": "Which Metadata Matters for LLM Tool Selection in MCP? Evidence from Controlled Factor-Level Interventions",
+      "reason": "MCPでLLMがツールメタデータ（名前・説明・パラメータスキーマ）からツールを選ぶ際、どのメタデータ要素が選択に効くかを36万超のツール分析と統制介入で調べた研究であり、対象はツール選択の要因分析であって推論実行機構への貢献は要旨に示されていないため。",
+      "source_url": "https://arxiv.org/abs/2610.14334",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 361
+    }
+  ],
+  "parent_run_key": "muse-20261213-freshA-r01",
+  "chunk_index": 2,
+  "chunk_count": 5,
+  "source_record_count": 99
+}

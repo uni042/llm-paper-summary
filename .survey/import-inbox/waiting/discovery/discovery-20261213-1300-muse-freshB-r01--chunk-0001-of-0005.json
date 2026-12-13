@@ -1,0 +1,314 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261213-freshB-r01::chunk-0001-of-0005",
+  "reference_main_sha": "46c7f7370812e15da3543e500ff0eb2c8b174c3d",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.21368",
+      "identity_tokens": [
+        "arXiv:2604.21368"
+      ],
+      "title": "Distributed Zeroth-Order Optimization with Rademacher Perturbations and Momentum Gradient Tracking",
+      "reason": "分散異種ネットワーク上でRademacher摂動と運動量勾配追跡を組み合わせるゼロ次最適化ZO-MGTの提案であり、対象は勾配なし学習の収束と分散削減で、推論実行を変える機構はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2604.21368",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 12
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.30773",
+      "identity_tokens": [
+        "arXiv:2609.30773"
+      ],
+      "title": "Learning Natural Conversational Behavior in Tandem Speech-to-Speech Models with Randomized Guidance",
+      "reason": "音声フロントエンドとLLMバックエンドを連携させるKAMEの学習において、シミュレータLLMの代わりに会話コーパスから中間ガイダンスをランダム化して得る学習データ手法であり、推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2609.30773",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 13
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2312.00333",
+      "identity_tokens": [
+        "arXiv:2312.00333"
+      ],
+      "title": "Green Edge AI: A Contemporary Survey",
+      "reason": "クラウドから無線エッジへのDNN配置移行を省エネルギー観点で概観するGreen Edge AIのサーベイであり、エッジ推論配置と関連するが特定の実行機構の提案や実測は要旨で確認できないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2312.00333",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 27
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.29674",
+      "identity_tokens": [
+        "arXiv:2611.29674"
+      ],
+      "title": "DeclareViT: Decoupling Early Classification from Feature Refinement with Exit Query for Efficient ViTs",
+      "reason": "ViTの早期分類を特徴精緻化から分離しExit Queryで中間層終了を可能にするDeclareViTであり、早期終了は推論コスト削減機構だが対象が画像認識ViTに限られLLM推論での評価はないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2611.29674",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 30
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3446382.3448360",
+      "identity_tokens": [
+        "DOI:10.1145/3446382.3448360"
+      ],
+      "title": "The Role of Edge Offload for Hardware-Accelerated Mobile Devices",
+      "reason": "モバイル機器の計算制約に対し、近傍クラウドレットへのオフロードから固定機能アクセラレータまでを比較するポジションペーパーであり、エッジ推論のオフロード配置と関連するがLLM推論固有の機構や実測はないためborderlineとした。",
+      "source_url": "https://doi.org/10.1145/3446382.3448360",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 40
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.35848/1347-4065/abe682",
+      "identity_tokens": [
+        "DOI:10.35848/1347-4065/abe682"
+      ],
+      "title": "Design of an energy-efficient binarized convolutional neural network accelerator using a nonvolatile field-programmable gate array with only-once-write shifting",
+      "reason": "不揮発性FPGA上に二値化CNNアクセラレータを実装しデータシフトを抑える設計は推論ハードウェアの省エネルギー化ではあるが、対象はBCNN専用回路でありLLM推論への適用は示されないためborderlineとした。",
+      "source_url": "https://doi.org/10.35848/1347-4065/abe682",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 41
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2203.04516",
+      "identity_tokens": [
+        "arXiv:2203.04516"
+      ],
+      "title": "Update Compression for Deep Neural Networks on the Edge",
+      "reason": "サーバ側で再学習したDNNの更新分を行列分解で圧縮し帯域制約下でエッジデバイスへ配信する手法であり、配備済みモデルの更新配送には関わるが推論実行そのものの機構ではないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2203.04516",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 47
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/DAC56929.2023.10247825",
+      "identity_tokens": [
+        "DOI:10.1109/DAC56929.2023.10247825"
+      ],
+      "title": "Intermittent-Aware Neural Network Pruning",
+      "reason": "間欠電源システムに適応するモデルを生成する間欠性考慮ニューラルネットワーク剪定iPruneは推論向け圧縮機構だが、対象はエネルギーハーベスティング小型デバイス上の汎用NNでありLLM推論での評価はないためborderlineとした。",
+      "source_url": "https://doi.org/10.1109/DAC56929.2023.10247825",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 48
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.15221",
+      "identity_tokens": [
+        "arXiv:2612.15221"
+      ],
+      "title": "DiZO: Sample-Heterogeneity-Aware Direction Reweighting for Zeroth-Order Fine-Tuning of Large Language Models",
+      "reason": "摂動方向ごとの最適化信頼度で重み付けするゼロ次微調整DiZOはLLMのファインチューニングを対象とし、前方計算のみで勾配メモリを省く利点も学習側のもので、推論への具体的適用は示されないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2612.15221",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 54
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.11473",
+      "identity_tokens": [
+        "arXiv:2607.11473"
+      ],
+      "title": "Towards Efficient Convolutional Neural Network for Embedded Hardware via Multi-Dimensional Pruning",
+      "reason": "CNNの深さ・幅・解像度の3次元を協調的に剪定するTECOは組込みハードウェアでの実行効率を狙うモデル圧縮だが、対象はCNN画像モデルでありLLM推論への適用は要旨で確認できないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2607.11473",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 57
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2311.10549",
+      "identity_tokens": [
+        "arXiv:2311.10549"
+      ],
+      "title": "Archtree: on-the-fly tree-structured exploration for latency-aware pruning of deep neural networks",
+      "reason": "木構造探索でレイテンシ制約を意識しながらDNNの構造化剪定をその場で探索するArchtreeは推論向け圧縮機構だが、対象は汎用DNN（主に画像系）でLLM推論での評価はないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2311.10549",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 61
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2304.11941",
+      "identity_tokens": [
+        "arXiv:2304.11941"
+      ],
+      "title": "Partitioning and Deployment of Deep Neural Networks on Edge Clusters",
+      "reason": "資源制約エッジデバイスのクラスタへDNNを分割配置し推論スループット最大化とオーケストレーションを行うシステムであり、分割推論の機構ではあるが対象は汎用DNNでLLMサービングとの接続は薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2304.11941",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 106
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3656041",
+      "identity_tokens": [
+        "DOI:10.1145/3656041"
+      ],
+      "title": "EdgeCI: Distributed Workload Assignment and Model Partitioning for CNN Inference on Edge Clusters",
+      "reason": "エッジクラスタ上でCNN推論のワークロード割当とモデル分割を行うEdgeCIは分割推論のスケジューリング機構に直接関わるが、対象はCNN推論でありLLMサービングへの適用は要旨で確認できないためborderlineとした。",
+      "source_url": "https://doi.org/10.1145/3656041",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 108
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.20241",
+      "identity_tokens": [
+        "arXiv:2611.20241"
+      ],
+      "title": "EvoMem3D: Adaptive-Depth Temporal Representation Memory for Multi-Camera 3D Detection",
+      "reason": "多カメラ3D検出で直近フレームの全深度表現をアンカーとしてキャッシュし部分特徴と組み合わせるEvoMem3Dは推論コスト削減機構を含むが、対象が自動運転向け3D検出に限定されるためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2611.20241",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 110
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3560905.3568091",
+      "identity_tokens": [
+        "DOI:10.1145/3560905.3568091"
+      ],
+      "title": "Studying the Security Threats of Partially Processed Deep Neural Inference Data in an IoT Device",
+      "reason": "部分オフロードされた深層推論データがIoTデバイス側で晒されるセキュリティ脅威を研究するもので、分割推論の実行形態には関わるが貢献は脅威分析であり推論効率の機構提案ではないためborderlineとした。",
+      "source_url": "https://doi.org/10.1145/3560905.3568091",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 113
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/TMC.2026.3711443",
+      "identity_tokens": [
+        "DOI:10.1109/TMC.2026.3711443"
+      ],
+      "title": "Ultra-Low-Power Physical Deep Learning With Integrated Binary Optical Computing",
+      "reason": "二値化重みを持つ光ニューラルネットワークBONNで超低電力の物理深層学習を目指す研究は推論ハードウェアの省エネルギー化ではあるが、対象は汎用の光計算基板でありLLM推論での評価はないためborderlineとした。",
+      "source_url": "https://doi.org/10.1109/TMC.2026.3711443",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 116
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2504.15991",
+      "identity_tokens": [
+        "arXiv:2504.15991"
+      ],
+      "title": "Efficient adaptation of deep neural networks for semantic segmentation in space applications",
+      "reason": "月・火星地形の岩石セグメンテーションへアダプタによる効率的転移学習を適用する研究であり、扱う効率は学習時の適応コストで宇宙探査応用が目的のため、推論システムへの貢献はないとしてunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2504.15991",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 120
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2410.09038",
+      "identity_tokens": [
+        "arXiv:2410.09038"
+      ],
+      "title": "SimpleStrat: Diversifying Language Model Generation with Stratification",
+      "reason": "温度上昇に代えて層化サンプリングでLLM生成の多様性を高めるSimpleStratは、計画探索や合成データ生成のための生成品質手法であり、推論の実行効率やサービング機構を扱わないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2410.09038",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 128
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3560905.3568561",
+      "identity_tokens": [
+        "DOI:10.1145/3560905.3568561"
+      ],
+      "title": "Protean: An Energy-Efficient and Heterogeneous Platform for Adaptive and Hardware-Accelerated Battery-Free Computing",
+      "reason": "32ビットプロセッサと専用アクセラレータを備えたバッテリーレス推論基盤Proteanは、間欠電源下の推論実行プラットフォームではあるが対象は汎用MLセンサでありLLM推論との接続は薄いためborderlineとした。",
+      "source_url": "https://doi.org/10.1145/3560905.3568561",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 130
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/JIOT.2023.3243266",
+      "identity_tokens": [
+        "DOI:10.1109/JIOT.2023.3243266"
+      ],
+      "title": "Reliability-Aware Online Scheduling for DNN Inference Tasks in Mobile-Edge Computing",
+      "reason": "モバイルエッジでエッジサーバの可用性が不確かな下でDNN推論タスクを信頼性考慮でオンラインスケジューリングする手法は推論スケジューリング機構だが、対象は汎用DNN推論でありLLMサービングへの適用は示されないためborderlineとした。",
+      "source_url": "https://doi.org/10.1109/JIOT.2023.3243266",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T13:00:00+09:00",
+      "last_checked_at": "2026-12-13T13:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 131
+    }
+  ],
+  "parent_run_key": "muse-20261213-freshB-r01",
+  "chunk_index": 1,
+  "chunk_count": 5,
+  "source_record_count": 87
+}
