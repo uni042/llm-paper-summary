@@ -26,6 +26,12 @@ ExLlamaV2には期間内の本質的更新がなく、後継のExLlamaV3を同�
 
 固定的に「このlayerは全部CPU」と決めるのではなく、GPU memory残量や利用状況に合わせて一部expert・cacheをCPUへ移すため、VRAM容量とPCIe / CPU RAM bandwidthのtrade-offを細かく調整できる。
 
+## 2026-12-13 — ExLlamaV3 v1.7.4（正式版）
+
+- **QSA / DSA sysmem offloadのmulti-GPU対応**: v1.7.3で追加したQSA / DSA cacheのsysmem（CPU RAM）offloadingを、multi-GPU構成でも動作するよう修正した。前版のoffload経路が効くhardware構成の範囲を広げる変更。
+- **hot-token poolを追加**: 詳細はrelease noteに説明がなく、条件付きの速度・メモリ数値も公表されていないため、倍率や削減量は記録しない。release noteは上記2点の1行のみで、breaking changeの明記なし。
+- [公式release](https://github.com/turboderp-org/exllamav3/releases/tag/v1.7.4)
+
 ## 2026-12-13 — ExLlamaV3 v1.7.3（正式版）
 
 - **新モデル対応**: Nanbeige（NanbeigeForCausalLM）とSenseNova Loop（SenseNovaLoopForConditionalGeneration）。

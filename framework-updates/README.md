@@ -69,6 +69,11 @@
 
 ## 最新更新
 
+### 2026-12-14 — ExLlamaV3 v1.7.4
+
+- **ExLlamaV3 v1.7.4（正式版、2026-12-13 UTC）**: multi-GPU構成でのQSA / DSA sysmem offload修正（v1.7.3で追加したoffload経路の適用範囲拡大）とhot-token pool追加。release noteはこの1項目のみで、条件付きの速度数値は公表されていない。[ExLlama](inference-engines/exllama/)
+- その他の監視対象フレームワーク（vLLM v0.35.0 / vLLM-Omni v0.35.0rc1 / SGLang v1.0.0 / TensorRT-LLM正式版v1.3.0（1.4系はrc6まででrcのみ） / TensorRT Edge-LLM v0.12.1 / llama.cpp（GitHub releases APIで確認できる最新のpre-releaseはb13171（2026-12-11 UTC）で、本期間に新規releaseなし） / Ollama v0.40.22 / LightLLM v1.2.0 / LMDeploy v0.18.0 / MLX v0.32.5・MLX-LM v0.32.2 / ROCm / DeepSpeed v0.20.3 / Megatron系 / torchtitan / HF Transformers v5.27.1）と、収録済みLLM系列（Qwen / DeepSeek / Gemma / Llama / Mistral / GLM / Kimi / MiniMax / Phi / Nemotron（nvidia） / Claude / Gemini / Grok / MiniCPM / StepFun / Liquid AI / Meta Muse / Recursive / OpenAI GPT）に重要更新なし。前期間（2026-12-12 UTC）の項目として、NVIDIAのNemotron 3.5 Lightning 30B-A3B向けSoloSpec adapter（投機的デコード用LoRA adapter、model card上のrelease date 2026-12-12）と、新規系列候補のAleph Alpha Bienenelfe-Mini（2026-12-12公開、llm-releases/ に同系列ページなし）を確認したが、本期間の更新としては記録せず、判断事項として親runへ上げた。
+
 ### 2026-12-13 — ExLlamaV3 v1.7.3／vLLM-Omni v0.35.0rc1
 
 - **ExLlamaV3 v1.7.3（正式版、2026-12-12 UTC）**: 新モデル対応（Nanbeige、SenseNova Loop）、n-gram embedding向けsysmem cacheとQSA / DSA cacheのsysmem offloading、MLA model cache（GLM-5.3等）のVRAM使用量削減、dynamic draft sizing改善、RTX 3090のprefill regression修正。条件付きの速度数値は公表されていない。[ExLlama](inference-engines/exllama/)
