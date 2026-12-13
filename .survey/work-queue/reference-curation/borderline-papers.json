@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-13T08:24:17+00:00",
-  "record_count": 16256,
+  "updated_at": "2026-12-13T12:14:31+00:00",
+  "record_count": 16266,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -257306,6 +257306,136 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "LRanker: LLM Ranker for Massive Candidates"
+    },
+    "DOI:10.1109/siu66497.2025.11111816": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/siu66497.2025.11111816",
+      "identity_tokens": [
+        "DOI:10.1109/siu66497.2025.11111816"
+      ],
+      "reason": "計算グラフ最適化のコストモデルの実行環境間移植性を分析し、グラフニューラルネットワークによる実行時間予測器でONNX Runtime等の最適化を安定させる研究であり、深層学習推論ランタイムの最適化計測に関わるがLLMサービング自体の機構提案ではないためborderlineとした。",
+      "first_checked_at": "2026-12-13T12:14:21+00:00",
+      "last_checked_at": "2026-12-13T12:14:21+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Examining the Portability of Deep Learning Runtime Optimization Methods"
+    },
+    "DOI:10.1109/sds66131.2025.00014": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/sds66131.2025.00014",
+      "identity_tokens": [
+        "DOI:10.1109/sds66131.2025.00014"
+      ],
+      "reason": "獣医電子カルテのSNOMED-CTコーディング向けに小型TransformerとMambaを事前学習・微調整し、最先端ツールよりはるかに小さい計算費用で競合精度を示しMamba側の学習・推論時間も比較しており、小モデル推論の効率評価とは接するが、対象は獣医記録コーディングという特定応用における比較評価であり推論システム機構の提案ではないため。",
+      "first_checked_at": "2026-12-13T12:14:28+00:00",
+      "last_checked_at": "2026-12-13T12:14:28+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Towards Sustainable AI: Evaluating Efficiency of LLMs for Coding of Diagnoses from Veterinary Health Records"
+    },
+    "DOI:10.1145/3774941": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3774941",
+      "identity_tokens": [
+        "DOI:10.1145/3774941"
+      ],
+      "reason": "Tycheは暗号化したままの自己回帰生成で確率的選択を行うため、TFHE上で動作する乗算スケール累積和・ヒューリスティクス累積和・ランダム乗算argmaxの3方式を提案し精度と時間性能のトレードオフを評価しており、暗号化推論の選択ステップという推論機構への具体的な寄与はあるが、対象はFHE下のサンプリングに限られ通常のLLMサービング効率への一般化は要旨に示されていないため。",
+      "first_checked_at": "2026-12-13T12:14:28+00:00",
+      "last_checked_at": "2026-12-13T12:14:28+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Tyche: Probabilistic Selection over Encrypted Data for Generative Language Models"
+    },
+    "DOI:10.1109/icdsaai65575.2025.11011581": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icdsaai65575.2025.11011581",
+      "identity_tokens": [
+        "DOI:10.1109/icdsaai65575.2025.11011581"
+      ],
+      "reason": "中小企業の請求書照合向けにエッジ配置LLMのマルチエージェント構成を実装し、qwen2.5:32b等の成功率・実行時間・資源消費を実測して資源制約下のモデル選択を示しており、エッジ推論の配置評価とは接するが、主目的は請求書照合という業務応用であり汎用の推論機構の提案ではないため。",
+      "first_checked_at": "2026-12-13T12:14:28+00:00",
+      "last_checked_at": "2026-12-13T12:14:28+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Scalable Invoice Reconciliation for SMEs: Edge-Deployed LLMs in Multi-Agent Systems"
+    },
+    "DOI:10.1109/icicdt65192.2025.11078101": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icicdt65192.2025.11078101",
+      "identity_tokens": [
+        "DOI:10.1109/icicdt65192.2025.11078101"
+      ],
+      "reason": "FPGA・ASIC上のエッジ推論を想定しSNNパラメータへの学習後量子化で固定小数点・ミニフロートの語長4〜8ビットと精度の関係を定量化しており、推論向け量子化の知見とは接するが、対象はスパイキングNNのハードウェア実装でありLLM推論への適用は要旨に示されていないため。",
+      "first_checked_at": "2026-12-13T12:14:28+00:00",
+      "last_checked_at": "2026-12-13T12:14:28+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Influence of Reduced Numerical Precision in Spiking Neural Network Hardware Implementation"
+    },
+    "DOI:10.1109/vts56346.2023.10139963": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/vts56346.2023.10139963",
+      "identity_tokens": [
+        "DOI:10.1109/vts56346.2023.10139963"
+      ],
+      "reason": "二値ニューロンやWalsh-Hadamard変換を使うハイブリッド二値NNを概観しエッジでのエネルギー効率的判断への利用を論じるチュートリアルレビューで、モデル二値化という推論圧縮の論点とは重なるが、評価はCIFAR-10等の画像分類でありLLM推論実行への固有の機構提案ではないため。",
+      "first_checked_at": "2026-12-13T12:14:28+00:00",
+      "last_checked_at": "2026-12-13T12:14:28+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Hybrid Binary Neural Networks: A Tutorial Review"
+    },
+    "DOI:10.1145/3764944.3764973": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3764944.3764973",
+      "identity_tokens": [
+        "DOI:10.1145/3764944.3764973"
+      ],
+      "reason": "単純なTransformerで複雑なユーザー嗜好を表現できることを示しリアルタイム個人化の最適化を高速に行う効率的アルゴリズムを開発しており、Transformer推論の実時間処理という接点はあるが、対象は推薦の個人化応用でありLLMサービングへの適用は要旨に示されていないため。",
+      "first_checked_at": "2026-12-13T12:14:28+00:00",
+      "last_checked_at": "2026-12-13T12:14:28+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Real-Time Personalization with Simple Transformers"
+    },
+    "DOI:10.18653/v1/2025.realm-1.16": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2025.realm-1.16",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2025.realm-1.16"
+      ],
+      "reason": "Snap-Thinkは高速な直観処理と低速な熟慮を切り替える二重過程機構とTVCによる過剰思考の検出で推論ループを断ち、精度と効率の改善を謳うが、評価はNYT Connectionsパズル上の多エージェント対話であり、生成トークン量やレイテンシ等の推論コストの定量評価は要旨に示されていないため。",
+      "first_checked_at": "2026-12-13T12:14:28+00:00",
+      "last_checked_at": "2026-12-13T12:14:28+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Snap Out of It: A Dual-Process Approach to Mitigating Overthinking in Language Model Reasoning"
+    },
+    "DOI:10.1109/gcce65946.2025.11275313": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/gcce65946.2025.11275313",
+      "identity_tokens": [
+        "DOI:10.1109/gcce65946.2025.11275313"
+      ],
+      "reason": "LLMが意図分類を担い要約・匿名化・コンプライアンス確認をローカルSLMへ委譲するLLM-SLMハイブリッド構成で機微データをローカル処理する監査自動化であり、大小モデルの振り分けという配置の論点は含むが、主目的は監査業務応用でレイテンシ等の推論システム評価は要旨に示されていないため。",
+      "first_checked_at": "2026-12-13T12:14:28+00:00",
+      "last_checked_at": "2026-12-13T12:14:28+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "LLM–SLM Hybrid Agents for Secure Audit Processing"
+    },
+    "DOI:10.1109/icassp49660.2025.10890215": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icassp49660.2025.10890215",
+      "identity_tokens": [
+        "DOI:10.1109/icassp49660.2025.10890215"
+      ],
+      "reason": "FITDはLDAで抽出した重要情報を確率化しマスキングでプロンプトを圧縮して長文脈のlost-in-the-middleを緩和する手法であり、プロンプト圧縮という推論時入力削減の機構とは接するが、目的は長文脈理解の精度改善でありトークン削減量や推論コストへの効果は要旨に示されていないため。",
+      "first_checked_at": "2026-12-13T12:14:28+00:00",
+      "last_checked_at": "2026-12-13T12:14:28+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Found In The Distribution: Utilizing Latent Dirichlet Allocation Improves Long Context Comprehension of Large Language Models"
     }
   }
 }

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-08b662ddc60ed106-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/isaics66888.2025.11350200",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/isaics66888.2025.11350200",
+    "identity_tokens": [
+      "DOI:10.1109/isaics66888.2025.11350200"
+    ],
+    "reason": "実世界イベント応答データセットRWERDでLLMロールプレイングエージェントの忠実度を測るベンチマークであり、推論基盤ではなくエージェントの振る舞い評価が主題なためunrelatedとした。",
+    "first_checked_at": "2026-12-13T12:14:22+00:00",
+    "last_checked_at": "2026-12-13T12:14:22+00:00",
+    "linked_from": [],
+    "title": "Evaluating LLM-based Role-playing Agent Authenticity via Event-driven Response Simulation: A Benchmark on Real-World Events Responses"
+  },
+  "processed_at": "2026-12-13T12:14:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-08b662ddc60e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

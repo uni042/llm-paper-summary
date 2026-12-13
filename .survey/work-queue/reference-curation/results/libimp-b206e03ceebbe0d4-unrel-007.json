@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b206e03ceebbe0d4-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/eiecs67708.2025.11283197",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/eiecs67708.2025.11283197",
+    "identity_tokens": [
+      "DOI:10.1109/eiecs67708.2025.11283197"
+    ],
+    "reason": "AttentionMambaはTransformerとMambaを組み合わせ教師なし時系列異常検知で長短依存を捉える応用モデルであり、二次計算量への言及は動機にとどまり、対象は異常検知タスクの精度であってLLM推論システムではないため。",
+    "first_checked_at": "2026-12-13T12:14:28+00:00",
+    "last_checked_at": "2026-12-13T12:14:28+00:00",
+    "linked_from": [],
+    "title": "AttentionMamba: A Hybrid Model Combining Mamba and Transformer for Time Series Anomaly Detection"
+  },
+  "processed_at": "2026-12-13T12:14:28+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b206e03ceebb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
