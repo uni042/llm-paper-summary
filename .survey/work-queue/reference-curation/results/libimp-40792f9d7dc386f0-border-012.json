@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-40792f9d7dc386f0-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2407.09453",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2407.09453",
+    "identity_tokens": [
+      "arXiv:2407.09453"
+    ],
+    "reason": "重みブロック単位の構造化スパース性を学習・コンパイラ・AI Engineアクセラレータまで垂直統合し、ResNet50等のDNN推論を2倍高速化するシステムであり、推論加速のコンパイル機構には関連するが、対象は画像系DNNとFPGA系アクセラレータでLLM推論への適用はないためborderlineとする。",
+    "first_checked_at": "2026-12-13T08:10:36+00:00",
+    "last_checked_at": "2026-12-13T08:10:36+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Weight Block Sparsity: Training, Compilation, and AI Engine Accelerators"
+  },
+  "processed_at": "2026-12-13T08:10:36+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-40792f9d7dc3",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

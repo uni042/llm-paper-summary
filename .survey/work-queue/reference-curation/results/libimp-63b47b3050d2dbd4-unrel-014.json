@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-63b47b3050d2dbd4-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.00861",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.00861",
+    "identity_tokens": [
+      "arXiv:2510.00861"
+    ],
+    "reason": "Erasable RLは検索拡張LLMの多段推論で誤ったステップを消去し再生成させる強化学習の学習枠組みであり、対象は推論過程の頑健性という学習側の改良であって推論システムの機構ではないため。",
+    "first_checked_at": "2026-12-13T08:10:37+00:00",
+    "last_checked_at": "2026-12-13T08:10:37+00:00",
+    "linked_from": [],
+    "title": "Erase to Improve: Erasable Reinforcement Learning for Search-Augmented LLMs"
+  },
+  "processed_at": "2026-12-13T08:10:37+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-63b47b3050d2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

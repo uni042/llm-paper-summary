@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c6b9cb8a5b0352c3-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.10315",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.10315",
+    "identity_tokens": [
+      "arXiv:2611.10315"
+    ],
+    "reason": "ツール使用LLMエージェントの障害回復策をvLLM上の実測で比較し、プレフィックスキャッシュ保持が再計算トークンを86%減らす一方で回復エネルギーは8%しか減らないこと等を示した研究であり、推論エンジン上の計測として関連はあるが、主眼はエージェント框架の回復ポリシー選択であって推論システム自体の機構提案ではないためborderlineとする。",
+    "first_checked_at": "2026-12-13T08:10:39+00:00",
+    "last_checked_at": "2026-12-13T08:10:39+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Repeating Work Can Lower Energy per Successful Goal in LLM Agents"
+  },
+  "processed_at": "2026-12-13T08:10:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c6b9cb8a5b03",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

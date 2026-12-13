@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bac0e8e522a3f842-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2411.14272",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2411.14272",
+    "identity_tokens": [
+      "arXiv:2411.14272"
+    ],
+    "reason": "気候変動レポートのアスペクトベース要約で小型言語モデルがLLMと大差ない品質を保ちつつ炭素フットプリントを減らせることをエネルギー評価枠組みで示しており、小モデル推論の効率面と接点はあるが、対象は特定の要約応用における比較評価であり推論システム機構の提案ではないため。",
+    "first_checked_at": "2026-12-13T08:10:39+00:00",
+    "last_checked_at": "2026-12-13T08:10:39+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Efficient Aspect-Based Summarization of Climate Change Reports with Small Language Models"
+  },
+  "processed_at": "2026-12-13T08:10:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bac0e8e522a3",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

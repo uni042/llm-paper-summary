@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-63b47b3050d2dbd4-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2511.17699",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2511.17699",
+    "identity_tokens": [
+      "arXiv:2511.17699"
+    ],
+    "reason": "LLM・LVLMが数え上げタスクで数値情報をどう表現・計算するかを行動・観察・因果媒介分析とCountScopeで調べた解釈可能性の研究であり、対象は内部の計数機構の理解であって推論システムへの技術的貢献は要旨に示されていないため。",
+    "first_checked_at": "2026-12-13T08:10:37+00:00",
+    "last_checked_at": "2026-12-13T08:10:37+00:00",
+    "linked_from": [],
+    "title": "Understanding Counting Mechanisms in Large Language and Vision-Language Models"
+  },
+  "processed_at": "2026-12-13T08:10:37+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-63b47b3050d2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

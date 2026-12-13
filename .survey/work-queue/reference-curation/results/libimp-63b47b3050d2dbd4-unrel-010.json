@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-63b47b3050d2dbd4-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2505.20242",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2505.20242",
+    "identity_tokens": [
+      "arXiv:2505.20242"
+    ],
+    "reason": "RedAHDはLLMが対象問題を既知の問題へ写像し進化的コード探索で配送等の組合せ最適化ヒューリスティクスを自動設計する枠組みであり、対象はヒューリスティクス設計の自動化であって推論実行の機構ではないため。",
+    "first_checked_at": "2026-12-13T08:10:37+00:00",
+    "last_checked_at": "2026-12-13T08:10:37+00:00",
+    "linked_from": [],
+    "title": "RedAHD: Reduction-Based End-to-End Automatic Heuristic Design with Large Language Models"
+  },
+  "processed_at": "2026-12-13T08:10:37+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-63b47b3050d2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

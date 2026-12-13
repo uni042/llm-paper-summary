@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-63b47b3050d2dbd4-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2404.18949",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2404.18949",
+    "identity_tokens": [
+      "arXiv:2404.18949"
+    ],
+    "reason": "EASIERはエントロピーベースの重要度指標で過剰パラメータ化されたDNNの深さを削減し計算負担を軽くする圧縮手法であり、推論時の計算削減と関わるが、評価は画像分類のCNN系モデルでありLLM推論実行への適用は確認できないため。",
+    "first_checked_at": "2026-12-13T08:10:37+00:00",
+    "last_checked_at": "2026-12-13T08:10:37+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "The Simpler The Better: An Entropy-Based Importance Metric To Reduce Neural Networks' Depth"
+  },
+  "processed_at": "2026-12-13T08:10:37+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-63b47b3050d2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

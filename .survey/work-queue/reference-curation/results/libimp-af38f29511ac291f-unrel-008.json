@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-af38f29511ac291f-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.07766",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.07766",
+    "identity_tokens": [
+      "arXiv:2510.07766"
+    ],
+    "reason": "FedLAMは無線連合学習でDNNパラメータ送信の遅延を層別適応変調で削減する通信手法であり、対象は連合学習の訓練通信であってLLM推論の実行ではないため対象外とする。",
+    "first_checked_at": "2026-12-13T08:10:39+00:00",
+    "last_checked_at": "2026-12-13T08:10:39+00:00",
+    "linked_from": [],
+    "title": "FedLAM: Low-latency Wireless Federated Learning via Layer-wise Adaptive Modulation"
+  },
+  "processed_at": "2026-12-13T08:10:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-af38f29511ac",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

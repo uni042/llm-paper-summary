@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-dc0bda281b55e580-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:5933229d23a3d57d97a988fb23507607e84f7809",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:5933229d23a3d57d97a988fb23507607e84f7809",
+    "identity_tokens": [
+      "SemanticScholar:5933229d23a3d57d97a988fb23507607e84f7809"
+    ],
+    "reason": "タイトルが時系列予測の精度・効率改善を目的とするTransformer最適化という予測応用を明示しており、LLM推論システムへの技術的貢献はタイトル上確認できないためタイトル走査でunrelatedとした。",
+    "first_checked_at": "2026-12-13T08:10:40+00:00",
+    "last_checked_at": "2026-12-13T08:10:40+00:00",
+    "linked_from": [],
+    "title": "Improving Accuracy and Efficiency in Time Series Forecasting with an Optimized Transformer Model"
+  },
+  "processed_at": "2026-12-13T08:10:40+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-dc0bda281b55",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

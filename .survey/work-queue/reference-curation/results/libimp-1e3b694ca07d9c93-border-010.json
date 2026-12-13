@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1e3b694ca07d9c93-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.18653/v1/2026.eacl-srw.49",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.18653/v1/2026.eacl-srw.49",
+    "identity_tokens": [
+      "DOI:10.18653/v1/2026.eacl-srw.49"
+    ],
+    "reason": "低資源言語の言語モデル学習でデータ不足と計算コストが課題になる問題に対し、事前学習モデルへトークナイザを再学習なしで移すtokenizer transferを統制評価した研究はモデル適応の計算効率と関連するが、対象は学習・適応フェーズであり推論実行の効率化ではないためborderlineとした。",
+    "first_checked_at": "2026-12-13T08:10:35+00:00",
+    "last_checked_at": "2026-12-13T08:10:35+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Efficient Low-Resource Language Models Using Tokenizer Transfer"
+  },
+  "processed_at": "2026-12-13T08:10:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1e3b694ca07d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

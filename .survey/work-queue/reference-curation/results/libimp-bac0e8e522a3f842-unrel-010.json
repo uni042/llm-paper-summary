@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bac0e8e522a3f842-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2506.01063",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2506.01063",
+    "identity_tokens": [
+      "arXiv:2506.01063"
+    ],
+    "reason": "CDMizerはテンプレート駆動のLLM・RAGで金融デリバティブ契約を共通ドメインモデルへ構造化変換する枠組みであり、対象は契約文書の符号化という金融応用であって推論システムへの貢献は要旨に示されていないため。",
+    "first_checked_at": "2026-12-13T08:10:39+00:00",
+    "last_checked_at": "2026-12-13T08:10:39+00:00",
+    "linked_from": [],
+    "title": "AI4Contracts: LLM & RAG-Powered Encoding of Financial Derivative Contracts"
+  },
+  "processed_at": "2026-12-13T08:10:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bac0e8e522a3",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

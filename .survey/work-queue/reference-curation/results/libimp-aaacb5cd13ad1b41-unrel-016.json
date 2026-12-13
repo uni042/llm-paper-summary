@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-aaacb5cd13ad1b41-unrel-016",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1007/s10291-025-01966-x",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1007/s10291-025-01966-x",
+    "identity_tokens": [
+      "DOI:10.1007/s10291-025-01966-x"
+    ],
+    "reason": "タイトル「Ionospheric TEC prediction using the non-stationary inverted transformer fusion model and its performance in Chinese region」自体が電離圏TECの予測という地球物理予測応用を明示し、LLM推論システムの主題ではないためタイトル段階で除外する。",
+    "first_checked_at": "2026-12-13T08:10:38+00:00",
+    "last_checked_at": "2026-12-13T08:10:38+00:00",
+    "linked_from": [],
+    "title": "Ionospheric TEC prediction using the non-stationary inverted transformer fusion model and its performance in Chinese region"
+  },
+  "processed_at": "2026-12-13T08:10:38+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-aaacb5cd13ad",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

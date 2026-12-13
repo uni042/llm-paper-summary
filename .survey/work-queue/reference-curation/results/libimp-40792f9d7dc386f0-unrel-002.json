@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-40792f9d7dc386f0-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/jiot.2025.3565688",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/jiot.2025.3565688",
+    "identity_tokens": [
+      "DOI:10.1109/jiot.2025.3565688"
+    ],
+    "reason": "TinyMLと人間行動分析の統合を扱うサーベイであり、対象はリソース制約デバイス上の行動分析応用の分類体系であって、LLM推論システムの実行機構への技術的貢献はないため対象外とする。",
+    "first_checked_at": "2026-12-13T08:10:36+00:00",
+    "last_checked_at": "2026-12-13T08:10:36+00:00",
+    "linked_from": [],
+    "title": "A Comprehensive Survey on Tiny Machine Learning for Human Behavior Analysis"
+  },
+  "processed_at": "2026-12-13T08:10:36+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-40792f9d7dc3",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-11da5befff43bf7f-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2502.15990",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2502.15990",
+    "identity_tokens": [
+      "arXiv:2502.15990"
+    ],
+    "reason": "タイトル「Automated Query-Product Relevance Labeling using Large Language Models for E-commerce Search」自体がEコマース検索のクエリ・商品関連性ラベリングという検索業務応用を明示し、LLM推論システムの主題ではないためタイトル段階で除外する。",
+    "first_checked_at": "2026-12-13T08:10:35+00:00",
+    "last_checked_at": "2026-12-13T08:10:35+00:00",
+    "linked_from": [],
+    "title": "Automated Query-Product Relevance Labeling using Large Language Models for E-commerce Search"
+  },
+  "processed_at": "2026-12-13T08:10:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-11da5befff43",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

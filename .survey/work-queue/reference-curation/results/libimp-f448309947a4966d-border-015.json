@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f448309947a4966d-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.27598",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.27598",
+    "identity_tokens": [
+      "arXiv:2610.27598"
+    ],
+    "reason": "Meta Expertは層をまたいで専門家を共有することでMoEのパラメータ冗長性を減らし、専門家の70〜80%で通常MoEと同等の性能とストレージ・検索効率の改善を示した研究であり、MoE推論のメモリ効率には関連するが、主眼はモデルアーキテクチャの設計と学習時性能であり推論システムでの実測はないためborderlineとする。",
+    "first_checked_at": "2026-12-13T08:10:40+00:00",
+    "last_checked_at": "2026-12-13T08:10:40+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Meta Expert: Cross-Layer Expert Sharing for Storage- and Retrieval-Efficient MoE"
+  },
+  "processed_at": "2026-12-13T08:10:40+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f448309947a4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

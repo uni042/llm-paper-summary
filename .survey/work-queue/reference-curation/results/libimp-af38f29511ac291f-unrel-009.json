@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-af38f29511ac291f-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2301.09559",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2301.09559",
+    "identity_tokens": [
+      "arXiv:2301.09559"
+    ],
+    "reason": "SpArXは多層パーセプトロンを定量論証フレームワークへ写像して説明を生成する解釈可能性の研究であり、推論の説明手法であって推論システムの効率機構ではないため対象外とする。",
+    "first_checked_at": "2026-12-13T08:10:39+00:00",
+    "last_checked_at": "2026-12-13T08:10:39+00:00",
+    "linked_from": [],
+    "title": "SpArX: Sparse Argumentative Explanations for Neural Networks"
+  },
+  "processed_at": "2026-12-13T08:10:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-af38f29511ac",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

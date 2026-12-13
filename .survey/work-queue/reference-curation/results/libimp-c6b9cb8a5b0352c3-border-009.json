@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c6b9cb8a5b0352c3-border-009",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.28100",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.28100",
+    "identity_tokens": [
+      "arXiv:2611.28100"
+    ],
+    "reason": "YOTOはハイブリッドVLMが長い思考で迷走する問題に対し、先に直接回答を集め未確定の場合だけ1回の思考を失敗ヘッドで監視して打ち切る推論時制御であり、生成トークンの無駄を減らすデコード制御には関連するが、対象は視覚推論タスクの精度改善手法でサービング機構への一般化は示されていないためborderlineとする。",
+    "first_checked_at": "2026-12-13T08:10:39+00:00",
+    "last_checked_at": "2026-12-13T08:10:39+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "You Only Think Once: Rescuing Hybrid Vision-Language Models Lost in Thought"
+  },
+  "processed_at": "2026-12-13T08:10:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c6b9cb8a5b03",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

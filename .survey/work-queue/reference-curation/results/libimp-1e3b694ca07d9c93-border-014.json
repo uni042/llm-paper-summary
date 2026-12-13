@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1e3b694ca07d9c93-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/icdsaai65575.2025.11011627",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/icdsaai65575.2025.11011627",
+    "identity_tokens": [
+      "DOI:10.1109/icdsaai65575.2025.11011627"
+    ],
+    "reason": "LoRAをはじめとする低ランク分解によるパラメータ効率微調整の手法群を長所・限界とともに整理したレビューは、微調整済みモデルの配備と関連するが、対象は学習時のパラメータ削減であり推論実行の効率化機構ではないためborderlineとした。",
+    "first_checked_at": "2026-12-13T08:10:35+00:00",
+    "last_checked_at": "2026-12-13T08:10:35+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "A Comprehensive Review of Low-Rank Decomposition Techniques for Parameter Efficient Fine-Tuning"
+  },
+  "processed_at": "2026-12-13T08:10:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1e3b694ca07d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

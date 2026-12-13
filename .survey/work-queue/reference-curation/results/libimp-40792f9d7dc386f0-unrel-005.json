@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-40792f9d7dc386f0-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.24829",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.24829",
+    "identity_tokens": [
+      "arXiv:2510.24829"
+    ],
+    "reason": "センサノードにおける画像・音声IoTパイプライン全体のエネルギー消費をLPWANオフロード含め実測分析した研究であり、対象は組込みセンシングの省電力評価であってLLM推論の機構提案ではないため対象外とする。",
+    "first_checked_at": "2026-12-13T08:10:36+00:00",
+    "last_checked_at": "2026-12-13T08:10:36+00:00",
+    "linked_from": [],
+    "title": "Energy Overhead in Sensor Nodes: Embedded Machine Learning and Data Offloading via Low Power Wide Area Networks"
+  },
+  "processed_at": "2026-12-13T08:10:36+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-40792f9d7dc3",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-af38f29511ac291f-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1145/3649476.3658798",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1145/3649476.3658798",
+    "identity_tokens": [
+      "DOI:10.1145/3649476.3658798"
+    ],
+    "reason": "Autotileはバッテリーレス組込み機器上のDNN推論で、入力をタイル分割して間欠電源でも前方進捗を失わないよう自律的にタイルサイズを決める手法であり、推論実行の分割機構には関連するが、対象はエネルギーハーベスティング機器の汎用DNNでLLM推論ではないためborderlineとする。",
+    "first_checked_at": "2026-12-13T08:10:38+00:00",
+    "last_checked_at": "2026-12-13T08:10:38+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Autotile: Autonomous Task-tiling for Deep Inference on Battery-less Embedded System"
+  },
+  "processed_at": "2026-12-13T08:10:38+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-af38f29511ac",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1e3b694ca07d9c93-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1145/3573834.3574482",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1145/3573834.3574482",
+    "identity_tokens": [
+      "DOI:10.1145/3573834.3574482"
+    ],
+    "reason": "BERTのパラメータ数と学習コストが配備を妨げる問題に対し、分離知識蒸留と表現学習で軽量学生モデルへ圧縮し大規模モデルの98.9%の性能を保持する手法はモデル圧縮による推論コスト削減と関連するが、対象はBERT級モデルであり現在のLLMサービングでの検証はないためborderlineとした。",
+    "first_checked_at": "2026-12-13T08:10:35+00:00",
+    "last_checked_at": "2026-12-13T08:10:35+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "BERT Model Compression With Decoupled Knowledge Distillation And Representation Learning"
+  },
+  "processed_at": "2026-12-13T08:10:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1e3b694ca07d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

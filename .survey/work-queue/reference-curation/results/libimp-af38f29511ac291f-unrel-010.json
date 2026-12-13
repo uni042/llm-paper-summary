@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-af38f29511ac291f-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2609.32333",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2609.32333",
+    "identity_tokens": [
+      "arXiv:2609.32333"
+    ],
+    "reason": "領域から全体へのオンポリシー蒸留はマルチモーダルLLMの学習手法であり、対象は視覚理解能力の転移訓練であって推論システムへの貢献は確認できないため対象外とする。",
+    "first_checked_at": "2026-12-13T08:10:39+00:00",
+    "last_checked_at": "2026-12-13T08:10:39+00:00",
+    "linked_from": [],
+    "title": "Progressive-View On-Policy Distillation for Regional-to-Global Transfer in Multimodal LLMs"
+  },
+  "processed_at": "2026-12-13T08:10:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-af38f29511ac",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
