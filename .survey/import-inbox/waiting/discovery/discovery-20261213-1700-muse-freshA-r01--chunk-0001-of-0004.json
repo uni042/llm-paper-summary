@@ -1,0 +1,314 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261213-freshA-r01::chunk-0001-of-0004",
+  "reference_main_sha": "a1d6b589e33188740eb142deef60f13eccd48163",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3486880.3486882",
+      "identity_tokens": [
+        "DOI:10.1145/3486880.3486882"
+      ],
+      "title": "The Role of Edge Offload for Hardware - Accelerated Mobile Devices",
+      "reason": "モバイル端末の計算力不足に対しクラウドレットへのオフロードとオンデバイスの固定機能・プログラマブルアクセラレータを補完的に組み合わせる共進化を論じたポジションペーパーで、オフロードという推論配置の論点とは重なるが、対象はモバイル計算一般でありLLM推論への固有の機構や実測は要旨に示されていないため。",
+      "source_url": "https://doi.org/10.1145/3486880.3486882",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T17:00:00+09:00",
+      "last_checked_at": "2026-12-13T17:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 36
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/MNET.2025.3532857",
+      "identity_tokens": [
+        "DOI:10.1109/MNET.2025.3532857"
+      ],
+      "title": "PrismPrompt: Layering Prompt-Enhanced Cloud-Edge Collaborative Language Model Toward Healthcare",
+      "reason": "PrismPromptはクラウドLLMとエッジデバイスを階層プロンプト戦略で協調させるクラウド・エッジ協調の仕組みを含むが、目的は医療相談の精度と専門知識の統合であり、レイテンシや計算量など推論システムとしての効率評価は要旨に示されていないため。",
+      "source_url": "https://doi.org/10.1109/MNET.2025.3532857",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T17:00:00+09:00",
+      "last_checked_at": "2026-12-13T17:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 330
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3726302.3729921",
+      "identity_tokens": [
+        "DOI:10.1145/3726302.3729921"
+      ],
+      "title": "CIRAG: Retrieval-Augmented Language Model with Collective Intelligence",
+      "reason": "CIRAGはクエリ拡張と頻度・意味の多粒度リランキングで多段階検索生成の冗長性と不確実性を抑えるRAGパイプラインの改良であり、推論時パイプラインと接点はあるが、狙いは検索の十分性と生成精度で、推論コストやサービング効率への貢献は要旨に示されていないため。",
+      "source_url": "https://doi.org/10.1145/3726302.3729921",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T17:00:00+09:00",
+      "last_checked_at": "2026-12-13T17:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 332
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2406.18045",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2406.18045"
+      ],
+      "title": "PharmGPT: Domain-Specific Large Language Models for Bio-Pharmaceutical and Chemistry",
+      "reason": "PharmGPTはバイオ医薬・化学コーパスで学習した13B・70Bのドメイン特化LLM群の構築とNAPLEX等のドメインベンチマーク評価であり、対象は専門分野モデルの学習であって推論システムの実行機構ではないため。",
+      "source_url": "https://doi.org/10.48550/arXiv.2406.18045",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T17:00:00+09:00",
+      "last_checked_at": "2026-12-13T17:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 339
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2506.02943",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2506.02943"
+      ],
+      "title": "Hallucination to Consensus: Multi-Agent LLMs for End-to-End Test Generation with Accurate Oracles",
+      "reason": "CANDORはプロンプト設計に基づくマルチエージェントLLMでJava単体テストと正確なオラクルを自動生成する枠組みであり、対象はソフトウェアテスト生成という開発応用であって推論システムへの貢献は要旨に示されていないため。",
+      "source_url": "https://doi.org/10.48550/arXiv.2506.02943",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T17:00:00+09:00",
+      "last_checked_at": "2026-12-13T17:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 340
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2308.14074",
+      "identity_tokens": [
+        "arXiv:2308.14074"
+      ],
+      "title": "Nonrigid Object Contact Estimation With Regional Unwrapping Transformer",
+      "reason": "手と非剛体物体の接触パターンを領域展開プロファイルRUPsで表現し単眼画像から推定するコンピュータビジョンの研究であり、対象はロボティクス向け接触推定であってLLM推論システムではないため。",
+      "source_url": "https://arxiv.org/abs/2308.14074",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T17:00:00+09:00",
+      "last_checked_at": "2026-12-13T17:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 346
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2404.18949",
+      "identity_tokens": [
+        "arXiv:2404.18949"
+      ],
+      "title": "The Simpler The Better: An Entropy-Based Importance Metric To Reduce Neural Networks' Depth",
+      "reason": "EASIERはエントロピーベースの重要度指標で過剰パラメータ化されたDNNの深さを削減し計算負担を軽くする圧縮手法であり、推論時の計算削減と関わるが、評価は画像分類のCNN系モデルでありLLM推論実行への適用は確認できないため。",
+      "source_url": "https://arxiv.org/abs/2404.18949",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T17:00:00+09:00",
+      "last_checked_at": "2026-12-13T17:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 347
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2412.09094",
+      "identity_tokens": [
+        "arXiv:2412.09094"
+      ],
+      "title": "Filter-then-Generate: Large Language Models with Structure-Text Adapter for Knowledge Graph Completion",
+      "reason": "FtGは候補フィルタリング後に生成するfilter-then-generateと構造テキストアダプタでLLMによる知識グラフ補完を行う指示チューニング手法であり、対象は知識グラフ補完タスクの精度であって推論システムの機構ではないため。",
+      "source_url": "https://arxiv.org/abs/2412.09094",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T17:00:00+09:00",
+      "last_checked_at": "2026-12-13T17:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 350
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2503.22693",
+      "identity_tokens": [
+        "arXiv:2503.22693"
+      ],
+      "title": "Bridging Language Models and Financial Analysis",
+      "reason": "テキスト・表・チャートにまたがる金融データ分析へLLMを橋渡しする応用動向の論考であり、対象は金融業界でのLLM活用であって推論システムへの技術的貢献は要旨に示されていないため。",
+      "source_url": "https://arxiv.org/abs/2503.22693",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T17:00:00+09:00",
+      "last_checked_at": "2026-12-13T17:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 351
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.20242",
+      "identity_tokens": [
+        "arXiv:2505.20242"
+      ],
+      "title": "RedAHD: Reduction-Based End-to-End Automatic Heuristic Design with Large Language Models",
+      "reason": "RedAHDはLLMが対象問題を既知の問題へ写像し進化的コード探索で配送等の組合せ最適化ヒューリスティクスを自動設計する枠組みであり、対象はヒューリスティクス設計の自動化であって推論実行の機構ではないため。",
+      "source_url": "https://arxiv.org/abs/2505.20242",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T17:00:00+09:00",
+      "last_checked_at": "2026-12-13T17:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 352
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2505.24225",
+      "identity_tokens": [
+        "arXiv:2505.24225"
+      ],
+      "title": "Reasoning Can Hurt the Inductive Abilities of Large Language Models",
+      "reason": "チェスやポーカー等の隠れルールを持つ診断タスクでCoTがLLMの帰納能力をむしろ損なうことを理論枠組みと実験で示した分析であり、対象は推論能力の振る舞い理解であって推論システムの効率化機構の提案ではないため。",
+      "source_url": "https://arxiv.org/abs/2505.24225",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T17:00:00+09:00",
+      "last_checked_at": "2026-12-13T17:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 354
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2506.18403",
+      "identity_tokens": [
+        "arXiv:2506.18403"
+      ],
+      "title": "Measuring and mitigating debugging effectiveness decay in code language models",
+      "reason": "コードモデルのデバッグ効果が試行回数とともに指数的に減衰する現象をDebugging Decay Indexで定量化しフレッシュスタート介入を提案する研究であり、対象は反復デバッグの有効性という生成品質の分析であって推論システムではないため。",
+      "source_url": "https://arxiv.org/abs/2506.18403",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T17:00:00+09:00",
+      "last_checked_at": "2026-12-13T17:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 355
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2509.03501",
+      "identity_tokens": [
+        "arXiv:2509.03501"
+      ],
+      "title": "Strefer: Empowering Video LLMs with Space-Time Referring and Reasoning via Synthetic Instruction Data",
+      "reason": "Streferは時空間参照・推論のための合成指示データを生成しVideo LLMを学習させるデータエンジンの枠組みであり、対象は動画理解タスクの能力拡張であって推論システムの実行効率や機構ではないため。",
+      "source_url": "https://arxiv.org/abs/2509.03501",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T17:00:00+09:00",
+      "last_checked_at": "2026-12-13T17:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 356
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2510.00861",
+      "identity_tokens": [
+        "arXiv:2510.00861"
+      ],
+      "title": "Erase to Improve: Erasable Reinforcement Learning for Search-Augmented LLMs",
+      "reason": "Erasable RLは検索拡張LLMの多段推論で誤ったステップを消去し再生成させる強化学習の学習枠組みであり、対象は推論過程の頑健性という学習側の改良であって推論システムの機構ではないため。",
+      "source_url": "https://arxiv.org/abs/2510.00861",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T17:00:00+09:00",
+      "last_checked_at": "2026-12-13T17:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 358
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2511.17699",
+      "identity_tokens": [
+        "arXiv:2511.17699"
+      ],
+      "title": "Understanding Counting Mechanisms in Large Language and Vision-Language Models",
+      "reason": "LLM・LVLMが数え上げタスクで数値情報をどう表現・計算するかを行動・観察・因果媒介分析とCountScopeで調べた解釈可能性の研究であり、対象は内部の計数機構の理解であって推論システムへの技術的貢献は要旨に示されていないため。",
+      "source_url": "https://arxiv.org/abs/2511.17699",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T17:00:00+09:00",
+      "last_checked_at": "2026-12-13T17:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 360
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1016/j.iot.2025.101633",
+      "identity_tokens": [
+        "DOI:10.1016/j.iot.2025.101633"
+      ],
+      "title": "Bioinspired small language models in edge systems for bee colony monitoring and control",
+      "reason": "養蜂監視のIoTでPhi-3.5やTinyLlama等の小型言語モデルをエッジとクラウドに配置しハードウェア性能計測とエッジ処理効率の最適化を行う構成であり、オンデバイス推論と接点はあるが、主目的は養蜂モニタリング応用でありLLM推論システムへの固有の貢献は薄いため。",
+      "source_url": "https://doi.org/10.1016/j.iot.2025.101633",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T17:00:00+09:00",
+      "last_checked_at": "2026-12-13T17:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 367
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/CSCE60160.2023.00051",
+      "identity_tokens": [
+        "DOI:10.1109/CSCE60160.2023.00051"
+      ],
+      "title": "Digital Rubber Duck: Leveraging Large Language Models for Extreme Programming",
+      "reason": "ラバーダックデバッギングをGPT-4等のLLMで置き換えるDigital Rubber Duck Programmingのワークフロー提案であり、対象はエクストリームプログラミングの実践支援という開発応用であって推論システムへの貢献は要旨に示されていないため。",
+      "source_url": "https://doi.org/10.1109/CSCE60160.2023.00051",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T17:00:00+09:00",
+      "last_checked_at": "2026-12-13T17:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 372
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICASSP49660.2025.10889328",
+      "identity_tokens": [
+        "DOI:10.1109/ICASSP49660.2025.10889328"
+      ],
+      "title": "MixHD: A Method for Detecting Hallucinations Based on the Internal State and Output Probability of Large Language Models",
+      "reason": "MixHDはLLMの隠れ状態と出力確率からハルシネーションを検出する手法であり、対象は生成内容の信頼性検出であって、推論の実行効率やサービング機構への貢献は要旨に示されていないため。",
+      "source_url": "https://doi.org/10.1109/ICASSP49660.2025.10889328",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T17:00:00+09:00",
+      "last_checked_at": "2026-12-13T17:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 374
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICEIC57457.2023.10049915",
+      "identity_tokens": [
+        "DOI:10.1109/ICEIC57457.2023.10049915"
+      ],
+      "title": "IDS-Extract:Downsizing Deep Learning Model For Question and Answering",
+      "reason": "IDS-Extractは質問応答モデルの学習用データから無意味な区間を除きモデルサイズ適応的な複数データセットを出すデータ抽出手法であり、タイトルに反しモデル自体の圧縮や推論実行の機構ではなく学習データ側の処理であるため。",
+      "source_url": "https://doi.org/10.1109/ICEIC57457.2023.10049915",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T17:00:00+09:00",
+      "last_checked_at": "2026-12-13T17:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 375
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICST62969.2025.10989038",
+      "identity_tokens": [
+        "DOI:10.1109/ICST62969.2025.10989038"
+      ],
+      "title": "Evaluation of the Choice of LLM in a Multi-Agent Solution for GUI-Test Generation",
+      "reason": "PathFinderという4エージェントLLM枠組みでWeb GUIテストを自動化し、エージェントごとに異なるLLMを選んだ場合の有効性を評価した研究であり、対象はテスト生成応用におけるモデル選択の評価であって推論システムではないため。",
+      "source_url": "https://doi.org/10.1109/ICST62969.2025.10989038",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T17:00:00+09:00",
+      "last_checked_at": "2026-12-13T17:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 376
+    }
+  ],
+  "parent_run_key": "muse-20261213-freshA-r01",
+  "chunk_index": 1,
+  "chunk_count": 4,
+  "source_record_count": 70
+}
