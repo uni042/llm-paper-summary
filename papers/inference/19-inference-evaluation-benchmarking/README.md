@@ -1061,7 +1061,7 @@
   本論文は、推論に特化した大規模言語モデルが長い思考連鎖（Chain-of-Thought; CoT）を生成することで正答率を高める一方、単純な質問にも冗長な検証や反復を行ってしまう「過剰思考」を減らす研究を整理したサーベイである。
 
 - **2025-02 · [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](2025-2502.05171-scaling-up-test-time-compute-with-latent-reasoning-a-recurrent-depth-app.md)**  
-  実装：[✓](https://github.com/seal-rg/recurrent-pretraining) ・ リポジトリ内被引用：61  
+  実装：[✓](https://github.com/seal-rg/recurrent-pretraining) ・ リポジトリ内被引用：62  
   この研究は、推論時の計算量を思考連鎖（chain-of-thought; CoT）の出力トークン数ではなく、モデル内部の反復深さで増やす。入力を処理するprelude、共有されるrecurrent core、出力を作るcodaにTransformerを分け、coreを推論時に何回でも反復する。
 
 - **2025-01 · [LLaVA-Mini: Efficient Image and Video Large Multimodal Models with One Vision Token](2025-2501.03895-llava-mini-efficient-image-and-video-large-multimodal-models-with-one-vi.md)**  
@@ -1454,6 +1454,10 @@
   実装：✓ ・ リポジトリ内被引用：1  
   本論文は、大規模モデルの量子化（量子化）を、重みと活性値の数値表現、学習後量子化（post-学習 量子化; PTQ）、量子化認識学習（量子化-aware 学習; QAT）、知識蒸留（knowledge distillation）、鍵・値キャッシュ（key-value キャッシュ; KV キャッシュ）の圧縮という複数の切り口から整理した概説論文である。
 
+- **2024-02 · [Revisiting Zeroth-Order Optimization for Memory-Efficient LLM Fine-Tuning: A Benchmark](2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md)**  
+  実装：[✓](https://github.com/ZO-Bench/ZO-LLM) ・ リポジトリ内被引用：1  
+  損失値の差分だけで勾配を推定し逆伝播を不要にするゼロ次最適化について、5種の方式と前方勾配を5モデル系統・複数タスク・5調整方式で初めて体系比較し、単純な方式ほどメモリが小さいこと、タスク整列と前方勾配の重要性、ブロック単位降下などの改良の効果を明らかにしたベンチマーク研究。
+
 - **2024-12 · [SS1: Accelerating Inference with Fast and Expressive Sketch Structured Transform](2024-35ff905df0f0-ss1-accelerating-inference-with-fast-and-expressive-sketch-structured-tr.md)**  
   実装：[✓](https://github.com/apd10/Sketch-Structured-Linear/) ・ リポジトリ内被引用：0  
   パラメータ共有をニューロン内部に限定し、入力の加減算スケッチと圧縮重みの積へ書き換えて演算量自体を減らす構造化線形変換SS1を提案し、GPT-2で最大約1.30倍、射影したBERTで品質維持のまま1.31倍、Llama-3-8Bで微調整なし1.11倍の推論高速化を示した研究。
@@ -1489,10 +1493,6 @@
 - **2024-04 · [Softmax Attention with Constant Cost per Token](2024-2404.05843-softmax-attention-with-constant-cost-per-token.md)**  
   実装：[✓](https://github.com/glassroom/heinsen_attention) ・ リポジトリ内被引用：0  
   クエリとキーの類似度を指数の内積の対数へ変えて注意を線形化し、固定サイズの隠れ状態の更新だけでトークンあたり定数費用の注意を実現する方式。
-
-- **2024-02 · [Revisiting Zeroth-Order Optimization for Memory-Efficient LLM Fine-Tuning: A Benchmark](2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md)**  
-  実装：[✓](https://github.com/ZO-Bench/ZO-LLM) ・ リポジトリ内被引用：0  
-  損失値の差分だけで勾配を推定し逆伝播を不要にするゼロ次最適化について、5種の方式と前方勾配を5モデル系統・複数タスク・5調整方式で初めて体系比較し、単純な方式ほどメモリが小さいこと、タスク整列と前方勾配の重要性、ブロック単位降下などの改良の効果を明らかにしたベンチマーク研究。
 
 ### 4年前（2023-01〜2023-12）
 
