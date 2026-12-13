@@ -614,6 +614,10 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
   実装：[✓](https://github.com/Czzzk/Resispec) ・ リポジトリ内被引用：1  
   複数候補方式は候補数を増やせば受理確率が上がるように見えるが、最初の候補が棄却されると対象分布からその候補確率を差し引いた残差分布へ移り、元のドラフト分布と急速にずれる。対象モデルの厳密な出力分布を変えず、既存の最先端複数候補方式に対して最大1.92倍の高速化を報告する。
 
+- **2026-08 · [LaCache: Robust Semantic Caching for LLM Serving](2026-2608.01718-lacache-robust-semantic-caching-for-llm-serving.md)**  
+  実装：[✓](https://github.com/JACKPURCELL/LaCache) ・ リポジトリ内被引用：1  
+  問い合わせの近さだけでなく、その場で生成した応答先頭20トークンと保存済み応答の先頭との近さも照合する二段階の意味キャッシュで、衝突攻撃の命中率をほぼゼロにしながら良性の再利用の9割前後を保った。
+
 - **2026-08 · [CURE: Local Uncertainty Repair for Block-Parallel Speculative Decoding](2026-2608.00531-cure-local-uncertainty-repair-for-block-parallel-speculative-decoding.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   CUREは、大規模言語モデルの投機的復号（投機的復号）において、草案を一度に複数トークン生成する方式の弱点を、少数の修復枝だけで補う推論時の仕組みである。Qwen3-8Bを検証器とする単一GPU実験では、通常の自己回帰復号に比べHumanEvalで3.490倍、MBPPで2.661倍、LiveCodeBench-liteで3.071倍の高速化を報告する。
@@ -1191,10 +1195,6 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
 - **2026-08 · [LibraSpec: Dynamic Diffusion-Based Speculative Decoding via Marginal-Gain-Driven Optimization](2026-2608.08721-libraspec-dynamic-diffusion-based-speculative-decoding-via-marginal-gain.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   従来の動的投機長制御は「何トークン受理されそうか」を予測して長さを決めることが多い。LibraSpecはこの費用構造の違いに着目し、期待受理長だけでなく検証時間を分母に含む期待高速化率を最大化する。
-
-- **2026-08 · [LaCache: Robust Semantic Caching for LLM Serving](2026-2608.01718-lacache-robust-semantic-caching-for-llm-serving.md)**  
-  実装：[✓](https://github.com/JACKPURCELL/LaCache) ・ リポジトリ内被引用：0  
-  問い合わせの近さだけでなく、その場で生成した応答先頭20トークンと保存済み応答の先頭との近さも照合する二段階の意味キャッシュで、衝突攻撃の命中率をほぼゼロにしながら良性の再利用の9割前後を保った。
 
 - **2026-08 · [FOVEA: Focused On-Demand Visual Evidence Adaptation for Cache-Friendly Multimodal Speculative Decoding](2026-2608.22883-fovea-focused-on-demand-visual-evidence-adaptation-for-cache-friendly-mu.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1885,7 +1885,7 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
 ### 3年前（2024-01〜2024-12）
 
 - **2024-01 · [Medusa: Simple LLM Inference Acceleration Framework with Multiple Decoding Heads](2024-2401.10774-medusa-multiple-decoding-heads.md)**  
-  実装：[✓](https://github.com/FasterDecoding/Medusa) ・ リポジトリ内被引用：576  
+  実装：[✓](https://github.com/FasterDecoding/Medusa) ・ リポジトリ内被引用：577  
   Medusaは、対象LLMの隠れ状態に未来位置ごとの小型予測ヘッドを追加し、上位候補を木構造へまとめて一括検証することで、別ドラフトモデルを置かず対象モデルの逐次呼出しを減らす。
 
 - **2024-01 · [EAGLE: Speculative Sampling Requires Rethinking Feature Uncertainty](2024-2401.15077-eagle-feature-speculative-sampling.md)**  
@@ -2189,7 +2189,7 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
 ### 5年前（2022-01〜2022-12）
 
 - **2022-11 · [Fast Inference from Transformers via Speculative Decoding](2022-2211.17192-speculative-decoding.md)**  
-  実装：✓ ・ リポジトリ内被引用：911  
+  実装：✓ ・ リポジトリ内被引用：912  
   軽量モデルの複数トークン提案を対象モデルで並列検証し、出力分布を変えずに直列復号回数を削減する投機的復号の基礎研究。
 
 - **2022-03 · [Speculative Decoding: Exploiting Speculative Execution for Accelerating Seq2seq Generation](2022-2203.16487-speculative-decoding-exploiting-speculative-execution-for-accelerating-s.md)**  

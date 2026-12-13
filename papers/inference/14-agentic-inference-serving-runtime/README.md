@@ -189,6 +189,10 @@
   実装：✓ ・ リポジトリ内被引用：1  
   本論文は、複数のエージェントが道具呼出し（tool calling）を繰り返す大規模言語モデル（LLM）推論で、各ターンの会話履歴がほぼ前ターンの接頭辞になっている点を利用する推論サーバー設計を提案する。
 
+- **2026-05 · [MVR-cache: Optimizing Semantic Caching via Multi-Vector Retrieval and Learned Prompt Segmentation](2026-2605.24914-mvr-cache-optimizing-semantic-caching-via-multi-vector-retrieval-and-lea.md)**  
+  実装：[✓](https://github.com/PKU-SDS-lab/MVR-Cache) ・ リポジトリ内被引用：1  
+  学習型ポインタネットワークでプロンプトを句読点境界から適応分割し対称正規化 MaxSim（SMaxSim）で多ベクトル照合する MVR-cache を提案し、vCache 誤り上界制約下の強化学習訓練と HNSW Top-20 再ランクにより、保証を守ったままキャッシュヒット率を最大 37% 向上（ICML 2026 採択）。
+
 - **2026-05 · [Energy per Successful Goal: Goal-Level Energy Accounting for Agentic AI Systems](2026-2605.22883-energy-per-successful-goal-goal-level-energy-accounting-for-agentic-ai-s.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   しかしエージェント型のシステムでは、利用者の一つの目的を達成するまでに計画の生成、道具の呼び出し、途中結果の検査、失敗後の再試行、最終回答の生成など、複数回の推論が連鎖する。x86の対応した目標集合でOOIは4.34倍、GraceのCPUとGPUを含めたローカル測定では7.63倍となった。
@@ -426,10 +430,6 @@
 - **2026-05 · [Predictive Prefetching for Retrieval-Augmented Generation](2026-2605.17989-predictive-prefetching-for-retrieval-augmented-generation.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   LLM中上層の隠れ状態・アテンション・値ベクトルから将来の知識不足を8〜16トークン先読みし、待機長とキャッシュ重複を判定してT5で検索クエリを先行実行することでRAGのTTFTを62.4%・E2E遅延を43.5%削減する非同期先読み基盤。
-
-- **2026-05 · [MVR-cache: Optimizing Semantic Caching via Multi-Vector Retrieval and Learned Prompt Segmentation](2026-2605.24914-mvr-cache-optimizing-semantic-caching-via-multi-vector-retrieval-and-lea.md)**  
-  実装：[✓](https://github.com/PKU-SDS-lab/MVR-Cache) ・ リポジトリ内被引用：0  
-  学習型ポインタネットワークでプロンプトを句読点境界から適応分割し対称正規化 MaxSim（SMaxSim）で多ベクトル照合する MVR-cache を提案し、vCache 誤り上界制約下の強化学習訓練と HNSW Top-20 再ランクにより、保証を守ったままキャッシュヒット率を最大 37% 向上（ICML 2026 採択）。
 
 - **2026-05 · [MemReread: Enhancing Agentic Long-Context Reasoning via Memory-Guided Rereading](2026-2605.10268-memreread-enhancing-agentic-long-context-reasoning-via-memory-guided-rer.md)**  
   実装：[✓](https://github.com/iiGray/MemReread) ・ リポジトリ内被引用：0  

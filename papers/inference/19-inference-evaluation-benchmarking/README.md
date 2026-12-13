@@ -64,6 +64,10 @@
   実装：[✓](https://github.com/zjubinchen/CLSE) ・ リポジトリ内被引用：2  
   層をまたぐ周波数成分の変化量を重要度にして視覚トークンを第2層の前に落とす学習不要の枝刈りで、88.9パーセント削減でも全トークン性能の94.8パーセントを保持した。
 
+- **2026-06 · [Closing the Operational Gap in Semantic Caching](2026-2606.19719-closing-the-operational-gap-in-semantic-caching.md)**  
+  実装：[✓](https://github.com/aditeyabaral/operational-gap-semantic-caching) ・ リポジトリ内被引用：2  
+  セマンティックキャッシュのオフライン指標 PR-AUC と固定しきい値運用の乖離を測る P-CHR AUC・ORR とギャップ分解を導入し、9検索器×10リランカー（74kクエリ）実験で PR-AUC 最高の BCE モデルが運用時に最悪となる逆転とプール内 softmax・学習目的の決定力を実証した（EMNLP 2026 採択）。
+
 - **2026-06 · [Beyond tokens: a unified framework for latent communication in LLM-based multi-agent systems](2026-2606.05711-beyond-tokens-a-unified-framework-for-latent-communication-in-llm-based-.md)**  
   実装：[✓](https://github.com/enochliu98/Awesome-Latent-Communication) ・ リポジトリ内被引用：2  
   2026年7月15日を調査打切りとして、2024～2026年の代表的な18研究を選び、送る情報の種類（WHAT）、送受信間の表現・層の整合（WHICH）、受信モデルへの統合方法（HOW）という3軸で比較する。
@@ -167,10 +171,6 @@
 - **2026-06 · [Does Mixture-of-Experts Actually Help Inference on Consumer and Edge Hardware? An Empirical Study](2026-2606.21428-does-mixture-of-experts-actually-help-inference-on-consumer-and-edge-har.md)**  
   実装：[✓](https://github.com/Analytics-Everywhere-Lab/edge-moe) ・ リポジトリ内被引用：1  
   専門家モデルの疎な活性化が辺縁実機で効くかを同一条件で実測し、Jetsonでは同じ有効規模の密モデルより約31パーセント遅く電力2.1倍・メモリ天井到達となり、費用は有効ではなく総パラメータに追随すること、経路選択は計算の9パーセント未満で主因でないことを示した。
-
-- **2026-06 · [Closing the Operational Gap in Semantic Caching](2026-2606.19719-closing-the-operational-gap-in-semantic-caching.md)**  
-  実装：[✓](https://github.com/aditeyabaral/operational-gap-semantic-caching) ・ リポジトリ内被引用：1  
-  セマンティックキャッシュのオフライン指標 PR-AUC と固定しきい値運用の乖離を測る P-CHR AUC・ORR とギャップ分解を導入し、9検索器×10リランカー（74kクエリ）実験で PR-AUC 最高の BCE モデルが運用時に最悪となる逆転とプール内 softmax・学習目的の決定力を実証した（EMNLP 2026 採択）。
 
 - **2026-06 · [Breaking the Ice: Analyzing Cold Start Latency in vLLM](2026-2606.07362-breaking-the-ice-analyzing-cold-start-latency-in-vllm.md)**  
   実装：[✓](https://github.com/upb-cn/vllm-startup-profiler) ・ リポジトリ内被引用：1  
@@ -1391,7 +1391,7 @@
   Azure OpenAI GPTサービスの1031万件・213日分の実トレースと再生基盤BurstGPT-Perfを公開し、平均RPSだけを揃えた合成負荷では見えないバースト、会話間隔、応答長、失敗がサービング評価の結論を変えることを示す。
 
 - **2024-03 · [The Unreasonable Ineffectiveness of the Deeper Layers](2024-2403.17887-the-unreasonable-ineffectiveness-of-the-deeper-layers.md)**  
-  実装：✓ ・ リポジトリ内被引用：68  
+  実装：✓ ・ リポジトリ内被引用：69  
   削除したい層数を決め、入力・出力間の角距離が最小の連続ブロックを選択し、実際に層を除去する。Llama-2系列の5-shot MMLUでは削除率45〜55%付近で急落するが、Qwen系列では約20%付近で急落する。
 
 - **2024-04 · [Characterizing Power Management Opportunities for LLMs in the Cloud](2024-ad611bbc0cdc-characterizing-power-management-opportunities-for-llms-in-the-cloud.md)**  
