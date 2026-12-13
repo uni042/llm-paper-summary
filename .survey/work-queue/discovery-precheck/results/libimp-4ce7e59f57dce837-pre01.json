@@ -1,0 +1,195 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-4ce7e59f57dce837-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-4ce7e59f57dc",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2612.15982",
+    "arXiv:2612.16000",
+    "arXiv:2612.16196",
+    "arXiv:2612.16206",
+    "arXiv:2612.16214",
+    "arXiv:2612.16243",
+    "arXiv:2612.16326",
+    "arXiv:2612.16389",
+    "arXiv:2612.16393",
+    "arXiv:2612.16402",
+    "arXiv:2612.16457",
+    "arXiv:2612.16478",
+    "arXiv:2612.16914",
+    "arXiv:2612.16928",
+    "arXiv:2612.17080",
+    "arXiv:2612.17084",
+    "arXiv:2612.17137"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 17,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": false,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "e68ad5cc96a0c2bc28dff04b165cad5503246766",
+  "raw_search_result_count": 17,
+  "retrieval_duplicate_filtered_count": 17,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 0,
+  "provider_progress": {
+    "requested_count": 17,
+    "status_counts": {
+      "allowed": 0,
+      "filtered_by_snapshot": 17,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-13T17:44:04.752599+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2612.15982",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:2f724323fd6d3bbfdc5e3dd47746ac4342cb23eb"
+    },
+    {
+      "requested_id": "arXiv:2612.16000",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:9fb1e6c46998b3af04e231339c49566a03cdb837"
+    },
+    {
+      "requested_id": "arXiv:2612.16196",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:969ff64d096ae701122a2fcc60eae060b957525c"
+    },
+    {
+      "requested_id": "arXiv:2612.16206",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:f30e43f2a8935fe676b4e94e2cc5c955fa31c185"
+    },
+    {
+      "requested_id": "arXiv:2612.16214",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:be7410f0792a505fc55de87864e6eb845123b852"
+    },
+    {
+      "requested_id": "arXiv:2612.16243",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:37a0f82e10300f4118ef331fc2621625077bfb69"
+    },
+    {
+      "requested_id": "arXiv:2612.16326",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:6c3f92276744d5cddd8ee01ede3f7a03b7246882"
+    },
+    {
+      "requested_id": "arXiv:2612.16389",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:cc183f803bc207e0ece95d4946c819a393a0fb2d"
+    },
+    {
+      "requested_id": "arXiv:2612.16393",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:a5ad6420b4f7654d9bdc2c6c171bc00da86fe7da"
+    },
+    {
+      "requested_id": "arXiv:2612.16402",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:854613754de59bc72902eace898159650b92bf06"
+    },
+    {
+      "requested_id": "arXiv:2612.16457",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:31ccdff0c69345f17aacc5be1f7e66d3a72ea37f"
+    },
+    {
+      "requested_id": "arXiv:2612.16478",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:abbfb4234265814fa0905d2feffa2d3de9c51124"
+    },
+    {
+      "requested_id": "arXiv:2612.16914",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:bc1b3a95bcbb6b68e836c2f92e9a26aa8a428f75"
+    },
+    {
+      "requested_id": "arXiv:2612.16928",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:7d4818bcdba74988be4dc9a7acdd752f01dcb685"
+    },
+    {
+      "requested_id": "arXiv:2612.17080",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:b8c9dd7f86fbcda8c10637f46ef304a1c0a9b483"
+    },
+    {
+      "requested_id": "arXiv:2612.17084",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:6652f9c3dd7ccbacf7ee3dfb3884f33960c74098"
+    },
+    {
+      "requested_id": "arXiv:2612.17137",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:c4544163b821122b3fc17c43d00b62b0cd1e97b6"
+    }
+  ],
+  "results": [],
+  "allowed_records": [],
+  "receipt": "sha256:656b0fce7d93a6d2a83c7cc0fa1e08d48f3ee29dbe796682346eafb59016b50e",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
