@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6d8aba0a508f67f5-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2511.13273",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2511.13273",
+    "identity_tokens": [
+      "arXiv:2511.13273"
+    ],
+    "reason": "タイトル自体が音声LLMの聴覚運動知覚評価という能力評価であることを明示しており、LLM推論システムの主題ではないためタイトル段階で除外する。",
+    "first_checked_at": "2026-12-13T12:24:36+00:00",
+    "last_checked_at": "2026-12-13T12:24:36+00:00",
+    "linked_from": [],
+    "title": "AudioMotionBench: Evaluating Auditory Motion Perception in Audio LLMs"
+  },
+  "processed_at": "2026-12-13T12:24:36+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6d8aba0a508f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

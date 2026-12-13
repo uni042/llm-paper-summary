@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4e5341c4299b6cf5-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2503.23231",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2503.23231",
+    "identity_tokens": [
+      "arXiv:2503.23231"
+    ],
+    "reason": "データ転送タスク向けに文脈情報をLLMへ与えるCCCIのコード補完手法であり、対象は補完精度の改善であって推論システムの実行機構ではないため対象外とする。",
+    "first_checked_at": "2026-12-13T12:24:35+00:00",
+    "last_checked_at": "2026-12-13T12:24:35+00:00",
+    "linked_from": [],
+    "title": "CCCI: Code Completion with Contextual Information for Complex Data Transfer Tasks Using Large Language Models"
+  },
+  "processed_at": "2026-12-13T12:24:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4e5341c4299b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

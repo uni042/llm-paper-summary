@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-11c9e512da89a94a-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.18653/v1/2025.knowledgenlp-1.6",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.18653/v1/2025.knowledgenlp-1.6",
+    "identity_tokens": [
+      "DOI:10.18653/v1/2025.knowledgenlp-1.6"
+    ],
+    "reason": "LLMで学習データを増強して属性値抽出を行うGAVELは、指示トークン削減による運用コスト低下と推論速度改善を副次的にうたうが、主目的はECサイトの属性抽出精度であり、推論機構そのものへの貢献は薄いためボーダーラインとする。",
+    "first_checked_at": "2026-12-13T12:24:31+00:00",
+    "last_checked_at": "2026-12-13T12:24:31+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "GAVEL: Generative Attribute-Value Extraction Using LLMs on LLM-Augmented Datasets"
+  },
+  "processed_at": "2026-12-13T12:24:32+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-11c9e512da89",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

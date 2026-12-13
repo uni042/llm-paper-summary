@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4e5341c4299b6cf5-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/conecct52877.2021.9622586",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/conecct52877.2021.9622586",
+    "identity_tokens": [
+      "DOI:10.1109/conecct52877.2021.9622586"
+    ],
+    "reason": "埋め込みGPU上でwav2vec 2.0の文字起こし推論の速度・電力・エネルギーを実測し、クラスタ化注意の最適化条件を評価している点はオンデバイス推論の計測として関連するが、対象モデルがLLMではなく音声認識モデルであり、サービング機構の提案ではないためボーダーラインとする。",
+    "first_checked_at": "2026-12-13T12:24:35+00:00",
+    "last_checked_at": "2026-12-13T12:24:35+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Benchmarking Transformer-Based Transcription on Embedded GPUs for Space Applications"
+  },
+  "processed_at": "2026-12-13T12:24:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4e5341c4299b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

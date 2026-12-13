@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-13T12:16:28+00:00",
-  "record_count": 16277,
+  "updated_at": "2026-12-13T12:24:42+00:00",
+  "record_count": 16284,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -257579,6 +257579,97 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "CAKD: A Confidence-Aware Knowledge Distillation Approach for Building Compact and Efficient LLMs"
+    },
+    "DOI:10.18653/v1/2025.knowledgenlp-1.6": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2025.knowledgenlp-1.6",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2025.knowledgenlp-1.6"
+      ],
+      "reason": "LLMで学習データを増強して属性値抽出を行うGAVELは、指示トークン削減による運用コスト低下と推論速度改善を副次的にうたうが、主目的はECサイトの属性抽出精度であり、推論機構そのものへの貢献は薄いためボーダーラインとする。",
+      "first_checked_at": "2026-12-13T12:24:31+00:00",
+      "last_checked_at": "2026-12-13T12:24:31+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "GAVEL: Generative Attribute-Value Extraction Using LLMs on LLM-Augmented Datasets"
+    },
+    "arXiv:2004.13542": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2004.13542",
+      "identity_tokens": [
+        "arXiv:2004.13542"
+      ],
+      "reason": "入力語の難しさを事前推定してTransformerの層数を適応的に変え、テキスト分類で最大7倍の高速化と精度維持を示す深さ適応推論の手法であり、推論時計算削減の機構として関連するが、対象は生成LLMではなく分類用エンコーダであり効果もタスク内の実証に留まるためボーダーラインとする。",
+      "first_checked_at": "2026-12-13T12:24:32+00:00",
+      "last_checked_at": "2026-12-13T12:24:32+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Explicitly Modeling Adaptive Depths for Transformer"
+    },
+    "arXiv:2108.03322": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2108.03322",
+      "identity_tokens": [
+        "arXiv:2108.03322"
+      ],
+      "reason": "大規模翻訳モデルを軽量なバイエンコーダへ蒸留し、キャッシュと高速検索を可能にする目的で新しい蒸留目的を導出した研究であり、モデル圧縮とデプロイ効率に関連するが、対象は自然言語コード検索の検索器設計でありLLMサービング機構そのものではないためボーダーラインとする。",
+      "first_checked_at": "2026-12-13T12:24:34+00:00",
+      "last_checked_at": "2026-12-13T12:24:34+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Distilling Transformers for Neural Cross-Domain Search"
+    },
+    "arXiv:2510.10849": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2510.10849",
+      "identity_tokens": [
+        "arXiv:2510.10849"
+      ],
+      "reason": "GLANCEはGNNの予測が弱いノードでのみLLMを呼び出す軽量ルータを学習し、LLM呼び出しコストを抑えつつグラフ学習の精度を上げる枠組みであり、推論コスト配分の考え方は関連するが、対象はテキスト属性グラフのノード分類応用でありLLMサービング機構そのものではないためボーダーラインとする。",
+      "first_checked_at": "2026-12-13T12:24:35+00:00",
+      "last_checked_at": "2026-12-13T12:24:35+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Glance for Context: Learning When to Leverage LLMs for Node-Aware GNN-LLM Fusion"
+    },
+    "DOI:10.1109/conecct52877.2021.9622586": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/conecct52877.2021.9622586",
+      "identity_tokens": [
+        "DOI:10.1109/conecct52877.2021.9622586"
+      ],
+      "reason": "埋め込みGPU上でwav2vec 2.0の文字起こし推論の速度・電力・エネルギーを実測し、クラスタ化注意の最適化条件を評価している点はオンデバイス推論の計測として関連するが、対象モデルがLLMではなく音声認識モデルであり、サービング機構の提案ではないためボーダーラインとする。",
+      "first_checked_at": "2026-12-13T12:24:35+00:00",
+      "last_checked_at": "2026-12-13T12:24:35+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Benchmarking Transformer-Based Transcription on Embedded GPUs for Space Applications"
+    },
+    "arXiv:2512.18452": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.18452",
+      "identity_tokens": [
+        "arXiv:2512.18452"
+      ],
+      "reason": "密なLLMのMLP層がスパースに活性化するMoE層で近似できることをSAE構造との理論的接続と実証で示し、効率的なMoE設計への示唆を与える研究であり、MoE推論の理解に関連するが、提案は解析に留まり推論機構の実装・計測を伴わないためボーダーラインとする。",
+      "first_checked_at": "2026-12-13T12:24:37+00:00",
+      "last_checked_at": "2026-12-13T12:24:37+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Secret mixtures of experts inside your LLM"
+    },
+    "DOI:10.1016/j.dcan.2025.04.009": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1016/j.dcan.2025.04.009",
+      "identity_tokens": [
+        "DOI:10.1016/j.dcan.2025.04.009"
+      ],
+      "reason": "SecformerはTransformerの計算フローをMPCプロトコルへ効率的に写像するため演算子を原子レベルで再構成し、暗号化したままの協調推論を高速化しようとする設計であり、プライバシー保護推論という隣接領域の貢献に留まり、通常のLLMサービング機構ではないためボーダーラインとする。",
+      "first_checked_at": "2026-12-13T12:24:37+00:00",
+      "last_checked_at": "2026-12-13T12:24:37+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Secformer: Privacy-preserving atomic-level componentized transformer-like model with MPC"
     }
   }
 }

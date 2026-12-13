@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4e5341c4299b6cf5-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2510.10849",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2510.10849",
+    "identity_tokens": [
+      "arXiv:2510.10849"
+    ],
+    "reason": "GLANCEはGNNの予測が弱いノードでのみLLMを呼び出す軽量ルータを学習し、LLM呼び出しコストを抑えつつグラフ学習の精度を上げる枠組みであり、推論コスト配分の考え方は関連するが、対象はテキスト属性グラフのノード分類応用でありLLMサービング機構そのものではないためボーダーラインとする。",
+    "first_checked_at": "2026-12-13T12:24:35+00:00",
+    "last_checked_at": "2026-12-13T12:24:35+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Glance for Context: Learning When to Leverage LLMs for Node-Aware GNN-LLM Fusion"
+  },
+  "processed_at": "2026-12-13T12:24:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4e5341c4299b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

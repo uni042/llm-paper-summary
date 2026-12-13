@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-11c9e512da89a94a-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2411.00294",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2411.00294",
+    "identity_tokens": [
+      "arXiv:2411.00294"
+    ],
+    "reason": "段落単位の検索と反復生成で技術文書執筆を支援するLLM-RefのRAGツールであり、対象は執筆支援の品質であってLLM推論システムの機構の提案ではないため対象外とする。",
+    "first_checked_at": "2026-12-13T12:24:32+00:00",
+    "last_checked_at": "2026-12-13T12:24:32+00:00",
+    "linked_from": [],
+    "title": "LLM-Ref: Enhancing Reference Handling in Technical Writing with Large Language Models"
+  },
+  "processed_at": "2026-12-13T12:24:32+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-11c9e512da89",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

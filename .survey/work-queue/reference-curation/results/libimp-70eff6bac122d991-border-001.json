@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-70eff6bac122d991-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2512.18452",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2512.18452",
+    "identity_tokens": [
+      "arXiv:2512.18452"
+    ],
+    "reason": "密なLLMのMLP層がスパースに活性化するMoE層で近似できることをSAE構造との理論的接続と実証で示し、効率的なMoE設計への示唆を与える研究であり、MoE推論の理解に関連するが、提案は解析に留まり推論機構の実装・計測を伴わないためボーダーラインとする。",
+    "first_checked_at": "2026-12-13T12:24:37+00:00",
+    "last_checked_at": "2026-12-13T12:24:37+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Secret mixtures of experts inside your LLM"
+  },
+  "processed_at": "2026-12-13T12:24:37+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-70eff6bac122",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

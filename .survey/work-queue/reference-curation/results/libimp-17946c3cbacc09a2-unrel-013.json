@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-17946c3cbacc09a2-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2508.03827",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2508.03827",
+    "identity_tokens": [
+      "arXiv:2508.03827"
+    ],
+    "reason": "ニューラルネットワークによるブラックボックス最適化SNBOのスケーラブル化手法であり、対象はベイズ最適化の代替であってLLM推論システムとは無関係のため対象外とする。",
+    "first_checked_at": "2026-12-13T12:24:33+00:00",
+    "last_checked_at": "2026-12-13T12:24:33+00:00",
+    "linked_from": [],
+    "title": "Scalable neural network-based blackbox optimization"
+  },
+  "processed_at": "2026-12-13T12:24:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-17946c3cbacc",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

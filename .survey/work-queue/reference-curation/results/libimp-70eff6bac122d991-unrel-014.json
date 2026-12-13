@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-70eff6bac122d991-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/icde65448.2025.00214",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/icde65448.2025.00214",
+    "identity_tokens": [
+      "DOI:10.1109/icde65448.2025.00214"
+    ],
+    "reason": "データ準備用LLMを新規データセットへ少数例で転移させる知識増強フレームワークKnowTransであり、対象はデータクレンジング等のタスク適応であって推論実行機構ではないため対象外とする。",
+    "first_checked_at": "2026-12-13T12:24:37+00:00",
+    "last_checked_at": "2026-12-13T12:24:37+00:00",
+    "linked_from": [],
+    "title": "KnowTrans: Boosting Transferability of Data Preparation LLMs via Knowledge Augmentation"
+  },
+  "processed_at": "2026-12-13T12:24:37+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-70eff6bac122",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

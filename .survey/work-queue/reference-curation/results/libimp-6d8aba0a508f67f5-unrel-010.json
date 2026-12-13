@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6d8aba0a508f67f5-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1016/j.jpha.2025.101386",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1016/j.jpha.2025.101386",
+    "identity_tokens": [
+      "DOI:10.1016/j.jpha.2025.101386"
+    ],
+    "reason": "タイトル自体が薬剤応答予測のグラフニューラルネットワークという創薬応用であることを明示しており、LLM推論システムの主題ではないためタイトル段階で除外する。",
+    "first_checked_at": "2026-12-13T12:24:36+00:00",
+    "last_checked_at": "2026-12-13T12:24:36+00:00",
+    "linked_from": [],
+    "title": "Fast-adapting graph neural network with prior knowledge for drug response prediction across preclinical and clinical data"
+  },
+  "processed_at": "2026-12-13T12:24:36+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6d8aba0a508f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

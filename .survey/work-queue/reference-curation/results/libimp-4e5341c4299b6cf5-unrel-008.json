@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4e5341c4299b6cf5-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.06594",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.06594",
+    "identity_tokens": [
+      "arXiv:2510.06594"
+    ],
+    "reason": "ジェイルブレイクプロンプトに対するGPT-J・Mamba2の内部層表現の違いを予備的に分析した研究であり、対象は安全性検出の基礎分析であって推論システムの技術的貢献とは言えないため対象外とする。",
+    "first_checked_at": "2026-12-13T12:24:35+00:00",
+    "last_checked_at": "2026-12-13T12:24:35+00:00",
+    "linked_from": [],
+    "title": "Do Internal Layers of LLMs Reveal Patterns for Jailbreak Detection?"
+  },
+  "processed_at": "2026-12-13T12:24:35+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4e5341c4299b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

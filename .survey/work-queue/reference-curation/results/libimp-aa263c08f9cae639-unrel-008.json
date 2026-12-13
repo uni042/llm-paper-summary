@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-aa263c08f9cae639-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:8c8b58a5c1ecb2c366898b7972b1ab27cc7efe4d",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:8c8b58a5c1ecb2c366898b7972b1ab27cc7efe4d",
+    "identity_tokens": [
+      "SemanticScholar:8c8b58a5c1ecb2c366898b7972b1ab27cc7efe4d"
+    ],
+    "reason": "タイトル自体が遺伝子発現シグネチャからのヒット様分子生成という創薬応用であることを明示しており、LLM推論システムの主題ではないためタイトル段階で除外する。",
+    "first_checked_at": "2026-12-13T12:24:39+00:00",
+    "last_checked_at": "2026-12-13T12:24:39+00:00",
+    "linked_from": [],
+    "title": "Cross-modal Generation of Hit-like Molecules via 1 Foundation Model Encoding of Gene Expression 2 Signatures 3"
+  },
+  "processed_at": "2026-12-13T12:24:39+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-aa263c08f9ca",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
