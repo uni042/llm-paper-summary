@@ -603,5 +603,5 @@
 
 - **2025-06 · [Earley-Driven Dynamic Pruning for Efficient Structured Decoding](2025-2506.01151-earley-driven-dynamic-pruning-for-efficient-structured-decoding.md)**  
   実装：[✓](https://github.com/Dan-wanna-M/formatron) ・ リポジトリ内被引用：0  
-  Earleyアイテム間の依存グラフと到達可能性閉包から不要な「死状態」をリアルタイムに除去する動的枝刈り法 ZapFormat と状態・マスクキャッシュを実装したエンジン Formatron を提案し、完全なCFG準拠を保ったまま従来最先端手法に対し最大2倍規模の構造化デコーディング高速化を達成した。
+  アーリーアイテム間の予測・読み取り・完了依存グラフで最新集合から到達不能な死状態を圧縮操作で即時削除するザップフォーマットと、それで正規化された状態を再利用する状態キャッシュを中核とする制約付きデコーディングエンジンであるフォーマトロン（Formatron）を提案し、構文解析・マスク生成段階のスループットと100%の構造準拠を測って高速化を示した論文。
 <!-- survey:auto:end -->

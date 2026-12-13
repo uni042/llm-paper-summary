@@ -3254,7 +3254,7 @@
 
 - **2025-06 · [FZOO: Fast Zeroth-Order Optimizer for Fine-Tuning Large Language Models towards Adam-Scale Speed](2025-2506.09034-fzoo-fast-zeroth-order-optimizer-for-fine-tuning-large-language-models-t.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
-  バッチ内片側損失の標準偏差でステップサイズを適応正規化する更新規則（Normalized-SGD等価）とラデマッハー（±1）並列バッチ順伝播を組み合わせることで、推論と同等の省メモリ予算（1×M）のままMeZO比最大18倍の順伝播回数削減と精度向上を同時達成した。
+  バッチ内片側損失の標本標準偏差で勾配推定量を割る適応更新規則（正規化確率勾配降下法と等価）と、ラデマッハー（±1）符号摂動による並列バッチ順伝播を組み合わせ、推論と同等の省メモリ予算（1×M）のままMeZO比で最大18倍の順伝播回数削減と精度向上を両立させたゼロ次最適化手法。
 
 - **2025-06 · [Fast on the Easy, Deep on the Hard: Efficient Reasoning via Powered Length Penalty](2025-2506.10446-fast-on-the-easy-deep-on-the-hard-efficient-reasoning-via-powered-length.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

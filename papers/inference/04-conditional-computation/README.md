@@ -450,7 +450,7 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
 
 - **2026-07 · [Sensitivity-Aware Thresholding and Token Routing for Activation Sparsification in Large Language Models](2026-2607.08991-sensitivity-aware-thresholding-and-token-routing-for-activation-sparsifi.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
-  Gated-MLPの活性化閾値をパーセンタイルではなく層別MLP出力歪み予算で決める SATS と、トークンIDのルックアップテーブルだけで密パス/スパースパスを動的に切り替える軽量トークンルーティングを提案し、Llama 3.1 8BおよびQwen 3 8Bで静的スパースを上回る品質・速度トレードオフを実現した。
+  ゲート付きMLPの活性化閾値をパーセンタイルではなく層別のMLP出力歪み予算で決めるSATSと、トークンIDのルックアップテーブルだけで密パスとスパースパスを切り替える軽量トークンルーティングを提案し、Llama 3.1 8BとQwen 3 8Bで、実測スパース率をそろえたCATSより高い精度と、静的スパースより良い品質・速度トレードオフを示した。
 
 - **2026-07 · [SelectInfer: Selective Neuron Loading and Computation for On-Device LLMs](2026-2607.18081-selectinfer-selective-neuron-loading-and-computation-for-on-device-llms.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -470,7 +470,7 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
 
 - **2026-07 · [Penelope: Localized Latent Recurrence for Efficient Structured Reasoning](2026-2607.25915-penelope-localized-latent-recurrence-for-efficient-structured-reasoning.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
-  下位デコーダ接頭辞を1回のみ実行してプロンプトKVキャッシュを固定し、選択した出力側5層区間だけで時間変調GRU記憶と読出し状態を反復精緻化する局所潜在推論 Penelope を提案し、Coconutと同等精度のままDeep ListOpsやPrOntoQA等の実測レイテンシを33.3〜55.8%削減した。
+  下位デコーダ接頭辞を1回だけ実行してプロンプト側のキー・バリューキャッシュを固定し、出力側の5層区間だけで時間変調付きのゲート機構と読出し状態を反復精緻化する局所潜在推論ペネロペを提案し、全層潜在手法と同等の完全一致精度を保ったまま実測レイテンシを33.3〜55.8%削減した。
 
 - **2026-07 · [PCA: Persistence-Aware Compression and Aggregation for Fast Video Large Language Models](2026-2607.22726-pca-persistence-aware-compression-and-aggregation-for-fast-video-large-l.md)**  
   実装：[✓](https://github.com/Heisenberg10110/PCA) ・ リポジトリ内被引用：0  

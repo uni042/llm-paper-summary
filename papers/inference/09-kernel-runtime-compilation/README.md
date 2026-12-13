@@ -828,7 +828,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 
 - **2026-07 · [An MLIR-Based Compilation Method for Large Language Models](2026-2607.15865-an-mlir-based-compilation-method-for-large-language-models.md)**  
   実装：[✓](https://github.com/sophgo/tpu-mlir) ・ リポジトリ内被引用：0  
-  フレームワーク非依存の TopOp とハードウェア特化の TpuOp の2層MLIR方言、ならびに各Transformer層を プリフィル / prefillkv / デコード の3静的モジュールに分割するコンパイル手法（TPU-MLIR）を実装し…
+  フレームワーク非依存の高水準方言から量子化とメモリ配置を担うハードウェア方言へ段階的に降下させ、各層をプリフィル・履歴付きプリフィル・デコードの3静的モジュールへ分けるコンパイル法を実装し、帯域64ギガバイト毎秒のエッジ向けチップ上で重み4ビット量子化モデルが帯域利用率78〜83パーセントを達成した。
 
 - **2026-07 · [A Modern Multimodal Assistant on a 6 GB 2011 GPU: Stage-Validated, All-GPU CUDA Inference for Fermi](2026-2607.14568-a-modern-multimodal-assistant-on-a-6-gb-2011-gpu-stage-validated-all-gpu.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -856,7 +856,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 
 - **2026-06 · [Operator Fusion for LLM Inference on the Tensix Architecture](2026-2606.09879-operator-fusion-for-llm-inference-on-the-tensix-architecture.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
-  Tenstorrent Tensix上のLLM推論でRMSNormとQKV/FFN初段行列積をローカルSRAM内でパススルー融合し、2Dコアメッシュの行・列マスタによるNoCマルチキャストで重み・入力共有を行うことで、DRAM往復と帯域競合を抑え注意機構遅延を最大37.44%、層全体遅延を最大7.91%削減した。
+  テンシックス上の推論で正規化と直後の行列積をコア内メモリ上でつなげて連続実行し、行と列の先頭コアからのオンチップ一斉配信で外部メモリの奪い合いを抑えることで、注意機構の遅延を最大37.44パーセント、層全体の遅延を最大7.91パーセント削減した。
 
 - **2026-06 · [MIVE: A Minimalist Integer Vector Engine for Softmax LayerNorm and RMSNorm Acceleration](2026-2606.17781-mive-a-minimalist-integer-vector-engine-for-softmax-layernorm-and-rmsnor.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

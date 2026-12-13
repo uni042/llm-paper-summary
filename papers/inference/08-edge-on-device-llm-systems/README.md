@@ -480,7 +480,7 @@
 
 - **2026-01 · [Peek2: Regex-free Byte-level Byte-Pair Encoding Pretokenizer for LLM Inference on Edge Devices](2026-2601.05833-peek2-regex-free-byte-level-byte-pair-encoding-pretokenizer-for-llm-infe.md)**  
   実装：[✓](https://github.com/omegacoleman/tokenizers_peek2) ・ リポジトリ内被引用：0  
-  cl100k系BPEプリトークナイザを7カテゴリの2文字先読み（7×7テーブル索引）と専用分岐関数に置換して正規表現を排除し、線形時間 O(n)・定数メモリ O(1) で100%のバグ互換出力を保ったまま、単体スループットを最大2.48倍、BPE全体スループットを最大1.14倍向上させた。
+  ｃｌ１００ｋ系の事前分割を、先頭２文字の７カテゴリ化と７×７分岐決定表の１回参照へ置き換えて正規表現を排除し、線形時間・定数メモリでバグ互換の分割を保ったまま事前分割単体を最大２．４８倍、符号化全体を最大１．１４倍高速化した。
 
 - **2026-01 · [Advancing Model Refinement: Muon-Optimized Distillation and Quantization for LLM Deployment](2026-2601.09865-advancing-model-refinement-muon-optimized-distillation-and-quantization-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -650,7 +650,7 @@
 
 - **2025-10 · [zFLoRA: Zero-Latency Fused Low-Rank Adapters](2025-2510.25784-zflora-zero-latency-fused-low-rank-adapters.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
-  Transformerブロック内で後方・前方低ランクアダプタの順序を反転配置してMHA-FFN跨ぎ融合を行い、毎層の入力拡張・出力加算マージやRoPE破壊を排した単一GEMM実行により、18タスクでLoRA同等精度を保ちつつH100（vLLM）とS25+ NPU上で実質ゼロ遅延を実現した。
+  低ランクアダプタの前方・後方行列の配置順をブロック内で反転し、拡張した隠れ表現を注意機構と全結合ネットワークを跨いで持ち越すことで、層ごとの出力加算と入力拡張、および位置埋め込みの次元汚染を消した融合アダプタ。18タスクで通常アダプタと同等の精度を保ち、サーバ用グラフィックスプロセッサとスマートフォンのニューラルプロセッサでベースモデル並みの速度を実測した。
 
 - **2025-10 · [ShishuLM: Achieving Optimal and Efficient Parameterization with Low Attention Transformer Models](2025-2510.13860-shishulm-achieving-optimal-and-efficient-parameterization-with-low-atten.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
