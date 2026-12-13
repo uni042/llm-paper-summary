@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-fbbd6e6aeee30f5e-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2606.07402",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2606.07402",
+    "identity_tokens": [
+      "arXiv:2606.07402",
+      "id:arXiv:2606.07402",
+      "url:https://arxiv.org/abs/2606.07402"
+    ],
+    "reason": "M3Exam benchmarks multimodal conversational agent memory; its M3Proctor method cuts retrieved tokens >70% by loading visual files on demand, straddling agent memory and inference cost.",
+    "first_checked_at": "2026-12-13T17:34:43+00:00",
+    "last_checked_at": "2026-12-13T17:34:43+00:00",
+    "linked_from": [
+      "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "M3Exam: Benchmarking Multimodal Memory for Realistic User-Agent Interactions"
+  },
+  "processed_at": "2026-12-13T17:34:43+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-fbbd6e6aeee3",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

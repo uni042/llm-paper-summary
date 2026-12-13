@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-13T14:36:33+00:00",
-  "record_count": 16323,
+  "updated_at": "2026-12-13T17:34:43+00:00",
+  "record_count": 16329,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -250870,11 +250870,13 @@
       "classification": "borderline",
       "canonical_id": "arXiv:2612.15740",
       "identity_tokens": [
-        "arXiv:2612.15740"
+        "arXiv:2612.15740",
+        "id:arXiv:2612.15740",
+        "url:https://arxiv.org/abs/2612.15740"
       ],
-      "reason": "自己回帰ビデオ生成向けのサブビットKVキャッシュ圧縮SuBitKVの提案であり、KV圧縮機構自体は推論系技術だが対象はビデオ生成モデルであり、LLM推論システムへの適用は要旨上確認できないためborderlineとした。",
+      "reason": "SuBitKV applies sub-bit residual vector quantization to KV caches, but evaluates solely on autoregressive video generation and world models rather than LLMs.",
       "first_checked_at": "2026-12-11T22:18:39+00:00",
-      "last_checked_at": "2026-12-11T22:18:39+00:00",
+      "last_checked_at": "2026-12-13T17:34:42+00:00",
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "SuBitKV: Sub-Bit KV Cache Compression for Autoregressive Video Generation"
@@ -250900,9 +250902,9 @@
         "id:arXiv:2612.16102",
         "url:https://arxiv.org/abs/2612.16102"
       ],
-      "reason": "RRSD relaxes speculative resampling using visual codebook similarity for autoregressive image generation (LlamaGen-XL/Lumina-mGPT) rather than text LLMs.",
+      "reason": "RRSD introduces relaxed visual codebook resampling in speculative decoding, accelerating autoregressive image generation rather than text LLM inference.",
       "first_checked_at": "2026-12-11T22:18:39+00:00",
-      "last_checked_at": "2026-12-11T22:18:39+00:00",
+      "last_checked_at": "2026-12-13T17:34:40+00:00",
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Don't Waste Tokens: Relaxed Resampling Speculative Decoding (RRSD) for Autoregressive Image Generation"
@@ -250915,9 +250917,9 @@
         "id:arXiv:2612.16993",
         "url:https://arxiv.org/abs/2612.16993"
       ],
-      "reason": "nano-vLLMへのMoE（GQA/TP/EP/DP・Tritonカーネル）実装をVerusで形式検証する人間・AI協調ワークフローの事例研究であり、推論性能最適化よりも形式検証手法が主題のため保留とする。",
+      "reason": "Verifies Qwen3-30B-A3B MoE inference components in nano-vLLM using Verus, focusing primarily on formal proof methodology rather than runtime efficiency.",
       "first_checked_at": "2026-12-11T22:18:40+00:00",
-      "last_checked_at": "2026-12-12T17:34:17+00:00",
+      "last_checked_at": "2026-12-13T17:34:42+00:00",
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM"
@@ -251020,9 +251022,9 @@
         "id:arXiv:2612.16421",
         "url:https://arxiv.org/abs/2612.16421"
       ],
-      "reason": "新規アクセラレータ向けカーネル合成を支援する実行テスト済みプリミティブ辞書（Alloy）と知識ベンチマーク（HAB）を提案しており、カーネル生成支援として推論基盤と関連するが間接的である。",
+      "reason": "HAB and Alloy provide execution-tested RISC-V kernel documentation for coding agents, focusing on agent hardware knowledge rather than LLM serving optimization.",
       "first_checked_at": "2026-12-11T22:18:40+00:00",
-      "last_checked_at": "2026-12-12T17:34:18+00:00",
+      "last_checked_at": "2026-12-13T17:34:42+00:00",
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Beyond the Headers: Execution-Tested Hardware Documentation for Coding Agents"
@@ -258179,6 +258181,110 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Vertical LoRA: Dense Expectation-Maximization Interpretation of Transformers"
+    },
+    "arXiv:2602.01345": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.01345",
+      "identity_tokens": [
+        "arXiv:2602.01345",
+        "id:arXiv:2602.01345",
+        "url:https://arxiv.org/abs/2602.01345"
+      ],
+      "reason": "NOVA performs training-free entropy-guided token pruning and prior-scale cache reuse for Visual AutoRegressive image generation rather than text LLMs.",
+      "first_checked_at": "2026-12-13T17:34:39+00:00",
+      "last_checked_at": "2026-12-13T17:34:39+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2507.20454-frequency-aware-autoregressive-modeling-for-efficient-high-resolution-im.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Adaptive Visual Autoregressive Acceleration via Dual-Linkage Entropy Analysis"
+    },
+    "arXiv:2606.08854": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.08854",
+      "identity_tokens": [
+        "arXiv:2606.08854",
+        "id:arXiv:2606.08854",
+        "url:https://arxiv.org/abs/2606.08854"
+      ],
+      "reason": "sGPO uses offline inference profiling passes to dynamically size GRPO rollout budgets and cut wasted RLVR training FLOPs, bordering LLM training efficiency.",
+      "first_checked_at": "2026-12-13T17:34:40+00:00",
+      "last_checked_at": "2026-12-13T17:34:40+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "sGPO: Trading Inference FLOPs for Training Efficiency in RLVR"
+    },
+    "arXiv:2608.12279": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.12279",
+      "identity_tokens": [
+        "arXiv:2608.12279",
+        "id:arXiv:2608.12279",
+        "url:https://arxiv.org/abs/2608.12279"
+      ],
+      "reason": "CAZO reduces forward-only zeroth-order optimization variance via diagonal Hessian curvature for memory-efficient on-device test-time adaptation on CV tasks.",
+      "first_checked_at": "2026-12-13T17:34:40+00:00",
+      "last_checked_at": "2026-12-13T17:34:40+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Curvature-Aware Zeroth-Order Optimization for Memory-Efficient Test-Time Adaptation"
+    },
+    "arXiv:2609.00908": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.00908",
+      "identity_tokens": [
+        "arXiv:2609.00908",
+        "id:arXiv:2609.00908",
+        "url:https://arxiv.org/abs/2609.00908"
+      ],
+      "reason": "Uses internal cross-attention entropy plateaus for training-free adaptive action chunk truncation in robotics VLAs; adaptive inference frequency outside LLM serving.",
+      "first_checked_at": "2026-12-13T17:34:42+00:00",
+      "last_checked_at": "2026-12-13T17:34:42+00:00",
+      "linked_from": [
+        "papers/inference/21-static-structured-pruning/2025-2506.01844-smolvla-a-vision-language-action-model-for-affordable-and-efficient-robo.md",
+        "papers/inference/99-other-inference-systems/2025-2506.01844-smolvla-a-vision-language-action-model-for-affordable-and-efficient-robo.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Knowing When to Stop: Adaptive Action Chunking via Internal Cross-Attention Dynamics in VLAs"
+    },
+    "arXiv:2606.07402": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.07402",
+      "identity_tokens": [
+        "arXiv:2606.07402",
+        "id:arXiv:2606.07402",
+        "url:https://arxiv.org/abs/2606.07402"
+      ],
+      "reason": "M3Exam benchmarks multimodal conversational agent memory; its M3Proctor method cuts retrieved tokens >70% by loading visual files on demand, straddling agent memory and inference cost.",
+      "first_checked_at": "2026-12-13T17:34:43+00:00",
+      "last_checked_at": "2026-12-13T17:34:43+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "M3Exam: Benchmarking Multimodal Memory for Realistic User-Agent Interactions"
+    },
+    "arXiv:2608.00569": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.00569",
+      "identity_tokens": [
+        "arXiv:2608.00569",
+        "id:arXiv:2608.00569",
+        "url:https://arxiv.org/abs/2608.00569"
+      ],
+      "reason": "CloudEdgeVLA trains split cloud-edge robotics VLA representations tolerant to 40-step network delays, bordering edge collaborative inference but focused on robot control.",
+      "first_checked_at": "2026-12-13T17:34:43+00:00",
+      "last_checked_at": "2026-12-13T17:34:43+00:00",
+      "linked_from": [
+        "papers/inference/21-static-structured-pruning/2025-2506.01844-smolvla-a-vision-language-action-model-for-affordable-and-efficient-robo.md",
+        "papers/inference/99-other-inference-systems/2025-2506.01844-smolvla-a-vision-language-action-model-for-affordable-and-efficient-robo.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Latency-Tolerant Cloud-Edge Collaborative Vision-Language-Action Models via Emergent Representational Specialization"
     }
   }
 }
