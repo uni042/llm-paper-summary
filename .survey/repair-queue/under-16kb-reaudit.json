@@ -1,17 +1,137 @@
 {
-  "generated_at": "2026-12-10T04:13:25.993869+00:00",
+  "generated_at": "2026-12-13T04:23:05.194465+00:00",
   "schema_version": 1,
   "queue_kind": "under_16kb_semantic_reaudit",
   "queue_version": "2026-10-07-v1",
   "threshold_bytes_exclusive": 16000,
   "minimum_japanese_ratio": 0.8,
-  "count": 9,
+  "count": 17,
   "worker_counts": {
-    "scheduled-chat-00": 3,
-    "scheduled-chat-30": 3,
-    "scheduled-chat-45": 3
+    "scheduled-chat-00": 5,
+    "scheduled-chat-30": 6,
+    "scheduled-chat-45": 6
   },
   "entries": [
+    {
+      "path": "papers/inference/09-kernel-runtime-compilation/2026-2606.09879-operator-fusion-for-llm-inference-on-the-tensix-architecture.md",
+      "canonical_id": "arXiv:2606.09879",
+      "title": "Operator Fusion for LLM Inference on the Tensix Architecture",
+      "file_bytes": 13297,
+      "source_sha256": "8d165a3e1e762350b0cab532d1fb14443e05a2c3d4e6511782b27dc6d0bfda44",
+      "source_git_blob_sha": "93b91ce8c72e7606d25bbab19a2823d49027e360",
+      "assigned_worker": "scheduled-chat-45",
+      "semantic_status": "pending",
+      "mechanical_status": "PASS",
+      "japanese_ratio": 0.899739,
+      "quality_metrics": {
+        "body_chars": 3692,
+        "method_chars": 1114,
+        "evaluation_chars": 813,
+        "limitation_chars": 297
+      },
+      "mechanical_failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/09-kernel-runtime-compilation/2026-2607.15865-an-mlir-based-compilation-method-for-large-language-models.md",
+      "canonical_id": "arXiv:2607.15865",
+      "title": "An MLIR-Based Compilation Method for Large Language Models",
+      "file_bytes": 14403,
+      "source_sha256": "2feea7fdd9e3a38fa773d087a61acd5dcfc7711baaca09dcf01704aae2cbad51",
+      "source_git_blob_sha": "fa9b9e9ff90520c877cac1aa167c3381077a26fb",
+      "assigned_worker": "scheduled-chat-00",
+      "semantic_status": "pending",
+      "mechanical_status": "PASS",
+      "japanese_ratio": 0.928262,
+      "quality_metrics": {
+        "body_chars": 3696,
+        "method_chars": 1194,
+        "evaluation_chars": 790,
+        "limitation_chars": 401
+      },
+      "mechanical_failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/04-conditional-computation/2026-2607.25915-penelope-localized-latent-recurrence-for-efficient-structured-reasoning.md",
+      "canonical_id": "arXiv:2607.25915",
+      "title": "Penelope: Localized Latent Recurrence for Efficient Structured Reasoning",
+      "file_bytes": 14828,
+      "source_sha256": "1abe8a18195fdc740f3057f5d3d1b7e657434857237693780c7712a003b1c553",
+      "source_git_blob_sha": "dc6ef563dc26de55e9a2ed8f84ae1eb24dea25cb",
+      "assigned_worker": "scheduled-chat-30",
+      "semantic_status": "pending",
+      "mechanical_status": "PASS",
+      "japanese_ratio": 0.801148,
+      "quality_metrics": {
+        "body_chars": 4145,
+        "method_chars": 1311,
+        "evaluation_chars": 1313,
+        "limitation_chars": 327
+      },
+      "mechanical_failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/08-edge-on-device-llm-systems/2026-2601.05833-peek2-regex-free-byte-level-byte-pair-encoding-pretokenizer-for-llm-infe.md",
+      "canonical_id": "arXiv:2601.05833",
+      "title": "Peek2: Regex-free Byte-level Byte-Pair Encoding Pretokenizer for LLM Inference on Edge Devices",
+      "file_bytes": 14978,
+      "source_sha256": "1e330586b8717806cdcbe4a53fb45c6dc4c589e6ac154ee116d6038665a8fefd",
+      "source_git_blob_sha": "e41d9244a76c2a56dfb3e433bde61598325c2ce5",
+      "assigned_worker": "scheduled-chat-45",
+      "semantic_status": "pending",
+      "mechanical_status": "PASS",
+      "japanese_ratio": 0.936705,
+      "quality_metrics": {
+        "body_chars": 3948,
+        "method_chars": 1085,
+        "evaluation_chars": 1013,
+        "limitation_chars": 383
+      },
+      "mechanical_failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/99-other-inference-systems/2025-2506.09034-fzoo-fast-zeroth-order-optimizer-for-fine-tuning-large-language-models-t.md",
+      "canonical_id": "arXiv:2506.09034",
+      "title": "FZOO: Fast Zeroth-Order Optimizer for Fine-Tuning Large Language Models towards Adam-Scale Speed",
+      "file_bytes": 15344,
+      "source_sha256": "12858af00a1c47b47243d53196bedd5d98a6be763e541af3b5c91f6ad2279c0f",
+      "source_git_blob_sha": "c60615dd99c621c55e98c7d5714c5a32a25114e3",
+      "assigned_worker": "scheduled-chat-45",
+      "semantic_status": "pending",
+      "mechanical_status": "PASS",
+      "japanese_ratio": 0.857194,
+      "quality_metrics": {
+        "body_chars": 4231,
+        "method_chars": 1494,
+        "evaluation_chars": 993,
+        "limitation_chars": 382
+      },
+      "mechanical_failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/14-agentic-inference-serving-runtime/2025-2506.01151-earley-driven-dynamic-pruning-for-efficient-structured-decoding.md",
+      "canonical_id": "arXiv:2506.01151",
+      "title": "Earley-Driven Dynamic Pruning for Efficient Structured Decoding",
+      "file_bytes": 15711,
+      "source_sha256": "43ababdeaf93a2c5289165f48698c59bb651f2795a22e835efd07b9a2bb4ca76",
+      "source_git_blob_sha": "bd9aaa3bf72fac3a2536cdc1f67f5d16195c8c43",
+      "assigned_worker": "scheduled-chat-30",
+      "semantic_status": "pending",
+      "mechanical_status": "PASS",
+      "japanese_ratio": 0.829708,
+      "quality_metrics": {
+        "body_chars": 4133,
+        "method_chars": 1110,
+        "evaluation_chars": 1323,
+        "limitation_chars": 321
+      },
+      "mechanical_failures": [],
+      "warnings": []
+    },
     {
       "path": "papers/inference/04-conditional-computation/2026-2601.20168-efficient-token-pruning-for-llada-v.md",
       "canonical_id": "arXiv:2601.20168",
@@ -28,6 +148,46 @@
         "method_chars": 1168,
         "evaluation_chars": 834,
         "limitation_chars": 212
+      },
+      "mechanical_failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/08-edge-on-device-llm-systems/2025-2510.25784-zflora-zero-latency-fused-low-rank-adapters.md",
+      "canonical_id": "arXiv:2510.25784",
+      "title": "zFLoRA: Zero-Latency Fused Low-Rank Adapters",
+      "file_bytes": 15882,
+      "source_sha256": "e73cf7e5619850efdc7f8fe6d2b3a4a95ea5a217f063ea2d3428799f2ca70b01",
+      "source_git_blob_sha": "4d359ffdce662c63350143586c9e6193f859aaa4",
+      "assigned_worker": "scheduled-chat-00",
+      "semantic_status": "pending",
+      "mechanical_status": "PASS",
+      "japanese_ratio": 0.845728,
+      "quality_metrics": {
+        "body_chars": 4627,
+        "method_chars": 1005,
+        "evaluation_chars": 1547,
+        "limitation_chars": 432
+      },
+      "mechanical_failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/04-conditional-computation/2026-2607.08991-sensitivity-aware-thresholding-and-token-routing-for-activation-sparsifi.md",
+      "canonical_id": "arXiv:2607.08991",
+      "title": "Sensitivity-Aware Thresholding and Token Routing for Activation Sparsification in Large Language Models",
+      "file_bytes": 15885,
+      "source_sha256": "b033bf317eedb0dcf023985356288e41f2dfa6952a6dbd780e8a7755732b94b7",
+      "source_git_blob_sha": "401b4e1e077c1e3d3168c7ce12bb46dac820be64",
+      "assigned_worker": "scheduled-chat-30",
+      "semantic_status": "pending",
+      "mechanical_status": "PASS",
+      "japanese_ratio": 0.833485,
+      "quality_metrics": {
+        "body_chars": 4341,
+        "method_chars": 1190,
+        "evaluation_chars": 1206,
+        "limitation_chars": 402
       },
       "mechanical_failures": [],
       "warnings": []
