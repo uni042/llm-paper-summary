@@ -16,7 +16,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 方向は異なるが、いずれも**KV cacheがdecode時のmemory容量やmemory bandwidthのボトルネックになることを直接緩和する**研究として扱う。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（791本）
+## 自動生成の論文一覧（792本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/07-kv-cache-optimization-compression/)
 
@@ -2804,6 +2804,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2025-03 · [LogQuant: Log-Distributed 2-Bit Quantization of KV Cache with Superior Accuracy Preservation](2025-2503.19950-logquant-log-distributed-2-bit-quantization-of-kv-cache-with-superior-ac.md)**  
   実装：[✓](https://github.com/Concyclics/LogQuantKV) ・ リポジトリ内被引用：0  
   LogQuantは、長文脈のLLM推論で増大する鍵・値キャッシュ（KVキャッシュ）を2bitへ圧縮しつつ、重要な位置を選択的に元の精度で残す手法である。Llama-3.1-8B-Instructでは、GSM8Kの最終回答正答率が2bit KiViの18.04%に対してLogQuantの40.41%へ改善する（論文Table 4）。
+
+- **2025-03 · [InfiniSST: Simultaneous Translation of Unbounded Speech with Large Language Model](2025-2503.02969-infinisst-simultaneous-translation-of-unbounded-speech-with-large-langua.md)**  
+  実装：[✓](https://github.com/LeiLiLab/InfiniSST) ・ リポジトリ内被引用：0  
+  無制限音声同時翻訳を多ターン対話へ定式化し、チャンク因果音声エンコーダとRoPE前KVのΛ型ウィンドウ保持によって同一品質での計算考慮遅延を0.5〜1.0秒短縮するInfiniSSTを提案した。
 
 - **2025-02 · [BaKlaVa - Budgeted Allocation of KV cache for Long-context Inference](2025-2502.13176-baklava-budgeted-allocation-of-kv-cache-for-long-context-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

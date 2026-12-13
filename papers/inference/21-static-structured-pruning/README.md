@@ -28,7 +28,7 @@
 この系統は複数論文からなる明確な近傍クラスタとしてDiscoveryの昇格ゲートを通過した。単一論文だけを理由に細分化せず、上記の分類境界を維持する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（91本）
+## 自動生成の論文一覧（92本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/21-static-structured-pruning/)
 
@@ -57,6 +57,10 @@
   実装：[✓](https://github.com/920927/Pruning_As_A_Cooperative_Game) ・ リポジトリ内被引用：1  
   本論文は、推論時に実行するTransformer層を丸ごと減らす深さ方向の構造化枝刈り（depth-wise structured 枝刈り）を対象とする。
 
+- **2026-02 · [FlattenGPT: Depth Compression for Transformer with Layer Flattening](2026-2602.08858-flattengpt-depth-compression-for-transformer-with-layer-flattening.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  FlattenGPTは、変換器（Transformer）の隣接層が似た隠れ状態を受け取ることに着目し、層全体を削除するのではなく、隣接2層を幅の広い1層へ平坦化し、その内部の冗長な注意頭と多層パーセプトロン（MLP）チャネルを削る方式である。
+
 - **2026-01 · [Iterative Structured Pruning for Large Language Models with Multi-Domain Calibration](2026-2601.02674-iterative-structured-pruning-for-large-language-models-with-multi-domain.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   本論文は大規模言語モデル（LLM）の構造化枝刈り（structured 枝刈り）で、削除すべきチャネルの選択をより正確にするため、多領域の較正データと反復的な重要度の再計算を組み合わせる。Qwen2.5-32Bを50%構造化枝刈りした6課題ゼロショット評価では、FLAPの平均36.59点に対して提案法は46.65点となる。
@@ -70,6 +74,10 @@
 - **2026-10 · [LOOP: Recovery-Aligned Iterative Layer Pruning via On-Policy Distillation](2026-2610.25679-loop-recovery-aligned-iterative-layer-pruning-via-on-policy-distillation.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   1層削除と短いオンポリシー蒸留（OPD）を交互に回し、生徒の生成軌道上のBI（推論寄与）とゲート勾配二乗（回復感度）の結合指標で次層を選ぶ反復層プルーニングLOOPを提案し、同一更新予算の一括OPD比でQwen3-4B/8Bの数学推論精度を最大+11.46 pp向上させステップ時間も短縮した。
+
+- **2026-10 · [Beyond Adjacent Layers: Graph-Guided Layer Fusion for Compressing Large Language Models](2026-2610.15159-beyond-adjacent-layers-graph-guided-layer-fusion-for-compressing-large-l.md)**  
+  実装：[✓](https://github.com/Usama1002/fcm-layer-fusion) ・ リポジトリ内被引用：0  
+  全層ペアの類似度グラフへのスペクトラル・コミュニティ検出とクラスタ内Block Influence最大層の保持により非隣接層の冗長性を活用し、2倍圧縮時のQwen2.5-7Bでスループットを84%向上させる深度圧縮法FCMを提案した。
 
 - **2026-09 · [Output-aware Residual Stream Pruning for Large Language Models](2026-2609.35579-output-aware-residual-stream-pruning-for-large-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -150,10 +158,6 @@
 - **2026-02 · [GradMAP: Faster Layer Pruning with Gradient Metric and Projection Compensation](2026-2602.14649-gradmap-faster-layer-pruning-with-gradient-metric-and-projection-compens.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   勾配の大きさで層の重要度を1回の逆伝播で測り、枝刈り後に最もずれた1層だけへ射影補償行列を掛けて回復させることで、枝刈り自体を平均約4倍速くし性能も上回る2段階の層枝刈り。
-
-- **2026-02 · [FlattenGPT: Depth Compression for Transformer with Layer Flattening](2026-2602.08858-flattengpt-depth-compression-for-transformer-with-layer-flattening.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  FlattenGPTは、変換器（Transformer）の隣接層が似た隠れ状態を受け取ることに着目し、層全体を削除するのではなく、隣接2層を幅の広い1層へ平坦化し、その内部の冗長な注意頭と多層パーセプトロン（MLP）チャネルを削る方式である。
 
 - **2026-02 · [Compressing LLMs with MoP: Mixture of Pruners](2026-2602.06127-compressing-llms-with-mop-mixture-of-pruners.md)**  
   実装：[✓](https://github.com/c2d-usp/Efficient-LLMs-with-MoP) ・ リポジトリ内被引用：0  

@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（199本）
+## 自動生成の論文一覧（201本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -161,6 +161,10 @@
 - **2026-11 · [MixFold: Sub-4-Bit Mixed-Precision LLM Inference via Output-Channel Grouping on Mobile NPUs](2026-2611.26976-mixfold-sub-4-bit-mixed-precision-llm-inference-via-output-channel-group.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   モバイルNPUで3ビットと完全対称2ビットの重みを展開せずネイティブ整数演算で実行する折り畳みと、タイル整合な出力チャネルグループ単位の混合精度を組み合わせ、llama.cpp比でデコード最大1.41倍とエネルギー効率最大4.3倍を実現するモバイル推論手法。
+
+- **2026-11 · [LazyWeights: Decode-on-Demand Edge LLMs](2026-2611.17108-lazyweights-decode-on-demand-edge-llms.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  GPTQ量子化コードのエントロピーを下げて32レーン並列ハフマン符号化しDRAM・L2間の小型復号器で無改変GPUカーネルへ供給することで、同一品質のllama.cpp比5.7〜31.4%小型化と最大54%の高速化を達成するLazyWeightsを提案した。
 
 - **2026-11 · [HyCoInfer: Cloud-Edge Collaborative Inference for Large Language Models on Heterogeneous GPU-FPGA Architectures](2026-2611.22086-hycoinfer-cloud-edge-collaborative-inference-for-large-language-models-o.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -671,6 +675,10 @@
 - **2025-08 · [Efficient Edge LLMs Deployment via HessianAware Quantization and CPU GPU Collaborative](2025-2508.07329-efficient-edge-llms-deployment-via-hessianaware-quantization-and-cpu-gpu.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   本研究は、GPUメモリが限られた端末でMixture-of-Experts（MoE）モデルを実行する際の二つの問題を同時に扱う。第一に、重みだけでなく活性値も整数8ビットへ量子化すると、少数の極端な活性値が量子化範囲を支配し、精度が悪化し得る。
+
+- **2025-07 · [WhisperKit: On-device Real-time ASR with Billion-Scale Transformers](2025-2507.10860-whisperkit-on-device-real-time-asr-with-billion-scale-transformers.md)**  
+  実装：[✓](https://github.com/argmaxinc/WhisperKit) ・ リポジトリ内被引用：0  
+  ブロック対角マスク自己蒸留・Stateful KV更新・外れ値分離混合ビットパレット圧縮によりWhisper Large v3 TurboをApple Neural Engineへ最適化し、0.6 GB容量でクラウドAPI並みの0.46秒遅延と2%級WERを実現するWhisperKitを提案した。
 
 - **2025-06 · [Ubiquitous memory augmentation via mobile multimodal embedding system](2025-5504da64243a-ubiquitous-memory-augmentation-via-mobile-multimodal-embedding-system.md)**  
   実装：[✓](https://github.com/caidongqi/Mobile-Search-Engine/tree/pc) ・ リポジトリ内被引用：0  

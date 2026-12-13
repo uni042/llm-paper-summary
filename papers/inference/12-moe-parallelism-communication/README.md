@@ -24,7 +24,7 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
 - [02-adaptive-expert-computation-compression](../02-adaptive-expert-computation-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（94本）
+## 自動生成の論文一覧（95本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/12-moe-parallelism-communication/)
 
@@ -106,6 +106,10 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
   エキスパートストリーミングは専門家重みをチップレット間の細粒度マイクロスライスへ分け、高負荷・低負荷専門家を組み合わせてDDR読込、チップレット転送、計算を重ね、オンチップ容量不足を緩和する。
 
 ### 直近12か月・未被引用（2026-01〜2026-12）
+
+- **2026-12 · [Alcor: CPU-Assisted Hot-Expert Load Balancing for Distributed MoE Inference](2026-2612.16088-alcor-cpu-assisted-hot-expert-load-balancing-for-distributed-moe-inferen.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  分散MoEデコードにおいてEPディスパッチ前に過負荷なホットエキスパート分岐をノード内CPUへ迂回させ、グラフ再実行を維持した並列実行で32 GPU時の最混雑ランク負荷を最大20.3%減らしスループットを最大13.7%向上させたAlcorを提案した。
 
 - **2026-11 · [RankCast: Phase-Aware Rank Balancing in MoE Serving](2026-2611.33542-rankcast-phase-aware-rank-balancing-in-moe-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -298,7 +302,7 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
   本論文は、大規模言語モデル（LLM）の学習と推論を支えるGPU間集団通信（collective 通信）の実装上の限界を分析し、NVIDIA Collective Communications Library（NCCL）を補強するNCCLXを提案・評価する。
 
 - **2025-12 · [Efficient MoE Serving in the Memory-Bound Regime: Balance Activated Experts, Not Tokens](2025-2512.09277-efficient-moe-serving-in-the-memory-bound-regime-balance-activated-exper.md)**  
-  実装：✓ ・ リポジトリ内被引用：7  
+  実装：✓ ・ リポジトリ内被引用：8  
   混合専門家モデル（Mixture-of-Experts; MoE）を複数GPUへ載せる専門家並列（専門家 Parallelism; EP）では、人気専門家の複製を作り、各GPUへ配置し、同じ専門家を選んだトークンを複製間へ振り分ける。
 
 - **2025-09 · [HD-MoE: Hybrid and Dynamic Parallelism for Mixture-of-Expert LLMs with 3D Near-Memory Processing](2025-2509.09420-hd-moe-hybrid-and-dynamic-parallelism-for-mixture-of-expert-llms-with-3d.md)**  

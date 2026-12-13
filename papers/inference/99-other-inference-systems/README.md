@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（1066本）
+## 自動生成の論文一覧（1068本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -2110,6 +2110,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   画像と言語を入力するマルチモーダル大規模言語モデル（MLLM）では、モデルの重みを低ビット量子化することで端末配置を容易にできる。VQAv2上のIdefics3ではbf16の精度79.3に対し、int4 HQQが77.2、int4 MBQが78.1、int3 HQQが64.0、int3 MBQが71.2となる。
 
+- **2026-02 · [Empirical Characterization of Inference-Time Elicited Probability Transformations in Large Language Models](2026-2603.19262-empirical-characterization-of-inference-time-elicited-probability-transf.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  4,975問・約13万件の推論時確率更新観測から、外部証拠提示前後の候補確率に対数比線形関係（平均R^2=0.76）が再現され、係数αの上昇が較正誤差悪化と共起することを実証的に明らかにした。
+
 - **2026-02 · [Efficient Post-Training Pruning of Large Language Models with Statistical Correction](2026-2602.07375-efficient-post-training-pruning-of-large-language-models-with-statistica.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   一次統計だけで重要度を較正し、枝刈り後の信号エネルギーを閉形式で戻す軽量な学習後枝刈り。再構成型の重い計算なしに、Wanda等の精度を一貫して押し上げる。
@@ -2289,7 +2293,7 @@
 ### 2年前（2025-01〜2025-12）
 
 - **2025-08 · [Dream 7B: Diffusion Large Language Models](2025-2508.15487-dream-7b-diffusion-large-language-models.md)**  
-  実装：[✓](https://github.com/DreamLM/Dream) ・ リポジトリ内被引用：177  
+  実装：[✓](https://github.com/DreamLM/Dream) ・ リポジトリ内被引用：178  
   自己回帰モデルから初期化した70億拡散言語モデルで、系列全体の反復復元により計画課題と任意順生成を強化し、推論反復数で品質と速度を調整する。
 
 - **2025-03 · [Block Diffusion: Interpolating Between Autoregressive and Diffusion Language Models](2025-2503.09573-block-diffusion-interpolating-between-autoregressive-and-diffusion-langu.md)**  
@@ -2584,6 +2588,10 @@
   実装：✓ ・ リポジトリ内被引用：2  
   レイヤー正規化とソフトマックスの分母集約を、後続の線形層との可換性を使って行列積の後へ繰り延べ、集約をSIMD側で並行実行して遅延を隠す代数等価な演算融合を提案し、自社アクセラレータCorsairでLlama 2/3の推論遅延を約20%削減したと報告する無損失の最適化。
 
+- **2025-02 · [DeltaLLM: Compress LLMs with Low-Rank Deltas between Shared Weights](2025-2501.18596-deltallm-compress-llms-with-low-rank-deltas-between-shared-weights.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  提案は単なる重みの複製ではない。Phi-3.5由来のDeltaPhi 3.35Bは3.8Bから約12%のパラメータ削減で、原著Table 1の5課題平均が0.66から0.59となる。
+
 - **2025-12 · [Rhea: Role-aware Heuristic Episodic Attention for Conversational LLMs](2025-2512.06869-rhea-role-aware-heuristic-episodic-attention-for-conversational-llms.md)**  
   実装：[✓](https://github.com/ddInference/Rhea) ・ リポジトリ内被引用：1  
   会話履歴を指示メモリとエピソードメモリへ役割分離し、応答だけの潜在圧縮と類似度による粒度付き検索で文脈の汚染・希釈・ドリフトを抑え、Long-MT-Bench+の精度を6.32から7.36へ上げる多ターン対話の文脈管理。
@@ -2811,10 +2819,6 @@
 - **2025-02 · [LIFT: A Novel Framework for Enhancing Long-Context Understanding of LLMs via Long Input Fine-Tuning](2025-2502.14644-lift-a-novel-framework-for-enhancing-long-context-understanding-of-llms-.md)**  
   実装：[✓](https://github.com/MuLabPKU/LIFT) ・ リポジトリ内被引用：1  
   LIFT（Long Input 微調整）は、長い文書をそのままLLMの入力コンテキストへ入れる代わりに、文書から生成した質問・回答（QA）で短文脈モデルをテスト時に微調整し、文書の情報をモデルのパラメータへ内在化させる方式である。
-
-- **2025-02 · [DeltaLLM: Compress LLMs with Low-Rank Deltas between Shared Weights](2025-2501.18596-deltallm-compress-llms-with-low-rank-deltas-between-shared-weights.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  提案は単なる重みの複製ではない。Phi-3.5由来のDeltaPhi 3.35Bは3.8Bから約12%のパラメータ削減で、原著Table 1の5課題平均が0.66から0.59となる。
 
 - **2025-12 · [You Only Need Your Transformer 25% of the Time: Meaning-First Execution for Eliminating Unnecessary Inference](2025-2601.00847-you-only-need-your-transformer-25-of-the-time-meaning-first-execution-fo.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -3431,7 +3435,7 @@
 ### 3年前（2024-01〜2024-12）
 
 - **2024-08 · [Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters](2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md)**  
-  実装：✓ ・ リポジトリ内被引用：141  
+  実装：✓ ・ リポジトリ内被引用：142  
   本論文は、大規模言語モデル（LLM）の推論時に追加の計算予算を与える場合、その予算を何回の独立サンプリング、何段の探索、何回の逐次自己修正へ割り当てるべきかを分析する。さらに、小型モデルの推論時追加計算と、約14倍大きいモデルの事前学習を浮動小数点演算回数（FLOPs）で揃えて比較する。
 
 - **2024-09 · [OLMoE: Open Mixture-of-Experts Language Models](2024-2409.02060-olmoe-open-mixture-of-experts-language-models.md)**  
@@ -3709,6 +3713,10 @@
 - **2024-11 · [Layer Pruning With Consensus: A Triple-Win Solution](2024-2411.14345-layer-pruning-with-consensus-a-triple-win-solution.md)**  
   実装：[✓](https://github.com/CarolinaTavaresDuarte/Consensus-Layer-Pruning/) ・ リポジトリ内被引用：0  
   複数の類似度指標の順位を合議して、除いても特徴表現が最も変わらない層を繰り返し削除する層枝刈りで、演算を最大78.8パーセント減らしながら精度と敵対的頑健性を保つ方式。
+
+- **2024-11 · [KBM: Delineating Knowledge Boundary for Adaptive Retrieval in Large Language Models](2024-2411.06207-kbm-delineating-knowledge-boundary-for-adaptive-retrieval-in-large-langu.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  サンプリング正答率とエントロピー確実性から生成したソフトラベルで既知／未知境界を学習したKBMにより不要なRAG検索起動を13.5〜32.5%削減しつつ全検索同等のQA精度を維持する適応検索手法を提案した。
 
 - **2024-11 · [Interactions Across Blocks in Post-Training Quantization of Large Language Models](2024-2411.03934-interactions-across-blocks-in-post-training-quantization-of-large-langua.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

@@ -29,7 +29,7 @@ Include inference-time methods whose primary mechanism schedules, selects, branc
 この系統は複数論文からなる明確な近傍クラスタとしてDiscoveryの昇格ゲートを通過した。単一論文だけを理由に細分化せず、上記の分類境界を維持する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（50本）
+## 自動生成の論文一覧（51本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/22-diffusion-decoding-efficiency/)
 
@@ -187,6 +187,10 @@ Include inference-time methods whose primary mechanism schedules, selects, branc
 - **2026-03 · [Locally Coherent Parallel Decoding in Diffusion Language Models](2026-2603.20216-locally-coherent-parallel-decoding-in-diffusion-language-models.md)**  
   実装：[✓](https://github.com/IBM/coherent-diffusion-local-autoregression) ・ リポジトリ内被引用：0  
   マスク拡散型の言語モデル（DLM）は、未確定トークンを一度に複数予測して反復的に確定できる。Dream-Coder-Instruct-7BとQwen3-0.6Bの組合せでは、HumanEvalのコード抽出失敗率が、1反復に8トークン確定する条件で基準DLMの70%からCoDiLAの16%へ低下した。
+
+- **2026-03 · [Diffusion Language Models Are Natively Length-Aware](2026-2603.06123-diffusion-language-models-are-natively-length-aware.md)**  
+  実装：[✓](https://github.com/VittorioRossi/smartcrop) ・ リポジトリ内被引用：0  
+  拡散言語モデルの初回順伝播におけるEoSロジットから累積終了確率を算出し、生成開始前にキャンバス長を動的切り詰めして総FLOPsを46〜98%削減しつつ精度維持・改善を実現するSmartCropを提案した。
 
 - **2026-03 · [Beyond Scattered Acceptance: Fast and Coherent Inference for DLMs via Longest Stable Prefixes](2026-2603.05454-beyond-scattered-acceptance-fast-and-coherent-inference-for-dlms-via-lon.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

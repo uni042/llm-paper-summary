@@ -5,7 +5,7 @@ MoEの大部分を占めるexpert重みを**低bit化、pruning、precision切�
 単にモデルを小さくするだけでなく、routing結果を崩さないこと、頻繁に使うexpertへ高い精度を残すこと、実際のGPU kernelで速くなるbit配置を選ぶことも重要な評価軸となる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（49本）
+## 自動生成の論文一覧（50本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/06-moe-quantization-compression/)
 
@@ -75,6 +75,10 @@ MoEの大部分を占めるexpert重みを**低bit化、pruning、precision切�
   専門家を丸ごと削除する従来方式では、重要度が高いと判定された専門家の内部にも残る冗長チャネルを見逃し、逆に頻度の低い専門家を全削除すると一部の入力に必要な能力を失う。著者らはDeepSeekとQwenの複数の混合専門家モデルを対象に、構造的枝刈り（structural 枝刈り）50%単独と、25%枝刈りに4ビット量子化を重ねた構成を比較した。
 
 ### 直近12か月・未被引用（2026-01〜2026-12）
+
+- **2026-12 · [APRO-MoE: Adaptive Precision Offloading for Efficient SSD-backed MoE Serving](2026-2612.16084-apro-moe-adaptive-precision-offloading-for-efficient-ssd-backed-moe-serv.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  全MoEエキスパートの低精度ベースをメモリ常駐させてSSD読出しを差分精度昇格のみに限定し、ゲート重み蓄積で高精度集合を選ぶことで16並列出力スループットを最大19.75倍高速化したAPRO-MoEを提案した。
 
 - **2026-11 · [RTAQ: Reasoning Termination Aware Quantization for Mixture of Experts Architectures](2026-2611.37751-rtaq-reasoning-termination-aware-quantization-for-mixture-of-experts-arc.md)**  
   実装：[✓](https://github.com/kaist-flexml-lab/RTAQ) ・ リポジトリ内被引用：0  
