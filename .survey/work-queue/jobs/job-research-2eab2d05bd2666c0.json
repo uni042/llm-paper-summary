@@ -35,10 +35,15 @@
   "selection_reason": "BraidKV splits KV blocks across HBM, DRAM, and SSD by per-request loading-time budgets under layerwise overlap to eliminate GPU stalls in agentic serving.",
   "semantic_scholar_id": "969ff64d096ae701122a2fcc60eae060b957525c",
   "source_url": "https://arxiv.org/abs/2612.16196",
-  "status": "ready",
+  "status": "superseded",
   "title": "BraidKV: Bandwidth-Demand-Aware KV Cache Placement for Agentic LLM Serving",
   "type": "research",
   "venue": null,
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-13T22:53:13+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/07-kv-cache-optimization-compression/2026-2612.16196-braidkv-bandwidth-demand-aware-kv-cache-placement-for-agentic-llm-servin.md",
+  "represented_canonical_id": "arXiv:2612.16196",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

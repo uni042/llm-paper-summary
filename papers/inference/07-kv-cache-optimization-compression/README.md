@@ -16,7 +16,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 方向は異なるが、いずれも**KV cacheがdecode時のmemory容量やmemory bandwidthのボトルネックになることを直接緩和する**研究として扱う。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（800本）
+## 自動生成の論文一覧（802本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/07-kv-cache-optimization-compression/)
 
@@ -1119,6 +1119,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
   実装：[✓](https://github.com/intel-samples/AACL-2026-Greedy-Hadamard-Alignment-Quantization) ・ リポジトリ内被引用：0  
   キャリブレーション代表ベクトルに対する再配置不等式ベースの解析的アライメントと貪欲探索により、学習不要でアダマール変換前処理の符号・置換行列を最適化する手法。
 
+- **2026-12 · [KVCC: Compiling KV Cache Optimizations into Production Inference Engines](2026-2612.16243-kvcc-compiling-kv-cache-optimizations-into-production-inference-engines.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  KVキャッシュ最適化を少数の基本演算の合成として表し、エンジンごとに演算を一度だけプラグイン実装することで、手法をエンジン無改造で本番基盤へ載せるコンパイラ系。14手法が手書き統合の22から631分の1のコード量で同等以上の性能を出し、未統合だった手法も最大3.3倍の出力スループットを得た。
+
 - **2026-12 · [GALA: Global Amortized Latent Attention for KV Cache Compression](2026-2612.10105-gala-global-amortized-latent-attention-for-kv-cache-compression.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   ループ型MoEモデルの全Full-注意機構訪問を単一FP8グローバル基底＋量子化条件付き段階残差へ償却分解し、量子化エキスパート完全凍結のままFP8 KVを8.0倍圧縮（2.25 KiB/tok）して99.1%精度を保つ「GALA」。
@@ -1134,6 +1138,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2026-12 · [CARVE: Efficient Cache-Fused RAG with Task-Aware Recomputation and KV-Scaling](2026-2612.01288-carve-efficient-cache-fused-rag-with-task-aware-recomputation-and-kv-sca.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   RAGのKVキャッシュ再利用で失われるチャンク間相互作用を、固有表現グラフで選んだチャンクペア単位で修復し、再利用側のVALUEベクトルへ位置依存のスケーリングを掛けて誤答誘導を抑えることで、同等の再計算率のトークン単位修復よりF1を平均4.1ポイント高め、フルプリフィル比でTTFTを最大62.31倍短縮した。
+
+- **2026-12 · [BraidKV: Bandwidth-Demand-Aware KV Cache Placement for Agentic LLM Serving](2026-2612.16196-braidkv-bandwidth-demand-aware-kv-cache-placement-for-agentic-llm-servin.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  再利用の近さではなく、各リクエストがKVを読み込む速さの需要で階層配置を決める方式。ツール種別から次ターンの計算時間を予測してロード予算を作り、予算内で高速階層の占有が最小になる分割配置と、待ち増加が最小のブロックの追い出し、書き戻しまで重ねる全パイプライン化ロードで、エージェント型サービングのGPU待ちを最大90.7パーセント減らす。
 
 - **2026-12 · [BiTonic: Unlocking NVFP4 KV Cache for Long-Context LLM Decoding on FP8 Tensor Cores](2026-2612.13790-bitonic-unlocking-nvfp4-kv-cache-for-long-context-llm-decoding-on-fp8-te.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

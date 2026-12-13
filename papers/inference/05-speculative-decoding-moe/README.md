@@ -5,7 +5,7 @@ Speculative decodingで1回のtarget LLM実行から複数tokenを確定し、�
 MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexpert数や重み転送量も増えやすいため、受理されそうなdraftだけを選ぶ、必要expertを先読みする、GPU常駐expertを優先する等の研究も含める。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（545本）
+## 自動生成の論文一覧（546本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/05-speculative-decoding-moe/)
 
@@ -763,6 +763,10 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
 - **2026-12 · [Prompt-Based Speculative Decoding for Grammatical Error Correction](2026-2612.01605-prompt-based-speculative-decoding-for-grammatical-error-correction.md)**  
   実装：[✓](https://github.com/richardxoldman/gec-speculative-decoding) ・ リポジトリ内被引用：0  
   文法誤り訂正向けに、入力文自体をドラフト源とするプロンプトベース投機的デコードをバッチサービング条件で系統評価し、最長マッチの同点を推定原稿位置への近さで解くPAN-SDを提案した研究。バッチ1で最大12.24倍の高速化、ドラフトモデル方式は60構成中53構成で自己回帰より低速という結果を示し、利得が編集率とバッチサイズで決まることを明らかにした。
+
+- **2026-12 · [Outlier-Preserved Quantization for Speculative Decoding](2026-2612.16478-outlier-preserved-quantization-for-speculative-decoding.md)**  
+  実装：[✓](https://github.com/whucs21Mzy/OPQSpec) ・ リポジトリ内被引用：0  
+  ドラフトの量子化を困惑度ではなくターゲットへの受理で評価し直し、活性値の大きな応答を守る再構成、特徴方向、チャネル分布の3成分スコアで副層ごとに混合精度を割り当てる方式。事前検証の窓でドラフトと検証を重ねて棄却時の無駄も削り、自己回帰比で最大6.06倍の高速化と受理トークンの増加を両立させる。
 
 - **2026-12 · [Native Draft Architectures for Speculative Decoding in the Coding Era](2026-2612.05048-native-draft-architectures-for-speculative-decoding-in-the-coding-era.md)**  
   実装：[✓](https://github.com/Hoyant-Su/Spancast) ・ リポジトリ内被引用：0  

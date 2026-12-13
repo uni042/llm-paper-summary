@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "710e2bf279bdf5c678b4ff9b4de2f6cb15f3931a",
+  "base_commit": "b8f61c6c3547bf9b1135585f27ee3a1ea255e038",
   "last_full_scan_at": "2026-12-11T04:16:13+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -2747,6 +2747,9 @@
     "2026-2612.15197-unifiedkv-cross-phase-kv-pooling-for-disaggregated-sparse-llm-serving.json",
     "2026-2612.16084-apro-moe-adaptive-precision-offloading-for-efficient-ssd-backed-moe-serv.json",
     "2026-2612.16088-alcor-cpu-assisted-hot-expert-load-balancing-for-distributed-moe-inferen.json",
+    "2026-2612.16196-braidkv-bandwidth-demand-aware-kv-cache-placement-for-agentic-llm-serving.json",
+    "2026-2612.16243-kvcc-compiling-kv-cache-optimizations-into-production-inference-engines.json",
+    "2026-2612.16478-outlier-preserved-quantization-for-speculative-decoding.json",
     "2026-2612.16928-dual-column-tensor-parallelism-for-moe-inference.json",
     "2026-2612.17137-latency-tolerant-integration-of-high-bandwidth-flash-for-capacity-intens.json",
     "2026-2b611e85a822-layer-wise-heterogeneity-guided-heterogeneous-pruning-an-llm-compression-method.json",
@@ -65411,6 +65414,33 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2612.16196": {
+      "order": [
+        "2026-12-13T22:50:06+00:00",
+        "2026-2612.16196-braidkv-bandwidth-demand-aware-kv-cache-placement-for-agentic-llm-serving.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.16243": {
+      "order": [
+        "2026-12-13T22:50:09+00:00",
+        "2026-2612.16243-kvcc-compiling-kv-cache-optimizations-into-production-inference-engines.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.16478": {
+      "order": [
+        "2026-12-13T22:50:13+00:00",
+        "2026-2612.16478-outlier-preserved-quantization-for-speculative-decoding.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -82033,6 +82063,15 @@
     ],
     "arxiv:2612.03406": [
       "papers/inference/19-inference-evaluation-benchmarking/2026-2612.03406-mab-sparse-accelerating-mllm-prefill-via-modality-aware-balanced-n-m-act.md"
+    ],
+    "arxiv:2612.16196": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2612.16196-braidkv-bandwidth-demand-aware-kv-cache-placement-for-agentic-llm-servin.md"
+    ],
+    "arxiv:2612.16243": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2612.16243-kvcc-compiling-kv-cache-optimizations-into-production-inference-engines.md"
+    ],
+    "arxiv:2612.16478": [
+      "papers/inference/05-speculative-decoding-moe/2026-2612.16478-outlier-preserved-quantization-for-speculative-decoding.md"
     ]
   }
 }
