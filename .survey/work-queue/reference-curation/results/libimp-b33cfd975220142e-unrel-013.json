@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b33cfd975220142e-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2505.05063",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2505.05063",
+    "identity_tokens": [
+      "arXiv:2505.05063"
+    ],
+    "reason": "ヒンディー語混じり等のコード混合プロンプトでコード生成性能の低下を測るCodeMixBenchは多言語プロンプトに対する能力ベンチマークであり、推論システムへの貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-13T08:12:23+00:00",
+    "last_checked_at": "2026-12-13T08:12:23+00:00",
+    "linked_from": [],
+    "title": "CodeMixBench: Evaluating Large Language Models on Code Generation with Code-Mixed Prompts"
+  },
+  "processed_at": "2026-12-13T08:12:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b33cfd975220",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

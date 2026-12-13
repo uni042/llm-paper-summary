@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f7945ce699db67ac-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/icca56443.2022.10039545",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/icca56443.2022.10039545",
+    "identity_tokens": [
+      "DOI:10.1109/icca56443.2022.10039545"
+    ],
+    "reason": "深層学習によるテキスト生成の歴史をCNN・RNN・GAN・Transformerの流れで概説する入門的総説であり、推論システムの実行機構に関する提案はないためunrelatedとした。",
+    "first_checked_at": "2026-12-13T08:12:25+00:00",
+    "last_checked_at": "2026-12-13T08:12:25+00:00",
+    "linked_from": [],
+    "title": "A Brief History of Deep Learning-Based Text Generation"
+  },
+  "processed_at": "2026-12-13T08:12:25+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f7945ce699db",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

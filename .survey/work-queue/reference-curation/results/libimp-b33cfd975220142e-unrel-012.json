@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b33cfd975220142e-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2407.01461",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2407.01461",
+    "identity_tokens": [
+      "arXiv:2407.01461"
+    ],
+    "reason": "軽量なクエリ精緻化モデルを強化学習で訓練しユーザプロンプトをLLM入力前に書き換える枠組みであり、狙いは応答品質とジェイルブレイク頑健性で推論実行の効率化ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-13T08:12:23+00:00",
+    "last_checked_at": "2026-12-13T08:12:23+00:00",
+    "linked_from": [],
+    "title": "Enhancing the Capability and Robustness of Large Language Models through Reinforcement Learning-Driven Query Refinement"
+  },
+  "processed_at": "2026-12-13T08:12:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b33cfd975220",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c6a49e4141be4059-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2511.17840",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2511.17840",
+    "identity_tokens": [
+      "arXiv:2511.17840"
+    ],
+    "reason": "隠れ空間をグレーディングし記号演算を型付き射として内部化するGraded Transformerの理論的定式化であり、軽量な健全性確認に留まり推論実行の効率化の実測はないためunrelatedとした。",
+    "first_checked_at": "2026-12-13T08:12:23+00:00",
+    "last_checked_at": "2026-12-13T08:12:23+00:00",
+    "linked_from": [],
+    "title": "Internalizing Tools as Morphisms in Graded Transformers"
+  },
+  "processed_at": "2026-12-13T08:12:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c6a49e4141be",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

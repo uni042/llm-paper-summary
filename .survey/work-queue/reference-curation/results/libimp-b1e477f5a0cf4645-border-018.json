@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b1e477f5a0cf4645-border-018",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2509.23166",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2509.23166",
+    "identity_tokens": [
+      "arXiv:2509.23166"
+    ],
+    "reason": "T2PAM／ROSAは進行中の多ターン対話のユーザーフィードバックを報酬として少数のパラメータをテスト時に更新し自己修正する軽量適応アルゴリズムであり、推論時適応という接点はあるが、目的は選好整合と応答品質であり推論効率やサービング機構の評価は要旨に示されていないため。",
+    "first_checked_at": "2026-12-13T08:12:22+00:00",
+    "last_checked_at": "2026-12-13T08:12:22+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Test-Time Policy Adaptation for Enhanced Multi-Turn Interactions with LLMs"
+  },
+  "processed_at": "2026-12-13T08:12:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b1e477f5a0cf",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

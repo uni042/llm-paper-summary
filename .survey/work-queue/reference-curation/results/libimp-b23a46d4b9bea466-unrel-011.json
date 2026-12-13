@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b23a46d4b9bea466-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2312.13876",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2312.13876",
+    "identity_tokens": [
+      "arXiv:2312.13876"
+    ],
+    "reason": "データ中の重要洞察をフラグとしてLLMエージェントに発見させるCapture the Flag型の評価と販売データでの概念実証であり、データ分析応用の能力検討で推論基盤とは無関係なためunrelatedとした。",
+    "first_checked_at": "2026-12-13T08:12:22+00:00",
+    "last_checked_at": "2026-12-13T08:12:22+00:00",
+    "linked_from": [],
+    "title": "Capture the Flag: Uncovering Data Insights with Large Language Models"
+  },
+  "processed_at": "2026-12-13T08:12:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b23a46d4b9be",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

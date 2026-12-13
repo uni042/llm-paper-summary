@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f7945ce699db67ac-border-017",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2502.15021",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2502.15021",
+    "identity_tokens": [
+      "arXiv:2502.15021"
+    ],
+    "reason": "パッチトークン幅を削り単一の幅広Jumboトークンと共有FFNで容量を補うことで plain ViT を高速化しスループットを保つ手法であり、トークン削減の考えは推論効率と関わるが対象は画像ViTに限られるためborderlineとした。",
+    "first_checked_at": "2026-12-13T08:12:25+00:00",
+    "last_checked_at": "2026-12-13T08:12:25+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Thicker and Quicker: A Jumbo Token for Fast Plain Vision Transformers"
+  },
+  "processed_at": "2026-12-13T08:12:25+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f7945ce699db",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b1e477f5a0cf4645-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2507.22912",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2507.22912",
+    "identity_tokens": [
+      "arXiv:2507.22912"
+    ],
+    "reason": "ModernBERTの微調整と半教師ありアンサンブルでダークウェブやTelegram等の違法市場コンテンツを検出・分類する階層分類枠組みであり、対象は違法市場監視という応用であって推論システムへの貢献は要旨に示されていないため。",
+    "first_checked_at": "2026-12-13T08:12:22+00:00",
+    "last_checked_at": "2026-12-13T08:12:22+00:00",
+    "linked_from": [],
+    "title": "A Language Model-Driven Semi-Supervised Ensemble Framework for Illicit Market Detection Across Deep/Dark Web and Social Platforms"
+  },
+  "processed_at": "2026-12-13T08:12:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b1e477f5a0cf",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

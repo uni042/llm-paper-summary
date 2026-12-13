@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b1e477f5a0cf4645-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2504.00613",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2504.00613",
+    "identity_tokens": [
+      "arXiv:2504.00613"
+    ],
+    "reason": "FunSearch型のLLM誘導進化探索で削除訂正符号の構成関数を発見しVT符号の最適性を証明した研究であり、サンプリングへの計算配分の知見は副次的で、対象は符号理論の構成問題であって推論システムではないため。",
+    "first_checked_at": "2026-12-13T08:12:22+00:00",
+    "last_checked_at": "2026-12-13T08:12:22+00:00",
+    "linked_from": [],
+    "title": "LLM-Guided Search for Deletion-Correcting Codes"
+  },
+  "processed_at": "2026-12-13T08:12:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b1e477f5a0cf",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

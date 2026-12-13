@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b23a46d4b9bea466-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/iscas58744.2024.10558086",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/iscas58744.2024.10558086",
+    "identity_tokens": [
+      "DOI:10.1109/iscas58744.2024.10558086"
+    ],
+    "reason": "指数演算と除算を不要にするSquaremaxとLUTなし16ビット固定小数点のVLSI実装でSoftmaxの速度・面積・電力を大きく改善する設計は注意機構の基礎演算のハードウェア化に関わるが、評価は汎用深層学習モデルでありLLM推論ワークロードでの検証はないためborderlineとした。",
+    "first_checked_at": "2026-12-13T08:12:22+00:00",
+    "last_checked_at": "2026-12-13T08:12:22+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "A Hardware-Friendly Alternative to Softmax Function and Its Efficient VLSI Implementation for Deep Learning Applications"
+  },
+  "processed_at": "2026-12-13T08:12:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b23a46d4b9be",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b1e477f5a0cf4645-border-013",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2505.22072",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2505.22072",
+    "identity_tokens": [
+      "arXiv:2505.22072"
+    ],
+    "reason": "構音障害音声認識向けに話者依存ルーティングパラメータをオンザフライで予測してMoEアダプタ専門家を動的合成し、バッチ適応比でRTF最大7倍の高速化を示しているが、対象は音声基盤モデルの話者適応でありLLMのMoE推論サービングへの適用は要旨に示されていないため。",
+    "first_checked_at": "2026-12-13T08:12:22+00:00",
+    "last_checked_at": "2026-12-13T08:12:22+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "On-the-fly Routing for Zero-shot MoE Speaker Adaptation of Speech Foundation Models for Dysarthric Speech Recognition"
+  },
+  "processed_at": "2026-12-13T08:12:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b1e477f5a0cf",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

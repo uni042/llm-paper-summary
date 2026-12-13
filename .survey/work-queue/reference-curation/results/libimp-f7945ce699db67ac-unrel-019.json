@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f7945ce699db67ac-unrel-019",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2505.24217",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2505.24217",
+    "identity_tokens": [
+      "arXiv:2505.24217"
+    ],
+    "reason": "推論過程をPython風の半構造化表記で出力させ自動監査可能にするSSRMは推論トレースの忠実性と監査の研究であり、実行効率やサービングへの貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-13T08:12:25+00:00",
+    "last_checked_at": "2026-12-13T08:12:25+00:00",
+    "linked_from": [],
+    "title": "Semi-structured LLM Reasoners Can Be Rigorously Audited"
+  },
+  "processed_at": "2026-12-13T08:12:25+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f7945ce699db",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
