@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-12-14 03:03:53 JST**
+> 自動生成: **2026-12-14 03:12:43 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -13,8 +13,8 @@
 |---|---:|
 | 収録候補論文数 | **2287** |
 | 未claim Research job | **2287** |
-| 直近24hのResearch処理完了 | **11** |
-| 最終Research処理完了 | **12-14 02:55:00 JST** |
+| 直近24hのResearch処理完了 | **12** |
+| 最終Research処理完了 | **12-14 03:05:00 JST** |
 | 最終Discovery探索完了 | **12-14 02:45:26 JST** |
 | 整合性異常 | **0** |
 
@@ -116,7 +116,7 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **12-13 19:20:02 JST（7時間43分前）** |
+| 最終maintenance完了 | **12-13 19:20:02 JST（7時間52分前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |
@@ -136,16 +136,16 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | 指標 | 現在値 |
 |---|---:|
-| 直近6hのResearch完了 | **5** |
+| 直近6hのResearch完了 | **10** |
 | 直近6hのDiscovery run | **54** |
 | 直近6hのDiscovery本文確認・分類 | **978** |
-| 最終Research完了 | **12-14 02:55:00 JST** |
+| 最終Research完了 | **12-14 03:05:00 JST** |
 | 最終Discovery完了 | **12-14 02:45:26 JST** |
 
 ### 最新Library-first run
 
-- Research: **12-14 02:55:00 JST** / worker — / run antigravity-20261214-0235-r01 / 成果 **5件**
-  - evidence: .survey/import-inbox/results/research/2026-2610.23086-pairsight-characterizing-and-predicting-operator-level-interference-in-g.json
+- Research: **12-14 03:05:00 JST** / worker — / run antigravity-20261214-0235-r01 / 成果 **10件**
+  - evidence: .survey/import-inbox/results/research/2026-2611.09700-attend-at-the-right-resolution-head-adaptive-sparse-attention-via-query.json
 - Discovery: **12-14 02:45:26 JST** / worker antigravity-local / run antigravity-20261214-0235-r01::chunk-0001-of-0004
   - 本文確認・分類 **20件** / accept **17件** / unrelated+borderline **3件**
   - evidence: .survey/import-inbox/results/discovery/discovery-20261214-0235-antigravity-r01--chunk-0001-of-0004.json
