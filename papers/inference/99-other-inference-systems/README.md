@@ -92,6 +92,10 @@
   実装：[✓](https://github.com/Tyrion58/T3D) ・ リポジトリ内被引用：3  
   これに対しマスク拡散言語モデル（Masked Diffusion Language モデル、MDLM）は、複数位置のマスクを並列に予測し、繰り返し修正して文章を完成させる。動的復号を組み合わせた一部条件では、GSM8Kの正答率を10.8ポイント改善しながら処理量を1.45倍にする実測結果も報告されている。
 
+- **2026-02 · [From Exact Hits to Close Enough: Semantic Caching for LLM Embeddings](2026-2603.03301-from-exact-hits-to-close-enough-semantic-caching-for-llm-embeddings.md)**  
+  実装：[✓](https://github.com/dbiton/SemanticCaching) ・ リポジトリ内被引用：3  
+  意味キャッシュの最適なオフライン置換は計算が困難であることを最大被覆問題への帰着で示し、被覆量や次のヒットで貪欲に選ぶ近似方針三種と、近傍ベクトルへ頻度を確率的に配るオンライン方針を九種のワークロードで比べ、頻度系の強さとオフラインとの大きな差を明らかにした。
+
 - **2026-02 · [ATTS: Asynchronous Test-Time Scaling via Conformal Prediction](2026-2509.15148-atts-asynchronous-test-time-scaling-via-conformal-prediction.md)**  
   実装：[✓](https://github.com/menik1126/Asynchronous-Test-Time-Scaling) ・ リポジトリ内被引用：3  
   下書きと対象モデルの検証を適合予測の検定として組み直して非同期化し、拡大推論を最大五六・七倍速く、処理量を四・一四倍にし、精度の損失なく棄却率を制御したと報告した。
@@ -211,10 +215,6 @@
 - **2026-02 · [Improving Sampling for Masked Diffusion Models via Information Gain](2026-2602.18176-improving-sampling-for-masked-diffusion-models-via-information-gain.md)**  
   実装：[✓](https://github.com/yks23/Information-Gain-Sampler) ・ リポジトリ内被引用：2  
   モデルの再学習を要しない復号時のアルゴリズムである。Dream-7B-Instructで数学・コード・計画の6課題を評価した原著表2では、復号率K=2の平均正解率が53.4%、K=1で62.0%となる。
-
-- **2026-02 · [From Exact Hits to Close Enough: Semantic Caching for LLM Embeddings](2026-2603.03301-from-exact-hits-to-close-enough-semantic-caching-for-llm-embeddings.md)**  
-  実装：[✓](https://github.com/dbiton/SemanticCaching) ・ リポジトリ内被引用：2  
-  意味キャッシュの最適なオフライン置換は計算が困難であることを最大被覆問題への帰着で示し、被覆量や次のヒットで貪欲に選ぶ近似方針三種と、近傍ベクトルへ頻度を確率的に配るオンライン方針を九種のワークロードで比べ、頻度系の強さとオフラインとの大きな差を明らかにした。
 
 - **2026-02 · [Conformal Thinking: Risk Control for Reasoning on a Compute Budget](2026-2602.03814-conformal-thinking-risk-control-for-reasoning-on-a-compute-budget.md)**  
   実装：[✓](https://github.com/xidulu/reasoning_risk_control/) ・ リポジトリ内被引用：2  
@@ -3913,7 +3913,7 @@
   大規模言語モデルの回転位置埋め込み（Rotary Position Embedding、RoPE）は、クエリとキーを位置に応じた角度だけ回転し、両者の内積が相対位置を反映するように設計される。128Kまでのパスキー検索では7B・13Bとも平均正答率99.4%を報告する。
 
 - **2023-10 · [Ring Attention with Blockwise Transformers for Near-Infinite Context](2023-2310.01889-ring-attention-blockwise-transformers.md)**  
-  実装：[✓](https://github.com/lhao499/llm_large_context) ・ リポジトリ内被引用：136  
+  実装：[✓](https://github.com/lhao499/llm_large_context) ・ リポジトリ内被引用：137  
   キー・値ブロックをリング転送しながらブロック注意計算を重畳し、系列長に依存しない活性化メモリで最大文脈長をデバイス数に比例して拡張する分散注意方式。
 
 - **2023-04 · [Learning to Compress Prompts with Gist Tokens](2023-2304.08467-learning-to-compress-prompts-with-gist-tokens.md)**  
@@ -4257,7 +4257,7 @@
 ### 8年前（2019-01〜2019-12）
 
 - **2019-09 · [Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism](2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md)**  
-  実装：[✓](https://github.com/NVIDIA/Megatron-LM) ・ リポジトリ内被引用：432  
+  実装：[✓](https://github.com/NVIDIA/Megatron-LM) ・ リポジトリ内被引用：433  
   この論文の対象は、巨大な言語モデルの学習時に、モデル重み・勾配・最適化器状態が単一GPUのメモリに収まらない問題である。従来のモデル全体を別の言語や専用コンパイラで書き直す方法とは異なり、PyTorchの既存Transformer実装へ少数の集約通信を挿入する設計である。
 
 - **2019-04 · [Mask-Predict: Parallel Decoding of Conditional Masked Language Models](2019-1904.09324-mask-predict-parallel-decoding-of-conditional-masked-language-models.md)**  

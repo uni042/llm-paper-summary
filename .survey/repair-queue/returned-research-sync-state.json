@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "8fc2c76f532ffa21513fa8823ef8e7846ad8ebf0",
+  "base_commit": "ac69a43650fa5936eb7319cdbf9ca978b577910e",
   "last_full_scan_at": "2026-12-11T04:16:13+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -2105,6 +2105,7 @@
     "2026-2610.22985-prism-attention-proposal-refined-index-sharing-mechanism-for-efficient-llms-inference.json",
     "2026-2610.23006-efficient-cpu-gpu-collaborative-moe-inference-via-adaptive-expert-assignment.json",
     "2026-2610.23056-thought-blocks-non-autoregressive-latent-communication-for-multi-agent-systems-via-trajectory-to-state-compilation.json",
+    "2026-2610.23086-pairsight-characterizing-and-predicting-operator-level-interference-in-g.json",
     "2026-2610.23324-catchup-depth-aware-re-admission-of-visual-tokens-for-efficient-large-vision-language-models.json",
     "2026-2610.23455-hydrallm-adaptive-width-slicing-for-elastic-text-and-vision-language-models.json",
     "2026-2610.23503-hbfsim-a-simulator-for-exploring-hbf-in-memory-hierarchies-for-llms.json",
@@ -2151,6 +2152,7 @@
     "2026-2610.27981-adaptive-stopping-of-streamed-reasoning-for-language-model-agents.json",
     "2026-2610.28223-local-inference-of-llms-on-long-contexts-a-data-systems-perspective.json",
     "2026-2610.28355-beyond-the-point-mass-acceptance-derived-weights-and-distributional-losses-for-speculative-decoding.json",
+    "2026-2610.28385-race-rope-aligned-attention-compression-based-on-query-key-activation-en.json",
     "2026-2610.28441-stratified-sparse-attention-reducing-the-sparse-to-dense-gap-at-extreme-sparsity.json",
     "2026-2610.28537-beyond-4-bits-data-centric-post-training-quantization-and-recovery.json",
     "2026-2610.28576-the-token-energy-law-of-llm-decode-active-bytes-and-realized-time-account-for-joules-per-token.json",
@@ -2348,6 +2350,7 @@
     "2026-2611.02278-concise-9b-removing-the-slack-from-a-reasoning-model-s-thinking.json",
     "2026-2611.02297-factorspec-serving-exact-relational-constraints-as-speculative-drafts.json",
     "2026-2611.02401-accelerating-llm-decoding-with-in-dram-parallelism.json",
+    "2026-2611.02498-semantic-caches-for-llm-web-services-leave-their-error-budget-unspent.json",
     "2026-2611.02508-attentionindex-accelerating-learned-sparse-attention-with-a-causal-inverted-file-index.json",
     "2026-2611.02543-when-cache-pressure-becomes-a-trap-metastability-in-agent-serving.json",
     "2026-2611.02583-basiskv-value-latents-for-communication-and-key-routing.json",
@@ -2402,6 +2405,7 @@
     "2026-2611.07025-lowram-low-rank-keys-and-amortised-values-for-composable-kv-cache-compression-at-test-time.json",
     "2026-2611.07149-fastafd-when-does-attention-ffn-disaggregation-pay-on-rack-scale-nvlink.json",
     "2026-2611.07211-not-all-loops-cost-the-same-phase-dependent-depth-for-serving-looped-transformers.json",
+    "2026-2611.07217-tilequant-tile-as-the-precision-allocation-unit-for-llm-mixed-precision.json",
     "2026-2611.07232-recursive-sparse-attention-million-token-length-extrapolation-at-logarithmic-cost.json",
     "2026-2611.07256-triattention-unified-sparse-mixed-precision-attention-for-long-context-llm-inference.json",
     "2026-2611.07263-hyflash-a-prefix-memory-prior-for-on-device-speculative-decoding.json",
@@ -2459,6 +2463,7 @@
     "2026-2611.13176-shadowprefill-keeping-your-next-model-warm-for-per-step-model-routing-in-agentic-llm-serving.json",
     "2026-2611.13188-one-sided-expert-parallel-all-to-all-for-mixture-of-experts-inference-over-nvlink.json",
     "2026-2611.13209-aroute-task-aligned-batch-and-streaming-model-routing.json",
+    "2026-2611.13293-decode-token-parallelism-memory-efficient-distributed-attention-parallel.json",
     "2026-2611.13378-looping-deeper-without-growing-the-kv-cache-recurrent-depth-for-causal-encoder-decoders.json",
     "2026-2611.13412-bursts-that-outlast-themselves-persistent-degradation-in-prefix-cached-agent-serving.json",
     "2026-2611.13413-placing-llm-lookup-tables-by-per-layer-prefetch-deadlines.json",
@@ -65110,6 +65115,51 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2610.23086": {
+      "order": [
+        "2026-12-13T17:48:32+00:00",
+        "2026-2610.23086-pairsight-characterizing-and-predicting-operator-level-interference-in-g.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2610.28385": {
+      "order": [
+        "2026-12-13T17:48:33+00:00",
+        "2026-2610.28385-race-rope-aligned-attention-compression-based-on-query-key-activation-en.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.02498": {
+      "order": [
+        "2026-12-13T17:48:35+00:00",
+        "2026-2611.02498-semantic-caches-for-llm-web-services-leave-their-error-budget-unspent.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.07217": {
+      "order": [
+        "2026-12-13T17:48:37+00:00",
+        "2026-2611.07217-tilequant-tile-as-the-precision-allocation-unit-for-llm-mixed-precision.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.13293": {
+      "order": [
+        "2026-12-13T17:48:39+00:00",
+        "2026-2611.13293-decode-token-parallelism-memory-efficient-distributed-attention-parallel.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -81594,6 +81644,21 @@
     "arxiv:2612.17137": [
       "papers/inference/01-offload-hierarchical-memory/2026-2612.17137-latency-tolerant-integration-of-high-bandwidth-flash-for-capacity-intens.md",
       "papers/inference/01-offload-hierarchical-memory/2026-2612.17137-latency-tolerant-integration-of-high-bandwidth-flash-for-capacity-intens.md"
+    ],
+    "arxiv:2610.23086": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2610.23086-pairsight-characterizing-and-predicting-operator-level-interference-in-g.md"
+    ],
+    "arxiv:2610.28385": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2610.28385-race-rope-aligned-attention-compression-based-on-query-key-activation-en.md"
+    ],
+    "arxiv:2611.02498": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2611.02498-semantic-caches-for-llm-web-services-leave-their-error-budget-unspent.md"
+    ],
+    "arxiv:2611.07217": [
+      "papers/inference/16-weight-quantization-compression/2026-2611.07217-tilequant-tile-as-the-precision-allocation-unit-for-llm-mixed-precision-.md"
+    ],
+    "arxiv:2611.13293": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2611.13293-decode-token-parallelism-memory-efficient-distributed-attention-parallel.md"
     ]
   }
 }

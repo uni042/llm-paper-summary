@@ -35,10 +35,15 @@
   "selection_reason": "LLM Webサービスの意味キャッシュについて、固定類似度閾値やvCacheのエントリ単位規則では誤答率予算δを使い切れていないことを示し、言い換えクラスタ横断のリスクスコアと監査付き誤差台帳で予算内再利用を最大化するSurplusを提案し、vLLMテストベッドで最高負荷時に平均レイテンシ31.59%削減を実測しているため、LLMサービングのキャッシュ機構への直接貢献としてacceptとした。",
   "semantic_scholar_id": "27b3c6e43061f045f8e56805661b963c4fdf2d79",
   "source_url": "https://arxiv.org/abs/2611.02498",
-  "status": "ready",
+  "status": "superseded",
   "title": "Semantic Caches for LLM Web Services Leave Their Error Budget Unspent",
   "type": "research",
   "venue": null,
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-13T17:50:13+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2611.02498-semantic-caches-for-llm-web-services-leave-their-error-budget-unspent.md",
+  "represented_canonical_id": "arXiv:2611.02498",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }
