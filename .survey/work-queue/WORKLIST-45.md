@@ -1,7 +1,7 @@
 # Scheduled worker :45 worklist
 
 Worker: `scheduled-chat-45`  
-Generated: `2026-12-12T23:02:44+00:00`
+Generated: `2026-12-13T03:35:11+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -128,7 +128,7 @@ ready総数: **273** / 未claim総数: **273** / このworker向け: **91**
 | 10 | 0 | 2 | 2 | SemanticScholar:ef3bc0ee35824f3b536c5214abb5d968b34c0b8f | DAG-Aware Request Scheduling for LLM Agent Workloads Under External Rate Limits |  |  | 0 | 2 | LLM Serving / Scheduling / Disaggregation | [source](https://www.semanticscholar.org/paper/ef3bc0ee35824f3b536c5214abb5d968b34c0b8f) |
 | 11 | 10 | 2 | 2 | DOI:10.1007/s13042-026-03317-9 | PLS-ZO: projected latent subspace zeroth-order optimization for parameter-efficient fine-tuning | 2026-09-29 | International Journal of Machine Learning and Cybernetics | 0 | 2 | 99-other-inference-systems | [source](https://doi.org/10.1007/s13042-026-03317-9) |
 | 12 | 0 | 2 | 2 | SemanticScholar:7bddfae1922e5821390c2ae998022f4476e7f496 | Hybrid Model Parallel and All-Reduce on Distributed GPU Clusters |  |  | 0 | 2 |  | [source](https://www.semanticscholar.org/paper/7bddfae1922e5821390c2ae998022f4476e7f496) |
-| 13 | 10 | 2 | 2 | DOI:10.1109/TMC.2025.3647623 | FedGSE: Gradient-Based Submodel Extraction for Resource-Constrained Federated Learning | 2026-06-01 | IEEE Transactions on Mobile Computing | 0 | 2 | 08-edge-on-device-llm-systems | [source](https://doi.org/10.1109/TMC.2025.3647623) |
+| 13 | 101 | 2 | 2 | arXiv:2609.30773 | Learning Natural Conversational Behavior in Tandem Speech-to-Speech Models with Randomized Guidance | 2026-09-25 | arXiv.org | 1 | 2 |  | [source](https://arxiv.org/abs/2609.30773) |
 | 14 | 1 | 2 | 2 | DOI:10.1016/j.ipm.2026.105056 | Optimizing multi-agent workflows via heterogeneous graph learning |  | Information Processing & Management | 1 | 2 |  | [source](https://doi.org/10.1016/j.ipm.2026.105056) |
 | 15 | 0 | 2 | 2 | SemanticScholar:e8cb31d548453865b8220dd93efaff74357b764b | Towards Understanding Challenges Surrounding Agentic System Design |  |  | 0 | 2 | llm-serving-scheduling-disaggregation | [source](https://www.semanticscholar.org/paper/e8cb31d548453865b8220dd93efaff74357b764b) |
 | 16 | 101 | 1 | 4 | DOI:10.1145/3801489.3806912 | WISP: Waste- and Interference-Suppressed Distributed Speculative LLM Serving at the Edge via Dynamic Drafting and SLO-Aware Batching | 2026-06-08 | Measurement and Modeling of Computer Systems | 1 | 1 |  | [source](https://doi.org/10.1145/3801489.3806912) |
@@ -143,8 +143,8 @@ ready総数: **273** / 未claim総数: **273** / このworker向け: **91**
 | 25 | 0 | 1 | 2 | SemanticScholar:87e9dcf0f567fb41663be59ab85ef0f76b25c121 | On the Design of Novel XOR-based A ! ention Mechanism for Enhanced E " iciency of Transformers |  |  | 0 | 2 |  | [source](https://www.semanticscholar.org/paper/87e9dcf0f567fb41663be59ab85ef0f76b25c121) |
 | 26 | 0 | 1 | 2 | DOI:10.2139/ssrn.4685416 | The MixGauss Attention | 2024 | Social Science Research Network | 0 | 2 | inference-systems | [source](https://doi.org/10.2139/ssrn.4685416) |
 | 27 | 101 | 1 | 2 | DOI:10.1016/j.eswa.2026.132390 | Depth-selective LoRA: Augmenting mixture-of-recursions with sparse low-rank adaptation | 2026-04-01 | Expert systems with applications | 1 | 2 |  | [source](https://doi.org/10.1016/j.eswa.2026.132390) |
-| 28 | 10 | 1 | 2 | DOI:10.1016/j.eswa.2026.133857 | Reason-aware grounding verification with calibrated rejection thresholds for privacy-aware offline Arabic-English edge RAG voice assistants on NVIDIA Jetson | 2026-08-01 | Expert systems with applications | 0 | 2 | LLM Serving / Scheduling / Disaggregation, post-training quantization / second-order compression / weight-only LLM inference | [source](https://doi.org/10.1016/j.eswa.2026.133857) |
-| 29 | 10 | 1 | 2 | arXiv:2606.30921 | Beyond Fixed Budgets: Characterizing the Inelasticity and Limitations of Tree-of-Thought Reasoning Strategies | 2026-05-19 | IEEE International Symposium on High-Performance Parallel Distributed Computing | 0 | 2 |  | [source](https://arxiv.org/abs/2606.30921) |
+| 28 | 66 | 1 | 2 | DOI:10.1109/JIOT.2025.3565688 | A Comprehensive Survey on Tiny Machine Learning for Human Behavior Analysis | 2025-08-15 | IEEE Internet of Things Journal | 66 | 2 | 08-edge-on-device-llm-systems | [source](https://doi.org/10.1109/JIOT.2025.3565688) |
+| 29 | 10 | 1 | 2 | DOI:10.1609/aaai.v40i32.39922 | Efficient Plug-and-Play Weight Refinement for Sparse Large Models | 2026-03-14 | AAAI Conference on Artificial Intelligence | 0 | 2 |  | [source](https://doi.org/10.1609/aaai.v40i32.39922) |
 | 30 | 4 | 1 | 2 | DOI:10.1117/12.3066474 | Integrated PCM-based DAC/ADC design for energy-efficient photonic computing | 2025-09-17 | NanoScience + Engineering | 4 | 2 |  | [source](https://doi.org/10.1117/12.3066474) |
 | 31 | 2 | 1 | 2 | SemanticScholar:0655f48f541cf416382af0fb65e1a4bcd9c01331 | Calibration Enhanced Decision Maker: Towards Trustworthy Sequential Decision-Making with Large Sequence Models | 2026 | Trans. Mach. Learn. Res. | 2 | 2 | state space models / selective SSM / recurrent inference / hardware-aware sequence modeling | [source](https://www.semanticscholar.org/paper/0655f48f541cf416382af0fb65e1a4bcd9c01331) |
 | 32 | 1 | 1 | 2 | SemanticScholar:0d28cdf6dcff2ff224f6e80b874d9c39ef99a899 | Optimizing Large-Scale Machine Learning over Groups | 2021 |  | 1 | 2 |  | [source](https://www.semanticscholar.org/paper/0d28cdf6dcff2ff224f6e80b874d9c39ef99a899) |

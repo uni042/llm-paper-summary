@@ -1,7 +1,7 @@
 # Scheduled worker :30 worklist
 
 Worker: `scheduled-chat-30`  
-Generated: `2026-12-12T23:02:44+00:00`
+Generated: `2026-12-13T03:35:11+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -127,8 +127,8 @@ ready総数: **273** / 未claim総数: **273** / このworker向け: **91**
 | 9 | 0 | 2 | 2 | DOI:10.1016/j.ipm.2026.105083 | Learning beneficial noise distributions to enhance the inference ability of large language models | 2027-01-01 | Information Processing &amp; Management | 0 | 2 |  | [source](https://doi.org/10.1016/j.ipm.2026.105083) |
 | 10 | 0 | 2 | 2 | SemanticScholar:5578cb258ac52f95074e980797ccd2c080910d49 | Mixture of Models: Towards Effective Domain Expert Ensemble of Large Language Models |  |  | 0 | 2 |  | [source](https://www.semanticscholar.org/paper/5578cb258ac52f95074e980797ccd2c080910d49) |
 | 11 | 104 | 2 | 2 | DOI:10.1109/TMC.2025.3635720 | SeqFedEDT: Accelerating Sequential Federated Learning on non-IID Data via Element-Wise Decoupled Training | 2026-05-01 | IEEE Transactions on Mobile Computing | 4 | 2 | SparseGPTやWandaに代表される層単位の再構成を目的とする局所枝刈りに対し、モデル全体の損失で重要度を定義する古典的な大域枝刈りを、反復スケジュールでLLM規模に耐える形へ作り替えた研究 | [source](https://doi.org/10.1109/TMC.2025.3635720) |
-| 12 | 1 | 2 | 2 | DOI:10.1109/CSCWD61410.2024.10580052 | EINS: Edge-Cloud Deep Model Inference with Network-Efficiency Schedule in Serverless | 2024-05-08 | International Conference on Computer Supported Cooperative Work in Design | 1 | 2 | 08-edge-on-device-llm-systems | [source](https://doi.org/10.1109/CSCWD61410.2024.10580052) |
-| 13 | 34 | 2 | 2 | arXiv:2407.15320 | Edge Graph Intelligence: Reciprocally Empowering Edge Networks With Graph Intelligence | 2024-07-07 | IEEE Communications Surveys and Tutorials | 34 | 2 | 08-edge-on-device-llm-systems | [source](https://arxiv.org/abs/2407.15320) |
+| 12 | 2 | 2 | 2 | DOI:10.1109/CSCWD61410.2024.10580052 | EINS: Edge-Cloud Deep Model Inference with Network-Efficiency Schedule in Serverless | 2024-05-08 | International Conference on Computer Supported Cooperative Work in Design | 2 | 2 | 08-edge-on-device-llm-systems | [source](https://doi.org/10.1109/CSCWD61410.2024.10580052) |
+| 13 | 101 | 2 | 2 | arXiv:2602.01627 | Why Does Adaptive Zeroth-Order Optimization Work? | 2026-02-02 |  | 1 | 2 | 99-other-inference-systems | [source](https://arxiv.org/abs/2602.01627) |
 | 14 | 10 | 2 | 2 | arXiv:2611.20419 | Reasoning Again with a Quarter of the Experts: Retry First, Then Train | 2026-11-16 |  | 0 | 2 | GPTQ系の重みのみ量子化と、推論モデルの長い思考過程の効率化研究の系譜に、過程レベルの失敗診断と選択的な高精度介入を持ち込んだ研究 | [source](https://arxiv.org/abs/2611.20419) |
 | 15 | 0 | 2 | 2 | SemanticScholar:db25ffd7326808c718a1813a941808de4c78ee76 | Efﬁﬁcent Language Modeling of Long-Term Dependencies | 2020 |  | 0 | 2 | sparse attention / long-context Transformer | [source](https://www.semanticscholar.org/paper/db25ffd7326808c718a1813a941808de4c78ee76) |
 | 16 | 22 | 1 | 5 | arXiv:2310.09385 | PIM-GPT: A Hybrid Process-in-Memory Accelerator for Autoregressive Transformers | 2023-10-13 | arXiv.org | 22 | 5 | Sparse Attention | [source](https://arxiv.org/abs/2310.09385) |
@@ -142,9 +142,9 @@ ready総数: **273** / 未claim総数: **273** / このworker向け: **91**
 | 24 | 0 | 1 | 2 | DOI:10.1145/3800227.3800266 | Multi-Agent Orchestration of Local LLMs for Contract Review under Resource Constraints | 2025-12-12 |  | 0 | 2 | Weight Quantization / Compression, survey-edge-llm | [source](https://doi.org/10.1145/3800227.3800266) |
 | 25 | 0 | 1 | 2 | SemanticScholar:69182d77e8306d3a1b54a31a04c3b299503139bd | Low-Width Approximations and Sparsification for Scaling Graph Transformers |  |  | 0 | 2 |  | [source](https://www.semanticscholar.org/paper/69182d77e8306d3a1b54a31a04c3b299503139bd) |
 | 26 | 1 | 1 | 2 | DOI:10.1016/j.parco.2024.103114 | FastPTM: Fast weights loading of pre-trained models for parallel inference service provisioning | 2024-10-01 | Parallel Computing | 1 | 2 | LLM Serving / Scheduling / Disaggregation, Transformer inference runtime and variable-length request batching | [source](https://doi.org/10.1016/j.parco.2024.103114) |
-| 27 | 137 | 1 | 2 | arXiv:2312.00333 | Green Edge AI: A Contemporary Survey | 2023-12-01 | Proceedings of the IEEE | 137 | 2 | 08-edge-on-device-llm-systems | [source](https://arxiv.org/abs/2312.00333) |
-| 28 | 65 | 1 | 2 | DOI:10.1109/JIOT.2025.3565688 | A Comprehensive Survey on Tiny Machine Learning for Human Behavior Analysis | 2025-08-15 | IEEE Internet of Things Journal | 65 | 2 | 08-edge-on-device-llm-systems | [source](https://doi.org/10.1109/JIOT.2025.3565688) |
-| 29 | 10 | 1 | 2 | DOI:10.1609/aaai.v40i32.39922 | Efficient Plug-and-Play Weight Refinement for Sparse Large Models | 2026-03-14 | AAAI Conference on Artificial Intelligence | 0 | 2 |  | [source](https://doi.org/10.1609/aaai.v40i32.39922) |
+| 27 | 151 | 1 | 2 | arXiv:2312.00333 | Green Edge AI: A Contemporary Survey | 2023-12-01 | Proceedings of the IEEE | 151 | 2 | 08-edge-on-device-llm-systems | [source](https://arxiv.org/abs/2312.00333) |
+| 28 | 101 | 1 | 2 | arXiv:2610.06404 | Quantifying the Stability of Multi-Step Reasoning via Error Amplification | 2026-10-05 | arXiv.org | 1 | 2 |  | [source](https://arxiv.org/abs/2610.06404) |
+| 29 | 10 | 1 | 2 | DOI:10.1016/j.sysarc.2026.104056 | Anchor-NDP: An importance-based prefix KV management framework for CXL-enabled NDP | 2026-12-01 | Journal of systems architecture | 0 | 2 | cpu-offload | [source](https://doi.org/10.1016/j.sysarc.2026.104056) |
 | 30 | 10 | 1 | 2 | arXiv:2611.29674 | DeclareViT: Decoupling Early Classification from Feature Refinement with Exit Query for Efficient ViTs | 2026-11-22 |  | 0 | 2 |  | [source](https://arxiv.org/abs/2611.29674) |
 | 31 | 4 | 1 | 2 | SemanticScholar:c81d62646806b3f198c88153252f8f9e8f906667 | When the Student Becomes the Master: Learning Better and Smaller Monolingual Models from mBERT | 2022 | International Conference on Computational Linguistics | 4 | 2 |  | [source](https://www.semanticscholar.org/paper/c81d62646806b3f198c88153252f8f9e8f906667) |
 | 32 | 2 | 1 | 2 | arXiv:2506.23149 | AlignEvoSkill: Towards Knowledge-Aware and Task-Aligned Agent Skill Evolution | 2025-06-29 |  | 2 | 2 |  | [source](https://arxiv.org/abs/2506.23149) |
