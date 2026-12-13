@@ -1,0 +1,310 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261213-freshA-r01",
+ "reference_main_sha": "eee247ebc4bb93a4153b3a6113d8b5f825a2c55a",
+ "record_count": 20,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/SDS66131.2025.00014",
+   "identity_tokens": [
+    "DOI:10.1109/SDS66131.2025.00014"
+   ],
+   "title": "Towards Sustainable AI: Evaluating Efficiency of LLMs for Coding of Diagnoses from Veterinary Health Records",
+   "reason": "獣医電子カルテのSNOMED-CTコーディング向けに小型TransformerとMambaを事前学習・微調整し、最先端ツールよりはるかに小さい計算費用で競合精度を示しMamba側の学習・推論時間も比較しており、小モデル推論の効率評価とは接するが、対象は獣医記録コーディングという特定応用における比較評価であり推論システム機構の提案ではないため。",
+   "source_url": "https://doi.org/10.1109/SDS66131.2025.00014",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-13T21:00:00+09:00",
+   "last_checked_at": "2026-12-13T21:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 256
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/TCSS.2024.3522837",
+   "identity_tokens": [
+    "DOI:10.1109/TCSS.2024.3522837"
+   ],
+   "title": "Efficient Duplicate Comment Detection for Rulemaking Agencies With Unsupervised Deep Learning: A Cost-Effective and High-Accuracy Approach",
+   "reason": "グラフ拡張深層学習の埋め込みとクラスタリングで行政ルールメイキングへの重複パブリックコメントを検出する応用研究であり、コスト効率は行政処理の文脈のものであってLLM推論システムへの貢献は要旨に示されていないため。",
+   "source_url": "https://doi.org/10.1109/TCSS.2024.3522837",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-13T21:00:00+09:00",
+   "last_checked_at": "2026-12-13T21:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 257
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1145/3774889",
+   "identity_tokens": [
+    "DOI:10.1145/3774889"
+   ],
+   "title": "False-Positive Bug Reports in Deep Learning Compilers: Stages, Root Causes, and Mitigation",
+   "reason": "TVMとOpenVINOの1,075件のIssueを分析した深層学習コンパイラの誤報バグ報告の実証研究であり、対象はバグ報告の発生段階・根本原因とLLMによる緩和の検討であって、コンパイラによる推論実行の最適化機構そのものの提案ではないため。",
+   "source_url": "https://doi.org/10.1145/3774889",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-13T21:00:00+09:00",
+   "last_checked_at": "2026-12-13T21:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 260
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1145/3774941",
+   "identity_tokens": [
+    "DOI:10.1145/3774941"
+   ],
+   "title": "Tyche: Probabilistic Selection over Encrypted Data for Generative Language Models",
+   "reason": "Tycheは暗号化したままの自己回帰生成で確率的選択を行うため、TFHE上で動作する乗算スケール累積和・ヒューリスティクス累積和・ランダム乗算argmaxの3方式を提案し精度と時間性能のトレードオフを評価しており、暗号化推論の選択ステップという推論機構への具体的な寄与はあるが、対象はFHE下のサンプリングに限られ通常のLLMサービング効率への一般化は要旨に示されていないため。",
+   "source_url": "https://doi.org/10.1145/3774941",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-13T21:00:00+09:00",
+   "last_checked_at": "2026-12-13T21:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 261
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.21437/Interspeech.2018-2195",
+   "identity_tokens": [
+    "DOI:10.21437/Interspeech.2018-2195"
+   ],
+   "title": "Conditional-Computation-Based Recurrent Neural Networks for Computationally Efficient Acoustic Modelling",
+   "reason": "条件付き計算で双方向RNNの隠れ層更新を必要なときだけ行い音響モデリングの演算量を減らす研究だが、評価対象はTIMITの音声認識であり、LLM推論の実行機構ではなく音声認識モデルの効率化であるため。",
+   "source_url": "https://doi.org/10.21437/Interspeech.2018-2195",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-13T21:00:00+09:00",
+   "last_checked_at": "2026-12-13T21:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 265
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/AICSIP65423.2025.11427294",
+   "identity_tokens": [
+    "DOI:10.1109/AICSIP65423.2025.11427294"
+   ],
+   "title": "A Method for Enhancing TCM Consultation System Based on RLAIF and MoE",
+   "reason": "DeepSeek-V3のMoEをタスク配分に使いRLAIFで安全性フィルタを行う中医学相談システムの精度評価であり、MoEは基盤モデルの利用にとどまり、対象は漢方処方等の医療相談応用であって推論システムの機構ではないため。",
+   "source_url": "https://doi.org/10.1109/AICSIP65423.2025.11427294",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-13T21:00:00+09:00",
+   "last_checked_at": "2026-12-13T21:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 341
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/EIECS67708.2025.11283197",
+   "identity_tokens": [
+    "DOI:10.1109/EIECS67708.2025.11283197"
+   ],
+   "title": "AttentionMamba: A Hybrid Model Combining Mamba and Transformer for Time Series Anomaly Detection",
+   "reason": "AttentionMambaはTransformerとMambaを組み合わせ教師なし時系列異常検知で長短依存を捉える応用モデルであり、二次計算量への言及は動機にとどまり、対象は異常検知タスクの精度であってLLM推論システムではないため。",
+   "source_url": "https://doi.org/10.1109/EIECS67708.2025.11283197",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-13T21:00:00+09:00",
+   "last_checked_at": "2026-12-13T21:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 348
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ICDSAAI65575.2025.11011581",
+   "identity_tokens": [
+    "DOI:10.1109/ICDSAAI65575.2025.11011581"
+   ],
+   "title": "Scalable Invoice Reconciliation for SMEs: Edge-Deployed LLMs in Multi-Agent Systems",
+   "reason": "中小企業の請求書照合向けにエッジ配置LLMのマルチエージェント構成を実装し、qwen2.5:32b等の成功率・実行時間・資源消費を実測して資源制約下のモデル選択を示しており、エッジ推論の配置評価とは接するが、主目的は請求書照合という業務応用であり汎用の推論機構の提案ではないため。",
+   "source_url": "https://doi.org/10.1109/ICDSAAI65575.2025.11011581",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-13T21:00:00+09:00",
+   "last_checked_at": "2026-12-13T21:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 352
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ICICDT65192.2025.11078101",
+   "identity_tokens": [
+    "DOI:10.1109/ICICDT65192.2025.11078101"
+   ],
+   "title": "Influence of Reduced Numerical Precision in Spiking Neural Network Hardware Implementation",
+   "reason": "FPGA・ASIC上のエッジ推論を想定しSNNパラメータへの学習後量子化で固定小数点・ミニフロートの語長4〜8ビットと精度の関係を定量化しており、推論向け量子化の知見とは接するが、対象はスパイキングNNのハードウェア実装でありLLM推論への適用は要旨に示されていないため。",
+   "source_url": "https://doi.org/10.1109/ICICDT65192.2025.11078101",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-13T21:00:00+09:00",
+   "last_checked_at": "2026-12-13T21:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 353
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/RADECS61970.2024.11298581",
+   "identity_tokens": [
+    "DOI:10.1109/RADECS61970.2024.11298581"
+   ],
+   "title": "MaxiMals: A Low-cost Hardening Technique for Large Vision Transformers",
+   "reason": "MaxiMalsはVision Transformerの過渡故障によるクリティカル障害を0.25%程度のオーバーヘッドで緩和する耐故障化手法であり、対象は放射線環境等での信頼性であってLLM推論の効率やサービング機構ではないため。",
+   "source_url": "https://doi.org/10.1109/RADECS61970.2024.11298581",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-13T21:00:00+09:00",
+   "last_checked_at": "2026-12-13T21:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 361
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/UV63228.2024.11189149",
+   "identity_tokens": [
+    "DOI:10.1109/UV63228.2024.11189149"
+   ],
+   "title": "Multi-Agent Knowledge Graph Question Answering Framework Based on Lightweight Large Language Model",
+   "reason": "軽量LLMエージェント群で産業知識グラフの複雑な実体同定と知識強化推論を行い冷間開始で73%の精度を示す質問応答フレームワークであり、低資源要件は応用の要求条件にとどまり推論システムの機構提案は要旨に示されていないため。",
+   "source_url": "https://doi.org/10.1109/UV63228.2024.11189149",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-13T21:00:00+09:00",
+   "last_checked_at": "2026-12-13T21:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 364
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/VTS56346.2023.10139963",
+   "identity_tokens": [
+    "DOI:10.1109/VTS56346.2023.10139963"
+   ],
+   "title": "Hybrid Binary Neural Networks: A Tutorial Review",
+   "reason": "二値ニューロンやWalsh-Hadamard変換を使うハイブリッド二値NNを概観しエッジでのエネルギー効率的判断への利用を論じるチュートリアルレビューで、モデル二値化という推論圧縮の論点とは重なるが、評価はCIFAR-10等の画像分類でありLLM推論実行への固有の機構提案ではないため。",
+   "source_url": "https://doi.org/10.1109/VTS56346.2023.10139963",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-13T21:00:00+09:00",
+   "last_checked_at": "2026-12-13T21:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 365
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1145/3764944.3764973",
+   "identity_tokens": [
+    "DOI:10.1145/3764944.3764973"
+   ],
+   "title": "Real-Time Personalization with Simple Transformers",
+   "reason": "単純なTransformerで複雑なユーザー嗜好を表現できることを示しリアルタイム個人化の最適化を高速に行う効率的アルゴリズムを開発しており、Transformer推論の実時間処理という接点はあるが、対象は推薦の個人化応用でありLLMサービングへの適用は要旨に示されていないため。",
+   "source_url": "https://doi.org/10.1145/3764944.3764973",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-13T21:00:00+09:00",
+   "last_checked_at": "2026-12-13T21:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 369
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.18653/v1/2025.realm-1.16",
+   "identity_tokens": [
+    "DOI:10.18653/v1/2025.realm-1.16"
+   ],
+   "title": "Snap Out of It: A Dual-Process Approach to Mitigating Overthinking in Language Model Reasoning",
+   "reason": "Snap-Thinkは高速な直観処理と低速な熟慮を切り替える二重過程機構とTVCによる過剰思考の検出で推論ループを断ち、精度と効率の改善を謳うが、評価はNYT Connectionsパズル上の多エージェント対話であり、生成トークン量やレイテンシ等の推論コストの定量評価は要旨に示されていないため。",
+   "source_url": "https://doi.org/10.18653/v1/2025.realm-1.16",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-13T21:00:00+09:00",
+   "last_checked_at": "2026-12-13T21:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 372
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/AFRICON66545.2025.11533824",
+   "identity_tokens": [
+    "DOI:10.1109/AFRICON66545.2025.11533824"
+   ],
+   "title": "Efficient and Rule-Compliant Edge Forecasting with Discrete Cellular Neural Networks and Answer Set Programming",
+   "reason": "離散セルラーNNとAnswer Set Programmingでマイクロコントローラ上のエッジ予測を物理規則適合に実行するデジタルツイン向け手法であり、対象は風力タービンや電池パックの状態予測であってLLM推論システムではないため。",
+   "source_url": "https://doi.org/10.1109/AFRICON66545.2025.11533824",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-13T21:00:00+09:00",
+   "last_checked_at": "2026-12-13T21:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 480
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/AIAHPC66801.2025.11290242",
+   "identity_tokens": [
+    "DOI:10.1109/AIAHPC66801.2025.11290242"
+   ],
+   "title": "RL-RAG: A Reinforcement Learning-based Retrieval Method to Enhance the Capabilities of Language Models",
+   "reason": "RL-RAGはクロスエンコーダの関連度スコアを報酬に強化学習で検索を改善しWeb検索拡張と信頼度フィルタを組み合わせるRAG品質向上手法であり、狙いは検索文書の質と生成の頑健性であって推論コストや実行機構への貢献は要旨に示されていないため。",
+   "source_url": "https://doi.org/10.1109/AIAHPC66801.2025.11290242",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-13T21:00:00+09:00",
+   "last_checked_at": "2026-12-13T21:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 481
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/Automation66991.2025.11389883",
+   "identity_tokens": [
+    "DOI:10.1109/Automation66991.2025.11389883"
+   ],
+   "title": "Embodied Multi-Agent Planning With LLMs: A Best-of-N Strategy for Efficient Cooperation",
+   "reason": "身体化マルチエージェント計画でBest-of-N生成とLLM自己評価ルーブリックにより協調計画の成功率を上げる枠組みであり、LLMクエリ費用の増大がトレードオフとして明記される方向の研究で、対象はロボット協調計画の品質であって推論システムではないため。",
+   "source_url": "https://doi.org/10.1109/Automation66991.2025.11389883",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-13T21:00:00+09:00",
+   "last_checked_at": "2026-12-13T21:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 484
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/GCCE65946.2025.11275313",
+   "identity_tokens": [
+    "DOI:10.1109/GCCE65946.2025.11275313"
+   ],
+   "title": "LLM–SLM Hybrid Agents for Secure Audit Processing",
+   "reason": "LLMが意図分類を担い要約・匿名化・コンプライアンス確認をローカルSLMへ委譲するLLM-SLMハイブリッド構成で機微データをローカル処理する監査自動化であり、大小モデルの振り分けという配置の論点は含むが、主目的は監査業務応用でレイテンシ等の推論システム評価は要旨に示されていないため。",
+   "source_url": "https://doi.org/10.1109/GCCE65946.2025.11275313",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-13T21:00:00+09:00",
+   "last_checked_at": "2026-12-13T21:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 493
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ICASSP49660.2025.10890215",
+   "identity_tokens": [
+    "DOI:10.1109/ICASSP49660.2025.10890215"
+   ],
+   "title": "Found In The Distribution: Utilizing Latent Dirichlet Allocation Improves Long Context Comprehension of Large Language Models",
+   "reason": "FITDはLDAで抽出した重要情報を確率化しマスキングでプロンプトを圧縮して長文脈のlost-in-the-middleを緩和する手法であり、プロンプト圧縮という推論時入力削減の機構とは接するが、目的は長文脈理解の精度改善でありトークン削減量や推論コストへの効果は要旨に示されていないため。",
+   "source_url": "https://doi.org/10.1109/ICASSP49660.2025.10890215",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-13T21:00:00+09:00",
+   "last_checked_at": "2026-12-13T21:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 496
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "DOI:10.1109/ICDMW65004.2024.00072",
+   "identity_tokens": [
+    "DOI:10.1109/ICDMW65004.2024.00072"
+   ],
+   "title": "Understanding the Hidden State of Language Models from the Perspective of Sentiment Analysis",
+   "reason": "感情分析に微調整したRoBERTaの各層・各ヘッドの隠れ状態をクラスタリングで探り感情知識の符号化を分析する解釈可能性の研究であり、対象はモデル内部表現の理解であって推論システムの実行機構への貢献は要旨に示されていないため。",
+   "source_url": "https://doi.org/10.1109/ICDMW65004.2024.00072",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-13T21:00:00+09:00",
+   "last_checked_at": "2026-12-13T21:00:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 500
+  }
+ ]
+}
