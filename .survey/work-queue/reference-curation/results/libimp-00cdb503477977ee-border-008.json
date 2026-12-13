@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-00cdb503477977ee-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2301.07794",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2301.07794",
+    "identity_tokens": [
+      "arXiv:2301.07794"
+    ],
+    "reason": "プルーニング版と量子化版の多様性を利用する異種圧縮アンサンブルHCEはモデル圧縮を使うが、主目的はアンサンブルの精度・汎化性能の向上であり、推論コスト削減の機構としての新規性は限定的なためborderlineとした。",
+    "first_checked_at": "2026-12-13T04:15:08+00:00",
+    "last_checked_at": "2026-12-13T04:15:08+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "HCE: Improving Performance and Efficiency with Heterogeneously Compressed Neural Network Ensemble"
+  },
+  "processed_at": "2026-12-13T04:15:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-00cdb5034779",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-07a5174a488135ec-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.17748",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.17748",
+    "identity_tokens": [
+      "arXiv:2510.17748"
+    ],
+    "reason": "過去のチューニング履歴をLLMで活用して自動データベースチューニングを加速するBoosterは、DBMS設定最適化の応用であり推論システムの実行機構とは関係しないためunrelatedとした。",
+    "first_checked_at": "2026-12-13T04:15:08+00:00",
+    "last_checked_at": "2026-12-13T04:15:08+00:00",
+    "linked_from": [],
+    "title": "This is Going to Sound Crazy, But What If We Used Large Language Models to Boost Automatic Database Tuning Algorithms By Leveraging Prior History? We Will Find Better Configurations More Quickly Than Retraining From Scratch!"
+  },
+  "processed_at": "2026-12-13T04:15:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-07a5174a4881",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

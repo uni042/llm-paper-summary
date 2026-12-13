@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-8225911429e5b689-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2611.10022",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2611.10022",
+    "identity_tokens": [
+      "arXiv:2611.10022"
+    ],
+    "reason": "完了したスキル呼び出しをパラメータ化されたカプセルへコンパイルし再実行時に再生するSkillCacheがウォーム実行のトークンを74〜81%削減するが、対象はエージェントのスキル編成層でありモデル推論・サービング機構ではないためborderlineとした。",
+    "first_checked_at": "2026-12-13T04:15:10+00:00",
+    "last_checked_at": "2026-12-13T04:15:10+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "How Much Skill Orchestration Can LLM Agents Compile Away? Execution-Grounded Specialization for Token-Efficient Skill Use"
+  },
+  "processed_at": "2026-12-13T04:15:10+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-8225911429e5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

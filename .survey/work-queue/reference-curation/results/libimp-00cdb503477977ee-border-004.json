@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-00cdb503477977ee-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2502.15285",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2502.15285",
+    "identity_tokens": [
+      "arXiv:2502.15285"
+    ],
+    "reason": "LPWAN上の環境音認識という特定応用について、クラウド側のサブスペクトル特徴選択でオンデバイス推論の精度とオフロード通信量を両立させるORCAであり、オフロード機構はあるが応用固有性が強いためborderlineとした。",
+    "first_checked_at": "2026-12-13T04:15:08+00:00",
+    "last_checked_at": "2026-12-13T04:15:08+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Offload Rethinking by Cloud Assistance for Efficient Environmental Sound Recognition on LPWANs"
+  },
+  "processed_at": "2026-12-13T04:15:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-00cdb5034779",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

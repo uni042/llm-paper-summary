@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-00cdb503477977ee-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/icasspw59220.2023.10193263",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/icasspw59220.2023.10193263",
+    "identity_tokens": [
+      "DOI:10.1109/icasspw59220.2023.10193263"
+    ],
+    "reason": "音声・映像話者分離モデルVisualVoiceへのADMM量子化認識学習と混合精度探索の適用であり、量子化自体は推論圧縮だが対象が単一の特定タスクモデルへの適用評価に留まるためborderlineとした。",
+    "first_checked_at": "2026-12-13T04:15:08+00:00",
+    "last_checked_at": "2026-12-13T04:15:08+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Light-Weight Visualvoice: Neural Network Quantization On Audio Visual Speech Separation"
+  },
+  "processed_at": "2026-12-13T04:15:08+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-00cdb5034779",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

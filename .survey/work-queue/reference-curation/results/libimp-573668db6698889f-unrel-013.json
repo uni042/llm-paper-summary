@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-573668db6698889f-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2610.24928",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2610.24928",
+    "identity_tokens": [
+      "arXiv:2610.24928"
+    ],
+    "reason": "連続状態ドメインでのLLM計画に古典的な手段・目的分析を取り入れたプロンプティング枠組みMedakaと液体混合テストベッドの提案であり、計画能力の改善が目的で推論システムへの貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-13T04:15:10+00:00",
+    "last_checked_at": "2026-12-13T04:15:10+00:00",
+    "linked_from": [],
+    "title": "Means-Ends Analysis Helps LLMs Plan in Continuous-State Domains"
+  },
+  "processed_at": "2026-12-13T04:15:10+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-573668db6698",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

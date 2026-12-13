@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-13T04:09:39+00:00",
-  "record_count": 16166,
+  "updated_at": "2026-12-13T04:15:13+00:00",
+  "record_count": 16180,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -256133,6 +256133,188 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "On the Sweet Spot of Intermittent Inference in the Battery-less Internet of Things"
+    },
+    "arXiv:2407.15320": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2407.15320",
+      "identity_tokens": [
+        "arXiv:2407.15320"
+      ],
+      "reason": "グラフ知能とエッジネットワークの相互活用（Edge Graph Intelligence）の概念・範囲を整理するサーベイであり、エッジでのモデル配置への言及はあるが具体的な推論システム機構の提案ではないためborderlineとした。",
+      "first_checked_at": "2026-12-13T04:15:07+00:00",
+      "last_checked_at": "2026-12-13T04:15:07+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Edge Graph Intelligence: Reciprocally Empowering Edge Networks With Graph Intelligence"
+    },
+    "arXiv:2502.15285": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2502.15285",
+      "identity_tokens": [
+        "arXiv:2502.15285"
+      ],
+      "reason": "LPWAN上の環境音認識という特定応用について、クラウド側のサブスペクトル特徴選択でオンデバイス推論の精度とオフロード通信量を両立させるORCAであり、オフロード機構はあるが応用固有性が強いためborderlineとした。",
+      "first_checked_at": "2026-12-13T04:15:08+00:00",
+      "last_checked_at": "2026-12-13T04:15:08+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Offload Rethinking by Cloud Assistance for Efficient Environmental Sound Recognition on LPWANs"
+    },
+    "DOI:10.1109/icasspw59220.2023.10193263": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icasspw59220.2023.10193263",
+      "identity_tokens": [
+        "DOI:10.1109/icasspw59220.2023.10193263"
+      ],
+      "reason": "音声・映像話者分離モデルVisualVoiceへのADMM量子化認識学習と混合精度探索の適用であり、量子化自体は推論圧縮だが対象が単一の特定タスクモデルへの適用評価に留まるためborderlineとした。",
+      "first_checked_at": "2026-12-13T04:15:08+00:00",
+      "last_checked_at": "2026-12-13T04:15:08+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Light-Weight Visualvoice: Neural Network Quantization On Audio Visual Speech Separation"
+    },
+    "DOI:10.18653/v1/2026.acl-industry.77": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/v1/2026.acl-industry.77",
+      "identity_tokens": [
+        "DOI:10.18653/v1/2026.acl-industry.77"
+      ],
+      "reason": "大モデルの決定論的推論と小モデルの確率的サンプリングを検証で組み合わせSelf-Consistency比で推論コストを28%下げるFROSTは推論時デコード枠組みだが、主目的は事実性・推論品質の改善でありシステム効率の機構は副次的なためborderlineとした。",
+      "first_checked_at": "2026-12-13T04:15:08+00:00",
+      "last_checked_at": "2026-12-13T04:15:08+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "FROST: Factual Reasoning via Optimized Stochastic Trajectories in Large Language Models during Inference"
+    },
+    "DOI:10.1109/icecet55527.2022.9872992": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icecet55527.2022.9872992",
+      "identity_tokens": [
+        "DOI:10.1109/icecet55527.2022.9872992"
+      ],
+      "reason": "RFエネルギーハーベスティング認知IoTデバイス向け深層学習スキームをエネルギー効率・実行速度・複雑さの観点で論じる総説であり、対象は推論実行に近いが新規のシステム機構の提案ではないためborderlineとした。",
+      "first_checked_at": "2026-12-13T04:15:08+00:00",
+      "last_checked_at": "2026-12-13T04:15:08+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Deep Learning Algorithms for RF Energy Harvesting Cognitive IoT Devices: Applications, Challenges and Opportunities"
+    },
+    "arXiv:2301.07794": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2301.07794",
+      "identity_tokens": [
+        "arXiv:2301.07794"
+      ],
+      "reason": "プルーニング版と量子化版の多様性を利用する異種圧縮アンサンブルHCEはモデル圧縮を使うが、主目的はアンサンブルの精度・汎化性能の向上であり、推論コスト削減の機構としての新規性は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-13T04:15:08+00:00",
+      "last_checked_at": "2026-12-13T04:15:08+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "HCE: Improving Performance and Efficiency with Heterogeneously Compressed Neural Network Ensemble"
+    },
+    "arXiv:2207.07812": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2207.07812",
+      "identity_tokens": [
+        "arXiv:2207.07812"
+      ],
+      "reason": "クラウド・エッジ・端末間の協調DNN推論に関する既存研究を体系的に分類・整理するサーベイであり、主題は推論システムそのものだが新規機構の提案ではなく背景整理に留まるためborderlineとした。",
+      "first_checked_at": "2026-12-13T04:15:08+00:00",
+      "last_checked_at": "2026-12-13T04:15:08+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "A Survey on Collaborative DNN Inference for Edge Intelligence"
+    },
+    "arXiv:2611.26307": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.26307",
+      "identity_tokens": [
+        "arXiv:2611.26307"
+      ],
+      "reason": "ReRAM PIM CNNアクセラレータの恒久故障に対する脆弱性を高速に解析するフレームワークであり、推論ハードウェアの信頼性分析ではあるが推論効率や実行機構そのものへの貢献ではないためborderlineとした。",
+      "first_checked_at": "2026-12-13T04:15:10+00:00",
+      "last_checked_at": "2026-12-13T04:15:10+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Scalable fault vulnerability analysis for ReRAM-based process-in-memory CNN accelerators"
+    },
+    "DOI:10.1145/3543622.3573046": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3543622.3573046",
+      "identity_tokens": [
+        "DOI:10.1145/3543622.3573046"
+      ],
+      "reason": "バッテリーレス間欠アクセラレータのFPGAプロトタイピング基盤BOBBERの提案であり、間欠推論ハードウェア開発を支える基盤ではあるが推論実行機構そのものの改善ではないためborderlineとした。",
+      "first_checked_at": "2026-12-13T04:15:10+00:00",
+      "last_checked_at": "2026-12-13T04:15:10+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "BOBBER A Prototyping Platform for Batteryless Intermittent Accelerators"
+    },
+    "arXiv:2609.37426": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.37426",
+      "identity_tokens": [
+        "arXiv:2609.37426"
+      ],
+      "reason": "長尺動画理解で無関係部分のキャプションを抑制する有界な遅延木探索LazySlothにより既存エージェント手法比2.9〜8.3倍の高速化を謳うが、対象は動画検索・理解という特定タスクの処理手順であり汎用推論機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-13T04:15:10+00:00",
+      "last_checked_at": "2026-12-13T04:15:10+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "LazySloth: Bounded LLM-based Lazy Tree Search for Fast Long Video Comprehension"
+    },
+    "arXiv:2610.06902": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.06902",
+      "identity_tokens": [
+        "arXiv:2610.06902"
+      ],
+      "reason": "要約木の利益がナビゲーションにあることを示し、索引時にLLM呼び出しゼロの葉のみ階層検索NavTreeを提案する長文書QA向け検索手法であり、RAGの索引コスト削減には関わるが推論システム機構としては間接的なためborderlineとした。",
+      "first_checked_at": "2026-12-13T04:15:10+00:00",
+      "last_checked_at": "2026-12-13T04:15:10+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Tree Navigation Without LLM Summaries: A Matched-Cost Study of Hierarchical Retrieval for Long-Document QA"
+    },
+    "arXiv:2611.10022": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.10022",
+      "identity_tokens": [
+        "arXiv:2611.10022"
+      ],
+      "reason": "完了したスキル呼び出しをパラメータ化されたカプセルへコンパイルし再実行時に再生するSkillCacheがウォーム実行のトークンを74〜81%削減するが、対象はエージェントのスキル編成層でありモデル推論・サービング機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-13T04:15:10+00:00",
+      "last_checked_at": "2026-12-13T04:15:10+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "How Much Skill Orchestration Can LLM Agents Compile Away? Execution-Grounded Specialization for Token-Efficient Skill Use"
+    },
+    "DOI:10.1145/3486001.3486243": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3486001.3486243",
+      "identity_tokens": [
+        "DOI:10.1145/3486001.3486243"
+      ],
+      "reason": "古典的統計・機械学習モデルを深層学習モデル経由でONNX形式へ変換する相互運用フレームワークであり、モデル配置・移植性には関わるが推論の高速化や資源効率の機構は示されていないためborderlineとした。",
+      "first_checked_at": "2026-12-13T04:15:10+00:00",
+      "last_checked_at": "2026-12-13T04:15:10+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "A Deep Learning framework for Interoperable Machine Learning"
+    },
+    "DOI:10.1109/dasc68382.2025.00017": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/dasc68382.2025.00017",
+      "identity_tokens": [
+        "DOI:10.1109/dasc68382.2025.00017"
+      ],
+      "reason": "同時実行型およびトークン反復型のDoS攻撃下でLLMがどう振る舞うかを分析する研究であり、サービングの可用性・並行実行への影響を扱う点は推論基盤に近いが、対策機構の提案ではなく挙動分析に留まるためborderlineとした。",
+      "first_checked_at": "2026-12-13T04:15:12+00:00",
+      "last_checked_at": "2026-12-13T04:15:12+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Analyzing the Behavior of LLM Under Concurrency and Token-Based DoS Attacks"
     }
   }
 }
