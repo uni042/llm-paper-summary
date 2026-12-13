@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-785d0778559f49da-unrel-020",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:2a8ddb271c5f66a10aca2b9a3570515e64fff170",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:2a8ddb271c5f66a10aca2b9a3570515e64fff170",
+    "identity_tokens": [
+      "SemanticScholar:2a8ddb271c5f66a10aca2b9a3570515e64fff170"
+    ],
+    "reason": "タイトルがタンパク質配列・テキスト・知識グラフで学習したTransformer（ProtST）というタンパク質科学応用を明示しており、LLM推論システムへの技術的貢献はタイトル上確認できないためタイトル走査でunrelatedとした。",
+    "first_checked_at": "2026-12-13T12:16:24+00:00",
+    "last_checked_at": "2026-12-13T12:16:24+00:00",
+    "linked_from": [],
+    "title": "ProtSTonKGs: A Sophisticated Transformer Trained on Protein Sequences, Text, and Knowledge Graphs"
+  },
+  "processed_at": "2026-12-13T12:16:24+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-785d0778559f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

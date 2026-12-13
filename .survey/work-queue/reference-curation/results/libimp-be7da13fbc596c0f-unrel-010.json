@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-be7da13fbc596c0f-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2502.03772",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2502.03772",
+    "identity_tokens": [
+      "arXiv:2502.03772"
+    ],
+    "reason": "タイトルが超音波スクリーニングのための階層スパースクエリTransformerという医療画像応用を明示しており、LLM推論システムへの技術的貢献はタイトル上確認できないためタイトル走査でunrelatedとした。",
+    "first_checked_at": "2026-12-13T12:16:27+00:00",
+    "last_checked_at": "2026-12-13T12:16:27+00:00",
+    "linked_from": [],
+    "title": "A Retrospective Systematic Study on Hierarchical Sparse Query Transformer-assisted Ultrasound Screening for Early Hepatocellular Carcinoma"
+  },
+  "processed_at": "2026-12-13T12:16:27+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-be7da13fbc59",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4ddd2a3799c21faf-unrel-017",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/ainit65432.2025.11035140",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/ainit65432.2025.11035140",
+    "identity_tokens": [
+      "DOI:10.1109/ainit65432.2025.11035140"
+    ],
+    "reason": "背景・役割・話題の3潜在変数を持つVAEと文脈対応ゲーティングのMoEを組み合わせ多ターン対話応答の多様性を高める枠組みの提案であり、MoEは対話生成モデルの専門化に過ぎず推論サービング機構ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-13T12:16:23+00:00",
+    "last_checked_at": "2026-12-13T12:16:23+00:00",
+    "linked_from": [],
+    "title": "Enhancing Multi-Turn Dialogue Generation with MoE-Based Multi-Latent Variable Fusion"
+  },
+  "processed_at": "2026-12-13T12:16:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4ddd2a3799c2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

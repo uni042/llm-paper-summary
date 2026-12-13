@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-785d0778559f49da-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/tgrs.2025.3647494",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/tgrs.2025.3647494",
+    "identity_tokens": [
+      "DOI:10.1109/tgrs.2025.3647494"
+    ],
+    "reason": "タイトルがENSO予測のための確率深層学習（ENSOFarseer）という気候予測応用を明示しており、LLM推論システムへの技術的貢献はタイトル上確認できないためタイトル走査でunrelatedとした。",
+    "first_checked_at": "2026-12-13T12:16:24+00:00",
+    "last_checked_at": "2026-12-13T12:16:24+00:00",
+    "linked_from": [],
+    "title": "ENSOFarseer: Probabilistic Deep Learning for Cross-Scale Spatiotemporal Teleconnections Insight in Skilful ENSO Prediction"
+  },
+  "processed_at": "2026-12-13T12:16:24+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-785d0778559f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

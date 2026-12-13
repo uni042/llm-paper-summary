@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-13T12:14:31+00:00",
-  "record_count": 16266,
+  "updated_at": "2026-12-13T12:16:28+00:00",
+  "record_count": 16277,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -257436,6 +257436,149 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Found In The Distribution: Utilizing Latent Dirichlet Allocation Improves Long Context Comprehension of Large Language Models"
+    },
+    "DOI:10.1109/cvprw67362.2025.00303": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/cvprw67362.2025.00303",
+      "identity_tokens": [
+        "DOI:10.1109/cvprw67362.2025.00303"
+      ],
+      "reason": "画像データセットと未学習モデルの周波数特性の整合に着目し深さと幅を調整して効率的なニューラルネットアーキテクチャを設計する最適化枠組みの提案であり、モデル効率の設計指針には触れるが対象はViT・CNNの学習を含むアーキテクチャ設計でLLM推論機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-13T12:16:20+00:00",
+      "last_checked_at": "2026-12-13T12:16:20+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "From Data to Design: Leveraging Frequency Statistics for Efficient Neural Network Architectures"
+    },
+    "arXiv:2505.11765": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2505.11765",
+      "identity_tokens": [
+        "arXiv:2505.11765"
+      ],
+      "reason": "エージェント機能と協調構造の5つの最適化次元をSemantic InitializerとContrastive Comparatorで単一次元・共同最適化するOMACは、LLMマルチエージェントの実行編成の最適化に触れるが、対象は協調品質の向上でありモデル推論・サービング機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-13T12:16:21+00:00",
+      "last_checked_at": "2026-12-13T12:16:21+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "OMAC: A Holistic Optimization Framework for LLM-Based Multi-Agent Collaboration"
+    },
+    "DOI:10.1109/asiancon66527.2025.11280742": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/asiancon66527.2025.11280742",
+      "identity_tokens": [
+        "DOI:10.1109/asiancon66527.2025.11280742"
+      ],
+      "reason": "モンテカルロ木探索とサロゲートモデルで計算コストの見積もりを導きながら計算効率の良いLLMアーキテクチャを探索するAlphaNASの提案であり、推論効率に関わるアーキテクチャ探索ではあるが一次要旨では理論的枠組みに留まり実証検証は将来課題とされているためborderlineとした。",
+      "first_checked_at": "2026-12-13T12:16:21+00:00",
+      "last_checked_at": "2026-12-13T12:16:21+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "AlphaNAS: Efficient Architecture Search for Large Language Models"
+    },
+    "DOI:10.1109/icassp49357.2023.10096531": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icassp49357.2023.10096531",
+      "identity_tokens": [
+        "DOI:10.1109/icassp49357.2023.10096531"
+      ],
+      "reason": "教師と生徒で埋め込み次元が異なる場合のトークン埋め込み転移を可能にするマスク付きトークン類似性転移損失でTransformer ASRモデルを知識蒸留圧縮しエッジ展開を狙うMTSTの提案であり、推論向けモデル圧縮の機構ではあるが対象は音声認識モデルでLLMではないためborderlineとした。",
+      "first_checked_at": "2026-12-13T12:16:21+00:00",
+      "last_checked_at": "2026-12-13T12:16:21+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Masked Token Similarity Transfer for Compressing Transformer-Based ASR Models"
+    },
+    "DOI:10.3390/jlpea16010001": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.3390/jlpea16010001",
+      "identity_tokens": [
+        "DOI:10.3390/jlpea16010001"
+      ],
+      "reason": "GELUをReLUへ、LayerNormをBatchNormへ置換し指数・除算を省くSoftmax2を導入する等、ハードウェア非友好的演算を再設計したCNN-Transformerハイブリッドで低電力組込み向けVision Transformerの実装コストを下げる提案であり、推論ハードウェア効率への機構的貢献はあるが対象は視覚モデルでLLM推論ではないためborderlineとした。",
+      "first_checked_at": "2026-12-13T12:16:21+00:00",
+      "last_checked_at": "2026-12-13T12:16:21+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Hardware-Friendly and Efficient Vision Transformer for Deployment on Low-Power Embedded Device"
+    },
+    "arXiv:2503.11586": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2503.11586",
+      "identity_tokens": [
+        "arXiv:2503.11586"
+      ],
+      "reason": "会話の意味空間の確率遷移をモデル化しシミュレーション用の追加LLMクエリなしに各ターンの応答を選ぶSCOPEは、計画処理を従来比70倍高速化し推論時のクエリ数削減に直接触れるが、対象は会話計画という応用層のアルゴリズムであり汎用の推論・デコード機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-13T12:16:22+00:00",
+      "last_checked_at": "2026-12-13T12:16:22+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Broaden your SCOPE! Efficient Multi-turn Conversation Planning for LLMs using Semantic Space"
+    },
+    "arXiv:2507.01628": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2507.01628",
+      "identity_tokens": [
+        "arXiv:2507.01628"
+      ],
+      "reason": "チェックポイント再試行に代えて軽量なコード変換で深層学習システムのクラッシュをその場で捕捉し実行文脈を動的更新して復旧するDaiFuは、DL実行基盤の障害回復機構であり復旧時間を大幅に短縮するが、対象は開発・学習を含む汎用DLシステムの可用性でLLM推論の実行効率そのものではないためborderlineとした。",
+      "first_checked_at": "2026-12-13T12:16:22+00:00",
+      "last_checked_at": "2026-12-13T12:16:22+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "DaiFu: In-Situ Crash Recovery for Deep Learning Systems"
+    },
+    "arXiv:1905.13179": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:1905.13179",
+      "identity_tokens": [
+        "arXiv:1905.13179"
+      ],
+      "reason": "ブロック単位ゲーティングで制御信号に応じて推論時の性能と資源使用を連続的に調整できるRuntime-Throttleable NNの提案であり、推論時の資源適応機構そのものを扱うが、対象は画像分類・物体検出用CNNのエッジ展開でLLM推論への適用は示されていないためborderlineとした。",
+      "first_checked_at": "2026-12-13T12:16:23+00:00",
+      "last_checked_at": "2026-12-13T12:16:23+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Toward Runtime-Throttleable Neural Networks"
+    },
+    "DOI:10.1016/j.procs.2026.04.103": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1016/j.procs.2026.04.103",
+      "identity_tokens": [
+        "DOI:10.1016/j.procs.2026.04.103"
+      ],
+      "reason": "通信事業者の顧客支援分析向けに消費者級ハードウェア最適化でオンプレミス運用するローカルLLM基盤Lucidを提示するが、要旨では具体的な推論高速化機構やスループットの実測値が示されず、主眼はデータ主権と運用コストにあるためborderlineとした。",
+      "first_checked_at": "2026-12-13T12:16:28+00:00",
+      "last_checked_at": "2026-12-13T12:16:28+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Lucid: A high-performance local LLM platform for operational efficiency"
+    },
+    "DOI:10.1109/access.2026.3721147": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/access.2026.3721147",
+      "identity_tokens": [
+        "DOI:10.1109/access.2026.3721147"
+      ],
+      "reason": "長期エージェントワークフロー向けに文脈を折り畳み・展開するGraph-of-Contextでプロンプトトークンを54%削減しフォーク時は約3分の1のトークンコストで全履歴並みの精度を示すが、対象はワークフローの文脈管理でありサービングやKVキャッシュ等の実行基盤機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-13T12:16:28+00:00",
+      "last_checked_at": "2026-12-13T12:16:28+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Graph-of-Context: Recoverable Fold/Unfold and Scoped Fork for Instrumented Long-Horizon Multi-Turn LLM Agentic Workflows"
+    },
+    "DOI:10.1109/aiccsa66935.2025.11315280": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/aiccsa66935.2025.11315280",
+      "identity_tokens": [
+        "DOI:10.1109/aiccsa66935.2025.11315280"
+      ],
+      "reason": "教師の信頼度で蒸留損失を重み付けるCAKDにより要約用BARTや対話用Llamaの小型学生モデルを作る知識蒸留法であり、資源制約下配置向けのモデル圧縮に関わるが、提案の中心は蒸留訓練の精度改善で推論時の実測は要旨で確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-13T12:16:28+00:00",
+      "last_checked_at": "2026-12-13T12:16:28+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "CAKD: A Confidence-Aware Knowledge Distillation Approach for Building Compact and Efficient LLMs"
     }
   }
 }

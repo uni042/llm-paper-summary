@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-71e4a4aa6225ba1e-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.48550/arxiv.2407.09434",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.48550/arxiv.2407.09434",
+    "identity_tokens": [
+      "DOI:10.48550/arxiv.2407.09434",
+      "arXiv:2407.09434"
+    ],
+    "reason": "タイトルが電力グリッドのための基盤モデルに関する展望という電力インフラ応用を明示しており、LLM推論システムへの技術的貢献はタイトル上確認できないためタイトル走査でunrelatedとした。",
+    "first_checked_at": "2026-12-13T12:16:24+00:00",
+    "last_checked_at": "2026-12-13T12:16:24+00:00",
+    "linked_from": [],
+    "title": "A Perspective on Foundation Models for the Electric Power Grid"
+  },
+  "processed_at": "2026-12-13T12:16:24+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-71e4a4aa6225",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

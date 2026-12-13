@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-549fd20e1b9cea88-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2502.03916",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2502.03916",
+    "identity_tokens": [
+      "arXiv:2502.03916"
+    ],
+    "reason": "閉源シミュレーションソフトウェア支援のためにRAGで追加知識を与える構成を、スマート補完や入力モデル生成等のタスクで試す実験報告であり、特定ソフトウェア支援への応用検証に留まり推論システムへの貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-13T12:16:23+00:00",
+    "last_checked_at": "2026-12-13T12:16:23+00:00",
+    "linked_from": [],
+    "title": "Experiments with large language models on retrieval-augmented generation for closed-source simulation software"
+  },
+  "processed_at": "2026-12-13T12:16:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-549fd20e1b9c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

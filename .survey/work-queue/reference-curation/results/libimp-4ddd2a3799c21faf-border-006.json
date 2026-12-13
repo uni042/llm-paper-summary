@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4ddd2a3799c21faf-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2503.11586",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2503.11586",
+    "identity_tokens": [
+      "arXiv:2503.11586"
+    ],
+    "reason": "会話の意味空間の確率遷移をモデル化しシミュレーション用の追加LLMクエリなしに各ターンの応答を選ぶSCOPEは、計画処理を従来比70倍高速化し推論時のクエリ数削減に直接触れるが、対象は会話計画という応用層のアルゴリズムであり汎用の推論・デコード機構ではないためborderlineとした。",
+    "first_checked_at": "2026-12-13T12:16:22+00:00",
+    "last_checked_at": "2026-12-13T12:16:22+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Broaden your SCOPE! Efficient Multi-turn Conversation Planning for LLMs using Semantic Space"
+  },
+  "processed_at": "2026-12-13T12:16:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4ddd2a3799c2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

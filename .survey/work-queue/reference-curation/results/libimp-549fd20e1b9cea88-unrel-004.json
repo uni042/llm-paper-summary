@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-549fd20e1b9cea88-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.57896/2023-tal-64_3_1",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.57896/2023-tal-64_3_1",
+    "identity_tokens": [
+      "DOI:10.57896/2023-tal-64_3_1"
+    ],
+    "reason": "異なる乱数シードで学習したCamemBERTの性能が同等でも関連性伝播による説明がばらつくことをフランス語新聞テキスト分類で示す研究であり、説明の安定性に関する分析で推論システムへの貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-13T12:16:23+00:00",
+    "last_checked_at": "2026-12-13T12:16:23+00:00",
+    "linked_from": [],
+    "title": "Sensibilité des explications à l’aléa des grands modèles de langage : le cas de la classification de textes journalistiques [Sensitivity of Explanations to the Randomness of Large Language Models: a Case Study on Journalistic Text Classification]"
+  },
+  "processed_at": "2026-12-13T12:16:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-549fd20e1b9c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

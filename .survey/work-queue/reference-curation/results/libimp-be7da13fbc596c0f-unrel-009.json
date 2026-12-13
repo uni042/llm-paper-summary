@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-be7da13fbc596c0f-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2302.00319",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2302.00319",
+    "identity_tokens": [
+      "arXiv:2302.00319"
+    ],
+    "reason": "タイトルが罹患率・死亡率を意識した生物学的年齢の開発という医療予測応用を明示しており、LLM推論システムへの技術的貢献はタイトル上確認できないためタイトル走査でunrelatedとした。",
+    "first_checked_at": "2026-12-13T12:16:27+00:00",
+    "last_checked_at": "2026-12-13T12:16:27+00:00",
+    "linked_from": [],
+    "title": "Development of deep biological ages aware of morbidity and mortality based on unsupervised and semi-supervised deep learning approaches"
+  },
+  "processed_at": "2026-12-13T12:16:27+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-be7da13fbc59",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

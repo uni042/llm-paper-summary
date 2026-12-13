@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4543b25bdb18089b-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/icctech66294.2025.00014",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/icctech66294.2025.00014",
+    "identity_tokens": [
+      "DOI:10.1109/icctech66294.2025.00014"
+    ],
+    "reason": "英葡機械翻訳タスクでLLaMA 3.1 8BとMistral 7Bに対するLoRAとQLoRAの性能とメモリ効率を比較する研究であり、量子化はファインチューニングの省メモリ化のためで学習効率の評価に留まり推論システムへの貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-13T12:16:22+00:00",
+    "last_checked_at": "2026-12-13T12:16:22+00:00",
+    "linked_from": [],
+    "title": "Parameter Efficient Fine-Tunning of LLMs: Application to Machine Translation from English to Portuguese"
+  },
+  "processed_at": "2026-12-13T12:16:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4543b25bdb18",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4ddd2a3799c21faf-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2512.06929",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2512.06929",
+    "identity_tokens": [
+      "arXiv:2512.06929"
+    ],
+    "reason": "適応正規化・多スケール傾向分解・Patch MoE符号化を備えるMamba系アーキテクチャAdaMambaによる時系列予測の提案であり、MoEは予測モデルの符号化要素に過ぎず予測精度が目的で推論システムへの貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-13T12:16:22+00:00",
+    "last_checked_at": "2026-12-13T12:16:22+00:00",
+    "linked_from": [],
+    "title": "Adaptive Normalization Mamba with Multi Scale Trend Decomposition and Patch MoE Encoding"
+  },
+  "processed_at": "2026-12-13T12:16:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4ddd2a3799c2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

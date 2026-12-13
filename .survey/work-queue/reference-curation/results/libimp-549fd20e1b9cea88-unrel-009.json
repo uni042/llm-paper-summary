@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-549fd20e1b9cea88-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2410.19504",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2410.19504",
+    "identity_tokens": [
+      "arXiv:2410.19504"
+    ],
+    "reason": "MoEで強化した説明可能な深層多様体変換により複雑データの埋め込みと可視化の精度と透明性を両立させる次元削減手法の提案であり、MoEは可視化変換の構成要素に過ぎず推論サービング機構ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-13T12:16:23+00:00",
+    "last_checked_at": "2026-12-13T12:16:23+00:00",
+    "linked_from": [],
+    "title": "MoE-Enhanced Explainable Deep Manifold Transformation for Complex Data Embedding and Visualization"
+  },
+  "processed_at": "2026-12-13T12:16:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-549fd20e1b9c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

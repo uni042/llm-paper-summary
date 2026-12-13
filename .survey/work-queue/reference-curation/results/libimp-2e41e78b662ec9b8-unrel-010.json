@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2e41e78b662ec9b8-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2509.25564",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2509.25564",
+    "identity_tokens": [
+      "arXiv:2509.25564"
+    ],
+    "reason": "タイトルが海洋生物学におけるマルチモーダルLLMの能力分析（FishNet++）という海洋生物応用を明示しており、LLM推論システムへの技術的貢献はタイトル上確認できないためタイトル走査でunrelatedとした。",
+    "first_checked_at": "2026-12-13T12:16:21+00:00",
+    "last_checked_at": "2026-12-13T12:16:21+00:00",
+    "linked_from": [],
+    "title": "FishNet++: Analyzing the capabilities of Multimodal Large Language Models in marine biology"
+  },
+  "processed_at": "2026-12-13T12:16:21+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2e41e78b662e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

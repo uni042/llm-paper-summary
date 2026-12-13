@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-4ddd2a3799c21faf-unrel-005",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2412.16615",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2412.16615",
+    "identity_tokens": [
+      "arXiv:2412.16615"
+    ],
+    "reason": "クエリと文書が意味的に似ていない隠れた根拠ベース検索という課題を、指示調整LLMとクロスエンコーダで解く検索手法の研究であり、情報検索タスクの手法改善が目的で推論システムへの貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-13T12:16:22+00:00",
+    "last_checked_at": "2026-12-13T12:16:22+00:00",
+    "linked_from": [],
+    "title": "Large Language Model Can Be a Foundation for Hidden Rationale-Based Retrieval"
+  },
+  "processed_at": "2026-12-13T12:16:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-4ddd2a3799c2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

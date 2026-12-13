@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-be7da13fbc596c0f-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2502.14880",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2502.14880",
+    "identity_tokens": [
+      "arXiv:2502.14880"
+    ],
+    "reason": "タイトルがLLMの異常関連知識を用いる視覚異常検出（KKA）という画像異常検出応用を明示しており、LLM推論システムへの技術的貢献はタイトル上確認できないためタイトル走査でunrelatedとした。",
+    "first_checked_at": "2026-12-13T12:16:27+00:00",
+    "last_checked_at": "2026-12-13T12:16:27+00:00",
+    "linked_from": [],
+    "title": "KKA: Improving Vision Anomaly Detection through Anomaly-related Knowledge from Large Language Models"
+  },
+  "processed_at": "2026-12-13T12:16:27+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-be7da13fbc59",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-adc482f97459c620-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:ccb44f598e3c3001ee20fc4a76fc545ed51c4c34",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:ccb44f598e3c3001ee20fc4a76fc545ed51c4c34",
+    "identity_tokens": [
+      "SemanticScholar:ccb44f598e3c3001ee20fc4a76fc545ed51c4c34"
+    ],
+    "reason": "タイトルが退院サマリーからICD-9コードを予測するDrCodingという医療コーディング応用を明示しており、LLM推論システムへの技術的貢献はタイトル上確認できないため、タイトル先行走査でunrelatedとした。",
+    "first_checked_at": "2026-12-13T12:16:26+00:00",
+    "last_checked_at": "2026-12-13T12:16:26+00:00",
+    "linked_from": [],
+    "title": "DrCoding: Using Transformers to Predict ICD-9 Codes from Discharge Summaries"
+  },
+  "processed_at": "2026-12-13T12:16:26+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-adc482f97459",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
