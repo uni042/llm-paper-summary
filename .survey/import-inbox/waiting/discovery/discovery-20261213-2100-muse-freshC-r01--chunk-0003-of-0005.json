@@ -1,0 +1,314 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261213-freshC-r01::chunk-0003-of-0005",
+  "reference_main_sha": "eee247ebc4bb93a4153b3a6113d8b5f825a2c55a",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ACCESS.2021.3094263",
+      "identity_tokens": [
+        "DOI:10.1109/ACCESS.2021.3094263"
+      ],
+      "title": "Controllable and Editable Neural Story Plot Generation via Control-and-Edit Transformer",
+      "reason": "編集距離の制御模倣学習と削除・挿入ポリシーで目標制御と編集が可能な物語プロット生成を行うControl-and-Edit Transformerの提案であり、創作生成タスクのモデル改良が目的で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1109/ACCESS.2021.3094263",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T21:00:00+09:00",
+      "last_checked_at": "2026-12-13T21:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 339
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/BigData62323.2024.10825193",
+      "identity_tokens": [
+        "DOI:10.1109/BigData62323.2024.10825193"
+      ],
+      "title": "Leveraging LLMs for Fair Data Labeling and Validation in Crowdsourcing Environments [Vision Paper]",
+      "reason": "クラウドソーシング環境でLLMによりデータラベリングと検証を自動化する可能性とバイアス等の課題を論じるビジョンペーパーであり、展望の提示に留まり推論システムへの技術的貢献はないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1109/BigData62323.2024.10825193",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T21:00:00+09:00",
+      "last_checked_at": "2026-12-13T21:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 342
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/BigData62323.2024.10825408",
+      "identity_tokens": [
+        "DOI:10.1109/BigData62323.2024.10825408"
+      ],
+      "title": "Adversarially Exploring Vulnerabilities in LLMs to Evaluate Social Biases",
+      "reason": "人種や社会的地位に関するバイアスを含む応答を敵対的に引き出してLLMの社会的バイアス脆弱性を評価する研究であり、公平性の能力評価に留まり推論システムへの技術的貢献はないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1109/BigData62323.2024.10825408",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T21:00:00+09:00",
+      "last_checked_at": "2026-12-13T21:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 343
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/CVPRW67362.2025.00303",
+      "identity_tokens": [
+        "DOI:10.1109/CVPRW67362.2025.00303"
+      ],
+      "title": "From Data to Design: Leveraging Frequency Statistics for Efficient Neural Network Architectures",
+      "reason": "画像データセットと未学習モデルの周波数特性の整合に着目し深さと幅を調整して効率的なニューラルネットアーキテクチャを設計する最適化枠組みの提案であり、モデル効率の設計指針には触れるが対象はViT・CNNの学習を含むアーキテクチャ設計でLLM推論機構ではないためborderlineとした。",
+      "source_url": "https://doi.org/10.1109/CVPRW67362.2025.00303",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T21:00:00+09:00",
+      "last_checked_at": "2026-12-13T21:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 347
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/CVPRW67362.2025.00319",
+      "identity_tokens": [
+        "DOI:10.1109/CVPRW67362.2025.00319"
+      ],
+      "title": "TTGen: Incorporating Test-Time Scaling to Diffusion Models",
+      "reason": "MCTSサンプリングやBest-of-N等のテスト時スケーリングを拡散モデルの視覚生成へ統合するTTGenの提案であり、対象は拡散モデルの生成品質向上であってLLM推論の効率やサービング機構ではないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1109/CVPRW67362.2025.00319",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T21:00:00+09:00",
+      "last_checked_at": "2026-12-13T21:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 347
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICAIRC64177.2024.10899990",
+      "identity_tokens": [
+        "DOI:10.1109/ICAIRC64177.2024.10899990"
+      ],
+      "title": "An Aerospace Equipment Operation and Maintenance Scheduling Method Based on LLM and Solver",
+      "reason": "GLM4-9BをLoRAでファインチューニングしOR-Toolsソルバと組み合わせて航空宇宙装備の保守資源配分と車両経路を最適化する統合管理手法の提案であり、保守意思決定支援への応用で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1109/ICAIRC64177.2024.10899990",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T21:00:00+09:00",
+      "last_checked_at": "2026-12-13T21:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 350
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICCIT60459.2023.10441070",
+      "identity_tokens": [
+        "DOI:10.1109/ICCIT60459.2023.10441070"
+      ],
+      "title": "Dialog Generation with Conversational Agent in Task-Oriented Context using a Transformer Architecture",
+      "reason": "タスク指向文脈で利用者の目標や制約を踏まえた応答を生成する対話エージェント用TransformerモデルMegaTの提案であり、対話生成タスクのモデル改良が目的で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1109/ICCIT60459.2023.10441070",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T21:00:00+09:00",
+      "last_checked_at": "2026-12-13T21:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 351
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ICST62759.2024.10992162",
+      "identity_tokens": [
+        "DOI:10.1109/ICST62759.2024.10992162"
+      ],
+      "title": "Noise Estimation of Self-Coupled Laser Microphone Using Transformer-Based Source Separation Models",
+      "reason": "自己結合型レーザーマイクロフォンの重畳雑音をTransformer音源分離モデルで低減しSI-SDRiの改善を畳み込みモデルと比較する研究であり、音響計測の信号処理応用で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1109/ICST62759.2024.10992162",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T21:00:00+09:00",
+      "last_checked_at": "2026-12-13T21:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 355
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1109/ISEDA65950.2025.11101624",
+      "identity_tokens": [
+        "DOI:10.1109/ISEDA65950.2025.11101624"
+      ],
+      "title": "ChaTCL: LLM-Based Multi-Agent RAG Framework for TCL Script Generation",
+      "reason": "TCL専用にファインチューニングしたデータセットと検索器・データベース一対一対応のRAGでEDA用TCLスクリプト生成を自動化するChaTCLの提案であり、電子設計自動化への応用で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1109/ISEDA65950.2025.11101624",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T21:00:00+09:00",
+      "last_checked_at": "2026-12-13T21:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 358
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1117/12.3052128",
+      "identity_tokens": [
+        "DOI:10.1117/12.3052128"
+      ],
+      "title": "Cloud workload prediction by the DE-based nonstationary transformer model",
+      "reason": "非定常Transformerに微分進化を組み合わせて多様なパターンのクラウドワークロードを予測するモデルの提案であり、資源管理は予測精度向上の動機に過ぎず配分・スケジューリング機構自体の提案はないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1117/12.3052128",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T21:00:00+09:00",
+      "last_checked_at": "2026-12-13T21:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 366
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1145/3672919.3672990",
+      "identity_tokens": [
+        "DOI:10.1145/3672919.3672990"
+      ],
+      "title": "Chinese Long Text Classification Based On Gate-Temporal Convolutional Neural Network",
+      "reason": "TCNにゲーティング機構を導入して深層化時の雑音を除去するGate-TCNによる中国語長文分類モデルの提案であり、テキスト分類タスクのモデル改良が目的で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1145/3672919.3672990",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T21:00:00+09:00",
+      "last_checked_at": "2026-12-13T21:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 367
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.1371/journal.pone.0339579",
+      "identity_tokens": [
+        "DOI:10.1371/journal.pone.0339579"
+      ],
+      "title": "Generating interaction gestures in dyadic conversations using a diffusion model",
+      "reason": "対話相手の振る舞いと声を考慮する相互作用拡散モデルで頷き等の二者会話ジェスチャを生成する研究であり、CGアバターや会話ロボットの動作生成という応用で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://doi.org/10.1371/journal.pone.0339579",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T21:00:00+09:00",
+      "last_checked_at": "2026-12-13T21:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 370
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.25073/2588-1086/vnucsce.325",
+      "identity_tokens": [
+        "DOI:10.25073/2588-1086/vnucsce.325"
+      ],
+      "title": "ASR - VLSP 2021: An Efficient Transformer-based Approach for Vietnamese ASR Task",
+      "reason": "3000時間のベトナム語音声コーパス構築とTransformerベースのVLSP 2021 ASRシステムで音節誤り率6.72%を得た報告であり、音声認識タスクのシステム構築が目的で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://doi.org/10.25073/2588-1086/vnucsce.325",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T21:00:00+09:00",
+      "last_checked_at": "2026-12-13T21:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 374
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.25781/KAUST-CDBHK",
+      "identity_tokens": [
+        "DOI:10.25781/KAUST-CDBHK"
+      ],
+      "title": "Applications of Tropical Geometry in Deep Neural Networks",
+      "reason": "区分線形活性化を持つ深層ネットの決定境界を熱帯幾何で特徴付け、宝くじ仮説の幾何学的説明やプルーニング問題の再定式化へ応用する学位論文であり、理論的特徴付けが主体で推論システムへの具体的貢献は確認できないためunrelatedとした。",
+      "source_url": "https://doi.org/10.25781/KAUST-CDBHK",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T21:00:00+09:00",
+      "last_checked_at": "2026-12-13T21:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 375
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.25781/KAUST-Y7627",
+      "identity_tokens": [
+        "DOI:10.25781/KAUST-Y7627"
+      ],
+      "title": "Analytic Treatment of Deep Neural Networks Under Additive Gaussian Noise",
+      "reason": "ガウス入力を受ける単一ReLU層の区分線形ネットワークについて出力の平均と分散の厳密な解析式を導く学位論文であり、敵対的雑音への反応の理論的扱いが主題で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://doi.org/10.25781/KAUST-Y7627",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T21:00:00+09:00",
+      "last_checked_at": "2026-12-13T21:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 375
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.3390/modelling6030053",
+      "identity_tokens": [
+        "DOI:10.3390/modelling6030053"
+      ],
+      "title": "Enhancing Mathematical Knowledge Graphs with Large Language Models",
+      "reason": "オントロジーによる数学知識表現とLLMを統合しLaTeX文書から仮説・結論・証明の抽出と意味検索・論理検証を自動化する研究であり、数学知識管理への応用で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://doi.org/10.3390/modelling6030053",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T21:00:00+09:00",
+      "last_checked_at": "2026-12-13T21:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 378
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2512.24985",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2512.24985"
+      ],
+      "title": "DarkEQA: Benchmarking Vision-Language Models for Embodied Question Answering in Low-Light Indoor Environments",
+      "reason": "低照度条件の多段階劣化の下で視覚言語モデルの知覚プリミティブを測るDarkEQAベンチマークの提案であり、身体化質問応答における能力評価基盤の提供に留まり推論機構への貢献はないためunrelatedとした。",
+      "source_url": "https://doi.org/10.48550/arXiv.2512.24985",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T21:00:00+09:00",
+      "last_checked_at": "2026-12-13T21:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 383
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.48550/arXiv.2603.18740",
+      "identity_tokens": [
+        "DOI:10.48550/arXiv.2603.18740"
+      ],
+      "title": "Measuring and Exploiting Confirmation Bias in LLM-Assisted Security Code Review",
+      "reason": "PRメタデータへの文脈バイアス注入がLLM支援セキュリティコードレビューの脆弱性判定を歪めるフレーミング効果を測定し供給網攻撃として悪用可能か検証する研究であり、レビュー応用におけるバイアス分析で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://doi.org/10.48550/arXiv.2603.18740",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T21:00:00+09:00",
+      "last_checked_at": "2026-12-13T21:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 383
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "DOI:10.66372/jger.v2i1.1",
+      "identity_tokens": [
+        "DOI:10.66372/jger.v2i1.1"
+      ],
+      "title": "A Comparative Evaluation of Prompting Strategies for Code Generation with Large Language Models",
+      "reason": "HumanEval+等の3ベンチマークでGPT-4oやCodeLlama等の4モデルに対するゼロショット・CoT・自己デバッグ等の6つのプロンプト戦略を比較評価する研究であり、コード生成能力の評価に留まり推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://doi.org/10.66372/jger.v2i1.1",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T21:00:00+09:00",
+      "last_checked_at": "2026-12-13T21:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 386
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2310.16992",
+      "identity_tokens": [
+        "arXiv:2310.16992"
+      ],
+      "title": "How well can machine-generated texts be identified and can language models be trained to avoid identification?",
+      "reason": "5つの言語モデルで合成ツイートを生成し、生成温度が浅い学習分類器や人間による機械生成テキスト識別精度へ与える影響を調べる研究であり、生成文検出という信頼性分野の分析で推論システムへの貢献はないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2310.16992",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-13T21:00:00+09:00",
+      "last_checked_at": "2026-12-13T21:00:00+09:00",
+      "linked_from": [],
+      "worklist_rank": 415
+    }
+  ],
+  "parent_run_key": "muse-20261213-freshC-r01",
+  "chunk_index": 3,
+  "chunk_count": 5,
+  "source_record_count": 85
+}
