@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-05bff910df858c37-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2505.24302",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2505.24302",
+    "identity_tokens": [
+      "arXiv:2505.24302"
+    ],
+    "reason": "科学知識の保持・獲得・投影という3指標でLLMの知識更新手法を評価するScienceMeterと10分野の請求判定・生成タスクの枠組みであり、知識更新の能力評価に留まり推論システムへの貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-13T08:19:28+00:00",
+    "last_checked_at": "2026-12-13T08:19:28+00:00",
+    "linked_from": [],
+    "title": "ScienceMeter: Tracking Scientific Knowledge Updates in Language Models"
+  },
+  "processed_at": "2026-12-13T08:19:28+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-05bff910df85",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

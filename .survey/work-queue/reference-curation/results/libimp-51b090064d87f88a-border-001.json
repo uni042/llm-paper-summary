@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-51b090064d87f88a-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2508.04412",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2508.04412",
+    "identity_tokens": [
+      "arXiv:2508.04412"
+    ],
+    "reason": "Webエージェントへ渡すDOMスナップショットを行動可能性を保ちながらダウンサンプリングするD2Snapは、HTMLの過大なトークンフットプリントという入力側の推論コスト問題へ直接対処するが、対象はWebエージェントのUI状態直列化に限られる応用固有の前処理のためborderlineとした。",
+    "first_checked_at": "2026-12-13T08:19:30+00:00",
+    "last_checked_at": "2026-12-13T08:19:30+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Beyond Pixels: Exploring DOM Downsampling for LLM-Based Web Agents"
+  },
+  "processed_at": "2026-12-13T08:19:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-51b090064d87",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

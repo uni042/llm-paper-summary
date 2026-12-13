@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-05bff910df858c37-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2405.08400",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2405.08400",
+    "identity_tokens": [
+      "arXiv:2405.08400"
+    ],
+    "reason": "文体特徴と文ごとに更新されるキーでトークン確率を生成時に操作する文体透かしはデコード時の確率操作という推論時介入ではあるが、目的は透かし埋め込みであり推論の効率や資源配分への貢献ではないためborderlineとした。",
+    "first_checked_at": "2026-12-13T08:19:28+00:00",
+    "last_checked_at": "2026-12-13T08:19:28+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Stylometric Watermarks for Large Language Models"
+  },
+  "processed_at": "2026-12-13T08:19:28+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-05bff910df85",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b9c4ea73195301b7-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.48161/qtj.v1n3a15",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.48161/qtj.v1n3a15",
+    "identity_tokens": [
+      "DOI:10.48161/qtj.v1n3a15"
+    ],
+    "reason": "テストケース生成・プログラム修復・テストオラクル作成などソフトウェアテストへのLLM統合の機会と課題を文献と事例で整理する研究であり、テスト工程への応用検討であって推論システムへの貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-13T08:19:33+00:00",
+    "last_checked_at": "2026-12-13T08:19:33+00:00",
+    "linked_from": [],
+    "title": "Automated Software Testing through Large Language Models: Opportunities and Challenges"
+  },
+  "processed_at": "2026-12-13T08:19:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b9c4ea731953",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-05bff910df858c37-unrel-018",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2509.11206",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2509.11206",
+    "identity_tokens": [
+      "arXiv:2509.11206"
+    ],
+    "reason": "LLM-as-a-Judgeの出力を機能的断片へ分解して評価の不整合を見つけやすくする対話システムEvaletとそのユーザー研究であり、評価実務の支援ツールであって推論システムへの貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-13T08:19:28+00:00",
+    "last_checked_at": "2026-12-13T08:19:28+00:00",
+    "linked_from": [],
+    "title": "Evalet: Evaluating Large Language Models through Functional Fragmentation"
+  },
+  "processed_at": "2026-12-13T08:19:28+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-05bff910df85",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

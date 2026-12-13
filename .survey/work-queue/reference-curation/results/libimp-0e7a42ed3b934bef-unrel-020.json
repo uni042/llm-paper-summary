@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0e7a42ed3b934bef-unrel-020",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/icassp48485.2024.10446887",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/icassp48485.2024.10446887",
+    "identity_tokens": [
+      "DOI:10.1109/icassp48485.2024.10446887"
+    ],
+    "reason": "双方向Transformerと対照学習で学生の次問正答確率を予測する知識追跡Bi-CL4KTであり、対象は教育データの予測タスクであってLLM推論システムではないため対象外とする。",
+    "first_checked_at": "2026-12-13T08:19:29+00:00",
+    "last_checked_at": "2026-12-13T08:19:29+00:00",
+    "linked_from": [],
+    "title": "Contrastive Learning with Bidirectional Transformers for Knowledge Tracing"
+  },
+  "processed_at": "2026-12-13T08:19:29+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0e7a42ed3b93",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

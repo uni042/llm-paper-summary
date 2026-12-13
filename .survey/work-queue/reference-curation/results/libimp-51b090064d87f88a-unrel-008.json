@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-51b090064d87f88a-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2512.12117",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2512.12117",
+    "identity_tokens": [
+      "arXiv:2512.12117"
+    ],
+    "reason": "疎な語彙一致・密な意味類似・ファイル横断依存の組合せで引用付きコード理解のハルシネーションを抑える検索方式を30リポジトリで評価する研究であり、コード理解支援の検索品質が主題で推論システムへの貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-13T08:19:31+00:00",
+    "last_checked_at": "2026-12-13T08:19:31+00:00",
+    "linked_from": [],
+    "title": "Citation-Grounded Code Comprehension: Preventing LLM Hallucination Through Hybrid Retrieval and Graph-Augmented Context"
+  },
+  "processed_at": "2026-12-13T08:19:31+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-51b090064d87",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

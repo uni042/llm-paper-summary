@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0e7a42ed3b934bef-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/icde65448.2025.00300",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/icde65448.2025.00300",
+    "identity_tokens": [
+      "DOI:10.1109/icde65448.2025.00300"
+    ],
+    "reason": "EPASはLLMベースのログ解析について、動的非同期スケジューリング等でLLMクエリの逐次処理の非効率を解消するパーサであり、LLMクエリのスケジューリングという推論実行機構には関連するが、主目的はログ解析という応用のスループットとテンプレート品質であり汎用サービング機構の提案ではないためborderlineとする。",
+    "first_checked_at": "2026-12-13T08:19:29+00:00",
+    "last_checked_at": "2026-12-13T08:19:29+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "EPAS: Efficient Online Log Parsing via Asynchronous Scheduling of LLM Queries"
+  },
+  "processed_at": "2026-12-13T08:19:29+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0e7a42ed3b93",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

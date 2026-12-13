@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-51b090064d87f88a-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2508.17028",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2508.17028",
+    "identity_tokens": [
+      "arXiv:2508.17028"
+    ],
+    "reason": "質問と表セルの意味的類似とセル間の暗黙関係を使うエンティティ指向検索とグラフクエリ言語で表理解を改善する手法であり、表QAの精度改善が目的で推論システムへの貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-13T08:19:30+00:00",
+    "last_checked_at": "2026-12-13T08:19:30+00:00",
+    "linked_from": [],
+    "title": "Improving Table Understanding with LLMs and Entity-Oriented Search"
+  },
+  "processed_at": "2026-12-13T08:19:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-51b090064d87",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-13T08:12:25+00:00",
-  "record_count": 16238,
+  "updated_at": "2026-12-13T08:19:34+00:00",
+  "record_count": 16250,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -257071,6 +257071,162 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "DynamicMind: A Tri-Mode Thinking System for Large Language Models"
+    },
+    "DOI:10.1109/airc64931.2025.11077480": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/airc64931.2025.11077480",
+      "identity_tokens": [
+        "DOI:10.1109/airc64931.2025.11077480"
+      ],
+      "reason": "異種LLMエージェント間の知識検索と通信プロトコルを最適化しトークン使用量を45%削減したと謳うマルチエージェント枠組みであり、推論コスト削減に触れるが対象はエージェント編成層でありモデル推論・サービング機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-13T08:19:27+00:00",
+      "last_checked_at": "2026-12-13T08:19:27+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "LLM-Powered Multi-Agent Systems: A Technical Framework for Collaborative Intelligence Through Optimized Knowledge Retrieval and Communication"
+    },
+    "arXiv:2308.04373": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2308.04373",
+      "identity_tokens": [
+        "arXiv:2308.04373"
+      ],
+      "reason": "連合学習で侵害クライアントによるモデル探索と回避攻撃を防ぐためTEE（信頼実行環境）でTransformerを遮蔽するPeltaは、モデル実行環境の保護機構という点で推論基盤に近いが、目的は攻撃緩和であり推論効率や実行方式の改善ではないためborderlineとした。",
+      "first_checked_at": "2026-12-13T08:19:28+00:00",
+      "last_checked_at": "2026-12-13T08:19:28+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Pelta: shielding transformers to mitigate evasion attacks in federated learning"
+    },
+    "arXiv:2310.20078": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2310.20078",
+      "identity_tokens": [
+        "arXiv:2310.20078"
+      ],
+      "reason": "PyTorch 2.0のような動的深層学習コンパイラの完全性・堅牢性をファジングで検証するTorchProbeは推論基盤を支えるコンパイラ基盤のツールだが、対象はコンパイラのバグ検出であり推論実行機構そのものの改善ではないためborderlineとした。",
+      "first_checked_at": "2026-12-13T08:19:28+00:00",
+      "last_checked_at": "2026-12-13T08:19:28+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "TorchProbe: Fuzzing Dynamic Deep Learning Compilers"
+    },
+    "arXiv:2405.08400": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2405.08400",
+      "identity_tokens": [
+        "arXiv:2405.08400"
+      ],
+      "reason": "文体特徴と文ごとに更新されるキーでトークン確率を生成時に操作する文体透かしはデコード時の確率操作という推論時介入ではあるが、目的は透かし埋め込みであり推論の効率や資源配分への貢献ではないためborderlineとした。",
+      "first_checked_at": "2026-12-13T08:19:28+00:00",
+      "last_checked_at": "2026-12-13T08:19:28+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Stylometric Watermarks for Large Language Models"
+    },
+    "arXiv:2506.09173": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2506.09173",
+      "identity_tokens": [
+        "arXiv:2506.09173"
+      ],
+      "reason": "情報獲得アクションの期待情報利得とコストを貪欲な木探索で釣り合わせるテスト時ポリシーCuriosiTreeは推論時の探索資源配分を扱うが、検証は臨床診断シミュレーションという特定応用であり汎用の推論・デコード機構としての具体性は限られるためborderlineとした。",
+      "first_checked_at": "2026-12-13T08:19:28+00:00",
+      "last_checked_at": "2026-12-13T08:19:28+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "The Curious Language Model: Strategic Test-Time Information Acquisition"
+    },
+    "DOI:10.1109/icde65448.2025.00300": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icde65448.2025.00300",
+      "identity_tokens": [
+        "DOI:10.1109/icde65448.2025.00300"
+      ],
+      "reason": "EPASはLLMベースのログ解析について、動的非同期スケジューリング等でLLMクエリの逐次処理の非効率を解消するパーサであり、LLMクエリのスケジューリングという推論実行機構には関連するが、主目的はログ解析という応用のスループットとテンプレート品質であり汎用サービング機構の提案ではないためborderlineとする。",
+      "first_checked_at": "2026-12-13T08:19:29+00:00",
+      "last_checked_at": "2026-12-13T08:19:29+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "EPAS: Efficient Online Log Parsing via Asynchronous Scheduling of LLM Queries"
+    },
+    "DOI:10.1109/cain66642.2025.00010": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/cain66642.2025.00010",
+      "identity_tokens": [
+        "DOI:10.1109/cain66642.2025.00010"
+      ],
+      "reason": "本番環境向けLLMガードレールコンポーネントをモノリスからマイクロサービスへ再構成し実行時性能の改善や保守性を得た実装経験の報告であり、本番LLM基盤の運用には関連するが、主眼はガードレールという安全性コンポーネントの設計経験で推論システム自体の機構的貢献は薄いためborderlineとする。",
+      "first_checked_at": "2026-12-13T08:19:29+00:00",
+      "last_checked_at": "2026-12-13T08:19:29+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Designing and Implementing LLM Guardrails Components in Production Environments"
+    },
+    "DOI:10.1109/tmc.2024.3464491": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tmc.2024.3464491",
+      "identity_tokens": [
+        "DOI:10.1109/tmc.2024.3464491"
+      ],
+      "reason": "モバイルクラウドで期限と規模の異なる深層学習ジョブをレンタルサーバへ割り当て賃借コストを最小化するCRSは資源スケジューリング基盤に近いが、対象は学習を含む汎用DLジョブでありLLM推論サービングへの特化は確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-13T08:19:30+00:00",
+      "last_checked_at": "2026-12-13T08:19:30+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "CRS: A Cost-Aware Resource Scheduling Framework for Deep Learning Task Orchestration in Mobile Clouds"
+    },
+    "arXiv:2508.04412": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2508.04412",
+      "identity_tokens": [
+        "arXiv:2508.04412"
+      ],
+      "reason": "Webエージェントへ渡すDOMスナップショットを行動可能性を保ちながらダウンサンプリングするD2Snapは、HTMLの過大なトークンフットプリントという入力側の推論コスト問題へ直接対処するが、対象はWebエージェントのUI状態直列化に限られる応用固有の前処理のためborderlineとした。",
+      "first_checked_at": "2026-12-13T08:19:30+00:00",
+      "last_checked_at": "2026-12-13T08:19:30+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Beyond Pixels: Exploring DOM Downsampling for LLM-Based Web Agents"
+    },
+    "DOI:10.1109/oecc56963.2023.10209762": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/oecc56963.2023.10209762",
+      "identity_tokens": [
+        "DOI:10.1109/oecc56963.2023.10209762"
+      ],
+      "reason": "800Gb/s級データセンタ相互接続のIM/DD送受信機で色分散を補償するニューラルネットイコライザの実機実装トレードオフを論じる研究であり、NN推論のハードウェア実装に触れるが対象は光通信デバイス固有の等化処理に限られるためborderlineとした。",
+      "first_checked_at": "2026-12-13T08:19:30+00:00",
+      "last_checked_at": "2026-12-13T08:19:30+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Towards Neural Network Equalizer Implementations for IM/DD Transceivers"
+    },
+    "arXiv:2503.05473": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2503.05473",
+      "identity_tokens": [
+        "arXiv:2503.05473"
+      ],
+      "reason": "多様な基盤モデルの群れを進化理論に基づき編成するSociety of HiveMindは基盤モデルのアクセシビリティとスケーラビリティをマルチエージェント編成で扱う枠組みだが、改善の主眼は推論タスクの集合的性能であり推論実行機構の具体的な提案は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-13T08:19:33+00:00",
+      "last_checked_at": "2026-12-13T08:19:33+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "The Society of HiveMind: Multi-Agent Optimization of Foundation Model Swarms to Unlock the Potential of Collective Intelligence"
+    },
+    "arXiv:2504.06650": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2504.06650",
+      "identity_tokens": [
+        "arXiv:2504.06650"
+      ],
+      "reason": "LLMの活性空間で内在的推論能力を検出する線形分類器を木構造応答探索のスコア付けに使うThoughtProbeは計算資源を有望な推論方向へ配分すると謳うが、主目的は推論能力の引き出しであり探索の品質改善が中心で、資源削減の機構としての実証は副次的なためborderlineとした。",
+      "first_checked_at": "2026-12-13T08:19:33+00:00",
+      "last_checked_at": "2026-12-13T08:19:33+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "ThoughtProbe: Classifier-Guided Thought Space Exploration Leveraging LLM Intrinsic Reasoning"
     }
   }
 }

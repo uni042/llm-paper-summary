@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b9c4ea73195301b7-border-016",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2504.06650",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2504.06650",
+    "identity_tokens": [
+      "arXiv:2504.06650"
+    ],
+    "reason": "LLMの活性空間で内在的推論能力を検出する線形分類器を木構造応答探索のスコア付けに使うThoughtProbeは計算資源を有望な推論方向へ配分すると謳うが、主目的は推論能力の引き出しであり探索の品質改善が中心で、資源削減の機構としての実証は副次的なためborderlineとした。",
+    "first_checked_at": "2026-12-13T08:19:33+00:00",
+    "last_checked_at": "2026-12-13T08:19:33+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "ThoughtProbe: Classifier-Guided Thought Space Exploration Leveraging LLM Intrinsic Reasoning"
+  },
+  "processed_at": "2026-12-13T08:19:33+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b9c4ea731953",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

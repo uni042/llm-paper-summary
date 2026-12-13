@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2763656d0af7370c-unrel-018",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:1f9b6bc50a96def2f0d960df54aefe04b960ae84",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:1f9b6bc50a96def2f0d960df54aefe04b960ae84",
+    "identity_tokens": [
+      "SemanticScholar:1f9b6bc50a96def2f0d960df54aefe04b960ae84"
+    ],
+    "reason": "タイトルがドメインフィードバックによる分子最適化へのLLM利用という創薬・分子設計応用を明示しており、LLM推論システムへの技術的貢献はタイトル上確認できないため、タイトル先行走査でunrelatedとした。",
+    "first_checked_at": "2026-12-13T08:19:29+00:00",
+    "last_checked_at": "2026-12-13T08:19:29+00:00",
+    "linked_from": [],
+    "title": "Utilizing Large Language Models in an iterative paradigm with domain feedback for molecule optimization"
+  },
+  "processed_at": "2026-12-13T08:19:29+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2763656d0af7",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
