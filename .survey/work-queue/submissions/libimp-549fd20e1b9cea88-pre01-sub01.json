@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Multidimensional Online Resource Allocation for Large Language Model Services under Nonstationary Demand",
+      "source_url": "https://arxiv.org/abs/2302.08234",
+      "year": 2023,
+      "published": "2023-02-16",
+      "venue": null,
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "We study multidimensional online generalized assignment under nonstationary arrivals, motivated by resource allocation for large language model agent services. Providers may commit model and tool allowances to agent tasks upon admission, reserving budgets for their internal execution loops. Each request is rejected or accepted with an irrevocable assignment to one compatible server, earning reward and consuming a vector of its nonreplenishing budgets. Arrivals are independent with known, potentially time-varying type distributions. Scalar reductions can discard feasible combinations of requests with complementary resource requirements. To maximize expected reward, we develop Vector-Aware Best-Fit, which combines linear-programming-guided candidate routing with calibrated acceptance while retaining vector feasibility. Relative to the expected clairvoyant offline optimum, its guarantee improves on scalar reduction in the multidimensional case and has the best possible inverse-dimensional order. With an appropriate acceptance parameter, the proposed policy attains the optimal competitive ratio on all-heavy instances, where every feasible assignment consumes more than half of at least one resource budget. We further develop two heuristics that retain its performance guarantee. Computational results show that the heuristics perform well against benchmarks in most tested settings, especially when capacity is scarce relative to demand.",
+      "identifiers": [
+        "SemanticScholar:7a0c877fc1fac024d22664b3b977f71d72556efa"
+      ],
+      "semantic_scholar_id": "7a0c877fc1fac024d22664b3b977f71d72556efa",
+      "canonical_id": "arXiv:2302.08234",
+      "arxiv_id": "2302.08234",
+      "authors": [
+        "Hao Wang",
+        "Zihao Li",
+        "Zhen-Zhen Yan"
+      ],
+      "priority": 2,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 2,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 1396,
+        "matched_prestigious_venue": null
+      },
+      "reason": "非定常需要の下でLLMエージェントサービスの要求を、モデル・ツール枠を含む多次元予算を消費する割当てとしてオンラインで受付・サーバ割当てするVector-Aware Best-Fitを提案し競合比の保証まで示しており、LLMサービングの資源配分・スケジューリングへの直接の技術的貢献が一次要旨で確認できるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-549fd20e1b9c",
+    "round": "libimp-549fd20e1b9cea88-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-549fd20e1b9cea88-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-549fd20e1b9cea88-pre01.json",
+    "receipt": "sha256:e723df441784e5c352fe14c3664772085023cd3c18da6f4c59119747e6ceb58e"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-549fd20e1b9c",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
