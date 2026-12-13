@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Learning Augmented Cold Start Mitigation for Serverless Machine Learning Inference",
+      "source_url": "https://doi.org/10.1109/ICBASE70763.2026.11619480",
+      "year": 2026,
+      "published": "2026-06-01",
+      "venue": "2026 7th International Conference on Big Data & Artificial Intelligence & Software Engineering (ICBASE)",
+      "citation_count": 11,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Deploying machine learning (ML) inference services on serverless platforms suffers from significant cold start penalties, especially under bursty workloads. Existing mitigation strategies, such as fixed-threshold pre-warming or reactive scaling, often fail to adequately balance startup latency with idle resource costs. In this paper, we propose LEAP (Learning-Enhanced Adaptive Pre-warming), a prediction-driven framework that jointly optimizes burst forecasting and shared container pool orchestration for serverless ML inference. LEAP employs a lightweight Temporal Convolutional Network to predict request bursts within short future windows, and couples predictions with a model-affinity-aware shared pool that consolidates similar inference workloads into pre-warmed containers. We evaluate LEAP on workloads derived from the Azure Functions Trace and demonstrate that it reduces cold start ratios by 24-52% (absolute) and P95 tail latency by 38-66% compared to a no-pre-warming baseline. Relative to a no-pre-warming policy, these improvements incur an idle resource cost overhead of 24-62%, a tradeoff that is particularly favorable under bursty and holiday workloads where the latency reduction is most pronounced. Ablation studies confirm that the combination of prediction and shared pooling provides complementary benefits that neither component achieves alone.",
+      "identifiers": [
+        "SemanticScholar:fa66d5a82da55c7cc2d32fa05b32fc17ee0b0535"
+      ],
+      "semantic_scholar_id": "fa66d5a82da55c7cc2d32fa05b32fc17ee0b0535",
+      "doi": "10.1109/ICBASE70763.2026.11619480",
+      "canonical_id": "DOI:10.1109/ICBASE70763.2026.11619480",
+      "authors": [
+        "Jiejun Jiang",
+        "Jiahui Hu",
+        "Yiyun Lyu"
+      ],
+      "priority": 111,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 11,
+        "citation_count": 11,
+        "total": 111,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 195,
+        "matched_prestigious_venue": null
+      },
+      "reason": "サーバーレス基盤上のML推論サービスの冷起動ペナルティに対し、軽量TCNでバーストを予測して事前温めを行い、モデル親和性を考慮した共有コンテナプールで類似推論ワークロードを集約するLEAPを提案し、Azure Functionsトレース由来の負荷で冷起動率を24〜52ポイント、P95遅延を38〜66%削減しており、推論サービング基盤への直接の技術的貢献が一次要旨で確認できるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-1605e137e109",
+    "round": "libimp-1605e137e1097e93-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-1605e137e1097e93-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-1605e137e1097e93-pre01.json",
+    "receipt": "sha256:12679ea736941d0955937c83ea5722f01df5c5f1e6da3f53958f67e636e5560f"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-1605e137e109",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

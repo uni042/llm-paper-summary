@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "PowerGrad: Hierarchical Power Management for Power-Limited ML Inference Clusters",
+      "source_url": "https://doi.org/10.1109/ISCA66397.2026.00166",
+      "year": 2026,
+      "published": "2026-06-01",
+      "venue": "International Symposium on Computer Architecture",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "As machine learning (ML) workloads demand more power and datacenters integrate renewable energy, workloads have to deal with situations where power demands exceed supply. In such situations, intelligently allocating the power among the nodes is key to maximizing efficiency. However, this is hard to do for ML inference workloads, where system administrators cannot profile the workload ahead of time. To address this challenge, this paper proposes PowerGrad, a hierarchical power-management framework for power-limited ML inference clusters. The idea is to dynamically identify the performance gradient of each running workload, which characterizes the performance sensitivity of the workload to power changes. At runtime, a Gradient Estimator collects hardware measurements and uses them to estimate performance gradients. Then, to maximize efficiency, Local Controllers and Hierarchical Controllers re-distribute the power from low-gradient workloads to high-gradient ones within a node and across nodes, respectively. PowerGrad is especially effective for severely power-limited environments, where every node demands more power than its maximum allocation. While PowerGrad can be applied to a variety of compute architectures, it needs dynamic hardware performance counter information that is unavailable in GPUs and accelerators. Consequently, we demonstrate PowerGrad on two CPU clusters running popular ML inference workloads in power-limited setups. The results show that PowerGrad is both effective and easily retargetable across different architectures. In traditional dualCPU nodes, PowerGrad reduces the average and tail latencies by a mean of $\\mathbf{2 2. 9 \\%}$ and $\\mathbf{2 3. 0 \\%}$, respectively, relative to the strongest of a set of software-transparent baselines. In single-CPU nodes with ML acceleration support, PowerGrad reduces the average and tail latencies by a mean of 9.0% and 9.9%, respectively.",
+      "identifiers": [
+        "SemanticScholar:717098b3f5ccabbea571f44e3b9865169ea30ae7"
+      ],
+      "semantic_scholar_id": "717098b3f5ccabbea571f44e3b9865169ea30ae7",
+      "doi": "10.1109/ISCA66397.2026.00166",
+      "canonical_id": "DOI:10.1109/ISCA66397.2026.00166",
+      "authors": [
+        "Hyoungwook Nam",
+        "Raghavendra Pradyumna Pothukuchi",
+        "A. Buyuktosunoglu",
+        "Aporva Amarnath",
+        "P. Bose",
+        "J. Torrellas"
+      ],
+      "priority": 111,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 10,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 111,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 195,
+        "matched_prestigious_venue": "International Symposium on Computer Architecture"
+      },
+      "reason": "PowerGradは電力制限下のML推論クラスタで、各ワークロードの性能の電力感度（性能勾配）を実行時に推定し階層制御で電力を動的配分する枠組みであり、推論クラスタの運用・スケジューリングそのものを対象とするため。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-3a98b037f298",
+    "round": "libimp-3a98b037f2985164-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-3a98b037f2985164-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-3a98b037f2985164-pre01.json",
+    "receipt": "sha256:8977c4f7df26feb49ac4ee2ece222a08b614d0209835d7bdcf696164fd81829a"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-3a98b037f298",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

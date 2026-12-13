@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "A Survey on Lightweight Simulation Frameworks for Large-scale LLM Workloads",
+      "source_url": "https://doi.org/10.1109/ICTC66702.2025.11388621",
+      "year": 2025,
+      "published": "2025-10-14",
+      "venue": "Information and Communication Technology Convergence",
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "As large language model (LLM) workloads continue to grow in scale and diversity, the need for simulator frameworks that can quickly and conveniently evaluate the performance of LLM workloads on a given device is becoming increasingly important. Unlike cycle-accurate simulators, which require long simulation times due to the size of these workloads, lightweight simulators offer fast performance estimation by profiling or analyzing hardware characteristics and workload mappings. This survey paper provides a summary and analysis of lightweight LLM simulator frameworks proposed in prior work. We believe this survey offers valuable insights to guide not only the design of lightweight and accurate simulators for LLM workloads but also to support LLM developers and hardware designers.",
+      "identifiers": [
+        "SemanticScholar:e2ff03d1cc91cda8acf317e91402a33d75282f02"
+      ],
+      "semantic_scholar_id": "e2ff03d1cc91cda8acf317e91402a33d75282f02",
+      "doi": "10.1109/ICTC66702.2025.11388621",
+      "canonical_id": "DOI:10.1109/ICTC66702.2025.11388621",
+      "authors": [
+        "Jinseop Im",
+        "Taekwon Lee",
+        "Jehyeon Bang",
+        "Minsoo Rhu"
+      ],
+      "priority": 0,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 0,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 425,
+        "matched_prestigious_venue": null
+      },
+      "reason": "大規模LLMワークロードの性能を所与のデバイス上で高速に見積もる軽量シミュレータ群を、プロファイリングやハードウェア特性解析に基づく推定手法の観点から総覧・分析したサーベイであり、推論基盤の性能シミュレーションそのものを対象とするため。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-0f4935899fbd",
+    "round": "libimp-0f4935899fbd61d5-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-0f4935899fbd61d5-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-0f4935899fbd61d5-pre01.json",
+    "receipt": "sha256:32542267c09edb594d374a324b4f7197499ca831e93f8bf15a776fe34e91acae"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-0f4935899fbd",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
