@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-641fb196046bbced-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:2d3eacbf522ffa329aa91f30d895ba1dfd89a7a3",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:2d3eacbf522ffa329aa91f30d895ba1dfd89a7a3",
+    "identity_tokens": [
+      "SemanticScholar:2d3eacbf522ffa329aa91f30d895ba1dfd89a7a3"
+    ],
+    "reason": "タイトル自体が科学論文からの引用極性同定を深層学習で行う学術テキスト分類応用であることを明示しており、LLM推論システムの主題ではないためタイトル段階で除外する。",
+    "first_checked_at": "2026-12-13T14:36:29+00:00",
+    "last_checked_at": "2026-12-13T14:36:29+00:00",
+    "linked_from": [],
+    "title": "Citation Polarity Identification From Scientific Articles Using Deep Learning Methods"
+  },
+  "processed_at": "2026-12-13T14:36:29+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-641fb196046b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

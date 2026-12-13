@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2b60e4ab503d1823-unrel-011",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2511.04053",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2511.04053",
+    "identity_tokens": [
+      "arXiv:2511.04053"
+    ],
+    "reason": "線形プロービングと偏相関分析で、LLMが複数の数値属性を共有潜在部分空間に符号化し無関係な文脈で大きさ表現がずれることを示す解釈可能性の研究であり、表現の分析に留まり推論システムへの貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-13T14:36:27+00:00",
+    "last_checked_at": "2026-12-13T14:36:27+00:00",
+    "linked_from": [],
+    "title": "Interpreting Multi-Attribute Confounding through Numerical Attributes in Large Language Models"
+  },
+  "processed_at": "2026-12-13T14:36:27+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2b60e4ab503d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

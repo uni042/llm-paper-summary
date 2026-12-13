@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9fb19901bfba1b6b-border-016",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.18653/2026.babylm-main.54",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.18653/2026.babylm-main.54",
+    "identity_tokens": [
+      "DOI:10.18653/2026.babylm-main.54"
+    ],
+    "reason": "層共有を繰り返すIterative TransformerがBabyLMの10Mトークンというデータ制約下で24層標準モデルを上回ることを示す研究であり、パラメータ削減アーキテクチャではあるが主題はデータ効率の良い言語モデリング（学習側）で推論時の効果は検証されていないためborderlineとした。",
+    "first_checked_at": "2026-12-13T14:36:30+00:00",
+    "last_checked_at": "2026-12-13T14:36:30+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Scaling Compute Instead of Parameters: Exploring Iterative Transformers for Data-Efficient Language Modeling"
+  },
+  "processed_at": "2026-12-13T14:36:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9fb19901bfba",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

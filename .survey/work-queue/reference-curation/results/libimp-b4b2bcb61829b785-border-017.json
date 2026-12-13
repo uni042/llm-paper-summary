@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b4b2bcb61829b785-border-017",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2406.09315",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2406.09315",
+    "identity_tokens": [
+      "arXiv:2406.09315"
+    ],
+    "reason": "Transformerを密な期待値最大化として解釈し、層ごとの増分を再帰学習してLoRA分解するVertical LoRAでパラメータ数を大幅に削減する設計パラダイムの提案であり、モデル容量削減は推論メモリにも関係しうるが一次要旨は学習パラメータ効率の検証で推論時の効果は示されていないためborderlineとした。",
+    "first_checked_at": "2026-12-13T14:36:31+00:00",
+    "last_checked_at": "2026-12-13T14:36:31+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Vertical LoRA: Dense Expectation-Maximization Interpretation of Transformers"
+  },
+  "processed_at": "2026-12-13T14:36:31+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b4b2bcb61829",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

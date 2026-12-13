@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-641fb196046bbced-unrel-019",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:4e61e88389c96e5654f4f25a327144456b906198",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:4e61e88389c96e5654f4f25a327144456b906198",
+    "identity_tokens": [
+      "SemanticScholar:4e61e88389c96e5654f4f25a327144456b906198"
+    ],
+    "reason": "タイトル自体が抽出型質問応答タスクにLLMを使うSEBRAGという質問応答応用であることを明示しており、LLM推論システムの主題ではないためタイトル段階で除外する。",
+    "first_checked_at": "2026-12-13T14:36:29+00:00",
+    "last_checked_at": "2026-12-13T14:36:29+00:00",
+    "linked_from": [],
+    "title": "SEBRAG : Vers l'Utilisation des LLM pour une Tâche de Questions-Réponses Extractive"
+  },
+  "processed_at": "2026-12-13T14:36:29+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-641fb196046b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

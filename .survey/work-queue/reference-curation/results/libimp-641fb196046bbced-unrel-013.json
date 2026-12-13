@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-641fb196046bbced-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "SemanticScholar:296e41796df18360b63cd10057e037af95e8b596",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "SemanticScholar:296e41796df18360b63cd10057e037af95e8b596",
+    "identity_tokens": [
+      "SemanticScholar:296e41796df18360b63cd10057e037af95e8b596"
+    ],
+    "reason": "タイトル自体が野生動物認識のための組み込み深層学習WildCountという生態観察応用であることを明示しており、LLM推論システムの主題ではないためタイトル段階で除外する。",
+    "first_checked_at": "2026-12-13T14:36:29+00:00",
+    "last_checked_at": "2026-12-13T14:36:29+00:00",
+    "linked_from": [],
+    "title": "WildCount: Embedded Deep Learning for Wildlife Recognition"
+  },
+  "processed_at": "2026-12-13T14:36:29+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-641fb196046b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

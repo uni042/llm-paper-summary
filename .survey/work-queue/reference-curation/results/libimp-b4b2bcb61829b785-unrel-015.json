@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b4b2bcb61829b785-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2403.01999",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2403.01999",
+    "identity_tokens": [
+      "arXiv:2403.01999"
+    ],
+    "reason": "密検索能力を基盤LLMから分離し、LLMの層を統一検索空間へ非侵襲的に協調させるLMORTでゼロショット検索性能を得る研究であり、検索能力の統合が目的で推論の効率や実行基盤への貢献ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-13T14:36:31+00:00",
+    "last_checked_at": "2026-12-13T14:36:31+00:00",
+    "linked_from": [],
+    "title": "LLM-Oriented Retrieval Tuner"
+  },
+  "processed_at": "2026-12-13T14:36:31+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b4b2bcb61829",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

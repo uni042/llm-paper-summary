@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-53f584f1bc7a3a87-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2105.02358",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2105.02358",
+    "identity_tokens": [
+      "arXiv:2105.02358"
+    ],
+    "reason": "2つの線形層で実装できる外部注意を提案し自己注意を置き換えて視覚タスクで線形複雑度を示したアーキテクチャ研究であり、対象は画像特徴表現のための注意設計であってLLM推論システムの実行機構ではないため対象外とする。",
+    "first_checked_at": "2026-12-13T14:36:28+00:00",
+    "last_checked_at": "2026-12-13T14:36:28+00:00",
+    "linked_from": [],
+    "title": "Beyond Self-Attention: External Attention Using Two Linear Layers for Visual Tasks"
+  },
+  "processed_at": "2026-12-13T14:36:28+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-53f584f1bc7a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

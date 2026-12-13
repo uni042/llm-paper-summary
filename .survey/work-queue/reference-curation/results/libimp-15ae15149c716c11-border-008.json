@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-15ae15149c716c11-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.48550/arxiv.2512.00837",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.48550/arxiv.2512.00837",
+    "identity_tokens": [
+      "DOI:10.48550/arxiv.2512.00837",
+      "arXiv:2512.00837"
+    ],
+    "reason": "WaterSearchはシードプール制御で多様な並行生成を行い文単位の探索で透かし信号と文章品質を両立させるデコード時枠組みであり、生成過程の探索・並行生成の機構として推論に隣接するが、目的は透かし埋め込みであって推論効率やサービングの改善ではないためボーダーラインとする。",
+    "first_checked_at": "2026-12-13T14:36:25+00:00",
+    "last_checked_at": "2026-12-13T14:36:25+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "WaterSearch: A Quality-Aware Search-based Watermarking Framework for Large Language Models"
+  },
+  "processed_at": "2026-12-13T14:36:25+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-15ae15149c71",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

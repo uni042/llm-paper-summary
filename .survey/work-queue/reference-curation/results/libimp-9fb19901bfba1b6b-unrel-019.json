@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9fb19901bfba1b6b-unrel-019",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.18653/v1/2025.argmining-1.25",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.18653/v1/2025.argmining-1.25",
+    "identity_tokens": [
+      "DOI:10.18653/v1/2025.argmining-1.25"
+    ],
+    "reason": "議論テキストから批判的質問を生成するCQs-Gen 2025参加報告で、CoTとToTの多段推論プロンプティングの効果を比較する研究であり、質問生成という応用のプロンプト手法比較に留まり推論機構への貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-13T14:36:30+00:00",
+    "last_checked_at": "2026-12-13T14:36:30+00:00",
+    "linked_from": [],
+    "title": "Tdnguyen at CQs-Gen 2025: Adapt Large Language Models with Multi-Step Reasoning for Critical Questions Generation"
+  },
+  "processed_at": "2026-12-13T14:36:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9fb19901bfba",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2b60e4ab503d1823-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2510.00324",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2510.00324",
+    "identity_tokens": [
+      "arXiv:2510.00324"
+    ],
+    "reason": "関数単位のコード検索において検索器表現・プログラミング言語・LLM-as-a-judgeの選択が人手注釈との一致に与える影響を比較する研究であり、コード検索評価の実証分析に留まり推論システムへの貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-13T14:36:27+00:00",
+    "last_checked_at": "2026-12-13T14:36:27+00:00",
+    "linked_from": [],
+    "title": "Which Programming Language and Model Work Best With LLM-as-a-judge for Code Retrieval?"
+  },
+  "processed_at": "2026-12-13T14:36:27+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2b60e4ab503d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-53f584f1bc7a3a87-unrel-008",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2605.07804",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2605.07804",
+    "identity_tokens": [
+      "arXiv:2605.07804"
+    ],
+    "reason": "オンポリシー蒸留で生徒の接頭辞が教師から逸脱した時点で報酬を減衰しロールアウトを打ち切るPrune-OPDの学習枠組みであり、生成打ち切りは学習時の計算配分の工夫であって、デプロイ後の推論サービング機構ではないため対象外とする。",
+    "first_checked_at": "2026-12-13T14:36:28+00:00",
+    "last_checked_at": "2026-12-13T14:36:28+00:00",
+    "linked_from": [],
+    "title": "Prune-OPD: Efficient and Reliable On-Policy Distillation for Long-Horizon Reasoning"
+  },
+  "processed_at": "2026-12-13T14:36:28+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-53f584f1bc7a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

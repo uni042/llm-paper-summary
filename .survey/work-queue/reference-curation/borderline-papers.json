@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-13T14:34:50+00:00",
-  "record_count": 16299,
+  "updated_at": "2026-12-13T14:36:33+00:00",
+  "record_count": 16323,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -257866,6 +257866,319 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Fast and Accurate Contextual Knowledge Extraction Using Cascading Language Model Chains and Candidate Answers"
+    },
+    "DOI:10.4236/jilsa.2026.183014": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.4236/jilsa.2026.183014",
+      "identity_tokens": [
+        "DOI:10.4236/jilsa.2026.183014"
+      ],
+      "reason": "XSS検出用TransformerエンコーダにRoPEとFlash Attentionを組み込み学習・推論の高速化とメモリ削減をうたう研究であり、推論最適化カーネルの利用を含む点は関連するが、対象は小規模なセキュリティ検出モデルでありLLMサービング機構の提案ではないためボーダーラインとする。",
+      "first_checked_at": "2026-12-13T14:36:25+00:00",
+      "last_checked_at": "2026-12-13T14:36:25+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Enhancing Cross-Site Scripting (XSS) Attacks Detection through Modern Transformer Architecture Optimizations"
+    },
+    "DOI:10.48550/arxiv.2512.00837": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.48550/arxiv.2512.00837",
+      "identity_tokens": [
+        "DOI:10.48550/arxiv.2512.00837",
+        "arXiv:2512.00837"
+      ],
+      "reason": "WaterSearchはシードプール制御で多様な並行生成を行い文単位の探索で透かし信号と文章品質を両立させるデコード時枠組みであり、生成過程の探索・並行生成の機構として推論に隣接するが、目的は透かし埋め込みであって推論効率やサービングの改善ではないためボーダーラインとする。",
+      "first_checked_at": "2026-12-13T14:36:25+00:00",
+      "last_checked_at": "2026-12-13T14:36:25+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "WaterSearch: A Quality-Aware Search-based Watermarking Framework for Large Language Models"
+    },
+    "arXiv:2507.13302": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2507.13302",
+      "identity_tokens": [
+        "arXiv:2507.13302"
+      ],
+      "reason": "Generative Energy Arenaは人間評価アリーナにLLM応答のエネルギー消費の観点を組み込む評価枠組みであり、推論コストの計測に隣接する要素はあるが、主眼は人間選好評価の運用設計であって推論基盤の計測機構そのものではないためボーダーラインとする。",
+      "first_checked_at": "2026-12-13T14:36:25+00:00",
+      "last_checked_at": "2026-12-13T14:36:25+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "The Generative Energy Arena (GEA): Incorporating Energy Awareness in Large Language Model Human Evaluations"
+    },
+    "arXiv:2509.10561": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2509.10561",
+      "identity_tokens": [
+        "arXiv:2509.10561"
+      ],
+      "reason": "AVECはローカルLLMへの委任クエリに差分プライバシーの適応予算配分とオンデバイス検証を課すプライバシー枠組みのポジションペーパーであり、オンデバイス推論の運用に隣接するが、評価はシミュレーションのみの概念設計で推論機構の実装・実測を伴わないためボーダーラインとする。",
+      "first_checked_at": "2026-12-13T14:36:25+00:00",
+      "last_checked_at": "2026-12-13T14:36:25+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "AVEC: Bootstrapping Privacy for Local LLMs"
+    },
+    "arXiv:2512.10234": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2512.10234",
+      "identity_tokens": [
+        "arXiv:2512.10234"
+      ],
+      "reason": "InFerActiveはLLMサンプリング結果を木構造で可視化し、幅優先サンプリングでランダムサンプリングと同等の有害応答カバレッジを最大5倍少ないサンプルで得る評価支援システムであり、サンプリング探索の効率化は推論過程に触れるが、主目的は安全性評価のワークフロー改善であってサービング機構ではないためボーダーラインとする。",
+      "first_checked_at": "2026-12-13T14:36:25+00:00",
+      "last_checked_at": "2026-12-13T14:36:25+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "InFerActive: Interactive Tree-Based Exploration of LLM Sampling for Safety Evaluation"
+    },
+    "arXiv:2602.03224": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.03224",
+      "identity_tokens": [
+        "arXiv:2602.03224"
+      ],
+      "reason": "パラメータ更新なしにエージェントの記憶をテスト時に進化させる際の信頼性低下（記憶の誤進化）をTrust-Memevoで測り、実行者と評価者が共有記憶バンクを統治するTAMEを提案する研究であり、推論時に働くエージェント記憶機構には触れるが主題は信頼性評価と統治でサービング効率への貢献ではないためborderlineとした。",
+      "first_checked_at": "2026-12-13T14:36:26+00:00",
+      "last_checked_at": "2026-12-13T14:36:26+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "TAME: A Trustworthy Test-Time Evolution of Agent Memory with Systematic Benchmarking"
+    },
+    "arXiv:2608.25618": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.25618",
+      "identity_tokens": [
+        "arXiv:2608.25618"
+      ],
+      "reason": "長文書VQAエージェントのワーキングメモリが答えを支えられるかを測るmemory-only answerability診断を導入し、その信号をGRPO報酬へ組み込むAWMの提案であり、エージェントの作業メモリという推論時状態管理に触れるが主眼はメモリ品質の診断と学習信号化で推論システム機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-13T14:36:26+00:00",
+      "last_checked_at": "2026-12-13T14:36:26+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "AWM: Answerable Working Memory for Long-Document VQA Agents"
+    },
+    "arXiv:2607.02579": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.02579",
+      "identity_tokens": [
+        "arXiv:2607.02579"
+      ],
+      "reason": "長期稼働エージェントが自身の実行軌跡から再利用可能な記憶を書く際の誤昇格を、依存関係を考慮した支持推定と反証検索でpromote/reject/needs-reviewに振り分けるGovMemを提案する研究であり、エージェント記憶の書き込み統治という推論時基盤に隣接するが対象は記憶内容の安全性統治でサービング機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-13T14:36:26+00:00",
+      "last_checked_at": "2026-12-13T14:36:26+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "When Not to Write Memory: Governing False Promotion from Correlated Agent Traces"
+    },
+    "arXiv:2607.08716": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.08716",
+      "identity_tokens": [
+        "arXiv:2607.08716"
+      ],
+      "reason": "長期タスクで決定的な状態が軌跡に埋もれるbehavioral state decayに対し、行動エージェントと並走するメモリエージェントが構造化メモリを更新し根拠あるリマインダを注入するか沈黙するかを決める能動的記憶介入の提案であり、推論時の文脈・状態管理機構として関連するが対象はエージェント応用の記憶運用でサービング基盤ではないためborderlineとした。",
+      "first_checked_at": "2026-12-13T14:36:26+00:00",
+      "last_checked_at": "2026-12-13T14:36:26+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Remember When It Matters: Proactive Memory Agent for Long-Horizon Agents"
+    },
+    "DOI:10.1145/3797905.3800534": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3797905.3800534",
+      "identity_tokens": [
+        "DOI:10.1145/3797905.3800534"
+      ],
+      "reason": "イベント駆動スケジューリング、ソフトウェア制御の軽量スレッディング、分割トランザクション型メモリアクセスを備えた新コアで不規則アプリの利用率を上げるUpDownメニーコアの提案であり、推論基盤にも通じうる計算機アーキテクチャではあるが対象はグラフ・スパース処理一般でLLM推論への適用や評価は示されていないためborderlineとした。",
+      "first_checked_at": "2026-12-13T14:36:26+00:00",
+      "last_checked_at": "2026-12-13T14:36:26+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "UpDown: Efficient Manycore based on Many Threading and Scalable Memory Parallelism"
+    },
+    "DOI:10.1109/icsft66733.2026.11506930": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icsft66733.2026.11506930",
+      "identity_tokens": [
+        "DOI:10.1109/icsft66733.2026.11506930"
+      ],
+      "reason": "マルチクラウドとエッジにまたがるAI推論の配置・信頼性統治・自動フェイルオーバー・遅延と可用性に基づく適応ルーティングをSRE駆動で統合するCloudburst AIの枠組みであり、分散推論のオーケストレーションという対象範囲には入るが一次要旨では方針レベルの記述に留まり具体機構と定量条件が不明瞭なためborderlineとした。",
+      "first_checked_at": "2026-12-13T14:36:26+00:00",
+      "last_checked_at": "2026-12-13T14:36:26+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Cloudburst AI: Orchestrating SRE-Driven AI Inference Across Multi-Cloud and Edge Zones"
+    },
+    "arXiv:2601.12894": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.12894",
+      "identity_tokens": [
+        "arXiv:2601.12894"
+      ],
+      "reason": "拡散ポリシーの多段デノイジングを、ロールアウト適応型のprune-then-reuseで活性化をキャッシュ再利用し観測条件付きプルーナで間引くSparse ActionGenによりリアルタイム化する提案であり、キャッシュ再利用による推論高速化機構そのものを扱うが対象はロボットの視覚運動制御でLLM推論ではないためborderlineとした。",
+      "first_checked_at": "2026-12-13T14:36:26+00:00",
+      "last_checked_at": "2026-12-13T14:36:26+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Sparse ActionGen: Accelerating Diffusion Policy with Real-time Pruning"
+    },
+    "DOI:10.1038/s41566-025-01633-0": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1038/s41566-025-01633-0",
+      "identity_tokens": [
+        "DOI:10.1038/s41566-025-01633-0"
+      ],
+      "reason": "フォトニクスと電子回路の3次元集積でチップ間データリンクを800Gb/s・50fJ/bit級まで高効率化した相互接続ハードウェアの実証であり、分散AI基盤の通信効率に直接関わるが、対象は光集積デバイスであってLLM推論システムのソフトウェア機構ではないためボーダーラインとする。",
+      "first_checked_at": "2026-12-13T14:36:28+00:00",
+      "last_checked_at": "2026-12-13T14:36:28+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Three-dimensional photonic integration for ultra-low-energy, high-bandwidth interchip data links"
+    },
+    "arXiv:2603.21366": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.21366",
+      "identity_tokens": [
+        "arXiv:2603.21366"
+      ],
+      "reason": "Relax Forcingは自己回帰ビデオ拡散の長時間生成で時間方向KVメモリの量と配置が動きの劣化を左右することを分析し、学習不要のKVメモリ機構を提案する研究であり、自己回帰推論におけるKVメモリ管理そのものを扱う点は中核領域に近いが、対象モデルがLLMではなくビデオ拡散モデルであり生成品質の改善が目的のためボーダーラインとする。",
+      "first_checked_at": "2026-12-13T14:36:28+00:00",
+      "last_checked_at": "2026-12-13T14:36:28+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Relax Forcing: Relaxed KV-Memory for Consistent Long Video Generation"
+    },
+    "arXiv:2602.19549": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.19549",
+      "identity_tokens": [
+        "arXiv:2602.19549"
+      ],
+      "reason": "視覚文書検索のマルチベクトル表現を適応プルーニングと階層マージの2段で圧縮し近無損失の圧縮範囲を広げたPrune-then-Mergeの研究であり、埋め込み圧縮による検索基盤の効率化は推論基盤の周辺領域だが、対象は検索側の表現圧縮であってLLMの生成推論機構ではないためボーダーラインとする。",
+      "first_checked_at": "2026-12-13T14:36:28+00:00",
+      "last_checked_at": "2026-12-13T14:36:28+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Sculpting the Vector Space: Towards Efficient Multi-Vector Visual Document Retrieval via Prune-then-Merge Framework"
+    },
+    "DOI:10.1109/siu66497.2025.11112080": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/siu66497.2025.11112080",
+      "identity_tokens": [
+        "DOI:10.1109/siu66497.2025.11112080"
+      ],
+      "reason": "高温サンプリング時にトルコ語の言語一貫性が崩れる問題に対し、min-pとtop-pというデコード時サンプリングパラメータの効果を最高裁判決要約で検証する研究であり、デコード機構に直接触れるものの目的は生成言語の一貫性という品質評価で推論効率・サービングへの貢献は示されていないためborderlineとした。",
+      "first_checked_at": "2026-12-13T14:36:30+00:00",
+      "last_checked_at": "2026-12-13T14:36:30+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Analysis of Consistency of Large Language Models for Low-Resource Languages like Turkish with Min-P and Top-P Sampling Parameters"
+    },
+    "DOI:10.18297/etd/3243": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18297/etd/3243",
+      "identity_tokens": [
+        "DOI:10.18297/etd/3243"
+      ],
+      "reason": "受容野の最適化によって解釈可能性・多様性と訓練・推論双方の計算/メモリ資源効率のバランスを取ることを論じる学位論文であり、推論時の資源効率に触れるものの対象は汎用DNNの表現学習でLLM推論への具体的機構や適用は示されていないためborderlineとした。",
+      "first_checked_at": "2026-12-13T14:36:30+00:00",
+      "last_checked_at": "2026-12-13T14:36:30+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Receptive fields optimization in deep learning for enhanced interpretability, diversity, and resource efficiency."
+    },
+    "DOI:10.18653/2026.babylm-main.54": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/2026.babylm-main.54",
+      "identity_tokens": [
+        "DOI:10.18653/2026.babylm-main.54"
+      ],
+      "reason": "層共有を繰り返すIterative TransformerがBabyLMの10Mトークンというデータ制約下で24層標準モデルを上回ることを示す研究であり、パラメータ削減アーキテクチャではあるが主題はデータ効率の良い言語モデリング（学習側）で推論時の効果は検証されていないためborderlineとした。",
+      "first_checked_at": "2026-12-13T14:36:30+00:00",
+      "last_checked_at": "2026-12-13T14:36:30+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Scaling Compute Instead of Parameters: Exploring Iterative Transformers for Data-Efficient Language Modeling"
+    },
+    "DOI:10.18653/2026.realm-1.24": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.18653/2026.realm-1.24",
+      "identity_tokens": [
+        "DOI:10.18653/2026.realm-1.24"
+      ],
+      "reason": "エージェントの軌跡コストを5成分に分解して計測し、固定プレフィックスが入力トークンの76.6%を占めること、ツールスキーマ削減でコストを24.1%下げられることを示す研究であり、LLM推論コストの計測として関連するが対象はエージェント応用のトークン会計でサービング機構そのものではないためborderlineとした。",
+      "first_checked_at": "2026-12-13T14:36:30+00:00",
+      "last_checked_at": "2026-12-13T14:36:30+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Where the Tokens Go: A Measured Anatomy of LLM Agent Trajectory Costs"
+    },
+    "DOI:10.3233/faia240778": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.3233/faia240778",
+      "identity_tokens": [
+        "DOI:10.3233/faia240778"
+      ],
+      "reason": "回答プレフィックス生成でLLMに応答文ではなく回答句を出力させ、パラメトリック/ノンパラメトリック知識を統合した順位スコアで信頼度の高い確信度も出すANSPREの提案であり、生成制御というデコード寄りの工夫はあるが目的は開放型質問応答の品質と確信度較正で推論効率への貢献ではないためborderlineとした。",
+      "first_checked_at": "2026-12-13T14:36:31+00:00",
+      "last_checked_at": "2026-12-13T14:36:31+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "ANSPRE: Improving Question-Answering in Large Language Models with Answer-Prefix Generation"
+    },
+    "DOI:10.70844/ijas.2025.2.38": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.70844/ijas.2025.2.38",
+      "identity_tokens": [
+        "DOI:10.70844/ijas.2025.2.38"
+      ],
+      "reason": "集中型クラウドAPIへの依存、プライバシー、未利用計算への課金といった問題を起点に分散型LLMの将来を包括的に論じる分析論文であり、分散推論・分散配置という対象範囲に隣接するが具体的なサービング機構や定量評価は示されていないためborderlineとした。",
+      "first_checked_at": "2026-12-13T14:36:31+00:00",
+      "last_checked_at": "2026-12-13T14:36:31+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "The Pluralistic Future of AI: A Comprehensive Analysis of Decentralized Large Language Models"
+    },
+    "DOI:10.7282/t3-m5vq-c879": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.7282/t3-m5vq-c879",
+      "identity_tokens": [
+        "DOI:10.7282/t3-m5vq-c879"
+      ],
+      "reason": "構造を強制する圧縮アルゴリズムと埋め込み量子化により、記憶アクセスパターンを規則化してハードウェア実装を容易にしつつDNNのストレージと計算複雑性を下げる学位論文であり、推論向け圧縮・量子化に触れるが対象は汎用DNNとNLP埋め込みでLLM推論への適用は示されていないためborderlineとした。",
+      "first_checked_at": "2026-12-13T14:36:31+00:00",
+      "last_checked_at": "2026-12-13T14:36:31+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Structured deep neural network with low complexity"
+    },
+    "arXiv:2211.02292": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2211.02292",
+      "identity_tokens": [
+        "arXiv:2211.02292"
+      ],
+      "reason": "入力分布のチャネル統計からSign関数の閾値を動的に生成するDySignで二値ニューラルネットの精度劣化を抑える手法であり、エッジ展開向けの量子化による推論効率化機構ではあるが対象は画像分類CNNとViTでLLM推論ではないためborderlineとした。",
+      "first_checked_at": "2026-12-13T14:36:31+00:00",
+      "last_checked_at": "2026-12-13T14:36:31+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Boosting Binary Neural Networks via Dynamic Thresholds Learning"
+    },
+    "arXiv:2406.09315": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2406.09315",
+      "identity_tokens": [
+        "arXiv:2406.09315"
+      ],
+      "reason": "Transformerを密な期待値最大化として解釈し、層ごとの増分を再帰学習してLoRA分解するVertical LoRAでパラメータ数を大幅に削減する設計パラダイムの提案であり、モデル容量削減は推論メモリにも関係しうるが一次要旨は学習パラメータ効率の検証で推論時の効果は示されていないためborderlineとした。",
+      "first_checked_at": "2026-12-13T14:36:31+00:00",
+      "last_checked_at": "2026-12-13T14:36:31+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Vertical LoRA: Dense Expectation-Maximization Interpretation of Transformers"
     }
   }
 }

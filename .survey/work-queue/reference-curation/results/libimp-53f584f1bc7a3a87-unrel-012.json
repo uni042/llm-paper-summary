@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-53f584f1bc7a3a87-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2604.11626",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2604.11626",
+    "identity_tokens": [
+      "arXiv:2604.11626"
+    ],
+    "reason": "視覚生成の報酬モデルに多面的な批評文を生成させ学習時RLとテスト時の生成・批評・改訂ループに使うRationalRewardsの研究であり、対象は画像生成の選好最適化であってLLM推論システムの機構ではないため対象外とする。",
+    "first_checked_at": "2026-12-13T14:36:28+00:00",
+    "last_checked_at": "2026-12-13T14:36:28+00:00",
+    "linked_from": [],
+    "title": "RationalRewards: Reasoning Rewards Scale Visual Generation Both Training and Test Time"
+  },
+  "processed_at": "2026-12-13T14:36:28+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-53f584f1bc7a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

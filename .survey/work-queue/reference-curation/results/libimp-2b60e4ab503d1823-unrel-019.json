@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2b60e4ab503d1823-unrel-019",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2601.20239",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2601.20239",
+    "identity_tokens": [
+      "arXiv:2601.20239"
+    ],
+    "reason": "事前学習済みの拡散/フローマッチング視覚運動ポリシーのサンプリングを、対照学習した接触物理モデルの触覚スコアで推論時に誘導するTouchGuideの提案であり、対象はロボット操作ポリシーの制御でLLM推論システムではないためunrelatedとした。",
+    "first_checked_at": "2026-12-13T14:36:27+00:00",
+    "last_checked_at": "2026-12-13T14:36:27+00:00",
+    "linked_from": [],
+    "title": "TouchGuide: Inference-Time Steering of Visuomotor Policies via Touch Guidance"
+  },
+  "processed_at": "2026-12-13T14:36:27+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2b60e4ab503d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

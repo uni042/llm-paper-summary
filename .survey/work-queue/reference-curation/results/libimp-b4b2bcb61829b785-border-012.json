@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b4b2bcb61829b785-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2211.02292",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2211.02292",
+    "identity_tokens": [
+      "arXiv:2211.02292"
+    ],
+    "reason": "入力分布のチャネル統計からSign関数の閾値を動的に生成するDySignで二値ニューラルネットの精度劣化を抑える手法であり、エッジ展開向けの量子化による推論効率化機構ではあるが対象は画像分類CNNとViTでLLM推論ではないためborderlineとした。",
+    "first_checked_at": "2026-12-13T14:36:31+00:00",
+    "last_checked_at": "2026-12-13T14:36:31+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Boosting Binary Neural Networks via Dynamic Thresholds Learning"
+  },
+  "processed_at": "2026-12-13T14:36:31+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b4b2bcb61829",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

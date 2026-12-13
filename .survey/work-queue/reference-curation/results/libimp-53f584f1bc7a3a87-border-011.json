@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-53f584f1bc7a3a87-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2602.19549",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2602.19549",
+    "identity_tokens": [
+      "arXiv:2602.19549"
+    ],
+    "reason": "視覚文書検索のマルチベクトル表現を適応プルーニングと階層マージの2段で圧縮し近無損失の圧縮範囲を広げたPrune-then-Mergeの研究であり、埋め込み圧縮による検索基盤の効率化は推論基盤の周辺領域だが、対象は検索側の表現圧縮であってLLMの生成推論機構ではないためボーダーラインとする。",
+    "first_checked_at": "2026-12-13T14:36:28+00:00",
+    "last_checked_at": "2026-12-13T14:36:28+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Sculpting the Vector Space: Towards Efficient Multi-Vector Visual Document Retrieval via Prune-then-Merge Framework"
+  },
+  "processed_at": "2026-12-13T14:36:28+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-53f584f1bc7a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9fb19901bfba1b6b-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1109/icitcom66635.2025.11265075",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1109/icitcom66635.2025.11265075",
+    "identity_tokens": [
+      "DOI:10.1109/icitcom66635.2025.11265075"
+    ],
+    "reason": "Geminiを用いてテキスト・画像・音声・動画からRDF知識グラフを自動構築しStreamlitアプリとして実装するマルチモーダル知識グラフ作成システムの提案であり、知識工学への応用システムで推論サービング機構ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-13T14:36:30+00:00",
+    "last_checked_at": "2026-12-13T14:36:30+00:00",
+    "linked_from": [],
+    "title": "Multimodal Knowledge Graph Creation Using Large Language Models"
+  },
+  "processed_at": "2026-12-13T14:36:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9fb19901bfba",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

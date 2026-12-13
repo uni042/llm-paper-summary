@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-15ae15149c716c11-unrel-012",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2504.13951",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2504.13951",
+    "identity_tokens": [
+      "arXiv:2504.13951"
+    ],
+    "reason": "連続時間RNNが静的固定点へ収束せず永続振動を示す条件を歪対称重みとtanh型活性化で理論的に示した力学系の研究であり、対象はRNNの数理的振る舞いであってLLM推論システムとは無関係のため対象外とする。",
+    "first_checked_at": "2026-12-13T14:36:26+00:00",
+    "last_checked_at": "2026-12-13T14:36:26+00:00",
+    "linked_from": [],
+    "title": "Generative System Dynamics in Recurrent Neural Networks"
+  },
+  "processed_at": "2026-12-13T14:36:26+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-15ae15149c71",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

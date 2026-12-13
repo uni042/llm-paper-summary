@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b4b2bcb61829b785-unrel-014",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2309.11385",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2309.11385",
+    "identity_tokens": [
+      "arXiv:2309.11385"
+    ],
+    "reason": "データ工学と指示チューニングで構築したコード支援LLMのSafurai-001と、GPT-4ベースの多パラメータ評価ベンチマークを提示する論文であり、モデルの学習と能力評価が主題で推論システムへの貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-13T14:36:31+00:00",
+    "last_checked_at": "2026-12-13T14:36:31+00:00",
+    "linked_from": [],
+    "title": "Safurai 001: New Qualitative Approach for Code LLM Evaluation"
+  },
+  "processed_at": "2026-12-13T14:36:31+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b4b2bcb61829",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9fb19901bfba1b6b-unrel-010",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "DOI:10.1134/s1064562423701181",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "DOI:10.1134/s1064562423701181",
+    "identity_tokens": [
+      "DOI:10.1134/s1064562423701181"
+    ],
+    "reason": "英語文の等位接続構造を一段検出器の枠組みで同定する神経的手法を開発し処理速度を3倍以上にする研究であり、構文解析という自然言語処理タスクの高速化であってLLM推論基盤への貢献はないためunrelatedとした。",
+    "first_checked_at": "2026-12-13T14:36:30+00:00",
+    "last_checked_at": "2026-12-13T14:36:30+00:00",
+    "linked_from": [],
+    "title": "Neural Networks for Coordination Analysis"
+  },
+  "processed_at": "2026-12-13T14:36:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9fb19901bfba",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

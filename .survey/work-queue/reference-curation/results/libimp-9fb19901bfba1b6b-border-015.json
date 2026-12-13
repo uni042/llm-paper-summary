@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9fb19901bfba1b6b-border-015",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.18297/etd/3243",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.18297/etd/3243",
+    "identity_tokens": [
+      "DOI:10.18297/etd/3243"
+    ],
+    "reason": "受容野の最適化によって解釈可能性・多様性と訓練・推論双方の計算/メモリ資源効率のバランスを取ることを論じる学位論文であり、推論時の資源効率に触れるものの対象は汎用DNNの表現学習でLLM推論への具体的機構や適用は示されていないためborderlineとした。",
+    "first_checked_at": "2026-12-13T14:36:30+00:00",
+    "last_checked_at": "2026-12-13T14:36:30+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Receptive fields optimization in deep learning for enhanced interpretability, diversity, and resource efficiency."
+  },
+  "processed_at": "2026-12-13T14:36:30+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9fb19901bfba",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

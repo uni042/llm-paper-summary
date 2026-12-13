@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-1605e137e1097e93-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2601.09085",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2601.09085",
+    "identity_tokens": [
+      "arXiv:2601.09085"
+    ],
+    "reason": "完了の多様性に基づきMaximal Marginal Relevanceで報酬を重み付けしGRPOの収束を速めて学習ステップと学習時間を削減するMMR-GRPOの提案であり、高速化の対象は学習過程そのもので推論への具体的適用は示されていないためunrelatedとした。",
+    "first_checked_at": "2026-12-13T14:36:26+00:00",
+    "last_checked_at": "2026-12-13T14:36:26+00:00",
+    "linked_from": [],
+    "title": "MMR-GRPO: Accelerating GRPO-Style Training through Diversity-Aware Reward Reweighting"
+  },
+  "processed_at": "2026-12-13T14:36:26+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-1605e137e109",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2b60e4ab503d1823-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2502.05456",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2502.05456",
+    "identity_tokens": [
+      "arXiv:2502.05456"
+    ],
+    "reason": "わずかな構文変更や言い換えで誤予測する深層学習モデルに対し、誤りやすい入力を検出してドメイン調整で変換するオンザフライ入力洗練フレームワークの提案であり、入力側の頑健性改善という応用層の仕組みで推論実行基盤への貢献ではないためunrelatedとした。",
+    "first_checked_at": "2026-12-13T14:36:27+00:00",
+    "last_checked_at": "2026-12-13T14:36:27+00:00",
+    "linked_from": [],
+    "title": "A Framework for On the Fly Input Refinement for Deep Learning Models"
+  },
+  "processed_at": "2026-12-13T14:36:27+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2b60e4ab503d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
