@@ -80,6 +80,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
   実装：✓ ・ リポジトリ内被引用：4  
   カーネルをタスクへ分解し命令パイプラインごとの需要を解析してから学習モデルで実行時間を予測するGPU性能モデルで、11種のGPUでカーネル誤差6.1パーセントまで下げ、性能上限の診断で融合MoEを最大1.7倍速くした。
 
+- **2026-11 · [TokenSimV3: Full-Stack Simulation for Agentic LLM Serving and Hardware-Software Co-Design](2026-2611.35704-tokensimv3-full-stack-simulation-for-agentic-llm-serving-and-hardware-so.md)**  
+  実装：[✓](https://github.com/pku-lemonade/TokenSim) ・ リポジトリ内被引用：3  
+  状態を持つエージェント再生、層グループ単位のKVキャッシュ予算、プログラム可能な3階層キャッシュと、疎な実測と物理則を組み合わせた遅延エンジンを統合したマルチノードLLMサービングシミュレータで、本番GB200/GB300のスループットを誤差7.1%〜9.9%で再現し既存シミュレータ比最大57倍高速に動作する。
+
 - **2026-11 · [HyPAIC: Personal AI Computer with High Bandwidth Flash for High Performance Trillion-Parameter LLM Inference](2026-2611.04144-hypaic-personal-ai-computer-with-high-bandwidth-flash-for-high-performan.md)**  
   実装：✓ ・ リポジトリ内被引用：3  
   容量不足の個人用AI計算機へ高帯域フラッシュを組み込み、重みは読み取り専用でフラッシュへ、実行時データはLPDDRへ置く配置で、1兆級MoEを1台で動かし電力あたり性能を最大3.59倍にしたアーキテクチャ提案。
@@ -99,10 +103,6 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2026-02 · [Harmonia: Algorithm-Hardware Co-Design for Memory- and Compute-Efficient BFP-based LLM Inference](2026-2602.04595-harmonia-algorithm-hardware-co-design-for-memory-and-compute-efficient-b.md)**  
   実装：✓ ・ リポジトリ内被引用：3  
   LLMの推論ではモデル重みだけでなく、各層で生じる活性化と、長い入力履歴を保持する鍵・値キャッシュ（KVキャッシュ）がメモリ容量・帯域・演算器の面積を消費する。重みだけを4ビット整数へ量子化しても、活性化がFP16のままでは浮動小数点と整数の混合積和演算を処理する回路が必要になる。
-
-- **2026-11 · [TokenSimV3: Full-Stack Simulation for Agentic LLM Serving and Hardware-Software Co-Design](2026-2611.35704-tokensimv3-full-stack-simulation-for-agentic-llm-serving-and-hardware-so.md)**  
-  実装：[✓](https://github.com/pku-lemonade/TokenSim) ・ リポジトリ内被引用：2  
-  状態を持つエージェント再生、層グループ単位のKVキャッシュ予算、プログラム可能な3階層キャッシュと、疎な実測と物理則を組み合わせた遅延エンジンを統合したマルチノードLLMサービングシミュレータで、本番GB200/GB300のスループットを誤差7.1%〜9.9%で再現し既存シミュレータ比最大57倍高速に動作する。
 
 - **2026-05 · [LLM-Emu: Native Runtime Emulation of LLM Inference via Profile-Driven Sampling](2026-2605.00616-llm-emu-native-runtime-emulation.md)**  
   実装：[✓](https://github.com/AKafakA/llm-emu) ・ リポジトリ内被引用：2  
@@ -127,6 +127,18 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2026-11 · [XM-Sparse: High-Throughput Sparse-Attention LLM Serving over Scale-up Memory Pools](2026-2611.22280-xm-sparse-high-throughput-sparse-attention-llm-serving-over-scale-up-mem.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   スパース注意のKVと索引キーの両キャッシュをスケールアップメモリプールへ追い出し、アクセス様式ごとに取得機構を使い分けるXM-Sparseで、PCIeオフロード方式と比べて最大約5倍、同じ基盤への素朴な統合と比べても最大1.34倍のデコードスループットを得る提供システム。
+
+- **2026-11 · [When Is High-Bandwidth Flash Cost-Effective for LLM Inference?](2026-2611.11036-when-is-high-bandwidth-flash-cost-effective-for-llm-inference.md)**  
+  実装：[✓](https://github.com/ryeii/When-Is-High-Bandwidth-Flash-Cost-Effective-for-LLM-Inference) ・ リポジトリ内被引用：1  
+  高帯域フラッシュで重み容量を肩代わりする配置を9モデル・5ワークロードでシミュレーションし、固定需要の468比較中98で必要GPU台数が減り、休止セッションと短い対話に利得が集中する一方、ツール利用では利得が皆無であることを示した。
+
+- **2026-11 · [TAMER: Taming Write Amplification and Wear to Extend High-Bandwidth Flash Lifetime for LLM Serving](2026-2611.40457-tamer-taming-write-amplification-and-wear-to-extend-high-bandwidth-flash.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  FTLを持たないHBF向けに、提供ランタイムでウェアレベリングを行う初の枠組み。セッションパッキングと遅延回収で書き込み増幅を最大1.01へ下げ、消去回数を意識したブロック選択で摩耗を均し、重み・KVローテーションで重みブロックにも消去予算を分担させ、HBF寿命を8.5〜123.1倍に伸ばした（トレース駆動シミュレーション評価）。
+
+- **2026-11 · [HBFWeave: Coordinating DRAM and High Bandwidth Flash for Sparse LLM Inference](2026-2611.39751-hbfweave-coordinating-dram-and-high-bandwidth-flash-for-sparse-llm-infer.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  フラッシュダイの一部をDRAMに替えた混成スタックで、スパース注意のKVキャッシュを担うメモリシステムHBFWeave。再利用考慮型のキャッシュ投入、空きプレーン優先の読み、書き込みの整流により、シミュレーションでフラッシュのみ比の平均スループット2.65倍と書き込み増幅の大幅削減を示した。
 
 - **2026-10 · [ePACT: Energy-Performance-Aware Commitment Tracking for LLM Serving](2026-2610.01784-epact-energy-performance-aware-commitment-tracking-for-llm-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -186,10 +198,6 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
   実装：✓ ・ リポジトリ内被引用：0  
   KFCはPython埋め込みDSLでタイル転送と消費者を一度だけ宣言させ、コンパイラが共有メモリまたはHBM上の有界リングへ下げ、起動時スケジューラがページとバンクの対応表を使って可換な読み取りを並べ替え、各書き込みを対象バンクから必要な最後のタイルがステージングへ届いた時点で解放する。
 
-- **2026-11 · [When Is High-Bandwidth Flash Cost-Effective for LLM Inference?](2026-2611.11036-when-is-high-bandwidth-flash-cost-effective-for-llm-inference.md)**  
-  実装：[✓](https://github.com/ryeii/When-Is-High-Bandwidth-Flash-Cost-Effective-for-LLM-Inference) ・ リポジトリ内被引用：0  
-  高帯域フラッシュで重み容量を肩代わりする配置を9モデル・5ワークロードでシミュレーションし、固定需要の468比較中98で必要GPU台数が減り、休止セッションと短い対話に利得が集中する一方、ツール利用では利得が皆無であることを示した。
-
 - **2026-11 · [Upright DRAM on Logic: Edge-Connected Memory Cubes for Bandwidth-Bound LLM Inference](2026-2611.35524-upright-dram-on-logic-edge-connected-memory-cubes-for-bandwidth-bound-ll.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   DRAMダイを縁で立てた直立メモリキューブを論理ダイ上に置く設計を多物理探索で寸法決めし、将来の接点ピッチでは帯域45.2TB/sとデコードスループット2.1〜2.4倍（対HBM横置き、シミュレーション）を示した研究。
@@ -197,10 +205,6 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2026-11 · [The State Is Not the Bottleneck: A Paged-State Gated-DeltaNet Tile on a Tri-Mode Multicast Mesh, Bit-Exact from RTL to Silicon](2026-2611.18422-the-state-is-not-the-bottleneck-a-paged-state-gated-deltanet-tile-on-a-t.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   Gated DeltaNetの再帰状態を外部メモリへページングしてもデコードの支配項にはならないことを、Agilex 5実機の位相別計測（状態位相13%、ページング単体6.1〜8.0%）と固定小数点参照とのビット一致検証で示した。
-
-- **2026-11 · [TAMER: Taming Write Amplification and Wear to Extend High-Bandwidth Flash Lifetime for LLM Serving](2026-2611.40457-tamer-taming-write-amplification-and-wear-to-extend-high-bandwidth-flash.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  FTLを持たないHBF向けに、提供ランタイムでウェアレベリングを行う初の枠組み。セッションパッキングと遅延回収で書き込み増幅を最大1.01へ下げ、消去回数を意識したブロック選択で摩耗を均し、重み・KVローテーションで重みブロックにも消去予算を分担させ、HBF寿命を8.5〜123.1倍に伸ばした（トレース駆動シミュレーション評価）。
 
 - **2026-11 · [SpecCTMC: Exact Speculative Simulation of Diffusion Language Model Continuous-Time Markov Chains](2026-2611.08362-specctmc-exact-speculative-simulation-of-diffusion-language-model-contin.md)**  
   実装：[✓](https://github.com/kasakh/specctmc) ・ リポジトリ内被引用：0  
@@ -221,10 +225,6 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2026-11 · [LaFlash: Capacity-Driven Acceleration for Coding Agent Workflows via QLC-HBF](2026-2611.22746-laflash-capacity-driven-acceleration-for-coding-agent-workflows-via-qlc-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   コーディングエージェントの休止状態を追い出さず保持する方が再計算より速いことに着目し、大容量のQLC高帯域フラッシュへ状態を置くLaFlashで、SLC方式とバッチ拡大の組み合わせに対し平均7.04倍のスループットと10.96倍のエネルギー効率を得る容量駆動の加速アーキテクチャ。
-
-- **2026-11 · [HBFWeave: Coordinating DRAM and High Bandwidth Flash for Sparse LLM Inference](2026-2611.39751-hbfweave-coordinating-dram-and-high-bandwidth-flash-for-sparse-llm-infer.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  フラッシュダイの一部をDRAMに替えた混成スタックで、スパース注意のKVキャッシュを担うメモリシステムHBFWeave。再利用考慮型のキャッシュ投入、空きプレーン優先の読み、書き込みの整流により、シミュレーションでフラッシュのみ比の平均スループット2.65倍と書き込み増幅の大幅削減を示した。
 
 - **2026-11 · [HBFresh: Selective Refresh Management for LLM Inference on High-Bandwidth Flash](2026-2611.36929-hbfresh-selective-refresh-management-for-llm-inference-on-high-bandwidth.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -651,7 +651,7 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 ### 3年前（2024-01〜2024-12）
 
 - **2024-05 · [Vidur: A Large-Scale Simulation Framework For LLM Inference](2024-2405.05465-vidur-a-large-scale-simulation-framework-for-llm-inference.md)**  
-  実装：[✓](https://github.com/microsoft/vidur) ・ リポジトリ内被引用：94  
+  実装：[✓](https://github.com/microsoft/vidur) ・ リポジトリ内被引用：95  
   Vidurは、大規模言語モデル（LLM）をどのGPUに何台配置し、どの並列化方式・バッチ化方式で処理するかを、候補ごとに実機で運転せず比較するためのシミュレータである。LLaMA2-7B/70B、InternLM-20B、Qwen-72Bを使った実機比較では、オンライン負荷での正規化要求遅延の誤差は最大でも9%未満と報告される。
 
 - **2024-08 · [LLMServingSim: A HW/SW Co-Simulation Infrastructure for LLM Inference Serving at Scale](2024-2408.05499-llmservingsim-a-hw-sw-co-simulation-infrastructure-for-llm-inference-ser.md)**  
@@ -662,13 +662,13 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
   実装：[✓](https://github.com/microsoft/apex_plus) ・ リポジトリ内被引用：18  
   APEXは、大規模言語モデル（LLM）を複数GPUで提供する際に、どの並列化方式を組み合わせるべきかを実機へ総当たりで配備せず、CPU上のシミュレーションで比較するシステムである。
 
+- **2024-08 · [LUT Tensor Core: A Software-Hardware Co-Design for LUT-Based Low-Bit LLM Inference](2024-2408.06003-lut-tensor-core-a-software-hardware-co-design-for-lut-based-low-bit-llm-.md)**  
+  実装：[✓](https://github.com/microsoft/T-MAC/tree/LUTTensorCore_ISCA25) ・ リポジトリ内被引用：17  
+  重みを1〜4ビットに量子化した大規模言語モデル（LLM）では、重みの転送量は小さくなる一方、活性化はFP16やINT8など比較的高い精度で保持される。ISCA 2025の原著は、従来のLUTアクセラレータに比べて計算密度とエネルギー効率を1.44倍改善し、低ビットLLMの推論をモデル単位のシミュレーションで2.06〜5.51倍高速化したと報告する。
+
 - **2024-06 · [Demystifying AI Platform Design for Distributed Inference of Next-Generation LLM models](2024-2406.01698-demystifying-ai-platform-design-for-distributed-inference-of-next-generation-llm-models.md)**  
   実装：[✓](https://github.com/abhibambhaniya/GenZ-LLM-Analyzer) ・ リポジトリ内被引用：17  
   演算子-階層 ルーフラインと集合通信通信モデルでLLM構造・推論提供最適化・分散方式から計算/メモリ/ネットワーク要件を逆算するGenZ。
-
-- **2024-08 · [LUT Tensor Core: A Software-Hardware Co-Design for LUT-Based Low-Bit LLM Inference](2024-2408.06003-lut-tensor-core-a-software-hardware-co-design-for-lut-based-low-bit-llm-.md)**  
-  実装：[✓](https://github.com/microsoft/T-MAC/tree/LUTTensorCore_ISCA25) ・ リポジトリ内被引用：16  
-  重みを1〜4ビットに量子化した大規模言語モデル（LLM）では、重みの転送量は小さくなる一方、活性化はFP16やINT8など比較的高い精度で保持される。ISCA 2025の原著は、従来のLUTアクセラレータに比べて計算密度とエネルギー効率を1.44倍改善し、低ビットLLMの推論をモデル単位のシミュレーションで2.06〜5.51倍高速化したと報告する。
 
 - **2024-09 · [TinyVLA: Towards Fast, Data-Efficient Vision-Language-Action Models for Robotic Manipulation](2024-2409.12514-tinyvla-towards-fast-data-efficient-vision-language-action-models-for-ro.md)**  
   実装：[✓](https://github.com/liyaxuanliyaxuan/TinyVLA) ・ リポジトリ内被引用：12  
