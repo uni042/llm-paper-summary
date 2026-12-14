@@ -1,46 +1,70 @@
 ---
-canonical_id: "DOI:10.18653/v1/2025.emnlp-main.1056"
-doi: "10.18653/v1/2025.emnlp-main.1056"
+canonical_id: DOI:10.18653/v1/2025.emnlp-main.1056
+doi: 10.18653/v1/2025.emnlp-main.1056
 openreview_id: null
 last_audited: null
 audit_version: 0
 quality_self_review_passed: true
-quality_self_review_version: "2026-10-07-v1"
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 4085
 quality_method_chars: 1376
 quality_evaluation_chars: 854
 quality_limitation_chars: 291
 storage_targets: []
-bottlenecks: ["全層一様なプルーニング率が層ごとの重要度の違いを無視すること", "層ごとの局所指標ではプルーニング後のモデル全体の能力損失を直接最適化できないこと"]
-hardware_details: "探索手続きの計算量は2.45GHz CPUで実測（LLaMA2-7Bで探索空間4.5万、探索時間20ms、メモリ200KiB）。プルーニング後の実測推論レイテンシやメモリ削減量の測定はなし"
-quality_effect: "構造化プルーニング後のパープレキシティとゼロショット精度の劣化を抑える"
-evidence_locations: ["abstract", "sections 1-4", "Table 1", "Table 2", "Table 3", "Table 4", "Table 5"]
+bottlenecks:
+- 全層一様なプルーニング率が層ごとの重要度の違いを無視すること
+- 層ごとの局所指標ではプルーニング後のモデル全体の能力損失を直接最適化できないこと
+hardware_details: 探索手続きの計算量は2.45GHz CPUで実測（LLaMA2-7Bで探索空間4.5万、探索時間20ms、メモリ200KiB）。プルーニング後の実測推論レイテンシやメモリ削減量の測定はなし
+quality_effect: 構造化プルーニング後のパープレキシティとゼロショット精度の劣化を抑える
+evidence_locations:
+- abstract
+- sections 1-4
+- Table 1
+- Table 2
+- Table 3
+- Table 4
+- Table 5
 references: []
 references_checked_at: 2026-12-14
 references_source: primary-reference-section
 references_total: 0
-title: "GAP: a Global Adaptive Pruning Method for Large Language Models"
-summary: "構造化プルーニングの既存手法は全層に一様な圧縮率を適用し、層の深さごとに異なる重要度を無視している。本論文のGAPは、プルーニングを「総パラメータ予算のもとでモデル全体の能力損失を直接最小化する組合せ最適化問題」として定式化し、損失の加法分解の近似のもとで動的計画法により層ごとの最適な圧縮率を求める。チューニングなし条件では低プルーニング率（13〜25%削減）で明確な優位を示し、LLaMA2-7Bの13%削減ではWikiText-2パープレキシティ6.36、ゼロショット平均精度62.63と最良水準を達成した。チューニングあり条件では全プルーニング率で最良の性能を示した。"
-list_summary: "プルーニングを全体能力損失の組合せ最適化として定式化し、動的計画法で層ごとの圧縮率を決めるGAPを提案し、低プルーニング率で最良のパープレキシティとゼロショット精度を達成した研究。"
-authors: ["Zhihua Ban", "Haotian Ma", "Siheng Zhang", "Shengyu Liu", "Xichen Chen", "Ming Yang"]
-authors_affiliations: "CVTE Research"
+title: 'GAP: a Global Adaptive Pruning Method for Large Language Models'
+summary: 構造化プルーニングの既存手法は全層に一様な圧縮率を適用し、層の深さごとに異なる重要度を無視している。本論文のGAPは、プルーニングを「総パラメータ予算のもとでモデル全体の能力損失を直接最小化する組合せ最適化問題」として定式化し、損失の加法分解の近似のもとで動的計画法により層ごとの最適な圧縮率を求める。チューニングなし条件では低プルーニング率（13〜25%削減）で明確な優位を示し、LLaMA2-7Bの13%削減ではWikiText-2パープレキシティ6.36、ゼロショット平均精度62.63と最良水準を達成した。チューニングあり条件では全プルーニング率で最良の性能を示した。
+list_summary: プルーニングを全体能力損失の組合せ最適化として定式化し、動的計画法で層ごとの圧縮率を決めるGAPを提案し、低プルーニング率で最良のパープレキシティとゼロショット精度を達成した研究。
+authors:
+- Zhihua Ban
+- Haotian Ma
+- Siheng Zhang
+- Shengyu Liu
+- Xichen Chen
+- Ming Yang
+authors_affiliations: CVTE Research
 published: 2025-11-04
-publication: "EMNLP 2025 (Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing, pages 20898-20903)"
-publication_type: "Conference"
+publication: EMNLP 2025 (Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing, pages 20898-20903)
+publication_type: Conference
 publication_status: Published
-lineage: ""
-topics: ["構造化プルーニング", "モデル圧縮", "動的計画法", "層適応", "LLaMA", "Qwen"]
-importance: "プルーニング率の決定を層ごとの局所指標から、モデル全体の能力損失を目的関数とする大域最適化へ置き換えた点"
-hardware_evaluation: "探索手続きの時間・メモリのみCPUで実測。プルーニング後の推論速度・メモリの実測は未評価"
-source: "https://aclanthology.org/2025.emnlp-main.1056/"
-sources: ["https://aclanthology.org/2025.emnlp-main.1056/", "https://aclanthology.org/2025.emnlp-main.1056.pdf"]
+lineage: ''
+topics:
+- 構造化プルーニング
+- モデル圧縮
+- 動的計画法
+- 層適応
+- LLaMA
+- Qwen
+importance: プルーニング率の決定を層ごとの局所指標から、モデル全体の能力損失を目的関数とする大域最適化へ置き換えた点
+hardware_evaluation: 探索手続きの時間・メモリのみCPUで実測。プルーニング後の推論速度・メモリの実測は未評価
+source: https://aclanthology.org/2025.emnlp-main.1056/
+sources:
+- https://aclanthology.org/2025.emnlp-main.1056/
+- https://aclanthology.org/2025.emnlp-main.1056.pdf
 code: null
-implementation: "LLM-Prunerの重要度に基づく構造化プルーニングを実行器とし、その上に損失評価と動的計画法による層別圧縮率の探索を載せたフレームワーク。論文中に公式コードURLの明示はないためcodeはnullとした。"
+implementation: LLM-Prunerの重要度に基づく構造化プルーニングを実行器とし、その上に損失評価と動的計画法による層別圧縮率の探索を載せたフレームワーク。論文中に公式コードURLの明示はないためcodeはnullとした。
 last_checked: 2026-12-14
 worker_id: muse
 worker_run_key: muse-20261214-rM
-worker_completed_at: "2026-12-14T21:04:05+09:00"
-reference_main_sha: "faf2a05c4a92656ace694196bb4964bb0176bbe8"
+worker_completed_at: '2026-12-14T21:04:05+09:00'
+reference_main_sha: faf2a05c4a92656ace694196bb4964bb0176bbe8
+implementation_status: official-code-not-confirmed
 ---
 
 # GAP: a Global Adaptive Pruning Method for Large Language Models

@@ -1,46 +1,66 @@
 ---
-canonical_id: "DOI:10.52202/075280-3350"
-doi: "10.52202/075280-3350"
+canonical_id: DOI:10.52202/075280-3350
+doi: 10.52202/075280-3350
 openreview_id: null
 last_audited: null
 audit_version: 0
 quality_self_review_passed: true
-quality_self_review_version: "2026-10-07-v1"
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 4885
 quality_method_chars: 1296
 quality_evaluation_chars: 832
 quality_limitation_chars: 318
 storage_targets: []
-bottlenecks: ["拡散モデルのタイムステップごとに変わる活性化分布の振動", "多ステップのノイズ除去過程で蓄積する量子化誤差"]
-hardware_details: "実機のレイテンシ測定ではなく、演算量（OPs）とモデルサイズによる理論評価。学習・評価はU-NetバックボーンのDDPM/DDIM（CIFAR-10 32×32、ImageNet 64×64）"
-quality_effect: "低ビット量子化した拡散モデルの生成品質（FID/IS）を全精度に近づける"
-evidence_locations: ["abstract", "sections 1-6", "Table 1", "Table 2"]
+bottlenecks:
+- 拡散モデルのタイムステップごとに変わる活性化分布の振動
+- 多ステップのノイズ除去過程で蓄積する量子化誤差
+hardware_details: 実機のレイテンシ測定ではなく、演算量（OPs）とモデルサイズによる理論評価。学習・評価はU-NetバックボーンのDDPM/DDIM（CIFAR-10 32×32、ImageNet 64×64）
+quality_effect: 低ビット量子化した拡散モデルの生成品質（FID/IS）を全精度に近づける
+evidence_locations:
+- abstract
+- sections 1-6
+- Table 1
+- Table 2
 references: []
 references_checked_at: 2026-12-14
 references_source: primary-reference-section
 references_total: 0
-title: "Q-DM: An Efficient Low-bit Quantized Diffusion Model"
-summary: "拡散モデルは多数のタイムステップでノイズ推定ネットワークを繰り返し実行するため生成コストが高く、低ビット量子化が有効だが、従来の量子化では生成品質が大きく落ちる。本論文のQ-DMは、原因が（1）タイムステップごとに活性化分布が大きく振動することと、（2）多ステップのノイズ除去で量子化誤差が蓄積することだと特定し、タイムステップ対応量子化（TaQ）とノイズ推定ミミッキング（NeM）で対処する。CIFAR-10の1000ステップDDPMでは、4ビットQ-DMが演算量を理論値で7.8倍圧縮しながらFID 5.17（全精度3.17、量子化ベースライン9.11）を達成し、ImageNet 64×64のDDPMでは4ビットでFID 18.52と全精度18.98を上回った。"
-list_summary: "拡散モデルの低ビット量子化で効くTaQ（タイムステップ対応量子化）とNeM（ノイズ推定ミミッキング）を提案し、4ビットで演算量7.8倍圧縮とCIFAR-10 DDPMのFID 5.17を達成したQ-DMの研究。"
-authors: ["Yanjing Li", "Sheng Xu", "Xianbin Cao", "Xiao Sun", "Baochang Zhang"]
-authors_affiliations: "Beihang University; Shanghai Artificial Intelligence Laboratory; Zhongguancun Laboratory; Nanchang Institute of Technology"
+title: 'Q-DM: An Efficient Low-bit Quantized Diffusion Model'
+summary: 拡散モデルは多数のタイムステップでノイズ推定ネットワークを繰り返し実行するため生成コストが高く、低ビット量子化が有効だが、従来の量子化では生成品質が大きく落ちる。本論文のQ-DMは、原因が（1）タイムステップごとに活性化分布が大きく振動することと、（2）多ステップのノイズ除去で量子化誤差が蓄積することだと特定し、タイムステップ対応量子化（TaQ）とノイズ推定ミミッキング（NeM）で対処する。CIFAR-10の1000ステップDDPMでは、4ビットQ-DMが演算量を理論値で7.8倍圧縮しながらFID 5.17（全精度3.17、量子化ベースライン9.11）を達成し、ImageNet 64×64のDDPMでは4ビットでFID 18.52と全精度18.98を上回った。
+list_summary: 拡散モデルの低ビット量子化で効くTaQ（タイムステップ対応量子化）とNeM（ノイズ推定ミミッキング）を提案し、4ビットで演算量7.8倍圧縮とCIFAR-10 DDPMのFID 5.17を達成したQ-DMの研究。
+authors:
+- Yanjing Li
+- Sheng Xu
+- Xianbin Cao
+- Xiao Sun
+- Baochang Zhang
+authors_affiliations: Beihang University; Shanghai Artificial Intelligence Laboratory; Zhongguancun Laboratory; Nanchang Institute of Technology
 published: 2023-12-01
-publication: "NeurIPS 2023 (Proceedings of the 37th Conference on Neural Information Processing Systems)"
-publication_type: "Conference"
+publication: NeurIPS 2023 (Proceedings of the 37th Conference on Neural Information Processing Systems)
+publication_type: Conference
 publication_status: Published
-lineage: ""
-topics: ["拡散モデル", "低ビット量子化", "量子化対応学習", "TaQ", "NeM", "生成モデル推論"]
-importance: "拡散モデル量子化の失敗要因をタイムステップ依存の分布振動と誤差蓄積に分解し、それぞれに対応する量子化設計を初めて体系化した点"
-hardware_evaluation: "理論演算量（OPs）とモデルサイズによる評価のみ。実ハードウェアでのレイテンシ・スループット実測はなし"
-source: "https://proceedings.neurips.cc/paper_files/paper/2023/file/f1ee1cca0721de55bb35cf28ab95e1b4-Paper-Conference.pdf"
-sources: ["https://proceedings.neurips.cc/paper_files/paper/2023/file/f1ee1cca0721de55bb35cf28ab95e1b4-Paper-Conference.pdf", "https://doi.org/10.52202/075280-3350"]
+lineage: ''
+topics:
+- 拡散モデル
+- 低ビット量子化
+- 量子化対応学習
+- TaQ
+- NeM
+- 生成モデル推論
+importance: 拡散モデル量子化の失敗要因をタイムステップ依存の分布振動と誤差蓄積に分解し、それぞれに対応する量子化設計を初めて体系化した点
+hardware_evaluation: 理論演算量（OPs）とモデルサイズによる評価のみ。実ハードウェアでのレイテンシ・スループット実測はなし
+source: https://proceedings.neurips.cc/paper_files/paper/2023/file/f1ee1cca0721de55bb35cf28ab95e1b4-Paper-Conference.pdf
+sources:
+- https://proceedings.neurips.cc/paper_files/paper/2023/file/f1ee1cca0721de55bb35cf28ab95e1b4-Paper-Conference.pdf
+- https://doi.org/10.52202/075280-3350
 code: null
-implementation: "LSQ系の量子化対応学習（QAT）を土台に、TaQとNeMを追加した学習・推論の統合フレームワーク。論文中に公式コードURLの明示はないためcodeはnullとした。"
+implementation: LSQ系の量子化対応学習（QAT）を土台に、TaQとNeMを追加した学習・推論の統合フレームワーク。論文中に公式コードURLの明示はないためcodeはnullとした。
 last_checked: 2026-12-14
 worker_id: muse
 worker_run_key: muse-20261214-rM
-worker_completed_at: "2026-12-14T21:04:05+09:00"
-reference_main_sha: "faf2a05c4a92656ace694196bb4964bb0176bbe8"
+worker_completed_at: '2026-12-14T21:04:05+09:00'
+reference_main_sha: faf2a05c4a92656ace694196bb4964bb0176bbe8
+implementation_status: official-code-not-confirmed
 ---
 
 # Q-DM: An Efficient Low-bit Quantized Diffusion Model
