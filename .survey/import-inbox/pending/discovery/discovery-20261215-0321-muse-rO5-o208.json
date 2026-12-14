@@ -1,0 +1,27 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261215-rO5-disc-o208",
+ "reference_main_sha": "e870c59f068aa9c9cccc8ab654742122249e4c17",
+ "record_count": 1,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.36227/techrxiv.176157881.11572886/v1",
+   "identity_tokens": [
+    "DOI:10.36227/techrxiv.176157881.11572886/v1",
+    "https://doi.org/10.36227/techrxiv.176157881.11572886/v1"
+   ],
+   "title": "APEX-Q: Arbitrary-dimension Product-EXtension Quantization for Accelerated LLM Deployment (Student Abstract)",
+   "reason": "TechRxivにgreen OAとして公開され、PDFのURLもOpenAlexに記録されているが、TechRxivのサイトはこの環境からの取得をボット対策（Cloudflareチャレンジ）で遮断し、ランディングページのテキスト取得もできなかった。代替の公開本文も見つからなかった。LLM量子化の学生アブストラクトで推論システムへの関連は見込まれるが、一次全文を取得できず機構と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+   "source_url": "https://doi.org/10.36227/techrxiv.176157881.11572886/v1",
+   "body_check": "research_prescreen_oa_retrieval: borderline-papers.json照合=未掲載; OpenAlex oa_status=green, best_oa_location=TechRxiv PDF URL; TechRxiv PDF取得試行=Cloudflareチャレンジで遮断; ランディングページ取得試行=抽出不可; Semantic Scholar=429のため打ち切り; body_not_read",
+   "first_checked_at": "2026-12-15T03:21:00+09:00",
+   "last_checked_at": "2026-12-15T03:21:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 1,
+   "origin": "research_prescreen_relevance"
+  }
+ ]
+}
