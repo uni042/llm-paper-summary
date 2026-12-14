@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "0e1bd59e9c0bc35f3854e0ed60ffb788c83f7bec",
+  "base_commit": "832ae57a3ee8b3507ab44e5dd3d92b668be40fa4",
   "last_full_scan_at": "2026-12-11T04:16:13+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -829,6 +829,7 @@
     "2025-5c3e01573991-flowloader-an-efficient-large-language-model-loader-via-parallel-transmissions-and-local-multi-tier-caching.json",
     "2025-61ee18f9ab39-accelerating-1-bit-llms-via-in-memory-computing-architectures.json",
     "2025-63d5bd54b66a-lightweighting-large-models-a-review-of-model-compression-techniques.json",
+    "2025-669983a19a92-optimizing-mixture-of-experts-inference-time-via-model-deployment-and-communication-scheduling.json",
     "2025-72feac01c8db-enabling-efficient-gpu-communication-over-multiple-nics-with-fuselink.json",
     "2025-7e148a9b32f9-efficient-self-attention-with-smart-pruning-for-sustainable-large-language-models.json",
     "2025-8ff4d782b598-vulnerability-to-stability-scalable-large-language-model-in-queue-based-web-service.json",
@@ -842,6 +843,7 @@
     "2025-af96f29ab97d-towards-ml-system-extensibility.json",
     "2025-b174259d82b3-quantization-methods-for-energy-efficient-llm-deployments.json",
     "2025-bb64608d032b-paco-predictive-auto-configuration-for-slo-constrained-large-language-model-inference-serving.json",
+    "2025-bfd8571f57fb-resource-aware-deep-learning-model-partitioning-and-allocation-for-inference-task-in-clusters-with-heterogeneous-graphic.json",
     "2025-c17b021f4e80-automated-fine-grained-mixture-of-experts-quantization.json",
     "2025-ceb720ad58f9-leveraging-approximate-caching-for-faster-retrieval-augmented-generation.json",
     "2025-d1489180a09a-attention-level-speculation.json",
@@ -2848,6 +2850,7 @@
     "2026-30f6425d9933-lightweight-haar-wavelet-subband-pruning-for-llms.json",
     "2026-319d570a110c-hardware-validated-hls-engines-and-design-time-hbm-partitioning-for-ai-inference-on-amd-alveo-v80.json",
     "2026-3d4df1e5f969-leaf-a-low-latency-evaluation-architecture-for-feedforward-block-in-privacy-preserving-transformer-inference.json",
+    "2026-3da386be1cc4-grouped-adaptive-weight-sharing-gaws-an-inference-efficient-adaptation-method-for-large-language-models.json",
     "2026-3ed3adea8daf-efficient-vlm-inference-system-with-lora-adapters-at-the-edge.json",
     "2026-43a5561dce36-mindfusion-communication-efficient-mobile-cloud-orchestration-for-mllms.json",
     "2026-4649933e480b-sparta-sparse-parallel-architecture-for-real-time-threat-analysis-for-lightweight-edge-network-defense.json",
@@ -9136,6 +9139,7 @@
     "retry-research-fed447fe4466--libfile_72abf029205c8191946d133bd8bbca14--2025-2502.11494-dart-visual-token-reduction-research-20261011-1900-scheduled-chat-00-r01.json",
     "retry-research-feed79046562--libfile_e0ae22cc5d988191af94eb8e8e4d9b30--2026-2609.20874-predictive-kubernetes-autoscaling-returned-repair-20261020-2000-scheduled.json",
     "retry-research-fefd82468bed--libfile_cafbe42327e4819198ac990d8e8350ee--2026-doi-10.1109-cscwd68734.2026.11582397-semantickv-under16kb-reaudit-20261030-1132-sche.json",
+    "retry-research-ff0ec2e843bb--2024-e4b0335ef265-large-language-model-cascades-with-mixture-of-thought-representations-for-cost-efficient-reasoning.json",
     "retry-research-ff528bae959d--libfile_5967d6744f308191bb7df8aa2cfa6dad--2026-2609.31009-g2ptq-generalized-gradient-compensation-research-20261019-0700-scheduled-.json",
     "retry-research-ff8fbafcc568--library-final-audit--2408.03314--test-time-compute.json",
     "retry-research-ffdb69accf09--libfile_329445c90bf4819199ba7e5b73738587--2026-2605.06850-shadow-mask-distillation-kv-rl-posttraining-research-20261020-1655-schedu.json",
@@ -45302,8 +45306,8 @@
     },
     "DOI:10.1109/TON.2025.3645806": {
       "order": [
-        "2026-10-25T04:57:31+00:00",
-        "libfile_37703e9b564c81919b45e85f5cb734f6--comet-aurora-20261025.json"
+        "2026-12-14T18:24:45+00:00",
+        "2025-669983a19a92-optimizing-mixture-of-experts-inference-time-via-model-deployment-and-communication-scheduling.json"
       ],
       "status": "already_represented",
       "result": null,
@@ -66339,6 +66343,24 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "DOI:10.1109/TCC.2025.3626959": {
+      "order": [
+        "2026-12-14T18:24:47+00:00",
+        "2025-bfd8571f57fb-resource-aware-deep-learning-model-partitioning-and-allocation-for-inference-task-in-clusters-with-heterogeneous-graphic.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "DOI:10.18653/v1/2026.findings-acl.1590": {
+      "order": [
+        "2026-12-14T18:24:50+00:00",
+        "2026-3da386be1cc4-grouped-adaptive-weight-sharing-gaws-an-inference-efficient-adaptation-method-for-large-language-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -83415,6 +83437,12 @@
     "doi:10.18653/v1/2026.acl-long.2007": [
       "papers/inference/08-edge-on-device-llm-systems/2026-b7d0d144f4ff-edgeformer-latency-aware-collaborative-multi-head-attention-of-transform.md",
       "papers/inference/08-edge-on-device-llm-systems/2026-b7d0d144f4ff-edgeformer-latency-aware-collaborative-multi-head-attention-of-transform.md"
+    ],
+    "doi:10.1109/tcc.2025.3626959": [
+      "papers/inference/15-inference-simulation-emulation/2025-bfd8571f57fb-resource-aware-deep-learning-model-partitioning-and-allocation-for-infer.md"
+    ],
+    "doi:10.18653/v1/2026.findings-acl.1590": [
+      "papers/inference/09-kernel-runtime-compilation/2026-3da386be1cc4-grouped-adaptive-weight-sharing-gaws-an-inference-efficient-adaptation-m.md"
     ]
   }
 }

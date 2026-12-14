@@ -23,7 +23,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - [06-moe-quantization-compression](../06-moe-quantization-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（447本）
+## 自動生成の論文一覧（448本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/09-kernel-runtime-compilation/)
 
@@ -877,6 +877,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-07 · [Hardware-Validated HLS Engines and Design-Time HBM Partitioning for AI Inference on AMD Alveo V80](2026-319d570a110c-hardware-validated-hls-engines-and-design-time-hbm-partitioning-for-ai-i.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   HBM搭載FPGAのAlveo V80で、公称帯域を実効性能へ変える鍵であるテンソルのチャネル配置を、再利用とアクセスパターンから設計時に決める分割フレームワークと、3段階HLSフローによる9つの推論エンジンの実機検証を提示する。INT8のDSP半減とINT4の非削減、チャネルストライピングによるLMヘッドの6.81倍高速化を実シリコンで確認した。
+
+- **2026-07 · [Grouped Adaptive Weight Sharing (GAWS): An Inference-Efficient Adaptation Method for Large Language Models](2026-3da386be1cc4-grouped-adaptive-weight-sharing-gaws-an-inference-efficient-adaptation-m.md)**  
+  実装：[✓](https://github.com/SamsungLabs/GAWS) ・ リポジトリ内被引用：0  
+  アダプタ（adapter）は、ベースモデルの重みを凍結したまま小さな追加モジュールだけを学習し、タスクごとに差し替える適応手法である。評価では、LoRAがアダプタなしのベースモデルに対して平均34%のレイテンシ増を示したのに対し、GAWSはそのオーバーヘッドを約43%削り、ベースモデルとの差の約40%を回復した。
 
 - **2026-07 · [GRID: Grammar-Railed Decoding for Enterprise SQL Generation](2026-2607.11951-grid-grammar-railed-decoding-for-enterprise-sql-generation.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

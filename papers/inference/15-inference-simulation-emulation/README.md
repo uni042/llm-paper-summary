@@ -23,7 +23,7 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - [09-kernel-runtime-compilation](../09-kernel-runtime-compilation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（180本）
+## 自動生成の論文一覧（181本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/15-inference-simulation-emulation/)
 
@@ -595,6 +595,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2025-11 · [A Deployment-Aware Framework for Carbon- and Water-Efficient LLM Serving](2025-e7e57b78f540-a-deployment-aware-framework-for-carbon-and-water-efficient-llm-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   包括的な測定境界での炭素と水の同時会計と、5分窓ごとのMILPによる地域・バッチ・段階別配置・トークン長のSLO制約付き最適化を組み合わせ、シミュレーションでエネルギー約58パーセント、水約60パーセント、CO2約79パーセントの削減を示す枠組み。
+
+- **2025-10 · [Resource Aware Deep Learning Model Partitioning and Allocation for Inference Task in Clusters With Heterogeneous Graphics Processing Units](2025-bfd8571f57fb-resource-aware-deep-learning-model-partitioning-and-allocation-for-infer.md)**  
+  実装：[✓](https://github.com/a-ikoma/RAMPA_simulation) ・ リポジトリ内被引用：0  
+  このとき、届いたサービスへその都度もっとも高性能なGPUや近いGPUを割り当てると、資源はすぐに枯渇し、後から来るサービスを性能要求どおりに動かせなくなる。
 
 - **2025-10 · [HALO: Memory-Centric Heterogeneous Accelerator with 2.5D Integration for Low-Batch LLM Inference](2025-2510.02675-halo-memory-centric-heterogeneous-accelerator-with-2-5d-integration-for-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
