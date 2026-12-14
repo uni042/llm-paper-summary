@@ -1,0 +1,236 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-7e8b4261dc8fe535-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-7e8b4261dc8f",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2612.17739",
+    "arXiv:2612.17776",
+    "arXiv:2612.18018",
+    "arXiv:2612.18060",
+    "arXiv:2612.18073",
+    "arXiv:2612.18111",
+    "arXiv:2612.18160",
+    "arXiv:2612.18163",
+    "arXiv:2612.18227",
+    "arXiv:2612.18394",
+    "arXiv:2612.18502",
+    "arXiv:2612.18604",
+    "arXiv:2612.18616"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 13,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": false,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "eec4119749adf825170ecc65ab9815f462f8c73c",
+  "raw_search_result_count": 13,
+  "retrieval_duplicate_filtered_count": 12,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 1,
+  "provider_progress": {
+    "requested_count": 13,
+    "status_counts": {
+      "allowed": 1,
+      "filtered_by_snapshot": 12,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-14T22:23:40.753562+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2612.17739",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:arXiv:2612.17739"
+    },
+    {
+      "requested_id": "arXiv:2612.17776",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:arXiv:2612.17776"
+    },
+    {
+      "requested_id": "arXiv:2612.18018",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:arXiv:2612.18018"
+    },
+    {
+      "requested_id": "arXiv:2612.18060",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:arXiv:2612.18060"
+    },
+    {
+      "requested_id": "arXiv:2612.18073",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:arXiv:2612.18073"
+    },
+    {
+      "requested_id": "arXiv:2612.18111",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:arXiv:2612.18111"
+    },
+    {
+      "requested_id": "arXiv:2612.18160",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:SemanticScholar:2b73e8fe0849c1b11ecf16dc7f0db805f97bb226"
+    },
+    {
+      "requested_id": "arXiv:2612.18163",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:arXiv:2612.18163"
+    },
+    {
+      "requested_id": "arXiv:2612.18227",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:arXiv:2612.18227"
+    },
+    {
+      "requested_id": "arXiv:2612.18394",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:arXiv:2612.18394"
+    },
+    {
+      "requested_id": "arXiv:2612.18502",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.18604",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:arXiv:2612.18604"
+    },
+    {
+      "requested_id": "arXiv:2612.18616",
+      "status": "filtered_by_snapshot",
+      "lookup_route": "semantic_scholar_batch",
+      "filter_reason": "identity_token",
+      "matched_token": "id:arXiv:2612.18616"
+    }
+  ],
+  "results": [
+    {
+      "title": "Scale-Weighted Lloyd-Max Activation Codebooks for Low-Bit LLM Quantization",
+      "source_url": "https://arxiv.org/abs/2612.18502",
+      "year": 2026,
+      "published": "2026-12-11",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Rotation-based methods such as QuaRot make 4-bit activation quantization of large language models (LLMs) possible by spreading the outliers over all channels. These methods still quantize the rotated activations onto a uniform grid, which is not the best choice for accuracy. A non-uniform codebook learned by the Lloyd-Max algorithm can reduce the quantization error, but we find that the standard, unweighted codebook can be worse than the uniform grid. We show that, under per-token quantization, the reconstruction error of the activations equals the Lloyd-Max objective in which each normalized value is weighted by the squared scale of its token, which the unweighted codebook ignores. Based on this, we propose the scale-weighted Lloyd-Max codebook (SW-LM). We prove that its iterations, starting from the uniform grid, never increase the reconstruction error. We also propose SW-LM-INT8, whose levels lie on the 8-bit integer grid so that current hardware can use INT8 arithmetic, and find its best codebook exactly by dynamic programming. On four LLMs, SW-LM lowers the perplexity of QuaRot in every setting and keeps or improves its average zero-shot accuracy over eight tasks, with the largest gains at 3-bit activations.",
+      "identifiers": [
+        "SemanticScholar:903700194e3083679afca14417173fe76d6173df"
+      ],
+      "semantic_scholar_id": "903700194e3083679afca14417173fe76d6173df",
+      "canonical_id": "arXiv:2612.18502",
+      "arxiv_id": "2612.18502",
+      "authors": [
+        "Seokhun Park"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2612.18502",
+      "identity_tokens": [
+        "id:SemanticScholar:903700194e3083679afca14417173fe76d6173df",
+        "id:arXiv:2612.18502",
+        "title:scaleweighted lloydmax activation codebooks for lowbit llm quantization",
+        "url:https://arxiv.org/abs/2612.18502"
+      ],
+      "record": {
+        "title": "Scale-Weighted Lloyd-Max Activation Codebooks for Low-Bit LLM Quantization",
+        "source_url": "https://arxiv.org/abs/2612.18502",
+        "year": 2026,
+        "published": "2026-12-11",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Rotation-based methods such as QuaRot make 4-bit activation quantization of large language models (LLMs) possible by spreading the outliers over all channels. These methods still quantize the rotated activations onto a uniform grid, which is not the best choice for accuracy. A non-uniform codebook learned by the Lloyd-Max algorithm can reduce the quantization error, but we find that the standard, unweighted codebook can be worse than the uniform grid. We show that, under per-token quantization, the reconstruction error of the activations equals the Lloyd-Max objective in which each normalized value is weighted by the squared scale of its token, which the unweighted codebook ignores. Based on this, we propose the scale-weighted Lloyd-Max codebook (SW-LM). We prove that its iterations, starting from the uniform grid, never increase the reconstruction error. We also propose SW-LM-INT8, whose levels lie on the 8-bit integer grid so that current hardware can use INT8 arithmetic, and find its best codebook exactly by dynamic programming. On four LLMs, SW-LM lowers the perplexity of QuaRot in every setting and keeps or improves its average zero-shot accuracy over eight tasks, with the largest gains at 3-bit activations.",
+        "identifiers": [
+          "SemanticScholar:903700194e3083679afca14417173fe76d6173df"
+        ],
+        "semantic_scholar_id": "903700194e3083679afca14417173fe76d6173df",
+        "canonical_id": "arXiv:2612.18502",
+        "arxiv_id": "2612.18502",
+        "authors": [
+          "Seokhun Park"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 3,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:8d225f255ba051b952ab17d206fd56fa3e7dd12e04db180ae423f9ed09f81cc9",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
