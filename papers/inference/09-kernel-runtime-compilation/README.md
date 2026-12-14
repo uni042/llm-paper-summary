@@ -23,7 +23,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - [06-moe-quantization-compression](../06-moe-quantization-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（446本）
+## 自動生成の論文一覧（447本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/09-kernel-runtime-compilation/)
 
@@ -841,6 +841,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-08 · [Celty: SpMspV GPU Kernel and SIMT Co-Design for Efficient Dual-Sparse LLM Inference](2026-2608.01536-celty-dual-sparse-gpu-kernel.md)**  
   実装：[✓](https://github.com/RuokaiYin/Celty) ・ リポジトリ内被引用：0  
   重み疎性と実行時活性疎性の交差を疎行列×疎ベクトルとして扱い、走長圧縮形式、ワープ割当、レジスタ部分和、専用復号器を共同設計して低バッチLLMデコードを高速化する。
+
+- **2026-08 · [A Compiler-Aware Framework for Partitioned Neural Network Inference on FPGA DPUs](2026-c300f4bcbb0a-a-compiler-aware-framework-for-partitioned-neural-network-inference-on-f.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  FPGA向けの推論アクセラレータであるAMDのDPU（Deep Learning Processing Unit）は、Vitis AIツールチェーンでモデルを量子化しコンパイルすれば、ハードウェア設計の専門知識なしに量子化ニューラルネットワークを高速実行できる。
 
 - **2026-07 · [WIDE: Boosting Adaptive LLM Inference via Token-level Dynamic Width Pruning](2026-2607.28418-wide-boosting-adaptive-llm-inference-via-token-level-dynamic-width-pruni.md)**  
   実装：[✓](https://github.com/EIT-NLP/LLM-Pruning/tree/main/WIDE) ・ リポジトリ内被引用：0  

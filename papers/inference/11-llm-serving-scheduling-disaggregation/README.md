@@ -3,7 +3,7 @@
 複数requestを複数GPU / nodeで処理するLLM servingについて、request順、batch、prefill / decodeのGPU配分、KV再利用・転送、request移動などを調整し、latencyとresource効率を改善する研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（799本）
+## 自動生成の論文一覧（801本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/11-llm-serving-scheduling-disaggregation/)
 
@@ -2600,6 +2600,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   MPCによる秘匿推論の重さの主因である浮動小数点演算と切り捨てを、重み1ビット・活性値4ビットの層別量子化と、複数入力ルックアップテーブルによるソフトマックス・精度変換で置き換え、切り捨て負担を原理的に消したBERT秘匿推論方式。GLUE平均正解率は全精度87.2に対し82.9を保ち、推論は先行方式比で最大22倍速くなった。
 
+- **2025-07 · [Vulnerability to Stability: Scalable Large Language Model in Queue-Based Web Service](2025-8ff4d782b598-vulnerability-to-stability-scalable-large-language-model-in-queue-based-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  大規模言語モデルをウェブサービスとして公開すると、通常時は問題なく応答できても、同時リクエストが集中した途端に応答時間が跳ね上がり、サービス全体が応答不能に近づく。本論文の提案は、リクエストの受付とモデル実行の間にキューを挟むウェブサービス構成である。
+
 - **2025-07 · [MoLink: Distributed and Efficient Serving Framework for Large Models](2025-2507.05043-molink-distributed-and-efficient-serving-framework-for-large-models.md)**  
   実装：[✓](https://github.com/oldcpple/MoLink) ・ リポジトリ内被引用：0  
   MoLinkは、専用の高速相互接続を持たないGPUを複数台集め、大きな言語モデルをパイプライン並列で提供するシステムである。100 Mbps・往復遅延10 ms・毎秒1要求のとき、MoLinkは196.142 トークン/sで、Petals 45.343、vLLM 135.86を上回る。
@@ -3041,6 +3045,10 @@
 - **2024-05 · [Accelerating Transformers with Spectrum-Preserving Token Merging](2024-2405.16148-accelerating-transformers-with-spectrum-preserving-token-merging.md)**  
   実装：[✓](https://github.com/hchautran/PiToMe) ・ リポジトリ内被引用：0  
   エネルギースコアで冗長なトークンだけを統合対象に選び情報量の多いトークンを保護することで、スペクトル性質を保ちながら再学習なしに演算量を40〜60%削減し、精度低下を平均0.5%程度に抑えるトークン統合方式。
+
+- **2024-04 · [Model Selection for Latency-Critical Inference Serving](2024-975923784296-model-selection-for-latency-critical-inference-serving.md)**  
+  実装：[✓](https://github.com/dmmendo/RAMSIS) ・ リポジトリ内被引用：0  
+  推論サービングシステム（ISS）は、有限のワーカー群に載せた学習済みモデルの集合の中から、各クエリに対してレイテンシSLO（サービスレベル目標）を満たしつつ最も精度の高いモデルを選び、割り当てる必要がある。
 
 - **2024-03 · [SEVEN: Pruning Transformer Model by Reserving Sentinels](2024-2403.12688-seven-pruning-transformer-model-by-reserving-sentinels.md)**  
   実装：[✓](https://github.com/xiaojinying/SEVEN) ・ リポジトリ内被引用：0  

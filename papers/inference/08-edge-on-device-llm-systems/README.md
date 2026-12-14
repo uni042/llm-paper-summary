@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（206本）
+## 自動生成の論文一覧（208本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -221,6 +221,10 @@
 - **2026-10 · [HeteroVDiff: Pipelining Video Diffusion across Mobile NPU and GPU with Shared Weights](2026-2610.16244-heterovdiff-pipelining-video-diffusion-across-mobile-npu-and-gpu-with-sh.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   動画拡散モデルのノイズ除去をスマホのNPUとGPUにまたがらせる際、重みの複製と切り分け粒度の問題を、INT8重みの単一コピー共有とブロック境界での一回だけの切り分けで解き、Galaxy S25実機でNPU単独比1.35〜1.50倍のストリームスループットと約48%の重みメモリ削減を実測した研究。
+
+- **2026-10 · [ExoMem: OS-Governed Memory for Local Large-LLM Inference on Mobile Edge Devices](2026-7db8566fe586-exomem-os-governed-memory-for-local-large-llm-inference-on-mobile-edge-d.md)**  
+  実装：[✓](https://github.com/ExoMem-repository/Code) ・ リポジトリ内被引用：0  
+  ところが統合メモリ（UMA: CPUとGPUが同じDRAMを共有する構成）のデバイスでは、モデルを層ごとにSSDから読み替えるスワッピング実行をしても物理メモリが想定どおりに下がらない。
 
 - **2026-10 · [Compressing Onboard Language Models for Space Robots under a Behavioral-Fidelity Requirement](2026-2610.29302-compressing-onboard-language-models-for-space-robots-under-a-behavioral-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -803,6 +807,10 @@
 - **2023-04 · [SwiftTron: An Efficient Hardware Accelerator for Quantized Transformers](2023-2304.03986-swifttron-an-efficient-hardware-accelerator-for-quantized-transformers.md)**  
   実装：[✓](https://github.com/albertomarchisio/SwiftTron) ・ リポジトリ内被引用：1  
   量子化トランスフォーマーの全演算を、再量子化ユニットと整数近似の非線形演算ユニットで浮動小数点へ戻さず実行する専用ASICで、RoBERTa-baseをGPU比3.81倍で実行する設計。
+
+- **2023-10 · [Accelerating Transformers with Fourier-Based Attention for Efficient On-Device Inference](2023-575025139803-accelerating-transformers-with-fourier-based-attention-for-efficient-on-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  FNetは、MHA層全体を2次元離散フーリエ変換（DFT）で置き換え、出力の実部だけを次へ渡すフーリエ注意を提案し、GPU上では大きな高速化を示した。
 
 ### 5年前（2022-01〜2022-12）
 

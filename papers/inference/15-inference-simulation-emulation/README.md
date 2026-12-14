@@ -23,7 +23,7 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - [09-kernel-runtime-compilation](../09-kernel-runtime-compilation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（179本）
+## 自動生成の論文一覧（180本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/15-inference-simulation-emulation/)
 
@@ -635,6 +635,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2025-05 · [A Scalable and Energy-Efficient Processing-in-Memory Architecture for Gen-AI](2025-e5b6adde93fa-a-scalable-and-energy-efficient-processing-in-memory-architecture-for-ge.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   HBMのバンク直近に閾値論理の極小演算要素を並べ、行列積をDRAM内部で実行するPIMで、HAIMA比で最大71倍のエネルギー効率をシミュレーションで示す。
+
+- **2025-04 · [A Matching Game for LLM Layer Deployment in Heterogeneous Edge Networks](2025-8d8e49d6ff39-a-matching-game-for-llm-layer-deployment-in-heterogeneous-edge-networks.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  代表的な定量結果として、シミュレーション（層数32、ノード数5〜12、1,000回の平均）と、LLaMA-7Bを4台の異種ノードへ分散配置した自動運転支援の実機テストベッドの双方で、提案方式PMAはKolkataゲームやランダム選択、一次入札オークションより低い推論レイテンシを示し、要旨ではKolkataゲーム比で最大約10%の改善が報告されている。
 
 - **2025-03 · [Leveraging Compute-in-Memory for Efficient Generative Model Inference in TPUs](2025-2503.00461-leveraging-compute-in-memory-for-efficient-generative-model-inference-in.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

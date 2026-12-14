@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（1073本）
+## 自動生成の論文一覧（1075本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -1353,6 +1353,10 @@
 - **2026-07 · [Multi-Mask Diffusion Language Models for Few-Step Generation](2026-2607.19686-multi-mask-diffusion-language-models-for-few-step-generation.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   マスクを複数化し各トークンに指定マスクを持たせることで終端のエントロピー潰れを解消し、離散状態のまま少ステップ生成向けの整合性蒸留を可能にする拡散言語モデルの枠組み。
+
+- **2026-07 · [MoPrune: Scene-Guided Motion-Aware Token Pruning for Efficient Video Large Language Models](2026-baa8c94320d2-moprune-scene-guided-motion-aware-token-pruning-for-efficient-video-larg.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  動画が長くなるほど、また解像度が上がるほど視覚トークン数が入力長を支配し、アテンションの計算量は系列長の二乗で増えるため、計算量とメモリ消費の双方が膨らむ。冗長な視覚トークンを推論前に落とす枝刈りは有力な対策だが、既存手法の多くはトークンの重要度や類似度を基準に、全フレームへ一様な圧縮率を適用する。
 
 - **2026-07 · [Look and Think: Efficient Multimodal Reasoning via Modality-Decoupled Compression](2026-ba3a8b36c1eb-look-and-think-efficient-multimodal-reasoning-via-modality-decoupled-com.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -4162,13 +4166,13 @@
   実装：✓ ・ リポジトリ内被引用：32  
   AlphaCodeは、自然言語で与えられた競技プログラミング問題から、正しい実行プログラムを見つけるための生成・探索・選別システムである。評価では2021年12月のCodeforcesの10大会を後から模擬し、各問題最大10提出という条件で、参加者中の順位が平均して上位54.3%に相当した。
 
+- **2022-07 · [FNet: Mixing Tokens with Fourier Transforms](2022-2105.03824-fnet-mixing-tokens-with-fourier-transforms.md)**  
+  実装：[✓](https://github.com/google-research/google-research/tree/master/f_net) ・ リポジトリ内被引用：29  
+  標準的な変換器（Transformer）の自己注意（self-注意機構）は、入力系列内のトークン間の重みを入力内容に応じて計算する。特にこの論文の「学習80%高速化」は約1.8倍の処理速度を意味し、処理時間が80%減ったという意味ではない。
+
 - **2022-11 · [Iron: Private Inference on Transformers](2022-0ed2662d9eee-iron-private-inference-on-transformers.md)**  
   実装：✓ ・ リポジトリ内被引用：28  
   この構成では、サーバーは入力内容を読めるため、医療文書や企業機密をそのまま送信したくない利用者には問題がある。Ironはこの二つの律速点に特化した手順を設計する。従来の行列・ベクトル積を行ごとに繰り返す方式と比較し、一般の行列形状で出力行数の平方根程度の通信削減を理論的に示す。
-
-- **2022-07 · [FNet: Mixing Tokens with Fourier Transforms](2022-2105.03824-fnet-mixing-tokens-with-fourier-transforms.md)**  
-  実装：[✓](https://github.com/google-research/google-research/tree/master/f_net) ・ リポジトリ内被引用：28  
-  標準的な変換器（Transformer）の自己注意（self-注意機構）は、入力系列内のトークン間の重みを入力内容に応じて計算する。特にこの論文の「学習80%高速化」は約1.8倍の処理速度を意味し、処理時間が80%減ったという意味ではない。
 
 - **2022-04 · [Step-unrolled Denoising Autoencoders for Text Generation](2022-2112.06749-step-unrolled-denoising-autoencoders-for-text-generation.md)**  
   実装：✓ ・ リポジトリ内被引用：6  
@@ -4189,6 +4193,10 @@
 - **2022-10 · [QuaLA-MiniLM: a Quantized Length Adaptive MiniLM](2022-2210.17114-quala-minilm-a-quantized-length-adaptive-minilm.md)**  
   実装：[✓](https://github.com/intel/intel-extension-for-transformers/tree/main/examples/huggingface/pytorch/question-answering/dynamic) ・ リポジトリ内被引用：0  
   本論文は、抽出型の質問応答を担う小型の言語モデルについて、蒸留、長さ適応、量子化という三つの異なる圧縮手法を一つのモデルへ重ね合わせることで、精度を大きく損なわずに中央処理装置上の推論を大幅に速くできることを示した研究である。
+
+- **2022-07 · [Sparse Distillation: Speeding Up Text Classification by Using Bigger Student Models](2022-2110.08536-sparse-distillation-speeding-up-text-classification-by-using-bigger-stud.md)**  
+  実装：[✓](https://github.com/INK-USC/sparse-distillation) ・ リポジトリ内被引用：0  
+  事前学習済みトランスフォーマーをテキスト分類へ使うと精度は高いが、推論コストが大きく、低遅延や大量処理の用途では障壁になる。本論文の提案は、蒸留の設計空間を逆向きへ広げることである。
 
 - **2022-04 · [GLAT: Glancing at Latent Variables for Parallel Text Generation](2022-2204.02030-glat-glancing-at-latent-variables-for-parallel-text-generation.md)**  
   実装：[✓](https://github.com/baoy-nlp/Latent-GLAT) ・ リポジトリ内被引用：0  
@@ -4285,7 +4293,7 @@
 ### 8年前（2019-01〜2019-12）
 
 - **2019-09 · [Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism](2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md)**  
-  実装：[✓](https://github.com/NVIDIA/Megatron-LM) ・ リポジトリ内被引用：443  
+  実装：[✓](https://github.com/NVIDIA/Megatron-LM) ・ リポジトリ内被引用：445  
   この論文の対象は、巨大な言語モデルの学習時に、モデル重み・勾配・最適化器状態が単一GPUのメモリに収まらない問題である。従来のモデル全体を別の言語や専用コンパイラで書き直す方法とは異なり、PyTorchの既存Transformer実装へ少数の集約通信を挿入する設計である。
 
 - **2019-04 · [Mask-Predict: Parallel Decoding of Conditional Masked Language Models](2019-1904.09324-mask-predict-parallel-decoding-of-conditional-masked-language-models.md)**  
