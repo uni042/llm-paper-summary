@@ -69,6 +69,12 @@
 
 ## 最新更新
 
+### 2026-12-15 — DeepSeek-V4.1-Flash-1214／llama.cpp開発ビルド b13269まで
+
+- **モデル新規公開1件**: DeepSeek-V4.1-Flash-1214（2026-12-14、DeepSeek、V4.1-Flashの後継snapshot。並列tool callによるend-to-end task時間の短縮、computer use / coding強化、重みはMIT licenseで公開、context 1M-token）。詳細はLLMリリース一覧側（llm-releases/deepseek.md）。
+- **llama.cpp開発ビルド b13263〜b13269（2026-12-14 UTC）**: CUDA tile kernelのq4_0 / q8_0 KV cache対応、Vulkan shaderのon-demand compile、Turing未満NVIDIA GPU向けconv2dのSIMT implicit GEMM経路、Hexagon HVX最適化等。いずれもpre-releaseで、正式版はv1.1.1のまま。[llama.cpp](inference-engines/llama-cpp/)
+- その他の監視対象フレームワーク（vLLM v0.35.0 / vLLM-Omni v0.35.0rc1 / SGLang v1.0.0 / TensorRT-LLM正式版v1.3.0（1.4系はrc6まででrcのみ） / TensorRT Edge-LLM v0.12.1 / ExLlamaV3 v1.7.4 / Ollama正式版v0.40.22（v0.40.23-rc0は2026-12-14 UTCの公開候補版のみで正式版ではないため記録対象外） / LightLLM v1.2.0 / LMDeploy v0.18.0 / MLX v0.32.5・MLX-LM v0.32.2 / ROCm / DeepSpeed v0.20.3 / Megatron系 / torchtitan / HF Transformers v5.27.1）と、収録済みLLM系列（Qwen / Gemma / Llama / Mistral / GLM / Kimi / MiniMax / Phi / Nemotron（nvidia） / Claude / Gemini / Grok / MiniCPM / StepFun / Liquid AI / Meta Muse / Recursive / OpenAI GPT）に重要更新なし。新規系列候補としてFish Audio Realtime1-Mini（2026-12-14、全二重voice agent、llm-releases/ に同系列ページなし）を確認したが、本期間の更新としては記録しなかった。保留中の判断事項2件（NVIDIA SoloSpec adapterのnvidiaページへの遡及記録、Aleph Alpha Bienenelfe-Miniの新規ページ化）は本runでは適用せず現状維持とした。
+
 ### 2026-12-14 — ExLlamaV3 v1.7.4
 
 - **ExLlamaV3 v1.7.4（正式版、2026-12-13 UTC）**: multi-GPU構成でのQSA / DSA sysmem offload修正（v1.7.3で追加したoffload経路の適用範囲拡大）とhot-token pool追加。release noteはこの1項目のみで、条件付きの速度数値は公表されていない。[ExLlama](inference-engines/exllama/)

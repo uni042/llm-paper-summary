@@ -100,6 +100,18 @@ b11888からb11912までの差分を追加。すべてpre-release開発ビルド
 
 一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b11901 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11905 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11909 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11910 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11912
 
+## 2026-12-14 — llama.cpp b13263〜b13269（開発ビルド）
+
+b13171の続き。開発ビルドは b13269（2026-12-14）まで進んだ（この帯でrelease tagの存在を個別に確認したのは b13263・b13264・b13265・b13267・b13269。b13266・b13268は公式releases APIで404でありreleaseがない）。いずれもpre-releaseの開発ビルドであり正式版ではない（正式版はv1.1.1のまま）。番号の範囲であって全番号にreleaseがある意味ではない。重要変更だけを拾う。
+
+- **CUDA: q4_0 / q8_0のK/Vをtile kernelで直接処理（b13267）**: Flash Attentionのtile kernelで量子化KV cache（q4_0・q8_0のK/V組合せ）を扱えるようにし、各blockを逆量子化してshared memoryへ載せる。RDNA4 / RDNA3では調整済みGQA shape（head size 64 / 128 / 256、logit softcapなし）でtile kernelを選択する。量子化KV向けのtest 7件も追加。性能値は公表されていないため倍率は記録しない。
+- **Vulkan: shaderを初回利用時にon-demand compile（b13265）**: GLSL sourceをbinaryへ埋め込み、必要なshader variantを初回利用時にShadercでcompileし、生成したSPIR-Vをpipeline・device間で共有cacheする。shaderの配布・初期化方式を変える変更で、性能値は公表されていない。
+- **CUDA: Turing未満のNVIDIA GPUでconv2dにSIMT implicit GEMM経路（b13269）**: MMAを持たないMaxwell / Pascal / Voltaでは従来direct kernelへ落ちていたCONV_2Dへ、SIMT tilingのimplicit GEMM経路を適用した。release noteはdirect kernelが実shapeで5〜30倍遅かったとするが、conv2d限定・旧GPU限定の条件付き記述であり、通常のLLM decode速度の倍率ではない。
+- **Hexagon: HVXのFlash Attention / 行列積最適化（b13264）**: Q8_0 K向けのnative INT8 vrmpy、packed 1D weight DMA、GQA multi-head経路、W8A8 weight rescalingのsub-superblock分割を追加。Hexagon固有の変更で、性能値は公表されていない。
+- **Vulkan: Turnip（Adreno 6xx）でinteger dot productを無効化（b13263）**: mixed-signedness integer dot productが誤結果を出し、q8_1の行列積経路（MMQ / MMQ_SUDOT）を壊すため、当該driver / GPUでは無効化するcorrectness修正。
+
+一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b13267 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13265 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13269 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13264 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13263
+
 ## 2026-12-11 — llama.cpp b13155〜b13171（開発ビルド）
 
 b13154の続き。開発ビルドは b13171（2026-12-11）まで進んだ（この帯でrelease tagの存在を確認したのは b13159・b13170・b13171）。いずれもpre-releaseの開発ビルドであり正式版ではない（正式版はv1.1.1のまま）。番号の範囲であって全番号にreleaseがある意味ではない。重要変更だけを拾う。
