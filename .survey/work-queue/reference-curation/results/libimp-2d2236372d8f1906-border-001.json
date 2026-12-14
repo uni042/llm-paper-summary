@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2d2236372d8f1906-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.16102",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.16102",
+    "identity_tokens": [
+      "arXiv:2612.16102",
+      "id:arXiv:2612.16102",
+      "url:https://arxiv.org/abs/2612.16102"
+    ],
+    "reason": "自己回帰型画像生成向けに視覚コードブック類似度で検証継続する緩和型投機的デコードRRSDを提案しており機構は関連するが主対象が画像生成のためborderline。",
+    "first_checked_at": "2026-12-11T22:18:39+00:00",
+    "last_checked_at": "2026-12-14T17:34:27+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Don't Waste Tokens: Relaxed Resampling Speculative Decoding (RRSD) for Autoregressive Image Generation"
+  },
+  "processed_at": "2026-12-14T17:34:28+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2d2236372d8f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

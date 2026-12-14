@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e84845ea920eb372-border-008",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2609.16635",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2609.16635",
+    "identity_tokens": [
+      "arXiv:2609.16635",
+      "id:arXiv:2609.16635",
+      "url:https://arxiv.org/abs/2609.16635"
+    ],
+    "reason": "GUIエージェント向けの実行レベル再生可能メモリEchoPathであり、エージェント推論状態管理に関連しうるためborderline。",
+    "first_checked_at": "2026-12-14T17:34:31+00:00",
+    "last_checked_at": "2026-12-14T17:34:31+00:00",
+    "linked_from": [
+      "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "EchoPath: Execution-Level Replayable Memory for GUI Agents"
+  },
+  "processed_at": "2026-12-14T17:34:31+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e84845ea920e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

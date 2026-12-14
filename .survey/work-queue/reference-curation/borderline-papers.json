@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-14T14:36:49+00:00",
-  "record_count": 16361,
+  "updated_at": "2026-12-14T17:34:32+00:00",
+  "record_count": 16371,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -250902,9 +250902,9 @@
         "id:arXiv:2612.16102",
         "url:https://arxiv.org/abs/2612.16102"
       ],
-      "reason": "RRSD introduces relaxed visual codebook resampling in speculative decoding, accelerating autoregressive image generation rather than text LLM inference.",
+      "reason": "自己回帰型画像生成向けに視覚コードブック類似度で検証継続する緩和型投機的デコードRRSDを提案しており機構は関連するが主対象が画像生成のためborderline。",
       "first_checked_at": "2026-12-11T22:18:39+00:00",
-      "last_checked_at": "2026-12-13T17:34:40+00:00",
+      "last_checked_at": "2026-12-14T17:34:27+00:00",
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Don't Waste Tokens: Relaxed Resampling Speculative Decoding (RRSD) for Autoregressive Image Generation"
@@ -251022,9 +251022,9 @@
         "id:arXiv:2612.16421",
         "url:https://arxiv.org/abs/2612.16421"
       ],
-      "reason": "HAB and Alloy provide execution-tested RISC-V kernel documentation for coding agents, focusing on agent hardware knowledge rather than LLM serving optimization.",
+      "reason": "新興アクセラレータ向けGEMMカーネル合成を改善するための実行検証済みハードウェア文書AlloyとHABを提案するコーディングエージェント研究であり、カーネル生成周辺だが補助ツール寄りためborderline。",
       "first_checked_at": "2026-12-11T22:18:40+00:00",
-      "last_checked_at": "2026-12-13T17:34:42+00:00",
+      "last_checked_at": "2026-12-14T17:34:28+00:00",
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Beyond the Headers: Execution-Tested Hardware Documentation for Coding Agents"
@@ -258729,6 +258729,175 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "SwiftGram: Dynamic Lexical Forking for Precise and Efficient Grammar-Constrained Decoding"
+    },
+    "arXiv:2608.17247": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.17247",
+      "identity_tokens": [
+        "arXiv:2608.17247",
+        "id:arXiv:2608.17247",
+        "url:https://arxiv.org/abs/2608.17247"
+      ],
+      "reason": "エージェントのメモリポリシー分類に関する統制監査研究であり、エージェント推論ランタイム周辺だがシステム機構の提案か判断保留のためborderline。",
+      "first_checked_at": "2026-12-14T17:34:28+00:00",
+      "last_checked_at": "2026-12-14T17:34:28+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Explicit State Elicitation Is Not Enough: A Controlled Audit of Memory-Policy Classification"
+    },
+    "arXiv:2612.18988": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.18988",
+      "identity_tokens": [
+        "arXiv:2612.18988",
+        "id:arXiv:2612.18988",
+        "url:https://arxiv.org/abs/2612.18988"
+      ],
+      "reason": "VLM生成時の画像トークンへの注意を遮断してプロンプト段階での視覚情報固定を検証する分析論文であり、視覚KVキャッシュ削減への示唆はあるが独立した推論システム手法の提案はないためborderline。",
+      "first_checked_at": "2026-12-14T17:34:29+00:00",
+      "last_checked_at": "2026-12-14T17:34:29+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Looking Without Seeing: Visual Grounding Is Frozen at the Prompt in Vision-Language Models"
+    },
+    "arXiv:2601.10348": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.10348",
+      "identity_tokens": [
+        "arXiv:2601.10348",
+        "id:arXiv:2601.10348",
+        "url:https://arxiv.org/abs/2601.10348"
+      ],
+      "reason": "学習軌跡に応じたトークン選択手法であり、拡散LLMの学習・トークン計算削減に関連しうるためborderline。",
+      "first_checked_at": "2026-12-14T17:34:30+00:00",
+      "last_checked_at": "2026-12-14T17:34:30+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2508.15487-dream-7b-diffusion-large-language-models.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Training-Trajectory-Aware Token Selection"
+    },
+    "arXiv:2603.24920": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.24920",
+      "identity_tokens": [
+        "arXiv:2603.24920",
+        "id:arXiv:2603.24920",
+        "url:https://arxiv.org/abs/2603.24920"
+      ],
+      "reason": "品質保証付き高次元近似最近傍探索向けインメモリ索引PDET-LSHであり、KVキャッシュLSH検索と関連する汎用索引アルゴリズムのためborderline。",
+      "first_checked_at": "2026-12-14T17:34:30+00:00",
+      "last_checked_at": "2026-12-14T17:34:30+00:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2024-2410.16179-magicpig-lsh-sampling-efficient-llm-generation.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "PDET-LSH: Scalable In-Memory Indexing for High-Dimensional Approximate Nearest Neighbor Search With Quality Guarantees"
+    },
+    "arXiv:2606.16215": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.16215",
+      "identity_tokens": [
+        "arXiv:2606.16215",
+        "id:arXiv:2606.16215",
+        "url:https://arxiv.org/abs/2606.16215"
+      ],
+      "reason": "マルチターン・ツール利用エージェント向けの特権トレース協調学習PACTであり、エージェント学習手法だがシステム基盤寄りか精査要のためborderline。",
+      "first_checked_at": "2026-12-14T17:34:31+00:00",
+      "last_checked_at": "2026-12-14T17:34:31+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "PACT: Privileged Trace Co-Training for Multi-Turn Tool-Use Agents"
+    },
+    "arXiv:2607.01642": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.01642",
+      "identity_tokens": [
+        "arXiv:2607.01642",
+        "id:arXiv:2607.01642",
+        "url:https://arxiv.org/abs/2607.01642"
+      ],
+      "reason": "段階的サンプリングによる学習不要の拡散モデル推論高速化手法であり、拡散デコード高速化に近いがLLM対象か精査要のためborderline。",
+      "first_checked_at": "2026-12-14T17:34:31+00:00",
+      "last_checked_at": "2026-12-14T17:34:31+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Multi-Resolution Flow Matching: Training-Free Diffusion Acceleration via Staged Sampling"
+    },
+    "arXiv:2609.16635": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2609.16635",
+      "identity_tokens": [
+        "arXiv:2609.16635",
+        "id:arXiv:2609.16635",
+        "url:https://arxiv.org/abs/2609.16635"
+      ],
+      "reason": "GUIエージェント向けの実行レベル再生可能メモリEchoPathであり、エージェント推論状態管理に関連しうるためborderline。",
+      "first_checked_at": "2026-12-14T17:34:31+00:00",
+      "last_checked_at": "2026-12-14T17:34:31+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "EchoPath: Execution-Level Replayable Memory for GUI Agents"
+    },
+    "arXiv:2604.09088": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.09088",
+      "identity_tokens": [
+        "arXiv:2604.09088",
+        "id:arXiv:2604.09088",
+        "url:https://arxiv.org/abs/2604.09088"
+      ],
+      "reason": "マスク付き二重経路蒸留によるメモリ効率的転移学習手法であり、学習メモリ削減に関連するがLLMシステム対象か確認要のためborderline。",
+      "first_checked_at": "2026-12-14T17:34:31+00:00",
+      "last_checked_at": "2026-12-14T17:34:31+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Memory-Efficient Transfer Learning with Fading Side Networks via Masked Dual Path Distillation"
+    },
+    "arXiv:2605.06175": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.06175",
+      "identity_tokens": [
+        "arXiv:2605.06175",
+        "id:arXiv:2605.06175",
+        "url:https://arxiv.org/abs/2605.06175"
+      ],
+      "reason": "汎用・特化エキスパートを用いたVLA向けPEFT手法VLA-GSEであり、MoE型アダプタ構造は関連するがロボティクスVLA特化のためborderline。",
+      "first_checked_at": "2026-12-14T17:34:31+00:00",
+      "last_checked_at": "2026-12-14T17:34:31+00:00",
+      "linked_from": [
+        "papers/inference/12-moe-parallelism-communication/2021-2101.03961-switch-transformers-scaling-to-trillion-parameter-models-with-simple-and.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "VLA-GSE: Boosting Parameter-Efficient Fine-Tuning in VLA with Generalized and Specialized Experts"
+    },
+    "arXiv:2606.24151": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.24151",
+      "identity_tokens": [
+        "arXiv:2606.24151",
+        "id:arXiv:2606.24151",
+        "url:https://arxiv.org/abs/2606.24151"
+      ],
+      "reason": "自己進化エージェント向けのテキスト・コードメモリ統合機構Metisであり、エージェント記憶ランタイムとの関連を精査するためborderline。",
+      "first_checked_at": "2026-12-14T17:34:31+00:00",
+      "last_checked_at": "2026-12-14T17:34:31+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2509.25140-reasoningbank-scaling-agent-self-evolving-with-reasoning-memory.md",
+        "papers/inference/99-other-inference-systems/2025-2509.25140-reasoningbank-scaling-agent-self-evolving-with-reasoning-memory.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Metis: Bridging Text and Code Memory for Self-Evolving Agents"
     }
   }
 }

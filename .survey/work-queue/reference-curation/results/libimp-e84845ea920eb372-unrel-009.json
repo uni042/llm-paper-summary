@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e84845ea920eb372-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2601.09233",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2601.09233",
+    "identity_tokens": [
+      "arXiv:2601.09233",
+      "id:arXiv:2601.09233",
+      "url:https://arxiv.org/abs/2601.09233"
+    ],
+    "reason": "有限温度ギブス初期化によるポストトレーニング目的統合の最適化理論研究であり、システム基盤ではないためunrelated。",
+    "first_checked_at": "2026-12-14T17:34:31+00:00",
+    "last_checked_at": "2026-12-14T17:34:31+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md"
+    ],
+    "title": "GIFT: Reconciling Post-Training Objectives via Variational Finite-Temperature Gibbs Initialization"
+  },
+  "processed_at": "2026-12-14T17:34:31+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e84845ea920e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

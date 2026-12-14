@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e84845ea920eb372-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.06175",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.06175",
+    "identity_tokens": [
+      "arXiv:2605.06175",
+      "id:arXiv:2605.06175",
+      "url:https://arxiv.org/abs/2605.06175"
+    ],
+    "reason": "汎用・特化エキスパートを用いたVLA向けPEFT手法VLA-GSEであり、MoE型アダプタ構造は関連するがロボティクスVLA特化のためborderline。",
+    "first_checked_at": "2026-12-14T17:34:31+00:00",
+    "last_checked_at": "2026-12-14T17:34:31+00:00",
+    "linked_from": [
+      "papers/inference/12-moe-parallelism-communication/2021-2101.03961-switch-transformers-scaling-to-trillion-parameter-models-with-simple-and.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "VLA-GSE: Boosting Parameter-Efficient Fine-Tuning in VLA with Generalized and Specialized Experts"
+  },
+  "processed_at": "2026-12-14T17:34:31+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e84845ea920e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

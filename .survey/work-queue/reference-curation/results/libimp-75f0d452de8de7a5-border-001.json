@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-75f0d452de8de7a5-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.18988",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.18988",
+    "identity_tokens": [
+      "arXiv:2612.18988",
+      "id:arXiv:2612.18988",
+      "url:https://arxiv.org/abs/2612.18988"
+    ],
+    "reason": "VLM生成時の画像トークンへの注意を遮断してプロンプト段階での視覚情報固定を検証する分析論文であり、視覚KVキャッシュ削減への示唆はあるが独立した推論システム手法の提案はないためborderline。",
+    "first_checked_at": "2026-12-14T17:34:29+00:00",
+    "last_checked_at": "2026-12-14T17:34:29+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Looking Without Seeing: Visual Grounding Is Frozen at the Prompt in Vision-Language Models"
+  },
+  "processed_at": "2026-12-14T17:34:29+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-75f0d452de8d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

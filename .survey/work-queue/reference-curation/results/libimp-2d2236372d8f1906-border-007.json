@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2d2236372d8f1906-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2608.17247",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2608.17247",
+    "identity_tokens": [
+      "arXiv:2608.17247",
+      "id:arXiv:2608.17247",
+      "url:https://arxiv.org/abs/2608.17247"
+    ],
+    "reason": "エージェントのメモリポリシー分類に関する統制監査研究であり、エージェント推論ランタイム周辺だがシステム機構の提案か判断保留のためborderline。",
+    "first_checked_at": "2026-12-14T17:34:28+00:00",
+    "last_checked_at": "2026-12-14T17:34:28+00:00",
+    "linked_from": [
+      "papers/inference/14-agentic-inference-serving-runtime/2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Explicit State Elicitation Is Not Enough: A Controlled Audit of Memory-Policy Classification"
+  },
+  "processed_at": "2026-12-14T17:34:28+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2d2236372d8f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

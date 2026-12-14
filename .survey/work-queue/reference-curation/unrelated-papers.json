@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-12-14T08:07:20+00:00",
-  "record_count": 41093,
+  "updated_at": "2026-12-14T17:34:32+00:00",
+  "record_count": 41124,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -563478,9 +563478,9 @@
         "id:arXiv:2612.17007",
         "url:https://arxiv.org/abs/2612.17007"
       ],
-      "reason": "Applies an LLM controller to MEC network task offloading decisions rather than optimizing LLM inference or serving systems.",
+      "reason": "マルチアクセスエッジ計算（MEC）のタスクオフロード制御器としてLLMを用い、締切超過時にフォールバックする通信ネットワーク応用研究であり、LLM推論・学習システム自体の研究ではないためunrelated。",
       "first_checked_at": "2026-12-12T17:34:20+00:00",
-      "last_checked_at": "2026-12-13T17:34:40+00:00",
+      "last_checked_at": "2026-12-14T17:34:28+00:00",
       "linked_from": [],
       "title": "Deadline-Aware LLM-Assisted Task Offloading for Multi-access Edge Computing"
     },
@@ -598823,6 +598823,496 @@
         "worker-worklist-30.json research_audit order 75 (pool 2026-12-14)"
       ],
       "title": "TT-MPD: Test Time Model Pruning and Distillation"
+    },
+    "arXiv:2607.10172": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.10172",
+      "identity_tokens": [
+        "arXiv:2607.10172",
+        "id:arXiv:2607.10172",
+        "url:https://arxiv.org/abs/2607.10172"
+      ],
+      "reason": "産業用ロボット操作向けVLAモデルのLoRAファインチューニング効率検証であり、LLM推論・学習システム基盤の研究ではないためunrelated。",
+      "first_checked_at": "2026-12-14T17:34:28+00:00",
+      "last_checked_at": "2026-12-14T17:34:28+00:00",
+      "linked_from": [
+        "papers/inference/21-static-structured-pruning/2025-2506.01844-smolvla-a-vision-language-action-model-for-affordable-and-efficient-robo.md",
+        "papers/inference/99-other-inference-systems/2025-2506.01844-smolvla-a-vision-language-action-model-for-affordable-and-efficient-robo.md"
+      ],
+      "title": "On the Efficiency of LoRA Fine-Tuning for Vision-Language-Action Models in Industrial Robotic Manipulation"
+    },
+    "arXiv:2603.11578": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.11578",
+      "identity_tokens": [
+        "arXiv:2603.11578",
+        "id:arXiv:2603.11578",
+        "url:https://arxiv.org/abs/2603.11578"
+      ],
+      "reason": "音声テキスト因果アラインメントによる同時音声翻訳・文字起こしモデルの研究であり、LLM推論システム基盤の対象外のためunrelated。",
+      "first_checked_at": "2026-12-14T17:34:28+00:00",
+      "last_checked_at": "2026-12-14T17:34:28+00:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2025-2503.02969-infinisst-simultaneous-translation-of-unbounded-speech-with-large-langua.md",
+        "papers/inference/99-other-inference-systems/2024-2410.00037-moshi-a-speech-text-foundation-model-for-real-time-dialogue.md"
+      ],
+      "title": "Streaming Translation and Transcription Through Speech-to-Text Causal Alignment"
+    },
+    "arXiv:2605.18734": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.18734",
+      "identity_tokens": [
+        "arXiv:2605.18734",
+        "id:arXiv:2605.18734",
+        "url:https://arxiv.org/abs/2605.18734"
+      ],
+      "reason": "一人称・三人称同期映像に対するクロスビューメモリ推論タスクの研究であり、LLM推論・学習システムではないためunrelated。",
+      "first_checked_at": "2026-12-14T17:34:28+00:00",
+      "last_checked_at": "2026-12-14T17:34:28+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2508.18265-internvl3-5-advancing-open-source-multimodal-models-in-versatility-reaso.md"
+      ],
+      "title": "EgoExoMem: Cross-View Memory Reasoning over Synchronized Egocentric and Exocentric Videos"
+    },
+    "arXiv:2606.14551": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.14551",
+      "identity_tokens": [
+        "arXiv:2606.14551",
+        "id:arXiv:2606.14551",
+        "url:https://arxiv.org/abs/2606.14551"
+      ],
+      "reason": "遅延証拠を含む視覚運動模倣学習向けのロボット軌道記憶モデルであり、LLM推論システム対象外のためunrelated。",
+      "first_checked_at": "2026-12-14T17:34:28+00:00",
+      "last_checked_at": "2026-12-14T17:34:28+00:00",
+      "linked_from": [
+        "papers/inference/21-static-structured-pruning/2025-2506.01844-smolvla-a-vision-language-action-model-for-affordable-and-efficient-robo.md",
+        "papers/inference/99-other-inference-systems/2025-2506.01844-smolvla-a-vision-language-action-model-for-affordable-and-efficient-robo.md"
+      ],
+      "title": "TRACE: Trajectory-Routed Causal Memory for Delayed-Evidence Visuomotor Imitation"
+    },
+    "arXiv:2106.11958": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2106.11958",
+      "identity_tokens": [
+        "arXiv:2106.11958",
+        "id:arXiv:2106.11958",
+        "url:https://arxiv.org/abs/2106.11958"
+      ],
+      "reason": "複数物体追跡・セグメンテーション向け視覚クロスアテンションの研究であり、LLM推論システムではないためunrelated。",
+      "first_checked_at": "2026-12-14T17:34:28+00:00",
+      "last_checked_at": "2026-12-14T17:34:28+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2007.04825-fast-transformers-with-clustered-attention.md"
+      ],
+      "title": "Prototypical Cross-Attention Networks for Multiple Object Tracking and Segmentation"
+    },
+    "arXiv:2601.01022": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.01022",
+      "identity_tokens": [
+        "arXiv:2601.01022",
+        "id:arXiv:2601.01022",
+        "url:https://arxiv.org/abs/2601.01022"
+      ],
+      "reason": "RGB-Event映像物体追跡の周波数領域アテンション分離手法であり、コンピュータビジョン特化のためunrelated。",
+      "first_checked_at": "2026-12-14T17:34:28+00:00",
+      "last_checked_at": "2026-12-14T17:34:28+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2105.03824-fnet-mixing-tokens-with-fourier-transforms.md"
+      ],
+      "title": "Decoupling Amplitude and Phase Attention in Frequency Domain for RGB-Event based Visual Object Tracking"
+    },
+    "arXiv:2601.12594": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.12594",
+      "identity_tokens": [
+        "arXiv:2601.12594",
+        "id:arXiv:2601.12594",
+        "url:https://arxiv.org/abs/2601.12594"
+      ],
+      "reason": "可変長音声を用いた言語音声事前学習SLAPの研究であり、推論・学習システム基盤ではないためunrelated。",
+      "first_checked_at": "2026-12-14T17:34:28+00:00",
+      "last_checked_at": "2026-12-14T17:34:28+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2307.08691-flashattention-2.md"
+      ],
+      "title": "SLAP: Scalable Language-Audio Pretraining with Variable-Duration Audio and Multi-Objective Training"
+    },
+    "arXiv:2602.04758": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.04758",
+      "identity_tokens": [
+        "arXiv:2602.04758",
+        "id:arXiv:2602.04758",
+        "url:https://arxiv.org/abs/2602.04758"
+      ],
+      "reason": "高次元プラズマデータの物理情報ニューラル圧縮に関する科学計算研究であり、LLMシステム対象外のためunrelated。",
+      "first_checked_at": "2026-12-14T17:34:28+00:00",
+      "last_checked_at": "2026-12-14T17:34:28+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2411.05239-zipnn-lossless-compression-for-ai-models.md"
+      ],
+      "title": "Physics-Informed Neural Compression of High-Dimensional Plasma Data"
+    },
+    "arXiv:2602.22487": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.22487",
+      "identity_tokens": [
+        "arXiv:2602.22487",
+        "id:arXiv:2602.22487",
+        "url:https://arxiv.org/abs/2602.22487"
+      ],
+      "reason": "移動話者分離のためのスペクトル・空間並列処理の研究であり、音声信号処理特化のためunrelated。",
+      "first_checked_at": "2026-12-14T17:34:28+00:00",
+      "last_checked_at": "2026-12-14T17:34:28+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2312.00752-mamba-selective-state-space-linear-time-inference.md"
+      ],
+      "title": "Moving Speaker Separation via Parallel Spectral-Spatial Processing"
+    },
+    "arXiv:2603.18494": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.18494",
+      "identity_tokens": [
+        "arXiv:2603.18494",
+        "id:arXiv:2603.18494",
+        "url:https://arxiv.org/abs/2603.18494"
+      ],
+      "reason": "ロボット操作向けの階層記憶拡張方策MemoActの研究であり、LLM推論システムではないためunrelated。",
+      "first_checked_at": "2026-12-14T17:34:28+00:00",
+      "last_checked_at": "2026-12-14T17:34:28+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2405.21060-transformers-are-ssms-generalized-models-and-efficient-algorithms-throug.md"
+      ],
+      "title": "MemoAct: Atkinson–Shiffrin-Inspired Hierarchical Memory-Augmented Policy for Robotic Manipulation"
+    },
+    "arXiv:2603.28475": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.28475",
+      "identity_tokens": [
+        "arXiv:2603.28475",
+        "id:arXiv:2603.28475",
+        "url:https://arxiv.org/abs/2603.28475"
+      ],
+      "reason": "オンラインRLとゼロショット実世界転移のためのGPU視触覚シミュレーションTac2Realであり、ロボティクス用途のためunrelated。",
+      "first_checked_at": "2026-12-14T17:34:28+00:00",
+      "last_checked_at": "2026-12-14T17:34:28+00:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2017-1712.05889-ray-a-distributed-framework-for-emerging-ai-applications.md"
+      ],
+      "title": "Tac2Real: Reliable and GPU Visuotactile Simulation for Online Reinforcement Learning and Zero-Shot Real-World Deployment"
+    },
+    "arXiv:2612.18943": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.18943",
+      "identity_tokens": [
+        "arXiv:2612.18943",
+        "id:arXiv:2612.18943",
+        "url:https://arxiv.org/abs/2612.18943"
+      ],
+      "reason": "テキストから画像生成・編集およびRGBA透過生成を統合する画像生成基盤モデルQwen-Image-2.1の論文であり、LLM推論・学習システム基盤の対象外のためunrelated。",
+      "first_checked_at": "2026-12-14T17:34:29+00:00",
+      "last_checked_at": "2026-12-14T17:34:29+00:00",
+      "linked_from": [],
+      "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model"
+    },
+    "arXiv:2612.17946": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.17946",
+      "identity_tokens": [
+        "arXiv:2612.17946",
+        "id:arXiv:2612.17946",
+        "url:https://arxiv.org/abs/2612.17946"
+      ],
+      "reason": "LLM長文生成時の反復劣化をカオス力学系Lenia型のロジット閉ループ制御で解析する論文であり、推論システム・メモリ・計算最適化ではないためunrelated。",
+      "first_checked_at": "2026-12-14T17:34:29+00:00",
+      "last_checked_at": "2026-12-14T17:34:29+00:00",
+      "linked_from": [],
+      "title": "Temporal Dynamics of Semantic Lenia: From Autoregressive Senescence in Large Language Models to Certified Positive-Entropy Invariant Subsystems"
+    },
+    "arXiv:2612.18963": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.18963",
+      "identity_tokens": [
+        "arXiv:2612.18963",
+        "id:arXiv:2612.18963",
+        "url:https://arxiv.org/abs/2612.18963"
+      ],
+      "reason": "対話状態追跡における信念改訂向けに記号的真理維持台帳をLLM出力へ組み合わせる応用研究であり、LLM推論・学習システム基盤の対象外のためunrelated。",
+      "first_checked_at": "2026-12-14T17:34:29+00:00",
+      "last_checked_at": "2026-12-14T17:34:29+00:00",
+      "linked_from": [],
+      "title": "Keep the Receipts: A Justification Ledger Helps Open LLMs Approach Frontier Performance on Dialogue Revision"
+    },
+    "arXiv:2612.17987": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.17987",
+      "identity_tokens": [
+        "arXiv:2612.17987",
+        "id:arXiv:2612.17987",
+        "url:https://arxiv.org/abs/2612.17987"
+      ],
+      "reason": "SGLang/vLLM/Ollamaにおけるツール呼出パーサの認可前コール欠落脆弱性を監査するセキュリティ論文（CallDiff）であり、推論・学習効率化のシステム研究ではないためunrelated。",
+      "first_checked_at": "2026-12-14T17:34:29+00:00",
+      "last_checked_at": "2026-12-14T17:34:29+00:00",
+      "linked_from": [],
+      "title": "CallDiff: How Shotgun Tool-Call Parsing Bypasses Whole-Turn Authorization"
+    },
+    "arXiv:2612.17774": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.17774",
+      "identity_tokens": [
+        "arXiv:2612.17774",
+        "id:arXiv:2612.17774",
+        "url:https://arxiv.org/abs/2612.17774"
+      ],
+      "reason": "表形式外れ値検知基盤モデルを論理ゲート回路へ蒸留する研究であり、LLM推論・学習システムではないためunrelated。",
+      "first_checked_at": "2026-12-14T17:34:29+00:00",
+      "last_checked_at": "2026-12-14T17:34:29+00:00",
+      "linked_from": [],
+      "title": "Distilling Tabular Outlier Foundation Models into Efficient Logic Circuits"
+    },
+    "arXiv:2609.34982": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.34982",
+      "identity_tokens": [
+        "arXiv:2609.34982",
+        "id:arXiv:2609.34982",
+        "url:https://arxiv.org/abs/2609.34982"
+      ],
+      "reason": "マルチスケール微調整によるVLAモデルのロバスト性改善ActionUNetであり、ロボティクス用途のためunrelated。",
+      "first_checked_at": "2026-12-14T17:34:30+00:00",
+      "last_checked_at": "2026-12-14T17:34:30+00:00",
+      "linked_from": [
+        "papers/inference/21-static-structured-pruning/2025-2506.01844-smolvla-a-vision-language-action-model-for-affordable-and-efficient-robo.md",
+        "papers/inference/99-other-inference-systems/2025-2506.01844-smolvla-a-vision-language-action-model-for-affordable-and-efficient-robo.md"
+      ],
+      "title": "ActionUNet: Improving Robustness of VLA Models with Efficient Multi-scale Fine-tuning"
+    },
+    "arXiv:2601.21541": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.21541",
+      "identity_tokens": [
+        "arXiv:2601.21541",
+        "id:arXiv:2601.21541",
+        "url:https://arxiv.org/abs/2601.21541"
+      ],
+      "reason": "Kolmogorov-Arnold Networksを用いた画像向け注意なしバックボーンVision KANであり、視覚モデル構造特化のためunrelated。",
+      "first_checked_at": "2026-12-14T17:34:30+00:00",
+      "last_checked_at": "2026-12-14T17:34:30+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2312.00752-mamba-selective-state-space-linear-time-inference.md"
+      ],
+      "title": "Vision KAN: Towards an Attention-Free Backbone for Vision with Kolmogorov-Arnold Networks"
+    },
+    "arXiv:2602.19644": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.19644",
+      "identity_tokens": [
+        "arXiv:2602.19644",
+        "id:arXiv:2602.19644",
+        "url:https://arxiv.org/abs/2602.19644"
+      ],
+      "reason": "量子カーネル法のためのスペクトル位相符号化研究であり、量子計算分野のためunrelated。",
+      "first_checked_at": "2026-12-14T17:34:30+00:00",
+      "last_checked_at": "2026-12-14T17:34:30+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2105.03824-fnet-mixing-tokens-with-fourier-transforms.md"
+      ],
+      "title": "Spectral phase encoding for quantum kernel methods"
+    },
+    "arXiv:2603.17651": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.17651",
+      "identity_tokens": [
+        "arXiv:2603.17651",
+        "id:arXiv:2603.17651",
+        "url:https://arxiv.org/abs/2603.17651"
+      ],
+      "reason": "意味的一貫性を保つ中割り生成のための注意アンカリング手法であり、映像・アニメーション生成特化のためunrelated。",
+      "first_checked_at": "2026-12-14T17:34:30+00:00",
+      "last_checked_at": "2026-12-14T17:34:30+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2309.00071-yarn-efficient-context-window-extension-of-large-language-models.md"
+      ],
+      "title": "Anchoring and Rescaling Attention for Semantically Coherent Inbetweening"
+    },
+    "arXiv:2605.00462": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.00462",
+      "identity_tokens": [
+        "arXiv:2605.00462",
+        "id:arXiv:2605.00462",
+        "url:https://arxiv.org/abs/2605.00462"
+      ],
+      "reason": "数値流体力学（CFD）シミュレーションのIPU移植に関する研究であり、LLM推論・学習システムではないためunrelated。",
+      "first_checked_at": "2026-12-14T17:34:31+00:00",
+      "last_checked_at": "2026-12-14T17:34:31+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2018-1802.05799-horovod-fast-and-easy-distributed-deep-learning-in-tensorflow.md"
+      ],
+      "title": "Adaptation of AI-Accelerated CFD Simulations to the IPU Platform"
+    },
+    "arXiv:2605.17789": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.17789",
+      "identity_tokens": [
+        "arXiv:2605.17789",
+        "id:arXiv:2605.17789",
+        "url:https://arxiv.org/abs/2605.17789"
+      ],
+      "reason": "社会的グループ設定におけるAIメモリ評価ベンチマークSocialMemBenchであり、推論システム研究ではないためunrelated。",
+      "first_checked_at": "2026-12-14T17:34:31+00:00",
+      "last_checked_at": "2026-12-14T17:34:31+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2504.19413-mem0-building-production-ready-ai-agents-with-scalable-long-term-memory.md"
+      ],
+      "title": "SocialMemBench: Are AI Memory Systems Ready for Social Group Settings?"
+    },
+    "arXiv:2605.29275": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.29275",
+      "identity_tokens": [
+        "arXiv:2605.29275",
+        "id:arXiv:2605.29275",
+        "url:https://arxiv.org/abs/2605.29275"
+      ],
+      "reason": "自由形式ポストトレーニング向けのプロンプト単位報酬仕様設計であり、推論・学習システム最適化ではないためunrelated。",
+      "first_checked_at": "2026-12-14T17:34:31+00:00",
+      "last_checked_at": "2026-12-14T17:34:31+00:00",
+      "linked_from": [
+        "papers/inference/13-sparse-attention/2026-2606.19348-deepseek-v4-towards-highly-efficient-million-token-context-intelligence.md"
+      ],
+      "title": "Prompt-Level Reward Specifications for Open-Ended Post-Training"
+    },
+    "arXiv:2607.19033": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.19033",
+      "identity_tokens": [
+        "arXiv:2607.19033",
+        "id:arXiv:2607.19033",
+        "url:https://arxiv.org/abs/2607.19033"
+      ],
+      "reason": "並列発話からの不変音声トークン化手法であり、LLM推論・学習システム基盤ではないためunrelated。",
+      "first_checked_at": "2026-12-14T17:34:31+00:00",
+      "last_checked_at": "2026-12-14T17:34:31+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2410.00037-moshi-a-speech-text-foundation-model-for-real-time-dialogue.md"
+      ],
+      "title": "Content is What Remains: Invariant Speech Tokenization from Parallel Utterances"
+    },
+    "arXiv:2607.26500": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.26500",
+      "identity_tokens": [
+        "arXiv:2607.26500",
+        "id:arXiv:2607.26500",
+        "url:https://arxiv.org/abs/2607.26500"
+      ],
+      "reason": "産業用マルチ目的推薦向けのマルチデコーダ生成検索OneRecであり、推薦システム応用特化のためunrelated。",
+      "first_checked_at": "2026-12-14T17:34:31+00:00",
+      "last_checked_at": "2026-12-14T17:34:31+00:00",
+      "linked_from": [
+        "papers/inference/07-kv-cache-optimization-compression/2025-2507.00715-earn-efficient-inference-acceleration-for-llm-based-generative-recommend.md"
+      ],
+      "title": "Multi-Decoder OneRec: Controllable Generative Retrieval for Multi-Objective Industrial Recommendation"
+    },
+    "arXiv:2601.09233": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.09233",
+      "identity_tokens": [
+        "arXiv:2601.09233",
+        "id:arXiv:2601.09233",
+        "url:https://arxiv.org/abs/2601.09233"
+      ],
+      "reason": "有限温度ギブス初期化によるポストトレーニング目的統合の最適化理論研究であり、システム基盤ではないためunrelated。",
+      "first_checked_at": "2026-12-14T17:34:31+00:00",
+      "last_checked_at": "2026-12-14T17:34:31+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md"
+      ],
+      "title": "GIFT: Reconciling Post-Training Objectives via Variational Finite-Temperature Gibbs Initialization"
+    },
+    "arXiv:2601.21246": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.21246",
+      "identity_tokens": [
+        "arXiv:2601.21246",
+        "id:arXiv:2601.21246",
+        "url:https://arxiv.org/abs/2601.21246"
+      ],
+      "reason": "干渉下での化学物質検知向けピーク認識注意生成モデルであり、化学応用特化のためunrelated。",
+      "first_checked_at": "2026-12-14T17:34:31+00:00",
+      "last_checked_at": "2026-12-14T17:34:31+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2006.16362-multi-head-attention-collaborate-instead-of-concatenate.md"
+      ],
+      "title": "Conditional Generative Framework with Peak-Aware Attention for Robust Chemical Detection under Interferences"
+    },
+    "arXiv:2602.04904": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.04904",
+      "identity_tokens": [
+        "arXiv:2602.04904",
+        "id:arXiv:2602.04904",
+        "url:https://arxiv.org/abs/2602.04904"
+      ],
+      "reason": "二段階圧縮とエネルギーベース再構成DCERの汎用信号圧縮研究であり、LLMシステム対象外のためunrelated。",
+      "first_checked_at": "2026-12-14T17:34:31+00:00",
+      "last_checked_at": "2026-12-14T17:34:31+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2105.03824-fnet-mixing-tokens-with-fourier-transforms.md"
+      ],
+      "title": "DCER: Dual-Stage Compression and Energy-Based Reconstruction"
+    },
+    "arXiv:2603.13346": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.13346",
+      "identity_tokens": [
+        "arXiv:2603.13346",
+        "id:arXiv:2603.13346",
+        "url:https://arxiv.org/abs/2603.13346"
+      ],
+      "reason": "データセット凝縮向けの学習後量子化手法であり、LLM推論量子化ではないためunrelated。",
+      "first_checked_at": "2026-12-14T17:34:31+00:00",
+      "last_checked_at": "2026-12-14T17:34:31+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2303.08302-zeroquant-v2-exploring-post-training-quantization-in-llms-from-comprehen.md"
+      ],
+      "title": "Post Training Quantization for Efficient Dataset Condensation"
+    },
+    "arXiv:2607.02886": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.02886",
+      "identity_tokens": [
+        "arXiv:2607.02886",
+        "id:arXiv:2607.02886",
+        "url:https://arxiv.org/abs/2607.02886"
+      ],
+      "reason": "空間パッチ不整合と時間粗さに基づくAI生成動画検出手法SPLITであり、メディアフォレンジック研究のためunrelated。",
+      "first_checked_at": "2026-12-14T17:34:31+00:00",
+      "last_checked_at": "2026-12-14T17:34:31+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2312.00752-mamba-selective-state-space-linear-time-inference.md"
+      ],
+      "title": "SPLIT: Training-Free AI-Generated and Partially Edited Video Detection via Spatial Patch-Level Incoherence and Temporal Roughness"
+    },
+    "arXiv:2607.19965": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.19965",
+      "identity_tokens": [
+        "arXiv:2607.19965",
+        "id:arXiv:2607.19965",
+        "url:https://arxiv.org/abs/2607.19965"
+      ],
+      "reason": "準凸最適化に対する加速確率的ゼロ次最適化の純粋数理研究であり、LLMシステム基盤ではないためunrelated。",
+      "first_checked_at": "2026-12-14T17:34:31+00:00",
+      "last_checked_at": "2026-12-14T17:34:31+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2305.17333-fine-tuning-language-models-with-just-forward-passes.md"
+      ],
+      "title": "Accelerated Stochastic Zeroth-Order Quasar-Convex Optimization"
     }
   }
 }

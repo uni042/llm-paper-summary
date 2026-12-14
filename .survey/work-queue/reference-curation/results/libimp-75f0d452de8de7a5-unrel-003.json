@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-75f0d452de8de7a5-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2612.17946",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2612.17946",
+    "identity_tokens": [
+      "arXiv:2612.17946",
+      "id:arXiv:2612.17946",
+      "url:https://arxiv.org/abs/2612.17946"
+    ],
+    "reason": "LLM長文生成時の反復劣化をカオス力学系Lenia型のロジット閉ループ制御で解析する論文であり、推論システム・メモリ・計算最適化ではないためunrelated。",
+    "first_checked_at": "2026-12-14T17:34:29+00:00",
+    "last_checked_at": "2026-12-14T17:34:29+00:00",
+    "linked_from": [],
+    "title": "Temporal Dynamics of Semantic Lenia: From Autoregressive Senescence in Large Language Models to Certified Positive-Entropy Invariant Subsystems"
+  },
+  "processed_at": "2026-12-14T17:34:29+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-75f0d452de8d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
