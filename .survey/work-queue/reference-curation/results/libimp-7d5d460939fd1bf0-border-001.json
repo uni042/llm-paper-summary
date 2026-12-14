@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7d5d460939fd1bf0-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1145/3769695.3771675",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1145/3769695.3771675",
+    "identity_tokens": [
+      "DOI:10.1145/3769695.3771675"
+    ],
+    "reason": "OpenAlexではclosed accessとされ、公開本文の場所はACMの出版社版のみだった。arXiv検索でも同一論文のプレプリントは見つからず、著者側の公開本文も確認できなかった。分散MoE推論の負荷分散という推論システムへの直接貢献が見込まれるが、一次全文を取得できず機構と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+    "first_checked_at": "2026-12-14T18:19:49+00:00",
+    "last_checked_at": "2026-12-14T18:19:49+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Latency-Optimal Load Balancing For Distributed MoE Inference"
+  },
+  "processed_at": "2026-12-14T18:19:49+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7d5d460939fd",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

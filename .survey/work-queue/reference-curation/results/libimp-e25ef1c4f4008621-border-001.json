@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e25ef1c4f4008621-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/jiot.2025.3625275",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/jiot.2025.3625275",
+    "identity_tokens": [
+      "DOI:10.1109/jiot.2025.3625275"
+    ],
+    "reason": "OpenAlexではclosed accessとされ、公開本文の場所は出版社版ランディングページのみだった。arXivのタイトル検索でも同一論文のプレプリントは見つからず、著者リポジトリ等の公開本文も確認できなかった。分散エッジでのMoEエキスパートキャッシュという推論システムへの直接貢献が見込まれるが、一次全文を取得できず機構と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+    "first_checked_at": "2026-12-14T18:19:50+00:00",
+    "last_checked_at": "2026-12-14T18:19:50+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "CacheMoE: Task-Aware Expert Model Caching for Multitask Inference in Distributed Edge IoT Networks"
+  },
+  "processed_at": "2026-12-14T18:19:50+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e25ef1c4f400",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-bfbf7db684cb3a2c-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.36227/techrxiv.176157881.11572886/v1",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.36227/techrxiv.176157881.11572886/v1",
+    "identity_tokens": [
+      "DOI:10.36227/techrxiv.176157881.11572886/v1"
+    ],
+    "reason": "TechRxivにgreen OAとして公開され、PDFのURLもOpenAlexに記録されているが、TechRxivのサイトはこの環境からの取得をボット対策（Cloudflareチャレンジ）で遮断し、ランディングページのテキスト取得もできなかった。代替の公開本文も見つからなかった。LLM量子化の学生アブストラクトで推論システムへの関連は見込まれるが、一次全文を取得できず機構と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+    "first_checked_at": "2026-12-14T18:19:50+00:00",
+    "last_checked_at": "2026-12-14T18:19:50+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "APEX-Q: Arbitrary-dimension Product-EXtension Quantization for Accelerated LLM Deployment (Student Abstract)"
+  },
+  "processed_at": "2026-12-14T18:19:50+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-bfbf7db684cb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

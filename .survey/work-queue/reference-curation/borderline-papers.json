@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-14T18:15:58+00:00",
-  "record_count": 16423,
+  "updated_at": "2026-12-14T18:19:51+00:00",
+  "record_count": 16434,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -259574,6 +259574,149 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Research on Quantization Adaptive Prediction and Collaborative Inference Mechanism of Transformer Models for Heterogeneous Edge Devices"
+    },
+    "DOI:10.1007/s44230-025-00122-5": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1007/s44230-025-00122-5",
+      "identity_tokens": [
+        "DOI:10.1007/s44230-025-00122-5"
+      ],
+      "reason": "出版社OA版の全文を読解した結果、本論文の主目的は物体目標ナビゲーション（ObjectNav）の成功率向上であり、推論システムへの関わりは、軽量な直感モジュールでLLM呼出しを絞るという応用側の効率化手段にとどまる。評価の主軸もHM3Dデータセットでのナビゲーション成功率47.1%と経路長重み付き成功率18.8%であり、推論エンジン、サービング、キャッシュ等の推論システム機構そのものへの技術的貢献は確認できない。応用が主目的のためResearch化せず、全文読解のうえborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T18:19:48+00:00",
+      "last_checked_at": "2026-12-14T18:19:48+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Knowledge Enhanced Efficient Robotic Decision Making with Intuitive-Deliberate LLMs"
+    },
+    "DOI:10.1109/icnp65844.2025.11192426": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icnp65844.2025.11192426",
+      "identity_tokens": [
+        "DOI:10.1109/icnp65844.2025.11192426"
+      ],
+      "reason": "OpenAlexではclosed accessとされ、公開本文の場所は出版社版ランディングページのみだった。arXiv検索でも同一論文のプレプリントは見つからず、著者リポジトリ等の公開本文も確認できなかった。異種エッジ推論でのトランスフォーマー分割という推論システムへの直接貢献が見込まれるが、一次全文を取得できず機構と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T18:19:49+00:00",
+      "last_checked_at": "2026-12-14T18:19:49+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Latency-Aware Transformer Partitioning for Heterogeneous Edge Inference"
+    },
+    "DOI:10.1145/3769695.3771675": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3769695.3771675",
+      "identity_tokens": [
+        "DOI:10.1145/3769695.3771675"
+      ],
+      "reason": "OpenAlexではclosed accessとされ、公開本文の場所はACMの出版社版のみだった。arXiv検索でも同一論文のプレプリントは見つからず、著者側の公開本文も確認できなかった。分散MoE推論の負荷分散という推論システムへの直接貢献が見込まれるが、一次全文を取得できず機構と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T18:19:49+00:00",
+      "last_checked_at": "2026-12-14T18:19:49+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Latency-Optimal Load Balancing For Distributed MoE Inference"
+    },
+    "DOI:10.1109/ictc66702.2025.11388778": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ictc66702.2025.11388778",
+      "identity_tokens": [
+        "DOI:10.1109/ictc66702.2025.11388778"
+      ],
+      "reason": "OpenAlexではclosed accessとされ、公開本文の場所は出版社版ランディングページのみだった。arXivのタイトル検索でも同一論文のプレプリントは見つからず、著者リポジトリ等の公開本文も確認できなかった。6Gリンク上のRAG圧縮最適化という題材で推論システムへの関連は間接的だが、一次全文を取得できず機構と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T18:19:49+00:00",
+      "last_checked_at": "2026-12-14T18:19:49+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "CARGO: Context-Aware Retrieval-Augmented Generation Compression Optimizer over 6G Links"
+    },
+    "DOI:10.1109/iscas66217.2026.11561923": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iscas66217.2026.11561923",
+      "identity_tokens": [
+        "DOI:10.1109/iscas66217.2026.11561923"
+      ],
+      "reason": "OpenAlexではclosed accessとされ、公開本文の場所は出版社版ランディングページのみだった。arXivのタイトル検索でも同一論文のプレプリントは見つからず、著者リポジトリ等の公開本文も確認できなかった。エッジ向けトランスフォーマー推論のハードウェア・ソフトウェア協調設計という推論ハードウェアへの直接貢献が見込まれるが、一次全文を取得できず機構と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T18:19:50+00:00",
+      "last_checked_at": "2026-12-14T18:19:50+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "FlexEdge: A Hardware-Software Co-Design for Flexible Edge Transformer Inference"
+    },
+    "DOI:10.36227/techrxiv.176157881.11572886/v1": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.36227/techrxiv.176157881.11572886/v1",
+      "identity_tokens": [
+        "DOI:10.36227/techrxiv.176157881.11572886/v1"
+      ],
+      "reason": "TechRxivにgreen OAとして公開され、PDFのURLもOpenAlexに記録されているが、TechRxivのサイトはこの環境からの取得をボット対策（Cloudflareチャレンジ）で遮断し、ランディングページのテキスト取得もできなかった。代替の公開本文も見つからなかった。LLM量子化の学生アブストラクトで推論システムへの関連は見込まれるが、一次全文を取得できず機構と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T18:19:50+00:00",
+      "last_checked_at": "2026-12-14T18:19:50+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "APEX-Q: Arbitrary-dimension Product-EXtension Quantization for Accelerated LLM Deployment (Student Abstract)"
+    },
+    "DOI:10.1145/3830454.3846779": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3830454.3846779",
+      "identity_tokens": [
+        "DOI:10.1145/3830454.3846779"
+      ],
+      "reason": "OpenAlexではhybrid OAとされACMの出版社版が公開場所として示されたが、ACMデジタルライブラリへはこの環境から接続できず、著者所属機関（City University of Hong Kong）の収録ページは書誌と要旨のみで本文は提供されていなかった。ウェブ検索でも著者公開のPDFは見つからなかった。テナント専用LLMサービングのプライバシー変換という推論システムへの直接貢献が見込まれるが、一次全文を取得できず機構と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T18:19:50+00:00",
+      "last_checked_at": "2026-12-14T18:19:50+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "TWIST: Private Tenant-Dedicated LLM Serving via Joint Model-Token Transformation"
+    },
+    "DOI:10.1109/jiot.2025.3625275": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/jiot.2025.3625275",
+      "identity_tokens": [
+        "DOI:10.1109/jiot.2025.3625275"
+      ],
+      "reason": "OpenAlexではclosed accessとされ、公開本文の場所は出版社版ランディングページのみだった。arXivのタイトル検索でも同一論文のプレプリントは見つからず、著者リポジトリ等の公開本文も確認できなかった。分散エッジでのMoEエキスパートキャッシュという推論システムへの直接貢献が見込まれるが、一次全文を取得できず機構と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T18:19:50+00:00",
+      "last_checked_at": "2026-12-14T18:19:50+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "CacheMoE: Task-Aware Expert Model Caching for Multitask Inference in Distributed Edge IoT Networks"
+    },
+    "DOI:10.1145/3737902.3768360": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3737902.3768360",
+      "identity_tokens": [
+        "DOI:10.1145/3737902.3768360"
+      ],
+      "reason": "OpenAlexではclosed accessとされたが、香港科技大学のリポジトリに投稿版の収録レコードがあることは確認できた。ただし同リポジトリへはこの環境から接続できず、ACMの出版社PDFにも到達できなかったため、公開本文を取得できなかった。オンデバイスのマルチモーダルLLM推論の高速化という推論システムへの直接貢献が見込まれるが、一次全文で機構と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T18:19:50+00:00",
+      "last_checked_at": "2026-12-14T18:19:50+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "PipeMLLM: Accelerating on-device Multimodal LLM Inference via Speculative Sensing and Encoding"
+    },
+    "DOI:10.1109/access.2026.3706063": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/access.2026.3706063",
+      "identity_tokens": [
+        "DOI:10.1109/access.2026.3706063"
+      ],
+      "reason": "IEEE Access掲載のgold OA論文で、DOAJにも収録され出版社版が公開されていることは確認できたが、IEEE Xploreの文書ページとPDFはこの環境から取得できなかった（HTTP 202応答とJavaScriptチャレンジによる遮断）。OpenAlexのbest_oa_locationはDOIランディングページのみでPDFへの直接リンクはなく、著者リポジトリ等の代替の公開本文も見つからなかった。マルチテナント環境でのLLMワークフロー統制という推論システム運用への関連は見込まれるが、一次全文を取得できず機構と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T18:19:50+00:00",
+      "last_checked_at": "2026-12-14T18:19:50+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Trust-Aware Orchestration Architecture for LLM-Assisted Workflows in Multi-Tenant Enterprise Systems"
+    },
+    "DOI:10.1109/dsins68311.2025.11329897": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/dsins68311.2025.11329897",
+      "identity_tokens": [
+        "DOI:10.1109/dsins68311.2025.11329897"
+      ],
+      "reason": "OpenAlexではclosed accessとされ、公開本文の場所は出版社版ランディングページのみだった。arXivのタイトル検索でも同一論文のプレプリントは見つからず、著者リポジトリ等の公開本文も確認できなかった。FPGA上のトランスフォーマー加速という推論ハードウェアへの直接貢献が見込まれるが、一次全文を取得できず機構と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T18:19:51+00:00",
+      "last_checked_at": "2026-12-14T18:19:51+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Design of a High-Performance Transformer Accelerator Based on FPGA"
     }
   }
 }
