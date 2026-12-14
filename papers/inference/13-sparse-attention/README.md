@@ -23,7 +23,7 @@
 - [11-llm-serving-scheduling-disaggregation](../11-llm-serving-scheduling-disaggregation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（283本）
+## 自動生成の論文一覧（285本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/13-sparse-attention/)
 
@@ -33,11 +33,11 @@
 ### 注目：直近12か月・リポジトリ内で被引用（2026-01〜2026-12）
 
 - **2026-04 · [DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence](2026-2606.19348-deepseek-v4-towards-highly-efficient-million-token-context-intelligence.md)**  
-  実装：[✓](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro/tree/main/inference) ・ リポジトリ内被引用：130  
+  実装：[✓](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro/tree/main/inference) ・ リポジトリ内被引用：132  
   長いコンテキストのデコードでは、各生成トークンが過去の大量のKey/Valueを参照するため、KVのメモリ占有量と注意演算が制約になる。DeepSeek-V4は一様な密注意を用いず、圧縮疎注意（Compressed Sparse 注意機構、CSA）と高圧縮注意（Heavily Compressed 注意機構、HCA）を交互に配置する。
 
 - **2026-02 · [GLM-5: from Vibe Coding to Agentic Engineering](2026-2602.15763-glm-5-from-vibe-coding-to-agentic-engineering.md)**  
-  実装：[✓](https://github.com/zai-org/GLM-5) ・ リポジトリ内被引用：98  
+  実装：[✓](https://github.com/zai-org/GLM-5) ・ リポジトリ内被引用：101  
   前世代GLM-4.5の3550億/320億活性と比較すると、総容量を増やしながら毎トークンの計算増加を限定する設計である。論文は長系列の注意計算で約1.5〜2倍の削減効果を述べるが、これは全システムの要求処理率が一律2倍になるという意味ではない。
 
 - **2026-03 · [IndexCache: Accelerating Sparse Attention via Cross-Layer Index Reuse](2026-2603.12201-indexcache-cross-layer-index-reuse.md)**  
@@ -53,7 +53,7 @@
   HISA（階層型索引付き疎注意、Hierarchical Indexed Sparse 注意機構）は、長文脈大規模言語モデルの疎注意（sparse 注意機構）において、注意本体を計算する前に「どの過去トークンを参照するか」を探す索引器が律速になるという問題を扱う。
 
 - **2026-06 · [MiniMax Sparse Attention](2026-2606.13392-minimax-sparse-attention.md)**  
-  実装：[✓](https://github.com/MiniMax-AI/MSA) ・ リポジトリ内被引用：21  
+  実装：[✓](https://github.com/MiniMax-AI/MSA) ・ リポジトリ内被引用：22  
   対象：100万トークン級の長文脈推論・学習における、GQA対応の学習可能なブロック疎注意。一次論文は2026年6月12日改訂の第2版。速度の値は「モデル全体の推論速度」ではなく、論文の注意演算実装をH800で測った値として読む。
 
 - **2026-09 · [FlashLoop: Fast and Memory-Efficient Looped Transformers via Lazy Updates](2026-2609.29812-flashloop-fast-and-memory-efficient-looped-transformers-via-lazy-updates.md)**  
@@ -64,13 +64,13 @@
   実装：[✓](https://github.com/Tencent-Hunyuan/HiLS-Attention) ・ リポジトリ内被引用：11  
   本論文の階層ランドマーク疎注意（Hierarchical Landmark Sparse 注意機構、HiLS-注意機構）は、全注意であるチャンクが受ける指数化注意重みの合計を近似するため、各チャンク末尾のランドマークトークンから「圧縮鍵」と「エントロピーバイアス」を作る。
 
+- **2026-02 · [HySparse: A Hybrid Sparse Attention Architecture with Oracle Token Selection and KV Cache Sharing](2026-2602.03560-hysparse-a-hybrid-sparse-attention-architecture-with-oracle-token-select.md)**  
+  実装：✓ ・ リポジトリ内被引用：11  
+  HySparseは、長文脈言語モデルの注意計算と鍵・値キャッシュ（KVキャッシュ）を同時に削減するため、少数の全体注意層を後続の疎注意層の情報供給源として再利用する混合注意アーキテクチャである。従来の動的疎注意は、重要なトークンを予測する補助選択器が必要になり、選択誤差と計算費用が生じる。HySparseでは一つの全体注意層の後ろに複数の疎注意層を配置する。
+
 - **2026-01 · [From Prefix Cache to Fusion RAG Cache: Accelerating LLM Inference in Retrieval-Augmented Generation](2026-2601.12904-from-prefix-cache-to-fusion-rag-cache-accelerating-llm-inference-in-retr.md)**  
   実装：✓ ・ リポジトリ内被引用：11  
   検索拡張生成（Retrieval-Augmented Generation; RAG）では、質問に関連する文書片を多数連結して言語モデルへ渡す。通常の全文注意では文書片を一度に事前入力処理するため、互いの文脈を利用できる反面、検索片が増えると初回トークン待ち時間（Time to First Token; TTFT）が長くなる。
-
-- **2026-02 · [HySparse: A Hybrid Sparse Attention Architecture with Oracle Token Selection and KV Cache Sharing](2026-2602.03560-hysparse-a-hybrid-sparse-attention-architecture-with-oracle-token-select.md)**  
-  実装：✓ ・ リポジトリ内被引用：10  
-  HySparseは、長文脈言語モデルの注意計算と鍵・値キャッシュ（KVキャッシュ）を同時に削減するため、少数の全体注意層を後続の疎注意層の情報供給源として再利用する混合注意アーキテクチャである。従来の動的疎注意は、重要なトークンを予測する補助選択器が必要になり、選択誤差と計算費用が生じる。HySparseでは一つの全体注意層の後ろに複数の疎注意層を配置する。
 
 - **2026-03 · [FlashPrefill: Instantaneous Pattern Discovery and Thresholding for Ultra-Fast Long-Context Prefilling](2026-2603.06199-flashprefill-instantaneous-pattern-discovery-and-thresholding-for-ultra-.md)**  
   実装：[✓](https://github.com/qhfan/FlashPrefill) ・ リポジトリ内被引用：9  
@@ -394,6 +394,10 @@
   実装：[✓](https://github.com/MiniMax-AI/MiniMax-M4) ・ リポジトリ内被引用：0  
   理論FLOPsだけでなくGPU行列ユニット（MMA）の演算強度・特殊関数（exp）スループット・KVオフロードのクリティカルパス遅延まで共同設計したミニマックス・スパース・アテンション2（MSA2）を提案。
 
+- **2026-12 · [Jumpin' Jack Flash: Enabling Long-context Decoding at Scale with ASU](2026-2612.14543-jumpin-jack-flash-enabling-long-context-decoding-at-scale-with-asu.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  疎な注意のKVをSSDへ全量保存して一部だけ読む方式を、データセンタ規模まで伸ばす専用ストレージ。約100コアのコントローラで数百万IOPSを処理し、装置内二重複製と競合回避ルーティングで尾遅延を抑え、要求の一括送出と二重マイクロバッチの重ね合わせで取得を隠し、1M文脈でHBMのみの最大6.25倍のスループットを出す。
+
 - **2026-12 · [Dual-Band Attention: Efficient LLM Inference With Lightweight Block Sparsity Estimation](2026-2612.01823-dual-band-attention-efficient-llm-inference-with-lightweight-block-spars.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   二重バンドサンプリングとテンソルフォールディングでブロック重要度を安く推定し、CSR形式のコンパクトなマスクで疎カーネルを駆動する、学習不要の動的ブロック疎注意。128Kトークンのプリフィル全体でFlashAttention 2比2.07倍（A100）を達成し、RULER・LongBenchの品質低下は0.5ポイント以内に収まる。
@@ -401,6 +405,10 @@
 - **2026-11 · [Subquadratic Attention with a Hierarchical Tree-Structured Indexer](2026-2610.42112-subquadratic-attention-with-a-hierarchical-tree-structured-indexer.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   キー値キャッシュを再帰圧縮した要約の木をクエリが上からたどる階層型索引付けで、索引付け込みで準二次未満の注意を実現し、元のキー値の数パーセントだけを見て検索課題で密な注意に近い精度を保ち、十億トークンでは密な注意より約四百倍速いと模型で外挿した。
+
+- **2026-11 · [Sparse Attention with Entropy-Triggered KV Refresh](2026-2611.38285-sparse-attention-with-entropy-triggered-kv-refresh.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  高エントロピーステップで、現在のステップの注意範囲を絞る局所誤差と、過去のスパースデコードで計算されたKV状態が引き継ぐ継承誤差を分離すると、局所誤差のみでは−1.2ポイント、継承誤差のみでは−8.0ポイントの低下であり、劣化の大半はキャッシュ側に蓄積した誤差だった。
 
 - **2026-11 · [RISA: Recoverable Sparse Attention for Block-Diffusion Language Models](2026-2611.22191-risa-recoverable-sparse-attention-for-block-diffusion-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -781,7 +789,7 @@
   大規模言語モデルの復号では、過去トークンの鍵・値（KV）を保存することで、同じ過去文脈の線形層を繰り返し計算することを避けられる。論文はLlama3.1-70B-Instruct、バッチ32、32K文脈のFP16 KVが約320 GBに達する例を挙げる。
 
 - **2025-06 · [SeerAttention-R: Sparse Attention Adaptation for Long Reasoning](2025-2506.08889-seerattention-r-sparse-attention-adaptation-for-long-reasoning.md)**  
-  実装：[✓](https://github.com/microsoft/SeerAttention) ・ リポジトリ内被引用：23  
+  実装：[✓](https://github.com/microsoft/SeerAttention) ・ リポジトリ内被引用：24  
   思考連鎖が1万トークンを超える推論モデルでは、1トークン生成するたび全過去KVを読む注意が重くなる。SeerAttention-Rは、元モデルを変えずに小さなゲートだけを学習し、「今回のクエリが見るべきKVブロック」を予測してデコード注意を疎化する。
 
 - **2025-02 · [Tactic: Adaptive Sparse Attention with Clustering and Distribution Fitting for Long-Context LLMs](2025-2502.12216-tactic-adaptive-sparse-attention.md)**  
@@ -1151,7 +1159,7 @@
   Big Birdは、系列長に対して二次の計算・メモリ費用が生じる完全自己注意を、局所窓、ランダム接続、少数の大域トークンからなる疎注意へ置き換える長文処理モデルである。各位置が全位置を直接参照する代わりに、近傍の限られた位置、ランダムに選んだ遠距離位置、全体と接続する大域位置だけを見る。論文は同程度のハードウェアで従来より最大8倍長い系列を扱えると報告する。
 
 - **2020-01 · [Reformer: The Efficient Transformer](2020-2001.04451-reformer-the-efficient-transformer.md)**  
-  実装：[✓](https://github.com/google/trax/tree/master/trax/models/reformer) ・ リポジトリ内被引用：234  
+  実装：[✓](https://github.com/google/trax/tree/master/trax/models/reformer) ・ リポジトリ内被引用：235  
   第一の制約は、全トークン対の内積を求める標準自己注意が系列長の二乗に比例する計算を要することである。
 
 - **2020-12 · [SpAtten: Efficient Sparse Attention Architecture with Cascade Token and Head Pruning](2020-2012.09852-spatten-efficient-sparse-attention-architecture-with-cascade-token-and-head-pruning.md)**  

@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（1062本）
+## 自動生成の論文一覧（1066本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -115,6 +115,14 @@
 - **2026-01 · [Residual Context Diffusion Language Models](2026-2601.22954-residual-context-diffusion-language-models.md)**  
   実装：[✓](https://github.com/yuezhouhu/residual-context-diffusion) ・ リポジトリ内被引用：3  
   マスク型拡散大規模言語モデル（dLLM）は、複数のトークン位置を同時に予測し、確信度が高い位置だけを確定しながら残りを反復更新する。SDAR-8Bでブロック長64のMATH500正答率は通常の逐次ノイズ除去（Sequential Denoising、SeqD）の64.20%から74.40%へ、AIME24は7.08%から18.75%へ改善する。
+
+- **2026-10 · [How to Loop Your Transformer: Loop Scaling, Specialization, and Parallel Inference](2026-2610.40325-how-to-loop-your-transformer-loop-scaling-specialization-and-parallel-in.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  ループする範囲、ループごとの低ランク特化、トークン間へ接続をずらす並列化を統一条件で比較し、制約ごとに最適なループ設計が異なることと、並列ループの品質を正規化で回復できることを示した研究。
+
+- **2026-09 · [VPRune: Efficient Training-free Pre-LLM Visual Token Pruning](2026-2609.24485-vprune-efficient-training-free-pre-llm-visual-token-pruning.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  LLM入力前の視覚トークン枝刈りで精度が落ちる3原因（テキスト誘導バイアス、破棄トークンの情報損失、位置の歪み）へ、視覚のみの多様性選択・類似度による情報再利用・位置保存復元で対処する学習不要の枠組み。70%削減でも全トークン性能の94.87%を保持し、エッジCPUでプリフィルを38.0%短縮した。
 
 - **2026-09 · [Online Draft Co-Training for Speculative Decoding in Large-Scale, Long-Context RL Post-Training](2026-2609.07108-online-draft-co-training-for-speculative-decoding-in-large-scale-long-context-rl-post-training.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
@@ -272,10 +280,6 @@
   実装：✓ ・ リポジトリ内被引用：1  
   Mamba-2の射影重みの転送がデコードを支配することに着目し、パープレキシティ上限の下で射影別にランクを割り当て、2段積を既存GEMVエンジンで実行し、重み供給をポート均等化する協調設計により、FPGA上で転送削減の93%を遅延削減へ変換して16.79トークン毎秒を達成した低ランク化アクセラレータ。
 
-- **2026-10 · [How to Loop Your Transformer: Loop Scaling, Specialization, and Parallel Inference](2026-2610.40325-how-to-loop-your-transformer-loop-scaling-specialization-and-parallel-in.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  ループする範囲、ループごとの低ランク特化、トークン間へ接続をずらす並列化を統一条件で比較し、制約ごとに最適なループ設計が異なることと、並列ループの品質を正規化で回復できることを示した研究。
-
 - **2026-10 · [Gated Slot Attention-2: Two-Sided Associative Memory Correction in Linear Attention](2026-2610.02816-gated-slot-attention-2-two-sided-associative-memory-correction-in-linear.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   キー側はオジャ則、値側はデルタ則で、共有スロットを持つ2段階メモリの両側を誤差修正し、線形注意の想起性能を高めた回帰型アーキテクチャ。
@@ -283,10 +287,6 @@
 - **2026-10 · [Clock Diffusion: Efficient Semi-Autoregressive Continuous Diffusion Language Models](2026-2610.00894-clock-diffusion-efficient-semi-autoregressive-continuous-diffusion-langu.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   位置依存のノイズスケジュールでトークンごとに拡散の時計をずらし、可変長生成とKVキャッシュを連続拡散言語モデルへ持ち込んだ半自己回帰型の枠組みで、拡散モデル最良のパープレキシティ19.5を達成する。
-
-- **2026-09 · [VPRune: Efficient Training-free Pre-LLM Visual Token Pruning](2026-2609.24485-vprune-efficient-training-free-pre-llm-visual-token-pruning.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  LLM入力前の視覚トークン枝刈りで精度が落ちる3原因（テキスト誘導バイアス、破棄トークンの情報損失、位置の歪み）へ、視覚のみの多様性選択・類似度による情報再利用・位置保存復元で対処する学習不要の枠組み。70%削減でも全トークン性能の94.87%を保持し、エッジCPUでプリフィルを38.0%短縮した。
 
 - **2026-09 · [Tensor Decomposition of Transformer Key-Value Caches: Spectral Structure and Format Comparison](2026-2609.28029-tensor-decomposition-of-transformer-key-value-caches-spectral-structure-.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -407,6 +407,10 @@
 - **2026-05 · [SparseForge: Efficient Semi-Structured LLM Sparsification via Annealing of Hessian-Guided Soft-Mask](2026-2605.06402-sparseforge-efficient-semi-structured-llm-sparsification-via-annealing-o.md)**  
   実装：[✓](https://github.com/tsinghua-ideal/SparseForge) ・ リポジトリ内被引用：1  
   疎マスクを連続変数として学習し、ヘシアン誘導のターゲットへ徐々に焼きなますことで、再学習トークンを約8分の1に抑えながら2:4半構造化疎性の精度回復を達成する疎化の枠組み。
+
+- **2026-05 · [Reasoning with Sampling: Cutting at Decision Points](2026-2605.30327-reasoning-with-sampling-cutting-at-decision-points.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  冪分布サンプリングの切断位置を、エントロピーの跳ね上がる決定点へ集中させることで混合を速くし、追加学習なしの推論引き出しを実用的にした研究。
 
 - **2026-05 · [Multi-Mixer Models: Flexible Sequence Modeling with Shared Representations](2026-2605.28769-multi-mixer-models-flexible-sequence-modeling-with-shared-representation.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -613,6 +617,10 @@
 - **2026-12 · [Adaptive Token Selection via Dynamic Routing Tree for Video Large Language Models](2026-2612.01154-adaptive-token-selection-via-dynamic-routing-tree-for-video-large-langua.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   動画ごとに必要なトークン量を情報損失の許容範囲から適応的に決めるAdaInfoSelectorを提案し、トークンを92.2%圧縮しながら性能の96.1%を保ち、順伝播を7.6倍高速化した。
+
+- **2026-12 · [A Tile-Based Sparse Grouped-Query Attention Accelerator for Long-Context LLMs](2026-2612.12722-a-tile-based-sparse-grouped-query-attention-accelerator-for-long-context.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  グループ化クエリアテンション（Grouped-Query 注意機構; GQA）は、複数のクエリヘッドが1つのKVヘッドを共有することでKVキャッシュの容量と帯域を減らす仕組みである。
 
 - **2026-11 · [Workload-Static Optical Circuit Switching For Scalable LLM Inference Decode](2026-2611.05104-workload-static-optical-circuit-switching-for-scalable-llm-inference-dec.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1582,10 +1590,6 @@
   実装：✓ ・ リポジトリ内被引用：0  
   回転幾何を変えず、クエリ側の収縮ゲートで不要な遠方文脈を指数的に弱め、キー側のランドマーク保護で必要な遠方トークンを残す位置符号化で、八倍の文脈外挿とヤーン併用時の一万六千トークン検索の大幅な改善を示した。
 
-- **2026-05 · [Reasoning with Sampling: Cutting at Decision Points](2026-2605.30327-reasoning-with-sampling-cutting-at-decision-points.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  冪分布サンプリングの切断位置を、エントロピーの跳ね上がる決定点へ集中させることで混合を速くし、追加学習なしの推論引き出しを実用的にした研究。
-
 - **2026-05 · [Predict-then-Diffuse: Adaptive Response Length for Compute-Budgeted Inference in Diffusion LLMs](2026-2605.04215-predict-then-diffuse-adaptive-response-length-for-compute-budgeted-infer.md)**  
   実装：[✓](https://github.com/mchl-labs/predict-then-diffuse) ・ リポジトリ内被引用：0  
   拡散型言語モデルの固定応答長を、推論前に軽量予測器で入力ごとに見積もって安全余裕を加えることで置き換え、埋め草計算を省いて既定推論比で計算量を99.34パーセント減らす枠組み。
@@ -2309,7 +2313,7 @@
 ### 2年前（2025-01〜2025-12）
 
 - **2025-08 · [Dream 7B: Diffusion Large Language Models](2025-2508.15487-dream-7b-diffusion-large-language-models.md)**  
-  実装：[✓](https://github.com/DreamLM/Dream) ・ リポジトリ内被引用：178  
+  実装：[✓](https://github.com/DreamLM/Dream) ・ リポジトリ内被引用：179  
   自己回帰モデルから初期化した70億拡散言語モデルで、系列全体の反復復元により計画課題と任意順生成を強化し、推論反復数で品質と速度を調整する。
 
 - **2025-03 · [Block Diffusion: Interpolating Between Autoregressive and Diffusion Language Models](2025-2503.09573-block-diffusion-interpolating-between-autoregressive-and-diffusion-langu.md)**  
@@ -2325,7 +2329,7 @@
   自己回帰モデルをブロック拡散へ少量追加学習し、ブロック間KVキャッシュとブロック内DualCache、信頼度並列復号を階層化して品質を保ちながら生成を高速化する。
 
 - **2025-01 · [Titans: Learning to Memorize at Test Time](2025-2501.00663-titans-learning-to-memorize-at-test-time.md)**  
-  実装：✓ ・ リポジトリ内被引用：58  
+  実装：✓ ・ リポジトリ内被引用：59  
   長い系列を処理する言語モデルでは、直近の情報を精密に参照する短期記憶と、遠い過去から重要な情報を残す長期記憶の両立が難しい。一方、線形再帰型モデルは過去を小さな状態へ圧縮できるが、重要な出来事をどのように選択して長く保持するかに制約がある。
 
 - **2025-02 · [TokenSkip: Controllable Chain-of-Thought Compression in LLMs](2025-2502.12067-tokenskip-controllable-chain-of-thought-compression-in-llms.md)**  
@@ -3164,6 +3168,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   予測可能なクエリの応答をオフラインで事前計算して830MBのストレージへ保存し、意味検索でヒットすれば推論を回避することで、品質を保ったまま実効遅延を最大17.3%削減したストレージ支援型の推論高速化の研究。
 
+- **2025-08 · [TOAST: Fast and scalable auto-partitioning based on principled static analysis](2025-2508.15010-toast-fast-and-scalable-auto-partitioning-based-on-principled-static-ana.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  探索の前に静的解析で同一に分割すべき次元と分割の競合を特定し、その結果だけをモンテカルロ木探索のアクションと状態にする自動分割器。伝播の事前計算と競合の互換集合による選択肢の削減で、専門家の手作業や既存の自動分割器より速いステップ時間を、メモリ不足なしに全自動で得る。
+
 - **2025-08 · [Hardwired-Neurons Language Processing Units as General-Purpose Cognitive Substrates](2025-2508.16151-hardwired-neurons-language-processing-units-as-general-purpose-cognitive.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   LLMの重みを金属配線の形状として回路へ埋め込み、メモリアクセスを消すことで桁違いのスループットとエネルギー効率を狙う言語処理ユニットと、その製造を成立させる配線埋め込み方法の提案。
@@ -3371,6 +3379,10 @@
 - **2025-04 · [Scaling LLM Inference Efficiently with Optimized Sample Compute Allocation](2025-6a6ae8a10dbb-scaling-llm-inference-efficiently-with-optimized-sample-compute-allocati.md)**  
   実装：[✓](https://github.com/LeiLiLab/OSCA) ・ リポジトリ内被引用：0  
   サンプル計算量を生成設定間で混ぜて配る混合配分を学習するOSCA。純粋配分の最適値をも上回り、コード生成で128倍、推論課題で25倍少ない計算で同等精度を達成し、エージェント課題にも効く。
+
+- **2025-04 · [One Jump Is All You Need: Short-Cutting Transformers for Early Exit Prediction with One Jump to Fit All Exit Levels](2025-2504.13984-one-jump-is-all-you-need-short-cutting-transformers-for-early-exit-predi.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  早期終了用の低ランクショートカットをレベルごとに持つのをやめ、符号付き感度コサイン類似度が最大の単一ジャンプを全レベルで共用する方式。パラメータを32倍から48倍減らしても、完全な多段方式の精度にほぼ一致し、任意選択や共同学習より安定する。
 
 - **2025-04 · [HERA: Hybrid Edge-cloud Resource Allocation for Cost-Efficient AI Agents](2025-2504.00434-hera-hybrid-edge-cloud-resource-allocation-for-cost-efficient-ai-agents.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -3594,6 +3606,10 @@
   実装：[✓](https://github.com/sansui-123/knn_attention) ・ リポジトリ内被引用：4  
   近傍探索によって各クエリに重要そうなk個のキーだけを選ぶ方式は経験的に用いられてきたが、何をどの精度で近似できるか、逆伝播で同様の効率化が可能かは自明ではない。
 
+- **2024-02 · [Plato: Plan to Efficiently Decode for Large Language Model Inference](2024-2402.12280-plato-plan-to-efficiently-decode-for-large-language-model-inference.md)**  
+  実装：✓ ・ リポジトリ内被引用：4  
+  Platoは、長い回答を1トークンずつ逐次生成する代わりに、質問を意味的な小課題（node）へ分割し、その間の依存関係を有向非巡回グラフ（DAG）として表現することで、依存しない部分を並列生成するLLM推論システムである。
+
 - **2024-10 · [Rethinking Token Reduction for State Space Models](2024-2410.14725-rethinking-token-reduction-for-state-space-models.md)**  
   実装：[✓](https://github.com/wuyushuwys/ToR_SSM) ・ リポジトリ内被引用：3  
   Mamba向けに、隠れ状態由来の重要度でトークンを分類し枝刈りとマージを使い分ける学習後トークン削減を作り、演算2割減でも既存削減法より平均正解率を約9ポイント高く保つ。
@@ -3601,10 +3617,6 @@
 - **2024-08 · [Inference Optimizations for Large Language Models: Effects, Challenges, and Practical Considerations](2024-2408.03130-inference-optimizations-for-large-language-models-effects-challenges-and.md)**  
   実装：✓ ・ リポジトリ内被引用：3  
   Donisch、Schacht、Lanquillonの論文は、LLMの推論資源を削減する研究を、量子化、剪定、知識蒸留、アーキテクチャ最適化という四群に分けた文献レビューである。§III-Dで紹介する投機的復号の2〜3倍の遅延改善は参照論文に帰属する値であり、このレビューの独立した再現結果ではない。
-
-- **2024-02 · [Plato: Plan to Efficiently Decode for Large Language Model Inference](2024-2402.12280-plato-plan-to-efficiently-decode-for-large-language-model-inference.md)**  
-  実装：✓ ・ リポジトリ内被引用：3  
-  Platoは、長い回答を1トークンずつ逐次生成する代わりに、質問を意味的な小課題（node）へ分割し、その間の依存関係を有向非巡回グラフ（DAG）として表現することで、依存しない部分を並列生成するLLM推論システムである。
 
 - **2024-01 · [With Greater Text Comes Greater Necessity: Inference-Time Training Helps Long Text Generation](2024-2401.11504-with-greater-text-comes-greater-necessity-inference-time-training-helps-.md)**  
   実装：[✓](https://github.com/TemporaryLoRA/Temp-LoRA) ・ リポジトリ内被引用：3  
@@ -3909,6 +3921,10 @@
 - **2024-02 · [User-LLM: Efficient LLM Contextualization with User Embeddings](2024-2402.13598-user-llm-efficient-llm-contextualization-with-user-embeddings.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   履歴を項目IDと属性IDの列として符号化し、小型の自己回帰型利用者エンコーダで密なベクトル列へ変換した後、LLMの中間層に交差注意（cross-注意機構）で取り込ませる。MovieLens 20M、Google Review、Amazon Reviewを用いた実験では、長い履歴を使うほど計算量削減が顕著になった。
+
+- **2024-02 · [Masked Matrix Multiplication for Emergent Sparsity](2024-2402.14118-masked-matrix-multiplication-for-emergent-sparsity.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  密格納のまま実行時スパース性を活かす行列積。Bのゼロベクトル列をパターン化して専用コードへの関数ポインタで分岐なしに引き、Aは非ゼロ要素だけを走査することで、両側に60から95パーセントのゼロがあるTransformer型の計算でMKL比最大2倍の高速化と命令数4分の1を実現する。
 
 - **2024-02 · [Linear-time Minimum Bayes Risk Decoding with Reference Aggregation](2024-2402.04251-linear-time-minimum-bayes-risk-decoding-with-reference-aggregation.md)**  
   実装：[✓](https://github.com/ZurichNLP/mbr) ・ リポジトリ内被引用：0  
@@ -4241,7 +4257,7 @@
 ### 8年前（2019-01〜2019-12）
 
 - **2019-09 · [Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism](2019-1909.08053-megatron-lm-training-multi-billion-parameter-language-models-using-model.md)**  
-  実装：[✓](https://github.com/NVIDIA/Megatron-LM) ・ リポジトリ内被引用：439  
+  実装：[✓](https://github.com/NVIDIA/Megatron-LM) ・ リポジトリ内被引用：440  
   この論文の対象は、巨大な言語モデルの学習時に、モデル重み・勾配・最適化器状態が単一GPUのメモリに収まらない問題である。従来のモデル全体を別の言語や専用コンパイラで書き直す方法とは異なり、PyTorchの既存Transformer実装へ少数の集約通信を挿入する設計である。
 
 - **2019-04 · [Mask-Predict: Parallel Decoding of Conditional Masked Language Models](2019-1904.09324-mask-predict-parallel-decoding-of-conditional-masked-language-models.md)**  

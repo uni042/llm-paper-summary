@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（385本）
+## 自動生成の論文一覧（387本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -262,6 +262,10 @@
 
 ### 直近12か月・未被引用（2026-01〜2026-12）
 
+- **2026-12 · [StandIn: Restoring Position and Attention Mass in Training-Free Visual Token Pruning](2026-2612.00844-standin-restoring-position-and-attention-mass-in-training-free-visual-to.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  LLaVA-1.5は336×336の画像を576トークンにし、高解像度のLLaVA-NeXTでは2,880トークンに達する。学習不要の視覚トークン枝刈りは、言語モデルへ入る前に大半の視覚トークンを捨てることで推論を速くする標準的な手段だが、既存手法はほぼ例外なく「どのトークンを残すか」の選択だけを改良し、残したトークンを欠落のない列としてLLMへ渡してきた。
+
 - **2026-12 · [Speculative Loop: An Empirical Analysis of Draft Depth for Loop Transformers](2026-2612.00989-speculative-loop-an-empirical-analysis-of-draft-depth-for-loop-transform.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   Loop Transformerにおける追加訓練不要の浅層自己投機デコーディングについて、ループ深さと窓幅の結合コスト解析・状態再利用条件・vLLM実測およびEAGLE比較を行った実証研究。
@@ -269,6 +273,10 @@
 - **2026-12 · [MAB-Sparse: Accelerating MLLM Prefill via Modality-Aware Balanced N:M Activation Sparsity](2026-2612.03406-mab-sparse-accelerating-mllm-prefill-via-modality-aware-balanced-n-m-act.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   視覚とテキストで重要なチャネルが異なることと、重要なチャネル同士が局所保持枠を取り合うことに着目し、モダリティを意識した重要度でチャネルを並べ替えて分散させ、注意出力はヘッド跨ぎにグループ化する活性値スパース化。4モデル9ベンチマークで保持率が既存方式を上回り、プリフィルは最大1.62倍高速になった。
+
+- **2026-12 · [LoopSeer: Budgeted Forest Verification for Looped Mixture-of-Experts Language Models](2026-2612.10513-loopseer-budgeted-forest-verification-for-looped-mixture-of-experts-lang.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  LoopSeerはこの条件専用に設計された、学習不要で無損失な投機的デコーディング枠組みである。
 
 - **2026-12 · [AlignKV: Exact Evidence Recovery via Future-Use Distillation and Block-Aligned KV Selection](2026-2612.01782-alignkv-exact-evidence-recovery-via-future-use-distillation-and-block-al.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1077,7 +1085,7 @@
   この研究は、推論時の計算量を思考連鎖（chain-of-thought; CoT）の出力トークン数ではなく、モデル内部の反復深さで増やす。入力を処理するprelude、共有されるrecurrent core、出力を作るcodaにTransformerを分け、coreを推論時に何回でも反復する。
 
 - **2025-05 · [ServeGen: Workload Characterization and Generation of Large Language Model Serving in Production](2026-2505.09999-servegen-workload-characterization-and-generation-of-large-language-mode.md)**  
-  実装：[✓](https://github.com/alibaba/ServeGen) ・ リポジトリ内被引用：47  
+  実装：[✓](https://github.com/alibaba/ServeGen) ・ リポジトリ内被引用：48  
   4か月・12モデル・35.4億要求の本番記録から、到着率、バースト、入力・出力長、画像・音声・動画、推論過程の分布を分析する。顧客ごとの比較的安定した特性と時間変動する到着率を合成し、現実的な推論ベンチマークを作る。
 
 - **2025-01 · [LLaVA-Mini: Efficient Image and Video Large Multimodal Models with One Vision Token](2025-2501.03895-llava-mini-efficient-image-and-video-large-multimodal-models-with-one-vi.md)**  

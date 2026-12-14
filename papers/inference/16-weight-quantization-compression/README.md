@@ -186,6 +186,10 @@
   実装：✓ ・ リポジトリ内被引用：1  
   状態への2回の乗算と64バイトのテーブル参照だけでトレリス符号の置換を計算し、4ビットで理想まで0.07ビットに迫る実効ビット数3.93を達成する低ビット量子化形式。1つのデコーダが1から6ビットと標準スカラー形式を兼ね、Llama 3.1の重み量子化でQTIPより最大27%低いKLを示し、Trainium 4ではネイティブ形式と同等の速度で復号できる。
 
+- **2026-11 · [BitPrefill: W1.58A4 Tensor-Core Acceleration for Compute-Bound LLM Prefill](2026-2611.26657-bitprefill-w1-58a4-tensor-core-acceleration-for-compute-bound-llm-prefil.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  三値重みと4ビット活性値をネイティブINT4テンソルコア行列積へ載せ、形状適応型のカーネル選択と融合した逆量子化で計算律速のプリフィルを速くする演算子で、BitNet-b1.58 3BのプリフィルをBF16比1.42倍にしエネルギーも42パーセント減らす。
+
 - **2026-10 · [RapidMoE: Exploiting Cross-Asymmetry via Adaptive Residual Offloading for Large-Scale MoE Inference](2026-2610.01265-rapidmoe-exploiting-cross-asymmetry-via-adaptive-residual-offloading-for.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   たとえばDeepSeek-R1は671Bパラメータのうち約37Bを活性化するが、FP16重みをGPU VRAMへ格納するには700GB超を要する。単一ノードのCPU–GPU混在機では、GPUに置けない専門家をPCIe経由で都度転送する方式は転送遅延が律速になり、専門家計算自体をCPUへ寄せる方式はCPU側へ仕事が集中してGPUを十分使えない。
@@ -201,6 +205,10 @@
 - **2026-09 · [OBC-Prune: Outcome-Based Calibration for Large Reasoning Model Pruning](2026-2609.17890-obc-prune-outcome-based-calibration-for-large-reasoning-model-pruning.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   正答・誤答の思考過程を同一問題で対にし、文ごとの因果的寄与で較正活性値を再重み付けすることで、一発枝刈り後の推論精度と停止挙動を改善する。
+
+- **2026-09 · [Breaking the 1.58-bit Barrier for Ternary LLMs](2026-2609.16338-breaking-the-1-58-bit-barrier-for-ternary-llms.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  三値重みのゼロ偏りを利用するBITCOSで格納量を最小1.485ビット/重みまで下げ、専用CPU・Xe2復号で一要求デコードを最大1.27倍高速化する。
 
 - **2026-09 · [Beyond Scalar Sensitivity: Activation-Aware Mixed-Precision LLM Quantization with Cross-Layer Refinement](2026-2609.25916-beyond-scalar-sensitivity-activation-aware-mixed-precision-llm-quantizat.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -371,10 +379,6 @@
 - **2026-11 · [Calibration of Large Model Quantization based on HiFloat4 Format](2026-2610.41112-calibration-of-large-model-quantization-based-on-hifloat4-format.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   三階層スケールの4ビット形式ハイフロート4へ、誤差補償、指数と仮数の学習補正、外れ値をならす等価変換という三つの較正を作り替えて適用し、五つのモデルと七つの課題の平均精度を直接変換の72.804パーセントから最大73.708パーセントへ上げ、16ビットとの差を0.262ポイントまで縮めたと報告した。
-
-- **2026-11 · [BitPrefill: W1.58A4 Tensor-Core Acceleration for Compute-Bound LLM Prefill](2026-2611.26657-bitprefill-w1-58a4-tensor-core-acceleration-for-compute-bound-llm-prefil.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  三値重みと4ビット活性値をネイティブINT4テンソルコア行列積へ載せ、形状適応型のカーネル選択と融合した逆量子化で計算律速のプリフィルを速くする演算子で、BitNet-b1.58 3BのプリフィルをBF16比1.42倍にしエネルギーも42パーセント減らす。
 
 - **2026-10 · [When Lower Reconstruction Loss Hurts: Distributionally Robust Refinement for Low-Bit LLM Quantization](2026-2610.11226-when-lower-reconstruction-loss-hurts-distributionally-robust-refinement-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -591,10 +595,6 @@
 - **2026-09 · [FlexPosit: Tunable Fractional Precision for LLM Inference Accelerators](2026-2609.04724-flexposit-tunable-fractional-precision-for-llm-inference-accelerators.md)**  
   実装：[✓](https://github.com/hplp/FlexPosit) ・ リポジトリ内被引用：0  
   LLMの重み量子化には、精度を保つために細かいグループごとに倍率を持つ方式と、ハードウェア実装しやすいチャネル単位の方式がある。
-
-- **2026-09 · [Breaking the 1.58-bit Barrier for Ternary LLMs](2026-2609.16338-breaking-the-1-58-bit-barrier-for-ternary-llms.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  三値重みのゼロ偏りを利用するBITCOSで格納量を最小1.485ビット/重みまで下げ、専用CPU・Xe2復号で一要求デコードを最大1.27倍高速化する。
 
 - **2026-08 · [SchurQuant: Groupwise Discrete Optimization for Layer-Wise LLM Quantization](2026-2608.15567-schurquant.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1385,7 +1385,7 @@
   15Bを学習した後に8B・4Bを別々にゼロから学習する代わりに、Nemotron-4 15Bから注意ヘッド、MLP中間次元、埋め込み幅、必要に応じて層を構造枝刈りし、元15Bのロジットを教師にして短期間だけ知識蒸留（Knowledge Distillation; KD）する。
 
 - **2024-02 · [BitDistiller: Unleashing the Potential of Sub-4-Bit LLMs via Self-Distillation](2024-2402.10631-bitdistiller-unleashing-the-potential-of-sub-4-bit-llms-via-self-distill.md)**  
-  実装：[✓](https://github.com/DD-DuDa/BitDistiller) ・ リポジトリ内被引用：45  
+  実装：[✓](https://github.com/DD-DuDa/BitDistiller) ・ リポジトリ内被引用：46  
   学習後量子化（post-学習 量子化、PTQ）は比較的低費用だが、低ビットでは誤差を修正しにくい。
 
 - **2024-05 · [PV-Tuning: Beyond Straight-Through Estimation for Extreme LLM Compression](2024-2405.14852-pv-tuning-beyond-straight-through-estimation-for-extreme-llm-compression.md)**  

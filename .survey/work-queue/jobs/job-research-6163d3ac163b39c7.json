@@ -35,10 +35,15 @@
   "selection_reason": "TOASTは大規模MLモデルを分散アクセラレータへ自動分割するにあたり、静的コンパイラ解析で同一シャーディングが必要な次元と分割競合を特定しMonte Carlo Tree Searchと組み合わせてメモリ制約を満たす高速な分割探索を実現しており、分散実行のためのモデル分割という推論・実行基盤への直接貢献がabstractで確認できるためaccept。",
   "semantic_scholar_id": "2ea0f0269a86ed8a34bc37952e470d04b28b7581",
   "source_url": "https://arxiv.org/abs/2508.15010",
-  "status": "ready",
+  "status": "superseded",
   "title": "TOAST: Fast and scalable auto-partitioning based on principled static analysis",
   "type": "research",
   "venue": "arXiv.org",
   "workflow_version": 10,
-  "year": 2025
+  "year": 2025,
+  "superseded_at": "2026-12-14T08:09:11+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/99-other-inference-systems/2025-2508.15010-toast-fast-and-scalable-auto-partitioning-based-on-principled-static-ana.md",
+  "represented_canonical_id": "arXiv:2508.15010",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

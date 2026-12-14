@@ -23,7 +23,7 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - [09-kernel-runtime-compilation](../09-kernel-runtime-compilation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（176本）
+## 自動生成の論文一覧（177本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/15-inference-simulation-emulation/)
 
@@ -100,6 +100,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
   実装：✓ ・ リポジトリ内被引用：3  
   LLMの推論ではモデル重みだけでなく、各層で生じる活性化と、長い入力履歴を保持する鍵・値キャッシュ（KVキャッシュ）がメモリ容量・帯域・演算器の面積を消費する。重みだけを4ビット整数へ量子化しても、活性化がFP16のままでは浮動小数点と整数の混合積和演算を処理する回路が必要になる。
 
+- **2026-11 · [TokenSimV3: Full-Stack Simulation for Agentic LLM Serving and Hardware-Software Co-Design](2026-2611.35704-tokensimv3-full-stack-simulation-for-agentic-llm-serving-and-hardware-so.md)**  
+  実装：[✓](https://github.com/pku-lemonade/TokenSim) ・ リポジトリ内被引用：2  
+  状態を持つエージェント再生、層グループ単位のKVキャッシュ予算、プログラム可能な3階層キャッシュと、疎な実測と物理則を組み合わせた遅延エンジンを統合したマルチノードLLMサービングシミュレータで、本番GB200/GB300のスループットを誤差7.1%〜9.9%で再現し既存シミュレータ比最大57倍高速に動作する。
+
 - **2026-05 · [LLM-Emu: Native Runtime Emulation of LLM Inference via Profile-Driven Sampling](2026-2605.00616-llm-emu-native-runtime-emulation.md)**  
   実装：[✓](https://github.com/AKafakA/llm-emu) ・ リポジトリ内被引用：2  
   vLLMの本番HTTP・スケジューラ・KV管理を実コードのまま動かし、GPU順伝播だけを二次元遅延プロファイルからの標本化へ置換して、実GPU比の出力トークン当たり時間・反復時間を4.8%、エンドツーエンド遅延を5.3%、出力スループットを1.9%以内で再現する（初回トークン時間は最大10.41%ずれる）実時間エミュレータ。
@@ -112,6 +116,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
   実装：[✓](https://github.com/ByteDance-Seed/Charon) ・ リポジトリ内被引用：2  
   PyTorchモデルを計算グラフ化し並列化をグラフ変換として適用するフロントエンドと、演算子ごとに実測・予測・解析エンジンを使い分けるバックエンドで、学習と推論を統一的に演算子粒度で模擬し、予測誤差5.35パーセント未満を達成する性能シミュレータ。
 
+- **2026-05 · [Bit-Exact AI Inference Verification Without Performance Tradeoffs](2026-2606.00279-bit-exact-ai-inference-verification-without-performance-tradeoffs.md)**  
+  実装：[✓](https://github.com/NaciCankaya/hardware_rounding_error_predictor) ・ リポジトリ内被引用：2  
+  GPUの浮動小数点演算が見かけ上非決定的に見えるため、AI推論監査では従来は近似一致しか許容できず、ステガノグラフィや無申告バッチ相乗り・推論ソフト改変の余地が残っていた。本研究はビット完全な事後検証の条件とCPUエミュレーションを確立した。
+
 - **2026-05 · [BAGEN: Are LLM Agents Budget-Aware?](2026-2606.00198-bagen-are-llm-agents-budget-aware.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   通常の評価では、タスクの成否と終了後の消費トークン数を記録するが、実行途中のエージェント自身が残りの必要予算を理解していたかは別問題である。BAGEN（Budget-Aware Agent）は、残予算の自己推定を独立した能力として定義し、途中状態ごとに「完了に必要な資源の下限・上限」または「完了不可能」を回答させる評価枠組みを提案する。
@@ -119,10 +127,6 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2026-11 · [XM-Sparse: High-Throughput Sparse-Attention LLM Serving over Scale-up Memory Pools](2026-2611.22280-xm-sparse-high-throughput-sparse-attention-llm-serving-over-scale-up-mem.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   スパース注意のKVと索引キーの両キャッシュをスケールアップメモリプールへ追い出し、アクセス様式ごとに取得機構を使い分けるXM-Sparseで、PCIeオフロード方式と比べて最大約5倍、同じ基盤への素朴な統合と比べても最大1.34倍のデコードスループットを得る提供システム。
-
-- **2026-11 · [TokenSimV3: Full-Stack Simulation for Agentic LLM Serving and Hardware-Software Co-Design](2026-2611.35704-tokensimv3-full-stack-simulation-for-agentic-llm-serving-and-hardware-so.md)**  
-  実装：[✓](https://github.com/pku-lemonade/TokenSim) ・ リポジトリ内被引用：1  
-  状態を持つエージェント再生、層グループ単位のKVキャッシュ予算、プログラム可能な3階層キャッシュと、疎な実測と物理則を組み合わせた遅延エンジンを統合したマルチノードLLMサービングシミュレータで、本番GB200/GB300のスループットを誤差7.1%〜9.9%で再現し既存シミュレータ比最大57倍高速に動作する。
 
 - **2026-10 · [ePACT: Energy-Performance-Aware Commitment Tracking for LLM Serving](2026-2610.01784-epact-energy-performance-aware-commitment-tracking-for-llm-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -147,10 +151,6 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2026-05 · [Dooly: Configuration-Agnostic, Redundancy-Aware Profiling for LLM Inference Simulation](2026-2605.07985-dooly-configuration-agnostic-redundancy-aware-profiling-for-llm-inferenc.md)**  
   実装：[✓](https://github.com/dooly-project) ・ リポジトリ内被引用：1  
   しかし従来方式は演算の種類や呼び出し引数を特定のモデル・エンジン向けに手作業で定義し、異なるモデルでも同じ演算を繰り返し測定する。
-
-- **2026-05 · [Bit-Exact AI Inference Verification Without Performance Tradeoffs](2026-2606.00279-bit-exact-ai-inference-verification-without-performance-tradeoffs.md)**  
-  実装：[✓](https://github.com/NaciCankaya/hardware_rounding_error_predictor) ・ リポジトリ内被引用：1  
-  GPUの浮動小数点演算が見かけ上非決定的に見えるため、AI推論監査では従来は近似一致しか許容できず、ステガノグラフィや無申告バッチ相乗り・推論ソフト改変の余地が残っていた。本研究はビット完全な事後検証の条件とCPUエミュレーションを確立した。
 
 - **2026-04 · [DeepStack: Facilitating Co-Design Exploration of 3D DRAM-Stacked Accelerators for Distributed LLM Inference](2026-2604.04750-deepstack-facilitating-co-design-exploration-of-3d-dram-stacked-accelera.md)**  
   実装：[✓](https://github.com/tile-ai/DeepStack/tree/ae) ・ リポジトリ内被引用：1  
@@ -181,6 +181,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2026-12 · [RIHA: An RRAM-in-HBM Architecture for Capacity and Bandwidth Scaling in Long-Context LLM Inference](2026-2612.07388-riha-an-rram-in-hbm-architecture-for-capacity-and-bandwidth-scaling-in-l.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   HBMダイの配線層へRRAMを集積して容量を倍増させ、そのRRAMの中で注意計算を行うことで容量と帯域の両方の壁を越え、長文脈デコードをB200比4.1〜5.3倍にするメモリ内計算アーキテクチャ。
+
+- **2026-12 · [KFC: A Language and Compiler for Overlapping Compute and I/O on Hybrid HBM-HBF GPUs](2026-2612.15049-kfc-a-language-and-compiler-for-overlapping-compute-and-i-o-on-hybrid-hb.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  KFCはPython埋め込みDSLでタイル転送と消費者を一度だけ宣言させ、コンパイラが共有メモリまたはHBM上の有界リングへ下げ、起動時スケジューラがページとバンクの対応表を使って可換な読み取りを並べ替え、各書き込みを対象バンクから必要な最後のタイルがステージングへ届いた時点で解放する。
 
 - **2026-11 · [When Is High-Bandwidth Flash Cost-Effective for LLM Inference?](2026-2611.11036-when-is-high-bandwidth-flash-cost-effective-for-llm-inference.md)**  
   実装：[✓](https://github.com/ryeii/When-Is-High-Bandwidth-Flash-Cost-Effective-for-LLM-Inference) ・ リポジトリ内被引用：0  

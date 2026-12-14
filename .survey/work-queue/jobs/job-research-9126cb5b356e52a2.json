@@ -35,10 +35,15 @@
   "selection_reason": "Transformerワークロードに現れる創発的スパース性に対し、密行列演算向けハードウェアでは無駄になる計算を、スパース性マップの事前処理と動的コード参照で排除するベクトル化・並列化されたマスク付き行列積システムを構築し、ゼロ率60〜95%でIntel MKLの密・疎行列積より最大2倍高速・命令数1/4を実測しているため、推論計算カーネルへの直接貢献としてacceptとした。",
   "semantic_scholar_id": "b566b56d2f9365abd2b9b66331a70434b5e1409b",
   "source_url": "https://arxiv.org/abs/2402.14118",
-  "status": "ready",
+  "status": "superseded",
   "title": "Masked Matrix Multiplication for Emergent Sparsity",
   "type": "research",
   "venue": "arXiv.org",
   "workflow_version": 10,
-  "year": 2024
+  "year": 2024,
+  "superseded_at": "2026-12-14T08:09:11+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/99-other-inference-systems/2024-2402.14118-masked-matrix-multiplication-for-emergent-sparsity.md",
+  "represented_canonical_id": "arXiv:2402.14118",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

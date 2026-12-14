@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "442a91d1edc2a59c1015924fd1d9b63bc56873be",
+  "base_commit": "a6a1d1f7b6264d3400d83be03e75fc9a53c1b620",
   "last_full_scan_at": "2026-12-11T04:16:13+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -236,6 +236,7 @@
     "2024-2402.09997-loraretriever-input-aware-lora-retrieval-and-composition-for-mixed-tasks.json",
     "2024-2402.10118-reusing-softmax-hardware-unit-for-gelu-computation-in-transformers.json",
     "2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tuning-a-benchmark.json",
+    "2024-2402.14118-masked-matrix-multiplication-for-emergent-sparsity.json",
     "2024-2402.14808-relayattention-for-efficient-large-language-model-serving-with-long-system-prompts.json",
     "2024-2402.17652-compass-a-decentralized-scheduler-for-latency-sensitive-ml-workflows.json",
     "2024-2403.02920-taylorshift-shifting-the-complexity-of-self-attention-from-squared-to-linear-and-back.json",
@@ -460,6 +461,7 @@
     "2025-2503.14781-fake-runs-real-fixes-analyzing-xpu-performance-through-simulation.json",
     "2025-2503.16980-vqtoken-neural-discrete-token-representation-learning-for-extreme-token-reduction-in-video-large-language-models.json",
     "2025-2503.17101-large-language-model-compression-via-the-nested-activation-aware-decomposition.json",
+    "2025-2503.17422-v-seek-accelerating-llm-reasoning-on-open-hardware-server-class-risc-v-platforms.json",
     "2025-2503.19876-sla-awareness-for-ai-assisted-coding.json",
     "2025-2503.20322-dynamic-pyramid-network-for-efficient-multimodal-large-language-models.json",
     "2025-2503.22451-stade-standard-deviation-as-a-pruning-metric.json",
@@ -476,6 +478,7 @@
     "2025-2504.11729-edgeprompt-a-distributed-key-value-inference-framework-for-llms-in-6g-networks.json",
     "2025-2504.12984-tilus-a-tile-level-gpgpu-programming-language-for-low-precision-computation.json",
     "2025-2504.13139-syntactic-and-semantic-control-of-large-language-models-via-sequential-monte-carlo.json",
+    "2025-2504.13984-one-jump-is-all-you-need-short-cutting-transformers-for-early-exit-prediction-with-one-jump-to-fit-all-exit-levels.json",
     "2025-2504.14941-windve-collaborative-cpu-npu-vector-embedding.json",
     "2025-2504.15475-speculative-sampling-via-exponential-races.json",
     "2025-2504.19391-bi-directional-model-cascading-with-proxy-confidence.json",
@@ -2639,6 +2642,7 @@
     "2026-2611.37708-servecast-predicting-llm-serving-throughput-and-latency-across-models-from-microbenchmarks.json",
     "2026-2611.37738-scaling-engram-inference-with-tiered-cxl-memory-and-cross-block-execution.json",
     "2026-2611.37751-rtaq-reasoning-termination-aware-quantization-for-mixture-of-experts-architectures.json",
+    "2026-2611.38285-sparse-attention-with-entropy-triggered-kv-refresh.json",
     "2026-2611.38572-adatree-serving-aware-adaptive-tree-construction-for-speculative-decoding.json",
     "2026-2611.38629-js-2-joint-scheduling-and-speculative-decoding-for-efficient-agentic-llm-inference.json",
     "2026-2611.38735-arbora-candidate-aware-mixture-of-speculators-for-block-diffusion-drafters.json",
@@ -2733,25 +2737,32 @@
     "2026-2612.07902-cent-cost-efficient-token-serving-at-scale.json",
     "2026-2612.08632-edgevisor-breaking-the-optimization-deadlock-in-collaborative-llm-inference-across-mobile-devices.json",
     "2026-2612.08713-quill-query-induced-readout-leverage-for-long-context-cache-eviction.json",
+    "2026-2612.08817-reglut-register-blocked-lookup-for-batched-ternary-llm-inference-on-edge-cpus.json",
     "2026-2612.08824-throughput-optimal-batching-of-tokens-for-llm-inference.json",
     "2026-2612.08874-looptransx-lossless-acceleration-of-looped-transformer-decoding-on-mobile-npus.json",
+    "2026-2612.09298-once-generated-many-times-served-characterizing-and-exploiting-content-recycling-in-deep-research-agent-inference.json",
     "2026-2612.09494-bitacc-an-end-to-end-high-performance-processing-near-memory-bitnet-decoding-accelerator.json",
     "2026-2612.09566-eaar-reliability-controlled-verification-for-visual-autoregressive-specu.json",
     "2026-2612.09588-mflashkv-llm-model-and-storage-infrastructure-co-design-for-high-perform.json",
     "2026-2612.09790-fact-high-throughput-constrained-decoding-for-agent-function-call-serving-via-gpu-acceleration.json",
     "2026-2612.09817-cmoe-coarse-grained-structured-sparsity-in-llms-for-efficient-compute-an.json",
+    "2026-2612.10091-tokens-in-the-bank-cumulative-deadlines-and-slack-reserves-for-chunked-prefill-llm-serving.json",
     "2026-2612.10105-gala-global-amortized-latent-attention-for-kv-cache-compression.json",
     "2026-2612.10247-gpu-initiated-cpu-expert-offload-on-intel-gpus-device-side-hand-off-pitfalls-and-the-exposed-cpu-step.json",
     "2026-2612.10360-a-memory-you-can-t-recall-is-no-memory-at-all-memento-for-query-agnostic.json",
+    "2026-2612.10513-loopseer-budgeted-forest-verification-for-looped-mixture-of-experts-language-models.json",
     "2026-2612.10955-crossreplay-prefix-caching-across-hybrid-language-models.json",
     "2026-2612.11533-loopmax-aggressive-speculative-decoding-for-looped-transformers.json",
+    "2026-2612.11575-samepath-full-stack-deterministic-llm-inference-across-gpu-generations-and-vendors.json",
     "2026-2612.11620-what-learned-kv-cache-compensation-actually-repairs.json",
     "2026-2612.11674-sieve-adaptive-late-materialization-of-fp8-kv-for-sparse-attention-prefi.json",
     "2026-2612.11982-flashmem-bridging-agent-memory-and-efficient-llm-inference.json",
     "2026-2612.12029-rearchitecting-the-kv-cache-for-on-cpu-llm-serving.json",
     "2026-2612.12468-certunda-certified-rounding-for-bit-identical-llm-inference-across-independent-implementations.json",
+    "2026-2612.12722-a-tile-based-sparse-grouped-query-attention-accelerator-for-long-context-llms.json",
     "2026-2612.12957-quantization-scientist-agent-driven-discovery-of-optimized-quantization-recipes-for-llm-serving.json",
     "2026-2612.12960-architecture-aware-kimi-delta-attention-inference-on-amx-cpus.json",
+    "2026-2612.13541-dllmslice-elastic-sm-partitioning-and-layer-preemptible-refresh-for-diffusion-llm-serving.json",
     "2026-2612.13790-bitonic-unlocking-nvfp4-kv-cache-for-long-context-llm-decoding-on-fp8-te.json",
     "2026-2612.13878-myla-maximizing-yield-on-lean-hardware-for-resource-constrained-moe-infe.json",
     "2026-2612.13901-elias-efficient-llm-inference-via-adaptive-speculative-decoding-in-the-collaborative-edge-cloud-continuum.json",
@@ -2759,19 +2770,25 @@
     "2026-2612.14213-tess-template-enhanced-speculative-sampling-for-high-performance-llm-inf.json",
     "2026-2612.14344-tandem-keeping-every-agent-program-fast-with-program-aware-kv-reuse.json",
     "2026-2612.14381-carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory-constrained-llm-agent-serving.json",
+    "2026-2612.14411-statecake-compiling-versioned-recurrent-state-for-branched-llm-inference.json",
     "2026-2612.14413-timelyrt-compiling-llm-serving-engines-with-explicit-time.json",
     "2026-2612.14420-hidraft-long-context-speculative-decoding-with-hierarchical-drafter-kv.json",
     "2026-2612.14422-rhapsody-efficient-llm-decoding-at-scale-via-gpu-csd-orchestration.json",
+    "2026-2612.14543-jumpin-jack-flash-enabling-long-context-decoding-at-scale-with-asu.json",
     "2026-2612.14598-vistaspec-preventing-speculative-decoding-degradation-in-long-horizon-multimodal-agents.json",
     "2026-2612.14893-two-birds-one-pass-unified-prefill-and-decode-routing-for-pd-disaggregated-llm-serving.json",
+    "2026-2612.15049-kfc-a-language-and-compiler-for-overlapping-compute-and-i-o-on-hybrid-hbm-hbf-gpus.json",
     "2026-2612.15109-poppins-why-move-so-many-bytes-accelerating-serverless-llm-cold-starts-with-lossless-compressio.json",
     "2026-2612.15197-unifiedkv-cross-phase-kv-pooling-for-disaggregated-sparse-llm-serving.json",
     "2026-2612.15467-mixloop-mixed-depth-serving-of-looped-language-models-via-model-system-co-design.json",
+    "2026-2612.15731-heterollm-efficient-deployment-framework-for-fine-grained-disaggregated-llm-inference.json",
     "2026-2612.15982-refit-model-and-workload-driven-reconfiguration-of-cross-vendor-clusters-for-cost-efficient-llm-serving.json",
+    "2026-2612.16000-swiftreboot-fast-llm-inference-engine-restart-through-fine-grained-resource-reuse.json",
     "2026-2612.16084-apro-moe-adaptive-precision-offloading-for-efficient-ssd-backed-moe-serv.json",
     "2026-2612.16088-alcor-cpu-assisted-hot-expert-load-balancing-for-distributed-moe-inferen.json",
     "2026-2612.16196-braidkv-bandwidth-demand-aware-kv-cache-placement-for-agentic-llm-serving.json",
     "2026-2612.16206-coordinated-kv-cache-residency-and-adaptive-prefix-eviction-for-agentic-llm-serving.json",
+    "2026-2612.16214-fleetrsi-scaling-recursive-self-improvement-for-llm-serving-via-agent-gpu-disaggregation.json",
     "2026-2612.16243-kvcc-compiling-kv-cache-optimizations-into-production-inference-engines.json",
     "2026-2612.16389-trans-kv-geometry-decoupled-dual-regime-streaming-quantization-for-heterogeneous-long-context-kv-caches.json",
     "2026-2612.16478-outlier-preserved-quantization-for-speculative-decoding.json",
@@ -65683,6 +65700,159 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2402.14118": {
+      "order": [
+        "2026-12-14T08:07:02+00:00",
+        "2024-2402.14118-masked-matrix-multiplication-for-emergent-sparsity.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2503.17422": {
+      "order": [
+        "2026-12-14T08:07:04+00:00",
+        "2025-2503.17422-v-seek-accelerating-llm-reasoning-on-open-hardware-server-class-risc-v-platforms.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2504.13984": {
+      "order": [
+        "2026-12-14T08:07:06+00:00",
+        "2025-2504.13984-one-jump-is-all-you-need-short-cutting-transformers-for-early-exit-prediction-with-one-jump-to-fit-all-exit-levels.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.38285": {
+      "order": [
+        "2026-12-14T08:07:09+00:00",
+        "2026-2611.38285-sparse-attention-with-entropy-triggered-kv-refresh.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.08817": {
+      "order": [
+        "2026-12-14T08:07:15+00:00",
+        "2026-2612.08817-reglut-register-blocked-lookup-for-batched-ternary-llm-inference-on-edge-cpus.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.09298": {
+      "order": [
+        "2026-12-14T08:07:17+00:00",
+        "2026-2612.09298-once-generated-many-times-served-characterizing-and-exploiting-content-recycling-in-deep-research-agent-inference.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.10091": {
+      "order": [
+        "2026-12-14T08:07:19+00:00",
+        "2026-2612.10091-tokens-in-the-bank-cumulative-deadlines-and-slack-reserves-for-chunked-prefill-llm-serving.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.10513": {
+      "order": [
+        "2026-12-14T08:07:20+00:00",
+        "2026-2612.10513-loopseer-budgeted-forest-verification-for-looped-mixture-of-experts-language-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.11575": {
+      "order": [
+        "2026-12-14T08:07:22+00:00",
+        "2026-2612.11575-samepath-full-stack-deterministic-llm-inference-across-gpu-generations-and-vendors.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.12722": {
+      "order": [
+        "2026-12-14T08:07:24+00:00",
+        "2026-2612.12722-a-tile-based-sparse-grouped-query-attention-accelerator-for-long-context-llms.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.13541": {
+      "order": [
+        "2026-12-14T08:07:26+00:00",
+        "2026-2612.13541-dllmslice-elastic-sm-partitioning-and-layer-preemptible-refresh-for-diffusion-llm-serving.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.14411": {
+      "order": [
+        "2026-12-14T08:07:28+00:00",
+        "2026-2612.14411-statecake-compiling-versioned-recurrent-state-for-branched-llm-inference.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.14543": {
+      "order": [
+        "2026-12-14T08:07:30+00:00",
+        "2026-2612.14543-jumpin-jack-flash-enabling-long-context-decoding-at-scale-with-asu.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.15049": {
+      "order": [
+        "2026-12-14T08:07:32+00:00",
+        "2026-2612.15049-kfc-a-language-and-compiler-for-overlapping-compute-and-i-o-on-hybrid-hbm-hbf-gpus.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.15731": {
+      "order": [
+        "2026-12-14T08:07:33+00:00",
+        "2026-2612.15731-heterollm-efficient-deployment-framework-for-fine-grained-disaggregated-llm-inference.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.16000": {
+      "order": [
+        "2026-12-14T08:07:35+00:00",
+        "2026-2612.16000-swiftreboot-fast-llm-inference-engine-restart-through-fine-grained-resource-reuse.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.16214": {
+      "order": [
+        "2026-12-14T08:07:37+00:00",
+        "2026-2612.16214-fleetrsi-scaling-recursive-self-improvement-for-llm-serving-via-agent-gpu-disaggregation.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -82457,6 +82627,57 @@
     "arxiv:2612.17080": [
       "papers/inference/07-kv-cache-optimization-compression/2026-2612.17080-loopexit-prefill-early-exit-with-cache-sharing-for-looped-transformers.md",
       "papers/inference/07-kv-cache-optimization-compression/2026-2612.17080-loopexit-prefill-early-exit-with-cache-sharing-for-looped-transformers.md"
+    ],
+    "arxiv:2402.14118": [
+      "papers/inference/99-other-inference-systems/2024-2402.14118-masked-matrix-multiplication-for-emergent-sparsity.md"
+    ],
+    "arxiv:2503.17422": [
+      "papers/inference/09-kernel-runtime-compilation/2025-2503.17422-v-seek-accelerating-llm-reasoning-on-open-hardware-server-class-risc-v-p.md"
+    ],
+    "arxiv:2504.13984": [
+      "papers/inference/99-other-inference-systems/2025-2504.13984-one-jump-is-all-you-need-short-cutting-transformers-for-early-exit-predi.md"
+    ],
+    "arxiv:2611.38285": [
+      "papers/inference/13-sparse-attention/2026-2611.38285-sparse-attention-with-entropy-triggered-kv-refresh.md"
+    ],
+    "arxiv:2612.08817": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2612.08817-reglut-register-blocked-lookup-for-batched-ternary-llm-inference-on-edge.md"
+    ],
+    "arxiv:2612.09298": [
+      "papers/inference/14-agentic-inference-serving-runtime/2026-2612.09298-once-generated-many-times-served-characterizing-and-exploiting-content-r.md"
+    ],
+    "arxiv:2612.10091": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.10091-tokens-in-the-bank-cumulative-deadlines-and-slack-reserves-for-chunked-p.md"
+    ],
+    "arxiv:2612.10513": [
+      "papers/inference/19-inference-evaluation-benchmarking/2026-2612.10513-loopseer-budgeted-forest-verification-for-looped-mixture-of-experts-lang.md"
+    ],
+    "arxiv:2612.11575": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2612.11575-samepath-full-stack-deterministic-llm-inference-across-gpu-generations-a.md"
+    ],
+    "arxiv:2612.12722": [
+      "papers/inference/99-other-inference-systems/2026-2612.12722-a-tile-based-sparse-grouped-query-attention-accelerator-for-long-context.md"
+    ],
+    "arxiv:2612.13541": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.13541-dllmslice-elastic-sm-partitioning-and-layer-preemptible-refresh-for-diff.md"
+    ],
+    "arxiv:2612.14411": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2612.14411-statecake-compiling-versioned-recurrent-state-for-branched-llm-inference.md"
+    ],
+    "arxiv:2612.14543": [
+      "papers/inference/13-sparse-attention/2026-2612.14543-jumpin-jack-flash-enabling-long-context-decoding-at-scale-with-asu.md"
+    ],
+    "arxiv:2612.15049": [
+      "papers/inference/15-inference-simulation-emulation/2026-2612.15049-kfc-a-language-and-compiler-for-overlapping-compute-and-i-o-on-hybrid-hb.md"
+    ],
+    "arxiv:2612.15731": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.15731-heterollm-efficient-deployment-framework-for-fine-grained-disaggregated-.md"
+    ],
+    "arxiv:2612.16000": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2612.16000-swiftreboot-fast-llm-inference-engine-restart-through-fine-grained-resou.md"
+    ],
+    "arxiv:2612.16214": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2612.16214-fleetrsi-scaling-recursive-self-improvement-for-llm-serving-via-agent-gp.md"
     ]
   }
 }
