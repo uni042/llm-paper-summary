@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-a61535b69469e118-border-001",
+  "operation": "mark_borderline",
+  "canonical_id": "DOI:10.1145/3770743.3803924",
+  "reason": "OpenAlexではhybrid OAとしてACMの出版社PDF（CC-BY-NC-ND）が示されたが、直接取得は403で拒否された。Semantic Scholarは本バッチ初件で429となり規則により以後打ち切ったため未確認で、ウェブ検索でも著者公開の全文PDFは見つからなかった（公式コードリポジトリの存在は要旨から確認できるが論文全文は含まれない）。三値LLMを1.58ビット/重みでGPU推論する枠組みという推論システムへの直接貢献が見込まれるが、一次全文を取得できず圧縮方式とカーネルの詳細を確認できないため、取得不可を理由にborderlineとして記録する。",
+  "title": "TernaInfer: Pushing the Compression Boundary of Ternary LLMs towards 1.58-Bit GPU Inference",
+  "identity_tokens": [
+    "DOI:10.1145/3770743.3803924",
+    "https://doi.org/10.1145/3770743.3803924"
+  ],
+  "linked_from": [],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a61535b69469",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}

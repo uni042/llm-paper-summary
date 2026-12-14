@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-6f28b4429588fd03-border-001",
+  "operation": "mark_borderline",
+  "canonical_id": "DOI:10.1109/AICAS69579.2026.11761750",
+  "reason": "OpenAlexではoa_status=closedで、locationsはDOIランディングのみで公開本文がなかった。Semantic Scholarは本バッチ初件で429となり規則により以後打ち切ったため未確認で、ウェブ検索でも学会プログラムの掲載情報以外に著者公開の全文は見つからなかった。アテンション動態に基づく早期終了でVLM推論を速くする直接の推論高速化研究だが、一次全文を取得できず終了判定と再入機構や評価条件を確認できないため、取得不可を理由にborderlineとして記録する。",
+  "title": "ADORE-VLM: Attention-Dynamics–Oriented Re-Entry–Based Early Exiting for Accelerating Vision–Language Model Inference",
+  "identity_tokens": [
+    "DOI:10.1109/AICAS69579.2026.11761750",
+    "https://doi.org/10.1109/aicas69579.2026.11761750"
+  ],
+  "linked_from": [],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6f28b4429588",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}
