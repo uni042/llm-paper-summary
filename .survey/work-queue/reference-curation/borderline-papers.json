@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-14T08:16:27+00:00",
-  "record_count": 16342,
+  "updated_at": "2026-12-14T08:23:28+00:00",
+  "record_count": 16343,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -258480,6 +258480,21 @@
       ],
       "borderline_recheck_count": 0,
       "title": "The RoyalFlush System for the WMT 2022 Efficiency Task"
+    },
+    "arXiv:2611.02688": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2611.02688",
+      "identity_tokens": [
+        "arXiv:2611.02688"
+      ],
+      "reason": "全文読解の結果、主たる貢献は事前学習の最適化手法（一次学習に対するゼロ次曲率の前処理）であり、サービング側の計算資源は「遊休資源の提供元」として使われるだけで、推論の遅延・スループット・KVキャッシュ・量子化など推論システムへの技術的貢献はない。評価も学習損失の収束と下流精度が中心であり、推論サーベイの対象範囲には学習側として境界に位置するため borderline と判定した。",
+      "first_checked_at": "2026-12-14T08:23:22+00:00",
+      "last_checked_at": "2026-12-14T08:23:22+00:00",
+      "linked_from": [
+        "worker-worklist research_audit (work-20261214 pool order 101, job-research-856ad80702f89b75)"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Accelerating LLM Pretraining with Zeroth-Order Curvature on Idle Serving Compute"
     }
   }
 }
