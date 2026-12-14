@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-7e8b4261dc8fe535-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.18491",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.18491",
+    "identity_tokens": [
+      "arXiv:2612.18491"
+    ],
+    "reason": "RISC-Vベクトルメモリ操作をインデックス付きブロックアクセスへ拡張するISA提案であり、文脈スパース性やベクトル量子化を用いるLLM推論も動機の一つだが、汎用ハードウェア拡張が主題でLLM推論への直接適用は限定的なためborderlineとした。",
+    "first_checked_at": "2026-12-14T22:20:04+00:00",
+    "last_checked_at": "2026-12-14T22:20:04+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Elements to Blocks: Extending RISC-V Vector Memory Operations for Efficient Indexed-Block Accesses"
+  },
+  "processed_at": "2026-12-14T22:20:04+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7e8b4261dc8f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
