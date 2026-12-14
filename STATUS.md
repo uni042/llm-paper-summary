@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-12-15 02:38:05 JST**
+> 自動生成: **2026-12-15 02:45:34 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -65,23 +65,23 @@
 |---|---:|
 | 未処理候補（フィルタ前） | **96414** |
 | 機械規則による暫定隔離 | **2238** |
-| 拡張機械規則による追加隔離 | **1451** |
-| 機械規則通過後 | **92725** |
-| 系統内前方引用スコアによる選抜保留 | **23181** |
-| 暫定隔離合計 | **26870** |
-| **読解可能候補（隔離後）** | **69544** |
+| 拡張機械規則による追加隔離 | **1453** |
+| 機械規則通過後 | **92723** |
+| 系統内前方引用スコアによる選抜保留 | **23180** |
+| 暫定隔離合計 | **26871** |
+| **読解可能候補（隔離後）** | **69543** |
 | 前方引用が同一系統で2本以上の候補 | **399** |
 | 前方引用が同一系統で3本以上の候補 | **78** |
 
 - 選抜順: **同一系統の前方引用本数（最多系統）→系統内引用合計→技術的関連語→従来の優先度**。
-- 可逆選抜: **quarantine** / 機械規則通過候補から **75.0%** / 目標 **69544件**（監査復活枠なし）。
+- 可逆選抜: **quarantine** / 機械規則通過候補から **75.0%** / 目標 **69543件**（監査復活枠なし）。
 
 ### 拡張規則の判定と適用状況
 
 - 拡張規則モード: **quarantine**
-- 拡張規則に一致した候補: **1451件**（基本規則との重複を除去）
-- 実際の追加隔離: **1451件**
-- 分野別内訳: **{'expanded_domain:clinical_applications': 112, 'expanded_domain:content_moderation': 26, 'expanded_domain:educational_legal_applications': 26, 'expanded_domain:environmental_applications': 10, 'expanded_domain:financial_applications': 64, 'expanded_domain:geoscience_applications': 59, 'expanded_domain:materials_applications': 33, 'expanded_domain:vision_applications': 1121}**
+- 拡張規則に一致した候補: **1453件**（基本規則との重複を除去）
+- 実際の追加隔離: **1453件**
+- 分野別内訳: **{'expanded_domain:clinical_applications': 112, 'expanded_domain:content_moderation': 26, 'expanded_domain:educational_legal_applications': 26, 'expanded_domain:environmental_applications': 10, 'expanded_domain:financial_applications': 64, 'expanded_domain:geoscience_applications': 59, 'expanded_domain:materials_applications': 33, 'expanded_domain:vision_applications': 1123}**
 - 拡張規則がshadowの場合は件数だけを測定し隔離には含めない。quarantineの場合は上記の隔離合計へ算入する。一次論文・候補台帳は削除せず、隔離候補の自動監査再投入は行わない。
 
 - モード: 規則 **quarantine** / 教師あり分類器は撤去済み。
@@ -116,7 +116,7 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **12-14 20:04:07 JST（6時間33分前）** |
+| 最終maintenance完了 | **12-14 20:04:07 JST（6時間41分前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |

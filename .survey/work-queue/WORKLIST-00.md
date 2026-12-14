@@ -1,7 +1,7 @@
 # Scheduled worker :00 worklist
 
 Worker: `scheduled-chat-00`  
-Generated: `2026-12-14T17:42:16+00:00`
+Generated: `2026-12-14T17:50:08+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -60,7 +60,7 @@ ready総数: **116** / 未claim総数: **116** / このworker向け: **39**
 ## リスト入り判定待ち Discovery候補
 
 未判定総数: **96976** / このworker向け: **500**
-事前選別: **quarantine** / 暫定隔離 **27016** / 監査再投入 **0** / 機械規則適用後 **93280** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
+事前選別: **quarantine** / 暫定隔離 **27017** / 監査再投入 **0** / 機械規則適用後 **93278** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
 
 | # | priority | 系統内引用最多 | 系統内引用合計 | identity | title | published | venue | 全被引用 | 参照関係 | 系統候補 | source |
 |---:|---:|---:|---:|---|---|---|---|---:|---:|---|---|
