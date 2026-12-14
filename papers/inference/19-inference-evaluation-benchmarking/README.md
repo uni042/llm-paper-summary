@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（392本）
+## 自動生成の論文一覧（394本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -59,6 +59,10 @@
 - **2026-09 · [Predict, Don't Iterate: Efficient Adaptive-Length Infilling for Diffusion Language Models](2026-2609.02108-predict-don-t-iterate-efficient-adaptive-length-infilling-for-diffusion-.md)**  
   実装：[✓](https://github.com/Hsu1023/PILL) ・ リポジトリ内被引用：2  
   PILLは、拡散言語モデル（diffusion language モデル）が文章やプログラムの既知の前半と後半の間を補完する課題（infilling）において、欠落部分の長さをあらかじめ固定しなければならない制約を扱う。既存の可変長方式は長さを反復探索したり生成途中に伸縮操作を挿入したりするため、推論回数が増える。
+
+- **2026-09 · [AutoTuneBench: Trustworthy Measurement for Agent Auto-Tuning of LLM Serving Engines](2026-2609.18123-autotunebench-trustworthy-serving-engine-measurement.md)**  
+  実装：[✓](https://github.com/li-ch/autotunebench) ・ リポジトリ内被引用：2  
+  自動チューニングの測定規約を凍結コード・DB投入検証・不正隔離・事前登録比較・外部アンカーで強制し、エージェントが評価欠陥を最適化するのを防ぐ。
 
 - **2026-07 · [HiFA4: Training-Free 4-bit FlashAttention on Ascend HIF4 NPUs for LLM Inference](2026-2607.04302-hifa4-training-free-4-bit-flashattention-on-ascend-hif4-npus-for-llm-inf.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
@@ -139,10 +143,6 @@
 - **2026-09 · [Constraints Are Graphs, Not Chains: Exact Decoding for Diffusion Language Models](2026-2609.32900-constraints-are-graphs-not-chains-exact-decoding-for-diffusion-language-.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   拡散言語モデルの制約付きデコードで、制約を逐次状態ではなく因子グラフとして保持し変数消去で厳密に解く方式を提案し、全制約充足を小さな追加遅延で達成した研究。
-
-- **2026-09 · [AutoTuneBench: Trustworthy Measurement for Agent Auto-Tuning of LLM Serving Engines](2026-2609.18123-autotunebench-trustworthy-serving-engine-measurement.md)**  
-  実装：[✓](https://github.com/li-ch/autotunebench) ・ リポジトリ内被引用：1  
-  自動チューニングの測定規約を凍結コード・DB投入検証・不正隔離・事前登録比較・外部アンカーで強制し、エージェントが評価欠陥を最適化するのを防ぐ。
 
 - **2026-09 · [A Calibrated Instrument for Measuring How Inference Optimizations Affect Output Quality](2026-2609.18005-a-calibrated-instrument-for-measuring-how-inference-optimizations-affect.md)**  
   実装：[✓](https://github.com/jerrykaplan/Calibrated-Instrument) ・ リポジトリ内被引用：1  
@@ -278,6 +278,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   Loop Transformerにおける追加訓練不要の浅層自己投機デコーディングについて、ループ深さと窓幅の結合コスト解析・状態再利用条件・vLLM実測およびEAGLE比較を行った実証研究。
 
+- **2026-12 · [Qwen4-35B-A3B on One H100: A Deployment-Centric Analysis of a Hybrid Linear/Sparse-Attention Mixture-of-Experts Model](2026-2612.17856-qwen4-35b-a3b-on-one-h100-a-deployment-centric-analysis-of-a-hybrid-line.md)**  
+  実装：[✓](https://github.com/divakar-yadav/qwen4-h100-serving) ・ リポジトリ内被引用：0  
+  Gated DeltaNet＋疎注意＋256エキスパートMoE＋ホスト常駐20.5 GB n-gram表＋内蔵MTPを持つQwen4-35B-A3Bを単一H100 NVL上でvLLM・SGLang・TokenSpeed・llama.cppで比較実測し、vLLMの単一利用者355 tok/s・64同時4,050 tok/s（27 Wh/1Mトークン）と…
+
 - **2026-12 · [MAB-Sparse: Accelerating MLLM Prefill via Modality-Aware Balanced N:M Activation Sparsity](2026-2612.03406-mab-sparse-accelerating-mllm-prefill-via-modality-aware-balanced-n-m-act.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   視覚とテキストで重要なチャネルが異なることと、重要なチャネル同士が局所保持枠を取り合うことに着目し、モダリティを意識した重要度でチャネルを並べ替えて分散させ、注意出力はヘッド跨ぎにグループ化する活性値スパース化。4モデル9ベンチマークで保持率が既存方式を上回り、プリフィルは最大1.62倍高速になった。
@@ -285,6 +289,10 @@
 - **2026-12 · [LoopSeer: Budgeted Forest Verification for Looped Mixture-of-Experts Language Models](2026-2612.10513-loopseer-budgeted-forest-verification-for-looped-mixture-of-experts-lang.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   LoopSeerはこの条件専用に設計された、学習不要で無損失な投機的デコーディング枠組みである。
+
+- **2026-12 · [Evaluating Parallelism Strategies in LLM Inference via Performance Modeling and Benchmarking](2026-2612.17570-evaluating-parallelism-strategies-in-llm-inference-via-performance-model.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  Perlmutter（最大64×A100）上のLlama-3.1-70BとAlps（最大32×GH200）上のGPT-OSS-120B（MoE）を対象に、vLLMのTP/PP/DP/EP数千構成を15万GPU時間超で実測し、実行同時数 Nrun = min(D, KVcap) により「KV容量律速」と「需要律速」を判別する解析モデルと…
 
 - **2026-12 · [AlignKV: Exact Evidence Recovery via Future-Use Distillation and Block-Aligned KV Selection](2026-2612.01782-alignkv-exact-evidence-recovery-via-future-use-distillation-and-block-al.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1105,7 +1113,7 @@
   画像を1枚だけ扱う場合でも自己注意と中間活性の負荷が増え、動画ではフレーム数にほぼ比例して言語モデルの文脈が膨らむ。別の学習可能なクエリを使った圧縮器が、言語モデルへ渡す視覚トークンを最少1個にする。
 
 - **2025-02 · [KernelBench: Can LLMs Write Efficient GPU Kernels?](2025-2502.10517-kernelbench-can-llms-write-efficient-gpu-kernels.md)**  
-  実装：[✓](https://github.com/ScalingIntelligence/KernelBench) ・ リポジトリ内被引用：36  
+  実装：[✓](https://github.com/ScalingIntelligence/KernelBench) ・ リポジトリ内被引用：38  
   一般的なプログラム合成では単体試験に通ることを重視するが、GPUカーネルの実用性は入力形状、メモリ階層、並列実行、命令セットに左右される。正しくても遅い実装を成功とみなさないことが設計の中心にある。例えばDeepSeek-R1の fast1 は単一演算12%、複合演算36%、モデル全体2%である。
 
 - **2025-04 · [Energy Considerations of Large Language Model Inference and Efficiency Optimizations](2025-2504.17674-energy-considerations-of-large-language-model-inference-and-efficiency-o.md)**  
@@ -1431,7 +1439,7 @@
 ### 3年前（2024-01〜2024-12）
 
 - **2024-01 · [BurstGPT: A Real-world Workload Dataset to Optimize LLM Serving Systems](2024-2401.17644-burstgpt-real-world-llm-serving-workload-dataset.md)**  
-  実装：[✓](https://github.com/HPMLL/BurstGPT) ・ リポジトリ内被引用：100  
+  実装：[✓](https://github.com/HPMLL/BurstGPT) ・ リポジトリ内被引用：101  
   Azure OpenAI GPTサービスの1031万件・213日分の実トレースと再生基盤BurstGPT-Perfを公開し、平均RPSだけを揃えた合成負荷では見えないバースト、会話間隔、応答長、失敗がサービング評価の結論を変えることを示す。
 
 - **2024-03 · [The Unreasonable Ineffectiveness of the Deeper Layers](2024-2403.17887-the-unreasonable-ineffectiveness-of-the-deeper-layers.md)**  

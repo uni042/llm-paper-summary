@@ -24,7 +24,7 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
 - [02-adaptive-expert-computation-compression](../02-adaptive-expert-computation-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（97本）
+## 自動生成の論文一覧（98本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/12-moe-parallelism-communication/)
 
@@ -126,6 +126,10 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
   モデル形状と階層ネットワーク帯域からTP・DP・EP・PP構成を自動選択し、ノード内の全削減通信とノード間の全対全通信を融合・重畳して、MoE配信のTTFTを最大3.80倍、スループットを最大50.3%改善する。
 
 ### 直近12か月・未被引用（2026-01〜2026-12）
+
+- **2026-12 · [From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM](2026-2612.16993-from-vibe-coding-to-verified-coding-a-case-study-in-human-architected-ai.md)**  
+  実装：[✓](https://github.com/weidotwisc/moe_inference_verify_microbench) ・ リポジトリ内被引用：0  
+  人間設計の9個のマイクロベンチマーク（C1–C9）とVerus契約・構成定理によってAI生成コードの信頼性を担保し、nano-vLLM上のQwen3-30B-A3B推論において完全性・非重複・データ競合／デッドロック不在を機械検証しつつ…
 
 - **2026-12 · [Dual-Column Tensor Parallelism for MoE Inference](2026-2612.16928-dual-column-tensor-parallelism-for-moe-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

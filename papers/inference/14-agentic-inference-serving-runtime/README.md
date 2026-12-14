@@ -24,7 +24,7 @@
 - [10-kv-cache-offload-recomputation](../10-kv-cache-offload-recomputation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（143本）
+## 自動生成の論文一覧（146本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/14-agentic-inference-serving-runtime/)
 
@@ -239,9 +239,21 @@
 
 ### 直近12か月・未被引用（2026-01〜2026-12）
 
+- **2026-12 · [RedRSI-Serve: A Trustworthy, High-Efficiency, and Self-Evolving Multi-Agent RSI System for Production LLM Serving](2026-2612.18163-redrsi-serve-a-trustworthy-high-efficiency-and-self-evolving-multi-agent.md)**  
+  実装：[✓](https://github.com/redai-studio/RedRSI-Serve) ・ リポジトリ内被引用：0  
+  SGLang・vLLM・vLLM-Ascend上に3階層ホットスワップ（約1秒設定更新・約10秒カーネル／グラフ入替・約30秒ゼロディスク再起動）とゼロトラスト改変境界・二重進化マルチエージェント統合環境を構築し、GPU/Ascend NPUの6クラスタ・4モデル群で試行あたり検証遅延を最大90%削減…
+
+- **2026-12 · [Premix: Towards Optimal Caching for Hybrid LLM Serving](2026-2612.17776-premix-towards-optimal-caching-for-hybrid-llm-serving.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  ハイブリッドLLMのKVキャッシュと線形回帰状態・窓キャッシュの間の再利用依存および価値依存を2種辺（requires／derives）のRadixGraphで統合表現し、階層メモリ追い出し・協調スケジューリング・データ並列ルート制御を統合することで再計算を最小化するPremixを提案。
+
 - **2026-12 · [Once Generated, Many Times Served: Characterizing and Exploiting Content Recycling in Deep Research Agent Inference](2026-2612.09298-once-generated-many-times-served-characterizing-and-exploiting-content-r.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   ディープリサーチエージェントは、監督役が課題を分解して調査役へ割り当て、各調査役がWebを検索して要約を書き、監督役が要約を見て追加調査を判断し、最後に執筆役が全要約を読んで引用付きの長いレポートを書く多段システムである。
+
+- **2026-12 · [BRACE: Distortion-Budgeted KV-Cache Communication and Repair for Efficient Multi-Agent LLM Serving](2026-2612.17590-brace-distortion-budgeted-kv-cache-communication-and-repair-for-efficien.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  マルチエージェントLLMサービングにおいて、他エージェントが生成したメッセージを受信側が異なる文脈下で毎回テキストから再プリフィルする冗長計算に対し、読み出し単位の正規化注意重み付き値誤差を基準に、送信側トークン順位付けと受信文脈ごとの歪み予測・仮想キュー制御を用いて「テキスト転送」か「KV転送＋選択的トークン・層深さ修復」かを動的に選ぶBRACEを提案。
 
 - **2026-11 · [Warpline: Binary-Level Tracing and Unified Evidence for Agentic GPU Kernel Optimization](2026-2611.04331-warpline-binary-level-tracing-and-unified-evidence-for-agentic-gpu-kerne.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
