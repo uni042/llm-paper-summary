@@ -200,6 +200,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：✓ ・ リポジトリ内被引用：2  
   テンソルの物理配置、演算に参加するハードウェアチーム、プリミティブの実装選択を3つの明示的な接口で分離した機械学習コンパイラで、最新GPUと専用加速器の双方でベンダ水準のカーネル性能を保ちながら低水準コードを大幅に減らした。
 
+- **2026-11 · [KVPath: Connecting Key-Value Representations Across Transformer Layers](2026-2611.16072-kvpath-connecting-key-value-representations-across-transformer-layers.md)**  
+  実装：[✓](https://github.com/luoxuan-cs/KVPath) ・ リポジトリ内被引用：1  
+  KV表現を層ごとに独立に持たず、第1層の全次元ベースKV＋各層の低次元デルタKVで深さ方向のパスとして構成する新しいKV表現パラダイム。Residual（残差加算）とRolling（スロット置換）の2変種で、GQAではキャッシュ最大68.65%削減・パープレキシティ改善、MLAでも最大54.90%削減を示した。実 serving 性能は未測定。
+
 - **2026-11 · [IsoMoE: Placement-Invariant Hybrid CPU-GPU MoE Inference with Lossless 12-bit Experts](2026-2611.27604-isomoe-placement-invariant-hybrid-cpu-gpu-moe-inference-with-lossless-12.md)**  
   実装：[✓](https://anonymous.4open.science/r/isomoe-artifact-9C21/) ・ リポジトリ内被引用：1  
   CPUとGPUでエキスパートを分担するハイブリッドMoE推論で、配置が変わると出力まで変わる問題に対し、GPUがCPUの演算をビット単位で再現し、無損失12ビット形式をCPU向けの並びで保持することで、配置不変のビット同一出力を保ちながら平均1.26倍のデコード高速化を得る方式。
@@ -485,10 +489,6 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-11 · [LiquidCP: Decoupling Attention Tasks from Communication and Kernel Boundaries in Context Parallelism](2026-2611.04401-liquidcp-decoupling-attention-tasks-from-communication-and-kernel-bounda.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   注意の作業を通信とカーネルの境界から切り離し、学習側では注意量とトークン量を両方均す配置と届いた範囲での随時実行、デコード側では注意と集約の完了を一緒に予測する分割計画で、中核注意を幾何平均で一点一八倍から一点三五倍速くしたと報告した。
-
-- **2026-11 · [KVPath: Connecting Key-Value Representations Across Transformer Layers](2026-2611.16072-kvpath-connecting-key-value-representations-across-transformer-layers.md)**  
-  実装：[✓](https://github.com/luoxuan-cs/KVPath) ・ リポジトリ内被引用：0  
-  KV表現を層ごとに独立に持たず、第1層の全次元ベースKV＋各層の低次元デルタKVで深さ方向のパスとして構成する新しいKV表現パラダイム。Residual（残差加算）とRolling（スロット置換）の2変種で、GQAではキャッシュ最大68.65%削減・パープレキシティ改善、MLAでも最大54.90%削減を示した。実 serving 性能は未測定。
 
 - **2026-11 · [Fused-Softmax for efficient quantized attention](2026-2611.09225-fused-softmax-for-efficient-quantized-attention.md)**  
   実装：[✓](https://github.com/ROCm/aiter) ・ リポジトリ内被引用：0  

@@ -35,10 +35,15 @@
   "selection_reason": "LoopExit exits looped-Transformer prefill midway and shares midpoint KV caches with reverse-paired Coda layers to cut prefill compute and persistent KV nearly in half.",
   "semantic_scholar_id": "b8c9dd7f86fbcda8c10637f46ef304a1c0a9b483",
   "source_url": "https://arxiv.org/abs/2612.17080",
-  "status": "ready",
+  "status": "superseded",
   "title": "LoopExit: Prefill Early Exit with Cache Sharing for Looped Transformers",
   "type": "research",
   "venue": null,
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-14T04:25:26+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/07-kv-cache-optimization-compression/2026-2612.17080-loopexit-prefill-early-exit-with-cache-sharing-for-looped-transformers.md",
+  "represented_canonical_id": "arXiv:2612.17080",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

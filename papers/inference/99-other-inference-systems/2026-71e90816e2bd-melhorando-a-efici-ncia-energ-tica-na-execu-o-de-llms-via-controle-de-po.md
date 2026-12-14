@@ -6,7 +6,7 @@ openreview_id: null
 arxiv_categories:
   primary: null
   cross_list: []
-last_audited: '2026-12-02'
+last_audited: '2026-12-14'
 audit_version: 1
 quality_self_review_passed: true
 quality_self_review_version: "2026-10-07-v1"
@@ -46,11 +46,11 @@ sources:
 - "https://sol.sbc.org.br/index.php/sbrc/article/download/42342/42109"
 code: null
 implementation: "推論基盤へ手を入れない外付けの制御器として実装し、nvidia-smiで電力上限を操作する。公式コードURLは本文で確認できない"
-last_checked: '2026-12-02'
+last_checked: '2026-12-14'
 worker_id: "muse"
-worker_run_key: "20261202-1730-muse-reaudit-r3"
-worker_completed_at: "2026-12-02T17:45:00+09:00"
-reference_main_sha: "ef484114823ed6099f92dadb2d1320b9d2e52991"
+worker_run_key: "muse-reaudit-20261214-1300"
+worker_completed_at: '2026-12-14T13:30:00+09:00'
+reference_main_sha: "3a398f89727813634eff72018bc083cc8f7629f2"
 ---
 
 # Melhorando a Eficiência Energética na Execução de LLMs via Controle de Potência de GPUs Orientado por SLAs
@@ -143,3 +143,4 @@ reference_main_sha: "ef484114823ed6099f92dadb2d1320b9d2e52991"
 ## 一次資料
 
 - DOI:10.5753/sbrc.2026.19707、https://doi.org/10.5753/sbrc.2026.19707 。全文はブラジル計算機学会（SBC）の公開PDF（https://sol.sbc.org.br/index.php/sbrc/article/download/42342/42109 、全14ページ）を読んで執筆した。本文はポルトガル語で、英語の要旨を併載する。2026-12-02の再監査でPDFを再取得し、所属・実験環境・負荷分散方式・ワークロード構成・同時実行10での動的制御の位置づけを原典で確認した。
+ 2026-12-14の再監査では同じ公開PDFを再取得し、手法の定義と主要な評価数値を原典と再照合した。

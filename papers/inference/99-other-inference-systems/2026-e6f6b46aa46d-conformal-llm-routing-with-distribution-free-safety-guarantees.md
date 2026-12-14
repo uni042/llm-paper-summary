@@ -6,7 +6,7 @@ openreview_id: null
 arxiv_categories:
   primary: null
   cross_list: []
-last_audited: '2026-12-02'
+last_audited: '2026-12-14'
 audit_version: 1
 quality_self_review_passed: true
 quality_self_review_version: "2026-10-07-v1"
@@ -44,11 +44,11 @@ sources:
 - "https://aclanthology.org/2026.acl-srw.70.pdf"
 code: null
 implementation: "ゲート学習とキャリブレーションの手順を記述。コードは論文の補足資料で提供されると本文に明記されているが、公開リポジトリのURLは本文で確認できない"
-last_checked: '2026-12-02'
+last_checked: '2026-12-14'
 worker_id: "muse"
-worker_run_key: "20261202-1730-muse-reaudit-r3"
-worker_completed_at: '2026-12-02T17:45:00+09:00'
-reference_main_sha: "ef484114823ed6099f92dadb2d1320b9d2e52991"
+worker_run_key: "muse-reaudit-20261214-1300"
+worker_completed_at: '2026-12-14T13:30:00+09:00'
+reference_main_sha: "3a398f89727813634eff72018bc083cc8f7629f2"
 ---
 
 # Conformal LLM Routing with Distribution-Free Safety Guarantees
@@ -139,3 +139,4 @@ reference_main_sha: "ef484114823ed6099f92dadb2d1320b9d2e52991"
 ## 一次資料
 
 - DOI:10.18653/v1/2026.acl-srw.70、https://doi.org/10.18653/v1/2026.acl-srw.70 。全文はACL Anthologyの公開PDF（https://aclanthology.org/2026.acl-srw.70.pdf 、Proceedings of ACL 2026 Student Research Workshop、791–799ページ）を2026-12-02に再取得して読み、埋め込みモデルや費用単価、実現可能性の数表を含む記述と照合した。
+ 2026-12-14の再監査では同じ公開PDFを再取得し、手法の定義と主要な評価数値を原典と再照合した。

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "bb307636732c21a06ff9c0fd87de42b789075a9d",
+  "base_commit": "71642cb2598d2c446757b4a187f14385c342bc1c",
   "last_full_scan_at": "2026-12-11T04:16:13+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -2776,6 +2776,7 @@
     "2026-2612.16389-trans-kv-geometry-decoupled-dual-regime-streaming-quantization-for-heterogeneous-long-context-kv-caches.json",
     "2026-2612.16478-outlier-preserved-quantization-for-speculative-decoding.json",
     "2026-2612.16928-dual-column-tensor-parallelism-for-moe-inference.json",
+    "2026-2612.17080-loopexit-prefill-early-exit-with-cache-sharing-for-looped-transformers.json",
     "2026-2612.17137-latency-tolerant-integration-of-high-bandwidth-flash-for-capacity-intens.json",
     "2026-2b611e85a822-layer-wise-heterogeneity-guided-heterogeneous-pruning-an-llm-compression-method.json",
     "2026-2bee00e318cb-lodar-layered-optimization-for-distributed-adaptive-llm-routing.json",
@@ -65673,6 +65674,15 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2612.17080": {
+      "order": [
+        "2026-12-14T04:23:22+00:00",
+        "2026-2612.17080-loopexit-prefill-early-exit-with-cache-sharing-for-looped-transformers.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -82441,6 +82451,9 @@
     ],
     "arxiv:2612.04275": [
       "papers/inference/07-kv-cache-optimization-compression/2026-2612.04275-who-should-share-a-scale-correction-aware-token-regrouping-for-multimoda.md"
+    ],
+    "arxiv:2612.17080": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2612.17080-loopexit-prefill-early-exit-with-cache-sharing-for-looped-transformers.md"
     ]
   }
 }
