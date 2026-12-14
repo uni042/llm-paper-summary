@@ -1,0 +1,334 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "antigravity-local",
+  "run_key": "antigravity-20261215-0235-r01::chunk-0001-of-0004",
+  "reference_main_sha": "4e2e3426343bb9cd15e66605943be0d0ce94f8aa",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.18988",
+      "identity_tokens": [
+        "id:arXiv:2612.18988",
+        "url:https://arxiv.org/abs/2612.18988"
+      ],
+      "title": "Looking Without Seeing: Visual Grounding Is Frozen at the Prompt in Vision-Language Models",
+      "reason": "VLM生成時の画像トークンへの注意を遮断してプロンプト段階での視覚情報固定を検証する分析論文であり、視覚KVキャッシュ削減への示唆はあるが独立した推論システム手法の提案はないためborderline。",
+      "source_url": "https://arxiv.org/abs/2612.18988",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T02:35:00+09:00",
+      "last_checked_at": "2026-12-15T02:35:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.18943",
+      "identity_tokens": [
+        "id:arXiv:2612.18943",
+        "url:https://arxiv.org/abs/2612.18943"
+      ],
+      "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
+      "reason": "テキストから画像生成・編集およびRGBA透過生成を統合する画像生成基盤モデルQwen-Image-2.1の論文であり、LLM推論・学習システム基盤の対象外のためunrelated。",
+      "source_url": "https://arxiv.org/abs/2612.18943",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T02:35:00+09:00",
+      "last_checked_at": "2026-12-15T02:35:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.18616",
+      "identity_tokens": [
+        "id:arXiv:2612.18616",
+        "url:https://arxiv.org/abs/2612.18616"
+      ],
+      "title": "Treecode Attention: Multipole Far-Field Approximations for Sub-Linear Long-Context LLM Decoding on GPUs",
+      "reason": "長文脈LLMデコードのメモリ帯域ボトルネックに対し、Barnes-Hut型ツリーコードと多重極展開で連続4段階評価を行うGPU常駐KV注意BIRCH-TCと融合Tritonカーネル（CUDA Graph対応）を提案しており核心対象。",
+      "source_url": "https://arxiv.org/abs/2612.18616",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T02:35:00+09:00",
+      "last_checked_at": "2026-12-15T02:35:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.18394",
+      "identity_tokens": [
+        "id:arXiv:2612.18394",
+        "url:https://arxiv.org/abs/2612.18394"
+      ],
+      "title": "TailKeep: Query-Agnostic Visual KV-Cache Compression via Spectral-Tail Selection",
+      "reason": "VLMの文書ページ処理向けに学習不要・クエリ非依存でValueベクトルエネルギーとスペクトル多様性に基づき視覚KVキャッシュを圧縮し、ブロック単位Metalカーネルを実装するTailKeepを提案しており核心対象。",
+      "source_url": "https://arxiv.org/abs/2612.18394",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T02:35:00+09:00",
+      "last_checked_at": "2026-12-15T02:35:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.18227",
+      "identity_tokens": [
+        "id:arXiv:2612.18227",
+        "url:https://arxiv.org/abs/2612.18227"
+      ],
+      "title": "Separating Weight-Derived and Activation-Dependent Components of Adjacent-Layer KV Dependencies for KV Cache Compression",
+      "reason": "隣接層間のKV依存性を重み由来の静的変換WBTと活性値依存の動的補正CLCへ分離し、極低ビット下でも学習不要で予測的KVキャッシュ圧縮を行うPrismCacheを提案しており核心対象。",
+      "source_url": "https://arxiv.org/abs/2612.18227",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T02:35:00+09:00",
+      "last_checked_at": "2026-12-15T02:35:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.18111",
+      "identity_tokens": [
+        "id:arXiv:2612.18111",
+        "url:https://arxiv.org/abs/2612.18111"
+      ],
+      "title": "Gordian: Cutting the Knot to Upcycle Transformers into Position-Free Long-Context Hybrids",
+      "reason": "学習済みTransformerを事前学習なしで線形注意・SSMハイブリッド（NoLo）へ変換し、RoPE除去とメモリ下限・CARVE層配置により256k文脈でKVキャッシュ3%・3倍高速デコードを達成するGordianを提案しており核心対象。",
+      "source_url": "https://arxiv.org/abs/2612.18111",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T02:35:00+09:00",
+      "last_checked_at": "2026-12-15T02:35:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.18073",
+      "identity_tokens": [
+        "id:arXiv:2612.18073",
+        "url:https://arxiv.org/abs/2612.18073"
+      ],
+      "title": "PivotDraft: Redrafting Beyond the First Tree in Speculative Decoding",
+      "reason": "木構造投機的デコードでBF16検証前に共有KVキャッシュを用いたFP8プロキシで暫定幹を予測・再ドラフトするPivotDraftを提案し、平均受理長16.75-19.57・最大13.07倍の高速化を示しており核心対象。",
+      "source_url": "https://arxiv.org/abs/2612.18073",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T02:35:00+09:00",
+      "last_checked_at": "2026-12-15T02:35:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.18060",
+      "identity_tokens": [
+        "id:arXiv:2612.18060",
+        "url:https://arxiv.org/abs/2612.18060"
+      ],
+      "title": "Downshift: Workload-Adaptive LLM Serving with Dynamic KV Precision",
+      "reason": "バースト負荷時のプリエンプション回避に向け、ネスト化INT8形式と同一CUDA Graph下で動作する混合精度注意カーネルで実行中リクエストのKV精度を動的切替するサービングエンジンDownshiftを提案しており核心対象。",
+      "source_url": "https://arxiv.org/abs/2612.18060",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T02:35:00+09:00",
+      "last_checked_at": "2026-12-15T02:35:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.17946",
+      "identity_tokens": [
+        "id:arXiv:2612.17946",
+        "url:https://arxiv.org/abs/2612.17946"
+      ],
+      "title": "Temporal Dynamics of Semantic Lenia: From Autoregressive Senescence in Large Language Models to Certified Positive-Entropy Invariant Subsystems",
+      "reason": "LLM長文生成時の反復劣化をカオス力学系Lenia型のロジット閉ループ制御で解析する論文であり、推論システム・メモリ・計算最適化ではないためunrelated。",
+      "source_url": "https://arxiv.org/abs/2612.17946",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T02:35:00+09:00",
+      "last_checked_at": "2026-12-15T02:35:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.17856",
+      "identity_tokens": [
+        "id:arXiv:2612.17856",
+        "url:https://arxiv.org/abs/2612.17856"
+      ],
+      "title": "Qwen4-35B-A3B on One H100: A Deployment-Centric Analysis of a Hybrid Linear/Sparse-Attention Mixture-of-Experts Model",
+      "reason": "Gated DeltaNet＋疎注意＋256エキスパートMoE＋ホストメモリ常駐20.5GB n-gram表を持つQwen4-35B-A3Bについて、単一H100 NVL上のvLLM/SGLang/TokenSpeed/llama.cppとMTPの性能・メモリ・電力を実測分析しており核心対象。",
+      "source_url": "https://arxiv.org/abs/2612.17856",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T02:35:00+09:00",
+      "last_checked_at": "2026-12-15T02:35:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.18604",
+      "identity_tokens": [
+        "id:arXiv:2612.18604",
+        "url:https://arxiv.org/abs/2612.18604"
+      ],
+      "title": "How Far Can Draft Trees Go? Establishing and Approaching the Throughput Oracle in Speculative Decoding",
+      "reason": "投機的デコードのドラフト木設計において受理率ではなく実機較正済みの反復遅延を含むスループットOracleをMILPで定式化し、再利用可能な木ポートフォリオ最適化を提案しており核心対象。",
+      "source_url": "https://arxiv.org/abs/2612.18604",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T02:35:00+09:00",
+      "last_checked_at": "2026-12-15T02:35:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.18963",
+      "identity_tokens": [
+        "id:arXiv:2612.18963",
+        "url:https://arxiv.org/abs/2612.18963"
+      ],
+      "title": "Keep the Receipts: A Justification Ledger Helps Open LLMs Approach Frontier Performance on Dialogue Revision",
+      "reason": "対話状態追跡における信念改訂向けに記号的真理維持台帳をLLM出力へ組み合わせる応用研究であり、LLM推論・学習システム基盤の対象外のためunrelated。",
+      "source_url": "https://arxiv.org/abs/2612.18963",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T02:35:00+09:00",
+      "last_checked_at": "2026-12-15T02:35:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.18491",
+      "identity_tokens": [
+        "id:arXiv:2612.18491",
+        "url:https://arxiv.org/abs/2612.18491"
+      ],
+      "title": "Elements to Blocks: Extending RISC-V Vector Memory Operations for Efficient Indexed-Block Accesses",
+      "reason": "文脈的疎性やベクトル量子化を用いるLLM推論で生じるインデックス付きブロックメモリアクセスに対し、RISC-V Vector ISA拡張とブロック対応ロード・ストア機構を提案しており推論ハードウェア基盤としてaccept。",
+      "source_url": "https://arxiv.org/abs/2612.18491",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T02:35:00+09:00",
+      "last_checked_at": "2026-12-15T02:35:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.18163",
+      "identity_tokens": [
+        "id:arXiv:2612.18163",
+        "url:https://arxiv.org/abs/2612.18163"
+      ],
+      "title": "RedRSI-Serve: A Trustworthy, High-Efficiency, and Self-Evolving Multi-Agent RSI System for Production LLM Serving",
+      "reason": "商用LLMサービング向けに演算カーネル・計算グラフ・要求スケジューラ・集合通信を協調最適化し、ハードウェア別経験メモリを用いて安全境界内で自己進化するマルチエージェント基盤RedRSI-Serveを提案しており核心対象。",
+      "source_url": "https://arxiv.org/abs/2612.18163",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T02:35:00+09:00",
+      "last_checked_at": "2026-12-15T02:35:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.18160",
+      "identity_tokens": [
+        "id:arXiv:2612.18160",
+        "url:https://arxiv.org/abs/2612.18160"
+      ],
+      "title": "SurvGL: Dynamic Distributional Forecasting of Remaining Generation Length in Large Language Models",
+      "reason": "LLMサービングの遅延意識スケジューリングやメモリ確保に向け、デコーダ隠れ状態から離散時間ハザードとAR(1)平滑化で残余生成長分布を予測するSurvGLを提案しており核心対象。",
+      "source_url": "https://arxiv.org/abs/2612.18160",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T02:35:00+09:00",
+      "last_checked_at": "2026-12-15T02:35:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.18018",
+      "identity_tokens": [
+        "id:arXiv:2612.18018",
+        "url:https://arxiv.org/abs/2612.18018"
+      ],
+      "title": "No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference",
+      "reason": "PyTorchの学習用forward定義を演算子依存解析により状態管理付き増分実行へ自動変換し、vLLM・SGLang・ネイティブ実行系へコンパイルするモデル非依存推論基盤InferGenを提案しており核心対象。",
+      "source_url": "https://arxiv.org/abs/2612.18018",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T02:35:00+09:00",
+      "last_checked_at": "2026-12-15T02:35:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.17987",
+      "identity_tokens": [
+        "id:arXiv:2612.17987",
+        "url:https://arxiv.org/abs/2612.17987"
+      ],
+      "title": "CallDiff: How Shotgun Tool-Call Parsing Bypasses Whole-Turn Authorization",
+      "reason": "SGLang/vLLM/Ollamaにおけるツール呼出パーサの認可前コール欠落脆弱性を監査するセキュリティ論文（CallDiff）であり、推論・学習効率化のシステム研究ではないためunrelated。",
+      "source_url": "https://arxiv.org/abs/2612.17987",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T02:35:00+09:00",
+      "last_checked_at": "2026-12-15T02:35:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.17776",
+      "identity_tokens": [
+        "id:arXiv:2612.17776",
+        "url:https://arxiv.org/abs/2612.17776"
+      ],
+      "title": "Premix: Towards Optimal Caching for Hybrid LLM Serving",
+      "reason": "線形注意と通常注意を混在するハイブリッドLLMのプレフィックス共有に向け、KVキャッシュと回帰状態の依存・再計算コストをRadixGraphで統合スケジューリングするPremixを提案しており核心対象。",
+      "source_url": "https://arxiv.org/abs/2612.17776",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T02:35:00+09:00",
+      "last_checked_at": "2026-12-15T02:35:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.17774",
+      "identity_tokens": [
+        "id:arXiv:2612.17774",
+        "url:https://arxiv.org/abs/2612.17774"
+      ],
+      "title": "Distilling Tabular Outlier Foundation Models into Efficient Logic Circuits",
+      "reason": "表形式外れ値検知基盤モデルを論理ゲート回路へ蒸留する研究であり、LLM推論・学習システムではないためunrelated。",
+      "source_url": "https://arxiv.org/abs/2612.17774",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T02:35:00+09:00",
+      "last_checked_at": "2026-12-15T02:35:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.17590",
+      "identity_tokens": [
+        "id:arXiv:2612.17590",
+        "url:https://arxiv.org/abs/2612.17590"
+      ],
+      "title": "BRACE: Distortion-Budgeted KV-Cache Communication and Repair for Efficient Multi-Agent LLM Serving",
+      "reason": "マルチエージェントLLMサービングにおけるエージェント間メッセージのKVキャッシュ再利用について、歪み予算モデルに基づきテキスト転送と選択的KV修復を切り替えるBRACEを提案しており核心対象。",
+      "source_url": "https://arxiv.org/abs/2612.17590",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T02:35:00+09:00",
+      "last_checked_at": "2026-12-15T02:35:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "parent_run_key": "antigravity-20261215-0235-r01",
+  "chunk_index": 1,
+  "chunk_count": 4,
+  "source_record_count": 68
+}
