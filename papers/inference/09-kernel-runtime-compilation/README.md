@@ -23,7 +23,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - [06-moe-quantization-compression](../06-moe-quantization-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（444本）
+## 自動生成の論文一覧（445本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/09-kernel-runtime-compilation/)
 
@@ -1681,6 +1681,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2024-04 · [The Feasibility of Implementing Large-Scale Transformers on Multi-FPGA Platforms](2024-2404.16158-the-feasibility-of-implementing-large-scale-transformers-on-multi-fpga-p.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   複数FPGAへ大規模モデルを展開する基盤と自動ツールを整え、I-BERTの符号器を6台のFPGAで実働させ、最新FPGAでの推定では高性能GPUに近い遅延へ届くことを示した、大規模トランスフォーマーのFPGA実装の実現可能性の検証。
+
+- **2024-11 · [QuAKE: Speeding up Model Inference Using Quick and Approximate Kernels for Exponential Non-Linearities](2024-2412.00408-quake-speeding-up-model-inference-using-quick-and-approximate-kernels-fo.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  推論高速化の議論は行列積に集中しがちだが、ソフトマックスやGELU、ロジスティック関数といった指数関数を含む非線形演算も、Transformerでは合計で推論時間の10%以上を占めることが論文の実測で示されている。これらの演算は要素ごとの処理であり、専用アクセラレータを持たない汎用CPUでは標準ライブラリの指数関数計算がそのまま律速になる。
 
 - **2024-07 · [The Solution for the AIGC Inference Performance Optimization Competition](2024-2407.04991-the-solution-for-the-aigc-inference-performance-optimization-competition.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

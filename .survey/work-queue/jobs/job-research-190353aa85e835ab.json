@@ -35,10 +35,15 @@
   "selection_reason": "要旨はTransformer推論計算で大きな割合を占めるSoftmax等の指数非線形をIEEE-754表現の性質で近似する演算子群QuAKEを提案し、専用ハードなしで推論を高速化するためacceptとした。",
   "semantic_scholar_id": "39ef38ac0c1eb8fe94b2edf88bee3108588b8483",
   "source_url": "https://arxiv.org/abs/2412.00408",
-  "status": "ready",
+  "status": "superseded",
   "title": "QuAKE: Speeding up Model Inference Using Quick and Approximate Kernels for Exponential Non-Linearities",
   "type": "research",
   "venue": "International Symposium on Low Power Electronics and Design",
   "workflow_version": 10,
-  "year": 2024
+  "year": 2024,
+  "superseded_at": "2026-12-14T08:18:38+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/09-kernel-runtime-compilation/2024-2412.00408-quake-speeding-up-model-inference-using-quick-and-approximate-kernels-fo.md",
+  "represented_canonical_id": "arXiv:2412.00408",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

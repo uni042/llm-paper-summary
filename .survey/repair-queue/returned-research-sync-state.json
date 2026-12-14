@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "37d6ff366662007d67ce6a9af7776a69c389f5fe",
+  "base_commit": "41db589744c1e4d83bf0d1efa1489fa8e3ac1c89",
   "last_full_scan_at": "2026-12-11T04:16:13+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -364,6 +364,7 @@
     "2024-2411.17773-efficient-multi-modal-large-language-models-via-visual-token-grouping.json",
     "2024-2411.17847-softmap-software-hardware-co-design-for-integer-only-softmax-on-associative-processors.json",
     "2024-2411.18148-a-runtime-adaptive-transformer-neural-network-accelerator-on-fpgas.json",
+    "2024-2412.00408-quake-speeding-up-model-inference-using-quick-and-approximate-kernels-for-exponential-non-linearities.json",
     "2024-2412.01042-truncformer-private-llm-inference-using-only-truncations.json",
     "2024-2412.03214-continual-low-rank-scaled-dot-product-attention.json",
     "2024-2412.03599-cptquant-a-novel-mixed-precision-post-training-quantization-techniques-for-large-language-models.json",
@@ -625,6 +626,7 @@
     "2025-2509.13201-scaling-up-throughput-oriented-llm-inference-applications-on-heterogeneous-opportunistic.json",
     "2025-2509.14199-dense-video-understanding-with-gated-residual-tokenization.json",
     "2025-2509.15148-atts-asynchronous-test-time-scaling-via-conformal-prediction.json",
+    "2025-2509.16443-lightcode-compiling-llm-inference-for-photonic-electronic-systems.json",
     "2025-2509.16686-eg-mla-embedding-gated-multi-head-latent-attention-for-scalable-and-efficient-llms.json",
     "2025-2509.17000-adaptive-overclocking-dynamic-control-of-thinking-path-length-via-real-time-reasoning-signals.json",
     "2025-2509.17072-snipsnap-a-joint-compression-format-and-dataflow-co-optimization-framework-for-e.json",
@@ -65904,6 +65906,24 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2412.00408": {
+      "order": [
+        "2026-12-14T08:16:23+00:00",
+        "2024-2412.00408-quake-speeding-up-model-inference-using-quick-and-approximate-kernels-for-exponential-non-linearities.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2509.16443": {
+      "order": [
+        "2026-12-14T08:16:25+00:00",
+        "2025-2509.16443-lightcode-compiling-llm-inference-for-photonic-electronic-systems.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -82791,6 +82811,12 @@
     ],
     "arxiv:2508.13204": [
       "papers/inference/07-kv-cache-optimization-compression/2025-2508.13204-quickmerge-fast-token-merging-with-autoregressive-prior.md"
+    ],
+    "arxiv:2412.00408": [
+      "papers/inference/09-kernel-runtime-compilation/2024-2412.00408-quake-speeding-up-model-inference-using-quick-and-approximate-kernels-fo.md"
+    ],
+    "arxiv:2509.16443": [
+      "papers/inference/15-inference-simulation-emulation/2025-2509.16443-lightcode-compiling-llm-inference-for-photonic-electronic-systems.md"
     ]
   }
 }

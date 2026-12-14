@@ -23,7 +23,7 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - [09-kernel-runtime-compilation](../09-kernel-runtime-compilation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（177本）
+## 自動生成の論文一覧（179本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/15-inference-simulation-emulation/)
 
@@ -588,6 +588,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
   実装：✓ ・ リポジトリ内被引用：0  
   大規模言語モデルの推論基盤では、負荷に応じてモデル全体の複製を増減することが一般的である。各演算子に異なる複製数、バッチ、並列度を割り当て、最後にGPUへ配置する。
 
+- **2025-11 · [CAMformer: Associative Memory is All You Need](2025-2511.19740-camformer-associative-memory-is-all-you-need.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  Transformerの注意機構は、クエリとキーの全ペアについて類似度を計算するため、計算量が系列長の二乗で増え、スコア計算のためのデータ移動がエネルギー消費の大きな部分を占める。
+
 - **2025-11 · [A Deployment-Aware Framework for Carbon- and Water-Efficient LLM Serving](2025-e7e57b78f540-a-deployment-aware-framework-for-carbon-and-water-efficient-llm-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   包括的な測定境界での炭素と水の同時会計と、5分窓ごとのMILPによる地域・バッチ・段階別配置・トークン長のSLO制約付き最適化を組み合わせ、シミュレーションでエネルギー約58パーセント、水約60パーセント、CO2約79パーセントの削減を示す枠組み。
@@ -599,6 +603,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2025-09 · [SAIL: SRAM-Accelerated LLM Inference System with Lookup-Table-based GEMV](2025-2509.25853-sail-sram-accelerated-llm-inference-system-with-lookup-table-based-gemv.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   SAIL（SRAM-Accelerated Inference of LLMs）は、量子化されたLLMをCPUベースのサーバで効率的に推論するため、CPUのLast-Level Cache（LLC）の各sliceの近傍に演算可能なSRAM（C-SRAM）を追加し…
+
+- **2025-09 · [LightCode: Compiling LLM Inference for Photonic-Electronic Systems](2025-2509.16443-lightcode-compiling-llm-inference-for-photonic-electronic-systems.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  大規模言語モデルの推論では、計算時間とエネルギーの95%以上が密な行列演算に費やされる。したがって現実的な構成は、線形部分をPTUへ、残りをGPUへ置くハイブリッド実行であり、その性能は「どの演算をどちらへ置くか」の割り当てで決まる。
 
 - **2025-08 · [Attention as Conditioning: What Classical Learning Theory Predicts About Linear Transformers](2025-2508.08289-attention-as-conditioning-what-classical-learning-theory-predicts-about-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
