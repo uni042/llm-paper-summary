@@ -1,5 +1,5 @@
 ---
-canonical_id: "DOI:10.1145/3721146.3721941"
+canonical_id: DOI:10.1145/3721146.3721941
 arxiv_id: null
 doi: 10.1145/3721146.3721941
 openreview_id: null
@@ -9,7 +9,7 @@ arxiv_categories:
 last_audited: '2026-12-14'
 audit_version: 1
 quality_self_review_passed: true
-quality_self_review_version: "2026-10-07-v1"
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 7689
 quality_method_chars: 2650
 quality_evaluation_chars: 2184
@@ -19,13 +19,116 @@ bottlenecks: []
 hardware_details: null
 quality_effect: null
 evidence_locations: []
-references: ["arXiv:2005.11401", "arXiv:2009.03300", "arXiv:2311.05232", "arXiv:2407.21783", "doi:10.1038/s41586-024-07930-y", "doi:10.1162/tacl_a_00667"]
-references_checked_at: '2026-11-30'
-references_source: primary-reference-section
+references:
+- canonical_id: DOI:10.1162/tacl_a_00667
+  doi: 10.1162/tacl_a_00667
+- canonical_id: DOI:10.1145/88636.87848
+  doi: 10.1145/88636.87848
+- canonical_id: DOI:10.1145/1277741.1277775
+  doi: 10.1145/1277741.1277775
+- canonical_id: arXiv:2412.15605
+  arxiv_id: '2412.15605'
+- canonical_id: DOI:10.1145/509907.509965
+  doi: 10.1145/509907.509965
+- canonical_id: DOI:10.1145/1559795.1559815
+  doi: 10.1145/1559795.1559815
+- canonical_id: DOI:10.1007/978-981-97-9255-9_26
+  doi: 10.1007/978-981-97-9255-9_26
+- canonical_id: arXiv:2401.08281
+  arxiv_id: '2401.08281'
+- canonical_id: arXiv:2407.21783
+  arxiv_id: '2407.21783'
+- canonical_id: DOI:10.1145/1458469.1458473
+  doi: 10.1145/1458469.1458473
+- canonical_id: DOI:10.1016/j.ipm.2010.12.006
+  doi: 10.1016/j.ipm.2010.12.006
+- canonical_id: DOI:10.1145/3578519
+  doi: 10.1145/3578519
+- canonical_id: arXiv:2311.04934
+  doi: 10.48550/arxiv.2311.04934
+- canonical_id: arXiv:2009.03300
+  arxiv_id: '2009.03300'
+- canonical_id: arXiv:2410.15332
+  arxiv_id: '2410.15332'
+- canonical_id: arXiv:2311.05232
+  arxiv_id: '2311.05232'
+  doi: 10.1145/3703155
+- canonical_id: arXiv:2310.06271
+  arxiv_id: '2310.06271'
+  doi: 10.18653/v1/2023.findings-emnlp.123
+- canonical_id: DOI:10.1145/3695053.3731093
+  doi: 10.1145/3695053.3731093
+- canonical_id: arXiv:2403.05676
+  arxiv_id: '2403.05676'
+- canonical_id: arXiv:2404.12457
+  arxiv_id: '2404.12457'
+- canonical_id: arXiv:2307.00589
+  arxiv_id: '2307.00589'
+  doi: 10.1093/bioinformatics/btad651
+- canonical_id: DOI:10.1109/tpami.2010.57
+  doi: 10.1109/tpami.2010.57
+- canonical_id: arXiv:2001.08361
+  arxiv_id: '2001.08361'
+- canonical_id: DOI:10.18653/v1/2020.emnlp-main.550
+  doi: 10.18653/v1/2020.emnlp-main.550
+- canonical_id: arXiv:2405.05581
+  arxiv_id: '2405.05581'
+  doi: 10.1145/3630106.3662681
+- canonical_id: arXiv:2005.11401
+  arxiv_id: '2005.11401'
+- canonical_id: arXiv:2410.07590
+  arxiv_id: '2410.07590'
+- canonical_id: DOI:10.1145/3459637.3482156
+  doi: 10.1145/3459637.3482156
+- canonical_id: arXiv:1603.09320
+  arxiv_id: '1603.09320'
+  doi: 10.1109/tpami.2018.2889473
+- canonical_id: DOI:10.1109/access.2024.3489620
+  doi: 10.1109/access.2024.3489620
+- canonical_id: arXiv:2310.14021
+  arxiv_id: '2310.14021'
+  doi: 10.1007/s00778-024-00864-x
+- canonical_id: DOI:10.1145/1526709.1526769
+  doi: 10.1145/1526709.1526769
+- canonical_id: DOI:10.1145/3669940.3707264
+  doi: 10.1145/3669940.3707264
+- canonical_id: arXiv:2412.10543
+  arxiv_id: '2412.10543'
+- canonical_id: arXiv:2411.05276
+  arxiv_id: '2411.05276'
+- canonical_id: DOI:10.1145/3616855.3635737
+  doi: 10.1145/3616855.3635737
+- canonical_id: DOI:10.1109/tnet.2022.3187044
+  doi: 10.1109/tnet.2022.3187044
+- canonical_id: DOI:10.1017/nlp.2024.53
+  doi: 10.1017/nlp.2024.53
+- canonical_id: DOI:10.1109/jsac.2018.2844983
+  doi: 10.1109/jsac.2018.2844983
+- canonical_id: arXiv:2412.11854
+  arxiv_id: '2412.11854'
+- canonical_id: arXiv:1404.1100
+  arxiv_id: '1404.1100'
+- canonical_id: DOI:10.1002/1097-4571(2000)9999:9999
+  doi: 10.1002/1097-4571(2000)9999:9999
+- canonical_id: arXiv:2407.00023
+  arxiv_id: '2407.00023'
+- canonical_id: DOI:10.1145/1277741.1277770
+  doi: 10.1145/1277741.1277770
+- canonical_id: arXiv:2407.08223
+  arxiv_id: '2407.08223'
+  openreview_id: xgQfWbV6Ey
+- canonical_id: DOI:10.18653/v1/2024.findings-acl.372
+  doi: 10.18653/v1/2024.findings-acl.372
+- canonical_id: DOI:10.1038/s41586-024-07930-y
+  doi: 10.1038/s41586-024-07930-y
+- canonical_id: arXiv:2405.16178
+  arxiv_id: '2405.16178'
+references_checked_at: '2026-12-14'
+references_source: arxiv-html-reference-section
 references_total: 57
-title: "Leveraging Approximate Caching for Faster Retrieval-Augmented Generation"
-summary: "ベクトルデータベースへの近傍検索は、検索拡張生成（RAG）の応答時間を押し上げる主要因の一つである。本論文のProximityは、利用者の質問には偏りと局所性があり、似た質問には同じ文書集合が役立つという観測を、近似キー値キャッシュとして実装したものである。キーは過去の質問の埋め込み、値はそのときに取得した上位文書の添字集合であり、新しい質問の埋め込みとの距離が類似許容度τ以内にあれば、データベースを引かずに過去の結果を返す。走査範囲をランダム超平面による局所性鋭敏ハッシュ（LSH）のバケット内へ絞る版では、キャッシュ照会時間がエントリ数によらず約4.8マイクロ秒で一定に保たれる。Zipf分布の偏りを持つ医療系ワークロード（MedRAG-Zipf）では、LSH版がデータベース呼出しを77.2%減らし、文書検索遅延も72.5%下げながら、データベース再現率とテスト精度を維持した。実検索ログ約520万件のTripClickでも、照会の約半分を再現率ほぼ100%でキャッシュから返せている。"
-list_summary: "質問埋め込み同士の近さで過去の検索結果を使い回すRAG向け近似キャッシュProximity。ランダム超平面ハッシュで照会時間を約4.8マイクロ秒の一定値に抑え、偏りのある医療質問ではデータベース呼出しを77.2%、検索遅延を72.5%削減し、実検索ログでも約半分の照会を再現率ほぼ100%で処理した。"
+title: Leveraging Approximate Caching for Faster Retrieval-Augmented Generation
+summary: ベクトルデータベースへの近傍検索は、検索拡張生成（RAG）の応答時間を押し上げる主要因の一つである。本論文のProximityは、利用者の質問には偏りと局所性があり、似た質問には同じ文書集合が役立つという観測を、近似キー値キャッシュとして実装したものである。キーは過去の質問の埋め込み、値はそのときに取得した上位文書の添字集合であり、新しい質問の埋め込みとの距離が類似許容度τ以内にあれば、データベースを引かずに過去の結果を返す。走査範囲をランダム超平面による局所性鋭敏ハッシュ（LSH）のバケット内へ絞る版では、キャッシュ照会時間がエントリ数によらず約4.8マイクロ秒で一定に保たれる。Zipf分布の偏りを持つ医療系ワークロード（MedRAG-Zipf）では、LSH版がデータベース呼出しを77.2%減らし、文書検索遅延も72.5%下げながら、データベース再現率とテスト精度を維持した。実検索ログ約520万件のTripClickでも、照会の約半分を再現率ほぼ100%でキャッシュから返せている。
+list_summary: 質問埋め込み同士の近さで過去の検索結果を使い回すRAG向け近似キャッシュProximity。ランダム超平面ハッシュで照会時間を約4.8マイクロ秒の一定値に抑え、偏りのある医療質問ではデータベース呼出しを77.2%、検索遅延を72.5%削減し、実検索ログでも約半分の照会を再現率ほぼ100%で処理した。
 authors:
 - Shai Bergman
 - Anne-Marie Kermarrec
@@ -34,27 +137,27 @@ authors:
 - Mathis Randl
 - Martijn de Vos
 - Ji Zhang
-authors_affiliations: ""
+authors_affiliations: ''
 published: '2025-03-30'
-publication: "EuroMLSys"
-publication_type: "Workshop"
+publication: EuroMLSys
+publication_type: Workshop
 publication_status: Published
-lineage: ""
+lineage: ''
 topics: []
-importance: ""
-hardware_evaluation: ""
-source: "https://doi.org/10.1145/3721146.3721941"
+importance: ''
+hardware_evaluation: ''
+source: https://doi.org/10.1145/3721146.3721941
 sources:
-- "https://doi.org/10.1145/3721146.3721941"
-- "https://infoscience.epfl.ch/bitstreams/00310261-edf6-476f-96b8-21851511555d/download"
-- "https://arxiv.org/html/2503.05530"
-code: "https://github.com/sacs-epfl/proximity"
-implementation: "Rust実装を公開。SIMD命令で距離計算を高速化し、フラット版とLSH版の2構成を持つ。PyO3とMaturinによるPythonバインディングも用意されている"
+- https://doi.org/10.1145/3721146.3721941
+- https://infoscience.epfl.ch/bitstreams/00310261-edf6-476f-96b8-21851511555d/download
+- https://arxiv.org/html/2503.05530
+code: https://github.com/sacs-epfl/proximity
+implementation: Rust実装を公開。SIMD命令で距離計算を高速化し、フラット版とLSH版の2構成を持つ。PyO3とMaturinによるPythonバインディングも用意されている
 last_checked: 2026-12-14
-worker_id: "muse"
-worker_run_key: "muse-reaudit-20261214-1300"
+worker_id: muse
+worker_run_key: muse-reaudit-20261214-1300
 worker_completed_at: '2026-12-14T13:30:00+09:00'
-reference_main_sha: "3a398f89727813634eff72018bc083cc8f7629f2"
+reference_main_sha: 3a398f89727813634eff72018bc083cc8f7629f2
 ---
 
 # Leveraging Approximate Caching for Faster Retrieval-Augmented Generation
