@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-36fc1c094f945314-border-001",
+  "operation": "mark_borderline",
+  "canonical_id": "DOI:10.1117/12.3114918",
+  "reason": "OpenAlexではoa_status=closedでbest_oa_locationはなくlocationsはDOIランディングのみ、Semantic ScholarのopenAccessPdfも空（CLOSED）だった。要旨上は、長文脈LLMのプリフィル計算量とデコード時のKVキャッシュ占有に対し、スパース注意と非重要KVキャッシュの破棄を組み合わせるFlexInferという推論システムへの直接貢献が見込まれるが、一次全文が取得できないためResearch化の根拠が作れず、取得不可を理由にborderlineとして記録する。DeepDyveでは要旨と有料アクセス案内のみで公開全文はなかった。なおMLSys 2025の同名FlexInferは別論文であり混同しない。",
+  "title": "FlexInfer: a high-performance inference system for long-context large language models",
+  "identity_tokens": [
+    "DOI:10.1117/12.3114918",
+    "https://doi.org/10.1117/12.3114918"
+  ],
+  "linked_from": [],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-36fc1c094f94",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}
