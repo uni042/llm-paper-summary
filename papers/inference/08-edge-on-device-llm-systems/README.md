@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（208本）
+## 自動生成の論文一覧（210本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -494,6 +494,10 @@
   実装：[✓](https://github.com/omegacoleman/tokenizers_peek2) ・ リポジトリ内被引用：0  
   ｃｌ１００ｋ系の事前分割を、先頭２文字の７カテゴリ化と７×７分岐決定表の１回参照へ置き換えて正規表現を排除し、線形時間・定数メモリでバグ互換の分割を保ったまま事前分割単体を最大２．４８倍、符号化全体を最大１．１４倍高速化した。
 
+- **2026-01 · [EdgeFormer: Latency-Aware Collaborative Multi-Head Attention of Transformer Inference in Edge Networks](2026-b7d0d144f4ff-edgeformer-latency-aware-collaborative-multi-head-attention-of-transform.md)**  
+  実装：[✓](https://github.com/yymmine/EdgeFormer) ・ リポジトリ内被引用：0  
+  複数台へモデルを分けて載せる従来の分割は静的で、計算機ごとの負荷や資源の変動に追随できず、注意機構についても、意味的に重要なヘッドと冗長なヘッドを区別せず一律に扱っていた。
+
 - **2026-01 · [Advancing Model Refinement: Muon-Optimized Distillation and Quantization for LLM Deployment](2026-2601.09865-advancing-model-refinement-muon-optimized-distillation-and-quantization-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   合成データ、蒸留、LoRA、ハイパーパラメータ最適化、GPTQ量子化を束ねたエッジ配備パイプラインと最適化器比較の検証を提示したが、第2版の著者訂正で中核の精度知見が実験基盤の不備により無効と明示された論文。信頼できるのはメモリと遅延の実測のみである。
@@ -807,6 +811,10 @@
 - **2023-04 · [SwiftTron: An Efficient Hardware Accelerator for Quantized Transformers](2023-2304.03986-swifttron-an-efficient-hardware-accelerator-for-quantized-transformers.md)**  
   実装：[✓](https://github.com/albertomarchisio/SwiftTron) ・ リポジトリ内被引用：1  
   量子化トランスフォーマーの全演算を、再量子化ユニットと整数近似の非線形演算ユニットで浮動小数点へ戻さず実行する専用ASICで、RoBERTa-baseをGPU比3.81倍で実行する設計。
+
+- **2023-11 · [Enabling ImageNet-Scale Deep Learning on MCUs for Accurate and Efficient Inference](2023-8275eff6666e-enabling-imagenet-scale-deep-learning-on-mcus-for-accurate-and-efficient.md)**  
+  実装：[✓](https://github.com/sulaimansadiq/TinyOps) ・ リポジトリ内被引用：0  
+  この級の計算機で深層学習を動かす従来のやり方は、内部メモリに収まる範囲でモデルの幅（チャネル数の倍率）と入力解像度を絞ることだった。本論文はまず、この内部メモリ設計空間で作られたモデルが、精度が低いだけでなく遅延も大きいことを実測で示す。
 
 - **2023-10 · [Accelerating Transformers with Fourier-Based Attention for Efficient On-Device Inference](2023-575025139803-accelerating-transformers-with-fourier-based-attention-for-efficient-on-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

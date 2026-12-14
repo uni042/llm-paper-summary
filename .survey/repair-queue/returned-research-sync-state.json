@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "e98d81d72817ed700e2ca2c8aed489c326838b76",
+  "base_commit": "35f548a921e9856dfc93a998d3ee6a56028a7118",
   "last_full_scan_at": "2026-12-11T04:16:13+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -222,6 +222,7 @@
     "2023-4ae69342b457-aspen-breaking-operator-barriers-for-efficient-parallelization-of-deep-neural-networks.json",
     "2023-575025139803-accelerating-transformers-with-fourier-based-attention-for-efficient-on-device-inference.json",
     "2023-91c3a657429f-improving-throughput-oriented-generative-inference-with-cpus.json",
+    "2023-c61edccd1967-wattwiser-power-resource-efficient-scheduling-for-multi-model-multi-gpu-inference-servers.json",
     "2023-dfdf93e19be2-improving-computation-and-memory-efficiency-for-real-world-transformer-inference-on-gpus.json",
     "2024-008c56d1c4fa-navigator-a-decentralized-scheduler-for-latency-sensitive-ai-workflows.json",
     "2024-0f63b674eee9-arlo-serving-transformer-based-language-models-with-dynamic-input-lengths.json",
@@ -395,12 +396,15 @@
     "2024-26667446fd09-cmn-a-co-designed-neural-architecture-search-for-efficient-computing-in-memory-based-mixture-of-experts.json",
     "2024-41bad074b1b0-xinference-making-large-model-serving-easy.json",
     "2024-468b43887ef3-how-speculative-can-speculative-decoding-be.json",
+    "2024-514f83264c8b-dynamic-memory-compression-retrofitting-llms-for-accelerated-inference.json",
+    "2024-8275eff6666e-enabling-imagenet-scale-deep-learning-on-mcus-for-accurate-and-efficient-inference.json",
     "2024-8be7c3fc01e1-low-rank-approximation-for-sparse-attention-in-multi-modal-llms.json",
     "2024-975923784296-model-selection-for-latency-critical-inference-serving.json",
     "2024-98ba30692c49-easter-learning-to-split-transformers-at-the-edge-robustly.json",
     "2024-b333410eff96-dynamic-layer-skipping-for-large-language-models-on-natural-language-understanding-tasks-and-machine-translation-using-r.json",
     "2024-ce454f0d0a1b-on-the-way-to-lossless-compression-of-language-transformers-exploring-cross-domain-properties-of-quantization.json",
     "2024-d6194162ff96-pim-gpt-a-hybrid-process-in-memory-accelerator-for-autoregressive-transformers.json",
+    "2024-e4b0335ef265-large-language-model-cascades-with-mixture-of-thought-representations-for-cost-efficient-reasoning.json",
     "2024-e4d953294da1-car-an-efficient-kv-cache-reuse-system-for-large-language-model-inference.json",
     "2024-eb42e131b236-breaking-relu-barrier-generalized-moefication-for-dense-pretrained-model.json",
     "2024-eb42e131b236-breaking-relu-barrier-generalized-moefication-for-dense-pretrained-models.json",
@@ -2847,6 +2851,7 @@
     "2026-3ed3adea8daf-efficient-vlm-inference-system-with-lora-adapters-at-the-edge.json",
     "2026-43a5561dce36-mindfusion-communication-efficient-mobile-cloud-orchestration-for-mllms.json",
     "2026-4649933e480b-sparta-sparse-parallel-architecture-for-real-time-threat-analysis-for-lightweight-edge-network-defense.json",
+    "2026-4a7e96134b89-semirouter-sparse-data-enhanced-routing-for-adaptive-multi-llm-system.json",
     "2026-4affd4cfa548-inference-time-compute-allocation-in-llms-dynamic-depth-and-token-selection-for-efficient-problem-solving.json",
     "2026-4fa7ab93c4a9-simserving-native-execution-simulation-for-evolution-resilient-llm-serving-configuration-tuning.json",
     "2026-5223769ccd56-tensor-program-superoptimization-through-cost-guided-symbolic-program-synthesis.json",
@@ -2887,6 +2892,7 @@
     "2026-add82f68fe68-design-and-verification-of-a-query-aware-external-memory-pipeline-for-small-language-models.json",
     "2026-b05762d80b35-gradient-enhancement-task-aware-post-training-quantization.json",
     "2026-b23c92ad0cfd-sieveserve-adaptive-visual-token-pruning-for-reliable-and-efficient-multimodal-llm-inference.json",
+    "2026-b7d0d144f4ff-edgeformer-latency-aware-collaborative-multi-head-attention-of-transformer-inference-in-edge-networks.json",
     "2026-b998fcf375b2-ojbkq-objective-joint-babai-klein-based-quantization.json",
     "2026-b9ab191b4bfd-enabling-large-model-inference-in-dynamic-and-heterogeneous-mobile-robots-by-incorporating-collaborative-inference-and-m.json",
     "2026-baa8c94320d2-moprune-scene-guided-motion-aware-token-pruning-for-efficient-video-large-language-models.json",
@@ -10050,10 +10056,10 @@
     },
     "SemanticScholar:0c3001da91dd77f7b906026bd6f5c4b44a1ec575": {
       "order": [
-        "2026-12-08T11:26:23+00:00",
-        "0000-514f83264c8b-edinburgh-research-explorer-dynamic-memory-compression-retrofitting-llms-for-accelerated-inference.json"
+        "2026-12-14T18:19:15+00:00",
+        "2024-514f83264c8b-dynamic-memory-compression-retrofitting-llms-for-accelerated-inference.json"
       ],
-      "status": "already_represented",
+      "status": "imported",
       "result": null,
       "return_count": 0
     },
@@ -66297,6 +66303,42 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "DOI:10.1145/3634769.3634807": {
+      "order": [
+        "2026-12-14T18:19:09+00:00",
+        "2023-c61edccd1967-wattwiser-power-resource-efficient-scheduling-for-multi-model-multi-gpu-inference-servers.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "DOI:10.1109/JIOT.2023.3331654": {
+      "order": [
+        "2026-12-14T18:19:19+00:00",
+        "2024-8275eff6666e-enabling-imagenet-scale-deep-learning-on-mcus-for-accurate-and-efficient-inference.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "DOI:10.18653/v1/2026.eacl-long.228": {
+      "order": [
+        "2026-12-14T18:19:25+00:00",
+        "2026-4a7e96134b89-semirouter-sparse-data-enhanced-routing-for-adaptive-multi-llm-system.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "DOI:10.18653/v1/2026.acl-long.2007": {
+      "order": [
+        "2026-12-14T18:19:28+00:00",
+        "2026-b7d0d144f4ff-edgeformer-latency-aware-collaborative-multi-head-attention-of-transformer-inference-in-edge-networks.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -83353,6 +83395,21 @@
     "doi:10.64552/wipiec.v12i2.144": [
       "papers/inference/09-kernel-runtime-compilation/2026-c300f4bcbb0a-a-compiler-aware-framework-for-partitioned-neural-network-inference-on-f.md",
       "papers/inference/09-kernel-runtime-compilation/2026-c300f4bcbb0a-a-compiler-aware-framework-for-partitioned-neural-network-inference-on-f.md"
+    ],
+    "doi:10.1145/3634769.3634807": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2023-c61edccd1967-wattwiser-power-resource-efficient-scheduling-for-multi-model-multi-gpu-.md"
+    ],
+    "semanticscholar:0c3001da91dd77f7b906026bd6f5c4b44a1ec575": [
+      "papers/inference/07-kv-cache-optimization-compression/2024-2403.09636-dynamic-memory-compression-retrofitting-llms-for-accelerated-inference.md"
+    ],
+    "doi:10.1109/jiot.2023.3331654": [
+      "papers/inference/08-edge-on-device-llm-systems/2023-8275eff6666e-enabling-imagenet-scale-deep-learning-on-mcus-for-accurate-and-efficient.md"
+    ],
+    "doi:10.18653/v1/2026.eacl-long.228": [
+      "papers/inference/99-other-inference-systems/2026-4a7e96134b89-semirouter-sparse-data-enhanced-routing-for-adaptive-multi-llm-system.md"
+    ],
+    "doi:10.18653/v1/2026.acl-long.2007": [
+      "papers/inference/08-edge-on-device-llm-systems/2026-b7d0d144f4ff-edgeformer-latency-aware-collaborative-multi-head-attention-of-transform.md"
     ]
   }
 }

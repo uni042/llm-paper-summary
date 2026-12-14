@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（1075本）
+## 自動生成の論文一覧（1076本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -1913,6 +1913,10 @@
 - **2026-03 · [SMIDT: High-Performance Inference Framework for MoE Models with Dynamic Top-K Routing](2026-54f7280fdcf0-smidt-high-performance-inference-framework-for-moe-models-with-dynamic-t.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   動的Top-Kルーティングで層ごとに変わるMoEの計算量を、モジュール単位のパイプライン分割、余剰メモリを使うエキスパート複製DPMoE、二分探索と動的計画法による並列構成の自動探索で均し、手作業調整比で最大3.13倍のスループットを得たMoE推論フレームワークSMIDT。
+
+- **2026-03 · [SEMIROUTER: Sparse-Data Enhanced Routing for Adaptive Multi-LLM System](2026-4a7e96134b89-semirouter-sparse-data-enhanced-routing-for-adaptive-multi-llm-system.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  本手法は、ルータを「アンカーモデル用に完全データで学習して凍結するバックボーン」と「新規モデル用に疎なデータだけで学習する小さなアダプタ（Rアダプタ）」に分けることで、この2つを同時に解く。Rアダプタの学習可能パラメータは変種により2.07M〜2.53Mで、バックボーン全体（109.6M）の約2%しかない。
 
 - **2026-03 · [Seeing to Ground: Visual Attention for Hallucination-Resilient MDLLMs](2026-2603.25711-seeing-to-ground-visual-attention-for-hallucination-resilient-mdllms.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -3981,7 +3985,7 @@
   キー・値ブロックをリング転送しながらブロック注意計算を重畳し、系列長に依存しない活性化メモリで最大文脈長をデバイス数に比例して拡張する分散注意方式。
 
 - **2023-04 · [Learning to Compress Prompts with Gist Tokens](2023-2304.08467-learning-to-compress-prompts-with-gist-tokens.md)**  
-  実装：[✓](https://github.com/jayelm/gisting) ・ リポジトリ内被引用：128  
+  実装：[✓](https://github.com/jayelm/gisting) ・ リポジトリ内被引用：127  
   指示の鍵・値状態をそのままキャッシュすれば再計算は減るものの、保持する状態の長さは指示トークン数に比例する。Jesse Muらの研究は、指示の意味を短い要旨トークン（gist トークン）の内部状態へ集約し、後続の異なる入力に再利用する「要旨化（gisting）」を提案する。
 
 - **2023-07 · [In-context Autoencoder for Context Compression in a Large Language Model](2023-2307.06945-in-context-autoencoder-for-context-compression-in-a-large-language-model.md)**  

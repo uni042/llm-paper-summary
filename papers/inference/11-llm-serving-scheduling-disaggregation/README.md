@@ -3,7 +3,7 @@
 複数requestを複数GPU / nodeで処理するLLM servingについて、request順、batch、prefill / decodeのGPU配分、KV再利用・転送、request移動などを調整し、latencyとresource効率を改善する研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（801本）
+## 自動生成の論文一覧（802本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/11-llm-serving-scheduling-disaggregation/)
 
@@ -2970,6 +2970,10 @@
   実装：✓ ・ リポジトリ内被引用：2  
   MoE層内部で複数のFFNエキスパートをtop-k選択する方式とは異なり、リクエスト全体を一つの独立したLLMへルーティングする。評価には8基のNVIDIA H100（各80GB）を搭載したDGX H100を用い、Llama 3 70Bと8Bの量子化・非量子化構成を比較する。
 
+- **2024-02 · [LoraRetriever: Input-Aware LoRA Retrieval and Composition for Mixed Tasks in the Wild](2024-2402.09997-loraretriever-input-aware-lora-retrieval-and-composition-for-mixed-tasks.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  動的に増減するLoRAプールから入力プロンプトに応じて上位k個のLoRAを指示付き埋め込み検索器で動的に選択し、Mixture/融合統合とLoRAマッピング行列による異種バッチ一括推論で混在タスクの精度とスループットを両立するLoraRetriever。
+
 - **2024-10 · [DARE the Extreme: Revisiting Delta-Parameter Pruning For Fine-Tuned Models](2024-2410.09344-dare-the-extreme-revisiting-delta-parameter-pruning-for-fine-tuned-model.md)**  
   実装：[✓](https://github.com/vengdeng/DAREx.git) ・ リポジトリ内被引用：1  
   差分パラメータ剪定DAREの極限崩壊原因を活性化変化の高確率上界から解明し、再スケーリング緩和(DAREx-q)と差分正則化最適化(AdamR/DAREx-L2)および重要度剪定併用で99%剪定下でも性能を維持した研究。
@@ -2985,10 +2989,6 @@
 - **2024-06 · [PrivacyRestore: Privacy-Preserving Inference in Large Language Models via Privacy Removal and Restoration](2024-2406.01394-privacyrestore-privacy-preserving-inference-in-large-language-models-via.md)**  
   実装：[✓](https://github.com/wjw136/PrivacyRestore) ・ リポジトリ内被引用：1  
   クライアントで機微スパンを削除し単一ノイズ付きメタベクトル経由でサーバの共通上位K注意ヘッドをステアリング復元することで定数プライバシー予算2εと元速度の64〜78%を両立するPrivacyRestore。
-
-- **2024-02 · [LoraRetriever: Input-Aware LoRA Retrieval and Composition for Mixed Tasks in the Wild](2024-2402.09997-loraretriever-input-aware-lora-retrieval-and-composition-for-mixed-tasks.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  動的に増減するLoRAプールから入力プロンプトに応じて上位k個のLoRAを指示付き埋め込み検索器で動的に選択し、Mixture/融合統合とLoRAマッピング行列による異種バッチ一括推論で混在タスクの精度とスループットを両立するLoraRetriever。
 
 - **2024-11 · [Xinference: Making Large Model Serving Easy](2024-41bad074b1b0-xinference-making-large-model-serving-easy.md)**  
   実装：[✓](https://github.com/xorbitsai/inference) ・ リポジトリ内被引用：0  
@@ -3065,7 +3065,7 @@
 ### 4年前（2023-01〜2023-12）
 
 - **2023-09 · [Efficient Memory Management for Large Language Model Serving with PagedAttention](2023-2309.06180-vllm-pagedattention-efficient-memory-management.md)**  
-  実装：[✓](https://github.com/vllm-project/vllm) ・ リポジトリ内被引用：2288  
+  実装：[✓](https://github.com/vllm-project/vllm) ・ リポジトリ内被引用：2287  
   vLLMは、要求ごとに大きな連続領域を予約していたKVキャッシュを固定長ブロックへ分解し、論理的な並びとGPU上の物理配置を分離する。必要なブロックだけ動的に割り当て、同じ接頭辞のKVを共有することで、限られたGPUメモリへより多くの要求を同時に載せる。
 
 - **2023-12 · [SGLang: Efficient Execution of Structured Language Model Programs](2023-2312.07104-sglang-efficient-execution-structured-language-model-programs.md)**  
@@ -3152,6 +3152,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   各段は推論や分類を時間制約のもとで実行するが、どのモデルやデータベースへアクセスするかはトリガーイベントの内容で変わる。本論文のアフィニティグルーピングは、この相関を開発者が表明できるようにする機構である。
 
+- **2023-10 · [WattWiser: Power & Resource-Efficient Scheduling for Multi-Model Multi-GPU Inference Servers](2023-c61edccd1967-wattwiser-power-resource-efficient-scheduling-for-multi-model-multi-gpu-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  クラウドの推論サーバは、複数のモデルを同時に載せ、各モデルへ専用のGPU集合を割り当てて運用されることが多い。第一に、各モデルの毎秒リクエスト数（リクエスト per second; RPS）を1秒間隔で監視し、その負荷を捌ける最小のGPU集合だけを稼働させ、余ったGPUを止める動的割当を行う。
+
 - **2023-10 · [CoFRIS: Coordinated Frequency and Resource Scaling for GPU Inference Servers](2023-3a8afdfe7b84-cofris-coordinated-frequency-and-resource-scaling-for-gpu-inference-serv.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   GPU推論サーバの遅延スラックを、周波数スケーリングとCU資源スケーリングの協調で電力削減へ変えるCoFRIS。RPSごとの最適構成表を実行時に参照し、MI50実機と電力モデルで平均電力28%削減（無対策比）を示した。
@@ -3171,7 +3175,7 @@
   出力トークンを1個生成するたびにスケジューラへ制御を戻し、終わった要求を外して新着要求を追加する。さらに、長さの違う要求を同じバッチで処理できるよう、注意機構だけを要求ごとに分け、それ以外の演算はトークン単位でまとめて実行する分散LLMサービングシステム。
 
 - **2022-11 · [Efficiently Scaling Transformer Inference](2022-2211.05102-efficiently-scaling-transformer-inference.md)**  
-  実装：✓ ・ リポジトリ内被引用：377  
+  実装：✓ ・ リポジトリ内被引用：376  
   TPU v4上の大規模Transformer推論を通信・メモリ・計算モデルから設計し、2D重み固定/重み収集の切替とバッチ分割MQAで540B級の低遅延・高MFU・長文脈を両立する。
 
 - **2022-04 · [Accelerating Attention through Gradient-Based Learned Runtime Pruning](2022-2204.03227-accelerating-attention-through-gradient-based-learned-runtime-pruning.md)**  
@@ -3209,7 +3213,7 @@
   論文は分散学習を二つの問題に分解する。OneFlowはコンパイラと実行系を一体で設計し、これらを明示的に扱う。
 
 - **2021-09 · [Multi-model Machine Learning Inference Serving with GPU Spatial Partitioning](2021-2109.01611-multi-model-machine-learning-inference-serving-with-gpu-spatial-partitio.md)**  
-  実装：✓ ・ リポジトリ内被引用：2  
+  実装：✓ ・ リポジトリ内被引用：3  
   複数モデルを時間順に切り替えるだけでは、この遊休部分を他モデルへ同時に渡せない。提案の干渉考慮版「gpulet+int」は、同一4 GPU実機で既存の時間共有方式SBPに対し、5種類の複数モデル推論シナリオにおける最大処理量を平均102.6%改善した。
 
 - **2021-10 · [DCT: Dynamic Compressive Transformer for Modeling Unbounded Sequence](2021-2110.04821-dct-dynamic-compressive-transformer-for-modeling-unbounded-sequence.md)**  
