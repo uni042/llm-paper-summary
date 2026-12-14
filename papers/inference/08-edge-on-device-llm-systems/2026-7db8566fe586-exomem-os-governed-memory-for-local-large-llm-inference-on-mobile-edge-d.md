@@ -1,46 +1,69 @@
 ---
-canonical_id: "DOI:10.1145/3795866.3844471"
-doi: "10.1145/3795866.3844471"
+canonical_id: DOI:10.1145/3795866.3844471
+doi: 10.1145/3795866.3844471
 openreview_id: null
 last_audited: null
 audit_version: 0
 quality_self_review_passed: true
-quality_self_review_version: "2026-10-07-v1"
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 5676
 quality_method_chars: 2014
 quality_evaluation_chars: 1436
 quality_limitation_chars: 337
 storage_targets: []
-bottlenecks: ["深層学習フレームワークのキャッシングアロケータが解放済みバッファを内部プールに保持し、統合メモリ上でOSが物理ページを回収できないこと", "ファイル-backedマッピングからフレームワーク管理領域へ重みをコピーする際の暗黙のコピーが、一時的なメモリピークを作りOOMを引き起こすこと", "層ごとのスワッピングが自己回帰生成の決定的な繰り返しアクセスを活かせず、毎ステップSSDから再読み込みすること"]
-hardware_details: "実機測定。主テストベッドはNVIDIA Jetson Orin NX 16GB（Ampere GPU、JetPack 6.0、NVMe SSD）、大規模モデル用にJetson AGX Orin 64GBも使用。対象モデルはQwen2.5-7B/14B/32B/72B、Llama3.1-8B、Qwen2.5-VL-7B、Qwen1.5-MoE-A2.7B"
-quality_effect: "フレームワーク互換のまま物理メモリのライフサイクルをOSへ戻し、ピークメモリを最大層1つ分程度へ抑えながら、メモリ消費を他方式比で78.9〜87.6%削減し、スループット効率を2.1〜51.7倍に高める"
-evidence_locations: ["abstract", "section 2 (motivation, Fig. 1 memory trace)", "section 3 (system design)", "section 4.2-4.4 (overall performance, ablation, micro-benchmarks)", "conclusion"]
+bottlenecks:
+- 深層学習フレームワークのキャッシングアロケータが解放済みバッファを内部プールに保持し、統合メモリ上でOSが物理ページを回収できないこと
+- ファイル-backedマッピングからフレームワーク管理領域へ重みをコピーする際の暗黙のコピーが、一時的なメモリピークを作りOOMを引き起こすこと
+- 層ごとのスワッピングが自己回帰生成の決定的な繰り返しアクセスを活かせず、毎ステップSSDから再読み込みすること
+hardware_details: 実機測定。主テストベッドはNVIDIA Jetson Orin NX 16GB（Ampere GPU、JetPack 6.0、NVMe SSD）、大規模モデル用にJetson AGX Orin 64GBも使用。対象モデルはQwen2.5-7B/14B/32B/72B、Llama3.1-8B、Qwen2.5-VL-7B、Qwen1.5-MoE-A2.7B
+quality_effect: フレームワーク互換のまま物理メモリのライフサイクルをOSへ戻し、ピークメモリを最大層1つ分程度へ抑えながら、メモリ消費を他方式比で78.9〜87.6%削減し、スループット効率を2.1〜51.7倍に高める
+evidence_locations:
+- abstract
+- section 2 (motivation, Fig. 1 memory trace)
+- section 3 (system design)
+- section 4.2-4.4 (overall performance, ablation, micro-benchmarks)
+- conclusion
 references: []
 references_checked_at: 2026-12-15
 references_source: primary-reference-section
 references_total: 0
-title: "ExoMem: OS-Governed Memory for Local Large-LLM Inference on Mobile Edge Devices"
-summary: "統合メモリのモバイルエッジでは、大きなLLMを層ごとにスワップしながら動かすと、フレームワークのアロケータが解放済みメモリを内部プールに抱え込んで物理メモリが階段状に増え続け、重みの暗黙のコピーによる一時ピークと合わせて非決定的なOOMを招く。本論文のExoMemは、モデルのトポロジと演算子はフレームワーク側に残し、重みをOS管理のマッピングへ固定するシェル・ペイロード分離と、仮想アドレスを保ったまま物理ページを即時回収可能にするドーマント状態を導入するミドルウェアである。Jetson Orin NX 16GBでQwen2.5-7Bのピークメモリを1.6GBへ抑えてフレームワーク系ベースラインがOOMになる14Bも実行可能にし、AGX Orin 64GBでは72Bをピーク4.2GBで動かした。メモリ消費は他方式比78.9〜87.6%減、スループット効率は2.1〜51.7倍である。"
-list_summary: "フレームワークのアロケータが物理メモリを抱え込む問題を、重みをOS管理マッピングへ固定するシェル・ペイロード分離とドーマント状態で解くExoMemを提案し、Jetson Orin NX 16GBでQwen2.5-14B、AGX Orin 64GBで72Bモデルを低ピークメモリで安定実行できることを示した研究。"
-authors: ["Jun You", "Kun Wang", "Jiesong Chen", "Zhidan Liu", "Zhenjiang Li"]
-authors_affiliations: "City University of Hong Kong; HKUST (Guangzhou)"
+title: 'ExoMem: OS-Governed Memory for Local Large-LLM Inference on Mobile Edge Devices'
+summary: 統合メモリのモバイルエッジでは、大きなLLMを層ごとにスワップしながら動かすと、フレームワークのアロケータが解放済みメモリを内部プールに抱え込んで物理メモリが階段状に増え続け、重みの暗黙のコピーによる一時ピークと合わせて非決定的なOOMを招く。本論文のExoMemは、モデルのトポロジと演算子はフレームワーク側に残し、重みをOS管理のマッピングへ固定するシェル・ペイロード分離と、仮想アドレスを保ったまま物理ページを即時回収可能にするドーマント状態を導入するミドルウェアである。Jetson Orin NX 16GBでQwen2.5-7Bのピークメモリを1.6GBへ抑えてフレームワーク系ベースラインがOOMになる14Bも実行可能にし、AGX Orin 64GBでは72Bをピーク4.2GBで動かした。メモリ消費は他方式比78.9〜87.6%減、スループット効率は2.1〜51.7倍である。
+list_summary: フレームワークのアロケータが物理メモリを抱え込む問題を、重みをOS管理マッピングへ固定するシェル・ペイロード分離とドーマント状態で解くExoMemを提案し、Jetson Orin NX 16GBでQwen2.5-14B、AGX Orin 64GBで72Bモデルを低ピークメモリで安定実行できることを示した研究。
+authors:
+- Jun You
+- Kun Wang
+- Jiesong Chen
+- Zhidan Liu
+- Zhenjiang Li
+authors_affiliations: City University of Hong Kong; HKUST (Guangzhou)
 published: 2026-10-26
-publication: "Proceedings of the 32nd Annual International Conference on Mobile Computing and Networking (MobiCom '26)"
-publication_type: "Conference"
+publication: Proceedings of the 32nd Annual International Conference on Mobile Computing and Networking (MobiCom '26)
+publication_type: Conference
 publication_status: Published
-lineage: ""
-topics: ["オンデバイス推論", "メモリ管理", "統合メモリ", "オフロード", "層スワッピング", "Jetson", "OS"]
-importance: "大きなLLMがエッジで落ちる原因をモデルサイズではなくフレームワークとOSの意味的なずれ（解放が回収にならないこと）と特定し、フレームワークもモデルも変更せずに物理ページの統治権をOSへ戻す設計を示した点"
-hardware_evaluation: "Jetson Orin NX 16GBを主テストベッドとし、Jetson AGX Orin 64GBで32B・72Bへ拡張。比較対象はPyTorch系（PTA、PTN）、FlexLLMGen（FLG）、llama.cppのCPU実行（LCC）・GPU実行（LCG）・ハイブリッド（LCH）"
-source: "https://www.cs.cityu.edu.hk/~zhenjili/2026-MobiCom-ExoMem.pdf"
-sources: ["https://www.cs.cityu.edu.hk/~zhenjili/2026-MobiCom-ExoMem.pdf", "https://doi.org/10.1145/3795866.3844471"]
-code: "https://github.com/ExoMem-repository/Code"
-implementation: "Python、C++、CUDAで実装し、pybind11経由のネイティブPyTorch拡張として提供されるプラグアンドプレイなミドルウェア。フレームワークやモデルコードの変更は不要で、公式コードがGitHubで公開されている。"
+lineage: ''
+topics:
+- オンデバイス推論
+- メモリ管理
+- 統合メモリ
+- オフロード
+- 層スワッピング
+- Jetson
+- OS
+importance: 大きなLLMがエッジで落ちる原因をモデルサイズではなくフレームワークとOSの意味的なずれ（解放が回収にならないこと）と特定し、フレームワークもモデルも変更せずに物理ページの統治権をOSへ戻す設計を示した点
+hardware_evaluation: Jetson Orin NX 16GBを主テストベッドとし、Jetson AGX Orin 64GBで32B・72Bへ拡張。比較対象はPyTorch系（PTA、PTN）、FlexLLMGen（FLG）、llama.cppのCPU実行（LCC）・GPU実行（LCG）・ハイブリッド（LCH）
+source: https://www.cs.cityu.edu.hk/~zhenjili/2026-MobiCom-ExoMem.pdf
+sources:
+- https://www.cs.cityu.edu.hk/~zhenjili/2026-MobiCom-ExoMem.pdf
+- https://doi.org/10.1145/3795866.3844471
+code: https://github.com/ExoMem-repository/Code
+implementation: Python、C++、CUDAで実装し、pybind11経由のネイティブPyTorch拡張として提供されるプラグアンドプレイなミドルウェア。フレームワークやモデルコードの変更は不要で、公式コードがGitHubで公開されている。
 last_checked: 2026-12-15
 worker_id: muse
-worker_run_key: "muse-20261215-rO3"
-worker_completed_at: "2026-12-15T03:06:36+09:00"
-reference_main_sha: "a6d4a70cf068b85d66804a1ffab1df557facb52c"
+worker_run_key: muse-20261215-rO3
+worker_completed_at: '2026-12-15T03:06:36+09:00'
+reference_main_sha: a6d4a70cf068b85d66804a1ffab1df557facb52c
+implementation_status: official-code-available
 ---
 
 # ExoMem: OS-Governed Memory for Local Large-LLM Inference on Mobile Edge Devices

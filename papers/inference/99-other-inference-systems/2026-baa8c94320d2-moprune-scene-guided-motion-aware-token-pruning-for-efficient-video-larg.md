@@ -1,48 +1,68 @@
 ---
-canonical_id: "DOI:10.18653/v1/2026.findings-acl.344"
-doi: "10.18653/v1/2026.findings-acl.344"
+canonical_id: DOI:10.18653/v1/2026.findings-acl.344
+doi: 10.18653/v1/2026.findings-acl.344
 openreview_id: null
 last_audited: null
 audit_version: 0
 quality_self_review_passed: true
-quality_self_review_version: "2026-10-07-v1"
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 5421
 quality_method_chars: 1913
 quality_evaluation_chars: 1004
 quality_limitation_chars: 285
 storage_targets: []
-bottlenecks: ["動画の視覚トークン数が入力長を支配し、アテンションの計算量が二次で増えること", "一様な圧縮ではシーンごとに異なる冗長性の違いを捉えられないこと", "外観の類似度だけを基準にすると動きの大きい領域のトークンが落ちやすいこと"]
-hardware_details: "実機測定。NVIDIA A40 GPUで評価。対象はLLaVA-OneVision-7B、LLaVA-Video-7B、Qwen3-VL-8B-Instruct"
-quality_effect: "視覚トークンを25%へ削っても密なベースラインと同等以上の精度を保ち、生成遅延とスループットを大きく改善する"
-evidence_locations: ["abstract", "section 3 (式1-9)", "section 4 (Table 1-6)", "Limitations節"]
+bottlenecks:
+- 動画の視覚トークン数が入力長を支配し、アテンションの計算量が二次で増えること
+- 一様な圧縮ではシーンごとに異なる冗長性の違いを捉えられないこと
+- 外観の類似度だけを基準にすると動きの大きい領域のトークンが落ちやすいこと
+hardware_details: 実機測定。NVIDIA A40 GPUで評価。対象はLLaVA-OneVision-7B、LLaVA-Video-7B、Qwen3-VL-8B-Instruct
+quality_effect: 視覚トークンを25%へ削っても密なベースラインと同等以上の精度を保ち、生成遅延とスループットを大きく改善する
+evidence_locations:
+- abstract
+- section 3 (式1-9)
+- section 4 (Table 1-6)
+- Limitations節
 references:
 - canonical_id: arXiv:2511.21631
 - canonical_id: arXiv:2408.10188
 references_checked_at: 2026-12-15
 references_source: primary-reference-section
 references_total: 2
-title: "MoPrune: Scene-Guided Motion-Aware Token Pruning for Efficient Video Large Language Models"
-summary: "動画大規模言語モデルでは、フレーム数の増加とともに視覚トークン数が膨らみ、アテンションの計算量とメモリ消費が支配的になる。既存のトークン枝刈りは重要度や類似度を基準に全フレームへ一様な圧縮をかけるため、シーンごとに異なる冗長性や、動きの大きい領域が持つ時間的な証拠を捉えにくい。本論文のMoPruneは学習不要の枝刈り枠組みで、まず隣接フレーム特徴のコサイン類似度で動画をシーンへ分割し、シーン内でのフレーム独自性からフレームごとの保持率を決め、最後にトークン単位で独自性スコアと動きスコアを合わせた統合スコアの上位を残す。LLaVA-OneVision-7Bでは視覚トークンを25%保持で密なベースラインと同等以上の平均スコア59.4を達成し、15%保持でも元の性能の99%を保った。効率面では生成遅延を約73%削減し、スループットを1.38倍へ高めた。"
-list_summary: "動画をシーンへ分け、フレーム独自性で保持率を調整し、独自性と動きの統合スコアでトークンを選ぶ学習不要の枝刈りMoPruneにより、トークン25%保持で密なモデルと同等以上の精度と1.38倍のスループットを達成した研究。"
-authors: ["Wenhao Hong", "Ziyang Wang", "Yixin Zhang", "Zilei Wang"]
-authors_affiliations: "University of Science and Technology of China"
+title: 'MoPrune: Scene-Guided Motion-Aware Token Pruning for Efficient Video Large Language Models'
+summary: 動画大規模言語モデルでは、フレーム数の増加とともに視覚トークン数が膨らみ、アテンションの計算量とメモリ消費が支配的になる。既存のトークン枝刈りは重要度や類似度を基準に全フレームへ一様な圧縮をかけるため、シーンごとに異なる冗長性や、動きの大きい領域が持つ時間的な証拠を捉えにくい。本論文のMoPruneは学習不要の枝刈り枠組みで、まず隣接フレーム特徴のコサイン類似度で動画をシーンへ分割し、シーン内でのフレーム独自性からフレームごとの保持率を決め、最後にトークン単位で独自性スコアと動きスコアを合わせた統合スコアの上位を残す。LLaVA-OneVision-7Bでは視覚トークンを25%保持で密なベースラインと同等以上の平均スコア59.4を達成し、15%保持でも元の性能の99%を保った。効率面では生成遅延を約73%削減し、スループットを1.38倍へ高めた。
+list_summary: 動画をシーンへ分け、フレーム独自性で保持率を調整し、独自性と動きの統合スコアでトークンを選ぶ学習不要の枝刈りMoPruneにより、トークン25%保持で密なモデルと同等以上の精度と1.38倍のスループットを達成した研究。
+authors:
+- Wenhao Hong
+- Ziyang Wang
+- Yixin Zhang
+- Zilei Wang
+authors_affiliations: University of Science and Technology of China
 published: 2026-07-02
-publication: "Findings of the Association for Computational Linguistics: ACL 2026 (pages 6929-6941)"
-publication_type: "Conference"
+publication: 'Findings of the Association for Computational Linguistics: ACL 2026 (pages 6929-6941)'
+publication_type: Conference
 publication_status: Published
-lineage: ""
-topics: ["視覚トークン枝刈り", "動画大規模言語モデル", "推論高速化", "シーン分割", "動き認識"]
-importance: "枝刈りの配分単位を動画全体からシーンとフレームへ細分化し、トークン選択へ動きの大きさを明示的に組み込んだ点"
-hardware_evaluation: "NVIDIA A40 GPUの実機で測定。フレーム数はLLaVA-OneVisionで32、LLaVA-Videoで64を既定とする"
-source: "https://aclanthology.org/2026.findings-acl.344.pdf"
-sources: ["https://aclanthology.org/2026.findings-acl.344.pdf", "https://aclanthology.org/2026.findings-acl.344/", "https://doi.org/10.18653/v1/2026.findings-acl.344"]
+lineage: ''
+topics:
+- 視覚トークン枝刈り
+- 動画大規模言語モデル
+- 推論高速化
+- シーン分割
+- 動き認識
+importance: 枝刈りの配分単位を動画全体からシーンとフレームへ細分化し、トークン選択へ動きの大きさを明示的に組み込んだ点
+hardware_evaluation: NVIDIA A40 GPUの実機で測定。フレーム数はLLaVA-OneVisionで32、LLaVA-Videoで64を既定とする
+source: https://aclanthology.org/2026.findings-acl.344.pdf
+sources:
+- https://aclanthology.org/2026.findings-acl.344.pdf
+- https://aclanthology.org/2026.findings-acl.344/
+- https://doi.org/10.18653/v1/2026.findings-acl.344
 code: null
-implementation: "学習不要で既存の動画大規模言語モデルへ差し込める枝刈り枠組みとして実装され、フラッシュアテンション等のハードウェア効率の良いアテンションとも両立する。論文中に公式コードのURLの明示を確認できなかったためcodeはnullとした。"
+implementation: 学習不要で既存の動画大規模言語モデルへ差し込める枝刈り枠組みとして実装され、フラッシュアテンション等のハードウェア効率の良いアテンションとも両立する。論文中に公式コードのURLの明示を確認できなかったためcodeはnullとした。
 last_checked: 2026-12-15
 worker_id: muse
-worker_run_key: "muse-20261215-rO1"
-worker_completed_at: "2026-12-15T03:01:37+09:00"
-reference_main_sha: "a6d4a70cf068b85d66804a1ffab1df557facb52c"
+worker_run_key: muse-20261215-rO1
+worker_completed_at: '2026-12-15T03:01:37+09:00'
+reference_main_sha: a6d4a70cf068b85d66804a1ffab1df557facb52c
+implementation_status: official-code-not-confirmed
 ---
 
 # MoPrune: Scene-Guided Motion-Aware Token Pruning for Efficient Video Large Language Models

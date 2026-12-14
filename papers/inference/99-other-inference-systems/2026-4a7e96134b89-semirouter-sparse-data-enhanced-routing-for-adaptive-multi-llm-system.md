@@ -1,20 +1,27 @@
 ---
-canonical_id: "DOI:10.18653/v1/2026.eacl-long.228"
-doi: "10.18653/v1/2026.eacl-long.228"
+canonical_id: DOI:10.18653/v1/2026.eacl-long.228
+doi: 10.18653/v1/2026.eacl-long.228
 openreview_id: null
 last_audited: null
 audit_version: 0
 quality_self_review_passed: true
-quality_self_review_version: "2026-10-07-v1"
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 4717
 quality_method_chars: 1835
 quality_evaluation_chars: 752
 quality_limitation_chars: 199
 storage_targets: []
-bottlenecks: ["ルータ学習には全候補LLMの応答と品質ラベルが要り、データ収集コストがLLM数の二乗で増えること", "候補LLMの追加・削除や価格変更のたびにルータ全体の再学習が必要になること"]
-hardware_details: "ルータ学習・評価はNVIDIA RTX 6000 Ada GPU 1基のサーバで実施。ルーティング対象は7つのLLM（7B〜70B、オープンとプロプライエタリ混在）"
-quality_effect: "凍結したバックボーンへ約2%の学習可能パラメータのアダプタを足すだけで新規LLMへ適応でき、エネルギーコスト基準のルーティングでは全てGPT-4へ流す場合と比べて69〜99%のエネルギー削減を示した"
-evidence_locations: ["abstract", "section 3", "section 4 (Figure 3, Figure 4)", "section 5 (Table 1-5)", "Limitations"]
+bottlenecks:
+- ルータ学習には全候補LLMの応答と品質ラベルが要り、データ収集コストがLLM数の二乗で増えること
+- 候補LLMの追加・削除や価格変更のたびにルータ全体の再学習が必要になること
+hardware_details: ルータ学習・評価はNVIDIA RTX 6000 Ada GPU 1基のサーバで実施。ルーティング対象は7つのLLM（7B〜70B、オープンとプロプライエタリ混在）
+quality_effect: 凍結したバックボーンへ約2%の学習可能パラメータのアダプタを足すだけで新規LLMへ適応でき、エネルギーコスト基準のルーティングでは全てGPT-4へ流す場合と比べて69〜99%のエネルギー削減を示した
+evidence_locations:
+- abstract
+- section 3
+- section 4 (Figure 3, Figure 4)
+- section 5 (Table 1-5)
+- Limitations
 references:
 - canonical_id: arXiv:2303.08774
 - canonical_id: arXiv:2108.07732
@@ -39,28 +46,42 @@ references:
 references_checked_at: 2026-12-15
 references_source: primary-reference-section
 references_total: 29
-title: "SEMIROUTER: Sparse-Data Enhanced Routing for Adaptive Multi-LLM System"
-summary: "クエリごとに最適なLLMを選ぶルータは、学習に全候補モデルの応答と品質ラベルを要し、新しいモデルの追加にも全体の再学習が要るため、モデルの入れ替わりが速い環境では維持が難しい。本論文のSEMIROUTERは、データ豊富なアンカーモデルで学習したBERTバックボーンルータを凍結し、新規モデルについては、モデルの同一性ベクトルとクエリ埋め込みから補正を作る軽量なR-Adapterだけを、クエリあたり約2件まで間引いた疎なデータとアンカー対照学習で学習する。R-Adapterの学習可能パラメータは2.07M〜2.53Mでバックボーンの約2%にすぎない。8データセットでの品質予測精度はフル学習のベースラインと同水準を保ち、価格の代わりにエネルギー消費をルーティング目標にしたケーススタディでは、全クエリをGPT-4へ流す場合と比べてデータセットごとに69.38〜98.78%のエネルギーを削減した。"
-list_summary: "アンカーモデルで学習したルータを凍結し、新規LLMには約2%のパラメータのアダプタと疎な対照学習だけで適応させる、データ効率と拡張性を両立したマルチLLMルーティングの研究。"
-authors: ["Zijie Wang", "Xinyu Yan", "Che Wang", "Zihao Zeng", "Lei Xiao", "Wei Yang Bryan Lim"]
-authors_affiliations: "Nanyang Technological University; Alibaba-NTU Global e-Sustainability CorpLab (ANGEL)"
+title: 'SEMIROUTER: Sparse-Data Enhanced Routing for Adaptive Multi-LLM System'
+summary: クエリごとに最適なLLMを選ぶルータは、学習に全候補モデルの応答と品質ラベルを要し、新しいモデルの追加にも全体の再学習が要るため、モデルの入れ替わりが速い環境では維持が難しい。本論文のSEMIROUTERは、データ豊富なアンカーモデルで学習したBERTバックボーンルータを凍結し、新規モデルについては、モデルの同一性ベクトルとクエリ埋め込みから補正を作る軽量なR-Adapterだけを、クエリあたり約2件まで間引いた疎なデータとアンカー対照学習で学習する。R-Adapterの学習可能パラメータは2.07M〜2.53Mでバックボーンの約2%にすぎない。8データセットでの品質予測精度はフル学習のベースラインと同水準を保ち、価格の代わりにエネルギー消費をルーティング目標にしたケーススタディでは、全クエリをGPT-4へ流す場合と比べてデータセットごとに69.38〜98.78%のエネルギーを削減した。
+list_summary: アンカーモデルで学習したルータを凍結し、新規LLMには約2%のパラメータのアダプタと疎な対照学習だけで適応させる、データ効率と拡張性を両立したマルチLLMルーティングの研究。
+authors:
+- Zijie Wang
+- Xinyu Yan
+- Che Wang
+- Zihao Zeng
+- Lei Xiao
+- Wei Yang Bryan Lim
+authors_affiliations: Nanyang Technological University; Alibaba-NTU Global e-Sustainability CorpLab (ANGEL)
 published: 2026-03-24
-publication: "Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics (EACL 2026), Volume 1: Long Papers (pages 4910-4921)"
-publication_type: "Conference"
+publication: 'Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics (EACL 2026), Volume 1: Long Papers (pages 4910-4921)'
+publication_type: Conference
 publication_status: Published
-lineage: ""
-topics: ["LLMルーティング", "マルチLLMシステム", "推論コスト最適化", "対照学習", "エネルギー効率"]
-importance: "ルータの学習データ収集が候補モデル数の二乗で増える問題に対し、アンカーで凍結したバックボーンと疎データで学ぶ小さなアダプタへの分離で、新規モデルの追加コストを桁違いに下げた点。また価格以外の目的（エネルギー）へ目的非依存に切り替えられることを示した点"
-hardware_evaluation: "NVIDIA RTX 6000 Ada GPU 1基でルータを学習・評価。候補LLMはGPT-4、GPT-3.5、Claude系、Llama 2-70B、Mixtral-8x7B、Mistral-7B、Code Llama-34B、WizardLM-13Bなど7〜10モデル、データセットはARC、GSM8K、HellaSwag、MBPP、MMLU、WinoGrande等の8件"
-source: "https://aclanthology.org/2026.eacl-long.228.pdf"
-sources: ["https://aclanthology.org/2026.eacl-long.228.pdf", "https://doi.org/10.18653/v1/2026.eacl-long.228"]
+lineage: ''
+topics:
+- LLMルーティング
+- マルチLLMシステム
+- 推論コスト最適化
+- 対照学習
+- エネルギー効率
+importance: ルータの学習データ収集が候補モデル数の二乗で増える問題に対し、アンカーで凍結したバックボーンと疎データで学ぶ小さなアダプタへの分離で、新規モデルの追加コストを桁違いに下げた点。また価格以外の目的（エネルギー）へ目的非依存に切り替えられることを示した点
+hardware_evaluation: NVIDIA RTX 6000 Ada GPU 1基でルータを学習・評価。候補LLMはGPT-4、GPT-3.5、Claude系、Llama 2-70B、Mixtral-8x7B、Mistral-7B、Code Llama-34B、WizardLM-13Bなど7〜10モデル、データセットはARC、GSM8K、HellaSwag、MBPP、MMLU、WinoGrande等の8件
+source: https://aclanthology.org/2026.eacl-long.228.pdf
+sources:
+- https://aclanthology.org/2026.eacl-long.228.pdf
+- https://doi.org/10.18653/v1/2026.eacl-long.228
 code: null
-implementation: "BERT（bert-base-uncased）をバックボーンとする研究実装。推論時のバックボーン特徴はキャッシュして全候補モデルで共有する設計。論文中に公式コードURLの明示はないためcodeはnullとした。本記録の一次全文はACL Anthologyの公式PDFで確認した。"
+implementation: BERT（bert-base-uncased）をバックボーンとする研究実装。推論時のバックボーン特徴はキャッシュして全候補モデルで共有する設計。論文中に公式コードURLの明示はないためcodeはnullとした。本記録の一次全文はACL Anthologyの公式PDFで確認した。
 last_checked: 2026-12-15
 worker_id: muse
-worker_run_key: "muse-20261215-rO6"
-worker_completed_at: "2026-12-15T03:20:00+09:00"
-reference_main_sha: "3134fcabf14d7dbae84938408bd6572ba0b54830"
+worker_run_key: muse-20261215-rO6
+worker_completed_at: '2026-12-15T03:20:00+09:00'
+reference_main_sha: 3134fcabf14d7dbae84938408bd6572ba0b54830
+implementation_status: official-code-not-confirmed
 ---
 
 # 本手法: Sparse-Data Enhanced Routing for Adaptive Multi-LLM System

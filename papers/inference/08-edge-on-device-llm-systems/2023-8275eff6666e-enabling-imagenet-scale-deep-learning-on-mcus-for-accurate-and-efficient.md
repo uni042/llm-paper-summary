@@ -1,20 +1,28 @@
 ---
-canonical_id: "DOI:10.1109/JIOT.2023.3331654"
-doi: "10.1109/jiot.2023.3331654"
+canonical_id: DOI:10.1109/JIOT.2023.3331654
+doi: 10.1109/jiot.2023.3331654
 openreview_id: null
 last_audited: null
 audit_version: 0
 quality_self_review_passed: true
-quality_self_review_version: "2026-10-07-v1"
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 5562
 quality_method_chars: 2247
 quality_evaluation_chars: 848
 quality_limitation_chars: 405
 storage_targets: []
-bottlenecks: ["マイクロコントローラの内部フラッシュとSRAMの容量制約が、載せられるモデルの大きさを決め、精度と遅延の両方を悪化させること", "外部メモリへそのまま置くと、遅い読み出しでCPUが待ち、推論遅延が膨らむこと"]
-hardware_details: "実機測定。STMicroelectronicsのARM Cortex-M級評価ボード3種（L552、F469、F746）に外部SDRAMとフラッシュを補い、ImageNet分類で精度・遅延・消費電力・エネルギーを測定。電力測定はQoitech Otii Arcを使用"
-quality_effect: "内部メモリ前提の最良モデル比で最大6.7ポイント高い精度と1.4〜2.1倍速い推論遅延を、複数のMCUで示す"
-evidence_locations: ["abstract", "section III (design limitations)", "section IV (TinyOps partitioning and overlaying)", "section V (Table I-III)", "section V-B (power)", "section VI (conclusions)"]
+bottlenecks:
+- マイクロコントローラの内部フラッシュとSRAMの容量制約が、載せられるモデルの大きさを決め、精度と遅延の両方を悪化させること
+- 外部メモリへそのまま置くと、遅い読み出しでCPUが待ち、推論遅延が膨らむこと
+hardware_details: 実機測定。STMicroelectronicsのARM Cortex-M級評価ボード3種（L552、F469、F746）に外部SDRAMとフラッシュを補い、ImageNet分類で精度・遅延・消費電力・エネルギーを測定。電力測定はQoitech Otii Arcを使用
+quality_effect: 内部メモリ前提の最良モデル比で最大6.7ポイント高い精度と1.4〜2.1倍速い推論遅延を、複数のMCUで示す
+evidence_locations:
+- abstract
+- section III (design limitations)
+- section IV (TinyOps partitioning and overlaying)
+- section V (Table I-III)
+- section V-B (power)
+- section VI (conclusions)
 references:
 - canonical_id: arXiv:1704.04861
 - canonical_id: arXiv:2207.02852
@@ -22,28 +30,42 @@ references:
 references_checked_at: 2026-12-15
 references_source: primary-reference-section
 references_total: 3
-title: "Enabling ImageNet-Scale Deep Learning on MCUs for Accurate and Efficient Inference"
-summary: "マイクロコントローラ（MCU）向けの従来のモデル設計は、内部フラッシュとSRAMに収まることを前提にするため、幅と解像度を絞った小さなモデルしか載せられず、精度が落ちるだけでなく、計算が非効率な深さ方向畳み込みへ偏って遅延まで悪化する。本論文はまずこの内部メモリ設計空間の限界を、モバイル系モデルのスケーリングとMCUNet系モデルを対象に実測で示す。そのうえで、容量の大きい外部メモリへモデルを置き、演算を小さなテンソル単位へ分割してDMAと二重バッファで読み出しを計算と重ねるTinyOps推論の枠組みを使い、内部メモリの制約から解き放たれたモデルの設計空間を開く。STM32系のCortex-Mボード3種でのImageNet評価では、内部メモリ前提の最良モデルと比べて最大6.7ポイント高い精度と1.4〜2.1倍速い推論遅延が得られ、外部メモリからの推論そのものと比べても最大2倍の高速化が示された。"
-list_summary: "内部メモリに収める前提が精度と遅延の両方を悪化させることを実測で示し、外部メモリへ置いたモデルを演算分割とDMAオーバーレイで高速に読むTinyOpsの設計空間で、最大6.7ポイントの精度向上と1.4〜2.1倍の高速化を示したMCU推論の研究。"
-authors: ["Sulaiman Sadiq", "Jonathon S. Hare", "Simon Craske", "Partha Maji", "Geoff V. Merrett"]
-authors_affiliations: "University of Southampton; ARM Ltd; Tenstorrent"
+title: Enabling ImageNet-Scale Deep Learning on MCUs for Accurate and Efficient Inference
+summary: マイクロコントローラ（MCU）向けの従来のモデル設計は、内部フラッシュとSRAMに収まることを前提にするため、幅と解像度を絞った小さなモデルしか載せられず、精度が落ちるだけでなく、計算が非効率な深さ方向畳み込みへ偏って遅延まで悪化する。本論文はまずこの内部メモリ設計空間の限界を、モバイル系モデルのスケーリングとMCUNet系モデルを対象に実測で示す。そのうえで、容量の大きい外部メモリへモデルを置き、演算を小さなテンソル単位へ分割してDMAと二重バッファで読み出しを計算と重ねるTinyOps推論の枠組みを使い、内部メモリの制約から解き放たれたモデルの設計空間を開く。STM32系のCortex-Mボード3種でのImageNet評価では、内部メモリ前提の最良モデルと比べて最大6.7ポイント高い精度と1.4〜2.1倍速い推論遅延が得られ、外部メモリからの推論そのものと比べても最大2倍の高速化が示された。
+list_summary: 内部メモリに収める前提が精度と遅延の両方を悪化させることを実測で示し、外部メモリへ置いたモデルを演算分割とDMAオーバーレイで高速に読むTinyOpsの設計空間で、最大6.7ポイントの精度向上と1.4〜2.1倍の高速化を示したMCU推論の研究。
+authors:
+- Sulaiman Sadiq
+- Jonathon S. Hare
+- Simon Craske
+- Partha Maji
+- Geoff V. Merrett
+authors_affiliations: University of Southampton; ARM Ltd; Tenstorrent
 published: 2023-11-09
-publication: "IEEE Internet of Things Journal, vol. 11, no. 7, pages 11471-11479 (2024)"
-publication_type: "Journal"
+publication: IEEE Internet of Things Journal, vol. 11, no. 7, pages 11471-11479 (2024)
+publication_type: Journal
 publication_status: Published
-lineage: ""
-topics: ["オンデバイス推論", "MCU", "TinyML", "外部メモリ", "DMAオーバーレイ", "演算分割"]
-importance: "内部メモリ制約が精度だけでなく演算構成の偏りを通じて遅延も悪化させることを示し、外部メモリ前提の設計空間へ移る根拠と、その遅延を消す分割・オーバーレイ機構を一体で示した点"
-hardware_evaluation: "STMicroelectronicsのCortex-M級ボードL552（M33、110MHz）、F469（M4、180MHz）、F746（M7、216MHz）で測定。F469とF746には8MBのSDRAMと8MBのフラッシュを、L552には2MBのSRAMと32GBのSDカードを補った"
-source: "https://eprints.soton.ac.uk/483972/1/Enabling_ImageNet_Scale_Deep_Learning_on_MCUs_for_Accurate_and_Efficient_Inference.pdf"
-sources: ["https://eprints.soton.ac.uk/483972/1/Enabling_ImageNet_Scale_Deep_Learning_on_MCUs_for_Accurate_and_Efficient_Inference.pdf", "https://doi.org/10.1109/JIOT.2023.3331654"]
-code: "https://github.com/sulaimansadiq/TinyOps"
-implementation: "オープンソースのTensorFlow Lite MicroとCMSIS-NNカーネルの上に、分割エンジンとハードウェア抽象層を差し込む形で実装した研究用フレームワーク。公式コードとデータは論文中に示されたGitHubリポジトリと大学リポジトリで公開されている。本記録の一次全文は著者所属機関のリポジトリで公開された著者受理版で確認した。"
+lineage: ''
+topics:
+- オンデバイス推論
+- MCU
+- TinyML
+- 外部メモリ
+- DMAオーバーレイ
+- 演算分割
+importance: 内部メモリ制約が精度だけでなく演算構成の偏りを通じて遅延も悪化させることを示し、外部メモリ前提の設計空間へ移る根拠と、その遅延を消す分割・オーバーレイ機構を一体で示した点
+hardware_evaluation: STMicroelectronicsのCortex-M級ボードL552（M33、110MHz）、F469（M4、180MHz）、F746（M7、216MHz）で測定。F469とF746には8MBのSDRAMと8MBのフラッシュを、L552には2MBのSRAMと32GBのSDカードを補った
+source: https://eprints.soton.ac.uk/483972/1/Enabling_ImageNet_Scale_Deep_Learning_on_MCUs_for_Accurate_and_Efficient_Inference.pdf
+sources:
+- https://eprints.soton.ac.uk/483972/1/Enabling_ImageNet_Scale_Deep_Learning_on_MCUs_for_Accurate_and_Efficient_Inference.pdf
+- https://doi.org/10.1109/JIOT.2023.3331654
+code: https://github.com/sulaimansadiq/TinyOps
+implementation: オープンソースのTensorFlow Lite MicroとCMSIS-NNカーネルの上に、分割エンジンとハードウェア抽象層を差し込む形で実装した研究用フレームワーク。公式コードとデータは論文中に示されたGitHubリポジトリと大学リポジトリで公開されている。本記録の一次全文は著者所属機関のリポジトリで公開された著者受理版で確認した。
 last_checked: 2026-12-15
 worker_id: muse
-worker_run_key: "muse-20261215-rO4"
-worker_completed_at: "2026-12-15T03:11:27+09:00"
-reference_main_sha: "3134fcabf14d7dbae84938408bd6572ba0b54830"
+worker_run_key: muse-20261215-rO4
+worker_completed_at: '2026-12-15T03:11:27+09:00'
+reference_main_sha: 3134fcabf14d7dbae84938408bd6572ba0b54830
+implementation_status: official-code-available
 ---
 
 # Enabling ImageNet-Scale Deep Learning on MCUs for Accurate and Efficient Inference

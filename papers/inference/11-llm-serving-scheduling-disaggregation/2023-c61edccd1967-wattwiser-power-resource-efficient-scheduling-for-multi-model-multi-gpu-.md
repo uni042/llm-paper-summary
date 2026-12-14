@@ -1,47 +1,65 @@
 ---
-canonical_id: "DOI:10.1145/3634769.3634807"
-doi: "10.1145/3634769.3634807"
+canonical_id: DOI:10.1145/3634769.3634807
+doi: 10.1145/3634769.3634807
 openreview_id: null
 last_audited: null
 audit_version: 0
 quality_self_review_passed: true
-quality_self_review_version: "2026-10-07-v1"
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 5171
 quality_method_chars: 1901
 quality_evaluation_chars: 923
 quality_limitation_chars: 192
 storage_targets: []
-bottlenecks: ["複数モデルを別々のGPU集合へ固定割当すると負荷変動時にGPUが遊び、電力が無駄になること", "GPUをモデル間で共有すると、共有先を知らないスケジューラが共有GPUへ過剰に流してテール遅延のSLOを破ること"]
-hardware_details: "実機測定。AMD MI50 GPU 4基、AMD EPYC 7302 16コアプロセッサ2基、RAM 512GB、ROCm 5.2、PyTorch 1.12の自作推論サーバで評価"
-quality_effect: "Sharing+Load-awareスケジューリングで均等配分のベースライン比で平均電力を34%削減し、全モデルペアでSLOを維持した"
-evidence_locations: ["abstract", "section II", "section III (Algorithm 1, Algorithm 2)", "section IV (Table I, Figure 4, Figure 5)", "section V"]
+bottlenecks:
+- 複数モデルを別々のGPU集合へ固定割当すると負荷変動時にGPUが遊び、電力が無駄になること
+- GPUをモデル間で共有すると、共有先を知らないスケジューラが共有GPUへ過剰に流してテール遅延のSLOを破ること
+hardware_details: 実機測定。AMD MI50 GPU 4基、AMD EPYC 7302 16コアプロセッサ2基、RAM 512GB、ROCm 5.2、PyTorch 1.12の自作推論サーバで評価
+quality_effect: Sharing+Load-awareスケジューリングで均等配分のベースライン比で平均電力を34%削減し、全モデルペアでSLOを維持した
+evidence_locations:
+- abstract
+- section II
+- section III (Algorithm 1, Algorithm 2)
+- section IV (Table I, Figure 4, Figure 5)
+- section V
 references:
 - canonical_id: arXiv:2109.01611
 references_checked_at: 2026-12-15
 references_source: primary-reference-section
 references_total: 11
-title: "WattWiser: Power & Resource-Efficient Scheduling for Multi-Model Multi-GPU Inference Servers"
-summary: "複数の推論モデルを1台のマルチGPUサーバで動かすと、各モデルへGPUを固定で割り当てる従来構成では、リクエスト量の時間変動によってGPUが遊び、電力が無駄になる。本論文のWattWiserは、モデルごとの毎秒リクエスト数（RPS）を1秒間隔で監視して必要なGPUだけを稼働集合に残す動的割当と、GPUの共有関係をスケジューラへ知らせる2つの配分方針を組み合わせる。非共有GPUへ先に負荷を詰め、余った分だけ共有GPUへ流すSharing+Load-aware方針は、AMD MI50 4基の実機で、均等配分のベースラインと比べて平均電力を34%削減し、5組のモデルペア全てで95パーセンタイル遅延のSLOを維持した。共有を意識しない詰め込み方式（GPU-NEST流）は24%の電力削減と引き換えにほぼ全条件でSLOを破った。"
-list_summary: "モデルごとの負荷を見て稼働GPU数を動的に絞り、非共有GPUへ優先的に詰めてから共有GPUへ溢れさせるスケジューリングで、SLOを守りながら平均電力を34%削減したマルチモデル推論サーバの研究。"
-authors: ["Ali Jahanshahi", "Mohammadreza Rezvani", "Daniel Wong"]
-authors_affiliations: "University of California, Riverside"
+title: 'WattWiser: Power & Resource-Efficient Scheduling for Multi-Model Multi-GPU Inference Servers'
+summary: 複数の推論モデルを1台のマルチGPUサーバで動かすと、各モデルへGPUを固定で割り当てる従来構成では、リクエスト量の時間変動によってGPUが遊び、電力が無駄になる。本論文のWattWiserは、モデルごとの毎秒リクエスト数（RPS）を1秒間隔で監視して必要なGPUだけを稼働集合に残す動的割当と、GPUの共有関係をスケジューラへ知らせる2つの配分方針を組み合わせる。非共有GPUへ先に負荷を詰め、余った分だけ共有GPUへ流すSharing+Load-aware方針は、AMD MI50 4基の実機で、均等配分のベースラインと比べて平均電力を34%削減し、5組のモデルペア全てで95パーセンタイル遅延のSLOを維持した。共有を意識しない詰め込み方式（GPU-NEST流）は24%の電力削減と引き換えにほぼ全条件でSLOを破った。
+list_summary: モデルごとの負荷を見て稼働GPU数を動的に絞り、非共有GPUへ優先的に詰めてから共有GPUへ溢れさせるスケジューリングで、SLOを守りながら平均電力を34%削減したマルチモデル推論サーバの研究。
+authors:
+- Ali Jahanshahi
+- Mohammadreza Rezvani
+- Daniel Wong
+authors_affiliations: University of California, Riverside
 published: 2023-10-28
-publication: "Proceedings of the 14th International Green and Sustainable Computing Conference (IGSC '23) (pages 39-44)"
-publication_type: "Conference"
+publication: Proceedings of the 14th International Green and Sustainable Computing Conference (IGSC '23) (pages 39-44)
+publication_type: Conference
 publication_status: Published
-lineage: ""
-topics: ["推論サービング", "GPUスケジューリング", "電力効率", "マルチモデル serving", "SLO"]
-importance: "単一モデル前提だったGPU詰め込みによる省電力を、モデル間のGPU共有とスケジューラ同士の協調が必要なマルチモデル環境へ拡張し、共有係数と負荷の両方を見る配分方針を示した点"
-hardware_evaluation: "AMD MI50 4基・EPYC 7302×2・RAM 512GBの実機。コンピュータビジョンの事前学習モデル5種から2モデルずつのペアを作り、Facebook SWIMトレースで負荷を変動させて測定"
-source: "https://danielwong.org/files/WattWiser-IGSC23.pdf"
-sources: ["https://danielwong.org/files/WattWiser-IGSC23.pdf", "https://doi.org/10.1145/3634769.3634807"]
+lineage: ''
+topics:
+- 推論サービング
+- GPUスケジューリング
+- 電力効率
+- マルチモデル serving
+- SLO
+importance: 単一モデル前提だったGPU詰め込みによる省電力を、モデル間のGPU共有とスケジューラ同士の協調が必要なマルチモデル環境へ拡張し、共有係数と負荷の両方を見る配分方針を示した点
+hardware_evaluation: AMD MI50 4基・EPYC 7302×2・RAM 512GBの実機。コンピュータビジョンの事前学習モデル5種から2モデルずつのペアを作り、Facebook SWIMトレースで負荷を変動させて測定
+source: https://danielwong.org/files/WattWiser-IGSC23.pdf
+sources:
+- https://danielwong.org/files/WattWiser-IGSC23.pdf
+- https://doi.org/10.1145/3634769.3634807
 code: null
-implementation: "Tritonの設計を参考にした自作のマルチGPU推論サーバ（ZeroMQによるコンポーネント間通信、PyTorch 1.12バックエンド、ROCm 5.2）上の研究プロトタイプ。論文中に公式コードURLの明示はないためcodeはnullとした。本記録の一次全文は著者の個人サイトで公開された著者版で確認した。"
+implementation: Tritonの設計を参考にした自作のマルチGPU推論サーバ（ZeroMQによるコンポーネント間通信、PyTorch 1.12バックエンド、ROCm 5.2）上の研究プロトタイプ。論文中に公式コードURLの明示はないためcodeはnullとした。本記録の一次全文は著者の個人サイトで公開された著者版で確認した。
 last_checked: 2026-12-15
 worker_id: muse
-worker_run_key: "muse-20261215-rO6"
-worker_completed_at: "2026-12-15T03:14:00+09:00"
-reference_main_sha: "3134fcabf14d7dbae84938408bd6572ba0b54830"
+worker_run_key: muse-20261215-rO6
+worker_completed_at: '2026-12-15T03:14:00+09:00'
+reference_main_sha: 3134fcabf14d7dbae84938408bd6572ba0b54830
+implementation_status: official-code-not-confirmed
 ---
 
 # 本手法: Power & Resource-Efficient Scheduling for Multi-Model Multi-GPU Inference Servers

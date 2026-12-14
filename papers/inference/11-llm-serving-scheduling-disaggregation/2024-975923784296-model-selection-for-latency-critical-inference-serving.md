@@ -1,48 +1,66 @@
 ---
-canonical_id: "DOI:10.1145/3627703.3629565"
-doi: "10.1145/3627703.3629565"
+canonical_id: DOI:10.1145/3627703.3629565
+doi: 10.1145/3627703.3629565
 openreview_id: null
 last_audited: null
 audit_version: 0
 quality_self_review_passed: true
-quality_self_review_version: "2026-10-07-v1"
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 4883
 quality_method_chars: 1758
 quality_evaluation_chars: 970
 quality_limitation_chars: 380
 storage_targets: []
-bottlenecks: ["クエリ負荷だけを見る保守的なモデル選択が、到着の静かな時間帯に使える高精度モデルへの振り替え機会を逃すこと", "到着パターンを無視した楽観的な選択がバースト時に後続クエリのレイテンシSLO違反を引き起こすこと", "全ワーカーと全モデルを束ねたモデル選択・スケジューリング問題の状態空間が指数的に膨らむこと"]
-hardware_details: "Google Cloud Platform上の実機プロトタイプ。中央コントローラはn2インスタンス（Intel Haswell 128CPU、DRAM 512GB）、ワーカーはn1インスタンス（4CPU、16GB）でTorchServeにより推論を実行"
-quality_effect: "到着間隔パターンをマルコフ決定過程へ組み込み、同じ精度を保ったまま必要ワーカー数を平均18.77%（画像分類）から最大50.00%削減する"
-evidence_locations: ["abstract", "sections 3-4 (MDP formulation, discretization)", "section 6 (implementation)", "section 7 (Fig. 5-6, evaluation)"]
+bottlenecks:
+- クエリ負荷だけを見る保守的なモデル選択が、到着の静かな時間帯に使える高精度モデルへの振り替え機会を逃すこと
+- 到着パターンを無視した楽観的な選択がバースト時に後続クエリのレイテンシSLO違反を引き起こすこと
+- 全ワーカーと全モデルを束ねたモデル選択・スケジューリング問題の状態空間が指数的に膨らむこと
+hardware_details: Google Cloud Platform上の実機プロトタイプ。中央コントローラはn2インスタンス（Intel Haswell 128CPU、DRAM 512GB）、ワーカーはn1インスタンス（4CPU、16GB）でTorchServeにより推論を実行
+quality_effect: 到着間隔パターンをマルコフ決定過程へ組み込み、同じ精度を保ったまま必要ワーカー数を平均18.77%（画像分類）から最大50.00%削減する
+evidence_locations:
+- abstract
+- sections 3-4 (MDP formulation, discretization)
+- section 6 (implementation)
+- section 7 (Fig. 5-6, evaluation)
 references:
 - canonical_id: arXiv:1810.04805
 - canonical_id: arXiv:1512.00567
 references_checked_at: 2026-12-15
 references_source: primary-reference-section
 references_total: 2
-title: "Model Selection for Latency-Critical Inference Serving"
-summary: "推論サービングでは、有限のワーカー群へ載せた複数モデルの中から、レイテンシSLOを満たしつつ精度が最大になるモデルへ各クエリを割り当てるモデル選択・スケジューリング（MS&S）が要る。既存方式はクエリ負荷だけを保守的に見てモデルを選ぶため、到着が途切れる時間帯に高精度だが遅いモデルへ振り替える機会を逃していた。本論文のRAMSISは、クエリ負荷と到着間隔パターンの統計モデルからMS&Sをマルコフ決定過程として定式化し、到着分布ごとに事前計算したワーカー単位のポリシーをオンラインで適用する。Twitterの実運用トレースを用いた評価では、ImageNet画像分類で同じ精度を保ちながら必要リソースを最大50.00%（平均18.77%）削減し、テキスト分類でも最大75.00%（平均28.28%）の削減を示した。"
-list_summary: "到着間隔パターンをマルコフ決定過程でモデル化し、到着の谷間で高精度モデルへ振り替えるポリシーを事前生成することで、同じ精度に必要なワーカー数を最大50%削減したRAMSISの研究。"
-authors: ["Daniel Mendoza", "Francisco Romero", "Caroline Trippel"]
-authors_affiliations: "Stanford University"
+title: Model Selection for Latency-Critical Inference Serving
+summary: 推論サービングでは、有限のワーカー群へ載せた複数モデルの中から、レイテンシSLOを満たしつつ精度が最大になるモデルへ各クエリを割り当てるモデル選択・スケジューリング（MS&S）が要る。既存方式はクエリ負荷だけを保守的に見てモデルを選ぶため、到着が途切れる時間帯に高精度だが遅いモデルへ振り替える機会を逃していた。本論文のRAMSISは、クエリ負荷と到着間隔パターンの統計モデルからMS&Sをマルコフ決定過程として定式化し、到着分布ごとに事前計算したワーカー単位のポリシーをオンラインで適用する。Twitterの実運用トレースを用いた評価では、ImageNet画像分類で同じ精度を保ちながら必要リソースを最大50.00%（平均18.77%）削減し、テキスト分類でも最大75.00%（平均28.28%）の削減を示した。
+list_summary: 到着間隔パターンをマルコフ決定過程でモデル化し、到着の谷間で高精度モデルへ振り替えるポリシーを事前生成することで、同じ精度に必要なワーカー数を最大50%削減したRAMSISの研究。
+authors:
+- Daniel Mendoza
+- Francisco Romero
+- Caroline Trippel
+authors_affiliations: Stanford University
 published: 2024-04-22
-publication: "Proceedings of the Nineteenth European Conference on Computer Systems (EuroSys '24)"
-publication_type: "Conference"
+publication: Proceedings of the Nineteenth European Conference on Computer Systems (EuroSys '24)
+publication_type: Conference
 publication_status: Published
-lineage: ""
-topics: ["モデル選択", "推論サービング", "スケジューリング", "レイテンシSLO", "マルコフ決定過程"]
-importance: "モデル選択の判断材料にクエリ負荷だけでなく到着間隔パターンを明示的に入れ、到着の谷間を高精度モデルへの振り替え機会として定式化し、実運用トレースでリソース削減を実証した点"
-hardware_evaluation: "GCPのn2（中央コントローラ）とn1（ワーカー）VM上のTorchServeプロトタイプで、Twitterの24時間実運用トレース（554,395クエリ）と定常負荷の両方を評価"
-source: "https://cs.stanford.edu/people/dmendo/papers/eurosys24-final.pdf"
-sources: ["https://cs.stanford.edu/people/dmendo/papers/eurosys24-final.pdf", "https://doi.org/10.1145/3627703.3629565"]
-code: "https://github.com/dmmendo/RAMSIS"
-implementation: "シミュレータはPython約1K行、プロトタイプはTorchServeを用いたPython約3K行。公式コードがGitHubで公開されている。本記録の一次全文は著者がStanfordのページで公開した出版社版PDFで確認した。"
+lineage: ''
+topics:
+- モデル選択
+- 推論サービング
+- スケジューリング
+- レイテンシSLO
+- マルコフ決定過程
+importance: モデル選択の判断材料にクエリ負荷だけでなく到着間隔パターンを明示的に入れ、到着の谷間を高精度モデルへの振り替え機会として定式化し、実運用トレースでリソース削減を実証した点
+hardware_evaluation: GCPのn2（中央コントローラ）とn1（ワーカー）VM上のTorchServeプロトタイプで、Twitterの24時間実運用トレース（554,395クエリ）と定常負荷の両方を評価
+source: https://cs.stanford.edu/people/dmendo/papers/eurosys24-final.pdf
+sources:
+- https://cs.stanford.edu/people/dmendo/papers/eurosys24-final.pdf
+- https://doi.org/10.1145/3627703.3629565
+code: https://github.com/dmmendo/RAMSIS
+implementation: シミュレータはPython約1K行、プロトタイプはTorchServeを用いたPython約3K行。公式コードがGitHubで公開されている。本記録の一次全文は著者がStanfordのページで公開した出版社版PDFで確認した。
 last_checked: 2026-12-15
 worker_id: muse
-worker_run_key: "muse-20261215-rO2"
-worker_completed_at: "2026-12-15T03:02:15+09:00"
-reference_main_sha: "a6d4a70cf068b85d66804a1ffab1df557facb52c"
+worker_run_key: muse-20261215-rO2
+worker_completed_at: '2026-12-15T03:02:15+09:00'
+reference_main_sha: a6d4a70cf068b85d66804a1ffab1df557facb52c
+implementation_status: official-code-available
 ---
 
 # Model Selection for Latency-Critical Inference Serving

@@ -1,46 +1,67 @@
 ---
-canonical_id: "DOI:10.64552/wipiec.v12i2.144"
-doi: "10.64552/wipiec.v12i2.144"
+canonical_id: DOI:10.64552/wipiec.v12i2.144
+doi: 10.64552/wipiec.v12i2.144
 openreview_id: null
 last_audited: null
 audit_version: 0
 quality_self_review_passed: true
-quality_self_review_version: "2026-10-07-v1"
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 5780
 quality_method_chars: 2102
 quality_evaluation_chars: 1303
 quality_limitation_chars: 294
 storage_targets: []
-bottlenecks: ["モデルを手作業で分割して断片ごとにコンパイルすると、量子化されたXIRグラフの全体文脈が失われ、DPUへ割り当てられるはずの演算がARM CPUへフォールバックすること", "断片の境界でfixノードが持つ量子化メタデータ（fix_point）が欠落し、数値表現の一貫性が崩れること", "残差接続や分岐の横方向の依存が断片から抜け落ち、構造的に不完全なグラフになること"]
-hardware_details: "実機測定。AMD Xilinx Kria KV260ボード3台のクラスタ（DPU DPUCZDX8G B4096・300MHz、クアッドコアARM Cortex-A53 1.33GHz、DDR4 4GB）をギガビットEthernetで接続。ソフトウェアはUbuntu 22.04 LTS（ARM64）、Vitis AI 3.5.0、SLURM 21.08.5"
-quality_effect: "素朴な分割で50%や4.2%まで落ちたDPU利用率を84.6〜97.6%へ回復させ、最大で約542倍に達したレイテンシの悪化をハードウェア加速として期待される範囲へ戻す"
-evidence_locations: ["abstract", "section IV-A (empirical characterization, Table I)", "section IV-B/C (fragmentation and validation)", "section V (experimental analysis, Tables IV-VI)", "section VI"]
+bottlenecks:
+- モデルを手作業で分割して断片ごとにコンパイルすると、量子化されたXIRグラフの全体文脈が失われ、DPUへ割り当てられるはずの演算がARM CPUへフォールバックすること
+- 断片の境界でfixノードが持つ量子化メタデータ（fix_point）が欠落し、数値表現の一貫性が崩れること
+- 残差接続や分岐の横方向の依存が断片から抜け落ち、構造的に不完全なグラフになること
+hardware_details: 実機測定。AMD Xilinx Kria KV260ボード3台のクラスタ（DPU DPUCZDX8G B4096・300MHz、クアッドコアARM Cortex-A53 1.33GHz、DDR4 4GB）をギガビットEthernetで接続。ソフトウェアはUbuntu 22.04 LTS（ARM64）、Vitis AI 3.5.0、SLURM 21.08.5
+quality_effect: 素朴な分割で50%や4.2%まで落ちたDPU利用率を84.6〜97.6%へ回復させ、最大で約542倍に達したレイテンシの悪化をハードウェア加速として期待される範囲へ戻す
+evidence_locations:
+- abstract
+- section IV-A (empirical characterization, Table I)
+- section IV-B/C (fragmentation and validation)
+- section V (experimental analysis, Tables IV-VI)
+- section VI
 references: []
 references_checked_at: 2026-12-15
 references_source: primary-reference-section
 references_total: 0
-title: "A Compiler-Aware Framework for Partitioned Neural Network Inference on FPGA DPUs"
-summary: "FPGA上のDPUで大きなニューラルネットワークを動かすためにモデルを分割すると、断片ごとに独立にコンパイルする素朴な方法では、量子化XIRグラフの全体文脈が失われてDPUマッピングが崩れ、演算がARM CPUへ落ちてレイテンシが最大で約542倍まで悪化する。本論文は、約30個のマイクロモデルでコンパイラの振る舞いを実証的に調べ、原因が境界での量子化文脈（fixノード）の喪失と、残差接続など横方向依存の欠落にあることを特定した。そのうえで、全体を量子化してからXIRレベルで分割し、境界へ合成fixノードを再構築し、依存関係を閉包まで補完してトポロジカル順序で再構成するフレームワークを提案する。Kria KV260の3台クラスタで、DPU利用率はCNNで50%から84.6〜90.9%、ConvViTで4.2%から86.1〜97.6%へ回復し、レイテンシも加速実行として期待される範囲へ戻った。"
-list_summary: "モデルの素朴な分割で失われるDPUマッピングの原因（境界の量子化文脈の喪失と依存関係の欠落）を特定し、量子化後のXIR分割・fixノード再構築・依存補完でDPU利用率を最大97.6%まで回復させ、最大約542倍のレイテンシ悪化を解消したフレームワークの研究。"
-authors: ["Federico Buccellato", "Luca Mannini", "Corrado De Sio"]
-authors_affiliations: "Politecnico di Torino"
+title: A Compiler-Aware Framework for Partitioned Neural Network Inference on FPGA DPUs
+summary: FPGA上のDPUで大きなニューラルネットワークを動かすためにモデルを分割すると、断片ごとに独立にコンパイルする素朴な方法では、量子化XIRグラフの全体文脈が失われてDPUマッピングが崩れ、演算がARM CPUへ落ちてレイテンシが最大で約542倍まで悪化する。本論文は、約30個のマイクロモデルでコンパイラの振る舞いを実証的に調べ、原因が境界での量子化文脈（fixノード）の喪失と、残差接続など横方向依存の欠落にあることを特定した。そのうえで、全体を量子化してからXIRレベルで分割し、境界へ合成fixノードを再構築し、依存関係を閉包まで補完してトポロジカル順序で再構成するフレームワークを提案する。Kria KV260の3台クラスタで、DPU利用率はCNNで50%から84.6〜90.9%、ConvViTで4.2%から86.1〜97.6%へ回復し、レイテンシも加速実行として期待される範囲へ戻った。
+list_summary: モデルの素朴な分割で失われるDPUマッピングの原因（境界の量子化文脈の喪失と依存関係の欠落）を特定し、量子化後のXIR分割・fixノード再構築・依存補完でDPU利用率を最大97.6%まで回復させ、最大約542倍のレイテンシ悪化を解消したフレームワークの研究。
+authors:
+- Federico Buccellato
+- Luca Mannini
+- Corrado De Sio
+authors_affiliations: Politecnico di Torino
 published: 2026-08-25
-publication: "WiPiEC Journal, vol. 12, no. 2 (DSD'2026 and SEAA'2026 Works in Progress Session)"
-publication_type: "Journal"
+publication: WiPiEC Journal, vol. 12, no. 2 (DSD'2026 and SEAA'2026 Works in Progress Session)
+publication_type: Journal
 publication_status: Published
-lineage: ""
-topics: ["FPGA推論", "DPU", "Vitis AI", "XIR", "モデル分割", "分散推論", "量子化"]
-importance: "モデル分割の失敗を「演算がDPU非対応だから」ではなく「分割でコンパイラの文脈が失われるから」と切り分け、マイクロモデルによる実証的な特性評価で2つの原因（境界の量子化文脈、依存の欠落）を分離して示した点"
-hardware_evaluation: "Kria KV260（DPUCZDX8G B4096、300MHz）3台のクラスタで実機測定。対象は3分岐CNNのParallelExpertsNet 4変種（約1.3M〜364.4Mパラメータ）とConvViT 3変種（約2.3M〜100Mパラメータ）。各設定25回実行し、ウォームアップ5回を除く20回の平均レイテンシを報告"
-source: "https://wipiec.digitalheritage.me/index.php/wipiecjournal/article/download/144/103"
-sources: ["https://wipiec.digitalheritage.me/index.php/wipiecjournal/article/download/144/103", "https://doi.org/10.64552/wipiec.v12i2.144"]
+lineage: ''
+topics:
+- FPGA推論
+- DPU
+- Vitis AI
+- XIR
+- モデル分割
+- 分散推論
+- 量子化
+importance: モデル分割の失敗を「演算がDPU非対応だから」ではなく「分割でコンパイラの文脈が失われるから」と切り分け、マイクロモデルによる実証的な特性評価で2つの原因（境界の量子化文脈、依存の欠落）を分離して示した点
+hardware_evaluation: Kria KV260（DPUCZDX8G B4096、300MHz）3台のクラスタで実機測定。対象は3分岐CNNのParallelExpertsNet 4変種（約1.3M〜364.4Mパラメータ）とConvViT 3変種（約2.3M〜100Mパラメータ）。各設定25回実行し、ウォームアップ5回を除く20回の平均レイテンシを報告
+source: https://wipiec.digitalheritage.me/index.php/wipiecjournal/article/download/144/103
+sources:
+- https://wipiec.digitalheritage.me/index.php/wipiecjournal/article/download/144/103
+- https://doi.org/10.64552/wipiec.v12i2.144
 code: null
-implementation: "Vitis AI 3.5.0の標準フローへ中間段として組み込まれるXIRレベルの分割フレームワーク。量子化・キャリブレーション後に分割し、境界修正、依存補完、Kahnのアルゴリズムによるトポロジカル整列を経て、各断片を独立した.xmodelとしてコンパイルする。断片間の実行調整はTCPまたはSLURM（GRESによるFPGA資源割当て）で行う。論文中に公式コードのURLは示されていないためcodeはnullとした。"
+implementation: Vitis AI 3.5.0の標準フローへ中間段として組み込まれるXIRレベルの分割フレームワーク。量子化・キャリブレーション後に分割し、境界修正、依存補完、Kahnのアルゴリズムによるトポロジカル整列を経て、各断片を独立した.xmodelとしてコンパイルする。断片間の実行調整はTCPまたはSLURM（GRESによるFPGA資源割当て）で行う。論文中に公式コードのURLは示されていないためcodeはnullとした。
 last_checked: 2026-12-15
 worker_id: muse
-worker_run_key: "muse-20261215-rO3"
-worker_completed_at: "2026-12-15T03:06:36+09:00"
-reference_main_sha: "a6d4a70cf068b85d66804a1ffab1df557facb52c"
+worker_run_key: muse-20261215-rO3
+worker_completed_at: '2026-12-15T03:06:36+09:00'
+reference_main_sha: a6d4a70cf068b85d66804a1ffab1df557facb52c
+implementation_status: official-code-not-confirmed
 ---
 
 # A Compiler-Aware Framework for Partitioned Neural Network Inference on FPGA DPUs

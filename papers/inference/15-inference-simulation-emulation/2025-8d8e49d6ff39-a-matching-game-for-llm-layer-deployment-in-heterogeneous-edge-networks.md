@@ -1,46 +1,66 @@
 ---
-canonical_id: "DOI:10.1109/OJCOMS.2025.3561605"
-doi: "10.1109/ojcoms.2025.3561605"
+canonical_id: DOI:10.1109/OJCOMS.2025.3561605
+doi: 10.1109/ojcoms.2025.3561605
 openreview_id: null
 last_audited: null
 audit_version: 0
 quality_self_review_passed: true
-quality_self_review_version: "2026-10-07-v1"
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 4353
 quality_method_chars: 1427
 quality_evaluation_chars: 1027
 quality_limitation_chars: 284
 storage_targets: []
-bottlenecks: ["計算能力とリンク速度がばらばらなエッジノード群へLLMの層を割り当てる配置問題がNP困難であること", "逐次パイプライン実行で前の層の出力を待つ間に生じるバブル時間（遊休時間）が推論レイテンシを押し上げること", "層とノードの双方の選好が互いの割当てに依存する外部性のため、古典的なマッチングの安定性が自明でないこと"]
-hardware_details: "シミュレーションはApple M1 Pro（メモリ32GB）上でPython 3.10とNumPyにより実施。実機テストベッドは4台のエッジノード（Intel Core i7-12700K＋NVIDIA RTX 3090、Ryzen 7 3700X、Intel Core i7-9700K、AMD Ryzen Threadripper 1950X）でLLaMA-7Bを分散配置"
-quality_effect: "安定マッチングに収束する分散手続きで配置を決め、Kolkataゲーム等の代替方式より推論レイテンシを最大で約10%改善する"
-evidence_locations: ["abstract", "section III (problem statement)", "section IV (matching game, stability, complexity)", "section V (simulation and testbed)", "section VI"]
+bottlenecks:
+- 計算能力とリンク速度がばらばらなエッジノード群へLLMの層を割り当てる配置問題がNP困難であること
+- 逐次パイプライン実行で前の層の出力を待つ間に生じるバブル時間（遊休時間）が推論レイテンシを押し上げること
+- 層とノードの双方の選好が互いの割当てに依存する外部性のため、古典的なマッチングの安定性が自明でないこと
+hardware_details: シミュレーションはApple M1 Pro（メモリ32GB）上でPython 3.10とNumPyにより実施。実機テストベッドは4台のエッジノード（Intel Core i7-12700K＋NVIDIA RTX 3090、Ryzen 7 3700X、Intel Core i7-9700K、AMD Ryzen Threadripper 1950X）でLLaMA-7Bを分散配置
+quality_effect: 安定マッチングに収束する分散手続きで配置を決め、Kolkataゲーム等の代替方式より推論レイテンシを最大で約10%改善する
+evidence_locations:
+- abstract
+- section III (problem statement)
+- section IV (matching game, stability, complexity)
+- section V (simulation and testbed)
+- section VI
 references: []
 references_checked_at: 2026-12-15
 references_source: primary-reference-section
 references_total: 0
-title: "A Matching Game for LLM Layer Deployment in Heterogeneous Edge Networks"
-summary: "LLMを計算能力もリンク速度も異なるエッジノード群へ分散配置すると、層ごとの処理時間と層間転送時間の合計である推論レイテンシを最小化する割当て問題はNP困難になり、さらに逐次実行では前の層の出力を待つバブル時間が生じる。本論文は、層とノードが互いに選好を表明する両面マッチングゲームとして配置を定式化する。層側の選好は処理時間にバブル時間を加えた値、ノード側の選好は前層からの転送時間で決まり、外部性のある選好のもとでも二面交換安定マッチング（S2ES）へ収束することを証明する。シミュレーションと自動運転支援を想定した4ノードの実機テストベッド（LLaMA-7B）で、Kolkataゲーム等の代替方式より推論レイテンシが最大で約10%改善した。"
-list_summary: "異種エッジノードへのLLM層配置を、バブル時間を外部性として組み込んだ両面マッチングゲームで解き、安定性（S2ESへの収束）を証明したうえで、シミュレーションとLLaMA-7Bの実機テストベッドでKolkataゲーム比最大約10%のレイテンシ改善を示した研究。"
-authors: ["Benedetta Picano", "Dinh Thai Hoang", "Diep N. Nguyen"]
-authors_affiliations: "University of Florence; University of Technology Sydney"
+title: A Matching Game for LLM Layer Deployment in Heterogeneous Edge Networks
+summary: LLMを計算能力もリンク速度も異なるエッジノード群へ分散配置すると、層ごとの処理時間と層間転送時間の合計である推論レイテンシを最小化する割当て問題はNP困難になり、さらに逐次実行では前の層の出力を待つバブル時間が生じる。本論文は、層とノードが互いに選好を表明する両面マッチングゲームとして配置を定式化する。層側の選好は処理時間にバブル時間を加えた値、ノード側の選好は前層からの転送時間で決まり、外部性のある選好のもとでも二面交換安定マッチング（S2ES）へ収束することを証明する。シミュレーションと自動運転支援を想定した4ノードの実機テストベッド（LLaMA-7B）で、Kolkataゲーム等の代替方式より推論レイテンシが最大で約10%改善した。
+list_summary: 異種エッジノードへのLLM層配置を、バブル時間を外部性として組み込んだ両面マッチングゲームで解き、安定性（S2ESへの収束）を証明したうえで、シミュレーションとLLaMA-7Bの実機テストベッドでKolkataゲーム比最大約10%のレイテンシ改善を示した研究。
+authors:
+- Benedetta Picano
+- Dinh Thai Hoang
+- Diep N. Nguyen
+authors_affiliations: University of Florence; University of Technology Sydney
 published: 2025-04-16
-publication: "IEEE Open Journal of the Communications Society, vol. 6, pp. 3795-3805"
-publication_type: "Journal"
+publication: IEEE Open Journal of the Communications Society, vol. 6, pp. 3795-3805
+publication_type: Journal
 publication_status: Published
-lineage: ""
-topics: ["分散推論", "エッジコンピューティング", "層配置", "マッチング理論", "パイプライン並列", "バブル時間"]
-importance: "層配置の最適化問題を、層とノード双方の選好とバブル時間の外部性を明示的に扱うマッチングゲームとして定式化し、外部性がある設定でも安定マッチングへの収束を証明した点"
-hardware_evaluation: "シミュレーション（M1 Pro、層数32・ノード数5〜12の一様乱数設定を1,000回平均）と、4台の異種エッジノードにLLaMA-7Bを分散配置しCARLA-Leaderboardの自動運転支援データで測る実機テストベッドの二本立て"
-source: "https://ieeexplore.ieee.org/ielx8/8782661/10829557/10966456.pdf?arnumber=10966456"
-sources: ["https://ieeexplore.ieee.org/ielx8/8782661/10829557/10966456.pdf?arnumber=10966456", "https://doi.org/10.1109/OJCOMS.2025.3561605"]
+lineage: ''
+topics:
+- 分散推論
+- エッジコンピューティング
+- 層配置
+- マッチング理論
+- パイプライン並列
+- バブル時間
+importance: 層配置の最適化問題を、層とノード双方の選好とバブル時間の外部性を明示的に扱うマッチングゲームとして定式化し、外部性がある設定でも安定マッチングへの収束を証明した点
+hardware_evaluation: シミュレーション（M1 Pro、層数32・ノード数5〜12の一様乱数設定を1,000回平均）と、4台の異種エッジノードにLLaMA-7Bを分散配置しCARLA-Leaderboardの自動運転支援データで測る実機テストベッドの二本立て
+source: https://ieeexplore.ieee.org/ielx8/8782661/10829557/10966456.pdf?arnumber=10966456
+sources:
+- https://ieeexplore.ieee.org/ielx8/8782661/10829557/10966456.pdf?arnumber=10966456
+- https://doi.org/10.1109/OJCOMS.2025.3561605
 code: null
-implementation: "提案アルゴリズム（PMA）は選好リストの構築と提案・受諾の反復からなる分散手続きで、シミュレーションはPython 3.10とNumPyによるカスタムロジックで実装された。論文中に公式コードのURLは示されていないためcodeはnullとした。"
+implementation: 提案アルゴリズム（PMA）は選好リストの構築と提案・受諾の反復からなる分散手続きで、シミュレーションはPython 3.10とNumPyによるカスタムロジックで実装された。論文中に公式コードのURLは示されていないためcodeはnullとした。
 last_checked: 2026-12-15
 worker_id: muse
-worker_run_key: "muse-20261215-rO3"
-worker_completed_at: "2026-12-15T03:06:36+09:00"
-reference_main_sha: "a6d4a70cf068b85d66804a1ffab1df557facb52c"
+worker_run_key: muse-20261215-rO3
+worker_completed_at: '2026-12-15T03:06:36+09:00'
+reference_main_sha: a6d4a70cf068b85d66804a1ffab1df557facb52c
+implementation_status: official-code-not-confirmed
 ---
 
 # A Matching Game for LLM Layer Deployment in Heterogeneous Edge Networks

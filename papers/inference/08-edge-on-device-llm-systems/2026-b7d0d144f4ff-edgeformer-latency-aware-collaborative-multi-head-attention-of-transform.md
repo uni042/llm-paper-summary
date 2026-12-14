@@ -1,20 +1,30 @@
 ---
-canonical_id: "DOI:10.18653/v1/2026.acl-long.2007"
-doi: "10.18653/v1/2026.acl-long.2007"
+canonical_id: DOI:10.18653/v1/2026.acl-long.2007
+doi: 10.18653/v1/2026.acl-long.2007
 openreview_id: null
 last_audited: null
 audit_version: 0
 quality_self_review_passed: true
-quality_self_review_version: "2026-10-07-v1"
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 5019
 quality_method_chars: 2036
 quality_evaluation_chars: 871
 quality_limitation_chars: 348
 storage_targets: []
-bottlenecks: ["静的なモデル分割ではエッジ側の資源変動に追随できず、遅延が悪化すること", "マルチヘッド注意を一律に扱うと、意味的に重要なヘッドと冗長なヘッドの区別がつかず、並列化と枝刈りの機会を逃すこと"]
-hardware_details: "実機測定。約13TFLOPS・メモリ11GBの同等構成の計算機3台をPyTorchとNVIDIAの集合通信ライブラリで接続したエッジ実験環境で評価。異種構成の可視化実験では20TFLOPS、13TFLOPS、7TFLOPSの3台も使用"
-quality_effect: "HFAccelerate比で全体の推論遅延を最大2.01倍高速化し、精度低下は1.06ポイント以内に抑える"
-evidence_locations: ["abstract", "section 1 (Figure 1)", "section 2", "section 3 (LiScore, cMHA)", "section 4.2 (Table 2)", "section 4.3-4.4", "ablation (Table 3)", "Limitations"]
+bottlenecks:
+- 静的なモデル分割ではエッジ側の資源変動に追随できず、遅延が悪化すること
+- マルチヘッド注意を一律に扱うと、意味的に重要なヘッドと冗長なヘッドの区別がつかず、並列化と枝刈りの機会を逃すこと
+hardware_details: 実機測定。約13TFLOPS・メモリ11GBの同等構成の計算機3台をPyTorchとNVIDIAの集合通信ライブラリで接続したエッジ実験環境で評価。異種構成の可視化実験では20TFLOPS、13TFLOPS、7TFLOPSの3台も使用
+quality_effect: HFAccelerate比で全体の推論遅延を最大2.01倍高速化し、精度低下は1.06ポイント以内に抑える
+evidence_locations:
+- abstract
+- section 1 (Figure 1)
+- section 2
+- section 3 (LiScore, cMHA)
+- section 4.2 (Table 2)
+- section 4.3-4.4
+- ablation (Table 3)
+- Limitations
 references:
 - canonical_id: arXiv:2303.08774
 - canonical_id: arXiv:2307.09288
@@ -22,28 +32,40 @@ references:
 references_checked_at: 2026-12-15
 references_source: primary-reference-section
 references_total: 3
-title: "EdgeFormer: Latency-Aware Collaborative Multi-Head Attention of Transformer Inference in Edge Networks"
-summary: "クラウドへデータを送らずエッジ側でトランスフォーマーを動かす協調推論では、静的なモデル分割が資源変動に追随できず、注意ヘッドを一律に扱うため冗長な計算も残る。本論文のEdgeFormerは、保存容量あたりの計算効率が高い計算機へ連続したブロック区間を優先的に割り当てる動的ブロック配置と、注意ヘッドの意味的な重要度と実行遅延を組み合わせた指標LiScoreで重要なヘッドを計算機へ分散し冗長なヘッドを枝刈りする協調マルチヘッド注意cMHAを組み合わせる。類似ヘッドの過去のスコアを再利用する検索機構で、重要度の再計算の負担も抑える。GPT2-LargeとOPT-1.3B、6.7B、13BをSuperGLUEの4課題で測った評価では、HFAccelerate比で全体の遅延が最大2.01倍高速化し、精度低下は1.06ポイント以内だった。"
-list_summary: "保存容量あたりの計算効率でブロック配置を決め、遅延を織り込んだ重要度LiScoreで注意ヘッドをエッジ計算機へ分散・枝刈りする協調推論の枠組みで、HFAccelerate比で最大2.01倍の高速化と1.06ポイント以内の精度低下を示した研究。"
-authors: ["Yiming Yao", "Jianwei Niu", "Bin Dai", "Tao Ren"]
-authors_affiliations: "Beihang University; Hangzhou Innovation Institute of Beihang University; Institute of Software, Chinese Academy of Sciences"
+title: 'EdgeFormer: Latency-Aware Collaborative Multi-Head Attention of Transformer Inference in Edge Networks'
+summary: クラウドへデータを送らずエッジ側でトランスフォーマーを動かす協調推論では、静的なモデル分割が資源変動に追随できず、注意ヘッドを一律に扱うため冗長な計算も残る。本論文のEdgeFormerは、保存容量あたりの計算効率が高い計算機へ連続したブロック区間を優先的に割り当てる動的ブロック配置と、注意ヘッドの意味的な重要度と実行遅延を組み合わせた指標LiScoreで重要なヘッドを計算機へ分散し冗長なヘッドを枝刈りする協調マルチヘッド注意cMHAを組み合わせる。類似ヘッドの過去のスコアを再利用する検索機構で、重要度の再計算の負担も抑える。GPT2-LargeとOPT-1.3B、6.7B、13BをSuperGLUEの4課題で測った評価では、HFAccelerate比で全体の遅延が最大2.01倍高速化し、精度低下は1.06ポイント以内だった。
+list_summary: 保存容量あたりの計算効率でブロック配置を決め、遅延を織り込んだ重要度LiScoreで注意ヘッドをエッジ計算機へ分散・枝刈りする協調推論の枠組みで、HFAccelerate比で最大2.01倍の高速化と1.06ポイント以内の精度低下を示した研究。
+authors:
+- Yiming Yao
+- Jianwei Niu
+- Bin Dai
+- Tao Ren
+authors_affiliations: Beihang University; Hangzhou Innovation Institute of Beihang University; Institute of Software, Chinese Academy of Sciences
 published: 2026-01-01
-publication: "Proceedings of the Association for Computational Linguistics (ACL 2026), pages 43346-43361"
-publication_type: "Conference"
+publication: Proceedings of the Association for Computational Linguistics (ACL 2026), pages 43346-43361
+publication_type: Conference
 publication_status: Published
-lineage: ""
-topics: ["エッジ協調推論", "分散推論", "マルチヘッド注意", "ヘッド枝刈り", "動的配置"]
-importance: "注意ヘッド単位の分散と枝刈りを、意味的な重要度と実行遅延の複合指標で一体に決める点と、ブロック配置を保存容量あたりの計算効率で決める点"
-hardware_evaluation: "約13TFLOPS・11GBの計算機3台の同等構成環境で測定。対象はGPT2-Large、OPT-1.3B、OPT-6.7B、OPT-13B（FP16）で、課題はSuperGLUEのReCoRD、BoolQ、MultiRC、WiC"
-source: "https://aclanthology.org/2026.acl-long.2007.pdf"
-sources: ["https://aclanthology.org/2026.acl-long.2007.pdf", "https://doi.org/10.18653/v1/2026.acl-long.2007"]
-code: "https://github.com/yymmine/EdgeFormer"
-implementation: "PyTorchとNVIDIAの集合通信ライブラリで実装した研究プロトタイプ。公式コードは論文中に示されたGitHubリポジトリで公開されている。本記録の一次全文はACL Anthologyで公開された出版社版PDFで確認した。"
+lineage: ''
+topics:
+- エッジ協調推論
+- 分散推論
+- マルチヘッド注意
+- ヘッド枝刈り
+- 動的配置
+importance: 注意ヘッド単位の分散と枝刈りを、意味的な重要度と実行遅延の複合指標で一体に決める点と、ブロック配置を保存容量あたりの計算効率で決める点
+hardware_evaluation: 約13TFLOPS・11GBの計算機3台の同等構成環境で測定。対象はGPT2-Large、OPT-1.3B、OPT-6.7B、OPT-13B（FP16）で、課題はSuperGLUEのReCoRD、BoolQ、MultiRC、WiC
+source: https://aclanthology.org/2026.acl-long.2007.pdf
+sources:
+- https://aclanthology.org/2026.acl-long.2007.pdf
+- https://doi.org/10.18653/v1/2026.acl-long.2007
+code: https://github.com/yymmine/EdgeFormer
+implementation: PyTorchとNVIDIAの集合通信ライブラリで実装した研究プロトタイプ。公式コードは論文中に示されたGitHubリポジトリで公開されている。本記録の一次全文はACL Anthologyで公開された出版社版PDFで確認した。
 last_checked: 2026-12-15
 worker_id: muse
-worker_run_key: "muse-20261215-rO4"
-worker_completed_at: "2026-12-15T03:11:27+09:00"
-reference_main_sha: "3134fcabf14d7dbae84938408bd6572ba0b54830"
+worker_run_key: muse-20261215-rO4
+worker_completed_at: '2026-12-15T03:11:27+09:00'
+reference_main_sha: 3134fcabf14d7dbae84938408bd6572ba0b54830
+implementation_status: official-code-available
 ---
 
 # EdgeFormer: Latency-Aware Collaborative Multi-Head Attention of Transformer Inference in Edge Networks

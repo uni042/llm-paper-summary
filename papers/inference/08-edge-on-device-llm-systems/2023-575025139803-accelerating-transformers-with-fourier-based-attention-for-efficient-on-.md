@@ -1,47 +1,65 @@
 ---
-canonical_id: "DOI:10.1109/ISOCC59558.2023.10396620"
-doi: "10.1109/isocc59558.2023.10396620"
+canonical_id: DOI:10.1109/ISOCC59558.2023.10396620
+doi: 10.1109/isocc59558.2023.10396620
 openreview_id: null
 last_audited: null
 audit_version: 0
 quality_self_review_passed: true
-quality_self_review_version: "2026-10-07-v1"
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 3795
 quality_method_chars: 1528
 quality_evaluation_chars: 570
 quality_limitation_chars: 281
 storage_targets: []
-bottlenecks: ["マルチヘッドアテンションの系列長に対する二乗の計算量と低い演算密度がエッジデバイス上の推論を重くすること", "離散フーリエ変換が複素数演算を必要とし、低ビット整数演算中心の推論アクセラレータと噛み合わないこと", "アテンションに付随するリシェイプや転置などのメモリ集約的な演算が既存のDNNアクセラレータへの適応を悪くすること"]
-hardware_details: "オープンソースのテンソルアクセラレータVTAをXilinx PYNQ-Z2ボードへ合成し、TVMコンパイラで8ビット量子化したマルチヘッドアテンション層とフーリエ注意層の推論レイテンシを実測"
-quality_effect: "入力の虚部が常にゼロで出力の実部だけが次へ渡る性質を使い、DFT行列の冗長な演算を半分に削って、フーリエ注意のレイテンシをマルチヘッドアテンション比で最大70.7%（平均29.6%）改善する"
-evidence_locations: ["abstract", "section III (DFT matrix optimization, Eq. 1-3)", "section IV (Fig. 3, evaluation on VTA)"]
+bottlenecks:
+- マルチヘッドアテンションの系列長に対する二乗の計算量と低い演算密度がエッジデバイス上の推論を重くすること
+- 離散フーリエ変換が複素数演算を必要とし、低ビット整数演算中心の推論アクセラレータと噛み合わないこと
+- アテンションに付随するリシェイプや転置などのメモリ集約的な演算が既存のDNNアクセラレータへの適応を悪くすること
+hardware_details: オープンソースのテンソルアクセラレータVTAをXilinx PYNQ-Z2ボードへ合成し、TVMコンパイラで8ビット量子化したマルチヘッドアテンション層とフーリエ注意層の推論レイテンシを実測
+quality_effect: 入力の虚部が常にゼロで出力の実部だけが次へ渡る性質を使い、DFT行列の冗長な演算を半分に削って、フーリエ注意のレイテンシをマルチヘッドアテンション比で最大70.7%（平均29.6%）改善する
+evidence_locations:
+- abstract
+- section III (DFT matrix optimization, Eq. 1-3)
+- section IV (Fig. 3, evaluation on VTA)
 references:
 - canonical_id: arXiv:2105.03824
 references_checked_at: 2026-12-15
 references_source: primary-reference-section
 references_total: 1
-title: "Accelerating Transformers with Fourier-Based Attention for Efficient On-Device Inference"
-summary: "マルチヘッドアテンションは系列長に対する二乗の計算量とメモリ集約的な演算のため、エッジデバイス上のTransformer推論の重荷になる。FNetが提案したフーリエ注意はアテンションを2次元離散フーリエ変換（DFT）へ置き換えるが、DFTの複素数演算はシストリックアレイ型のエッジ向けアクセラレータでは未開拓だった。本論文は、テンソルアクセラレータVTA上でTransformer推論を分析し、複素行列を実数行列へ変換したうえで、フーリエ注意では入力の虚部が常にゼロで出力の実部だけが次へ渡る性質を使い、DFT行列の冗長な演算を除いて計算量を半分に削る最適化を提案する。PYNQ-Z2上の実測では、フーリエ注意の推論レイテンシがマルチヘッドアテンション比で最大70.7%、幾何平均で29.6%改善した。"
-list_summary: "フーリエ注意のDFTをVTA向けに実数行列化し、虚部まわりの冗長演算を半分削る最適化で、オンデバイス推論レイテンシをマルチヘッドアテンション比で最大70.7%改善した研究。"
-authors: ["Hyeonjin Jo", "Chaerin Sim", "Jaewoo Park", "Jongeun Lee"]
-authors_affiliations: "Ulsan National Institute of Science and Technology (UNIST)"
+title: Accelerating Transformers with Fourier-Based Attention for Efficient On-Device Inference
+summary: マルチヘッドアテンションは系列長に対する二乗の計算量とメモリ集約的な演算のため、エッジデバイス上のTransformer推論の重荷になる。FNetが提案したフーリエ注意はアテンションを2次元離散フーリエ変換（DFT）へ置き換えるが、DFTの複素数演算はシストリックアレイ型のエッジ向けアクセラレータでは未開拓だった。本論文は、テンソルアクセラレータVTA上でTransformer推論を分析し、複素行列を実数行列へ変換したうえで、フーリエ注意では入力の虚部が常にゼロで出力の実部だけが次へ渡る性質を使い、DFT行列の冗長な演算を除いて計算量を半分に削る最適化を提案する。PYNQ-Z2上の実測では、フーリエ注意の推論レイテンシがマルチヘッドアテンション比で最大70.7%、幾何平均で29.6%改善した。
+list_summary: フーリエ注意のDFTをVTA向けに実数行列化し、虚部まわりの冗長演算を半分削る最適化で、オンデバイス推論レイテンシをマルチヘッドアテンション比で最大70.7%改善した研究。
+authors:
+- Hyeonjin Jo
+- Chaerin Sim
+- Jaewoo Park
+- Jongeun Lee
+authors_affiliations: Ulsan National Institute of Science and Technology (UNIST)
 published: 2023-10-25
-publication: "2023 20th International SoC Design Conference (ISOCC)"
-publication_type: "Conference"
+publication: 2023 20th International SoC Design Conference (ISOCC)
+publication_type: Conference
 publication_status: Published
-lineage: ""
-topics: ["フーリエ注意", "オンデバイス推論", "DFT高速化", "テンソルアクセラレータ", "アテンション"]
-importance: "フーリエ注意をエッジ向けシストリックアレイへ載せる際の障壁である複素数演算を、実数行列化と虚部の冗長演算の除去で解き、実機のレイテンシ改善まで示した点"
-hardware_evaluation: "VTAをXilinx PYNQ-Z2へ合成し、TVMで8ビット量子化した層単位のレイテンシを、系列長と隠れ次元を変えて実測"
-source: "https://iccl.unist.ac.kr/~jlee/pubs/files/c23-isocc.pdf"
-sources: ["https://iccl.unist.ac.kr/~jlee/pubs/files/c23-isocc.pdf", "https://doi.org/10.1109/isocc59558.2023.10396620"]
+lineage: ''
+topics:
+- フーリエ注意
+- オンデバイス推論
+- DFT高速化
+- テンソルアクセラレータ
+- アテンション
+importance: フーリエ注意をエッジ向けシストリックアレイへ載せる際の障壁である複素数演算を、実数行列化と虚部の冗長演算の除去で解き、実機のレイテンシ改善まで示した点
+hardware_evaluation: VTAをXilinx PYNQ-Z2へ合成し、TVMで8ビット量子化した層単位のレイテンシを、系列長と隠れ次元を変えて実測
+source: https://iccl.unist.ac.kr/~jlee/pubs/files/c23-isocc.pdf
+sources:
+- https://iccl.unist.ac.kr/~jlee/pubs/files/c23-isocc.pdf
+- https://doi.org/10.1109/isocc59558.2023.10396620
 code: null
-implementation: "VTAとTVMコンパイラを用いた研究実装。論文中に公式コードURLの明示はないためcodeはnullとした。本記録の一次全文は著者研究室のページで公開されたPDFで確認した。"
+implementation: VTAとTVMコンパイラを用いた研究実装。論文中に公式コードURLの明示はないためcodeはnullとした。本記録の一次全文は著者研究室のページで公開されたPDFで確認した。
 last_checked: 2026-12-15
 worker_id: muse
-worker_run_key: "muse-20261215-rO2"
-worker_completed_at: "2026-12-15T03:02:15+09:00"
-reference_main_sha: "a6d4a70cf068b85d66804a1ffab1df557facb52c"
+worker_run_key: muse-20261215-rO2
+worker_completed_at: '2026-12-15T03:02:15+09:00'
+reference_main_sha: a6d4a70cf068b85d66804a1ffab1df557facb52c
+implementation_status: official-code-not-confirmed
 ---
 
 # Accelerating Transformers with Fourier-Based Attention for Efficient On-Device Inference
