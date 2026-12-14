@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "PivotDraft: Redrafting Beyond the First Tree in Speculative Decoding",
+      "source_url": "https://arxiv.org/abs/2612.18073",
+      "year": 2026,
+      "published": "2026-12-11",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Under a fixed verification budget, tree-based speculative decoding trades branching width against path depth, limiting the target model to one bonus token once verification reaches a leaf. Previewing a draft tree with an intermediate proxy identifies a promising path, yet pruning existing branches cannot add tokens beyond its leaves, while redrafting within the round risks duplicate prefix-cache overhead and cascading rejections from proxy errors. To address these challenges, we introduce PivotDraft, which adds a shared-cache FP8 preview-and-redraft stage before single-pass BF16 verification. Reading the target's confirmed BF16 KV cache directly, the FP8 proxy traces a provisional trunk and predicts an in-tree or off-tree endpoint, from which the parallel block drafter expands a continuation subtree. Across five datasets (HumanEval, MBPP, GSM8K, MATH-500, and Stanford Alpaca) on Qwen3-4B and Qwen3-8B under greedy decoding and temperature-one sampling, PivotDraft raises mean acceptance length to 16.75-19.57 tokens with exact token-level equivalence to the same-width BF16 reference, achieving 7.54-13.07x end-to-end speedup over BF16 autoregressive decoding and outperforming the fastest tuned direct trees by 9.28%-13.87%.",
+      "identifiers": [
+        "SemanticScholar:02eb0772600b8b0ca4f6913718db23c9c027dc05"
+      ],
+      "semantic_scholar_id": "02eb0772600b8b0ca4f6913718db23c9c027dc05",
+      "canonical_id": "arXiv:2612.18073",
+      "arxiv_id": "2612.18073",
+      "authors": [
+        "Ling-Xiao Fu",
+        "Tian-Ci Meng",
+        "Wen-Ji Wang",
+        "Hao-Yu Li",
+        "Xiao-Tong Ji",
+        "Rui Zhai",
+        "Ke Lu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      },
+      "reason": "木構造投機的デコードでBF16検証前に共有KVキャッシュを用いたFP8プロキシで暫定幹を予測・再ドラフトするPivotDraftを提案し、平均受理長16.75-19.57・最大13.07倍の高速化を示しており核心対象。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "Gordian: Cutting the Knot to Upcycle Transformers into Position-Free Long-Context Hybrids",
+      "source_url": "https://arxiv.org/abs/2612.18111",
+      "year": 2026,
+      "published": "2026-12-11",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Hybrid language models interleave linear-attention or state-space layers with a few softmax-attention layers. Because the recurrent layers encode token order, hybrids pretrained from scratch can drop positional encodings, but the cheap route to a hybrid, upcycling a pretrained transformer, inherits the teacher's rotary embeddings (RoPE) and their limit at the trained length. Gordian removes RoPE during upcycling, with no pretraining, once two things are right. Timing: removed late in distillation, RoPE costs 7.3 points that the model never recovers; removed on random steps early, it costs little. Memory: past the trained window the hybrid fails not in attention but in the linear layers that now carry position, which keep more history than they saw in training; a training-free memory floor and attention temperature correct this, and CARVE places the attention layers. On eight hybrids from four base models, our NoLo models stay within 3 points of their RoPE twins inside the trained window in 22 of 24 cells and match or beat them at 256k, four times the trained length, while decoding 3x faster than the dense base with 3% of its KV cache. On natively pretrained Qwen3.5, NoPE leads its RoPE twin at 2B and is level at 4B except at 128k; pretrained from scratch, it also beats RoPE. (Code and models will be released soon.)",
+      "identifiers": [
+        "SemanticScholar:7271e12c11e4f65d1a4357064ca6c54a28456f9a"
+      ],
+      "semantic_scholar_id": "7271e12c11e4f65d1a4357064ca6c54a28456f9a",
+      "canonical_id": "arXiv:2612.18111",
+      "arxiv_id": "2612.18111",
+      "authors": [
+        "Vansh Bhatia",
+        "Mehdi Rezagholizadeh",
+        "A. Jafari",
+        "Vikram Appia",
+        "Zhen-Yu Gu",
+        "Emad Barsoum"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      },
+      "reason": "学習済みTransformerを事前学習なしで線形注意・SSMハイブリッド（NoLo）へ変換し、RoPE除去とメモリ下限・CARVE層配置により256k文脈でKVキャッシュ3%・3倍高速デコードを達成するGordianを提案しており核心対象。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "SurvGL: Dynamic Distributional Forecasting of Remaining Generation Length in Large Language Models",
+      "source_url": "https://arxiv.org/abs/2612.18160",
+      "year": 2026,
+      "published": "2026-12-11",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Accurately predicting large language model (LLM) generation length is critical for latency-aware scheduling, memory allocation, and cost-efficient serving. However, LLM generation length is inherently stochastic and difficult to predict. Prompt-based length estimates fail to account for information revealed during generation, while point estimates cannot quantify the uncertainty associated with response length, particularly the risk of substantially longer outputs. We therefore propose SurvGL (Survival-based Generation Length distribution modeling), which uses LLM decoder hidden states to forecast the full distribution of remaining generation length. A lightweight multilayer perceptron (MLP) estimates the discrete-time hazard of end-of-sequence (EOS) emission. The survival likelihood accommodates right-censored observations from truncated or interrupted requests. We also introduce SurvGL-AR(1), which applies a first-order autoregressive update to smooth decoder hidden states across successive decoding steps. Across four LLMs, three datasets, and three decoding settings, SurvGL and SurvGL-AR(1) achieve lower step-weighted integrated Brier scores (Global-IBS) than both baselines in 31 and 30 of the 36 configurations, respectively. Their prediction heads update 128 forecasts in 0.17--0.40\\,ms per batch, with speedups of 4.1--14.8 times over the faster baseline. These results support further implementation of SurvGL for uncertainty-aware LLM serving.",
+      "identifiers": [
+        "SemanticScholar:2b73e8fe0849c1b11ecf16dc7f0db805f97bb226"
+      ],
+      "semantic_scholar_id": "2b73e8fe0849c1b11ecf16dc7f0db805f97bb226",
+      "canonical_id": "arXiv:2612.18160",
+      "arxiv_id": "2612.18160",
+      "authors": [
+        "Gan-Sen Deng",
+        "C. Xian",
+        "Lian-Bing Deng"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      },
+      "reason": "LLMサービングの遅延意識スケジューリングやメモリ確保に向け、デコーダ隠れ状態から離散時間ハザードとAR(1)平滑化で残余生成長分布を予測するSurvGLを提案しており核心対象。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "RedRSI-Serve: A Trustworthy, High-Efficiency, and Self-Evolving Multi-Agent RSI System for Production LLM Serving",
+      "source_url": "https://arxiv.org/abs/2612.18163",
+      "year": 2026,
+      "published": "2026-12-11",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Deploying large language models (LLMs) across heterogeneous accelerators and diverse serving workloads demands coordinated optimization across operator kernels, computation graphs, request schedulers, and collective communication. Recent coding agents have shown strong promise in isolated operator synthesis, motivating broader recursive self-improvement for AI infrastructure (Infra RSI) across full-stack serving engines. In production deployments, however, existing Infra RSI pipelines remain fragile and slow: unconstrained agents risk out-of-bounds edits or runtime crashes, static agent setups fail to adapt or accumulate knowledge as bottlenecks shift, sequential agent--accelerator loops suffer severe mutual-waiting bubbles, and black-box engine restarts incur heavy checkpoint-reload delays. To address these limitations, we propose a dual-evolving multi-agent Infra RSI workflow---maintaining concurrent domain-specialized agent streams whose active agent selection and per-agent internal workflows both adapt and meta-evolve across runs alongside hardware-scoped experience memory---together with RedRSI-Serve, a co-designed serving optimization system. RedRSI-Serve confines all agent modifications strictly inside legitimate serving-engine layers while overlapping CPU validation and compilation behind active accelerator runs under an end-to-end lossless fidelity gate, pipelines concurrent specialist agents through a verification task scheduler, and introduces an RSI-adapted serving engine backed by persistent weight and compiled-graph caches---updating policies and kernel code live without restarts while cutting per-trial verification latency by up to 90%.",
+      "identifiers": [
+        "SemanticScholar:53aa8e6858b0dce505c8b92df194bc18c59fff01"
+      ],
+      "semantic_scholar_id": "53aa8e6858b0dce505c8b92df194bc18c59fff01",
+      "canonical_id": "arXiv:2612.18163",
+      "arxiv_id": "2612.18163",
+      "authors": [
+        "Jun-Tong Wu",
+        "Jun-Yi Chen",
+        "Yi-Fei Liu",
+        "Rong-Qian Wang",
+        "Xu-Wei Li",
+        "Hao Zeng",
+        "Jun-Bin Pan",
+        "Si-Qi Fan",
+        "Ming-Hao Li",
+        "Liu-Jie Zhang",
+        "Xian-Wei Zhao",
+        "Wei-Hang Chen"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      },
+      "reason": "商用LLMサービング向けに演算カーネル・計算グラフ・要求スケジューラ・集合通信を協調最適化し、ハードウェア別経験メモリを用いて安全境界内で自己進化するマルチエージェント基盤RedRSI-Serveを提案しており核心対象。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "Separating Weight-Derived and Activation-Dependent Components of Adjacent-Layer KV Dependencies for KV Cache Compression",
+      "source_url": "https://arxiv.org/abs/2612.18227",
+      "year": 2026,
+      "published": "2026-12-11",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Key-value (KV) cache compression is essential for reducing the persistent memory footprint of long-context large language model inference. However, existing methods either suffer substantial quality degradation under extremely low-bit compression or rely on calibration data and predictor fitting. In this paper, we show that the exact dependency between adjacent-layer KV caches can be decomposed into a weight-derived static mapping and an activation-dependent dynamic mapping. Based on this insight, we propose PrismCache, a training-free predictive KV cache compression framework that separates these two components through the Weight-Derived Base Transform (WBT) and the Chunk-Level Correction (CLC). The WBT derives shared closed-form adjacent-layer predictors solely from model weights to capture the static component. These predictors remain fixed throughout inference. The CLC adapts WBT predictions to activation-dependent variations via a lightweight per-channel diagonal affine correction, while compressing the remaining prediction residuals to capture the dynamic component. Experiments under extremely low-bit settings show that PrismCache reduces WikiText-2 perplexity by about 17\\% and improves LongBench scores by about 11\\% on average compared with representative calibration-free baselines. Meanwhile, PrismCache achieves performance competitive with calibration-based baselines, while requiring neither calibration data nor predictor training.",
+      "identifiers": [
+        "SemanticScholar:39d68be3770af3a1a728c64cf70a4ec600d4b05d"
+      ],
+      "semantic_scholar_id": "39d68be3770af3a1a728c64cf70a4ec600d4b05d",
+      "canonical_id": "arXiv:2612.18227",
+      "arxiv_id": "2612.18227",
+      "authors": [
+        "Lixinran Tang",
+        "Wen-Xuan Zhou",
+        "Zhi-Hao Qu",
+        "Shi-Hong Hu",
+        "Bao-Liu Ye"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      },
+      "reason": "隣接層間のKV依存性を重み由来の静的変換WBTと活性値依存の動的補正CLCへ分離し、極低ビット下でも学習不要で予測的KVキャッシュ圧縮を行うPrismCacheを提案しており核心対象。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-75f0d452de8d",
+    "round": "libimp-75f0d452de8de7a5-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 14,
+    "round_submission_count": 3,
+    "round_submission_index": 2,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-75f0d452de8de7a5-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-75f0d452de8de7a5-pre01.json",
+    "receipt": "sha256:53be61691d83e62a174c18bd6e436d0dc8ea5435bface408a1635a1d8162650a"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-75f0d452de8d",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

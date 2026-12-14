@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "BRACE: Distortion-Budgeted KV-Cache Communication and Repair for Efficient Multi-Agent LLM Serving",
+      "source_url": "https://arxiv.org/abs/2612.17590",
+      "year": 2026,
+      "published": "2026-12-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Multi-agent LLMs repeatedly prefill messages whose KV caches their senders have already computed. Reusing those caches unchanged saves work but can change a receiver's answer under a different context. We present BRACE, built on a read-level distortion model that measures normalized, attention-weighted value error under cross-context KV reuse. We validate the model against executed repairs. Offline, BRACE trains a token scorer from sender-side statistics and fits a read-specific distortion predictor using context signatures and repair profiles. At runtime, it uses these estimates to choose text transfer or selective KV repair for each message read, minimizing estimated communication and recomputation cost under per-read and average predicted-distortion limits. In a Llama-3.1-8B debate, repairing only 10% of message tokens achieves 77.3% accuracy versus 77.7% with text prefill. In a loaded A100 prefill pool with the same model, BRACE raises peak SLO goodput by 1.73x against prefix-cached text and reduces p95 time to first token from 341 to 117 ms at 18.7 offered requests/s, a 66% reduction.",
+      "identifiers": [
+        "SemanticScholar:069ac674cb3693a1a5336e4ff08fc5c32293f00a"
+      ],
+      "semantic_scholar_id": "069ac674cb3693a1a5336e4ff08fc5c32293f00a",
+      "canonical_id": "arXiv:2612.17590",
+      "arxiv_id": "2612.17590",
+      "authors": [
+        "Xiang-Chen Li",
+        "Fa-Long Fan",
+        "Saeid Ghafouri",
+        "Farhana Amin",
+        "Mona Moghadampanah",
+        "Harpreet S. Dhillon",
+        "Dimitrios S. Nikolopoulos"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 4,
+        "matched_prestigious_venue": null
+      },
+      "reason": "マルチエージェントLLMサービングにおけるエージェント間メッセージのKVキャッシュ再利用について、歪み予算モデルに基づきテキスト転送と選択的KV修復を切り替えるBRACEを提案しており核心対象。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "Premix: Towards Optimal Caching for Hybrid LLM Serving",
+      "source_url": "https://arxiv.org/abs/2612.17776",
+      "year": 2026,
+      "published": "2026-12-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Prefix caching is essential for serving agentic workloads, yet it remains inefficient for hybrid LLMs, which combine standard attention with linear or sliding-window attention. Reusing a prefix requires the caches of all layers, but existing serving systems manage the key-value (KV) cache and the recurrent state separately, so much of their memory holds data that no request can reuse. Co-scheduling the two is fundamentally harder than managing a single KV cache, because the value of each cached object depends on which other objects are cached. We present Premix, a serving system that co-schedules all caches of a hybrid LLM on RadixGraph to serve agentic workloads efficiently. RadixGraph models the dependencies among different caches and the cost of recovering each of them, which enables provably near-optimal cache eviction. Premix further extends RadixGraph to tiered memory, request scheduling, and data-parallel replicas, closing the gaps between this theory. On three hybrid LLMs and realistic agentic workloads, Premix achieves 2.8--7.1$\\times$ higher throughput, 1.9--2.0$\\times$ lower mean time-to-first-token (TTFT), and 2.2--3.5$\\times$ lower P99 TTFT on average than state-of-the-art LLM serving systems. In terms of cache miss penalty, it closes 59--99\\% of the gap between vLLM and an offline optimal cache.",
+      "identifiers": [
+        "SemanticScholar:5b35cc697e0a84972d4c5d5f2c3d218d825ab385"
+      ],
+      "semantic_scholar_id": "5b35cc697e0a84972d4c5d5f2c3d218d825ab385",
+      "canonical_id": "arXiv:2612.17776",
+      "arxiv_id": "2612.17776",
+      "authors": [
+        "Yi Pan",
+        "Yi-Bo Wu",
+        "Kan Zhu",
+        "Zi-Ming Mao",
+        "Shu Liu",
+        "Han-Fei Yu",
+        "Yi-Yu Liu",
+        "William X. Zheng",
+        "Zi-Yun Chen",
+        "Xing-Yang Li",
+        "Hong-Tao Zhang",
+        "Yi-Chuan Wang",
+        "Yi-Bo Peng",
+        "Kun-Jun Li",
+        "Baris Kasikci",
+        "I. Stoica"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 4,
+        "matched_prestigious_venue": null
+      },
+      "reason": "線形注意と通常注意を混在するハイブリッドLLMのプレフィックス共有に向け、KVキャッシュと回帰状態の依存・再計算コストをRadixGraphで統合スケジューリングするPremixを提案しており核心対象。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "Qwen4-35B-A3B on One H100: A Deployment-Centric Analysis of a Hybrid Linear/Sparse-Attention Mixture-of-Experts Model",
+      "source_url": "https://arxiv.org/abs/2612.17856",
+      "year": 2026,
+      "published": "2026-12-11",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Qwen4-35B-A3B combines Gated DeltaNet linear attention, sparse attention, a 256-expert mixture of experts, a 20.5 GB n-gram embedding table and a built-in multi-token-prediction (MTP) head. We measure what this design means for serving the model on one NVIDIA H100 NVL. We compare vLLM, SGLang, TokenSpeed and llama.cpp, each with MTP on and off, on fixed-length and conversational workloads at concurrency 1-64 with three repeats per cell, ablate the vLLM configuration one setting at a time, sweep the prompt length up to 256K tokens, and record memory, GPU power and energy. With the n-gram table in host memory the GPU holds 39.7 GB of weights; whether memory or an engine's admission limit bounds concurrency depends on the engine and the prompt length. vLLM with MTP is the fastest engine for a single user (355 output tokens/s on conversational prompts) and reaches 4,050 tokens/s at 64 concurrent requests. MTP raises single-user speed by 15-88% on vLLM, SGLang and TokenSpeed but not on llama.cpp, and under load it helps on the conversational workload while lowering throughput on the fixed-length one; the recipe's default of three draft tokens was not faster than two in any cell we measured. KV-cache precision (NVFP4, FP8 or BF16) changes vLLM decode throughput by only a few percent, but NVFP4 prefill is 5-9% slower than FP8, and the NVFP4 pool holds 2.1 times as many tokens as BF16. Prefix caching raises throughput 2.5-fold on a shared-prefix workload at 64 concurrent requests, and single-request decode speed stays flat up to 256K-token prompts. At high concurrency the GPU sits at its 400 W power cap, and energy falls to 27 Wh per million output tokens. Every number is regenerated from logged runs by scripts that, with the harness and raw logs, are available at https://github.com/divakar-yadav/qwen4-h100-serving.",
+      "identifiers": [
+        "SemanticScholar:c857847e9b057773a98bfcb268c0342a1d54d44e"
+      ],
+      "semantic_scholar_id": "c857847e9b057773a98bfcb268c0342a1d54d44e",
+      "canonical_id": "arXiv:2612.17856",
+      "arxiv_id": "2612.17856",
+      "authors": [
+        "Divakar Yadav",
+        "Deepak Kumar",
+        "Tian Zhao"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      },
+      "reason": "Gated DeltaNet＋疎注意＋256エキスパートMoE＋ホストメモリ常駐20.5GB n-gram表を持つQwen4-35B-A3Bについて、単一H100 NVL上のvLLM/SGLang/TokenSpeed/llama.cppとMTPの性能・メモリ・電力を実測分析しており核心対象。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference",
+      "source_url": "https://arxiv.org/abs/2612.18018",
+      "year": 2026,
+      "published": "2026-12-11",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Efficient inference is essential to both developing and deploying large language models (LLMs). However, existing inference engines rely on model-specific implementations that struggle to keep pace with rapidly evolving model architectures, leaving many models without efficient inference support even when their definitions and trained weights are available. This calls for ad hoc inference: the ability to run efficient inference on demand without developing a dedicated inference implementation for each model. We present InferGen, a compiler and runtime for model-agnostic ad hoc inference. By analyzing operator semantics and dependencies, InferGen automatically transforms the forward computation used for training into incremental execution, derives state management semantics, and lowers the resulting program to existing inference engines including vLLM, SGLang, and HuggingFace Transformers, as well as a standalone native runtime. InferGen requires no modifications to the original model implementation. Across nine diverse models, InferGen generates efficient inference implementations in under 30 seconds. For models without native engine support, InferGen improves throughput by up to 789.1x over compiled full-prefix execution. For models already supported by vLLM, InferGen achieves 1.00x native vLLM throughput on geometric average; the same compiled plans also transfer to SGLang and Transformers, tracking native Qwen3-8B within 1% and reaching 1.09x-1.18x native SGLang throughput on hybrid LFM2-2.6B.",
+      "identifiers": [
+        "SemanticScholar:0fd37b62cb6bf1378145769313c788f112a68b2d"
+      ],
+      "semantic_scholar_id": "0fd37b62cb6bf1378145769313c788f112a68b2d",
+      "canonical_id": "arXiv:2612.18018",
+      "arxiv_id": "2612.18018",
+      "authors": [
+        "Ting Sun",
+        "Yi-Xuan Qiu",
+        "Yan-Ru Li",
+        "Qu-Zhe Huang",
+        "Miao-Lei Zhang",
+        "Guang-Rong He",
+        "Xu-Peng Miao",
+        "ChonLam Lao"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      },
+      "reason": "PyTorchの学習用forward定義を演算子依存解析により状態管理付き増分実行へ自動変換し、vLLM・SGLang・ネイティブ実行系へコンパイルするモデル非依存推論基盤InferGenを提案しており核心対象。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "Downshift: Workload-Adaptive LLM Serving with Dynamic KV Precision",
+      "source_url": "https://arxiv.org/abs/2612.18060",
+      "year": 2026,
+      "published": "2026-12-11",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "LLM serving engines batch requests on a GPU and cache each request's attention keys and values (KV) so later decode steps can reuse them. Bursty arrivals and unpredictable generation lengths can fill the KV cache midway through decoding, even when the requests fit at admission. Today's engines cannot adapt the KV cache to such a burst. They fix one KV datatype for the whole engine at startup and specialize their decode kernels and CUDA graphs to it, so they can absorb a burst only by preempting running requests, which stalls them. A fixed low-precision cache avoids some preemptions, but it lowers output quality even at light load and can still exceed the decode latency limit due to high arithmetic intensity. We argue that an LLM serving engine should treat the KV datatype as a system primitive that it can change for running requests. We present Downshift, which adapts the KV precision of running requests to memory pressure and decode latency. Its nested INT8 format frees memory blocks in place by dropping low-order bits within one decode step, and its mixed-precision attention kernel keeps decoding the whole batch under the same CUDA graph. As pressure subsides, Downshift writes new KV pages at higher precision. Optional deferred verification uses spare compute to check provisional tokens against the INT8 base. We implement Downshift on vLLM 0.26. Across five models and three workloads on RTX PRO 6000, H100 and H200, Downshift reduces the latency service-level objective (SLO) miss rate by 54% and 89% compared to static FP8 KV and BF16 KV, respectively. On the agentic workload with Qwen3-8B, Downshift cuts the SLO miss rate from 27% with FP8 offloading to 1% under the same host-memory budget. With alternating bursts and light load, Downshift with deferred verification preserves INT8 outputs while meeting the SLO for 99.6% of requests.",
+      "identifiers": [
+        "SemanticScholar:8bdbce12523f17150db542009ee4497b2da63e71"
+      ],
+      "semantic_scholar_id": "8bdbce12523f17150db542009ee4497b2da63e71",
+      "canonical_id": "arXiv:2612.18060",
+      "arxiv_id": "2612.18060",
+      "authors": [
+        "Tian-Le Zhou",
+        "Yang Zhang",
+        "Tian-Yu Wu",
+        "Zhuo-Han Wang",
+        "William Nixon",
+        "Zhao-Yuan Su",
+        "Jun-Cheng Yang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      },
+      "reason": "バースト負荷時のプリエンプション回避に向け、ネスト化INT8形式と同一CUDA Graph下で動作する混合精度注意カーネルで実行中リクエストのKV精度を動的切替するサービングエンジンDownshiftを提案しており核心対象。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-75f0d452de8d",
+    "round": "libimp-75f0d452de8de7a5-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 14,
+    "round_submission_count": 3,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-75f0d452de8de7a5-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-75f0d452de8de7a5-pre01.json",
+    "receipt": "sha256:53be61691d83e62a174c18bd6e436d0dc8ea5435bface408a1635a1d8162650a"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-75f0d452de8d",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
