@@ -73,6 +73,10 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
   実装：✓ ・ リポジトリ内被引用：2  
   DWDPは注意重みを各GPUへ複製し、MoE専門家重みだけをNVLinkドメイン内で分散する。必要重みを非同期先読みして全対全通信とGPU間同期を減らす。
 
+- **2026-10 · [GPU-Initiated Communication: Dissecting Down to the Bone](2026-2610.01380-gpu-initiated-communication-dissecting-down-to-the-bone.md)**  
+  実装：[✓](https://github.com/ParCoreLab/Dissecting-GPU-Communication-Experiments) ・ リポジトリ内被引用：1  
+  GPU起動RDMAとCPUプロキシの最小実装 mini-gda / mini-proxy を導入してNVSHMEMやNCCL GIN、DeepEP等をH100/H200/B200/GB200上で機構分解し、発行遅延（最小0.70µs vs ライブラリ最大5.31µs）、キュー共有による桁違いの遅延悪化、ブロック常駐率低下…
+
 - **2026-09 · [MegaFlux: Skew-Resilient MoE Megakernels via Pipelined Expert Replication](2026-2610.00671-megaflux-skew-resilient-moe-megakernels-via-pipelined-expert-replication.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   ルーティングの偏りで生じるGPUの足引っ張りを、専門家の複製配置とトークンブロック割当てを実行時に計画し、複製の重み転送と勾配集約をメガカーネル内部で計算と重ねることで解消し、固定配置比で順方向1.45倍、逆方向1.28倍の幾何平均高速化を得た。
@@ -100,6 +104,10 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
 - **2026-04 · [Scaling Multi-Node Mixture-of-Experts Inference Using Expert Activation Patterns](2026-2604.23150-scaling-multinode-moe-expert-activation-patterns.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   プリフィル時の専門家活性から似た要求を小バッチ化し、要求群で共発火する専門家を同じノードへ置くことで、マルチノードMoEの全対全通信を削減する。
+
+- **2026-04 · [Rethinking Network Topologies for Cost-Effective Mixture-of-Experts LLM Serving](2026-2605.00254-network-topologies-cost-effective-moe-serving.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  MoE推論の通信・計算・重畳・総所有コストを横断モデル化し、高価なスケールアップ網より3Dフルメッシュ等のスイッチレス網と適度な帯域の方が単位費用当たり性能で優れる条件を体系化した研究。
 
 - **2026-04 · [ReaLB: Real-Time Load Balancing for Multimodal MoE Inference](2026-2604.19503-realb-real-time-load-balancing-for-multimodal-moe-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -162,10 +170,6 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
 - **2026-10 · [INC-MoE: Overlapping In-Network Collectives and Expert Computation for Expert-Parallel Mixture-of-Experts Inference](2026-2610.36339-inc-moe-overlapping-in-network-collectives-and-expert-computation-for-ex.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   MoEのディスパッチとコンバインをスイッチ内の集合通信へ移し、トークンのバンド単位で二つの集合通信と専門家計算を1カーネル内で重ねることで、ノード間エキスパート並列の通信律速を解く推論方式。
-
-- **2026-10 · [GPU-Initiated Communication: Dissecting Down to the Bone](2026-2610.01380-gpu-initiated-communication-dissecting-down-to-the-bone.md)**  
-  実装：[✓](https://github.com/ParCoreLab/Dissecting-GPU-Communication-Experiments) ・ リポジトリ内被引用：0  
-  GPU起動RDMAとCPUプロキシの最小実装 mini-gda / mini-proxy を導入してNVSHMEMやNCCL GIN、DeepEP等をH100/H200/B200/GB200上で機構分解し、発行遅延（最小0.70µs vs ライブラリ最大5.31µs）、キュー共有による桁違いの遅延悪化、ブロック常駐率低下…
 
 - **2026-10 · [FastEEP: Fast Intra-Instance Elastic Scaling for Expert-Parallel MoE Serving](2026-2610.18451-fasteep-fast-intra-instance-elastic-scaling-for-expert-parallel-moe-serv.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -247,10 +251,6 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
   実装：[✓](https://github.com/cornell-sysphotonics/ccl-bench) ・ リポジトリ内被引用：0  
   トレースの演算・通信・時間情報と、どのハードウェアとソフトウェアで走ったかという構成情報を分離して保存するため、指標を増やすだけなら実験をやり直さずに済む。第三に、Llama-3.1-8Bを16基のA100で学習すると、TorchTitanの最良設定は1.50秒/step、Megatron-LMは0.44秒/stepであり、両者の最適な並列構成は異なる。
 
-- **2026-04 · [Rethinking Network Topologies for Cost-Effective Mixture-of-Experts LLM Serving](2026-2605.00254-network-topologies-cost-effective-moe-serving.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  MoE推論の通信・計算・重畳・総所有コストを横断モデル化し、高価なスケールアップ網より3Dフルメッシュ等のスイッチレス網と適度な帯域の方が単位費用当たり性能で優れる条件を体系化した研究。
-
 - **2026-04 · [RaMP: Runtime-Aware Megakernel Polymorphism for Mixture-of-Experts](2026-2604.26039-ramp-runtime-aware-megakernel-polymorphism-for-mixture-of-experts.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   ルーティングの偏りからGPUごとにMoEカーネルのタイル構成を実行時に選び直す方式。費用モデルと多態メガカーネルで、事前調整では届かないGPU別最適化を数マイクロ秒で実現する。
@@ -290,7 +290,7 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
   トークンと専門家の活性化親和性を事前学習し、専門家配置と要求・トークン配置を協調させてMoEの全対全通信を削減する推論方式。
 
 - **2025-11 · [GPU-Initiated Networking for NCCL](2025-2511.15076-gpu-initiated-networking-for-nccl.md)**  
-  実装：[✓](https://github.com/NVIDIA/nccl) ・ リポジトリ内被引用：13  
+  実装：[✓](https://github.com/NVIDIA/nccl) ・ リポジトリ内被引用：14  
   NCCL 2.28へGPUカーネルからRDMAを直接起動できるGINを追加し、直接GPU→NICとCPU代理を同一APIで切替。DeepEPのMoE通信をNVSHMEM相当の性能でNCCLへ統合する。
 
 - **2025-09 · [GRACE-MoE: Grouping and Replication with Locality-Aware Routing for Efficient Distributed MoE Inference](2025-2509.25041-grace-moe-grouping-and-replication-with-locality-aware-routing-for-efficient-distributed-moe-inference.md)**  

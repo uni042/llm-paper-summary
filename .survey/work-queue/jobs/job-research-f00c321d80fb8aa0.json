@@ -35,10 +35,15 @@
   "selection_reason": "要旨を確認した結果、本論文はGPUメモリに収まらないMoEモデルのCPU・GPUハイブリッド推論について、専門家オフロードの受け渡しをGPUカーネル側から開始する仕組みをIntel GPU上のSGLangへ移植し、ホスト共有メモリのアトミック可視性の落とし穴と露出するCPUステップを実測で示しており、MoE推論システムへ直接貢献するためacceptとした。",
   "semantic_scholar_id": "0d750eb3daeccfc479ada60c5003635730020f5e",
   "source_url": "https://arxiv.org/abs/2612.10247",
-  "status": "ready",
+  "status": "superseded",
   "title": "GPU-Initiated CPU Expert Offload on Intel GPUs: Device-Side Hand-off Pitfalls and the Exposed CPU Step",
   "type": "research",
   "venue": null,
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-14T04:20:12+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/09-kernel-runtime-compilation/2026-2612.10247-gpu-initiated-cpu-expert-offload-on-intel-gpus-device-side-hand-off-pitf.md",
+  "represented_canonical_id": "arXiv:2612.10247",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

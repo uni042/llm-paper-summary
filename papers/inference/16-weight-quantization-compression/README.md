@@ -25,7 +25,7 @@
 - [08-edge-on-device-llm-systems](../08-edge-on-device-llm-systems/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（438本）
+## 自動生成の論文一覧（440本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/16-weight-quantization-compression/)
 
@@ -282,6 +282,10 @@
   実装：✓ ・ リポジトリ内被引用：1  
   DASH-Qは、学習済み大規模言語モデル（LLM）の重みを2〜4ビットへ圧縮する際、少量の較正入力から推定した相関情報を過信すると量子化後の回答品質が壊れるという問題を扱う。
 
+- **2026-04 · [ReSpinQuant: Efficient Layer-Wise LLM Quantization via Subspace Residual Rotation Approximation](2026-2604.11080-respinquant-efficient-layer-wise-llm-quantization-via-subspace-residual-.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  層別の密な回転を重みへ融合し、残差の基底のずれを低次元部分空間で近似することで、層別適応の品質をほぼ追加計算なしに得る量子化方式を提案した。
+
 - **2026-04 · [A KL Lens on Quantization: Fast, Forward-Only Sensitivity for Mixed-Precision SSM-Transformer Models](2026-2604.13440-a-kl-lens-on-quantization-fast-forward-only-sensitivity-for-mixed-precis.md)**  
   実装：[✓](https://github.com/jasonkongie/kl-ssm-quant) ・ リポジトリ内被引用：1  
   層を一つずつ量子化して順伝播だけで出力分布のずれを測り、学生から教師へのカルバック・ライブラー距離の順位が困惑度悪化の順位と六モデル平均で相関〇・七九と最もよく一致することを示し、その順位で高精度に残す層を選ぶ混合精度が実機で困惑度を保ったまま大きさと遅延を大きく減らした。
@@ -318,6 +322,10 @@
   実装：✓ ・ リポジトリ内被引用：1  
   画像・テキストを統合処理するVision-Language モデル（VLM）を低ビットで推論する際、量子化された重み行列と活性値の積には誤差が生じる。
 
+- **2026-02 · [OJBKQ: Objective-Joint Babai-Klein Quantization](2026-2602.08376-ojbkq-objective-joint-babai-klein-quantization.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  層単位の重み量子化を有界整数最小二乗問題として定式化し直し、ババイ点と確率的クライン丸めの複数候補を結合目標整合で採点して選ぶことで、3ビットやグループなし条件でもパープレキシティの崩壊を抑えた。
+
 - **2026-01 · [HESTIA: A Hessian-Guided Differentiable Quantization-Aware Training Framework for Extremely Low-Bit LLMs](2026-2601.20745-hestia-a-hessian-guided-differentiable-quantization-aware-training-frame.md)**  
   実装：[✓](https://github.com/hestia2026/Hestia) ・ リポジトリ内被引用：1  
   重みを{-1,0,+1}の三値に制限する1.58ビット級の量子化は、重み保存量や乗算器への要求を減らせる可能性がある。
@@ -351,6 +359,10 @@
 - **2026-11 · [MINE: Entropy-coded Memory-efficient Inference for Large Language Models](2026-2611.09424-mine-entropy-coded-memory-efficient-inference-for-large-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   量子化済み重みの統計的偏りを無損失エントロピー符号化で詰め、復号と行列ベクトル積を融合したカーネルで読みながら使うvLLMプラグイン。パラメータをテンソルとGPUごとに自動調整してメモリ予算内で最速の符号化を選び、EntQuant 2.1ビット版で最速ベースライン比2.52倍（RTX 4060 Ti）の単一ストリームデコードを達成した。
+
+- **2026-11 · [HADVQ: Hessian Aware Directional Vector Quantization](2026-2611.22721-hadvq-hessian-aware-directional-vector-quantization.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  極低ビットの重み量子化で、ランダム前処理、大きさと方向の分離、E8格子による方向コードブック、代理ヘッセ行列による上位1パーセントのチャネル保持を組み合わせる学習不要のベクトル量子化。保持の追加費用は0.16ビットのみ。
 
 - **2026-11 · [CMPQ: Compensatory Quantization via Input-Aware Hessian Damping](2026-2611.39190-cmpq-compensatory-quantization-via-input-aware-hessian-damping.md)**  
   実装：[✓](https://github.com/pd90506/CMP-Q) ・ リポジトリ内被引用：0  
@@ -407,6 +419,10 @@
 - **2026-10 · [MXCode: Vector Quantization for MX-Native Inference at Scale](2026-2611.00403-mxcode-vector-quantization-for-mx-native-inference-at-scale.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   ベクトル量子化の約2ビット保存とMX形式FP4のネイティブ計算を両立させる重み圧縮。コードブックとスケールの扱いが違う3方式（PostScale、PreScale、PreScale+）を備え、235B〜753Bのモデルで品質を保ち、提供時の読み込みメモリをFP4比で約半分にした。
+
+- **2026-10 · [MPQ: A Message-Passing View of Post-Training Quantization](2026-2610.32127-mpq-a-message-passing-view-of-post-training-quantization.md)**  
+  実装：[✓](https://github.com/poseidonchan/MPQ) ・ リポジトリ内被引用：0  
+  行単位PTQをコードブック上の事後推論とみなし、GPTQ等をそのゼロ温度極限として位置づける見方の提示と、それに基づく2段ソルバMPQ。有限温度のVAMPで近接コードワードの不確実性をブロック間に伝播させてから周辺MAPで初期化し、厳密なブロック座標降下で仕上げる。利得は2ビット格子と3ビットスカラーで最大になる。
 
 - **2026-10 · [LoRA on a Budget: Function-Aware Post-Hoc Compression for Adapter Fleets](2026-2610.36386-lora-on-a-budget-function-aware-post-hoc-compression-for-adapter-fleets.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -784,10 +800,6 @@
   実装：✓ ・ リポジトリ内被引用：0  
   3ビットなどの低ビット重み量子化では、各グループの重み分布に量子化点をどれだけ合わせられるかが品質を大きく左右する。Qwen2.5-0.5Bの5つのゼロショットタスク平均正答率は、BitModの46.44%に対しSA-ANT-L47.52%、SA-ANT-P50.36%となった。
 
-- **2026-04 · [ReSpinQuant: Efficient Layer-Wise LLM Quantization via Subspace Residual Rotation Approximation](2026-2604.11080-respinquant-efficient-layer-wise-llm-quantization-via-subspace-residual-.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  層別の密な回転を重みへ融合し、残差の基底のずれを低次元部分空間で近似することで、層別適応の品質をほぼ追加計算なしに得る量子化方式を提案した。
-
 - **2026-04 · [LBLLM: Lightweight Binarization of Large Language Models via Three-Stage Distillation](2026-2604.19167-lbllm-lightweight-binarization-of-large-language-models-via-three-stage-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   LBLLMは、既存の大規模言語モデルを極端な低ビット表現へ変換する際、重みと活性化を一度に量子化して学習すると誤差が増幅し、蒸留が不安定になる問題を扱う。LLaMA-2-7Bの同等ビット幅で、LBLLMのWikiText-2困惑度は9.18、C4困惑度は10.91、六つの常識推論課題の平均正答率は54.91%となった。
@@ -852,10 +864,6 @@
   実装：✓ ・ リポジトリ内被引用：0  
   固定長キャリブレーションが落とす入力長依存の活性値分布を、複数長の系列を長さ正規化して系列単位で等しく混ぜるMaCaでヘッセ行列へ取り込み、低ビット量子化の精度を同一トークン予算で改善する。
 
-- **2026-02 · [OJBKQ: Objective-Joint Babai-Klein Quantization](2026-2602.08376-ojbkq-objective-joint-babai-klein-quantization.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  層単位の重み量子化を有界整数最小二乗問題として定式化し直し、ババイ点と確率的クライン丸めの複数候補を結合目標整合で採点して選ぶことで、3ビットやグループなし条件でもパープレキシティの崩壊を抑えた。
-
 - **2026-02 · [LittleBit-2: Maximizing the Spectral Energy Gain in Sub-1-Bit LLMs via Latent Geometry Alignment](2026-2603.00042-littlebit-2-maximizing-the-spectral-energy-gain-in-sub-1-bit-llms-via-la.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   LittleBit-2は、学習済み大規模言語モデル（LLM）の重み行列を低ランクの二値因子に分解するLittleBit方式を改良し、二値化の直前に潜在空間を回転して量子化誤差を小さくする研究である。
@@ -915,7 +923,7 @@
 ### 2年前（2025-01〜2025-12）
 
 - **2025-04 · [SpinQuant: LLM quantization with learned rotations](2025-2405.16406-spinquant-llm-quantization-with-learned-rotations.md)**  
-  実装：[✓](https://github.com/facebookresearch/SpinQuant) ・ リポジトリ内被引用：296  
+  実装：[✓](https://github.com/facebookresearch/SpinQuant) ・ リポジトリ内被引用：298  
   外れ値が低ビット量子化の誤差を大きくする問題に対して、全精度の機能を保つ旋回行列を学習し、重み・活性値・KVキャッシュの量子化に合わせる。
 
 - **2025-04 · [HIGGS: Pushing the Limits of Large Language Model Quantization via the Linearity Theorem](2025-2411.17525-higgs-pushing-the-limits-of-large-language-model-quantization-via-the-li.md)**  
@@ -958,6 +966,10 @@
   実装：[✓](https://code.stanford.edu/tambe-lab/blockdialect) ・ リポジトリ内被引用：8  
   著者らは、符号1ビットと値索引3ビットという4ビット格納形式を保ちつつ、16種類の表現可能値集合を用意するDialectFP4を提案する。LLaMA3-8Bで注意行列積まで含めて量子化した場合、最良のブロック混合設定では7課題平均正答率69.00%、比較対象のMXFP4-16は58.22%、全精度FP16は74.45%である（原著Table 1）。
 
+- **2025-05 · [ICQuant: Index Coding enables Low-bit LLM Quantization](2025-2505.00850-icquant-index-coding-enables-low-bit-llm-quantization.md)**  
+  実装：[✓](https://github.com/Avery-xl/ICQuant) ・ リポジトリ内被引用：7  
+  ICQuant（Index Coding enables Low-bit LLM Quantization）は、大規模言語モデル（LLM）の重みを2〜3ビット程度へ圧縮する際、少数の極端な値が量子化範囲を不必要に広げる問題を、外れ値の分離と位置索引の効率的な符号化で解く学習後量子化（Post-学習 量子化; PTQ）方式である。
+
 - **2025-04 · [Mitigating Quantization Errors Due to Activation Spikes in Gated Linear Unit-Based Large Language Models](2025-2405.14428-mitigating-quantization-errors-due-to-activation-spikes-in-gated-linear-.md)**  
   実装：[✓](https://github.com/onnoo/activation-spikes) ・ リポジトリ内被引用：7  
   Yangらは、SwiGLUなどのゲート付き線形ユニット（GLU）を用いる大規模言語モデルで、少数のトークン位置に非常に大きい活性化値が現れ、活性化の量子化スケールを過大にする現象を調べた。著者はLLaMA-2を中心にW8A8量子化の精度低下を軽減し、代表的なzero-shot指標で量子化ベースラインより約7〜16%の改善を報告する。
@@ -973,10 +985,6 @@
 - **2025-09 · [PTQTP: Post-Training Quantization to Trit-Planes for Large Language Models](2025-2509.16989-ptqtp-post-training-quantization-to-trit-planes-for-large-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：6  
   PTQTPは、学習済み重みを2枚の三値平面（trit-plane）と連続尺度へ分解し、約1.58ビット級の超低ビット表現を事後量子化（Post-学習 量子化; PTQ）だけで作る。二値PTQより表現力を増やしつつ、混合精度の例外経路を使わず一様な三値演算へ落とすのが狙いである。
-
-- **2025-05 · [ICQuant: Index Coding enables Low-bit LLM Quantization](2025-2505.00850-icquant-index-coding-enables-low-bit-llm-quantization.md)**  
-  実装：[✓](https://github.com/Avery-xl/ICQuant) ・ リポジトリ内被引用：6  
-  ICQuant（Index Coding enables Low-bit LLM Quantization）は、大規模言語モデル（LLM）の重みを2〜3ビット程度へ圧縮する際、少数の極端な値が量子化範囲を不必要に広げる問題を、外れ値の分離と位置索引の効率的な符号化で解く学習後量子化（Post-学習 量子化; PTQ）方式である。
 
 - **2025-04 · [Task-Circuit Quantization: Leveraging Knowledge Localization and Interpretability for Compression](2025-2504.07389-task-circuit-quantization-leveraging-knowledge-localization-and-interpre.md)**  
   実装：[✓](https://github.com/The-Inscrutable-X/TACQ) ・ リポジトリ内被引用：6  
@@ -1321,7 +1329,7 @@
 ### 3年前（2024-01〜2024-12）
 
 - **2024-03 · [QuaRot: Outlier-Free 4-Bit Inference in Rotated LLMs](2024-2404.00456-quarot-outlier-free-4-bit-inference-in-rotated-llms.md)**  
-  実装：[✓](https://github.com/spcl/QuaRot) ・ リポジトリ内被引用：376  
+  実装：[✓](https://github.com/spcl/QuaRot) ・ リポジトリ内被引用：378  
   QuaRotは、大規模言語モデル（LLM）の4ビット推論を難しくする活性値の外れ値を、高精度の例外チャネルへ逃がすのではなく、モデルの関数を変えない直交回転（orthogonal rotation）で多数の次元へ分散する量子化手法である。
 
 - **2024-02 · [QuIP#: Even Better LLM Quantization with Hadamard Incoherence and Lattice Codebooks](2024-2402.04396-quip-even-better-llm-quantization-with-hadamard-incoherence-and-lattice-.md)**  
@@ -1344,13 +1352,13 @@
   実装：✓ ・ リポジトリ内被引用：107  
   狙いは、学習済みFP16/BF16モデルを後から近似する事後学習量子化ではなく、モデル自体を極低bit表現へ適応させ、品質を維持したまま重み転送・行列積・メモリ容量の支配項を小さくすることにある。
 
+- **2024-10 · [FlatQuant: Flatness Matters for LLM Quantization](2024-2410.09426-flatquant-flatness-matters-for-llm-quantization.md)**  
+  実装：[✓](https://github.com/ruikangliu/FlatQuant) ・ リポジトリ内被引用：99  
+  層ごとの学習可能アフィン変換を小さなクロネッカー積へ分解し量子化と融合して、LLaMA-3-70BのW4A4で精度低下1%未満とプリフィル最大2.3倍高速化を両立する。
+
 - **2024-06 · [DuQuant: Distributing Outliers via Dual Transformation Makes Stronger Quantized LLMs](2024-2406.01721-duquant-distributing-outliers-via-dual-transformation-makes-stronger-quantized-llms.md)**  
   実装：[✓](https://github.com/Hsu1023/DuQuant) ・ リポジトリ内被引用：99  
   巨大外れ値を外れ値誘導のブロック回転とジグザグ置換で分散し、4ビット重み・活性量子化の精度を改善しつつ、LLaMA2-7Bでプリフィル最大2.08倍・復号時メモリ3.50倍削減を示す。
-
-- **2024-10 · [FlatQuant: Flatness Matters for LLM Quantization](2024-2410.09426-flatquant-flatness-matters-for-llm-quantization.md)**  
-  実装：[✓](https://github.com/ruikangliu/FlatQuant) ・ リポジトリ内被引用：98  
-  層ごとの学習可能アフィン変換を小さなクロネッカー積へ分解し量子化と融合して、LLaMA-3-70BのW4A4で精度低下1%未満とプリフィル最大2.3倍高速化を両立する。
 
 - **2024-06 · [QTIP: Quantization with Trellises and Incoherence Processing](2024-2406.11235-qtip-quantization-with-trellises-and-incoherence-processing.md)**  
   実装：[✓](https://github.com/Cornell-RelaxML/qtip) ・ リポジトリ内被引用：83  
@@ -1603,11 +1611,11 @@
   Wanda（重みと活性による枝刈り、枝刈り by 重み and 活性値）は、大規模言語モデルの線形層を追加学習も残存重みの更新も行わず疎化する方法である。LLaMA-7Bを50%非構造疎化したとき、WikiTextの困惑度は単純大きさ枝刈り17.29、Wanda 7.26、SparseGPT 7.22であり、軽い処理でも品質を大幅に保てる。
 
 - **2023-08 · [OmniQuant: Omnidirectionally Calibrated Quantization for Large Language Models](2023-2308.13137-omniquant-omnidirectionally-calibrated-quantization-for-large-language-m.md)**  
-  実装：[✓](https://github.com/OpenGVLab/OmniQuant) ・ リポジトリ内被引用：316  
+  実装：[✓](https://github.com/OpenGVLab/OmniQuant) ・ リポジトリ内被引用：318  
   大規模言語モデルの重みを16ビットから4ビット、3ビット、2ビットへ縮めると、保存容量と重み転送量を大きく削減できる。一方、極低ビットでは重みや活性値の少数の外れ値が量子化範囲を広げ、重要な値の量子化刻みが粗くなって出力品質が崩れる。LLaMA-2 7B～70Bは128個の校正系列とA100 40GB 1基で1～16時間の処理が可能と報告される。
 
 - **2023-07 · [QuIP: 2-Bit Quantization of Large Language Models With Guarantees](2023-2307.13304-quip-2-bit-quantization-of-large-language-models-with-guarantees.md)**  
-  実装：✓ ・ リポジトリ内被引用：261  
+  実装：✓ ・ リポジトリ内被引用：262  
   重みと代理ヘッセ行列（proxy Hessian）の座標依存の偏りをランダム直交変換で崩してから、LDL分解に基づく適応丸めを行う。Llama 2 70Bでは2ビット重みでもWikiText2パープレキシティ6.326を保ち、同条件のOPTQの123.908から大幅に改善する。
 
 - **2023-06 · [SqueezeLLM: Dense-and-Sparse Quantization](2023-2306.07629-squeezellm-dense-and-sparse-quantization.md)**  
@@ -1725,7 +1733,7 @@
 ### 5年前（2022-01〜2022-12）
 
 - **2022-10 · [GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers](2022-2210.17323-gptq.md)**  
-  実装：[✓](https://github.com/IST-DASLab/gptq) ・ リポジトリ内被引用：922  
+  実装：[✓](https://github.com/IST-DASLab/gptq) ・ リポジトリ内被引用：924  
   二次情報に基づく誤差補償をGPU向けに再設計し、175B級LLMを数時間で3〜4bit化して単一A100実行と約3.24倍の生成高速化を実現した基礎的GPTQ研究。
 
 - **2022-11 · [SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models](2022-2211.10438-smoothquant-accurate-and-efficient-post-training-quantization-for-large-language-models.md)**  

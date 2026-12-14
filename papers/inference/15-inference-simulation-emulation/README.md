@@ -148,6 +148,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
   実装：[✓](https://github.com/dooly-project) ・ リポジトリ内被引用：1  
   しかし従来方式は演算の種類や呼び出し引数を特定のモデル・エンジン向けに手作業で定義し、異なるモデルでも同じ演算を繰り返し測定する。
 
+- **2026-05 · [Bit-Exact AI Inference Verification Without Performance Tradeoffs](2026-2606.00279-bit-exact-ai-inference-verification-without-performance-tradeoffs.md)**  
+  実装：[✓](https://github.com/NaciCankaya/hardware_rounding_error_predictor) ・ リポジトリ内被引用：1  
+  GPUの浮動小数点演算が見かけ上非決定的に見えるため、AI推論監査では従来は近似一致しか許容できず、ステガノグラフィや無申告バッチ相乗り・推論ソフト改変の余地が残っていた。本研究はビット完全な事後検証の条件とCPUエミュレーションを確立した。
+
 - **2026-04 · [DeepStack: Facilitating Co-Design Exploration of 3D DRAM-Stacked Accelerators for Distributed LLM Inference](2026-2604.04750-deepstack-facilitating-co-design-exploration-of-3d-dram-stacked-accelera.md)**  
   実装：[✓](https://github.com/tile-ai/DeepStack/tree/ae) ・ リポジトリ内被引用：1  
   本論文は、3D積層DRAMを計算ダイの近傍に接続したAIアクセラレータを複数台組み合わせる際、チップ設計とLLMの分散実行計画を別々に最適化すると誤った設計を選ぶという問題に取り組む。重要なのは「高速な新GPUを実際に製造して推論が9.5倍になった」研究ではない点である。
@@ -405,10 +409,6 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2026-05 · [GAPS: Global-Aware Prediction-driven Scheduling for Large-Scale LLM Inference](2026-334dba8993b3-gaps-global-aware-prediction-driven-scheduling-for-large-scale-llm-infer.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   GAPS（Global-Aware Prediction-driven Scheduling）は、複数GPUで大規模言語モデル（Large Language モデル; LLM）の推論要求を受け付けるとき、全インスタンスの負荷を監視し、要求の処理時間を予測して割当と再配置を決めるスケジューラである。
-
-- **2026-05 · [Bit-Exact AI Inference Verification Without Performance Tradeoffs](2026-2606.00279-bit-exact-ai-inference-verification-without-performance-tradeoffs.md)**  
-  実装：[✓](https://github.com/NaciCankaya/hardware_rounding_error_predictor) ・ リポジトリ内被引用：0  
-  GPUの浮動小数点演算が見かけ上非決定的に見えるため、AI推論監査では従来は近似一致しか許容できず、ステガノグラフィや無申告バッチ相乗り・推論ソフト改変の余地が残っていた。本研究はビット完全な事後検証の条件とCPUエミュレーションを確立した。
 
 - **2026-04 · [RouteNLP: Closed-Loop LLM Routing with Conformal Cascading and Distillation Co-Optimization](2026-2604.23577-routenlp-closed-loop-llm-routing-with-conformal-cascading-and-distillati.md)**  
   実装：[✓](https://github.com/bettyguo/RouteNLP) ・ リポジトリ内被引用：0  

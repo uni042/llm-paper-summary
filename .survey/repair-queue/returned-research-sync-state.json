@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "8cc05c249e0279439b48cdfabdbd5715375ae11f",
+  "base_commit": "6ea55a1a5a05c16747843ed05dc616d58ada77ef",
   "last_full_scan_at": "2026-12-11T04:16:13+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -2204,6 +2204,7 @@
     "2026-2610.31840-specmem-accelerating-agentic-tool-calling-via-live-memory-management.json",
     "2026-2610.31897-learning-structured-sparsity-for-large-models-bridging-model-compressibility-and-efficient-inference.json",
     "2026-2610.32009-gs-moe-training-free-moe-compression-via-groupwise-subspace-sharing-and-pruning.json",
+    "2026-2610.32127-mpq-a-message-passing-view-of-post-training-quantization.json",
     "2026-2610.32243-biloco-binary-low-rank-corrections-for-post-training-quantization.json",
     "2026-2610.32279-transage-automating-spatial-accelerator-generation-for-large-scale-transformer-models.json",
     "2026-2610.32417-measuring-the-energy-cost-of-completing-tasks-with-quantized-language-model-agents.json",
@@ -2392,10 +2393,12 @@
     "2026-2611.05269-toolsched-resource-efficient-tool-scheduling-for-shared-host-llm-agents.json",
     "2026-2611.05380-var-q-tuning-free-kv-cache-quantization-for-visual-autoregressive-image-and-video-generation.json",
     "2026-2611.05611-hybrid-spark-adaptive-speculative-decoding-that-lets-the-content-choose-the-drafter.json",
+    "2026-2611.05642-runway-characters-serving-a-57b-video-diffusion-transformer-for-real-time-conversation.json",
     "2026-2611.05724-give-the-drafter-a-second-chance-to-guess-parallel-reconsideration-for-speculative-decoding.json",
     "2026-2611.05804-matching-the-training-time-weight-rule-in-inference-time-expert-deactivation.json",
     "2026-2611.05894-recap-context-aware-prediction-recycling-with-request-local-and-persistent-memories-for-multimodal-speculative-decoding.json",
     "2026-2611.05903-echokv-self-corrective-kv-cache-eviction-via-iterative-query-feedback.json",
+    "2026-2611.05906-charm-cross-hardware-attention-with-re-merge-multistream-mechanism.json",
     "2026-2611.05919-routes-of-reasoning-reading-and-reshaping-test-time-compute-in-moe-models.json",
     "2026-2611.05991-a-controlled-experimental-evaluation-of-configuration-and-cache-architecture-in-llm-serving-engines.json",
     "2026-2611.06047-ri-prune-relation-and-information-aware-visual-token-pruning-for-multi-image-vision-language-models.json",
@@ -2512,6 +2515,7 @@
     "2026-2611.22280-xm-sparse-high-throughput-sparse-attention-llm-serving-over-scale-up-memory-pools.json",
     "2026-2611.22296-specsearch-towards-hardware-aware-efficient-speculative-decoding.json",
     "2026-2611.22472-disagree-to-prune-reallocating-visual-tokens-where-a-small-vlm-dissents.json",
+    "2026-2611.22721-hadvq-hessian-aware-directional-vector-quantization.json",
     "2026-2611.22728-loopzip-visual-token-compression-for-efficient-looped-vision-language-models.json",
     "2026-2611.22746-laflash-capacity-driven-acceleration-for-coding-agent-workflows-via-qlc-hbf.json",
     "2026-2611.23035-storing-the-gemma-4-k-v-cache-once-exact-global-kv-memory-savings-in-a-paged-serving-engine-with-unchanged-attention-ker.json",
@@ -2728,33 +2732,48 @@
     "2026-2612.07778-what-a-kv-cache-trace-must-preserve-for-replay.json",
     "2026-2612.07902-cent-cost-efficient-token-serving-at-scale.json",
     "2026-2612.08632-edgevisor-breaking-the-optimization-deadlock-in-collaborative-llm-inference-across-mobile-devices.json",
+    "2026-2612.08713-quill-query-induced-readout-leverage-for-long-context-cache-eviction.json",
     "2026-2612.08824-throughput-optimal-batching-of-tokens-for-llm-inference.json",
+    "2026-2612.08874-looptransx-lossless-acceleration-of-looped-transformer-decoding-on-mobile-npus.json",
     "2026-2612.09494-bitacc-an-end-to-end-high-performance-processing-near-memory-bitnet-decoding-accelerator.json",
     "2026-2612.09566-eaar-reliability-controlled-verification-for-visual-autoregressive-specu.json",
     "2026-2612.09588-mflashkv-llm-model-and-storage-infrastructure-co-design-for-high-perform.json",
+    "2026-2612.09790-fact-high-throughput-constrained-decoding-for-agent-function-call-serving-via-gpu-acceleration.json",
     "2026-2612.09817-cmoe-coarse-grained-structured-sparsity-in-llms-for-efficient-compute-an.json",
     "2026-2612.10105-gala-global-amortized-latent-attention-for-kv-cache-compression.json",
+    "2026-2612.10247-gpu-initiated-cpu-expert-offload-on-intel-gpus-device-side-hand-off-pitfalls-and-the-exposed-cpu-step.json",
     "2026-2612.10360-a-memory-you-can-t-recall-is-no-memory-at-all-memento-for-query-agnostic.json",
     "2026-2612.10955-crossreplay-prefix-caching-across-hybrid-language-models.json",
+    "2026-2612.11533-loopmax-aggressive-speculative-decoding-for-looped-transformers.json",
     "2026-2612.11620-what-learned-kv-cache-compensation-actually-repairs.json",
     "2026-2612.11674-sieve-adaptive-late-materialization-of-fp8-kv-for-sparse-attention-prefi.json",
+    "2026-2612.11982-flashmem-bridging-agent-memory-and-efficient-llm-inference.json",
     "2026-2612.12029-rearchitecting-the-kv-cache-for-on-cpu-llm-serving.json",
+    "2026-2612.12468-certunda-certified-rounding-for-bit-identical-llm-inference-across-independent-implementations.json",
     "2026-2612.12957-quantization-scientist-agent-driven-discovery-of-optimized-quantization-recipes-for-llm-serving.json",
+    "2026-2612.12960-architecture-aware-kimi-delta-attention-inference-on-amx-cpus.json",
     "2026-2612.13790-bitonic-unlocking-nvfp4-kv-cache-for-long-context-llm-decoding-on-fp8-te.json",
     "2026-2612.13878-myla-maximizing-yield-on-lean-hardware-for-resource-constrained-moe-infe.json",
     "2026-2612.13901-elias-efficient-llm-inference-via-adaptive-speculative-decoding-in-the-collaborative-edge-cloud-continuum.json",
     "2026-2612.14202-unifying-mixed-precision-kv-cache-policies-for-llm-serving-with-allotrop.json",
     "2026-2612.14213-tess-template-enhanced-speculative-sampling-for-high-performance-llm-inf.json",
     "2026-2612.14344-tandem-keeping-every-agent-program-fast-with-program-aware-kv-reuse.json",
+    "2026-2612.14381-carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory-constrained-llm-agent-serving.json",
     "2026-2612.14413-timelyrt-compiling-llm-serving-engines-with-explicit-time.json",
     "2026-2612.14420-hidraft-long-context-speculative-decoding-with-hierarchical-drafter-kv.json",
+    "2026-2612.14422-rhapsody-efficient-llm-decoding-at-scale-via-gpu-csd-orchestration.json",
     "2026-2612.14598-vistaspec-preventing-speculative-decoding-degradation-in-long-horizon-multimodal-agents.json",
+    "2026-2612.14893-two-birds-one-pass-unified-prefill-and-decode-routing-for-pd-disaggregated-llm-serving.json",
     "2026-2612.15109-poppins-why-move-so-many-bytes-accelerating-serverless-llm-cold-starts-with-lossless-compressio.json",
     "2026-2612.15197-unifiedkv-cross-phase-kv-pooling-for-disaggregated-sparse-llm-serving.json",
+    "2026-2612.15467-mixloop-mixed-depth-serving-of-looped-language-models-via-model-system-co-design.json",
+    "2026-2612.15982-refit-model-and-workload-driven-reconfiguration-of-cross-vendor-clusters-for-cost-efficient-llm-serving.json",
     "2026-2612.16084-apro-moe-adaptive-precision-offloading-for-efficient-ssd-backed-moe-serv.json",
     "2026-2612.16088-alcor-cpu-assisted-hot-expert-load-balancing-for-distributed-moe-inferen.json",
     "2026-2612.16196-braidkv-bandwidth-demand-aware-kv-cache-placement-for-agentic-llm-serving.json",
+    "2026-2612.16206-coordinated-kv-cache-residency-and-adaptive-prefix-eviction-for-agentic-llm-serving.json",
     "2026-2612.16243-kvcc-compiling-kv-cache-optimizations-into-production-inference-engines.json",
+    "2026-2612.16389-trans-kv-geometry-decoupled-dual-regime-streaming-quantization-for-heterogeneous-long-context-kv-caches.json",
     "2026-2612.16478-outlier-preserved-quantization-for-speculative-decoding.json",
     "2026-2612.16928-dual-column-tensor-parallelism-for-moe-inference.json",
     "2026-2612.17137-latency-tolerant-integration-of-high-bandwidth-flash-for-capacity-intens.json",
@@ -65483,6 +65502,177 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2610.32127": {
+      "order": [
+        "2026-12-14T04:17:54+00:00",
+        "2026-2610.32127-mpq-a-message-passing-view-of-post-training-quantization.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.05642": {
+      "order": [
+        "2026-12-14T04:17:56+00:00",
+        "2026-2611.05642-runway-characters-serving-a-57b-video-diffusion-transformer-for-real-time-conversation.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.05906": {
+      "order": [
+        "2026-12-14T04:17:58+00:00",
+        "2026-2611.05906-charm-cross-hardware-attention-with-re-merge-multistream-mechanism.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.22721": {
+      "order": [
+        "2026-12-14T04:18:00+00:00",
+        "2026-2611.22721-hadvq-hessian-aware-directional-vector-quantization.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.08713": {
+      "order": [
+        "2026-12-14T04:18:04+00:00",
+        "2026-2612.08713-quill-query-induced-readout-leverage-for-long-context-cache-eviction.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.08874": {
+      "order": [
+        "2026-12-14T04:18:06+00:00",
+        "2026-2612.08874-looptransx-lossless-acceleration-of-looped-transformer-decoding-on-mobile-npus.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.09790": {
+      "order": [
+        "2026-12-14T04:18:08+00:00",
+        "2026-2612.09790-fact-high-throughput-constrained-decoding-for-agent-function-call-serving-via-gpu-acceleration.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.10247": {
+      "order": [
+        "2026-12-14T04:18:10+00:00",
+        "2026-2612.10247-gpu-initiated-cpu-expert-offload-on-intel-gpus-device-side-hand-off-pitfalls-and-the-exposed-cpu-step.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.11533": {
+      "order": [
+        "2026-12-14T04:18:12+00:00",
+        "2026-2612.11533-loopmax-aggressive-speculative-decoding-for-looped-transformers.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.11982": {
+      "order": [
+        "2026-12-14T04:18:13+00:00",
+        "2026-2612.11982-flashmem-bridging-agent-memory-and-efficient-llm-inference.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.12468": {
+      "order": [
+        "2026-12-14T04:18:15+00:00",
+        "2026-2612.12468-certunda-certified-rounding-for-bit-identical-llm-inference-across-independent-implementations.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.12960": {
+      "order": [
+        "2026-12-14T04:18:17+00:00",
+        "2026-2612.12960-architecture-aware-kimi-delta-attention-inference-on-amx-cpus.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.14381": {
+      "order": [
+        "2026-12-14T04:18:19+00:00",
+        "2026-2612.14381-carta-coordinating-session-admission-context-compaction-and-cache-eviction-for-memory-constrained-llm-agent-serving.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.14422": {
+      "order": [
+        "2026-12-14T04:18:21+00:00",
+        "2026-2612.14422-rhapsody-efficient-llm-decoding-at-scale-via-gpu-csd-orchestration.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.14893": {
+      "order": [
+        "2026-12-14T04:18:23+00:00",
+        "2026-2612.14893-two-birds-one-pass-unified-prefill-and-decode-routing-for-pd-disaggregated-llm-serving.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.15467": {
+      "order": [
+        "2026-12-14T04:18:25+00:00",
+        "2026-2612.15467-mixloop-mixed-depth-serving-of-looped-language-models-via-model-system-co-design.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.15982": {
+      "order": [
+        "2026-12-14T04:18:27+00:00",
+        "2026-2612.15982-refit-model-and-workload-driven-reconfiguration-of-cross-vendor-clusters-for-cost-efficient-llm-serving.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.16206": {
+      "order": [
+        "2026-12-14T04:18:29+00:00",
+        "2026-2612.16206-coordinated-kv-cache-residency-and-adaptive-prefix-eviction-for-agentic-llm-serving.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.16389": {
+      "order": [
+        "2026-12-14T04:18:30+00:00",
+        "2026-2612.16389-trans-kv-geometry-decoupled-dual-regime-streaming-quantization-for-heterogeneous-long-context-kv-caches.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -82172,6 +82362,63 @@
     ],
     "arxiv:2512.21884": [
       "papers/inference/15-inference-simulation-emulation/2025-2512.21884-optimizing-resource-allocation-for-geographically-distributed-inference-.md"
+    ],
+    "arxiv:2610.32127": [
+      "papers/inference/16-weight-quantization-compression/2026-2610.32127-mpq-a-message-passing-view-of-post-training-quantization.md"
+    ],
+    "arxiv:2611.05642": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2611.05642-runway-characters-serving-a-57b-video-diffusion-transformer-for-real-tim.md"
+    ],
+    "arxiv:2611.05906": [
+      "papers/inference/99-other-inference-systems/2026-2611.05906-charm-cross-hardware-attention-with-re-merge-multistream-mechanism.md"
+    ],
+    "arxiv:2611.22721": [
+      "papers/inference/16-weight-quantization-compression/2026-2611.22721-hadvq-hessian-aware-directional-vector-quantization.md"
+    ],
+    "arxiv:2612.08713": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2612.08713-quill-query-induced-readout-leverage-for-long-context-cache-eviction.md"
+    ],
+    "arxiv:2612.08874": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2612.08874-looptransx-lossless-acceleration-of-looped-transformer-decoding-on-mobil.md"
+    ],
+    "arxiv:2612.09790": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2612.09790-fact-high-throughput-constrained-decoding-for-agent-function-call-servin.md"
+    ],
+    "arxiv:2612.10247": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2612.10247-gpu-initiated-cpu-expert-offload-on-intel-gpus-device-side-hand-off-pitf.md"
+    ],
+    "arxiv:2612.11533": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2612.11533-loopmax-aggressive-speculative-decoding-for-looped-transformers.md"
+    ],
+    "arxiv:2612.11982": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2612.11982-flashmem-bridging-agent-memory-and-efficient-llm-inference.md"
+    ],
+    "arxiv:2612.12468": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2612.12468-certunda-certified-rounding-for-bit-identical-llm-inference-across-indep.md"
+    ],
+    "arxiv:2612.12960": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2612.12960-architecture-aware-kimi-delta-attention-inference-on-amx-cpus.md"
+    ],
+    "arxiv:2612.14381": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2612.14381-carta-coordinating-session-admission-context-compaction-and-cache-evicti.md"
+    ],
+    "arxiv:2612.14422": [
+      "papers/inference/13-sparse-attention/2026-2612.14422-rhapsody-efficient-llm-decoding-at-scale-via-gpu-csd-orchestration.md"
+    ],
+    "arxiv:2612.14893": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.14893-two-birds-one-pass-unified-prefill-and-decode-routing-for-pd-disaggregat.md"
+    ],
+    "arxiv:2612.15467": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2612.15467-mixloop-mixed-depth-serving-of-looped-language-models-via-model-system-c.md"
+    ],
+    "arxiv:2612.15982": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.15982-refit-model-and-workload-driven-reconfiguration-of-cross-vendor-clusters.md"
+    ],
+    "arxiv:2612.16206": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2612.16206-coordinated-kv-cache-residency-and-adaptive-prefix-eviction-for-agentic-.md"
+    ],
+    "arxiv:2612.16389": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2612.16389-trans-kv-geometry-decoupled-dual-regime-streaming-quantization-for-heter.md"
     ]
   }
 }
