@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-13T17:34:43+00:00",
-  "record_count": 16329,
+  "updated_at": "2026-12-14T08:07:20+00:00",
+  "record_count": 16333,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -258285,6 +258285,66 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Latency-Tolerant Cloud-Edge Collaborative Vision-Language-Action Models via Emergent Representational Specialization"
+    },
+    "arXiv:2007.14152": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2007.14152",
+      "identity_tokens": [
+        "arXiv:2007.14152"
+      ],
+      "reason": "全文読解の結果、本論文（HTML版の表題はAt-Scale Sparse Deep Neural Network Inference With Efficient GPU Implementation）は、Sparse DNN Graph Challenge 2020の疎な多層ネットワークに対するGPUカーネル最適化（疎行列積とReLUの融合カーネル、複数GPUへの特徴マップの静的分割）の競技報告であり、対象はLLMやトランスフォーマではなく、放射線状の疎結合を持つ古典的なDNNである。疎行列カーネルとGPU推論という技術要素は対象範囲に隣接するが、LLM推論システムへの直接の貢献や適用の議論はなく、2020年時点の競技ベンチマークに閉じているためborderlineとし、即Researchの根拠は弱いと判定した。",
+      "first_checked_at": "2026-12-14T08:07:16+00:00",
+      "last_checked_at": "2026-12-14T08:07:16+00:00",
+      "linked_from": [
+        "worker-worklist research_audit order 71 rank 73 (pool work-20261214)"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Efficient Inference on GPUs for the Sparse Deep Neural Network Graph Challenge 2020"
+    },
+    "arXiv:2508.05387": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2508.05387",
+      "identity_tokens": [
+        "arXiv:2508.05387"
+      ],
+      "reason": "全文読解の結果、本論文の最終目的はLLMの強化学習による事後学習（RL alignment）の効率化であり、推論は軌跡生成（rollout）という学習側の部品として分離される。推論側の実行基盤は既存の分散推論フレームワークParallaxの流用であり、本論文の新規性は推論と学習の同期プロトコル（逐次pullと非同期push-pull、版タグ付きリプレイバッファ）と統計的効率の保持にある。評価も収束速度と最終報酬が中心で、推論単体のスループットや遅延の評価はない。推論と学習の分離というシステム観点は対象範囲に隣接するが、最終目的が学習効率化であるためborderlineとし、即Researchの根拠は弱いと判定した。",
+      "first_checked_at": "2026-12-14T08:07:17+00:00",
+      "last_checked_at": "2026-12-14T08:07:17+00:00",
+      "linked_from": [
+        "worker-worklist research_audit order 65 rank 63 (pool work-20261214)"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Echo: Decoupling Inference and Training for Large-Scale RL Alignment on Heterogeneous Swarms"
+    },
+    "arXiv:2312.01581": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2312.01581",
+      "identity_tokens": [
+        "arXiv:2312.01581"
+      ],
+      "reason": "全文読解の結果、本論文の対象はResNet等の畳み込みネットワークの二値量子化であり、評価はImageNetとCIFAR-10での分類精度と、CNN向けの推論ソフトウェアでの速度・エネルギーである。提案の中心は符号付き二値量子化と繰り返しと疎性のトレードオフという量子化方式の設計であり、LLMやトランスフォーマの推論への適用、評価、言及はいずれもない。量子化と疎性による推論効率化という技術の族としては対象範囲に隣接するが、対象モデルがCNNに限られLLM推論システムへの直接の貢献が確認できないためborderlineとし、即Researchの根拠は弱いと判定した。",
+      "first_checked_at": "2026-12-14T08:07:18+00:00",
+      "last_checked_at": "2026-12-14T08:07:18+00:00",
+      "linked_from": [
+        "worker-worklist research_audit order 70 rank 72 (pool work-20261214)"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "PLUM: Improving Inference Efficiency By Leveraging Repetition-Sparsity Trade-Off"
+    },
+    "arXiv:2405.20450": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2405.20450",
+      "identity_tokens": [
+        "arXiv:2405.20450"
+      ],
+      "reason": "全文読解の結果、本論文はlitepaper（構想・立場表明）であり、主題はブロックチェーンRPCネットワークPOKTをLLM推論の分散マーケットプレイスへ拡張する経済・プロトコル設計（Relay Miningによる暗号学的検証付きの利用量計測、Source／Supplier／Gateway／Applicationの役割分担）である。推論実行そのものの機構（サービング、スケジューリング、KVキャッシュ、並列化、カーネル等）への技術的貢献はなく、LLM推論の遅延・スループット・費用の測定も行われていない。分散推論基盤という題材自体は対象範囲に隣接するためborderlineとし、即Researchの根拠は弱いと判定した。",
+      "first_checked_at": "2026-12-14T08:07:19+00:00",
+      "last_checked_at": "2026-12-14T08:07:19+00:00",
+      "linked_from": [
+        "worker-worklist research_audit order 62 rank 59 (pool work-20261214)"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Decentralized AI: Permissionless LLM Inference on POKT Network"
     }
   }
 }

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0cfd91cdd966298e-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2007.14152",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2007.14152",
+    "identity_tokens": [
+      "arXiv:2007.14152"
+    ],
+    "reason": "全文読解の結果、本論文（HTML版の表題はAt-Scale Sparse Deep Neural Network Inference With Efficient GPU Implementation）は、Sparse DNN Graph Challenge 2020の疎な多層ネットワークに対するGPUカーネル最適化（疎行列積とReLUの融合カーネル、複数GPUへの特徴マップの静的分割）の競技報告であり、対象はLLMやトランスフォーマではなく、放射線状の疎結合を持つ古典的なDNNである。疎行列カーネルとGPU推論という技術要素は対象範囲に隣接するが、LLM推論システムへの直接の貢献や適用の議論はなく、2020年時点の競技ベンチマークに閉じているためborderlineとし、即Researchの根拠は弱いと判定した。",
+    "first_checked_at": "2026-12-14T08:07:16+00:00",
+    "last_checked_at": "2026-12-14T08:07:16+00:00",
+    "linked_from": [
+      "worker-worklist research_audit order 71 rank 73 (pool work-20261214)"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Efficient Inference on GPUs for the Sparse Deep Neural Network Graph Challenge 2020"
+  },
+  "processed_at": "2026-12-14T08:07:17+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0cfd91cdd966",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

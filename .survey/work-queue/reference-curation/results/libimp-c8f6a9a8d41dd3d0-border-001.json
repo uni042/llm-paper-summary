@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c8f6a9a8d41dd3d0-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2405.20450",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2405.20450",
+    "identity_tokens": [
+      "arXiv:2405.20450"
+    ],
+    "reason": "全文読解の結果、本論文はlitepaper（構想・立場表明）であり、主題はブロックチェーンRPCネットワークPOKTをLLM推論の分散マーケットプレイスへ拡張する経済・プロトコル設計（Relay Miningによる暗号学的検証付きの利用量計測、Source／Supplier／Gateway／Applicationの役割分担）である。推論実行そのものの機構（サービング、スケジューリング、KVキャッシュ、並列化、カーネル等）への技術的貢献はなく、LLM推論の遅延・スループット・費用の測定も行われていない。分散推論基盤という題材自体は対象範囲に隣接するためborderlineとし、即Researchの根拠は弱いと判定した。",
+    "first_checked_at": "2026-12-14T08:07:19+00:00",
+    "last_checked_at": "2026-12-14T08:07:19+00:00",
+    "linked_from": [
+      "worker-worklist research_audit order 62 rank 59 (pool work-20261214)"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Decentralized AI: Permissionless LLM Inference on POKT Network"
+  },
+  "processed_at": "2026-12-14T08:07:19+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c8f6a9a8d41d",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
