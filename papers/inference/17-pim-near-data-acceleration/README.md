@@ -219,13 +219,13 @@
   実装：✓ ・ リポジトリ内被引用：13  
   IANUSは、大規模言語モデル（LLM）の入力処理と逐次生成を、演算特性の異なる二種類のハードウェアへ分担させる推論専用システムである。論文の主結果は、GPT-2系列におけるNVIDIA A100比平均6.2倍、先行DFX比平均3.2倍の推論高速化である。
 
+- **2024-10 · [A Survey: Collaborative Hardware and Software Design in the Era of Large Language Models](2024-2410.07265-a-survey-collaborative-hardware-and-software-design-in-the-era-of-large-.md)**  
+  実装：✓ ・ リポジトリ内被引用：4  
+  LLM学習・推論を対象に、演算融合、KVメモリ管理、連続バッチ、事前入力と復号の分離、MoE、注意近似、投機的復号、量子化・疎性、PIM/CIMなどをアルゴリズムとハードウェアの協調設計という軸で整理する2024年のレビュー。
+
 - **2024-07 · [PIM GPT a hybrid process in memory accelerator for autoregressive transformers](2024-d6194162ff96-pim-gpt-a-hybrid-process-in-memory-accelerator-for-autoregressive-transf.md)**  
   実装：✓ ・ リポジトリ内被引用：4  
   DRAMバンク内に積和回路を置くPIMでベクトル行列積を現地実行し、非線形処理と通信をASICへ分離するハイブリッド構成と、行ヒット率を高める重み配置により、GPT推論をGPU比41倍から137倍高速化しエネルギー効率も2桁倍改善するPIM-GPTの研究。
-
-- **2024-10 · [A Survey: Collaborative Hardware and Software Design in the Era of Large Language Models](2024-2410.07265-a-survey-collaborative-hardware-and-software-design-in-the-era-of-large-.md)**  
-  実装：✓ ・ リポジトリ内被引用：3  
-  LLM学習・推論を対象に、演算融合、KVメモリ管理、連続バッチ、事前入力と復号の分離、MoE、注意近似、投機的復号、量子化・疎性、PIM/CIMなどをアルゴリズムとハードウェアの協調設計という軸で整理する2024年のレビュー。
 
 - **2024-11 · [Topkima-Former: Low-energy, Low-Latency Inference for Transformers using top-k In-memory ADC](2024-2411.13050-topkima-former-low-energy-low-latency-inference-for-transformers-using-t.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
