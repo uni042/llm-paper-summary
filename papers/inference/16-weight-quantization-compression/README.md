@@ -25,7 +25,7 @@
 - [08-edge-on-device-llm-systems](../08-edge-on-device-llm-systems/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（432本）
+## 自動生成の論文一覧（438本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/16-weight-quantization-compression/)
 
@@ -1329,7 +1329,7 @@
   QuIP#は、学習済みの大規模言語モデルを再学習せずに2〜4ビット/重みへ圧縮する事後学習量子化（Post-学習 量子化、PTQ）である。試作推論実装はRTX 4090上で70Bの2ビット重みを32.74トークン/秒で生成し、実効メモリ帯域利用率56.84%を記録した（表5）。
 
 - **2024-01 · [SliceGPT: Compress Large Language Models by Deleting Rows and Columns](2024-2401.15024-slicegpt-compress-large-language-models-by-deleting-rows-and-columns.md)**  
-  実装：[✓](https://github.com/microsoft/TransformerCompression) ・ リポジトリ内被引用：184  
+  実装：[✓](https://github.com/microsoft/TransformerCompression) ・ リポジトリ内被引用：185  
   SliceGPTは、学習済みTransformerの埋め込み次元を減らす学習後圧縮である。代表的なLLaMA-2 70Bの25%削減では、A100 40GBで1トークン生成時間が125ミリ秒から110ミリ秒へ、必要GPUが4台から3台へ減った。
 
 - **2024-05 · [QServe: W4A8KV4 Quantization and System Co-design for Efficient LLM Serving](2024-2405.04532-qserve.md)**  
@@ -1548,6 +1548,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   層の感度を相関・枝刈り・摂動の3方法で測り、16・8・4ビットを層ごとに割り当てる混合精度の学習後量子化。最大4倍圧縮でも精度低下をFP16より小さく抑える。
 
+- **2024-11 · [Systolic Arrays and Structured Pruning Co-design for Efficient Transformers in Edge Systems](2024-2411.10285-systolic-arrays-and-structured-pruning-co-design-for-efficient-transform.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  プルーニングのタイル寸法をシストリックアレイの寸法に一致させる協調設計SASPと、それをアルゴリズム、システムシミュレーション、RTL合成の3層で同時に探索するフレームワーク。アレイが大きいほど並列度は上がるが達成可能な疎性は下がり、高速化は劣線形、面積とエネルギーは二次関数的というトレードオフを、音声認識の事例で定量化した。
+
 - **2024-10 · [Error Diffusion: Post Training Quantization with Block-Scaled Number Formats for Neural Networks](2024-2410.11203-error-diffusion-post-training-quantization-with-block-scaled-number-form.md)**  
   実装：[✓](https://github.com/ROCm/tensorcast) ・ リポジトリ内被引用：0  
   ブロックスケール数値形式に対応する学習後量子化手法EDを提案し、活性値の変化を伝播させながら量子化誤差を全層へ拡散させる較正と、形式エミュレーション用ライブラリTensorCastを与えた研究。
@@ -1643,7 +1647,7 @@
   Outlier Suppression+（OS+）は、大規模言語モデルの活性値に現れる極端な外れ値が、事後量子化（Post-学習 量子化: PTQ）の精度を悪化させる問題に対する方法である。
 
 - **2023-03 · [ZeroQuant-V2: Exploring Post-training Quantization in LLMs from Comprehensive Study to Low Rank Compensation](2023-2303.08302-zeroquant-v2-exploring-post-training-quantization-in-llms-from-comprehen.md)**  
-  実装：✓ ・ リポジトリ内被引用：39  
+  実装：✓ ・ リポジトリ内被引用：40  
   ZeroQuant-V2は、大規模言語モデルの学習後量子化（Post-学習 量子化、PTQ）を、特定の一手法の成功例だけで評価するのではなく、量子化対象、数値精度、粒度、モデル系列、最適化方式を組み合わせて調べた研究である。元の16ビットモデルは10.33なので、この設定では測定上ほぼ同等となる。
 
 - **2023-06 · [LoSparse: Structured Compression of Large Language Models based on Low-Rank and Sparse Approximation](2023-2306.11222-losparse-structured-compression-of-large-language-models-based-on-low-rank-and-sparse-approximation.md)**  
@@ -1694,6 +1698,10 @@
   実装：[✓](https://github.com/MohammadrezaBanaei/auto-encoder-based-transformer-compression) ・ リポジトリ内被引用：1  
   本研究は、既に学習されたTransformerの重み行列を、事前学習モデル全体の再訓練や蒸留を行わずに小さくする「オフライン圧縮」を対象とする。
 
+- **2023-12 · [Rethinking Compression: Reduced Order Modelling of Latent Features in Large Language Models](2023-2312.07046-rethinking-compression-reduced-order-modelling-of-latent-features-in-lar.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  各層の出力特徴の主成分だけを残して重みを2つの低ランク行列へ再パラメータ化する、学習不要・CPUのみで実行できるLLM圧縮法。LLaMA-7Bの80%圧縮で調整済み構造化枝刈りを上回る。
+
 - **2023-11 · [AWEQ: Post-Training Quantization with Activation-Weight Equalization for Large Language Models](2023-2311.01305-aweq-post-training-quantization-with-activation-weight-equalization-for-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   量子化の難しさを範囲の比で定義し直し、活性値と重みの範囲を各チャネルで一致させる等化と、偏り誤差の統計的補正を組み合わせた学習不要量子化。8ビットと超低ビットの両方で既存手法を上回る。
@@ -1701,6 +1709,10 @@
 - **2023-10 · [Zero-Shot Sharpness-Aware Quantization for Pre-trained Language Models](2023-2310.13315-zero-shot-sharpness-aware-quantization-for-pre-trained-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   データなし量子化の敵対的学習にシャープネス配慮を入れて平坦な解へ寄せるSAM-SGAにより、BERT系とGPT系の11課題で一貫して精度を改善し、低精度条件では平均で最大6.98ポイント回復させる。
+
+- **2023-10 · [Exploring the Potential of Flexible 8-bit Format: Design and Algorithm](2023-2310.13513-exploring-the-potential-of-flexible-8-bit-format-design-and-algorithm.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  非正規数を備えた4種のFP8形式と整数形式を層ごとに混ぜて選ぶ混合量子化を設計し、分解能ベースの高速選択でINT8の精度劣化をほぼ全精度水準まで回復させた研究。
 
 - **2023-09 · [Network Memory Footprint Compression Through Jointly Learnable Codebooks and Mappings](2023-2309.17361-network-memory-footprint-compression-through-jointly-learnable-codebooks.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1713,7 +1725,7 @@
 ### 5年前（2022-01〜2022-12）
 
 - **2022-10 · [GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers](2022-2210.17323-gptq.md)**  
-  実装：[✓](https://github.com/IST-DASLab/gptq) ・ リポジトリ内被引用：921  
+  実装：[✓](https://github.com/IST-DASLab/gptq) ・ リポジトリ内被引用：922  
   二次情報に基づく誤差補償をGPU向けに再設計し、175B級LLMを数時間で3〜4bit化して単一A100実行と約3.24倍の生成高速化を実現した基礎的GPTQ研究。
 
 - **2022-11 · [SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models](2022-2211.10438-smoothquant-accurate-and-efficient-post-training-quantization-for-large-language-models.md)**  
@@ -1721,7 +1733,7 @@
   活性値全体を単純に8ビットへ写すと、その少数の外れ値が量子化範囲を広げ、通常値へ割り当てられる段階数が減って精度が崩れる。OPT、BLOOM、GLM、MT-NLGなどで8ビット重み・8ビット活性値（W8A8）を実現し、精度低下をほぼ抑えながら最大1.56倍の推論高速化と2倍のメモリ削減を報告し、530Bモデルを単一ノードで提供可能にした。
 
 - **2022-11 · [LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale](2022-2208.07339-llm-int8-8-bit-matrix-multiplication-for-transformers-at-scale.md)**  
-  実装：[✓](https://github.com/TimDettmers/bitsandbytes) ・ リポジトリ内被引用：368  
+  実装：[✓](https://github.com/TimDettmers/bitsandbytes) ・ リポジトリ内被引用：369  
   特徴次元の外れ値を16-bitへ分離し、残る99.9%以上をベクトル単位INT8で計算する。175B級モデルの品質とほぼ半減の重み容量を両立する一方、小さい行列では量子化費用が速度改善を打ち消す。
 
 - **2022-06 · [ZeroQuant: Efficient and Affordable Post-Training Quantization for Large-Scale Transformers](2022-2206.01861-zeroquant-efficient-and-affordable-post-training-quantization-for-large-.md)**  
@@ -1731,6 +1743,14 @@
 - **2022-12 · [The case for 4-bit precision: k-bit Inference Scaling Laws](2022-2212.09720-the-case-for-4-bit-precision-k-bit-inference-scaling-laws.md)**  
   実装：✓ ・ リポジトリ内被引用：87  
   量子化では、1パラメータ当たりのビット数を下げるほど同じ重みメモリへ大きなモデルを置ける。
+
+- **2022-11 · [Numerical Optimizations for Weighted Low-rank Estimation on Language Models](2022-2211.09718-numerical-optimizations-for-weighted-low-rank-estimation-on-language-mod.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  パラメータごとのFisher情報で重み付けした低ランク近似を、切替点を解析解から決めるAdamSGDで解くことで、BERT圧縮で微調整なし平均69.3とSVDの39.0を大きく上回り、高圧縮率や既に小型のモデルへの追加圧縮でも優位を保った研究。
+
+- **2022-09 · [SAMP: A Model Inference Toolkit of Post-Training Quantization for Text Processing via Self-Adaptive Mixed-Precision](2022-2209.09130-samp-a-model-inference-toolkit-of-post-training-quantization-for-text-pr.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  注意を浮動小数点に残し全結合だけを量子化するモードを含む混合精度の組み合わせを、精度劣化を考慮する配分アルゴリズムで自動推奨し、カーネル融合と合わせてBERT系テキスト処理の推論をFasterTransformer比最大1.15倍まで速くする学習後量子化のツールキット。
 
 ### 6年前（2021-01〜2021-12）
 
@@ -1773,6 +1793,10 @@
 - **2019-10 · [Q8BERT: Quantized 8Bit BERT](2019-1910.06188-q8bert-quantized-8bit-bert.md)**  
   実装：[✓](https://github.com/NervanaSystems/nlp-architect) ・ リポジトリ内被引用：23  
   Q8BERTは、事前学習済みBERTを特定の自然言語処理課題へ微調整する段階で量子化誤差を模擬し、推論時の8ビット整数演算へ適応させる研究である。著者はBERTの重みの99%以上を占める埋め込み層と全結合層を8ビット整数へ対応させ、残りの数値的に敏感な演算は32ビット浮動小数点に残す。
+
+- **2019-01 · [Tensorized Embedding Layers for Efficient Model Compression](2019-1901.10787-tensorized-embedding-layers-for-efficient-model-compression.md)**  
+  実装：[✓](https://github.com/tt-embedding/tt-embeddings) ・ リポジトリ内被引用：0  
+  巨大な埋め込み行列をテンソルトレイン分解の小さな核の列で置き換え、満ランク性を保ちながら1〜3桁の圧縮とほぼ同等のタスク性能を両立した、学習可能な埋め込み圧縮の研究。
 
 ### 11年前（2016-01〜2016-12）
 

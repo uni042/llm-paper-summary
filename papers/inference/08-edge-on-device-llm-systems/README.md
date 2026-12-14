@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（202本）
+## 自動生成の論文一覧（205本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -672,6 +672,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   衛星には小型の視覚言語モデルと地上知識アーカイブの部分集合、地上には大型モデルと完全なアーカイブを置き、短い通信窓で衛星側アーカイブを適応更新しつつ、類似度と信頼度の2段階テストで処理場所を振り分ける衛星・地上協調推論。平均遅延を76〜95%短縮し精度も維持・向上させる。
 
+- **2025-09 · [Progressive Weight Loading: Accelerating Initial Inference and Gradually Boosting Performance on Resource-Constrained Environments](2025-2509.22319-progressive-weight-loading-accelerating-initial-inference-and-gradually-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  生徒モデルで即座に推論を始め、教師のブロックを後から1つずつ差し替えて精度を教師水準まで段階的に上げる方式。可逆特徴変換器で生徒と教師の中間特徴を双方向にそろえ、ランダムな層差し替えで混合モデル自体を訓練するランダムクロス損失により、ResNetで初回推論24.3ミリ秒のまま最大精度94.8パーセントを達成する。
+
 - **2025-09 · [Context-Driven Performance Modeling for Causal Inference Operators on Neural Processing Units](2025-2509.25155-context-driven-performance-modeling-for-causal-inference-operators-on-ne.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   本論文は、長い文脈を扱う言語モデルの演算を小型端末の神経処理装置（NPU）へ移したとき、理論計算量が小さい方式ほど速いとは限らない問題を検証する。論文の表VIでは長文条件の標準因果注意が停止率96.7%、キャッシュ効率7.7%であるのに対し、Toeplitzは別の長さ条件で停止率36.4%、キャッシュ効率87.9%を示す。
@@ -684,6 +688,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   本研究は、GPUメモリが限られた端末でMixture-of-Experts（MoE）モデルを実行する際の二つの問題を同時に扱う。第一に、重みだけでなく活性値も整数8ビットへ量子化すると、少数の極端な活性値が量子化範囲を支配し、精度が悪化し得る。
 
+- **2025-08 · [CoFormer: Collaborating With Heterogeneous Edge Devices for Scalable Transformer Inference](2025-2508.20375-coformer-collaborating-with-heterogeneous-edge-devices-for-scalable-tran.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  大規模トランスフォーマーを小さなサブモデルへ自動分解し、異種エッジデバイスで並列実行して中間結果を1回だけ集約する協調推論方式。分解方針はレイテンシと精度劣化の最適化問題をベイズ最適化で解いて決め、精度は進行型蒸留で校正する。実機で最大3.1倍の高速化とGPT2-XLのメモリ76.3パーセント削減を報告する。
+
 - **2025-07 · [WhisperKit: On-device Real-time ASR with Billion-Scale Transformers](2025-2507.10860-whisperkit-on-device-real-time-asr-with-billion-scale-transformers.md)**  
   実装：[✓](https://github.com/argmaxinc/WhisperKit) ・ リポジトリ内被引用：0  
   ブロック対角マスク自己蒸留・Stateful KV更新・外れ値分離混合ビットパレット圧縮によりWhisper Large v3 TurboをApple Neural Engineへ最適化し、0.6 GB容量でクラウドAPI並みの0.46秒遅延と2%級WERを実現するWhisperKitを提案した。
@@ -695,6 +703,10 @@
 - **2025-06 · [TensorSLM: Energy-efficient Embedding Compression of Sub-billion Parameter Language Models on Low-end Devices](2025-2506.13514-tensorslm-energy-efficient-embedding-compression-of-sub-billion-paramete.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   トークン埋め込みを1本ずつテンソルトレイン分解して行列積状態で保存する学習不要の圧縮で、埋め込み層を約2倍圧縮しても性能を概ね保ち、Raspberry Pi 5級デバイスでの推論エネルギーを推定で約半分にした。
+
+- **2025-06 · [Enabling On-Device Medical AI Assistants via Input-Driven Saliency Adaptation](2025-2506.11105-enabling-on-device-medical-ai-assistants-via-input-driven-saliency-adapt.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  医療ドメインの入力で測ったニューロン顕著性（活性化のL2ノルムとヤコビアンの二段指標）に基づき、フィードフォワード層を構造化プルーニングし、LoRAで適応し、4ビット量子化してエッジデバイスへ載せる圧縮フレームワーク。
 
 - **2025-05 · [FastMamba: A High-Speed and Efficient Mamba Accelerator on FPGA with Accurate Quantization](2025-2505.18975-fastmamba-a-high-speed-and-efficient-mamba-accelerator-on-fpga-with-accu.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

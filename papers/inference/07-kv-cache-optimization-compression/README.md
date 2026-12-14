@@ -16,7 +16,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 方向は異なるが、いずれも**KV cacheがdecode時のmemory容量やmemory bandwidthのボトルネックになることを直接緩和する**研究として扱う。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（802本）
+## 自動生成の論文一覧（803本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/07-kv-cache-optimization-compression/)
 
@@ -3236,6 +3236,12 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2023-06 · [Augmenting Language Models with Long-Term Memory](2023-2306.07174-augmenting-language-models-with-long-term-memory.md)**  
   実装：[✓](https://github.com/Victorwz/LongMem) ・ リポジトリ内被引用：17  
   過去のキー・値（KV）を外部バンクへ保持して必要な箇所だけ取り出す方式は有望だが、モデルを学習しながら記憶を書き込むと、古いモデルが生成した記憶表現と現在のモデルの表現が食い違う問題が生じる。
+
+### 6年前（2021-01〜2021-12）
+
+- **2021-05 · [EL-Attention: Memory Efficient Lossless Attention for Generation](2021-2105.04779-el-attention-memory-efficient-lossless-attention-for-generation.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  クエリだけを広げキーとバリューは隠れ状態を共有してマルチヘッド注意と同一結果を返す無損失注意で、保存量を96分の1へ減らし生成を最大5.3倍速くする。
 
 ### 8年前（2019-01〜2019-12）
 

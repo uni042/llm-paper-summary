@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（382本）
+## 自動生成の論文一覧（385本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -1069,7 +1069,7 @@
 ### 2年前（2025-01〜2025-12）
 
 - **2025-03 · [Stop Overthinking: A Survey on Efficient Reasoning for Large Language Models](2025-2503.16419-stop-overthinking-a-survey-on-efficient-reasoning-for-large-language-mod.md)**  
-  実装：[✓](https://github.com/Eclipsess/Awesome-Efficient-Reasoning-LLMs) ・ リポジトリ内被引用：75  
+  実装：[✓](https://github.com/Eclipsess/Awesome-Efficient-Reasoning-LLMs) ・ リポジトリ内被引用：76  
   本論文は、推論に特化した大規模言語モデルが長い思考連鎖（Chain-of-Thought; CoT）を生成することで正答率を高める一方、単純な質問にも冗長な検証や反復を行ってしまう「過剰思考」を減らす研究を整理したサーベイである。
 
 - **2025-02 · [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](2025-2502.05171-scaling-up-test-time-compute-with-latent-reasoning-a-recurrent-depth-app.md)**  
@@ -1255,6 +1255,10 @@
 - **2025-11 · [TTD-SQL: Tree-Guided Token Decoding for Efficient and Schema-Aware SQL Generation](2025-14570eb03bb8-ttd-sql-tree-guided-token-decoding-for-efficient-and-schema-aware-sql-ge.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   SQLキーワードとスキーマ要素のトークン列を決定木として事前に用意し、続きが一意に定まるトークンをLLMのフォワードパスなしに自動補完することで、Text-to-SQLのデコードを最大約20%高速化し、スキーマに存在しない列名の生成を抑える手法を提案した研究。
+
+- **2025-11 · [ScaleFormer: Span Representation Cumulation for Long-Context Transformer](2025-2511.10029-scaleformer-span-representation-cumulation-for-long-context-transformer.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  長文を重なり付きチャンクに分けて既存モデルで個別にエンコードし、各チャンクの境界表現へ全先行・全後続チャンクの平均を融合して文書構造を埋め込む、パラメータなし・線形計算量のプラグアンドプレイ枠組み。中間トークンのサンプリングを加えた版がBookSumでROUGE-1 39.2と最良水準に達する。
 
 - **2025-11 · [Object-Centric Vision Token Pruning for Vision Language Models](2025-2511.20439-object-centric-vision-token-pruning-for-vision-language-models.md)**  
   実装：[✓](https://github.com/GarryLarry010131/OC-VTP) ・ リポジトリ内被引用：0  
@@ -1478,6 +1482,10 @@
   実装：[✓](https://github.com/ASGO-MM/Pruning-All-Rounder) ・ リポジトリ内被引用：0  
   層の冗長性とトークンの冗長性が連動する実証に基づき、軽量メタ・ルーターが落とす視覚トークンと飛ばす層を入力適応に決め、本体を再学習せず計算量をほぼ半減する視覚言語モデルの枝刈り方式。
 
+- **2024-12 · [LLaVA-Zip: Adaptive Visual Token Compression with Intrinsic Image Information](2024-2412.08771-llava-zip-adaptive-visual-token-compression-with-intrinsic-image-informa.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  画像固有の情報量（パッチ特徴の標準偏差の平均）で圧縮率を画像ごとに決め、平均プーリングで視覚トークンを圧縮するDFMRをLLaVA-1.5に挿入した方式。冗長な画像は強く、細部の多い画像は弱く圧縮し、144／64トークン条件でランダム圧縮学習のベースラインを8タスク全てで上回る。
+
 - **2024-11 · [PPLLaVA: Varied Video Sequence Understanding With Prompt Guidance](2024-2411.02327-ppllava-varied-video-sequence-understanding-with-prompt-guidance.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   指示文と各視覚トークンの関連度を重みに使う三次元畳み込み型プーリングで動画トークンを十八倍まで圧縮し、大規模動画ベンチマークで元モデルを上回る正解率と約三分の一の処理時間を両立した。テキスト符号器の文脈拡張が長い指示への対応を担う。
@@ -1519,6 +1527,10 @@
 - **2023-09 · [Large Language Model Routing with Benchmark Datasets](2023-2309.15789-large-language-model-routing-with-benchmark-datasets.md)**  
   実装：[✓](https://github.com/UMich-FATML/llm-routing) ・ リポジトリ内被引用：28  
   しかし実際のサービスでは、数学問題、法務文書、要約、常識質問など、タスクごとに得意なモデルが異なる。常に最も大きいモデルを呼ぶ方式は品質を得やすい反面、必要以上の推論計算を消費する。これらは品質と必要なモデル呼出し回数の評価であり、実際のGPU実行時間・請求金額の削減倍率を測定したものではない（原著§5、表1・2）。
+
+- **2023-05 · [Cheaply Evaluating Inference Efficiency Metrics for Autoregressive Transformer APIs](2023-2305.02440-cheaply-evaluating-inference-efficiency-metrics-for-autoregressive-trans.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  APIの生の実行時間は提供者の最適化と負荷変動に汚染されるため、推論時間をプロンプト長と出力トークン数の線形和としてモデル化し、統一環境での「理想化実行時間」を少数クエリの回帰で推定して、モデル自体の効率と能力の交換関係を初めて比較した研究。
 
 - **2023-05 · [A Quantitative Review on Language Model Efficiency Research](2023-2306.01768-a-quantitative-review-on-language-model-efficiency-research.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

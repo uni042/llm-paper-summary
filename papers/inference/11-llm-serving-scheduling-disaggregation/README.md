@@ -3,7 +3,7 @@
 複数requestを複数GPU / nodeで処理するLLM servingについて、request順、batch、prefill / decodeのGPU配分、KV再利用・転送、request移動などを調整し、latencyとresource効率を改善する研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（785本）
+## 自動生成の論文一覧（788本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/11-llm-serving-scheduling-disaggregation/)
 
@@ -2226,7 +2226,7 @@
 
 - **2025-09 · [Cannikin: No Lagger of SLO in Concurrent Multiple LoRA LLM Serving](2020-fa2b92104549-cannikin-no-lagger-of-slo-in-concurrent-multiple-lora-llm-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：4  
-  全体の処理件数や平均の達成率を優先する運用では、遅れが偏っていること自体が見えにくく、割り当てを多く受けているサービスだけが期限を守り続け、負荷の重いサービスは恒常的に取り残される。
+  低ランク適応（LoRA）で微調整した多数の派生モデルを、1つの事前学習済み基盤モデルから提供する形態では、最先端の提供システムは複数のLoRAサービスを同じGPUインスタンスへ同居（コロケーション）させる。
 
 - **2025-07 · [StreamVLN: Streaming Vision-and-Language Navigation via SlowFast Context Modeling](2025-2507.05240-streamvln-streaming-vision-and-language-navigation-via-slowfast-context-.md)**  
   実装：[✓](https://streamvln.github.io/) ・ リポジトリ内被引用：4  
@@ -2512,6 +2512,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   条件分岐で呼ぶ部品が変わる動的ワークフローを、部品ごとの独立サービス化とリクエストをまたぐバッチ処理、マルコフ予測による投機的スケジューリングと先行ロード、同一デバイス内のゼロコピー受け渡しで高速化し、実測で平均遅延を最大198%改善したサービングシステム。
 
+- **2025-11 · [Automated Dynamic AI Inference Scaling on HPC-Infrastructure: Integrating Kubernetes, Slurm and vLLM](2025-2511.21413-automated-dynamic-ai-inference-scaling-on-hpc-infrastructure-integrating.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  HPCのSlurmジョブとして起動するvLLMを、Kubernetes上のマイクロサービス群が管理し、OpenAI互換ゲートウェイで同期型推論を提供するアーキテクチャ。PostgreSQLを中心にジョブ投入・ヘルス判定・メトリクス駆動の自動スケーリングを回し、RAMSES実機で同時1000リクエストまでの予備評価とゲートウェイのボトルネックを報告する。
+
 - **2025-11 · [A Scalable NorthPole System with End-to-End Vertical Integration for Low-Latency and Energy-Efficient LLM Inference](2025-2511.15950-a-scalable-northpole-system-with-end-to-end-vertical-integration-for-low.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   本研究はIBMの専用ニューラル推論アクセラレータNorthPoleを288枚組み合わせ、18台の2Uサーバからなるラックへ実装した大規模言語モデル推論システムである。2,048トークン文脈、28同時利用者の一インスタンスで、最初のトークンまでの時間64.8ミリ秒、トークン間遅延2.8ミリ秒、出力処理量10,341トークン/秒を報告する。
@@ -2535,6 +2539,10 @@
 - **2025-09 · [SplitQuant: Resource-Efficient LLM Offline Serving on Heterogeneous GPUs via Phase-Aware Model Partition and Adaptive Quantization](2025-a2e6bfa9ec8a-splitquant-resource-efficient-llm-offline-serving-on-heterogeneous-gpus-.md)**  
   実装：[✓](https://github.com/tonyzhao-jt/LLM-PQ) ・ リポジトリ内被引用：0  
   SplitQuantは、計算能力・メモリ容量・対応する低精度演算が異なるGPUを組み合わせたクラスタで、LLMのオフラインバッチ推論を効率化するシステムである。10種類のクラスタを用いた評価では最大2.34倍、平均1.61倍のスループット向上を報告する。
+
+- **2025-09 · [SEQR: Secure and Efficient QR-based LoRA Routing](2025-2509.18093-seqr-secure-and-efficient-qr-based-lora-routing.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  教師なしLoRAルーティングを活性化ノルム最大化として定式化し、共有して凍結したA行列とB行列のQR分解により、ノルム最大のアダプタ選択を数学的に保証しながら計算量をアダプタ数×ランク二乗まで落とす方式。代表条件でSPECTRの約500分の1のFLOPs、正規化タスク性能は平均93.5で最高。
 
 - **2025-09 · [Scaling Up Throughput-oriented LLM Inference Applications on Heterogeneous Opportunistic GPU Clusters with Pervasive Context Management](2025-2509.13201-scaling-up-throughput-oriented-llm-inference-applications-on-heterogeneo.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -3099,6 +3107,10 @@
 - **2023-05 · [PruMUX: Augmenting Data Multiplexing with Model Compression](2023-2305.14706-prumux-augmenting-data-multiplexing-with-model-compression.md)**  
   実装：[✓](https://github.com/yushansu/PruMUX) ・ リポジトリ内被引用：0  
   PruMUXは、Transformerを使う文章分類・照合の推論で、入力多重化（data multiplexing）と構造化枝刈り（structured 枝刈り）を組み合わせて処理量を高める研究である。MNLIの正解率下限を80%から74%の範囲で変えたとき、BERT-base比7.5～29.5倍の処理量を報告する。
+
+- **2023-05 · [Flover: A Temporal Fusion Framework for Efficient Autoregressive Model Parallel Inference](2023-2305.13484-flover-a-temporal-fusion-framework-for-efficient-autoregressive-model-pa.md)**  
+  実装：[✓](https://github.com/YJHMITWEB/Flover) ・ リポジトリ内被引用：0  
+  到着したリクエストを単一推論ストリームのイテレーション境界で融合し、終了分の孤立メモリを移動量最小のシャッフルで詰めることで、ポアソン到着でFasterTransformer比最大11.2倍、出力長ばらつき条件で6.8倍を達成した自己回帰モデル向け推論枠組み。
 
 ### 5年前（2022-01〜2022-12）
 

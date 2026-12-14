@@ -24,7 +24,7 @@
 - [08-edge-on-device-llm-systems](../08-edge-on-device-llm-systems/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（52本）
+## 自動生成の論文一覧（53本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/17-pim-near-data-acceleration/)
 
@@ -196,6 +196,10 @@
 - **2025-11 · [Towards Floating Point-Based AI Acceleration: Hybrid PIM with Non-Uniform Data Format and Reduced Multiplications](2025-4b36ce92772b-towards-floating-point-based-ai-acceleration-hybrid-pim-with-non-uniform.md)**  
   実装：[✓](https://github.com/gld17/PN) ・ リポジトリ内被引用：0  
   演算の量子化感度に応じてデータ形式を使い分けるハイブリッドPIMの提案。MVMにはRRAMクロスバのシフト加算を保つ非一様形式PN、要素積と深さ方向畳み込みには対数近似で乗算を加算へ変える近似FP乗算を3D-SRAMで実行し、FP並み精度でGPU比最大99.4倍の高速化と5697.7倍の効率改善を示した研究。
+
+- **2025-03 · [NeCTAr: A Heterogeneous RISC-V SoC for Language Model Inference in Intel 16](2025-2503.14708-nectar-a-heterogeneous-risc-v-soc-for-language-model-inference-in-intel-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  L2キャッシュ近傍のニアメモリ計算エンジンと、コア密結合のスパース行列コプロセッサを併載したIntel 16製の異種RISC-V SoC。密演算はデータ移動を避けてキャッシュ側で、スパース演算は制御に強いコア側で処理する。実シリコンで大規模行列積のソフトウェア比最大約100倍とピーク132GOPs/W、ReLU-Llamaの実行を報告する。
 
 ### 3年前（2024-01〜2024-12）
 

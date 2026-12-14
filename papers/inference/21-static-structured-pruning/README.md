@@ -28,7 +28,7 @@
 この系統は複数論文からなる明確な近傍クラスタとしてDiscoveryの昇格ゲートを通過した。単一論文だけを理由に細分化せず、上記の分類境界を維持する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（92本）
+## 自動生成の論文一覧（93本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/21-static-structured-pruning/)
 
@@ -376,6 +376,10 @@
 - **2023-10 · [NASH: A Simple Unified Framework of Structured Pruning for Accelerating Encoder-Decoder Language Models](2023-2310.10054-nash-a-simple-unified-framework-of-structured-pruning-for-accelerating-e.md)**  
   実装：[✓](https://github.com/jongwooko/NASH-Pruning-Official) ・ リポジトリ内被引用：0  
   復号器は層を均等に間引いて浅くし、符号化器は幅を低い疎さで徐々に狭める非対称な枝刈りで、T5-baseの要約で品質をほぼ保ちながら実時間2.5倍から4.2倍の高速化を示した。
+
+- **2023-04 · [To Asymmetry and Beyond: Structured Pruning of Sequence to Sequence Models for Improved Inference Efficiency](2023-2304.02721-to-asymmetry-and-beyond-structured-pruning-of-sequence-to-sequence-model.md)**  
+  実装：[✓](https://github.com/spacemanidol/Efficient-Web-Scale-Absractive-Summarization) ・ リポジトリ内被引用：0  
+  要約向け系列変換モデルで、精度はエンコーダ・遅延はデコーダが支配するという非対称性を測り、デコーダ中心の構造化プルーニングで約3倍の推論高速化をROUGE-2約1ポイント低下で達成した研究。
 
 ### 5年前（2022-01〜2022-12）
 

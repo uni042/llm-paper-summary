@@ -23,7 +23,7 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - [09-kernel-runtime-compilation](../09-kernel-runtime-compilation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（173本）
+## 自動生成の論文一覧（176本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/15-inference-simulation-emulation/)
 
@@ -520,6 +520,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
   実装：✓ ・ リポジトリ内被引用：2  
   圧縮重みの解凍をコア近傍アクセラレータへ逃がし、アウトオブオーダ起動で遅延を隠すDECAと、三資源で性能を説明する三次元ルーフサーフェスモデルにより、圧縮行列演算を最大4倍、70B級モデルの次トークン生成を1.6倍から2.6倍高速化する。
 
+- **2025-11 · [NX-CGRA: A Programmable Hardware Accelerator for Core Transformer Algorithms on Edge Devices](2025-2511.17235-nx-cgra-a-programmable-hardware-accelerator-for-core-transformer-algorit.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  エッジのトランスフォーマー推論向けに、演算用のPEとメモリ操作専用のMOBを分けた再構成可能アレイで、行列積からソフトマックスまでをソフトウェアでプログラムして実行するアクセラレータ。22nm合成で面積0.178平方ミリメートルに収まり、行列積で面積あたり効率11.29TOPS/W/mm2を記録した。
+
 - **2025-10 · [Keeping up with Large Language Models: A Holistic Methodology of Compute, Memory, Communication, and Cost Modeling](2025-1fee57bdbc55-keeping-up-with-large-language-models-a-holistic-methodology-of-compute-.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   分散LLMの解析的性能モデルへFlashAttention・MoE・トポロジ別通信を組み込んで並列化空間を5次元化し、チップレットの製造コストモデルまで統合することで、実機を作らずに性能とコストの交換関係を設計初期に探索できるようにしたモデル化方法論。
@@ -551,6 +555,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2025-12 · [RACAM: Enhancing DRAM with Reuse-Aware Computation and Automated Mapping for ML Inference](2025-2512.09304-racam-enhancing-dram-with-reuse-aware-computation-and-automated-mapping-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   DRAM内ビットシリアル計算に局所性バッファでのビット再利用、内部ブロードキャスト、自動マッピングを加え、LLM推論のデコードを中心にGPU比で最大112倍、面積あたりでProteus比200倍超をシミュレーションで示した。
+
+- **2025-12 · [Optimizing Resource Allocation for Geographically-Distributed Inference by Large Language Models](2025-2512.21884-optimizing-resource-allocation-for-geographically-distributed-inference-.md)**  
+  実装：[✓](https://github.com/TingyangSunJeff/LLM_inference_simulator/tree/main) ・ リポジトリ内被引用：0  
+  地理的に分散したGPU群でLLMをパイプライン並列に動かす際の、ブロック配置とリクエストルーティングを、実測検証した性能モデルで混合整数計画法に定式化し、保証付きの貪欲アルゴリズムとオンライン版を提案する研究。PETALS比でトークンあたり推論時間を60から80パーセント削減した。
 
 - **2025-12 · [Fine-Grained Energy Prediction For Parallellized LLM Inference With PIE-P](2025-2512.12801-fine-grained-energy-prediction-for-parallellized-llm-inference-with-pie-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -719,6 +727,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2023-05 · [Lightening-Transformer: A Dynamically-Operated Optically-Interconnected Photonic Transformer Accelerator](2023-2305.19533-lightening-transformer-a-dynamically-operated-optically-interconnected-p.md)**  
   実装：[✓](https://github.com/zhuhanqing/Lightening-Transformer) ・ リポジトリ内被引用：1  
   両辺とも動的な行列積を光の干渉で一括計算する動的フォトニックテンソルコアと光配信による入力共有で、従来の光加速器比でエネルギー2.6倍以上・遅延12倍以上の改善をシミュレーションで示したTransformer向け光加速器。
+
+- **2023-12 · [DEAP: Design Space Exploration for DNN Accelerator Parallelism](2023-2312.15388-deap-design-space-exploration-for-dnn-accelerator-parallelism.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  モデル並列で分割したワークロードを、Timeloopによるチップ内推定とトポロジに基づくチップ間通信推定を組み合わせたDeapSimで評価し、並列化戦略・トポロジ・チップ構成の設計空間を探索する枠組み。接続の有無がレイテンシを大きく左右し、トポロジ間の差は小さいという傾向をシミュレーションで示すが、定量結果は図中心で絶対値の提示は限られる。
 
 - **2023-10 · [KCTS: Knowledge-Constrained Tree Search Decoding with Token-Level Hallucination Detection](2023-2310.09044-kcts-knowledge-constrained-tree-search-decoding-with-token-level-halluci.md)**  
   実装：[✓](https://github.com/HKUST-KnowComp/Knowledge-Constrained-Decoding) ・ リポジトリ内被引用：0  

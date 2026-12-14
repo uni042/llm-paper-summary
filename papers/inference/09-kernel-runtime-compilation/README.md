@@ -23,7 +23,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - [06-moe-quantization-compression](../06-moe-quantization-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（433本）
+## 自動生成の論文一覧（434本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/09-kernel-runtime-compilation/)
 
@@ -1367,6 +1367,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2025-02 · [PASER: Post-Training Data Selection for Efficient Pruned Large Language Model Recovery](2025-2502.12594-paser-post-training-data-selection-for-efficient-pruned-large-language-m.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   常識推論、知識、翻訳、文章生成などの一部だけが大きく損なわれる場合、汎用instructionデータを均等に使って回復学習しても、限られた学習予算を劣化していない能力へ使ったり、互いに矛盾する指示へ過適合したりする。PASERは、剪定済みLLMのどの能力がどれだけ変化したかを元モデルとの出力分布の差で推定し、その劣化に応じて回復学習データを選ぶ方式である。
+
+- **2025-12 · [Poodle: Seamlessly Scaling Down Large Language Models with Just-in-Time Model Replacement](2025-2512.05525-poodle-seamlessly-scaling-down-large-language-models-with-just-in-time-m.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  LLMへの繰り返しリクエストを検出し、その応答を訓練データにして小さな代替モデルを自動で作り、以降を置き換えるジャストインタイムモデル置換の構想とプロトタイプPoodle。感情分類の予備評価で費用が最大82倍安く、推論も最大で10倍以上速くなる試算を示す。
 
 - **2025-12 · [Network and Compiler Optimizations for Efficient Linear Algebra Kernels in Private Transformer Inference](2025-2512.11135-network-and-compiler-optimizations-for-efficient-linear-algebra-kernels-.md)**  
   実装：[✓](https://github.com/baahl-nyu/orion) ・ リポジトリ内被引用：0  
