@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-349e35d736ad3342-border-001",
+  "operation": "mark_borderline",
+  "canonical_id": "arXiv:2508.05387",
+  "reason": "全文読解の結果、本論文の最終目的はLLMの強化学習による事後学習（RL alignment）の効率化であり、推論は軌跡生成（rollout）という学習側の部品として分離される。推論側の実行基盤は既存の分散推論フレームワークParallaxの流用であり、本論文の新規性は推論と学習の同期プロトコル（逐次pullと非同期push-pull、版タグ付きリプレイバッファ）と統計的効率の保持にある。評価も収束速度と最終報酬が中心で、推論単体のスループットや遅延の評価はない。推論と学習の分離というシステム観点は対象範囲に隣接するが、最終目的が学習効率化であるためborderlineとし、即Researchの根拠は弱いと判定した。",
+  "title": "Echo: Decoupling Inference and Training for Large-Scale RL Alignment on Heterogeneous Swarms",
+  "identity_tokens": [
+    "arXiv:2508.05387",
+    "https://arxiv.org/abs/2508.05387"
+  ],
+  "linked_from": [
+    "worker-worklist research_audit order 65 rank 63 (pool work-20261214)"
+  ],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-349e35d736ad",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}

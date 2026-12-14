@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-9044e0cf70cbd1ce-unrel-001",
+  "operation": "mark_unrelated",
+  "canonical_id": "arXiv:2412.07114",
+  "reason": "全文読解の結果、対象は画像分類モデル（ResNet-34、MobileNetV2、ViT-L/16）のテスト時ブロック枝刈りと知識蒸留であり、評価は全てImageNet-1k/-C/-Rの分類精度である。LLMの推論・サービング・デコード・KVキャッシュ等の推論システム機構への直接の技術的貢献は確認できず、タイトルと要旨だけでは判別しにくかった適用先が画像分類に限られることが全文で確定したため unrelated と判定した。",
+  "title": "TT-MPD: Test Time Model Pruning and Distillation",
+  "identity_tokens": [
+    "arXiv:2412.07114",
+    "https://arxiv.org/abs/2412.07114"
+  ],
+  "linked_from": [
+    "worker-worklist-30.json research_audit order 75 (pool 2026-12-14)"
+  ],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9044e0cf70cb",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}
