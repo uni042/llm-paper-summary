@@ -35,10 +35,15 @@
   "selection_reason": "要旨を確認した結果、本論文はサイロ間で生成文脈を保護しなければならない連合型LLM推論で通信オーバーヘッドの非効率と不均衡が生じる問題に対し、重要トークンについてはKVキャッシュを細粒度・固定サイズで直接共有し、重要でないトークンについては通信量一定の中間状態共有を行うBEFIを提案し、バランスの取れた効率的な連合LLM推論を実現しており、分散LLM推論とKVキャッシュ共有へ直接貢献するためacceptとした。",
   "semantic_scholar_id": "cf4537c44026ab93370a3a968105d4ef2b4ce8ee",
   "source_url": "https://doi.org/10.1007/s11704-026-60010-4",
-  "status": "ready",
+  "status": "superseded",
   "title": "Balanced and efficient federated inference of large language models",
   "type": "research",
   "venue": "Frontiers of Computer Science",
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-14T14:40:28+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/99-other-inference-systems/2026-526ccdb6161c-balanced-and-efficient-federated-inference-of-large-language-models.md",
+  "represented_canonical_id": "DOI:10.1007/s11704-026-60010-4",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

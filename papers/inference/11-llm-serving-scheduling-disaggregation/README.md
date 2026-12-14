@@ -3,7 +3,7 @@
 複数requestを複数GPU / nodeで処理するLLM servingについて、request順、batch、prefill / decodeのGPU配分、KV再利用・転送、request移動などを調整し、latencyとresource効率を改善する研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（797本）
+## 自動生成の論文一覧（798本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/11-llm-serving-scheduling-disaggregation/)
 
@@ -1397,6 +1397,10 @@
 - **2026-08 · [FleetSieve: Decision-Critical Profiling for SLO-Aware LLM Fleet Configuration](2026-2608.19659-fleetsieve-decision-critical-profiling-for-slo-aware-llm-fleet-configura.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   チャット、コード補完など異なる要求系列へ有限のGPUを配分するとき、テンソル並列度（テンソル parallelism; TP）、モデル複製数、要求負荷を変えると、処理容量と遅延の関係が複雑に変化する。ただしコード補完用途では無作為計測などの方が安く、すべての用途で優位な探索方式ではない。
+
+- **2026-08 · [Efficient VLM Inference System With LoRA Adapters at the Edge](2026-3ed3adea8daf-efficient-vlm-inference-system-with-lora-adapters-at-the-edge.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  しかし既存のLoRAサービングシステムは主にテキストワークロード向けに設計されており、視覚用途の効率と精度の要求に応えられない。
 
 - **2026-08 · [Efficiency and Cost Alignment in Batched LLM Serving via Resource-Fair Scheduling](2026-2608.02244-resource-fair-batched-llm-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

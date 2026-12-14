@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（1072本）
+## 自動生成の論文一覧（1073本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -1005,6 +1005,10 @@
 - **2026-10 · [Balanced State Subspaces with Spectral Rank Allocation for Mamba-2 State Compression](2026-2610.36617-balanced-state-subspaces-with-spectral-rank-allocation-for-mamba-2-state.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   Mamba-2の再帰状態を座標ではなくバランス部分空間で切り詰め、ランク予算をハンケルスペクトルで層ごとに配り直すことで、状態半減でもパープレキシティ増加0.3ポイントと検索性能の97パーセント保持を両立させた学習後圧縮。
+
+- **2026-10 · [Balanced and efficient federated inference of large language models](2026-526ccdb6161c-balanced-and-efficient-federated-inference-of-large-language-models.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  代表的な定量結果として、Wikitextデータセットと4サイロ、各サイロ400トークン生成という条件で、BEFIは通信オーバーヘッドをベースライン比で19.9〜96.0%削減し（最大はFalcon-7B）、パープレキシティはラプラス機構のもとでLlama-2-7Bが52.2と、TokenShareの171.8…
 
 - **2026-10 · [Augment the Cache, Replace the Activation: A 2x2 Study of Internal-State Sharing](2026-2610.22026-augment-the-cache-replace-the-activation-a-2x2-study-of-internal-state-s.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
