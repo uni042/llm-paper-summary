@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-aa95a7675d927076-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/tmc.2026.3733238",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/tmc.2026.3733238",
+    "identity_tokens": [
+      "DOI:10.1109/tmc.2026.3733238"
+    ],
+    "reason": "OpenAlexではclosed accessでOAロケーションなし。Semantic ScholarでもopenAccessPdfはなく非OAと確認した。タイトルで検索して見つかる同テーマの別論文（協調知能のサーベイ）とは別物であり、本論文の著者版全文は見つからなかった。資源制約デバイス間の協調によるLLM推論の効率化という直接貢献が見込まれるが、一次全文を取得できず機構と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+    "first_checked_at": "2026-12-14T18:07:52+00:00",
+    "last_checked_at": "2026-12-14T18:07:52+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Scaling LLMs via Collaboration: Efficient LLM Inference Across Resource-Constrained Devices"
+  },
+  "processed_at": "2026-12-14T18:07:52+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-aa95a7675d92",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

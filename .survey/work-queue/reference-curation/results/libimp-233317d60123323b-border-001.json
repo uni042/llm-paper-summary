@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-233317d60123323b-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1145/3828523.3857044",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1145/3828523.3857044",
+    "identity_tokens": [
+      "DOI:10.1145/3828523.3857044"
+    ],
+    "reason": "OpenAlexではgold OAとして、Semantic ScholarでもopenAccessPdfとして、ACMの出版社PDFが示されたが、直接取得はHTMLの遮断ページが返り、ブラウザ経由の取得も403で拒否された。タイトルで著者リポジトリ等の代替の公開全文を探したが、学会の受賞情報や要旨の紹介だけで全文は見つからなかった。本論文はATC 2026のベストペーパーで、大規模LLM推論クラスタの実運用特性という推論システムへの直接の知見が見込まれるが、一次全文を取得できず特性分析の内容を確認できないため、取得不可を理由にborderlineとして記録する。",
+    "first_checked_at": "2026-12-14T18:07:49+00:00",
+    "last_checked_at": "2026-12-14T18:07:49+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Model-as-a-Service in the Wild: Characterizing Production LLM Inference Clusters at Scale"
+  },
+  "processed_at": "2026-12-14T18:07:49+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-233317d60123",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

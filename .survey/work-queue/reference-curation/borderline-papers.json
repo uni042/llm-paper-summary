@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-14T17:34:32+00:00",
-  "record_count": 16371,
+  "updated_at": "2026-12-14T18:07:54+00:00",
+  "record_count": 16401,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -258898,6 +258898,396 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Metis: Bridging Text and Code Memory for Self-Evolving Agents"
+    },
+    "DOI:10.1109/ictc66702.2025.11388621": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ictc66702.2025.11388621",
+      "identity_tokens": [
+        "DOI:10.1109/ictc66702.2025.11388621"
+      ],
+      "reason": "大規模LLMワークロードの軽量シミュレーションフレームワークのサーベイであり推論基盤の計測への関連が見込まれるが、OpenAlexではclosed accessでOA版の所在はなく、Semantic ScholarでもopenAccessPdfは空（CLOSED）で、著者リポジトリ等の公開全文は確認できなかった。推論システムへの関連は要旨から見込まれるが、一次全文を取得できず機構と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T18:07:47+00:00",
+      "last_checked_at": "2026-12-14T18:07:47+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "A Survey on Lightweight Simulation Frameworks for Large-scale LLM Workloads"
+    },
+    "DOI:10.5753/eradsp.2026.30867": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.5753/eradsp.2026.30867",
+      "identity_tokens": [
+        "DOI:10.5753/eradsp.2026.30867"
+      ],
+      "reason": "OpenAlexではbronze OAとして出版社（SBC）のPDFが示されたが、ダウンロード経路は記事ページのHTMLを返すのみでPDF本体を取得できず、記事ページで読めるのは要旨と参考文献のみだった。DRAMと永続メモリの階層化によるメモリ律速LLM推論の特性評価という直接貢献が見込まれるが、一次全文（本文）を取得できず手法と評価の詳細を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T18:07:48+00:00",
+      "last_checked_at": "2026-12-14T18:07:48+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Caracterização da Inferência de LLMs Limitada por Memória em Hierarquias de DRAM e Memória Persistente"
+    },
+    "DOI:10.1109/ispa63168.2024.00058": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ispa63168.2024.00058",
+      "identity_tokens": [
+        "DOI:10.1109/ispa63168.2024.00058"
+      ],
+      "reason": "ドメイン固有アクセラレータ上のビジョントランスフォーマー演算最適化という推論実行への直接貢献が見込まれるが、OpenAlexではclosed accessでOA版の所在はなく、Semantic ScholarでもopenAccessPdfは空（CLOSED）で、著者リポジトリ等の公開全文は確認できなかった。推論システムへの関連は要旨から見込まれるが、一次全文を取得できず機構と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T18:07:48+00:00",
+      "last_checked_at": "2026-12-14T18:07:48+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "ViTa: Optimizing Vision Transformer Operators on Domain-Specific Accelerators"
+    },
+    "DOI:10.1109/aicas69579.2026.11761794": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/aicas69579.2026.11761794",
+      "identity_tokens": [
+        "DOI:10.1109/aicas69579.2026.11761794"
+      ],
+      "reason": "OpenAlexではclosed accessでOAロケーションなし。Semantic ScholarでもopenAccessPdfはなく非OAと確認した。ウェブ検索でも著者リポジトリ等の公開全文は見つからなかった。LLMのKVキャッシュ圧縮向けCIMマクロという推論ハードウェアへの直接貢献が見込まれるが、一次全文を取得できず機構と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T18:07:48+00:00",
+      "last_checked_at": "2026-12-14T18:07:48+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Dual-channel-shared OFA-p-SOT-MRAM CIM Macro for High-throughput Binary Similarity Search in LLM KV-Cache Compression"
+    },
+    "DOI:10.1109/wintechcon66724.2025.11429886": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/wintechcon66724.2025.11429886",
+      "identity_tokens": [
+        "DOI:10.1109/wintechcon66724.2025.11429886"
+      ],
+      "reason": "構造化された重み共有によるエッジ生成AI推論のメモリ削減という推論システムへの直接貢献が見込まれるが、OpenAlexではclosed accessでOA版の所在はなく、Semantic ScholarでもopenAccessPdfは空（CLOSED）で、著者リポジトリ等の公開全文は確認できなかった。推論システムへの関連は要旨から見込まれるが、一次全文を取得できず機構と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T18:07:49+00:00",
+      "last_checked_at": "2026-12-14T18:07:49+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Memory-Efficient GenAI Inference on Edge Devices Using Structured Weight sharing"
+    },
+    "DOI:10.1145/3828523.3857044": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3828523.3857044",
+      "identity_tokens": [
+        "DOI:10.1145/3828523.3857044"
+      ],
+      "reason": "OpenAlexではgold OAとして、Semantic ScholarでもopenAccessPdfとして、ACMの出版社PDFが示されたが、直接取得はHTMLの遮断ページが返り、ブラウザ経由の取得も403で拒否された。タイトルで著者リポジトリ等の代替の公開全文を探したが、学会の受賞情報や要旨の紹介だけで全文は見つからなかった。本論文はATC 2026のベストペーパーで、大規模LLM推論クラスタの実運用特性という推論システムへの直接の知見が見込まれるが、一次全文を取得できず特性分析の内容を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T18:07:49+00:00",
+      "last_checked_at": "2026-12-14T18:07:49+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Model-as-a-Service in the Wild: Characterizing Production LLM Inference Clusters at Scale"
+    },
+    "DOI:10.1145/3842721.3849677": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3842721.3849677",
+      "identity_tokens": [
+        "DOI:10.1145/3842721.3849677"
+      ],
+      "reason": "OpenAlexではhybrid OAとされ、Semantic ScholarのopenAccessPdfもDOIランディングを指すが、ACMの出版社PDFは直接取得で403となり取得できなかった。ウェブ検索では二次的な論文紹介ページで要旨が確認できるのみで、著者リポジトリ等の公開全文は見つからなかった。マルチモーダルLLMの分散エッジ協調推論という直接貢献が見込まれるが、一次全文を取得できず機構と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T18:07:49+00:00",
+      "last_checked_at": "2026-12-14T18:07:49+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "MOSAIC: Efficient Collaborative Inference for Multi-Modal Large Language Models with Distributed Edge Computing"
+    },
+    "DOI:10.1109/iccc65529.2025.11148968": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iccc65529.2025.11148968",
+      "identity_tokens": [
+        "DOI:10.1109/iccc65529.2025.11148968"
+      ],
+      "reason": "OpenAlexではclosed（出版社版のみ）と判定され、Semantic ScholarでもopenAccessPdfは無かった。タイトルで著者リポジトリ等の公開全文を探したが、同主題の別論文しか見つからなかった。エッジ支援IoTにおけるLLM推論のコスト最適化という推論システムへの関連は見込まれるが、一次全文を取得できず最適化の対象と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T18:07:49+00:00",
+      "last_checked_at": "2026-12-14T18:07:49+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Large Language Model Inference over Edge-assisted IoT: An Cost-efficient Optimization Method"
+    },
+    "DOI:10.23919/date64628.2025.10993280": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.23919/date64628.2025.10993280",
+      "identity_tokens": [
+        "DOI:10.23919/date64628.2025.10993280"
+      ],
+      "reason": "OpenAlexではclosed（出版社版のみ）と判定され、Semantic ScholarでもopenAccessPdfは無かった。タイトルと著者名でプレプリントや著者ページを探したが、書誌情報と引用情報だけで公開全文は見つからなかった。対数領域計算によるLLM推論の効率化という推論向け数値計算への直接貢献が見込まれるが、一次全文を取得できず誤差評価とハードウェア評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T18:07:49+00:00",
+      "last_checked_at": "2026-12-14T18:07:49+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Segment-Wise Accumulation: Low-Error Logarithmic Domain Computing for Efficient Large Language Model Inference"
+    },
+    "DOI:10.1109/comnetsat68601.2025.11324462": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/comnetsat68601.2025.11324462",
+      "identity_tokens": [
+        "DOI:10.1109/comnetsat68601.2025.11324462"
+      ],
+      "reason": "分割推論におけるトークン枝刈りと通信削減という推論システムへの直接貢献が見込まれるが、OpenAlexではclosed accessでOA版の所在はなく、Semantic ScholarでもopenAccessPdfは空（CLOSED）で、著者リポジトリ等の公開全文は確認できなかった。推論システムへの関連は要旨から見込まれるが、一次全文を取得できず機構と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T18:07:50+00:00",
+      "last_checked_at": "2026-12-14T18:07:50+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Semantics-Preserving Dynamic Pruning for Split Inference in Log Anomaly Detection"
+    },
+    "DOI:10.1145/3770743.3804253": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3770743.3804253",
+      "identity_tokens": [
+        "DOI:10.1145/3770743.3804253"
+      ],
+      "reason": "OpenAlexではhybrid OAとして、Semantic ScholarでもopenAccessPdfとして、ACMの出版社PDF（DAC 2026）が示されたが、直接取得は遮断され、ブラウザ経由の取得も403で拒否された。著者研究室のページには要旨のみが載り、全文は公開されていなかった。PIM上のスパースアテンション実行という推論向けメモリ階層の最適化への直接貢献が見込まれるが、一次全文を取得できず配置方式と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T18:07:50+00:00",
+      "last_checked_at": "2026-12-14T18:07:50+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "REFLEX: Rewrite-Free Row-Aligned Sparse Attention for Efficient LLM Execution on PIM"
+    },
+    "DOI:10.1109/smc63593.2026.11788190": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/smc63593.2026.11788190",
+      "identity_tokens": [
+        "DOI:10.1109/smc63593.2026.11788190"
+      ],
+      "reason": "OpenAlexではclosed accessでOAロケーションなし。Semantic ScholarでもopenAccessPdfはなく非OAと確認した。ウェブ検索でも著者リポジトリ等の公開全文は見つからなかった。異種エッジクラスタでのプリフィル・デコード分離パイプラインという推論システムへの直接貢献が見込まれるが、一次全文を取得できず機構と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T18:07:50+00:00",
+      "last_checked_at": "2026-12-14T18:07:50+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "EdgePD: A Disaggregated Prefill-Decode Pipeline for LLM Inference on Heterogeneous Edge Clusters"
+    },
+    "DOI:10.1109/iccea65460.2025.11102455": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iccea65460.2025.11102455",
+      "identity_tokens": [
+        "DOI:10.1109/iccea65460.2025.11102455"
+      ],
+      "reason": "OpenAlexではclosed（出版社版のみ）と判定され、Semantic ScholarでもopenAccessPdfは無かった。タイトルで公開全文を探したところ、題名の似た別論文（サーバーレス環境向けの適応的GPU資源配分）は見つかったが、本論文（オンラインシナリオ向け、ICCEA 2025）自身の公開全文は見つからなかった。GPU資源配分という推論基盤への関連は見込まれるが、一次全文を取得できず配分方式と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T18:07:50+00:00",
+      "last_checked_at": "2026-12-14T18:07:50+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Adaptive GPU Resource Allocation in Online Scenarios"
+    },
+    "DOI:10.1109/tcc.2026.3685862": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tcc.2026.3685862",
+      "identity_tokens": [
+        "DOI:10.1109/tcc.2026.3685862"
+      ],
+      "reason": "OpenAlexではhybrid OAとして、Semantic ScholarでもopenAccessPdfとして、IEEEの出版社PDF（Transactions on Cloud Computing早期公開）が示されたが、直接取得はHTMLの遮断ページが返り、ブラウザ経由の取得は418で拒否された。タイトルで著者リポジトリ等の代替の公開全文を探したが、要旨の紹介だけで全文は見つからなかった。異種GPUクラスタにおける推論タスクのハードウェア考慮スケジューリングという推論基盤への直接貢献が見込まれるが、一次全文を取得できず予測モデルと評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T18:07:50+00:00",
+      "last_checked_at": "2026-12-14T18:07:50+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "HASE: Hardware-Aware Scheduling for Inference Tasks in Heterogeneous GPU Clusters"
+    },
+    "DOI:10.1109/gcce62371.2024.10760930": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/gcce62371.2024.10760930",
+      "identity_tokens": [
+        "DOI:10.1109/gcce62371.2024.10760930"
+      ],
+      "reason": "FPGA上のトランスフォーマー加速という推論ハードウェアへの直接貢献が見込まれるが、OpenAlexではclosed accessでOA版の所在はなく、Semantic ScholarでもopenAccessPdfは空（CLOSED）で、著者リポジトリ等の公開全文は確認できなかった。推論システムへの関連は要旨から見込まれるが、一次全文を取得できず機構と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T18:07:50+00:00",
+      "last_checked_at": "2026-12-14T18:07:50+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "MTST: A Multi-Task Scheduling Transformer Accelerator for Edge Computing"
+    },
+    "DOI:10.1109/aiahpc66801.2025.11290434": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/aiahpc66801.2025.11290434",
+      "identity_tokens": [
+        "DOI:10.1109/aiahpc66801.2025.11290434"
+      ],
+      "reason": "OpenAlexではclosed（出版社版のみ、OAロケーションなし）と判定され、Semantic ScholarでもopenAccessPdfは無く公開扱いではなかった。タイトルで著者リポジトリやプレプリントを探したが、他論文の引用として現れるだけで公開全文は見つからなかった。出力長予測によるLLM推論のスケジューリング改善という推論システムへの直接貢献が見込まれるが、一次全文を取得できず機構と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T18:07:51+00:00",
+      "last_checked_at": "2026-12-14T18:07:51+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Prompt2Length: A Lightweight Model for Predicting Output Length in LLM Inference"
+    },
+    "DOI:10.1109/hipcw66559.2025.00072": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/hipcw66559.2025.00072",
+      "identity_tokens": [
+        "DOI:10.1109/hipcw66559.2025.00072"
+      ],
+      "reason": "トライトンの畳み込みカーネル高速化という推論カーネルへの関連が見込まれるが、OpenAlexではclosed accessでOA版の所在はなく、Semantic ScholarでもopenAccessPdfは空（CLOSED）で、著者リポジトリ等の公開全文は確認できなかった。推論システムへの関連は要旨から見込まれるが、一次全文を取得できず機構と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T18:07:51+00:00",
+      "last_checked_at": "2026-12-14T18:07:51+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Accelerating Triton convolutions by exposing Shared Memory to the Programmer"
+    },
+    "DOI:10.1109/dcna72004.2026.11733394": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/dcna72004.2026.11733394",
+      "identity_tokens": [
+        "DOI:10.1109/dcna72004.2026.11733394"
+      ],
+      "reason": "OpenAlexではclosed accessでOAロケーションなし。Semantic ScholarでもopenAccessPdfはなく非OAと確認した。ウェブ検索でも著者リポジトリ等の公開全文は見つからなかった。大規模モデルの重みスパース化という推論効率化への直接貢献が見込まれるが、一次全文を取得できず機構と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T18:07:51+00:00",
+      "last_checked_at": "2026-12-14T18:07:51+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Surpassing Static N:M Regime for Weight Sparsification of Large Models"
+    },
+    "DOI:10.1109/isca66397.2026.00166": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/isca66397.2026.00166",
+      "identity_tokens": [
+        "DOI:10.1109/isca66397.2026.00166"
+      ],
+      "reason": "OpenAlexではclosed（出版社版のみ）と判定され、Semantic ScholarでもopenAccessPdfは無かった。タイトルで公開全文を探したところ、二次的な要約サイトに内容の紹介はあったが、一次資料として使える著者公開の全文やプレプリントは見つからなかった。電力制限下のML推論クラスタの階層的電力管理という推論基盤への直接貢献が見込まれるが、一次全文を取得できず制御方式と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T18:07:51+00:00",
+      "last_checked_at": "2026-12-14T18:07:51+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "PowerGrad: Hierarchical Power Management for Power-Limited ML Inference Clusters"
+    },
+    "DOI:10.1145/3770743.3803981": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3770743.3803981",
+      "identity_tokens": [
+        "DOI:10.1145/3770743.3803981"
+      ],
+      "reason": "OpenAlexではhybrid OAとしてACMの出版社PDFが示されたが、直接取得は403で拒否された。タイトルで検索しても著者版やプレプリントは見つからなかった。IGZO eDRAMによるメガバッファアーキテクチャというLLM推論ハードウェアへの直接貢献が見込まれるが、一次全文を取得できず機構と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T18:07:51+00:00",
+      "last_checked_at": "2026-12-14T18:07:51+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "MBA: Mega-Buffer Architecture Based on 1T1C IGZO eDRAM for Efficient LLM Inference"
+    },
+    "DOI:10.1109/hpec67600.2025.11196476": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/hpec67600.2025.11196476",
+      "identity_tokens": [
+        "DOI:10.1109/hpec67600.2025.11196476"
+      ],
+      "reason": "疎テンソルの再配置と分割による推論高速化への直接貢献が見込まれるが、OpenAlexではclosed accessでOA版の所在はなく、Semantic ScholarでもopenAccessPdfは空（CLOSED）で、著者リポジトリ等の公開全文は確認できなかった。推論システムへの関連は要旨から見込まれるが、一次全文を取得できず機構と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T18:07:51+00:00",
+      "last_checked_at": "2026-12-14T18:07:51+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Accelerating Sparse Deep Learning via Multi-Layer Tensor Reordering and Partitioning"
+    },
+    "DOI:10.1109/tmc.2024.3429571": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tmc.2024.3429571",
+      "identity_tokens": [
+        "DOI:10.1109/tmc.2024.3429571"
+      ],
+      "reason": "OpenAlexではgreen OAとしてシンガポール経営大学のリポジトリ収録の受理版が示され、Semantic ScholarのopenAccessPdfも同リポジトリのランディングページを指したが、PDFの直接ダウンロードはボット対策（Incapsula）で遮断され取得できなかった。NJIT側の収録ページでは本文は提供されていない旨が示された。エッジ推論のオンラインスケジューリングという推論システムへの直接貢献が見込まれるが、一次全文を取得できず機構と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T18:07:52+00:00",
+      "last_checked_at": "2026-12-14T18:07:52+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Reinforcement Learning Based Online Request Scheduling Framework for Workload-Adaptive Edge Deep Learning Inference"
+    },
+    "DOI:10.1109/tmc.2026.3733238": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tmc.2026.3733238",
+      "identity_tokens": [
+        "DOI:10.1109/tmc.2026.3733238"
+      ],
+      "reason": "OpenAlexではclosed accessでOAロケーションなし。Semantic ScholarでもopenAccessPdfはなく非OAと確認した。タイトルで検索して見つかる同テーマの別論文（協調知能のサーベイ）とは別物であり、本論文の著者版全文は見つからなかった。資源制約デバイス間の協調によるLLM推論の効率化という直接貢献が見込まれるが、一次全文を取得できず機構と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T18:07:52+00:00",
+      "last_checked_at": "2026-12-14T18:07:52+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Scaling LLMs via Collaboration: Efficient LLM Inference Across Resource-Constrained Devices"
+    },
+    "DOI:10.1109/hpcc64274.2024.00115": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/hpcc64274.2024.00115",
+      "identity_tokens": [
+        "DOI:10.1109/hpcc64274.2024.00115"
+      ],
+      "reason": "OpenAlexではclosed（出版社版のみ）と判定され、Semantic ScholarでもopenAccessPdfは無かった。タイトルで公開全文を探したが、会議の目次とプログラムに載るだけで著者公開の全文は見つからなかった。深層学習推論のオンラインバッチスケジューリングという推論サービングへの直接貢献が見込まれるが、一次全文を取得できず効率の証明と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T18:07:52+00:00",
+      "last_checked_at": "2026-12-14T18:07:52+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Provably Efficient Online Batch Scheduling for Deep Learning Inference"
+    },
+    "DOI:10.1109/cicc65509.2026.11509507": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/cicc65509.2026.11509507",
+      "identity_tokens": [
+        "DOI:10.1109/cicc65509.2026.11509507"
+      ],
+      "reason": "OpenAlexではclosed（出版社版のみ）と判定され、Semantic ScholarでもopenAccessPdfは無かった。タイトルで公開全文を探したが、書誌データベースの記録だけで著者公開の全文は見つからなかった。三値・整数・浮動小数点を扱うLLMアクセラレータと無損失の重み圧縮という推論ハードウェアへの直接貢献が見込まれるが、一次全文を取得できず回路評価と圧縮方式を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T18:07:52+00:00",
+      "last_checked_at": "2026-12-14T18:07:52+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "TACC: A 42.9 TOPS/W/mm2 Ternary/INT/FP LLM Accelerator with Lossless Weight Compression"
+    },
+    "DOI:10.1109/icc52391.2025.11161709": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icc52391.2025.11161709",
+      "identity_tokens": [
+        "DOI:10.1109/icc52391.2025.11161709"
+      ],
+      "reason": "6Gネットワーク向けのLLMタスクスケジューリングという推論サービングへの関連が見込まれるが、OpenAlexではclosed accessでOA版の所在はなく、Semantic ScholarでもopenAccessPdfは空（CLOSED）で、著者リポジトリ等の公開全文は確認できなかった。推論システムへの関連は要旨から見込まれるが、一次全文を取得できず機構と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T18:07:52+00:00",
+      "last_checked_at": "2026-12-14T18:07:52+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "DRL-Enabled SLO-Aware Task Scheduling for Large Language Models in 6G Networks"
+    },
+    "DOI:10.1145/3862593": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3862593",
+      "identity_tokens": [
+        "DOI:10.1145/3862593"
+      ],
+      "reason": "OpenAlexではdiamond OAとしてACMの出版社PDFが示されたが、直接取得は403で拒否された。タイトルで検索して見つかる同名のMaestroはMoEプルーニングの別論文であり、本論文（MoEワークロード下の活性化エキスパート再利用）の著者版全文は見つからなかった。クラウドでのMoE推論のロングテールレイテンシ緩和という直接貢献が見込まれるが、一次全文を取得できず機構と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T18:07:53+00:00",
+      "last_checked_at": "2026-12-14T18:07:53+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Maestro: Learning-Based Reuse of Activated Experts to Mitigate Long-Tail Latency under Heavy MoE Workloads in Cloud"
+    },
+    "DOI:10.1109/tdsc.2024.3431590": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tdsc.2024.3431590",
+      "identity_tokens": [
+        "DOI:10.1109/tdsc.2024.3431590"
+      ],
+      "reason": "OpenAlexではclosed accessでOAロケーションなし。Semantic ScholarでもopenAccessPdfはなく非OAと確認した。ウェブ検索でも著者リポジトリ等の公開全文は見つからなかった。プライバシー保護推論の低レイテンシ化という推論システムへの直接貢献が見込まれるが、一次全文を取得できず機構と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T18:07:53+00:00",
+      "last_checked_at": "2026-12-14T18:07:53+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "CrossNet: A Low-Latency MLaaS Framework for Privacy-Preserving Neural Network Inference on Resource-Limited Devices"
+    },
+    "DOI:10.1145/3658617.3697645": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3658617.3697645",
+      "identity_tokens": [
+        "DOI:10.1145/3658617.3697645"
+      ],
+      "reason": "製品量子化による行列積の削減という推論加速への直接貢献が見込まれるが、OpenAlexではclosed accessでOA版の所在はなく、Semantic ScholarでもopenAccessPdfは空（CLOSED）で、著者リポジトリ等の公開全文は確認できなかった。推論システムへの関連は要旨から見込まれるが、一次全文を取得できず機構と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T18:07:53+00:00",
+      "last_checked_at": "2026-12-14T18:07:53+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Accelerator for LLM-Enhanced GNN with Product Quantization and Unified Indexing"
+    },
+    "DOI:10.1145/3828523.3857095": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3828523.3857095",
+      "identity_tokens": [
+        "DOI:10.1145/3828523.3857095"
+      ],
+      "reason": "OpenAlexではgold OAとしてACMの出版社PDFが示されたが、直接取得は403で拒否され、ブラウザ経由の取得も403だった。タイトルで検索しても著者版やプレプリントは見つからなかった（同名の別システムの情報のみ）。分散インスタンス間のKV対応スケジューリングという推論システムへの直接貢献が見込まれるが、一次全文を取得できず機構と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T18:07:53+00:00",
+      "last_checked_at": "2026-12-14T18:07:53+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Axon: Asynchronous Global KV-Aware Scheduling Across Distributed Instances for Agentic Workloads"
     }
   }
 }

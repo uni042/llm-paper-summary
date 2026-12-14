@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-066eba683fe133c9-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.5753/eradsp.2026.30867",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.5753/eradsp.2026.30867",
+    "identity_tokens": [
+      "DOI:10.5753/eradsp.2026.30867"
+    ],
+    "reason": "OpenAlexではbronze OAとして出版社（SBC）のPDFが示されたが、ダウンロード経路は記事ページのHTMLを返すのみでPDF本体を取得できず、記事ページで読めるのは要旨と参考文献のみだった。DRAMと永続メモリの階層化によるメモリ律速LLM推論の特性評価という直接貢献が見込まれるが、一次全文（本文）を取得できず手法と評価の詳細を確認できないため、取得不可を理由にborderlineとして記録する。",
+    "first_checked_at": "2026-12-14T18:07:48+00:00",
+    "last_checked_at": "2026-12-14T18:07:48+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Caracterização da Inferência de LLMs Limitada por Memória em Hierarquias de DRAM e Memória Persistente"
+  },
+  "processed_at": "2026-12-14T18:07:48+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-066eba683fe1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
