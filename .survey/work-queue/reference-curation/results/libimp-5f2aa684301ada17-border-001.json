@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-5f2aa684301ada17-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/icpads67057.2025.11323175",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/icpads67057.2025.11323175",
+    "identity_tokens": [
+      "DOI:10.1109/icpads67057.2025.11323175"
+    ],
+    "reason": "OpenAlexではOAステータスclosedでリポジトリ収録もなく、Semantic ScholarのopenAccessPdfもCLOSEDであり、ウェブ検索でも著者版・受理原稿の公開は見つからなかった。計算とメモリの両面を意識したMoE推論のバランシングという、推論システムへの直接貢献が強く見込まれる論文だが、一次全文を取得できず機構と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+    "first_checked_at": "2026-12-14T18:24:44+00:00",
+    "last_checked_at": "2026-12-14T18:24:44+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "MoEoM: Joint Compute and Memory-Aware Balancing for Fast MoE Inference"
+  },
+  "processed_at": "2026-12-14T18:24:44+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-5f2aa684301a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
