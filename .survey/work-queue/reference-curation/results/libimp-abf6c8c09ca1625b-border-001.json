@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-abf6c8c09ca1625b-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/ichci71425.2026.11739792",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/ichci71425.2026.11739792",
+    "identity_tokens": [
+      "DOI:10.1109/ichci71425.2026.11739792"
+    ],
+    "reason": "OpenAlexではoa_status=closedで、locationsはDOIランディングとResearchGateの登録（別DOI）だけで、公開された一次全文はなかった。ResearchGate上では要旨のみが確認でき全文は取得できなかった。Semantic Scholarは本バッチ初件で429となり規則により以後打ち切ったため未確認だった。マルチテナントLLM推論バックエンドの意味対応の段階的劣化という推論システムへの直接貢献が見込まれるが、一次全文を取得できず分類器や劣化ポリシーの詳細を確認できないため、取得不可を理由にborderlineとして記録する。",
+    "first_checked_at": "2026-12-14T14:36:47+00:00",
+    "last_checked_at": "2026-12-14T14:36:47+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Semantic-Aware Graceful Degradation in Multi-Tenant AI Inference Backends"
+  },
+  "processed_at": "2026-12-14T14:36:47+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-abf6c8c09ca1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

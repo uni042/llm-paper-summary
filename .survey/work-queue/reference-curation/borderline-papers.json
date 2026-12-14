@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-14T14:32:59+00:00",
-  "record_count": 16356,
+  "updated_at": "2026-12-14T14:36:49+00:00",
+  "record_count": 16361,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -258664,6 +258664,71 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "MPE: A Power-Efficient Edge-Device Mamba Processor with Multi-Dimensional Calculation-Compression Scheme"
+    },
+    "DOI:10.1145/3770743.3804195": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3770743.3804195",
+      "identity_tokens": [
+        "DOI:10.1145/3770743.3804195"
+      ],
+      "reason": "OpenAlexではhybrid OAとしてACMの出版社PDF（CC-BY）が示されたが、直接取得は接続が切断されて失敗した。Semantic Scholarは本バッチ初件で429となり規則により以後打ち切ったため未確認で、ウェブ検索でも著者公開の全文PDFは見つからなかった（ベンチマークコードの公開は要旨から確認できるが論文全文ではない）。マイクロスケーリングblock-FP向けcompute-near-memoryマクロという推論ハードウェア研究だが、一次全文を取得できず回路と評価条件を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T14:36:44+00:00",
+      "last_checked_at": "2026-12-14T14:36:44+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Foundry-SRAM-Compatible Compute-Near-Memory Macro for Microscaled Block-FP in 12-nm CMOS"
+    },
+    "DOI:10.1109/aicas69579.2026.11761750": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/aicas69579.2026.11761750",
+      "identity_tokens": [
+        "DOI:10.1109/aicas69579.2026.11761750"
+      ],
+      "reason": "OpenAlexではoa_status=closedで、locationsはDOIランディングのみで公開本文がなかった。Semantic Scholarは本バッチ初件で429となり規則により以後打ち切ったため未確認で、ウェブ検索でも学会プログラムの掲載情報以外に著者公開の全文は見つからなかった。アテンション動態に基づく早期終了でVLM推論を速くする直接の推論高速化研究だが、一次全文を取得できず終了判定と再入機構や評価条件を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T14:36:46+00:00",
+      "last_checked_at": "2026-12-14T14:36:46+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "ADORE-VLM: Attention-Dynamics–Oriented Re-Entry–Based Early Exiting for Accelerating Vision–Language Model Inference"
+    },
+    "DOI:10.1145/3770743.3803924": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3770743.3803924",
+      "identity_tokens": [
+        "DOI:10.1145/3770743.3803924"
+      ],
+      "reason": "OpenAlexではhybrid OAとしてACMの出版社PDF（CC-BY-NC-ND）が示されたが、直接取得は403で拒否された。Semantic Scholarは本バッチ初件で429となり規則により以後打ち切ったため未確認で、ウェブ検索でも著者公開の全文PDFは見つからなかった（公式コードリポジトリの存在は要旨から確認できるが論文全文は含まれない）。三値LLMを1.58ビット/重みでGPU推論する枠組みという推論システムへの直接貢献が見込まれるが、一次全文を取得できず圧縮方式とカーネルの詳細を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T14:36:47+00:00",
+      "last_checked_at": "2026-12-14T14:36:47+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "TernaInfer: Pushing the Compression Boundary of Ternary LLMs towards 1.58-Bit GPU Inference"
+    },
+    "DOI:10.1109/ichci71425.2026.11739792": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/ichci71425.2026.11739792",
+      "identity_tokens": [
+        "DOI:10.1109/ichci71425.2026.11739792"
+      ],
+      "reason": "OpenAlexではoa_status=closedで、locationsはDOIランディングとResearchGateの登録（別DOI）だけで、公開された一次全文はなかった。ResearchGate上では要旨のみが確認でき全文は取得できなかった。Semantic Scholarは本バッチ初件で429となり規則により以後打ち切ったため未確認だった。マルチテナントLLM推論バックエンドの意味対応の段階的劣化という推論システムへの直接貢献が見込まれるが、一次全文を取得できず分類器や劣化ポリシーの詳細を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T14:36:47+00:00",
+      "last_checked_at": "2026-12-14T14:36:47+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Semantic-Aware Graceful Degradation in Multi-Tenant AI Inference Backends"
+    },
+    "DOI:10.1145/3832783.3834419": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3832783.3834419",
+      "identity_tokens": [
+        "DOI:10.1145/3832783.3834419"
+      ],
+      "reason": "OpenAlexではhybrid OAとしてACMの出版社PDF（CC-BY）が示されたが、直接取得は403で拒否され、ブラウザ経由の取得も403だった。Semantic Scholarは本バッチ初件で429となり規則により以後打ち切ったため未確認で、ウェブ検索でも著者リポジトリ等の公開全文は見つからなかった。文法制約デコードのマスク構築を高速化する推論システムへの直接貢献が見込まれるが、一次全文を取得できず機構と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T14:36:48+00:00",
+      "last_checked_at": "2026-12-14T14:36:48+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "SwiftGram: Dynamic Lexical Forking for Precise and Efficient Grammar-Constrained Decoding"
     }
   }
 }
