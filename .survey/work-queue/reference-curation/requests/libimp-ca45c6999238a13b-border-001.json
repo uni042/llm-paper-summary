@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-ca45c6999238a13b-border-001",
+  "operation": "mark_borderline",
+  "canonical_id": "arXiv:2511.20849",
+  "reason": "本論文のLength-MAXは、頻度ではなく頻度×長さで語彙を選ぶトークナイザ設計であり、BPE比でトークン数を14〜18%減らし、推論遅延の12.7〜13.7%低下やKVキャッシュメモリ18%削減が報告される。ただしこれらはトークナイザ変更に伴うモデル側の性質であり、効果を得るにはモデルの再学習が前提になる。推論システムの実行時機構ではなく語彙・モデル設計の研究であるため、推論効率への波及はあっても即Researchの根拠は弱くborderlineとする。",
+  "title": "Length-MAX Tokenizer for Language Models",
+  "identity_tokens": [
+    "arXiv:2511.20849",
+    "https://arxiv.org/abs/2511.20849"
+  ],
+  "linked_from": [
+    "worker-worklist research_audit order 113 rank 66 (pool work-20261214)"
+  ],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ca45c6999238",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}
