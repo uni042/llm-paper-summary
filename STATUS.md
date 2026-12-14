@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-12-14 17:37:37 JST**
+> 自動生成: **2026-12-14 20:04:13 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -13,8 +13,8 @@
 |---|---:|
 | 収録候補論文数 | **2184** |
 | 未claim Research job | **2184** |
-| 直近24hのResearch処理完了 | **129** |
-| 最終Research処理完了 | **12-14 17:35:00 JST** |
+| 直近24hのResearch処理完了 | **139** |
+| 最終Research処理完了 | **12-14 20:02:00 JST** |
 | 最終Discovery探索完了 | **12-14 17:23:34 JST** |
 | 整合性異常 | **0** |
 
@@ -31,7 +31,7 @@
 | :30ワーカー担当残 | **6** |
 | :45ワーカー担当残 | **6** |
 
-- キュー最終生成: **2026-12-14 10:03:40 JST** / 再監査版: `2026-10-07-v1`。
+- キュー最終生成: **2026-12-14 20:04:11 JST** / 再監査版: `2026-10-07-v1`。
 - 機械検査PASS/WARNでも意味内容の再監査に合格したとは限りません。合格した論文はキュー再生成時に除外されます。
 - 残件数と担当別・機械検査別件数は `entries` から再計算し、`count`・`worker_counts` の保存値は使いません。累計完了件数・完了率は現在の待機リスト単独では算出できません。
 
@@ -116,14 +116,14 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **12-14 10:03:35 JST（7時間34分前）** |
+| 最終maintenance完了 | **12-14 20:04:07 JST（6秒前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |
 | health errors / warnings | **0 / 0** |
 | metadata | **passed** |
 | metadata incomplete | **0** |
-| GC削除件数 | **54** |
+| GC削除件数 | **95** |
 | queue snapshot repaired | **true** |
 | index repairs | **0** |
 | quality regressions | **0** |
@@ -136,16 +136,16 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | 指標 | 現在値 |
 |---|---:|
-| 直近6hのResearch完了 | **85** |
+| 直近6hのResearch完了 | **43** |
 | 直近6hのDiscovery run | **15** |
 | 直近6hのDiscovery本文確認・分類 | **15** |
-| 最終Research完了 | **12-14 17:35:00 JST** |
+| 最終Research完了 | **12-14 20:02:00 JST** |
 | 最終Discovery完了 | **12-14 17:23:34 JST** |
 
 ### 最新Library-first run
 
-- Research: **12-14 17:35:00 JST** / worker — / run muse-20261214-rH / 成果 **7件**
-  - evidence: .survey/import-inbox/results/research/2025-2505.11204-randes-randomized-delta-superposition-for-multi-model-compression.json
+- Research: **12-14 20:02:00 JST** / worker — / run muse-20261214-rK / 成果 **10件**
+  - evidence: .survey/import-inbox/results/research/2025-2504.09135-efficient-and-asymptotically-unbiased-constrained-decoding-for-large-language-models.json
 - Discovery: **12-14 17:23:34 JST** / worker muse / run muse-20261214-rK-postread-2611.02688
   - 本文確認・分類 **1件** / accept **0件** / unrelated+borderline **1件**
   - evidence: .survey/import-inbox/results/discovery/discovery-20261214-2026-muse-postread-2611.02688.json
@@ -316,11 +316,11 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | 指標 | 件数 |
 |---|---:|
-| 成功result未照合のimmutable submission | **223** |
+| 成功result未照合のimmutable submission | **220** |
 | └ Research | **71** |
 | └ Audit | **2** |
 | └ Discovery | **143** |
-| └ Other/Unknown | **7** |
+| └ Other/Unknown | **4** |
 
 ### 厳格検証が未成立のcompleted job
 
