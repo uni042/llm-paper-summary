@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3b1b75fd9b08866f-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/icicr69256.2026.00090",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/icicr69256.2026.00090",
+    "identity_tokens": [
+      "DOI:10.1109/icicr69256.2026.00090"
+    ],
+    "reason": "OpenAlexではoa_status=closedでbest_oa_locationはなくlocationsはDOIランディングのみ、Semantic ScholarのopenAccessPdfも空（CLOSED）だった。要旨上は、Transformerの演算子ごとの数値精度感度を分析し演算子単位で混合精度を適応させるAPOLLOにより大規模モデル推論の計算・メモリコストを下げる量子化系の貢献が見込まれるが、一次全文が取得できないためResearch化の根拠が作れず、取得不可を理由にborderlineとして記録する。なお同名の最適化器APOLLO（arXiv:2412.05270）は別論文であり混同しない。",
+    "first_checked_at": "2026-12-14T14:32:55+00:00",
+    "last_checked_at": "2026-12-14T14:32:55+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "APOLLO: Operator-Level Adaptive Mixed-Precision Optimization for Efficient Large Model Inference"
+  },
+  "processed_at": "2026-12-14T14:32:55+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3b1b75fd9b08",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

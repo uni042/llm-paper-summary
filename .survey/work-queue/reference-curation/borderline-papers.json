@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-14T12:10:50+00:00",
-  "record_count": 16350,
+  "updated_at": "2026-12-14T14:32:59+00:00",
+  "record_count": 16356,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -258586,6 +258586,84 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "BAPE: A Binary or Ternary-Weights Transformer Accelerator Based on Precomputation at the Edge"
+    },
+    "DOI:10.1117/12.3114918": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1117/12.3114918",
+      "identity_tokens": [
+        "DOI:10.1117/12.3114918"
+      ],
+      "reason": "OpenAlexではoa_status=closedでbest_oa_locationはなくlocationsはDOIランディングのみ、Semantic ScholarのopenAccessPdfも空（CLOSED）だった。要旨上は、長文脈LLMのプリフィル計算量とデコード時のKVキャッシュ占有に対し、スパース注意と非重要KVキャッシュの破棄を組み合わせるFlexInferという推論システムへの直接貢献が見込まれるが、一次全文が取得できないためResearch化の根拠が作れず、取得不可を理由にborderlineとして記録する。DeepDyveでは要旨と有料アクセス案内のみで公開全文はなかった。なおMLSys 2025の同名FlexInferは別論文であり混同しない。",
+      "first_checked_at": "2026-12-14T14:32:54+00:00",
+      "last_checked_at": "2026-12-14T14:32:54+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "FlexInfer: a high-performance inference system for long-context large language models"
+    },
+    "DOI:10.1109/icicr69256.2026.00090": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icicr69256.2026.00090",
+      "identity_tokens": [
+        "DOI:10.1109/icicr69256.2026.00090"
+      ],
+      "reason": "OpenAlexではoa_status=closedでbest_oa_locationはなくlocationsはDOIランディングのみ、Semantic ScholarのopenAccessPdfも空（CLOSED）だった。要旨上は、Transformerの演算子ごとの数値精度感度を分析し演算子単位で混合精度を適応させるAPOLLOにより大規模モデル推論の計算・メモリコストを下げる量子化系の貢献が見込まれるが、一次全文が取得できないためResearch化の根拠が作れず、取得不可を理由にborderlineとして記録する。なお同名の最適化器APOLLO（arXiv:2412.05270）は別論文であり混同しない。",
+      "first_checked_at": "2026-12-14T14:32:55+00:00",
+      "last_checked_at": "2026-12-14T14:32:55+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "APOLLO: Operator-Level Adaptive Mixed-Precision Optimization for Efficient Large Model Inference"
+    },
+    "DOI:10.1109/cisat71030.2026.11682253": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/cisat71030.2026.11682253",
+      "identity_tokens": [
+        "DOI:10.1109/cisat71030.2026.11682253"
+      ],
+      "reason": "OpenAlexではoa_status=closedでbest_oa_locationはなくlocationsはDOIランディングのみ、Semantic ScholarのopenAccessPdfも空（CLOSED）だった。要旨上は、増分的に届く指示に対して意味判別器でツール状態を推定し内部のツール計画と外部実行を分離するThink-Commit Decouplingにより、LLMエージェントのツール呼び出しの遅延と信頼性のトレードオフを扱う推論実行系の貢献が見込まれるが、一次全文が取得できないためResearch化の根拠が作れず、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T14:32:57+00:00",
+      "last_checked_at": "2026-12-14T14:32:57+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Think-Commit Decoupling for Accelerated and Reliable Tool Invocation in LLM Agents"
+    },
+    "DOI:10.1109/wccst67302.2026.11496291": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/wccst67302.2026.11496291",
+      "identity_tokens": [
+        "DOI:10.1109/wccst67302.2026.11496291"
+      ],
+      "reason": "OpenAlexではoa_status=closedでbest_oa_locationはなくlocationsはDOIランディングのみ、Semantic ScholarのopenAccessPdfも空（CLOSED）だった。要旨上は、帯域変動や層間活性値のばらつきを無視する静的分割の遅延劣化に対し、エッジ・クラウド間でLLMのモデル分割を遅延認識で動的に決めるDynaSplitという推論配置系の貢献が見込まれるが、一次全文が取得できないためResearch化の根拠が作れず、取得不可を理由にborderlineとして記録する。なおarXiv:2410.23881の同名DynaSplitは別論文であり混同しない。",
+      "first_checked_at": "2026-12-14T14:32:58+00:00",
+      "last_checked_at": "2026-12-14T14:32:58+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "DynaSplit: Latency-Aware Dynamic Model Partitioning for Large Language Model Inference in the Edge-Cloud Continuum"
+    },
+    "DOI:10.1109/iwqos70441.2026.11661239": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iwqos70441.2026.11661239",
+      "identity_tokens": [
+        "DOI:10.1109/iwqos70441.2026.11661239"
+      ],
+      "reason": "OpenAlexではoa_status=closedでbest_oa_locationはなくlocationsはDOIランディングのみ、Semantic ScholarのopenAccessPdfも空（CLOSED）だった。要旨上は、分離型サービングで集合通信やプリフィル・デコード間のKVキャッシュ転送と背景トラフィックがスイッチのFIFOキューを共有する問題に対し、スイッチ支援の重み付き輻輳制御で推論トランスポートを差別化するネットワーク系の貢献が見込まれるが、一次全文が取得できないためResearch化の根拠が作れず、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T14:32:58+00:00",
+      "last_checked_at": "2026-12-14T14:32:58+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Zephyr: Switch-Aided Weighted Congestion Control for Differentiated Inference Workloads"
+    },
+    "DOI:10.1109/iscas66217.2026.11562702": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/iscas66217.2026.11562702",
+      "identity_tokens": [
+        "DOI:10.1109/iscas66217.2026.11562702"
+      ],
+      "reason": "OpenAlexではoa_status=closedでbest_oa_locationはなくlocationsはDOIランディングのみ、Semantic ScholarのopenAccessPdfも空（CLOSED）だった。要旨上は、Mambaモデルの推論向けに低相関割当ての枝刈り最適化や空間マルチヘッド注意類似度を使う計算圧縮を備えたエッジ向けプロセッサMPEという推論ハードウェアへの直接貢献が見込まれるが、一次全文が取得できないためResearch化の根拠が作れず、取得不可を理由にborderlineとして記録する。タイトル検索で得られたのはJ-GLOBALの書誌レコードのみだった。",
+      "first_checked_at": "2026-12-14T14:32:59+00:00",
+      "last_checked_at": "2026-12-14T14:32:59+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "MPE: A Power-Efficient Edge-Device Mamba Processor with Multi-Dimensional Calculation-Compression Scheme"
     }
   }
 }
