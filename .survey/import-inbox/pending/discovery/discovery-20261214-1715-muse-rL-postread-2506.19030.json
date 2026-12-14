@@ -1,0 +1,29 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "origin": "research_postread_relevance",
+ "worker_id": "muse",
+ "run_key": "muse-20261214-rL-postread-2506.19030",
+ "reference_main_sha": "00f769747d663676874e9620334f74da17c56c64",
+ "record_count": 1,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2506.19030",
+   "identity_tokens": [
+    "arXiv:2506.19030",
+    "https://arxiv.org/abs/2506.19030"
+   ],
+   "title": "WiLLM: an Open Framework for LLM Services over Wireless Systems",
+   "reason": "本論文はLLMサービスを無線ネットワークで配信するための実験基盤WiLLMの提案であり、主貢献は5Gスライシングの仕組み（Tree-Branch-Fruit）、アプリ層トンネリングによる端末互換性、跨層APIと計測データセットにある。LLM推論の遅延内訳の計測（上りでは推論が74〜87%、下りでは伝送が81〜86%等）は示されるが、それは無線側の資源配分を論じるための特性分析であり、推論・サービング機構そのものへの技術的貢献は薄い。ネットワーク基盤側の研究として隣接はするが、LLM推論システムのResearchとして収録する根拠は弱いためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2506.19030",
+   "body_check": "research_fulltext_relevance_review: arXiv HTML全文を通読。OpenAirInterface上の5Gネットワークスライシング実験基盤、160万件超の同期計測データセット、スマートグラスのケーススタディが内容の中心であり、推論処理そのものを高速化する機構の提案や評価は含まれないことを確認した",
+   "first_checked_at": "2026-12-14T17:15:00+09:00",
+   "last_checked_at": "2026-12-14T17:15:00+09:00",
+   "linked_from": [
+    "worker-worklist research_audit order 108 rank 57 (pool work-20261214)"
+   ],
+   "worklist_rank": 57
+  }
+ ]
+}

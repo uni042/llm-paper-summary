@@ -1,0 +1,29 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "origin": "research_postread_relevance",
+ "worker_id": "muse",
+ "run_key": "muse-20261214-rL-postread-2212.01543",
+ "reference_main_sha": "00f769747d663676874e9620334f74da17c56c64",
+ "record_count": 1,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2212.01543",
+   "identity_tokens": [
+    "arXiv:2212.01543",
+    "https://arxiv.org/abs/2212.01543"
+   ],
+   "title": "The RoyalFlush System for the WMT 2022 Efficiency Task",
+   "reason": "本論文のRoyalFlushは、自己回帰と非自己回帰を組み合わせたHybrid Regression Translationにより、同容量の自己回帰翻訳と同等のBLEUで推論を約80%高速化し、最速構成で毎秒6,000語超を達成した競技システムの報告である。デコード方式の工夫は推論高速化に通じるが、対象は小規模な翻訳専用モデルとWMT効率タスクの条件に閉じており、知識蒸留や深いエンコーダ等の工学要素も競技最適化の性格が強い。LLM推論システムへの一般化や評価がないためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2212.01543",
+   "body_check": "research_fulltext_relevance_review: arXiv HTML全文を通読。WMT 2022効率タスクのGPU遅延トラックへ提出した機械翻訳システムの報告であり、対象は翻訳専用のTransformerモデルと競技の測定条件に限られ、LLMサービングや汎用推論基盤の評価ではないことを確認した",
+   "first_checked_at": "2026-12-14T17:15:00+09:00",
+   "last_checked_at": "2026-12-14T17:15:00+09:00",
+   "linked_from": [
+    "worker-worklist research_audit order 115 rank 72 (pool work-20261214)"
+   ],
+   "worklist_rank": 72
+  }
+ ]
+}

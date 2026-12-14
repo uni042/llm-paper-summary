@@ -1,0 +1,29 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "origin": "research_postread_relevance",
+ "worker_id": "muse",
+ "run_key": "muse-20261214-rL-postread-2503.03070",
+ "reference_main_sha": "00f769747d663676874e9620334f74da17c56c64",
+ "record_count": 1,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2503.03070",
+   "identity_tokens": [
+    "arXiv:2503.03070",
+    "https://arxiv.org/abs/2503.03070"
+   ],
+   "title": "Environment-Aware Dynamic Pruning for Pipelined Edge Inference",
+   "reason": "本論文は、エッジデバイス群へモデルをスライス配置したパイプライン推論において、遅延SLO違反を検出して構造化枝刈りを動的に適用し負荷均衡を回復する仕組みを提案する。実行時適応という発想は推論システムに通じるが、評価対象は視覚モデルのBioCLIPと野生動物カメラトラップのワークロードに限られ、LLM推論への適用可能性の議論もない。対象モデルの範囲が本サーベイのLLM推論システムから外れているためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2503.03070",
+   "body_check": "research_fulltext_relevance_review: arXiv HTML全文を通読。Raspberry Pi 4Bクラスタ上で視覚モデルBioCLIPをパイプライン配置し、カメラトラップの実トレースで評価する内容であり、LLMやTransformerモデルの推論は対象に含まれないことを確認した",
+   "first_checked_at": "2026-12-14T17:15:00+09:00",
+   "last_checked_at": "2026-12-14T17:15:00+09:00",
+   "linked_from": [
+    "worker-worklist research_audit order 110 rank 60 (pool work-20261214)"
+   ],
+   "worklist_rank": 60
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "origin": "research_postread_relevance",
+ "worker_id": "muse",
+ "run_key": "muse-20261214-rL-postread-2511.07555",
+ "reference_main_sha": "00f769747d663676874e9620334f74da17c56c64",
+ "record_count": 1,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2511.07555",
+   "identity_tokens": [
+    "arXiv:2511.07555",
+    "https://arxiv.org/abs/2511.07555"
+   ],
+   "title": "LLM Optimization Unlocks Real-Time Pairwise Reranking",
+   "reason": "本論文は、ペアワイズ再ランキングプロンプティングの推論遅延を、既知の設計選択（小さいモデル、再ランキング対象Top-Kの制限、低精度化、位置バイアス対策の一方向推論、出力1トークンへの制約デコード）の組み合わせで約166倍削減した産業応用の最適化報告である。LLM推論の遅延を扱いはするが、各要素は既存手法の適用と調整であり、推論システムとしての新しい機構や一般化可能なシステム貢献は示されていない。応用側の実務知見としては有用でも、Researchとして収録する根拠は弱いためborderlineとする。",
+   "source_url": "https://arxiv.org/abs/2511.07555",
+   "body_check": "research_fulltext_relevance_review: arXiv HTML全文を通読。Capital Oneの社内RAGデータセット上で、FLAN-T5系モデルのペアワイズ再ランキングに小型モデル化・Top-K制限・bfloat16化・一方向順序推論・1トークン制約デコードを組み合わせて遅延を61.36秒から0.37秒へ下げた実務報告であり、新しい推論機構の提案ではないことを確認した",
+   "first_checked_at": "2026-12-14T17:15:00+09:00",
+   "last_checked_at": "2026-12-14T17:15:00+09:00",
+   "linked_from": [
+    "worker-worklist research_audit order 112 rank 62 (pool work-20261214)"
+   ],
+   "worklist_rank": 62
+  }
+ ]
+}
