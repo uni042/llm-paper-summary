@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-14T08:23:28+00:00",
-  "record_count": 16343,
+  "updated_at": "2026-12-14T12:10:50+00:00",
+  "record_count": 16350,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -258495,6 +258495,97 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Accelerating LLM Pretraining with Zeroth-Order Curvature on Idle Serving Compute"
+    },
+    "DOI:10.1145/3828523.3857028": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1145/3828523.3857028",
+      "identity_tokens": [
+        "DOI:10.1145/3828523.3857028"
+      ],
+      "reason": "OpenAlexではgold OAとして出版社PDF（dl.acm.org）が示され、Semantic ScholarのopenAccessPdfも同じURLを指したが、直接取得・ブラウザ取得の双方で403（ボットチェック）となり本文を取得できなかった。リポジトリ側の受理原稿はOpenAlex・Semantic Scholarのいずれにもなかった。長文脈アテンションの高速化という直接貢献が見込まれるものの、一次全文を取得できずResearch化できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T12:10:42+00:00",
+      "last_checked_at": "2026-12-14T12:10:42+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "SptcAttn: Accelerating Long-Context Attention with Diagonal Stripes using Sparse Tensor Core"
+    },
+    "DOI:10.1109/tpds.2020.3047638": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tpds.2020.3047638",
+      "identity_tokens": [
+        "DOI:10.1109/tpds.2020.3047638"
+      ],
+      "reason": "OpenAlexではoa_status=closedで公開本文の場所がなく、Semantic ScholarのopenAccessPdfも空だった。深層学習サービスの応答性とスループットを高める弾性バッチ処理という推論サービングへの直接貢献が見込まれるが、一次全文が取得できないためバッチ制御機構と評価を確認できず、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T12:10:44+00:00",
+      "last_checked_at": "2026-12-14T12:10:44+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "E2bird: Enhanced Elastic Batch for Improving Responsiveness and Throughput of Deep Learning Services"
+    },
+    "DOI:10.1109/icbase70763.2026.11619480": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/icbase70763.2026.11619480",
+      "identity_tokens": [
+        "DOI:10.1109/icbase70763.2026.11619480"
+      ],
+      "reason": "OpenAlexではoa_status=closedでbest_oa_location・locationsのいずれにも公開本文がなく、Semantic ScholarのopenAccessPdfも空だった。サーバレスML推論のコールドスタート緩和という推論システムへの直接貢献が題名上は見込まれるが、一次全文が取得できないためResearch化の根拠が作れず、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T12:10:45+00:00",
+      "last_checked_at": "2026-12-14T12:10:45+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Learning Augmented Cold Start Mitigation for Serverless Machine Learning Inference"
+    },
+    "DOI:10.1109/tcsi.2026.3738032": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tcsi.2026.3738032",
+      "identity_tokens": [
+        "DOI:10.1109/tcsi.2026.3738032"
+      ],
+      "reason": "OpenAlexではoa_status=closedで公開本文の場所がなく、Semantic ScholarのopenAccessPdfも空だった。プリフィル・デコード統合型LLM推論向けeDRAM-CIMアクセラレータという推論ハードウェアへの直接貢献が見込まれるが、一次全文が取得できないためアーキテクチャと評価を確認できず、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T12:10:48+00:00",
+      "last_checked_at": "2026-12-14T12:10:48+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "A Refresh-Free eDRAM-CIM Accelerator With UniPD Design-Space Exploration for Unified Prefill-Decoding LLM Inference"
+    },
+    "DOI:10.1109/infocom59046.2026.11571307": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/infocom59046.2026.11571307",
+      "identity_tokens": [
+        "DOI:10.1109/infocom59046.2026.11571307"
+      ],
+      "reason": "OpenAlexではoa_status=closedで公開本文の場所がなく、Semantic ScholarのopenAccessPdfも空だった。エッジ・クラウド階層型LLM推論の選好対応タスクルーティングという推論システムへの直接貢献が見込まれるが、一次全文が取得できないためルーティング機構と評価条件を確認できず、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T12:10:48+00:00",
+      "last_checked_at": "2026-12-14T12:10:48+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Preference-Aware Task Routing for Edge-Cloud Hierarchical Large Language Model Inference"
+    },
+    "DOI:10.1109/cgo68049.2026.11395226": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/cgo68049.2026.11395226",
+      "identity_tokens": [
+        "DOI:10.1109/cgo68049.2026.11395226"
+      ],
+      "reason": "OpenAlexではgreen OAとして機関リポジトリ（Hispana経由、handle 10201/220721）の受理原稿が示されたが、PDF URLは提示されず、ランディングページは403で取得できなかった。Semantic ScholarのopenAccessPdfも同じhandleを指すのみだった。Transformerのコンパイラ駆動ベクトル化という推論高速化への貢献が見込まれるものの、一次全文を取得できずResearch化できないため、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T12:10:49+00:00",
+      "last_checked_at": "2026-12-14T12:10:49+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Enabling Automatic Compiler-Driven Vectorization of Transformers"
+    },
+    "DOI:10.1109/tcsi.2026.3727987": {
+      "classification": "borderline",
+      "canonical_id": "DOI:10.1109/tcsi.2026.3727987",
+      "identity_tokens": [
+        "DOI:10.1109/tcsi.2026.3727987"
+      ],
+      "reason": "OpenAlexではoa_status=closedで公開本文の場所がなく、Semantic ScholarのopenAccessPdfも空だった。エッジ向けの二値・三値重みTransformerアクセラレータという推論ハードウェアへの直接貢献が見込まれるが、一次全文が取得できないため機構と評価を確認できず、取得不可を理由にborderlineとして記録する。",
+      "first_checked_at": "2026-12-14T12:10:49+00:00",
+      "last_checked_at": "2026-12-14T12:10:49+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "BAPE: A Binary or Ternary-Weights Transformer Accelerator Based on Precomputation at the Edge"
     }
   }
 }

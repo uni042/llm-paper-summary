@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d4855d5a6d085b9f-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/infocom59046.2026.11571307",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/infocom59046.2026.11571307",
+    "identity_tokens": [
+      "DOI:10.1109/infocom59046.2026.11571307"
+    ],
+    "reason": "OpenAlexではoa_status=closedで公開本文の場所がなく、Semantic ScholarのopenAccessPdfも空だった。エッジ・クラウド階層型LLM推論の選好対応タスクルーティングという推論システムへの直接貢献が見込まれるが、一次全文が取得できないためルーティング機構と評価条件を確認できず、取得不可を理由にborderlineとして記録する。",
+    "first_checked_at": "2026-12-14T12:10:48+00:00",
+    "last_checked_at": "2026-12-14T12:10:48+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Preference-Aware Task Routing for Edge-Cloud Hierarchical Large Language Model Inference"
+  },
+  "processed_at": "2026-12-14T12:10:48+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d4855d5a6d08",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-df8e97e7652141ba-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/cgo68049.2026.11395226",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/cgo68049.2026.11395226",
+    "identity_tokens": [
+      "DOI:10.1109/cgo68049.2026.11395226"
+    ],
+    "reason": "OpenAlexではgreen OAとして機関リポジトリ（Hispana経由、handle 10201/220721）の受理原稿が示されたが、PDF URLは提示されず、ランディングページは403で取得できなかった。Semantic ScholarのopenAccessPdfも同じhandleを指すのみだった。Transformerのコンパイラ駆動ベクトル化という推論高速化への貢献が見込まれるものの、一次全文を取得できずResearch化できないため、取得不可を理由にborderlineとして記録する。",
+    "first_checked_at": "2026-12-14T12:10:49+00:00",
+    "last_checked_at": "2026-12-14T12:10:49+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Enabling Automatic Compiler-Driven Vectorization of Transformers"
+  },
+  "processed_at": "2026-12-14T12:10:49+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-df8e97e76521",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
