@@ -1,0 +1,1319 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-75f0d452de8de7a5-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-75f0d452de8d",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2612.17590",
+    "arXiv:2612.17776",
+    "arXiv:2612.17856",
+    "arXiv:2612.18018",
+    "arXiv:2612.18060",
+    "arXiv:2612.18073",
+    "arXiv:2612.18111",
+    "arXiv:2612.18160",
+    "arXiv:2612.18163",
+    "arXiv:2612.18227",
+    "arXiv:2612.18394",
+    "arXiv:2612.18491",
+    "arXiv:2612.18604",
+    "arXiv:2612.18616"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 14,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "380337d9d73aaf16f1ec683c4a4d18f67c859ef7",
+  "raw_search_result_count": 14,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 14,
+  "provider_progress": {
+    "requested_count": 14,
+    "status_counts": {
+      "allowed": 14,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-14T17:56:18.083956+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2612.17590",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.17776",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.17856",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.18018",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.18060",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.18073",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.18111",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.18160",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.18163",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.18227",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.18394",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.18491",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.18604",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.18616",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "BRACE: Distortion-Budgeted KV-Cache Communication and Repair for Efficient Multi-Agent LLM Serving",
+      "source_url": "https://arxiv.org/abs/2612.17590",
+      "year": 2026,
+      "published": "2026-12-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Multi-agent LLMs repeatedly prefill messages whose KV caches their senders have already computed. Reusing those caches unchanged saves work but can change a receiver's answer under a different context. We present BRACE, built on a read-level distortion model that measures normalized, attention-weighted value error under cross-context KV reuse. We validate the model against executed repairs. Offline, BRACE trains a token scorer from sender-side statistics and fits a read-specific distortion predictor using context signatures and repair profiles. At runtime, it uses these estimates to choose text transfer or selective KV repair for each message read, minimizing estimated communication and recomputation cost under per-read and average predicted-distortion limits. In a Llama-3.1-8B debate, repairing only 10% of message tokens achieves 77.3% accuracy versus 77.7% with text prefill. In a loaded A100 prefill pool with the same model, BRACE raises peak SLO goodput by 1.73x against prefix-cached text and reduces p95 time to first token from 341 to 117 ms at 18.7 offered requests/s, a 66% reduction.",
+      "identifiers": [
+        "SemanticScholar:069ac674cb3693a1a5336e4ff08fc5c32293f00a"
+      ],
+      "semantic_scholar_id": "069ac674cb3693a1a5336e4ff08fc5c32293f00a",
+      "canonical_id": "arXiv:2612.17590",
+      "arxiv_id": "2612.17590",
+      "authors": [
+        "Xiang-Chen Li",
+        "Fa-Long Fan",
+        "Saeid Ghafouri",
+        "Farhana Amin",
+        "Mona Moghadampanah",
+        "Harpreet S. Dhillon",
+        "Dimitrios S. Nikolopoulos"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 4,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Premix: Towards Optimal Caching for Hybrid LLM Serving",
+      "source_url": "https://arxiv.org/abs/2612.17776",
+      "year": 2026,
+      "published": "2026-12-10",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Prefix caching is essential for serving agentic workloads, yet it remains inefficient for hybrid LLMs, which combine standard attention with linear or sliding-window attention. Reusing a prefix requires the caches of all layers, but existing serving systems manage the key-value (KV) cache and the recurrent state separately, so much of their memory holds data that no request can reuse. Co-scheduling the two is fundamentally harder than managing a single KV cache, because the value of each cached object depends on which other objects are cached. We present Premix, a serving system that co-schedules all caches of a hybrid LLM on RadixGraph to serve agentic workloads efficiently. RadixGraph models the dependencies among different caches and the cost of recovering each of them, which enables provably near-optimal cache eviction. Premix further extends RadixGraph to tiered memory, request scheduling, and data-parallel replicas, closing the gaps between this theory. On three hybrid LLMs and realistic agentic workloads, Premix achieves 2.8--7.1$\\times$ higher throughput, 1.9--2.0$\\times$ lower mean time-to-first-token (TTFT), and 2.2--3.5$\\times$ lower P99 TTFT on average than state-of-the-art LLM serving systems. In terms of cache miss penalty, it closes 59--99\\% of the gap between vLLM and an offline optimal cache.",
+      "identifiers": [
+        "SemanticScholar:5b35cc697e0a84972d4c5d5f2c3d218d825ab385"
+      ],
+      "semantic_scholar_id": "5b35cc697e0a84972d4c5d5f2c3d218d825ab385",
+      "canonical_id": "arXiv:2612.17776",
+      "arxiv_id": "2612.17776",
+      "authors": [
+        "Yi Pan",
+        "Yi-Bo Wu",
+        "Kan Zhu",
+        "Zi-Ming Mao",
+        "Shu Liu",
+        "Han-Fei Yu",
+        "Yi-Yu Liu",
+        "William X. Zheng",
+        "Zi-Yun Chen",
+        "Xing-Yang Li",
+        "Hong-Tao Zhang",
+        "Yi-Chuan Wang",
+        "Yi-Bo Peng",
+        "Kun-Jun Li",
+        "Baris Kasikci",
+        "I. Stoica"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 4,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Qwen4-35B-A3B on One H100: A Deployment-Centric Analysis of a Hybrid Linear/Sparse-Attention Mixture-of-Experts Model",
+      "source_url": "https://arxiv.org/abs/2612.17856",
+      "year": 2026,
+      "published": "2026-12-11",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Qwen4-35B-A3B combines Gated DeltaNet linear attention, sparse attention, a 256-expert mixture of experts, a 20.5 GB n-gram embedding table and a built-in multi-token-prediction (MTP) head. We measure what this design means for serving the model on one NVIDIA H100 NVL. We compare vLLM, SGLang, TokenSpeed and llama.cpp, each with MTP on and off, on fixed-length and conversational workloads at concurrency 1-64 with three repeats per cell, ablate the vLLM configuration one setting at a time, sweep the prompt length up to 256K tokens, and record memory, GPU power and energy. With the n-gram table in host memory the GPU holds 39.7 GB of weights; whether memory or an engine's admission limit bounds concurrency depends on the engine and the prompt length. vLLM with MTP is the fastest engine for a single user (355 output tokens/s on conversational prompts) and reaches 4,050 tokens/s at 64 concurrent requests. MTP raises single-user speed by 15-88% on vLLM, SGLang and TokenSpeed but not on llama.cpp, and under load it helps on the conversational workload while lowering throughput on the fixed-length one; the recipe's default of three draft tokens was not faster than two in any cell we measured. KV-cache precision (NVFP4, FP8 or BF16) changes vLLM decode throughput by only a few percent, but NVFP4 prefill is 5-9% slower than FP8, and the NVFP4 pool holds 2.1 times as many tokens as BF16. Prefix caching raises throughput 2.5-fold on a shared-prefix workload at 64 concurrent requests, and single-request decode speed stays flat up to 256K-token prompts. At high concurrency the GPU sits at its 400 W power cap, and energy falls to 27 Wh per million output tokens. Every number is regenerated from logged runs by scripts that, with the harness and raw logs, are available at https://github.com/divakar-yadav/qwen4-h100-serving.",
+      "identifiers": [
+        "SemanticScholar:c857847e9b057773a98bfcb268c0342a1d54d44e"
+      ],
+      "semantic_scholar_id": "c857847e9b057773a98bfcb268c0342a1d54d44e",
+      "canonical_id": "arXiv:2612.17856",
+      "arxiv_id": "2612.17856",
+      "authors": [
+        "Divakar Yadav",
+        "Deepak Kumar",
+        "Tian Zhao"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference",
+      "source_url": "https://arxiv.org/abs/2612.18018",
+      "year": 2026,
+      "published": "2026-12-11",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Efficient inference is essential to both developing and deploying large language models (LLMs). However, existing inference engines rely on model-specific implementations that struggle to keep pace with rapidly evolving model architectures, leaving many models without efficient inference support even when their definitions and trained weights are available. This calls for ad hoc inference: the ability to run efficient inference on demand without developing a dedicated inference implementation for each model. We present InferGen, a compiler and runtime for model-agnostic ad hoc inference. By analyzing operator semantics and dependencies, InferGen automatically transforms the forward computation used for training into incremental execution, derives state management semantics, and lowers the resulting program to existing inference engines including vLLM, SGLang, and HuggingFace Transformers, as well as a standalone native runtime. InferGen requires no modifications to the original model implementation. Across nine diverse models, InferGen generates efficient inference implementations in under 30 seconds. For models without native engine support, InferGen improves throughput by up to 789.1x over compiled full-prefix execution. For models already supported by vLLM, InferGen achieves 1.00x native vLLM throughput on geometric average; the same compiled plans also transfer to SGLang and Transformers, tracking native Qwen3-8B within 1% and reaching 1.09x-1.18x native SGLang throughput on hybrid LFM2-2.6B.",
+      "identifiers": [
+        "SemanticScholar:0fd37b62cb6bf1378145769313c788f112a68b2d"
+      ],
+      "semantic_scholar_id": "0fd37b62cb6bf1378145769313c788f112a68b2d",
+      "canonical_id": "arXiv:2612.18018",
+      "arxiv_id": "2612.18018",
+      "authors": [
+        "Ting Sun",
+        "Yi-Xuan Qiu",
+        "Yan-Ru Li",
+        "Qu-Zhe Huang",
+        "Miao-Lei Zhang",
+        "Guang-Rong He",
+        "Xu-Peng Miao",
+        "ChonLam Lao"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Downshift: Workload-Adaptive LLM Serving with Dynamic KV Precision",
+      "source_url": "https://arxiv.org/abs/2612.18060",
+      "year": 2026,
+      "published": "2026-12-11",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "LLM serving engines batch requests on a GPU and cache each request's attention keys and values (KV) so later decode steps can reuse them. Bursty arrivals and unpredictable generation lengths can fill the KV cache midway through decoding, even when the requests fit at admission. Today's engines cannot adapt the KV cache to such a burst. They fix one KV datatype for the whole engine at startup and specialize their decode kernels and CUDA graphs to it, so they can absorb a burst only by preempting running requests, which stalls them. A fixed low-precision cache avoids some preemptions, but it lowers output quality even at light load and can still exceed the decode latency limit due to high arithmetic intensity. We argue that an LLM serving engine should treat the KV datatype as a system primitive that it can change for running requests. We present Downshift, which adapts the KV precision of running requests to memory pressure and decode latency. Its nested INT8 format frees memory blocks in place by dropping low-order bits within one decode step, and its mixed-precision attention kernel keeps decoding the whole batch under the same CUDA graph. As pressure subsides, Downshift writes new KV pages at higher precision. Optional deferred verification uses spare compute to check provisional tokens against the INT8 base. We implement Downshift on vLLM 0.26. Across five models and three workloads on RTX PRO 6000, H100 and H200, Downshift reduces the latency service-level objective (SLO) miss rate by 54% and 89% compared to static FP8 KV and BF16 KV, respectively. On the agentic workload with Qwen3-8B, Downshift cuts the SLO miss rate from 27% with FP8 offloading to 1% under the same host-memory budget. With alternating bursts and light load, Downshift with deferred verification preserves INT8 outputs while meeting the SLO for 99.6% of requests.",
+      "identifiers": [
+        "SemanticScholar:8bdbce12523f17150db542009ee4497b2da63e71"
+      ],
+      "semantic_scholar_id": "8bdbce12523f17150db542009ee4497b2da63e71",
+      "canonical_id": "arXiv:2612.18060",
+      "arxiv_id": "2612.18060",
+      "authors": [
+        "Tian-Le Zhou",
+        "Yang Zhang",
+        "Tian-Yu Wu",
+        "Zhuo-Han Wang",
+        "William Nixon",
+        "Zhao-Yuan Su",
+        "Jun-Cheng Yang"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "PivotDraft: Redrafting Beyond the First Tree in Speculative Decoding",
+      "source_url": "https://arxiv.org/abs/2612.18073",
+      "year": 2026,
+      "published": "2026-12-11",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Under a fixed verification budget, tree-based speculative decoding trades branching width against path depth, limiting the target model to one bonus token once verification reaches a leaf. Previewing a draft tree with an intermediate proxy identifies a promising path, yet pruning existing branches cannot add tokens beyond its leaves, while redrafting within the round risks duplicate prefix-cache overhead and cascading rejections from proxy errors. To address these challenges, we introduce PivotDraft, which adds a shared-cache FP8 preview-and-redraft stage before single-pass BF16 verification. Reading the target's confirmed BF16 KV cache directly, the FP8 proxy traces a provisional trunk and predicts an in-tree or off-tree endpoint, from which the parallel block drafter expands a continuation subtree. Across five datasets (HumanEval, MBPP, GSM8K, MATH-500, and Stanford Alpaca) on Qwen3-4B and Qwen3-8B under greedy decoding and temperature-one sampling, PivotDraft raises mean acceptance length to 16.75-19.57 tokens with exact token-level equivalence to the same-width BF16 reference, achieving 7.54-13.07x end-to-end speedup over BF16 autoregressive decoding and outperforming the fastest tuned direct trees by 9.28%-13.87%.",
+      "identifiers": [
+        "SemanticScholar:02eb0772600b8b0ca4f6913718db23c9c027dc05"
+      ],
+      "semantic_scholar_id": "02eb0772600b8b0ca4f6913718db23c9c027dc05",
+      "canonical_id": "arXiv:2612.18073",
+      "arxiv_id": "2612.18073",
+      "authors": [
+        "Ling-Xiao Fu",
+        "Tian-Ci Meng",
+        "Wen-Ji Wang",
+        "Hao-Yu Li",
+        "Xiao-Tong Ji",
+        "Rui Zhai",
+        "Ke Lu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Gordian: Cutting the Knot to Upcycle Transformers into Position-Free Long-Context Hybrids",
+      "source_url": "https://arxiv.org/abs/2612.18111",
+      "year": 2026,
+      "published": "2026-12-11",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Hybrid language models interleave linear-attention or state-space layers with a few softmax-attention layers. Because the recurrent layers encode token order, hybrids pretrained from scratch can drop positional encodings, but the cheap route to a hybrid, upcycling a pretrained transformer, inherits the teacher's rotary embeddings (RoPE) and their limit at the trained length. Gordian removes RoPE during upcycling, with no pretraining, once two things are right. Timing: removed late in distillation, RoPE costs 7.3 points that the model never recovers; removed on random steps early, it costs little. Memory: past the trained window the hybrid fails not in attention but in the linear layers that now carry position, which keep more history than they saw in training; a training-free memory floor and attention temperature correct this, and CARVE places the attention layers. On eight hybrids from four base models, our NoLo models stay within 3 points of their RoPE twins inside the trained window in 22 of 24 cells and match or beat them at 256k, four times the trained length, while decoding 3x faster than the dense base with 3% of its KV cache. On natively pretrained Qwen3.5, NoPE leads its RoPE twin at 2B and is level at 4B except at 128k; pretrained from scratch, it also beats RoPE. (Code and models will be released soon.)",
+      "identifiers": [
+        "SemanticScholar:7271e12c11e4f65d1a4357064ca6c54a28456f9a"
+      ],
+      "semantic_scholar_id": "7271e12c11e4f65d1a4357064ca6c54a28456f9a",
+      "canonical_id": "arXiv:2612.18111",
+      "arxiv_id": "2612.18111",
+      "authors": [
+        "Vansh Bhatia",
+        "Mehdi Rezagholizadeh",
+        "A. Jafari",
+        "Vikram Appia",
+        "Zhen-Yu Gu",
+        "Emad Barsoum"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "SurvGL: Dynamic Distributional Forecasting of Remaining Generation Length in Large Language Models",
+      "source_url": "https://arxiv.org/abs/2612.18160",
+      "year": 2026,
+      "published": "2026-12-11",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Accurately predicting large language model (LLM) generation length is critical for latency-aware scheduling, memory allocation, and cost-efficient serving. However, LLM generation length is inherently stochastic and difficult to predict. Prompt-based length estimates fail to account for information revealed during generation, while point estimates cannot quantify the uncertainty associated with response length, particularly the risk of substantially longer outputs. We therefore propose SurvGL (Survival-based Generation Length distribution modeling), which uses LLM decoder hidden states to forecast the full distribution of remaining generation length. A lightweight multilayer perceptron (MLP) estimates the discrete-time hazard of end-of-sequence (EOS) emission. The survival likelihood accommodates right-censored observations from truncated or interrupted requests. We also introduce SurvGL-AR(1), which applies a first-order autoregressive update to smooth decoder hidden states across successive decoding steps. Across four LLMs, three datasets, and three decoding settings, SurvGL and SurvGL-AR(1) achieve lower step-weighted integrated Brier scores (Global-IBS) than both baselines in 31 and 30 of the 36 configurations, respectively. Their prediction heads update 128 forecasts in 0.17--0.40\\,ms per batch, with speedups of 4.1--14.8 times over the faster baseline. These results support further implementation of SurvGL for uncertainty-aware LLM serving.",
+      "identifiers": [
+        "SemanticScholar:2b73e8fe0849c1b11ecf16dc7f0db805f97bb226"
+      ],
+      "semantic_scholar_id": "2b73e8fe0849c1b11ecf16dc7f0db805f97bb226",
+      "canonical_id": "arXiv:2612.18160",
+      "arxiv_id": "2612.18160",
+      "authors": [
+        "Gan-Sen Deng",
+        "C. Xian",
+        "Lian-Bing Deng"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "RedRSI-Serve: A Trustworthy, High-Efficiency, and Self-Evolving Multi-Agent RSI System for Production LLM Serving",
+      "source_url": "https://arxiv.org/abs/2612.18163",
+      "year": 2026,
+      "published": "2026-12-11",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Deploying large language models (LLMs) across heterogeneous accelerators and diverse serving workloads demands coordinated optimization across operator kernels, computation graphs, request schedulers, and collective communication. Recent coding agents have shown strong promise in isolated operator synthesis, motivating broader recursive self-improvement for AI infrastructure (Infra RSI) across full-stack serving engines. In production deployments, however, existing Infra RSI pipelines remain fragile and slow: unconstrained agents risk out-of-bounds edits or runtime crashes, static agent setups fail to adapt or accumulate knowledge as bottlenecks shift, sequential agent--accelerator loops suffer severe mutual-waiting bubbles, and black-box engine restarts incur heavy checkpoint-reload delays. To address these limitations, we propose a dual-evolving multi-agent Infra RSI workflow---maintaining concurrent domain-specialized agent streams whose active agent selection and per-agent internal workflows both adapt and meta-evolve across runs alongside hardware-scoped experience memory---together with RedRSI-Serve, a co-designed serving optimization system. RedRSI-Serve confines all agent modifications strictly inside legitimate serving-engine layers while overlapping CPU validation and compilation behind active accelerator runs under an end-to-end lossless fidelity gate, pipelines concurrent specialist agents through a verification task scheduler, and introduces an RSI-adapted serving engine backed by persistent weight and compiled-graph caches---updating policies and kernel code live without restarts while cutting per-trial verification latency by up to 90%.",
+      "identifiers": [
+        "SemanticScholar:53aa8e6858b0dce505c8b92df194bc18c59fff01"
+      ],
+      "semantic_scholar_id": "53aa8e6858b0dce505c8b92df194bc18c59fff01",
+      "canonical_id": "arXiv:2612.18163",
+      "arxiv_id": "2612.18163",
+      "authors": [
+        "Jun-Tong Wu",
+        "Jun-Yi Chen",
+        "Yi-Fei Liu",
+        "Rong-Qian Wang",
+        "Xu-Wei Li",
+        "Hao Zeng",
+        "Jun-Bin Pan",
+        "Si-Qi Fan",
+        "Ming-Hao Li",
+        "Liu-Jie Zhang",
+        "Xian-Wei Zhao",
+        "Wei-Hang Chen"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Separating Weight-Derived and Activation-Dependent Components of Adjacent-Layer KV Dependencies for KV Cache Compression",
+      "source_url": "https://arxiv.org/abs/2612.18227",
+      "year": 2026,
+      "published": "2026-12-11",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Key-value (KV) cache compression is essential for reducing the persistent memory footprint of long-context large language model inference. However, existing methods either suffer substantial quality degradation under extremely low-bit compression or rely on calibration data and predictor fitting. In this paper, we show that the exact dependency between adjacent-layer KV caches can be decomposed into a weight-derived static mapping and an activation-dependent dynamic mapping. Based on this insight, we propose PrismCache, a training-free predictive KV cache compression framework that separates these two components through the Weight-Derived Base Transform (WBT) and the Chunk-Level Correction (CLC). The WBT derives shared closed-form adjacent-layer predictors solely from model weights to capture the static component. These predictors remain fixed throughout inference. The CLC adapts WBT predictions to activation-dependent variations via a lightweight per-channel diagonal affine correction, while compressing the remaining prediction residuals to capture the dynamic component. Experiments under extremely low-bit settings show that PrismCache reduces WikiText-2 perplexity by about 17\\% and improves LongBench scores by about 11\\% on average compared with representative calibration-free baselines. Meanwhile, PrismCache achieves performance competitive with calibration-based baselines, while requiring neither calibration data nor predictor training.",
+      "identifiers": [
+        "SemanticScholar:39d68be3770af3a1a728c64cf70a4ec600d4b05d"
+      ],
+      "semantic_scholar_id": "39d68be3770af3a1a728c64cf70a4ec600d4b05d",
+      "canonical_id": "arXiv:2612.18227",
+      "arxiv_id": "2612.18227",
+      "authors": [
+        "Lixinran Tang",
+        "Wen-Xuan Zhou",
+        "Zhi-Hao Qu",
+        "Shi-Hong Hu",
+        "Bao-Liu Ye"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "TailKeep: Query-Agnostic Visual KV-Cache Compression via Spectral-Tail Selection",
+      "source_url": "https://arxiv.org/abs/2612.18394",
+      "year": 2026,
+      "published": "2026-12-11",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Vision-language models encode a document page into thousands of visual tokens, whose keys and values are stored in the KV cache and attended to at every generation step. When several questions are asked about the same page, this cache has to be compressed once, before any question is known. We present TailKeep, a training-free, query-agnostic method that decides which visual tokens to keep from the cached Value vectors alone. TailKeep weights each token by its Value energy across layers and heads, and then greedily keeps the tokens whose last-layer Value descriptors add new directions, through a ridge-regularized log-determinant diversity objective. This objective is a concave function of the spectral energies of the selected descriptors, so it rewards energy added along weakly covered directions, without computing a decomposition. A block-wise Metal kernel performs the selection in 41 to 125 ms per page. On a held-out set of 100 DocVQA pages and 583 questions with Qwen2.5-VL-7B, evaluated under an analysis plan fixed in advance, TailKeep improves exact match over end-of-image attention by 8.75 and 12.35 percentage points at 75\\% and 85\\% visual-token eviction, that is, keeping 25\\% and 15\\% of the visual tokens, while the difference at 50\\% is not significant. It also outperforms an energy baseline and an image-only SnapKV-style adaptation at all three budgets. Development experiments associate these gains with retaining more of the Value spectrum. Code is available at https://github.com/gpavlid/TailKeep",
+      "identifiers": [
+        "SemanticScholar:4bc5802a870b6066267d02bfa3d3d79fdd05f844"
+      ],
+      "semantic_scholar_id": "4bc5802a870b6066267d02bfa3d3d79fdd05f844",
+      "canonical_id": "arXiv:2612.18394",
+      "arxiv_id": "2612.18394",
+      "authors": [
+        "G. Pavlidis",
+        "V. Arampatzakis",
+        "V. Sevetlidis"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Elements to Blocks: Extending RISC-V Vector Memory Operations for Efficient Indexed-Block Accesses",
+      "source_url": "https://arxiv.org/abs/2612.18491",
+      "year": 2026,
+      "published": "2026-12-11",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Indexed-block accesses, where each index identifies a contiguous sequence of elements in memory rather than a single element, arise in data-intensive workloads such as graph processing and LLM inference employing contextual sparsity and vector quantization. Efficient support for this access pattern requires block-granular indexed addressing with contiguous transfers across configurable block lengths. However, memory operations in vector ISAs, including Arm SVE, Intel AVX2, and RVV, are not tailored to this access pattern: existing element-wise indexed operations fail to exploit intra-block contiguity, repeated contiguous accesses incur per-block address-generation overhead, and indexed-segment operations impose restrictive segment sizes and register layouts. Leveraging RVV's extensibility, we propose indexed-block memory operations that transfer blocks of contiguous elements with configurable length between indexed memory locations and consecutive regions of a vector register group. To support the extension, we implement a block-aware vector load/store unit and compare indexed-block operations against optimized kernels that emulate the same access pattern using conventional RVV memory instructions. By sweeping block length, memory bandwidth and access latency, we identify the operating regimes in which indexed-block operations provide performance benefits and expose the microarchitectural factors that limit their gains. We integrate the extension into two open-source RVV processors spanning compact and scalable high-performance designs, and evaluate representative indexed-block workloads, achieving 1.22-8.32x speedup over optimized RVV baselines using conventional memory instructions. Implemented in TSMC 7 nm technology, the extension incurs 2.40% to 3.96% vector-unit area overhead without introducing a new critical timing path, while improving energy efficiency by 1.06-7.50x.",
+      "identifiers": [
+        "SemanticScholar:83a67b16fd12747e6d61c436aae2b0293b70675f"
+      ],
+      "semantic_scholar_id": "83a67b16fd12747e6d61c436aae2b0293b70675f",
+      "canonical_id": "arXiv:2612.18491",
+      "arxiv_id": "2612.18491",
+      "authors": [
+        "Bo-Wen Wang",
+        "Di-You Shen",
+        "Chi Zhang",
+        "A. Garofalo",
+        "L. Benini"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "How Far Can Draft Trees Go? Establishing and Approaching the Throughput Oracle in Speculative Decoding",
+      "source_url": "https://arxiv.org/abs/2612.18604",
+      "year": 2026,
+      "published": "2026-12-11",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Speculative decoding accelerates autoregressive language models by verifying draft tokens in parallel, while tree-based variants further expose multiple candidate continuations to the target model. Existing tree-construction methods, however, optimize acceptance or expected progress without accounting for how topology affects the end-to-end latency of each decoding iteration. This objective mismatch can favor trees that accept more tokens but deliver lower actual throughput. We close this gap with a posterior statewise throughput Oracle that jointly accounts for committed progress and device-calibrated loop time. Over a finite executable proposal supertree, we formulate Oracle construction as a fractional optimization problem and solve it exactly using a mixed-integer linear representation of the latency model. To the best of our knowledge, this is the first exact offline method for selecting a throughput-optimal tree at each decoding state. However, the Oracle relies on posterior target outcomes and therefore cannot be used at deployment time. We further introduce a shared portfolio of at most K reusable tree topologies and optimize it to retain as much of the Oracle's throughput as possible. We solve the single-topology case (K=1) exactly and develop an alternating algorithm for K>1 with monotonic improvement and finite termination. Across the three-model, five-workload comparison, our method improves throughput over Native EAGLE-3 by 9.2% on average and up to 24.4%, and outperforms recent EAGLE-3-based extensions in most settings. These gains are achieved with only one frozen shared topology, which retains 91.7% of the evaluated statewise-Oracle value; the K=4 topology portfolio retains 99.1%.",
+      "identifiers": [
+        "SemanticScholar:c7b5c127c33548f5ad3dd1b84e26fdd9d9f430b3"
+      ],
+      "semantic_scholar_id": "c7b5c127c33548f5ad3dd1b84e26fdd9d9f430b3",
+      "canonical_id": "arXiv:2612.18604",
+      "arxiv_id": "2612.18604",
+      "authors": [
+        "Chang Han",
+        "Yi-Jie Hu",
+        "Wen-Han Yu",
+        "Song-Tao Guo",
+        "Zi-Yu Cheng",
+        "Jing-Ling Liu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Treecode Attention: Multipole Far-Field Approximations for Sub-Linear Long-Context LLM Decoding on GPUs",
+      "source_url": "https://arxiv.org/abs/2612.18616",
+      "year": 2026,
+      "published": "2026-12-11",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Long-context LLM decoding is memory-bandwidth bound: each token streams the full KV cache from GPU memory at arithmetic intensity bounded by the GQA ratio G in {4, 7}, far below compute ridge points. Sparse KV methods discard unselected tokens, degrading perplexity and fidelity on diffuse or long-range contexts below 15-20% budgets. Inspired by Barnes-Hut treecodes and N-body multipole expansions, we introduce BIRCH-TC, a training-free, 100% GPU-resident treecode for KV attention replacing hard eviction with continuous, query-adaptive four-tier evaluation: exact sinks/recent tokens, exact critical-leaf particle-to-particle (P2P), rank-r spectral quadrupole (p = 2) far-field corrections (M2P) via Stein's identity, and monopole (p = 0) approximations on negligible clusters. Evaluating N KV sources against G<<N queries (d = 128) favors metric-clustered treecodes (P2M + M2P + P2P over BIRCH balls) over spatial octrees or Fast Multipole (M2L) methods. We co-design (i) a zero-padding CSR-packed SoA layout with five CUDA-Graph-safe fused Triton kernels (64-wide Tensor Core tiles, zero host sync) and (ii) a 100% GPU multiblock BIRCH builder/flusher (2.53 us/tok) via matrix-free Cholesky-QR subspace iteration. On RTX 5090, our kernel reaches 1,760 GB/s (98.2% GDDR7 peak) and 7.37x speedup over cuDNN SDPA at 256k context (1.93x-2.00x on untuned H100 NVL). Across Qwen2.5-7B (128k, YaRN) and Llama-3.1-8B (64k RTX 5090; 128k H100 NVL), BIRCH-TC achieves 1.45x end-to-end speedup and 3/3 needle retrieval at 8.4%-8.6% KV bytes (11.6x-11.9x compression, 0.5% P2P tokens). On 128k Llama-3.1-8B, +1.0%-1.2% far-field bytes cuts KL divergence vs. hard pruning by 14.0x-25.6x on RULER (KL = 0.0031 at 8.6% B, 99% Top-1; KL = 0.0007 at 19.5% B, 100% Top-1), avoids a +1.39 PPL collapse on 128k prose (Moby Dick: 12.468 vs. 12.491 exact at 10.2% B), and beats Quest by 5.5x-33x in KL.",
+      "identifiers": [
+        "SemanticScholar:4bd2706b4fae12d9eb11ada3aabd2d10dc5db853"
+      ],
+      "semantic_scholar_id": "4bd2706b4fae12d9eb11ada3aabd2d10dc5db853",
+      "canonical_id": "arXiv:2612.18616",
+      "arxiv_id": "2612.18616",
+      "authors": [
+        "Bérenger Bramas",
+        "Clément Flint"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 3,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2612.17590",
+      "identity_tokens": [
+        "id:SemanticScholar:069ac674cb3693a1a5336e4ff08fc5c32293f00a",
+        "id:arXiv:2612.17590",
+        "title:brace distortionbudgeted kvcache communication and repair for efficient multiagent llm serving",
+        "url:https://arxiv.org/abs/2612.17590"
+      ],
+      "record": {
+        "title": "BRACE: Distortion-Budgeted KV-Cache Communication and Repair for Efficient Multi-Agent LLM Serving",
+        "source_url": "https://arxiv.org/abs/2612.17590",
+        "year": 2026,
+        "published": "2026-12-10",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Multi-agent LLMs repeatedly prefill messages whose KV caches their senders have already computed. Reusing those caches unchanged saves work but can change a receiver's answer under a different context. We present BRACE, built on a read-level distortion model that measures normalized, attention-weighted value error under cross-context KV reuse. We validate the model against executed repairs. Offline, BRACE trains a token scorer from sender-side statistics and fits a read-specific distortion predictor using context signatures and repair profiles. At runtime, it uses these estimates to choose text transfer or selective KV repair for each message read, minimizing estimated communication and recomputation cost under per-read and average predicted-distortion limits. In a Llama-3.1-8B debate, repairing only 10% of message tokens achieves 77.3% accuracy versus 77.7% with text prefill. In a loaded A100 prefill pool with the same model, BRACE raises peak SLO goodput by 1.73x against prefix-cached text and reduces p95 time to first token from 341 to 117 ms at 18.7 offered requests/s, a 66% reduction.",
+        "identifiers": [
+          "SemanticScholar:069ac674cb3693a1a5336e4ff08fc5c32293f00a"
+        ],
+        "semantic_scholar_id": "069ac674cb3693a1a5336e4ff08fc5c32293f00a",
+        "canonical_id": "arXiv:2612.17590",
+        "arxiv_id": "2612.17590",
+        "authors": [
+          "Xiang-Chen Li",
+          "Fa-Long Fan",
+          "Saeid Ghafouri",
+          "Farhana Amin",
+          "Mona Moghadampanah",
+          "Harpreet S. Dhillon",
+          "Dimitrios S. Nikolopoulos"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 4,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.17776",
+      "identity_tokens": [
+        "id:SemanticScholar:5b35cc697e0a84972d4c5d5f2c3d218d825ab385",
+        "id:arXiv:2612.17776",
+        "title:premix towards optimal caching for hybrid llm serving",
+        "url:https://arxiv.org/abs/2612.17776"
+      ],
+      "record": {
+        "title": "Premix: Towards Optimal Caching for Hybrid LLM Serving",
+        "source_url": "https://arxiv.org/abs/2612.17776",
+        "year": 2026,
+        "published": "2026-12-10",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Prefix caching is essential for serving agentic workloads, yet it remains inefficient for hybrid LLMs, which combine standard attention with linear or sliding-window attention. Reusing a prefix requires the caches of all layers, but existing serving systems manage the key-value (KV) cache and the recurrent state separately, so much of their memory holds data that no request can reuse. Co-scheduling the two is fundamentally harder than managing a single KV cache, because the value of each cached object depends on which other objects are cached. We present Premix, a serving system that co-schedules all caches of a hybrid LLM on RadixGraph to serve agentic workloads efficiently. RadixGraph models the dependencies among different caches and the cost of recovering each of them, which enables provably near-optimal cache eviction. Premix further extends RadixGraph to tiered memory, request scheduling, and data-parallel replicas, closing the gaps between this theory. On three hybrid LLMs and realistic agentic workloads, Premix achieves 2.8--7.1$\\times$ higher throughput, 1.9--2.0$\\times$ lower mean time-to-first-token (TTFT), and 2.2--3.5$\\times$ lower P99 TTFT on average than state-of-the-art LLM serving systems. In terms of cache miss penalty, it closes 59--99\\% of the gap between vLLM and an offline optimal cache.",
+        "identifiers": [
+          "SemanticScholar:5b35cc697e0a84972d4c5d5f2c3d218d825ab385"
+        ],
+        "semantic_scholar_id": "5b35cc697e0a84972d4c5d5f2c3d218d825ab385",
+        "canonical_id": "arXiv:2612.17776",
+        "arxiv_id": "2612.17776",
+        "authors": [
+          "Yi Pan",
+          "Yi-Bo Wu",
+          "Kan Zhu",
+          "Zi-Ming Mao",
+          "Shu Liu",
+          "Han-Fei Yu",
+          "Yi-Yu Liu",
+          "William X. Zheng",
+          "Zi-Yun Chen",
+          "Xing-Yang Li",
+          "Hong-Tao Zhang",
+          "Yi-Chuan Wang",
+          "Yi-Bo Peng",
+          "Kun-Jun Li",
+          "Baris Kasikci",
+          "I. Stoica"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 4,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.17856",
+      "identity_tokens": [
+        "id:SemanticScholar:c857847e9b057773a98bfcb268c0342a1d54d44e",
+        "id:arXiv:2612.17856",
+        "title:qwen435ba3b on one h100 a deploymentcentric analysis of a hybrid linearsparseattention mixtureofexperts model",
+        "url:https://arxiv.org/abs/2612.17856"
+      ],
+      "record": {
+        "title": "Qwen4-35B-A3B on One H100: A Deployment-Centric Analysis of a Hybrid Linear/Sparse-Attention Mixture-of-Experts Model",
+        "source_url": "https://arxiv.org/abs/2612.17856",
+        "year": 2026,
+        "published": "2026-12-11",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Qwen4-35B-A3B combines Gated DeltaNet linear attention, sparse attention, a 256-expert mixture of experts, a 20.5 GB n-gram embedding table and a built-in multi-token-prediction (MTP) head. We measure what this design means for serving the model on one NVIDIA H100 NVL. We compare vLLM, SGLang, TokenSpeed and llama.cpp, each with MTP on and off, on fixed-length and conversational workloads at concurrency 1-64 with three repeats per cell, ablate the vLLM configuration one setting at a time, sweep the prompt length up to 256K tokens, and record memory, GPU power and energy. With the n-gram table in host memory the GPU holds 39.7 GB of weights; whether memory or an engine's admission limit bounds concurrency depends on the engine and the prompt length. vLLM with MTP is the fastest engine for a single user (355 output tokens/s on conversational prompts) and reaches 4,050 tokens/s at 64 concurrent requests. MTP raises single-user speed by 15-88% on vLLM, SGLang and TokenSpeed but not on llama.cpp, and under load it helps on the conversational workload while lowering throughput on the fixed-length one; the recipe's default of three draft tokens was not faster than two in any cell we measured. KV-cache precision (NVFP4, FP8 or BF16) changes vLLM decode throughput by only a few percent, but NVFP4 prefill is 5-9% slower than FP8, and the NVFP4 pool holds 2.1 times as many tokens as BF16. Prefix caching raises throughput 2.5-fold on a shared-prefix workload at 64 concurrent requests, and single-request decode speed stays flat up to 256K-token prompts. At high concurrency the GPU sits at its 400 W power cap, and energy falls to 27 Wh per million output tokens. Every number is regenerated from logged runs by scripts that, with the harness and raw logs, are available at https://github.com/divakar-yadav/qwen4-h100-serving.",
+        "identifiers": [
+          "SemanticScholar:c857847e9b057773a98bfcb268c0342a1d54d44e"
+        ],
+        "semantic_scholar_id": "c857847e9b057773a98bfcb268c0342a1d54d44e",
+        "canonical_id": "arXiv:2612.17856",
+        "arxiv_id": "2612.17856",
+        "authors": [
+          "Divakar Yadav",
+          "Deepak Kumar",
+          "Tian Zhao"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 3,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.18018",
+      "identity_tokens": [
+        "id:SemanticScholar:0fd37b62cb6bf1378145769313c788f112a68b2d",
+        "id:arXiv:2612.18018",
+        "title:no more engine support required turning any pytorch model into fast llm inference",
+        "url:https://arxiv.org/abs/2612.18018"
+      ],
+      "record": {
+        "title": "No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference",
+        "source_url": "https://arxiv.org/abs/2612.18018",
+        "year": 2026,
+        "published": "2026-12-11",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Efficient inference is essential to both developing and deploying large language models (LLMs). However, existing inference engines rely on model-specific implementations that struggle to keep pace with rapidly evolving model architectures, leaving many models without efficient inference support even when their definitions and trained weights are available. This calls for ad hoc inference: the ability to run efficient inference on demand without developing a dedicated inference implementation for each model. We present InferGen, a compiler and runtime for model-agnostic ad hoc inference. By analyzing operator semantics and dependencies, InferGen automatically transforms the forward computation used for training into incremental execution, derives state management semantics, and lowers the resulting program to existing inference engines including vLLM, SGLang, and HuggingFace Transformers, as well as a standalone native runtime. InferGen requires no modifications to the original model implementation. Across nine diverse models, InferGen generates efficient inference implementations in under 30 seconds. For models without native engine support, InferGen improves throughput by up to 789.1x over compiled full-prefix execution. For models already supported by vLLM, InferGen achieves 1.00x native vLLM throughput on geometric average; the same compiled plans also transfer to SGLang and Transformers, tracking native Qwen3-8B within 1% and reaching 1.09x-1.18x native SGLang throughput on hybrid LFM2-2.6B.",
+        "identifiers": [
+          "SemanticScholar:0fd37b62cb6bf1378145769313c788f112a68b2d"
+        ],
+        "semantic_scholar_id": "0fd37b62cb6bf1378145769313c788f112a68b2d",
+        "canonical_id": "arXiv:2612.18018",
+        "arxiv_id": "2612.18018",
+        "authors": [
+          "Ting Sun",
+          "Yi-Xuan Qiu",
+          "Yan-Ru Li",
+          "Qu-Zhe Huang",
+          "Miao-Lei Zhang",
+          "Guang-Rong He",
+          "Xu-Peng Miao",
+          "ChonLam Lao"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 3,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.18060",
+      "identity_tokens": [
+        "id:SemanticScholar:8bdbce12523f17150db542009ee4497b2da63e71",
+        "id:arXiv:2612.18060",
+        "title:downshift workloadadaptive llm serving with dynamic kv precision",
+        "url:https://arxiv.org/abs/2612.18060"
+      ],
+      "record": {
+        "title": "Downshift: Workload-Adaptive LLM Serving with Dynamic KV Precision",
+        "source_url": "https://arxiv.org/abs/2612.18060",
+        "year": 2026,
+        "published": "2026-12-11",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "LLM serving engines batch requests on a GPU and cache each request's attention keys and values (KV) so later decode steps can reuse them. Bursty arrivals and unpredictable generation lengths can fill the KV cache midway through decoding, even when the requests fit at admission. Today's engines cannot adapt the KV cache to such a burst. They fix one KV datatype for the whole engine at startup and specialize their decode kernels and CUDA graphs to it, so they can absorb a burst only by preempting running requests, which stalls them. A fixed low-precision cache avoids some preemptions, but it lowers output quality even at light load and can still exceed the decode latency limit due to high arithmetic intensity. We argue that an LLM serving engine should treat the KV datatype as a system primitive that it can change for running requests. We present Downshift, which adapts the KV precision of running requests to memory pressure and decode latency. Its nested INT8 format frees memory blocks in place by dropping low-order bits within one decode step, and its mixed-precision attention kernel keeps decoding the whole batch under the same CUDA graph. As pressure subsides, Downshift writes new KV pages at higher precision. Optional deferred verification uses spare compute to check provisional tokens against the INT8 base. We implement Downshift on vLLM 0.26. Across five models and three workloads on RTX PRO 6000, H100 and H200, Downshift reduces the latency service-level objective (SLO) miss rate by 54% and 89% compared to static FP8 KV and BF16 KV, respectively. On the agentic workload with Qwen3-8B, Downshift cuts the SLO miss rate from 27% with FP8 offloading to 1% under the same host-memory budget. With alternating bursts and light load, Downshift with deferred verification preserves INT8 outputs while meeting the SLO for 99.6% of requests.",
+        "identifiers": [
+          "SemanticScholar:8bdbce12523f17150db542009ee4497b2da63e71"
+        ],
+        "semantic_scholar_id": "8bdbce12523f17150db542009ee4497b2da63e71",
+        "canonical_id": "arXiv:2612.18060",
+        "arxiv_id": "2612.18060",
+        "authors": [
+          "Tian-Le Zhou",
+          "Yang Zhang",
+          "Tian-Yu Wu",
+          "Zhuo-Han Wang",
+          "William Nixon",
+          "Zhao-Yuan Su",
+          "Jun-Cheng Yang"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 3,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.18073",
+      "identity_tokens": [
+        "id:SemanticScholar:02eb0772600b8b0ca4f6913718db23c9c027dc05",
+        "id:arXiv:2612.18073",
+        "title:pivotdraft redrafting beyond the first tree in speculative decoding",
+        "url:https://arxiv.org/abs/2612.18073"
+      ],
+      "record": {
+        "title": "PivotDraft: Redrafting Beyond the First Tree in Speculative Decoding",
+        "source_url": "https://arxiv.org/abs/2612.18073",
+        "year": 2026,
+        "published": "2026-12-11",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Under a fixed verification budget, tree-based speculative decoding trades branching width against path depth, limiting the target model to one bonus token once verification reaches a leaf. Previewing a draft tree with an intermediate proxy identifies a promising path, yet pruning existing branches cannot add tokens beyond its leaves, while redrafting within the round risks duplicate prefix-cache overhead and cascading rejections from proxy errors. To address these challenges, we introduce PivotDraft, which adds a shared-cache FP8 preview-and-redraft stage before single-pass BF16 verification. Reading the target's confirmed BF16 KV cache directly, the FP8 proxy traces a provisional trunk and predicts an in-tree or off-tree endpoint, from which the parallel block drafter expands a continuation subtree. Across five datasets (HumanEval, MBPP, GSM8K, MATH-500, and Stanford Alpaca) on Qwen3-4B and Qwen3-8B under greedy decoding and temperature-one sampling, PivotDraft raises mean acceptance length to 16.75-19.57 tokens with exact token-level equivalence to the same-width BF16 reference, achieving 7.54-13.07x end-to-end speedup over BF16 autoregressive decoding and outperforming the fastest tuned direct trees by 9.28%-13.87%.",
+        "identifiers": [
+          "SemanticScholar:02eb0772600b8b0ca4f6913718db23c9c027dc05"
+        ],
+        "semantic_scholar_id": "02eb0772600b8b0ca4f6913718db23c9c027dc05",
+        "canonical_id": "arXiv:2612.18073",
+        "arxiv_id": "2612.18073",
+        "authors": [
+          "Ling-Xiao Fu",
+          "Tian-Ci Meng",
+          "Wen-Ji Wang",
+          "Hao-Yu Li",
+          "Xiao-Tong Ji",
+          "Rui Zhai",
+          "Ke Lu"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 3,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.18111",
+      "identity_tokens": [
+        "id:SemanticScholar:7271e12c11e4f65d1a4357064ca6c54a28456f9a",
+        "id:arXiv:2612.18111",
+        "title:gordian cutting the knot to upcycle transformers into positionfree longcontext hybrids",
+        "url:https://arxiv.org/abs/2612.18111"
+      ],
+      "record": {
+        "title": "Gordian: Cutting the Knot to Upcycle Transformers into Position-Free Long-Context Hybrids",
+        "source_url": "https://arxiv.org/abs/2612.18111",
+        "year": 2026,
+        "published": "2026-12-11",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Hybrid language models interleave linear-attention or state-space layers with a few softmax-attention layers. Because the recurrent layers encode token order, hybrids pretrained from scratch can drop positional encodings, but the cheap route to a hybrid, upcycling a pretrained transformer, inherits the teacher's rotary embeddings (RoPE) and their limit at the trained length. Gordian removes RoPE during upcycling, with no pretraining, once two things are right. Timing: removed late in distillation, RoPE costs 7.3 points that the model never recovers; removed on random steps early, it costs little. Memory: past the trained window the hybrid fails not in attention but in the linear layers that now carry position, which keep more history than they saw in training; a training-free memory floor and attention temperature correct this, and CARVE places the attention layers. On eight hybrids from four base models, our NoLo models stay within 3 points of their RoPE twins inside the trained window in 22 of 24 cells and match or beat them at 256k, four times the trained length, while decoding 3x faster than the dense base with 3% of its KV cache. On natively pretrained Qwen3.5, NoPE leads its RoPE twin at 2B and is level at 4B except at 128k; pretrained from scratch, it also beats RoPE. (Code and models will be released soon.)",
+        "identifiers": [
+          "SemanticScholar:7271e12c11e4f65d1a4357064ca6c54a28456f9a"
+        ],
+        "semantic_scholar_id": "7271e12c11e4f65d1a4357064ca6c54a28456f9a",
+        "canonical_id": "arXiv:2612.18111",
+        "arxiv_id": "2612.18111",
+        "authors": [
+          "Vansh Bhatia",
+          "Mehdi Rezagholizadeh",
+          "A. Jafari",
+          "Vikram Appia",
+          "Zhen-Yu Gu",
+          "Emad Barsoum"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 3,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.18160",
+      "identity_tokens": [
+        "id:SemanticScholar:2b73e8fe0849c1b11ecf16dc7f0db805f97bb226",
+        "id:arXiv:2612.18160",
+        "title:survgl dynamic distributional forecasting of remaining generation length in large language models",
+        "url:https://arxiv.org/abs/2612.18160"
+      ],
+      "record": {
+        "title": "SurvGL: Dynamic Distributional Forecasting of Remaining Generation Length in Large Language Models",
+        "source_url": "https://arxiv.org/abs/2612.18160",
+        "year": 2026,
+        "published": "2026-12-11",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Accurately predicting large language model (LLM) generation length is critical for latency-aware scheduling, memory allocation, and cost-efficient serving. However, LLM generation length is inherently stochastic and difficult to predict. Prompt-based length estimates fail to account for information revealed during generation, while point estimates cannot quantify the uncertainty associated with response length, particularly the risk of substantially longer outputs. We therefore propose SurvGL (Survival-based Generation Length distribution modeling), which uses LLM decoder hidden states to forecast the full distribution of remaining generation length. A lightweight multilayer perceptron (MLP) estimates the discrete-time hazard of end-of-sequence (EOS) emission. The survival likelihood accommodates right-censored observations from truncated or interrupted requests. We also introduce SurvGL-AR(1), which applies a first-order autoregressive update to smooth decoder hidden states across successive decoding steps. Across four LLMs, three datasets, and three decoding settings, SurvGL and SurvGL-AR(1) achieve lower step-weighted integrated Brier scores (Global-IBS) than both baselines in 31 and 30 of the 36 configurations, respectively. Their prediction heads update 128 forecasts in 0.17--0.40\\,ms per batch, with speedups of 4.1--14.8 times over the faster baseline. These results support further implementation of SurvGL for uncertainty-aware LLM serving.",
+        "identifiers": [
+          "SemanticScholar:2b73e8fe0849c1b11ecf16dc7f0db805f97bb226"
+        ],
+        "semantic_scholar_id": "2b73e8fe0849c1b11ecf16dc7f0db805f97bb226",
+        "canonical_id": "arXiv:2612.18160",
+        "arxiv_id": "2612.18160",
+        "authors": [
+          "Gan-Sen Deng",
+          "C. Xian",
+          "Lian-Bing Deng"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 3,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.18163",
+      "identity_tokens": [
+        "id:SemanticScholar:53aa8e6858b0dce505c8b92df194bc18c59fff01",
+        "id:arXiv:2612.18163",
+        "title:redrsiserve a trustworthy highefficiency and selfevolving multiagent rsi system for production llm serving",
+        "url:https://arxiv.org/abs/2612.18163"
+      ],
+      "record": {
+        "title": "RedRSI-Serve: A Trustworthy, High-Efficiency, and Self-Evolving Multi-Agent RSI System for Production LLM Serving",
+        "source_url": "https://arxiv.org/abs/2612.18163",
+        "year": 2026,
+        "published": "2026-12-11",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Deploying large language models (LLMs) across heterogeneous accelerators and diverse serving workloads demands coordinated optimization across operator kernels, computation graphs, request schedulers, and collective communication. Recent coding agents have shown strong promise in isolated operator synthesis, motivating broader recursive self-improvement for AI infrastructure (Infra RSI) across full-stack serving engines. In production deployments, however, existing Infra RSI pipelines remain fragile and slow: unconstrained agents risk out-of-bounds edits or runtime crashes, static agent setups fail to adapt or accumulate knowledge as bottlenecks shift, sequential agent--accelerator loops suffer severe mutual-waiting bubbles, and black-box engine restarts incur heavy checkpoint-reload delays. To address these limitations, we propose a dual-evolving multi-agent Infra RSI workflow---maintaining concurrent domain-specialized agent streams whose active agent selection and per-agent internal workflows both adapt and meta-evolve across runs alongside hardware-scoped experience memory---together with RedRSI-Serve, a co-designed serving optimization system. RedRSI-Serve confines all agent modifications strictly inside legitimate serving-engine layers while overlapping CPU validation and compilation behind active accelerator runs under an end-to-end lossless fidelity gate, pipelines concurrent specialist agents through a verification task scheduler, and introduces an RSI-adapted serving engine backed by persistent weight and compiled-graph caches---updating policies and kernel code live without restarts while cutting per-trial verification latency by up to 90%.",
+        "identifiers": [
+          "SemanticScholar:53aa8e6858b0dce505c8b92df194bc18c59fff01"
+        ],
+        "semantic_scholar_id": "53aa8e6858b0dce505c8b92df194bc18c59fff01",
+        "canonical_id": "arXiv:2612.18163",
+        "arxiv_id": "2612.18163",
+        "authors": [
+          "Jun-Tong Wu",
+          "Jun-Yi Chen",
+          "Yi-Fei Liu",
+          "Rong-Qian Wang",
+          "Xu-Wei Li",
+          "Hao Zeng",
+          "Jun-Bin Pan",
+          "Si-Qi Fan",
+          "Ming-Hao Li",
+          "Liu-Jie Zhang",
+          "Xian-Wei Zhao",
+          "Wei-Hang Chen"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 3,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.18227",
+      "identity_tokens": [
+        "id:SemanticScholar:39d68be3770af3a1a728c64cf70a4ec600d4b05d",
+        "id:arXiv:2612.18227",
+        "title:separating weightderived and activationdependent components of adjacentlayer kv dependencies for kv cache compression",
+        "url:https://arxiv.org/abs/2612.18227"
+      ],
+      "record": {
+        "title": "Separating Weight-Derived and Activation-Dependent Components of Adjacent-Layer KV Dependencies for KV Cache Compression",
+        "source_url": "https://arxiv.org/abs/2612.18227",
+        "year": 2026,
+        "published": "2026-12-11",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Key-value (KV) cache compression is essential for reducing the persistent memory footprint of long-context large language model inference. However, existing methods either suffer substantial quality degradation under extremely low-bit compression or rely on calibration data and predictor fitting. In this paper, we show that the exact dependency between adjacent-layer KV caches can be decomposed into a weight-derived static mapping and an activation-dependent dynamic mapping. Based on this insight, we propose PrismCache, a training-free predictive KV cache compression framework that separates these two components through the Weight-Derived Base Transform (WBT) and the Chunk-Level Correction (CLC). The WBT derives shared closed-form adjacent-layer predictors solely from model weights to capture the static component. These predictors remain fixed throughout inference. The CLC adapts WBT predictions to activation-dependent variations via a lightweight per-channel diagonal affine correction, while compressing the remaining prediction residuals to capture the dynamic component. Experiments under extremely low-bit settings show that PrismCache reduces WikiText-2 perplexity by about 17\\% and improves LongBench scores by about 11\\% on average compared with representative calibration-free baselines. Meanwhile, PrismCache achieves performance competitive with calibration-based baselines, while requiring neither calibration data nor predictor training.",
+        "identifiers": [
+          "SemanticScholar:39d68be3770af3a1a728c64cf70a4ec600d4b05d"
+        ],
+        "semantic_scholar_id": "39d68be3770af3a1a728c64cf70a4ec600d4b05d",
+        "canonical_id": "arXiv:2612.18227",
+        "arxiv_id": "2612.18227",
+        "authors": [
+          "Lixinran Tang",
+          "Wen-Xuan Zhou",
+          "Zhi-Hao Qu",
+          "Shi-Hong Hu",
+          "Bao-Liu Ye"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 3,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.18394",
+      "identity_tokens": [
+        "id:SemanticScholar:4bc5802a870b6066267d02bfa3d3d79fdd05f844",
+        "id:arXiv:2612.18394",
+        "title:tailkeep queryagnostic visual kvcache compression via spectraltail selection",
+        "url:https://arxiv.org/abs/2612.18394"
+      ],
+      "record": {
+        "title": "TailKeep: Query-Agnostic Visual KV-Cache Compression via Spectral-Tail Selection",
+        "source_url": "https://arxiv.org/abs/2612.18394",
+        "year": 2026,
+        "published": "2026-12-11",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Vision-language models encode a document page into thousands of visual tokens, whose keys and values are stored in the KV cache and attended to at every generation step. When several questions are asked about the same page, this cache has to be compressed once, before any question is known. We present TailKeep, a training-free, query-agnostic method that decides which visual tokens to keep from the cached Value vectors alone. TailKeep weights each token by its Value energy across layers and heads, and then greedily keeps the tokens whose last-layer Value descriptors add new directions, through a ridge-regularized log-determinant diversity objective. This objective is a concave function of the spectral energies of the selected descriptors, so it rewards energy added along weakly covered directions, without computing a decomposition. A block-wise Metal kernel performs the selection in 41 to 125 ms per page. On a held-out set of 100 DocVQA pages and 583 questions with Qwen2.5-VL-7B, evaluated under an analysis plan fixed in advance, TailKeep improves exact match over end-of-image attention by 8.75 and 12.35 percentage points at 75\\% and 85\\% visual-token eviction, that is, keeping 25\\% and 15\\% of the visual tokens, while the difference at 50\\% is not significant. It also outperforms an energy baseline and an image-only SnapKV-style adaptation at all three budgets. Development experiments associate these gains with retaining more of the Value spectrum. Code is available at https://github.com/gpavlid/TailKeep",
+        "identifiers": [
+          "SemanticScholar:4bc5802a870b6066267d02bfa3d3d79fdd05f844"
+        ],
+        "semantic_scholar_id": "4bc5802a870b6066267d02bfa3d3d79fdd05f844",
+        "canonical_id": "arXiv:2612.18394",
+        "arxiv_id": "2612.18394",
+        "authors": [
+          "G. Pavlidis",
+          "V. Arampatzakis",
+          "V. Sevetlidis"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 3,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.18491",
+      "identity_tokens": [
+        "id:SemanticScholar:83a67b16fd12747e6d61c436aae2b0293b70675f",
+        "id:arXiv:2612.18491",
+        "title:elements to blocks extending riscv vector memory operations for efficient indexedblock accesses",
+        "url:https://arxiv.org/abs/2612.18491"
+      ],
+      "record": {
+        "title": "Elements to Blocks: Extending RISC-V Vector Memory Operations for Efficient Indexed-Block Accesses",
+        "source_url": "https://arxiv.org/abs/2612.18491",
+        "year": 2026,
+        "published": "2026-12-11",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Indexed-block accesses, where each index identifies a contiguous sequence of elements in memory rather than a single element, arise in data-intensive workloads such as graph processing and LLM inference employing contextual sparsity and vector quantization. Efficient support for this access pattern requires block-granular indexed addressing with contiguous transfers across configurable block lengths. However, memory operations in vector ISAs, including Arm SVE, Intel AVX2, and RVV, are not tailored to this access pattern: existing element-wise indexed operations fail to exploit intra-block contiguity, repeated contiguous accesses incur per-block address-generation overhead, and indexed-segment operations impose restrictive segment sizes and register layouts. Leveraging RVV's extensibility, we propose indexed-block memory operations that transfer blocks of contiguous elements with configurable length between indexed memory locations and consecutive regions of a vector register group. To support the extension, we implement a block-aware vector load/store unit and compare indexed-block operations against optimized kernels that emulate the same access pattern using conventional RVV memory instructions. By sweeping block length, memory bandwidth and access latency, we identify the operating regimes in which indexed-block operations provide performance benefits and expose the microarchitectural factors that limit their gains. We integrate the extension into two open-source RVV processors spanning compact and scalable high-performance designs, and evaluate representative indexed-block workloads, achieving 1.22-8.32x speedup over optimized RVV baselines using conventional memory instructions. Implemented in TSMC 7 nm technology, the extension incurs 2.40% to 3.96% vector-unit area overhead without introducing a new critical timing path, while improving energy efficiency by 1.06-7.50x.",
+        "identifiers": [
+          "SemanticScholar:83a67b16fd12747e6d61c436aae2b0293b70675f"
+        ],
+        "semantic_scholar_id": "83a67b16fd12747e6d61c436aae2b0293b70675f",
+        "canonical_id": "arXiv:2612.18491",
+        "arxiv_id": "2612.18491",
+        "authors": [
+          "Bo-Wen Wang",
+          "Di-You Shen",
+          "Chi Zhang",
+          "A. Garofalo",
+          "L. Benini"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 3,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.18604",
+      "identity_tokens": [
+        "id:SemanticScholar:c7b5c127c33548f5ad3dd1b84e26fdd9d9f430b3",
+        "id:arXiv:2612.18604",
+        "title:how far can draft trees go establishing and approaching the throughput oracle in speculative decoding",
+        "url:https://arxiv.org/abs/2612.18604"
+      ],
+      "record": {
+        "title": "How Far Can Draft Trees Go? Establishing and Approaching the Throughput Oracle in Speculative Decoding",
+        "source_url": "https://arxiv.org/abs/2612.18604",
+        "year": 2026,
+        "published": "2026-12-11",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Speculative decoding accelerates autoregressive language models by verifying draft tokens in parallel, while tree-based variants further expose multiple candidate continuations to the target model. Existing tree-construction methods, however, optimize acceptance or expected progress without accounting for how topology affects the end-to-end latency of each decoding iteration. This objective mismatch can favor trees that accept more tokens but deliver lower actual throughput. We close this gap with a posterior statewise throughput Oracle that jointly accounts for committed progress and device-calibrated loop time. Over a finite executable proposal supertree, we formulate Oracle construction as a fractional optimization problem and solve it exactly using a mixed-integer linear representation of the latency model. To the best of our knowledge, this is the first exact offline method for selecting a throughput-optimal tree at each decoding state. However, the Oracle relies on posterior target outcomes and therefore cannot be used at deployment time. We further introduce a shared portfolio of at most K reusable tree topologies and optimize it to retain as much of the Oracle's throughput as possible. We solve the single-topology case (K=1) exactly and develop an alternating algorithm for K>1 with monotonic improvement and finite termination. Across the three-model, five-workload comparison, our method improves throughput over Native EAGLE-3 by 9.2% on average and up to 24.4%, and outperforms recent EAGLE-3-based extensions in most settings. These gains are achieved with only one frozen shared topology, which retains 91.7% of the evaluated statewise-Oracle value; the K=4 topology portfolio retains 99.1%.",
+        "identifiers": [
+          "SemanticScholar:c7b5c127c33548f5ad3dd1b84e26fdd9d9f430b3"
+        ],
+        "semantic_scholar_id": "c7b5c127c33548f5ad3dd1b84e26fdd9d9f430b3",
+        "canonical_id": "arXiv:2612.18604",
+        "arxiv_id": "2612.18604",
+        "authors": [
+          "Chang Han",
+          "Yi-Jie Hu",
+          "Wen-Han Yu",
+          "Song-Tao Guo",
+          "Zi-Yu Cheng",
+          "Jing-Ling Liu"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 3,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.18616",
+      "identity_tokens": [
+        "id:SemanticScholar:4bd2706b4fae12d9eb11ada3aabd2d10dc5db853",
+        "id:arXiv:2612.18616",
+        "title:treecode attention multipole farfield approximations for sublinear longcontext llm decoding on gpus",
+        "url:https://arxiv.org/abs/2612.18616"
+      ],
+      "record": {
+        "title": "Treecode Attention: Multipole Far-Field Approximations for Sub-Linear Long-Context LLM Decoding on GPUs",
+        "source_url": "https://arxiv.org/abs/2612.18616",
+        "year": 2026,
+        "published": "2026-12-11",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Long-context LLM decoding is memory-bandwidth bound: each token streams the full KV cache from GPU memory at arithmetic intensity bounded by the GQA ratio G in {4, 7}, far below compute ridge points. Sparse KV methods discard unselected tokens, degrading perplexity and fidelity on diffuse or long-range contexts below 15-20% budgets. Inspired by Barnes-Hut treecodes and N-body multipole expansions, we introduce BIRCH-TC, a training-free, 100% GPU-resident treecode for KV attention replacing hard eviction with continuous, query-adaptive four-tier evaluation: exact sinks/recent tokens, exact critical-leaf particle-to-particle (P2P), rank-r spectral quadrupole (p = 2) far-field corrections (M2P) via Stein's identity, and monopole (p = 0) approximations on negligible clusters. Evaluating N KV sources against G<<N queries (d = 128) favors metric-clustered treecodes (P2M + M2P + P2P over BIRCH balls) over spatial octrees or Fast Multipole (M2L) methods. We co-design (i) a zero-padding CSR-packed SoA layout with five CUDA-Graph-safe fused Triton kernels (64-wide Tensor Core tiles, zero host sync) and (ii) a 100% GPU multiblock BIRCH builder/flusher (2.53 us/tok) via matrix-free Cholesky-QR subspace iteration. On RTX 5090, our kernel reaches 1,760 GB/s (98.2% GDDR7 peak) and 7.37x speedup over cuDNN SDPA at 256k context (1.93x-2.00x on untuned H100 NVL). Across Qwen2.5-7B (128k, YaRN) and Llama-3.1-8B (64k RTX 5090; 128k H100 NVL), BIRCH-TC achieves 1.45x end-to-end speedup and 3/3 needle retrieval at 8.4%-8.6% KV bytes (11.6x-11.9x compression, 0.5% P2P tokens). On 128k Llama-3.1-8B, +1.0%-1.2% far-field bytes cuts KL divergence vs. hard pruning by 14.0x-25.6x on RULER (KL = 0.0031 at 8.6% B, 99% Top-1; KL = 0.0007 at 19.5% B, 100% Top-1), avoids a +1.39 PPL collapse on 128k prose (Moby Dick: 12.468 vs. 12.491 exact at 10.2% B), and beats Quest by 5.5x-33x in KL.",
+        "identifiers": [
+          "SemanticScholar:4bd2706b4fae12d9eb11ada3aabd2d10dc5db853"
+        ],
+        "semantic_scholar_id": "4bd2706b4fae12d9eb11ada3aabd2d10dc5db853",
+        "canonical_id": "arXiv:2612.18616",
+        "arxiv_id": "2612.18616",
+        "authors": [
+          "Bérenger Bramas",
+          "Clément Flint"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 3,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:53be61691d83e62a174c18bd6e436d0dc8ea5435bface408a1635a1d8162650a",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

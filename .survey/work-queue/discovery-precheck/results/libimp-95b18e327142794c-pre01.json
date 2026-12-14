@@ -1,0 +1,247 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-95b18e327142794c-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-95b18e327142",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2604.17198",
+    "arXiv:2607.28399"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 2,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "380337d9d73aaf16f1ec683c4a4d18f67c859ef7",
+  "raw_search_result_count": 2,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 2,
+  "provider_progress": {
+    "requested_count": 2,
+    "status_counts": {
+      "allowed": 2,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-14T17:56:22.121664+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2604.17198",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2607.28399",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Why Are GUI Agents Correct but Late? Decode on the Decision-Time Critical Path, Tested with Pre-Compiled Policy Trees",
+      "source_url": "https://arxiv.org/abs/2607.28399",
+      "year": 2026,
+      "published": "2026-07-30",
+      "venue": "arXiv.org",
+      "citation_count": 5,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Computer-use agents often fail on transient GUI events because they produce the correct action only after the relevant window has already closed. We identify the main cause as expensive autoregressive decoding on the decision-time critical path. We propose Adaptive Anticipatory Policy Trees (AAPT), which eliminates this delay without modifying the underlying model. During idle screen periods, the same frozen multimodal model constructs a bounded conditional policy tree with observable guards, pre-authorized actions, and branch-specific deadlines. The tree is sized to cover the model's own decoding latency. When an event occurs, a lightweight observer matches change-gated frames to a prepared branch and immediately executes the corresponding action without generating new text. In paired trials with pre-registered endpoints and exact McNemar tests, AAPT improves the success rate from 0.50 to 0.79 within a contested decision window ($p=1.8\\times10^{-3}$), while producing no incorrect actions. Both open-loop and predict-and-replan baselines achieve zero success because they still decode during execution. A preparation-time sweep shows that the gain emerges where the latency-based tree-sizing rule predicts, and ablations reveal three key requirements: fast observer decoding, valid tree planning, and accurate branch routing. A pre-registered oracle probe rejects our initial hypothesis and instead points to branch routing as the causal bottleneck. We further reproduce the effect on an independent general-purpose multimodal model over 126 paired trials ($p=4.9\\times10^{-13}$). On an external benchmark, AAPT matches the overall performance of a reactive baseline, although the two methods exhibit complementary strengths. Together, these results suggest that AAPT performs best when candidate actions can be enumerated in advance, whereas reactive execution remains stronger when they cannot.",
+      "identifiers": [
+        "SemanticScholar:dde223f302d8303c2eaa7a7a262597cde3ebddb3"
+      ],
+      "semantic_scholar_id": "dde223f302d8303c2eaa7a7a262597cde3ebddb3",
+      "canonical_id": "arXiv:2607.28399",
+      "arxiv_id": "2607.28399",
+      "doi": "10.48550/arXiv.2607.28399",
+      "authors": [
+        "Zi-Han Dong",
+        "Rui Qian",
+        "Ruifang Qian",
+        "Qi Zhan",
+        "Dongshen Peng",
+        "Kai-Xin Li",
+        "Yu Li"
+      ],
+      "priority": 105,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 5,
+        "citation_count": 5,
+        "total": 105,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 137,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Partitioning Unstructured Sparse Tensor Algebra for Load-Balanced Parallel Execution",
+      "source_url": "https://arxiv.org/abs/2604.17198",
+      "year": 2026,
+      "published": "2026-04-19",
+      "venue": "Proceedings of the 32nd ACM International Conference on Architectural Support for Programming Languages and Operating Systems, Volume 1",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Sparse tensor algebra is challenging to efficiently parallelize due to the irregular, data-dependent, and potentially skewed structure of sparse computation. We propose the first partitioning algorithm that provably load balances the computation of any sparse tensor algebra expression across parallel execution units. Our algorithm generalizes parallel merging algorithms to any number of operands, and to multi-dimensional, hierarchical sparse data structures. We implement our algorithm within an existing sparse tensor algebra compilation framework to automatically generate parallel sparse tensor algebra kernels that target multi-core CPUs and GPUs. We show that our generated code is competitive with hand-implemented parallelization strategies used by vendor libraries like Intel MKL and NVIDIA cuSPARSE (geo-means of 0.93-5.5×) and Taco (geo-means of 1.2-2.4×), and significantly outperforms PyTorch Sparse's general-purpose strategies on sparse tensor expressions where specialized algorithms have not been developed (geo-means of 2.0-9.1×).",
+      "identifiers": [
+        "SemanticScholar:efe3f11deccf87f1cb49c814700d22638980370e"
+      ],
+      "semantic_scholar_id": "efe3f11deccf87f1cb49c814700d22638980370e",
+      "canonical_id": "arXiv:2604.17198",
+      "arxiv_id": "2604.17198",
+      "doi": "10.1145/3845814.3850062",
+      "authors": [
+        "Atharva Chougule",
+        "Alexander J. Root",
+        "Rubens Lacouture",
+        "Bobby Yan",
+        "Rohan Yadav",
+        "Fredrik Kjolstad"
+      ],
+      "priority": 102,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 102,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 239,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2607.28399",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2607.28399",
+        "id:SemanticScholar:dde223f302d8303c2eaa7a7a262597cde3ebddb3",
+        "id:arXiv:2607.28399",
+        "title:why are gui agents correct but late decode on the decisiontime critical path tested with precompiled policy trees",
+        "url:https://arxiv.org/abs/2607.28399"
+      ],
+      "record": {
+        "title": "Why Are GUI Agents Correct but Late? Decode on the Decision-Time Critical Path, Tested with Pre-Compiled Policy Trees",
+        "source_url": "https://arxiv.org/abs/2607.28399",
+        "year": 2026,
+        "published": "2026-07-30",
+        "venue": "arXiv.org",
+        "citation_count": 5,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Computer-use agents often fail on transient GUI events because they produce the correct action only after the relevant window has already closed. We identify the main cause as expensive autoregressive decoding on the decision-time critical path. We propose Adaptive Anticipatory Policy Trees (AAPT), which eliminates this delay without modifying the underlying model. During idle screen periods, the same frozen multimodal model constructs a bounded conditional policy tree with observable guards, pre-authorized actions, and branch-specific deadlines. The tree is sized to cover the model's own decoding latency. When an event occurs, a lightweight observer matches change-gated frames to a prepared branch and immediately executes the corresponding action without generating new text. In paired trials with pre-registered endpoints and exact McNemar tests, AAPT improves the success rate from 0.50 to 0.79 within a contested decision window ($p=1.8\\times10^{-3}$), while producing no incorrect actions. Both open-loop and predict-and-replan baselines achieve zero success because they still decode during execution. A preparation-time sweep shows that the gain emerges where the latency-based tree-sizing rule predicts, and ablations reveal three key requirements: fast observer decoding, valid tree planning, and accurate branch routing. A pre-registered oracle probe rejects our initial hypothesis and instead points to branch routing as the causal bottleneck. We further reproduce the effect on an independent general-purpose multimodal model over 126 paired trials ($p=4.9\\times10^{-13}$). On an external benchmark, AAPT matches the overall performance of a reactive baseline, although the two methods exhibit complementary strengths. Together, these results suggest that AAPT performs best when candidate actions can be enumerated in advance, whereas reactive execution remains stronger when they cannot.",
+        "identifiers": [
+          "SemanticScholar:dde223f302d8303c2eaa7a7a262597cde3ebddb3"
+        ],
+        "semantic_scholar_id": "dde223f302d8303c2eaa7a7a262597cde3ebddb3",
+        "canonical_id": "arXiv:2607.28399",
+        "arxiv_id": "2607.28399",
+        "doi": "10.48550/arXiv.2607.28399",
+        "authors": [
+          "Zi-Han Dong",
+          "Rui Qian",
+          "Ruifang Qian",
+          "Qi Zhan",
+          "Dongshen Peng",
+          "Kai-Xin Li",
+          "Yu Li"
+        ],
+        "priority": 105,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 5,
+          "citation_count": 5,
+          "total": 105,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 137,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2604.17198",
+      "identity_tokens": [
+        "id:DOI:10.1145/3845814.3850062",
+        "id:SemanticScholar:efe3f11deccf87f1cb49c814700d22638980370e",
+        "id:arXiv:2604.17198",
+        "title:partitioning unstructured sparse tensor algebra for loadbalanced parallel execution",
+        "url:https://arxiv.org/abs/2604.17198"
+      ],
+      "record": {
+        "title": "Partitioning Unstructured Sparse Tensor Algebra for Load-Balanced Parallel Execution",
+        "source_url": "https://arxiv.org/abs/2604.17198",
+        "year": 2026,
+        "published": "2026-04-19",
+        "venue": "Proceedings of the 32nd ACM International Conference on Architectural Support for Programming Languages and Operating Systems, Volume 1",
+        "citation_count": 2,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Sparse tensor algebra is challenging to efficiently parallelize due to the irregular, data-dependent, and potentially skewed structure of sparse computation. We propose the first partitioning algorithm that provably load balances the computation of any sparse tensor algebra expression across parallel execution units. Our algorithm generalizes parallel merging algorithms to any number of operands, and to multi-dimensional, hierarchical sparse data structures. We implement our algorithm within an existing sparse tensor algebra compilation framework to automatically generate parallel sparse tensor algebra kernels that target multi-core CPUs and GPUs. We show that our generated code is competitive with hand-implemented parallelization strategies used by vendor libraries like Intel MKL and NVIDIA cuSPARSE (geo-means of 0.93-5.5×) and Taco (geo-means of 1.2-2.4×), and significantly outperforms PyTorch Sparse's general-purpose strategies on sparse tensor expressions where specialized algorithms have not been developed (geo-means of 2.0-9.1×).",
+        "identifiers": [
+          "SemanticScholar:efe3f11deccf87f1cb49c814700d22638980370e"
+        ],
+        "semantic_scholar_id": "efe3f11deccf87f1cb49c814700d22638980370e",
+        "canonical_id": "arXiv:2604.17198",
+        "arxiv_id": "2604.17198",
+        "doi": "10.1145/3845814.3850062",
+        "authors": [
+          "Atharva Chougule",
+          "Alexander J. Root",
+          "Rubens Lacouture",
+          "Bobby Yan",
+          "Rohan Yadav",
+          "Fredrik Kjolstad"
+        ],
+        "priority": 102,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 2,
+          "citation_count": 2,
+          "total": 102,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 239,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:767ee056a4de809b8fa36a6cb88ef50b58d97f107f00eb69d64996d9516e504d",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
