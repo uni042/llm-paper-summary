@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-12-14 23:35:16 JST**
+> 自動生成: **2026-12-14 23:44:51 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -11,11 +11,11 @@
 
 | 指標 | 現在値 |
 |---|---:|
-| 収録候補論文数 | **2181** |
-| 未claim Research job | **2181** |
-| 直近24hのResearch処理完了 | **144** |
-| 最終Research処理完了 | **12-14 21:04:05 JST** |
-| 最終Discovery探索完了 | **12-14 23:33:04 JST** |
+| 収録候補論文数 | **2179** |
+| 未claim Research job | **2179** |
+| 直近24hのResearch処理完了 | **146** |
+| 最終Research処理完了 | **12-14 23:31:56 JST** |
+| 最終Discovery探索完了 | **12-14 23:36:55 JST** |
 | 整合性異常 | **0** |
 
 ## 16KB未満論文サマリーの再監査
@@ -41,9 +41,9 @@
 
 | 指標 | 件数 |
 |---|---:|
-| canonical_id確認済みの一意な候補論文 | **2181** |
+| canonical_id確認済みの一意な候補論文 | **2179** |
 | canonical_idなしの候補Research job | **0** |
-| 非終端Research job合計 | **2181** |
+| 非終端Research job合計 | **2179** |
 
 `canonical_id` がないjobは同一論文か別論文かを直接証明できないため、候補論文数へ推定加算しません。
 
@@ -54,10 +54,10 @@
 | 探索候補総数 | **160029** |
 | 処理済み | **63579** |
 | 未処理Discovery候補 | **96450** |
-| 収録済み | **6576** |
-| Research / Audit候補へ昇格済み | **127** |
+| 収録済み | **6578** |
+| Research / Audit候補へ昇格済み | **120** |
 | 無関係として除外 | **40858** |
-| 微妙として除外 | **16018** |
+| 微妙として除外 | **16023** |
 
 ### 探索候補の事前フィルタリング（可逆）
 
@@ -89,7 +89,7 @@
 
 - 消化率: **39.7%**
 - 現在の生在庫: 後方references **66565件** / 前方引用 **31373件**。後方候補を優先し、前方プールは後方プールに存在する同一identityを保持しません。
-- 前方・後方を統合してidentity重複を除いた未処理面は **97156件**。そこから既にResearch / Audit候補へ昇格したidentityを除いた値が上表の未処理Discovery候補です。
+- 前方・後方を統合してidentity重複を除いた未処理面は **97149件**。そこから既にResearch / Audit候補へ昇格したidentityを除いた値が上表の未処理Discovery候補です。
 - 処理済み = 収録済み + Research / Audit候補へ昇格済み + 無関係 + 微妙。前方引用・後方referencesの出自は区別せず、DOI/arXiv/title aliasを統合して数えます。
 - STATUS生成時にpaper実体、Research/Audit job、relevance台帳、現在の前方/後方候補からゼロベースで再計算します。
 
@@ -116,7 +116,7 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **12-14 20:04:07 JST（3時間31分前）** |
+| 最終maintenance完了 | **12-14 20:04:07 JST（3時間40分前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |
@@ -136,19 +136,19 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | 指標 | 現在値 |
 |---|---:|
-| 直近6hのResearch完了 | **15** |
-| 直近6hのDiscovery run | **13** |
-| 直近6hのDiscovery本文確認・分類 | **13** |
-| 最終Research完了 | **12-14 21:04:05 JST** |
-| 最終Discovery完了 | **12-14 23:33:04 JST** |
+| 直近6hのResearch完了 | **16** |
+| 直近6hのDiscovery run | **18** |
+| 直近6hのDiscovery本文確認・分類 | **18** |
+| 最終Research完了 | **12-14 23:31:56 JST** |
+| 最終Discovery完了 | **12-14 23:36:55 JST** |
 
 ### 最新Library-first run
 
-- Research: **12-14 21:04:05 JST** / worker — / run muse-20261214-rM / 成果 **4件**
-  - evidence: .survey/import-inbox/results/research/0000-59f30fafd0a8-q-dm-an-efficient-low-bit-quantized-diffusion-model.json
-- Discovery: **12-14 23:33:04 JST** / worker muse / run muse-20261214-rN2-disc-o140
+- Research: **12-14 23:31:56 JST** / worker — / run muse-20261214-rN1 / 成果 **2件**
+  - evidence: .survey/import-inbox/results/research/2026-3ed3adea8daf-efficient-vlm-inference-system-with-lora-adapters-at-the-edge.json
+- Discovery: **12-14 23:36:55 JST** / worker muse / run muse-20261214-rN1-disc-o135
   - 本文確認・分類 **1件** / accept **0件** / unrelated+borderline **1件**
-  - evidence: .survey/import-inbox/results/discovery/discovery-20261214-2335-muse-rN2-o140.json
+  - evidence: .survey/import-inbox/results/discovery/discovery-20261214-2335-muse-rN1-o135.json
 
 ### Codex探索成果の反映状況
 
@@ -288,7 +288,7 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | status | 件数 |
 |---|---:|
-| ready | **2181** |
+| ready | **2179** |
 
 ### 候補の重複・識別情報欠損
 
@@ -308,7 +308,7 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | 指標 | 件数 |
 |---|---:|
-| inference/training/survey配下の論文Markdown実体 | **6584** |
+| inference/training/survey配下の論文Markdown実体 | **6586** |
 
 ### immutable submissionの未照合
 
