@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（1066本）
+## 自動生成の論文一覧（1068本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -3120,6 +3120,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   生成過程を隠れ表現のマルコフ連鎖とみなし、初期状態の価値関数だけで質問の難しさを出力生成なしに推定する手法で、MMBenchでROC-AUC 94.15を記録し、難しい質問だけに再サンプリングを回す適応推論で生成量を削減した研究。
 
+- **2025-09 · [SnipSnap: A Joint Compression Format and Dataflow Co-Optimization Framework for Efficient Sparse LLM Accelerator Design](2025-2509.17072-snipsnap-a-joint-compression-format-and-dataflow-co-optimization-framewo.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  疎LLMアクセラレータの設計空間探索に、圧縮形式の最適化を初めて本格的に組み込んだフレームワークSnipSnap。形式の階層符号化、疎性に応じた形式選択、段階的な共探索により、メモリエネルギーを平均18.24パーセント削減し、探索速度は既存フレームワーク比で最大2248.3倍になった。実チップではなく性能モデリングによる評価である。
+
 - **2025-09 · [Self-Aligned Reward: Towards Effective and Efficient Reasoners](2025-2509.05489-self-aligned-reward-towards-effective-and-efficient-reasoners.md)**  
   実装：[✓](https://github.com/amazon-science/Self-Aligned-Reward-Towards_Effective_and_Efficient_Reasoners) ・ リポジトリ内被引用：0  
   提案する自己整合報酬（Self-Aligned Reward; SAR）は、同じ回答 $a$ の困惑度を、質問 $q$ を与えた場合と与えない場合で計算する。例えばQwen3-1.7Bでは、GRPOの平均正答率53.37%、回答長762.8トークンに対して、SAR付きGRPOは54.13%、602.0トークンだった。
@@ -3522,6 +3526,10 @@
   実装：[✓](https://github.com/ziplab/LongVLM) ・ リポジトリ内被引用：19  
   LongVLMは、長時間動画を入力する視覚言語モデル（Vision-Language モデル; VLM）で、画像符号化器から出る大量の視覚トークンを短時間区間ごとに統合する。100フレームを224×224画素で符号化し、元のパッチ特徴が約25,600トークンになる設定で、10区間×30トークンと全体特徴5トークンの計305視覚トークンへまとめる。
 
+- **2024-02 · [Training-Free Long-Context Scaling of Large Language Models](2024-2402.17463-training-free-long-context-scaling-of-large-language-models.md)**  
+  実装：[✓](https://github.com/HKUNLP/ChunkLlama) ・ リポジトリ内被引用：17  
+  二重チャンク注意（Dual Chunk 注意機構、以下DCA）は、回転位置埋め込み（Rotary Position Embedding、以下RoPE）を用いた大規模言語モデルが、事前学習時より長い系列で位置関係を見失う問題に対する推論時の注意計算の変更である。最後の比較は特定の閉形式4課題の平均であり、汎用能力の94%を意味しない。
+
 - **2024-08 · [Mini-Omni: Language Models Can Hear, Talk While Thinking in Streaming](2024-2408.16725-mini-omni-language-models-can-hear-talk-while-thinking-in-streaming.md)**  
   実装：[✓](https://github.com/gpt-omni/mini-omni) ・ リポジトリ内被引用：16  
   Mini-Omniは、言語モデルの応答文を最後まで生成してから独立した音声合成器へ渡す従来の直列方式を避け、文字トークンと音声トークンを一つの自己回帰生成過程の中で並列に出力する音声対話モデルである。
@@ -3529,10 +3537,6 @@
 - **2024-04 · [JetMoE: Reaching Llama2 Performance with 0.1M Dollars](2024-2404.07413-jetmoe-reaching-llama2-performance-with-0-1m-dollars.md)**  
   実装：[✓](https://github.com/myshell-ai/JetMoE) ・ リポジトリ内被引用：16  
   JetMoE-8Bは、混合専門家モデル（Mixture of エキスパート、MoE）の条件付き計算を順伝播ネットワーク（FFN）だけでなく自己注意機構へも拡張した、総パラメータ約80億の言語モデルである。論文はLlama2-7Bとの比較で推論演算量を約70%削減できると述べるが、これは実測の生成遅延が70%減るという意味ではない。
-
-- **2024-02 · [Training-Free Long-Context Scaling of Large Language Models](2024-2402.17463-training-free-long-context-scaling-of-large-language-models.md)**  
-  実装：[✓](https://github.com/HKUNLP/ChunkLlama) ・ リポジトリ内被引用：16  
-  二重チャンク注意（Dual Chunk 注意機構、以下DCA）は、回転位置埋め込み（Rotary Position Embedding、以下RoPE）を用いた大規模言語モデルが、事前学習時より長い系列で位置関係を見失う問題に対する推論時の注意計算の変更である。最後の比較は特定の閉形式4課題の平均であり、汎用能力の94%を意味しない。
 
 - **2024-10 · [Fast Best-of-N Decoding via Speculative Rejection](2024-2410.20290-fast-best-of-n-decoding-via-speculative-rejection.md)**  
   実装：[✓](https://github.com/Zanette-Labs/SpeculativeRejection) ・ リポジトリ内被引用：14  
@@ -3554,13 +3558,13 @@
   実装：✓ ・ リポジトリ内被引用：12  
   論文はTransformer圧縮を、構造を保つ圧縮（量子化・知識蒸留）と、構造を変える圧縮（枝刈り・効率的なモデル構造）という二つの上位観点で整理する。
 
+- **2024-04 · [MixLoRA: Enhancing Large Language Models Fine-Tuning with LoRA-based Mixture of Experts](2024-2404.15159-mixlora-enhancing-large-language-models-fine-tuning-with-lora-based-mixt.md)**  
+  実装：[✓](https://github.com/TUDB-Labs/MixLoRA) ・ リポジトリ内被引用：11  
+  大規模言語モデルを多くの下流タスクへ適応させるとき、全パラメータを更新する方式は学習用メモリと計算時間が大きい。著者の概要にある「約30%のトークン計算遅延削減」は、元のMixLoRA実装に対する最適化効果を指す総括値であり、通常LoRAより30%速いという意味ではない。
+
 - **2024-01 · [APAR: LLMs Can Do Auto-Parallel Auto-Regressive Decoding](2024-2401.06761-apar-llms-can-do-auto-parallel-auto-regressive-decoding.md)**  
   実装：✓ ・ リポジトリ内被引用：11  
   各トークンの生成にはモデル重みの読み込みと注意計算が必要で、単一要求ではGPUの演算器が十分使われない一方、多数要求では注意計算とKVキャッシュ容量が制約になる。重要なのは独立した段落を別々の生成系列として同時に進めることであり、単に次の複数トークンを予測して検証する投機的復号（投機的復号）とは異なる。
-
-- **2024-04 · [MixLoRA: Enhancing Large Language Models Fine-Tuning with LoRA-based Mixture of Experts](2024-2404.15159-mixlora-enhancing-large-language-models-fine-tuning-with-lora-based-mixt.md)**  
-  実装：[✓](https://github.com/TUDB-Labs/MixLoRA) ・ リポジトリ内被引用：10  
-  大規模言語モデルを多くの下流タスクへ適応させるとき、全パラメータを更新する方式は学習用メモリと計算時間が大きい。著者の概要にある「約30%のトークン計算遅延削減」は、元のMixLoRA実装に対する最適化効果を指す総括値であり、通常LoRAより30%速いという意味ではない。
 
 - **2024-03 · [AI and Memory Wall](2024-2403.14123-ai-and-memory-wall.md)**  
   実装：✓ ・ リポジトリ内被引用：10  
@@ -3841,6 +3845,10 @@
 - **2024-06 · [UIO-LLMs: Unbiased Incremental Optimization for Long-Context LLMs](2024-2406.18173-uio-llms-unbiased-incremental-optimization-for-long-context-llms.md)**  
   実装：[✓](https://github.com/wenhaoli-xmu/UIO-LLMs) ・ リポジトリ内被引用：0  
   文脈区間を特殊トークンの活性値へ圧縮してキャッシュとして引き継ぐ長文脈化を、偏りのない増分最適化で学習し、追加パラメータ二パーセントで文脈を十万トークンまで広げた研究。
+
+- **2024-06 · [TRAWL: Tensor Reduced and Approximated Weights for Large Language Models](2024-2406.17261-trawl-tensor-reduced-and-approximated-weights-for-large-language-models.md)**  
+  実装：[✓](https://github.com/) ・ リポジトリ内被引用：0  
+  複数の重み行列をテンソルとして積み重ね、CP分解／Tucker分解でまとめて低ランク近似する学習後圧縮TRAWL。単一行列の分解では捉えられない行列間の構造を使ってノイズを除去し、追加学習なしで正解率を最大で約16ポイント改善した。ただし効果は層ごとの分解と最終層側のFC行列に集中し、全層一括では逆効果になる。推論速度やメモリの実測はない。
 
 - **2024-06 · [Retaining Key Information under High Compression Ratios: Query-Guided Compressor for LLMs](2024-2406.02376-retaining-key-information-under-high-compression-ratios-query-guided-com.md)**  
   実装：[✓](https://github.com/DeepLearnXMU/QGC) ・ リポジトリ内被引用：0  

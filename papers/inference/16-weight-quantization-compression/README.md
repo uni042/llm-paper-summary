@@ -25,7 +25,7 @@
 - [08-edge-on-device-llm-systems](../08-edge-on-device-llm-systems/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（440本）
+## 自動生成の論文一覧（441本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/16-weight-quantization-compression/)
 
@@ -1579,6 +1579,10 @@
 - **2024-09 · [Accumulator-Aware Post-Training Quantization for Large Language Models](2024-2409.17092-accumulator-aware-post-training-quantization-for-large-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   この論文が対象とするのは、量子化後の重み・活性化値を掛け合わせる演算ではなく、その積を多数足し込む累積器（accumulator）のビット幅である。
+
+- **2024-07 · [SmartQuant: CXL-based AI Model Store in Support of Runtime Configurable Weight Quantization](2024-2407.15866-smartquant-cxl-based-ai-model-store-in-support-of-runtime-configurable-w.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  CXLメモリコントローラ側で重み量子化の形式変換を行うモデルストアSmartQuant。重みをビットプレーン単位に分解して配置し、必要なビットだけを読んで低精度の重みを構成することで、ロード遅延とDRAMアクセスエネルギーを精度低下に比例して下げられるようにした。論理メモリ空間の膨張により、CXL.memへ新規コマンドを足さずにホストが形式を指定できる。
 
 - **2024-05 · [On the Way to Lossless Compression of Language Transformers: Exploring Cross-Domain Properties of Quantization](2024-ce454f0d0a1b-on-the-way-to-lossless-compression-of-language-transformers-exploring-cr.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

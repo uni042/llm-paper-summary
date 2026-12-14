@@ -16,7 +16,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 方向は異なるが、いずれも**KV cacheがdecode時のmemory容量やmemory bandwidthのボトルネックになることを直接緩和する**研究として扱う。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（815本）
+## 自動生成の論文一覧（817本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/07-kv-cache-optimization-compression/)
 
@@ -1198,6 +1198,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2026-12 · [FlashMEM: Bridging Agent Memory and Efficient LLM Inference](2026-2612.11982-flashmem-bridging-agent-memory-and-efficient-llm-inference.md)**  
   実装：[✓](https://github.com/kvcache-ai/FlashMEM) ・ リポジトリ内被引用：0  
   要約を文脈と原文への案内に徹させ詳細は出典リンクから補完検索するメモリ設計と、小さいセレクタで再計算位置を選ぶ位置非依存KV再利用を共同設計し、品質を上げながら推論コストを最大93.4パーセント削減する。
+
+- **2026-12 · [Fixed Memory, Long Context: Semantic Gravity Fields for Unmodified Language Models](2026-2612.17084-fixed-memory-long-context-semantic-gravity-fields-for-unmodified-languag.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  未改変モデルのKVキャッシュを固定サイズの場と軌道メモリで置き換える学習不要の方式。全履歴を重心へマージし位置を訓練範囲内へ写し、詳細はディスクからキーと値として想起することで、常駐約19MBのまま訓練文脈128Kのモデルで4MトークンまでRULER平均82.4を報告する。
 
 - **2026-12 · [EdgeVisor: Breaking the Optimization Deadlock in Collaborative LLM Inference across Mobile Devices](2026-2612.08632-edgevisor-breaking-the-optimization-deadlock-in-collaborative-llm-infere.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -2665,6 +2669,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
   実装：✓ ・ リポジトリ内被引用：4  
   SafeKVは、大規模言語モデル（LLM）の複数利用者向けサービングにおいて、プレフィックスのKVキャッシュを利用者間で共有する性能上の利益と、共有によるタイミング情報漏えいを両立させるシステムである。
 
+- **2025-08 · [PiKV: KV Cache Management System for Mixture of Experts](2025-2508.06526-pikv-kv-cache-management-for-mixture-of-experts.md)**  
+  実装：[✓](https://github.com/NoakLiu/PiKV) ・ リポジトリ内被引用：4  
+  混合専門家モデルのKVを専門家単位に分散し、選択・圧縮・保持判断を統合する設計。第3版本文には独立した実測評価節がない。
+
 - **2025-06 · [AnTKV: Anchor Token-Aware Sub-Bit Vector Quantization for KV Cache in Large Language Models](2025-2506.19505-antkv-anchor-token-aware-sub-bit-vector-quantization-for-kv-cache-in-lar.md)**  
   実装：✓ ・ リポジトリ内被引用：4  
   AnTKVは、TransformerのKVキャッシュを極端に低いビット幅へ圧縮したときの品質劣化を、トークンごとの誤差感度が均一ではないという観察から抑える方式である。FP16のアンカーが全体の1%でも、1bit以下の領域で大きな品質改善が報告される。
@@ -2708,10 +2716,6 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2025-09 · [Adaptive KV-Cache Compression without Manually Setting Budget](2025-2509.03136-adaptive-kv-cache-compression-without-manually-setting-budget.md)**  
   実装：✓ ・ リポジトリ内被引用：3  
   提案の核は、現在のqueryだけに高い注意を払われたキーを残すのではなく、将来の複数queryが必要としそうなキーの和集合を近似することにある。
-
-- **2025-08 · [PiKV: KV Cache Management System for Mixture of Experts](2025-2508.06526-pikv-kv-cache-management-for-mixture-of-experts.md)**  
-  実装：[✓](https://github.com/NoakLiu/PiKV) ・ リポジトリ内被引用：3  
-  混合専門家モデルのKVを専門家単位に分散し、選択・圧縮・保持判断を統合する設計。第3版本文には独立した実測評価節がない。
 
 - **2025-08 · [GraphKV: Breaking the Static Selection Paradigm with Graph-Based KV Cache Eviction](2025-2509.00388-graphkv-breaking-the-static-selection-paradigm-with-graph-based-kv-cache.md)**  
   実装：✓ ・ リポジトリ内被引用：3  
@@ -2852,6 +2856,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2025-08 · [Unifying Mixture of Experts and Multi-Head Latent Attention for Efficient Language Models](2025-2508.01261-unifying-mixture-of-experts-and-multi-head-latent-attention-for-efficien.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   Unifying Mixture of エキスパート and Multi-Head Latent 注意機構 for Efficient Language Modelsは、小型言語モデルの計算量とKVキャッシュ量を同時に抑えるため、Mixture-of-Experts（MoE）、Multi-head Latent 注意機構（MLA）…
+
+- **2025-08 · [QuickMerge++: Fast Token Merging with Autoregressive Prior](2025-2508.13204-quickmerge-fast-token-merging-with-autoregressive-prior.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  推論時にトークンを動的にマージして計算量を減らすQuickMerge++。エントロピーによる予算配分、注意ノルムによる顕著トークンの選択、質量重み付き平均によるマージ、自己回帰事前分布による整合の維持を組み合わせ、平均2.37倍の圧縮でデコード遅延を34.9パーセント、KVメモリを63.2パーセント削減した。評価は小型モデルに限られる。
 
 - **2025-07 · [EARN: Efficient Inference Acceleration for LLM-based Generative Recommendation by Register Tokens](2025-2507.00715-earn-efficient-inference-acceleration-for-llm-based-generative-recommend.md)**  
   実装：[✓](https://doi.org/10.5281/zenodo.15553291) ・ リポジトリ内被引用：0  
@@ -3103,13 +3111,13 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
   実装：✓ ・ リポジトリ内被引用：21  
   LayerKVは、長い入力を受ける言語モデルのサービングで、初回トークンまでの時間（Time to First Token、TTFT）が急増する原因を新規要求がGPU上の鍵・値（KV）キャッシュ領域を確保できず待たされることに求めたシステムである。
 
+- **2024-10 · [InfiniPot: Infinite Context Processing on Memory-Constrained LLMs](2024-2410.01518-infinipot-infinite-context-processing-on-memory-constrained-llms.md)**  
+  実装：✓ ・ リポジトリ内被引用：21  
+  InfiniPotは、長い入力をすべて読み終わってから鍵・値キャッシュ（KVキャッシュ）を削減する方式ではなく、入力を読んでいる途中から固定容量内で何度も圧縮する長文脈処理の仕組みである。Mistral系の4K固定KV予算で最大100万トークンの検索実験も行ったが、「無限長でも全情報を損失なく保持する」ことを示したわけではない。
+
 - **2024-10 · [Locret: Enhancing Eviction in Long-Context LLM Inference with Trained Retaining Heads on Consumer-Grade Devices](2024-2410.01805-locret-enhancing-eviction-in-long-context-llm-inference-with-trained-ret.md)**  
   実装：[✓](https://github.com/huangyuxiang03/Locret) ・ リポジトリ内被引用：20  
   Locretは、長文脈LLMの推論で大きくなるキー・バリューキャッシュ（KVキャッシュ）を、必要な情報だけ残して逐次削除する方式である。原著は、Phi-3-mini-128Kで最大20倍超、Llama-3.1-8B-instructで8倍超のKV圧縮を報告する。
-
-- **2024-10 · [InfiniPot: Infinite Context Processing on Memory-Constrained LLMs](2024-2410.01518-infinipot-infinite-context-processing-on-memory-constrained-llms.md)**  
-  実装：✓ ・ リポジトリ内被引用：20  
-  InfiniPotは、長い入力をすべて読み終わってから鍵・値キャッシュ（KVキャッシュ）を削減する方式ではなく、入力を読んでいる途中から固定容量内で何度も圧縮する長文脈処理の仕組みである。Mistral系の4K固定KV予算で最大100万トークンの検索実験も行ったが、「無限長でも全情報を損失なく保持する」ことを示したわけではない。
 
 - **2024-09 · [Small Language Models: Survey, Measurements, and Insights](2024-2409.15790-small-language-models-survey-measurements-and-insights.md)**  
   実装：[✓](https://github.com/UbiquitousLearning/SLM_Survey) ・ リポジトリ内被引用：20  
@@ -3254,11 +3262,11 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 ### 4年前（2023-01〜2023-12）
 
 - **2023-09 · [Efficient Streaming Language Models with Attention Sinks](2023-2309.17453-streamingllm.md)**  
-  実装：[✓](https://github.com/mit-han-lab/streaming-llm) ・ リポジトリ内被引用：976  
+  実装：[✓](https://github.com/mit-han-lab/streaming-llm) ・ リポジトリ内被引用：977  
   先頭数トークンを注意シンクとして固定保持し、直近トークンだけをローリングKVキャッシュに残すことで、再学習なしに一定メモリで400万トークン超のストリーミング生成を安定化する。
 
 - **2023-06 · [H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models](2023-2306.14048-h2o.md)**  
-  実装：[✓](https://github.com/FMInference/H2O) ・ リポジトリ内被引用：887  
+  実装：[✓](https://github.com/FMInference/H2O) ・ リポジトリ内被引用：888  
   累積注意のヘビーヒッターと最新トークンを動的保持し、20%程度のKV予算で品質を維持しながらメモリ・スループットを改善する。
 
 - **2023-05 · [GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints](2023-2305.13245-gqa.md)**  

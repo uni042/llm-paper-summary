@@ -24,7 +24,7 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
 - [02-adaptive-expert-computation-compression](../02-adaptive-expert-computation-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（96本）
+## 自動生成の論文一覧（97本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/12-moe-parallelism-communication/)
 
@@ -360,6 +360,10 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
 - **2025-12 · [RepetitionCurse: Measuring and Understanding Router Imbalance in Mixture-of-Experts LLMs under DoS Stress](2025-2512.23995-repetitioncurse-measuring-and-understanding-router-imbalance-in-mixture-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   本研究の貢献は、新しいMoEルータを学習することではなく、既存の推論実装における負荷集中の発生条件、サービス品質への波及、専門家配置の防御効果の限界を測ることである。
+
+- **2025-11 · [PipeDiT: Accelerating Diffusion Transformers in Video Generation with Task Pipelining and Model Decoupling](2025-2511.12056-pipedit-accelerating-diffusion-transformers-in-video-generation-with-tas.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  動画生成DiTの推論を、注意の通信と計算のパイプライン化（PipeSP）、拡散モデルとVAEデコーダのGPUグループ分離（DeDiVAE）、デコード側GPUによる注意の協調処理（Aco）で速くするシステムPipeDiT。オフロード依存のベースラインに対して最大4.02倍の高速化を、生成品質を変えずに達成した。
 
 - **2025-08 · [Leveraging Expert Usage to Speed up LLM Inference with Expert Parallelism](2025-bd3d059f0121-leveraging-expert-usage-to-speed-up-llm-inference-with-expert-parallelis.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

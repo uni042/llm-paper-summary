@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（387本）
+## 自動生成の論文一覧（388本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -1375,6 +1375,10 @@
 - **2025-05 · [Resource-Efficient Language Models: Quantization for Fast and Accessible Inference](2025-2505.08620-resource-efficient-language-models-quantization-for-fast-and-accessible-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   本論文は、大規模言語モデルを一般利用者の限られた計算資源で動かすための後学習量子化を解説する文献レビューである。
+
+- **2025-05 · [RanDeS: Randomized Delta Superposition for Multi-Model Compression](2025-2505.11204-randes-randomized-delta-superposition-for-multi-model-compression.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  複数モデルのデルタへランダム直交変換を掛けてから重ね合わせ、復元時の干渉を自己相殺させる多モデル圧縮RanDeS。干渉の原因を他タスクのデルタの合計として特定し、変換をシードだけで表すことで、モデル追加時の追加メモリを実質ゼロにした。個別モデルにほぼ同等の精度を保ちながら保存費用を4倍から9倍削減する。
 
 - **2025-05 · [LightRouter: Towards Efficient LLM Collaboration with Minimal Overhead](2025-2505.16221-lightrouter-towards-efficient-llm-collaboration-with-minimal-overhead.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

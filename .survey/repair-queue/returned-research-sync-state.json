@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "0f540b4fe6c0097e56d8315715b0cc829dd9ed7d",
+  "base_commit": "92e567f19b0977367939033ec9b3662cd0f4cd23",
   "last_full_scan_at": "2026-12-11T04:16:13+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -282,6 +282,7 @@
     "2024-2406.13399-velo-a-vector-database-assisted-cloud-edge-collaborative-llm-qos-optimization-framework.json",
     "2024-2406.15471-improving-large-models-with-small-models-lower-costs-and-better-performance.json",
     "2024-2406.15524-rethinking-pruning-large-language-models-benefits-and-pitfalls-of-reconstruction-error-minimization.json",
+    "2024-2406.17261-trawl-tensor-reduced-and-approximated-weights-for-large-language-models.json",
     "2024-2406.17415-layer-wise-quantization-a-pragmatic-and-effective-method-for-quantizing-llms-beyond-integer-bit-levels.json",
     "2024-2406.18002-decoding-with-limited-teacher-supervision-requires-understanding-when-to-trust-the-teacher.json",
     "2024-2406.18173-uio-llms-unbiased-incremental-optimization-for-long-context-llms.json",
@@ -290,6 +291,7 @@
     "2024-2407.02328-efficient-sparse-attention-needs-adaptive-token-release.json",
     "2024-2407.03583-loki-a-system-for-serving-ml-inference-pipelines-with-hardware-and-accur.json",
     "2024-2407.04147-an-adaptive-language-agnostic-pruning-method-for-greener-language-models-for-code.json",
+    "2024-2407.04991-the-solution-for-the-aigc-inference-performance-optimization-competition.json",
     "2024-2407.11717-turbo-informativity-driven-acceleration-plug-in-for-vision-language-large-models.json",
     "2024-2407.12070-co-designing-binarized-transformer-and-hardware-accelerator-for-efficient-end-to-end-edge-deployment.json",
     "2024-2407.14843-a-tale-of-two-scales-reconciling-horizontal-and-vertical-scaling-for-inf.json",
@@ -626,6 +628,7 @@
     "2025-2509.16686-eg-mla-embedding-gated-multi-head-latent-attention-for-scalable-and-efficient-llms.json",
     "2025-2509.17000-adaptive-overclocking-dynamic-control-of-thinking-path-length-via-real-time-reasoning-signals.json",
     "2025-2509.17072-snipsnap-a-joint-compression-format-and-dataflow-co-optimization-framework-for-e.json",
+    "2025-2509.17072-snipsnap-a-joint-compression-format-and-dataflow-co-optimization-framework-for-efficient-sparse-llm-accelerator-design.json",
     "2025-2509.17360-cortex-achieving-low-latency-cost-efficient-remote-data-access-for-llm-via-semantic-aware-knowledge-caching.json",
     "2025-2509.17428-qwha-quantization-aware-walsh-hadamard-adaptation-for-parameter-efficient-fine-tuning-on-large-language-models.json",
     "2025-2509.17486-attncomp-attention-guided-adaptive-context-compression-for-retrieval-augmented-generation.json",
@@ -713,6 +716,7 @@
     "2025-2511.11505-farskip-collective-unhobbling-blocking-communication-in-mixture-of-experts.json",
     "2025-2511.11608-why-should-the-server-do-it-all-server-light-dnn-inference.json",
     "2025-2511.11729-harli-slo-aware-co-location-of-llm-inference-and-peft-based-finetuning-on-model-as-a-service-platforms.json",
+    "2025-2511.12056-pipedit-accelerating-diffusion-transformers-in-video-generation-with-task-pipelining-and-model-decoupling.json",
     "2025-2511.12281-cmprsr-abstractive-token-level-question-agnostic-prompt-compressor.json",
     "2025-2511.12500-iris-first-class-multi-gpu-programming-experience-in-triton.json",
     "2025-2511.15390-automatic-pruning-discovery-for-large-language-models.json",
@@ -2791,9 +2795,11 @@
     "2026-2612.16214-fleetrsi-scaling-recursive-self-improvement-for-llm-serving-via-agent-gpu-disaggregation.json",
     "2026-2612.16243-kvcc-compiling-kv-cache-optimizations-into-production-inference-engines.json",
     "2026-2612.16389-trans-kv-geometry-decoupled-dual-regime-streaming-quantization-for-heterogeneous-long-context-kv-caches.json",
+    "2026-2612.16457-unison-slo-driven-bandwidth-scheduling-for-elastic-llm-serving.json",
     "2026-2612.16478-outlier-preserved-quantization-for-speculative-decoding.json",
     "2026-2612.16928-dual-column-tensor-parallelism-for-moe-inference.json",
     "2026-2612.17080-loopexit-prefill-early-exit-with-cache-sharing-for-looped-transformers.json",
+    "2026-2612.17084-fixed-memory-long-context-semantic-gravity-fields-for-unmodified-language-models.json",
     "2026-2612.17137-latency-tolerant-integration-of-high-bandwidth-flash-for-capacity-intens.json",
     "2026-2b611e85a822-layer-wise-heterogeneity-guided-heterogeneous-pruning-an-llm-compression-method.json",
     "2026-2bee00e318cb-lodar-layered-optimization-for-distributed-adaptive-llm-routing.json",
@@ -15024,10 +15030,10 @@
     },
     "arXiv:2509.17072": {
       "order": [
-        "2026-12-08T11:32:39+00:00",
-        "2025-2509.17072-snipsnap-a-joint-compression-format-and-dataflow-co-optimization-framework-for-e.json"
+        "2026-12-14T08:11:21+00:00",
+        "2025-2509.17072-snipsnap-a-joint-compression-format-and-dataflow-co-optimization-framework-for-efficient-sparse-llm-accelerator-design.json"
       ],
-      "status": "already_represented",
+      "status": "imported",
       "result": null,
       "return_count": 0
     },
@@ -65853,6 +65859,51 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2406.17261": {
+      "order": [
+        "2026-12-14T08:11:10+00:00",
+        "2024-2406.17261-trawl-tensor-reduced-and-approximated-weights-for-large-language-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2407.04991": {
+      "order": [
+        "2026-12-14T08:11:12+00:00",
+        "2024-2407.04991-the-solution-for-the-aigc-inference-performance-optimization-competition.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2511.12056": {
+      "order": [
+        "2026-12-14T08:11:22+00:00",
+        "2025-2511.12056-pipedit-accelerating-diffusion-transformers-in-video-generation-with-task-pipelining-and-model-decoupling.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.16457": {
+      "order": [
+        "2026-12-14T08:11:24+00:00",
+        "2026-2612.16457-unison-slo-driven-bandwidth-scheduling-for-elastic-llm-serving.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.17084": {
+      "order": [
+        "2026-12-14T08:11:26+00:00",
+        "2026-2612.17084-fixed-memory-long-context-semantic-gravity-fields-for-unmodified-language-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -82704,6 +82755,24 @@
     ],
     "arxiv:2612.07221": [
       "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.07221-depthpivot-moving-the-prefill-decode-boundary-in-llm-serving.md"
+    ],
+    "arxiv:2406.17261": [
+      "papers/inference/99-other-inference-systems/2024-2406.17261-trawl-tensor-reduced-and-approximated-weights-for-large-language-models.md"
+    ],
+    "arxiv:2407.04991": [
+      "papers/inference/09-kernel-runtime-compilation/2024-2407.04991-the-solution-for-the-aigc-inference-performance-optimization-competition.md"
+    ],
+    "arxiv:2509.17072": [
+      "papers/inference/99-other-inference-systems/2025-2509.17072-snipsnap-a-joint-compression-format-and-dataflow-co-optimization-framewo.md"
+    ],
+    "arxiv:2511.12056": [
+      "papers/inference/12-moe-parallelism-communication/2025-2511.12056-pipedit-accelerating-diffusion-transformers-in-video-generation-with-tas.md"
+    ],
+    "arxiv:2612.16457": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.16457-unison-slo-driven-bandwidth-scheduling-for-elastic-llm-serving.md"
+    ],
+    "arxiv:2612.17084": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2612.17084-fixed-memory-long-context-semantic-gravity-fields-for-unmodified-languag.md"
     ]
   }
 }
