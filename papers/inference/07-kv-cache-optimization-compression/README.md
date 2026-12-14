@@ -16,7 +16,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 方向は異なるが、いずれも**KV cacheがdecode時のmemory容量やmemory bandwidthのボトルネックになることを直接緩和する**研究として扱う。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（817本）
+## 自動生成の論文一覧（820本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/07-kv-cache-optimization-compression/)
 
@@ -1287,6 +1287,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
   実装：[✓](https://github.com/Ege-Cakar/State-Space-Attention) ・ リポジトリ内被引用：0  
   学習済みスコアラがチャンク単位で保持する過去表現を選び直し、捨てた情報が必要だった学習誤りをスコアラへ返す回復で学習することで、読み取り予算576トークンでも8K文脈の検索課題で全注意に数ポイント差まで迫る、推論メモリ一定の注意機構。
 
+- **2026-11 · [Specialized Large Language Models for Markovian Reasoning: Structural Cache Compression, Transition Pretraining, and Dual-Loop Transformers](2026-2611.28285-specialized-large-language-models-for-markovian-reasoning-structural-cac.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  次のステップが現在の状態だけで決まるマルコフ的推論に特化し、十分状態だけをステップ間で受け渡す3領域キャッシュ、遷移単位の事前学習、重み共有の二重ループTransformerで、KVキャッシュを推論ステップ数から切り離す設計パラダイムの提案。既存モデルでのプローブでは128ステップでKVが約97%減った。
+
 - **2026-11 · [Runway Characters: Serving a 57B Video Diffusion Transformer for Real-Time Conversation](2026-2611.05642-runway-characters-serving-a-57b-video-diffusion-transformer-for-real-tim.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   57Bの映像拡散トランスフォーマをバッチサイズ1で実時間サービングする本番報告。読み取りのたびに繰り返していたキャッシュ維持を書き込み時へ移し、オールリデュースをFP8 GEMMへ融合することで、拡散ステップを240.9ミリ秒から159.3ミリ秒（融合時147.4ミリ秒）へ短縮し、セッションあたりのGPUをローンチ時の半分にした。
@@ -1343,6 +1347,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
   実装：✓ ・ リポジトリ内被引用：0  
   最終ブロック限定のアダプタと固定した下向き射影で履歴の低ランク座標を版不変にし、KVキャッシュを閉形式で移行することで、8K履歴32セッションの公開を再プリフィル比68.98倍に速めた、エージェント向けの版整合なアダプタ公開方式。
 
+- **2026-11 · [KVUse: Reusable-KV User Memory for Efficient LLM Recommenders](2026-2611.21920-kvuse-reusable-kv-user-memory-for-efficient-llm-recommenders.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  LLM推薦のユーザープロファイルをテキストではなく再利用可能なKVとして保存し、自己蒸留で学習したLoRAライターと、転送を計算の裏に隠すKVスケジューラで、繰り返されるプロファイルのプリフィル再計算を取り除く。ランキング品質を保ったままスコアリング経路のスループットが4.0から4.5倍になった。
+
 - **2026-11 · [KVFocus: A Perturbation-Theoretic Token-Risk Score for Selective KV Cache Reuse in RAG](2026-2611.36349-kvfocus-a-perturbation-theoretic-token-risk-score-for-selective-kv-cache.md)**  
   実装：[✓](https://github.com/zhuo121/KVFocus) ・ リポジトリ内被引用：0  
   再利用KVの値のずれと後続からのアテンション量の積で再計算すべきトークンを選ぶKVFocusにより、7〜8Bモデル3種で全再計算比2.22倍の高速化とF1保持率0.82を達成したRAG向け選択的再計算の研究。
@@ -1354,6 +1362,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2026-11 · [HiPerfCC-KVCache: Accelerating Confidential LLM Serving with Hierarchical KV Caching](2026-2611.28702-hiperfcc-kvcache-accelerating-confidential-llm-serving-with-hierarchical.md)**  
   実装：[✓](https://github.com/sept-usc/HiPerfCC-KVCache) ・ リポジトリ内被引用：0  
   機密コンピューティング下の階層KV転送がドライバロックで無関係な処理を止める問題を特定し、資源寿命・バックアップ順序・補助コンテキスト復元の3調整で、H200実機で幾何平均1.74倍のスループットと平均36パーセントのTTFT削減を示したSGLangランタイム。
+
+- **2026-11 · [HeMeR: Heterogeneous Memory Reconciliation for Embodied Agents via Structured KV Reuse](2026-2611.16487-hemer-heterogeneous-memory-reconciliation-for-embodied-agents-via-struct.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  身体性エージェントの異種メモリ（宣言的・手続き・作業）を型付きチャンクとKV範囲で索引付けし、内容更新とアダプター切り替えの影響範囲だけを再計算してKVを再利用する推論フレームワーク。実世界タスクで成功率を上げながらステップあたり推論時間を2.94秒から1.87秒へ短縮した。
 
 - **2026-11 · [Gossamer: A Utility-Driven Architecture for Constant-Budget KV Cache Compression in Reasoning LLMs](2026-2611.29497-gossamer-a-utility-driven-architecture-for-constant-budget-kv-cache-comp.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -3262,11 +3274,11 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 ### 4年前（2023-01〜2023-12）
 
 - **2023-09 · [Efficient Streaming Language Models with Attention Sinks](2023-2309.17453-streamingllm.md)**  
-  実装：[✓](https://github.com/mit-han-lab/streaming-llm) ・ リポジトリ内被引用：977  
+  実装：[✓](https://github.com/mit-han-lab/streaming-llm) ・ リポジトリ内被引用：978  
   先頭数トークンを注意シンクとして固定保持し、直近トークンだけをローリングKVキャッシュに残すことで、再学習なしに一定メモリで400万トークン超のストリーミング生成を安定化する。
 
 - **2023-06 · [H2O: Heavy-Hitter Oracle for Efficient Generative Inference of Large Language Models](2023-2306.14048-h2o.md)**  
-  実装：[✓](https://github.com/FMInference/H2O) ・ リポジトリ内被引用：890  
+  実装：[✓](https://github.com/FMInference/H2O) ・ リポジトリ内被引用：891  
   累積注意のヘビーヒッターと最新トークンを動的保持し、20%程度のKV予算で品質を維持しながらメモリ・スループットを改善する。
 
 - **2023-05 · [GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints](2023-2305.13245-gqa.md)**  

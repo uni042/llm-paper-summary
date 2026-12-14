@@ -35,10 +35,15 @@
   "selection_reason": "AdapTrackは制約付きデコードがモデルの出力意図を歪める問題に対し、生成過程へバックトラッキングを導入して制約充足と元の出力分布への整合を両立させるデコード手法であり、分布がモデル分布と一致することの理論証明とAPI補完・HumanEval・MBPPでの改善をabstractで具体的に示しているため、デコード技術への直接貢献としてacceptとする。",
   "semantic_scholar_id": "2d2de4c1786a1023591d09d3240868b16ef44f7f",
   "source_url": "https://arxiv.org/abs/2510.17376",
-  "status": "ready",
+  "status": "superseded",
   "title": "AdapTrack: Constrained Decoding without Distorting LLM's Output Intent",
   "type": "research",
   "venue": "Proceedings of the 2026 IEEE/ACM 48th International Conference on Software Engineering",
   "workflow_version": 10,
-  "year": 2025
+  "year": 2025,
+  "superseded_at": "2026-12-14T08:25:21+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/19-inference-evaluation-benchmarking/2025-2510.17376-adaptrack-constrained-decoding-without-distorting-llm-s-output-intent.md",
+  "represented_canonical_id": "arXiv:2510.17376",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

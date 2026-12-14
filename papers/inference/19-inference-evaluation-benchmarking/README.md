@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（388本）
+## 自動生成の論文一覧（392本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -410,6 +410,10 @@
   実装：[✓](https://github.com/FFY0/VisionWeave) ・ リポジトリ内被引用：0  
   視覚ブロックごとに細粒度4トークンと粗粒度1トークンを学習済みルーターで織り替える弾性表現を自己蒸留で基盤モデルに植え付け、Qwen3.8-27Bで平均43.0パーセントのトークン削減と本来性能の98.9パーセント維持、SGLangで2.30倍のスループットを両立する。
 
+- **2026-10 · [Uncertainty-Aware Budget Allocation for Efficient LLM Tree Search](2026-2610.22858-uncertainty-aware-budget-allocation-for-efficient-llm-tree-search.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  LLM木探索で、兄弟行動の意味的分散から測る不確実性に応じてステップごとの展開予算を変える学習不要の配分手法。冗長な継続が多いステップでは枝刈りと予算縮小を行い、精度を保ったままトークン使用量を最大90%、遅延を最大9倍削減した。
+
 - **2026-10 · [Towards Green AI: Evaluating Energy Efficiency for Quantized LLM Inference](2026-2610.17531-towards-green-ai-evaluating-energy-efficiency-for-quantized-llm-inferenc.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   重みのみ量子化10構成のエネルギー・速度・精度・メモリを5モデル・4タスク・4種のGPUで統一実測し、融合カーネル型の8ビット量子化が最大約4倍省エネルギーであることと、長入力・短出力で利得が最大になり実行時間がエネルギーの代理指標になることを明らかにした評価論文。
@@ -513,6 +517,10 @@
 - **2026-09 · [Where Should a Document Live: Context, Representations, or Parameters?](2026-2609.17346-where-should-a-document-live-context-representations-or-parameters.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   文書知識の置き場として文脈、KV表現、パラメータを保存量を揃えて統制比較し、KV型のCartridgesが単一文書と複数文書の両方で最も正確だが忘却も伴うこと、Compactionとパラメータ型は複数文書の合成で崩れることを明らかにした比較研究。
+
+- **2026-09 · [VLA-ULAP: Interleaving Cloud VLA Calls with Ultra-Lightweight Local Action Prediction at the Edge](2026-2609.18663-vla-ulap-interleaving-cloud-vla-calls-with-ultra-lightweight-local-actio.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  高価なVLA呼び出しの合間に、エッジ上の約7.4Mパラメータの超軽量予測器ULAPの予測を挟む分割推論。VLAの内部状態を必要とせず、呼び出しを45.3から77.3%減らして成功率の95%以上を保持し、動的タスクでは遅延短縮そのものが成功率を押し上げた。
 
 - **2026-09 · [Visual Jev: Accurate and Efficient Decisions from Shared Visual Context](2026-2609.25845-visual-jev-accurate-and-efficient-decisions-from-shared-visual-context.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -845,6 +853,10 @@
 - **2026-06 · [Agentic Chain-of-Thought Steering for Efficient and Controllable LLM Reasoning](2026-2606.03965-agentic-chain-of-thought-steering-for-efficient-and-controllable-llm-rea.md)**  
   実装：[✓](https://github.com/Andree-9/ACTS) ・ リポジトリ内被引用：0  
   凍結した推論モデルの思考を、別に学習した制御エージェントが戦略と誘導句でステップごとに操舵する方式で、正解率を保ちながら思考トークンを3割から6割削り、予算による制御も可能にした。
+
+- **2026-05 · [Towards Cost-effective LLMs Routing with Batch Prompting](2026-2605.28268-towards-cost-effective-llms-routing-with-batch-prompting.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  LLMルーティング（モデル選択）とバッチプロンプティング（クエリ集約）を1つの予算制約付き決定問題として共同最適化するRoBatch。バッチ対応の代理効用モデルとParetoフロンティアを登る貪欲スケジューリングで、片方だけの最適化より良い費用対精度フロンティアを6ベンチマークで示した。
 
 - **2026-05 · [Switchcraft: AI Model Router for Agentic Tool Calling](2026-2605.07112-switchcraft-ai-model-router-for-agentic-tool-calling.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1207,6 +1219,10 @@
 - **2025-10 · [Finish First, Perfect Later: Test-Time Token-Level Cross-Validation for Diffusion Large Language Models](2025-2510.05090-finish-first-perfect-later-test-time-token-level-cross-validation-for-di.md)**  
   実装：[✓](https://github.com/Rachum-thu/tolerator) ・ リポジトリ内被引用：1  
   拡散言語モデルの確定済みトークンを直せない問題に対し、まず全体を埋めてから部分集合を再マスクして予測し直す相互検証リファインメントを後段に置く、学習不要の2段階デコードToleratorを提案し、同一計算予算で2モデル・5ベンチマークの品質改善を示した研究。
+
+- **2025-10 · [AdapTrack: Constrained Decoding without Distorting LLM's Output Intent](2025-2510.17376-adaptrack-constrained-decoding-without-distorting-llm-s-output-intent.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  制約付きデコーディングの分布歪みを、意図比率の基準で起動する後戻りで解消するAdapTrack。出力分布が制約下の条件付き分布と一致することを証明し、コード生成タスクで制約付きデコーディング比で大幅な指標改善を示した。
 
 - **2025-09 · [Motivating Next-Gen Accelerators with Flexible N:M Activation Sparsity via Benchmarking Lightweight Post-Training Sparsification Approaches](2025-2509.22166-motivating-next-gen-accelerators-with-flexible-n-m-activation-sparsity-v.md)**  
   実装：✓ ・ リポジトリ内被引用：1  

@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（1068本）
+## 自動生成の論文一覧（1070本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -3392,6 +3392,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   エージェントのサブタスク連鎖では振り分けが後続へ波及することに着目し、類似度予測・S-L距離・収束検出・サブタスク分解を階層化した振り分けで、サブタスクの約46パーセントをローカル小モデルへ逃がしてクラウド費用を19〜30パーセント削減する。
 
+- **2025-04 · [Efficient and Asymptotically Unbiased Constrained Decoding for Large Language Models](2025-2504.09135-efficient-and-asymptotically-unbiased-constrained-decoding-for-large-lan.md)**  
+  実装：[✓](https://github.com/YWolfeee/Large-Scale-Selection-for-LLMs) ・ リポジトリ内被引用：0  
+  大規模な候補集合への制約付きデコーディングを、漸近的に偏りのない動的重点サンプリングDISCと、トライを置き換えるGPU並列接頭辞検証PPVで高速化・高品質化する手法。20データセットでトライ比最大8.5倍の高速化と、品質指標の改善を両立した。
+
 - **2025-04 · [Bi-directional Model Cascading with Proxy Confidence](2025-2504.19391-bi-directional-model-cascading-with-proxy-confidence.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   モデルカスケードの回送判断を、小モデルの中間層由来の自信と、大モデルを呼ばずに自信を予測する補助モデルの双方向で決める方式を提案し、LLaMA-2 13B→70Bで同等精度の回送率を最大42.5%削減した研究。
@@ -3519,7 +3523,7 @@
   Moshiは、音声認識、テキストLLM、音声合成を順番に実行する音声対話システムを、入力音声を聞きながら出力音声を生成する全二重の音声言語モデルへ置き換える研究である。音声質問応答の零例評価では、MoshiがWeb Questions 26.6%、LLaMA Questions 62.3%、音声版TriviaQA 22.8%の正答率を示した。
 
 - **2024-11 · [XGrammar: Flexible and Efficient Structured Generation Engine for Large Language Models](2024-2411.15100-xgrammar-flexible-and-efficient-structured-generation-engine-for-large-l.md)**  
-  実装：[✓](https://github.com/mlc-ai/xgrammar) ・ リポジトリ内被引用：23  
+  実装：[✓](https://github.com/mlc-ai/xgrammar) ・ リポジトリ内被引用：24  
   構造化生成の文法チェックを高速化するため、語彙を事前検査できるトークンと実行時検査が必要なトークンに分け、前者はマスクをキャッシュし、後者は永続スタックで処理し、文法計算をGPU推論と重ねるエンジン。既存ライブラリより最大で100倍以上速く、サービング全体ではほぼゼロの追加コストになった。
 
 - **2024-04 · [LongVLM: Efficient Long Video Understanding via Large Language Models](2024-2404.03384-longvlm-efficient-long-video-understanding-via-large-language-models.md)**  
@@ -3949,6 +3953,10 @@
 - **2024-01 · [Infini-gram: Scaling Unbounded n-gram Language Models to a Trillion Tokens](2024-2401.17377-infini-gram-scaling-unbounded-n-gram-language-models-to-a-trillion-token.md)**  
   実装：[✓](https://github.com/liujch1998/infini-gram) ・ リポジトリ内被引用：0  
   従来のn-gram方式は直前の数トークンしか参照しないため、長い固有表現や定型句を扱いにくかった。
+
+- **2024-01 · [Accelerating Neural Networks for Large Language Models and Graph Processing with Silicon Photonics](2024-2401.06885-accelerating-neural-networks-for-large-language-models-and-graph-process.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  シリコンフォトニクスの光計算でTransformer推論とGNN処理を加速する2つのアクセラレータTRONとGHOSTの概要。光領域で行列積を行い中間の光電変換を避ける設計で、電子アクセラレータ比で少なくとも10.2倍のスループットと3.8倍のエネルギー効率をシミュレーションで示した。
 
 ### 4年前（2023-01〜2023-12）
 

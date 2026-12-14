@@ -5,7 +5,7 @@ Speculative decodingで1回のtarget LLM実行から複数tokenを確定し、�
 MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexpert数や重み転送量も増えやすいため、受理されそうなdraftだけを選ぶ、必要expertを先読みする、GPU常駐expertを優先する等の研究も含める。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（546本）
+## 自動生成の論文一覧（547本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/05-speculative-decoding-moe/)
 
@@ -951,6 +951,10 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
 - **2026-11 · [DMTP: A Better First Token for Block Drafting via MTP](2026-2611.37561-dmtp-a-better-first-token-for-block-drafting-via-mtp.md)**  
   実装：[✓](https://huggingface.co/Piggy12/Qwen3.6-27B-DMTP) ・ リポジトリ内被引用：0  
   ネイティブMTPに最初の1トークンだけを提案させ、その隠れ状態を残差注入した二重アンカー条件でDFlashが残りを並列予測する投機的デコードで、長文脈ワークロードの受理長をDFlash比最大28.25%、DFlash2比最大35.64%改善し、サービングスループットを最大23.75%高めた研究。
+
+- **2026-11 · [Decode Before You Hear: Speculative Listening for Chunk-Interleaved Full-Duplex Speech Language Models](2026-2611.06982-decode-before-you-hear-speculative-listening-for-chunk-interleaved-full-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  全二重音声モデルの聞き取り中の遊び時間を使い、無音を仮定して次のチャンクの出力を先にデコードし、音声到着時に検証する学習不要・無損失の投機デコード。ドラフトの95.3%が実音声と一致する性質と仮説プールにより、発話チャンクで2.6から2.8倍、ツール呼び出しで最大23.4倍の高速化を実測した。
 
 - **2026-11 · [D3D: Decoupled Diffusion Drafting for Asynchronous Speculative Decoding](2026-2611.06425-d3d-decoupled-diffusion-drafting-for-asynchronous-speculative-decoding.md)**  
   実装：[✓](https://github.com/fudan-generative-vision/D3D) ・ リポジトリ内被引用：0  

@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（205本）
+## 自動生成の論文一覧（206本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -177,6 +177,10 @@
 - **2026-11 · [Enabling Large Model Inference in Dynamic and Heterogeneous Mobile Robots by Incorporating Collaborative Inference and Model Context Protocol](2026-b9ab191b4bfd-enabling-large-model-inference-in-dynamic-and-heterogeneous-mobile-robot.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   移動ロボットとエッジサーバの協調推論をMCPで統制する枠組み。登録・ハートビートによる発見、資源量に応じたモデル大小の切替、離脱予測に基づく分割の事前複製を備え、8BモデルでTTFTを0.956秒から0.565秒へ、離脱後の復旧待ちを19.802秒から0.003秒へ短縮した実機検証。
+
+- **2026-11 · [Choosing Quantized Code LLMs by File Size and Energy per Solved Task](2026-2611.17605-choosing-quantized-code-llms-by-file-size-and-energy-per-solved-task.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  ローカル実行するコードLLMの量子化ファイルを、表示ファイルサイズの予算ごとに、解題あたりエネルギーで価格付けして選ぶ実測ガイド。大きなモデルを低精度化する経験則は実効3.16ビットの7B-q2Kでは割に合わず、2GBまでの予算ではq4KMが正しさとエネルギーの両面でフロンティアに残ることを示した。
 
 - **2026-11 · [Any-Rate: Half-Bit Multi-Precision LLM Quantization with Coded Bit-Planes](2026-2611.34402-any-rate-half-bit-multi-precision-llm-quantization-with-coded-bit-planes.md)**  
   実装：[✓](https://github.com/hoonki2002/Any-Rate) ・ リポジトリ内被引用：0  
