@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-83360290075e5321-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "DOI:10.1109/iccea69962.2026.11743642",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "DOI:10.1109/iccea69962.2026.11743642",
+    "identity_tokens": [
+      "DOI:10.1109/iccea69962.2026.11743642"
+    ],
+    "reason": "単一GPUのLLM推論でTPOTを安定させるSM単位の空間分離という推論システムへの直接貢献が見込まれるが、OpenAlexではclosed accessでOA版が存在せず、Semantic Scholarにも公開PDFがなく、arXivにも著者版が見つからなかったため、一次全文を取得できず機構と評価を確認できない。取得不可を理由にborderlineとして記録する。",
+    "first_checked_at": "2026-12-14T18:15:55+00:00",
+    "last_checked_at": "2026-12-14T18:15:55+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "SM-Level Spatial Isolation for Stable TPOT in Single-GPU LLM Inference"
+  },
+  "processed_at": "2026-12-14T18:15:55+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-83360290075e",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
