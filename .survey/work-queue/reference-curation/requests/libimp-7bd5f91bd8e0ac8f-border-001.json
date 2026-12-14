@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-7bd5f91bd8e0ac8f-border-001",
+  "operation": "mark_borderline",
+  "canonical_id": "DOI:10.1109/AIAHPC66801.2025.11290434",
+  "reason": "OpenAlexではclosed（出版社版のみ、OAロケーションなし）と判定され、Semantic ScholarでもopenAccessPdfは無く公開扱いではなかった。タイトルで著者リポジトリやプレプリントを探したが、他論文の引用として現れるだけで公開全文は見つからなかった。出力長予測によるLLM推論のスケジューリング改善という推論システムへの直接貢献が見込まれるが、一次全文を取得できず機構と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+  "title": "Prompt2Length: A Lightweight Model for Predicting Output Length in LLM Inference",
+  "identity_tokens": [
+    "DOI:10.1109/AIAHPC66801.2025.11290434",
+    "https://doi.org/10.1109/AIAHPC66801.2025.11290434"
+  ],
+  "linked_from": [],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-7bd5f91bd8e0",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}

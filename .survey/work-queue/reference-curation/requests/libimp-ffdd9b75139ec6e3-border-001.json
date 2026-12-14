@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-ffdd9b75139ec6e3-border-001",
+  "operation": "mark_borderline",
+  "canonical_id": "DOI:10.1145/3828523.3857095",
+  "reason": "OpenAlexではgold OAとしてACMの出版社PDFが示されたが、直接取得は403で拒否され、ブラウザ経由の取得も403だった。タイトルで検索しても著者版やプレプリントは見つからなかった（同名の別システムの情報のみ）。分散インスタンス間のKV対応スケジューリングという推論システムへの直接貢献が見込まれるが、一次全文を取得できず機構と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+  "title": "Axon: Asynchronous Global KV-Aware Scheduling Across Distributed Instances for Agentic Workloads",
+  "identity_tokens": [
+    "DOI:10.1145/3828523.3857095",
+    "https://doi.org/10.1145/3828523.3857095"
+  ],
+  "linked_from": [],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ffdd9b75139e",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}
