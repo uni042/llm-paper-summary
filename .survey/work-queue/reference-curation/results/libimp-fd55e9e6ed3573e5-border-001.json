@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-fd55e9e6ed3573e5-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2212.01543",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2212.01543",
+    "identity_tokens": [
+      "arXiv:2212.01543"
+    ],
+    "reason": "本論文のRoyalFlushは、自己回帰と非自己回帰を組み合わせたHybrid Regression Translationにより、同容量の自己回帰翻訳と同等のBLEUで推論を約80%高速化し、最速構成で毎秒6,000語超を達成した競技システムの報告である。デコード方式の工夫は推論高速化に通じるが、対象は小規模な翻訳専用モデルとWMT効率タスクの条件に閉じており、知識蒸留や深いエンコーダ等の工学要素も競技最適化の性格が強い。LLM推論システムへの一般化や評価がないためborderlineとする。",
+    "first_checked_at": "2026-12-14T08:16:27+00:00",
+    "last_checked_at": "2026-12-14T08:16:27+00:00",
+    "linked_from": [
+      "worker-worklist research_audit order 115 rank 72 (pool work-20261214)"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "The RoyalFlush System for the WMT 2022 Efficiency Task"
+  },
+  "processed_at": "2026-12-14T08:16:27+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-fd55e9e6ed35",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

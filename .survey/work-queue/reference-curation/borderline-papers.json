@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-14T08:07:20+00:00",
-  "record_count": 16333,
+  "updated_at": "2026-12-14T08:16:27+00:00",
+  "record_count": 16342,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -258345,6 +258345,141 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Decentralized AI: Permissionless LLM Inference on POKT Network"
+    },
+    "arXiv:2001.04686": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2001.04686",
+      "identity_tokens": [
+        "arXiv:2001.04686"
+      ],
+      "reason": "本論文は、行列ベクトル積のブロックを入力ごとに動的に無効化する動的疎性の提案であり、静的疎性より表現力を保ちながら推論時計算量を下げられることを、Quasi-RNNとLSTMの言語モデリングおよびMNISTで示す概念実証である。条件付き計算という考え方は後のMoEや動的推論に通じるが、対象は小規模な回帰型モデルで、実測の遅延改善もなく、現代のLLM推論システムへの直接の貢献や適用の議論はないためborderlineとする。",
+      "first_checked_at": "2026-12-14T08:16:22+00:00",
+      "last_checked_at": "2026-12-14T08:16:22+00:00",
+      "linked_from": [
+        "worker-worklist research_audit order 111 rank 61 (pool work-20261214)"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Block-wise Dynamic Sparseness"
+    },
+    "arXiv:2506.19030": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2506.19030",
+      "identity_tokens": [
+        "arXiv:2506.19030"
+      ],
+      "reason": "本論文はLLMサービスを無線ネットワークで配信するための実験基盤WiLLMの提案であり、主貢献は5Gスライシングの仕組み（Tree-Branch-Fruit）、アプリ層トンネリングによる端末互換性、跨層APIと計測データセットにある。LLM推論の遅延内訳の計測（上りでは推論が74〜87%、下りでは伝送が81〜86%等）は示されるが、それは無線側の資源配分を論じるための特性分析であり、推論・サービング機構そのものへの技術的貢献は薄い。ネットワーク基盤側の研究として隣接はするが、LLM推論システムのResearchとして収録する根拠は弱いためborderlineとする。",
+      "first_checked_at": "2026-12-14T08:16:25+00:00",
+      "last_checked_at": "2026-12-14T08:16:25+00:00",
+      "linked_from": [
+        "worker-worklist research_audit order 108 rank 57 (pool work-20261214)"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "WiLLM: an Open Framework for LLM Services over Wireless Systems"
+    },
+    "arXiv:2503.03070": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2503.03070",
+      "identity_tokens": [
+        "arXiv:2503.03070"
+      ],
+      "reason": "本論文は、エッジデバイス群へモデルをスライス配置したパイプライン推論において、遅延SLO違反を検出して構造化枝刈りを動的に適用し負荷均衡を回復する仕組みを提案する。実行時適応という発想は推論システムに通じるが、評価対象は視覚モデルのBioCLIPと野生動物カメラトラップのワークロードに限られ、LLM推論への適用可能性の議論もない。対象モデルの範囲が本サーベイのLLM推論システムから外れているためborderlineとする。",
+      "first_checked_at": "2026-12-14T08:16:26+00:00",
+      "last_checked_at": "2026-12-14T08:16:26+00:00",
+      "linked_from": [
+        "worker-worklist research_audit order 110 rank 60 (pool work-20261214)"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Environment-Aware Dynamic Pruning for Pipelined Edge Inference"
+    },
+    "arXiv:2511.20849": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.20849",
+      "identity_tokens": [
+        "arXiv:2511.20849"
+      ],
+      "reason": "本論文のLength-MAXは、頻度ではなく頻度×長さで語彙を選ぶトークナイザ設計であり、BPE比でトークン数を14〜18%減らし、推論遅延の12.7〜13.7%低下やKVキャッシュメモリ18%削減が報告される。ただしこれらはトークナイザ変更に伴うモデル側の性質であり、効果を得るにはモデルの再学習が前提になる。推論システムの実行時機構ではなく語彙・モデル設計の研究であるため、推論効率への波及はあっても即Researchの根拠は弱くborderlineとする。",
+      "first_checked_at": "2026-12-14T08:16:26+00:00",
+      "last_checked_at": "2026-12-14T08:16:26+00:00",
+      "linked_from": [
+        "worker-worklist research_audit order 113 rank 66 (pool work-20261214)"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Length-MAX Tokenizer for Language Models"
+    },
+    "arXiv:2503.17587": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2503.17587",
+      "identity_tokens": [
+        "arXiv:2503.17587"
+      ],
+      "reason": "本論文は、推論モデルの自己整合性（多数決）サンプリングを逐次確率比検定で早期に打ち切り、生成トークンを削減する統計的方策の提案である。トークン削減は最大で88.7%（GSM、gpt-4o-mini、mSPRT）に達し精度も同等を保つが、機構はモデル外部の停止規則にとどまり、デコードやサービングのシステム機構への変更・統合はない。推論コスト削減という目的は対象範囲に隣接するものの、貢献の実体はサンプリングの統計的設計であり、即Researchの根拠は弱いためborderlineとする。",
+      "first_checked_at": "2026-12-14T08:16:26+00:00",
+      "last_checked_at": "2026-12-14T08:16:26+00:00",
+      "linked_from": [
+        "worker-worklist research_audit order 109 rank 58 (pool work-20261214)"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "ConSol: Sequential Probability Ratio Testing to Find Consistent LLM Reasoning Paths Efficiently"
+    },
+    "arXiv:2402.16121": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2402.16121",
+      "identity_tokens": [
+        "arXiv:2402.16121"
+      ],
+      "reason": "本論文は、再パラメータ化モデルで生じる活性値の外れ値に対して、アフィン層の挿入（QPRep）とブロック跨ぎ較正（ABC）で学習後量子化の精度を保つ手法RepAPQを提案し、8ビットで約1%、6ビットで約2%の精度改善を示す。量子化は本サーベイの対象技術だが、本論文の対象モデルは畳み込みネットワークの再パラメータ化モデルに閉じており、LLMの量子化で問題になる重み・KVキャッシュ・トークン単位の外れ値といった論点とは機構が異なる。LLM推論への直接の適用や評価がないためborderlineとする。",
+      "first_checked_at": "2026-12-14T08:16:26+00:00",
+      "last_checked_at": "2026-12-14T08:16:26+00:00",
+      "linked_from": [
+        "worker-worklist research_audit order 114 rank 71 (pool work-20261214)"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Towards accurate post-training quantization for reparameterized models"
+    },
+    "arXiv:2502.10001": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2502.10001",
+      "identity_tokens": [
+        "arXiv:2502.10001"
+      ],
+      "reason": "本論文は、マイクロコントローラ級のデバイス向けに、埋め込み層と注意機構を再設計した極小言語モデルEmbBERTを提案し、2MBのメモリで10倍のメモリを使うBERT-Tinyと同等以上の精度（TinyNLP平均87.19%、GLUE平均63.50）を得たとするモデルアーキテクチャの研究である。オンデバイス推論の実現可能性には資するが、貢献の実体はモデルの構造設計と能力評価であり、推論システムの実行時機構（スケジューリング、メモリ管理、カーネル等）の提案はないためborderlineとする。",
+      "first_checked_at": "2026-12-14T08:16:27+00:00",
+      "last_checked_at": "2026-12-14T08:16:27+00:00",
+      "linked_from": [
+        "worker-worklist research_audit order 118 rank 82 (pool work-20261214)"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "EmbBERT: Attention Under 2 MB Memory"
+    },
+    "arXiv:2511.07555": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2511.07555",
+      "identity_tokens": [
+        "arXiv:2511.07555"
+      ],
+      "reason": "本論文は、ペアワイズ再ランキングプロンプティングの推論遅延を、既知の設計選択（小さいモデル、再ランキング対象Top-Kの制限、低精度化、位置バイアス対策の一方向推論、出力1トークンへの制約デコード）の組み合わせで約166倍削減した産業応用の最適化報告である。LLM推論の遅延を扱いはするが、各要素は既存手法の適用と調整であり、推論システムとしての新しい機構や一般化可能なシステム貢献は示されていない。応用側の実務知見としては有用でも、Researchとして収録する根拠は弱いためborderlineとする。",
+      "first_checked_at": "2026-12-14T08:16:27+00:00",
+      "last_checked_at": "2026-12-14T08:16:27+00:00",
+      "linked_from": [
+        "worker-worklist research_audit order 112 rank 62 (pool work-20261214)"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LLM Optimization Unlocks Real-Time Pairwise Reranking"
+    },
+    "arXiv:2212.01543": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2212.01543",
+      "identity_tokens": [
+        "arXiv:2212.01543"
+      ],
+      "reason": "本論文のRoyalFlushは、自己回帰と非自己回帰を組み合わせたHybrid Regression Translationにより、同容量の自己回帰翻訳と同等のBLEUで推論を約80%高速化し、最速構成で毎秒6,000語超を達成した競技システムの報告である。デコード方式の工夫は推論高速化に通じるが、対象は小規模な翻訳専用モデルとWMT効率タスクの条件に閉じており、知識蒸留や深いエンコーダ等の工学要素も競技最適化の性格が強い。LLM推論システムへの一般化や評価がないためborderlineとする。",
+      "first_checked_at": "2026-12-14T08:16:27+00:00",
+      "last_checked_at": "2026-12-14T08:16:27+00:00",
+      "linked_from": [
+        "worker-worklist research_audit order 115 rank 72 (pool work-20261214)"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "The RoyalFlush System for the WMT 2022 Efficiency Task"
     }
   }
 }

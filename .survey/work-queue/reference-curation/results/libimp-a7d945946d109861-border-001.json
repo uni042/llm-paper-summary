@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a7d945946d109861-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2503.03070",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2503.03070",
+    "identity_tokens": [
+      "arXiv:2503.03070"
+    ],
+    "reason": "本論文は、エッジデバイス群へモデルをスライス配置したパイプライン推論において、遅延SLO違反を検出して構造化枝刈りを動的に適用し負荷均衡を回復する仕組みを提案する。実行時適応という発想は推論システムに通じるが、評価対象は視覚モデルのBioCLIPと野生動物カメラトラップのワークロードに限られ、LLM推論への適用可能性の議論もない。対象モデルの範囲が本サーベイのLLM推論システムから外れているためborderlineとする。",
+    "first_checked_at": "2026-12-14T08:16:26+00:00",
+    "last_checked_at": "2026-12-14T08:16:26+00:00",
+    "linked_from": [
+      "worker-worklist research_audit order 110 rank 60 (pool work-20261214)"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Environment-Aware Dynamic Pruning for Pipelined Edge Inference"
+  },
+  "processed_at": "2026-12-14T08:16:26+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a7d945946d10",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

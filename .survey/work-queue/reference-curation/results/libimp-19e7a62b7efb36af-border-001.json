@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-19e7a62b7efb36af-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2001.04686",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2001.04686",
+    "identity_tokens": [
+      "arXiv:2001.04686"
+    ],
+    "reason": "本論文は、行列ベクトル積のブロックを入力ごとに動的に無効化する動的疎性の提案であり、静的疎性より表現力を保ちながら推論時計算量を下げられることを、Quasi-RNNとLSTMの言語モデリングおよびMNISTで示す概念実証である。条件付き計算という考え方は後のMoEや動的推論に通じるが、対象は小規模な回帰型モデルで、実測の遅延改善もなく、現代のLLM推論システムへの直接の貢献や適用の議論はないためborderlineとする。",
+    "first_checked_at": "2026-12-14T08:16:22+00:00",
+    "last_checked_at": "2026-12-14T08:16:22+00:00",
+    "linked_from": [
+      "worker-worklist research_audit order 111 rank 61 (pool work-20261214)"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Block-wise Dynamic Sparseness"
+  },
+  "processed_at": "2026-12-14T08:16:23+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-19e7a62b7efb",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

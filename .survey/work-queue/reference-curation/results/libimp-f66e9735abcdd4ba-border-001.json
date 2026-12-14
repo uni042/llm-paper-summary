@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f66e9735abcdd4ba-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2511.07555",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2511.07555",
+    "identity_tokens": [
+      "arXiv:2511.07555"
+    ],
+    "reason": "本論文は、ペアワイズ再ランキングプロンプティングの推論遅延を、既知の設計選択（小さいモデル、再ランキング対象Top-Kの制限、低精度化、位置バイアス対策の一方向推論、出力1トークンへの制約デコード）の組み合わせで約166倍削減した産業応用の最適化報告である。LLM推論の遅延を扱いはするが、各要素は既存手法の適用と調整であり、推論システムとしての新しい機構や一般化可能なシステム貢献は示されていない。応用側の実務知見としては有用でも、Researchとして収録する根拠は弱いためborderlineとする。",
+    "first_checked_at": "2026-12-14T08:16:27+00:00",
+    "last_checked_at": "2026-12-14T08:16:27+00:00",
+    "linked_from": [
+      "worker-worklist research_audit order 112 rank 62 (pool work-20261214)"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "LLM Optimization Unlocks Real-Time Pairwise Reranking"
+  },
+  "processed_at": "2026-12-14T08:16:27+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f66e9735abcd",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

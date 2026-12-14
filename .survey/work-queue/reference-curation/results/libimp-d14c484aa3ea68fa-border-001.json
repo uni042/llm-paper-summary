@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d14c484aa3ea68fa-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2503.17587",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2503.17587",
+    "identity_tokens": [
+      "arXiv:2503.17587"
+    ],
+    "reason": "本論文は、推論モデルの自己整合性（多数決）サンプリングを逐次確率比検定で早期に打ち切り、生成トークンを削減する統計的方策の提案である。トークン削減は最大で88.7%（GSM、gpt-4o-mini、mSPRT）に達し精度も同等を保つが、機構はモデル外部の停止規則にとどまり、デコードやサービングのシステム機構への変更・統合はない。推論コスト削減という目的は対象範囲に隣接するものの、貢献の実体はサンプリングの統計的設計であり、即Researchの根拠は弱いためborderlineとする。",
+    "first_checked_at": "2026-12-14T08:16:26+00:00",
+    "last_checked_at": "2026-12-14T08:16:26+00:00",
+    "linked_from": [
+      "worker-worklist research_audit order 109 rank 58 (pool work-20261214)"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "ConSol: Sequential Probability Ratio Testing to Find Consistent LLM Reasoning Paths Efficiently"
+  },
+  "processed_at": "2026-12-14T08:16:26+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d14c484aa3ea",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
