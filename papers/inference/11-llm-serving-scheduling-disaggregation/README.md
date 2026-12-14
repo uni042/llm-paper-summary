@@ -3,7 +3,7 @@
 複数requestを複数GPU / nodeで処理するLLM servingについて、request順、batch、prefill / decodeのGPU配分、KV再利用・転送、request移動などを調整し、latencyとresource効率を改善する研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（796本）
+## 自動生成の論文一覧（797本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/11-llm-serving-scheduling-disaggregation/)
 
@@ -3131,6 +3131,10 @@
 - **2023-12 · [ASPEN: Breaking Operator Barriers for Efficient Parallelization of Deep Neural Networks](2023-4ae69342b457-aspen-breaking-operator-barriers-for-efficient-parallelization-of-deep-n.md)**  
   実装：[✓](https://github.com/cakeng/ASPEN/tree/ASPEN_NeurIPS/) ・ リポジトリ内被引用：0  
   DNNの演算子完了を待つ同期バリアをなくし、テンソルをタイルへ割った依存グラフを各コアが独立に辿って実行することで、演算子をまたいだ並列計算の機会を動的に拾い上げる実行方式ASPENを提案し、CPU推論で既存フレームワーク比で最大3.2〜6.2倍の高速化を示した研究。
+
+- **2023-11 · [Keep Your Friends Close: Leveraging Affinity Groups to Accelerate AI Inference Workflows](2023-2312.11488-keep-your-friends-close-leveraging-affinity-groups-to-accelerate-ai-infe.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  各段は推論や分類を時間制約のもとで実行するが、どのモデルやデータベースへアクセスするかはトリガーイベントの内容で変わる。本論文のアフィニティグルーピングは、この相関を開発者が表明できるようにする機構である。
 
 - **2023-10 · [CoFRIS: Coordinated Frequency and Resource Scaling for GPU Inference Servers](2023-3a8afdfe7b84-cofris-coordinated-frequency-and-resource-scaling-for-gpu-inference-serv.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

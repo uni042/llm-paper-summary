@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（1070本）
+## 自動生成の論文一覧（1072本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -2992,6 +2992,10 @@
   実装：[✓](https://github.com/KerwinKai/HookMoE) ・ リポジトリ内被引用：0  
   MoEの活性化エキスパートを半分以下へ減らす代わりに、感度の高い1層へ小さな学習可能モジュールを挿入して表現のずれを補い、512件の較正だけで精度低下の大半を回復させる事後補償の枠組み。
 
+- **2025-11 · [GAP: a Global Adaptive Pruning Method for Large Language Models](2025-f01e375eb12d-gap-a-global-adaptive-pruning-method-for-large-language-models.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  LLMの配備コストを下げる構造化プルーニング（チャネルや層などの構造単位ごとの除去）は、ハードウェアに素直に効く圧縮手法だが、既存手法の多くは全層に一様な圧縮率を適用する。
+
 - **2025-11 · [Focused Chain-of-Thought: Efficient LLM Reasoning via Structured Input Information](2025-2511.22176-focused-chain-of-thought-efficient-llm-reasoning-via-structured-input-in.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   質問の事実だけを構造化コンテキストへ抽出してから解かせることで、精度を保ったまま推論の生成トークンを2から3倍減らす、学習不要の入力側プロンプト手法。
@@ -4079,6 +4083,10 @@
 - **2023-12 · [Turbo: Informativity-Driven Acceleration Plug-In for Vision-Language Models](2023-2312.07408-turbo-informativity-driven-acceleration-plug-in-for-vision-language-mode.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   VLM推論で背景トークンの相互冗長性Rと注意重み由来の意味価値Iを組み合わせた情報度に基づき再学習なしで冗長トークンを優先統合・復元し、ToMe超の精度と最大2倍前後の高速化を出すTurbo。
+
+- **2023-12 · [Q-DM: An Efficient Low-bit Quantized Diffusion Model](2023-59f30fafd0a8-q-dm-an-efficient-low-bit-quantized-diffusion-model.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  量子化は低ビットのパラメータと演算でこのコストを下げる素直な手段だが、低ビット化した拡散モデルは全精度版に比べて大きく品質が落ちることが、本論文の実験でも確認されている。
 
 - **2023-12 · [A Performance Evaluation of a Quantized Large Language Model on Various Smartphones](2023-2312.12472-a-performance-evaluation-of-a-quantized-large-language-model-on-various-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
