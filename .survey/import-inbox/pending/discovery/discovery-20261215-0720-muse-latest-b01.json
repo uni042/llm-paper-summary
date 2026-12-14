@@ -1,0 +1,341 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261215-latest-b01",
+ "origin": "discovery_latest_search",
+ "reference_main_sha": "6348e32d97f2c38b30f188b8ae8a989dedd8c129",
+ "record_count": 22,
+ "records": [
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.18616",
+   "identity_tokens": [
+    "arXiv:2612.18616"
+   ],
+   "title": "Treecode Attention: Multipole Far-Field Approximations for Sub-Linear Long-Context LLM Decoding on GPUs",
+   "reason": "多重極の遠方近似でKVアテンションを準線形化するBIRCH-TCを提案し、Tritonカーネル群で長文脈デコードのメモリ帯域ボトルネックを直接削減する機構が要旨で確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.18616",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-15T07:20:00+09:00",
+   "last_checked_at": "2026-12-15T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.18394",
+   "identity_tokens": [
+    "arXiv:2612.18394"
+   ],
+   "title": "TailKeep: Query-Agnostic Visual KV-Cache Compression via Spectral-Tail Selection",
+   "reason": "質問が未定の段階でValueベクトルのスペクトル尾部選択により視覚トークンのKVキャッシュを圧縮するTailKeepを提案し、視覚言語モデルのKVキャッシュ圧縮への直接貢献が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.18394",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-15T07:20:00+09:00",
+   "last_checked_at": "2026-12-15T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.18227",
+   "identity_tokens": [
+    "arXiv:2612.18227"
+   ],
+   "title": "Separating Weight-Derived and Activation-Dependent Components of Adjacent-Layer KV Dependencies for KV Cache Compression",
+   "reason": "隣接層KV依存を重み由来成分と活性由来成分へ分離し低ビット予測圧縮を行うPrismCacheを提案しており、長文脈推論のKVキャッシュメモリ削減機構への直接貢献が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.18227",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-15T07:20:00+09:00",
+   "last_checked_at": "2026-12-15T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.18111",
+   "identity_tokens": [
+    "arXiv:2612.18111"
+   ],
+   "title": "Gordian: Cutting the Knot to Upcycle Transformers into Position-Free Long-Context Hybrids",
+   "reason": "RoPE除去とメモリ床により位置フリー長文脈ハイブリッドへ変換するGordianで、デコード3倍高速化とKVキャッシュ3%化を要旨で示しており、推論効率化への直接貢献が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.18111",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-15T07:20:00+09:00",
+   "last_checked_at": "2026-12-15T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.18073",
+   "identity_tokens": [
+    "arXiv:2612.18073"
+   ],
+   "title": "PivotDraft: Redrafting Beyond the First Tree in Speculative Decoding",
+   "reason": "FP8プレビューと再ドラフトで検証予算内のドラフト木を拡張するPivotDraftにより投機的デコードの受理長と高速化を改善する機構が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.18073",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-15T07:20:00+09:00",
+   "last_checked_at": "2026-12-15T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.18060",
+   "identity_tokens": [
+    "arXiv:2612.18060"
+   ],
+   "title": "Downshift: Workload-Adaptive LLM Serving with Dynamic KV Precision",
+   "reason": "実行中リクエストのKV精度をメモリ圧力に応じて動的に切り替えるDownshiftをサービングエンジンのプリミティブとして提案し、プリエンプション回避への直接貢献が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.18060",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-15T07:20:00+09:00",
+   "last_checked_at": "2026-12-15T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.18604",
+   "identity_tokens": [
+    "arXiv:2612.18604"
+   ],
+   "title": "How Far Can Draft Trees Go? Establishing and Approaching the Throughput Oracle in Speculative Decoding",
+   "reason": "ドラフト木の位相がデコード反復の実レイテンシに与える影響を捉えたスループットOracleと再利用可能な木ポートフォリオを提案し、投機的デコードの木構築への直接貢献が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.18604",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-15T07:20:00+09:00",
+   "last_checked_at": "2026-12-15T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.17739",
+   "identity_tokens": [
+    "arXiv:2612.17739"
+   ],
+   "title": "Reducing Verification and Drafting Costs in Lossless Speculative Decoding",
+   "reason": "SGLangのDSpark実装に対し予算認識型スパースドラフトとCUDAグラフ認識コストモデルを導入するBudgetSpecでサービングスループットを改善しており、投機的デコードのサービング実装への直接貢献が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.17739",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-15T07:20:00+09:00",
+   "last_checked_at": "2026-12-15T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.18163",
+   "identity_tokens": [
+    "arXiv:2612.18163"
+   ],
+   "title": "RedRSI-Serve: A Trustworthy, High-Efficiency, and Self-Evolving Multi-Agent RSI System for Production LLM Serving",
+   "reason": "本番LLMサービングの全スタック最適化を多エージェント自己改善ワークフローと共設計したRedRSI-Serveを提案し、サービングエンジン最適化基盤への直接貢献が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.18163",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-15T07:20:00+09:00",
+   "last_checked_at": "2026-12-15T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.18160",
+   "identity_tokens": [
+    "arXiv:2612.18160"
+   ],
+   "title": "SurvGL: Dynamic Distributional Forecasting of Remaining Generation Length in Large Language Models",
+   "reason": "デコーダ隠れ状態から残り生成長の分布を生存モデルで予測するSurvGLにより、レイテンシ認識スケジューリングとメモリ割り当てを支援する機構が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.18160",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-15T07:20:00+09:00",
+   "last_checked_at": "2026-12-15T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.18018",
+   "identity_tokens": [
+    "arXiv:2612.18018"
+   ],
+   "title": "No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference",
+   "reason": "任意のPyTorchモデルを改変なしに増分実行へ変換しvLLM等へ下ろすコンパイラ・ランタイムInferGenを提案しており、推論エンジン汎用化への直接貢献が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.18018",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-15T07:20:00+09:00",
+   "last_checked_at": "2026-12-15T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.17776",
+   "identity_tokens": [
+    "arXiv:2612.17776"
+   ],
+   "title": "Premix: Towards Optimal Caching for Hybrid LLM Serving",
+   "reason": "ハイブリッドLLMのKVキャッシュと再帰状態をRadixGraph上で共同スケジュールするPremixによりプレフィックスキャッシュ再利用を最適化するサービング機構が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.17776",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-15T07:20:00+09:00",
+   "last_checked_at": "2026-12-15T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.18502",
+   "identity_tokens": [
+    "arXiv:2612.18502"
+   ],
+   "title": "Scale-Weighted Lloyd-Max Activation Codebooks for Low-Bit LLM Quantization",
+   "reason": "トークンスケールで重み付けしたLloyd-Maxコードブックによる低ビット活性量子化SW-LMを提案し、LLM量子化の再構成誤差削減への直接貢献が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.18502",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-15T07:20:00+09:00",
+   "last_checked_at": "2026-12-15T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.18943",
+   "identity_tokens": [
+    "arXiv:2612.18943"
+   ],
+   "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
+   "reason": "画像生成基盤モデルQwen-Image-2.1のモデル報告であり、高速推論向けの注意設計や蒸留には触れるものの主題は画像生成モデルの能力と学習であり、LLM推論システムへの直接貢献は薄いためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.18943",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-15T07:20:00+09:00",
+   "last_checked_at": "2026-12-15T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.17856",
+   "identity_tokens": [
+    "arXiv:2612.17856"
+   ],
+   "title": "Qwen4-35B-A3B on One H100: A Deployment-Centric Analysis of a Hybrid Linear/Sparse-Attention Mixture-of-Experts Model",
+   "reason": "単一H100上でのMoEモデルの配置をvLLM・SGLang等の実測で分析した展開計測の報告であり、推論基盤の計測として関連はあるが新規のサービング機構の提案ではないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.17856",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-15T07:20:00+09:00",
+   "last_checked_at": "2026-12-15T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.17946",
+   "identity_tokens": [
+    "arXiv:2612.17946"
+   ],
+   "title": "Temporal Dynamics of Semantic Lenia: From Autoregressive Senescence in Large Language Models to Certified Positive-Entropy Invariant Subsystems",
+   "reason": "Semantic Leniaは生成中のロジットをフィードバック制御して反復劣化を抑えるデコード時介入とその動力学解析であり、デコード過程には関係するが推論効率やシステム機構への貢献は確認できないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.17946",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-15T07:20:00+09:00",
+   "last_checked_at": "2026-12-15T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.17987",
+   "identity_tokens": [
+    "arXiv:2612.17987"
+   ],
+   "title": "CallDiff: How Shotgun Tool-Call Parsing Bypasses Whole-Turn Authorization",
+   "reason": "SGLang等のサービングパーサにおけるツールコール解析のセキュリティ監査CallDiffであり、サービング実装の挙動には関係するが主題は認可バイパスの安全性分析で推論システムの効率機構ではないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.17987",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-15T07:20:00+09:00",
+   "last_checked_at": "2026-12-15T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.18491",
+   "identity_tokens": [
+    "arXiv:2612.18491"
+   ],
+   "title": "Elements to Blocks: Extending RISC-V Vector Memory Operations for Efficient Indexed-Block Accesses",
+   "reason": "RISC-Vベクトルメモリ操作をインデックス付きブロックアクセスへ拡張するISA提案であり、文脈スパース性やベクトル量子化を用いるLLM推論も動機の一つだが、汎用ハードウェア拡張が主題でLLM推論への直接適用は限定的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.18491",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-15T07:20:00+09:00",
+   "last_checked_at": "2026-12-15T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.18311",
+   "identity_tokens": [
+    "arXiv:2612.18311"
+   ],
+   "title": "Routers Route Routers: Your MoE's Internal Router Is Secretly an External LLM Router",
+   "reason": "MoE内部ルータの活性パターンを外部のモデルルーティングへ転用するMoERによりルーティングのコスト効率を上げる提案であり、サービングのモデル選択には関連するが推論実行機構そのものへの貢献は間接的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.18311",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-15T07:20:00+09:00",
+   "last_checked_at": "2026-12-15T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.18345",
+   "identity_tokens": [
+    "arXiv:2612.18345"
+   ],
+   "title": "Constrained Online Feature Refreshing for Distributed Inference with Stale Inputs",
+   "reason": "分散した特徴量の鮮度と通信予算の下でオンライン更新をスケジュールする理論的枠組みであり、分散推論には関連するが対象は汎用特徴量を持つセンサ・エッジ推論でLLMサービングへの具体的適用は確認できないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.18345",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-15T07:20:00+09:00",
+   "last_checked_at": "2026-12-15T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2612.18988",
+   "identity_tokens": [
+    "arXiv:2612.18988"
+   ],
+   "title": "Looking Without Seeing: Visual Grounding Is Frozen at the Prompt in Vision-Language Models",
+   "reason": "視覚言語モデルが生成時に画像へ注意を向け続けることの寄与をVQAで分析した能力・挙動解析であり、KV操作は実験手段にすぎず推論システムの効率機構への貢献は確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2612.18988",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-15T07:20:00+09:00",
+   "last_checked_at": "2026-12-15T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2612.18963",
+   "identity_tokens": [
+    "arXiv:2612.18963"
+   ],
+   "title": "Keep the Receipts: A Justification Ledger Helps Open LLMs Approach Frontier Performance on Dialogue Revision",
+   "reason": "対話状態の改訂を扱うベンチマークSGD-RAと正当化台帳による状態追跡の評価であり、主題は対話管理の正確さであってLLM推論システムの機構ではないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2612.18963",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-15T07:20:00+09:00",
+   "last_checked_at": "2026-12-15T07:20:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  }
+ ]
+}
