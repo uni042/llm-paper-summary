@@ -1,0 +1,27 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261215-rO8-disc-o236",
+ "reference_main_sha": "47595bbe2cba6b01d0058448b879c6319975b36e",
+ "record_count": 1,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1145/3706628.3708849",
+   "identity_tokens": [
+    "DOI:10.1145/3706628.3708849",
+    "https://doi.org/10.1145/3706628.3708849"
+   ],
+   "title": "BAQET: BRAM-aware Quantization for Efficient Transformer Inference via Stream-based Architecture on an FPGA",
+   "reason": "OpenAlexではOAステータスclosed、Semantic ScholarのopenAccessPdfもCLOSEDで、出版社の全文は購読制である。著者（ワシントン大学）のページで公開されているのは1ページのポスターのみで、BRAM使用量の削減率や精度などの断片的な数値は読み取れるものの、手法と評価の詳細を確認できる一次全文ではない。FPGA上のTransformer推論向け量子化という推論システムへの直接貢献が見込まれるが、全文を取得できず品質ゲートを満たす読解ができないため、取得不可を理由にborderlineとして記録する。",
+   "source_url": "https://doi.org/10.1145/3706628.3708849",
+   "body_check": "research_prescreen_oa_retrieval: borderline-papers.json照合=未掲載; OpenAlex oa_status=closed, best_oa_locationなし; Semantic Scholar openAccessPdf=CLOSED; 著者ページ公開物=1ページポスターのみ（people.ece.uw.edu）で全文ではない; 学会スライド（CERN Indico）は別題の講演要旨のみ; body_not_read",
+   "first_checked_at": "2026-12-15T03:24:00+09:00",
+   "last_checked_at": "2026-12-15T03:24:00+09:00",
+   "linked_from": [],
+   "worklist_rank": 70,
+   "origin": "research_prescreen_relevance"
+  }
+ ]
+}
