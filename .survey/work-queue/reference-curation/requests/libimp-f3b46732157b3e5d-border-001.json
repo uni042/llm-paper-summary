@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-f3b46732157b3e5d-border-001",
+  "operation": "mark_borderline",
+  "canonical_id": "DOI:10.1109/ACCESS.2026.3706063",
+  "reason": "IEEE Access掲載のgold OA論文で、DOAJにも収録され出版社版が公開されていることは確認できたが、IEEE Xploreの文書ページとPDFはこの環境から取得できなかった（HTTP 202応答とJavaScriptチャレンジによる遮断）。OpenAlexのbest_oa_locationはDOIランディングページのみでPDFへの直接リンクはなく、著者リポジトリ等の代替の公開本文も見つからなかった。マルチテナント環境でのLLMワークフロー統制という推論システム運用への関連は見込まれるが、一次全文を取得できず機構と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+  "title": "Trust-Aware Orchestration Architecture for LLM-Assisted Workflows in Multi-Tenant Enterprise Systems",
+  "identity_tokens": [
+    "DOI:10.1109/ACCESS.2026.3706063",
+    "https://doi.org/10.1109/ACCESS.2026.3706063"
+  ],
+  "linked_from": [],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f3b46732157b",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}
