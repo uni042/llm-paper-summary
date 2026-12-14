@@ -1,0 +1,27 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261215-rO2-disc-o160",
+ "reference_main_sha": "a6d4a70cf068b85d66804a1ffab1df557facb52c",
+ "record_count": 1,
+ "records": [
+  {
+   "classification": "borderline",
+   "canonical_id": "DOI:10.1109/ICCC65529.2025.11148968",
+   "identity_tokens": [
+    "DOI:10.1109/ICCC65529.2025.11148968",
+    "https://doi.org/10.1109/ICCC65529.2025.11148968"
+   ],
+   "title": "Large Language Model Inference over Edge-assisted IoT: An Cost-efficient Optimization Method",
+   "reason": "OpenAlexではclosed（出版社版のみ）と判定され、Semantic ScholarでもopenAccessPdfは無かった。タイトルで著者リポジトリ等の公開全文を探したが、同主題の別論文しか見つからなかった。エッジ支援IoTにおけるLLM推論のコスト最適化という推論システムへの関連は見込まれるが、一次全文を取得できず最適化の対象と評価を確認できないため、取得不可を理由にborderlineとして記録する。",
+   "source_url": "https://doi.org/10.1109/ICCC65529.2025.11148968",
+   "body_check": "research_prescreen_oa_retrieval: borderline-papers.json照合=未掲載; OpenAlex oa_status=closed, best_oa_location=なし; Semantic Scholar openAccessPdf=なし(isOpenAccess=false); 著者リポジトリ検索=公開全文なし; body_not_read",
+   "first_checked_at": "2026-12-15T03:06:07+09:00",
+   "last_checked_at": "2026-12-15T03:06:07+09:00",
+   "linked_from": [],
+   "worklist_rank": 80,
+   "origin": "research_prescreen_relevance"
+  }
+ ]
+}
