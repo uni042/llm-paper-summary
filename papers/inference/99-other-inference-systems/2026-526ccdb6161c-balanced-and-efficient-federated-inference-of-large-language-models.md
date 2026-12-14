@@ -1,48 +1,68 @@
 ---
-canonical_id: "DOI:10.1007/s11704-026-60010-4"
-doi: "10.1007/s11704-026-60010-4"
+canonical_id: DOI:10.1007/s11704-026-60010-4
+doi: 10.1007/s11704-026-60010-4
 openreview_id: null
 last_audited: null
 audit_version: 0
 quality_self_review_passed: true
-quality_self_review_version: "2026-10-07-v1"
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 5241
 quality_method_chars: 2096
 quality_evaluation_chars: 1077
 quality_limitation_chars: 329
 storage_targets: []
-bottlenecks: ["文脈全体のKVキャッシュ共有による通信量の増大", "文脈長に比例してサイロ間で偏る通信コスト", "差分プライバシーのノイズが共有情報へ蓄積することによる品質低下"]
-hardware_details: "実機測定。CPUメモリ200GB、NVIDIA A800 80GB GPU 1枚のマシンで、PyTorchとHugging Face Transformersによる実装を評価"
-quality_effect: "通信量を文脈長から切り離して均衡化しながら、パープレキシティの悪化をベースラインより大幅に抑える"
-evidence_locations: ["abstract", "sections 2-3 (Algorithm 1, Equ. 6-7, Theorem 1-2)", "section 4 (Fig. 4-6, Table 2-5)"]
+bottlenecks:
+- 文脈全体のKVキャッシュ共有による通信量の増大
+- 文脈長に比例してサイロ間で偏る通信コスト
+- 差分プライバシーのノイズが共有情報へ蓄積することによる品質低下
+hardware_details: 実機測定。CPUメモリ200GB、NVIDIA A800 80GB GPU 1枚のマシンで、PyTorchとHugging Face Transformersによる実装を評価
+quality_effect: 通信量を文脈長から切り離して均衡化しながら、パープレキシティの悪化をベースラインより大幅に抑える
+evidence_locations:
+- abstract
+- sections 2-3 (Algorithm 1, Equ. 6-7, Theorem 1-2)
+- section 4 (Fig. 4-6, Table 2-5)
 references:
 - canonical_id: arXiv:2307.09288
 - canonical_id: arXiv:2310.06825
 references_checked_at: 2026-12-14
 references_source: primary-reference-section
 references_total: 2
-title: "Balanced and efficient federated inference of large language models"
-summary: "複数のデータサイロが文脈を分け持ち、共有LLMで順に推論をつなぐ連合推論では、各サイロが生成した文脈を次へ渡す必要があるが、文脈を保護するためにKVキャッシュ全体や埋め込みを渡す方式は通信量が文脈長とともに膨らみ、サイロごとに偏る。本論文のBEFIは、重要なトークンについては固定サイズのKVキャッシュだけを差分プライバシー付きで共有し、それ以外のトークンについてはsoftmaxの中間状態を文脈長に依存しない定数サイズへ圧縮して共有することで、共有情報の総量を文脈長から切り離す。3系統のLLMと2つのデータセット、2種の差分プライバシー機構での評価では、通信オーバーヘッドを19.9〜96.0%削減し、WikitextのLlama-2-7Bではパープレキシティ52.2と、TokenShareの171.8やCacheShareの12620を大きく下回った。"
-list_summary: "連合LLM推論で、重要トークンの固定サイズKVキャッシュ共有と、残りのトークンの文脈長非依存な中間状態共有を組み合わせ、通信を最大96.0%削減しながらパープレキシティを大きく改善したBEFIの研究。"
-authors: ["Lulu Zhang", "Qian Tao", "Zimu Zhou", "Yuanyuan Zhang", "Yuxiang Wang", "Yongxin Tong"]
-authors_affiliations: "Beihang University; City University of Hong Kong; Beijing Wuzi University"
+title: Balanced and efficient federated inference of large language models
+summary: 複数のデータサイロが文脈を分け持ち、共有LLMで順に推論をつなぐ連合推論では、各サイロが生成した文脈を次へ渡す必要があるが、文脈を保護するためにKVキャッシュ全体や埋め込みを渡す方式は通信量が文脈長とともに膨らみ、サイロごとに偏る。本論文のBEFIは、重要なトークンについては固定サイズのKVキャッシュだけを差分プライバシー付きで共有し、それ以外のトークンについてはsoftmaxの中間状態を文脈長に依存しない定数サイズへ圧縮して共有することで、共有情報の総量を文脈長から切り離す。3系統のLLMと2つのデータセット、2種の差分プライバシー機構での評価では、通信オーバーヘッドを19.9〜96.0%削減し、WikitextのLlama-2-7Bではパープレキシティ52.2と、TokenShareの171.8やCacheShareの12620を大きく下回った。
+list_summary: 連合LLM推論で、重要トークンの固定サイズKVキャッシュ共有と、残りのトークンの文脈長非依存な中間状態共有を組み合わせ、通信を最大96.0%削減しながらパープレキシティを大きく改善したBEFIの研究。
+authors:
+- Lulu Zhang
+- Qian Tao
+- Zimu Zhou
+- Yuanyuan Zhang
+- Yuxiang Wang
+- Yongxin Tong
+authors_affiliations: Beihang University; City University of Hong Kong; Beijing Wuzi University
 published: 2026-10-24
-publication: "Frontiers of Computer Science"
-publication_type: "Journal"
+publication: Frontiers of Computer Science
+publication_type: Journal
 publication_status: Published
-lineage: ""
-topics: ["連合推論", "KVキャッシュ共有", "差分プライバシー", "通信最適化", "分散推論"]
-importance: "連合推論の共有情報を、重要トークンのKVと残りの中間状態という2種類へ分け、どちらも文脈長に依存しないサイズへ固定することで、通信の均衡と効率を同時に定式化し実証した点"
-hardware_evaluation: "A800 80GB 1枚とCPUメモリ200GBの実機で測定。対象はLlama-2-7B/13B、Mistral-7B、Falcon-7B、Qwen3-8B"
-source: "https://zhouzimu.github.io/paper/fcs26-tao.pdf"
-sources: ["https://zhouzimu.github.io/paper/fcs26-tao.pdf", "https://doi.org/10.1007/s11704-026-60010-4"]
+lineage: ''
+topics:
+- 連合推論
+- KVキャッシュ共有
+- 差分プライバシー
+- 通信最適化
+- 分散推論
+importance: 連合推論の共有情報を、重要トークンのKVと残りの中間状態という2種類へ分け、どちらも文脈長に依存しないサイズへ固定することで、通信の均衡と効率を同時に定式化し実証した点
+hardware_evaluation: A800 80GB 1枚とCPUメモリ200GBの実機で測定。対象はLlama-2-7B/13B、Mistral-7B、Falcon-7B、Qwen3-8B
+source: https://zhouzimu.github.io/paper/fcs26-tao.pdf
+sources:
+- https://zhouzimu.github.io/paper/fcs26-tao.pdf
+- https://doi.org/10.1007/s11704-026-60010-4
 code: null
-implementation: "PyTorchとHugging Face Transformersの上に実装した研究プロトタイプ。論文中に公式コードURLの明示はないためcodeはnullとした。本記録の一次全文は著者ページで公開された受理原稿（ポストプリント）で確認した。"
+implementation: PyTorchとHugging Face Transformersの上に実装した研究プロトタイプ。論文中に公式コードURLの明示はないためcodeはnullとした。本記録の一次全文は著者ページで公開された受理原稿（ポストプリント）で確認した。
 last_checked: 2026-12-14
 worker_id: muse
-worker_run_key: "muse-20261214-rN1"
-worker_completed_at: "2026-12-14T23:31:56+09:00"
-reference_main_sha: "ac88f0ddde5c6a7f5f5895f4813eb8d366d4770b"
+worker_run_key: muse-20261214-rN1
+worker_completed_at: '2026-12-14T23:31:56+09:00'
+reference_main_sha: ac88f0ddde5c6a7f5f5895f4813eb8d366d4770b
+implementation_status: official-code-not-confirmed
 ---
 
 # Balanced and efficient federated inference of large language models

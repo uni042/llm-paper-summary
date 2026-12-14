@@ -1,46 +1,72 @@
 ---
-canonical_id: "DOI:10.1109/TMC.2026.3723365"
-doi: "10.1109/TMC.2026.3723365"
+canonical_id: DOI:10.1109/TMC.2026.3723365
+doi: 10.1109/TMC.2026.3723365
 openreview_id: null
 last_audited: null
 audit_version: 0
 quality_self_review_passed: true
-quality_self_review_version: "2026-10-07-v1"
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 4952
 quality_method_chars: 1968
 quality_evaluation_chars: 747
 quality_limitation_chars: 379
 storage_targets: []
-bottlenecks: ["異種LoRAアダプターのバッチ処理で生じるパディングの無駄", "推論モード切り替えのコストと、モード固定によるリクエストの飢餓", "精度を保証しながらドメイン知識を少数のアダプターへ融合する生成方法の欠如"]
-hardware_details: "実機測定。主実験はNVIDIA A100 80GB GPU 1枚とIntel Xeon Platinum 8358 CPU、ホストメモリ128GBのサーバー。マルチGPU実験はA100を1・2・4枚へ拡張"
-quality_effect: "精度を各タスクの要求水準以上に保ちながら、エンドツーエンドのレイテンシとスループットを改善する"
-evidence_locations: ["abstract", "sections 4.2-4.4", "section 6 (Fig. 14-24, Table 2-3)", "section 7"]
+bottlenecks:
+- 異種LoRAアダプターのバッチ処理で生じるパディングの無駄
+- 推論モード切り替えのコストと、モード固定によるリクエストの飢餓
+- 精度を保証しながらドメイン知識を少数のアダプターへ融合する生成方法の欠如
+hardware_details: 実機測定。主実験はNVIDIA A100 80GB GPU 1枚とIntel Xeon Platinum 8358 CPU、ホストメモリ128GBのサーバー。マルチGPU実験はA100を1・2・4枚へ拡張
+quality_effect: 精度を各タスクの要求水準以上に保ちながら、エンドツーエンドのレイテンシとスループットを改善する
+evidence_locations:
+- abstract
+- sections 4.2-4.4
+- section 6 (Fig. 14-24, Table 2-3)
+- section 7
 references: []
 references_checked_at: 2026-12-14
 references_source: primary-reference-section
 references_total: 0
-title: "Efficient VLM Inference System With LoRA Adapters at the Edge"
-summary: "エッジで多様な視覚タスクを同時にさばくには、共有の基盤VLMへタスクごとのLoRAアダプターを載せる形が軽量で魅力的だが、既存のLoRAサービングはテキスト向けに設計され、異種アダプターのバッチ処理でのパディング浪費、モード切り替えと現代的なサービング手法の衝突によるリクエスト飢餓、精度保証付きアダプター生成法の欠如という3つの問題を抱える。本論文のVaLoRAは、精度を意識したアダプター生成（制約付きビンパッキングとして定式化し階層型ルーターと組み合わせる）、パディングを消すAdaptive-Tiling Matrix Multiplication（ATMM）、飢餓を起こさずにモードを素早く切り替える柔軟なオーケストレーターの3技術でこれに対処する。3つのVLMと5つの視覚タスクの評価では、元のVLMより精度が24〜62%向上し、S-LoRA・Punica・dLoRAと比べてレイテンシが20〜89%減った。"
-list_summary: "エッジ向けVLMのLoRAサービングで、精度保証付きアダプター生成、パディングを消す適応タイリング行列積ATMM、飢餓のない高速モード切替を組み合わせ、精度24〜62%向上とレイテンシ20〜89%削減を達成したVaLoRAの研究。"
-authors: ["Weijun Wang", "Liang Mi", "Jinghan Chen", "Tianze Yu", "Ting Cao", "Yuanchun Li", "Meng Li", "Haipeng Dai", "Guihai Chen", "Yunxin Liu"]
-authors_affiliations: "Nanjing University; Institute for AI Industry Research (AIR), Tsinghua University; Shanghai AI Laboratory; Beijing Academy of Artificial Intelligence (BAAI)"
+title: Efficient VLM Inference System With LoRA Adapters at the Edge
+summary: エッジで多様な視覚タスクを同時にさばくには、共有の基盤VLMへタスクごとのLoRAアダプターを載せる形が軽量で魅力的だが、既存のLoRAサービングはテキスト向けに設計され、異種アダプターのバッチ処理でのパディング浪費、モード切り替えと現代的なサービング手法の衝突によるリクエスト飢餓、精度保証付きアダプター生成法の欠如という3つの問題を抱える。本論文のVaLoRAは、精度を意識したアダプター生成（制約付きビンパッキングとして定式化し階層型ルーターと組み合わせる）、パディングを消すAdaptive-Tiling Matrix Multiplication（ATMM）、飢餓を起こさずにモードを素早く切り替える柔軟なオーケストレーターの3技術でこれに対処する。3つのVLMと5つの視覚タスクの評価では、元のVLMより精度が24〜62%向上し、S-LoRA・Punica・dLoRAと比べてレイテンシが20〜89%減った。
+list_summary: エッジ向けVLMのLoRAサービングで、精度保証付きアダプター生成、パディングを消す適応タイリング行列積ATMM、飢餓のない高速モード切替を組み合わせ、精度24〜62%向上とレイテンシ20〜89%削減を達成したVaLoRAの研究。
+authors:
+- Weijun Wang
+- Liang Mi
+- Jinghan Chen
+- Tianze Yu
+- Ting Cao
+- Yuanchun Li
+- Meng Li
+- Haipeng Dai
+- Guihai Chen
+- Yunxin Liu
+authors_affiliations: Nanjing University; Institute for AI Industry Research (AIR), Tsinghua University; Shanghai AI Laboratory; Beijing Academy of Artificial Intelligence (BAAI)
 published: 2026-08-12
-publication: "IEEE Transactions on Mobile Computing"
-publication_type: "Journal"
+publication: IEEE Transactions on Mobile Computing
+publication_type: Journal
 publication_status: Published
-lineage: ""
-topics: ["VLMサービング", "LoRAアダプター", "エッジ推論", "バッチ処理", "ATMM", "モード切替"]
-importance: "テキスト向けLoRAサービングを視覚タスクへ拡張する際のボトルネックを、生成・演算子・編成の3層で分解し、それぞれに対応する仕組みをエンドツーエンドで示した点"
-hardware_evaluation: "NVIDIA A100 80GB 1枚での実機測定が中心で、1・2・4 GPUへのスケール測定も含む。対象モデルはQwen-VL-7B、LLaVA-1.5-7B、LLaVA-1.5-13B"
-source: "https://yuanchun-li.github.io/static/files/EuroSys2025_VaLoRA.pdf"
-sources: ["https://yuanchun-li.github.io/static/files/EuroSys2025_VaLoRA.pdf", "https://doi.org/10.1109/TMC.2026.3723365"]
+lineage: ''
+topics:
+- VLMサービング
+- LoRAアダプター
+- エッジ推論
+- バッチ処理
+- ATMM
+- モード切替
+importance: テキスト向けLoRAサービングを視覚タスクへ拡張する際のボトルネックを、生成・演算子・編成の3層で分解し、それぞれに対応する仕組みをエンドツーエンドで示した点
+hardware_evaluation: NVIDIA A100 80GB 1枚での実機測定が中心で、1・2・4 GPUへのスケール測定も含む。対象モデルはQwen-VL-7B、LLaVA-1.5-7B、LLaVA-1.5-13B
+source: https://yuanchun-li.github.io/static/files/EuroSys2025_VaLoRA.pdf
+sources:
+- https://yuanchun-li.github.io/static/files/EuroSys2025_VaLoRA.pdf
+- https://doi.org/10.1109/TMC.2026.3723365
 code: null
-implementation: "vLLMのバッチ処理とページングKV基盤の上に構築し、ATMMはCUTLASSベースのカスタムCUDAカーネルとしてPyBind11のC++/CUDA拡張で実装する。論文中に公式コードURLの明示はないためcodeはnullとした。なお本記録の一次全文は、著者ページで公開された同一システムの会議版全文（EuroSys 2025版）で確認した。要旨と評価の headline 数値はDOI版の要旨と一致する。"
+implementation: vLLMのバッチ処理とページングKV基盤の上に構築し、ATMMはCUTLASSベースのカスタムCUDAカーネルとしてPyBind11のC++/CUDA拡張で実装する。論文中に公式コードURLの明示はないためcodeはnullとした。なお本記録の一次全文は、著者ページで公開された同一システムの会議版全文（EuroSys 2025版）で確認した。要旨と評価の headline 数値はDOI版の要旨と一致する。
 last_checked: 2026-12-14
 worker_id: muse
-worker_run_key: "muse-20261214-rN1"
-worker_completed_at: "2026-12-14T23:31:56+09:00"
-reference_main_sha: "ac88f0ddde5c6a7f5f5895f4813eb8d366d4770b"
+worker_run_key: muse-20261214-rN1
+worker_completed_at: '2026-12-14T23:31:56+09:00'
+reference_main_sha: ac88f0ddde5c6a7f5f5895f4813eb8d366d4770b
+implementation_status: official-code-not-confirmed
 ---
 
 # Efficient VLM Inference System With LoRA Adapters at the Edge
