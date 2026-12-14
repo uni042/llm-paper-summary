@@ -58,6 +58,10 @@
   実装：[✓](https://github.com/varunkotte6/ucci) ・ リポジトリ内被引用：1  
   トークン単位の上位2候補確率マージンを等張回帰で真の誤り確率へ校正（ECE 0.12→0.03）した上で制約付きコスト最小閾値を選び、H100実測カスケード評価で31%コスト削減とコスト最適理論保証を示す手法。
 
+- **2026-05 · [SynConfRoute: Syntax-Aware Routing for Efficient Code Completion with Small CodeLLMs](2026-2605.04894-synconfroute-syntax-aware-routing-for-efficient-code-completion-with-sma.md)**  
+  実装：[✓](https://doi.org/10.5281/zenodo.19882218) ・ リポジトリ内被引用：1  
+  小型CodeLLMの先頭3トークン確信度と軽量パーサによる構文検証を組み合わせ、ローカル端末の秘密保持・低遅延と社内大型モデルの高精度を両立して単独大型モデルも上回るpass@1を達成する学習不要ルーターSynConfRoute。
+
 - **2026-03 · [Robust Batch-Level Query Routing for Large Language Models under Cost and Capacity Constraints](2026-2603.26796-robust-batch-level-query-routing-for-large-language-models-under-cost-an.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   バッチ全体の割当てを整数線形計画で解いて費用と容量を直接守る経路選択の枠組みで、敵対的なバッチ構成では問い単位の方式より最大24パーセント高い精度を示した。
@@ -99,10 +103,6 @@
 - **2026-05 · [When Should LLMs Reason? Adaptive Inference Routing via Entropy Dynamics](2026-2605.22873-when-should-llms-reason-adaptive-inference-routing-via-entropy-dynamics.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   先頭64トークンのエントロピー軌跡（累積値・単調傾向・局所変動比）に基づく学習不要3分岐ルーティング基盤EDRMにより、7種のLLM・15課題でCoT同等精度を保ちつつ16〜55%のトークン削減を達成した。
-
-- **2026-05 · [SynConfRoute: Syntax-Aware Routing for Efficient Code Completion with Small CodeLLMs](2026-2605.04894-synconfroute-syntax-aware-routing-for-efficient-code-completion-with-sma.md)**  
-  実装：[✓](https://doi.org/10.5281/zenodo.19882218) ・ リポジトリ内被引用：0  
-  小型CodeLLMの先頭3トークン確信度と軽量パーサによる構文検証を組み合わせ、ローカル端末の秘密保持・低遅延と社内大型モデルの高精度を両立して単独大型モデルも上回るpass@1を達成する学習不要ルーターSynConfRoute。
 
 - **2026-05 · [Semantic-Aware Intelligent Request Routing in Multi-Model LLM Backend Gateways](2026-5c886960494f-semantic-aware-intelligent-request-routing-in-multi-model-llm-backend-ga.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -189,7 +189,7 @@
 ### 3年前（2024-01〜2024-12）
 
 - **2024-04 · [Hybrid LLM: Cost-Efficient and Quality-Aware Query Routing](2024-2404.14618-hybrid-llm-cost-efficient-and-quality-aware-query-routing.md)**  
-  実装：[✓](https://github.com/m365-core/hybrid_llm_routing) ・ リポジトリ内被引用：105  
+  実装：[✓](https://github.com/m365-core/hybrid_llm_routing) ・ リポジトリ内被引用：106  
   同じ大規模言語モデル（LLM）を全要求へ使うと、単純な質問にも高価な推論計算を割り当てる。小型Llama-2 7B／大型Llama-2 13Bの組合せでは、検証集合で品質低下を1%以下にするしきい値を選んだ確率的ルータが、テスト集合で96.80%の要求を小型へ送ったが、品質低下は1.42%となった。
 
 - **2024-02 · [Large Language Model Cascades with Mixture of Thought Representations for Cost-efficient Reasoning](2024-2310.03094-large-language-model-cascades-with-mixture-of-thought-representations-fo.md)**  
@@ -207,7 +207,7 @@
 ### 4年前（2023-01〜2023-12）
 
 - **2023-05 · [FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance](2023-2305.05176-frugalgpt-how-to-use-large-language-models-while-reducing-cost-and-impro.md)**  
-  実装：[✓](https://github.com/stanford-futuredata/FrugalGPT) ・ リポジトリ内被引用：168  
+  実装：[✓](https://github.com/stanford-futuredata/FrugalGPT) ・ リポジトリ内被引用：169  
   FrugalGPTは、価格・正確さ・誤答の種類が異なる複数の大規模言語モデル（LLM）を、予算を超えずに組み合わせる推論時のサービス選択方式である。
 
 - **2023-11 · [Routing to the Expert: Efficient Reward-guided Ensemble of Large Language Models](2023-2311.08692-routing-to-the-expert-efficient-reward-guided-ensemble-of-large-language.md)**  

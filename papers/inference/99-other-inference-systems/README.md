@@ -24,6 +24,10 @@
   実装：[✓](https://github.com/Ayanami1314/swe-pruner) ・ リポジトリ内被引用：10  
   コード編集エージェントは、問題を理解して修正するまでに何度もファイルを読み、検索し、テストを実行する。cat や grep が返した大量のコードや周辺行を、そのまま大規模言語モデル（LLM）へ渡すと、文脈窓を圧迫し、API料金と推論時間を増やす。しかも一度読み込んだ不要なコードは対話履歴に残り、次の推論でも繰り返し処理される。
 
+- **2026-04 · [MiniCPM-o 4.5: Towards Real-Time Full-Duplex Omni-Modal Interaction](2026-2604.27393-minicpm-o-4-5-towards-real-time-full-duplex-omni-modal-interaction.md)**  
+  実装：✓ ・ リポジトリ内被引用：9  
+  従来の対話方式では、利用者の発話が終わってからモデルが考え、応答が終わるまで次の入力を十分反映できない。著者のRTX 4090測定では、vLLMのINT4条件で毎秒212.3トークン、初回トークン遅延0.58秒、使用メモリ11GBを報告する。
+
 - **2026-02 · [ICaRus: Identical Cache Reuse for Efficient Multi Model Inference](2026-2603.13281-icarus-identical-cache-reuse-for-efficient-multi-model-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：9  
   複数の専門言語モデルを順番に呼び出すエージェント型推論では、同じシステム指示、会話履歴、検索資料を何度も入力する。LLaMA-3.1-8Bを使うReAct型の8エージェント構成では、通常のモデル別KV方式に対して95パーセンタイル遅延（P95、遅い側5%に入る境界）を最大11.1倍短縮し、最大スループットを3.8倍に高めた。
@@ -32,12 +36,8 @@
   実装：[✓](https://github.com/Twilightaaa/RAM) ・ リポジトリ内被引用：8  
   入力文脈圧縮には、不要な語を削る方式と、文章を連続ベクトルへ変換する方式がある。Qwen3-4Bでの4倍圧縮時、NaturalQAの完全一致率は66.59、2WikiMQAは50.39であり、8倍圧縮時にはそれぞれ61.09、40.24となる。
 
-- **2026-04 · [MiniCPM-o 4.5: Towards Real-Time Full-Duplex Omni-Modal Interaction](2026-2604.27393-minicpm-o-4-5-towards-real-time-full-duplex-omni-modal-interaction.md)**  
-  実装：✓ ・ リポジトリ内被引用：8  
-  従来の対話方式では、利用者の発話が終わってからモデルが考え、応答が終わるまで次の入力を十分反映できない。著者のRTX 4090測定では、vLLMのINT4条件で毎秒212.3トークン、初回トークン遅延0.58秒、使用メモリ11GBを報告する。
-
 - **2026-02 · [QuantVLA: Scale-Calibrated Post-Training Quantization for Vision-Language-Action Models](2026-2602.20309-quantvla-scale-calibrated-post-training-quantization-for-vision-language.md)**  
-  実装：✓ ・ リポジトリ内被引用：7  
+  実装：✓ ・ リポジトリ内被引用：8  
   視覚・言語・行動モデル（vision-language-action モデル; VLA）は、画像と自然言語の指示を統合し、ロボットの連続した操作を生成する。
 
 - **2026-09 · [STEPQuant: When and Where Errors Matter in Delta-Rule Recurrent State Quantization](2026-2609.38169-stepquant-when-and-where-errors-matter-in-delta-rule-recurrent-state-qua.md)**  
@@ -419,6 +419,10 @@
 - **2026-05 · [Multi-Mixer Models: Flexible Sequence Modeling with Shared Representations](2026-2605.28769-multi-mixer-models-flexible-sequence-modeling-with-shared-representation.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   本研究は、自己注意（Self-注意機構）と線形再帰型の系列混合（Linear Recurrent Sequence Mixing）を、モデルの異なる層に固定配置するのではなく、同一層・同一系列の異なる区間で切り替えるOryxアーキテクチャを提案する。
+
+- **2026-05 · [Latent Bridge: Feature Delta Prediction for Efficient Dual-System Vision-Language-Action Model Inference](2026-2605.02739-latent-bridge-feature-delta-prediction-for-efficient-dual-system-vision-.md)**  
+  実装：[✓](https://github.com/1999Lyd/Latent-Bridge) ・ リポジトリ内被引用：1  
+  視覚言語バックボーンの出力の変化量を小さな橋で予測して呼び出しを50から75パーセント省き、二系統型の行動モデルで成功率をほぼ保ったまま1.65から1.73倍へ高速化する。
 
 - **2026-05 · [ConQuR: Corner Aligned Activation Quantization via Optimized Rotations for LLMs](2026-2605.10793-conqur-corner-aligned-activation-quantization-via-optimized-rotations-fo.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -1662,10 +1666,6 @@
   実装：[✓](https://github.com/LabRAI/LatentRouter) ・ リポジトリ内被引用：0  
   画像と質問から作るルーティングカプセルと、候補モデルの能力トークンを潜在空間で照合して各モデルの反実仮想的な品質を予測するルータで、MMR-BenchとVL-RouterBenchの性能志向と費用条件の全4条件で最良の非オラクル結果を出す。
 
-- **2026-05 · [Latent Bridge: Feature Delta Prediction for Efficient Dual-System Vision-Language-Action Model Inference](2026-2605.02739-latent-bridge-feature-delta-prediction-for-efficient-dual-system-vision-.md)**  
-  実装：[✓](https://github.com/1999Lyd/Latent-Bridge) ・ リポジトリ内被引用：0  
-  視覚言語バックボーンの出力の変化量を小さな橋で予測して呼び出しを50から75パーセント省き、二系統型の行動モデルで成功率をほぼ保ったまま1.65から1.73倍へ高速化する。
-
 - **2026-05 · [Latent Action Reparameterization for Efficient Agent Inference](2026-2605.18597-latent-action-reparameterization-for-efficient-agent-inference.md)**  
   実装：[✓](https://github.com/EZ-hwh/LAR) ・ リポジトリ内被引用：0  
   エージェントの軌跡から遷移等価な複数ステップ行動を潜在行動として学習し語彙化することで、行動トークンを最大で約27パーセント減らしながらタスク性能を維持または改善する、行動表現そのものの再設計。
@@ -2436,6 +2436,10 @@
   実装：[✓](https://github.com/ovg-project) ・ リポジトリ内被引用：5  
   この論文は、GPUの単独実行（Singletasking）から多重実行（Multitasking）への移行を主張する設計論・立場論文（Position Paper）である。本文の「10%まで下がる利用率」やGPU世代間の成長率は背景の参考値であり、提案法がGPU使用率を何ポイント改善したという実験結果ではない。
 
+- **2025-02 · [ETS: Efficient Tree Search for Inference-Time Scaling](2025-2502.13575-ets-efficient-tree-search-for-inference-time-scaling.md)**  
+  実装：[✓](https://github.com/SqueezeAILab/ETS) ・ リポジトリ内被引用：5  
+  ETS（Efficient Tree Search）は、LLMの推論時演算量拡大（inference-time scaling）で用いる木探索の費用を、単なるモデル呼出回数ではなく分岐間の鍵・値キャッシュ（KV キャッシュ）共有量に基づいて最適化する方式である。
+
 - **2025-12 · [Trellis: Learning to Compress Key-Value Memory in Attention Models](2025-2512.23852-trellis-learning-to-compress-key-value-memory-in-attention-models.md)**  
   実装：✓ ・ リポジトリ内被引用：4  
   通常の自己注意では、生成済みの全トークンに対する鍵ベクトルと値ベクトルを保持し、次のトークンでそれらを参照する。提案は、鍵を圧縮して中間表現を得る第1段と、値を圧縮して出力を得る第2段からなる。
@@ -2463,10 +2467,6 @@
 - **2025-09 · [PATCH: Learnable Tile-level Hybrid Sparsity for LLMs](2025-2509.23410-patch-learnable-tile-level-hybrid-sparsity-for-llms.md)**  
   実装：[✓](https://github.com/Paramathic/patch) ・ リポジトリ内被引用：4  
   重みをタイル単位で密か2:4疎かを学習して選び、疎性率を0から50パーセントで連続制御するハイブリッド疎性PATCH。LLaMA-2 7Bで密比最大1.38倍の実測高速化とMaskLLM超えの精度。
-
-- **2025-02 · [ETS: Efficient Tree Search for Inference-Time Scaling](2025-2502.13575-ets-efficient-tree-search-for-inference-time-scaling.md)**  
-  実装：[✓](https://github.com/SqueezeAILab/ETS) ・ リポジトリ内被引用：4  
-  ETS（Efficient Tree Search）は、LLMの推論時演算量拡大（inference-time scaling）で用いる木探索の費用を、単なるモデル呼出回数ではなく分岐間の鍵・値キャッシュ（KV キャッシュ）共有量に基づいて最適化する方式である。
 
 - **2025-12 · [Zero-Overhead Introspection for Adaptive Test-Time Compute](2025-2512.01457-zero-overhead-introspection-for-adaptive-test-time-compute.md)**  
   実装：✓ ・ リポジトリ内被引用：3  
@@ -2771,6 +2771,10 @@
 - **2025-06 · [ReCUT: Balancing Reasoning Length and Accuracy in LLMs via Stepwise Trails and Preference Optimization](2025-2506.10822-recut-balancing-reasoning-length-and-accuracy-in-llms-via-stepwise-trail.md)**  
   実装：[✓](https://github.com/NEUIR/ReCUT) ・ リポジトリ内被引用：1  
   段階ごとに長い続きと短い続きを試し報酬で一歩ずつ選ぶ探索で選好データを作り、正確さ重視と短さ重視の二モデルをパラメータ補間で統合することで、数学推論の平均トークンを約四二パーセント減らしながら正解率を四三・九から四五・七パーセントへ上げた。
+
+- **2025-06 · [Fast ECoT: Efficient Embodied Chain-of-Thought via Thoughts Reuse](2025-2506.07639-fast-ecot-efficient-embodied-chain-of-thought-via-thoughts-reuse.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  具身推論の時間的局所性を使い、前ステップの思考の再利用と推論段階の並列生成と非同期実行で、ECoTの遅延を最大約7.5倍速くしながら成功率を保つFast ECoTを提案する。
 
 - **2025-06 · [Efficient Reasoning Through Suppression of Self-Affirmation Reflections in Large Reasoning Models](2025-2506.12353-efficient-reasoning-through-suppression-of-self-affirmation-reflections-.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -3292,10 +3296,6 @@
   実装：✓ ・ リポジトリ内被引用：0  
   正解報酬へ長さのべき乗に反比例する項を加え、短い応答ほど長さ差が効き長い応答では効かない報酬にすることで、易しい問題のトークンを最大で約九割減らしつつ難しい問題の精度を保った。
 
-- **2025-06 · [Fast ECoT: Efficient Embodied Chain-of-Thought via Thoughts Reuse](2025-2506.07639-fast-ecot-efficient-embodied-chain-of-thought-via-thoughts-reuse.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  具身推論の時間的局所性を使い、前ステップの思考の再利用と推論段階の並列生成と非同期実行で、ECoTの遅延を最大約7.5倍速くしながら成功率を保つFast ECoTを提案する。
-
 - **2025-06 · [Exchangeability in Neural Network and its Application to Dynamic Pruning](2025-2506.02210-exchangeability-in-neural-network-and-its-application-to-dynamic-pruning.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   パラメータと中間値の交換可能性という対称性を使い、交換可能な値の一部だけを計算して統計的に打ち切りを判断する動的枝刈りExPruneを提案し、ReLUの負入力を早期予測する実体化で、精度低下なしにFLOPsを最大26.3%、精度低下1%以内で最大39.05%削減した理論主導の推論最適化。
@@ -3475,7 +3475,7 @@
 ### 3年前（2024-01〜2024-12）
 
 - **2024-08 · [Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters](2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md)**  
-  実装：✓ ・ リポジトリ内被引用：142  
+  実装：✓ ・ リポジトリ内被引用：143  
   本論文は、大規模言語モデル（LLM）の推論時に追加の計算予算を与える場合、その予算を何回の独立サンプリング、何段の探索、何回の逐次自己修正へ割り当てるべきかを分析する。さらに、小型モデルの推論時追加計算と、約14倍大きいモデルの事前学習を浮動小数点演算回数（FLOPs）で揃えて比較する。
 
 - **2024-09 · [OLMoE: Open Mixture-of-Experts Language Models](2024-2409.02060-olmoe-open-mixture-of-experts-language-models.md)**  
@@ -3514,13 +3514,13 @@
   実装：✓ ・ リポジトリ内被引用：30  
   本研究は、言語モデルの推論精度を高めるために長い自然言語の思考連鎖（Chain of Thought; CoT）を生成すると、回答前の自己回帰復号に多くの時間がかかる問題を扱う。自然言語の思考文を一度すべて生成してから圧縮する方式ではない。
 
+- **2024-09 · [Moshi: a speech-text foundation model for real-time dialogue](2024-2410.00037-moshi-a-speech-text-foundation-model-for-real-time-dialogue.md)**  
+  実装：[✓](https://github.com/kyutai-labs/moshi) ・ リポジトリ内被引用：29  
+  Moshiは、音声認識、テキストLLM、音声合成を順番に実行する音声対話システムを、入力音声を聞きながら出力音声を生成する全二重の音声言語モデルへ置き換える研究である。音声質問応答の零例評価では、MoshiがWeb Questions 26.6%、LLaMA Questions 62.3%、音声版TriviaQA 22.8%の正答率を示した。
+
 - **2024-12 · [NVILA: Efficient Frontier Visual Language Models](2024-2412.04468-nvila-efficient-frontier-visual-language-models.md)**  
   実装：[✓](https://github.com/NVlabs/VILA) ・ リポジトリ内被引用：28  
   NVILAは解像度を先に上げて必要な情報を取り込み、その後に空間・時間方向の冗長性を圧縮する「拡大してから圧縮する（scale-then-compress）」設計を採用する。
-
-- **2024-09 · [Moshi: a speech-text foundation model for real-time dialogue](2024-2410.00037-moshi-a-speech-text-foundation-model-for-real-time-dialogue.md)**  
-  実装：[✓](https://github.com/kyutai-labs/moshi) ・ リポジトリ内被引用：28  
-  Moshiは、音声認識、テキストLLM、音声合成を順番に実行する音声対話システムを、入力音声を聞きながら出力音声を生成する全二重の音声言語モデルへ置き換える研究である。音声質問応答の零例評価では、MoshiがWeb Questions 26.6%、LLaMA Questions 62.3%、音声版TriviaQA 22.8%の正答率を示した。
 
 - **2024-11 · [XGrammar: Flexible and Efficient Structured Generation Engine for Large Language Models](2024-2411.15100-xgrammar-flexible-and-efficient-structured-generation-engine-for-large-l.md)**  
   実装：[✓](https://github.com/mlc-ai/xgrammar) ・ リポジトリ内被引用：24  
@@ -3662,6 +3662,10 @@
   実装：✓ ・ リポジトリ内被引用：1  
   重要度の小さい方向を剪定したり、特異値を学習対象にしたりすることで、既存モデルの構造を利用した圧縮と効率的な微調整を行う。
 
+- **2024-11 · [An exploration of the effect of quantisation on energy consumption and inference time of StarCoder2](2024-2411.12758-an-exploration-of-the-effect-of-quantisation-on-energy-consumption-and-i.md)**  
+  実装：[✓](https://github.com/ana-oprescu/GreenLLMs) ・ リポジトリ内被引用：1  
+  StarCoder2の量子化と枝刈りを実測し、bitsandbytes量子化はスループット低下のため消費エネルギーが19〜75パーセント増えること、末尾層の枝刈りはエネルギーを減らすが精度を大きく損なうことを示した測定研究。
+
 - **2024-10 · [Understanding the Difficulty of Low-Precision Post-Training Quantization for LLMs](2024-2410.14570-understanding-the-difficulty-of-low-precision-post-training-quantization.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   LLMの重みを2〜4bitへ圧縮すると、GPUメモリ使用量を減らせる可能性がある一方、言語モデルの予測品質が大きく落ちることがある。
@@ -3673,6 +3677,10 @@
 - **2024-10 · [Optimized Spatial Architecture Mapping Flow for Transformer Accelerators](2024-2410.07407-optimized-spatial-architecture-mapping-flow-for-transformer-accelerators.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   SAMT（Spatial 構成 Mapping for Transformers）は、Transformer推論の行列演算をTPU型・NVDLA型などの空間アクセラレータへ割り当てる際に、演算子融合の選択とPE（processing element）上のデータフローを同時に最適化する探索フローである。
+
+- **2024-10 · [Markov Chain of Thought for Efficient Mathematical Reasoning](2024-2410.17635-markov-chain-of-thought-for-efficient-mathematical-reasoning.md)**  
+  実装：[✓](https://github.com/james-yw/Markov-Chain-of-Thought) ・ リポジトリ内被引用：1  
+  推論ステップごとに履歴を簡約した新しい問題へ置き換えて文脈とKVキャッシュを破棄するマルコフ思考連鎖で、長い数学推論のプロンプト長をほぼ一定に保ち、精度を維持しながら効率を1.90倍に高めた研究。
 
 - **2024-10 · [AERO: Entropy-Guided Framework for Private LLM Inference](2024-2410.13060-aero-entropy-guided-framework-for-private-llm-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -3770,10 +3778,6 @@
   実装：✓ ・ リポジトリ内被引用：0  
   手法は、行単位のトークン-wise Anchor 注意機構（TAA）、位置情報をアンカー内へ保持するMulti-Head Positional Encoding（MHPE）、浅い層のアンカーKVを深い層へ直接参照させる層-wise Anchor 注意機構（LAA）からなる。
 
-- **2024-11 · [An exploration of the effect of quantisation on energy consumption and inference time of StarCoder2](2024-2411.12758-an-exploration-of-the-effect-of-quantisation-on-energy-consumption-and-i.md)**  
-  実装：[✓](https://github.com/ana-oprescu/GreenLLMs) ・ リポジトリ内被引用：0  
-  StarCoder2の量子化と枝刈りを実測し、bitsandbytes量子化はスループット低下のため消費エネルギーが19〜75パーセント増えること、末尾層の枝刈りはエネルギーを減らすが精度を大きく損なうことを示した測定研究。
-
 - **2024-11 · [A Runtime-Adaptive Transformer Neural Network Accelerator on FPGAs](2024-2411.18148-a-runtime-adaptive-transformer-neural-network-accelerator-on-fpgas.md)**  
   実装：[✓](https://github.com/Kabir-Ehsan/Transformer_on_FPGA) ・ リポジトリ内被引用：0  
   トランスフォーマー全体を対象に、モジュール化した高水準合成設計とタイリング、実行時適応を組み合わせた稠密計算向けFPGAアクセラレータ。
@@ -3789,10 +3793,6 @@
 - **2024-10 · [PF‐GEMV: Utilization maximizing architecture in fast matrix–vector multiplication for GPT‐2 inference](2024-246cb5647f8b-pf-gemv-utilization-maximizing-architecture-in-fast-matrix-vector-multip.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   外積型プロセッサでGEMV時に遊ぶ処理要素へ、ベクトル側ポートへ行列を折り返し低精度で詰めて流すPF-GEMVで、8×8配列の利用率を12.5%から93.7%へ上げ、GPT-2 largeのバッチ1推論をサイクル計算で約7倍速くするアクセラレータ方式。
-
-- **2024-10 · [Markov Chain of Thought for Efficient Mathematical Reasoning](2024-2410.17635-markov-chain-of-thought-for-efficient-mathematical-reasoning.md)**  
-  実装：[✓](https://github.com/james-yw/Markov-Chain-of-Thought) ・ リポジトリ内被引用：0  
-  推論ステップごとに履歴を簡約した新しい問題へ置き換えて文脈とKVキャッシュを破棄するマルコフ思考連鎖で、長い数学推論のプロンプト長をほぼ一定に保ち、精度を維持しながら効率を1.90倍に高めた研究。
 
 - **2024-10 · [InAttention: Linear Context Scaling for Transformers](2024-2410.07063-inattention-linear-context-scaling-for-transformers.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -4147,7 +4147,7 @@
   ST-MoEは専門家混合（Mixture-of-Experts、MoE）モデルを単に巨大化するのではなく、学習の発散を防ぎ、下流の多様な自然言語課題で密モデルを上回るための設計を検討する研究である。ただしこれはモデル全体をGPUメモリ12GBで動かせるという意味ではなく、専門家の重み配置と分散通信を含めた大規模学習システムの研究である。
 
 - **2022-02 · [Competition-Level Code Generation with AlphaCode](2022-2203.07814-competition-level-code-generation-with-alphacode.md)**  
-  実装：✓ ・ リポジトリ内被引用：31  
+  実装：✓ ・ リポジトリ内被引用：32  
   AlphaCodeは、自然言語で与えられた競技プログラミング問題から、正しい実行プログラムを見つけるための生成・探索・選別システムである。評価では2021年12月のCodeforcesの10大会を後から模擬し、各問題最大10提出という条件で、参加者中の順位が平均して上位54.3%に相当した。
 
 - **2022-11 · [Iron: Private Inference on Transformers](2022-0ed2662d9eee-iron-private-inference-on-transformers.md)**  

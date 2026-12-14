@@ -52,6 +52,10 @@
   実装：✓ ・ リポジトリ内被引用：3  
   視覚トランスフォーマーの手前で再構成可能な最小の複数尺度パッチを自己回帰的に選ぶ軽量な注視モジュールにより、視覚トークンを最大100分の1へ減らし、長尺・4K動画への拡張と精度向上を両立する。
 
+- **2026-10 · [Measuring the Energy Cost of Completing Tasks with Quantized Language-Model Agents](2026-2610.32417-measuring-the-energy-cost-of-completing-tasks-with-quantized-language-mo.md)**  
+  実装：[✓](https://github.com/stephen122204/mantra-energy/tree/paper-1) ・ リポジトリ内被引用：2  
+  量子化エージェントのエネルギーをトークン単位ではなく完了タスク単位で測り直し、4ビットがトークン当たりでは安くても課題によっては完了当たり最大3.5倍高くなることと、その主因が余分なトークンであることを実機測定で示した。
+
 - **2026-09 · [Predict, Don't Iterate: Efficient Adaptive-Length Infilling for Diffusion Language Models](2026-2609.02108-predict-don-t-iterate-efficient-adaptive-length-infilling-for-diffusion-.md)**  
   実装：[✓](https://github.com/Hsu1023/PILL) ・ リポジトリ内被引用：2  
   PILLは、拡散言語モデル（diffusion language モデル）が文章やプログラムの既知の前半と後半の間を補完する課題（infilling）において、欠落部分の長さをあらかじめ固定しなければならない制約を扱う。既存の可変長方式は長さを反復探索したり生成途中に伸縮操作を挿入したりするため、推論回数が増える。
@@ -108,10 +112,6 @@
   実装：✓ ・ リポジトリ内被引用：1  
   土台の履歴を残したまま見せる文脈だけを畳み、表示済みの重複と読み終えたターンを可逆に除くことで、トークンを最大2.5倍減らしKVキャッシュを半減させるエージェントの文脈管理。
 
-- **2026-10 · [Measuring the Energy Cost of Completing Tasks with Quantized Language-Model Agents](2026-2610.32417-measuring-the-energy-cost-of-completing-tasks-with-quantized-language-mo.md)**  
-  実装：[✓](https://github.com/stephen122204/mantra-energy/tree/paper-1) ・ リポジトリ内被引用：1  
-  量子化エージェントのエネルギーをトークン単位ではなく完了タスク単位で測り直し、4ビットがトークン当たりでは安くても課題によっては完了当たり最大3.5倍高くなることと、その主因が余分なトークンであることを実機測定で示した。
-
 - **2026-10 · [MAServeBench: Benchmarking Multi-Agent LLM Serving Systems with Hierarchical Collaboration Workloads](2026-2610.40293-maservebench-benchmarking-multi-agent-llm-serving-systems-with-hierarchi.md)**  
   実装：[✓](https://github.com/ShengxuanQiu/MAServeBench) ・ リポジトリ内被引用：1  
   複数エージェントの協調を負荷の生成規則として組み立て、実現した作業を固定して解放と資源だけを変える比較を可能にしたベンチマークで、解放の順序付けが根の遅延を最大五十四パーセント増やし、期限達成は百パーセント対四パーセントに分かれることを示した。
@@ -127,6 +127,10 @@
 - **2026-09 · [Reliable Parallel Decoding in Masked Diffusion Language Models](2026-2609.36452-reliable-parallel-decoding-in-masked-diffusion-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   マスク拡散言語モデルの並列デコードで、層方向に安定した予測だけを候補にし、上流の未解決位置の累積エントロピーが予算を超える候補の確定を遅らせることで、固定ブロック順序なしに精度を保ちながら最高スループットを出す学習不要の確定規則。
+
+- **2026-09 · [Green AI: Cost of LLM-Based Code Completion](2026-2609.33918-green-ai-cost-of-llm-based-code-completion.md)**  
+  実装：[✓](https://doi.org/10.5281/zenodo.21971227) ・ リポジトリ内被引用：1  
+  コード補完のためにLLMをローカル実行する場合、モデルの正答率や生成速度だけでなく、入力文脈を処理するためのGPUエネルギーと、出力を逐次生成するためのGPUエネルギーを分けて評価する必要がある。量子化モデル、とくにQ4は同一モデル系のFP16に比べて省エネルギーな傾向があり、品質とエネルギーのPareto前線へ頻繁に現れる。
 
 - **2026-09 · [Dissecting GPU Utilization for LLM Inference on Nvidia Hopper](2026-2609.12923-dissecting-gpu-utilization-llm-inference-hopper.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -219,6 +223,10 @@
 - **2026-04 · [The Detection-Extraction Gap: Models Know the Answer Before They Can Say It](2026-2604.06613-the-detection-extraction-gap-models-know-the-answer-before-they-can-say-.md)**  
   実装：[✓](https://github.com/EdWangLoDaSc/know2say) ・ リポジトリ内被引用：1  
   答えが回収可能になる時点と強制抽出できる時点のずれを分布のずれとして定式化し、自由継続だけで検出と抽出を行う早期終了BAEEで直列生成を約7割減らしながら正解率も上げる、推論時計算の分析と手法。
+
+- **2026-04 · [Not All Local LLMs Are Equal: A Benchmark of Energy and Performance](2026-11a12b55d684-not-all-local-llms-are-equal-a-benchmark-of-energy-and-performance.md)**  
+  実装：[✓](https://doi.org/10.6084/m9.figshare.30777077) ・ リポジトリ内被引用：1  
+  コード課題で5つのローカルモデルをCPUだけで実行し精度と時間とエネルギーを測ると、最も省エネルギーなモデルと最も食うモデルで約3.1倍の差があり、例を3件示すと精度を保ったままエネルギーと時間が下がった。
 
 - **2026-04 · [NeuReasoner: Towards Explainable, Controllable, and Unified Reasoning via Mixture-of-Neurons](2026-2604.02972-neureasoner-towards-explainable-controllable-and-unified-reasoning-via-m.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -606,10 +614,6 @@
   実装：[✓](https://github.com/beesfleas/HoliBench) ・ リポジトリ内被引用：0  
   20モデル×7デバイス×3量子化×8推論系を精度・遅延・電力・メモリで統一測定し、実測プロファイルから制約付き配備構成まで選ぶ基盤。
 
-- **2026-09 · [Green AI: Cost of LLM-Based Code Completion](2026-2609.33918-green-ai-cost-of-llm-based-code-completion.md)**  
-  実装：[✓](https://doi.org/10.5281/zenodo.21971227) ・ リポジトリ内被引用：0  
-  コード補完のためにLLMをローカル実行する場合、モデルの正答率や生成速度だけでなく、入力文脈を処理するためのGPUエネルギーと、出力を逐次生成するためのGPUエネルギーを分けて評価する必要がある。量子化モデル、とくにQ4は同一モデル系のFP16に比べて省エネルギーな傾向があり、品質とエネルギーのPareto前線へ頻繁に現れる。
-
 - **2026-09 · [GGUF-Metadata Prediction of Single-Sequence llama.cpp Throughput Across Three Systems](2026-2609.14864-gguf-metadata-prediction-of-single-sequence-llama-cpp-throughput-across-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   ローカル大規模言語モデルを選ぶとき、GGUF形式の複数の量子化モデルを実際に読み込み、同じ入力長で速度を比較する作業は重い。
@@ -942,10 +946,6 @@
   実装：[✓](https://github.com/zinichakraborty/Diffusion-LLM-Quantization-Robustness) ・ リポジトリ内被引用：0  
   推論用重みを低ビットで表す学習後量子化（post-学習 量子化; PTQ）はこの費用を減らす有力な方法だが、自己回帰型で得られた量子化の知見を拡散型へそのまま適用できるとは限らない。重要な留保として、混合精度実験は量子化を模擬しても重みを浮動小数点形式で保存する方式であり、低ビットの実物理容量削減を実測した結果ではない。
 
-- **2026-04 · [Not All Local LLMs Are Equal: A Benchmark of Energy and Performance](2026-11a12b55d684-not-all-local-llms-are-equal-a-benchmark-of-energy-and-performance.md)**  
-  実装：[✓](https://doi.org/10.6084/m9.figshare.30777077) ・ リポジトリ内被引用：0  
-  コード課題で5つのローカルモデルをCPUだけで実行し精度と時間とエネルギーを測ると、最も省エネルギーなモデルと最も食うモデルで約3.1倍の差があり、例を3件示すと精度を保ったままエネルギーと時間が下がった。
-
 - **2026-04 · [Multi-objective Evolutionary Merging Enables Efficient Reasoning Models](2026-2604.06465-multi-objective-evolutionary-merging-enables-efficient-reasoning-models.md)**  
   実装：[✓](https://github.com/iacobellimario/L2S-MultiObjective-Evolutionary-Merging) ・ リポジトリ内被引用：0  
   速い思考モデルと遅い思考モデルの重み補間係数を精度と出力長の2目的で進化探索し、パレートフロントを求める学習不要のLong-to-Shortマージ手法。
@@ -1093,7 +1093,7 @@
   本論文は、推論に特化した大規模言語モデルが長い思考連鎖（Chain-of-Thought; CoT）を生成することで正答率を高める一方、単純な質問にも冗長な検証や反復を行ってしまう「過剰思考」を減らす研究を整理したサーベイである。
 
 - **2025-02 · [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](2025-2502.05171-scaling-up-test-time-compute-with-latent-reasoning-a-recurrent-depth-app.md)**  
-  実装：[✓](https://github.com/seal-rg/recurrent-pretraining) ・ リポジトリ内被引用：65  
+  実装：[✓](https://github.com/seal-rg/recurrent-pretraining) ・ リポジトリ内被引用：66  
   この研究は、推論時の計算量を思考連鎖（chain-of-thought; CoT）の出力トークン数ではなく、モデル内部の反復深さで増やす。入力を処理するprelude、共有されるrecurrent core、出力を作るcodaにTransformerを分け、coreを推論時に何回でも反復する。
 
 - **2025-05 · [ServeGen: Workload Characterization and Generation of Large Language Model Serving in Production](2026-2505.09999-servegen-workload-characterization-and-generation-of-large-language-mode.md)**  
