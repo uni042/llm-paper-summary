@@ -69,6 +69,12 @@
 
 ## 最新更新
 
+### 2026-12-16 — Nemotron 3.5 Decision／llama.cpp開発ビルド b13350まで
+
+- **モデル新規公開1件**: Nemotron 3.5 Decision 8B（2026-12-15、NVIDIA、NVIDIA初のdecision model。総8.49B、text生成をせずstate・質問・選択肢から各選択肢の確率を1回のforwardで返す。最大131,072-token入力、BF16 / NVFP4重みをOpenMDW-1.1で公開）。詳細はLLMリリース一覧側（llm-releases/nvidia.md）。
+- **llama.cpp開発ビルド b13298〜b13350（2026-12-15 UTC）**: Vulkanのnative FP8行列積（cooperative matrix）、CUDA Blackwell向けMoE MMQ tile拡大、VulkanのAMD GCN向けn-first量子化行列積、CUDA BF16 RMS_NORM高速化とrope融合等。いずれもpre-releaseで、正式版はv1.1.1のまま。[llama.cpp](inference-engines/llama-cpp/)
+- その他の監視対象フレームワーク（vLLM v0.35.0 / vLLM-Omni v0.35.0rc1 / SGLang v1.0.0 / TensorRT-LLM正式版v1.3.0（1.4系はrc7まででrcのみのため記録対象外） / TensorRT Edge-LLM v0.12.1 / ExLlamaV3 v1.7.4 / Ollama正式版v0.40.22（v0.40.23-rc0は公開候補版のみ） / LightLLM v1.2.0 / LMDeploy v0.18.0 / MLX v0.32.5・MLX-LM v0.32.2 / ROCm rocm-7.14.0 / DeepSpeed v0.20.3 / Megatron系 core_v0.20.1 / torchtitan v0.4.0 / HF Transformers v5.27.1）と、収録済みLLM系列（Qwen / DeepSeek / Gemma / Llama / Mistral / GLM / Kimi / MiniMax / Phi / Claude / Gemini / Grok / MiniCPM / StepFun / Liquid AI / Meta Muse / Recursive / Microsoft MAI / OpenAI GPT）に重要更新なし。MiniMax-M4-Highspeed（2026-12-14 UTC発表、公式pricing docsでmodel ID・価格を確認）は、土台のMiniMax M4自体が未収録のままの保留中の判断事項（2026-12-10 run記録）に関連するため、M4の判断と合わせて現状維持とし記録しなかった。新規系列候補としてInternLM Sage-Decision-1.5（2026-12-15）を確認したが、llm-releases/ に同系列ページがないため記録しなかった。保留中の判断事項2件（NVIDIA SoloSpec adapterのnvidiaページへの遡及記録、Aleph Alpha Bienenelfe-Miniの新規ページ化）は本runでは適用せず現状維持とした。
+
 ### 2026-12-15 — DeepSeek-V4.1-Flash-1214／llama.cpp開発ビルド b13269まで
 
 - **モデル新規公開1件**: DeepSeek-V4.1-Flash-1214（2026-12-14、DeepSeek、V4.1-Flashの後継snapshot。並列tool callによるend-to-end task時間の短縮、computer use / coding強化、重みはMIT licenseで公開、context 1M-token）。詳細はLLMリリース一覧側（llm-releases/deepseek.md）。

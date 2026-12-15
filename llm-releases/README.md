@@ -47,6 +47,7 @@ modelを比較するときは「flagship」「frontier」のような宣伝上�
 | 2026-09-20 | Step 5 Preview | StepFun | 総600B / 有効27Bの疎MoE。公式BF16重みのrepo commitは2026-09-20、最大1M context。画像入力は仕様表に記載。 | [StepFun系](stepfun.md) |
 | 2026-11-23 | GLM-5.4 | GLM | GLM系初のLoop Transformer flagship。750B規模baseの28層を2回反復しparameter増なしで推論深度を増やす。hybrid KV cacheとsparse attention index再利用で1M context対応。GLM Coding Planで提供。 | [GLM系](glm.md) |
 | 2026-12-14 | DeepSeek-V4.1-Flash-1214 | DeepSeek | V4.1-Flashの後継snapshot。並列tool callでend-to-endのtask時間を短縮し、computer useとcodingを強化。Web / App / APIで提供し、重みはMIT licenseで公開、context 1M-token。公式評価は著者報告値で、hardware実測tokens/sの倍率とは区別する。 | [DeepSeek系](deepseek.md) |
+| 2026-12-15 | Nemotron 3.5 Decision 8B | NVIDIA Nemotron | NVIDIA初のdecision model。総8.49B、text生成をせず選択肢ごとの確率を1回のforwardで返す。最大131,072-token入力、BF16 / NVFP4重みをOpenMDW-1.1で公開。 | [NVIDIA Nemotron系](nvidia.md) |
 | 2026-08-12 | Grok 4.6 | Grok | 長時間agent、coding、visual / interactive taskを重点にした上位model。最大500K-token context。 | [Grok系](grok.md) |
 | 2026-06-03 | Gemma 4 12B Unified | Gemma | Gemma 4世代の12B級open-weight Unified model。大規模MoEよりweight規模が小さく、量子化時のローカル利用も検討しやすい帯域。 | [Gemma系](gemma.md) |
 | 2026-06-01 | MiniMax M3 | MiniMax | 1M contextとimage / video入力を持つopen-weight multimodal model。coding・multi-step agent workを対象。 | [MiniMax系](minimax.md) |

@@ -100,6 +100,18 @@ b11888からb11912までの差分を追加。すべてpre-release開発ビルド
 
 一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b11901 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11905 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11909 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11910 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11912
 
+## 2026-12-15 — llama.cpp b13298〜b13350（開発ビルド）
+
+b13269の続き。開発ビルドは b13350（2026-12-15）まで進んだ（この帯でrelease tagの存在を公式releases APIで確認したのは b13298・b13299・b13302・b13304・b13327・b13331・b13332・b13333・b13334・b13335・b13338・b13340・b13341・b13342・b13343・b13344・b13345・b13346・b13350 の19件）。いずれもpre-releaseの開発ビルドであり正式版ではない（正式版はv1.1.1のまま）。番号の範囲であって全番号にreleaseがある意味ではない。重要変更だけを拾う。性能値は各release noteに公表されていないため倍率は記録しない。
+
+- **Vulkan: native FP8行列積を追加（b13345）**: cooperative matrix（cm1 / cm2）でE4M3をnativeに扱うFP8 matmulを実装。量子化pipeline、activation scale、MUL_MAT_ID（MoE用）、batched / broadcast入力、split-K / Stream-Kへ対応し、native FP8でのdecodeも可能になった。RDNA4ではFP8 coopmatをmat-vec経路より優先する。
+- **CUDA: BlackwellでMoEのMMQ tileを拡大（b13344）**: Blackwell向けにMoEの量子化行列積（MMQ）のtileを広げた。対象はBlackwell世代のみで、他世代の経路は変わらない。
+- **Vulkan: AMD GCN向けn-first量子化行列積（b13304）**: AMD GCNでのprompt processing向けに、n-first配置の量子化matmul modeを追加し、大きいubatch向けの調整も含む。GCN固有の経路で、他vendor向けではない。
+- **CUDA: BF16 RMS_NORM高速化とrope融合（b13340 / b13332）**: 行長2,049〜4,096のBF16 RMS_NORMを高速化し、BF16 ropeとそのF32 castを融合して rms_norm_mul_rope へBF16入力を直接渡せるようにした。中間tensorの往復とkernel launchを減らす変更。
+- **RPC: buffer解放時にserver側のcache済みgraphを消去（b13350）**: clientがFREE_BUFFERでgraph uidを忘れる一方、serverはcache entryを保持したままとなり、上限（1,024件）到達後に全graphがevictされて再計算になる不整合を修正。分散実行（RPC）利用時のみの変更。
+
+一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b13345 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13344 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13304 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13340 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13332 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13350
+
 ## 2026-12-14 — llama.cpp b13263〜b13269（開発ビルド）
 
 b13171の続き。開発ビルドは b13269（2026-12-14）まで進んだ（この帯でrelease tagの存在を個別に確認したのは b13263・b13264・b13265・b13267・b13269。b13266・b13268は公式releases APIで404でありreleaseがない）。いずれもpre-releaseの開発ビルドであり正式版ではない（正式版はv1.1.1のまま）。番号の範囲であって全番号にreleaseがある意味ではない。重要変更だけを拾う。
