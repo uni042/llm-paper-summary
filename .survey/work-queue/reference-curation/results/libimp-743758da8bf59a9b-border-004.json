@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-743758da8bf59a9b-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.20394",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.20394",
+    "identity_tokens": [
+      "arXiv:2612.20394"
+    ],
+    "reason": "マスク拡散LLMの並列デコードで空間的不確実性を扱う学習不要デコーダSHOREの提案であり、デコード過程には関係するが主眼は固定フォワード予算内での生成精度の改善で、推論効率やシステム機構への貢献は確認できないためborderlineとした。",
+    "first_checked_at": "2026-12-15T22:19:04+00:00",
+    "last_checked_at": "2026-12-15T22:19:04+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "SHORE: Parallel Decoding of Masked Diffusion LLMs under Spatial Uncertainty"
+  },
+  "processed_at": "2026-12-15T22:19:04+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-743758da8bf5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

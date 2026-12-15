@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-12-15T17:35:13+00:00",
-  "record_count": 41170,
+  "updated_at": "2026-12-15T22:19:06+00:00",
+  "record_count": 41172,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -600028,6 +600028,30 @@
         "papers/inference/99-other-inference-systems/2021-2101.01321-i-bert-integer-only-bert-quantization.md"
       ],
       "title": "Protection against Source Inference Attacks in Federated Learning"
+    },
+    "arXiv:2612.19902": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.19902",
+      "identity_tokens": [
+        "arXiv:2612.19902"
+      ],
+      "reason": "タイトルを確認した結果、本論文は等変機械学習原子間ポテンシャル（MLIP）の角度解像度適応に関する原子シミュレーション分野の応用であり、LLM推論システムとは無関係な主題がタイトル自体に明示されているため、タイトル先行走査でunrelatedとした。",
+      "first_checked_at": "2026-12-15T22:19:03+00:00",
+      "last_checked_at": "2026-12-15T22:19:03+00:00",
+      "linked_from": [],
+      "title": "Distance-Dependent Angular Resolution for Equivariant Interatomic Potentials"
+    },
+    "arXiv:2612.21296": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.21296",
+      "identity_tokens": [
+        "arXiv:2612.21296"
+      ],
+      "reason": "非同期マルチエージェント委員会の合意形成に対する検証・ガバナンス枠組みQuorumGuardであり、レイテンシの理論解析を含むものの主題はエージェント合意の正しさと統治であってLLM推論システムの実行機構への貢献は確認できないためunrelatedとした。",
+      "first_checked_at": "2026-12-15T22:19:04+00:00",
+      "last_checked_at": "2026-12-15T22:19:04+00:00",
+      "linked_from": [],
+      "title": "QuorumGuard: Architecture, Verification, and Governance for Asynchronous Multi-Agent Consensus in Autonomous Systems"
     }
   }
 }

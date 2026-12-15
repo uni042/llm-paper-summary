@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-15T17:35:13+00:00",
-  "record_count": 16470,
+  "updated_at": "2026-12-15T22:19:06+00:00",
+  "record_count": 16475,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -260223,6 +260223,71 @@
       ],
       "borderline_recheck_count": 0,
       "title": "A task-based data-flow methodology for programming heterogeneous systems with multiple accelerator APIs"
+    },
+    "arXiv:2612.21580": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.21580",
+      "identity_tokens": [
+        "arXiv:2612.21580"
+      ],
+      "reason": "オンデバイスのエージェントメモリをクエリ時にジャストインタイム構築して再利用する枠組みであり、端末上のLLM呼び出しコスト削減には関連するが、主題はエージェントのメモリ管理であって推論実行・サービング機構そのものへの貢献は間接的なためborderlineとした。",
+      "first_checked_at": "2026-12-15T22:19:04+00:00",
+      "last_checked_at": "2026-12-15T22:19:04+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory"
+    },
+    "arXiv:2612.20623": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.20623",
+      "identity_tokens": [
+        "arXiv:2612.20623"
+      ],
+      "reason": "プレフィックスキャッシュ互換やデコード速度を設計要件に含む階層推論モデルの新規アーキテクチャClocked HRMの提案であり、推論効率を意識した設計ではあるが主題はモデル構造と学習でありサービング機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-15T22:19:04+00:00",
+      "last_checked_at": "2026-12-15T22:19:04+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Clocked HRM: A Two-Timescale Hierarchical Reasoning Model"
+    },
+    "arXiv:2612.20573": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.20573",
+      "identity_tokens": [
+        "arXiv:2612.20573"
+      ],
+      "reason": "ハイブリッドLLMの線形層がソフトマックス層のKVに依存する現象の解析と、新しい回帰層CW-KDNおよび蒸留法の提案であり、KVメモリ削減に関連はするがモデル構造・学習側の貢献が中心で推論システム機構への直接貢献は限定的なためborderlineとした。",
+      "first_checked_at": "2026-12-15T22:19:04+00:00",
+      "last_checked_at": "2026-12-15T22:19:04+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Do Linear Layers Really Remember? Disentangling Recurrent Memory from Softmax Free-Riding in Hybrid LLMs"
+    },
+    "arXiv:2612.20394": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.20394",
+      "identity_tokens": [
+        "arXiv:2612.20394"
+      ],
+      "reason": "マスク拡散LLMの並列デコードで空間的不確実性を扱う学習不要デコーダSHOREの提案であり、デコード過程には関係するが主眼は固定フォワード予算内での生成精度の改善で、推論効率やシステム機構への貢献は確認できないためborderlineとした。",
+      "first_checked_at": "2026-12-15T22:19:04+00:00",
+      "last_checked_at": "2026-12-15T22:19:04+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "SHORE: Parallel Decoding of Masked Diffusion LLMs under Spatial Uncertainty"
+    },
+    "arXiv:2612.20456": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.20456",
+      "identity_tokens": [
+        "arXiv:2612.20456"
+      ],
+      "reason": "MoEモデルの知的財産保護のための透かし検証フレームワークAttestMoEであり、エッジ推論基盤との共設計には触れるものの主題はモデルの真正性証明・セキュリティであり推論システムの効率機構ではないためborderlineとした。",
+      "first_checked_at": "2026-12-15T22:19:04+00:00",
+      "last_checked_at": "2026-12-15T22:19:04+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "AttestMoE: Adaptive and Efficient Attestation Framework for Mixture-of-Experts LLMs"
     }
   }
 }
