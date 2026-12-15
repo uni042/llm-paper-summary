@@ -23,7 +23,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - [06-moe-quantization-compression](../06-moe-quantization-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（448本）
+## 自動生成の論文一覧（452本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/09-kernel-runtime-compilation/)
 
@@ -934,6 +934,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：✓ ・ リポジトリ内被引用：0  
   注意カーネルの固有空間で似たトークンをハッシュによりまとめ、プロンプトをモデル投入前に圧縮する訓練不要の方式。高圧縮で連続平均より品質を保つが、遅延では常に見劣りするため、圧縮率で経路を切り替える適応型が実用形になる。
 
+- **2026-06 · [SET: Stream-Event-Triggered Scheduling for Efficient CUDA Graph Pipelines](2026-2606.05495-set-stream-event-triggered-scheduling-for-efficient-cuda-graph-pipelines.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  代表的な定量結果として、RTX 3090とRTX 5090上の6種類のワークロードで、最先端のCUDAグラフ系スケジューリング手法に対して1.15〜1.44倍の高速化と、スケジューリングオーバーヘッドの18〜54%削減を達成した。
+
 - **2026-06 · [P-Cast Precision in FP8 Attention: Sink-Induced Collapse and the Optimality of S=2^8](2026-2606.06521-p-cast-precision-in-fp8-attention-sink-induced-collapse-and-the-optimali.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   アテンションシンク下でFP8変換により確率値がゼロへ落ちる崩壊を閉形式で定量化し、逆方向走査とスケール256のどちらでも解消でき、256が三条件を満たす最適な静的スケールであることを示す分析。
@@ -1061,6 +1065,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-04 · [Ragged Paged Attention: A High-Performance and Flexible LLM Inference Kernel for TPU](2026-2604.15464-ragged-paged-attention-a-high-performance-and-flexible-llm-inference-ker.md)**  
   実装：[✓](https://github.com/vllm-project/tpu-inference/blob/main/tpu_inference/kernels/ragged_paged_attention/v3/kernel.py) ・ リポジトリ内被引用：0  
   細粒度タイル化、KV更新と注意計算の融合パイプライン、負荷分布ごとの専用コンパイルでTPUの不揃い実行を扱う注意カーネルで、帯域利用率86パーセントと演算利用率73パーセントを実測した。
+
+- **2026-04 · [Partitioning Unstructured Sparse Tensor Algebra for Load-Balanced Parallel Execution](2026-2604.17198-partitioning-unstructured-sparse-tensor-algebra-for-load-balanced-parall.md)**  
+  実装：[✓](https://github.com/rootjalex/nacho) ・ リポジトリ内被引用：0  
+  特定のカーネル向けには、並列マージの考え方に基づく負荷均衡アルゴリズムが知られていたが、二項演算や1〜2次元のテンソルに特化していた。
 
 - **2026-04 · [LP-GEMM: Integrating Layout Propagation into GEMM Operations](2026-2604.04599-lp-gemm-integrating-layout-propagation-into-gemm-operations.md)**  
   実装：[✓](https://github.com/czariv/simple_attention) ・ リポジトリ内被引用：0  
@@ -1352,6 +1360,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：✓ ・ リポジトリ内被引用：2  
   全専門家を毎回動かさないことで計算量を抑えられるが、実装上はトークンを専門家ごとに並べ替える入力転置、専門家の行列積、出力の再結合、GPUメモリの読み書きが必要になる。従来の高速化では、重みの構造化枝刈りによる疎性と、トークンが選択された専門家にだけ存在するという活性側の疎性を別々に扱うことが多かった。
 
+- **2025-02 · [LLM Inference Acceleration via Efficient Operation Fusion](2025-2502.17728-llm-inference-acceleration-via-efficient-operation-fusion.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  レイヤー正規化とソフトマックスの分母集約を、後続の線形層との可換性を使って行列積の後へ繰り延べ、集約をSIMD側で並行実行して遅延を隠す代数等価な演算融合を提案し、自社アクセラレータCorsairでLlama 2/3の推論遅延を約20%削減したと報告する無損失の最適化。
+
 - **2025-12 · [KV Admission: Learning What to Write for Efficient Long-Context LLM Inference](2025-2512.17452-kv-admission-learning-what-to-write-for-efficient-long-context-llm-infer.md)**  
   実装：[✓](https://github.com/EMCLab-Sinica/WG-KV) ・ リポジトリ内被引用：1  
   KV破棄（追い出し）は容量を制限できる一方、一度書いたKVを後で捨てるため、不要な書込みや一時的なメモリ使用を防ぎにくい。本論文はこの二方式に先立つ第三の操作として、KV受入れ（admission）を明示的に定式化する。
@@ -1371,6 +1383,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2025-11 · [Efficient Kernel Mapping and Comprehensive System Evaluation of LLM Acceleration on a CGLA](2025-2512.00335-efficient-kernel-mapping-and-comprehensive-system-evaluation-of-llm-acce.md)**  
   実装：[✓](https://github.com/Takuto-Ando/IMAX3-LLM) ・ リポジトリ内被引用：1  
   汎用の粗粒度線形アレイIMAXへllama.cppの量子化カーネルを写像してQwen3を動かし、FPGA実測とASIC投影で、遅延はGPUに劣るが電力遅延積は最大44.4倍良いことを示した包括評価。
+
+- **2025-10 · [Automatically Generating ML Compiler Backends from Tensor Accelerator ISA Descriptions](2025-2510.09932-automatically-generating-ml-compiler-backends-from-tensor-accelerator-is.md)**  
+  実装：[✓](https://github.com/act-compiler/act) ・ リポジトリ内被引用：1  
+  命令セット記述だけから機械学習コンパイラのバックエンドを自動生成し、Trainiumで本家コンパイラの2.3倍の生成カバレッジ、Gemminiで手調整ライブラリ比最大6.88倍を達成したバックエンド生成器。
 
 - **2025-08 · [FlexQ: Efficient Post-training INT6 Quantization for LLM Serving via Algorithm-System Co-Design](2025-2508.04405-flexq-efficient-post-training-int6-quantization-for-llm-serving-via-algo.md)**  
   実装：[✓](https://github.com/FlyFoxPlayer/FlexQ) ・ リポジトリ内被引用：1  
@@ -1471,10 +1487,6 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2025-10 · [Exact Causal Attention with 10% Fewer Operations](2025-2510.05175-exact-causal-attention-with-10-fewer-operations.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   本研究は、自己回帰型Transformerの因果注意（causal 注意機構）を、近似やトークン削除を行わずに、計算に必要な加減算・乗算を減らす問題を扱う。構造を利用することで、通常の三角領域だけを計算する行列積に対して約9.4%の主要な乗算を削減し、再帰的な適用では理論上約11.1%の削減が可能とする。
-
-- **2025-10 · [Automatically Generating ML Compiler Backends from Tensor Accelerator ISA Descriptions](2025-2510.09932-automatically-generating-ml-compiler-backends-from-tensor-accelerator-is.md)**  
-  実装：[✓](https://github.com/act-compiler/act) ・ リポジトリ内被引用：0  
-  命令セット記述だけから機械学習コンパイラのバックエンドを自動生成し、Trainiumで本家コンパイラの2.3倍の生成カバレッジ、Gemminiで手調整ライブラリ比最大6.88倍を達成したバックエンド生成器。
 
 - **2025-10 · [Accelerating Attention with Basis Decomposition](2025-2510.01718-accelerating-attention-with-basis-decomposition.md)**  
   実装：[✓](https://github.com/abcbdf/basis-decomposition-official) ・ リポジトリ内被引用：0  
@@ -1589,6 +1601,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2024-04 · [CATS: Contextually-Aware Thresholding for Sparsity in Large Language Models](2024-2404.08763-cats-contextually-aware-thresholding-for-sparsity-in-large-language-mode.md)**  
   実装：[✓](https://github.com/ScalingIntelligence/CATS) ・ リポジトリ内被引用：32  
   大規模言語モデルの多層パーセプトロン（MLP）では、活性値の小さい中間ニューロンも密行列積の対象となる。特にバッチが小さい自己回帰復号では、重みをGPUメモリから読む帯域が処理時間を制限しやすい。混合専門家（MoE）モデルは一部の専門家だけを選ぶが、通常のLlama2やMistralの密なGated-MLPにはそのような明示的な専門家選択器がない。
+
+- **2024-11 · [XGrammar: Flexible and Efficient Structured Generation Engine for Large Language Models](2024-2411.15100-xgrammar-flexible-and-efficient-structured-generation-engine-for-large-l.md)**  
+  実装：[✓](https://github.com/mlc-ai/xgrammar) ・ リポジトリ内被引用：25  
+  構造化生成の文法チェックを高速化するため、語彙を事前検査できるトークンと実行時検査が必要なトークンに分け、前者はマスクをキャッシュし、後者は永続スタックで処理し、文法計算をGPU推論と重ねるエンジン。既存ライブラリより最大で100倍以上速く、サービング全体ではほぼゼロの追加コストになった。
 
 - **2024-10 · [ThunderKittens: Simple, Fast, and Adorable AI Kernels](2024-2410.20399-thunderkittens-simple-fast-and-adorable-ai-kernels.md)**  
   実装：[✓](https://github.com/HazyResearch/ThunderKittens) ・ リポジトリ内被引用：25  

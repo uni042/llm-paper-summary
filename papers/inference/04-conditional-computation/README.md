@@ -5,7 +5,7 @@
 MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり、この系統では主にTransformer本体の実行深度や処理対象tokenを動的に変える。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（285本）
+## 自動生成の論文一覧（302本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/04-conditional-computation/)
 
@@ -778,6 +778,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
   実装：[✓](https://github.com/bzluan/AdaptPrune) ・ リポジトリ内被引用：2  
   画像を扱う大規模視覚言語モデル（LVLM）では、視覚エンコーダが作る数百から数千の画像パッチ表現が言語モデルへトークンとして挿入される。画像が高解像度になると、視覚トークンは言語側の自己注意やFFNにも流れ、プリフィル計算量、後続のKVキャッシュ容量、生成時の注意計算に影響する。画像トークンの一部を早い層で取り除けば、後続層の計算と記憶を減らせる。
 
+- **2025-02 · [Prompt-based Depth Pruning of Large Language Models](2025-2502.04348-prompt-based-depth-pruning-of-large-language-models.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  ブロックの重要度が課題で違うことに着目し、候補の省略集合を課題尤度で作りプロンプトごとに軽量ルーターが選ぶ動的深さ枝刈りPuDDingで、約22パーセント削減でも静的枝刈りより正解率を上げつつ1.2倍台の生成高速化を得る。
+
 - **2025-02 · [Infinite Retrieval: Attention Enhanced LLMs in Long-Context Processing](2025-2502.12962-infinite-retrieval-attention-enhanced-llms-in-long-context-processing.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   単純な窓移動では古い区間を忘れ、KVキャッシュ圧縮では過去情報の一部を固定された埋め込み表現として保存するため、質問に必要な文を失うことがある。
@@ -806,6 +810,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
   実装：✓ ・ リポジトリ内被引用：1  
   Pyramid Token Pruning（PTP）は、追加学習なしで、画像全体に対するタイルの重要度、タイル内部のパッチ重要度、ユーザーの指示文に対するパッチ関連度を三段階で組み合わせる方式である。
 
+- **2025-08 · [SCOPE: A Generative Approach for LLM Prompt Compression](2025-2508.15813-scope-a-generative-approach-for-llm-prompt-compression.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  プロンプトを意味的チャンクへ分けて軽量要約モデルで書き換える学習不要の生成型プロンプト圧縮で、トークン削除型より文脈の整合性を保ち、高圧縮率ほど選択型の比較対象への優位が大きくなる方式。
+
 - **2025-08 · [Accelerating LLM Reasoning via Early Rejection with Partial Reward Modeling](2025-2508.01969-accelerating-llm-reasoning-via-early-rejection-with-partial-reward-model.md)**  
   実装：[✓](https://github.com/scheshmi/accelerated-reasoning-ER-PRM) ・ リポジトリ内被引用：1  
   過程報酬モデル(PRM)を再学習なしでτトークン時点の部分報酬評価器として転用し、見込みの薄い探索ビームをステップ途中で早期棄却することで精度を維持しつつ推論FLOPsを最大9倍削減した手法。
@@ -826,6 +834,14 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
   実装：[✓](https://github.com/Xnhyacinth/HyCo2) ・ リポジトリ内被引用：1  
   HyCo2（Hybrid Context Compression）は、長文脈の検索拡張生成（Retrieval-Augmented Generation; RAG）で、必要な情報を保持しながら入力トークン数を減らす圧縮方式である。デフォルトでは16個の潜在クエリと、原文トークンの上位10%を保持する設定である。
 
+- **2025-04 · [LVLM_CSP: Accelerating Large Vision Language Models via Clustering, Scattering, and Pruning for Reasoning Segmentation](2025-2504.10854-lvlm-csp-accelerating-large-vision-language-models-via-clustering-scatte.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  推論セグメンテーション向けに、代表トークンでの粗推論→全トークンの再投入→[SEG]注意での大胆な枝刈りという学習不要の3段階で画像トークンを間引き、計算量65パーセント削減と精度実質維持を両立した手法。
+
+- **2025-03 · [VQToken: Neural Discrete Token Representation Learning for Extreme Token Reduction in Video Large Language Models](2025-2503.16980-vqtoken-neural-discrete-token-representation-learning-for-extreme-token-.md)**  
+  実装：[✓](https://github.com/Hai-chao-Zhang/VQToken) ・ リポジトリ内被引用：1  
+  視覚トークンを適応型ベクトル量子化で離散コードブックへ写し、位置はトークンハッシュで保持することで、動画入力を元長の0.07〜0.14%まで縮めながら精度低下を小さく抑えた極端トークン削減の枠組み。
+
 - **2025-03 · [Local Information Matters: Inference Acceleration For Grounded Conversation Generation Models Through Adaptive Local-Aware Token Pruning](2025-2503.23959-local-information-matters-inference-acceleration-for-grounded-conversati.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   提案する適応的局所認識トークン剪定は、画像を複数の意味的にまとまった領域へ分け、領域ごとに保持するトークンを確保する。OMG-LLaVAでも同程度の削減条件で、検証集合のAPが24.1から26.2、領域の重なり率が58.0から61.0へ改善した。
@@ -842,9 +858,21 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
   実装：✓ ・ リポジトリ内被引用：0  
   高解像度画像や動画では視覚トークン数が大きくなり、言語モデルの注意計算、鍵・値キャッシュ（KV キャッシュ）、初回トークン生成までの遅延が増加する。Glance2Gazeは、最初に画像全体を眺めて必要な細部へ視線を絞るという着想を二つの計算機構へ具体化する。
 
+- **2025-11 · [Concept than Document: Context Compression via AMR-based Conceptual Entropy](2025-2511.18832-concept-than-document-context-compression-via-amr-based-conceptual-entro.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  検索文書をAMRグラフ化し、概念エントロピーとt検定で重要な概念だけを残して文脈を約50%に圧縮することで、PopQAで全バックボーンのAUCをバニラより改善した、意味構造を使うRAG文脈圧縮の研究。
+
 - **2025-10 · [LiteStage: Latency-aware Layer Skipping for Multi-stage Reasoning](2025-2510.14211-litestage-latency-aware-layer-skipping-for-multi-stage-reasoning.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   LiteStageは、複雑な質問を短い複数段階に分けて解く小型言語モデルについて、各段階に同じ数の層スキップを適用するのではなく、段階ごとの正答率と実際の推論遅延を測定してスキップ予算を配分する手法である。
+
+- **2025-10 · [Compressing Many-Shots in In-Context Learning](2025-2510.16092-compressing-many-shots-in-in-context-learning.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  凍結した対象モデルの各層へ層専用の圧縮表現を渡すMemComで多ショットの例を3倍から8倍に圧縮し、高圧縮でも分類精度の低下を1割未満に抑えた層別圧縮方式。
+
+- **2025-10 · [BRIEF-Pro: Universal Context Compression with Short-to-Long Synthesis for Fast and Accurate Multi-Hop Reasoning](2025-2510.13799-brief-pro-universal-context-compression-with-short-to-long-synthesis-for.md)**  
+  実装：[✓](https://github.com/JasonForJoy/BRIEF) ・ リポジトリ内被引用：0  
+  短い種データから長文脈の訓練データを合成し、質問に効く証拠だけを文数指定つきで要約する3B圧縮器BRIEF-Proにより、1万語超の検索文脈を32倍に圧縮しながら70B読み手のQA性能を既存圧縮より平均4.67パーセント高く保った文脈圧縮の研究。
 
 - **2025-10 · [APCE: Adaptive Progressive Context Expansion for Long Context Processing](2025-2510.12051-apce-adaptive-progressive-context-expansion-for-long-context-processing.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -862,9 +890,21 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
   実装：✓ ・ リポジトリ内被引用：0  
   一方、GRIFFINなどの学習不要な方式は、プリフィル中に観測した活性から「生成中に使うニューロン」を決め、その固定マスクをデコードで再利用する。論文v2では、50% FFN疎化の長文生成でGRIFFINよりPPLを最大45.10%、Kullback–Leibler divergence（KLD）を最大25.73%減らした。
 
+- **2025-07 · [Enhancing RAG Efficiency with Adaptive Context Compression](2025-2507.22931-enhancing-rag-efficiency-with-adaptive-context-compression.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  文書を重要な情報が前方に寄る多粒度の埋め込み列へオフライン圧縮し、推論時はセレクタが埋め込みを段階的に入れて十分な時点で止めることで質問ごとに圧縮率を変え、通常のRAG比で4倍超の高速化と平均Match 35.23を両立した文脈圧縮の枠組み。
+
 - **2025-06 · [Fine-grained Token Allocation Via Operation Pruning for Efficient MLLMs](2025-2507.02909-fine-grained-token-allocation-via-operation-pruning-for-efficient-mllms.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   従来の視覚トークン枝刈りは、重要と判定した少数のトークンを残すが、どの層・どのモジュールも同じ数の視覚トークンを処理しがちである。LLaVA-NeXT-7Bの実験では、視覚トークンを一律に減らす比較方式より同一演算予算で精度を保ち、特定の強圧縮条件ではTFLOPs86%削減とプリフィル CUDA遅延83%削減を平均性能約1%低下で報告する。
+
+- **2025-06 · [Exchangeability in Neural Network and its Application to Dynamic Pruning](2025-2506.02210-exchangeability-in-neural-network-and-its-application-to-dynamic-pruning.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  パラメータと中間値の交換可能性という対称性を使い、交換可能な値の一部だけを計算して統計的に打ち切りを判断する動的枝刈りExPruneを提案し、ReLUの負入力を早期予測する実体化で、精度低下なしにFLOPsを最大26.3%、精度低下1%以内で最大39.05%削減した理論主導の推論最適化。
+
+- **2025-06 · [ECoRAG: Evidentiality-guided Compression for Long Context RAG](2025-2506.05167-ecorag-evidentiality-guided-compression-for-long-context-rag.md)**  
+  実装：[✓](https://github.com/ldilab/ECoRAG) ・ リポジトリ内被引用：0  
+  各文が正解を支える根拠になるかという証拠性で検索文書を文単位に順序付けして残し、軽量な評価器が根拠の十分さを判定して不足分だけ文を足すことで、質問ごとに圧縮量を調整する検索拡張生成の文脈圧縮の研究。
 
 - **2025-05 · [STAR: Stage-Wise Attention-Guided Token Reduction for Efficient Large Vision-Language Models Inference](2025-2505.12359-star-stage-wise-attention-guided-token-reduction-for-efficient-large-vis.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -996,6 +1036,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
   実装：✓ ・ リポジトリ内被引用：4  
   文の意味が安定している間は、生成トークンが変わっても必要なFFNニューロンの集合は大きく変わらない。プリフィル時に文単位の重要ニューロンを決めて生成中に固定し、トークンごとの予測器と頻繁な重み配置変更を避ける。
 
+- **2024-10 · [Rethinking Token Reduction for State Space Models](2024-2410.14725-rethinking-token-reduction-for-state-space-models.md)**  
+  実装：[✓](https://github.com/wuyushuwys/ToR_SSM) ・ リポジトリ内被引用：3  
+  Mamba向けに、隠れ状態由来の重要度でトークンを分類し枝刈りとマージを使い分ける学習後トークン削減を作り、演算2割減でも既存削減法より平均正解率を約9ポイント高く保つ。
+
 - **2024-06 · [DEED: Dynamic Early Exit on Decoder for Accelerating Encoder-Decoder Transformer Models](2024-2311.08623-deed-dynamic-early-exit-on-decoder-for-accelerating-encoder-decoder-tran.md)**  
   実装：✓ ・ リポジトリ内被引用：3  
   浅い層の表現を深い層の状態としてそのままコピーする従来の停止・コピー方式は、層間の意味表現の違いを無視して精度を損なう。正式版のT5-large・SQuADでは、総遅延が221.9msから57.6ms（約74.0%短縮）、F1が92.1から91.6となった。
@@ -1008,6 +1052,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
   実装：✓ ・ リポジトリ内被引用：2  
   FiRST（Finetuning Router-Selective Transformers）は、入力系列によって必要なTransformer層が異なるという観察に基づき、各層の前へ軽量ルータを挿入して推論時に通過層を選択する方式である。
 
+- **2024-09 · [Parse Trees Guided LLM Prompt Compression](2024-2409.15395-parse-trees-guided-llm-prompt-compression.md)**  
+  実装：[✓](https://github.com/LengendaryHippopotamus/PartPrompt) ・ リポジトリ内被引用：2  
+  プロンプト圧縮を構文木と文書階層の大域木の枝刈りへ変換し、局所エントロピーと節点値調整で選ぶPartPromptを提案し、残存率20%のBBCnewsでBLEU 13.69と、生成型を含む比較対象の9.22から11.31を上回った。
+
 - **2024-07 · [FlexAttention for Efficient High-Resolution Vision-Language Models](2024-2407.20228-flexattention-for-efficient-high-resolution-vision-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   高解像度画像の注意マップから重要領域の高解像度トークンだけを約1割選んで階層型自己注意へ入れることで、V BenchやTextVQAの精度を上げながら計算量を約3割から4割減らす視覚言語モデルの効率化。
@@ -1015,6 +1063,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
 - **2024-02 · [EE-Tuning: An Economical yet Scalable Solution for Tuning Early-Exit Large Language Models](2024-2402.00518-ee-tuning-an-economical-yet-scalable-solution-for-tuning-early-exit-larg.md)**  
   実装：[✓](https://github.com/pan-x-c/EE-LLM) ・ リポジトリ内被引用：2  
   EE-Tuningは、既存の大規模言語モデル（Large Language モデル; LLM）を、全パラメータの再学習なしに早期終了（early exit）できるモデルへ変換する手法である。論文本文では13Bの追加学習を4基のA800 GPUで約5時間、ピークGPUメモリ約20GB、70Bを約30時間、ピーク約78GBと報告する。
+
+- **2024-12 · [FlashSloth: Lightning Multimodal Large Language Models via Embedded Visual Compression](2024-2412.04317-flashsloth-lightning-multimodal-large-language-models-via-embedded-visua.md)**  
+  実装：[✓](https://github.com/codefanw/FlashSloth) ・ リポジトリ内被引用：1  
+  視覚トークンを注意プーリングで81個へ圧縮し、言語モデル内部に埋めた9個のクエリで指示関連の視覚情報を引き直して損失を補うことで、応答時間を約半分以下にしながら小型マルチモーダルモデルとして競合する性能を保った効率化手法。
 
 - **2024-11 · [freePruner: A Training-free Approach for Large Multimodal Model Acceleration](2024-2411.15446-freepruner-a-training-free-approach-for-large-multimodal-model-accelerat.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -1027,6 +1079,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
 - **2024-09 · [Normalized Narrow Jump To Conclusions: Normalized Narrow Shortcuts for Parameter Efficient Early Exit Transformer Prediction](2024-2409.14091-normalized-narrow-jump-to-conclusions-normalized-narrow-shortcuts-for-pa.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   Early-Exit用JTC線形ショートカットのH×Hパラメータ膨張に対し、中間次元H/100の低ランク分解とBatchNorm前置を組み合わせたN-NJTCを提案し、パラメータ数を97%超削減しつつGPT2-XL・Phi3-Mini・Llama2-7Bの深度50%までの早期脱出で恒等写像を一貫して上回った。
+
+- **2024-08 · [Practical Token Pruning for Foundation Models in Few-shot Conversational Virtual Assistant Systems](2024-2408.11799-practical-token-pruning-for-foundation-models-in-few-shot-conversational.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  注意スコアから測る重要度で早い層1か所だけトークンを間引く学習不要の枝刈りと、設定を全タスク共通化する適応法で、文埋め込みモデルの推論を20〜34パーセント速くする実運用の報告。
 
 - **2024-07 · [Turbo: Informativity-Driven Acceleration Plug-In for Vision-Language Large Models](2024-2407.11717-turbo-informativity-driven-acceleration-plug-in-for-vision-language-larg.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -1048,13 +1104,25 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
   実装：✓ ・ リポジトリ内被引用：0  
   MoDificationは、既存の大規模言語モデル（Large Language モデル; LLM）を、各トークンに必要な層の計算だけを実行する深さの混合（Mixture of Depths; MoD）方式へ変換する研究である。
 
+- **2024-08 · [QUITO: Accelerating Long-Context Reasoning through Query-Guided Context Compression](2024-2408.00274-quito-accelerating-long-context-reasoning-through-query-guided-context-c.md)**  
+  実装：[✓](https://github.com/Wenshansilvia/attention_compressor) ・ リポジトリ内被引用：0  
+  質問への応答開始を示すトリガートークンの注意分布で文脈中の語の重要度を測り予算内で残す文脈圧縮QUITOを提案し、2倍圧縮のNaturalQuestionsで正解率58.9%と、パープレキシティ基準の比較対象38.7から53.2%を上回った。
+
 - **2024-07 · [An Adaptive Language-Agnostic Pruning Method for Greener Language Models for Code](2024-2407.04147-an-adaptive-language-agnostic-pruning-method-for-greener-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   各層の注意スコアの分布から外れたトークンをフィードフォワード直前で適応的に落とす枝刈りで、コード向けモデルの演算を約半分にしつつ予測性能の98パーセント超を保つ方式。
 
+- **2024-06 · [AIM: Let Any Multimodal Large Language Models Embrace Efficient In-Context Learning](2024-2406.07588-aim-let-any-multimodal-large-language-models-embrace-efficient-in-contex.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  例示の画像情報をテキスト側の隠れ状態へ集約した融合仮想トークンで視覚トークンを置き換え、例示長を約4〜8%まで縮めることで、単一画像学習のモデルでも効率的なマルチモーダル文脈内学習を可能にした。
+
 - **2024-05 · [Switchable Decision: Dynamic Neural Generation Networks](2024-2405.04513-switchable-decision-dynamic-neural-generation-networks.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   問題設定。事前学習したTransformerを軽量化する一般的な方法は、枝刈り、量子化、知識蒸留などによって固定された小型モデルを作る。
+
+- **2024-04 · [CATP: Cross-Attention Token Pruning for Accuracy Preserved Multimodal Model Inference](2024-2404.08567-catp-cross-attention-token-pruning-for-accuracy-preserved-multimodal-mod.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  Q-Formerのクロス注意確率への投票でクエリトークンの重要度を決めてLLMデコーダへの入力を枝刈りし、既存の枝刈り基準より精度低下を抑えたマルチモーダル推論の圧縮方式。ただし速度実測はなく精度低下自体は大きい。
 
 - **2024-01 · [Dynamic Layer Skipping for Large Language Models on Natural Language Understanding Tasks and Machine Translation Using Reinforcement Learning](2024-b333410eff96-dynamic-layer-skipping-for-large-language-models-on-natural-language-und.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

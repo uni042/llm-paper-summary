@@ -33,7 +33,7 @@
 この系統は複数論文からなる明確な近傍クラスタとしてDiscoveryの昇格ゲートを通過した。単一論文だけを理由に細分化せず、上記の分類境界を維持する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（44本）
+## 自動生成の論文一覧（48本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/23-model-routing-cascades/)
 
@@ -186,6 +186,14 @@
   実装：[✓](https://github.com/Junfei-Z/PRISM) ・ リポジトリ内被引用：0  
   エッジのエンティティ感度解析と3経路ルーティング、重み適応2層LDP、および平文の意味スケッチを介したクラウド・エッジ再構成を統合し、従来LDP協調推論比で遅延・電力を半減しつつ品質を向上させた枠組み。
 
+- **2025-09 · [From Deferral to Learning: Online In-Context Knowledge Distillation for LLM Cascades](2025-2509.22984-from-deferral-to-learning-online-in-context-knowledge-distillation-for-l.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  強モデルが解いた問題から再利用可能な解法方略を蓄え、類似クエリで弱モデルの文脈へ差し込むInter-Cascade。静的なカスケードを推論中に学ぶ仕組みへ変え、強モデル呼出しを最大48.05%削減した。
+
+- **2025-04 · [Bi-directional Model Cascading with Proxy Confidence](2025-2504.19391-bi-directional-model-cascading-with-proxy-confidence.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  モデルカスケードの回送判断を、小モデルの中間層由来の自信と、大モデルを呼ばずに自信を予測する補助モデルの双方向で決める方式を提案し、LLaMA-2 13B→70Bで同等精度の回送率を最大42.5%削減した研究。
+
 ### 3年前（2024-01〜2024-12）
 
 - **2024-04 · [Hybrid LLM: Cost-Efficient and Quality-Aware Query Routing](2024-2404.14618-hybrid-llm-cost-efficient-and-quality-aware-query-routing.md)**  
@@ -203,6 +211,14 @@
 - **2024-10 · [Efficiently Deploying LLMs with Controlled Risk](2024-2410.02173-efficiently-deploying-llms-with-controlled-risk.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   大規模言語モデルの運用費用を下げるために、小型モデルで簡単な質問へ回答し、難しい質問だけを大型モデルへ渡す階層的ルーティングが利用される。しかし、従来の費用最適化型ルータは「自信がないときには回答しない」という選択的予測の運用要件を、ルーティングの設計変数として十分に扱っていなかった。
+
+- **2024-06 · [Improving Large Models with Small models: Lower Costs and Better Performance](2024-2406.15471-improving-large-models-with-small-models-lower-costs-and-better-performa.md)**  
+  実装：[✓](https://github.com/Anfeather/Data-Shunt) ・ リポジトリ内被引用：0  
+  小モデルの確信度で入力を振り分け、大モデルへの呼び出しを必要分だけに絞る協働の枠組みDS+により、感情分析で精度を94.43%から95.64%へ上げながら費用を31.18%まで下げた研究。
+
+- **2024-03 · [SMART: Automatically Scaling Down Language Models with Accuracy Guarantees for Reduced Processing Fees](2024-2403.13835-smart-automatically-scaling-down-language-models-with-accuracy-guarantee.md)**  
+  実装：[✓](https://github.com/saehanjo/smart-llms) ・ リポジトリ内被引用：0  
+  最上位モデルの出力との一致率に統計的な保証を付けたうえで、安いモデルへの置き換えと混合配分を自動決定するAPI推論の費用削減枠組み。プロファイリングの早期打ち切りで検証費用自体も最適化し、GPT-4単独比で最大25.6倍の費用削減を達成する。
 
 ### 4年前（2023-01〜2023-12）
 

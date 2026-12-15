@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "448272410077a52140b32b49c4ac66bd899223a7",
+  "base_commit": "02b2b085a36e20937802e84372ad3d6cc8da6eca",
   "last_full_scan_at": "2026-12-11T04:16:13+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -1099,6 +1099,7 @@
     "2026-2603.20105-the-y-combinator-for-llms-solving-long-context-rot-with-calculus.json",
     "2026-2603.20275-understanding-pruning-regimes-in-vision-language-models-through-domain-aware-layer-selection.json",
     "2026-2603.20492-ae-llm-adaptive-efficiency-optimization-for-large-language-models.json",
+    "2026-2603.20623-minisa-minimal-instruction-set-architecture-for-next-gen-reconfigurable-inference-accelerator.json",
     "2026-2603.20711-roboecc-multi-factor-aware-edge-cloud-collaborative-deployment-for-vla-models.json",
     "2026-2603.20991-structural-sensitivity-in-compressed-transformers-relative-error-propagation-and-layer-removal.json",
     "2026-2603.21105-resprune-text-conditioned-subspace-reconstruction-for-visual-token-pruning-in-large-vision-language-models.json",
@@ -1211,6 +1212,7 @@
     "2026-2604.16940-d-qrelo-training-and-data-free-delta-compression-for-large-language-models-via-quantization-and-residual-low-rank-approx.json",
     "2026-2604.17068-stability-weighted-decoding-for-diffusion-language-models.json",
     "2026-2604.17182-layer-wise-moe-routing-locality-under-shared-prefix-code-generation-token-identity-decomposition-and-compile-equivalent.json",
+    "2026-2604.17198-partitioning-unstructured-sparse-tensor-algebra-for-load-balanced-parallel-execution.json",
     "2026-2604.17228-revisiting-auxiliary-losses-for-conditional-depth-routing-an-empirical-study.json",
     "2026-2604.17297-crisp-compressing-redundancy-in-chain-of-thought-via-intrinsic-saliency.json",
     "2026-2604.17627-slo-guard-crash-aware-budget-consistent-autotuning-for-slo-constrained-llm-servi.json",
@@ -1389,6 +1391,7 @@
     "2026-2606.04974-said-accelerating-diffusion-based-language-models-via-scaffold-aware-ite.json",
     "2026-2606.04974-said-accelerating-diffusion-based-language-models-via-scaffold-aware-iterative-decoding.json",
     "2026-2606.05232-differentiable-efficient-operator-search.json",
+    "2026-2606.05495-set-stream-event-triggered-scheduling-for-efficient-cuda-graph-pipelines.json",
     "2026-2606.05981-inverting-the-streaming-diffusion-bottleneck-video-rate-mllm-conditioned-edit-diffusion-on-a-consumer-gpu.json",
     "2026-2606.06034-when-good-enough-is-optimal-multiplication-only-matrix-inversion-approximation-for-quantized-gated-deltanet.json",
     "2026-2606.06098-ir3de-a-linear-router-for-large-language-models.json",
@@ -1594,6 +1597,7 @@
     "2026-2607.27700-reduce-tokens-refine-semantics-training-free-acceleration-of-vision-lang.json",
     "2026-2607.27830-thinking-once-is-enough-intermediate-layer-evidence-routing-for-high-res.json",
     "2026-2607.28166-commit-locally-exit-globally-coordinating-adaptive-sampling-and-early-exit-in-diffusion-language-models.json",
+    "2026-2607.28399-why-are-gui-agents-correct-but-late-decode-on-the-decision-time-critical-path-tested-with-pre-compiled-policy-trees.json",
     "2026-2607.28418-wide-boosting-adaptive-llm-inference-via-token-level-dynamic-width-pruning.json",
     "2026-2607.28457-svr-self-verifying-refinement-via-joint-verdict-confidence-reinforcement-learning-for-adaptive-test-time-compute.json",
     "2026-2607.28824-characterizing-llm-kernel-access-and-memory-interaction-in-multi-partition-numa-gpus.json",
@@ -2838,9 +2842,11 @@
     "2026-2612.18060-downshift-workload-adaptive-llm-serving-with-dynamic-kv-precision.json",
     "2026-2612.18073-pivotdraft-redrafting-beyond-the-first-tree-in-speculative-decoding.json",
     "2026-2612.18111-gordian-cutting-the-knot-to-upcycle-transformers-into-position-free-long.json",
+    "2026-2612.18160-survgl-dynamic-distributional-forecasting-of-remaining-generation-length-in-large-language-models.json",
     "2026-2612.18163-redrsi-serve-a-trustworthy-high-efficiency-and-self-evolving-multi-agent.json",
     "2026-2612.18227-separating-weight-derived-and-activation-dependent-components-of-adjacen.json",
     "2026-2612.18394-tailkeep-query-agnostic-visual-kv-cache-compression-via-spectral-tail-se.json",
+    "2026-2612.18502-scale-weighted-lloyd-max-activation-codebooks-for-low-bit-llm-quantization.json",
     "2026-2612.18604-how-far-can-draft-trees-go-establishing-and-approaching-the-throughput-o.json",
     "2026-2612.18616-treecode-attention-multipole-far-field-approximations-for-sub-linear-lon.json",
     "2026-2b611e85a822-layer-wise-heterogeneity-guided-heterogeneous-pruning-an-llm-compression-method.json",
@@ -66361,6 +66367,60 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2603.20623": {
+      "order": [
+        "2026-12-15T11:43:08+00:00",
+        "2026-2603.20623-minisa-minimal-instruction-set-architecture-for-next-gen-reconfigurable-inference-accelerator.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2604.17198": {
+      "order": [
+        "2026-12-15T11:43:10+00:00",
+        "2026-2604.17198-partitioning-unstructured-sparse-tensor-algebra-for-load-balanced-parallel-execution.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2606.05495": {
+      "order": [
+        "2026-12-15T11:43:12+00:00",
+        "2026-2606.05495-set-stream-event-triggered-scheduling-for-efficient-cuda-graph-pipelines.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2607.28399": {
+      "order": [
+        "2026-12-15T11:43:14+00:00",
+        "2026-2607.28399-why-are-gui-agents-correct-but-late-decode-on-the-decision-time-critical-path-tested-with-pre-compiled-policy-trees.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.18160": {
+      "order": [
+        "2026-12-15T11:43:16+00:00",
+        "2026-2612.18160-survgl-dynamic-distributional-forecasting-of-remaining-generation-length-in-large-language-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.18502": {
+      "order": [
+        "2026-12-15T11:43:18+00:00",
+        "2026-2612.18502-scale-weighted-lloyd-max-activation-codebooks-for-low-bit-llm-quantization.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -83445,6 +83505,24 @@
     "doi:10.18653/v1/2026.findings-acl.1590": [
       "papers/inference/09-kernel-runtime-compilation/2026-3da386be1cc4-grouped-adaptive-weight-sharing-gaws-an-inference-efficient-adaptation-m.md",
       "papers/inference/09-kernel-runtime-compilation/2026-3da386be1cc4-grouped-adaptive-weight-sharing-gaws-an-inference-efficient-adaptation-m.md"
+    ],
+    "arxiv:2603.20623": [
+      "papers/inference/99-other-inference-systems/2026-2603.20623-minisa-minimal-instruction-set-architecture-for-next-gen-reconfigurable-.md"
+    ],
+    "arxiv:2604.17198": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2604.17198-partitioning-unstructured-sparse-tensor-algebra-for-load-balanced-parall.md"
+    ],
+    "arxiv:2606.05495": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2606.05495-set-stream-event-triggered-scheduling-for-efficient-cuda-graph-pipelines.md"
+    ],
+    "arxiv:2607.28399": [
+      "papers/inference/19-inference-evaluation-benchmarking/2026-2607.28399-why-are-gui-agents-correct-but-late-decode-on-the-decision-time-critical.md"
+    ],
+    "arxiv:2612.18160": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.18160-survgl-dynamic-distributional-forecasting-of-remaining-generation-length.md"
+    ],
+    "arxiv:2612.18502": [
+      "papers/inference/99-other-inference-systems/2026-2612.18502-scale-weighted-lloyd-max-activation-codebooks-for-low-bit-llm-quantizati.md"
     ]
   }
 }

@@ -5,7 +5,7 @@ Speculative decodingで1回のtarget LLM実行から複数tokenを確定し、�
 MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexpert数や重み転送量も増えやすいため、受理されそうなdraftだけを選ぶ、必要expertを先読みする、GPU常駐expertを優先する等の研究も含める。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（550本）
+## 自動生成の論文一覧（551本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/05-speculative-decoding-moe/)
 
@@ -2155,6 +2155,10 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
 - **2024-05 · [Decoding at the Speed of Thought: Harnessing Parallel Decoding of Lexical Units for LLMs](2024-2405.15208-decoding-at-the-speed-of-thought-harnessing-parallel-decoding-of-lexical.md)**  
   実装：[✓](https://github.com/tjunlp-lab/Lexical-Unit-Decoding-LUD-) ・ リポジトリ内被引用：0  
   モデルが高確信で予測する連続トークン列（語彙単位）を自己生成データで学習させ、1回の順伝播で複数トークンを受理する並列デコードLUDで、LLaMA-13Bのテキスト生成を品質指標を保ったまま約33パーセント高速化した。
+
+- **2024-04 · [Large Language Model Inference Acceleration Based on Hybrid Model Branch Prediction](2024-f00175abf388-large-language-model-inference-acceleration-based-on-hybrid-model-branch.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  投機的サンプリングの検証待ちを、分岐予測で受理トークン数を先読みして小モデルの次ラウンド生成と大モデルの検証を重ねることで隠し、無損失のまま投機的サンプリングを上回る速度を出す方式。
 
 - **2024-03 · [SDSAT: Accelerating LLM Inference through Speculative Decoding with Semantic Adaptive Tokens](2024-2403.18647-sdsat-accelerating-llm-inference-through-speculative-decoding-with-seman.md)**  
   実装：[✓](https://github.com/ainergy-ml/SDSAT) ・ リポジトリ内被引用：0  

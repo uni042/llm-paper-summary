@@ -24,7 +24,7 @@
 - [08-edge-on-device-llm-systems](../08-edge-on-device-llm-systems/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（53本）
+## 自動生成の論文一覧（55本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/17-pim-near-data-acceleration/)
 
@@ -201,6 +201,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   L2キャッシュ近傍のニアメモリ計算エンジンと、コア密結合のスパース行列コプロセッサを併載したIntel 16製の異種RISC-V SoC。密演算はデータ移動を避けてキャッシュ側で、スパース演算は制御に強いコア側で処理する。実シリコンで大規模行列積のソフトウェア比最大約100倍とピーク132GOPs/W、ReLU-Llamaの実行を報告する。
 
+- **2025-02 · [StreamDCIM: A Tile-based Streaming Digital CIM Accelerator with Mixed-stationary Cross-forwarding Dataflow for Multimodal Transformer](2025-2502.05798-streamdcim-a-tile-based-streaming-digital-cim-accelerator-with-mixed-sta.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  マルチモーダルTransformer向けに、再構成可能なタイル単位デジタルCIMマクロ、混合定常クロスフォワーディング・データフロー、書き換えを計算と重ねる細粒度パイプラインを組み合わせ、ViLBERTで非ストリーミング比2.63倍・層単位ストリーミング比1.28倍の高速化を合成評価で示したCIMアクセラレータ。
+
 ### 3年前（2024-01〜2024-12）
 
 - **2024-04 · [AttAcc! Unleashing the Power of PIM for Batched Transformer-based Generative Model Inference](2024-attacc-unleashing-the-power-of-pim-for-batched-transformer-based-generative-model-inference.md)**  
@@ -234,6 +238,10 @@
 - **2024-11 · [FLARE: FP-Less PTQ and Low-ENOB ADC Based AMS-PiM for Error-Resilient, Fast, and Efficient Transformer Acceleration](2024-2411.14733-flare-fp-less-ptq-and-low-enob-adc-based-ams-pim-for-error-resilient-fas.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   学習後量子化をPiMへ載せる際の逆量子化・浮動小数点・高精度変換器という3つの負担を、実効最上位ビット量子化と整数ソフトマックスとビット疎性GEMVでまとめて取り除き、注意層全体をチップ内で処理するMRAM・SRAMハイブリッド型のアナログPiMアクセラレータ。
+
+- **2024-09 · [An Analog and Digital Hybrid Attention Accelerator for Transformers with Charge-based In-memory Computing](2024-2409.04940-an-analog-and-digital-hybrid-attention-accelerator-for-transformers-with.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  注意スコアの概算をメモリ内のアナログ計算で行って弱い相関のトークンの約75%を早期に捨て、残りだけをデジタルで正確に計算することで、精度をほぼ保ったまま注意機構を高速・低電力化する製造済みチップの研究。
 
 - **2024-04 · [Efficient Sparse Processing-in-Memory Architecture (ESPIM) for Machine Learning Inference](2024-2404.04708-efficient-sparse-processing-in-memory-architecture-espim-for-machine-lea.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

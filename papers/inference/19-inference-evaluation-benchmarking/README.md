@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（394本）
+## 自動生成の論文一覧（399本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -750,6 +750,10 @@
   実装：[✓](https://github.com/718shame/X-router) ・ リポジトリ内被引用：0  
   知識の必要性と推論の必要性の2軸で質問を判定し、直接回答・RAG・CoT・RAG+CoTの4経路からコスト効用最大の経路を選ぶ二軸ルーティングで、トークン最大86%・遅延最大84%削減と品質改善を両立する方式X-Router。
 
+- **2026-07 · [Why Are GUI Agents Correct but Late? Decode on the Decision-Time Critical Path, Tested with Pre-Compiled Policy Trees](2026-2607.28399-why-are-gui-agents-correct-but-late-decode-on-the-decision-time-critical.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  この方式は、画面がエージェントを待ってくれる場合は機能するが、起動時のプロンプト、自動で消えるダイアログ、短命な認証要求、一時的な通知、反応時間が問われるゲーム状態のように、環境側の時計で開閉する行動の窓には弱い。
+
 - **2026-07 · [WaveZip: Wavelet-Driven Space-Time Decoupling for Video Token Condensation](2026-2607.23265-wavezip-wavelet-driven-space-time-decoupling-for-video-token-condensatio.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   ウェーブレット変換で時間の傾向と空間の細部を周波数で分離し、場面変化で関連度の揺れを整え、質問に合う高周波だけを強めてから予算配分する学習不要の動画トークン圧縮で、10倍圧縮でも全入力の99.6パーセントの性能を保った。
@@ -1332,6 +1336,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   ルーティングを文脈付き決闘バンディットとして定式化し、カテゴリ校正ファインチューニングで作ったモデル埋め込みとFeel-Good Thompson Samplingを組み合わせ、pairwise選好だけから性能とコストを両立するモデル選択をオンライン学習する方式。
 
+- **2025-10 · [Dissecting Transformers: A CLEAR Perspective Towards Green AI](2025-2510.02810-dissecting-transformers-a-clear-perspective-towards-green-ai.md)**  
+  実装：[✓](https://anonymous.4open.science/r/CLEAR-D487) ・ リポジトリ内被引用：0  
+  部品だけを多数回繰り返し実行して消費電力を割り出す測定手法CLEARにより、15モデルの部品別消費をばらつき9.5%未満で測り、捕捉率90%以上を達成した研究。
+
 - **2025-09 · [Retrieval-of-Thought: Efficient Reasoning via Reusing Thoughts](2025-2509.21743-retrieval-of-thought-efficient-reasoning-via-reusing-thoughts.md)**  
   実装：[✓](https://github.com/ahme0599/Retrieval-of-Thought) ・ リポジトリ内被引用：0  
   過去の推論ステップを逐次辺と意味辺の思考グラフへ整理し、推論時に報酬誘導の走査で問題固有のテンプレートを動的に組み立てて生成を誘導することで、正解率を保ちながら出力トークンを最大約40%、遅延を最大82%、コストを最大59%削減する推論時効率化の枠組み。
@@ -1498,6 +1506,10 @@
   実装：[✓](https://github.com/ic-lab-duth/SIMD-Softmax.git) ・ リポジトリ内被引用：2  
   活性化関数の近似形が2要素ソフトマックスと一致することに着目し、既存のソフトマックス回路を小さく改変して活性化も並列計算できるようにすることで、別回路構成より面積6.1パーセント減と電力11.9パーセント減を精度低下なしに得た統合ハードウェアユニット。
 
+- **2024-11 · [An exploration of the effect of quantisation on energy consumption and inference time of StarCoder2](2024-2411.12758-an-exploration-of-the-effect-of-quantisation-on-energy-consumption-and-i.md)**  
+  実装：[✓](https://github.com/ana-oprescu/GreenLLMs) ・ リポジトリ内被引用：1  
+  StarCoder2の量子化と枝刈りを実測し、bitsandbytes量子化はスループット低下のため消費エネルギーが19〜75パーセント増えること、末尾層の枝刈りはエネルギーを減らすが精度を大きく損なうことを示した測定研究。
+
 - **2024-09 · [AVG-LLaVA: An Efficient Large Multimodal Model with Adaptive Visual Granularity](2024-2410.02745-avg-llava-an-efficient-large-multimodal-model-with-adaptive-visual-granu.md)**  
   実装：[✓](https://github.com/DeepLearnXMU/AVG-LLaVA) ・ リポジトリ内被引用：1  
   画像と指示に応じて視覚トークンの粒度を5段階から選ぶルータを、言語モデル自身の回答の対数確率を教師にするRGLFで学習し、AI2Dで視覚トークン85.3パーセント削減と2.53倍の高速化を性能向上と両立させる。
@@ -1546,9 +1558,17 @@
   実装：✓ ・ リポジトリ内被引用：0  
   内側の層同士で注意行列が似るという観測に基づき、似た層の注意計算を共有する生徒モデルを知識蒸留と継続学習で作り、パラメータ削減と推論・学習の高速化を品質維持と両立させた研究。
 
+- **2024-09 · [Deploying Open-Source Large Language Models: A performance Analysis](2024-2409.14887-deploying-open-source-large-language-models-a-performance-analysis.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  vLLMでMistral系とLLaMA-3 70BをV100とA100の複数構成で実測し、同時リクエスト数とプロンプト長に対する100トークン生成時間を7構成分表にまとめ、Mixtral 8x7BではA100 2枚で総計最大約700トークン毎秒、A100 2枚で70B級が実用になるという配備目安を示した計測研究。
+
 - **2024-04 · [Softmax Attention with Constant Cost per Token](2024-2404.05843-softmax-attention-with-constant-cost-per-token.md)**  
   実装：[✓](https://github.com/glassroom/heinsen_attention) ・ リポジトリ内被引用：0  
   クエリとキーの類似度を指数の内積の対数へ変えて注意を線形化し、固定サイズの隠れ状態の更新だけでトークンあたり定数費用の注意を実現する方式。
+
+- **2024-03 · [Implementation of language models within an infrastructure designed for Natural Language Processing](2024-fac14f3e6aea-implementation-of-language-models-within-an-infrastructure-designed-for-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  言語モデルの実運用基盤への実装を、E5とLlama-2で実行形式・数値形式・CPU/GPU別に実測し、推論速度が出力長で大きく変わるため区間ごとに評価すべきことと、8ビット量子化がf16より遅くなる逆転があることを示した計測研究。
 
 ### 4年前（2023-01〜2023-12）
 

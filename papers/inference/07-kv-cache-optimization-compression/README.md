@@ -16,7 +16,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 方向は異なるが、いずれも**KV cacheがdecode時のmemory容量やmemory bandwidthのボトルネックになることを直接緩和する**研究として扱う。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（823本）
+## 自動生成の論文一覧（824本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/07-kv-cache-optimization-compression/)
 
@@ -2868,6 +2868,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2025-10 · [Position-Adaptive Temporal Sparsity for KV Caches in Long-Context LLMs](2025-65a0133f5916-position-adaptive-temporal-sparsity-for-kv-caches-in-long-context-llms.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   KVキャッシュの各エントリの仮数下位ビットをトークン位置に応じて切り捨て、全トークンを残したままキャッシュを最大42パーセント削減し、最適スケジュールではパープレキシティ増加0.9パーセントで35.9パーセント削減を達成する位置適応型の圧縮。
+
+- **2025-10 · [H1B-KV: Hybrid One-Bit Caches for Memory-Efficient Large Language Model Inference](2025-2510.05529-h1b-kv-hybrid-one-bit-caches-for-memory-efficient-large-language-model-i.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  キーを1ビットの二値スケッチ、値を4ビット量子化へ同時に圧縮し、温度と値射影だけの軽い微調整で品質を戻すことで、7Bモデル8k文脈のKVキャッシュを約73倍に圧縮した。
 
 - **2025-10 · [Cortex: Workflow-Aware Resource Pooling and Scheduling for Agentic Serving](2025-2510.14126-cortex-workflow-aware-resource-pooling-and-scheduling-for-agentic-servin.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

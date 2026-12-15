@@ -23,7 +23,7 @@
 - [11-llm-serving-scheduling-disaggregation](../11-llm-serving-scheduling-disaggregation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（286本）
+## 自動生成の論文一覧（288本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/13-sparse-attention/)
 
@@ -960,6 +960,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   注意スコアの分位点が冪乗則で減衰する性質を使い、ウォームアップで当てはめた曲線からしきい値を予測して注意を間引く手法。上位k件の選択を要素ごとの比較へ置き換え、値ベクトルの転送量を31パーセント削減した。
 
+- **2025-06 · [PEVLM: Parallel Encoding for Vision-Language Models](2025-2506.19651-pevlm-parallel-encoding-for-vision-language-models.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  長尺動画のプリフィルを速くするため、冒頭フレーム入りの共有シンクブロックとフレーム単位の分割、逐次位置埋め込みの保持を組み合わせた学習なし並列エンコーディングで、注意計算量を二次から線形へ下げつつ全注意並みの精度を保つ方式。
+
 - **2025-06 · [Lag-Relative Sparse Attention In Long Context Training](2025-2506.11498-lag-relative-sparse-attention-in-long-context-training.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   本論文の対象は、長文脈の事後学習で使用する注意機構を、推論時のKVキャッシュ圧縮と整合させる方法である。
@@ -971,6 +975,10 @@
 - **2025-05 · [Opt-GPTQ: An Optimized GPTQ Combining Sparse Attention and Quantization Techniques](2025-2505.02351-opt-gptq-an-optimized-gptq-combining-sparse-attention-and-quantization-t.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   DCU上のvLLMで、グループ化クエリ注意とページ型キャッシュ管理、ALiBi、メモリプール事前確保を組み合わせ、GPTQ量子化LLaMA系モデルのスループットを最大3.47%改善した実装最適化。
+
+- **2025-05 · [Efficient Attention via Pre-Scoring: Prioritizing Informative Keys in Transformers](2025-2505.11040-efficient-attention-via-pre-scoring-prioritizing-informative-keys-in-tra.md)**  
+  実装：[✓](https://github.com/Bruce-JiYuefeng/prescored-transformer) ・ リポジトリ内被引用：0  
+  k平均・kメディアンのクラスタリングやレバレッジスコアで重要なキーを事前に選び、その部分集合だけへハイパーアテンションを適用することで、長文脈の困惑度を12から8.3へ改善する事前スコア付け機構。
 
 - **2025-02 · [Activation-aware Probe-Query: Effective Key-Value Retrieval for Long-Context LLMs Inference](2025-2502.13542-activation-aware-probe-query-effective-key-value-retrieval-for-long-cont.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

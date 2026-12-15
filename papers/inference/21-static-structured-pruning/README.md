@@ -28,7 +28,7 @@
 この系統は複数論文からなる明確な近傍クラスタとしてDiscoveryの昇格ゲートを通過した。単一論文だけを理由に細分化せず、上記の分類境界を維持する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（93本）
+## 自動生成の論文一覧（95本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/21-static-structured-pruning/)
 
@@ -229,6 +229,10 @@
   実装：[✓](https://github.com/omyokun/tale) ・ リポジトリ内被引用：0  
   本研究は、ある層を除去するとモデルが小さくなるだけでなく、対象タスクの正答率がむしろ上がる場合があることに着目し、タスク認識型層除去（Task-Aware 層 Elimination、TALE）を提案する。著者はゼロショット（zero-shot）と少数例提示（少数例）、通常の選択肢評価と生成文を読む評価を使い分け、削減層の選択がタスクに依存することを示す。
 
+- **2025-10 · [From Local to Global: Revisiting Structured Pruning Paradigms for Large Language Models](2025-2510.18030-from-local-to-global-revisiting-structured-pruning-paradigms-for-large-l.md)**  
+  実装：[✓](https://github.com/uncc-efficient-ai/GISP) ・ リポジトリ内被引用：0  
+  モデル全体の損失で測った重要度を注意ヘッドとMLPチャネルへ集約し、反復的に少しずつ削る大域的構造化枝刈りGISPにより、枝刈り率40〜50パーセントでもパープレキシティ崩壊を避け、タスク校正を下流精度へ直接結び付けられることを示した研究。
+
 - **2025-10 · [Entropy Meets Importance: A Unified Head Importance-Entropy Score for Stable and Efficient Transformer Pruning](2025-2510.13832-entropy-meets-importance-a-unified-head-importance-entropy-score-for-sta.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   多頭注意の構造化枝刈りでは、学習済みTransformerの注意ヘッドを削除し、演算とKVキャッシュの潜在的な負担を減らす。一次論文の主実験はBERT-baseのGLUEであり、50%枝刈り時の平均品質・安定性の改善を示す。
@@ -264,6 +268,10 @@
 - **2025-03 · [Sample-aware Adaptive Structured Pruning for Large Language Models](2025-2503.06184-sample-aware-adaptive-structured-pruning-for-large-language-models.md)**  
   実装：[✓](https://github.com/JunKong5/AdaPruner) ・ リポジトリ内被引用：0  
   構造化枝刈りの成否を分けるキャリブレーションデータと重要度指標の組み合わせを、ベイズ最適化でサンプルを意識して自動探索するAdaPrunerで、枝刈り率20%で未枝刈りモデルの97%の性能を保つ。
+
+- **2025-03 · [IteRABRe: Iterative Recovery-Aided Block Reduction](2025-2503.06291-iterabre-iterative-recovery-aided-block-reduction.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  LLMのブロックを類似度で1層ずつ落とし、そのたびに知識蒸留とLoRAで回復する反復を繰り返すことで、わずか250万トークンの回復データで約25%の層削減と性能保持を両立する圧縮手法。
 
 - **2025-02 · [MaskPrune: Mask-based LLM Pruning for Layer-wise Uniform Structures](2025-2502.14008-maskprune-mask-based-llm-pruning-for-layer-wise-uniform-structures.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
