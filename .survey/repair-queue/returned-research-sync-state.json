@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "70723ad8d7ab46726d9f20c08984af745ba274cd",
+  "base_commit": "4d03c5b96c90811bc485866bbf74b56628c9d2c7",
   "last_full_scan_at": "2026-12-11T04:16:13+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -2849,6 +2849,8 @@
     "2026-2612.18502-scale-weighted-lloyd-max-activation-codebooks-for-low-bit-llm-quantization.json",
     "2026-2612.18604-how-far-can-draft-trees-go-establishing-and-approaching-the-throughput-o.json",
     "2026-2612.18616-treecode-attention-multipole-far-field-approximations-for-sub-linear-lon.json",
+    "2026-2612.19204-luckyspec-window-aware-expert-pruning-for-speculative-decoding-in-sparse.json",
+    "2026-2612.19412-consolidating-specialized-drafters-for-multi-domain-speculative-decoding.json",
     "2026-2612.19499-just-redefine-the-portal-freeing-agent-context-management-from-prefix-cache.json",
     "2026-2612.19754-when-step-level-gains-vanish-serving-limits-of-self-speculative-decoding.json",
     "2026-2612.19820-specsched-a-coordinated-speculative-decoding-control-plane-for-multi-agent.json",
@@ -2857,7 +2859,12 @@
     "2026-2612.20134-scaleshift-shifting-block-scales-to-accelerate-decode-attention-on-nvfp4.json",
     "2026-2612.20204-fixing-the-errors-that-flip-answers-output-weighted-low-rank-correction-for-quantized-vision-language-models.json",
     "2026-2612.20491-more-moe-memory-optimized-route-expansion-for-collaborative-moe-inference-at-the-edge.json",
+    "2026-2612.20507-loopserve-efficient-serving-of-looped-language-models-at-loop-step-granu.json",
+    "2026-2612.21258-kernelfuser-automating-kernel-fusion-with-llm-agents.json",
+    "2026-2612.21489-lease-certified-reuse-of-sparse-attention-routes-for-long-context-decodi.json",
+    "2026-2612.21497-page-parcels-reducing-memory-storage-and-traffic-requirements-for-lossle.json",
     "2026-2612.21533-round-the-sink-not-the-basis-learned-sink-rounding-for-low-bit-llm-quantization.json",
+    "2026-2612.21567-conserve-decoupled-prefill-decode-power-management-as-load-adaptive-orch.json",
     "2026-2612.21689-eidolon-accelerating-os-agent-serving-with-speculative-action-execution.json",
     "2026-2612.21735-virtualizing-long-context-kv-caches-with-multipole-far-field-approximations.json",
     "2026-2612.21876-wetap-width-entropy-aware-token-tree-with-probability-depth-pruning-for-llm-speculative-decoding.json",
@@ -66604,6 +66611,69 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2612.19204": {
+      "order": [
+        "2026-12-15T17:44:21+00:00",
+        "2026-2612.19204-luckyspec-window-aware-expert-pruning-for-speculative-decoding-in-sparse.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.19412": {
+      "order": [
+        "2026-12-15T17:44:23+00:00",
+        "2026-2612.19412-consolidating-specialized-drafters-for-multi-domain-speculative-decoding.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.20507": {
+      "order": [
+        "2026-12-15T17:44:25+00:00",
+        "2026-2612.20507-loopserve-efficient-serving-of-looped-language-models-at-loop-step-granu.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.21258": {
+      "order": [
+        "2026-12-15T17:44:27+00:00",
+        "2026-2612.21258-kernelfuser-automating-kernel-fusion-with-llm-agents.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.21489": {
+      "order": [
+        "2026-12-15T17:44:28+00:00",
+        "2026-2612.21489-lease-certified-reuse-of-sparse-attention-routes-for-long-context-decodi.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.21497": {
+      "order": [
+        "2026-12-15T17:44:30+00:00",
+        "2026-2612.21497-page-parcels-reducing-memory-storage-and-traffic-requirements-for-lossle.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.21567": {
+      "order": [
+        "2026-12-15T17:44:32+00:00",
+        "2026-2612.21567-conserve-decoupled-prefill-decode-power-management-as-load-adaptive-orch.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -83781,6 +83851,27 @@
     ],
     "arxiv:2612.21533": [
       "papers/inference/99-other-inference-systems/2026-2612.21533-round-the-sink-not-the-basis-learned-sink-rounding-for-low-bit-llm-quant.md"
+    ],
+    "arxiv:2612.19204": [
+      "papers/inference/05-speculative-decoding-moe/2026-2612.19204-luckyspec-window-aware-expert-pruning-for-speculative-decoding-in-sparse.md"
+    ],
+    "arxiv:2612.19412": [
+      "papers/inference/05-speculative-decoding-moe/2026-2612.19412-consolidating-specialized-drafters-for-multi-domain-speculative-decoding.md"
+    ],
+    "arxiv:2612.20507": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.20507-loopserve-efficient-serving-of-looped-language-models-at-loop-step-granu.md"
+    ],
+    "arxiv:2612.21258": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2612.21258-kernelfuser-automating-kernel-fusion-with-llm-agents.md"
+    ],
+    "arxiv:2612.21489": [
+      "papers/inference/13-sparse-attention/2026-2612.21489-lease-certified-reuse-of-sparse-attention-routes-for-long-context-decodi.md"
+    ],
+    "arxiv:2612.21497": [
+      "papers/inference/16-weight-quantization-compression/2026-2612.21497-page-parcels-reducing-memory-storage-and-traffic-requirements-for-lossle.md"
+    ],
+    "arxiv:2612.21567": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.21567-conserve-decoupled-prefill-decode-power-management-as-load-adaptive-orch.md"
     ]
   }
 }
