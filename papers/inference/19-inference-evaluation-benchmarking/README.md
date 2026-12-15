@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（399本）
+## 自動生成の論文一覧（402本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -434,6 +434,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   重みのみ量子化10構成のエネルギー・速度・精度・メモリを5モデル・4タスク・4種のGPUで統一実測し、融合カーネル型の8ビット量子化が最大約4倍省エネルギーであることと、長入力・短出力で利得が最大になり実行時間がエネルギーの代理指標になることを明らかにした評価論文。
 
+- **2026-10 · [The Physical Cost of Context: Quality-Constrained Resource Accounting for Coding Agents](2026-2610.34763-the-physical-cost-of-context-quality-constrained-resource-accounting-for.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  文脈方針の評価を論理トークンから実行プリフィル・KV滞在・エネルギーへ直し、品質ゲートを通った方針だけを比べる会計手順で、先読みは呼出しとエネルギーを3割強減らす一方、履歴削除はトークンを減らしても実行量を6倍に増やすことを示す。
+
 - **2026-10 · [The Cost of Context: Profiling the Energy Footprint of Input Tokens in Large Language Models](2026-2610.19819-the-cost-of-context-profiling-the-energy-footprint-of-input-tokens-in-la.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   プリフィルだけを1ミリ秒刻みの電力計測で切り分け、入力トークンのエネルギー原単位が文脈長とエンジン最適化でどう変わるかをA100実機で示した計測研究。
@@ -650,6 +654,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   大規模言語モデル（LLM）を低ビット量子化して端末へ載せるとき、一般的には困惑度（perplexity）や選択式問題の正答率がどれだけ落ちるかを確認する。例えばLLaMA-3.1-8BのMMLUでは、Q4KとQ40の正答率はそれぞれ32.2%と32.1%でほぼ等しいのに、BF16に対するTVDは0.055と0.221で約4倍異なる。
 
+- **2026-08 · [When Do Fewer Visual Tokens Accelerate Multimodal Inference? A Break-Even Study Across Decision Locations and Hardware](2026-2608.03649-when-do-fewer-visual-tokens-accelerate-multimodal-inference-a-break-even.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  適応型視覚予算の遅延を共有・判断・実行へ分解して実測と突き合わせる損益分岐の枠組みを作り、視覚処理の前の解像度選択はトークン削減が少なくても前処理と視覚符号化を回避できるため、視覚処理の後の大きなトークン削減よりA100で大きく速くなりうることを示した分析研究。
+
 - **2026-08 · [Total Recall at What Cost? Benchmarking the Serving Cost of Agentic Memory Systems](2026-2608.11879-total-recall-at-what-cost-benchmarking-the-serving-cost-of-agentic-memor.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   エージェント向けメモリ3方式と参照2方式を同一バックボーン・同一料金で最大400ターンまで測り、メモリ方式のコストは会話長とメッセージサイズだけでは予測できず保持外誤差が18〜69パーセントに達すること、全履歴より安くなる損益分岐ターンが方式とバックボーンで即時から400ターン超まで大きく散ることを示した計測研究。
@@ -757,6 +765,10 @@
 - **2026-07 · [WaveZip: Wavelet-Driven Space-Time Decoupling for Video Token Condensation](2026-2607.23265-wavezip-wavelet-driven-space-time-decoupling-for-video-token-condensatio.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   ウェーブレット変換で時間の傾向と空間の細部を周波数で分離し、場面変化で関連度の揺れを整え、質問に合う高周波だけを強めてから予算配分する学習不要の動画トークン圧縮で、10倍圧縮でも全入力の99.6パーセントの性能を保った。
+
+- **2026-07 · [Token Reduction Is Not Cost Reduction](2026-2607.12161-token-reduction-is-not-cost-reduction.md)**  
+  実装：[✓](https://github.com/PointFiveLabs/ai-efficiency-benchmark) ・ リポジトリ内被引用：0  
+  コーディングエージェントの文脈削減を2908回の課金実行で対照測定し、費用の大半がプロンプトキャッシュであり、ツール出力を38パーセント削っても費用が6.8パーセント増えるなど、トークン削減と費用削減が切り離されることを示した実証研究。
 
 - **2026-07 · [SVR: Self-Verifying Refinement via Joint Verdict-Confidence Reinforcement Learning for Adaptive Test-Time Compute](2026-2607.28457-svr-self-verifying-refinement-via-joint-verdict-confidence-reinforcement.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

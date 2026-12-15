@@ -33,7 +33,7 @@
 この系統は複数論文からなる明確な近傍クラスタとしてDiscoveryの昇格ゲートを通過した。単一論文だけを理由に細分化せず、上記の分類境界を維持する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（48本）
+## 自動生成の論文一覧（49本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/23-model-routing-cascades/)
 
@@ -87,6 +87,10 @@
 - **2026-09 · [Calibration-Aware Uncertainty Cascades for Efficient Heterogeneous Model Collaboration](2026-2609.11446-calibration-aware-uncertainty-cascades-for-efficient-heterogeneous-model.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   異種モデルの確信度を独立温度スケーリングで共通正解率尺度へ較正し、相補性符号テスト付き信頼度融合および再帰蓄積（CAUC-RF）で制御するカスケードCAUCを提案し、言語6タスクで強モデル呼出約47%削減・+1.9%相対精度向上、画像で最大57% GFLOPs削減を12〜20秒設定で実現した。
+
+- **2026-07 · [VDAR-Router: Adaptive LLMs Routing via Verbalized Query Difficulty Analysis Retrieval](2026-2607.18098-vdar-router-adaptive-llms-routing-via-verbalized-query-difficulty-analys.md)**  
+  実装：[✓](https://github.com/NYCU-NLP-Lab/VDAR-Router) ・ リポジトリ内被引用：0  
+  クエリ本文ではなく、必要な能力と難易度を言語化した分析文を検索キーにして似た難易度の過去事例を引き、その事例での性能と費用から報酬でモデルを選ぶ、学習不要の難易度認識型ルーティング。
 
 - **2026-07 · [Optimal Model Activation Policies for Inference Networks of Large Language Models](2026-2609.15992-optimal-model-activation-policies-for-inference-networks-of-large-langua.md)**  
   実装：[✓](https://github.com/anonym-conf/inf-nets) ・ リポジトリ内被引用：0  

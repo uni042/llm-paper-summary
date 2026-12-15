@@ -29,7 +29,7 @@ Include inference-time methods whose primary mechanism schedules, selects, branc
 この系統は複数論文からなる明確な近傍クラスタとしてDiscoveryの昇格ゲートを通過した。単一論文だけを理由に細分化せず、上記の分類境界を維持する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（54本）
+## 自動生成の論文一覧（55本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/22-diffusion-decoding-efficiency/)
 
@@ -175,6 +175,10 @@ Include inference-time methods whose primary mechanism schedules, selects, branc
 - **2026-05 · [LEAP: Unlocking dLLM Parallelism via Lookahead Early-Convergence Token Detection](2026-2605.10980-leap-unlocking-dllm-parallelism-via-lookahead-early-convergence-token-de.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   拡散言語モデルで、将来文脈の候補による摂動前後で予測が変わらないトークンを早期収束として検出し、信頼度閾値未満の中信頼度トークンまで安全に並列確定することでステップ数と遅延を減らした学習不要の手法。
+
+- **2026-05 · [DC-Leap: Training-Free Acceleration of dLLMs via Draft-Guided Contiguous Leaping Decoding](2026-2607.20467-dc-leap-training-free-acceleration-of-dllms-via-draft-guided-contiguous-.md)**  
+  実装：[✓](https://github.com/ffh-wyls/DC-Leap) ・ リポジトリ内被引用：0  
+  拡散言語モデルの並列確定を左から連続した範囲だけに制限して依存誤差を抑え、窓外の高信頼予測を下書きとして右側文脈に使うことで、確定閾値を下げて長系列MBPPで53.19倍まで高速化する学習不要のデコード法。
 
 - **2026-04 · [NI Sampling: Accelerating Discrete Diffusion Sampling by Token Order Optimization](2026-2604.18471-ni-sampling-accelerating-discrete-diffusion-sampling-by-token-order-opti.md)**  
   実装：[✓](https://github.com/imagination-research/NI-Sampling) ・ リポジトリ内被引用：0  

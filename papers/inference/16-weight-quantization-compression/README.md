@@ -25,7 +25,7 @@
 - [08-edge-on-device-llm-systems](../08-edge-on-device-llm-systems/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（444本）
+## 自動生成の論文一覧（448本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/16-weight-quantization-compression/)
 
@@ -396,6 +396,10 @@
   実装：[✓](https://github.com/IntelChina-AI/RMSE) ・ リポジトリ内被引用：0  
   この論文は、学習済み大規模言語モデルを小さな校正データだけで低ビット化する学習後量子化（post-学習 量子化; PTQ）の最適化損失に焦点を当てる。
 
+- **2026-10 · [SpectrumQuant: Spectrum Alignment for LLM Quantization](2026-2610.20303-spectrumquant-spectrum-alignment-for-llm-quantization.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  共有スケール量子化で誤差最小となる分散均等化を原理として、活性値共分散の固有基底による整列とHadamard混合の合成で回転を閉形式に求めるPTQ。W4-A4-KV4で学習型回転と同等の精度を保ち、70BのキャリブレーションをSpinQuant比で時間1/21・メモリ1/9.8に削減。
+
 - **2026-10 · [SAGE: Pushing 2-Bit Vector-Quantized LLMs toward Real-World Usability](2026-2610.14745-sage-pushing-2-bit-vector-quantized-llms-toward-real-world-usability.md)**  
   実装：[✓](https://github.com/Zincwolf/sage) ・ リポジトリ内被引用：0  
   球面ベクトル量子化のチャネル grouping と方向・半径のビット配分を活性統計で決め直し、2ビット級でも生成ベンチマークの実用精度を保つ重み量子化手法。
@@ -475,6 +479,10 @@
 - **2026-10 · [BARQ: Balanced Codebook Refinement for Low-Bit LLM Quantization](2026-2610.04490-barq-balanced-codebook-refinement-for-low-bit-llm-quantization.md)**  
   実装：[✓](https://github.com/chenhangcuisg-code/BARQ) ・ リポジトリ内被引用：0  
   低ビットベクトル量子化のfitting時のみ一様周辺Sinkhorn最適輸送と重心Mステップでコードブックを均等更新し、推論時は通常の硬最近傍探索だけを使うBARQを提案し、Llama3/Qwen3の6モデル×60構成でGPT-VQ比PPL平均7.0%減・5タスク平均+3.0%向上（K=256で誤差最大83%減）を実現した。
+
+- **2026-10 · [ApexQuant: Data-Free Elastic Quantization by Residual Re-Isotropization](2026-2610.07904-apexquant-data-free-elastic-quantization-by-residual-re-isotropization.md)**  
+  実装：[✓](https://github.com/afristrup/ApexQuant) ・ リポジトリ内被引用：0  
+  残差へ毎回新しい回転を掛けて再量子化を繰り返すデータフリー量子化で、誤差の幾何級数的減衰を理論で保証し、1つの成果物の接頭辞がそのまま低精度モデルになる弾力性を持つ。
 
 - **2026-10 · [Align, Then Correct: Training-Free Two-Stage Low-Rank Compensation for Extremely Quantized Large Language Models](2026-2610.08164-align-then-correct-training-free-two-stage-low-rank-compensation-for-ext.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -712,9 +720,17 @@
   実装：[✓](https://github.com/Tajdari-S/PIM-LLM-Compression) ・ リポジトリ内被引用：0  
   BF16の指数部の冗長性を使い、固定長でバンク内復号できる辞書方式と差分方式の二つの重み圧縮をPIM向けに設計し、容量を約24から25パーセント減らして復号回路の面積増を1割前後に抑える研究。
 
+- **2026-06 · [SVD-Surgeon: Optimal Singular-Value Surgery for Large Language Model Compression](2026-2606.23568-svd-surgeon-optimal-singular-value-surgery-for-large-language-model-comp.md)**  
+  実装：[✓](https://github.com/mahmoud-safari/SVD-Surgeon) ・ リポジトリ内被引用：0  
+  特異値をパラメータとする二次近似から残存特異値の閉形式補正と選択用の顕著度を導き、既存の特異値分解型圧縮へ再学習なしで重ねることで、強い圧縮での困惑度の崩れを大きく抑えた圧縮手法。
+
 - **2026-06 · [SPEAR: A System for Post-Quantization Error-Adaptive Recovery Enabling Efficient Low-Bit LLM Serving](2026-2606.11244-spear-error-adaptive-low-bit-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   トークン適応型量子化誤差補償とカーネル・通信・SLOスケジューリングを共同設計し、W4–FP16のperplexity差を56–75%回復。
+
+- **2026-06 · [SigmaScale: LLM Compression with SVD-based Low-Rank Decomposition and Learned Scaling Matrices](2026-2606.07098-sigmascale-llm-compression-with-svd-based-low-rank-decomposition-and-lea.md)**  
+  実装：[✓](https://github.com/ernlavr/SigmaScale) ・ リポジトリ内被引用：0  
+  特異値分解の前段のスケーリング行列を解析導出ではなく学習で決め、実効ランクを下げて切り捨て損失を減らすことで、軽度から中程度の低ランク圧縮で近接手法と競争力を持たせた圧縮手法。
 
 - **2026-06 · [Recover-LoRA for Aggressive Quantization: Reclaiming Accuracy in 2-Bit Language Models via Low-Rank Adaptation with Knowledge Distillation on Synthetic Data](2026-2606.04238-recover-lora-for-aggressive-quantization-reclaiming-accuracy-in-2-bit-la.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

@@ -32,7 +32,7 @@
 この系統は複数論文からなる明確な近傍クラスタとしてDiscoveryの昇格ゲートを通過した。単一論文だけを理由に細分化せず、上記の分類境界を維持する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（71本）
+## 自動生成の論文一覧（73本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/20-linear-recurrent-language-models/)
 
@@ -65,6 +65,10 @@
   実装：✓ ・ リポジトリ内被引用：1  
   多状態線形注意の集約重みを、セグメント内キーの一次・二次モーメントから復元した整列の平均と分散のゲート付き混合で決め、鋭く整列したキーを含むセグメントを取りこぼさないようにする集約機構。
 
+- **2026-10 · [Gated Slot Attention-2: Two-Sided Associative Memory Correction in Linear Attention](2026-2610.02816-gated-slot-attention-2-two-sided-associative-memory-correction-in-linear.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  キー側はオジャ則、値側はデルタ則で、共有スロットを持つ2段階メモリの両側を誤差修正し、線形注意の想起性能を高めた回帰型アーキテクチャ。
+
 - **2026-09 · [Kalman Delta Networks: Uncertainty-aware Associative Memory](2026-2609.07816-kalman-delta-networks-associative-memory.md)**  
   実装：[✓](https://github.com/ngocbh/kalman-delta-networks) ・ リポジトリ内被引用：1  
   固定サイズの線形注意メモリに推定不確実性を持たせ、蓄積証拠に応じて上書き強度をカルマン利得から決めることで、長文脈検索と生成精度を改善する。
@@ -86,6 +90,10 @@
 - **2026-10 · [LoopFold: Parallelizing Recurrent Depth in Looped Transformers](2026-2610.35556-loopfold-parallelizing-recurrent-depth-in-looped-transformers.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   同一トークンプレフィックス上の複数再帰深度を線形予測器・補正器付きで単一バッチへ畳み込み並列評価するLoopFoldにより、1.4Bモデルで9ループ相当計算を5段階に圧縮し遅延46%削減とゼロショット平均精度+2.20ポイント向上を実現した。
+
+- **2026-10 · [HLA: Expressive Hybrid Linear Attention via Chunk-Wise Dynamic Mixing](2026-2610.05842-hla-expressive-hybrid-linear-attention-via-chunk-wise-dynamic-mixing.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  線形注意の履歴圧縮を「全部を1つの状態へ混ぜる」から「チャンクごとに遷移として残し、クエリが効かせ方を選ぶ」へ変える研究。過去のチャンクをなかったことにするか、そのまま効かせるかをクエリごとに連続値で選べるため、疎な証拠への選択的アクセスと線形時間の処理を両立させる。
 
 - **2026-10 · [Dynamical Memory Transformer: Selective Recurrent Memories with Constant Cost Attention](2026-2610.41850-dynamical-memory-transformer-selective-recurrent-memories-with-constant-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

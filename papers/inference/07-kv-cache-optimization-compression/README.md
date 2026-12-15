@@ -16,7 +16,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 方向は異なるが、いずれも**KV cacheがdecode時のmemory容量やmemory bandwidthのボトルネックになることを直接緩和する**研究として扱う。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（824本）
+## 自動生成の論文一覧（825本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/07-kv-cache-optimization-compression/)
 
@@ -2202,6 +2202,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2026-05 · [Polynomial Context-Truncation Sensitivity in Autoregressive Language Models: Sequential Wyner-Ziv Bounds for KV Cache Compression](2026-2605.25085-polynomial-context-truncation-sensitivity-in-autoregressive-language-mod.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   逐次Wyner–Ziv符号化としてKVキャッシュ圧縮を定式化し、末尾窓だけを保持する方式の必要窓長が、追加の両側リスク条件下で許容分布誤差εに対してΘ(ε^{-1/α})となることを示す。
+
+- **2026-05 · [OmniMem: Perturbation-aware Memory Compression for Streaming Audio-Visual LLMs](2026-2606.07577-omnimem-perturbation-aware-memory-compression-for-streaming-audio-visual.md)**  
+  実装：[✓](https://github.com/bytedance/SALMONN/tree/omni_mem) ・ リポジトリ内被引用：0  
+  映像と音声のKVキャッシュを分けて層別・モダリティ別に予算を配り、注意重要度と冗長性を掛けたスコアで残すペアを選ぶことで、同一8K予算で長尺動画理解の正解率を比較対象より2から4ポイント高める圧縮方式。
 
 - **2026-05 · [Non-Monotonic Latency in Apple MPS Decoding: KV Cache Interactions and Execution Regimes](2026-2605.08913-non-monotonic-latency-in-apple-mps-decoding-kv-cache-interactions-and-ex.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

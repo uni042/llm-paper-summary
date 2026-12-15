@@ -28,7 +28,7 @@
 この系統は複数論文からなる明確な近傍クラスタとしてDiscoveryの昇格ゲートを通過した。単一論文だけを理由に細分化せず、上記の分類境界を維持する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（95本）
+## 自動生成の論文一覧（100本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/21-static-structured-pruning/)
 
@@ -71,6 +71,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   vLLM実測の層別遅延表・完全メモリ式を組み込んだGumbel-Softmax微分可能探索によりグローバル・層別不均一構造を自動圧縮するAutoCompressを提案し、RTX 5070/5080/H100でMinitron++比最大+6.57 pp・探索2〜3.3倍省資源…
 
+- **2026-10 · [TAP: Efficient Long-Horizon Agent Pruning via Trajectory-Anchored Recovery](2026-2610.09074-tap-efficient-long-horizon-agent-pruning-via-trajectory-anchored-recover.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  教師軌跡へ文脈を固定したオンポリシー蒸留と、その回復目的によるチャネル再評価を交互に回す反復プルーニングで、RL訓練エージェントのFFNを60〜80パーセント削ってもタスク成功率を大きく保ち、成功あたり費用を下げる枠組み。
+
 - **2026-10 · [LOOP: Recovery-Aligned Iterative Layer Pruning via On-Policy Distillation](2026-2610.25679-loop-recovery-aligned-iterative-layer-pruning-via-on-policy-distillation.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   1層削除と短いオンポリシー蒸留（OPD）を交互に回し、生徒の生成軌道上のBI（推論寄与）とゲート勾配二乗（回復感度）の結合指標で次層を選ぶ反復層プルーニングLOOPを提案し、同一更新予算の一括OPD比でQwen3-4B/8Bの数学推論精度を最大+11.46 pp向上させステップ時間も短縮した。
@@ -79,6 +83,14 @@
   実装：[✓](https://github.com/Usama1002/fcm-layer-fusion) ・ リポジトリ内被引用：0  
   全層ペアの類似度グラフへのスペクトラル・コミュニティ検出とクラスタ内Block Influence最大層の保持により非隣接層の冗長性を活用し、2倍圧縮時のQwen2.5-7Bでスループットを84%向上させる深度圧縮法FCMを提案した。
 
+- **2026-09 · [Train Overcomplete, Deploy Compact: Scaling Recovery Capacity for Structured LLM Pruning](2026-2609.06974-train-overcomplete-deploy-compact-scaling-recovery-capacity-for-structur.md)**  
+  実装：[✓](https://github.com/mmai-laboratory/OverRep) ・ リポジトリ内被引用：0  
+  枝刈りの回復段階だけを一時的に過完備化して大きな容量で学習し、配備時には代数的に畳み込んで小型構造へ戻すことで、推論時の追加費用なしに保持性能を最大8.4ポイント上げた構造化枝刈りの回復手法。
+
+- **2026-09 · [Speech Block Influence: Component-Specific Layer Scoring for Pruning Speech LLMs](2026-2609.29343-speech-block-influence-component-specific-layer-scoring-for-pruning-spee.md)**  
+  実装：[✓](https://github.com/CU-0/sbi-speechllm-pruning) ・ リポジトリ内被引用：0  
+  音声LLMの層枝刈りに向け、エンコーダはアダプタ出力への影響で、デコーダはテキストトークンだけの入出力類似度で採点する部品別スコアSBIを提案し、従来のブロック影響度より高い枝刈り率まで性能を保てることと、テキストのみ較正で代替できることを示した。
+
 - **2026-09 · [Output-aware Residual Stream Pruning for Large Language Models](2026-2609.35579-output-aware-residual-stream-pruning-for-large-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   残差ストリーム枝刈りで残す方向の選び方を、活性値の再構成誤差だけでなく出力KLへの感度で重み付けする基準へ変え、感度重み付き共分散の固有分解で解くことで、SliceGPTより全モデル・全疎性でパープレキシティと下流精度を改善する研究。
@@ -86,6 +98,10 @@
 - **2026-09 · [LILA: Data-Free Structured Pruning of LLMs via Latent Spectral Geometry](2026-2609.11163-lila-data-free-structured-pruning-of-llms-via-latent-spectral-geometry.md)**  
   実装：[✓](https://anonymous.4open.science/r/LILA-33CB) ・ リポジトリ内被引用：0  
   重みの非負行列因子分解と特異値分布のコルモゴロフ・スミルノフ距離だけで全結合ニューロンの重要度を決めるデータ不要の構造化枝刈りで、キャリブレーション済み手法を上回る精度と最大1.64倍の推論高速化を示す。
+
+- **2026-09 · [Forward-Free LLM Depth Pruning via Weight Redundancy](2026-2609.09883-forward-free-llm-depth-pruning-via-weight-redundancy.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  較正データも順伝播も使わず、チェックポイントの重み同士の類似度（射影のCKAと相対スケール）から層間冗長性を推定して深さ枝刈りの除去ブロックを決めるWRPを提案し、活性値ベース方式に迫る精度を順伝播なしで達成した。
 
 - **2026-08 · [Unifying Depth and Width Pruning for LLMs via Binary Knapsack Optimization](2026-2608.12953-unifying-depth-and-width-pruning-for-llms-via-binary-knapsack-optimizati.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -102,6 +118,10 @@
 - **2026-08 · [Magnitude Profile Pruning: Calibration-Free Structured Attention Head Removal for Transformer Compression](2026-2609.26177-magnitude-profile-pruning-calibration-free-structured-attention-head-rem.md)**  
   実装：[✓](https://github.com/Kasun-Dewage/Magnitude-Profile-Pruning-2026) ・ リポジトリ内被引用：0  
   重みの行ノルムが統計的な外れ値であるヘッドだけを残し、通常の大きさのヘッドを先に削る較正不要の枝刈り基準を作り、グループ化クエリ注意への配分も加えたことで、大規模デコーダで較正を使う比較対象をパープレキシティで上回った。
+
+- **2026-08 · [Correlation-Aware Structured Pruning for Large Language Models](2026-2609.22131-correlation-aware-structured-pruning-for-large-language-models.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  枝刈り単位同士の相関を再構成誤差の非対角成分として定式化し、相互作用を見る貪欲選択と層ごとの圧縮率配分で構造化枝刈りを行う方式で、20%枝刈り時の平均精度で先行手法を上回った研究。
 
 - **2026-08 · [COEC: Calibrated Orthogonal-Equivalence Compensation for Structured Pruning of Large Language Models](2026-2608.21142-coec-calibrated-orthogonal-equivalence-compensation-for-structured-pruni.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

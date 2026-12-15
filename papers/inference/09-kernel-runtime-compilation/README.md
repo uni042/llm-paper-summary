@@ -23,7 +23,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - [06-moe-quantization-compression](../06-moe-quantization-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（452本）
+## 自動生成の論文一覧（453本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/09-kernel-runtime-compilation/)
 
@@ -833,6 +833,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-08 · [FSGen: Agile Fused and Sparse Accelerator Generator with Accurate Power Model for LLM Applications](2026-2608.09252-fsgen-agile-fused-and-sparse-accelerator-generator-with-accurate-power-m.md)**  
   実装：[✓](https://github.com/hkust-zhiyao/FSGen) ・ リポジトリ内被引用：0  
   融合演算データフローと多層の疎性を統一表現で扱い、ChiselによるRTL生成とプリミティブ単位の機械学習電力モデルで広い設計空間を高速に探索するLLMアクセラレータ生成器FSGenを提案し、先行生成器比で最大58倍の性能指標を達成した。
+
+- **2026-08 · [Efficient Grammar-Constrained Decoding via Parser Stack Classification](2026-2608.03065-efficient-grammar-constrained-decoding-via-parser-stack-classification.md)**  
+  実装：[✓](https://github.com/Gompyn/PSC) ・ リポジトリ内被引用：0  
+  文法制約デコードのマスク計算を、語彙全体へのパーサ適用から、パーサスタックの1回分類へ置き換える手法。受理条件を有限状態機械として事前合成することで計算量を語彙サイズから切り離し、マスク計算を最大700倍高速化、スループットを無制約デコード並みにした。
 
 - **2026-08 · [Daedalus-150M: A Convolution-Attention Hybrid Designed for CPU Inference](2026-2608.20210-daedalus-150m-a-convolution-attention-hybrid-designed-for-cpu-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
