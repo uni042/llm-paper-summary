@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact_type": "returned_research_queue",
-  "generated_at": "2026-12-15T12:44:28+00:00",
+  "generated_at": "2026-12-15T12:47:09+00:00",
   "policy": {
     "priority": "before normal Research/Discovery work",
     "assignment": "sha256(canonical_id)[0] mod 3",
@@ -318,65 +318,11 @@
       "worker_run_key": "muse-final-20261124-b14w2"
     },
     {
-      "canonical_id": "arXiv:2612.20204",
-      "title": "Fixing the Errors That Flip Answers: Output-Weighted Low-Rank Correction for Quantized Vision-Language Models",
-      "source_url": "https://arxiv.org/abs/2612.20204",
-      "returned_at": "2026-12-15T12:42:06+00:00",
-      "return_count": 2,
-      "assigned_worker": "scheduled-chat-45",
-      "reason": "blocked_quality",
-      "failures": [
-        "説明不足トリガー: 評価説明量 494 < 500"
-      ],
-      "quality_metrics": {
-        "quality_gate_version": "2026-10-07-v1",
-        "body_chars": 3921,
-        "body_paragraphs": 25,
-        "method_chars": 1509,
-        "method_paragraphs": 7,
-        "evaluation_chars": 494,
-        "limitation_chars": 196,
-        "insufficiency_flags": [
-          "評価説明量 494 < 500"
-        ]
-      },
-      "blocked_path": ".survey/import-inbox/blocked/research/2026-2612.20204-fixing-the-errors-that-flip-answers-output-weighted-low-rank-correction-for-quantized-vision-language-models.md",
-      "import_result_path": ".survey/import-inbox/results/research/2026-2612.20204-fixing-the-errors-that-flip-answers-output-weighted-low-rank-correction-for-quantized-vision-language-models.json",
-      "worker_run_key": "muse-20261215-final-r4"
-    },
-    {
-      "canonical_id": "arXiv:2612.20491",
-      "title": "MORE-MoE: Memory-Optimized Route Expansion for Collaborative MoE Inference at the Edge",
-      "source_url": "https://arxiv.org/abs/2612.20491",
-      "returned_at": "2026-12-15T12:42:08+00:00",
-      "return_count": 2,
-      "assigned_worker": "scheduled-chat-45",
-      "reason": "blocked_quality",
-      "failures": [
-        "説明不足トリガー: 評価説明量 478 < 500"
-      ],
-      "quality_metrics": {
-        "quality_gate_version": "2026-10-07-v1",
-        "body_chars": 4438,
-        "body_paragraphs": 27,
-        "method_chars": 1928,
-        "method_paragraphs": 8,
-        "evaluation_chars": 478,
-        "limitation_chars": 180,
-        "insufficiency_flags": [
-          "評価説明量 478 < 500"
-        ]
-      },
-      "blocked_path": ".survey/import-inbox/blocked/research/2026-2612.20491-more-moe-memory-optimized-route-expansion-for-collaborative-moe-inference-at-the-edge.md",
-      "import_result_path": ".survey/import-inbox/results/research/2026-2612.20491-more-moe-memory-optimized-route-expansion-for-collaborative-moe-inference-at-the-edge.json",
-      "worker_run_key": "muse-20261215-final-r4"
-    },
-    {
       "canonical_id": "arXiv:2612.21533",
       "title": "Round the Sink, Not the Basis: Learned Sink Rounding for Low-Bit LLM Quantization",
       "source_url": "https://arxiv.org/abs/2612.21533",
-      "returned_at": "2026-12-15T12:42:11+00:00",
-      "return_count": 2,
+      "returned_at": "2026-12-15T12:47:00+00:00",
+      "return_count": 3,
       "assigned_worker": "scheduled-chat-30",
       "reason": "blocked_quality",
       "failures": [
@@ -394,8 +340,62 @@
           "評価説明量 468 < 500"
         ]
       },
-      "blocked_path": ".survey/import-inbox/blocked/research/2026-2612.21533-round-the-sink-not-the-basis-learned-sink-rounding-for-low-bit-llm-quantization.md",
-      "import_result_path": ".survey/import-inbox/results/research/2026-2612.21533-round-the-sink-not-the-basis-learned-sink-rounding-for-low-bit-llm-quantization.json",
+      "blocked_path": ".survey/import-inbox/blocked/research/retry-research-645b445f84de--2026-2612.21533-round-the-sink-not-the-basis-learned-sink-rounding-for-low-bit-llm-quantization.md",
+      "import_result_path": ".survey/import-inbox/results/research/retry-research-645b445f84de--2026-2612.21533-round-the-sink-not-the-basis-learned-sink-rounding-for-low-bit-llm-quantization.json",
+      "worker_run_key": "muse-20261215-final-r4"
+    },
+    {
+      "canonical_id": "arXiv:2612.20491",
+      "title": "MORE-MoE: Memory-Optimized Route Expansion for Collaborative MoE Inference at the Edge",
+      "source_url": "https://arxiv.org/abs/2612.20491",
+      "returned_at": "2026-12-15T12:47:04+00:00",
+      "return_count": 3,
+      "assigned_worker": "scheduled-chat-45",
+      "reason": "blocked_quality",
+      "failures": [
+        "説明不足トリガー: 評価説明量 478 < 500"
+      ],
+      "quality_metrics": {
+        "quality_gate_version": "2026-10-07-v1",
+        "body_chars": 4438,
+        "body_paragraphs": 27,
+        "method_chars": 1928,
+        "method_paragraphs": 8,
+        "evaluation_chars": 478,
+        "limitation_chars": 180,
+        "insufficiency_flags": [
+          "評価説明量 478 < 500"
+        ]
+      },
+      "blocked_path": ".survey/import-inbox/blocked/research/retry-research-6581081d60a7--2026-2612.20491-more-moe-memory-optimized-route-expansion-for-collaborative-moe-inference-at-the-edge.md",
+      "import_result_path": ".survey/import-inbox/results/research/retry-research-6581081d60a7--2026-2612.20491-more-moe-memory-optimized-route-expansion-for-collaborative-moe-inference-at-the-edge.json",
+      "worker_run_key": "muse-20261215-final-r4"
+    },
+    {
+      "canonical_id": "arXiv:2612.20204",
+      "title": "Fixing the Errors That Flip Answers: Output-Weighted Low-Rank Correction for Quantized Vision-Language Models",
+      "source_url": "https://arxiv.org/abs/2612.20204",
+      "returned_at": "2026-12-15T12:47:07+00:00",
+      "return_count": 3,
+      "assigned_worker": "scheduled-chat-45",
+      "reason": "blocked_quality",
+      "failures": [
+        "説明不足トリガー: 評価説明量 494 < 500"
+      ],
+      "quality_metrics": {
+        "quality_gate_version": "2026-10-07-v1",
+        "body_chars": 3921,
+        "body_paragraphs": 25,
+        "method_chars": 1509,
+        "method_paragraphs": 7,
+        "evaluation_chars": 494,
+        "limitation_chars": 196,
+        "insufficiency_flags": [
+          "評価説明量 494 < 500"
+        ]
+      },
+      "blocked_path": ".survey/import-inbox/blocked/research/retry-research-da0b67046882--2026-2612.20204-fixing-the-errors-that-flip-answers-output-weighted-low-rank-correction-for-quantized-vision-language-models.md",
+      "import_result_path": ".survey/import-inbox/results/research/retry-research-da0b67046882--2026-2612.20204-fixing-the-errors-that-flip-answers-output-weighted-low-rank-correction-for-quantized-vision-language-models.json",
       "worker_run_key": "muse-20261215-final-r4"
     }
   ]

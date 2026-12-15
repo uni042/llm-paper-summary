@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "6d04b0206a0df03dbd0b1aa7efea8f87d31ed362",
+  "base_commit": "5ecd30d5300feec74f39dc58cc18cfbfdbabe6b0",
   "last_full_scan_at": "2026-12-11T04:16:13+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -8519,9 +8519,11 @@
     "retry-research-63a8f4e25d31--2025-2506.02818-procrustesgpt-compressing-llms-with-structured-matrices-and-orthogonal-transformations.json",
     "retry-research-63d610dcd1ee--libfile_8bd005de60908191ba10d020f4414e95--2026-2607.28069-sempic-semantic-position-independent-kv-cache-research-20261017-1030-sche.json",
     "retry-research-6404bc693226--libfile_7e9adb9ec5148191bdca3fb6a713ece8--2025-2504.06323-mosaic-composite-projection-pruning-research-20261025-1930-scheduled-chat.json",
+    "retry-research-645b445f84de--2026-2612.21533-round-the-sink-not-the-basis-learned-sink-rounding-for-low-bit-llm-quantization.json",
     "retry-research-646945fecdc9--libfile_a0a3d63606408191bcf4b24c78333a12--2609.25916-casa.json",
     "retry-research-64bd8d2c192b--libfile_4758e79ea5fc8191bbd37fc3381624a9--2024-2409.11057-kvpruner-structural-kv-pruning-research-20261025-0900-scheduled-chat-00-r.json",
     "retry-research-650b59596df0--libfile_ff6d9bc03cc48191bac85b5e92bbd59f--2025-2512.15550-ctkvr-query-centroid-kv-retrieval-research-20261024-2200-scheduled-chat-0.json",
+    "retry-research-6581081d60a7--2026-2612.20491-more-moe-memory-optimized-route-expansion-for-collaborative-moe-inference-at-the-edge.json",
     "retry-research-6583942e5dbb--libfile_0a581e67a78c819197c78585477c62bd--2025-2505.08600-taskspec-heterogeneous-speculative-decoding-research-20261026-2319-schedu.json",
     "retry-research-65b5a6eee872--0-retry-research-05d5322000ad--libfile_3d435b9d53cc8191a0508eebd5c6bd2f--2025-2509.15940-arnold-topology-aware-pretraining-research.json",
     "retry-research-663533a4bd8c--libfile_8c90c9791ab481919a8364f6c7779d87--2025-2507.15465-rethinking-llm-inference-bottlenecks-metadata-repair-20261012-0245-schedu.json",
@@ -9001,6 +9003,7 @@
     "retry-research-d99fa7468816--libfile_391c7266dcf481918c1bf26429d51b40--2026-2603.01236-agilepruner-adaptive-visual-token-pruning-research-20261013-2230-schedule.json",
     "retry-research-d9ae36cc9be6--libfile_42d667dc4aac8191a0d1b17275891c4a--2026-2601.21927-sonic-research-20261011-2256-scheduled-chat-00-r01.json",
     "retry-research-d9bae9be63f7--libfile_7fbe1f1d99388191962b43f85790415a--2607.10987-aaflow-plus.json",
+    "retry-research-da0b67046882--2026-2612.20204-fixing-the-errors-that-flip-answers-output-weighted-low-rank-correction-for-quantized-vision-language-models.json",
     "retry-research-da694f3b32a8--libfile_9f1df2a99d388191a8f3703ecda6456a--2606.15652-mosaicquant.json",
     "retry-research-dad409707d3f--libfile_88cdf01c22dc8191ac4bb88ce2721cce--2026-2604.14889-memosight-compression-mtp-reasoning-research-20261017-1130-scheduled-chat.json",
     "retry-research-dafbfd30e6e4--2025-2503.19876-sla-awareness-for-ai-assisted-coding.json",
@@ -66496,8 +66499,8 @@
     },
     "arXiv:2612.20204": {
       "order": [
-        "2026-12-15T12:42:06+00:00",
-        "2026-2612.20204-fixing-the-errors-that-flip-answers-output-weighted-low-rank-correction-for-quantized-vision-language-models.json"
+        "2026-12-15T12:47:07+00:00",
+        "retry-research-da0b67046882--2026-2612.20204-fixing-the-errors-that-flip-answers-output-weighted-low-rank-correction-for-quantized-vision-language-models.json"
       ],
       "status": "blocked_quality",
       "result": {
@@ -66507,7 +66510,7 @@
         "source_sha256": "faba917a647d472d0d0ad3bf090b31e803f5149b5fc659063a465a9606adef25",
         "normalized_source_sha256": null,
         "japanese_normalized": false,
-        "blocked_path": ".survey/import-inbox/blocked/research/2026-2612.20204-fixing-the-errors-that-flip-answers-output-weighted-low-rank-correction-for-quantized-vision-language-models.md",
+        "blocked_path": ".survey/import-inbox/blocked/research/retry-research-da0b67046882--2026-2612.20204-fixing-the-errors-that-flip-answers-output-weighted-low-rank-correction-for-quantized-vision-language-models.md",
         "canonical_id": "arXiv:2612.20204",
         "worker_completed_at": "2026-12-15T21:45:00+09:00",
         "worker_run_key": "muse-20261215-final-r4",
@@ -66526,14 +66529,14 @@
         "failures": [
           "説明不足トリガー: 評価説明量 494 < 500"
         ],
-        "processed_at": "2026-12-15T12:42:06+00:00"
+        "processed_at": "2026-12-15T12:47:07+00:00"
       },
-      "return_count": 2
+      "return_count": 3
     },
     "arXiv:2612.20491": {
       "order": [
-        "2026-12-15T12:42:08+00:00",
-        "2026-2612.20491-more-moe-memory-optimized-route-expansion-for-collaborative-moe-inference-at-the-edge.json"
+        "2026-12-15T12:47:04+00:00",
+        "retry-research-6581081d60a7--2026-2612.20491-more-moe-memory-optimized-route-expansion-for-collaborative-moe-inference-at-the-edge.json"
       ],
       "status": "blocked_quality",
       "result": {
@@ -66543,7 +66546,7 @@
         "source_sha256": "7d10b80ed9d63beeece7ce3d1d922f78cde36ccb6d6da5f18312441cac295509",
         "normalized_source_sha256": null,
         "japanese_normalized": false,
-        "blocked_path": ".survey/import-inbox/blocked/research/2026-2612.20491-more-moe-memory-optimized-route-expansion-for-collaborative-moe-inference-at-the-edge.md",
+        "blocked_path": ".survey/import-inbox/blocked/research/retry-research-6581081d60a7--2026-2612.20491-more-moe-memory-optimized-route-expansion-for-collaborative-moe-inference-at-the-edge.md",
         "canonical_id": "arXiv:2612.20491",
         "worker_completed_at": "2026-12-15T21:40:00+09:00",
         "worker_run_key": "muse-20261215-final-r4",
@@ -66562,14 +66565,14 @@
         "failures": [
           "説明不足トリガー: 評価説明量 478 < 500"
         ],
-        "processed_at": "2026-12-15T12:42:08+00:00"
+        "processed_at": "2026-12-15T12:47:04+00:00"
       },
-      "return_count": 2
+      "return_count": 3
     },
     "arXiv:2612.21533": {
       "order": [
-        "2026-12-15T12:42:11+00:00",
-        "2026-2612.21533-round-the-sink-not-the-basis-learned-sink-rounding-for-low-bit-llm-quantization.json"
+        "2026-12-15T12:47:00+00:00",
+        "retry-research-645b445f84de--2026-2612.21533-round-the-sink-not-the-basis-learned-sink-rounding-for-low-bit-llm-quantization.json"
       ],
       "status": "blocked_quality",
       "result": {
@@ -66579,7 +66582,7 @@
         "source_sha256": "b6545d2ee1fed7528375b9f6d6e37a2bf2e12f34809a60603a357baf593b130e",
         "normalized_source_sha256": null,
         "japanese_normalized": false,
-        "blocked_path": ".survey/import-inbox/blocked/research/2026-2612.21533-round-the-sink-not-the-basis-learned-sink-rounding-for-low-bit-llm-quantization.md",
+        "blocked_path": ".survey/import-inbox/blocked/research/retry-research-645b445f84de--2026-2612.21533-round-the-sink-not-the-basis-learned-sink-rounding-for-low-bit-llm-quantization.md",
         "canonical_id": "arXiv:2612.21533",
         "worker_completed_at": "2026-12-15T21:35:00+09:00",
         "worker_run_key": "muse-20261215-final-r4",
@@ -66598,9 +66601,9 @@
         "failures": [
           "説明不足トリガー: 評価説明量 468 < 500"
         ],
-        "processed_at": "2026-12-15T12:42:11+00:00"
+        "processed_at": "2026-12-15T12:47:00+00:00"
       },
-      "return_count": 2
+      "return_count": 3
     },
     "arXiv:2612.21689": {
       "order": [
