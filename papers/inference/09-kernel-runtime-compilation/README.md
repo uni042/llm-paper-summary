@@ -216,6 +216,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：✓ ・ リポジトリ内被引用：2  
   LLM推論エンジンの実効性能は、モデル演算そのものだけでなく、GPU上で実行される個別カーネルの融合、メモリ移動、起動費用、並列化に左右される。しかし一度だけコードを生成する方式は、コンパイルできても数値が間違っていたり、正しくても実測速度が遅かったりする。
 
+- **2026-02 · [PackInfer: Compute- and I/O-Efficient Attention for Batched LLM Inference](2026-2602.06072-packinfer-batched-attention.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  異種長要求を負荷均衡した群へ詰め、共有接頭辞を考慮した連続KV配置と一体化することで、注意計算の無駄と入出力断片化を同時に削減する。
+
 - **2026-02 · [NanoQuant: Efficient Sub-1-Bit Quantization of Large Language Models](2026-2602.06694-nanoquant-efficient-sub-1-bit-quantization-of-large-language-models.md)**  
   実装：[✓](https://github.com/SamsungLabs/NanoQuant) ・ リポジトリ内被引用：2  
   NanoQuantは、事前学習済みLLMを追加の大規模訓練なしで1bitおよび実効1bit未満に圧縮する重み専用の事後量子化（PTQ）方式である。著者らは単一H100 80GBでLlama-2-70Bを約13時間かけて137.95GBから5.75GBへ圧縮し、RTX3050 8GB上で実行できると報告する。
@@ -403,10 +407,6 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-02 · [Xami: Expert-Aware Adaptive Compression for Mixture-of-Experts on Sparse Tensor Cores](2026-ed5f0e8fb57d-xami-expert-aware-adaptive-compression-for-mixture-of-experts-on-sparse-.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   専門家の活性化頻度の偏りを使い、よく使う専門家は軽く、あまり使わない専門家は強く圧縮する。冷たい専門家は詰めて保存し実行時にハードウェア形式へ展開することで、疎テンソルコアの実行モデルを変えずにメモリを最大2.4倍圧縮する仕組み。
-
-- **2026-02 · [PackInfer: Compute- and I/O-Efficient Attention for Batched LLM Inference](2026-2602.06072-packinfer-batched-attention.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  異種長要求を負荷均衡した群へ詰め、共有接頭辞を考慮した連続KV配置と一体化することで、注意計算の無駄と入出力断片化を同時に削減する。
 
 - **2026-02 · [FlashMem: Supporting Modern DNN Workloads on Mobile with GPU Memory Hierarchy Optimizations](2026-2602.15379-flashmem-supporting-modern-dnn-workloads-on-mobile-with-gpu-memory-hiera.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -1181,7 +1181,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 ### 2年前（2025-01〜2025-12）
 
 - **2025-01 · [FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving](2025-2501.01005-flashinfer-attention-engine-serving.md)**  
-  実装：[✓](https://github.com/flashinfer-ai/flashinfer) ・ リポジトリ内被引用：292  
+  実装：[✓](https://github.com/flashinfer-ai/flashinfer) ・ リポジトリ内被引用：293  
   多様なKV配置と注意派生形をブロック疎形式と実行時コンパイルで統一し、可変系列長を固定CTAへ動的に負荷均衡しながらCUDAグラフ互換性も保つ、LLMサービング向け高性能注意エンジン。
 
 - **2025-03 · [POD-Attention: Unlocking Full Prefill-Decode Overlap for Faster LLM Inference](2025-pod-attention.md)**  

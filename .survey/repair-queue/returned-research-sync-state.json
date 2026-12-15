@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "4fd340235d3dd3a22004e8dfcf817d6785aeb504",
+  "base_commit": "15e535c93750e131da0ec52ecf4a034268329828",
   "last_full_scan_at": "2026-12-11T04:16:13+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -2860,9 +2860,12 @@
     "2026-2612.19859-basil-breaking-the-autoregressive-bandwidth-limit-with-co-designed-specul.json",
     "2026-2612.20134-scaleshift-shifting-block-scales-to-accelerate-decode-attention-on-nvfp4.json",
     "2026-2612.20204-fixing-the-errors-that-flip-answers-output-weighted-low-rank-correction-for-quantized-vision-language-models.json",
+    "2026-2612.20381-interlace-reclaiming-host-kv-cache-for-llm-agent-workflows.json",
+    "2026-2612.20395-kvstripe-load-balanced-execution-of-decode-attention-in-llm-serving.json",
     "2026-2612.20491-more-moe-memory-optimized-route-expansion-for-collaborative-moe-inference-at-the-edge.json",
     "2026-2612.20507-loopserve-efficient-serving-of-looped-language-models-at-loop-step-granu.json",
     "2026-2612.21258-kernelfuser-automating-kernel-fusion-with-llm-agents.json",
+    "2026-2612.21308-latentjoin-subspace-rope-phase-repair-and-spectral-anomaly-governance-for-fork-join-kv-reuse.json",
     "2026-2612.21489-lease-certified-reuse-of-sparse-attention-routes-for-long-context-decodi.json",
     "2026-2612.21497-page-parcels-reducing-memory-storage-and-traffic-requirements-for-lossle.json",
     "2026-2612.21533-round-the-sink-not-the-basis-learned-sink-rounding-for-low-bit-llm-quantization.json",
@@ -2878,6 +2881,7 @@
     "2026-2612.22688-coda-efficient-long-context-llm-serving-via-lossless-kv-cache-offloading.json",
     "2026-2612.22714-defect-query-calibrated-mixed-precision-kv-cache-compression-for-long-context-llm-serving.json",
     "2026-2612.22802-kv-cheese-proactive-learned-kv-eviction-for-long-horizon-agents.json",
+    "2026-2612.22935-bigrabbit-concurrent-local-moe-serving-with-dynamic-right-sized-batching.json",
     "2026-2b611e85a822-layer-wise-heterogeneity-guided-heterogeneous-pruning-an-llm-compression-method.json",
     "2026-2bee00e318cb-lodar-layered-optimization-for-distributed-adaptive-llm-routing.json",
     "2026-2f321a2441b0-streamlining-long-chain-reasoning-via-differentiable-hierarchical-fusion.json",
@@ -66714,6 +66718,42 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2612.20381": {
+      "order": [
+        "2026-12-15T22:39:35+00:00",
+        "2026-2612.20381-interlace-reclaiming-host-kv-cache-for-llm-agent-workflows.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.20395": {
+      "order": [
+        "2026-12-15T22:39:38+00:00",
+        "2026-2612.20395-kvstripe-load-balanced-execution-of-decode-attention-in-llm-serving.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.21308": {
+      "order": [
+        "2026-12-15T22:39:42+00:00",
+        "2026-2612.21308-latentjoin-subspace-rope-phase-repair-and-spectral-anomaly-governance-for-fork-join-kv-reuse.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.22935": {
+      "order": [
+        "2026-12-15T22:39:45+00:00",
+        "2026-2612.22935-bigrabbit-concurrent-local-moe-serving-with-dynamic-right-sized-batching.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -83935,6 +83975,18 @@
     "arxiv:2612.22625": [
       "papers/inference/20-linear-recurrent-language-models/2026-2612.22625-bca-bidirectional-causal-attention.md",
       "papers/inference/20-linear-recurrent-language-models/2026-2612.22625-bca-bidirectional-causal-attention.md"
+    ],
+    "arxiv:2612.20381": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2612.20381-interlace-reclaiming-host-kv-cache-for-llm-agent-workflows.md"
+    ],
+    "arxiv:2612.20395": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.20395-kvstripe-load-balanced-execution-of-decode-attention-in-llm-serving.md"
+    ],
+    "arxiv:2612.21308": [
+      "papers/inference/99-other-inference-systems/2026-2612.21308-latentjoin-subspace-rope-phase-repair-and-spectral-anomaly-governance-fo.md"
+    ],
+    "arxiv:2612.22935": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.22935-bigrabbit-concurrent-local-moe-serving-with-dynamic-right-sized-batching.md"
     ]
   }
 }
