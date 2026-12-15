@@ -64,6 +64,10 @@
   実装：[✓](https://github.com/li-ch/autotunebench) ・ リポジトリ内被引用：2  
   自動チューニングの測定規約を凍結コード・DB投入検証・不正隔離・事前登録比較・外部アンカーで強制し、エージェントが評価欠陥を最適化するのを防ぐ。
 
+- **2026-08 · [Benchmarking Confidential Computing Performance on NVIDIA Blackwell GPUs](2026-2608.26575-benchmarking-confidential-computing-performance-on-nvidia-blackwell-gpus.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  機密実行環境での推論の性能税を対照実験で測り、正しく構成すれば1〜3%だが未修正の推論基盤では30〜40%になること、その主因が暗号ではなくカーネル投入ごとの固定費と暗号化集合通信の2軸であることを特定した計測研究。
+
 - **2026-07 · [HiFA4: Training-Free 4-bit FlashAttention on Ascend HIF4 NPUs for LLM Inference](2026-2607.04302-hifa4-training-free-4-bit-flashattention-on-ascend-hif4-npus-for-llm-inf.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   注意の行列積を4ビット化する際に、較正固定の等価な拡大・縮小でキーの外れ値をクエリ側へ移し、正規化子を実際に使う量子化済み重みから求めることで、判断のずれを大幅に減らした学習不要の方式である。
@@ -107,6 +111,14 @@
 - **2026-01 · [ProfInfer: An eBPF-based Fine-Grained LLM Inference Profiler](2026-2601.20755-profinfer-an-ebpf-based-fine-grained-llm-inference-profiler.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   拡張バークレーパケットフィルタの動的プローブで推論エンジンを書き換えずに四つの粒度で計測し、演算子・時系列・統計の三つの図へ変換する、速度低下4パーセント未満の細粒度プロファイラ。
+
+- **2026-12 · [Speculative Loop: An Empirical Analysis of Draft Depth for Loop Transformers](2026-2612.00989-speculative-loop-an-empirical-analysis-of-draft-depth-for-loop-transform.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  Loop Transformerにおける追加訓練不要の浅層自己投機デコーディングについて、ループ深さと窓幅の結合コスト解析・状態再利用条件・vLLM実測およびEAGLE比較を行った実証研究。
+
+- **2026-11 · [Reducing Batch Makespan for LLM Agent Workloads through Inference-Environment Coordination](2026-2611.16661-reducing-batch-makespan-for-llm-agent-workloads-through-inference-enviro.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  エージェントバッチのメイクスパン削減のため、ハイブリッドLLMのKVキャッシュ／再帰状態の容量モデルによる配分と参照並行度、軌跡ラベルのLBCHルーティングとルーティング-prefixスケジューリング、受付と環境実行の分離＋CAASをSGLangに実装。ライブ評価で10.4%〜65.0%のメイクスパン削減をスコア不変で達成した。
 
 - **2026-10 · [SieveServe: Adaptive Visual Token Pruning for Reliable and Efficient Multimodal LLM Inference](2026-b23c92ad0cfd-sieveserve-adaptive-visual-token-pruning-for-reliable-and-efficient-mult.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -175,10 +187,6 @@
 - **2026-08 · [Dependency-Aware Revocable Decoding for Efficient Diffusion Large Language Model Inference](2026-2608.26574-dependency-aware-revocable-decoding-for-efficient-diffusion-large-langua.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   復号済みトークンを候補と確定へ分け、候補を信頼度の高い文脈だけで検証して検証文脈の汚染を断つ取消可能復号で、Saber比2.71倍の高速化と品質改善を両立した。
-
-- **2026-08 · [Benchmarking Confidential Computing Performance on NVIDIA Blackwell GPUs](2026-2608.26575-benchmarking-confidential-computing-performance-on-nvidia-blackwell-gpus.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  機密実行環境での推論の性能税を対照実験で測り、正しく構成すれば1〜3%だが未修正の推論基盤では30〜40%になること、その主因が暗号ではなくカーネル投入ごとの固定費と暗号化集合通信の2軸であることを特定した計測研究。
 
 - **2026-06 · [NLL-Guided Full-Attention Layer Selection for Training-Free Sliding-Window Adaptation](2026-2606.27791-nll-guided-full-attention-layer-selection-for-training-free-sliding-wind.md)**  
   実装：[✓](https://gitlab.com/fars-a/nll-guided-swaa-layer-selection) ・ リポジトリ内被引用：1  
@@ -274,10 +282,6 @@
   実装：✓ ・ リポジトリ内被引用：0  
   LLaVA-1.5は336×336の画像を576トークンにし、高解像度のLLaVA-NeXTでは2,880トークンに達する。学習不要の視覚トークン枝刈りは、言語モデルへ入る前に大半の視覚トークンを捨てることで推論を速くする標準的な手段だが、既存手法はほぼ例外なく「どのトークンを残すか」の選択だけを改良し、残したトークンを欠落のない列としてLLMへ渡してきた。
 
-- **2026-12 · [Speculative Loop: An Empirical Analysis of Draft Depth for Loop Transformers](2026-2612.00989-speculative-loop-an-empirical-analysis-of-draft-depth-for-loop-transform.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  Loop Transformerにおける追加訓練不要の浅層自己投機デコーディングについて、ループ深さと窓幅の結合コスト解析・状態再利用条件・vLLM実測およびEAGLE比較を行った実証研究。
-
 - **2026-12 · [Qwen4-35B-A3B on One H100: A Deployment-Centric Analysis of a Hybrid Linear/Sparse-Attention Mixture-of-Experts Model](2026-2612.17856-qwen4-35b-a3b-on-one-h100-a-deployment-centric-analysis-of-a-hybrid-line.md)**  
   実装：[✓](https://github.com/divakar-yadav/qwen4-h100-serving) ・ リポジトリ内被引用：0  
   Gated DeltaNet＋疎注意＋256エキスパートMoE＋ホスト常駐20.5 GB n-gram表＋内蔵MTPを持つQwen4-35B-A3Bを単一H100 NVL上でvLLM・SGLang・TokenSpeed・llama.cppで比較実測し、vLLMの単一利用者355 tok/s・64同時4,050 tok/s（27 Wh/1Mトークン）と…
@@ -345,10 +349,6 @@
 - **2026-11 · [RI-Prune: Relation and Information Aware Visual Token Pruning for Multi-Image Vision-Language Models](2026-2611.06047-ri-prune-relation-and-information-aware-visual-token-pruning-for-multi-i.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   注意を使わず、クエリ関連度・画像間対応・画像内代表性の3信号でプロジェクタ出力の視覚トークンを画像別に選ぶ学習不要の枝刈りで、残存23.5パーセントで計算量を5.6倍減らしながらQwen2.5-VLの精度の96.2パーセントを維持した。
-
-- **2026-11 · [Reducing Batch Makespan for LLM Agent Workloads through Inference-Environment Coordination](2026-2611.16661-reducing-batch-makespan-for-llm-agent-workloads-through-inference-enviro.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  エージェントバッチのメイクスパン削減のため、ハイブリッドLLMのKVキャッシュ／再帰状態の容量モデルによる配分と参照並行度、軌跡ラベルのLBCHルーティングとルーティング-prefixスケジューリング、受付と環境実行の分離＋CAASをSGLangに実装。ライブ評価で10.4%〜65.0%のメイクスパン削減をスコア不変で達成した。
 
 - **2026-11 · [R^2-Omni: Reducing Structural and Precision Redundancy in Omni-LLMs for Long-Form Generation](2026-2611.03247-r-2-omni-reducing-structural-and-precision-redundancy-in-omni-llms-for-l.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1129,7 +1129,7 @@
   本論文は、推論に特化した大規模言語モデルが長い思考連鎖（Chain-of-Thought; CoT）を生成することで正答率を高める一方、単純な質問にも冗長な検証や反復を行ってしまう「過剰思考」を減らす研究を整理したサーベイである。
 
 - **2025-02 · [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](2025-2502.05171-scaling-up-test-time-compute-with-latent-reasoning-a-recurrent-depth-app.md)**  
-  実装：[✓](https://github.com/seal-rg/recurrent-pretraining) ・ リポジトリ内被引用：66  
+  実装：[✓](https://github.com/seal-rg/recurrent-pretraining) ・ リポジトリ内被引用：67  
   この研究は、推論時の計算量を思考連鎖（chain-of-thought; CoT）の出力トークン数ではなく、モデル内部の反復深さで増やす。入力を処理するprelude、共有されるrecurrent core、出力を作るcodaにTransformerを分け、coreを推論時に何回でも反復する。
 
 - **2025-05 · [ServeGen: Workload Characterization and Generation of Large Language Model Serving in Production](2026-2505.09999-servegen-workload-characterization-and-generation-of-large-language-mode.md)**  

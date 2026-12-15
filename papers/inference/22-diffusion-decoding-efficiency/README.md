@@ -29,7 +29,7 @@ Include inference-time methods whose primary mechanism schedules, selects, branc
 この系統は複数論文からなる明確な近傍クラスタとしてDiscoveryの昇格ゲートを通過した。単一論文だけを理由に細分化せず、上記の分類境界を維持する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（61本）
+## 自動生成の論文一覧（62本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/22-diffusion-decoding-efficiency/)
 
@@ -119,6 +119,10 @@ Include inference-time methods whose primary mechanism schedules, selects, branc
 - **2026-12 · [Rider: Effective Acceleration of Rollback-Capable Diffusion Language Models](2026-2612.07680-rider-effective-acceleration-of-rollback-capable-diffusion-language-mode.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   予測が連続一致した位置のKVを再利用し、確信度の低下が大きい候補だけをロールバックすることで、ロールバック可能な拡散言語モデルの再計算と無駄なステップを同時に削り、最大7.50倍に高速化した。
+
+- **2026-12 · [DSparse: A Block Diffusion Drafter with Block-Shared Sparse Attention](2026-2612.19852-dsparse-a-block-diffusion-drafter-with-block-shared-sparse-attention.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  ブロック拡散ドラフタの履歴読みを、層とKVヘッドごとに全ドラフト位置で共有する学習型ブロック選択で削減し、全注意とほぼ同じ受理長のまま同時実行時のデコードスループットを最大30%高めるDSparseを提案した。
 
 - **2026-11 · [The Hidden Cost of MoE Diffusion Decoding: Profiling and Fixing the Sampler](2026-2611.21852-the-hidden-cost-of-moe-diffusion-decoding-profiling-and-fixing-the-sampl.md)**  
   実装：[✓](https://huggingface.co/GoedelMachines/diffusiongemma-26B-A4B-w4a16) ・ リポジトリ内被引用：0  

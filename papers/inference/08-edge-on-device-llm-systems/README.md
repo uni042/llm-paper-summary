@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（210本）
+## 自動生成の論文一覧（211本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -157,6 +157,10 @@
 - **2026-12 · [LOON: Efficient Self-Speculative Decoding for Looped Language Models on Mobile NPUs](2026-2612.05572-loon-efficient-self-speculative-decoding-for-looped-language-models-on-m.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   モバイルNPU上のループ型言語モデル向け自己投機デコーディングに対し、ステップ単位の重みパイプライン（StepPack）・ラウンド単位ネイティブKV配置（RoundKV）・タイル余剰行による早期修復（TileCheck）で最大3.94倍高速化する学習不要システム。
+
+- **2026-12 · [BASIL: Breaking the Autoregressive Bandwidth Limit with Co-Designed Speculative Inference on Edge FPGAs](2026-2612.19859-basil-breaking-the-autoregressive-bandwidth-limit-with-co-designed-specu.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  ブロック拡散による並列ドラフトと対象検証とプリフィルを、重みをブロードキャストする複数トークン処理エンジンへ統合し、ブロックサイズをエンジン数に合わせて重み読みをブロックあたり1回に抑えることで、エッジFPGAのデコード帯域上限を最大4.33倍上回るBASILを提案した。
 
 - **2026-11 · [SGA-Sparse: Training Native SwiGLU Gates for Activation-Sparse and Low-Bit LLMs](2026-2611.11223-sga-sparse-training-native-swiglu-gates-for-activation-sparse-and-low-bi.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

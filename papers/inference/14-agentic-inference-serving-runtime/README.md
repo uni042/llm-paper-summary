@@ -24,7 +24,7 @@
 - [10-kv-cache-offload-recomputation](../10-kv-cache-offload-recomputation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（148本）
+## 自動生成の論文一覧（151本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/14-agentic-inference-serving-runtime/)
 
@@ -105,9 +105,17 @@
   実装：[✓](https://github.com/MAC-AutoML/SpecEyes) ・ リポジトリ内被引用：4  
   本研究は、画像を一度だけ入力して答える通常の視覚言語モデルではなく、画像の拡大、切り出し、追加観察などの視覚ツールを複数回呼び出すエージェント型マルチモーダル大規模言語モデルの応答遅延を対象とする。提案方式SpecEyesは、ツールを必要としない質問を早期に見つけ、軽量な視覚言語モデルの回答をそのまま返す。
 
+- **2026-11 · [Contexture: Runtime Context Eviction for High-Throughput Agent Serving](2026-2611.26980-contexture-runtime-context-eviction-for-high-throughput-agent-serving.md)**  
+  実装：✓ ・ リポジトリ内被引用：3  
+  エージェント履歴のトークンをツール操作の置き換え関係でたどって削除候補を特定し、共有KVキャッシュの圧力と残留を見て確定する実行時エビクションで、サービス品質目標下のスループットを最良比較対象比20から73パーセント高めるエージェント提供手法。
+
 - **2026-11 · [When Cache Pressure Becomes a Trap: Metastability in Agent Serving](2026-2611.02543-when-cache-pressure-becomes-a-trap-metastability-in-agent-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   短い流入急増が接頭辞キャッシュの溢れとセッション滞留のフィードバックで持続障害になる準安定障害を実機で示し、流体モデルで脆弱条件を導いた上で、固定優先度・予測ピークによる受付制限・デコードメモリ貸し出しで防ぐ方式を提案した。
+
+- **2026-10 · [In-Model Context Compression with Agentic Soft Tokens for Long-Horizon LLM Agents](2026-2610.41291-in-model-context-compression-with-agentic-soft-tokens-for-long-horizon-l.md)**  
+  実装：[✓](https://github.com/RISE-X-Lab/Agentic-Soft-Token) ・ リポジトリ内被引用：2  
+  実行中モデルの再帰状態で吸収済みと判定した観測を連続値の柔らかいトークンへ畳み正確な値は通常トークンで保護する学習不要の圧縮で、長期課題の精度を未圧縮同等以上に保ち注意の組を最大で五十九点八四パーセント減らしたと報告した。
 
 - **2026-08 · [AOSpec: Action and Observation Co-Speculation for Low-Latency Agent Serving](2026-2608.00881-aospec-action-and-observation-co-speculation-for-low-latency-agent-servi.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
@@ -141,10 +149,6 @@
   実装：✓ ・ リポジトリ内被引用：2  
   長時間動作するLLMエージェントには、会話や作業をまたいで残す長期記憶（Long-Term メモリ; LTM）と、現在のプロンプト内で参照する短期記憶（Short-Term メモリ; STM）がある。従来は、長期記憶の追加・更新を外部の記憶管理器に任せ、短期文脈の検索・要約は一定間隔や文脈長しきい値で動かすことが多かった。
 
-- **2026-11 · [Contexture: Runtime Context Eviction for High-Throughput Agent Serving](2026-2611.26980-contexture-runtime-context-eviction-for-high-throughput-agent-serving.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  エージェント履歴のトークンをツール操作の置き換え関係でたどって削除候補を特定し、共有KVキャッシュの圧力と残留を見て確定する実行時エビクションで、サービス品質目標下のスループットを最良比較対象比20から73パーセント高めるエージェント提供手法。
-
 - **2026-11 · [Bursts That Outlast Themselves: Persistent Degradation in Prefix-Cached Agent Serving](2026-2611.13412-bursts-that-outlast-themselves-persistent-degradation-in-prefix-cached-a.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   数分のバーストがKVプールを溢れさせ、ヒット率約1割の劣化が負荷回復後も続く準安定故障を対照実験で示し、受付済みセッションの一時停止とKV需要の予算制御が回復と予防に効くことを示した研究。
@@ -156,10 +160,6 @@
 - **2026-10 · [Taking Tokenization off the Host for Agentic LLM Serving](2026-2610.13325-taking-tokenization-off-the-host-for-agentic-llm-serving.md)**  
   実装：[✓](https://github.com/Msiavashi/GraphTok) ・ リポジトリ内被引用：1  
   符号化の全工程を1つのCUDAグラフとしてGPUで実行するトークン化器で、参照と同一のトークン番号を保ったまま、接頭辞活用時の応答開始を2倍以上速くし、前面の供給能力を大きく広げた。
-
-- **2026-10 · [In-Model Context Compression with Agentic Soft Tokens for Long-Horizon LLM Agents](2026-2610.41291-in-model-context-compression-with-agentic-soft-tokens-for-long-horizon-l.md)**  
-  実装：[✓](https://github.com/RISE-X-Lab/Agentic-Soft-Token) ・ リポジトリ内被引用：1  
-  実行中モデルの再帰状態で吸収済みと判定した観測を連続値の柔らかいトークンへ畳み正確な値は通常トークンで保護する学習不要の圧縮で、長期課題の精度を未圧縮同等以上に保ち注意の組を最大で五十九点八四パーセント減らしたと報告した。
 
 - **2026-09 · [Speculative Macro Commit for Faster Tool-Using Agents](2026-2609.03236-speculative-macro-commit-for-faster-tool-using-agents.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -196,6 +196,10 @@
 - **2026-06 · [Ling and Ring 2.6 Technical Report: Efficient and Instant Agentic Intelligence at Trillion-Parameter Scale](2026-2606.15079-ling-and-ring-2-6-technical-report-efficient-and-instant-agentic-intelli.md)**  
   実装：[✓](https://github.com/inclusionAI/Ling-V2.5) ・ リポジトリ内被引用：1  
   学習済み1兆モデルを線形注意とMLAの7対1ハイブリッドへ移植し、トークン効率の事後学習とKPopによるエージェント強化学習で、長文脈の推論効率と実務エージェント能力を同時に高めた技術報告。
+
+- **2026-06 · [Libra: Efficient Resource Management for Agentic RL Post-Training](2026-2606.03077-libra-efficient-resource-management-for-agentic-rl-post-training.md)**  
+  実装：[✓](https://github.com/NetX-lab/Libra) ・ リポジトリ内被引用：1  
+  Libraは、ツール呼び出しを伴う大規模言語モデル（LLM）の強化学習後学習において、軌跡生成（Rollout）と勾配更新（学習）の双方を対象とする資源管理システムである。原著の最大改善はパイプライン処理能力4.2倍、報酬収束までの実時間2.7倍であり、初版の3.0倍・2.5倍と混同してはならない。
 
 - **2026-05 · [Stateful Inference for Low-Latency Multi-Agent Tool Calling](2026-2605.26289-stateful-inference-for-low-latency-multi-agent-tool-calling.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -239,6 +243,14 @@
 
 ### 直近12か月・未被引用（2026-01〜2026-12）
 
+- **2026-12 · [When to Remember: Working-Set Scheduling for Agentic RL Rollouts](2026-2612.22039-when-to-remember-working-set-scheduling-for-agentic-rl-rollouts.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  本論文のQwenKeepは、この問題を2つの決定に分ける2フェーズのワーキングセットスケジューラである。
+
+- **2026-12 · [SpecSched: A Coordinated Speculative Decoding Control Plane for Multi-Agent Workflows on Edge GPUs](2026-2612.19820-specsched-a-coordinated-speculative-decoding-control-plane-for-multi-age.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  投機的デコードの検証予算を、候補1件がワークフロー完了時間へ与える限界便益で配分し、クリティカルパス確率の推定と目的関数の重み付けにより完了時間・優先度・公平性を単一の貪欲配分器で扱う制御プレーンSpecSchedを提案した。
+
 - **2026-12 · [RedRSI-Serve: A Trustworthy, High-Efficiency, and Self-Evolving Multi-Agent RSI System for Production LLM Serving](2026-2612.18163-redrsi-serve-a-trustworthy-high-efficiency-and-self-evolving-multi-agent.md)**  
   実装：[✓](https://github.com/redai-studio/RedRSI-Serve) ・ リポジトリ内被引用：0  
   SGLang・vLLM・vLLM-Ascend上に3階層ホットスワップ（約1秒設定更新・約10秒カーネル／グラフ入替・約30秒ゼロディスク再起動）とゼロトラスト改変境界・二重進化マルチエージェント統合環境を構築し、GPU/Ascend NPUの6クラスタ・4モデル群で試行あたり検証遅延を最大90%削減…
@@ -250,6 +262,10 @@
 - **2026-12 · [Once Generated, Many Times Served: Characterizing and Exploiting Content Recycling in Deep Research Agent Inference](2026-2612.09298-once-generated-many-times-served-characterizing-and-exploiting-content-r.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   ディープリサーチエージェントは、監督役が課題を分解して調査役へ割り当て、各調査役がWebを検索して要約を書き、監督役が要約を見て追加調査を判断し、最後に執筆役が全要約を読んで引用付きの長いレポートを書く多段システムである。
+
+- **2026-12 · [Eidolon: Accelerating OS Agent Serving with Speculative Action Execution](2026-2612.21689-eidolon-accelerating-os-agent-serving-with-speculative-action-execution.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  提案システムEidolonは、方策が思考している間にドラフタが候補操作を早期に作り、隔離されたデスクトップ分岐の上でその操作を実行しておく投機的アクション実行を行う。
 
 - **2026-12 · [BRACE: Distortion-Budgeted KV-Cache Communication and Repair for Efficient Multi-Agent LLM Serving](2026-2612.17590-brace-distortion-budgeted-kv-cache-communication-and-repair-for-efficien.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -430,10 +446,6 @@
 - **2026-06 · [LLM Agents Are Latent Context Managers: Eliciting Self-Managed Context via State Proprioception](2026-2606.30005-llm-agents-are-latent-context-managers-eliciting-self-managed-context-vi.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   エージェントに自分の文脈の状態を示すダッシュボードと、原文を失わない保管・復旧の道具を与える学習不要の層で、長期課題の成功率をLOCA-Benchで22.7から50.7パーセントへ引き上げた。
-
-- **2026-06 · [Libra: Efficient Resource Management for Agentic RL Post-Training](2026-2606.03077-libra-efficient-resource-management-for-agentic-rl-post-training.md)**  
-  実装：[✓](https://github.com/NetX-lab/Libra) ・ リポジトリ内被引用：0  
-  Libraは、ツール呼び出しを伴う大規模言語モデル（LLM）の強化学習後学習において、軌跡生成（Rollout）と勾配更新（学習）の双方を対象とする資源管理システムである。原著の最大改善はパイプライン処理能力4.2倍、報酬収束までの実時間2.7倍であり、初版の3.0倍・2.5倍と混同してはならない。
 
 - **2026-06 · [Learning to Route LLMs from Implicit Cost-Performance Preferences via Meta-Learning](2026-2606.06178-learning-to-route-llms-from-implicit-cost-performance-preferences-via-me.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
