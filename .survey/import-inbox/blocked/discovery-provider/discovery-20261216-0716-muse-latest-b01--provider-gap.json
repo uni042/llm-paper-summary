@@ -1,0 +1,31 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261216-latest-b01::provider-gap",
+  "origin": "discovery_latest_search",
+  "reference_main_sha": "e8948916587e76d71ceac95308b06c14b0667357",
+  "record_count": 1,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.22935",
+      "identity_tokens": [
+        "arXiv:2612.22935"
+      ],
+      "title": "BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching",
+      "reason": "コンシューマGPU上のオフロードMoEサービングで専門家キャッシュ競合を踏まえてバッチサイズを動的に最適化するBigRabbitを提案し、ローカルMoE推論エンジンへの直接貢献が確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.22935",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-16T07:16:00+09:00",
+      "last_checked_at": "2026-12-16T07:16:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "parent_run_key": "muse-20261216-latest-b01",
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261216-0716-muse-latest-b01.json",
+  "provider_gap_ids": [
+    "arXiv:2612.22935"
+  ]
+}
