@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-12-16 07:34:46 JST**
+> 自動生成: **2026-12-16 07:45:16 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -11,10 +11,10 @@
 
 | 指標 | 現在値 |
 |---|---:|
-| 収録候補論文数 | **2169** |
-| 未claim Research job | **2169** |
-| 直近24hのResearch処理完了 | **35** |
-| 最終Research処理完了 | **12-16 03:12:00 JST** |
+| 収録候補論文数 | **2166** |
+| 未claim Research job | **2166** |
+| 直近24hのResearch処理完了 | **37** |
+| 最終Research処理完了 | **12-16 07:45:00 JST** |
 | 最終Discovery探索完了 | **12-16 07:19:13 JST** |
 | 整合性異常 | **0** |
 
@@ -41,9 +41,9 @@
 
 | 指標 | 件数 |
 |---|---:|
-| canonical_id確認済みの一意な候補論文 | **2169** |
+| canonical_id確認済みの一意な候補論文 | **2166** |
 | canonical_idなしの候補Research job | **0** |
-| 非終端Research job合計 | **2169** |
+| 非終端Research job合計 | **2166** |
 
 `canonical_id` がないjobは同一論文か別論文かを直接証明できないため、候補論文数へ推定加算しません。
 
@@ -51,11 +51,11 @@
 
 | 指標 | 件数 |
 |---|---:|
-| 探索候補総数 | **160307** |
-| 処理済み | **63741** |
+| 探索候補総数 | **160308** |
+| 処理済み | **63742** |
 | 未処理Discovery候補 | **96566** |
-| 収録済み | **6643** |
-| Research / Audit候補へ昇格済み | **29** |
+| 収録済み | **6647** |
+| Research / Audit候補へ昇格済み | **26** |
 | 無関係として除外 | **40937** |
 | 微妙として除外 | **16132** |
 
@@ -116,7 +116,7 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **12-16 02:06:37 JST（5時間28分前）** |
+| 最終maintenance完了 | **12-16 02:06:37 JST（5時間38分前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |
@@ -136,16 +136,16 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | 指標 | 現在値 |
 |---|---:|
-| 直近6hのResearch完了 | **11** |
+| 直近6hのResearch完了 | **13** |
 | 直近6hのDiscovery run | **4** |
 | 直近6hのDiscovery本文確認・分類 | **48** |
-| 最終Research完了 | **12-16 03:12:00 JST** |
+| 最終Research完了 | **12-16 07:45:00 JST** |
 | 最終Discovery完了 | **12-16 07:19:13 JST** |
 
 ### 最新Library-first run
 
-- Research: **12-16 03:12:00 JST** / worker — / run antigravity-20261216-0233-r01 / 成果 **11件**
-  - evidence: .survey/import-inbox/results/research/2026-2605.19767-ar1-zo-topology-aware-rank-1-zeroth-order-queries-for-high-rank-lora-fin.json
+- Research: **12-16 07:45:00 JST** / worker — / run muse-20261216-research / 成果 **2件**
+  - evidence: .survey/import-inbox/results/research/2026-2612.20381-interlace-reclaiming-host-kv-cache-for-llm-agent-workflows.json
 - Discovery: **12-16 07:19:13 JST** / worker muse / run muse-20261216-latest-title-screen-b01
   - 本文確認・分類 **1件** / accept **0件** / unrelated+borderline **1件**
   - evidence: .survey/import-inbox/results/discovery/discovery-20261216-0716-muse-latest-title-screen-b01.json
@@ -288,7 +288,7 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | status | 件数 |
 |---|---:|
-| ready | **2169** |
+| ready | **2166** |
 
 ### 候補の重複・識別情報欠損
 
@@ -308,7 +308,7 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | 指標 | 件数 |
 |---|---:|
-| inference/training/survey配下の論文Markdown実体 | **6651** |
+| inference/training/survey配下の論文Markdown実体 | **6655** |
 
 ### immutable submissionの未照合
 
