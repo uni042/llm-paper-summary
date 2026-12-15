@@ -1,0 +1,140 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "antigravity-local",
+  "run_key": "antigravity-20261216-0233-r01::chunk-0004-of-0004",
+  "reference_main_sha": "05ae6df3a665e903cd81c98cb52cc68f70623546",
+  "record_count": 7,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.19963",
+      "identity_tokens": [
+        "id:arXiv:2601.19963",
+        "url:https://arxiv.org/abs/2601.19963"
+      ],
+      "title": "Cross-Session Decoding of Neural Spiking Data via Task-Conditioned Latent Alignment",
+      "reason": "脳神経スパイク計測データのセッション間デコーディングのための潜在アライメントTCLA研究でありLLMではないため除外。",
+      "source_url": "https://arxiv.org/abs/2601.19963",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T17:33:17+00:00",
+      "last_checked_at": "2026-12-15T17:33:17+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2021-2111.00396-efficiently-modeling-long-sequences-with-structured-state-spaces.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.02157",
+      "identity_tokens": [
+        "id:arXiv:2602.02157",
+        "url:https://arxiv.org/abs/2602.02157"
+      ],
+      "title": "Efficient Neural Controlled Differential Equations via Attentive Kernel Smoothing",
+      "reason": "連続時間系列モデルNeural CDEの経路平滑化と注意ベース復元によるNFE削減研究であり、LLM推論・学習基盤対象外のため除外。",
+      "source_url": "https://arxiv.org/abs/2602.02157",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T17:33:17+00:00",
+      "last_checked_at": "2026-12-15T17:33:17+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2312.00752-mamba-selective-state-space-linear-time-inference.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.08659",
+      "identity_tokens": [
+        "id:arXiv:2602.08659",
+        "url:https://arxiv.org/abs/2602.08659"
+      ],
+      "title": "Heterogeneous Distributed Zeroth-Order Nonconvex Optimization with Communication Compression",
+      "reason": "非均質環境下での通信圧縮付き分散ゼロ次最適化HEDZOCの収束理論解析。分散学習の通信圧縮に関連するが実験が敵対的サンプル生成のみでLLM評価がないため保留。",
+      "source_url": "https://arxiv.org/abs/2602.08659",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T17:33:17+00:00",
+      "last_checked_at": "2026-12-15T17:33:17+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2602.10993",
+      "identity_tokens": [
+        "id:arXiv:2602.10993",
+        "url:https://arxiv.org/abs/2602.10993"
+      ],
+      "title": "LoRA-Squeeze: Simple and Effective Post-Tuning and In-Tuning Compression of LoRA Modules",
+      "reason": "高ランクLoRAで学習した後にRSVDまたは学習中ランクアニーリングで低ランクへ圧縮し、推論配備時の異種ランク複雑性とモデルサイズ対精度トレードオフを改善するLoRA-Squeeze（テキスト13・VLM10タスク評価）のため採択。",
+      "source_url": "https://arxiv.org/abs/2602.10993",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T17:33:17+00:00",
+      "last_checked_at": "2026-12-15T17:33:17+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2310.18547-punica-multitenant-lora-serving.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.16444",
+      "identity_tokens": [
+        "id:arXiv:2602.16444",
+        "url:https://arxiv.org/abs/2602.16444"
+      ],
+      "title": "RoboGene: Boosting VLA Pre-training via Diversity-Driven Agentic Framework for Real-World Task Generation",
+      "reason": "ロボットVLA事前学習用の多様性駆動タスク・軌道生成エージェントRoboGeneのデータ生成研究のため除外。",
+      "source_url": "https://arxiv.org/abs/2602.16444",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T17:33:17+00:00",
+      "last_checked_at": "2026-12-15T17:33:17+00:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2024-2409.12514-tinyvla-towards-fast-data-efficient-vision-language-action-models-for-ro.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.21897",
+      "identity_tokens": [
+        "id:arXiv:2602.21897",
+        "url:https://arxiv.org/abs/2602.21897"
+      ],
+      "title": "A task-based data-flow methodology for programming heterogeneous systems with multiple accelerator APIs",
+      "reason": "CUDA/SYCL/Tritonなど複数アクセラレータAPIをOpenMP/OmpSs-2とnOS-V統合スレッディングで協調実行するタスク駆動ランタイム手法。CPU-GPU協調・異種ランタイム関連だがLLMワークロード評価がないため保留。",
+      "source_url": "https://arxiv.org/abs/2602.21897",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T17:33:17+00:00",
+      "last_checked_at": "2026-12-15T17:33:17+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.02017",
+      "identity_tokens": [
+        "id:arXiv:2603.02017",
+        "url:https://arxiv.org/abs/2603.02017"
+      ],
+      "title": "Protection against Source Inference Attacks in Federated Learning",
+      "reason": "連合学習におけるシャッフルモデルのSource Inference Attack（学習データ所有者推測攻撃）防御研究であり推論システムではないため除外。",
+      "source_url": "https://arxiv.org/abs/2603.02017",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T17:33:17+00:00",
+      "last_checked_at": "2026-12-15T17:33:17+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2021-2101.01321-i-bert-integer-only-bert-quantization.md"
+      ],
+      "origin": "worklist_discovery_review"
+    }
+  ],
+  "parent_run_key": "antigravity-20261216-0233-r01",
+  "chunk_index": 4,
+  "chunk_count": 4,
+  "source_record_count": 67
+}

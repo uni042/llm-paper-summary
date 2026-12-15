@@ -1,0 +1,340 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "antigravity-local",
+  "run_key": "antigravity-20261216-0233-r01::chunk-0001-of-0004",
+  "reference_main_sha": "05ae6df3a665e903cd81c98cb52cc68f70623546",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.22625",
+      "identity_tokens": [
+        "id:arXiv:2612.22625",
+        "url:https://arxiv.org/abs/2612.22625"
+      ],
+      "title": "BCA: Bidirectional Causal Attention",
+      "reason": "Segmental linear attentionとattention foldingでappend-onlyな自己更新KVキャッシュ（Bidirectional Causal Attention）を実現し、専用カーネルにより15〜26%少ない計算量でfull attention並みの損失を達成するLLM注意・キャッシュ最適化研究のため採択。",
+      "source_url": "https://arxiv.org/abs/2612.22625",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T17:33:17+00:00",
+      "last_checked_at": "2026-12-15T17:33:17+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.21682",
+      "identity_tokens": [
+        "id:arXiv:2612.21682",
+        "url:https://arxiv.org/abs/2612.21682"
+      ],
+      "title": "Hot-Swapping On-Screen Content in Streaming Video Generation",
+      "reason": "ストリーミング動画生成の急なプロンプト切替時にpersistent sinkと局所KVキャッシュを更新するHotSwapを提案。KVキャッシュ操作を伴うが主対象が動画生成アプリでありLLM推論基盤ではないため保留。",
+      "source_url": "https://arxiv.org/abs/2612.21682",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T17:33:17+00:00",
+      "last_checked_at": "2026-12-15T17:33:17+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.21580",
+      "identity_tokens": [
+        "id:arXiv:2612.21580",
+        "url:https://arxiv.org/abs/2612.21580"
+      ],
+      "title": "Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory",
+      "reason": "エッジNPU上のエージェント記憶構築をクエリ到達時まで遅延し、再利用可能な構築済み記憶とprefix整合型構築・応答（KVプレフィックス共有）でデバイス上の推論トークン計算と電力を削減するシステム研究のため採択。",
+      "source_url": "https://arxiv.org/abs/2612.21580",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T17:33:17+00:00",
+      "last_checked_at": "2026-12-15T17:33:17+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.21497",
+      "identity_tokens": [
+        "id:arXiv:2612.21497",
+        "url:https://arxiv.org/abs/2612.21497"
+      ],
+      "title": "Page Parcels: Reducing Memory Storage and Traffic Requirements for Lossless LLM Inference",
+      "reason": "LLMの重みとKVキャッシュを対象に、可変長独立デコードチャンク・チャンクベクトル索引・フレーム跨ぎパッキングを備えたビット単位無損失メモリ組織Page Parcelsを提案しFP8/BF16比約71%へ圧縮するため採択。",
+      "source_url": "https://arxiv.org/abs/2612.21497",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T17:33:17+00:00",
+      "last_checked_at": "2026-12-15T17:33:17+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.21489",
+      "identity_tokens": [
+        "id:arXiv:2612.21489",
+        "url:https://arxiv.org/abs/2612.21489"
+      ],
+      "title": "Lease: Certified Reuse of Sparse Attention Routes for Long-Context Decoding",
+      "reason": "長文脈デコード時のチャンク単位スパース注意ルーティングに対し、クエリドリフトとキーノルムによる厳密上界でルート再利用を証明しホストメモリ先読み順も制御してLlama-3.1-8B 128Kで1.28〜1.80倍高速化する研究のため採択。",
+      "source_url": "https://arxiv.org/abs/2612.21489",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T17:33:17+00:00",
+      "last_checked_at": "2026-12-15T17:33:17+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.22787",
+      "identity_tokens": [
+        "id:arXiv:2612.22787",
+        "url:https://arxiv.org/abs/2612.22787"
+      ],
+      "title": "LLM Inference as a Learning Rule: Neural Weight Adaptation from Scalar Feedback",
+      "reason": "LLMのインコンテキスト推論を25パラメータReLUネットワークの重み最適化規則として使う学習実験であり、LLM推論・学習システムの効率改善ではないため除外。",
+      "source_url": "https://arxiv.org/abs/2612.22787",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T17:33:17+00:00",
+      "last_checked_at": "2026-12-15T17:33:17+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.22339",
+      "identity_tokens": [
+        "id:arXiv:2612.22339",
+        "url:https://arxiv.org/abs/2612.22339"
+      ],
+      "title": "Joint Constellation Design for a Dual-Layer Orbital Data Center Providing LLM Inference Services",
+      "reason": "軌道データセンターにおける衛星コンステレーション配置とリクエスト経路制御をMILPで設計する航空宇宙・ネットワーク計画研究であり、LLM推論実行系の最適化ではないため除外。",
+      "source_url": "https://arxiv.org/abs/2612.22339",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T17:33:17+00:00",
+      "last_checked_at": "2026-12-15T17:33:17+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.21758",
+      "identity_tokens": [
+        "id:arXiv:2612.21758",
+        "url:https://arxiv.org/abs/2612.21758"
+      ],
+      "title": "TFM as Policy: Learning to Act in Context with Tabular Foundation Models",
+      "reason": "表形式基盤モデル（TabPFN/TabICLv2）をSystem 1方策として強化学習環境へ適用する研究であり、LLM推論・学習システムではないため除外。",
+      "source_url": "https://arxiv.org/abs/2612.21758",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T17:33:17+00:00",
+      "last_checked_at": "2026-12-15T17:33:17+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.21710",
+      "identity_tokens": [
+        "id:arXiv:2612.21710",
+        "url:https://arxiv.org/abs/2612.21710"
+      ],
+      "title": "Sparse-Probe Activation Steering for Capability-Preserving Sycophancy Mitigation in LLMs",
+      "reason": "k-sparseプローブを用いた推論時活性化ステアリングによりLLMの迎合（sycophancy）を抑制するアライメント・安全性研究であり、計算・メモリ・スループット最適化ではないため除外。",
+      "source_url": "https://arxiv.org/abs/2612.21710",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T17:33:17+00:00",
+      "last_checked_at": "2026-12-15T17:33:17+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.21567",
+      "identity_tokens": [
+        "id:arXiv:2612.21567",
+        "url:https://arxiv.org/abs/2612.21567"
+      ],
+      "title": "ConServe: Decoupled Prefill-Decode Power Management as Load-Adaptive Orchestrator for High Throughput LLM Serving",
+      "reason": "Prefill-Decode分離型LLMサービングにおいてメモリ帯域律速なDecode側の過剰電力を適合予測・MPC・余裕度認識スケジューリングでSLO遵守のまま削減するConServeを提案するため採択。",
+      "source_url": "https://arxiv.org/abs/2612.21567",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T17:33:17+00:00",
+      "last_checked_at": "2026-12-15T17:33:17+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.21839",
+      "identity_tokens": [
+        "id:arXiv:2612.21839",
+        "url:https://arxiv.org/abs/2612.21839"
+      ],
+      "title": "AFTER: Intrinsic Alignment Feedback for Robust and Alignment-Aware Text-to-Speech",
+      "reason": "自己回帰TTSの音声テキストアライメントをHMMとソフトマスク付き融合注意カーネルで安定化する音声合成研究であり、LLM推論基盤対象外のため除外。",
+      "source_url": "https://arxiv.org/abs/2612.21839",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T17:33:17+00:00",
+      "last_checked_at": "2026-12-15T17:33:17+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.21258",
+      "identity_tokens": [
+        "id:arXiv:2612.21258",
+        "url:https://arxiv.org/abs/2612.21258"
+      ],
+      "title": "KernelFuser: Automating Kernel Fusion with LLM Agents",
+      "reason": "PyTorch順伝播・逆伝播グラフ上の融合計画とコストモデル・正しさ検証ゲートを組み合わせ、LLMエージェントにGPU融合カーネルを生成させてH200/A800上のLLM推論・B200学習を高速化するKernelFuserのため採択。",
+      "source_url": "https://arxiv.org/abs/2612.21258",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T17:33:17+00:00",
+      "last_checked_at": "2026-12-15T17:33:17+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.20507",
+      "identity_tokens": [
+        "id:arXiv:2612.20507",
+        "url:https://arxiv.org/abs/2612.20507"
+      ],
+      "title": "LoopServe: Efficient Serving of Looped Language Models at Loop-Step Granularity",
+      "reason": "適応深度を持つLooped Language Models向けにトークン層の下へStep Layerと2D KV変換・ウェーブディスパッチを導入しvLLM比1.69倍の容量を達成するLoopServeサービング基盤のため採択。",
+      "source_url": "https://arxiv.org/abs/2612.20507",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T17:33:17+00:00",
+      "last_checked_at": "2026-12-15T17:33:17+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.21198",
+      "identity_tokens": [
+        "id:arXiv:2612.21198",
+        "url:https://arxiv.org/abs/2612.21198"
+      ],
+      "title": "Practical Implications of Softmax and Cross-Entropy Numerical Issues",
+      "reason": "最大8B言語モデル学習におけるsoftmax/cross-entropyの浮動小数点丸め誤差・ULP欠陥が学習結果に影響する4条件を特定する数値精度診断。学習システム関連だが最適化手法の提案ではないため保留。",
+      "source_url": "https://arxiv.org/abs/2612.21198",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T17:33:17+00:00",
+      "last_checked_at": "2026-12-15T17:33:17+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.19421",
+      "identity_tokens": [
+        "id:arXiv:2612.19421",
+        "url:https://arxiv.org/abs/2612.19421"
+      ],
+      "title": "Coherent Parallel Drafting for Speculative Decoding in Looped Language Models",
+      "reason": "Looped Language Modelsの並列ドラフト投機的デコードにおける確率サンプリング時の軌道乖離を解消し、追加学習・順伝播なしで無損失検証を達成するCoherent Parallel Drafting（CPD）のため採択。",
+      "source_url": "https://arxiv.org/abs/2612.19421",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T17:33:17+00:00",
+      "last_checked_at": "2026-12-15T17:33:17+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.19412",
+      "identity_tokens": [
+        "id:arXiv:2612.19412",
+        "url:https://arxiv.org/abs/2612.19412"
+      ],
+      "title": "Consolidating Specialized Drafters for Multi-Domain Speculative Decoding",
+      "reason": "複数ドメイン特化型ドラフタをモデルマージで統合プロキシ化し、A100上のQwen3-8BおよびDeepSeek-V2-Lite（MoE）で単一ドラフトパス内の異ドメイン同時スケジューリングを実現する投機的デコード研究のため採択。",
+      "source_url": "https://arxiv.org/abs/2612.19412",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T17:33:17+00:00",
+      "last_checked_at": "2026-12-15T17:33:17+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.19204",
+      "identity_tokens": [
+        "id:arXiv:2612.19204",
+        "url:https://arxiv.org/abs/2612.19204"
+      ],
+      "title": "LuckySpec: Window-Aware Expert Pruning for Speculative Decoding in Sparse Mixture-of-Experts Models",
+      "reason": "MoE投機的デコードの検証ウィンドウ拡大に伴うエキスパート読込増大に対し、ウィンドウ内コアエキスパート再利用型枝刈りCoPruneとDriftGuardでQwen3.8-125B（512エキスパート）の推論を18.7〜20.1%高速化するLuckySpecのため採択。",
+      "source_url": "https://arxiv.org/abs/2612.19204",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T17:33:17+00:00",
+      "last_checked_at": "2026-12-15T17:33:17+00:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.24208",
+      "identity_tokens": [
+        "id:arXiv:2602.24208",
+        "url:https://arxiv.org/abs/2602.24208"
+      ],
+      "title": "SenCache: Accelerating Diffusion Model Inference via Sensitivity-Aware Caching",
+      "reason": "動画拡散モデル（Wan 2.1/CogVideoX等）の連続デノイジング特徴キャッシュSenCacheであり、LLMや離散拡散言語モデルを対象としないため除外。",
+      "source_url": "https://arxiv.org/abs/2602.24208",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T17:33:17+00:00",
+      "last_checked_at": "2026-12-15T17:33:17+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-59f30fafd0a8-q-dm-an-efficient-low-bit-quantized-diffusion-model.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.19974",
+      "identity_tokens": [
+        "id:arXiv:2604.19974",
+        "url:https://arxiv.org/abs/2604.19974"
+      ],
+      "title": "Are LLM Uncertainty and Correctness Encoded by the Same Features? A Functional Dissociation via Sparse Autoencoders",
+      "reason": "Sparse Autoencoderを用いてLlama-3.1-8B/Gemma-2-9B内部の不確実性と正答性の特徴分離を調べる解釈性研究であり、推論システム最適化ではないため除外。",
+      "source_url": "https://arxiv.org/abs/2604.19974",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T17:33:17+00:00",
+      "last_checked_at": "2026-12-15T17:33:17+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2406.17261-trawl-tensor-reduced-and-approximated-weights-for-large-language-models.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.23381",
+      "identity_tokens": [
+        "id:arXiv:2605.23381",
+        "url:https://arxiv.org/abs/2605.23381"
+      ],
+      "title": "VDE: Training-Free Accelerating Rectified Flow Model via Velocity Decomposition and Estimation",
+      "reason": "画像・動画Rectified Flowモデル（Flux/Qwen-Image）の速度分解による推論高速化VDEであり、LLM推論対象外のため除外。",
+      "source_url": "https://arxiv.org/abs/2605.23381",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T17:33:17+00:00",
+      "last_checked_at": "2026-12-15T17:33:17+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-59f30fafd0a8-q-dm-an-efficient-low-bit-quantized-diffusion-model.md"
+      ],
+      "origin": "worklist_discovery_review"
+    }
+  ],
+  "parent_run_key": "antigravity-20261216-0233-r01",
+  "chunk_index": 1,
+  "chunk_count": 4,
+  "source_record_count": 67
+}
