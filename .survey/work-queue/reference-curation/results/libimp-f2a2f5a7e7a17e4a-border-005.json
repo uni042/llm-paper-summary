@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-f2a2f5a7e7a17e4a-border-005",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2602.21897",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2602.21897",
+    "identity_tokens": [
+      "arXiv:2602.21897",
+      "id:arXiv:2602.21897",
+      "url:https://arxiv.org/abs/2602.21897"
+    ],
+    "reason": "CUDA/SYCL/Tritonなど複数アクセラレータAPIをOpenMP/OmpSs-2とnOS-V統合スレッディングで協調実行するタスク駆動ランタイム手法。CPU-GPU協調・異種ランタイム関連だがLLMワークロード評価がないため保留。",
+    "first_checked_at": "2026-12-15T17:35:12+00:00",
+    "last_checked_at": "2026-12-15T17:35:12+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "A task-based data-flow methodology for programming heterogeneous systems with multiple accelerator APIs"
+  },
+  "processed_at": "2026-12-15T17:35:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-f2a2f5a7e7a1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

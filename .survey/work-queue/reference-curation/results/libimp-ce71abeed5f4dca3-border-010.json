@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ce71abeed5f4dca3-border-010",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2106.05933",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2106.05933",
+    "identity_tokens": [
+      "arXiv:2106.05933",
+      "id:arXiv:2106.05933",
+      "url:https://arxiv.org/abs/2106.05933"
+    ],
+    "reason": "事前学習済み音声SSLモデル（wav2vec 2.0）を中心にBERT/XLNetへも適用可能な3段階構造的・非構造的枝刈りPARP。主評価が音声ASR向けのため保留。",
+    "first_checked_at": "2026-12-15T17:35:11+00:00",
+    "last_checked_at": "2026-12-15T17:35:11+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2019-1905.09418-analyzing-multi-head-self-attention-specialized-heads-do-the-heavy-lifti.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "PARP: Prune, Adjust and Re-Prune for Self-Supervised Speech Recognition"
+  },
+  "processed_at": "2026-12-15T17:35:11+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ce71abeed5f4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

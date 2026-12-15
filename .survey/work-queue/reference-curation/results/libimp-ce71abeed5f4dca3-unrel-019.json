@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ce71abeed5f4dca3-unrel-019",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2603.16924",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2603.16924",
+    "identity_tokens": [
+      "arXiv:2603.16924",
+      "id:arXiv:2603.16924",
+      "url:https://arxiv.org/abs/2603.16924"
+    ],
+    "reason": "長時間同時音声翻訳におけるクロスアテンション履歴管理ポリシーSimulUであり、音声翻訳タスク特化のため除外。",
+    "first_checked_at": "2026-12-15T17:35:12+00:00",
+    "last_checked_at": "2026-12-15T17:35:12+00:00",
+    "linked_from": [
+      "papers/inference/07-kv-cache-optimization-compression/2025-2503.02969-infinisst-simultaneous-translation-of-unbounded-speech-with-large-langua.md"
+    ],
+    "title": "SimulU: Training-free Policy for Long-form Simultaneous Speech-to-Speech Translation"
+  },
+  "processed_at": "2026-12-15T17:35:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ce71abeed5f4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ce71abeed5f4dca3-unrel-013",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2602.06900",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2602.06900",
+    "identity_tokens": [
+      "arXiv:2602.06900",
+      "id:arXiv:2602.06900",
+      "url:https://arxiv.org/abs/2602.06900"
+    ],
+    "reason": "ベイズ最適実験計画向けのシミュレーションベース推論（SBI）による期待情報利得推定であり、LLM推論ではないため除外。",
+    "first_checked_at": "2026-12-15T17:35:12+00:00",
+    "last_checked_at": "2026-12-15T17:35:12+00:00",
+    "linked_from": [
+      "papers/inference/09-kernel-runtime-compilation/2024-d5ec11366816-pytorch-2-faster-machine-learning-through-dynamic-python-bytecode-transf.md"
+    ],
+    "title": "Supercharging simulation-based inference for Bayesian optimal experimental design"
+  },
+  "processed_at": "2026-12-15T17:35:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ce71abeed5f4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

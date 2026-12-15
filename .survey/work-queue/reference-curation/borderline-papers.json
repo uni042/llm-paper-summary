@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-15T12:06:17+00:00",
-  "record_count": 16459,
+  "updated_at": "2026-12-15T17:35:13+00:00",
+  "record_count": 16470,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -260040,6 +260040,189 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Learning Libraries of Scheduling Heuristics with Verifiable Rewards"
+    },
+    "arXiv:2604.02280": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.02280",
+      "identity_tokens": [
+        "arXiv:2604.02280",
+        "id:arXiv:2604.02280",
+        "url:https://arxiv.org/abs/2604.02280"
+      ],
+      "reason": "長寿命対話エージェントのコンテキスト制約下での適応的忘却フレームワーク。文脈長抑制に関わるが意味記憶の取捨選択が主題でありシステム/KV最適化ではないため保留。",
+      "first_checked_at": "2026-12-15T17:35:08+00:00",
+      "last_checked_at": "2026-12-15T17:35:08+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2402.04617-infllm-training-free-long-context-extrapolation-for-llms-with-an-efficie.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Novel Memory Forgetting Techniques for Autonomous AI Agents: Balancing Relevance and Efficiency"
+    },
+    "arXiv:2604.17373": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2604.17373",
+      "identity_tokens": [
+        "arXiv:2604.17373",
+        "id:arXiv:2604.17373",
+        "url:https://arxiv.org/abs/2604.17373"
+      ],
+      "reason": "エッジ・クラウド連続体上の異種AIサービスに対してActive Inferenceで遅延・スループットを適応ルーティングするAIF-Router。分散推論ルーティング関連だがLLM特化評価が不明確なため保留。",
+      "first_checked_at": "2026-12-15T17:35:09+00:00",
+      "last_checked_at": "2026-12-15T17:35:09+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2020-2006.02464-serving-dnns-like-clockwork-performance-predictability-from-the-bottom-u.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Active Inference-Based Adaptive Routing for Heterogeneous Edge AI Services"
+    },
+    "arXiv:2605.30814": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2605.30814",
+      "identity_tokens": [
+        "arXiv:2605.30814",
+        "id:arXiv:2605.30814",
+        "url:https://arxiv.org/abs/2605.30814"
+      ],
+      "reason": "SRAMアナログCompute-in-MemoryマクロのADC・PWM遅延・ビット線電圧を改善する回路設計（256x128アレイ）。PIM近傍演算系統に隣接するがLLMシステム評価がないため保留。",
+      "first_checked_at": "2026-12-15T17:35:09+00:00",
+      "last_checked_at": "2026-12-15T17:35:09+00:00",
+      "linked_from": [
+        "papers/inference/17-pim-near-data-acceleration/2024-2411.13050-topkima-former-low-energy-low-latency-inference-for-transformers-using-t.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A Reconfigurable Computing In-Memory Macro with Charge-sharing-based Weighted Accumulator"
+    },
+    "arXiv:2610.04701": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2610.04701",
+      "identity_tokens": [
+        "arXiv:2610.04701",
+        "id:arXiv:2610.04701",
+        "url:https://arxiv.org/abs/2610.04701"
+      ],
+      "reason": "長期ロボット操作方策向けに境界付き記憶バンクの復元残差のみをTest-Time Training（TTT）高速重みへ記憶させるTTT-RM。TTTの応用だが主領域がロボット制御のため保留。",
+      "first_checked_at": "2026-12-15T17:35:09+00:00",
+      "last_checked_at": "2026-12-15T17:35:09+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2501.00663-titans-learning-to-memorize-at-test-time.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Test-Time Training as Residual Memory for Robot Policies"
+    },
+    "arXiv:2612.21682": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.21682",
+      "identity_tokens": [
+        "arXiv:2612.21682",
+        "id:arXiv:2612.21682",
+        "url:https://arxiv.org/abs/2612.21682"
+      ],
+      "reason": "ストリーミング動画生成の急なプロンプト切替時にpersistent sinkと局所KVキャッシュを更新するHotSwapを提案。KVキャッシュ操作を伴うが主対象が動画生成アプリでありLLM推論基盤ではないため保留。",
+      "first_checked_at": "2026-12-15T17:35:10+00:00",
+      "last_checked_at": "2026-12-15T17:35:10+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Hot-Swapping On-Screen Content in Streaming Video Generation"
+    },
+    "arXiv:2612.21198": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.21198",
+      "identity_tokens": [
+        "arXiv:2612.21198",
+        "id:arXiv:2612.21198",
+        "url:https://arxiv.org/abs/2612.21198"
+      ],
+      "reason": "最大8B言語モデル学習におけるsoftmax/cross-entropyの浮動小数点丸め誤差・ULP欠陥が学習結果に影響する4条件を特定する数値精度診断。学習システム関連だが最適化手法の提案ではないため保留。",
+      "first_checked_at": "2026-12-15T17:35:10+00:00",
+      "last_checked_at": "2026-12-15T17:35:10+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Practical Implications of Softmax and Cross-Entropy Numerical Issues"
+    },
+    "arXiv:2607.11487": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2607.11487",
+      "identity_tokens": [
+        "arXiv:2607.11487",
+        "id:arXiv:2607.11487",
+        "url:https://arxiv.org/abs/2607.11487"
+      ],
+      "reason": "モバイル・スマートグラス上で音声・映像ストリームを階層記憶化し動的検索ルーティングする軽量エージェント記憶デモLightMem-Ego。オンデバイス要素はあるがアプリ寄りのため保留。",
+      "first_checked_at": "2026-12-15T17:35:11+00:00",
+      "last_checked_at": "2026-12-15T17:35:11+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2504.19413-mem0-building-production-ready-ai-agents-with-scalable-long-term-memory.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "LightMem-Ego: Your AI Memory for Everyday Life"
+    },
+    "arXiv:2106.05933": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2106.05933",
+      "identity_tokens": [
+        "arXiv:2106.05933",
+        "id:arXiv:2106.05933",
+        "url:https://arxiv.org/abs/2106.05933"
+      ],
+      "reason": "事前学習済み音声SSLモデル（wav2vec 2.0）を中心にBERT/XLNetへも適用可能な3段階構造的・非構造的枝刈りPARP。主評価が音声ASR向けのため保留。",
+      "first_checked_at": "2026-12-15T17:35:11+00:00",
+      "last_checked_at": "2026-12-15T17:35:11+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1905.09418-analyzing-multi-head-self-attention-specialized-heads-do-the-heavy-lifti.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "PARP: Prune, Adjust and Re-Prune for Self-Supervised Speech Recognition"
+    },
+    "arXiv:2602.10657": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.10657",
+      "identity_tokens": [
+        "arXiv:2602.10657",
+        "id:arXiv:2602.10657",
+        "url:https://arxiv.org/abs/2602.10657"
+      ],
+      "reason": "事前学習コーパスとベンチマークの語彙整合度UCEの分析が主題だが、応用としてプロンプト毎のドメイン特化ドラフタ選択による投機的デコード高速化も報告しているため保留。",
+      "first_checked_at": "2026-12-15T17:35:11+00:00",
+      "last_checked_at": "2026-12-15T17:35:11+00:00",
+      "linked_from": [
+        "papers/inference/05-speculative-decoding-moe/2024-2411.10666-sam-decoding-speculative-decoding-via-suffix-automaton.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "The Lexical Imprint of Pre-training Data"
+    },
+    "arXiv:2602.08659": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.08659",
+      "identity_tokens": [
+        "arXiv:2602.08659",
+        "id:arXiv:2602.08659",
+        "url:https://arxiv.org/abs/2602.08659"
+      ],
+      "reason": "非均質環境下での通信圧縮付き分散ゼロ次最適化HEDZOCの収束理論解析。分散学習の通信圧縮に関連するが実験が敵対的サンプル生成のみでLLM評価がないため保留。",
+      "first_checked_at": "2026-12-15T17:35:12+00:00",
+      "last_checked_at": "2026-12-15T17:35:12+00:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2024-2402.11592-revisiting-zeroth-order-optimization-for-memory-efficient-llm-fine-tunin.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Heterogeneous Distributed Zeroth-Order Nonconvex Optimization with Communication Compression"
+    },
+    "arXiv:2602.21897": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.21897",
+      "identity_tokens": [
+        "arXiv:2602.21897",
+        "id:arXiv:2602.21897",
+        "url:https://arxiv.org/abs/2602.21897"
+      ],
+      "reason": "CUDA/SYCL/Tritonなど複数アクセラレータAPIをOpenMP/OmpSs-2とnOS-V統合スレッディングで協調実行するタスク駆動ランタイム手法。CPU-GPU協調・異種ランタイム関連だがLLMワークロード評価がないため保留。",
+      "first_checked_at": "2026-12-15T17:35:12+00:00",
+      "last_checked_at": "2026-12-15T17:35:12+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2205.14135-flashattention.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "A task-based data-flow methodology for programming heterogeneous systems with multiple accelerator APIs"
     }
   }
 }

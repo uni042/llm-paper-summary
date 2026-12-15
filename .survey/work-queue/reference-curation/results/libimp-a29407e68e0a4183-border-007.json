@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a29407e68e0a4183-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.21198",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.21198",
+    "identity_tokens": [
+      "arXiv:2612.21198",
+      "id:arXiv:2612.21198",
+      "url:https://arxiv.org/abs/2612.21198"
+    ],
+    "reason": "最大8B言語モデル学習におけるsoftmax/cross-entropyの浮動小数点丸め誤差・ULP欠陥が学習結果に影響する4条件を特定する数値精度診断。学習システム関連だが最適化手法の提案ではないため保留。",
+    "first_checked_at": "2026-12-15T17:35:10+00:00",
+    "last_checked_at": "2026-12-15T17:35:10+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Practical Implications of Softmax and Cross-Entropy Numerical Issues"
+  },
+  "processed_at": "2026-12-15T17:35:10+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a29407e68e0a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

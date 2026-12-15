@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ce71abeed5f4dca3-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2607.25344",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2607.25344",
+    "identity_tokens": [
+      "arXiv:2607.25344",
+      "id:arXiv:2607.25344",
+      "url:https://arxiv.org/abs/2607.25344"
+    ],
+    "reason": "生成的推薦（SID配列生成）における報酬誘導ビームサーチRGDのビジネス価値整合研究であり、推論システム効率最適化ではないため除外。",
+    "first_checked_at": "2026-12-15T17:35:12+00:00",
+    "last_checked_at": "2026-12-15T17:35:12+00:00",
+    "linked_from": [
+      "papers/inference/05-speculative-decoding-moe/2025-2511.18793-nezha-a-zero-sacrifice-and-hyperspeed-decoding-architecture-for-generati.md",
+      "papers/inference/99-other-inference-systems/2025-2511.18793-nezha-a-zero-sacrifice-and-hyperspeed-decoding-architecture-for-generati.md"
+    ],
+    "title": "Reward Guided Decoding for Generative Recommendation"
+  },
+  "processed_at": "2026-12-15T17:35:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ce71abeed5f4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

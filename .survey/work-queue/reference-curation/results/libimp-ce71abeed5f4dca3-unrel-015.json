@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-ce71abeed5f4dca3-unrel-015",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2602.13241",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2602.13241",
+    "identity_tokens": [
+      "arXiv:2602.13241",
+      "id:arXiv:2602.13241",
+      "url:https://arxiv.org/abs/2602.13241"
+    ],
+    "reason": "9-1-1緊急通報オペレータ訓練への生成AI導入事例の現場運用報告であり、LLMシステム技術ではないため除外。",
+    "first_checked_at": "2026-12-15T17:35:12+00:00",
+    "last_checked_at": "2026-12-15T17:35:12+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2405.18009-exploring-context-window-of-large-language-models-via-decomposed-positio.md"
+    ],
+    "title": "Empowering 9-1-1 Calltaking Training with Generative AI: Experiences and Lessons Learned"
+  },
+  "processed_at": "2026-12-15T17:35:12+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ce71abeed5f4",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

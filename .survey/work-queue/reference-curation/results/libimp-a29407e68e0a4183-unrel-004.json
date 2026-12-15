@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a29407e68e0a4183-unrel-004",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2612.21758",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2612.21758",
+    "identity_tokens": [
+      "arXiv:2612.21758",
+      "id:arXiv:2612.21758",
+      "url:https://arxiv.org/abs/2612.21758"
+    ],
+    "reason": "表形式基盤モデル（TabPFN/TabICLv2）をSystem 1方策として強化学習環境へ適用する研究であり、LLM推論・学習システムではないため除外。",
+    "first_checked_at": "2026-12-15T12:06:14+00:00",
+    "last_checked_at": "2026-12-15T17:35:10+00:00",
+    "linked_from": [],
+    "title": "TFM as Policy: Learning to Act in Context with Tabular Foundation Models"
+  },
+  "processed_at": "2026-12-15T17:35:10+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a29407e68e0a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

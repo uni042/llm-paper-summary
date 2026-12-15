@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-6e1eb5b5f0c19be0-unrel-009",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2606.25986",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2606.25986",
+    "identity_tokens": [
+      "arXiv:2606.25986",
+      "id:arXiv:2606.25986",
+      "url:https://arxiv.org/abs/2606.25986"
+    ],
+    "reason": "金融指値注文板（LOB）予測における計算量スケーリング則と軽量ミキサーモデルFastBiNLOBの研究でありLLMではないため除外。",
+    "first_checked_at": "2026-12-15T17:35:09+00:00",
+    "last_checked_at": "2026-12-15T17:35:09+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2408.03314-scaling-llm-test-time-compute-optimally-can-be-more-effective-than-scaling-model-parameters.md"
+    ],
+    "title": "The Inference-Compute Frontier and a Latency-Efficient Architecture for Limit Order Book Prediction"
+  },
+  "processed_at": "2026-12-15T17:35:09+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-6e1eb5b5f0c1",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
