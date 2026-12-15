@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-12-14T22:20:08+00:00",
-  "record_count": 41124,
+  "updated_at": "2026-12-15T11:39:43+00:00",
+  "record_count": 41125,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -599307,6 +599307,18 @@
       "last_checked_at": "2026-12-14T22:20:07+00:00",
       "linked_from": [],
       "title": "Looking Without Seeing: Visual Grounding Is Frozen at the Prompt in Vision-Language Models"
+    },
+    "arXiv:2609.35297": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.35297",
+      "identity_tokens": [
+        "arXiv:2609.35297"
+      ],
+      "reason": "一次全文（arXiv v1 PDF）を通読した結果、本論文は言語モデルの事前学習向け最適化手法そのものが対象で、Pイテレーションに1回だけMuonのスペクトルステップを入れ、間をLionの符号ステップで埋めることでNewton-Schulz反復と最適化器のall-reduceをP分の1にし、状態量をAdamWの半分にするという学習側の効率化である。評価も124M・355MモデルのFineWebでの事前学習損失と、4GPUデータ並列学習のウォールクロック時間に限られ、推論・サービング・デコードへの適用、推論時の計算やメモリへの効果は本文のどこにも示されていない。学習単独の高速化で推論への具体的適用が確認できないものは対象範囲の凍結範囲に当たるため、Researchは作らずunrelatedとして記録する。加えて現行版v3は著者自身により取り下げられている（別投稿と重複する誤投稿のためとのコメント）。",
+      "first_checked_at": "2026-12-15T11:39:39+00:00",
+      "last_checked_at": "2026-12-15T11:39:39+00:00",
+      "linked_from": [],
+      "title": "LionMuon: Alternating Spectral and Sign Descent for Efficient Training"
     }
   }
 }
