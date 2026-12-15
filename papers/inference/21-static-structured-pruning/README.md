@@ -28,7 +28,7 @@
 この系統は複数論文からなる明確な近傍クラスタとしてDiscoveryの昇格ゲートを通過した。単一論文だけを理由に細分化せず、上記の分類境界を維持する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（101本）
+## 自動生成の論文一覧（102本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/21-static-structured-pruning/)
 
@@ -162,6 +162,10 @@
 - **2026-03 · [Understanding Pruning Regimes in Vision-Language Models Through Domain-Aware Layer Selection](2026-2603.20275-understanding-pruning-regimes-in-vision-language-models-through-domain-a.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   各層の入出力の活性の類似度を数学と非数学の探査で別々に測って冗長な層を順位付けする領域配慮の削除を提案し、削除率が小さい様相では層の選択が最も効くこと、率が上がると方式が収束し、高い率では削除の間隔という構造が支配すること、そして絶対精度の低下自体は一割削除でも大きいことを二モデル・七評価で示した。
+
+- **2026-03 · [Logits-Based Block Pruning with Affine Transformations for Large Language Models](2026-7a9744ef55e4-logits-based-block-pruning-with-affine-transformations-for-large-languag.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  ブロック重要度をロジットの乱れで測るLDSと、活性値統計をアフィン変換で補正するASCを組み合わせた学習なしブロック枝刈り。疎率50%でもパープレキシティ劣化を同種手法中最小に抑え、生成スループット約1.87倍を実測する。
 
 - **2026-03 · [Bielik-Minitron-7B: Compressing Large Language Models via Structured Pruning and Knowledge Distillation for the Polish Language](2026-2603.11881-bielik-minitron-7b-compressing-large-language-models-via-structured-prun.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

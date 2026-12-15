@@ -5,7 +5,7 @@
 MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり、この系統では主にTransformer本体の実行深度や処理対象tokenを動的に変える。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（346本）
+## 自動生成の論文一覧（351本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/04-conditional-computation/)
 
@@ -320,13 +320,25 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
 
 ### 直近12か月・未被引用（2026-01〜2026-12）
 
+- **2026-12 · [Adaptive Token Selection via Dynamic Routing Tree for Video Large Language Models](2026-2612.01154-adaptive-token-selection-via-dynamic-routing-tree-for-video-large-langua.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  動画ごとに必要なトークン量を情報損失の許容範囲から適応的に決めるAdaInfoSelectorを提案し、トークンを92.2%圧縮しながら性能の96.1%を保ち、順伝播を7.6倍高速化した。
+
 - **2026-11 · [RidgeFill: Training-Free Late-Layer Cache Fill for Faster Prefill](2026-2611.09709-ridgefill-training-free-late-layer-cache-fill-for-faster-prefill.md)**  
   実装：[✓](https://github.com/Approximate-Science/llama.cpp-ridgefill) ・ リポジトリ内被引用：0  
   分割層の状態から後段層の入力を閉形式のリッジ回帰で予測し、後段層は自前の射影だけを実行してキャッシュを埋める、学習不要のプリフィル短縮法。末尾と選ばれた行は正確に計算する。Qwen3.8-27BでTTFT 1.25〜1.31倍、品質低下はRULERで1.2〜1.4ポイント（区間は0を含む）。
 
+- **2026-11 · [PURA: Video Token Pruning via Unified Spatiotemporal Redundancy Assessment](2026-2611.34521-pura-video-token-pruning-via-unified-spatiotemporal-redundancy-assessmen.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  各視覚トークンの空間参照と時間参照を表現誤差と重要度からなる1つの除去コストで競わせ、動画ごとに空間と時間の枝刈り配分を自動で決める学習不要の圧縮で、圧縮自体の時間を111.7倍短縮し保持率5パーセントでも比較対象の10パーセント時を上回る精度を保った動画トークン枝刈り。
+
 - **2026-11 · [LoopZip: Visual Token Compression for Efficient Looped Vision-Language Models](2026-2611.22728-loopzip-visual-token-compression-for-efficient-looped-vision-language-mo.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   ループ型視覚言語モデル向けの学習不要な視覚トークン圧縮。最初の2回の呼び出しのアテンション平均で選択し、両呼び出しの出力へ共同フィットした値補正で偏差を抑える。LoopVL-1Bで50%圧縮時に性能97.16%を保持し、メモリ58%削減と最大2.47倍高速化を両立した。
+
+- **2026-11 · [From Overhead to Memory: Consolidating Visual Evidence into Timestamps for Temporal-Aware Token Compression in Streaming Video LLMs](2026-2611.41777-from-overhead-to-memory-consolidating-visual-evidence-into-timestamps-fo.md)**  
+  実装：[✓](https://github.com/JiaqiLi404/TEC.git) ・ リポジトリ内被引用：0  
+  捨てる視覚トークンの証拠を、保持トークンへの折り畳み（CoverFold）とタイムスタンプへの注意経由の転送（TEC）で残す、学習不要のストリーミング動画トークン圧縮。保持率12.5%で未圧縮精度の94.7%を回復し、1時間のストリームを14.44GiBで処理する。
 
 - **2026-11 · [DiFiT: Distribution-Fidelity-guided Visual Token Pruning for Multimodal Large Language Models](2026-2611.15069-difit-distribution-fidelity-guided-visual-token-pruning-for-multimodal-l.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -607,6 +619,14 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
 - **2026-07 · [GOTS: Greedy Orthogonal Token Selection for High-Resolution Vision-Language Models](2026-2607.23913-gots-greedy-orthogonal-token-selection-for-high-resolution-vision-langua.md)**  
   実装：[✓](https://github.com/newLLing/GOTS) ・ リポジトリ内被引用：0  
   高解像度VLMの数千視覚トークンに対し、既選択集合が張る部分空間への直交残差エネルギー最大のトークンをQRCPで貪欲選抜する訓練不要・クエリ非依存手法GOTSを提案し、5%保持でMMTok比最大+11.7 ppの精度維持とプリフィル6.87倍・TTFT 31.9%短縮を実現した。
+
+- **2026-07 · [Deputy: Accelerating Large Language Model Inference with Dynamic Low-Rank Substitution](2026-475f29630847-deputy-accelerating-large-language-model-inference-with-dynamic-low-rank.md)**  
+  実装：[✓](https://github.com/yuhua-zhou/Deputy) ・ リポジトリ内被引用：0  
+  トークンごとに注意層・FFN層の実行分岐（全計算／低ランク計算／スキップ）を軽量な決定モジュールで選ぶ動的低ランク置換Deputyは、LoRA共有行列への最小二乗フィットで追加行列を1個に抑え、ハイブリッドKVキャッシュで容量を38%減らし、Llama 2-7Bで精度を保ったままFLOPsを62%まで削減する。
+
+- **2026-07 · [CrisPrune: Combining Contextual Relevance and Intrinsic Saliency for Efficient Visual Token Pruning in MLLMs](2026-4c0debf4203a-crisprune-combining-contextual-relevance-and-intrinsic-saliency-for-effi.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  視覚顕著性の頑健な正規化、二源のテキスト関連、行列式点過程による多様性つき選択を組み合わせた学習不要の視覚トークン枝刈りで、LLaVA-NeXTの視覚トークン94.4%削減とFLOPs13分の1化を性能97%維持で実現する方式CrisPrune。
 
 - **2026-07 · [Capturing Token Tendencies for Training-Free Token Pruning in Multimodal Large Language Models](2026-2607.28341-capturing-token-tendencies-for-training-free-token-pruning-in-multimodal.md)**  
   実装：[✓](https://github.com/JieMaMagic/Trend-aware-Pruning) ・ リポジトリ内被引用：0  

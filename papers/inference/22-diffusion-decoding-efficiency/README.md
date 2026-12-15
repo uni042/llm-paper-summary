@@ -29,7 +29,7 @@ Include inference-time methods whose primary mechanism schedules, selects, branc
 この系統は複数論文からなる明確な近傍クラスタとしてDiscoveryの昇格ゲートを通過した。単一論文だけを理由に細分化せず、上記の分類境界を維持する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（59本）
+## 自動生成の論文一覧（61本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/22-diffusion-decoding-efficiency/)
 
@@ -116,6 +116,10 @@ Include inference-time methods whose primary mechanism schedules, selects, branc
 
 ### 直近12か月・未被引用（2026-01〜2026-12）
 
+- **2026-12 · [Rider: Effective Acceleration of Rollback-Capable Diffusion Language Models](2026-2612.07680-rider-effective-acceleration-of-rollback-capable-diffusion-language-mode.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  予測が連続一致した位置のKVを再利用し、確信度の低下が大きい候補だけをロールバックすることで、ロールバック可能な拡散言語モデルの再計算と無駄なステップを同時に削り、最大7.50倍に高速化した。
+
 - **2026-11 · [The Hidden Cost of MoE Diffusion Decoding: Profiling and Fixing the Sampler](2026-2611.21852-the-hidden-cost-of-moe-diffusion-decoding-profiling-and-fixing-the-sampl.md)**  
   実装：[✓](https://huggingface.co/GoedelMachines/diffusiongemma-26B-A4B-w4a16) ・ リポジトリ内被引用：0  
   エッジ向け273 GB/s機器（NVIDIA GB10）上で26B規模のMoE型拡散言語モデルをW4A16量子化して詳細計測したところ、エキスパート行列演算ではなく「全キャンバス×全語彙ロジットに対するサンプラ・停止判定パイプライン」がデコード時間の37%を占めて最大コストになる構造的要因（ステップ数倍 $O(S)$ 増幅）を突き止め…
@@ -151,6 +155,10 @@ Include inference-time methods whose primary mechanism schedules, selects, branc
 - **2026-07 · [Towards Efficient and Effective Diffusion Language Model Inference via Semantic-Aware Adaptive Denoising](2026-e69ef400b29d-towards-efficient-and-effective-diffusion-language-model-inference-via-s.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   拡散言語モデルの無駄な再計算を、固定しきい値ではなく直近3ステップの信頼度軌跡のクラスタリングで意味的に安定したトークンを検出して凍結することで削り、品質を保ちながら短文脈で平均約4倍、長文脈で平均41倍高速化する方式Ada-DLM。
+
+- **2026-07 · [RACC: Regret-Aware Confidence Calibration for Consistent Masked Discrete Diffusion Decoding](2026-cf4cdf4886eb-racc-regret-aware-confidence-calibration-for-consistent-masked-discrete-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  拡散LLMのデコードで、確定済みトークンの確信度が後の文脈で急落する「後悔」信号をモメンタムアンカーで検出し、候補の優先順位を下げることで論理矛盾を未然に防ぐ学習不要のデコード枠組みRACCの研究。追加計算なしでHumanEvalの精度をほぼ倍増させた。
 
 - **2026-07 · [PURE: Post-hoc Unlocking and REfinement for Discrete Diffusion Decoding](2026-1f5b8ce43a18-pure-post-hoc-unlocking-and-refinement-for-discrete-diffusion-decoding.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

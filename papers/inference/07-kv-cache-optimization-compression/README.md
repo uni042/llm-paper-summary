@@ -16,7 +16,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 方向は異なるが、いずれも**KV cacheがdecode時のmemory容量やmemory bandwidthのボトルネックになることを直接緩和する**研究として扱う。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（827本）
+## 自動生成の論文一覧（828本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/07-kv-cache-optimization-compression/)
 
@@ -1414,6 +1414,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2026-11 · [GaugeRoPE: RoPE-Compatible Executable Latent Attention](2026-2611.20524-gaugerope-rope-compatible-executable-latent-attention.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   潜在KVキャッシュを元の高次元キーへ毎トークン復元せずに直接RoPE演算を実行できる厳密条件が「周波数ごとの複素線形ブロック対角混合（位相ゲージ許容）」であることを定理として証明し、RoPE可換キャリアと位置非依存の残差KV補正（RKV）を組み合わせることで…
+
+- **2026-11 · [Faster and Better Query (FBQ): Learning Future-Position Probes from the First Generated Token](2026-2611.33679-faster-and-better-query-fbq-learning-future-position-probes-from-the-fir.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  最初の生成トークンの埋め込みへ位置ごとの学習オフセットを加えたプローブで将来クエリを近似し、1回の順伝播でKVキャッシュの保持位置を決めることで、8ステップ先読み方式と同等のLongBench平均45.73を予算128で達成した研究。
 
 - **2026-11 · [Fairway: Load-Aware KV Cache Reuse for LLM Prefill Scheduling](2026-2611.02082-fairway-load-aware-kv-cache-reuse-for-llm-prefill-scheduling.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

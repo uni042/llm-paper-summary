@@ -25,7 +25,7 @@
 - [08-edge-on-device-llm-systems](../08-edge-on-device-llm-systems/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（452本）
+## 自動生成の論文一覧（455本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/16-weight-quantization-compression/)
 
@@ -360,6 +360,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   量子化グリッドを圧縮強さとオフセットの2パラメータで表し、モデルの出力KLで選ぶSHqを提案し、5モデル・2〜6ビットの45/50設定で保持KL最良、3〜4ビットでは固定グリッド最良より4.0〜34.4%低いことを示した、ルックアップテーブルの中身だけを変える重み量子化の研究。
 
+- **2026-11 · [Shifter Quantization: Compact Representations for Native Integer Computation](2026-2611.33080-shifter-quantization-compact-representations-for-native-integer-computat.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  グループ共有ビットの追加とシフトで低ビット重みをネイティブ整数へ再構成し、MMAが縮約次元全体を跨げるようにした量子化で、2ビットでQ2K比プリフィル2.71〜3.77倍かつKL減、4ビットでNInfer比1.43〜2.47倍をRTX 5090で示した。
+
 - **2026-11 · [Orthogonally Mixed Sign Coding with Progressive Residual Refinement for Transformer Weight Compression](2026-2611.31089-orthogonally-mixed-sign-coding-with-progressive-residual-refinement-for-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   重みを直交混合して符号だけで表し、残差を多段に重ねることで、コードブックもCDFも学習もなしに保存量と忠実度を段階的に選べるようにしたTransformer重みの学習不要な圧縮方式で、5段でパープレキシティが全精度の近くまで回復することを2モデルで示した。
@@ -668,6 +672,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   量子化は重みの容量を減らすが、通常の方法では全重みに同じ4bitや2bitを割り当てる。Gumbel-Softmaxの連続緩和と交互最適化で精度選択を学習すると、グループの69%が1bitへ落ちる一方、最初のMLPブロックや頻出語彙の出力行は高い精度を要求する。
 
+- **2026-07 · [Surviving Resource-constraint Compression: Capability Retention under Tensor-train Decomposition for Sub-billion Parameter Language Models](2026-c56998384597-surviving-resource-constraint-compression-capability-retention-under-ten.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  追加学習なしのテンソルトレイン分解で小規模言語モデルの埋め込みを圧縮し、メモリ削減と引き換えにRaspberry Piで最大0.5ミリ秒/トークンの再構成遅延を受け入れる方式と、圧縮法ごとに保持される能力が異なることの系統的分析。
+
 - **2026-07 · [SharVeT: Similarity-aware Parameter Sharing with Vector-based Tuning for Efficient LLM Compression](2026-f8a8760eeca9-sharvet-similarity-aware-parameter-sharing-with-vector-based-tuning-for-.md)**  
   実装：[✓](https://github.com/snudatalab/SharVeT) ・ リポジトリ内被引用：0  
   重みと活性値の両面から似たモジュールだけを集めて特異値分解の基底を共有し、グループのばらつきに応じてランクを配分し、二つの軽量ベクトルと知識蒸留で共有のずれを直すことで、同じ圧縮率で既存のパラメータ共有法より精度を保つ圧縮方式。
@@ -807,6 +815,10 @@
 - **2026-05 · [GoQuant: Geometric Orthogonal Residual Projection for Multiplier-Reduced Power-of-Two Transformer Quantization](2026-2605.26092-goquant-geometric-orthogonal-residual-projection-for-multiplier-reduced-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   Transformerを低ビットで実行する際、重みを2の冪乗（Power-of-Two、PoT）に量子化すると、一般的な重み乗算をシフトと加算へ置き換えやすい。
+
+- **2026-05 · [ECM: Enhancing Compressibility of Quantized Vision Encoder and LLM for Large Vision-Language Models](2026-97023514dc43-ecm-enhancing-compressibility-of-quantized-vision-encoder-and-llm-for-la.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  視覚エンコーダと言語モデルの両方を対象に、チャネル重要度で量子化粒度を変える適応粒度量子化と、視覚側のゼロ点除去と重みスケーリングで圧縮しやすさを高め、量子化済み重みへ可逆圧縮を重ねてメモリをFP16比で平均80.3パーセント減らす枠組み。
 
 - **2026-05 · [Distribution-aware Low-bitwidth Quantization for Large Language Models](2026-5e4ab017b5df-distribution-aware-low-bitwidth-quantization-for-large-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

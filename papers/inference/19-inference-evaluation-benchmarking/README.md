@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（405本）
+## 自動生成の論文一覧（406本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -317,6 +317,10 @@
 - **2026-11 · [SpecCompact: Accelerating LLM Agent Context Compaction with Slot-Parallel Semantic Speculative Verification](2026-2611.06876-speccompact-accelerating-llm-agent-context-compaction-with-slot-parallel.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   エージェント要約のスロットは独立生成でも情報を保てるという観測を使い、小型ドラフタの並列草案を対象モデルが行単位で意味検証と局所修復する方式で、圧縮を最大5.63倍、実利用では中央値8.68倍速くした枠組み。
+
+- **2026-11 · [SnowballCost: A Systematic Measurement of the Impact of Ultra-Long Responses on Large Language Model Inference Services](2026-2611.37527-snowballcost-a-systematic-measurement-of-the-impact-of-ultra-long-respon.md)**  
+  実装：[✓](https://github.com/fengxijia/SnowballCost) ・ リポジトリ内被引用：0  
+  KVキャッシュ読み直しに由来するデコード時間の二乗増大を実測と費用モデルで定量化し、100万トークン出力で線形外挿の1.80倍の時間と誤差4.3%の予測、線形見積もりが破綻する長さと赤字になる長さの閉形式を示した超長出力の測定研究。
 
 - **2026-11 · [SHADOWPREFILL: Keeping Your Next Model Warm for Per-Step Model Routing in Agentic LLM Serving](2026-2611.13176-shadowprefill-keeping-your-next-model-warm-for-per-step-model-routing-in.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

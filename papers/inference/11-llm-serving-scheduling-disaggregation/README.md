@@ -3,7 +3,7 @@
 複数requestを複数GPU / nodeで処理するLLM servingについて、request順、batch、prefill / decodeのGPU配分、KV再利用・転送、request移動などを調整し、latencyとresource効率を改善する研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（804本）
+## 自動生成の論文一覧（805本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/11-llm-serving-scheduling-disaggregation/)
 
@@ -1017,6 +1017,10 @@
 - **2026-11 · [Multi-Turn Semantic Caching for Low-Cost LLM Serving](2026-2611.01077-multi-turn-semantic-caching-for-low-cost-llm-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   複数ターン意味キャッシュの学習枠組み。再利用リスクを判定フィードバックから学び、回避できる生成コストと不適切再利用の価格でキャッシュ対象の会話状態を選ぶ。オフライン法とオンライン法（ほぼ√Nリグレット）で全予算で先行手法より低損失となり、生成コストの35〜41%を安全に回避した。
+
+- **2026-11 · [ModelLess: A Serverless System for Multi-Tier LLM Inference on Shared GPUs](2026-2611.32634-modelless-a-serverless-system-for-multi-tier-llm-inference-on-shared-gpu.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  製品別に占有されたGPUの遊休を、重みをホストメモリに残す秒単位のスリープと階層別の退避セマンティクスで他階層へ貸すサーバーレス推論基盤で、1,100枚のトレース再演でGPU時間の約38%が貸出可能、一時停止方式が再キューより借り手トークンを保持サンプルあたり22%増やした。
 
 - **2026-11 · [Mind the Gap: Minimizing Bubbles in Pipeline-Parallel LLM Serving](2026-2611.36722-mind-the-gap-minimizing-bubbles-in-pipeline-parallel-llm-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

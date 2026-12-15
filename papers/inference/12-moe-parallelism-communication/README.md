@@ -24,7 +24,7 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
 - [02-adaptive-expert-computation-compression](../02-adaptive-expert-computation-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（99本）
+## 自動生成の論文一覧（100本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/12-moe-parallelism-communication/)
 
@@ -266,6 +266,10 @@ MoEの専門家並列、テンソル並列との混成、all-to-all通信、専�
 - **2026-04 · [MACS: Modality-Aware Capacity Scaling for Efficient Multimodal MoE Inference](2026-2605.05225-macs-modality-aware-capacity-scaling-for-efficient-multimodal-moe-infere.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   マルチモーダルMoEのエキスパート並列で、トークン数ではなく情報量で負荷を数え、モダリティ比率で容量を動かすことで、容量制約下の精度劣化をほぼ消し単層を最大1.97倍高速化した研究。
+
+- **2026-03 · [SMIDT: High-Performance Inference Framework for MoE Models with Dynamic Top-K Routing](2026-54f7280fdcf0-smidt-high-performance-inference-framework-for-moe-models-with-dynamic-t.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  動的Top-Kルーティングで層ごとに変わるMoEの計算量を、モジュール単位のパイプライン分割、余剰メモリを使うエキスパート複製DPMoE、二分探索と動的計画法による並列構成の自動探索で均し、手作業調整比で最大3.13倍のスループットを得たMoE推論フレームワークSMIDT。
 
 - **2026-03 · [A Switch-Centric In-Network Architecture for Accelerating LLM Inference in Shared-Memory Network](2026-2603.28239-scin-switch-centric-in-network-llm-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
