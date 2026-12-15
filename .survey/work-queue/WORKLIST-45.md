@@ -1,7 +1,7 @@
 # Scheduled worker :45 worklist
 
 Worker: `scheduled-chat-45`  
-Generated: `2026-12-15T11:51:25+00:00`
+Generated: `2026-12-15T12:00:27+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -13,24 +13,22 @@ Generated: `2026-12-15T11:51:25+00:00`
 
 ## 未処理 Research / Audit
 
-ready総数: **27** / 未claim総数: **27** / このworker向け: **9**
+ready総数: **21** / 未claim総数: **21** / このworker向け: **7**
 
 | # | score | 種別 | identity | title | source | 想定配置先 |
 |---:|---:|---|---|---|---|---|
-| 1 | 102 | research | arXiv:2604.17198 | Partitioning Unstructured Sparse Tensor Algebra for Load-Balanced Parallel Execution | [primary](https://arxiv.org/abs/2604.17198) | `papers/inference/99-other-inference-systems/2026-2604.17198-partitioning-unstructured-sparse-tensor-algebra-for-load-balanced-parallel-execution.md` |
-| 2 | 101 | research | DOI:10.1145/3774904.3792337 | Energy-Efficient and Dequantization-Free Quantization of LLMs: A Spiking Neural Network Approach to Salient Value Mitigation | [primary](https://doi.org/10.1145/3774904.3792337) | `papers/inference/99-other-inference-systems/2026-93feb35fa88e-energy-efficient-and-dequantization-free-quantization-of-llms-a-spiking-neural-network-approach-to-salient-value-mitigat.md` |
-| 3 | 20 | research | DOI:10.1109/MM.2026.3669502 | Architecting Long-Context Large Language Model Acceleration With Packing–Prefetch Scheduler and Ultralarge Capacity On-Chip Memories | [primary](https://doi.org/10.1109/MM.2026.3669502) | `papers/inference/99-other-inference-systems/2026-d0644b8fd8dd-architecting-long-context-large-language-model-acceleration-with-packingprefetch-scheduler-and-ultralarge-capacity-on-ch.md` |
-| 4 | 10 | research | arXiv:2612.18502 | Scale-Weighted Lloyd-Max Activation Codebooks for Low-Bit LLM Quantization | [primary](https://arxiv.org/abs/2612.18502) | `papers/inference/99-other-inference-systems/2026-2612.18502-scale-weighted-lloyd-max-activation-codebooks-for-low-bit-llm-quantization.md` |
-| 5 | 10 | research | DOI:10.1109/FCCM68464.2026.00065 | TileFuse: Fused Mixed-Precision Kernels for Quantized LLM Inference on AMD XDNA2 NPUs | [primary](https://doi.org/10.1109/FCCM68464.2026.00065) | `papers/inference/99-other-inference-systems/2026-9cab9345b8ea-tilefuse-fused-mixed-precision-kernels-for-quantized-llm-inference-on-amd-xdna2-npus.md` |
-| 6 | 4 | research | DOI:10.1109/ICCD65941.2025.00047 | Taming Sparse Giants: Deploying Mixture-of-Experts on 3D Heterogeneous Compute-in-Memory Systems | [primary](https://doi.org/10.1109/ICCD65941.2025.00047) | `papers/inference/99-other-inference-systems/2025-d60c237110f2-taming-sparse-giants-deploying-mixture-of-experts-on-3d-heterogeneous-compute-in-memory-systems.md` |
-| 7 | 1 | research | DOI:10.1109/HiPCW66559.2025.00021 | Evaluating CXL Memory Pooling for Scalable LLM Inference | [primary](https://doi.org/10.1109/HiPCW66559.2025.00021) | `papers/inference/99-other-inference-systems/2025-0fcbeb51bdc1-evaluating-cxl-memory-pooling-for-scalable-llm-inference.md` |
-| 8 | 0 | research | DOI:10.1109/IPDPS64566.2025.00018 | Adapt-S: Effective DNN Pruning via Unified Accuracy and Performance Tuning | [primary](https://doi.org/10.1109/IPDPS64566.2025.00018) | `papers/inference/99-other-inference-systems/2025-d8631d30f4e4-adapt-s-effective-dnn-pruning-via-unified-accuracy-and-performance-tuning.md` |
-| 9 | 0 | research | DOI:10.1109/icassp43922.2022.9746285 | Quantized Winograd Acceleration for CONV1D Equipped ASR Models on Mobile Devices | [primary](https://doi.org/10.1109/icassp43922.2022.9746285) | `papers/inference/99-other-inference-systems/2022-a3205bacbe88-quantized-winograd-acceleration-for-conv1d-equipped-asr-models-on-mobile-devices.md` |
+| 1 | 74 | audit | arXiv:2503.03777 | FlexInfer: Breaking Memory Constraint via Flexible and Efficient Offloading for On-Device LLM Inference | [primary](https://arxiv.org/abs/2503.03777) | `papers/inference/01-offload-hierarchical-memory/2025-2503.03777-flexinfer-flexible-efficient-on-device-offloading.md` |
+| 2 | 13 | research | DOI:10.1145/3516807.3516820 | EOP: efficient operator partition for deep learning inference over edge servers | [primary](https://doi.org/10.1145/3516807.3516820) | `papers/inference/99-other-inference-systems/2022-97434e0aa18b-eop-efficient-operator-partition-for-deep-learning-inference-over-edge-servers.md` |
+| 3 | 10 | research | DOI:10.1109/FCCM68464.2026.00065 | TileFuse: Fused Mixed-Precision Kernels for Quantized LLM Inference on AMD XDNA2 NPUs | [primary](https://doi.org/10.1109/FCCM68464.2026.00065) | `papers/inference/99-other-inference-systems/2026-9cab9345b8ea-tilefuse-fused-mixed-precision-kernels-for-quantized-llm-inference-on-amd-xdna2-npus.md` |
+| 4 | 4 | research | DOI:10.1109/ICCD65941.2025.00047 | Taming Sparse Giants: Deploying Mixture-of-Experts on 3D Heterogeneous Compute-in-Memory Systems | [primary](https://doi.org/10.1109/ICCD65941.2025.00047) | `papers/inference/99-other-inference-systems/2025-d60c237110f2-taming-sparse-giants-deploying-mixture-of-experts-on-3d-heterogeneous-compute-in-memory-systems.md` |
+| 5 | 1 | research | DOI:10.1109/HiPCW66559.2025.00021 | Evaluating CXL Memory Pooling for Scalable LLM Inference | [primary](https://doi.org/10.1109/HiPCW66559.2025.00021) | `papers/inference/99-other-inference-systems/2025-0fcbeb51bdc1-evaluating-cxl-memory-pooling-for-scalable-llm-inference.md` |
+| 6 | 0 | research | DOI:10.1109/IPDPS64566.2025.00018 | Adapt-S: Effective DNN Pruning via Unified Accuracy and Performance Tuning | [primary](https://doi.org/10.1109/IPDPS64566.2025.00018) | `papers/inference/99-other-inference-systems/2025-d8631d30f4e4-adapt-s-effective-dnn-pruning-via-unified-accuracy-and-performance-tuning.md` |
+| 7 | 0 | research | DOI:10.1109/icassp43922.2022.9746285 | Quantized Winograd Acceleration for CONV1D Equipped ASR Models on Mobile Devices | [primary](https://doi.org/10.1109/icassp43922.2022.9746285) | `papers/inference/99-other-inference-systems/2022-a3205bacbe88-quantized-winograd-acceleration-for-conv1d-equipped-asr-models-on-mobile-devices.md` |
 
 ## リスト入り判定待ち Discovery候補
 
-未判定総数: **97075** / このworker向け: **500**
-事前選別: **quarantine** / 暫定隔離 **27043** / 監査再投入 **0** / 機械規則適用後 **93375** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
+未判定総数: **97093** / このworker向け: **500**
+事前選別: **quarantine** / 暫定隔離 **27048** / 監査再投入 **0** / 機械規則適用後 **93393** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
 
 | # | priority | 系統内引用最多 | 系統内引用合計 | identity | title | published | venue | 全被引用 | 参照関係 | 系統候補 | source |
 |---:|---:|---:|---:|---|---|---|---|---:|---:|---|---|
