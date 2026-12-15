@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-12-15 21:03:37 JST**
+> 自動生成: **2026-12-15 21:11:40 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -13,9 +13,9 @@
 |---|---:|
 | 収録候補論文数 | **2165** |
 | 未claim Research job | **2165** |
-| 直近24hのResearch処理完了 | **42** |
-| 最終Research処理完了 | **12-15 20:55:00 JST** |
-| 最終Discovery探索完了 | **12-15 20:39:50 JST** |
+| 直近24hのResearch処理完了 | **39** |
+| 最終Research処理完了 | **12-15 21:10:00 JST** |
+| 最終Discovery探索完了 | **12-15 21:06:24 JST** |
 | 整合性異常 | **0** |
 
 ## 16KB未満論文サマリーの再監査
@@ -51,13 +51,13 @@
 
 | 指標 | 件数 |
 |---|---:|
-| 探索候補総数 | **160176** |
-| 処理済み | **63645** |
+| 探索候補総数 | **160187** |
+| 処理済み | **63656** |
 | 未処理Discovery候補 | **96531** |
 | 収録済み | **6614** |
 | Research / Audit候補へ昇格済み | **25** |
-| 無関係として除外 | **40890** |
-| 微妙として除外 | **16116** |
+| 無関係として除外 | **40898** |
+| 微妙として除外 | **16119** |
 
 ### 探索候補の事前フィルタリング（可逆）
 
@@ -116,7 +116,7 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **12-14 20:04:07 JST（24時間59分前）** |
+| 最終maintenance完了 | **12-14 20:04:07 JST（25時間7分前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |
@@ -136,19 +136,19 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | 指標 | 現在値 |
 |---|---:|
-| 直近6hのResearch完了 | **4** |
-| 直近6hのDiscovery run | **1** |
-| 直近6hのDiscovery本文確認・分類 | **1** |
-| 最終Research完了 | **12-15 20:55:00 JST** |
-| 最終Discovery完了 | **12-15 20:39:50 JST** |
+| 直近6hのResearch完了 | **5** |
+| 直近6hのDiscovery run | **4** |
+| 直近6hのDiscovery本文確認・分類 | **30** |
+| 最終Research完了 | **12-15 21:10:00 JST** |
+| 最終Discovery完了 | **12-15 21:06:24 JST** |
 
 ### 最新Library-first run
 
-- Research: **12-15 20:55:00 JST** / worker — / run muse-20261215-final-r1 / 成果 **2件**
-  - evidence: .survey/import-inbox/results/research/2026-2612.18160-survgl-dynamic-distributional-forecasting-of-remaining-generation-length-in-large-language-models.json
-- Discovery: **12-15 20:39:50 JST** / worker muse / run muse-20261215-final-r2-lionmuon
-  - 本文確認・分類 **1件** / accept **0件** / unrelated+borderline **1件**
-  - evidence: .survey/import-inbox/results/discovery/discovery-20261215-2037-muse-r2-lionmuon.json
+- Research: **12-15 21:10:00 JST** / worker — / run muse-20261215-final-r1 / 成果 **3件**
+  - evidence: .survey/import-inbox/results/research/2026-2607.28399-why-are-gui-agents-correct-but-late-decode-on-the-decision-time-critical-path-tested-with-pre-compiled-policy-trees.json
+- Discovery: **12-15 21:06:24 JST** / worker muse / run muse-20261215-latest2-title-screen-b01
+  - 本文確認・分類 **4件** / accept **0件** / unrelated+borderline **4件**
+  - evidence: .survey/import-inbox/results/discovery/discovery-20261215-2104-muse-latest2-title-screen-b01.json
 
 ### Codex探索成果の反映状況
 
