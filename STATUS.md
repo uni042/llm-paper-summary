@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-12-15 20:37:04 JST**
+> 自動生成: **2026-12-15 20:46:30 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -15,7 +15,7 @@
 | 未claim Research job | **2171** |
 | 直近24hのResearch処理完了 | **38** |
 | 最終Research処理完了 | **12-15 03:38:00 JST** |
-| 最終Discovery探索完了 | **12-15 07:26:55 JST** |
+| 最終Discovery探索完了 | **12-15 20:39:50 JST** |
 | 整合性異常 | **0** |
 
 ## 16KB未満論文サマリーの再監査
@@ -55,8 +55,8 @@
 | 処理済み | **63645** |
 | 未処理Discovery候補 | **96513** |
 | 収録済み | **6608** |
-| Research / Audit候補へ昇格済み | **32** |
-| 無関係として除外 | **40889** |
+| Research / Audit候補へ昇格済み | **31** |
+| 無関係として除外 | **40890** |
 | 微妙として除外 | **16116** |
 
 ### 探索候補の事前フィルタリング（可逆）
@@ -116,7 +116,7 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **12-14 20:04:07 JST（24時間32分前）** |
+| 最終maintenance完了 | **12-14 20:04:07 JST（24時間42分前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |
@@ -137,18 +137,18 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 | 指標 | 現在値 |
 |---|---:|
 | 直近6hのResearch完了 | **0** |
-| 直近6hのDiscovery run | **0** |
-| 直近6hのDiscovery本文確認・分類 | **0** |
+| 直近6hのDiscovery run | **1** |
+| 直近6hのDiscovery本文確認・分類 | **1** |
 | 最終Research完了 | **12-15 03:38:00 JST** |
-| 最終Discovery完了 | **12-15 07:26:55 JST** |
+| 最終Discovery完了 | **12-15 20:39:50 JST** |
 
 ### 最新Library-first run
 
 - Research: **12-15 03:38:00 JST** / worker — / run antigravity-20261215-0235-r01 / 成果 **16件**
   - evidence: .survey/import-inbox/results/research/2026-2612.18394-tailkeep-query-agnostic-visual-kv-cache-compression-via-spectral-tail-se.json
-- Discovery: **12-15 07:26:55 JST** / worker muse / run muse-20261215-latest-b01::chunk-0001-of-0002
-  - 本文確認・分類 **20件** / accept **13件** / unrelated+borderline **7件**
-  - evidence: .survey/import-inbox/results/discovery/discovery-20261215-0720-muse-latest-b01--chunk-0001-of-0002.json
+- Discovery: **12-15 20:39:50 JST** / worker muse / run muse-20261215-final-r2-lionmuon
+  - 本文確認・分類 **1件** / accept **0件** / unrelated+borderline **1件**
+  - evidence: .survey/import-inbox/results/discovery/discovery-20261215-2037-muse-r2-lionmuon.json
 
 ### Codex探索成果の反映状況
 

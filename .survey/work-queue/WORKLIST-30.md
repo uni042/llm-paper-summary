@@ -1,7 +1,7 @@
 # Scheduled worker :30 worklist
 
 Worker: `scheduled-chat-30`  
-Generated: `2026-12-15T05:57:25+00:00`
+Generated: `2026-12-15T11:51:25+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -13,19 +13,19 @@ Generated: `2026-12-15T05:57:25+00:00`
 
 ## 未処理 Research / Audit
 
-ready総数: **28** / 未claim総数: **28** / このworker向け: **9**
+ready総数: **27** / 未claim総数: **27** / このworker向け: **9**
 
 | # | score | 種別 | identity | title | source | 想定配置先 |
 |---:|---:|---|---|---|---|---|
 | 1 | 102 | research | arXiv:2606.05495 | SET: Stream-Event-Triggered Scheduling for Efficient CUDA Graph Pipelines | [primary](https://arxiv.org/abs/2606.05495) | `papers/inference/99-other-inference-systems/2026-2606.05495-set-stream-event-triggered-scheduling-for-efficient-cuda-graph-pipelines.md` |
-| 2 | 102 | research | arXiv:2603.20623 | MINISA: Minimal Instruction Set Architecture for Next-gen Reconfigurable Inference Accelerator | [primary](https://arxiv.org/abs/2603.20623) | `papers/inference/99-other-inference-systems/2026-2603.20623-minisa-minimal-instruction-set-architecture-for-next-gen-reconfigurable-inference-accelerator.md` |
-| 3 | 74 | audit | arXiv:2503.03777 | FlexInfer: Breaking Memory Constraint via Flexible and Efficient Offloading for On-Device LLM Inference | [primary](https://arxiv.org/abs/2503.03777) | `papers/inference/01-offload-hierarchical-memory/2025-2503.03777-flexinfer-flexible-efficient-on-device-offloading.md` |
-| 4 | 13 | research | DOI:10.1145/3516807.3516820 | EOP: efficient operator partition for deep learning inference over edge servers | [primary](https://doi.org/10.1145/3516807.3516820) | `papers/inference/99-other-inference-systems/2022-97434e0aa18b-eop-efficient-operator-partition-for-deep-learning-inference-over-edge-servers.md` |
-| 5 | 10 | research | DOI:10.1109/ACSOS69738.2026.00041 | Hero: Hybrid Edge Routing for In-Browser Small Language Models | [primary](https://doi.org/10.1109/ACSOS69738.2026.00041) | `papers/inference/99-other-inference-systems/2026-13e5172fe0f3-hero-hybrid-edge-routing-for-in-browser-small-language-models.md` |
-| 6 | 6 | research | DOI:10.1109/FCCM62733.2025.00079 | FPGA-Based Approximate Multiplier for FP8 | [primary](https://doi.org/10.1109/FCCM62733.2025.00079) | `papers/inference/99-other-inference-systems/2025-3d7ad00a2a83-fpga-based-approximate-multiplier-for-fp8.md` |
-| 7 | 4 | research | DOI:10.1109/ISPASS64960.2025.00025 | COCOSSim: A Cycle-Accurate Simulator for Heterogeneous Systolic Array Architectures | [primary](https://doi.org/10.1109/ISPASS64960.2025.00025) | `papers/inference/99-other-inference-systems/2025-3c08b55c0267-cocossim-a-cycle-accurate-simulator-for-heterogeneous-systolic-array-architectures.md` |
-| 8 | 0 | research | DOI:10.1109/HPCC67675.2025.00062 | Green-Aware MAPPO: Energy-Efficient Task Scheduling for Multimodal Large Language Models in Multilayer Computing Power Networks | [primary](https://doi.org/10.1109/HPCC67675.2025.00062) | `papers/inference/99-other-inference-systems/2025-b24f99d83a30-green-aware-mappo-energy-efficient-task-scheduling-for-multimodal-large-language-models-in-multilayer-computing-power-ne.md` |
-| 9 | 0 | research | DOI:10.1109/FPL64840.2024.00053 | LORA: A Latency-Oriented Recurrent Architecture for GPT Model on Multi-FPGA Platform with Communication Optimization | [primary](https://doi.org/10.1109/FPL64840.2024.00053) | `papers/inference/99-other-inference-systems/2024-2c32db9512ee-lora-a-latency-oriented-recurrent-architecture-for-gpt-model-on-multi-fpga-platform-with-communication-optimization.md` |
+| 2 | 101 | research | arXiv:2604.16502 | Topology-Aware Layer Pruning for Large Vision-Language Models | [primary](https://arxiv.org/abs/2604.16502) | `papers/inference/99-other-inference-systems/2026-2604.16502-topology-aware-layer-pruning-for-large-vision-language-models.md` |
+| 3 | 72 | audit | arXiv:2504.03775 | FlowKV: A Disaggregated Inference Framework with Low-Latency KV Cache Transfer and Load-Aware Scheduling | [primary](https://arxiv.org/abs/2504.03775) | `papers/inference/11-llm-serving-scheduling-disaggregation/2025-2504.03775-flowkv-low-latency-transfer-load-aware.md` |
+| 4 | 10 | research | arXiv:2612.18160 | SurvGL: Dynamic Distributional Forecasting of Remaining Generation Length in Large Language Models | [primary](https://arxiv.org/abs/2612.18160) | `papers/inference/99-other-inference-systems/2026-2612.18160-survgl-dynamic-distributional-forecasting-of-remaining-generation-length-in-large-language-models.md` |
+| 5 | 10 | research | DOI:10.1109/CLUSTER68337.2026.00050 | GF-TopoRL: A Lightweight Topology-Aware Reinforcement Learning Scheduler for Distributed LLM Inference Workflows in Edge-Cloud Clusters | [primary](https://doi.org/10.1109/CLUSTER68337.2026.00050) | `papers/inference/99-other-inference-systems/2026-920cff04bbfa-gf-toporl-a-lightweight-topology-aware-reinforcement-learning-scheduler-for-distributed-llm-inference-workflows-in-edge.md` |
+| 6 | 4 | research | DOI:10.1109/TON.2025.3645806 | Optimizing Mixture-of-Experts Inference Time via Model Deployment and Communication Scheduling | [primary](https://doi.org/10.1109/TON.2025.3645806) | `papers/inference/99-other-inference-systems/0000-669983a19a92-optimizing-mixture-of-experts-inference-time-via-model-deployment-and-communication-scheduling.md` |
+| 7 | 3 | research | DOI:10.1109/ICDCS63083.2025.00022 | CAFGD: Reduce Fragmentation in Large-Scale Multi-tenant Clusters for GPU Sharing Workloads | [primary](https://doi.org/10.1109/ICDCS63083.2025.00022) | `papers/inference/99-other-inference-systems/2025-b84ba8bb2336-cafgd-reduce-fragmentation-in-large-scale-multi-tenant-clusters-for-gpu-sharing-workloads.md` |
+| 8 | 0 | research | DOI:10.1109/CLOUD67622.2025.00054 | DNN-Adapt: Reinforcement Learning-Based Hybrid Batching for Efficient DNN Serving | [primary](https://doi.org/10.1109/CLOUD67622.2025.00054) | `papers/inference/99-other-inference-systems/2025-61d3f3214375-dnn-adapt-reinforcement-learning-based-hybrid-batching-for-efficient-dnn-serving.md` |
+| 9 | 0 | research | SemanticScholar:999d47de9cf872b65420dddd0f2cebc85433e5ed | L ARGE L ANGUAGE M ODEL C ASCADES WITH M IX - TURE OF T HOUGHT R EPRESENTATIONS FOR C OST - E FFICIENT R EASONING | [primary](https://www.semanticscholar.org/paper/999d47de9cf872b65420dddd0f2cebc85433e5ed) | `papers/inference/99-other-inference-systems/0000-e4b0335ef265-l-arge-l-anguage-m-odel-c-ascades-with-m-ix-ture-of-t-hought-r-epresentations-for-c-ost-e-fficient-r-easoning.md` |
 
 ## リスト入り判定待ち Discovery候補
 
