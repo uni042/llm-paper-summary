@@ -1,20 +1,28 @@
 ---
-canonical_id: "DOI:10.18653/v1/2026.findings-acl.1590"
-doi: "10.18653/v1/2026.findings-acl.1590"
+canonical_id: DOI:10.18653/v1/2026.findings-acl.1590
+doi: 10.18653/v1/2026.findings-acl.1590
 openreview_id: null
 last_audited: null
 audit_version: 0
 quality_self_review_passed: true
-quality_self_review_version: "2026-10-07-v1"
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 5147
 quality_method_chars: 1065
 quality_evaluation_chars: 1100
 quality_limitation_chars: 613
 storage_targets: []
-bottlenecks: ["未統合アダプタの2段の低ランク行列積が層ごとに細切れのCUDAカーネル呼出しを生み、バッチサイズ1の単一リクエスト推論でレイテンシが膨らむこと", "アダプタをベースモデルへ統合できないマルチテナント提供や動的アダプタ切替えの条件では、その推論時オーバーヘッドを回避できないこと"]
-hardware_details: "実機測定。推論レイテンシはNVIDIA A100 80GB、入力1024トークン・生成128トークン・バッチサイズ1、各測定100回反復。精度評価の一部はNVIDIA P40 24GBでも実施"
-quality_effect: "未統合LoRAとアダプタなしベースモデルのレイテンシ差の約40%を回復し、精度はLoRAに対して1%マージンで非劣性"
-evidence_locations: ["abstract", "section 3 (Table 1 profiler)", "section 4 (method)", "section 5.1-5.2 (Figure 3, Table 2)", "section 6.1-6.4 (Table 3, Table 4)", "Limitations"]
+bottlenecks:
+- 未統合アダプタの2段の低ランク行列積が層ごとに細切れのCUDAカーネル呼出しを生み、バッチサイズ1の単一リクエスト推論でレイテンシが膨らむこと
+- アダプタをベースモデルへ統合できないマルチテナント提供や動的アダプタ切替えの条件では、その推論時オーバーヘッドを回避できないこと
+hardware_details: 実機測定。推論レイテンシはNVIDIA A100 80GB、入力1024トークン・生成128トークン・バッチサイズ1、各測定100回反復。精度評価の一部はNVIDIA P40 24GBでも実施
+quality_effect: 未統合LoRAとアダプタなしベースモデルのレイテンシ差の約40%を回復し、精度はLoRAに対して1%マージンで非劣性
+evidence_locations:
+- abstract
+- section 3 (Table 1 profiler)
+- section 4 (method)
+- section 5.1-5.2 (Figure 3, Table 2)
+- section 6.1-6.4 (Table 3, Table 4)
+- Limitations
 references:
 - canonical_id: arXiv:2310.18547
 - canonical_id: arXiv:2405.17741
@@ -27,28 +35,41 @@ references:
 references_checked_at: 2026-12-15
 references_source: primary-reference-section
 references_total: 8
-title: "Grouped Adaptive Weight Sharing (GAWS): An Inference-Efficient Adaptation Method for Large Language Models"
-summary: "LoRAなどのアダプタをベースモデルへ統合せずに保持する未統合（unmerged）運用では、アダプタの2段の低ランク行列積が層ごとに細切れのCUDAカーネル呼出しを生み、単一リクエスト推論のレイテンシが大きくなる。本論文は、更新行列を固定した構造化恒等行列と学習可能な小行列のクロネッカー積で構成し、入力をグループへ分割して同じ小行列を全グループで共有するGrouped Adaptive Weight Sharing（GAWS）を提案する。これにより更新はフルランクの表現力を保ちながら単一パスのグループ単位の行列積として実行でき、細切れのカーネル呼出しが減る。T5-3B、GPT-2 Large、LLaMA3.2-3B、RoBERTa-Largeでの評価では、LoRAの平均レイテンシオーバーヘッド34%に対しGAWSはその差の約43%を削減し、アダプタなしとの差の約40%を回復した。精度はLoRAと同等で、1%マージンの非劣性が統計的に確認された。"
-list_summary: "未統合LoRAの推論レイテンシの主因である細切れのカーネル呼出しを、クロネッカー積によるグループ単位の重み共有で単一パスの計算へ置き換え、精度を保ったままLoRAとベースモデルのレイテンシ差の約40%を回復したアダプタ設計の研究。"
-authors: ["Eman Alsuradi", "Junhyun Lee", "Kyenghun Lee", "Hyeonmok Ko", "Fahed Jubair"]
-authors_affiliations: "Samsung R&D Institute Jordan (SRJO); Samsung Research; The University of Jordan"
+title: 'Grouped Adaptive Weight Sharing (GAWS): An Inference-Efficient Adaptation Method for Large Language Models'
+summary: LoRAなどのアダプタをベースモデルへ統合せずに保持する未統合（unmerged）運用では、アダプタの2段の低ランク行列積が層ごとに細切れのCUDAカーネル呼出しを生み、単一リクエスト推論のレイテンシが大きくなる。本論文は、更新行列を固定した構造化恒等行列と学習可能な小行列のクロネッカー積で構成し、入力をグループへ分割して同じ小行列を全グループで共有するGrouped Adaptive Weight Sharing（GAWS）を提案する。これにより更新はフルランクの表現力を保ちながら単一パスのグループ単位の行列積として実行でき、細切れのカーネル呼出しが減る。T5-3B、GPT-2 Large、LLaMA3.2-3B、RoBERTa-Largeでの評価では、LoRAの平均レイテンシオーバーヘッド34%に対しGAWSはその差の約43%を削減し、アダプタなしとの差の約40%を回復した。精度はLoRAと同等で、1%マージンの非劣性が統計的に確認された。
+list_summary: 未統合LoRAの推論レイテンシの主因である細切れのカーネル呼出しを、クロネッカー積によるグループ単位の重み共有で単一パスの計算へ置き換え、精度を保ったままLoRAとベースモデルのレイテンシ差の約40%を回復したアダプタ設計の研究。
+authors:
+- Eman Alsuradi
+- Junhyun Lee
+- Kyenghun Lee
+- Hyeonmok Ko
+- Fahed Jubair
+authors_affiliations: Samsung R&D Institute Jordan (SRJO); Samsung Research; The University of Jordan
 published: 2026-07-01
-publication: "Findings of the Association for Computational Linguistics: ACL 2026 (ACL Anthology 2026.findings-acl.1590)"
-publication_type: "Conference"
+publication: 'Findings of the Association for Computational Linguistics: ACL 2026 (ACL Anthology 2026.findings-acl.1590)'
+publication_type: Conference
 publication_status: Published
-lineage: ""
-topics: ["LoRAアダプタ", "パラメータ効率的適応", "推論レイテンシ", "クロネッカー積", "マルチテナント提供"]
-importance: "アダプタの推論時オーバーヘッドの主因をカーネル呼出しの細切れ化と特定し、コンパイラ融合に頼らずアダプタ構造そのものの変更で単一パス化した点"
-hardware_evaluation: "NVIDIA A100 80GBで推論レイテンシを測定（入力1024トークン、生成128トークン、バッチサイズ1、100回反復）。対象はT5-3B、GPT-2 Large、LLaMA3.2-3B、RoBERTa-Large、Stable Diffusion v1-4"
-source: "https://aclanthology.org/2026.findings-acl.1590.pdf"
-sources: ["https://aclanthology.org/2026.findings-acl.1590.pdf", "https://doi.org/10.18653/v1/2026.findings-acl.1590"]
-code: "https://github.com/SamsungLabs/GAWS"
-implementation: "PyTorchのテンソルビュー操作で実装された研究プロトタイプ。公式コードはSamsungLabsのGitHubリポジトリで公開されている。本記録の一次全文はACL Anthologyで公開された出版社版PDFで確認した。"
+lineage: ''
+topics:
+- LoRAアダプタ
+- パラメータ効率的適応
+- 推論レイテンシ
+- クロネッカー積
+- マルチテナント提供
+importance: アダプタの推論時オーバーヘッドの主因をカーネル呼出しの細切れ化と特定し、コンパイラ融合に頼らずアダプタ構造そのものの変更で単一パス化した点
+hardware_evaluation: NVIDIA A100 80GBで推論レイテンシを測定（入力1024トークン、生成128トークン、バッチサイズ1、100回反復）。対象はT5-3B、GPT-2 Large、LLaMA3.2-3B、RoBERTa-Large、Stable Diffusion v1-4
+source: https://aclanthology.org/2026.findings-acl.1590.pdf
+sources:
+- https://aclanthology.org/2026.findings-acl.1590.pdf
+- https://doi.org/10.18653/v1/2026.findings-acl.1590
+code: https://github.com/SamsungLabs/GAWS
+implementation: PyTorchのテンソルビュー操作で実装された研究プロトタイプ。公式コードはSamsungLabsのGitHubリポジトリで公開されている。本記録の一次全文はACL Anthologyで公開された出版社版PDFで確認した。
 last_checked: 2026-12-15
 worker_id: muse
-worker_run_key: "muse-20261215-rO7"
-worker_completed_at: "2026-12-15T03:21:10+09:00"
-reference_main_sha: "47595bbe2cba6b01d0058448b879c6319975b36e"
+worker_run_key: muse-20261215-rO7
+worker_completed_at: '2026-12-15T03:21:10+09:00'
+reference_main_sha: 47595bbe2cba6b01d0058448b879c6319975b36e
+implementation_status: official-code-available
 ---
 
 # Grouped Adaptive Weight Sharing (GAWS): An Inference-Efficient Adaptation Method for Large Language Models

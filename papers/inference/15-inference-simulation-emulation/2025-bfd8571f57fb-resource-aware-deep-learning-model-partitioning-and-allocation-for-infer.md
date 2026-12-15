@@ -1,20 +1,33 @@
 ---
-canonical_id: "DOI:10.1109/TCC.2025.3626959"
-doi: "10.1109/tcc.2025.3626959"
+canonical_id: DOI:10.1109/TCC.2025.3626959
+doi: 10.1109/tcc.2025.3626959
 openreview_id: null
 last_audited: null
 audit_version: 0
 quality_self_review_passed: true
-quality_self_review_version: "2026-10-07-v1"
+quality_self_review_version: 2026-10-07-v1
 quality_body_chars: 5906
 quality_method_chars: 2147
 quality_evaluation_chars: 949
 quality_limitation_chars: 402
 storage_targets: []
-bottlenecks: ["高性能なGPUや近接したGPUを目先のサービスへ使い切ると、後から来るサービスに使える資源が枯渇し、同時に実行できるサービス数が制限されること", "異種GPUクラスタでは、割り当てたGPUの性能と通信経路がそのままサービスのスループットと実行遅延へ効くため、同種前提の分割・配置では性能要求を満たせないこと"]
-hardware_details: "シミュレーション評価。ラックあたりGPUサーバ5台・GPU8基、GPUはNVIDIA L4、V100、A30、Tesla T4の4種、光回路スイッチによる4×4または6×6の2次元トーラス、リンク帯域は基準構成10Gbps・高帯域構成100Gbps"
-quality_effect: "性能要求を満たす配置に成功したサービス数が、全16通りのクラスタ×需要環境の組合せで、分割数を固定した比較手法の最良ケースと同等以上になった"
-evidence_locations: ["abstract", "section I", "section III", "section IV-A (pipeline cycle)", "section IV-B (allocation cost, eq. 4-6)", "section IV-C (ACO)", "section V-A (settings)", "section V-C (Fig. 7)", "section V-D (Fig. 9-10)", "section V-E (Fig. 11)", "section V-F"]
+bottlenecks:
+- 高性能なGPUや近接したGPUを目先のサービスへ使い切ると、後から来るサービスに使える資源が枯渇し、同時に実行できるサービス数が制限されること
+- 異種GPUクラスタでは、割り当てたGPUの性能と通信経路がそのままサービスのスループットと実行遅延へ効くため、同種前提の分割・配置では性能要求を満たせないこと
+hardware_details: シミュレーション評価。ラックあたりGPUサーバ5台・GPU8基、GPUはNVIDIA L4、V100、A30、Tesla T4の4種、光回路スイッチによる4×4または6×6の2次元トーラス、リンク帯域は基準構成10Gbps・高帯域構成100Gbps
+quality_effect: 性能要求を満たす配置に成功したサービス数が、全16通りのクラスタ×需要環境の組合せで、分割数を固定した比較手法の最良ケースと同等以上になった
+evidence_locations:
+- abstract
+- section I
+- section III
+- section IV-A (pipeline cycle)
+- section IV-B (allocation cost, eq. 4-6)
+- section IV-C (ACO)
+- section V-A (settings)
+- section V-C (Fig. 7)
+- section V-D (Fig. 9-10)
+- section V-E (Fig. 11)
+- section V-F
 references:
 - canonical_id: arXiv:2412.15115
 - canonical_id: arXiv:2006.03677
@@ -24,28 +37,39 @@ references:
 references_checked_at: 2026-12-15
 references_source: primary-reference-section
 references_total: 5
-title: "Resource Aware Deep Learning Model Partitioning and Allocation for Inference Task in Clusters With Heterogeneous Graphics Processing Units"
-summary: "性能の異なるGPUが混在するクラスタで多数の推論サービスを同時に動かすには、モデルをパイプライン分割してGPUへ割り当てる際に、目先のサービスの性能だけでなく、将来のサービスのために残すべき資源まで考える必要がある。本論文のRAMPAは、GPUの割当コストを計算能力・メモリ容量・同じラック内の空きGPU数の積として定義し、ネットワークリンクの割当コストを、重要なGPUペアの最短路にそのリンクが含まれる割合から定義する。そのうえで、分割数・割当先GPU・通信経路を、スループット・実行遅延・メモリの要求を満たす範囲で総割当コストを最小化する最適化問題として定式化し、アリコロニー最適化で解く。4種のGPUと光回路スイッチ網からなるクラスタのシミュレーションでは、4種のクラスタ構成と4種の需要環境の全組合せで、分割数を固定した比較手法の最良ケースと同等以上のサービス数を、性能要求を満たして配置できた。一方で個々のサービスのスループットと遅延は性能最大化を狙う従来法より劣り、要求を満たす代わりに性能の余裕を資源の節約へ振り向ける設計であることが示された。"
-list_summary: "異種GPUクラスタで、将来のサービスに必要な高性能GPUや近接経路をコストとして温存しながら、分割数・GPU・経路をアリコロニー最適化で決め、性能要求を満たす同時実行サービス数を最大化するRAMPAの研究。"
-authors: ["Akishige Ikoma", "Yuichi Ohsita", "Masayuki Murata"]
-authors_affiliations: "The University of Osaka"
+title: Resource Aware Deep Learning Model Partitioning and Allocation for Inference Task in Clusters With Heterogeneous Graphics Processing Units
+summary: 性能の異なるGPUが混在するクラスタで多数の推論サービスを同時に動かすには、モデルをパイプライン分割してGPUへ割り当てる際に、目先のサービスの性能だけでなく、将来のサービスのために残すべき資源まで考える必要がある。本論文のRAMPAは、GPUの割当コストを計算能力・メモリ容量・同じラック内の空きGPU数の積として定義し、ネットワークリンクの割当コストを、重要なGPUペアの最短路にそのリンクが含まれる割合から定義する。そのうえで、分割数・割当先GPU・通信経路を、スループット・実行遅延・メモリの要求を満たす範囲で総割当コストを最小化する最適化問題として定式化し、アリコロニー最適化で解く。4種のGPUと光回路スイッチ網からなるクラスタのシミュレーションでは、4種のクラスタ構成と4種の需要環境の全組合せで、分割数を固定した比較手法の最良ケースと同等以上のサービス数を、性能要求を満たして配置できた。一方で個々のサービスのスループットと遅延は性能最大化を狙う従来法より劣り、要求を満たす代わりに性能の余裕を資源の節約へ振り向ける設計であることが示された。
+list_summary: 異種GPUクラスタで、将来のサービスに必要な高性能GPUや近接経路をコストとして温存しながら、分割数・GPU・経路をアリコロニー最適化で決め、性能要求を満たす同時実行サービス数を最大化するRAMPAの研究。
+authors:
+- Akishige Ikoma
+- Yuichi Ohsita
+- Masayuki Murata
+authors_affiliations: The University of Osaka
 published: 2025-10-30
-publication: "IEEE Transactions on Cloud Computing, vol. 13, no. 4, pp. 1105-1118"
-publication_type: "Journal"
+publication: IEEE Transactions on Cloud Computing, vol. 13, no. 4, pp. 1105-1118
+publication_type: Journal
 publication_status: Published
-lineage: ""
-topics: ["モデル分割", "パイプライン並列", "異種GPUクラスタ", "資源割当", "推論サービス配置"]
-importance: "分割・配置の目的関数に「将来のサービスにとっての資源の重要度」を組み込み、性能最大化ではなく要求充足の範囲での資源温存を最適化した点"
-hardware_evaluation: "実機ではなくシミュレーション。GPU4種（L4、V100、A30、T4）、ラックあたり5サーバ×8GPU、光回路スイッチの2次元トーラス網、帯域10Gbps／100Gbpsの4種のクラスタ構成と、6種の推論サービス、4種の需要環境で評価"
-source: "https://ir.library.osaka-u.ac.jp/repo/ouka/all/103688/IEEETransCloudComput_13_4_1105.pdf"
-sources: ["https://ir.library.osaka-u.ac.jp/repo/ouka/all/103688/IEEETransCloudComput_13_4_1105.pdf", "https://doi.org/10.1109/TCC.2025.3626959"]
-code: "https://github.com/a-ikoma/RAMPA_simulation"
-implementation: "提案法RAMPAは、分割数・GPU割当・経路割当を組み合わせ最適化問題として定式化し、アリコロニー最適化（VNE-ACを改変）で解く方式。評価用シミュレータが著者により公開されている（論文第V節に記載のURL）。本記録の一次全文は、大阪大学の機関リポジトリで公開された出版版（CC BY 4.0）で確認した。"
+lineage: ''
+topics:
+- モデル分割
+- パイプライン並列
+- 異種GPUクラスタ
+- 資源割当
+- 推論サービス配置
+importance: 分割・配置の目的関数に「将来のサービスにとっての資源の重要度」を組み込み、性能最大化ではなく要求充足の範囲での資源温存を最適化した点
+hardware_evaluation: 実機ではなくシミュレーション。GPU4種（L4、V100、A30、T4）、ラックあたり5サーバ×8GPU、光回路スイッチの2次元トーラス網、帯域10Gbps／100Gbpsの4種のクラスタ構成と、6種の推論サービス、4種の需要環境で評価
+source: https://ir.library.osaka-u.ac.jp/repo/ouka/all/103688/IEEETransCloudComput_13_4_1105.pdf
+sources:
+- https://ir.library.osaka-u.ac.jp/repo/ouka/all/103688/IEEETransCloudComput_13_4_1105.pdf
+- https://doi.org/10.1109/TCC.2025.3626959
+code: https://github.com/a-ikoma/RAMPA_simulation
+implementation: 提案法RAMPAは、分割数・GPU割当・経路割当を組み合わせ最適化問題として定式化し、アリコロニー最適化（VNE-ACを改変）で解く方式。評価用シミュレータが著者により公開されている（論文第V節に記載のURL）。本記録の一次全文は、大阪大学の機関リポジトリで公開された出版版（CC BY 4.0）で確認した。
 last_checked: 2026-12-15
 worker_id: muse
-worker_run_key: "muse-20261215-rO8"
-worker_completed_at: "2026-12-15T03:21:13+09:00"
-reference_main_sha: "47595bbe2cba6b01d0058448b879c6319975b36e"
+worker_run_key: muse-20261215-rO8
+worker_completed_at: '2026-12-15T03:21:13+09:00'
+reference_main_sha: 47595bbe2cba6b01d0058448b879c6319975b36e
+implementation_status: official-code-available
 ---
 
 # Resource Aware Deep Learning Model Partitioning and Allocation for Inference Task in Clusters With Heterogeneous Graphics Processing Units
