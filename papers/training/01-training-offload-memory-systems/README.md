@@ -29,7 +29,7 @@ LLMの学習・追加学習（fine-tuning）では、順伝播で作る活性値
 ### 2年前（2025-01〜2025-12）
 
 - **2025-06 · [Cost-Efficient LLM Training with Lifetime-Aware Tensor Offloading via GPUDirect Storage](2025-2506.06472-cost-efficient-llm-training-with-lifetime-aware-tensor-offloading-via-gpudirect-.md)**  
-  実装：✓ ・ リポジトリ内被引用：3  
+  実装：✓ ・ リポジトリ内被引用：4  
   大規模言語モデルの学習では、重み、勾配、最適化器状態、活性化がGPUの高帯域メモリを占有する。従来のSSD退避方式はモデルの層やデータ種類を単位に大きな転送を行うことが多く、必要になる直前の読込が遅れてGPUを停止させたり、まだ使わないデータを早くGPUへ戻しすぎたりする。
 
 - **2025-09 · [MLP-Offload: Multi-Level, Multi-Path Offloading for LLM Pre-training to Break the GPU Memory Wall](2025-2509.02480-mlp-offload-multi-level-multi-path-offloading-for-llm-pre-training-to-break-the-.md)**  
@@ -69,13 +69,13 @@ LLMの学習・追加学習（fine-tuning）では、順伝播で作る活性値
 ### 4年前（2023-01〜2023-12）
 
 - **2023-10 · [G10: Enabling An Efficient Unified GPU Memory and Storage Architecture with Smart Tensor Migrations](2023-2310.09443-g10-enabling-an-efficient-unified-gpu-memory-and-storage-architecture-with-smart.md)**  
-  実装：[✓](https://github.com/platformxlab/G10) ・ リポジトリ内被引用：7  
+  実装：[✓](https://github.com/platformxlab/G10) ・ リポジトリ内被引用：8  
   G10が扱う問題は、深層学習の一反復で保持する全テンソルの容量がGPU搭載メモリを超えても、各演算器がその瞬間に使うテンソルの集合はずっと小さい、という差をどう利用するかである。SSDの容量が十分でも帯域と遅延はGPUメモリと大きく異なるため、無計画な退避は処理率を落とす。
 
 ### 6年前（2021-01〜2021-12）
 
 - **2021-11 · [ZeRO-Infinity: Breaking the GPU Memory Wall for Extreme Scale Deep Learning](2021-2104.07857-zero-infinity-breaking-the-gpu-memory-wall-for-extreme-scale-deep-learning.md)**  
-  実装：[✓](https://github.com/deepspeedai/DeepSpeed) ・ リポジトリ内被引用：73  
+  実装：[✓](https://github.com/deepspeedai/DeepSpeed) ・ リポジトリ内被引用：74  
   ZeRO-Infinityは、ゼロ冗長最適化器（Zero Redundancy Optimizer、ZeRO）の第3段階で全モデル状態をデータ並列プロセス間に分割する設計を、GPUの高帯域メモリだけでなくCPUの主記憶、さらに不揮発性メモリ接続のSSD（NVMe SSD）へ拡張する。
 
 ### 7年前（2020-01〜2020-12）
