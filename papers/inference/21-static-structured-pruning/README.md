@@ -221,6 +221,10 @@
   実装：[✓](https://github.com/pmadinei/Interlace) ・ リポジトリ内被引用：1  
   3層組は重複しないよう選択し、同じ層が複数の役割を持たないようにする。原著の表1では、Qwen3-VL-8Bの言語デコーダ層を25%削除し、FineVisionの1%を1エポック微調整すると、12課題平均の元モデルに対する性能保持率は86.1%だった。
 
+- **2025-10 · [From Local to Global: Revisiting Structured Pruning Paradigms for Large Language Models](2025-2510.18030-from-local-to-global-revisiting-structured-pruning-paradigms-for-large-l.md)**  
+  実装：[✓](https://github.com/uncc-efficient-ai/GISP) ・ リポジトリ内被引用：1  
+  モデル全体の損失で測った重要度を注意ヘッドとMLPチャネルへ集約し、反復的に少しずつ削る大域的構造化枝刈りGISPにより、枝刈り率40〜50パーセントでもパープレキシティ崩壊を避け、タスク校正を下流精度へ直接結び付けられることを示した研究。
+
 - **2025-09 · [COMPACT: Common-token Optimized Model Pruning Across Channels and Tokens](2025-2509.06836-compact-common-token-optimized-model-pruning-across-channels-and-tokens.md)**  
   実装：[✓](https://github.com/ekwek1/COMPACT) ・ リポジトリ内被引用：1  
   COMPACTは、推論用の大規模言語モデルを圧縮するとき、Transformerの層数や隠れ次元を一律に削るのでなく、語彙表に結び付くパラメータとフィードフォワード網（FFN）の中間チャネルを別々に制御する手法である。
@@ -256,10 +260,6 @@
 - **2025-10 · [TELL-TALE: Task Efficient LLMs with Task Aware Layer Elimination](2025-2510.22767-tell-tale-task-efficient-llms-with-task-aware-layer-elimination.md)**  
   実装：[✓](https://github.com/omyokun/tale) ・ リポジトリ内被引用：0  
   本研究は、ある層を除去するとモデルが小さくなるだけでなく、対象タスクの正答率がむしろ上がる場合があることに着目し、タスク認識型層除去（Task-Aware 層 Elimination、TALE）を提案する。著者はゼロショット（zero-shot）と少数例提示（少数例）、通常の選択肢評価と生成文を読む評価を使い分け、削減層の選択がタスクに依存することを示す。
-
-- **2025-10 · [From Local to Global: Revisiting Structured Pruning Paradigms for Large Language Models](2025-2510.18030-from-local-to-global-revisiting-structured-pruning-paradigms-for-large-l.md)**  
-  実装：[✓](https://github.com/uncc-efficient-ai/GISP) ・ リポジトリ内被引用：0  
-  モデル全体の損失で測った重要度を注意ヘッドとMLPチャネルへ集約し、反復的に少しずつ削る大域的構造化枝刈りGISPにより、枝刈り率40〜50パーセントでもパープレキシティ崩壊を避け、タスク校正を下流精度へ直接結び付けられることを示した研究。
 
 - **2025-10 · [Entropy Meets Importance: A Unified Head Importance-Entropy Score for Stable and Efficient Transformer Pruning](2025-2510.13832-entropy-meets-importance-a-unified-head-importance-entropy-score-for-sta.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
