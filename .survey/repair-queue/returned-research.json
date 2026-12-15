@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "artifact_type": "returned_research_queue",
-  "generated_at": "2026-12-15T13:07:23+00:00",
+  "generated_at": "2026-12-15T13:07:31+00:00",
   "policy": {
     "priority": "before normal Research/Discovery work",
     "assignment": "sha256(canonical_id)[0] mod 3",
@@ -12,7 +12,7 @@
     ],
     "completion": "removed after a later imported/already_represented receipt, or an earlier imported receipt verified against a published paper of the same canonical_id"
   },
-  "count": 14,
+  "count": 11,
   "entries": [
     {
       "canonical_id": "DOI:10.1145/3725338",
@@ -316,87 +316,6 @@
       "blocked_path": ".survey/import-inbox/blocked/research/retry-research-255b76df54fa--2026-a2b6831ca639-gcpt-gradient-aware-clustering-method-for-efficient-post-training-quantization-in-large-neural-networks.md",
       "import_result_path": ".survey/import-inbox/results/research/retry-research-255b76df54fa--2026-a2b6831ca639-gcpt-gradient-aware-clustering-method-for-efficient-post-training-quantization-in-large-neural-networks.json",
       "worker_run_key": "muse-final-20261124-b14w2"
-    },
-    {
-      "canonical_id": "arXiv:2612.21533",
-      "title": null,
-      "source_url": "https://arxiv.org/abs/2612.21533",
-      "returned_at": "2026-12-15T12:47:00+00:00",
-      "return_count": 4,
-      "assigned_worker": "scheduled-chat-30",
-      "reason": "blocked_quality",
-      "failures": [
-        "説明不足トリガー: 評価説明量 468 < 500"
-      ],
-      "quality_metrics": {
-        "quality_gate_version": "2026-10-07-v1",
-        "body_chars": 4473,
-        "body_paragraphs": 26,
-        "method_chars": 2011,
-        "method_paragraphs": 8,
-        "evaluation_chars": 468,
-        "limitation_chars": 151,
-        "insufficiency_flags": [
-          "評価説明量 468 < 500"
-        ]
-      },
-      "blocked_path": ".survey/import-inbox/blocked/research/retry-research-645b445f84de--2026-2612.21533-round-the-sink-not-the-basis-learned-sink-rounding-for-low-bit-llm-quantization.md",
-      "import_result_path": ".survey/import-inbox/results/research/retry-research-645b445f84de--2026-2612.21533-round-the-sink-not-the-basis-learned-sink-rounding-for-low-bit-llm-quantization.json",
-      "worker_run_key": "muse-20261215-final-r4"
-    },
-    {
-      "canonical_id": "arXiv:2612.20491",
-      "title": null,
-      "source_url": "https://arxiv.org/abs/2612.20491",
-      "returned_at": "2026-12-15T12:47:04+00:00",
-      "return_count": 4,
-      "assigned_worker": "scheduled-chat-45",
-      "reason": "blocked_quality",
-      "failures": [
-        "説明不足トリガー: 評価説明量 478 < 500"
-      ],
-      "quality_metrics": {
-        "quality_gate_version": "2026-10-07-v1",
-        "body_chars": 4438,
-        "body_paragraphs": 27,
-        "method_chars": 1928,
-        "method_paragraphs": 8,
-        "evaluation_chars": 478,
-        "limitation_chars": 180,
-        "insufficiency_flags": [
-          "評価説明量 478 < 500"
-        ]
-      },
-      "blocked_path": ".survey/import-inbox/blocked/research/retry-research-6581081d60a7--2026-2612.20491-more-moe-memory-optimized-route-expansion-for-collaborative-moe-inference-at-the-edge.md",
-      "import_result_path": ".survey/import-inbox/results/research/retry-research-6581081d60a7--2026-2612.20491-more-moe-memory-optimized-route-expansion-for-collaborative-moe-inference-at-the-edge.json",
-      "worker_run_key": "muse-20261215-final-r4"
-    },
-    {
-      "canonical_id": "arXiv:2612.20204",
-      "title": null,
-      "source_url": "https://arxiv.org/abs/2612.20204",
-      "returned_at": "2026-12-15T12:47:07+00:00",
-      "return_count": 4,
-      "assigned_worker": "scheduled-chat-45",
-      "reason": "blocked_quality",
-      "failures": [
-        "説明不足トリガー: 評価説明量 494 < 500"
-      ],
-      "quality_metrics": {
-        "quality_gate_version": "2026-10-07-v1",
-        "body_chars": 3921,
-        "body_paragraphs": 25,
-        "method_chars": 1509,
-        "method_paragraphs": 7,
-        "evaluation_chars": 494,
-        "limitation_chars": 196,
-        "insufficiency_flags": [
-          "評価説明量 494 < 500"
-        ]
-      },
-      "blocked_path": ".survey/import-inbox/blocked/research/retry-research-da0b67046882--2026-2612.20204-fixing-the-errors-that-flip-answers-output-weighted-low-rank-correction-for-quantized-vision-language-models.md",
-      "import_result_path": ".survey/import-inbox/results/research/retry-research-da0b67046882--2026-2612.20204-fixing-the-errors-that-flip-answers-output-weighted-low-rank-correction-for-quantized-vision-language-models.json",
-      "worker_run_key": "muse-20261215-final-r4"
     }
   ]
 }
