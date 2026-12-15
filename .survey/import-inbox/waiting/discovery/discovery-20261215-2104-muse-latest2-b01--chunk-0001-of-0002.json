@@ -1,0 +1,315 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261215-latest2-b01::chunk-0001-of-0002",
+  "origin": "discovery_latest_search",
+  "reference_main_sha": "cc21d20fa73b2f21b3fe5279fc3eb1074c0c72de",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.22802",
+      "identity_tokens": [
+        "arXiv:2612.22802"
+      ],
+      "title": "KV-Cheese: Proactive Learned KV Eviction for Long-Horizon Agents",
+      "reason": "長軌跡エージェント向けにDual-Deltaコントローラによる学習型KVエビクションとスパースサービングランタイムを共同設計し、再プリフィルなしの容量再利用でスループットを上げるKV-Cheeseを提案しており、KVキャッシュ管理への直接貢献が確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.22802",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T21:04:35+09:00",
+      "last_checked_at": "2026-12-15T21:04:35+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.22787",
+      "identity_tokens": [
+        "arXiv:2612.22787"
+      ],
+      "title": "LLM Inference as a Learning Rule: Neural Weight Adaptation from Scalar Feedback",
+      "reason": "LLMを最適化器として重み更新ルールを担わせる学習ループの研究であり、推論は重み適応の手段として使われるだけで、LLM推論システムへの技術的貢献は要旨に確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2612.22787",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T21:04:35+09:00",
+      "last_checked_at": "2026-12-15T21:04:35+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.22714",
+      "identity_tokens": [
+        "arXiv:2612.22714"
+      ],
+      "title": "DEFECT: Query-Calibrated Mixed-Precision KV Cache Compression for Long-Context LLM Serving",
+      "reason": "クエリ較正型の混合精度KVキャッシュ圧縮DEFECTを提案し、RoPEペア単位のコードブック・精度配分・融合デコーダで長文脈サービングのKV容量と帯域を削減する機構が確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.22714",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T21:04:35+09:00",
+      "last_checked_at": "2026-12-15T21:04:35+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.22688",
+      "identity_tokens": [
+        "arXiv:2612.22688"
+      ],
+      "title": "Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading",
+      "reason": "自己投機的デコードと階層KVキャッシングを共同設計する推論エンジンCodaをvLLM上に実装し、無損失KVオフロードの帯域ボトルネックをスケジューラとプリフェッチで解消する直接貢献が確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.22688",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T21:04:35+09:00",
+      "last_checked_at": "2026-12-15T21:04:35+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.22625",
+      "identity_tokens": [
+        "arXiv:2612.22625"
+      ],
+      "title": "BCA: Bidirectional Causal Attention",
+      "reason": "自己更新キャッシュで双方向デコードを実現する注意機構BCAはデコード時のキャッシュ再利用に触れるが、主貢献はモデルアーキテクチャと学習計算量の改善であり、推論システムへの適用は副次的であるためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2612.22625",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T21:04:35+09:00",
+      "last_checked_at": "2026-12-15T21:04:35+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.22447",
+      "identity_tokens": [
+        "arXiv:2612.22447"
+      ],
+      "title": "BOLT-KV: Rethinking KV Movement in Confidential LLM Serving",
+      "reason": "機密コンピューティング下のLLMサービングでKVキャッシュ移動がデコードを妨げる干渉を特定し、バイト境界付き分割転送BOLT-KVでスループットとp99遅延を回復させる直接貢献が確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.22447",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T21:04:35+09:00",
+      "last_checked_at": "2026-12-15T21:04:35+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.22271",
+      "identity_tokens": [
+        "arXiv:2612.22271"
+      ],
+      "title": "Plan Before You Deploy: Simulating KV-Cache Management in LLM Serving",
+      "reason": "KVキャッシュ状態を中核とするサービングシミュレータTierSimを提案し、連続バッチング・プリフィル/デコード分離・多層キャッシング・投機的デコードを統一モデル化する推論基盤の計測・シミュレーションへの貢献が確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.22271",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T21:04:35+09:00",
+      "last_checked_at": "2026-12-15T21:04:35+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.22039",
+      "identity_tokens": [
+        "arXiv:2612.22039"
+      ],
+      "title": "When to Remember: Working-Set Scheduling for Agentic RL Rollouts",
+      "reason": "エージェントRLロールアウト向けにKVキャッシュと再帰状態のワーキングセットを管理する2相スケジューラQwenKeepをSGLang上に実装し、状態再利用とデコード並行度の切り替えで高速化する直接貢献が確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.22039",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T21:04:35+09:00",
+      "last_checked_at": "2026-12-15T21:04:35+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.21876",
+      "identity_tokens": [
+        "arXiv:2612.21876"
+      ],
+      "title": "WETAP: Width-Entropy-Aware Token Tree with Probability-Depth Pruning for LLM Speculative Decoding",
+      "reason": "層別エントロピーで木幅を適応させ確率-深さスコアで剪定する投機的デコードWETAPを提案し、EAGLE-3とも統合可能なドラフト木構築への直接貢献が確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.21876",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T21:04:35+09:00",
+      "last_checked_at": "2026-12-15T21:04:35+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.21758",
+      "identity_tokens": [
+        "arXiv:2612.21758"
+      ],
+      "title": "TFM as Policy: Learning to Act in Context with Tabular Foundation Models",
+      "reason": "表形式基盤モデルを方策として使うエージェント実行の研究であり、LLM呼び出し削減は副次的な効果にとどまり、LLM推論システムそのものへの技術的貢献は要旨に確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2612.21758",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T21:04:35+09:00",
+      "last_checked_at": "2026-12-15T21:04:35+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.21735",
+      "identity_tokens": [
+        "arXiv:2612.21735"
+      ],
+      "title": "Virtualizing Long-Context KV Caches with Multipole Far-Field Approximations: Zero-Sync GPU-LRU Offloading Beyond VRAM Limits",
+      "reason": "Treecode Attentionの多重極近似を用い生KVリーフをホストRAMへオフロードするゼロ同期KV仮想化エンジンMethodOffを提案し、VRAM上限を超える長文脈デコードを可能にする直接貢献が確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.21735",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T21:04:35+09:00",
+      "last_checked_at": "2026-12-15T21:04:35+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.21710",
+      "identity_tokens": [
+        "arXiv:2612.21710"
+      ],
+      "title": "Sparse-Probe Activation Steering for Capability-Preserving Sycophancy Mitigation in LLMs",
+      "reason": "推論時アクティベーションステアリングによる迎合（sycophancy）緩和はモデルの振る舞い・能力保持が目的であり、推論の効率やサービング機構への貢献は要旨に確認できないためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2612.21710",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T21:04:35+09:00",
+      "last_checked_at": "2026-12-15T21:04:35+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.21689",
+      "identity_tokens": [
+        "arXiv:2612.21689"
+      ],
+      "title": "Eidolon: Accelerating OS Agent Serving with Speculative Action Execution",
+      "reason": "OSエージェントのサービングで投機的アクション実行によりデスクトップ実行遅延を政策思考と重ねて隠すEidolonを提案し、プレフィックスKVキャッシュを再利用するドラフタとOSプリミティブの共同設計が確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.21689",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T21:04:35+09:00",
+      "last_checked_at": "2026-12-15T21:04:35+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.21533",
+      "identity_tokens": [
+        "arXiv:2612.21533"
+      ],
+      "title": "Round the Sink, Not the Basis: Learned Sink Rounding for Low-Bit LLM Quantization",
+      "reason": "注意シンクへの学習型丸めオフセットSinkRoundにより低ビットLLM量子化の精度を保ちデコード時追加演算なしで推論コストを下げるPTQ手法であり、推論向け量子化への直接貢献が確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.21533",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T21:04:35+09:00",
+      "last_checked_at": "2026-12-15T21:04:35+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.21258",
+      "identity_tokens": [
+        "arXiv:2612.21258"
+      ],
+      "title": "KernelFuser: Automating Kernel Fusion with LLM Agents",
+      "reason": "LLMエージェントによるカーネル融合自動化KernelFuserは注意カーネル融合とデコードステップも対象とするが、主たる評価は学習スループットであり推論側の利益は限定的であるためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2612.21258",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T21:04:35+09:00",
+      "last_checked_at": "2026-12-15T21:04:35+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.21198",
+      "identity_tokens": [
+        "arXiv:2612.21198"
+      ],
+      "title": "Practical Implications of Softmax and Cross-Entropy Numerical Issues",
+      "reason": "softmaxと交差エントロピーの数値問題の影響条件を検証する研究で、対象は事前学習・微調整・蒸留などの学習過程であり、推論システムへの具体的適用は末尾の示唆にとどまるためunrelatedとした。",
+      "source_url": "https://arxiv.org/abs/2612.21198",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T21:04:35+09:00",
+      "last_checked_at": "2026-12-15T21:04:35+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.20491",
+      "identity_tokens": [
+        "arXiv:2612.20491"
+      ],
+      "title": "MORE-MoE: Memory-Optimized Route Expansion for Collaborative MoE Inference at the Edge",
+      "reason": "エッジ協調MoE推論MORE-MoEを提案し、役割認識型混合量子化と候補専門家の先読みでシャドウモデルのメモリと予測精度のトレードオフを解消するMoE推論への直接貢献が確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.20491",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T21:04:35+09:00",
+      "last_checked_at": "2026-12-15T21:04:35+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.20271",
+      "identity_tokens": [
+        "arXiv:2612.20271"
+      ],
+      "title": "Learning Libraries of Scheduling Heuristics with Verifiable Rewards",
+      "reason": "検証可能報酬でスケジューリングヒューリスティクスのライブラリを学習するRuleForgeは過負荷時のLLM推論スケジューリングも評価対象に含むが、主題は汎用のNP困難問題向けヒューリスティクス生成であり推論システムへの貢献は一適用例にとどまるためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2612.20271",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T21:04:35+09:00",
+      "last_checked_at": "2026-12-15T21:04:35+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.20204",
+      "identity_tokens": [
+        "arXiv:2612.20204"
+      ],
+      "title": "Fixing the Errors That Flip Answers: Output-Weighted Low-Rank Correction for Quantized Vision-Language Models",
+      "reason": "出力重み付き低ランク補正OQERにより低ビット視覚言語モデルの量子化誤差のうち回答を反転させる方向を優先修復する手法であり、推論向け量子化の精度保持への直接貢献が確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.20204",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T21:04:35+09:00",
+      "last_checked_at": "2026-12-15T21:04:35+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.20134",
+      "identity_tokens": [
+        "arXiv:2612.20134"
+      ],
+      "title": "ScaleShift: Shifting Block Scales to Accelerate Decode Attention on NVFP4 KV Caches",
+      "reason": "NVFP4 KVキャッシュ向けデコード注意を再構成するScaleShiftを提案し、ブロック単位スケール適用で逆量子化とソフトマックスのボトルネックを除去してvLLMへ統合した直接貢献が確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.20134",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-15T21:04:35+09:00",
+      "last_checked_at": "2026-12-15T21:04:35+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "parent_run_key": "muse-20261215-latest2-b01",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 25
+}
