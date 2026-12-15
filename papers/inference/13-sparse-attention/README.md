@@ -23,7 +23,7 @@
 - [11-llm-serving-scheduling-disaggregation](../11-llm-serving-scheduling-disaggregation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（288本）
+## 自動生成の論文一覧（289本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/13-sparse-attention/)
 
@@ -557,6 +557,10 @@
 - **2026-10 · [FreeSolo: Linear-time Sparse Attention with Zero-Shot Length Extrapolation](2026-2610.17191-freesolo-linear-time-sparse-attention-with-zero-shot-length-extrapolatio.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   局所窓とセル単位の遠距離検索を組み合わせた疎な注意機構で、平均キーとキーのノルムという単純な統計だけで履歴を検索可能・間引き可能・階層化可能にし、学習長の64倍までのゼロショットの長さ外挿を実現する手法。
+
+- **2026-10 · [C3: Speech-Guided KV Retrieval for Long-Context SpeechLLM Inference](2026-2611.00333-c3-speech-guided-kv-retrieval-for-long-context-speechllm-inference.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  音声LLMの長文脈推論で、キーの階層クラスタリング、KVグループ内の共有予算競合、分割・統合による適応解像度を組み合わせ、厳しい検索予算でも生成ドリフトを抑えるKV検索手法。針探し課題では64個の検索KVで無損失回復を達成した。
 
 - **2026-10 · [Attention via Black-Box Vector Search](2026-2610.10135-attention-via-black-box-vector-search.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

@@ -29,7 +29,7 @@ Include inference-time methods whose primary mechanism schedules, selects, branc
 この系統は複数論文からなる明確な近傍クラスタとしてDiscoveryの昇格ゲートを通過した。単一論文だけを理由に細分化せず、上記の分類境界を維持する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（55本）
+## 自動生成の論文一覧（59本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/22-diffusion-decoding-efficiency/)
 
@@ -120,6 +120,14 @@ Include inference-time methods whose primary mechanism schedules, selects, branc
   実装：[✓](https://huggingface.co/GoedelMachines/diffusiongemma-26B-A4B-w4a16) ・ リポジトリ内被引用：0  
   エッジ向け273 GB/s機器（NVIDIA GB10）上で26B規模のMoE型拡散言語モデルをW4A16量子化して詳細計測したところ、エキスパート行列演算ではなく「全キャンバス×全語彙ロジットに対するサンプラ・停止判定パイプライン」がデコード時間の37%を占めて最大コストになる構造的要因（ステップ数倍 $O(S)$ 増幅）を突き止め…
 
+- **2026-11 · [Test-Time Scaling for Diffusion Language Models with Frequency-Aware Remasking](2026-2611.10486-test-time-scaling-for-diffusion-language-models-with-frequency-aware-rem.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  拡散言語モデルのテスト時スケーリングをサンプル数とデコード戦略への適応配分として定式化し、難問にだけ頻度認識リマスキングを適用する2段方式。
+
+- **2026-11 · [DUET: Dual-Sparse Inference for Block Diffusion Language Models](2026-2611.09239-duet-dual-sparse-inference-for-block-diffusion-language-models.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  ブロック拡散言語モデルの2つの冗長性（接頭辞全体への毎ステップ注意と、全位置を全層へ通す計算）を、接頭辞KV疎化と早期クエリ疎化の二重疎化で削るDuet。ブロック共有の接頭辞部分集合を1回選んで使い回し、浅い層で選んだアクティブ行だけを深い層へ通すことで、32K文脈で最大2.41倍のエンドツーエンド高速化と品質維持を両立した。
+
 - **2026-10 · [TIPS: A Tiny Inference-time Policy for Scaling in Diffusion Language Models](2026-2610.22099-tips-a-tiny-inference-time-policy-for-scaling-in-diffusion-language-mode.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   拡散言語モデルのデコードで、どのトークンを見せ、どのトークンを再び隠すかを、デコーダ凍結のまま約60万パラメータの方策が学習して決める方式を提案し、呼出し32回で最強の比較対象を12ポイント上回る正解率を示した研究。
@@ -143,6 +151,10 @@ Include inference-time methods whose primary mechanism schedules, selects, branc
 - **2026-07 · [Towards Efficient and Effective Diffusion Language Model Inference via Semantic-Aware Adaptive Denoising](2026-e69ef400b29d-towards-efficient-and-effective-diffusion-language-model-inference-via-s.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   拡散言語モデルの無駄な再計算を、固定しきい値ではなく直近3ステップの信頼度軌跡のクラスタリングで意味的に安定したトークンを検出して凍結することで削り、品質を保ちながら短文脈で平均約4倍、長文脈で平均41倍高速化する方式Ada-DLM。
+
+- **2026-07 · [PURE: Post-hoc Unlocking and REfinement for Discrete Diffusion Decoding](2026-1f5b8ce43a18-pure-post-hoc-unlocking-and-refinement-for-discrete-diffusion-decoding.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  拡散LLMの完成済み下書きについて、誤りを支える局所文脈ごと再マスクして短い追加ステップで直す事後洗練PUREの研究。誤り位置を正確に知っても点単位の修正では同じ誤答が戻る「文脈ロックイン」を実証し、GSM8Kで最大12.9点の改善を得た。
 
 - **2026-07 · [FlowBlock: Wavefront-Parallel Decoding for Self-Correcting Diffusion Language Models](2026-2607.17652-flowblock-wavefront-parallel-decoding-for-self-correcting-diffusion-lang.md)**  
   実装：[✓](https://github.com/Red-EAD/FlowBlock) ・ リポジトリ内被引用：0  
@@ -195,6 +207,10 @@ Include inference-time methods whose primary mechanism schedules, selects, branc
 - **2026-03 · [Locally Coherent Parallel Decoding in Diffusion Language Models](2026-2603.20216-locally-coherent-parallel-decoding-in-diffusion-language-models.md)**  
   実装：[✓](https://github.com/IBM/coherent-diffusion-local-autoregression) ・ リポジトリ内被引用：0  
   マスク拡散型の言語モデル（DLM）は、未確定トークンを一度に複数予測して反復的に確定できる。Dream-Coder-Instruct-7BとQwen3-0.6Bの組合せでは、HumanEvalのコード抽出失敗率が、1反復に8トークン確定する条件で基準DLMの70%からCoDiLAの16%へ低下した。
+
+- **2026-03 · [HybridStitch: Token-Adaptive Model Stitching for Efficient Diffusion Generation](2026-2603.07815-hybridstitch-token-adaptive-model-stitching-for-efficient-diffusion-gene.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  採用されるトークン更新を割当ての単位とし、不一致と確信度のフィードバックで担当モデルをトークンごとに決め、モデル固有のKVバッファで部分実行の文脈を補完する学習不要の拡散生成高速化を提案し、画像生成で最大1.68倍、拡散言語モデルでスループット1.15から1.58倍と推定クエリ費用50から66パーセント減を品質を保って実測した。
 
 - **2026-03 · [Diffusion Language Models Are Natively Length-Aware](2026-2603.06123-diffusion-language-models-are-natively-length-aware.md)**  
   実装：[✓](https://github.com/VittorioRossi/smartcrop) ・ リポジトリ内被引用：0  

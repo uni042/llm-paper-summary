@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（402本）
+## 自動生成の論文一覧（405本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -974,6 +974,10 @@
   実装：[✓](https://github.com/iacobellimario/L2S-MultiObjective-Evolutionary-Merging) ・ リポジトリ内被引用：0  
   速い思考モデルと遅い思考モデルの重み補間係数を精度と出力長の2目的で進化探索し、パレートフロントを求める学習不要のLong-to-Shortマージ手法。
 
+- **2026-04 · [Local-Splitter: A Measurement Study of Seven Tactics for Reducing Cloud LLM Token Usage on Coding-Agent Workloads](2026-2604.12301-local-splitter-a-measurement-study-of-seven-tactics-for-reducing-cloud-l.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  小型ローカルモデルを前段に置く7戦術を同一条件で測り、ローカル振り分けとプロンプト圧縮の組が編集・説明中心の作業でクラウドトークンを45から79パーセント減らす一方、最適な組は作業種別で変わることを示した測定研究。
+
 - **2026-04 · [LayerBoost: Layer-Aware Attention Reduction for Efficient LLMs](2026-2604.22050-layerboost-layer-aware-attention-reduction-for-efficient-llms.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   層ごとの感度測定に基づいて注意を残す層・窓注意にする層・外す層を決め、軽い蒸留で回復する注意削減手法。一律線形化より性能低下を小さく抑え、高同時実行で大きく速くなる。
@@ -1085,6 +1089,10 @@
 - **2026-01 · [Late Breaking Results: Quamba-SE: Soft-edge Quantizer for Activations in State Space Models](2026-2601.09451-late-breaking-results-quamba-se-soft-edge-quantizer-for-activations-in-s.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   SSM活性値の外れ値を切り捨てず、小さい値・通常値・外れ値へ3つのスケールを切り替えるソフトエッジ量子化器で通常値の精度を保ち、Mamba-130Mの平均精度をQuambaから最大0.83ポイント改善した。
+
+- **2026-01 · [Green LLM Techniques in Action: How Effective Are Existing Techniques for Improving the Energy Efficiency of LLM-Based Applications in Industry?](2026-2601.02512-green-llm-techniques-in-action-how-effective-are-existing-techniques-for.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  産業用チャットボット実物に大・小モデル協調、プロンプト最適化、量子化、バッチ処理を適用して電力実測した結果、複雑度で小モデルへ振り分ける方式だけが精度をほぼ保って60〜95%のエネルギー削減を達成し、大きな削減手法は精度を実務上許容できない水準まで落としたという実測研究。
 
 - **2026-01 · [FROST: Filtering Reasoning Outliers with Attention for Efficient Reasoning](2026-2601.19001-frost-filtering-reasoning-outliers-with-attention-for-efficient-reasonin.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1291,6 +1299,10 @@
 - **2025-12 · [Quantization Methods for Energy Efficient LLM Deployments](2025-b174259d82b3-quantization-methods-for-energy-efficient-llm-deployments.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   Qwen3の6規模に6つの量子化方式を適用し精度保持率とエネルギーとスループットを実測した研究。原生対応のFP8とINT8が省エネと高速化で優れ、32BのFP8はFP16比で1トークンあたりエネルギーが半分以下になる一方、GPTQ 4ビットはエネルギーが基準超えになることを示す。
+
+- **2025-12 · [Prefill vs. Decode Bottlenecks: SRAM-Frequency Tradeoffs and the Memory-Bandwidth Ceiling](2025-2512.22066-prefill-vs-decode-bottlenecks-sram-frequency-tradeoffs-and-the-memory-ba.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  OpenRAM・改変LLMCompass・ScaleSIM・配置配線後解析を統合し、LLM推論のプリフィルとデコードにおけるオンチップSRAM容量・動作周波数・外部メモリ帯域の相互作用を定量化して「32〜64KB小型SRAM＋高周波数」のEDP最適点と帯域上限による周波数飽和を解明する研究。
 
 - **2025-12 · [Modality Inflation: Energy Characterization and Optimization Opportunities for MLLM Inference](2025-2512.22695-modality-inflation-energy-characterization-and-optimization-opportunitie.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

@@ -5,7 +5,7 @@
 MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり、この系統では主にTransformer本体の実行深度や処理対象tokenを動的に変える。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（332本）
+## 自動生成の論文一覧（346本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/04-conditional-computation/)
 
@@ -125,6 +125,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
 - **2026-06 · [Moving Beyond Diversity: Visual Token Pruning as Subspace Reconstruction for Efficient VLMs](2026-2606.18681-moving-beyond-diversity-visual-token-pruning-as-subspace-reconstruction-.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   視覚トークンの枝刈りを、大きさの情報を含めて元の特徴空間を近似する列部分集合選択として解き直し、関連度の低いトークンを優遇する反関連度と組み合わせることで、94パーセント削減でも基準性能の約95パーセントを保つ方式である。
+
+- **2026-05 · [Dynamic Prompt Compression for Efficient Inference of Large Language Models](2026-2504.11004-dynamic-prompt-compression-for-efficient-inference-of-large-language-mod.md)**  
+  実装：[✓](https://github.com/Fhujinwu/DCP) ・ リポジトリ内被引用：2  
+  プロンプト圧縮をマルコフ決定過程として逐次決定化し、黒箱モデルなしで学習できる報酬とカリキュラム学習で、課題非依存に最大12.9倍の圧縮と性能維持を両立した方式LLM-DCP。
 
 - **2026-05 · [AQuaUI: Visual Token Reduction for GUI Agents with Adaptive Quadtrees](2026-2605.19260-aquaui-visual-token-reduction-for-gui-agents-with-adaptive-quadtrees.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
@@ -315,6 +319,18 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
   注意確率に値ベクトルの大きさを掛けた注意寄与で視覚トークンを選び直し、中間層のほぼ線形な全結合変換を要素ごとのスケーリングへ置き換えることで、視覚トークン25パーセント保持でも精度を保ち理論計算量を78パーセント減らす二重の効率化。
 
 ### 直近12か月・未被引用（2026-01〜2026-12）
+
+- **2026-11 · [RidgeFill: Training-Free Late-Layer Cache Fill for Faster Prefill](2026-2611.09709-ridgefill-training-free-late-layer-cache-fill-for-faster-prefill.md)**  
+  実装：[✓](https://github.com/Approximate-Science/llama.cpp-ridgefill) ・ リポジトリ内被引用：0  
+  分割層の状態から後段層の入力を閉形式のリッジ回帰で予測し、後段層は自前の射影だけを実行してキャッシュを埋める、学習不要のプリフィル短縮法。末尾と選ばれた行は正確に計算する。Qwen3.8-27BでTTFT 1.25〜1.31倍、品質低下はRULERで1.2〜1.4ポイント（区間は0を含む）。
+
+- **2026-11 · [LoopZip: Visual Token Compression for Efficient Looped Vision-Language Models](2026-2611.22728-loopzip-visual-token-compression-for-efficient-looped-vision-language-mo.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  ループ型視覚言語モデル向けの学習不要な視覚トークン圧縮。最初の2回の呼び出しのアテンション平均で選択し、両呼び出しの出力へ共同フィットした値補正で偏差を抑える。LoopVL-1Bで50%圧縮時に性能97.16%を保持し、メモリ58%削減と最大2.47倍高速化を両立した。
+
+- **2026-11 · [DiFiT: Distribution-Fidelity-guided Visual Token Pruning for Multimodal Large Language Models](2026-2611.15069-difit-distribution-fidelity-guided-visual-token-pruning-for-multimodal-l.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  枝刈りで答えが変わらなくても応答確率がずれる予測ドリフトを定量化し、全トークン版の応答分布に合わせる蒸留と複数予算のマスク学習で選択器だけを学習することで、視覚トークン10パーセント保持でも平均性能89.36パーセント保持とサンプリング反転の30.3パーセント削減を示した視覚トークン枝刈り。
 
 - **2026-10 · [zip2zip++: Towards Inference-Time Token Compression with Minimal Quality Loss](2026-2610.13605-zip2zip-towards-inference-time-token-compression-with-minimal-quality-lo.md)**  
   実装：[✓](https://github.com/epfl-dlab/zip2zip-plus-plus) ・ リポジトリ内被引用：0  
@@ -688,6 +704,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
   実装：✓ ・ リポジトリ内被引用：0  
   音声トークン枝刈りで全ヘッド平均をやめ、ヘッド選択性のばらつきから入力の意味系・音響系の度合いを推定してヘッド重みを動的に混合する学習不要の方式を提案し、30パーセント削除でも未圧縮を上回る品質を示した研究。
 
+- **2026-04 · [DiffuMask: Diffusion Language Model for Token-level Prompt Pruning](2026-2604.06627-diffumask-diffusion-language-model-for-token-level-prompt-pruning.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  階層的枝刈りで作った教師データを拡散言語モデルへ学習させ、トークン保持マスクを並列に予測することで、逐次枝刈りに10時間以上かかるプロンプト圧縮を約1分で終え、プロンプト長を最大80パーセント削減しながら精度を維持・改善したプロンプト圧縮の研究。
+
 - **2026-04 · [CLASP: Class-Adaptive Layer Fusion and Dual-Stage Pruning for Multimodal Large Language Models](2026-2604.12767-clasp-class-adaptive-layer-fusion-and-dual-stage-pruning-for-multimodal-.md)**  
   実装：[✓](https://github.com/Yunkaidang/CLASP) ・ リポジトリ内被引用：0  
   CLASP（Class-適応的 層 融合 and Dual-Stage Pruning）は、画像・動画を入力するマルチモーダルLLM（MLLM）の視覚トークンを、ユーザーの質問の種類に応じて削減する方式である。
@@ -703,6 +723,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
 - **2026-03 · [ReDiPrune: Relevance-Diversity Pre-Projection Token Pruning for Efficient Multimodal LLMs](2026-2603.24680-rediprune-relevance-diversity-pre-projection-token-pruning-for-efficient.md)**  
   実装：[✓](https://github.com/UA-CVML/ReDiPrune) ・ リポジトリ内被引用：0  
   射影の前の視覚特徴の上で、質問への関連と最大最小の多様性を組み合わせた得点でトークンを貪欲に選ぶ学習なしの間引きにより、動画では保持率一五パーセントで未間引きを二・〇ポイント上回る精度を保ちながら計算量を約六分の一へ減らし、画像でも保持率一〇パーセントで最良級の精度を維持した。
+
+- **2026-03 · [MaskLoRA: Low-Rank Subspace-Induced Token Masking for Efficient and Faithful Language Models](2026-0acd4305ac8f-masklora-low-rank-subspace-induced-token-masking-for-efficient-and-faith.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  LoRAが各トークンの表現を動かした大きさを重要度の物差しにして不要なトークンを推論から外し、予測の一致を保つ学習と組み合わせることで、根拠の忠実さを保ちながら推論を高速化するトークン選択の仕組み。
 
 - **2026-03 · [ForensicZip: More Tokens are Better but Not Necessary in Forensic Vision-Language Models](2026-2603.12208-forensiczip-more-tokens-are-better-but-not-necessary-in-forensic-vision-.md)**  
   実装：[✓](https://github.com/laiyingxin2/ForensicZip) ・ リポジトリ内被引用：0  
@@ -720,6 +744,14 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
   実装：✓ ・ リポジトリ内被引用：0  
   二分木の硬いルーティングでトークンごとに1経路だけを計算するFFF層が、10億パラメータ超の言語モデルでも密な層と同等の品質を保つことと、学習中に経路が自動で枝刈りされる現象を示した大規模検証。
 
+- **2026-03 · [DepthCache: Depth-Guided Training-Free Visual Token Merging for Vision-Language-Action Model Inference](2026-2603.10469-depthcache-depth-guided-training-free-visual-token-merging-for-vision-la.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  VLA推論で深度マップを外部構造事前知識として利用し、意味・幾何境界を保護しつつ遠景ほど高率に、かつ複数フレームに分散して視覚トークンを漸進統合する訓練不要手法DepthCacheを提案し、3種VLAで成功率低下1%未満のまま最大1.28倍（実機1.33倍）の高速化を実現した。
+
+- **2026-03 · [CurveStream: Boosting Streaming Video Understanding in MLLMs via Curvature-Aware Hierarchical Visual Memory Management](2026-2603.19571-curvestream-boosting-streaming-video-understanding-in-mllms-via-curvatur.md)**  
+  実装：[✓](https://github.com/streamingvideos/CurveStream) ・ リポジトリ内被引用：0  
+  映像特徴軌跡の1次変化と2次幾何曲率から意味遷移強度を実時間測り、オンラインK-Sigma二重閾値で高解像・圧縮・破棄の3階層へ固定容量ルーティングすることでOOMを防ぎつつストリーミングMLLM精度を10%超向上するCurveStreamを提案した。
+
 - **2026-03 · [BEAVER: A Training-Free Hierarchical Prompt Compression Method via Structure-Aware Page Selection](2026-2603.19635-beaver-a-training-free-hierarchical-prompt-compression-method-via-struct.md)**  
   実装：[✓](https://cslikai.cn/BEAVER/) ・ リポジトリ内被引用：0  
   長文脈プロンプトを自然境界つきの2次元ページテンソルへ構造化し、文脈内ITF付き二経路プーリングと意味・語彙・構造事前分布を組み合わせた学習不要の選択によって、128k文脈を1.20秒（LongLLMLingua比26.4倍高速）で圧縮しつつRULER平均83.7を記録するBEAVER。
@@ -727,6 +759,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
 - **2026-03 · [Balancing Saliency and Coverage: Semantic Prominence-Aware Budgeting for Visual Token Compression in VLMs](2026-2603.14892-balancing-saliency-and-coverage-semantic-prominence-aware-budgeting-for-.md)**  
   実装：[✓](https://github.com/jayaylee/PromPrune) ・ リポジトリ内被引用：0  
   特異値のスペクトルエントロピーで画像ごとの意味の広がりを測り、固定予算を顕著さと被覆へ振り分けて二段で選ぶことで、エルラバネクスト七ビーで計算量八十八パーセント削減と入力処理二十二パーセント高速化をしながら元の精度の九十七点五パーセントを保った。
+
+- **2026-02 · [TiFRe: Text-guided Video Frame Reduction for Efficient Video Multi-modal Large Language Models](2026-2602.08861-tifre-text-guided-video-frame-reduction-for-efficient-video-multi-modal-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  質問から対象物を抽出してCLIP類似度で関連フレームだけを選び、残りのフレーム情報を類似度重み付き平均でキーフレームへ融合することで、動画入力フレームを84.4%減らしながら精度を上げる前処理フレームワークを提案した研究。
 
 - **2026-02 · [Self-Verification Dilemma: Experience-Driven Suppression of Overused Checking in LLM Reasoning](2026-2602.03485-self-verification-dilemma-experience-driven-suppression-of-overused-chec.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -748,6 +784,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
   実装：[✓](https://github.com/ZDCSlab/PETS) ・ リポジトリ内被引用：0  
   無限予算多数決との一致率を最大化する軌跡配分最適化フレームワーク PETS を提案し、クラウドソーシング帰着型のオフラインOKG配分と4サンプル事前判定によるオンライン一括配分により、GPQAで完全自己一貫性に要する軌跡数を最大75%（オフライン）・55%（オンライン）削減した。
 
+- **2026-02 · [Hierarchical Embedding Fusion for Retrieval-Augmented Code Generation](2026-2603.06593-hierarchical-embedding-fusion-for-retrieval-augmented-code-generation.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  リポジトリ全体を階層型の密ベクトルキャッシュへ事前に圧縮し、検索結果を数十個の擬似トークンで生成モデルへ渡すことで、生コード数千トークンの投入を置き換え、精度を保ちながら遅延を13〜26倍削減した研究。
+
 - **2026-02 · [EventFlash: Towards Efficient MLLMs for Event-Based Vision](2026-2602.03230-eventflash-towards-efficient-mllms-for-event-based-vision.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   イベントカメラの時空間疎性に着目し、非同期スパイク強度・意味類似度・密度重みによる適応的時間窓統合と、画素密度変調付きトークン削減を組み合わせることで、最大1,000ビン処理と12.4倍の推論高速化を実現するMLLM。
@@ -755,6 +795,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
 - **2026-02 · [DySL-VLA: Efficient Vision-Language-Action Model Inference via Dynamic-Static Layer-Skipping for Robot Manipulation](2026-2602.22896-dysl-vla-efficient-vision-language-action-model-inference-via-dynamic-st.md)**  
   実装：[✓](https://github.com/PKU-SEC-Lab/DYSL_VLA) ・ リポジトリ内被引用：0  
   DySL-VLAは、視覚言語行動モデル（Vision-Language-Action モデル; VLA）の大規模言語モデル（Large Language モデル; LLM）基盤に対し、必要な層だけを実行してロボット制御の推論遅延を削減する方式である。
+
+- **2026-02 · [Decoupled Reasoning with Implicit Fact Tokens (DRIFT): A Dual-Model Framework for Efficient Long-Context Inference](2026-2602.10021-decoupled-reasoning-with-implicit-fact-tokens-drift-a-dual-model-framewo.md)**  
+  実装：[✓](https://github.com/Lancelot-Xie/DRIFT) ・ リポジトリ内被引用：0  
+  軽量な知識モデルが長文書のチャンクをクエリ条件付きで潜在的な事実トークンへ圧縮し、大きな推論モデルは生文ではなく圧縮表現だけを読んで答えることで、32倍圧縮でもLongBench v2の精度を20.87パーセントから29.22パーセントへ上げ、256kトークン文書で平均7倍速くした二重モデルの長文脈推論。
 
 - **2026-02 · [ConsensusDrop: Fusing Visual and Cross-Modal Saliency for Efficient Vision Language Models](2026-2602.00946-consensusdrop-fusing-visual-and-cross-modal-saliency-for-efficient-visio.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -870,6 +914,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
   実装：✓ ・ リポジトリ内被引用：2  
   視覚符号器では空間軸に沿う反復統合で、言語モデル側では周波数の低域通過で視覚トークンを最終層まで段階的に消す学習不要の圧縮により、約2倍の高速化とほぼ無劣化の精度を両立した。
 
+- **2025-12 · [D2Pruner: Debiased Importance and Structural Diversity for MLLM Token Pruning](2025-2512.19443-d2pruner-debiased-importance-and-structural-diversity-for-mllm-token-pru.md)**  
+  実装：[✓](https://github.com/EvelynZhang-epiclab/D2Pruner) ・ リポジトリ内被引用：2  
+  注意の位置バイアスを差し引いて重要度を直し、空間と意味のハイブリッドグラフ上で最大独立集合を選ぶことで、視覚トークンを90パーセント削っても局所化性能の85.7パーセントを保ち、プリフィルを最大5.09倍速くした学習不要のマルチモーダルモデル向けトークン枝刈り。
+
 - **2025-09 · [HERO: Rethinking Visual Token Early Dropping in High-Resolution Large Vision-Language Models](2025-2509.13067-hero-rethinking-visual-token-early-dropping-in-high-resolution-large-vis.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   HEROは、高解像度画像を複数の局所タイルと全体サムネイルへ分割して処理するVision-Language モデル（VLM）向けに、LLMへ渡す前の視覚トークンを選別する追加学習不要の圧縮手法である。
@@ -917,6 +965,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
 - **2025-12 · [Script: Graph-Structured and Query-Conditioned Semantic Token Pruning for Multimodal Large Language Models](2025-2512.01949-script-graph-structured-and-query-conditioned-semantic-token-pruning-for.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   手法は、余弦類似度の二部グラフを用いて冗長な視覚トークンを削るグラフ構造化枝刈り（Graph-Structured Pruning; GSP）と、質問との関連性に加えて特徴の多様性を考慮する質問条件付き意味枝刈り（Query-Conditioned Semantic Pruning; QCSP）から成る。
+
+- **2025-11 · [DCP: Dual-Cue Pruning for Efficient Large Vision-Language Models](2025-77534b3e3410-dcp-dual-cue-pruning-for-efficient-large-vision-language-models.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  テキスト関連度（勾配重み付き注意）と画像構造重要度（深層自己注意）の二つの手がかりで視覚トークンを入力前に選ぶDCPは、保持率25%でも精度をほぼ維持し、LLaVA-1.5-7BでTTFTを1.97倍、NeXT-13Bで2.52倍高速化する。
 
 - **2025-11 · [Conv-Basis: A New Paradigm for Efficient Attention Inference and Gradient Computation in Transformers](2025-a7d4659aa00f-conv-basis-a-new-paradigm-for-efficient-attention-inference-and-gradient.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -981,6 +1033,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
 - **2025-11 · [Concept than Document: Context Compression via AMR-based Conceptual Entropy](2025-2511.18832-concept-than-document-context-compression-via-amr-based-conceptual-entro.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   検索文書をAMRグラフ化し、概念エントロピーとt検定で重要な概念だけを残して文脈を約50%に圧縮することで、PopQAで全バックボーンのAUCをバニラより改善した、意味構造を使うRAG文脈圧縮の研究。
+
+- **2025-11 · [AdaptMerge: Inference Time Adaptive Visual and Language-Guided Token Merging for Efficient Large Multimodal Models](2025-728f9e4d4229-adaptmerge-inference-time-adaptive-visual-and-language-guided-token-merg.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  視覚エンコーダ内では特徴の多様性、言語モデル入力段ではテキストプロンプトとの関連度を見て視覚トークンを適応的にマージするAdaptMergeを提案し、計算量約35%削減とエンドツーエンド遅延約44%改善を、既存の削減手法より高い精度で示した研究。
 
 - **2025-10 · [LiteStage: Latency-aware Layer Skipping for Multi-stage Reasoning](2025-2510.14211-litestage-latency-aware-layer-skipping-for-multi-stage-reasoning.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

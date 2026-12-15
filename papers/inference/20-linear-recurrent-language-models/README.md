@@ -32,7 +32,7 @@
 この系統は複数論文からなる明確な近傍クラスタとしてDiscoveryの昇格ゲートを通過した。単一論文だけを理由に細分化せず、上記の分類境界を維持する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（73本）
+## 自動生成の論文一覧（75本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/20-linear-recurrent-language-models/)
 
@@ -103,6 +103,10 @@
   実装：[✓](https://github.com/LUMIA-Group/Dual-Slot) ・ リポジトリ内被引用：0  
   ループ型LMのトークン内直列依存を隣接トークン間の並列潜在・予測2スロットへ組み替え、訓練時のみ2〜3回ヤコビ反復精錬するDual-Slotにより、1B密モデルでGSM8K +5.83ポイント改善とVanilla比93–96.5%の推論速度を両立した。
 
+- **2026-10 · [Dual DeltaNet: Value-Side Memory Reorganization for Linear Attention](2026-2610.38578-dual-deltanet-value-side-memory-reorganization-for-linear-attention.md)**  
+  実装：[✓](https://github.com/ReichtumQian/DualDeltaNet) ・ リポジトリ内被引用：0  
+  線形注意の固定サイズ状態に対し、キー側の値補正に加えて値の特徴からアドレスを再編成する値側デルタ則を導入し、針探し想起を大きく改善しつつデコードの演算密度も上げる両面補正の再帰モデル。
+
 - **2026-09 · [Switching Linear Attention](2026-2609.39034-switching-linear-attention.md)**  
   実装：[✓](https://github.com/lindermanlab/switching-linear-attention) ・ リポジトリ内被引用：0  
   ソフトマックス注意（softmax 注意機構）は過去の各トークンの鍵と値を保持し、現在の問い合わせとの類似度に応じて必要な値を取り出す。1.3Bモデルの単一H100上の生成ではTransformer基準に対して全体スループットが4〜5倍になる一方、より単純なゲート付きDeltaNetより推論で1.25〜1.5倍遅く、学習では約2倍遅い。
@@ -146,6 +150,10 @@
 - **2026-04 · [Optimal Decay Spectra for Linear Recurrences](2026-2604.07658-optimal-decay-spectra-for-linear-recurrences.md)**  
   実装：[✓](https://github.com/SiLifen/PoST) ・ リポジトリ内被引用：0  
   MambaやRWKV、線形注意を使う系列モデルは、過去の情報を固定次元の状態へまとめて保存することで、生成時に全トークンのキー・値キャッシュを保持する通常の注意機構より、系列長に対する状態メモリの増加を抑えられる。
+
+- **2026-04 · [MIPT-SSM: Scaling Language Models with O(1) Inference Cache via Phase Transitions](2026-2604.07716-mipt-ssm-scaling-language-models-with-o-1-inference-cache-via-phase-tran.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  学習される測定率で波の相と粒子の相を切り替える状態空間モデルにより、系列長8192でTransformerの34,651MBに対し810MBのメモリで済み、AG Newsの精度は0.905でTransformerの0.736を上回った。
 
 - **2026-03 · [Graph Signal Processing Meets Mamba2: Adaptive Filter Bank via Delta Modulation](2026-2603.22333-graph-signal-processing-meets-mamba2-adaptive-filter-bank-via-delta-modu.md)**  
   実装：[✓](https://github.com/yehjin-shin/HADES) ・ リポジトリ内被引用：0  

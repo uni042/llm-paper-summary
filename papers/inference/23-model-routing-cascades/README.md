@@ -33,7 +33,7 @@
 この系統は複数論文からなる明確な近傍クラスタとしてDiscoveryの昇格ゲートを通過した。単一論文だけを理由に細分化せず、上記の分類境界を維持する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（49本）
+## 自動生成の論文一覧（57本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/23-model-routing-cascades/)
 
@@ -72,9 +72,17 @@
 
 ### 直近12か月・未被引用（2026-01〜2026-12）
 
+- **2026-11 · [Scout Before You Route: Predicting Task Success and Token Count from a Small LLM Prefill](2026-2611.09028-scout-before-you-route-predicting-task-success-and-token-count-from-a-sm.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  凍結した小さいモデルのプリフィル活性値から候補ごとの成功確率と出力長を線形プローブで予測するルータを提案し、中央値価格付けに対して精度をそろえた支出を9データセット中8つで9.4%から33.0%削減した。
+
 - **2026-10 · [Whose Turn Is It? Context-Guided Model Routing for Stateful Agents](2026-2610.19292-whose-turn-is-it-context-guided-model-routing-for-stateful-agents.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   状態を持つエージェントのターン単位ルーティングを比較し、履歴を見ることが同じ振り分け率で成功率を3.3ポイント上げることと、切替の費用が方向で非対称であり下方の切替だけが短期間で元を取ることを示した分析研究。
+
+- **2026-10 · [TokenRouter: Uncertainty-Guided Token-Level Routing for Efficient LLM Reasoning](2026-014810a06b54-tokenrouter-uncertainty-guided-token-level-routing-for-efficient-llm-rea.md)**  
+  実装：[✓](https://github.com/sznnzs/TokenRouter) ・ リポジトリ内被引用：0  
+  小さいモデルの出力エントロピーを平滑化して難所を検出し、予算へ追従する自己較正型の閾値制御と区間持続型の介入で、トークン単位に大きいモデルへ切り替えるルーティング制御器TokenRouterの研究。大きいモデル単独の精度の99%以上を保ち、その担当トークンを最大で約6割まで減らした。
 
 - **2026-09 · [Signed Rescue Routing: Harm-Aware Cascades for Efficient LLM Inference](2026-2609.07786-signed-rescue-routing-harm-aware-cascades-for-efficient-llm-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -120,6 +128,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   424次元軽量特徴とLinUCB文脈付きバンディットに、オフライン全情報リッジ初期化とオンライン部分情報更新を統合し、RouterArenaで2位を達成した本番向けLLMルータ。
 
+- **2026-05 · [LatentRouter: Can We Choose the Right Multimodal Large Language Model Before Seeing Its Answer?](2026-2605.11301-latentrouter-can-we-choose-the-right-multimodal-large-language-model-bef.md)**  
+  実装：[✓](https://github.com/LabRAI/LatentRouter) ・ リポジトリ内被引用：0  
+  画像と質問から作るルーティングカプセルと、候補モデルの能力トークンを潜在空間で照合して各モデルの反実仮想的な品質を予測するルータで、MMR-BenchとVL-RouterBenchの性能志向と費用条件の全4条件で最良の非オラクル結果を出す。
+
 - **2026-05 · [Beyond Query Memorization: Large Language Model Routing with Query Decomposition and Historical Matching](2026-2605.25558-beyond-query-memorization-large-language-model-routing-with-query-decomp.md)**  
   実装：[✓](https://github.com/lvbotenbest/DecoR) ・ リポジトリ内被引用：0  
   入力クエリをスキル・知識・難易度の構造化能力プロファイルへ分解し、GRPO学習済み評価器を含む3段階階層ログ選別で一致する過去実行記録の性能・コストからモデルを選ぶことで、OOD汎化崩壊と再学習を回避するLLMルーティング枠組み。
@@ -136,6 +148,14 @@
   実装：✓ ・ リポジトリ内被引用：0  
   ブラックボックスLLMの応答信頼性を検証可能チェックと代理スコアのベイズ信念更新で推定し、POMDPの予算制約下アクター・クリティック制御でエスカレーションを最適化するVeroicにより、7タスクの品質対コスト比とリスク較正を改善した。
 
+- **2026-03 · [Reward-Based Online LLM Routing via NeuralUCB](2026-2603.30035-reward-based-online-llm-routing-via-neuralucb.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  選択したモデルの結果しか見えない条件で、効用予測とNeuralUCBの不確実性ボーナスによりクエリごとにLLMを選ぶオンラインルーティングを学習し、最高品質モデル常時選択の約3分の1のコストで競合する報酬を得た。
+
+- **2026-03 · [ReLope: KL-Regularized LoRA Probes for Multimodal LLM Routing](2026-2603.24787-relope-kl-regularized-lora-probes-for-multimodal-llm-routing.md)**  
+  実装：[✓](https://github.com/Spinozaaa/ReLope) ・ リポジトリ内被引用：0  
+  画像で弱まる隠れ状態の正解信号を、注意集約とKL正則化付きLoRAで作り直し、マルチモーダルモデルのルーティングAUCを標準プローブから平均4ポイント以上引き上げる。
+
 - **2026-03 · [Confidence-Calibrated Small-Large Language Model Collaboration for Cost-Efficient Reasoning](2026-2603.03752-confidence-calibrated-small-large-language-model-collaboration-for-cost-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   本論文は、小型言語モデル（SLM）にまず問題を解かせ、答えへの自己申告確信度が低いときだけ大型言語モデル（LLM）へ委譲する二段推論方式COREAを提案する。大型モデル単独との比較で、領域外の数理問題では推定費用21.5%減・正答率1.7ポイント減、非数理問題では16.8%減・正答率1.7ポイント減となった。
@@ -144,9 +164,17 @@
   実装：[✓](https://github.com/haojinw0027/Mentorcollab) ・ リポジトリ内被引用：0  
   大型推論モデルは複雑な問題を解ける反面、解答までの思考列が長く、生成トークンの費用が増える。大型モデルが出力するトークンを小型モデルへ逐次注入する従来の協調方式では、大型モデルの「考え直し」「前段階への後戻り」まで取り込んでしまい、小型モデルの簡潔さを損なう場合がある。メンター由来のトークンが最終生成列に占める割合は平均18.4%と記述される。
 
+- **2026-02 · [Confidence-Driven Multi-Scale Model Selection for Cost-Efficient Inference](2026-2602.22090-confidence-driven-multi-scale-model-selection-for-cost-efficient-inferen.md)**  
+  実装：[✓](https://github.com/NYCU-NLP-Lab/ConfDrivenInference) ・ リポジトリ内被引用：0  
+  小さいモデルの選択肢確率P(T)と隠れ状態から学習した正答可能性P(IK)で自信度を測り、不確かなクエリだけを大きいモデルへ引き上げることで、MMLUで最大モデル並みの精度を保ちながら計算量を最大で約44パーセント、GPT-4oのトークンを約60パーセント削減した多段階モデル選択の研究。
+
 - **2026-02 · [Accuracy-Delay Trade-Off in LLM Offloading via Token-Level Uncertainty](2026-2602.07958-accuracy-delay-trade-off-in-llm-offloading-via-token-level-uncertainty.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   端末SLMの先頭トークン確率マージンから測る不確実性と無線干渉・サーバー帯域分割遅延を同時に最適化し、2段階貪欲法（GOA）でマルチユーザー環境におけるLLMオフロードの精度と平均遅延を両立させる制御手法。
+
+- **2026-01 · [Conditional Performance Guarantee for Large Reasoning Models](2026-2601.22790-conditional-performance-guarantee-for-large-reasoning-models.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  推論モデルと非思考モデルの振り分け保証を全体平均から集団単位へ細かくし、集団ごとに閾値を較正するG-PACと不確かさのクラスタリングで集団を学ぶC-PACで、集団ごとの性能損失を許容範囲に収めながら思考トークンを節約する統計的枠組み。
 
 ### 2年前（2025-01〜2025-12）
 
@@ -193,6 +221,10 @@
 - **2025-09 · [From Deferral to Learning: Online In-Context Knowledge Distillation for LLM Cascades](2025-2509.22984-from-deferral-to-learning-online-in-context-knowledge-distillation-for-l.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   強モデルが解いた問題から再利用可能な解法方略を蓄え、類似クエリで弱モデルの文脈へ差し込むInter-Cascade。静的なカスケードを推論中に学ぶ仕組みへ変え、強モデル呼出しを最大48.05%削減した。
+
+- **2025-05 · [LLM-MS: A Multi-Model LLM Search Engine](2025-fa0fa1f7bd52-llm-ms-a-multi-model-llm-search-engine.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  複数のオープンLLMへトークン予算を動的に配分する検索エンジンで、埋め込み類似度の採点で有望モデルへ生成を寄せて打ち切りを行うOUAと、UCB1バンディットで配分するMABにより、単体モデルより高い応答品質を少ないトークンで得る。
 
 - **2025-04 · [Bi-directional Model Cascading with Proxy Confidence](2025-2504.19391-bi-directional-model-cascading-with-proxy-confidence.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

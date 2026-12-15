@@ -5,7 +5,7 @@ Speculative decodingで1回のtarget LLM実行から複数tokenを確定し、�
 MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexpert数や重み転送量も増えやすいため、受理されそうなdraftだけを選ぶ、必要expertを先読みする、GPU常駐expertを優先する等の研究も含める。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（551本）
+## 自動生成の論文一覧（553本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/05-speculative-decoding-moe/)
 
@@ -960,6 +960,10 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
   実装：✓ ・ リポジトリ内被引用：0  
   JSON Schemaのフィールド間関係を因子グラフと厳密な実行可能性チェックで解き、関係で確定するトークンを投機的デコーディングのドラフトとして供給することで、SGLangで検証ステップ当たり最大10.5トークンを受け入れ、負荷別に調整した投機手法より最大1.43倍速く、常に関係を満たすレコードを生成する方式。
 
+- **2026-11 · [Efficient and Robust Drafting with Multi-Token Prediction](2026-2611.25813-efficient-and-robust-drafting-with-multi-token-prediction.md)**  
+  実装：[✓](https://github.com/google-research/gemma4-mtp-drafter-domain-adaptation) ・ リポジトリ内被引用：0  
+  対象モデルの活性値とKVキャッシュを共有する単一の4層ドラフトヘッドで複数トークンを自己回帰的に予測し、プリフィルと全語彙射影の費用を削ることで、Gemma 4の31BでH100上3.14倍、スマートフォンのGPU上でE4Bが2.18倍の追加学習なし高速化を実測した複数トークン予測法。
+
 - **2026-11 · [Draft Calibration for Speculative Decoding: Accelerating LLM Serving by Matching Draft and Target Distributions](2026-2611.33111-draft-calibration-for-speculative-decoding-accelerating-llm-serving-by-m.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   ドラフトモデルが対象モデルより自信不足で分布が平たいことを実測し、ドラフト側だけの温度スケーリングという事後キャリブレーションで受理長を最大約1割、オンラインスループットを最大約22%上げた、無損失な投機的デコードの較正研究。
@@ -1367,6 +1371,10 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
 - **2026-04 · [EvoSpec: Evolving Speculative Decoding via Real-Time Vocabulary and Parameter Adaptation](2026-2605.27390-evospec-evolving-speculative-decoding-via-real-time-vocabulary-and-param.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   投機的復号は、小さな草稿モデルが先行して候補トークンを生成し、大きなターゲットモデルがまとめて検証することで自己回帰生成を高速化する。
+
+- **2026-04 · [Evolving LLMs from Next-Token Prediction to Multi-Token Prediction via Self-Distillation](2026-077aa1e5b2da-evolving-llms-from-next-token-prediction-to-multi-token-prediction-via-s.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  対象モデルを凍結し、その出力分布を1トークンずらして教師にする自己蒸留で軽量なマルチトークン予測モジュールを後付け学習する方式。Qwen3-8Bで受理長が従来のラベル学習の2.35から2.52へ上がり、学習量は対象モデルの事前学習の450分の1で済む。
 
 - **2026-04 · [Breaking the Autoregressive Chain: Hyper-Parallel Decoding for Efficient LLM-Based Attribute Value Extraction](2026-2604.26209-breaking-the-autoregressive-chain-hyper-parallel-decoding-for-efficient-.md)**  
   実装：[✓](https://github.com/networkslab/HPD) ・ リポジトリ内被引用：0  

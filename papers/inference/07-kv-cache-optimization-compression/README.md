@@ -16,7 +16,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 方向は異なるが、いずれも**KV cacheがdecode時のmemory容量やmemory bandwidthのボトルネックになることを直接緩和する**研究として扱う。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（825本）
+## 自動生成の論文一覧（827本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/07-kv-cache-optimization-compression/)
 
@@ -624,6 +624,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2026-04 · [Retrospective Sparse Attention for Efficient Long-Context Generation](2026-2508.09001-retrospective-sparse-attention-for-efficient-long-context-generation.md)**  
   実装：[✓](https://github.com/csh3695/RetroAttention) ・ リポジトリ内被引用：2  
   arXiv:2508.09001の2026年5月20日改訂版（v2）を一次資料とし、本文・表・付録の実験条件を確認した。目的は、長い入力を一度読むプリフィルだけでなく、数千トークンに及ぶ生成の途中で疎な注意計算の近似誤差が蓄積する問題を軽減することにある。提案名はRetrospective Sparse 注意機構、実装名はRetroAttentionである。
+
+- **2026-03 · [QCFuse: Query-Centric Cache Fusion for Efficient RAG Inference](2026-2604.08585-qcfuse-query-centric-cache-fusion-for-efficient-rag-inference.md)**  
+  実装：[✓](https://github.com/uYanJX/QCFuse-Demo) ・ リポジトリ内被引用：2  
+  チャンク要約アンカーで文脈を持たせたクエリと重要層1層の注意分析で再計算トークンを選び、KVキャッシュ融合をパイプライン化することで、全計算比で最大2倍のTTFT高速化と同等精度での40%の遅延削減を得たRAG推論システム。
 
 - **2026-03 · [Ouroboros: Wafer-Scale SRAM CIM with Token-Grained Pipelining for Large Language Model Inference](2026-2603.02737-ouroboros-wafer-scale-sram-cim-with-token-grained-pipelining-for-large-l.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
@@ -1434,6 +1438,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2026-11 · [CarrierKV: An Edge LLM Accelerator with Positional Carrier Decomposition for Low-Bit KV Cache](2026-2611.26857-carrierkv-an-edge-llm-accelerator-with-positional-carrier-decomposition-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   キーのエネルギーの大半を占める位置依存成分を回転位置埋め込みの前で取り除き、内容残差だけを4ビットで保存して、取り除いた成分のスコア寄与は位置から再生成することで、NVFP4と同じ容量のまま低ビットKVキャッシュの精度損失をほぼ消すエッジ向けアクセラレータ。
+
+- **2026-11 · [CanopyKV: Remember beyond the Crop for Fast Active Visual Reasoning](2026-2611.24373-canopykv-remember-beyond-the-crop-for-fast-active-visual-reasoning.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  能動的な視覚推論で、切り出しの親子関係から新しい視野で置き換わらない補完証拠を残し、履歴を固定して継続状態を守ることで、全量保持の約4分の1のKVキャッシュで正解率と課題完了速度をともに改善した学習不要のKV圧縮方式。
 
 - **2026-11 · [Can KV Cache Be Reused Across Model Updates? A DeepSeek-V4-Flash Case Study](2026-2611.14051-can-kv-cache-be-reused-across-model-updates-a-deepseek-v4-flash-case-stu.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

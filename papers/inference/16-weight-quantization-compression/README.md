@@ -25,7 +25,7 @@
 - [08-edge-on-device-llm-systems](../08-edge-on-device-llm-systems/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（448本）
+## 自動生成の論文一覧（452本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/16-weight-quantization-compression/)
 
@@ -447,6 +447,10 @@
 - **2026-10 · [Integer-Exact Microscaling: Running MXFP4 Language Models on INT8 Matrix Units](2026-2611.00486-integer-exact-microscaling-running-mxfp4-language-models-on-int8-matrix-.md)**  
   実装：[✓](https://github.com/shinyoungkang1/mxfp4-int8-m5) ・ リポジトリ内被引用：0  
   行内の区画指数の広がりが三以内なら標準の四ビット重み行を一つの整数ベクトルへ厳密に畳めることを示し、実在の重みのほぼ全行が既に満たすこの条件で整数行列装置の入力処理を一・一倍から一・七四倍速くし、整数倍率へ緩めた新形式では千二百五十億モデルで数学課題の正解率百分の九十四・八を得たと報告した。
+
+- **2026-10 · [GateTrim: Adaptive-Rank Quantization for Large Language Models](2026-2611.00654-gatetrim-adaptive-rank-quantization-for-large-language-models.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  ゲート学習と共有閾値で低ランク枝の保持ランクを行列ごとに自動決定し、選択後に再構成するW4A8量子化の手順。閾値0.7では保持ランクが最大67.89%減ってもパープレキシティは最大5.17%改善したが、保存量の削減は1.50〜4.25%にとどまり、実行はQDQ模擬で高速化の実測はない。
 
 - **2026-10 · [Fractional Power-of-Two Quantization for Efficient and Effective Multiplier-Free LLM Inference](2026-2610.21257-fractional-power-of-two-quantization-for-efficient-and-effective-multipl.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1198,6 +1202,10 @@
   実装：[✓](https://github.com/TokuyuSou/ULB-SAPR) ・ リポジトリ内被引用：1  
   CaoとArefは、事前学習済み大規模言語モデルの重みを2ビットへ圧縮するとき、既存のApiQが残す精度劣化を、小規模な部分再学習だけで軽減する手法を提案した。LLaMA-2-7Bのゼロショット常識推論5課題平均は、全精度64.85%、ApiQ 55.91%に対して、提案法の最良設定で56.88%となる。
 
+- **2025-04 · [Efficient One-shot Compression via Low-Rank Local Feature Distillation](2025-e959a2a72242-efficient-one-shot-compression-via-low-rank-local-feature-distillation.md)**  
+  実装：[✓](https://github.com/yaya-sy/lillama) ・ リポジトリ内被引用：1  
+  対象層の活性値をSVD初期化した低ランク重みで局所蒸留するワンショット圧縮Lillamaは、教師＋生徒の統合損失と局所勾配更新で収束を速め、Mixtral-8x7Bを単一A100で数分・性能95%以上保持で圧縮し、Phi-2は1,300万トークンで40%圧縮できる。
+
 - **2025-03 · [Universality of Layer-Level Entropy-Weighted Quantization Beyond Model Architecture and Size](2025-2503.04704-universality-of-layer-level-entropy-weighted-quantization-beyond-model-a.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   LLMを一律4bitに量子化すると、容量は大幅に減るが、精度に敏感な層も同じビット幅へ押し込まれる。原著は1.6B〜70B級の複数モデルを対象に、MMLUで元モデルから概ね0.5%以内の精度差を目標とし、最大18%のメモリ削減を報告する。
@@ -1213,6 +1221,14 @@
 - **2025-12 · [Rethinking Output Alignment For 1-bit Post-Training Quantization of Large Language Models](2025-2512.21651-rethinking-output-alignment-for-1-bit-post-training-quantization-of-larg.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   大規模言語モデル（Large Language モデル; LLM）を事後量子化（Post-学習 量子化; PTQ）で1ビットへ圧縮すると、重みをほぼ±1に制限するため、4ビットなどの量子化より精度劣化が大きい。
+
+- **2025-12 · [Low-Rank Prehab: Preparing Neural Networks for SVD Compression](2025-2512.01980-low-rank-prehab-preparing-neural-networks-for-svd-compression.md)**  
+  実装：[✓](https://github.com/niqretnuh/PREHAB-SVD) ・ リポジトリ内被引用：0  
+  SVD圧縮の前に、活性値で白化した重みの安定ランクを下げる短い事前微調整を挟み、重みを低ランク向きに整えてから切り捨てることで、LLaMA-7Bの圧縮率60%でパープレキシティをSVD-LLM比29.8%削減した圧縮前処理。
+
+- **2025-12 · [Hierarchical Sparse Plus Low Rank Compression of LLM](2025-2601.07839-hierarchical-sparse-plus-low-rank-compression-of-llm.md)**  
+  実装：[✓](https://github.com/misterpawan/hi-solo-llm) ・ リポジトリ内被引用：0  
+  大きな重みをスパースに取り出し、残差をRCM順序付けしてから対角は密・非対角は低ランクという階層因数分解（HSS）で近似する重み圧縮sHSSを提案し、LLaMA-7Bの注意射影で保存量最大1.7倍削減とスパース＋SVD系より良いパープレキシティを示す。
 
 - **2025-12 · [Efficient LLM Deployment in Consumer Electronics Applications via Resource-Aware and Salience-Guided Quantization](2025-38c6f5463687-efficient-llm-deployment-in-consumer-electronics-applications-via-resour.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
