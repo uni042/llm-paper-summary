@@ -5,7 +5,7 @@
 MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり、この系統では主にTransformer本体の実行深度や処理対象tokenを動的に変える。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（351本）
+## 自動生成の論文一覧（354本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/04-conditional-computation/)
 
@@ -340,6 +340,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
   実装：[✓](https://github.com/JiaqiLi404/TEC.git) ・ リポジトリ内被引用：0  
   捨てる視覚トークンの証拠を、保持トークンへの折り畳み（CoverFold）とタイムスタンプへの注意経由の転送（TEC）で残す、学習不要のストリーミング動画トークン圧縮。保持率12.5%で未圧縮精度の94.7%を回復し、1時間のストリームを14.44GiBで処理する。
 
+- **2026-11 · [Exploiting Biases in Attention for Transformers](2026-2611.04657-exploiting-biases-in-attention-for-transformers.md)**  
+  実装：[✓](https://github.com/EIDOSLAB/AttentionWithBias) ・ リポジトリ内被引用：0  
+  注意マップの列の偏りを、学習される入力依存バイアスとして明示し、キーと値を作る前に低重要度の列を枝刈りすることで、DeiT-Sの遅延を92.05msから63.08msへ減らし精度低下を1.28ポイントに抑えた。
+
 - **2026-11 · [DiFiT: Distribution-Fidelity-guided Visual Token Pruning for Multimodal Large Language Models](2026-2611.15069-difit-distribution-fidelity-guided-visual-token-pruning-for-multimodal-l.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   枝刈りで答えが変わらなくても応答確率がずれる予測ドリフトを定量化し、全トークン版の応答分布に合わせる蒸留と複数予算のマスク学習で選択器だけを学習することで、視覚トークン10パーセント保持でも平均性能89.36パーセント保持とサンプリング反転の30.3パーセント削減を示した視覚トークン枝刈り。
@@ -615,6 +619,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
 - **2026-07 · [Omni-Prune: Query-Aware Unified Token Pruning for Efficient Omnimodal Large Language Models](2026-2607.23445-omni-prune-query-aware-unified-token-pruning-for-efficient-omnimodal-lar.md)**  
   実装：[✓](https://github.com/kimberlyii/Omni-Prune) ・ リポジトリ内被引用：0  
   音声の顕著さで時間窓を切り、エンコーダ注意と質問への関連度で音声と映像を統一採点し、対応ペアを一緒に残して代表トークンで補う学習不要の枝刈りで、全トークン性能の99パーセント台を保ちながらプリフィルを最大3.25倍速くする。
+
+- **2026-07 · [MoPrune: Scene-Guided Motion-Aware Token Pruning for Efficient Video Large Language Models](2026-baa8c94320d2-moprune-scene-guided-motion-aware-token-pruning-for-efficient-video-larg.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  動画が長くなるほど、また解像度が上がるほど視覚トークン数が入力長を支配し、アテンションの計算量は系列長の二乗で増えるため、計算量とメモリ消費の双方が膨らむ。冗長な視覚トークンを推論前に落とす枝刈りは有力な対策だが、既存手法の多くはトークンの重要度や類似度を基準に、全フレームへ一様な圧縮率を適用する。
 
 - **2026-07 · [GOTS: Greedy Orthogonal Token Selection for High-Resolution Vision-Language Models](2026-2607.23913-gots-greedy-orthogonal-token-selection-for-high-resolution-vision-langua.md)**  
   実装：[✓](https://github.com/newLLing/GOTS) ・ リポジトリ内被引用：0  
@@ -1109,6 +1117,10 @@ MoEのexpert数を変えるAdaptive Expert Computationとは対象が異なり�
 - **2025-05 · [Sparsified State-Space Models are Efficient Highway Networks](2025-2505.20698-sparsified-state-space-models-are-efficient-highway-networks.md)**  
   実装：[✓](https://github.com/woominsong/Simba) ・ リポジトリ内被引用：0  
   Simbaは、Mambaなどの状態空間モデル（SSM）で、入力系列のトークンを層が深くなるほど段階的に間引く推論時の疎化手法である。付録の8枚のRTX2080 Ti上のPyTorch実装では、Mamba-2.8Bの入力長3Kの推論時間5.819秒に対しSimbaは3.217秒で、約1.81倍の高速化である。
+
+- **2025-04 · [One Jump Is All You Need: Short-Cutting Transformers for Early Exit Prediction with One Jump to Fit All Exit Levels](2025-2504.13984-one-jump-is-all-you-need-short-cutting-transformers-for-early-exit-predi.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  早期終了用の低ランクショートカットをレベルごとに持つのをやめ、符号付き感度コサイン類似度が最大の単一ジャンプを全レベルで共用する方式。パラメータを32倍から48倍減らしても、完全な多段方式の精度にほぼ一致し、任意選択や共同学習より安定する。
 
 - **2025-04 · [DYNAMAX: Dynamic computing for Transformers and Mamba based architectures](2025-2504.20922-dynamax-dynamic-computing-for-transformers-and-mamba-based-architectures.md)**  
   実装：[✓](https://github.com/Xigm/DYNAMAX) ・ リポジトリ内被引用：0  

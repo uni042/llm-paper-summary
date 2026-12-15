@@ -28,7 +28,7 @@
 この系統は複数論文からなる明確な近傍クラスタとしてDiscoveryの昇格ゲートを通過した。単一論文だけを理由に細分化せず、上記の分類境界を維持する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（102本）
+## 自動生成の論文一覧（103本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/21-static-structured-pruning/)
 
@@ -252,6 +252,10 @@
 - **2025-12 · [Data-Free Pruning of Self-Attention Layers in LLMs](2025-2512.20636-data-free-pruning-of-self-attention-layers-in-llms.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   深い注意層が自らの更新を消すという抑制仮説に基づき、クエリとキー重みの結合の強さだけで注意層を順位付けて外す、データ不要で1秒未満に終わる深さ方向の枝刈り。
+
+- **2025-11 · [GAP: a Global Adaptive Pruning Method for Large Language Models](2025-f01e375eb12d-gap-a-global-adaptive-pruning-method-for-large-language-models.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  LLMの配備コストを下げる構造化プルーニング（チャネルや層などの構造単位ごとの除去）は、ハードウェアに素直に効く圧縮手法だが、既存手法の多くは全層に一様な圧縮率を適用する。
 
 - **2025-10 · [The Structural Scalpel: Automated Contiguous Layer Pruning for Large Language Models](2025-2510.23652-the-structural-scalpel-automated-contiguous-layer-pruning-for-large-lang.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

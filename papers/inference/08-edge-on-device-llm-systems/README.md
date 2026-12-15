@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（211本）
+## 自動生成の論文一覧（212本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -153,6 +153,10 @@
 - **2026-12 · [Optimizing LLM Inference on Heterogeneous Edge SoCs with Operator-Level Controls](2026-2612.05714-optimizing-llm-inference-on-heterogeneous-edge-socs-with-operator-level-.md)**  
   実装：[✓](https://anonymous.4open.science/r/llamacppAEE3/) ・ リポジトリ内被引用：0  
   エッジSoC上のCPU・NPU混載LLM推論において、行列積の形状別実測と活性化バッファ共有を含むメモリ制約下のILP／ナップサック配置最適化により、全18条件でプリフィル・デコードを高速化する手法（DATE 2027）。
+
+- **2026-12 · [MORE-MoE: Memory-Optimized Route Expansion for Collaborative MoE Inference at the Edge](2026-2612.20491-more-moe-memory-optimized-route-expansion-for-collaborative-moe-inferenc.md)**  
+  実装：[✓](https://github.com/Lauchlan-Pan/MORE-MoE) ・ リポジトリ内被引用：0  
+  基盤となるOD-MoEは、本体モデルの量子化した複製であるシャドウモデルを別ノードで先行実行し、シャドウのルーティング決定から本体が必要とする専門家を予測して先読みする枠組みを持つ。
 
 - **2026-12 · [LOON: Efficient Self-Speculative Decoding for Looped Language Models on Mobile NPUs](2026-2612.05572-loon-efficient-self-speculative-decoding-for-looped-language-models-on-m.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

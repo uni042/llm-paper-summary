@@ -25,7 +25,7 @@
 - [08-edge-on-device-llm-systems](../08-edge-on-device-llm-systems/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（455本）
+## 自動生成の論文一覧（456本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/16-weight-quantization-compression/)
 
@@ -1062,6 +1062,10 @@
   実装：[✓](https://github.com/Axel-gu/DenoiseRotator) ・ リポジトリ内被引用：4  
   DenoiseRotatorは、大規模言語モデル（LLM）の枝刈り（枝刈り）を行う前に、どの重みが重要かという分布自体を変える方式である。推論時の速度も重要で、A100上のLLaMA3-8B単層では、密行列5.80ms、回転なし2:4疎行列4.37ms、回転を含む2:4疎行列4.69msだった。
 
+- **2025-12 · [OptRot: Mitigating Weight Outliers via Data-Free Rotations for Post-Training Quantization](2025-2512.24124-optrot-mitigating-weight-outliers-via-data-free-rotations-for-post-train.md)**  
+  実装：✓ ・ リポジトリ内被引用：3  
+  GPTQによる低ビット重み量子化では、極端に大きい重みが量子化スケールを押し広げ、通常の重みの再現精度を損なう。
+
 - **2025-12 · [Fairy2i: Training Complex LLMs from Real LLMs with All Parameters in {±1, ±i}](2025-2512.02901-fairy2i-training-complex-llms-from-real-llms-with-all-parameters-in-1-i.md)**  
   実装：[✓](https://github.com/PKULab1806/Fairy2i-W2) ・ リポジトリ内被引用：3  
   Fairy2iは、通常の実数値で学習済みのTransformerを、量子化前の出力を変えずに複素数の広義線形（widely-linear）表現へ変換する。実効2ビットのFairy2i-W2はC4検証集合の困惑度（Perplexity; PPL）7.85、ARC-Easyなど五つのゼロショット課題平均62.00%を示した。
@@ -1089,10 +1093,6 @@
 - **2025-12 · [SkipCat: Rank-Maximized Low-Rank Compression of Large Language Models via Shared Projection and Block Skipping](2025-2512.13494-skipcat-rank-maximized-low-rank-compression-of-large-language-models-via.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   同一入力の行列で低ランク射影を共有し、射影の先頭ブロックを再構成側へ吸収して省略することで、同じ圧縮率で保持できる有効ランクを増やし、学習なし低ランク圧縮の精度低下を既存法の半分以下に抑えた。
-
-- **2025-12 · [OptRot: Mitigating Weight Outliers via Data-Free Rotations for Post-Training Quantization](2025-2512.24124-optrot-mitigating-weight-outliers-via-data-free-rotations-for-post-train.md)**  
-  実装：✓ ・ リポジトリ内被引用：2  
-  GPTQによる低ビット重み量子化では、極端に大きい重みが量子化スケールを押し広げ、通常の重みの再現精度を損なう。
 
 - **2025-12 · [More Than Bits: Multi-Envelope Double Binary Factorization for Extreme Quantization](2025-2512.24545-more-than-bits-multi-envelope-double-binary-factorization-for-extreme-qu.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
@@ -1639,6 +1639,10 @@
 - **2024-07 · [SmartQuant: CXL-based AI Model Store in Support of Runtime Configurable Weight Quantization](2024-2407.15866-smartquant-cxl-based-ai-model-store-in-support-of-runtime-configurable-w.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   CXLメモリコントローラ側で重み量子化の形式変換を行うモデルストアSmartQuant。重みをビットプレーン単位に分解して配置し、必要なビットだけを読んで低精度の重みを構成することで、ロード遅延とDRAMアクセスエネルギーを精度低下に比例して下げられるようにした。論理メモリ空間の膨張により、CXL.memへ新規コマンドを足さずにホストが形式を指定できる。
+
+- **2024-06 · [TRAWL: Tensor Reduced and Approximated Weights for Large Language Models](2024-2406.17261-trawl-tensor-reduced-and-approximated-weights-for-large-language-models.md)**  
+  実装：[✓](https://github.com/) ・ リポジトリ内被引用：0  
+  複数の重み行列をテンソルとして積み重ね、CP分解／Tucker分解でまとめて低ランク近似する学習後圧縮TRAWL。単一行列の分解では捉えられない行列間の構造を使ってノイズを除去し、追加学習なしで正解率を最大で約16ポイント改善した。ただし効果は層ごとの分解と最終層側のFC行列に集中し、全層一括では逆効果になる。推論速度やメモリの実測はない。
 
 - **2024-05 · [On the Way to Lossless Compression of Language Transformers: Exploring Cross-Domain Properties of Quantization](2024-ce454f0d0a1b-on-the-way-to-lossless-compression-of-language-transformers-exploring-cr.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

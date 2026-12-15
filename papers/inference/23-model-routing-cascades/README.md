@@ -33,7 +33,7 @@
 この系統は複数論文からなる明確な近傍クラスタとしてDiscoveryの昇格ゲートを通過した。単一論文だけを理由に細分化せず、上記の分類境界を維持する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（58本）
+## 自動生成の論文一覧（59本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/23-model-routing-cascades/)
 
@@ -151,6 +151,10 @@
 - **2026-04 · [Belief-Guided Inference Control for Large Language Model Services via Verifiable Observations](2026-2604.27536-belief-guided-inference-control-for-large-language-model-services-via-ve.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   ブラックボックスLLMの応答信頼性を検証可能チェックと代理スコアのベイズ信念更新で推定し、POMDPの予算制約下アクター・クリティック制御でエスカレーションを最適化するVeroicにより、7タスクの品質対コスト比とリスク較正を改善した。
+
+- **2026-03 · [SEMIROUTER: Sparse-Data Enhanced Routing for Adaptive Multi-LLM System](2026-4a7e96134b89-semirouter-sparse-data-enhanced-routing-for-adaptive-multi-llm-system.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  本手法は、ルータを「アンカーモデル用に完全データで学習して凍結するバックボーン」と「新規モデル用に疎なデータだけで学習する小さなアダプタ（Rアダプタ）」に分けることで、この2つを同時に解く。Rアダプタの学習可能パラメータは変種により2.07M〜2.53Mで、バックボーン全体（109.6M）の約2%しかない。
 
 - **2026-03 · [Reward-Based Online LLM Routing via NeuralUCB](2026-2603.30035-reward-based-online-llm-routing-via-neuralucb.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
