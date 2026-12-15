@@ -1,7 +1,7 @@
 # Scheduled worker :00 worklist
 
 Worker: `scheduled-chat-00`  
-Generated: `2026-12-15T12:41:54+00:00`
+Generated: `2026-12-15T12:55:43+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -27,8 +27,8 @@ ready総数: **21** / 未claim総数: **21** / このworker向け: **7**
 
 ## リスト入り判定待ち Discovery候補
 
-未判定総数: **97103** / このworker向け: **500**
-事前選別: **quarantine** / 暫定隔離 **27050** / 監査再投入 **0** / 機械規則適用後 **93403** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
+未判定総数: **97119** / このworker向け: **500**
+事前選別: **quarantine** / 暫定隔離 **27054** / 監査再投入 **0** / 機械規則適用後 **93419** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
 
 | # | priority | 系統内引用最多 | 系統内引用合計 | identity | title | published | venue | 全被引用 | 参照関係 | 系統候補 | source |
 |---:|---:|---:|---:|---|---|---|---|---:|---:|---|---|
@@ -395,7 +395,7 @@ ready総数: **21** / 未claim総数: **21** / このworker向け: **7**
 | 361 | 1137 | 1 | 1 | SemanticScholar:30dcc0e191a376fea0e7a46f94c53872c029efc9 | Pyraformer: Low-Complexity Pyramidal Attention for Long-Range Time Series Modeling and Forecasting | 2022 | International Conference on Learning Representations | 1127 | 1 |  | [source](https://www.semanticscholar.org/paper/30dcc0e191a376fea0e7a46f94c53872c029efc9) |
 | 362 | 171 | 1 | 1 | SemanticScholar:2eace6acf43e28cc19876b9983d1c64c54c14c1d | SHEPHERD: Serving DNNs in the Wild | 2023 | Symposium on Networked Systems Design and Implementation | 161 | 1 |  | [source](https://www.semanticscholar.org/paper/2eace6acf43e28cc19876b9983d1c64c54c14c1d) |
 | 363 | 114 | 1 | 1 | DOI:10.1016/j.gmod.2026.101331 | MagicGeo: Training-free text-guided geometric diagram generation | 2026-06-01 | Graphical Models | 14 | 1 |  | [source](https://doi.org/10.1016/j.gmod.2026.101331) |
-| 364 | 108 | 1 | 1 | DOI:10.1038/s41563-026-02600-y | Strategies of high-accuracy memristor-based analogue computing in memory for artificial intelligence | 2026-05-11 | Nature Materials | 8 | 1 |  | [source](https://doi.org/10.1038/s41563-026-02600-y) |
+| 364 | 108 | 1 | 1 | SemanticScholar:b5b2dad83e10c335e4c079e69b7a11fb79cc10b1 | KungFu: Making Training in Distributed Machine Learning Adaptive | 2020 | USENIX Symposium on Operating Systems Design and Implementation | 98 | 1 |  | [source](https://www.semanticscholar.org/paper/b5b2dad83e10c335e4c079e69b7a11fb79cc10b1) |
 | 365 | 106 | 1 | 1 | DOI:10.1016/j.engappai.2025.113010 | A camera-light detection and ranging sensor online extrinsic calibration network based on mamba-like linear attention mechanism for unstructured off-road environments | 2026-01-01 | Engineering applications of artificial intelligence | 6 | 1 | state space models / selective SSM / recurrent inference / hardware-aware sequence modeling | [source](https://doi.org/10.1016/j.engappai.2025.113010) |
 | 366 | 105 | 1 | 1 | arXiv:2605.23381 | VDE: Training-Free Accelerating Rectified Flow Model via Velocity Decomposition and Estimation | 2026-05-22 | Computer Vision and Pattern Recognition | 5 | 1 |  | [source](https://arxiv.org/abs/2605.23381) |
 | 367 | 104 | 1 | 1 | DOI:10.1016/j.knosys.2026.115425 | FedERFT: Improving federated learning through feature-enriched regularization and post-aggregation fine-tuning | 2026-01-01 | Knowledge-Based Systems | 4 | 1 | state space models / selective SSM / recurrent inference / hardware-aware sequence modeling | [source](https://doi.org/10.1016/j.knosys.2026.115425) |

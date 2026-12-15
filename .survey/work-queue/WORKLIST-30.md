@@ -1,7 +1,7 @@
 # Scheduled worker :30 worklist
 
 Worker: `scheduled-chat-30`  
-Generated: `2026-12-15T12:41:54+00:00`
+Generated: `2026-12-15T12:55:43+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -27,8 +27,8 @@ ready総数: **21** / 未claim総数: **21** / このworker向け: **7**
 
 ## リスト入り判定待ち Discovery候補
 
-未判定総数: **97103** / このworker向け: **500**
-事前選別: **quarantine** / 暫定隔離 **27050** / 監査再投入 **0** / 機械規則適用後 **93403** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
+未判定総数: **97119** / このworker向け: **500**
+事前選別: **quarantine** / 暫定隔離 **27054** / 監査再投入 **0** / 機械規則適用後 **93419** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
 
 | # | priority | 系統内引用最多 | 系統内引用合計 | identity | title | published | venue | 全被引用 | 参照関係 | 系統候補 | source |
 |---:|---:|---:|---:|---|---|---|---|---:|---:|---|---|
@@ -394,8 +394,8 @@ ready総数: **21** / 未claim総数: **21** / このworker向け: **7**
 | 360 | 0 | 1 | 1 | SemanticScholar:ff1a6276809ff612180acaf80e9a82ea78034e4d | Master Computer Science Opinionated content summarization with Transformer architectures |  |  | 0 | 1 |  | [source](https://www.semanticscholar.org/paper/ff1a6276809ff612180acaf80e9a82ea78034e4d) |
 | 361 | 1081 | 1 | 1 | SemanticScholar:82a262a2034b349abaa720c7f8229a0ef19e87cd | RLlib: Abstractions for Distributed Reinforcement Learning | 2017-12-26 | International Conference on Machine Learning | 1071 | 1 |  | [source](https://www.semanticscholar.org/paper/82a262a2034b349abaa720c7f8229a0ef19e87cd) |
 | 362 | 137 | 1 | 1 | SemanticScholar:b12ccd118974839db290f15c989649b2b5188636 | Layer-Wise Coordination between Encoder and Decoder for Neural Machine Translation | 2018 | Neural Information Processing Systems | 127 | 1 |  | [source](https://www.semanticscholar.org/paper/b12ccd118974839db290f15c989649b2b5188636) |
-| 363 | 109 | 1 | 1 | DOI:10.1016/j.ast.2026.112040 | A Physics-Informed Graph Attention Network with Sparse Temporal Block Selection for Aircraft Hydraulic System Fault Diagnosis | 2026-02-01 | Aerospace Science and Technology | 9 | 1 | inference-systems | [source](https://doi.org/10.1016/j.ast.2026.112040) |
-| 364 | 108 | 1 | 1 | SemanticScholar:b5b2dad83e10c335e4c079e69b7a11fb79cc10b1 | KungFu: Making Training in Distributed Machine Learning Adaptive | 2020 | USENIX Symposium on Operating Systems Design and Implementation | 98 | 1 |  | [source](https://www.semanticscholar.org/paper/b5b2dad83e10c335e4c079e69b7a11fb79cc10b1) |
+| 363 | 108 | 1 | 1 | DOI:10.1007/s13042-026-03198-y | MWHAN: Mixed-weighted multi-head attention network for context-aware attribute-based session recommendation | 2026-06-26 | International Journal of Machine Learning and Cybernetics | 8 | 1 |  | [source](https://doi.org/10.1007/s13042-026-03198-y) |
+| 364 | 107 | 1 | 1 | DOI:10.1016/j.knosys.2025.114976 | Causal reasoning meets heuristic strategies: enhancing RAG through fine-tuning and knowledge interaction | 2026-01-01 | Knowledge-Based Systems | 7 | 1 |  | [source](https://doi.org/10.1016/j.knosys.2025.114976) |
 | 365 | 105 | 1 | 1 | DOI:10.1109/IPDPS65963.2026.00022 | SLEEK: Compressing Memory Copies for Floating-Point Data on GPUs | 2026-05-25 | IEEE International Parallel and Distributed Processing Symposium | 5 | 1 | Training Offload / Memory Systems | [source](https://doi.org/10.1109/IPDPS65963.2026.00022) |
 | 366 | 104 | 1 | 1 | DOI:10.1016/j.aquaculture.2026.743930 | A full-cycle diseased largemouth bass (Micropterus salmoides) diagnosis and treatment method integrating improved YOLOv12n and model pruning: From disease warning to medication | 2026-03-01 | Aquaculture | 4 | 1 | 21-static-structured-pruning | [source](https://doi.org/10.1016/j.aquaculture.2026.743930) |
 | 367 | 104 | 1 | 1 | DOI:10.1016/j.sigpro.2026.110535 | Spatio-temporal deep kernel Gaussian process for state prediction with time series measurements | 2026-02-01 | Signal Processing | 4 | 1 | PyTorch 2 torch.compileの設計と評価を報告する論文。 | [source](https://doi.org/10.1016/j.sigpro.2026.110535) |

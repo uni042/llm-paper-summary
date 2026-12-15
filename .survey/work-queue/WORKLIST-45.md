@@ -1,7 +1,7 @@
 # Scheduled worker :45 worklist
 
 Worker: `scheduled-chat-45`  
-Generated: `2026-12-15T12:41:54+00:00`
+Generated: `2026-12-15T12:55:43+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -27,8 +27,8 @@ ready総数: **21** / 未claim総数: **21** / このworker向け: **7**
 
 ## リスト入り判定待ち Discovery候補
 
-未判定総数: **97103** / このworker向け: **500**
-事前選別: **quarantine** / 暫定隔離 **27050** / 監査再投入 **0** / 機械規則適用後 **93403** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
+未判定総数: **97119** / このworker向け: **500**
+事前選別: **quarantine** / 暫定隔離 **27054** / 監査再投入 **0** / 機械規則適用後 **93419** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
 
 | # | priority | 系統内引用最多 | 系統内引用合計 | identity | title | published | venue | 全被引用 | 参照関係 | 系統候補 | source |
 |---:|---:|---:|---:|---|---|---|---|---:|---:|---|---|
@@ -394,8 +394,8 @@ ready総数: **21** / 未claim総数: **21** / このworker向け: **7**
 | 360 | 0 | 1 | 1 | SemanticScholar:ff764203deca11c2f8e6798742c4b8cf33e0109e | Improving Language Model Robustness in the Few-Shot Setting | 2022 |  | 0 | 1 |  | [source](https://www.semanticscholar.org/paper/ff764203deca11c2f8e6798742c4b8cf33e0109e) |
 | 361 | 190 | 1 | 1 | SemanticScholar:ad45b1291067120bf9e55ac7424eb627e0aab149 | Training RNNs as Fast as CNNs | 2017-09-08 | Conference on Empirical Methods in Natural Language Processing | 180 | 1 |  | [source](https://www.semanticscholar.org/paper/ad45b1291067120bf9e55ac7424eb627e0aab149) |
 | 362 | 126 | 1 | 1 | SemanticScholar:8f4e626c2783b0fada28d206c3584ed6674ba53f | Beware of Fragmentation: Scheduling GPU-Sharing Workloads with Fragmentation Gradient Descent | 2023 | USENIX Annual Technical Conference | 116 | 1 |  | [source](https://www.semanticscholar.org/paper/8f4e626c2783b0fada28d206c3584ed6674ba53f) |
-| 363 | 108 | 1 | 1 | DOI:10.1007/s13042-026-03198-y | MWHAN: Mixed-weighted multi-head attention network for context-aware attribute-based session recommendation | 2026-06-26 | International Journal of Machine Learning and Cybernetics | 8 | 1 |  | [source](https://doi.org/10.1007/s13042-026-03198-y) |
-| 364 | 107 | 1 | 1 | DOI:10.1016/j.knosys.2025.114976 | Causal reasoning meets heuristic strategies: enhancing RAG through fine-tuning and knowledge interaction | 2026-01-01 | Knowledge-Based Systems | 7 | 1 |  | [source](https://doi.org/10.1016/j.knosys.2025.114976) |
+| 363 | 108 | 1 | 1 | DOI:10.1038/s41563-026-02600-y | Strategies of high-accuracy memristor-based analogue computing in memory for artificial intelligence | 2026-05-11 | Nature Materials | 8 | 1 |  | [source](https://doi.org/10.1038/s41563-026-02600-y) |
+| 364 | 106 | 1 | 1 | DOI:10.1016/j.ast.2026.112040 | A Physics-Informed Graph Attention Network with Sparse Temporal Block Selection for Aircraft Hydraulic System Fault Diagnosis | 2026-02-01 | Aerospace Science and Technology | 6 | 1 | inference-systems | [source](https://doi.org/10.1016/j.ast.2026.112040) |
 | 365 | 105 | 1 | 1 | DOI:10.1145/3772318.3790757 | From Throw-Away to Takeaway: How GenAI and Vibe Coding Accelerate Prototyping Across Technical Skill Levels | 2026-04-13 | International Conference on Human Factors in Computing Systems | 5 | 1 |  | [source](https://doi.org/10.1145/3772318.3790757) |
 | 366 | 104 | 1 | 1 | DOI:10.1016/j.inffus.2025.104116 | WDASR: A wavelet-based deformable attention network for cardiac cine MRI super-resolution with spatiotemporal motion modeling | 2026-01-01 | Information Fusion | 4 | 1 | state space models / selective SSM / recurrent inference / hardware-aware sequence modeling | [source](https://doi.org/10.1016/j.inffus.2025.104116) |
 | 367 | 104 | 1 | 1 | DOI:10.1038/s41598-025-34391-8 | Accelerating dictionary indexing of electron backscatter diffraction patterns with PCA and quantization | 2026-01-04 | Scientific Reports | 4 | 1 | PyTorch 2 torch.compileの設計と評価を報告する論文。 | [source](https://doi.org/10.1038/s41598-025-34391-8) |
