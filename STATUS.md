@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-12-15 20:54:36 JST**
+> 自動生成: **2026-12-15 21:03:37 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -13,8 +13,8 @@
 |---|---:|
 | 収録候補論文数 | **2165** |
 | 未claim Research job | **2165** |
-| 直近24hのResearch処理完了 | **41** |
-| 最終Research処理完了 | **12-15 20:40:00 JST** |
+| 直近24hのResearch処理完了 | **42** |
+| 最終Research処理完了 | **12-15 20:55:00 JST** |
 | 最終Discovery探索完了 | **12-15 20:39:50 JST** |
 | 整合性異常 | **0** |
 
@@ -116,7 +116,7 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **12-14 20:04:07 JST（24時間50分前）** |
+| 最終maintenance完了 | **12-14 20:04:07 JST（24時間59分前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |
@@ -136,16 +136,16 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | 指標 | 現在値 |
 |---|---:|
-| 直近6hのResearch完了 | **3** |
+| 直近6hのResearch完了 | **4** |
 | 直近6hのDiscovery run | **1** |
 | 直近6hのDiscovery本文確認・分類 | **1** |
-| 最終Research完了 | **12-15 20:40:00 JST** |
+| 最終Research完了 | **12-15 20:55:00 JST** |
 | 最終Discovery完了 | **12-15 20:39:50 JST** |
 
 ### 最新Library-first run
 
-- Research: **12-15 20:40:00 JST** / worker — / run muse-20261215-final-r2 / 成果 **2件**
-  - evidence: .survey/import-inbox/results/research/2026-2603.20623-minisa-minimal-instruction-set-architecture-for-next-gen-reconfigurable-inference-accelerator.json
+- Research: **12-15 20:55:00 JST** / worker — / run muse-20261215-final-r1 / 成果 **2件**
+  - evidence: .survey/import-inbox/results/research/2026-2612.18160-survgl-dynamic-distributional-forecasting-of-remaining-generation-length-in-large-language-models.json
 - Discovery: **12-15 20:39:50 JST** / worker muse / run muse-20261215-final-r2-lionmuon
   - 本文確認・分類 **1件** / accept **0件** / unrelated+borderline **1件**
   - evidence: .survey/import-inbox/results/discovery/discovery-20261215-2037-muse-r2-lionmuon.json
