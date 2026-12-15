@@ -65,13 +65,13 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
   実装：[✓](https://github.com/PriyanshBhatnagar/STAR-KV) ・ リポジトリ内被引用：16  
   特異値の学習可能なしきい値で層・ヘッドごとのKV低ランク次元を自動配分し、鍵/値で異なる分解と低ランク対応混合精度量子化を組み合わせ、強い圧縮を実GPU高速化へつなげる。
 
+- **2026-05 · [Efficient Serving for Dynamic Agent Workflows with Prediction-based KV-Cache Management](2026-2605.06472-efficient-serving-for-dynamic-agent-workflows-with-prediction-based-kv-c.md)**  
+  実装：✓ ・ リポジトリ内被引用：16  
+  PBKVは、複数の言語モデルエージェントが同じ処理を分担する動的ワークフローで、次に使われる可能性が高いキー・値キャッシュ（KVキャッシュ）をGPUに残し、必要に応じてホストメモリから先読みする仕組みである。
+
 - **2026-07 · [The Pitfalls of KV Cache Compression](2026-2510.00231-the-pitfalls-of-kv-cache-compression.md)**  
   実装：[✓](https://github.com/alexluchen/pitfalls-of-kv-cache-compression) ・ リポジトリ内被引用：15  
   KVキャッシュ圧縮の典型的な評価は、単一質問への回答、長文からの検索、コード生成といったタスクで「キャッシュを減らしても品質はほとんど落ちない」と結論しがちである。
-
-- **2026-05 · [Efficient Serving for Dynamic Agent Workflows with Prediction-based KV-Cache Management](2026-2605.06472-efficient-serving-for-dynamic-agent-workflows-with-prediction-based-kv-c.md)**  
-  実装：✓ ・ リポジトリ内被引用：15  
-  PBKVは、複数の言語モデルエージェントが同じ処理を分担する動的ワークフローで、次に使われる可能性が高いキー・値キャッシュ（KVキャッシュ）をGPUに残し、必要に応じてホストメモリから先読みする仕組みである。
 
 - **2026-05 · [RateQuant: Optimal Mixed-Precision KV Cache Quantization via Rate-Distortion Theory](2026-2605.06675-ratequant-optimal-mixed-precision-kv-cache-quantization-via-rate-distort.md)**  
   実装：✓ ・ リポジトリ内被引用：14  
@@ -469,6 +469,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
   実装：✓ ・ リポジトリ内被引用：3  
   過去の鍵・値（KV）をキャッシュすれば再計算を避けられるものの、フレーム数が増えるほど保存トークンが累積し、自己注意の計算時間とGPUメモリ消費が増える。この外挿比較を「完走した二方式の実測倍率」と同一視してはならない。
 
+- **2026-11 · [PackLoop: Row-Packed Self-Speculative Decoding for Looped Language Models under Concurrency](2026-2611.30205-packloop-row-packed-self-speculative-decoding-for-looped-language-models.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  ループ型モデルの自己投機が同時実行で効かなくなる原因を行単位のKV読込みと特定し、投機位置を行へ詰め込む配置とEOQによる入場規則で、164負荷点中161点で最良の既存スケジュールを上回った厳密なデコード方式。
+
 - **2026-11 · [LooM: Loop-Invariant Memory for Causal Encoder-Decoder Language Models](2026-2611.06835-loom-loop-invariant-memory-for-causal-encoder-decoder-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   メモリを書く層と読む層を因果エンコーダ・デコーダで分け、読む層はKVエントリを初回訪問時だけ公開することで、キャッシュ量をループ回数から切り離し、3回から21回までの計算予算をルータなしの1モデルで担えるようにしたループ型言語モデルの実行規則。
@@ -676,10 +680,6 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2026-11 · [Serving Agentic Robot Fleets: Workload Characterization, KV-Cache Thrashing, and Admission Control](2026-2611.01404-serving-agentic-robot-fleets-workload-characterization-kv-cache-thrashin.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   ロボットフリート提供の実測研究。ブレインの長大なKVワーキングセットが容量を超えると再プリフィルでスループットが約2.4件/秒から約0.6件/秒へ崩れるスラッシングを特定し、同時稼働エピソード上限による受入制御で2.24〜2.25件/秒・完了プログラム約4倍へ回復させた。VLA容量はチャンクデッドラインで決まることも示す。
-
-- **2026-11 · [PackLoop: Row-Packed Self-Speculative Decoding for Looped Language Models under Concurrency](2026-2611.30205-packloop-row-packed-self-speculative-decoding-for-looped-language-models.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  ループ型モデルの自己投機が同時実行で効かなくなる原因を行単位のKV読込みと特定し、投機位置を行へ詰め込む配置とEOQによる入場規則で、164負荷点中161点で最良の既存スケジュールを上回った厳密なデコード方式。
 
 - **2026-11 · [Mayfly: Lifecycle-Aware High-Bandwidth Flash for Recursive Self-Improvement](2026-2611.32264-mayfly-lifecycle-aware-high-bandwidth-flash-for-recursive-self-improveme.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -3020,7 +3020,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
   MiniCacheは層内のトークン選別や低ビット化だけでなく、隣り合う層のあいだにも冗長性があると観察し、中層以降で同じ位置のKV状態を共有表現へ統合する。
 
 - **2024-03 · [Jamba: A Hybrid Transformer-Mamba Language Model](2024-2403.19887-jamba-a-hybrid-transformer-mamba-language-model.md)**  
-  実装：✓ ・ リポジトリ内被引用：115  
+  実装：✓ ・ リポジトリ内被引用：116  
   系列が長くなると鍵値キャッシュ（KVキャッシュ）の容量と読出し量が増え、GPUのメモリ容量・帯域を圧迫する。さらに混合専門家モデル（Mixture-of-Experts、MoE）を一部の前向き全結合層へ導入し、総パラメータ容量とトークン当たりの有効計算量を分離する。
 
 - **2024-10 · [MagicPIG: LSH Sampling for Efficient LLM Generation](2024-2410.16179-magicpig-lsh-sampling-efficient-llm-generation.md)**  

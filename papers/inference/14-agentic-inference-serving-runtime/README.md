@@ -24,7 +24,7 @@
 - [10-kv-cache-offload-recomputation](../10-kv-cache-offload-recomputation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（151本）
+## 自動生成の論文一覧（152本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/14-agentic-inference-serving-runtime/)
 
@@ -145,6 +145,10 @@
   実装：✓ ・ リポジトリ内被引用：2  
   携帯SoC上のエージェント型検索拡張生成を、段階ごとの処理装置適性と共有帯域の混雑をモデル化して動的に割り振るHeRoで、市販端末のエンドツーエンド遅延を最大10.94倍削減するシステム。
 
+- **2026-02 · [Learning Query-Aware Budget-Tier Routing for Runtime Agent Memory](2026-2602.06025-learning-query-aware-budget-tier-routing-for-runtime-agent-memory.md)**  
+  実装：[✓](https://github.com/ViktorAxelsen/BudgetMem) ・ リポジトリ内被引用：2  
+  従来の記憶方式は履歴全体を事前に要約・索引化することが多いが、将来どの質問が来るかを知らずに情報を圧縮するため、不要な部分へ計算を費やしたり、後で必要になる詳細を失ったりする。
+
 - **2026-01 · [Agentic Memory: Learning Unified Long-Term and Short-Term Memory Management for Large Language Model Agents](2026-2601.01885-agentic-memory-learning-unified-long-term-and-short-term-memory-manageme.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   長時間動作するLLMエージェントには、会話や作業をまたいで残す長期記憶（Long-Term メモリ; LTM）と、現在のプロンプト内で参照する短期記憶（Short-Term メモリ; STM）がある。従来は、長期記憶の追加・更新を外部の記憶管理器に任せ、短期文脈の検索・要約は一定間隔や文脈長しきい値で動かすことが多かった。
@@ -229,10 +233,6 @@
   実装：[✓](https://github.com/qiujihao19/LongVideo-R1) ・ リポジトリ内被引用：1  
   長尺動画を階層木として粗い要約から掘り下げ、答えに足りると判断したら探索を止めるエージェントで、網羅処理より大幅に少ないモデル呼出しでLVBench最高水準の正解率を得た。
 
-- **2026-02 · [Learning Query-Aware Budget-Tier Routing for Runtime Agent Memory](2026-2602.06025-learning-query-aware-budget-tier-routing-for-runtime-agent-memory.md)**  
-  実装：[✓](https://github.com/ViktorAxelsen/BudgetMem) ・ リポジトリ内被引用：1  
-  従来の記憶方式は履歴全体を事前に要約・索引化することが多いが、将来どの質問が来るかを知らずに情報を圧縮するため、不要な部分へ計算を費やしたり、後で必要になる詳細を失ったりする。
-
 - **2026-02 · [HyFunc: Accelerating LLM-based Function Calls for Agentic AI through Hybrid-Model Cascade and Dynamic Templating](2026-2602.13665-hyfunc-accelerating-llm-based-function-calls-for-agentic-ai-through-hybr.md)**  
   実装：[✓](https://github.com/MrBlankness/HyFunc) ・ リポジトリ内被引用：1  
   大規模モデルの最初の1トークンの隠れ状態で関数検索と小規模モデルの生成を誘導し、固定構文はテンプレート注入で済ませる方式で、BFCL精度80.1パーセントと最速の0.828秒を両立した。
@@ -266,6 +266,10 @@
 - **2026-12 · [Eidolon: Accelerating OS Agent Serving with Speculative Action Execution](2026-2612.21689-eidolon-accelerating-os-agent-serving-with-speculative-action-execution.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   提案システムEidolonは、方策が思考している間にドラフタが候補操作を早期に作り、隔離されたデスクトップ分岐の上でその操作を実行しておく投機的アクション実行を行う。
+
+- **2026-12 · [Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory](2026-2612.21580-build-on-recall-query-reusable-just-in-time-construction-for-on-device-a.md)**  
+  実装：[✓](https://github.com/N-E-E/Build-On-Recall) ・ リポジトリ内被引用：0  
+  オンデバイスLLMエージェント記憶でクエリ初回検索時のみ記憶構築し再利用するJIT設計と、応答・構築のプロンプト先頭を揃えてKVキャッシュ再利用・非同期分離するBuild on Recallを提案し、6ベンチマークで最小構築コスト・サブ秒応答・Orin構築電力72.5%減を達成した。
 
 - **2026-12 · [BRACE: Distortion-Budgeted KV-Cache Communication and Repair for Efficient Multi-Agent LLM Serving](2026-2612.17590-brace-distortion-budgeted-kv-cache-communication-and-repair-for-efficien.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -530,15 +534,15 @@
 ### 2年前（2025-01〜2025-12）
 
 - **2025-07 · [KVFlow: Efficient Prefix Caching for Accelerating LLM-Based Multi-Agent Workflows](2025-2507.07400-kvflow.md)**  
-  実装：✓ ・ リポジトリ内被引用：87  
+  実装：✓ ・ リポジトリ内被引用：88  
   エージェント実行グラフから将来再利用を予測してKV追出しとCPU→GPU先読みを制御し、SGLang HiCache比最大2.19倍高速化。
 
 - **2025-04 · [Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory](2025-2504.19413-mem0-building-production-ready-ai-agents-with-scalable-long-term-memory.md)**  
-  実装：[✓](https://mem0.ai/research) ・ リポジトリ内被引用：46  
+  実装：[✓](https://mem0.ai/research) ・ リポジトリ内被引用：47  
   Mem0は、長期にわたり対話を続ける大規模言語モデル（LLM）エージェントに対し、毎回の質問で過去の全会話を読み直す代わりに、今後も必要になる事実だけを抽出・統合・検索する外部記憶基盤を提案する。
 
 - **2025-02 · [A-Mem: Agentic Memory for LLM Agents](2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md)**  
-  実装：[✓](https://github.com/WujiangXu/A-mem-sys) ・ リポジトリ内被引用：44  
+  実装：[✓](https://github.com/WujiangXu/A-mem-sys) ・ リポジトリ内被引用：45  
   従来の記憶システムでは、いつ保存し、どの形式で整理し、どの条件で取り出すかを開発者が固定する場合が多い。NeurIPS 2025正式掲載論文では、長期会話の質問応答データで六つの基盤モデルを評価し、特に時間推論や複数会話をまたぐ質問で改善を示した。
 
 - **2025-01 · [Zep: A Temporal Knowledge Graph Architecture for Agent Memory](2025-2501.13956-zep-a-temporal-knowledge-graph-architecture-for-agent-memory.md)**  

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "e88b1be168b9702a3df2b38c2387ea71a2e1afa3",
+  "base_commit": "41e0bf6ec9dc1fb898578be04808340753c5f36a",
   "last_full_scan_at": "2026-12-11T04:16:13+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -1325,6 +1325,7 @@
     "2026-2605.19260-aquaui-visual-token-reduction-for-gui-agents-with-adaptive-quadtrees.json",
     "2026-2605.19322-dynatok-temporally-adaptive-and-positional-bias-aware-token-compression-for-video-llms.json",
     "2026-2605.19506-eventprune-cascaded-event-assisted-token-pruning-for-efficient-first-person-dynamic-spatial-reasoning.json",
+    "2026-2605.19767-ar1-zo-topology-aware-rank-1-zeroth-order-queries-for-high-rank-lora-fin.json",
     "2026-2605.20936-dash-fast-differentiable-architecture-search-for-hybrid-attention-in-min.json",
     "2026-2605.20936-dash-fast-differentiable-architecture-search-for-hybrid-attention-in-minutes-on-a-single-gpu.json",
     "2026-2605.21325-fast-and-stable-triangular-inversion-for-delta-rule-linear-transformers.json",
@@ -2851,6 +2852,7 @@
     "2026-2612.18616-treecode-attention-multipole-far-field-approximations-for-sub-linear-lon.json",
     "2026-2612.19204-luckyspec-window-aware-expert-pruning-for-speculative-decoding-in-sparse.json",
     "2026-2612.19412-consolidating-specialized-drafters-for-multi-domain-speculative-decoding.json",
+    "2026-2612.19421-coherent-parallel-drafting-for-speculative-decoding-in-looped-language-m.json",
     "2026-2612.19499-just-redefine-the-portal-freeing-agent-context-management-from-prefix-cache.json",
     "2026-2612.19754-when-step-level-gains-vanish-serving-limits-of-self-speculative-decoding.json",
     "2026-2612.19820-specsched-a-coordinated-speculative-decoding-control-plane-for-multi-agent.json",
@@ -2865,12 +2867,14 @@
     "2026-2612.21497-page-parcels-reducing-memory-storage-and-traffic-requirements-for-lossle.json",
     "2026-2612.21533-round-the-sink-not-the-basis-learned-sink-rounding-for-low-bit-llm-quantization.json",
     "2026-2612.21567-conserve-decoupled-prefill-decode-power-management-as-load-adaptive-orch.json",
+    "2026-2612.21580-build-on-recall-query-reusable-just-in-time-construction-for-on-device-a.json",
     "2026-2612.21689-eidolon-accelerating-os-agent-serving-with-speculative-action-execution.json",
     "2026-2612.21735-virtualizing-long-context-kv-caches-with-multipole-far-field-approximations.json",
     "2026-2612.21876-wetap-width-entropy-aware-token-tree-with-probability-depth-pruning-for-llm-speculative-decoding.json",
     "2026-2612.22039-when-to-remember-working-set-scheduling-for-agentic-rl-rollouts.json",
     "2026-2612.22271-plan-before-you-deploy-simulating-kv-cache-management-in-llm-serving.json",
     "2026-2612.22447-bolt-kv-rethinking-kv-movement-in-confidential-llm-serving.json",
+    "2026-2612.22625-bca-bidirectional-causal-attention.json",
     "2026-2612.22688-coda-efficient-long-context-llm-serving-via-lossless-kv-cache-offloading.json",
     "2026-2612.22714-defect-query-calibrated-mixed-precision-kv-cache-compression-for-long-context-llm-serving.json",
     "2026-2612.22802-kv-cheese-proactive-learned-kv-eviction-for-long-horizon-agents.json",
@@ -66674,6 +66678,42 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2605.19767": {
+      "order": [
+        "2026-12-15T17:51:46+00:00",
+        "2026-2605.19767-ar1-zo-topology-aware-rank-1-zeroth-order-queries-for-high-rank-lora-fin.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.19421": {
+      "order": [
+        "2026-12-15T17:51:48+00:00",
+        "2026-2612.19421-coherent-parallel-drafting-for-speculative-decoding-in-looped-language-m.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.21580": {
+      "order": [
+        "2026-12-15T17:51:51+00:00",
+        "2026-2612.21580-build-on-recall-query-reusable-just-in-time-construction-for-on-device-a.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.22625": {
+      "order": [
+        "2026-12-15T17:51:54+00:00",
+        "2026-2612.22625-bca-bidirectional-causal-attention.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -83879,6 +83919,18 @@
     "arxiv:2612.21567": [
       "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.21567-conserve-decoupled-prefill-decode-power-management-as-load-adaptive-orch.md",
       "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.21567-conserve-decoupled-prefill-decode-power-management-as-load-adaptive-orch.md"
+    ],
+    "arxiv:2605.19767": [
+      "papers/inference/99-other-inference-systems/2026-2605.19767-ar1-zo-topology-aware-rank-1-zeroth-order-queries-for-high-rank-lora-fin.md"
+    ],
+    "arxiv:2612.19421": [
+      "papers/inference/05-speculative-decoding-moe/2026-2612.19421-coherent-parallel-drafting-for-speculative-decoding-in-looped-language-m.md"
+    ],
+    "arxiv:2612.21580": [
+      "papers/inference/14-agentic-inference-serving-runtime/2026-2612.21580-build-on-recall-query-reusable-just-in-time-construction-for-on-device-a.md"
+    ],
+    "arxiv:2612.22625": [
+      "papers/inference/20-linear-recurrent-language-models/2026-2612.22625-bca-bidirectional-causal-attention.md"
     ]
   }
 }
