@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0ad2088c0d91d735-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2612.21198",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2612.21198",
+    "identity_tokens": [
+      "arXiv:2612.21198"
+    ],
+    "reason": "softmaxと交差エントロピーの数値問題の影響条件を検証する研究で、対象は事前学習・微調整・蒸留などの学習過程であり、推論システムへの具体的適用は末尾の示唆にとどまるためunrelatedとした。",
+    "first_checked_at": "2026-12-15T12:06:14+00:00",
+    "last_checked_at": "2026-12-15T12:06:14+00:00",
+    "linked_from": [],
+    "title": "Practical Implications of Softmax and Cross-Entropy Numerical Issues"
+  },
+  "processed_at": "2026-12-15T12:06:14+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0ad2088c0d91",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

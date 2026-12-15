@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-14T22:20:08+00:00",
-  "record_count": 16456,
+  "updated_at": "2026-12-15T12:06:17+00:00",
+  "record_count": 16459,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -260001,6 +260001,45 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Constrained Online Feature Refreshing for Distributed Inference with Stale Inputs"
+    },
+    "arXiv:2612.22625": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.22625",
+      "identity_tokens": [
+        "arXiv:2612.22625"
+      ],
+      "reason": "自己更新キャッシュで双方向デコードを実現する注意機構BCAはデコード時のキャッシュ再利用に触れるが、主貢献はモデルアーキテクチャと学習計算量の改善であり、推論システムへの適用は副次的であるためborderlineとした。",
+      "first_checked_at": "2026-12-15T12:06:13+00:00",
+      "last_checked_at": "2026-12-15T12:06:13+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "BCA: Bidirectional Causal Attention"
+    },
+    "arXiv:2612.21258": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.21258",
+      "identity_tokens": [
+        "arXiv:2612.21258"
+      ],
+      "reason": "LLMエージェントによるカーネル融合自動化KernelFuserは注意カーネル融合とデコードステップも対象とするが、主たる評価は学習スループットであり推論側の利益は限定的であるためborderlineとした。",
+      "first_checked_at": "2026-12-15T12:06:14+00:00",
+      "last_checked_at": "2026-12-15T12:06:14+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "KernelFuser: Automating Kernel Fusion with LLM Agents"
+    },
+    "arXiv:2612.20271": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.20271",
+      "identity_tokens": [
+        "arXiv:2612.20271"
+      ],
+      "reason": "検証可能報酬でスケジューリングヒューリスティクスのライブラリを学習するRuleForgeは過負荷時のLLM推論スケジューリングも評価対象に含むが、主題は汎用のNP困難問題向けヒューリスティクス生成であり推論システムへの貢献は一適用例にとどまるためborderlineとした。",
+      "first_checked_at": "2026-12-15T12:06:14+00:00",
+      "last_checked_at": "2026-12-15T12:06:14+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Learning Libraries of Scheduling Heuristics with Verifiable Rewards"
     }
   }
 }

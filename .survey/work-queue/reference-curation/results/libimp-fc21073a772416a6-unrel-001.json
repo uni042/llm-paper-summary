@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-fc21073a772416a6-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2612.22339",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2612.22339",
+    "identity_tokens": [
+      "arXiv:2612.22339"
+    ],
+    "reason": "タイトルを確認した結果、本論文はLLM推論サービスを提供する軌道データセンターの衛星コンステレーション設計（宇宙機配置・打ち上げコスト最適化）であり、LLM推論システムとは無関係な主題がタイトル自体に明示されているため、タイトル先行走査でunrelatedとした。",
+    "first_checked_at": "2026-12-15T12:06:17+00:00",
+    "last_checked_at": "2026-12-15T12:06:17+00:00",
+    "linked_from": [],
+    "title": "Joint Constellation Design for a Dual-Layer Orbital Data Center Providing LLM Inference Services"
+  },
+  "processed_at": "2026-12-15T12:06:17+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-fc21073a7724",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

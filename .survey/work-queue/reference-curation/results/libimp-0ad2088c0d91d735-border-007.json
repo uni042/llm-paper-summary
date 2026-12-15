@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0ad2088c0d91d735-border-007",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.20271",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.20271",
+    "identity_tokens": [
+      "arXiv:2612.20271"
+    ],
+    "reason": "検証可能報酬でスケジューリングヒューリスティクスのライブラリを学習するRuleForgeは過負荷時のLLM推論スケジューリングも評価対象に含むが、主題は汎用のNP困難問題向けヒューリスティクス生成であり推論システムへの貢献は一適用例にとどまるためborderlineとした。",
+    "first_checked_at": "2026-12-15T12:06:14+00:00",
+    "last_checked_at": "2026-12-15T12:06:14+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Learning Libraries of Scheduling Heuristics with Verifiable Rewards"
+  },
+  "processed_at": "2026-12-15T12:06:14+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0ad2088c0d91",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

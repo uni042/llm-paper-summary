@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-12-15T11:39:43+00:00",
-  "record_count": 41125,
+  "updated_at": "2026-12-15T12:06:17+00:00",
+  "record_count": 41133,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -599319,6 +599319,102 @@
       "last_checked_at": "2026-12-15T11:39:39+00:00",
       "linked_from": [],
       "title": "LionMuon: Alternating Spectral and Sign Descent for Efficient Training"
+    },
+    "arXiv:2612.22787": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.22787",
+      "identity_tokens": [
+        "arXiv:2612.22787"
+      ],
+      "reason": "LLMを最適化器として重み更新ルールを担わせる学習ループの研究であり、推論は重み適応の手段として使われるだけで、LLM推論システムへの技術的貢献は要旨に確認できないためunrelatedとした。",
+      "first_checked_at": "2026-12-15T12:06:14+00:00",
+      "last_checked_at": "2026-12-15T12:06:14+00:00",
+      "linked_from": [],
+      "title": "LLM Inference as a Learning Rule: Neural Weight Adaptation from Scalar Feedback"
+    },
+    "arXiv:2612.21758": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.21758",
+      "identity_tokens": [
+        "arXiv:2612.21758"
+      ],
+      "reason": "表形式基盤モデルを方策として使うエージェント実行の研究であり、LLM呼び出し削減は副次的な効果にとどまり、LLM推論システムそのものへの技術的貢献は要旨に確認できないためunrelatedとした。",
+      "first_checked_at": "2026-12-15T12:06:14+00:00",
+      "last_checked_at": "2026-12-15T12:06:14+00:00",
+      "linked_from": [],
+      "title": "TFM as Policy: Learning to Act in Context with Tabular Foundation Models"
+    },
+    "arXiv:2612.21710": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.21710",
+      "identity_tokens": [
+        "arXiv:2612.21710"
+      ],
+      "reason": "推論時アクティベーションステアリングによる迎合（sycophancy）緩和はモデルの振る舞い・能力保持が目的であり、推論の効率やサービング機構への貢献は要旨に確認できないためunrelatedとした。",
+      "first_checked_at": "2026-12-15T12:06:14+00:00",
+      "last_checked_at": "2026-12-15T12:06:14+00:00",
+      "linked_from": [],
+      "title": "Sparse-Probe Activation Steering for Capability-Preserving Sycophancy Mitigation in LLMs"
+    },
+    "arXiv:2612.21198": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.21198",
+      "identity_tokens": [
+        "arXiv:2612.21198"
+      ],
+      "reason": "softmaxと交差エントロピーの数値問題の影響条件を検証する研究で、対象は事前学習・微調整・蒸留などの学習過程であり、推論システムへの具体的適用は末尾の示唆にとどまるためunrelatedとした。",
+      "first_checked_at": "2026-12-15T12:06:14+00:00",
+      "last_checked_at": "2026-12-15T12:06:14+00:00",
+      "linked_from": [],
+      "title": "Practical Implications of Softmax and Cross-Entropy Numerical Issues"
+    },
+    "arXiv:2612.22339": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.22339",
+      "identity_tokens": [
+        "arXiv:2612.22339"
+      ],
+      "reason": "タイトルを確認した結果、本論文はLLM推論サービスを提供する軌道データセンターの衛星コンステレーション設計（宇宙機配置・打ち上げコスト最適化）であり、LLM推論システムとは無関係な主題がタイトル自体に明示されているため、タイトル先行走査でunrelatedとした。",
+      "first_checked_at": "2026-12-15T12:06:17+00:00",
+      "last_checked_at": "2026-12-15T12:06:17+00:00",
+      "linked_from": [],
+      "title": "Joint Constellation Design for a Dual-Layer Orbital Data Center Providing LLM Inference Services"
+    },
+    "arXiv:2612.21839": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.21839",
+      "identity_tokens": [
+        "arXiv:2612.21839"
+      ],
+      "reason": "タイトルを確認した結果、本論文はテキスト音声合成（TTS）のアライメントフィードバックに関する音声合成分野の研究であり、LLM推論システムとは無関係な主題がタイトル自体に明示されているため、タイトル先行走査でunrelatedとした。",
+      "first_checked_at": "2026-12-15T12:06:17+00:00",
+      "last_checked_at": "2026-12-15T12:06:17+00:00",
+      "linked_from": [],
+      "title": "AFTER: Intrinsic Alignment Feedback for Robust and Alignment-Aware Text-to-Speech"
+    },
+    "arXiv:2612.21773": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.21773",
+      "identity_tokens": [
+        "arXiv:2612.21773"
+      ],
+      "reason": "タイトルを確認した結果、本論文はビザンチン耐性コンセンサスのクォーラム形成タイミングに関する分散システム理論の研究であり、LLM推論システムとは無関係な主題がタイトル自体に明示されているため、タイトル先行走査でunrelatedとした。",
+      "first_checked_at": "2026-12-15T12:06:17+00:00",
+      "last_checked_at": "2026-12-15T12:06:17+00:00",
+      "linked_from": [],
+      "title": "Stochastic Threshold Clocks: Quorum Quantiles and Critical Retry Timeouts"
+    },
+    "arXiv:2612.21682": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.21682",
+      "identity_tokens": [
+        "arXiv:2612.21682"
+      ],
+      "reason": "タイトルを確認した結果、本論文はストリーミング動画生成における画面内コンテンツの差し替えに関する動画生成分野の研究であり、ここでのKVキャッシュは視覚履歴メモリであってLLM推論システムとは無関係な主題がタイトル自体に明示されているため、タイトル先行走査でunrelatedとした。",
+      "first_checked_at": "2026-12-15T12:06:17+00:00",
+      "last_checked_at": "2026-12-15T12:06:17+00:00",
+      "linked_from": [],
+      "title": "Hot-Swapping On-Screen Content in Streaming Video Generation"
     }
   }
 }
