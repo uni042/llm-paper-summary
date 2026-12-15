@@ -1,0 +1,221 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261216-latest-b01",
+ "origin": "discovery_latest_search",
+ "reference_main_sha": "e8948916587e76d71ceac95308b06c14b0667357",
+ "record_count": 14,
+ "records": [
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.21497",
+   "identity_tokens": [
+    "arXiv:2612.21497"
+   ],
+   "title": "Page Parcels: Reducing Memory Storage and Traffic Requirements for Lossless LLM Inference",
+   "reason": "重みとKVキャッシュをビット完全な可変長チャンクのPage Parcelsとして格納・再構成するメモリシステム構成を提案し、無損失LLM推論のメモリ容量と転送量を直接削減する機構が要旨で確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.21497",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-16T07:16:00+09:00",
+   "last_checked_at": "2026-12-16T07:16:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.21489",
+   "identity_tokens": [
+    "arXiv:2612.21489"
+   ],
+   "title": "Lease: Certified Reuse of Sparse Attention Routes for Long-Context Decoding",
+   "reason": "スパースアテンションのルートを証明可能な誤差包絡でリースし長文脈デコードのルーティングコストを削減するLeaseを提案し、KVオフロード時のプリフェッチ順序付けまで含めデコード高速化への直接貢献が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.21489",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-16T07:16:00+09:00",
+   "last_checked_at": "2026-12-16T07:16:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.21308",
+   "identity_tokens": [
+    "arXiv:2612.21308"
+   ],
+   "title": "LatentJoin: Subspace RoPE-Phase Repair and Spectral Anomaly Governance for Fork-Join KV Reuse in Autonomous Network Agent Systems",
+   "reason": "MLAモデルの圧縮KVキャッシュを潜在空間で修復しfork-join型エージェントワークフローで共有プロンプトのKVを再利用するLatentJoinを提案しており、KVキャッシュ再利用機構への直接貢献が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.21308",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-16T07:16:00+09:00",
+   "last_checked_at": "2026-12-16T07:16:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.20381",
+   "identity_tokens": [
+    "arXiv:2612.20381"
+   ],
+   "title": "Interlace: Reclaiming Host KV Cache for LLM Agent Workflows",
+   "reason": "ツール待ちの間保持されるエージェントのKV履歴について、ワークフロー寿命イベントに基づくホストKVキャッシュの回収・復元を行うInterlaceを提案し、vLLM APCやLMCacheとの比較でサービング機構への直接貢献が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.20381",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-16T07:16:00+09:00",
+   "last_checked_at": "2026-12-16T07:16:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.21567",
+   "identity_tokens": [
+    "arXiv:2612.21567"
+   ],
+   "title": "ConServe: Decoupled Prefill-Decode Power Management as Load-Adaptive Orchestrator for High Throughput LLM Serving",
+   "reason": "プリフィル・デコード分離サービングでデコード側の電力上限を負荷適応的に制御するConServeを提案し、SLOを保ちながら分離サービングの電力非効率を削減する運用機構への直接貢献が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.21567",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-16T07:16:00+09:00",
+   "last_checked_at": "2026-12-16T07:16:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.20507",
+   "identity_tokens": [
+    "arXiv:2612.20507"
+   ],
+   "title": "LoopServe: Efficient Serving of Looped Language Models at Loop-Step Granularity",
+   "reason": "ループ型言語モデルをループステップ粒度でスケジュールするStep Layerを持つLoopServeを提案し、vLLMとの比較でサービング容量の改善を示しており、推論サービングシステムへの直接貢献が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.20507",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-16T07:16:00+09:00",
+   "last_checked_at": "2026-12-16T07:16:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.20395",
+   "identity_tokens": [
+    "arXiv:2612.20395"
+   ],
+   "title": "KVStripe: Load-Balanced Execution of Decode Attention in LLM Serving",
+   "reason": "デコードアテンションの履歴範囲分割をレンジマップで計画し実化コストまで含めて負荷均衡するKVStripeを提案しており、LLMサービングのデコード実行機構への直接貢献が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.20395",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-16T07:16:00+09:00",
+   "last_checked_at": "2026-12-16T07:16:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.22935",
+   "identity_tokens": [
+    "arXiv:2612.22935"
+   ],
+   "title": "BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching",
+   "reason": "コンシューマGPU上のオフロードMoEサービングで専門家キャッシュ競合を踏まえてバッチサイズを動的に最適化するBigRabbitを提案し、ローカルMoE推論エンジンへの直接貢献が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.22935",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-16T07:16:00+09:00",
+   "last_checked_at": "2026-12-16T07:16:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.21580",
+   "identity_tokens": [
+    "arXiv:2612.21580"
+   ],
+   "title": "Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory",
+   "reason": "オンデバイスのエージェントメモリをクエリ時にジャストインタイム構築して再利用する枠組みであり、端末上のLLM呼び出しコスト削減には関連するが、主題はエージェントのメモリ管理であって推論実行・サービング機構そのものへの貢献は間接的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.21580",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-16T07:16:00+09:00",
+   "last_checked_at": "2026-12-16T07:16:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.20623",
+   "identity_tokens": [
+    "arXiv:2612.20623"
+   ],
+   "title": "Clocked HRM: A Two-Timescale Hierarchical Reasoning Model",
+   "reason": "プレフィックスキャッシュ互換やデコード速度を設計要件に含む階層推論モデルの新規アーキテクチャClocked HRMの提案であり、推論効率を意識した設計ではあるが主題はモデル構造と学習でありサービング機構ではないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.20623",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-16T07:16:00+09:00",
+   "last_checked_at": "2026-12-16T07:16:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.20573",
+   "identity_tokens": [
+    "arXiv:2612.20573"
+   ],
+   "title": "Do Linear Layers Really Remember? Disentangling Recurrent Memory from Softmax Free-Riding in Hybrid LLMs",
+   "reason": "ハイブリッドLLMの線形層がソフトマックス層のKVに依存する現象の解析と、新しい回帰層CW-KDNおよび蒸留法の提案であり、KVメモリ削減に関連はするがモデル構造・学習側の貢献が中心で推論システム機構への直接貢献は限定的なためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.20573",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-16T07:16:00+09:00",
+   "last_checked_at": "2026-12-16T07:16:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.20394",
+   "identity_tokens": [
+    "arXiv:2612.20394"
+   ],
+   "title": "SHORE: Parallel Decoding of Masked Diffusion LLMs under Spatial Uncertainty",
+   "reason": "マスク拡散LLMの並列デコードで空間的不確実性を扱う学習不要デコーダSHOREの提案であり、デコード過程には関係するが主眼は固定フォワード予算内での生成精度の改善で、推論効率やシステム機構への貢献は確認できないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.20394",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-16T07:16:00+09:00",
+   "last_checked_at": "2026-12-16T07:16:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.20456",
+   "identity_tokens": [
+    "arXiv:2612.20456"
+   ],
+   "title": "AttestMoE: Adaptive and Efficient Attestation Framework for Mixture-of-Experts LLMs",
+   "reason": "MoEモデルの知的財産保護のための透かし検証フレームワークAttestMoEであり、エッジ推論基盤との共設計には触れるものの主題はモデルの真正性証明・セキュリティであり推論システムの効率機構ではないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.20456",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-16T07:16:00+09:00",
+   "last_checked_at": "2026-12-16T07:16:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2612.21296",
+   "identity_tokens": [
+    "arXiv:2612.21296"
+   ],
+   "title": "QuorumGuard: Architecture, Verification, and Governance for Asynchronous Multi-Agent Consensus in Autonomous Systems",
+   "reason": "非同期マルチエージェント委員会の合意形成に対する検証・ガバナンス枠組みQuorumGuardであり、レイテンシの理論解析を含むものの主題はエージェント合意の正しさと統治であってLLM推論システムの実行機構への貢献は確認できないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2612.21296",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-16T07:16:00+09:00",
+   "last_checked_at": "2026-12-16T07:16:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  }
+ ]
+}
