@@ -589,6 +589,10 @@
   実装：✓ ・ リポジトリ内被引用：2  
   Novaは、画面画像を見て操作命令を生成する視覚言語エージェント（Vision-Language モデル agent、VLMエージェント）を、単一のGPUで低遅延に提供する推論基盤である。さらに、画像符号器の全重みをGPUへ常駐させず、CPUメモリから層ごとに先読みする。
 
+- **2025-06 · [Earley-Driven Dynamic Pruning for Efficient Structured Decoding](2025-2506.01151-earley-driven-dynamic-pruning-for-efficient-structured-decoding.md)**  
+  実装：[✓](https://github.com/Dan-wanna-M/formatron) ・ リポジトリ内被引用：2  
+  アーリーアイテム間の予測・読み取り・完了依存グラフで最新集合から到達不能な死状態を圧縮操作で即時削除するザップフォーマットと、それで正規化された状態を再利用する状態キャッシュを中核とする制約付きデコーディングエンジンであるフォーマトロン（Formatron）を提案し、構文解析・マスク生成段階のスループットと100%の構造準拠を測って高速化を示した論文。
+
 - **2025-12 · [Transcending Cost-Quality Tradeoff in Agent Serving via Session-Awareness](2025-d84a0fae3606-transcending-cost-quality-tradeoff-in-agent-serving-via-session-awarenes.md)**  
   実装：[✓](https://github.com/robinren03/agserve) ・ リポジトリ内被引用：1  
   従来の単純な接頭辞一致キャッシュや最近使用順の退避では、この特徴を活かしにくい。NeurIPS 2025の実機評価では、AWエージェントでGPT-4oと近い品質を16.5%の費用で達成し、同一費用の費用・品質曲線に対して1.8倍の品質を報告する。
@@ -608,10 +612,6 @@
 - **2025-09 · [Cortex: Achieving Low-Latency, Cost-Efficient Remote Data Access For LLM via Semantic-Aware Knowledge Caching](2025-2509.17360-cortex-achieving-low-latency-cost-efficient-remote-data-access-for-llm-v.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   LLMエージェントの遠隔ツール取得結果を、近似近傍探索と小規模LLMの意味判定の2段で意味的に再利用する知識キャッシュで、検索負荷で最大3.6倍のスループットと85%超のヒット率を正確さを落とさず達成したシステム。
-
-- **2025-06 · [Earley-Driven Dynamic Pruning for Efficient Structured Decoding](2025-2506.01151-earley-driven-dynamic-pruning-for-efficient-structured-decoding.md)**  
-  実装：[✓](https://github.com/Dan-wanna-M/formatron) ・ リポジトリ内被引用：1  
-  アーリーアイテム間の予測・読み取り・完了依存グラフで最新集合から到達不能な死状態を圧縮操作で即時削除するザップフォーマットと、それで正規化された状態を再利用する状態キャッシュを中核とする制約付きデコーディングエンジンであるフォーマトロン（Formatron）を提案し、構文解析・マスク生成段階のスループットと100%の構造準拠を測って高速化を示した論文。
 
 - **2025-12 · [Reaching Agreement Among Reasoning LLM Agents](2025-2512.20184-reaching-agreement-among-reasoning-llm-agents.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
