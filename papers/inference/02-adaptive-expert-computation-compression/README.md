@@ -106,6 +106,10 @@ MoEで毎回同じ数のexpertを実行するのではなく、**token・layer�
   実装：✓ ・ リポジトリ内被引用：3  
   層間で異なる専門家冗長性を全体最適化し、エントロピー制約付き貪欲統合で枝刈り予算を非一様配分して同一圧縮率の精度保持を改善する。
 
+- **2026-11 · [Multi-GPU MoE Inference with Adaptive Expert Offloading](2026-2611.10219-multi-gpu-moe-inference-with-adaptive-expert-offloading.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  複数GPUのMoEオフロードが伸びない原因である分割・競合・負荷の不均一を、GPUとCPUで別々の分割、競合込みコストモデル、実行時観測による方針適応で解き、最大15.5倍のデコード高速化を示した実行エンジン。
+
 - **2026-09 · [PRIME: Frequency-Aware Unified Pruning and Merging for MoE Compression](2026-2610.13982-prime-frequency-aware-unified-pruning-and-merging-for-moe-compression.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   エキスパートの枝刈りと統合を別々に決める従来法をやめ、使用頻度で重み付けした目的関数の整数線形計画で割当てを一括決定し、頻度重み付き集約とルーターの線形再構成で仕上げる、再学習なしのMoE圧縮枠組み。
@@ -153,10 +157,6 @@ MoEで毎回同じ数のexpertを実行するのではなく、**token・layer�
 - **2026-01 · [ConceptMoE: Adaptive Token-to-Concept Compression for Implicit Compute Allocation](2026-2601.21420-conceptmoe-token-concept-compression.md)**  
   実装：[✓](https://github.com/ZihaoHuang-notabot/ConceptMoE) ・ リポジトリ内被引用：2  
   意味類似トークンを概念へ適応圧縮し、同一パラメータ・同一平均演算量下で節約計算を専門家混合モデルへ再配分して性能と長文脈推論効率を同時改善する。
-
-- **2026-11 · [Multi-GPU MoE Inference with Adaptive Expert Offloading](2026-2611.10219-multi-gpu-moe-inference-with-adaptive-expert-offloading.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  複数GPUのMoEオフロードが伸びない原因である分割・競合・負荷の不均一を、GPUとCPUで別々の分割、競合込みコストモデル、実行時観測による方針適応で解き、最大15.5倍のデコード高速化を示した実行エンジン。
 
 - **2026-10 · [What We Keep of What We Forget: Replacement Operators and Routing Semantics in Training-Free MoE Expert Pruning](2026-2610.41366-what-we-keep-of-what-we-forget-replacement-operators-and-routing-semanti.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
