@@ -1,7 +1,7 @@
 # Scheduled worker :00 worklist
 
 Worker: `scheduled-chat-00`  
-Generated: `2026-12-14T22:47:34+00:00`
+Generated: `2026-12-15T05:57:25+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -30,8 +30,8 @@ ready総数: **28** / 未claim総数: **28** / このworker向け: **10**
 
 ## リスト入り判定待ち Discovery候補
 
-未判定総数: **97076** / このworker向け: **500**
-事前選別: **quarantine** / 暫定隔離 **27044** / 監査再投入 **0** / 機械規則適用後 **93376** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
+未判定総数: **97075** / このworker向け: **500**
+事前選別: **quarantine** / 暫定隔離 **27043** / 監査再投入 **0** / 機械規則適用後 **93375** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
 
 | # | priority | 系統内引用最多 | 系統内引用合計 | identity | title | published | venue | 全被引用 | 参照関係 | 系統候補 | source |
 |---:|---:|---:|---:|---|---|---|---|---:|---:|---|---|
@@ -168,7 +168,7 @@ ready総数: **28** / 未claim総数: **28** / このworker向け: **10**
 | 131 | 0 | 1 | 1 | DOI:10.1109/GLOBECOM59602.2025.11431780 | ChAMP: Optimizing Collaborative Inference with Chunking Adaptive Mixed Parallelism | 2025-12-08 | Global Communications Conference | 0 | 1 |  | [source](https://doi.org/10.1109/GLOBECOM59602.2025.11431780) |
 | 132 | 0 | 1 | 1 | DOI:10.1109/ISLPED65674.2025.11261791 | upGEMV: A Bandwidth-Efficient and Scalable GEMV Accelerator for PIM Systems | 2025-08-06 | International Symposium on Low Power Electronics and Design | 0 | 1 |  | [source](https://doi.org/10.1109/ISLPED65674.2025.11261791) |
 | 133 | 0 | 1 | 1 | arXiv:2512.00670 | EDIT: Early Diffusion Inference Termination for dLLMs Based on Dynamics of Training Gradients | 2025-11-29 | arXiv.org | 0 | 1 |  | [source](https://arxiv.org/abs/2512.00670) |
-| 134 | 455 | 1 | 1 | DOI:10.1016/J.NEUCOM.2021.02.046 | A review of irregular time series data handling with gated recurrent neural networks | 2021-06-21 | Neurocomputing | 455 | 1 |  | [source](https://doi.org/10.1016/J.NEUCOM.2021.02.046) |
+| 134 | 456 | 1 | 1 | DOI:10.1016/J.NEUCOM.2021.02.046 | A review of irregular time series data handling with gated recurrent neural networks | 2021-06-21 | Neurocomputing | 456 | 1 |  | [source](https://doi.org/10.1016/J.NEUCOM.2021.02.046) |
 | 135 | 183 | 1 | 1 | DOI:10.1016/j.inffus.2024.102721 | Interpretability research of deep learning: A literature survey | 2024-10-01 | Information Fusion | 183 | 1 | state space models / selective SSM / recurrent inference / hardware-aware sequence modeling | [source](https://doi.org/10.1016/j.inffus.2024.102721) |
 | 136 | 120 | 1 | 1 | DOI:10.1007/s11831-024-10115-5 | Demystifying ChatGPT: An In-depth Survey of OpenAI’s Robust Large Language Models | 2024-06-18 | Archives of Computational Methods in Engineering | 120 | 1 |  | [source](https://doi.org/10.1007/s11831-024-10115-5) |
 | 137 | 110 | 1 | 1 | DOI:10.1007/978-981-92-1462-4_23 | MITS: Enhanced Tree Search Reasoning for LLMs via Pointwise Mutual Information | 2026-06-07 | Lecture notes in computer science | 10 | 1 | 自己整合性などの全体トレース型テスト時スケーリングと、信頼度でトレースを選別する方式の間にあり、分岐位置の特定と継続の将来評価を分離して局所介入へ寄せた研究 | [source](https://doi.org/10.1007/978-981-92-1462-4_23) |
