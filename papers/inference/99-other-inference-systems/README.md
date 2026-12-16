@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（925本）
+## 自動生成の論文一覧（924本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -585,10 +585,6 @@
 - **2026-12 · [LatentJoin: Subspace RoPE-Phase Repair and Spectral Anomaly Governance for Fork-Join KV Reuse in Autonomous Network Agent Systems](2026-2612.21308-latentjoin-subspace-rope-phase-repair-and-spectral-anomaly-governance-fo.md)**  
   実装：[✓](https://github.com/batistado/latentjoin) ・ リポジトリ内被引用：0  
   ところが近年のオープンウェイト推論モデルが採用するMulti-Head Latent 注意機構（MLA）では、KV再利用に3つの結びついた困難がある。
-
-- **2026-12 · [Fixing the Errors That Flip Answers: Output-Weighted Low-Rank Correction for Quantized Vision-Language Models](2026-2612.20204-fixing-the-errors-that-flip-answers-output-weighted-low-rank-correction-.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  低ビット量子化したモデルには、量子化で生じた重みの残差に対する低ランク補正を後付けでき、限られた追加保存量で精度の一部を取り戻せる。
 
 - **2026-12 · [CrossReplay: Prefix Caching Across Hybrid Language Models](2026-2612.10955-crossreplay-prefix-caching-across-hybrid-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

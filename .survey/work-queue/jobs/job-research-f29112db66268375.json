@@ -35,10 +35,15 @@
   "selection_reason": "高ランクLoRAで学習した後にRSVDまたは学習中ランクアニーリングで低ランクへ圧縮し、推論配備時の異種ランク複雑性とモデルサイズ対精度トレードオフを改善するLoRA-Squeeze（テキスト13・VLM10タスク評価）のため採択。",
   "semantic_scholar_id": "1fba55c31c1406044c2032772e8b0a504349a81f",
   "source_url": "https://arxiv.org/abs/2602.10993",
-  "status": "ready",
+  "status": "superseded",
   "title": "LoRA-Squeeze: Simple and Effective Post-Tuning and In-Tuning Compression of LoRA Modules",
   "type": "research",
   "venue": "arXiv.org",
   "workflow_version": 10,
-  "year": 2026
+  "year": 2026,
+  "superseded_at": "2026-12-16T04:11:21+00:00",
+  "superseded_reason": "paper_already_represented",
+  "represented_paper_path": "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2602.10993-lora-squeeze-simple-and-effective-post-tuning-and-in-tuning-compression-.md",
+  "represented_canonical_id": "arXiv:2602.10993",
+  "reconciled_by": "reconcile_represented_research_jobs.py"
 }

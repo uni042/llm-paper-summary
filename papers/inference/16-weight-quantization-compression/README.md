@@ -25,7 +25,7 @@
 - [08-edge-on-device-llm-systems](../08-edge-on-device-llm-systems/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（457本）
+## 自動生成の論文一覧（458本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/16-weight-quantization-compression/)
 
@@ -359,6 +359,10 @@
 - **2026-12 · [Page Parcels: Reducing Memory Storage and Traffic Requirements for Lossless LLM Inference](2026-2612.21497-page-parcels-reducing-memory-storage-and-traffic-requirements-for-lossle.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   固定幅指数符号と外れ値ストリームによる無損失圧縮データを、仮想ページ単位の独立復元可能な可変長チャンク（Chunk Vector索引）および物理フレーム跨ぎのPage Parcelとして格納・メモリ経路上で復元する組織を提案し、4LLMのBF16容量を70.9〜71.2%・2層DRAM転送を24.7〜28.7%削減した。
+
+- **2026-12 · [Fixing the Errors That Flip Answers: Output-Weighted Low-Rank Correction for Quantized Vision-Language Models](2026-2612.20204-fixing-the-errors-that-flip-answers-output-weighted-low-rank-correction-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  低ビット量子化したモデルには、量子化で生じた重みの残差に対する低ランク補正を後付けでき、限られた追加保存量で精度の一部を取り戻せる。
 
 - **2026-11 · [TileQuant: Tile as the Precision-Allocation Unit for LLM Mixed-Precision Post-Training Quantization](2026-2611.07217-tilequant-tile-as-the-precision-allocation-unit-for-llm-mixed-precision-.md)**  
   実装：[✓](https://github.com/HanzhiZhang-Ulrica/TileQuant) ・ リポジトリ内被引用：0  
@@ -1393,7 +1397,7 @@
   QuIP#は、学習済みの大規模言語モデルを再学習せずに2〜4ビット/重みへ圧縮する事後学習量子化（Post-学習 量子化、PTQ）である。試作推論実装はRTX 4090上で70Bの2ビット重みを32.74トークン/秒で生成し、実効メモリ帯域利用率56.84%を記録した（表5）。
 
 - **2024-01 · [SliceGPT: Compress Large Language Models by Deleting Rows and Columns](2024-2401.15024-slicegpt-compress-large-language-models-by-deleting-rows-and-columns.md)**  
-  実装：[✓](https://github.com/microsoft/TransformerCompression) ・ リポジトリ内被引用：185  
+  実装：[✓](https://github.com/microsoft/TransformerCompression) ・ リポジトリ内被引用：186  
   SliceGPTは、学習済みTransformerの埋め込み次元を減らす学習後圧縮である。代表的なLLaMA-2 70Bの25%削減では、A100 40GBで1トークン生成時間が125ミリ秒から110ミリ秒へ、必要GPUが4台から3台へ減った。
 
 - **2024-05 · [QServe: W4A8KV4 Quantization and System Co-design for Efficient LLM Serving](2024-2405.04532-qserve.md)**  

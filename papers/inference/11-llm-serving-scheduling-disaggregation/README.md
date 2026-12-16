@@ -3,7 +3,7 @@
 複数requestを複数GPU / nodeで処理するLLM servingについて、request順、batch、prefill / decodeのGPU配分、KV再利用・転送、request移動などを調整し、latencyとresource効率を改善する研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（811本）
+## 自動生成の論文一覧（812本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/11-llm-serving-scheduling-disaggregation/)
 
@@ -1829,6 +1829,10 @@
 - **2026-02 · [Multi-Layer Scheduling for MoE-Based LLM Reasoning](2026-2602.21626-multi-layer-scheduling-moe-reasoning.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   Gimbalは、MoEサービングで実測KV使用量から要求の送り先、入力長からエンジン内の実行順、専門家の活性頻度と層間依存からGPU配置を決め、容量偏り・先頭待ち・専門家集中をまとめて減らす三層スケジューラ。
+
+- **2026-02 · [LoRA-Squeeze: Simple and Effective Post-Tuning and In-Tuning Compression of LoRA Modules](2026-2602.10993-lora-squeeze-simple-and-effective-post-tuning-and-in-tuning-compression-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  したがって、配布後の保存量、読み込みと切り替えの費用、複数アダプタをまとめて扱うサービングでのバッチ形成のしやすさは、すべて配布時のランクで決まる。
 
 - **2026-02 · [ExpertWeaver: Unlocking the Inherent MoE in Dense LLMs with GLU Activation Patterns](2026-2602.15521-expertweaver-unlocking-the-inherent-moe-in-dense-llms-with-glu-activatio.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
