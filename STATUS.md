@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-12-16 07:55:12 JST**
+> 自動生成: **2026-12-16 10:41:36 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -13,8 +13,8 @@
 |---|---:|
 | 収録候補論文数 | **2166** |
 | 未claim Research job | **2166** |
-| 直近24hのResearch処理完了 | **37** |
-| 最終Research処理完了 | **12-16 07:45:00 JST** |
+| 直近24hのResearch処理完了 | **39** |
+| 最終Research処理完了 | **12-16 08:15:00 JST** |
 | 最終Discovery探索完了 | **12-16 07:19:13 JST** |
 | 整合性異常 | **0** |
 
@@ -116,7 +116,7 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **12-16 02:06:37 JST（5時間48分前）** |
+| 最終maintenance完了 | **12-16 02:06:37 JST（8時間34分前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |
@@ -136,16 +136,16 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | 指標 | 現在値 |
 |---|---:|
-| 直近6hのResearch完了 | **13** |
-| 直近6hのDiscovery run | **4** |
-| 直近6hのDiscovery本文確認・分類 | **48** |
-| 最終Research完了 | **12-16 07:45:00 JST** |
+| 直近6hのResearch完了 | **4** |
+| 直近6hのDiscovery run | **1** |
+| 直近6hのDiscovery本文確認・分類 | **1** |
+| 最終Research完了 | **12-16 08:15:00 JST** |
 | 最終Discovery完了 | **12-16 07:19:13 JST** |
 
 ### 最新Library-first run
 
-- Research: **12-16 07:45:00 JST** / worker — / run muse-20261216-research / 成果 **2件**
-  - evidence: .survey/import-inbox/results/research/2026-2612.20381-interlace-reclaiming-host-kv-cache-for-llm-agent-workflows.json
+- Research: **12-16 08:15:00 JST** / worker — / run muse-20261216-research / 成果 **4件**
+  - evidence: .survey/import-inbox/results/research/2026-2612.22935-bigrabbit-concurrent-local-moe-serving-with-dynamic-right-sized-batching.json
 - Discovery: **12-16 07:19:13 JST** / worker muse / run muse-20261216-latest-title-screen-b01
   - 本文確認・分類 **1件** / accept **0件** / unrelated+borderline **1件**
   - evidence: .survey/import-inbox/results/discovery/discovery-20261216-0716-muse-latest-title-screen-b01.json
