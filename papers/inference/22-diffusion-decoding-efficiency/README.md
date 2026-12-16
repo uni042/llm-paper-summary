@@ -29,7 +29,7 @@ Include inference-time methods whose primary mechanism schedules, selects, branc
 この系統は複数論文からなる明確な近傍クラスタとしてDiscoveryの昇格ゲートを通過した。単一論文だけを理由に細分化せず、上記の分類境界を維持する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（62本）
+## 自動生成の論文一覧（63本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/22-diffusion-decoding-efficiency/)
 
@@ -139,6 +139,10 @@ Include inference-time methods whose primary mechanism schedules, selects, branc
 - **2026-10 · [TIPS: A Tiny Inference-time Policy for Scaling in Diffusion Language Models](2026-2610.22099-tips-a-tiny-inference-time-policy-for-scaling-in-diffusion-language-mode.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   拡散言語モデルのデコードで、どのトークンを見せ、どのトークンを再び隠すかを、デコーダ凍結のまま約60万パラメータの方策が学習して決める方式を提案し、呼出し32回で最強の比較対象を12ポイント上回る正解率を示した研究。
+
+- **2026-10 · [Birth, Death and Diff: Insertion-Based Sequence Generation with Corrections](2026-2610.3431-birth-death-and-diff-insertion-based-sequence-generation-with-correction.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  挿入ベースのマスク拡散モデルに置換と削除の訂正操作を加え、積極的な並列デコードの誤りを後から直せるようにした生成手法。OpenWebTextで生成パープレキシティをFlexMDMの約半分にし、TinyGSMでは半分の前方計算回数で同じ精度を達成した。
 
 - **2026-09 · [Time-Anchored Diffusion Language Models: Latent-Space Caching for Fast Generation](2026-2609.37924-time-anchored-diffusion-language-models-latent-space-caching-for-fast-ge.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

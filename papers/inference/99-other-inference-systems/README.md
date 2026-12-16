@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（924本）
+## 自動生成の論文一覧（922本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -582,10 +582,6 @@
   実装：✓ ・ リポジトリ内被引用：0  
   凍結したMLPの繰り返し現れる入力領域を小さな局所予測器として事後に保存する近似キャッシュを提案し、グラフスペクトル座標による領域階層と木の動的計画法による予算配分で、Qwen3.5-9BのMLP呼び出しの24から28パーセントを置換してバッチ1デコードで最大1.38倍を実測し、利得が成り立つ条件をヒット率と固定費の損益規則として定量化した。
 
-- **2026-12 · [LatentJoin: Subspace RoPE-Phase Repair and Spectral Anomaly Governance for Fork-Join KV Reuse in Autonomous Network Agent Systems](2026-2612.21308-latentjoin-subspace-rope-phase-repair-and-spectral-anomaly-governance-fo.md)**  
-  実装：[✓](https://github.com/batistado/latentjoin) ・ リポジトリ内被引用：0  
-  ところが近年のオープンウェイト推論モデルが採用するMulti-Head Latent 注意機構（MLA）では、KV再利用に3つの結びついた困難がある。
-
 - **2026-12 · [CrossReplay: Prefix Caching Across Hybrid Language Models](2026-2612.10955-crossreplay-prefix-caching-across-hybrid-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   マルチエージェントのワークフローでは、あるモデルが処理した文脈を別のモデルが引き継ぐ場面が増えている。テキストで渡すと受信側は同じ文脈を再びプリフィルしなければならず、送信側が既に払った計算を繰り返す。内部状態を直接渡せばこの無駄は消えるが、ハイブリッドモデルでは事情が違う。
@@ -825,10 +821,6 @@
 - **2026-10 · [Breaking Diffusion: Parallel Reasoning with Draft Refinement](2026-2610.26542-breaking-diffusion-parallel-reasoning-with-draft-refinement.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   拡散の逆遷移を捨て、完全な下書きを並列に書き直し、トークン自身の証拠を割り引いたキャビティエネルギーで候補を採否する推論方式で、6MモデルがCountdown-5で44.4パーセント、Sudoku-Extremeで93.9パーセントを記録する。
-
-- **2026-10 · [Birth, Death and Diff: Insertion-Based Sequence Generation with Corrections](2026-2610.3431-birth-death-and-diff-insertion-based-sequence-generation-with-correction.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  挿入ベースのマスク拡散モデルに置換と削除の訂正操作を加え、積極的な並列デコードの誤りを後から直せるようにした生成手法。OpenWebTextで生成パープレキシティをFlexMDMの約半分にし、TinyGSMでは半分の前方計算回数で同じ精度を達成した。
 
 - **2026-10 · [Beyond 4 bits: Data-Centric Post-training Quantization and Recovery](2026-2610.28537-beyond-4-bits-data-centric-post-training-quantization-and-recovery.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

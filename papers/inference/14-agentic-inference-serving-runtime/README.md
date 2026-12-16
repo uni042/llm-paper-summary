@@ -24,7 +24,7 @@
 - [10-kv-cache-offload-recomputation](../10-kv-cache-offload-recomputation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（152本）
+## 自動生成の論文一覧（153本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/14-agentic-inference-serving-runtime/)
 
@@ -266,6 +266,10 @@
 - **2026-12 · [Once Generated, Many Times Served: Characterizing and Exploiting Content Recycling in Deep Research Agent Inference](2026-2612.09298-once-generated-many-times-served-characterizing-and-exploiting-content-r.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   ディープリサーチエージェントは、監督役が課題を分解して調査役へ割り当て、各調査役がWebを検索して要約を書き、監督役が要約を見て追加調査を判断し、最後に執筆役が全要約を読んで引用付きの長いレポートを書く多段システムである。
+
+- **2026-12 · [LatentJoin: Subspace RoPE-Phase Repair and Spectral Anomaly Governance for Fork-Join KV Reuse in Autonomous Network Agent Systems](2026-2612.21308-latentjoin-subspace-rope-phase-repair-and-spectral-anomaly-governance-fo.md)**  
+  実装：[✓](https://github.com/batistado/latentjoin) ・ リポジトリ内被引用：0  
+  ところが近年のオープンウェイト推論モデルが採用するMulti-Head Latent 注意機構（MLA）では、KV再利用に3つの結びついた困難がある。
 
 - **2026-12 · [Eidolon: Accelerating OS Agent Serving with Speculative Action Execution](2026-2612.21689-eidolon-accelerating-os-agent-serving-with-speculative-action-execution.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
