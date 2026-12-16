@@ -1,5 +1,5 @@
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（406本）
+## 自動生成の論文一覧（408本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/19-inference-evaluation-benchmarking/)
 
@@ -24,13 +24,13 @@
   実装：[✓](https://github.com/viridisGreen/EarlyTom) ・ リポジトリ内被引用：5  
   既存の圧縮方式の多くは、視覚符号化器が全トークンを処理し終えた後に間引く。単一NVIDIA A100上のLLaVA-OneVision-7Bでは、言語モデルへ入る視覚トークンを元の10%に保つ条件で、最初のトークンまでの時間（Time to First Token; TTFT）が889.9ミリ秒から336.2ミリ秒へ短縮し、約2.65倍の逆数比となる。
 
+- **2026-04 · [Watt Counts: Energy-Aware Benchmark for Sustainable LLM Inference on Heterogeneous GPU Architectures](2026-2604.09048-watt-counts-energy-aware-benchmark-for-sustainable-llm-inference-on-hete.md)**  
+  実装：✓ ・ リポジトリ内被引用：5  
+  逆に常時待機する低負荷サーバでは、ピーク処理能力よりアイドル時の消費電力が支配的になり、別のGPUが有利になり得る。Watt Countsは、こうしたモデル、GPU、運用負荷の三者の相互作用を比較するための公開データセットと測定基盤を提案する。
+
 - **2026-02 · [Parallel-Probe: Towards Efficient Parallel Thinking via 2D Probing](2026-2602.03845-parallel-probe-towards-efficient-parallel-thinking-via-2d-probing.md)**  
   実装：[✓](https://github.com/zhengkid/Parallel-Probe) ・ リポジトリ内被引用：5  
   多数派の答えが途中で既に確定していても、最後まで生成する方式では長い少数経路の完了待ちと総生成トークンが残る。論文の表1では、Qwen3-0.6Bの数学3ベンチマーク平均で、固定64経路の多数決に比べ正答率22.8%から23.3%へ変化しつつ、逐次トークン31.6千個から20.3千個、総トークン945.7千個から735.3千個へ減少した。
-
-- **2026-04 · [Watt Counts: Energy-Aware Benchmark for Sustainable LLM Inference on Heterogeneous GPU Architectures](2026-2604.09048-watt-counts-energy-aware-benchmark-for-sustainable-llm-inference-on-hete.md)**  
-  実装：✓ ・ リポジトリ内被引用：4  
-  逆に常時待機する低負荷サーバでは、ピーク処理能力よりアイドル時の消費電力が支配的になり、別のGPUが有利になり得る。Watt Countsは、こうしたモデル、GPU、運用負荷の三者の相互作用を比較するための公開データセットと測定基盤を提案する。
 
 - **2026-03 · [Token Reduction via Local and Global Contexts Optimization for Efficient Video Large Language Models](2026-2603.01400-token-reduction-via-local-and-global-contexts-optimization-for-efficient.md)**  
   実装：✓ ・ リポジトリ内被引用：4  
@@ -297,6 +297,14 @@
 - **2026-12 · [Evaluating Parallelism Strategies in LLM Inference via Performance Modeling and Benchmarking](2026-2612.17570-evaluating-parallelism-strategies-in-llm-inference-via-performance-model.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   Perlmutter（最大64×A100）上のLlama-3.1-70BとAlps（最大32×GH200）上のGPT-OSS-120B（MoE）を対象に、vLLMのTP/PP/DP/EP数千構成を15万GPU時間超で実測し、実行同時数 Nrun = min(D, KVcap) により「KV容量律速」と「需要律速」を判別する解析モデルと…
+
+- **2026-12 · [Estimating LLM Serving Latency Near and Beyond the Training Data](2026-2612.25078-estimating-llm-serving-latency-near-and-beyond-the-training-data.md)**  
+  実装：[✓](https://github.com/ymoslem/ServeRoofline) ・ リポジトリ内被引用：0  
+  そこで上限への補正を実測ランから学習する方式を複数用意し、公開ベンチマークInferenceXの3,286ランで、GPU、GPU系統、モデル、アテンション設計などを段階的に伏せる6段階のホールドアウトで誤差を測る。訓練データの近傍では学習補正の中央値誤差は11.7〜12.4%で、上限そのものの68.5%を大きく下回る。
+
+- **2026-12 · [CAPE-MoE: Context-Adaptive Pooling of Experts for On-Device Language Models](2026-2612.24005-cape-moe-context-adaptive-pooling-of-experts-for-on-device-language-mode.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  Mixture of エキスパート（MoE、専門家の混合）は総容量とトークンあたり計算を分離できるが、エキスパートの重みが常駐できなければ意味がない。
 
 - **2026-12 · [AlignKV: Exact Evidence Recovery via Future-Use Distillation and Block-Aligned KV Selection](2026-2612.01782-alignkv-exact-evidence-recovery-via-future-use-distillation-and-block-al.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

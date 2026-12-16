@@ -23,7 +23,7 @@
 - [11-llm-serving-scheduling-disaggregation](../11-llm-serving-scheduling-disaggregation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（290本）
+## 自動生成の論文一覧（291本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/13-sparse-attention/)
 
@@ -33,11 +33,11 @@
 ### 注目：直近12か月・リポジトリ内で被引用（2026-01〜2026-12）
 
 - **2026-04 · [DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence](2026-2606.19348-deepseek-v4-towards-highly-efficient-million-token-context-intelligence.md)**  
-  実装：[✓](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro/tree/main/inference) ・ リポジトリ内被引用：134  
+  実装：[✓](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro/tree/main/inference) ・ リポジトリ内被引用：136  
   長いコンテキストのデコードでは、各生成トークンが過去の大量のKey/Valueを参照するため、KVのメモリ占有量と注意演算が制約になる。DeepSeek-V4は一様な密注意を用いず、圧縮疎注意（Compressed Sparse 注意機構、CSA）と高圧縮注意（Heavily Compressed 注意機構、HCA）を交互に配置する。
 
 - **2026-02 · [GLM-5: from Vibe Coding to Agentic Engineering](2026-2602.15763-glm-5-from-vibe-coding-to-agentic-engineering.md)**  
-  実装：[✓](https://github.com/zai-org/GLM-5) ・ リポジトリ内被引用：101  
+  実装：[✓](https://github.com/zai-org/GLM-5) ・ リポジトリ内被引用：103  
   前世代GLM-4.5の3550億/320億活性と比較すると、総容量を増やしながら毎トークンの計算増加を限定する設計である。論文は長系列の注意計算で約1.5〜2倍の削減効果を述べるが、これは全システムの要求処理率が一律2倍になるという意味ではない。
 
 - **2026-03 · [IndexCache: Accelerating Sparse Attention via Cross-Layer Index Reuse](2026-2603.12201-indexcache-cross-layer-index-reuse.md)**  
@@ -45,11 +45,11 @@
   各層で繰り返す疎注意のトークン選択を一部の層だけで計算し、後続層に再利用する。30B DSAモデルの200K文脈でインデクサ計算を75%削減し、プリフィルを1.82倍、デコードを1.48倍高速化した。
 
 - **2026-08 · [On the Design of Qwen3.8-Next Architecture: Evaluation, Efficiency, and Training Stability](2026-2608.30320-on-the-design-of-qwen3-8-next-architecture-evaluation-efficiency-and-tra.md)**  
-  実装：[✓](https://github.com/QwenLM/FlashQLA) ・ リポジトリ内被引用：33  
+  実装：[✓](https://github.com/QwenLM/FlashQLA) ・ リポジトリ内被引用：34  
   Qwen3.8-Flash-Nextは履歴を再帰状態へ要約し、圧縮した疎注意機構で長文脈を検索する。論文は1M文脈で注意機構の計算時間を短縮し、検索品質も比較する。
 
 - **2026-06 · [MiniMax Sparse Attention](2026-2606.13392-minimax-sparse-attention.md)**  
-  実装：[✓](https://github.com/MiniMax-AI/MSA) ・ リポジトリ内被引用：25  
+  実装：[✓](https://github.com/MiniMax-AI/MSA) ・ リポジトリ内被引用：26  
   対象：100万トークン級の長文脈推論・学習における、GQA対応の学習可能なブロック疎注意。一次論文は2026年6月12日改訂の第2版。速度の値は「モデル全体の推論速度」ではなく、論文の注意演算実装をH800で測った値として読む。
 
 - **2026-03 · [HISA: Efficient Hierarchical Indexing for Fine-Grained Sparse Attention](2026-2603.28458-hisa-efficient-hierarchical-indexing-for-fine-grained-sparse-attention.md)**  
@@ -160,6 +160,10 @@
   実装：✓ ・ リポジトリ内被引用：3  
   ブロック疎注意（block sparse 注意機構）は、過去トークンを一定長のブロックへ区切り、各ブロックの代表ベクトルと現在の問い合わせの類似度から重要なブロックだけを読み込む。Llama-3.1-8B、Qwen3-8B、Qwen3-32BのRULERとLongBenchで、Quest・ArkValeを同じKV予算4%、平均ブロック長32の条件で比較した。
 
+- **2026-10 · [UlaCache: Unified Logical Addressing for Sparse LLM Serving](2026-2610.29820-ulacache-unified-logical-addressing-for-sparse-llm-serving.md)**  
+  実装：[✓](https://github.com/scitix/UlaCache) ・ リポジトリ内被引用：2  
+  GPUとCPUのメモリを1つの論理アドレス空間にまとめ、複製ではなく異なるKVを置くことで有効容量を増やすKV管理システム。テンソル並列の複製も排し、共有プールの置換を並列化したLRUで処理することで、同一予算でHiSparseの最大11.4倍のKV容量と高いデコードスループットを得る。
+
 - **2026-10 · [Accelerating Cross-Model LLM Inference via Attention Map Reuse](2026-2610.14688-accelerating-cross-model-llm-inference-via-attention-map-reuse.md)**  
   実装：[✓](https://github.com/PKU-DAIR/MapFlow) ・ リポジトリ内被引用：2  
   異種モデル間でKV状態ではなく注意マップを再利用する提供基盤で、線形変換と部分再計算、疎圧縮と融合カーネルにより、品質を保ちながら初回トークン遅延を15から20パーセント減らしスループットを最大25パーセント高めた。
@@ -227,10 +231,6 @@
 - **2026-11 · [FlashOffloading: Low-Latency KV Cache Offloading for Long-Context LLM Serving](2026-2611.07542-flashoffloading-low-latency-kv-cache-offloading-for-long-context-llm-ser.md)**  
   実装：[✓](https://github.com/vllm-project/vllm-ascend/tree/releases/v0.30.0) ・ リポジトリ内被引用：1  
   KVの正本をホストDRAMに置き、プリフィルは層単位の回転バッファ、デコードは逆引き疎索引と融合カーネルでオフロード遅延を削ることで、TPOT 30ミリ秒制約の下でプリフィル最大1.38倍・デコード最大1.91倍のスループットと512K〜1Mトークン系列の処理可能性を実現した、長文脈向けKV全面オフロード基盤。
-
-- **2026-10 · [UlaCache: Unified Logical Addressing for Sparse LLM Serving](2026-2610.29820-ulacache-unified-logical-addressing-for-sparse-llm-serving.md)**  
-  実装：[✓](https://github.com/scitix/UlaCache) ・ リポジトリ内被引用：1  
-  GPUとCPUのメモリを1つの論理アドレス空間にまとめ、複製ではなく異なるKVを置くことで有効容量を増やすKV管理システム。テンソル並列の複製も排し、共有プールの置換を並列化したLRUで処理することで、同一予算でHiSparseの最大11.4倍のKV容量と高いデコードスループットを得る。
 
 - **2026-10 · [Spin: Shadow Predictive Indexer for Sparse Attention](2026-2610.09025-spin-shadow-predictive-indexer-for-sparse-attention.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -397,6 +397,10 @@
 - **2026-12 · [PickPack: Scaling Context Extension To Millions Of Tokens With Sparse Attention](2026-2612.01902-pickpack-scaling-context-extension-to-millions-of-tokens-with-sparse-att.md)**  
   実装：[✓](https://github.com/skylight-org/PickPack) ・ リポジトリ内被引用：0  
   相対位置を学習窓へ写すPackと、写像下のスコアで遠方キーブロックをその場で飛ばすPickを1回の注意パスで合成する、学習不要の文脈拡張。疎化が注意のエントロピー上昇を抑えて拡張精度自体を上げることを示し、400万トークン（学習窓の16倍）でも公開レシピを11.6ポイント上回る精度と最大1.2倍の高速化を両立した。
+
+- **2026-12 · [Neighbors Share Challengers: Group Screening and Rent-or-Buy Anchors for Relayed Sparse Attention Routing](2026-2612.23940-neighbors-share-challengers-group-screening-and-rent-or-buy-anchors-for-.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  長文脈のスパース注意では、全キーを読む代わりに、クエリブロックごとに読むべきキーのチャンクを選ぶルーティングが要る。中継型ルーティングは、前の層と前のブロックで決めたルートを引き継ぎ、少数の候補は正確にスコアし、残りのチャンクは符号スケッチと呼ぶ短いビット表現との照合で、ルートへ入りうるチャレンジャだけを残す。
 
 - **2026-12 · [MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale](2026-2612.07395-minimax-sparse-attention-2-hardware-efficient-long-context-modeling-at-f.md)**  
   実装：[✓](https://github.com/MiniMax-AI/MiniMax-M4) ・ リポジトリ内被引用：0  
@@ -769,7 +773,7 @@
 ### 2年前（2025-01〜2025-12）
 
 - **2025-02 · [Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention](2025-2502.11089-native-sparse-attention-hardware-aligned-and-natively-trainable-sparse-a.md)**  
-  実装：✓ ・ リポジトリ内被引用：229  
+  実装：✓ ・ リポジトリ内被引用：230  
   Native Sparse 注意機構（NSA）は、長文脈Transformerの注意演算を、圧縮した長距離文脈、入力依存で選んだ重要ブロック、直近の局所窓という三つの枝に分ける疎注意方式である。注意カーネルは64K文脈で順伝播最大9.0倍、逆伝播最大6.0倍の実測高速化を報告する。
 
 - **2025-02 · [MoBA: Mixture of Block Attention for Long-Context LLMs](2025-2502.13189-moba.md)**  
@@ -1031,7 +1035,7 @@
   長文脈の自己回帰生成では、各新規トークンの問い合わせに対して過去の鍵・値キャッシュ（KVキャッシュ）を読み出すため、注意計算がGPUのメモリ帯域に律速されやすい。注意スコアへ大きく寄与する特徴チャネルを学習後の少量データで層別に校正し、そのチャネルだけを連続配置した小さなラベルキャッシュを作る。
 
 - **2024-10 · [TidalDecode: Fast and Accurate LLM Decoding with Position Persistent Sparse Attention](2024-2410.05076-tidaldecode-fast-and-accurate-llm-decoding-with-position-persistent-spar.md)**  
-  実装：[✓](https://github.com/DerrickYLJ/TidalDecode) ・ リポジトリ内被引用：27  
+  実装：[✓](https://github.com/DerrickYLJ/TidalDecode) ・ リポジトリ内被引用：28  
   系列が長くなるほど鍵値キャッシュは線形に増えるため、1トークンずつ生成する復号では演算より高帯域メモリからの読出しが律速になりやすい。論文の例ではLLaMA-2-7Bを半精度、128K文脈で使うと鍵値キャッシュだけで64GBになる。疎注意（sparse 注意機構）は全過去トークンの一部だけを注意計算へ入れることで、この読出し量を減らす。
 
 - **2024-06 · [SampleAttention: Near-Lossless Acceleration of Long Context LLM Inference with Adaptive Structured Sparse Attention](2024-2406.15486-sampleattention-near-lossless-acceleration-of-long-context-llm-inference.md)**  
