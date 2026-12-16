@@ -100,6 +100,20 @@ b11888からb11912までの差分を追加。すべてpre-release開発ビルド
 
 一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b11901 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11905 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11909 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11910 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11912
 
+## 2026-12-16 — llama.cpp v1.2.0（正式版）／開発ビルド b13355〜b13385
+
+正式版が v1.1.1 から **v1.2.0**（2026-12-16T10:52Z、pre-releaseではない）へ進んだ。あわせて開発ビルドは b13385（2026-12-16）まで進んだ（この帯でrelease tagの存在を公式releases APIで確認したのは b13355・b13356・b13357・b13358・b13359・b13360・b13361・b13362・b13363・b13364・b13368・b13369・b13370・b13372・b13373・b13375・b13377・b13378・b13382・b13385 の20件。いずれもpre-release。番号の範囲であって全番号にreleaseがある意味ではない）。重要変更だけを拾う。
+
+- **v1.2.0（正式版）**: 新規対応として clef-2、Cohere Transcribe 2.0、NVIDIA Nemotron 3.5 Decision 8B BF16、Spark 2.5向けDSpark draftを追加し、KolibriをBienenelfeへ改名（llama.cpp側のmodel名の変更であり、LLMリリース側の新規ページ化の判断とは別）。MoE cacheを拡張し、graph内expert lookup、pipelined direct I/O、decode時のprefill scratch space再利用を追加。draft contextのcompute bufferをtargetと共有する。`llama-server` に `.sock` 制御endpointを持つservice modeと `llama service` を追加し、`--no-chat-input-special` と `/models/unload?wait=1` も追加。multimodalの画像decodeをWuffsへ移し、Reverb・Phonon・Fish AudioのTTS modelを追加。Llama ChatはMCPを内蔵extension化する等の再構成。ggmlはv1.3.0へ更新。
+- **ggml-cpu: tiled flash attentionで量子化・非対称KVに対応（b13355）**: CPUのtiled flash attentionで量子化KVと非対称KVを扱えるようにした。KV cacheのメモリ削減経路がCPU側でも広がる変更。
+- **CUDA: MoEのMUL_MAT_ID tileをexpertごとに連続化（b13357）／BF16 residualをMMVQ・MMVFへ融合（b13361）**: MoE行列積のtile配置の連続化と、decode向け行列ベクトル積への残差融合で中間処理を減らす。
+- **ggml: SSM_CONVとGATED_DELTA_NETのq・k・vへBF16対応（b13362）**: CPU・CUDAで対象演算のBF16経路を追加。hybrid／recurrent系modelの実行範囲を広げる。
+- **Vulkan: Honeykrisp向けscalar flash attentionでK/Vをshared memoryへstage（b13364）**: Apple GPU（Asahi Linux、cooperative matrixが8x8x8のみでscalar経路を取る条件）固有の最適化。release noteの数値（M3 Max・test-backend-ops perf、head size 128・f16で1.70→3.62 TFLOPS等）は当該環境固有の条件付き値であり、一般の生成速度ではない。
+- **MoE cache: looped MoE layer間でphysical expert bankを重複排除（b13370）**: 同じphysical expertを複数logical layerが共有するlooped modelで、expert bytesを一度だけ登録しhost memoryの二重計上を避ける。
+- **server: disk cacheを実装（b13372）**: prompt cacheをdiskへ保存・再利用できるようにした（短いpromptはskip、checkpoint数の制限、draft contextごとの分離、保存成功後のeviction等を含む）。server再起動をまたぐprompt再利用が可能になる運用面の変更。
+
+一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13355 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13357 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13361 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13362 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13364 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13370 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13372
+
 ## 2026-12-15 — llama.cpp b13298〜b13350（開発ビルド）
 
 b13269の続き。開発ビルドは b13350（2026-12-15）まで進んだ（この帯でrelease tagの存在を公式releases APIで確認したのは b13298・b13299・b13302・b13304・b13327・b13331・b13332・b13333・b13334・b13335・b13338・b13340・b13341・b13342・b13343・b13344・b13345・b13346・b13350 の19件）。いずれもpre-releaseの開発ビルドであり正式版ではない（正式版はv1.1.1のまま）。番号の範囲であって全番号にreleaseがある意味ではない。重要変更だけを拾う。性能値は各release noteに公表されていないため倍率は記録しない。

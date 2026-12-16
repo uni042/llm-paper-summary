@@ -69,6 +69,11 @@
 
 ## 最新更新
 
+### 2026-12-17 — llama.cpp v1.2.0／開発ビルド b13385まで
+
+- **llama.cpp v1.2.0（正式版、2026-12-16 UTC）／開発ビルド b13355〜b13385**: 正式版がv1.1.1からv1.2.0へ進んだ（clef-2・Cohere Transcribe 2.0・Nemotron 3.5 Decision 8B BF16・Spark 2.5向けDSpark draftの対応追加、Kolibri→Bienenelfe改名、MoE cache拡張（graph内expert lookup・pipelined direct I/O・prefill scratch再利用）、draft contextのcompute buffer共有、llama-server service mode、ggml v1.3.0等）。開発ビルドではserver disk cache、looped MoEのexpert bank重複排除、CPU tiled flash attentionの量子化・非対称KV対応等。[llama.cpp](inference-engines/llama-cpp/)
+- その他の監視対象フレームワーク（vLLM v0.35.0 / vLLM-Omni v0.35.0rc1 / SGLang v1.0.0 / TensorRT-LLM正式版v1.3.0（1.4系はrc7まででRCのみのため記録対象外） / TensorRT Edge-LLM v0.12.1 / ExLlamaV3 v1.7.4 / Ollama正式版v0.40.22（v0.40.23系はRCのみ） / LightLLM v1.2.0 / LMDeploy v0.18.0 / MLX v0.32.5・MLX-LM v0.32.2 / ROCm rocm-7.14.0 / DeepSpeed v0.20.3 / Megatron系 core_v0.20.1 / torchtitan v0.4.0 / HF Transformers v5.27.1）と、収録済みLLM系列（Qwen / DeepSeek / Gemma / Llama / Mistral / GLM / Kimi / MiniMax / Phi / Claude / Gemini / Grok / MiniCPM / StepFun / Liquid AI / Meta Muse / Recursive / Microsoft MAI / OpenAI GPT）に重要更新なし。新規系列候補としてPerplexity Hydra 1 Flash（2026-12-16、321B MoEのopen-weight research model、HF model cardで存在を確認）を確認したが、llm-releases/ に同系列ページがないため記録しなかった。保留中の判断事項（MiniMax M4の収録可否、NVIDIA SoloSpec adapterの遡及記録、Aleph Alpha Bienenelfe-Miniの新規ページ化）は現状維持（llama.cpp v1.2.0のKolibri→Bienenelfe改名はフレームワーク側の記録であり、Bienenelfe-Miniのページ化判断とは別に扱う）。
+
 ### 2026-12-16 — Nemotron 3.5 Decision／llama.cpp開発ビルド b13350まで
 
 - **モデル新規公開1件**: Nemotron 3.5 Decision 8B（2026-12-15、NVIDIA、NVIDIA初のdecision model。総8.49B、text生成をせずstate・質問・選択肢から各選択肢の確率を1回のforwardで返す。最大131,072-token入力、BF16 / NVFP4重みをOpenMDW-1.1で公開）。詳細はLLMリリース一覧側（llm-releases/nvidia.md）。
