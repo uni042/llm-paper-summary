@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "MoMA: Query-Anchored Moment Merging for Reusable Video KV Caches",
+      "source_url": "https://arxiv.org/abs/2612.24377",
+      "year": 2026,
+      "published": "2026-12-15",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Video assistants often answer multiple questions about the same video, making it useful to retain the video's key-value (KV) cache. However, a long video's cache can be nearly as large as the model itself, e.g., 14.8 GB for 1024 frames at 448x448 resolution on Qwen3-VL-8B, whose weights take about 17.5 GB. Compressing the cache once for unknown future questions is challenging: token selection may discard information needed by later questions, while simple merging cannot adapt to how questions reweight tokens. We propose MoMA (Moment Merging at a query Anchor), which approximates each merged group's attention mass and query-dependent output using attention-weighted moments around a query center calibrated on held-out videos. MoMA requires no per-video fitting and offers two bounded readouts: clipped Taylor (MoMA-Tc) and sigma-point (MoMA-S). We evaluate MoMA on Qwen2.5-VL, Qwen3-VL, and LLaVA-OneVision with Video-MME and OVO-Bench at 4x and 8x compression. MoMA-Tc achieves the lowest mean answer KL divergence among selection and merging methods in 10 of these 12 settings. On OVO-Bench at 4x, it reduces mean KL by 28-43% relative to the strongest question-agnostic selector and outperforms per-video fitting with Attention Matching. With 1024 frames on LVBench, MoMA-S at 8x on 448x448 inputs achieves 53.4% accuracy versus 49.5% for uncompressed 224x224 inputs, while using a smaller stored KV prefix (2.82 versus 4.51 GB). MoMA also combines with quantization: at roughly 8x byte compression, 4-bit MoMA-S improves full-cache answer agreement from 88.4% to 94.2% compared with 2-bit quantization alone.",
+      "identifiers": [
+        "SemanticScholar:1fe72a71afe6e4169d36f1a758e2d91e574be3ac"
+      ],
+      "semantic_scholar_id": "1fe72a71afe6e4169d36f1a758e2d91e574be3ac",
+      "canonical_id": "arXiv:2612.24377",
+      "arxiv_id": "2612.24377",
+      "authors": [
+        "Xiong-Feng Ying",
+        "Guang Chen",
+        "Yu-Tao Rao",
+        "Yi-Wen Ye",
+        "Xiao-Hai Li",
+        "Xiu-Heng Wang",
+        "Zhan-Ping Jin",
+        "Yang Gao"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "同一動画への複数質問で再利用する動画KVキャッシュを、クエリ中心の注意モーメントでマージ圧縮するMoMAを提案し、4〜8倍圧縮と量子化併用まで含めKVキャッシュ再利用機構への直接貢献が確認できるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "Asymmetric Optical Broadcast Memory: Slow Fiber for Fast Prefill",
+      "source_url": "https://arxiv.org/abs/2612.24686",
+      "year": 2026,
+      "published": "2026-12-15",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "An Optical Broadcast Memory (OBM) removes model weights from accelerator HBM by broadcasting them over fiber to activation-stationary accelerators, and it serves LLM decode at the throughput of an HBM baseline or better. Prefill is the harder half. A prompt brings thousands of tokens, but a pass can apply a streamed weight to only as many tokens as the accelerator keeps up with at the fiber rate: 262 at 3.2 TB/s. Long prompts must be chunked over many passes or spread over many accelerators with context parallelism (CP). We show that prefill on OBM wants a slower fiber. At the compute knee, prefill throughput does not depend on the fiber rate, so lighting k times fewer wavelengths per prefill accelerator raises the tokens per pass k-fold for free. We call an OBM whose prefill lines run slower than its decode line asymmetric. The larger batch hides CP's key-value exchange behind attention, gives the routed experts of mixture-of-experts models enough tokens to use much more of their compute, and frees wavelengths for independent lockstep sublines. Its price is on-chip capacity: the stationary activations grow with k, from 8 MB at full rate to 130 MB at k = 16. On 80,000 accelerators serving Llama-3.1-405B, Llama-4-Maverick and DeepSeek-V4-Pro on ShareChat, asymmetric OBM with CP delivers 0.94 times, 0.71 times and 0.88 times the prefill throughput of an HBM baseline at 1.01 times, 1.08 times and 0.99 times its energy per token, prefills a 32k-token prompt in 0.06-0.34 seconds, and removes 4.00-8.44 PB of HBM. Chunking alone loses 2-9% more throughput to attention slack and takes 2.3-3.8 seconds for the same prompt. With prefix caching, chat prefill shrinks to one new token per ten output tokens; running it inside the decode line then cuts the median TTFT by up to 11 times and avoids moving cached KV, but it does not raise throughput and needs a fallback pool sized for peaks.",
+      "identifiers": [
+        "SemanticScholar:aeb20c56e7bf4f9e764ab7bde6655ecd862bd266"
+      ],
+      "semantic_scholar_id": "aeb20c56e7bf4f9e764ab7bde6655ecd862bd266",
+      "canonical_id": "arXiv:2612.24686",
+      "arxiv_id": "2612.24686",
+      "authors": [
+        "Hannah Atmer",
+        "Stefanos Kaxiras"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "光ブロードキャストメモリ上でプリフィルのファイバレートをデコード側より遅くする非対称構成を提案し、コンテキスト並列のKV交換を隠蔽しながらプリフィルスループットを保つサービングアーキテクチャの機構が要旨で確認できるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "Forgetting Is Affordable When Information Is Recoverable: Unbounded-Context Hybrid LLMs with $O(1)$ GPU Memory",
+      "source_url": "https://arxiv.org/abs/2612.24831",
+      "year": 2026,
+      "published": "2026-12-15",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Conventional key-value (KV) caches grow linearly in GPU memory with context length $T$. We introduce SpillKV, a four-tier memory architecture for hybrid recurrent-attention LLMs built on one principle: forgetting is affordable when information is recoverable. SpillKV bounds GPU memory and per-step cache reads to $O(1)$ across recent tokens (L0), a fixed recurrent summary (L1), and learned verbatim passages (L2), while mirroring the full transcript as host text (L3). Through frozen-prefill reinforcement learning over internal cache-status cues, the model learns to tell what it remembers from what has faded or overflowed--answering directly when facts fit in GPU memory, or searching L3 and re-reading excerpts without prefix recomputation. On Qwen3.5-9B and Qwen3.6-35B-A3B, SpillKV yields three findings: (i) general skill is preserved (comparable five-benchmark averages); (ii) forgetting stays recoverable across millions of tokens--reaching 8/9 boundary-exact (5/9 strict) paired 4M recall on 9B in flat GPU memory vs. 1/9 for 16x YaRN, and adaptively shifting 9B 1M lookups from 0% to 100% across 1--10,000 facts; and (iii) selective memory strengthens long-horizon agents, more than doubling 35B-A3B LongMemEval over a matched sliding-window agent (20.5 to 45.3 at $KV \\le 768$, ~130x smaller than 100K Full-GQA KV).",
+      "identifiers": [
+        "SemanticScholar:7ffe93c22c0ade991458b6affc5a0bdcbd239137"
+      ],
+      "semantic_scholar_id": "7ffe93c22c0ade991458b6affc5a0bdcbd239137",
+      "canonical_id": "arXiv:2612.24831",
+      "arxiv_id": "2612.24831",
+      "authors": [
+        "Ying-Ming Mao",
+        "Siyuan Feng"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "ハイブリッド回帰型LLM向けに、GPU上の直近トークン・固定サイズ回帰要約・学習済み逐語パッセージ・ホスト側全文の4層メモリ階層SpillKVを提案し、GPUメモリとステップあたりキャッシュ読み取りをO(1)に抑えるKVメモリ機構が要旨で確認できるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-a3e0f596bda2",
+    "round": "libimp-a3e0f596bda2978d-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 13,
+    "round_submission_count": 3,
+    "round_submission_index": 3,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-a3e0f596bda2978d-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-a3e0f596bda2978d-pre01.json",
+    "receipt": "sha256:43033a9f02c6011e0b34c6ddce34ae63039366aecfff4aa4d43c8c24b4d97158"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-a3e0f596bda2",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
