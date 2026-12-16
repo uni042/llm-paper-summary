@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-12-17 07:02:50 JST**
+> 自動生成: **2026-12-17 07:23:02 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -15,7 +15,7 @@
 | 未claim Research job | **2165** |
 | 直近24hのResearch処理完了 | **6** |
 | 最終Research処理完了 | **12-16 13:06:00 JST** |
-| 最終Discovery探索完了 | **12-16 07:19:13 JST** |
+| 最終Discovery探索完了 | **12-17 07:20:00 JST** |
 | 整合性異常 | **0** |
 
 ## 16KB未満論文サマリーの再監査
@@ -51,13 +51,13 @@
 
 | 指標 | 件数 |
 |---|---:|
-| 探索候補総数 | **160314** |
-| 処理済み | **63742** |
+| 探索候補総数 | **160329** |
+| 処理済み | **63757** |
 | 未処理Discovery候補 | **96572** |
 | 収録済み | **6648** |
 | Research / Audit候補へ昇格済み | **25** |
-| 無関係として除外 | **40937** |
-| 微妙として除外 | **16132** |
+| 無関係として除外 | **40940** |
+| 微妙として除外 | **16144** |
 
 ### 探索候補の事前フィルタリング（可逆）
 
@@ -116,7 +116,7 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **12-16 19:30:53 JST（11時間31分前）** |
+| 最終maintenance完了 | **12-16 19:30:53 JST（11時間52分前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |
@@ -137,18 +137,18 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 | 指標 | 現在値 |
 |---|---:|
 | 直近6hのResearch完了 | **0** |
-| 直近6hのDiscovery run | **0** |
-| 直近6hのDiscovery本文確認・分類 | **0** |
+| 直近6hのDiscovery run | **3** |
+| 直近6hのDiscovery本文確認・分類 | **29** |
 | 最終Research完了 | **12-16 13:06:00 JST** |
-| 最終Discovery完了 | **12-16 07:19:13 JST** |
+| 最終Discovery完了 | **12-17 07:20:00 JST** |
 
 ### 最新Library-first run
 
 - Research: **12-16 13:06:00 JST** / worker — / run muse-reaudit-20261216-1300 / 成果 **1件**
   - evidence: .survey/import-inbox/results/research/2025-f01e375eb12d-gap-a-global-adaptive-pruning-method-for-large-language-models.json
-- Discovery: **12-16 07:19:13 JST** / worker muse / run muse-20261216-latest-title-screen-b01
-  - 本文確認・分類 **1件** / accept **0件** / unrelated+borderline **1件**
-  - evidence: .survey/import-inbox/results/discovery/discovery-20261216-0716-muse-latest-title-screen-b01.json
+- Discovery: **12-17 07:20:00 JST** / worker muse / run muse-20261217-latest-b01::chunk-0001-of-0002
+  - 本文確認・分類 **20件** / accept **13件** / unrelated+borderline **7件**
+  - evidence: .survey/import-inbox/waiting/discovery/discovery-20261217-0720-muse-latest-b01--chunk-0001-of-0002.json
 
 ### Codex探索成果の反映状況
 
