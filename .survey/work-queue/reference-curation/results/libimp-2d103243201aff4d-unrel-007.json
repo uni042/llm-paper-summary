@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-2d103243201aff4d-unrel-007",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2612.23088",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2612.23088",
+    "identity_tokens": [
+      "arXiv:2612.23088"
+    ],
+    "reason": "TRACERはLLMをグラフ計算ソルバにする事後学習フレームワークで、対象はグラフ推論能力の向上であり、注意機構の改変も表現学習目的であって推論システムへの技術的貢献がないためunrelatedとした。",
+    "first_checked_at": "2026-12-16T22:19:25+00:00",
+    "last_checked_at": "2026-12-16T22:19:25+00:00",
+    "linked_from": [],
+    "title": "Large Language Models as Graph Computational Solvers via Topology-aware Residual Attention"
+  },
+  "processed_at": "2026-12-16T22:19:25+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-2d103243201a",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

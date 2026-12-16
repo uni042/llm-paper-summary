@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-a3e0f596bda2978d-border-003",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.24258",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.24258",
+    "identity_tokens": [
+      "arXiv:2612.24258"
+    ],
+    "reason": "KVキャッシュ上に独立プローブを置いて系列ラベリングを並列化する手法だが、主目的はラベリングという応用タスクの高速化であり、推論システム基盤への貢献というより応用側の工夫であるためborderlineとした。",
+    "first_checked_at": "2026-12-16T22:19:28+00:00",
+    "last_checked_at": "2026-12-16T22:19:28+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Highly Efficient Cache-Compliant Sequence Labelling Using Parallel Decision Probes"
+  },
+  "processed_at": "2026-12-16T22:19:28+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-a3e0f596bda2",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

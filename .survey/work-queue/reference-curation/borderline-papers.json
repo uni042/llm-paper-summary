@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-15T22:19:06+00:00",
-  "record_count": 16475,
+  "updated_at": "2026-12-16T22:19:30+00:00",
+  "record_count": 16487,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -260288,6 +260288,162 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "AttestMoE: Adaptive and Efficient Attestation Framework for Mixture-of-Experts LLMs"
+    },
+    "arXiv:2612.23842": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.23842",
+      "identity_tokens": [
+        "arXiv:2612.23842"
+      ],
+      "reason": "キャッシュ配慮型LLMルータの競合タイミング漏洩を検証するRouteLeakはルーティングのプライバシー分析が主目的で、推論性能を改善する機構の提案がないためborderlineとした。",
+      "first_checked_at": "2026-12-16T22:19:24+00:00",
+      "last_checked_at": "2026-12-16T22:19:24+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Contention Leakage Behind Cache-Aware LLM Routers"
+    },
+    "arXiv:2612.23325": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.23325",
+      "identity_tokens": [
+        "arXiv:2612.23325"
+      ],
+      "reason": "エッジでのLLM推論を類似プロンプトの入出力ペアキャッシュで省資源化する最適化だが、機構は意味的回答キャッシュという応用層の仕組みであり推論システム内部への貢献が薄いためborderlineとした。",
+      "first_checked_at": "2026-12-16T22:19:25+00:00",
+      "last_checked_at": "2026-12-16T22:19:25+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Resource-Constrained LLM Inference in Edge Computing Systems with Provable Guarantees"
+    },
+    "arXiv:2612.24291": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.24291",
+      "identity_tokens": [
+        "arXiv:2612.24291"
+      ],
+      "reason": "ConciseQuantは量子化による過剰反省を抑える学習時キャリブレーションであり、推論グラフ・ビット配分・デコード方策は不変と明記され、生成トークン削減も推論モデルの振る舞い経由の間接効果であるためborderlineとした。",
+      "first_checked_at": "2026-12-16T22:19:25+00:00",
+      "last_checked_at": "2026-12-16T22:19:25+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "ConciseQuant: Suppressing Redundant Reflection in Post-Training Quantization for Reasoning Models"
+    },
+    "arXiv:2612.24572": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.24572",
+      "identity_tokens": [
+        "arXiv:2612.24572"
+      ],
+      "reason": "IwaPEは位置符号化の数理的統一が主目的で、融合Triton注意カーネルを含むものの評価は学習時速度と小規模モデルの perplexity が中心であり、推論システムへの直接貢献が薄いためborderlineとした。",
+      "first_checked_at": "2026-12-16T22:19:25+00:00",
+      "last_checked_at": "2026-12-16T22:19:25+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "IwaPE: Symplectic Positional Encoding via the Iwasawa Decomposition"
+    },
+    "arXiv:2612.23894": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.23894",
+      "identity_tokens": [
+        "arXiv:2612.23894"
+      ],
+      "reason": "SIFT-VLAはVLAモデルの視覚トークン削減で推論を高速化するが、主目的はロボット操作タスクの性能維持でありFlashAttention互換性も実行条件にとどまる応用寄りの手法であるためborderlineとした。",
+      "first_checked_at": "2026-12-16T22:19:25+00:00",
+      "last_checked_at": "2026-12-16T22:19:25+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "SIFT-VLA: Attention-Map-Free Relevance-Diversity Pruning for FlashAttention-Compatible Vision-Language-Action Inference"
+    },
+    "arXiv:2612.24497": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.24497",
+      "identity_tokens": [
+        "arXiv:2612.24497"
+      ],
+      "reason": "ループ型Transformerのスケーリングと事前学習品質が主目的で、KVキャッシュ25%削減やデコード遅延14.4%改善は共有ブロック再利用に伴う副次的効果にとどまり、推論システムへの直接貢献が薄いためborderlineとした。",
+      "first_checked_at": "2026-12-16T22:19:28+00:00",
+      "last_checked_at": "2026-12-16T22:19:28+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "HelixLoop: Scaling Looped Transformers with Loop Transition Blocks"
+    },
+    "arXiv:2612.24477": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.24477",
+      "identity_tokens": [
+        "arXiv:2612.24477"
+      ],
+      "reason": "実機CXL-PCMの特性評価が主目的のメモリハードウェア論文で、LLM推論のKVキャッシュオフロードは3つの評価シナリオの一つにすぎず、推論システム機構そのものの提案ではないためborderlineとした。",
+      "first_checked_at": "2026-12-16T22:19:28+00:00",
+      "last_checked_at": "2026-12-16T22:19:28+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Reviving Persistent Memory in the AI Era: Characterization and Guidelines for CXL-PCM"
+    },
+    "arXiv:2612.24258": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.24258",
+      "identity_tokens": [
+        "arXiv:2612.24258"
+      ],
+      "reason": "KVキャッシュ上に独立プローブを置いて系列ラベリングを並列化する手法だが、主目的はラベリングという応用タスクの高速化であり、推論システム基盤への貢献というより応用側の工夫であるためborderlineとした。",
+      "first_checked_at": "2026-12-16T22:19:28+00:00",
+      "last_checked_at": "2026-12-16T22:19:28+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Highly Efficient Cache-Compliant Sequence Labelling Using Parallel Decision Probes"
+    },
+    "arXiv:2612.24193": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.24193",
+      "identity_tokens": [
+        "arXiv:2612.24193"
+      ],
+      "reason": "共有KVページフォークによる非同期生成機構を含むものの、主目的は動画理解・ストリーミング対話というモデル能力と学習パイプラインであり、サービングシステムへの貢献は実行状態分離の一要素にとどまるためborderlineとした。",
+      "first_checked_at": "2026-12-16T22:19:28+00:00",
+      "last_checked_at": "2026-12-16T22:19:28+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "UniVIA: A Unified Video Intelligence Architecture for Offline Understanding and Duplex Streaming Interaction"
+    },
+    "arXiv:2612.23920": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.23920",
+      "identity_tokens": [
+        "arXiv:2612.23920"
+      ],
+      "reason": "ハイブリッドモデルの回帰状態がプリフィル時にKVキャッシュへ書き込む経路を反事実置換で追跡した解釈性分析であり、推論を高速化・省メモリ化する機構の提案がないためborderlineとした。",
+      "first_checked_at": "2026-12-16T22:19:28+00:00",
+      "last_checked_at": "2026-12-16T22:19:28+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Compute, Commit, Retrieve: How Recurrent Computation Reaches Attention Memory in Hybrid Language Models"
+    },
+    "arXiv:2612.24450": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.24450",
+      "identity_tokens": [
+        "arXiv:2612.24450"
+      ],
+      "reason": "線形難読化された隠れ状態から秘密変換を復元するPairLensは外部委託・分割推論のプライバシー攻撃が主目的であり、推論効率化の機構提案ではなくセキュリティ分析であるためborderlineとした。",
+      "first_checked_at": "2026-12-16T22:19:28+00:00",
+      "last_checked_at": "2026-12-16T22:19:28+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "PairLens: Uncloaking the Secret Representation Space of Linearly Obfuscated LLMs"
+    },
+    "arXiv:2612.23957": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.23957",
+      "identity_tokens": [
+        "arXiv:2612.23957"
+      ],
+      "reason": "GPU共置実行のPCIe帯域調停PACEはDLRM推論とGNN学習の共置が主評価で、オフロードLLM推論の改善も示すものの汎用GPU共有基盤の論文でありLLM推論への貢献は一用途にとどまるためborderlineとした。",
+      "first_checked_at": "2026-12-16T22:19:28+00:00",
+      "last_checked_at": "2026-12-16T22:19:28+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "PACE: PCIe Arbitration for Co-located GPU Execution"
     }
   }
 }

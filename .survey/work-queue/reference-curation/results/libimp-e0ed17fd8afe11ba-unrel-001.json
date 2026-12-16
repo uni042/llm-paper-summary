@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-e0ed17fd8afe11ba-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2612.24309",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2612.24309",
+    "identity_tokens": [
+      "arXiv:2612.24309"
+    ],
+    "reason": "タイトルを確認した結果、本論文は分布誘導型MoEアダプタによる継続的ブラインド画像品質評価（IQA）という画像評価分野の応用であり、LLM推論システムとは無関係な主題がタイトル自体に明示されているため、タイトル先行走査でunrelatedとした。",
+    "first_checked_at": "2026-12-16T22:19:29+00:00",
+    "last_checked_at": "2026-12-16T22:19:29+00:00",
+    "linked_from": [],
+    "title": "Boosting Continual Blind Image Quality Assessment with Distribution-Guided Mixture-of-Experts Adapters"
+  },
+  "processed_at": "2026-12-16T22:19:29+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-e0ed17fd8afe",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

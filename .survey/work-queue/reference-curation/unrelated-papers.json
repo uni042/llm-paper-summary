@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-12-15T22:19:06+00:00",
-  "record_count": 41172,
+  "updated_at": "2026-12-16T22:19:30+00:00",
+  "record_count": 41175,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -600052,6 +600052,42 @@
       "last_checked_at": "2026-12-15T22:19:04+00:00",
       "linked_from": [],
       "title": "QuorumGuard: Architecture, Verification, and Governance for Asynchronous Multi-Agent Consensus in Autonomous Systems"
+    },
+    "arXiv:2612.23341": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.23341",
+      "identity_tokens": [
+        "arXiv:2612.23341"
+      ],
+      "reason": "DUCKは高速重み言語モデルの学習時に勾配の時間伝播をチャンク境界で止める学習高速化・省メモリ手法であり、推論への具体的な適用や推論システムへの貢献が要旨で確認できないためunrelatedとした。",
+      "first_checked_at": "2026-12-16T22:19:25+00:00",
+      "last_checked_at": "2026-12-16T22:19:25+00:00",
+      "linked_from": [],
+      "title": "How Far Must Gradients Travel in Fast-Weight Language Models?"
+    },
+    "arXiv:2612.23088": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.23088",
+      "identity_tokens": [
+        "arXiv:2612.23088"
+      ],
+      "reason": "TRACERはLLMをグラフ計算ソルバにする事後学習フレームワークで、対象はグラフ推論能力の向上であり、注意機構の改変も表現学習目的であって推論システムへの技術的貢献がないためunrelatedとした。",
+      "first_checked_at": "2026-12-16T22:19:25+00:00",
+      "last_checked_at": "2026-12-16T22:19:25+00:00",
+      "linked_from": [],
+      "title": "Large Language Models as Graph Computational Solvers via Topology-aware Residual Attention"
+    },
+    "arXiv:2612.24309": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.24309",
+      "identity_tokens": [
+        "arXiv:2612.24309"
+      ],
+      "reason": "タイトルを確認した結果、本論文は分布誘導型MoEアダプタによる継続的ブラインド画像品質評価（IQA）という画像評価分野の応用であり、LLM推論システムとは無関係な主題がタイトル自体に明示されているため、タイトル先行走査でunrelatedとした。",
+      "first_checked_at": "2026-12-16T22:19:29+00:00",
+      "last_checked_at": "2026-12-16T22:19:29+00:00",
+      "linked_from": [],
+      "title": "Boosting Continual Blind Image Quality Assessment with Distribution-Guided Mixture-of-Experts Adapters"
     }
   }
 }
