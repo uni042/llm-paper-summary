@@ -1,0 +1,315 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261217-latest-b01::chunk-0001-of-0002",
+  "origin": "discovery_latest_search",
+  "reference_main_sha": "524f9b442a7c4a2e7f073770200c28ad767aa7f9",
+  "record_count": 20,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.24831",
+      "identity_tokens": [
+        "arXiv:2612.24831"
+      ],
+      "title": "Forgetting Is Affordable When Information Is Recoverable: Unbounded-Context Hybrid LLMs with $O(1)$ GPU Memory",
+      "reason": "ハイブリッド回帰型LLM向けに、GPU上の直近トークン・固定サイズ回帰要約・学習済み逐語パッセージ・ホスト側全文の4層メモリ階層SpillKVを提案し、GPUメモリとステップあたりキャッシュ読み取りをO(1)に抑えるKVメモリ機構が要旨で確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.24831",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-17T07:20:00+09:00",
+      "last_checked_at": "2026-12-17T07:20:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.24686",
+      "identity_tokens": [
+        "arXiv:2612.24686"
+      ],
+      "title": "Asymmetric Optical Broadcast Memory: Slow Fiber for Fast Prefill",
+      "reason": "光ブロードキャストメモリ上でプリフィルのファイバレートをデコード側より遅くする非対称構成を提案し、コンテキスト並列のKV交換を隠蔽しながらプリフィルスループットを保つサービングアーキテクチャの機構が要旨で確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.24686",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-17T07:20:00+09:00",
+      "last_checked_at": "2026-12-17T07:20:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.24497",
+      "identity_tokens": [
+        "arXiv:2612.24497"
+      ],
+      "title": "HelixLoop: Scaling Looped Transformers with Loop Transition Blocks",
+      "reason": "ループ型Transformerのスケーリングと事前学習品質が主目的で、KVキャッシュ25%削減やデコード遅延14.4%改善は共有ブロック再利用に伴う副次的効果にとどまり、推論システムへの直接貢献が薄いためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2612.24497",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-17T07:20:00+09:00",
+      "last_checked_at": "2026-12-17T07:20:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.24477",
+      "identity_tokens": [
+        "arXiv:2612.24477"
+      ],
+      "title": "Reviving Persistent Memory in the AI Era: Characterization and Guidelines for CXL-PCM",
+      "reason": "実機CXL-PCMの特性評価が主目的のメモリハードウェア論文で、LLM推論のKVキャッシュオフロードは3つの評価シナリオの一つにすぎず、推論システム機構そのものの提案ではないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2612.24477",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-17T07:20:00+09:00",
+      "last_checked_at": "2026-12-17T07:20:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.24377",
+      "identity_tokens": [
+        "arXiv:2612.24377"
+      ],
+      "title": "MoMA: Query-Anchored Moment Merging for Reusable Video KV Caches",
+      "reason": "同一動画への複数質問で再利用する動画KVキャッシュを、クエリ中心の注意モーメントでマージ圧縮するMoMAを提案し、4〜8倍圧縮と量子化併用まで含めKVキャッシュ再利用機構への直接貢献が確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.24377",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-17T07:20:00+09:00",
+      "last_checked_at": "2026-12-17T07:20:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.24258",
+      "identity_tokens": [
+        "arXiv:2612.24258"
+      ],
+      "title": "Highly Efficient Cache-Compliant Sequence Labelling Using Parallel Decision Probes",
+      "reason": "KVキャッシュ上に独立プローブを置いて系列ラベリングを並列化する手法だが、主目的はラベリングという応用タスクの高速化であり、推論システム基盤への貢献というより応用側の工夫であるためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2612.24258",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-17T07:20:00+09:00",
+      "last_checked_at": "2026-12-17T07:20:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.24193",
+      "identity_tokens": [
+        "arXiv:2612.24193"
+      ],
+      "title": "UniVIA: A Unified Video Intelligence Architecture for Offline Understanding and Duplex Streaming Interaction",
+      "reason": "共有KVページフォークによる非同期生成機構を含むものの、主目的は動画理解・ストリーミング対話というモデル能力と学習パイプラインであり、サービングシステムへの貢献は実行状態分離の一要素にとどまるためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2612.24193",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-17T07:20:00+09:00",
+      "last_checked_at": "2026-12-17T07:20:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.24005",
+      "identity_tokens": [
+        "arXiv:2612.24005"
+      ],
+      "title": "CAPE-MoE: Context-Adaptive Pooling of Experts for On-Device Language Models",
+      "reason": "オンデバイスMoE向けにセグメント共有エキスパートプールとSwiftKV境界での二段ルーティングを提案し、エキスパート重み転送量を抑えつつプリフィル計算を削減するMoE推論機構が要旨で確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.24005",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-17T07:20:00+09:00",
+      "last_checked_at": "2026-12-17T07:20:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.23920",
+      "identity_tokens": [
+        "arXiv:2612.23920"
+      ],
+      "title": "Compute, Commit, Retrieve: How Recurrent Computation Reaches Attention Memory in Hybrid Language Models",
+      "reason": "ハイブリッドモデルの回帰状態がプリフィル時にKVキャッシュへ書き込む経路を反事実置換で追跡した解釈性分析であり、推論を高速化・省メモリ化する機構の提案がないためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2612.23920",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-17T07:20:00+09:00",
+      "last_checked_at": "2026-12-17T07:20:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.23651",
+      "identity_tokens": [
+        "arXiv:2612.23651"
+      ],
+      "title": "DP-Prefix: Differentially Private Prefix Cache Sharing on LLM Serving Systems",
+      "reason": "複数ユーザー共有プリフィックスキャッシュのタイミング漏洩に対し、差分プライベートなアドミッション機構DP-Prefixを提案し、TTFT改善とキャッシュヒット維持を両立するサービング機構が要旨で確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.23651",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-17T07:20:00+09:00",
+      "last_checked_at": "2026-12-17T07:20:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.23239",
+      "identity_tokens": [
+        "arXiv:2612.23239"
+      ],
+      "title": "SoloSpec: Turning Any LLM into Its Own Diffusion Drafter",
+      "reason": "凍結した自己回帰モデル自身をLoRA切替で双方向ドラフタにするSoloSpecを提案し、検証側KVキャッシュ再利用やLiteTreeによるツリー検証まで含め投機的デコードへの直接貢献が確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.23239",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-17T07:20:00+09:00",
+      "last_checked_at": "2026-12-17T07:20:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.24012",
+      "identity_tokens": [
+        "arXiv:2612.24012"
+      ],
+      "title": "Where the Interconnect Time Goes in MoE Decode - from System-on-Wafer to Scale-Out Clusters",
+      "reason": "プリフィル・デコード分離MoEサービングの相互接続時間をboundnessで要因帰属するトレース駆動シミュレーションを提案し、ファブリックサイジングや投機的デコードの遅延償却など推論基盤の計測・設計への直接貢献が確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.24012",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-17T07:20:00+09:00",
+      "last_checked_at": "2026-12-17T07:20:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.23940",
+      "identity_tokens": [
+        "arXiv:2612.23940"
+      ],
+      "title": "Neighbors Share Challengers: Group Screening and Rent-or-Buy Anchors for Relayed Sparse Attention Routing",
+      "reason": "チャンク単位スパースアテンションのルート継承において近傍ブロック群を一括スクリーニングするConvoyを提案し、ルータ時間を削減し投機的デコード時のルータコストも下げる注意ルーティング機構が確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.23940",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-17T07:20:00+09:00",
+      "last_checked_at": "2026-12-17T07:20:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.23924",
+      "identity_tokens": [
+        "arXiv:2612.23924"
+      ],
+      "title": "DraftBridge: Bridging Neural Drafts and Context Reuse for Speculative Decoding",
+      "reason": "ニューラルドラフタの草稿プレフィックスで文脈を検索し検索継続と統合ツリーで検証するDraftBridgeを提案し、コード編集等の文脈再利用場面で投機的デコードを高速化する機構が要旨で確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.23924",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-17T07:20:00+09:00",
+      "last_checked_at": "2026-12-17T07:20:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.23918",
+      "identity_tokens": [
+        "arXiv:2612.23918"
+      ],
+      "title": "SpeCo: Unifying Draft Model Training for Speculative Decoding",
+      "reason": "投機的デコード用ドラフトモデルの単独事前学習とRLポリシー追従オンライン共学習を統一するSpeCoを提案し、非同期特徴生成やバブル時間の活用でドラフタ適応コストを隠蔽する訓練・サービング連携機構が確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.23918",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-17T07:20:00+09:00",
+      "last_checked_at": "2026-12-17T07:20:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.23699",
+      "identity_tokens": [
+        "arXiv:2612.23699"
+      ],
+      "title": "Feeding Draft Models Richer Target Features: Sparse Feature Fusion and Slot Mixing for Speculative Decoding",
+      "reason": "ブロック並列投機的デコードのドラフタへ疎な特徴混合SSMとスロット混合SlotMixを導入するDFusionを提案し、SGLang実装で受理長と出力TPSを改善するドラフタアーキテクチャの直接貢献が確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.23699",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-17T07:20:00+09:00",
+      "last_checked_at": "2026-12-17T07:20:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.23679",
+      "identity_tokens": [
+        "arXiv:2612.23679"
+      ],
+      "title": "CoPI: Efficient Near-State Replay for Speculative Decoding with Linear Attention",
+      "reason": "線形アテンション投機的デコードの受理プレフィックス状態再生をHBM近傍の処理インメモリアーキテクチャCoPIで実行し、GPU検証と再生を重ねるハードウェア機構が要旨で確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.23679",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-17T07:20:00+09:00",
+      "last_checked_at": "2026-12-17T07:20:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.25078",
+      "identity_tokens": [
+        "arXiv:2612.25078"
+      ],
+      "title": "Estimating LLM Serving Latency Near and Beyond the Training Data",
+      "reason": "LLMサービングのTPOTをルーフライン上限と学習補正で推定するServeRooflineと実測ベンチマークを提案し、未測定GPU・モデルへの遅延推定という推論基盤の計測・配備計画への直接貢献が確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.25078",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-17T07:20:00+09:00",
+      "last_checked_at": "2026-12-17T07:20:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.24450",
+      "identity_tokens": [
+        "arXiv:2612.24450"
+      ],
+      "title": "PairLens: Uncloaking the Secret Representation Space of Linearly Obfuscated LLMs",
+      "reason": "線形難読化された隠れ状態から秘密変換を復元するPairLensは外部委託・分割推論のプライバシー攻撃が主目的であり、推論効率化の機構提案ではなくセキュリティ分析であるためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2612.24450",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-17T07:20:00+09:00",
+      "last_checked_at": "2026-12-17T07:20:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.23957",
+      "identity_tokens": [
+        "arXiv:2612.23957"
+      ],
+      "title": "PACE: PCIe Arbitration for Co-located GPU Execution",
+      "reason": "GPU共置実行のPCIe帯域調停PACEはDLRM推論とGNN学習の共置が主評価で、オフロードLLM推論の改善も示すものの汎用GPU共有基盤の論文でありLLM推論への貢献は一用途にとどまるためborderlineとした。",
+      "source_url": "https://arxiv.org/abs/2612.23957",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-17T07:20:00+09:00",
+      "last_checked_at": "2026-12-17T07:20:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "parent_run_key": "muse-20261217-latest-b01",
+  "chunk_index": 1,
+  "chunk_count": 2,
+  "source_record_count": 28
+}
