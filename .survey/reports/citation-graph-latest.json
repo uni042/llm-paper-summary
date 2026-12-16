@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T04:39:55+00:00",
+  "generated_at": "2026-12-16T09:39:07+00:00",
   "paper_count": 6656,
   "edge_count": 79943,
   "citation_counts": {
@@ -4292,6 +4292,7 @@
     "papers/inference/14-agentic-inference-serving-runtime/2026-2612.17776-premix-towards-optimal-caching-for-hybrid-llm-serving.md": 0,
     "papers/inference/14-agentic-inference-serving-runtime/2026-2612.18163-redrsi-serve-a-trustworthy-high-efficiency-and-self-evolving-multi-agent.md": 0,
     "papers/inference/14-agentic-inference-serving-runtime/2026-2612.19820-specsched-a-coordinated-speculative-decoding-control-plane-for-multi-age.md": 0,
+    "papers/inference/14-agentic-inference-serving-runtime/2026-2612.21308-latentjoin-subspace-rope-phase-repair-and-spectral-anomaly-governance-fo.md": 0,
     "papers/inference/14-agentic-inference-serving-runtime/2026-2612.21580-build-on-recall-query-reusable-just-in-time-construction-for-on-device-a.md": 0,
     "papers/inference/14-agentic-inference-serving-runtime/2026-2612.21689-eidolon-accelerating-os-agent-serving-with-speculative-action-execution.md": 0,
     "papers/inference/14-agentic-inference-serving-runtime/2026-2612.22039-when-to-remember-working-set-scheduling-for-agentic-rl-rollouts.md": 0,
@@ -5631,6 +5632,7 @@
     "papers/inference/22-diffusion-decoding-efficiency/2026-2609.37924-time-anchored-diffusion-language-models-latent-space-caching-for-fast-ge.md": 0,
     "papers/inference/22-diffusion-decoding-efficiency/2026-2609.39859-fork-dllm-avoiding-the-flexibility-trap-in-diffusion-language-models.md": 0,
     "papers/inference/22-diffusion-decoding-efficiency/2026-2610.22099-tips-a-tiny-inference-time-policy-for-scaling-in-diffusion-language-mode.md": 0,
+    "papers/inference/22-diffusion-decoding-efficiency/2026-2610.3431-birth-death-and-diff-insertion-based-sequence-generation-with-correction.md": 0,
     "papers/inference/22-diffusion-decoding-efficiency/2026-2611.09239-duet-dual-sparse-inference-for-block-diffusion-language-models.md": 0,
     "papers/inference/22-diffusion-decoding-efficiency/2026-2611.10486-test-time-scaling-for-diffusion-language-models-with-frequency-aware-rem.md": 0,
     "papers/inference/22-diffusion-decoding-efficiency/2026-2611.21852-the-hidden-cost-of-moe-diffusion-decoding-profiling-and-fixing-the-sampl.md": 0,
@@ -6548,7 +6550,6 @@
     "papers/inference/99-other-inference-systems/2026-2610.30920-dconstrain-compiling-context-parameterized-transitions-for-diffusion-lan.md": 0,
     "papers/inference/99-other-inference-systems/2026-2610.31667-direct-pass-k-optimization-for-thought-pruning-balancing-quality-and-div.md": 0,
     "papers/inference/99-other-inference-systems/2026-2610.32492-accordion-elastic-depth-inference-via-fixed-prefix-layer-looping.md": 0,
-    "papers/inference/99-other-inference-systems/2026-2610.3431-birth-death-and-diff-insertion-based-sequence-generation-with-correction.md": 0,
     "papers/inference/99-other-inference-systems/2026-2610.35971-continue-or-restart-the-limits-of-early-failure-prediction-in-coding-age.md": 0,
     "papers/inference/99-other-inference-systems/2026-2610.36617-balanced-state-subspaces-with-spectral-rank-allocation-for-mamba-2-state.md": 0,
     "papers/inference/99-other-inference-systems/2026-2610.38255-parattt-parallelizing-test-time-training-layers-with-deep-memories.md": 1,
@@ -6592,7 +6593,6 @@
     "papers/inference/99-other-inference-systems/2026-2612.10955-crossreplay-prefix-caching-across-hybrid-language-models.md": 0,
     "papers/inference/99-other-inference-systems/2026-2612.12722-a-tile-based-sparse-grouped-query-attention-accelerator-for-long-context.md": 0,
     "papers/inference/99-other-inference-systems/2026-2612.18502-scale-weighted-lloyd-max-activation-codebooks-for-low-bit-llm-quantizati.md": 0,
-    "papers/inference/99-other-inference-systems/2026-2612.21308-latentjoin-subspace-rope-phase-repair-and-spectral-anomaly-governance-fo.md": 0,
     "papers/inference/99-other-inference-systems/2026-2612.21533-round-the-sink-not-the-basis-learned-sink-rounding-for-low-bit-llm-quant.md": 0,
     "papers/inference/99-other-inference-systems/2026-2b611e85a822-layer-wise-heterogeneity-guided-heterogeneous-pruning-an-llm-compression.md": 0,
     "papers/inference/99-other-inference-systems/2026-2fe550669a96-turbobus-pooling-pcie-bandwidth-for-llm-workloads-via-scale-up-fabrics.md": 1,
@@ -73345,6 +73345,20 @@
       "papers/inference/15-inference-simulation-emulation/2023-2c2071afa90d-sia-heterogeneity-aware-goodput-optimized-ml-cluster-scheduling.md",
       "papers/inference/16-weight-quantization-compression/2022-2210.17323-gptq.md"
     ],
+    "papers/inference/14-agentic-inference-serving-runtime/2026-2612.21308-latentjoin-subspace-rope-phase-repair-and-spectral-anomaly-governance-fo.md": [
+      "papers/inference/07-kv-cache-optimization-compression/2024-2405.04434-deepseek-v2-mla.md",
+      "papers/inference/07-kv-cache-optimization-compression/2026-2607.01308-cache-merging-as-a-convergent-replicated-state-for-multi-agent-latent-re.md",
+      "papers/inference/10-kv-cache-offload-recomputation/2023-2311.04934-prompt-cache.md",
+      "papers/inference/10-kv-cache-offload-recomputation/2024-2405.16444-cacheblend-fast-rag-kv-cache-fusion.md",
+      "papers/inference/10-kv-cache-offload-recomputation/2024-2410.15332-epic-position-independent-caching.md",
+      "papers/inference/10-kv-cache-offload-recomputation/2025-2510.09665-lmcache.md",
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md",
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2312.07104-sglang-efficient-execution-structured-language-model-programs.md",
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2401.09670-distserve-disaggregating-prefill-decoding-goodput.md",
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2407.00079-mooncake-kvcache-centric-disaggregated-architecture.md",
+      "papers/inference/14-agentic-inference-serving-runtime/2026-2611.06956-octopus-one-brain-many-branches-for-latent-kv-multi-agent-reinforcement-.md",
+      "papers/inference/99-other-inference-systems/2023-2309.00071-yarn-efficient-context-window-extension-of-large-language-models.md"
+    ],
     "papers/inference/14-agentic-inference-serving-runtime/2026-2612.21580-build-on-recall-query-reusable-just-in-time-construction-for-on-device-a.md": [
       "papers/inference/07-kv-cache-optimization-compression/2026-2605.06472-efficient-serving-for-dynamic-agent-workflows-with-prediction-based-kv-c.md",
       "papers/inference/08-edge-on-device-llm-systems/2026-2605.10380-agent-x-full-pipeline-acceleration-of-on-device-ai-agents.md",
@@ -89169,6 +89183,7 @@
       "papers/inference/99-other-inference-systems/2025-2508.15487-dream-7b-diffusion-large-language-models.md",
       "papers/inference/99-other-inference-systems/2026-2406.03736-your-absorbing-discrete-diffusion-secretly-models-the-conditional-distri.md"
     ],
+    "papers/inference/22-diffusion-decoding-efficiency/2026-2610.3431-birth-death-and-diff-insertion-based-sequence-generation-with-correction.md": [],
     "papers/inference/22-diffusion-decoding-efficiency/2026-2611.09239-duet-dual-sparse-inference-for-block-diffusion-language-models.md": [
       "papers/inference/07-kv-cache-optimization-compression/2025-2505.15781-dkv-cache-delayed-kv-diffusion-language-models.md",
       "papers/inference/07-kv-cache-optimization-compression/2025-2505.22618-fast-dllm-kv-cache-parallel-decoding.md",
@@ -98199,7 +98214,6 @@
       "papers/inference/99-other-inference-systems/2023-2310.07707-matformer-nested-transformer-for-elastic-inference.md",
       "papers/inference/99-other-inference-systems/2024-2409.02060-olmoe-open-mixture-of-experts-language-models.md"
     ],
-    "papers/inference/99-other-inference-systems/2026-2610.3431-birth-death-and-diff-insertion-based-sequence-generation-with-correction.md": [],
     "papers/inference/99-other-inference-systems/2026-2610.35971-continue-or-restart-the-limits-of-early-failure-prediction-in-coding-age.md": [
       "papers/inference/15-inference-simulation-emulation/2026-2606.00198-bagen-are-llm-agents-budget-aware.md",
       "papers/inference/99-other-inference-systems/2026-2605.15206-agentstop-terminating-local-ai-agents-early-to-save-energy-in-consumer-d.md"
@@ -98783,20 +98797,6 @@
       "papers/inference/16-weight-quantization-compression/2025-2502.05376-lo-bcq-locally-optimal-block-clustered-quantization-for-4-bit-w4a4-llm-i.md",
       "papers/inference/16-weight-quantization-compression/2025-2502.15779-rotate-clip-and-partition-towards-w2a4kv4-quantization-by-integrating-ro.md",
       "papers/inference/99-other-inference-systems/2024-2402.17762-massive-activations-in-large-language-models.md"
-    ],
-    "papers/inference/99-other-inference-systems/2026-2612.21308-latentjoin-subspace-rope-phase-repair-and-spectral-anomaly-governance-fo.md": [
-      "papers/inference/07-kv-cache-optimization-compression/2024-2405.04434-deepseek-v2-mla.md",
-      "papers/inference/07-kv-cache-optimization-compression/2026-2607.01308-cache-merging-as-a-convergent-replicated-state-for-multi-agent-latent-re.md",
-      "papers/inference/10-kv-cache-offload-recomputation/2023-2311.04934-prompt-cache.md",
-      "papers/inference/10-kv-cache-offload-recomputation/2024-2405.16444-cacheblend-fast-rag-kv-cache-fusion.md",
-      "papers/inference/10-kv-cache-offload-recomputation/2024-2410.15332-epic-position-independent-caching.md",
-      "papers/inference/10-kv-cache-offload-recomputation/2025-2510.09665-lmcache.md",
-      "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md",
-      "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2312.07104-sglang-efficient-execution-structured-language-model-programs.md",
-      "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2401.09670-distserve-disaggregating-prefill-decoding-goodput.md",
-      "papers/inference/11-llm-serving-scheduling-disaggregation/2024-2407.00079-mooncake-kvcache-centric-disaggregated-architecture.md",
-      "papers/inference/14-agentic-inference-serving-runtime/2026-2611.06956-octopus-one-brain-many-branches-for-latent-kv-multi-agent-reinforcement-.md",
-      "papers/inference/99-other-inference-systems/2023-2309.00071-yarn-efficient-context-window-extension-of-large-language-models.md"
     ],
     "papers/inference/99-other-inference-systems/2026-2612.21533-round-the-sink-not-the-basis-learned-sink-rounding-for-low-bit-llm-quant.md": [
       "papers/inference/07-kv-cache-optimization-compression/2023-2309.17453-streamingllm.md",
