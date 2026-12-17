@@ -1,0 +1,314 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-c7ee01658ae86fbd-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-c7ee01658ae8",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2612.25579",
+    "arXiv:2612.26137",
+    "arXiv:2612.26615"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 3,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "7509acb5beb7f7e302701e3ad9b640ba9535a690",
+  "raw_search_result_count": 3,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 3,
+  "provider_progress": {
+    "requested_count": 3,
+    "status_counts": {
+      "allowed": 3,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-17T18:07:21.794609+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2612.25579",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.26137",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2612.26615",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "SafeServe: Securing LLM Agents via Introspective Serving",
+      "source_url": "https://arxiv.org/abs/2612.25579",
+      "year": 2026,
+      "published": "2026-12-15",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "LLM agents execute privileged actions over untrusted external inputs, where text-only guardrails struggle to stop attacks such as indirect prompt injection reliably and efficiently. Inside the model, however, activations already carry signs of suspicious instructions and early resistance before long contexts and multi-turn reasoning override that resistance and reframe an injection into a routine action. Exposing these internal signals online is difficult because modern engines rely on static CUDA graphs and fused attention kernels that discard intermediate states as tokens are emitted. We present SafeServe, an introspective serving runtime that exposes hidden states and page-level attention as first-class signals and lets operators program guardrails through signals, user-defined functions, and actions. SafeServe runs role-scoped probes inside static CUDA graphs, captures page-level attention inside fused dense and sparse kernels with bitwise-identical outputs, and caches both alongside KV prefix blocks across turns. On these primitives, we build an indirect prompt injection firewall. It flags suspicious tool inputs at prefill, links each pending action back to earlier flagged pages through decode-time attention, filters out model refusals with a decode probe, has the same model re-verify those pages in isolation, and replays from the longest clean prefix on rejection. We implement SafeServe on vLLM and BigRabbit, a sparse-attention serving engine, and evaluate it on 27B and 125B reasoning models. SafeServe reduces Agent Security Bench attack success rate from 82.5% and 43.1% undefended (and 15.0% to 18.1% under full-history judging) to 6.3% and 5.0%, holds false blocks on authorized tasks within 1.4%, keeps sequential benign latency within 1.05x, reuses 86% of KV blocks for 3.7x faster recovery at 32K context, and retains 94% to 98% of peak throughput under load.",
+      "identifiers": [
+        "SemanticScholar:7fba8818b5882fe545a55e89229ae95117831d98"
+      ],
+      "semantic_scholar_id": "7fba8818b5882fe545a55e89229ae95117831d98",
+      "canonical_id": "arXiv:2612.25579",
+      "arxiv_id": "2612.25579",
+      "authors": [
+        "Yi-Bo Zhao",
+        "Yun-Ze Zhao",
+        "Neng-Neng Yu",
+        "Si-Xian Xiong",
+        "Zao-Xing Liu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "TideCache: Training-free KV Caching for Insertion-Deletion Editing in Diffusion Language Models",
+      "source_url": "https://arxiv.org/abs/2612.26137",
+      "year": 2026,
+      "published": "2026-12-16",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Diffusion language models (DLMs) offer a competitive non-autoregressive approach to text generation, but their iterative denoising process is computationally expensive, prompting recent studies to accelerate inference by reusing key-value states across denoising steps. While standard KV caching works well for static sequences, it fails for a growing class of variable-length DLMs that dynamically insert and delete tokens during generation. We observe that because any mid-sequence edit shifts the absolute positions of previously cached tokens, the resulting invalidation of their rotary phase significantly disrupts downstream predictions and severely degrades accuracy. To address this limitation, we propose TideCache, the first training-free KV caching architecture specifically designed for insertion-deletion editing in variable-length DLMs. TideCache eliminates the two primary sources of cache staleness introduced by length modifications by applying an exact position correction that re-rotates the phase of each cached token to its updated index, alongside a content correction mechanism to refresh representations drifting from bidirectional context edits. Evaluated on two distinct regimes of variable-length generation, TideCache cuts generation FLOPs by up to 8.5$\\times$ while staying within 1.2 points of full recomputation on code infilling, and reduces edit-phase FLOPs by 3.5-4.2$\\times$ at a cost of at most 1.1 points on iterative editing.",
+      "identifiers": [
+        "SemanticScholar:399f692d3c284b075c900ef8a47d9a1297cf1dbc"
+      ],
+      "semantic_scholar_id": "399f692d3c284b075c900ef8a47d9a1297cf1dbc",
+      "canonical_id": "arXiv:2612.26137",
+      "arxiv_id": "2612.26137",
+      "authors": [
+        "Dongjin Lee",
+        "Che Hyun Lee",
+        "Sungroh Yoon"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Beyond KV Isolation: Cross-Tenant Leakage from Shared Speculative Corpora in LLM Serving",
+      "source_url": "https://arxiv.org/abs/2612.26615",
+      "year": 2026,
+      "published": "2026-12-16",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Speculative decoding reduces large language model (LLM) inference latency by verifying multiple draft tokens in a single target-model pass. History-based variants adapt online by incorporating token sequences from live requests into a corpus and retrieving matching continuations to generate subsequent drafts. However, the lack of isolation in corpus updates and retrieval allows one tenant's private history to influence another's observable decoding behavior, creating a stable leakage channel even when tenant isolation is already enforced for the KV cache. Unlike timing-based side channels that infer hidden state from noisy latency measurements, this channel is directly observable through speculative acceptance counters returned in the attacker's own responses. Through controlled experiments with SGLang, we identify a statistical distinguishing oracle in the NGRAM variant that allows an attacker to infer victim content from other tenants. With only one victim request and no administrative resets or victim replay, the attacker identifies the victim's secret from known candidates in all 30 consecutive trials. In a separate campaign without candidates, the attacker exactly reconstructs 7/18 synthetic secrets (38.9%), with an average longest common substring coverage of 84.6%. We also observe cross-tenant influence on the shared corpora in a vLLM suffix variant, extending our findings beyond a single serving engine.",
+      "identifiers": [
+        "SemanticScholar:65bb91674f63c1abd4373d396a6b625c1bbfdae0"
+      ],
+      "semantic_scholar_id": "65bb91674f63c1abd4373d396a6b625c1bbfdae0",
+      "canonical_id": "arXiv:2612.26615",
+      "arxiv_id": "2612.26615",
+      "authors": [
+        "Yunlong Lyu",
+        "Peng Chen",
+        "Hao Chen"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2612.25579",
+      "identity_tokens": [
+        "id:SemanticScholar:7fba8818b5882fe545a55e89229ae95117831d98",
+        "id:arXiv:2612.25579",
+        "title:safeserve securing llm agents via introspective serving",
+        "url:https://arxiv.org/abs/2612.25579"
+      ],
+      "record": {
+        "title": "SafeServe: Securing LLM Agents via Introspective Serving",
+        "source_url": "https://arxiv.org/abs/2612.25579",
+        "year": 2026,
+        "published": "2026-12-15",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "LLM agents execute privileged actions over untrusted external inputs, where text-only guardrails struggle to stop attacks such as indirect prompt injection reliably and efficiently. Inside the model, however, activations already carry signs of suspicious instructions and early resistance before long contexts and multi-turn reasoning override that resistance and reframe an injection into a routine action. Exposing these internal signals online is difficult because modern engines rely on static CUDA graphs and fused attention kernels that discard intermediate states as tokens are emitted. We present SafeServe, an introspective serving runtime that exposes hidden states and page-level attention as first-class signals and lets operators program guardrails through signals, user-defined functions, and actions. SafeServe runs role-scoped probes inside static CUDA graphs, captures page-level attention inside fused dense and sparse kernels with bitwise-identical outputs, and caches both alongside KV prefix blocks across turns. On these primitives, we build an indirect prompt injection firewall. It flags suspicious tool inputs at prefill, links each pending action back to earlier flagged pages through decode-time attention, filters out model refusals with a decode probe, has the same model re-verify those pages in isolation, and replays from the longest clean prefix on rejection. We implement SafeServe on vLLM and BigRabbit, a sparse-attention serving engine, and evaluate it on 27B and 125B reasoning models. SafeServe reduces Agent Security Bench attack success rate from 82.5% and 43.1% undefended (and 15.0% to 18.1% under full-history judging) to 6.3% and 5.0%, holds false blocks on authorized tasks within 1.4%, keeps sequential benign latency within 1.05x, reuses 86% of KV blocks for 3.7x faster recovery at 32K context, and retains 94% to 98% of peak throughput under load.",
+        "identifiers": [
+          "SemanticScholar:7fba8818b5882fe545a55e89229ae95117831d98"
+        ],
+        "semantic_scholar_id": "7fba8818b5882fe545a55e89229ae95117831d98",
+        "canonical_id": "arXiv:2612.25579",
+        "arxiv_id": "2612.25579",
+        "authors": [
+          "Yi-Bo Zhao",
+          "Yun-Ze Zhao",
+          "Neng-Neng Yu",
+          "Si-Xian Xiong",
+          "Zao-Xing Liu"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 2,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.26137",
+      "identity_tokens": [
+        "id:SemanticScholar:399f692d3c284b075c900ef8a47d9a1297cf1dbc",
+        "id:arXiv:2612.26137",
+        "title:tidecache trainingfree kv caching for insertiondeletion editing in diffusion language models",
+        "url:https://arxiv.org/abs/2612.26137"
+      ],
+      "record": {
+        "title": "TideCache: Training-free KV Caching for Insertion-Deletion Editing in Diffusion Language Models",
+        "source_url": "https://arxiv.org/abs/2612.26137",
+        "year": 2026,
+        "published": "2026-12-16",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Diffusion language models (DLMs) offer a competitive non-autoregressive approach to text generation, but their iterative denoising process is computationally expensive, prompting recent studies to accelerate inference by reusing key-value states across denoising steps. While standard KV caching works well for static sequences, it fails for a growing class of variable-length DLMs that dynamically insert and delete tokens during generation. We observe that because any mid-sequence edit shifts the absolute positions of previously cached tokens, the resulting invalidation of their rotary phase significantly disrupts downstream predictions and severely degrades accuracy. To address this limitation, we propose TideCache, the first training-free KV caching architecture specifically designed for insertion-deletion editing in variable-length DLMs. TideCache eliminates the two primary sources of cache staleness introduced by length modifications by applying an exact position correction that re-rotates the phase of each cached token to its updated index, alongside a content correction mechanism to refresh representations drifting from bidirectional context edits. Evaluated on two distinct regimes of variable-length generation, TideCache cuts generation FLOPs by up to 8.5$\\times$ while staying within 1.2 points of full recomputation on code infilling, and reduces edit-phase FLOPs by 3.5-4.2$\\times$ at a cost of at most 1.1 points on iterative editing.",
+        "identifiers": [
+          "SemanticScholar:399f692d3c284b075c900ef8a47d9a1297cf1dbc"
+        ],
+        "semantic_scholar_id": "399f692d3c284b075c900ef8a47d9a1297cf1dbc",
+        "canonical_id": "arXiv:2612.26137",
+        "arxiv_id": "2612.26137",
+        "authors": [
+          "Dongjin Lee",
+          "Che Hyun Lee",
+          "Sungroh Yoon"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2612.26615",
+      "identity_tokens": [
+        "id:SemanticScholar:65bb91674f63c1abd4373d396a6b625c1bbfdae0",
+        "id:arXiv:2612.26615",
+        "title:beyond kv isolation crosstenant leakage from shared speculative corpora in llm serving",
+        "url:https://arxiv.org/abs/2612.26615"
+      ],
+      "record": {
+        "title": "Beyond KV Isolation: Cross-Tenant Leakage from Shared Speculative Corpora in LLM Serving",
+        "source_url": "https://arxiv.org/abs/2612.26615",
+        "year": 2026,
+        "published": "2026-12-16",
+        "venue": null,
+        "citation_count": 0,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Speculative decoding reduces large language model (LLM) inference latency by verifying multiple draft tokens in a single target-model pass. History-based variants adapt online by incorporating token sequences from live requests into a corpus and retrieving matching continuations to generate subsequent drafts. However, the lack of isolation in corpus updates and retrieval allows one tenant's private history to influence another's observable decoding behavior, creating a stable leakage channel even when tenant isolation is already enforced for the KV cache. Unlike timing-based side channels that infer hidden state from noisy latency measurements, this channel is directly observable through speculative acceptance counters returned in the attacker's own responses. Through controlled experiments with SGLang, we identify a statistical distinguishing oracle in the NGRAM variant that allows an attacker to infer victim content from other tenants. With only one victim request and no administrative resets or victim replay, the attacker identifies the victim's secret from known candidates in all 30 consecutive trials. In a separate campaign without candidates, the attacker exactly reconstructs 7/18 synthetic secrets (38.9%), with an average longest common substring coverage of 84.6%. We also observe cross-tenant influence on the shared corpora in a vLLM suffix variant, extending our findings beyond a single serving engine.",
+        "identifiers": [
+          "SemanticScholar:65bb91674f63c1abd4373d396a6b625c1bbfdae0"
+        ],
+        "semantic_scholar_id": "65bb91674f63c1abd4373d396a6b625c1bbfdae0",
+        "canonical_id": "arXiv:2612.26615",
+        "arxiv_id": "2612.26615",
+        "authors": [
+          "Yunlong Lyu",
+          "Peng Chen",
+          "Hao Chen"
+        ],
+        "priority": 10,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 10,
+          "prestigious_venue": 0,
+          "citations": 0,
+          "citation_count": 0,
+          "total": 10,
+          "is_fresh": true,
+          "is_recent_cited": false,
+          "freshness_age_days": 1,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:d00b8886202fdffdb996c5440ad50e8a91f9439b5fac82b220e2d4552ee9e075",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
