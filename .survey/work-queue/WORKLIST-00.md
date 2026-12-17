@@ -1,7 +1,7 @@
 # Scheduled worker :00 worklist
 
 Worker: `scheduled-chat-00`  
-Generated: `2026-12-17T21:46:12+00:00`
+Generated: `2026-12-17T22:57:32+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -13,19 +13,18 @@ Generated: `2026-12-17T21:46:12+00:00`
 
 ## 未処理 Research / Audit
 
-ready総数: **25** / 未claim総数: **25** / このworker向け: **9**
+ready総数: **24** / 未claim総数: **24** / このworker向け: **8**
 
 | # | score | 種別 | identity | title | source | 想定配置先 |
 |---:|---:|---|---|---|---|---|
 | 1 | 101 | research | arXiv:2611.41077 | Teal: Verifiable Kernel Compilation through Instruction-Centric Lifting | [primary](https://arxiv.org/abs/2611.41077) | `papers/inference/99-other-inference-systems/2026-2611.41077-teal-verifiable-kernel-compilation-through-instruction-centric-lifting.md` |
 | 2 | 74 | audit | arXiv:2503.03777 | FlexInfer: Breaking Memory Constraint via Flexible and Efficient Offloading for On-Device LLM Inference | [primary](https://arxiv.org/abs/2503.03777) | `papers/inference/01-offload-hierarchical-memory/2025-2503.03777-flexinfer-flexible-efficient-on-device-offloading.md` |
 | 3 | 13 | research | DOI:10.1145/3516807.3516820 | EOP: efficient operator partition for deep learning inference over edge servers | [primary](https://doi.org/10.1145/3516807.3516820) | `papers/inference/99-other-inference-systems/2022-97434e0aa18b-eop-efficient-operator-partition-for-deep-learning-inference-over-edge-servers.md` |
-| 4 | 10 | research | arXiv:2612.25579 | SafeServe: Securing LLM Agents via Introspective Serving | [primary](https://arxiv.org/abs/2612.25579) | `papers/inference/99-other-inference-systems/2026-2612.25579-safeserve-securing-llm-agents-via-introspective-serving.md` |
-| 5 | 10 | research | DOI:10.1109/FCCM68464.2026.00065 | TileFuse: Fused Mixed-Precision Kernels for Quantized LLM Inference on AMD XDNA2 NPUs | [primary](https://doi.org/10.1109/FCCM68464.2026.00065) | `papers/inference/99-other-inference-systems/2026-9cab9345b8ea-tilefuse-fused-mixed-precision-kernels-for-quantized-llm-inference-on-amd-xdna2-npus.md` |
-| 6 | 4 | research | DOI:10.1109/ICCD65941.2025.00047 | Taming Sparse Giants: Deploying Mixture-of-Experts on 3D Heterogeneous Compute-in-Memory Systems | [primary](https://doi.org/10.1109/ICCD65941.2025.00047) | `papers/inference/99-other-inference-systems/2025-d60c237110f2-taming-sparse-giants-deploying-mixture-of-experts-on-3d-heterogeneous-compute-in-memory-systems.md` |
-| 7 | 1 | research | DOI:10.1109/HiPCW66559.2025.00021 | Evaluating CXL Memory Pooling for Scalable LLM Inference | [primary](https://doi.org/10.1109/HiPCW66559.2025.00021) | `papers/inference/99-other-inference-systems/2025-0fcbeb51bdc1-evaluating-cxl-memory-pooling-for-scalable-llm-inference.md` |
-| 8 | 0 | research | DOI:10.1109/IPDPS64566.2025.00018 | Adapt-S: Effective DNN Pruning via Unified Accuracy and Performance Tuning | [primary](https://doi.org/10.1109/IPDPS64566.2025.00018) | `papers/inference/99-other-inference-systems/2025-d8631d30f4e4-adapt-s-effective-dnn-pruning-via-unified-accuracy-and-performance-tuning.md` |
-| 9 | 0 | research | DOI:10.1109/icassp43922.2022.9746285 | Quantized Winograd Acceleration for CONV1D Equipped ASR Models on Mobile Devices | [primary](https://doi.org/10.1109/icassp43922.2022.9746285) | `papers/inference/99-other-inference-systems/2022-a3205bacbe88-quantized-winograd-acceleration-for-conv1d-equipped-asr-models-on-mobile-devices.md` |
+| 4 | 10 | research | DOI:10.1109/ACSOS69738.2026.00041 | Hero: Hybrid Edge Routing for In-Browser Small Language Models | [primary](https://doi.org/10.1109/ACSOS69738.2026.00041) | `papers/inference/99-other-inference-systems/2026-13e5172fe0f3-hero-hybrid-edge-routing-for-in-browser-small-language-models.md` |
+| 5 | 6 | research | DOI:10.1109/FCCM62733.2025.00079 | FPGA-Based Approximate Multiplier for FP8 | [primary](https://doi.org/10.1109/FCCM62733.2025.00079) | `papers/inference/99-other-inference-systems/2025-3d7ad00a2a83-fpga-based-approximate-multiplier-for-fp8.md` |
+| 6 | 4 | research | DOI:10.1109/ISPASS64960.2025.00025 | COCOSSim: A Cycle-Accurate Simulator for Heterogeneous Systolic Array Architectures | [primary](https://doi.org/10.1109/ISPASS64960.2025.00025) | `papers/inference/99-other-inference-systems/2025-3c08b55c0267-cocossim-a-cycle-accurate-simulator-for-heterogeneous-systolic-array-architectures.md` |
+| 7 | 0 | research | DOI:10.1109/HPCC67675.2025.00062 | Green-Aware MAPPO: Energy-Efficient Task Scheduling for Multimodal Large Language Models in Multilayer Computing Power Networks | [primary](https://doi.org/10.1109/HPCC67675.2025.00062) | `papers/inference/99-other-inference-systems/2025-b24f99d83a30-green-aware-mappo-energy-efficient-task-scheduling-for-multimodal-large-language-models-in-multilayer-computing-power-ne.md` |
+| 8 | 0 | research | DOI:10.1109/FPL64840.2024.00053 | LORA: A Latency-Oriented Recurrent Architecture for GPT Model on Multi-FPGA Platform with Communication Optimization | [primary](https://doi.org/10.1109/FPL64840.2024.00053) | `papers/inference/99-other-inference-systems/2024-2c32db9512ee-lora-a-latency-oriented-recurrent-architecture-for-gpt-model-on-multi-fpga-platform-with-communication-optimization.md` |
 
 ## リスト入り判定待ち Discovery候補
 
