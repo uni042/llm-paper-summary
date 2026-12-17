@@ -1451,6 +1451,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/01-offload-hierarchical-memory/2026-2612.24831-forgetting-is-affordable-when-information-is-recoverable-unbounded-conte.md",
+      "status": "PASS",
+      "summary": "直近窓・循環要約・学習で選ぶ逐語ページをGPUに定数だけ置き、全履歴はホスト平文へ逃がして必要時に検索で読み直す4階層メモリにより、KV768スロット以下で4Mトークンの想起8/9とLongMemEval 20.5→45.3を達成した研究。",
+      "char_count": 120,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/01-offload-hierarchical-memory/2026-58b45f0ef5d5-kairox-adaptive-gpu-cpu-hybrid-llm-inference-via-online-neuron-balancing.md",
       "status": "PASS",
       "summary": "FFNの次層活性化予測、時間的活性化モメンタム、CPU/I/O負荷帰還でGPU常駐ニューロンを更新し、消費者向けPCのLLM推論を高速化する。",
@@ -11119,6 +11128,60 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/05-speculative-decoding-moe/2026-2612.23239-solospec-turning-any-llm-into-its-own-diffusion-drafter.md",
+      "status": "PASS",
+      "summary": "凍結した対象モデル自身に注意層LoRAだけを学習させ、双方向の下書きと因果的な検証を同じ重みとKVキャッシュで切り替える自己投機方式で、別体ドラフターなしに検証あたり受理長を最速の公開ドラフターの1.3から2.3倍にし、バッチ1で自己回帰比最大3.7倍を達成した研究。",
+      "char_count": 134,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/05-speculative-decoding-moe/2026-2612.23679-copi-efficient-near-state-replay-for-speculative-decoding-with-linear-at.md",
+      "status": "PASS",
+      "summary": "線形アテンション投機的デコードの受理プレフィックス状態再生をHBM近傍のPIMエンジンへ移し、タイル保持・ファクタ先読み・層別解放でGPU作業と重ねるCoPIにより、シミュレーションで検証最大22.6%の高速化を予測した研究。",
+      "char_count": 113,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/05-speculative-decoding-moe/2026-2612.23699-feeding-draft-models-richer-target-features-sparse-feature-fusion-and-sl.md",
+      "status": "PASS",
+      "summary": "ドラフト層ごとに疎に学習したターゲット特徴混合SSMと、残差境界の符号付きスロット混合SlotMixでブロック並列ドラフタを強化するDFusionにより、Qwen3-4Bで受理長最大5.9%、出力TPS最大13.8%の改善を示した研究。",
+      "char_count": 118,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/05-speculative-decoding-moe/2026-2612.23918-speco-unifying-draft-model-training-for-speculative-decoding.md",
+      "status": "PASS",
+      "summary": "単体ドラフター訓練と強化学習ポリシーへのオンライン共同訓練を1つの基盤で統一し、旧ポリシー計算中の特徴取り込み、受理指標による凍結判断、ロールアウト空き時間への更新の重ね合わせで適応費用を隠し、適応費用込みで学習ステップを1.50から1.58倍速くした研究。",
+      "char_count": 129,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/05-speculative-decoding-moe/2026-2612.23924-draftbridge-bridging-neural-drafts-and-context-reuse-for-speculative-dec.md",
+      "status": "PASS",
+      "summary": "ホストの神経下書きの前方一致を検索キーにしてプロンプトと確定出力から長い継続を引き、神経候補と共通予算の木へ統合する後付け検索拡張で、コード再利用ワークロードの全20設定をホスト比1.05から3.83倍速くし、強いドラフターを検索で遅くしないことを示した研究。",
+      "char_count": 130,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/05-speculative-decoding-moe/2026-2612.24012-where-the-interconnect-time-goes-in-moe-decode-from-system-on-wafer-to-s.md",
+      "status": "PASS",
+      "summary": "ノードごとの時間を計算・メモリ・送信・遅延・同期へ帰属させるバウンドネスとトレース駆動ファブリックシミュレータでMoEデコードの相互接続時間を分解し、共有エキスパート複製・ディスパッチ方式・投機による遅延償却という3つのレバーと、バッチ依存の帯域感度を明らかにした研究。",
+      "char_count": 135,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/05-speculative-decoding-moe/2026-2ad70212cfe6-training-free-adaptive-speculative-decoding-via-linguistic-priors.md",
       "status": "PASS",
       "summary": "品詞別の予想驚き度で草稿木の追加展開を選び、内容語と機能語で検証窓を切り替えることで、EAGLE-3を超える実測復号速度を狙う学習不要の投機的復号方式。",
@@ -18929,6 +18992,15 @@
       "status": "PASS",
       "summary": "RoPEの2次元ペアを共通単位とし、クエリエネルギーで重み付けした誤差を動的計画法で全モデルに配分する混合精度KVキャッシュ圧縮DEFECTにより、2.13ビット/要素でBF16比7.33倍の保存量削減と最大1.59倍の高速化を示した研究。",
       "char_count": 120,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/07-kv-cache-optimization-compression/2026-2612.24377-moma-query-anchored-moment-merging-for-reusable-video-kv-caches.md",
+      "status": "PASS",
+      "summary": "質問未知のまま動画KVを一度だけ圧縮するため、クエリ中心の周りの注意重み付きモーメントで各マージドグループの注意質量と出力を近似し、12設定中10設定で最低の平均回答KLを達成した研究。",
+      "char_count": 93,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -33593,6 +33665,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.23651-dp-prefix-differentially-private-prefix-cache-sharing-on-llm-serving-sys.md",
+      "status": "PASS",
+      "summary": "プレフィックスの共有可否を、件数にノイズを加える差分プライバシーの登録機構で決めることで、形式的なプライバシー保証と引き換えに無制限共有のヒット率を平均78%保持した研究。",
+      "char_count": 86,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/11-llm-serving-scheduling-disaggregation/2026-3d4df1e5f969-leaf-a-low-latency-evaluation-architecture-for-feedforward-block-in-priv.md",
       "status": "PASS",
       "summary": "秘匿Transformer推論のフィードフォワードブロックを、係数符号化の行列積と刷新込みの非多項式評価で再構成し、BERT-baseで5378秒から53.4秒へ約100倍高速化する完全準同型暗号の評価アーキテクチャ。",
@@ -37306,6 +37387,15 @@
       "warnings": []
     },
     {
+      "path": "papers/inference/13-sparse-attention/2026-2612.23940-neighbors-share-challengers-group-screening-and-rent-or-buy-anchors-for-.md",
+      "status": "PASS",
+      "summary": "近傍クエリブロックとKVヘッドを共有するヘッド群をコンボイとして中心スケッチで一括スクリーニングし、ハミング距離の三角不等式でブロック単位と正確に同じチャレンジャを保証する方式と、アンカー再計算をrent-or-buy判断化する方式で、128K文脈のルータ時間を層あたり22.6ミリ秒から8.2ミリ秒へ下げた研究。",
+      "char_count": 157,
+      "japanese_ratio": 0.9347826086956522,
+      "failures": [],
+      "warnings": []
+    },
+    {
       "path": "papers/inference/13-sparse-attention/2026-29d5f35ac05a-evolving-sparsity-leveraging-token-importance-dynamics-for-efficient-llm.md",
       "status": "PASS",
       "summary": "デコード中の注意スコアを減衰付きで蓄積して長期的に重要なトークンを残し、少数の検索特化ヘッドが見つけた位置を後続層へ伝播させることで、毎ステップ全キャッシュを測り直さずにスパース注意の精度と速度を両立させる方式。",
@@ -38763,6 +38853,15 @@
       "status": "PASS",
       "summary": "デコード優先からキャッシュ優先へオンラインで一度だけ切り替わり、KV予算とリカレント状態予算の二重制約でワーキングセットを守るエージェントRLロールアウト向けスケジューラQwenKeepにより、Qwen3.5-397Bでベースライン比最大3.71倍の高速化を示した研究。",
       "char_count": 135,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/14-agentic-inference-serving-runtime/2026-2612.23532-cokv-accelerating-multi-agent-serving-with-kv-page-ownership.md",
+      "status": "PASS",
+      "summary": "全ランク複製のページディレクトリとページ所有制でKVキャッシュを共同管理し、全GPUのPCIe帯域を束ねて層別パイプライン転送するCoKVにより、B200のエージェントサービングでプリフィル最大37%改善、p95 TTFT最大5倍低下を示した研究。",
+      "char_count": 124,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -40306,6 +40405,15 @@
       "status": "PASS",
       "summary": "重みとKVが同じHBFバンクを共有すると書き込みロックが重み走査を止める問題に対し、論理スケジュールをバッファとバンクから分離する言語・コンパイラKFCを提案し、有界リングと書き込みゲーティングで消去下でも読み取り性能の98.3%維持とp99遅延の最大2.84倍改善を示した研究。",
       "char_count": 140,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/15-inference-simulation-emulation/2026-2612.24686-asymmetric-optical-broadcast-memory-slow-fiber-for-fast-prefill.md",
+      "status": "PASS",
+      "summary": "プリフィル側の光放送ラインだけを遅くすると1パスのトークンが増えて文脈並列とMoEが回るようになる非対称OBMにより、HBMなしでベースラインの0.71〜0.94倍のプリフィルスループットと4.00〜8.44PBのHBM削減を示した解析・シミュレーション研究。",
+      "char_count": 130,
       "japanese_ratio": 1.0,
       "failures": [],
       "warnings": []
@@ -48597,6 +48705,24 @@
       "warnings": [
         "日本語比率 72.1% < 警告基準 80.0%"
       ]
+    },
+    {
+      "path": "papers/inference/19-inference-evaluation-benchmarking/2026-2612.24005-cape-moe-context-adaptive-pooling-of-experts-for-on-device-language-mode.md",
+      "status": "PASS",
+      "summary": "セグメントごとに、アンカーの上位エキスパートと直前セグメントの統計で共有プールを作り、トークンはその中から個別に選ぶCAPE-MoEにより、同じ重みトラフィックで固定サブネットワークを品質で上回ったオンデバイスMoE研究。",
+      "char_count": 111,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "path": "papers/inference/19-inference-evaluation-benchmarking/2026-2612.25078-estimating-llm-serving-latency-near-and-beyond-the-training-data.md",
+      "status": "PASS",
+      "summary": "TPOTをルーフライン上限と学習補正で推定し、訓練データからの距離ごとの誤差を6段階ホールドアウトと11GPUの盲検測定で測った研究。近傍では中央値誤差約12%、対象GPUの実測1回で7%未満になることを示し、ServeRooflineとServeRoofline-Benchを公開した。",
+      "char_count": 144,
+      "japanese_ratio": 1.0,
+      "failures": [],
+      "warnings": []
     },
     {
       "path": "papers/inference/19-inference-evaluation-benchmarking/2026-2812aba9b42f-convx-a-lightweight-converter-to-bridge-indexed-dense-representations-an.md",
@@ -60106,8 +60232,8 @@
   ],
   "coverage": {
     "mode": "changed_plus_rotation_merged",
-    "audited_today": 941,
-    "carried_forward": 5715,
-    "total": 6656
+    "audited_today": 994,
+    "carried_forward": 5676,
+    "total": 6670
   }
 }
