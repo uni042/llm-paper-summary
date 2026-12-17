@@ -102,6 +102,19 @@ GPUに同時常駐するoptimizer stateを上限付きにできるためpeak VRA
 
 [release](https://github.com/NVIDIA/Megatron-LM/releases/tag/core_v0.20.1)
 
+### 2026-12-17 — Core 0.21.0（released）
+
+前版core_v0.20.1からの正式版。公式release noteはPR一覧形式で、速度倍率等のbenchmark数値は示されていない。推論・学習の能力を広げる主な追加を拾う。
+
+- **DSA（DeepSeek Sparse Attention）系kernelの拡充**: min-memory DSA attention kernel、KPool DSA indexer、NoPE MLA対応、indexerとMLA attentionへのFP8 precision制御、hybrid model向けDSA over GQAを追加。長contextのsparse attentionとMLAの実行経路を広げる。
+- **routing replayのasynchronous scheduling対応**: MoE routingの再生を非同期scheduleと組み合わせられるようにした。
+- **MFSDP v2の拡張**: denseとexpertで独立したsharding policy、sharded momentumを持つMuon、per-token gradient normalization、expert-parallel MoE modelのcheckpoint対応等。parameter / optimizer stateの分割保持の自由度を上げる。
+- **inference側の拡張**: Shortcut MoEとwide residualでのinference CUDA Graph有効化、expert tensor parallelism対応、disaggregated inferenceのend-to-end経路、per-token NVFP4のsquared-ReLU / SwiGLU MoE（FlashInfer CuTe DSL経由）、batch-invariantなMamba prefix caching対応。
+- **MoonEP式expert duplication**: MoE load balancingのためにexpertを複製する方式を追加。
+- **streaming checkpoint dequantization**: `--fp8-param-gather` / `--fp4-param-gather` でloadする際、inference-onlyのstreaming dequantization経路を追加し、host memory peakを抑える方向の変更。
+
+[release](https://github.com/NVIDIA/Megatron-LM/releases/tag/core_v0.21.0)
+
 ## 注視すべきPR
 
 - **#5745（Open、2026-09-07確認）**: inference-only DeepEP v2 dispatcher。通常decode用とchunked prefill用に別サイズのElasticBufferを初期化時に確保し、step中の再allocationを避ける。固定layoutにすることでCUDA Graph capture可能なMoE token dispatchを目指す。[PR #5745](https://github.com/NVIDIA/Megatron-LM/pull/5745)

@@ -64,6 +64,20 @@ Modular MAXの主要な機能・性能更新を継続的に記録する集約ペ
 
 [release notes](https://max.modular.com/releases/v26.5/)
 
+#### 2026-12-17 — MAX v26.8 / Mojo 1.3.0（released）
+
+前版max/v26.7.0からの正式版（本ページではv26.6 / v26.7は未収録）。
+
+- **新規model対応**: Kimi K3 / K3.1、Mistral Large 4、Muse-Spark-Open、Hy4 / Hy4-VL / Hy4-flash、DeepSeek-V4.1-Flash、Inkling 2、Beam-1.0、Laguna-S-2.1、Ripple、Flint等を追加。
+- **PyTorch-like model APIがexperimentalを卒業**: `max.nn` / `max.tensor` / `max.functional` がmodel記述の既定経路になり、eagerに書いたmodelをMAXがproduction serving用graphへcompileする。
+- **AutoModel / AutoPipeline API**: Hugging Face風のoffline inferenceを自process内で使えるAPIを追加（chat message、image、FLUX.2等のimage生成model対応）。
+- **Rust製serving engine（beta）が `max serve` の既定に**: Modular Cloudと同じengineで、model / configが要する場合のみPython engineへfallbackする。
+- **`max quantize`（experimental）と `max export`**: NVFP4 / MXFP8 / MXFP4への量子化commandと、再compileを省けるservableな `.m`（MEF）fileの書き出しを追加。
+- **compile高速化**: 空cacheからのcompilationがtested configurationsで最大3.85倍高速（Modular報告の条件付き値）。`max serve` は約10 token単位でstreamしnetwork overheadを削減。
+- **Mojo 1.3.0**: `enum` / `union` 宣言、`match` / `case` pattern、`guard` statement、型ごとの `except` clause、型推論lambda等を追加。Apple M6 GPU対応も追加。
+
+[release](https://github.com/modular/modular/releases/tag/max/v26.8.0) / [MAX v26.8 release notes](https://max.modular.com/releases/v26.8/)
+
 ### 用語メモ
 
 - **tiered KV cache**: KVをGPUだけでなくCPU、disk、remote memoryなど複数階層へ置く方式。

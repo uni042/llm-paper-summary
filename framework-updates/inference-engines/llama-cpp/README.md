@@ -100,6 +100,20 @@ b11888からb11912までの差分を追加。すべてpre-release開発ビルド
 
 一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b11901 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11905 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11909 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11910 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11912
 
+## 2026-12-17 — llama.cpp b13391〜b13435（開発ビルド）
+
+b13385の続き。開発ビルドは b13435（2026-12-17）まで進んだ（この帯でrelease tagの存在を公式releases APIで確認したのは b13391・b13392・b13393・b13394・b13396・b13397・b13398・b13399・b13400・b13401・b13403・b13404・b13405・b13406・b13407・b13408・b13409・b13410・b13411・b13412・b13413・b13414・b13415・b13417・b13418・b13432・b13433・b13435 の28件。いずれもpre-release。番号の範囲であって全番号にreleaseがある意味ではない。正式版はv1.2.0のまま）。重要変更だけを拾う。
+
+- **common: `--moe-cache-fit` を追加（b13435）**: MoE cache関連の引数（CPUに残すexpert、cache容量、load mode、thread数、ubatch等）のうち未指定分を、空きdevice memory・RAM・CPU数等から自動で決める。手作業のMoE cache調整を肩代わりする運用面の変更。
+- **models: Aion Instruct対応を追加（b13433）**: 変換・runtime・architecture coverage testを含む新規model対応。
+- **quantize: degrade-one delta-KLによる自動型割り当てを改善（b13415）**: 量子化時のtensorごとの型割り当てを、劣化量（delta-KL）に基づいて自動決定する経路を改善し、imatrix統計の読み取りやtensor type・depth heuristic等を追加。
+- **Gate/Up/Swiglu fusionを有効化（b13412）**: MoE / FFNのgate・up射影とSwiGLU活性化の融合経路を有効にした。
+- **ggml-cpu: graph planでskip nodeを無視（b13410）**: 計算対象でないnodeがthread数・work sizeを押し上げ、decodeのたびにthreadpool全体を起こしていた問題を修正。
+- **Vulkan: 生成epilogue fusion（b13393）／Intel xe_fa prefill kernelの量子化K/V対応（b13392）／IQ1・IQ2量子化のinteger-dot matmul化（b13391）**: 大きい演算の後段elementwise演算をruntime生成shaderで融合する経路を追加（既定ON、無効化envあり）。量子化K/Vのprefillはdequantizeしたscratchをxe_fa kernelへ渡す。IQ1/IQ2系はLUT decode経路からinteger-dot経路へ移り、release noteの数値（Arc A770M、Qwen4-35B-A3B IQ2_S pp512で444→619 t/s、+38.8%）は当該環境固有の条件付き値。
+- **OpenCL: Adreno向けbinary kernel libraryのAndroid ARM64対応（b13400）／A8X向け既定値の有効化（b13407）**: Qualcomm公開のkernel libraryをAndroidでも取得・利用できるようにした（Adreno 840でpp512が1.6〜2.3倍という数値は当該device固有の条件付き値）。X2Eのみ既定ONだったcooperative-k dp4a GEMM等をAdreno A8Xでも既定ONにした。
+
+一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b13435 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13433 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13415 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13412 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13410 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13393 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13392 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13391 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13400 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13407
+
 ## 2026-12-16 — llama.cpp v1.2.0（正式版）／開発ビルド b13355〜b13385
 
 正式版が v1.1.1 から **v1.2.0**（2026-12-16T10:52Z、pre-releaseではない）へ進んだ。あわせて開発ビルドは b13385（2026-12-16）まで進んだ（この帯でrelease tagの存在を公式releases APIで確認したのは b13355・b13356・b13357・b13358・b13359・b13360・b13361・b13362・b13363・b13364・b13368・b13369・b13370・b13372・b13373・b13375・b13377・b13378・b13382・b13385 の20件。いずれもpre-release。番号の範囲であって全番号にreleaseがある意味ではない）。重要変更だけを拾う。
