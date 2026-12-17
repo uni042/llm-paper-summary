@@ -1,7 +1,7 @@
 # Scheduled worker :30 worklist
 
 Worker: `scheduled-chat-30`  
-Generated: `2026-12-17T05:57:27+00:00`
+Generated: `2026-12-17T10:46:51+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -517,9 +517,9 @@ ready総数: **21** / 未claim総数: **21** / このworker向け: **7**
 | 483 | 30 | 1 | 1 | DOI:10.1038/s41598-025-91815-1 | Enhanced Mamba model with multi-head attention mechanism and learnable scaling parameters for remaining useful life prediction | 2025-02-28 | Scientific Reports | 30 | 1 | state space models / selective SSM / recurrent inference / hardware-aware sequence modeling | [source](https://doi.org/10.1038/s41598-025-91815-1) |
 | 484 | 30 | 1 | 1 | arXiv:2210.09597 | Soft-Labeled Contrastive Pre-training for Function-level Code Representation | 2022-10-18 | Conference on Empirical Methods in Natural Language Processing | 20 | 1 |  | [source](https://arxiv.org/abs/2210.09597) |
 | 485 | 30 | 1 | 1 | arXiv:2509.03403 | Beyond Correctness: Harmonizing Process and Outcome Rewards through RL Training | 2025-09-03 | arXiv.org | 30 | 1 |  | [source](https://arxiv.org/abs/2509.03403) |
-| 486 | 29 | 1 | 1 | SemanticScholar:c3c815df94774c1d738203e6d299782e800c27aa | Analysis and Exploitation of Dynamic Pricing in the Public Cloud for ML Training | 2020 |  | 29 | 1 |  | [source](https://www.semanticscholar.org/paper/c3c815df94774c1d738203e6d299782e800c27aa) |
-| 487 | 29 | 1 | 1 | arXiv:2008.09662 | Biased Mixtures of Experts: Enabling Computer Vision Inference Under Data Transfer Limitations | 2020-07-03 | IEEE Transactions on Image Processing | 29 | 1 |  | [source](https://arxiv.org/abs/2008.09662) |
-| 488 | 29 | 1 | 1 | arXiv:2406.02832 | Efficient Minimum Bayes Risk Decoding using Low-Rank Matrix Completion Algorithms | 2024-06-05 | Neural Information Processing Systems | 19 | 1 |  | [source](https://arxiv.org/abs/2406.02832) |
+| 486 | 29 | 1 | 1 | DOI:10.1016/j.neucom.2024.127801 | Two-stage fine-tuning with ChatGPT data augmentation for learning class-imbalanced data | 2024-05-01 | Neurocomputing | 29 | 1 |  | [source](https://doi.org/10.1016/j.neucom.2024.127801) |
+| 487 | 29 | 1 | 1 | arXiv:2007.13135 | Contrastive Visual-Linguistic Pretraining | 2020-07-26 | arXiv.org | 29 | 1 |  | [source](https://arxiv.org/abs/2007.13135) |
+| 488 | 29 | 1 | 1 | arXiv:2402.11197 | Centroid-Based Efficient Minimum Bayes Risk Decoding | 2024-02-17 | Annual Meeting of the Association for Computational Linguistics | 19 | 1 |  | [source](https://arxiv.org/abs/2402.11197) |
 | 489 | 28 | 1 | 1 | DOI:10.1109/TITS.2023.3267035 | SDTAN: Scalable Deep Time-Aware Attention Network for Interpretable Hard Landing Prediction | 2023-09-01 | IEEE transactions on intelligent transportation systems (Print) | 28 | 1 |  | [source](https://doi.org/10.1109/TITS.2023.3267035) |
 | 490 | 28 | 1 | 1 | arXiv:2101.06139 | CPU Scheduling in Data Centers Using Asynchronous Finite-Time Distributed Coordination Mechanisms | 2021-01-15 | IEEE Transactions on Network Science and Engineering | 28 | 1 |  | [source](https://arxiv.org/abs/2101.06139) |
 | 491 | 28 | 1 | 1 | arXiv:2504.06475 | Successive randomized compression: A randomized algorithm for the compressed MPO-MPS product | 2025-04-08 | Quantum | 28 | 1 | 16-weight-quantization-compression | [source](https://arxiv.org/abs/2504.06475) |

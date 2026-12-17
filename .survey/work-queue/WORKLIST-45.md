@@ -1,7 +1,7 @@
 # Scheduled worker :45 worklist
 
 Worker: `scheduled-chat-45`  
-Generated: `2026-12-17T05:57:27+00:00`
+Generated: `2026-12-17T10:46:51+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -517,9 +517,9 @@ ready総数: **21** / 未claim総数: **21** / このworker向け: **7**
 | 483 | 30 | 1 | 1 | DOI:10.1145/3447818.3460355 | Athena: high-performance sparse tensor contraction sequence on heterogeneous memory | 2021-06-03 | International Conference on Supercomputing | 20 | 1 |  | [source](https://doi.org/10.1145/3447818.3460355) |
 | 484 | 30 | 1 | 1 | arXiv:2211.14470 | Towards Better Document-level Relation Extraction via Iterative Inference | 2022-11-26 | Conference on Empirical Methods in Natural Language Processing | 20 | 1 | Inference / Parallel and Non-Autoregressive Decoding | [source](https://arxiv.org/abs/2211.14470) |
 | 485 | 29 | 1 | 1 | DOI:10.1007/s10766-021-00717-y | A Comparative Survey of Big Data Computing and HPC: From a Parallel Programming Model to a Cluster Architecture | 2021-05-26 | International journal of parallel programming | 29 | 1 |  | [source](https://doi.org/10.1007/s10766-021-00717-y) |
-| 486 | 29 | 1 | 1 | arXiv:1905.13543 | DDPNAS: Efficient Neural Architecture Search via Dynamic Distribution Pruning | 2019-05-28 | International Journal of Computer Vision | 29 | 1 |  | [source](https://arxiv.org/abs/1905.13543) |
-| 487 | 29 | 1 | 1 | arXiv:2209.13017 | Public Wisdom Matters! Discourse-Aware Hyperbolic Fourier Co-Attention for Social-Text Classification | 2022-09-15 | Neural Information Processing Systems | 19 | 1 |  | [source](https://arxiv.org/abs/2209.13017) |
-| 488 | 29 | 1 | 1 | arXiv:2502.16214 | SalM2: An Extremely Lightweight Saliency Mamba Model for Real-Time Cognitive Awareness of Driver Attention | 2025-02-22 | AAAI Conference on Artificial Intelligence | 29 | 1 | state space models / selective SSM / recurrent inference / hardware-aware sequence modeling | [source](https://arxiv.org/abs/2502.16214) |
+| 486 | 29 | 1 | 1 | SemanticScholar:c3c815df94774c1d738203e6d299782e800c27aa | Analysis and Exploitation of Dynamic Pricing in the Public Cloud for ML Training | 2020 |  | 29 | 1 |  | [source](https://www.semanticscholar.org/paper/c3c815df94774c1d738203e6d299782e800c27aa) |
+| 487 | 29 | 1 | 1 | arXiv:2008.09662 | Biased Mixtures of Experts: Enabling Computer Vision Inference Under Data Transfer Limitations | 2020-07-03 | IEEE Transactions on Image Processing | 29 | 1 |  | [source](https://arxiv.org/abs/2008.09662) |
+| 488 | 29 | 1 | 1 | arXiv:2406.02832 | Efficient Minimum Bayes Risk Decoding using Low-Rank Matrix Completion Algorithms | 2024-06-05 | Neural Information Processing Systems | 19 | 1 |  | [source](https://arxiv.org/abs/2406.02832) |
 | 489 | 28 | 1 | 1 | DOI:10.1109/TPDS.2021.3062721 | Overlapping Communication With Computation in Parameter Server for Scalable DL Training | 2021-09-01 | IEEE Transactions on Parallel and Distributed Systems | 28 | 1 |  | [source](https://doi.org/10.1109/TPDS.2021.3062721) |
 | 490 | 28 | 1 | 1 | arXiv:2410.24153 | Dense Associative Memory Through the Lens of Random Features | 2024-10-31 | Neural Information Processing Systems | 18 | 1 |  | [source](https://arxiv.org/abs/2410.24153) |
 | 491 | 28 | 1 | 1 | arXiv:2509.10852 | Pre-Storage Reasoning for Episodic Memory: Shifting Inference Burden to Memory for Personalized Dialogue | 2025-09-13 | Conference on Empirical Methods in Natural Language Processing | 18 | 1 |  | [source](https://arxiv.org/abs/2509.10852) |

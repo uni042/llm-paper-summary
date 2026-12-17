@@ -1,7 +1,7 @@
 # Scheduled worker :00 worklist
 
 Worker: `scheduled-chat-00`  
-Generated: `2026-12-17T05:57:27+00:00`
+Generated: `2026-12-17T10:46:51+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -518,9 +518,9 @@ ready総数: **21** / 未claim総数: **21** / このworker向け: **7**
 | 484 | 30 | 1 | 1 | arXiv:2011.00093 | Joint Masked CPC And CTC Training For ASR | 2020-10-30 | IEEE International Conference on Acoustics, Speech, and Signal Processing | 30 | 1 |  | [source](https://arxiv.org/abs/2011.00093) |
 | 485 | 30 | 1 | 1 | arXiv:2405.18144 | 4-bit Shampoo for Memory-Efficient Network Training | 2024-05-28 | Neural Information Processing Systems | 20 | 1 | Training / Optimizer State Quantization and Memory Reduction | [source](https://arxiv.org/abs/2405.18144) |
 | 486 | 29 | 1 | 1 | DOI:10.1016/j.knosys.2023.110526 | Coarse-to-fine sparse self-attention for vehicle re-identification | 2023-04-01 | Knowledge-Based Systems | 29 | 1 |  | [source](https://doi.org/10.1016/j.knosys.2023.110526) |
-| 487 | 29 | 1 | 1 | arXiv:2007.13135 | Contrastive Visual-Linguistic Pretraining | 2020-07-26 | arXiv.org | 29 | 1 |  | [source](https://arxiv.org/abs/2007.13135) |
-| 488 | 29 | 1 | 1 | arXiv:2402.11197 | Centroid-Based Efficient Minimum Bayes Risk Decoding | 2024-02-17 | Annual Meeting of the Association for Computational Linguistics | 19 | 1 |  | [source](https://arxiv.org/abs/2402.11197) |
-| 489 | 28 | 1 | 1 | DOI:10.1016/j.neucom.2024.127801 | Two-stage fine-tuning with ChatGPT data augmentation for learning class-imbalanced data | 2024-05-01 | Neurocomputing | 28 | 1 |  | [source](https://doi.org/10.1016/j.neucom.2024.127801) |
+| 487 | 29 | 1 | 1 | arXiv:1905.13543 | DDPNAS: Efficient Neural Architecture Search via Dynamic Distribution Pruning | 2019-05-28 | International Journal of Computer Vision | 29 | 1 |  | [source](https://arxiv.org/abs/1905.13543) |
+| 488 | 29 | 1 | 1 | arXiv:2209.13017 | Public Wisdom Matters! Discourse-Aware Hyperbolic Fourier Co-Attention for Social-Text Classification | 2022-09-15 | Neural Information Processing Systems | 19 | 1 |  | [source](https://arxiv.org/abs/2209.13017) |
+| 489 | 29 | 1 | 1 | arXiv:2502.16214 | SalM2: An Extremely Lightweight Saliency Mamba Model for Real-Time Cognitive Awareness of Driver Attention | 2025-02-22 | AAAI Conference on Artificial Intelligence | 29 | 1 | state space models / selective SSM / recurrent inference / hardware-aware sequence modeling | [source](https://arxiv.org/abs/2502.16214) |
 | 490 | 28 | 1 | 1 | arXiv:2006.10273 | A Tutorial on VAEs: From Bayes' Rule to Lossless Compression | 2020-06-18 | arXiv.org | 28 | 1 | sparse attention / long-context Transformer | [source](https://arxiv.org/abs/2006.10273) |
 | 491 | 28 | 1 | 1 | arXiv:2503.05255 | CMMCoT: Enhancing Complex Multi-Image Comprehension via Multi-Modal Chain-of-Thought and Memory Augmentation | 2025-03-07 | AAAI Conference on Artificial Intelligence | 28 | 1 |  | [source](https://arxiv.org/abs/2503.05255) |
 | 492 | 27 | 1 | 1 | DOI:10.1109/ICCV48922.2021.00195 | Spatial-Temporal Consistency Network for Low-Latency Trajectory Forecasting | 2021-10-01 | IEEE International Conference on Computer Vision | 27 | 1 | 99-other-inference-systems | [source](https://doi.org/10.1109/ICCV48922.2021.00195) |
