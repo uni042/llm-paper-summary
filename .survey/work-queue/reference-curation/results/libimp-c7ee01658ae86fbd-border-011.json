@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c7ee01658ae86fbd-border-011",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2602.01166",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2602.01166",
+    "identity_tokens": [
+      "arXiv:2602.01166",
+      "id:arXiv:2602.01166",
+      "url:https://arxiv.org/abs/2602.01166"
+    ],
+    "reason": "潜在 CoT 思考により Vision-Language-Action（VLA）モデルの推論遅延削減を図る手法だがロボット制御モダリティ特化のため境界判定。",
+    "first_checked_at": "2026-12-17T17:56:15+00:00",
+    "last_checked_at": "2026-12-17T17:56:15+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2025-2512.10942-vl-jepa-joint-embedding-predictive-architecture-for-vision-language.md",
+      "papers/inference/99-other-inference-systems/2026-2601.09708-fast-thinkact-efficient-vision-language-action-reasoning-via-verbalizabl.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Latent Reasoning VLA: Latent Thinking and Prediction for Vision-Language-Action Models"
+  },
+  "processed_at": "2026-12-17T17:56:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c7ee01658ae8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

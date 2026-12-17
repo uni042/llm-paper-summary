@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c7ee01658ae86fbd-unrel-017",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2607.00784",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2607.00784",
+    "identity_tokens": [
+      "arXiv:2607.00784",
+      "id:arXiv:2607.00784",
+      "url:https://arxiv.org/abs/2607.00784"
+    ],
+    "reason": "負例なし視覚言語事前学習（LeVLJEPA）の訓練目的研究であり LLM 推論効率化ではない。",
+    "first_checked_at": "2026-12-17T17:56:15+00:00",
+    "last_checked_at": "2026-12-17T17:56:15+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2025-2512.10942-vl-jepa-joint-embedding-predictive-architecture-for-vision-language.md"
+    ],
+    "title": "LeVLJEPA: End-to-End Vision-Language Pretraining Without Negatives"
+  },
+  "processed_at": "2026-12-17T17:56:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c7ee01658ae8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

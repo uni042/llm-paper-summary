@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-b068c06865965492-unrel-018",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2603.04740",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2603.04740",
+    "identity_tokens": [
+      "arXiv:2603.04740",
+      "id:arXiv:2603.04740",
+      "url:https://arxiv.org/abs/2603.04740"
+    ],
+    "reason": "永続エージェント向け構成的記憶オントロジー設計の概念提案であり LLM 推論システム実装ではない。",
+    "first_checked_at": "2026-12-17T17:56:14+00:00",
+    "last_checked_at": "2026-12-17T17:56:14+00:00",
+    "linked_from": [
+      "papers/inference/14-agentic-inference-serving-runtime/2025-2504.19413-mem0-building-production-ready-ai-agents-with-scalable-long-term-memory.md"
+    ],
+    "title": "Memory as Ontology: A Constitutional Memory Architecture for Persistent Digital Citizens"
+  },
+  "processed_at": "2026-12-17T17:56:14+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-b068c0686596",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

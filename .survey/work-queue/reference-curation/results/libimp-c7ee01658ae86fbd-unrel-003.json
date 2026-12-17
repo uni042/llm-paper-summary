@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-c7ee01658ae86fbd-unrel-003",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2612.27206",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2612.27206",
+    "identity_tokens": [
+      "arXiv:2612.27206",
+      "id:arXiv:2612.27206",
+      "url:https://arxiv.org/abs/2612.27206"
+    ],
+    "reason": "LLM で手続き型シミュレータを生成する LiDAR 点群生成（LidarCity）であり LLM 推論システム最適化ではない。",
+    "first_checked_at": "2026-12-17T17:56:15+00:00",
+    "last_checked_at": "2026-12-17T17:56:15+00:00",
+    "linked_from": [],
+    "title": "LidarCity: LiDAR Simulation in a Procedurally Generated World"
+  },
+  "processed_at": "2026-12-17T17:56:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c7ee01658ae8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

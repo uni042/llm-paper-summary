@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-fb1e85d70a2cc6d9-unrel-006",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2607.12462",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2607.12462",
+    "identity_tokens": [
+      "arXiv:2607.12462",
+      "id:arXiv:2607.12462",
+      "url:https://arxiv.org/abs/2607.12462"
+    ],
+    "reason": "交通量予測グラフモデルのグローバル空間注意再考（時系列交通予測）であり対象外。",
+    "first_checked_at": "2026-12-17T17:56:15+00:00",
+    "last_checked_at": "2026-12-17T17:56:15+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2022-2105.03824-fnet-mixing-tokens-with-fourier-transforms.md"
+    ],
+    "title": "Do We Really Need Adaptive Global Spatial Attention for Traffic Forecasting?"
+  },
+  "processed_at": "2026-12-17T17:56:16+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-fb1e85d70a2c",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

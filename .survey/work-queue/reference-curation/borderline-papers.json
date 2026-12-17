@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-16T22:19:30+00:00",
-  "record_count": 16487,
+  "updated_at": "2026-12-17T17:56:16+00:00",
+  "record_count": 16495,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -260124,21 +260124,6 @@
       "borderline_recheck_count": 0,
       "title": "Hot-Swapping On-Screen Content in Streaming Video Generation"
     },
-    "arXiv:2612.21198": {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2612.21198",
-      "identity_tokens": [
-        "arXiv:2612.21198",
-        "id:arXiv:2612.21198",
-        "url:https://arxiv.org/abs/2612.21198"
-      ],
-      "reason": "最大8B言語モデル学習におけるsoftmax/cross-entropyの浮動小数点丸め誤差・ULP欠陥が学習結果に影響する4条件を特定する数値精度診断。学習システム関連だが最適化手法の提案ではないため保留。",
-      "first_checked_at": "2026-12-15T17:35:10+00:00",
-      "last_checked_at": "2026-12-15T17:35:10+00:00",
-      "linked_from": [],
-      "borderline_recheck_count": 0,
-      "title": "Practical Implications of Softmax and Cross-Entropy Numerical Issues"
-    },
     "arXiv:2607.11487": {
       "classification": "borderline",
       "canonical_id": "arXiv:2607.11487",
@@ -260332,11 +260317,13 @@
       "classification": "borderline",
       "canonical_id": "arXiv:2612.24572",
       "identity_tokens": [
-        "arXiv:2612.24572"
+        "arXiv:2612.24572",
+        "id:arXiv:2612.24572",
+        "url:https://arxiv.org/abs/2612.24572"
       ],
-      "reason": "IwaPEは位置符号化の数理的統一が主目的で、融合Triton注意カーネルを含むものの評価は学習時速度と小規模モデルの perplexity が中心であり、推論システムへの直接貢献が薄いためborderlineとした。",
+      "reason": "Iwasawa 分解に基づくシンプレクティック位置符号化と Triton 融合 BF16 注意カーネルの提案で、位置表現とカーネル実装の境界領域。",
       "first_checked_at": "2026-12-16T22:19:25+00:00",
-      "last_checked_at": "2026-12-16T22:19:25+00:00",
+      "last_checked_at": "2026-12-17T17:56:14+00:00",
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "IwaPE: Symplectic Positional Encoding via the Iwasawa Decomposition"
@@ -260444,6 +260431,151 @@
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "PACE: PCIe Arbitration for Co-located GPU Execution"
+    },
+    "arXiv:2608.15869": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.15869",
+      "identity_tokens": [
+        "arXiv:2608.15869",
+        "id:arXiv:2608.15869",
+        "url:https://arxiv.org/abs/2608.15869"
+      ],
+      "reason": "動画推論における明示的 Visual CoT 生成を内在化して推論遅延を削減する手法だが、事後学習中心かつ動画タスク特化のため境界判定。",
+      "first_checked_at": "2026-12-17T17:56:13+00:00",
+      "last_checked_at": "2026-12-17T17:56:13+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2502.18600-chain-of-draft-thinking-faster-by-writing-less.md",
+        "papers/inference/99-other-inference-systems/2025-2512.10942-vl-jepa-joint-embedding-predictive-architecture-for-vision-language.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Beyond Visual CoT: Internalized Visual Thinking for Proactive Video Reasoning"
+    },
+    "arXiv:2602.06584": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.06584",
+      "identity_tokens": [
+        "arXiv:2602.06584",
+        "id:arXiv:2602.06584",
+        "url:https://arxiv.org/abs/2602.06584"
+      ],
+      "reason": "テスト時に潜在思考ベクトルをギブス反復再考させる数学推論（0.2B モデル）であり、小規模テスト時探索でシステム最適化ではないため境界判定。",
+      "first_checked_at": "2026-12-17T17:56:14+00:00",
+      "last_checked_at": "2026-12-17T17:56:14+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2502.21074-codi-compressing-chain-of-thought-into-continuous-space-via-self-distill.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Inference-Time Rethinking with Latent Thought Vectors for Math Reasoning"
+    },
+    "arXiv:2612.27215": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.27215",
+      "identity_tokens": [
+        "arXiv:2612.27215",
+        "id:arXiv:2612.27215",
+        "url:https://arxiv.org/abs/2612.27215"
+      ],
+      "reason": "自己回帰動画拡散向けの KV キャッシュ並列デコード蒸留だが主領域が動画生成であるため境界判定。",
+      "first_checked_at": "2026-12-17T17:56:14+00:00",
+      "last_checked_at": "2026-12-17T17:56:14+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation"
+    },
+    "arXiv:2612.26372": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.26372",
+      "identity_tokens": [
+        "arXiv:2612.26372",
+        "id:arXiv:2612.26372",
+        "url:https://arxiv.org/abs/2612.26372"
+      ],
+      "reason": "サービング中の vLLM 融合カーネル上で推論と同時に LoRA をオンライン文脈蒸留・更新する手法で、推論基盤とオンライン学習の境界領域のため判定。",
+      "first_checked_at": "2026-12-17T17:56:14+00:00",
+      "last_checked_at": "2026-12-17T17:56:14+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Online Context Distillation: Learning from a Single Forward Pass"
+    },
+    "arXiv:2612.25314": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.25314",
+      "identity_tokens": [
+        "arXiv:2612.25314",
+        "id:arXiv:2612.25314",
+        "url:https://arxiv.org/abs/2612.25314"
+      ],
+      "reason": "有限 KV キャッシュを状態メモリで補う手法だが動画生成・世界モデリング向けのため境界判定。",
+      "first_checked_at": "2026-12-17T17:56:14+00:00",
+      "last_checked_at": "2026-12-17T17:56:14+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Beyond-the-Window: Learning State Memory for Long-Horizo Streaming and Interactive Video Generation"
+    },
+    "arXiv:2612.25599": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.25599",
+      "identity_tokens": [
+        "arXiv:2612.25599",
+        "id:arXiv:2612.25599",
+        "url:https://arxiv.org/abs/2612.25599"
+      ],
+      "reason": "ループ型言語モデルの各反復計算の役割と早期予測安定性を解析する解釈性・機構解明研究のため推論システムの境界として判定。",
+      "first_checked_at": "2026-12-17T17:56:14+00:00",
+      "last_checked_at": "2026-12-17T17:56:14+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models"
+    },
+    "arXiv:2612.21839": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.21839",
+      "identity_tokens": [
+        "arXiv:2612.21839",
+        "id:arXiv:2612.21839",
+        "url:https://arxiv.org/abs/2612.21839"
+      ],
+      "reason": "全二重対話向けの自己回帰音声合成（TTS）における融合注意内アラインメント制約推論であり、モーダル特化のため境界判定。",
+      "first_checked_at": "2026-12-17T17:56:14+00:00",
+      "last_checked_at": "2026-12-17T17:56:14+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "AFTER: Intrinsic Alignment Feedback for Robust and Alignment-Aware Text-to-Speech"
+    },
+    "arXiv:2602.01166": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.01166",
+      "identity_tokens": [
+        "arXiv:2602.01166",
+        "id:arXiv:2602.01166",
+        "url:https://arxiv.org/abs/2602.01166"
+      ],
+      "reason": "潜在 CoT 思考により Vision-Language-Action（VLA）モデルの推論遅延削減を図る手法だがロボット制御モダリティ特化のため境界判定。",
+      "first_checked_at": "2026-12-17T17:56:15+00:00",
+      "last_checked_at": "2026-12-17T17:56:15+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2512.10942-vl-jepa-joint-embedding-predictive-architecture-for-vision-language.md",
+        "papers/inference/99-other-inference-systems/2026-2601.09708-fast-thinkact-efficient-vision-language-action-reasoning-via-verbalizabl.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Latent Reasoning VLA: Latent Thinking and Prediction for Vision-Language-Action Models"
+    },
+    "arXiv:2606.03022": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.03022",
+      "identity_tokens": [
+        "arXiv:2606.03022",
+        "id:arXiv:2606.03022",
+        "url:https://arxiv.org/abs/2606.03022"
+      ],
+      "reason": "推論時に動的文脈直交化（DCO）でアテンションヘッド出力を補正して幻覚を抑える手法であり、安全性・品質制御寄りだが推論時介入のため境界判定。",
+      "first_checked_at": "2026-12-17T17:56:15+00:00",
+      "last_checked_at": "2026-12-17T17:56:15+00:00",
+      "linked_from": [
+        "papers/inference/06-moe-quantization-compression/2025-2511.19822-mosaic-pruning-a-hierarchical-framework-for-generalizable-pruning-of-mix.md"
+      ],
+      "borderline_recheck_count": 0,
+      "title": "Hallucinations as Orthogonal Noise: Inference-Time Manifold Alignment via Dynamic Contextual Orthogonalization"
     }
   }
 }
