@@ -23,7 +23,7 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - [09-kernel-runtime-compilation](../09-kernel-runtime-compilation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（182本）
+## 自動生成の論文一覧（183本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/15-inference-simulation-emulation/)
 
@@ -197,6 +197,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2026-12 · [RIHA: An RRAM-in-HBM Architecture for Capacity and Bandwidth Scaling in Long-Context LLM Inference](2026-2612.07388-riha-an-rram-in-hbm-architecture-for-capacity-and-bandwidth-scaling-in-l.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   HBMダイの配線層へRRAMを集積して容量を倍増させ、そのRRAMの中で注意計算を行うことで容量と帯域の両方の壁を越え、長文脈デコードをB200比4.1〜5.3倍にするメモリ内計算アーキテクチャ。
+
+- **2026-12 · [Not All Dot Products Are Equal: The Hidden MMA Arithmetic Design Space Drives Cross-Architecture LLM Inference Gaps](2026-2612.26952-not-all-dot-products-are-equal-the-hidden-mma-arithmetic-design-space-dr.md)**  
+  実装：[✓](https://github.com/IDSLab-SKKU/NADPE) ・ リポジトリ内被引用：0  
+  vLLM 統合型のビット厳密 CUDA MMA エミュレーション基盤 NADPE により GPU 世代間の量子化推論乖離（予測反転最大 5.2%）が MMA 累積算術のみに起因することを証明し、商用仕様より 18.6〜20.4% 面積・16.3〜16.7% エネルギーを削減する等価精度パレート設計点を特定した。
 
 - **2026-12 · [KFC: A Language and Compiler for Overlapping Compute and I/O on Hybrid HBM-HBF GPUs](2026-2612.15049-kfc-a-language-and-compiler-for-overlapping-compute-and-i-o-on-hybrid-hb.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

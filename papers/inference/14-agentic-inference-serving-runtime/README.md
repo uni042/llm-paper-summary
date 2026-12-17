@@ -24,7 +24,7 @@
 - [10-kv-cache-offload-recomputation](../10-kv-cache-offload-recomputation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（154本）
+## 自動生成の論文一覧（155本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/14-agentic-inference-serving-runtime/)
 
@@ -258,6 +258,10 @@
 - **2026-12 · [RedRSI-Serve: A Trustworthy, High-Efficiency, and Self-Evolving Multi-Agent RSI System for Production LLM Serving](2026-2612.18163-redrsi-serve-a-trustworthy-high-efficiency-and-self-evolving-multi-agent.md)**  
   実装：[✓](https://github.com/redai-studio/RedRSI-Serve) ・ リポジトリ内被引用：0  
   SGLang・vLLM・vLLM-Ascend上に3階層ホットスワップ（約1秒設定更新・約10秒カーネル／グラフ入替・約30秒ゼロディスク再起動）とゼロトラスト改変境界・二重進化マルチエージェント統合環境を構築し、GPU/Ascend NPUの6クラスタ・4モデル群で試行あたり検証遅延を最大90%削減…
+
+- **2026-12 · [Recovering Tool Caches from Mutable Contexts via Projection Steering](2026-2612.25827-recovering-tool-caches-from-mutable-contexts-via-projection-steering.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  隠れ状態への射影操舵で脱文脈化・再文脈化を行いスパースリプレイで KV と線形注意再帰状態を再構築する Reprise により、エージェント評価で完全再計算比 1.66% 以内の精度のまま既存 PIC 比タイムアウト最大 47.17% 減・再文脈化 1.46 倍高速化を達成した。
 
 - **2026-12 · [Premix: Towards Optimal Caching for Hybrid LLM Serving](2026-2612.17776-premix-towards-optimal-caching-for-hybrid-llm-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

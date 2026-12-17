@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "6052a64675e63df8f99ee37d86e7edb16349d1b7",
+  "base_commit": "a1706364658def4e0fbd63417fd0b41f6a340bc0",
   "last_full_scan_at": "2026-12-11T04:16:13+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -2897,15 +2897,22 @@
     "2026-2612.24686-asymmetric-optical-broadcast-memory-slow-fiber-for-fast-prefill.json",
     "2026-2612.24831-spillkv-unbounded-context-hybrid-llms-with-o1-gpu-memory.json",
     "2026-2612.25078-serveroofline-estimating-llm-serving-latency-near-and-beyond-the-training-data.json",
+    "2026-2612.25280-zero-entropy-speculative-decoding.json",
     "2026-2612.25731-o-moe-oblivious-mixture-of-experts-in-confidential-llm-inference.json",
+    "2026-2612.25827-recovering-tool-caches-from-mutable-contexts-via-projection-steering.json",
+    "2026-2612.25909-dspruce-shortlist-restricted-serial-correction-for-parallel-block-specul.json",
     "2026-2612.25912-retroinferv2-a-faster-and-more-accurate-sparse-attention-engine-via-seco.json",
+    "2026-2612.26034-retree-reusing-target-scored-branches-for-training-free-speculative-deco.json",
     "2026-2612.26085-evodp-capacity-and-prefix-aware-decode-rank-scheduling-for-disaggregated.json",
     "2026-2612.26123-hybrid-inference-serving-llms-on-local-gpus-with-slo-aware-remote-offloa.json",
     "2026-2612.26162-ocyroe-learning-and-verifying-draft-trees-for-long-horizon-speculative-d.json",
     "2026-2612.26201-a-roofline-analysis-of-communication-in-distributed-llm-inference.json",
+    "2026-2612.26350-loopflash-multi-token-self-drafting-and-history-reuse-for-looped-languag.json",
     "2026-2612.26528-sinkloop-aligned-shallow-prefill-kv-reuse-for-long-context-recurrent-dep.json",
     "2026-2612.26609-pd-next-reconciling-prefill-and-decode-for-high-goodput-sparse-attention.json",
     "2026-2612.26616-cp-kv-sharding-breaking-the-kv-capacity-wall-in-context-parallelism-for.json",
+    "2026-2612.26652-the-calibration-forward-is-part-of-the-artifact-build-nondeterminism-and.json",
+    "2026-2612.26952-not-all-dot-products-are-equal-the-hidden-mma-arithmetic-design-space-dr.json",
     "2026-2b611e85a822-layer-wise-heterogeneity-guided-heterogeneous-pruning-an-llm-compression-method.json",
     "2026-2bee00e318cb-lodar-layered-optimization-for-distributed-adaptive-llm-routing.json",
     "2026-2f321a2441b0-streamlining-long-chain-reasoning-via-differentiable-hierarchical-fusion.json",
@@ -66994,6 +67001,69 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2612.25280": {
+      "order": [
+        "2026-12-17T17:52:42+00:00",
+        "2026-2612.25280-zero-entropy-speculative-decoding.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.25827": {
+      "order": [
+        "2026-12-17T17:52:45+00:00",
+        "2026-2612.25827-recovering-tool-caches-from-mutable-contexts-via-projection-steering.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.25909": {
+      "order": [
+        "2026-12-17T17:52:49+00:00",
+        "2026-2612.25909-dspruce-shortlist-restricted-serial-correction-for-parallel-block-specul.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.26034": {
+      "order": [
+        "2026-12-17T17:52:52+00:00",
+        "2026-2612.26034-retree-reusing-target-scored-branches-for-training-free-speculative-deco.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.26350": {
+      "order": [
+        "2026-12-17T17:52:56+00:00",
+        "2026-2612.26350-loopflash-multi-token-self-drafting-and-history-reuse-for-looped-languag.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.26652": {
+      "order": [
+        "2026-12-17T17:52:59+00:00",
+        "2026-2612.26652-the-calibration-forward-is-part-of-the-artifact-build-nondeterminism-and.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.26952": {
+      "order": [
+        "2026-12-17T17:53:02+00:00",
+        "2026-2612.26952-not-all-dot-products-are-equal-the-hidden-mma-arithmetic-design-space-dr.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -84328,6 +84398,27 @@
     "arxiv:2612.26616": [
       "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.26616-cp-kv-sharding-breaking-the-kv-capacity-wall-in-context-parallelism-for-.md",
       "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.26616-cp-kv-sharding-breaking-the-kv-capacity-wall-in-context-parallelism-for-.md"
+    ],
+    "arxiv:2612.25280": [
+      "papers/inference/05-speculative-decoding-moe/2026-2612.25280-zero-entropy-speculative-decoding.md"
+    ],
+    "arxiv:2612.25827": [
+      "papers/inference/14-agentic-inference-serving-runtime/2026-2612.25827-recovering-tool-caches-from-mutable-contexts-via-projection-steering.md"
+    ],
+    "arxiv:2612.25909": [
+      "papers/inference/05-speculative-decoding-moe/2026-2612.25909-dspruce-shortlist-restricted-serial-correction-for-parallel-block-specul.md"
+    ],
+    "arxiv:2612.26034": [
+      "papers/inference/05-speculative-decoding-moe/2026-2612.26034-retree-reusing-target-scored-branches-for-training-free-speculative-deco.md"
+    ],
+    "arxiv:2612.26350": [
+      "papers/inference/05-speculative-decoding-moe/2026-2612.26350-loopflash-multi-token-self-drafting-and-history-reuse-for-looped-languag.md"
+    ],
+    "arxiv:2612.26652": [
+      "papers/inference/16-weight-quantization-compression/2026-2612.26652-the-calibration-forward-is-part-of-the-artifact-build-nondeterminism-and.md"
+    ],
+    "arxiv:2612.26952": [
+      "papers/inference/15-inference-simulation-emulation/2026-2612.26952-not-all-dot-products-are-equal-the-hidden-mma-arithmetic-design-space-dr.md"
     ]
   }
 }
