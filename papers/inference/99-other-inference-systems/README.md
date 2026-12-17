@@ -1925,7 +1925,7 @@
   自己回帰モデルから初期化した70億拡散言語モデルで、系列全体の反復復元により計画課題と任意順生成を強化し、推論反復数で品質と速度を調整する。
 
 - **2025-03 · [Block Diffusion: Interpolating Between Autoregressive and Diffusion Language Models](2025-2503.09573-block-diffusion-interpolating-between-autoregressive-and-diffusion-langu.md)**  
-  実装：[✓](https://github.com/kuleshov-group/bd3lms) ・ リポジトリ内被引用：146  
+  実装：[✓](https://github.com/kuleshov-group/bd3lms) ・ リポジトリ内被引用：147  
   マスク率をデータに応じて区間制限する学習方式と、清浄系列・雑音系列を特殊注意で同時処理する実装を導入した。
 
 - **2025-03 · [L1: Controlling How Long A Reasoning Model Thinks With Reinforcement Learning](2025-2503.04697-l1-controlling-how-long-a-reasoning-model-thinks-with-reinforcement-lear.md)**  
@@ -2156,6 +2156,10 @@
   実装：[✓](https://github.com/ZIB-IOL/Free-Lunch-in-LLM-Compression) ・ リポジトリ内被引用：2  
   枝刈り後の適応を部分モデル単位の局所再構成で行う方法を最大72Bまで検証し、非線形部分を含む粒度では品質が粒度に依存しないフリーランチ領域と、行列単位だけが劣ること、再構成後に枝刈り基準の差が消えることを示した研究。
 
+- **2025-09 · [VeriLLM: A Lightweight Framework for Publicly Verifiable Decentralized Inference](2025-2509.24257-verillm-a-lightweight-framework-for-publicly-verifiable-decentralized-in.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  分散推論の出力を誰でも検証できるよう、隠れ状態のMerkleコミットとVRFサンプリング再計算を組み合わせ、検証費用を推論の約1パーセントへ抑えつつ、正直な検証がナッシュ均衡になる報酬設計まで与えた検証プロトコル。
+
 - **2025-09 · [Ultra-Fast Language Generation via Discrete Diffusion Divergence Instruct](2025-2509.25035-ultra-fast-language-generation-via-discrete-diffusion-divergence-instruc.md)**  
   実装：[✓](https://github.com/haoyangzheng-ai/didi-instruct) ・ リポジトリ内被引用：2  
   拡散言語モデルの全雑音水準の分布を教師へ一致させる蒸留で少数ステップ生成を実現し、16回の評価で1024回の教師のパープレキシティを上回った方式。
@@ -2291,10 +2295,6 @@
 - **2025-10 · [Activation Quantization of Vision Encoders Needs Prefixing Registers](2025-2510.04547-activation-quantization-of-vision-encoders-needs-prefixing-registers.md)**  
   実装：[✓](https://github.com/spbob0418/RegCache) ・ リポジトリ内被引用：1  
   しかし、CLIPやSigLIPなどの視覚Transformerでは、一部トークンの活性値が他より極端に大きくなり、活性値の量子化範囲を押し広げて精度を損なう。
-
-- **2025-09 · [VeriLLM: A Lightweight Framework for Publicly Verifiable Decentralized Inference](2025-2509.24257-verillm-a-lightweight-framework-for-publicly-verifiable-decentralized-in.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  分散推論の出力を誰でも検証できるよう、隠れ状態のMerkleコミットとVRFサンプリング再計算を組み合わせ、検証費用を推論の約1パーセントへ抑えつつ、正直な検証がナッシュ均衡になる報酬設計まで与えた検証プロトコル。
 
 - **2025-09 · [Toward Robust and Efficient ML-Based GPU Caching for Modern Inference](2025-2509.20979-toward-robust-and-efficient-ml-based-gpu-caching-for-modern-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：1  

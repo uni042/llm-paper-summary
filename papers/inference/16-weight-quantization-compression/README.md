@@ -198,13 +198,25 @@
   実装：✓ ・ リポジトリ内被引用：1  
   状態への2回の乗算と64バイトのテーブル参照だけでトレリス符号の置換を計算し、4ビットで理想まで0.07ビットに迫る実効ビット数3.93を達成する低ビット量子化形式。1つのデコーダが1から6ビットと標準スカラー形式を兼ね、Llama 3.1の重み量子化でQTIPより最大27%低いKLを示し、Trainium 4ではネイティブ形式と同等の速度で復号できる。
 
+- **2026-11 · [CMPQ: Compensatory Quantization via Input-Aware Hessian Damping](2026-2611.39190-cmpq-compensatory-quantization-via-input-aware-hessian-damping.md)**  
+  実装：[✓](https://github.com/pd90506/CMP-Q) ・ リポジトリ内被引用：1  
+  量子化の上流ノイズを、入力方向の信頼性の証拠としてヘッセ行列へ折り込む学習後量子化。補償の予算を清浄な方向へ寄せることで、2ビットで従来手法が崩壊する条件でも精度を保持し、推論時の費用は無変更。
+
 - **2026-11 · [BitPrefill: W1.58A4 Tensor-Core Acceleration for Compute-Bound LLM Prefill](2026-2611.26657-bitprefill-w1-58a4-tensor-core-acceleration-for-compute-bound-llm-prefil.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   三値重みと4ビット活性値をネイティブINT4テンソルコア行列積へ載せ、形状適応型のカーネル選択と融合した逆量子化で計算律速のプリフィルを速くする演算子で、BitNet-b1.58 3BのプリフィルをBF16比1.42倍にしエネルギーも42パーセント減らす。
 
+- **2026-10 · [When Lower Reconstruction Loss Hurts: Distributionally Robust Refinement for Low-Bit LLM Quantization](2026-2610.11226-when-lower-reconstruction-loss-hurts-distributionally-robust-refinement-.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  低ビット PTQ で校正再構成損失の低下が評価時・校正時モデル精度を悪化させる逆転現象を解明し、推論フォーマット不変のまま入力分布変動下の最悪再構成損失を最小化する事後整数コード洗練法 DRQ により、密モデルと MoE（Qwen3-30B-A3B）で追加推論負荷ゼロの精度改善を達成した。
+
 - **2026-10 · [RapidMoE: Exploiting Cross-Asymmetry via Adaptive Residual Offloading for Large-Scale MoE Inference](2026-2610.01265-rapidmoe-exploiting-cross-asymmetry-via-adaptive-residual-offloading-for.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   たとえばDeepSeek-R1は671Bパラメータのうち約37Bを活性化するが、FP16重みをGPU VRAMへ格納するには700GB超を要する。単一ノードのCPU–GPU混在機では、GPUに置けない専門家をPCIe経由で都度転送する方式は転送遅延が律速になり、専門家計算自体をCPUへ寄せる方式はCPU側へ仕事が集中してGPUを十分使えない。
+
+- **2026-10 · [MPQ: A Message-Passing View of Post-Training Quantization](2026-2610.32127-mpq-a-message-passing-view-of-post-training-quantization.md)**  
+  実装：[✓](https://github.com/poseidonchan/MPQ) ・ リポジトリ内被引用：1  
+  行単位PTQをコードブック上の事後推論とみなし、GPTQ等をそのゼロ温度極限として位置づける見方の提示と、それに基づく2段ソルバMPQ。有限温度のVAMPで近接コードワードの不確実性をブロック間に伝播させてから周辺MAPで初期化し、厳密なブロック座標降下で仕上げる。利得は2ビット格子と3ビットスカラーで最大になる。
 
 - **2026-09 · [ThinQuant: Scalable Rotation Learning for Weight and Activation Quantization of LLMs](2026-2609.36120-thinquant-scalable-rotation-learning-for-weight-and-activation-quantizat.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -221,6 +233,10 @@
 - **2026-09 · [OBC-Prune: Outcome-Based Calibration for Large Reasoning Model Pruning](2026-2609.17890-obc-prune-outcome-based-calibration-for-large-reasoning-model-pruning.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   正答・誤答の思考過程を同一問題で対にし、文ごとの因果的寄与で較正活性値を再重み付けすることで、一発枝刈り後の推論精度と停止挙動を改善する。
+
+- **2026-09 · [From Attention Sensitivity to Layer Role: Revisiting Mixed-Precision Quantization of Transformers](2026-2609.34866-from-attention-sensitivity-to-layer-role-revisiting-mixed-precision-quan.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  注意の共同目的で再構成とビット配分を統一するJABを検証し、注意だけでは感度配分が効く一方、全モデルでは行列の役割に基づく単純なオフセット規則が曲率基準を上回ることを示した混合精度量子化の分析研究。
 
 - **2026-09 · [Breaking the 1.58-bit Barrier for Ternary LLMs](2026-2609.16338-breaking-the-1-58-bit-barrier-for-ternary-llms.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -278,6 +294,10 @@
   実装：✓ ・ リポジトリ内被引用：1  
   感度の融合で重み行列の塊ごとにビットを配り、一次の勾配のずれまで補償する視覚言語モデル向けベクトル量子化を提案し、2ビットで最良の既存方式を1.3から4.9点上回った。
 
+- **2026-05 · [MARR: Module-Adaptive Residual Reconstruction for Low-Bit Post-Training Quantization](2026-2605.17997-marr-module-adaptive-residual-reconstruction-for-low-bit-post-training-q.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  MARR（Module-適応的 Residual Reconstruction）は、学習済みモデルを追加学習せず低ビットへ変換する学習後量子化（post-学習 量子化; PTQ）で、層をまたぐ量子化誤差の補正を強めすぎないための方法である。
+
 - **2026-05 · [LASER: Loss-Aware Singular-value Decomposition and Rank Allocation for Efficient Low-Precision Vision-Language Models](2026-2606.00573-laser-loss-aware-singular-value-decomposition-and-rank-allocation-for-ef.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   LASERは、視覚言語モデル（VLM）の自己注意のQ/K/V射影を低ランク化し、同時に低精度化を行う圧縮・推論実装である。
@@ -333,6 +353,10 @@
 - **2026-02 · [QuEPT: Quantized Elastic Precision Transformers with One-Shot Calibration for Multi-Bit Switching](2026-2602.12609-quept-quantized-elastic-precision-transformers-with-one-shot-calibration.md)**  
   実装：[✓](https://github.com/xuke225/QuEPT) ・ リポジトリ内被引用：1  
   一回の較正で複数ビット幅へ対応する弾性量子化QuEPTを提案し、ビット幅間の特徴融合と段階的低ランク補償で競合を抑え、再最適化なしのビット幅切り替えと混合精度化を可能にする。
+
+- **2026-02 · [On the Importance of a Multi-Scale Calibration for Quantization](2026-2602.07465-on-the-importance-of-a-multi-scale-calibration-for-quantization.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  固定長キャリブレーションが落とす入力長依存の活性値分布を、複数長の系列を長さ正規化して系列単位で等しく混ぜるMaCaでヘッセ行列へ取り込み、低ビット量子化の精度を同一トークン予算で改善する。
 
 - **2026-02 · [OJBKQ: Objective-Joint Babai-Klein Quantization](2026-2602.08376-ojbkq-objective-joint-babai-klein-quantization.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -392,17 +416,9 @@
   実装：✓ ・ リポジトリ内被引用：0  
   極低ビットの重み量子化で、ランダム前処理、大きさと方向の分離、E8格子による方向コードブック、代理ヘッセ行列による上位1パーセントのチャネル保持を組み合わせる学習不要のベクトル量子化。保持の追加費用は0.16ビットのみ。
 
-- **2026-11 · [CMPQ: Compensatory Quantization via Input-Aware Hessian Damping](2026-2611.39190-cmpq-compensatory-quantization-via-input-aware-hessian-damping.md)**  
-  実装：[✓](https://github.com/pd90506/CMP-Q) ・ リポジトリ内被引用：0  
-  量子化の上流ノイズを、入力方向の信頼性の証拠としてヘッセ行列へ折り込む学習後量子化。補償の予算を清浄な方向へ寄せることで、2ビットで従来手法が崩壊する条件でも精度を保持し、推論時の費用は無変更。
-
 - **2026-11 · [Calibration of Large Model Quantization based on HiFloat4 Format](2026-2610.41112-calibration-of-large-model-quantization-based-on-hifloat4-format.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   三階層スケールの4ビット形式ハイフロート4へ、誤差補償、指数と仮数の学習補正、外れ値をならす等価変換という三つの較正を作り替えて適用し、五つのモデルと七つの課題の平均精度を直接変換の72.804パーセントから最大73.708パーセントへ上げ、16ビットとの差を0.262ポイントまで縮めたと報告した。
-
-- **2026-10 · [When Lower Reconstruction Loss Hurts: Distributionally Robust Refinement for Low-Bit LLM Quantization](2026-2610.11226-when-lower-reconstruction-loss-hurts-distributionally-robust-refinement-.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  低ビット PTQ で校正再構成損失の低下が評価時・校正時モデル精度を悪化させる逆転現象を解明し、推論フォーマット不変のまま入力分布変動下の最悪再構成損失を最小化する事後整数コード洗練法 DRQ により、密モデルと MoE（Qwen3-30B-A3B）で追加推論負荷ゼロの精度改善を達成した。
 
 - **2026-10 · [Trainable Vector Quantization for Large Language Models](2026-2610.41822-trainable-vector-quantization-for-large-language-models.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -447,10 +463,6 @@
 - **2026-10 · [MXCode: Vector Quantization for MX-Native Inference at Scale](2026-2611.00403-mxcode-vector-quantization-for-mx-native-inference-at-scale.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   ベクトル量子化の約2ビット保存とMX形式FP4のネイティブ計算を両立させる重み圧縮。コードブックとスケールの扱いが違う3方式（PostScale、PreScale、PreScale+）を備え、235B〜753Bのモデルで品質を保ち、提供時の読み込みメモリをFP4比で約半分にした。
-
-- **2026-10 · [MPQ: A Message-Passing View of Post-Training Quantization](2026-2610.32127-mpq-a-message-passing-view-of-post-training-quantization.md)**  
-  実装：[✓](https://github.com/poseidonchan/MPQ) ・ リポジトリ内被引用：0  
-  行単位PTQをコードブック上の事後推論とみなし、GPTQ等をそのゼロ温度極限として位置づける見方の提示と、それに基づく2段ソルバMPQ。有限温度のVAMPで近接コードワードの不確実性をブロック間に伝播させてから周辺MAPで初期化し、厳密なブロック座標降下で仕上げる。利得は2ビット格子と3ビットスカラーで最大になる。
 
 - **2026-10 · [LoRA on a Budget: Function-Aware Post-Hoc Compression for Adapter Fleets](2026-2610.36386-lora-on-a-budget-function-aware-post-hoc-compression-for-adapter-fleets.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -615,10 +627,6 @@
 - **2026-09 · [G²PTQ: Improving LLM Post-Training Quantization with Generalized Gradient Compensation](2026-2609.31009-g-ptq-improving-llm-post-training-quantization-with-generalized-gradient.md)**  
   実装：[✓](https://github.com/G2PTQ/G2PTQ) ・ リポジトリ内被引用：0  
   G²PTQは、学習済み大規模言語モデル（LLM）の重みを低ビットへ変換する学習後量子化（post-学習 量子化、PTQ）を、量子化途中のモデル状態に応じて誤差補償を更新する処理として再設計した研究である。
-
-- **2026-09 · [From Attention Sensitivity to Layer Role: Revisiting Mixed-Precision Quantization of Transformers](2026-2609.34866-from-attention-sensitivity-to-layer-role-revisiting-mixed-precision-quan.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  注意の共同目的で再構成とビット配分を統一するJABを検証し、注意だけでは感度配分が効く一方、全モデルでは行列の役割に基づく単純なオフセット規則が曲率基準を上回ることを示した混合精度量子化の分析研究。
 
 - **2026-09 · [FlexPosit: Tunable Fractional Precision for LLM Inference Accelerators](2026-2609.04724-flexposit-tunable-fractional-precision-for-llm-inference-accelerators.md)**  
   実装：[✓](https://github.com/hplp/FlexPosit) ・ リポジトリ内被引用：0  
@@ -804,10 +812,6 @@
   実装：✓ ・ リポジトリ内被引用：0  
   推論に強い仮数重視と学習に強い指数重視のマイクロスケーリング形式を、要素ごとの指数差でE2M5とE3M2を切り替える1つの8ビット形式へ統合し、BF16比でエネルギーを24.9パーセント減らした。
 
-- **2026-05 · [MARR: Module-Adaptive Residual Reconstruction for Low-Bit Post-Training Quantization](2026-2605.17997-marr-module-adaptive-residual-reconstruction-for-low-bit-post-training-q.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  MARR（Module-適応的 Residual Reconstruction）は、学習済みモデルを追加学習せず低ビットへ変換する学習後量子化（post-学習 量子化; PTQ）で、層をまたぐ量子化誤差の補正を強めすぎないための方法である。
-
 - **2026-05 · [LAQuant: A Simple Overhead-free Large Reasoning Model Quantization by Layer-wise Lookahead Loss](2026-2605.08755-laquant-a-simple-overhead-free-large-reasoning-model-quantization-by-lay.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   LAQuantは、数学やコード生成のように長い思考列を生成する大規模推論モデル（LRM）の重みのみの量子化を対象とする。Qwen3-4Bの3ビット重み・128要素グループ（W3G128）でAIME2025 Pass@1は54.69%。
@@ -903,10 +907,6 @@
 - **2026-02 · [Revisiting Adaptive Rounding with Vectorized Reparameterization for LLM Quantization](2026-2602.02151-revisiting-adaptive-rounding-with-vectorized-reparameterization-for-llm-.md)**  
   実装：[✓](https://github.com/zhoustan/VQRound) ・ リポジトリ内被引用：0  
   適応型丸めの丸め行列をコードブックで表し直し、学習量を最大で元の0.2パーセント程度まで削る量子化。初期化の工夫と合わせて、2ビットでも崩壊を避ける。
-
-- **2026-02 · [On the Importance of a Multi-Scale Calibration for Quantization](2026-2602.07465-on-the-importance-of-a-multi-scale-calibration-for-quantization.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  固定長キャリブレーションが落とす入力長依存の活性値分布を、複数長の系列を長さ正規化して系列単位で等しく混ぜるMaCaでヘッセ行列へ取り込み、低ビット量子化の精度を同一トークン予算で改善する。
 
 - **2026-02 · [LittleBit-2: Maximizing the Spectral Energy Gain in Sub-1-Bit LLMs via Latent Geometry Alignment](2026-2603.00042-littlebit-2-maximizing-the-spectral-energy-gain-in-sub-1-bit-llms-via-la.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1461,7 +1461,7 @@
   スカラーの拡大縮小や平行移動に限られていた等価変換を、可逆な行列によるアフィン変換へ拡張する。変換を量子化前の重みへ掛け、逆変換を活性値側へ入れることで元の線形演算を保ったまま量子化しやすい座標系を学習し、LLaMA2-7BのW4A4でC4パープレキシティをOmniQuantの18.02から15.76へ改善する。
 
 - **2024-01 · [LLM-FP4: 4-Bit Floating-Point Quantized Transformers](2023-2310.16836-llm-fp4-4-bit-floating-point-quantized-transformers.md)**  
-  実装：✓ ・ リポジトリ内被引用：31  
+  実装：✓ ・ リポジトリ内被引用：32  
   4ビット浮動小数点（floating point; FP）の指数部構成とクリップ範囲を層ごとに探索し、活性値の大きなチャネル間分散はチャネル別指数バイアスを重みへ事前吸収して処理する。LLaMA-13Bの埋め込み・重み・活性値を4/4/4ビットにして、6つの常識推論タスク平均63.1を維持する。
 
 - **2024-03 · [IntactKV: Improving Large Language Model Quantization by Keeping Pivot Tokens Intact](2024-2403.01241-intactkv-improving-large-language-model-quantization-by-keeping-pivot-to.md)**  
@@ -1564,6 +1564,10 @@
   実装：✓ ・ リポジトリ内被引用：3  
   FlattenQuantは、大規模言語モデル（LLM）の推論で、重みだけを低ビット化しても行列演算が半精度のまま残るという問題を解く後学習量子化（post-学習 量子化; PTQ）方式である。難点は、LLMの活性値に他のチャネルより20〜100倍程度大きい外れ値チャネルが存在することだ。
 
+- **2024-06 · [Rethinking Pruning Large Language Models: Benefits and Pitfalls of Reconstruction Error Minimization](2024-2406.15524-rethinking-pruning-large-language-models-benefits-and-pitfalls-of-recons.md)**  
+  実装：[✓](https://github.com/LOG-postech/rethinking-LLM-pruning) ・ リポジトリ内被引用：2  
+  枝刈りの再構成誤差をブロック単位化と大域伝播とブロック間再構成で9割前後削減できる一方、誤差最小化の推し進めは小さい校正データへの過適合を招いて汎化を損なうことを示し、自己生成校正データによる緩和を提示した分析研究。
+
 - **2024-11 · [Zeroth-Order Adaptive Neuron Alignment Based Pruning without Re-Training](2024-2411.07066-zeroth-order-adaptive-neuron-alignment-based-pruning-without-re-training.md)**  
   実装：[✓](https://github.com/eliacunegatti/NeuroAL) ・ リポジトリ内被引用：1  
   既存の枝刈り手法の上に乗り、ブロック単位と行単位の疎率の配分をニューロンの整列度で自動的に決め直すことで、再学習なしに高疎率でも性能と実行時間の釣り合いを改善するNeuroAl。
@@ -1587,10 +1591,6 @@
 - **2024-07 · [Compensate Quantization Errors+: Quantized Models Are Inquisitive Learners](2024-2407.15508-compensate-quantization-errors-quantized-models-are-inquisitive-learners.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   Compensate Quantization Errors+（CQE+）は、学習済み大規模言語モデルの重みを2〜4ビットへ量子化する際、量子化の整数格子に適した重み分布へ調整する方法を提案する。
-
-- **2024-06 · [Rethinking Pruning Large Language Models: Benefits and Pitfalls of Reconstruction Error Minimization](2024-2406.15524-rethinking-pruning-large-language-models-benefits-and-pitfalls-of-recons.md)**  
-  実装：[✓](https://github.com/LOG-postech/rethinking-LLM-pruning) ・ リポジトリ内被引用：1  
-  枝刈りの再構成誤差をブロック単位化と大域伝播とブロック間再構成で9割前後削減できる一方、誤差最小化の推し進めは小さい校正データへの過適合を招いて汎化を損なうことを示し、自己生成校正データによる緩和を提示した分析研究。
 
 - **2024-06 · [Compensate Quantization Errors: Make Weights Hierarchical to Compensate Each Other](2024-2406.16299-compensate-quantization-errors-make-weights-hierarchical-to-compensate-e.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -1703,7 +1703,7 @@
   高感度な少数重みだけを十六ビット疎表現に逃がし、残りと量子化尺度を三〜四ビット化してほぼ無損失圧縮する混合重み表現。
 
 - **2023-05 · [LLM-QAT: Data-Free Quantization Aware Training for Large Language Models](2023-2305.17888-llm-qat-data-free-quantization-aware-training-for-large-language-models.md)**  
-  実装：[✓](https://github.com/facebookresearch/LLM-QAT) ・ リポジトリ内被引用：203  
+  実装：[✓](https://github.com/facebookresearch/LLM-QAT) ・ リポジトリ内被引用：204  
   LLM-QATは、学習後量子化（Post-学習 量子化: PTQ）では精度が大きく低下する低ビット領域に対し、量子化誤差を学習中に経験させる量子化対応学習（Quantization-Aware 学習: QAT）を大規模言語モデルへ適用する研究である。
 
 - **2023-10 · [Atom: Low-bit Quantization for Efficient and Accurate LLM Serving](2023-2310.19102-atom-low-bit-quantization-for-efficient-and-accurate-llm-serving.md)**  
@@ -1747,7 +1747,7 @@
   DSnoT（動的 Sparse No 学習）は、既存の枝刈り手法で疎化した大規模言語モデル（Large Language モデル、LLM）を、勾配逆伝播も重み値の更新も行わずに改善する方法である。
 
 - **2023-02 · [With Shared Microexponents, A Little Shifting Goes a Long Way](2023-2302.08007-with-shared-microexponents-a-little-shifting-goes-a-long-way.md)**  
-  実装：✓ ・ リポジトリ内被引用：24  
+  実装：✓ ・ リポジトリ内被引用：25  
   Rouhaniらは、ブロックデータ表現（Block Data Representation; BDR）という共通の設計枠を用意し、ブロックサイズ、尺度の階層、尺度を保存するビット数、各要素の仮数幅を変えて比較した。
 
 - **2023-12 · [CBQ: Cross-Block Quantization for Large Language Models](2023-2312.07950-cbq-cross-block-quantization-for-large-language-models.md)**  
@@ -1759,7 +1759,7 @@
   FineQuantは、大規模言語モデル（Large Language モデル; LLM）の重みだけを低ビット化し、活性値と積和演算は浮動小数点で実行する重み専用量子化（重み-only 量子化）の研究である。最大3.65倍の総処理量改善は、この三番目の複製数増加を含むノード全体の処理量であり、単一要求のトークン生成速度が3.65倍という意味ではない。
 
 - **2023-12 · [ZeroQuant(4+2): Redefining LLMs Quantization with a New FP6-Centric Strategy for Diverse Generative Tasks](2023-2312.08583-zeroquant-4-2-redefining-llms-quantization-with-a-new-fp6-centric-strate.md)**  
-  実装：✓ ・ リポジトリ内被引用：7  
+  実装：✓ ・ リポジトリ内被引用：8  
   4ビット整数量子化（INT4）が自由生成課題で不安定になる条件を測り、6ビット浮動小数点（FP6）の品質を、4+2ビットの格納・復号方式と指数バイアスの事前変換によって既存GPU上で利用する研究。
 
 - **2023-12 · [DSFormer: Effective Compression of Text-Transformers by Dense-Sparse Weight Factorization](2023-2312.13211-dsformer-effective-compression-of-text-transformers-by-dense-sparse-weig.md)**  
@@ -1817,7 +1817,7 @@
   活性値全体を単純に8ビットへ写すと、その少数の外れ値が量子化範囲を広げ、通常値へ割り当てられる段階数が減って精度が崩れる。OPT、BLOOM、GLM、MT-NLGなどで8ビット重み・8ビット活性値（W8A8）を実現し、精度低下をほぼ抑えながら最大1.56倍の推論高速化と2倍のメモリ削減を報告し、530Bモデルを単一ノードで提供可能にした。
 
 - **2022-11 · [LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale](2022-2208.07339-llm-int8-8-bit-matrix-multiplication-for-transformers-at-scale.md)**  
-  実装：[✓](https://github.com/TimDettmers/bitsandbytes) ・ リポジトリ内被引用：371  
+  実装：[✓](https://github.com/TimDettmers/bitsandbytes) ・ リポジトリ内被引用：372  
   特徴次元の外れ値を16-bitへ分離し、残る99.9%以上をベクトル単位INT8で計算する。175B級モデルの品質とほぼ半減の重み容量を両立する一方、小さい行列では量子化費用が速度改善を打ち消す。
 
 - **2022-06 · [ZeroQuant: Efficient and Affordable Post-Training Quantization for Large-Scale Transformers](2022-2206.01861-zeroquant-efficient-and-affordable-post-training-quantization-for-large-.md)**  
