@@ -1,7 +1,7 @@
 # Scheduled worker :45 worklist
 
 Worker: `scheduled-chat-45`  
-Generated: `2026-12-17T00:13:52+00:00`
+Generated: `2026-12-17T03:03:44+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -198,7 +198,7 @@ ready総数: **21** / 未claim総数: **21** / このworker向け: **7**
 | 164 | 77 | 1 | 1 | SemanticScholar:516903ffc5afc446bf498322d8589096d98f3767 | DominoSearch: Find layer-wise fine-grained N: M sparse schemes from dense neural networks | 2021 | Neural Information Processing Systems | 67 | 1 |  | [source](https://www.semanticscholar.org/paper/516903ffc5afc446bf498322d8589096d98f3767) |
 | 165 | 60 | 1 | 1 | SemanticScholar:7dee2bc2be709c0009b7623b7af78246f32e0a60 | Demystifying Local Vision Transformer: Sparse Connectivity, Weight Sharing, and Dynamic Weight | 2021 | arXiv.org | 60 | 1 |  | [source](https://www.semanticscholar.org/paper/7dee2bc2be709c0009b7623b7af78246f32e0a60) |
 | 166 | 50 | 1 | 1 | DOI:10.1016/j.istruc.2024.105929 | Transformer-based structural seismic response prediction | 2024-03-01 | Structures | 50 | 1 |  | [source](https://doi.org/10.1016/j.istruc.2024.105929) |
-| 167 | 46 | 1 | 1 | DOI:10.1038/s41591-025-03856-8 | Large language model-based biological age prediction in large-scale populations | 2025-07-23 | Nature Medicine | 46 | 1 | LLM Serving / Scheduling / Disaggregation | [source](https://doi.org/10.1038/s41591-025-03856-8) |
+| 167 | 46 | 1 | 1 | DOI:10.1007/s00530-024-01312-0 | Vision transformer models for mobile/edge devices: a survey | 2024-04-01 | Multimedia Systems | 46 | 1 |  | [source](https://doi.org/10.1007/s00530-024-01312-0) |
 | 168 | 41 | 1 | 1 | DOI:10.1016/j.cag.2025.104338 | AgentCoord: Visually exploring coordination strategy for LLM-based multi-agent collaboration | 2025-08-09 | Computers & Graphics | 41 | 1 |  | [source](https://doi.org/10.1016/j.cag.2025.104338) |
 | 169 | 38 | 1 | 1 | DOI:10.1016/j.eswa.2024.126357 | Collaboration between intelligent agents and large language models: A novel approach for enhancing code generation capability | 2025-04-01 | Expert systems with applications | 38 | 1 |  | [source](https://doi.org/10.1016/j.eswa.2024.126357) |
 | 170 | 32 | 1 | 1 | SemanticScholar:4c55a58372f12aed456f90991fa93df9c53e413e | Cerebro: A Layered Data Platform for Scalable Deep Learning | 2021 | Conference on Innovative Data Systems Research | 32 | 1 |  | [source](https://www.semanticscholar.org/paper/4c55a58372f12aed456f90991fa93df9c53e413e) |

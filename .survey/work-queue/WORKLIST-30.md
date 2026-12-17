@@ -1,7 +1,7 @@
 # Scheduled worker :30 worklist
 
 Worker: `scheduled-chat-30`  
-Generated: `2026-12-17T00:13:52+00:00`
+Generated: `2026-12-17T03:03:44+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -198,7 +198,7 @@ ready総数: **21** / 未claim総数: **21** / このworker向け: **7**
 | 164 | 80 | 1 | 1 | SemanticScholar:4d2a05140dd9bafaf035a846e7bda05f956304d2 | Argmax Flows and Multinomial Diffusion: Towards Non-Autoregressive Language Models | 2021 | arXiv.org | 80 | 1 | sparse attention / long-context Transformer | [source](https://www.semanticscholar.org/paper/4d2a05140dd9bafaf035a846e7bda05f956304d2) |
 | 165 | 72 | 1 | 1 | DOI:10.1007/s11831-024-10115-5 | Demystifying ChatGPT: An In-depth Survey of OpenAI’s Robust Large Language Models | 2024-06-18 | Archives of Computational Methods in Engineering | 72 | 1 |  | [source](https://doi.org/10.1007/s11831-024-10115-5) |
 | 166 | 53 | 1 | 1 | SemanticScholar:72d42b68bdbc1ac05b071ce8b2166a9bff35bf98 | Navigating Ontology Development with Large Language Models | 2024 | Extended Semantic Web Conference | 53 | 1 |  | [source](https://www.semanticscholar.org/paper/72d42b68bdbc1ac05b071ce8b2166a9bff35bf98) |
-| 167 | 46 | 1 | 1 | DOI:10.1007/s00530-024-01312-0 | Vision transformer models for mobile/edge devices: a survey | 2024-04-01 | Multimedia Systems | 46 | 1 |  | [source](https://doi.org/10.1007/s00530-024-01312-0) |
+| 167 | 48 | 1 | 1 | DOI:10.1038/s41591-025-03856-8 | Large language model-based biological age prediction in large-scale populations | 2025-07-23 | Nature Medicine | 48 | 1 | LLM Serving / Scheduling / Disaggregation | [source](https://doi.org/10.1038/s41591-025-03856-8) |
 | 168 | 42 | 1 | 1 | DOI:10.1016/j.asoc.2024.112663 | Large language models for cyber resilience: A comprehensive review, challenges, and future perspectives | 2024-12-01 | Applied Soft Computing | 42 | 1 | 11-llm-serving-scheduling-disaggregation | [source](https://doi.org/10.1016/j.asoc.2024.112663) |
 | 169 | 39 | 1 | 1 | DOI:10.1016/j.neucom.2025.129963 | Robot learning in the era of foundation models: a survey | 2025-03-01 | Neurocomputing | 39 | 1 |  | [source](https://doi.org/10.1016/j.neucom.2025.129963) |
 | 170 | 36 | 1 | 1 | DOI:10.1016/j.cose.2024.104213 | AECR: Automatic attack technique intelligence extraction based on fine-tuned large language model | 2025-03-01 | Computers & security | 36 | 1 | 注意カーネル最適化 / 入出力認識アルゴリズム / 長文脈 / GPUメモリ階層 | [source](https://doi.org/10.1016/j.cose.2024.104213) |
