@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Exploring Hardware Support for Ternary LLMs in CPUs",
+      "source_url": "https://arxiv.org/abs/2612.25365",
+      "year": 2026,
+      "published": "2026-12-15",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large Language Models (LLMs) are becoming increasingly ubiquitous. However, their continuously growing number of parameters imposes severe demands on memory capacity and bandwidth. One of the most effective techniques to reduce this footprint is weight quantization, with ternary models representing one of the most aggressive approaches. Ternary models use weights in the set {-1, 0, 1} (equivalent to about 1.58 bits per weight). While most hardware proposals target standalone FPGA or ASIC accelerators, current general-purpose processors natively support instructions that can accelerate these kinds of workloads. However, most accelerator proposals work with values down to only 8 bits, forcing software inference engines to unpack quantized weights before computation. In this work, we evaluate the implementation of a lightweight, dedicated functional unit (FU) in an open-source, in-order RISC-V processor (Rocket) that can natively execute single-cycle SIMD dot products on packed ternary weights via a custom instruction. Our implementation spans the full stack from Chisel RTL to the bitnet.cpp/llama.cpp inference framework. At the kernel level (ggml vec dot i2 i8 s), FPGA prototyping via Chipyard achieves a 10.58x speedup over a scalar baseline with only a 1.25% LUT increase (single-core Rocket). This speedup exceeds those of three configurations of the Saturn RISC-V vector unit (1.83x to 3.34x speedup at 2.36x to 3.59x tile LUT utilization). When running llama-cli on Debian Linux, our FU achieves a 3.24x speedup with one thread and a 2.70x speedup with four threads on a 1B-parameter model. Function-level profiling on a 350M-parameter model confirms that the FU reduces quantized dot-product execution time to 5%, shifting the remaining bottleneck to unquantized FP16 layers and suggesting potential for further gains on larger models.",
+      "identifiers": [
+        "SemanticScholar:3993cd016a744d28be443b622a9a9ac5989ae1c9"
+      ],
+      "semantic_scholar_id": "3993cd016a744d28be443b622a9a9ac5989ae1c9",
+      "canonical_id": "arXiv:2612.25365",
+      "arxiv_id": "2612.25365",
+      "authors": [
+        "David Aledo",
+        "Sergio Martinez-Arribas",
+        "P. Prieto",
+        "P. Abad",
+        "Valentin Puente"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      },
+      "reason": "三値LLMの重みをパックしたまま単一サイクルSIMD内積を実行するRISC-V機能ユニットを実装し、bitnet.cpp/llama.cpp推論スタックまで通してCPU推論を高速化するオンデバイス推論ハードウェア機構が確認できるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "Joint Routing and Reasoning-Budget Optimization for Heterogeneous LLM Services",
+      "source_url": "https://arxiv.org/abs/2612.25546",
+      "year": 2026,
+      "published": "2026-12-15",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Large language model (LLM) inference services must balance response quality against the latency caused by reasoning at inference time. We study queueing-aware allocation of reasoning tokens across heterogeneous LLM servers that process several task types. Each server is modeled as an $M/G/1$ queue in which the reasoning-token budget of a query determines both its service time and its response accuracy. We jointly optimize static routing probabilities and the budget of every task type at every server to maximize a utility that weighs average accuracy against mean system time under token and stability constraints. Although the budget problem of a single server is strictly concave, routing changes the task mix and the service-time moments of each server, and the joint problem is nonconvex. We develop an alternating method in which every iterate is feasible and the utility never decreases. For fixed budgets, the routing problem is a sum of quadratic-over-affine ratios that is solved globally by branch-and-bound. For fixed routing, the budget problem separates into strictly concave problems across the servers. In experiments with three reasoning models and six benchmarks, the optimized static policy outperforms random routing and join-the-shortest-queue routing, and its measured utility agrees with the model prediction. In the same experiments, a routing rule that also uses queue-state information achieves a further gain when its budgets are suitably initialized.",
+      "identifiers": [
+        "SemanticScholar:8b03440f273682969e6e5cbe5cadadffdf825581"
+      ],
+      "semantic_scholar_id": "8b03440f273682969e6e5cbe5cadadffdf825581",
+      "canonical_id": "arXiv:2612.25546",
+      "arxiv_id": "2612.25546",
+      "authors": [
+        "Emre Ozbas",
+        "Melih Baştopçu"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 2,
+        "matched_prestigious_venue": null
+      },
+      "reason": "異種LLMサーバ群における静的ルーティング確率と推論トークン予算を待ち行列モデルで同時最適化し、精度と平均システム時間の効用を改善するサービングスケジューリングの直接貢献が要旨で確認できるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    },
+    {
+      "title": "ExpertFetch: An Autonomous Engine for Predictive Prefetching and Deterministic Caching in LLMs",
+      "source_url": "https://arxiv.org/abs/2612.27039",
+      "year": 2026,
+      "published": "2026-12-16",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Mixture-of-Experts (MoE) models reduce inference computation through sparse expert activation, but loading expert weights remains a performance bottleneck. Small expert footprints and predictable routing create an opportunity to prefetch weights into on-chip caches before execution. Yet existing software prefetching primarily targets CPU-GPU transfers, leaving this on-chip opportunity under-exploited. We propose ExpertFetch, an autonomous caching unit alongside GPU L2 that coordinates expert prediction, prefetching, and residency management. A compact neural predictor anticipates future expert selections and supports online adaptation through near-memory computation. A prefetch controller limits interference between prefetch traffic and memory accesses from executing inference kernels, while kernel metadata ensures that expert weights remain resident until the kernels finish and triggers cache-space reclamation upon completion. Trace-driven simulations of real BurstGPT workloads show reductions in mean time-to-first-token (TTFT), time-per-output-token (TPOT), and end-to-end (E2E) latency of 29.4%, 40.2%, and 37.5%, respectively.",
+      "identifiers": [
+        "SemanticScholar:be1db08da810d775f7f26cd4995802b40d5cf190"
+      ],
+      "semantic_scholar_id": "be1db08da810d775f7f26cd4995802b40d5cf190",
+      "canonical_id": "arXiv:2612.27039",
+      "arxiv_id": "2612.27039",
+      "authors": [
+        "Abhishek Tyagi",
+        "Bharadwaj Veeravalli",
+        "Xuan-Yao Fong"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "MoEエキスパート重みをGPU L2近傍の自律キャッシングユニットExpertFetchで予測プリフェッチし、干渉制限とカーネルメタデータによる常駐管理でTTFT・TPOTを削減するMoE推論機構が確認できるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-100c0edc532f",
+    "round": "libimp-100c0edc532fc9e4-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 3,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-100c0edc532fc9e4-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-100c0edc532fc9e4-pre01.json",
+    "receipt": "sha256:06a8d1abcf7d5ff8b579f0b3cdb76b7ed076243b3a695bb8f269238499c69c48"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-100c0edc532f",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}

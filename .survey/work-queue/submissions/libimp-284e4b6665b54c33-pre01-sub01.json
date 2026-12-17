@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Online Context Distillation: Learning from a Single Forward Pass",
+      "source_url": "https://arxiv.org/abs/2612.26372",
+      "year": 2026,
+      "published": "2026-12-16",
+      "venue": null,
+      "citation_count": 0,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Context distillation usually requires a separate training pipeline to learn some form of adapter that is then lifecycle-managed and applied to a serving model. We propose a method called online-context-distillation that simultaneously learns a LoRA adapter at the same time as serving inference in an online fashion. Initially we keep a document in-context, then as queries arrive we mask those (document) tokens in the attention computation and use the block-wise residual as the target for ridge regression. By using a fused kernel we are able to simultaneously perform inference with the document in-context but doing direct adapter updates, thus keeping the VRAM and compute to a minimum during the training phase. Thus, we learn the adapter using predominantly a single forward pass (something that would be performed anyway as part of normal inference serving), eliminating the need for a separate training infrastructure. Across 3 classification tasks using Mistral-7B, our method reaches 81.6% accuracy with 10% document-free passes, compared with 81.9% with the document in-context. During training, our fused kernel cost ~4% more compute than the pure inference pass on vLLM. But already after ~50 requests, the model is close to convergence and the document can be removed from in-context and purely be served as an adapter. After which point our method is 26.6%-46.9% cheaper than a statically KV-cached document, and 75.5%-90% cheaper under more realistic production cache-hit scenarios. This means that the training is breaking even already at 3 requests after the switch. Additionally, our LoRA adapter uses about 80 MiB VRAM, as compared to about 1 GiB KV-cache for a 8K token document. That's VRAM that can potentially be used for more KV-cache or larger models.",
+      "identifiers": [
+        "SemanticScholar:babc99ebbbaf4b9799c2562def3dd3a5f57748c4"
+      ],
+      "semantic_scholar_id": "babc99ebbbaf4b9799c2562def3dd3a5f57748c4",
+      "canonical_id": "arXiv:2612.26372",
+      "arxiv_id": "2612.26372",
+      "authors": [
+        "Jesper Derehag"
+      ],
+      "priority": 10,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 10,
+        "prestigious_venue": 0,
+        "citations": 0,
+        "citation_count": 0,
+        "total": 10,
+        "is_fresh": true,
+        "is_recent_cited": false,
+        "freshness_age_days": 1,
+        "matched_prestigious_venue": null
+      },
+      "reason": "サービング中の推論と同時に文書コンテキストをLoRAアダプタへ蒸留するオンライン文脈蒸留を提案し、融合カーネルで単一フォワードパスから学習して静的KVキャッシュ文書より安価に提供する推論コスト削減機構が要旨で確認できるためacceptとした。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-284e4b6665b5",
+    "round": "libimp-284e4b6665b54c33-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-284e4b6665b54c33-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-284e4b6665b54c33-pre01.json",
+    "receipt": "sha256:247759c67b690eb505cd5210b0465cd06c3d5469f1d13e5b3744a8c1395e8bbb"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-284e4b6665b5",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
