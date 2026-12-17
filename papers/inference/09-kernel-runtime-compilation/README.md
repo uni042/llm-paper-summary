@@ -23,7 +23,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - [06-moe-quantization-compression](../06-moe-quantization-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（457本）
+## 自動生成の論文一覧（458本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/09-kernel-runtime-compilation/)
 
@@ -296,6 +296,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：✓ ・ リポジトリ内被引用：1  
   本研究が問題にするのは、低精度の高速行列乗算で通常の正答率が保たれていても、言語モデルの出力が本来参照してはならない未来のトークンに依存することである。
 
+- **2026-09 · [A Multi-Engine Dataflow for MoE Decoding on AWS Tranium](2026-2609.21137-a-multi-engine-dataflow-for-moe-decoding-on-aws-tranium.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  各トークンについて一部の専門家だけを選択するため演算回数は節約できるが、専門家の選択がルータの計算後に確定するため、選ばれた専門家の重みを高帯域幅メモリ（HBM）から片上の明示管理メモリへ転送する時間が残る。従来の単純な専門家重み圧縮だけでは、索引検索や形式変換の計算が増えて総遅延が悪化し得る。
+
 - **2026-08 · [Serving Masked Diffusion LLMs: Characterization and Design Principles from Real Hardware](2026-2608.23807-serving-masked-diffusion-llms-characterization-and-design-principles-fro.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   本論文は、マスク拡散言語モデル（masked diffusion language モデル、以下dLLM）を多数の利用者へ提供するとき、どの処理が遅延を生み、要求ごとの計算量がどのように変動し、バッチ処理で何を共有すべきかを実機で調べた特性分析である。新しい復号アルゴリズムや完成した推論サーバーの提案ではない。
@@ -509,6 +513,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-12 · [Exploring Hardware Support for Ternary LLMs in CPUs](2026-2612.25365-exploring-hardware-support-for-ternary-llms-in-cpus.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   大規模言語モデルの推論は、重みをメモリから運ぶ量に律速されることが多い。重みをマイナス1、0、1の3値だけに制限する3値モデル（代表例はBitNet b1.58）は、1重みあたり約1.58ビット相当まで圧縮でき、容量と帯域の両方を削れる。
+
+- **2026-12 · [ExpertFetch: An Autonomous Engine for Predictive Prefetching and Deterministic Caching in LLMs](2026-2612.27039-expertfetch-an-autonomous-engine-for-predictive-prefetching-and-determin.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  全層で共有する小型の神経予測器が将来層の選択を一度に予測し、専用回路が推論用SMを使わずに予測とオンライン適応を行う。
 
 - **2026-12 · [Certunda: Certified Rounding for Bit-Identical LLM Inference Across Independent Implementations](2026-2612.12468-certunda-certified-rounding-for-bit-identical-llm-inference-across-indep.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -797,10 +805,6 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-09 · [AttnFuse: A Composable DSL for Compiling Attentions to Fused GPU Kernels](2026-2609.13612-attnfuse-a-composable-dsl-for-compiling-attentions-to-fused-gpu-kernels.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   新しい注意方式を論文で定義できても、そのまま高速に実行できるとは限らない。注意はクエリとキーの行列積、マスク、正規化、値との積などを繰り返し、処理を別々のGPUカーネルで行うと中間テンソルの書込みと再読込みが生じる。
-
-- **2026-09 · [A Multi-Engine Dataflow for MoE Decoding on AWS Tranium](2026-2609.21137-a-multi-engine-dataflow-for-moe-decoding-on-aws-tranium.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  各トークンについて一部の専門家だけを選択するため演算回数は節約できるが、専門家の選択がルータの計算後に確定するため、選ばれた専門家の重みを高帯域幅メモリ（HBM）から片上の明示管理メモリへ転送する時間が残る。従来の単純な専門家重み圧縮だけでは、索引検索や形式変換の計算が増えて総遅延が悪化し得る。
 
 - **2026-08 · [Vectorization of Narrow Matrix Multiplication for Ascend AI Inference Acceleration](2026-2609.16009-vectorization-of-narrow-matrix-multiplication-for-ascend-ai-inference-ac.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

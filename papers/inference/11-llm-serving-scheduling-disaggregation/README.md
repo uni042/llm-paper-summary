@@ -1012,7 +1012,7 @@
 
 - **2026-12 · [CP-KV Sharding: Breaking the KV Capacity Wall in Context Parallelism for Long-Context LLM Serving](2026-2612.26616-cp-kv-sharding-breaking-the-kv-capacity-wall-in-context-parallelism-for-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
-  論理ページ番号をB=16ブロック単位で各CPランクへ合意なし均等配置し、MLA潜在KV・DSA indexk・MTP状態を一括分割しつつ2ストリーム先読みとホストHiCache 1/Ncp畳み込みでHBM容量を6.68倍・マルチターンSLAスループットを2.14倍へ拡大する。
+  対象モデルGLM-5.3は78層のうち21層に索引付け層を持ち、上位2048件だけへ注意する設計でも、索引スコアの計算は文脈長の二乗で増える。クエリトークンを複数GPUへ分けるコンテキスト並列はこの重複計算を解き、128K文脈のプリフィルを純粋なテンソル並列比で2.26倍速くする。
 
 - **2026-12 · [ConServe: Decoupled Prefill-Decode Power Management as Load-Adaptive Orchestrator for High Throughput LLM Serving](2026-2612.21567-conserve-decoupled-prefill-decode-power-management-as-load-adaptive-orch.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
