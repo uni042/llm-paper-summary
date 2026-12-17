@@ -1,0 +1,949 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "antigravity-local",
+  "run_key": "antigravity-20261218-0230-r01",
+  "reference_main_sha": "a1706364658def4e0fbd63417fd0b41f6a340bc0",
+  "record_count": 53,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.27215",
+      "identity_tokens": [
+        "id:arXiv:2612.27215",
+        "url:https://arxiv.org/abs/2612.27215"
+      ],
+      "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+      "reason": "自己回帰動画拡散向けの KV キャッシュ並列デコード蒸留だが主領域が動画生成であるため境界判定。",
+      "source_url": "https://arxiv.org/abs/2612.27215",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.26615",
+      "identity_tokens": [
+        "id:arXiv:2612.26615",
+        "url:https://arxiv.org/abs/2612.26615"
+      ],
+      "title": "Beyond KV Isolation: Cross-Tenant Leakage from Shared Speculative Corpora in LLM Serving",
+      "reason": "SGLang の NGRAM 共有投機デコーディング用コーパスを介したマルチテナント間情報漏洩を検証し、LLM サービングの共有状態隔離と防御を扱うため採用。",
+      "source_url": "https://arxiv.org/abs/2612.26615",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.26372",
+      "identity_tokens": [
+        "id:arXiv:2612.26372",
+        "url:https://arxiv.org/abs/2612.26372"
+      ],
+      "title": "Online Context Distillation: Learning from a Single Forward Pass",
+      "reason": "サービング中の vLLM 融合カーネル上で推論と同時に LoRA をオンライン文脈蒸留・更新する手法で、推論基盤とオンライン学習の境界領域のため判定。",
+      "source_url": "https://arxiv.org/abs/2612.26372",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.26137",
+      "identity_tokens": [
+        "id:arXiv:2612.26137",
+        "url:https://arxiv.org/abs/2612.26137"
+      ],
+      "title": "TideCache: Training-free KV Caching for Insertion-Deletion Editing in Diffusion Language Models",
+      "reason": "拡散言語モデル（DLM）の挿入・削除編集推論向けに、RoPE と内容誤差補正を伴う学習不要 KV キャッシュ TideCache を提案しており推論効率化本題のため採用。",
+      "source_url": "https://arxiv.org/abs/2612.26137",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.27206",
+      "identity_tokens": [
+        "id:arXiv:2612.27206",
+        "url:https://arxiv.org/abs/2612.27206"
+      ],
+      "title": "LidarCity: LiDAR Simulation in a Procedurally Generated World",
+      "reason": "LLM で手続き型シミュレータを生成する LiDAR 点群生成（LidarCity）であり LLM 推論システム最適化ではない。",
+      "source_url": "https://arxiv.org/abs/2612.27206",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.26639",
+      "identity_tokens": [
+        "id:arXiv:2612.26639",
+        "url:https://arxiv.org/abs/2612.26639"
+      ],
+      "title": "Explicit Intelligence: Scaling Real-Time and Closed-Loop Code-as-Policies for Robot Deployments",
+      "reason": "ロボット制御向けリアルタイム Code-as-Policies 生成フレームワークであり LLM 推論システム研究ではない。",
+      "source_url": "https://arxiv.org/abs/2612.26639",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.25314",
+      "identity_tokens": [
+        "id:arXiv:2612.25314",
+        "url:https://arxiv.org/abs/2612.25314"
+      ],
+      "title": "Beyond-the-Window: Learning State Memory for Long-Horizo Streaming and Interactive Video Generation",
+      "reason": "有限 KV キャッシュを状態メモリで補う手法だが動画生成・世界モデリング向けのため境界判定。",
+      "source_url": "https://arxiv.org/abs/2612.25314",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.25599",
+      "identity_tokens": [
+        "id:arXiv:2612.25599",
+        "url:https://arxiv.org/abs/2612.25599"
+      ],
+      "title": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models",
+      "reason": "ループ型言語モデルの各反復計算の役割と早期予測安定性を解析する解釈性・機構解明研究のため推論システムの境界として判定。",
+      "source_url": "https://arxiv.org/abs/2612.25599",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.25579",
+      "identity_tokens": [
+        "id:arXiv:2612.25579",
+        "url:https://arxiv.org/abs/2612.25579"
+      ],
+      "title": "SafeServe: Securing LLM Agents via Introspective Serving",
+      "reason": "LLM エージェントの攻撃検知のため CUDA グラフやページド注意の実行中隠れ状態を低オーバーヘッドで公開する内省型サービング基盤 SafeServe の提案であり採用。",
+      "source_url": "https://arxiv.org/abs/2612.25579",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.24572",
+      "identity_tokens": [
+        "id:arXiv:2612.24572",
+        "url:https://arxiv.org/abs/2612.24572"
+      ],
+      "title": "IwaPE: Symplectic Positional Encoding via the Iwasawa Decomposition",
+      "reason": "Iwasawa 分解に基づくシンプレクティック位置符号化と Triton 融合 BF16 注意カーネルの提案で、位置表現とカーネル実装の境界領域。",
+      "source_url": "https://arxiv.org/abs/2612.24572",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.21839",
+      "identity_tokens": [
+        "id:arXiv:2612.21839",
+        "url:https://arxiv.org/abs/2612.21839"
+      ],
+      "title": "AFTER: Intrinsic Alignment Feedback for Robust and Alignment-Aware Text-to-Speech",
+      "reason": "全二重対話向けの自己回帰音声合成（TTS）における融合注意内アラインメント制約推論であり、モーダル特化のため境界判定。",
+      "source_url": "https://arxiv.org/abs/2612.21839",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.21198",
+      "identity_tokens": [
+        "id:arXiv:2612.21198",
+        "url:https://arxiv.org/abs/2612.21198"
+      ],
+      "title": "Practical Implications of Softmax and Cross-Entropy Numerical Issues",
+      "reason": "ハードターゲット学習時の Softmax と交差エントロピーにおける浮動小数点勾配消失の解析であり推論最適化ではない。",
+      "source_url": "https://arxiv.org/abs/2612.21198",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.23088",
+      "identity_tokens": [
+        "id:arXiv:2612.23088",
+        "url:https://arxiv.org/abs/2612.23088"
+      ],
+      "title": "Large Language Models as Graph Computational Solvers via Topology-aware Residual Attention",
+      "reason": "グラフ計算ソルバ向けにトポロジー残差注意と事後学習を行う TRACER であり推論エンジン効率化ではない。",
+      "source_url": "https://arxiv.org/abs/2612.23088",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.01166",
+      "identity_tokens": [
+        "id:arXiv:2602.01166",
+        "url:https://arxiv.org/abs/2602.01166"
+      ],
+      "title": "Latent Reasoning VLA: Latent Thinking and Prediction for Vision-Language-Action Models",
+      "reason": "潜在 CoT 思考により Vision-Language-Action（VLA）モデルの推論遅延削減を図る手法だがロボット制御モダリティ特化のため境界判定。",
+      "source_url": "https://arxiv.org/abs/2602.01166",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2512.10942-vl-jepa-joint-embedding-predictive-architecture-for-vision-language.md",
+        "papers/inference/99-other-inference-systems/2026-2601.09708-fast-thinkact-efficient-vision-language-action-reasoning-via-verbalizabl.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.09253",
+      "identity_tokens": [
+        "id:arXiv:2605.09253",
+        "url:https://arxiv.org/abs/2605.09253"
+      ],
+      "title": "Cornerstones or Stumbling Blocks? Deciphering the Rock Tokens in On-Policy Distillation",
+      "reason": "オンポリシー蒸留における重要トークン（Rock Tokens）の学習動態解析であり推論基盤研究ではない。",
+      "source_url": "https://arxiv.org/abs/2605.09253",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [
+        "papers/inference/08-edge-on-device-llm-systems/2025-2512.02924-autoneural-co-designing-vision-language-models-for-npu-inference.md",
+        "papers/inference/13-sparse-attention/2026-2606.19348-deepseek-v4-towards-highly-efficient-million-token-context-intelligence.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.25237",
+      "identity_tokens": [
+        "id:arXiv:2609.25237",
+        "url:https://arxiv.org/abs/2609.25237"
+      ],
+      "title": "Trains but Doesn't Learn: A Post-Training Delivery Benchmark for LLM Agents as Forward-Deployed Engineers",
+      "reason": "モデル微調整・評価を代行する FDE エージェント向け事後学習ベンチマークであり推論高速化ではない。",
+      "source_url": "https://arxiv.org/abs/2609.25237",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [
+        "papers/inference/23-model-routing-cascades/2025-2511.22788-prism-privacy-aware-routing-for-adaptive-cloud-edge-llm-inference-via-se.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2606.03022",
+      "identity_tokens": [
+        "id:arXiv:2606.03022",
+        "url:https://arxiv.org/abs/2606.03022"
+      ],
+      "title": "Hallucinations as Orthogonal Noise: Inference-Time Manifold Alignment via Dynamic Contextual Orthogonalization",
+      "reason": "推論時に動的文脈直交化（DCO）でアテンションヘッド出力を補正して幻覚を抑える手法であり、安全性・品質制御寄りだが推論時介入のため境界判定。",
+      "source_url": "https://arxiv.org/abs/2606.03022",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [
+        "papers/inference/06-moe-quantization-compression/2025-2511.19822-mosaic-pruning-a-hierarchical-framework-for-generalizable-pruning-of-mix.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.23813",
+      "identity_tokens": [
+        "id:arXiv:2604.23813",
+        "url:https://arxiv.org/abs/2604.23813"
+      ],
+      "title": "ShredBench: Evaluating the Semantic Reasoning Capabilities of Multimodal LLMs in Document Reconstruction",
+      "reason": "断片化文書画像からの意味再構成を評価するマルチモーダルベンチマーク ShredBench であり推論システムではない。",
+      "source_url": "https://arxiv.org/abs/2604.23813",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [
+        "papers/inference/08-edge-on-device-llm-systems/2025-2512.02924-autoneural-co-designing-vision-language-models-for-npu-inference.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.10840",
+      "identity_tokens": [
+        "id:arXiv:2605.10840",
+        "url:https://arxiv.org/abs/2605.10840"
+      ],
+      "title": "Clin-JEPA: A Multi-Phase Co-Training Framework for Joint-Embedding Predictive Pretraining on EHR Patient Trajectories",
+      "reason": "電子カルテ（EHR）患者軌道向け共同埋め込み予測事前学習（Clin-JEPA）であり医療時系列学習研究。",
+      "source_url": "https://arxiv.org/abs/2605.10840",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2512.10942-vl-jepa-joint-embedding-predictive-architecture-for-vision-language.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.00784",
+      "identity_tokens": [
+        "id:arXiv:2607.00784",
+        "url:https://arxiv.org/abs/2607.00784"
+      ],
+      "title": "LeVLJEPA: End-to-End Vision-Language Pretraining Without Negatives",
+      "reason": "負例なし視覚言語事前学習（LeVLJEPA）の訓練目的研究であり LLM 推論効率化ではない。",
+      "source_url": "https://arxiv.org/abs/2607.00784",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2512.10942-vl-jepa-joint-embedding-predictive-architecture-for-vision-language.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.14382",
+      "identity_tokens": [
+        "id:arXiv:2603.14382",
+        "url:https://arxiv.org/abs/2603.14382"
+      ],
+      "title": "StAR: Segment Anything Reasoner",
+      "reason": "暗黙クエリからの対象領域セグメンテーション推論（StAR）であり視覚セグメンテーション研究。",
+      "source_url": "https://arxiv.org/abs/2603.14382",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md",
+        "papers/inference/99-other-inference-systems/2025-2512.02874-think-in-parallel-answer-as-one-logit-averaging-for-open-ended-reasoning.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.22128",
+      "identity_tokens": [
+        "id:arXiv:2601.22128",
+        "url:https://arxiv.org/abs/2601.22128"
+      ],
+      "title": "The Patient is not a Moving Document: A World Model Training Paradigm for Longitudinal EHR",
+      "reason": "縦断的 EHR 医療基盤モデルの潜在世界モデル訓練パラダイム提案であり LLM 推論最適化ではない。",
+      "source_url": "https://arxiv.org/abs/2601.22128",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2512.10942-vl-jepa-joint-embedding-predictive-architecture-for-vision-language.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.00933",
+      "identity_tokens": [
+        "id:arXiv:2605.00933",
+        "url:https://arxiv.org/abs/2605.00933"
+      ],
+      "title": "CGM-JEPA: Learning Consistent Continuous Glucose Monitor Representations via Predictive Self-Supervised Pretraining",
+      "reason": "連続血糖モニター（CGM）生体時系列向けの自己教師あり事前学習（CGM-JEPA）であり対象外。",
+      "source_url": "https://arxiv.org/abs/2605.00933",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2512.10942-vl-jepa-joint-embedding-predictive-architecture-for-vision-language.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.04550",
+      "identity_tokens": [
+        "id:arXiv:2603.04550",
+        "url:https://arxiv.org/abs/2603.04550"
+      ],
+      "title": "Transformer-Based Multipath Congestion Control: A Decoupled Approach for Wireless Uplinks",
+      "reason": "無線アップリンク向け Transformer ベースマルチパス輻輳制御であり通信ネットワークプロトコル研究。",
+      "source_url": "https://arxiv.org/abs/2603.04550",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [
+        "papers/inference/23-model-routing-cascades/2025-2511.22788-prism-privacy-aware-routing-for-adaptive-cloud-edge-llm-inference-via-se.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.21058",
+      "identity_tokens": [
+        "id:arXiv:2603.21058",
+        "url:https://arxiv.org/abs/2603.21058"
+      ],
+      "title": "Zero-Shot Vulnerability Detection in Low-Resource Smart Contracts Through Solidity-Only Training",
+      "reason": "Solidity 転移による低リソーススマートコントラクト脆弱性検出でありセキュリティ解析応用。",
+      "source_url": "https://arxiv.org/abs/2603.21058",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [
+        "papers/inference/08-edge-on-device-llm-systems/2025-2512.02924-autoneural-co-designing-vision-language-models-for-npu-inference.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.14759",
+      "identity_tokens": [
+        "id:arXiv:2605.14759",
+        "url:https://arxiv.org/abs/2605.14759"
+      ],
+      "title": "Crys-JEPA: Accelerating Crystal Discovery via Embedding Screening and Generative Refinement",
+      "reason": "埋め込みスクリーニングによる結晶構造生成（Crys-JEPA）であり材料科学生成モデル研究。",
+      "source_url": "https://arxiv.org/abs/2605.14759",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2512.10942-vl-jepa-joint-embedding-predictive-architecture-for-vision-language.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2608.15869",
+      "identity_tokens": [
+        "id:arXiv:2608.15869",
+        "url:https://arxiv.org/abs/2608.15869"
+      ],
+      "title": "Beyond Visual CoT: Internalized Visual Thinking for Proactive Video Reasoning",
+      "reason": "動画推論における明示的 Visual CoT 生成を内在化して推論遅延を削減する手法だが、事後学習中心かつ動画タスク特化のため境界判定。",
+      "source_url": "https://arxiv.org/abs/2608.15869",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2502.18600-chain-of-draft-thinking-faster-by-writing-less.md",
+        "papers/inference/99-other-inference-systems/2025-2512.10942-vl-jepa-joint-embedding-predictive-architecture-for-vision-language.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2601.21383",
+      "identity_tokens": [
+        "id:arXiv:2601.21383",
+        "url:https://arxiv.org/abs/2601.21383"
+      ],
+      "title": "KubeSpace: A Low-Latency and Stable Control Plane for LEO Satellite Container Orchestration",
+      "reason": "低軌道（LEO）衛星コンステレーション上のコンテナオーケストレーション制御プレーン KubeSpace であり AI 推論系ではない。",
+      "source_url": "https://arxiv.org/abs/2601.21383",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [
+        "papers/inference/08-edge-on-device-llm-systems/2024-2407.18921-mobile-edge-intelligence-for-large-language-models-a-contemporary-survey.md",
+        "papers/inference/23-model-routing-cascades/2025-2511.22788-prism-privacy-aware-routing-for-adaptive-cloud-edge-llm-inference-via-se.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.12772",
+      "identity_tokens": [
+        "id:arXiv:2603.12772",
+        "url:https://arxiv.org/abs/2603.12772"
+      ],
+      "title": "PVI: Plug-in Visual Injection for Vision-Language-Action Models",
+      "reason": "VLA 操作モデルの視覚特徴注入アーキテクチャ（PVI）でありロボット方策学習研究。",
+      "source_url": "https://arxiv.org/abs/2603.12772",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [
+        "papers/inference/15-inference-simulation-emulation/2024-2409.12514-tinyvla-towards-fast-data-efficient-vision-language-action-models-for-ro.md",
+        "papers/inference/99-other-inference-systems/2025-2512.10942-vl-jepa-joint-embedding-predictive-architecture-for-vision-language.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.31054",
+      "identity_tokens": [
+        "id:arXiv:2606.31054",
+        "url:https://arxiv.org/abs/2606.31054"
+      ],
+      "title": "ADAPT: Attention Dynamics Alignment with Preference Tuning for Faithful MLLMs",
+      "reason": "MLLM の画像幻覚を低減する選好チューニングによる注意動態アラインメント ADAPT であり学習手法研究。",
+      "source_url": "https://arxiv.org/abs/2606.31054",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [
+        "papers/inference/09-kernel-runtime-compilation/2025-2511.20032-tell-model-where-to-look-mitigating-hallucinations-in-mllms-by-vision-gu.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.24138",
+      "identity_tokens": [
+        "id:arXiv:2602.24138",
+        "url:https://arxiv.org/abs/2602.24138"
+      ],
+      "title": "Multimodal Optimal Transport for Training-Free Temporal Segmentation in Surgical Robotics",
+      "reason": "ロボット支援手術の教師なし手術フェーズ時間分割向け最適輸送手法であり医療応用研究。",
+      "source_url": "https://arxiv.org/abs/2602.24138",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2512.10942-vl-jepa-joint-embedding-predictive-architecture-for-vision-language.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.06999",
+      "identity_tokens": [
+        "id:arXiv:2603.06999",
+        "url:https://arxiv.org/abs/2603.06999"
+      ],
+      "title": "TrajPred: Trajectory-Conditioned Joint Embedding Prediction for Surgical Instrument-Tissue Interaction Recognition in Vision-Language Models",
+      "reason": "手術ロボットにおける器具・組織相互作用認識 VLM（TrajPred）であり医療ビジョン応用。",
+      "source_url": "https://arxiv.org/abs/2603.06999",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2512.10942-vl-jepa-joint-embedding-predictive-architecture-for-vision-language.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.02707",
+      "identity_tokens": [
+        "id:arXiv:2607.02707",
+        "url:https://arxiv.org/abs/2607.02707"
+      ],
+      "title": "VLRC: Vision-Language Reprojection Consistency as a scalable signal for better feed-forward 3D pretraining",
+      "reason": "フィードフォワード 3D 再構成事前学習の整合性教師信号（VLRC）であり 3D 表現学習研究。",
+      "source_url": "https://arxiv.org/abs/2607.02707",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2512.10942-vl-jepa-joint-embedding-predictive-architecture-for-vision-language.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.17267",
+      "identity_tokens": [
+        "id:arXiv:2605.17267",
+        "url:https://arxiv.org/abs/2605.17267"
+      ],
+      "title": "RAGR: Review-Augmented Generative Recommendation",
+      "reason": "レビュー拡張型の生成的逐次推薦（RAGR）であり推薦システムモデリング研究。",
+      "source_url": "https://arxiv.org/abs/2605.17267",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [
+        "papers/inference/05-speculative-decoding-moe/2025-2511.18793-nezha-a-zero-sacrifice-and-hyperspeed-decoding-architecture-for-generati.md",
+        "papers/inference/99-other-inference-systems/2025-2511.18793-nezha-a-zero-sacrifice-and-hyperspeed-decoding-architecture-for-generati.md",
+        "papers/inference/99-other-inference-systems/2025-2511.23271-behavior-equivalent-token-single-token-replacement-for-long-prompts-in-l.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.06659",
+      "identity_tokens": [
+        "id:arXiv:2608.06659",
+        "url:https://arxiv.org/abs/2608.06659"
+      ],
+      "title": "CellWorld: From Gene-Level Reconstruction to Latent Cell Prediction in Spatial Transcriptomics Foundation Models",
+      "reason": "空間トランスクリプトミクス基盤モデルの潜在細胞予測事前学習（CellWorld）でありバイオインフォマティクス。",
+      "source_url": "https://arxiv.org/abs/2608.06659",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2512.10942-vl-jepa-joint-embedding-predictive-architecture-for-vision-language.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2602.06584",
+      "identity_tokens": [
+        "id:arXiv:2602.06584",
+        "url:https://arxiv.org/abs/2602.06584"
+      ],
+      "title": "Inference-Time Rethinking with Latent Thought Vectors for Math Reasoning",
+      "reason": "テスト時に潜在思考ベクトルをギブス反復再考させる数学推論（0.2B モデル）であり、小規模テスト時探索でシステム最適化ではないため境界判定。",
+      "source_url": "https://arxiv.org/abs/2602.06584",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2502.21074-codi-compressing-chain-of-thought-into-continuous-space-via-self-distill.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.12851",
+      "identity_tokens": [
+        "id:arXiv:2602.12851",
+        "url:https://arxiv.org/abs/2602.12851"
+      ],
+      "title": "Chimera: Neuro-Symbolic Attention Primitives for Trustworthy Dataplane Intelligence",
+      "reason": "プログラマブルデータプレーン向けニューロシンボリック注意プリミティブ（Chimera）でありネットワークパケット解析研究。",
+      "source_url": "https://arxiv.org/abs/2602.12851",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [
+        "papers/inference/08-edge-on-device-llm-systems/2025-2512.02924-autoneural-co-designing-vision-language-models-for-npu-inference.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.04740",
+      "identity_tokens": [
+        "id:arXiv:2603.04740",
+        "url:https://arxiv.org/abs/2603.04740"
+      ],
+      "title": "Memory as Ontology: A Constitutional Memory Architecture for Persistent Digital Citizens",
+      "reason": "永続エージェント向け構成的記憶オントロジー設計の概念提案であり LLM 推論システム実装ではない。",
+      "source_url": "https://arxiv.org/abs/2603.04740",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2504.19413-mem0-building-production-ready-ai-agents-with-scalable-long-term-memory.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.20656",
+      "identity_tokens": [
+        "id:arXiv:2603.20656",
+        "url:https://arxiv.org/abs/2603.20656"
+      ],
+      "title": "Sinkhorn Based Associative Memory Retrieval Using Spherical Hellinger Kantorovich Dynamics",
+      "reason": "球面 Hellinger Kantorovich 力学に基づく Sinkhorn 連想記憶検索の理論研究。",
+      "source_url": "https://arxiv.org/abs/2603.20656",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2306.07174-augmenting-language-models-with-long-term-memory.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.27116",
+      "identity_tokens": [
+        "id:arXiv:2603.27116",
+        "url:https://arxiv.org/abs/2603.27116"
+      ],
+      "title": "The Price of Meaning: Why Every Semantic Memory System Forgets",
+      "reason": "意味記憶システムの忘却現象を幾何学的に解析する理論研究であり推論システムではない。",
+      "source_url": "https://arxiv.org/abs/2603.27116",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2212.10511-when-not-to-trust-language-models-investigating-effectiveness-of-paramet.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.23388",
+      "identity_tokens": [
+        "id:arXiv:2604.23388",
+        "url:https://arxiv.org/abs/2604.23388"
+      ],
+      "title": "A Parametric Memory Head for Continual Generative Retrieval",
+      "reason": "継続的生成情報検索（GenIR）向けのパラメトリック記憶ヘッド学習研究であり対象外。",
+      "source_url": "https://arxiv.org/abs/2604.23388",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-1907.05242-large-memory-layers-with-product-keys.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.05867",
+      "identity_tokens": [
+        "id:arXiv:2605.05867",
+        "url:https://arxiv.org/abs/2605.05867"
+      ],
+      "title": "On Fixing Insecure AI-Generated Code through Model Fine-Tuning and Prompting Strategies",
+      "reason": "生成コードのセキュリティ脆弱性修正に向けたプロンプト・微調整評価研究。",
+      "source_url": "https://arxiv.org/abs/2605.05867",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [
+        "papers/inference/19-inference-evaluation-benchmarking/2023-2310.03003-from-words-to-watts-benchmarking-the-energy-costs-of-large-language-mode.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.20477",
+      "identity_tokens": [
+        "id:arXiv:2605.20477",
+        "url:https://arxiv.org/abs/2605.20477"
+      ],
+      "title": "Training Language Agents to Learn from Experience",
+      "reason": "言語エージェントの経験学習・反省蒸留を行う強化学習／方策改善研究。",
+      "source_url": "https://arxiv.org/abs/2605.20477",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.30201",
+      "identity_tokens": [
+        "id:arXiv:2605.30201",
+        "url:https://arxiv.org/abs/2605.30201"
+      ],
+      "title": "HPO: Hysteretic Policy Optimization for Stable and Efficient Training under Sparse-Reward Regime",
+      "reason": "疎報酬 GRPO 強化学習における早期負勾配抑制（HPO）の最適化研究。",
+      "source_url": "https://arxiv.org/abs/2605.30201",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2606.04908",
+      "identity_tokens": [
+        "id:arXiv:2606.04908",
+        "url:https://arxiv.org/abs/2606.04908"
+      ],
+      "title": "GNStor: Design of GPU-Native High-Performance Remote All-Flash Array",
+      "reason": "CPU をバイパスして GPUDirect NVMe-oF/RDMA で遠隔オールフラッシュストレージと GPU を直結する GNStor の設計であり、LMCache 等からも引用される階層 KV オフロード基盤直結のため採用。",
+      "source_url": "https://arxiv.org/abs/2606.04908",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [
+        "papers/inference/10-kv-cache-offload-recomputation/2025-2510.09665-lmcache.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.23186",
+      "identity_tokens": [
+        "id:arXiv:2606.23186",
+        "url:https://arxiv.org/abs/2606.23186"
+      ],
+      "title": "StreamPPG: Low-Latency rPPG Estimation via Consistent Privileged Learning",
+      "reason": "顔映像からの非接触脈波推定（StreamPPG）であり生体信号映像解析研究。",
+      "source_url": "https://arxiv.org/abs/2606.23186",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2024-2405.21060-transformers-are-ssms-generalized-models-and-efficient-algorithms-throug.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.12462",
+      "identity_tokens": [
+        "id:arXiv:2607.12462",
+        "url:https://arxiv.org/abs/2607.12462"
+      ],
+      "title": "Do We Really Need Adaptive Global Spatial Attention for Traffic Forecasting?",
+      "reason": "交通量予測グラフモデルのグローバル空間注意再考（時系列交通予測）であり対象外。",
+      "source_url": "https://arxiv.org/abs/2607.12462",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2022-2105.03824-fnet-mixing-tokens-with-fourier-transforms.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2607.28074",
+      "identity_tokens": [
+        "id:arXiv:2607.28074",
+        "url:https://arxiv.org/abs/2607.28074"
+      ],
+      "title": "Echoverse: Deep, Evolving Environments for Training Computer-Use Agents at Scale",
+      "reason": "コンピュータ操作エージェント訓練用の状態保持環境生成（Echoverse）であり訓練環境研究。",
+      "source_url": "https://arxiv.org/abs/2607.28074",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.27508",
+      "identity_tokens": [
+        "id:arXiv:2608.27508",
+        "url:https://arxiv.org/abs/2608.27508"
+      ],
+      "title": "WM-R1: Training GUI Agents to Reason and leverage World Models with Reinforcement Learning",
+      "reason": "モバイル GUI エージェントのワールドモデル活用強化学習（WM-R1）であり訓練手法研究。",
+      "source_url": "https://arxiv.org/abs/2608.27508",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [
+        "papers/inference/04-conditional-computation/2024-2411.17465-showui-one-vision-language-action-model-for-gui-visual-agent.md",
+        "papers/inference/99-other-inference-systems/2024-2411.17465-showui-one-vision-language-action-model-for-gui-visual-agent.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.22973",
+      "identity_tokens": [
+        "id:arXiv:2609.22973",
+        "url:https://arxiv.org/abs/2609.22973"
+      ],
+      "title": "An Empirical Study and Open Testbed for Federated Fine-Tuning of Vision-Language-Action Models",
+      "reason": "VLA モデルの連合微調整向け実証・テストベッド構築研究であり連合学習応用。",
+      "source_url": "https://arxiv.org/abs/2609.22973",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [
+        "papers/inference/21-static-structured-pruning/2025-2506.01844-smolvla-a-vision-language-action-model-for-affordable-and-efficient-robo.md",
+        "papers/inference/99-other-inference-systems/2025-2506.01844-smolvla-a-vision-language-action-model-for-affordable-and-efficient-robo.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.05418",
+      "identity_tokens": [
+        "id:arXiv:2610.05418",
+        "url:https://arxiv.org/abs/2610.05418"
+      ],
+      "title": "EvoMem-VLA: State-Evolution Memory for Long-Horizon Robot Manipulation",
+      "reason": "長期ロボット操作のための状態進化記憶（EvoMem-VLA）でありロボット方策モデル研究。",
+      "source_url": "https://arxiv.org/abs/2610.05418",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [
+        "papers/inference/21-static-structured-pruning/2025-2506.01844-smolvla-a-vision-language-action-model-for-affordable-and-efficient-robo.md",
+        "papers/inference/99-other-inference-systems/2025-2506.01844-smolvla-a-vision-language-action-model-for-affordable-and-efficient-robo.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.19683",
+      "identity_tokens": [
+        "id:arXiv:2610.19683",
+        "url:https://arxiv.org/abs/2610.19683"
+      ],
+      "title": "MemWM: Associative Memory-Enhanced Latent World Models for Long-Horizon Planning",
+      "reason": "身体性計画向けの連想記憶拡張型潜在世界モデル（MemWM）であり制御方策学習研究。",
+      "source_url": "https://arxiv.org/abs/2610.19683",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2512.10942-vl-jepa-joint-embedding-predictive-architecture-for-vision-language.md"
+      ],
+      "origin": "worklist_discovery_review"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2611.41077",
+      "identity_tokens": [
+        "id:arXiv:2611.41077",
+        "url:https://arxiv.org/abs/2611.41077"
+      ],
+      "title": "Teal: Verifiable Kernel Compilation through Instruction-Centric Lifting",
+      "reason": "命令中心リフティングによりアクセラレータ向け高性能テンソルカーネルの検証可能コンパイルを実現する Teal コンパイラであり、カーネル実行基盤系譜に直結するため採用。",
+      "source_url": "https://arxiv.org/abs/2611.41077",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-18T02:52:30+09:00",
+      "last_checked_at": "2026-12-18T02:52:30+09:00",
+      "linked_from": [
+        "papers/inference/09-kernel-runtime-compilation/2025-2510.09932-automatically-generating-ml-compiler-backends-from-tensor-accelerator-is.md"
+      ],
+      "origin": "worklist_discovery_review"
+    }
+  ]
+}
