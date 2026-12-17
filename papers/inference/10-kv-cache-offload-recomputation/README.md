@@ -30,13 +30,13 @@ weightやexpert全般を含む汎用memory hierarchyは `Offload / Hierarchical 
 
 ### 注目：直近12か月・リポジトリ内で被引用（2026-01〜2026-12）
 
+- **2026-08 · [HiSparse: Scaling Sparse-Attention Decoding with Hierarchical KV Cache Management](2026-2608.07009-hisparse-hierarchical-kv-sparse-attention.md)**  
+  実装：[✓](https://github.com/sgl-project/sglang) ・ リポジトリ内被引用：22  
+  疎注意が実際に読むtop-k KVだけを固定サイズHBMキャッシュへ置き、全履歴はホストDRAMに保持してLRU・融合CUDA取得・共有選択の正確な先読みで補うことで、出力を変えず長文デコードのHBM容量壁を外す方式。
+
 - **2026-02 · [DualPath: Breaking the Storage Bandwidth Bottleneck in Agentic LLM Inference](2026-2602.21548-dualpath-storage-bandwidth-agentic-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：22  
   プリフィル側だけに集中していたKVキャッシュのストレージ読出しをデコード側NICにも分散し、RDMA転送と負荷認識スケジューリングでエージェント型LLM推論のストレージ帯域ボトルネックを緩和する。
-
-- **2026-08 · [HiSparse: Scaling Sparse-Attention Decoding with Hierarchical KV Cache Management](2026-2608.07009-hisparse-hierarchical-kv-sparse-attention.md)**  
-  実装：[✓](https://github.com/sgl-project/sglang) ・ リポジトリ内被引用：21  
-  疎注意が実際に読むtop-k KVだけを固定サイズHBMキャッシュへ置き、全履歴はホストDRAMに保持してLRU・融合CUDA取得・共有選択の正確な先読みで補うことで、出力を変えず長文デコードのHBM容量壁を外す方式。
 
 - **2026-08 · [Cross-Model KV Cache Transfer in LLM Families: A Closed-Form Linear Mapping for Prefill Reuse](2026-2608.03893-cross-model-kv-cache-transfer.md)**  
   実装：✓ ・ リポジトリ内被引用：21  
@@ -222,6 +222,10 @@ weightやexpert全般を含む汎用memory hierarchyは `Offload / Hierarchical 
   実装：✓ ・ リポジトリ内被引用：2  
   本論文は、長文脈の大規模言語モデル推論で鍵値キャッシュ（KVキャッシュ）をCPUメモリへ退避し、後でGPUへ読み戻す方式が、どの条件で高速化ではなく性能低下を招くかを定量的に分析する。公称64GB/秒のホストからGPUへの転送帯域に対して、実効継続帯域は約15GB/秒であった。
 
+- **2026-12 · [XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving](2026-2612.05921-xpool-a-zero-redundancy-near-zero-overhead-multi-tier-kv-pool-for-sparse.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  GPU HBMとホストDRAM間の重複保持を廃したゼロ冗長KVプール（容量C+G）と、CUDAグラフ内バケット追い出し・MoE計算窓での交換重畳・一時停止ゲート付きPCIe制御により、疎注意LLMのPD分離推論で高バッチと低オーバーヘッドを両立する基盤。
+
 - **2026-09 · [UNISON: A Co-Designed Near-Memory Scheduler of Session KV Residency for LLM Agents](2026-2609.09643-unison-agent-session-kv-residency.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   エージェントのツール待ち間隔と終了しやすさからセッション単位のKV再利用順位を作り、追い出しとSRAM/HBM間移動を同じ近メモリ制御器で決めることで、再プリフィルと階層アクセス遅延を減らす方式。
@@ -308,10 +312,6 @@ weightやexpert全般を含む汎用memory hierarchyは `Offload / Hierarchical 
 
 ### 直近12か月・未被引用（2026-01〜2026-12）
 
-- **2026-12 · [XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving](2026-2612.05921-xpool-a-zero-redundancy-near-zero-overhead-multi-tier-kv-pool-for-sparse.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  GPU HBMとホストDRAM間の重複保持を廃したゼロ冗長KVプール（容量C+G）と、CUDAグラフ内バケット追い出し・MoE計算窓での交換重畳・一時停止ゲート付きPCIe制御により、疎注意LLMのPD分離推論で高バッチと低オーバーヘッドを両立する基盤。
-
 - **2026-12 · [MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving](2026-2612.09588-mflashkv-llm-model-and-storage-infrastructure-co-design-for-high-perform.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   2層先読みインデクサの継続学習・Softmax Pool FP4索引・4 KiBページ整合KV・GPU直接RDMA-NVMeエンジンを協調設計し、DRAM階層なしで3T級疎注意LLMをSSDからHBM並み速度で稼働させるシステム。
@@ -395,7 +395,7 @@ weightやexpert全般を含む汎用memory hierarchyは `Offload / Hierarchical 
 ### 2年前（2025-01〜2025-12）
 
 - **2025-10 · [LMCache: An Efficient KV Cache Layer for Enterprise-Scale LLM Inference](2025-2510.09665-lmcache.md)**  
-  実装：[✓](https://github.com/LMCache/LMCache) ・ リポジトリ内被引用：216  
+  実装：[✓](https://github.com/LMCache/LMCache) ・ リポジトリ内被引用：217  
   LMCacheはKVを独立オブジェクトとしてページ集約し、複数要求・推論エンジン・保存階層間で検索／転送し、接頭辞再計算とGPU・I/O待ちを減らす基盤。
 
 - **2025-02 · [KVLink: Accelerating Large Language Models via Efficient KV Cache Reuse](2025-2502.16002-kvlink.md)**  
@@ -447,7 +447,7 @@ weightやexpert全般を含む汎用memory hierarchyは `Offload / Hierarchical 
   動的疎注意で未使用KVをDRAMへ逃がし、断片化転送・HBM競合・長文プリフィルを専用機構で抑えることで、vLLM比で初回トークン時間を最大9.26倍短縮し生成スループットを最大3.14倍高めた長文LLMサービング基盤。
 
 - **2025-08 · [TokenLake: A Unified Segment-level Prefix Cache Pool for Fine-grained Elastic Long-Context LLM Serving](2025-2508.17219-tokenlake-segment-prefix-cache-pool.md)**  
-  実装：✓ ・ リポジトリ内被引用：10  
+  実装：✓ ・ リポジトリ内被引用：11  
   TokenLakeは接頭辞KVを独立セグメントへ分割して全GPUの共有プールへ置き、頻出セグメントだけ複製し、負荷偏り・重複保存・断片化と通信量を減らす方式。
 
 - **2025-07 · [HGCA: Hybrid GPU-CPU Attention for Long Context LLM Inference](2025-2507.03153-hgca-hybrid-gpu-cpu-attention.md)**  

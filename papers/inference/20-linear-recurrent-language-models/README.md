@@ -32,7 +32,7 @@
 この系統は複数論文からなる明確な近傍クラスタとしてDiscoveryの昇格ゲートを通過した。単一論文だけを理由に細分化せず、上記の分類境界を維持する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（76本）
+## 自動生成の論文一覧（77本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/20-linear-recurrent-language-models/)
 
@@ -82,6 +82,10 @@
   オンラインベクトル量子化注意（Online Vector Quantized 注意機構、OVQ-注意機構）は、長い系列の情報を比較的大きな固定上限の記憶状態へ圧縮しながら、自己注意（self-注意機構）の長距離検索能力に近づける系列混合層である。
 
 ### 直近12か月・未被引用（2026-01〜2026-12）
+
+- **2026-12 · [SinkLoop: Aligned Shallow-Prefill KV Reuse for Long-Context Recurrent-Depth Language Models](2026-2612.26528-sinkloop-aligned-shallow-prefill-kv-reuse-for-long-context-recurrent-dep.md)**  
+  実装：[✓](https://github.com/Joey-Zhang04/SinkLoop) ・ リポジトリ内被引用：0  
+  先頭4位置の注意機構 Sinkを全深度で固定し、残る背景KVを非実体化の3ブロックTritonカーネル内で事前RoPE線形写像しつつ質問関連上位10%のみを遅延深化することで、ループ型LLMのプレフィックスKVと計算量を63〜68%削減し8K同時実行数を4倍へ高める。
 
 - **2026-12 · [Gordian: Cutting the Knot to Upcycle Transformers into Position-Free Long-Context Hybrids](2026-2612.18111-gordian-cutting-the-knot-to-upcycle-transformers-into-position-free-long.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

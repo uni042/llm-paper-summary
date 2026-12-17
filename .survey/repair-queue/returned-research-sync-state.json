@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "36eb8b265b35a9a9206861198c04210a959996c1",
+  "base_commit": "bf9b7f7c82073e4d70690c0b7e2f61d266d4c819",
   "last_full_scan_at": "2026-12-11T04:16:13+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -2897,6 +2897,15 @@
     "2026-2612.24686-asymmetric-optical-broadcast-memory-slow-fiber-for-fast-prefill.json",
     "2026-2612.24831-spillkv-unbounded-context-hybrid-llms-with-o1-gpu-memory.json",
     "2026-2612.25078-serveroofline-estimating-llm-serving-latency-near-and-beyond-the-training-data.json",
+    "2026-2612.25731-o-moe-oblivious-mixture-of-experts-in-confidential-llm-inference.json",
+    "2026-2612.25912-retroinferv2-a-faster-and-more-accurate-sparse-attention-engine-via-seco.json",
+    "2026-2612.26085-evodp-capacity-and-prefix-aware-decode-rank-scheduling-for-disaggregated.json",
+    "2026-2612.26123-hybrid-inference-serving-llms-on-local-gpus-with-slo-aware-remote-offloa.json",
+    "2026-2612.26162-ocyroe-learning-and-verifying-draft-trees-for-long-horizon-speculative-d.json",
+    "2026-2612.26201-a-roofline-analysis-of-communication-in-distributed-llm-inference.json",
+    "2026-2612.26528-sinkloop-aligned-shallow-prefill-kv-reuse-for-long-context-recurrent-dep.json",
+    "2026-2612.26609-pd-next-reconciling-prefill-and-decode-for-high-goodput-sparse-attention.json",
+    "2026-2612.26616-cp-kv-sharding-breaking-the-kv-capacity-wall-in-context-parallelism-for.json",
     "2026-2b611e85a822-layer-wise-heterogeneity-guided-heterogeneous-pruning-an-llm-compression-method.json",
     "2026-2bee00e318cb-lodar-layered-optimization-for-distributed-adaptive-llm-routing.json",
     "2026-2f321a2441b0-streamlining-long-chain-reasoning-via-differentiable-hierarchical-fusion.json",
@@ -66904,6 +66913,87 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2612.25731": {
+      "order": [
+        "2026-12-17T17:43:27+00:00",
+        "2026-2612.25731-o-moe-oblivious-mixture-of-experts-in-confidential-llm-inference.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.25912": {
+      "order": [
+        "2026-12-17T17:43:29+00:00",
+        "2026-2612.25912-retroinferv2-a-faster-and-more-accurate-sparse-attention-engine-via-seco.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.26085": {
+      "order": [
+        "2026-12-17T17:43:31+00:00",
+        "2026-2612.26085-evodp-capacity-and-prefix-aware-decode-rank-scheduling-for-disaggregated.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.26123": {
+      "order": [
+        "2026-12-17T17:43:33+00:00",
+        "2026-2612.26123-hybrid-inference-serving-llms-on-local-gpus-with-slo-aware-remote-offloa.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.26162": {
+      "order": [
+        "2026-12-17T17:43:35+00:00",
+        "2026-2612.26162-ocyroe-learning-and-verifying-draft-trees-for-long-horizon-speculative-d.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.26201": {
+      "order": [
+        "2026-12-17T17:43:36+00:00",
+        "2026-2612.26201-a-roofline-analysis-of-communication-in-distributed-llm-inference.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.26528": {
+      "order": [
+        "2026-12-17T17:43:38+00:00",
+        "2026-2612.26528-sinkloop-aligned-shallow-prefill-kv-reuse-for-long-context-recurrent-dep.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.26609": {
+      "order": [
+        "2026-12-17T17:43:40+00:00",
+        "2026-2612.26609-pd-next-reconciling-prefill-and-decode-for-high-goodput-sparse-attention.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.26616": {
+      "order": [
+        "2026-12-17T17:43:42+00:00",
+        "2026-2612.26616-cp-kv-sharding-breaking-the-kv-capacity-wall-in-context-parallelism-for.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -84202,6 +84292,33 @@
     "arxiv:2612.25078": [
       "papers/inference/19-inference-evaluation-benchmarking/2026-2612.25078-estimating-llm-serving-latency-near-and-beyond-the-training-data.md",
       "papers/inference/19-inference-evaluation-benchmarking/2026-2612.25078-estimating-llm-serving-latency-near-and-beyond-the-training-data.md"
+    ],
+    "arxiv:2612.25731": [
+      "papers/inference/01-offload-hierarchical-memory/2026-2612.25731-o-moe-oblivious-mixture-of-experts-in-confidential-llm-inference.md"
+    ],
+    "arxiv:2612.25912": [
+      "papers/inference/13-sparse-attention/2026-2612.25912-retroinferv2-a-faster-and-more-accurate-sparse-attention-engine-via-seco.md"
+    ],
+    "arxiv:2612.26085": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.26085-evodp-capacity-and-prefix-aware-decode-rank-scheduling-for-disaggregated.md"
+    ],
+    "arxiv:2612.26123": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.26123-hybrid-inference-serving-llms-on-local-gpus-with-slo-aware-remote-offloa.md"
+    ],
+    "arxiv:2612.26162": [
+      "papers/inference/05-speculative-decoding-moe/2026-2612.26162-ocyroe-learning-and-verifying-draft-trees-for-long-horizon-speculative-d.md"
+    ],
+    "arxiv:2612.26201": [
+      "papers/inference/12-moe-parallelism-communication/2026-2612.26201-a-roofline-analysis-of-communication-in-distributed-llm-inference.md"
+    ],
+    "arxiv:2612.26528": [
+      "papers/inference/20-linear-recurrent-language-models/2026-2612.26528-sinkloop-aligned-shallow-prefill-kv-reuse-for-long-context-recurrent-dep.md"
+    ],
+    "arxiv:2612.26609": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.26609-pd-next-reconciling-prefill-and-decode-for-high-goodput-sparse-attention.md"
+    ],
+    "arxiv:2612.26616": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.26616-cp-kv-sharding-breaking-the-kv-capacity-wall-in-context-parallelism-for-.md"
     ]
   }
 }

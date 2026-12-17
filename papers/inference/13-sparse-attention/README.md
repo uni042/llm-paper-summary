@@ -23,7 +23,7 @@
 - [11-llm-serving-scheduling-disaggregation](../11-llm-serving-scheduling-disaggregation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（291本）
+## 自動生成の論文一覧（292本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/13-sparse-attention/)
 
@@ -33,11 +33,11 @@
 ### 注目：直近12か月・リポジトリ内で被引用（2026-01〜2026-12）
 
 - **2026-04 · [DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence](2026-2606.19348-deepseek-v4-towards-highly-efficient-million-token-context-intelligence.md)**  
-  実装：[✓](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro/tree/main/inference) ・ リポジトリ内被引用：136  
+  実装：[✓](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro/tree/main/inference) ・ リポジトリ内被引用：138  
   長いコンテキストのデコードでは、各生成トークンが過去の大量のKey/Valueを参照するため、KVのメモリ占有量と注意演算が制約になる。DeepSeek-V4は一様な密注意を用いず、圧縮疎注意（Compressed Sparse 注意機構、CSA）と高圧縮注意（Heavily Compressed 注意機構、HCA）を交互に配置する。
 
 - **2026-02 · [GLM-5: from Vibe Coding to Agentic Engineering](2026-2602.15763-glm-5-from-vibe-coding-to-agentic-engineering.md)**  
-  実装：[✓](https://github.com/zai-org/GLM-5) ・ リポジトリ内被引用：103  
+  実装：[✓](https://github.com/zai-org/GLM-5) ・ リポジトリ内被引用：104  
   前世代GLM-4.5の3550億/320億活性と比較すると、総容量を増やしながら毎トークンの計算増加を限定する設計である。論文は長系列の注意計算で約1.5〜2倍の削減効果を述べるが、これは全システムの要求処理率が一律2倍になるという意味ではない。
 
 - **2026-03 · [IndexCache: Accelerating Sparse Attention via Cross-Layer Index Reuse](2026-2603.12201-indexcache-cross-layer-index-reuse.md)**  
@@ -49,7 +49,7 @@
   Qwen3.8-Flash-Nextは履歴を再帰状態へ要約し、圧縮した疎注意機構で長文脈を検索する。論文は1M文脈で注意機構の計算時間を短縮し、検索品質も比較する。
 
 - **2026-06 · [MiniMax Sparse Attention](2026-2606.13392-minimax-sparse-attention.md)**  
-  実装：[✓](https://github.com/MiniMax-AI/MSA) ・ リポジトリ内被引用：26  
+  実装：[✓](https://github.com/MiniMax-AI/MSA) ・ リポジトリ内被引用：27  
   対象：100万トークン級の長文脈推論・学習における、GQA対応の学習可能なブロック疎注意。一次論文は2026年6月12日改訂の第2版。速度の値は「モデル全体の推論速度」ではなく、論文の注意演算実装をH800で測った値として読む。
 
 - **2026-03 · [HISA: Efficient Hierarchical Indexing for Fine-Grained Sparse Attention](2026-2603.28458-hisa-efficient-hierarchical-indexing-for-fine-grained-sparse-attention.md)**  
@@ -57,7 +57,7 @@
   HISA（階層型索引付き疎注意、Hierarchical Indexed Sparse 注意機構）は、長文脈大規模言語モデルの疎注意（sparse 注意機構）において、注意本体を計算する前に「どの過去トークンを参照するか」を探す索引器が律速になるという問題を扱う。
 
 - **2026-09 · [FlashLoop: Fast and Memory-Efficient Looped Transformers via Lazy Updates](2026-2609.29812-flashloop-fast-and-memory-efficient-looped-transformers-via-lazy-updates.md)**  
-  実装：[✓](https://github.com/Superone77/FlashLoop) ・ リポジトリ内被引用：12  
+  実装：[✓](https://github.com/Superone77/FlashLoop) ・ リポジトリ内被引用：13  
   ループ型Transformerで、変化の大きいトークンと注意列だけを再計算し、ループ間のKV残差を量子化する学習不要の推論基盤で、精度をほぼ保ち高速化1.64倍とメモリ6分の1を達成した。
 
 - **2026-07 · [Hierarchical Sparse Attention Done Right: Toward Infinite Context Modeling](2026-2607.0298-hierarchical-sparse-attention-done-right-toward-infinite-context-modelin.md)**  
@@ -168,6 +168,10 @@
   実装：[✓](https://github.com/PKU-DAIR/MapFlow) ・ リポジトリ内被引用：2  
   異種モデル間でKV状態ではなく注意マップを再利用する提供基盤で、線形変換と部分再計算、疎圧縮と融合カーネルにより、品質を保ちながら初回トークン遅延を15から20パーセント減らしスループットを最大25パーセント高めた。
 
+- **2026-09 · [HySparse2: Hybrid Sparse Attention with Two-Level KV Sharing](2026-2609.26368-hysparse2-hybrid-sparse-attention-with-two-level-kv-sharing.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  この負荷は、長い入力を一度だけ読んで長い回答を生成する通常のチャットとは異なる。HySparse2は、先行HySparseの「全注意層が後続の疎注意層へKVと選択索引を供給する」設計を拡張し、YOCO型のself-decoderとcross-decoderの間にもKVを橋渡しする。
+
 - **2026-09 · [Efficient Agentic LLM Serving over SSD-based Sparse KV Storage](2026-2609.36938-efficient-agentic-llm-serving-over-ssd-based-sparse-kv-storage.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   過去の履歴を再計算しないためには鍵・値キャッシュを保持する必要があるが、全履歴を計算装置の高帯域メモリに置くと容量が不足する。後で正確な選択結果が得られた時点で予測漏れを補正するため、予測を外したトークンを黙って捨てる近似手法ではない。
@@ -216,6 +220,10 @@
   実装：[✓](https://gitlab.inria.fr/bramas/treecode-attention) ・ リポジトリ内被引用：1  
   Barnes-Hutツリーコードとスタインの恒等式に基づくランク4スペクトル四重極遠方場展開（M2P）をGPU常駐BIRCHクラスタと5段のゼロ同期Tritonカーネルへ統合し、未選択KVトークンを捨てずに8.4%〜19.5%の帯域で最大7.37倍のカーネル高速化とPPL崩壊回避を両立する長文脈デコード手法。
 
+- **2026-12 · [MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale](2026-2612.07395-minimax-sparse-attention-2-hardware-efficient-long-context-modeling-at-f.md)**  
+  実装：[✓](https://github.com/MiniMax-AI/MiniMax-M4) ・ リポジトリ内被引用：1  
+  理論FLOPsだけでなくGPU行列ユニット（MMA）の演算強度・特殊関数（exp）スループット・KVオフロードのクリティカルパス遅延まで共同設計したミニマックス・スパース・アテンション2（MSA2）を提案。
+
 - **2026-11 · [TriAttention: Unified Sparse Mixed-Precision Attention for Long-Context LLM Inference](2026-2611.07256-triattention-unified-sparse-mixed-precision-attention-for-long-context-l.md)**  
   実装：[✓](https://github.com/HanzhiZhang-Ulrica/TriAttention) ・ リポジトリ内被引用：1  
   注意タイルをスキップ・4ビット・8ビットへヘッドごとに割り当て、その境界を校正誤差と実行コストでモデル全体最適化し、プリフィルと圧縮KVキャッシュの両方へ適用することで、64K入力でBF16比1.62倍の生成スループットと品質維持を両立した研究。
@@ -263,10 +271,6 @@
 - **2026-09 · [RBS-Attention: Radius-Bounded Sparse Prefill for Long-Context Large Language Models](2026-2609.20971-rbs-attention.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   RBS-注意機構は、長い入力文を処理して最初の出力トークンを返すまでの事前入力処理（プリフィル）を高速化する方式である。
-
-- **2026-09 · [HySparse2: Hybrid Sparse Attention with Two-Level KV Sharing](2026-2609.26368-hysparse2-hybrid-sparse-attention-with-two-level-kv-sharing.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  この負荷は、長い入力を一度だけ読んで長い回答を生成する通常のチャットとは異なる。HySparse2は、先行HySparseの「全注意層が後続の疎注意層へKVと選択索引を供給する」設計を拡張し、YOCO型のself-decoderとcross-decoderの間にもKVを橋渡しする。
 
 - **2026-09 · [Elastic Threshold Attention: Learned Contextual Sparsity for Long-Context Decoding](2026-2609.20888-elastic-threshold-attention-learned-contextual-sparsity-for-long-context.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -394,6 +398,10 @@
   実装：[✓](https://anonymous.4open.science/r/Anonymous-Submission-3B7B) ・ リポジトリ内被引用：0  
   スパース注意の2演算子の需要と、GPUと計算ストレージの能力の補完関係に着目した分担方式。
 
+- **2026-12 · [RetroInferV2: A Faster and More Accurate Sparse Attention Engine via Second-Order Estimation and GPU-Centric Fused Execution](2026-2612.25912-retroinferv2-a-faster-and-more-accurate-sparse-attention-engine-via-seco.md)**  
+  実装：[✓](https://github.com/microsoft/RetrievalAttention) ・ リポジトリ内被引用：0  
+  メタインデックスにクラスタ内キー対角分散を加えて2次テイラー注意推定を行い、GPU常駐並列CLOCKキャッシュ管理と疎注意融合カーネルで中間コピーとCPU同期を排除することで、長文脈デコードの精度差を最大80.6%縮小しつつスループットをV1比最大67%向上させる。
+
 - **2026-12 · [PickPack: Scaling Context Extension To Millions Of Tokens With Sparse Attention](2026-2612.01902-pickpack-scaling-context-extension-to-millions-of-tokens-with-sparse-att.md)**  
   実装：[✓](https://github.com/skylight-org/PickPack) ・ リポジトリ内被引用：0  
   相対位置を学習窓へ写すPackと、写像下のスコアで遠方キーブロックをその場で飛ばすPickを1回の注意パスで合成する、学習不要の文脈拡張。疎化が注意のエントロピー上昇を抑えて拡張精度自体を上げることを示し、400万トークン（学習窓の16倍）でも公開レシピを11.6ポイント上回る精度と最大1.2倍の高速化を両立した。
@@ -401,10 +409,6 @@
 - **2026-12 · [Neighbors Share Challengers: Group Screening and Rent-or-Buy Anchors for Relayed Sparse Attention Routing](2026-2612.23940-neighbors-share-challengers-group-screening-and-rent-or-buy-anchors-for-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   長文脈のスパース注意では、全キーを読む代わりに、クエリブロックごとに読むべきキーのチャンクを選ぶルーティングが要る。中継型ルーティングは、前の層と前のブロックで決めたルートを引き継ぎ、少数の候補は正確にスコアし、残りのチャンクは符号スケッチと呼ぶ短いビット表現との照合で、ルートへ入りうるチャレンジャだけを残す。
-
-- **2026-12 · [MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale](2026-2612.07395-minimax-sparse-attention-2-hardware-efficient-long-context-modeling-at-f.md)**  
-  実装：[✓](https://github.com/MiniMax-AI/MiniMax-M4) ・ リポジトリ内被引用：0  
-  理論FLOPsだけでなくGPU行列ユニット（MMA）の演算強度・特殊関数（exp）スループット・KVオフロードのクリティカルパス遅延まで共同設計したミニマックス・スパース・アテンション2（MSA2）を提案。
 
 - **2026-12 · [Lease: Certified Reuse of Sparse Attention Routes for Long-Context Decoding](2026-2612.21489-lease-certified-reuse-of-sparse-attention-routes-for-long-context-decodi.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -773,7 +777,7 @@
 ### 2年前（2025-01〜2025-12）
 
 - **2025-02 · [Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention](2025-2502.11089-native-sparse-attention-hardware-aligned-and-natively-trainable-sparse-a.md)**  
-  実装：✓ ・ リポジトリ内被引用：230  
+  実装：✓ ・ リポジトリ内被引用：231  
   Native Sparse 注意機構（NSA）は、長文脈Transformerの注意演算を、圧縮した長距離文脈、入力依存で選んだ重要ブロック、直近の局所窓という三つの枝に分ける疎注意方式である。注意カーネルは64K文脈で順伝播最大9.0倍、逆伝播最大6.0倍の実測高速化を報告する。
 
 - **2025-02 · [MoBA: Mixture of Block Attention for Long-Context LLMs](2025-2502.13189-moba.md)**  
