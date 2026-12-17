@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "operation": "submit_discovery_round",
+  "candidates": [
+    {
+      "title": "Teal: Verifiable Kernel Compilation through Instruction-Centric Lifting",
+      "source_url": "https://arxiv.org/abs/2611.41077",
+      "year": 2026,
+      "published": "2026-11-30",
+      "venue": null,
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "High-performance tensor kernel compilation faces a two-sided challenge as accelerator hardware diverges. Kernel authors need a way to express target-specific execution schedules without manually encoding low-level pointer addressing, memory layouts, or assembly intrinsics, while compiler engineers need a way to realize schedules on new architectures without requiring custom lowering and transformation passes for every ISA. We present Teal, a two-sided programming model and compiler that treats both the target architecture's hardware specification and the kernel's schedule as programmable inputs to a shared compilation pipeline. On the machine side, a reusable dialect program specifies a target's processor description, memory hierarchy, instruction set, and synchronization protocols. On the client side, a kernel program composes that declared vocabulary over symbolic tensor views using generic operators, processor scopes, and data dependencies. Rather than recovering machine instructions from loop nests, the Teal compiler performs compositional instruction-centric lifting: it combines the machine dialect and client schedule to automatically derive and statically verify tile loops, physical data layouts, memory and register addresses, data dependencies, and synchronization validity. Supporting a new accelerator or instruction set therefore requires programming only its dialect specification and bindings, while reusing the lifting, verification, and composition compiler to provide a compact, statically checked kernel language for a client. We evaluate Teal across heterogeneous architectures and kernels, demonstrating that Teal can represent schedules that match or outperform hand-optimized vendor baselines while enabling high compiler reuse and rapid kernel synthesis on complex pipelines.",
+      "identifiers": [
+        "SemanticScholar:4d1ab60da165b6cfe23bf0c6077ce9771264a6f6"
+      ],
+      "semantic_scholar_id": "4d1ab60da165b6cfe23bf0c6077ce9771264a6f6",
+      "canonical_id": "arXiv:2611.41077",
+      "arxiv_id": "2611.41077",
+      "authors": [
+        "Shriram Chandran",
+        "A. Calotoiu",
+        "Marcin Copik",
+        "T. Hoefler"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 17,
+        "matched_prestigious_venue": null
+      },
+      "reason": "命令中心リフティングによりアクセラレータ向け高性能テンソルカーネルの検証可能コンパイルを実現する Teal コンパイラであり、カーネル実行基盤系譜に直結するため採用。",
+      "library_body_check": "abstract_screen_only; body_not_read",
+      "library_source_run_file": null,
+      "origin": "worklist_discovery_review"
+    }
+  ],
+  "discovery_stats": {
+    "run_key": "library-import-fb1e85d70a2c",
+    "round": "libimp-fb1e85d70a2cc6d9-pre01",
+    "axis": "library-candidate-intake",
+    "trigger": "explicit_user_request",
+    "candidate_count": 1,
+    "round_submission_count": 1,
+    "round_submission_index": 1,
+    "query_summary": "ChatGPT Libraryで本文確認・分類済みのaccept候補をID照合して取り込む。"
+  },
+  "discovery_precheck": {
+    "request_id": "libimp-fb1e85d70a2cc6d9-pre01",
+    "result_path": ".survey/work-queue/discovery-precheck/results/libimp-fb1e85d70a2cc6d9-pre01.json",
+    "receipt": "sha256:c515e3aeede0b673f13471e6977f71d2b72fe359fd2e78b8a61b536a9cdbeaa5"
+  },
+  "user_directed_request": {
+    "request_id": "library-import-fb1e85d70a2c",
+    "summary": "ChatGPT Libraryに保存済みのDiscovery判定をGitHub正規候補へ取り込む。"
+  }
+}
