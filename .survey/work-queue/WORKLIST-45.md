@@ -1,7 +1,7 @@
 # Scheduled worker :45 worklist
 
 Worker: `scheduled-chat-45`  
-Generated: `2026-12-17T10:46:51+00:00`
+Generated: `2026-12-17T13:07:03+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -418,10 +418,10 @@ ready総数: **21** / 未claim総数: **21** / このworker向け: **7**
 | 384 | 104 | 1 | 1 | DOI:10.1016/j.measurement.2026.120384 | MWSN: A Multi-Head Wide Kernel Deep Convolutional Siamese Network for residual current fault noise-resistant diagnosis | 2026-03-01 | Measurement | 4 | 1 |  | [source](https://doi.org/10.1016/j.measurement.2026.120384) |
 | 385 | 104 | 1 | 1 | DOI:10.1109/JSSC.2025.3604724 | Onyx: A 12-nm Programmable Accelerator for Dense and Sparse Applications | 2026-05-01 | IEEE Journal of Solid-State Circuits | 4 | 1 |  | [source](https://doi.org/10.1109/JSSC.2025.3604724) |
 | 386 | 104 | 1 | 1 | arXiv:2605.14759 | Crys-JEPA: Accelerating Crystal Discovery via Embedding Screening and Generative Refinement | 2026-05-14 | arXiv.org | 4 | 1 |  | [source](https://arxiv.org/abs/2605.14759) |
-| 387 | 103 | 1 | 1 | DOI:10.1016/j.isci.2026.115404 | PSCA-YOLO: An enhanced YOLO with position-semantics coupled attention for mandibular fracture detection | 2026-03-01 | iScience | 3 | 1 | state space models / selective SSM / recurrent inference / hardware-aware sequence modeling | [source](https://doi.org/10.1016/j.isci.2026.115404) |
-| 388 | 103 | 1 | 1 | DOI:10.1109/JIOT.2026.3665361 | Bidirectional-Graph Attention Networks Parallel Encoder for Data Imputation and Fault Diagnosis of Industrial Robots | 2026-05-15 | IEEE Internet of Things Journal | 3 | 1 | state space models / selective SSM / recurrent inference / hardware-aware sequence modeling | [source](https://doi.org/10.1109/JIOT.2026.3665361) |
-| 389 | 103 | 1 | 1 | DOI:10.1145/3779212.3790168 | gShare: Efficient GPU Sharing with Aggressive Scheduling in Multi-tenant FaaS platform | 2026-03-22 | International Conference on Architectural Support for Programming Languages and Operating Systems | 3 | 1 |  | [source](https://doi.org/10.1145/3779212.3790168) |
-| 390 | 102 | 1 | 1 | DOI:10.1002/slp2.70034 | An electroencephalography sleep staging model based on bidirectional Mamba combining synergistic attention with interactive convolution | 2026-03-27 | Sleep Research | 2 | 1 | state space models / selective SSM / recurrent inference / hardware-aware sequence modeling | [source](https://doi.org/10.1002/slp2.70034) |
+| 387 | 103 | 1 | 1 | DOI:10.1007/s41060-026-01027-7 | Attention-enhanced BiLSTM for causal sentiment mining in noisy social-media streams | 2026-01-31 | International Journal of Data Science and Analysis | 3 | 1 |  | [source](https://doi.org/10.1007/s41060-026-01027-7) |
+| 388 | 103 | 1 | 1 | DOI:10.1016/j.sysarc.2025.103649 | An efficient RISC-V processor with customized instruction set for sparse DNN acceleration on embedded system | 2026-02-01 | Journal of systems architecture | 3 | 1 |  | [source](https://doi.org/10.1016/j.sysarc.2025.103649) |
+| 389 | 103 | 1 | 1 | DOI:10.1109/TETCI.2026.3657969 | Neuron Membership Inference Attack in Federated Learning for bit Scenarios | 2026-04-01 | IEEE Transactions on Emerging Topics in Computational Intelligence | 3 | 1 |  | [source](https://doi.org/10.1109/TETCI.2026.3657969) |
+| 390 | 102 | 1 | 1 | DOI:10.1002/mar.70267 | When AI Remembers: Investigating the Dual Role of Long‐Term Memory in Chatbots | 2026-09-11 | Psychology &amp; Marketing | 2 | 1 |  | [source](https://doi.org/10.1002/mar.70267) |
 | 391 | 102 | 1 | 1 | DOI:10.1016/j.autcon.2025.106596 | Automated spalling characterization with a parallel laser line-camera and U-Net++ with Kolmogorov-Arnold networks (UPPKAN) | 2026-01-01 | Automation in Construction | 2 | 1 | state space models / selective SSM / recurrent inference / hardware-aware sequence modeling | [source](https://doi.org/10.1016/j.autcon.2025.106596) |
 | 392 | 102 | 1 | 1 | DOI:10.1016/j.eswa.2026.131303 | Cross-modal image fusion via dual attention and Mamba | 2026-01-01 | Expert systems with applications | 2 | 1 |  | [source](https://doi.org/10.1016/j.eswa.2026.131303) |
 | 393 | 102 | 1 | 1 | DOI:10.1016/j.ipm.2026.104791 | A gated multi-scale attention framework for automated short answer grading in Turkish | 2026-04-09 | Information Processing & Management | 2 | 1 |  | [source](https://doi.org/10.1016/j.ipm.2026.104791) |
