@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-17T17:56:16+00:00",
-  "record_count": 16495,
+  "updated_at": "2026-12-17T22:44:19+00:00",
+  "record_count": 16499,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
       "classification": "borderline",
@@ -260475,9 +260475,9 @@
         "id:arXiv:2612.27215",
         "url:https://arxiv.org/abs/2612.27215"
       ],
-      "reason": "自己回帰動画拡散向けの KV キャッシュ並列デコード蒸留だが主領域が動画生成であるため境界判定。",
+      "reason": "自己回帰動画生成の蒸留が主目的で、学習可能なKV圧縮・選択機構を含むものの評価は動画品質と長期一貫性が中心であり、LLM推論システムへの直接貢献は動画生成応用の中の一要素にとどまるためborderlineとした。",
       "first_checked_at": "2026-12-17T17:56:14+00:00",
-      "last_checked_at": "2026-12-17T17:56:14+00:00",
+      "last_checked_at": "2026-12-17T22:44:15+00:00",
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation"
@@ -260505,9 +260505,9 @@
         "id:arXiv:2612.25314",
         "url:https://arxiv.org/abs/2612.25314"
       ],
-      "reason": "有限 KV キャッシュを状態メモリで補う手法だが動画生成・世界モデリング向けのため境界判定。",
+      "reason": "長尺動画生成の視覚的一貫性のため有界KVキャッシュを補う再帰状態メモリBeSTを提案するが、主目的は動画生成品質でありLLM推論システムへの貢献は応用側のメモリ機構にとどまるためborderlineとした。",
       "first_checked_at": "2026-12-17T17:56:14+00:00",
-      "last_checked_at": "2026-12-17T17:56:14+00:00",
+      "last_checked_at": "2026-12-17T22:44:15+00:00",
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Beyond-the-Window: Learning State Memory for Long-Horizo Streaming and Interactive Video Generation"
@@ -260520,9 +260520,9 @@
         "id:arXiv:2612.25599",
         "url:https://arxiv.org/abs/2612.25599"
       ],
-      "reason": "ループ型言語モデルの各反復計算の役割と早期予測安定性を解析する解釈性・機構解明研究のため推論システムの境界として判定。",
+      "reason": "事前学習済みループ型言語モデルの各ループが何を計算するかを解析する解釈性研究であり、早期ループからの投機的デコードやループ間KV共有は含意として触れられるのみで機構提案がないためborderlineとした。",
       "first_checked_at": "2026-12-17T17:56:14+00:00",
-      "last_checked_at": "2026-12-17T17:56:14+00:00",
+      "last_checked_at": "2026-12-17T22:44:15+00:00",
       "linked_from": [],
       "borderline_recheck_count": 0,
       "title": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models"
@@ -260576,6 +260576,58 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Hallucinations as Orthogonal Noise: Inference-Time Manifold Alignment via Dynamic Contextual Orthogonalization"
+    },
+    "arXiv:2612.26652": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.26652",
+      "identity_tokens": [
+        "arXiv:2612.26652"
+      ],
+      "reason": "重みのみPTQの成果物がキャリブレーション前向き計算の実行方法に依存することを示す再現性研究であり、推論グラフやデコードを改善する機構提案ではなく量子化アーティファクトの記録プロトコル提案であるためborderlineとした。",
+      "first_checked_at": "2026-12-17T22:44:13+00:00",
+      "last_checked_at": "2026-12-17T22:44:13+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "The Calibration Forward Is Part of the Artifact: Build Nondeterminism and Calibration-Execution Sensitivity in Weight-Only LLM Quantization"
+    },
+    "arXiv:2612.26243": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.26243",
+      "identity_tokens": [
+        "arXiv:2612.26243"
+      ],
+      "reason": "線形時間の系列ミキサーMulti-Head Signed-Palette Attentionはアーキテクチャ提案であり、評価は学習時perplexityと長さ外挿が中心で、融合Tritonカーネルを含むものの推論システムへの直接貢献が薄いためborderlineとした。",
+      "first_checked_at": "2026-12-17T22:44:14+00:00",
+      "last_checked_at": "2026-12-17T22:44:14+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Multi-Head Signed-Palette Attention: O(T * K) Decayed Linear Sequence Mixing That Outperforms RoPE + FlashAttention with Zero-Shot 8x Length Extrapolation"
+    },
+    "arXiv:2612.26615": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.26615",
+      "identity_tokens": [
+        "arXiv:2612.26615"
+      ],
+      "reason": "履歴ベース投機的デコードの共有コーパス経由のテナント間漏洩をSGLang/vLLMで実証するセキュリティ分析であり、推論を高速化・省メモリ化する機構の提案がないためborderlineとした。",
+      "first_checked_at": "2026-12-17T22:44:15+00:00",
+      "last_checked_at": "2026-12-17T22:44:15+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Beyond KV Isolation: Cross-Tenant Leakage from Shared Speculative Corpora in LLM Serving"
+    },
+    "arXiv:2612.26952": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.26952",
+      "identity_tokens": [
+        "arXiv:2612.26952"
+      ],
+      "reason": "MX量子化におけるMMA累算マイクロアーキテクチャの差がGPU世代間の推論結果不一致を生むことをエミュレーションで特定する数値再現性・ハードウェア設計空間の研究であり、推論を高速化するサービング機構の提案ではないためborderlineとした。",
+      "first_checked_at": "2026-12-17T22:44:15+00:00",
+      "last_checked_at": "2026-12-17T22:44:15+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "Not All Dot Products Are Equal: The Hidden MMA Arithmetic Design Space Drives Cross-Architecture LLM Inference Gaps"
     }
   }
 }

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-100c0edc532fc9e4-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.26243",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.26243",
+    "identity_tokens": [
+      "arXiv:2612.26243"
+    ],
+    "reason": "線形時間の系列ミキサーMulti-Head Signed-Palette Attentionはアーキテクチャ提案であり、評価は学習時perplexityと長さ外挿が中心で、融合Tritonカーネルを含むものの推論システムへの直接貢献が薄いためborderlineとした。",
+    "first_checked_at": "2026-12-17T22:44:14+00:00",
+    "last_checked_at": "2026-12-17T22:44:14+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Multi-Head Signed-Palette Attention: O(T * K) Decayed Linear Sequence Mixing That Outperforms RoPE + FlashAttention with Zero-Shot 8x Length Extrapolation"
+  },
+  "processed_at": "2026-12-17T22:44:14+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-100c0edc532f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

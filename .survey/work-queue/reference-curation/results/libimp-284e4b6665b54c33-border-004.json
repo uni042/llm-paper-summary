@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-284e4b6665b54c33-border-004",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2612.25599",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2612.25599",
+    "identity_tokens": [
+      "arXiv:2612.25599",
+      "id:arXiv:2612.25599",
+      "url:https://arxiv.org/abs/2612.25599"
+    ],
+    "reason": "事前学習済みループ型言語モデルの各ループが何を計算するかを解析する解釈性研究であり、早期ループからの投機的デコードやループ間KV共有は含意として触れられるのみで機構提案がないためborderlineとした。",
+    "first_checked_at": "2026-12-17T17:56:14+00:00",
+    "last_checked_at": "2026-12-17T22:44:15+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models"
+  },
+  "processed_at": "2026-12-17T22:44:15+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-284e4b6665b5",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
