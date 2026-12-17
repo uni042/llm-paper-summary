@@ -23,7 +23,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - [06-moe-quantization-compression](../06-moe-quantization-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（454本）
+## 自動生成の論文一覧（457本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/09-kernel-runtime-compilation/)
 
@@ -33,7 +33,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 ### 注目：直近12か月・リポジトリ内で被引用（2026-01〜2026-12）
 
 - **2026-03 · [FlashAttention-4: Algorithm and Kernel Pipelining Co-Design for Asymmetric Hardware Scaling](2026-2603.05451-flashattention-4-algorithm-and-kernel-pipelining-co-design-for-asymmetri.md)**  
-  実装：[✓](https://github.com/Dao-AILab/flash-attention/tree/main/flash_attn/cute) ・ リポジトリ内被引用：56  
+  実装：[✓](https://github.com/Dao-AILab/flash-attention/tree/main/flash_attn/cute) ・ リポジトリ内被引用：57  
   FlashAttention-4は、NVIDIA Blackwell世代のB200でテンソルコアの行列積性能が大きく増加した一方、共有メモリの読出し帯域や指数関数演算器の性能が同じ比率では伸びないことに対応する注意カーネルである。FlashAttention-4は前向き・逆向きの処理を別々に設計し、行列積、softmax、メモリ転送、勾配集約を重ね合わせる。
 
 - **2026-03 · [Mamba-3: Improved Sequence Modeling using State Space Principles](2026-2603.15569-mamba-3-improved-sequence-modeling-using-state-space-principles.md)**  
@@ -41,7 +41,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   Mamba-3は、状態空間モデル（State Space モデル、SSM）を使う系列モデルを学習時の並列性だけでなく推論時の実行効率から設計し直す研究である。
 
 - **2026-04 · [Event Tensor: A Unified Abstraction for Compiling Dynamic Megakernel](2026-2604.13327-event-tensor-dynamic-megakernel-generation.md)**  
-  実装：✓ ・ リポジトリ内被引用：11  
+  実装：✓ ・ リポジトリ内被引用：12  
   タイル依存関係を記号形状のイベントテンソルとして表し、可変形状とMoEのデータ依存分岐を再コンパイルせず静的・動的メガカーネルへ変換するコンパイラ抽象。
 
 - **2026-09 · [LeapQuant: Efficient Linear Attention with Accurate Recurrent State Quantization](2026-2609.38166-leapquant-efficient-linear-attention-with-accurate-recurrent-state-quant.md)**  
@@ -140,6 +140,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：✓ ・ リポジトリ内被引用：3  
   大規模言語モデル（Large Language モデル; LLM）の推論電力量は、モデルのパラメータ数や重みのビット幅だけでは決まらない。同じモデルを同じGPUで実行しても、事前充填（プリフィル）と逐次復号（デコード）では計算律速かメモリ律速かが異なり、要求を逐次処理するか連続バッチ化するかによってGPUの待機時間が大きく変わる。重要な結論は三つある。
 
+- **2026-01 · [TIRx: A Unified Tile Primitive ML Compiler Across Heterogeneous Backends](2026-2601.19092-tirx-a-unified-tile-primitive-ml-compiler-across-heterogeneous-backends.md)**  
+  実装：✓ ・ リポジトリ内被引用：3  
+  テンソルの物理配置、演算に参加するハードウェアチーム、プリミティブの実装選択を3つの明示的な接口で分離した機械学習コンパイラで、最新GPUと専用加速器の双方でベンダ水準のカーネル性能を保ちながら低水準コードを大幅に減らした。
+
 - **2026-10 · [LinQuant: Functional Invariances for Low-Precision Linear Recurrences](2026-2610.39418-linquant-functional-invariances-for-low-precision-linear-recurrences.md)**  
   実装：[✓](https://github.com/ntumm120/LinQuant) ・ リポジトリ内被引用：2  
   全精度計算を変えない7つの基底変換と因子配置で量子化される被演算子を整える枠組みにより、線形再帰のINT8プリフィルの困惑度悪化を最大86パーセント回復し、最大2.0倍の高速化を得た。
@@ -232,10 +236,6 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：[✓](https://github.com/SamsungLabs/NanoQuant) ・ リポジトリ内被引用：2  
   NanoQuantは、事前学習済みLLMを追加の大規模訓練なしで1bitおよび実効1bit未満に圧縮する重み専用の事後量子化（PTQ）方式である。著者らは単一H100 80GBでLlama-2-70Bを約13時間かけて137.95GBから5.75GBへ圧縮し、RTX3050 8GB上で実行できると報告する。
 
-- **2026-01 · [TIRx: A Unified Tile Primitive ML Compiler Across Heterogeneous Backends](2026-2601.19092-tirx-a-unified-tile-primitive-ml-compiler-across-heterogeneous-backends.md)**  
-  実装：✓ ・ リポジトリ内被引用：2  
-  テンソルの物理配置、演算に参加するハードウェアチーム、プリミティブの実装選択を3つの明示的な接口で分離した機械学習コンパイラで、最新GPUと専用加速器の双方でベンダ水準のカーネル性能を保ちながら低水準コードを大幅に減らした。
-
 - **2026-12 · [RSInfer: Rethinking Inference Infrastructure When AI Agents Become the Systems Engineers](2026-2612.05815-rsinfer-rethinking-inference-infrastructure-when-ai-agents-become-the-sy.md)**  
   実装：[✓](https://github.com/open-agent-infra/RSInfer) ・ リポジトリ内被引用：1  
   エージェントがサービングエンジン自体を書き換え続ける自己改善のために、状態と論理を分けて数秒で安全に差し替えられるRSInferを提案し、変更確定を再起動比で32倍から99倍高速化し、自律改善の実運用まで示した。
@@ -268,9 +268,17 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：✓ ・ リポジトリ内被引用：1  
   エキスパート重みを標準レイアウトのまま残し、変換は小さい中間行列側へ融合し、ページのインターリーブ配置に合わせたタスク分割で遠隔参照を消すことで、フレームワーク無改変でCPU側の混合専門家計算を高速化する演算子ライブラリ。
 
+- **2026-10 · [Cleave: Scaling Tensor Program Optimization via Decoupled Algebraic Search and Operator Scheduling](2026-2610.07742-cleave-scaling-tensor-program-optimization-via-decoupled-algebraic-searc.md)**  
+  実装：[✓](https://github.com/nyu-systems/cleave) ・ リポジトリ内被引用：1  
+  形状を記号化して代数変換の探索をスケジューリングから分離し、反復タイリングと水平融合で複数リダクションを含むグラフを自動で融合カーネル化するコンパイラ。手書き注意カーネル級の最適化を自動生成する。
+
 - **2026-09 · [Shift-Accumulate Attention: Multiplier-Free Query--Key Products for Transformer Decoding](2026-2609.09208-shift-accumulate-attention-multiplier-free-query-key-products-for-transf.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   従来の2の冪乗（power-of-two、PoT）量子化は、主として後者の重みをシフト演算に変える用途で使われてきた。RTX 4090のTinyLlama-1.1B-Chatでは、バッチ8、文脈32,768の条件で4ビット鍵を使う注意カーネルがFP16 SDPA比4.60倍高速だった。
+
+- **2026-09 · [Schedules Are Solvable Symbols: Tuning-Free Compilation of Tile Programs on Dataflow Architectures](2026-2609.29219-schedules-are-solvable-symbols-tuning-free-compilation-of-tile-programs-.md)**  
+  実装：[✓](https://github.com/ecolab-nus/loom) ・ リポジトリ内被引用：1  
+  タイル型SPMDプログラムのブロックサイズとパイプライン選択を記号のまま保持し、ハードウェア記述から導いた制約と遅延式をCP-SATで解いてコア間通信とコア内パイプラインを同時最適化するチューニング不要コンパイラで、Tenstorrent 2世代でベンダーライブラリTTNNと同等以上の性能をプロファイリングなしに達成した。
 
 - **2026-09 · [Routing Should Pay for Itself: Sparse Supervision for Economical LLM Routing](2026-2609.37402-routing-should-pay-for-itself-sparse-supervision-for-economical-llm-rout.md)**  
   実装：[✓](https://github.com/LAMDA-Model-Reuse/SaveRouter) ・ リポジトリ内被引用：1  
@@ -462,6 +470,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：[✓](https://github.com/Afterglow231/SamePath) ・ リポジトリ内被引用：0  
   LLM推論は数学的には固定された関数であり、重みとプロンプトとサンプリングのシードが決まれば全出力トークンが決まるはずである。しかし実際には浮動小数点加算が非結合的であるため、還元順序が変わるだけで結果が変わる。この非決定性は、オンポリシー強化学習の安定性、評価の再現性、検証可能なサービングの土台を崩す。
 
+- **2026-12 · [SafeServe: Securing LLM Agents via Introspective Serving](2026-2612.25579-safeserve-securing-llm-agents-via-introspective-serving.md)**  
+  実装：[✓](https://github.com/ProjectDMX/SafeServe) ・ リポジトリ内被引用：0  
+  エージェントは、メールや文書やツール出力といった信頼できない外部入力を大量に読みながら、メール送信や送金のような特権的な行動を実行する。信頼できる指示と外部データが同じトークン列に混ざるため、ツール戻り値に埋め込まれた命令が後のツール呼び出しを乗っ取る間接プロンプト注入が起きる。本論文の着眼点は、必要な答えがすでにフォワード計算の中にあることである。
+
 - **2026-12 · [RegLUT: Register-Blocked Lookup for Batched Ternary LLM Inference on Edge CPUs](2026-2612.08817-reglut-register-blocked-lookup-for-batched-ternary-llm-inference-on-edge.md)**  
   実装：[✓](https://github.com/oadtq/reglut) ・ リポジトリ内被引用：0  
   三値（1.58ビット）LLMは重みが −1、0、+1 の3値しか取らないため、8B級モデルでも約2GBに収まり、電話やノートPCや組み込みボードの上で動かせる。バッチ向けの最良とされるルックアップテーブル（LUT）方式は、重みの組ごとに活性の部分和を事前に表へ作り、乗算を表読み取りへ置き換える。
@@ -494,6 +506,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：✓ ・ リポジトリ内被引用：0  
   関数呼び出しスキーマをトークン等価クラスで圧縮したL1/L2 DFA表としてGPUへ常駐させ、マスク生成と状態更新をバッチカーネルで実行してCPU起因のGPUバブルを消し、TPSを平均2.02倍にする制約付きデコード基盤。
 
+- **2026-12 · [Exploring Hardware Support for Ternary LLMs in CPUs](2026-2612.25365-exploring-hardware-support-for-ternary-llms-in-cpus.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  大規模言語モデルの推論は、重みをメモリから運ぶ量に律速されることが多い。重みをマイナス1、0、1の3値だけに制限する3値モデル（代表例はBitNet b1.58）は、1重みあたり約1.58ビット相当まで圧縮でき、容量と帯域の両方を削れる。
+
 - **2026-12 · [Certunda: Certified Rounding for Bit-Identical LLM Inference Across Independent Implementations](2026-2612.12468-certunda-certified-rounding-for-bit-identical-llm-inference-across-indep.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   加算順序ではなく結果を仕様化し、正しく丸めた値を全実装の共通の答えにする方式。テンソルコアの高速累積に検証済みハードウェアモデルの誤差boundを付けて大半を証明し、丸め境界にかかる出力だけを再計算することで、H100とMI300Xでモデル全体のビット一致を、正確な累積より6から144倍速く得る。
@@ -517,6 +533,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-11 · [TurboFHE: An Efficient and Scalable Multi-GPU Framework for Homomorphic LLM Inference](2026-2611.29244-turbofhe-an-efficient-and-scalable-multi-gpu-framework-for-homomorphic-l.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   CKKS推論の計算グラフを2つの粒度で分割し、実測性能モデルで分割・配置・常駐・転送を共同最適化して複数GPU計画を自動生成するFHE推論基盤で、BERTで24.5倍、専門家の手作業計画に対して最大1.24倍の改善を示した。
+
+- **2026-11 · [Teal: Verifiable Kernel Compilation through Instruction-Centric Lifting](2026-2611.41077-teal-verifiable-kernel-compilation-through-instruction-centric-lifting.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  テンソルカーネルの性能は、計算そのものよりも、どの行列命令を選び、オペランドを共有メモリやレジスタのどの物理配置に置き、非同期転送の完了をどう待つかというスケジュールで決まる。本論文の方式は、入力を両側に分ける。
 
 - **2026-11 · [Systolic Linear Attention: Co-Designing Tile-Grouped Gated Delta Attention for TPUs](2026-2611.06828-systolic-linear-attention-co-designing-tile-grouped-gated-delta-attentio.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -678,10 +698,6 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：✓ ・ リポジトリ内被引用：0  
   注意マスクの利用者向け仕様をオフラインコンパイラで区間表現へ変換し、端点の事前計算によりカーネル内の可視判定を軽くすることで、表現力と実行効率を両立させる注意実行基盤。
 
-- **2026-10 · [Cleave: Scaling Tensor Program Optimization via Decoupled Algebraic Search and Operator Scheduling](2026-2610.07742-cleave-scaling-tensor-program-optimization-via-decoupled-algebraic-searc.md)**  
-  実装：[✓](https://github.com/nyu-systems/cleave) ・ リポジトリ内被引用：0  
-  形状を記号化して代数変換の探索をスケジューリングから分離し、反復タイリングと水平融合で複数リダクションを含むグラフを自動で融合カーネル化するコンパイラ。手書き注意カーネル級の最適化を自動生成する。
-
 - **2026-10 · [Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement](2026-2612.02459-born-attention-is-linear-exact-sub-quadratic-attention-and-constant-stat.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   Born規則注意が密度行列特徴写像による有限カーネルと正確に一致することを示し、近似でない線形時間形式と定数状態デコードを実現した研究。100万トークンのデコードではFlashAttention-2比で19倍高速、状態は500倍小さい一方、ソフトマックスとの品質差は別途残る。
@@ -713,10 +729,6 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-09 · [Understanding LLM Quantization through Activation-Guided Compensation and Orthogonal Residuals](2026-2609.21450-understanding-llm-quantization-through-activation-guided-compensation-an.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   重みと活性値をともに4ビットへ縮小する学習後量子化では、特定の活性値チャネルに継続的に現れる大きな値が、量子化に使用する尺度を広げ、通常値に割り当てられる表現段階を粗くする。
-
-- **2026-09 · [Schedules Are Solvable Symbols: Tuning-Free Compilation of Tile Programs on Dataflow Architectures](2026-2609.29219-schedules-are-solvable-symbols-tuning-free-compilation-of-tile-programs-.md)**  
-  実装：[✓](https://github.com/ecolab-nus/loom) ・ リポジトリ内被引用：0  
-  タイル型SPMDプログラムのブロックサイズとパイプライン選択を記号のまま保持し、ハードウェア記述から導いた制約と遅延式をCP-SATで解いてコア間通信とコア内パイプラインを同時最適化するチューニング不要コンパイラで、Tenstorrent 2世代でベンダーライブラリTTNNと同等以上の性能をプロファイリングなしに達成した。
 
 - **2026-09 · [REVISE: Validity-Guided Recovery for Online Revisions in Agent Workflows](2026-2609.00643-revise-validity-guided-recovery-for-online-revisions-in-agent-workflows.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1181,7 +1193,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 ### 2年前（2025-01〜2025-12）
 
 - **2025-01 · [FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving](2025-2501.01005-flashinfer-attention-engine-serving.md)**  
-  実装：[✓](https://github.com/flashinfer-ai/flashinfer) ・ リポジトリ内被引用：294  
+  実装：[✓](https://github.com/flashinfer-ai/flashinfer) ・ リポジトリ内被引用：295  
   多様なKV配置と注意派生形をブロック疎形式と実行時コンパイルで統一し、可変系列長を固定CTAへ動的に負荷均衡しながらCUDAグラフ互換性も保つ、LLMサービング向け高性能注意エンジン。
 
 - **2025-03 · [POD-Attention: Unlocking Full Prefill-Decode Overlap for Faster LLM Inference](2025-pod-attention.md)**  
@@ -1189,7 +1201,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   プリフィルとデコードの注意を同一SMで並行実行するSM認識型GPUカーネルにより、注意計算を平均28%、サービング処理量を最大22%改善する。
 
 - **2025-10 · [KTransformers: Unleashing the Full Potential of CPU/GPU Hybrid Inference for MoE Models](2025-b4e11ada8105-ktransformers-unleashing-the-full-potential-of-cpu-gpu-hybrid-inference-.md)**  
-  実装：[✓](https://github.com/kvcache-ai/ktransformers) ・ リポジトリ内被引用：47  
+  実装：[✓](https://github.com/kvcache-ai/ktransformers) ・ リポジトリ内被引用：46  
   大規模な混合専門家モデルの多数の専門家重みをCPUメモリに常駐させ、注意機構などをGPUで処理する異種混成推論基盤。CPUの行列演算命令を算術強度に応じて使い分け、非同期の実行制御と専門家計算の遅延反映によってCPU・GPUの相互待ちを減らす。低同時実行の巨大モデルを主対象とし、評価した環境は二基の高性能XeonとA100またはRTX 4080である。
 
 - **2025-12 · [MPK: A Compiler and Runtime for Mega-Kernelizing Tensor Programs](2025-2512.22219-mirage-persistent-kernel-mega-kernel-runtime.md)**  
@@ -1197,7 +1209,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   演算子単位の多数カーネル起動をSM粒度の依存グラフへ分解し、単一常駐巨大カーネル内の分散スケジューラで演算・通信・タスク間パイプラインを重ね、vLLM/SGLang比で最大1.7倍の推論遅延改善を示す。
 
 - **2025-04 · [TileLang: A Composable Tiled Programming Model for AI Systems](2025-2504.17577-tilelang-a-composable-tiled-programming-model-for-ai-systems.md)**  
-  実装：[✓](https://github.com/tile-ai/tilelang) ・ リポジトリ内被引用：31  
+  実装：[✓](https://github.com/tile-ai/tilelang) ・ リポジトリ内被引用：32  
   GPUカーネルの「何を計算するか」をタイル単位のデータ流として書き、「どのスレッドがどの配置で、どの命令を使い、転送と計算をどう重ねるか」を別のスケジュール層へ分離する。高水準な記述を保ちながら、FlashAttention-3級の複雑なパイプラインまで表現・自動推論できることを狙う。
 
 - **2025-03 · [TileLink: Generating Efficient Compute-Communication Overlapping Kernels using Tile-Centric Primitives](2025-2503.20313-tilelink-generating-efficient-compute-communication-overlapping-kernels-using-tile-centric-primitives.md)**  
@@ -1264,6 +1276,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：[✓](https://github.com/MeshInfra/WaferLLM) ・ リポジトリ内被引用：6  
   ウェハスケールチップの85万コアと分散したオンチップメモリを使い切るため、ハードウェア特性をPLMRモデルとして定式化し、メッシュ向けの行列演算とシフト型KVキャッシュ管理を設計した初のウェハスケールLLM推論システム。A100上のSGLangと比べて推論全体が10〜20倍高速になった。
 
+- **2025-11 · [HipKittens: Fast and Furious AMD Kernels](2025-2511.08083-hipkittens-fast-and-furious-amd-kernels.md)**  
+  実装：[✓](https://github.com/HazyResearch/HipKittens) ・ リポジトリ内被引用：5  
+  HipKittens（HK）は、AMDのCDNA3およびCDNA4世代のGPU上で、行列積と注意計算を効率よく記述するためのC++組込み型の領域特化言語である。従来の高性能AMDカーネルは、AITERなどの手書きアセンブリに強く依存していた。HKはタイルという小行列単位の操作を開発者へ公開し、性能に効く低水準制御を再利用可能な部品へまとめる。
+
 - **2025-10 · [PT2-LLM: Post-Training Ternarization for Large Language Models](2025-2510.03267-pt2-llm-post-training-ternarization-for-large-language-models.md)**  
   実装：[✓](https://github.com/XIANGLONGYAN/PT2-LLM) ・ リポジトリ内被引用：5  
   大規模言語モデルの重みを三値 {-1,0,+1} に制限すると、通常の2-bit量子化より少ない情報量で保存できる。LLaMA-7Bを三値化した場合、モデルサイズはFP16の13.48GBから1.88GBへ減り、圧縮倍率は7.17倍、変換時間は32分と報告される。
@@ -1275,10 +1291,6 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2025-12 · [Dynamic Large Concept Models: Latent Reasoning in an Adaptive Semantic Space](2025-2512.24617-dynamic-large-concept-models-latent-reasoning-in-an-adaptive-semantic-sp.md)**  
   実装：✓ ・ リポジトリ内被引用：4  
   原著は平均4トークンを1概念へ圧縮するR=4の条件を中心に、通常の1.3B Transformerと、概念段に容量を再配分した2.3B DLCMを比較した。両者の推論浮動小数点演算量（FLOPs）を近づけた条件で、12種類のゼロショット課題の平均正解率は41.23%から43.92%へ2.69ポイント改善した。
-
-- **2025-11 · [HipKittens: Fast and Furious AMD Kernels](2025-2511.08083-hipkittens-fast-and-furious-amd-kernels.md)**  
-  実装：[✓](https://github.com/HazyResearch/HipKittens) ・ リポジトリ内被引用：4  
-  HipKittens（HK）は、AMDのCDNA3およびCDNA4世代のGPU上で、行列積と注意計算を効率よく記述するためのC++組込み型の領域特化言語である。従来の高性能AMDカーネルは、AITERなどの手書きアセンブリに強く依存していた。HKはタイルという小行列単位の操作を開発者へ公開し、性能に効く低水準制御を再利用可能な部品へまとめる。
 
 - **2025-09 · [CoSpaDi: Compressing LLMs via Calibration-Guided Sparse Dictionary Learning](2025-2509.22075-cospadi-compressing-llms-via-calibration-guided-sparse-dictionary-learni.md)**  
   実装：[✓](https://github.com/mts-ai/CoSpaDi) ・ リポジトリ内被引用：4  
@@ -1610,13 +1622,13 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：[✓](https://github.com/ScalingIntelligence/CATS) ・ リポジトリ内被引用：32  
   大規模言語モデルの多層パーセプトロン（MLP）では、活性値の小さい中間ニューロンも密行列積の対象となる。特にバッチが小さい自己回帰復号では、重みをGPUメモリから読む帯域が処理時間を制限しやすい。混合専門家（MoE）モデルは一部の専門家だけを選ぶが、通常のLlama2やMistralの密なGated-MLPにはそのような明示的な専門家選択器がない。
 
+- **2024-10 · [ThunderKittens: Simple, Fast, and Adorable AI Kernels](2024-2410.20399-thunderkittens-simple-fast-and-adorable-ai-kernels.md)**  
+  実装：[✓](https://github.com/HazyResearch/ThunderKittens) ・ リポジトリ内被引用：26  
+  各演算ごとに大量のCUDA制御コードを書く代わりに、タイル演算と「ロード・計算・保存・終了」の4段階を指定し、共有メモリの配置や同期の多くを共通部品に任せる。さらに、行列積の段数を1から4へ増やすと260→760 TFLOPS、L2再利用を意識したブロック順序では805対392 TFLOPSという差があり、性能改善の機構を個別に検証している。
+
 - **2024-11 · [XGrammar: Flexible and Efficient Structured Generation Engine for Large Language Models](2024-2411.15100-xgrammar-flexible-and-efficient-structured-generation-engine-for-large-l.md)**  
   実装：[✓](https://github.com/mlc-ai/xgrammar) ・ リポジトリ内被引用：25  
   構造化生成の文法チェックを高速化するため、語彙を事前検査できるトークンと実行時検査が必要なトークンに分け、前者はマスクをキャッシュし、後者は永続スタックで処理し、文法計算をGPU推論と重ねるエンジン。既存ライブラリより最大で100倍以上速く、サービング全体ではほぼゼロの追加コストになった。
-
-- **2024-10 · [ThunderKittens: Simple, Fast, and Adorable AI Kernels](2024-2410.20399-thunderkittens-simple-fast-and-adorable-ai-kernels.md)**  
-  実装：[✓](https://github.com/HazyResearch/ThunderKittens) ・ リポジトリ内被引用：25  
-  各演算ごとに大量のCUDA制御コードを書く代わりに、タイル演算と「ロード・計算・保存・終了」の4段階を指定し、共有メモリの配置や同期の多くを共通部品に任せる。さらに、行列積の段数を1から4へ増やすと260→760 TFLOPS、L2再利用を意識したブロック順序では805対392 TFLOPSという差があり、性能改善の機構を個別に検証している。
 
 - **2024-08 · [STBLLM: Breaking the 1-Bit Barrier with Structured Binary LLMs](2024-2408.01803-stbllm-breaking-the-1-bit-barrier-with-structured-binary-llms.md)**  
   実装：✓ ・ リポジトリ内被引用：20  
@@ -1753,7 +1765,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 ### 4年前（2023-01〜2023-12）
 
 - **2023-07 · [FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning](2023-2307.08691-flashattention-2.md)**  
-  実装：[✓](https://github.com/Dao-AILab/flash-attention) ・ リポジトリ内被引用：754  
+  実装：[✓](https://github.com/Dao-AILab/flash-attention) ・ リポジトリ内被引用：753  
   初代FlashAttentionのオンライン・ソフトマックスとタイル分割を保ちつつ、行列積以外の演算とブロック・ワープ間の仕事分割を再設計し、A100で理論演算性能の最大73%と初代比約2倍の高速化を達成する。
 
 - **2023-10 · [Deja Vu: Contextual Sparsity for Efficient LLMs at Inference Time](2023-2310.17157-deja-vu-contextual-sparsity-for-efficient-llms-at-inference-time.md)**  
@@ -1803,7 +1815,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 ### 5年前（2022-01〜2022-12）
 
 - **2022-05 · [FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness](2022-2205.14135-flashattention.md)**  
-  実装：[✓](https://github.com/HazyResearch/flash-attention) ・ リポジトリ内被引用：1064  
+  実装：[✓](https://github.com/HazyResearch/flash-attention) ・ リポジトリ内被引用：1061  
   タイル化、オンラインsoftmax、逆伝播時再計算により二次元注意行列の高帯域メモリ往復を避ける厳密注意カーネル。
 
 - **2022-06 · [LUT-GEMM: Quantized Matrix Multiplication based on LUTs for Efficient Inference in Large-Scale Generative Language Models](2022-2206.09557-lut-gemm-quantized-matrix-multiplication-based-on-luts-for-efficient-inf.md)**  
@@ -1853,7 +1865,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 ### 8年前（2019-01〜2019-12）
 
 - **2019-06 · [Triton: An Intermediate Language and Compiler for Tiled Neural Network Computations](2019-triton-an-intermediate-language-and-compiler-for-tiled-neural-network-computations.md)**  
-  実装：[✓](https://github.com/triton-lang/triton) ・ リポジトリ内被引用：269  
+  実装：[✓](https://github.com/triton-lang/triton) ・ リポジトリ内被引用：268  
   深層学習の演算を高速なGPUカーネルにするには、数式を記述するだけでは足りない。入力配列のどの部分をまとめて読み出し、何回再利用し、どのスレッドに配り、いつ共有メモリへ移すかによって性能が大きく変わる。既存のcuBLASやcuDNNが対象とする標準演算なら高性能な実装を利用できるが、新しい行列演算や不規則な参照を伴う演算では、そのまま使えない。
 
 - **2019-10 · [Structured Pruning of Large Language Models](2019-1910.04732-structured-pruning-of-large-language-models.md)**  

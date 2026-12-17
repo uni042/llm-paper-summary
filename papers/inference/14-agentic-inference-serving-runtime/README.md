@@ -62,7 +62,7 @@
   前段エージェントのデコードKVを後段プリフィルへ渡し、位置補正と中間層・重要トークンだけの疎な再計算で80%以上を再利用し、TTFTを最大4.7倍短縮する。
 
 - **2026-05 · [Leyline: KV Cache Directives for Agentic Inference](2026-2606.01065-leyline-kv-cache-directives-for-agentic-inference.md)**  
-  実装：✓ ・ リポジトリ内被引用：9  
+  実装：✓ ・ リポジトリ内被引用：10  
   従来のKVキャッシュ管理は、プロンプト到着後は末尾へトークンが追加され続けるチャット型負荷を暗黙に前提とする。そのため完全一致する接頭辞を再利用する接頭辞キャッシュや、古いKVを前から追い出す方式が成立する。
 
 - **2026-04 · [KAIROS: Stateful, Context-Aware Power-Efficient Agentic Inference Serving](2026-2604.16682-kairos-stateful-context-aware-power-efficient-agentic-inference-serving.md)**  
@@ -261,7 +261,7 @@
 
 - **2026-12 · [Recovering Tool Caches from Mutable Contexts via Projection Steering](2026-2612.25827-recovering-tool-caches-from-mutable-contexts-via-projection-steering.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
-  隠れ状態への射影操舵で脱文脈化・再文脈化を行いスパースリプレイで KV と線形注意再帰状態を再構築する Reprise により、エージェント評価で完全再計算比 1.66% 以内の精度のまま既存 PIC 比タイムアウト最大 47.17% 減・再文脈化 1.46 倍高速化を達成した。
+  長時間動くエージェントは、ツール呼び出しを何十回も繰り返して課題を解く。軌跡が長くなると文脈圧縮が入り、要約に置き換えられた履歴の後ろへ、以前と同じツール応答が別のプリフィックス・別の位置で再び現れる。
 
 - **2026-12 · [Premix: Towards Optimal Caching for Hybrid LLM Serving](2026-2612.17776-premix-towards-optimal-caching-for-hybrid-llm-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

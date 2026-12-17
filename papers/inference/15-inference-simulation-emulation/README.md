@@ -164,6 +164,10 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
   実装：✓ ・ リポジトリ内被引用：1  
   MI300Xの実カーネルトレースからワークグループ間の共有を全共有・部分共有・専有へ分類し、NUMA配置の遅延影響がデコードで最大1.79倍、計算律速なプリフィルでは1.09倍にとどまることと、類型ごとに対策が違うことを示した分析研究。
 
+- **2026-06 · [LASER: Load-Aware Serving with Early-Exit for Reasoning LLMs at the Edge](2026-2606.31580-laser-load-aware-serving-with-early-exit-for-reasoning-llms-at-the-edge.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  推論モデルの早期終了を固定しきい値から負荷連動へ変え、難易度と負荷で推論予算の上限も割り当てることで、平均遅延を17から38パーセント減らし期限内完了率を3から6ポイント上げた（正解率は平均約1ポイント低下）。
+
 - **2026-05 · [Dooly: Configuration-Agnostic, Redundancy-Aware Profiling for LLM Inference Simulation](2026-2605.07985-dooly-configuration-agnostic-redundancy-aware-profiling-for-llm-inferenc.md)**  
   実装：[✓](https://github.com/dooly-project) ・ リポジトリ内被引用：1  
   しかし従来方式は演算の種類や呼び出し引数を特定のモデル・エンジン向けに手作業で定義し、異なるモデルでも同じ演算を繰り返し測定する。
@@ -393,10 +397,6 @@ LLM推論・サービング基盤を実GPU実行の代わりに離散事象、�
 - **2026-07 · [A Motion-Aware Vector Quantization Framework with Centroid Reuse for Efficient VLA Inference](2026-2607.24148-a-motion-aware-vector-quantization-framework-with-centroid-reuse-for-eff.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   動作の大きさでベクトル量子化の精度を切り替え、重心の重複を列内の入力集約と列間の結果再利用で演算削減に変える協調設計により、成功率の低下を平均2.5%に抑えて重み取得を79.4%減らし、A100比6.5倍の高速化を示した。
-
-- **2026-06 · [LASER: Load-Aware Serving with Early-Exit for Reasoning LLMs at the Edge](2026-2606.31580-laser-load-aware-serving-with-early-exit-for-reasoning-llms-at-the-edge.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  推論モデルの早期終了を固定しきい値から負荷連動へ変え、難易度と負荷で推論予算の上限も割り当てることで、平均遅延を17から38パーセント減らし期限内完了率を3から6ポイント上げた（正解率は平均約1ポイント低下）。
 
 - **2026-06 · [Adaptive Task Scheduling for Edge Large Language Models Based on Multi-Source Sensing Context](2026-bf075b269301-adaptive-task-scheduling-for-edge-large-language-models-based-on-multi-s.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

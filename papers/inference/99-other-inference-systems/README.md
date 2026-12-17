@@ -3,7 +3,7 @@
 推論効率化を主目的とするが、現時点では他の系統へ自然に入らず、**独立系統を作るほど同種研究がまだ集まっていない手法**を置く。ここに論文が増えて共通した問題設定・主要技術・評価軸が見えてきた場合は、新しい系統へ分割する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（922本）
+## 自動生成の論文一覧（923本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/99-other-inference-systems/)
 
@@ -143,6 +143,10 @@
 - **2026-08 · [OpRAG: A Resource-Deterministic Runtime for GPU-Backed Multi-Stage RAG Workflows](2026-2608.08340-oprag-resource-deterministic-rag-runtime.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   RAG各段階を資源・通信付き演算子へ変換し、ゼロコピー通信とCPU/GPU重畳で復号外のオーケストレーション律速を削減する。
+
+- **2026-08 · [Maia 200: A Software Defined Dataflow System for Large-scale AI Acceleration](2026-2608.24664-maia-200-a-software-defined-dataflow-system-for-large-scale-ai-accelerat.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  Maia 200はTSMC 3nmで製造した1400億超のトランジスタを持つSoCで、750Wの熱設計電力（TDP）の下、FP4で10,145 TFLOP/s、FP8で5,072 TFLOP/s、HBM3e帯域7 TiB/sを公称する。
 
 - **2026-07 · [Constrained Decoding for Diffusion Language Models via Efficient Inference over Finite Automata](2026-2607.07026-constrained-decoding-for-diffusion-language-models-via-efficient-inferen.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
@@ -303,10 +307,6 @@
 - **2026-08 · [TurboBus: Pooling PCIe Bandwidth for LLM Workloads via Scale-Up Fabrics](2026-2fe550669a96-turbobus-pooling-pcie-bandwidth-for-llm-workloads-via-scale-up-fabrics.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   GPU間高速ファブリックを中継路として他GPUの空きPCIeリンクを借用し、モデル読込の初回トークン待ち時間を最大40%削減、鍵値退避推論を最大1.6倍高速化する。
-
-- **2026-08 · [Maia 200: A Software Defined Dataflow System for Large-scale AI Acceleration](2026-2608.24664-maia-200-a-software-defined-dataflow-system-for-large-scale-ai-accelerat.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  Maia 200はTSMC 3nmで製造した1400億超のトランジスタを持つSoCで、750Wの熱設計電力（TDP）の下、FP4で10,145 TFLOP/s、FP8で5,072 TFLOP/s、HBM3e帯域7 TiB/sを公称する。
 
 - **2026-08 · [Learning What to Remember: Test-Time Training via Context Distillation](2026-2608.01672-learning-what-to-remember-test-time-training-via-context-distillation.md)**  
   実装：[✓](https://github.com/dangxingyu/ttcd) ・ リポジトリ内被引用：1  
@@ -548,10 +548,6 @@
   実装：[✓](https://github.com/SAP/sprint) ・ リポジトリ内被引用：1  
   差分プライバシー付き微調整と秘密計算推論を、MPCの近似を微調整へ織り込む設計、固定型LoRA、平文パラメータの活用、安定な非線形近似で統合し、精度差1ポイント未満で先行方式より最大1.6倍速い秘匿推論方式SPRINT。
 
-- **2026-01 · [SecMoE: Communication-Efficient Secure MoE Inference via Select-Then-Compute](2026-2601.06790-secmoe-communication-efficient-secure-moe-inference-via-select-then-comp.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  専門家の重みを暗号化された選択で1つだけ取り出してから計算することで、選択結果をサーバへ漏らさずに疎性を保ち、秘密保持推論の通信を最大約29.8倍減らした安全な専門家混合推論の研究。
-
 - **2026-01 · [Hardware-Oriented Approximations of Softmax and RMSNorm for Efficient Transformer Inference](2026-c8419d53bf29-hardware-oriented-approximations-of-softmax-and-rmsnorm-for-efficient-tr.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   ソフトマックスとRMSNormの非線形演算を、範囲削減付き二分参照表と先行一検出による逆平方根分解で固定小数点近似し、FPGA上でDSPほぼゼロ・パープレキシティ劣化0.026に収めた研究。
@@ -573,6 +569,10 @@
 - **2026-12 · [Toward an Adaptive Optimizer for Generative Inference with Large Language Models](2026-2612.05420-toward-an-adaptive-optimizer-for-generative-inference-with-large-languag.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   LLM推論の最適化選択を人手の静的設定から外すため、トークン列・KV状態・モデル束縛の論理状態と論理制約で生成を表し、コストモデルで物理プランを選び、状態変化に応じて物理・論理の再計画を行う適応型最適化器のビジョンを提示し、H100とA100の2つのケーススタディで物理実現間の最大1.9倍のスループット差と配置予測の有効性を示した。
+
+- **2026-12 · [TideCache: Training-free KV Caching for Insertion-Deletion Editing in Diffusion Language Models](2026-2612.26137-tidecache-training-free-kv-caching-for-insertion-deletion-editing-in-dif.md)**  
+  実装：[✓](https://github.com/mmjinn/TideCache) ・ リポジトリ内被引用：0  
+  問題は、生成途中で長さ自体を変える可変長型である。本論文の方式は、キャッシュの陳腐化を2種類に分ける。
 
 - **2026-12 · [Scale-Weighted Lloyd-Max Activation Codebooks for Low-Bit LLM Quantization](2026-2612.18502-scale-weighted-lloyd-max-activation-codebooks-for-low-bit-llm-quantizati.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1830,6 +1830,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   複数の重みを一つのモデルへ統合するモデル結合（モデル merging）は、複数モデルを同時常駐させずに能力をまとめる方法だが、どの結合演算子を使うか、どのチェックポイントを選ぶか、どの順番で結合するかによって結果が大きく変わる。
 
+- **2026-01 · [SecMoE: Communication-Efficient Secure MoE Inference via Select-Then-Compute](2026-2601.06790-secmoe-communication-efficient-secure-moe-inference-via-select-then-comp.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  専門家の重みを暗号化された選択で1つだけ取り出してから計算することで、選択結果をサーバへ漏らさずに疎性を保ち、秘密保持推論の通信を最大約29.8倍減らした安全な専門家混合推論の研究。
+
 - **2026-01 · [Scalable Generative Game Engine: Breaking the Resolution Wall via Hardware-Algorithm Co-Design](2026-2602.00608-scalable-generative-game-engine-breaking-the-resolution-wall-via-hardwar.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   世界モデルとデコーダの律速の違いに合わせてアクセラレータ配分・演算子融合・潜在外挿を設計し、生成ゲームの解像度を720かける480へ引き上げて毎秒26.4フレームを達成する協調設計。
@@ -1921,11 +1925,11 @@
 ### 2年前（2025-01〜2025-12）
 
 - **2025-08 · [Dream 7B: Diffusion Large Language Models](2025-2508.15487-dream-7b-diffusion-large-language-models.md)**  
-  実装：[✓](https://github.com/DreamLM/Dream) ・ リポジトリ内被引用：180  
+  実装：[✓](https://github.com/DreamLM/Dream) ・ リポジトリ内被引用：181  
   自己回帰モデルから初期化した70億拡散言語モデルで、系列全体の反復復元により計画課題と任意順生成を強化し、推論反復数で品質と速度を調整する。
 
 - **2025-03 · [Block Diffusion: Interpolating Between Autoregressive and Diffusion Language Models](2025-2503.09573-block-diffusion-interpolating-between-autoregressive-and-diffusion-langu.md)**  
-  実装：[✓](https://github.com/kuleshov-group/bd3lms) ・ リポジトリ内被引用：147  
+  実装：[✓](https://github.com/kuleshov-group/bd3lms) ・ リポジトリ内被引用：146  
   マスク率をデータに応じて区間制限する学習方式と、清浄系列・雑音系列を特殊注意で同時処理する実装を導入した。
 
 - **2025-03 · [L1: Controlling How Long A Reasoning Model Thinks With Reinforcement Learning](2025-2503.04697-l1-controlling-how-long-a-reasoning-model-thinks-with-reinforcement-lear.md)**  
@@ -2416,10 +2420,6 @@
   実装：[✓](https://github.com/THUNLP/cost-optimal-gqa) ・ リポジトリ内被引用：1  
   Grouped-Query 注意機構（GQA）は複数のquery headでKey/Valueを共有し、通常のMulti-Head 注意機構（MHA）よりKVキャッシュ容量と読み出し量を抑える。
 
-- **2025-02 · [SHAFT: Secure, Handy, Accurate and Fast Transformer Inference](2025-14a507fe2936-shaft-secure-handy-accurate-and-fast-transformer-inference.md)**  
-  実装：[✓](https://github.com/andeskyl/SHAFT) ・ リポジトリ内被引用：1  
-  入力クリッピング付き常微分方程式による定数ラウンドのソフトマックスと、フーリエ級数近似のGELUで、秘密分散型のTransformer秘密推論を速く正確にし、Hugging Faceからそのまま持ち込めるようにした枠組みSHAFT。
-
 - **2025-02 · [M2R2: Mixture of Multi-Rate Residuals for Efficient Transformer Inference](2025-2502.02040-m2r2-mixture-of-multi-rate-residuals-for-efficient-transformer-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   M2R2は、言語モデルの中間残差表現が最終層の残差表現へどれだけ早く近づくかを、追加の軽量な計算経路で制御する方式である。
@@ -2900,6 +2900,10 @@
   実装：[✓](https://github.com/CognitiveKernel/SLA) ・ リポジトリ内被引用：0  
   方策モデル自身にトークン単位の自己報酬を持たせるReward Transformerと、先読みトークンを再利用するバランス木探索SLAで、外部報酬モデルなしの先読みデコードをストリーミング可能にし、凍結したLlama-3-8Bで貪欲デコードに対する勝率79.7パーセントを得た。
 
+- **2025-02 · [SHAFT: Secure, Handy, Accurate and Fast Transformer Inference](2025-14a507fe2936-shaft-secure-handy-accurate-and-fast-transformer-inference.md)**  
+  実装：[✓](https://github.com/andeskyl/SHAFT) ・ リポジトリ内被引用：0  
+  入力クリッピング付き常微分方程式による定数ラウンドのソフトマックスと、フーリエ級数近似のGELUで、秘密分散型のTransformer秘密推論を速く正確にし、Hugging Faceからそのまま持ち込めるようにした枠組みSHAFT。
+
 - **2025-02 · [Online Pseudo-average Shifting Attention (PASA) for Robust Low-precision LLM Inference: Algorithms and Numerical Analysis](2025-2503.01873-online-pseudo-average-shifting-attention-pasa-for-robust-low-precision-l.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   キーの擬似平均を行列積で引くオンライン処理と最大値の補正で、フラッシュアテンション全体を半精度化しても桁あふれしないようにする数値安定化手法。実モデルで注意スコアの値域を半精度の範囲へ戻した。
@@ -2951,7 +2955,7 @@
   混合専門家（Mixture-of-Experts; MoE）は総パラメータを増やしながら、各トークンで一部専門家だけを実行することで、密 モデルより計算量を抑えられる。
 
 - **2024-02 · [Massive Activations in Large Language Models](2024-2402.17762-massive-activations-in-large-language-models.md)**  
-  実装：[✓](https://github.com/locuslab/massive-activations) ・ リポジトリ内被引用：84  
+  実装：[✓](https://github.com/locuslab/massive-activations) ・ リポジトリ内被引用：83  
   著者らは入力を変えたときの値の変動と、推論中に値を直接置換する介入実験から、巨大活性値が単なる数値的不安定さではなく、自己注意（self-注意機構）へ一定の加算成分を供給する暗黙のバイアス（implicit bias）として働くと結論付ける。
 
 - **2024-12 · [Token-Budget-Aware LLM Reasoning](2024-2412.18547-token-budget-aware-llm-reasoning.md)**  
@@ -3717,6 +3721,6 @@
 ### 10年前（2017-01〜2017-12）
 
 - **2017-01 · [Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer](2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md)**  
-  実装：✓ ・ リポジトリ内被引用：429  
+  実装：✓ ・ リポジトリ内被引用：428  
   本論文は、ニューラルネットワークの総パラメータ数を増やすと各入力での計算量も増えるという密なモデルの制約を、入力ごとに一部の専門家だけを実行する条件付き計算によって緩和した基礎研究である。モデルの総容量を大きくしても、活性化する専門家数を固定すれば入力一件あたりの専門家演算量はほぼ一定にできる。ただし専門家を増やすだけでは高速にならない。
 <!-- survey:auto:end -->

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "83575b927d67d5338077128f4742ea943ec3b77f",
+  "base_commit": "50cd6dd4f2e15d0b074cfdd6b12726cc2011ef8a",
   "last_full_scan_at": "2026-12-11T04:16:13+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -2702,6 +2702,7 @@
     "2026-2611.40668-activation-aware-balancing-of-fused-cpu-and-gpu-expert-execution-for-off.json",
     "2026-2611.40808-cascade-cost-aware-chbm-array-accelerator-for-llm-decoding.json",
     "2026-2611.41045-adaptshift-reducing-gpu-energy-in-llm-serving-under-changing-loads-and-variable-clock-transition-delays.json",
+    "2026-2611.41077-teal-verifiable-kernel-compilation-through-instruction-centric-lifting.json",
     "2026-2611.41127-indexserve-disaggregating-the-indexer-as-a-service-for-efficient-sparse-attention-llm-serving.json",
     "2026-2611.41720-fast-to-start-slow-to-finish-revisiting-position-independent-caching-for-reasoning-models.json",
     "2026-2611.41777-from-overhead-to-memory-consolidating-visual-evidence-into-timestamps-for-temporal-aware-token-compression-in-streaming-video-llms.json",
@@ -2898,18 +2899,33 @@
     "2026-2612.24831-spillkv-unbounded-context-hybrid-llms-with-o1-gpu-memory.json",
     "2026-2612.25078-serveroofline-estimating-llm-serving-latency-near-and-beyond-the-training-data.json",
     "2026-2612.25280-zero-entropy-speculative-decoding.json",
+    "2026-2612.25365-exploring-hardware-support-for-ternary-llms-in-cpus.json",
+    "2026-2612.25546-joint-routing-and-reasoning-budget-optimization-for-heterogeneous-llm-services.json",
+    "2026-2612.25579-safeserve-securing-llm-agents-via-introspective-serving.json",
     "2026-2612.25731-o-moe-oblivious-mixture-of-experts-in-confidential-llm-inference.json",
     "2026-2612.25827-recovering-tool-caches-from-mutable-contexts-via-projection-steering.json",
     "2026-2612.25909-dspruce-shortlist-restricted-serial-correction-for-parallel-block-specul.json",
+    "2026-2612.25909-dspruce-shortlist-restricted-serial-correction-for-parallel-block-speculative-decoding.json",
     "2026-2612.25912-retroinferv2-a-faster-and-more-accurate-sparse-attention-engine-via-seco.json",
+    "2026-2612.25912-retroinferv2-a-faster-and-more-accurate-sparse-attention-engine-via-second-order-estimation-and-gpu-centric-fused-execution.json",
     "2026-2612.26034-retree-reusing-target-scored-branches-for-training-free-speculative-deco.json",
+    "2026-2612.26034-retree-reusing-target-scored-branches-for-training-free-speculative-decoding-to-accelerate-llm-inference.json",
+    "2026-2612.26085-evodp-capacity-and-prefix-aware-decode-rank-scheduling-for-disaggregated-llm-serving.json",
     "2026-2612.26085-evodp-capacity-and-prefix-aware-decode-rank-scheduling-for-disaggregated.json",
     "2026-2612.26123-hybrid-inference-serving-llms-on-local-gpus-with-slo-aware-remote-offloa.json",
+    "2026-2612.26123-hybrid-inference-serving-llms-on-local-gpus-with-slo-aware-remote-offloading.json",
+    "2026-2612.26137-tidecache-training-free-kv-caching-for-insertion-deletion-editing-in-diffusion-language-models.json",
     "2026-2612.26162-ocyroe-learning-and-verifying-draft-trees-for-long-horizon-speculative-d.json",
+    "2026-2612.26162-ocyroe-learning-and-verifying-draft-trees-for-long-horizon-speculative-decoding.json",
     "2026-2612.26201-a-roofline-analysis-of-communication-in-distributed-llm-inference.json",
     "2026-2612.26350-loopflash-multi-token-self-drafting-and-history-reuse-for-looped-languag.json",
+    "2026-2612.26350-loopflash-multi-token-self-drafting-and-history-reuse-for-looped-language-models.json",
+    "2026-2612.26372-online-context-distillation-learning-from-a-single-forward-pass.json",
     "2026-2612.26528-sinkloop-aligned-shallow-prefill-kv-reuse-for-long-context-recurrent-dep.json",
+    "2026-2612.26528-sinkloop-aligned-shallow-prefill-kv-reuse-for-long-context-recurrent-depth-language-models.json",
     "2026-2612.26609-pd-next-reconciling-prefill-and-decode-for-high-goodput-sparse-attention.json",
+    "2026-2612.26609-pd-next-reconciling-prefill-and-decode-sparse-attention-moe-serving.json",
+    "2026-2612.26615-beyond-kv-isolation-cross-tenant-leakage-from-shared-speculative-corpora-in-llm-serving.json",
     "2026-2612.26616-cp-kv-sharding-breaking-the-kv-capacity-wall-in-context-parallelism-for.json",
     "2026-2612.26652-the-calibration-forward-is-part-of-the-artifact-build-nondeterminism-and.json",
     "2026-2612.26952-not-all-dot-products-are-equal-the-hidden-mma-arithmetic-design-space-dr.json",
@@ -66932,8 +66948,8 @@
     },
     "arXiv:2612.25912": {
       "order": [
-        "2026-12-17T17:43:29+00:00",
-        "2026-2612.25912-retroinferv2-a-faster-and-more-accurate-sparse-attention-engine-via-seco.json"
+        "2026-12-17T23:02:14+00:00",
+        "2026-2612.25912-retroinferv2-a-faster-and-more-accurate-sparse-attention-engine-via-second-order-estimation-and-gpu-centric-fused-execution.json"
       ],
       "status": "imported",
       "result": null,
@@ -66941,8 +66957,8 @@
     },
     "arXiv:2612.26085": {
       "order": [
-        "2026-12-17T17:43:31+00:00",
-        "2026-2612.26085-evodp-capacity-and-prefix-aware-decode-rank-scheduling-for-disaggregated.json"
+        "2026-12-17T23:02:28+00:00",
+        "2026-2612.26085-evodp-capacity-and-prefix-aware-decode-rank-scheduling-for-disaggregated-llm-serving.json"
       ],
       "status": "imported",
       "result": null,
@@ -66959,8 +66975,8 @@
     },
     "arXiv:2612.26162": {
       "order": [
-        "2026-12-17T17:43:35+00:00",
-        "2026-2612.26162-ocyroe-learning-and-verifying-draft-trees-for-long-horizon-speculative-d.json"
+        "2026-12-17T23:02:45+00:00",
+        "2026-2612.26162-ocyroe-learning-and-verifying-draft-trees-for-long-horizon-speculative-decoding.json"
       ],
       "status": "imported",
       "result": null,
@@ -66977,8 +66993,8 @@
     },
     "arXiv:2612.26528": {
       "order": [
-        "2026-12-17T17:43:38+00:00",
-        "2026-2612.26528-sinkloop-aligned-shallow-prefill-kv-reuse-for-long-context-recurrent-dep.json"
+        "2026-12-17T23:03:10+00:00",
+        "2026-2612.26528-sinkloop-aligned-shallow-prefill-kv-reuse-for-long-context-recurrent-depth-language-models.json"
       ],
       "status": "imported",
       "result": null,
@@ -66986,10 +67002,10 @@
     },
     "arXiv:2612.26609": {
       "order": [
-        "2026-12-17T17:43:40+00:00",
-        "2026-2612.26609-pd-next-reconciling-prefill-and-decode-for-high-goodput-sparse-attention.json"
+        "2026-12-17T23:03:17+00:00",
+        "2026-2612.26609-pd-next-reconciling-prefill-and-decode-sparse-attention-moe-serving.json"
       ],
-      "status": "imported",
+      "status": "already_represented",
       "result": null,
       "return_count": 0
     },
@@ -67040,8 +67056,8 @@
     },
     "arXiv:2612.26350": {
       "order": [
-        "2026-12-17T17:52:56+00:00",
-        "2026-2612.26350-loopflash-multi-token-self-drafting-and-history-reuse-for-looped-languag.json"
+        "2026-12-17T23:02:59+00:00",
+        "2026-2612.26350-loopflash-multi-token-self-drafting-and-history-reuse-for-looped-language-models.json"
       ],
       "status": "imported",
       "result": null,
@@ -67060,6 +67076,96 @@
       "order": [
         "2026-12-17T17:53:02+00:00",
         "2026-2612.26952-not-all-dot-products-are-equal-the-hidden-mma-arithmetic-design-space-dr.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2611.41077": {
+      "order": [
+        "2026-12-17T23:01:27+00:00",
+        "2026-2611.41077-teal-verifiable-kernel-compilation-through-instruction-centric-lifting.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.25365": {
+      "order": [
+        "2026-12-17T23:01:38+00:00",
+        "2026-2612.25365-exploring-hardware-support-for-ternary-llms-in-cpus.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.25546": {
+      "order": [
+        "2026-12-17T23:01:42+00:00",
+        "2026-2612.25546-joint-routing-and-reasoning-budget-optimization-for-heterogeneous-llm-services.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.25579": {
+      "order": [
+        "2026-12-17T23:01:45+00:00",
+        "2026-2612.25579-safeserve-securing-llm-agents-via-introspective-serving.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arxiv:2612.25909": {
+      "order": [
+        "2026-12-17T23:02:07+00:00",
+        "2026-2612.25909-dspruce-shortlist-restricted-serial-correction-for-parallel-block-speculative-decoding.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arxiv:2612.26034": {
+      "order": [
+        "2026-12-17T23:02:21+00:00",
+        "2026-2612.26034-retree-reusing-target-scored-branches-for-training-free-speculative-decoding-to-accelerate-llm-inference.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arxiv:2612.26123": {
+      "order": [
+        "2026-12-17T23:02:35+00:00",
+        "2026-2612.26123-hybrid-inference-serving-llms-on-local-gpus-with-slo-aware-remote-offloading.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.26137": {
+      "order": [
+        "2026-12-17T23:02:38+00:00",
+        "2026-2612.26137-tidecache-training-free-kv-caching-for-insertion-deletion-editing-in-diffusion-language-models.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.26372": {
+      "order": [
+        "2026-12-17T23:03:03+00:00",
+        "2026-2612.26372-online-context-distillation-learning-from-a-single-forward-pass.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.26615": {
+      "order": [
+        "2026-12-17T23:03:20+00:00",
+        "2026-2612.26615-beyond-kv-isolation-cross-tenant-leakage-from-shared-speculative-corpora-in-llm-serving.json"
       ],
       "status": "imported",
       "result": null,
@@ -84369,17 +84475,21 @@
     ],
     "arxiv:2612.25912": [
       "papers/inference/13-sparse-attention/2026-2612.25912-retroinferv2-a-faster-and-more-accurate-sparse-attention-engine-via-seco.md",
+      "papers/inference/13-sparse-attention/2026-2612.25912-retroinferv2-a-faster-and-more-accurate-sparse-attention-engine-via-seco.md",
       "papers/inference/13-sparse-attention/2026-2612.25912-retroinferv2-a-faster-and-more-accurate-sparse-attention-engine-via-seco.md"
     ],
     "arxiv:2612.26085": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.26085-evodp-capacity-and-prefix-aware-decode-rank-scheduling-for-disaggregated.md",
       "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.26085-evodp-capacity-and-prefix-aware-decode-rank-scheduling-for-disaggregated.md",
       "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.26085-evodp-capacity-and-prefix-aware-decode-rank-scheduling-for-disaggregated.md"
     ],
     "arxiv:2612.26123": [
       "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.26123-hybrid-inference-serving-llms-on-local-gpus-with-slo-aware-remote-offloa.md",
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.26123-hybrid-inference-serving-llms-on-local-gpus-with-slo-aware-remote-offloa.md",
       "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.26123-hybrid-inference-serving-llms-on-local-gpus-with-slo-aware-remote-offloa.md"
     ],
     "arxiv:2612.26162": [
+      "papers/inference/05-speculative-decoding-moe/2026-2612.26162-ocyroe-learning-and-verifying-draft-trees-for-long-horizon-speculative-d.md",
       "papers/inference/05-speculative-decoding-moe/2026-2612.26162-ocyroe-learning-and-verifying-draft-trees-for-long-horizon-speculative-d.md",
       "papers/inference/05-speculative-decoding-moe/2026-2612.26162-ocyroe-learning-and-verifying-draft-trees-for-long-horizon-speculative-d.md"
     ],
@@ -84388,6 +84498,7 @@
       "papers/inference/12-moe-parallelism-communication/2026-2612.26201-a-roofline-analysis-of-communication-in-distributed-llm-inference.md"
     ],
     "arxiv:2612.26528": [
+      "papers/inference/20-linear-recurrent-language-models/2026-2612.26528-sinkloop-aligned-shallow-prefill-kv-reuse-for-long-context-recurrent-dep.md",
       "papers/inference/20-linear-recurrent-language-models/2026-2612.26528-sinkloop-aligned-shallow-prefill-kv-reuse-for-long-context-recurrent-dep.md",
       "papers/inference/20-linear-recurrent-language-models/2026-2612.26528-sinkloop-aligned-shallow-prefill-kv-reuse-for-long-context-recurrent-dep.md"
     ],
@@ -84409,13 +84520,16 @@
     ],
     "arxiv:2612.25909": [
       "papers/inference/05-speculative-decoding-moe/2026-2612.25909-dspruce-shortlist-restricted-serial-correction-for-parallel-block-specul.md",
+      "papers/inference/05-speculative-decoding-moe/2026-2612.25909-dspruce-shortlist-restricted-serial-correction-for-parallel-block-specul.md",
       "papers/inference/05-speculative-decoding-moe/2026-2612.25909-dspruce-shortlist-restricted-serial-correction-for-parallel-block-specul.md"
     ],
     "arxiv:2612.26034": [
       "papers/inference/05-speculative-decoding-moe/2026-2612.26034-retree-reusing-target-scored-branches-for-training-free-speculative-deco.md",
+      "papers/inference/05-speculative-decoding-moe/2026-2612.26034-retree-reusing-target-scored-branches-for-training-free-speculative-deco.md",
       "papers/inference/05-speculative-decoding-moe/2026-2612.26034-retree-reusing-target-scored-branches-for-training-free-speculative-deco.md"
     ],
     "arxiv:2612.26350": [
+      "papers/inference/05-speculative-decoding-moe/2026-2612.26350-loopflash-multi-token-self-drafting-and-history-reuse-for-looped-languag.md",
       "papers/inference/05-speculative-decoding-moe/2026-2612.26350-loopflash-multi-token-self-drafting-and-history-reuse-for-looped-languag.md",
       "papers/inference/05-speculative-decoding-moe/2026-2612.26350-loopflash-multi-token-self-drafting-and-history-reuse-for-looped-languag.md"
     ],
@@ -84426,6 +84540,27 @@
     "arxiv:2612.26952": [
       "papers/inference/15-inference-simulation-emulation/2026-2612.26952-not-all-dot-products-are-equal-the-hidden-mma-arithmetic-design-space-dr.md",
       "papers/inference/15-inference-simulation-emulation/2026-2612.26952-not-all-dot-products-are-equal-the-hidden-mma-arithmetic-design-space-dr.md"
+    ],
+    "arxiv:2611.41077": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2611.41077-teal-verifiable-kernel-compilation-through-instruction-centric-lifting.md"
+    ],
+    "arxiv:2612.25365": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2612.25365-exploring-hardware-support-for-ternary-llms-in-cpus.md"
+    ],
+    "arxiv:2612.25546": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.25546-joint-routing-and-reasoning-budget-optimization-for-heterogeneous-llm-se.md"
+    ],
+    "arxiv:2612.25579": [
+      "papers/inference/09-kernel-runtime-compilation/2026-2612.25579-safeserve-securing-llm-agents-via-introspective-serving.md"
+    ],
+    "arxiv:2612.26137": [
+      "papers/inference/99-other-inference-systems/2026-2612.26137-tidecache-training-free-kv-caching-for-insertion-deletion-editing-in-dif.md"
+    ],
+    "arxiv:2612.26372": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.26372-online-context-distillation-learning-from-a-single-forward-pass.md"
+    ],
+    "arxiv:2612.26615": [
+      "papers/inference/05-speculative-decoding-moe/2026-2612.26615-beyond-kv-isolation-cross-tenant-leakage-from-shared-speculative-corpora.md"
     ]
   }
 }

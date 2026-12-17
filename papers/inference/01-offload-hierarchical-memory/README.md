@@ -236,7 +236,7 @@ GPUメモリに収まらないLLMを動かすため、主に**model weightやMoE
 
 - **2026-12 · [O-MoE: Oblivious Mixture-of-Experts in Confidential LLM Inference](2026-2612.25731-o-moe-oblivious-mixture-of-experts-in-confidential-llm-inference.md)**  
   実装：[✓](https://github.com/yuchengxj/Oblivious-Mixture-of-Experts) ・ リポジトリ内被引用：0  
-  バイト単位に並べたMoEエキスパート重みをAVX-512レジスタ内で秘匿選択し、プリフィルはキャッシュ内FFN融合、デコードはスタッシュなし平方根ORAMで処理することで、SEV-SNP＋H100機密環境での経路漏洩を防ぎつつ従来秘匿手法比57〜161倍高速な推論を実現する。
+  混合専門家モデルは、層ごとに多数のエキスパートを持ちながら、トークンごとにそのうち数個だけを有効化することで、総容量の大きさとトークンあたり計算量の小ささを両立させる。
 
 - **2026-12 · [Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference](2026-2612.13878-myla-maximizing-yield-on-lean-hardware-for-resource-constrained-moe-infe.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -575,7 +575,7 @@ GPUメモリに収まらないLLMを動かすため、主に**model weightやMoE
   MoE-Infinityは、混合専門家モデル（Mixture of エキスパート、MoE）の重みが単一GPUのメモリに収まらない場合に、ホスト主記憶から専門家重みを転送する時間を削減する推論システムである。
 
 - **2024-02 · [Fiddler: CPU-GPU Orchestration for Fast Inference of Mixture-of-Experts Models](2024-2402.07033-fiddler-cpu-gpu-orchestration-for-fast-inference-of-mixture-of-experts-models.md)**  
-  実装：[✓](https://github.com/efeslab/fiddler) ・ リポジトリ内被引用：113  
+  実装：[✓](https://github.com/efeslab/fiddler) ・ リポジトリ内被引用：112  
   混合専門家モデル（Mixture-of-Experts; MoE）は、各トークンで選ばれる専門家が少ないため計算量は疎だが、モデル全体の専門家重みをGPUメモリに収めるのは難しい。Fiddlerは、この二つの実行経路の長所を入力トークン数に応じて使い分ける推論システムである。
 
 - **2024-09 · [HybridFlow: A Flexible and Efficient RLHF Framework](2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md)**  
@@ -591,7 +591,7 @@ GPUメモリに収まらないLLMを動かすため、主に**model weightやMoE
   層感度に応じたエキスパート数削減、後続層ゲートによる先読み、動的キャッシュ配分を統合し、端末上のMoEオフロード待ちを削減する。
 
 - **2024-11 · [MoE-Lightning: High-Throughput MoE Inference on Memory-constrained GPUs](2024-2411.11217-moe-lightning-high-throughput-moe-inference-with-cpu-gpu-i-o-pipelining.md)**  
-  実装：[✓](https://github.com/caoshiyi/artifacts/tree/asplos25) ・ リポジトリ内被引用：49  
+  実装：[✓](https://github.com/caoshiyi/artifacts/tree/asplos25) ・ リポジトリ内被引用：48  
   MoE-Lightningは、GPUメモリに全重みを収容できない混合専門家モデル（Mixture of エキスパート、MoE）を、少数の比較的安価なGPUと大容量のCPUメモリで高スループット実行するシステムである。Mixtral 8x7Bを単一のT4 16GBで実行する条件では、既存のオフロード方式に対する生成スループット改善が最大10.3倍に達した。
 
 - **2024-01 · [FlightLLM: Efficient Large Language Model Inference with a Complete Mapping Flow on FPGAs](2024-2401.03868-flightllm-efficient-large-language-model-inference-with-a-complete-mappi.md)**  

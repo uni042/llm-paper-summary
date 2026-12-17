@@ -85,7 +85,7 @@
 
 - **2026-12 · [SinkLoop: Aligned Shallow-Prefill KV Reuse for Long-Context Recurrent-Depth Language Models](2026-2612.26528-sinkloop-aligned-shallow-prefill-kv-reuse-for-long-context-recurrent-dep.md)**  
   実装：[✓](https://github.com/Joey-Zhang04/SinkLoop) ・ リポジトリ内被引用：0  
-  先頭4位置の注意機構 Sinkを全深度で固定し、残る背景KVを非実体化の3ブロックTritonカーネル内で事前RoPE線形写像しつつ質問関連上位10%のみを遅延深化することで、ループ型LLMのプレフィックスKVと計算量を63〜68%削減し8K同時実行数を4倍へ高める。
+  循環深度モデルは、同じ層ブロックを繰り返し適用することで、少ないパラメータのまま反復的な潜在計算を行う。
 
 - **2026-12 · [Gordian: Cutting the Knot to Upcycle Transformers into Position-Free Long-Context Hybrids](2026-2612.18111-gordian-cutting-the-knot-to-upcycle-transformers-into-position-free-long.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -220,7 +220,7 @@
 ### 3年前（2024-01〜2024-12）
 
 - **2024-12 · [Gated Delta Networks: Improving Mamba2 with Delta Rule](2024-2412.06464-gated-delta-networks-improving-mamba2-with-delta-rule.md)**  
-  実装：[✓](https://github.com/NVlabs/GatedDeltaNet) ・ リポジトリ内被引用：239  
+  実装：[✓](https://github.com/NVlabs/GatedDeltaNet) ・ リポジトリ内被引用：238  
   本論文は、長文脈を固定容量の状態へ圧縮する線形再帰言語モデルが、記憶の保持と更新を両立しにくい問題を扱う。
 
 - **2024-05 · [Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality](2024-2405.21060-transformers-are-ssms-generalized-models-and-efficient-algorithms-throug.md)**  
