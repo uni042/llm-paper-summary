@@ -214,6 +214,10 @@
   実装：✓ ・ リポジトリ内被引用：2  
   GATEKEEPERは、軽量な小型モデルと高精度だが高価な大型モデルを組み合わせる二段推論カスケードに対して、小型モデルの確信度そのものを委譲判断に適した形へ学習し直す方式である。評価は正答率と委譲率の曲線を主軸としており、実サービング基盤におけるGPU処理量や末尾遅延の改善を直接測ったものではない。
 
+- **2025-11 · [PRISM: Privacy-Aware Routing for Adaptive Cloud-Edge LLM Inference via Semantic Sketch Collaboration](2025-2511.22788-prism-privacy-aware-routing-for-adaptive-cloud-edge-llm-inference-via-se.md)**  
+  実装：[✓](https://github.com/Junfei-Z/PRISM) ・ リポジトリ内被引用：1  
+  エッジのエンティティ感度解析と3経路ルーティング、重み適応2層LDP、および平文の意味スケッチを介したクラウド・エッジ再構成を統合し、従来LDP協調推論比で遅延・電力を半減しつつ品質を向上させた枠組み。
+
 - **2025-09 · [IPR: Intelligent Prompt Routing with User-Controlled Quality-Cost Trade-offs](2025-2509.06274-ipr-intelligent-prompt-routing-with-user-controlled-quality-cost-trade-o.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   入力文だけから各候補モデルの応答品質を連続値で予測し、利用者が許容度で決める閾値以上の候補から最も安いものを選ぶ振り分けで、クロード系列で最強モデルと品質同等を保ちながら費用を四十三・九パーセント削減し、新モデル追加も凍結した符号器への軽い適合だけで済むようにしたと報告した。
@@ -221,10 +225,6 @@
 - **2025-05 · [Automatic Transmission for LLM Tiers: Optimizing Cost and Accuracy in Large Language Models](2025-2505.20921-automatic-transmission-for-llm-tiers-optimizing-cost-and-accuracy-in-lar.md)**  
   実装：[✓](https://github.com/hyudsl/LLM-AT) ・ リポジトリ内被引用：1  
   過去の推論履歴と擬似正解ラベルを用いる学習不要の精度推定器で適切な初期LLM階層を選び、判定が不正解のときのみ上位階層へ昇格してAPI費用と遅延を抑える。
-
-- **2025-11 · [PRISM: Privacy-Aware Routing for Adaptive Cloud-Edge LLM Inference via Semantic Sketch Collaboration](2025-2511.22788-prism-privacy-aware-routing-for-adaptive-cloud-edge-llm-inference-via-se.md)**  
-  実装：[✓](https://github.com/Junfei-Z/PRISM) ・ リポジトリ内被引用：0  
-  エッジのエンティティ感度解析と3経路ルーティング、重み適応2層LDP、および平文の意味スケッチを介したクラウド・エッジ再構成を統合し、従来LDP協調推論比で遅延・電力を半減しつつ品質を向上させた枠組み。
 
 - **2025-09 · [From Deferral to Learning: Online In-Context Knowledge Distillation for LLM Cascades](2025-2509.22984-from-deferral-to-learning-online-in-context-knowledge-distillation-for-l.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

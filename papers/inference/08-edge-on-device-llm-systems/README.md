@@ -616,6 +616,10 @@
   実装：✓ ・ リポジトリ内被引用：1  
   マンバの正規化と非線形演算をハードウェア向きの近似へ置き換え、隠れ状態だけを特別扱いする量子化とアーキテクチャ探索を組み合わせたエッジ向け加速枠組みで、エフピージーエー実機で遅延5.62分の1とスループット9.95倍を、同等の精度を保ちながら達成した。
 
+- **2025-08 · [CoFormer: Collaborating With Heterogeneous Edge Devices for Scalable Transformer Inference](2025-2508.20375-coformer-collaborating-with-heterogeneous-edge-devices-for-scalable-tran.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  大規模トランスフォーマーを小さなサブモデルへ自動分解し、異種エッジデバイスで並列実行して中間結果を1回だけ集約する協調推論方式。分解方針はレイテンシと精度劣化の最適化問題をベイズ最適化で解いて決め、精度は進行型蒸留で校正する。実機で最大3.1倍の高速化とGPT2-XLのメモリ76.3パーセント削減を報告する。
+
 - **2025-08 · [Camel: Energy-Aware LLM Inference on Resource-Constrained Devices](2025-2508.09173-camel-energy-aware-llm-inference-on-resource-constrained-devices.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   エッジ推論のGPU周波数とバッチサイズの組み合わせを多腕バンディットとして探索し、事後分布の更新で最適構成を素早く見つけることで、Jetson AGX Orin上でエネルギー遅延積を既定構成比12.4から29.9パーセント下げるエネルギー管理の枠組み。
@@ -711,10 +715,6 @@
 - **2025-08 · [Efficient Edge LLMs Deployment via HessianAware Quantization and CPU GPU Collaborative](2025-2508.07329-efficient-edge-llms-deployment-via-hessianaware-quantization-and-cpu-gpu.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   本研究は、GPUメモリが限られた端末でMixture-of-Experts（MoE）モデルを実行する際の二つの問題を同時に扱う。第一に、重みだけでなく活性値も整数8ビットへ量子化すると、少数の極端な活性値が量子化範囲を支配し、精度が悪化し得る。
-
-- **2025-08 · [CoFormer: Collaborating With Heterogeneous Edge Devices for Scalable Transformer Inference](2025-2508.20375-coformer-collaborating-with-heterogeneous-edge-devices-for-scalable-tran.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  大規模トランスフォーマーを小さなサブモデルへ自動分解し、異種エッジデバイスで並列実行して中間結果を1回だけ集約する協調推論方式。分解方針はレイテンシと精度劣化の最適化問題をベイズ最適化で解いて決め、精度は進行型蒸留で校正する。実機で最大3.1倍の高速化とGPT2-XLのメモリ76.3パーセント削減を報告する。
 
 - **2025-07 · [WhisperKit: On-device Real-time ASR with Billion-Scale Transformers](2025-2507.10860-whisperkit-on-device-real-time-asr-with-billion-scale-transformers.md)**  
   実装：[✓](https://github.com/argmaxinc/WhisperKit) ・ リポジトリ内被引用：0  
