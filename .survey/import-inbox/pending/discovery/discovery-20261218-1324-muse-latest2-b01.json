@@ -1,0 +1,461 @@
+{
+ "schema_version": 2,
+ "artifact_type": "discovery_run",
+ "worker_id": "muse",
+ "run_key": "muse-20261218-latest2-b01",
+ "origin": "discovery_latest_search",
+ "reference_main_sha": "6592904f9270911b5edfdaec2644420e7c197a17",
+ "record_count": 30,
+ "records": [
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.28884",
+   "identity_tokens": [
+    "arXiv:2612.28884"
+   ],
+   "title": "SieveTok: Stateless, Exact GPU Tokenization for Batch and Online Workloads",
+   "reason": "プレフィックスルータやトークン索引KVキャッシュが前提とするビット単位で正確なGPUトークナイザSieveTokを提案し、bit-parallel regexマスクとL2ルックアップ、ミスのバッチ内重複排除、空きSMのオンライン要求レーン化でバッチと低遅延要求を同時処理するサービング前段の機構が要旨で確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.28884",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-18T13:24:00+09:00",
+   "last_checked_at": "2026-12-18T13:24:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.28848",
+   "identity_tokens": [
+    "arXiv:2612.28848"
+   ],
+   "title": "Kwen: From Post-Trained Qwen to Fixed-State Recurrence",
+   "reason": "事後学習済みQwenを固定状態の再帰モデルへ変換するKwenはキャッシュ容量と実行時間の改善を示すが、主貢献はアーキテクチャ変換と教師監督による能力回復であり、推論システム機構の提案ではないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.28848",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-18T13:24:00+09:00",
+   "last_checked_at": "2026-12-18T13:24:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.28783",
+   "identity_tokens": [
+    "arXiv:2612.28783"
+   ],
+   "title": "Lossless but Meaningless: A Diagnostic for Latent Communication in Multi-Agent LLMs",
+   "reason": "KVキャッシュや隠れ状態によるマルチエージェント潜在通信が実際に精度へ寄与するかを診断するLCUの提案であり、推論を高速化・省メモリ化する機構の提案がないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.28783",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-18T13:24:00+09:00",
+   "last_checked_at": "2026-12-18T13:24:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.28635",
+   "identity_tokens": [
+    "arXiv:2612.28635"
+   ],
+   "title": "A Compiler for Position-independent KV Cache Reuse",
+   "reason": "位置独立KVキャッシュ再利用を前提とするLM呼び出しプログラム向けの形式言語とJIT最適化コンパイラSpanCompilerを提案し、記号的資源上限解析と書き換え最適化でピークデバイスメモリを幾何平均27%削減するKV再利用機構が要旨で確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.28635",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-18T13:24:00+09:00",
+   "last_checked_at": "2026-12-18T13:24:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.28608",
+   "identity_tokens": [
+    "arXiv:2612.28608"
+   ],
+   "title": "How Hybrid Language Models Use Attention and Recurrent State for In-Context Memory",
+   "reason": "ハイブリッド言語モデルにおけるアテンションと再帰状態の役割分担をキャッシュ介入で解明する機構解釈研究であり、推論システムへの直接の機構提案がないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.28608",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-18T13:24:00+09:00",
+   "last_checked_at": "2026-12-18T13:24:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.28330",
+   "identity_tokens": [
+    "arXiv:2612.28330"
+   ],
+   "title": "FaithKV: Diagnosing and Mitigating Faithfulness Collapse in Heterogeneous KV-Cache Collaboration",
+   "reason": "デバイス側小モデルの事前計算KVをエッジLLMへ渡す異種モデル間KV協調で、帯域適応型の疎・低ビットアップロードと多様体固定型トランスレータにより忠実な内容依存読み出しを回復するFaithKVの転送機構が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.28330",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-18T13:24:00+09:00",
+   "last_checked_at": "2026-12-18T13:24:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.28085",
+   "identity_tokens": [
+    "arXiv:2612.28085"
+   ],
+   "title": "Closed-Book Thinking: Cutting the Decoding Cost of Long-Context Reasoning with Notes",
+   "reason": "長文脈推論で証拠収集後に文書のKVブロックをエンジン側で隠して残りのデコードステップから読み出しを省くclosed-book thinkingを提案し、KV読み出しペナルティ付き学習と組み合わせてデコード時間を0.17倍にする機構が要旨で確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.28085",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-18T13:24:00+09:00",
+   "last_checked_at": "2026-12-18T13:24:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.28038",
+   "identity_tokens": [
+    "arXiv:2612.28038"
+   ],
+   "title": "Mark Now, Sweep Later: Scheduling Context Edits under Prefix Caching in LLM Agents",
+   "reason": "プレフィックスキャッシュ下のエージェント文脈編集を、死んだトークンのキャッシュ読み出し賃料と掃除時の再計算価格のrent-or-buy問題として定式化し、競合比保証付きLazySweepで最適スケジュール比6.8%以内の入力コストに抑えるスケジューリング機構が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.28038",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-18T13:24:00+09:00",
+   "last_checked_at": "2026-12-18T13:24:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.27994",
+   "identity_tokens": [
+    "arXiv:2612.27994"
+   ],
+   "title": "ToolKV: Turning Tool Waits into Scheduling Opportunities for Programmatic Tool-Calling Agents",
+   "reason": "プログラム的ツール呼び出しエージェントのツール待ち時間に、実行中プログラムから到着予測してKVキャッシュのCPU/GPU配置と二段階復元（バルクプリフェッチと層別転送）を制御するToolKVをvLLM/LMCache上へ実装し、モデルサービング時間を34〜48%削減する機構が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.27994",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-18T13:24:00+09:00",
+   "last_checked_at": "2026-12-18T13:24:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.27983",
+   "identity_tokens": [
+    "arXiv:2612.27983"
+   ],
+   "title": "Contention-Aware On-Device LLM Inference with Quality-Predicted KV Cache Compression",
+   "reason": "他アプリと競合するオンデバイスLLM推論で、品質予測関数QCFによりKVキャッシュ圧縮ポリシーを動的選択し、品質劣化が予測される場合は圧縮を拒否するゲーティングまで含むランタイムを提案するオンデバイス推論機構が要旨で確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.27983",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-18T13:24:00+09:00",
+   "last_checked_at": "2026-12-18T13:24:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.27979",
+   "identity_tokens": [
+    "arXiv:2612.27979"
+   ],
+   "title": "Tracking Evolving Subspaces: Online Low-Rank Recurrent State Compression for Hybrid LLMs",
+   "reason": "ハイブリッドLLMの再帰状態について、部分空間の時間ドリフトを圧縮因子のみで毎トークン追跡する学習不要のReBasisを提案し、状態メモリを4〜6.2倍削減し融合GPU実装でデコードステップを最大2.44倍高速化する機構が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.27979",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-18T13:24:00+09:00",
+   "last_checked_at": "2026-12-18T13:24:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.27978",
+   "identity_tokens": [
+    "arXiv:2612.27978"
+   ],
+   "title": "BLoCS-GDN: Block-Level Streaming and Cooperative Scheduling for Efficient Gated DeltaNet",
+   "reason": "Gated DeltaNetの逐次的な状態更新に対し、ブロック粒度ストリーミングと協調マルチグループ実行、DFG誘導オフラインスケジューリングを組み合わせたASICアクセラレータBLoCS-GDNを提案するオンデバイス推論ハードウェア機構が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.27978",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-18T13:24:00+09:00",
+   "last_checked_at": "2026-12-18T13:24:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.27785",
+   "identity_tokens": [
+    "arXiv:2612.27785"
+   ],
+   "title": "Your Cache Leaves a Trail: Prompt Leakage through CPU-GPU KV-Cache Management",
+   "reason": "クエリ駆動KV選択とCPU-GPU間キャッシュ管理の痕跡からプロンプト情報を推定するKvTrail攻撃の実証であり、推論を高速化する機構の提案がないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.27785",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-18T13:24:00+09:00",
+   "last_checked_at": "2026-12-18T13:24:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.27765",
+   "identity_tokens": [
+    "arXiv:2612.27765"
+   ],
+   "title": "Beyond Static Fidelity: Append-Observational Distortion for KV Cache Compression",
+   "reason": "KVキャッシュ圧縮で現在の注意出力ではなくトークン追加後の将来の注意挙動への歪み（append-observational distortion）を基準に混合精度配分する枠組みを提案し、同一物理容量で次トークンKLを約10〜12%改善する圧縮機構が要旨で確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.27765",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-18T13:24:00+09:00",
+   "last_checked_at": "2026-12-18T13:24:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.27532",
+   "identity_tokens": [
+    "arXiv:2612.27532"
+   ],
+   "title": "Penro Loop: The Endless Ascent Inside a Finite Context Window",
+   "reason": "多段要約ディレクトリでエージェント自身が文脈整理と原文想起を判断するPenro Loopは推論コスト削減を示すが、主貢献はエージェント側の文脈管理ポリシーであり推論システム機構ではないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.27532",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-18T13:24:00+09:00",
+   "last_checked_at": "2026-12-18T13:24:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.27520",
+   "identity_tokens": [
+    "arXiv:2612.27520"
+   ],
+   "title": "Characterizing Communication in Distributed Large Language Model Inference",
+   "reason": "集約型・分離型の分散LLM推論について、プリフィルとデコードの集団通信量・呼び出し回数、KVキャッシュ転送のコピー操作比率をA100/B200で実測特性化する推論基盤の計測への直接貢献が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.27520",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-18T13:24:00+09:00",
+   "last_checked_at": "2026-12-18T13:24:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.27517",
+   "identity_tokens": [
+    "arXiv:2612.27517"
+   ],
+   "title": "Beyond Object-Centric Explanations: A Mechanistic View of Spatial Reasoning in Vision-Language Models",
+   "reason": "視覚言語モデルの空間推論機構の解明が主目的で、ヘッド別視覚KV圧縮はその知見の応用として提示されるにとどまるためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.27517",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-18T13:24:00+09:00",
+   "last_checked_at": "2026-12-18T13:24:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.27335",
+   "identity_tokens": [
+    "arXiv:2612.27335"
+   ],
+   "title": "Model Compression and Inference Acceleration for Large Language Models: A Survey",
+   "reason": "モデル圧縮と推論高速化を統一した配置観点で整理するサーベイであり、新規の推論システム機構の提案がないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.27335",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-18T13:24:00+09:00",
+   "last_checked_at": "2026-12-18T13:24:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.28261",
+   "identity_tokens": [
+    "arXiv:2612.28261"
+   ],
+   "title": "LEAP: Zone-Aware MCTS for LLM Self-Speculative Decoding",
+   "reason": "自己投機的デコードのドラフトモデルを構成する層選択を、ゾーン分割と層グループ化による構造化探索空間上のMCTSで最適化するLEAPを提案し、1.7〜2.0倍の推論高速化を示す投機的デコード機構が要旨で確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.28261",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-18T13:24:00+09:00",
+   "last_checked_at": "2026-12-18T13:24:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.28329",
+   "identity_tokens": [
+    "arXiv:2612.28329"
+   ],
+   "title": "Hiding the MoE All-Reduce Behind the CPU Experts: Early Reduction for Multi-GPU Tensor-Parallel Hybrid Inference",
+   "reason": "CPUエキスパートを含むMoEハイブリッド推論で、GPU部分和のall-reduceをCPUエキスパート計算と重ねて先行実行し、ホストが結果を各GPUメモリへ書き込むearly reductionをSGLangへ実装して出力トークン時間を短縮する分散推論機構が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.28329",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-18T13:24:00+09:00",
+   "last_checked_at": "2026-12-18T13:24:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.28002",
+   "identity_tokens": [
+    "arXiv:2612.28002"
+   ],
+   "title": "What Tokens per Second Hides: Load, Energy, and Goodput in LLM Serving on a Consumer GPU",
+   "reason": "消費者GPU上のLLMサービングについて負荷・エネルギー・SLO達成goodputの関係とHTTP接続設定の影響をvLLM/llama.cppで実測し、SLO適合トークンあたりエネルギー等の報告指標を提案する推論基盤の計測への直接貢献が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.28002",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-18T13:24:00+09:00",
+   "last_checked_at": "2026-12-18T13:24:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.27311",
+   "identity_tokens": [
+    "arXiv:2612.27311"
+   ],
+   "title": "EvoServe: Evolving LLM Inference Serving Systems through Recursive Self-Improvement",
+   "reason": "コーディングエージェントがプロファイル結果からサービング構成変更を反復評価するEvoServeはSGLangのスループット改善を示すが、主貢献は最適化プロセスの枠組みでありサービング機構自体の提案ではないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.27311",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-18T13:24:00+09:00",
+   "last_checked_at": "2026-12-18T13:24:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.28874",
+   "identity_tokens": [
+    "arXiv:2612.28874"
+   ],
+   "title": "DIC: Decoupling GPU-Initiated Communication from RNIC Control Interfaces",
+   "reason": "MoE推論のGPU起点通信について、64バイトの通信オフロード記述子CORDをNIC側エグゼキュータがWQEへ変換するDICを提案し、ホストプロキシなしでDeepEPのdispatch/combine遅延をIBGDA比で改善する分散推論通信機構が要旨で確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.28874",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-18T13:24:00+09:00",
+   "last_checked_at": "2026-12-18T13:24:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.28368",
+   "identity_tokens": [
+    "arXiv:2612.28368"
+   ],
+   "title": "AdaWhiten: Adaptive Factor Selection for Low-Rank MoE Compression",
+   "reason": "低ランクMoE圧縮で射影ごとに白色化の有無を、教師-生徒KL変化のFisher近似推定で適応選択する学習不要プラグインAdaWhitenを提案し、推論構造を保ったまま高圧縮率での精度を改善する圧縮機構が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.28368",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-18T13:24:00+09:00",
+   "last_checked_at": "2026-12-18T13:24:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.28236",
+   "identity_tokens": [
+    "arXiv:2612.28236"
+   ],
+   "title": "RouteSizer: Sizing Wide Expert Parallelism from Routing Statistics in Mixture-of-Experts Inference",
+   "reason": "MoEサービングの広域エキスパート並列について、ルーティング統計から最混雑ランクの負荷と接触エキスパート数を予測し冗長度を上下から抑えるRouteSizerを提案して推論エンジン上でも検証する配置・サイジング機構が要旨で確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.28236",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-18T13:24:00+09:00",
+   "last_checked_at": "2026-12-18T13:24:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.27830",
+   "identity_tokens": [
+    "arXiv:2612.27830"
+   ],
+   "title": "PostSim: An Operator-Level Simulation Framework for Reinforcement Learning Post-Training",
+   "reason": "RL事後学習ワークフロー全体の演算子レベルシミュレーションPostSimは推論ロールアウトも含むが、主目的は学習効率のための構成探索であり推論システムへの直接貢献は薄いためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.27830",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-18T13:24:00+09:00",
+   "last_checked_at": "2026-12-18T13:24:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "unrelated",
+   "canonical_id": "arXiv:2612.27713",
+   "identity_tokens": [
+    "arXiv:2612.27713"
+   ],
+   "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
+   "reason": "非同期RLにおける重要度サンプリング安定化の学習アルゴリズムREINFORCE-Kであり、MoEモデルは評価対象にすぎず推論システムへの直接貢献がないためunrelatedとした。",
+   "source_url": "https://arxiv.org/abs/2612.27713",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-18T13:24:00+09:00",
+   "last_checked_at": "2026-12-18T13:24:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.27681",
+   "identity_tokens": [
+    "arXiv:2612.27681"
+   ],
+   "title": "NuXS: Efficient Execution of Adaptive-Compute MoEs",
+   "reason": "適応計算MoEについて、nullエキスパートへの割当を除いて実ルートのみ処理するnull-aware学習・推論カーネルとエキスパート並列を提案し、CUDA Graph再生可能な静的形状を保ちながらサービング遅延をFLOP理想近くまで削減するMoE推論機構が確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.27681",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-18T13:24:00+09:00",
+   "last_checked_at": "2026-12-18T13:24:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "accept",
+   "canonical_id": "arXiv:2612.27657",
+   "identity_tokens": [
+    "arXiv:2612.27657"
+   ],
+   "title": "Phase-MoE: A Co-Design to Bound the Expert Explosion in Block Diffusion Language Models",
+   "reason": "ブロック拡散言語モデルのMoEで、デノイジング位相によりルーティング可能エキスパートを制限し位相近接リクエストを連続バッチングでまとめるPhase-MoEを提案し、異なるエキスパート活性化とMoEカーネル遅延を削減してスループットを改善する機構が要旨で確認できるためacceptとした。",
+   "source_url": "https://arxiv.org/abs/2612.27657",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-18T13:24:00+09:00",
+   "last_checked_at": "2026-12-18T13:24:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  },
+  {
+   "classification": "borderline",
+   "canonical_id": "arXiv:2612.29041",
+   "identity_tokens": [
+    "arXiv:2612.29041"
+   ],
+   "title": "When One Sequence Stops: Stopping Semantics and Batched Expert Computation in Diffusion Language Model Serving",
+   "reason": "連続バッチングにおける停止セマンティクスが他リクエストの出力を変える再現性問題の診断と対処指針であり、推論を高速化・省メモリ化する機構の提案がないためborderlineとした。",
+   "source_url": "https://arxiv.org/abs/2612.29041",
+   "body_check": "abstract_screen_only; body_not_read",
+   "first_checked_at": "2026-12-18T13:24:00+09:00",
+   "last_checked_at": "2026-12-18T13:24:00+09:00",
+   "linked_from": [],
+   "origin": "discovery_latest_search"
+  }
+ ]
+}
