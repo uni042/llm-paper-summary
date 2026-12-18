@@ -1,7 +1,7 @@
 # Scheduled worker :30 worklist
 
 Worker: `scheduled-chat-30`  
-Generated: `2026-12-18T09:42:43+00:00`
+Generated: `2026-12-18T14:39:26+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -479,7 +479,7 @@ ready総数: **21** / 未claim総数: **21** / このworker向け: **7**
 | 445 | 58 | 1 | 1 | arXiv:2110.11346 | Data-Driven Offline Optimization For Architecting Hardware Accelerators | 2021-10-20 | International Conference on Learning Representations | 48 | 1 |  | [source](https://arxiv.org/abs/2110.11346) |
 | 446 | 55 | 1 | 1 | arXiv:2305.03598 | NLI4CT: Multi-Evidence Natural Language Inference for Clinical Trial Reports | 2023-05-05 | Conference on Empirical Methods in Natural Language Processing | 45 | 1 |  | [source](https://arxiv.org/abs/2305.03598) |
 | 447 | 54 | 1 | 1 | DOI:10.3390/electronics14040677 | State of the Art in Parallel and Distributed Systems: Emerging Trends and Challenges | 2025-02-10 | Electronics | 54 | 1 |  | [source](https://doi.org/10.3390/electronics14040677) |
-| 448 | 52 | 1 | 1 | DOI:10.1016/j.knosys.2024.111473 | FL-Net: A multi-scale cross-decomposition network with frequency external attention for long-term time series forecasting | 2024-02-01 | Knowledge-Based Systems | 52 | 1 |  | [source](https://doi.org/10.1016/j.knosys.2024.111473) |
+| 448 | 52 | 1 | 1 | DOI:10.1016/j.cviu.2024.103930 | PPformer: Using pixel-wise and patch-wise cross-attention for low-light image enhancement | 2024-01-01 | Computer Vision and Image Understanding | 52 | 1 |  | [source](https://doi.org/10.1016/j.cviu.2024.103930) |
 | 449 | 51 | 1 | 1 | arXiv:2404.06037 | A Survey of Distributed Graph Algorithms on Massive Graphs | 2024-04-09 | ACM Computing Surveys | 51 | 1 |  | [source](https://arxiv.org/abs/2404.06037) |
 | 450 | 50 | 1 | 1 | arXiv:2106.15813 | DF-Conformer: Integrated Architecture of Conv-Tasnet and Conformer Using Linear Complexity Self-Attention for Speech Enhancement | 2021-06-30 | IEEE Workshop on Applications of Signal Processing to Audio and Acoustics | 50 | 1 |  | [source](https://arxiv.org/abs/2106.15813) |
 | 451 | 48 | 1 | 1 | DOI:10.1007/s11263-025-02398-3 | Parameter Efficient Fine-Tuning for Multi-modal Generative Vision Models with Möbius-Inspired Transformation | 2025-03-13 | International Journal of Computer Vision | 48 | 1 | sparse attention / long-context Transformer | [source](https://doi.org/10.1007/s11263-025-02398-3) |

@@ -1,7 +1,7 @@
 # Scheduled worker :45 worklist
 
 Worker: `scheduled-chat-45`  
-Generated: `2026-12-18T09:42:43+00:00`
+Generated: `2026-12-18T14:39:26+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -479,7 +479,7 @@ ready総数: **21** / 未claim総数: **21** / このworker向け: **7**
 | 445 | 57 | 1 | 1 | SemanticScholar:764c400ac71c73eb533223723520b6b8a44cd5bf | AutoAttend: Automated Attention Representation Search | 2021 | International Conference on Machine Learning | 47 | 1 |  | [source](https://www.semanticscholar.org/paper/764c400ac71c73eb533223723520b6b8a44cd5bf) |
 | 446 | 54 | 1 | 1 | DOI:10.1016/j.oceaneng.2023.115784 | An attention-based multi-scale convolution network for intelligent underwater acoustic signal recognition | 2023-11-01 | Ocean Engineering | 54 | 1 |  | [source](https://doi.org/10.1016/j.oceaneng.2023.115784) |
 | 447 | 54 | 1 | 1 | arXiv:2402.02242 | Parameter-Efficient Fine-Tuning for Pre-Trained Vision Models: A Survey and Benchmark | 2024-02-03 | International Journal of Computer Vision | 54 | 1 |  | [source](https://arxiv.org/abs/2402.02242) |
-| 448 | 52 | 1 | 1 | arXiv:1805.10387 | Mixed-Precision Training for NLP and Speech Recognition with OpenSeq2Seq | 2018-05-25 |  | 52 | 1 |  | [source](https://arxiv.org/abs/1805.10387) |
+| 448 | 52 | 1 | 1 | DOI:10.1016/j.knosys.2024.111473 | FL-Net: A multi-scale cross-decomposition network with frequency external attention for long-term time series forecasting | 2024-02-01 | Knowledge-Based Systems | 52 | 1 |  | [source](https://doi.org/10.1016/j.knosys.2024.111473) |
 | 449 | 50 | 1 | 1 | arXiv:1911.09849 | Archipelago: A Scalable Low-Latency Serverless Platform | 2019-11-22 | arXiv.org | 50 | 1 |  | [source](https://arxiv.org/abs/1911.09849) |
 | 450 | 50 | 1 | 1 | arXiv:2210.08464 | Federated Learning With Privacy-Preserving Ensemble Attention Distillation | 2022-10-10 | IEEE Transactions on Medical Imaging | 50 | 1 |  | [source](https://arxiv.org/abs/2210.08464) |
 | 451 | 48 | 1 | 1 | DOI:10.1145/3295500.3356175 | Legate NumPy: Accelerated and Distributed Array Computing | 2019-11-17 | International Conference for High Performance Computing, Networking, Storage and Analysis | 48 | 1 |  | [source](https://doi.org/10.1145/3295500.3356175) |

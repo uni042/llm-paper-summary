@@ -1,7 +1,7 @@
 # Scheduled worker :00 worklist
 
 Worker: `scheduled-chat-00`  
-Generated: `2026-12-18T09:42:43+00:00`
+Generated: `2026-12-18T14:39:26+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -480,7 +480,7 @@ ready総数: **21** / 未claim総数: **21** / このworker向け: **7**
 | 446 | 56 | 1 | 1 | DOI:10.1109/MICRO50266.2020.00042 | MOUSE: Inference In Non-volatile Memory for Energy Harvesting Applications | 2020-10-01 | Micro | 46 | 1 | 08-edge-on-device-llm-systems | [source](https://doi.org/10.1109/MICRO50266.2020.00042) |
 | 447 | 54 | 1 | 1 | DOI:10.1145/3626717 | ALP: Adaptive Lossless floating-Point Compression | 2023-12-08 | Proc. ACM Manag. Data | 54 | 1 | Offload / Hierarchical Memory | [source](https://doi.org/10.1145/3626717) |
 | 448 | 53 | 1 | 1 | SemanticScholar:e55828461ae9894cde1a11810039b349ab6da008 | CAtNIPP: Context-Aware Attention-based Network for Informative Path Planning | 2022 | Conference on Robot Learning | 53 | 1 |  | [source](https://www.semanticscholar.org/paper/e55828461ae9894cde1a11810039b349ab6da008) |
-| 449 | 51 | 1 | 1 | DOI:10.1016/j.cviu.2024.103930 | PPformer: Using pixel-wise and patch-wise cross-attention for low-light image enhancement | 2024-01-01 | Computer Vision and Image Understanding | 51 | 1 |  | [source](https://doi.org/10.1016/j.cviu.2024.103930) |
+| 449 | 52 | 1 | 1 | arXiv:1805.10387 | Mixed-Precision Training for NLP and Speech Recognition with OpenSeq2Seq | 2018-05-25 |  | 52 | 1 |  | [source](https://arxiv.org/abs/1805.10387) |
 | 450 | 50 | 1 | 1 | arXiv:2011.12719 | RLlib Flow: Distributed Reinforcement Learning is a Dataflow Problem | 2020-11-25 | Neural Information Processing Systems | 40 | 1 |  | [source](https://arxiv.org/abs/2011.12719) |
 | 451 | 49 | 1 | 1 | DOI:10.48550/arXiv.2307.12983 | Parallel Q-Learning: Scaling Off-policy Reinforcement Learning under Massively Parallel Simulation | 2023 | International Conference on Machine Learning | 39 | 1 |  | [source](https://doi.org/10.48550/arXiv.2307.12983) |
 | 452 | 48 | 1 | 1 | DOI:10.1145/3343180.3343186 | Rethinking Transport Layer Design for Distributed Machine Learning | 2019-08-17 | Asia-Pacific Workshop on Networking | 48 | 1 |  | [source](https://doi.org/10.1145/3343180.3343186) |
