@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-ba03a8d5281b1543-unrel-001",
+  "operation": "mark_unrelated",
+  "canonical_id": "arXiv:2610.21055",
+  "reason": "全文読解の結果、本論文の貢献は自律ポストトレーニング研究の基盤（凍結評価器・管理ジョブ・汚染除去済みデータプール・チェックポイント系譜を含む研究記録）と、その実証である。4体のClaude Opus 5.5エージェントが104時間でQwen3-4B-Baseを開発スイート15.9→67.3、held-out 9.2→48.2へ上げた成果は、SFT、GRPO（rolloutの1/4をgreedyデコードして反復ループに負のadvantageを与える変更）、重みマージ＋外挿、自己蒸留という学習レシピの合成によるものである。推論への言及は、エージェント自身の推論費用（$1,074、総費用の9%）とプロンプトキャッシュのトークン量、評価器のgreedyデコードと出力上限（16,384／32,768トークン）、GRPOの最長rollout待ちでGPU使用率10%未満が155 GPU時間という学習スタック内の観察に限られ、関連研究では推論エンジニアリングや本番推論サービスとは対照的に『我々のエージェントはモデルの重みを変える』と明示している。LLMサービング・デコード高速化・KVキャッシュ・カーネル・推論スケジューリングの機構提案や評価は無く、推論システムへの直接貢献が明確に無いため unrelated と判定した。",
+  "title": "Athanor: An Agent-Native System for Autonomous Post-Training Research",
+  "identity_tokens": [
+    "arXiv:2610.21055",
+    "https://arxiv.org/abs/2610.21055"
+  ],
+  "linked_from": [
+    "worker-worklist research_audit (20261219 Gemini accept)"
+  ],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-ba03a8d5281b",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}

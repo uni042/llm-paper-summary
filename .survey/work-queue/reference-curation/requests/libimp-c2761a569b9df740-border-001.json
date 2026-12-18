@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-c2761a569b9df740-border-001",
+  "operation": "mark_borderline",
+  "canonical_id": "arXiv:2606.26806",
+  "reason": "全文読解の結果、主目的は長期稼働エージェントの記憶行動であり、EVAF（surprise×valenceゲートで選別したイベントだけを小さなLoRAアダプタへ書き込む選択的パラメトリック統合）が、ワーキングコンテキストをアンロードした後も目標条件付き傾向を保持できるかを合成loop-driftプロトコル（10ユーザ×200イベント、GPT-2／TinyLlama／Mistral-7B）で検証する論文である。評価指標は短事実・長事実・目標持続・post-unload回復の精度（EVAFの目標／回復0.812–0.904、RAGの短事実0.956–0.973）、書き込み回数（200イベントあたり2–3回）、LoRAのL2ドリフト、汚染率であり、Memora診断も陳腐化記憶の棄却可否である。コンテキスト外へ状態を保持する点で実行時メモリ管理とは関連するが、推論遅延・スループット・KVキャッシュ量・コンテキスト長削減量・アダプタのメモリ占有量・サービング機構への直接貢献や実測は本文・付録相当部を通じて提示されておらず、書き込み回数の少なさも推論効率ではなく更新頻度と行動保持の指標である。したがって関連はあるがLLM推論システムへの貢献が薄く、即Researchの根拠が弱いためborderlineと判定した。",
+  "title": "Memory Depth, Not Memory Access: Selective Parametric Consolidation for Long-Running Language Agents",
+  "identity_tokens": [
+    "arXiv:2606.26806",
+    "https://arxiv.org/abs/2606.26806"
+  ],
+  "linked_from": [
+    "worker-worklist research_audit (20261219 Gemini accept)"
+  ],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-c2761a569b9d",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}

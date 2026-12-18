@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "request_id": "libimp-37620bdf74d90ff4-unrel-001",
+  "operation": "mark_unrelated",
+  "canonical_id": "arXiv:2606.18284",
+  "reason": "凍結した参照生成モデルの活性値プローブで対象ソルバーの正解率帯（数学・コード帰納は8回中1〜3回、SWEは3回中1〜2回）を予測し、タスク生成器のGRPO／DAPO型RL報酬として高価なソルバー試行を置換する、RL学習用タスク供給の手法である。評価は数学・AZRコード帰納・SWEにおける生成タスクのutility（コード帰納で10.1%→20.0%等）・妥当率・多様性であり、vLLMはロールアウト基盤として使うのみで、サービング・デコード・KVキャッシュ等の推論効率・遅延・スループットへの技術的貢献や具体的適用は本文・付録にない。学習単独の対象としてunrelated。",
+  "title": "Breaking the Solver Bottleneck: Training Task Generators at the Learnable Frontier",
+  "identity_tokens": [
+    "arXiv:2606.18284"
+  ],
+  "linked_from": [],
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-37620bdf74d9",
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false
+}
