@@ -1,0 +1,488 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-0047ddda62bcc181-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-0047ddda62bc",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2601.15313",
+    "arXiv:2603.12485",
+    "arXiv:2605.04897",
+    "arXiv:2606.18284",
+    "arXiv:2610.09981"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 5,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "e55a3d6caf0dc71dd276500bf2c92cc3642374d5",
+  "raw_search_result_count": 5,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 5,
+  "provider_progress": {
+    "requested_count": 5,
+    "status_counts": {
+      "allowed": 5,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-18T18:00:16.110549+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2601.15313",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2603.12485",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2605.04897",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2606.18284",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2610.09981",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Hunting CUDA Bugs at Scale with cuFuzz",
+      "source_url": "https://arxiv.org/abs/2603.12485",
+      "year": 2026,
+      "published": "2026-03-12",
+      "venue": "Proc. ACM Program. Lang.",
+      "citation_count": 6,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "GPUs play an increasingly important role in modern software. However, the heterogeneous host-device execution model and expanding software stacks make GPU programs prone to memory-safety and concurrency bugs that evade static analysis. While fuzz-testing, combined with dynamic error checking tools, offers a plausible solution, it remains underutilized for GPUs. In this work, we identify three main obstacles limiting prior GPU fuzzing efforts: (1) kernel-level fuzzing leading to false positives, (2) lack of device-side coverage-guided feedback, and (3) incompatibility between coverage and sanitization tools. We present cuFuzz, the first CUDA-oriented fuzzer that makes GPU fuzzing practical by addressing these obstacles. cuFuzz uses whole program fuzzing to avoid false positives from independently fuzzing device-side kernels. It leverages NVBit to instrument device-side instructions and merges the resultant coverage with compiler-based host coverage. Finally, cuFuzz decouples sanitization from coverage collection by executing host- and device-side sanitizers in separate processes. cuFuzz uncovers 43 previously unknown bugs (19 in commercial libraries) across 14 CUDA programs, including illegal memory accesses, uninitialized reads, and data races. cuFuzz achieves significantly more discovered edges and unique inputs compared to baseline approaches, especially on closed-source targets. Moreover, we quantify the execution time overheads of the different cuFuzz components and add persistent-mode support to improve the overall fuzzing throughput. Our results demonstrate that cuFuzz is an effective and deployable addition to the GPU testing toolbox. cuFuzz is publicly available at https://github.com/NVlabs/cuFuzz/.",
+      "identifiers": [
+        "SemanticScholar:885b4f54bcd6c90ee9e9ec8b2e0065b37f5a168f"
+      ],
+      "semantic_scholar_id": "885b4f54bcd6c90ee9e9ec8b2e0065b37f5a168f",
+      "canonical_id": "arXiv:2603.12485",
+      "arxiv_id": "2603.12485",
+      "doi": "10.1145/3798231",
+      "authors": [
+        "Mohamed Tarek Ibn Ziad",
+        "Christos Kozyrakis"
+      ],
+      "priority": 106,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 6,
+        "citation_count": 6,
+        "total": 106,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 281,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Breaking the Solver Bottleneck: Training Task Generators at the Learnable Frontier",
+      "source_url": "https://arxiv.org/abs/2606.18284",
+      "year": 2026,
+      "published": "2026-06-10",
+      "venue": "arXiv.org",
+      "citation_count": 4,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "The limiting resource for training agents via reinforcement learning (RL) is increasingly frontier task supply: valid, solvable tasks just difficult enough to train the current model. As reasoning and agentic models improve, fixed task distributions saturate, while naive synthetic generation yields tasks that are trivial, impossible, or ill-posed. Training a task generator with RL to optimize validity and learnability can address this bottleneck, but direct optimization requires repeated solver rollouts per candidate. For software-engineering (SWE) tasks, a single rollout can take tens of minutes; solver-in-the-loop generator training is intractable. We introduce PROPEL, a solver-amortized framework for training task generators at the targeted solve rate. PROPEL trains a lightweight activation probe on a one-time labeled corpus of generated tasks and solver outcomes. The probe predicts target-solver pass rate from a frozen generator reference model and serves as a proxy for solve rate during generator optimization, reducing generator evaluation to a single forward pass. Across math, code, and software-engineering at multiple model scales, PROPEL shifts generation toward the targeted solve rate: for coding, tasks generated at the learnable frontier increase from $10.1\\% \\rightarrow 20.0\\%$ for a Qwen2.5-3B-Instruct solver and from $5.3\\% \\rightarrow 12.6\\%$ for a Qwen2.5-7B-Instruct solver. For SWE, PROPEL increases the share of generations at the targeted solve rate from $9.8\\% \\rightarrow 19.6\\%$ for Qwen3.5-27B on repositories not seen during training of probe and generator.",
+      "identifiers": [
+        "SemanticScholar:7b1f168bbb5d0f98b850a901908a94494c847bf8"
+      ],
+      "semantic_scholar_id": "7b1f168bbb5d0f98b850a901908a94494c847bf8",
+      "canonical_id": "arXiv:2606.18284",
+      "arxiv_id": "2606.18284",
+      "doi": "10.48550/arXiv.2606.18284",
+      "authors": [
+        "Lorenz Wolf",
+        "Connor Watts",
+        "Roger Creus Castanyer",
+        "Geoffrey Bradway",
+        "Max Lin",
+        "Augustine N. Mavor-Parker",
+        "Matthew Daborn-Sargent"
+      ],
+      "priority": 104,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 4,
+        "citation_count": 4,
+        "total": 104,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 191,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Attention Is Not Retention: The Orthogonality Constraint in Infinite-Context Architectures",
+      "source_url": "https://arxiv.org/abs/2601.15313",
+      "year": 2026,
+      "published": "2026-01-14",
+      "venue": null,
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Biological memory solves a problem that eludes current AI: storing specific episodic facts without corrupting general semantic knowledge. Complementary Learning Systems theory explains this through two subsystems - a fast hippocampal system using sparse, pattern-separated representations for episodes, and a slow neocortical system using distributed representations for statistical regularities. Current AI systems lack this separation, attempting to serve both functions through neural weights alone. We identify the Orthogonality Constraint: reliable memory requires orthogonal keys, but semantic embeddings cannot be orthogonal because training clusters similar concepts together. The result is Semantic Interference (connecting to what cognitive psychologists have long observed in human memory), where neural systems writing facts into shared continuous parameters collapse to near-random accuracy within tens of semantically related facts. Through semantic density (rho), the mean pairwise cosine similarity, we show collapse occurs at N=5 facts (rho>0.6) or N ~ 20-75 (moderate rho). We validate across modalities: 16,309 Wikipedia facts, scientific measurements (rho = 0.96, 0.02% accuracy at N=10,000), and image embeddings (rho = 0.82, 0.05% at N=2,000). This failure is geometric - no increase in model capacity can overcome interference when keys share semantic overlap. We propose Knowledge Objects (KOs): structured facts with hash-based identity, controlled vocabularies, and explicit version chains. On Wikipedia facts, KO retrieval achieves 45.7% where Modern Hopfield Networks collapse to near-zero; hash-based retrieval maintains 100%. Production systems (Claude Memory, ChatGPT Memory) store unstructured text, causing schema drift (40-70% consistency) and version ambiguity. Knowledge Objects provide the discrete hippocampal component that enables reliable bicameral memory.",
+      "identifiers": [
+        "SemanticScholar:10397360c8b5eb758391216e586831d4b557eb98"
+      ],
+      "semantic_scholar_id": "10397360c8b5eb758391216e586831d4b557eb98",
+      "canonical_id": "arXiv:2601.15313",
+      "arxiv_id": "2601.15313",
+      "authors": [
+        "O. Zahn",
+        "Matt Beton",
+        "Simran Chana"
+      ],
+      "priority": 102,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 102,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 338,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Storage Is Not Memory: A Retrieval-Centered Architecture for Agent Recall",
+      "source_url": "https://arxiv.org/abs/2605.04897",
+      "year": 2026,
+      "published": "2026-05-06",
+      "venue": "arXiv.org",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Extraction at ingestion is the wrong primitive for agent memory: content discarded before the query is known cannot be recovered at retrieval time. We propose True Memory, a six-layer architecture that shifts the center of the system from a storage schema to a multi-stage retrieval pipeline operating over events preserved verbatim. The full system runs as a single SQLite file on commodity CPU with no external database, vector index, graph store, or GPU. On LoCoMo (1,540 questions across 10 multi-session conversations), True Memory Pro reaches 93.0% accuracy (3-run mean) against 61.4% for Mem0, 65.4% for Supermemory, approximately 71% for Zep, and 94.5% for EverMemOS under a matched gpt-4.1-mini answer model. On LongMemEval (500 questions), True Memory Pro reaches 87.8% (3-run mean). On BEAM-1M (700 questions at the 1-million-token scale), True Memory Pro reaches 76.6% (3-run mean), above the prior published result of 73.9% for Hindsight. A 56-configuration ablation shows a 1.3-percentage-point spread within the top-performing configuration family.",
+      "identifiers": [
+        "SemanticScholar:eab56f0142f960d60617400d15a26492bcb7feac"
+      ],
+      "semantic_scholar_id": "eab56f0142f960d60617400d15a26492bcb7feac",
+      "canonical_id": "arXiv:2605.04897",
+      "arxiv_id": "2605.04897",
+      "doi": "10.48550/arXiv.2605.04897",
+      "authors": [
+        "Joshua Adler",
+        "Guy Zehavi"
+      ],
+      "priority": 102,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 102,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 226,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Sensitive-Topic Leakage Through LLM Routing Metadata: Measurement and Mitigation",
+      "source_url": "https://arxiv.org/abs/2610.09981",
+      "year": 2026,
+      "published": "2026-10-07",
+      "venue": "arXiv.org",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "LLM routers pick a cheap or expensive model per request by its content, and many gateways and some cloud platforms can log that choice with content logging off. We measure this privacy channel beyond token counts, accounting for noisy labels and repeated prompts. We run pre-registered studies on 1.7 million real requests (WildChat-1M, LMSYS-Chat-1M) with two cost/quality routers and a domain router, survey eleven systems'logging, and test post-processing defenses. At matched length, the shift's direction depends on category and router. For RouteLLM at the 50% operating point, harassment and self-harm requests reach the strong model 19 points less often than comparable ones on prompts unseen in exploration, medical requests (exploratory: LLM labels failed their gate) 31 points less often on distinct prompts (both post hoc), and sexual requests 10 points more often (secondary); the other router's four are negative. Twenty RouteLLM decisions separate frequent medical askers with AUC 0.71, exploratory and below the pre-registered primary endpoint's 0.75 (domain router: 0.92, an upper estimate). Per-category length-matched parity with accurate labels removes the gap on real traffic, costing at most 0.2 accuracy points on RouterBench (post hoc), where routers'gaps on sensitive subjects (13-42 points, pre-registered) exceed those of an oracle routing by realized accuracy gain (1-11, post hoc). Per-conversation stickiness, per-user budget bands, and pooled parity fail, the last as categories'shifts differ in size or sign. A post hoc exact per-user rate hides only even-prefix strong counts and forfeits most self-assessed routing value; it preserves odd-position decisions, from which a post hoc log attack reaches AUC 0.73 after 20 RouteLLM requests (exploratory).",
+      "identifiers": [
+        "SemanticScholar:a1de1e8d0cf2a884a43e4725306991befbbd1afe"
+      ],
+      "semantic_scholar_id": "a1de1e8d0cf2a884a43e4725306991befbbd1afe",
+      "canonical_id": "arXiv:2610.09981",
+      "arxiv_id": "2610.09981",
+      "doi": "10.48550/arXiv.2610.09981",
+      "authors": [
+        "Teng-Ruei Chen"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 72,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2603.12485",
+      "identity_tokens": [
+        "id:DOI:10.1145/3798231",
+        "id:SemanticScholar:885b4f54bcd6c90ee9e9ec8b2e0065b37f5a168f",
+        "id:arXiv:2603.12485",
+        "title:hunting cuda bugs at scale with cufuzz",
+        "url:https://arxiv.org/abs/2603.12485"
+      ],
+      "record": {
+        "title": "Hunting CUDA Bugs at Scale with cuFuzz",
+        "source_url": "https://arxiv.org/abs/2603.12485",
+        "year": 2026,
+        "published": "2026-03-12",
+        "venue": "Proc. ACM Program. Lang.",
+        "citation_count": 6,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "GPUs play an increasingly important role in modern software. However, the heterogeneous host-device execution model and expanding software stacks make GPU programs prone to memory-safety and concurrency bugs that evade static analysis. While fuzz-testing, combined with dynamic error checking tools, offers a plausible solution, it remains underutilized for GPUs. In this work, we identify three main obstacles limiting prior GPU fuzzing efforts: (1) kernel-level fuzzing leading to false positives, (2) lack of device-side coverage-guided feedback, and (3) incompatibility between coverage and sanitization tools. We present cuFuzz, the first CUDA-oriented fuzzer that makes GPU fuzzing practical by addressing these obstacles. cuFuzz uses whole program fuzzing to avoid false positives from independently fuzzing device-side kernels. It leverages NVBit to instrument device-side instructions and merges the resultant coverage with compiler-based host coverage. Finally, cuFuzz decouples sanitization from coverage collection by executing host- and device-side sanitizers in separate processes. cuFuzz uncovers 43 previously unknown bugs (19 in commercial libraries) across 14 CUDA programs, including illegal memory accesses, uninitialized reads, and data races. cuFuzz achieves significantly more discovered edges and unique inputs compared to baseline approaches, especially on closed-source targets. Moreover, we quantify the execution time overheads of the different cuFuzz components and add persistent-mode support to improve the overall fuzzing throughput. Our results demonstrate that cuFuzz is an effective and deployable addition to the GPU testing toolbox. cuFuzz is publicly available at https://github.com/NVlabs/cuFuzz/.",
+        "identifiers": [
+          "SemanticScholar:885b4f54bcd6c90ee9e9ec8b2e0065b37f5a168f"
+        ],
+        "semantic_scholar_id": "885b4f54bcd6c90ee9e9ec8b2e0065b37f5a168f",
+        "canonical_id": "arXiv:2603.12485",
+        "arxiv_id": "2603.12485",
+        "doi": "10.1145/3798231",
+        "authors": [
+          "Mohamed Tarek Ibn Ziad",
+          "Christos Kozyrakis"
+        ],
+        "priority": 106,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 6,
+          "citation_count": 6,
+          "total": 106,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 281,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2606.18284",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2606.18284",
+        "id:SemanticScholar:7b1f168bbb5d0f98b850a901908a94494c847bf8",
+        "id:arXiv:2606.18284",
+        "title:breaking the solver bottleneck training task generators at the learnable frontier",
+        "url:https://arxiv.org/abs/2606.18284"
+      ],
+      "record": {
+        "title": "Breaking the Solver Bottleneck: Training Task Generators at the Learnable Frontier",
+        "source_url": "https://arxiv.org/abs/2606.18284",
+        "year": 2026,
+        "published": "2026-06-10",
+        "venue": "arXiv.org",
+        "citation_count": 4,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "The limiting resource for training agents via reinforcement learning (RL) is increasingly frontier task supply: valid, solvable tasks just difficult enough to train the current model. As reasoning and agentic models improve, fixed task distributions saturate, while naive synthetic generation yields tasks that are trivial, impossible, or ill-posed. Training a task generator with RL to optimize validity and learnability can address this bottleneck, but direct optimization requires repeated solver rollouts per candidate. For software-engineering (SWE) tasks, a single rollout can take tens of minutes; solver-in-the-loop generator training is intractable. We introduce PROPEL, a solver-amortized framework for training task generators at the targeted solve rate. PROPEL trains a lightweight activation probe on a one-time labeled corpus of generated tasks and solver outcomes. The probe predicts target-solver pass rate from a frozen generator reference model and serves as a proxy for solve rate during generator optimization, reducing generator evaluation to a single forward pass. Across math, code, and software-engineering at multiple model scales, PROPEL shifts generation toward the targeted solve rate: for coding, tasks generated at the learnable frontier increase from $10.1\\% \\rightarrow 20.0\\%$ for a Qwen2.5-3B-Instruct solver and from $5.3\\% \\rightarrow 12.6\\%$ for a Qwen2.5-7B-Instruct solver. For SWE, PROPEL increases the share of generations at the targeted solve rate from $9.8\\% \\rightarrow 19.6\\%$ for Qwen3.5-27B on repositories not seen during training of probe and generator.",
+        "identifiers": [
+          "SemanticScholar:7b1f168bbb5d0f98b850a901908a94494c847bf8"
+        ],
+        "semantic_scholar_id": "7b1f168bbb5d0f98b850a901908a94494c847bf8",
+        "canonical_id": "arXiv:2606.18284",
+        "arxiv_id": "2606.18284",
+        "doi": "10.48550/arXiv.2606.18284",
+        "authors": [
+          "Lorenz Wolf",
+          "Connor Watts",
+          "Roger Creus Castanyer",
+          "Geoffrey Bradway",
+          "Max Lin",
+          "Augustine N. Mavor-Parker",
+          "Matthew Daborn-Sargent"
+        ],
+        "priority": 104,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 4,
+          "citation_count": 4,
+          "total": 104,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 191,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2601.15313",
+      "identity_tokens": [
+        "id:SemanticScholar:10397360c8b5eb758391216e586831d4b557eb98",
+        "id:arXiv:2601.15313",
+        "title:attention is not retention the orthogonality constraint in infinitecontext architectures",
+        "url:https://arxiv.org/abs/2601.15313"
+      ],
+      "record": {
+        "title": "Attention Is Not Retention: The Orthogonality Constraint in Infinite-Context Architectures",
+        "source_url": "https://arxiv.org/abs/2601.15313",
+        "year": 2026,
+        "published": "2026-01-14",
+        "venue": null,
+        "citation_count": 2,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Biological memory solves a problem that eludes current AI: storing specific episodic facts without corrupting general semantic knowledge. Complementary Learning Systems theory explains this through two subsystems - a fast hippocampal system using sparse, pattern-separated representations for episodes, and a slow neocortical system using distributed representations for statistical regularities. Current AI systems lack this separation, attempting to serve both functions through neural weights alone. We identify the Orthogonality Constraint: reliable memory requires orthogonal keys, but semantic embeddings cannot be orthogonal because training clusters similar concepts together. The result is Semantic Interference (connecting to what cognitive psychologists have long observed in human memory), where neural systems writing facts into shared continuous parameters collapse to near-random accuracy within tens of semantically related facts. Through semantic density (rho), the mean pairwise cosine similarity, we show collapse occurs at N=5 facts (rho>0.6) or N ~ 20-75 (moderate rho). We validate across modalities: 16,309 Wikipedia facts, scientific measurements (rho = 0.96, 0.02% accuracy at N=10,000), and image embeddings (rho = 0.82, 0.05% at N=2,000). This failure is geometric - no increase in model capacity can overcome interference when keys share semantic overlap. We propose Knowledge Objects (KOs): structured facts with hash-based identity, controlled vocabularies, and explicit version chains. On Wikipedia facts, KO retrieval achieves 45.7% where Modern Hopfield Networks collapse to near-zero; hash-based retrieval maintains 100%. Production systems (Claude Memory, ChatGPT Memory) store unstructured text, causing schema drift (40-70% consistency) and version ambiguity. Knowledge Objects provide the discrete hippocampal component that enables reliable bicameral memory.",
+        "identifiers": [
+          "SemanticScholar:10397360c8b5eb758391216e586831d4b557eb98"
+        ],
+        "semantic_scholar_id": "10397360c8b5eb758391216e586831d4b557eb98",
+        "canonical_id": "arXiv:2601.15313",
+        "arxiv_id": "2601.15313",
+        "authors": [
+          "O. Zahn",
+          "Matt Beton",
+          "Simran Chana"
+        ],
+        "priority": 102,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 2,
+          "citation_count": 2,
+          "total": 102,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 338,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2605.04897",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2605.04897",
+        "id:SemanticScholar:eab56f0142f960d60617400d15a26492bcb7feac",
+        "id:arXiv:2605.04897",
+        "title:storage is not memory a retrievalcentered architecture for agent recall",
+        "url:https://arxiv.org/abs/2605.04897"
+      ],
+      "record": {
+        "title": "Storage Is Not Memory: A Retrieval-Centered Architecture for Agent Recall",
+        "source_url": "https://arxiv.org/abs/2605.04897",
+        "year": 2026,
+        "published": "2026-05-06",
+        "venue": "arXiv.org",
+        "citation_count": 2,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Extraction at ingestion is the wrong primitive for agent memory: content discarded before the query is known cannot be recovered at retrieval time. We propose True Memory, a six-layer architecture that shifts the center of the system from a storage schema to a multi-stage retrieval pipeline operating over events preserved verbatim. The full system runs as a single SQLite file on commodity CPU with no external database, vector index, graph store, or GPU. On LoCoMo (1,540 questions across 10 multi-session conversations), True Memory Pro reaches 93.0% accuracy (3-run mean) against 61.4% for Mem0, 65.4% for Supermemory, approximately 71% for Zep, and 94.5% for EverMemOS under a matched gpt-4.1-mini answer model. On LongMemEval (500 questions), True Memory Pro reaches 87.8% (3-run mean). On BEAM-1M (700 questions at the 1-million-token scale), True Memory Pro reaches 76.6% (3-run mean), above the prior published result of 73.9% for Hindsight. A 56-configuration ablation shows a 1.3-percentage-point spread within the top-performing configuration family.",
+        "identifiers": [
+          "SemanticScholar:eab56f0142f960d60617400d15a26492bcb7feac"
+        ],
+        "semantic_scholar_id": "eab56f0142f960d60617400d15a26492bcb7feac",
+        "canonical_id": "arXiv:2605.04897",
+        "arxiv_id": "2605.04897",
+        "doi": "10.48550/arXiv.2605.04897",
+        "authors": [
+          "Joshua Adler",
+          "Guy Zehavi"
+        ],
+        "priority": 102,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 2,
+          "citation_count": 2,
+          "total": 102,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 226,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2610.09981",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2610.09981",
+        "id:SemanticScholar:a1de1e8d0cf2a884a43e4725306991befbbd1afe",
+        "id:arXiv:2610.09981",
+        "title:sensitivetopic leakage through llm routing metadata measurement and mitigation",
+        "url:https://arxiv.org/abs/2610.09981"
+      ],
+      "record": {
+        "title": "Sensitive-Topic Leakage Through LLM Routing Metadata: Measurement and Mitigation",
+        "source_url": "https://arxiv.org/abs/2610.09981",
+        "year": 2026,
+        "published": "2026-10-07",
+        "venue": "arXiv.org",
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "LLM routers pick a cheap or expensive model per request by its content, and many gateways and some cloud platforms can log that choice with content logging off. We measure this privacy channel beyond token counts, accounting for noisy labels and repeated prompts. We run pre-registered studies on 1.7 million real requests (WildChat-1M, LMSYS-Chat-1M) with two cost/quality routers and a domain router, survey eleven systems'logging, and test post-processing defenses. At matched length, the shift's direction depends on category and router. For RouteLLM at the 50% operating point, harassment and self-harm requests reach the strong model 19 points less often than comparable ones on prompts unseen in exploration, medical requests (exploratory: LLM labels failed their gate) 31 points less often on distinct prompts (both post hoc), and sexual requests 10 points more often (secondary); the other router's four are negative. Twenty RouteLLM decisions separate frequent medical askers with AUC 0.71, exploratory and below the pre-registered primary endpoint's 0.75 (domain router: 0.92, an upper estimate). Per-category length-matched parity with accurate labels removes the gap on real traffic, costing at most 0.2 accuracy points on RouterBench (post hoc), where routers'gaps on sensitive subjects (13-42 points, pre-registered) exceed those of an oracle routing by realized accuracy gain (1-11, post hoc). Per-conversation stickiness, per-user budget bands, and pooled parity fail, the last as categories'shifts differ in size or sign. A post hoc exact per-user rate hides only even-prefix strong counts and forfeits most self-assessed routing value; it preserves odd-position decisions, from which a post hoc log attack reaches AUC 0.73 after 20 RouteLLM requests (exploratory).",
+        "identifiers": [
+          "SemanticScholar:a1de1e8d0cf2a884a43e4725306991befbbd1afe"
+        ],
+        "semantic_scholar_id": "a1de1e8d0cf2a884a43e4725306991befbbd1afe",
+        "canonical_id": "arXiv:2610.09981",
+        "arxiv_id": "2610.09981",
+        "doi": "10.48550/arXiv.2610.09981",
+        "authors": [
+          "Teng-Ruei Chen"
+        ],
+        "priority": 101,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 101,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 72,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:18ed0a3ae69c987ad8528277c8bef336be90ff893f32c7abd66a3b2e1e34f49a",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

@@ -1,0 +1,165 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-d904b7b0e64b0482-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-d904b7b0e64b",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2206.10558"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 1,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "e55a3d6caf0dc71dd276500bf2c92cc3642374d5",
+  "raw_search_result_count": 1,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 1,
+  "provider_progress": {
+    "requested_count": 1,
+    "status_counts": {
+      "allowed": 1,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-18T18:00:09.534829+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2206.10558",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "EnvPool: A Highly Parallel Reinforcement Learning Environment Execution Engine",
+      "source_url": "https://arxiv.org/abs/2206.10558",
+      "year": 2022,
+      "published": "2022-06-21",
+      "venue": "Neural Information Processing Systems",
+      "citation_count": 102,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "There has been significant progress in developing reinforcement learning (RL) training systems. Past works such as IMPALA, Apex, Seed RL, Sample Factory, and others, aim to improve the system's overall throughput. In this paper, we aim to address a common bottleneck in the RL training system, i.e., parallel environment execution, which is often the slowest part of the whole system but receives little attention. With a curated design for paralleling RL environments, we have improved the RL environment simulation speed across different hardware setups, ranging from a laptop and a modest workstation, to a high-end machine such as NVIDIA DGX-A100. On a high-end machine, EnvPool achieves one million frames per second for the environment execution on Atari environments and three million frames per second on MuJoCo environments. When running EnvPool on a laptop, the speed is 2.8x that of the Python subprocess. Moreover, great compatibility with existing RL training libraries has been demonstrated in the open-sourced community, including CleanRL, rl_games, DeepMind Acme, etc. Finally, EnvPool allows researchers to iterate their ideas at a much faster pace and has great potential to become the de facto RL environment execution engine. Example runs show that it only takes five minutes to train agents to play Atari Pong and MuJoCo Ant on a laptop. EnvPool is open-sourced at https://github.com/sail-sg/envpool.",
+      "identifiers": [
+        "SemanticScholar:7c38c3ca8178cf82ac87961ca42a30baa13c57ae"
+      ],
+      "semantic_scholar_id": "7c38c3ca8178cf82ac87961ca42a30baa13c57ae",
+      "canonical_id": "arXiv:2206.10558",
+      "arxiv_id": "2206.10558",
+      "doi": "10.48550/arXiv.2206.10558",
+      "authors": [
+        "Jiayi Weng",
+        "Min Lin",
+        "Shengyi Huang",
+        "B. Liu",
+        "Denys Makoviichuk",
+        "Viktor Makoviychuk",
+        "Zi-Chen Liu",
+        "Yufan Song",
+        "Ting-Dan Luo",
+        "Yu-Kun Jiang",
+        "Zhong-Wen Xu",
+        "Shui-Cheng Yan"
+      ],
+      "priority": 112,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 0,
+        "prestigious_venue": 10,
+        "citations": 102,
+        "citation_count": 102,
+        "total": 112,
+        "is_fresh": false,
+        "is_recent_cited": false,
+        "freshness_age_days": 1641,
+        "matched_prestigious_venue": "Neural Information Processing Systems"
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2206.10558",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2206.10558",
+        "id:SemanticScholar:7c38c3ca8178cf82ac87961ca42a30baa13c57ae",
+        "id:arXiv:2206.10558",
+        "title:envpool a highly parallel reinforcement learning environment execution engine",
+        "url:https://arxiv.org/abs/2206.10558"
+      ],
+      "record": {
+        "title": "EnvPool: A Highly Parallel Reinforcement Learning Environment Execution Engine",
+        "source_url": "https://arxiv.org/abs/2206.10558",
+        "year": 2022,
+        "published": "2022-06-21",
+        "venue": "Neural Information Processing Systems",
+        "citation_count": 102,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "There has been significant progress in developing reinforcement learning (RL) training systems. Past works such as IMPALA, Apex, Seed RL, Sample Factory, and others, aim to improve the system's overall throughput. In this paper, we aim to address a common bottleneck in the RL training system, i.e., parallel environment execution, which is often the slowest part of the whole system but receives little attention. With a curated design for paralleling RL environments, we have improved the RL environment simulation speed across different hardware setups, ranging from a laptop and a modest workstation, to a high-end machine such as NVIDIA DGX-A100. On a high-end machine, EnvPool achieves one million frames per second for the environment execution on Atari environments and three million frames per second on MuJoCo environments. When running EnvPool on a laptop, the speed is 2.8x that of the Python subprocess. Moreover, great compatibility with existing RL training libraries has been demonstrated in the open-sourced community, including CleanRL, rl_games, DeepMind Acme, etc. Finally, EnvPool allows researchers to iterate their ideas at a much faster pace and has great potential to become the de facto RL environment execution engine. Example runs show that it only takes five minutes to train agents to play Atari Pong and MuJoCo Ant on a laptop. EnvPool is open-sourced at https://github.com/sail-sg/envpool.",
+        "identifiers": [
+          "SemanticScholar:7c38c3ca8178cf82ac87961ca42a30baa13c57ae"
+        ],
+        "semantic_scholar_id": "7c38c3ca8178cf82ac87961ca42a30baa13c57ae",
+        "canonical_id": "arXiv:2206.10558",
+        "arxiv_id": "2206.10558",
+        "doi": "10.48550/arXiv.2206.10558",
+        "authors": [
+          "Jiayi Weng",
+          "Min Lin",
+          "Shengyi Huang",
+          "B. Liu",
+          "Denys Makoviichuk",
+          "Viktor Makoviychuk",
+          "Zi-Chen Liu",
+          "Yufan Song",
+          "Ting-Dan Luo",
+          "Yu-Kun Jiang",
+          "Zhong-Wen Xu",
+          "Shui-Cheng Yan"
+        ],
+        "priority": 112,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 0,
+          "prestigious_venue": 10,
+          "citations": 102,
+          "citation_count": 102,
+          "total": 112,
+          "is_fresh": false,
+          "is_recent_cited": false,
+          "freshness_age_days": 1641,
+          "matched_prestigious_venue": "Neural Information Processing Systems"
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:677a25d02bed73a7f9184195b9dce81dbc1bcf41ec9e6adcd7f6f7cd32bb44ae",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}

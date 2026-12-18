@@ -1,0 +1,513 @@
+{
+  "schema_version": 3,
+  "operation": "precheck_discovery_candidates",
+  "ok": true,
+  "request_id": "libimp-9d98a4a96bbef649-pre01",
+  "collector_id": "library-candidate-intake",
+  "run_key": "library-import-9d98a4a96bbe",
+  "axis": "library-candidate-intake",
+  "provider": "candidate_id_lookup",
+  "source_url": "identifier://approved-public-apis",
+  "mode": "explicit_identifiers",
+  "identifiers": [
+    "arXiv:2603.25378",
+    "arXiv:2604.17009",
+    "arXiv:2606.26806",
+    "arXiv:2610.21055",
+    "arXiv:2610.32794"
+  ],
+  "reconsider_identifiers": [],
+  "target_unseen": 5,
+  "page_size": null,
+  "pages_fetched": 1,
+  "next_cursor": null,
+  "target_reached": true,
+  "provider_exhausted": true,
+  "max_pages_reached": false,
+  "stop_reason": "EXPLICIT_IDENTIFIERS_PROCESSED",
+  "evaluation_allowed": true,
+  "decision": "READY_FOR_EVALUATION",
+  "snapshot_source_commit": "e55a3d6caf0dc71dd276500bf2c92cc3642374d5",
+  "raw_search_result_count": 5,
+  "retrieval_duplicate_filtered_count": 0,
+  "represented_paper_match_filtered_count": 0,
+  "rejection_ledger_filtered_count": 0,
+  "intra_batch_duplicate_filtered_count": 0,
+  "unresolved_identity_count": 0,
+  "unseen_result_count": 5,
+  "provider_progress": {
+    "requested_count": 5,
+    "status_counts": {
+      "allowed": 5,
+      "filtered_by_snapshot": 0,
+      "provider_unresolved": 0,
+      "provider_error": 0,
+      "intra_batch_duplicate": 0
+    },
+    "lookup_routes": [
+      "semantic_scholar_batch"
+    ]
+  },
+  "progress_observed_at": "2026-12-18T18:00:15.962529+00:00",
+  "preload_id": null,
+  "preload_seed": false,
+  "preload_cache_used": false,
+  "preload_cached_pages_used": 0,
+  "preload_live_pages_fetched": 0,
+  "preload_source_request_id": null,
+  "candidate_statuses": [
+    {
+      "requested_id": "arXiv:2603.25378",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2604.17009",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2606.26806",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2610.21055",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    },
+    {
+      "requested_id": "arXiv:2610.32794",
+      "status": "allowed",
+      "lookup_route": "semantic_scholar_batch"
+    }
+  ],
+  "results": [
+    {
+      "title": "Athanor: An Agent-Native System for Autonomous Post-Training Research",
+      "source_url": "https://arxiv.org/abs/2610.21055",
+      "year": 2026,
+      "published": "2026-10-15",
+      "venue": "arXiv.org",
+      "citation_count": 7,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Recursive self-improvement, in which AI systems build stronger AI systems, is one promising route to superintelligence. We study a weaker form that can be measured today: frontier agents post-training a small raw base model with public data, as a test of their research potential. We build Athanor, an open agent-native system for autonomous post-training research (AutoPostTrain) on real GPUs. We give the agents full research autonomy, low-friction engineering tools, and efficient starter code. The agents carry out the research themselves: they read datasets and evaluation results, build their training data, write and modify training algorithms, tune hyperparameters, and analyze the results to decide what to try next. They work in a sandbox and cannot use external teacher models. Athanor's services supply frozen evaluation, managed jobs, decontaminated data, a persistent research record, and a held-out suite the agents are unaware of. In a 104-hour campaign, a team of four Claude Opus 5.5 agents, each on an eight-GPU node and given no research advice, improves Qwen3-4B-Base from 15.9 to 67.3 on a six-task development suite and from 9.2 to 48.2 on a held-out suite, against 66.5 and 47.9 for the official Qwen3-4B-Instruct-2507. To our knowledge, this is the first demonstration that a team of frontier agents can autonomously post-train a raw base model into a cross-domain generalist model that matches or surpasses the official instruct version on average. The campaign's full record shows that the agents reach this level by recombining known methods and each other's models: SFT on public reasoning data, RL with a rollout change one agent introduced, weight merges across agents, and rounds of self-distillation. With execution handled, today's agents already have the engineering and research ability to conquer this task. We hope Athanor provides a foundation for scaling autonomous AI research.",
+      "identifiers": [
+        "SemanticScholar:16c5ae5dbb26b86c5ee1c338926ac8001fbd190f"
+      ],
+      "semantic_scholar_id": "16c5ae5dbb26b86c5ee1c338926ac8001fbd190f",
+      "canonical_id": "arXiv:2610.21055",
+      "arxiv_id": "2610.21055",
+      "doi": "10.48550/arXiv.2610.21055",
+      "authors": [
+        "Yu-Fa Zhou",
+        "Yichen Wang",
+        "Jia-Kun Fan",
+        "Zi-Qi Shu",
+        "Zhi-Chao Liu",
+        "An-Ru R. Zhang",
+        "Neiwen Ling",
+        "Zi-Jun Wei"
+      ],
+      "priority": 107,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 7,
+        "citation_count": 7,
+        "total": 107,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 64,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Small Model as Master Orchestrator: Learning Unified Agent-Tool Orchestration with Parallel Subtask Decomposition",
+      "source_url": "https://arxiv.org/abs/2604.17009",
+      "year": 2026,
+      "published": "2026-04-18",
+      "venue": "arXiv.org",
+      "citation_count": 2,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Multi-agent systems (MAS) demonstrate clear advantages in tackling complex problems by coordinating diverse agents and external tools. However, most existing orchestration methods rely on static workflows or serial agent scheduling, and are further constrained by heterogeneous interface protocols between tools and agents. This leads to high system complexity and poor extensibility. To mitigate these issues, we propose Agent-as-Tool, a unified parallel orchestration paradigm that abstracts both agents and tools into a standardized, learnable action space with protocol normalization and explicit state feedback. Building on this paradigm, we train a lightweight orchestrator, ParaManager, which decouples planning decisions from subtask solving, enabling state-aware parallel subtask decomposition, delegation, and asynchronous execution. For training, we adopt a two-stage ParaManager training pipeline. It improves robustness by incorporating supervised fine-tuning (SFT) trajectories equipped with recovery mechanisms, and further applies reinforcement learning (RL) to achieve an optimal balance among task success, protocol compliance, diversity, and reasoning efficiency. Experiments show that ParaManager achieves strong performance across multiple benchmarks and exhibits robust generalization under unseen model pools.",
+      "identifiers": [
+        "SemanticScholar:15a36eb4ea8c447cf95ed4a735d9597ad39adc0c"
+      ],
+      "semantic_scholar_id": "15a36eb4ea8c447cf95ed4a735d9597ad39adc0c",
+      "canonical_id": "arXiv:2604.17009",
+      "arxiv_id": "2604.17009",
+      "doi": "10.48550/arXiv.2604.17009",
+      "authors": [
+        "Wen-Zhen Yuan",
+        "Wu-Tao Xiong",
+        "Fan-Chen Yu",
+        "Sheng-Ji Tang",
+        "Ting Liu",
+        "Tao Chen",
+        "Peng Ye",
+        "Yu-Zhuo Fu",
+        "Wan-Li Ouyang",
+        "Lei Bai"
+      ],
+      "priority": 102,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 2,
+        "citation_count": 2,
+        "total": 102,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 244,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "PRISM: Dynamic Primitive-Based Forecasting for Large-Scale GPU Cluster Workloads",
+      "source_url": "https://arxiv.org/abs/2603.25378",
+      "year": 2026,
+      "published": "2026-03-26",
+      "venue": "Design Automation Conference",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Accurately forecasting GPU workloads is essential for AI infrastructure, enabling efficient scheduling, resource allocation, and power management. Modern workloads are highly volatile, multiple periodicity, and heterogeneous, making them challenging for traditional predictors. We propose PRISM, a primitive-based compositional forecasting framework combining dictionary-driven temporal decomposition with adaptive spectral refinement. This dual representation extracts stable, interpretable workload signatures across diverse GPU jobs. Evaluated on large-scale production traces, PRISM achieves state-of-the-art results. It significantly reduces burst-phase errors, providing a robust, architecture-aware foundation for dynamic resource management in GPU-powered AI platforms.",
+      "identifiers": [
+        "SemanticScholar:848fa556f4115ed3345315de7d140db62296fcb9"
+      ],
+      "semantic_scholar_id": "848fa556f4115ed3345315de7d140db62296fcb9",
+      "canonical_id": "arXiv:2603.25378",
+      "arxiv_id": "2603.25378",
+      "doi": "10.1145/3770743.3804350",
+      "authors": [
+        "Xin Wu",
+        "Fei Teng",
+        "Xing-Wang Li",
+        "Bin Zheng",
+        "Qiang Duan"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 267,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Memory Depth, Not Memory Access: Selective Parametric Consolidation for Long-Running Language Agents",
+      "source_url": "https://arxiv.org/abs/2606.26806",
+      "year": 2026,
+      "published": "2026-06-25",
+      "venue": "arXiv.org",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Long-running language agents need more than memory access. Retrieval systems can fetch past facts at query time, but they do not decide which experiences should continue to shape behavior after the working context is unloaded. We study this separate problem as memory depth: durable goal-conditioned tendencies written into a small parametric store. We introduce the loop-drift protocol, a controlled stress test in which the retrieval index remains intact while working context is unloaded and goal-conditioned behavior must persist under long-loop interference. We evaluate EVAF, a surprise- and valence-gated LoRA consolidation mechanism. Across GPT-2 and TinyLlama, retrieval is strongest on shallow factual recall (short-fact accuracy 0.956--0.973), while EVAF is strongest on goal persistence and post-unload recovery (0.812--0.904) with only 2--3 parametric writes per 200 events. Mechanism controls show that selective consolidation factorizes into two controllable dimensions: selection and actuation. Matched random gates isolate selection beyond sparse writing; fixed-inner controls across GPT-2, TinyLlama, and Mistral-7B show that inner-loop write strength is model-dependent; and a Mistral-7B matched-gate inversion reveals asymmetric selection-actuation coupling under miscalibrated actuation. Public Memora event streams serve as an external diagnostic, exposing stale-memory invalidation as an unresolved boundary. Within this probe, selective parametric consolidation supplies memory depth distinct from and complementary to retrieval access.",
+      "identifiers": [
+        "SemanticScholar:c42a09124d77d210cadd7c7e1bb57c37e7963cfd"
+      ],
+      "semantic_scholar_id": "c42a09124d77d210cadd7c7e1bb57c37e7963cfd",
+      "canonical_id": "arXiv:2606.26806",
+      "arxiv_id": "2606.26806",
+      "doi": "10.48550/arXiv.2606.26806",
+      "authors": [
+        "Haoliang Han"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 176,
+        "matched_prestigious_venue": null
+      }
+    },
+    {
+      "title": "Consommé: Conditioned Token Merging for Split Inference",
+      "source_url": "https://arxiv.org/abs/2610.32794",
+      "year": 2026,
+      "published": "2026-10-23",
+      "venue": "arXiv.org",
+      "citation_count": 1,
+      "citation_count_source": "semantic_scholar",
+      "abstract": "Split inference partitions a Vision Transformer between a resource-constrained edge device and a server. However, transmitting intermediate tokens across the communication channel is costly. Deploying fine-tuned backbones to every endpoint becomes expensive as well. We study token reduction for split inference under a frozen backbone, where only a small adapter is shipped. We observe that the CLS token plays a dual role: it acts as the global summary the receiver needs for classification, and it serves as a signal on which patches to keep. We propose Consomm\\'e, a method utilizing both characteristics. There, an information bottleneck compresses the CLS token into a compact latent which is transmitted in place of the full CLS token and conditions a learned patch gate merging patches into exactly $k$ tokens via soft assignment. It reaches any budget in a single step, thus escaping the per-layer cap of bipartite matching (BPM). On DeiT-S/T, it leads all methods at aggressive token budgets and remains operable at shallow splits where BPM cannot operate, while matching fine-tuned methods at gentle budgets at a fraction of their deployment cost.",
+      "identifiers": [
+        "SemanticScholar:03ccd513710472c32a4f912d7c17103a54c6d2c3"
+      ],
+      "semantic_scholar_id": "03ccd513710472c32a4f912d7c17103a54c6d2c3",
+      "canonical_id": "arXiv:2610.32794",
+      "arxiv_id": "2610.32794",
+      "doi": "10.48550/arXiv.2610.32794",
+      "authors": [
+        "Man Ngo",
+        "J. Rellermeyer"
+      ],
+      "priority": 101,
+      "priority_breakdown": {
+        "policy": "candidate-priority-v2",
+        "freshness": 100,
+        "prestigious_venue": 0,
+        "citations": 1,
+        "citation_count": 1,
+        "total": 101,
+        "is_fresh": true,
+        "is_recent_cited": true,
+        "freshness_age_days": 56,
+        "matched_prestigious_venue": null
+      }
+    }
+  ],
+  "allowed_records": [
+    {
+      "primary_identity": "id:arXiv:2610.21055",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2610.21055",
+        "id:SemanticScholar:16c5ae5dbb26b86c5ee1c338926ac8001fbd190f",
+        "id:arXiv:2610.21055",
+        "title:athanor an agentnative system for autonomous posttraining research",
+        "url:https://arxiv.org/abs/2610.21055"
+      ],
+      "record": {
+        "title": "Athanor: An Agent-Native System for Autonomous Post-Training Research",
+        "source_url": "https://arxiv.org/abs/2610.21055",
+        "year": 2026,
+        "published": "2026-10-15",
+        "venue": "arXiv.org",
+        "citation_count": 7,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Recursive self-improvement, in which AI systems build stronger AI systems, is one promising route to superintelligence. We study a weaker form that can be measured today: frontier agents post-training a small raw base model with public data, as a test of their research potential. We build Athanor, an open agent-native system for autonomous post-training research (AutoPostTrain) on real GPUs. We give the agents full research autonomy, low-friction engineering tools, and efficient starter code. The agents carry out the research themselves: they read datasets and evaluation results, build their training data, write and modify training algorithms, tune hyperparameters, and analyze the results to decide what to try next. They work in a sandbox and cannot use external teacher models. Athanor's services supply frozen evaluation, managed jobs, decontaminated data, a persistent research record, and a held-out suite the agents are unaware of. In a 104-hour campaign, a team of four Claude Opus 5.5 agents, each on an eight-GPU node and given no research advice, improves Qwen3-4B-Base from 15.9 to 67.3 on a six-task development suite and from 9.2 to 48.2 on a held-out suite, against 66.5 and 47.9 for the official Qwen3-4B-Instruct-2507. To our knowledge, this is the first demonstration that a team of frontier agents can autonomously post-train a raw base model into a cross-domain generalist model that matches or surpasses the official instruct version on average. The campaign's full record shows that the agents reach this level by recombining known methods and each other's models: SFT on public reasoning data, RL with a rollout change one agent introduced, weight merges across agents, and rounds of self-distillation. With execution handled, today's agents already have the engineering and research ability to conquer this task. We hope Athanor provides a foundation for scaling autonomous AI research.",
+        "identifiers": [
+          "SemanticScholar:16c5ae5dbb26b86c5ee1c338926ac8001fbd190f"
+        ],
+        "semantic_scholar_id": "16c5ae5dbb26b86c5ee1c338926ac8001fbd190f",
+        "canonical_id": "arXiv:2610.21055",
+        "arxiv_id": "2610.21055",
+        "doi": "10.48550/arXiv.2610.21055",
+        "authors": [
+          "Yu-Fa Zhou",
+          "Yichen Wang",
+          "Jia-Kun Fan",
+          "Zi-Qi Shu",
+          "Zhi-Chao Liu",
+          "An-Ru R. Zhang",
+          "Neiwen Ling",
+          "Zi-Jun Wei"
+        ],
+        "priority": 107,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 7,
+          "citation_count": 7,
+          "total": 107,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 64,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2604.17009",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2604.17009",
+        "id:SemanticScholar:15a36eb4ea8c447cf95ed4a735d9597ad39adc0c",
+        "id:arXiv:2604.17009",
+        "title:small model as master orchestrator learning unified agenttool orchestration with parallel subtask decomposition",
+        "url:https://arxiv.org/abs/2604.17009"
+      ],
+      "record": {
+        "title": "Small Model as Master Orchestrator: Learning Unified Agent-Tool Orchestration with Parallel Subtask Decomposition",
+        "source_url": "https://arxiv.org/abs/2604.17009",
+        "year": 2026,
+        "published": "2026-04-18",
+        "venue": "arXiv.org",
+        "citation_count": 2,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Multi-agent systems (MAS) demonstrate clear advantages in tackling complex problems by coordinating diverse agents and external tools. However, most existing orchestration methods rely on static workflows or serial agent scheduling, and are further constrained by heterogeneous interface protocols between tools and agents. This leads to high system complexity and poor extensibility. To mitigate these issues, we propose Agent-as-Tool, a unified parallel orchestration paradigm that abstracts both agents and tools into a standardized, learnable action space with protocol normalization and explicit state feedback. Building on this paradigm, we train a lightweight orchestrator, ParaManager, which decouples planning decisions from subtask solving, enabling state-aware parallel subtask decomposition, delegation, and asynchronous execution. For training, we adopt a two-stage ParaManager training pipeline. It improves robustness by incorporating supervised fine-tuning (SFT) trajectories equipped with recovery mechanisms, and further applies reinforcement learning (RL) to achieve an optimal balance among task success, protocol compliance, diversity, and reasoning efficiency. Experiments show that ParaManager achieves strong performance across multiple benchmarks and exhibits robust generalization under unseen model pools.",
+        "identifiers": [
+          "SemanticScholar:15a36eb4ea8c447cf95ed4a735d9597ad39adc0c"
+        ],
+        "semantic_scholar_id": "15a36eb4ea8c447cf95ed4a735d9597ad39adc0c",
+        "canonical_id": "arXiv:2604.17009",
+        "arxiv_id": "2604.17009",
+        "doi": "10.48550/arXiv.2604.17009",
+        "authors": [
+          "Wen-Zhen Yuan",
+          "Wu-Tao Xiong",
+          "Fan-Chen Yu",
+          "Sheng-Ji Tang",
+          "Ting Liu",
+          "Tao Chen",
+          "Peng Ye",
+          "Yu-Zhuo Fu",
+          "Wan-Li Ouyang",
+          "Lei Bai"
+        ],
+        "priority": 102,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 2,
+          "citation_count": 2,
+          "total": 102,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 244,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2603.25378",
+      "identity_tokens": [
+        "id:DOI:10.1145/3770743.3804350",
+        "id:SemanticScholar:848fa556f4115ed3345315de7d140db62296fcb9",
+        "id:arXiv:2603.25378",
+        "title:prism dynamic primitivebased forecasting for largescale gpu cluster workloads",
+        "url:https://arxiv.org/abs/2603.25378"
+      ],
+      "record": {
+        "title": "PRISM: Dynamic Primitive-Based Forecasting for Large-Scale GPU Cluster Workloads",
+        "source_url": "https://arxiv.org/abs/2603.25378",
+        "year": 2026,
+        "published": "2026-03-26",
+        "venue": "Design Automation Conference",
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Accurately forecasting GPU workloads is essential for AI infrastructure, enabling efficient scheduling, resource allocation, and power management. Modern workloads are highly volatile, multiple periodicity, and heterogeneous, making them challenging for traditional predictors. We propose PRISM, a primitive-based compositional forecasting framework combining dictionary-driven temporal decomposition with adaptive spectral refinement. This dual representation extracts stable, interpretable workload signatures across diverse GPU jobs. Evaluated on large-scale production traces, PRISM achieves state-of-the-art results. It significantly reduces burst-phase errors, providing a robust, architecture-aware foundation for dynamic resource management in GPU-powered AI platforms.",
+        "identifiers": [
+          "SemanticScholar:848fa556f4115ed3345315de7d140db62296fcb9"
+        ],
+        "semantic_scholar_id": "848fa556f4115ed3345315de7d140db62296fcb9",
+        "canonical_id": "arXiv:2603.25378",
+        "arxiv_id": "2603.25378",
+        "doi": "10.1145/3770743.3804350",
+        "authors": [
+          "Xin Wu",
+          "Fei Teng",
+          "Xing-Wang Li",
+          "Bin Zheng",
+          "Qiang Duan"
+        ],
+        "priority": 101,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 101,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 267,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2606.26806",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2606.26806",
+        "id:SemanticScholar:c42a09124d77d210cadd7c7e1bb57c37e7963cfd",
+        "id:arXiv:2606.26806",
+        "title:memory depth not memory access selective parametric consolidation for longrunning language agents",
+        "url:https://arxiv.org/abs/2606.26806"
+      ],
+      "record": {
+        "title": "Memory Depth, Not Memory Access: Selective Parametric Consolidation for Long-Running Language Agents",
+        "source_url": "https://arxiv.org/abs/2606.26806",
+        "year": 2026,
+        "published": "2026-06-25",
+        "venue": "arXiv.org",
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Long-running language agents need more than memory access. Retrieval systems can fetch past facts at query time, but they do not decide which experiences should continue to shape behavior after the working context is unloaded. We study this separate problem as memory depth: durable goal-conditioned tendencies written into a small parametric store. We introduce the loop-drift protocol, a controlled stress test in which the retrieval index remains intact while working context is unloaded and goal-conditioned behavior must persist under long-loop interference. We evaluate EVAF, a surprise- and valence-gated LoRA consolidation mechanism. Across GPT-2 and TinyLlama, retrieval is strongest on shallow factual recall (short-fact accuracy 0.956--0.973), while EVAF is strongest on goal persistence and post-unload recovery (0.812--0.904) with only 2--3 parametric writes per 200 events. Mechanism controls show that selective consolidation factorizes into two controllable dimensions: selection and actuation. Matched random gates isolate selection beyond sparse writing; fixed-inner controls across GPT-2, TinyLlama, and Mistral-7B show that inner-loop write strength is model-dependent; and a Mistral-7B matched-gate inversion reveals asymmetric selection-actuation coupling under miscalibrated actuation. Public Memora event streams serve as an external diagnostic, exposing stale-memory invalidation as an unresolved boundary. Within this probe, selective parametric consolidation supplies memory depth distinct from and complementary to retrieval access.",
+        "identifiers": [
+          "SemanticScholar:c42a09124d77d210cadd7c7e1bb57c37e7963cfd"
+        ],
+        "semantic_scholar_id": "c42a09124d77d210cadd7c7e1bb57c37e7963cfd",
+        "canonical_id": "arXiv:2606.26806",
+        "arxiv_id": "2606.26806",
+        "doi": "10.48550/arXiv.2606.26806",
+        "authors": [
+          "Haoliang Han"
+        ],
+        "priority": 101,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 101,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 176,
+          "matched_prestigious_venue": null
+        }
+      }
+    },
+    {
+      "primary_identity": "id:arXiv:2610.32794",
+      "identity_tokens": [
+        "id:DOI:10.48550/arxiv.2610.32794",
+        "id:SemanticScholar:03ccd513710472c32a4f912d7c17103a54c6d2c3",
+        "id:arXiv:2610.32794",
+        "title:consommé conditioned token merging for split inference",
+        "url:https://arxiv.org/abs/2610.32794"
+      ],
+      "record": {
+        "title": "Consommé: Conditioned Token Merging for Split Inference",
+        "source_url": "https://arxiv.org/abs/2610.32794",
+        "year": 2026,
+        "published": "2026-10-23",
+        "venue": "arXiv.org",
+        "citation_count": 1,
+        "citation_count_source": "semantic_scholar",
+        "abstract": "Split inference partitions a Vision Transformer between a resource-constrained edge device and a server. However, transmitting intermediate tokens across the communication channel is costly. Deploying fine-tuned backbones to every endpoint becomes expensive as well. We study token reduction for split inference under a frozen backbone, where only a small adapter is shipped. We observe that the CLS token plays a dual role: it acts as the global summary the receiver needs for classification, and it serves as a signal on which patches to keep. We propose Consomm\\'e, a method utilizing both characteristics. There, an information bottleneck compresses the CLS token into a compact latent which is transmitted in place of the full CLS token and conditions a learned patch gate merging patches into exactly $k$ tokens via soft assignment. It reaches any budget in a single step, thus escaping the per-layer cap of bipartite matching (BPM). On DeiT-S/T, it leads all methods at aggressive token budgets and remains operable at shallow splits where BPM cannot operate, while matching fine-tuned methods at gentle budgets at a fraction of their deployment cost.",
+        "identifiers": [
+          "SemanticScholar:03ccd513710472c32a4f912d7c17103a54c6d2c3"
+        ],
+        "semantic_scholar_id": "03ccd513710472c32a4f912d7c17103a54c6d2c3",
+        "canonical_id": "arXiv:2610.32794",
+        "arxiv_id": "2610.32794",
+        "doi": "10.48550/arXiv.2610.32794",
+        "authors": [
+          "Man Ngo",
+          "J. Rellermeyer"
+        ],
+        "priority": 101,
+        "priority_breakdown": {
+          "policy": "candidate-priority-v2",
+          "freshness": 100,
+          "prestigious_venue": 0,
+          "citations": 1,
+          "citation_count": 1,
+          "total": 101,
+          "is_fresh": true,
+          "is_recent_cited": true,
+          "freshness_age_days": 56,
+          "matched_prestigious_venue": null
+        }
+      }
+    }
+  ],
+  "receipt": "sha256:281ccd9e7cfda6253de779b230906228ee7dd8e241f1ab941e32854eb0790bc2",
+  "next_action": "Evaluate only records in results[] and reference this result_path/receipt from submit_discovery_round. Resolve provider_error and provider_unresolved candidates separately; neither status authorizes removal."
+}
