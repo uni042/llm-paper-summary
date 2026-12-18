@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3353f3cd95717235-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2604.17009",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2604.17009",
+    "identity_tokens": [
+      "arXiv:2604.17009"
+    ],
+    "reason": "全文読解の結果、主目的は小型オーケストレータParaManager（Qwen3-4B初期化）のオーケストレーション学習であり、Agent-as-Toolとしてエージェントとツールを統一アクション空間へ抽象化し、SFT（回復可能エラー軌跡＋マスク付き目的）とGRPO（正解・形式・多様性・効率報酬）で、状態依存のサブタスク分解・委譲・並列呼び出し（最大12ラウンド、各ラウンド最大4並列）を学習させる論文である。主評価は数学・GPQA・MMLU-pro・LiveCodeBenchの精度（全体平均70.48）であり、予算整合比較では数学平均精度82.34%、トークン55,063、遅延528.84秒と、直列版ParaManager-Serial（76.51%、46,801トークン、660.32秒）より壁時計時間が短い実測もある。ただしこの短縮は独立サブタスクのLLM／ツール呼び出しを重ねるタスク分解レベルの並列化の副次効果で、トークン総量は直列版よりむしろ増えており、バッチング、KVキャッシュ、プリフィル／デコード分離、GPU資源割当て、キューイング、サービングスケジューラ等の推論システム機構の提案・実測はない。効率報酬も軌跡長12,288トークンとツールコスト8単位へのソフト予算であり、推論基盤の効率化機構ではない。したがって並列実行と遅延実測の点で関連はあるがLLM推論システムへの直接貢献は薄く、即Researchの根拠が弱いためborderlineと判定した。",
+    "first_checked_at": "2026-12-18T22:52:20+00:00",
+    "last_checked_at": "2026-12-18T22:52:20+00:00",
+    "linked_from": [
+      "worker-worklist research_audit (20261219 Gemini accept)"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Small Model as Master Orchestrator: Learning Unified Agent-Tool Orchestration with Parallel Subtask Decomposition"
+  },
+  "processed_at": "2026-12-18T22:52:20+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3353f3cd9571",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

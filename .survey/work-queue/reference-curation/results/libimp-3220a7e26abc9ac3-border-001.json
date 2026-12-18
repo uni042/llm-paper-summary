@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-3220a7e26abc9ac3-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.04897",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.04897",
+    "identity_tokens": [
+      "arXiv:2605.04897"
+    ],
+    "reason": "True Memoryは会話イベントを原文保存しSQLite上のFTS5・密ベクトル・RRF・顕著性再重み付け・クロスエンコーダ再順位付けで想起するエージェント記憶であり、評価はLoCoMo 93.0%・LongMemEval 87.8%・BEAM-1M 76.6%という回答正解率とAPI費用が中心である。単一SQLite・CPU動作や全履歴投入比の費用低下は実行時外部メモリとして関連するが、回答モデル自体のデコード、KVキャッシュ、プリフィル、サービング、スケジューリング、カーネルは変更・測定されず、段階別遅延も将来課題と明記され、符号化ゲートも全ベンチマークで無効化されているため、LLM推論システムへの直接貢献は薄い。",
+    "first_checked_at": "2026-12-18T22:52:20+00:00",
+    "last_checked_at": "2026-12-18T22:52:20+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Storage Is Not Memory: A Retrieval-Centered Architecture for Agent Recall"
+  },
+  "processed_at": "2026-12-18T22:52:20+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-3220a7e26abc",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

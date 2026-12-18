@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-110d8969ddd8b2f6-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2603.25378",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2603.25378",
+    "identity_tokens": [
+      "DOI:10.1145/3770743.3804350",
+      "arXiv:2603.25378"
+    ],
+    "reason": "全文読解の結果、本論文はAlibaba本番トレース（466,867件のAIタスク、10,412 GPU、184.07日）に対するGPU需要の時系列予測のみを扱い、48時間先でMSE 0.0753・R2 0.9131という予測精度と、プリミティブ辞書分解＋適応スペクトル精錬の除去実験（両除去でMSE 15.27%悪化）が成果の中心である。予測を用いるスケジューラや資源配分の実装はなく、利用率・SLA違反・電力・遅延といった運用指標の改善も測定されていない。対象ワークロードも学習・推論を区別しない汎用AIタスクであり、LLM推論・サービングへの直接の技術的貢献や実証が確認できないため、推論基盤の計測・スケジューリングへ接続し得る関連性は認めつつ borderline と判定した。",
+    "first_checked_at": "2026-12-18T22:52:18+00:00",
+    "last_checked_at": "2026-12-18T22:52:18+00:00",
+    "linked_from": [
+      "worker-worklist research_audit (20261219 Gemini accept)"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "PRISM: Dynamic Primitive-Based Forecasting for Large-Scale GPU Cluster Workloads"
+  },
+  "processed_at": "2026-12-18T22:52:19+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-110d8969ddd8",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

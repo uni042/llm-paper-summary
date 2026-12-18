@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-12-18T22:39:51+00:00",
-  "record_count": 41227,
+  "updated_at": "2026-12-18T22:52:23+00:00",
+  "record_count": 41230,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -600920,6 +600920,46 @@
       "last_checked_at": "2026-12-18T22:39:48+00:00",
       "linked_from": [],
       "title": "Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs"
+    },
+    "arXiv:2606.18284": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.18284",
+      "identity_tokens": [
+        "arXiv:2606.18284"
+      ],
+      "reason": "凍結した参照生成モデルの活性値プローブで対象ソルバーの正解率帯（数学・コード帰納は8回中1〜3回、SWEは3回中1〜2回）を予測し、タスク生成器のGRPO／DAPO型RL報酬として高価なソルバー試行を置換する、RL学習用タスク供給の手法である。評価は数学・AZRコード帰納・SWEにおける生成タスクのutility（コード帰納で10.1%→20.0%等）・妥当率・多様性であり、vLLMはロールアウト基盤として使うのみで、サービング・デコード・KVキャッシュ等の推論効率・遅延・スループットへの技術的貢献や具体的適用は本文・付録にない。学習単独の対象としてunrelated。",
+      "first_checked_at": "2026-12-18T22:52:20+00:00",
+      "last_checked_at": "2026-12-18T22:52:20+00:00",
+      "linked_from": [],
+      "title": "Breaking the Solver Bottleneck: Training Task Generators at the Learnable Frontier"
+    },
+    "arXiv:2610.21055": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.21055",
+      "identity_tokens": [
+        "arXiv:2610.21055"
+      ],
+      "reason": "全文読解の結果、本論文の貢献は自律ポストトレーニング研究の基盤（凍結評価器・管理ジョブ・汚染除去済みデータプール・チェックポイント系譜を含む研究記録）と、その実証である。4体のClaude Opus 5.5エージェントが104時間でQwen3-4B-Baseを開発スイート15.9→67.3、held-out 9.2→48.2へ上げた成果は、SFT、GRPO（rolloutの1/4をgreedyデコードして反復ループに負のadvantageを与える変更）、重みマージ＋外挿、自己蒸留という学習レシピの合成によるものである。推論への言及は、エージェント自身の推論費用（$1,074、総費用の9%）とプロンプトキャッシュのトークン量、評価器のgreedyデコードと出力上限（16,384／32,768トークン）、GRPOの最長rollout待ちでGPU使用率10%未満が155 GPU時間という学習スタック内の観察に限られ、関連研究では推論エンジニアリングや本番推論サービスとは対照的に『我々のエージェントはモデルの重みを変える』と明示している。LLMサービング・デコード高速化・KVキャッシュ・カーネル・推論スケジューリングの機構提案や評価は無く、推論システムへの直接貢献が明確に無いため unrelated と判定した。",
+      "first_checked_at": "2026-12-18T22:52:22+00:00",
+      "last_checked_at": "2026-12-18T22:52:22+00:00",
+      "linked_from": [
+        "worker-worklist research_audit (20261219 Gemini accept)"
+      ],
+      "title": "Athanor: An Agent-Native System for Autonomous Post-Training Research"
+    },
+    "arXiv:2206.10558": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2206.10558",
+      "identity_tokens": [
+        "arXiv:2206.10558"
+      ],
+      "reason": "全文読解の結果、本論文の貢献は強化学習の学習用環境実行の高速化に限定される。機構はC++のThreadPoolとActionBufferQueue／StateBufferQueueによる非同期send/recv（batch_size < num_envsで最速の環境から順に回収し最遅環境の待ちを回避）であり、評価はDGX-A100（256 CPUコア）でAtari 1,069,922 FPS・MuJoCo 3,134,287 steps/s（Python Subprocess比14.9倍／19.2倍）、CleanRL PPOの学習時間200分→約73分など、環境シミュレーションとエージェント学習のスループットである。推論への言及は、方策ネットワークの推論は他分野の最適化を流用できるとして対象から外す記述と、プロファイル上のInference Timeという計測区分のみで、純粋シミュレーション評価では方策推論を明示的に除外している。LLMのサービング・デコード・KVキャッシュ・実行時メモリ／IO・推論スケジューリングへの機構・評価・具体的適用は全文に無く、学習単独の高速化（凍結範囲）であるため unrelated と判定した。",
+      "first_checked_at": "2026-12-18T22:52:22+00:00",
+      "last_checked_at": "2026-12-18T22:52:22+00:00",
+      "linked_from": [
+        "worker-worklist research_audit (20261219 Gemini accept)"
+      ],
+      "title": "EnvPool: A Highly Parallel Reinforcement Learning Environment Execution Engine"
     }
   }
 }

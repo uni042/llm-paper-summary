@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-37f22855ed2f9c8c-border-001",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2603.12485",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2603.12485",
+    "identity_tokens": [
+      "arXiv:2603.12485"
+    ],
+    "reason": "AFL++にNVBitによるデバイス側エッジカバレッジと別プロセス実行のCompute Sanitizer分離を組み合わせた汎用CUDAプログラム全体ファジングであり、画像処理・圧縮・数学・乱数・cuDNN/cuBLAS・attention等14対象から未知バグ43件（商用ライブラリ19件）を発見している。GPUカーネル実行基盤の信頼性には関連するが、LLM推論のサービング・デコード・KVキャッシュ・注意カーネル最適化・スケジューリングのいずれも扱わず、LLM推論ワークロードでの評価もないため、推論システムへの直接貢献は薄くborderline。",
+    "first_checked_at": "2026-12-18T22:52:20+00:00",
+    "last_checked_at": "2026-12-18T22:52:20+00:00",
+    "linked_from": [],
+    "borderline_recheck_count": 0,
+    "title": "Hunting CUDA Bugs at Scale with cuFuzz"
+  },
+  "processed_at": "2026-12-18T22:52:20+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-37f22855ed2f",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

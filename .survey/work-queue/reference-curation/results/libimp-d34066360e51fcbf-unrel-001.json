@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d34066360e51fcbf-unrel-001",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2206.10558",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2206.10558",
+    "identity_tokens": [
+      "arXiv:2206.10558"
+    ],
+    "reason": "全文読解の結果、本論文の貢献は強化学習の学習用環境実行の高速化に限定される。機構はC++のThreadPoolとActionBufferQueue／StateBufferQueueによる非同期send/recv（batch_size < num_envsで最速の環境から順に回収し最遅環境の待ちを回避）であり、評価はDGX-A100（256 CPUコア）でAtari 1,069,922 FPS・MuJoCo 3,134,287 steps/s（Python Subprocess比14.9倍／19.2倍）、CleanRL PPOの学習時間200分→約73分など、環境シミュレーションとエージェント学習のスループットである。推論への言及は、方策ネットワークの推論は他分野の最適化を流用できるとして対象から外す記述と、プロファイル上のInference Timeという計測区分のみで、純粋シミュレーション評価では方策推論を明示的に除外している。LLMのサービング・デコード・KVキャッシュ・実行時メモリ／IO・推論スケジューリングへの機構・評価・具体的適用は全文に無く、学習単独の高速化（凍結範囲）であるため unrelated と判定した。",
+    "first_checked_at": "2026-12-18T22:52:22+00:00",
+    "last_checked_at": "2026-12-18T22:52:22+00:00",
+    "linked_from": [
+      "worker-worklist research_audit (20261219 Gemini accept)"
+    ],
+    "title": "EnvPool: A Highly Parallel Reinforcement Learning Environment Execution Engine"
+  },
+  "processed_at": "2026-12-18T22:52:22+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d34066360e51",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
