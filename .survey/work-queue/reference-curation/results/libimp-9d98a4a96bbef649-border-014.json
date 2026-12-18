@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9d98a4a96bbef649-border-014",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2610.02153",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2610.02153",
+    "identity_tokens": [
+      "arXiv:2610.02153",
+      "id:arXiv:2610.02153",
+      "url:https://arxiv.org/abs/2610.02153"
+    ],
+    "reason": "MosaiChunk は固定 KV メモリ予算下で凍結ビデオ生成器向けの時空間履歴 KV モザイクルータを学習する KV 予算管理機構だが、テキスト/VLM LLM ではなく動画生成特化。",
+    "first_checked_at": "2026-12-18T17:53:51+00:00",
+    "last_checked_at": "2026-12-18T17:53:51+00:00",
+    "linked_from": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2601.04359-packcache-a-training-free-acceleration-method-for-unified-autoregressive.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "MosaiChunk: Compositing Spatio-Temporal Memory for Autoregressive Video Generation"
+  },
+  "processed_at": "2026-12-18T17:53:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9d98a4a96bbe",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

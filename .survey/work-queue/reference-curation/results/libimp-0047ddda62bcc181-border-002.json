@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0047ddda62bcc181-border-002",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2604.23396",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2604.23396",
+    "identity_tokens": [
+      "arXiv:2604.23396",
+      "id:arXiv:2604.23396",
+      "url:https://arxiv.org/abs/2604.23396"
+    ],
+    "reason": "RAG/生成検索における先読み計画ビームサーチ PAG の推論再現とクエリ表記揺れ耐性・遅延トレードオフを検証した研究で推論デコード知見はあるが情報検索ドメイン寄り。",
+    "first_checked_at": "2026-12-18T17:53:49+00:00",
+    "last_checked_at": "2026-12-18T17:53:49+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2412.10418-constrained-decoding-with-speculative-lookaheads.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "Lost in Decoding? Reproducing and Stress-Testing the Look-Ahead Prior in Generative Retrieval"
+  },
+  "processed_at": "2026-12-18T17:53:49+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0047ddda62bc",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

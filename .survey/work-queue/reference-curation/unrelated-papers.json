@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-12-18T04:27:01+00:00",
-  "record_count": 41212,
+  "updated_at": "2026-12-18T17:53:53+00:00",
+  "record_count": 41226,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -600378,9 +600378,9 @@
         "id:arXiv:2612.27206",
         "url:https://arxiv.org/abs/2612.27206"
       ],
-      "reason": "タイトルを確認した結果、本論文は手続き生成世界におけるLiDARシミュレーションという自動運転シミュレーション分野の応用であり、LLM推論システムとは無関係な主題がタイトル自体に明示されているため、タイトル先行走査でunrelatedとした。",
+      "reason": "LidarCity は LLM エージェントで自動運転向け手続き型 3D シーン・LiDAR レイキャスティング生成器を調整する研究であり、LLM 推論・学習システム領域外。",
       "first_checked_at": "2026-12-17T17:56:15+00:00",
-      "last_checked_at": "2026-12-17T22:44:18+00:00",
+      "last_checked_at": "2026-12-18T17:53:51+00:00",
       "linked_from": [],
       "title": "LidarCity: LiDAR Simulation in a Procedurally Generated World"
     },
@@ -600392,9 +600392,9 @@
         "id:arXiv:2612.26639",
         "url:https://arxiv.org/abs/2612.26639"
       ],
-      "reason": "タイトルを確認した結果、本論文はロボット配備向けのコード・アズ・ポリシーというロボティクス分野の応用であり、LLM推論システムとは無関係な主題がタイトル自体に明示されているため、タイトル先行走査でunrelatedとした。",
+      "reason": "Explicit Intelligence はロボット制御用ステートチャート事前コンパイルと real2sim2real デジタルツイン検証を扱う実機ロボティクス研究であり、LLM サービング領域外。",
       "first_checked_at": "2026-12-17T17:56:15+00:00",
-      "last_checked_at": "2026-12-17T22:44:18+00:00",
+      "last_checked_at": "2026-12-18T17:53:51+00:00",
       "linked_from": [],
       "title": "Explicit Intelligence: Scaling Real-Time and Closed-Loop Code-as-Policies for Robot Deployments"
     },
@@ -600683,6 +600683,231 @@
       "last_checked_at": "2026-12-18T04:26:57+00:00",
       "linked_from": [],
       "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling"
+    },
+    "arXiv:2605.14391": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2605.14391",
+      "identity_tokens": [
+        "arXiv:2605.14391",
+        "id:arXiv:2605.14391",
+        "url:https://arxiv.org/abs/2605.14391"
+      ],
+      "reason": "MoDE はスカラー量子化（SQ）とベクトル量子化（VQ）の二重潜在デコーダ協調による学習型画像圧縮研究であり、LLM システム領域外。",
+      "first_checked_at": "2026-12-18T17:53:49+00:00",
+      "last_checked_at": "2026-12-18T17:53:49+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2017-1701.06538-outrageously-large-neural-networks-the-sparsely-gated-mixture-of-experts.md"
+      ],
+      "title": "Dual-Latent Collaborative Decoding for Fidelity-Perception Balanced Image Compression"
+    },
+    "arXiv:2606.13464": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.13464",
+      "identity_tokens": [
+        "arXiv:2606.13464",
+        "id:arXiv:2606.13464",
+        "url:https://arxiv.org/abs/2606.13464"
+      ],
+      "reason": "長尺音声・テキスト混在対話における ASR 認識誤りをオントロジー記憶で訂正する音声認識後処理研究であり、LLM 推論・サービング基盤ではない。",
+      "first_checked_at": "2026-12-18T17:53:49+00:00",
+      "last_checked_at": "2026-12-18T17:53:49+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "title": "Ontology Memory-Augmented ASR Correction for Long Text-Speech Interleaved Conversations"
+    },
+    "arXiv:2608.08644": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2608.08644",
+      "identity_tokens": [
+        "arXiv:2608.08644",
+        "id:arXiv:2608.08644",
+        "url:https://arxiv.org/abs/2608.08644"
+      ],
+      "reason": "GFlowNet 系の離散償却推論において状態エイリアシングを防ぐ非マルコフ経路依存潜在力学モデルを提案する確率サンプリング基礎理論研究であり LLM システム対象外。",
+      "first_checked_at": "2026-12-18T17:53:49+00:00",
+      "last_checked_at": "2026-12-18T17:53:49+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2508.08435-fast-weight-programming-and-linear-transformers-from-machine-learning-to.md"
+      ],
+      "title": "Path-dependent Discrete Amortized Inference"
+    },
+    "arXiv:2610.06999": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.06999",
+      "identity_tokens": [
+        "arXiv:2610.06999",
+        "id:arXiv:2610.06999",
+        "url:https://arxiv.org/abs/2610.06999"
+      ],
+      "reason": "ProactiveVLA は実環境探索で凍結 VLA モデル向けのオブジェクトアフォーダンス記憶を蓄積するロボティクス適応研究であり LLM 推論システム外。",
+      "first_checked_at": "2026-12-18T17:53:49+00:00",
+      "last_checked_at": "2026-12-18T17:53:49+00:00",
+      "linked_from": [
+        "papers/inference/14-agentic-inference-serving-runtime/2025-2509.25140-reasoningbank-scaling-agent-self-evolving-with-reasoning-memory.md",
+        "papers/inference/99-other-inference-systems/2025-2509.25140-reasoningbank-scaling-agent-self-evolving-with-reasoning-memory.md"
+      ],
+      "title": "ProactiveVLA: Augmenting Embodied Memory through Proactive Environment Exploration"
+    },
+    "arXiv:2610.35817": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2610.35817",
+      "identity_tokens": [
+        "arXiv:2610.35817",
+        "id:arXiv:2610.35817",
+        "url:https://arxiv.org/abs/2610.35817"
+      ],
+      "reason": "ZAP はシミュレーション上の自己成功経験から小型 VLM にロボット動作スキルを習得させるエンボディドロボティクス研究でありサービング・計算基盤外。",
+      "first_checked_at": "2026-12-18T17:53:49+00:00",
+      "last_checked_at": "2026-12-18T17:53:49+00:00",
+      "linked_from": [
+        "papers/inference/21-static-structured-pruning/2025-2506.01844-smolvla-a-vision-language-action-model-for-affordable-and-efficient-robo.md"
+      ],
+      "title": "Pretraining Knows What, Simulation Teaches How: Compositional Generalization for Agentic Robotics"
+    },
+    "arXiv:2602.19316": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.19316",
+      "identity_tokens": [
+        "arXiv:2602.19316",
+        "id:arXiv:2602.19316",
+        "url:https://arxiv.org/abs/2602.19316"
+      ],
+      "reason": "USR 2.0 は音声・視覚・視聴覚統合音声認識における CTC 駆動教師強制と混合サンプリングで学習時間を半減させる音声認識モデル学習研究であり対象外。",
+      "first_checked_at": "2026-12-18T17:53:49+00:00",
+      "last_checked_at": "2026-12-18T17:53:49+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2019-0bc18ef37a7d-mask-predict-parallel-decoding-of-conditional-masked-language-models.md"
+      ],
+      "title": "Pay Attention to CTC: Fast and Robust Pseudo-Labelling for Unified Speech Recognition"
+    },
+    "arXiv:2603.14723": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2603.14723",
+      "identity_tokens": [
+        "arXiv:2603.14723",
+        "id:arXiv:2603.14723",
+        "url:https://arxiv.org/abs/2603.14723"
+      ],
+      "reason": "低データ LoRA 安全微調整においてアイデンティティ記述と非アイデンティティ安全教示の拒否率差を比較するアライメント記述評価でありシステム効率化ではない。",
+      "first_checked_at": "2026-12-18T17:53:49+00:00",
+      "last_checked_at": "2026-12-18T17:53:49+00:00",
+      "linked_from": [
+        "papers/inference/11-llm-serving-scheduling-disaggregation/2023-2309.06180-vllm-pagedattention-efficient-memory-management.md"
+      ],
+      "title": "Beyond Creed: A Non-Identity Safety Condition A Strong Empirical Alternative to Identity Framing in Low-Data LoRA Fine-Tuning"
+    },
+    "arXiv:2604.16859": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2604.16859",
+      "identity_tokens": [
+        "arXiv:2604.16859",
+        "id:arXiv:2604.16859",
+        "url:https://arxiv.org/abs/2604.16859"
+      ],
+      "reason": "GAMMA-Net は Graph Attention と多軸 Mamba を組み合わせて都市交通時系列予測（METR-LA 等）を行う交通工学アプリケーション研究であり対象外。",
+      "first_checked_at": "2026-12-18T17:53:49+00:00",
+      "last_checked_at": "2026-12-18T17:53:49+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2312.00752-mamba-selective-state-space-linear-time-inference.md"
+      ],
+      "title": "GAMMA-Net: Adaptive Long-Horizon Traffic Spatio-Temporal Forecasting Model based on Interleaved Graph Attention and Multi-Axis Mamba"
+    },
+    "arXiv:2606.03248": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.03248",
+      "identity_tokens": [
+        "arXiv:2606.03248",
+        "id:arXiv:2606.03248",
+        "url:https://arxiv.org/abs/2606.03248"
+      ],
+      "reason": "44 名の研究者への半構造化インタビューに基づき LLM 支援研究ワークフローにおける知財・プライバシー意識を分析した定性 HCI 調査でありシステム論文ではない。",
+      "first_checked_at": "2026-12-18T17:53:51+00:00",
+      "last_checked_at": "2026-12-18T17:53:51+00:00",
+      "linked_from": [
+        "papers/inference/23-model-routing-cascades/2025-2511.22788-prism-privacy-aware-routing-for-adaptive-cloud-edge-llm-inference-via-se.md"
+      ],
+      "title": "Investigating Novice Researchers' Perceptions of Research Privacy Within LLM-Assisted Workflows"
+    },
+    "arXiv:2602.08999": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.08999",
+      "identity_tokens": [
+        "arXiv:2602.08999",
+        "id:arXiv:2602.08999",
+        "url:https://arxiv.org/abs/2602.08999"
+      ],
+      "reason": "CLUE は VLM クロスアテンションから CNN で曖昧性検出しロボットの対話的視覚グラウンディング（InViG）を行うロボティクス対話研究であり推論システム基盤外。",
+      "first_checked_at": "2026-12-18T17:53:51+00:00",
+      "last_checked_at": "2026-12-18T17:53:51+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2305.13245-gqa.md"
+      ],
+      "title": "CLUE: Crossmodal disambiguation via Language-vision Understanding with attEntion"
+    },
+    "arXiv:2609.04438": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.04438",
+      "identity_tokens": [
+        "arXiv:2609.04438",
+        "id:arXiv:2609.04438",
+        "url:https://arxiv.org/abs/2609.04438"
+      ],
+      "reason": "ICM-Bench は長尺合成動画 839 クリップ上の人物同一性推論を測るマルチモーダルエージェント向け評価ベンチマーク構築論文であり、推論・メモリ実装システムではない。",
+      "first_checked_at": "2026-12-18T17:53:51+00:00",
+      "last_checked_at": "2026-12-18T17:53:51+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2025-2503.20215-qwen2-5-omni-technical-report.md"
+      ],
+      "title": "ICM-Bench: Person-Level Identity Reasoning in Multimodal Agents with Long-Term Memory"
+    },
+    "arXiv:2602.11183": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2602.11183",
+      "identity_tokens": [
+        "arXiv:2602.11183",
+        "id:arXiv:2602.11183",
+        "url:https://arxiv.org/abs/2602.11183"
+      ],
+      "reason": "NeuroKalman は連続 UAV 視覚言語ナビゲーションにおける位置ドリフトをベイズ状態推定とカーネル密度検索で補正するロボティクス経路計画研究であり LLM 推論システム外。",
+      "first_checked_at": "2026-12-18T17:53:51+00:00",
+      "last_checked_at": "2026-12-18T17:53:51+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2020-2009.14794-rethinking-attention-with-performers.md"
+      ],
+      "title": "Mitigating Error Accumulation in Continuous Navigation via Memory-Augmented Kalman Filtering"
+    },
+    "arXiv:2609.34502": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2609.34502",
+      "identity_tokens": [
+        "arXiv:2609.34502",
+        "id:arXiv:2609.34502",
+        "url:https://arxiv.org/abs/2609.34502"
+      ],
+      "reason": "SubjectAnchor はマルチショット物語動画生成（Wan2.2）で負時間スロット RoPE とメモリ分離アテンションにより被写体一貫性を保つ動画生成研究であり LLM システム外。",
+      "first_checked_at": "2026-12-18T17:53:52+00:00",
+      "last_checked_at": "2026-12-18T17:53:52+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2307.16449-moviechat-from-dense-token-to-sparse-memory-for-long-video-understanding.md"
+      ],
+      "title": "SubjectAnchor: Subject-Aware Memory-to-Video for Multi-Shot Storytelling"
+    },
+    "arXiv:2412.11890": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2412.11890",
+      "identity_tokens": [
+        "arXiv:2412.11890",
+        "id:arXiv:2412.11890",
+        "url:https://arxiv.org/abs/2412.11890"
+      ],
+      "reason": "SegMAN は局所スライディングアテンションと状態空間モデル Mamba を組み合わせた画像セマンティックセグメンテーション向け視覚エンコーダ・デコーダ研究であり LLM 基盤外。",
+      "first_checked_at": "2026-12-18T17:53:52+00:00",
+      "last_checked_at": "2026-12-18T17:53:52+00:00",
+      "linked_from": [
+        "papers/inference/99-other-inference-systems/2023-2312.00752-mamba-selective-state-space-linear-time-inference.md"
+      ],
+      "title": "SegMAN: Omni-scale Context Modeling with State Space Models and Local Attention for Semantic Segmentation"
     }
   }
 }

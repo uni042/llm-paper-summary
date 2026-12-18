@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-d904b7b0e64b0482-unrel-002",
+  "request_operation": "mark_unrelated",
+  "classification": "unrelated",
+  "canonical_id": "arXiv:2609.34502",
+  "record": {
+    "classification": "unrelated",
+    "canonical_id": "arXiv:2609.34502",
+    "identity_tokens": [
+      "arXiv:2609.34502",
+      "id:arXiv:2609.34502",
+      "url:https://arxiv.org/abs/2609.34502"
+    ],
+    "reason": "SubjectAnchor はマルチショット物語動画生成（Wan2.2）で負時間スロット RoPE とメモリ分離アテンションにより被写体一貫性を保つ動画生成研究であり LLM システム外。",
+    "first_checked_at": "2026-12-18T17:53:52+00:00",
+    "last_checked_at": "2026-12-18T17:53:52+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2023-2307.16449-moviechat-from-dense-token-to-sparse-memory-for-long-video-understanding.md"
+    ],
+    "title": "SubjectAnchor: Subject-Aware Memory-to-Video for Multi-Shot Storytelling"
+  },
+  "processed_at": "2026-12-18T17:53:52+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-d904b7b0e64b",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": null,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

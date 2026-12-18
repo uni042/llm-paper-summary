@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-9d98a4a96bbef649-border-012",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2605.26971",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2605.26971",
+    "identity_tokens": [
+      "arXiv:2605.26971",
+      "id:arXiv:2605.26971",
+      "url:https://arxiv.org/abs/2605.26971"
+    ],
+    "reason": "ATLAS は 145 万件の RLVR 事後学習データセットの原子ソース系統追跡と反事実帰属によるデータ浄化（DAPO++）を扱うデータ品質研究であり、学習システム実装よりはデータ厳選寄り。",
+    "first_checked_at": "2026-12-18T17:53:51+00:00",
+    "last_checked_at": "2026-12-18T17:53:51+00:00",
+    "linked_from": [
+      "papers/inference/99-other-inference-systems/2024-2409.19256-hybridflow-a-flexible-and-efficient-rlhf-framework.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "RLVR Datasets and Where to Find Them: Tracing Data Lineage for Better Training Data"
+  },
+  "processed_at": "2026-12-18T17:53:51+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-9d98a4a96bbe",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}

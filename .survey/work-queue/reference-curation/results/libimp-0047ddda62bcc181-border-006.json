@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "operation": "reference_relevance_result",
+  "ok": true,
+  "request_id": "libimp-0047ddda62bcc181-border-006",
+  "request_operation": "mark_borderline",
+  "classification": "borderline",
+  "canonical_id": "arXiv:2606.29788",
+  "record": {
+    "classification": "borderline",
+    "canonical_id": "arXiv:2606.29788",
+    "identity_tokens": [
+      "arXiv:2606.29788",
+      "id:arXiv:2606.29788",
+      "url:https://arxiv.org/abs/2606.29788"
+    ],
+    "reason": "MemLeak はマルチモーダル VLM エージェント記憶システムにおけるテキスト削除後の画像経由情報漏洩と意味的削除を診断する研究でエージェント記憶設計に関わるが安全性・忘却監査寄り。",
+    "first_checked_at": "2026-12-18T17:53:49+00:00",
+    "last_checked_at": "2026-12-18T17:53:49+00:00",
+    "linked_from": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2025-2505.22101-memos-an-operating-system-for-memory-augmented-generation-mag-in-large-l.md"
+    ],
+    "borderline_recheck_count": 0,
+    "title": "MemLeak: Diagnosing Information Leaks in Multimodal Agent Memory"
+  },
+  "processed_at": "2026-12-18T17:53:49+00:00",
+  "worker_id": "library-import-inbox",
+  "run_key": "library-import-0047ddda62bc",
+  "scheduled_slot": null,
+  "actual_invocation_start": null,
+  "source_precheck_request_id": null,
+  "reconsidered_from_borderline": false,
+  "borderline_recheck_count": 0,
+  "next_action": "CONTINUE_DISCOVERY_EVALUATION",
+  "instructions": "The canonical relevance ledger is updated. Continue the current Discovery round; do not re-evaluate or submit this classified candidate."
+}
