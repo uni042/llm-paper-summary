@@ -594,10 +594,6 @@
   実装：✓ ・ リポジトリ内被引用：0  
   LLM推論の最適化選択を人手の静的設定から外すため、トークン列・KV状態・モデル束縛の論理状態と論理制約で生成を表し、コストモデルで物理プランを選び、状態変化に応じて物理・論理の再計画を行う適応型最適化器のビジョンを提示し、H100とA100の2つのケーススタディで物理実現間の最大1.9倍のスループット差と配置予測の有効性を示した。
 
-- **2026-12 · [TideCache: Training-free KV Caching for Insertion-Deletion Editing in Diffusion Language Models](2026-2612.26137-tidecache-training-free-kv-caching-for-insertion-deletion-editing-in-dif.md)**  
-  実装：[✓](https://github.com/mmjinn/TideCache) ・ リポジトリ内被引用：0  
-  問題は、生成途中で長さ自体を変える可変長型である。本論文の方式は、キャッシュの陳腐化を2種類に分ける。
-
 - **2026-12 · [Scale-Weighted Lloyd-Max Activation Codebooks for Low-Bit LLM Quantization](2026-2612.18502-scale-weighted-lloyd-max-activation-codebooks-for-low-bit-llm-quantizati.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   大規模言語モデルの推論コストを下げる学習後量子化では、重みだけでなく活性値も低ビット化すると行列積を低ビット整数演算で実行でき、入力処理（プリフィル）の高速化まで得られる。
@@ -741,6 +737,10 @@
 - **2026-10 · [Sparse Text Diffusion under Dual Budgets: Context Connectivity and Expert Activation](2026-2610.41487-sparse-text-diffusion-under-dual-budgets-context-connectivity-and-expert.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   文章拡散の費用を注意の辺と専門家の活性化の二予算に分けて定式化し、報告された疎な専門家構成が要約の集計で ROUGE-1 四十四・四一と二つの比較対象を上回り十六キロトークンまで優位を保つ一方、費用の測定条件は未指定で主張の範囲が限られることを切り分けた。
+
+- **2026-10 · [Sensitive-Topic Leakage Through LLM Routing Metadata: Measurement and Mitigation](2026-2610.09981-sensitive-topic-leakage-through-llm-routing-metadata-measurement-and-mit.md)**  
+  実装：[✓](https://github.com/luka-krixvon/routing-metadata-leakage) ・ リポジトリ内被引用：0  
+  あわせて11システムのログ仕様を一次資料59件で調査し、後処理防御の効果と費用を評価した。
 
 - **2026-10 · [Revisiting Cauchy–Schwarz Norm Bounds for SDC Detection in LLM Inference](2026-2610.18557-revisiting-cauchy-schwarz-norm-bounds-for-sdc-detection-in-llm-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

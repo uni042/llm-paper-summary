@@ -16,7 +16,7 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 方向は異なるが、いずれも**KV cacheがdecode時のmemory容量やmemory bandwidthのボトルネックになることを直接緩和する**研究として扱う。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（840本）
+## 自動生成の論文一覧（841本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/07-kv-cache-optimization-compression/)
 
@@ -1222,6 +1222,10 @@ CPU DRAM・別GPUのHBM・storageへKVを置く方法や、attention計算をGPU
 - **2026-12 · [Trans-KV: Geometry-Decoupled Dual-Regime Streaming Quantization for Heterogeneous Long-Context KV Caches](2026-2612.16389-trans-kv-geometry-decoupled-dual-regime-streaming-quantization-for-heter.md)**  
   実装：[✓](https://github.com/cluster1900/trans-kv) ・ リポジトリ内被引用：0  
   回転が効くかどうかがモデルの射影構造で逆転することに着目し、ブロックごとのキー・値コリニアリティで基底候補を切り替え、接頭辞クエリの感度でビットを配るストリーミング量子化。全位置を保持し、384バイトでKIVI型2ビットに対する注意NMSEを密64.8パーセント・MoE81.2パーセント削減するが、デコード高速化は未融合のため未達。
+
+- **2026-12 · [TideCache: Training-free KV Caching for Insertion-Deletion Editing in Diffusion Language Models](2026-2612.26137-tidecache-training-free-kv-caching-for-insertion-deletion-editing-in-dif.md)**  
+  実装：[✓](https://github.com/mmjinn/TideCache) ・ リポジトリ内被引用：0  
+  問題は、生成途中で長さ自体を変える可変長型である。本論文の方式は、キャッシュの陳腐化を2種類に分ける。
 
 - **2026-12 · [Tandem: Keeping Every Agent Program Fast with Program-Aware KV Reuse](2026-2612.14344-tandem-keeping-every-agent-program-fast-with-program-aware-kv-reuse.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

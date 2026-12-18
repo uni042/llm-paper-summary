@@ -3,7 +3,7 @@
 スマートフォン、個人PC、edge deviceなど、**VRAM・RAM・memory bandwidth・電力に厳しい制約がある環境でLLMを実行する**ためのsystem研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（212本）
+## 自動生成の論文一覧（213本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/08-edge-on-device-llm-systems/)
 
@@ -233,6 +233,10 @@
 - **2026-10 · [ExoMem: OS-Governed Memory for Local Large-LLM Inference on Mobile Edge Devices](2026-7db8566fe586-exomem-os-governed-memory-for-local-large-llm-inference-on-mobile-edge-d.md)**  
   実装：[✓](https://github.com/ExoMem-repository/Code) ・ リポジトリ内被引用：0  
   ところが統合メモリ（UMA: CPUとGPUが同じDRAMを共有する構成）のデバイスでは、モデルを層ごとにSSDから読み替えるスワッピング実行をしても物理メモリが想定どおりに下がらない。
+
+- **2026-10 · [Consommé: Conditioned Token Merging for Split Inference](2026-2610.32794-consomm-conditioned-token-merging-for-split-inference.md)**  
+  実装：[✓](https://github.com/Borakleon/Consomme) ・ リポジトリ内被引用：0  
+  分割推論は、視覚変換器の前半を資源の限られたエッジ端末で実行し、後半をサーバで実行する方式である。分類精度は無削減の79.8%に対して78.4%で、低下は1.4ポイントにとどまる。
 
 - **2026-10 · [Compressing Onboard Language Models for Space Robots under a Behavioral-Fidelity Requirement](2026-2610.29302-compressing-onboard-language-models-for-space-robots-under-a-behavioral-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

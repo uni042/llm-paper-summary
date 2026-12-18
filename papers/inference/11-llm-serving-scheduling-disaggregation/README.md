@@ -441,8 +441,8 @@
   モデル・検証・実行先をワークフロー全体で共同選択し、混雑度別の事前計画を未送信部分だけ切り替えることで、品質を保ちながらエージェント処理の遅延と有効スループットを改善する。
 
 - **2026-07 · [Metronome: Bound the Cache, Keep the Beat for Real-Time Interaction Model Serving](2026-2607.02640-metronome.md)**  
-  実装：✓ ・ リポジトリ内被引用：2  
-  一方、自由生成の品質維持に重要な冒頭の注意シンク（注意機構 sink）トークンは固定保持する。
+  実装：[✓](https://github.com/19PINE-AI/metronome) ・ リポジトリ内被引用：2  
+  Metronomeの診断は、この「周期的な期限」と「無制限に増えるセッション状態」の組合せが、計算能力の不足ではなくメモリ容量の崖として現れるという点にある。フレーム遅延は数ミリ秒のまま健全に見え、KVブロックプールが飽和した瞬間にスケジューラが全セッションを待機列へ移してエンジンが止まる。
 
 - **2026-07 · [General Non-Clairvoyant KV-Cache Scheduling via Regime-Aware Routing](2026-2607.09248-regime-aware-non-clairvoyant-kv-scheduling.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
@@ -847,6 +847,10 @@
 - **2026-04 · [Strait: Perceiving Priority and Interference in ML Inference Serving](2026-2604.28175-strait-perceiving-priority-and-interference-in-ml-inference-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   データ転送の競合と演算干渉を分けて予測し、その予測で締切を破らないバッチだけを投入する優先度つきスケジューリングにより、高優先度タスクの締切違反率を1.02から11.18ポイント下げた推論サービングシステム。
+
+- **2026-04 · [Privacy-Preserving LLMs Routing](2026-2604.15728-privacy-preserving-llms-routing.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  埋め込み型のモデル選択を秘密分散のマルチパーティ計算で実行し、エンコーダの非線形演算の置き換え、多段階蒸留、定数ラウンドのトップk探索で、平文と同等のルーティング品質と素朴な暗号実装の約20倍の高速化を両立する枠組み。
 
 - **2026-04 · [Flow-Controlled Scheduling for LLM Inference with Provable Stability Guarantees](2026-2604.11001-flow-controlled-scheduling-stability.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -1797,10 +1801,6 @@
 - **2026-04 · [Scalable Inference Architectures for Compound AI Systems: A Production Deployment Study](2026-2604.25724-scalable-inference-architectures-for-compound-ai-systems-a-production-de.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   複合AIシステムのファンアウトや連鎖コールドスタートを本番で測り、モデル単位の独立スケーリングと協調事前ウォームで尾側遅延を50%超減らし最大約3.9倍のスループットと30から40%の費用削減を得た、本番配備の研究。
-
-- **2026-04 · [Privacy-Preserving LLMs Routing](2026-2604.15728-privacy-preserving-llms-routing.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  埋め込み型のモデル選択を秘密分散のマルチパーティ計算で実行し、エンコーダの非線形演算の置き換え、多段階蒸留、定数ラウンドのトップk探索で、平文と同等のルーティング品質と素朴な暗号実装の約20倍の高速化を両立する枠組み。
 
 - **2026-04 · [Large Language Models Explore by Latent Distilling](2026-2604.24927-large-language-models-explore-by-latent-distilling.md)**  
   実装：[✓](https://github.com/LinesHogan/tLLM) ・ リポジトリ内被引用：0  

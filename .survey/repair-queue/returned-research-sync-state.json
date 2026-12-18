@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "a6e9d6837b7840792ca42becdda2ec3a8828d89f",
+  "base_commit": "90b50be58e185fda8d474962277ba3104d3dce69",
   "last_full_scan_at": "2026-12-18T04:42:49+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -248,12 +248,14 @@
     "2024-2402.14808-relayattention-for-efficient-large-language-model-serving-with-long-system-prompts.json",
     "2024-2402.17652-compass-a-decentralized-scheduler-for-latency-sensitive-ml-workflows.json",
     "2024-2403.02920-taylorshift-shifting-the-complexity-of-self-attention-from-squared-to-linear-and-back.json",
+    "2024-2403.05527-gear-an-efficient-kv-cache-compression-recipe-for-near-lossless-generati.json",
     "2024-2403.07339-im-unpack-training-and-inference-with-arbitrarily-low-precision-integers.json",
     "2024-2403.07921-merino-entropy-driven-design-for-generative-language-models-on-iot-devices.json",
     "2024-2403.10799-toward-adaptive-large-language-models-structured-pruning-via-hybrid-grained-weight-importance-assessment.json",
     "2024-2403.11414-table-lookup-mac-scalable-processing-of-quantised-neural-networks-in-fpg.json",
     "2024-2403.12688-seven-pruning-transformer-model-by-reserving-sentinels.json",
     "2024-2403.13835-smart-automatically-scaling-down-language-models-with-accuracy-guarantees-for-reduced-processing-fees.json",
+    "2024-2404.00456-quarot-outlier-free-4-bit-inference-in-rotated-llms.json",
     "2024-2404.04708-efficient-sparse-processing-in-memory-architecture-espim-for-machine-learning-inference.json",
     "2024-2404.05843-softmax-attention-with-constant-cost-per-token.json",
     "2024-2404.06709-cqil-inference-latency-optimization-with-concurrent-computation-of-quasi-independent-layers.json",
@@ -316,6 +318,7 @@
     "2024-2408.07802-kraken-inherently-parallel-transformers-for-efficient-multi-device-inference.json",
     "2024-2408.10631-llm-barber-block-aware-rebuilder-for-sparsity-mask-in-one-shot-for-large-language-models.json",
     "2024-2408.11799-practical-token-pruning-for-foundation-models-in-few-shot-conversational-virtual-assistant-systems.json",
+    "2024-2408.11850-pearl-parallel-speculative-decoding-with-adaptive-draft-length.json",
     "2024-2408.14906-writing-in-the-margins-better-inference-pattern-for-long-context-retrieval.json",
     "2024-2409.02026-foundations-of-large-language-model-compression-part-1-weight-quantization.json",
     "2024-2409.04249-hermes-memory-efficient-pipeline-inference-for-large-models-on-edge-devices.json",
@@ -337,6 +340,7 @@
     "2024-2410.07063-inattention-linear-context-scaling-for-transformers.json",
     "2024-2410.08666-deltadq-ultra-high-delta-compression-for-fine-tuned-llms-via-group-wise-dropout-and-separate-quantization.json",
     "2024-2410.09344-dare-the-extreme-revisiting-delta-parameter-pruning-for-fine-tuned-model.json",
+    "2024-2410.09426-flatquant-flatness-matters-for-llm-quantization.json",
     "2024-2410.10254-lolcats-on-low-rank-linearizing-of-large-language-models.json",
     "2024-2410.10912-alphapruning-using-heavy-tailed-self-regularization-theory-for-improved-layer-wise-pruning-of-large-language-models.json",
     "2024-2410.11203-error-diffusion-post-training-quantization-with-block-scaled-number-formats.json",
@@ -1494,6 +1498,7 @@
     "2026-2607.02518-glm-5-serving-parameter-tuning-for-openclaw-single-deployment-maas-inference-optimi.json",
     "2026-2607.02521-tile-level-activation-overlap-for-efficient-llm-inference.json",
     "2026-2607.02522-multi-turn-distributed-inference-with-mixture-of-experts-for-6g-edge-cloud-networks.json",
+    "2026-2607.02640-metronome.json",
     "2026-2607.03050-omnifocus-query-guided-modality-balanced-token-compression-for-omni-modal-large-language-models.json",
     "2026-2607.03441-no-time-like-the-present-agentic-test-time-training-for-llm-agents.json",
     "2026-2607.04079-seeing-once-is-enough-online-geometry-aware-token-pruning-for-3d-questio.json",
@@ -1786,6 +1791,7 @@
     "2026-2609.11192-flexcomp-one-model-for-every-ratio-in-context-compression.json",
     "2026-2609.11446-calibration-aware-uncertainty-cascades-for-efficient-heterogeneous-model-collaboration.json",
     "2026-2609.11446-calibration-aware-uncertainty-cascades-for-efficient-heterogeneous-model.json",
+    "2026-2609.13682-layerroute-adaptive-layer-skipping-with-lora-preserved-quality-for-effic.json",
     "2026-2609.14706-waterkron-and-flipflop-hessian-information-theoretically-grounded-quantization-with-kronecker-factored-hessians.json",
     "2026-2609.15838-per-matrix-optimality-is-not-enough-three-level-optimization-for-low-rank-llm-compression.json",
     "2026-2609.15992-optimal-model-activation-policies-for-inference-networks-of-llms.json",
@@ -2002,6 +2008,7 @@
     "2026-2610.09424-democratizing-moe-inference-on-commodity-gpus-with-comoe.json",
     "2026-2610.09778-reproducible-llm-inference-benchmarking-a-sequential-isolation-protocol-for-regression-testing.json",
     "2026-2610.09969-tr-ptq-high-accuracy-integer-only-transformer-post-training-quantization.json",
+    "2026-2610.09981-sensitive-topic-leakage-through-llm-routing-metadata-measurement-and-mitigation.json",
     "2026-2610.10058-cache-the-encoder-within-compact-reusable-memory-across-llm-queries.json",
     "2026-2610.10118-edgerock-strong-reasoning-at-constant-memory.json",
     "2026-2610.10135-attention-via-black-box-vector-search.json",
@@ -2250,6 +2257,7 @@
     "2026-2610.32638-inferslice-a-reference-architecture-for-slo-driven-llm-inference-over-a-telco-wide-area-network.json",
     "2026-2610.32711-beyond-hotness-high-resolution-memory-characterization-of-cloud-and-llm-workloads-for-tiered-memory-with-arm-spe.json",
     "2026-2610.32784-video-memcomp-taylor-guided-sensitivity-aware-memory-management-for-streaming-video-understanding.json",
+    "2026-2610.32794-consomme-conditioned-token-merging-for-split-inference.json",
     "2026-2610.32878-advancing-svd-based-llm-compression-via-layer-wise-error-model-search.json",
     "2026-2610.32991-teqco-temporal-quota-consistency-for-training-free-video-token-compression.json",
     "2026-2610.32992-contexttom-training-free-video-vlm-acceleration-with-early-spatial-context.json",
@@ -38869,8 +38877,8 @@
     },
     "arXiv:2410.09426": {
       "order": [
-        "2026-10-08T05:56:52+00:00",
-        "interactive-20261008-bottom-up-reaudit-r3-flatquant-2410.09426.json"
+        "2026-12-18T22:52:59+00:00",
+        "2024-2410.09426-flatquant-flatness-matters-for-llm-quantization.json"
       ],
       "status": "imported",
       "result": null,
@@ -38932,8 +38940,8 @@
     },
     "arXiv:2607.02640": {
       "order": [
-        "2026-10-08T06:09:28+00:00",
-        "interactive-20261008-bottom-up-reaudit-r3-metronome-2607.02640.json"
+        "2026-12-18T22:53:05+00:00",
+        "2026-2607.02640-metronome.json"
       ],
       "status": "imported",
       "result": null,
@@ -52726,10 +52734,10 @@
     },
     "arXiv:2403.05527": {
       "order": [
-        "2026-10-24T20:05:50+00:00",
-        "libfile_ed549ecce6748191ab6663e62de97d63--2024-2403.05527-gear-error-reduction-kv-cache-research-20261025-0256-scheduled-chat-00-r01-corrected.json"
+        "2026-12-18T22:52:40+00:00",
+        "2024-2403.05527-gear-an-efficient-kv-cache-compression-recipe-for-near-lossless-generati.json"
       ],
-      "status": "already_represented",
+      "status": "imported",
       "result": null,
       "return_count": 3
     },
@@ -55891,8 +55899,8 @@
     },
     "arXiv:2408.11850": {
       "order": [
-        "2026-10-08T11:07:34+00:00",
-        "libfile_7e944f65becc8191981b229ec0501cd7--pearl-2408.11850-under16kb-reaudit-20261008-1032-scheduled-chat-30-r02.json"
+        "2026-12-18T22:52:53+00:00",
+        "2024-2408.11850-pearl-parallel-speculative-decoding-with-adaptive-draft-length.json"
       ],
       "status": "imported",
       "result": null,
@@ -67522,6 +67530,24 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2610.09981": {
+      "order": [
+        "2026-12-18T22:53:11+00:00",
+        "2026-2610.09981-sensitive-topic-leakage-through-llm-routing-metadata-measurement-and-mitigation.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2610.32794": {
+      "order": [
+        "2026-12-18T22:53:14+00:00",
+        "2026-2610.32794-consomme-conditioned-token-merging-for-split-inference.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -76765,6 +76791,7 @@
     ],
     "arxiv:2410.09426": [
       "papers/inference/16-weight-quantization-compression/2024-2410.09426-flatquant-flatness-matters-for-llm-quantization.md",
+      "papers/inference/16-weight-quantization-compression/2024-2410.09426-flatquant-flatness-matters-for-llm-quantization.md",
       "papers/inference/16-weight-quantization-compression/2024-2410.09426-flatquant-flatness-matters-for-llm-quantization.md"
     ],
     "arxiv:2602.11812": [
@@ -76789,6 +76816,7 @@
       "papers/inference/12-moe-parallelism-communication/2025-2512.09277-efficient-moe-serving-in-the-memory-bound-regime-balance-activated-exper.md"
     ],
     "arxiv:2607.02640": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2607.02640-metronome.md",
       "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2607.02640-metronome.md"
     ],
     "arxiv:2410.11842": [
@@ -80433,6 +80461,7 @@
       "papers/inference/99-other-inference-systems/2026-2604.24447-characterizing-vision-language-action-models-across-xpus-constraints-and.md"
     ],
     "arxiv:2403.05527": [
+      "papers/inference/07-kv-cache-optimization-compression/2024-2403.05527-gear-an-efficient-kv-cache-compression-recipe-for-near-lossless-generati.md",
       "papers/inference/07-kv-cache-optimization-compression/2024-2403.05527-gear-an-efficient-kv-cache-compression-recipe-for-near-lossless-generati.md"
     ],
     "arxiv:2502.02493": [
@@ -81074,6 +81103,7 @@
       "papers/inference/07-kv-cache-optimization-compression/2024-2408.05646-eigen-attention-attention-in-low-rank-space-for-kv-cache-compression.md"
     ],
     "arxiv:2408.11850": [
+      "papers/inference/05-speculative-decoding-moe/2024-2408.11850-pearl-parallel-speculative-decoding-with-adaptive-draft-length.md",
       "papers/inference/05-speculative-decoding-moe/2024-2408.11850-pearl-parallel-speculative-decoding-with-adaptive-draft-length.md",
       "papers/inference/05-speculative-decoding-moe/2024-2408.11850-pearl-parallel-speculative-decoding-with-adaptive-draft-length.md"
     ],
@@ -84802,6 +84832,12 @@
     "arxiv:2612.28783": [
       "papers/inference/14-agentic-inference-serving-runtime/2026-2612.28783-lossless-but-meaningless-a-diagnostic-for-latent-communication-in-multi-.md",
       "papers/inference/14-agentic-inference-serving-runtime/2026-2612.28783-lossless-but-meaningless-a-diagnostic-for-latent-communication-in-multi-.md"
+    ],
+    "arxiv:2610.09981": [
+      "papers/inference/99-other-inference-systems/2026-2610.09981-sensitive-topic-leakage-through-llm-routing-metadata-measurement-and-mit.md"
+    ],
+    "arxiv:2610.32794": [
+      "papers/inference/08-edge-on-device-llm-systems/2026-2610.32794-consomm-conditioned-token-merging-for-split-inference.md"
     ]
   }
 }
