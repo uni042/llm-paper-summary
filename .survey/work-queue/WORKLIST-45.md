@@ -1,7 +1,7 @@
 # Scheduled worker :45 worklist
 
 Worker: `scheduled-chat-45`  
-Generated: `2026-12-18T22:53:23+00:00`
+Generated: `2026-12-18T23:05:28+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -13,20 +13,17 @@ Generated: `2026-12-18T22:53:23+00:00`
 
 ## 未処理 Research / Audit
 
-ready総数: **32** / 未claim総数: **32** / このworker向け: **10**
+ready総数: **23** / 未claim総数: **23** / このworker向け: **7**
 
 | # | score | 種別 | identity | title | source | 想定配置先 |
 |---:|---:|---|---|---|---|---|
-| 1 | 101 | research | arXiv:2610.09981 | Sensitive-Topic Leakage Through LLM Routing Metadata: Measurement and Mitigation | [primary](https://arxiv.org/abs/2610.09981) | `papers/inference/99-other-inference-systems/2026-2610.09981-sensitive-topic-leakage-through-llm-routing-metadata-measurement-and-mitigation.md` |
-| 2 | 101 | research | arXiv:2605.04897 | Storage Is Not Memory: A Retrieval-Centered Architecture for Agent Recall | [primary](https://arxiv.org/abs/2605.04897) | `papers/inference/99-other-inference-systems/2026-2605.04897-storage-is-not-memory-a-retrieval-centered-architecture-for-agent-recall.md` |
-| 3 | 101 | research | DOI:10.1145/3774904.3792337 | Energy-Efficient and Dequantization-Free Quantization of LLMs: A Spiking Neural Network Approach to Salient Value Mitigation | [primary](https://doi.org/10.1145/3774904.3792337) | `papers/inference/99-other-inference-systems/2026-93feb35fa88e-energy-efficient-and-dequantization-free-quantization-of-llms-a-spiking-neural-network-approach-to-salient-value-mitigat.md` |
-| 4 | 101 | research | arXiv:2601.15313 | Attention Is Not Retention: The Orthogonality Constraint in Infinite-Context Architectures | [primary](https://arxiv.org/abs/2601.15313) | `papers/inference/99-other-inference-systems/2026-2601.15313-attention-is-not-retention-the-orthogonality-constraint-in-infinite-context-architectures.md` |
-| 5 | 72 | audit | arXiv:2504.03775 | FlowKV: A Disaggregated Inference Framework with Low-Latency KV Cache Transfer and Load-Aware Scheduling | [primary](https://arxiv.org/abs/2504.03775) | `papers/inference/11-llm-serving-scheduling-disaggregation/2025-2504.03775-flowkv-low-latency-transfer-load-aware.md` |
-| 6 | 10 | research | DOI:10.1109/ACSOS69738.2026.00041 | Hero: Hybrid Edge Routing for In-Browser Small Language Models | [primary](https://doi.org/10.1109/ACSOS69738.2026.00041) | `papers/inference/99-other-inference-systems/2026-13e5172fe0f3-hero-hybrid-edge-routing-for-in-browser-small-language-models.md` |
-| 7 | 6 | research | DOI:10.1109/FCCM62733.2025.00079 | FPGA-Based Approximate Multiplier for FP8 | [primary](https://doi.org/10.1109/FCCM62733.2025.00079) | `papers/inference/99-other-inference-systems/2025-3d7ad00a2a83-fpga-based-approximate-multiplier-for-fp8.md` |
-| 8 | 4 | research | DOI:10.1109/ISPASS64960.2025.00025 | COCOSSim: A Cycle-Accurate Simulator for Heterogeneous Systolic Array Architectures | [primary](https://doi.org/10.1109/ISPASS64960.2025.00025) | `papers/inference/99-other-inference-systems/2025-3c08b55c0267-cocossim-a-cycle-accurate-simulator-for-heterogeneous-systolic-array-architectures.md` |
-| 9 | 0 | research | DOI:10.1109/HPCC67675.2025.00062 | Green-Aware MAPPO: Energy-Efficient Task Scheduling for Multimodal Large Language Models in Multilayer Computing Power Networks | [primary](https://doi.org/10.1109/HPCC67675.2025.00062) | `papers/inference/99-other-inference-systems/2025-b24f99d83a30-green-aware-mappo-energy-efficient-task-scheduling-for-multimodal-large-language-models-in-multilayer-computing-power-ne.md` |
-| 10 | 0 | research | DOI:10.1109/FPL64840.2024.00053 | LORA: A Latency-Oriented Recurrent Architecture for GPT Model on Multi-FPGA Platform with Communication Optimization | [primary](https://doi.org/10.1109/FPL64840.2024.00053) | `papers/inference/99-other-inference-systems/2024-2c32db9512ee-lora-a-latency-oriented-recurrent-architecture-for-gpt-model-on-multi-fpga-platform-with-communication-optimization.md` |
+| 1 | 101 | research | arXiv:2604.16502 | Topology-Aware Layer Pruning for Large Vision-Language Models | [primary](https://arxiv.org/abs/2604.16502) | `papers/inference/99-other-inference-systems/2026-2604.16502-topology-aware-layer-pruning-for-large-vision-language-models.md` |
+| 2 | 72 | audit | arXiv:2504.03775 | FlowKV: A Disaggregated Inference Framework with Low-Latency KV Cache Transfer and Load-Aware Scheduling | [primary](https://arxiv.org/abs/2504.03775) | `papers/inference/11-llm-serving-scheduling-disaggregation/2025-2504.03775-flowkv-low-latency-transfer-load-aware.md` |
+| 3 | 10 | research | DOI:10.1109/ACSOS69738.2026.00041 | Hero: Hybrid Edge Routing for In-Browser Small Language Models | [primary](https://doi.org/10.1109/ACSOS69738.2026.00041) | `papers/inference/99-other-inference-systems/2026-13e5172fe0f3-hero-hybrid-edge-routing-for-in-browser-small-language-models.md` |
+| 4 | 6 | research | DOI:10.1109/FCCM62733.2025.00079 | FPGA-Based Approximate Multiplier for FP8 | [primary](https://doi.org/10.1109/FCCM62733.2025.00079) | `papers/inference/99-other-inference-systems/2025-3d7ad00a2a83-fpga-based-approximate-multiplier-for-fp8.md` |
+| 5 | 4 | research | DOI:10.1109/ISPASS64960.2025.00025 | COCOSSim: A Cycle-Accurate Simulator for Heterogeneous Systolic Array Architectures | [primary](https://doi.org/10.1109/ISPASS64960.2025.00025) | `papers/inference/99-other-inference-systems/2025-3c08b55c0267-cocossim-a-cycle-accurate-simulator-for-heterogeneous-systolic-array-architectures.md` |
+| 6 | 0 | research | DOI:10.1109/HPCC67675.2025.00062 | Green-Aware MAPPO: Energy-Efficient Task Scheduling for Multimodal Large Language Models in Multilayer Computing Power Networks | [primary](https://doi.org/10.1109/HPCC67675.2025.00062) | `papers/inference/99-other-inference-systems/2025-b24f99d83a30-green-aware-mappo-energy-efficient-task-scheduling-for-multimodal-large-language-models-in-multilayer-computing-power-ne.md` |
+| 7 | 0 | research | DOI:10.1109/FPL64840.2024.00053 | LORA: A Latency-Oriented Recurrent Architecture for GPT Model on Multi-FPGA Platform with Communication Optimization | [primary](https://doi.org/10.1109/FPL64840.2024.00053) | `papers/inference/99-other-inference-systems/2024-2c32db9512ee-lora-a-latency-oriented-recurrent-architecture-for-gpt-model-on-multi-fpga-platform-with-communication-optimization.md` |
 
 ## リスト入り判定待ち Discovery候補
 

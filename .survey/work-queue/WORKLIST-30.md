@@ -1,7 +1,7 @@
 # Scheduled worker :30 worklist
 
 Worker: `scheduled-chat-30`  
-Generated: `2026-12-18T22:53:23+00:00`
+Generated: `2026-12-18T23:05:28+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -13,21 +13,18 @@ Generated: `2026-12-18T22:53:23+00:00`
 
 ## 未処理 Research / Audit
 
-ready総数: **32** / 未claim総数: **32** / このworker向け: **11**
+ready総数: **23** / 未claim総数: **23** / このworker向け: **8**
 
 | # | score | 種別 | identity | title | source | 想定配置先 |
 |---:|---:|---|---|---|---|---|
-| 1 | 101 | research | arXiv:2610.21055 | Athanor: An Agent-Native System for Autonomous Post-Training Research | [primary](https://arxiv.org/abs/2610.21055) | `papers/inference/99-other-inference-systems/2026-2610.21055-athanor-an-agent-native-system-for-autonomous-post-training-research.md` |
-| 2 | 101 | research | arXiv:2606.18284 | Breaking the Solver Bottleneck: Training Task Generators at the Learnable Frontier | [primary](https://arxiv.org/abs/2606.18284) | `papers/inference/99-other-inference-systems/2026-2606.18284-breaking-the-solver-bottleneck-training-task-generators-at-the-learnable-frontier.md` |
-| 3 | 101 | research | arXiv:2604.16502 | Topology-Aware Layer Pruning for Large Vision-Language Models | [primary](https://arxiv.org/abs/2604.16502) | `papers/inference/99-other-inference-systems/2026-2604.16502-topology-aware-layer-pruning-for-large-vision-language-models.md` |
-| 4 | 101 | research | arXiv:2603.12485 | Hunting CUDA Bugs at Scale with cuFuzz | [primary](https://arxiv.org/abs/2603.12485) | `papers/inference/99-other-inference-systems/2026-2603.12485-hunting-cuda-bugs-at-scale-with-cufuzz.md` |
-| 5 | 74 | audit | arXiv:2503.03777 | FlexInfer: Breaking Memory Constraint via Flexible and Efficient Offloading for On-Device LLM Inference | [primary](https://arxiv.org/abs/2503.03777) | `papers/inference/01-offload-hierarchical-memory/2025-2503.03777-flexinfer-flexible-efficient-on-device-offloading.md` |
-| 6 | 13 | research | DOI:10.1145/3516807.3516820 | EOP: efficient operator partition for deep learning inference over edge servers | [primary](https://doi.org/10.1145/3516807.3516820) | `papers/inference/99-other-inference-systems/2022-97434e0aa18b-eop-efficient-operator-partition-for-deep-learning-inference-over-edge-servers.md` |
-| 7 | 10 | research | DOI:10.1109/FCCM68464.2026.00065 | TileFuse: Fused Mixed-Precision Kernels for Quantized LLM Inference on AMD XDNA2 NPUs | [primary](https://doi.org/10.1109/FCCM68464.2026.00065) | `papers/inference/99-other-inference-systems/2026-9cab9345b8ea-tilefuse-fused-mixed-precision-kernels-for-quantized-llm-inference-on-amd-xdna2-npus.md` |
-| 8 | 4 | research | DOI:10.1109/ICCD65941.2025.00047 | Taming Sparse Giants: Deploying Mixture-of-Experts on 3D Heterogeneous Compute-in-Memory Systems | [primary](https://doi.org/10.1109/ICCD65941.2025.00047) | `papers/inference/99-other-inference-systems/2025-d60c237110f2-taming-sparse-giants-deploying-mixture-of-experts-on-3d-heterogeneous-compute-in-memory-systems.md` |
-| 9 | 1 | research | DOI:10.1109/HiPCW66559.2025.00021 | Evaluating CXL Memory Pooling for Scalable LLM Inference | [primary](https://doi.org/10.1109/HiPCW66559.2025.00021) | `papers/inference/99-other-inference-systems/2025-0fcbeb51bdc1-evaluating-cxl-memory-pooling-for-scalable-llm-inference.md` |
-| 10 | 0 | research | DOI:10.1109/IPDPS64566.2025.00018 | Adapt-S: Effective DNN Pruning via Unified Accuracy and Performance Tuning | [primary](https://doi.org/10.1109/IPDPS64566.2025.00018) | `papers/inference/99-other-inference-systems/2025-d8631d30f4e4-adapt-s-effective-dnn-pruning-via-unified-accuracy-and-performance-tuning.md` |
-| 11 | 0 | research | DOI:10.1109/icassp43922.2022.9746285 | Quantized Winograd Acceleration for CONV1D Equipped ASR Models on Mobile Devices | [primary](https://doi.org/10.1109/icassp43922.2022.9746285) | `papers/inference/99-other-inference-systems/2022-a3205bacbe88-quantized-winograd-acceleration-for-conv1d-equipped-asr-models-on-mobile-devices.md` |
+| 1 | 101 | research | arXiv:2610.09981 | Sensitive-Topic Leakage Through LLM Routing Metadata: Measurement and Mitigation | [primary](https://arxiv.org/abs/2610.09981) | `papers/inference/99-other-inference-systems/2026-2610.09981-sensitive-topic-leakage-through-llm-routing-metadata-measurement-and-mitigation.md` |
+| 2 | 74 | audit | arXiv:2503.03777 | FlexInfer: Breaking Memory Constraint via Flexible and Efficient Offloading for On-Device LLM Inference | [primary](https://arxiv.org/abs/2503.03777) | `papers/inference/01-offload-hierarchical-memory/2025-2503.03777-flexinfer-flexible-efficient-on-device-offloading.md` |
+| 3 | 13 | research | DOI:10.1145/3516807.3516820 | EOP: efficient operator partition for deep learning inference over edge servers | [primary](https://doi.org/10.1145/3516807.3516820) | `papers/inference/99-other-inference-systems/2022-97434e0aa18b-eop-efficient-operator-partition-for-deep-learning-inference-over-edge-servers.md` |
+| 4 | 10 | research | DOI:10.1109/FCCM68464.2026.00065 | TileFuse: Fused Mixed-Precision Kernels for Quantized LLM Inference on AMD XDNA2 NPUs | [primary](https://doi.org/10.1109/FCCM68464.2026.00065) | `papers/inference/99-other-inference-systems/2026-9cab9345b8ea-tilefuse-fused-mixed-precision-kernels-for-quantized-llm-inference-on-amd-xdna2-npus.md` |
+| 5 | 4 | research | DOI:10.1109/ICCD65941.2025.00047 | Taming Sparse Giants: Deploying Mixture-of-Experts on 3D Heterogeneous Compute-in-Memory Systems | [primary](https://doi.org/10.1109/ICCD65941.2025.00047) | `papers/inference/99-other-inference-systems/2025-d60c237110f2-taming-sparse-giants-deploying-mixture-of-experts-on-3d-heterogeneous-compute-in-memory-systems.md` |
+| 6 | 1 | research | DOI:10.1109/HiPCW66559.2025.00021 | Evaluating CXL Memory Pooling for Scalable LLM Inference | [primary](https://doi.org/10.1109/HiPCW66559.2025.00021) | `papers/inference/99-other-inference-systems/2025-0fcbeb51bdc1-evaluating-cxl-memory-pooling-for-scalable-llm-inference.md` |
+| 7 | 0 | research | DOI:10.1109/IPDPS64566.2025.00018 | Adapt-S: Effective DNN Pruning via Unified Accuracy and Performance Tuning | [primary](https://doi.org/10.1109/IPDPS64566.2025.00018) | `papers/inference/99-other-inference-systems/2025-d8631d30f4e4-adapt-s-effective-dnn-pruning-via-unified-accuracy-and-performance-tuning.md` |
+| 8 | 0 | research | DOI:10.1109/icassp43922.2022.9746285 | Quantized Winograd Acceleration for CONV1D Equipped ASR Models on Mobile Devices | [primary](https://doi.org/10.1109/icassp43922.2022.9746285) | `papers/inference/99-other-inference-systems/2022-a3205bacbe88-quantized-winograd-acceleration-for-conv1d-equipped-asr-models-on-mobile-devices.md` |
 
 ## リスト入り判定待ち Discovery候補
 

@@ -1,7 +1,7 @@
 # Scheduled worker :00 worklist
 
 Worker: `scheduled-chat-00`  
-Generated: `2026-12-18T22:53:23+00:00`
+Generated: `2026-12-18T23:05:28+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -13,21 +13,18 @@ Generated: `2026-12-18T22:53:23+00:00`
 
 ## 未処理 Research / Audit
 
-ready総数: **32** / 未claim総数: **32** / このworker向け: **11**
+ready総数: **23** / 未claim総数: **23** / このworker向け: **8**
 
 | # | score | 種別 | identity | title | source | 想定配置先 |
 |---:|---:|---|---|---|---|---|
 | 1 | 101 | research | arXiv:2610.32794 | Consommé: Conditioned Token Merging for Split Inference | [primary](https://arxiv.org/abs/2610.32794) | `papers/inference/99-other-inference-systems/2026-2610.32794-consomme-conditioned-token-merging-for-split-inference.md` |
-| 2 | 101 | research | arXiv:2606.26806 | Memory Depth, Not Memory Access: Selective Parametric Consolidation for Long-Running Language Agents | [primary](https://arxiv.org/abs/2606.26806) | `papers/inference/99-other-inference-systems/2026-2606.26806-memory-depth-not-memory-access-selective-parametric-consolidation-for-long-running-language-agents.md` |
-| 3 | 101 | research | arXiv:2604.17009 | Small Model as Master Orchestrator: Learning Unified Agent-Tool Orchestration with Parallel Subtask Decomposition | [primary](https://arxiv.org/abs/2604.17009) | `papers/inference/99-other-inference-systems/2026-2604.17009-small-model-as-master-orchestrator-learning-unified-agent-tool-orchestration-with-parallel-subtask-decomposition.md` |
-| 4 | 101 | research | arXiv:2603.25378 | PRISM: Dynamic Primitive-Based Forecasting for Large-Scale GPU Cluster Workloads | [primary](https://arxiv.org/abs/2603.25378) | `papers/inference/99-other-inference-systems/2026-2603.25378-prism-dynamic-primitive-based-forecasting-for-large-scale-gpu-cluster-workloads.md` |
-| 5 | 100 | research | arXiv:2206.10558 | EnvPool: A Highly Parallel Reinforcement Learning Environment Execution Engine | [primary](https://arxiv.org/abs/2206.10558) | `papers/inference/99-other-inference-systems/2022-2206.10558-envpool-a-highly-parallel-reinforcement-learning-environment-execution-engine.md` |
-| 6 | 20 | research | DOI:10.1109/MM.2026.3669502 | Architecting Long-Context Large Language Model Acceleration With Packing–Prefetch Scheduler and Ultralarge Capacity On-Chip Memories | [primary](https://doi.org/10.1109/MM.2026.3669502) | `papers/inference/99-other-inference-systems/2026-d0644b8fd8dd-architecting-long-context-large-language-model-acceleration-with-packingprefetch-scheduler-and-ultralarge-capacity-on-ch.md` |
-| 7 | 10 | research | DOI:10.1109/CLUSTER68337.2026.00050 | GF-TopoRL: A Lightweight Topology-Aware Reinforcement Learning Scheduler for Distributed LLM Inference Workflows in Edge-Cloud Clusters | [primary](https://doi.org/10.1109/CLUSTER68337.2026.00050) | `papers/inference/99-other-inference-systems/2026-920cff04bbfa-gf-toporl-a-lightweight-topology-aware-reinforcement-learning-scheduler-for-distributed-llm-inference-workflows-in-edge.md` |
-| 8 | 4 | research | DOI:10.1109/TON.2025.3645806 | Optimizing Mixture-of-Experts Inference Time via Model Deployment and Communication Scheduling | [primary](https://doi.org/10.1109/TON.2025.3645806) | `papers/inference/99-other-inference-systems/0000-669983a19a92-optimizing-mixture-of-experts-inference-time-via-model-deployment-and-communication-scheduling.md` |
-| 9 | 3 | research | DOI:10.1109/ICDCS63083.2025.00022 | CAFGD: Reduce Fragmentation in Large-Scale Multi-tenant Clusters for GPU Sharing Workloads | [primary](https://doi.org/10.1109/ICDCS63083.2025.00022) | `papers/inference/99-other-inference-systems/2025-b84ba8bb2336-cafgd-reduce-fragmentation-in-large-scale-multi-tenant-clusters-for-gpu-sharing-workloads.md` |
-| 10 | 0 | research | DOI:10.1109/CLOUD67622.2025.00054 | DNN-Adapt: Reinforcement Learning-Based Hybrid Batching for Efficient DNN Serving | [primary](https://doi.org/10.1109/CLOUD67622.2025.00054) | `papers/inference/99-other-inference-systems/2025-61d3f3214375-dnn-adapt-reinforcement-learning-based-hybrid-batching-for-efficient-dnn-serving.md` |
-| 11 | 0 | research | SemanticScholar:999d47de9cf872b65420dddd0f2cebc85433e5ed | L ARGE L ANGUAGE M ODEL C ASCADES WITH M IX - TURE OF T HOUGHT R EPRESENTATIONS FOR C OST - E FFICIENT R EASONING | [primary](https://www.semanticscholar.org/paper/999d47de9cf872b65420dddd0f2cebc85433e5ed) | `papers/inference/99-other-inference-systems/0000-e4b0335ef265-l-arge-l-anguage-m-odel-c-ascades-with-m-ix-ture-of-t-hought-r-epresentations-for-c-ost-e-fficient-r-easoning.md` |
+| 2 | 101 | research | DOI:10.1145/3774904.3792337 | Energy-Efficient and Dequantization-Free Quantization of LLMs: A Spiking Neural Network Approach to Salient Value Mitigation | [primary](https://doi.org/10.1145/3774904.3792337) | `papers/inference/99-other-inference-systems/2026-93feb35fa88e-energy-efficient-and-dequantization-free-quantization-of-llms-a-spiking-neural-network-approach-to-salient-value-mitigat.md` |
+| 3 | 20 | research | DOI:10.1109/MM.2026.3669502 | Architecting Long-Context Large Language Model Acceleration With Packing–Prefetch Scheduler and Ultralarge Capacity On-Chip Memories | [primary](https://doi.org/10.1109/MM.2026.3669502) | `papers/inference/99-other-inference-systems/2026-d0644b8fd8dd-architecting-long-context-large-language-model-acceleration-with-packingprefetch-scheduler-and-ultralarge-capacity-on-ch.md` |
+| 4 | 10 | research | DOI:10.1109/CLUSTER68337.2026.00050 | GF-TopoRL: A Lightweight Topology-Aware Reinforcement Learning Scheduler for Distributed LLM Inference Workflows in Edge-Cloud Clusters | [primary](https://doi.org/10.1109/CLUSTER68337.2026.00050) | `papers/inference/99-other-inference-systems/2026-920cff04bbfa-gf-toporl-a-lightweight-topology-aware-reinforcement-learning-scheduler-for-distributed-llm-inference-workflows-in-edge.md` |
+| 5 | 4 | research | DOI:10.1109/TON.2025.3645806 | Optimizing Mixture-of-Experts Inference Time via Model Deployment and Communication Scheduling | [primary](https://doi.org/10.1109/TON.2025.3645806) | `papers/inference/99-other-inference-systems/0000-669983a19a92-optimizing-mixture-of-experts-inference-time-via-model-deployment-and-communication-scheduling.md` |
+| 6 | 3 | research | DOI:10.1109/ICDCS63083.2025.00022 | CAFGD: Reduce Fragmentation in Large-Scale Multi-tenant Clusters for GPU Sharing Workloads | [primary](https://doi.org/10.1109/ICDCS63083.2025.00022) | `papers/inference/99-other-inference-systems/2025-b84ba8bb2336-cafgd-reduce-fragmentation-in-large-scale-multi-tenant-clusters-for-gpu-sharing-workloads.md` |
+| 7 | 0 | research | DOI:10.1109/CLOUD67622.2025.00054 | DNN-Adapt: Reinforcement Learning-Based Hybrid Batching for Efficient DNN Serving | [primary](https://doi.org/10.1109/CLOUD67622.2025.00054) | `papers/inference/99-other-inference-systems/2025-61d3f3214375-dnn-adapt-reinforcement-learning-based-hybrid-batching-for-efficient-dnn-serving.md` |
+| 8 | 0 | research | SemanticScholar:999d47de9cf872b65420dddd0f2cebc85433e5ed | L ARGE L ANGUAGE M ODEL C ASCADES WITH M IX - TURE OF T HOUGHT R EPRESENTATIONS FOR C OST - E FFICIENT R EASONING | [primary](https://www.semanticscholar.org/paper/999d47de9cf872b65420dddd0f2cebc85433e5ed) | `papers/inference/99-other-inference-systems/0000-e4b0335ef265-l-arge-l-anguage-m-odel-c-ascades-with-m-ix-ture-of-t-hought-r-epresentations-for-c-ost-e-fficient-r-easoning.md` |
 
 ## リスト入り判定待ち Discovery候補
 
