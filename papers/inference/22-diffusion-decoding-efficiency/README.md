@@ -74,6 +74,10 @@ Include inference-time methods whose primary mechanism schedules, selects, branc
   実装：✓ ・ リポジトリ内被引用：1  
   投機的 Correctionは、拡散言語モデル（Diffusion Language モデル、DLM）が持つ双方向の修正能力を、実際の文章生成へ生かすための二段階復号方式である。flash–flashではGSM8Kの正答率を0.848から0.899へ改善し、同じ問題集合のモデル実行時間を18.77秒から15.96秒へ短縮した。
 
+- **2026-07 · [RACC: Regret-Aware Confidence Calibration for Consistent Masked Discrete Diffusion Decoding](2026-cf4cdf4886eb-racc-regret-aware-confidence-calibration-for-consistent-masked-discrete-.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  拡散LLMのデコードで、確定済みトークンの確信度が後の文脈で急落する「後悔」信号をモメンタムアンカーで検出し、候補の優先順位を下げることで論理矛盾を未然に防ぐ学習不要のデコード枠組みRACCの研究。追加計算なしでHumanEvalの精度をほぼ倍増させた。
+
 - **2026-06 · [Walk fast but be careful: Understanding Parallel Sampling in Masked Diffusion](2026-2606.22976-walk-fast-but-be-careful-understanding-parallel-sampling-in-masked-diffu.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   グラフ上のランダムウォークで並列開示の誤差を条件付き依存として分離測定し、エントロピー基準が構造依存で一様に最適でないことを示した上で、分離子を開示する二分サンプラーで対数ステップの厳密な並列生成を実現するマスク拡散の研究。
@@ -163,10 +167,6 @@ Include inference-time methods whose primary mechanism schedules, selects, branc
 - **2026-07 · [Towards Efficient and Effective Diffusion Language Model Inference via Semantic-Aware Adaptive Denoising](2026-e69ef400b29d-towards-efficient-and-effective-diffusion-language-model-inference-via-s.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   拡散言語モデルの無駄な再計算を、固定しきい値ではなく直近3ステップの信頼度軌跡のクラスタリングで意味的に安定したトークンを検出して凍結することで削り、品質を保ちながら短文脈で平均約4倍、長文脈で平均41倍高速化する方式Ada-DLM。
-
-- **2026-07 · [RACC: Regret-Aware Confidence Calibration for Consistent Masked Discrete Diffusion Decoding](2026-cf4cdf4886eb-racc-regret-aware-confidence-calibration-for-consistent-masked-discrete-.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  拡散LLMのデコードで、確定済みトークンの確信度が後の文脈で急落する「後悔」信号をモメンタムアンカーで検出し、候補の優先順位を下げることで論理矛盾を未然に防ぐ学習不要のデコード枠組みRACCの研究。追加計算なしでHumanEvalの精度をほぼ倍増させた。
 
 - **2026-07 · [PURE: Post-hoc Unlocking and REfinement for Discrete Diffusion Decoding](2026-1f5b8ce43a18-pure-post-hoc-unlocking-and-refinement-for-discrete-diffusion-decoding.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

@@ -202,6 +202,10 @@
   実装：✓ ・ リポジトリ内被引用：2  
   外部の判定模型を使わず、小さい模型のロジット最大値から段ごとの確信度を測り、混合正規分布の事後確率で次の段を小さい模型に任せるか大きい模型へ回すかを決める段単位の振り分けで、難関数学課題では大きい模型だけより正解率が二割上がり計算量が四八パーセント減ったと報告した。
 
+- **2025-06 · [SPECS: Faster Test-Time Scaling through Speculative Drafts and Dynamic Switching](2025-2506.15733-specs-faster-test-time-scaling-through-speculative-drafts-and-dynamic-sw.md)**  
+  実装：[✓](https://github.com/mert-cemri/SPECS) ・ リポジトリ内被引用：2  
+  第二に、最初は大型モデルで推論経路を確立し、途中報酬が十分高くなった時点で小型モデルへ切り替えることで、難しい初期推論と比較的容易な続きを分担する。原著v2のQwen2.5モデル対によるMATH500・ビーム幅8の評価では、大型モデルのみのビーム探索が正答率71.3%、平均13.6秒に対し、SPECSは79.5%、11.3秒であった。
+
 - **2025-06 · [Arch-Router: Aligning LLM Routing with Human Preferences](2025-2506.16655-arch-router-aligning-llm-routing-with-human-preferences.md)**  
   実装：[✓](https://github.com/katanemo/archgw) ・ リポジトリ内被引用：2  
   Domain-Action二階層の自然言語ルート方針への生成型マッチングとモデル割り当て分離により、再学習なしで新モデルを追加でき商用大型モデルを上回る嗜好整合ルーティングを1.5Bモデルで実現する。
@@ -213,10 +217,6 @@
 - **2025-09 · [IPR: Intelligent Prompt Routing with User-Controlled Quality-Cost Trade-offs](2025-2509.06274-ipr-intelligent-prompt-routing-with-user-controlled-quality-cost-trade-o.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   入力文だけから各候補モデルの応答品質を連続値で予測し、利用者が許容度で決める閾値以上の候補から最も安いものを選ぶ振り分けで、クロード系列で最強モデルと品質同等を保ちながら費用を四十三・九パーセント削減し、新モデル追加も凍結した符号器への軽い適合だけで済むようにしたと報告した。
-
-- **2025-06 · [SPECS: Faster Test-Time Scaling through Speculative Drafts and Dynamic Switching](2025-2506.15733-specs-faster-test-time-scaling-through-speculative-drafts-and-dynamic-sw.md)**  
-  実装：[✓](https://github.com/mert-cemri/SPECS) ・ リポジトリ内被引用：1  
-  第二に、最初は大型モデルで推論経路を確立し、途中報酬が十分高くなった時点で小型モデルへ切り替えることで、難しい初期推論と比較的容易な続きを分担する。原著v2のQwen2.5モデル対によるMATH500・ビーム幅8の評価では、大型モデルのみのビーム探索が正答率71.3%、平均13.6秒に対し、SPECSは79.5%、11.3秒であった。
 
 - **2025-05 · [Automatic Transmission for LLM Tiers: Optimizing Cost and Accuracy in Large Language Models](2025-2505.20921-automatic-transmission-for-llm-tiers-optimizing-cost-and-accuracy-in-lar.md)**  
   実装：[✓](https://github.com/hyudsl/LLM-AT) ・ リポジトリ内被引用：1  
@@ -267,7 +267,7 @@
 ### 4年前（2023-01〜2023-12）
 
 - **2023-05 · [FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance](2023-2305.05176-frugalgpt-how-to-use-large-language-models-while-reducing-cost-and-impro.md)**  
-  実装：[✓](https://github.com/stanford-futuredata/FrugalGPT) ・ リポジトリ内被引用：171  
+  実装：[✓](https://github.com/stanford-futuredata/FrugalGPT) ・ リポジトリ内被引用：172  
   FrugalGPTは、価格・正確さ・誤答の種類が異なる複数の大規模言語モデル（LLM）を、予算を超えずに組み合わせる推論時のサービス選択方式である。
 
 - **2023-11 · [Routing to the Expert: Efficient Reward-guided Ensemble of Large Language Models](2023-2311.08692-routing-to-the-expert-efficient-reward-guided-ensemble-of-large-language.md)**  
