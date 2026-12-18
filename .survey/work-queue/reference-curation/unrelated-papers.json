@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-12-17T22:44:19+00:00",
-  "record_count": 41211,
+  "updated_at": "2026-12-18T04:27:01+00:00",
+  "record_count": 41212,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -600671,6 +600671,18 @@
         "papers/inference/99-other-inference-systems/2025-2512.10942-vl-jepa-joint-embedding-predictive-architecture-for-vision-language.md"
       ],
       "title": "MemWM: Associative Memory-Enhanced Latent World Models for Long-Horizon Planning"
+    },
+    "arXiv:2612.27713": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.27713",
+      "identity_tokens": [
+        "arXiv:2612.27713"
+      ],
+      "reason": "非同期RLにおける重要度サンプリング安定化の学習アルゴリズムREINFORCE-Kであり、MoEモデルは評価対象にすぎず推論システムへの直接貢献がないためunrelatedとした。",
+      "first_checked_at": "2026-12-18T04:26:57+00:00",
+      "last_checked_at": "2026-12-18T04:26:57+00:00",
+      "linked_from": [],
+      "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling"
     }
   }
 }
