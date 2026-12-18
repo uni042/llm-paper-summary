@@ -15,6 +15,12 @@ TensorRT Edge-LLMの主要な機能・性能更新を継続的に記録する集
 
 ## 主要更新
 
+### 2026-12-17 — v0.12.2（released）
+
+- **RTX Spark（Windows on ARM64）向けnative Python workflow**: TensorRT-RTXを用いたONNX export、checkpoint-direct engine build、Python serverをnativeに実行できるようにした。experimentalなcheckpoint-direct engine builderにもTensorRT-RTX対応を追加。
+- **その他**: experimentalなCosmos3-Edge policyを新設のWorld-Action Models categoryへ掲載。ONNX exportとaccuracy exampleのROUGE scoringでdatasets packageが不要になった。TensorRT-RTX buildのCuTe DSLを4.9.0へ更新。Windows ARM64 buildのNVRTC import library選択を修正。
+- [公式release](https://github.com/NVIDIA/TensorRT-Edge-LLM/releases/tag/v0.12.2)
+
 ### 2026-12-05 — v0.12.1（released）
 
 - **Qwen4-35B-A3B対応**: NVFP4 base modelでDFlash2 / DDTree speculative decoding（ONNX export・checkpoint-direct build）を含む。FP16のONNX exportはper-layer embedding exportの問題で現状blockedであり、この経路はNVFP4 baseを使うよう明記されている。

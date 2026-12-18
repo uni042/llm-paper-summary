@@ -100,6 +100,15 @@ b11888からb11912までの差分を追加。すべてpre-release開発ビルド
 
 一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b11901 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11905 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11909 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11910 ; https://github.com/ggml-org/llama.cpp/releases/tag/b11912
 
+## 2026-12-18 — llama.cpp b13465〜b13468（開発ビルド）
+
+b13435の続き。開発ビルドは b13468（2026-12-18）まで進んだ（この帯でrelease tagの存在を公式releases APIで確認したのは b13465・b13467・b13468 の3件。いずれもpre-release。番号の範囲であって全番号にreleaseがある意味ではない。正式版はv1.2.0のまま）。変更は小規模で、重要分のみ拾う。
+
+- **ggml-hip: embedded device codeの圧縮を既定ON（b13465）**: 23 GPU target分のdevice code（非圧縮で約2.1GB）がrelocation到達範囲を超えてlink失敗していた問題へ、`GGML_HIP_OFFLOAD_COMPRESS`（既定ON、clang `--offload-compress`）で埋め込みbundleを約8分の1へ縮小した。CUDA backendの既定圧縮に揃えた形。
+- **その他**: test-backend-opsをop groupごとのfileへ分割（b13467、test内容は不変）、jinjaのdictsortがlist of tuplesを返すよう修正（b13468）。
+
+一次資料: https://github.com/ggml-org/llama.cpp/releases/tag/b13465 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13467 ; https://github.com/ggml-org/llama.cpp/releases/tag/b13468
+
 ## 2026-12-17 — llama.cpp b13391〜b13435（開発ビルド）
 
 b13385の続き。開発ビルドは b13435（2026-12-17）まで進んだ（この帯でrelease tagの存在を公式releases APIで確認したのは b13391・b13392・b13393・b13394・b13396・b13397・b13398・b13399・b13400・b13401・b13403・b13404・b13405・b13406・b13407・b13408・b13409・b13410・b13411・b13412・b13413・b13414・b13415・b13417・b13418・b13432・b13433・b13435 の28件。いずれもpre-release。番号の範囲であって全番号にreleaseがある意味ではない。正式版はv1.2.0のまま）。重要変更だけを拾う。

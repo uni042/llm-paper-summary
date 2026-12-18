@@ -44,6 +44,16 @@ MLXの主要な機能・性能更新を継続的に記録する集約ページ�
 
 - **量子化MoE matrix multiply改善**: routingされていないexpert領域までGPU SIMD groupを起動していた無駄を削除し、実際にtokenが届いたexpert tileだけ処理するよう変更。prefill **2.2〜7.0%改善**。[PR #4352](https://github.com/ml-explore/mlx/pull/4352)
 
+### 2026-12-18 — v0.33.0（released）
+
+本ページはv0.32.2までしか無く、v0.32.3〜v0.32.5は未収録のままv0.33.0を記録する。
+
+- **JIT compilerのops fusion改善と自動checkpointing**: training向けにcompile時のoperation融合を改善し、`MLX_COMPILE_RECOMPUTE=1`でbackward時に一部operationを再計算してactivation memoryを抑える自動checkpointingを追加。
+- **int8 NAX量子化matmul経路**: `MLX_ENABLE_INT8_QMM=1`でaffine quantized_matmulのint8 NAX pathを有効化できる（opt-in）。あわせてquantized_matmulへnvfp4 global_scale対応を追加。
+- **CUDA / Metal kernel改善**: grouped mm高速化、gated_delta_updateのchunked prefill kernel、cuDNN SDPAの256-wide forward prefillとreused padded graph、opt-inのcustom kernel disk cache等。
+- **配布のbreaking change**: Ubuntu 22.04、macOS 14、Python 3.10向けprebuilt binaryを削除（source buildは可能）。
+- [公式release](https://github.com/ml-explore/mlx/releases/tag/v0.33.0)
+
 ### 用語メモ
 
 - **register pressure（register圧）**: 1 threadが使うregister数が多すぎて、GPU上で同時実行できるthread数が減る状態。

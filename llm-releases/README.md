@@ -28,6 +28,9 @@ modelを比較するときは「flagship」「frontier」のような宣伝上�
 
 | リリース日 | モデル | 系統 | 概要 | 詳細 |
 |---|---|---|---|---|
+| 2026-12-18 | Gemini Helium | Gemini | Gemini 4 Hydrogen後継の高速・高効率モデル。1M-token context、入力$1.50 / 出力$7.50でHydrogenと同額、minimal thinking levelを再導入。Gemini agentの既定モデル。 | [Gemini系](gemini.md) |
+| 2026-12-18 | GPT-Live-1.2 / Quip | OpenAI GPT | full-duplex音声にlive video・画面共有を追加。1.2は有料plan既定、QuipはFree / Go既定。APIでもvideo付きで提供し`speech_eagerness`を新設。 | [OpenAI GPT系](openai-gpt.md) |
+| 2026-12-17 | Muse Realtime Voice | Meta Muse | speech-to-speechモデルを開発者公開。`muse-realtime-voice-1.0`、Meta Model API / LiveKit / Pipecat、$0.02/分＋委譲token、200超voice・検証済み11言語。 | [Meta Muse系](meta-muse.md) |
 | 2026-12-17 | Mistral 5 Nano / Flash Preview（NemoChonk） | Mistral | NVIDIAと共同事前学習したopen-weight MoE preview。Nano総95.2B / active 6.7B（H100 1枚）、Flash総422.1B / active 24.1B。1M-token context、text + image入力、Mistral 5 Ecosystem Open-Weight License。 | [Mistral系](mistral.md) |
 | 2026-12-16 | Gemini Live 1 / Live Duplex 1 | Gemini | real-time音声・動画対話モデル。Live 1はstable / GAで70言語超、Duplex 1は初のfull-duplexでv1beta。implicit caching 95%割引。 | [Gemini系](gemini.md) |
 | 2026-12-11 | GPT-6.3 Astra | OpenAI GPT | GPT-6世代の新flagship。音声・動画の直接知覚と、Codex / Responses APIのpersistent mode（単一taskへ1日超も可）を新設。API価格は入力$8 / 出力$40で据え置き、serving速度25%向上（OpenAI報告）。同日、GPT-5系 / o3系がAPIでshutdown。 | [OpenAI GPT系](openai-gpt.md) |

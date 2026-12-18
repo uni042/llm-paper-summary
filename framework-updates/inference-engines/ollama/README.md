@@ -25,6 +25,15 @@ Ollamaの主要な機能・性能更新を継続的に記録する集約ペー�
 
 2026-06-03〜2026-09-03
 
+### 2026-12-17 — Ollama v0.40.24（正式版）／v0.40.23・v0.40.22拾い上げ
+
+v0.40.24は2026-12-17 22:05 UTCに公開候補版（v0.40.24-rc0）として出たものが正式版化した（rc→formal化の正確な時刻はAPIからは判別できない）。あわせて本ページ未収録だったv0.40.23（2026-12-14公開、後に正式版化）とv0.40.22（2026-12-05公開）も今回まとめて記録する。
+
+- **v0.40.24**: Ai2のMolmoWeb2（2B / 4B / 9B / 27B、screenshotを読むopen browser agent family）のlocal実行対応。Clef 2がWindows / Linuxでも動作。OpenAI互換APIのtool calling信頼性改善、Qwen4＋draft modelのApple silicon crash修正、macOSのmemory tracking改善。
+- **v0.40.23**: Nemotron 3.5 Decision 8B、Clef 2（Qwen4-35B-A3B基盤のmultimodal decision model、この版ではApple silicon対応）、d3.1-nano（2.2B decision model）のlocal実行対応。Apple siliconでQwen4 / Qwen3.8 Flash Next / Qwen 3.6 / Qwen 3.5を高速化。GGUF modelでreply打ち切り時にerrorを返すよう変更。内蔵MLX・llama.cpp更新。
+- **v0.40.22**: MLX runtimeにconversation pagingを追加（inactiveな会話をdiskへpage outし、model unload・切替・再起動後もprompt再処理なしにcheckpointから復帰。既定で24時間で失効、filesystemの最大10%まで使用し空き5%を確保）。DeepSeek V4.1 FlashのApple hardware対応（1M-token context、VRAM 300GB以上必要）。drafting modelのconcurrency性能改善、Windows CUDA buildへB300（sm103）対応。
+- [公式release v0.40.24](https://github.com/ollama/ollama/releases/tag/v0.40.24) / [v0.40.23](https://github.com/ollama/ollama/releases/tag/v0.40.23) / [v0.40.22](https://github.com/ollama/ollama/releases/tag/v0.40.22)
+
 ### 2026-12-04 — Ollama v0.40.21（正式版）
 
 2026-12-04 03:20 UTC公開。
