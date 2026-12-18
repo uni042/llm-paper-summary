@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "base_commit": "5eeae56fb0cdc62aada254097673cda6520f6377",
+  "base_commit": "2883d1fa91219bceb417c70d0895511ed79e1215",
   "last_full_scan_at": "2026-12-18T04:42:49+00:00",
   "known_files": [
     "0-libfile_067aa1fe93288191960f18fa910c0453--start-snapshot-20261024.json",
@@ -2931,10 +2931,12 @@
     "2026-2612.26652-the-calibration-forward-is-part-of-the-artifact-build-nondeterminism-and.json",
     "2026-2612.26952-not-all-dot-products-are-equal-the-hidden-mma-arithmetic-design-space-dr.json",
     "2026-2612.27039-expertfetch-an-autonomous-engine-for-predictive-prefetching-and-deterministic-caching-in-llms.json",
+    "2026-2612.27311-evoserve-evolving-llm-inference-serving-systems-through-recursive-self-i.json",
     "2026-2612.27520-characterizing-communication-in-distributed-large-language-model-inference.json",
     "2026-2612.27657-phase-moe-a-co-design-to-bound-the-expert-explosion-in-block-diffusion-language-models.json",
     "2026-2612.27681-nuxs-efficient-execution-of-adaptive-compute-moes.json",
     "2026-2612.27765-append-observational-distortion-for-kv-cache-compression.json",
+    "2026-2612.27785-your-cache-leaves-a-trail-prompt-leakage-through-cpu-gpu-kv-cache-manage.json",
     "2026-2612.27978-blocs-gdn-block-level-streaming-cooperative-scheduling-gated-deltanet.json",
     "2026-2612.27979-tracking-evolving-subspaces-online-low-rank-recurrent-state.json",
     "2026-2612.27983-contention-aware-on-device-llm-inference-quality-predicted-kv-cache.json",
@@ -2947,9 +2949,15 @@
     "2026-2612.28329-hiding-the-moe-all-reduce-behind-the-cpu-experts-early-reduction-for-multi-gpu-tensor-parallel-hybrid-inference.json",
     "2026-2612.28330-faithkv-diagnosing-and-mitigating-faithfulness-collapse-in-heterogeneous-kv-cache-collaboration.json",
     "2026-2612.28368-adawhiten-adaptive-factor-selection-for-low-rank-moe-compression.json",
+    "2026-2612.28608-how-hybrid-language-models-use-attention-and-recurrent-state-for-in-cont.json",
     "2026-2612.28635-a-compiler-for-position-independent-kv-cache-reuse.json",
+    "2026-2612.28848-kwen-from-post-trained-qwen-to-fixed-state-recurrence.json",
     "2026-2612.28874-dic-decoupling-gpu-initiated-communication-from-rnic-control-interfaces.json",
     "2026-2612.28884-sievetok-stateless-exact-gpu-tokenization-for-batch-and-online-workloads.json",
+    "2026-2612.29155-building-agentic-inference-platforms-the-case-for-storage.json",
+    "2026-2612.29390-prefix-cache-thrashing-stability-limits-and-admission-control-in-llm-age.json",
+    "2026-2612.29397-evidrl-efficient-long-video-reinforcement-learning-through-cross-stage-e.json",
+    "2026-2612.29415-duplexkv-understanding-and-learning-kv-cache-eviction-in-full-duplex-spe.json",
     "2026-2b611e85a822-layer-wise-heterogeneity-guided-heterogeneous-pruning-an-llm-compression-method.json",
     "2026-2bee00e318cb-lodar-layered-optimization-for-distributed-adaptive-llm-routing.json",
     "2026-2f321a2441b0-streamlining-long-chain-reasoning-via-differentiable-hierarchical-fusion.json",
@@ -67362,6 +67370,78 @@
       "status": "imported",
       "result": null,
       "return_count": 0
+    },
+    "arXiv:2612.27311": {
+      "order": [
+        "2026-12-18T17:41:39+00:00",
+        "2026-2612.27311-evoserve-evolving-llm-inference-serving-systems-through-recursive-self-i.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.27785": {
+      "order": [
+        "2026-12-18T17:41:41+00:00",
+        "2026-2612.27785-your-cache-leaves-a-trail-prompt-leakage-through-cpu-gpu-kv-cache-manage.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.28608": {
+      "order": [
+        "2026-12-18T17:41:44+00:00",
+        "2026-2612.28608-how-hybrid-language-models-use-attention-and-recurrent-state-for-in-cont.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.28848": {
+      "order": [
+        "2026-12-18T17:41:47+00:00",
+        "2026-2612.28848-kwen-from-post-trained-qwen-to-fixed-state-recurrence.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.29155": {
+      "order": [
+        "2026-12-18T17:41:49+00:00",
+        "2026-2612.29155-building-agentic-inference-platforms-the-case-for-storage.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.29390": {
+      "order": [
+        "2026-12-18T17:41:52+00:00",
+        "2026-2612.29390-prefix-cache-thrashing-stability-limits-and-admission-control-in-llm-age.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.29397": {
+      "order": [
+        "2026-12-18T17:41:54+00:00",
+        "2026-2612.29397-evidrl-efficient-long-video-reinforcement-learning-through-cross-stage-e.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
+    },
+    "arXiv:2612.29415": {
+      "order": [
+        "2026-12-18T17:41:57+00:00",
+        "2026-2612.29415-duplexkv-understanding-and-learning-kv-cache-eviction-in-full-duplex-spe.json"
+      ],
+      "status": "imported",
+      "result": null,
+      "return_count": 0
     }
   },
   "imported_paper_paths": {
@@ -84578,6 +84658,30 @@
     ],
     "arxiv:2511.02647": [
       "papers/inference/99-other-inference-systems/2025-2511.02647-federated-attention-a-distributed-paradigm-for-collaborative-llm-inferen.md"
+    ],
+    "arxiv:2612.27311": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.27311-evoserve-evolving-llm-inference-serving-systems-through-recursive-self-i.md"
+    ],
+    "arxiv:2612.27785": [
+      "papers/inference/10-kv-cache-offload-recomputation/2026-2612.27785-your-cache-leaves-a-trail-prompt-leakage-through-cpu-gpu-kv-cache-manage.md"
+    ],
+    "arxiv:2612.28608": [
+      "papers/inference/20-linear-recurrent-language-models/2026-2612.28608-how-hybrid-language-models-use-attention-and-recurrent-state-for-in-cont.md"
+    ],
+    "arxiv:2612.28848": [
+      "papers/inference/20-linear-recurrent-language-models/2026-2612.28848-kwen-from-post-trained-qwen-to-fixed-state-recurrence.md"
+    ],
+    "arxiv:2612.29155": [
+      "papers/inference/10-kv-cache-offload-recomputation/2026-2612.29155-building-agentic-inference-platforms-the-case-for-storage.md"
+    ],
+    "arxiv:2612.29390": [
+      "papers/inference/11-llm-serving-scheduling-disaggregation/2026-2612.29390-prefix-cache-thrashing-stability-limits-and-admission-control-in-llm-age.md"
+    ],
+    "arxiv:2612.29397": [
+      "papers/inference/99-other-inference-systems/2026-2612.29397-evidrl-efficient-long-video-reinforcement-learning-through-cross-stage-e.md"
+    ],
+    "arxiv:2612.29415": [
+      "papers/inference/07-kv-cache-optimization-compression/2026-2612.29415-duplexkv-understanding-and-learning-kv-cache-eviction-in-full-duplex-spe.md"
     ]
   }
 }

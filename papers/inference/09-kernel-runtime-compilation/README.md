@@ -144,6 +144,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：✓ ・ リポジトリ内被引用：3  
   テンソルの物理配置、演算に参加するハードウェアチーム、プリミティブの実装選択を3つの明示的な接口で分離した機械学習コンパイラで、最新GPUと専用加速器の双方でベンダ水準のカーネル性能を保ちながら低水準コードを大幅に減らした。
 
+- **2026-11 · [SinkState: On-the-Fly SVD of Recurrent States for Efficient Hybrid LLM Serving](2026-2611.14246-sinkstate-on-the-fly-svd-of-recurrent-states-for-efficient-hybrid-llm-se.md)**  
+  実装：✓ ・ リポジトリ内被引用：2  
+  線形注意の再帰状態が実効的に低ランクである「線形注意シンク」を利用し、状態を適応的低ランク因子のまま保持するSinkState。バッファ＋上位部分空間への局所SVDと、CPUでの非同期統合で、状態メモリを平均1.9倍削減しデコードを幾何平均1.25倍高速化。Mamba-SSM／FLA比で状態カーネル最大2.41倍、バッチは最大2倍。
+
 - **2026-11 · [Fast and Stable Triangular Inversion for Delta-Rule Linear Transformers](2026-2605.21325-fast-and-stable-triangular-inversion-for-delta-rule-linear-transformers.md)**  
   実装：[✓](https://github.com/huawei-csl/gdn-tri-inverse) ・ リポジトリ内被引用：2  
   デルタルール線形Transformerのボトルネックである三角逆行列を体系的に解析し、安定で高速な混合再帰法MXRと層融合MegaKernelによりNPU上でカーネル最大4.3倍の高速化を精度を保って達成した研究。
@@ -256,10 +260,6 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
   実装：✓ ・ リポジトリ内被引用：1  
   MoEのコールドエキスパートをCPUで計算する受け渡しを、Intel GPUでGPUカーネル発信に移す実装と実測。ホストメモリ上の完了ワードはアトミックでも通常ロードでも正しく待てず、デバイスメモリへ置くのが解であり、受け渡しを消すと露出したCPUステップは、アンコアクロック低下対策と細かい分割で層あたり277から166マイクロ秒へ縮む。
 
-- **2026-11 · [SinkState: On-the-Fly SVD of Recurrent States for Efficient Hybrid LLM Serving](2026-2611.14246-sinkstate-on-the-fly-svd-of-recurrent-states-for-efficient-hybrid-llm-se.md)**  
-  実装：✓ ・ リポジトリ内被引用：1  
-  線形注意の再帰状態が実効的に低ランクである「線形注意シンク」を利用し、状態を適応的低ランク因子のまま保持するSinkState。バッファ＋上位部分空間への局所SVDと、CPUでの非同期統合で、状態メモリを平均1.9倍削減しデコードを幾何平均1.25倍高速化。Mamba-SSM／FLA比で状態カーネル最大2.41倍、バッチは最大2倍。
-
 - **2026-11 · [KVPath: Connecting Key-Value Representations Across Transformer Layers](2026-2611.16072-kvpath-connecting-key-value-representations-across-transformer-layers.md)**  
   実装：[✓](https://github.com/luoxuan-cs/KVPath) ・ リポジトリ内被引用：1  
   KV表現を層ごとに独立に持たず、第1層の全次元ベースKV＋各層の低次元デルタKVで深さ方向のパスとして構成する新しいKV表現パラダイム。Residual（残差加算）とRolling（スロット置換）の2変種で、GQAではキャッシュ最大68.65%削減・パープレキシティ改善、MLAでも最大54.90%削減を示した。実 serving 性能は未測定。
@@ -295,6 +295,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-09 · [Routing Should Pay for Itself: Sparse Supervision for Economical LLM Routing](2026-2609.37402-routing-should-pay-for-itself-sparse-supervision-for-economical-llm-rout.md)**  
   実装：[✓](https://github.com/LAMDA-Model-Reuse/SaveRouter) ・ リポジトリ内被引用：1  
   LLMの品質と推論単価はモデルごとに異なるため、容易な問い合わせを小型・安価なモデルへ送り、難しい問い合わせを高性能モデルへ送れば総費用を下げられる。しかし、どの問い合わせにどのモデルが適するかを学習するには、通常は大量の過去問い合わせに複数モデルを実行し、品質の教師信号を取得する必要がある。従来方式で最も早い損益分岐は11,500件である。
+
+- **2026-09 · [Herschel: Continuous Optimization of Production LLM Inference through On-Demand Profiling](2026-2609.40247-herschel-continuous-optimization-of-production-llm-inference-through-on-.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  本番LLM推論へ再起動なしに取り付けるオンデマンドプロファイリングと、非効率パターンの照合、AIエージェントによる統制実験を組み合わせた継続的最適化システムを提案した研究。
 
 - **2026-09 · [Does Execution Require Target KV Fidelity? A Mixed-Fidelity KV Runtime for LLM Serving](2026-2609.33536-does-execution-require-target-kv-fidelity-a-mixed-fidelity-kv-runtime-fo.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -765,10 +769,6 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-09 · [KV-Kaizen: Learning Context-Adaptive Cache Compression Choices](2026-2609.37988-kv-kaizen-learning-context-adaptive-cache-compression-choices.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   例えばQwen2.5-14Bの非圧縮キャッシュは1トークン当たり192 KiBを占め、8,000トークンの系列32本を同時に保持すると約48 GiBに達する。Qwen2.5-14Bの16K文脈では、提案法による4倍圧縮とSnapKVによる8分の1トークン保持を組み合わせ、復号時KV容量を32分の1にして質問応答精度0.531を得た。
-
-- **2026-09 · [Herschel: Continuous Optimization of Production LLM Inference through On-Demand Profiling](2026-2609.40247-herschel-continuous-optimization-of-production-llm-inference-through-on-.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  本番LLM推論へ再起動なしに取り付けるオンデマンドプロファイリングと、非効率パターンの照合、AIエージェントによる統制実験を組み合わせた継続的最適化システムを提案した研究。
 
 - **2026-09 · [Hardware-Native Joint Sparse-Quantization for Trillion-Scale Mixture-of-Experts](2026-2610.02241-hardware-native-joint-sparse-quantization-for-trillion-scale-mixture-of-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

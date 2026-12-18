@@ -32,7 +32,7 @@
 この系統は複数論文からなる明確な近傍クラスタとしてDiscoveryの昇格ゲートを通過した。単一論文だけを理由に細分化せず、上記の分類境界を維持する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（77本）
+## 自動生成の論文一覧（79本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/20-linear-recurrent-language-models/)
 
@@ -86,6 +86,14 @@
 - **2026-12 · [SinkLoop: Aligned Shallow-Prefill KV Reuse for Long-Context Recurrent-Depth Language Models](2026-2612.26528-sinkloop-aligned-shallow-prefill-kv-reuse-for-long-context-recurrent-dep.md)**  
   実装：[✓](https://github.com/Joey-Zhang04/SinkLoop) ・ リポジトリ内被引用：0  
   循環深度モデルは、同じ層ブロックを繰り返し適用することで、少ないパラメータのまま反復的な潜在計算を行う。
+
+- **2026-12 · [Kwen: From Post-Trained Qwen to Fixed-State Recurrence](2026-2612.28848-kwen-from-post-trained-qwen-to-fixed-state-recurrence.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  事後学習済み Qwen3.5 の全注意層だけを状態容量 2 倍の拡張 KDA（ES-KDA）へ、GDN 層を通常 KDA へパラメータ互換転送＋2 段階適応で全再帰化する Kwen を提案し…
+
+- **2026-12 · [How Hybrid Language Models Use Attention and Recurrent State for In-Context Memory](2026-2612.28608-how-hybrid-language-models-use-attention-and-recurrent-state-for-in-cont.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  ハイブリッド言語モデルの KV キャッシュ・再帰状態 S・短畳み込み窓 C を独立介入で解剖し、ソフトマックス 8 層導入で再帰状態からの事実想起影響が 0.05〜0.15 へ急減する原因が残差ストリームに対する相対信号希釈にあること…
 
 - **2026-12 · [Gordian: Cutting the Knot to Upcycle Transformers into Position-Free Long-Context Hybrids](2026-2612.18111-gordian-cutting-the-knot-to-upcycle-transformers-into-position-free-long.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -224,7 +232,7 @@
   本論文は、長文脈を固定容量の状態へ圧縮する線形再帰言語モデルが、記憶の保持と更新を両立しにくい問題を扱う。
 
 - **2024-05 · [Transformers are SSMs: Generalized Models and Efficient Algorithms Through Structured State Space Duality](2024-2405.21060-transformers-are-ssms-generalized-models-and-efficient-algorithms-throug.md)**  
-  実装：[✓](https://github.com/state-spaces/mamba) ・ リポジトリ内被引用：178  
+  実装：[✓](https://github.com/state-spaces/mamba) ・ リポジトリ内被引用：179  
   これに対し、状態空間モデル（State Space モデル; SSM）は履歴を固定サイズの隠れ状態へ圧縮するため、学習は系列長に比例する計算量、生成は1トークン当たり定数サイズの状態で済む。
 
 - **2024-02 · [Simple linear attention language models balance the recall-throughput tradeoff](2024-2402.18668-simple-linear-attention-language-models-balance-the-recall-throughput-tr.md)**  
@@ -294,7 +302,7 @@
   また再帰式を素朴にGPUへ実装すると、逐次依存や高帯域メモリへの状態書き込みが律速となる。著者らは二つの仕組みを提案する。
 
 - **2023-07 · [Retentive Network: A Successor to Transformer for Large Language Models](2023-2307.08621-retentive-network-a-successor-to-transformer-for-large-language-models.md)**  
-  実装：✓ ・ リポジトリ内被引用：153  
+  実装：✓ ・ リポジトリ内被引用：154  
   RetNetは、指数減衰付き保持演算を並列・再帰・チャンク再帰の三形式で同じ重みのまま実行する。6.7Bモデルの8K入力ではTransformerのKVキャッシュ方式に対し復号8.4倍、メモリ約70%削減を報告し、学習の並列性と固定状態復号を両立する。
 
 - **2023-03 · [Resurrecting Recurrent Neural Networks for Long Sequences](2023-2303.06349-resurrecting-recurrent-neural-networks-for-long-sequences.md)**  
