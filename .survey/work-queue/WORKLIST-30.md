@@ -1,7 +1,7 @@
 # Scheduled worker :30 worklist
 
 Worker: `scheduled-chat-30`  
-Generated: `2026-12-18T14:39:26+00:00`
+Generated: `2026-12-18T16:27:25+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -103,7 +103,7 @@ ready総数: **21** / 未claim総数: **21** / このworker向け: **7**
 | 69 | 35 | 1 | 1 | SemanticScholar:fe82735fe8ae2163a37aa2787eee0db8efc745b6 | transformers . zip : Compressing Transformers with Pruning and Quantization | 2019 |  | 35 | 1 |  | [source](https://www.semanticscholar.org/paper/fe82735fe8ae2163a37aa2787eee0db8efc745b6) |
 | 70 | 23 | 1 | 1 | DOI:10.1016/j.knosys.2025.113851 | ELAFormer: Early Local Attention in multi-scale vision transFormers | 2025-06-01 | Knowledge-Based Systems | 23 | 1 |  | [source](https://doi.org/10.1016/j.knosys.2025.113851) |
 | 71 | 19 | 1 | 1 | DOI:10.1007/s10586-020-03144-9 | Towards an optimized distributed deep learning framework for a heterogeneous multi-GPU cluster | 2020-07-11 | Cluster Computing | 19 | 1 |  | [source](https://doi.org/10.1007/s10586-020-03144-9) |
-| 72 | 13 | 1 | 1 | DOI:10.1016/j.patrec.2023.10.014 | Multi-Dimension Compression of Feed-Forward Network in Vision Transformers | 2023-10-01 | Pattern Recognition Letters | 13 | 1 |  | [source](https://doi.org/10.1016/j.patrec.2023.10.014) |
+| 72 | 14 | 1 | 1 | SemanticScholar:aa8465284661e29c156dd99ac767a5ca14bded0a | Tricycle: Private Transformer Inference with Tricyclic Encodings | 2025 | IACR Cryptology ePrint Archive | 14 | 1 | 99-other-inference-systems | [source](https://www.semanticscholar.org/paper/aa8465284661e29c156dd99ac767a5ca14bded0a) |
 | 73 | 13 | 1 | 1 | SemanticScholar:bc4b51532e2766acfe096ef27086e9e095fbf460 | GWQ: Group-Wise Quantization Framework for Neural Networks | 2023 | Asian Conference on Machine Learning | 13 | 1 |  | [source](https://www.semanticscholar.org/paper/bc4b51532e2766acfe096ef27086e9e095fbf460) |
 | 74 | 10 | 1 | 1 | DOI:10.1016/j.asoc.2026.117115 | Privacy-preserving soft-computing agent for autonomous large language model inference scheduling in edge networks | 2026-12-01 | Applied Soft Computing | 0 | 1 | 23-model-routing-cascades | [source](https://doi.org/10.1016/j.asoc.2026.117115) |
 | 75 | 10 | 1 | 1 | DOI:10.1016/j.eswa.2026.134788 | An Adaptive Structured Memory System for Large Language Models | 2026-10-01 | Expert systems with applications | 0 | 1 |  | [source](https://doi.org/10.1016/j.eswa.2026.134788) |

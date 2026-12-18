@@ -1,7 +1,7 @@
 # Scheduled worker :00 worklist
 
 Worker: `scheduled-chat-00`  
-Generated: `2026-12-18T14:39:26+00:00`
+Generated: `2026-12-18T16:27:24+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -103,7 +103,7 @@ ready総数: **21** / 未claim総数: **21** / このworker向け: **7**
 | 69 | 40 | 1 | 1 | SemanticScholar:bad6d69eb0368f22c85c94facaeae6818a7e2fc2 | Accelerating Collective Communication in Data Parallel Training across Deep Learning Frameworks | 2022 | Symposium on Networked Systems Design and Implementation | 30 | 1 |  | [source](https://www.semanticscholar.org/paper/bad6d69eb0368f22c85c94facaeae6818a7e2fc2) |
 | 70 | 27 | 1 | 1 | SemanticScholar:ca07aa57eb5de3b9bf7e05dc6c03079295834ac3 | Efficient Deployment of Transformer Models on Edge TPU Accelerators: A Real System Evaluation | 2023 |  | 27 | 1 |  | [source](https://www.semanticscholar.org/paper/ca07aa57eb5de3b9bf7e05dc6c03079295834ac3) |
 | 71 | 22 | 1 | 1 | DOI:10.1016/j.ins.2024.120567 | OnceNAS: Discovering efficient on-device inference neural networks for edge devices | 2024-04-01 | Information Sciences | 22 | 1 |  | [source](https://doi.org/10.1016/j.ins.2024.120567) |
-| 72 | 14 | 1 | 1 | SemanticScholar:aa8465284661e29c156dd99ac767a5ca14bded0a | Tricycle: Private Transformer Inference with Tricyclic Encodings | 2025 | IACR Cryptology ePrint Archive | 14 | 1 | 99-other-inference-systems | [source](https://www.semanticscholar.org/paper/aa8465284661e29c156dd99ac767a5ca14bded0a) |
+| 72 | 15 | 1 | 1 | DOI:10.1016/j.patrec.2023.10.014 | Multi-Dimension Compression of Feed-Forward Network in Vision Transformers | 2023-10-01 | Pattern Recognition Letters | 15 | 1 |  | [source](https://doi.org/10.1016/j.patrec.2023.10.014) |
 | 73 | 13 | 1 | 1 | SemanticScholar:4237bdd7df710c08b58d02bb48f8dcecd2521a80 | Sparse Transformer: Concentrated Attention Through Explicit Selection | 2019-09-25 |  | 13 | 1 | sparse attention / long-context Transformer | [source](https://www.semanticscholar.org/paper/4237bdd7df710c08b58d02bb48f8dcecd2521a80) |
 | 74 | 10 | 1 | 1 | DOI:10.1007/978-3-030-58112-1_32 | Multi-objective Magnitude-Based Pruning for Latency-Aware Deep Neural Network Compression | 2020-09-05 | Parallel Problem Solving from Nature | 10 | 1 |  | [source](https://doi.org/10.1007/978-3-030-58112-1_32) |
 | 75 | 10 | 1 | 1 | DOI:10.1016/j.comnet.2026.112678 | MD2I: Multi-device model-distributed neural network inference in split computing | 2026-10-01 | Comput. Networks | 0 | 1 | papers/inference/99-other-inference-systems | [source](https://doi.org/10.1016/j.comnet.2026.112678) |
