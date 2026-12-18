@@ -25,7 +25,7 @@
 - [08-edge-on-device-llm-systems](../08-edge-on-device-llm-systems/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（459本）
+## 自動生成の論文一覧（460本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/16-weight-quantization-compression/)
 
@@ -114,6 +114,10 @@
   実装：✓ ・ リポジトリ内被引用：3  
   MixFP4は、4ビット浮動小数点（FP4）量子化で生じる精度低下を、同じ4ビットの中で表現方式を切り替えて緩和する研究である。テンソル Core相当の合成回路では面積3.1%、電力1.5%増に収まる。
 
+- **2026-05 · [IO-SVD: Input-Output Whitened SVD for Adaptive-Rank LLM Compression](2026-2605.15626-io-svd-input-output-whitened-svd-for-adaptive-rank-llm-compression.md)**  
+  実装：[✓](https://github.com/mint-vu/IO-SVD) ・ リポジトリ内被引用：3  
+  特異値分解（Singular Value Decomposition; SVD）による学習後圧縮は、密な線形層の重み行列を低階数の二つの因子に分け、保存量と乗算量を減らす手法である。
+
 - **2026-05 · [HARP: Hadamard-Preconditioned Adaptive Rotation Processor for Extreme LLM Quantization](2026-2605.29843-harp-hadamard-preconditioned-adaptive-rotation-processor-for-extreme-llm.md)**  
   実装：[✓](https://github.com/brain-lab-research/HARP) ・ リポジトリ内被引用：3  
   重みを2～4ビットへ圧縮する事後量子化（Post-学習 量子化; PTQ）では、少数の大きな外れ値や入力方向ごとに異なる誤差感度のため、単純な丸めが深刻な品質劣化を招く。
@@ -169,10 +173,6 @@
 - **2026-05 · [OSAQ: Outlier Self-Absorption for Accurate Low-bit LLM Quantization](2026-2605.04738-osaq-outlier-self-absorption-for-accurate-low-bit-llm-quantization.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   本論文は、大規模言語モデル（Large Language モデル, LLM）の学習後量子化（Post-学習 量子化, PTQ）で、重みの少数の外れ値が量子化刻みを粗くする問題を扱う。これは約42.4%のPPL低下だが、元のFP16モデルのPPL5.47には遠い。
-
-- **2026-05 · [IO-SVD: Input-Output Whitened SVD for Adaptive-Rank LLM Compression](2026-2605.15626-io-svd-input-output-whitened-svd-for-adaptive-rank-llm-compression.md)**  
-  実装：[✓](https://github.com/mint-vu/IO-SVD) ・ リポジトリ内被引用：2  
-  特異値分解（Singular Value Decomposition; SVD）による学習後圧縮は、密な線形層の重み行列を低階数の二つの因子に分け、保存量と乗算量を減らす手法である。
 
 - **2026-05 · [ADMM-Q: An Improved Hessian-based Weight Quantizer for Post-Training Quantization of Large Language Models](2026-2605.11222-admm-q-an-improved-hessian-based-weight-quantizer-for-post-training-quan.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
@@ -391,6 +391,10 @@
 - **2026-12 · [Fixing the Errors That Flip Answers: Output-Weighted Low-Rank Correction for Quantized Vision-Language Models](2026-2612.20204-fixing-the-errors-that-flip-answers-output-weighted-low-rank-correction-.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   低ビット量子化したモデルには、量子化で生じた重みの残差に対する低ランク補正を後付けでき、限られた追加保存量で精度の一部を取り戻せる。
+
+- **2026-12 · [AdaWhiten: Adaptive Factor Selection for Low-Rank MoE Compression](2026-2612.28368-adawhiten-adaptive-factor-selection-for-low-rank-moe-compression.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  低ランク圧縮はこの容量を削る手段で、エキスパートの重み行列を切り捨て特異値分解（SVD）により小さな2行列の積で近似する。
 
 - **2026-11 · [TileQuant: Tile as the Precision-Allocation Unit for LLM Mixed-Precision Post-Training Quantization](2026-2611.07217-tilequant-tile-as-the-precision-allocation-unit-for-llm-mixed-precision-.md)**  
   実装：[✓](https://github.com/HanzhiZhang-Ulrica/TileQuant) ・ リポジトリ内被引用：0  
@@ -1242,6 +1246,10 @@
   実装：[✓](https://github.com/hyx1999/Quad) ・ リポジトリ内被引用：1  
   重みと活性をともに4bitへ量子化する方式は、GPUの低精度行列積を利用できる可能性がある。
 
+- **2025-03 · [Large Language Model Compression via the Nested Activation-Aware Decomposition](2025-2503.17101-large-language-model-compression-via-the-nested-activation-aware-decompo.md)**  
+  実装：✓ ・ リポジトリ内被引用：1  
+  活性考慮型の特異値分解に元の重みへの近似を担う第2段を入れ子に重ね、較正分布と異なる言語やタスクでも劣化しにくい低ランク圧縮。圧縮率30から50パーセントで平均13から18パーセントのパープレキシティ削減。
+
 - **2025-03 · [ClusComp: A Simple Paradigm for Model Compression and Efficient Finetuning](2025-2503.13089-cluscomp-a-simple-paradigm-for-model-compression-and-efficient-finetunin.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   ClusCompは、言語モデルの重みを一様な低ビット数値へ丸める代わりに、似た値の短いベクトルをまとめて代表ベクトルへ置き換える圧縮法である。
@@ -1357,10 +1365,6 @@
 - **2025-03 · [RaanA: A Fast, Flexible, and Data-Efficient Post-Training Quantization Algorithm](2025-2504.03717-raana-a-fast-flexible-and-data-efficient-post-training-quantization-algo.md)**  
   実装：[✓](https://github.com/FFTYYY/RaanA) ・ リポジトリ内被引用：0  
   層の最終出力への感度からビット配分を整数計画で最適化し、アダマール変換で高速化したベクトル量子化で重みを圧縮する学習後量子化。較正は5件か合成文1件で足り、70Bでも約55分で量子化できる。
-
-- **2025-03 · [Large Language Model Compression via the Nested Activation-Aware Decomposition](2025-2503.17101-large-language-model-compression-via-the-nested-activation-aware-decompo.md)**  
-  実装：✓ ・ リポジトリ内被引用：0  
-  活性考慮型の特異値分解に元の重みへの近似を担う第2段を入れ子に重ね、較正分布と異なる言語やタスクでも劣化しにくい低ランク圧縮。圧縮率30から50パーセントで平均13から18パーセントのパープレキシティ削減。
 
 - **2025-02 · [PacQ: A SIMT Microarchitecture for Efficient Dataflow in Hyper-asymmetric GEMMs](2025-2502.18627-pacq-a-simt-microarchitecture-for-efficient-dataflow-in-hyper-asymmetric.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1711,7 +1715,7 @@
   外れ値チャネルだけ高精度に残して重み・活性・KVキャッシュを低ビット化し、再配置と融合カーネルで4ビットGPU演算器を直接使ってLLM配信を高速化する。
 
 - **2023-12 · [ASVD: Activation-aware Singular Value Decomposition for Compressing Large Language Models](2023-2312.05821-asvd-activation-aware-singular-value-decomposition-for-compressing-large.md)**  
-  実装：[✓](https://github.com/hahnyuan/ASVD4LLM) ・ リポジトリ内被引用：116  
+  実装：[✓](https://github.com/hahnyuan/ASVD4LLM) ・ リポジトリ内被引用：117  
   活性値認識型特異値分解（活性値-aware Singular Value Decomposition、ASVD）は、大規模言語モデル（LLM）の線形重みを追加学習なしで低ランク行列へ置き換える圧縮方式である。LLaMA-7BとLLaMA-2-7B/13Bで重み容量を10～30%削減する実験を行い、活性値を考慮しないSVDより大幅に良い困惑度を報告する。
 
 - **2023-06 · [OWQ: Outlier-Aware Weight Quantization for Efficient Fine-Tuning and Inference of Large Language Models](2023-2306.02272-owq-outlier-aware-weight-quantization-for-efficient-fine-tuning-and-infe.md)**  

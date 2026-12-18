@@ -5,7 +5,7 @@ Speculative decodingで1回のtarget LLM実行から複数tokenを確定し、�
 MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexpert数や重み転送量も増えやすいため、受理されそうなdraftだけを選ぶ、必要expertを先読みする、GPU常駐expertを優先する等の研究も含める。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（570本）
+## 自動生成の論文一覧（571本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/05-speculative-decoding-moe/)
 
@@ -422,6 +422,10 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
   実装：✓ ・ リポジトリ内被引用：2  
   混合型の対象で検証長が費用を急増させる問題に対し、受理の見込みと実測遅延から検証長を GPU 上で選び、振り分け境界での補正と並列な状態再構築を組み合わせる方式で、自己回帰より一・七五倍から一・八八倍、素の並列起草より一・三〇倍から一・三三倍速くなったと報告した。
 
+- **2026-11 · [FastAFD: When Does Attention-FFN Disaggregation Pay on Rack-Scale NVLink?](2026-2611.07149-fastafd-when-does-attention-ffn-disaggregation-pay-on-rack-scale-nvlink.md)**  
+  実装：[✓](https://github.com/hao-ai-lab/FastAFD) ・ リポジトリ内被引用：2  
+  GB200 NVL72上でAFDエンジンFastAFDを最適化済みvLLM広域EPと実機比較し、優位はQwen3で最大1.17倍・Qwen3.5で最大1.16倍・MiniMax-M2.5では同等にとどまること、そして勝敗がバッチ利得とオーバーラップ利得と分離コストの積で決まり同居側プロファイルから平均誤差2.9%で予測できることを示した研究。
+
 - **2026-11 · [DForkTree: Accelerating Speculative Decoding with Fork-Aware Block Diffusion Draft Trees](2026-2611.12356-dforktree-accelerating-speculative-decoding-with-fork-aware-block-diffus.md)**  
   実装：[✓](https://github.com/Perseus037/DForkTree) ・ リポジトリ内被引用：2  
   周辺分布が分岐直後に崩れることを測定で示し、対象生成文の三つ組みの相互情報量で分岐側を付け直して最適な木を厳密に作る学習なしの方法で、最も強い木の従来方式より最大九・九パーセント速く、自己回帰比で平均最大四・七五倍を報告した。
@@ -586,10 +590,6 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
   実装：✓ ・ リポジトリ内被引用：1  
   モデル型と複写型の下書きを毎段両方走らせ、複写型へ校正済みの受理推定を持たせ、検証枠の価格で両者を同じ物差しで比べて要求ごとに選ぶことで、編集ではモデル型のみより最大一点六二倍速く、対話では互角を保ったと報告した。
 
-- **2026-11 · [FastAFD: When Does Attention-FFN Disaggregation Pay on Rack-Scale NVLink?](2026-2611.07149-fastafd-when-does-attention-ffn-disaggregation-pay-on-rack-scale-nvlink.md)**  
-  実装：[✓](https://github.com/hao-ai-lab/FastAFD) ・ リポジトリ内被引用：1  
-  GB200 NVL72上でAFDエンジンFastAFDを最適化済みvLLM広域EPと実機比較し、優位はQwen3で最大1.17倍・Qwen3.5で最大1.16倍・MiniMax-M2.5では同等にとどまること、そして勝敗がバッチ利得とオーバーラップ利得と分離コストの積で決まり同居側プロファイルから平均誤差2.9%で予測できることを示した研究。
-
 - **2026-11 · [DMTP: A Better First Token for Block Drafting via MTP](2026-2611.37561-dmtp-a-better-first-token-for-block-drafting-via-mtp.md)**  
   実装：[✓](https://huggingface.co/Piggy12/Qwen3.6-27B-DMTP) ・ リポジトリ内被引用：1  
   ネイティブMTPに最初の1トークンだけを提案させ、その隠れ状態を残差注入した二重アンカー条件でDFlashが残りを並列予測する投機的デコードで、長文脈ワークロードの受理長をDFlash比最大28.25%、DFlash2比最大35.64%改善し、サービングスループットを最大23.75%高めた研究。
@@ -641,6 +641,10 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
 - **2026-10 · [DLoop: Looped Speculative Decoding](2026-2610.07659-dloop-looped-speculative-decoding.md)**  
   実装：[✓](https://github.com/naver-ai/DLoop) ・ リポジトリ内被引用：1  
   DLoopは、投機的復号の「下書きモデルが候補を一段生成し、対象モデルが一回検証する」という交互構造を変更する方式である。原著のH100 80GB、bf16、8ベンチマークの平均では、既存のEAGLE-3、DFlash、Domino、DSpark、MTPにDLoopを追加したとき、壁時計時間に基づく高速化倍率が約5〜41%改善した。
+
+- **2026-10 · [Cascadia: Resident 975B MoE Inference on Eleven AI PCs](2026-2610.07219-cascadia-resident-975b-moe-inference-on-eleven-ai-pcs.md)**  
+  実装：[✓](https://github.com/labscommunity/cascadia-inkling-panther-lake-paper) ・ リポジトリ内被引用：1  
+  975BのMoEモデルを64GBのAI PC 11台へ6層ずつ常駐させ、内蔵GPUの融合エキスパート演算とFP16/FP32境界の再スケーリング、密ブロックの全活性スライス化、窓付きプリフィルと直接トークン返却で同時配信し、88ストリームで集約デコード毎秒60.29トークンを実測したシステム論文。
 
 - **2026-10 · [An Empirical Study of Speculative Decoding on Software Engineering Tasks](2026-2604.26469-an-empirical-study-of-speculative-decoding-on-software-engineering-tasks.md)**  
   実装：[✓](https://github.com/AltriaSetsuna/speculative-decoding-empirical) ・ リポジトリ内被引用：1  
@@ -899,6 +903,10 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
 - **2026-12 · [LoopFlash: Multi-Token Self-Drafting and History Reuse for Looped Language Models](2026-2612.26350-loopflash-multi-token-self-drafting-and-history-reuse-for-looped-languag.md)**  
   実装：[✓](https://github.com/PKU-wsyao/LoopFlash) ・ リポジトリ内被引用：0  
   ループ型トランスフォーマーは、同じ層の集まりを1トークンに対して繰り返し適用することで、パラメタを増やさずに実効的な深さを稼ぐモデルである。
+
+- **2026-12 · [LEAP: Zone-Aware MCTS for LLM Self-Speculative Decoding](2026-2612.28261-leap-zone-aware-mcts-for-llm-self-speculative-decoding.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  入力処理で測った層ごとの冗長性から層をゾーンとグループへ整理し、グループ単位のスキップや反復を実際の高速化倍率を報酬とするモンテカルロ木探索で生成中に選ぶことで、学習も追加モジュールもなしに自己投機的デコードのドラフト構成を入力ごとに最適化する方式。
 
 - **2026-12 · [How Far Can Draft Trees Go? Establishing and Approaching the Throughput Oracle in Speculative Decoding](2026-2612.18604-how-far-can-draft-trees-go-establishing-and-approaching-the-throughput-o.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
@@ -1219,10 +1227,6 @@ MoEではさらに、検証するtokenやbranchが増えるほど呼び出すexp
 - **2026-10 · [Compiling Autoregressive LLM Control into Policy-Exact Parallel Inference for Hierarchical RAG](2026-2610.30664-compiling-autoregressive-llm-control-into-policy-exact-parallel-inferenc.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   階層型検索の文法制約コントローラを、到達可能な行動プレフィックス木をルートプリフィルと木因果プローブで一括評価する形へコンパイルし、厳密算術で逐次デコードと同一の方策を深さ2のクリティカルパスと出力トークンゼロで再現する手法。
-
-- **2026-10 · [Cascadia: Resident 975B MoE Inference on Eleven AI PCs](2026-2610.07219-cascadia-resident-975b-moe-inference-on-eleven-ai-pcs.md)**  
-  実装：[✓](https://github.com/labscommunity/cascadia-inkling-panther-lake-paper) ・ リポジトリ内被引用：0  
-  975BのMoEモデルを64GBのAI PC 11台へ6層ずつ常駐させ、内蔵GPUの融合エキスパート演算とFP16/FP32境界の再スケーリング、密ブロックの全活性スライス化、窓付きプリフィルと直接トークン返却で同時配信し、88ストリームで集約デコード毎秒60.29トークンを実測したシステム論文。
 
 - **2026-10 · [BS-Spec: BFP-Based Bit-Sharing for Self-Speculative LLM Decoding with LUT-Driven Mixed-Precision Acceleration](2026-2610.22877-bs-spec-bfp-based-bit-sharing-for-self-speculative-llm-decoding-with-lut.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

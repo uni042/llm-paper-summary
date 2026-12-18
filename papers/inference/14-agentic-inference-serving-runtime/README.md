@@ -24,7 +24,7 @@
 - [10-kv-cache-offload-recomputation](../10-kv-cache-offload-recomputation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（155本）
+## 自動生成の論文一覧（157本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/14-agentic-inference-serving-runtime/)
 
@@ -38,7 +38,7 @@
   エージェントの推論・ツール実行を独立要求ではなく永続プログラムとして追跡し、KVキャッシュの一時停止・復帰、GPU間移動、ツール環境の先行準備と回収を協調させ、配信スループットを最大3.58倍改善する。
 
 - **2026-07 · [Agentic Coding in the Wild: Characterizing GitHub Copilot Traces at Production Scale](2026-2608.00101-agentic-coding-production-scale-characterization.md)**  
-  実装：✓ ・ リポジトリ内被引用：23  
+  実装：✓ ・ リポジトリ内被引用：24  
   1350万GitHub Copilotセッションを解析し、直列的なLLM↔ツール連鎖、入力偏重、KVキャッシュの境界崩壊、長いターン間遊休を定量化してエージェント向け資源管理の設計根拠を示す。
 
 - **2026-05 · [Idleness is Relative: Exploiting Tool-Call Idle Windows for Offloading in Agentic Systems with MORI](2026-2606.00866-mori.md)**  
@@ -46,24 +46,24 @@
   MORIはエージェントの直近の推論・ツール待機時間から相対アイドル度を求め、KVキャッシュをGPUとCPU DRAMへ容量適応的に配置して、高負荷時のスループットと応答性を改善する。
 
 - **2026-06 · [CacheWise: Understanding Workloads and Optimizing KVCache Management for Efficiently Serving LLM Coding Agents](2026-2606.16824-cachewise-understanding-workloads-and-optimizing-kvcache-management-for-efficiently-serving-llm-coding-agents.md)**  
-  実装：[✓](https://github.com/cachewise-project/cachewise-coding-traces) ・ リポジトリ内被引用：20  
+  実装：[✓](https://github.com/cachewise-project/cachewise-coding-traces) ・ リポジトリ内被引用：21  
   実コーディングエージェントの接頭辞局所性とツール待ち時間を利用し、接頭辞優先スケジューリングと予測型KV追い出しでセッション完了を最大3.5倍改善。
 
 - **2026-03 · [Efficient LLM Serving for Agentic Workflows: A Data Systems Perspective](2026-2603.16104-efficient-llm-serving-agentic-workflows-helium.md)**  
-  実装：[✓](https://github.com/mlsys-io/helium_demo) ・ リポジトリ内被引用：20  
+  実装：[✓](https://github.com/mlsys-io/helium_demo) ・ リポジトリ内被引用：21  
   エージェントワークフローを問い合わせ計画として解析し、共通部分削除、結果・KVの先行キャッシュ、接頭辞構造を見た費用認識スケジューリングを統合して、KVFlow比最大1.56倍、複合Tradingで最大1.34倍高速化する。
 
 - **2026-05 · [Agentic AI Workload Characteristics](2026-2605.26297-agentic-ai-workload-characteristics.md)**  
   実装：✓ ・ リポジトリ内被引用：13  
   ReAct型エージェントを追跡し、高い文脈再利用により実行がデコード支配となる一方、長寿命KV状態・再入場・ツール失敗が主要なシステム負荷になることを実測した研究。
 
+- **2026-05 · [Leyline: KV Cache Directives for Agentic Inference](2026-2606.01065-leyline-kv-cache-directives-for-agentic-inference.md)**  
+  実装：✓ ・ リポジトリ内被引用：11  
+  従来のKVキャッシュ管理は、プロンプト到着後は末尾へトークンが追加され続けるチャット型負荷を暗黙に前提とする。そのため完全一致する接頭辞を再利用する接頭辞キャッシュや、古いKVを前から追い出す方式が成立する。
+
 - **2026-02 · [RelayCaching：協調LLMの生成KVキャッシュ再利用](2026-2603.13289-relaycaching-accelerating-llm-collaboration-via-decoding-kv-cache-reuse.md)**  
   実装：✓ ・ リポジトリ内被引用：11  
   前段エージェントのデコードKVを後段プリフィルへ渡し、位置補正と中間層・重要トークンだけの疎な再計算で80%以上を再利用し、TTFTを最大4.7倍短縮する。
-
-- **2026-05 · [Leyline: KV Cache Directives for Agentic Inference](2026-2606.01065-leyline-kv-cache-directives-for-agentic-inference.md)**  
-  実装：✓ ・ リポジトリ内被引用：10  
-  従来のKVキャッシュ管理は、プロンプト到着後は末尾へトークンが追加され続けるチャット型負荷を暗黙に前提とする。そのため完全一致する接頭辞を再利用する接頭辞キャッシュや、古いKVを前から追い出す方式が成立する。
 
 - **2026-04 · [KAIROS: Stateful, Context-Aware Power-Efficient Agentic Inference Serving](2026-2604.16682-kairos-stateful-context-aware-power-efficient-agentic-inference-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：7  
@@ -85,6 +85,10 @@
   実装：✓ ・ リポジトリ内被引用：5  
   通常の最近最少使用方式（Least Recently Used、LRU）では、同じエージェントのキャッシュ木に属するノードの最近使用時刻がほぼ同時に更新され、削除対象が特定のエージェントに偏る。
 
+- **2026-07 · [Rethinking AI Cloud Infrastructure for Agentic Serving Systems with the Aries Experimentation Framework](2026-2607.29069-rethinking-ai-cloud-infrastructure-for-agentic-serving-systems-with-the-aries-experimentation-framework.md)**  
+  実装：[✓](https://github.com/hyscale-lab/aries) ・ リポジトリ内被引用：5  
+  AriesはLLM推論、ハーネス、状態付きツールを一つのエージェント軌跡として計測し、ツール待ち、長期文脈、サンドボックスの瞬間的な資源需要を同じタスク進捗へ結び付ける実験基盤である。
+
 - **2026-02 · [AgentCgroup: Understanding and Controlling OS Resources of AI Agents](2026-2602.09345-agentcgroup-understanding-and-controlling-os-resources-of-ai-agents.md)**  
   実装：[✓](https://github.com/eunomia-bpf/agentcgroup) ・ リポジトリ内被引用：5  
   AIエージェント144課題のOS資源変動を測定し、OS処理55〜60%、メモリピーク最大15.4倍を確認。ツール呼出し単位cgroupとeBPF制御で競合時の生存率100%と高優先度P95割当遅延29%削減を示す。
@@ -96,10 +100,6 @@
 - **2026-10 · [HiState: Hierarchical Prefix Cache Management for Hybrid LLM Serving in Agentic Workloads](2026-2610.41508-histate-hierarchical-prefix-cache-management-for-hybrid-llm-serving-in-a.md)**  
   実装：✓ ・ リポジトリ内被引用：4  
   混成模型の接頭辞再利用で、鍵と値は全て要るが再帰の保存点は一つで足りる非対称性を使い、保存点を SSD に置く階層化と間隔の適応と統一した追い出しで、実在の代理人軌跡の第九十九百分位の最初のトークンまでの時間を最大で五・七三倍速くしたと報告した。
-
-- **2026-07 · [Rethinking AI Cloud Infrastructure for Agentic Serving Systems with the Aries Experimentation Framework](2026-2607.29069-rethinking-ai-cloud-infrastructure-for-agentic-serving-systems-with-the-aries-experimentation-framework.md)**  
-  実装：[✓](https://github.com/hyscale-lab/aries) ・ リポジトリ内被引用：4  
-  AriesはLLM推論、ハーネス、状態付きツールを一つのエージェント軌跡として計測し、ツール待ち、長期文脈、サンドボックスの瞬間的な資源需要を同じタスク進捗へ結び付ける実験基盤である。
 
 - **2026-05 · [Irminsul: MLA-Native Position-Independent Caching for Agentic LLM Serving](2026-2605.05696-irminsul-mla-native-position-independent-caching-for-agentic-llm-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：4  
@@ -117,6 +117,10 @@
   実装：✓ ・ リポジトリ内被引用：3  
   単純な投機的生成はモデル内部のトークン列を先読みするが、エージェント全体の遅延ではモデル外の実行時間が残る。同じ記録済み軌跡を再生する評価で、通常の逐次実行に比べた平均総遅延削減率は11.8〜32.5%、10ms/トークン条件のp99遅延削減率は42.8%である。
 
+- **2026-03 · [The Missing Memory Hierarchy: Demand Paging for LLM Context Windows](2026-2603.09023-pichay-demand-paging-context-windows.md)**  
+  実装：✓ ・ リポジトリ内被引用：3  
+  エージェント文脈を仮想メモリとしてページングし、古いツール結果を追い出して再参照時に復元する透明プロキシ。139万追い出しで0.0254%フォルト率を報告。
+
 - **2026-11 · [Bursts That Outlast Themselves: Persistent Degradation in Prefix-Cached Agent Serving](2026-2611.13412-bursts-that-outlast-themselves-persistent-degradation-in-prefix-cached-a.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
   数分のバーストがKVプールを溢れさせ、ヒット率約1割の劣化が負荷回復後も続く準安定故障を対照実験で示し、受付済みセッションの一時停止とKV需要の予算制御が回復と予防に効くことを示した研究。
@@ -124,6 +128,10 @@
 - **2026-10 · [In-Model Context Compression with Agentic Soft Tokens for Long-Horizon LLM Agents](2026-2610.41291-in-model-context-compression-with-agentic-soft-tokens-for-long-horizon-l.md)**  
   実装：[✓](https://github.com/RISE-X-Lab/Agentic-Soft-Token) ・ リポジトリ内被引用：2  
   実行中モデルの再帰状態で吸収済みと判定した観測を連続値の柔らかいトークンへ畳み正確な値は通常トークンで保護する学習不要の圧縮で、長期課題の精度を未圧縮同等以上に保ち注意の組を最大で五十九点八四パーセント減らしたと報告した。
+
+- **2026-09 · [CliffCompaction: Cost-Efficient Compaction for Long-Horizon Coding Agents](2026-2609.26779-cliffcompaction-cost-efficient-compaction-for-long-horizon-coding-agents.md)**  
+  実装：[✓](https://github.com/nguyenvuthientrang/cliffcompaction) ・ リポジトリ内被引用：2  
+  上限予算まで履歴を自然成長させてKVキャッシュを再利用した上で、言い換えなしの切り詰めと前回圧縮結果の完全破棄により文脈ドリフトを防ぐエージェント向け文脈圧縮CliffCompactionを提案し、費用半減・自ホストvLLM最大2.62倍高速化・KernelBench 3.58倍を達成した。
 
 - **2026-05 · [Parallel Context Compaction for Long-Horizon LLM Agent Serving](2026-2605.23296-parallel-context-compaction-for-long-horizon-llm-agent-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
@@ -140,10 +148,6 @@
 - **2026-04 · [Recursive Multi-Agent Systems](2026-2604.25917-recursive-multi-agent-systems.md)**  
   実装：[✓](https://github.com/RecursiveMAS/RecursiveMAS) ・ リポジトリ内被引用：2  
   通常の複数エージェントシステムでは、計画役が文章を生成し、批評役がその文章を読み、解答役が批評を受け取る。文章媒介型の同じ再帰的協調構造（Recursive-TextMAS）に対し、再帰1、2、3ラウンドで平均推論実行時間の相対改善が1.2、1.9、2.4倍へ広がり、外部トークン使用量は34.6%、65.5%、75.6%少なくなると報告する。
-
-- **2026-03 · [The Missing Memory Hierarchy: Demand Paging for LLM Context Windows](2026-2603.09023-pichay-demand-paging-context-windows.md)**  
-  実装：✓ ・ リポジトリ内被引用：2  
-  エージェント文脈を仮想メモリとしてページングし、古いツール結果を追い出して再参照時に復元する透明プロキシ。139万追い出しで0.0254%フォルト率を報告。
 
 - **2026-03 · [HeRo: Adaptive Orchestration of Agentic RAG on Heterogeneous Mobile SoC](2026-2603.01661-hero-adaptive-orchestration-of-agentic-rag-on-heterogeneous-mobile-soc.md)**  
   実装：✓ ・ リポジトリ内被引用：2  
@@ -176,10 +180,6 @@
 - **2026-09 · [SARA: SLO-Aware Resource Allocation for Disaggregated Agentic LLM Services](2026-2609.26763-sara.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   大規模言語モデルの分離型推論では、入力をまとめて処理する事前充填（プリフィル）、生成された鍵・値キャッシュ（KV キャッシュ）の転送、出力を逐次生成する復号（デコード）を別々の装置群へ配置する。原著の要旨は段階別SLO予測の平均誤差5%未満、同じ配備費用で既存比較方式より平均26.6%高い有効処理率を報告する。
-
-- **2026-09 · [CliffCompaction: Cost-Efficient Compaction for Long-Horizon Coding Agents](2026-2609.26779-cliffcompaction-cost-efficient-compaction-for-long-horizon-coding-agents.md)**  
-  実装：[✓](https://github.com/nguyenvuthientrang/cliffcompaction) ・ リポジトリ内被引用：1  
-  上限予算まで履歴を自然成長させてKVキャッシュを再利用した上で、言い換えなしの切り詰めと前回圧縮結果の完全破棄により文脈ドリフトを防ぐエージェント向け文脈圧縮CliffCompactionを提案し、費用半減・自ホストvLLM最大2.62倍高速化・KernelBench 3.58倍を達成した。
 
 - **2026-09 · [Attuner: Recomputation-Free Agentic Context KV Reuse](2026-2609.36722-attuner-recomputation-free-agentic-context-kv-reuse.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
@@ -251,6 +251,10 @@
   実装：✓ ・ リポジトリ内被引用：0  
   本論文のQwenKeepは、この問題を2つの決定に分ける2フェーズのワーキングセットスケジューラである。
 
+- **2026-12 · [ToolKV: Turning Tool Waits into Scheduling Opportunities for Programmatic Tool-Calling Agents](2026-2612.27994-toolkv-turning-tool-waits-into-scheduling-opportunities-for-programmatic.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  検索、コード実行、テスト、外部サービスの呼び出しが動いている間、直前のモデルリクエストが作ったKVキャッシュは次のリクエストで再利用できるにもかかわらず、GPUメモリに置かれたまま使われない。CPUメモリへ退避すればGPU側は空くが、戻りの際に転送や再計算が遅延として現れる。
+
 - **2026-12 · [SpecSched: A Coordinated Speculative Decoding Control Plane for Multi-Agent Workflows on Edge GPUs](2026-2612.19820-specsched-a-coordinated-speculative-decoding-control-plane-for-multi-age.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   投機的デコードの検証予算を、候補1件がワークフロー完了時間へ与える限界便益で配分し、クリティカルパス確率の推定と目的関数の重み付けにより完了時間・優先度・公平性を単一の貪欲配分器で扱う制御プレーンSpecSchedを提案した。
@@ -270,6 +274,10 @@
 - **2026-12 · [Once Generated, Many Times Served: Characterizing and Exploiting Content Recycling in Deep Research Agent Inference](2026-2612.09298-once-generated-many-times-served-characterizing-and-exploiting-content-r.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   ディープリサーチエージェントは、監督役が課題を分解して調査役へ割り当て、各調査役がWebを検索して要約を書き、監督役が要約を見て追加調査を判断し、最後に執筆役が全要約を読んで引用付きの長いレポートを書く多段システムである。
+
+- **2026-12 · [Mark Now, Sweep Later: Scheduling Context Edits under Prefix Caching in LLM Agents](2026-2612.28038-mark-now-sweep-later-scheduling-context-edits-under-prefix-caching-in-ll.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  エージェントは、課題とこれまでの経緯を読み、ツール呼び出しを出し、結果を文脈へ追加する循環で動く。本論文は、何が死んだかを決めるマーキングと、いつ取り除くかを決めるスイープを分離し、後者だけを最適化する。
 
 - **2026-12 · [LatentJoin: Subspace RoPE-Phase Repair and Spectral Anomaly Governance for Fork-Join KV Reuse in Autonomous Network Agent Systems](2026-2612.21308-latentjoin-subspace-rope-phase-repair-and-spectral-anomaly-governance-fo.md)**  
   実装：[✓](https://github.com/batistado/latentjoin) ・ リポジトリ内被引用：0  
@@ -546,11 +554,11 @@
 ### 2年前（2025-01〜2025-12）
 
 - **2025-07 · [KVFlow: Efficient Prefix Caching for Accelerating LLM-Based Multi-Agent Workflows](2025-2507.07400-kvflow.md)**  
-  実装：✓ ・ リポジトリ内被引用：90  
+  実装：✓ ・ リポジトリ内被引用：91  
   エージェント実行グラフから将来再利用を予測してKV追出しとCPU→GPU先読みを制御し、SGLang HiCache比最大2.19倍高速化。
 
 - **2025-04 · [Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory](2025-2504.19413-mem0-building-production-ready-ai-agents-with-scalable-long-term-memory.md)**  
-  実装：[✓](https://mem0.ai/research) ・ リポジトリ内被引用：47  
+  実装：[✓](https://mem0.ai/research) ・ リポジトリ内被引用：48  
   Mem0は、長期にわたり対話を続ける大規模言語モデル（LLM）エージェントに対し、毎回の質問で過去の全会話を読み直す代わりに、今後も必要になる事実だけを抽出・統合・検索する外部記憶基盤を提案する。
 
 - **2025-02 · [A-Mem: Agentic Memory for LLM Agents](2025-2502.12110-a-mem-agentic-memory-for-llm-agents.md)**  
