@@ -1,0 +1,63 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261219-latest-b01::provider-gap",
+  "origin": "discovery_latest_search",
+  "reference_main_sha": "300f27d14e83e5fc57afe81141023d1f004c2ea5",
+  "record_count": 3,
+  "records": [
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.29415",
+      "identity_tokens": [
+        "arXiv:2612.29415"
+      ],
+      "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+      "reason": "全二重音声対話モデルで無音時間も含め経過時間で増え続けるKVキャッシュについて、トークンの内容と話者（ユーザー／エージェント）で失うコストが変わることを分析し、固定キャッシュ予算下で学習する軽量L0ゲートDuplexKVと、生成応答へのLLM判定でゲートを調整するJETを組み合わせるエビクション機構が要旨で確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.29415",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-19T07:19:00+09:00",
+      "last_checked_at": "2026-12-19T07:19:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.29390",
+      "identity_tokens": [
+        "arXiv:2612.29390"
+      ],
+      "title": "Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving",
+      "reason": "マルチターンエージェントのプレフィックスキャッシュについて、キャッシュ無効時スループットを超えるとSGLang/vLLMでヒットがほぼ消えるスラッシングが持続することを実測し、FCFS/LRU待ち行列モデルで安定性閾値が全ミス容量に等しいことを証明したうえで、同時セッション数制限・一時停止キャップ・レプリカ別ゲーティングによるアドミッション制御を検証するサービング機構が確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.29390",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-19T07:19:00+09:00",
+      "last_checked_at": "2026-12-19T07:19:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    },
+    {
+      "classification": "accept",
+      "canonical_id": "arXiv:2612.29155",
+      "identity_tokens": [
+        "arXiv:2612.29155"
+      ],
+      "title": "Building Agentic Inference Platforms: The Case for Storage",
+      "reason": "ツール待ちや人間入力で大半の時間を待つエージェントセッションのKV状態がGPUフリートのHBM+DRAM集計を超えうる問題について、推論状態向け外部共有ストレージ階層の容量モデルと有用なストレージ性能の上下限を導出し、冗長プリフィル排除の観点から推論プラットフォーム設計へ位置づける推論基盤の容量モデリングへの直接貢献が確認できるためacceptとした。",
+      "source_url": "https://arxiv.org/abs/2612.29155",
+      "body_check": "abstract_screen_only; body_not_read",
+      "first_checked_at": "2026-12-19T07:19:00+09:00",
+      "last_checked_at": "2026-12-19T07:19:00+09:00",
+      "linked_from": [],
+      "origin": "discovery_latest_search"
+    }
+  ],
+  "parent_run_key": "muse-20261219-latest-b01",
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261219-0719-muse-latest-b01.json",
+  "provider_gap_ids": [
+    "arXiv:2612.29155",
+    "arXiv:2612.29390",
+    "arXiv:2612.29415"
+  ]
+}
