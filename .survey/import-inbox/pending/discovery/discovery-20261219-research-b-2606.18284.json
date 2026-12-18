@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261219-research-b",
+  "origin": "research_postread_relevance",
+  "reference_main_sha": "300f27d14e83e5fc57afe81141023d1f004c2ea5",
+  "record_count": 1,
+  "records": [
+    {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2606.18284",
+      "identity_tokens": [
+        "arXiv:2606.18284"
+      ],
+      "title": "Breaking the Solver Bottleneck: Training Task Generators at the Learnable Frontier",
+      "reason": "凍結した参照生成モデルの活性値プローブで対象ソルバーの正解率帯（数学・コード帰納は8回中1〜3回、SWEは3回中1〜2回）を予測し、タスク生成器のGRPO／DAPO型RL報酬として高価なソルバー試行を置換する、RL学習用タスク供給の手法である。評価は数学・AZRコード帰納・SWEにおける生成タスクのutility（コード帰納で10.1%→20.0%等）・妥当率・多様性であり、vLLMはロールアウト基盤として使うのみで、サービング・デコード・KVキャッシュ等の推論効率・遅延・スループットへの技術的貢献や具体的適用は本文・付録にない。学習単独の対象としてunrelated。",
+      "source_url": "https://arxiv.org/abs/2606.18284",
+      "body_check": "research_fulltext_relevance_review: arXiv HTML全文（要旨、§1〜7本文、付録§8〜18のSWE RL学習結果・データパイプライン・プローブ学習/選択・RLハイパーパラメータ・生成プロンプト）を確認した。推論への言及はRL中のソルバー推論用メモリとvLLMロールアウト基盤のみで、推論システム手法・推論性能評価は存在しない。",
+      "first_checked_at": "2026-12-19T07:37:53+09:00",
+      "last_checked_at": "2026-12-19T07:37:53+09:00",
+      "linked_from": [],
+      "origin": "research_postread_relevance"
+    }
+  ]
+}

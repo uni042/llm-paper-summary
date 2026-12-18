@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261219-research-b",
+  "origin": "research_postread_relevance",
+  "reference_main_sha": "300f27d14e83e5fc57afe81141023d1f004c2ea5",
+  "record_count": 1,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2601.15313",
+      "identity_tokens": [
+        "arXiv:2601.15313"
+      ],
+      "title": "Attention Is Not Retention: The Orthogonality Constraint in Infinite-Context Architectures",
+      "reason": "本論文は意味密度が高い埋め込みを共有連続パラメータへ重ね書きする線形連想メモリ／高速重みの干渉を理論化し、主語・述語・目的語をハッシュアドレス化するKnowledge Objectsと学習ルータでエピソード記憶の正確な上書き・版管理を狙うもので、評価は事実検索正解率、スキーマ一貫性、修正処理、全事実を文脈へ入れる場合とのトークン費用・概算遅延が中心である。無限文脈や実行時外部メモリには関連するが、実際のTransformer注意・KVキャッシュ・デコード・サービング実装を変更せず、実LLM推論の遅延・スループット・メモリ使用量も測定していないため、推論システムへの直接貢献は理論的示唆にとどまり薄い。",
+      "source_url": "https://arxiv.org/abs/2601.15313",
+      "body_check": "research_fulltext_relevance_review: arXiv HTML全文（要旨、§1-§3の直交性制約と意味密度、§4の線形連想メモリ・Knowledge Objects・ハッシュ検索／埋め込み検索・学習ルータ、§5の干渉・上書き・修正・費用・抽出失敗・Wikipedia 16,309件・UCI Wine・CIFAR-100実験、§6-§7議論・限界・結論、付録仕様）を確認。費用・遅延は文脈投入量と検索方式からの概算／検索単体値で、LLM推論基盤の実測評価ではないことを確認した。",
+      "first_checked_at": "2026-12-19T07:37:25+09:00",
+      "last_checked_at": "2026-12-19T07:37:25+09:00",
+      "linked_from": [],
+      "origin": "research_postread_relevance"
+    }
+  ]
+}

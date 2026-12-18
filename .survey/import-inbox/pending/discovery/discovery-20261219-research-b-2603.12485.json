@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "artifact_type": "discovery_run",
+  "worker_id": "muse",
+  "run_key": "muse-20261219-research-b",
+  "origin": "research_postread_relevance",
+  "reference_main_sha": "300f27d14e83e5fc57afe81141023d1f004c2ea5",
+  "record_count": 1,
+  "records": [
+    {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2603.12485",
+      "identity_tokens": [
+        "arXiv:2603.12485"
+      ],
+      "title": "Hunting CUDA Bugs at Scale with cuFuzz",
+      "reason": "AFL++にNVBitによるデバイス側エッジカバレッジと別プロセス実行のCompute Sanitizer分離を組み合わせた汎用CUDAプログラム全体ファジングであり、画像処理・圧縮・数学・乱数・cuDNN/cuBLAS・attention等14対象から未知バグ43件（商用ライブラリ19件）を発見している。GPUカーネル実行基盤の信頼性には関連するが、LLM推論のサービング・デコード・KVキャッシュ・注意カーネル最適化・スケジューリングのいずれも扱わず、LLM推論ワークロードでの評価もないため、推論システムへの直接貢献は薄くborderline。",
+      "source_url": "https://arxiv.org/abs/2603.12485",
+      "body_check": "research_fulltext_relevance_review: arXiv HTML全文（§1〜11の動機・設計・実装・14ベンチマーク評価・議論・関連研究・妥当性への脅威・結論）を確認した。LLMへの言及は序論のGPU応用例のみで、対象は汎用CUDAプログラムと商用ライブラリであり、LLM推論システム固有の手法・測定は存在しない。",
+      "first_checked_at": "2026-12-19T07:37:53+09:00",
+      "last_checked_at": "2026-12-19T07:37:53+09:00",
+      "linked_from": [],
+      "origin": "research_postread_relevance"
+    }
+  ]
+}
