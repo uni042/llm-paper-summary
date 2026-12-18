@@ -1,7 +1,7 @@
 # Scheduled worker :30 worklist
 
 Worker: `scheduled-chat-30`  
-Generated: `2026-12-18T23:05:28+00:00`
+Generated: `2026-12-18T23:13:56+00:00`
 
 このページはこのworker専用の再構築可能な選択索引です。他のScheduled worker用ページとは候補を重複させません（十分な在庫がある場合）。
 正本は `.survey/work-queue/jobs/`、claim、論文実体、relevance ledgerです。処理直前に最新正本を再確認してください。
@@ -13,23 +13,22 @@ Generated: `2026-12-18T23:05:28+00:00`
 
 ## 未処理 Research / Audit
 
-ready総数: **23** / 未claim総数: **23** / このworker向け: **8**
+ready総数: **21** / 未claim総数: **21** / このworker向け: **7**
 
 | # | score | 種別 | identity | title | source | 想定配置先 |
 |---:|---:|---|---|---|---|---|
-| 1 | 101 | research | arXiv:2610.09981 | Sensitive-Topic Leakage Through LLM Routing Metadata: Measurement and Mitigation | [primary](https://arxiv.org/abs/2610.09981) | `papers/inference/99-other-inference-systems/2026-2610.09981-sensitive-topic-leakage-through-llm-routing-metadata-measurement-and-mitigation.md` |
-| 2 | 74 | audit | arXiv:2503.03777 | FlexInfer: Breaking Memory Constraint via Flexible and Efficient Offloading for On-Device LLM Inference | [primary](https://arxiv.org/abs/2503.03777) | `papers/inference/01-offload-hierarchical-memory/2025-2503.03777-flexinfer-flexible-efficient-on-device-offloading.md` |
-| 3 | 13 | research | DOI:10.1145/3516807.3516820 | EOP: efficient operator partition for deep learning inference over edge servers | [primary](https://doi.org/10.1145/3516807.3516820) | `papers/inference/99-other-inference-systems/2022-97434e0aa18b-eop-efficient-operator-partition-for-deep-learning-inference-over-edge-servers.md` |
-| 4 | 10 | research | DOI:10.1109/FCCM68464.2026.00065 | TileFuse: Fused Mixed-Precision Kernels for Quantized LLM Inference on AMD XDNA2 NPUs | [primary](https://doi.org/10.1109/FCCM68464.2026.00065) | `papers/inference/99-other-inference-systems/2026-9cab9345b8ea-tilefuse-fused-mixed-precision-kernels-for-quantized-llm-inference-on-amd-xdna2-npus.md` |
-| 5 | 4 | research | DOI:10.1109/ICCD65941.2025.00047 | Taming Sparse Giants: Deploying Mixture-of-Experts on 3D Heterogeneous Compute-in-Memory Systems | [primary](https://doi.org/10.1109/ICCD65941.2025.00047) | `papers/inference/99-other-inference-systems/2025-d60c237110f2-taming-sparse-giants-deploying-mixture-of-experts-on-3d-heterogeneous-compute-in-memory-systems.md` |
-| 6 | 1 | research | DOI:10.1109/HiPCW66559.2025.00021 | Evaluating CXL Memory Pooling for Scalable LLM Inference | [primary](https://doi.org/10.1109/HiPCW66559.2025.00021) | `papers/inference/99-other-inference-systems/2025-0fcbeb51bdc1-evaluating-cxl-memory-pooling-for-scalable-llm-inference.md` |
-| 7 | 0 | research | DOI:10.1109/IPDPS64566.2025.00018 | Adapt-S: Effective DNN Pruning via Unified Accuracy and Performance Tuning | [primary](https://doi.org/10.1109/IPDPS64566.2025.00018) | `papers/inference/99-other-inference-systems/2025-d8631d30f4e4-adapt-s-effective-dnn-pruning-via-unified-accuracy-and-performance-tuning.md` |
-| 8 | 0 | research | DOI:10.1109/icassp43922.2022.9746285 | Quantized Winograd Acceleration for CONV1D Equipped ASR Models on Mobile Devices | [primary](https://doi.org/10.1109/icassp43922.2022.9746285) | `papers/inference/99-other-inference-systems/2022-a3205bacbe88-quantized-winograd-acceleration-for-conv1d-equipped-asr-models-on-mobile-devices.md` |
+| 1 | 101 | research | DOI:10.1145/3774904.3792337 | Energy-Efficient and Dequantization-Free Quantization of LLMs: A Spiking Neural Network Approach to Salient Value Mitigation | [primary](https://doi.org/10.1145/3774904.3792337) | `papers/inference/99-other-inference-systems/2026-93feb35fa88e-energy-efficient-and-dequantization-free-quantization-of-llms-a-spiking-neural-network-approach-to-salient-value-mitigat.md` |
+| 2 | 20 | research | DOI:10.1109/MM.2026.3669502 | Architecting Long-Context Large Language Model Acceleration With Packing–Prefetch Scheduler and Ultralarge Capacity On-Chip Memories | [primary](https://doi.org/10.1109/MM.2026.3669502) | `papers/inference/99-other-inference-systems/2026-d0644b8fd8dd-architecting-long-context-large-language-model-acceleration-with-packingprefetch-scheduler-and-ultralarge-capacity-on-ch.md` |
+| 3 | 10 | research | DOI:10.1109/CLUSTER68337.2026.00050 | GF-TopoRL: A Lightweight Topology-Aware Reinforcement Learning Scheduler for Distributed LLM Inference Workflows in Edge-Cloud Clusters | [primary](https://doi.org/10.1109/CLUSTER68337.2026.00050) | `papers/inference/99-other-inference-systems/2026-920cff04bbfa-gf-toporl-a-lightweight-topology-aware-reinforcement-learning-scheduler-for-distributed-llm-inference-workflows-in-edge.md` |
+| 4 | 4 | research | DOI:10.1109/TON.2025.3645806 | Optimizing Mixture-of-Experts Inference Time via Model Deployment and Communication Scheduling | [primary](https://doi.org/10.1109/TON.2025.3645806) | `papers/inference/99-other-inference-systems/0000-669983a19a92-optimizing-mixture-of-experts-inference-time-via-model-deployment-and-communication-scheduling.md` |
+| 5 | 3 | research | DOI:10.1109/ICDCS63083.2025.00022 | CAFGD: Reduce Fragmentation in Large-Scale Multi-tenant Clusters for GPU Sharing Workloads | [primary](https://doi.org/10.1109/ICDCS63083.2025.00022) | `papers/inference/99-other-inference-systems/2025-b84ba8bb2336-cafgd-reduce-fragmentation-in-large-scale-multi-tenant-clusters-for-gpu-sharing-workloads.md` |
+| 6 | 0 | research | DOI:10.1109/CLOUD67622.2025.00054 | DNN-Adapt: Reinforcement Learning-Based Hybrid Batching for Efficient DNN Serving | [primary](https://doi.org/10.1109/CLOUD67622.2025.00054) | `papers/inference/99-other-inference-systems/2025-61d3f3214375-dnn-adapt-reinforcement-learning-based-hybrid-batching-for-efficient-dnn-serving.md` |
+| 7 | 0 | research | SemanticScholar:999d47de9cf872b65420dddd0f2cebc85433e5ed | L ARGE L ANGUAGE M ODEL C ASCADES WITH M IX - TURE OF T HOUGHT R EPRESENTATIONS FOR C OST - E FFICIENT R EASONING | [primary](https://www.semanticscholar.org/paper/999d47de9cf872b65420dddd0f2cebc85433e5ed) | `papers/inference/99-other-inference-systems/0000-e4b0335ef265-l-arge-l-anguage-m-odel-c-ascades-with-m-ix-ture-of-t-hought-r-epresentations-for-c-ost-e-fficient-r-easoning.md` |
 
 ## リスト入り判定待ち Discovery候補
 
-未判定総数: **97416** / このworker向け: **500**
-事前選別: **quarantine** / 暫定隔離 **27133** / 監査再投入 **0** / 機械規則適用後 **93710** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
+未判定総数: **97446** / このworker向け: **500**
+事前選別: **quarantine** / 暫定隔離 **27141** / 監査再投入 **0** / 機械規則適用後 **93740** / 選抜率 **75.0%** （候補の正本は保持。隔離はunrelated判定ではない）
 
 | # | priority | 系統内引用最多 | 系統内引用合計 | identity | title | published | venue | 全被引用 | 参照関係 | 系統候補 | source |
 |---:|---:|---:|---:|---|---|---|---|---:|---:|---|---|
