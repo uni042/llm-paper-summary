@@ -1,6 +1,6 @@
 # LLM論文サーベイ 稼働状況
 
-> 自動生成: **2026-12-18 08:22:39 JST**
+> 自動生成: **2026-12-18 10:06:14 JST**
 
 このページは **耐久保存された直接証拠だけ** から毎回ゼロベースで生成します。
 `run-ledger.json`、`next-jobs.json`、`discovery-state.json`、旧 `STATUS.md` の値は判定に使いません。
@@ -13,7 +13,7 @@
 |---|---:|
 | 収録候補論文数 | **2165** |
 | 未claim Research job | **2165** |
-| 直近24hのResearch処理完了 | **36** |
+| 直近24hのResearch処理完了 | **34** |
 | 最終Research処理完了 | **12-18 07:57:19 JST** |
 | 最終Discovery探索完了 | **12-18 08:00:59 JST** |
 | 整合性異常 | **0** |
@@ -65,23 +65,23 @@
 |---|---:|
 | 未処理候補（フィルタ前） | **96752** |
 | 機械規則による暫定隔離 | **2240** |
-| 拡張機械規則による追加隔離 | **1458** |
-| 機械規則通過後 | **93054** |
+| 拡張機械規則による追加隔離 | **1459** |
+| 機械規則通過後 | **93053** |
 | 系統内前方引用スコアによる選抜保留 | **23263** |
-| 暫定隔離合計 | **26961** |
-| **読解可能候補（隔離後）** | **69791** |
+| 暫定隔離合計 | **26962** |
+| **読解可能候補（隔離後）** | **69790** |
 | 前方引用が同一系統で2本以上の候補 | **406** |
 | 前方引用が同一系統で3本以上の候補 | **78** |
 
 - 選抜順: **同一系統の前方引用本数（最多系統）→系統内引用合計→技術的関連語→従来の優先度**。
-- 可逆選抜: **quarantine** / 機械規則通過候補から **75.0%** / 目標 **69791件**（監査復活枠なし）。
+- 可逆選抜: **quarantine** / 機械規則通過候補から **75.0%** / 目標 **69790件**（監査復活枠なし）。
 
 ### 拡張規則の判定と適用状況
 
 - 拡張規則モード: **quarantine**
-- 拡張規則に一致した候補: **1458件**（基本規則との重複を除去）
-- 実際の追加隔離: **1458件**
-- 分野別内訳: **{'expanded_domain:clinical_applications': 113, 'expanded_domain:content_moderation': 26, 'expanded_domain:educational_legal_applications': 26, 'expanded_domain:environmental_applications': 10, 'expanded_domain:financial_applications': 64, 'expanded_domain:geoscience_applications': 59, 'expanded_domain:materials_applications': 33, 'expanded_domain:vision_applications': 1127}**
+- 拡張規則に一致した候補: **1459件**（基本規則との重複を除去）
+- 実際の追加隔離: **1459件**
+- 分野別内訳: **{'expanded_domain:clinical_applications': 114, 'expanded_domain:content_moderation': 26, 'expanded_domain:educational_legal_applications': 26, 'expanded_domain:environmental_applications': 10, 'expanded_domain:financial_applications': 64, 'expanded_domain:geoscience_applications': 59, 'expanded_domain:materials_applications': 33, 'expanded_domain:vision_applications': 1127}**
 - 拡張規則がshadowの場合は件数だけを測定し隔離には含めない。quarantineの場合は上記の隔離合計へ算入する。一次論文・候補台帳は削除せず、隔離候補の自動監査再投入は行わない。
 
 - モード: 規則 **quarantine** / 教師あり分類器は撤去済み。
@@ -116,7 +116,7 @@
 | 指標 | 現在値 |
 |---|---:|
 | maintenance pending | **false** |
-| 最終maintenance完了 | **12-17 12:38:21 JST（19時間44分前）** |
+| 最終maintenance完了 | **12-17 12:38:21 JST（21時間27分前）** |
 | 最終maintenance status | **passed** |
 | consistency | **passed** |
 | health | **passed** |
@@ -136,9 +136,9 @@ maintenance固有の値は `maintenance-cycle.json` を正本とし、通常のj
 
 | 指標 | 現在値 |
 |---|---:|
-| 直近6hのResearch完了 | **34** |
-| 直近6hのDiscovery run | **6** |
-| 直近6hのDiscovery本文確認・分類 | **82** |
+| 直近6hのResearch完了 | **22** |
+| 直近6hのDiscovery run | **3** |
+| 直近6hのDiscovery本文確認・分類 | **29** |
 | 最終Research完了 | **12-18 07:57:19 JST** |
 | 最終Discovery完了 | **12-18 08:00:59 JST** |
 
