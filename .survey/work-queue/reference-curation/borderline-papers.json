@@ -2,7 +2,7 @@
   "schema_version": 1,
   "classification": "borderline",
   "purpose": "Default exclusions for papers judged borderline during structured-reference Discovery curation; entries may be explicitly reconsidered later.",
-  "updated_at": "2026-12-18T17:53:53+00:00",
+  "updated_at": "2026-12-18T22:39:50+00:00",
   "record_count": 16526,
   "records": {
     "DOI:10.48550/arxiv.2505.09388": {
@@ -260880,21 +260880,6 @@
       "borderline_recheck_count": 0,
       "title": "KnowAct-GUIClaw: Know Deeply, Act Perfectly, Personal GUI Assistant with Self-Evolving Memory and Skill"
     },
-    "arXiv:2612.29121": {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2612.29121",
-      "identity_tokens": [
-        "arXiv:2612.29121",
-        "id:arXiv:2612.29121",
-        "url:https://arxiv.org/abs/2612.29121"
-      ],
-      "reason": "Weight-Space Programming により LLM（Claude 系）が勾配学習なしで 1D-CNN 重みを直接生成し 17.7M–24.3M トークン消費と精度限界を評価した研究だが、対象タスクはウェアラブル行動認識であり LLM 推論・学習基盤への直接適用は限定的。",
-      "first_checked_at": "2026-12-18T17:53:51+00:00",
-      "last_checked_at": "2026-12-18T17:53:51+00:00",
-      "linked_from": [],
-      "borderline_recheck_count": 0,
-      "title": "Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs"
-    },
     "arXiv:2603.11619": {
       "classification": "borderline",
       "canonical_id": "arXiv:2603.11619",
@@ -261047,6 +261032,19 @@
       ],
       "borderline_recheck_count": 0,
       "title": "Verifier-Harness Co-Evolution for Training-Free Self-Improvement on Open-Ended Tasks"
+    },
+    "arXiv:2612.29397": {
+      "classification": "borderline",
+      "canonical_id": "arXiv:2612.29397",
+      "identity_tokens": [
+        "arXiv:2612.29397"
+      ],
+      "reason": "長尺動画RLで同一視覚プロンプトを共有する複数軌跡間の冗長計算を、分散共有プレフィックス学習・ロールアウトと学習間の視覚特徴再利用・プロンプト親和ルーティングで削減するEVidRLは、プレフィックスKV再利用を含むが主目的はRL学習パイプライン全体の高速化であり推論システムへの直接貢献は薄いためborderlineとした。",
+      "first_checked_at": "2026-12-18T22:39:47+00:00",
+      "last_checked_at": "2026-12-18T22:39:47+00:00",
+      "linked_from": [],
+      "borderline_recheck_count": 0,
+      "title": "EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration"
     }
   }
 }

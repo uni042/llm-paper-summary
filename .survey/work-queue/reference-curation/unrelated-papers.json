@@ -2,8 +2,8 @@
   "schema_version": 1,
   "classification": "unrelated",
   "purpose": "Durable exclusions for papers judged unrelated during structured-reference Discovery curation.",
-  "updated_at": "2026-12-18T17:53:53+00:00",
-  "record_count": 41226,
+  "updated_at": "2026-12-18T22:39:51+00:00",
+  "record_count": 41227,
   "records": {
     "arXiv:2303.08774": {
       "classification": "unrelated",
@@ -600908,6 +600908,18 @@
         "papers/inference/99-other-inference-systems/2023-2312.00752-mamba-selective-state-space-linear-time-inference.md"
       ],
       "title": "SegMAN: Omni-scale Context Modeling with State Space Models and Local Attention for Semantic Segmentation"
+    },
+    "arXiv:2612.29121": {
+      "classification": "unrelated",
+      "canonical_id": "arXiv:2612.29121",
+      "identity_tokens": [
+        "arXiv:2612.29121"
+      ],
+      "reason": "ウェアラブル人間活動認識（HAR）のCNN重みをLLMが直接書くWeight-Space Programmingの実証であり、LLM推論は重み生成の手段にすぎず推論システムへの直接貢献がないためunrelatedとした。",
+      "first_checked_at": "2026-12-18T22:39:48+00:00",
+      "last_checked_at": "2026-12-18T22:39:48+00:00",
+      "linked_from": [],
+      "title": "Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs"
     }
   }
 }
