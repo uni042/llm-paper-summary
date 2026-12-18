@@ -2,10 +2,10 @@
   "schema_version": 2,
   "artifact_type": "discovery_run",
   "worker_id": "muse",
-  "run_key": "muse-20261218-latest2-b01::chunk-0002-of-0002",
+  "run_key": "muse-20261218-latest2-b01::provider-gap",
   "origin": "discovery_latest_search",
   "reference_main_sha": "6592904f9270911b5edfdaec2644420e7c197a17",
-  "record_count": 10,
+  "record_count": 6,
   "records": [
     {
       "classification": "accept",
@@ -16,21 +16,6 @@
       "title": "What Tokens per Second Hides: Load, Energy, and Goodput in LLM Serving on a Consumer GPU",
       "reason": "消費者GPU上のLLMサービングについて負荷・エネルギー・SLO達成goodputの関係とHTTP接続設定の影響をvLLM/llama.cppで実測し、SLO適合トークンあたりエネルギー等の報告指標を提案する推論基盤の計測への直接貢献が確認できるためacceptとした。",
       "source_url": "https://arxiv.org/abs/2612.28002",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-18T13:24:00+09:00",
-      "last_checked_at": "2026-12-18T13:24:00+09:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
-    },
-    {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2612.27311",
-      "identity_tokens": [
-        "arXiv:2612.27311"
-      ],
-      "title": "EvoServe: Evolving LLM Inference Serving Systems through Recursive Self-Improvement",
-      "reason": "コーディングエージェントがプロファイル結果からサービング構成変更を反復評価するEvoServeはSGLangのスループット改善を示すが、主貢献は最適化プロセスの枠組みでありサービング機構自体の提案ではないためborderlineとした。",
-      "source_url": "https://arxiv.org/abs/2612.27311",
       "body_check": "abstract_screen_only; body_not_read",
       "first_checked_at": "2026-12-18T13:24:00+09:00",
       "last_checked_at": "2026-12-18T13:24:00+09:00",
@@ -83,36 +68,6 @@
       "origin": "discovery_latest_search"
     },
     {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2612.27830",
-      "identity_tokens": [
-        "arXiv:2612.27830"
-      ],
-      "title": "PostSim: An Operator-Level Simulation Framework for Reinforcement Learning Post-Training",
-      "reason": "RL事後学習ワークフロー全体の演算子レベルシミュレーションPostSimは推論ロールアウトも含むが、主目的は学習効率のための構成探索であり推論システムへの直接貢献は薄いためborderlineとした。",
-      "source_url": "https://arxiv.org/abs/2612.27830",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-18T13:24:00+09:00",
-      "last_checked_at": "2026-12-18T13:24:00+09:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
-    },
-    {
-      "classification": "unrelated",
-      "canonical_id": "arXiv:2612.27713",
-      "identity_tokens": [
-        "arXiv:2612.27713"
-      ],
-      "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
-      "reason": "非同期RLにおける重要度サンプリング安定化の学習アルゴリズムREINFORCE-Kであり、MoEモデルは評価対象にすぎず推論システムへの直接貢献がないためunrelatedとした。",
-      "source_url": "https://arxiv.org/abs/2612.27713",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-18T13:24:00+09:00",
-      "last_checked_at": "2026-12-18T13:24:00+09:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
-    },
-    {
       "classification": "accept",
       "canonical_id": "arXiv:2612.27681",
       "identity_tokens": [
@@ -141,25 +96,19 @@
       "last_checked_at": "2026-12-18T13:24:00+09:00",
       "linked_from": [],
       "origin": "discovery_latest_search"
-    },
-    {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2612.29041",
-      "identity_tokens": [
-        "arXiv:2612.29041"
-      ],
-      "title": "When One Sequence Stops: Stopping Semantics and Batched Expert Computation in Diffusion Language Model Serving",
-      "reason": "連続バッチングにおける停止セマンティクスが他リクエストの出力を変える再現性問題の診断と対処指針であり、推論を高速化・省メモリ化する機構の提案がないためborderlineとした。",
-      "source_url": "https://arxiv.org/abs/2612.29041",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-18T13:24:00+09:00",
-      "last_checked_at": "2026-12-18T13:24:00+09:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
     }
   ],
   "parent_run_key": "muse-20261218-latest2-b01",
   "chunk_index": 2,
   "chunk_count": 2,
-  "source_record_count": 30
+  "source_record_count": 30,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261218-1324-muse-latest2-b01--chunk-0002-of-0002.json",
+  "provider_gap_ids": [
+    "arXiv:2612.27657",
+    "arXiv:2612.27681",
+    "arXiv:2612.28002",
+    "arXiv:2612.28236",
+    "arXiv:2612.28368",
+    "arXiv:2612.28874"
+  ]
 }

@@ -2,10 +2,10 @@
   "schema_version": 2,
   "artifact_type": "discovery_run",
   "worker_id": "muse",
-  "run_key": "muse-20261218-latest2-b01::chunk-0001-of-0002",
+  "run_key": "muse-20261218-latest2-b01::provider-gap",
   "origin": "discovery_latest_search",
   "reference_main_sha": "6592904f9270911b5edfdaec2644420e7c197a17",
-  "record_count": 20,
+  "record_count": 13,
   "records": [
     {
       "classification": "accept",
@@ -23,36 +23,6 @@
       "origin": "discovery_latest_search"
     },
     {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2612.28848",
-      "identity_tokens": [
-        "arXiv:2612.28848"
-      ],
-      "title": "Kwen: From Post-Trained Qwen to Fixed-State Recurrence",
-      "reason": "事後学習済みQwenを固定状態の再帰モデルへ変換するKwenはキャッシュ容量と実行時間の改善を示すが、主貢献はアーキテクチャ変換と教師監督による能力回復であり、推論システム機構の提案ではないためborderlineとした。",
-      "source_url": "https://arxiv.org/abs/2612.28848",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-18T13:24:00+09:00",
-      "last_checked_at": "2026-12-18T13:24:00+09:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
-    },
-    {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2612.28783",
-      "identity_tokens": [
-        "arXiv:2612.28783"
-      ],
-      "title": "Lossless but Meaningless: A Diagnostic for Latent Communication in Multi-Agent LLMs",
-      "reason": "KVキャッシュや隠れ状態によるマルチエージェント潜在通信が実際に精度へ寄与するかを診断するLCUの提案であり、推論を高速化・省メモリ化する機構の提案がないためborderlineとした。",
-      "source_url": "https://arxiv.org/abs/2612.28783",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-18T13:24:00+09:00",
-      "last_checked_at": "2026-12-18T13:24:00+09:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
-    },
-    {
       "classification": "accept",
       "canonical_id": "arXiv:2612.28635",
       "identity_tokens": [
@@ -61,21 +31,6 @@
       "title": "A Compiler for Position-independent KV Cache Reuse",
       "reason": "位置独立KVキャッシュ再利用を前提とするLM呼び出しプログラム向けの形式言語とJIT最適化コンパイラSpanCompilerを提案し、記号的資源上限解析と書き換え最適化でピークデバイスメモリを幾何平均27%削減するKV再利用機構が要旨で確認できるためacceptとした。",
       "source_url": "https://arxiv.org/abs/2612.28635",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-18T13:24:00+09:00",
-      "last_checked_at": "2026-12-18T13:24:00+09:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
-    },
-    {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2612.28608",
-      "identity_tokens": [
-        "arXiv:2612.28608"
-      ],
-      "title": "How Hybrid Language Models Use Attention and Recurrent State for In-Context Memory",
-      "reason": "ハイブリッド言語モデルにおけるアテンションと再帰状態の役割分担をキャッシュ介入で解明する機構解釈研究であり、推論システムへの直接の機構提案がないためborderlineとした。",
-      "source_url": "https://arxiv.org/abs/2612.28608",
       "body_check": "abstract_screen_only; body_not_read",
       "first_checked_at": "2026-12-18T13:24:00+09:00",
       "last_checked_at": "2026-12-18T13:24:00+09:00",
@@ -188,21 +143,6 @@
       "origin": "discovery_latest_search"
     },
     {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2612.27785",
-      "identity_tokens": [
-        "arXiv:2612.27785"
-      ],
-      "title": "Your Cache Leaves a Trail: Prompt Leakage through CPU-GPU KV-Cache Management",
-      "reason": "クエリ駆動KV選択とCPU-GPU間キャッシュ管理の痕跡からプロンプト情報を推定するKvTrail攻撃の実証であり、推論を高速化する機構の提案がないためborderlineとした。",
-      "source_url": "https://arxiv.org/abs/2612.27785",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-18T13:24:00+09:00",
-      "last_checked_at": "2026-12-18T13:24:00+09:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
-    },
-    {
       "classification": "accept",
       "canonical_id": "arXiv:2612.27765",
       "identity_tokens": [
@@ -218,21 +158,6 @@
       "origin": "discovery_latest_search"
     },
     {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2612.27532",
-      "identity_tokens": [
-        "arXiv:2612.27532"
-      ],
-      "title": "Penro Loop: The Endless Ascent Inside a Finite Context Window",
-      "reason": "多段要約ディレクトリでエージェント自身が文脈整理と原文想起を判断するPenro Loopは推論コスト削減を示すが、主貢献はエージェント側の文脈管理ポリシーであり推論システム機構ではないためborderlineとした。",
-      "source_url": "https://arxiv.org/abs/2612.27532",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-18T13:24:00+09:00",
-      "last_checked_at": "2026-12-18T13:24:00+09:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
-    },
-    {
       "classification": "accept",
       "canonical_id": "arXiv:2612.27520",
       "identity_tokens": [
@@ -241,36 +166,6 @@
       "title": "Characterizing Communication in Distributed Large Language Model Inference",
       "reason": "集約型・分離型の分散LLM推論について、プリフィルとデコードの集団通信量・呼び出し回数、KVキャッシュ転送のコピー操作比率をA100/B200で実測特性化する推論基盤の計測への直接貢献が確認できるためacceptとした。",
       "source_url": "https://arxiv.org/abs/2612.27520",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-18T13:24:00+09:00",
-      "last_checked_at": "2026-12-18T13:24:00+09:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
-    },
-    {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2612.27517",
-      "identity_tokens": [
-        "arXiv:2612.27517"
-      ],
-      "title": "Beyond Object-Centric Explanations: A Mechanistic View of Spatial Reasoning in Vision-Language Models",
-      "reason": "視覚言語モデルの空間推論機構の解明が主目的で、ヘッド別視覚KV圧縮はその知見の応用として提示されるにとどまるためborderlineとした。",
-      "source_url": "https://arxiv.org/abs/2612.27517",
-      "body_check": "abstract_screen_only; body_not_read",
-      "first_checked_at": "2026-12-18T13:24:00+09:00",
-      "last_checked_at": "2026-12-18T13:24:00+09:00",
-      "linked_from": [],
-      "origin": "discovery_latest_search"
-    },
-    {
-      "classification": "borderline",
-      "canonical_id": "arXiv:2612.27335",
-      "identity_tokens": [
-        "arXiv:2612.27335"
-      ],
-      "title": "Model Compression and Inference Acceleration for Large Language Models: A Survey",
-      "reason": "モデル圧縮と推論高速化を統一した配置観点で整理するサーベイであり、新規の推論システム機構の提案がないためborderlineとした。",
-      "source_url": "https://arxiv.org/abs/2612.27335",
       "body_check": "abstract_screen_only; body_not_read",
       "first_checked_at": "2026-12-18T13:24:00+09:00",
       "last_checked_at": "2026-12-18T13:24:00+09:00",
@@ -311,5 +206,21 @@
   "parent_run_key": "muse-20261218-latest2-b01",
   "chunk_index": 1,
   "chunk_count": 2,
-  "source_record_count": 30
+  "source_record_count": 30,
+  "provider_gap_from": ".survey/import-inbox/waiting/discovery/discovery-20261218-1324-muse-latest2-b01--chunk-0001-of-0002.json",
+  "provider_gap_ids": [
+    "arXiv:2612.27520",
+    "arXiv:2612.27765",
+    "arXiv:2612.27978",
+    "arXiv:2612.27979",
+    "arXiv:2612.27983",
+    "arXiv:2612.27994",
+    "arXiv:2612.28038",
+    "arXiv:2612.28085",
+    "arXiv:2612.28261",
+    "arXiv:2612.28329",
+    "arXiv:2612.28330",
+    "arXiv:2612.28635",
+    "arXiv:2612.28884"
+  ]
 }
