@@ -3,7 +3,7 @@
 複数requestを複数GPU / nodeで処理するLLM servingについて、request順、batch、prefill / decodeのGPU配分、KV再利用・転送、request移動などを調整し、latencyとresource効率を改善する研究をまとめる。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（825本）
+## 自動生成の論文一覧（827本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/11-llm-serving-scheduling-disaggregation/)
 
@@ -974,6 +974,10 @@
   実装：[✓](https://github.com/MidbrainAI/online-context-distillation) ・ リポジトリ内被引用：0  
   同じ例示、指示、文書が毎リクエストの先頭に付くサービスでは、プレフィックスキャッシュによって文書部分のプリフィルは再利用できる。しかしキャッシュが効いても無料にはならない。質問と生成の各トークンは全層で文書のキーへ注意し続け、文書のキャッシュは使われ続ける間GPUメモリを占有する。本論文のオンライン・コンテキスト蒸留は、この分業を崩す。
 
+- **2026-12 · [Model Compression and Inference Acceleration for Large Language Models: A Survey](2026-2612.27335-model-compression-and-inference-acceleration-for-large-language-models-a.md)**  
+  実装：[✓](https://github.com/MAC-AutoML/Awesome-LLM-Compression-and-Acceleration) ・ リポジトリ内被引用：0  
+  モデル圧縮（5 系統）と推論高速化（4 系統＋配信基盤）を統一リクエスト遅延式（Eq. 1）で統合整理し、3 つの End-to-End 配信境界・6 粒度スキル保護・20 ペア相互作用行列・4 段階デプロイ指針を体系化したサーベイ。
+
 - **2026-12 · [LoopServe: Efficient Serving of Looped Language Models at Loop-Step Granularity](2026-2612.20507-loopserve-efficient-serving-of-looped-language-models-at-loop-step-granu.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   トークン層の下にループステップ粒度のStep 層を設け、宣言的仕様LoopSpec、単一コア制御（18〜24μs）、幅バケット波グラフ、ゼロコピー2D KV変換で制御・実行・メモリの結合停滞を解消し、4種のLoopLMでloop-sglang比2.0倍・patched vLLM比2.7倍の容量を達成した。
@@ -1189,6 +1193,10 @@
 - **2026-10 · [Stable Token-level Scheduling for Serverless LLM Inference](2026-2610.17689-stable-token-level-scheduling-for-serverless-llm-inference.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   トークン間遅延の実測値を混雑信号として毎デコードステップでフィードバックし、残り出力トークン総量の上限であるトークンウィンドウを開閉して新規リクエストの受け入れをトークン単位で制御する、サーバーレス推論向けスケジューラ。
+
+- **2026-10 · [Spectral Weight Decay: Inducing Low-Rank Structure in Neural Network Weights](2026-2610.11730-spectral-weight-decay-inducing-low-rank-structure-in-neural-network-weig.md)**  
+  実装：[✓](https://github.com/brain-lab-research/SpectralWD) ・ リポジトリ内被引用：0  
+  核ノルム正則化に基づく post-step 分離型減衰 Spectral 重み Decay（Newton-Schulz 極因子近似）で事前学習 LLMs の有効ランクを大幅低下させ、SVD-LLM 圧縮で 500M モデル 1.89 倍圧縮・バッチ 256 GPU 推論 1.18 倍高速化を達成した。
 
 - **2026-10 · [Scute: Exact Batched Serving for PEFT Adapters Beyond LoRA](2026-2611.01089-scute-exact-batched-serving-for-peft-adapters-beyond-lora.md)**  
   実装：[✓](https://github.com/ThomasWalker1/Scute-deploy) ・ リポジトリ内被引用：0  
@@ -2811,7 +2819,7 @@
   異種GPU資源を使う演算をナノバッチ化して同一装置内で重畳し、自動探索で高スループットな推論パイプラインを構成する。
 
 - **2024-04 · [A Survey on Efficient Inference for Large Language Models](2024-2404.14294-a-survey-on-efficient-inference-for-large-language-models.md)**  
-  実装：✓ ・ リポジトリ内被引用：107  
+  実装：✓ ・ リポジトリ内被引用：108  
   根本原因を巨大なモデルサイズ、系列長に対して二乗に増える自己注意、逐次的な自己回帰復号へ分け、それぞれが計算量、メモリアクセス量、メモリ容量を通じて遅延、スループット、ストレージ、energyへ波及すると整理する。対策taxonomyはデータ層、モデル層、システム層の3階層である。
 
 - **2024-04 · [LoongServe: Efficiently Serving Long-Context Large Language Models with Elastic Sequence Parallelism](2024-2404.09526-loongserve-efficiently-serving-long-context-large-language-models-with-e.md)**  

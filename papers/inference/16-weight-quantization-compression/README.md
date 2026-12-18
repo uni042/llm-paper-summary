@@ -1162,6 +1162,10 @@
   実装：[✓](https://github.com/jerry-chee/DiscQuant) ・ リポジトリ内被引用：2  
   DiscQuantは、事前学習済みLLMの重みを低ビット化する際、量子化格子を設計した後の「各重みを上側と下側のどちらへ丸めるか」という問題を解く。原著の代表例では、Phi-3-mini-4k-instructを平均3.25ビットで量子化したGSM8kの正答率が、DiscQuant64%、GPTQ54%、RTN31%、無量子化84%である。
 
+- **2025-12 · [Low-Rank Prehab: Preparing Neural Networks for SVD Compression](2025-2512.01980-low-rank-prehab-preparing-neural-networks-for-svd-compression.md)**  
+  実装：[✓](https://github.com/niqretnuh/PREHAB-SVD) ・ リポジトリ内被引用：1  
+  SVD圧縮の前に、活性値で白化した重みの安定ランクを下げる短い事前微調整を挟み、重みを低ランク向きに整えてから切り捨てることで、LLaMA-7Bの圧縮率60%でパープレキシティをSVD-LLM比29.8%削減した圧縮前処理。
+
 - **2025-11 · [Layer-Wise High-Impact Parameter Ratio Optimization in Post-Training Quantization for Large Language Models](2025-2511.17801-layer-wise-high-impact-parameter-ratio-optimization-in-post-training-qua.md)**  
   実装：✓ ・ リポジトリ内被引用：1  
   本研究は、大規模言語モデルを2〜3ビット程度の重み精度に縮小するとき、少数の高感度な重みが量子化誤差を増幅する問題を扱う。
@@ -1257,10 +1261,6 @@
 - **2025-12 · [Rethinking Output Alignment For 1-bit Post-Training Quantization of Large Language Models](2025-2512.21651-rethinking-output-alignment-for-1-bit-post-training-quantization-of-larg.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   大規模言語モデル（Large Language モデル; LLM）を事後量子化（Post-学習 量子化; PTQ）で1ビットへ圧縮すると、重みをほぼ±1に制限するため、4ビットなどの量子化より精度劣化が大きい。
-
-- **2025-12 · [Low-Rank Prehab: Preparing Neural Networks for SVD Compression](2025-2512.01980-low-rank-prehab-preparing-neural-networks-for-svd-compression.md)**  
-  実装：[✓](https://github.com/niqretnuh/PREHAB-SVD) ・ リポジトリ内被引用：0  
-  SVD圧縮の前に、活性値で白化した重みの安定ランクを下げる短い事前微調整を挟み、重みを低ランク向きに整えてから切り捨てることで、LLaMA-7Bの圧縮率60%でパープレキシティをSVD-LLM比29.8%削減した圧縮前処理。
 
 - **2025-12 · [Hierarchical Sparse Plus Low Rank Compression of LLM](2025-2601.07839-hierarchical-sparse-plus-low-rank-compression-of-llm.md)**  
   実装：[✓](https://github.com/misterpawan/hi-solo-llm) ・ リポジトリ内被引用：0  

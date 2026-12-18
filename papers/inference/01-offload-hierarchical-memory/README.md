@@ -3,7 +3,7 @@
 GPUメモリに収まらないLLMを動かすため、主に**model weightやMoE expert**をCPU memory、peer GPU HBM、SSD / Flashなどへ置き、必要な部分だけGPUへ移す、CPU/GPUで分担して計算する、storage側で計算する研究をまとめる。KV cache固有のoffloadは [KV Cache Offload / Recomputation](../10-kv-cache-offload-recomputation/) に分離する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（165本）
+## 自動生成の論文一覧（167本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/01-offload-hierarchical-memory/)
 
@@ -338,9 +338,17 @@ GPUメモリに収まらないLLMを動かすため、主に**model weightやMoE
   実装：[✓](https://github.com/UT-SysML/Oneiros/) ・ リポジトリ内被引用：0  
   複数の大規模言語モデルを同じGPUで提供すると、各モデルの重みを常駐させるために大量の高帯域メモリが固定的に消費される。従来のKVキャッシュ退避では、生成のたびに更新されるキャッシュをGPUとCPUの間で移動する。
 
+- **2026-07 · [Backpropagation-Free Trunk Training via the Split Forward Gradients](2026-2607.16612-backpropagation-free-trunk-training-via-the-split-forward-gradients.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  中間表現 h で出力ヘッド閉形式厳密勾配とトランク JVP 前方勾配を分離する Split-FG を提案し、トランク歩幅縮小 ρ による Adam 漂流破綻解消と合わせて 16.1M GPT-2 学習でピーク GPU メモリ 34.5% 削減・純粋 FG 比 7.5 倍 PPL 改善を達成した。
+
 - **2026-06 · [RH+: Row-Hit-Optimized Scheduling for PIM-based LLM Inference](2026-2606.05511-rh-plus-pim-row-hit-scheduling.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   HBM3-PIM復号の真の律速をDRAM行サイクルと特定し、同一行32連続MACへ並べ替えるRH+で8.25〜11.88倍高速化する。
+
+- **2026-06 · [GNStor: Design of GPU-Native High-Performance Remote All-Flash Array](2026-2606.04908-gnstor-design-of-gpu-native-high-performance-remote-all-flash-array.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  GPU からリモート All-Flash Array への NVMe over RDMA パスを完全に CPU バイパス化する GNoR（GPU チャネル＋事前登録階層アロケータ）と SSD ファームウェア統合型分散エンジン deEngine により…
 
 - **2026-06 · [Cache-Resident LLM Inference in GB-Scale Last-Level Caches](2026-2606.25353-cache-resident-llm-inference-gb-scale-last-level-caches.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

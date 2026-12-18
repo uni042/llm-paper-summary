@@ -32,7 +32,7 @@
 この系統は複数論文からなる明確な近傍クラスタとしてDiscoveryの昇格ゲートを通過した。単一論文だけを理由に細分化せず、上記の分類境界を維持する。
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（79本）
+## 自動生成の論文一覧（80本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/20-linear-recurrent-language-models/)
 
@@ -98,6 +98,10 @@
 - **2026-12 · [Gordian: Cutting the Knot to Upcycle Transformers into Position-Free Long-Context Hybrids](2026-2612.18111-gordian-cutting-the-knot-to-upcycle-transformers-into-position-free-long.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   密TransformerからGDN＋MLAハイブリッドへの蒸留時に、RoPE除去後の長文崩壊がアテンションではなく「初期線形層の過剰記憶による位置情報の分布外化」にあることを解明し、初期30%区間でのランダムRoPE除去・学習不要減衰下限・位置依存温度・CARVE層配置を組み合わせることで…
+
+- **2026-12 · [Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models](2026-2612.25599-do-loops-count-as-reasoning-steps-on-the-nature-of-recurrence-in-pretrai.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  8 種の事前学習済みループ型 LLM を解剖し、反復ループが推論ステップではなく既存予測確率の洗練（42〜68%）と後続トークン表現構築を担うことを解明するとともに、早期ループ自己投機（TPOT 8〜37% 減）と KV 共有（併用時 1.5〜1.8 倍）の有効性を実証した。
 
 - **2026-12 · [BCA: Bidirectional Causal Attention](2026-2612.22625-bca-bidirectional-causal-attention.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

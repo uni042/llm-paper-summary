@@ -23,7 +23,7 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - [06-moe-quantization-compression](../06-moe-quantization-compression/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（461本）
+## 自動生成の論文一覧（462本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/09-kernel-runtime-compilation/)
 
@@ -517,6 +517,10 @@ GPUカーネル生成・融合・メガカーネル化・JIT/グラフ実行・�
 - **2026-12 · [KernelFuser: Automating Kernel Fusion with LLM Agents](2026-2612.21258-kernelfuser-automating-kernel-fusion-with-llm-agents.md)**  
   実装：[✓](https://wenbinwang12.github.io/KernelFuser/) ・ リポジトリ内被引用：0  
   PyTorchモジュールの順伝播・逆伝播グラフ上でGEMMや注意カーネルをアンカーとする融合計画を列挙し、LLMエージェントがTriton/TLX/Helionで生成・最適化した融合カーネルを「全パラメータ更新を保存する正しさゲート」と「最速の非融合実装を上回る性能ゲート」で入力形状ごとに選別適用するKernelFuserを提案。
+
+- **2026-12 · [IwaPE: Symplectic Positional Encoding via the Iwasawa Decomposition](2026-2612.24572-iwape-symplectic-positional-encoding-via-the-iwasawa-decomposition.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  Sp(2,R)=KAN の岩澤分解により回転と距離減衰をヘッド内で統合し、タイル相対融合 Triton FlashAttention-2 カーネルで BF16 桁落ちを 286 倍低減しつつ GRAPE-AP 比 1.94 倍高速・46.9% 省 VRAM で 16K 外挿 PPL 24.94 を達成した。
 
 - **2026-12 · [FleetRSI: Scaling Recursive Self-Improvement for LLM Serving via Agent-GPU Disaggregation](2026-2612.16214-fleetrsi-scaling-recursive-self-improvement-for-llm-serving-via-agent-gp.md)**  
   実装：✓ ・ リポジトリ内被引用：0  

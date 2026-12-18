@@ -24,7 +24,7 @@
 - [10-kv-cache-offload-recomputation](../10-kv-cache-offload-recomputation/)
 
 <!-- survey:auto:start -->
-## 自動生成の論文一覧（157本）
+## 自動生成の論文一覧（159本）
 
 [この系統だけ検索](https://uni042.github.io/llm-paper-summary/inference/14-agentic-inference-serving-runtime/)
 
@@ -77,6 +77,10 @@
   実装：✓ ・ リポジトリ内被引用：6  
   AVOは進化的プログラム探索の変異演算子を固定的なLLM生成呼出しから、過去の実装、ハードウェア資料、実行・性能測定へ自律的にアクセスしてコードの修正・検証を反復するエージェントへ置き換える。NVIDIA B200上のBF16注意カーネルを7日間自律改善し、40の成功版を記録。
 
+- **2026-02 · [AgentCgroup: Understanding and Controlling OS Resources of AI Agents](2026-2602.09345-agentcgroup-understanding-and-controlling-os-resources-of-ai-agents.md)**  
+  実装：[✓](https://github.com/eunomia-bpf/agentcgroup) ・ リポジトリ内被引用：6  
+  AIエージェント144課題のOS資源変動を測定し、OS処理55〜60%、メモリピーク最大15.4倍を確認。ツール呼出し単位cgroupとeBPF制御で競合時の生存率100%と高優先度P95割当遅延29%削減を示す。
+
 - **2026-01 · [Nalar: Workflow-Aware Management of Agentic Applications](2026-2601.05109-nalar-workflow-aware-management-of-agentic-applications.md)**  
   実装：✓ ・ リポジトリ内被引用：6  
   複数の言語モデルエージェントが計画、検索、コード生成、試験などを繰り返す処理では、一つの利用者要求が多段階の作業へ分かれ、途中結果によって分岐や再試行が発生する。個々の言語モデルの生成速度だけを改善しても、外部ツールの待機、複数エージェントの依存関係、GPUメモリに残る鍵・値キャッシュ、資源の偏りによって、要求全体の終了時間が長くなる。
@@ -92,10 +96,6 @@
 - **2026-07 · [Rethinking AI Cloud Infrastructure for Agentic Serving Systems with the Aries Experimentation Framework](2026-2607.29069-rethinking-ai-cloud-infrastructure-for-agentic-serving-systems-with-the-aries-experimentation-framework.md)**  
   実装：[✓](https://github.com/hyscale-lab/aries) ・ リポジトリ内被引用：5  
   AriesはLLM推論、ハーネス、状態付きツールを一つのエージェント軌跡として計測し、ツール待ち、長期文脈、サンドボックスの瞬間的な資源需要を同じタスク進捗へ結び付ける実験基盤である。
-
-- **2026-02 · [AgentCgroup: Understanding and Controlling OS Resources of AI Agents](2026-2602.09345-agentcgroup-understanding-and-controlling-os-resources-of-ai-agents.md)**  
-  実装：[✓](https://github.com/eunomia-bpf/agentcgroup) ・ リポジトリ内被引用：5  
-  AIエージェント144課題のOS資源変動を測定し、OS処理55〜60%、メモリピーク最大15.4倍を確認。ツール呼出し単位cgroupとeBPF制御で競合時の生存率100%と高優先度P95割当遅延29%削減を示す。
 
 - **2026-11 · [Contexture: Runtime Context Eviction for High-Throughput Agent Serving](2026-2611.26980-contexture-runtime-context-eviction-for-high-throughput-agent-serving.md)**  
   実装：✓ ・ リポジトリ内被引用：4  
@@ -278,6 +278,10 @@
 - **2026-12 · [Mark Now, Sweep Later: Scheduling Context Edits under Prefix Caching in LLM Agents](2026-2612.28038-mark-now-sweep-later-scheduling-context-edits-under-prefix-caching-in-ll.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   エージェントは、課題とこれまでの経緯を読み、ツール呼び出しを出し、結果を文脈へ追加する循環で動く。本論文は、何が死んだかを決めるマーキングと、いつ取り除くかを決めるスイープを分離し、後者だけを最適化する。
+
+- **2026-12 · [Lossless but Meaningless: A Diagnostic for Latent Communication in Multi-Agent LLMs](2026-2612.28783-lossless-but-meaningless-a-diagnostic-for-latent-communication-in-multi-.md)**  
+  実装：[✓](https://github.com/zqinglin/latent-audit) ・ リポジトリ内被引用：0  
+  KV キャッシュや隠れ状態を受け渡す潜在マルチエージェント通信を 3 プローブ監査指標 LCU で再検証し、学習不要チャネルが Δ≈0・アテンション 0.6〜0.8% で実質機能せず、学習済み C2C もタスク間不安定かつ CoT 付き単体モデルに劣ることを示した（AAAI 2027 採択）。
 
 - **2026-12 · [LatentJoin: Subspace RoPE-Phase Repair and Spectral Anomaly Governance for Fork-Join KV Reuse in Autonomous Network Agent Systems](2026-2612.21308-latentjoin-subspace-rope-phase-repair-and-spectral-anomaly-governance-fo.md)**  
   実装：[✓](https://github.com/batistado/latentjoin) ・ リポジトリ内被引用：0  
@@ -482,6 +486,10 @@
 - **2026-05 · [Predictive Prefetching for Retrieval-Augmented Generation](2026-2605.17989-predictive-prefetching-for-retrieval-augmented-generation.md)**  
   実装：✓ ・ リポジトリ内被引用：0  
   LLM中上層の隠れ状態・アテンション・値ベクトルから将来の知識不足を8〜16トークン先読みし、待機長とキャッシュ重複を判定してT5で検索クエリを先行実行することでRAGのTTFTを62.4%・E2E遅延を43.5%削減する非同期先読み基盤。
+
+- **2026-05 · [ParaCell: Paravirtualized Secure Containers with Lightweight Intra-Container Isolation and Intent-Driven Memory Management](2026-2605.20906-paracell-paravirtualized-secure-containers-with-lightweight-intra-contai.md)**  
+  実装：✓ ・ リポジトリ内被引用：0  
+  MPK によるコンテナ内軽量隔離（XGates）とゲストカーネル PCP 意図連動の 4KB 事前バインド・即時解放調停（Pager）により、ネスト環境 RunV 比最大 88% 低遅延化と LLM エージェント実行時のメモリ浪費 0.4%（HyperAlloc 比最大 35.6% 削減）を実現した。
 
 - **2026-05 · [MemReread: Enhancing Agentic Long-Context Reasoning via Memory-Guided Rereading](2026-2605.10268-memreread-enhancing-agentic-long-context-reasoning-via-memory-guided-rer.md)**  
   実装：[✓](https://github.com/iiGray/MemReread) ・ リポジトリ内被引用：0  
